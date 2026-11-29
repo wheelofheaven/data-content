@@ -39,7 +39,7 @@ references = [
     { id = "kitab-i-aqdas", locator = "the Bahá'í Most Holy Book — legal core of the dispensation" },
     { title = "Oomoto Shin'yu — Wheel of Heaven Translation (¶1: the 1892 opening oracle; ¶53: Ayabe as 'the noble root of the world'; ¶56: the reconstruction and renewal of the world)", author = "Deguchi Nao", date = "1892–1918" },
     { id = "divine-signposts", locator = "Deguchi Onisaburō's doctrinal statement of early Oomoto" },
-    { id = "the-collection-of-divine-messages-of-cai-dai", locator = "Thánh Ngôn Hiệp Tuyển, Volume One — WoH Translation ¶2 (the Jade Emperor styled Cao Đài); ¶69 ('Now am I called Cao Đài'); ¶73 (the Third Universal Amnesty)" },
+    { id = "the-collection-of-divine-messages-of-cai-dai", locator = "Thánh Ngôn Hiệp Tuyển, Volume One — WoH Translation ¶2 (the Jade Emperor styled Cao Đài); ¶69 ('And I am also called Cao Đài'); ¶73 (the Third Universal Amnesty)" },
     { id = "the-qur-an", locator = "Suras 21:1–5 (the poet-seer mockery, quoted back by Yahweh at ETTMTTP 2:106–109), 54:1, 56:15–24 — engaged via the quran-woh translation" },
     { id = "book-of-mormon", locator = "the American precedent of a new scripture delivered to a named modern man — named in the canon at TBWTT 5:54 and LWTE 3:27" },
 
@@ -629,8 +629,8 @@ Extraterrestrials, 1979)에서, 야훼는 그 사자의 친자(親子)를 밝힙
 {% library(book="thanh-ngon-hiep-tuyen-woh", chapter=1, verse=69) %}
 연등고불(燃燈古佛, Nhiên-Đăng Cổ-Phật) 디팜카라(Dīpaṃkara)가 나이며,
 석가모니(釋迦牟尼, Thích-Ca Mâu-Ni) 샤캬무니(Śākyamuni)가 나이고,
-태상원시(太上元始, Thái-Thượng Ngươn-Thỉ) 태상, 원초의 시원이 나이니,
-이제 나는 까오다이(Cao Đài)라 불린다.
+태상원시(太上元始, Thái-Thượng Nguơn-Thỉ) 태상, 원초의 시원이 나이니,
+또한 나는 까오다이(Cao Đài)라고도 불린다.
 {% end %}
 
 앞선 모든 창시자, 한 화자. 일인칭 문법으로 된 통합 주장입니다. 그 메시지들은

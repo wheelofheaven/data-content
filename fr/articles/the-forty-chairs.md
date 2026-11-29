@@ -31,7 +31,7 @@ references = [
     # — Comparative primaries, in the project's library —
     { id = "book-of-mormon", locator = "with the Testimony of Three Witnesses and Testimony of Eight Witnesses, front matter of the 1830 edition — the signed attestation documents run through Test 3" },
     { id = "kitab-i-aqdas", locator = "the Bahá'í Most Holy Book, 1873 — the legal core of the youngest highly-likely dispensation but one" },
-    { id = "the-collection-of-divine-messages-of-cai-dai", locator = "Thánh Ngôn Hiệp Tuyển, Volume One — WoH Translation ¶69 ('Now am I called Cao Đài') and ¶73 (the Third Universal Amnesty)" },
+    { id = "the-collection-of-divine-messages-of-cai-dai", locator = "Thánh Ngôn Hiệp Tuyển, Volume One — WoH Translation ¶69 ('And I am also called Cao Đài') and ¶73 (the Third Universal Amnesty)" },
     { title = "Oomoto Shin'yu — Wheel of Heaven Translation (¶1: the 1892 opening oracle, produced in automatic writing the prophet could not read — the corpus's cleanest autograph chain of custody)", author = "Deguchi Nao", date = "1892–1918" },
     { title = "Ofudesaki (The Tip of the Writing Brush) — 1,711 verses in Nakayama Miki's own hand, 1869–1882; the Tenrikyō scripture whose autograph transmission Test 4 rewards", author = "Nakayama Miki", date = "1869–1882" },
 

@@ -1,7 +1,7 @@
 +++
 title = "Obadiah"
 slug = "obadiah"
-description = "Obadiah — 1 chapters, 1 verses. Part of Hebrew Bible (Tanakh) in the Bible."
+description = "Obadiah — 1 chapter, 21 verses. Part of Hebrew Bible (Tanakh) in the Bible."
 template = "library-book.html"
 date = 2026-04-09
 
@@ -18,7 +18,7 @@ is part of the Hebrew Bible (Tanakh) collection in the Bible.
 
 ## About this edition
 
-- **Coverage:** 1 chapters, 1 verses
+- **Coverage:** 1 chapter, 21 verses
 - **Reference format:** `OBA {chapter}:{verse}`
 - **Translation:** World English Bible (2000), public domain
 

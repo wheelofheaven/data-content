@@ -1,7 +1,7 @@
 +++
 title = "Jude"
 slug = "jude"
-description = "Jude — 1 chapters, 1 verses. Part of New Testament in the Bible."
+description = "Jude — 1 chapter, 25 verses. Part of New Testament in the Bible."
 template = "library-book.html"
 date = 2026-04-09
 
@@ -16,7 +16,7 @@ is part of the New Testament collection in the Bible.
 
 ## About this edition
 
-- **Coverage:** 1 chapters, 1 verses
+- **Coverage:** 1 chapter, 25 verses
 - **Reference format:** `JUD {chapter}:{verse}`
 - **Translation:** American Standard Version (1901), public domain
 

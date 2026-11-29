@@ -25,7 +25,7 @@ and to the later **Utnapishtim** of *Gilgamesh* Tablet XI.
 
 ## About this edition
 
-- **Status:** Scaffold only. Translation source pending.
+- **Status:** Planned; no public-domain text has been ingested. The Wheel of Heaven translation of 292 selected lines of Tablets I–III is at [Atra-ḫasīs](/library/atrahasis-woh/).
 - **Reference format:** `ATR {tablet}:{line}`
 - **Original language:** Akkadian (Old Babylonian)
 

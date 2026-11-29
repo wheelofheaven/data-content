@@ -39,7 +39,7 @@ references = [
     { id = "kitab-i-aqdas", locator = "the Bahá'í Most Holy Book — legal core of the dispensation" },
     { title = "Oomoto Shin'yu — Wheel of Heaven Translation (¶1: the 1892 opening oracle; ¶53: Ayabe as 'the noble root of the world'; ¶56: the reconstruction and renewal of the world)", author = "Deguchi Nao", date = "1892–1918" },
     { id = "divine-signposts", locator = "Deguchi Onisaburō's doctrinal statement of early Oomoto" },
-    { id = "the-collection-of-divine-messages-of-cai-dai", locator = "Thánh Ngôn Hiệp Tuyển, Volume One — WoH Translation ¶2 (the Jade Emperor styled Cao Đài); ¶69 ('Now am I called Cao Đài'); ¶73 (the Third Universal Amnesty)" },
+    { id = "the-collection-of-divine-messages-of-cai-dai", locator = "Thánh Ngôn Hiệp Tuyển, Volume One — WoH Translation ¶2 (the Jade Emperor styled Cao Đài); ¶69 ('And I am also called Cao Đài'); ¶73 (the Third Universal Amnesty)" },
     { id = "the-qur-an", locator = "Suras 21:1–5 (the poet-seer mockery, quoted back by Yahweh at ETTMTTP 2:106–109), 54:1, 56:15–24 — engaged via the quran-woh translation" },
     { id = "book-of-mormon", locator = "the American precedent of a new scripture delivered to a named modern man — named in the canon at TBWTT 5:54 and LWTE 3:27" },
 
@@ -529,8 +529,8 @@ dōkon*，即「萬教同根」。這些神諭在地理上把那一主張集中�
 {% library(book="thanh-ngon-hiep-tuyen-woh", chapter=1, verse=69) %}
 燃燈古佛（Nhiên-Đăng Cổ-Phật），就是我；
 釋迦牟尼（Thích-Ca Mâu-Ni），就是我；
-太上元始（Thái-Thượng Ngươn-Thỉ），就是我；
-如今，我被稱作高臺。
+太上元始（Thái-Thượng Nguơn-Thỉ），就是我；
+我亦被稱作高臺。
 {% end %}
 
 每一位先前的創立者，同一位發言者；那個統合的主張，以第一人稱的文法。這些

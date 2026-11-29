@@ -39,7 +39,7 @@ references = [
     { id = "kitab-i-aqdas", locator = "the Bahá'í Most Holy Book — legal core of the dispensation" },
     { title = "Oomoto Shin'yu — Wheel of Heaven Translation (¶1: the 1892 opening oracle; ¶53: Ayabe as 'the noble root of the world'; ¶56: the reconstruction and renewal of the world)", author = "Deguchi Nao", date = "1892–1918" },
     { id = "divine-signposts", locator = "Deguchi Onisaburō's doctrinal statement of early Oomoto" },
-    { id = "the-collection-of-divine-messages-of-cai-dai", locator = "Thánh Ngôn Hiệp Tuyển, Volume One — WoH Translation ¶2 (the Jade Emperor styled Cao Đài); ¶69 ('Now am I called Cao Đài'); ¶73 (the Third Universal Amnesty)" },
+    { id = "the-collection-of-divine-messages-of-cai-dai", locator = "Thánh Ngôn Hiệp Tuyển, Volume One — WoH Translation ¶2 (the Jade Emperor styled Cao Đài); ¶69 ('And I am also called Cao Đài'); ¶73 (the Third Universal Amnesty)" },
     { id = "the-qur-an", locator = "Suras 21:1–5 (the poet-seer mockery, quoted back by Yahweh at ETTMTTP 2:106–109), 54:1, 56:15–24 — engaged via the quran-woh translation" },
     { id = "book-of-mormon", locator = "the American precedent of a new scripture delivered to a named modern man — named in the canon at TBWTT 5:54 and LWTE 3:27" },
 
@@ -672,8 +672,8 @@ identificó, en el corpus que este proyecto traduce, con economía creciente:
 {% library(book="thanh-ngon-hiep-tuyen-woh", chapter=1, verse=69) %}
 Dīpaṃkara, el Buda Antiguo (Nhiên-Đăng Cổ-Phật), soy Yo;
 Śākyamuni (Thích-Ca Mâu-Ni) soy Yo;
-Taishang, el Comienzo Primordial (Thái-Thượng Ngươn-Thỉ), soy Yo;
-Ahora se me llama Cao Đài.
+Taishang, el Comienzo Primordial (Thái-Thượng Nguơn-Thỉ), soy Yo;
+Y también se me llama Cao Đài.
 {% end %}
 
 Todo fundador anterior, un solo hablante; la afirmación de unificación en gramática

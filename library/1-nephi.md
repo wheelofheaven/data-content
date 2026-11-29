@@ -1,7 +1,7 @@
 +++
 title = "1 Nephi"
 slug = "1-nephi"
-description = "1 Nephi — 7 chapters, 194 verses."
+description = "1 Nephi — 7 chapters, 194 paragraphs (1830 edition)."
 template = "library-book.html"
 date = 2026-04-09
 
@@ -16,6 +16,6 @@ is part of the The Book of Mormon collection in the Book of Mormon.
 
 ## About this edition
 
-- **Coverage:** 7 chapters, 194 verses
+- **Coverage:** 7 chapters, 194 paragraphs (1830 edition)
 - **Reference format:** `1NE {chapter}:{verse}`
 - **Translation:** 1830 Palmyra edition, public domain

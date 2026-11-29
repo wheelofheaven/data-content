@@ -1,7 +1,7 @@
 +++
 title = "Ether"
 slug = "ether"
-description = "Ether — 6 chapters, 35 verses."
+description = "Ether — 6 chapters, 35 paragraphs (1830 edition)."
 template = "library-book.html"
 date = 2026-04-09
 
@@ -16,6 +16,6 @@ is part of the The Book of Mormon collection in the Book of Mormon.
 
 ## About this edition
 
-- **Coverage:** 6 chapters, 35 verses
+- **Coverage:** 6 chapters, 35 paragraphs (1830 edition)
 - **Reference format:** `ETH {chapter}:{verse}`
 - **Translation:** 1830 Palmyra edition, public domain

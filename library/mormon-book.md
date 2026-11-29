@@ -1,7 +1,7 @@
 +++
 title = "Mormon Book"
 slug = "mormon-book"
-description = "Mormon Book — 4 chapters, 17 verses."
+description = "Mormon Book — 4 chapters, 17 paragraphs (1830 edition)."
 template = "library-book.html"
 date = 2026-04-09
 
@@ -16,6 +16,6 @@ is part of the The Book of Mormon collection in the Book of Mormon.
 
 ## About this edition
 
-- **Coverage:** 4 chapters, 17 verses
+- **Coverage:** 4 chapters, 17 paragraphs (1830 edition)
 - **Reference format:** `MRM {chapter}:{verse}`
 - **Translation:** 1830 Palmyra edition, public domain

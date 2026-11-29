@@ -1,7 +1,7 @@
 +++
 title = "Jarom"
 slug = "jarom"
-description = "Jarom — 1 chapters, 6 verses."
+description = "Jarom — 1 chapter, 6 paragraphs (1830 edition)."
 template = "library-book.html"
 date = 2026-04-09
 

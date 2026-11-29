@@ -1,7 +1,7 @@
 +++
 title = "Mosiah"
 slug = "mosiah"
-description = "Mosiah — 13 chapters, 135 verses."
+description = "Mosiah — 13 chapters, 135 paragraphs (1830 edition)."
 template = "library-book.html"
 date = 2026-04-09
 

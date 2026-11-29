@@ -26,8 +26,8 @@ and of Sumerian Zi-ud-sud-du / Ziusudra.
 
 ## About this edition
 
-- **Status:** Scaffold only. Initial focus is **Tablet XI** (the Flood); other tablets will follow.
-- **Translation:** R. Campbell Thompson, *The Epic of Gilgamish: A New Translation* (Oxford University Press, 1928), public domain in the United States.
+- **Status:** Planned; no text has been ingested yet. The Wheel of Heaven translation of **Tablet XI** (the Flood) is at [Gilgamesh, Tablet XI](/library/gilgamesh-woh/).
+- **Translation:** R. Campbell Thompson, *The Epic of Gilgamish: A New Translation* (Luzac & Co., London, 1928), public domain in the United States.
 - **Reference format:** `GIL {tablet}:{line}`
 - **Original language:** Akkadian (Standard Babylonian)
 

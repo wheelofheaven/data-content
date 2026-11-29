@@ -1,7 +1,7 @@
 +++
 title = "3 John"
 slug = "3-john"
-description = "3 John — 1 chapters, 1 verses. Part of New Testament in the Bible."
+description = "3 John — 1 chapter, 14 verses. Part of New Testament in the Bible."
 template = "library-book.html"
 date = 2026-04-09
 
@@ -16,7 +16,7 @@ is part of the New Testament collection in the Bible.
 
 ## About this edition
 
-- **Coverage:** 1 chapters, 1 verses
+- **Coverage:** 1 chapter, 14 verses
 - **Reference format:** `3JN {chapter}:{verse}`
 - **Translation:** American Standard Version (1901), public domain
 

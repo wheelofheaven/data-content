@@ -39,7 +39,7 @@ references = [
     { id = "kitab-i-aqdas", locator = "the Bahá'í Most Holy Book — legal core of the dispensation" },
     { title = "Oomoto Shin'yu — Wheel of Heaven Translation (¶1: the 1892 opening oracle; ¶53: Ayabe as 'the noble root of the world'; ¶56: the reconstruction and renewal of the world)", author = "Deguchi Nao", date = "1892–1918" },
     { id = "divine-signposts", locator = "Deguchi Onisaburō's doctrinal statement of early Oomoto" },
-    { id = "the-collection-of-divine-messages-of-cai-dai", locator = "Thánh Ngôn Hiệp Tuyển, Volume One — WoH Translation ¶2 (the Jade Emperor styled Cao Đài); ¶69 ('Now am I called Cao Đài'); ¶73 (the Third Universal Amnesty)" },
+    { id = "the-collection-of-divine-messages-of-cai-dai", locator = "Thánh Ngôn Hiệp Tuyển, Volume One — WoH Translation ¶2 (the Jade Emperor styled Cao Đài); ¶69 ('And I am also called Cao Đài'); ¶73 (the Third Universal Amnesty)" },
     { id = "the-qur-an", locator = "Suras 21:1–5 (the poet-seer mockery, quoted back by Yahweh at ETTMTTP 2:106–109), 54:1, 56:15–24 — engaged via the quran-woh translation" },
     { id = "book-of-mormon", locator = "the American precedent of a new scripture delivered to a named modern man — named in the canon at TBWTT 5:54 and LWTE 3:27" },
 
@@ -634,8 +634,8 @@ R・ルイス）、「科学的創造説」（またもクリサイズ）、ポ�
 {% library(book="thanh-ngon-hiep-tuyen-woh", chapter=1, verse=69) %}
 古仏ディーパンカラ（Nhiên-Đăng Cổ-Phật）は、我なり。
 シャーキャムニ（Thích-Ca Mâu-Ni）は、我なり。
-原始の始まり太上（Thái-Thượng Ngươn-Thỉ）は、我なり。
-いまや我はカオダイと呼ばれる。
+原始の始まり太上（Thái-Thượng Nguơn-Thỉ）は、我なり。
+また我はカオダイとも呼ばれる。
 {% end %}
 
 それ以前のあらゆる創始者が、一人の話し手。一人称の文法における統合の主張で

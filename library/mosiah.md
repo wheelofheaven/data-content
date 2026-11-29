@@ -1,7 +1,7 @@
 +++
 title = "Mosiah"
 slug = "mosiah"
-description = "Mosiah — 13 chapters, 135 verses."
+description = "Mosiah — 13 chapters, 135 paragraphs (1830 edition)."
 template = "library-book.html"
 date = 2026-04-09
 
@@ -16,6 +16,6 @@ is part of the The Book of Mormon collection in the Book of Mormon.
 
 ## About this edition
 
-- **Coverage:** 13 chapters, 135 verses
+- **Coverage:** 13 chapters, 135 paragraphs (1830 edition)
 - **Reference format:** `MOS {chapter}:{verse}`
 - **Translation:** 1830 Palmyra edition, public domain

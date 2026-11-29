@@ -1,7 +1,7 @@
 +++
 title = "Moroni"
 slug = "moroni"
-description = "Moroni — 10 chapters, 13 verses."
+description = "Moroni — 10 chapters, 13 paragraphs (1830 edition)."
 template = "library-book.html"
 date = 2026-04-09
 
@@ -16,6 +16,6 @@ is part of the The Book of Mormon collection in the Book of Mormon.
 
 ## About this edition
 
-- **Coverage:** 10 chapters, 13 verses
+- **Coverage:** 10 chapters, 13 paragraphs (1830 edition)
 - **Reference format:** `MRN {chapter}:{verse}`
 - **Translation:** 1830 Palmyra edition, public domain

@@ -1,7 +1,7 @@
 +++
 title = "2 John"
 slug = "2-john"
-description = "2 John — 1 chapters, 1 verses. Part of New Testament in the Bible."
+description = "2 John — 1 chapter, 13 verses. Part of New Testament in the Bible."
 template = "library-book.html"
 date = 2026-04-09
 

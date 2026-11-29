@@ -1,7 +1,7 @@
 +++
 title = "2 Nephi"
 slug = "2-nephi"
-description = "2 Nephi — 15 chapters, 141 verses."
+description = "2 Nephi — 15 chapters, 141 paragraphs (1830 edition)."
 template = "library-book.html"
 date = 2026-04-09
 

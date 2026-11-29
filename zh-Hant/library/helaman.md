@@ -1,7 +1,7 @@
 +++
 title = "Helaman"
 slug = "helaman"
-description = "Helaman — 5 chapters, 66 verses."
+description = "Helaman — 5 chapters, 66 paragraphs (1830 edition)."
 template = "library-book.html"
 date = 2026-04-09
 

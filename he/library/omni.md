@@ -1,7 +1,7 @@
 +++
 title = "Omni"
 slug = "omni"
-description = "Omni — 1 chapters, 15 verses."
+description = "Omni — 1 chapter, 15 paragraphs (1830 edition)."
 template = "library-book.html"
 date = 2026-04-09
 

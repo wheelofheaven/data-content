@@ -77,6 +77,5 @@ literal source and read the passage in context.
 
 1. Use the chapter navigation to move between the 50 chapters.
 2. Each verse is numbered; click any verse reference to jump to it.
-3. Additional translations (JPS 1917, KJV, Hebrew Masoretic) are
-   planned for future parallel passes and will appear as language
-   tabs once added.
+3. The Hebrew Masoretic text is shown with each verse; the language
+   tabs carry public-domain editions in eight languages.

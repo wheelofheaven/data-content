@@ -1,7 +1,7 @@
 +++
 title = "Helaman"
 slug = "helaman"
-description = "Helaman — 5 chapters, 66 verses."
+description = "Helaman — 5 chapters, 66 paragraphs (1830 edition)."
 template = "library-book.html"
 date = 2026-04-09
 
@@ -16,6 +16,6 @@ is part of the The Book of Mormon collection in the Book of Mormon.
 
 ## About this edition
 
-- **Coverage:** 5 chapters, 66 verses
+- **Coverage:** 5 chapters, 66 paragraphs (1830 edition)
 - **Reference format:** `HEL {chapter}:{verse}`
 - **Translation:** 1830 Palmyra edition, public domain

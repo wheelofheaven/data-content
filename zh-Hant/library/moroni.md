@@ -1,7 +1,7 @@
 +++
 title = "Moroni"
 slug = "moroni"
-description = "Moroni — 10 chapters, 13 verses."
+description = "Moroni — 10 chapters, 13 paragraphs (1830 edition)."
 template = "library-book.html"
 date = 2026-04-09
 

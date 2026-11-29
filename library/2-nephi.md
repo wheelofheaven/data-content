@@ -1,7 +1,7 @@
 +++
 title = "2 Nephi"
 slug = "2-nephi"
-description = "2 Nephi — 15 chapters, 141 verses."
+description = "2 Nephi — 15 chapters, 141 paragraphs (1830 edition)."
 template = "library-book.html"
 date = 2026-04-09
 
@@ -16,6 +16,6 @@ is part of the The Book of Mormon collection in the Book of Mormon.
 
 ## About this edition
 
-- **Coverage:** 15 chapters, 141 verses
+- **Coverage:** 15 chapters, 141 paragraphs (1830 edition)
 - **Reference format:** `2NE {chapter}:{verse}`
 - **Translation:** 1830 Palmyra edition, public domain

@@ -1,7 +1,7 @@
 +++
 title = "Philemon"
 slug = "philemon"
-description = "Philemon — 1 chapters, 1 verses. Part of New Testament in the Bible."
+description = "Philemon — 1 chapter, 25 verses. Part of New Testament in the Bible."
 template = "library-book.html"
 date = 2026-04-09
 
