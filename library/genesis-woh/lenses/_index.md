@@ -30,4 +30,4 @@ Every sentence in the Meaning and in the passage notes carries one of four label
 - **Inferred:** a reasonable reading of the text that it does not state outright.
 - **Speculative:** a Wheel of Heaven synthesis that goes beyond any single source.
 
-The Reading and Meaning lenses are being written for the primeval history (chapters 1–11) first. Chapters 1–9, from the six days of creation through Cain and Abel and the generations from Adam to Noah to the Flood and its aftermath, are published in all four lenses. Each further chapter is published after review and the founder's sign-off; until then it shows the Hebrew and the literal translation.
+Chapters 1–11, the whole primeval history from the six days of creation through the Flood to the Table of Nations and Babel, are published in all four lenses. Chapters 12–50 show the Hebrew and the literal translation; each further chapter is added after review and the founder's sign-off.
