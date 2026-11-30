@@ -6,6 +6,9 @@ template = "library-book.html"
 date = 2026-11-29
 
 [extra]
+hf_dataset = "https://huggingface.co/datasets/wheelofheaven/kalpa-sutra-woh"
+kaggle_dataset = "https://www.kaggle.com/datasets/zarazinsfuss/kalpa-sutra-woh"
+dataset_license = "CC0"
 same_as = ["https://www.wikidata.org/wiki/Q422848", "https://en.wikipedia.org/wiki/Kalpa_S%C5%ABtra"]
 translation_status = "partial"
 claim_type = "direct"

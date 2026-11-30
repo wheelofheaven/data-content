@@ -6,6 +6,9 @@ template = "library-book.html"
 date = 2026-11-29
 
 [extra]
+hf_dataset = "https://huggingface.co/datasets/wheelofheaven/kojiki-woh"
+kaggle_dataset = "https://www.kaggle.com/datasets/zarazinsfuss/kojiki-woh"
+dataset_license = "CC0"
 same_as = ["https://www.wikidata.org/wiki/Q813031", "https://en.wikipedia.org/wiki/Kojiki"]
 translation_status = "partial"
 claim_type = "direct"

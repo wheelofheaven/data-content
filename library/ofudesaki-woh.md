@@ -6,6 +6,9 @@ template = "library-book.html"
 date = 2026-11-29
 
 [extra]
+hf_dataset = "https://huggingface.co/datasets/wheelofheaven/ofudesaki-woh"
+kaggle_dataset = "https://www.kaggle.com/datasets/zarazinsfuss/ofudesaki-woh"
+dataset_license = "CC0"
 same_as = ["https://www.wikidata.org/wiki/Q7079785", "https://en.wikipedia.org/wiki/Ofudesaki"]
 translation_status = "partial"
 claim_type = "direct"

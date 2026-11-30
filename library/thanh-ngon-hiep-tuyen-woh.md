@@ -6,6 +6,9 @@ template = "library-book.html"
 date = 2026-07-02
 
 [extra]
+hf_dataset = "https://huggingface.co/datasets/wheelofheaven/thanh-ngon-hiep-tuyen-woh"
+kaggle_dataset = "https://www.kaggle.com/datasets/zarazinsfuss/thanh-ngon-hiep-tuyen-woh"
+dataset_license = "CC0"
 translation_status = "partial"
 claim_type = "direct"
 source_family = "caodai"

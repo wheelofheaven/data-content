@@ -6,6 +6,9 @@ template = "library-book.html"
 date = 2026-11-29
 
 [extra]
+hf_dataset = "https://huggingface.co/datasets/wheelofheaven/donggyeong-daejeon-woh"
+kaggle_dataset = "https://www.kaggle.com/datasets/zarazinsfuss/donggyeong-daejeon-woh"
+dataset_license = "CC0"
 same_as = ["https://www.wikidata.org/wiki/Q16181858", "https://ko.wikipedia.org/wiki/%EB%8F%99%EA%B2%BD%EB%8C%80%EC%A0%84"]
 translation_status = "partial"
 claim_type = "direct"

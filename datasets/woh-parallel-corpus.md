@@ -1,20 +1,20 @@
 +++
 title = "Wheel of Heaven Parallel Corpus"
-description = "10,917 verse-aligned rows across 48 ancient texts — Hebrew, Greek, Ge'ez, Coptic, Akkadian, Ugaritic, Avestan — beside new English translations. Free download."
+description = "11,386 verse-aligned rows across 56 texts — Hebrew, Greek, Ge'ez, Akkadian, Classical Chinese, Japanese, Prakrit — beside new English translations. Free."
 template = "dataset-page.html"
 
 [extra]
 dataset_name = "Wheel of Heaven Parallel Corpus"
-dataset_version = "1.0"
+dataset_version = "1.1"
 license = "CC-BY-SA-4.0"
 license_url = "https://creativecommons.org/licenses/by-sa/4.0/"
-updated = "2026-11-26"
-keywords = ["parallel corpus", "ancient languages dataset", "biblical Hebrew parallel text", "Koine Greek", "Ge'ez", "Coptic", "Akkadian", "cuneiform", "Ugaritic", "Avestan", "machine translation", "transliteration", "religious texts dataset", "Hugging Face", "open data"]
+updated = "2026-11-30"
+keywords = ["parallel corpus", "ancient languages dataset", "biblical Hebrew parallel text", "Koine Greek", "Ge'ez", "Coptic", "Akkadian", "cuneiform", "Ugaritic", "Avestan", "Classical Chinese", "Japanese", "Prakrit", "machine translation", "transliteration", "religious texts dataset", "Hugging Face", "open data"]
 
 stats = [
-    { label = "Rows", value = "10,917" },
-    { label = "Books", value = "48" },
-    { label = "Source languages", value = "9" },
+    { label = "Rows", value = "11,386" },
+    { label = "Books", value = "56" },
+    { label = "Source languages", value = "13" },
     { label = "License", value = "CC BY-SA 4.0" },
 ]
 
@@ -23,12 +23,12 @@ downloads = [
     { label = "Kaggle", url = "https://www.kaggle.com/datasets/zarazinsfuss/woh-parallel-corpus", format = "application/jsonl", note = "The same files as a single Kaggle download." },
 ]
 
-citation_text = "Zinsfuss, Zara. Wheel of Heaven Parallel Corpus, version 1.0. Wheel of Heaven, 2026. CC BY-SA 4.0. https://www.wheelofheaven.world/datasets/woh-parallel-corpus/"
+citation_text = "Zinsfuss, Zara. Wheel of Heaven Parallel Corpus, version 1.1. Wheel of Heaven, 2026. CC BY-SA 4.0. https://www.wheelofheaven.world/datasets/woh-parallel-corpus/"
 citation_bibtex = '''@misc{woh-parallel-corpus,
   title  = {Wheel of Heaven Parallel Corpus},
   author = {Zinsfuss, Zara},
   year   = {2026},
-  note   = {Version 1.0; CC BY-SA 4.0, per-row source licences},
+  note   = {Version 1.1; CC BY-SA 4.0, per-row source licences},
   url    = {https://www.wheelofheaven.world/datasets/woh-parallel-corpus/}
 }'''
 +++
@@ -40,7 +40,12 @@ program has translated, the Greek New Testament books, 1 Enoch and Jubilees
 from their Aramaic, Hebrew, Greek and Geʿez witnesses, the Gospel of Thomas in
 Coptic, the Vendidad in Avestan, the Theogony, Tobit and the Wisdom of Solomon
 in Greek, and the Mesopotamian and Ugaritic texts (Atrahasis, Adapa,
-Gilgamesh XI, the Baal Cycle, the Sumerian poems and the King List).
+Gilgamesh XI, the Baal Cycle, the Sumerian poems and the King List). Since
+version 1.1 it also holds texts from beyond the Near East: the Chinese
+Manichaean Hymnscroll, Tenrikyō's Ofudesaki, the Kojiki, the Jain Kalpa
+Sūtra in Prakrit, the Korean Podeok-mun and Samguk yusa in Classical Chinese,
+'Abdu'l-Bahá's Tablet of the Universe in Arabic and the Caodai Thánh Ngôn
+Hiệp Tuyển in Vietnamese.
 
 ## What each row holds
 

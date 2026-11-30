@@ -6,6 +6,9 @@ template = "library-book.html"
 date = 2026-11-29
 
 [extra]
+hf_dataset = "https://huggingface.co/datasets/wheelofheaven/manichaean-hymnscroll-woh"
+kaggle_dataset = "https://www.kaggle.com/datasets/zarazinsfuss/manichaean-hymnscroll-woh"
+dataset_license = "CC0"
 same_as = ["https://www.wikidata.org/wiki/Q59775689", "https://en.wikipedia.org/wiki/Xiabuzan"]
 translation_status = "partial"
 claim_type = "direct"
