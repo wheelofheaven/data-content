@@ -1,6 +1,6 @@
 +++
 title = "Christentum"
-description = "Das Neue Testament und die christliche Tradition, gelesen durch die Darstellung des Kanons, in der Jesus ein Gesandter ist."
+description = "Das Neue Testament und die christliche Tradition, gelesen neben der Darstellung der Botschaften, in der Jesus ein Gesandter ist."
 template = "topic-page.html"
 weight = 28
 

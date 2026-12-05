@@ -1,6 +1,6 @@
 +++
 title = "Das Rad dreht sich weiter"
-description = "Das Schlusskapitel — Synthese des Zwölf-Zeitalter-Zyklus, die raëlianische Quelle als Deutungslinse, der Synkretismus der Weltreligionen, die fraktale Kosmologie der Unendlichkeit, die vier moralischen Ebenen, epistemische Demut und Hoffnung ohne Garantien."
+description = "Das Schlusskapitel — Synthese des Zwölf-Zeitalter-Zyklus, die raëlianische Quelle als Arbeitslinse der Reihe und ihre Grenzen, der Synkretismus der Weltreligionen, die fraktale Kosmologie der Unendlichkeit, die vier moralischen Ebenen, epistemische Demut und Hoffnung ohne Garantien."
 template = "timeline-page.html"
 toc = true
 weight = 270

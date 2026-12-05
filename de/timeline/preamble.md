@@ -1,6 +1,6 @@
 +++
 title = "Einleitung"
-description = "Die Einleitung führt eine spekulative Erzählung über eine fortschrittliche außerirdische Zivilisation ein, die Elohim, die sich auf genetische Experimente und interstellare Erkundung einlassen. Sie zieht Parallelen zur „Jurassic Park“-Reihe und vertieft sich in die hypothetischen Ereignisse, die zur Ankunft der Elohim auf der Erde führten, vor dem Hintergrund des Zeitalters des Steinbocks, vor 21.810 Jahren. Diese Geschichte verbindet Elemente der Science-Fiction mit Mythologie und erforscht Themen wie wissenschaftliche Hybris und die Folgen der Gentechnik."
+description = "Eine einleitende Ouvertüre: Die Erzählung von Schöpfern, einem umstrittenen Rat und erschaffenem Leben kehrt in alten Überlieferungen wieder. Dieses Kapitel liest sie mit dem raëlianischen Bericht als Arbeitslinse, versuchsweise und im Vergleich mit den Alternativen."
 weight = 200
 template = "timeline-page.html"
 

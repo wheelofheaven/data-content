@@ -1,6 +1,6 @@
 +++
 title = "La Roue continue de tourner"
-description = "Le chapitre de clôture — synthèse du cycle des douze ères, la source raëlienne comme lentille interprétative, syncrétisme des religions du monde, cosmologie fractale de l'infini, les quatre niveaux moraux, humilité épistémique et espoir sans garanties."
+description = "Le chapitre de clôture — synthèse du cycle des douze ères, la source raëlienne comme lentille de travail de la série, et ses limites, syncrétisme des religions du monde, cosmologie fractale de l'infini, les quatre niveaux moraux, humilité épistémique et espoir sans garanties."
 template = "timeline-page.html"
 toc = true
 weight = 270

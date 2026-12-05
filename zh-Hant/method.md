@@ -9,7 +9,7 @@ editorial_pass = "2026-12"
 summary = "獨立研究地球生命由類人母文明設計的假說及人類未來的可能性，公開原始資料、證據和方法，讓讀者檢驗、質疑並繼續研究。"
 cta_title = "開始閱讀語料庫"
 cta_text = "一套方法的價值，僅在於它所產出的閱讀。十二個主章逐一時代地行走完整的弧線。"
-cta_url = "/timeline/"
+cta_url = "/zh-Hant/timeline/"
 cta_label = "開啟時間線"
 +++
 

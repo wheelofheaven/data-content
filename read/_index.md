@@ -22,11 +22,10 @@ lede = "Explore ancient texts through the Wheel of Heaven hypothesis. Follow the
 
 Wheel of Heaven is a long reading of an old story — the story that ancient
 texts from many traditions tell about where humanity came from, who made
-it, and why. The reading takes the [Raëlian source material](/library/)
-as its primary interpretive lens: that the [Elohim](/wiki/elohim/) of
+it, and why. The reading tests the hypothesis that the [Raëlian source material](/library/) states most fully: that the [Elohim](/wiki/elohim/) of
 Genesis were not a deity but a team — a small advanced *human*
 civilization, capable of designing life and operating across interstellar
-distances. Around that lens, the project assembles biblical, Mesopotamian,
+distances. Alongside that source, the project assembles biblical, Mesopotamian,
 Vedic, Mesoamerican, and other material, and organizes it on the only
 clock long enough to hold it — the [precession of the
 equinoxes](/wiki/precession/), the slow 26,000-year wobble of Earth's
@@ -37,16 +36,9 @@ check the work.
 
 ## How to Read This {#how-to-read}
 
-The site reads the comparative material *through* the Raëlian frame, not as
-a neutral arbitrator. Within that frame, claims about the canon are stated
-directly. Comparative claims across traditions stay hedged — Mormonism,
-Bahá'í, Caodaism, and the rest are read in dialogue, not flattened into
-"the same story." Scientific and historical claims stay measured. Critical
-material is presented in its own voice.
+The author, Zara Zinsfuss, is a Raëlian and finds the evidence persuasive; the site says so rather than claiming neutrality. Neither his conviction nor the Messages decide what the sources mean. What a source reports is stated as its report; the project's own framework propositions are marked as revisable hypotheses. Comparative claims across traditions stay hedged — Mormonism, Bahá'í, Caodaism, and the rest are read in dialogue, not flattened into "the same story." Scientific and historical claims stay measured. Critical material is presented in its own voice.
 
-Every page carries a small badge labeling its main claim as **direct**, **framework**,
-**inferred**, or **speculative** — honesty about what kind of statement
-you are reading.
+Load-bearing sentences carry a small label marking them as **direct**, **framework**, **inferred**, or **speculative** — honesty about what kind of statement you are reading. Tap the dot beside a labelled sentence to see what the label means.
 
 The goal is clarity, not certainty. If the evidence shifts, the reading
 shifts.

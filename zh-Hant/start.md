@@ -9,7 +9,7 @@ editorial_pass = "2026-05"
 summary = "十分鐘，五個步驟：本專案提出什麼、由誰提出；如何分辨資料與詮釋；細讀《創世記》的一節經文；對這一閱讀最有力的反對意見；以及接下來可以往哪裡去。"
 cta_title = "繼續閱讀"
 cta_text = "時間線逐一時代地講述整個故事，從摩羯時代的抵達直到當下。"
-cta_url = "/timeline/"
+cta_url = "/zh-Hant/timeline/"
 cta_label = "開啟時間線"
 +++
 

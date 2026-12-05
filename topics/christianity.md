@@ -1,6 +1,6 @@
 +++
 title = "Christianity"
-description = "The New Testament and the Christian tradition, read through the canon's account of Jesus as a messenger."
+description = "The New Testament and the Christian tradition, read alongside the Messages' account of Jesus as a messenger."
 template = "topic-page.html"
 weight = 28
 

@@ -13,7 +13,7 @@ editorial_pass = "2026-05"
 
 # Sala de prensa
 
-La Sala de prensa es donde leemos los **acontecimientos actuales** a través del corpus. Cada entrada — un *Despacho* — se ancla a algo que ha sucedido: un descubrimiento, un anuncio, un aniversario, un momento cultural. El enfoque es lo que el corpus hace de ello.
+La Sala de prensa es donde examinamos los **acontecimientos actuales** que atañen a la investigación. Cada entrada — un *Despacho* — se ancla a algo que ha sucedido: un descubrimiento, un anuncio, un aniversario, un momento cultural. El enfoque es la pregunta de investigación que el acontecimiento toca.
 
 ## Despachos frente a Explicaciones
 
