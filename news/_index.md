@@ -13,7 +13,7 @@ editorial_pass = "2026-05"
 
 # Newsroom
 
-The Newsroom is where we read **current events** through the canon. Each entry — a *Dispatch* — anchors to something that happened: a discovery, an announcement, an anniversary, a cultural moment. The angle is what the canon makes of it.
+The Newsroom is where we examine **current events** that bear on the investigation. Each entry — a *Dispatch* — anchors to something that happened: a discovery, an announcement, an anniversary, a cultural moment. The angle is the research question the event touches.
 
 ## Dispatches vs Explainers
 

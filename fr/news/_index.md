@@ -13,7 +13,7 @@ editorial_pass = "2026-05"
 
 # Salle de presse
 
-La salle de presse est l'endroit où nous lisons **l'actualité** à travers le corpus. Chaque entrée — une *Dépêche* — s'ancre à un fait : une découverte, une annonce, un anniversaire, un moment culturel. L'angle, c'est ce que le corpus en fait.
+La salle de presse est l'endroit où nous examinons **l'actualité** qui concerne l'enquête. Chaque entrée — une *Dépêche* — s'ancre à un fait : une découverte, une annonce, un anniversaire, un moment culturel. L'angle, c'est la question de recherche que l'événement touche.
 
 ## Dépêches vs Explainers
 

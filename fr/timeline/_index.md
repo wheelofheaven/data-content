@@ -14,4 +14,4 @@ Le corpus lit l'histoire humaine à travers le cycle précessionnel — l'oscill
 
 La série s'ouvre avant le premier âge, dans *Au commencement*, avec la rupture politique sur le monde d'origine qui a envoyé les exilés vers la Terre. Elle traverse les chapitres aux temps profonds d'intervention et de réintervention — Capricorne, Sagittaire, Scorpion, Balance, Vierge, Lion, Cancer, Gémeaux — jusqu'au registre historique du Taureau, du Bélier et des Poissons, et se clôt avec la transition verseauenne dans laquelle nous nous trouvons actuellement, ainsi qu'un chapitre de synthèse sur la roue elle-même.
 
-Chaque chapitre lit son propre âge à travers le prisme du canon — religion comparée, contexte scientifique et études critiques tous inclus — mais les affirmations du canon sont énoncées directement, sans nuances de précaution.
+Chaque chapitre lit son âge avec le récit raëlien comme lentille de travail, aux côtés de la religion comparée, du contexte scientifique et des études critiques. La narration suit ce récit sans en répéter l'attribution à chaque phrase ; elle reste une hypothèse mise à l'épreuve, non une condition pour utiliser les données.

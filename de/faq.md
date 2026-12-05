@@ -81,7 +81,7 @@ Wenn der Rahmen nach ehrlicher Auseinandersetzung die fortgesetzte Aufmerksamkei
 slug = "difference-from-raelism"
 question = "Worin unterscheidet sich das vom Raëlismus?"
 answer = """
-Wheel of Heaven nimmt das raëlianische Quellenmaterial — in erster Linie *Das Buch, das die Wahrheit sagt* (Claude Vorilhon, 1974) und die nachfolgenden Bände — als seine primäre interpretative Linse. In diesem Sinn steht das Projekt in der Tradition des Raëlismus.
+Wheel of Heaven untersucht eine Hypothese, die der Raëlismus am vollständigsten formuliert: dass eine menschenähnliche Ursprungszivilisation das Leben auf der Erde geschaffen hat. Das raëlianische Quellenmaterial — in erster Linie *Das Buch, das die Wahrheit sagt* (Claude Vorilhon, 1974) und die nachfolgenden Bände — ist eine bedeutende Quelle und ein Ausgangspunkt für Hypothesen, und das Projekt liest es genau. Es entscheidet nicht über die Ergebnisse des Projekts; Methoden, Texte und Daten sollen auch dann nutzbar bleiben, wenn es sich als unzuverlässig erweist.
 
 Aber das Projekt ist keine Publikation der raëlianischen Bewegung. Das Korpus reicht erheblich über die übliche raëlianische Selbstdarstellung hinaus: der Präzessionsrahmen, die Integration mit kulturübergreifender Mythologie, die technischen Lesarten bestimmter biblischer Passagen, die politisch-strukturelle Rekonstruktion der Allianz, die Auseinandersetzung mit zeitgenössischer Genomik und Astrobiologie — nichts davon gehört zu den Merkmalen institutioneller raëlianischer Materialien. Das Projekt ist nicht von der raëlianischen Bewegung unterstützt und wird es möglicherweise nie sein. Wo das Korpus von der üblichen raëlianischen Artikulation abweicht, tut es dies mit ausdrücklichen Gründen.
 

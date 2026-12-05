@@ -1,6 +1,6 @@
 +++
 title = "Preámbulo"
-description = "El Preámbulo introduce una narrativa especulativa sobre una avanzada civilización extraterrestre, los Elohim, que se embarcan en la experimentación genética y la exploración interestelar. Trazando paralelismos con la saga «Jurassic Park», profundiza en los hipotéticos acontecimientos que condujeron a la llegada de los Elohim a la Tierra, en el contexto de la Era de Capricornio, hace 21.810 años. Esta historia mezcla elementos de ciencia ficción con la mitología, explorando temas de soberbia científica y las ramificaciones de la ingeniería genética."
+description = "Una obertura: el relato de unos creadores, un consejo dividido y una vida diseñada reaparece en tradiciones antiguas. Este capítulo lo lee con el relato raeliano como lente de trabajo, sostenida a modo de prueba y contrastada con las alternativas."
 weight = 200
 template = "timeline-page.html"
 
