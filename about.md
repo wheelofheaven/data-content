@@ -1,17 +1,17 @@
 +++
 title = "About"
-description = "Wheel of Heaven is a long working-out of one specific reading of the ancient creation traditions, conducted across many years and now opened to public engagement. Here is what the project is, who is behind it, and how it is built."
+description = "Independent research into engineered life, a human-like parent civilization and humanity's possible future, with open sources, evidence and methods."
 template = "about.html"
 aliases = ["/intro/community/", "/our-vision/"]
 
 [extra]
 core_claim_ids = ["woh-claim-0001"]
-core_versions = { woh-claim-0001 = "0.2.2" }
+core_versions = { woh-claim-0001 = "1.0.0" }
 claim_type = "direct"
-editorial_pass = "2026-05"
-summary = "Wheel of Heaven is a long working-out of one specific reading of the ancient creation traditions, conducted across many years and now opened to public engagement."
+editorial_pass = "2026-12"
+summary = "Independent research into engineered life, a human-like parent civilization and humanity's possible future, with open sources, evidence and methods."
 
-# The four commitments — rendered as a labeled block by the template.
+# The five commitments — rendered as a labeled block by the template.
 [[extra.commitments]]
 slug = "free"
 title = "The work should be free to read and free to check"
@@ -20,7 +20,7 @@ body = "Every page of the corpus, every primary source it reads, and every piece
 [[extra.commitments]]
 slug = "hypothesis"
 title = "A working hypothesis, not a creed"
-body = "The project's central reading — that the Elohim were a civilization — is held as a hypothesis to be tried, not a doctrine to be defended. Every page carries a small badge labeling its main claim as direct, framework, inferred, or speculative. Where the evidence shifts, the reading shifts."
+body = "Key assertions are labelled where they occur. The labels distinguish a source report or established fact, a framework premise, an interpretation and a synthesis; they do not measure the strength of evidence. The methods, sources and data must remain useful even if Raëlism or a contact report proves unreliable. Claims that lose support must be reconsidered. Independence does not guarantee that the hypothesis survives a failed test; it makes that test possible without requiring a religious commitment."
 
 [[extra.commitments]]
 slug = "sources"
@@ -38,23 +38,19 @@ title = "Useful to a reader who disagrees"
 body = "A reader can reject the historical hypothesis and still use the work: the located parallel passages, the translation choices with their originals, the edition comparisons, the open datasets. Whether two texts resemble each other and why they do are separate questions, and the corpus keeps them separate."
 +++
 
-## A long reading
+## An independent investigation
 
-Wheel of Heaven is an independent comparative study of the world's creation traditions, written from an explicitly Raëlian reading. {% claim(type="framework", id="woh-claim-0001") %}Its working hypothesis is that the beings the Hebrew Bible calls *Elohim* — a word plural in form, though usually construed with singular verbs — were a small advanced human civilization from elsewhere who came here, prepared the planet, designed life on Earth, and left a record in the religious texts.{% end %}
+Wheel of Heaven independently investigates the hypothesis that life on Earth, including humanity, was engineered by a technologically advanced, human-like parent civilization. The investigation asks whether that civilization helped originate religions, prophetic traditions and mythology, still exists, and evaluates humanity's readiness to receive its scientific and technological inheritance. These are connected propositions with separate evidential burdens.
 
-The reading runs across twelve ages of the precessional cycle, from the project's beginning approximately twenty-two thousand years ago, through the long sequence of design and intervention recorded in the religious traditions, and into the present age of disclosure that the corpus argues we are now inside. The corpus's [twelve main chapters](/timeline/) walk this arc in sequence.
+Zara Zinsfuss, the project's founder and author, is a Raëlian because he finds the evidence persuasive. He regards Raëlism as the most prominent exponent of this account. The Raëlian Messages are a major source and a source of hypotheses; the author's conviction and the authority claimed by a text do not decide research conclusions. Wheel of Heaven speaks independently of the Raëlian Movement. Here, canon identifies the dictated Messages as a bounded textual corpus, not an authority over historical or scientific findings.
 
-The framework draws on the Raëlian source material — primarily *The Book Which Tells the Truth* (Claude Vorilhon, 1974) — as its primary interpretive lens. Around that lens it assembles biblical, Mesopotamian, Vedic, Mesoamerican, and other comparative material, organized along the ~25,920-year [precession of the equinoxes](/wiki/precession/). The project also draws on the precessional-mythology research of Giorgio de Santillana and Hertha von Dechend (*Hamlet's Mill*, 1969) and the biblical reinterpretations of Jean Sendy (1968–1972).
+The programme also examines possible futures of abundance and wealth, AI, robotics, life engineering, and interplanetary and interstellar exploration. Present technical achievements, possible developments and a proposed inheritance from the parent civilization are different questions. Each needs its own argument and evidence.
 
-## What the project is not
+## An independent, reusable framework
 
-The project is **not a Raëlian movement publication**. It is authored by a Raëlian, but the corpus extends substantially beyond standard Raëlian self-presentation, and contains interpretive moves the movement has not formally endorsed and may never formally endorse.
+The methods, sources and data must remain useful even if Raëlism or a contact report proves unreliable. Claims that lose support must be reconsidered. Independence does not guarantee that the hypothesis survives a failed test; it makes that test possible without requiring a religious commitment.
 
-It is **not generic ancient-astronaut content**. The project shares that tradition's foundational claim but uses a specific, source-disciplined framework that distinguishes it from the broader literature.
-
-It is **not religious devotional material**. The corpus reads religious texts as historical testimony of an advanced civilization's documented work, not as objects of worship. It does not ask for belief, has no devotional practices, and offers no spiritual authority.
-
-It is **not a finished synthesis**. The site is in active development. Pages are revised. The reading is provisional.
+The aim is a common, open framework that readers can inspect, challenge, reproduce and build on: located passages, explicit translation choices, evidence maps, alternative explanations and reusable datasets. Readers and collaborators need not share the author's convictions. The author's position is disclosed so that the reasoning can be judged on its own support.
 
 ## Who is behind it
 

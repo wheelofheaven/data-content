@@ -1,13 +1,13 @@
 +++
 title = "À propos"
-description = "Wheel of Heaven est l'élaboration patiente d'une lecture spécifique des traditions de création anciennes, menée pendant de nombreuses années et désormais ouverte à l'engagement public."
+description = "Une recherche indépendante sur la vie conçue, une civilisation mère semblable à l'humanité et nos futurs possibles, avec des sources et méthodes ouvertes."
 template = "about.html"
 aliases = ["/fr/intro/community/", "/fr/our-vision/"]
 
 [extra]
 claim_type = "direct"
-editorial_pass = "2026-05"
-summary = "Wheel of Heaven est l'élaboration patiente d'une lecture spécifique des traditions de création anciennes, menée pendant de nombreuses années et désormais ouverte à l'engagement public."
+editorial_pass = "2026-12"
+summary = "Une recherche indépendante sur la vie conçue, une civilisation mère semblable à l'humanité et nos futurs possibles, avec des sources et méthodes ouvertes."
 
 [[extra.commitments]]
 slug = "free"
@@ -17,7 +17,7 @@ body = "Chaque page du corpus, chaque source primaire qu'il lit, et chaque élé
 [[extra.commitments]]
 slug = "hypothesis"
 title = "Une hypothèse de travail, pas un credo"
-body = "La lecture centrale du projet — que les Elohim étaient une civilisation — est tenue comme une hypothèse à éprouver, non comme une doctrine à défendre. Chaque page porte un petit badge étiquetant son affirmation principale comme directe, de cadre, inférée ou spéculative. Là où la preuve change, la lecture change."
+body = "Les affirmations essentielles sont qualifiées là où elles apparaissent. Les indications distinguent récit d'une source ou fait établi, prémisse du cadre, interprétation et synthèse ; elles ne mesurent pas la force des preuves. Les méthodes, sources et données doivent rester utiles même si le Raëlisme ou un récit de contact se révèle peu fiable. Les affirmations qui perdent leur appui doivent être réexaminées. L'indépendance ne garantit pas qu'une hypothèse survive à un test défavorable ; elle permet ce test sans engagement religieux préalable."
 
 [[extra.commitments]]
 slug = "sources"
@@ -35,23 +35,19 @@ title = "Utile au lecteur qui n'est pas d'accord"
 body = "Un lecteur peut rejeter l'hypothèse historique et se servir malgré tout du travail : les passages parallèles localisés, les choix de traduction avec leurs originaux, les comparaisons d'éditions, les jeux de données ouverts. Que deux textes se ressemblent et pourquoi ils se ressemblent sont deux questions distinctes, et le corpus les garde distinctes."
 +++
 
-## Une longue lecture
+## Une enquête indépendante
 
-Wheel of Heaven est une étude comparative indépendante des traditions de création du monde, écrite depuis une lecture explicitement raëlienne. {% claim(type="framework", id="woh-claim-0001") %}Son hypothèse de travail est que les êtres que la Bible hébraïque appelle *Elohim* — un mot pluriel par la forme, mais généralement construit avec des verbes au singulier — étaient une petite civilisation humaine avancée venue d'ailleurs, qui est venue ici, a préparé la planète, conçu la vie sur Terre, et laissé un témoignage dans les textes religieux.{% end %}
+Wheel of Heaven étudie de manière indépendante l'hypothèse selon laquelle la vie sur Terre, y compris l'humanité, aurait été conçue par une civilisation mère technologiquement avancée et semblable à l'être humain. L'enquête examine si cette civilisation a participé aux origines des religions, des traditions prophétiques et de la mythologie, existe toujours et évalue la capacité de l'humanité à recevoir son héritage scientifique et technologique. Ces propositions sont liées, mais chacune demande ses propres éléments de preuve.
 
-La lecture parcourt douze âges du cycle précessionnel, depuis le commencement du projet il y a environ vingt-deux mille ans, à travers la longue séquence de conception et d'intervention consignée dans les traditions religieuses, jusqu'à l'âge présent de divulgation que le corpus soutient que nous habitons. Les [douze chapitres principaux](/fr/timeline/) du corpus parcourent cet arc en séquence.
+Zara Zinsfuss, fondateur et auteur du projet, est raëlien parce qu'il juge les éléments disponibles convaincants. Il considère le Raëlisme comme le principal représentant de cette explication. Les Messages raëliens constituent une source majeure et inspirent des hypothèses ; la conviction de l'auteur et l'autorité revendiquée par un texte ne déterminent pas les conclusions de la recherche. Wheel of Heaven s'exprime indépendamment du Mouvement Raëlien. Le canon désigne ici les Messages dictés comme corpus délimité, sans autorité sur les conclusions historiques ou scientifiques.
 
-Le cadre s'appuie sur le matériau-source raëlien — principalement *Le Livre qui dit la vérité* (Claude Vorilhon, 1974) — comme lentille interprétative primaire. Autour de cette lentille, il assemble des matériaux comparatifs bibliques, mésopotamiens, védiques, mésoaméricains et autres, organisés selon la [précession des équinoxes](/fr/wiki/precession/) sur ~25 920 ans. Le projet s'appuie également sur les recherches de mythologie précessionnelle de Giorgio de Santillana et Hertha von Dechend (*Hamlet's Mill*, 1969) et sur les réinterprétations bibliques de Jean Sendy (1968–1972).
+Le programme examine aussi des futurs possibles d'abondance et de richesse, d'IA, de robotique, d'ingénierie du vivant et d'exploration interplanétaire et interstellaire. Les réalisations techniques présentes, les développements possibles et un éventuel héritage de la civilisation mère constituent des questions distinctes. Chacune exige ses propres arguments et éléments de preuve.
 
-## Ce que le projet n'est pas
+## Un cadre indépendant et réutilisable
 
-Le projet n'est **pas une publication du mouvement raëlien**. Il est rédigé par un raëlien, mais le corpus s'étend substantiellement au-delà de la présentation institutionnelle standard du raëlisme, et contient des choix interprétatifs que le mouvement n'a pas formellement endossés et pourrait ne jamais formellement endosser.
+Les méthodes, sources et données doivent rester utiles même si le Raëlisme ou un récit de contact se révèle peu fiable. Les affirmations qui perdent leur appui doivent être réexaminées. L'indépendance ne garantit pas qu'une hypothèse survive à un test défavorable ; elle permet ce test sans engagement religieux préalable.
 
-Ce n'est **pas du contenu générique d'astronautes anciens**. Le projet partage l'affirmation fondatrice de cette tradition mais utilise un cadre spécifique, discipliné par les sources, qui le distingue de la littérature plus large.
-
-Ce n'est **pas un matériau religieux dévotionnel**. Le corpus lit les textes religieux comme témoignages historiques du travail documenté d'une civilisation avancée, non comme objets de culte. Il ne demande pas la croyance, n'a pas de pratiques dévotionnelles, et n'offre aucune autorité spirituelle.
-
-Ce n'est **pas une synthèse achevée**. Le site est en développement actif. Les pages sont révisées. La lecture est provisoire.
+L'objectif est un cadre commun et ouvert que les lecteurs peuvent examiner, contester, reproduire et développer : passages localisés, choix de traduction explicites, cartes des éléments de preuve, explications concurrentes et jeux de données réutilisables. Lecteurs et collaborateurs n'ont pas à partager les convictions de l'auteur. Sa position est déclarée pour que le raisonnement puisse être jugé sur ses propres appuis.
 
 ## Qui est derrière
 
