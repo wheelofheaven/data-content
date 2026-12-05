@@ -15,15 +15,15 @@ lede = "Explore textos antiguos desde la hipótesis de Wheel of Heaven: siga la 
 
 Wheel of Heaven es una lectura prolongada de una historia antigua: la
 historia que los textos antiguos de muchas tradiciones cuentan sobre de
-dónde vino la humanidad, quién la hizo y por qué. La lectura pone a prueba la hipótesis que el [material fuente raeliano](/library/) formula de manera más completa: que los [Elohim](/wiki/elohim/) del Génesis no eran una
+dónde vino la humanidad, quién la hizo y por qué. La lectura pone a prueba la hipótesis que el [material fuente raeliano](/es/library/) formula de manera más completa: que los [Elohim](/es/wiki/elohim/) del Génesis no eran una
 deidad sino un equipo —una pequeña civilización *humana* avanzada,
 capaz de diseñar vida y de operar a través de distancias
 interestelares—. Junto a esa fuente, el proyecto reúne material
 bíblico, mesopotámico, védico, mesoamericano y de otras tradiciones, y
 lo organiza sobre el único reloj lo bastante largo para sostenerlo: la
-[precesión de los equinoccios](/wiki/precession/), el lento bamboleo
+[precesión de los equinoccios](/es/wiki/precession/), el lento bamboleo
 de 26 000 años del eje terrestre que convierte el cielo nocturno en un
-calendario de [edades](/wiki/world-age/).
+calendario de [edades](/es/wiki/world-age/).
 
 Es una hipótesis de trabajo, no un credo. El sitio está construido para
 que puedas verificar el trabajo.

@@ -15,14 +15,14 @@ lede = "Explorez les textes anciens à travers l’hypothèse de Wheel of Heaven
 
 Wheel of Heaven est une longue lecture d'une vieille histoire — l'histoire
 que les textes anciens de nombreuses traditions racontent sur l'origine de
-l'humanité, sur ceux qui l'ont faite, et sur le pourquoi. La lecture met à l'épreuve l'hypothèse que le [matériau source raëlien](/library/) formule le plus complètement : les [Elohim](/wiki/elohim/) de la Genèse n'étaient pas une
+l'humanité, sur ceux qui l'ont faite, et sur le pourquoi. La lecture met à l'épreuve l'hypothèse que le [matériau source raëlien](/fr/library/) formule le plus complètement : les [Elohim](/fr/wiki/elohim/) de la Genèse n'étaient pas une
 divinité mais une équipe — une petite civilisation *humaine* avancée,
 capable de concevoir la vie et d'opérer à travers des distances
 interstellaires. À côté de cette source, le projet rassemble du matériau
 biblique, mésopotamien, védique, mésoaméricain et autre, et l'organise sur
 la seule horloge assez longue pour le contenir — la [précession des
-équinoxes](/wiki/precession/), le lent vacillement de 26 000 ans de l'axe
-terrestre qui transforme le ciel nocturne en un calendrier d'[âges](/wiki/world-age/).
+équinoxes](/fr/wiki/precession/), le lent vacillement de 26 000 ans de l'axe
+terrestre qui transforme le ciel nocturne en un calendrier d'[âges](/fr/wiki/world-age/).
 
 C'est une hypothèse de travail, pas un credo. Le site est construit pour
 que vous puissiez vérifier le travail.

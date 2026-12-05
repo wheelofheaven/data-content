@@ -14,7 +14,7 @@ event_date = 2026-07-01
 event_type = "announcement"
 claim_type = "inferred"
 editorial_pass = "2026-05"
-summary = "Am 1. Juli 2026 stellte ein Team der University of Minnesota SpudCell vor — eine synthetische Zelle, die vollständig aus nicht lebenden Komponenten zusammengesetzt ist und über mehrere Generationen hinweg wächst, ihr Genom kopiert und sich teilt. Es ist ein Machbarkeitsnachweis, kein eigenständiger Organismus: Sie kann ihre eigenen Proteine nicht herstellen und muss gefüttert werden. Durch den Kanon gelesen, steht sie genau an jener Schwelle, die Jahwe in Das Buch, das die Wahrheit sagt beschreibt, wo die Zivilisation der Elohim damit begann, „lebende Zellen in Reagenzgläsern“ zu erschaffen, auf einem wissenschaftlichen Niveau, „das mit dem vergleichbar ist, das Sie bald erreichen werden“."
+summary = "Am 1. Juli 2026 stellte ein Team der University of Minnesota SpudCell vor — eine synthetische Zelle, die vollständig aus nicht lebenden Komponenten zusammengesetzt ist und über mehrere Generationen hinweg wächst, ihr Genom kopiert und sich teilt. Es ist ein Machbarkeitsnachweis, kein eigenständiger Organismus: Sie kann ihre eigenen Proteine nicht herstellen und muss gefüttert werden. Sie steht nahe an jener Schwelle, die Jahwe in Das Buch, das die Wahrheit sagt beschreibt, wo die Zivilisation der Elohim damit begann, „lebende Zellen in Reagenzgläsern“ zu erschaffen, auf einem wissenschaftlichen Niveau, „das mit dem vergleichbar ist, das Sie bald erreichen werden“. Die Parallele zeigt Machbarkeit; sie kann nicht zeigen, wer das irdische Leben geschaffen hat."
 canon_links = [
     { title = "Das Buch, das die Wahrheit sagt", path = "/library/the-book-which-tells-the-truth/" },
     { title = "Elohim-Heimatwelt", path = "/wiki/elohim-home-planet/" },
@@ -70,10 +70,10 @@ bleibt.
 
 Durch die Wheel-of-Heaven-Brille gelesen, ist das Interessante nicht, dass eine
 Zelle gebaut wurde, sondern *wo auf dem Bogen* dieser Bau steht. In
-[Das Buch, das die Wahrheit sagt](/library/the-book-which-tells-the-truth/)
-eröffnet [Jahwe](/wiki/yahweh/) den Bericht über die Schöpfung mit einer
-Beschreibung, wie die Zivilisation der [Elohim](/wiki/elohim/) selbst begann — auf
-[ihrem fernen Planeten](/wiki/elohim-home-planet/), auf einem wissenschaftlichen
+[Das Buch, das die Wahrheit sagt](/de/library/the-book-which-tells-the-truth/)
+eröffnet [Jahwe](/de/wiki/yahweh/) den Bericht über die Schöpfung mit einer
+Beschreibung, wie die Zivilisation der [Elohim](/de/wiki/elohim/) selbst begann — auf
+[ihrem fernen Planeten](/de/wiki/elohim-home-planet/), auf einem wissenschaftlichen
 Niveau, das nach seinen Worten „das mit dem vergleichbar ist, das Sie bald
 erreichen werden“:
 
@@ -82,7 +82,7 @@ erreichen werden“:
 > Techniken und brachten es fertig, kleine, seltsame Tiere zu erschaffen…
 
 Der Kanon verortet das gesamte Programm der
-[gelenkten Schöpfung](/wiki/intelligent-design/) — jenes, das in der raëlianischen
+[gelenkten Schöpfung](/de/wiki/intelligent-design/) — jenes, das in der raëlianischen
 Lesart schließlich die Erde erreicht — genau an dieser Startlinie: synthetische
 lebende Zellen, in vitro zusammengesetzt, mit öffentlicher Begeisterung begrüßt,
 Schritt für Schritt verfeinert. SpudCell ist im buchstäblichsten Sinn, den der Text

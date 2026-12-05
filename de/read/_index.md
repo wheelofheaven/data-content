@@ -15,15 +15,15 @@ lede = "Entdecken Sie alte Texte aus der Perspektive der Wheel-of-Heaven-Hypothe
 
 Wheel of Heaven ist eine ausgedehnte Lektüre einer alten Geschichte — der
 Geschichte, die antike Texte aus vielen Traditionen darüber erzählen, woher
-die Menschheit kam, wer sie geschaffen hat und warum. Diese Lektüre prüft die Hypothese, die das [raëlianische Quellenmaterial](/library/) am vollständigsten formuliert: dass die [Elohim](/wiki/elohim/) der Genesis keine Gottheit waren,
+die Menschheit kam, wer sie geschaffen hat und warum. Diese Lektüre prüft die Hypothese, die das [raëlianische Quellenmaterial](/de/library/) am vollständigsten formuliert: dass die [Elohim](/de/wiki/elohim/) der Genesis keine Gottheit waren,
 sondern ein Team — eine kleine, fortgeschrittene *menschliche* Zivilisation,
 fähig, Leben zu entwerfen und über interstellare Distanzen hinweg zu
 operieren. Neben dieser Quelle versammelt das Projekt biblisches,
 mesopotamisches, vedisches, mesoamerikanisches und weiteres Material und
 ordnet es auf der einzigen Uhr an, die lang genug ist, um es zu fassen — der
-[Präzession der Tagundnachtgleichen](/wiki/precession/), dem langsamen
+[Präzession der Tagundnachtgleichen](/de/wiki/precession/), dem langsamen
 26.000-jährigen Taumeln der Erdachse, das den Nachthimmel in einen Kalender
-der [Zeitalter](/wiki/world-age/) verwandelt.
+der [Zeitalter](/de/wiki/world-age/) verwandelt.
 
 Dies ist eine Arbeitshypothese, kein Glaubensbekenntnis. Die Seite ist so
 gebaut, dass Sie die Arbeit überprüfen können.
