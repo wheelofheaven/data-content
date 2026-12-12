@@ -15,4 +15,4 @@ audioplay = true
 
 This page displays "Extraterrestrials Took Me to Their Planet" with interactive features for viewing the original French text alongside the published English translation.
 
-The book contains 3 chapters covering Raël's second encounter with the Elohim (July 31, 1975) and his subsequent visit to their planet.
+The book contains 3 chapters covering Raël's second encounter with the Elohim (October 7, 1975) and his visit to their planet.
