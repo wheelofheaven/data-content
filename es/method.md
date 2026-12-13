@@ -1,12 +1,12 @@
 +++
 title = "El método"
-description = "Cómo lee Wheel of Heaven: una hipótesis de trabajo, contrastada con fuentes primarias nombradas, con cada afirmación marcada según lo que es. La lente, la disciplina y lo que el proyecto busca lograr."
+description = "Investigación independiente sobre vida diseñada, una civilización progenitora de aspecto humano y nuestro posible futuro, con fuentes y métodos abiertos."
 template = "info-page.html"
 
 [extra]
 claim_type = "direct"
-editorial_pass = "2026-05"
-summary = "Wheel of Heaven lee las tradiciones antiguas de creación a través de una sola hipótesis de trabajo, puesta a prueba frente a las fuentes primarias, con cada afirmación marcada como directa, de marco, inferida o especulativa. Esta página expone el método en su totalidad."
+editorial_pass = "2026-12"
+summary = "Investigación independiente sobre vida diseñada, una civilización progenitora de aspecto humano y nuestro posible futuro, con fuentes y métodos abiertos."
 cta_title = "Empieza a leer el corpus"
 cta_text = "Un método vale solo tanto como la lectura que produce. Los doce capítulos principales recorren el arco completo, edad por edad."
 cta_url = "/timeline/"
@@ -15,25 +15,15 @@ cta_label = "Abrir la cronología"
 
 ## Una hipótesis, leída de cerca
 
-Wheel of Heaven es una única lectura sostenida de las tradiciones de creación del mundo antiguo, mantenida unida por una sola hipótesis de trabajo: {% claim(type="framework", id="woh-claim-0001") %}que los seres que la Biblia hebrea llama [*Elohim*](/es/wiki/elohim/) — un sustantivo de forma plural que la traducción ha aplanado durante mucho tiempo en el singular «Dios» — eran una pequeña civilización humana tecnológicamente avanzada de otro lugar, que vino a la Tierra, la preparó, diseñó aquí la vida y dejó un testimonio del trabajo en los textos religiosos.{% end %}
+Wheel of Heaven investiga de forma independiente la hipótesis de que la vida en la Tierra, incluida la humanidad, fue diseñada por una civilización progenitora tecnológicamente avanzada y semejante a los seres humanos. La investigación pregunta si esa civilización intervino en los orígenes de religiones, tradiciones proféticas y mitología, sigue existiendo y evalúa si la humanidad está preparada para recibir su herencia científica y tecnológica. Son proposiciones relacionadas que requieren pruebas por separado.
 
-Esa oración es todo lo que el proyecto pide a un lector que considere. Todo lo demás — las doce edades, la mitología comparada, el detalle filológico, la cronología [precesional](/es/wiki/precession/) — es la elaboración de esa única hipótesis frente a la evidencia superviviente. El método es la disciplina que mantiene honesta esa elaboración: cómo se enmarca la lectura, de qué lee y cómo marca la diferencia entre lo que dice una fuente y lo que el proyecto infiere.
+## La hipótesis y sus fuentes
 
-## La lente
+Zara Zinsfuss, fundador y autor del proyecto, es raeliano porque considera convincentes las pruebas. Ve en el raelismo al principal exponente de esta explicación. Los Mensajes raelianos son una fuente importante y generan hipótesis; las convicciones del autor y la autoridad que un texto se atribuye no determinan los resultados de la investigación. Wheel of Heaven habla con independencia del Movimiento Raeliano. Aquí, canon identifica los Mensajes dictados como un corpus delimitado, sin autoridad sobre los resultados históricos o científicos.
 
-El proyecto lee a través de una lente interpretativa específica y no desde un no-lugar neutral. La lente es el material-fuente raëliano — principalmente [*El libro que dice la verdad*](/es/library/the-book-which-tells-the-truth/) (Claude Vorilhon, 1974) — que el corpus trata como su canon fundacional. En torno a ese canon reúne material bíblico, mesopotámico, védico, mesoamericano y de otro tipo, leído en diálogo con él.
+## Un marco independiente y reutilizable
 
-Leer a través de una lente es una postura, no una licencia. El registro se mantiene erudito en todo momento: se citan las fuentes, se nombran las elecciones de traducción, y las diferencias irreducibles entre tradiciones se preservan en lugar de disolverse. Lo que la lente cambia es que el proyecto no finge ser neutral respecto a su propia hipótesis. Enuncia la lectura con claridad y luego la somete a la evidencia — el mismo gesto que hace cualquier marco interpretativo cuando es honesto sobre serlo.
-
-La lente tampoco es la afirmación de que toda tradición dice en secreto lo mismo. Un motivo compartido no es prueba de origen común, y un paralelo no es una identidad. Las fuentes mesopotámicas, bíblicas, védicas y raëlianas se leen unas junto a otras con sus desacuerdos intactos; allí donde divergen, la divergencia es parte del registro, no un inconveniente que deba suavizarse.
-
-## Una hipótesis de trabajo, no un credo
-
-La lectura central se sostiene como una hipótesis para poner a prueba, no como una doctrina para defender. Este es el compromiso portante de todo el método, y tiene consecuencias.
-
-Significa que la lectura es provisional. Las páginas se revisan, el marco todavía se está elaborando en público, y allí donde la evidencia cambia, la lectura cambia con ella. Significa que el proyecto no tiene interés en que sobreviva ninguna afirmación en particular — solo en que las afirmaciones que sobrevivan sean aquellas que la evidencia realmente sostiene. Y significa que el desacuerdo se trata como participación y no como amenaza. El corpus se ofrece a lectores dispuestos a probar el marco honestamente frente a las fuentes, dondequiera que esa prueba acabe por dejarlos.
-
-Un credo pide asentimiento; una hipótesis pide ser puesta a prueba. El método está construido para ser puesto a prueba.
+Los métodos, las fuentes y los datos deben seguir siendo útiles aunque el raelismo o un relato de contacto resulten poco fiables. Las afirmaciones que pierdan su respaldo deben reconsiderarse. La independencia no garantiza que una hipótesis sobreviva a una prueba desfavorable; permite realizarla sin exigir un compromiso religioso.
 
 ## Qué cambiaría la lectura
 
@@ -45,26 +35,21 @@ Las condiciones difieren según el tipo de afirmación.
 Una lectura filológica se revisa cuando el texto resulta decir otra cosa: un testimonio manuscrito mejor, una construcción paralela en otro lugar del hebreo, una gramática que explica el pasaje de forma más sencilla.
 Una lectura comparativa se revisa cuando dos tradiciones resultan compartir una fuente que el proyecto trataba como independiente.
 Una fecha se revisa cuando su anclaje se desplaza.
-Las premisas del marco, las afirmaciones etiquetadas como *marco*, son las del propio canon; el proyecto las enuncia directamente y lo dice, sin pretender que la filología las demuestre.
 
-## Cada afirmación está marcada
+## Afirmaciones etiquetadas en su contexto
 
-El instrumento más concreto del método es la pequeña insignia cerca del comienzo de casi toda página, que etiqueta la afirmación principal de esa página como uno de cuatro tipos:
+Las afirmaciones esenciales se etiquetan donde aparecen. Las etiquetas distinguen relato de una fuente o hecho establecido, premisa del marco, interpretación y síntesis; no miden la fuerza de las pruebas.
 
 - {{ claim_badge(type="direct") }} — la afirmación es explícita en una fuente primaria e incontrovertida en términos convencionales: un hecho textual, un hecho astronómico, una descripción llana del propio método del proyecto.
-- {{ claim_badge(type="framework") }} — la afirmación es una premisa fundacional de la lectura de Wheel of Heaven, explícita en el canon raëliano pero no respaldada por la erudición convencional. La propia hipótesis de los Elohim se sitúa aquí.
+- {{ claim_badge(type="framework") }} — Una premisa adoptada y revisable del marco de Wheel of Heaven. No es un resultado establecido, y ninguna fuente puede eximirla de examen.
 - {{ claim_badge(type="inferred") }} — la afirmación es una lectura razonable de una fuente, no enunciada literalmente pero consistente con ella.
 - {{ claim_badge(type="speculative") }} — la afirmación es una síntesis interpretativa que va más allá de lo que enuncia cualquier fuente aislada.
-
-La insignia nombra la afirmación principal de una página. Las páginas largas contienen afirmaciones de varios tipos, por lo que la prosa también las marca allí donde aparecen, atribuyendo cada una a la fuente, a la erudición o a la lectura de Wheel of Heaven, según corresponda.
-
-El propósito de las etiquetas es la transparencia intelectual. Un lector nunca debería tener que adivinar si una oración informa de un hecho, enuncia una premisa del marco o aventura una interpretación. Especulativa no es una confesión de debilidad; es una etiqueta honesta, y el proyecto prefiere marcar una lectura audaz como especulativa antes que disfrazarla de establecida.
 
 ## Leer cerca de las fuentes
 
 El corpus está construido en torno a los textos primarios que lee, no en torno a resúmenes de ellos. Allí donde una afirmación depende de un pasaje específico, el pasaje está disponible; allí donde importa una elección de traducción, se nombra el original y se defiende la elección. La discusión sucede en torno a líneas de texto.
 
-Las fuentes se organizan según su relación con la lectura y no se tratan como un montón indiferenciado. El canon raëliano es el nivel interpretativo; los textos primarios antiguos, la erudición acreditada, el trabajo científico e histórico, las tradiciones comparadas y las objeciones críticas ocupan cada uno su propio nivel y se leen por lo que son. Las nuevas entradas aspiran a apoyarse en un abanico de estos — canon, primario antiguo, erudito, científico, comparativo y crítico — de modo que una afirmación no descanse sobre una única fuente afín. El material escéptico y crítico se recoge en su propia voz, no parafraseado hasta la debilidad.
+Para cada afirmación, distinguir lo que relata una fuente de lo que ocurrió, identificar las alternativas más sólidas y señalar qué observaciones son independientes. ¿Qué respaldo queda si se apartan los relatos raelianos? Publicar resultados negativos, desacuerdos y límites junto a los favorables. Las familias y niveles de fuentes describen funciones, no grados de verdad. Coincidir con una fuente no sustituye las pruebas de un acontecimiento.
 
 Detrás de buena parte de esto se encuentra un aparato de traducción en funcionamiento: el proyecto mantiene sus propias traducciones a nivel de pasaje de textos fuente clave, con comentario verso por verso y un glosario compartido, de modo que un lector pueda ver exactamente dónde se coloca un peso interpretativo y contrastarlo con el original.
 
@@ -78,16 +63,12 @@ Tres piezas muestran el método de la forma más completa, y cada una resulta ú
 
 Una comparación puede ser exacta aunque la explicación histórica construida sobre ella sea errónea. El proyecto procura que ambas cosas sean fáciles de juzgar por separado.
 
-## La columna precesional
+## El modelo cronológico
 
-La lectura se despliega en el tiempo a lo largo de la [precesión de los equinoccios](/es/wiki/precession/) — el lento bamboleo del eje terrestre que los astrónomos antiguos rastrearon y codificaron en el mito. Ese ciclo, el [Gran Año](/es/wiki/great-year/) de aproximadamente 25 920 años, se divide en doce edades de unos 2160 años cada una, y los [doce capítulos principales](/es/timeline/) del corpus recorren el arco en secuencia, desde el comienzo del proyecto hace aproximadamente veintidós mil años hasta la presente edad de revelación en la que la lectura sostiene que ahora nos encontramos.
-
-El marco precesional no es un adorno. Es la columna cronológica que permite disponer un cuerpo disperso de tradiciones como una única secuencia, y es en sí mismo una estructura verificable: las edades llevan fechas, y los eventos que el corpus sitúa dentro de ellas pueden medirse frente a ellas.
+Las doce Eras del Mundo constituyen un modelo cronológico para organizar el corpus. Sus divisiones precesionales, anclajes y atribuciones históricas tienen supuestos y condiciones de revisión propios. Investigar unos orígenes diseñados no exige aceptar esta cronología, y las pruebas de una cosa no establecen la otra.
 
 ## Lo que el proyecto busca lograr
 
-El objetivo es una elaboración pública, verificable y honestamente etiquetada de una hipótesis sobre el mundo antiguo — libre de leer y libre de verificar, en tantos idiomas como el proyecto pueda alcanzar, con la evidencia nunca detrás de un muro de pago entre el lector y la afirmación.
+El objetivo es un marco común y abierto que los lectores puedan examinar, cuestionar, reproducir y ampliar: pasajes localizados, decisiones de traducción explícitas, mapas de pruebas, explicaciones alternativas y conjuntos de datos reutilizables. Los lectores y colaboradores no necesitan compartir las convicciones del autor. Su posición se declara para que el razonamiento se juzgue por su propio respaldo.
 
-No busca reclutar. No tiene práctica devocional, no pide creencia alguna y no ofrece autoridad espiritual. Lee los textos religiosos como testimonio histórico del trabajo documentado de una civilización avanzada, y trata al lector como alguien capaz de sopesar esa lectura por sí mismo. Lo que quiere es un compromiso serio — incluido, y especialmente, el desacuerdo serio — de la clase que pone a prueba una hipótesis en lugar de defender un credo.
-
-Esta página trata únicamente del *cómo*. Para saber qué es el proyecto, quién está detrás de él, y en qué punto la lectura se aparta tanto del movimiento del que toma su lente como de la literatura más amplia sobre los antiguos astronautas, véase la página [Acerca de](/es/about/).
+El programa también examina futuros posibles de abundancia y riqueza, IA, robótica, ingeniería de la vida y exploración interplanetaria e interestelar. Los logros técnicos actuales, los posibles avances y una supuesta herencia de la civilización progenitora son cuestiones distintas. Cada una necesita argumentos y pruebas propios.

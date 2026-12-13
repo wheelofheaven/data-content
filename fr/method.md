@@ -1,12 +1,12 @@
 +++
 title = "La méthode"
-description = "Comment lit Wheel of Heaven : une hypothèse de travail, tenue face à des sources primaires nommées, chaque affirmation marquée pour ce qu'elle est. La lentille, la discipline et le but du projet."
+description = "Une recherche indépendante sur la vie conçue, une civilisation mère semblable à l'humanité et nos futurs possibles, avec des sources et méthodes ouvertes."
 template = "info-page.html"
 
 [extra]
 claim_type = "direct"
-editorial_pass = "2026-05"
-summary = "Wheel of Heaven lit les traditions de création anciennes à travers une hypothèse de travail unique, éprouvée face aux sources primaires, chaque affirmation marquée comme directe, cadre, déduite ou spéculative. Cette page expose la méthode dans son intégralité."
+editorial_pass = "2026-12"
+summary = "Une recherche indépendante sur la vie conçue, une civilisation mère semblable à l'humanité et nos futurs possibles, avec des sources et méthodes ouvertes."
 cta_title = "Commencer à lire le corpus"
 cta_text = "Une méthode ne vaut que la lecture qu'elle produit. Les douze chapitres principaux parcourent l'arc complet, âge par âge."
 cta_url = "/timeline/"
@@ -15,25 +15,15 @@ cta_label = "Ouvrir la chronologie"
 
 ## Une hypothèse, lue de près
 
-Wheel of Heaven est une lecture unique et soutenue des traditions de création du monde ancien, tenue ensemble par une hypothèse de travail unique : {% claim(type="framework", id="woh-claim-0001") %}que les êtres que la Bible hébraïque appelle [*Elohim*](/fr/wiki/elohim/) — un nom de forme plurielle que la traduction a longtemps aplati au singulier « Dieu » — étaient une petite civilisation humaine technologiquement avancée venue d'ailleurs, qui est venue sur Terre, l'a préparée, y a conçu la vie, et a laissé un témoignage de ce travail dans les textes religieux.{% end %}
+Wheel of Heaven étudie de manière indépendante l'hypothèse selon laquelle la vie sur Terre, y compris l'humanité, aurait été conçue par une civilisation mère technologiquement avancée et semblable à l'être humain. L'enquête examine si cette civilisation a participé aux origines des religions, des traditions prophétiques et de la mythologie, existe toujours et évalue la capacité de l'humanité à recevoir son héritage scientifique et technologique. Ces propositions sont liées, mais chacune demande ses propres éléments de preuve.
 
-Cette phrase constitue la totalité de ce que le projet demande au lecteur d'envisager. Tout le reste — les douze âges, la mythologie comparée, le détail philologique, la chronologie [précessionnelle](/fr/wiki/precession/) — est l'élaboration de cette unique hypothèse face aux preuves subsistantes. La méthode est la discipline qui garde cette élaboration honnête : comment la lecture est cadrée, à partir de quoi elle lit, et comment elle marque la différence entre ce qu'une source dit et ce que le projet infère.
+## L'hypothèse et ses sources
 
-## La lentille
+Zara Zinsfuss, fondateur et auteur du projet, est raëlien parce qu'il juge les éléments disponibles convaincants. Il considère le Raëlisme comme le principal représentant de cette explication. Les Messages raëliens constituent une source majeure et inspirent des hypothèses ; la conviction de l'auteur et l'autorité revendiquée par un texte ne déterminent pas les conclusions de la recherche. Wheel of Heaven s'exprime indépendamment du Mouvement Raëlien. Le canon désigne ici les Messages dictés comme corpus délimité, sans autorité sur les conclusions historiques ou scientifiques.
 
-Le projet lit à travers une lentille interprétative spécifique plutôt que depuis un point de vue neutre, situé nulle part. La lentille est le matériau-source raëlien — principalement [*Le Livre qui dit la vérité*](/fr/library/the-book-which-tells-the-truth/) (Claude Vorilhon, 1974) — que le corpus traite comme son canon fondateur. Autour de ce canon, il assemble des matériaux bibliques, mésopotamiens, védiques, mésoaméricains et autres, lus en dialogue avec lui.
+## Un cadre indépendant et réutilisable
 
-Lire à travers une lentille est une posture, non une licence. Le registre reste savant d'un bout à l'autre : les sources sont citées, les choix de traduction sont nommés, et les différences irréductibles entre traditions sont préservées plutôt que dissoutes. Ce que la lentille change, c'est que le projet ne prétend pas être neutre à l'égard de sa propre hypothèse. Il énonce la lecture clairement, puis la soumet aux preuves — le même geste que fait tout cadre interprétatif lorsqu'il est honnête sur le fait d'en être un.
-
-La lentille n'est pas non plus l'affirmation que chaque tradition dirait secrètement la même chose. Un motif partagé n'est pas une preuve d'origine commune, et un parallèle n'est pas une identité. Les sources mésopotamiennes, bibliques, védiques et raëliennes sont lues côte à côte avec leurs désaccords intacts ; là où elles divergent, la divergence fait partie du dossier, non un inconvénient à lisser.
-
-## Une hypothèse de travail, non un credo
-
-La lecture centrale est tenue comme une hypothèse à éprouver, non comme une doctrine à défendre. C'est l'engagement porteur de toute la méthode, et il a des conséquences.
-
-Cela signifie que la lecture est provisoire. Les pages sont révisées, le cadre est encore en cours d'élaboration en public, et là où la preuve se déplace, la lecture se déplace avec elle. Cela signifie que le projet n'a aucun intérêt à ce qu'une affirmation particulière survive — seulement à ce que les affirmations qui survivent soient celles que la preuve soutient réellement. Et cela signifie que le désaccord est traité comme un engagement plutôt que comme une menace. Le corpus est offert aux lecteurs prêts à éprouver honnêtement le cadre face aux sources, où que cette épreuve les laisse finalement.
-
-Un credo demande l'assentiment ; une hypothèse demande à être éprouvée. La méthode est bâtie pour être éprouvée.
+Les méthodes, sources et données doivent rester utiles même si le Raëlisme ou un récit de contact se révèle peu fiable. Les affirmations qui perdent leur appui doivent être réexaminées. L'indépendance ne garantit pas qu'une hypothèse survive à un test défavorable ; elle permet ce test sans engagement religieux préalable.
 
 ## Ce qui changerait la lecture
 
@@ -45,26 +35,21 @@ Les conditions diffèrent selon le type d'affirmation.
 Une lecture philologique est révisée lorsque le texte s'avère dire autre chose : un meilleur témoin manuscrit, une construction parallèle ailleurs en hébreu, une grammaire qui explique le passage plus simplement.
 Une lecture comparative est révisée lorsque deux traditions que le projet tenait pour indépendantes s'avèrent partager une source.
 Une date est révisée lorsque son point d'ancrage se déplace.
-Les prémisses du cadre, les affirmations étiquetées *cadre*, appartiennent au canon lui-même ; le projet les énonce directement et le signale, sans prétendre que la philologie les prouve.
 
-## Chaque affirmation est marquée
+## Des affirmations qualifiées dans leur contexte
 
-L'instrument le plus concret de la méthode est le petit badge situé près du haut de presque chaque page, qui étiquette l'affirmation principale de cette page comme relevant de l'une de quatre catégories :
+Les affirmations essentielles sont qualifiées là où elles apparaissent. Les indications distinguent récit d'une source ou fait établi, prémisse du cadre, interprétation et synthèse ; elles ne mesurent pas la force des preuves.
 
 - {{ claim_badge(type="direct") }} — l'affirmation est explicite dans une source primaire et non controversée en termes courants : un fait textuel, un fait astronomique, une description simple de la méthode même du projet.
-- {{ claim_badge(type="framework") }} — l'affirmation est une prémisse fondatrice de la lecture Wheel of Heaven, explicite dans le canon raëlien mais non endossée par l'érudition dominante. L'hypothèse des Elohim elle-même se situe ici.
+- {{ claim_badge(type="framework") }} — Une prémisse adoptée et révisable du cadre Wheel of Heaven. Elle n'est pas un résultat établi, et aucune source ne peut la soustraire à l'examen.
 - {{ claim_badge(type="inferred") }} — l'affirmation est une lecture raisonnable d'une source, non littéralement énoncée mais compatible avec elle.
 - {{ claim_badge(type="speculative") }} — l'affirmation est une synthèse interprétative qui va au-delà de ce qu'énonce une source unique.
-
-Le badge nomme l'affirmation principale d'une page. Les longues pages contiennent des affirmations de plusieurs types ; la prose les marque donc aussi là où elles apparaissent, en attribuant chacune, selon le cas, à la source, à l'érudition ou à la lecture de Wheel of Heaven.
-
-Le but des étiquettes est la transparence intellectuelle. Un lecteur ne devrait jamais avoir à deviner si une phrase rapporte un fait, énonce une prémisse du cadre, ou hasarde une interprétation. Le spéculatif n'est pas un aveu de faiblesse ; c'est une étiquette honnête, et le projet préfère marquer une lecture audacieuse comme spéculative plutôt que de la déguiser en fait établi.
 
 ## Lire au plus près des sources
 
 Le corpus est construit autour des textes primaires qu'il lit, non autour de leurs résumés. Là où une affirmation dépend d'un passage spécifique, le passage est disponible ; là où un choix de traduction importe, l'original est nommé et le choix est défendu. La discussion se fait autour de lignes de texte.
 
-Les sources sont organisées selon leur rapport à la lecture plutôt que traitées comme un amas indifférencié. Le canon raëlien est le palier interprétatif ; les textes primaires anciens, l'érudition qualifiée, les travaux scientifiques et historiques, les traditions comparatives et les objections critiques occupent chacun leur propre palier et sont lus pour ce qu'ils sont. Les nouvelles entrées visent à s'appuyer sur un éventail de ceux-ci — canon, primaire ancien, érudit, scientifique, comparatif et critique — afin qu'une affirmation ne repose pas sur une source unique et complaisante. Le matériau sceptique et critique est porté dans sa propre voix, non paraphrasé jusqu'à la faiblesse.
+Pour chaque affirmation, distinguer le récit d'une source de l'événement réel, nommer les meilleures explications concurrentes et préciser quelles observations sont indépendantes. Quel appui subsiste si l'on écarte les récits raëliens ? Publier les résultats négatifs, désaccords et limites avec les résultats favorables. Les familles et niveaux de sources décrivent des rôles, pas une hiérarchie de vérité. L'accord avec une source ne remplace pas la preuve d'un événement.
 
 Derrière une grande partie de cela se trouve un appareil de traduction opérationnel : le projet maintient ses propres traductions au niveau du passage des textes-sources clés, avec un commentaire verset par verset et un glossaire partagé, afin qu'un lecteur puisse voir exactement où un poids interprétatif est placé et le vérifier face à l'original.
 
@@ -78,16 +63,12 @@ Trois travaux montrent la méthode le plus complètement, et chacun est utile m�
 
 Une comparaison peut être exacte alors que l'explication historique construite sur elle est fausse. Le projet s'efforce de rendre les deux faciles à juger séparément.
 
-## La colonne précessionnelle
+## Le modèle chronologique
 
-La lecture est déployée dans le temps le long de la [précession des équinoxes](/fr/wiki/precession/) — la lente oscillation de l'axe terrestre que les astronomes anciens ont suivie et encodée dans le mythe. Ce cycle, la [Grande Année](/fr/wiki/great-year/) d'environ 25 920 ans, se divise en douze âges d'environ 2 160 ans chacun, et les [douze chapitres principaux](/fr/timeline/) du corpus parcourent l'arc en séquence, depuis le commencement du projet il y a environ vingt-deux mille ans jusqu'à l'âge présent de divulgation que la lecture soutient que nous habitons désormais.
-
-Le cadre précessionnel n'est pas un ornement. C'est la colonne vertébrale chronologique qui permet de déployer un corps épars de traditions comme une séquence unique, et c'est en soi une structure vérifiable : les âges portent des dates, et les événements que le corpus y situe peuvent être mesurés à leur aune.
+Les douze Âges du monde constituent un modèle chronologique d'organisation du corpus. Ses divisions précessionnelles, ses repères et ses attributions historiques ont leurs propres hypothèses et conditions de révision. Étudier une origine conçue du vivant n'impose pas d'accepter cette chronologie, et les preuves de l'une n'établissent pas l'autre.
 
 ## Ce que le projet cherche à accomplir
 
-Le but est une élaboration publique, vérifiable et honnêtement étiquetée d'une hypothèse sur le monde ancien — libre à lire et libre à vérifier, dans autant de langues que le projet peut atteindre, la preuve n'étant jamais placée derrière un paywall entre le lecteur et l'affirmation.
+L'objectif est un cadre commun et ouvert que les lecteurs peuvent examiner, contester, reproduire et développer : passages localisés, choix de traduction explicites, cartes des éléments de preuve, explications concurrentes et jeux de données réutilisables. Lecteurs et collaborateurs n'ont pas à partager les convictions de l'auteur. Sa position est déclarée pour que le raisonnement puisse être jugé sur ses propres appuis.
 
-Il ne cherche pas à recruter. Il n'a aucune pratique dévotionnelle, ne demande aucune croyance, et n'offre aucune autorité spirituelle. Il lit les textes religieux comme le témoignage historique du travail consigné d'une civilisation avancée, et il traite le lecteur comme quelqu'un capable d'en peser la lecture par lui-même. Ce qu'il veut, c'est un engagement sérieux — y compris, et surtout, un désaccord sérieux — du genre qui éprouve une hypothèse plutôt que de défendre un credo.
-
-Cette page ne porte que sur le *comment*. Pour ce qu'est le projet, qui se trouve derrière lui, et là où la lecture se sépare à la fois du mouvement dont elle tire sa lentille et de la littérature plus large sur les anciens astronautes, voir la page [À propos](/fr/about/).
+Le programme examine aussi des futurs possibles d'abondance et de richesse, d'IA, de robotique, d'ingénierie du vivant et d'exploration interplanétaire et interstellaire. Les réalisations techniques présentes, les développements possibles et un éventuel héritage de la civilisation mère constituent des questions distinctes. Chacune exige ses propres arguments et éléments de preuve.

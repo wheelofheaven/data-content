@@ -1,13 +1,13 @@
 +++
 title = "Über das Projekt"
-description = "Wheel of Heaven ist die langjährige Ausarbeitung einer bestimmten Lesart der antiken Schöpfungstraditionen — über viele Jahre geführt und nun für die öffentliche Auseinandersetzung geöffnet."
+description = "Unabhängige Forschung zu gestaltetem Leben, einer menschenähnlichen Ursprungszivilisation und unserer möglichen Zukunft, mit offenen Quellen und Methoden."
 template = "about.html"
 aliases = ["/de/intro/community/", "/de/our-vision/"]
 
 [extra]
 claim_type = "direct"
-editorial_pass = "2026-05"
-summary = "Wheel of Heaven ist die langjährige Ausarbeitung einer bestimmten Lesart der antiken Schöpfungstraditionen — über viele Jahre geführt und nun für die öffentliche Auseinandersetzung geöffnet."
+editorial_pass = "2026-12"
+summary = "Unabhängige Forschung zu gestaltetem Leben, einer menschenähnlichen Ursprungszivilisation und unserer möglichen Zukunft, mit offenen Quellen und Methoden."
 
 [[extra.commitments]]
 slug = "free"
@@ -17,7 +17,7 @@ body = "Jede Seite des Korpus, jede primäre Quelle, die er liest, und jeder Tei
 [[extra.commitments]]
 slug = "hypothesis"
 title = "Eine Arbeitshypothese, kein Glaubenssatz"
-body = "Die zentrale Lesart des Projekts — dass die Elohim eine Zivilisation waren — wird als zu prüfende Hypothese verstanden, nicht als zu verteidigende Doktrin. Jede Seite trägt ein kleines Etikett, das ihre Hauptaussage einordnet: direkt, Rahmen, gefolgert oder spekulativ. Wo sich die Belege verschieben, verschiebt sich die Lesart."
+body = "Tragende Aussagen werden dort gekennzeichnet, wo sie stehen. Die Kennzeichnungen unterscheiden Quellenbericht oder gesicherte Tatsache, Rahmenannahme, Interpretation und Synthese; sie messen nicht die Belegstärke. Methoden, Quellen und Daten müssen auch dann nützlich bleiben, wenn sich der Raëlismus oder ein Kontaktbericht als unzuverlässig erweist. Aussagen, die ihre Grundlage verlieren, müssen neu geprüft werden. Unabhängigkeit garantiert nicht, dass die Hypothese einer gescheiterten Prüfung standhält; sie ermöglicht diese Prüfung ohne religiöse Bindung."
 
 [[extra.commitments]]
 slug = "sources"
@@ -35,23 +35,19 @@ title = "Nützlich auch für Leser, die widersprechen"
 body = "Ein Leser kann die historische Hypothese ablehnen und das Werk trotzdem nutzen: die genau verorteten Parallelstellen, die Übersetzungsentscheidungen samt Originalen, die Ausgabenvergleiche, die offenen Datensätze. Ob zwei Texte einander ähneln und warum sie es tun, sind getrennte Fragen, und das Korpus hält sie getrennt."
 +++
 
-## Eine lange Lesart
+## Eine unabhängige Untersuchung
 
-Wheel of Heaven ist eine unabhängige vergleichende Studie der Schöpfungstraditionen der Welt, geschrieben aus einer ausdrücklich raëlianischen Lesart. {% claim(type="framework", id="woh-claim-0001") %}Ihre Arbeitshypothese lautet, dass die Wesen, die die hebräische Bibel *Elohim* nennt — ein der Form nach pluralisches Wort, das jedoch meist mit Verben im Singular verbunden wird — eine kleine, fortgeschrittene menschliche Zivilisation von anderswo waren, die hierher kam, den Planeten vorbereitete, das Leben auf der Erde gestaltete und ein Zeugnis in den religiösen Texten hinterließ.{% end %}
+Wheel of Heaven untersucht unabhängig die Hypothese, dass das Leben auf der Erde einschließlich der Menschheit von einer technologisch fortgeschrittenen, menschenähnlichen Ursprungszivilisation geschaffen wurde. Die Untersuchung fragt, ob diese Zivilisation an den Ursprüngen von Religionen, prophetischen Überlieferungen und Mythologie beteiligt war, weiterhin existiert und prüft, ob die Menschheit bereit ist, ihr wissenschaftliches und technologisches Erbe zu erhalten. Diese verbundenen Aussagen müssen jeweils gesondert belegt werden.
 
-Die Lesart durchläuft zwölf Zeitalter des Präzessionszyklus, vom Beginn des Projekts vor etwa zweiundzwanzigtausend Jahren über die lange Sequenz von Gestaltung und Eingriff, die in den religiösen Traditionen verzeichnet ist, bis in das gegenwärtige Zeitalter der Offenbarung, in dem wir uns nach Ansicht des Korpus befinden. Die [zwölf Hauptkapitel](/de/timeline/) des Korpus durchschreiten diesen Bogen der Reihe nach.
+Zara Zinsfuss, Gründer und Autor des Projekts, ist Raëlianer, weil er die Belege überzeugend findet. Er betrachtet den Raëlismus als den wichtigsten Vertreter dieses Erklärungsansatzes. Die raëlianischen Botschaften sind eine bedeutende Quelle und regen Hypothesen an; die Überzeugung des Autors und der Autoritätsanspruch eines Textes entscheiden jedoch nicht über Forschungsergebnisse. Wheel of Heaven spricht unabhängig von der Raëlianischen Bewegung. Kanon bezeichnet hier die diktierten Botschaften als abgegrenzten Textbestand, keine Autorität über historische oder wissenschaftliche Befunde.
 
-Der Rahmen stützt sich auf das raëlische Quellenmaterial — primär *Das Buch, das die Wahrheit sagt* (Claude Vorilhon, 1974) — als primäre interpretative Linse. Um diese Linse herum versammelt er biblisches, mesopotamisches, vedisches, mesoamerikanisches und anderes vergleichendes Material, geordnet entlang der ~25 920-jährigen [Präzession der Tagundnachtgleichen](/de/wiki/precession/). Das Projekt stützt sich auch auf die präzessionsmythologische Forschung von Giorgio de Santillana und Hertha von Dechend (*Hamlet's Mill*, 1969) und auf die biblischen Neuinterpretationen Jean Sendys (1968–1972).
+Das Programm untersucht auch mögliche Zukünfte des Überflusses und Wohlstands, der KI, Robotik, Gestaltung von Leben sowie der interplanetaren und interstellaren Erkundung. Heutige technische Leistungen, mögliche Entwicklungen und ein angenommenes Erbe der Ursprungszivilisation sind verschiedene Fragen. Jede braucht eine eigene Begründung und eigene Belege.
 
-## Was das Projekt nicht ist
+## Ein unabhängiger, weiterverwendbarer Rahmen
 
-Das Projekt ist **keine Publikation der raëlischen Bewegung**. Es ist von einem Raëlianer verfasst, aber der Korpus geht substanziell über die institutionelle Standarddarstellung des Raëlismus hinaus und enthält interpretative Entscheidungen, die die Bewegung formell nicht unterstützt hat und möglicherweise nie formell unterstützen wird.
+Methoden, Quellen und Daten müssen auch dann nützlich bleiben, wenn sich der Raëlismus oder ein Kontaktbericht als unzuverlässig erweist. Aussagen, die ihre Grundlage verlieren, müssen neu geprüft werden. Unabhängigkeit garantiert nicht, dass die Hypothese einer gescheiterten Prüfung standhält; sie ermöglicht diese Prüfung ohne religiöse Bindung.
 
-Es ist **kein generischer Prä-Astronautik-Inhalt**. Das Projekt teilt die Grundannahme dieser Tradition, verwendet aber einen spezifischen, quellendisziplinierten Rahmen, der es von der breiteren Literatur unterscheidet.
-
-Es ist **kein religiöses Andachtsmaterial**. Der Korpus liest religiöse Texte als historisches Zeugnis der dokumentierten Arbeit einer fortgeschrittenen Zivilisation, nicht als Gegenstände der Anbetung. Er verlangt keinen Glauben, kennt keine Andachtspraktiken und beansprucht keine geistliche Autorität.
-
-Es ist **keine fertige Synthese**. Die Seite wird aktiv weiterentwickelt. Seiten werden überarbeitet. Die Lesart ist vorläufig.
+Ziel ist ein gemeinsamer, offener Rahmen, den Leser prüfen, kritisieren, reproduzieren und weiterentwickeln können: genau verortete Textstellen, offengelegte Übersetzungsentscheidungen, Belegübersichten, alternative Erklärungen und weiterverwendbare Datensätze. Leser und Mitarbeiter müssen die Überzeugungen des Autors nicht teilen. Seine Haltung wird offengelegt, damit die Argumentation anhand ihrer eigenen Belege beurteilt werden kann.
 
 ## Wer dahintersteht
 

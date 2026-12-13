@@ -23,19 +23,11 @@ next | Wie es weitergeht | 2
 
 ## 1. Die Prämisse, und wer sie vertritt {#premise}
 
-*Etwa eine Minute.*
+Wheel of Heaven untersucht unabhängig die Hypothese, dass das Leben auf der Erde einschließlich der Menschheit von einer technologisch fortgeschrittenen, menschenähnlichen Ursprungszivilisation geschaffen wurde. Die Untersuchung fragt, ob diese Zivilisation an den Ursprüngen von Religionen, prophetischen Überlieferungen und Mythologie beteiligt war, weiterhin existiert und prüft, ob die Menschheit bereit ist, ihr wissenschaftliches und technologisches Erbe zu erhalten. Diese verbundenen Aussagen müssen jeweils gesondert belegt werden.
 
-Wheel of Heaven geht davon aus, dass die Wesen, die die Genesis {% wiki(slug="elohim") %}Elohim{% end %} nennt, eine kleine, technologisch fortgeschrittene menschliche Zivilisation von einer anderen Welt waren.
-Sie gestalteten das Leben auf der Erde, die Menschheit eingeschlossen, und die religiösen Texte vieler Traditionen bewahren verdichtete Erinnerungen an ihre Arbeit.
+Zara Zinsfuss, Gründer und Autor des Projekts, ist Raëlianer, weil er die Belege überzeugend findet. Er betrachtet den Raëlismus als den wichtigsten Vertreter dieses Erklärungsansatzes. Die raëlianischen Botschaften sind eine bedeutende Quelle und regen Hypothesen an; die Überzeugung des Autors und der Autoritätsanspruch eines Textes entscheiden jedoch nicht über Forschungsergebnisse. Wheel of Heaven spricht unabhängig von der Raëlianischen Bewegung. Kanon bezeichnet hier die diktierten Botschaften als abgegrenzten Textbestand, keine Autorität über historische oder wissenschaftliche Befunde.
 
-{% rows() %}
-Die Quelle | Die raëlianischen Botschaften, die Claude Vorilhon (Raël) ab 1974 veröffentlicht hat.
-Die Methode | Die Website liest das antike Material durch diese Linse und sagt das offen.
-Der Autor | Ein [raëlianischer](/de/wiki/raelism/) Autor, der unter einem Pseudonym und mit Unterstützung durch KI schreibt.
-Der Status | Keine offizielle Veröffentlichung der Raëlianischen Bewegung.
-{% end %}
-
-Die Seiten [Über das Projekt](/de/about/) und [Autor](/de/author/zara-zinsfuss/) geben die Einzelheiten an.
+Methoden, Quellen und Daten müssen auch dann nützlich bleiben, wenn sich der Raëlismus oder ein Kontaktbericht als unzuverlässig erweist. Aussagen, die ihre Grundlage verlieren, müssen neu geprüft werden. Unabhängigkeit garantiert nicht, dass die Hypothese einer gescheiterten Prüfung standhält; sie ermöglicht diese Prüfung ohne religiöse Bindung.
 
 ## 2. Wie sich eine Quelle von einer Deutung unterscheiden lässt {#labels}
 
@@ -46,7 +38,7 @@ Ein markierter Satz trägt eine feine Unterstreichung in der Farbe des Etiketts 
 
 {% rows() %}
 claim:direct | In einer Primärquelle ausgesagt und unstrittig.
-claim:framework | Im raëlianischen Kanon ausgesagt, aber von der etablierten Wissenschaft nicht anerkannt.
+claim:framework | Eine übernommene, revidierbare Annahme des Wheel-of-Heaven-Rahmens. Sie ist kein gesicherter Befund, und keine Quelle kann sie einer Prüfung entziehen.
 claim:inferred | Eine vernünftige Lesart einer Quelle, die die Quelle nicht wörtlich ausspricht.
 claim:speculative | Eine Synthese, die über jede einzelne Quelle hinausgeht.
 {% end %}

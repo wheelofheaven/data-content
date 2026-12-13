@@ -23,19 +23,11 @@ next | Adónde ir después | 2
 
 ## 1. La premisa, y quién la propone {#premise}
 
-*Alrededor de un minuto.*
+Wheel of Heaven investiga de forma independiente la hipótesis de que la vida en la Tierra, incluida la humanidad, fue diseñada por una civilización progenitora tecnológicamente avanzada y semejante a los seres humanos. La investigación pregunta si esa civilización intervino en los orígenes de religiones, tradiciones proféticas y mitología, sigue existiendo y evalúa si la humanidad está preparada para recibir su herencia científica y tecnológica. Son proposiciones relacionadas que requieren pruebas por separado.
 
-Wheel of Heaven propone que los seres a los que el Génesis llama {% wiki(slug="elohim") %}Elohim{% end %} eran una pequeña civilización humana tecnológicamente avanzada procedente de otro mundo.
-Diseñaron la vida en la Tierra, incluida la humanidad, y los textos religiosos de muchas tradiciones conservan recuerdos comprimidos de su trabajo.
+Zara Zinsfuss, fundador y autor del proyecto, es raeliano porque considera convincentes las pruebas. Ve en el raelismo al principal exponente de esta explicación. Los Mensajes raelianos son una fuente importante y generan hipótesis; las convicciones del autor y la autoridad que un texto se atribuye no determinan los resultados de la investigación. Wheel of Heaven habla con independencia del Movimiento Raeliano. Aquí, canon identifica los Mensajes dictados como un corpus delimitado, sin autoridad sobre los resultados históricos o científicos.
 
-{% rows() %}
-La fuente | Los Mensajes raelianos, publicados por Claude Vorilhon (Raël) a partir de 1974.
-El método | El sitio lee el material antiguo a través de esa lente y lo dice abiertamente.
-El autor | Un único autor [raeliano](/es/wiki/raelism/), bajo seudónimo y con ayuda de IA.
-La condición | No es una publicación oficial del Movimiento Raeliano.
-{% end %}
-
-Las páginas [Acerca de](/es/about/) y del [autor](/es/author/zara-zinsfuss/) ofrecen los detalles.
+Los métodos, las fuentes y los datos deben seguir siendo útiles aunque el raelismo o un relato de contacto resulten poco fiables. Las afirmaciones que pierdan su respaldo deben reconsiderarse. La independencia no garantiza que una hipótesis sobreviva a una prueba desfavorable; permite realizarla sin exigir un compromiso religioso.
 
 ## 2. Cómo distinguir una fuente de una interpretación {#labels}
 
@@ -46,7 +38,7 @@ Una frase etiquetada lleva un subrayado fino del color de la etiqueta y un punto
 
 {% rows() %}
 claim:direct | Enunciada en una fuente primaria e incontrovertida.
-claim:framework | Enunciada en el canon raeliano, pero no aceptada por la erudición convencional.
+claim:framework | Una premisa adoptada y revisable del marco de Wheel of Heaven. No es un resultado establecido, y ninguna fuente puede eximirla de examen.
 claim:inferred | Una lectura razonable de una fuente que la fuente no enuncia con esas palabras.
 claim:speculative | Una síntesis que va más allá de cualquier fuente aislada.
 {% end %}

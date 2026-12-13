@@ -23,19 +23,11 @@ next | Where to go next | 2
 
 ## 1. The premise, and who is making it {#premise}
 
-*About one minute.*
+Wheel of Heaven independently investigates the hypothesis that life on Earth, including humanity, was engineered by a technologically advanced, human-like parent civilization. The investigation asks whether that civilization helped originate religions, prophetic traditions and mythology, still exists, and evaluates humanity's readiness to receive its scientific and technological inheritance. These are connected propositions with separate evidential burdens.
 
-Wheel of Heaven proposes that the beings Genesis calls the {% wiki(slug="elohim") %}Elohim{% end %} were a small, technologically advanced human civilization from another world.
-They designed life on Earth, including humanity, and the religious texts of many traditions preserve compressed memories of their work.
+Zara Zinsfuss, the project's founder and author, is a Raëlian because he finds the evidence persuasive. He regards Raëlism as the most prominent exponent of this account. The Raëlian Messages are a major source and a source of hypotheses; the author's conviction and the authority claimed by a text do not decide research conclusions. Wheel of Heaven speaks independently of the Raëlian Movement. Here, canon identifies the dictated Messages as a bounded textual corpus, not an authority over historical or scientific findings.
 
-{% rows() %}
-The source | The Raëlian Messages, published by Claude Vorilhon (Raël) from 1974 onward.
-The method | The site reads the ancient material through that lens and says so openly.
-The author | One [Raëlian](/wiki/raelism/) author, writing under a pen name and with AI assistance.
-The standing | Not an official publication of the Raëlian Movement.
-{% end %}
-
-The [About](/about/) and [author](/author/zara-zinsfuss/) pages give the details.
+The methods, sources and data must remain useful even if Raëlism or a contact report proves unreliable. Claims that lose support must be reconsidered. Independence does not guarantee that the hypothesis survives a failed test; it makes that test possible without requiring a religious commitment.
 
 ## 2. How to tell a source from an interpretation {#labels}
 
@@ -46,7 +38,7 @@ A labelled sentence carries a thin underline in the label's colour and a dot; ta
 
 {% rows() %}
 claim:direct | Stated in a primary source and uncontroversial.
-claim:framework | Stated in the Raëlian canon but not accepted by mainstream scholarship.
+claim:framework | An adopted, revisable premise of the Wheel of Heaven framework. It is not an established finding, and no source has authority to exempt it from testing.
 claim:inferred | A reasonable reading of a source that the source does not state in so many words.
 claim:speculative | A synthesis that goes beyond any single source.
 {% end %}
