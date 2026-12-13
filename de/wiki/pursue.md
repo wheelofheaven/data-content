@@ -1,14 +1,14 @@
 +++
 title = "PURSUE"
 slug = "pursue"
-description = "PURSUE — das Presidential Unsealing and Reporting System for UAP Encounters — ist das 2026 gestartete Programm der US-Regierung zur Deklassifizierung und öffentlichen Freigabe ungelöster Aufzeichnungen über unidentifizierte anomale Phänomene (UAP) auf dem Portal war.gov/UFO des Department of War. Angeordnet durch eine Präsidialdirektive vom 19. Februar 2026 und aufgesetzt auf einen gesetzlichen Offenlegungskanal, den der Kongress 2022 geschaffen hatte, hat es seit dem 8. Mai 2026 acht Tranchen von Dokumenten, Bildern, Videos und Audioaufnahmen in fortlaufendem Rhythmus aus einem wachsenden Kreis von Behörden veröffentlicht. Der Wheel-of-Heaven-Korpus registriert es als Kontext, nicht als Zeichen — und hält zugleich, unter seiner eigenen Rezeptionshaltung, daran fest, dass keine freigegebene Akte ein Beleg für den Rahmen und kein widerlegter Fall ein Beleg gegen ihn ist."
+description = "PURSUE — das Presidential Unsealing and Reporting System for UAP Encounters — ist das 2026 gestartete Programm der US-Regierung zur Deklassifizierung und öffentlichen Freigabe ungelöster Aufzeichnungen über unidentifizierte anomale Phänomene (UAP) auf dem Portal war.gov/UFO des Department of War. Angeordnet durch eine Präsidialdirektive vom 19. Februar 2026 und aufgesetzt auf einen gesetzlichen Offenlegungskanal, den der Kongress 2022 geschaffen hatte, hat es seit dem 8. Mai 2026 neun Tranchen von Dokumenten, Bildern, Videos und Audioaufnahmen in fortlaufendem Rhythmus aus einem wachsenden Kreis von Behörden veröffentlicht. Der Wheel-of-Heaven-Korpus registriert es als Kontext, nicht als Zeichen — und hält zugleich, unter seiner eigenen Rezeptionshaltung, daran fest, dass keine freigegebene Akte ein Beleg für den Rahmen und kein widerlegter Fall ein Beleg gegen ihn ist."
 template = "wiki-page.html"
 toc = true
 
 [extra]
 translation_status = "ai_reviewed"
-translation_updated = "2026-11-20"
-source_updated = "2026-11-20"
+translation_updated = "2026-12-13"
+source_updated = "2026-12-13"
 translation_stale = false
 translation_sync = 100
 claim_type = "direct"
@@ -34,9 +34,9 @@ ordered_by = "Präsidialdirektive vom 19. Februar 2026 (eine nummerierte Executi
 statutory_context = "50 U.S.C. § 3373b — der Kanal für autorisierte Offenlegungen samt Repressalienschutz, verabschiedet im National Defense Authorization Act für das Haushaltsjahr 2023 (Dezember 2022)"
 administering_body = "U.S. Department of War, unterstützt durch das Office of the Director of National Intelligence (ODNI)"
 launched = "Erste Tranche veröffentlicht am 8. Mai 2026 auf war.gov/UFO; die Rechtsanalyse datiert die Einrichtung der Task Force auf den 1. Mai 2026"
-releases_to_date = "Acht (8. Mai, 22. Mai, 12. Juni, 10. Juli, 7. August, 18. September, 23. Oktober, 20. November 2026); weitere Veröffentlichungen als in Arbeit angekündigt"
-database = "Durchsuchbare Portaldatenbank mit 521 Akten über die acht Veröffentlichungen (Stand der Erfassung: 20. November 2026), filterbar nach Behörde, Veröffentlichung, Vorfallsdatum, Ort und Dateityp"
-contributing_agencies = "Department of War, NASA, CIA, FBI, Department of Energy, Department of State, Executive Office of the President und — seit der sechsten Veröffentlichung — eine lokale Strafverfolgungsbehörde in Colorado; ODNI in koordinierender Rolle"
+releases_to_date = "Neun (8. Mai, 22. Mai, 12. Juni, 10. Juli, 7. August, 18. September, 23. Oktober, 20. November, 11. Dezember 2026); weitere Veröffentlichungen als in Arbeit angekündigt"
+database = "Durchsuchbare Portaldatenbank mit 602 Akten über die neun Veröffentlichungen (Stand der Erfassung: 12. Dezember 2026), filterbar nach Behörde, Veröffentlichung, Vorfallsdatum, Ort und Dateityp"
+contributing_agencies = "Department of War, NASA, CIA, FBI, Department of Energy, Department of State, Executive Office of the President und — seit der sechsten Veröffentlichung — eine lokale Strafverfolgungsbehörde in Colorado sowie — seit der neunten — die Federal Aviation Administration und die National Archives and Records Administration; ODNI in koordinierender Rolle"
 corpus_position = "Registriert als Kontext für die Lektüre des Kanons (Wassermann-Zeitalter, §IX), nicht als Zeichen der Rückkehr; registriert ohne Indienstnahme — keine freigegebene Akte zählt für den Rahmen, keine Widerlegung zählt gegen ihn"
 distinguished_from = "AARO (das ständige Analysebüro des Pentagons, das Fälle bewertet; PURSUE gibt Aufzeichnungen frei), der stückweisen Deklassifizierung der FOIA-Ära und dem kongressionalen Anhörungsstrang von 2023–2024"
 status_in_framework = "Dokumentiertes Regierungsprogramm, geführt in dokumentarischer Stärke; ausdrücklich nicht das offizielle, verifizierte Offenlegungsereignis, das die Rezeptionshaltung des Rahmens als ihre einzige Ausnahme benennt"
@@ -50,8 +50,8 @@ Präsidialdirektive im Februar 2026 und verwaltet vom Department of War — dem
 US-Kriegsministerium — mit Unterstützung des Office of the Director of
 National Intelligence, veröffentlicht es Tranchen von Dokumenten, Bildern,
 Videos und Audioaufnahmen auf einem einzigen öffentlichen Portal,
-war.gov/UFO, in fortlaufendem Rhythmus — acht Veröffentlichungen zwischen dem
-8. Mai und dem 20. November 2026, weitere als aktiv in Arbeit angekündigt.
+war.gov/UFO, in fortlaufendem Rhythmus — neun Veröffentlichungen zwischen dem
+8. Mai und dem 11. Dezember 2026, weitere als aktiv in Arbeit angekündigt.
 Das Department beschreibt das Unterfangen als eines, das „die Koordination
 zwischen Dutzenden von Behörden und die Sichtung von Dutzenden Millionen
 Aufzeichnungen erfordert, von denen viele nur in Papierform existieren“.
@@ -149,13 +149,13 @@ und sie bleibt die am genauesten beobachtete offene Flanke des Programms.
 
 Das Portal auf war.gov/UFO präsentiert eine durchsuchbare Datenbank —
 filterbar nach Behörde, Veröffentlichung, Vorfallsdatum, Vorfallsort und
-Dateityp —, die am 20. November 2026 bei **521 Akten über die acht
+Dateityp —, die am 12. Dezember 2026 bei **602 Akten über die neun
 Veröffentlichungen** stand. Die Akten tragen strukturierte Kennungen nach
 beitragender Behörde und Typ (`DOW-UAP-D101`, `FBI-UAP-D024`,
 `EOP-UAP-D001`), und die Tranchen sind in annähernd monatlichem Rhythmus
 erschienen: Abstände von zwei, drei und vier Wochen, die sich bei vier Wochen
 einpendeln und sich dann zwischen der fünften und sechsten Veröffentlichung
-auf sechs dehnen, vor der siebten auf fünf, und vor der achten zu vier zurückkehren. Das öffentliche Interesse war beträchtlich; der oberste
+auf sechs dehnen, vor der siebten auf fünf, vor der achten zu vier zurückkehren und sich vor der neunten auf drei verkürzen. Das öffentliche Interesse war beträchtlich; der oberste
 Pentagon-Sprecher bezifferte den Portalverkehr in den ersten fünf Wochen des
 Programms auf über 1,7 Milliarden Zugriffe.
 
@@ -176,7 +176,10 @@ die Bergung von Objekten, die aus dem Weltraum fallen; die achte veröffentlicht
 die Seite der Regierung desselben Programms — die Bitte von Senator Harry Reid
 von 2009 um ein beschränktes Special Access Program und die Ablehnung durch die
 Defense Intelligence Agency — zusammen mit der eigenen Akte der CIA von 1952 über
-fliegende Untertassen. Bemerkenswert ist, dass das
+fliegende Untertassen; die neunte fügte die Aufzeichnung der Air Force über die
+Sichtungen desselben Sommers über Washington hinzu, mit dem vollständigen
+Audiomitschnitt ihrer Pressekonferenz vom Juli 1952, sowie die ersten Akten der
+Federal Aviation Administration und der National Archives. Bemerkenswert ist, dass das
 Programm neben seinen Unbekannten auch **Negativbefunde** freigibt: Seine
 fünfte Tranche enthielt einen Fall von 1963 — einen brasilianischen
 Radiobericht über eine abgestürzte Kugel, nach der beim Weltraumrat des
@@ -208,6 +211,7 @@ Newsrooms. Das stabile Gerüst:
 | 06 | 18. September | + eine lokale Strafverfolgungsbehörde (Colorado) — der erste Beitragende außerhalb der Bundesebene | [PURSUE Veröffentlichung 06](/news/pursue-release-06-warp-drives-and-the-tremonton-film/) |
 | 07 | 23. Oktober | Kein neuer Beitragender; die erste Akte unter dem allgemeinen Präfix „U.S. Government“, ein behördenübergreifender Ordner aus einer Präsidentenbibliothek | [PURSUE Veröffentlichung 07](/news/pursue-release-07-a-black-triangle-and-the-utah-ranch/) |
 | 08 | 20. November | Kein neuer Beitragender; Akten des Department of War und der CIA | [PURSUE Veröffentlichung 08](/news/pursue-release-08-the-cias-1952-file-and-reids-request/) |
+| 09 | 11. Dezember | + Federal Aviation Administration, National Archives and Records Administration | [PURSUE Veröffentlichung 09](/news/pursue-release-09-washington-1952-and-the-atlantic-objects/) |
 
 Die Datenbank des Portals ordnet einzelne Akten über diese Grenzen hinweg
 teils anders zu, als es die Ankündigungen taten (NASA-attribuierte Dokumente
@@ -249,7 +253,7 @@ fortlaufender Rhythmus statt episodischer Freigaben; ein einziges
 konsolidiertes Portal statt verstreuter Lesesäle; und ein beitragender
 Behördenkreis, der über den Verteidigungs- und Nachrichtendienstapparat
 hinaus in den diplomatischen Dienst und die eigenen Akten der Präsidentschaft
-reicht. Was das Programm acht Tranchen weit *nicht* getan hat: irgendetwas
+reicht. Was das Programm neun Tranchen weit *nicht* getan hat: irgendetwas
 freizugeben, das die tieferen Behauptungen der Aussagen von 2023 berührt.
 
 ## Die Wheel-of-Heaven-Lesart
@@ -258,7 +262,7 @@ Der neunte Abschnitt des Kapitels zum [Zeitalter des
 Wassermanns](/timeline/age-of-aquarius/) führt den sich wandelnden offiziellen
 Umgang mit der UAP-Frage unter den Veränderungen auf, die den Kontext der
 Gegenwart ausmachen, und behandelt sie als Kontext, nicht als Zeichen. Die
-Meldungen des Korpus registrieren jede der acht Veröffentlichungen auf diese
+Meldungen des Korpus registrieren jede der neun Veröffentlichungen auf diese
 Weise; keine wird als Schritt hin zur Rückkehr gelesen, die der Kanon
 konditional und undatiert hält.
 
@@ -289,7 +293,7 @@ ungelöst impliziert eine nicht-konventionelle Erklärung, und das Department
 selbst charakterisiert keinen freigegebenen Fall als bestätigt
 nicht-konventionell.
 
-**Die tieferen Behauptungen bleiben unberührt.** Acht Tranchen enthalten keine
+**Die tieferen Behauptungen bleiben unberührt.** Neun Tranchen enthalten keine
 Regierungsaufzeichnung über die Bergung von Fluggeräten und das Reverse
 Engineering, die in den Aussagen von 2023 behauptet wurden. Die siebte
 veröffentlicht allerdings die Pläne eines Auftragnehmers von 2008–2009, geborgene
@@ -297,7 +301,8 @@ Hardware und biologische Proben zu erwerben, samt den Aussagen aus zweiter Hand,
 die er ihnen beifügte, und die achte veröffentlicht seinen zehnmonatigen Bericht
 und den Befund der Defense Intelligence Agency, dass nichts Geliefertes
 zusätzliche Geheimhaltung rechtfertigte; nichts in einer der beiden
-Veröffentlichungen zeigt, dass solches Material je beschafft wurde. Zwei Lesarten stehen offen — dass solches Material nicht existiert,
+Veröffentlichungen zeigt, dass solches Material je beschafft wurde. Die neunte fügt nur eine private E-Mail von 2006 hinzu, aufbewahrt in den Präsidialakten von George W.
+Bush, die eine Geschichte aus dritter Hand über eine geborgene Leiche weitergibt. Zwei Lesarten stehen offen — dass solches Material nicht existiert,
 um freigegeben zu werden (AAROs erklärter Befund), oder dass es außerhalb der
 Reichweite dieses Programms existiert (die Whistleblower-Position, die
 wesentlich auf der noch offenen Auftragnehmerfrage in der ODNI-Richtlinie
