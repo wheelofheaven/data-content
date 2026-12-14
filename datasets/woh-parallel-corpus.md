@@ -14,7 +14,7 @@ keywords = ["parallel corpus", "ancient languages dataset", "biblical Hebrew par
 stats = [
     { label = "Rows", value = "12,030" },
     { label = "Books", value = "62" },
-    { label = "Source languages", value = "16" },
+    { label = "Source languages", value = "17" },
     { label = "License", value = "CC BY-SA 4.0" },
 ]
 
