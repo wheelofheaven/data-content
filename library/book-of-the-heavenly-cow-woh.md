@@ -7,6 +7,9 @@ date = 2026-12-05
 
 [extra]
 same_as = ["https://en.wikipedia.org/wiki/Book_of_the_Heavenly_Cow"]
+hf_dataset = "https://huggingface.co/datasets/wheelofheaven/book-of-the-heavenly-cow-woh"
+kaggle_dataset = "https://www.kaggle.com/datasets/zarazinsfuss/book-of-the-heavenly-cow-woh"
+dataset_license = "CC0"
 translation_status = "complete"
 claim_type = "direct"
 source_family = "egyptian"

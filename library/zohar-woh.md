@@ -7,6 +7,9 @@ date = 2026-12-05
 
 [extra]
 same_as = ["https://en.wikipedia.org/wiki/Zohar"]
+hf_dataset = "https://huggingface.co/datasets/wheelofheaven/zohar-woh"
+kaggle_dataset = "https://www.kaggle.com/datasets/zarazinsfuss/zohar-woh"
+dataset_license = "CC0"
 translation_status = "partial"
 claim_type = "direct"
 source_family = "jewish-mysticism"

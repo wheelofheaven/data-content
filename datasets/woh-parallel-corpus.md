@@ -1,20 +1,20 @@
 +++
 title = "Wheel of Heaven Parallel Corpus"
-description = "11,420 verse-aligned rows across 57 texts — Hebrew, Greek, Ge'ez, Akkadian, Classical Chinese, Prakrit, Pāli — beside new English translations. Free."
+description = "12,030 verse-aligned rows across 62 ancient texts, from Hebrew, Greek and Akkadian to Sanskrit, Pāli and Egyptian, beside new English translations. Free."
 template = "dataset-page.html"
 
 [extra]
 dataset_name = "Wheel of Heaven Parallel Corpus"
-dataset_version = "1.2"
+dataset_version = "1.3"
 license = "CC-BY-SA-4.0"
 license_url = "https://creativecommons.org/licenses/by-sa/4.0/"
-updated = "2026-12-01"
-keywords = ["parallel corpus", "ancient languages dataset", "biblical Hebrew parallel text", "Koine Greek", "Ge'ez", "Coptic", "Akkadian", "cuneiform", "Ugaritic", "Avestan", "Classical Chinese", "Japanese", "Prakrit", "Pāli", "machine translation", "transliteration", "religious texts dataset", "Hugging Face", "open data"]
+updated = "2026-12-14"
+keywords = ["parallel corpus", "ancient languages dataset", "biblical Hebrew parallel text", "Koine Greek", "Ge'ez", "Coptic", "Akkadian", "cuneiform", "Ugaritic", "Avestan", "Classical Chinese", "Japanese", "Prakrit", "Pāli", "Vedic Sanskrit", "Middle Egyptian", "Aramaic", "machine translation", "transliteration", "religious texts dataset", "Hugging Face", "open data"]
 
 stats = [
-    { label = "Rows", value = "11,420" },
-    { label = "Books", value = "57" },
-    { label = "Source languages", value = "14" },
+    { label = "Rows", value = "12,030" },
+    { label = "Books", value = "62" },
+    { label = "Source languages", value = "16" },
     { label = "License", value = "CC BY-SA 4.0" },
 ]
 
@@ -23,12 +23,12 @@ downloads = [
     { label = "Kaggle", url = "https://www.kaggle.com/datasets/zarazinsfuss/woh-parallel-corpus", format = "application/jsonl", note = "The same files as a single Kaggle download." },
 ]
 
-citation_text = "Zinsfuss, Zara. Wheel of Heaven Parallel Corpus, version 1.2. Wheel of Heaven, 2026. CC BY-SA 4.0. https://www.wheelofheaven.world/datasets/woh-parallel-corpus/"
+citation_text = "Zinsfuss, Zara. Wheel of Heaven Parallel Corpus, version 1.3. Wheel of Heaven, 2026. CC BY-SA 4.0. https://www.wheelofheaven.world/datasets/woh-parallel-corpus/"
 citation_bibtex = '''@misc{woh-parallel-corpus,
   title  = {Wheel of Heaven Parallel Corpus},
   author = {Zinsfuss, Zara},
   year   = {2026},
-  note   = {Version 1.2; CC BY-SA 4.0, per-row source licences},
+  note   = {Version 1.3; CC BY-SA 4.0, per-row source licences},
   url    = {https://www.wheelofheaven.world/datasets/woh-parallel-corpus/}
 }'''
 +++
@@ -46,7 +46,11 @@ Manichaean Hymnscroll, Tenrikyō's Ofudesaki, the Kojiki, the Jain Kalpa
 Sūtra in Prakrit, the Korean Podeok-mun and Samguk yusa in Classical Chinese,
 'Abdu'l-Bahá's Tablet of the Universe in Arabic and the Caodai Thánh Ngôn
 Hiệp Tuyển in Vietnamese. Version 1.2 adds the first Buddhist text, the
-Aggañña Sutta (Dīgha Nikāya 27) in Pāli.
+Aggañña Sutta (Dīgha Nikāya 27) in Pāli. Versions 1.2 and 1.3 add four Rig Veda
+hymns and the Śatapatha Brāhmaṇa flood in Vedic Sanskrit, the Enūma eliš
+from its oldest tablets (Tablet I in full and the creation of the world in
+Tablets IV–VI), the opening of the Zohar's Idra Rabba in Aramaic from the
+Friedberg manuscript, and the Egyptian Book of the Heavenly Cow.
 
 ## What each row holds
 
