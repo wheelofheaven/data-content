@@ -1,20 +1,20 @@
 +++
 title = "Wheel of Heaven Parallel Corpus"
-description = "12,030 verse-aligned rows across 62 ancient texts, from Hebrew, Greek and Akkadian to Sanskrit, Pāli and Egyptian, beside new English translations. Free."
+description = "12,282 verse-aligned rows across 65 ancient texts, from Hebrew, Greek and Akkadian to Hittite, Sanskrit and Egyptian, beside new English translations. Free."
 template = "dataset-page.html"
 
 [extra]
 dataset_name = "Wheel of Heaven Parallel Corpus"
-dataset_version = "1.3"
+dataset_version = "1.4"
 license = "CC-BY-SA-4.0"
 license_url = "https://creativecommons.org/licenses/by-sa/4.0/"
-updated = "2026-12-14"
-keywords = ["parallel corpus", "ancient languages dataset", "biblical Hebrew parallel text", "Koine Greek", "Ge'ez", "Coptic", "Akkadian", "cuneiform", "Ugaritic", "Avestan", "Classical Chinese", "Japanese", "Prakrit", "Pāli", "Vedic Sanskrit", "Middle Egyptian", "Aramaic", "machine translation", "transliteration", "religious texts dataset", "Hugging Face", "open data"]
+updated = "2026-12-15"
+keywords = ["parallel corpus", "ancient languages dataset", "biblical Hebrew parallel text", "Koine Greek", "Ge'ez", "Coptic", "Akkadian", "cuneiform", "Ugaritic", "Avestan", "Hittite", "Latin", "Classical Chinese", "Japanese", "Prakrit", "Pāli", "Vedic Sanskrit", "Middle Egyptian", "Aramaic", "machine translation", "transliteration", "religious texts dataset", "Hugging Face", "open data"]
 
 stats = [
-    { label = "Rows", value = "12,030" },
-    { label = "Books", value = "62" },
-    { label = "Source languages", value = "17" },
+    { label = "Rows", value = "12,282" },
+    { label = "Books", value = "65" },
+    { label = "Source languages", value = "19" },
     { label = "License", value = "CC BY-SA 4.0" },
 ]
 
@@ -23,12 +23,12 @@ downloads = [
     { label = "Kaggle", url = "https://www.kaggle.com/datasets/zarazinsfuss/woh-parallel-corpus", format = "application/jsonl", note = "The same files as a single Kaggle download." },
 ]
 
-citation_text = "Zinsfuss, Zara. Wheel of Heaven Parallel Corpus, version 1.3. Wheel of Heaven, 2026. CC BY-SA 4.0. https://www.wheelofheaven.world/datasets/woh-parallel-corpus/"
+citation_text = "Zinsfuss, Zara. Wheel of Heaven Parallel Corpus, version 1.4. Wheel of Heaven, 2026. CC BY-SA 4.0. https://www.wheelofheaven.world/datasets/woh-parallel-corpus/"
 citation_bibtex = '''@misc{woh-parallel-corpus,
   title  = {Wheel of Heaven Parallel Corpus},
   author = {Zinsfuss, Zara},
   year   = {2026},
-  note   = {Version 1.3; CC BY-SA 4.0, per-row source licences},
+  note   = {Version 1.4; CC BY-SA 4.0, per-row source licences},
   url    = {https://www.wheelofheaven.world/datasets/woh-parallel-corpus/}
 }'''
 +++
@@ -50,7 +50,12 @@ Aggañña Sutta (Dīgha Nikāya 27) in Pāli. Versions 1.2 and 1.3 add four Rig 
 hymns and the Śatapatha Brāhmaṇa flood in Vedic Sanskrit, the Enūma eliš
 from its oldest tablets (Tablet I in full and the creation of the world in
 Tablets IV–VI), the opening of the Zohar's Idra Rabba in Aramaic from the
-Friedberg manuscript, and the Egyptian Book of the Heavenly Cow.
+Friedberg manuscript, and the Egyptian Book of the Heavenly Cow. Version 1.4
+adds Hesiod's myth of the five races (Works and Days 109–201) from the oldest
+manuscript and the papyri, the first column of the Hittite Song of Emergence,
+and the Berossus fragments on the kings before the flood from the oldest
+manuscript of Syncellus, with Polyhistor's king list, lost in Greek, in the
+Latin of the Armenian Eusebius.
 
 ## What each row holds
 
@@ -58,7 +63,8 @@ Friedberg manuscript, and the Egyptian Book of the Heavenly Cow.
   by line where a book mixes witnesses.
 - **`original_attestation`**: whether the line comes from a complete manuscript
   tradition, from a Dead Sea Scrolls fragment whose gaps the editor filled, from
-  reconstruction, or from a composite of several tablets.
+  reconstruction, from a composite of several tablets, or, where the original
+  is lost, from an early translation of it (`version-in-translation`).
 - **`transliteration`**, and for cuneiform texts **`cuneiform`** with a
   confidence flag. The cuneiform is back-rendered from the transliteration with
   the OGSL sign list, a reading aid rather than an attested tablet.
@@ -77,7 +83,9 @@ its translation glossary and a book-specific card.
 The Wheel of Heaven layer (translation, commentary, glossary references and the
 transliterations generated for this corpus) is CC0. Some source editions are
 not: the SBL Greek New Testament and the Coptic Scriptorium Gospel of Thomas are
-CC BY 4.0, and the Perseus and First1KGreek texts are CC BY-SA 4.0. Every row
+CC BY 4.0, and so is the TLHdig transliteration of the Song of Emergence; the papyrus
+texts of the Digital Corpus of Literary Papyri are CC BY 3.0; and the Perseus
+and First1KGreek texts are CC BY-SA 4.0. Every row
 names its source licence in `original_license`, so the collection is offered
 under CC BY-SA 4.0 and single rows can be reused under their own terms. The
 Sumerian sources (ETCSL) are not openly licensed; for those books only the
