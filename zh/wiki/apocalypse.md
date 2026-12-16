@@ -26,6 +26,7 @@ see_also = [
     { title = "在元年启封", path = "articles/unsealed-in-year-one", description = "对同一发现的姊妹解读——但以理被封的书被打开，以及古卷内容对这个时代所言说的。" },
     { title = "人类的形状", path = "articles/the-shape-of-humanity", description = "将 1945 年解读为行星有机体的神经系统启动、同时获得自我毁灭能力之时刻的解读文章。" },
     { title = "卡尔·荣格", path = "wiki/carl-jung", description = "荣格的《伊雍》及其对正在终结的双鱼座纪元的双鱼解读。" },
+    { title = "剃刀边缘上的记者", path = "articles/the-reporter-at-the-razors-edge", description = "Annie Jacobsen 关于原子弹、其保密与核战争的著作，被读作 1945 年所开启之时代的记录。" },
 ]
 +++
 

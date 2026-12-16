@@ -26,6 +26,7 @@ see_also = [
     { title = "Descellés en l'an un", path = "articles/unsealed-in-year-one", description = "La lecture complémentaire de la même découverte — le livre scellé de Daniel ouvert, et ce que le contenu des manuscrits dit à l'ère." },
     { title = "La forme de l'humanité", path = "articles/the-shape-of-humanity", description = "L'article qui lit 1945 comme le moment où le système nerveux de l'organisme planétaire s'est mis en marche, en même temps que le pouvoir de se détruire." },
     { title = "Carl Jung", path = "wiki/carl-jung", description = "L'Aion de Jung et la lecture des deux poissons de l'éon des Poissons qui s'achève." },
+    { title = "La reporter sur le fil du rasoir", path = "articles/the-reporter-at-the-razors-edge", description = "Les livres d'Annie Jacobsen sur la bombe, son secret et la guerre nucléaire, lus comme la chronique de l'âge qui s'est ouvert en 1945." },
 ]
 +++
 

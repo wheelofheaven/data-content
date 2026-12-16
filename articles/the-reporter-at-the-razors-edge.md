@@ -2,8 +2,8 @@
 title = "The Reporter at the Razor's Edge"
 description = "Annie Jacobsen has spent twenty years declassifying the machinery built after 1945. Read through the canon, her books map the age called Apocalypse."
 template = "articles-page.html"
-date = 2026-07-06
-draft = true
+date = 2026-12-16
+draft = false
 
 [extra]
 card_summary = "Annie Jacobsen’s investigations of institutions built after 1945, read through the canon’s account of the Apocalypse."
@@ -21,7 +21,7 @@ references = [
     # — The canon under comparison —
     { id = "the-book-which-tells-the-truth", locator = "Chapter 1, ¶47 (the choice of a messenger after the first atomic explosion); Chapter 2, ¶¶55–62 (the Flood as nuclear strike and the orbital ark), ¶¶80–87 (Sodom); Chapter 5, ¶4 (the Aquarius threshold), ¶65; Chapter 6, ¶¶3–6 (geniocracy), ¶25; Chapter 7, ¶¶1–6 ('The atomic bombs'), ¶¶25–27 (the disappeared creators and the inheritance protocol), ¶39" },
     { id = "extraterrestrials-took-me-to-their-planet", locator = "Chapter 2, ¶7 (the August 6 anniversary), ¶¶23–25 (the non-intervention rectification and the cosmic filter), ¶39 (against 'dissuasion'); Chapter 3, ¶172 (the calendar of the new era), ¶178 and ¶257 (apocalypse as the age of revelation), ¶233" },
-    { id = "lets-welcome-the-extraterrestrials", locator = "Raël's commentary (not dictated text): Chapter 1, ¶15 (the thought experiment of the re-seeded Earth), ¶¶47–48 (the deduced flood); Chapter 3, ¶¶56–81 (the responsibility of those who obey orders). The narrated encounter and the Yahweh message (canonical standing not yet ruled): Chapter 2, ¶28 (the never-again vote), ¶59 (Satan's proposal), ¶96 (one chance in a hundred), ¶¶153–219 (the Revelation decode), ¶¶205–209 (the final test; the 666th generation)" },
+    { id = "lets-welcome-the-extraterrestrials", locator = "Raël's commentary (not dictated text): Chapter 3, ¶¶56–81 (the responsibility of those who obey orders). The narrated encounter and the Yahweh message, given through Raël: Chapter 2, ¶28 (the never-again vote), ¶59 (Satan's proposal), ¶96 (one chance in a hundred), ¶¶153–219 (the Revelation decode), ¶¶205–209 (the final test; the 666th generation)" },
     { id = "intelligent-design-message-from-the-designers", locator = "the consolidated English edition of the three messages" },
 
     # — The Jacobsen corpus —
@@ -67,7 +67,7 @@ footnotes = [
     { content = "The TTAPS paper (Turco, Toon, Ackerman, Pollack, Sagan, 1983) introduced the nuclear-winter hypothesis: soot from burning cities lofted into the stratosphere would cut sunlight and crash surface temperatures. Early critics — Thompson and Schneider's 1986 'nuclear autumn' reappraisal — argued the first models overstated the cooling; Sagan's opponents in the defense establishment went further and called the thesis Soviet-aligned disinformation. Modern climate models have moved the estimates back toward severity: Robock and Toon's groups project temperature drops of roughly 27°F under a 150-teragram soot injection, and the 2022 Xia et al. study in Nature Food estimates more than five billion famine deaths after a full US–Russia exchange. Jacobsen's Part V is built on the modern numbers, with both Toon and Robock among her named interviewees." },
     { content = "Göbekli Tepe, in south-eastern Türkiye: a monumental complex of carved megalithic enclosures built by people conventionally described as hunter-gatherers, deliberately buried in antiquity, and dated to roughly 9600–8000 BCE — millennia before pottery, metallurgy, or writing. Klaus Schmidt identified the site's significance in October 1994; Michael Morsch, then a graduate student at his side and later the interviewee who anchors Jacobsen's epilogue, helped make the first finds." },
     { content = "The documented record of Josef Mengele's postwar life, assembled by Gerald Posner and John Ware from family papers, diaries, and forensic identification of his exhumed remains: hiding in Bavaria until 1949, escape to Argentina, flight to Paraguay in 1959 and Brazil in 1960, death by drowning at Bertioga in 1979, exhumation in 1985, DNA confirmation in 1992. At no point does the trail pass through the Soviet Union. Jacobsen interviewed Posner for Area 51 and cites him for Mengele's actual whereabouts — which is to say, her own sourcing contradicts the story her anonymous engineer was told." },
-    { content = "The United States Air Force's own explanations of the 1947 Roswell debris — the 1994 report identifying it with Project Mogul, a then-classified balloon-borne acoustic system for detecting Soviet nuclear tests, and the 1997 report attributing later 'bodies' testimony to anthropomorphic test dummies — remain the mainstream account. It is worth noticing what the Mogul explanation concedes: the debris really was from a secret program for monitoring atomic explosions. Even on the most deflationary reading, Roswell belongs to the nuclear age." },
+    { content = "The United States Air Force's own explanations of the 1947 Roswell debris — the 1994 report identifying it with Project Mogul, a then-classified balloon-borne acoustic system for detecting Soviet nuclear tests, and the 1997 report attributing later 'bodies' testimony to anthropomorphic test dummies — remain the mainstream account. Note what the Mogul explanation concedes: the debris really was from a secret program for monitoring atomic explosions. Even on the most deflationary reading, Roswell belongs to the nuclear age." },
     { content = "Stanislav Petrov, duty officer at the Serpukhov-15 early-warning bunker on the night of September 26, 1983, watched the system report five inbound American ICBMs, judged the attack too small to be real, and declared a false alarm on instinct. The satellites had misread sunlight on cloud tops. Jacobsen recounts the episode at the exact point in her scenario where the same bunker, under her fictional March timeline, reaches the opposite verdict." }
 ]
 +++
@@ -228,8 +228,7 @@ Jacobsen's governing question is asked by two Manhattan Project physicists
 she quotes, Hans Bethe and Henri Sack, protesting the program in 1947:
 "Do we want science at any price?"
 
-The canon's interest in this story is exact rather than general. Its
-sixth chapter opens with a diagnosis of the same pathology the Paperclip
+The canon's sixth chapter opens with a diagnosis of the same pathology the Paperclip
 bargain institutionalized — genius harnessed by the less wise for
 destruction:
 
@@ -255,7 +254,7 @@ text:
 The man who launched the bomb on Hiroshima was only following orders. In
 every powerful country, there are people who are ready to launch nuclear
 missiles in good faith and with a clear conscience, knowing that they are
-only 'doing their duty in executing the orders received'. They are
+only “doing their duty in executing the orders received”. They are
 responsible for their actions! … the man who delivers a bomb on a city is
 more responsible than the one who made the decision.
 {% end %}
@@ -327,7 +326,7 @@ disclosure cycle — the Navy videos, the ODNI reports, the Grusch
 testimony — with "the government would have told us" has *Area 51* to
 answer to. The canon needs nothing from Roswell
 either way: its contact event is Clermont-Ferrand, 1973, six mornings of
-conversation, and the corpus treats the 1947 crash agnostically. Which
+conversation, and the corpus treats the 1947 crash agnostically. That
 clears the ground for the audit this article owes.
 
 ### The audit: the engineer's story
@@ -481,8 +480,8 @@ attributed to Yahweh that decodes the Book of
 {% libref(book="revelation", chapter=6, verse=12) %}Revelation{% end %} —
 within the frame, a vision shown to John "through a visualizer similar to
 your television sets" of the events awaiting the Age of Apocalypse.
-Whether that chapter of the third book counts as dictated Message is not
-yet settled in this project. The decode is, verse by verse, a nuclear-war
+The project reads it, like the Keys in the second book, as Yahweh speaking
+through Raël. The decode is, verse by verse, a nuclear-war
 scenario. The sixth seal:
 
 {% library(book="lets-welcome-the-extraterrestrials", chapter=2, verse=153) %}
@@ -594,17 +593,8 @@ will seed — these are its last lines:
 >
 > — *Nuclear War: A Scenario*, Part V, "24,000 Years Later"
 
-Set beside that ending, now, a thought experiment Raël offered in 1979,
-in his own answers to readers rather than in dictated text — an aid for
-readers struggling with the idea that Genesis records laboratory work:
-
-{% library(book="lets-welcome-the-extraterrestrials", chapter=1, verse=15) %}
-Imagine that an atomic war breaks out tomorrow, and all life on Earth is
-destroyed. Then 10,000 years later, extra-terrestrials settle down to
-create new living organisms…
-{% end %}
-
-The symmetry is close, and the two sides claim different things. Jacobsen's epilogue is a warning: this could
+Set the canon's account of the Flood beside that ending. Jacobsen's
+epilogue is a warning: this could
 happen, and if it does, the record of who we were will decay into
 mythology. The canon's position is that a version of it *already
 happened* — that the {% wiki(slug="great-flood") %}Great Flood{% end %} of
@@ -627,13 +617,7 @@ Ea's recorded protest that a flood, unlike a lion or a famine, takes
 everyone. What Jacobsen contributes to the file, without intending to, is
 the phenomenology of the aftermath. Her Part V describes survivors under
 a blackened sky, the return to foraging, the loss within generations of
-the knowledge of what the flash had been. Raël's own commentary
-approaches the aftermath from the far side: answering a reader, he argues that continual rain would have spared every boat and every
-sailor, so a Flood that left survivors only in Noah's vessel was a
-colossal cataclysm that overturned the surface of the Earth, not the
-rainfall it is generally thought to have been
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=1, verse=48) %}LWTE 1:48{% end %}).
-Jacobsen herself reaches for the pattern in miniature: she recounts how
+the knowledge of what the flash had been. Jacobsen herself reaches for the pattern in miniature: she recounts how
 Robert Plot, director of Oxford's Ashmolean Museum, confronted with a
 dinosaur femur in 1677, drew it for a learned journal and identified it
 as the bone of a giant — an accurate record filed under the only frame
@@ -744,7 +728,7 @@ repopulate a devastated Earth
 ({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=23) %}ETTMTTP 2:23{% end %}).
 In the third book's Yahweh message, the wager even has a named
 adversary: the {% wiki(slug="satan") %}Satan{% end %} faction of the
-{% wiki(slug="council-of-the-eternals") %}Council of the Eternals{% end %},
+{% wiki(slug="council-of-eternals") %}Council of the Eternals{% end %},
 which holds that synthetic species are irredeemably violent and regards
 humanity's final test as "the last opportunity for Satan to prove that he
 was right"
@@ -822,4 +806,4 @@ and the canon are on the same side of the wager.
   Truth*](/library/the-book-which-tells-the-truth/), chapters 2 and 7, for the canon passages quoted throughout, and
   [*Let's Welcome the
   Extraterrestrials*](/library/lets-welcome-the-extraterrestrials/),
-  chapters 1–3, for Raël's commentary and the Yahweh message.
+  chapters 2 and 3, for the Yahweh message and Raël's commentary.

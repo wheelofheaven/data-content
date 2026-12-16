@@ -28,6 +28,7 @@ see_also = [
     { title = "Unsealed in Year One", path = "articles/unsealed-in-year-one", description = "The companion reading of the same find — Daniel's sealed book opened, and what the scrolls' contents say to the era." },
     { title = "The Shape of Humanity", path = "articles/the-shape-of-humanity", description = "The Explainer reading 1945 as the moment the planetary organism's nervous system switched on alongside the power to end itself." },
     { title = "Carl Jung", path = "wiki/carl-jung", description = "Jung's Aion and the two-fishes reading of the Piscean aeon now ending." },
+    { title = "The Reporter at the Razor's Edge", path = "articles/the-reporter-at-the-razors-edge", description = "Annie Jacobsen's books on the bomb, its secrecy and nuclear war, read as the record of the age that opened in 1945." },
 ]
 +++
 

@@ -26,6 +26,7 @@ see_also = [
     { title = "在元年被開啟", path = "articles/unsealed-in-year-one", description = "對同一發現的姊妹篇解讀——但以理被封住的書被開啟,以及古卷內容對這個時代所說的話。" },
     { title = "人類的形狀", path = "articles/the-shape-of-humanity", description = "此解說文將 1945 年讀作行星有機體神經系統啟動、同時獲得自我毀滅之力的時刻。" },
     { title = "卡爾·榮格", path = "wiki/carl-jung", description = "榮格的《伊雍》,以及對正在結束的雙魚座紀元所作的「雙魚」解讀。" },
+    { title = "剃刀邊緣上的記者", path = "articles/the-reporter-at-the-razors-edge", description = "安妮·雅各布森關於原子彈、其保密與核戰爭的著作,被讀作 1945 年所開啟之時代的紀錄。" },
 ]
 +++
 

@@ -26,6 +26,7 @@ see_also = [
     { title = "Desellados en el año uno", path = "articles/unsealed-in-year-one", description = "La lectura complementaria del mismo hallazgo: el libro sellado de Daniel abierto, y lo que el contenido de los manuscritos dice a la era." },
     { title = "La forma de la humanidad", path = "articles/the-shape-of-humanity", description = "El Explicativo que lee 1945 como el momento en que el sistema nervioso del organismo planetario se encendió junto con el poder de acabar consigo mismo." },
     { title = "Carl Jung", path = "wiki/carl-jung", description = "El Aion de Jung y la lectura de los dos peces del eón de Piscis que ahora termina." },
+    { title = "La reportera en el filo de la navaja", path = "articles/the-reporter-at-the-razors-edge", description = "Los libros de Annie Jacobsen sobre la bomba, su secreto y la guerra nuclear, leídos como el registro de la era que se abrió en 1945." },
 ]
 +++
 

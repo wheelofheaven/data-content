@@ -26,6 +26,7 @@ see_also = [
     { title = "원년에 봉인이 풀리다", path = "articles/unsealed-in-year-one", description = "같은 발견에 대한 짝을 이루는 독해 — 봉인된 다니엘의 책이 열리고, 두루마리의 내용이 이 시대에 무엇을 말하는가." },
     { title = "인류의 형상", path = "articles/the-shape-of-humanity", description = "1945년을 행성 유기체의 신경계가 스스로를 끝낼 힘과 함께 켜진 순간으로 읽는 해설." },
     { title = "카를 융", path = "wiki/carl-jung", description = "융의 『아이온』과, 이제 끝나 가는 물고기자리 시대에 대한 두 물고기 독해." },
+    { title = "면도날 끝에 선 기자", path = "articles/the-reporter-at-the-razors-edge", description = "폭탄, 그 비밀주의, 핵전쟁에 관한 Annie Jacobsen의 책들을 1945년에 열린 시대의 기록으로 읽습니다." },
 ]
 +++
 

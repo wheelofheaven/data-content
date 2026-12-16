@@ -25,7 +25,8 @@ see_also = [
     { title = "Die Schriftrollen, die im Jahr eins erwachten", path = "articles/the-scrolls-that-woke-in-year-one", description = "Die Schriftrollen vom Toten Meer kamen im Jahr eins der Zeitrechnung der Ära ans Licht — die Enthüllung, gelesen vor dem Hintergrund des Handschriftenfunds." },
     { title = "Entsiegelt im Jahr eins", path = "articles/unsealed-in-year-one", description = "Die begleitende Lesart desselben Fundes — Daniels versiegeltes Buch geöffnet, und was der Inhalt der Rollen der Ära sagt." },
     { title = "Die Gestalt der Menschheit", path = "articles/the-shape-of-humanity", description = "Der Artikel, der 1945 als den Moment liest, in dem sich das Nervensystem des planetaren Organismus einschaltete, zugleich mit der Macht, sich selbst zu beenden." },
-    { title = "Carl Jung", path = "wiki/carl-jung", description = "Jungs Aion und die Lesart der zwei Fische für den nun endenden Fische-Äon." }
+    { title = "Carl Jung", path = "wiki/carl-jung", description = "Jungs Aion und die Lesart der zwei Fische für den nun endenden Fische-Äon." },
+    { title = "Die Reporterin auf Messers Schneide", path = "articles/the-reporter-at-the-razors-edge", description = "Annie Jacobsens Bücher über die Bombe, ihre Geheimhaltung und den Atomkrieg, gelesen als Aufzeichnung des Zeitalters, das 1945 begann." }
 ]
 +++
 

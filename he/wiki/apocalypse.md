@@ -27,6 +27,7 @@ see_also = [
     { title = "נחתמו עד השנה הראשונה", path = "articles/unsealed-in-year-one", description = "הקריאה המשלימה של אותה תגלית — ספרו החתום של דניאל נפתח, ומה שתוכן המגילות אומר לעידן." },
     { title = "צורתה של האנושות", path = "articles/the-shape-of-humanity", description = "המאמר הקורא את 1945 כרגע שבו הופעלה מערכת העצבים של האורגניזם הפלנטרי, יחד עם הכוח להשמיד את עצמו." },
     { title = "קרל יונג", path = "wiki/carl-jung", description = "ספרו של יונג Aion וקריאת שני הדגים של עידן הדגים המסתיים כעת." },
+    { title = "הכתבת על חוד התער", path = "articles/the-reporter-at-the-razors-edge", description = "ספריה של אנני ג'ייקובסן על הפצצה, על החשאיות שסביבה ועל מלחמה גרעינית, נקראים כתיעוד של העידן שנפתח ב-1945." },
 ]
 +++
 

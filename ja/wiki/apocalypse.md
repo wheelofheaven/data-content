@@ -26,6 +26,7 @@ see_also = [
     { title = "元年に封を解かれて", path = "articles/unsealed-in-year-one", description = "同じ発見についての姉妹編の読解。封じられたダニエルの書が開かれ、文書の内容がこの時代に何を語るのか。" },
     { title = "人類の形", path = "articles/the-shape-of-humanity", description = "1945年を、惑星規模の有機体の神経系が、自らを終わらせる力とともに起動した瞬間として読む解説記事。" },
     { title = "カール・ユング", path = "wiki/carl-jung", description = "ユングの『アイオーン』と、いま終わりつつある魚座のアイオーンについての二匹の魚の読解。" },
+    { title = "剃刀の刃に立つ記者", path = "articles/the-reporter-at-the-razors-edge", description = "爆弾、その秘密主義、そして核戦争をめぐるアニー・ジェイコブセンの著作を、1945年に開いた時代の記録として読む。" },
 ]
 +++
 
