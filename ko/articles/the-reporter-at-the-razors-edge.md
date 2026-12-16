@@ -612,7 +612,7 @@ NORAD의 컴퓨터들로 하여금 소련 미사일이 날아오고 있다고 �
 다시 사람으로 채울 준비가 되어 있다는 것입니다
 ({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=23) %}ETTMTTP 2:23{% end %}).
 세 번째 책의 야훼 메시지에서 그 내기에는 이름 붙은 적수까지 있습니다.
-{% wiki(slug="council-of-eternals") %}영원자 평의회{% end %}의
+{% wiki(slug="council-of-the-eternals") %}영원자 평의회{% end %}의
 {% wiki(slug="satan") %}사탄{% end %} 분파로, 그들은 합성된 종은 구제할 수 없을 만큼 폭력적이라고
 보며 인류의 최종 시험을 "사탄이 자신이 옳았음을 증명할 마지막 기회"로 여깁니다
 ({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=205) %}LWTE 2:205{% end %}).

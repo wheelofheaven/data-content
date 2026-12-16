@@ -773,7 +773,7 @@ que les sigue») y a repoblar una Tierra devastada
 ({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=23) %}ETTMTTP 2:23{% end %}).
 En el mensaje de Yahvé del tercer libro, la apuesta tiene incluso un
 adversario con nombre: la facción de {% wiki(slug="satan") %}Satán{% end %}
-en el {% wiki(slug="council-of-eternals") %}Consejo de los Eternos{% end %},
+en el {% wiki(slug="council-of-the-eternals") %}Consejo de los Eternos{% end %},
 que sostiene que las especies sintéticas son irremediablemente violentas y
 considera la prueba final de la humanidad como «la última posibilidad para
 Satán de demostrar que tenía razón»

@@ -803,7 +803,7 @@ suivent le dernier messager, et à repeupler une Terre dévastée
 ({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=23) %}ETTMTTP 2:23{% end %}).
 Dans le message de Yahvé du troisième livre, le pari a même un adversaire
 nommé : la faction de {% wiki(slug="satan") %}Satan{% end %} au sein du
-{% wiki(slug="council-of-eternals") %}Conseil des Éternels{% end %}, qui
+{% wiki(slug="council-of-the-eternals") %}Conseil des Éternels{% end %}, qui
 soutient que les espèces synthétiques sont irrémédiablement violentes et
 voit dans l'épreuve finale de l'humanité « la dernière possibilité pour
 Satan de prouver qu'il avait raison »

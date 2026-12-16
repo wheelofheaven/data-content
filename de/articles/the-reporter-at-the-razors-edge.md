@@ -810,7 +810,7 @@ bevölkern
 ({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=23) %}ETTMTTP 2:23{% end %}).
 In der Yahweh-Botschaft des dritten Buches hat die Wette sogar einen
 benannten Gegenspieler: die {% wiki(slug="satan") %}Satan{% end %}-Fraktion
-des {% wiki(slug="council-of-eternals") %}Rates der Ewigen{% end %}, die
+des {% wiki(slug="council-of-the-eternals") %}Rates der Ewigen{% end %}, die
 der Ansicht ist, synthetische Arten seien unrettbar gewalttätig, und die
 letzte Prüfung der Menschheit als „die letzte Gelegenheit für Satan“
 betrachtet, „zu beweisen, dass er recht hatte“
