@@ -6,6 +6,11 @@ date = 2026-12-16
 draft = false
 
 [extra]
+translation_status = "ai_reviewed"
+translation_updated = "2026-12-16"
+source_updated = "2026-12-16"
+translation_stale = false
+translation_sync = 100
 card_summary = "Les enquêtes d'Annie Jacobsen sur les institutions bâties après 1945, lues à travers le récit que le canon fait de l'Apocalypse."
 claim_type = "inferred"
 core_claim_ids = ["woh-claim-0057"]

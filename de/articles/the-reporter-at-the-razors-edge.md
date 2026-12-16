@@ -6,6 +6,11 @@ date = 2026-12-16
 draft = false
 
 [extra]
+translation_status = "ai_reviewed"
+translation_updated = "2026-12-16"
+source_updated = "2026-12-16"
+translation_stale = false
+translation_sync = 100
 card_summary = "Annie Jacobsens Recherchen über die nach 1945 errichteten Institutionen, gelesen durch den Bericht des Kanons über die Apokalypse."
 claim_type = "inferred"
 core_claim_ids = ["woh-claim-0057"]

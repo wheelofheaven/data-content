@@ -6,6 +6,11 @@ date = 2026-12-16
 draft = false
 
 [extra]
+translation_status = "ai_reviewed"
+translation_updated = "2026-12-16"
+source_updated = "2026-12-16"
+translation_stale = false
+translation_sync = 100
 card_summary = "Annie Jacobsen 对 1945 年之后所建立之机构的调查，透过正典对启示时代的叙述来解读。"
 claim_type = "inferred"
 core_claim_ids = ["woh-claim-0057"]

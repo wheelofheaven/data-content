@@ -6,6 +6,11 @@ date = 2026-12-16
 draft = false
 
 [extra]
+translation_status = "ai_reviewed"
+translation_updated = "2026-12-16"
+source_updated = "2026-12-16"
+translation_stale = false
+translation_sync = 100
 card_summary = "1945년 이후에 세워진 제도들에 대한 Annie Jacobsen의 탐사를, 묵시에 관한 정경의 서술을 통해 읽습니다."
 claim_type = "inferred"
 core_claim_ids = ["woh-claim-0057"]

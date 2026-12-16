@@ -6,6 +6,11 @@ date = 2026-12-16
 draft = false
 
 [extra]
+translation_status = "ai_reviewed"
+translation_updated = "2026-12-16"
+source_updated = "2026-12-16"
+translation_stale = false
+translation_sync = 100
 card_summary = "1945年以後に築かれた諸機関をめぐるアニー・ジェイコブセンの調査を、正典の語る黙示の記述を通して読みます。"
 claim_type = "inferred"
 core_claim_ids = ["woh-claim-0057"]

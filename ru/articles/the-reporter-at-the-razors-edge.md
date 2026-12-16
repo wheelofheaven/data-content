@@ -6,6 +6,11 @@ date = 2026-12-16
 draft = false
 
 [extra]
+translation_status = "ai_reviewed"
+translation_updated = "2026-12-16"
+source_updated = "2026-12-16"
+translation_stale = false
+translation_sync = 100
 card_summary = "Расследования Энни Джейкобсен об институтах, созданных после 1945 года, прочитанные через рассказ канона об Апокалипсисе."
 claim_type = "inferred"
 core_claim_ids = ["woh-claim-0057"]
