@@ -1,7 +1,7 @@
 +++
 title = "Etana"
 slug = "etana-woh"
-description = "Etana from its two oldest tablets: the serpent and the eagle break their oath, the gods set no king over the people, and the eagle speaks with Etana. Provisional."
+description = "Etana from its two oldest tablets: the eagle breaks its oath to the serpent, the gods set no king over the people, and the eagle speaks with Etana. Provisional."
 template = "library-book.html"
 date = 2026-12-15
 updated = 2026-12-16
