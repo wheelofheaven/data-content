@@ -1,18 +1,18 @@
 +++
 title = "Wheel of Heaven Parallel Corpus"
-description = "12,479 verse-aligned rows across 67 ancient texts, from Hebrew, Greek and Akkadian to Hittite, Sanskrit and Egyptian, beside new English translations. Free."
+description = "12,708 verse-aligned rows across 67 ancient texts, from Hebrew, Greek and Akkadian to Hittite, Sanskrit and Egyptian, beside new English translations. Free."
 template = "dataset-page.html"
 
 [extra]
 dataset_name = "Wheel of Heaven Parallel Corpus"
-dataset_version = "1.7"
+dataset_version = "1.8"
 license = "CC-BY-SA-4.0"
 license_url = "https://creativecommons.org/licenses/by-sa/4.0/"
-updated = "2026-12-15"
+updated = "2026-12-19"
 keywords = ["parallel corpus", "ancient languages dataset", "biblical Hebrew parallel text", "Koine Greek", "Ge'ez", "Coptic", "Akkadian", "cuneiform", "Ugaritic", "Avestan", "Hittite", "Latin", "Classical Chinese", "Japanese", "Prakrit", "Pāli", "Vedic Sanskrit", "Middle Egyptian", "Aramaic", "machine translation", "transliteration", "religious texts dataset", "Hugging Face", "open data"]
 
 stats = [
-    { label = "Rows", value = "12,479" },
+    { label = "Rows", value = "12,708" },
     { label = "Books", value = "67" },
     { label = "Source languages", value = "19" },
     { label = "License", value = "CC BY-SA 4.0" },
@@ -23,12 +23,12 @@ downloads = [
     { label = "Kaggle", url = "https://www.kaggle.com/datasets/zarazinsfuss/woh-parallel-corpus", format = "application/jsonl", note = "The same files as a single Kaggle download." },
 ]
 
-citation_text = "Zinsfuss, Zara. Wheel of Heaven Parallel Corpus, version 1.7. Wheel of Heaven, 2026. CC BY-SA 4.0. https://www.wheelofheaven.world/datasets/woh-parallel-corpus/"
+citation_text = "Zinsfuss, Zara. Wheel of Heaven Parallel Corpus, version 1.8. Wheel of Heaven, 2026. CC BY-SA 4.0. https://www.wheelofheaven.world/datasets/woh-parallel-corpus/"
 citation_bibtex = '''@misc{woh-parallel-corpus,
   title  = {Wheel of Heaven Parallel Corpus},
   author = {Zinsfuss, Zara},
   year   = {2026},
-  note   = {Version 1.7; CC BY-SA 4.0, per-row source licences},
+  note   = {Version 1.8; CC BY-SA 4.0, per-row source licences},
   url    = {https://www.wheelofheaven.world/datasets/woh-parallel-corpus/}
 }'''
 +++
@@ -59,7 +59,9 @@ Latin of the Armenian Eusebius. Version 1.5 adds the Memphite Theology,
 read whole from the first usable copy of the Shabaka Stone (Provisional).
 Version 1.6 adds Etana from its oldest tablet, the Old Babylonian Morgan
 tablet (Provisional). Version 1.7 adds Etana's other Old Babylonian
-tablet, from Susa (Provisional).
+tablet, from Susa (Provisional). Version 1.8 completes Etana in all
+three versions, adding the Middle Assyrian tablets and the Nineveh
+Tablet III with the flight on the eagle (Provisional).
 
 ## What each row holds
 
