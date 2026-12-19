@@ -23,7 +23,7 @@ The book contains 7 chapters and is available in the following languages:
 - **ES**: El Libro que Dice la Verdad
 - **RU**: Книга, которая говорит правду
 - **JA**: 真実を語る本
-- **ZH**: 说真话的书
+- **ZH**: 揭示真相之书
 
 ## Features
 

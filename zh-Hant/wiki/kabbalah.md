@@ -37,8 +37,8 @@ historical_phases = "奠基期（古代晚期，Sefer Yetzirah）；中世紀興
 framework_position = "語料對任何宗教傳統所給予的最正面評價：卡巴拉是「最接近真相的書」，其 sefirot 宇宙論被解讀為對耶洛因有結構之多元性的保存記憶"
 chain_of_tradition_claim = "*Shalshelet ha-Kabbalah*（「傳統之鏈」）——一種經由摩西傳給約書亞、長老、先知與大議會的教導；卡巴拉學者將其古老程度推溯到西奈之前的史前起源"
 distinguished_from = "主流拉比猶太教（將 sefirot 置於嚴格的一神論之內）；基督教卡巴拉／Cabala（文藝復興時期基督教的挪用）；赫密士 Qabalah（現代西方秘傳的挪用）；更廣泛的猶太神秘主義傳統（包括非卡巴拉的流派）"
-status_in_source_material = "有文獻記載；《訴說真相之書》中〈一切宗教的根源〉段落是主要來源；語料後來的材料延伸了對 *sefirot* 以及 *Shi'ur Qomah* 帕拉桑數字的解讀"
-principal_text_for_framework_engagement = "《訴說真相之書》（1974），〈一切宗教的根源〉；*Shi'ur Qomah* 及其耶洛因母星解讀（見解說文〈最接近真相的書〉）；Jean Sendy，取材自 Alexandre Safran 的 *La Cabale*（1960）"
+status_in_source_material = "有文獻記載；《揭示真相之書》中〈一切宗教的根源〉段落是主要來源；語料後來的材料延伸了對 *sefirot* 以及 *Shi'ur Qomah* 帕拉桑數字的解讀"
+principal_text_for_framework_engagement = "《揭示真相之書》（1974），〈一切宗教的根源〉；*Shi'ur Qomah* 及其耶洛因母星解讀（見解說文〈最接近真相的書〉）；Jean Sendy，取材自 Alexandre Safran 的 *La Cabale*（1960）"
 +++
 
 **Kabbalah** (Hebrew: קַבָּלָה, *Qabbalah*, "received tradition") is the

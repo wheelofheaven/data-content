@@ -250,4 +250,4 @@ footnotes = [
 - {% wiki(slug="humanitarianism") %}人道主义{% end %}、{% wiki(slug="paradism") %}乐园主义{% end %}与{% wiki(slug="geniocracy") %}天才政治{% end %}词条，关于本文以比较方式阅读的学说内容——以及{% wiki(slug="new-commandments") %}新诫命{% end %}词条，关于它们所属的七部分纲领。
 - {% wiki(slug="cyberparadism") %}赛博乐园主义{% end %}词条，关于那场当代美学运动——八条法则与六项征兆——丰裕纲领借由它作为一种视觉文化流传。
 - {% wiki(slug="golden-age") %}黄金时代{% end %}、{% wiki(slug="great-return") %}大归来{% end %}与{% wiki(slug="embassy") %}大使馆{% end %}词条，关于那把叉子，这一纲领是它明亮的那一个叉齿。
-- [*讲述真相之书*](/library/the-book-which-tells-the-truth/)第 6 章与第 7 章，以及[*外星人带我去他们的行星*](/library/extraterrestrials-took-me-to-their-planet/)第 2 章与第 3 章，关于通篇所引的正典段落。
+- [*揭示真相之书*](/library/the-book-which-tells-the-truth/)第 6 章与第 7 章，以及[*外星人带我去他们的行星*](/library/extraterrestrials-took-me-to-their-planet/)第 2 章与第 3 章，关于通篇所引的正典段落。

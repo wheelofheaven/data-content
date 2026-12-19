@@ -35,7 +35,7 @@ references = [
     { title = "Dogon Restudied: A Field Evaluation of the Work of Marcel Griaule (多貢再研究:對馬塞爾·格里奧勒工作的田野評估)", author = "瓦爾特·E·A·范貝克", publication = "Current Anthropology 32 (2), 139-167", date = "1991 年", medium = "academic-paper", url = "https://pure.uvt.nl/ws/portalfiles/portal/1002365/dogonrestudied.pdf" },
     { title = "Broca's Brain: Reflections on the Romance of Science (布洛卡的腦:對科學浪漫的反思)", author = "卡爾·薩根", date = "1979 年", medium = "nonfiction-book", description = "收錄多貢-天狼星爭議的章節,質疑諾莫天文學主張的傳播論起源。" },
     { title = "Investigating the Sirius Mystery (調查天狼星之謎)", author = "伊恩·里德帕斯", publication = "Skeptical Inquirer 3 (1), 56-62", date = "1978 年", medium = "academic-paper" },
-    { title = "Le Livre qui dit la vérité (訴說真相之書)", author = "克勞德·沃里隆 (雷爾)", date = "1974 年", medium = "religious-text", path = "/library/lets-welcome-the-extraterrestrials/" },
+    { title = "Le Livre qui dit la vérité (揭示真相之書)", author = "克勞德·沃里隆 (雷爾)", date = "1974 年", medium = "religious-text", path = "/library/lets-welcome-the-extraterrestrials/" },
     { title = "Les Extra-Terrestres m'ont emmené sur leur planète (外星人帶我到他們的行星)", author = "克勞德·沃里隆 (雷爾)", date = "1975 年", medium = "religious-text", path = "/library/extraterrestrials-took-me-to-their-planet/" },
     { title = "Jurassic Park (侏羅紀公園)", author = "麥可·克萊頓", date = "1990 年", medium = "fiction-book" },
     { title = "Jurassic Park (侏羅紀公園)", author = "史蒂芬·史匹柏執導;麥可·克萊頓與大衛·凱普編劇", date = "1993 年", medium = "movie" },

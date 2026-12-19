@@ -86,7 +86,7 @@ distinguished_from = "天體生物學／外空生物學（研究地球以外的�
 
 ## 在主要來源中
 
-正典關於被造生命之材料的陳述為數不多，而且都是報告：《訴說真相之書》（1974）與《外星人帶我到他們的行星》（1975）中口授的訊息，以及雷爾本人在《歡迎外星人》（1979）中的評註。以下引文取自法文底本。
+正典關於被造生命之材料的陳述為數不多，而且都是報告：《揭示真相之書》（1974）與《外星人帶我到他們的行星》（1975）中口授的訊息，以及雷爾本人在《歡迎外星人》（1979）中的評註。以下引文取自法文底本。
 
 {% claim(type="direct", id="woh-claim-0074") %}正典把耶洛因在地球上所造的生命描述為由化學合成：植物細胞是 « à partir de rien d'autre que des produits chimiques »（「僅僅用化學產物」，TBWTT-2:16）創造出來的，此前他們已在自己的母星上進行過 « cellules vivantes en éprouvettes »（「試管中的活細胞」，TBWTT-2:2）的研究。{% end %}雷爾的評註以同樣的措辭解讀〈創世記〉2:7——神用地上的塵土造人，用的是希伯來語中陶匠的動詞 *yāṣar*：創造者 « a pris un peu des composants chimiques que l'on trouve dans la terre et ils les a combinés scientifiquement »（「取了一些在土中找到的化學成分，並科學地把它們組合起來」，LWTE-1:148）。
 

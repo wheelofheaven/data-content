@@ -34,7 +34,7 @@ relationship_to_mainstream_cosmology = "有別於大霹靂宇宙學（有限的�
 relationship_to_other_framework_entries = "Foundational; Fractal Cosmology operates as spatial dimension within Infinity; Mass Effect operates as temporal dimension; Cosmic Chain operates as causal-cosmic-civilizational dimension; Four Levels operates as ethical-practical correlate"
 distinguished_from = "大霹靂宇宙學（有限的年齡與有限的可觀測範圍）；單純的數學無限（一種表述，而非基礎框架）；超自然神祇框架（將「神」與無限混為一談）；主流的多重宇宙提案（多宇宙結構，而非無止境的無限層級）"
 status_in_source_material = "雷爾派來源材料在多處段落中明確闡述此框架；語料將其表述為三個相互強化的維度，則超出了來源直接提供的內容"
-principal_text = "*訴說真相之書*（沃里隆／雷爾，1974）；*外星人帶我到他們的行星*（1975），〈既無神亦無靈魂〉；*歡迎外星人*（1979），〈誰創造了創造者的創造者？〉及多處問答段落；Wheel of Heaven 文集結語第 II 節"
+principal_text = "*揭示真相之書*（沃里隆／雷爾，1974）；*外星人帶我到他們的行星*（1975），〈既無神亦無靈魂〉；*歡迎外星人*（1979），〈誰創造了創造者的創造者？〉及多處問答段落；Wheel of Heaven 文集結語第 II 節"
 +++
 
 **Infinity** is the foundational cosmological framework of the Wheel of Heaven corpus. It holds that **the cosmos is infinite along three mutually reinforcing dimensions**: infinite in **spatial extent** (no boundary, no edge, no center), infinite in **temporal extent** (no beginning, no end), and infinite in **hierarchical scale** (no smallest scale, no largest scale). Its source warrant is the Yahweh-delivered passages in *The Book Which Tells the Truth* (1974) and *Extra-Terrestrials Took Me to Their Planet* (1975), developed through the Outro Section II of *timeline.epub*. Within it, **Fractal Cosmology** is the spatial dimension, the **{% wiki(slug="mass-effect") %}Mass Effect{% end %}** the temporal-scaling dimension, the **Cosmic Chain** the causal-cosmic-civilizational dimension, and the **Four Levels** the ethical-practical correlate.

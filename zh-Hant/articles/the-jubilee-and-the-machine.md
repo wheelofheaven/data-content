@@ -266,4 +266,4 @@ footnotes = [
 - {% wiki(slug="humanitarianism") %}人道主義{% end %}、{% wiki(slug="paradism") %}樂園主義{% end %}與{% wiki(slug="geniocracy") %}天才政治{% end %}條目，提供本文以比較方式閱讀的學說內容——以及{% wiki(slug="new-commandments") %}新誡命{% end %}條目，說明它們所屬的七部分綱領。
 - {% wiki(slug="cyberparadism") %}賽博樂園主義{% end %}條目，介紹那場當代美學運動——八條法則與六項徵兆——豐裕綱領透過它以一種視覺文化流傳。
 - {% wiki(slug="golden-age") %}黃金時代{% end %}、{% wiki(slug="great-return") %}大歸來{% end %}與{% wiki(slug="embassy") %}大使館{% end %}條目，說明這套綱領作為其光明分叉的那把叉子。
-- [《訴說真相之書》](/library/the-book-which-tells-the-truth/)第六章與第七章，以及[《外星人帶我到他們的行星》](/library/extraterrestrials-took-me-to-their-planet/)第二章與第三章，提供全文所引用的正典段落。
+- [《揭示真相之書》](/library/the-book-which-tells-the-truth/)第六章與第七章，以及[《外星人帶我到他們的行星》](/library/extraterrestrials-took-me-to-their-planet/)第二章與第三章，提供全文所引用的正典段落。

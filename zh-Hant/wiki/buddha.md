@@ -118,7 +118,7 @@ corpus_identification = "文集依本計畫創立者的編輯決定（2026-11-08
 
 ### 作見證的諸傳統
 
-在第一部訊息《[訴說真相之書](/zh-Hant/library/the-book-which-tells-the-truth/)》（1974）中，耶洛因把「佛教、伊斯蘭教、摩門教徒」列於「以多多少少隱晦的方式見證我們之工作」的宗教之中（TBWTT-5:54）。{{ cite(id="the-book-which-tells-the-truth", text="[3]", title="The Book Which Tells the Truth, TBWTT-5:54") }}{% claim(type="direct", id="woh-claim-0027") %}正典把自己呈現為現存諸宗教之去神祕化的共同源頭，並把佛教列於為同一批創造者作見證的諸傳統之中。{% end %}這一對佛教的記述屬於正典，並不包含任何佛教徒接受它的主張。
+在第一部訊息《[揭示真相之書](/zh-Hant/library/the-book-which-tells-the-truth/)》（1974）中，耶洛因把「佛教、伊斯蘭教、摩門教徒」列於「以多多少少隱晦的方式見證我們之工作」的宗教之中（TBWTT-5:54）。{{ cite(id="the-book-which-tells-the-truth", text="[3]", title="The Book Which Tells the Truth, TBWTT-5:54") }}{% claim(type="direct", id="woh-claim-0027") %}正典把自己呈現為現存諸宗教之去神祕化的共同源頭，並把佛教列於為同一批創造者作見證的諸傳統之中。{% end %}這一對佛教的記述屬於正典，並不包含任何佛教徒接受它的主張。
 
 ## 其他解讀與批評性解讀
 

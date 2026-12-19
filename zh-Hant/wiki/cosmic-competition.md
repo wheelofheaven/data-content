@@ -36,7 +36,7 @@ explicit_articulation = "耶穌的撒種比喻（馬太福音 13:3-9，約西元
 current_phase = "水瓶座時代的實際評估；繼承門檻將在當前數十年間變得可以判定"
 distinguished_from = "宇宙鏈（更廣的反覆模式）；具體的地球計畫（聯盟在地球一方的具體運作）；水瓶座時代的開啟（具體的當前階段）；啟示（更廣的揭露事件）"
 principal_text = "馬太福音 13:3–9（撒種的比喻）；馬太福音 13:18–30（耶穌的解釋）；馬太福音 6:10（主禱文的核心祈求）"
-principal_framework_source = "《訴說真相之書》（沃里隆／雷爾，1974），〈平行的人類〉"
+principal_framework_source = "《揭示真相之書》（沃里隆／雷爾，1974），〈平行的人類〉"
 +++
 
 **Cosmic Competition** is the framework concept developed in the Wheel of Heaven corpus to organize the Raëlian source material's account of the broader cosmological situation in which Earth's humanity exists. {% claim(type="framework", id="woh-claim-0047") %}The framework reads Earth's humanity as one of multiple humanities created by the Elohim alliance on multiple worlds in our galactic neighborhood, with each humanity being evaluated against the standard of moral and scientific maturity required for **inheritance** — for receiving the alliance's accumulated knowledge and becoming the next link in the cosmic chain of creation.{% end %} The framework integrates several distinct strands of source material into a systematic account: the parable-of-the-sower passage of *The Book Which Tells the Truth* (1974), in which Jesus's parable is read as the explicit articulation of the multiple-humanities framework; the Aries-age discovery material concerning the Elohim's recognition that they themselves had been created within the same broader pattern; and the broader Aquarian-age inheritance-threshold material concerning the specific qualifications humanity must demonstrate.

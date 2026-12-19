@@ -36,8 +36,8 @@ council_intervention = "（1）由配备个人装备（源材料中的「袖珍�
 physical_signature = "死海盆地：一个低于海平面约 430 米的高盐度终端湖，盐度约为海水的十倍，一般水生生物无法存活；以氯化镁为主；重金属浓度异常；周围是不毛的盐滩"
 operational_consequence = "伊甸血统因失去其受教育阶层而沦为「非常原始的状态」；从巴别之后的恢复阶段转入所多玛之后的倒退；蛇的象征由正面转为负面，为后来魔鬼／路西法／蛇的混同埋下伏笔"
 distinguished_from = "巴别干预（较早时被驱散的和平提议，而非被镇压的反叛）；大洪水（早得多的、行星规模的打击）；更广的神战叙事（所多玛是其中金牛座时代晚期的一个阶段）；传统的「所多玛之罪」解读（本框架解读为政治—军事反叛，而非性的偏差）"
-status_in_source_material = "有据可查；主要的耶和华段落见于《讲述真相之书》的 「所多玛与蛾摩拉」一节"
-principal_text = "《讲述真相之书》（1974），「所多玛与蛾摩拉」一节（主要的耶和华段落）；*timeline.epub*，金牛座时代一章，第 VI 节（'The Two Scouts, the Strike, and the Dead Sea'）与第 VII 节（'The Forgetting and the Transformation of the Serpent'）"
+status_in_source_material = "有据可查；主要的耶和华段落见于《揭示真相之书》的 「所多玛与蛾摩拉」一节"
+principal_text = "《揭示真相之书》（1974），「所多玛与蛾摩拉」一节（主要的耶和华段落）；*timeline.epub*，金牛座时代一章，第 VI 节（'The Two Scouts, the Strike, and the Dead Sea'）与第 VII 节（'The Forgetting and the Transformation of the Serpent'）"
 +++
 
 **Sodom and Gomorrah** (Hebrew: סְדֹם וַעֲמֹרָה, *Sedom va-Amorah*) is the

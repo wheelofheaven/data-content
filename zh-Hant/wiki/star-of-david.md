@@ -35,7 +35,7 @@ position_in_raelian_framework = "雷爾派無限符號的外圍組成部分（�
 modern_jewish_symbol_status = "約自十九世紀末以來的主要猶太符號；於第一屆錫安主義大會（1897）被錫安主義運動採用；在納粹政權下被強制用作黃色識別徽章；置於以色列國旗上（1948）"
 distinguished_from = "卐字（雷爾派無限符號的另一組成部分）；雷爾派無限符號本身（另有條目）；五芒星及其他星形；作為特定國家—政治用途的以色列國旗"
 status_in_source_material = "有文獻記載；耶和華的段落賦予此符號「如其在上，如其在下」的意義，桑迪則補充了聯盟—盟約的解讀"
-principal_text = "《訴說真相之書》（1974），〈看顧選民〉；《外星人帶我到他們的行星》（1975），〈既無神也無靈魂〉；Jean Sendy，*L'ère du Verseau*（1970）"
+principal_text = "《揭示真相之書》（1974），〈看顧選民〉；《外星人帶我到他們的行星》（1975），〈既無神也無靈魂〉；Jean Sendy，*L'ère du Verseau*（1970）"
 +++
 
 **The Star of David** (Hebrew מָגֵן דָּוִד, *Magen David*, "Shield of David") is a

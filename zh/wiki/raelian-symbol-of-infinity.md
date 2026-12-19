@@ -36,7 +36,7 @@ modification_date = "1990 年（批准修改）；1991 年 11 月 8 日起（西
 modification_rationale = "(1) 为 1991 年 11 月 8 日启动的以色列大使馆谈判提供便利；(2) 尊重大屠杀受害者的感受，以及 1945 年后欧洲与北美围绕卍字的更广泛复杂处境"
 distinguished_from = "单独的大卫之星（有其自身的犹太传统历史）；单独的卐字（有悠久的纳粹之前的宗教历史）；无限框架（该符号以图像方式所代表的内容）；该运动的其他机构符号与徽记"
 status_in_source_material = "有据可查；主要段落既确立了该符号的形式，也确立了耶和华对其含义的阐释"
-principal_text = "《讲述真相之书》（1974），「人类：宇宙之病」一章及「看护选民」相关内容；《外星人带我去他们的行星》（1975），「既无上帝亦无灵魂」一节；Anthony Grey 为 《来自设计者的信息》 所写的前言，论及 1990 年后的修改"
+principal_text = "《揭示真相之书》（1974），「人类：宇宙之病」一章及「看护选民」相关内容；《外星人带我去他们的行星》（1975），「既无上帝亦无灵魂」一节；Anthony Grey 为 《来自设计者的信息》 所写的前言，论及 1990 年后的修改"
 +++
 
 The **Raëlian Symbol of Infinity** is the principal emblem of the Raëlian movement and the Wheel of Heaven framework: **two intertwined equilateral triangles forming a six-pointed star** (the Star of David) with a **central inscribed symbol** for the cyclic-temporal dimension. In the original form, delivered by Yahweh to Raël at the December 13, 1973 contact at Puy-de-Lassolas, that center is a **swastika**. A modified Western form, authorized by the Elohim at Raël's 1990 suggestion, replaces it with a **galaxy-shaped spiral** — a change made to ease the Israeli embassy negotiations initiated November 8, 1991 and to respect the sensitivities of Holocaust victims and the post-1945 European–North American complications around the swastika. The original form remains in use in Asian branches, where the swastika appears in nearly all Buddhist temples and carries no such complication.

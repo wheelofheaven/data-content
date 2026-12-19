@@ -39,7 +39,7 @@ script = "最初為古希伯來字母（源自腓尼基字母）；約自公元�
 speakers = "約 900 萬人（現代以色列與海外僑民）；歷史上作為全球猶太社群的禮儀與學術語言"
 date_type = "歷史佐證；本框架的解讀將最初的傳授置於獅子座時代，約公元前 11,375 年"
 principal_text = "希伯來聖經（塔納赫）"
-principal_framework_source = "*訴說真相之書*（沃里隆／雷爾，1974）"
+principal_framework_source = "*揭示真相之書*（沃里隆／雷爾，1974）"
 +++
 
 **Hebrew** (<span class="hebrew">עִבְרִית</span>, *ʿivrit*) is a Semitic language, originally the spoken and scriptural language of the ancient Israelites, the principal language of the Hebrew Bible, and — after a period of approximately two millennia in which it survived primarily as a liturgical and scholarly language — the official language of the modern State of Israel. It belongs to the Canaanite branch of the Northwest Semitic subfamily and is closely related to Phoenician, Moabite, and Ammonite, with broader cognate relationships across the Semitic family to Aramaic, Arabic, Akkadian, Ugaritic, and the South Semitic languages. Within Jewish tradition, Hebrew is also called *Lashon ha-Kodesh* (<span class="hebrew">לְשׁוֹן הַקֹּדֶשׁ</span>, "the holy tongue"), reflecting its status as the language of scripture and liturgy across the long centuries of diaspora Jewish life.

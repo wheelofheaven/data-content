@@ -240,4 +240,4 @@ Jacobsen 在 Gerhard Maschkowski 的客厅里结束了 *Operation Paperclip*，�
 - {% wiki(slug="great-flood") %}大洪水{% end %}词条与[*大洪水是一次重置，而非一场惩罚*](/articles/the-flood-was-a-reset-not-a-punishment/)，关于本文读作 Jacobsen 尾声之先例的那一事件。
 - {% wiki(slug="military-cover-up-of-exobiology") %}军事隐瞒{% end %}与{% wiki(slug="ufology") %}UFO学{% end %}词条，关于围绕 *Area 51* 所记录之机制的披露记录。
 - {% wiki(slug="geniocracy") %}天才政治{% end %}与{% wiki(slug="new-commandments") %}新诫命{% end %}词条，关于正典对六分钟问题的制度性回答。
-- [*《讲述真相之书》*](/library/the-book-which-tells-the-truth/)第 2 章与第 7 章，关于全文引用的正典段落；以及[*《让我们欢迎外星人》*](/library/lets-welcome-the-extraterrestrials/)第 2 章与第 3 章，关于耶和华讯息与雷尔的评注。
+- [*《揭示真相之书》*](/library/the-book-which-tells-the-truth/)第 2 章与第 7 章，关于全文引用的正典段落；以及[*《让我们欢迎外星人》*](/library/lets-welcome-the-extraterrestrials/)第 2 章与第 3 章，关于耶和华讯息与雷尔的评注。

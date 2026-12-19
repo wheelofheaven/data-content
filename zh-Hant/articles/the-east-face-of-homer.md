@@ -178,7 +178,7 @@ footnotes = [
 之所在。
 
 第一處錨點，在姊妹篇中已經見過。
-{% libref(book="the-book-which-tells-the-truth", chapter=5, verse=54) %}《訴說真相之書》5:54{% end %}
+{% libref(book="the-book-which-tells-the-truth", chapter=5, verse=54) %}《揭示真相之書》5:54{% end %}
 列舉了創造者——{% wiki(slug="elohim") %}耶洛因{% end %}——設有基地的那些地區，而
 希臘與安地斯山脈、喜馬拉雅山並列其中，還附上了一句刻畫：那是一片「神話也蘊含著
 偉大的見證」的土地。依正典的說法，希臘神話是見證，其意義與聖經典籍是見證的意義

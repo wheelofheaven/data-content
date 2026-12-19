@@ -1,7 +1,7 @@
 {
   "$schema": "./glossary-schema.json",
-  "version": "1.6.0",
-  "updated": "2026-11-12",
+  "version": "1.7.0",
+  "updated": "2026-12-19",
   "description": "Terminology glossary for consistent translations across all languages",
   "terms": [
     {
@@ -1000,8 +1000,8 @@
         "en": "The Book Which Tells the Truth",
         "fr": "Le Livre qui dit la vérité",
         "ja": "真実を告げる書",
-        "zh": "讲述真相之书",
-        "zh-Hant": "訴說真相之書",
+        "zh": "揭示真相之书",
+        "zh-Hant": "揭示真相之書",
         "de": "Das Buch, das die Wahrheit sagt",
         "es": "El libro que dice la verdad",
         "ru": "Книга, которая говорит правду",

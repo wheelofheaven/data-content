@@ -32,7 +32,7 @@ distinguished_from = "耶洛因文明（母星上約 70 億人）；永恆者議
 operational_modes = "直接接觸（洪水前至白羊座時代初期）；透過先知的間接接觸（白羊座時代中期至雙魚座時代晚期）；為公開歸來作準備（水瓶座時代）"
 current_status = "活躍中；在 1945 年後的水瓶座時代準備階段運作；為在大使館公開歸來作準備"
 principal_text = "創世記 9:8–17（挪亞之約）；其後希伯來聖經的聖約材料（亞伯拉罕之約、摩西之約、大衛之約）；希伯來聖經中以聯盟為中介的歷史敘事"
-principal_framework_source = "《訴說真相之書》（沃里隆／雷爾，1974）；在 Wheel of Heaven 語料中有廣泛發展"
+principal_framework_source = "《揭示真相之書》（沃里隆／雷爾，1974）；在 Wheel of Heaven 語料中有廣泛發展"
 +++
 
 **The Alliance** is the formal cross-civilizational political body that, on the Wheel of Heaven corpus's reading, structures the long historical relationship between the Elohim civilization and the Eden-lineage human population. It is one of the framework's principal interpretive constructions — the category the corpus uses to organize the Raëlian source material's account of the operational history connecting the Elohim creators with their human creations across the post-Flood millennia. On this reading the Alliance is not a metaphor or a theological abstraction but a historical political entity with a founding moment, founding parties, operations across documented history, and a projected future.

@@ -1,6 +1,6 @@
 +++
 title = "新闻室"
-description = "以时间为锚的快讯（Dispatch），透过 Wheel of Heaven 语料库阅读当下事件——发现、声明、纪念日与文化时刻，皆从埃洛希姆假说的角度审视。"
+description = "以时间为锚的快讯（Dispatch），透过 Wheel of Heaven 语料库阅读当下事件——发现、声明、纪念日与文化时刻，皆从耶洛因假说的角度审视。"
 template = "news-section.html"
 sort_by = "date"
 generate_feeds = true

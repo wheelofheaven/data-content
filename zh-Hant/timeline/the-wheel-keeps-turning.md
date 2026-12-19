@@ -22,7 +22,7 @@ footnotes = [
 ]
 
 references = [
-    { title = "Le Livre qui dit la vérité (訴說真相之書)", author = "克勞德·沃里隆 (雷爾)", date = "1974", medium = "religious-text", path = "/library/the-book-which-tells-the-truth/" },
+    { title = "Le Livre qui dit la vérité (揭示真相之書)", author = "克勞德·沃里隆 (雷爾)", date = "1974", medium = "religious-text", path = "/library/the-book-which-tells-the-truth/" },
     { title = "Les Extra-Terrestres m'ont emmené sur leur planète (外星人帶我到他們的行星)", author = "克勞德·沃里隆 (雷爾)", date = "1975", medium = "religious-text", path = "/library/extraterrestrials-took-me-to-their-planet/" },
     { title = "Intelligent Design: Message from the Designers (智慧設計:來自設計者的訊息)", author = "克勞德·沃里隆 (雷爾)", date = "2005", medium = "religious-text", description = "英文合訂版;§I 碎形宇宙論與 §V 四層次道德框架的主要來源。" },
     { title = "創世記", author = "佚名(希伯來聖經);Wheel of Heaven 根據加注馬所拉希伯來文進行的翻譯", date = "約公元前 6–5 世紀", medium = "religious-text", path = "/library/genesis-woh/" },
@@ -144,7 +144,7 @@ link = "/timeline/age-of-aquarius/"
 
 *宇宙競爭框架。* 來源提及在其他世界上創造的平行人類,但並未將這些提及發展成語料庫橫跨白羊座、雙魚座與水瓶座章節所建構的系統性框架——聯盟在白羊座時代「發現」他們自身亦曾被創造、水瓶座時代對他們所有人代表的繼承門檻。
 
-*平行種族框架。* 來源說*「每一個人種對應一個創造者小組」*(TBWTT-2:25),並未給出數目;語料庫是從母星的七個省(TBWTT-7:19)推論出七個小組。正典本身陳述了各種族的平等——*「居住在地球上的一切種族都是埃洛希姆所創造的,必須同等地受到尊重」*(ETTMTTP-3:159)——而語料庫在此陳述之上建構,以 *tzelem Elohim* 框架作為其道德基線。
+*平行種族框架。* 來源說*「每一個人種對應一個創造者小組」*(TBWTT-2:25),並未給出數目;語料庫是從母星的七個省(TBWTT-7:19)推論出七個小組。正典本身陳述了各種族的平等——*「居住在地球上的一切種族都是耶洛因所創造的,必須同等地受到尊重」*(ETTMTTP-3:159)——而語料庫在此陳述之上建構,以 *tzelem Elohim* 框架作為其道德基線。
 
 *伊甸–文明地點推理。* 語料庫已將伊甸定位為成為希伯來譜系的黎凡特文明,既與更廣大的洪水前命名為亞特蘭提斯的實例不同,又與之相關,該實例的地點語料庫推測位於里夏特結構。
 

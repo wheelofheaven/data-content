@@ -283,5 +283,5 @@ footnotes = [
 - {% wiki(slug="forerunners") %}先驱者{% end %}与
   {% wiki(slug="cosmic-pluralism") %}宇宙多元论{% end %}词条，介绍那套无需
   第一位制造者即可回答休谟之回溯的设计者链条本体论。
-- [*讲述真相之书*](/library/the-book-which-tells-the-truth/)第二章，
+- [*揭示真相之书*](/library/the-book-which-tells-the-truth/)第二章，
   阅读全文所引用的正典关于实验室创造的叙述。

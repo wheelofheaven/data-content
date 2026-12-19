@@ -26,7 +26,7 @@ see_also = [
 
 [extra.infobox]
 type = "雷爾派的政府學說；1973 年 12 月接觸期間傳達給沃里隆的七條新誡命中的第一條"
-principal_source = "*訴說真相之書*（沃里隆，1974），第六章（新誡命），題為「天才政治」的一節；*Géniocratie*（沃里隆，1977），專門的系統性闡述"
+principal_source = "*揭示真相之書*（沃里隆，1974），第六章（新誡命），題為「天才政治」的一節；*Géniocratie*（沃里隆，1977），專門的系統性闡述"
 core_articulation = "一種「選擇性民主」，依測得的智力來衡量政治資格——投票權保留給至少高於人口平均 10% 的人，公職保留給至少高於平均 50% 的人"
 position_within_seven_commandments = "第一條新誡命；治理的面向，與人道主義、世界政府、去軍事化、科學作為宗教、心靈感應的培養以及形上學的澄清並列"
 principal_argument_structure = "普選民主不論選民理解議題的能力，對每一票一視同仁；多數決常常推翻專家知識（哥白尼的例子）；身體細胞的隱喻主張政治判斷應屬於有能力判斷的人；心理計量測驗提供資格標準"
@@ -34,7 +34,7 @@ distinguished_from = "普選民主（所有選票等量齊觀）；貴族制（�
 parallel_contemporary_articulations = "Plato's philosopher-kings (*Republic*); Confucian meritocratic civil-service tradition; twentieth-century technocracy movement (Howard Scott); Bertrand Russell's scientific-oligarchy engagement; epistocracy tradition (Jason Brennan, David Estlund); John Stuart Mill's plural-voting proposal; Robert Heinlein's political articulations; Singapore meritocratic-governance experiment"
 mainstream_critical_engagement = "測量的效度（Stephen Jay Gould，*The Mismeasure of Man*）；歷史上與優生學的關聯（高爾頓及二十世紀的紀錄）；民主—平等主義的反對意見（哈伯馬斯、羅爾斯、沃爾澤）；實際施行與被把持的風險"
 status_in_framework = "基礎的雷爾派治理學說；七條新誡命中的第一條；是水瓶座時代的方向性指引，而非立即的改革"
-principal_corpus_treatment = "《訴說真相之書》（沃里隆，1974），第六章——主要表述；*Géniocratie*（沃里隆，1977）——專門的系統性闡述；後來在更廣泛的新誡命框架中加以脈絡化"
+principal_corpus_treatment = "《揭示真相之書》（沃里隆，1974），第六章——主要表述；*Géniocratie*（沃里隆，1977）——專門的系統性闡述；後來在更廣泛的新誡命框架中加以脈絡化"
 +++
 
 **Geniocracy** (from Latin *genius*, "innate ability, natural talent," and

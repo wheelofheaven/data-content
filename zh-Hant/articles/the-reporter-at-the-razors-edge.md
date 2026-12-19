@@ -241,4 +241,4 @@ footnotes = [
 - {% wiki(slug="great-flood") %}大洪水{% end %}詞條與[《大洪水是一次重置，而非懲罰》](/articles/the-flood-was-a-reset-not-a-punishment/)，關於本文讀作雅各布森尾聲之先例的那一事件。
 - {% wiki(slug="military-cover-up-of-exobiology") %}軍事隱瞞{% end %}與{% wiki(slug="ufology") %}UFO學{% end %}詞條，關於圍繞《Area 51》所記錄之機制的揭露紀錄。
 - {% wiki(slug="geniocracy") %}天才政治{% end %}與{% wiki(slug="new-commandments") %}新誡命{% end %}詞條，關於正典對六分鐘難題的制度性回答。
-- [《訴說真相之書》](/library/the-book-which-tells-the-truth/)第 2 章與第 7 章，即全文所引用的正典段落；以及[《歡迎外星人》](/library/lets-welcome-the-extraterrestrials/)第 2 章與第 3 章，即耶和華訊息與雷爾的評註。
+- [《揭示真相之書》](/library/the-book-which-tells-the-truth/)第 2 章與第 7 章，即全文所引用的正典段落；以及[《歡迎外星人》](/library/lets-welcome-the-extraterrestrials/)第 2 章與第 3 章，即耶和華訊息與雷爾的評註。

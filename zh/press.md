@@ -279,7 +279,7 @@ summary = "品牌资源、样板文案、概览、调色板与字体——记者
 <div class="press-og-grid">
 <img src="https://assets.wheelofheaven.world/images/og/en/wiki/elohim.jpg" alt="百科:耶洛因" loading="lazy">
 <img src="https://assets.wheelofheaven.world/images/og/en/timeline/age-of-aquarius.jpg" alt="时间轴:水瓶座时代" loading="lazy">
-<img src="https://assets.wheelofheaven.world/images/og/en/library/the-book-which-tells-the-truth.jpg" alt="文库:讲述真相之书" loading="lazy">
+<img src="https://assets.wheelofheaven.world/images/og/en/library/the-book-which-tells-the-truth.jpg" alt="文库:揭示真相之书" loading="lazy">
 <img src="https://assets.wheelofheaven.world/images/og/en/articles/example-explainer.jpg" alt="文章示例" loading="lazy">
 <img src="https://assets.wheelofheaven.world/images/og/en/news/pursue-release-01-uap-files.jpg" alt="新闻室快讯" loading="lazy">
 <img src="https://assets.wheelofheaven.world/images/og/de/library/the-book-which-tells-the-truth.jpg" alt="文库条目的德语版" loading="lazy">

@@ -36,7 +36,7 @@ position_in_raelian_framework = "原始雷爾派無限符號的核心元素（19
 post_1945_situation = "納粹的挪用（1920-1945）在大屠殺之後的歐洲與北美造成文化—政治上的複雜問題；法律限制因司法管轄區而異（德國刑法典 §86 禁止納粹特定用法；其他歐洲國家亦有類似法律）；1945 年後印度教—佛教海外社群的重新正名努力，致力於區分納粹之前的宗教用法與納粹的挪用"
 distinguished_from = "大衛之星（此徽記的另一組成部分，另有條目）；作為複合徽記的雷爾派無限符號（另有條目）；納粹的 *Hakenkreuz*（1920 年被納粹黨採用為黨徽的順時針傾斜形式）；更廣泛的太陽十字類別（包括非卐字的帶臂十字形式）"
 status_in_source_material = "文獻充分；由耶和華傳達的段落既確立了此符號在雷爾派框架中的意義，也確立了它與跨文化傳統用法的對應"
-principal_text = "*訴說真相之書*（1974），〈看顧選民〉的內容（耶和華論此徽記的主要段落）；*外星人帶我到他們的行星*（1975），〈佛教〉／〈魔鬼〉一節（卐字作為循環）；*外星人帶我到他們的行星*（1975），〈既無神亦無靈魂〉一節（與《西藏度亡經》的對照）"
+principal_text = "*揭示真相之書*（1974），〈看顧選民〉的內容（耶和華論此徽記的主要段落）；*外星人帶我到他們的行星*（1975），〈佛教〉／〈魔鬼〉一節（卐字作為循環）；*外星人帶我到他們的行星*（1975），〈既無神亦無靈魂〉一節（與《西藏度亡經》的對照）"
 +++
 
 The **swastika** is one of the oldest religious symbols, with archaeological evidence extending back at least 12,000 years to Paleolithic Europe. It is a **cross with four arms bent at right angles**, typically rotated 90 degrees between successive arms, in a right-facing (clockwise, *svastika* proper in Hindu tradition) or left-facing (counter-clockwise, *sauvastika*) orientation. Its cross-cultural reach spans most major traditions: it is a principal auspicious symbol in Hindu tradition (Sanskrit *svastika*, "well-being" or "good fortune"); appears in nearly all Buddhist temples, notably on the Buddhapada (Buddha's footprint) and in the Chinese 卍 (*manji*) form; is one of the eight auspicious symbols (*ashtamangala*) in Jain tradition; and had pre-Nazi use across European, Mesopotamian, Mediterranean, Native American, and other traditions. Its meaning varies by tradition but consistently carries auspicious, protective, and cosmic-cyclic content.

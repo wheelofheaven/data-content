@@ -35,7 +35,7 @@ relationship_to_fractal_cosmology = "分形宇宙学提供了嵌套的自相似�
 relationship_to_gaia_hypothesis = "在结构上接近洛夫洛克的盖亚假说，且雷尔派的表述与其早期著作同时期；但活的地球主张的是字面意义上的有机体地位（强盖亚），并将其扩展到所有行星和每一个尺度"
 distinguished_from = "比喻性的「活的地球」修辞（此处的主张是字面意义上的）；弱盖亚（系统层面的自我调节，而非字面意义上的有机体）；泛心论（以意识为基础，而非生物性的）；拟人化的大地女神宗教（这一主张是生物学的，而非崇拜性的）"
 status_in_source_material = "由耶和华在《外星人带我去他们的行星》（1975）的 「既无神，亦无魂」一节中直接陈述"
-principal_text = "《外星人带我去他们的行星》（1975），「既无神，亦无魂」；《讲述真相之书》（1974），「人类：宇宙之病」"
+principal_text = "《外星人带我去他们的行星》（1975），「既无神，亦无魂」；《揭示真相之书》（1974），「人类：宇宙之病」"
 +++
 
 **Living Earth** is the Wheel of Heaven corpus's name for a claim the Raëlian
