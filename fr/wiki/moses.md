@@ -5,6 +5,10 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+image = "https://assets.wheelofheaven.world/images/wiki/moses-portrait-v1.webp"
+image_avif = "https://assets.wheelofheaven.world/images/wiki/moses-portrait-v1.avif"
+image_alt = "Portrait interprétatif de Moïse."
+image_caption = "Illustration générée par IA."
 translation_status = "metadata_only"
 translation_updated = "2026-11-12"
 source_updated = "2026-11-10"

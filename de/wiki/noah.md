@@ -5,6 +5,10 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+image = "https://assets.wheelofheaven.world/images/wiki/noah-portrait-v1.webp"
+image_avif = "https://assets.wheelofheaven.world/images/wiki/noah-portrait-v1.avif"
+image_alt = "Interpretatives Porträt von Noah."
+image_caption = "KI-generierte Illustration."
 translation_status = "metadata_only"
 translation_updated = "2026-11-12"
 source_updated = "2026-11-11"

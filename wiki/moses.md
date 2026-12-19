@@ -6,6 +6,10 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+image = "https://assets.wheelofheaven.world/images/wiki/moses-portrait-v1.webp"
+image_avif = "https://assets.wheelofheaven.world/images/wiki/moses-portrait-v1.avif"
+image_alt = "Moses in an ochre mantle against rocky Sinai ridges."
+image_caption = "Interpretive portrait generated with AI."
 same_as = ["https://www.wikidata.org/wiki/Q9077", "https://en.wikipedia.org/wiki/Moses", "https://www.britannica.com/biography/Moses-Hebrew-prophet", "https://viaf.org/viaf/805492"]
 category = "Biblical Figures"
 editorial_pass = "2026-05"

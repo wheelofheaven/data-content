@@ -6,6 +6,10 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+image = "https://assets.wheelofheaven.world/images/wiki/ezekiel-portrait-v1.webp"
+image_avif = "https://assets.wheelofheaven.world/images/wiki/ezekiel-portrait-v1.avif"
+image_alt = "Ezekiel beside a reed-lined canal with mudbrick buildings in the distance."
+image_caption = "Interpretive portrait generated with AI."
 same_as = ["https://www.wikidata.org/wiki/Q194064", "https://en.wikipedia.org/wiki/Ezekiel", "https://www.britannica.com/biography/Ezekiel-Hebrew-prophet", "https://viaf.org/viaf/149799338"]
 category = "Biblical Figures"
 editorial_pass = "2026-05"

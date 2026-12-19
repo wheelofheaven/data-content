@@ -5,6 +5,10 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+image = "https://assets.wheelofheaven.world/images/wiki/jesus-portrait-v1.webp"
+image_avif = "https://assets.wheelofheaven.world/images/wiki/jesus-portrait-v1.avif"
+image_alt = "耶穌的詮釋性肖像。"
+image_caption = "由人工智慧生成的插圖。"
 translation_status = "metadata_only"
 translation_updated = "2026-11-12"
 source_updated = "2026-11-10"

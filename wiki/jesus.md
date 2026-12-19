@@ -6,6 +6,10 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+image = "https://assets.wheelofheaven.world/images/wiki/jesus-portrait-v1.webp"
+image_avif = "https://assets.wheelofheaven.world/images/wiki/jesus-portrait-v1.avif"
+image_alt = "Jesus in a woven tunic among Galilean olive trees."
+image_caption = "Interpretive portrait generated with AI."
 same_as = ["https://www.wikidata.org/wiki/Q302", "https://en.wikipedia.org/wiki/Jesus", "https://www.britannica.com/biography/Jesus", "https://viaf.org/viaf/141145970137232251241"]
 category = "Biblical Figures"
 editorial_pass = "2026-05"

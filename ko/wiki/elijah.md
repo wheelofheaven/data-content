@@ -5,6 +5,10 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+image = "https://assets.wheelofheaven.world/images/wiki/elijah-portrait-v1.webp"
+image_avif = "https://assets.wheelofheaven.world/images/wiki/elijah-portrait-v1.avif"
+image_alt = "엘리야을 그린 해석적 초상화."
+image_caption = "AI로 생성한 삽화."
 translation_status = "metadata_only"
 translation_updated = "2026-11-12"
 source_updated = "2026-11-08"

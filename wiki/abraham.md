@@ -6,6 +6,10 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+image = "https://assets.wheelofheaven.world/images/wiki/abraham-portrait-v1.webp"
+image_avif = "https://assets.wheelofheaven.world/images/wiki/abraham-portrait-v1.avif"
+image_alt = "Abraham in a woven headcloth with a distant tent camp."
+image_caption = "Interpretive portrait generated with AI."
 same_as = ["https://www.wikidata.org/wiki/Q9181", "https://en.wikipedia.org/wiki/Abraham", "https://www.britannica.com/biography/Abraham", "https://viaf.org/viaf/89660956"]
 category = "Biblical Figures"
 editorial_pass = "2026-07"

@@ -6,6 +6,10 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+image = "https://assets.wheelofheaven.world/images/wiki/noah-portrait-v1.webp"
+image_avif = "https://assets.wheelofheaven.world/images/wiki/noah-portrait-v1.avif"
+image_alt = "Noah in a heavy wool tunic with storm clouds over water."
+image_caption = "Interpretive portrait generated with AI."
 same_as = ["https://www.wikidata.org/wiki/Q81422", "https://en.wikipedia.org/wiki/Noah", "https://www.britannica.com/topic/Noah", "https://viaf.org/viaf/11187922"]
 category = "Biblical Figures"
 claim_type = "framework"

@@ -5,6 +5,10 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+image = "https://assets.wheelofheaven.world/images/wiki/jesus-portrait-v1.webp"
+image_avif = "https://assets.wheelofheaven.world/images/wiki/jesus-portrait-v1.avif"
+image_alt = "イエスの解釈に基づく肖像。"
+image_caption = "AIで生成したイラスト。"
 translation_status = "metadata_only"
 translation_updated = "2026-11-12"
 source_updated = "2026-11-10"
