@@ -151,7 +151,7 @@ key_external_references = "Santillana, Giorgio de, and Hertha von Dechend. *Haml
 
 他的第一個例子是**角宿一**(α Virginis):提莫恰里斯約於公元前 283 年將其定於秋分點以西 8°,希帕克斯則為 6°。約 150 年間 2° 的位移,給出約**每世紀 1°,即每年 36 角秒**的速率——接近現代的每年 50.29 角秒,希帕克斯將其視為下限。{{ footnote(id="3") }}
 
-他關於歲差的兩部著作——**《論至點與分點的位移》**與**《論年的長度》**——已經失傳,但在托勒密的《天文學大成》中被大量引用。
+他關於歲差的兩部著作——<strong>《論至點與分點的位移》</strong>與<strong>《論年的長度》</strong>——已經失傳,但在托勒密的《天文學大成》中被大量引用。
 
 ### 托勒密與中世紀伊斯蘭傳統
 
@@ -228,7 +228,7 @@ key_external_references = "Santillana, Giorgio de, and Hertha von Dechend. *Haml
 - **金牛座**(約公元前 4,530–2,370 年)——蘇美、埃及與青銅時代諸文明,以及主要的巨石建造
 - **白羊座**(約公元前 2,370–210 年)——希伯來先知時期:從{% wiki(slug="abraham") %}亞伯拉罕{% end %}到摩西、出埃及、西奈山神顯、大衛王朝、先知傳統
 - **雙魚座**(約公元前 210 年–公元 1950 年)——基督教紀元及後來的宗教發展
-- **水瓶座**(約公元 1950 年起)——被視為**{% wiki(slug="apocalypse") %}啟示{% end %}時代**
+- **水瓶座**(約公元 1950 年起)——被視為<strong>{% wiki(slug="apocalypse") %}啟示{% end %}時代</strong>
 
 專門的[處女座時代](../../timeline/age-of-virgo/)、[獅子座時代](../../timeline/age-of-leo/)、[巨蟹座時代](../../timeline/age-of-cancer/)、[雙子座時代](../../timeline/age-of-gemini/)、[金牛座時代](../../timeline/age-of-taurus/)、[白羊座時代](../../timeline/age-of-aries/)、[雙魚座時代](../../timeline/age-of-pisces/)與[水瓶座時代](../../timeline/age-of-aquarius/)條目分別闡述各個時代;本條目則建立它們所依賴的框架。
 

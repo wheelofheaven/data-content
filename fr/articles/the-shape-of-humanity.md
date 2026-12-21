@@ -173,7 +173,7 @@ vers laquelle se tourne d'abord un lecteur nourri de *sociobiologie* et
 d'*astrobiologie*. Un autre est **{% wiki(slug="macrobiology") %}macrobiologie{% end %}**, et sa symétrie est assez
 exacte pour qu'on s'y arrête : {% claim(type="speculative", id="woh-claim-0025") %}la microbiologie étudie la cellule et les
 unités de son échelle, si bien qu'une macrobiologie étudierait les systèmes
-*composés d'*unités biologiques comme une cellule est composée d'unités
+<em>composés d'</em>unités biologiques comme une cellule est composée d'unités
 microbiologiques — l'humanité étant à l'humain ce que l'humain est à la
 cellule, un barreau de plus sur l'échelle même que l'Explicatif précédent
 gravit de bas en haut sans fin.{% end %} Le mot le plus ancien et le plus précis reste

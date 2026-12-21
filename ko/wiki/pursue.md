@@ -43,8 +43,8 @@ status_in_framework = "문서화된 정부 프로그램으로서 문서적 강�
 +++
 
 **PURSUE** — **UAP 조우에 관한 대통령 봉인 해제 및 보고 체계(Presidential
-Unsealing and Reporting System for UAP Encounters)** — 는 **미확인 변칙
-현상(UAP)**에 관한 미해결 기록을 찾아내고, 기밀 해제하고, 공개적으로
+Unsealing and Reporting System for UAP Encounters)** — 는 <strong>미확인 변칙
+현상(UAP)</strong>에 관한 미해결 기록을 찾아내고, 기밀 해제하고, 공개적으로
 게시하기 위한 미국 정부의 프로그램입니다. 2026년 2월 대통령 지시로 명령되었고
 국가정보국장실(ODNI)의 지원을 받아 전쟁부가 운영하며, 문서·이미지·영상·음성
 기록의 자료군을 단일한 공공 포털 war.gov/UFO에 정기 주기로 게시합니다 —

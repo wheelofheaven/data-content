@@ -193,7 +193,7 @@ principal_framework_source = "*진실을 말하는 책*(보릴롱/라엘, 1974),
 
 ### 이사야 14:12과 바빌론 왕
 
-이사야 14:3–23은 루시퍼라는 이름이 파생하는 주된 히브리어 성경 구절입니다. 이 구절은 바빌론 왕을 겨냥한 애가*(mašal)*로서, 그의 몰락과 궁극적인 스올로의 하강을 선포합니다. 우주적-신화적 심상에는 다음이 포함됩니다.
+이사야 14:3–23은 루시퍼라는 이름이 파생하는 주된 히브리어 성경 구절입니다. 이 구절은 바빌론 왕을 겨냥한 애가<em>(mašal)</em>로서, 그의 몰락과 궁극적인 스올로의 하강을 선포합니다. 우주적-신화적 심상에는 다음이 포함됩니다.
 
 - 추락하는 별 심상(14:12: *"How art thou fallen from heaven, O Helel ben Shahar"*)
 - 하늘에 대한 반역 심상(14:13–14: *"I will ascend to the heavens; I will raise my throne above the stars of God; I will sit enthroned on the mount of assembly... I will ascend above the tops of the clouds; I will make myself like the Most High"*)

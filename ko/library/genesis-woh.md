@@ -14,7 +14,7 @@ claim_type = "direct"
 source_family = "abrahamic"
 editorial_pass = "2026-06"
 +++
-**창세기 (Wheel of Heaven 번역)**은 Wheel of Heaven 번역 프로그램이 처음으로
+<strong>창세기 (Wheel of Heaven 번역)</strong>은 Wheel of Heaven 번역 프로그램이 처음으로
 공개한 장이다. 1장은 점이 찍힌 마소라 본문 히브리어 (Westminster Leningrad Codex,
 퍼블릭 도메인)에서 문서화된 WoH 렌즈 아래 번역되었으며, 원문과 번역이 나란히 표시된다.
 

@@ -44,9 +44,9 @@ sources = [
 
 ## 무엇이 공개되었는가
 
-2026년 8월 7일 — 제4차 공개로부터 4주가 지난 시점에 — 미국 전쟁부는 **[UAP 조우에 관한 대통령 봉인 해제 및 보고 체계(Presidential Unsealing and Reporting System for UAP Encounters, PURSUE)](/wiki/pursue/)**에 따라 기밀이 해제된 다섯 번째 기록물 자료군을 war.gov/UFO에 게시했습니다. 언론 집계에 따르면 이번 공개에는 전쟁부, FBI, CIA에서 가져온 **41건의 파일** — 문서, 이미지, 영상 — 이 포함되며, 프로그램에 처음으로 등장하는 두 기관, 곧 **국무부(Department of State)**와 **대통령실(Executive Office of the President)**이 여기에 합류합니다.
+2026년 8월 7일 — 제4차 공개로부터 4주가 지난 시점에 — 미국 전쟁부는 <strong>[UAP 조우에 관한 대통령 봉인 해제 및 보고 체계(Presidential Unsealing and Reporting System for UAP Encounters, PURSUE)](/wiki/pursue/)</strong>에 따라 기밀이 해제된 다섯 번째 기록물 자료군을 war.gov/UFO에 게시했습니다. 언론 집계에 따르면 이번 공개에는 전쟁부, FBI, CIA에서 가져온 **41건의 파일** — 문서, 이미지, 영상 — 이 포함되며, 프로그램에 처음으로 등장하는 두 기관, 곧 <strong>국무부(Department of State)</strong>와 <strong>대통령실(Executive Office of the President)</strong>이 여기에 합류합니다.
 
-바로 이 한 쌍이 이번 자료군의 구조적 특징입니다. 제3차 공개가 민간 정보기관과 법집행기관을 불러들였고, 제4차 공개가 핵무기 복합체의 관리 주체를 불러들였다면, 제5차 공개는 프로그램의 제도적 경계를 외교 기구와 백악관 자체의 기록으로 — 구체적으로는, 1958년부터 1973년까지 대통령실 안에 자리했던 우주정책 기구인 **국가항공우주위원회(National Aeronautics and Space Council)**가 보유하던 파일로 — 확장합니다.
+바로 이 한 쌍이 이번 자료군의 구조적 특징입니다. 제3차 공개가 민간 정보기관과 법집행기관을 불러들였고, 제4차 공개가 핵무기 복합체의 관리 주체를 불러들였다면, 제5차 공개는 프로그램의 제도적 경계를 외교 기구와 백악관 자체의 기록으로 — 구체적으로는, 1958년부터 1973년까지 대통령실 안에 자리했던 우주정책 기구인 <strong>국가항공우주위원회(National Aeronautics and Space Council)</strong>가 보유하던 파일로 — 확장합니다.
 
 전쟁부의 동반 성명은 역대 가장 간결합니다. 숀 파넬 국방부 수석 대변인은 공개를 발표하고, 정기 주기를 확인했으며, 전망을 담은 한 문장을 덧붙였습니다. “전쟁부와 우리의 협력 기관들은 다음 UAP 파일 공개 작업을 활발히 진행하고 있습니다.”
 

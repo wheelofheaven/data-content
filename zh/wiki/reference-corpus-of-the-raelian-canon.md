@@ -158,8 +158,8 @@ note = "布鲁格（1976）；出现在《是的……我是雷尔派》痕迹�
 - **《耶利米书》**——第10章 {% libref(book="jeremiah-woh") %}译本{% end %}。
 - **《以西结书》**——第1章被视为对耶洛因降落的完整定场描写；第37章（枯骨之谷）在《外星人带我去他们的行星》中被诠释为对生物创造机器的描述 {% libref(book="ezekiel-woh") %}译本{% end %}。
 - **《但以理书》**——在末世论语境中被引用 {% libref(book="daniel-woh") %}译本{% end %}（全书）。
-- **《阿摩司书》**第4章、**《约拿书》**第2章、**《弥迦书》**第5章、**《西番雅书》**第1章、**《撒迦利亚书》**第4、5、9章——{% libref(book="amos-woh") %}阿摩司书{% end %}、{% libref(book="jonah-woh") %}约拿书{% end %}、{% libref(book="micah-woh") %}弥迦书{% end %}、{% libref(book="zephaniah-woh") %}西番雅书{% end %}和{% libref(book="zechariah-woh") %}撒迦利亚书{% end %}。
-- **《所罗门智训》**和**《多比传》**（次经）——《所罗门智训》第6、13章，《多比传》第12章。{% libref(book="wisdom-of-solomon-woh") %}所罗门智训{% end %}和{% libref(book="tobit-woh") %}多比传{% end %}，译自七十士译本的希腊文。
+- <strong>《阿摩司书》</strong>第4章、<strong>《约拿书》</strong>第2章、<strong>《弥迦书》</strong>第5章、<strong>《西番雅书》</strong>第1章、<strong>《撒迦利亚书》</strong>第4、5、9章——{% libref(book="amos-woh") %}阿摩司书{% end %}、{% libref(book="jonah-woh") %}约拿书{% end %}、{% libref(book="micah-woh") %}弥迦书{% end %}、{% libref(book="zephaniah-woh") %}西番雅书{% end %}和{% libref(book="zechariah-woh") %}撒迦利亚书{% end %}。
+- <strong>《所罗门智训》</strong>和<strong>《多比传》</strong>（次经）——《所罗门智训》第6、13章，《多比传》第12章。{% libref(book="wisdom-of-solomon-woh") %}所罗门智训{% end %}和{% libref(book="tobit-woh") %}多比传{% end %}，译自七十士译本的希腊文。
 
 在阅读器中，正典自身的经文引用（例如「（出埃及记，III-2）」）会链接到这些译本中被引用的经节。
 
@@ -224,8 +224,8 @@ note = "布鲁格（1976）；出现在《是的……我是雷尔派》痕迹�
 - **希腊神话**——被命名为包含「重要见证」，正典将其定位在据说耶洛因曾设有基地的地区。
 - **摩门教经典**——被命名但未被引用。
 - **《摩诃婆罗多》**（《吠陀》和《罗摩衍那》被列为其组成部分）——在《是的……我是雷尔派》评注中被命名为幸存痕迹之一。
-- 日本的**《古事记》**——在同一清单中被命名。
-- 基切玛雅的**《波波尔·乌》**——在同一清单中被命名。
+- 日本的<strong>《古事记》</strong>——在同一清单中被命名。
+- 基切玛雅的<strong>《波波尔·乌》</strong>——在同一清单中被命名。
 - **《阿卡科尔编年史》**——在同一清单中与《波波尔·乌》并列被命名，作为拉丁美洲见证。
 - **《吉尔伽美什史诗》**，被认定为「苏美尔-巴比伦」——在同一清单中被命名。
 

@@ -101,7 +101,7 @@ references = [
 
 > « Élohim créa donc les grands dragons et les animaux vivants qui remuent, ceux dont les eaux foisonnent, selon leur espèce, et tout volatile ailé, selon son espèce. Élohim vit que c'était bien. »{{ cite(id="2", title="多爾姆，《創世記》1:21") }}
 
-*耶洛因於是創造了大龍。*而在正文下方，多爾姆的校勘註——印在每頁下方的學術註釋——把語文學說得清清楚楚：« Les dragons (verset 21), hébreu *tanninim*, monstres marins (*Isaïe*, XXVII, 1 ; *Psaumes*, LXXIV, 13 ; *Job*, VII, 12) de la nature des serpents (*Exode*, VII, 9-12 ; *Deutéronome*, XXXII, 33). »——龍，希伯來文 *tanninim*，海怪，*具有蛇的本性*，每一個分句都附有交叉參照以資證明。{{ cite(id="2", title="多爾姆，《創世記》1:20–23 註") }}在一條腳註中，法國最重要的閃族語學者之一做出了本文後文關於蛇的材料所依賴的那項認定：龍、海怪與蛇，同屬一個詞族，同屬一類存在。
+<em>耶洛因於是創造了大龍。</em>而在正文下方，多爾姆的校勘註——印在每頁下方的學術註釋——把語文學說得清清楚楚：« Les dragons (verset 21), hébreu *tanninim*, monstres marins (*Isaïe*, XXVII, 1 ; *Psaumes*, LXXIV, 13 ; *Job*, VII, 12) de la nature des serpents (*Exode*, VII, 9-12 ; *Deutéronome*, XXXII, 33). »——龍，希伯來文 *tanninim*，海怪，*具有蛇的本性*，每一個分句都附有交叉參照以資證明。{{ cite(id="2", title="多爾姆，《創世記》1:20–23 註") }}在一條腳註中，法國最重要的閃族語學者之一做出了本文後文關於蛇的材料所依賴的那項認定：龍、海怪與蛇，同屬一個詞族，同屬一類存在。
 
 第一部《訊息》的創造釋經——本語料庫稱之為{% wiki(slug="the-truth") %}「真理」{% end %}的那一章——以交替的方式進行：先引一節經文，接著由來訪者——{% wiki(slug="yahweh") %}耶和華{% end %}——解釋這節經文壓縮的語言實際記錄了什麼。{{ cite(id="1", title="《揭示真相之書》，第 2 章") }}{% claim(type="framework", id="woh-claim-0039") %}本語料庫正如其相應條目所描述的那樣閱讀這部被解碼的《創世記》：「日」是長的工作期，各項工作是計畫的各個階段{% end %}，整個記述是一份{% wiki(slug="genesis") %}壓縮的創造報告{% end %}，而非一套宇宙起源論。到了第五日，《訊息》引用了《創世記》1:20——而其引文的法文正是多爾姆的譯文，只差一個冠詞：
 
