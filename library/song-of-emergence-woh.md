@@ -4,7 +4,7 @@ slug = "song-of-emergence-woh"
 description = "The Hittite Song of Emergence (Kingship in Heaven, CTH 344), all that survives: Alalu, Anu and Kumarbi rule the sky in turn, and the gods inside Kumarbi come out."
 template = "library-book.html"
 date = 2026-12-14
-updated = 2026-12-19
+updated = 2026-12-21
 
 [extra]
 same_as = ["https://en.wikipedia.org/wiki/Kingship_in_Heaven"]
@@ -21,6 +21,8 @@ coverage = "All that survives, 239 lines: column I (46 lines), column II (87), c
 review_status = "Provisional. Column I was reviewed and signed off on 2026-12-14, columns II to IV on 2026-12-19. The meanings were checked against the edition's word glosses, not yet against the Hittite dictionaries; review by a Hittitologist and a check of the restored lines against the tablet photographs remain open."
 editorial_history = '''
 **Text.** This translation depends on the edition: the tablet was not read afresh from photographs. Words the edition restores in a break are printed in square brackets in the English, and each line's note says what is restored and why; lost text with no restoration is shown as […], and a doubtful meaning carries (?). Divine names follow the project's spelling (š as sh, ḫ as h). The god written with the sign {d}IM in line 31 is given as "the Storm-god": the Hittite ending points to his Hittite name, Tarḫunna, while the Hurrian myth calls him Teššub. In line 33 the edition reads "three gods", where older editions read two. In column II the Storm-god is also written {d}10 and {d}IŠKUR, and is given the same way. The god written {d}A.A is given as "Ea": in column IV the same god is called "lord of wisdom", goes to the Abzu and is also written {d}É-A. Words whose meaning is not yet known stay in Hittite in the English (for example *tarna-*). Columns II and III print no quotation marks, because the ends of most speeches are lost. In column III, tablet B is given as its own lines beside A; where B preserves words that the edition restores on A, the English keeps them in brackets and the note names the line of B. {d}UTU is given as "the Sun-god" and {d}EN.KI as "Enki", as the tablet writes it. The colophon names the song with a sign group, GÁxÈ.A, that is printed as written; "Song of Emergence" is the modern name. The scribe's father and grandfather, written in signs only, are printed as written (10-tashu, KAL-SUM).
+
+**Corrections, 2026-12-21.** In an earlier version many lines did not show that more text is lost beside a break: our conversion of the edition's file had dropped its mark for this. The marks are restored in the Hittite and shown as […] in the English, and notes that called such lost words "not written" are corrected. No reading changed.
 
 **Production.** Translated through the Wheel of Heaven Translation Program (Translator → Editor → Reviewer, then founder sign-off). Methodology: [Source-Text Translation](https://docs.wheelofheaven.world/contributing/content/source-text-translation/).
 '''

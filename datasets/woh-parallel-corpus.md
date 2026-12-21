@@ -5,7 +5,7 @@ template = "dataset-page.html"
 
 [extra]
 dataset_name = "Wheel of Heaven Parallel Corpus"
-dataset_version = "1.15"
+dataset_version = "1.16"
 license = "CC-BY-SA-4.0"
 license_url = "https://creativecommons.org/licenses/by-sa/4.0/"
 updated = "2026-12-21"
@@ -23,12 +23,12 @@ downloads = [
     { label = "Kaggle", url = "https://www.kaggle.com/datasets/zarazinsfuss/woh-parallel-corpus", format = "application/jsonl", note = "The same files as a single Kaggle download." },
 ]
 
-citation_text = "Zinsfuss, Zara. Wheel of Heaven Parallel Corpus, version 1.15. Wheel of Heaven, 2026. CC BY-SA 4.0. https://www.wheelofheaven.world/datasets/woh-parallel-corpus/"
+citation_text = "Zinsfuss, Zara. Wheel of Heaven Parallel Corpus, version 1.16. Wheel of Heaven, 2026. CC BY-SA 4.0. https://www.wheelofheaven.world/datasets/woh-parallel-corpus/"
 citation_bibtex = '''@misc{woh-parallel-corpus,
   title  = {Wheel of Heaven Parallel Corpus},
   author = {Zinsfuss, Zara},
   year   = {2026},
-  note   = {Version 1.15; CC BY-SA 4.0, per-row source licences},
+  note   = {Version 1.16; CC BY-SA 4.0, per-row source licences},
   url    = {https://www.wheelofheaven.world/datasets/woh-parallel-corpus/}
 }'''
 +++
@@ -68,7 +68,8 @@ adds the first tablet of the Hittite Song of Ullikummi (Provisional). Version 1.
 adds its second tablet (Provisional). Version 1.13 adds its third tablet
 (Provisional). Version 1.14 adds its seven small unplaced fragments
 (Provisional). Version 1.15 adds the Hittite Illuyanka tablet, with
-both tellings of the myth (Provisional).
+both tellings of the myth (Provisional). Version 1.16 restores the
+marks for lost text in the three Hittite books; no reading changed.
 
 ## What each row holds
 
