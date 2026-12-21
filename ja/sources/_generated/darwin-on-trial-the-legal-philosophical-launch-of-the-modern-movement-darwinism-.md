@@ -1,7 +1,8 @@
 +++
-title = "Darwin on Trial (the legal-philosophical launch of the modern movement; Darwinism reframed as a worldview rather than a bare result)"
+title = "Darwin on Trial"
 path = "/ja/sources/darwin-on-trial-the-legal-philosophical-launch-of-the-modern-movement-darwinism-/"
 template = "source-page.html"
+description = "The legal-philosophical launch of the modern movement; Darwinism reframed as a worldview rather than a bare result"
 
 [extra]
 source_id = "darwin-on-trial-the-legal-philosophical-launch-of-the-modern-movement-darwinism-"

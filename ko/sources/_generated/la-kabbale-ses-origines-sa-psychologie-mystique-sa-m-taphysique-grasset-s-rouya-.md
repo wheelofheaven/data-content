@@ -1,7 +1,8 @@
 +++
-title = "La Kabbale, ses origines, sa psychologie mystique, sa métaphysique (Grasset) — Sérouya’s earlier scholarly volume behind the pocket book"
+title = "La Kabbale, ses origines, sa psychologie mystique, sa métaphysique"
 path = "/ko/sources/la-kabbale-ses-origines-sa-psychologie-mystique-sa-m-taphysique-grasset-s-rouya-/"
 template = "source-page.html"
+description = "(Grasset) — Sérouya’s earlier scholarly volume behind the pocket book"
 
 [extra]
 source_id = "la-kabbale-ses-origines-sa-psychologie-mystique-sa-m-taphysique-grasset-s-rouya-"

@@ -1,7 +1,8 @@
 +++
-title = "Bet ha-Midrasch: Sammlung kleiner Midraschim (the public-domain transmission of the Shi’ur Qomah fragments underlying the WoH base text)"
+title = "Bet ha-Midrasch: Sammlung kleiner Midraschim"
 path = "/he/sources/bet-ha-midrasch-sammlung-kleiner-midraschim-the-public-domain-transmission-of-th/"
 template = "source-page.html"
+description = "The public-domain transmission of the Shi’ur Qomah fragments underlying the WoH base text"
 
 [extra]
 source_id = "bet-ha-midrasch-sammlung-kleiner-midraschim-the-public-domain-transmission-of-th"

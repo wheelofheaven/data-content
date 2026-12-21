@@ -1,7 +1,8 @@
 +++
-title = "Qumran Cave 4.IX: Deuteronomy, Joshua, Judges, Kings (Discoveries in the Judaean Desert XIV) — the editio princeps of 4QDeutj"
+title = "Qumran Cave 4.IX: Deuteronomy, Joshua, Judges, Kings"
 path = "/zh/sources/qumran-cave-4-ix-deuteronomy-joshua-judges-kings-discoveries-in-the-judaean-dese/"
 template = "source-page.html"
+description = "(Discoveries in the Judaean Desert XIV) — the editio princeps of 4QDeutj"
 
 [extra]
 source_id = "qumran-cave-4-ix-deuteronomy-joshua-judges-kings-discoveries-in-the-judaean-dese"

@@ -1,7 +1,8 @@
 +++
-title = "2 Enoch (Slavonic Apocalypse of Enoch), chs. 13, 39 (‘I saw the extent of the Lord, without measure’)"
+title = "2 Enoch"
 path = "/fr/sources/2-enoch-slavonic-apocalypse-of-enoch-chs-13-39-i-saw-the-extent-of-the-lord-with/"
 template = "source-page.html"
+description = "(Slavonic Apocalypse of Enoch), chs. 13, 39 (‘I saw the extent of the Lord, without measure’)"
 
 [extra]
 source_id = "2-enoch-slavonic-apocalypse-of-enoch-chs-13-39-i-saw-the-extent-of-the-lord-with"

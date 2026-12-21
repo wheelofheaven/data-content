@@ -1,7 +1,8 @@
 +++
-title = "Agrarian Justice (the ground-rent-funded universal endowment)"
+title = "Agrarian Justice"
 path = "/ru/sources/agrarian-justice-the-ground-rent-funded-universal-endowment/"
 template = "source-page.html"
+description = "The ground-rent-funded universal endowment"
 
 [extra]
 source_id = "agrarian-justice-the-ground-rent-funded-universal-endowment"

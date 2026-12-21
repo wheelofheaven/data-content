@@ -1,7 +1,8 @@
 +++
-title = "Capital in the Twenty-First Century (the r > g mechanism of inherited concentration)"
+title = "Capital in the Twenty-First Century"
 path = "/ja/sources/capital-in-the-twenty-first-century-the-r-g-mechanism-of-inherited-concentration/"
 template = "source-page.html"
+description = "The r > g mechanism of inherited concentration"
 
 [extra]
 source_id = "capital-in-the-twenty-first-century-the-r-g-mechanism-of-inherited-concentration"

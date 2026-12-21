@@ -1,7 +1,8 @@
 +++
-title = "Synchronicity: An Acausal Connecting Principle (CW 8 — the ‘meaningful coincidence’ concept underlying Jung’s ‘synchronistic concomitant’ reading of the age)"
+title = "Synchronicity: An Acausal Connecting Principle"
 path = "/ko/sources/synchronicity-an-acausal-connecting-principle-cw-8-the-meaningful-coincidence-co/"
 template = "source-page.html"
+description = "CW 8 — the ‘meaningful coincidence’ concept underlying Jung’s ‘synchronistic concomitant’ reading of the age"
 
 [extra]
 source_id = "synchronicity-an-acausal-connecting-principle-cw-8-the-meaningful-coincidence-co"

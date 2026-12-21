@@ -1,7 +1,8 @@
 +++
-title = "3 Enoch, or The Hebrew Book of Enoch (the editio princeps; Odeberg’s early dating, since revised downward)"
+title = "3 Enoch, or The Hebrew Book of Enoch"
 path = "/ko/sources/3-enoch-or-the-hebrew-book-of-enoch-the-editio-princeps-odeberg-s-early-dating-s/"
 template = "source-page.html"
+description = "The editio princeps; Odeberg’s early dating, since revised downward"
 
 [extra]
 source_id = "3-enoch-or-the-hebrew-book-of-enoch-the-editio-princeps-odeberg-s-early-dating-s"

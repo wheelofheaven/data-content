@@ -1,7 +1,8 @@
 +++
-title = "The Privileged Planet: How Our Place in the Cosmos Is Designed for Discovery (the correlation between habitability and measurability; the total-eclipse argument)"
+title = "The Privileged Planet: How Our Place in the Cosmos Is Designed for Discovery"
 path = "/de/sources/the-privileged-planet-how-our-place-in-the-cosmos-is-designed-for-discovery-the-/"
 template = "source-page.html"
+description = "The correlation between habitability and measurability; the total-eclipse argument"
 
 [extra]
 source_id = "the-privileged-planet-how-our-place-in-the-cosmos-is-designed-for-discovery-the-"

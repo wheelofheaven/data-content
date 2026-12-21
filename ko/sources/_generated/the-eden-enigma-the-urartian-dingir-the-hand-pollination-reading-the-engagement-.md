@@ -1,7 +1,8 @@
 +++
-title = "The Eden Enigma (the Urartian Dingir; the hand-pollination reading; the engagement with Michael Heiser; ‘Our ancestors were the rememberers’)"
+title = "The Eden Enigma"
 path = "/ko/sources/the-eden-enigma-the-urartian-dingir-the-hand-pollination-reading-the-engagement-/"
 template = "source-page.html"
+description = "The Urartian Dingir; the hand-pollination reading; the engagement with Michael Heiser; ‘Our ancestors were the rememberers’"
 
 [extra]
 source_id = "the-eden-enigma-the-urartian-dingir-the-hand-pollination-reading-the-engagement-"

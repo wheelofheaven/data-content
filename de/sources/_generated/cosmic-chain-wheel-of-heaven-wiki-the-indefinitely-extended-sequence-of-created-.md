@@ -1,7 +1,8 @@
 +++
-title = "Cosmic Chain — Wheel of Heaven wiki (the indefinitely extended sequence of created-and-creating civilizations)"
+title = "Cosmic Chain"
 path = "/de/sources/cosmic-chain-wheel-of-heaven-wiki-the-indefinitely-extended-sequence-of-created-/"
 template = "source-page.html"
+description = "Wheel of Heaven wiki (the indefinitely extended sequence of created-and-creating civilizations)"
 
 [extra]
 source_id = "cosmic-chain-wheel-of-heaven-wiki-the-indefinitely-extended-sequence-of-created-"

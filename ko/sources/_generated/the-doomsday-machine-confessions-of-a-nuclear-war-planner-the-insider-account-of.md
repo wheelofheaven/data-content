@@ -1,7 +1,8 @@
 +++
-title = "The Doomsday Machine: Confessions of a Nuclear War Planner (the insider account of the SIOP era against which Jacobsen’s Part I checks out)"
+title = "The Doomsday Machine: Confessions of a Nuclear War Planner"
 path = "/ko/sources/the-doomsday-machine-confessions-of-a-nuclear-war-planner-the-insider-account-of/"
 template = "source-page.html"
+description = "The insider account of the SIOP era against which Jacobsen’s Part I checks out"
 
 [extra]
 source_id = "the-doomsday-machine-confessions-of-a-nuclear-war-planner-the-insider-account-of"

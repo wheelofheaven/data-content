@@ -1,7 +1,8 @@
 +++
-title = "Der Judenstaat (the preface pages that measure the project against Hertzka’s Freiland)"
+title = "Der Judenstaat"
 path = "/ko/sources/der-judenstaat-the-preface-pages-that-measure-the-project-against-hertzka-s-frei/"
 template = "source-page.html"
+description = "The preface pages that measure the project against Hertzka’s Freiland"
 
 [extra]
 source_id = "der-judenstaat-the-preface-pages-that-measure-the-project-against-hertzka-s-frei"

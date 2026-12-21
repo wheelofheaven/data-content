@@ -1,7 +1,8 @@
 +++
-title = "The Genesis Flood: The Biblical Record and Its Scientific Implications (the foundational modern Flood-geology text that launched ‘scientific creationism’)"
+title = "The Genesis Flood: The Biblical Record and Its Scientific Implications"
 path = "/sources/the-genesis-flood-the-biblical-record-and-its-scientific-implications-the-founda/"
 template = "source-page.html"
+description = "The foundational modern Flood-geology text that launched ‘scientific creationism’"
 
 [extra]
 source_id = "the-genesis-flood-the-biblical-record-and-its-scientific-implications-the-founda"

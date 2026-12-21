@@ -1,7 +1,8 @@
 +++
-title = "Sefer Raziel ha-Mal’akh (the grimoire, legendarily given by the angel Raziel to Adam, that carried the Shi’ur Qomah into print)"
+title = "Sefer Raziel ha-Mal’akh"
 path = "/sources/sefer-raziel-ha-mal-akh-the-grimoire-legendarily-given-by-the-angel-raziel-to-ad/"
 template = "source-page.html"
+description = "The grimoire, legendarily given by the angel Raziel to Adam, that carried the Shi’ur Qomah into print"
 
 [extra]
 source_id = "sefer-raziel-ha-mal-akh-the-grimoire-legendarily-given-by-the-angel-raziel-to-ad"

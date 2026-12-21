@@ -1,7 +1,8 @@
 +++
-title = "Histories, Book 2 — the fifth-century-BCE report that the Giza monuments were of great antiquity (the Sphinx itself unmentioned, possibly because sand-buried)"
+title = "Histories, Book 2"
 path = "/ja/sources/histories-book-2-the-fifth-century-bce-report-that-the-giza-monuments-were-of-gr/"
 template = "source-page.html"
+description = "The fifth-century-BCE report that the Giza monuments were of great antiquity (the Sphinx itself unmentioned, possibly because sand-buried)"
 
 [extra]
 source_id = "histories-book-2-the-fifth-century-bce-report-that-the-giza-monuments-were-of-gr"

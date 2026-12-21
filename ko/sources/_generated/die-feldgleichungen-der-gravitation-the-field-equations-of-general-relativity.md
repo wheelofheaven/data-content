@@ -1,7 +1,8 @@
 +++
-title = "Die Feldgleichungen der Gravitation (the field equations of general relativity)"
+title = "Die Feldgleichungen der Gravitation"
 path = "/ko/sources/die-feldgleichungen-der-gravitation-the-field-equations-of-general-relativity/"
 template = "source-page.html"
+description = "The field equations of general relativity"
 
 [extra]
 source_id = "die-feldgleichungen-der-gravitation-the-field-equations-of-general-relativity"

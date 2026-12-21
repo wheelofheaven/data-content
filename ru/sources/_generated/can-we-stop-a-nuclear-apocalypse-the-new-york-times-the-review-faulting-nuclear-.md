@@ -1,7 +1,8 @@
 +++
-title = "Can We Stop a Nuclear Apocalypse?, The New York Times (the review faulting Nuclear War: A Scenario for offering no program)"
+title = "Can We Stop a Nuclear Apocalypse?, The New York Times"
 path = "/ru/sources/can-we-stop-a-nuclear-apocalypse-the-new-york-times-the-review-faulting-nuclear-/"
 template = "source-page.html"
+description = "The review faulting Nuclear War: A Scenario for offering no program"
 
 [extra]
 source_id = "can-we-stop-a-nuclear-apocalypse-the-new-york-times-the-review-faulting-nuclear-"

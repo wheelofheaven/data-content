@@ -1,7 +1,8 @@
 +++
-title = "Review of Hamlet’s Mill (Folklore 85:4, pp. 282–283 — the folklorist’s objection to sources and method)"
+title = "Review of Hamlet’s Mill"
 path = "/ja/sources/review-of-hamlet-s-mill-folklore-85-4-pp-282-283-the-folklorist-s-objection-to-s/"
 template = "source-page.html"
+description = "Folklore 85:4, pp. 282–283 — the folklorist’s objection to sources and method"
 
 [extra]
 source_id = "review-of-hamlet-s-mill-folklore-85-4-pp-282-283-the-folklorist-s-objection-to-s"

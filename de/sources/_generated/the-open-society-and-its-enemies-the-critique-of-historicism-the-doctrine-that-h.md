@@ -1,7 +1,8 @@
 +++
-title = "The Open Society and Its Enemies (the critique of historicism — the doctrine that history obeys discoverable laws of destiny — with Spengler and organicist Geschichtsphilosophie among its targets)"
+title = "The Open Society and Its Enemies"
 path = "/de/sources/the-open-society-and-its-enemies-the-critique-of-historicism-the-doctrine-that-h/"
 template = "source-page.html"
+description = "The critique of historicism — the doctrine that history obeys discoverable laws of destiny — with Spengler and organicist Geschichtsphilosophie among its targets"
 
 [extra]
 source_id = "the-open-society-and-its-enemies-the-critique-of-historicism-the-doctrine-that-h"

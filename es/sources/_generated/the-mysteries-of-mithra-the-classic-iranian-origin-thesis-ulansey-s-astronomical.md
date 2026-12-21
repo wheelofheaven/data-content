@@ -1,7 +1,8 @@
 +++
-title = "The Mysteries of Mithra (the classic Iranian-origin thesis Ulansey’s astronomical reading displaced)"
+title = "The Mysteries of Mithra"
 path = "/es/sources/the-mysteries-of-mithra-the-classic-iranian-origin-thesis-ulansey-s-astronomical/"
 template = "source-page.html"
+description = "The classic Iranian-origin thesis Ulansey’s astronomical reading displaced"
 
 [extra]
 source_id = "the-mysteries-of-mithra-the-classic-iranian-origin-thesis-ulansey-s-astronomical"

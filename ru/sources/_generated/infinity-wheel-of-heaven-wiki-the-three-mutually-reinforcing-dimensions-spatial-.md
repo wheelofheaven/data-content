@@ -1,7 +1,8 @@
 +++
-title = "Infinity — Wheel of Heaven wiki (the three mutually reinforcing dimensions: spatial, temporal, hierarchical)"
+title = "Infinity"
 path = "/ru/sources/infinity-wheel-of-heaven-wiki-the-three-mutually-reinforcing-dimensions-spatial-/"
 template = "source-page.html"
+description = "Wheel of Heaven wiki (the three mutually reinforcing dimensions: spatial, temporal, hierarchical)"
 
 [extra]
 source_id = "infinity-wheel-of-heaven-wiki-the-three-mutually-reinforcing-dimensions-spatial-"
