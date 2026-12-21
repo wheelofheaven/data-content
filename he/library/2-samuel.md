@@ -1,5 +1,5 @@
 +++
-title = "2 Samuel"
+title = "שְׁמוּאֵל ב"
 slug = "2-samuel"
 description = "2 Samuel — 24 chapters, 695 verses. Part of Hebrew Bible (Tanakh) in the Bible."
 template = "library-book.html"

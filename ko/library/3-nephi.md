@@ -1,5 +1,5 @@
 +++
-title = "3 Nephi"
+title = "제3니파이"
 slug = "3-nephi"
 description = "3 Nephi — 14 chapters, 98 paragraphs (1830 edition)."
 template = "library-book.html"

@@ -1,5 +1,5 @@
 +++
-title = "Nahum"
+title = "Наум"
 slug = "nahum"
 description = "Nahum — 3 chapters, 47 verses. Part of Hebrew Bible (Tanakh) in the Bible."
 template = "library-book.html"

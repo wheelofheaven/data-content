@@ -1,5 +1,5 @@
 +++
-title = "Genesis"
+title = "1. Mose (Genesis)"
 slug = "genesis"
 description = "The first book of the Hebrew Bible, covering the primeval history of creation, Eden, Nephilim, the flood, and the patriarchal narratives from Abraham through Joseph. This edition is the American Standard Version (1901), public domain."
 template = "library-book.html"

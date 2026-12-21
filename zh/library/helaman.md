@@ -1,5 +1,5 @@
 +++
-title = "Helaman"
+title = "希拉曼书"
 slug = "helaman"
 description = "Helaman — 5 chapters, 66 paragraphs (1830 edition)."
 template = "library-book.html"

@@ -1,5 +1,5 @@
 +++
-title = "1 John"
+title = "約翰一書"
 slug = "1-john"
 description = "1 John — 5 chapters, 105 verses. Part of New Testament in the Bible."
 template = "library-book.html"

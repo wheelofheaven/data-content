@@ -1,5 +1,5 @@
 +++
-title = "Nehemiah"
+title = "נְחֶמְיָה"
 slug = "nehemiah"
 description = "Nehemiah — 13 chapters, 406 verses. Part of Hebrew Bible (Tanakh) in the Bible."
 template = "library-book.html"

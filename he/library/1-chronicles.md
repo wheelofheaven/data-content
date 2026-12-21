@@ -1,5 +1,5 @@
 +++
-title = "1 Chronicles"
+title = "דִּבְרֵי הַיָּמִים א"
 slug = "1-chronicles"
 description = "1 Chronicles — 29 chapters, 942 verses. Part of Hebrew Bible (Tanakh) in the Bible."
 template = "library-book.html"

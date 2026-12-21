@@ -1,5 +1,5 @@
 +++
-title = "Song Of Solomon"
+title = "Cantique des Cantiques"
 slug = "song-of-solomon"
 description = "Song Of Solomon — 8 chapters, 117 verses. Part of Hebrew Bible (Tanakh) in the Bible."
 template = "library-book.html"

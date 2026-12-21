@@ -1,5 +1,5 @@
 +++
-title = "Ether"
+title = "エテル書"
 slug = "ether"
 description = "Ether — 6 chapters, 35 paragraphs (1830 edition)."
 template = "library-book.html"

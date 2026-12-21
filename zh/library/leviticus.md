@@ -1,5 +1,5 @@
 +++
-title = "Leviticus"
+title = "利未记"
 slug = "leviticus"
 description = "The third book of the Hebrew Bible, containing the priestly law, sacrificial system, purity regulations, and the Holiness Code. ASV 1901, public domain."
 template = "library-book.html"

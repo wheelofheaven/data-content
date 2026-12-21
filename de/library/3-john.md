@@ -1,5 +1,5 @@
 +++
-title = "3 John"
+title = "3. Johannes"
 slug = "3-john"
 description = "3 John — 1 chapter, 14 verses. Part of New Testament in the Bible."
 template = "library-book.html"

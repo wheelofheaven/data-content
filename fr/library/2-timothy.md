@@ -1,5 +1,5 @@
 +++
-title = "2 Timothy"
+title = "2 Timothée"
 slug = "2-timothy"
 description = "2 Timothy — 4 chapters, 83 verses. Part of New Testament in the Bible."
 template = "library-book.html"

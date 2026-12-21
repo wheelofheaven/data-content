@@ -1,5 +1,5 @@
 +++
-title = "Colossians"
+title = "골로새서"
 slug = "colossians"
 description = "Colossians — 4 chapters, 95 verses. Part of New Testament in the Bible."
 template = "library-book.html"

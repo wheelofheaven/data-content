@@ -1,5 +1,5 @@
 +++
-title = "Jarom"
+title = "ジェロム書"
 slug = "jarom"
 description = "Jarom — 1 chapter, 6 paragraphs (1830 edition)."
 template = "library-book.html"

@@ -1,5 +1,5 @@
 +++
-title = "Luke"
+title = "Lucas"
 slug = "luke"
 description = "Luke — 24 chapters, 1,151 verses. Part of New Testament in the Bible."
 template = "library-book.html"

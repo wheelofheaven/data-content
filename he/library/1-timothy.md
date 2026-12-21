@@ -1,5 +1,5 @@
 +++
-title = "1 Timothy"
+title = "הראשונה אל טימותיאוס"
 slug = "1-timothy"
 description = "1 Timothy — 6 chapters, 113 verses. Part of New Testament in the Bible."
 template = "library-book.html"

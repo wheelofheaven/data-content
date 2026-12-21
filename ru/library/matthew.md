@@ -1,5 +1,5 @@
 +++
-title = "Matthew"
+title = "От Матфея"
 slug = "matthew"
 description = "Matthew — 28 chapters, 1,071 verses. Part of New Testament in the Bible."
 template = "library-book.html"

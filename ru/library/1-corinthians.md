@@ -1,5 +1,5 @@
 +++
-title = "1 Corinthians"
+title = "1-е Коринфянам"
 slug = "1-corinthians"
 description = "1 Corinthians — 16 chapters, 437 verses. Part of New Testament in the Bible."
 template = "library-book.html"

@@ -1,5 +1,5 @@
 +++
-title = "Philippians"
+title = "腓立比书"
 slug = "philippians"
 description = "Philippians — 4 chapters, 104 verses. Part of New Testament in the Bible."
 template = "library-book.html"

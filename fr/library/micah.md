@@ -1,5 +1,5 @@
 +++
-title = "Micah"
+title = "Michée"
 slug = "micah"
 description = "Micah — 7 chapters, 105 verses. Part of Hebrew Bible (Tanakh) in the Bible."
 template = "library-book.html"

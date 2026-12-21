@@ -1,5 +1,5 @@
 +++
-title = "Amos"
+title = "阿摩司书"
 slug = "amos"
 description = "Amos — 9 chapters, 146 verses. Part of Hebrew Bible (Tanakh) in the Bible."
 template = "library-book.html"

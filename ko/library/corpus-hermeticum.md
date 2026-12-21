@@ -1,5 +1,5 @@
 +++
-title = "Corpus Hermeticum"
+title = "헤르메스 문헌"
 slug = "corpus-hermeticum"
 description = "Corpus Hermeticum — 13 chapters, 649 paragraphs."
 template = "library-book.html"

@@ -1,5 +1,5 @@
 +++
-title = "Deuteronomy"
+title = "דְּבָרִים"
 slug = "deuteronomy"
 description = "The fifth book of the Hebrew Bible: Moses's farewell discourse on the plains of Moab, a second giving of the Law, and the Shema. ASV 1901, public domain."
 template = "library-book.html"

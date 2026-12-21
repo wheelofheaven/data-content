@@ -1,5 +1,5 @@
 +++
-title = "Titus"
+title = "אל טיטוס"
 slug = "titus"
 description = "Titus — 3 chapters, 46 verses. Part of New Testament in the Bible."
 template = "library-book.html"

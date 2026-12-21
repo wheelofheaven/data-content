@@ -1,5 +1,5 @@
 +++
-title = "Joshua"
+title = "여호수아"
 slug = "joshua"
 description = "Joshua — 24 chapters, 658 verses. Part of Hebrew Bible (Tanakh) in the Bible."
 template = "library-book.html"

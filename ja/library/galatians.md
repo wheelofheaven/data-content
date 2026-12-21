@@ -1,5 +1,5 @@
 +++
-title = "Galatians"
+title = "ガラテヤの信徒への手紙"
 slug = "galatians"
 description = "Galatians — 6 chapters, 149 verses. Part of New Testament in the Bible."
 template = "library-book.html"

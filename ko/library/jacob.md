@@ -1,5 +1,5 @@
 +++
-title = "Jacob"
+title = "야곱서"
 slug = "jacob"
 description = "Jacob — 5 chapters, 52 paragraphs (1830 edition)."
 template = "library-book.html"

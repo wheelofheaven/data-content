@@ -1,5 +1,5 @@
 +++
-title = "Judges"
+title = "Jueces"
 slug = "judges"
 description = "Judges — 21 chapters, 618 verses. Part of Hebrew Bible (Tanakh) in the Bible."
 template = "library-book.html"

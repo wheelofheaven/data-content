@@ -1,5 +1,5 @@
 +++
-title = "Jonah"
+title = "יוֹנָה"
 slug = "jonah"
 description = "Jonah — 4 chapters, 48 verses. Part of Hebrew Bible (Tanakh) in the Bible."
 template = "library-book.html"

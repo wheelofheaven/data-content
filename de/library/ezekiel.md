@@ -1,5 +1,5 @@
 +++
-title = "Ezekiel"
+title = "Hesekiel"
 slug = "ezekiel"
 description = "Ezekiel — 48 chapters, 1,273 verses. Part of Hebrew Bible (Tanakh) in the Bible."
 template = "library-book.html"

@@ -1,5 +1,5 @@
 +++
-title = "2 John"
+title = "השנייה ליוחנן"
 slug = "2-john"
 description = "2 John — 1 chapter, 13 verses. Part of New Testament in the Bible."
 template = "library-book.html"

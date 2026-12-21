@@ -1,5 +1,5 @@
 +++
-title = "Romans"
+title = "로마서"
 slug = "romans"
 description = "Romans — 16 chapters, 433 verses. Part of New Testament in the Bible."
 template = "library-book.html"

@@ -1,5 +1,5 @@
 +++
-title = "Mormon Book"
+title = "Mormon"
 slug = "mormon-book"
 description = "Mormon Book — 4 chapters, 17 paragraphs (1830 edition)."
 template = "library-book.html"

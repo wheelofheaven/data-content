@@ -1,5 +1,5 @@
 +++
-title = "Obadiah"
+title = "Obadja"
 slug = "obadiah"
 description = "Obadiah — 1 chapter, 21 verses. Part of Hebrew Bible (Tanakh) in the Bible."
 template = "library-book.html"

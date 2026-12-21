@@ -1,5 +1,5 @@
 +++
-title = "Ruth"
+title = "路得记"
 slug = "ruth"
 description = "Ruth — 4 chapters, 85 verses. Part of Hebrew Bible (Tanakh) in the Bible."
 template = "library-book.html"

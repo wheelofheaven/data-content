@@ -1,5 +1,5 @@
 +++
-title = "Joel"
+title = "요엘"
 slug = "joel"
 description = "Joel — 3 chapters, 73 verses. Part of Hebrew Bible (Tanakh) in the Bible."
 template = "library-book.html"

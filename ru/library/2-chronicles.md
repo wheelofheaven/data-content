@@ -1,5 +1,5 @@
 +++
-title = "2 Chronicles"
+title = "2-я книга Паралипоменон"
 slug = "2-chronicles"
 description = "2 Chronicles — 36 chapters, 822 verses. Part of Hebrew Bible (Tanakh) in the Bible."
 template = "library-book.html"

@@ -1,5 +1,5 @@
 +++
-title = "Daniel"
+title = "Книга пророка Даниила"
 slug = "daniel"
 description = "Daniel — 12 chapters, 357 verses. Part of Hebrew Bible (Tanakh) in the Bible."
 template = "library-book.html"

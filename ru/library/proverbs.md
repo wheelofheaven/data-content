@@ -1,5 +1,5 @@
 +++
-title = "Proverbs"
+title = "Притчи"
 slug = "proverbs"
 description = "Proverbs — 31 chapters, 915 verses. Part of Hebrew Bible (Tanakh) in the Bible."
 template = "library-book.html"

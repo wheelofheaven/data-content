@@ -1,5 +1,5 @@
 +++
-title = "Numbers"
+title = "Числа"
 slug = "numbers"
 description = "The fourth book of the Hebrew Bible, covering the wilderness wanderings of Israel from Sinai to the plains of Moab, tribal census lists, and rebellion narratives. ASV 1901, public domain."
 template = "library-book.html"

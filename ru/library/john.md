@@ -1,5 +1,5 @@
 +++
-title = "John"
+title = "От Иоанна"
 slug = "john"
 description = "John — 21 chapters, 879 verses. Part of New Testament in the Bible."
 template = "library-book.html"

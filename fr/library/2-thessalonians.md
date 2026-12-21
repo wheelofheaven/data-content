@@ -1,5 +1,5 @@
 +++
-title = "2 Thessalonians"
+title = "2 Thessaloniciens"
 slug = "2-thessalonians"
 description = "2 Thessalonians — 3 chapters, 47 verses. Part of New Testament in the Bible."
 template = "library-book.html"

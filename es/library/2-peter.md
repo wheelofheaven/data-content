@@ -1,5 +1,5 @@
 +++
-title = "2 Peter"
+title = "2 Pedro"
 slug = "2-peter"
 description = "2 Peter — 3 chapters, 61 verses. Part of New Testament in the Bible."
 template = "library-book.html"

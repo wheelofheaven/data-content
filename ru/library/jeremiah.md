@@ -1,5 +1,5 @@
 +++
-title = "Jeremiah"
+title = "Иеремия"
 slug = "jeremiah"
 description = "Jeremiah — 52 chapters, 1,364 verses. Part of Hebrew Bible (Tanakh) in the Bible."
 template = "library-book.html"

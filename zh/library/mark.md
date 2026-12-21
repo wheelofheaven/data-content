@@ -1,5 +1,5 @@
 +++
-title = "Mark"
+title = "马可福音"
 slug = "mark"
 description = "Mark — 16 chapters, 678 verses. Part of New Testament in the Bible."
 template = "library-book.html"

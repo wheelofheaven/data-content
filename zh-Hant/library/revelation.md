@@ -1,5 +1,5 @@
 +++
-title = "Revelation"
+title = "啟示錄"
 slug = "revelation"
 description = "Revelation — 22 chapters, 404 verses. Part of New Testament in the Bible."
 template = "library-book.html"

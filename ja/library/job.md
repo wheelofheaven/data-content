@@ -1,5 +1,5 @@
 +++
-title = "Job"
+title = "ヨブ記"
 slug = "job"
 description = "Job — 42 chapters, 1,070 verses. Part of Hebrew Bible (Tanakh) in the Bible."
 template = "library-book.html"

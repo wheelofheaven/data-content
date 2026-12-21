@@ -1,5 +1,5 @@
 +++
-title = "Ezra"
+title = "エズラ記"
 slug = "ezra"
 description = "Ezra — 10 chapters, 280 verses. Part of Hebrew Bible (Tanakh) in the Bible."
 template = "library-book.html"

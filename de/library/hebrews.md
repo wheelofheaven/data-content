@@ -1,5 +1,5 @@
 +++
-title = "Hebrews"
+title = "Hebräer"
 slug = "hebrews"
 description = "Hebrews — 13 chapters, 303 verses. Part of New Testament in the Bible."
 template = "library-book.html"

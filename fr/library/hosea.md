@@ -1,5 +1,5 @@
 +++
-title = "Hosea"
+title = "Osée"
 slug = "hosea"
 description = "Hosea — 14 chapters, 197 verses. Part of Hebrew Bible (Tanakh) in the Bible."
 template = "library-book.html"

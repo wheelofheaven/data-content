@@ -1,5 +1,5 @@
 +++
-title = "1 Samuel"
+title = "사무엘상"
 slug = "1-samuel"
 description = "1 Samuel — 31 chapters, 810 verses. Part of Hebrew Bible (Tanakh) in the Bible."
 template = "library-book.html"

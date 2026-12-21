@@ -1,5 +1,5 @@
 +++
-title = "John"
+title = "約翰福音"
 slug = "john"
 description = "John — 21 chapters, 879 verses. Part of New Testament in the Bible."
 template = "library-book.html"

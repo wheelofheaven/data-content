@@ -1,5 +1,5 @@
 +++
-title = "Ecclesiastes"
+title = "전도서"
 slug = "ecclesiastes"
 description = "Ecclesiastes — 12 chapters, 222 verses. Part of Hebrew Bible (Tanakh) in the Bible."
 template = "library-book.html"

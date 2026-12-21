@@ -1,5 +1,5 @@
 +++
-title = "Ephesians"
+title = "以弗所书"
 slug = "ephesians"
 description = "Ephesians — 6 chapters, 155 verses. Part of New Testament in the Bible."
 template = "library-book.html"

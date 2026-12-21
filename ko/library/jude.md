@@ -1,5 +1,5 @@
 +++
-title = "Jude"
+title = "유다서"
 slug = "jude"
 description = "Jude — 1 chapter, 25 verses. Part of New Testament in the Bible."
 template = "library-book.html"

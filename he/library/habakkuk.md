@@ -1,5 +1,5 @@
 +++
-title = "Habakkuk"
+title = "חֲבַקּוּק"
 slug = "habakkuk"
 description = "Habakkuk — 3 chapters, 56 verses. Part of Hebrew Bible (Tanakh) in the Bible."
 template = "library-book.html"

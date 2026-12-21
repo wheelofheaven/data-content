@@ -1,5 +1,5 @@
 +++
-title = "Moroni"
+title = "摩羅乃書"
 slug = "moroni"
 description = "Moroni — 10 chapters, 13 paragraphs (1830 edition)."
 template = "library-book.html"

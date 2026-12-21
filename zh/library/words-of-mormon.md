@@ -1,5 +1,5 @@
 +++
-title = "Words Of Mormon"
+title = "摩尔门语"
 slug = "words-of-mormon"
 description = "Words Of Mormon — 1 chapter, 6 paragraphs (1830 edition)."
 template = "library-book.html"

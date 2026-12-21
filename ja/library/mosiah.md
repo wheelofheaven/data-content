@@ -1,5 +1,5 @@
 +++
-title = "Mosiah"
+title = "モーサヤ書"
 slug = "mosiah"
 description = "Mosiah — 13 chapters, 135 paragraphs (1830 edition)."
 template = "library-book.html"

@@ -1,5 +1,5 @@
 +++
-title = "Alma"
+title = "阿爾瑪書"
 slug = "alma"
 description = "Alma — 30 chapters, 351 paragraphs (1830 edition)."
 template = "library-book.html"

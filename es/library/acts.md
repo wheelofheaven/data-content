@@ -1,5 +1,5 @@
 +++
-title = "Acts"
+title = "Hechos de los Apóstoles"
 slug = "acts"
 description = "Acts — 28 chapters, 1,007 verses. Part of New Testament in the Bible."
 template = "library-book.html"

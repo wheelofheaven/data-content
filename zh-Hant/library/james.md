@@ -1,5 +1,5 @@
 +++
-title = "James"
+title = "雅各書"
 slug = "james"
 description = "James — 5 chapters, 108 verses. Part of New Testament in the Bible."
 template = "library-book.html"

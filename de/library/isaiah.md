@@ -1,5 +1,5 @@
 +++
-title = "Isaiah"
+title = "Jesaja"
 slug = "isaiah"
 description = "Isaiah — 66 chapters, 1,292 verses. Part of Hebrew Bible (Tanakh) in the Bible."
 template = "library-book.html"

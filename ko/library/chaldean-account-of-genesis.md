@@ -1,5 +1,5 @@
 +++
-title = "The Chaldean Account of Genesis"
+title = "칼데아인의 창세기"
 slug = "chaldean-account-of-genesis"
 description = "Chaldean Account Of Genesis — 17 chapters, 2,796 paragraphs. Part of Mesopotamian Primary Texts in ancient Mesopotamian literature."
 template = "library-book.html"

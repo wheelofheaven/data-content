@@ -1,5 +1,5 @@
 +++
-title = "Omni"
+title = "奧姆乃書"
 slug = "omni"
 description = "Omni — 1 chapter, 15 paragraphs (1830 edition)."
 template = "library-book.html"

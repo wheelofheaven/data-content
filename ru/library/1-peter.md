@@ -1,5 +1,5 @@
 +++
-title = "1 Peter"
+title = "1-е Петра"
 slug = "1-peter"
 description = "1 Peter — 5 chapters, 105 verses. Part of New Testament in the Bible."
 template = "library-book.html"

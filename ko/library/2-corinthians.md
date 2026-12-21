@@ -1,5 +1,5 @@
 +++
-title = "2 Corinthians"
+title = "고린도후서"
 slug = "2-corinthians"
 description = "2 Corinthians — 13 chapters, 257 verses. Part of New Testament in the Bible."
 template = "library-book.html"

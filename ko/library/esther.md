@@ -1,5 +1,5 @@
 +++
-title = "Esther"
+title = "에스더"
 slug = "esther"
 description = "Esther — 10 chapters, 167 verses. Part of Hebrew Bible (Tanakh) in the Bible."
 template = "library-book.html"

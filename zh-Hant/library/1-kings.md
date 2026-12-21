@@ -1,5 +1,5 @@
 +++
-title = "1 Kings"
+title = "列王紀上"
 slug = "1-kings"
 description = "1 Kings — 22 chapters, 816 verses. Part of Hebrew Bible (Tanakh) in the Bible."
 template = "library-book.html"

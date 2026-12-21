@@ -1,5 +1,5 @@
 +++
-title = "2 Kings"
+title = "4-я книга Царств"
 slug = "2-kings"
 description = "2 Kings — 25 chapters, 719 verses. Part of Hebrew Bible (Tanakh) in the Bible."
 template = "library-book.html"

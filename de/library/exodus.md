@@ -1,5 +1,5 @@
 +++
-title = "Exodus"
+title = "2. Mose (Exodus)"
 slug = "exodus"
 description = "The second book of the Hebrew Bible, covering the liberation of Israel from Egypt, the Mount Sinai theophany, the giving of the Law, and the construction of the Tabernacle. This edition is the American Standard Version (1901), public domain."
 template = "library-book.html"

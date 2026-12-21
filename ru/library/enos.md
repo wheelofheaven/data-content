@@ -1,5 +1,5 @@
 +++
-title = "Enos"
+title = "Енос"
 slug = "enos"
 description = "Enos — 1 chapter, 7 paragraphs (1830 edition)."
 template = "library-book.html"

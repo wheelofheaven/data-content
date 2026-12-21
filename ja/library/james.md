@@ -1,5 +1,5 @@
 +++
-title = "James"
+title = "ヤコブの手紙"
 slug = "james"
 description = "James — 5 chapters, 108 verses. Part of New Testament in the Bible."
 template = "library-book.html"
