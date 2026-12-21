@@ -20,7 +20,7 @@ body = "Every page of the corpus, every primary source it reads, and every piece
 [[extra.commitments]]
 slug = "hypothesis"
 title = "A working hypothesis, not a creed"
-body = "The project's central reading — that the Elohim were a civilization — is held as a hypothesis to be tried, not a doctrine to be defended. Every page carries a small badge labeling its main claim as direct, framework, inferred, or speculative. Where the evidence shifts, the reading shifts."
+body = "The project's central reading — that the Elohim were a civilization — is held as a hypothesis to be tried, not a doctrine to be defended. Key statements are labeled where they stand as direct, framework, inferred, or speculative, and a small dot explains each label. Where the evidence shifts, the reading shifts."
 
 [[extra.commitments]]
 slug = "sources"

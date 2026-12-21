@@ -12,9 +12,6 @@ summary = "Brand assets, project boilerplate, palette, typography, and press con
 <div class="press">
 
 <header class="press__hero">
-  <p class="press__eyebrow">For journalists, editors, and publishers</p>
-  <h2 class="press__title">Press Kit</h2>
-  <p class="press__lede">Everything you need to write about Wheel of Heaven. Brand assets, three boilerplate lengths, fact sheet, palette and type, and press contact — all under a CC0-1.0 license.</p>
   <p class="press__cta">
     <a class="press__btn press__btn--primary" href="/press/wheel-of-heaven-brand.zip" download>Download brand kit (.zip, 1.9 MB)</a>
     <a class="press__btn" href="mailto:press@wheelofheaven.world">Email press contact</a>
@@ -31,7 +28,7 @@ text without surrounding markup.
 <div class="press-boilerplate">
   <header class="press-boilerplate__head">
     <h3>One-liner <span class="press-boilerplate__meta">~35 words</span></h3>
-    <button class="press-boilerplate__copy" type="button" data-copy="Wheel of Heaven is an open, multilingual reading of the ancient world's creation traditions through one working hypothesis: that the beings called Elohim were a small advanced human civilization that designed life on Earth.">Copy</button>
+    <button class="press-boilerplate__copy" type="button">Copy</button>
   </header>
   <p>Wheel of Heaven is an open, multilingual reading of the ancient world's creation traditions through one working hypothesis: that the beings called Elohim were a small advanced human civilization that designed life on Earth.</p>
 </div>
@@ -39,23 +36,19 @@ text without surrounding markup.
 <div class="press-boilerplate">
   <header class="press-boilerplate__head">
     <h3>Short paragraph <span class="press-boilerplate__meta">~90 words</span></h3>
-    <button class="press-boilerplate__copy" type="button" data-copy="Wheel of Heaven reads the religious texts as a partly-distorted record of a real event — the engineering of terrestrial life by an advanced human civilization called the Elohim — and traces that event across the twelve precessional ages of the Great Year. The reading is held as a hypothesis to be checked, not a doctrine to be believed. Every page carries a small badge labeling its main claim as direct, framework, inferred, or speculative. The work is free, source-aware, and open to revision where the evidence shifts.">Copy</button>
+    <button class="press-boilerplate__copy" type="button">Copy</button>
   </header>
-  <p>Wheel of Heaven reads the religious texts as a partly-distorted record of a real event — the engineering of terrestrial life by an advanced human civilization called the Elohim — and traces that event across the twelve precessional ages of the Great Year. The reading is held as a hypothesis to be checked, not a doctrine to be believed. Every page carries a small badge labeling its main claim as direct, framework, inferred, or speculative. The work is free, source-aware, and open to revision where the evidence shifts.</p>
+  <p>Wheel of Heaven reads the religious texts as a partly-distorted record of a real event — the engineering of terrestrial life by an advanced human civilization called the Elohim — and traces that event across the twelve precessional ages of the Great Year. The reading is held as a hypothesis to be checked, not a doctrine to be believed. Key statements are labeled in the text as direct, framework, inferred, or speculative. The work is free, source-aware, and open to revision where the evidence shifts.</p>
 </div>
 
 <div class="press-boilerplate">
   <header class="press-boilerplate__head">
     <h3>Extended description <span class="press-boilerplate__meta">~180 words</span></h3>
-    <button class="press-boilerplate__copy" type="button" data-copy="Wheel of Heaven is an open, multilingual reading of the ancient world's creation traditions — Raëlian, biblical, Mesopotamian, and others — through a single working hypothesis: that the beings called Elohim were a small advanced human civilization that came here, designed life on Earth, and left a record in the religious texts.
-
-The reading runs across twelve ages of the precessional cycle, from the project's beginning twenty-two thousand years ago to the present age of disclosure and into the long future the next Great Year is opening.
-
-The site is free, source-aware, and built so the work can be checked. Every entry carries an epistemic badge — direct, framework, inferred, or speculative — so a reader can tell what kind of claim they're looking at. The corpus is published in ten languages under a CC0-1.0 license, with the underlying source code open at github.com/wheelofheaven. Where the evidence shifts, the reading shifts.">Copy</button>
+    <button class="press-boilerplate__copy" type="button">Copy</button>
   </header>
   <p>Wheel of Heaven is an open, multilingual reading of the ancient world's creation traditions — Raëlian, biblical, Mesopotamian, and others — through a single working hypothesis: that the beings called Elohim were a small advanced human civilization that came here, designed life on Earth, and left a record in the religious texts.</p>
   <p>The reading runs across twelve ages of the precessional cycle, from the project's beginning twenty-two thousand years ago to the present age of disclosure and into the long future the next Great Year is opening.</p>
-  <p>The site is free, source-aware, and built so the work can be checked. Every entry carries an epistemic badge — direct, framework, inferred, or speculative — so a reader can tell what kind of claim they're looking at. The corpus is published in ten languages under a CC0-1.0 license, with the underlying source code open at <a href="https://github.com/wheelofheaven">github.com/wheelofheaven</a>. Where the evidence shifts, the reading shifts.</p>
+  <p>The site is free, source-aware, and built so the work can be checked. Key statements are labeled in the text as direct, framework, inferred, or speculative, so a reader can tell what kind of claim they're looking at. The corpus is published in ten languages under a CC0-1.0 license, with the underlying source code open at <a href="https://github.com/wheelofheaven">github.com/wheelofheaven</a>. Where the evidence shifts, the reading shifts.</p>
 </div>
 
 </section>
@@ -203,8 +196,8 @@ All logos are released under <a href="https://creativecommons.org/publicdomain/z
 ## Palette — Bifrost
 
 Named after the rainbow bridge of Norse mythology. The ten pastels below are
-the project's working accent set; each maps to a section of the site and to
-a [claim-type badge](/wiki/).
+the project's working accent set; each maps to a section of the site, and four of them
+also mark the [claim labels](/method/).
 
 <div class="press-palette">
   <div class="press-palette__swatch" style="background:#fbf8cc;color:#5f5722"><strong>Yellow</strong><code>#fbf8cc</code><span class="press-palette__use">Timeline · inferred</span></div>
@@ -327,7 +320,8 @@ appreciated but not required.
     const btn = e.target.closest('.press-boilerplate__copy');
     if (!btn) return;
     e.preventDefault();
-    const text = btn.dataset.copy || '';
+    const box = btn.closest('.press-boilerplate');
+    const text = Array.from(box.querySelectorAll('p'), p => p.textContent.trim()).join('\n\n');
     const done = () => {
       const original = btn.dataset.original || btn.textContent;
       btn.dataset.original = original;

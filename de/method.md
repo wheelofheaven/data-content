@@ -49,14 +49,14 @@ Die Voraussetzungen des Rahmens, also die als *Rahmen* gekennzeichneten Aussagen
 
 ## Jede Aussage ist markiert
 
-Das konkreteste Instrument der Methode ist das kleine Etikett nahe dem oberen Rand nahezu jeder Seite, das die Hauptaussage dieser Seite als eine von vier Arten kennzeichnet:
+Das konkreteste Instrument der Methode ist das Etikett an der einzelnen Aussage. Zentrale Aussagen sind im Text unterstrichen, mit einem kleinen Punkt, der eine Notiz öffnet, und jede ist als eine von vier Arten gekennzeichnet:
 
 - {{ claim_badge(type="direct") }} — die Aussage ist in einer Primärquelle ausdrücklich und im etablierten Verständnis unstrittig: eine textliche Tatsache, eine astronomische Tatsache, eine schlichte Beschreibung der eigenen Methode des Projekts.
 - {{ claim_badge(type="framework") }} — die Aussage ist eine grundlegende Voraussetzung der Wheel-of-Heaven-Lesart, ausdrücklich im raëlianischen Kanon, aber von der etablierten Wissenschaft nicht anerkannt. Die Elohim-Hypothese selbst gehört hierher.
 - {{ claim_badge(type="inferred") }} — die Aussage ist eine vernünftige Lesart einer Quelle, nicht wörtlich formuliert, aber mit ihr vereinbar.
 - {{ claim_badge(type="speculative") }} — die Aussage ist eine interpretative Synthese, die über das hinausgeht, was irgendeine einzelne Quelle aussagt.
 
-Das Etikett benennt die Hauptaussage einer Seite. Lange Seiten enthalten Aussagen verschiedener Art, deshalb markiert auch der Text sie dort, wo sie auftreten, und schreibt jede je nach Fall der Quelle, der Forschung oder der Lesart von Wheel of Heaven zu.
+Ein Etikett gehört zu einer Aussage, nicht zur Seite. Lange Seiten enthalten Aussagen verschiedener Art; deshalb wird jede dort gekennzeichnet, wo sie auftritt, und der Text schreibt sie je nach Fall der Quelle, der Forschung oder der Lesart von Wheel of Heaven zu. Nicht jeder Satz trägt ein Etikett, nur diejenigen, auf denen die Argumentation ruht.
 
 Der Zweck der Etiketten ist intellektuelle Transparenz. Ein Leser sollte niemals raten müssen, ob ein Satz eine Tatsache berichtet, eine Voraussetzung des Rahmens formuliert oder eine Deutung wagt. Spekulativ ist kein Eingeständnis von Schwäche; es ist ein ehrliches Etikett, und dem Projekt ist es lieber, eine kühne Lesart als spekulativ zu markieren, als sie als gesichert auszugeben.
 

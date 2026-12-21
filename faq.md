@@ -273,19 +273,19 @@ Where scholarly consensus diverges from the corpus's framework, the corpus engag
 
 [[extra.faq_groups.items]]
 slug = "claim-badges"
-question = 'What do "direct," "framework," "inferred," and "speculative" mean on the page badges?'
+question = 'What do the labels "direct," "framework," "inferred," and "speculative" mean?'
 answer = """
-Most pages on the corpus carry a small badge indicating the epistemic status of the page's main claim. There are four values:
+Key statements in the corpus are labeled where they stand: a thin underline and a small dot that opens a short note. The label gives the epistemic status of that one statement, not of the whole page. There are four:
 
 **Direct claim** — what the source text itself asserts, and what mainstream scholarship does not dispute. *"Genesis 1:26 reads 'let us make humanity in our image.'"* These are the most reliable claims; verification is a matter of checking the source.
 
-**Framework claim** — a foundational premise of the Wheel of Heaven reading that is explicit in the Raëlian canon but not endorsed by mainstream scholarship. *"The plural Elohim of Genesis are the small civilization the Raëlian source describes."* These claims are stated directly because the canon states them directly; the badge marks that the wider academic consensus does not share them.
+**Framework claim** — a foundational premise of the Wheel of Heaven reading that is explicit in the Raëlian canon but not endorsed by mainstream scholarship. *"The plural Elohim of Genesis are the small civilization the Raëlian source describes."* These claims are stated directly because the canon states them directly; the label marks that the wider academic consensus does not share them.
 
 **Inferred claim** — a reasonable reading of a source, not literally stated but consistent with it. *"The plural verb form indicates multiple agents."* These claims involve interpretive work but stay close to the evidence.
 
 **Speculative claim** — interpretive synthesis that goes beyond what any single source states. *"The sky-war narratives of independent traditions converge on a single remembered event."* These claims are the project's distinctive contribution and are most subject to revision.
 
-The badges let the reader calibrate trust at the level of individual claims. A speculative claim isn't wrong because it's speculative; it's *labeled* speculative so the reader knows to weigh it as such.
+The labels let the reader calibrate trust at the level of individual claims. A speculative claim isn't wrong because it's speculative; it's *labeled* speculative so the reader knows to weigh it as such.
 """
 
 [[extra.faq_groups.items]]

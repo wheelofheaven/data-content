@@ -52,14 +52,14 @@ The framework premises, the claims labeled *framework*, are the canon's own; the
 
 ## Every claim is marked
 
-The most concrete instrument of the method is the small badge near the top of nearly every page, which labels that page's main claim as one of four kinds:
+The most concrete instrument of the method is the label on the individual statement. Key statements are underlined where they stand, with a small dot that opens a note, and each is labeled as one of four kinds:
 
 - {{ claim_badge(type="direct") }} — the claim is explicit in a primary source and uncontroversial in mainstream terms: a textual fact, an astronomical fact, a plain description of the project's own method.
 - {{ claim_badge(type="framework") }} — the claim is a foundational premise of the Wheel of Heaven reading, explicit in the Raëlian canon but not endorsed by mainstream scholarship. The Elohim hypothesis itself sits here.
 - {{ claim_badge(type="inferred") }} — the claim is a reasonable reading of a source, not literally stated but consistent with it.
 - {{ claim_badge(type="speculative") }} — the claim is interpretive synthesis that goes beyond what any single source states.
 
-The badge names a page's main claim. Long pages contain claims of several kinds, so the prose also marks them where they occur, attributing each to the source, the scholarship, or the Wheel of Heaven reading as appropriate.
+A label belongs to one statement, not to the page. Long pages contain claims of several kinds, so each is marked where it occurs, and the prose attributes it to the source, the scholarship, or the Wheel of Heaven reading as appropriate. Not every sentence is labeled, only those that carry the argument.
 
 The point of the labels is intellectual transparency. A reader should never have to guess whether a sentence is reporting a fact, stating a premise of the framework, or venturing an interpretation. Speculative is not a confession of weakness; it is an honest label, and the project would rather mark a bold reading as speculative than dress it up as established.
 

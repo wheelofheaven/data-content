@@ -17,7 +17,7 @@ body = "Jede Seite des Korpus, jede primäre Quelle, die er liest, und jeder Tei
 [[extra.commitments]]
 slug = "hypothesis"
 title = "Eine Arbeitshypothese, kein Glaubenssatz"
-body = "Die zentrale Lesart des Projekts — dass die Elohim eine Zivilisation waren — wird als zu prüfende Hypothese verstanden, nicht als zu verteidigende Doktrin. Jede Seite trägt ein kleines Etikett, das ihre Hauptaussage einordnet: direkt, Rahmen, gefolgert oder spekulativ. Wo sich die Belege verschieben, verschiebt sich die Lesart."
+body = "Die zentrale Lesart des Projekts — dass die Elohim eine Zivilisation waren — wird als zu prüfende Hypothese verstanden, nicht als zu verteidigende Doktrin. Zentrale Aussagen sind im Text selbst als direkt, Rahmen, abgeleitet oder spekulativ gekennzeichnet; ein kleiner Punkt erklärt das jeweilige Etikett. Wo sich die Belege verschieben, verschiebt sich die Lesart."
 
 [[extra.commitments]]
 slug = "sources"

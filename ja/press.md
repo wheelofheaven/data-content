@@ -12,9 +12,6 @@ summary = "ブランド素材、プロジェクト紹介文、ファクトシー
 <div class="press">
 
 <header class="press__hero">
-  <p class="press__eyebrow">ジャーナリスト、編集者、パブリッシャーの皆様へ</p>
-  <h2 class="press__title">プレスキット</h2>
-  <p class="press__lede">Wheel of Heavenについて執筆するために必要なすべて。ブランド素材、3種類の長さのプロジェクト紹介文、ファクトシート、パレットとタイポグラフィ、プレス連絡先 — すべてCC0-1.0ライセンスの下で提供されます。</p>
   <p class="press__cta">
     <a class="press__btn press__btn--primary" href="/press/wheel-of-heaven-brand.zip" download>ブランドキットをダウンロード（.zip、1.9 MB）</a>
     <a class="press__btn" href="mailto:press@wheelofheaven.world">プレス連絡先にメール</a>
@@ -30,7 +27,7 @@ summary = "ブランド素材、プロジェクト紹介文、ファクトシー
 <div class="press-boilerplate">
   <header class="press-boilerplate__head">
     <h3>1行紹介 <span class="press-boilerplate__meta">約35語</span></h3>
-    <button class="press-boilerplate__copy" type="button" data-copy="Wheel of Heaven is an open, multilingual reading of the ancient world's creation traditions through one working hypothesis: that the beings called Elohim were a small advanced human civilization that designed life on Earth.">コピー</button>
+    <button class="press-boilerplate__copy" type="button">コピー</button>
   </header>
   <p>Wheel of Heavenは、古代世界の創造伝承を一つの作業仮説 — エロヒムと呼ばれる存在は地球上の生命をデザインした小規模な高度人類文明であった — を通して読み解く、オープンで多言語な読解プロジェクトです。</p>
 </div>
@@ -38,23 +35,19 @@ summary = "ブランド素材、プロジェクト紹介文、ファクトシー
 <div class="press-boilerplate">
   <header class="press-boilerplate__head">
     <h3>短い段落 <span class="press-boilerplate__meta">約90語</span></h3>
-    <button class="press-boilerplate__copy" type="button" data-copy="Wheel of Heaven reads the religious texts as a partly-distorted record of a real event — the engineering of terrestrial life by an advanced human civilization called the Elohim — and traces that event across the twelve precessional ages of the Great Year. The reading is held as a hypothesis to be checked, not a doctrine to be believed. Every page carries a small badge labeling its main claim as direct, inferred, or speculative. The work is free, source-aware, and open to revision where the evidence shifts.">コピー</button>
+    <button class="press-boilerplate__copy" type="button">コピー</button>
   </header>
-  <p>Wheel of Heavenは、宗教テキストを実際の出来事 — エロヒムと呼ばれる高度な人類文明による地球生命の工学的設計 — の部分的に歪められた記録として読み、その出来事を大年の12の歳差時代を通じて辿ります。この読解は信じるべき教義ではなく、検証されるべき仮説として扱われます。すべての項目には主要な主張を「直接的（direct）」「枠組み（framework）」「推論的（inferred）」「思弁的（speculative）」として表示する小さなバッジが付いています。本作品は無料、典拠を明示しており、証拠が変われば読解も改訂されます。</p>
+  <p>Wheel of Heavenは、宗教テキストを実際の出来事 — エロヒムと呼ばれる高度な人類文明による地球生命の工学的設計 — の部分的に歪められた記録として読み、その出来事を大年の12の歳差時代を通じて辿ります。この読解は信じるべき教義ではなく、検証されるべき仮説として扱われます。重要な言明は、本文中で「直接的（direct）」「枠組み（framework）」「推論的（inferred）」「思弁的（speculative）」として表示されています。本作品は無料、典拠を明示しており、証拠が変われば読解も改訂されます。</p>
 </div>
 
 <div class="press-boilerplate">
   <header class="press-boilerplate__head">
     <h3>拡張版説明 <span class="press-boilerplate__meta">約180語</span></h3>
-    <button class="press-boilerplate__copy" type="button" data-copy="Wheel of Heaven is an open, multilingual reading of the ancient world's creation traditions — Raëlian, biblical, Mesopotamian, and others — through a single working hypothesis: that the beings called Elohim were a small advanced human civilization that came here, designed life on Earth, and left a record in the religious texts.
-
-The reading runs across twelve ages of the precessional cycle, from the project's beginning twenty-two thousand years ago to the present age of disclosure and into the long future the next Great Year is opening.
-
-The site is free, source-aware, and built so the work can be checked. Every entry carries an epistemic badge — direct, framework, inferred, or speculative — so a reader can tell what kind of claim they're looking at. The corpus is published in ten languages under a CC0-1.0 license, with the underlying source code open at github.com/wheelofheaven. Where the evidence shifts, the reading shifts.">コピー</button>
+    <button class="press-boilerplate__copy" type="button">コピー</button>
   </header>
   <p>Wheel of Heavenは、古代世界の創造伝承 — ラエリアン、聖書、メソポタミア、その他 — を一つの作業仮説を通して読み解く、オープンで多言語な読解プロジェクトです。すなわち、エロヒムと呼ばれる存在はここに来て地球上の生命をデザインし、宗教テキストにその記録を残した小規模な高度人類文明であった、という仮説です。</p>
   <p>この読解は、2万2千年前のプロジェクト開始から現在の開示時代を経て、次の大年が開く長い未来へと至るまで、歳差サイクルの12の時代にわたって展開されます。</p>
-  <p>本サイトは無料、典拠を明示しており、作業を検証できるように構築されています。すべての項目には認識論的バッジ — 直接的（direct）、枠組み（framework）、推論的（inferred）、思弁的（speculative） — が付いており、読者は自分が見ている主張がどの種類のものかを判別できます。コーパスはCC0-1.0ライセンスの下で10言語で公開されており、基盤となるソースコードは<a href="https://github.com/wheelofheaven">github.com/wheelofheaven</a>でオープンに公開されています。証拠が変われば、読解も変わります。</p>
+  <p>本サイトは無料、典拠を明示しており、作業を検証できるように構築されています。重要な言明は、本文中で直接的（direct）、枠組み（framework）、推論的（inferred）、思弁的（speculative）として表示されており、読者は自分が見ている主張がどの種類のものかを判別できます。コーパスはCC0-1.0ライセンスの下で10言語で公開されており、基盤となるソースコードは<a href="https://github.com/wheelofheaven">github.com/wheelofheaven</a>でオープンに公開されています。証拠が変われば、読解も変わります。</p>
 </div>
 
 </section>
@@ -201,7 +194,7 @@ The site is free, source-aware, and built so the work can be checked. Every entr
 
 ## パレット — Bifrost
 
-北欧神話の虹の橋にちなんで命名されました。以下の10色のパステルカラーはプロジェクトのアクセントセットを構成し、各色はサイトのセクションと[主張タイプバッジ](/wiki/)に対応しています。
+北欧神話の虹の橋にちなんで命名されました。以下の10色のパステルカラーはプロジェクトのアクセントセットを構成し、各色はサイトのセクションに対応し、そのうち4色は[主張の表示](/ja/method/)にも使われています。
 
 <div class="press-palette">
   <div class="press-palette__swatch" style="background:#fbf8cc;color:#5f5722"><strong>イエロー</strong><code>#fbf8cc</code><span class="press-palette__use">タイムライン · 推論的</span></div>
@@ -317,7 +310,8 @@ The site is free, source-aware, and built so the work can be checked. Every entr
     const btn = e.target.closest('.press-boilerplate__copy');
     if (!btn) return;
     e.preventDefault();
-    const text = btn.dataset.copy || '';
+    const box = btn.closest('.press-boilerplate');
+    const text = Array.from(box.querySelectorAll('p'), p => p.textContent.trim()).join('\n\n');
     const done = () => {
       const original = btn.dataset.original || btn.textContent;
       btn.dataset.original = original;

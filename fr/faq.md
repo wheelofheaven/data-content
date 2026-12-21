@@ -273,19 +273,19 @@ Là où le consensus savant diverge du cadre du corpus, le corpus engage la dive
 
 [[extra.faq_groups.items]]
 slug = "claim-badges"
-question = 'Que signifient « directe », « cadre », « inférée » et « spéculative » sur les badges des pages ?'
+question = 'Que signifient les étiquettes « directe », « cadre », « déduite » et « spéculative » ?'
 answer = """
-La plupart des pages du corpus portent un petit badge indiquant le statut épistémique de l'affirmation principale de la page. Il y a quatre valeurs :
+Les affirmations importantes du corpus sont signalées dans le texte même : un fin soulignement et un petit point qui ouvre une courte note. L'étiquette indique le statut épistémique de cette seule affirmation, non celui de la page entière. Il y en a quatre :
 
 **Affirmation directe** — ce que le texte-source affirme lui-même, et que l'érudition dominante ne conteste pas. *« Genèse 1:26 dit 'faisons l'humain à notre image.' »* Ce sont les affirmations les plus fiables ; la vérification consiste à vérifier la source.
 
-**Affirmation-cadre** — une prémisse fondatrice de la lecture Wheel of Heaven, explicite dans le canon raëlien mais non endossée par l'érudition dominante. *« Les Elohim pluriels de la Genèse sont la petite civilisation que la source raëlienne décrit. »* Ces affirmations sont énoncées directement parce que le canon les énonce directement ; le badge signale que le consensus académique plus large ne les partage pas.
+**Affirmation-cadre** — une prémisse fondatrice de la lecture Wheel of Heaven, explicite dans le canon raëlien mais non endossée par l'érudition dominante. *« Les Elohim pluriels de la Genèse sont la petite civilisation que la source raëlienne décrit. »* Ces affirmations sont énoncées directement parce que le canon les énonce directement ; l'étiquette signale que le consensus académique plus large ne les partage pas.
 
-**Affirmation inférée** — une lecture raisonnable d'une source, non littéralement énoncée mais cohérente avec elle. *« La forme verbale plurielle indique des agents multiples. »* Ces affirmations impliquent un travail interprétatif mais restent proches de la preuve.
+**Affirmation déduite** — une lecture raisonnable d'une source, non littéralement énoncée mais cohérente avec elle. *« La forme verbale plurielle indique des agents multiples. »* Ces affirmations impliquent un travail interprétatif mais restent proches de la preuve.
 
 **Affirmation spéculative** — une synthèse interprétative qui va au-delà de ce qu'énonce toute source prise isolément. *« Les récits de guerre céleste de traditions indépendantes convergent vers un seul événement remémoré. »* Ces affirmations sont la contribution distinctive du projet et sont les plus sujettes à révision.
 
-Les badges permettent au lecteur de calibrer la confiance au niveau des affirmations individuelles. Une affirmation spéculative n'est pas erronée parce qu'elle est spéculative ; elle est *étiquetée* spéculative pour que le lecteur sache la peser comme telle.
+Les étiquettes permettent au lecteur de calibrer la confiance au niveau des affirmations individuelles. Une affirmation spéculative n'est pas erronée parce qu'elle est spéculative ; elle est *étiquetée* spéculative pour que le lecteur sache la peser comme telle.
 """
 
 [[extra.faq_groups.items]]

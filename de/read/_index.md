@@ -40,9 +40,10 @@ werden im Dialog gelesen, nicht zu „derselben Geschichte" eingeebnet.
 Wissenschaftliche und historische Aussagen bleiben maßvoll. Kritisches
 Material wird in seiner eigenen Stimme präsentiert.
 
-Jede Seite trägt eine kleine Plakette, die ihre Hauptaussage als **direkt**, **Rahmen**,
-**abgeleitet** oder **spekulativ** kennzeichnet — Ehrlichkeit darüber, welche
-Art von Aussage Sie gerade lesen.
+Zentrale Aussagen sind im Text selbst gekennzeichnet: als **direkt**, **Rahmen**,
+**abgeleitet** oder **spekulativ**. Der kleine Punkt nach einer Aussage öffnet eine
+Notiz, die das Etikett erklärt — Ehrlichkeit darüber, welche Art von Aussage Sie
+gerade lesen.
 
 Das Ziel ist Klarheit, nicht Gewissheit. Wenn die Beweislage sich verschiebt,
 verschiebt sich die Lektüre.

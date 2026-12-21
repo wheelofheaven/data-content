@@ -49,14 +49,14 @@ Les prémisses du cadre, les affirmations étiquetées *cadre*, appartiennent au
 
 ## Chaque affirmation est marquée
 
-L'instrument le plus concret de la méthode est le petit badge situé près du haut de presque chaque page, qui étiquette l'affirmation principale de cette page comme relevant de l'une de quatre catégories :
+L'instrument le plus concret de la méthode est l'étiquette posée sur l'affirmation elle-même. Les affirmations importantes sont soulignées dans le texte, avec un petit point qui ouvre une note, et chacune relève de l'une de quatre catégories :
 
 - {{ claim_badge(type="direct") }} — l'affirmation est explicite dans une source primaire et non controversée en termes courants : un fait textuel, un fait astronomique, une description simple de la méthode même du projet.
 - {{ claim_badge(type="framework") }} — l'affirmation est une prémisse fondatrice de la lecture Wheel of Heaven, explicite dans le canon raëlien mais non endossée par l'érudition dominante. L'hypothèse des Elohim elle-même se situe ici.
 - {{ claim_badge(type="inferred") }} — l'affirmation est une lecture raisonnable d'une source, non littéralement énoncée mais compatible avec elle.
 - {{ claim_badge(type="speculative") }} — l'affirmation est une synthèse interprétative qui va au-delà de ce qu'énonce une source unique.
 
-Le badge nomme l'affirmation principale d'une page. Les longues pages contiennent des affirmations de plusieurs types ; la prose les marque donc aussi là où elles apparaissent, en attribuant chacune, selon le cas, à la source, à l'érudition ou à la lecture de Wheel of Heaven.
+Une étiquette porte sur une affirmation, non sur la page. Les longues pages contiennent des affirmations de plusieurs types ; chacune est donc signalée là où elle apparaît, et la prose l'attribue, selon le cas, à la source, à l'érudition ou à la lecture de Wheel of Heaven. Toutes les phrases ne sont pas étiquetées, seulement celles qui portent l'argumentation.
 
 Le but des étiquettes est la transparence intellectuelle. Un lecteur ne devrait jamais avoir à deviner si une phrase rapporte un fait, énonce une prémisse du cadre, ou hasarde une interprétation. Le spéculatif n'est pas un aveu de faiblesse ; c'est une étiquette honnête, et le projet préfère marquer une lecture audacieuse comme spéculative plutôt que de la déguiser en fait établi.
 

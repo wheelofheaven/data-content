@@ -12,9 +12,6 @@ summary = "נכסי מותג, טקסט מוכן לשימוש על הפרויקט
 <div class="press">
 
 <header class="press__hero">
-  <p class="press__eyebrow">לעיתונאים, עורכים ומוציאים לאור</p>
-  <h2 class="press__title">ערכת עיתונות</h2>
-  <p class="press__lede">כל מה שצריך כדי לכתוב על Wheel of Heaven. נכסי מותג, שלושה אורכי טקסט מוכן לשימוש, דף עובדות, פלטה וטיפוגרפיה, ואיש קשר לעיתונות — הכול תחת רישיון CC0-1.0.</p>
   <p class="press__cta">
     <a class="press__btn press__btn--primary" href="/press/wheel-of-heaven-brand.zip" download>הורדת ערכת מותג (.zip, ‎1.9 MB)</a>
     <a class="press__btn" href="mailto:press@wheelofheaven.world">דוא״ל לאיש הקשר העיתונאי</a>
@@ -30,7 +27,7 @@ summary = "נכסי מותג, טקסט מוכן לשימוש על הפרויקט
 <div class="press-boilerplate">
   <header class="press-boilerplate__head">
     <h3>שורה אחת <span class="press-boilerplate__meta">‎~35 מילים</span></h3>
-    <button class="press-boilerplate__copy" type="button" data-copy="Wheel of Heaven is an open, multilingual reading of the ancient world's creation traditions through one working hypothesis: that the beings called Elohim were a small advanced human civilization that designed life on Earth.">העתק</button>
+    <button class="press-boilerplate__copy" type="button">העתק</button>
   </header>
   <p>Wheel of Heaven היא קריאה פתוחה ורב־לשונית של מסורות הבריאה של העולם העתיק דרך השערת עבודה אחת: שהיצורים הקרויים אלוהים היו ציוויליזציה אנושית קטנה ומתקדמת שתכננה את החיים על פני כדור הארץ.</p>
 </div>
@@ -38,23 +35,19 @@ summary = "נכסי מותג, טקסט מוכן לשימוש על הפרויקט
 <div class="press-boilerplate">
   <header class="press-boilerplate__head">
     <h3>פסקה קצרה <span class="press-boilerplate__meta">‎~90 מילים</span></h3>
-    <button class="press-boilerplate__copy" type="button" data-copy="Wheel of Heaven reads the religious texts as a partly-distorted record of a real event — the engineering of terrestrial life by an advanced human civilization called the Elohim — and traces that event across the twelve precessional ages of the Great Year. The reading is held as a hypothesis to be checked, not a doctrine to be believed. Every page carries a small badge labeling its main claim as direct, inferred, or speculative. The work is free, source-aware, and open to revision where the evidence shifts.">העתק</button>
+    <button class="press-boilerplate__copy" type="button">העתק</button>
   </header>
-  <p>Wheel of Heaven קוראת את הטקסטים הדתיים כתיעוד מעוות חלקית של אירוע אמיתי — ההנדסה של החיים הארציים בידי ציוויליזציה אנושית מתקדמת הקרויה אלוהים — ועוקבת אחר האירוע הזה לאורך שתים־עשרה תקופות הנסיגה של השנה הגדולה. הקריאה מוחזקת כהשערה הנתונה לבדיקה, לא כדוקטרינה שיש להאמין בה. כל ערך נושא תג קטן שמסמן את הטענה המרכזית שלו כישירה, מסגרת, נגזרת או ספקולטיבית. העבודה חופשית, מודעת למקורות, ופתוחה לתיקון במקומות שבהם הראיות משתנות.</p>
+  <p>Wheel of Heaven קוראת את הטקסטים הדתיים כתיעוד מעוות חלקית של אירוע אמיתי — ההנדסה של החיים הארציים בידי ציוויליזציה אנושית מתקדמת הקרויה אלוהים — ועוקבת אחר האירוע הזה לאורך שתים־עשרה תקופות הנסיגה של השנה הגדולה. הקריאה מוחזקת כהשערה הנתונה לבדיקה, לא כדוקטרינה שיש להאמין בה. טענות מפתח מסומנות בגוף הטקסט כישירה, מסגרת, נגזרת או ספקולטיבית. העבודה חופשית, מודעת למקורות, ופתוחה לתיקון במקומות שבהם הראיות משתנות.</p>
 </div>
 
 <div class="press-boilerplate">
   <header class="press-boilerplate__head">
     <h3>תיאור מורחב <span class="press-boilerplate__meta">‎~180 מילים</span></h3>
-    <button class="press-boilerplate__copy" type="button" data-copy="Wheel of Heaven is an open, multilingual reading of the ancient world's creation traditions — Raëlian, biblical, Mesopotamian, and others — through a single working hypothesis: that the beings called Elohim were a small advanced human civilization that came here, designed life on Earth, and left a record in the religious texts.
-
-The reading runs across twelve ages of the precessional cycle, from the project's beginning twenty-two thousand years ago to the present age of disclosure and into the long future the next Great Year is opening.
-
-The site is free, source-aware, and built so the work can be checked. Every entry carries an epistemic badge — direct, framework, inferred, or speculative — so a reader can tell what kind of claim they're looking at. The corpus is published in ten languages under a CC0-1.0 license, with the underlying source code open at github.com/wheelofheaven. Where the evidence shifts, the reading shifts.">העתק</button>
+    <button class="press-boilerplate__copy" type="button">העתק</button>
   </header>
   <p>Wheel of Heaven היא קריאה פתוחה ורב־לשונית של מסורות הבריאה של העולם העתיק — ראליאניות, מקראיות, מסופוטמיות ואחרות — דרך השערת עבודה יחידה: שהיצורים הקרויים אלוהים היו ציוויליזציה אנושית קטנה ומתקדמת שהגיעה לכאן, תכננה את החיים על פני כדור הארץ והותירה תיעוד בטקסטים הדתיים.</p>
   <p>הקריאה משתרעת על פני שתים־עשרה תקופות של מחזור הנסיגה, מראשית הפרויקט לפני עשרים ושניים אלף שנה ועד תקופת הגילוי הנוכחית והלאה אל העתיד הארוך שהשנה הגדולה הבאה פותחת.</p>
-  <p>האתר חופשי, מודע למקורות, ובנוי כך שניתן יהיה לבדוק את העבודה. כל ערך נושא תג אפיסטמי — ישיר, מסגרת, נגזר או ספקולטיבי — כך שהקורא יכול לדעת באיזה סוג של טענה מדובר. הגוף נפרסם בעשר שפות תחת רישיון CC0-1.0, וקוד המקור פתוח ב־<a href="https://github.com/wheelofheaven">github.com/wheelofheaven</a>. במקום שבו הראיות משתנות, הקריאה משתנה.</p>
+  <p>האתר חופשי, מודע למקורות, ובנוי כך שניתן יהיה לבדוק את העבודה. טענות מפתח מסומנות בגוף הטקסט כישירה, מסגרת, נגזרת או ספקולטיבית, כך שהקורא יכול לדעת באיזה סוג של טענה מדובר. הגוף נפרסם בעשר שפות תחת רישיון CC0-1.0, וקוד המקור פתוח ב־<a href="https://github.com/wheelofheaven">github.com/wheelofheaven</a>. במקום שבו הראיות משתנות, הקריאה משתנה.</p>
 </div>
 
 </section>
@@ -201,7 +194,7 @@ The site is free, source-aware, and built so the work can be checked. Every entr
 
 ## פלטה — Bifrost
 
-קרויה על שם גשר הקשת מן המיתולוגיה הנורדית. עשרת גוני הפסטל למטה הם סט גוני ההדגשה הפעיל של הפרויקט; כל אחד ממופה לחלק מסוים באתר ולתג [סוג טענה](/he/wiki/).
+קרויה על שם גשר הקשת מן המיתולוגיה הנורדית. עשרת גוני הפסטל למטה הם סט גוני ההדגשה הפעיל של הפרויקט; כל אחד ממופה לחלק מסוים באתר, וארבעה מהם משמשים גם ל[סימון הטענות](/he/method/).
 
 <div class="press-palette">
   <div class="press-palette__swatch" style="background:#fbf8cc;color:#5f5722"><strong>צהוב</strong><code>#fbf8cc</code><span class="press-palette__use">ציר זמן · נגזר</span></div>
@@ -317,7 +310,8 @@ The site is free, source-aware, and built so the work can be checked. Every entr
     const btn = e.target.closest('.press-boilerplate__copy');
     if (!btn) return;
     e.preventDefault();
-    const text = btn.dataset.copy || '';
+    const box = btn.closest('.press-boilerplate');
+    const text = Array.from(box.querySelectorAll('p'), p => p.textContent.trim()).join('\n\n');
     const done = () => {
       const original = btn.dataset.original || btn.textContent;
       btn.dataset.original = original;

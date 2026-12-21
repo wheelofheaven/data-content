@@ -39,9 +39,10 @@ sont lus en dialogue, sans être aplatis en « une seule et même histoire ». L
 affirmations scientifiques et historiques restent mesurées. Le matériau
 critique est présenté dans sa propre voix.
 
-Chaque page porte un petit badge étiquetant son affirmation principale
-comme **directe**, **cadre**, **inférée** ou **spéculative** — une honnêteté sur le
-type d'énoncé que vous êtes en train de lire.
+Les affirmations importantes sont signalées dans le texte même, comme **directe**,
+**cadre**, **déduite** ou **spéculative**. Le petit point placé après une affirmation
+ouvre une note qui explique son étiquette — une honnêteté sur le type d'énoncé que
+vous êtes en train de lire.
 
 L'objectif est la clarté, non la certitude. Si les preuves évoluent, la
 lecture évolue.

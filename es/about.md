@@ -17,7 +17,7 @@ body = "Cada página del corpus, cada fuente primaria que lee, y cada pieza de i
 [[extra.commitments]]
 slug = "hypothesis"
 title = "Una hipótesis de trabajo, no un credo"
-body = "La lectura central del proyecto — que los Elohim eran una civilización — se sostiene como una hipótesis a probar, no como una doctrina a defender. Cada página lleva una pequeña insignia que etiqueta su afirmación principal como directa, de marco, inferida o especulativa. Donde la evidencia cambia, la lectura cambia."
+body = "La lectura central del proyecto — que los Elohim eran una civilización — se sostiene como una hipótesis a probar, no como una doctrina a defender. Las afirmaciones importantes se señalan en el propio texto como directa, marco, inferida o especulativa, y un pequeño punto explica cada etiqueta. Donde la evidencia cambia, la lectura cambia."
 
 [[extra.commitments]]
 slug = "sources"

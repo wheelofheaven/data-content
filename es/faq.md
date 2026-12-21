@@ -273,19 +273,19 @@ Cuando el consenso académico diverge del marco del corpus, el corpus aborda la 
 
 [[extra.faq_groups.items]]
 slug = "claim-badges"
-question = '¿Qué significan «directa», «marco», «inferida» y «especulativa» en las insignias de la página?'
+question = '¿Qué significan las etiquetas «directa», «marco», «inferida» y «especulativa»?'
 answer = """
-La mayoría de las páginas del corpus llevan una pequeña insignia que indica el estatus epistémico de la afirmación principal de la página. Hay cuatro valores:
+Las afirmaciones importantes del corpus se señalan en el propio texto: un subrayado fino y un pequeño punto que abre una nota breve. La etiqueta indica el estatus epistémico de esa afirmación, no el de la página entera. Hay cuatro:
 
 **Afirmación directa** — lo que el propio texto fuente afirma, y lo que la erudición dominante no discute. *«Génesis 1:26 dice ‹hagamos humanidad a nuestra imagen›.»* Estas son las afirmaciones más fiables; la verificación es cuestión de consultar la fuente.
 
-**Afirmación de marco** — una premisa fundacional de la lectura de Wheel of Heaven, explícita en el canon raeliano pero no respaldada por la erudición dominante. *«El plural Elohim del Génesis es la pequeña civilización que describe la fuente raeliana.»* Estas afirmaciones se enuncian directamente porque el canon las enuncia directamente; la insignia señala que el consenso académico más amplio no las comparte.
+**Afirmación de marco** — una premisa fundacional de la lectura de Wheel of Heaven, explícita en el canon raeliano pero no respaldada por la erudición dominante. *«El plural Elohim del Génesis es la pequeña civilización que describe la fuente raeliana.»* Estas afirmaciones se enuncian directamente porque el canon las enuncia directamente; la etiqueta señala que el consenso académico más amplio no las comparte.
 
 **Afirmación inferida** — una lectura razonable de una fuente, no enunciada literalmente pero coherente con ella. *«La forma verbal plural indica múltiples agentes.»* Estas afirmaciones implican un trabajo interpretativo, pero se mantienen próximas a la evidencia.
 
 **Afirmación especulativa** — una síntesis interpretativa que va más allá de lo que enuncia cualquier fuente por sí sola. *«Los relatos de guerra celeste de tradiciones independientes convergen en un único acontecimiento recordado.»* Estas afirmaciones son la contribución distintiva del proyecto y son las más susceptibles de revisión.
 
-Las insignias permiten al lector calibrar la confianza al nivel de afirmaciones individuales. Una afirmación especulativa no es errónea por ser especulativa; está *etiquetada* como especulativa para que el lector sepa ponderarla como tal.
+Las etiquetas permiten al lector calibrar la confianza al nivel de afirmaciones individuales. Una afirmación especulativa no es errónea por ser especulativa; está *etiquetada* como especulativa para que el lector sepa ponderarla como tal.
 """
 
 [[extra.faq_groups.items]]

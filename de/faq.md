@@ -273,19 +273,19 @@ Wo der wissenschaftliche Konsens vom Rahmen des Korpus abweicht, setzt sich das 
 
 [[extra.faq_groups.items]]
 slug = "claim-badges"
-question = 'Was bedeuten „direkt", „Rahmen", „gefolgert" und „spekulativ" auf den Seiten-Badges?'
+question = 'Was bedeuten die Etiketten „direkt“, „Rahmen“, „abgeleitet“ und „spekulativ“?'
 answer = """
-Die meisten Seiten des Korpus tragen ein kleines Abzeichen, das den epistemischen Status der Hauptaussage der Seite anzeigt. Es gibt vier Werte:
+Zentrale Aussagen des Korpus sind im Text selbst gekennzeichnet: durch eine feine Unterstreichung und einen kleinen Punkt, der eine kurze Notiz öffnet. Das Etikett gibt den epistemischen Status dieser einen Aussage an, nicht den der ganzen Seite. Es gibt vier:
 
 **Direkte Aussage** — was der Quelltext selbst behauptet und was die etablierte Wissenschaft nicht bestreitet. *„Genesis 1,26 lautet: ‚lasst uns Menschen machen, ein Bild, das uns gleich sei.'"* Dies sind die verlässlichsten Aussagen; ihre Verifikation ist eine Frage der Quellenprüfung.
 
-**Rahmenaussage** — eine Grundprämisse der Wheel-of-Heaven-Lesart, die im raëlianischen Kanon ausdrücklich formuliert ist, aber von der etablierten Wissenschaft nicht geteilt wird. *„Die plural gefassten Elohim der Genesis sind die kleine Zivilisation, die die raëlianische Quelle beschreibt."* Diese Aussagen werden direkt formuliert, weil der Kanon sie direkt formuliert; das Abzeichen markiert, dass der breitere akademische Konsens sie nicht teilt.
+**Rahmenaussage** — eine Grundprämisse der Wheel-of-Heaven-Lesart, die im raëlianischen Kanon ausdrücklich formuliert ist, aber von der etablierten Wissenschaft nicht geteilt wird. *„Die plural gefassten Elohim der Genesis sind die kleine Zivilisation, die die raëlianische Quelle beschreibt."* Diese Aussagen werden direkt formuliert, weil der Kanon sie direkt formuliert; das Etikett markiert, dass der breitere akademische Konsens sie nicht teilt.
 
-**Gefolgerte Aussage** — eine vertretbare Lesart einer Quelle, die dort nicht wörtlich steht, aber mit ihr vereinbar ist. *„Die Plural-Verbform deutet auf mehrere Handelnde hin."* Diese Aussagen beinhalten interpretative Arbeit, bleiben aber nah am Beleg.
+**Abgeleitete Aussage** — eine vertretbare Lesart einer Quelle, die dort nicht wörtlich steht, aber mit ihr vereinbar ist. *„Die Plural-Verbform deutet auf mehrere Handelnde hin."* Diese Aussagen beinhalten interpretative Arbeit, bleiben aber nah am Beleg.
 
 **Spekulative Aussage** — interpretative Synthese, die über das hinausgeht, was eine einzelne Quelle sagt. *„Die Himmelskriegs-Erzählungen unabhängiger Traditionen laufen auf ein einziges erinnertes Ereignis zusammen."* Diese Aussagen sind der eigenständige Beitrag des Projekts und am ehesten revisionsbedürftig.
 
-Die Badges erlauben es den Lesern, ihr Vertrauen auf der Ebene einzelner Aussagen zu kalibrieren. Eine spekulative Aussage ist nicht falsch, weil sie spekulativ ist; sie ist als spekulativ *gekennzeichnet*, damit der Leser weiß, wie sie zu gewichten ist.
+Die Etiketten erlauben es den Lesern, ihr Vertrauen auf der Ebene einzelner Aussagen zu kalibrieren. Eine spekulative Aussage ist nicht falsch, weil sie spekulativ ist; sie ist als spekulativ *gekennzeichnet*, damit der Leser weiß, wie sie zu gewichten ist.
 """
 
 [[extra.faq_groups.items]]

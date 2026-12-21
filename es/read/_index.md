@@ -40,9 +40,10 @@ demás se leen en diálogo, no se aplanan en «la misma historia». Las
 afirmaciones científicas e históricas se mantienen mesuradas. El
 material crítico se presenta con su propia voz.
 
-Cada página lleva una pequeña insignia que etiqueta su afirmación
-principal como **directa**, **marco**, **inferida** o **especulativa**: honestidad
-sobre qué tipo de enunciado estás leyendo.
+Las afirmaciones importantes se señalan en el propio texto como **directa**,
+**marco**, **inferida** o **especulativa**. El pequeño punto que sigue a una
+afirmación abre una nota que explica su etiqueta: honestidad sobre qué tipo de
+enunciado estás leyendo.
 
 El objetivo es la claridad, no la certeza. Si la evidencia cambia, la
 lectura cambia.

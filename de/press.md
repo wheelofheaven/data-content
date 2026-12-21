@@ -12,9 +12,6 @@ summary = "Markenmaterialien, Projekt-Boilerplate, Faktenblatt, Farbpalette und 
 <div class="press">
 
 <header class="press__hero">
-  <p class="press__eyebrow">Für Journalisten, Redakteure und Verlage</p>
-  <h2 class="press__title">Pressemappe</h2>
-  <p class="press__lede">Alles, was Sie brauchen, um über Wheel of Heaven zu schreiben. Markenmaterialien, drei Boilerplate-Längen, Faktenblatt, Farbpalette und Typografie sowie Pressekontakt — alles unter einer CC0-1.0-Lizenz.</p>
   <p class="press__cta">
     <a class="press__btn press__btn--primary" href="/press/wheel-of-heaven-brand.zip" download>Markenpaket herunterladen (.zip, 1,9 MB)</a>
     <a class="press__btn" href="mailto:press@wheelofheaven.world">Pressekontakt per E-Mail</a>
@@ -30,7 +27,7 @@ Drei Boilerplate-Längen, jede zum Einfügen bereit. Klicken Sie auf **Kopieren*
 <div class="press-boilerplate">
   <header class="press-boilerplate__head">
     <h3>Einzeiler <span class="press-boilerplate__meta">~35 Wörter</span></h3>
-    <button class="press-boilerplate__copy" type="button" data-copy="Wheel of Heaven ist eine offene, mehrsprachige Lesart der Schöpfungstraditionen der antiken Welt durch eine einzige Arbeitshypothese: dass die Wesen, die Elohim genannt werden, eine kleine, fortgeschrittene menschliche Zivilisation waren, die das Leben auf der Erde entworfen hat.">Kopieren</button>
+    <button class="press-boilerplate__copy" type="button">Kopieren</button>
   </header>
   <p>Wheel of Heaven ist eine offene, mehrsprachige Lesart der Schöpfungstraditionen der antiken Welt durch eine einzige Arbeitshypothese: dass die Wesen, die Elohim genannt werden, eine kleine, fortgeschrittene menschliche Zivilisation waren, die das Leben auf der Erde entworfen hat.</p>
 </div>
@@ -38,23 +35,19 @@ Drei Boilerplate-Längen, jede zum Einfügen bereit. Klicken Sie auf **Kopieren*
 <div class="press-boilerplate">
   <header class="press-boilerplate__head">
     <h3>Kurzer Absatz <span class="press-boilerplate__meta">~90 Wörter</span></h3>
-    <button class="press-boilerplate__copy" type="button" data-copy="Wheel of Heaven liest die religiösen Texte als teilweise verzerrte Aufzeichnung eines realen Ereignisses — der Konstruktion irdischen Lebens durch eine fortgeschrittene menschliche Zivilisation namens Elohim — und verfolgt dieses Ereignis durch die zwölf präzessionalen Zeitalter des Großen Jahres. Die Lesart wird als zu prüfende Hypothese verstanden, nicht als zu glaubende Doktrin. Jeder Eintrag trägt ein kleines Abzeichen, das ihre Hauptaussage als direkt, Rahmen, abgeleitet oder spekulativ kennzeichnet. Die Arbeit ist frei, quellenbewusst und offen für Überarbeitung, wo sich die Belege verschieben.">Kopieren</button>
+    <button class="press-boilerplate__copy" type="button">Kopieren</button>
   </header>
-  <p>Wheel of Heaven liest die religiösen Texte als teilweise verzerrte Aufzeichnung eines realen Ereignisses — der Konstruktion irdischen Lebens durch eine fortgeschrittene menschliche Zivilisation namens Elohim — und verfolgt dieses Ereignis durch die zwölf präzessionalen Zeitalter des Großen Jahres. Die Lesart wird als zu prüfende Hypothese verstanden, nicht als zu glaubende Doktrin. Jeder Eintrag trägt ein kleines Abzeichen, das ihre Hauptaussage als direkt, Rahmen, abgeleitet oder spekulativ kennzeichnet. Die Arbeit ist frei, quellenbewusst und offen für Überarbeitung, wo sich die Belege verschieben.</p>
+  <p>Wheel of Heaven liest die religiösen Texte als teilweise verzerrte Aufzeichnung eines realen Ereignisses — der Konstruktion irdischen Lebens durch eine fortgeschrittene menschliche Zivilisation namens Elohim — und verfolgt dieses Ereignis durch die zwölf präzessionalen Zeitalter des Großen Jahres. Die Lesart wird als zu prüfende Hypothese verstanden, nicht als zu glaubende Doktrin. Zentrale Aussagen sind im Text als direkt, Rahmen, abgeleitet oder spekulativ gekennzeichnet. Die Arbeit ist frei, quellenbewusst und offen für Überarbeitung, wo sich die Belege verschieben.</p>
 </div>
 
 <div class="press-boilerplate">
   <header class="press-boilerplate__head">
     <h3>Ausführliche Beschreibung <span class="press-boilerplate__meta">~180 Wörter</span></h3>
-    <button class="press-boilerplate__copy" type="button" data-copy="Wheel of Heaven ist eine offene, mehrsprachige Lesart der Schöpfungstraditionen der antiken Welt — raëlianisch, biblisch, mesopotamisch und andere — durch eine einzige Arbeitshypothese: dass die Wesen, die Elohim genannt werden, eine kleine, fortgeschrittene menschliche Zivilisation waren, die hierherkam, das Leben auf der Erde entwarf und einen Bericht in den religiösen Texten hinterließ.
-
-Die Lesart erstreckt sich über zwölf Zeitalter des präzessionalen Zyklus, vom Beginn des Projekts vor zweiundzwanzigtausend Jahren bis zum gegenwärtigen Zeitalter der Offenlegung und in die lange Zukunft hinein, die das nächste Große Jahr eröffnet.
-
-Die Seite ist frei, quellenbewusst und so aufgebaut, dass die Arbeit überprüfbar ist. Jeder Eintrag trägt ein epistemisches Abzeichen — direkt, Rahmen, abgeleitet oder spekulativ — damit Leser erkennen können, welche Art von Aussage sie vor sich haben. Das Korpus erscheint in zehn Sprachen unter einer CC0-1.0-Lizenz, der zugrundeliegende Quellcode ist offen unter github.com/wheelofheaven. Wo sich die Belege verschieben, verschiebt sich die Lesart.">Kopieren</button>
+    <button class="press-boilerplate__copy" type="button">Kopieren</button>
   </header>
   <p>Wheel of Heaven ist eine offene, mehrsprachige Lesart der Schöpfungstraditionen der antiken Welt — raëlianisch, biblisch, mesopotamisch und andere — durch eine einzige Arbeitshypothese: dass die Wesen, die Elohim genannt werden, eine kleine, fortgeschrittene menschliche Zivilisation waren, die hierherkam, das Leben auf der Erde entwarf und einen Bericht in den religiösen Texten hinterließ.</p>
   <p>Die Lesart erstreckt sich über zwölf Zeitalter des präzessionalen Zyklus, vom Beginn des Projekts vor zweiundzwanzigtausend Jahren bis zum gegenwärtigen Zeitalter der Offenlegung und in die lange Zukunft hinein, die das nächste Große Jahr eröffnet.</p>
-  <p>Die Seite ist frei, quellenbewusst und so aufgebaut, dass die Arbeit überprüfbar ist. Jeder Eintrag trägt ein epistemisches Abzeichen — direkt, Rahmen, abgeleitet oder spekulativ — damit Leser erkennen können, welche Art von Aussage sie vor sich haben. Das Korpus erscheint in zehn Sprachen unter einer CC0-1.0-Lizenz, der zugrundeliegende Quellcode ist offen unter <a href="https://github.com/wheelofheaven">github.com/wheelofheaven</a>. Wo sich die Belege verschieben, verschiebt sich die Lesart.</p>
+  <p>Die Seite ist frei, quellenbewusst und so aufgebaut, dass die Arbeit überprüfbar ist. Zentrale Aussagen sind im Text als direkt, Rahmen, abgeleitet oder spekulativ gekennzeichnet, damit Leser erkennen können, welche Art von Aussage sie vor sich haben. Das Korpus erscheint in zehn Sprachen unter einer CC0-1.0-Lizenz, der zugrundeliegende Quellcode ist offen unter <a href="https://github.com/wheelofheaven">github.com/wheelofheaven</a>. Wo sich die Belege verschieben, verschiebt sich die Lesart.</p>
 </div>
 
 </section>
@@ -201,7 +194,7 @@ Alle Logos sind unter <a href="https://creativecommons.org/publicdomain/zero/1.0
 
 ## Farbpalette — Bifrost
 
-Benannt nach der Regenbogenbrücke der nordischen Mythologie. Die zehn unten gezeigten Pastelltöne bilden die Arbeitspalette des Projekts; jeder ist einem Bereich der Seite und einem [Aussage-Abzeichen](/de/wiki/) zugeordnet.
+Benannt nach der Regenbogenbrücke der nordischen Mythologie. Die zehn unten gezeigten Pastelltöne bilden die Arbeitspalette des Projekts; jeder ist einem Bereich der Seite zugeordnet, und vier davon kennzeichnen auch die [Etiketten der Aussagen](/de/method/).
 
 <div class="press-palette">
   <div class="press-palette__swatch" style="background:#fbf8cc;color:#5f5722"><strong>Gelb</strong><code>#fbf8cc</code><span class="press-palette__use">Zeitleiste · abgeleitet</span></div>
@@ -317,7 +310,8 @@ Diese Pressemappe, die darin enthaltenen Markenmaterialien und alle Inhalte auf 
     const btn = e.target.closest('.press-boilerplate__copy');
     if (!btn) return;
     e.preventDefault();
-    const text = btn.dataset.copy || '';
+    const box = btn.closest('.press-boilerplate');
+    const text = Array.from(box.querySelectorAll('p'), p => p.textContent.trim()).join('\n\n');
     const done = () => {
       const original = btn.dataset.original || btn.textContent;
       btn.dataset.original = original;

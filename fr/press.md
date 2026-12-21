@@ -12,9 +12,6 @@ summary = "Ressources de marque, présentation du projet en trois longueurs, fic
 <div class="press">
 
 <header class="press__hero">
-  <p class="press__eyebrow">Pour les journalistes, les rédactions et les éditeurs</p>
-  <h2 class="press__title">Kit presse</h2>
-  <p class="press__lede">Tout ce qu'il vous faut pour écrire sur Wheel of Heaven. Ressources de marque, trois longueurs de présentation, fiche d'information, palette et typographie, et contact presse — le tout sous licence CC0-1.0.</p>
   <p class="press__cta">
     <a class="press__btn press__btn--primary" href="/press/wheel-of-heaven-brand.zip" download>Télécharger le kit de marque (.zip, 1,9 Mo)</a>
     <a class="press__btn" href="mailto:press@wheelofheaven.world">Contacter la presse par e-mail</a>
@@ -30,7 +27,7 @@ Trois longueurs de présentation, chacune prête à être collée. Cliquez sur *
 <div class="press-boilerplate">
   <header class="press-boilerplate__head">
     <h3>En une phrase <span class="press-boilerplate__meta">~35 mots</span></h3>
-    <button class="press-boilerplate__copy" type="button" data-copy="Wheel of Heaven est une lecture ouverte et multilingue des traditions de création du monde antique à travers une hypothèse de travail : que les êtres appelés Élohim formaient une petite civilisation humaine avancée qui a conçu la vie sur Terre.">Copier</button>
+    <button class="press-boilerplate__copy" type="button">Copier</button>
   </header>
   <p>Wheel of Heaven est une lecture ouverte et multilingue des traditions de création du monde antique à travers une hypothèse de travail : que les êtres appelés Élohim formaient une petite civilisation humaine avancée qui a conçu la vie sur Terre.</p>
 </div>
@@ -38,23 +35,19 @@ Trois longueurs de présentation, chacune prête à être collée. Cliquez sur *
 <div class="press-boilerplate">
   <header class="press-boilerplate__head">
     <h3>Paragraphe court <span class="press-boilerplate__meta">~90 mots</span></h3>
-    <button class="press-boilerplate__copy" type="button" data-copy="Wheel of Heaven lit les textes religieux comme la trace partiellement déformée d'un événement réel — l'ingénierie de la vie terrestre par une civilisation humaine avancée appelée les Élohim — et retrace cet événement à travers les douze âges précessionnels de la Grande Année. La lecture est tenue pour une hypothèse à vérifier, non pour une doctrine à croire. Chaque entrée porte un petit badge qualifiant sa thèse principale de directe, cadre, inférée ou spéculative. Le travail est libre, attentif à ses sources, et ouvert à révision dès que les preuves évoluent.">Copier</button>
+    <button class="press-boilerplate__copy" type="button">Copier</button>
   </header>
-  <p>Wheel of Heaven lit les textes religieux comme la trace partiellement déformée d'un événement réel — l'ingénierie de la vie terrestre par une civilisation humaine avancée appelée les Élohim — et retrace cet événement à travers les douze âges précessionnels de la Grande Année. La lecture est tenue pour une hypothèse à vérifier, non pour une doctrine à croire. Chaque entrée porte un petit badge qualifiant sa thèse principale de directe, cadre, inférée ou spéculative. Le travail est libre, attentif à ses sources, et ouvert à révision dès que les preuves évoluent.</p>
+  <p>Wheel of Heaven lit les textes religieux comme la trace partiellement déformée d'un événement réel — l'ingénierie de la vie terrestre par une civilisation humaine avancée appelée les Élohim — et retrace cet événement à travers les douze âges précessionnels de la Grande Année. La lecture est tenue pour une hypothèse à vérifier, non pour une doctrine à croire. Les affirmations importantes sont signalées dans le texte comme directe, cadre, déduite ou spéculative. Le travail est libre, attentif à ses sources, et ouvert à révision dès que les preuves évoluent.</p>
 </div>
 
 <div class="press-boilerplate">
   <header class="press-boilerplate__head">
     <h3>Description étendue <span class="press-boilerplate__meta">~180 mots</span></h3>
-    <button class="press-boilerplate__copy" type="button" data-copy="Wheel of Heaven est une lecture ouverte et multilingue des traditions de création du monde antique — raëlienne, biblique, mésopotamienne et autres — à travers une seule hypothèse de travail : que les êtres appelés Élohim formaient une petite civilisation humaine avancée venue ici, qui a conçu la vie sur Terre et a laissé une trace dans les textes religieux.
-
-La lecture court à travers les douze âges du cycle précessionnel, depuis le commencement du projet il y a vingt-deux mille ans jusqu'à l'âge actuel de la révélation et jusqu'au long futur qu'ouvre la prochaine Grande Année.
-
-Le site est libre, attentif à ses sources, et bâti pour que le travail puisse être vérifié. Chaque entrée porte un badge épistémique — direct, inféré ou spéculatif — pour que le lecteur sache à quel type de thèse il a affaire. Le corpus est publié en dix langues sous licence CC0-1.0, avec le code source ouvert sur github.com/wheelofheaven. Là où les preuves évoluent, la lecture évolue.">Copier</button>
+    <button class="press-boilerplate__copy" type="button">Copier</button>
   </header>
   <p>Wheel of Heaven est une lecture ouverte et multilingue des traditions de création du monde antique — raëlienne, biblique, mésopotamienne et autres — à travers une seule hypothèse de travail : que les êtres appelés Élohim formaient une petite civilisation humaine avancée venue ici, qui a conçu la vie sur Terre et a laissé une trace dans les textes religieux.</p>
   <p>La lecture court à travers les douze âges du cycle précessionnel, depuis le commencement du projet il y a vingt-deux mille ans jusqu'à l'âge actuel de la révélation et jusqu'au long futur qu'ouvre la prochaine Grande Année.</p>
-  <p>Le site est libre, attentif à ses sources, et bâti pour que le travail puisse être vérifié. Chaque entrée porte un badge épistémique — direct, inféré ou spéculatif — pour que le lecteur sache à quel type de thèse il a affaire. Le corpus est publié en dix langues sous licence CC0-1.0, avec le code source ouvert sur <a href="https://github.com/wheelofheaven">github.com/wheelofheaven</a>. Là où les preuves évoluent, la lecture évolue.</p>
+  <p>Le site est libre, attentif à ses sources, et bâti pour que le travail puisse être vérifié. Les affirmations importantes sont signalées dans le texte comme directe, cadre, déduite ou spéculative, pour que le lecteur sache à quel type de thèse il a affaire. Le corpus est publié en dix langues sous licence CC0-1.0, avec le code source ouvert sur <a href="https://github.com/wheelofheaven">github.com/wheelofheaven</a>. Là où les preuves évoluent, la lecture évolue.</p>
 </div>
 
 </section>
@@ -201,7 +194,7 @@ Tous les logos sont publiés sous licence <a href="https://creativecommons.org/p
 
 ## Palette — Bifrost
 
-Nommée d'après le pont arc-en-ciel de la mythologie nordique. Les dix pastels ci-dessous forment la gamme d'accents de travail du projet ; chacun correspond à une section du site et à un [badge de type de thèse](/fr/wiki/).
+Nommée d'après le pont arc-en-ciel de la mythologie nordique. Les dix pastels ci-dessous forment la gamme d'accents de travail du projet ; chacun correspond à une section du site, et quatre d'entre eux signalent aussi les [étiquettes des affirmations](/fr/method/).
 
 <div class="press-palette">
   <div class="press-palette__swatch" style="background:#fbf8cc;color:#5f5722"><strong>Jaune</strong><code>#fbf8cc</code><span class="press-palette__use">Chronologie · inféré</span></div>
@@ -317,7 +310,8 @@ Ce kit presse, les ressources de marque qu'il contient et tout le contenu de [wh
     const btn = e.target.closest('.press-boilerplate__copy');
     if (!btn) return;
     e.preventDefault();
-    const text = btn.dataset.copy || '';
+    const box = btn.closest('.press-boilerplate');
+    const text = Array.from(box.querySelectorAll('p'), p => p.textContent.trim()).join('\n\n');
     const done = () => {
       const original = btn.dataset.original || btn.textContent;
       btn.dataset.original = original;

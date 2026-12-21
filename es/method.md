@@ -49,14 +49,14 @@ Las premisas del marco, las afirmaciones etiquetadas como *marco*, son las del p
 
 ## Cada afirmación está marcada
 
-El instrumento más concreto del método es la pequeña insignia cerca del comienzo de casi toda página, que etiqueta la afirmación principal de esa página como uno de cuatro tipos:
+El instrumento más concreto del método es la etiqueta en cada afirmación. Las afirmaciones importantes aparecen subrayadas en el texto, con un pequeño punto que abre una nota, y cada una se señala como uno de cuatro tipos:
 
 - {{ claim_badge(type="direct") }} — la afirmación es explícita en una fuente primaria e incontrovertida en términos convencionales: un hecho textual, un hecho astronómico, una descripción llana del propio método del proyecto.
 - {{ claim_badge(type="framework") }} — la afirmación es una premisa fundacional de la lectura de Wheel of Heaven, explícita en el canon raëliano pero no respaldada por la erudición convencional. La propia hipótesis de los Elohim se sitúa aquí.
 - {{ claim_badge(type="inferred") }} — la afirmación es una lectura razonable de una fuente, no enunciada literalmente pero consistente con ella.
 - {{ claim_badge(type="speculative") }} — la afirmación es una síntesis interpretativa que va más allá de lo que enuncia cualquier fuente aislada.
 
-La insignia nombra la afirmación principal de una página. Las páginas largas contienen afirmaciones de varios tipos, por lo que la prosa también las marca allí donde aparecen, atribuyendo cada una a la fuente, a la erudición o a la lectura de Wheel of Heaven, según corresponda.
+Una etiqueta corresponde a una afirmación, no a la página. Las páginas largas contienen afirmaciones de varios tipos, por lo que cada una se señala allí donde aparece, y la prosa la atribuye a la fuente, a la erudición o a la lectura de Wheel of Heaven, según corresponda. No todas las frases llevan etiqueta, solo las que sostienen el argumento.
 
 El propósito de las etiquetas es la transparencia intelectual. Un lector nunca debería tener que adivinar si una oración informa de un hecho, enuncia una premisa del marco o aventura una interpretación. Especulativa no es una confesión de debilidad; es una etiqueta honesta, y el proyecto prefiere marcar una lectura audaz como especulativa antes que disfrazarla de establecida.
 

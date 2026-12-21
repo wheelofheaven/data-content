@@ -44,9 +44,9 @@ Bahá'í, Caodaism, and the rest are read in dialogue, not flattened into
 "the same story." Scientific and historical claims stay measured. Critical
 material is presented in its own voice.
 
-Every page carries a small badge labeling its main claim as **direct**, **framework**,
-**inferred**, or **speculative** — honesty about what kind of statement
-you are reading.
+Key statements are labeled where they stand, as **direct**, **framework**,
+**inferred**, or **speculative**. The small dot after a statement opens a note
+that explains its label — honesty about what kind of statement you are reading.
 
 The goal is clarity, not certainty. If the evidence shifts, the reading
 shifts.

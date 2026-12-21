@@ -12,9 +12,6 @@ summary = "Wheel of Heaven의 브랜드 자산, 보일러플레이트, 팔레트
 <div class="press">
 
 <header class="press__hero">
-  <p class="press__eyebrow">기자, 편집자, 퍼블리셔를 위해</p>
-  <h2 class="press__title">프레스 키트</h2>
-  <p class="press__lede">Wheel of Heaven에 관해 글을 쓰는 데 필요한 모든 자료를 모았습니다. 브랜드 자산, 세 가지 길이의 보일러플레이트, 팩트시트, 팔레트와 타이포그래피, 그리고 언론 문의처 — 모두 CC0-1.0 라이선스로 제공됩니다.</p>
   <p class="press__cta">
     <a class="press__btn press__btn--primary" href="/press/wheel-of-heaven-brand.zip" download>브랜드 키트 다운로드 (.zip, 1.9 MB)</a>
     <a class="press__btn" href="mailto:press@wheelofheaven.world">언론 담당자에게 이메일 보내기</a>
@@ -30,7 +27,7 @@ summary = "Wheel of Heaven의 브랜드 자산, 보일러플레이트, 팔레트
 <div class="press-boilerplate">
   <header class="press-boilerplate__head">
     <h3>한 줄 소개 <span class="press-boilerplate__meta">약 35단어</span></h3>
-    <button class="press-boilerplate__copy" type="button" data-copy="Wheel of Heaven은 고대 세계의 창조 전통을 하나의 작업 가설을 통해 읽어내는 개방적이고 다국어로 제공되는 프로젝트입니다. 그 가설은 엘로힘이라 불리는 존재들이 지구 생명을 설계한 소규모의 진보된 인간 문명이었다는 것입니다.">복사</button>
+    <button class="press-boilerplate__copy" type="button">복사</button>
   </header>
   <p>Wheel of Heaven은 고대 세계의 창조 전통을 하나의 작업 가설을 통해 읽어내는 개방적이고 다국어로 제공되는 프로젝트입니다. 그 가설은 엘로힘이라 불리는 존재들이 지구 생명을 설계한 소규모의 진보된 인간 문명이었다는 것입니다.</p>
 </div>
@@ -38,23 +35,19 @@ summary = "Wheel of Heaven의 브랜드 자산, 보일러플레이트, 팔레트
 <div class="press-boilerplate">
   <header class="press-boilerplate__head">
     <h3>짧은 단락 <span class="press-boilerplate__meta">약 90단어</span></h3>
-    <button class="press-boilerplate__copy" type="button" data-copy="Wheel of Heaven은 종교 텍스트를 실제 사건 — 엘로힘이라 불리는 진보된 인간 문명에 의한 지구 생명의 공학 — 에 대한 부분적으로 왜곡된 기록으로 읽어내며, 그 사건을 대년(Great Year)의 열두 세차 시대에 걸쳐 추적합니다. 이 읽기는 믿어야 할 교리가 아니라 검증되어야 할 가설로 다뤄집니다. 모든 항목에는 주요 주장이 직접적(direct), 틀(framework), 추론적(inferred), 사변적(speculative) 중 어디에 해당하는지를 표시하는 작은 배지가 달려 있습니다. 이 작업은 무료이며 출처를 명확히 밝히고, 증거가 바뀌면 그에 따라 수정될 수 있도록 열려 있습니다.">복사</button>
+    <button class="press-boilerplate__copy" type="button">복사</button>
   </header>
-  <p>Wheel of Heaven은 종교 텍스트를 실제 사건 — 엘로힘이라 불리는 진보된 인간 문명에 의한 지구 생명의 공학 — 에 대한 부분적으로 왜곡된 기록으로 읽어내며, 그 사건을 대년(Great Year)의 열두 세차 시대에 걸쳐 추적합니다. 이 읽기는 믿어야 할 교리가 아니라 검증되어야 할 가설로 다뤄집니다. 모든 항목에는 주요 주장이 직접적(direct), 틀(framework), 추론적(inferred), 사변적(speculative) 중 어디에 해당하는지를 표시하는 작은 배지가 달려 있습니다. 이 작업은 무료이며 출처를 명확히 밝히고, 증거가 바뀌면 그에 따라 수정될 수 있도록 열려 있습니다.</p>
+  <p>Wheel of Heaven은 종교 텍스트를 실제 사건 — 엘로힘이라 불리는 진보된 인간 문명에 의한 지구 생명의 공학 — 에 대한 부분적으로 왜곡된 기록으로 읽어내며, 그 사건을 대년(Great Year)의 열두 세차 시대에 걸쳐 추적합니다. 이 읽기는 믿어야 할 교리가 아니라 검증되어야 할 가설로 다뤄집니다. 핵심 진술은 본문에서 직접(direct), 틀(framework), 추론(inferred), 사변(speculative)으로 표시됩니다. 이 작업은 무료이며 출처를 명확히 밝히고, 증거가 바뀌면 그에 따라 수정될 수 있도록 열려 있습니다.</p>
 </div>
 
 <div class="press-boilerplate">
   <header class="press-boilerplate__head">
     <h3>확장 설명 <span class="press-boilerplate__meta">약 180단어</span></h3>
-    <button class="press-boilerplate__copy" type="button" data-copy="Wheel of Heaven은 고대 세계의 창조 전통 — 라엘리안, 성서, 메소포타미아 등 — 을 하나의 작업 가설을 통해 읽어내는 개방적이고 다국어로 제공되는 프로젝트입니다. 그 가설은 엘로힘이라 불리는 존재들이 이곳으로 와서 지구 생명을 설계하고 종교 텍스트 속에 그 기록을 남긴 소규모의 진보된 인간 문명이었다는 것입니다.
-
-이 읽기는 세차 주기의 열두 시대에 걸쳐 펼쳐지며, 2만 2천 년 전 프로젝트의 시작에서부터 현재의 공개 시대를 거쳐 다음 대년이 열어 가는 먼 미래까지 이어집니다.
-
-사이트는 무료이며 출처를 명확히 밝히고, 작업이 검증될 수 있도록 만들어졌습니다. 모든 항목에는 인식론적 배지 — 직접적, 틀, 추론적, 사변적 — 가 달려 있어 독자가 어떤 종류의 주장을 보고 있는지 알 수 있습니다. 코퍼스는 10개 언어로 CC0-1.0 라이선스 하에 출판되며, 기반 소스 코드는 github.com/wheelofheaven에서 공개되어 있습니다. 증거가 바뀌면 읽기도 바뀝니다.">복사</button>
+    <button class="press-boilerplate__copy" type="button">복사</button>
   </header>
   <p>Wheel of Heaven은 고대 세계의 창조 전통 — 라엘리안, 성서, 메소포타미아 등 — 을 하나의 작업 가설을 통해 읽어내는 개방적이고 다국어로 제공되는 프로젝트입니다. 그 가설은 엘로힘이라 불리는 존재들이 이곳으로 와서 지구 생명을 설계하고 종교 텍스트 속에 그 기록을 남긴 소규모의 진보된 인간 문명이었다는 것입니다.</p>
   <p>이 읽기는 세차 주기의 열두 시대에 걸쳐 펼쳐지며, 2만 2천 년 전 프로젝트의 시작에서부터 현재의 공개 시대를 거쳐 다음 대년이 열어 가는 먼 미래까지 이어집니다.</p>
-  <p>사이트는 무료이며 출처를 명확히 밝히고, 작업이 검증될 수 있도록 만들어졌습니다. 모든 항목에는 인식론적 배지 — 직접적, 틀, 추론적, 사변적 — 가 달려 있어 독자가 어떤 종류의 주장을 보고 있는지 알 수 있습니다. 코퍼스는 10개 언어로 CC0-1.0 라이선스 하에 출판되며, 기반 소스 코드는 <a href="https://github.com/wheelofheaven">github.com/wheelofheaven</a>에서 공개되어 있습니다. 증거가 바뀌면 읽기도 바뀝니다.</p>
+  <p>사이트는 무료이며 출처를 명확히 밝히고, 작업이 검증될 수 있도록 만들어졌습니다. 핵심 진술은 본문에서 직접, 틀, 추론, 사변으로 표시되어 있어 독자가 어떤 종류의 주장을 보고 있는지 알 수 있습니다. 코퍼스는 10개 언어로 CC0-1.0 라이선스 하에 출판되며, 기반 소스 코드는 <a href="https://github.com/wheelofheaven">github.com/wheelofheaven</a>에서 공개되어 있습니다. 증거가 바뀌면 읽기도 바뀝니다.</p>
 </div>
 
 </section>
@@ -201,7 +194,7 @@ summary = "Wheel of Heaven의 브랜드 자산, 보일러플레이트, 팔레트
 
 ## 팔레트 — 비프로스트(Bifrost)
 
-북유럽 신화의 무지개 다리에서 이름을 따왔습니다. 아래 열 가지 파스텔 색상은 프로젝트의 작업용 액센트 세트로, 각각 사이트의 한 섹션과 [주장 유형 배지](/wiki/)에 매핑됩니다.
+북유럽 신화의 무지개 다리에서 이름을 따왔습니다. 아래 열 가지 파스텔 색상은 프로젝트의 작업용 액센트 세트로, 각각 사이트의 한 섹션에 대응하며, 그중 네 가지는 [주장 표시](/ko/method/)에도 쓰입니다.
 
 <div class="press-palette">
   <div class="press-palette__swatch" style="background:#fbf8cc;color:#5f5722"><strong>Yellow</strong><code>#fbf8cc</code><span class="press-palette__use">타임라인 · 추론적</span></div>
@@ -317,7 +310,8 @@ summary = "Wheel of Heaven의 브랜드 자산, 보일러플레이트, 팔레트
     const btn = e.target.closest('.press-boilerplate__copy');
     if (!btn) return;
     e.preventDefault();
-    const text = btn.dataset.copy || '';
+    const box = btn.closest('.press-boilerplate');
+    const text = Array.from(box.querySelectorAll('p'), p => p.textContent.trim()).join('\n\n');
     const done = () => {
       const original = btn.dataset.original || btn.textContent;
       btn.dataset.original = original;

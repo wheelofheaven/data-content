@@ -12,9 +12,6 @@ summary = "品牌资源、样板文案、概览、调色板与字体——记者
 <div class="press">
 
 <header class="press__hero">
-  <p class="press__eyebrow">面向记者、编辑与出版方</p>
-  <h2 class="press__title">媒体资料包</h2>
-  <p class="press__lede">撰写"Wheel of Heaven"相关报道所需的一切。品牌资源、三种长度的样板文案、概览资料、调色板与字体,以及媒体联系方式——全部以 CC0-1.0 协议发布。</p>
   <p class="press__cta">
     <a class="press__btn press__btn--primary" href="/press/wheel-of-heaven-brand.zip" download>下载品牌资料包(.zip,1.9 MB)</a>
     <a class="press__btn" href="mailto:press@wheelofheaven.world">联系媒体邮箱</a>
@@ -30,7 +27,7 @@ summary = "品牌资源、样板文案、概览、调色板与字体——记者
 <div class="press-boilerplate">
   <header class="press-boilerplate__head">
     <h3>一句话简介 <span class="press-boilerplate__meta">约 35 词</span></h3>
-    <button class="press-boilerplate__copy" type="button" data-copy="Wheel of Heaven 是一份开放、多语言的解读,以一个工作假说审视古代世界的创世传统:那些被称为耶洛因的存在,曾是一个小型的先进人类文明,在地球上设计了生命。">复制</button>
+    <button class="press-boilerplate__copy" type="button">复制</button>
   </header>
   <p>Wheel of Heaven 是一份开放、多语言的解读,以一个工作假说审视古代世界的创世传统:那些被称为耶洛因的存在,曾是一个小型的先进人类文明,在地球上设计了生命。</p>
 </div>
@@ -38,23 +35,19 @@ summary = "品牌资源、样板文案、概览、调色板与字体——记者
 <div class="press-boilerplate">
   <header class="press-boilerplate__head">
     <h3>短段落 <span class="press-boilerplate__meta">约 90 词</span></h3>
-    <button class="press-boilerplate__copy" type="button" data-copy="Wheel of Heaven 将各宗教文本读作一桩真实事件——由一个被称为耶洛因的先进人类文明对地球生命所进行的工程造作——的一份部分失真的记录,并沿着大年(Great Year)十二个岁差时代追溯这一事件。该解读被视为有待检验的假说,而非须信奉的教义。每个条目都附有一枚小型徽章,标明其主要主张属于直接、框架、推论或推测哪一类。整个工程免费、知源,并在证据移动之处保持开放修订。">复制</button>
+    <button class="press-boilerplate__copy" type="button">复制</button>
   </header>
-  <p>Wheel of Heaven 将各宗教文本读作一桩真实事件——由一个被称为耶洛因的先进人类文明对地球生命所进行的工程造作——的一份部分失真的记录,并沿着大年十二个岁差时代追溯这一事件。该解读被视为有待检验的假说,而非须信奉的教义。每个条目都附有一枚小型徽章,标明其主要主张属于直接、框架、推论或推测哪一类。整个工程免费、知源,并在证据移动之处保持开放修订。</p>
+  <p>Wheel of Heaven 将各宗教文本读作一桩真实事件——由一个被称为耶洛因的先进人类文明对地球生命所进行的工程造作——的一份部分失真的记录,并沿着大年十二个岁差时代追溯这一事件。该解读被视为有待检验的假说,而非须信奉的教义。关键陈述在正文中标注为直接、框架、推断或思辨。整个工程免费、知源,并在证据移动之处保持开放修订。</p>
 </div>
 
 <div class="press-boilerplate">
   <header class="press-boilerplate__head">
     <h3>扩展说明 <span class="press-boilerplate__meta">约 180 词</span></h3>
-    <button class="press-boilerplate__copy" type="button" data-copy="Wheel of Heaven 是一份开放、多语言的解读——涵盖雷尔派、圣经、美索不达米亚等创世传统——以一个工作假说贯穿其中:那些被称为耶洛因的存在,曾是一个小型的先进人类文明,他们来到此地,设计了地球上的生命,并在各宗教文本中留下了记录。
-
-该解读跨越岁差周期的十二个时代,从两万两千年前项目肇始,直至当下这个揭示之时代,并延伸至下一个大年所开启的漫长未来。
-
-本站免费、知源,并以可被检验的方式构建。每个条目都附有一枚知识论徽章——直接、框架、推论或推测——以便读者得以辨识自己所看的主张属于哪一类。整套语料以十种语言、按 CC0-1.0 协议发布;其底层源代码开放于 github.com/wheelofheaven。证据移动之处,解读随之移动。">复制</button>
+    <button class="press-boilerplate__copy" type="button">复制</button>
   </header>
   <p>Wheel of Heaven 是一份开放、多语言的解读——涵盖雷尔派、圣经、美索不达米亚等创世传统——以一个工作假说贯穿其中:那些被称为耶洛因的存在,曾是一个小型的先进人类文明,他们来到此地,设计了地球上的生命,并在各宗教文本中留下了记录。</p>
   <p>该解读跨越岁差周期的十二个时代,从两万两千年前项目肇始,直至当下这个揭示之时代,并延伸至下一个大年所开启的漫长未来。</p>
-  <p>本站免费、知源,并以可被检验的方式构建。每个条目都附有一枚知识论徽章——直接、框架、推论或推测——以便读者得以辨识自己所看的主张属于哪一类。整套语料以十种语言、按 CC0-1.0 协议发布;其底层源代码开放于 <a href="https://github.com/wheelofheaven">github.com/wheelofheaven</a>。证据移动之处,解读随之移动。</p>
+  <p>本站免费、知源,并以可被检验的方式构建。关键陈述在正文中标注为直接、框架、推断或思辨,以便读者得以辨识自己所看的主张属于哪一类。整套语料以十种语言、按 CC0-1.0 协议发布;其底层源代码开放于 <a href="https://github.com/wheelofheaven">github.com/wheelofheaven</a>。证据移动之处,解读随之移动。</p>
 </div>
 
 </section>
@@ -201,7 +194,7 @@ summary = "品牌资源、样板文案、概览、调色板与字体——记者
 
 ## 调色板——Bifrost(彩虹桥)
 
-得名于北欧神话中的彩虹桥。下方十种柔和色调是本项目的工作辅色集;每一色对应站点的一个区段,并对应一种[主张类型徽章](/wiki/)。
+得名于北欧神话中的彩虹桥。下方十种柔和色调是本项目的工作辅色集;每一色对应站点的一个区段,其中四色也用于[主张标注](/zh/method/)。
 
 <div class="press-palette">
   <div class="press-palette__swatch" style="background:#fbf8cc;color:#5f5722"><strong>黄</strong><code>#fbf8cc</code><span class="press-palette__use">时间轴 · 推论</span></div>
@@ -317,7 +310,8 @@ summary = "品牌资源、样板文案、概览、调色板与字体——记者
     const btn = e.target.closest('.press-boilerplate__copy');
     if (!btn) return;
     e.preventDefault();
-    const text = btn.dataset.copy || '';
+    const box = btn.closest('.press-boilerplate');
+    const text = Array.from(box.querySelectorAll('p'), p => p.textContent.trim()).join('\n\n');
     const done = () => {
       const original = btn.dataset.original || btn.textContent;
       btn.dataset.original = original;
