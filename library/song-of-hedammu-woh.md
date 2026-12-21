@@ -3,7 +3,8 @@ title = "Song of Hedammu"
 slug = "song-of-hedammu-woh"
 description = "The Hittite Song of Hedammu (CTH 348) in a new translation: a serpent is raised in the sea, Ea speaks for humankind, and Ishtar goes to the shore to meet him."
 template = "library-book.html"
-draft = true
+date = 2026-12-21
+updated = 2026-12-21
 
 [extra]
 hf_dataset = "https://huggingface.co/datasets/wheelofheaven/song-of-hedammu-woh"
