@@ -27,7 +27,7 @@ The *Song of Hedammu* belongs to the same Hurrian cycle as the *Song of Emergenc
 
 Kumarbi has his vizier **Mukishanu** prepare a feast behind closed windows and doors: Ishtar must not hear of it in Nineveh. The **Sea** speaks to Kumarbi of his daughter **Shertapshuruhi** and asks him to come to his house on the seventh day. When the text resumes, **Hedammu** is being raised in the water. Two thousand cattle are given to him, and he eats cattle and horses by the thousand.
 
-**Ishtar** goes toward the sea and sees him. Among the gods she refuses the chair and the meal set before her. Then **Ea**, "the king of understanding", asks them why they would destroy humankind. No one would bring them bread or drink any longer; the Storm-god would have to take hold of the plough, and Ishtar and Hepat would have to grind at the millstone themselves.
+**Ishtar** goes toward the sea, where Hedammu is. In another piece she refuses the chair and the meal set before her. Then **Ea**, "the king of understanding", asks the gods why they would destroy humankind. No one would bring them bread or drink any longer; the Storm-god would have to take hold of the plough, and Ishtar and Hepat would have to grind at the millstone themselves.
 
 In the last pieces Ishtar bathes and anoints herself, and goes to the edge of the sea with her musicians **Ninatta** and **Kulitta**. Hedammu threatens to eat her up. He tastes the scent of beer, sleep seizes his soul, and later he comes down "from the throne, from the sea". How the song ends is not preserved.
 
