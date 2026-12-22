@@ -1,19 +1,19 @@
 +++
 title = "Wheel of Heaven Parallel Corpus"
-description = "14,583 verse-aligned rows across 71 ancient texts, from Hebrew, Greek and Akkadian to Hittite, Sanskrit and Egyptian, beside new English translations. Free."
+description = "14,748 verse-aligned rows across 72 ancient texts, from Hebrew, Greek and Akkadian to Hittite, Sanskrit and Egyptian, beside new English translations. Free."
 template = "dataset-page.html"
 
 [extra]
 dataset_name = "Wheel of Heaven Parallel Corpus"
-dataset_version = "1.19"
+dataset_version = "1.20"
 license = "CC-BY-SA-4.0"
 license_url = "https://creativecommons.org/licenses/by-sa/4.0/"
 updated = "2026-12-21"
 keywords = ["parallel corpus", "ancient languages dataset", "biblical Hebrew parallel text", "Koine Greek", "Ge'ez", "Coptic", "Akkadian", "cuneiform", "Ugaritic", "Avestan", "Hittite", "Latin", "Classical Chinese", "Japanese", "Prakrit", "Pāli", "Vedic Sanskrit", "Middle Egyptian", "Aramaic", "machine translation", "transliteration", "religious texts dataset", "Hugging Face", "open data"]
 
 stats = [
-    { label = "Rows", value = "14,583" },
-    { label = "Books", value = "71" },
+    { label = "Rows", value = "14,748" },
+    { label = "Books", value = "72" },
     { label = "Source languages", value = "19" },
     { label = "License", value = "CC BY-SA 4.0" },
 ]
@@ -23,12 +23,12 @@ downloads = [
     { label = "Kaggle", url = "https://www.kaggle.com/datasets/zarazinsfuss/woh-parallel-corpus", format = "application/jsonl", note = "The same files as a single Kaggle download." },
 ]
 
-citation_text = "Zinsfuss, Zara. Wheel of Heaven Parallel Corpus, version 1.19. Wheel of Heaven, 2026. CC BY-SA 4.0. https://www.wheelofheaven.world/datasets/woh-parallel-corpus/"
+citation_text = "Zinsfuss, Zara. Wheel of Heaven Parallel Corpus, version 1.20. Wheel of Heaven, 2026. CC BY-SA 4.0. https://www.wheelofheaven.world/datasets/woh-parallel-corpus/"
 citation_bibtex = '''@misc{woh-parallel-corpus,
   title  = {Wheel of Heaven Parallel Corpus},
   author = {Zinsfuss, Zara},
   year   = {2026},
-  note   = {Version 1.19; CC BY-SA 4.0, per-row source licences},
+  note   = {Version 1.20; CC BY-SA 4.0, per-row source licences},
   url    = {https://www.wheelofheaven.world/datasets/woh-parallel-corpus/}
 }'''
 +++
@@ -74,6 +74,7 @@ Version 1.17 adds the first version of the Hittite Telipinu myth, with
 its ritual (Provisional). Version 1.18 adds the story pieces of the
 Hittite Song of Hedammu (Provisional). Version 1.19 adds the other
 versions of the Telipinu myth and two fragment groups (Provisional).
+Version 1.20 adds the Hittite Song of Silver (Provisional).
 
 ## What each row holds
 
