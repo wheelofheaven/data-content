@@ -288,7 +288,7 @@ sur notre planète où des hommes de la Terre étaient maintenus en vie grâce
 au secret scientifique de l'éternité à partir d'une cellule, et parmi
 lesquels se trouvaient Jésus, Moïse, Élie, etc. Cette résidence est en fait
 très grande puisqu'il s'agit d'une planète tout entière où vivent également
-les membres du conseil des éternels. Mon nom est Yahvé et je suis le
+les membres du conseil des éternels. Mon nom est Iahvé et je suis le
 président du conseil des éternels. […]
 {% </library> %}
 
@@ -346,7 +346,7 @@ et, le dernier matin, une désignation de fonction — le plus âgé des
 Terre
 ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={56}> %}TBWTT 7:56{% </libref> %})
 — mais le nom personnel n'arrive qu'en 1975, au milieu du repas, fusionné
-au rehaussement de la géographie : « Mon nom est Yahvé. » L'économie
+au rehaussement de la géographie : « Mon nom est Iahvé. » L'économie
 dramatique est exacte. Et la discipline tient dans le sens où un auteur de
 feuilleton négligent l'aurait rompue : le premier livre n'utilise jamais le
 nom qu'il n'a pas encore. Les mentions « (Yahvé) » de toutes les éditions

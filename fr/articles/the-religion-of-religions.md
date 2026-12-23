@@ -13,6 +13,7 @@ translation_stale = false
 translation_sync = 100
 core_versions = { woh-claim-0020 = "0.1.0", woh-claim-0027 = "0.1.0" }
 core_claim_ids = ["woh-claim-0020", "woh-claim-0027"]
+card_summary = "La description que le canon donne du Raëlisme, « religion des religions » athée, examinée au regard de cinquante ans d'érudition."
 claim_type = "inferred"
 editorial_pass = "2026-05"
 article_type = "explainer"
@@ -90,86 +91,79 @@ footnotes = [
 +++
 
 Le 13 décembre 1973, un journaliste de course automobile de vingt-sept ans
-pénétra dans le cratère d'un volcan éteint au-dessus de Clermont-Ferrand
-et en redescendit en disant qu'un petit homme barbu vêtu d'une combinaison
-verte d'une seule pièce était sorti d'un appareil posé au sol, l'avait
-appelé par son nom et lui avait demandé de revenir le lendemain matin —
-avec une Bible. Six jours durant, selon son récit, le visiteur parcourut
-cette Bible avec lui, verset par verset, corrigeant les erreurs de
-traduction de trente siècles. {% <claim type="direct" id="woh-claim-0020"> %}Le livre que Claude Vorilhon publia d'après
-ses notes l'année suivante, [*Le Livre qui dit la
-vérité*](/library/the-book-which-tells-the-truth/), devint l'écriture
-fondatrice du mouvement que ce projet prend pour canon ;{% </claim> %} l'homme lui-même
-devint {% <wiki slug="rael"> %}Raël{% </wiki> %} ; et la question que cet
-Explicatif reprend est celle qui a discrètement mis en échec toute
-institution ayant tenté d'y répondre : *quel genre de chose est la
-religion qui en a résulté ?*
+pénétra dans le cratère d'un volcan éteint au-dessus de Clermont-Ferrand et en
+redescendit en disant qu'un petit homme barbu vêtu d'une combinaison verte d'une
+seule pièce était sorti d'un appareil posé au sol, l'avait appelé par son nom et
+lui avait demandé de revenir le lendemain matin — avec une Bible. Six jours
+durant, selon son récit, le visiteur parcourut cette Bible avec lui, verset par
+verset, corrigeant les erreurs de traduction de trente siècles.
+{% <claim type="direct" id="woh-claim-0020"> %}Le livre que Claude Vorilhon
+publia d'après ses notes l'année suivante, [*Le Livre qui dit la
+vérité*](/library/the-book-which-tells-the-truth/), devint l'écriture fondatrice
+du mouvement que ce projet prend pour canon ;{% </claim> %} l'homme lui-même
+devint {% <wiki slug="rael"> %}Raël{% </wiki> %} ; et cet Explicatif reprend une
+question sur laquelle institutions et chercheurs se sont maintes fois trouvés en
+désaccord : *quel genre de religion en a résulté ?*
 
-Le dossier institutionnel est franchement comique dans son désaccord. En
-1995, une commission d'enquête parlementaire française classa le Mouvement
-raëlien parmi les *sectes* qui « présentent des dangers pour l'individu…
-et aussi des dangers pour la collectivité » — formulation que la Cour
-européenne des droits de l'homme citerait plus tard, sans broncher.{{ <footnote id="3" /> }}
-Les autorités fiscales du Canada lui refusèrent la reconnaissance comme
-religion au motif déclaré que « les Élohim ne sont pas des dieux… ils ne
-correspondent pas à la jurisprudence » — une agence du revenu statuant sur
-l'ontologie de la divinité. Les États-Unis lui accordèrent l'exonération
-fiscale *en tant que* Religion raëlienne ; le Québec l'incorpora comme
-corporation religieuse l'année même où la France la mettait sur liste
-noire. Quatre juridictions, quatre verdicts : menace, non-religion,
-religion, Église.
+Le dossier institutionnel manque notablement de cohérence. En 1995, une
+commission d'enquête parlementaire française classa le Mouvement raëlien parmi
+les *sectes* qui « présentent des dangers pour l'individu… et aussi des dangers
+pour la collectivité » — formulation que la Cour européenne des droits de
+l'homme citerait plus tard, sans broncher.{{ <footnote id="3" /> }} Les
+autorités fiscales du Canada lui refusèrent la reconnaissance comme religion au
+motif déclaré que « les Élohim ne sont pas des dieux… ils ne correspondent pas à
+la jurisprudence » — une agence du revenu statuant sur l'ontologie de la
+divinité. Les États-Unis lui accordèrent l'exonération fiscale *en tant que*
+Religion raëlienne ; le Québec l'incorpora comme corporation religieuse l'année
+même où la France la mettait sur liste noire. Quatre juridictions, quatre
+verdicts : menace, non-religion, religion, Église.
 
-Les chercheurs ont fait mieux, mais ils l'ont fait par multiplication.
-Le {% <wiki slug="raelism"> %}Raëlisme{% </wiki> %} est, dans la littérature
-publiée, une « religion ovni » (Christopher Partridge, Benjamin Zeller),
-une « religion athée » (George Chryssides, Massimo Introvigne, et le
-mouvement lui-même), « la plus intégralement séculière de toutes les
-religions ovni » (James R. Lewis), un « créationnisme scientifique »
-(Chryssides encore), une « religion de la science » postmoderne (Bryan
-Sentes et Susan Palmer), une « religion biblique » bâtie sur une « exégèse
-extraterrestre » (Eugene Gallagher), et — dans la phrase de Palmer qui
-approche le plus d'un verdict — « une nouvelle religion abrahamique,
-apocalyptique et fondamentaliste ». Chaque étiquette est défendable.
-Chacune saisit une surface de l'objet. Cet article lit les sources
-primaires dans toute leur ampleur, confronte les étiquettes au texte, puis
-fait ce que les étiquettes elles-mêmes suggèrent : il place le Raëlisme
-aux côtés des trois autres jeunes religions universalistes de l'époque
-moderne — la Foi bahá'íe, Oomoto et Cao Đài — et laisse la ressemblance
-familiale porter la classification. La comparaison repose sur les
-traductions faites par ce projet des quatre corpus fondateurs, ce qui est
-la discipline qu'exige l'exercice : les traditions sont comparées dans
-leurs propres mots, à la résolution du paragraphe, avec les différences
-préservées.
+Les chercheurs ont proposé plusieurs catégories qui se recoupent. Le
+{% <wiki slug="raelism"> %}Raëlisme{% </wiki> %} est, dans la littérature
+publiée, une « religion ovni » (Christopher Partridge, Benjamin Zeller), une
+« religion athée » (George Chryssides, Massimo Introvigne, et le mouvement
+lui-même), « la plus intégralement séculière de toutes les religions ovni »
+(James R. Lewis), un « créationnisme scientifique » (Chryssides encore), une
+« religion de la science » postmoderne (Bryan Sentes et Susan Palmer), une
+« religion biblique » bâtie sur une « exégèse extraterrestre » (Eugene
+Gallagher), et — dans la phrase de Palmer qui approche le plus d'un verdict —
+« une nouvelle religion abrahamique, apocalyptique et fondamentaliste ». Chacune
+décrit un trait réel, mais aucune ne rend compte du mouvement tout entier. Cet
+article lit longuement les sources primaires, met les étiquettes à leur épreuve,
+puis place le Raëlisme aux côtés de trois autres jeunes religions universalistes
+de l'époque moderne — la Foi bahá'íe, Oomoto et Cao Đài — pour demander ce que
+leur ressemblance familiale peut établir et ce qu'elle ne peut pas établir. La
+comparaison utilise les traductions faites par ce projet des quatre corpus
+fondateurs, ce qui permet de comparer les traditions dans leurs propres mots
+tout en gardant leurs différences visibles.
 
-Une dernière chose a sa place dans l'ouverture, car le lecteur mérite de
-connaître la position adoptée. Ce projet lit le matériau raëlien comme son
+La position du projet doit être explicite. Il lit le matériau raëlien comme son
 canon ; ses affirmations sur les {% <wiki slug="elohim"> %}Élohim{% </wiki> %}
-sont des affirmations de cadre, explicites dans ce matériau et non avalisées
-par l'érudition dominante. La catégorisation défendue ici est cependant une
+sont des affirmations de cadre, explicites dans ce matériau et non avalisées par
+l'érudition dominante. La catégorisation défendue ici est cependant une
 affirmation *inférée* sur l'institution humaine et ses textes — le genre
-d'affirmation qu'un chercheur en science des religions pourrait évaluer
-sans rien concéder au canon — et l'article s'en tient à ce niveau d'un
-bout à l'autre. Palmer, qui a passé quinze ans à l'intérieur des réunions
-du mouvement, a formulé la règle du jeu au mieux : « Il n'appartient pas à
-un sociologue de se mêler de théologie. » La même retenue, tournée dans
-l'autre sens, gouverne ici.
+d'affirmation qu'un chercheur en science des religions pourrait évaluer sans
+rien concéder au canon — et l'article s'en tient à ce niveau d'un bout à
+l'autre. Palmer, qui a passé quinze ans à l'intérieur des réunions du mouvement,
+a formulé la règle du jeu au mieux : « Il n'appartient pas à un sociologue de se
+mêler de théologie. » La même retenue, tournée dans l'autre sens, gouverne ici.
 
 ## L'homme le plus improbable de France
 
 Claude Vorilhon naquit le 30 septembre 1946 à Ambert, en Auvergne, d'une
 fermière célibataire de quinze ans, et fut élevé en grande partie par une
-grand-mère que Palmer décrit comme « une athée fervente ». Son père était
-absent et, comme il apparut plus tard, pas si inconnu que cela : un réfugié
-juif marié nommé Marcel, qui avait fui l'Alsace pendant l'occupation
-allemande et était retourné auprès de sa famille après la guerre. L'enfant
-ne fut pas baptisé. Envoyé à neuf ans dans un pensionnat catholique, il
-communia sans avoir été baptisé — « Je n'oublierai jamais les prêtres,
-lorsqu'ils découvrirent que je n'étais pas baptisé, courant sur la pelouse
-dans leurs longues soutanes noires ! » raconta-t-il à Palmer vingt ans plus
-tard — et fut ensuite exclu du sacrement. La biographie, autrement dit,
-s'ouvre sur la ligne de faille exacte de la religion française du vingtième
-siècle : un enfant de la *laïcité*{{ <footnote id="2" /> }} passé par la
-machine catholique, et rejeté à ses marges.
+grand-mère que Palmer décrit comme « une athée fervente ». Son père était absent
+et, comme il apparut plus tard, pas si inconnu que cela : un réfugié juif marié
+nommé Marcel, qui avait fui l'Alsace pendant l'occupation allemande et était
+retourné auprès de sa famille après la guerre. L'enfant ne fut pas baptisé.
+Envoyé à neuf ans dans un pensionnat catholique, il communia sans avoir été
+baptisé — « Je n'oublierai jamais les prêtres, lorsqu'ils découvrirent que je
+n'étais pas baptisé, courant sur la pelouse dans leurs longues soutanes
+noires ! » raconta-t-il à Palmer vingt ans plus tard — et fut ensuite exclu du
+sacrement. Sa biographie s'ouvre ainsi sur une ligne de faille de la religion
+française du vingtième siècle : un enfant de la
+*laïcité*{{ <footnote id="2" /> }} passé par une institution catholique, puis
+exclu de celle-ci.
 
 À quinze ans, il fugua à Paris avec une guitare ; à dix-neuf, découvert par
 le directeur de radio Lucien Morisse, il enregistrait sous le nom de
@@ -182,45 +176,40 @@ français — en pleine crise pétrolière — suspendit toutes les courses
 automobiles. La raison d'être de son magazine avait disparu. Treize jours
 plus tard, il était dans le volcan.
 
-Le calendrier doit être énoncé aussi crûment, car tout récit honnête des
-origines du mouvement doit au lecteur la chronologie, et parce que le canon
-lui-même ne s'embarrasse pas du fait attenant de la banalité de Vorilhon.
-Interrogé, dans le premier livre, sur les raisons pour lesquelles c'était
-lui, entre tous, qui avait été choisi, l'être donne une réponse qui est
-pratiquement une sociologie du choix :
+La chronologie importe parce que la fin d'*Autopop* précéda immédiatement la
+rencontre rapportée, et parce que le canon lui-même souligne que Vorilhon
+n'avait pas les qualifications religieuses habituelles. Interrogé, dans le
+premier livre, sur les raisons pour lesquelles c'était lui, entre tous, qui
+avait été choisi, l'être donne une justification sociologique de ce choix :
 
 {% <library book="the-book-which-tells-the-truth" chapter={1} verse={46}> %}
 Pour beaucoup de raisons. D'abord, il nous fallait quelqu'un qui soit dans un pays où les idées nouvelles sont bien reçues et où il est possible de les exprimer. La France est le pays où la démocratie est née et son image sur la Terre entière est celle du pays de la liberté. Ensuite, il fallait quelqu'un qui soit intelligent et ouvert à tout. Enfin et surtout, il nous fallait quelqu'un qui soit libre-penseur sans être antireligieux. Étant de père juif et de mère catholique, il se trouve que vous étiez le trait d'union idéal entre deux peuples très importants dans l'histoire du monde. D'autre part, votre activité ne vous prédisposant en rien à des révélations incroyables pour la plupart rendront vos dires plus crédibles. N'étant pas un scientifique, vous ne compliquerez pas la chose et l'expliquerez simplement. N'étant pas un littéraire, vous ne ferez pas de phrases compliquées et difficiles à lire du plus grande nombre.
 {% </library> %}
 
-Une écriture qui fait du manque de qualifications de son messager la
-qualification fait quelque chose de précis, et Palmer le saisit dans son
-portrait de son charisme : « La banalité et l'humilité de Raël sont
-précisément son charme… C'est un homme moyen qui a été choisi par des êtres
-au-dessus de la moyenne. » Le prophète éthique de Weber n'a jamais été
-tenu d'être impressionnant ; il était tenu d'être *envoyé*.
+Un texte qui fait du manque de qualifications de son messager une qualification
+énonce une thèse précise sur l'autorité, et Palmer le saisit dans son portrait
+de son charisme : « La banalité et l'humilité de Raël sont précisément son
+charme… C'est un homme moyen qui a été choisi par des êtres au-dessus de la
+moyenne. » En termes wébériens, son autorité repose sur le fait d'être *envoyé*,
+et non sur un statut religieux antérieur.
 
 Ce qu'un historien peut ajouter, c'est le milieu. En décembre 1973, la
-lecture de la Genèse par les {% <wiki slug="ancient-astronaut-hypothesis"> %}anciens astronautes{% </wiki> %} était, en France, presque
-une lecture de poche courante — *La Lune, clé de la Bible* (1968) de {% <wiki slug="jean-sendy"> %}Jean
-Sendy{% </wiki> %} avait déjà soutenu que les {% <wiki slug="elohim"> %}Élohim{% </wiki> %}
-étaient des « anges physiques » et la Genèse le journal de bord d'une
-colonisation, et l'ensemble du programme de Sendy fait l'objet de [son
-propre Explicatif dans cette
-série](/articles/the-man-who-bet-the-bible-on-the-moon/). Le jugement de
-Palmer sur cette relation est prudent et vaut d'être préservé dans ses
-propres mots : ces idées étaient « déjà "dans l'air", pour ainsi dire », ce
-qui « peut expliquer [l'accueil enthousiaste du premier livre] en France ».
-Elle s'arrête au bord d'une affirmation de dérivation, et ce projet fait de
-même, dont le propre examen d'une de ces pistes — le passage sur la Kabbale
-du premier livre — a trouvé la source imprimée la plus probable et [l'a
-documentée en détail](/articles/the-book-closest-to-the-truth/). Que l'on
-lise la rencontre de décembre comme un événement, une expérience ou une
-invention, le *contenu* descendu du volcan avait une bibliographie
-française, et le caractère distinctif du canon réside ailleurs : dans ce
-qu'il a fait du matériau — le transformer d'une hypothèse en une alliance,
-avec un calendrier rituel, un sacerdoce et un permis de construire
-perpétuellement en attente.
+{% <wiki slug="ancient-astronaut-hypothesis"> %}lecture de la Genèse selon l'hypothèse des anciens astronautes{% </wiki> %} était, en France, presque une lecture de poche
+courante — *La Lune, clé de la Bible* (1968) de
+{% <wiki slug="jean-sendy"> %}Jean Sendy{% </wiki> %} avait déjà soutenu que les
+{% <wiki slug="elohim"> %}Élohim{% </wiki> %} étaient des « anges physiques » et
+la Genèse le journal de bord d'une colonisation, et l'ensemble du programme de
+Sendy fait l'objet de [son propre Explicatif dans cette
+série](/articles/the-man-who-bet-the-bible-on-the-moon/). Le jugement de Palmer
+sur cette relation est prudent et vaut d'être préservé dans ses propres mots :
+ces idées étaient « déjà "dans l'air", pour ainsi dire », ce qui « peut expliquer l'accueil enthousiaste [du premier livre] en France ». Elle s'arrête
+au bord d'une affirmation de dérivation, et ce projet fait de même : son propre examen d'une de ces pistes — le passage sur la Kabbale du premier livre — a trouvé la source imprimée la plus probable et [l'a documentée en
+détail](/articles/the-book-closest-to-the-truth/). Que l'on lise la rencontre de
+décembre comme un événement, une expérience ou une invention, son contenu publié
+est apparu dans un cadre intellectuel français reconnaissable. Le canon s'est
+distingué par ce qu'il a fait de ce matériau : il a transformé une hypothèse des
+anciens astronautes en une alliance dotée d'un calendrier rituel, d'un sacerdoce
+et d'une ambassade prescrite.
 
 Palmer, pour mémoire, passa en revue les quatre lectures dont dispose un
 sociologue — une rencontre authentique, une bouffée psychotique, un canular
@@ -235,45 +224,44 @@ sorte de génie religieux. »
 
 ## Six jours d'étude de la Bible
 
-Le fait le plus systématiquement sous-rapporté à propos du Raëlisme —
-sous-rapporté dans la couverture de presse, s'entend ; l'érudition des deux
-dernières décennies y a convergé — est ce en quoi consiste réellement la
-révélation fondatrice : un *séminaire sur la {% <wiki slug="hebrew-bible"> %}Bible hébraïque{% </wiki> %} et les
-Évangiles*, mené le texte ouvert sur les genoux du témoin, et seulement
-accessoirement le récit d'un atterrissage. La première demande de l'être est
+Les récits de presse mettent souvent en avant l'appareil posé au sol, mais la
+révélation fondatrice est structurée en grande partie comme un *séminaire sur la
+{% <wiki slug="hebrew-bible"> %}Bible hébraïque{% </wiki> %} et les Évangiles*,
+mené le texte ouvert sur les genoux du témoin. La première demande de l'être est
 que Vorilhon revienne avec une Bible ; les six jours parcourent la Genèse, le
-Déluge, Babel, Sodome, la théophanie du Sinaï, les roues d'Ézéchiel, la
-carrière de {% <wiki slug="jesus"> %}Jésus{% </wiki> %} lue comme un programme de communication planifié. La règle
-herméneutique est énoncée à l'intérieur du texte : la Bible est fiable
-partout où elle est étrange, parce que l'étrangeté est le résidu d'une
-technologie décrite par des témoins de l'âge du bronze, et la tâche consiste
-à débarrasser du noyau opérationnel les « radotages poétiques » des copistes
-ultérieurs. L'étude de Eugene Gallagher dans *Nova Religio* a formulé le
-point qui donne son nom à la catégorie de cet article : le récit de contact
-de Vorilhon est « immédiatement suivi d'une semaine intensive d'étude
-biblique », et le mouvement qui en a résulté pratique une « exégèse
-extraterrestre » — sa religiosité est une manière de *lire*, et ce qu'elle
-lit, c'est l'Écriture. Des mouvements comme celui-ci, soutint Gallagher
-contre la généalogie standard, ne flottent pas librement au large des
-grandes traditions dans quelque « milieu cultuel » occulte ; ils prennent
-naissance à l'intérieur même du champ gravitationnel de la tradition
-biblique.
+Déluge, Babel, Sodome, la théophanie du Sinaï, les roues d'Ézéchiel, la carrière
+de {% <wiki slug="jesus"> %}Jésus{% </wiki> %} lue comme un programme de
+communication planifié. La règle herméneutique est énoncée à l'intérieur du
+texte : la Bible est fiable partout où elle est étrange, parce que l'étrangeté
+est le résidu d'une technologie décrite par des témoins de l'âge du bronze, et
+la tâche consiste à débarrasser le noyau opérationnel des « bavardages
+poétiques » des copistes ultérieurs. L'étude d'Eugene Gallagher dans *Nova
+Religio* appuie la classification avancée ici : le récit de contact de Vorilhon
+est « immédiatement suivi d'une semaine intensive d'étude biblique », et le
+mouvement qui en a résulté pratique une « exégèse extraterrestre » — sa
+religiosité est une manière de *lire*, et ce qu'elle lit, c'est l'Écriture. Des
+mouvements comme celui-ci, soutint Gallagher contre la généalogie standard, ne
+flottent pas librement au large des grandes traditions dans quelque « milieu
+cultuel » occulte ; ils prennent naissance à l'intérieur même du champ
+gravitationnel de la tradition biblique.
 
-Le canon affirme explicitement que son cadre s'étend au-delà de la Bible —
-et la phrase où il le dit, tirée du cinquième chapitre du livre de 1973, est
-la graine de tout ce que cet article fera dans sa seconde moitié :
+Le canon affirme explicitement que son cadre s'étend au-delà de la Bible — et la
+phrase où il le dit, tirée du cinquième chapitre du livre de 1973, fournit la
+base canonique de la comparaison qui viendra plus loin :
 
 {% <library book="the-book-which-tells-the-truth" chapter={5} verse={54}> %}
 La Kabbale est le livre le plus proche de la vérité mais presque tous les livres religieux font allusion à nous plus ou moins clairement, surtout dans les pays où les créateurs avaient des bases : dans la cordillère des Andes, dans l'Himalaya, en Grèce où la Mythologie contient aussi de grands témoignages, la religion Bouddhiste, Islamique, les Mormons, il faudrait des pages pour citer toutes les religions et sectes qui témoignent d'une façon plus ou moins obscure de notre œuvre.
 {% </library> %}
 
-{% <claim type="direct" id="woh-claim-0027"> %}Le bouddhisme, l'islam et les saints des derniers jours, nommés dans un livre
-de poche français de 1974 comme des témoins parallèles des mêmes événements
-que consigne la Bible{% </claim> %} : le programme de religion comparée est dans le document
-fondateur, à six jours d'âge. La charge du mouvement suit au chapitre suivant
-— répandre le message, préparer une {% <wiki slug="embassy"> %}ambassade{% </wiki> %}
-pour le {% <wiki slug="great-return"> %}retour{% </wiki> %} des créateurs — ainsi
-qu'un nom pour le messager :
+{% <claim type="direct" id="woh-claim-0027"> %}Le bouddhisme, l'islam et les
+saints des derniers jours sont donc présentés dans le document fondateur de 1974
+comme des témoins parallèles des événements consignés dans la
+Bible.{% </claim> %} La religion comparée faisait partie du message initial ;
+elle n'est pas un ajout ultérieur. La charge du mouvement suit au chapitre
+suivant — répandre le message, préparer une
+{% <wiki slug="embassy"> %}ambassade{% </wiki> %} pour le
+{% <wiki slug="great-return"> %}retour{% </wiki> %} des créateurs — ainsi qu'un
+nom pour le messager :
 
 {% <library book="the-book-which-tells-the-truth" chapter={5} verse={66}> %}
 Vous Claude Vorilhon, vous répandrez la vérité sous votre nom actuel que vous remplacerez progressivement par le nom que vous portez pour nous «RAËL». Ce qui veut dire littéralement «lumière de Dieu» et si l'on fait une traduction plus précise «lumière des Elohim» ou plus exactement «celui qui apporte la lumière des Elohim» ou «Ambassadeur des Elohim» car vous serez bel et bien notre ambassadeur sur la Terre et nous ne débarquerons officiellement que dans votre ambassade. RAËL peut être traduit plus simplement par «messager».
@@ -286,18 +274,16 @@ cette vision inaugurale est une mission conférée. » Un homme est appelé,
 objecte qu'il n'est personne, est renommé et envoyé — la forme d'Isaïe 6,
 d'Exode 3 et de Jérémie 1, et la tradition à laquelle appartient cette forme
 est celle dont le visiteur emploie le nom pluriel pour se désigner :
-{% <libref book="the-book-which-tells-the-truth" chapter={7} verse={33}> %}« vous pouvez nous appeler « Élohim », puisque nous sommes « venus du ciel » »{% </libref> %}.
+{% <libref book="the-book-which-tells-the-truth" chapter={7} verse={33}> %}« vous pouvez nous appeler des « Elohim » puisque nous sommes « venus du ciel » »{% </libref> %}.
 
 ## L'escalade : du sténographe au fils
 
-Les religions qui commencent dans une révélation privée tendent à élever le
-statut du fondateur par étapes, et le canon raëlien accomplit son escalade en
-public, livre après livre, ce qui en fait un matériau inhabituellement bon
-pour observer le processus. Dans le premier livre, Raël est un sténographe
-avec une mission. Dans le second — *Les Extra-terrestres m'ont emmené sur leur
-planète*, publié en 1975 après ce que le canon date comme une seconde
-rencontre du 7 octobre 1975{{ <footnote id="5" /> }} — il est emmené sur le monde
-d'origine, et le récit livre la scène qui règle discrètement la question de
+Le canon raëlien élève le statut de son fondateur par étapes, livre après livre,
+ce qui rend l'évolution inhabituellement facile à suivre. Dans le premier livre,
+Raël est un sténographe avec une mission. Dans le second — *Les Extra-terrestres
+m'ont emmené sur leur planète*, publié en 1975 après ce que le canon date comme
+une seconde rencontre du 7 octobre 1975{{ <footnote id="5" /> }} — il est emmené
+sur le monde d'origine, et le récit fournit une pièce centrale à l'appui de la
 classification de cet article. Lors d'un repas sur la planète des éternels,
 l'hôte identifie l'assemblée :
 
@@ -305,19 +291,21 @@ l'hôte identifie l'assemblée :
 À sa droite se trouve Moïse, à sa gauche Elie, à la gauche de Jésus est assis celui dont, sur Terre, on se souvient sous le nom de Bouddha. Un peu plus loin vous pouvez voir Mahomet dans les écrits duquel je suis appelé Allah car il n'osait pas me nommer par respect. La quarantaine d'hommes et de femmes présents à ce repas sont tous des êtres représentatifs des religions créées à la suite de nos contacts sur la Terre.
 {% </library> %}
 
-C'est le paragraphe dont descend toute la prophétologie du mouvement — « le
-dernier de quarante prophètes » est une articulation de cette seule phrase, et
-le canon n'énumère jamais les quarante.{{ <footnote id="11" /> }} Ce que la phrase
-énumère, c'est un ordre des places, et cet ordre est l'argument : une table
-juive — {% <wiki slug="moses"> %}Moïse{% </wiki> %} à la droite, {% <wiki slug="elijah"> %}Élie{% </wiki> %} l'invité éternel de chaque seder — étendue
-vers la gauche jusqu'à Bouddha, avec {% <wiki slug="muhammad"> %}Mahomet{% </wiki> %} « un peu plus loin », et Yahvé
-présidant comme le référent derrière le mot *Allah*. La théologie de toute
-expansion abrahamique est dans cet agencement spatial. Et l'hôte du repas est
-la figure que la Bible hébraïque désigne par le tétragramme :
-{% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={50}> %}« Mon nom est Yahvé et je suis le président du conseil des éternels »{% </libref> %}
-— le {% <wiki slug="yahweh"> %}Yahvé{% </wiki> %} et le
-{% <wiki slug="council-of-the-eternals"> %}Conseil des Éternels{% </wiki> %} que ce
-corpus traite à travers une douzaine d'entrées.
+Ce paragraphe fournit la base textuelle de la prophétologie ultérieure du
+mouvement. L'expression « le dernier de quarante prophètes » développe cette
+phrase, bien que le canon n'énumère jamais les
+quarante.{{ <footnote id="11" /> }} Ce que la phrase énumère, c'est un ordre des
+places : {% <wiki slug="moses"> %}Moïse{% </wiki> %} à la droite,
+{% <wiki slug="elijah"> %}Élie{% </wiki> %} à ses côtés, Bouddha à la gauche de
+Jésus, {% <wiki slug="muhammad"> %}Mahomet{% </wiki> %} « un peu plus loin », et
+Yahvé présidant comme le référent derrière le mot *Allah*. Cette disposition
+place des figures juives, chrétiennes, bouddhistes et islamiques au sein d'une
+même lignée revendiquée. L'hôte du repas est la figure que la Bible hébraïque
+désigne par le tétragramme :
+{% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={50}> %}« Mon nom est Iahvé et je suis le président du conseil des éternels »{% </libref> %} —
+le {% <wiki slug="yahweh"> %}Yahvé{% </wiki> %} et le
+{% <wiki slug="council-of-the-eternals"> %}Conseil des Éternels{% </wiki> %}
+dont il est question dans tout ce corpus.
 
 Le même livre nomme la catégorie du mouvement lui-même, dans le passage dont
 cet article tire son titre :
@@ -328,13 +316,14 @@ Vous êtes celui qui doit rassembler les hommes de toutes les religions. Car le 
 
 Les deux moitiés de la formule méritent tout leur poids. *Religion des
 religions* : une méta-religion, dont la prétention est d'être le cadre dans
-lequel toute révélation antérieure devient lisible — la prétention structurelle
-de Bahá'u'lláh, des oracles fondateurs d'Oomoto, des séances de Cao Đài, comme
-le montrera la seconde moitié de cet article dans leurs propres mots.
-*Religion athée* : une religion dont les référents sont physiques, dont les
-« dieux » sont mortels, et dont l'au-delà est une procédure de laboratoire. Le
-canon ne vit pas cela comme une tension, et la rhétorique du passage —
-« J'insiste » — montre qu'il sait que le lecteur, lui, la vivra ainsi.
+lequel toute révélation antérieure devient lisible — une prétention structurelle
+que l'on trouve aussi, sous des formes différentes, dans les écrits de
+Bahá'u'lláh, les oracles fondateurs d'Oomoto et les séances de Cao Đài, comme le
+montrera la seconde moitié de cet article dans leurs propres mots. *Religion
+athée* : une religion dont les référents sont physiques, dont les « dieux » sont
+mortels, et dont l'au-delà est une procédure de laboratoire. Le canon présente
+ces descriptions sans y voir de contradiction, tandis que la formule
+« J'insiste » reconnaît qu'un lecteur peut les trouver difficiles à concilier.
 
 Le troisième livre achève l'escalade. Dans *Accueillir les extra-terrestres*
 (1979), Yahvé révèle la paternité du messager :
@@ -347,173 +336,175 @@ Celui que tu prenais pour ton père n'était pas ton père. C'est après l'explo
 Ton véritable père est également le père de Jésus, qui est donc ton frère, et ce père tu l'as en face de toi maintenant. Celui que tu as pris pour ton père était, comme Joseph, chargé de subvenir aux besoins de ta mère et de toi-même jusqu'à ce que tu sois capable de te débrouiller par toi-même.
 {% </library> %}
 
-Messager, puis {% <wiki slug="prophet"> %}prophète{% </wiki> %}, puis fils — la trajectoire que le christianisme mit
-trois siècles à formaliser, parcourue en six ans de livres de poche. Deux
-choses empêchent l'escalade d'être toute l'histoire. La première est la
-réserve que le même chapitre y attache, dans la pièce d'autolimitation la plus
-citée du canon : « Ce n'est pas le messager qui est important, c'est le message… Ne regardez pas mon doigt, mais la direction qu'il indique »
-(LWTE 2:91–93). La seconde est la formule à l'intérieur même du passage de la
-paternité — *le premier à s'adresser à l'humanité en lui demandant de
-comprendre et non de croire* — qui est l'épistémologie propre du canon en une
-ligne, et la raison pour laquelle la classification du mouvement continue de
-glisser hors de l'étagère où logent d'ordinaire les récits de filiation
+Au fil des trois livres, le statut du messager passe de celui de témoin mandaté
+à celui de {% <wiki slug="prophet"> %}prophète{% </wiki> %} et de fils. Deux
+réserves empêchent cette escalade d'être toute l'histoire. La première est celle
+que le même chapitre y attache, dans la pièce d'autolimitation la plus citée du
+canon : « Ce n'est pas le messager qui est important, c'est le message… Ne
+regardez pas mon doigt, mais la direction qu'il indique » (LWTE 2:91–93). La
+seconde est la formule à l'intérieur même du passage de la paternité — *le
+premier qui s'adresserait aux hommes en leur demandant de comprendre et non de
+croire* — qui est l'épistémologie propre du canon en une ligne. Elle complique
+toute classification fondée uniquement sur les récits familiers de filiation
 divine.
 
 La séquence prophétique, entre-temps, est rendue résolument universelle. Le
 second livre se clôt sur quatre appels directs — aux chrétiens, aux juifs, aux
-bouddhistes ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={228}> %}« vos écrits indiquent que le nouveau Bouddha doit naître en Occident ; reconnaissez les signes annoncés ! »{% </libref> %}),
-et aux musulmans — et son paragraphe de synthèse assigne à Raël sa place dans
-la lignée :
-{% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={257}> %}« il est le dernier de la lignée des prophètes, le prophète de l'apocalypse, c'est-à-dire de l'époque où tout peut être compris »{% </libref> %}.
-L'appel bouddhiste fut finalement accompli plutôt que simplement imprimé : en
-janvier 2003, Raël publia *The Maitreya*,{{ <footnote id="4" /> }} revendiquant le
-manteau du futur Bouddha — un livre d'aphorismes de séminaire qui n'argumente
-jamais l'identification, se contentant de l'endosser, jusqu'au texte de
-quatrième de couverture (« Rencontrer le Maitreya de son vivant est une
-occasion que vous ne pouvez pas vous permettre de manquer »). Son unique phrase
-véritablement doctrinale sur la lignée est l'énoncé le plus net de
-supersessionnisme de tout le corpus raëlien : « C'était fantastique d'être
-bouddhiste au temps de Bouddha, chrétien au temps de Jésus… Si Jésus ou
-Bouddha étaient ici aujourd'hui, ils seraient raëliens. »
+bouddhistes
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={228}> %}« tes
+écrits indiquent que le nouveau Bouddha doit naître en Occident ; reconnais les
+signes prévus ! »{% </libref> %}), et aux musulmans — et son paragraphe de
+synthèse assigne à Raël sa place dans la lignée :
+{% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={257}> %}« il
+est le dernier de la lignée des prophètes, le prophète de l'apocalypse,
+c'est-à-dire de l'époque où tout peut être compris »{% </libref> %}. L'appel
+bouddhiste fut finalement accompli plutôt que simplement imprimé : en janvier
+2003, Raël publia *The Maitreya*,{{ <footnote id="4" /> }} revendiquant le
+manteau du futur Bouddha — un livre d'aphorismes de séminaire qui suppose
+l'identification plutôt qu'il ne l'argumente, jusqu'au texte de quatrième de
+couverture (« Rencontrer le Maitreya de son vivant est une occasion que vous ne
+pouvez pas vous permettre de manquer »). Sa phrase doctrinale la plus explicite
+sur la lignée est un énoncé de supersessionnisme au sein du corpus raëlien :
+« C'était fantastique d'être bouddhiste au temps de Bouddha, chrétien au temps
+de Jésus… Si Jésus ou Bouddha étaient ici aujourd'hui, ils seraient raëliens. »
 
 ## Une religion sans métaphysique
 
-Ce que les étiquettes cherchent à saisir, c'est une structure doctrinale qui
-peut s'énoncer en un paragraphe, car le canon l'énonce en un seul :
+Les étiquettes décrivent une structure doctrinale que le canon énonce de façon
+concise :
 
 {% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={30}> %}
 Comme nous vous l'avons déjà expliqué dans le premier message, il n'y a pas de dieu et évidemment pas d'âme. Après la mort, il n'y a rien si la science ne fait rien pour qu'il y ait quelque chose.
 {% </library> %}
 
 Pas de dieu, parce que l'univers est infini et sans centre — la cosmologie
-argumentée en ETTMTTP 2:31–34 et traitée dans toute son ampleur dans [son
-propre Explicatif](/articles/the-infinite-in-both-directions/) — et pas d'âme,
-parce que la personne est information : un plan génétique plus une vie de
-mémoire, l'un et l'autre étant, selon le récit du canon, stockables, et
-stockés. Les Élohim tiennent des registres ; un
-{% <wiki slug="council-of-the-eternals"> %}conseil{% </wiki> %} organise à leur endroit
-un jugement dernier digne de ce nom ; les dignes sont recréés à partir de leur
-code sur une planète réservée. La vie éternelle est un service, avec une
-politique d'admission. Le traité sur le clonage de 2001 rend le mécanisme
-explicite dans un programme en trois étapes — clonage, croissance accélérée,
-transfert de mémoire — et l'ancre dans un témoignage : « J'ai vu les Élohim
-insérer une cellule prélevée sur mon front dans une énorme machine ressemblant
-à un aquarium… puis j'ai regardé une copie parfaite de moi-même grandir en
-quelques secondes seulement… Voilà comment les Élohim vivent éternellement.
-Voilà pourquoi le clonage est la clé de la vie éternelle. »
+argumentée en ETTMTTP 2:31–34 et traitée dans toute son ampleur dans [son propre
+Explicatif](/articles/the-infinite-in-both-directions/) — et pas d'âme, parce
+que la personne est information : un plan génétique plus une vie de mémoire,
+l'un et l'autre étant, selon le récit du canon, stockés. Les Élohim tiennent des
+registres ; un {% <wiki slug="council-of-the-eternals"> %}conseil{% </wiki> %}
+procède à un jugement final ; ceux qui en sont jugés dignes sont recréés à
+partir de leur code sur une planète réservée. L'accès à la vie éternelle dépend
+donc d'un jugement plutôt que d'une âme immortelle. Le traité sur le clonage de
+2001 rend le mécanisme explicite dans un programme en trois étapes — clonage,
+croissance accélérée, transfert de mémoire — et l'ancre dans un témoignage :
+« J'ai vu les Élohim insérer une cellule prélevée sur mon front dans une énorme
+machine ressemblant à un aquarium… puis j'ai regardé une copie parfaite de
+moi-même grandir en quelques secondes seulement… Voilà comment les Élohim vivent
+éternellement. Voilà pourquoi le clonage est la clé de la vie éternelle. »
 
-Autour de ce noyau, le mouvement bâtit, avec une rapidité frappante, tout
-l'équipement d'une Église. Une initiation — la « transmission du plan
-cellulaire », accomplie lors de quatre jours festifs du calendrier du mouvement
-(début avril, le 6 août, le 7 octobre et le 13 décembre — une année liturgique
-dont les fêtes sont Hiroshima et les deux rencontres).{{ <footnote id="7" /> }} Un
-sacerdoce en six grades ascendants, de l'animateur au guide-évêque, avec Raël
-comme Guide des Guides réélu tous les sept ans. Une observance hebdomadaire —
-le dimanche, à 11 heures, une pensée dirigée vers les Élohim. Une pratique du
-corps, la « méditation sensuelle », dont l'instruction canonique dit :
-{% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={113}> %}« Ta méditation ne sera pas une méditation sèche, mais au contraire une méditation sensuelle ; tu te laisseras envahir par la paix et par l'harmonie jusqu'à ce qu'elle devienne une jouissance »{% </libref> %}
-— l'organe expérientiel dont une religion a besoin lorsqu'elle a aboli l'âme à
-laquelle l'expérience était censée appartenir. Et une politique, publiée en
-1977 sous le titre *{% <wiki slug="geniocracy"> %}La Géniocratie{% </wiki> %}* — la « démocratie sélective » des
-intelligents — que le mouvement porte depuis comme un programme idéal et que
-ses critiques portent comme la pièce à conviction n° 1.{{ <footnote id="12" /> }}
+Autour de ce noyau, le mouvement développa rapidement les institutions et les
+pratiques d'une Église. Son initiation, la « transmission du plan cellulaire »,
+est accomplie lors de quatre jours festifs : l'un début avril, les autres le 6
+août, le 7 octobre et le 13 décembre. Le calendrier commémore ainsi Hiroshima et
+les deux rencontres rapportées.{{ <footnote id="7" /> }} Son sacerdoce compte
+six grades ascendants, de l'animateur au guide-évêque, avec Raël comme Guide des
+Guides réélu tous les sept ans. Les membres dirigent leurs pensées vers les
+Élohim chaque dimanche à 11 heures. Le mouvement pratique aussi la « méditation
+sensuelle », dont l'instruction canonique dit :
+{% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={113}> %}« Ta
+méditation ne sera pas une méditation sèche, mais au contraire une méditation
+sensuelle ; tu te laisseras envahir par la paix et par l'harmonie jusqu'à ce
+qu'elle devienne une jouissance »{% </libref> %} — une pratique religieuse
+incarnée au sein d'un système qui rejette l'âme immortelle. Son programme
+politique, publié en 1977 sous le titre *{% <wiki slug="geniocracy"> %}La
+Géniocratie{% </wiki> %}*, prône la « démocratie sélective » des intelligents.
+Le mouvement l'a conservé comme un idéal, tandis que ses critiques le citent
+comme une preuve d'élitisme.{{ <footnote id="12" /> }}
 
-L'autodéfinition est élaborée avec le plus grand soin dans le troisième livre,
-et elle passe par une étymologie sur laquelle ce corpus a sa propre
-{% <wiki slug="religion"> %}entrée{% </wiki> %} :
+Le troisième livre développe cette autodéfinition à travers une étymologie
+examinée dans l'{% <wiki slug="religion"> %}entrée « religion »{% </wiki> %} du
+corpus :
 
 {% <library book="lets-welcome-the-extraterrestrials" chapter={3} verse={25}> %}
 Il est donc évident que le Mouvement Raëlien est bel et bien une religion, c'est-à-dire le lien unissant les créateurs de l'humanité à ladite humanité. Même s'il s'agit d'une religion athée, c'est-à-dire ne croyant pas à l'existence d'un dieu. Athée vient du grec «athéos» qui signifie «niant l'existence de toute divinité».
 {% </library> %}
 
 *Religare*, relier : la religion comme lien maintenu entre créateurs et créés,
-la croyance au surnaturel étant reléguée au rang d'accident de la phase
-primitive. Le même chapitre nomme les prophètes par lesquels le lien passait —
-« Jésus… Moïse, Bouddha, Mahomet, Joseph Smith et tous les grands prophètes » (LWTE 3:27), le prophète américain de 1830 inclus aussi
-désinvoltement que le reste — et le premier chapitre du même livre comprime
+la croyance au surnaturel étant traitée, dans le canon, comme un accident de la
+phase primitive. Le même chapitre nomme les prophètes par lesquels le lien
+passait — « Jésus… Moïse, Bouddha, Mahomet, Joseph Smith et tous les grands
+prophètes » (LWTE 3:27), le prophète américain de 1830 inclus aussi
+naturellement que les autres — et le premier chapitre du même livre comprime
 tout le système en deux phrases qui pourraient tenir lieu de catéchisme au
 mouvement :
-{% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={70}> %}« Il n'y a pas de « Dieu », mais il y a les Élohim… il n'y a pas d'âme autonome s'envolant du corps après la mort, mais il y a le code génétique qui permet d'accéder à la vie éternelle »{% </libref> %}.
+{% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={70}> %}« Il
+n'y a pas de dieu, mais il y a nos créateurs, les Elohim… il n'y a pas d'âme
+autonome s'envolant du corps après la mort, mais il y a le code génétique
+permettant d'avoir accès à la vie éternelle »{% </libref> %}.
 
-Chryssides, qui a lu ce matériau avec autant de soin que n'importe quel
-chercheur, a formulé la catégorie qu'il implique dans une phrase que cet
-article tient pour la clé analytique de tout le mouvement : « supposons qu'il
-soit vrai que les dieux sont des êtres physiques, et que le discours religieux
-traditionnel soit une tentative malavisée d'imposer une métaphysique à des
-événements physiques d'une importance cruciale ? Une religion sans métaphysique
-serait une religion "scientifique", et une religion qui évite tous les
-problèmes philosophiques liés à la vérification non empirique. » Voilà le pari,
-énoncé exactement. Tout l'ameublement religieux familier est conservé —
-prophète, écriture, prêtre, baptême, fête, temple, jugement, résurrection,
-messie — et le fondement surnaturel sous chacun est échangé contre un fondement
-technologique. Que l'on considère l'échange comme une démystification ou comme
-un vernis de science-fiction (le verdict de Stefano Bigliardi : le discours,
-« tout en paraissant parler de "science", construit en réalité un récit de
-science-fiction, voire pseudoscientifique »), c'est là le débat savant vivant ;
-que l'échange soit systématique, les deux camps en conviennent.
+Chryssides a formulé la catégorie que cela implique dans un passage qui fournit
+une clé analytique utile : « supposons qu'il soit vrai que les dieux sont des
+êtres physiques, et que le discours religieux traditionnel est une tentative
+malavisée d'imposer une métaphysique à des événements physiques d'une importance
+cruciale ? Une religion sans métaphysique serait une religion "scientifique", et
+une religion qui évite tous les problèmes philosophiques liés à la vérification
+non empirique. » Les formes religieuses familières demeurent — prophète,
+écriture, prêtre, baptême, fête, temple, jugement, résurrection, messie — mais
+chacune reçoit une explication technologique plutôt que surnaturelle. Que l'on
+considère l'échange comme une démystification ou comme un vernis de
+science-fiction (le verdict de Stefano Bigliardi : le discours, « tout en
+paraissant parler de "science", construit en réalité un récit de
+science-fiction, voire pseudoscientifique »), la question reste un débat savant
+ouvert. La substitution systématique elle-même est claire dans les sources
+primaires.
 
-Un fait démographique a sa place ici, car il explique pour *qui* le pari a été
-placé. Les enquêtes de Palmer ont trouvé que les convertis du mouvement étaient
-en écrasante majorité des catholiques déchristianisés — 72 pour cent baptisés
+Les enquêtes de Palmer aident aussi à identifier le public de cette
+réinterprétation. Elle a trouvé que les convertis du mouvement étaient en
+écrasante majorité des catholiques non pratiquants — 72 pour cent baptisés
 catholiques dans son échantillon québécois, la plupart n'ayant jamais été
-membres d'aucun autre mouvement, issus précisément de la population que le
-Québec d'après 1960 et la France d'après la *laïcité* avaient déséglisée : « le
+membres d'aucun autre mouvement. Elle rattache cette tendance à la
+sécularisation du Québec d'après 1960 et de la France républicaine : « le
 mouvement attire de jeunes adultes séduisants d'un milieu catholique qu'ils ont
 déjà rejeté… Ils ont tendance à révérer la science et à mépriser les
-institutions religieuses, en particulier l'Église catholique. » Les convertis
-du Raëlisme ne furent jamais des chercheurs New Age circulant entre occultismes ;
-c'étaient des gens de la civilisation biblique qui en avaient perdu le fondement
-et en avaient gardé la forme. La religion qui les recruta offre, selon le résumé
-que Palmer fait de son argumentaire, l'ancien mobilier sur une nouvelle
-fondation — phrase qu'on pourrait aussi écrire à propos de la naissance du
-christianisme hors du judaïsme hellénistique, et qui est exactement ce que
-signifie la « continuité culturelle », le terme des sociologues qu'elle
-applique.
+institutions religieuses, en particulier l'Église catholique. » Son échantillon
+suggère donc que le Raëlisme a moins recruté dans le milieu New Age que parmi
+des gens qui avaient rejeté les institutions catholiques mais restaient
+familiers des catégories bibliques. C'est ce qu'elle entend par « continuité
+culturelle » : le mouvement fournit de nouvelles explications à une structure
+religieuse reconnaissable.
 
 ## L'étagère des étiquettes
 
 Les étiquettes peuvent maintenant être passées en revue dans l'ordre, chacune
 face au texte.
 
-**« Secte. »** La classification française{{ <footnote id="3" /> }} est la seule
-étiquette dépourvue de contenu analytique — la liste de 1995 fut compilée à
-partir de critères du renseignement policier, ne portait aucune définition
-légale du mot, et englobait des mouvements aussi dissemblables que les Témoins
-de Jéhovah et l'Ordre du Temple solaire. Ses conséquences furent réelles :
-salles de réunion annulées, décisions de garde d'enfants, licenciement de
-Brigitte Boisselier de son poste de chimiste en entreprise. Le refus du terme
-par Introvigne est la position de consensus savant, et son substitut préféré
-est celui du mouvement lui-même : « religion athée ». Le dossier complet des
-guerres anti-sectes est repris deux sections plus bas, là où il a sa place —
-comme histoire, puisque comme taxonomie il est vide.
+**« Secte. »** La classification française{{ <footnote id="3" /> }} n'apporte
+ici guère d'éclairage taxonomique. La liste de 1995 fut compilée à partir de
+critères du renseignement policier, ne portait aucune définition légale du mot,
+et englobait des mouvements aussi dissemblables que les Témoins de Jéhovah et
+l'Ordre du Temple solaire. Ses conséquences furent réelles : salles de réunion
+annulées, décisions de garde d'enfants, licenciement de Brigitte Boisselier de
+son poste de chimiste en entreprise. Introvigne rejette le terme pour des
+raisons taxonomiques et lui préfère la description que le mouvement donne de
+lui-même, « religion athée ». L'étiquette compte pour l'histoire politique du
+mouvement, examinée plus bas, mais elle ne décrit pas ses croyances.
 
-**Religion ovni.** Étique,{{ <footnote id="1" /> }} exacte, et mal vécue de
-l'intérieur — une déclaration raëlienne que cite Chryssides dit « La dimension
-ovni à elle seule est totalement ennuyeuse. C'est la dimension philosophique,
-la dimension religieuse qui nous intéresse. » Chryssides défend malgré tout
-l'étiquette, au motif raisonnable qu'une famille de mouvements fondant leurs
-enseignements sur un contact extraterrestre constitue une classe comparative
-réelle. Ce que les études plus proches montrent alors, c'est à quel point le
-Raëlisme s'ajuste mal à la classe qu'il nomme. Palmer, dont le travail de
-terrain a couvert tout le spectre des soucoupes, énumère les divergences : les
-autres religions ovni (Aetherius, Unarius, Ashtar Command, Heaven's Gate) sont
-les petits-enfants de la Théosophie, trafiquant de maîtres ascensionnés, de
-vibrations et de réincarnation ; « les concepts orientaux et les symboles
+**Religion ovni.** Étique,{{ <footnote id="1" /> }} exacte, et rejetée par
+certains adhérents — une déclaration raëlienne que cite Chryssides dit « La
+dimension ovni à elle seule est totalement ennuyeuse. C'est la dimension
+philosophique, la dimension religieuse qui nous intéresse. » Chryssides défend
+malgré tout l'étiquette, au motif raisonnable qu'une famille de mouvements
+fondant leurs enseignements sur un contact extraterrestre constitue une classe
+comparative réelle. La comparaison de Palmer montre aussi en quoi le Raëlisme
+diffère de nombreux mouvements de cette classe. Son travail de terrain a couvert
+le champ plus large des religions ovni, et elle énumère plusieurs divergences :
+les autres religions ovni (Aetherius, Unarius, Ashtar Command, Heaven's Gate)
+puisent largement dans la Théosophie, notamment les maîtres ascensionnés, les
+vibrations et la réincarnation ; « les concepts orientaux et les symboles
 ésotériques — chakras, réincarnation, karma, illumination, rayons violets… ne
 figurent pas dans les livres de Raël ». Le Raëlisme n'a ni extraterrestres
 malveillants ni dualisme cosmique — « le pire ennemi de l'humanité, c'est
-elle-même ». Ses recrues, comme on l'a vu, viennent des registres paroissiaux
-plutôt que du milieu cultuel. C'est, selon la formule attribuée à James R.
-Lewis, « la plus intégralement séculière de toutes les religions ovni » — un
-superlatif qui concède discrètement que la classe est la mauvaise découpe. La
-soucoupe est le *véhicule* de la révélation, dans les deux sens ; c'est
-l'objet dans lequel le numineux arrive après 1947, comme Jung l'a soutenu dans
-le livre sur lequel s'appuie Chryssides. Elle vous dit le siècle, et peu de
-chose de plus.
+elle-même ». Ses recrues, comme on l'a vu, viennent en grande partie de milieux
+catholiques plutôt que du milieu cultuel. C'est, selon la formule attribuée à
+James R. Lewis, « la plus intégralement séculière de toutes les religions
+ovni ». L'étiquette identifie le vecteur de la révélation et son cadre
+postérieur à 1947 plus clairement qu'elle n'identifie la théologie ou la lignée
+du mouvement.
 
-**Religion athée.** Émique, et précise. Le canon l'affirme (ETTMTTP 2:105,
-LWTE 3:25), l'érudition la ratifie, et la comparaison la plus proche est celle
-vers laquelle tend la propre littérature du mouvement : le bouddhisme
+**Religion athée.** Émique, et précise. Le canon l'affirme (ETTMTTP 2:105, LWTE
+3:25), plusieurs chercheurs l'adoptent, et la comparaison la plus proche est
+celle vers laquelle tend la propre littérature du mouvement : le bouddhisme
 theravāda, une sotériologie sans dieu créateur. La limite de l'étiquette est
 qu'elle nomme une absence. « Religion athée » vous dit ce que le Raëlisme a
 retiré ; elle ne peut vous dire de quoi la religion est *faite* — et ce dont
@@ -521,23 +512,23 @@ elle est faite, c'est de la Genèse, de l'Exode, d'Ézéchiel, des Évangiles et
 l'Apocalypse.
 
 **Religion scientifique / créationnisme scientifique.** La catégorie de
-Chryssides, et le meilleur exposé en une ligne du mécanisme doctrinal : un récit
-des origines qui est « une alternative à la fois au créationnisme et à
-l'évolutionnisme », un dessein guidé sans Dieu-concepteur. Sa force est qu'elle
-capte la posture épistémique — le slogan du mouvement, sur son propre site
-internet, fut pendant des années « le {% <wiki slug="intelligent-design"> %}dessein intelligent{% </wiki> %} pour les athées ». Sa
-faiblesse est que la posture est aspiration, et l'aspiration a une échéance. Le
-modèle de succès des mouvements de Rodney Stark tient que les religions durables
+Chryssides offre un exposé concis du mécanisme doctrinal : un récit des origines
+qui est « une alternative à la fois au créationnisme et à l'évolutionnisme », un
+dessein guidé sans Dieu-concepteur. Sa force est qu'elle capte la posture
+épistémique — le slogan du mouvement, sur son propre site internet, fut pendant
+des années « le {% <wiki slug="intelligent-design"> %}dessein
+intelligent{% </wiki> %} pour les athées ». Sa faiblesse est que la posture
+relève de l'aspiration, et que cette aspiration a une échéance. Le modèle de
+succès des mouvements de Rodney Stark tient que les religions durables
 maintiennent leurs affirmations centrales prudemment non empiriques ; Palmer,
-faisant passer le Raëlisme par les critères de Stark, signale l'exception avec
-une évidente délectation : « La doctrine raëlienne est intransigeamment
-empirique : les extraterrestres doivent descendre dans des corps matériels et
-des machines de métal en 2035 au plus tard. » Une religion qui peut être
-falsifiée par une date est soit la première d'un genre nouveau, soit un
-mouvement qui a programmé sa propre crise ; l'ajout laconique de Palmer — les
-raëliens « ne peuvent "spiritualiser", puisqu'ils ne croient pas en un domaine
-spirituel… Ils doivent donc reporter » — consigne que la trappe d'évasion
-classique est, de façon unique ici, soudée de l'intérieur.
+appliquant les critères de Stark au Raëlisme, signale l'exception : « La
+doctrine raëlienne est intransigeamment empirique : les extraterrestres doivent
+descendre dans des corps matériels et des machines de métal en 2035 au plus
+tard. » Une religion qui peut être falsifiée par une date s'expose à une crise
+précise si cette échéance passe ; l'ajout de Palmer — les raëliens « ne peuvent
+"spiritualiser", puisqu'ils ne croient pas en un domaine spirituel… Ils doivent
+donc reporter » — identifie la difficulté de réviser une échéance empirique au
+sein d'un système qui rejette les explications spirituelles.
 
 **Religion postmoderne.** L'argument de Sentes et Palmer dans *Nova Religio* :
 le Raëlisme « remplace le surnaturel par l'extraterrestre et le technologique
@@ -547,73 +538,67 @@ l'idéologie de la technoscience qui gouverne les sociétés avancées du monde 
 La monographie de Palmer pousse le paradoxe plus loin : « De façon étrange, le
 mouvement de Raël combine l'athéisme anthropocentrique militant de l'humanisme
 séculier avec le strict respect de l'autorité religieuse propre au
-fondamentalisme chrétien. » Les deux observations sont justes, et toutes deux
-sont des observations sur l'*ajustement* — sur la facilité sans friction avec
-laquelle le mouvement se loge dans une culture de laboratoires et de
-conférences de presse — plutôt que sur la lignée.
+fondamentalisme chrétien. » Les deux observations concernent l'*adéquation* culturelle — la facilité avec laquelle le langage du mouvement fonctionne dans une
+culture de laboratoires et de conférences de presse — plutôt que la lignée
+historique.
 
-**Religion biblique, fondamentaliste et abrahamique.** La catégorie de
-Gallagher, les adjectifs de Palmer, et celle pour laquelle les sources primaires
-ne cessent de voter. L'écriture fondatrice est un commentaire de la Bible. La
-scène de révélation est une mission conférée à la manière d'Isaïe. La figure qui
-préside est Yahvé ; le demi-frère du messager est Jésus ; le pivot du
-calendrier (1945, l'{% <wiki slug="apocalypse"> %}Âge de l'Apocalypse{% </wiki> %}) est une lecture du livre scellé de
-Daniel et de l'Apocalypse de Jean ; l'eschatologie est le messianisme juif
-transposé à l'aéronautique — le canon demande une terre à Israël, et Chryssides
-énonce l'identification sans détour : « il est le mashiach, le messie, et
-l'ambassade proposée sera le nouveau {% <wiki slug="third-temple"> %}Troisième
-Temple{% </wiki> %}. » L'islam est sous la tente, nommé — « Mahomet dans les écrits
-duquel je suis appelé Allah » — et le canon renvoie le Coran à ses lecteurs,
-choisissant, entre tous les passages, celui où chaque messager est congédié
-comme un faussaire :
-{% <libref book="quran-woh" chapter={21} verse={5}> %}« Un amas de rêves ! Non, il l'a forgé ! Non, c'est un poète-voyant ! »{% </libref> %}
-(Sourate 21:5, citée en ETTMTTP 2:106–109). Le mormonisme — la précédente
-nouvelle branche de la famille abrahamique — est revendiqué comme un frère dans
-les livres de 1973 comme de 1979. La phrase de synthèse de Palmer porte le poids
-taxonomique : « Les croyances raëliennes renvoient directement à la Bible et
-conservent la forme extérieure de la tradition judéo-chrétienne… une grande
-part de l'histoire du succès raëlien est liée à sa continuité culturelle tant
-avec la vision chrétienne qu'avec la vision scientifique concurrente du monde. »
-Et son exclamation, qui clôt son examen de l'effet de la première rencontre sur
-ses premiers croyants, est l'étiquette que cet article tient pour la plus
-littéralement exacte de l'étagère : « Ce sont désormais de vrais croyants d'une
-nouvelle religion abrahamique, apocalyptique et fondamentaliste ! »
+**Religion biblique, fondamentaliste et abrahamique.** La catégorie de Gallagher
+et les adjectifs de Palmer sont les étiquettes que les sources primaires
+appuient le plus directement. L'écriture fondatrice est un commentaire de la
+Bible. La scène de révélation ressemble à la mission conférée à Isaïe. La figure
+qui préside est Yahvé ; le demi-frère du messager est Jésus ; le pivot du
+calendrier (1945, l'{% <wiki slug="apocalypse"> %}Âge de
+l'Apocalypse{% </wiki> %}) est une lecture du livre scellé de Daniel et de
+l'Apocalypse de Jean ; l'eschatologie est le messianisme juif transposé à
+l'aéronautique — le canon demande une terre à Israël, et Chryssides énonce
+l'identification sans détour : « il est le mashiach, le messie, et l'ambassade
+proposée sera le nouveau {% <wiki slug="third-temple"> %}Troisième
+Temple{% </wiki> %}. » L'islam est inclus explicitement — « Mahomet dans les
+écrits duquel je suis appelé Allah » — et le canon cite à son tour le Coran à ses lecteurs, en choisissant un passage où un messager est écarté comme un faussaire : {% <libref book="quran-woh" chapter={21} verse={5}> %}« Un amas de
+rêves ! Non, il l'a forgé ! Non, c'est un poète-voyant ! »{% </libref> %}
+(Sourate 21:5, citée en ETTMTTP 2:106–109). Le mormonisme est lui aussi
+revendiqué comme un frère dans les livres de 1973 comme de 1979. Palmer résume
+la continuité culturelle : « Les croyances raëliennes renvoient directement à la
+Bible et conservent la forme extérieure de la tradition judéo-chrétienne… une
+grande part de l'histoire du succès raëlien est liée à sa continuité culturelle
+tant avec la vision chrétienne qu'avec la vision scientifique concurrente du
+monde. » Elle clôt son examen de l'effet de la première rencontre sur ses
+premiers croyants par la même catégorie : « Ce sont désormais de vrais croyants
+d'une nouvelle religion abrahamique, apocalyptique et fondamentaliste ! »
 
-Assemblées, les étiquettes cessent de rivaliser. Par l'*imagerie*, le Raëlisme
-est une religion ovni ; par la *métaphysique*, un athéisme ; par la *posture
-épistémique*, un scientisme ; par l'*ajustement social*, un postmodernisme ;
-par le *contenu, la forme, la lignée et l'eschatologie*, il est abrahamique —
-une religion dont l'écriture commente le Tanakh et les Évangiles, dont le
-mot-Dieu est un pluriel hébreu, dont le messie pétitionne Jérusalem pour un
-site de temple. L'expression « la plus jeune religion abrahamique » n'apparaît
-nulle part dans la littérature savante — le descripteur s'arrête à l'adjectif
-de Palmer — de sorte que le lecteur devra prendre l'affirmation substantielle
-comme l'inférence propre de ce corpus, offerte avec ses preuves sur la table.
-Sur cette base, la thèse est difficile à écarter : aucun autre mouvement du
-vingtième siècle en dehors des propres renouveaux de la famille biblique n'est
-bâti aussi complètement à partir du texte, de la distribution et de l'avenir
-promis de la famille.
+Considérées comme des descriptions de dimensions différentes, les étiquettes
+n'ont pas à rivaliser. Par l'*imagerie*, le Raëlisme est une religion ovni ; par
+la *métaphysique*, il est une religion athée ; par la *posture épistémique*, il
+se présente comme scientifique ; par l'*adéquation sociale*, il a été décrit
+comme postmoderne ; par le *contenu, la forme, la lignée et l'eschatologie*, il
+peut être lu comme abrahamique — une religion dont l'écriture commente le Tanakh
+et les Évangiles, dont le nom pour les créateurs est un pluriel hébreu, et dont le messager demande à Jérusalem un terrain pour un temple. L'expression « la plus
+jeune religion abrahamique » n'apparaît nulle part dans la littérature savante —
+le descripteur s'arrête à l'adjectif de Palmer. L'affirmation substantielle est
+donc l'inférence propre de ce corpus plutôt qu'un consensus savant. Les textes
+fondateurs fournissent néanmoins des éléments substantiels à l'appui de ce rattachement, par leur commentaire biblique, leur galerie de prophètes et leur
+eschatologie.
 
 ## La ressemblance familiale : bahá'í, Oomoto, Cao Đài
 
-Il existe une seconde manière de classer une religion : la placer à côté de ses
-contemporaines et voir quelle forme elles partagent. Les contemporaines du
-Raëlisme sont les jeunes religions universalistes de l'ère industrielle, et
-trois d'entre elles rendent la comparaison précise — assez précise pour que ce
-projet entretienne des traductions de leurs textes fondateurs aux côtés du canon
-raëlien. Le propre {% <wiki slug="list-of-prophets-and-religions"> %}catalogue de
-prophètes et de religions{% </wiki> %} du corpus place déjà les trois dans le
-deuxième palier de son échelle comparative (une heuristique propre au corpus, non un classement canonique) ; ce qui suit les lit côte à côte, dans
-leurs propres mots, comme les plus proches parents du canon.
+La comparaison avec d'autres jeunes religions universalistes fournit une seconde
+manière de mettre la classification à l'épreuve. La Foi bahá'íe, Oomoto et Cao
+Đài ne sont pas les seuls termes de comparaison possibles, mais ce projet tient à jour des traductions de leurs textes fondateurs aux côtés du canon
+raëlien. Le propre {% <wiki slug="list-of-prophets-and-religions"> %}catalogue
+de prophètes et de religions{% </wiki> %} du corpus place déjà les trois dans le
+deuxième palier de son échelle comparative (une heuristique propre au corpus,
+non un classement canonique). Ce qui suit les lit côte à côte, dans leurs
+propres mots, comme des termes de comparaison particulièrement pertinents.
 
-**La Foi bahá'íe** (proclamée en 1863) est le cas paradigmatique. Sorti du
-ferment messianique de l'islam chiite — le mouvement du Báb de 1844, noyé dans
-le sang —, Bahá'u'lláh annonça une révélation qui n'abolissait pas les religions
-antérieures ; elle les *sérialisait*. La doctrine de la révélation progressive
-tient que Krishna, Bouddha, Zoroastre, Moïse, Jésus et Mahomet furent des
-« Manifestations de Dieu » successives, chacune livrant ce que son âge pouvait
-porter, chacune dépassée à l'heure dite. La prétention est annoncée dès la toute
-première ligne des *Paroles cachées*, dans la traduction de ce projet :
+**La Foi bahá'íe** (proclamée en 1863) fournit le précédent le plus clair. Issu
+du ferment messianique de l'islam chiite — le mouvement du Báb de 1844,
+violemment réprimé —, Bahá'u'lláh annonça une révélation qui plaçait les
+religions antérieures dans une succession. La doctrine de la révélation
+progressive tient que Krishna, Bouddha, Zoroastre, Moïse, Jésus et Mahomet
+furent des « Manifestations de Dieu » successives, chacune livrant ce que son
+âge pouvait porter et suivie, avec le temps, de manifestations ultérieures. La
+première ligne des *Paroles cachées*, dans la traduction de ce projet, présente
+la révélation comme quelque chose de déjà donné à des prophètes antérieurs :
 
 {% <library book="hidden-words-woh" chapter={1} verse={1}> %}
 Il est le Glorieux, le Très-Glorieux. Voici ce qui fut fait descendre du royaume
@@ -623,13 +608,14 @@ du vêtement de la brièveté, en faveur des savants, afin qu'ils accomplissent
 l'alliance de Dieu et rendent Ses dépôts au sein de leur propre âme.
 {% </library> %}
 
-*Fait descendre sur les prophètes d'antan ; distillé ici* — une révélation, de
-nombreux messagers, et une édition finale et compacte. La foi bâtit un centre
-administratif mondial sur les pentes du mont Carmel, adopta l'idéal d'une langue
-auxiliaire universelle,{{ <footnote id="8" /> }} et a été persécutée dans sa patrie
-iranienne des années 1850 à nos jours. Les chercheurs la classent, sans grande
-controverse, comme une religion abrahamique indépendante — le précédent pour
-classer un nouvel universalisme par sa lignée plutôt que par sa taille.
+*Fait descendre sur les prophètes d'antan ; distillé ici* — une révélation
+exprimée par de nombreux messagers et présentée ici sous forme concentrée. La
+foi bâtit un centre administratif mondial sur les pentes du mont Carmel, adopta
+l'idéal d'une langue auxiliaire universelle,{{ <footnote id="8" /> }} et a été
+persécutée dans sa patrie iranienne des années 1850 à nos jours. Les chercheurs
+la classent, sans grande controverse, comme une religion abrahamique
+indépendante — le précédent pour classer un nouvel universalisme par sa lignée
+plutôt que par sa taille.
 
 **Oomoto** (1892) commence par une possession. Deguchi Nao, une veuve illettrée
 de la ville japonaise d'Ayabe, fut saisie par un kami et se mit à produire — par
@@ -642,30 +628,30 @@ projet traduit sous le titre *Oomoto Shin'yu*. La ligne d'ouverture annonce un
 l'âge de Ushitora no Konjin est advenu.
 {% </library> %}
 
-Sous le successeur de Nao, Onisaburō — bateleur, sculpteur, auteur du dicton
-« l'art est la mère de la religion » —, Oomoto articula la doctrine qui donne
-son nom japonais à toute la classe comparative : *bankyō dōkon*, « toutes les
-religions jaillissent d'une même racine ». Les oracles centralisent la prétention
-géographiquement —
-{% <libref book="oomoto-shinyu-woh" chapter={1} verse={53}> %}« les kami de chaque terre et les divinités tutélaires seront rassemblés à Ayabe… car c'est là la noble racine du monde »{% </libref> %}
-— et promettent un *tatekae-tatenaoshi*, une « reconstruction et un renouvellement
-du fondement du monde »
-({% <libref book="oomoto-shinyu-woh" chapter={1} verse={56}> %}Shin'yu ¶56{% </libref> %}).
-Oomoto adopta l'espéranto dans les années 1920 et publie encore dans cette langue ;
-sa porte de Kameoka porte la devise « un Dieu, un monde, une
-interlangue ».{{ <footnote id="8" /> }} Le 3 mars 1928, Onisaburō inaugura un festival
-proclamant l'ouverture de l'âge de Miroku — Maitreya — avec lui-même pour
-héraut.{{ <footnote id="4" /> }} L'État japonais répondit à l'ampleur du mouvement
-par toute la violence de l'époque : des poursuites en 1921, et en 1935 une seconde
-répression au cours de laquelle les sièges d'Ayabe et de Kameoka furent dynamités
-et les dirigeants emprisonnés — le premier corps religieux poursuivi en vertu de
-la loi de préservation de la paix.
+Sous le successeur de Nao, Onisaburō — artiste, organisateur et auteur du dicton
+« l'art est la mère de la religion » —, Oomoto énonça sa formule de l'unité
+religieuse : *bankyō dōkon*, « toutes les religions jaillissent d'une même
+racine ». Les oracles donnent à cette prétention un centre géographique —
+{% <libref book="oomoto-shinyu-woh" chapter={1} verse={53}> %}« les kami de
+chaque terre et les divinités tutélaires seront rassemblés à Ayabe… car c'est là
+la noble racine du monde »{% </libref> %} — et promettent un
+*tatekae-tatenaoshi*, une « reconstruction et un renouvellement du fondement du
+monde » ({% <libref book="oomoto-shinyu-woh" chapter={1} verse={56}> %}Shin'yu
+¶56{% </libref> %}). Oomoto adopta l'espéranto dans les années 1920 et continue
+de publier dans cette langue ; sa porte de Kameoka porte la devise « un Dieu, un
+monde, une interlangue ».{{ <footnote id="8" /> }} Le 3 mars 1928, Onisaburō
+inaugura un festival proclamant l'ouverture de l'âge de Miroku — Maitreya — avec
+lui-même pour héraut.{{ <footnote id="4" /> }} L'État japonais poursuivit le
+mouvement en 1921 et lança en 1935 une seconde répression, plus destructrice, au
+cours de laquelle les sièges d'Ayabe et de Kameoka furent dynamités et les
+dirigeants emprisonnés — le premier corps religieux poursuivi en vertu de la loi
+de préservation de la paix.
 
 **Cao Đài** (1926) est une révélation par séance. Dans le Saïgon colonial, un
 cercle de fonctionnaires vietnamiens pratiquant les tables tournantes à la
 manière spirite française commença à recevoir des messages d'une entité qui
-s'identifiait, dans le corpus que ce projet traduit, avec une économie
-croissante :
+s'identifiait, dans le corpus que ce projet traduit, en des termes de plus en
+plus englobants :
 
 {% <library book="thanh-ngon-hiep-tuyen-woh" chapter={1} verse={69}> %}
 Dīpaṃkara, l'Ancien Bouddha (Nhiên-Đăng Cổ-Phật), c'est Moi ;
@@ -674,205 +660,199 @@ Taishang, le Commencement primordial (Thái-Thượng Nguơn-Thỉ), c'est Moi ;
 Et Je suis aussi appelé Cao Đài.
 {% </library> %}
 
-Tout fondateur antérieur, un seul locuteur ; la prétention à l'unification en
-grammaire de la première personne. Les messages périodisent la révélation en
-trois « amnisties universelles »{{ <footnote id="9" /> }} — les religions antérieures
-furent les deux premières, brouillées dans la transmission ; la troisième se passe
+Plusieurs figures religieuses antérieures sont identifiées à un seul locuteur,
+ce qui énonce la prétention à l'unification dans la grammaire de la première
+personne. Les messages périodisent la révélation en trois « amnisties
+universelles »{{ <footnote id="9" /> }} — les religions antérieures furent les
+deux premières, brouillées dans la transmission ; la troisième se passe
 d'intermédiaires humains — et la joie de l'annonce survit à la traduction :
-{% <libref book="thanh-ngon-hiep-tuyen-woh" chapter={1} verse={73}> %}« Réjouissez-vous ! Réjouissez-vous ! Nous avons rencontré la Troisième Amnistie universelle ; les Esprits, les Saints, les Immortels et les Bouddhas, dans une grande allégresse, éclatent d'un grand rire »{% </libref> %}.
-La religion qui s'organisa autour des séances{{ <footnote id="10" /> }} tira son
-anatomie administrative du catholicisme de son cadre colonial — un pape, des
-cardinaux, un Saint-Siège à Tây Ninh —, canonisa Victor Hugo parmi ses saints,
-compta des millions d'adhérents en une génération, et fut interdite purement et
-simplement par l'État communiste unifié de 1975 à 1997.
+{% <libref book="thanh-ngon-hiep-tuyen-woh" chapter={1} verse={73}> %}« Réjouissez-vous !
+Réjouissez-vous ! Nous avons rencontré la Troisième Amnistie universelle ; les
+Esprits, les Saints, les Immortels et les Bouddhas, dans une grande allégresse,
+éclatent d'un grand rire »{% </libref> %}. La religion qui s'organisa autour des
+séances{{ <footnote id="10" /> }} tira sa structure administrative du
+catholicisme de son cadre colonial — un pape, des cardinaux, un Saint-Siège à
+Tây Ninh —, canonisa Victor Hugo parmi ses saints, compta des millions
+d'adhérents en une génération, et fut interdite purement et simplement par
+l'État communiste unifié de 1975 à 1997.
 
-Placez le Raëlisme comme quatrième colonne et la structure se répète avec la
-régularité d'un cristal. Un messager solitaire, illettré ou sans pedigree, reçoit
-une dictée directe d'une intelligence supérieure — Bahá'u'lláh dans le cachot de
-Síyáh-Chál, Nao possédée à sa cuisine, le cercle de Saïgon au panier, Vorilhon
-dans le cratère. La prétention centrale de la dictée est que *toutes les religions
-antérieures sont une seule mémoire corrompue*, désormais corrigée — révélation
-progressive, *bankyō dōkon*, la Troisième Amnistie, « la religion des religions ».
-Les fondateurs antérieurs sont énumérés et réemployés — Manifestations de Dieu ;
-kami et bouddhas rassemblés à Ayabe ; Dīpaṃkara, Śākyamuni, Taishang ; quarante
-convives à la table de Yahvé. Une langue universelle est commandée ou adoptée — le
-principe bahá'í de langue auxiliaire, l'espéranto d'Oomoto, la nouvelle langue de
-TBWTT 6:16. Un centre sacré est bâti ou attendu — l'Arc sur le Carmel, Ayabe comme
-« la noble racine du monde », le Saint-Siège à Tây Ninh, l'ambassade qui manque
-encore au canon. L'État d'origine répond par la force ou la liste noire — les
-pogroms d'Iran, la dynamite de 1935, l'interdiction de 1975, la liste des
-*sectes* de 1995. Deux fois, le nouveau messager tend la main vers le même titre
-en attente, Maitreya — Onisaburō en 1928, Raël en 2003 — deux hommes, à
-soixante-quinze ans d'écart, revendiquant un seul avenir bouddhiste au nom de deux
-cosmologies entièrement différentes.
+Placé à côté de ces trois traditions, le Raëlisme partage avec elles plusieurs
+traits structurels, bien qu'ils ne forment pas un gabarit exact. Chacune
+commence par une prétention à une révélation nouvelle associée à une personne
+nommée ou à un petit cercle : Bahá'u'lláh au Síyáh-Chál, Nao écrivant des
+oracles à Ayabe, le cercle de séances de Saïgon, et Vorilhon dans le cratère.
+Chacune situe les religions antérieures au sein d'un schéma plus vaste, mais les
+schémas diffèrent : révélation progressive, *bankyō dōkon*, la Troisième
+Amnistie et « la religion des religions ». Chacune intègre aussi des figures de
+traditions antérieures — Manifestations de Dieu ; kami et bouddhas rassemblés à
+Ayabe ; Dīpaṃkara, Śākyamuni et Taishang ; les quarante convives à la table de
+Yahvé.
 
-Les différences sont tout aussi instructives, et la règle constante de ce corpus
-— préserver les différences irréductibles ; les traditions ne sont pas « les
-mêmes » — a la tâche facile ici, car les quatre métaphysiques pourraient
-difficilement être moins semblables. Le Dieu de Bahá'u'lláh est l'Un inconnaissable
-du haut monothéisme. L'Ushitora no Konjin de Nao est un kami lésé et revenant. Cao
-Đài est l'Empereur de Jade parlant vietnamien par un panier à bec. Et le canon
-raëlien supprime entièrement la catégorie de dieu, remplaçant le locuteur divin par
-un comité d'ingénieurs. Ce que les quatre partagent, c'est la forme ; ce qui les
-distingue, c'est l'ameublement du monde invisible — et le Raëlisme est le cas
-limite de la série, le membre où le nombre de meubles du monde invisible tombe à
-zéro. Chaque universalisme parle l'idiome technique de son moment : la mystique
-persane à l'âge des empires, la possession par les kami dans le Japon Meiji, les
-séances spirites dans les années 1920 francophones, et — après Hiroshima, après
-Watson et Crick, après Spoutnik — les vaisseaux volants et le génie génétique. Le
-propre calendrier du canon concède la périodisation : il compte ses années à
-partir de 1945. Un lecteur qui veut la comparaison à quatre colonnes en une phrase
-peut l'avoir comme une hypothèse que ce projet tient pour sa propre synthèse
-*inférée* : le même événement ne cesse de se produire, et les témoins de chaque
-siècle ne peuvent le décrire qu'avec les machines qu'ils connaissent.
+D'autres parallèles sont réels mais inégaux. Le principe bahá'í de langue
+auxiliaire, l'usage de l'espéranto par Oomoto et la langue nouvelle ordonnée en
+TBWTT 6:16 n'ont pas ici d'équivalent caodaïste exact. Chaque tradition a un
+centre sacré ou administratif — l'Arc sur le Carmel, Ayabe, le Saint-Siège à Tây
+Ninh ou l'ambassade proposée — mais ces lieux remplissent des fonctions
+différentes. Toutes les quatre ont affronté l'opposition d'un État, bien que la
+persécution en Iran, la destruction des centres d'Oomoto, l'interdiction de Cao
+Đài et la liste noire administrative de la France aient grandement différé en
+gravité et en nature. Un parallèle plus spécifique réunit Onisaburō et Raël : en
+1928 et en 2003 respectivement, tous deux revendiquèrent le titre de Maitreya au
+sein de cosmologies par ailleurs différentes.
 
-Que « le même événement » soit une forme sociologique récurrente ou un *contact*
-récurrent, c'est exactement la ligne entre l'érudition et le canon, et le corpus
-maintient les deux lectures sur la table par principe. La position du canon est
-consignée dans le cinquième chapitre du livre de 1973 : presque tous les livres
-religieux font allusion aux créateurs « plus ou moins clairement ». La position
-du sociologue est celle de Palmer : l'avenir de tels mouvements est la
-normalisation, et « la "secte" d'aujourd'hui pourrait grandir pour devenir
-l'Église mormone, la foi bahá'íe ou les Témoins de Jéhovah de demain ». C'est une
-marque de la bonne formation de la classe comparative que les deux positions
-prédisent le même ordre de rayonnage.
+Les différences métaphysiques sont fondamentales. Le Dieu de Bahá'u'lláh est
+l'Un inconnaissable du haut monothéisme. L'Ushitora no Konjin de Nao est un kami lésé qui revient. Cao Đài est l'Empereur de Jade parlant vietnamien par un
+panier à bec. Le canon raëlien rejette entièrement la catégorie de dieu,
+remplaçant un locuteur divin par un conseil de créateurs physiques. La
+comparaison porte donc sur des schémas d'autorité, de succession et
+d'institution, et non sur une métaphysique partagée. Chaque tradition utilise
+aussi des concepts disponibles dans son cadre historique : le langage persan de
+la révélation, la possession par les kami dans le Japon Meiji, les séances
+spirites d'influence française dans le Vietnam des années 1920, et — après
+Hiroshima, la génétique moléculaire et l'ère spatiale — les vaisseaux volants et
+le génie génétique. Le calendrier raëlien renforce ce dernier cadre en comptant
+ses années à partir de 1945.
+
+L'inférence de Wheel of Heaven va plus loin : ces formes récurrentes pourraient
+conserver la trace de contacts répétés, décrits dans le langage dont disposait
+chaque destinataire. L'érudition comparative peut identifier la forme
+récurrente ; elle ne peut à elle seule établir que les événements avaient une
+cause extérieure commune. Cette distinction marque la ligne entre la comparaison
+savante et le canon. La position du canon est consignée dans le cinquième
+chapitre du livre de 1973 : presque tous les livres religieux font allusion aux
+créateurs « plus ou moins clairement ». La comparaison savante appuie une
+conclusion plus limitée : des institutions jadis traitées comme marginales
+peuvent devenir des religions durables. Comme l'écrit Palmer, « la "secte"
+d'aujourd'hui pourrait grandir pour devenir l'Église mormone, la foi bahá'íe ou
+les Témoins de Jéhovah de demain ». Cette observation n'établit pas de cause
+commune aux quatre traditions, mais elle explique pourquoi leur taille ou leur
+statut actuels ne peuvent trancher leur classification.
 
 ## Les guerres anti-sectes
 
-Aucune catégorisation du Raëlisme n'est honnête sans le dossier qui a façonné son
-image publique, car pour la plupart des lecteurs — les lecteurs francophones
-surtout — le mot *raëlien* arrive préchargé : un gourou, du sexe, de l'argent. Le
-dossier est plus spécifique et moins sensationnel, et il tranche dans les deux sens.
+Toute catégorisation du Raëlisme devrait rendre compte des controverses qui ont
+façonné son image publique, car pour de nombreux lecteurs — les lecteurs
+francophones surtout — le mot *raëlien* est déjà chargé de connotations : un gourou, du sexe,
+de l'argent. Le dossier est plus spécifique et moins sensationnel, et il tranche
+dans les deux sens.
 
-L'argent d'abord, puisque c'est le plus facile à vérifier. Palmer, qui a examiné
-les finances du mouvement sur une décennie, a trouvé une organisation fonctionnant
-avec environ un million de dollars par an — droits d'auteur sur les livres, une
-cotisation d'adhésion modeste, et un barème de dîme (3 pour cent au national, 7
-pour cent à l'international, 1 pour cent à Raël personnellement) que la plupart des
-membres ignoraient tout simplement : « Raël a affirmé dans un entretien que plus de
-60 pour cent des raëliens ne versent pas la dîme », et seule la petite cotisation
-annuelle était obligatoire. Lorsqu'un journaliste québécois allégua que Raël
-empochait le million, la conclusion du tribunal — dans un procès en diffamation que
-le mouvement *perdit* pour d'autres motifs — fut que le chiffre du revenu était
-exact et que l'inférence de l'empochage ne l'était pas. La grave allégation interne
-consignée est la charge d'un ex-membre selon laquelle des fonds de l'ambassade
-auraient subventionné le retour de Raël à la course automobile ; les comptes du
-mouvement, tels que Palmer les a lus, cloisonnaient au contraire les commandites de
-course. Une religion de quelque soixante mille membres nominaux{{ <footnote id="6" /> }}
-détenant neuf millions de dollars en vue d'un bâtiment qu'il lui est interdit de
-construire tant qu'un gouvernement n'aura pas signé est, quoi qu'il en soit, un
-dispositif improbable pour un enrichissement personnel.
+Les finances sont la partie de ce dossier la plus facile à vérifier. Palmer, qui
+a examiné les finances du mouvement sur une décennie, a trouvé une organisation
+fonctionnant avec environ un million de dollars par an — droits d'auteur sur les
+livres, une cotisation d'adhésion modeste, et un barème de dîme (3 pour cent au
+national, 7 pour cent à l'international, 1 pour cent à Raël personnellement) que
+la plupart des membres ignoraient tout simplement : « Raël a affirmé dans un
+entretien que plus de 60 pour cent des raëliens ne versent pas la dîme », et
+seule la petite cotisation annuelle était obligatoire. Lorsqu'un journaliste
+québécois allégua que Raël empochait le million, la conclusion du tribunal —
+dans un procès en diffamation que le mouvement *perdit* pour d'autres motifs —
+fut que le chiffre du revenu était exact et que la conclusion selon laquelle il l'empochait ne l'était pas. Une allégation interne précise figure au dossier : l'accusation
+d'un ex-membre selon laquelle des fonds de l'ambassade auraient subventionné le
+retour de Raël à la course automobile ; les comptes du mouvement, tels que
+Palmer les a lus, cloisonnaient au contraire les commandites de course. Une
+organisation qui revendique quelque soixante mille membres
+nominaux{{ <footnote id="6" /> }} et détient neuf millions de dollars pour un
+bâtiment qui requiert l'approbation d'un gouvernement n'étaye pas, sur ces seuls
+faits, l'accusation d'avoir été conçue principalement pour l'enrichissement
+personnel.
 
-Le sexe est doctrine, et la doctrine est le consentement. L'éthique sexuelle du
-mouvement — hédoniste, anti-mariage, contraception obligatoire dans ses camps depuis
-1978, avec des guides expulsés pour des avances non désirées — scandalisait
-exactement les institutions dont les propres registres de scandale se remplissaient
-au cours de ces mêmes décennies d'entrées matériellement pires. Les chapitres de
-Palmer sur l'Ordre des Anges de Raël consignent le tournant le plus véritablement
-contesté du mouvement — un ordre exclusivement féminin, fondé sur une révélation de
-1997, qui repolarisa un mouvement jusqu'alors indifférent au genre — et son portrait
-démographique consigne qui était réellement dans les salles : travailleuses du sexe,
-drag queens, personnes atteintes du sida, les publics pour lesquels les années 1980
-catholiques n'avaient aucun banc. Son verdict de synthèse, tiré de quinze ans de
-travail de terrain, est la donnée que cette section demande au lecteur sceptique de
-mettre en balance avec l'image populaire : « une sous-culture religieuse inoffensive
-et délicieuse, débordante de vitalité, dont les valeurs étaient bien plus attentives
-aux dilemmes contemporains (surpopulation, sexisme, racisme, guerre nucléaire) que
+L'éthique sexuelle fait explicitement partie de la doctrine. La position du
+mouvement est hédoniste et critique à l'égard du mariage ; la contraception est
+obligatoire dans ses camps depuis 1978, et des guides ont été expulsés pour des
+avances non désirées. Les chapitres de Palmer sur l'Ordre des Anges de Raël
+consignent le tournant le plus contesté du mouvement — un ordre exclusivement
+féminin, fondé sur une révélation de 1997, qui repolarisa un mouvement
+jusqu'alors indifférent au genre — et son portrait démographique consigne qui y
+assistait : travailleurs du sexe, drag queens et personnes atteintes du sida,
+des groupes souvent marginalisés par les institutions catholiques dans les
+années 1980. Après quinze ans de travail de terrain, Palmer décrivit le
+mouvement comme « une sous-culture religieuse inoffensive et délicieuse,
+débordante de vitalité, dont les valeurs étaient bien plus attentives aux
+dilemmes contemporains (surpopulation, sexisme, racisme, guerre nucléaire) que
 celles de la plupart des grandes traditions ».
 
-La campagne de l'État français est un chapitre à part de l'histoire, et le pamphlet
-de Raël de 1992 contre elle — *Le racisme religieux financé par le gouvernement
-socialiste*, non lu dans la littérature anglophone — est un document que le débat sur
-la catégorisation devrait connaître. Sa couverture porte un cercle rouge : la
-*rouelle*, l'insigne que la France médiévale imposait à ses juifs. À l'intérieur,
-Raël assemble le dossier de l'État — la proposition d'un député socialiste d'extraire
-légalement des adultes de religions minoritaires, les subventions du ministère de
-l'Éducation à la fédération anti-sectes UNADFI sous la signature d'un ministre, le
-meurtre du guide raëlien Jean Miguères par un proche imprégné de rhétorique
-anti-sectes — et l'inscrit dans une plus longue série française : les Cathares, la
-Saint-Barthélemy, 1394, le Vél d'Hiv. La phrase-thèse du pamphlet est une définition
-que cet article, qui porte sur les définitions, se doit de consigner : « La «secte»,
-c'est la religion des autres » — *une « secte », c'est la religion des autres.* Trois
-ans plus tard, la liste Guyard lui donna raison,{{ <footnote id="3" /> }} et en 1998 des
-raëliens défilèrent dans Paris en portant des étoiles jaunes. On peut trouver la
-rhétorique de l'Holocauste du pamphlet disproportionnée — ce corpus la trouve telle —
-et néanmoins relever le fait frappant à propos de sa méthode : Raël se défend en
-citant la sociologie universitaire des religions, Eileen Barker et Danielle
-Hervieu-Léger nommément, contre le vocabulaire psychiatrique du mouvement anti-sectes.
-Les témoins experts que le prophète choisit sont la discipline même dont cet article a
-travaillé le problème de classification.
+La campagne anti-sectes de l'État français est une autre partie du dossier. Le
+pamphlet de Raël de 1992 contre elle, *Le racisme religieux financé par le
+gouvernement socialiste*, est largement absent de l'érudition anglophone, mais
+il documente la façon dont le mouvement a répondu à sa classification. Sa
+couverture porte un cercle rouge : la *rouelle*, l'insigne que la France
+médiévale imposait à ses juifs. À l'intérieur, Raël présente ce qu'il considère
+comme le dossier de l'État — la proposition d'un député socialiste de créer des
+pouvoirs légaux permettant de retirer des adultes de religions minoritaires, les
+subventions du ministère de l'Éducation à la fédération anti-sectes UNADFI sous
+la signature d'un ministre, le meurtre du guide raëlien Jean Miguères par un parent imprégné de rhétorique anti-sectes — et l'inscrit dans une plus longue
+histoire de persécutions françaises : les Cathares, le massacre de la
+Saint-Barthélemy, l'expulsion des juifs de 1394 et la rafle du Vél d'Hiv. Sa
+thèse est une définition directement pertinente ici : « La «secte», c'est la
+religion des autres » — *une « secte », c'est la religion des autres.* Trois ans
+plus tard, la liste Guyard rangea le mouvement dans la classification à laquelle
+il s'opposait,{{ <footnote id="3" /> }} et en 1998 des raëliens défilèrent dans
+Paris en portant des étoiles jaunes. L'analogie du pamphlet avec l'Holocauste
+est disproportionnée, mais sa méthode reste notable : Raël se défend en citant
+la sociologie universitaire des religions, Eileen Barker et Danielle
+Hervieu-Léger nommément, contre le vocabulaire psychiatrique du mouvement
+anti-sectes. Les témoins experts qu'il choisit viennent de la discipline même
+dont cet article a examiné le problème de classification.
 
-Et puis Clonaid, l'épisode qui fixa l'image mondiale du mouvement en soixante-douze
-heures. La coquille d'entreprise était réelle et presque vide — une boîte aux lettres
-aux Bahamas, puis un laboratoire de Virginie-Occidentale que la FDA trouva contenir
-des ovules de vache. L'annonce du 26 décembre 2002 d'« Ève », le premier clone humain,
-ne produisit aucun bébé, aucun test ADN et aucune rétractation ; la vérification
-promise par Boisselier se dissipa ; Palmer, passant en revue les scénarios, s'arrêta à
-l'intuition que la chimiste avait été bernée par ses propres sous-traitants, « bien que
-je n'aie aucune preuve solide pour l'étayer ». Ce que l'épisode prouva de la relation
-du mouvement aux prétentions à la vérité est le mieux porté par la propre phrase de
-Raël, livrée à ses fidèles alors que les caméras du monde tournaient encore : « Si
-Brigitte l'a fait, elle a accompli une chose merveilleuse… Si ce n'est pas vrai, c'est
-la plus belle plaisanterie scientifique… mais dans tous les cas, que ce soit vrai ou
-faux, cela nous a permis de communiquer notre message à la planète entière. » La glose
-d'Introvigne devint l'épitaphe savante standard : « Il n'y a qu'une seule chose pire
-qu'avoir mauvaise presse, c'est qu'aucune presse ne s'intéresse à vous. » Celle de
-Palmer est plus étrange et plus profonde — Ève comme « une prophétie reformulée en
-langage scientifique… une reconstitution du mythe raëlien de la création », une
-religion démontrant, dans une salle de bal d'hôtel, que son acte divin (la création par
-clonage) est désormais une compétence humaine. Son aphorisme, tiré des premières pages
-du livre, est celui qu'il faut retenir : « Si c'est un canular, c'est bien plus qu'un
-canular. » Un mouvement qui dépensera sa crédibilité pour dramatiser sa cosmologie vous
-a dit ce qu'il pense que la crédibilité sert *à* faire — et vous a dit aussi pourquoi
-les taxonomies ne cessent de le classer, correctement au vu des preuves de cette
-semaine, sous la publicité autant que sous la piété.
+L'annonce de Clonaid transforma l'image mondiale du mouvement en soixante-douze
+heures. La coquille d'entreprise était réelle et presque vide — une boîte aux
+lettres aux Bahamas, puis un laboratoire de Virginie-Occidentale où la FDA
+trouva des ovules de vache. L'annonce du 26 décembre 2002 d'« Ève », le premier
+clone humain, ne produisit aucun bébé, aucun test ADN et aucune rétractation ;
+la vérification promise par Boisselier se dissipa ; Palmer, passant en revue les
+scénarios, s'arrêta à l'intuition que la chimiste avait été bernée par ses
+propres sous-traitants, « bien que je n'aie aucune preuve solide pour
+l'étayer ». L'épisode mit au jour une tension entre vérification empirique et
+stratégie publicitaire, que résume la propre phrase de Raël, livrée à ses
+fidèles alors que les caméras du monde tournaient encore : « Si Brigitte l'a
+fait, elle a accompli une chose merveilleuse… Si ce n'est pas vrai, c'est la
+plus belle plaisanterie scientifique… mais dans tous les cas, que ce soit vrai
+ou faux, cela nous a permis de communiquer notre message à la planète entière. »
+Introvigne résuma la logique médiatique : « Il n'y a qu'une seule chose pire
+qu'avoir mauvaise presse, c'est qu'aucune presse ne s'intéresse à vous. » Palmer
+lut plutôt Ève comme « une prophétie reformulée en langage scientifique… une
+reconstitution du mythe raëlien de la création » : l'annonce du clonage
+dramatisait la conviction du mouvement qu'un pouvoir jadis attribué aux dieux
+était devenu une compétence humaine. Son résumé fut : « Si c'est un canular,
+c'est bien plus qu'un canular. » Fraude, crédulité ou expérience manquée,
+l'épisode fit de la stratégie médiatique une partie de l'histoire religieuse du
+mouvement plutôt qu'une affaire de publicité dissociable.
 
 ## Le canon le plus jeune et la méthode la plus ancienne
 
-Chryssides clôt son étude par l'observation sur laquelle ce projet est, en un sens,
-bâti : le Raëlisme « n'offre pas seulement une religion, mais une théorie sur
-l'origine de toutes les religions ». C'est là la véritable audace du mouvement, et
-c'est aussi la raison pour laquelle une lecture critique, comparative et fondée sur
-les sources de son canon n'est pas une erreur de catégorie mais la seule réponse
-adéquate. Une théorie sur toutes les religions appelle à être mise à l'épreuve de
-toutes les religions. Le corpus de Wheel of Heaven fait aux livres raëliens
-exactement ce que des générations de chercheurs ont fait aux traditions que ces
-livres prétendent expliquer :
+Chryssides clôt son étude par une observation centrale pour la méthode de ce
+projet : le Raëlisme « n'offre pas seulement une religion, mais une théorie sur
+l'origine de toutes les religions ». Cette prétention justifie une lecture du canon critique, comparative et fondée sur les sources. Une théorie sur toutes
+les religions doit être mise à l'épreuve des traditions qu'elle prétend
+expliquer. Le corpus de Wheel of Heaven applique aux livres raëliens des
+méthodes savantes familières :
 {% <wiki slug="reference-corpus-of-the-raelian-canon"> %}des textes de référence
-fixes{% </wiki> %}, une traduction avec appareil, un typage des affirmations, des
-examens de provenance qui vont parfois à l'encontre du canon — l'examen de la
-Kabbale a trouvé la source imprimée de 1957 la plus probable pour le passage le plus
-technique du livre fondateur, et l'a dit. Cinquante ans après, le canon a survécu à
-la seule épreuve qu'une jeune écriture puisse subir : il continue de récompenser
-exactement le genre de lecture qui tue les textes moindres. Lu à la légère, c'est une
-histoire de soucoupe. Lu de près — face au pluriel hébreu dont il porte le nom, face
-à l'Atrahasis et au Popol Vuh, face à Bahá'u'lláh, à Nao et aux séances de Tây Ninh —
-il ne cesse de s'ouvrir sur de la structure.
+fixes{% </wiki> %}, une traduction avec appareil, un typage des affirmations,
+des examens de provenance qui vont parfois à l'encontre du canon. L'examen de la
+Kabbale, par exemple, a identifié la source imprimée probable, de 1957, du
+passage le plus technique du livre fondateur. Cette méthode a mis au jour à la
+fois des comparaisons significatives et des problèmes pour les affirmations du
+canon. Elle traite le texte comme une source à mettre à l'épreuve, plutôt que de
+le réduire à une histoire de soucoupe ou de présupposer ses conclusions.
 
-La classification, donc, dans l'ordre où les preuves l'ont assemblée. Le Raëlisme est
-un nouveau mouvement religieux de l'ère ovni par le costume ; une religion athée par
-sa propre description précise de lui-même ; une religion scientifique par son épistémologie
-déclarée, bien que l'échéance de retour de 2035 que Palmer rapporte du mouvement
-expose une prédiction centrale au risque d'un échec empirique ; une religion postmoderne par l'ajustement ; et par la descendance, le
-contenu, la distribution et l'eschatologie, un membre de la famille abrahamique —
-formé, comme la Foi bahá'íe avant lui, par un messager qui a sérialisé ses
-prédécesseurs, et se tenant à l'ère spatiale comme Cao Đài se tenait à la salle de
-séance et Oomoto au pinceau possédé. Les chercheurs ont fourni chaque mot de cette
-phrase à l'exception du verdict familial, qui est l'inférence propre de ce corpus,
-argumentée plus haut.
+Les éléments réunis appuient une classification à plusieurs niveaux. Le Raëlisme
+est un nouveau mouvement religieux de l'ère ovni par l'imagerie ; une religion
+athée par sa propre description de lui-même ; une religion scientifique par son
+épistémologie déclarée, bien que l'échéance de retour de 2035 que Palmer rapporte d'après le mouvement expose une prédiction centrale au risque d'un échec
+empirique ; et une religion postmoderne par l'adéquation culturelle. Son ascendance, ses textes, sa galerie de prophètes et son eschatologie
+permettent aussi de le lire comme un membre de la famille abrahamique. Les
+quatre premières descriptions viennent de l'érudition examinée plus haut. Ce rattachement à la famille abrahamique est l'inférence propre de ce corpus.
 
-Chacun des quatre jeunes universalismes a bâti, ou est en train de bâtir, le lieu où
-sa prétention est censée être rendue effective : les jardins en terrasses sur le
-Carmel, les cours reconstruites à Ayabe, le Saint-Siège à Tây Ninh avec ses colonnes
-enlacées de dragons. Le plus jeune des quatre est le seul dont le centre n'existe pas
-— une résidence de sept pièces avec une plateforme sur le toit et un statut
-d'extraterritorialité, spécifiée au mètre près en 1973, attendant toujours une
-signature qu'aucun gouvernement n'a fournie. Le canon est, de façon
-caractéristique, imperturbable face à l'attente ; son auteur s'était vu énoncer la
-condition dans le cratère, et la condition est l'argument de catégorisation en
-miniature — un temple qui est aussi une plateforme d'atterrissage, une eschatologie
-qui est aussi un protocole diplomatique, la plus ancienne promesse du livre le plus
-ancien de la famille reformulée en projet d'infrastructure :
+Trois des quatre jeunes universalismes donnent à leurs prétentions un centre
+institutionnel ou sacré établi : les jardins en terrasses sur le Carmel, les
+cours reconstruites à Ayabe et le Saint-Siège à Tây Ninh avec ses colonnes
+enlacées de dragons. Le centre raëlien n'existe pas encore. Le texte de 1973
+spécifie une résidence de sept pièces avec une plateforme sur le toit et un
+statut d'extraterritorialité, un projet qui attend toujours une signature
+qu'aucun gouvernement n'a fournie. Le texte fait dépendre le retour de cette
+préparation. Le double caractère de l'ambassade — temple et plateforme
+d'atterrissage, attente eschatologique et protocole diplomatique — condense
+l'argument de classification de l'article :
 
 {% <library book="the-book-which-tells-the-truth" chapter={6} verse={25}> %}
 Quand ils seront assez nombreux et qu'ils auront assez intensément envie de nous voir, sans mysticisme religieux, en hommes responsables mais respectant leurs créateurs, nous viendrons au grand jour et nous donnerons aux hommes de la Terre notre héritage scientifique.

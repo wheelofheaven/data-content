@@ -1,6 +1,6 @@
 +++
 title = "Confusión de lenguas"
-description = "Confusión de lenguas — el evento post-diluviano de dispersión lingüística narrado en Génesis 11. En el corpus, la entrada sustantiva consolida este tema bajo Babel."
+description = "Confusión de lenguas — el evento post-diluviano de dispersión lingüística narrado en Génesis 11. En el corpus, la entrada completa consolida este tema bajo Babel."
 template = "wiki-page.html"
 toc = true
 

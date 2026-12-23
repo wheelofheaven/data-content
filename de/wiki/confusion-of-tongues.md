@@ -1,6 +1,6 @@
 +++
 title = "Sprachverwirrung"
-description = "Sprachverwirrung — das post-sintflutliche Sprachenzerstreuungs-Ereignis, das in Genesis 11 erzählt wird. Im Korpus konsolidiert der substantielle Eintrag dies unter Babel."
+description = "Sprachverwirrung — das post-sintflutliche Sprachenzerstreuungs-Ereignis, das in Genesis 11 erzählt wird. Im Korpus konsolidiert der vollständige Eintrag dies unter Babel."
 template = "wiki-page.html"
 toc = true
 

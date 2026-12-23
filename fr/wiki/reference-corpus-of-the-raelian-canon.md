@@ -138,39 +138,41 @@ Il s'agit des textes, figures et traditions que le canon nomme explicitement, do
 
 ### Bible hébraïque / Ancien Testament
 
-Le corpus de référence le plus vaste et le plus précisément cité du canon est la Bible hébraïque. Livres cités, avec leurs lieux caractéristiques :
+Le corpus de référence le plus vaste et le plus précisément cité du canon est la Bible hébraïque. Voici les livres qu'il cite, avec les chapitres cités ; chacun renvoie à la traduction faite par le corpus à partir de l'hébreu, qui couvre tous les chapitres cités :
 
-- **Genèse** — citée largement à travers les chapitres 1–11, 19, 22, 28, 35. L'ouverture du *Livre qui dit la vérité* est une relecture chapitre par chapitre de l'histoire primordiale (création, Jardin, Déluge, Tour de Babel, Sodome et Gomorrhe, Ligature d'Isaac, échelle de Jacob). {% <libref book="genesis-woh"> %}Traduction{% </libref> %} (le livre entier).
-- **Exode** — cité aux chapitres 3, 13, 14, 16, 17, 19, 20 (le buisson ardent, la colonne de nuée et de feu, l'ouverture de la mer, la manne, le bâton de Moïse, le Sinaï). {% <libref book="exodus-woh"> %}Traduction{% </libref> %}.
+- **Genèse** — chapitres 1–11, 19, 22, 28, 35. L'ouverture du *Livre qui dit la vérité* est une relecture chapitre par chapitre de l'histoire primordiale (création, Jardin, Déluge, Tour de Babel, Sodome et Gomorrhe, Ligature d'Isaac, échelle de Jacob). {% <libref book="genesis-woh"> %}Traduction{% </libref> %} (le livre entier).
+- **Exode** — chapitres 3, 13, 14, 16, 17, 19, 20, 24, 25, 33 (le buisson ardent, la colonne de nuée et de feu, l'ouverture de la mer, la manne, le Sinaï, les anciens qui voient les Élohim, l'arche, « l'homme ne peut me voir et vivre »). {% <libref book="exodus-woh"> %}Traduction{% </libref> %}.
 - **Lévitique** — chapitres 17 et 25 (le sang comme vie ; le jubilé). {% <libref book="leviticus-woh"> %}Traduction{% </libref> %}.
 - **Nombres** — chapitres 11, 18, 21, 33 (la manne, les parts des prêtres, le serpent d'airain, les étapes du désert). {% <libref book="numbers-woh"> %}Traduction{% </libref> %}.
 - **Deutéronome** — chapitre 4 (la voix sortant du feu à l'Horeb). {% <libref book="deuteronomy-woh"> %}Traduction{% </libref> %}.
-- **Josué** — la chute de Jéricho (chapitre 6), lue comme un épisode d'arme sonique. {% <libref book="joshua-woh"> %}Traduction{% </libref> %}.
-- **Juges** — les récits de Samson, lus de façon télépathique plutôt que comme force surhumaine. {% <libref book="judges-woh"> %}Traduction{% </libref> %}.
+- **Josué** — chapitres 3, 5, 6, 10 (la traversée du Jourdain, le chef de l'armée de YHWH, la chute de Jéricho lue comme un épisode d'arme sonique, l'arrêt du soleil). {% <libref book="joshua-woh"> %}Traduction{% </libref> %}.
+- **Juges** — chapitres 6, 7, 13 (Gédéon ; la naissance de Samson, dont le canon interprète la force comme télépathique). {% <libref book="judges-woh"> %}Traduction{% </libref> %}.
 - **1 Samuel** — chapitres 3, 5, 6, 17 (l'appel de Samuel, l'arche chez les Philistins, David et Goliath). {% <libref book="1-samuel-woh"> %}Traduction{% </libref> %}.
 - **2 Samuel** — chapitre 6 (Uzza et l'arche). {% <libref book="2-samuel-woh"> %}Traduction{% </libref> %}.
-- **1 Rois / 2 Rois** — le char de feu d'Élie et son ascension (2 Rois 2), lus comme une ascension en vaisseau spatial. {% <libref book="1-kings-woh"> %}1 Rois{% </libref> %} et {% <libref book="2-kings-woh"> %}2 Rois{% </libref> %}.
-- **Job** — cité à partir des discours des chapitres 37–38, avec une note de bas de page spécifique signalant une divergence entre la traduction française de Dhorme et la RNKJV anglaise. {% <libref book="job-woh"> %}Traduction{% </libref> %}.
-- **Psaumes** — cités au passage. {% <libref book="psalms-woh"> %}Traduction{% </libref> %}.
+- **1 Rois / 2 Rois** — 1 Rois 1, 2, 6, 8, 13, 17, 18, 19, 22 et 2 Rois 1, 2, 4, 17 ; le char de feu d'Élie et son ascension (2 Rois 2) sont lus comme une ascension en vaisseau spatial. {% <libref book="1-kings-woh"> %}1 Rois{% </libref> %} et {% <libref book="2-kings-woh"> %}2 Rois{% </libref> %}.
+- **Job** — chapitres 1, 2, 37, avec une note de bas de page spécifique signalant une divergence entre la traduction française de Dhorme et la RNKJV anglaise en 37:18. {% <libref book="job-woh"> %}Traduction{% </libref> %}.
+- **Psaumes** — Psaumes 8, 19, 33, 139, 147. {% <libref book="psalms-woh"> %}Traduction{% </libref> %}.
 - **Proverbes** — chapitres 8 et 10. {% <libref book="proverbs-woh"> %}Traduction{% </libref> %}.
 - **Ecclésiaste** — chapitre 3. {% <libref book="ecclesiastes-woh"> %}Traduction{% </libref> %}.
-- **Isaïe** — cité dans le chapitre *La Fin du Monde*. {% <libref book="isaiah-woh"> %}Traduction{% </libref> %}.
+- **Isaïe** — chapitres 6, 13–15, 24–27, 29, 32, 40, 42–45, 48, 53, 54, 65. {% <libref book="isaiah-woh"> %}Traduction{% </libref> %}.
 - **Jérémie** — chapitre 10. {% <libref book="jeremiah-woh"> %}Traduction{% </libref> %}.
-- **Ézéchiel** — le chapitre 1 est traité comme la description-tableau complète d'un atterrissage des Élohim ; le chapitre 37 (la vallée des ossements desséchés) est interprété dans *Les Extra-terrestres m'ont emmené sur leur planète* comme la description de la machine de création biologique. {% <libref book="ezekiel-woh"> %}Traduction{% </libref> %}.
-- **Daniel** — référencé dans le contexte apocalyptique. {% <libref book="daniel-woh"> %}Traduction{% </libref> %} (le livre entier).
+- **Ézéchiel** — chapitres 1, 2, 3, 8, 10, 11, 37, 40, 42–44. Le chapitre 1 est traité comme la description-tableau complète d'un atterrissage des Élohim ; le chapitre 37 (la vallée des ossements desséchés) est interprété dans *Les Extra-terrestres m'ont emmené sur leur planète* comme la description de la machine de création biologique. {% <libref book="ezekiel-woh"> %}Traduction{% </libref> %}.
+- **Daniel** — référencé dans le contexte apocalyptique (chapitres 3, 6, 10, 12). {% <libref book="daniel-woh"> %}Traduction{% </libref> %} (le livre entier).
 - **Amos** 4, **Jonas** 2, **Michée** 5, **Sophonie** 1, **Zacharie** 4, 5, 9 — {% <libref book="amos-woh"> %}Amos{% </libref> %}, {% <libref book="jonah-woh"> %}Jonas{% </libref> %}, {% <libref book="micah-woh"> %}Michée{% </libref> %}, {% <libref book="zephaniah-woh"> %}Sophonie{% </libref> %} et {% <libref book="zechariah-woh"> %}Zacharie{% </libref> %}.
 - **Sagesse de Salomon** et **Tobie** (deutérocanoniques) — Sagesse 6 et 13, Tobie 12. {% <libref book="wisdom-of-solomon-woh"> %}Sagesse de Salomon{% </libref> %} et {% <libref book="tobit-woh"> %}Tobie{% </libref> %}, traduits du grec de la Septante.
+
+Dans l'interface de lecture, les propres citations scripturaires du canon (par exemple « (Exode, III-2) ») renvoient au verset cité de ces traductions.
 
 Le Pentateuque et les livres prophétiques sont les sites de citation les plus denses. Le Cantique des Cantiques (appelé par le canon le *Cantique des Cantiques*) est nommé dans une lecture cosmologique spécifique concernant la « hauteur du créateur » mesurée en *parasanges*.
 
 ### Nouveau Testament / Écritures chrétiennes
 
-- **Évangile de Matthieu** — largement cité dans *Le Rôle du Christ*. Citations des chapitres 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 13, 14, 17, 19, 25, 26, 28. La Parabole du Semeur (Matthieu 13) reçoit une lecture spécifique comme description d'une vie ensemencée sur plusieurs mondes. {% <libref book="matthew-woh"> %}Traduction{% </libref> %}.
+- **Évangile de Matthieu** — largement cité dans *Le Rôle du Christ*. Citations des chapitres 1–10, 13, 14, 15, 17, 19, 23, 25, 26, 27, 28. La Parabole du Semeur (Matthieu 13) reçoit une lecture spécifique comme description d'une vie ensemencée sur plusieurs mondes. {% <libref book="matthew-woh"> %}Traduction{% </libref> %}.
 - **Évangile de Marc** — cité au chapitre 16 (l'Ascension et le passage « ils prendront des serpents »). {% <libref book="mark-woh"> %}Traduction{% </libref> %}.
 - **Évangile de Luc** — cité au chapitre 21 (la parabole du figuier). {% <libref book="luke-woh"> %}Traduction{% </libref> %}.
 - **Actes des Apôtres** — cités aux chapitres 2 (Pentecôte), 12 (libération de Pierre de prison), 15, 17. {% <libref book="acts-woh"> %}Traduction{% </libref> %}.
 - **1 Thessaloniciens** — chapitre 5 (« le jour du Seigneur viendra comme un voleur dans la nuit »), dans *Accueillir les extra-terrestres*. {% <libref book="1-thessalonians-woh"> %}Traduction{% </libref> %}.
-- **Apocalypse / Révélation de Jean** — traitée longuement dans *Les Nouvelles Révélations*. Le canon lit les chapitres 1, 4, 6 et suivants comme une dictée donnée à Jean au moyen de ce qui est décrit comme un appareil d'affichage visuel. {% <libref book="revelation-woh"> %}Traduction{% </libref> %}.
+- **Apocalypse / Révélation de Jean** — traitée longuement dans *Les Nouvelles Révélations*, qui cite les chapitres 1, 4–10, 12, 13, 16 et 21 et les lit comme une dictée donnée à Jean au moyen de ce qui est décrit comme un appareil d'affichage visuel. {% <libref book="revelation-woh"> %}Traduction{% </libref> %}.
 
 ### Traductions bibliques spécifiques comme références
 
