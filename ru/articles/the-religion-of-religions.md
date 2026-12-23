@@ -6,12 +6,12 @@ date = 2026-07-14
 draft = false
 
 [extra]
-card_summary = "Определение раэлизма в каноне как атеистической «религии религий», рассмотренное рядом с пятьюдесятью годами научных исследований."
 translation_status = "ai_reviewed"
-translation_updated = "2026-11-29"
+translation_updated = "2026-12-24"
 source_updated = "2026-11-29"
 translation_stale = false
 translation_sync = 100
+card_summary = "Определение раэлизма в каноне как атеистической «религии религий», рассмотренное рядом с пятьюдесятью годами научных исследований."
 core_versions = { woh-claim-0020 = "0.1.0", woh-claim-0027 = "0.1.0" }
 core_claim_ids = ["woh-claim-0020", "woh-claim-0027"]
 claim_type = "inferred"

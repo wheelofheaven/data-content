@@ -7,7 +7,7 @@ draft = false
 
 [extra]
 translation_status = "ai_reviewed"
-translation_updated = "2026-11-29"
+translation_updated = "2026-12-24"
 source_updated = "2026-11-29"
 translation_stale = false
 translation_sync = 100
