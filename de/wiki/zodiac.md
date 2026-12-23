@@ -27,6 +27,22 @@ see_also = [
     { title = "Tauroktonie", path = "wiki/tauroctony", description = "Die mithräische Stiertötung, gelesen als Sternkarte des Stier-Zeitalters." }
 ]
 
+[[extra.references]]
+id = "hamlets-mill"
+note = "Santillana & von Dechend's foundational scholarly anchor for reading the zodiac's precessional content across cultures."
+
+[[extra.references]]
+id = "the-coming-of-the-gods"
+note = "Sendy's *L'Ère du Verseau* (1970) — Moses working through *religion zodiacale*, and the precessional reading of biblical content."
+
+[[extra.references]]
+id = "mazzaroth-rolleston"
+note = "Frances Rolleston's *Mazzaroth; or, The Constellations* (1862) — the principal nineteenth-century Gospel-in-the-Stars statement."
+
+[[extra.references]]
+id = "the-gospels-in-the-stars"
+note = "Joseph A. Seiss's *The Gospel in the Stars* (1882) — extends Rolleston's Gospel-in-the-Stars reading."
+
 [extra.infobox]
 rows = [
     ["type", "Das Band der Sternbilder entlang der Ekliptik; der Beobachtungsrahmen, der den präzessionalen Weltzeitaltern zugrunde liegt"],

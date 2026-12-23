@@ -28,6 +28,82 @@ see_also = [
     { title = "Apocalypse", path = "wiki/apocalypse", description = "L'âge de la révélation que sa mission de l'ère des Poissons avait pour charge de préparer." },
 ]
 
+[[extra.references]]
+id = "gospel-of-matthew"
+note = "Canonical Gospel; principal source for the infancy narrative, Sermon on the Mount, parables discourse, and Matthean passion."
+
+[[extra.references]]
+id = "gospel-of-luke-acts-of-the-apostles"
+note = "Lukan two-volume composition; principal source for the annunciation, infancy parallels, travel narrative, post-resurrection Emmaus material, ascension, and Pentecost."
+
+[[extra.references]]
+id = "gospel-of-john"
+note = "Johannine Gospel; principal source for the Logos prologue, the signs, and the distinctive high-Christological discourses."
+
+[[extra.references]]
+id = "acts-of-the-apostles"
+locator = "Acts 1:9–11; Acts 2:1–4"
+note = "Lukan second volume; ascension and Pentecost narratives."
+
+[[extra.references]]
+id = "the-book-which-tells-the-truth"
+locator = "Chapter 2 ('Truth')"
+note = "Foundational Raëlian source for the alliance-mediated conception of Jesus and the resurrection account."
+
+[[extra.references]]
+id = "extraterrestrials-took-me-to-their-planet"
+note = "Vorilhon's 1976 work; the Périgord visit and the meeting with the resurrected prophets on the Planet of the Eternals, including Jesus."
+
+[[extra.references]]
+id = "isaiah"
+locator = "Isaiah 11:1"
+note = "The 'branch' (*netzer*) prophecy invoked in some etymologies of *ha-Notzri*."
+
+[[extra.references]]
+id = "daniel"
+note = "Second Temple apocalyptic source background relevant to messianic and Son-of-Man expectation."
+
+[[extra.references]]
+id = "the-naked-bible"
+note = "Biglino and Cattaneo's strict-literal Hebrew Bible survey; methodological antecedent for the corpus's reading."
+
+[[extra.references]]
+id = "nicene-creed"
+note = "Council of Nicaea (325 CE) Christological formula central to the Trinitarian developments discussed in the entry."
+
+[[extra.references]]
+id = "sefaria"
+note = "Primary digital repository for the Talmudic *Yeshu* passages (b. Sanhedrin 43a; 107b; b. Sotah 47a; b. Gittin 56b–57a)."
+
+[[extra.references]]
+id = "the-qur-an"
+locator = "Q 3:42–47; Q 4:157–158; Q 5:110; Q 19:16–34"
+note = "Qur'anic passages on Maryam and *ʿĪsā ibn Maryam*, including the annunciation, miracles, and denial of the crucifixion as Christians understand it."
+
+[[extra.references]]
+id = "those-gods-who-made-heaven-and-earth"
+note = "Sendy's foundational extraterrestrial-creator framework, including the precessional reading of the Piscean-age inauguration."
+
+[[extra.references]]
+id = "the-bible-is-not-a-sacred-book"
+note = "Biglino's broader strict-translational project, methodological background for the corpus's reading of Gospel events as concrete."
+
+[[extra.references]]
+id = "escaping-from-eden"
+note = "Wallis's comparative-cuneiform extension of the Elohim reading into the broader Old Testament background."
+
+[[extra.references]]
+id = "hamlets-mill"
+note = "Santillana and von Dechend's argument that precessional-age signatures are preserved in doubled form across mythological transmission."
+
+[[extra.references]]
+id = "lets-welcome-the-extraterrestrials"
+note = "Vorilhon's 1979 work; the embassy project and the Aquarian-age framework that succeeds the Piscean Jesus mission."
+
+[[extra.references]]
+id = "intelligent-design-message-from-the-designers"
+note = "Collected Raëlian source material (the three Vorilhon texts) — the corpus's principal framework source for the Jesus operation."
+
 [extra.infobox]
 rows = [
     ["hebrew_name", "יֵשׁוּעַ"],

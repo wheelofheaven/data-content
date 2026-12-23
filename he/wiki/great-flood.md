@@ -79,6 +79,14 @@ id = "intelligent-design-message-from-the-designers"
 note = "המהדורה הקנונית המאוגדת של שלושת ספרי חומר־המקור הראליסטי, כולל חומר המבול."
 
 [[extra.references]]
+id = "lets-welcome-the-extraterrestrials"
+note = "Vorilhon (Raël, 1979), chapter 4: Marcel Terrusse, 'Raelism Through the Eyes of Science', §2 'A New Hypothesis for the History of Humanity' — the continental-breakup passage quoted in this entry (2005 English edition p. 331; 1979 French text at LWTE-4:34–41, whose residual-velocity sentences the English omits), the petroleum-ring citation (p. 330), and the upheaval and the survivors' return (p. 332). A signed contribution printed with the message, absent from the 2005 French combined edition."
+
+[[extra.references]]
+id = "nehring-giant-oil-fields-1978"
+note = "RAND R-2284-CIA (June 1978), prepared for the CIA — the study Terrusse's essay cites, as a 'Hudson Institute' study by 'Professor Nehring', for the petroleum ring. Its p. 39 and Fig. 3.1 describe the 'ring of oil' on a plate reconstruction for the end of the Triassic, 180 million years ago, and leave it unexplained; the ring is Nehring's, the burial-rim reading is Terrusse's."
+
+[[extra.references]]
 id = "sendy-ces-dieux"
 note = "סנדי (1969); הניסוח הצרפתי היסודי של קריאת הברית; התקדים המחקרי העיקרי."
 

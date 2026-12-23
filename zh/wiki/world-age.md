@@ -25,6 +25,46 @@ see_also = [
     { title = "碾磨诸纪元的磨坊", path = "articles/the-mill-that-grinds-the-ages", description = "从《哈姆雷特的磨坊》到 Mazzaroth，透过追踪它的祭祀符号来追溯世界时代序列。" },
 ]
 
+[[extra.references]]
+id = "hamlets-mill"
+note = "de Santillana and von Dechend's cross-cultural reconstruction of the precessional cycle as encoded in ancient myth and religious symbolism; the principal scholarly anchor for the corpus's precessional framework."
+
+[[extra.references]]
+id = "the-book-which-tells-the-truth"
+note = "Vorilhon's first Raëlian volume; source of the Aquarian-opening identification and the 1946 anchor for the new age."
+
+[[extra.references]]
+id = "extraterrestrials-took-me-to-their-planet"
+note = "Vorilhon's second Raëlian volume; further material on the Aquarian transition and the pattern of forty prophets."
+
+[[extra.references]]
+id = "intelligent-design-message-from-the-designers"
+note = "The collected English edition of the Raëlian source material; principal source for the Aquarian-age dating within the corpus chronology."
+
+[[extra.references]]
+id = "the-coming-of-the-gods"
+note = "Jean Sendy's *L'ère du Verseau* (1970) — his principal treatment of the Aquarian age, read alongside the Raëlian material."
+
+[[extra.references]]
+id = "theogony-and-works-and-days"
+note = "Hesiod's *Works and Days* (lines 109–201) — the five ages of man (golden, silver, bronze, heroic, iron) as a cycle of decline."
+
+[[extra.references]]
+id = "bhagavad-gita"
+note = "The principal canonical Hindu text for the *yuga* cycle, within which the present *kali yuga* falls."
+
+[[extra.references]]
+id = "avesta"
+note = "Zoroastrian sacred corpus; preserves the 12,000-year world-history cycle (four 3,000-year periods) that ends in *Frashokereti*."
+
+[[extra.references]]
+id = "popol-vuh"
+note = "Mayan creation narrative; the cyclical cosmology within which the Mesoamerican Long Count is set."
+
+[[extra.references]]
+id = "fingerprints-of-the-gods"
+note = "Hancock's principal articulation of the precessional-age idea within the 'lost civilization' tradition; a popular vehicle for the claim of pre-Hipparchian precessional awareness."
+
 [extra.infobox]
 rows = [
     ["type", "岁差时代——大年的十二分之一；文集用作其纪年骨架的约 2,160 年单位"],

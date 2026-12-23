@@ -24,6 +24,62 @@ see_also = [
     { title = "Предтечи", path = "wiki/forerunners", description = "Более ранние авторы, предвосхитившие гипотезу до её популяризации в XX веке." },
 ]
 
+[[extra.references]]
+id = "those-gods-who-made-heaven-and-earth"
+note = "Jean Sendy's *Ces dieux qui firent le ciel et la terre* (1969) — principal pre-Vorilhon textual reading of the Hebrew Bible's *Elohim* as a physical extraterrestrial civilization."
+
+[[extra.references]]
+id = "the-coming-of-the-gods"
+note = "Sendy's *L'Ère du Verseau* (1970) — Aquarian-age framing adopted by the corpus as a principal Sendy source-text."
+
+[[extra.references]]
+id = "hamlets-mill"
+note = "Santillana and von Dechend (1969) — precessional-framework analysis adopted by the corpus as the structural organizing principle for the alliance's work on Earth."
+
+[[extra.references]]
+id = "fingerprints-of-the-gods"
+note = "Graham Hancock (1995) — principal contemporary alternative-archaeology engagement intersecting the Ancient Astronaut tradition."
+
+[[extra.references]]
+id = "intelligent-design-message-from-the-designers"
+note = "Consolidated Vorilhon/Raël material (2005) — primary corpus source-textual basis grounding the framework's adopted reading."
+
+[[extra.references]]
+id = "the-book-which-tells-the-truth"
+note = "Vorilhon (Raël), *Le Livre qui dit la vérité* (1974) — the inaugural 1973 Puy-de-Lassolas contact."
+
+[[extra.references]]
+id = "extraterrestrials-took-me-to-their-planet"
+note = "Vorilhon (Raël) (1975/1976) — the Périgord visit and the home-planet exposition."
+
+[[extra.references]]
+id = "lets-welcome-the-extraterrestrials"
+note = "Vorilhon (Raël), *Accueillir les Extra-Terrestres* (1979) — the embassy project and the Aquarian transition."
+
+[[extra.references]]
+id = "the-bible-is-not-a-sacred-book"
+note = "Mauro Biglino's strict-literal Hebrew Bible series (2010– / 2011 Italian) — contemporary textual-philological engagement methodologically closer to corpus discipline than broader popularizers."
+
+[[extra.references]]
+id = "the-naked-bible"
+note = "Biglino and Cattaneo (2022) — strict-literal Hebrew Bible survey extending the Biglino method."
+
+[[extra.references]]
+id = "escaping-from-eden"
+note = "Paul Anthony Wallis (2020) — contemporary engagement reading the Hebrew Bible's plural *Elohim* as the Sumerian Sky People."
+
+[[extra.references]]
+id = "the-scars-of-eden"
+note = "Wallis (2021) — continuation of the *Escaping from Eden* engagement; cross-cultural Hebrew Bible corruption thesis."
+
+[[extra.references]]
+id = "echoes-of-eden"
+note = "Wallis (2021) — further extension of the comparative cuneiform-Hebrew reading."
+
+[[extra.references]]
+id = "ancient-apocalypse"
+note = "Graham Hancock's 2022 Netflix series — contemporary popular alternative-archaeology engagement intersecting the Ancient Astronaut tradition."
+
 [extra.infobox]
 rows = [
     ["type", "Интерпретативная традиция / методологическая категория, предполагающая инопланетное влияние на доисторическое и древнее развитие человечества"],

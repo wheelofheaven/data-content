@@ -27,6 +27,22 @@ see_also = [
     { title = "타우록토니", path = "wiki/tauroctony", description = "황소자리 시대의 성도(星圖)로 읽히는 미트라교의 황소 살해 도상." },
 ]
 
+[[extra.references]]
+id = "hamlets-mill"
+note = "Santillana & von Dechend's foundational scholarly anchor for reading the zodiac's precessional content across cultures."
+
+[[extra.references]]
+id = "the-coming-of-the-gods"
+note = "Sendy's *L'Ère du Verseau* (1970) — Moses working through *religion zodiacale*, and the precessional reading of biblical content."
+
+[[extra.references]]
+id = "mazzaroth-rolleston"
+note = "Frances Rolleston's *Mazzaroth; or, The Constellations* (1862) — the principal nineteenth-century Gospel-in-the-Stars statement."
+
+[[extra.references]]
+id = "the-gospels-in-the-stars"
+note = "Joseph A. Seiss's *The Gospel in the Stars* (1882) — extends Rolleston's Gospel-in-the-Stars reading."
+
 [extra.infobox]
 rows = [
     ["type", "황도를 따라 놓인 별자리의 띠. 세차 세계 시대의 바탕이 되는 관측 틀"],

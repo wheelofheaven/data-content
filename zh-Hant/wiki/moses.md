@@ -29,6 +29,29 @@ see_also = [
     { title = "先知與宗教清單", path = "wiki/list-of-prophets-and-religions", description = "文集用以定位摩西的更廣泛使者序列。" },
 ]
 
+[[extra.references]]
+id = "exodus"
+locator = "Exodus 1:8; 2:10; 3:1–4:17; 12:37; 13:21–22; 14:19–21; 16; 17:1–7; 19; 20:1–17; 24:18; 25:9–40; 31:3; 34:28–35"
+note = "Primary Pentateuchal source for the Moses biography — birth, burning bush, Exodus, Sinai theophany, Tabernacle and Ark specifications, face-shining phenomenon."
+
+[[extra.references]]
+id = "numbers"
+locator = "Numbers 9:15–23; 13–14; 16; 20:1–29; 21:4–9"
+note = "The wilderness period — pillar guidance, the twelve spies, Korah, the bronze serpent, the deaths of Miriam and Aaron."
+
+[[extra.references]]
+id = "deuteronomy"
+locator = "Deuteronomy 34:5–10"
+note = "The death on Mount Nebo and the unmarked burial by YHWH."
+
+[[extra.references]]
+id = "the-book-which-tells-the-truth"
+note = "Vorilhon's first Raëlian work (1974); chapter 3, 'Watching Over the Chosen People,' is the foundational framework treatment of the Mosaic period, including the burning-bush-as-rocket and Sinai-as-flying-vessel readings."
+
+[[extra.references]]
+id = "extraterrestrials-took-me-to-their-planet"
+note = "Vorilhon's second Raëlian work (1976); the Périgord journey and the Council of the Eternals meeting at which Moses, Jesus, Muhammad, the Buddha and other prior prophets are reported present."
+
 [extra.infobox]
 rows = [
     ["type", "希伯來先知、立法者與拯救者"],

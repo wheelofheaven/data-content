@@ -31,6 +31,29 @@ see_also = [
     { title = "Шесть утр, шесть лет", path = "articles/six-mornings-six-years", description = "Его три книги, прочитанные как одна серийная диктовка, и система раскрытия, которая ими управляет." },
 ]
 
+[[extra.references]]
+id = "the-book-which-tells-the-truth"
+locator = "Chapter 1 (The Encounter); six-day Puy-de-Lassolas teaching"
+note = "Vorilhon's first Raëlian volume (1974), recording the December 13, 1973 first contact and the inaugural body of teaching."
+
+[[extra.references]]
+id = "extraterrestrials-took-me-to-their-planet"
+locator = "My Life Until the First Encounter; Roc Plat second contact"
+note = "Vorilhon's second Raëlian volume (1976), recording the October 7, 1975 contact, the visit to the Planet of the Eternals, the seven new commandments, and the principal pre-1973 autobiographical material."
+
+[[extra.references]]
+id = "lets-welcome-the-extraterrestrials"
+note = "Vorilhon's third Raëlian volume (1979), publishing the biological-parentage disclosure withheld three years."
+
+[[extra.references]]
+id = "intelligent-design-message-from-the-designers"
+locator = "Foreword; preface; consolidated edition (2005)"
+note = "English-language consolidated edition of the principal three Raëlian volumes plus extensive additional material; principal contemporary English-language access point."
+
+[[extra.references]]
+id = "rael-dot-org"
+note = "Official International Raëlian Movement website; institutional record of post-1979 telepathic messages, including the December 13, 1997 embassy-relocation authorization."
+
 [extra.infobox]
 rows = [
     ["type", "Пророк Эпохи Водолея; основатель Международного раэлианского движения; по определению корпуса — последний в кумулятивной пророческой традиции"],

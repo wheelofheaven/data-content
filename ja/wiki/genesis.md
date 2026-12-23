@@ -25,6 +25,72 @@ see_also = [
     { title = "ヘブライ語聖書", path = "wiki/hebrew-bible", description = "創世記がその冒頭をなす、より広い聖典のコーパス。" },
 ]
 
+[[extra.references]]
+id = "genesis"
+locator = "Genesis 1:1–2:3; Genesis 2:4–25; Genesis 3; Genesis 6:1–4; Genesis 6:5–9:17; Genesis 11:1–9; Genesis 12"
+note = "Primary Hebrew text — the seven *yamim*, the two creation accounts, the *benei ha-Elohim* and Flood, Babel, and the Abrahamic call."
+
+[[extra.references]]
+id = "the-book-which-tells-the-truth"
+locator = "Chapter 2, 'Truth'"
+note = "Raëlian source material's first-person account identifying each *yom* of Genesis 1 with a specific period of the Elohim's work on Earth."
+
+[[extra.references]]
+id = "those-gods-who-made-heaven-and-earth"
+note = "Jean Sendy's foundational reading of Genesis as a record of physically embodied beings; companion to *La Lune, clé de la Bible* (1968)."
+
+[[extra.references]]
+id = "the-coming-of-the-gods"
+note = "Sendy's *L'Ère du Verseau* (1970) — the broader framework of his Genesis reading and the precessional context."
+
+[[extra.references]]
+id = "the-bible-is-not-a-sacred-book"
+note = "Mauro Biglino's strict-literal Hebrew translation method applied to Genesis."
+
+[[extra.references]]
+id = "the-naked-bible"
+note = "Biglino & Cattaneo's 2022 strict-literal survey extending the method to a broader Hebrew Bible context."
+
+[[extra.references]]
+id = "escaping-from-eden"
+note = "Paul Anthony Wallis's comparative reading of the *Elohim* as the *Powerful Ones*."
+
+[[extra.references]]
+id = "the-scars-of-eden"
+note = "Wallis (2021), extending the Eden reading with further cross-cultural comparative material."
+
+[[extra.references]]
+id = "echoes-of-eden"
+note = "Wallis (2021), comparative ancient-tradition material developing the broader argument."
+
+[[extra.references]]
+id = "a-gentlemans-joyous-esotericism"
+note = "Stefano Bigliardi's academic engagement with Sendy's reading of the Bible."
+
+[[extra.references]]
+id = "enuma-elish"
+note = "Babylonian creation epic; parallel watery beginnings (Tiāmat / *təhôm*) and post-combat world-establishment."
+
+[[extra.references]]
+id = "atrahasis"
+note = "Early second-millennium BCE Mesopotamian account of human creation, proliferation, and flood paralleling Genesis 6–9."
+
+[[extra.references]]
+id = "epic-of-gilgamesh"
+note = "Standard Babylonian version, tablet XI; flood narrative with dove-raven sequence paralleling Genesis 8:6–12."
+
+[[extra.references]]
+id = "the-chaldean-account-of-genesis"
+note = "George Smith's nineteenth-century recovery of cuneiform creation and flood material that first established the Genesis-Mesopotamia textual relationship."
+
+[[extra.references]]
+id = "the-eridu-genesis"
+note = "Sumerian creation-and-flood composition; an older Mesopotamian antecedent for the Genesis primeval material."
+
+[[extra.references]]
+id = "sefaria"
+note = "Digital reference for the Masoretic Hebrew text, classical rabbinic commentaries (Rashi, Ibn Ezra, Ramban), Targumic versions, and midrashic literature."
+
 [extra.infobox]
 rows = [
     ["hebrew_title", "בְּרֵאשִׁית"],

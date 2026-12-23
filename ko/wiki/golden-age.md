@@ -29,6 +29,61 @@ see_also = [
     { title = "희년과 기계", path = "articles/the-jubilee-and-the-machine", description = "한 세기 반에 걸친 토지·화폐·자동화 개혁가들과 나란히 읽은 탈희소성 프로그램." },
 ]
 
+[[extra.references]]
+id = "extraterrestrials-took-me-to-their-planet"
+note = "Vorilhon's *Extra-Terrestrials Took Me to Their Planet* (1975) — principal source-textual location of the Buddhism section's 'golden age of civilization' articulation, the soteriological dual-path passage, the Society and Government / Geniocracy articulation, and the 'golden age of interplanetary civilization' framing."
+
+[[extra.references]]
+id = "intelligent-design-message-from-the-designers"
+note = "*Message from the Designers* — the consolidated English-language edition collecting the principal Vorilhon source material in which the Golden Age content is articulated."
+
+[[extra.references]]
+id = "the-book-which-tells-the-truth"
+note = "Vorilhon's *Le Livre qui dit la vérité* / *The Book Which Tells the Truth* (1974), the foundational Raëlian source preceding the *Extra-Terrestrials* volume in which the Golden Age content is principally articulated."
+
+[[extra.references]]
+id = "lets-welcome-the-extraterrestrials"
+note = "Vorilhon's *Accueillir les Extra-Terrestres* / *Let's Welcome the Extraterrestrials* (1979), addressing the embassy project and the Aquarian-age transition framework within which Golden Age realization is positioned."
+
+[[extra.references]]
+id = "theogony-and-works-and-days"
+locator = "Works and Days, lines 109–201"
+note = "Hesiod's principal articulation of the five descending ages of humanity (χρύσεον γένος / Golden race) — the originary Western articulation of 'Golden Age' terminology."
+
+[[extra.references]]
+id = "isaiah"
+locator = "Isaiah 35:5–6"
+note = "Hebrew Bible messianic-restoration passage ('the eyes of the blind shall be opened, and the ears of the deaf shall be unstopped') echoed in Vorilhon's Buddhism-section Golden Age articulation."
+
+[[extra.references]]
+id = "bhagavad-gita"
+note = "Principal Hindu textual engagement with the yuga cycle (Satya / Treta / Dvapara / Kali) — the closest cross-cultural structural parallel to the corpus Golden Age framework."
+
+[[extra.references]]
+id = "revelation"
+locator = "Revelation 20"
+note = "Principal New Testament textual basis for the Christian Millennialist thousand-year-reign eschatological framework engaged in the comparative section."
+
+[[extra.references]]
+id = "prose-edda"
+note = "Snorri Sturluson's *Prose Edda* (c. 1220 CE) — principal Norse source articulating Ragnarök and the post-Ragnarök regeneration of the world by Líf and Lífþrasir."
+
+[[extra.references]]
+id = "avesta"
+note = "Principal Zoroastrian textual corpus, the source basis for the Frashokereti renewal framework engaged in the comparative section."
+
+[[extra.references]]
+id = "the-qur-an"
+note = "Principal Islamic textual source standing behind the Mahdi (al-Mahdī) eschatological tradition engaged in the comparative section."
+
+[[extra.references]]
+id = "the-techno-optimist-manifesto"
+note = "Marc Andreessen, *The Techno-Optimist Manifesto* (October 2023) — principal contemporary articulation of the techno-optimistic engagement aligned with Golden Age content."
+
+[[extra.references]]
+id = "cyberparadism-manifesto"
+note = "Contemporary aesthetic-cultural articulation aligned with Golden Age content — the cultural production in which an Aquarian-age recognition of the Golden Age surfaces without explicit framework engagement."
+
 [extra.infobox]
 rows = [
     ["type", "종말론적·우주론적 개념. 인류가 물병자리 시대의 문턱을 성공적으로 헤쳐 나갈 경우 가능해지는 삶의 형태"],

@@ -27,6 +27,64 @@ see_also = [
     { title = "一神教は誤った問いである", path = "articles/monotheism-is-the-wrong-question", description = "聖書の「唯一の神」の背後にある複数性として読まれる神々の評議会。集会全体を代弁する代表者。" },
 ]
 
+[[extra.references]]
+id = "extraterrestrials-took-me-to-their-planet"
+locator = "'Meeting the Ancient Prophets'"
+note = "Principal Raëlian source-material passage establishing the 700-member Council, Yahweh's presidency, and the Planet of the Eternals."
+
+[[extra.references]]
+id = "the-book-which-tells-the-truth"
+note = "Foundational Raëlian source for Yahweh's 25,000-year continuous existence and the cloning-and-memory-transfer technology."
+
+[[extra.references]]
+id = "tanakh"
+locator = "Psalm 82; 1 Kings 22:19–23; Job 1–2; Daniel 7:9–14; Isaiah 6:1–8; Isaiah 14:13; Genesis 1:26"
+note = "Hebrew Bible divine-council passages preserving the framework's reading of the Council."
+
+[[extra.references]]
+id = "those-gods-who-made-heaven-and-earth"
+note = "Jean Sendy's philological-historiographic reading of the Hebrew Bible's divine-council material as referring to actual political bodies of advanced biological beings."
+
+[[extra.references]]
+id = "a-gentlemans-joyous-esotericism"
+note = "Bigliardi's academic engagement with Sendy's reading of the Bible."
+
+[[extra.references]]
+id = "the-bible-is-not-a-sacred-book"
+note = "Mauro Biglino's strict-literal reading of the Hebrew divine-council material."
+
+[[extra.references]]
+id = "the-naked-bible"
+note = "Biglino & Cattaneo's 2022 strict-literal Hebrew Bible survey."
+
+[[extra.references]]
+id = "escaping-from-eden"
+note = "Paul Anthony Wallis's comparative reading of the Hebrew Bible's Elohim as the Sumerian Sky People."
+
+[[extra.references]]
+id = "the-scars-of-eden"
+note = "Wallis's 2021 follow-up developing the divine-council material as preserving accurate operational content."
+
+[[extra.references]]
+id = "echoes-of-eden"
+note = "Wallis's 2021 work extending the comparative-cuneiform reading."
+
+[[extra.references]]
+id = "1-enoch-the-book-of-the-watchers"
+note = "Preserves substantial divine-council material in the Watchers narrative."
+
+[[extra.references]]
+id = "enuma-elish"
+note = "Mesopotamian divine-assembly material parallel to the Council."
+
+[[extra.references]]
+id = "atrahasis"
+note = "Mesopotamian flood epic preserving divine-council deliberation about the human creation."
+
+[[extra.references]]
+id = "theogony-and-works-and-days"
+note = "Hesiod's account of the Hellenic Olympian council."
+
 [extra.infobox]
 rows = [
     ["hebrew_designations", "עֲדַת אֵל(ʿadat ʾēl、「エルの集会」)、סוֹד יְהוָה(sod Yhwh、「ヤハウェの評議会」)、בְּנֵי הָאֱלֹהִים(benei ha-Elohim、「エロヒムの子ら」)"],
