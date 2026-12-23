@@ -22,6 +22,7 @@ see_also = [
     { title = "라엘", path = "wiki/rael", description = "이 교리의 수신자이자 세계 천재정치 운동의 창설자." },
     { title = "설계자들로부터의 메시지", path = "wiki/message-from-the-designers", description = "교리의 본래 표명을 기록한 통합 원천 텍스트." },
     { title = "라엘리즘", path = "wiki/raelism", description = "천재정치가 그 안에서 기초적 정치 교리로 기능하는 운동." },
+    { title = "희년과 기계", path = "articles/the-jubilee-and-the-machine", description = "지능을 조건으로 하는 참정권을 탈희소성 개혁가들과 나란히 읽고, 그에 대한 주류의 반론을 온전한 강도로 제시한 글." },
 ]
 
 [extra.infobox]

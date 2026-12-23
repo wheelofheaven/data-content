@@ -40,6 +40,7 @@ see_also = [
     { title = "Wheel of Heaven", path = "wiki/wheel-of-heaven", description = "사이버파라디즘적인 동맹 문명의 실재로 읽히는 프레임워크." },
     { title = "라엘", path = "wiki/rael", description = "영원자들의 행성에 관한 기록의 원천인 클로드 보릴롱." },
     { title = "대사관", path = "wiki/embassy", description = "실현을 여는 귀환을 준비하는 라엘리안 프로젝트." },
+    { title = "희년과 기계", path = "articles/the-jubilee-and-the-machine", description = "레위기에서 『테크노 낙관주의 선언』에 이르는 탈희소성의 계열과, 그 가운데 코퍼스에 가까운 끝에 놓인 사이버파라디즘." },
 ]
 
 footnotes = [
@@ -374,6 +375,8 @@ Personal Aesthetics Wiki는 사이버파라디즘을 그 하위 범주로 분류
 대중 영화로 가져갑니다. 프레임워크는 이것들을 독립적으로 도달한, 하나의 가능성에 대한
 수렴하는 인식으로 읽습니다. 프레임워크 고유의 주장은 그것이 널리 공유하는 풍요가 아니라,
 그 기억이 어디에서 오는지에 대한 설명입니다.
+
+해설 [희년과 기계](../../articles/the-jubilee-and-the-machine/)는 사이버파라디즘을 게젤과 프레스코에서 동료 생산과 앤드리슨에 이르는 더 긴 탈희소성 계열 가운데 코퍼스에 가까운 끝으로 읽으며, 오픈소스 협업이 이미 산업적 규모로 작동하고 있는 유일한 표징이라는 점을 짚습니다.
 
 ## 비판적 관점
 

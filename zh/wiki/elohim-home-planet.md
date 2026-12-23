@@ -27,6 +27,7 @@ see_also = [
     { title = "宇宙链", path = "wiki/cosmic-chain", description = "母星作为其中一环的嵌套造物主—受造者世系。" },
     { title = "先驱者", path = "wiki/forerunners", description = "在母星之前播种耶洛因世系的先前文明。" },
     { title = "六个清晨，六年", path = "articles/six-mornings-six-years", description = "从行程中确证 1975 年的旅程从未抵达这个世界。" },
+    { title = "禧年与机器", path = "articles/the-jubilee-and-the-machine", description = "将没有货币的母星与永恒者的星球，读作地球上的纲领所效仿的现实范本。" },
 ]
 
 [extra.infobox]

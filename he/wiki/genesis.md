@@ -17,6 +17,7 @@ editorial_pass = "2026-05"
 entry_type = "text"
 alternative_names = ["Bereshit", "B'reshit", "הספר הראשון של משה"]
 see_also = [
+    { title = "בראשית בארבע עדשות", path = "library/genesis-woh/lenses", description = "קריאה בבראשית פסוק אחר פסוק: המקור העברי, תרגום מילולי, קריאה מפוענחת והמשמעות בלשון פשוטה." },
     { title = "ארגז הכלים של הבריאה", path = "wiki/genesis-toolbox", description = "ליקוט הקורפוס של המדע והטכנולוגיה שסיפור הבריאה מתאר בפעולה." },
     { title = "אלוהים", path = "wiki/elohim", description = "היוצרים הרבים שאת מעשיהם מספר הפרק הראשון." },
     { title = "עדן", path = "wiki/eden", description = "הגן שבו הושמו בני האדם הראשונים בבראשית ב–ג." },

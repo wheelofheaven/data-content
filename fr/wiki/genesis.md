@@ -15,6 +15,7 @@ editorial_pass = "2026-05"
 entry_type = "text"
 alternative_names = ["Bereshit", "B'reshit", "Premier livre de Moïse"]
 see_also = [
+    { title = "La Genèse en quatre lectures", path = "library/genesis-woh/lenses", description = "La Genèse verset par verset : l'hébreu, une traduction littérale, une lecture décodée et le sens en langage simple." },
     { title = "Boîte à outils de la Genèse", path = "wiki/genesis-toolbox", description = "L'assemblage par le corpus de la science et de la technologie que le récit de la création décrit en action." },
     { title = "Élohim", path = "wiki/elohim", description = "Les créateurs pluriels dont le premier chapitre raconte l'œuvre." },
     { title = "Éden", path = "wiki/eden", description = "Le jardin où les premiers humains furent placés en Genèse 2–3." },

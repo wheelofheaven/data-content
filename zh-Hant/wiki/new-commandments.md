@@ -22,6 +22,7 @@ see_also = [
     { title = "黃金時代", path = "wiki/golden-age", description = "綱領全面實施所要產生的生活形態。" },
     { title = "大使館", path = "wiki/embassy", description = "在原始〈你的使命〉一節中特別列出的建造要求。" },
     { title = "啟示", path = "wiki/apocalypse", description = "開啟這些指示所導向之時代的門檻時刻。" },
+    { title = "禧年與機器", path = "articles/the-jubilee-and-the-machine", description = "將財產與自動化的誡命，與一個半世紀以來的土地、貨幣和自動化改革者並置閱讀。" },
 ]
 
 [extra.infobox]

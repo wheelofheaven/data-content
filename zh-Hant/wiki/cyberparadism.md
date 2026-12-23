@@ -40,6 +40,7 @@ see_also = [
     { title = "Wheel of Heaven", path = "wiki/wheel-of-heaven", description = "被讀為賽博樂園主義式聯盟—文明現實的框架。" },
     { title = "雷爾", path = "wiki/rael", description = "克洛德·沃里隆,永恆者行星記述的來源。" },
     { title = "大使館", path = "wiki/embassy", description = "為開啟實現之回歸作準備的雷爾運動計畫。" },
+    { title = "禧年與機器", path = "articles/the-jubilee-and-the-machine", description = "從利未記到《科技樂觀主義宣言》的後稀缺家族，賽博樂園主義位於其中最接近文集的一端。" },
 ]
 
 footnotes = [
@@ -223,6 +224,8 @@ note = "沃里隆對永恆者行星的接觸記述,被讀為成熟的、宇宙�
 賽博樂園主義的核心——自動化即解放、匱乏的終結、科技與自然的和解——在當代思想中廣泛出現,其相似之處接近到值得點名,儘管每一個世俗版本為此願景所奠定的基礎,都與框架不同,也彼此不同。
 
 最接近的政治手足是**全自動豪華共產主義**(亞倫·巴斯塔尼,2019),它同樣將極致的自動化視為豐裕社會的基礎設施;**數位豐裕**與全民基本收入的論述也部分匯合,但保留了貨幣與市場,而賽博樂園主義更完整的願景則讓它們消失。**技術樂觀主義**及其**加速主義**潮流——安德森的宣言、e/acc 運動、迪亞曼迪斯與科特勒的豐裕論著——共享這種技術自信,卻將其推向成長本身,而非推向生態整合,賽博樂園主義正是在這裡與它們分道揚鑣。在小說中,這一願景更為古老,也往往更為完整:無貨幣的《星際爭霸戰》聯邦、{{ <cite id="star-trek-tng" text="[14]" title="Star Trek: The Next Generation, 1987–1994" /> }}伊恩·M·班克斯的後稀缺「文化」,{{ <cite id="banks-culture-series" text="[10]" title="Banks, The Culture series, 1987–2012" /> }}以及娥蘇拉·勒瑰恩的合作社會阿納雷斯,{{ <cite id="le-guin-dispossessed" text="[11]" title="Le Guin, The Dispossessed, 1974" /> }}各自呈現了它的成熟版本,正如湯瑪斯·摩爾的《烏托邦》(1516){{ <cite id="mores-utopia" text="[13]" title="More, Utopia, 1516" /> }}在整個傳統的開端所做的那樣。宮崎駿的電影——《風之谷》、{{ <cite id="miyazaki-nausicaa" text="[15]" title="Miyazaki, Nausicaä of the Valley of the Wind, 1984" /> }}《天空之城》、{{ <cite id="miyazaki-castle-in-the-sky" text="[16]" title="Miyazaki, Castle in the Sky, 1986" /> }}《魔法公主》{{ <cite id="miyazaki-princess-mononoke" text="[17]" title="Miyazaki, Princess Mononoke, 1997" /> }}——以及皮克斯的《瓦力》{{ <cite id="wall-e" text="[18]" title="WALL-E, Pixar, 2008" /> }}與布萊德·博德的《明日世界》,{{ <cite id="tomorrowland-film" text="[19]" title="Tomorrowland, 2015" /> }}將科技與復原之自然的同一種和解帶入了大眾電影。框架將這些讀為對同一種可能性的匯聚性認知,是各自獨立抵達的;它自身獨特的主張不在於豐裕——這一點它與許多人共享——而在於對這段記憶從何而來的說明。
+
+解說[《禧年與機器》](../../articles/the-jubilee-and-the-machine/)把賽博樂園主義讀作一個更悠長的後稀缺家族中最接近文集的一端——這個家族從格塞爾和弗雷斯科延伸到同儕生產與安德森——並指出,開放原始碼協作是唯一一個已在工業規模上運作的標誌。
 
 ## 批判觀點
 

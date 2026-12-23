@@ -22,6 +22,7 @@ see_also = [
     { title = "황금시대", path = "wiki/golden-age", description = "프로그램의 온전한 실행이 만들어 내도록 의도된 삶의 형태." },
     { title = "대사관", path = "wiki/embassy", description = "원래의 '당신의 사명' 단락에서 따로 제시된 건설 요구 사항." },
     { title = "묵시록", path = "wiki/apocalypse", description = "이 지침들이 지향하는 시대를 여는 문턱의 순간." },
+    { title = "희년과 기계", path = "articles/the-jubilee-and-the-machine", description = "재산과 자동화의 계명을 한 세기 반에 걸친 토지·화폐·자동화 개혁가들과 나란히 읽은 글." },
 ]
 
 [extra.infobox]

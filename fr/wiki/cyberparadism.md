@@ -40,6 +40,7 @@ see_also = [
     { title = "Wheel of Heaven", path = "wiki/wheel-of-heaven", description = "Le cadre lu comme la réalité d'une civilisation de l'alliance cyberparadiste." },
     { title = "Raël", path = "wiki/rael", description = "Claude Vorilhon, source du récit de la Planète des Éternels." },
     { title = "Ambassade", path = "wiki/embassy", description = "Le projet raëlien qui prépare le retour ouvrant la réalisation." },
+    { title = "Le Jubilé et la machine", path = "articles/the-jubilee-and-the-machine", description = "La famille de la post-rareté, du Lévitique au Techno-Optimist Manifesto, avec le cyberparadisme à son extrémité la plus proche du corpus." },
 ]
 
 footnotes = [
@@ -403,6 +404,8 @@ technologie et de la nature restaurée dans le cinéma populaire. Le cadre les l
 comme des reconnaissances convergentes d'une même possibilité, atteintes
 indépendamment ; sa thèse distinctive n'est pas l'abondance, qu'il partage
 largement, mais l'explication de l'origine de sa mémoire.
+
+L'Explicatif [Le Jubilé et la machine](../../articles/the-jubilee-and-the-machine/) lit le cyberparadisme, au sein d'une famille plus longue de la post-rareté qui va de Gesell et Fresco à la production par les pairs et à Andreessen, comme l'extrémité la plus proche du corpus, et relève que la collaboration open source est le seul Signe qui opère déjà à l'échelle industrielle.
 
 ## Perspectives critiques
 

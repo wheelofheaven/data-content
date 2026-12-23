@@ -27,6 +27,7 @@ see_also = [
     { title = "Chaîne cosmique", path = "wiki/cosmic-chain", description = "La lignée emboîtée de créateurs et de créés dont la planète d'origine est un maillon." },
     { title = "Précurseurs", path = "wiki/forerunners", description = "La civilisation antérieure qui ensemença la lignée des Élohim, avant la planète d'origine." },
     { title = "Six matins, six ans", path = "articles/six-mornings-six-years", description = "Établit, à partir de l'itinéraire, que le voyage de 1975 n'atteint jamais ce monde." },
+    { title = "Le Jubilé et la machine", path = "articles/the-jubilee-and-the-machine", description = "La planète d'origine sans argent et la planète des Éternels lues comme le modèle en fonctionnement que copie le programme terrestre." },
 ]
 
 [extra.infobox]

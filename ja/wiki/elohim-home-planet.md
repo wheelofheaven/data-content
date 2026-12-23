@@ -27,6 +27,7 @@ see_also = [
     { title = "宇宙の連鎖", path = "wiki/cosmic-chain", description = "母惑星がその一つの環をなす、創造者と被造物の入れ子状の系譜。" },
     { title = "先駆者たち", path = "wiki/forerunners", description = "母星に先立つエロヒムの系統に種をまいた、それ以前の文明。" },
     { title = "六つの朝、六つの年", path = "articles/six-mornings-six-years", description = "旅程から、1975年の旅がこの世界には到達していないことを立証する。" },
+    { title = "ヨベルと機械", path = "articles/the-jubilee-and-the-machine", description = "貨幣のない母星と永遠者の惑星を、地上の計画が写し取る実働の手本として読む。" },
 ]
 
 [extra.infobox]

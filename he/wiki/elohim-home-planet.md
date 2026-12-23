@@ -28,6 +28,7 @@ see_also = [
     { title = "השרשרת הקוסמית", path = "wiki/cosmic-chain", description = "שושלת היוצרים והנבראים המקוננת, שכוכב הבית הוא חוליה אחת בה." },
     { title = "מבשרים", path = "wiki/forerunners", description = "הציוויליזציה הקודמת שזרעה את שושלת האלוהים, הקודמת לכוכב הבית." },
     { title = "שישה בקרים, שש שנים", path = "articles/six-mornings-six-years", description = "מוכיח מתוך מסלול המסע שהמסע של 1975 אינו מגיע לעולם זה כלל." },
+    { title = "היובל והמכונה", path = "articles/the-jubilee-and-the-machine", description = "כוכב הבית חסר הכסף וכוכב הנצחיים הנקראים כמודל הפועל שהתוכנית הארצית מעתיקה." },
 ]
 
 [extra.infobox]

@@ -26,7 +26,8 @@ see_also = [
     { title = "Kabbala", path = "wiki/kabbalah", description = "Die Tradition, aus der die Entfernungsangaben in Parasangen für die Heimatwelt stammen." },
     { title = "Kosmische Kette", path = "wiki/cosmic-chain", description = "Die verschachtelte Linie von Schöpfern und Geschaffenen, in der der Heimatplanet ein Glied ist." },
     { title = "Vorläufer", path = "wiki/forerunners", description = "Die frühere Zivilisation, die die Linie der Elohim vor der Heimatwelt gesät hat." },
-    { title = "Sechs Morgen, sechs Jahre", path = "articles/six-mornings-six-years", description = "Belegt anhand der Reiseroute, dass die Reise von 1975 diese Welt nie erreicht." }
+    { title = "Sechs Morgen, sechs Jahre", path = "articles/six-mornings-six-years", description = "Belegt anhand der Reiseroute, dass die Reise von 1975 diese Welt nie erreicht." },
+    { title = "Das Jubeljahr und die Maschine", path = "articles/the-jubilee-and-the-machine", description = "Die geldlose Heimatwelt und der Planet der Ewigen, gelesen als das funktionierende Vorbild, dem das irdische Programm folgt." },
 ]
 
 [extra.infobox]

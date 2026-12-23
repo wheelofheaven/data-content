@@ -23,6 +23,7 @@ see_also = [
     { title = "ראל", path = "wiki/rael", description = "מקבל התורה ומייסד התנועה לגניוקרטיה עולמית." },
     { title = "מסר מהמתכננים", path = "wiki/message-from-the-designers", description = "טקסט המקור המקובץ המתעד את הניסוח המקורי של התורה." },
     { title = "ראליזם", path = "wiki/raelism", description = "התנועה שבתוכה הגניוקרטיה מתפקדת כתורה פוליטית יסודית." },
+    { title = "היובל והמכונה", path = "articles/the-jubilee-and-the-machine", description = "זכות הבחירה המותנית באינטליגנציה הנקראת לצד הרפורמטורים של הפוסט-מחסור, עם ההתנגדות המקובלת לה במלוא עוצמתה." },
 ]
 
 [extra.infobox]

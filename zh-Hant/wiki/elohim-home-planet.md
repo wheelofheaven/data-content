@@ -27,6 +27,7 @@ see_also = [
     { title = "宇宙鏈", path = "wiki/cosmic-chain", description = "母星作為其中一環的巢狀創造者—受造者譜系。" },
     { title = "先驅者", path = "wiki/forerunners", description = "在母星之前播種耶洛因譜系的先前文明。" },
     { title = "六個早晨，六年", path = "articles/six-mornings-six-years", description = "依行程確立 1975 年的旅程從未抵達這個世界。" },
+    { title = "禧年與機器", path = "articles/the-jubilee-and-the-machine", description = "將沒有貨幣的母星與永恆者的星球，讀作地球上的綱領所效法的現實範本。" },
 ]
 
 [extra.infobox]

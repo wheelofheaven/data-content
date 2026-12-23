@@ -27,6 +27,7 @@ see_also = [
     { title = "Cadena cósmica", path = "wiki/cosmic-chain", description = "El linaje anidado de creadores y creados en el que el planeta de origen es un eslabón." },
     { title = "Precursores", path = "wiki/forerunners", description = "La civilización anterior que sembró la línea de los Elohim, previa al mundo de origen." },
     { title = "Seis mañanas, seis años", path = "articles/six-mornings-six-years", description = "Establece a partir del itinerario que el viaje de 1975 nunca llega a este mundo." },
+    { title = "El Jubileo y la máquina", path = "articles/the-jubilee-and-the-machine", description = "El mundo de origen sin dinero y el Planeta de los Eternos leídos como el modelo en funcionamiento que copia el programa terrestre." },
 ]
 
 [extra.infobox]

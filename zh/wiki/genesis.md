@@ -15,6 +15,7 @@ editorial_pass = "2026-05"
 entry_type = "text"
 alternative_names = ["Bereshit", "B'reshit", "摩西第一书"]
 see_also = [
+    { title = "四重视角读创世记", path = "library/genesis-woh/lenses", description = "逐节阅读创世记：希伯来原文、直译、解读，以及用浅白语言说明的含义。" },
     { title = "创世工具箱", path = "wiki/genesis-toolbox", description = "文集对创世记载所描述之运作中的科学与技术的汇编。" },
     { title = "耶洛因", path = "wiki/elohim", description = "第一章所叙述其工作的复数造物者。" },
     { title = "伊甸", path = "wiki/eden", description = "创世记 2–3 章中最初人类被安置的园子。" },

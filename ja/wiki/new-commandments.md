@@ -22,6 +22,7 @@ see_also = [
     { title = "黄金時代", path = "wiki/golden-age", description = "計画の完全な実施が生み出すことを意図された生のあり方。" },
     { title = "大使館", path = "wiki/embassy", description = "元の「あなたの使命」の節で特別に定められた建設の要件。" },
     { title = "黙示録", path = "wiki/apocalypse", description = "これらの指示が目指す時代を開く、閾値の時点。" },
+    { title = "ヨベルと機械", path = "articles/the-jubilee-and-the-machine", description = "財産と自動化の戒律を、一世紀半にわたる土地・貨幣・自動化の改革者たちと並べて読む。" },
 ]
 
 [extra.infobox]

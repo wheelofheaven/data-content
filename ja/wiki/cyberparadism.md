@@ -40,6 +40,7 @@ see_also = [
     { title = "Wheel of Heaven", path = "wiki/wheel-of-heaven", description = "サイバーパラディズム的な同盟文明の現実として読まれる、本枠組み。" },
     { title = "ラエル", path = "wiki/rael", description = "クロード・ヴォリロン。永遠者の惑星についての記述の典拠。" },
     { title = "大使館", path = "wiki/embassy", description = "実現の扉を開く帰還に備える、ラエルのプロジェクト。" },
+    { title = "ヨベルと機械", path = "articles/the-jubilee-and-the-machine", description = "レビ記から『テクノ楽観主義者宣言』に至る、欠乏のない社会を構想する一族。サイバーパラディズムはそのコーパスに近い端に位置する。" },
 ]
 
 footnotes = [
@@ -223,6 +224,8 @@ Personal Aesthetics Wikiはインターネット発の美学をコミュニテ�
 サイバーパラディズムの核心、すなわち解放としての自動化、欠乏の終わり、自然と和解した技術は、現代の思想に広く繰り返し現れます。その類似は名指しするに足るほど近いものですが、世俗的な各版はそれぞれ、本枠組みとも互いとも異なる仕方でそのビジョンを基礎づけています。
 
 最も近い政治的な兄弟は**完全自動化されたラグジュアリー・コミュニズム**（アーロン・バスターニ、2019年）であり、同様に極限的な自動化を豊かな社会の基盤として扱います。**デジタルの豊かさ**とユニバーサル・ベーシックインカムの言説は途中まで収斂しますが、サイバーパラディズムのより充実したビジョンが消え去らせる貨幣と市場を保持しています。**技術楽観論**とその**加速主義**の潮流、すなわちアンドリーセンの宣言、e/acc運動、ディアマンディスとコトラーの豊かさの著作は、技術への確信を共有しつつ、それを生態学的な統合ではなく成長そのものへと押し進めます。そこがサイバーパラディズムがそれらと袂を分かつ点です。フィクションでは、このビジョンはより古く、しばしばより充実しています。貨幣のない『スタートレック』の惑星連邦{{ <cite id="star-trek-tng" text="[14]" title="Star Trek: The Next Generation, 1987–1994" /> }}、イアン・M・バンクスの欠乏のない「カルチャー」{{ <cite id="banks-culture-series" text="[10]" title="Banks, The Culture series, 1987–2012" /> }}、アーシュラ・K・ル＝グウィンの協同的なアナレス{{ <cite id="le-guin-dispossessed" text="[11]" title="Le Guin, The Dispossessed, 1974" /> }}は、それぞれその成熟した版を描いており、伝統全体の先頭ではトマス・モアの『ユートピア』（1516年）{{ <cite id="mores-utopia" text="[13]" title="More, Utopia, 1516" /> }}が同じことをしています。宮崎駿の映画、すなわち『風の谷のナウシカ』{{ <cite id="miyazaki-nausicaa" text="[15]" title="Miyazaki, Nausicaä of the Valley of the Wind, 1984" /> }}、『天空の城ラピュタ』{{ <cite id="miyazaki-castle-in-the-sky" text="[16]" title="Miyazaki, Castle in the Sky, 1986" /> }}、『もののけ姫』{{ <cite id="miyazaki-princess-mononoke" text="[17]" title="Miyazaki, Princess Mononoke, 1997" /> }}、そしてピクサーの『ウォーリー』{{ <cite id="wall-e" text="[18]" title="WALL-E, Pixar, 2008" /> }}とブラッド・バードの『トゥモローランド』{{ <cite id="tomorrowland-film" text="[19]" title="Tomorrowland, 2015" /> }}は、技術と回復した自然との同じ和解を大衆映画へと運んでいます。本枠組みはこれらを、独立にたどり着いた、一つの可能性への収斂する認識として読みます。本枠組み独自の主張は、広く共有している豊かさそのものではなく、その記憶がどこから来るのかについての説明にあります。
+
+解説[『ヨベルと機械』](../../articles/the-jubilee-and-the-machine/)は、サイバーパラディズムを、ゲゼルやフレスコからピア・プロダクションやアンドリーセンへと続く、欠乏のない社会を構想するより長い一族のうち、コーパスに近い端に位置するものとして読みます。そして、オープンソースの協働が、すでに産業規模で機能している唯一の兆しであることを指摘しています。
 
 ## 批判的観点
 

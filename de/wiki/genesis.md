@@ -15,6 +15,7 @@ editorial_pass = "2026-05"
 entry_type = "text"
 alternative_names = ["Bereshit", "B'reshit", "Erstes Buch Mose"]
 see_also = [
+    { title = "Genesis in vier Lesarten", path = "library/genesis-woh/lenses", description = "Die Genesis Vers für Vers: der hebräische Text, eine wörtliche Übersetzung, eine entschlüsselte Lesung und der Sinn in einfacher Sprache." },
     { title = "Genesis-Werkzeugkasten", path = "wiki/genesis-toolbox", description = "Die Zusammenstellung des Korpus von Wissenschaft und Technik, die der Schöpfungsbericht im Einsatz beschreibt." },
     { title = "Elohim", path = "wiki/elohim", description = "Die vielen Schöpfer, deren Werk das erste Kapitel erzählt." },
     { title = "Eden", path = "wiki/eden", description = "Der Garten, in den die ersten Menschen in Genesis 2–3 gesetzt wurden." },

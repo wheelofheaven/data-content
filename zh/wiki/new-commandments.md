@@ -22,6 +22,7 @@ see_also = [
     { title = "黄金时代", path = "wiki/golden-age", description = "全面实施该纲领意在造就的生活形态。" },
     { title = "大使馆", path = "wiki/embassy", description = "在原始“你的使命”一节中被单独列出的建造要求。" },
     { title = "启示", path = "wiki/apocalypse", description = "开启这些指示所指向之时代的门槛时刻。" },
+    { title = "禧年与机器", path = "articles/the-jubilee-and-the-machine", description = "将财产与自动化的诫命，与一个半世纪以来的土地、货币和自动化改革者并置阅读。" },
 ]
 
 [extra.infobox]

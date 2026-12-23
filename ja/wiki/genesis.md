@@ -15,6 +15,7 @@ editorial_pass = "2026-05"
 entry_type = "text"
 alternative_names = ["Bereshit", "B'reshit", "モーセ第一書"]
 see_also = [
+    { title = "四つの視点で読む創世記", path = "library/genesis-woh/lenses", description = "創世記を一節ずつ読む。ヘブライ語原文、直訳、読み解き、そして平易な言葉による意味。" },
     { title = "ジェネシス・ツールボックス", path = "wiki/genesis-toolbox", description = "創造の記述が稼働中の姿で描く科学と技術を、コーパスがまとめ上げたもの。" },
     { title = "エロヒム", path = "wiki/elohim", description = "第1章がその仕事を物語る、複数の創造者たち。" },
     { title = "エデン", path = "wiki/eden", description = "創世記2〜3章で最初の人類が置かれた園。" },

@@ -22,6 +22,7 @@ see_also = [
     { title = "ラエル", path = "wiki/rael", description = "この教義の受け手であり、世界ジェニオクラシー運動の創設者。" },
     { title = "設計者からのメッセージ", path = "wiki/message-from-the-designers", description = "この教義の最初の表明を記録する、統合された原典テクスト。" },
     { title = "ラエル運動", path = "wiki/raelism", description = "ジェニオクラシーが基礎的な政治教義として機能する運動。" },
+    { title = "ヨベルと機械", path = "articles/the-jubilee-and-the-machine", description = "知性を条件とする選挙権を、ポスト・スケアシティの改革者たちと並べて読み、それに対する主流の反論も最も強い形で示す。" },
 ]
 
 [extra.infobox]

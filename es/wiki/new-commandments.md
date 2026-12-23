@@ -22,6 +22,7 @@ see_also = [
     { title = "Edad de Oro", path = "wiki/golden-age", description = "La forma de vida que la plena aplicación del programa debe producir." },
     { title = "Embajada", path = "wiki/embassy", description = "El requisito de construcción apartado en la sección original «Su misión»." },
     { title = "Apocalipsis", path = "wiki/apocalypse", description = "El momento umbral que abre la era hacia la que se orientan estas directrices." },
+    { title = "El Jubileo y la máquina", path = "articles/the-jubilee-and-the-machine", description = "Los mandamientos sobre la propiedad y la automatización leídos junto a siglo y medio de reformadores de la tierra, el dinero y la automatización." },
 ]
 
 [extra.infobox]

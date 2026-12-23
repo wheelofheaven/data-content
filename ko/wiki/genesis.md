@@ -15,6 +15,7 @@ editorial_pass = "2026-05"
 entry_type = "text"
 alternative_names = ["Bereshit", "B'reshit", "모세 제1경"]
 see_also = [
+    { title = "네 가지 시선으로 읽는 창세기", path = "library/genesis-woh/lenses", description = "한 절씩 읽는 창세기: 히브리어 원문, 직역, 풀어 읽기, 그리고 쉬운 말로 설명한 뜻." },
     { title = "창세기 도구 상자", path = "wiki/genesis-toolbox", description = "창조 기사가 작동 중인 모습으로 묘사하는 과학과 기술을 코퍼스가 모아 놓은 것." },
     { title = "엘로힘", path = "wiki/elohim", description = "첫째 장이 그들의 작업을 서술하는 복수의 창조자들." },
     { title = "에덴", path = "wiki/eden", description = "창세기 2–3장에서 최초의 인간들이 놓인 동산." },

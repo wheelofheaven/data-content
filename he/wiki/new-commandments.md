@@ -23,6 +23,7 @@ see_also = [
     { title = "תור הזהב", path = "wiki/golden-age", description = "צורת החיים שיישומה המלא של התוכנית נועד ליצור." },
     { title = "השגרירות", path = "wiki/embassy", description = "דרישת הבנייה המופרדת בפרק המקורי ״שליחותך״." },
     { title = "אפוקליפסה", path = "wiki/apocalypse", description = "רגע הסף הפותח את העידן שהנחיות אלה מכוונות אליו." },
+    { title = "היובל והמכונה", path = "articles/the-jubilee-and-the-machine", description = "מצוות הקניין והאוטומציה הנקראות לצד מאה וחמישים שנה של רפורמטורים בתחומי הקרקע, הכסף והאוטומציה." },
 ]
 
 [extra.infobox]

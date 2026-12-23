@@ -22,6 +22,7 @@ see_also = [
     { title = "Raël", path = "wiki/rael", description = "Le destinataire de la doctrine et fondateur du Mouvement pour la géniocratie mondiale." },
     { title = "Le Message donné par les extra-terrestres", path = "wiki/message-from-the-designers", description = "Le texte source consolidé qui consigne la formulation originelle de la doctrine." },
     { title = "Raëlisme", path = "wiki/raelism", description = "Le mouvement au sein duquel la Géniocratie fonctionne comme doctrine politique fondatrice." },
+    { title = "Le Jubilé et la machine", path = "articles/the-jubilee-and-the-machine", description = "Le suffrage conditionné par l'intelligence lu à côté des réformateurs de la post-pénurie, avec l'objection dominante exposée dans toute sa force." },
 ]
 
 [extra.infobox]

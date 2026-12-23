@@ -21,7 +21,8 @@ see_also = [
     { title = "Humanitarismus", path = "wiki/humanitarianism", description = "Das zweite Gebot — die Dimension von Eigentum und Erbe im Programm." },
     { title = "Goldenes Zeitalter", path = "wiki/golden-age", description = "Die Lebensform, die die vollständige Umsetzung des Programms hervorbringen soll." },
     { title = "Botschaft", path = "wiki/embassy", description = "Die Bauvorgabe, die im ursprünglichen Abschnitt „Ihre Mission“ eigens herausgestellt wird." },
-    { title = "Apokalypse", path = "wiki/apocalypse", description = "Der Schwellenmoment, der das Zeitalter eröffnet, auf das sich diese Weisungen ausrichten." }
+    { title = "Apokalypse", path = "wiki/apocalypse", description = "Der Schwellenmoment, der das Zeitalter eröffnet, auf das sich diese Weisungen ausrichten." },
+    { title = "Das Jubeljahr und die Maschine", path = "articles/the-jubilee-and-the-machine", description = "Die Gebote zu Eigentum und Automatisierung im Vergleich mit anderthalb Jahrhunderten von Boden-, Geld- und Automatisierungsreformern." },
 ]
 
 [extra.infobox]

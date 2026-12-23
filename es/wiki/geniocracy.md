@@ -22,6 +22,7 @@ see_also = [
     { title = "Raël", path = "wiki/rael", description = "El receptor de la doctrina y fundador del Movimiento por la Geniocracia Mundial." },
     { title = "Mensaje de los Diseñadores", path = "wiki/message-from-the-designers", description = "El texto fuente consolidado que recoge la formulación original de la doctrina." },
     { title = "Raelismo", path = "wiki/raelism", description = "El movimiento dentro del cual la geniocracia funciona como doctrina política fundamental." },
+    { title = "El Jubileo y la máquina", path = "articles/the-jubilee-and-the-machine", description = "El sufragio condicionado por la inteligencia leído junto a los reformadores de la posescasez, con la objeción mayoritaria expuesta en toda su fuerza." },
 ]
 
 [extra.infobox]

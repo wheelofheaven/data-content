@@ -27,6 +27,7 @@ see_also = [
     { title = "우주의 사슬", path = "wiki/cosmic-chain", description = "모행성이 그 한 고리를 이루는, 창조자-피조물의 중첩된 계보." },
     { title = "선구자들", path = "wiki/forerunners", description = "모행성에 앞서 엘로힘 계열의 씨를 뿌린 앞선 문명." },
     { title = "여섯 아침, 여섯 해", path = "articles/six-mornings-six-years", description = "여정을 근거로 1975년의 여행이 이 세계에 결코 닿지 않았음을 입증합니다." },
+    { title = "희년과 기계", path = "articles/the-jubilee-and-the-machine", description = "돈이 없는 모행성과 영원자들의 행성을 지상의 프로그램이 본뜨는 실제 작동 모델로 읽은 글." },
 ]
 
 [extra.infobox]

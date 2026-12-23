@@ -22,6 +22,7 @@ see_also = [
     { title = "雷爾", path = "wiki/rael", description = "此學說的接受者,以及世界天才政治運動的創始人。" },
     { title = "來自設計者的訊息", path = "wiki/message-from-the-designers", description = "記錄此學說原初闡述的彙編源文本。" },
     { title = "雷爾派", path = "wiki/raelism", description = "天才政治在其中作為基礎政治學說而運作的運動。" },
+    { title = "禧年與機器", path = "articles/the-jubilee-and-the-machine", description = "將以智力為門檻的選舉權與後稀缺改革者並置閱讀，並充分陳述主流對它的反對意見。" },
 ]
 
 [extra.infobox]

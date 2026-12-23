@@ -22,6 +22,7 @@ see_also = [
     { title = "Âge d'or", path = "wiki/golden-age", description = "La forme de vie que la pleine mise en œuvre du programme doit produire." },
     { title = "Ambassade", path = "wiki/embassy", description = "L'exigence de construction mise à part dans la section originale « Votre mission »." },
     { title = "Apocalypse", path = "wiki/apocalypse", description = "Le moment de seuil qui ouvre l'ère vers laquelle s'orientent ces directives." },
+    { title = "Le Jubilé et la machine", path = "articles/the-jubilee-and-the-machine", description = "Les commandements sur la propriété et l'automatisation lus à côté d'un siècle et demi de réformateurs de la terre, de la monnaie et de l'automatisation." },
 ]
 
 [extra.infobox]

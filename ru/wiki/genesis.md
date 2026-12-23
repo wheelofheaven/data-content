@@ -15,6 +15,7 @@ editorial_pass = "2026-05"
 entry_type = "text"
 alternative_names = ["Bereshit", "B'reshit", "Первая книга Моисея"]
 see_also = [
+    { title = "Бытие в четырёх прочтениях", path = "library/genesis-woh/lenses", description = "Бытие стих за стихом: еврейский текст, дословный перевод, расшифрованное прочтение и смысл простым языком." },
     { title = "Инструментарий Бытия", path = "wiki/genesis-toolbox", description = "Собранные корпусом наука и технологии, которые повествование о творении описывает в действии." },
     { title = "Элохим", path = "wiki/elohim", description = "Множественные создатели, работу которых повествует первая глава." },
     { title = "Эдем", path = "wiki/eden", description = "Сад, куда были помещены первые люди в Бытии 2–3." },

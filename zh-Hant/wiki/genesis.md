@@ -15,6 +15,7 @@ editorial_pass = "2026-05"
 entry_type = "text"
 alternative_names = ["Bereshit", "B'reshit", "摩西第一書"]
 see_also = [
+    { title = "四重視角讀創世記", path = "library/genesis-woh/lenses", description = "逐節閱讀創世記：希伯來原文、直譯、解讀，以及用淺白語言說明的含義。" },
     { title = "創世工具箱", path = "wiki/genesis-toolbox", description = "文集對創造記載所描述之運作中科學與技術的彙整。" },
     { title = "耶洛因", path = "wiki/elohim", description = "第一章所敘述其工作的複數創造者。" },
     { title = "伊甸", path = "wiki/eden", description = "《創世記》第 2–3 章中安置最初人類的園子。" },

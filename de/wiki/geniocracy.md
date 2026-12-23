@@ -21,7 +21,8 @@ see_also = [
     { title = "Jahwe", path = "wiki/yahweh", description = "Der Präsident der Elohim, der Vorilhon die Lehre darlegte." },
     { title = "Raël", path = "wiki/rael", description = "Der Empfänger der Lehre und Gründer der Bewegung für eine weltweite Geniokratie." },
     { title = "Botschaft der Designer", path = "wiki/message-from-the-designers", description = "Der zusammengefasste Quellentext, der die ursprüngliche Formulierung der Lehre festhält." },
-    { title = "Raëlismus", path = "wiki/raelism", description = "Die Bewegung, in der die Geniokratie als grundlegende politische Lehre wirkt." }
+    { title = "Raëlismus", path = "wiki/raelism", description = "Die Bewegung, in der die Geniokratie als grundlegende politische Lehre wirkt." },
+    { title = "Das Jubeljahr und die Maschine", path = "articles/the-jubilee-and-the-machine", description = "Das an Intelligenz gebundene Wahlrecht im Vergleich mit den Reformern der Post-Knappheit, samt dem gängigen Einwand dagegen in voller Stärke." },
 ]
 
 [extra.infobox]
