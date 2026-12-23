@@ -8,8 +8,8 @@ toc = true
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-11-11"
-source_updated = "2026-11-11"
-translation_stale = false
+source_updated = "2026-12-21"
+translation_stale = true
 translation_sync = 100
 claim_type = "inferred"
 core_versions = { woh-claim-0003 = "0.2.0", woh-claim-0059 = "0.1.0" }

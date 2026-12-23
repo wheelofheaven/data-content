@@ -7,8 +7,8 @@ toc = true
 
 [extra]
 translation_status = "ai_reviewed"
-translation_updated = "2026-11-11"
-source_updated = "2026-11-10"
+translation_updated = "2026-12-23"
+source_updated = "2026-12-23"
 translation_stale = false
 translation_sync = 100
 seo_description = "軸向歲差如何運作、其週期如何測量,以及 Wheel of Heaven 如何以歲差時代組織其對古代傳統的詮釋。"

@@ -6,8 +6,8 @@ toc = true
 
 [extra]
 translation_status = "ai_reviewed"
-translation_updated = "2026-11-12"
-source_updated = "2026-11-11"
+translation_updated = "2026-12-23"
+source_updated = "2026-12-23"
 translation_stale = false
 translation_sync = 100
 same_as = ["https://www.wikidata.org/wiki/Q1569944", "https://en.wikipedia.org/wiki/Age_of_Aquarius"]

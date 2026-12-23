@@ -7,8 +7,8 @@ toc = true
 
 [extra]
 translation_status = "metadata_only"
-translation_updated = "2026-12-16"
-source_updated = "2026-12-16"
+translation_updated = "2026-12-23"
+source_updated = "2026-12-23"
 translation_stale = false
 translation_sync = 100
 category = "Events & Narratives"

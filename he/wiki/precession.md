@@ -7,8 +7,8 @@ toc = true
 
 [extra]
 translation_status = "ai_reviewed"
-translation_updated = "2026-11-11"
-source_updated = "2026-11-10"
+translation_updated = "2026-12-23"
+source_updated = "2026-12-23"
 translation_stale = false
 translation_sync = 100
 seo_description = "כיצד פועלת נקיפת הציר, כיצד נמדד המחזור שלה, וכיצד Wheel of Heaven משתמש בעידני הנקיפה כדי לארגן את פרשנותו למסורות העתיקות."
