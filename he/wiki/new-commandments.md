@@ -170,7 +170,7 @@ explicit:
 > years. The corpus presents them not as immediate mandates but as the
 > directional orientation the age is to develop in."*
 
-Implementation is spread across the whole Aquarian age (c. 1950 to c. 4110 on
+Implementation is spread across the whole Aquarian age (c. 1946 to c. 4106 on
 the corpus's chronology), and current institutions fall short of the program in
 nearly every dimension. Naming the program, on this reading, is a way of
 identifying the direction of travel — not a rod for measuring present

@@ -33,7 +33,7 @@ rows = [
     ["zodiacal_basis", "黄道十二宮の十二の星座。歳差周期を通じて、春分の太陽はこれらを背景に順に昇る。分点は黄道十二宮を約2,160年に一宮の割合で逆行(西向き)する"],
     ["precessional_direction", "黄道十二宮を逆行する(山羊座 → 射手座 → 蠍座 → 天秤座 → 乙女座 → 獅子座 → 蟹座 → 双子座 → 牡牛座 → 牡羊座 → 魚座 → 水瓶座 → 再び山羊座へ)"],
     ["great_year_total", "12の時代 × 2,160年 = 25,920年(歳差の一周期。プラトン年、大年、*annus magnus* とも呼ばれる)"],
-    ["current_age", "水瓶座の時代(コーパスの境界は紀元1950年、典拠に基づく開始は紀元1946年)、紀元4110年頃まで続く"],
+    ["current_age", "水瓶座の時代(紀元1946年に開始)、紀元4106年頃まで続く"],
     ["corpus_operational_period", "紀元前約21,810年の山羊座の時代の始まりから現在の水瓶座の時代まで ― 十二の歳差運動の時代にわたるおよそ22,000年であり、エロヒムの創造計画のほぼ一大年に相当する"],
     ["foundational_scholarship", "ジョルジョ・デ・サンティラーナ、ヘルタ・フォン・デッヒェント『*Hamlet's Mill: An Essay on Myth and the Frame of Time*』(ガンビット社、1969年)――コーパスの歳差運動の枠組みの主要な学術的な拠り所"],
     ["distinguished_from", "主流の占星術のトロピカル黄道帯(星座宮は実際の星座ではなく季節に結びつけられ、歳差運動から切り離されている)。ニューエイジの「水瓶座の時代」(さまざまな慣例によって年代づけられる)。そして漠然とした大衆的な「占星術上の時代」(しばしばトロピカルと歳差運動の枠組みを混同する)"],
@@ -137,8 +137,8 @@ message across the world.
 | [Gemini](../../timeline/age-of-gemini/) | ~6,690 – 4,530 BCE | The flood; Noah |
 | [Taurus](../../timeline/age-of-taurus/) | ~4,530 – 2,370 BCE | Post-flood recovery; Babel; the patriarchs |
 | [Aries](../../timeline/age-of-aries/) | ~2,370 – 210 BCE | Mosaic law; the Hebrew prophets; the Axial Age |
-| [Pisces](../../timeline/age-of-pisces/) | ~210 BCE – 1950 CE | Christianity, Islam; universal distribution |
-| [Aquarius](../../timeline/age-of-aquarius/) | 1950 – ~4110 CE | The present age: revelation and inheritance |
+| [Pisces](../../timeline/age-of-pisces/) | ~210 BCE – 1946 CE | Christianity, Islam; universal distribution |
+| [Aquarius](../../timeline/age-of-aquarius/) | 1946 – ~4106 CE | The present age: revelation and inheritance |
 
 {% <info title="Explore the data"> %}
 The corpus's twelve World Ages are published as the
@@ -173,10 +173,9 @@ abolition and had no reason to instruct it. Stated plainly, this is a claim
 internal to the canon; the corpus does not present it as mainstream science.
 
 **The current age and the second Great Year.** The present World Age is the **Age
-of Aquarius**. The corpus dates its opening to 1950 CE as a round boundary, with
-the source-anchored alternative of 1946 — the year of Vorilhon's birth — marking
-the operational threshold.{{ <cite id="the-book-which-tells-the-truth" text="[2]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — the Aquarian-opening identification and the 1946 anchor" /> }}
-The age runs to about 4110 CE, when the equinox returns to Capricorn and a second
+of Aquarius**. The corpus dates its opening to 1946 CE, the year of
+Vorilhon's birth, which the canon counts as the first year of the new era.{{ <cite id="the-book-which-tells-the-truth" text="[2]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — the Aquarian-opening identification and the 1946 anchor" /> }}
+The age runs to about 4106 CE, when the equinox returns to Capricorn and a second
 Great Year begins. The corpus reads that turn as the closure of the first Great
 Year, the cycle across which the Elohim's creation project has unfolded, and the
 opening of a second in which humanity itself becomes the creating civilization,
@@ -192,9 +191,9 @@ The larger nested-scales cosmology this belongs to is treated in the
 a complementary account of the Aquarian opening as the moment of a major
 civilizational turn, read through the same precessional lens the corpus
 uses.{{ <cite id="the-coming-of-the-gods" text="[5]" title="Sendy, *L'ère du Verseau* (1970), translated as *The Coming of the Gods* — the principal Sendy treatment of the Aquarian age" /> }}
-Sendy's 1946 boundary and the corpus's smoother 1950 boundary do not displace
-each other; the first records the source's specific dating, the second the
-corpus's round-numbered chronology.
+Sendy's 1950 boundary and the corpus's 1946 boundary do not displace each
+other; the first is reckoned from the zodiacal signs, the second is the canon's
+own count.
 
 ## Comparative cycles
 

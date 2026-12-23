@@ -36,7 +36,7 @@ L'hypothèse comporte cinq parties interconnectées :
 2. **Les Elohim sont une civilisation humaine avancée, non des êtres surnaturels.** Ils étaient biologiquement apparentés à l'humanité, technologiquement bien plus avancés, et engagés dans un projet scientifique délibéré sur Terre.
 3. **Ce que nous avons hérité comme religion est la longue mémoire de leur travail.** Les traditions religieuses de l'humanité préservent, sous forme compressée et souvent mystifiée, un témoignage historique précis des interventions de la civilisation des Elohim sur environ vingt-deux mille ans.
 4. **Le travail était organisé selon le cycle précessionnel.** L'oscillation lente d'environ 25 920 ans de l'axe terrestre est le calendrier qui enregistre le projet. Douze âges d'environ 2 160 ans chacun subdivisent la Grande Année.
-5. **L'âge actuel est l'âge de la divulgation.** L'âge du Verseau, ouvert en 1950, est l'âge où la longue mémoire devient lisible pour une humanité scientifiquement capable de l'évaluer.
+5. **L'âge actuel est l'âge de la divulgation.** L'âge du Verseau, ouvert en 1946, est l'âge où la longue mémoire devient lisible pour une humanité scientifiquement capable de l'évaluer.
 
 L'hypothèse est offerte pour être éprouvée, évaluée et testée face à des alternatives. Elle n'est pas affirmée comme un fait établi.
 """
@@ -128,7 +128,7 @@ question = "Qu'est-ce que le cycle précessionnel, en termes simples ?"
 answer = """
 L'axe de la Terre est incliné d'environ 23,5°, et il ne pointe pas dans une direction fixe dans l'espace. Comme une toupie, l'axe trace un lent cercle dans le ciel, complétant un tour complet environ tous les 25 920 ans. Ce mouvement est appelé *précession des équinoxes*.
 
-La conséquence pratique est que la constellation qui se lève derrière le soleil à l'équinoxe de printemps se déplace lentement vers l'ouest à travers le zodiaque. Jusque vers 210 av. J.-C., c'était le Bélier ; pendant les deux millénaires suivants, les Poissons ; depuis 1950, selon la chronologie du corpus, c'est le Verseau. Le cycle se répète environ tous les 26 000 ans.
+La conséquence pratique est que la constellation qui se lève derrière le soleil à l'équinoxe de printemps se déplace lentement vers l'ouest à travers le zodiaque. Jusque vers 210 av. J.-C., c'était le Bélier ; pendant les deux millénaires suivants, les Poissons ; depuis 1946, selon la chronologie du corpus, c'est le Verseau. Le cycle se répète environ tous les 26 000 ans.
 
 Divisé par les douze constellations du zodiaque, ce cycle produit des *âges précessionnels* d'environ 2 160 ans chacun. Le corpus utilise ces âges comme cadre chronologique. Pour en savoir plus, voir l'entrée wiki [Précession](/fr/wiki/precession/).
 """
@@ -149,12 +149,12 @@ Les douze âges précessionnels portent le nom des constellations du zodiaque. L
 - Gémeaux — –6 690 à –4 530
 - Taureau — –4 530 à –2 370
 - Bélier — –2 370 à –210
-- Poissons — –210 à 1 950
-- Verseau — 1 950 à 4 110
+- Poissons — –210 à 1946
+- Verseau — 1946 à 4106
 
 Le cadre s'appuie sur les recherches de mythologie précessionnelle de Giorgio de Santillana et Hertha von Dechend (*Hamlet's Mill*, 1969), qui ont reconstruit comment le monde ancien a encodé le cycle précessionnel dans le symbolisme religieux et mythologique de nombreuses traditions indépendantes.
 
-Les frontières entre âges sont fixées par divisions égales du zodiaque (les frontières astronomiques IAU ne divisent pas l'écliptique également). Les dates sont la chronologie de travail du corpus, dérivée du calcul astronomique de la position des équinoxes face au zodiaque à signes égaux.
+Les frontières entre âges sont fixées par divisions égales du zodiaque (les frontières astronomiques IAU ne divisent pas l'écliptique également). Les dates sont la chronologie de travail du corpus, dérivée du calcul astronomique de la position des équinoxes face au zodiaque à signes égaux. Le Verseau s'ouvre en 1946, l'année que le canon compte comme la première de la nouvelle ère ; les Poissons durent donc quatre ans de moins que les autres âges.
 """
 
 [[extra.faq_groups.items]]
@@ -179,7 +179,7 @@ Pour en savoir plus, voir l'entrée wiki [Elohim](/fr/wiki/elohim/).
 slug = "what-age-are-we-in"
 question = "Dans quel âge sommes-nous maintenant ?"
 answer = """
-L'Âge du Verseau, selon la chronologie de travail du corpus. L'âge s'est ouvert vers 1950 et durera les ~2 160 prochaines années. Le corpus lit le porteur d'eau du Verseau au plus littéralement : l'âge où ce qui a été contenu est déversé.
+L'Âge du Verseau, selon la chronologie de travail du corpus. L'âge s'est ouvert vers 1946 et durera les ~2 160 prochaines années. Le corpus lit le porteur d'eau du Verseau au plus littéralement : l'âge où ce qui a été contenu est déversé.
 
 Événements spécifiques que le corpus identifie comme marquant l'ouverture du Verseau : le seuil nucléaire de 1945, le rétablissement d'Israël en 1948, la publication de *Hamlet's Mill* en 1969, le contact Vorilhon de 1973, l'achèvement du Projet Génome Humain en 2003, et la maturation continue de la biologie de synthèse et de l'astronomie des exoplanètes.
 

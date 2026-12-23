@@ -76,7 +76,7 @@ as a technological rather than a miraculous restoration.{{ <cite id="isaiah" tex
 
 The Golden Age is kept distinct from the concepts nearest to it. The
 [Age of Aquarius](../../timeline/age-of-aquarius/) is the broader astronomical period
-(roughly 1950 to 4110 CE on the corpus chronology) within which the Golden Age
+(roughly 1946 to 4106 CE on the corpus chronology) within which the Golden Age
 may emerge, but the age is the period of the test, not the guaranteed reward.
 [Apocalypse](../apocalypse/) — in its Greek sense of *unveiling* — is the
 threshold moment of open contact that may inaugurate the Golden Age or its

@@ -7,7 +7,7 @@ toc = true
 
 [extra]
 core_claim_ids = ["woh-claim-0003"]
-core_versions = { woh-claim-0003 = "0.1.0" }
+core_versions = { woh-claim-0003 = "0.2.0" }
 category = "Cosmic Chronology"
 editorial_pass = "2026-07"
 entry_type = "concept"
@@ -72,7 +72,7 @@ rows = [
     ["zodiacal_basis", "The twelve constellations of the zodiac, against which the vernal equinox sun rises in succession across the precessional cycle; the equinox moves backward (westward) through the zodiac at one sign per ~2,160 years"],
     ["precessional_direction", "Backward through the zodiac (Capricorn → Sagittarius → Scorpio → Libra → Virgo → Leo → Cancer → Gemini → Taurus → Aries → Pisces → Aquarius → back to Capricorn)"],
     ["great_year_total", "12 ages × 2,160 years = 25,920 years (the complete precessional cycle, also called the Platonic Year, Great Year, or *annus magnus*)"],
-    ["current_age", "Age of Aquarius (1950 CE corpus boundary; 1946 CE source-anchored opening) running to ~4110 CE"],
+    ["current_age", "Age of Aquarius, opened in 1946 CE and running to ~4106 CE"],
     ["corpus_operational_period", "From the Capricorn-age opening at ~21,810 BCE to the present Age of Aquarius — roughly 22,000 years across twelve precessional ages, about one full Great Year of the Elohim's creation project"],
     ["foundational_scholarship", "Giorgio de Santillana and Hertha von Dechend, *Hamlet's Mill: An Essay on Myth and the Frame of Time* (Gambit, 1969) — the principal scholarly anchor for the corpus's precessional framework"],
     ["distinguished_from", "Mainstream astrology's tropical zodiac (signs tied to the seasons rather than the actual constellations, decoupled from precession); the New Age 'Aquarian Age' (dated by various conventions); and the loose popular 'astrological age', which often confuses the tropical and precessional frameworks"],
@@ -176,8 +176,8 @@ message across the world.
 | [Gemini](../../timeline/age-of-gemini/) | ~6,690 – 4,530 BCE | The flood; Noah |
 | [Taurus](../../timeline/age-of-taurus/) | ~4,530 – 2,370 BCE | Post-flood recovery; Babel; the patriarchs |
 | [Aries](../../timeline/age-of-aries/) | ~2,370 – 210 BCE | Mosaic law; the Hebrew prophets; the Axial Age |
-| [Pisces](../../timeline/age-of-pisces/) | ~210 BCE – 1950 CE | Christianity, Islam; universal distribution |
-| [Aquarius](../../timeline/age-of-aquarius/) | 1950 – ~4110 CE | The present age: revelation and inheritance |
+| [Pisces](../../timeline/age-of-pisces/) | ~210 BCE – 1946 CE | Christianity, Islam; universal distribution |
+| [Aquarius](../../timeline/age-of-aquarius/) | 1946 – ~4106 CE | The present age: revelation and inheritance |
 
 {% <info title="Explore the data"> %}
 The corpus's twelve World Ages are published as the
@@ -212,10 +212,9 @@ abolition and had no reason to instruct it. Stated plainly, this is a claim
 internal to the canon; the corpus does not present it as mainstream science.
 
 **The current age and the second Great Year.** The present World Age is the **Age
-of Aquarius**. The corpus dates its opening to 1950 CE as a round boundary, with
-the source-anchored alternative of 1946 — the year of Vorilhon's birth — marking
-the operational threshold.{{ <cite id="the-book-which-tells-the-truth" text="[2]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — the Aquarian-opening identification and the 1946 anchor" /> }}
-The age runs to about 4110 CE, when the equinox returns to Capricorn and a second
+of Aquarius**. The corpus dates its opening to 1946 CE, the year of
+Vorilhon's birth, which the canon counts as the first year of the new era.{{ <cite id="the-book-which-tells-the-truth" text="[2]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — the Aquarian-opening identification and the 1946 anchor" /> }}
+The age runs to about 4106 CE, when the equinox returns to Capricorn and a second
 Great Year begins. The corpus reads that turn as the closure of the first Great
 Year, the cycle across which the Elohim's creation project has unfolded, and the
 opening of a second in which humanity itself becomes the creating civilization,
@@ -231,9 +230,9 @@ The larger nested-scales cosmology this belongs to is treated in the
 a complementary account of the Aquarian opening as the moment of a major
 civilizational turn, read through the same precessional lens the corpus
 uses.{{ <cite id="the-coming-of-the-gods" text="[5]" title="Sendy, *L'ère du Verseau* (1970), translated as *The Coming of the Gods* — the principal Sendy treatment of the Aquarian age" /> }}
-Sendy's 1946 boundary and the corpus's smoother 1950 boundary do not displace
-each other; the first records the source's specific dating, the second the
-corpus's round-numbered chronology.
+Sendy's 1950 boundary and the corpus's 1946 boundary do not displace each
+other; the first is reckoned from the zodiacal signs, the second is the canon's
+own count.
 
 ## Comparative cycles
 

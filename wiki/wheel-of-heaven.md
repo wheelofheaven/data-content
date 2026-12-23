@@ -11,7 +11,7 @@ category = "Meta"
 editorial_pass = "2026-07"
 claim_type = "framework"
 core_claim_ids = ["woh-claim-0003"]
-core_versions = { woh-claim-0003 = "0.1.0" }
+core_versions = { woh-claim-0003 = "0.2.0" }
 entry_type = "concept"
 alternative_names = ["the Wheel of Heaven framework", "the Wheel of Heaven corpus", "the Wheel of Heaven project", "the Wheel of Heaven thesis", "the framework (corpus-internal short form)", "the corpus (when referring to the written body of project content)"]
 see_also = [
@@ -98,7 +98,7 @@ rows = [
     ["project_status", "Active; ongoing development across multiple workstreams (wiki, library, blog, narrated introduction)"],
     ["working_hypothesis", "Terrestrial life was produced by the deliberate scientific work of a specific advanced civilization, called in the Hebrew Bible the Elohim, who arrived on Earth approximately 22,000 years ago and conducted across twelve precessional ages a project of planetary preparation, life synthesis, and the eventual creation of humanity in their own image"],
     ["principal_source_families", "Raëlian canonical texts (Claude Vorilhon, 1974 onward); Jean Sendy's pre-Raëlian Tradition framework (1963 onward); the precessional-mythological reconstruction of *Hamlet's Mill* (Santillana and von Dechend, 1969); the Hebrew Bible read with framework-specific hermeneutic; cross-cultural religious-mythological-archaeological evidence"],
-    ["principal_temporal_framework", "The precessional cycle (~25,920-year Great Year) divided into twelve precessional ages of approximately 2,160 years each; the corpus period extends from the Capricorn-age opening at -21,810 to the present Aquarian age (1950 corpus boundary, 1946 source-anchored boundary)"],
+    ["principal_temporal_framework", "The precessional cycle (~25,920-year Great Year) divided into twelve precessional ages of approximately 2,160 years each; the corpus period extends from the Capricorn-age opening at -21,810 to the present Aquarian age (opened in 1946)"],
     ["name_meaning_principal", "The precessional cycle as the 'wheel of heaven' that turns through the twelve zodiacal constellations across the Great Year; the principal organizing temporal-cosmological framework of the corpus"],
     ["name_meaning_secondary", "The wheel-within-a-wheel imagery of Ezekiel's vision (Ezekiel 1:16, אוֹפַן בְּתוֹךְ הָאוֹפָן, *ofan betokh ha-ofan*) and broader Hebrew Bible spacecraft-imagery preserved in pre-scientific vocabulary"],
     ["distinguished_from", "The Raëlian Movement (the corpus draws on Raëlian source material but is not affiliated with the institutional Raëlian Movement and does not require Raëlian commitments of its readers); Sendy's pre-Raëlian Tradition framework (the corpus extends Sendy's work substantially while retaining its principal interpretive moves); the broader 'ancient aliens' popular-television tradition (the corpus holds to a scholarly register and source-material discipline it lacks); mainstream comparative-religion scholarship (the corpus engages mainstream scholarship in earnest but works from distinctive interpretive commitments)"],
@@ -185,7 +185,7 @@ Each age carried a phase of the work: the human synthesis in the
 the Hebrew prophets in Aries, the Christian era in Pisces, and the present
 recovery in the [Age of Aquarius](../../timeline/age-of-aquarius/).{{ <cite id="genesis" text="[4]" title="Genesis — read by the corpus as compressed memory of the Elohim project" /> }}
 
-{{ <diagram name="world-ages-timeline" alt="A horizontal timeline of the twelve contiguous precessional ages from the Age of Capricorn (~21,810 BCE, project opening) to the Age of Aquarius (from 1,950 CE, the current age), with key events marked under Leo, Cancer, Gemini, Taurus, Aries, and Pisces." caption="The precessional-age framework as a timeline: twelve contiguous ~2,160-year ages carrying the corpus's narrative from the project's opening in the Age of Capricorn to the current Age of Aquarius." /> }}
+{{ <diagram name="world-ages-timeline" alt="A horizontal timeline of the twelve contiguous precessional ages from the Age of Capricorn (~21,810 BCE, project opening) to the Age of Aquarius (from 1946 CE, the current age), with key events marked under Leo, Cancer, Gemini, Taurus, Aries, and Pisces." caption="The precessional-age framework as a timeline: twelve contiguous ~2,160-year ages carrying the corpus's narrative from the project's opening in the Age of Capricorn to the current Age of Aquarius." /> }}
 
 Because the wheel turns far too slowly to be caught within one lifetime, the
 framework holds that early cultures did not discover precession on their own but
@@ -206,8 +206,8 @@ That the whole Elohim project fits inside roughly one Great Year — some 25,000
 years from the human synthesis to the present transition — is, on this reading,
 deliberate rather than coincidental: the wheel of heaven was chosen as the
 master clock of the work. The present moment sits at the Pisces–Aquarius cusp,
-which the corpus dates to about 1950 CE (with 1946 as the source-anchored
-opening), the turn it reads as the age of recovery, when the memory the wheel
+which the corpus dates to 1946 CE,
+the turn it reads as the age of recovery, when the memory the wheel
 preserved becomes legible again. This is a framework claim, explicit in the
 corpus and its Raëlian sources but not one that mainstream scholarship makes.
 

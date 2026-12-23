@@ -36,7 +36,7 @@ La hipótesis tiene cinco partes interconectadas:
 2. **Los Elohim son una civilización humana avanzada, no seres sobrenaturales.** Estaban biológicamente emparentados con la humanidad, eran tecnológicamente muy avanzados y se dedicaron a un proyecto científico deliberado en la Tierra.
 3. **Lo que hemos heredado como religión es la larga memoria de su obra.** Las tradiciones religiosas de la humanidad preservan, en forma comprimida y a menudo mistificada, un registro histórico exacto de las intervenciones de la civilización Elohim a lo largo de aproximadamente veintidós mil años.
 4. **La obra se organizó a lo largo del ciclo precesional.** La lenta oscilación de unos 25 920 años del eje terrestre es el calendario que registra el proyecto. Doce edades de aproximadamente 2160 años cada una subdividen el Gran Año.
-5. **La edad actual es la edad de la revelación.** La era de Acuario, que se abre en 1950, es la edad en que la larga memoria se vuelve legible para una humanidad científicamente capaz de evaluarla.
+5. **La edad actual es la edad de la revelación.** La era de Acuario, que se abre en 1946, es la edad en que la larga memoria se vuelve legible para una humanidad científicamente capaz de evaluarla.
 
 La hipótesis se ofrece para ser probada, evaluada y contrastada con alternativas. No se afirma como hecho establecido.
 """
@@ -128,7 +128,7 @@ question = "¿Qué es el ciclo precesional, en lenguaje sencillo?"
 answer = """
 El eje de la Tierra está inclinado unos 23,5°, y no apunta en una dirección fija en el espacio. Como una peonza, el eje traza un círculo lento en el cielo, completando un circuito entero cada aproximadamente 25 920 años. Este movimiento se denomina *precesión de los equinoccios*.
 
-La consecuencia práctica es que la constelación que asciende por detrás del Sol en el equinoccio de primavera se desplaza lentamente hacia el oeste a través del zodíaco. Hasta aproximadamente el 210 a. C. era Aries; durante los dos milenios siguientes fue Piscis; desde 1950, según la cronología del corpus, es Acuario. El ciclo se repite cada ~26 000 años.
+La consecuencia práctica es que la constelación que asciende por detrás del Sol en el equinoccio de primavera se desplaza lentamente hacia el oeste a través del zodíaco. Hasta aproximadamente el 210 a. C. era Aries; durante los dos milenios siguientes fue Piscis; desde 1946, según la cronología del corpus, es Acuario. El ciclo se repite cada ~26 000 años.
 
 Dividido por las doce constelaciones del zodíaco, ese ciclo produce *edades precesionales* de unos 2160 años cada una. El corpus utiliza estas edades como su marco cronológico. Para saber más, consulte la entrada wiki sobre [Precesión](/es/wiki/precession/).
 """
@@ -149,12 +149,12 @@ Las doce edades precesionales reciben el nombre de las constelaciones del zodía
 - Géminis — –6690 a –4530
 - Tauro — –4530 a –2370
 - Aries — –2370 a –210
-- Piscis — –210 a 1950
-- Acuario — 1950 a 4110
+- Piscis — –210 a 1946
+- Acuario — 1946 a 4106
 
 El marco se apoya en la investigación sobre mitología precesional de Giorgio de Santillana y Hertha von Dechend (*El molino de Hamlet*, 1969), que reconstruyeron cómo el mundo antiguo codificó el ciclo precesional en el simbolismo religioso y mitológico a través de muchas tradiciones independientes.
 
-Las fronteras entre edades se establecen mediante divisiones iguales del zodíaco (las fronteras astronómicas de las constelaciones de la UAI no dividen la eclíptica en partes iguales). Las fechas son la cronología de trabajo del corpus, derivada del cálculo astronómico de la posición de los equinoccios frente al zodíaco de signos iguales.
+Las fronteras entre edades se establecen mediante divisiones iguales del zodíaco (las fronteras astronómicas de las constelaciones de la UAI no dividen la eclíptica en partes iguales). Las fechas son la cronología de trabajo del corpus, derivada del cálculo astronómico de la posición de los equinoccios frente al zodíaco de signos iguales. Acuario se abre en 1946, el año que el canon cuenta como el primero de la nueva era; por eso Piscis dura cuatro años menos que las demás edades.
 """
 
 [[extra.faq_groups.items]]
@@ -179,7 +179,7 @@ Para saber más, consulte la entrada wiki sobre [Elohim](/es/wiki/elohim/).
 slug = "what-age-are-we-in"
 question = "¿En qué edad nos encontramos ahora?"
 answer = """
-La era de Acuario, según la cronología de trabajo del corpus. La edad se abrió en torno a 1950 y se prolongará durante los próximos ~2160 años. El corpus lee el aguador de Acuario en su sentido más literal: la edad en la que lo que ha estado contenido se derrama.
+La era de Acuario, según la cronología de trabajo del corpus. La edad se abrió en torno a 1946 y se prolongará durante los próximos ~2160 años. El corpus lee el aguador de Acuario en su sentido más literal: la edad en la que lo que ha estado contenido se derrama.
 
 Acontecimientos específicos que el corpus identifica como marca de la apertura acuariana: el umbral nuclear de 1945, el restablecimiento de Israel en 1948, la publicación de *El molino de Hamlet* en 1969, el contacto con Vorilhon en 1973, la conclusión del Proyecto Genoma Humano en 2003 y la maduración en curso de la biología sintética y la astronomía de exoplanetas.
 

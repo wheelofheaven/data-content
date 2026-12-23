@@ -16,7 +16,7 @@ category = "Meta"
 editorial_pass = "2026-07"
 claim_type = "framework"
 core_claim_ids = ["woh-claim-0003"]
-core_versions = { woh-claim-0003 = "0.1.0" }
+core_versions = { woh-claim-0003 = "0.2.0" }
 entry_type = "concept"
 alternative_names = ["le cadre Wheel of Heaven", "le corpus Wheel of Heaven", "le projet Wheel of Heaven", "la thèse Wheel of Heaven", "le cadre (forme abrégée interne au corpus)", "le corpus (pour désigner l'ensemble écrit du contenu du projet)"]
 see_also = [
@@ -103,7 +103,7 @@ rows = [
     ["project_status", "Actif ; développement en cours sur plusieurs chantiers (wiki, bibliothèque, blog, introduction narrée)"],
     ["working_hypothesis", "La vie terrestre a été produite par le travail scientifique délibéré d'une civilisation avancée précise, appelée dans la Bible hébraïque les Élohim, arrivée sur Terre il y a environ 22 000 ans et qui a mené, au fil de douze ères précessionnelles, un projet de préparation planétaire, de synthèse de la vie et, finalement, de création de l'humanité à son image"],
     ["principal_source_families", "Textes canoniques raëliens (Claude Vorilhon, à partir de 1974) ; cadre pré-raëlien de la Tradition de Jean Sendy (à partir de 1963) ; reconstitution précessionnelle-mythologique du *Moulin d'Hamlet* (Santillana et von Dechend, 1969) ; la Bible hébraïque lue selon une herméneutique propre au cadre ; témoignages religieux, mythologiques et archéologiques interculturels"],
-    ["principal_temporal_framework", "Le cycle précessionnel (Grande Année de ~25 920 ans) divisé en douze ères précessionnelles d'environ 2 160 ans chacune ; la période du corpus s'étend de l'ouverture de l'ère du Capricorne en -21 810 jusqu'à l'actuelle ère du Verseau (limite du corpus 1950, limite ancrée dans la source 1946)"],
+    ["principal_temporal_framework", "Le cycle précessionnel (Grande Année de ~25 920 ans) divisé en douze ères précessionnelles d'environ 2 160 ans chacune ; la période du corpus s'étend de l'ouverture de l'ère du Capricorne en -21 810 jusqu'à l'actuelle ère du Verseau (ouverte en 1946)"],
     ["name_meaning_principal", "Le cycle précessionnel comme « roue du ciel » qui tourne à travers les douze constellations zodiacales au cours de la Grande Année ; le cadre temporel et cosmologique organisateur principal du corpus"],
     ["name_meaning_secondary", "L'image de la roue dans la roue de la vision d'Ézéchiel (Ézéchiel 1:16, אוֹפַן בְּתוֹךְ הָאוֹפָן, *ofan betokh ha-ofan*) et, plus largement, l'imagerie d'engins spatiaux de la Bible hébraïque conservée dans un vocabulaire préscientifique"],
     ["distinguished_from", "Le Mouvement raëlien (le corpus s'appuie sur le matériau source raëlien mais n'est pas affilié au Mouvement raëlien institutionnel et n'exige de ses lecteurs aucun engagement raëlien) ; le cadre pré-raëlien de la Tradition de Sendy (le corpus prolonge largement l'œuvre de Sendy tout en conservant ses principaux gestes interprétatifs) ; la tradition télévisuelle populaire des « anciens extraterrestres » (le corpus s'en tient à un registre savant et à une discipline des sources qui lui font défaut) ; l'étude comparée des religions dominante (le corpus dialogue sérieusement avec elle, mais à partir d'engagements interprétatifs propres)"],
@@ -196,7 +196,7 @@ l'[Ère du Lion](../../timeline/age-of-leo/), l'[Éden](../eden/) dans le Cancer
 le Taureau, les prophètes hébreux dans le Bélier, l'ère chrétienne dans les
 Poissons, et le recouvrement actuel dans l'[Ère du Verseau](../../timeline/age-of-aquarius/).{{ <cite id="genesis" text="[4]" title="Genèse — lue par le corpus comme la mémoire condensée du projet des Élohim" /> }}
 
-{{ <diagram name="world-ages-timeline" alt="Une frise chronologique horizontale des douze ères précessionnelles contiguës, de l'Ère du Capricorne (~21 810 avant notre ère, ouverture du projet) à l'Ère du Verseau (à partir de 1 950 de notre ère, l'ère actuelle), avec les événements clés indiqués sous le Lion, le Cancer, les Gémeaux, le Taureau, le Bélier et les Poissons." caption="Le cadre des ères précessionnelles sous forme de frise : douze ères contiguës d'environ 2 160 ans portant le récit du corpus, de l'ouverture du projet dans l'Ère du Capricorne jusqu'à l'actuelle Ère du Verseau." /> }}
+{{ <diagram name="world-ages-timeline" alt="Une frise chronologique horizontale des douze ères précessionnelles contiguës, de l'Ère du Capricorne (~21 810 avant notre ère, ouverture du projet) à l'Ère du Verseau (à partir de 1946 de notre ère, l'ère actuelle), avec les événements clés indiqués sous le Lion, le Cancer, les Gémeaux, le Taureau, le Bélier et les Poissons." caption="Le cadre des ères précessionnelles sous forme de frise : douze ères contiguës d'environ 2 160 ans portant le récit du corpus, de l'ouverture du projet dans l'Ère du Capricorne jusqu'à l'actuelle Ère du Verseau." /> }}
 
 Parce que la roue tourne bien trop lentement pour être saisie au cours d'une seule
 vie, le cadre soutient que les premières cultures n'ont pas découvert la
@@ -219,8 +219,8 @@ Que l'ensemble du projet des Élohim tienne dans à peu près une Grande Année 
 quelque 25 000 ans de la synthèse humaine à la transition actuelle — est, selon
 cette lecture, délibéré et non fortuit : la roue du ciel a été choisie comme
 horloge maîtresse de l'œuvre. Le moment présent se situe à la cuspide
-Poissons-Verseau, que le corpus date d'environ 1950 de notre ère (1946 étant
-l'ouverture ancrée dans la source), le tournant qu'il lit comme l'ère du
+Poissons-Verseau, que le corpus date de 1946 de notre ère,
+le tournant qu'il lit comme l'ère du
 recouvrement, où la mémoire conservée par la roue redevient lisible. Il s'agit
 d'une affirmation du cadre, explicite dans le corpus et dans ses sources
 raëliennes, mais que la recherche dominante ne formule pas.

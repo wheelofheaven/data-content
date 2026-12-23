@@ -13,7 +13,7 @@ translation_stale = false
 translation_sync = 100
 seo_description = "Wie die Achspräzession funktioniert, wie ihr Zyklus gemessen wird und wie Wheel of Heaven präzessionale Zeitalter nutzt, um seine Deutung antiker Traditionen zu ordnen."
 core_claim_ids = ["woh-claim-0003"]
-core_versions = { woh-claim-0003 = "0.1.0" }
+core_versions = { woh-claim-0003 = "0.2.0" }
 same_as = ["https://www.wikidata.org/wiki/Q83094", "https://en.wikipedia.org/wiki/Axial_precession", "https://www.britannica.com/topic/precession-of-the-equinoxes"]
 featured_order = 5
 redirect_to = { title = "Weltzeitalter", path = "/wiki/world-age/" }
@@ -91,7 +91,7 @@ Die **Präzession** — förmlich **Achspräzession** oder **Präzession der Tag
 
 Das Phänomen wurde erstmals empirisch von dem griechischen Astronomen **Hipparchos von Rhodos** (um 190 – um 120 v. Chr.) um 129–127 v. Chr. erkannt. Als er seine eigenen Positionen der hellen Sterne mit den Messungen des **Timocharis von Alexandria** von etwa 283 v. Chr. verglich, stellte er fest, dass sich die Längen der Sterne in den dazwischenliegenden 150 Jahren alle um etwa 2° relativ zu den Äquinoktialpunkten verschoben hatten. Die **mechanische Erklärung** — die Präzession als Gravitationsdrehmoment von Sonne und Mond auf den Äquatorwulst der Erde — kam mit **Isaac Newton** in den *Philosophiæ Naturalis Principia Mathematica* (1687), Buch III.
 
-Der Rahmen von {% <wiki slug="wheel-of-heaven"> %}Wheel of Heaven{% </wiki> %} liest die Präzession als **chronologische Infrastruktur** für die Deutungsarbeit des Korpus. Die präzessionalen **Zeitalter** datieren die Hauptereignisse des {% <wiki slug="elohim"> %}Elohim{% </wiki> %}-Projekts: die **Jungfrau** (um 13.170 – 11.010 v. Chr.) für die Phase des *yom* 5 aus Genesis 1; den **Löwen** (um 11.010 – 8.850 v. Chr.) für die Synthese des Menschen im *yom* 6; den **Krebs** (um 8.850 – 6.690 v. Chr.) für die vorsintflutliche Zeit des *yom* 7; die **Zwillinge** (um 6.690 – 4.530 v. Chr.) für die Flut des *yom* 8; den **Stier** (um 4.530 – 2.370 v. Chr.) für die sumerische, die ägyptische und die bronzezeitlichen Zivilisationen; den **Widder** (um 2.370 – 210 v. Chr.) für die hebräische Prophetenzeit; die **Fische** (um 210 v. Chr. – 1950 n. Chr.) für die christliche Ära; und den **Wassermann** (ab etwa 1950 n. Chr.) für die gegenwärtige Wiedererlangung. Die kulturübergreifende mythologische Bewahrung präzessionalen Gehalts — entwickelt in **Giorgio de Santillanas und Hertha von Dechends *Hamlet's Mill: An Essay on Myth and the Frame of Time*** (Gambit, 1969){{ <cite id="hamlets-mill" text="[2]" title="Santillana & von Dechend, *Hamlet's Mill* (1969) — the foundational thesis on pre-Hipparchian mythological encoding of precession" /> }} — wird als Beleg für ihre vorhipparchische Überlieferung durch das Material der Quellentraditionen gelesen, mit dem sich der Korpus befasst.
+Der Rahmen von {% <wiki slug="wheel-of-heaven"> %}Wheel of Heaven{% </wiki> %} liest die Präzession als **chronologische Infrastruktur** für die Deutungsarbeit des Korpus. Die präzessionalen **Zeitalter** datieren die Hauptereignisse des {% <wiki slug="elohim"> %}Elohim{% </wiki> %}-Projekts: die **Jungfrau** (um 13.170 – 11.010 v. Chr.) für die Phase des *yom* 5 aus Genesis 1; den **Löwen** (um 11.010 – 8.850 v. Chr.) für die Synthese des Menschen im *yom* 6; den **Krebs** (um 8.850 – 6.690 v. Chr.) für die vorsintflutliche Zeit des *yom* 7; die **Zwillinge** (um 6.690 – 4.530 v. Chr.) für die Flut des *yom* 8; den **Stier** (um 4.530 – 2.370 v. Chr.) für die sumerische, die ägyptische und die bronzezeitlichen Zivilisationen; den **Widder** (um 2.370 – 210 v. Chr.) für die hebräische Prophetenzeit; die **Fische** (um 210 v. Chr. – 1946 n. Chr.) für die christliche Ära; und den **Wassermann** (ab etwa 1946 n. Chr.) für die gegenwärtige Wiedererlangung. Die kulturübergreifende mythologische Bewahrung präzessionalen Gehalts — entwickelt in **Giorgio de Santillanas und Hertha von Dechends *Hamlet's Mill: An Essay on Myth and the Frame of Time*** (Gambit, 1969){{ <cite id="hamlets-mill" text="[2]" title="Santillana & von Dechend, *Hamlet's Mill* (1969) — the foundational thesis on pre-Hipparchian mythological encoding of precession" /> }} — wird als Beleg für ihre vorhipparchische Überlieferung durch das Material der Quellentraditionen gelesen, mit dem sich der Korpus befasst.
 
 ## Das astronomische Phänomen
 
@@ -212,8 +212,8 @@ Die westwärts gerichtete Verschiebung des Frühlingspunkts bringt die **präzes
 | **Zeitalter der Zwillinge** | um 6.690 – 4.530 v. Chr. | um 6.000 – 4.000 v. Chr. |
 | **Zeitalter des Stiers** | um 4.530 – 2.370 v. Chr. | um 4.000 – 2.000 v. Chr. |
 | **Zeitalter des Widders** | um 2.370 – 210 v. Chr. | um 2.000 – 0 v. Chr. |
-| **Zeitalter der Fische** | um 210 v. Chr. – 1950 n. Chr. | um 0 – 2.000 n. Chr. |
-| **Zeitalter des Wassermanns** | ab etwa 1950 n. Chr. | ab etwa 2.000 n. Chr. |
+| **Zeitalter der Fische** | um 210 v. Chr. – 1946 n. Chr. | um 0 – 2.000 n. Chr. |
+| **Zeitalter des Wassermanns** | ab etwa 1946 n. Chr. | ab etwa 2.000 n. Chr. |
 
 Die Übergänge zwischen den Zeitaltern werden in den Traditionen unterschiedlich datiert, abhängig von der Festlegung der Sternbildgrenzen (in der klassischen Astrologie nicht standardisiert), vom Ausgangspunkt und von der Wahl zwischen der modernen astronomischen Rate und der der astrologischen Tradition. Die Rechnung des Rahmens (im gesamten Korpus verwendet) legt die Grenzen auf die ungefähren Daten der Tabelle und behandelt die Übergänge als allmählich und auf rund ±200 Jahre ungefähr.{{ <footnote id="5" /> }} Ihre Zuordnung der Zeitalter zu den Ereignissen des Elohim-Projekts und der prophetischen Überlieferung wird unten behandelt.
 
@@ -229,8 +229,8 @@ Die grundlegendste Verwendung der Präzession ist die als **chronologische Infra
 - **Zwillinge** (um 6.690 – 4.530 v. Chr.) — die Flut des *yom* 8, Noahs Bund und der Krieg im Himmel
 - **Stier** (um 4.530 – 2.370 v. Chr.) — die sumerische, die ägyptische und die bronzezeitlichen Zivilisationen sowie der wichtigste Megalithbau
 - **Widder** (um 2.370 – 210 v. Chr.) — die hebräische Prophetenzeit: von {% <wiki slug="abraham"> %}Abraham{% </wiki> %} bis Mose, der Exodus, die Theophanie am Sinai, die davidische Monarchie, die prophetische Tradition
-- **Fische** (um 210 v. Chr. – 1950 n. Chr.) — die christliche Ära und spätere religiöse Entwicklungen
-- **Wassermann** (ab etwa 1950 n. Chr.) — behandelt als das **Zeitalter der {% <wiki slug="apocalypse"> %}Apokalypse{% </wiki> %}**
+- **Fische** (um 210 v. Chr. – 1946 n. Chr.) — die christliche Ära und spätere religiöse Entwicklungen
+- **Wassermann** (ab etwa 1946 n. Chr.) — behandelt als das **Zeitalter der {% <wiki slug="apocalypse"> %}Apokalypse{% </wiki> %}**
 
 Die eigenen Einträge [Zeitalter der Jungfrau](../../timeline/age-of-virgo/), [Zeitalter des Löwen](../../timeline/age-of-leo/), [Zeitalter des Krebses](../../timeline/age-of-cancer/), [Zeitalter der Zwillinge](../../timeline/age-of-gemini/), [Zeitalter des Stiers](../../timeline/age-of-taurus/), [Zeitalter des Widders](../../timeline/age-of-aries/), [Zeitalter der Fische](../../timeline/age-of-pisces/) und [Zeitalter des Wassermanns](../../timeline/age-of-aquarius/) entfalten jedes Zeitalter; dieser Eintrag legt den Rahmen fest, auf den sie angewiesen sind.
 
@@ -306,7 +306,7 @@ Für den Rahmen bleiben mehrere Fragen offen:
 - **Die Nutzung der Präzession durch die Elohim.** Die Lesart der Präzession als Hilfsmittel der Elohim für Navigation oder chronologische Kalibrierung (nach Biglino) ist offen; der Korpus legt sich nicht auf eine einzige Verwendung fest.
 - **Die genaue Datierung der Übergänge zwischen den Zeitaltern.** Die Rechnung ergibt ungefähre Grenzen mit einer Unsicherheit von ±200 Jahren. Die Grenzen sind Konventionen, keine astronomischen Ereignisse, die auf eine genauere Messung warten.
 - **Das Verhältnis zu den vedischen *Yuga*-Zyklen.** Die vedischen *Yuga*-Zyklen (die *Manvantaras*; die Abfolge *Kali Yuga* / *Dwapara Yuga* / *Treta Yuga* / *Satya Yuga*; das *Mahayuga* von 4,32 Millionen Jahren) sind weit länger als der Präzessionszyklus. Ob die kürzeren Unterteilungen präzessionalen Gehalt bewahren und wie sich die beiden Rahmen zueinander verhalten, ist offen.
-- **Der gegenwärtige Übergang in das Zeitalter des Wassermanns.** Der Rahmen setzt die Grenze zwischen Fischen und Wassermann auf 1950 n. Chr. und folgt damit der Datierung der Ära des Wassermanns im Kanon (verankert in 1946). Andere Traditionen setzen sie unterschiedlich zwischen etwa 1900 n. Chr. und 2700 n. Chr. an (die siderische Grenze nach den Sternbildgrenzen der IAU liegt um 2597 n. Chr.); der Rahmen behandelt die Grenze als Konvention und nicht als scharfe astronomische Linie, wie im Eintrag {% <wiki slug="great-year"> %}Großes Jahr{% </wiki> %} dargelegt.
+- **Der gegenwärtige Übergang in das Zeitalter des Wassermanns.** Der Rahmen setzt die Grenze zwischen Fischen und Wassermann auf 1946 n. Chr. und folgt damit der Datierung der Ära des Wassermanns im Kanon. Andere Traditionen setzen sie unterschiedlich zwischen etwa 1900 n. Chr. und 2700 n. Chr. an (die siderische Grenze nach den Sternbildgrenzen der IAU liegt um 2597 n. Chr.); der Rahmen behandelt die Grenze als Konvention und nicht als scharfe astronomische Linie, wie im Eintrag {% <wiki slug="great-year"> %}Großes Jahr{% </wiki> %} dargelegt.
 
 ## Siehe auch
 

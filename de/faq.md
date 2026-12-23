@@ -36,7 +36,7 @@ Die Hypothese hat fünf miteinander verbundene Teile:
 2. **Die Elohim sind eine fortgeschrittene menschliche Zivilisation, keine übernatürlichen Wesen.** Sie waren biologisch mit der Menschheit verwandt, technologisch weit voraus und in ein bewusstes wissenschaftliches Projekt auf der Erde eingebunden.
 3. **Was wir als Religion geerbt haben, ist die lange Erinnerung an ihre Arbeit.** Die religiösen Traditionen der Menschheit bewahren in verdichteter und oft mystifizierter Form einen historisch genauen Bericht über die Eingriffe der Elohim-Zivilisation über etwa zweiundzwanzigtausend Jahre hinweg.
 4. **Das Werk wurde entlang des Präzessionszyklus organisiert.** Das langsame ~25.920-jährige Taumeln der Erdachse ist der Kalender, der das Projekt aufzeichnet. Zwölf Zeitalter von jeweils etwa 2.160 Jahren unterteilen das Große Jahr.
-5. **Das gegenwärtige Zeitalter ist das Zeitalter der Offenbarung.** Das Zeitalter des Wassermanns, das 1950 begann, ist das Zeitalter, in dem die lange Erinnerung für eine wissenschaftlich befähigte Menschheit lesbar wird.
+5. **Das gegenwärtige Zeitalter ist das Zeitalter der Offenbarung.** Das Zeitalter des Wassermanns, das 1946 begann, ist das Zeitalter, in dem die lange Erinnerung für eine wissenschaftlich befähigte Menschheit lesbar wird.
 
 Die Hypothese wird angeboten, um erprobt, bewertet und gegen Alternativen geprüft zu werden. Sie wird nicht als gesicherte Tatsache behauptet.
 """
@@ -128,7 +128,7 @@ question = "Was ist der Präzessionszyklus, in einfachen Worten?"
 answer = """
 Die Erdachse ist um etwa 23,5° geneigt, und sie zeigt nicht in eine feste Richtung im Raum. Wie ein Kreisel zeichnet die Achse einen langsamen Kreis am Himmel und vollendet einen vollständigen Umlauf etwa alle 25.920 Jahre. Diese Bewegung heißt *Präzession der Tagundnachtgleichen*.
 
-Die praktische Konsequenz ist, dass das Sternbild, das zur Frühlings-Tagundnachtgleiche hinter der Sonne aufgeht, langsam westwärts durch den Tierkreis wandert. Bis etwa 210 v. Chr. war es der Widder; die folgenden zwei Jahrtausende waren es die Fische; seit 1950 ist es, nach der Chronologie des Korpus, der Wassermann. Der Zyklus wiederholt sich alle ~26.000 Jahre.
+Die praktische Konsequenz ist, dass das Sternbild, das zur Frühlings-Tagundnachtgleiche hinter der Sonne aufgeht, langsam westwärts durch den Tierkreis wandert. Bis etwa 210 v. Chr. war es der Widder; die folgenden zwei Jahrtausende waren es die Fische; seit 1946 ist es, nach der Chronologie des Korpus, der Wassermann. Der Zyklus wiederholt sich alle ~26.000 Jahre.
 
 Geteilt durch die zwölf Sternbilder des Tierkreises ergibt dieser Zyklus *Präzessionszeitalter* von je etwa 2.160 Jahren. Das Korpus nutzt diese Zeitalter als seinen chronologischen Rahmen. Mehr dazu im Wiki-Eintrag [Präzession](/de/wiki/precession/).
 """
@@ -149,12 +149,12 @@ Die zwölf Präzessionszeitalter sind nach den Sternbildern des Tierkreises bena
 - Zwillinge — –6.690 bis –4.530
 - Stier — –4.530 bis –2.370
 - Widder — –2.370 bis –210
-- Fische — –210 bis 1.950
-- Wassermann — 1.950 bis 4.110
+- Fische — –210 bis 1946
+- Wassermann — 1946 bis 4106
 
 Der Rahmen stützt sich auf die präzessions-mythologische Forschung von Giorgio de Santillana und Hertha von Dechend (*Hamlet's Mill*, 1969), die rekonstruierten, wie die antike Welt den Präzessionszyklus in religiöser und mythologischer Symbolik über viele unabhängige Traditionen hinweg kodierte.
 
-Die Grenzen zwischen den Zeitaltern werden durch Gleichteilung des Tierkreises gesetzt (die astronomischen IAU-Sternbildgrenzen unterteilen die Ekliptik nicht gleichmäßig). Die Daten sind die Arbeitschronologie des Korpus, abgeleitet aus astronomischer Berechnung der Position der Tagundnachtgleichen gegenüber dem gleichmäßig geteilten Tierkreis.
+Die Grenzen zwischen den Zeitaltern werden durch Gleichteilung des Tierkreises gesetzt (die astronomischen IAU-Sternbildgrenzen unterteilen die Ekliptik nicht gleichmäßig). Die Daten sind die Arbeitschronologie des Korpus, abgeleitet aus astronomischer Berechnung der Position der Tagundnachtgleichen gegenüber dem gleichmäßig geteilten Tierkreis. Der Wassermann beginnt 1946, in dem Jahr, das der Kanon als erstes der neuen Ära zählt; die Fische sind deshalb vier Jahre kürzer als die übrigen Zeitalter.
 """
 
 [[extra.faq_groups.items]]
@@ -179,7 +179,7 @@ Mehr dazu im Wiki-Eintrag [Elohim](/de/wiki/elohim/).
 slug = "what-age-are-we-in"
 question = "In welchem Zeitalter befinden wir uns jetzt?"
 answer = """
-Im Zeitalter des Wassermanns, nach der Arbeitschronologie des Korpus. Das Zeitalter begann um 1950 und wird die nächsten ~2.160 Jahre andauern. Das Korpus liest den Wassermann-Wasserträger in seinem wörtlichsten Sinn: das Zeitalter, in dem ausgegossen wird, was eingeschlossen war.
+Im Zeitalter des Wassermanns, nach der Arbeitschronologie des Korpus. Das Zeitalter begann um 1946 und wird die nächsten ~2.160 Jahre andauern. Das Korpus liest den Wassermann-Wasserträger in seinem wörtlichsten Sinn: das Zeitalter, in dem ausgegossen wird, was eingeschlossen war.
 
 Konkrete Ereignisse, die das Korpus als Marker des wassermannschen Beginns identifiziert: die nukleare Schwelle von 1945, die Wiedererrichtung Israels 1948, die Veröffentlichung von *Hamlet's Mill* 1969, der Vorilhon-Kontakt 1973, der Abschluss des Humangenomprojekts 2003 sowie die fortschreitende Reife der Synthetischen Biologie und der Exoplaneten-Astronomie.
 

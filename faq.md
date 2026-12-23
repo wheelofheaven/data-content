@@ -36,7 +36,7 @@ The hypothesis has five interconnected parts:
 2. **The Elohim are an advanced human civilization, not supernatural beings.** They were biologically related to humanity, technologically far in advance, and engaged in a deliberate scientific project on Earth.
 3. **What we have inherited as religion is the long memory of their work.** The religious traditions of humanity preserve, in compressed and often mystified form, an accurate historical record of the Elohim civilization's interventions across approximately twenty-two thousand years.
 4. **The work was organized along the precessional cycle.** The slow ~25,920-year wobble of Earth's axis is the calendar that records the project. Twelve ages of approximately 2,160 years each subdivide the Great Year.
-5. **The current age is the age of disclosure.** The Aquarian age, opening in 1950, is the age in which the long memory becomes legible to a humanity scientifically capable of evaluating it.
+5. **The current age is the age of disclosure.** The Aquarian age, opening in 1946, is the age in which the long memory becomes legible to a humanity scientifically capable of evaluating it.
 
 The hypothesis is offered to be tried, evaluated, and tested against alternatives. It is not asserted as established fact.
 """
@@ -128,7 +128,7 @@ question = "What is the precessional cycle, in plain language?"
 answer = """
 Earth's axis is tilted at about 23.5°, and it doesn't point in a fixed direction in space. Like a spinning top, the axis traces a slow circle in the sky, completing one full circuit every approximately 25,920 years. This motion is called the *precession of the equinoxes*.
 
-The practical consequence is that the constellation rising behind the sun on the spring equinox slowly shifts westward through the zodiac. Until about 210 BCE it was Aries; for the next two millennia it was Pisces; since 1950, on the corpus's chronology, it has been Aquarius. The cycle repeats every ~26,000 years.
+The practical consequence is that the constellation rising behind the sun on the spring equinox slowly shifts westward through the zodiac. Until about 210 BCE it was Aries; for the next two millennia it was Pisces; since 1946, on the corpus's chronology, it has been Aquarius. The cycle repeats every ~26,000 years.
 
 Divided by the twelve constellations of the zodiac, that cycle yields *precessional ages* of about 2,160 years each. The corpus uses these ages as its chronological framework. For more, see the [Precession](/wiki/precession/) wiki entry.
 """
@@ -149,12 +149,12 @@ The twelve precessional ages are named for the constellations of the zodiac. The
 - Gemini — –6,690 to –4,530
 - Taurus — –4,530 to –2,370
 - Aries — –2,370 to –210
-- Pisces — –210 to 1,950
-- Aquarius — 1,950 to 4,110
+- Pisces — –210 to 1946
+- Aquarius — 1946 to 4106
 
 The framework draws on the precessional-mythology research of Giorgio de Santillana and Hertha von Dechend (*Hamlet's Mill*, 1969), who reconstructed how the ancient world encoded the precessional cycle in religious and mythological symbolism across many independent traditions.
 
-The boundaries between ages are set by equal divisions of the zodiac (the IAU astronomical constellation boundaries don't divide the ecliptic equally). The dates are the corpus's working chronology, derived from astronomical calculation of the equinoxes' position against the equal-sign zodiac.
+The boundaries between ages are set by equal divisions of the zodiac (the IAU astronomical constellation boundaries don't divide the ecliptic equally). The dates are the corpus's working chronology, derived from astronomical calculation of the equinoxes' position against the equal-sign zodiac. Aquarius opens in 1946, the year the canon counts as the first of the new era, so Pisces is four years shorter than the other ages.
 """
 
 [[extra.faq_groups.items]]
@@ -179,7 +179,7 @@ For more, see the [Elohim](/wiki/elohim/) wiki entry.
 slug = "what-age-are-we-in"
 question = "What age are we in now?"
 answer = """
-The Age of Aquarius, on the corpus's working chronology. The age opened around 1950 and will run for the next ~2,160 years. The corpus reads the Aquarian water-bearer at its most literal: the age in which what has been contained is poured out.
+The Age of Aquarius, on the corpus's working chronology. The age opened around 1946 and will run for the next ~2,160 years. The corpus reads the Aquarian water-bearer at its most literal: the age in which what has been contained is poured out.
 
 Specific events the corpus identifies as marking the Aquarian opening: the 1945 nuclear threshold, the 1948 re-establishment of Israel, the 1969 publication of *Hamlet's Mill*, the 1973 Vorilhon contact, the 2003 completion of the Human Genome Project, and the ongoing maturation of synthetic biology and exoplanet astronomy.
 

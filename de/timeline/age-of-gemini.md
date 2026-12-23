@@ -12,7 +12,7 @@ source_updated = "2026-11-11"
 translation_stale = false
 translation_sync = 100
 claim_type = "inferred"
-core_versions = { woh-claim-0003 = "0.1.0", woh-claim-0071 = "0.3.1" }
+core_versions = { woh-claim-0003 = "0.2.0", woh-claim-0071 = "0.3.1" }
 core_claim_ids = ["woh-claim-0003", "woh-claim-0071"]
 symbol = "♊"
 color = "blue"

@@ -12,7 +12,7 @@ source_updated = "2026-11-08"
 translation_stale = false
 translation_sync = 100
 core_claim_ids = ["woh-claim-0003"]
-core_versions = { woh-claim-0003 = "0.1.0" }
+core_versions = { woh-claim-0003 = "0.2.0" }
 same_as = ["https://www.wikidata.org/wiki/Q10862179", "https://en.wikipedia.org/wiki/Great_Year"]
 featured_order = 6
 redirect_to = { title = "Era del Mundo", path = "/wiki/world-age/" }

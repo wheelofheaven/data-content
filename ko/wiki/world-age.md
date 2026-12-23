@@ -33,7 +33,7 @@ rows = [
     ["zodiacal_basis", "황도대의 열두 별자리로, 세차 주기에 걸쳐 춘분의 태양이 차례로 그 별자리들을 배경으로 떠오름; 춘분점은 약 2,160년마다 한 별자리씩 황도대를 거슬러(서쪽으로) 이동함"],
     ["precessional_direction", "황도대를 거슬러 감(염소자리 → 사수자리 → 전갈자리 → 천칭자리 → 처녀자리 → 사자자리 → 게자리 → 쌍둥이자리 → 황소자리 → 양자리 → 물고기자리 → 물병자리 → 다시 염소자리)"],
     ["great_year_total", "12시대 × 2,160년 = 25,920년(세차 주기 전체로, 플라톤년, 대년, 또는 *annus magnus*라고도 함)"],
-    ["current_age", "물병자리 시대(코퍼스 경계 기원후 1950년; 원전에 근거한 개막 기원후 1946년), 기원후 약 4110년까지 이어짐"],
+    ["current_age", "물병자리 시대(기원후 1946년 개막), 기원후 약 4106년까지 이어짐"],
     ["corpus_operational_period", "기원전 약 21,810년 염소자리 시대의 시작부터 현재의 물병자리 시대까지 — 열두 세차 시대에 걸친 약 22,000년으로, 엘로힘 창조 프로젝트의 대략 한 대년 전체"],
     ["foundational_scholarship", "조르조 데 산틸라나와 헤르타 폰 데헨트, *Hamlet's Mill: An Essay on Myth and the Frame of Time*(Gambit, 1969) — 코퍼스의 세차 틀을 위한 주요 학술적 닻"],
     ["distinguished_from", "주류 점성술의 회귀 황도대(실제 별자리가 아니라 계절에 묶인 궁으로, 세차와 분리됨), 뉴에이지의 '물병자리 시대'(여러 관례로 연대가 정해짐), 회귀 틀과 세차 틀을 자주 혼동하는 느슨한 대중적 '점성술적 시대'"],
@@ -137,8 +137,8 @@ message across the world.
 | [Gemini](../../timeline/age-of-gemini/) | ~6,690 – 4,530 BCE | The flood; Noah |
 | [Taurus](../../timeline/age-of-taurus/) | ~4,530 – 2,370 BCE | Post-flood recovery; Babel; the patriarchs |
 | [Aries](../../timeline/age-of-aries/) | ~2,370 – 210 BCE | Mosaic law; the Hebrew prophets; the Axial Age |
-| [Pisces](../../timeline/age-of-pisces/) | ~210 BCE – 1950 CE | Christianity, Islam; universal distribution |
-| [Aquarius](../../timeline/age-of-aquarius/) | 1950 – ~4110 CE | The present age: revelation and inheritance |
+| [Pisces](../../timeline/age-of-pisces/) | ~210 BCE – 1946 CE | Christianity, Islam; universal distribution |
+| [Aquarius](../../timeline/age-of-aquarius/) | 1946 – ~4106 CE | The present age: revelation and inheritance |
 
 {% <info title="Explore the data"> %}
 The corpus's twelve World Ages are published as the
@@ -173,10 +173,9 @@ abolition and had no reason to instruct it. Stated plainly, this is a claim
 internal to the canon; the corpus does not present it as mainstream science.
 
 **The current age and the second Great Year.** The present World Age is the **Age
-of Aquarius**. The corpus dates its opening to 1950 CE as a round boundary, with
-the source-anchored alternative of 1946 — the year of Vorilhon's birth — marking
-the operational threshold.{{ <cite id="the-book-which-tells-the-truth" text="[2]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — the Aquarian-opening identification and the 1946 anchor" /> }}
-The age runs to about 4110 CE, when the equinox returns to Capricorn and a second
+of Aquarius**. The corpus dates its opening to 1946 CE, the year of
+Vorilhon's birth, which the canon counts as the first year of the new era.{{ <cite id="the-book-which-tells-the-truth" text="[2]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — the Aquarian-opening identification and the 1946 anchor" /> }}
+The age runs to about 4106 CE, when the equinox returns to Capricorn and a second
 Great Year begins. The corpus reads that turn as the closure of the first Great
 Year, the cycle across which the Elohim's creation project has unfolded, and the
 opening of a second in which humanity itself becomes the creating civilization,
@@ -192,9 +191,9 @@ The larger nested-scales cosmology this belongs to is treated in the
 a complementary account of the Aquarian opening as the moment of a major
 civilizational turn, read through the same precessional lens the corpus
 uses.{{ <cite id="the-coming-of-the-gods" text="[5]" title="Sendy, *L'ère du Verseau* (1970), translated as *The Coming of the Gods* — the principal Sendy treatment of the Aquarian age" /> }}
-Sendy's 1946 boundary and the corpus's smoother 1950 boundary do not displace
-each other; the first records the source's specific dating, the second the
-corpus's round-numbered chronology.
+Sendy's 1950 boundary and the corpus's 1946 boundary do not displace each
+other; the first is reckoned from the zodiacal signs, the second is the canon's
+own count.
 
 ## Comparative cycles
 

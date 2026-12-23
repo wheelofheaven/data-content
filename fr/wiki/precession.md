@@ -13,7 +13,7 @@ translation_stale = false
 translation_sync = 100
 seo_description = "Comment fonctionne la précession axiale, comment son cycle est mesuré, et comment Wheel of Heaven utilise les ères précessionnelles pour organiser son interprétation des traditions anciennes."
 core_claim_ids = ["woh-claim-0003"]
-core_versions = { woh-claim-0003 = "0.1.0" }
+core_versions = { woh-claim-0003 = "0.2.0" }
 same_as = ["https://www.wikidata.org/wiki/Q83094", "https://en.wikipedia.org/wiki/Axial_precession", "https://www.britannica.com/topic/precession-of-the-equinoxes"]
 featured_order = 5
 redirect_to = { title = "Âge du monde", path = "/wiki/world-age/" }
@@ -91,7 +91,7 @@ La **précession** — formellement **précession axiale** ou **précession des 
 
 Le phénomène a été identifié empiriquement pour la première fois par l'astronome grec **Hipparque de Rhodes** (vers 190 - vers 120 av. J.-C.), vers 129-127 av. J.-C. En comparant ses propres positions des étoiles brillantes aux mesures de **Timocharis d'Alexandrie**, datant d'environ 283 av. J.-C., il constata que les longitudes des étoiles s'étaient toutes déplacées d'environ 2° par rapport aux points équinoxiaux au cours des 150 années écoulées. L'**explication mécanique** — la précession comme couple gravitationnel exercé par le Soleil et la Lune sur le renflement équatorial de la Terre — est venue avec **Isaac Newton** dans les *Philosophiæ Naturalis Principia Mathematica* (1687), livre III.
 
-Le cadre {% <wiki slug="wheel-of-heaven"> %}Wheel of Heaven{% </wiki> %} lit la précession comme une **infrastructure chronologique** pour le travail d'interprétation du corpus. Les **Ères** précessionnelles datent les principaux événements du projet des {% <wiki slug="elohim"> %}Élohim{% </wiki> %} : la **Vierge** (vers 13 170 - 11 010 av. J.-C.) pour la phase du *yom* 5 de Genèse 1 ; le **Lion** (vers 11 010 - 8 850 av. J.-C.) pour la synthèse humaine du *yom* 6 ; le **Cancer** (vers 8 850 - 6 690 av. J.-C.) pour la période antédiluvienne du *yom* 7 ; les **Gémeaux** (vers 6 690 - 4 530 av. J.-C.) pour le Déluge du *yom* 8 ; le **Taureau** (vers 4 530 - 2 370 av. J.-C.) pour les civilisations sumérienne, égyptienne et de l'âge du bronze ; le **Bélier** (vers 2 370 - 210 av. J.-C.) pour la période prophétique hébraïque ; les **Poissons** (vers 210 av. J.-C. - 1950 apr. J.-C.) pour l'ère chrétienne ; et le **Verseau** (à partir de 1950 apr. J.-C. environ) pour le recouvrement contemporain. La préservation interculturelle d'un contenu précessionnel dans les mythes — développée dans ***Le Moulin d'Hamlet : essai sur le mythe et la structure du temps* de Giorgio de Santillana et Hertha von Dechend** (Gambit, 1969){{ <cite id="hamlets-mill" text="[2]" title="Santillana et von Dechend, *Le Moulin d'Hamlet* (1969) — la thèse fondatrice de l'encodage mythologique pré-hipparchien de la précession" /> }} — est lue comme la preuve de sa transmission pré-hipparchienne à travers le matériau des traditions sources qu'étudie le corpus.
+Le cadre {% <wiki slug="wheel-of-heaven"> %}Wheel of Heaven{% </wiki> %} lit la précession comme une **infrastructure chronologique** pour le travail d'interprétation du corpus. Les **Ères** précessionnelles datent les principaux événements du projet des {% <wiki slug="elohim"> %}Élohim{% </wiki> %} : la **Vierge** (vers 13 170 - 11 010 av. J.-C.) pour la phase du *yom* 5 de Genèse 1 ; le **Lion** (vers 11 010 - 8 850 av. J.-C.) pour la synthèse humaine du *yom* 6 ; le **Cancer** (vers 8 850 - 6 690 av. J.-C.) pour la période antédiluvienne du *yom* 7 ; les **Gémeaux** (vers 6 690 - 4 530 av. J.-C.) pour le Déluge du *yom* 8 ; le **Taureau** (vers 4 530 - 2 370 av. J.-C.) pour les civilisations sumérienne, égyptienne et de l'âge du bronze ; le **Bélier** (vers 2 370 - 210 av. J.-C.) pour la période prophétique hébraïque ; les **Poissons** (vers 210 av. J.-C. - 1946 apr. J.-C.) pour l'ère chrétienne ; et le **Verseau** (à partir de 1946 apr. J.-C. environ) pour le recouvrement contemporain. La préservation interculturelle d'un contenu précessionnel dans les mythes — développée dans ***Le Moulin d'Hamlet : essai sur le mythe et la structure du temps* de Giorgio de Santillana et Hertha von Dechend** (Gambit, 1969){{ <cite id="hamlets-mill" text="[2]" title="Santillana et von Dechend, *Le Moulin d'Hamlet* (1969) — la thèse fondatrice de l'encodage mythologique pré-hipparchien de la précession" /> }} — est lue comme la preuve de sa transmission pré-hipparchienne à travers le matériau des traditions sources qu'étudie le corpus.
 
 ## Le phénomène astronomique
 
@@ -212,8 +212,8 @@ Le déplacement vers l'ouest du point vernal produit les **Ères précessionnell
 | **Ère des Gémeaux** | vers 6 690 - 4 530 av. J.-C. | vers 6 000 - 4 000 av. J.-C. |
 | **Ère du Taureau** | vers 4 530 - 2 370 av. J.-C. | vers 4 000 - 2 000 av. J.-C. |
 | **Ère du Bélier** | vers 2 370 - 210 av. J.-C. | vers 2 000 - 0 av. J.-C. |
-| **Ère des Poissons** | vers 210 av. J.-C. - 1950 apr. J.-C. | vers 0 - 2 000 apr. J.-C. |
-| **Ère du Verseau** | à partir de 1950 apr. J.-C. environ | à partir de 2 000 apr. J.-C. environ |
+| **Ère des Poissons** | vers 210 av. J.-C. - 1946 apr. J.-C. | vers 0 - 2 000 apr. J.-C. |
+| **Ère du Verseau** | à partir de 1946 apr. J.-C. environ | à partir de 2 000 apr. J.-C. environ |
 
 Les transitions entre les Ères sont datées diversement selon les traditions, en fonction de la définition des limites des constellations (non normalisée dans l'astrologie classique), du point de référence initial et du choix entre le taux astronomique moderne et celui de la tradition astrologique. Le calcul du cadre (employé dans tout le corpus) place les frontières aux dates approximatives du tableau, en traitant les transitions comme graduelles et approximatives à environ ±200 ans près.{{ <footnote id="5" /> }} Son identification des Ères avec les événements du projet des Élohim et du témoignage prophétique est traitée ci-dessous.
 
@@ -229,8 +229,8 @@ L'usage le plus fondamental de la précession est celui d'une **infrastructure c
 - **Gémeaux** (vers 6 690 - 4 530 av. J.-C.) — le Déluge du *yom* 8, l'alliance de Noé et la guerre au ciel
 - **Taureau** (vers 4 530 - 2 370 av. J.-C.) — les civilisations sumérienne, égyptienne et de l'âge du bronze, et les principales constructions mégalithiques
 - **Bélier** (vers 2 370 - 210 av. J.-C.) — la période prophétique hébraïque : d'{% <wiki slug="abraham"> %}Abraham{% </wiki> %} à Moïse, l'Exode, la théophanie du Sinaï, la monarchie davidique, la tradition prophétique
-- **Poissons** (vers 210 av. J.-C. - 1950 apr. J.-C.) — l'ère chrétienne et les développements religieux ultérieurs
-- **Verseau** (à partir de 1950 apr. J.-C. environ) — traitée comme l'**Ère de l'{% <wiki slug="apocalypse"> %}Apocalypse{% </wiki> %}**
+- **Poissons** (vers 210 av. J.-C. - 1946 apr. J.-C.) — l'ère chrétienne et les développements religieux ultérieurs
+- **Verseau** (à partir de 1946 apr. J.-C. environ) — traitée comme l'**Ère de l'{% <wiki slug="apocalypse"> %}Apocalypse{% </wiki> %}**
 
 Les entrées consacrées à l'[Ère de la Vierge](../../timeline/age-of-virgo/), à l'[Ère du Lion](../../timeline/age-of-leo/), à l'[Ère du Cancer](../../timeline/age-of-cancer/), à l'[Ère des Gémeaux](../../timeline/age-of-gemini/), à l'[Ère du Taureau](../../timeline/age-of-taurus/), à l'[Ère du Bélier](../../timeline/age-of-aries/), à l'[Ère des Poissons](../../timeline/age-of-pisces/) et à l'[Ère du Verseau](../../timeline/age-of-aquarius/) développent chaque Ère ; cette entrée établit le cadre dont elles dépendent.
 
@@ -306,7 +306,7 @@ Plusieurs questions restent ouvertes pour le cadre :
 - **L'usage de la précession par les Élohim.** La lecture de la précession comme aide à la navigation ou à l'étalonnage chronologique pour les Élohim (selon Biglino) reste ouverte ; le corpus ne s'engage pas sur un usage unique.
 - **La datation précise des transitions entre les Ères.** Le calcul donne des frontières approximatives, avec une incertitude de ±200 ans. Ces frontières sont des conventions, et non des événements astronomiques en attente d'une mesure plus précise.
 - **Le rapport aux cycles védiques des *yugas*.** Les cycles védiques des *yugas* (les *manvantaras* ; la séquence *Kali Yuga* / *Dwapara Yuga* / *Treta Yuga* / *Satya Yuga* ; le *Mahayuga* de 4,32 millions d'années) sont bien plus longs que le cycle précessionnel. La question de savoir si les subdivisions plus courtes préservent un contenu précessionnel, et comment les deux cadres se rapportent l'un à l'autre, reste ouverte.
-- **La transition contemporaine vers l'Ère du Verseau.** Le cadre place la frontière entre les Poissons et le Verseau en 1950 apr. J.-C., suivant la datation canonique de l'ère du Verseau (ancrée en 1946). D'autres traditions la placent diversement entre environ 1900 et 2700 apr. J.-C. (la frontière sidérale selon les limites des constellations de l'UAI tombe vers 2597 apr. J.-C.) ; le cadre traite cette frontière comme une convention plutôt que comme une ligne astronomique nette, comme l'expose l'entrée {% <wiki slug="great-year"> %}Grande Année{% </wiki> %}.
+- **La transition contemporaine vers l'Ère du Verseau.** Le cadre place la frontière entre les Poissons et le Verseau en 1946 apr. J.-C., suivant la datation canonique de l'ère du Verseau. D'autres traditions la placent diversement entre environ 1900 et 2700 apr. J.-C. (la frontière sidérale selon les limites des constellations de l'UAI tombe vers 2597 apr. J.-C.) ; le cadre traite cette frontière comme une convention plutôt que comme une ligne astronomique nette, comme l'expose l'entrée {% <wiki slug="great-year"> %}Grande Année{% </wiki> %}.
 
 ## Voir aussi
 

@@ -7,7 +7,7 @@ aliases = ["/intro/age-of-cancer/", "/wiki/age-of-cancer/"]
 
 [extra]
 core_claim_ids = ["woh-claim-0003", "woh-claim-0076"]
-core_versions = { woh-claim-0003 = "0.1.0", woh-claim-0076 = "0.1.2" }
+core_versions = { woh-claim-0003 = "0.2.0", woh-claim-0076 = "0.1.2" }
 symbol = "♋"
 color = "teal"
 claim_type = "inferred"

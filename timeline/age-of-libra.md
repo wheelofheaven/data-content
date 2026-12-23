@@ -7,7 +7,7 @@ aliases = ["/intro/age-of-libra/", "/wiki/age-of-libra/"]
 
 [extra]
 core_claim_ids = ["woh-claim-0003"]
-core_versions = { woh-claim-0003 = "0.1.0" }
+core_versions = { woh-claim-0003 = "0.2.0" }
 symbol = "♎"
 color = "green"
 claim_type = "inferred"

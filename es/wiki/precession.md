@@ -13,7 +13,7 @@ translation_stale = false
 translation_sync = 100
 seo_description = "Cómo funciona la precesión axial, cómo se mide su ciclo y cómo Wheel of Heaven usa las eras precesionales para organizar su interpretación de las tradiciones antiguas."
 core_claim_ids = ["woh-claim-0003"]
-core_versions = { woh-claim-0003 = "0.1.0" }
+core_versions = { woh-claim-0003 = "0.2.0" }
 same_as = ["https://www.wikidata.org/wiki/Q83094", "https://en.wikipedia.org/wiki/Axial_precession", "https://www.britannica.com/topic/precession-of-the-equinoxes"]
 featured_order = 5
 redirect_to = { title = "Era del Mundo", path = "/wiki/world-age/" }
@@ -91,7 +91,7 @@ La **precesión** — formalmente **precesión axial** o **precesión de los equ
 
 El fenómeno fue identificado empíricamente por primera vez por el astrónomo griego **Hiparco de Rodas** (c. 190 – c. 120 a. e. c.) hacia 129–127 a. e. c. Al comparar sus propias posiciones de las estrellas brillantes con las mediciones de **Timocares de Alejandría** de hacia 283 a. e. c., encontró que las longitudes de las estrellas se habían desplazado todas aproximadamente 2° respecto a los puntos equinocciales en los 150 años transcurridos. La **explicación mecánica** — la precesión como par gravitatorio del Sol y la Luna sobre el abultamiento ecuatorial de la Tierra — llegó con **Isaac Newton** en los *Philosophiæ Naturalis Principia Mathematica* (1687), Libro III.
 
-El marco {% <wiki slug="wheel-of-heaven"> %}Wheel of Heaven{% </wiki> %} lee la precesión como **infraestructura cronológica** para el trabajo interpretativo del corpus. Las **eras** precesionales fechan los principales acontecimientos del proyecto de los {% <wiki slug="elohim"> %}Elohim{% </wiki> %}: **Virgo** (c. 13.170 – 11.010 a. e. c.) para la fase del *yom* 5 de Génesis 1; **Leo** (c. 11.010 – 8.850 a. e. c.) para la síntesis humana del *yom* 6; **Cáncer** (c. 8.850 – 6.690 a. e. c.) para el período antediluviano del *yom* 7; **Géminis** (c. 6.690 – 4.530 a. e. c.) para el Diluvio del *yom* 8; **Tauro** (c. 4.530 – 2.370 a. e. c.) para las civilizaciones sumeria, egipcia y de la Edad del Bronce; **Aries** (c. 2.370 – 210 a. e. c.) para el período profético hebreo; **Piscis** (c. 210 a. e. c. – 1950 e. c.) para la era cristiana; y **Acuario** (desde c. 1950 e. c.) para la recuperación contemporánea. La preservación mitológica transcultural del contenido precesional — desarrollada en ***El molino de Hamlet: ensayo sobre el mito y el armazón del tiempo* de Giorgio de Santillana y Hertha von Dechend** (Gambit, 1969){{ <cite id="hamlets-mill" text="[2]" title="Santillana y von Dechend, *El molino de Hamlet* (1969) — la tesis fundacional sobre la codificación mitológica de la precesión anterior a Hiparco" /> }} — se lee como prueba de su transmisión anterior a Hiparco a través del material de las tradiciones fuente con el que trabaja el corpus.
+El marco {% <wiki slug="wheel-of-heaven"> %}Wheel of Heaven{% </wiki> %} lee la precesión como **infraestructura cronológica** para el trabajo interpretativo del corpus. Las **eras** precesionales fechan los principales acontecimientos del proyecto de los {% <wiki slug="elohim"> %}Elohim{% </wiki> %}: **Virgo** (c. 13.170 – 11.010 a. e. c.) para la fase del *yom* 5 de Génesis 1; **Leo** (c. 11.010 – 8.850 a. e. c.) para la síntesis humana del *yom* 6; **Cáncer** (c. 8.850 – 6.690 a. e. c.) para el período antediluviano del *yom* 7; **Géminis** (c. 6.690 – 4.530 a. e. c.) para el Diluvio del *yom* 8; **Tauro** (c. 4.530 – 2.370 a. e. c.) para las civilizaciones sumeria, egipcia y de la Edad del Bronce; **Aries** (c. 2.370 – 210 a. e. c.) para el período profético hebreo; **Piscis** (c. 210 a. e. c. – 1946 e. c.) para la era cristiana; y **Acuario** (desde c. 1946 e. c.) para la recuperación contemporánea. La preservación mitológica transcultural del contenido precesional — desarrollada en ***El molino de Hamlet: ensayo sobre el mito y el armazón del tiempo* de Giorgio de Santillana y Hertha von Dechend** (Gambit, 1969){{ <cite id="hamlets-mill" text="[2]" title="Santillana y von Dechend, *El molino de Hamlet* (1969) — la tesis fundacional sobre la codificación mitológica de la precesión anterior a Hiparco" /> }} — se lee como prueba de su transmisión anterior a Hiparco a través del material de las tradiciones fuente con el que trabaja el corpus.
 
 ## El fenómeno astronómico
 
@@ -212,8 +212,8 @@ El desplazamiento hacia el oeste del equinoccio vernal produce las **eras preces
 | **Era de Géminis** | c. 6.690 – 4.530 a. e. c. | c. 6.000 – 4.000 a. e. c. |
 | **Era de Tauro** | c. 4.530 – 2.370 a. e. c. | c. 4.000 – 2.000 a. e. c. |
 | **Era de Aries** | c. 2.370 – 210 a. e. c. | c. 2.000 – 0 a. e. c. |
-| **Era de Piscis** | c. 210 a. e. c. – 1950 e. c. | c. 0 – 2.000 e. c. |
-| **Era de Acuario** | desde c. 1950 e. c. | desde c. 2.000 e. c. |
+| **Era de Piscis** | c. 210 a. e. c. – 1946 e. c. | c. 0 – 2.000 e. c. |
+| **Era de Acuario** | desde c. 1946 e. c. | desde c. 2.000 e. c. |
 
 Las transiciones entre eras se fechan de manera diversa según las tradiciones, en función de la definición de las fronteras de las constelaciones (no estandarizada en la astrología clásica), del punto de referencia inicial y de la elección entre la tasa astronómica moderna y la de la tradición astrológica. El cómputo del marco (usado en todo el corpus) sitúa las fronteras en las fechas aproximadas de la tabla, y trata las transiciones como graduales y aproximadas, con un margen de unos ±200 años.{{ <footnote id="5" /> }} Su identificación de las eras con los acontecimientos del proyecto de los Elohim y con el registro profético se trata más abajo.
 
@@ -229,8 +229,8 @@ El uso más básico de la precesión es como **infraestructura cronológica**. {
 - **Géminis** (c. 6.690 – 4.530 a. e. c.) — el Diluvio del *yom* 8, la alianza de Noé y la guerra en el cielo
 - **Tauro** (c. 4.530 – 2.370 a. e. c.) — las civilizaciones sumeria, egipcia y de la Edad del Bronce, y la principal construcción megalítica
 - **Aries** (c. 2.370 – 210 a. e. c.) — el período profético hebreo: de {% <wiki slug="abraham"> %}Abraham{% </wiki> %} a Moisés, el Éxodo, la teofanía del Sinaí, la monarquía davídica, la tradición profética
-- **Piscis** (c. 210 a. e. c. – 1950 e. c.) — la era cristiana y los desarrollos religiosos posteriores
-- **Acuario** (desde c. 1950 e. c.) — tratada como la **Era del {% <wiki slug="apocalypse"> %}Apocalipsis{% </wiki> %}**
+- **Piscis** (c. 210 a. e. c. – 1946 e. c.) — la era cristiana y los desarrollos religiosos posteriores
+- **Acuario** (desde c. 1946 e. c.) — tratada como la **Era del {% <wiki slug="apocalypse"> %}Apocalipsis{% </wiki> %}**
 
 Las entradas dedicadas a la [Era de Virgo](../../timeline/age-of-virgo/), la [Era de Leo](../../timeline/age-of-leo/), la [Era de Cáncer](../../timeline/age-of-cancer/), la [Era de Géminis](../../timeline/age-of-gemini/), la [Era de Tauro](../../timeline/age-of-taurus/), la [Era de Aries](../../timeline/age-of-aries/), la [Era de Piscis](../../timeline/age-of-pisces/) y la [Era de Acuario](../../timeline/age-of-aquarius/) desarrollan cada era; esta entrada establece el marco del que dependen.
 
@@ -306,7 +306,7 @@ Para el marco quedan varias cuestiones abiertas:
 - **El uso de la precesión por los Elohim.** La lectura de la precesión como ayuda a la navegación o a la calibración cronológica de los Elohim (según Biglino) está abierta; el corpus no se compromete con un uso único.
 - **La datación precisa de las transiciones entre eras.** El cómputo da fronteras aproximadas con una incertidumbre de ±200 años. Las fronteras son convenciones, no acontecimientos astronómicos a la espera de una medición más precisa.
 - **La relación con los ciclos védicos de los *yugas*.** Los ciclos védicos de los *yugas* (los *manvantaras*; la secuencia *Kali Yuga* / *Dwapara Yuga* / *Treta Yuga* / *Satya Yuga*; el *Mahayuga* de 4,32 millones de años) son mucho más largos que el ciclo precesional. Si las subdivisiones más cortas conservan contenido precesional, y cómo se relacionan ambos marcos, es una cuestión abierta.
-- **La transición contemporánea a la Era de Acuario.** El marco sitúa la frontera entre Piscis y Acuario en 1950 e. c., siguiendo la datación de la era de Acuario del canon (anclada en 1946). Otras tradiciones la sitúan en distintos momentos entre aproximadamente 1900 e. c. y 2700 e. c. (la frontera sidérea según los límites de las constelaciones de la IAU cae hacia el 2597 e. c.); el marco trata la frontera como una convención y no como una línea astronómica nítida, como se expone en la entrada {% <wiki slug="great-year"> %}Gran Año{% </wiki> %}.
+- **La transición contemporánea a la Era de Acuario.** El marco sitúa la frontera entre Piscis y Acuario en 1946 e. c., siguiendo la datación de la era de Acuario del canon. Otras tradiciones la sitúan en distintos momentos entre aproximadamente 1900 e. c. y 2700 e. c. (la frontera sidérea según los límites de las constelaciones de la IAU cae hacia el 2597 e. c.); el marco trata la frontera como una convención y no como una línea astronómica nítida, como se expone en la entrada {% <wiki slug="great-year"> %}Gran Año{% </wiki> %}.
 
 ## Véase también
 

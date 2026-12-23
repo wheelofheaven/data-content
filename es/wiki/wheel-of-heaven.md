@@ -16,7 +16,7 @@ category = "Meta"
 editorial_pass = "2026-07"
 claim_type = "framework"
 core_claim_ids = ["woh-claim-0003"]
-core_versions = { woh-claim-0003 = "0.1.0" }
+core_versions = { woh-claim-0003 = "0.2.0" }
 entry_type = "concept"
 alternative_names = ["el marco Wheel of Heaven", "el corpus Wheel of Heaven", "el proyecto Wheel of Heaven", "la tesis Wheel of Heaven", "el marco (forma breve interna al corpus)", "el corpus (al referirse al cuerpo escrito de los contenidos del proyecto)"]
 see_also = [
@@ -103,7 +103,7 @@ rows = [
     ["project_status", "Activo; desarrollo continuo en varias líneas de trabajo (wiki, biblioteca, blog, introducción narrada)"],
     ["working_hypothesis", "La vida terrestre fue producida por la labor científica deliberada de una civilización avanzada específica, llamada en la Biblia hebrea los Elohim, que llegó a la Tierra hace aproximadamente 22.000 años y llevó a cabo, a lo largo de doce eras precesionales, un proyecto de preparación planetaria, síntesis de la vida y, finalmente, creación de la humanidad a su propia imagen"],
     ["principal_source_families", "Textos canónicos raelianos (Claude Vorilhon, desde 1974); el marco pre-raeliano de la Tradición de Jean Sendy (desde 1963); la reconstrucción mitológico-precesional de *Hamlet's Mill* (Santillana y von Dechend, 1969); la Biblia hebrea leída con una hermenéutica propia del marco; evidencias religiosas, mitológicas y arqueológicas transculturales"],
-    ["principal_temporal_framework", "El ciclo precesional (Gran Año de ~25.920 años) dividido en doce eras precesionales de aproximadamente 2.160 años cada una; el período del corpus se extiende desde la apertura de la Era de Capricornio en -21.810 hasta la actual Era de Acuario (límite del corpus en 1950, límite anclado en la fuente en 1946)"],
+    ["principal_temporal_framework", "El ciclo precesional (Gran Año de ~25.920 años) dividido en doce eras precesionales de aproximadamente 2.160 años cada una; el período del corpus se extiende desde la apertura de la Era de Capricornio en -21.810 hasta la actual Era de Acuario (abierta en 1946)"],
     ["name_meaning_principal", "El ciclo precesional como la «rueda del cielo» que gira a través de las doce constelaciones zodiacales a lo largo del Gran Año; el principal marco temporal-cosmológico organizador del corpus"],
     ["name_meaning_secondary", "La imagen de la rueda dentro de la rueda de la visión de Ezequiel (Ezequiel 1:16, אוֹפַן בְּתוֹךְ הָאוֹפָן, *ofan betokh ha-ofan*) y, más ampliamente, las imágenes de naves de la Biblia hebrea conservadas en un vocabulario precientífico"],
     ["distinguished_from", "El Movimiento Raeliano (el corpus se apoya en material fuente raeliano, pero no está afiliado al Movimiento Raeliano institucional ni exige a sus lectores compromisos raelianos); el marco pre-raeliano de la Tradición de Sendy (el corpus amplía sustancialmente la obra de Sendy conservando sus principales movimientos interpretativos); la tradición televisiva popular de los «antiguos extraterrestres» (el corpus mantiene un registro académico y una disciplina de fuentes de los que esa tradición carece); la investigación dominante en religión comparada (el corpus dialoga seriamente con ella, pero parte de compromisos interpretativos propios)"],
@@ -195,7 +195,7 @@ Cada era llevó consigo una fase de la obra: la síntesis humana en la
 profetas hebreos en Aries, la era cristiana en Piscis y la recuperación actual en
 la [Era de Acuario](../../timeline/age-of-aquarius/).{{ <cite id="genesis" text="[4]" title="Génesis — leído por el corpus como memoria comprimida del proyecto de los Elohim" /> }}
 
-{{ <diagram name="world-ages-timeline" alt="Una línea de tiempo horizontal de las doce eras precesionales contiguas, desde la Era de Capricornio (~21.810 a. C., apertura del proyecto) hasta la Era de Acuario (desde 1950 d. C., la era actual), con los acontecimientos clave señalados bajo Leo, Cáncer, Géminis, Tauro, Aries y Piscis." caption="El marco de las eras precesionales como línea de tiempo: doce eras contiguas de ~2.160 años que llevan el relato del corpus desde la apertura del proyecto en la Era de Capricornio hasta la actual Era de Acuario." /> }}
+{{ <diagram name="world-ages-timeline" alt="Una línea de tiempo horizontal de las doce eras precesionales contiguas, desde la Era de Capricornio (~21.810 a. C., apertura del proyecto) hasta la Era de Acuario (desde 1946 d. C., la era actual), con los acontecimientos clave señalados bajo Leo, Cáncer, Géminis, Tauro, Aries y Piscis." caption="El marco de las eras precesionales como línea de tiempo: doce eras contiguas de ~2.160 años que llevan el relato del corpus desde la apertura del proyecto en la Era de Capricornio hasta la actual Era de Acuario." /> }}
 
 Como la rueda gira demasiado despacio para poder captarse en el curso de una sola
 vida, el marco sostiene que las primeras culturas no descubrieron la precesión por
@@ -218,8 +218,8 @@ Que todo el proyecto de los Elohim quepa dentro de aproximadamente un Gran Año 
 unos 25.000 años desde la síntesis humana hasta la transición actual — es, según
 esta lectura, deliberado y no fortuito: la rueda del cielo fue elegida como el
 reloj maestro de la obra. El momento presente se sitúa en la cúspide
-Piscis-Acuario, que el corpus fecha hacia 1950 d. C. (con 1946 como apertura
-anclada en la fuente), el giro que lee como la era de la recuperación, cuando la
+Piscis-Acuario, que el corpus fecha en 1946 d. C.,
+el giro que lee como la era de la recuperación, cuando la
 memoria que la rueda conservó vuelve a ser legible. Se trata de una afirmación del
 marco, explícita en el corpus y en sus fuentes raelianas, pero no de una que haga
 la investigación académica dominante.

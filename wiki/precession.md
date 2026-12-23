@@ -8,7 +8,7 @@ toc = true
 [extra]
 seo_description = "How axial precession works, how its cycle is measured, and how Wheel of Heaven uses precessional ages to organize its interpretation of ancient traditions."
 core_claim_ids = ["woh-claim-0003"]
-core_versions = { woh-claim-0003 = "0.1.0" }
+core_versions = { woh-claim-0003 = "0.2.0" }
 same_as = ["https://www.wikidata.org/wiki/Q83094", "https://en.wikipedia.org/wiki/Axial_precession", "https://www.britannica.com/topic/precession-of-the-equinoxes"]
 featured_order = 5
 redirect_to = { title = "World Age", path = "/wiki/world-age/" }
@@ -86,7 +86,7 @@ rows = [
 
 The phenomenon was first identified empirically by the Greek astronomer **Hipparchus of Rhodes** (c. 190 – c. 120 BCE) in approximately 129–127 BCE. Comparing his own positions for the bright stars against the measurements of **Timocharis of Alexandria** from approximately 283 BCE, he found that the stars' longitudes had all shifted by approximately 2° relative to the equinox points across the intervening 150 years. The **mechanical explanation** — precession as the gravitational torque of the Sun and Moon on Earth's equatorial bulge — came with **Isaac Newton** in the *Philosophiæ Naturalis Principia Mathematica* (1687), Book III.
 
-The {% <wiki slug="wheel-of-heaven"> %}Wheel of Heaven{% </wiki> %} framework reads precession as **chronological infrastructure** for the corpus's interpretive work. The precessional **Ages** date the principal events of the {% <wiki slug="elohim"> %}Elohim{% </wiki> %} project: **Virgo** (c. 13,170 – 11,010 BCE) for the *yom* 5 phase of Genesis 1; **Leo** (c. 11,010 – 8,850 BCE) for the *yom* 6 human synthesis; **Cancer** (c. 8,850 – 6,690 BCE) for the *yom* 7 antediluvian period; **Gemini** (c. 6,690 – 4,530 BCE) for the *yom* 8 Flood; **Taurus** (c. 4,530 – 2,370 BCE) for the Sumerian, Egyptian, and bronze-age civilisations; **Aries** (c. 2,370 – 210 BCE) for the Hebrew prophetic period; **Pisces** (c. 210 BCE – 1950 CE) for the Christian era; and **Aquarius** (c. 1950 CE forward) for the contemporary recovery. The cross-cultural mythological preservation of precessional content — developed in **Giorgio de Santillana and Hertha von Dechend's *Hamlet's Mill: An Essay on Myth and the Frame of Time*** (Gambit, 1969){{ <cite id="hamlets-mill" text="[2]" title="Santillana & von Dechend, *Hamlet's Mill* (1969) — the foundational thesis on pre-Hipparchian mythological encoding of precession" /> }} — is read as evidence for its pre-Hipparchian transmission through the source-tradition material the corpus engages.
+The {% <wiki slug="wheel-of-heaven"> %}Wheel of Heaven{% </wiki> %} framework reads precession as **chronological infrastructure** for the corpus's interpretive work. The precessional **Ages** date the principal events of the {% <wiki slug="elohim"> %}Elohim{% </wiki> %} project: **Virgo** (c. 13,170 – 11,010 BCE) for the *yom* 5 phase of Genesis 1; **Leo** (c. 11,010 – 8,850 BCE) for the *yom* 6 human synthesis; **Cancer** (c. 8,850 – 6,690 BCE) for the *yom* 7 antediluvian period; **Gemini** (c. 6,690 – 4,530 BCE) for the *yom* 8 Flood; **Taurus** (c. 4,530 – 2,370 BCE) for the Sumerian, Egyptian, and bronze-age civilisations; **Aries** (c. 2,370 – 210 BCE) for the Hebrew prophetic period; **Pisces** (c. 210 BCE – 1946 CE) for the Christian era; and **Aquarius** (c. 1946 CE forward) for the contemporary recovery. The cross-cultural mythological preservation of precessional content — developed in **Giorgio de Santillana and Hertha von Dechend's *Hamlet's Mill: An Essay on Myth and the Frame of Time*** (Gambit, 1969){{ <cite id="hamlets-mill" text="[2]" title="Santillana & von Dechend, *Hamlet's Mill* (1969) — the foundational thesis on pre-Hipparchian mythological encoding of precession" /> }} — is read as evidence for its pre-Hipparchian transmission through the source-tradition material the corpus engages.
 
 ## The astronomical phenomenon
 
@@ -207,8 +207,8 @@ The westward shift of the vernal equinox produces the **precessional Ages** — 
 | **Age of Gemini** | c. 6,690 – 4,530 BCE | c. 6,000 – 4,000 BCE |
 | **Age of Taurus** | c. 4,530 – 2,370 BCE | c. 4,000 – 2,000 BCE |
 | **Age of Aries** | c. 2,370 – 210 BCE | c. 2,000 – 0 BCE |
-| **Age of Pisces** | c. 210 BCE – 1950 CE | c. 0 – 2,000 CE |
-| **Age of Aquarius** | c. 1950 CE onward | c. 2,000 CE onward |
+| **Age of Pisces** | c. 210 BCE – 1946 CE | c. 0 – 2,000 CE |
+| **Age of Aquarius** | c. 1946 CE onward | c. 2,000 CE onward |
 
 The Age transitions are dated variously across traditions, depending on constellation-boundary definitions (not standardised in classical astrology), the starting reference point, and the choice between the modern astronomical and astrological-tradition rates. The framework's reckoning (used across the corpus) places the boundaries at the table's approximate dates, treating the transitions as gradual and approximate to within roughly ±200 years.{{ <footnote id="5" /> }} Its identification of the Ages with the events of the Elohim project and the prophetic record is treated below.
 
@@ -224,8 +224,8 @@ Precession's most basic use is as **chronological infrastructure**. {% <claim ty
 - **Gemini** (c. 6,690 – 4,530 BCE) — the *yom* 8 Flood, Noah's covenant, and the war in heaven
 - **Taurus** (c. 4,530 – 2,370 BCE) — the Sumerian, Egyptian, and Bronze Age civilisations, and the principal megalithic construction
 - **Aries** (c. 2,370 – 210 BCE) — the Hebrew prophetic period: {% <wiki slug="abraham"> %}Abraham{% </wiki> %} through Moses, the Exodus, the Sinai theophany, the Davidic monarchy, the prophetic tradition
-- **Pisces** (c. 210 BCE – 1950 CE) — the Christian era and later religious developments
-- **Aquarius** (c. 1950 CE onward) — treated as the **Age of {% <wiki slug="apocalypse"> %}Apocalypse{% </wiki> %}**
+- **Pisces** (c. 210 BCE – 1946 CE) — the Christian era and later religious developments
+- **Aquarius** (c. 1946 CE onward) — treated as the **Age of {% <wiki slug="apocalypse"> %}Apocalypse{% </wiki> %}**
 
 The dedicated [Age of Virgo](../../timeline/age-of-virgo/), [Age of Leo](../../timeline/age-of-leo/), [Age of Cancer](../../timeline/age-of-cancer/), [Age of Gemini](../../timeline/age-of-gemini/), [Age of Taurus](../../timeline/age-of-taurus/), [Age of Aries](../../timeline/age-of-aries/), [Age of Pisces](../../timeline/age-of-pisces/), and [Age of Aquarius](../../timeline/age-of-aquarius/) entries develop each Age; this entry establishes the framework they depend on.
 
@@ -301,7 +301,7 @@ Several open questions remain for the framework:
 - **The Elohim use of precession.** The reading of precession as a navigation or chronological-calibration aid for the Elohim (per Biglino) is open; the corpus does not commit to a single use.
 - **The precise dating of the Age transitions.** The reckoning yields approximate boundaries with ±200-year uncertainty. The boundaries are conventions, not astronomical events awaiting more precise measurement.
 - **The relationship to the Vedic *yuga* cycles.** The Vedic *yuga* cycles (the *manvantaras*; the *Kali Yuga* / *Dwapara Yuga* / *Treta Yuga* / *Satya Yuga* sequence; the *Mahayuga* of 4.32 million years) are far longer than the precessional cycle. Whether the shorter subdivisions preserve precessional content, and how the two frameworks relate, is open.
-- **The contemporary transition into the Age of Aquarius.** The framework places the Pisces-to-Aquarius boundary at 1950 CE, following the canon's dating of the era of Aquarius (anchored to 1946). Other traditions place it variously between approximately 1900 CE and 2700 CE (the sidereal boundary on the IAU constellation limits falls around AD 2597); the framework treats the boundary as a convention rather than a sharp astronomical line, as discussed in the {% <wiki slug="great-year"> %}Great Year{% </wiki> %} entry.
+- **The contemporary transition into the Age of Aquarius.** The framework places the Pisces-to-Aquarius boundary at 1946 CE, following the canon's dating of the era of Aquarius. Other traditions place it variously between approximately 1900 CE and 2700 CE (the sidereal boundary on the IAU constellation limits falls around AD 2597); the framework treats the boundary as a convention rather than a sharp astronomical line, as discussed in the {% <wiki slug="great-year"> %}Great Year{% </wiki> %} entry.
 
 ## See also
 
