@@ -28,18 +28,20 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Programa del gobierno de los Estados Unidos de desclasificación y publicación de registros no resueltos sobre fenómenos anómalos no identificados (FANI)"
-official_name = "Presidential Unsealing and Reporting System for UAP Encounters (PURSUE) — Sistema Presidencial de Apertura y Notificación de Encuentros con FANI"
-ordered_by = "Directiva presidencial del 19 de febrero de 2026 (no se ha publicado ninguna orden ejecutiva numerada)"
-statutory_context = "50 U.S.C. § 3373b — el canal de divulgación autorizada y las protecciones contra represalias promulgados en la Ley de Autorización de Defensa Nacional para el año fiscal 2023 (diciembre de 2022)"
-administering_body = "Departamento de Guerra de EE. UU. (Department of War), con el apoyo de la Oficina del Director de Inteligencia Nacional (ODNI)"
-launched = "Primer lote publicado el 8 de mayo de 2026 en war.gov/UFO; el análisis jurídico fecha la puesta en pie del grupo de trabajo el 1 de mayo de 2026"
-releases_to_date = "Nueve (8 de mayo, 22 de mayo, 12 de junio, 10 de julio, 7 de agosto, 18 de septiembre, 23 de octubre, 20 de noviembre y 11 de diciembre de 2026); nuevas entregas anunciadas como en preparación"
-database = "Base de datos consultable del portal con 602 archivos a lo largo de las nueve entregas (según captura del 12 de diciembre de 2026), filtrable por agencia, entrega, fecha del incidente, lugar y tipo de archivo"
-contributing_agencies = "Departamento de Guerra, NASA, CIA, FBI, Departamento de Energía, Departamento de Estado, Oficina Ejecutiva del Presidente y — desde la sexta entrega — una agencia local de fuerzas del orden de Colorado y — desde la novena — la Administración Federal de Aviación y la Administración Nacional de Archivos y Registros; la ODNI en papel coordinador"
-corpus_position = "Consignado como contexto para leer el canon (Era de Acuario, §IX), no como signo del retorno; consignado sin alistamiento — ningún archivo publicado cuenta a favor del marco, ningún desmentido cuenta en su contra"
-distinguished_from = "La AARO (la oficina permanente de análisis del Pentágono, que adjudica casos; PURSUE publica registros), la desclasificación fragmentaria de la era FOIA y la vía de las audiencias del Congreso de 2023–2024"
-status_in_framework = "Programa gubernamental documentado, consignado con fuerza documental; explícitamente no es el evento de divulgación oficial y verificado que la postura de recepción del marco nombra como su única excepción"
+rows = [
+    ["type", "Programa del gobierno de los Estados Unidos de desclasificación y publicación de registros no resueltos sobre fenómenos anómalos no identificados (FANI)"],
+    ["official_name", "Presidential Unsealing and Reporting System for UAP Encounters (PURSUE) — Sistema Presidencial de Apertura y Notificación de Encuentros con FANI"],
+    ["ordered_by", "Directiva presidencial del 19 de febrero de 2026 (no se ha publicado ninguna orden ejecutiva numerada)"],
+    ["statutory_context", "50 U.S.C. § 3373b — el canal de divulgación autorizada y las protecciones contra represalias promulgados en la Ley de Autorización de Defensa Nacional para el año fiscal 2023 (diciembre de 2022)"],
+    ["administering_body", "Departamento de Guerra de EE. UU. (Department of War), con el apoyo de la Oficina del Director de Inteligencia Nacional (ODNI)"],
+    ["launched", "Primer lote publicado el 8 de mayo de 2026 en war.gov/UFO; el análisis jurídico fecha la puesta en pie del grupo de trabajo el 1 de mayo de 2026"],
+    ["releases_to_date", "Nueve (8 de mayo, 22 de mayo, 12 de junio, 10 de julio, 7 de agosto, 18 de septiembre, 23 de octubre, 20 de noviembre y 11 de diciembre de 2026); nuevas entregas anunciadas como en preparación"],
+    ["database", "Base de datos consultable del portal con 602 archivos a lo largo de las nueve entregas (según captura del 12 de diciembre de 2026), filtrable por agencia, entrega, fecha del incidente, lugar y tipo de archivo"],
+    ["contributing_agencies", "Departamento de Guerra, NASA, CIA, FBI, Departamento de Energía, Departamento de Estado, Oficina Ejecutiva del Presidente y — desde la sexta entrega — una agencia local de fuerzas del orden de Colorado y — desde la novena — la Administración Federal de Aviación y la Administración Nacional de Archivos y Registros; la ODNI en papel coordinador"],
+    ["corpus_position", "Consignado como contexto para leer el canon (Era de Acuario, §IX), no como signo del retorno; consignado sin alistamiento — ningún archivo publicado cuenta a favor del marco, ningún desmentido cuenta en su contra"],
+    ["distinguished_from", "La AARO (la oficina permanente de análisis del Pentágono, que adjudica casos; PURSUE publica registros), la desclasificación fragmentaria de la era FOIA y la vía de las audiencias del Congreso de 2023–2024"],
+    ["status_in_framework", "Programa gubernamental documentado, consignado con fuerza documental; explícitamente no es el evento de divulgación oficial y verificado que la postura de recepción del marco nombra como su única excepción"],
+]
 +++
 
 **PURSUE** — el **Presidential Unsealing and Reporting System for UAP
@@ -71,10 +73,10 @@ no pudo identificar, y publica también sus negativos.
 El marco Wheel of Heaven sigue de cerca PURSUE — el corpus archiva un
 [despacho](/news/pursue-release-06-warp-drives-and-the-tremonton-film/) sobre
 cada entrega — pero bajo una disciplina deliberada: consignación sin
-alistamiento. {% claim(type="inferred", id="woh-claim-0057") %}Ningún archivo que PURSUE publique es prueba a favor del marco,
+alistamiento. {% <claim type="inferred" id="woh-claim-0057"> %}Ningún archivo que PURSUE publique es prueba a favor del marco,
 y ningún caso que desmienta es prueba en su contra. El relato del contacto
 del marco descansa en los propios [informes](../rael/) del canon, no en
-ninguna nave en ningún cielo.{% end %}
+ninguna nave en ningún cielo.{% </claim> %}
 
 ## El nombre y el mandato
 

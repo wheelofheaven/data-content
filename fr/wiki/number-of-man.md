@@ -26,25 +26,27 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Concept de symbolique numérique ; le 666 d'Apocalypse 13:18 lu comme le nombre de générations humaines depuis la création jusqu'au seuil de l'acquisition du nucléaire"
-value = "666 (Indo-Arabic numeral); χξϛ (Greek isopsephic representation: chi 600 + xi 60 + stigma 6); שש מאות ששים ושש (Hebrew transliteration)"
-principal_source = "Apocalypse 13:18 (le texte source) ; *Accueillir les extra-terrestres* (Vorilhon, 1979) et *Le Message donné par les extra-terrestres* (2005) — l'interprétation principale du corpus ; *timeline.epub* — l'affinement sur les humains achevés"
-core_articulation = "666 = nombre de générations humaines depuis la création originelle dans le laboratoire d'Éden jusqu'au seuil de l'acquisition du nucléaire en 1945 ; le canon (LWTE-2:208–209) situe les premiers humains « il y a quelque 13 000 ans » et calcule 666 × 20 = 13 320 ans ; la date de 11 375 av. J.-C. (1945 − 13 320) et sa situation près de la frontière Vierge–Lion relèvent de l'arithmétique propre au corpus, non du canon"
-mathematical_features = "Nombre triangulaire (T₃₆ = 666) ; somme des carrés des sept premiers nombres premiers (2² + 3² + 5² + 7² + 11² + 13² + 17² = 666) ; nombre Harshad (divisible par la somme de ses chiffres)"
-precessional_calculation = "13,320 years / 2,160 years per Great Month = 6.166... Great Months; structurally close to half a complete Great Year (12,960 years exact half); creation-to-Apocalypse trajectory across approximately half of complete precessional cycle"
-distinguished_from = "La lecture dominante par la gématrie de Néron César (Irénée et la tradition savante ultérieure) ; la variante textuelle 616 (Papyrus 115) ; les lectures de l'époque de la Réforme identifiant la papauté à la bête ; les identifications à des figures politiques contemporaines ; les lectures conspirationnistes de la Marque de la Bête"
-parallel_traditions = "Hebrew gematria tradition; Greek isopsephy tradition; Sanskrit-Indian numerical-symbolic traditions; Chinese numerical-symbolic traditions; Mesoamerican calendrical-numerical traditions; various indigenous numerical-symbolic traditions"
-status_in_framework = "Ancrage chronologique et mathématique fondateur pour la date de création de 11 375 av. J.-C. retenue par le corpus et pour sa chronologie précessionnelle"
-principal_corpus_treatment = "*Accueillir les extra-terrestres* (Vorilhon, 1979), section « L'Apocalypse du cataclysme nucléaire final » ; *Le Message donné par les extra-terrestres* (2005) ; *timeline.epub* — l'affinement sur les humains achevés"
+rows = [
+    ["type", "Concept de symbolique numérique ; le 666 d'Apocalypse 13:18 lu comme le nombre de générations humaines depuis la création jusqu'au seuil de l'acquisition du nucléaire"],
+    ["value", "666 (Indo-Arabic numeral); χξϛ (Greek isopsephic representation: chi 600 + xi 60 + stigma 6); שש מאות ששים ושש (Hebrew transliteration)"],
+    ["principal_source", "Apocalypse 13:18 (le texte source) ; *Accueillir les extra-terrestres* (Vorilhon, 1979) et *Le Message donné par les extra-terrestres* (2005) — l'interprétation principale du corpus ; *timeline.epub* — l'affinement sur les humains achevés"],
+    ["core_articulation", "666 = nombre de générations humaines depuis la création originelle dans le laboratoire d'Éden jusqu'au seuil de l'acquisition du nucléaire en 1945 ; le canon (LWTE-2:208–209) situe les premiers humains « il y a quelque 13 000 ans » et calcule 666 × 20 = 13 320 ans ; la date de 11 375 av. J.-C. (1945 − 13 320) et sa situation près de la frontière Vierge–Lion relèvent de l'arithmétique propre au corpus, non du canon"],
+    ["mathematical_features", "Nombre triangulaire (T₃₆ = 666) ; somme des carrés des sept premiers nombres premiers (2² + 3² + 5² + 7² + 11² + 13² + 17² = 666) ; nombre Harshad (divisible par la somme de ses chiffres)"],
+    ["precessional_calculation", "13,320 years / 2,160 years per Great Month = 6.166... Great Months; structurally close to half a complete Great Year (12,960 years exact half); creation-to-Apocalypse trajectory across approximately half of complete precessional cycle"],
+    ["distinguished_from", "La lecture dominante par la gématrie de Néron César (Irénée et la tradition savante ultérieure) ; la variante textuelle 616 (Papyrus 115) ; les lectures de l'époque de la Réforme identifiant la papauté à la bête ; les identifications à des figures politiques contemporaines ; les lectures conspirationnistes de la Marque de la Bête"],
+    ["parallel_traditions", "Hebrew gematria tradition; Greek isopsephy tradition; Sanskrit-Indian numerical-symbolic traditions; Chinese numerical-symbolic traditions; Mesoamerican calendrical-numerical traditions; various indigenous numerical-symbolic traditions"],
+    ["status_in_framework", "Ancrage chronologique et mathématique fondateur pour la date de création de 11 375 av. J.-C. retenue par le corpus et pour sa chronologie précessionnelle"],
+    ["principal_corpus_treatment", "*Accueillir les extra-terrestres* (Vorilhon, 1979), section « L'Apocalypse du cataclysme nucléaire final » ; *Le Message donné par les extra-terrestres* (2005) ; *timeline.epub* — l'affinement sur les humains achevés"],
+]
 +++
 
 **The Number of Man** is the value **666** — written in the Greek of Revelation
 13:18 as χξϛ — that the seer calls "the number of the beast." In the Wheel of
 Heaven framework, following Claude Vorilhon (Raël)'s reading in *Let Us Welcome
-the Extra-Terrestrials* (1979), {% claim(type="framework", id="woh-claim-0050") %}it is taken not as a cipher hiding a name but as
+the Extra-Terrestrials* (1979), {% <claim type="framework" id="woh-claim-0050"> %}it is taken not as a cipher hiding a name but as
 a literal count: the number of human generations that will have lived on Earth
 between the creation of the first finalized humans in the [Elohim](../elohim/)'s
-laboratories and the moment humanity first turned nuclear energy to destruction.{% end %}
+laboratories and the moment humanity first turned nuclear energy to destruction.{% </claim> %}
 At roughly twenty years to a generation, 666 generations span some 13,320 years,
 and counting back from the atomic threshold of 1945 — the corpus's arithmetic,
 not the canon's — places that first creation near the Virgo–Leo precessional

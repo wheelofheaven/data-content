@@ -41,18 +41,20 @@ references = [
 ]
 
 [extra.infobox]
-discovered = "1947–1956, Qumran"
-date_range = "3rd c. BCE – 1st c. CE"
-count = "~950 manuscripts"
-languages = "Hebrew, Aramaic, Greek"
-significance = "The oldest surviving witnesses to the Hebrew Bible — a thousand years older than the medieval Masoretic codices — together with the sectarian and para-biblical library of a Second Temple Jewish community"
+rows = [
+    ["discovered", "1947–1956, Qumran"],
+    ["date_range", "3rd c. BCE – 1st c. CE"],
+    ["count", "~950 manuscripts"],
+    ["languages", "Hebrew, Aramaic, Greek"],
+    ["significance", "The oldest surviving witnesses to the Hebrew Bible — a thousand years older than the medieval Masoretic codices — together with the sectarian and para-biblical library of a Second Temple Jewish community"],
+]
 +++
 
 The **Dead Sea Scrolls** are a body of roughly 950 manuscripts recovered
 between 1947 and 1956 from eleven caves near Khirbet Qumran, on the northwest
 shore of the Dead Sea. Copied between the third century BCE and the first
 century CE, they are the oldest surviving witnesses to the text of the
-{% wiki(slug="hebrew-bible") %}Hebrew Bible{% end %} — a full millennium older
+{% <wiki slug="hebrew-bible"> %}Hebrew Bible{% </wiki> %} — a full millennium older
 than the medieval Masoretic codices that had been the earliest complete Hebrew
 manuscripts before them — and, alongside the biblical scrolls, they preserve the
 rule texts, hymns, and para-biblical literature of a Second Temple Jewish
@@ -62,9 +64,9 @@ For the Wheel of Heaven framework the scrolls matter twice over. As physical
 objects they push the manuscript record of the Hebrew text back to within a few
 generations of its authors. As readings, a handful of the variants they preserve
 bear directly on the corpus's
-{% wiki(slug="plurality-of-gods") %}plurality of gods{% end %} argument — most
+{% <wiki slug="plurality-of-gods"> %}plurality of gods{% </wiki> %} argument — most
 sharply a single line of Deuteronomy in which the caves preserve "sons of
-{% wiki(slug="elohim") %}Elohim{% end %}" where the later received text was edited
+{% <wiki slug="elohim"> %}Elohim{% </wiki> %}" where the later received text was edited
 to read "sons of Israel." This entry sets out what the scrolls are, and then
 what, on a hedged and auditable reading, they contribute.
 
@@ -82,9 +84,9 @@ further manuscripts; Cave 4 alone held the shredded remnants of hundreds of
 scrolls.
 
 The project reads the timing through the
-{% wiki(slug="apocalypse") %}Apocalypse{% end %} frame the canon supplies — the
-{% claim(type="speculative", id="woh-claim-0026") %}caves opened in the first year of the calendar the Raëlian source material counts
-from the atomic flash over Hiroshima{% end %} — but that reading is labelled speculative
+{% <wiki slug="apocalypse"> %}Apocalypse{% </wiki> %} frame the canon supplies — the
+{% <claim type="speculative" id="woh-claim-0026"> %}caves opened in the first year of the calendar the Raëlian source material counts
+from the atomic flash over Hiroshima{% </claim> %} — but that reading is labelled speculative
 where it is made, and nothing in the present entry depends on it. What is not in
 dispute is the manuscript evidence itself.
 
@@ -141,18 +143,18 @@ phrase that has long puzzled readers, since Israel does not yet exist in the
 scene. The Qumran fragment 4QDeutj preserves what the verse said before a scribe
 corrected it: the nations were divided "according to the number of the sons of
 *Elohim*," each people allotted to a member of the divine plurality, with
-{% wiki(slug="yahweh") %}Yahweh{% end %} receiving Jacob as his own portion. The
+{% <wiki slug="yahweh"> %}Yahweh{% </wiki> %} receiving Jacob as his own portion. The
 Septuagint's "angels of God" keeps a memory of the same older reading. Mainstream
 textual criticism — no ally of this corpus's conclusions — generally judges the
 Qumran reading original and the Masoretic wording a theological correction; Tov
 calls the change an anti-polytheistic alteration, and Michael Heiser's study of
 the verse argues the same case in detail. On the framework's reading this is the
-{% wiki(slug="plurality-of-gods") %}plurality{% end %} the corpus argues from,
+{% <wiki slug="plurality-of-gods"> %}plurality{% </wiki> %} the corpus argues from,
 caught on leather with the edit that removed it visible in the act.
 
 **11QMelchizedek and a heavenly elohim.** The second is a thematic commentary
 from Cave 11 about the priest-king Melchizedek, who blesses Abraham in
-{% wiki(slug="genesis") %}Genesis{% end %} and then vanishes from the narrative.
+{% <wiki slug="genesis"> %}Genesis{% </wiki> %} and then vanishes from the narrative.
 The Qumran text makes him a *heavenly* officer who executes judgment at a final
 Day of Atonement, and to secure the claim it quotes Psalm 82:1 — "Elohim stands
 in the assembly of El, in the midst of elohim he judges" — and identifies the
@@ -167,12 +169,12 @@ way the word was heard in antiquity.
 literature and the *Book of Giants*, both attested at Qumran. Before the caves,
 the Book of Enoch survived complete only in Ethiopic, and its antiquity could be
 doubted; the eleven Aramaic manuscripts from Cave 4 proved that the
-{% wiki(slug="watchers") %}Watchers{% end %} tradition — the descent of the
+{% <wiki slug="watchers"> %}Watchers{% </wiki> %} tradition — the descent of the
 *benei ha-Elohim* of Genesis 6, their forbidden teaching, and their hybrid
-{% wiki(slug="nephilim") %}Nephilim{% end %} offspring — was already scripture in
+{% <wiki slug="nephilim"> %}Nephilim{% </wiki> %} offspring — was already scripture in
 Judea in the last centuries BCE. The *Book of Giants* goes further still, naming
 the Mesopotamian hero Gilgamesh among the giants and binding the
-{% wiki(slug="antediluvian") %}antediluvian{% end %} traditions of two cultures
+{% <wiki slug="antediluvian"> %}antediluvian{% </wiki> %} traditions of two cultures
 into one narrative. For a corpus that reads the Watchers material as compressed
 memory rather than fantasy, the caves supply an early and independent
 attestation of the tradition, in its original Aramaic and centuries before the

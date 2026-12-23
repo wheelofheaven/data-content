@@ -26,13 +26,15 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "古代宇宙飛行士説の解釈伝統の中で、ヘブライ語聖書の整合的な字義的読解のための前提条件を定める方法論的枠組み"
-developer = "ジャン・サンディ(1910〜1978年)、フランスの著述家。『*Les cahiers de cours de Moïse*』(1963年)、『*Ces dieux qui firent le ciel et la terre*』(1969年)、『*L'Ère du Verseau*』(1970年)ほか、古代宇宙飛行士説と代替歴史の伝統の著作がある"
-principal_source = "『*L'Ère du Verseau*』(ロベール・ラフォン社、1970年)、第18章、«Pour que le texte biblique apparaisse avec le relief et la cohérence d'un hologramme...» で始まる節"
-the_five_conditions = "(1)聖書に通じていること、(2)現代物理学の枠組みの中で宇宙飛行学に通じていること、(3)生物学、先史学、歴史、進化について初歩的だが明確で最新の知識を持つこと、(4)不可解なものによる説明を拒むこと(超自然の拒否)、(5)人間の理性にとって理解可能な宇宙を受け入れること"
-relationship_to_biglino_method = "相補的な一対の方法論:サンディは読者が満たすべき前提条件を定め、ビリーノは三段階の実践的手順(原文に通じる、伝統的解釈を脇に置く、字義どおりに読む)を定める。サンディは読者が持つべきものを、ビリーノは読者がなすべきことを示す。"
-distinguished_from = "主流の歴史批評的方法(それ自体の前提条件を持つ――文献学的能力、文学類型への意識、古代近東との比較の取り組み)。信仰告白的な神学的釈義(信仰と受け継がれた神学的枠組みを前提とする)。ブルトマンの非神話化の計画(神話的内容を具体的な記述として読み直すのではなく取り除く)。純粋な近代経験主義的自然主義(サンディの立場は人文主義的・経験主義的ではなく中世主義的・合理主義的である)"
-status_in_framework = "コーパスにとってヴォリロン以前の主要な方法論的遺産。ビリーノの方法と対をなしてコーパスの現代の主要な解釈学を定式化する、体系的な前提条件の枠組み。『ハムレットの臼』の歳差運動の統合、ヴォリロンの典拠テクストの優位、規律ある認識論的多元主義と並ぶ、より広いコーパスの方法論の一要素"
+rows = [
+    ["type", "古代宇宙飛行士説の解釈伝統の中で、ヘブライ語聖書の整合的な字義的読解のための前提条件を定める方法論的枠組み"],
+    ["developer", "ジャン・サンディ(1910〜1978年)、フランスの著述家。『*Les cahiers de cours de Moïse*』(1963年)、『*Ces dieux qui firent le ciel et la terre*』(1969年)、『*L'Ère du Verseau*』(1970年)ほか、古代宇宙飛行士説と代替歴史の伝統の著作がある"],
+    ["principal_source", "『*L'Ère du Verseau*』(ロベール・ラフォン社、1970年)、第18章、«Pour que le texte biblique apparaisse avec le relief et la cohérence d'un hologramme...» で始まる節"],
+    ["the_five_conditions", "(1)聖書に通じていること、(2)現代物理学の枠組みの中で宇宙飛行学に通じていること、(3)生物学、先史学、歴史、進化について初歩的だが明確で最新の知識を持つこと、(4)不可解なものによる説明を拒むこと(超自然の拒否)、(5)人間の理性にとって理解可能な宇宙を受け入れること"],
+    ["relationship_to_biglino_method", "相補的な一対の方法論:サンディは読者が満たすべき前提条件を定め、ビリーノは三段階の実践的手順(原文に通じる、伝統的解釈を脇に置く、字義どおりに読む)を定める。サンディは読者が持つべきものを、ビリーノは読者がなすべきことを示す。"],
+    ["distinguished_from", "主流の歴史批評的方法(それ自体の前提条件を持つ――文献学的能力、文学類型への意識、古代近東との比較の取り組み)。信仰告白的な神学的釈義(信仰と受け継がれた神学的枠組みを前提とする)。ブルトマンの非神話化の計画(神話的内容を具体的な記述として読み直すのではなく取り除く)。純粋な近代経験主義的自然主義(サンディの立場は人文主義的・経験主義的ではなく中世主義的・合理主義的である)"],
+    ["status_in_framework", "コーパスにとってヴォリロン以前の主要な方法論的遺産。ビリーノの方法と対をなしてコーパスの現代の主要な解釈学を定式化する、体系的な前提条件の枠組み。『ハムレットの臼』の歳差運動の統合、ヴォリロンの典拠テクストの優位、規律ある認識論的多元主義と並ぶ、より広いコーパスの方法論の一要素"],
+]
 +++
 
 **Sendy's Conditions of Coherence** is the methodological framework articulated by **Jean Sendy** (1910–1978) in *L'Ère du Verseau* (Robert Laffont, 1970, chapter 18) specifying the five preconditions a reader must satisfy for the Hebrew Bible to appear, in his phrase, *"with the relief and coherence of a hologram."* Sendy's full formulation:
@@ -53,9 +55,9 @@ The five conditions are:
 
 The framework operates as the systematic methodological complement to Sendy's earlier articulation of the Schliemann-Homer literal-reading principle in *Ces dieux qui firent le ciel et la terre* (1969). The Schliemann-Homer parallel specifies the reading method: read the Hebrew Bible as Schliemann read Homer, taking the text in its concrete sense rather than as theological allegory. The Conditions of Coherence specify the equipment the reader must bring to make the method work: without the five preconditions, the Schliemann-style literal reading will not produce a coherent account, because the reader will lack the conceptual resources to recognize what the concrete sense actually refers to.
 
-The Wheel of Heaven framework engages the Conditions of Coherence as one of the corpus's principal methodological inheritances. {% claim(type="framework", id="woh-claim-0064") %}The corpus pairs Sendy's five preconditions with **Mauro Biglino**'s three-step operative method (treated in the [Biglino Method](../biglino-method/) entry) to articulate its complete contemporary hermeneutic: Sendy supplies what the reader must have; Biglino supplies what the reader must do.{% end %}
+The Wheel of Heaven framework engages the Conditions of Coherence as one of the corpus's principal methodological inheritances. {% <claim type="framework" id="woh-claim-0064"> %}The corpus pairs Sendy's five preconditions with **Mauro Biglino**'s three-step operative method (treated in the [Biglino Method](../biglino-method/) entry) to articulate its complete contemporary hermeneutic: Sendy supplies what the reader must have; Biglino supplies what the reader must do.{% </claim> %}
 
-The framework's most philosophically loaded condition is the fourth — the rejection of the supernatural — which Sendy formulates not as modern empiricist naturalism but as a return to what he calls the **"medieval postulate"** of rationalism. On Sendy's account, {% wiki(slug="the-tradition") %}the Tradition{% end %} is reliable transmitted knowledge from physical galactic visitors; what is wrong is the post-Plotinian Christian reinterpretation that introduced supernatural categories where the original texts had concrete physical referents. The fourth condition is methodologically operative for reading the Hebrew Bible, but it should not be confused with metaphysical naturalism in the doctrinal sense. The corpus accepts Sendy's medievalist-rationalist positioning and extends it.
+The framework's most philosophically loaded condition is the fourth — the rejection of the supernatural — which Sendy formulates not as modern empiricist naturalism but as a return to what he calls the **"medieval postulate"** of rationalism. On Sendy's account, {% <wiki slug="the-tradition"> %}the Tradition{% </wiki> %} is reliable transmitted knowledge from physical galactic visitors; what is wrong is the post-Plotinian Christian reinterpretation that introduced supernatural categories where the original texts had concrete physical referents. The fourth condition is methodologically operative for reading the Hebrew Bible, but it should not be confused with metaphysical naturalism in the doctrinal sense. The corpus accepts Sendy's medievalist-rationalist positioning and extends it.
 
 ## Source and context
 

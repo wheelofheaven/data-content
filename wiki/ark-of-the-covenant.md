@@ -25,15 +25,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Biblical ritual object; read in the framework as an Elohim communication and energetic device built to Yahweh's specification"
-hebrew_term = "אֲרוֹן (aron, 'chest, box'); the same word used for Joseph's coffin (Genesis 50:26), distinct from the tevah of Noah's Ark and the infant Moses's basket"
-biblical_location = "Exodus 25:10–22 and 37:1–9 (construction); Numbers 7:89 and Exodus 25:22 (the voice from the kapporet); 1 Samuel 4–6, 2 Samuel 6, 1 Kings 8 (the Ark narrative and installation)"
-biblical_dating = "Built at Sinai in the framework's Piscean-precursor Exodus horizon; lost from the record by the Babylonian destruction of the First Temple (586 BCE)"
-principal_source = "*The Book Which Tells the Truth* (Vorilhon, 1974) and *Message from the Designers* (2005), for the interventionist reading of Yahweh's dealings with Moses"
-specifications = "Acacia (shittim) wood overlaid with pure gold within and without; 2.5 × 1.5 × 1.5 cubits; a gold kapporet ('mercy seat') bearing two cherubim of hammered gold; carried on gold-overlaid poles never to be withdrawn (Exodus 25:10–15)"
-device_reading = "Built to exact specification, restricted to trained handlers, carried never touched; the voice issuing 'from above the kapporet, from between the two cherubim' (Numbers 7:89) read as a communication interface, and the deaths on contact as energetic discharge"
-comparative = "Egyptian portable barque-shrines and the gilded processional shrines of Tutankhamun's tomb; the Islamic tabut (Quran 2:248); the Ethiopian tabot tradition"
-distinguished_from = "Noah's Ark (the tevah); the mainstream empty-throne / cult-footstool reading; the popular 'lost Ark' quests (Axum, Hancock); young-earth and purely literary readings"
+rows = [
+    ["type", "Biblical ritual object; read in the framework as an Elohim communication and energetic device built to Yahweh's specification"],
+    ["hebrew_term", "אֲרוֹן (aron, 'chest, box'); the same word used for Joseph's coffin (Genesis 50:26), distinct from the tevah of Noah's Ark and the infant Moses's basket"],
+    ["biblical_location", "Exodus 25:10–22 and 37:1–9 (construction); Numbers 7:89 and Exodus 25:22 (the voice from the kapporet); 1 Samuel 4–6, 2 Samuel 6, 1 Kings 8 (the Ark narrative and installation)"],
+    ["biblical_dating", "Built at Sinai in the framework's Piscean-precursor Exodus horizon; lost from the record by the Babylonian destruction of the First Temple (586 BCE)"],
+    ["principal_source", "*The Book Which Tells the Truth* (Vorilhon, 1974) and *Message from the Designers* (2005), for the interventionist reading of Yahweh's dealings with Moses"],
+    ["specifications", "Acacia (shittim) wood overlaid with pure gold within and without; 2.5 × 1.5 × 1.5 cubits; a gold kapporet ('mercy seat') bearing two cherubim of hammered gold; carried on gold-overlaid poles never to be withdrawn (Exodus 25:10–15)"],
+    ["device_reading", "Built to exact specification, restricted to trained handlers, carried never touched; the voice issuing 'from above the kapporet, from between the two cherubim' (Numbers 7:89) read as a communication interface, and the deaths on contact as energetic discharge"],
+    ["comparative", "Egyptian portable barque-shrines and the gilded processional shrines of Tutankhamun's tomb; the Islamic tabut (Quran 2:248); the Ethiopian tabot tradition"],
+    ["distinguished_from", "Noah's Ark (the tevah); the mainstream empty-throne / cult-footstool reading; the popular 'lost Ark' quests (Axum, Hancock); young-earth and purely literary readings"],
+]
 +++
 
 **The Ark of the Covenant** (Hebrew אֲרוֹן הַבְּרִית, *aron ha-brit*, "chest of
@@ -120,10 +122,10 @@ after the fact.
 
 **The *kapporet* as a communication interface.** The chest's own stated purpose
 is two-way speech: Yahweh will "meet" and "speak" with Moses "from between the
-two cherubim" (Exodus 25:22; Numbers 7:89). {% claim(type="framework", id="woh-claim-0040") %}The framework reads the mercy seat
+two cherubim" (Exodus 25:22; Numbers 7:89). {% <claim type="framework" id="woh-claim-0040"> %}The framework reads the mercy seat
 as the working surface of a communication device — the point at which the voice
 of the [Elohim](../elohim/) was transmitted and received — rather than as the
-seat of an invisible enthroned god.{% end %} On this reading the two cherubim are not
+seat of an invisible enthroned god.{% </claim> %} On this reading the two cherubim are not
 merely decorative guardians but part of the apparatus, and the "voice from
 between them" is exactly what the text says it is: a voice, issuing from a
 specific point on a specific machine.
@@ -136,7 +138,7 @@ Uzzah at the threshing floor, the men of Beth-shemesh who look inside. The
 framework reads this cluster as the handling signature of a dangerous
 energetic device: a thing that must never be touched directly, only carried by
 its insulated poles, by trained handlers, under strict protocol. This is the
-reading the interventionist tradition has pressed since {% wiki(slug="erich-von-daniken") %}Erich von Däniken{% end %}, who
+reading the interventionist tradition has pressed since {% <wiki slug="erich-von-daniken"> %}Erich von Däniken{% </wiki> %}, who
 argued in *Chariots of the Gods?* (1968) that the Ark behaves like an electrical
 conductor and that its accidents read as electrocutions. The framework does not
 inherit von Däniken's specific "condenser" mechanism — a gold-lined box is, the

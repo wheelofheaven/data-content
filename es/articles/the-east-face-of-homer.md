@@ -87,13 +87,13 @@ y el conocimiento:
 > mientras arriesgaba su vida y el regreso a salvo de sus compañeros. (*Odisea* 1.1–5)
 
 La epopeya babilónica —en su versión estándar, compilada siglos antes de
-Homero{{ footnote(id="1") }}— empieza con otro hombre semejante:
+Homero{{ <footnote id="1" /> }}— empieza con otro hombre semejante:
 
 > [De aquel que] lo vio todo, [dé]jame hablar al país,
 > [de aquel que] conoció [la totali]dad, [déja]me enseñar su historia entera. …
 > [Fue perfec]cionado en sabiduría, él, que con[oció] la totalidad;
 > vio lo [se]creto y descubrió lo que estaba oculto;
-> trajo noticia de antes del Diluvio.{{ footnote(id="2") }}
+> trajo noticia de antes del Diluvio.{{ <footnote id="2" /> }}
 
 Un viajero de lejanías que vio las ciudades y las mentes de muchos; un viajero
 de lejanías que lo vio todo, descubrió lo que estaba oculto y trajo
@@ -167,8 +167,8 @@ La inferencia dice así: si Homero tomó prestado de Gilgamesh, entonces Grecia
 está río abajo de Mesopotamia; y si la fuente de la literatura occidental está
 río abajo, entonces el Próximo Oriente es el origen de la civilización
 misma: el escenario bíblico, la tierra de
-{% wiki(slug="tower-of-babel") %}Babel{% end %} y de
-{% wiki(slug="sodom-and-gomorrah") %}las ciudades de la llanura{% end %},
+{% <wiki slug="tower-of-babel"> %}Babel{% </wiki> %} y de
+{% <wiki slug="sodom-and-gomorrah"> %}las ciudades de la llanura{% </wiki> %},
 tiene primacía sobre el mundo clásico.
 
 La mitad de esa conclusión es verdadera, y nada de ella se sigue del préstamo.
@@ -181,8 +181,8 @@ más de dos mil años antes de que se pusiera por escrito literatura griega algu
 estrato, y nadie la discute.
 
 El préstamo literario, en cambio, demuestra algo más pequeño y más preciso:
-contacto y prestigio. {% claim(type="direct", id="woh-claim-0005") %}Los griegos arcaicos absorbieron material de culturas a
-las que reconocían como más antiguas, más ricas y más doctas que la suya.{% end %} El
+contacto y prestigio. {% <claim type="direct" id="woh-claim-0005"> %}Los griegos arcaicos absorbieron material de culturas a
+las que reconocían como más antiguas, más ricas y más doctas que la suya.{% </claim> %} El
 préstamo muestra la dirección de la gravedad cultural en el siglo VIII; no
 muestra por sí solo dónde empezó la civilización, como tampoco la absorción de
 la ciencia árabe por la Europa medieval convierte a Bagdad en el origen de
@@ -204,23 +204,23 @@ era una provincia joven de un mundo viejo, y sus poetas lo sabían.
 
 Todo lo anterior es erudición dominante, expuesta con sus propios niveles de
 confianza. Lo que sigue es la lectura del corpus, y su estatuto epistémico es
-`framework`: explícita en el canon {% wiki(slug="raelism") %}raeliano{% end %},
+`framework`: explícita en el canon {% <wiki slug="raelism"> %}raeliano{% </wiki> %},
 desarrollada por el corpus y no respaldada por ninguna disciplina
-dominante.{{ footnote(id="3") }}
+dominante.{{ <footnote id="3" /> }}
 
 El relato canónico sobre Grecia tiene dos anclajes, separados por siglos, y la
 distancia entre ellos es el argumento.
 
 El primer anclaje ya resulta familiar por el artículo compañero.
-{% libref(book="the-book-which-tells-the-truth", chapter=5, verse=54) %}TBWTT 5:54{% end %}
+{% <libref book="the-book-which-tells-the-truth" chapter={5} verse={54}> %}TBWTT 5:54{% </libref> %}
 enumera las regiones donde los creadores —los
-{% wiki(slug="elohim") %}Elohim{% end %}— mantenían bases, y Grecia figura
+{% <wiki slug="elohim"> %}Elohim{% </wiki> %}— mantenían bases, y Grecia figura
 nombrada junto a los Andes y el Himalaya, con una caracterización añadida: una
 tierra «donde la Mitología también contiene grandes testimonios». Según el
 relato del canon, el mito griego es testimonio en el mismo sentido en que lo
 es el corpus bíblico: un registro humano, transformado por la transmisión, de
 los mismos creadores y los mismos acontecimientos. La entrada
-{% wiki(slug="theomachy") %}Teomaquia{% end %} y el artículo compañero
+{% <wiki slug="theomachy"> %}Teomaquia{% </wiki> %} y el artículo compañero
 desarrollan qué se lee que recuerdan esos testimonios; lo que importa aquí es
 *a cuándo* debe referirse esta capa. Aquello sobre lo que testifica la
 tradición griega ya estaba incrustado en ella cuando Hesíodo sistematizó la
@@ -231,29 +231,29 @@ El segundo anclaje no se parece en nada al primero. En su lectura del libro de
 Daniel, el canon informa de una injerencia concreta, datada y francamente
 política:
 
-{% library(book="the-book-which-tells-the-truth", chapter=3, verse=214) %}
+{% <library book="the-book-which-tells-the-truth" chapter={3} verse={214}> %}
 Si el pueblo judío fue dominado por los persas y por los griegos, es porque los creadores, para castigarlo por su falta de fe, pusieron hombres suyos, «ángeles», entre estos pueblos, a fin de hacerles realizar progresos técnicos que explican los grandes momentos de sus civilizaciones.
-{% end %}
+{% </library> %}
 
 El pasaje continúa nombrando al jefe de la delegación persa: Miguel, a quien
 Daniel describe exactamente donde el canon señala—
 
-{% library(book="daniel", chapter=10, verse=13) %}
+{% <library book="daniel" chapter={10} verse={13}> %}
 Mas el príncipe del reino de Persia se puso contra mí veintiún días: y he aquí, Miguel, uno de los principales príncipes, vino para ayudarme, y yo quedé allí con los reyes de Persia.
-{% end %}
+{% </library> %}
 
 —y Daniel 10:20 anuncia al «príncipe de Grecia» como el siguiente, que es
-donde se sitúan los emisarios griegos del canon.{{ footnote(id="4") }} La
+donde se sitúan los emisarios griegos del canon.{{ <footnote id="4" /> }} La
 providencia queda invertida: los imperios que aplastaron a Israel eran rivales
 a los que los creadores habían *equipado*, a modo de castigo. Los emisarios
 son transferencia de tecnología con un jefe de delegación y un agravio.
 
 Coloquemos ahora los dos anclajes en una línea temporal, porque la cronología
 hace un trabajo real. La dominación persa de Judea empieza en 539 a. C.; los
-reinos griegos toman el relevo después de Alejandro, en el siglo IV. {% claim(type="framework", id="woh-claim-0006") %}Los
+reinos griegos toman el relevo después de Alejandro, en el siglo IV. {% <claim type="framework" id="woh-claim-0006"> %}Los
 poemas homéricos y hesiódicos cristalizaron en los siglos VIII y VII, unos
 doscientos años antes de que el primer emisario de este relato pudiera haber
-puesto un pie entre los griegos.{% end %} La conclusión es una a la que el corpus se
+puesto un pie entre los griegos.{% </claim> %} La conclusión es una a la que el corpus se
 obliga: **los emisarios no explican nada de Homero.** Quienquiera que enseñara
 a Grecia en la era clásica, la *Odisea* y la *Teogonía* ya eran viejas cuando
 empezó la lección. La transmisión arcaica documentada —los poetas, los
@@ -269,10 +269,10 @@ ellos: una continuidad. Grecia aparece en el canon en la capa profunda —una
 región de bases cuya mitología conserva testimonios— y vuelve a aparecer en la
 capa clásica, recibiendo emisarios durante la era de los imperios.
 Intervención en dos momentos, separados por siglos, distinta en su naturaleza
-cada vez. {% claim(type="framework", id="woh-claim-0007") %}El corpus lee esto como el contorno mínimo de un hecho continuo:
+cada vez. {% <claim type="framework" id="woh-claim-0007"> %}El corpus lee esto como el contorno mínimo de un hecho continuo:
 **Grecia estuvo dentro de la esfera elohimiana todo el tiempo**, el mismo
 campo de actividad cuyo centro de gravedad el corpus bíblico sitúa en el
-Próximo Oriente, de Babel a los profetas.{% end %}
+Próximo Oriente, de Babel a los profetas.{% </claim> %}
 
 Leídas así, la imagen dominante y la imagen canónica se superponen con
 exactitud. La erudición encuentra a Grecia culturalmente incrustada en el
@@ -369,7 +369,7 @@ registros: al este, y hacia abajo.
 
 - [*El mundo tras la Odisea*](/articles/the-world-behind-the-odyssey/) — la primera mitad de este par: la tradición oral, las memorias de la Edad del Bronce y las lecturas de la teomaquia sobre las que se apoya este artículo.
 - [*La lluvia sobre el Helicón*](/articles/the-rain-over-helicon/) — la auditoría del método que hay tras ambos: cómo M. L. West califica un argumento comparativo a través de Hesíodo, Homero, el oficio poético y las rutas de contacto, y dónde se detiene la transmisión documentada y empieza la lectura del marco.
-- La entrada {% wiki(slug="theomachy") %}Teomaquia{% end %} desarrolla el patrón de la batalla de los dioses a través de ocho tradiciones.
+- La entrada {% <wiki slug="theomachy"> %}Teomaquia{% </wiki> %} desarrolla el patrón de la batalla de los dioses a través de ocho tradiciones.
 - [*Los Anunnaki y los Elohim*](/articles/anunnaki-and-the-elohim/) realiza el ejercicio de la capa profunda para la propia Mesopotamia.
 - La [tablilla del Diluvio de Gilgamesh](/library/gilgamesh-woh/) y la [Teogonía](/library/theogony-woh/) están disponibles en las propias traducciones del corpus.
 - El conjunto de datos [Referencias cruzadas de la Teomaquia](/datasets/theomachy-crossrefs/) tabula la familia del mito de combate que recorre este par de artículos.

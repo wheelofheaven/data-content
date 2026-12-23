@@ -28,18 +28,20 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "אירוע פוליטי־דתי שלאחר המבול; ייסוד הברית בין סיעת לוציפר הגולה של היוצרים לבין בני האדם השורדים בהנהגת נח"
-hebrew_term = "בְּרִית (brit, 'ברית, אמנה, הסכם')"
-biblical_location = "בראשית ח 20–ט 17 (הסיפור העיקרי); אזכורים מאוחרים יותר בישעיהו כד 5, ישעיהו נד 9, ירמיהו לג 20–26, הושע ו 7"
-biblical_dating = "Cancer-Gemini boundary aftermath in corpus chronology (immediately following c. 6,690 BCE flood event); mainstream biblical chronology generally treats Genesis 9 as Priestly (P) source composition c. 6th century BCE"
-principal_source = "*הספר המגלה את האמת* (וורילון, 1974), הפרק 'האמת'; מקובץ ב־*מסר מהמתכננים* (2005); העיסוק העיקרי בקורפוס בפרק עידן התאומים"
-core_corpus_articulation = "הסדר פרטי בין סיעת לוציפר הגולה של היוצרים לבין בני האדם השורדים בהנהגת נח; ייסוד הברית, הנפרדת ממועצת כוכב הבית, שאי־השתתפותה מתגלה בהפתעתה המאוחרת בבבל"
-covenant_parties = "היוצרים הגולים (סיעת לוציפר, הצד הבכיר); נח ומשפחתו (השורדים משושלת עדן, הצד הזוטר)"
-covenant_terms = "היוצרים הגולים: אי־השתתפות בכל השמדה עתידית של האנושות; הכרה בלגיטימיות של הקדמה המדעית האנושית. בני האדם: הכרת תודה, בנייה מחדש פורייה, הכרה טקסית באמצעות מנחות"
-covenant_sign = "הקשת (בעברית קֶשֶׁת, במשמעות כפולה: קשת בענן + קשת כנשק); הקשת ששימשה נגד הארץ נתלית כעת בענן כאות לנשק שהונח"
-seven_noahide_laws = "ניסוח רבני יהודי מאוחר (תלמוד בבלי, סנהדרין נו ע״א–ס ע״א): איסורי עבודה זרה, ברכת השם, שפיכות דמים, גילוי עריות, גזל ואבר מן החי; ובנוסף מצוות העשה של הקמת בתי דין"
-distinguished_from = "מועצת כוכב הבית (שאינה צד לברית); הבריתות המקראיות שאחריה (ברית אברהם, ברית סיני, ברית דוד, הברית החדשה — הרחבות רצופות); תאולוגיית הברית הנוצרית המקובלת (הרואה בברית הסכם עם צד אלוהי יחיד ולא הסדר פרטי בין יוצרים לבני אדם)"
-status_in_framework = "אירוע יסוד שלאחר המבול; הברית הראשונית המייסדת את הרצף שעליו בנויה כל פעילות הברית שלאחר מכן"
+rows = [
+    ["type", "אירוע פוליטי־דתי שלאחר המבול; ייסוד הברית בין סיעת לוציפר הגולה של היוצרים לבין בני האדם השורדים בהנהגת נח"],
+    ["hebrew_term", "בְּרִית (brit, 'ברית, אמנה, הסכם')"],
+    ["biblical_location", "בראשית ח 20–ט 17 (הסיפור העיקרי); אזכורים מאוחרים יותר בישעיהו כד 5, ישעיהו נד 9, ירמיהו לג 20–26, הושע ו 7"],
+    ["biblical_dating", "Cancer-Gemini boundary aftermath in corpus chronology (immediately following c. 6,690 BCE flood event); mainstream biblical chronology generally treats Genesis 9 as Priestly (P) source composition c. 6th century BCE"],
+    ["principal_source", "*הספר המגלה את האמת* (וורילון, 1974), הפרק 'האמת'; מקובץ ב־*מסר מהמתכננים* (2005); העיסוק העיקרי בקורפוס בפרק עידן התאומים"],
+    ["core_corpus_articulation", "הסדר פרטי בין סיעת לוציפר הגולה של היוצרים לבין בני האדם השורדים בהנהגת נח; ייסוד הברית, הנפרדת ממועצת כוכב הבית, שאי־השתתפותה מתגלה בהפתעתה המאוחרת בבבל"],
+    ["covenant_parties", "היוצרים הגולים (סיעת לוציפר, הצד הבכיר); נח ומשפחתו (השורדים משושלת עדן, הצד הזוטר)"],
+    ["covenant_terms", "היוצרים הגולים: אי־השתתפות בכל השמדה עתידית של האנושות; הכרה בלגיטימיות של הקדמה המדעית האנושית. בני האדם: הכרת תודה, בנייה מחדש פורייה, הכרה טקסית באמצעות מנחות"],
+    ["covenant_sign", "הקשת (בעברית קֶשֶׁת, במשמעות כפולה: קשת בענן + קשת כנשק); הקשת ששימשה נגד הארץ נתלית כעת בענן כאות לנשק שהונח"],
+    ["seven_noahide_laws", "ניסוח רבני יהודי מאוחר (תלמוד בבלי, סנהדרין נו ע״א–ס ע״א): איסורי עבודה זרה, ברכת השם, שפיכות דמים, גילוי עריות, גזל ואבר מן החי; ובנוסף מצוות העשה של הקמת בתי דין"],
+    ["distinguished_from", "מועצת כוכב הבית (שאינה צד לברית); הבריתות המקראיות שאחריה (ברית אברהם, ברית סיני, ברית דוד, הברית החדשה — הרחבות רצופות); תאולוגיית הברית הנוצרית המקובלת (הרואה בברית הסכם עם צד אלוהי יחיד ולא הסדר פרטי בין יוצרים לבני אדם)"],
+    ["status_in_framework", "אירוע יסוד שלאחר המבול; הברית הראשונית המייסדת את הרצף שעליו בנויה כל פעילות הברית שלאחר מכן"],
+]
 +++
 
 **The Noahic Covenant** is the post-flood agreement recorded in Genesis
@@ -112,9 +114,9 @@ Council together. The creators who preserved Noah were the exiled Lucifer
 faction — the dissenting minority who had carried out the [Eden](../eden/)
 disclosure and been exiled for it, the same faction the serpent of Genesis 3
 stands for. They are not to be confused with [Satan](../satan/), who led the
-home-world abolitionists arguing that the human experiment should be ended; {% claim(type="framework", id="woh-claim-0010") %}the
+home-world abolitionists arguing that the human experiment should be ended; {% <claim type="framework" id="woh-claim-0010"> %}the
 flood was the abolitionist program carried out, and the ark was mounted against
-it.{% end %} Noah's family were the operational partners in that rescue, and the
+it.{% </claim> %} Noah's family were the operational partners in that rescue, and the
 covenant records their joint position now that the waters had gone down.
 
 The home-world Council is conspicuously absent from the scene. The text reports
@@ -126,9 +128,9 @@ the Council learns by observation, centuries on. The covenant, in short, is
 local — struck on the ground between the exiled creators and the survivors, not
 ratified from the home world.
 
-**The founding of the Alliance.** {% claim(type="speculative", id="woh-claim-0045") %}This is the moment [the Alliance](../the-alliance/)
+**The founding of the Alliance.** {% <claim type="speculative" id="woh-claim-0045"> %}This is the moment [the Alliance](../the-alliance/)
 comes into being: a cross-civilizational partnership with the exiled creators as
-senior partner and Noah's line as junior partner.{% end %} Its terms are mutual. The
+senior partner and Noah's line as junior partner.{% </claim> %} Its terms are mutual. The
 creators commit to take no part in any future destruction of humanity — a
 commitment that means something precisely because they have just refused to do
 so — and they acknowledge the legitimacy of human scientific progress,

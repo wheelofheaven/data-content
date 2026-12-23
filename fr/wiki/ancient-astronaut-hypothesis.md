@@ -25,15 +25,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Tradition interprétative / catégorie méthodologique proposant une influence extraterrestre sur le développement humain préhistorique et antique"
-principal_period = "Formulation moderne : des années 1950 à aujourd'hui ; antécédents plus larges dans la tradition occultiste de la fin du XIXe siècle et dans des spéculations antérieures"
-core_proposition = "Des êtres extraterrestres ont visité la Terre dans un passé préhistorique ou antique et ont influencé le développement culturel, religieux et technologique de l'humanité"
-candidate_evidence = "Monuments antiques anomaux ; motifs mythologiques transculturels d'êtres descendus du ciel ; connaissances astronomiques prémodernes sophistiquées ; contenus de textes religieux relatant des rencontres célestes ; similitudes structurelles entre les mythologies du monde entier"
-principal_proponents = "Erich von Däniken (vulgarisateur) ; Zecharia Sitchin (cadre suméro-anunnaki) ; Jean Sendy (principale influence sur le corpus) ; Mauro Biglino (approche textuelle et philologique contemporaine) ; Paul Anthony Wallis ; Robert Temple ; Robert Charroux ; David Hatcher Childress ; Giorgio Tsoukalos ; Lloyd Pye ; d'autres"
-mainstream_status = "Rejetée comme pseudoscience par l'archéologie courante, l'histoire des religions et la critique sceptique ; principales réponses académiques et sceptiques chez Feder, Colavito et d'autres"
-corpus_positioning = "Le cadre de Wheel of Heaven s'inscrit dans cette tradition plus large tout en s'en écartant sur le plan méthodologique : ancrage dans les textes sources de Vorilhon plutôt qu'interprétation spéculative ; synthèse Sendy-Vorilhon ; intégration du cadre précessionnel du *Moulin d'Hamlet* ; méthodologie disciplinée de pluralisme épistémique"
-distinguished_from = "Archéologie courante et histoire des religions (qui traitent le développement culturel humain comme autonome) ; tradition des contactés ovni au sens strict (centrée sur le contact contemporain plutôt qu'antique) ; science-fiction (explicitement fictionnelle) ; diverses traditions occultes et ésotériques (qui opèrent dans d'autres cadres théoriques)"
-status_in_framework = "La tradition interprétative plus large au sein de laquelle opère le corpus ; le corpus est un membre conscient de cette famille, dont il se distingue par la méthode et le fond ; une catégorie clé pour situer le cadre dans le paysage intellectuel contemporain"
+rows = [
+    ["type", "Tradition interprétative / catégorie méthodologique proposant une influence extraterrestre sur le développement humain préhistorique et antique"],
+    ["principal_period", "Formulation moderne : des années 1950 à aujourd'hui ; antécédents plus larges dans la tradition occultiste de la fin du XIXe siècle et dans des spéculations antérieures"],
+    ["core_proposition", "Des êtres extraterrestres ont visité la Terre dans un passé préhistorique ou antique et ont influencé le développement culturel, religieux et technologique de l'humanité"],
+    ["candidate_evidence", "Monuments antiques anomaux ; motifs mythologiques transculturels d'êtres descendus du ciel ; connaissances astronomiques prémodernes sophistiquées ; contenus de textes religieux relatant des rencontres célestes ; similitudes structurelles entre les mythologies du monde entier"],
+    ["principal_proponents", "Erich von Däniken (vulgarisateur) ; Zecharia Sitchin (cadre suméro-anunnaki) ; Jean Sendy (principale influence sur le corpus) ; Mauro Biglino (approche textuelle et philologique contemporaine) ; Paul Anthony Wallis ; Robert Temple ; Robert Charroux ; David Hatcher Childress ; Giorgio Tsoukalos ; Lloyd Pye ; d'autres"],
+    ["mainstream_status", "Rejetée comme pseudoscience par l'archéologie courante, l'histoire des religions et la critique sceptique ; principales réponses académiques et sceptiques chez Feder, Colavito et d'autres"],
+    ["corpus_positioning", "Le cadre de Wheel of Heaven s'inscrit dans cette tradition plus large tout en s'en écartant sur le plan méthodologique : ancrage dans les textes sources de Vorilhon plutôt qu'interprétation spéculative ; synthèse Sendy-Vorilhon ; intégration du cadre précessionnel du *Moulin d'Hamlet* ; méthodologie disciplinée de pluralisme épistémique"],
+    ["distinguished_from", "Archéologie courante et histoire des religions (qui traitent le développement culturel humain comme autonome) ; tradition des contactés ovni au sens strict (centrée sur le contact contemporain plutôt qu'antique) ; science-fiction (explicitement fictionnelle) ; diverses traditions occultes et ésotériques (qui opèrent dans d'autres cadres théoriques)"],
+    ["status_in_framework", "La tradition interprétative plus large au sein de laquelle opère le corpus ; le corpus est un membre conscient de cette famille, dont il se distingue par la méthode et le fond ; une catégorie clé pour situer le cadre dans le paysage intellectuel contemporain"],
+]
 +++
 
 **The ancient astronaut hypothesis** — also called the paleocontact hypothesis,
@@ -51,8 +53,8 @@ But where much of the field proceeds by speculative interpretation of ancient
 evidence, the corpus grounds its reading in the [Raëlian](../raelism/) canon — the
 contact account [Claude Vorilhon (Raël)](../rael/) reported in 1973 — and in the
 earlier, more disciplined work of [Jean Sendy](/wiki/jean-sendy/); and it is careful
-to distinguish its own position from the better-known reconstructions of {% wiki(slug="erich-von-daniken") %}Erich von
-Däniken{% end %} and {% wiki(slug="zecharia-sitchin") %}Zecharia Sitchin{% end %}. It should be said plainly at the outset that the
+to distinguish its own position from the better-known reconstructions of {% <wiki slug="erich-von-daniken"> %}Erich von
+Däniken{% </wiki> %} and {% <wiki slug="zecharia-sitchin"> %}Zecharia Sitchin{% </wiki> %}. It should be said plainly at the outset that the
 field as a whole is rejected by mainstream archaeology and the academic study of
 religion, which regard it as pseudoscience. The corpus shares many of those
 disciplines' specific objections while parting company on the underlying question
@@ -112,7 +114,7 @@ both matter disproportionately to Wheel of Heaven, for reasons given below.
 **Sitchin and the elaboration of the system.** Zecharia Sitchin's *The 12th
 Planet* (1976) and the twelve-volume *Earth Chronicles* that followed gave the
 field its most detailed single reconstruction: a planet "Nibiru" on a 3,600-year
-orbit, and the Sumerian {% wiki(slug="anunnaki") %}Anunnaki{% end %} as its inhabitants, who — on Sitchin's reading —
+orbit, and the Sumerian {% <wiki slug="anunnaki"> %}Anunnaki{% </wiki> %} as its inhabitants, who — on Sitchin's reading —
 engineered humanity as a labour force to mine gold. In the same year Robert
 Temple's *The Sirius Mystery* argued that the Dogon of Mali preserved knowledge of
 the companion star Sirius B that they could not have obtained unaided.
@@ -226,8 +228,8 @@ Heaven reading, the differences are worth stating directly. In the corpus:
 - the primary text is the Hebrew Bible, with the Sumerian material read as a
   parallel witness, where Sitchin gives the Sumerian sources priority.
 
-{% claim(type="framework", id="woh-claim-0001") %}On one point the corpus does stand with the field generally: it holds, as a canon
-claim, that the Sumerian Anunnaki and the biblical Elohim name the same creators.{% end %}
+{% <claim type="framework" id="woh-claim-0001"> %}On one point the corpus does stand with the field generally: it holds, as a canon
+claim, that the Sumerian Anunnaki and the biblical Elohim name the same creators.{% </claim> %}
 What it rejects is Sitchin's particular reconstruction of who those creators were
 and why they came. The disagreement is over interpretation, not over identity.
 

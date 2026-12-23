@@ -25,14 +25,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "엘로힘의 공식 귀환을 맞이하기 위해 지어지는 물병자리 시대의 건축물. 엘로힘과 인류가 공개적으로 접촉하는 자리"
-three_term_identification = "새 예루살렘(그리스도교 묵시적 명칭), 제3 성전(유대 역사적 명칭), 대사관(실무적 명칭) — 하나의 건물을 가리키는 세 이름"
-principal_source = "*Extra-Terrestrials Took Me to Their Planet*(보릴롱, 1975), 'To the People of Israel'. *Let Us Welcome the Extra-Terrestrials*(1979). *Message from the Designers*(2005)"
-biblical_prefigurations = "에스겔 47:1-2(성전 문지방에서 흘러나오는 물), 사도행전 15:16(다윗의 장막을 다시 세움), 요한계시록 21:1-3(내려오는 새 예루살렘)"
-original_location_preference = "이스라엘, 예루살렘 인근 — 최초의 에덴 작업이 이루어진 장소"
-relocation_authorization = "1997년 12월 13일 야훼의 메시지 — 이스라엘의 거절 이후 어느 나라에서든 치외법권 지위를 구하도록 승인했습니다. 이스라엘에는 '마지막 기회'라는 선택지가 남아 있습니다"
-distinguished_from = "대사관(실무적 사양, 별도 항목), 제3 성전(유대 역사적 계승, 별도 항목), 역사상의 제1·제2 성전"
-status_in_framework = "물병자리 시대의 기초 건축물. 이 시대의 변혁이 퍼져 나갈 실무적 중심"
+rows = [
+    ["type", "엘로힘의 공식 귀환을 맞이하기 위해 지어지는 물병자리 시대의 건축물. 엘로힘과 인류가 공개적으로 접촉하는 자리"],
+    ["three_term_identification", "새 예루살렘(그리스도교 묵시적 명칭), 제3 성전(유대 역사적 명칭), 대사관(실무적 명칭) — 하나의 건물을 가리키는 세 이름"],
+    ["principal_source", "*Extra-Terrestrials Took Me to Their Planet*(보릴롱, 1975), 'To the People of Israel'. *Let Us Welcome the Extra-Terrestrials*(1979). *Message from the Designers*(2005)"],
+    ["biblical_prefigurations", "에스겔 47:1-2(성전 문지방에서 흘러나오는 물), 사도행전 15:16(다윗의 장막을 다시 세움), 요한계시록 21:1-3(내려오는 새 예루살렘)"],
+    ["original_location_preference", "이스라엘, 예루살렘 인근 — 최초의 에덴 작업이 이루어진 장소"],
+    ["relocation_authorization", "1997년 12월 13일 야훼의 메시지 — 이스라엘의 거절 이후 어느 나라에서든 치외법권 지위를 구하도록 승인했습니다. 이스라엘에는 '마지막 기회'라는 선택지가 남아 있습니다"],
+    ["distinguished_from", "대사관(실무적 사양, 별도 항목), 제3 성전(유대 역사적 계승, 별도 항목), 역사상의 제1·제2 성전"],
+    ["status_in_framework", "물병자리 시대의 기초 건축물. 이 시대의 변혁이 퍼져 나갈 실무적 중심"],
+]
 +++
 
 **New Jerusalem** is, in the Wheel of Heaven framework, one of three names — alongside
@@ -208,10 +210,10 @@ accept the identification of a Raëlian Embassy with Ezekiel's Third Temple, whi
 to belong to the messianic age rather than to a diplomatic residence in an unnamed
 country.
 
-The corpus does not dispute that these are the consensus positions. {% claim(type="framework", id="woh-claim-0016") %}It presents the
+The corpus does not dispute that these are the consensus positions. {% <claim type="framework" id="woh-claim-0016"> %}It presents the
 immanent, physical reading — the descending city as the Embassy, the Elohim's return as
 the event Revelation 21 preserves — as the framework's own: a claim explicit in the
-Raëlian canon and foreign to the scholarship.{% end %} The two readings are left standing beside
+Raëlian canon and foreign to the scholarship.{% </claim> %} The two readings are left standing beside
 each other. The corpus's reading does not require dismissing the mainstream symbolic or
 eschatological interpretation; it adds a reading the mainstream does not make, and is
 honest that the addition rests on the canon rather than on academic agreement.

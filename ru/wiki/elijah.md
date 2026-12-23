@@ -29,18 +29,20 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Еврейский пророк"
-hebrew = "<span class=\"hebrew\">אֵלִיָּהוּ</span> *Eliyyahu*"
-period = "Середина IX века до н. э., в правление израильского царя Ахава (ок. 874–853 гг. до н. э.)"
-precessional_age = "Эпоха Овна (по расчёту корпуса период Моисея и еврейских пророков приходится на Эпоху Овна, ок. 2065 г. до н. э. – 95 г. до н. э.)"
-homeland = "Фесвя в Галааде (к востоку от реки Иордан, на территории половины колена Манассии)"
-principal_biblical_sources = "3 Царств 17–19, 21; 4 Царств 1–2"
-key_episodes = "Пророчество о засухе против Ахава; поток Хорафа; вдова из Сарепты (воскрешение её сына); состязание на горе Кармил с пророками Ваала; теофания на Хориве («веяние тихого ветра»); виноградник Навуфея; гибель пятидесятников с их отрядами; восхищение на огненной колеснице; передача милоти Елисею"
-ascension = "4 Царств 2:11 — взят на небо в вихре, причём огненная колесница и огненные кони разлучили его с Елисеем"
-return_prophecy = "Малахия 4:5 — «Вот, Я пошлю к вам Илию пророка пред наступлением дня Господня, великого и страшного»"
-new_testament_identification = "Матфей 11:14, 17:10–13 — Иоанн Креститель отождествлён с «Илией, которому должно прийти»; Матфей 17:1–8 — Илия является вместе с Моисеем при Преображении"
-later_tradition = "Чаша Илии на пасхальном седере; кресло Илии при каждом обряде брит мила; отождествление с аль-Хидром в исламской традиции; католический орден кармелитов возводит своё происхождение к пророкам горы Кармил"
-framework_significance = "В повествованиях об Илии задокументировано несколько операционных контактов, включая восхищение на огненной колеснице (самое явное описание летательного аппарата в Еврейской Библии после Иезекииля 1), теофанию на Хориве, вмешательство на горе Кармил и эпизод кормления ангелом у Хорива"
+rows = [
+    ["type", "Еврейский пророк"],
+    ["hebrew", "<span class=\"hebrew\">אֵלִיָּהוּ</span> *Eliyyahu*"],
+    ["period", "Середина IX века до н. э., в правление израильского царя Ахава (ок. 874–853 гг. до н. э.)"],
+    ["precessional_age", "Эпоха Овна (по расчёту корпуса период Моисея и еврейских пророков приходится на Эпоху Овна, ок. 2065 г. до н. э. – 95 г. до н. э.)"],
+    ["homeland", "Фесвя в Галааде (к востоку от реки Иордан, на территории половины колена Манассии)"],
+    ["principal_biblical_sources", "3 Царств 17–19, 21; 4 Царств 1–2"],
+    ["key_episodes", "Пророчество о засухе против Ахава; поток Хорафа; вдова из Сарепты (воскрешение её сына); состязание на горе Кармил с пророками Ваала; теофания на Хориве («веяние тихого ветра»); виноградник Навуфея; гибель пятидесятников с их отрядами; восхищение на огненной колеснице; передача милоти Елисею"],
+    ["ascension", "4 Царств 2:11 — взят на небо в вихре, причём огненная колесница и огненные кони разлучили его с Елисеем"],
+    ["return_prophecy", "Малахия 4:5 — «Вот, Я пошлю к вам Илию пророка пред наступлением дня Господня, великого и страшного»"],
+    ["new_testament_identification", "Матфей 11:14, 17:10–13 — Иоанн Креститель отождествлён с «Илией, которому должно прийти»; Матфей 17:1–8 — Илия является вместе с Моисеем при Преображении"],
+    ["later_tradition", "Чаша Илии на пасхальном седере; кресло Илии при каждом обряде брит мила; отождествление с аль-Хидром в исламской традиции; католический орден кармелитов возводит своё происхождение к пророкам горы Кармил"],
+    ["framework_significance", "В повествованиях об Илии задокументировано несколько операционных контактов, включая восхищение на огненной колеснице (самое явное описание летательного аппарата в Еврейской Библии после Иезекииля 1), теофанию на Хориве, вмешательство на горе Кармил и эпизод кормления ангелом у Хорива"],
+]
 +++
 
 **Elijah** (Hebrew <span class="hebrew">אֵלִיָּהוּ</span>, *Eliyyahu*, conventionally Latinised as *Elias*; Arabic *Ilyās*) is one of the most theologically significant prophets of the Hebrew Bible. Active in the northern Kingdom of Israel during the reign of **King Ahab** (c. 874–853 BCE) and his son Ahaziah (c. 853–852 BCE), Elijah is depicted in 1 Kings 17–19 and 21 and in 2 Kings 1–2 as the principal prophetic opponent of Ahab's Tyrian queen **Jezebel** and her promotion of the Baal cult in northern Israel. He is best known for the **Mount Carmel contest** against the prophets of Baal (1 Kings 18), the **Horeb theophany** of the "still small voice" (1 Kings 19), and his **translation into the heavens in a chariot of fire** (2 Kings 2:11) — the latter making Elijah, alongside Enoch (Genesis 5:24), one of only two figures in the Hebrew Bible whom the canonical text describes as having been taken up without experiencing death. Elijah is also the figure whose prophesied return (Malachi 4:5) became central to subsequent Jewish messianic expectation and whom the New Testament Gospels identify with John the Baptist (Matthew 11:14, 17:10–13).
@@ -128,7 +130,7 @@ In **Carmelite Catholic tradition**, the religious order founded on Mount Carmel
 
 ## In the Wheel of Heaven framework
 
-{% claim(type="framework", id="woh-claim-0038") %}The framework reads the Elijah narrative as preserving multiple operational contact events with the Elohim.{% end %} The principal Vorilhon source-material discussion of Elijah occurs in chapter 3 of *Le Livre qui dit la vérité* ("Watching Over the Chosen People"), with the chapter titled "Elijah The Messenger" — the framework-relevant identification of Elijah as a *mal'akh*-type messenger figure, parallel to the operational reading of the *mal'akh* / *angelos* / "angel" vocabulary developed elsewhere in the corpus.
+{% <claim type="framework" id="woh-claim-0038"> %}The framework reads the Elijah narrative as preserving multiple operational contact events with the Elohim.{% </claim> %} The principal Vorilhon source-material discussion of Elijah occurs in chapter 3 of *Le Livre qui dit la vérité* ("Watching Over the Chosen People"), with the chapter titled "Elijah The Messenger" — the framework-relevant identification of Elijah as a *mal'akh*-type messenger figure, parallel to the operational reading of the *mal'akh* / *angelos* / "angel" vocabulary developed elsewhere in the corpus.
 
 ### The Vorilhon source-material passages
 

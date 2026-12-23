@@ -26,16 +26,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "라엘의 사회경제 교리. 1973년 12월 접촉 중 야훼가 보릴롱에게 전한 일곱 가지 새 계명 가운데 두 번째"
-principal_source = "*The Book Which Tells the Truth*(보릴롱, 1974), 제6장(The New Commandments), Humanitarianism이라는 제목의 절"
-core_articulation = "완전한 재산 소유를 폐지하고 49년 임차 보유로 대체함. 가족의 집을 넘어서는 상속의 종식. 출생 시의 기회 균등과 한 생애에 걸친 능력에 따른 보상의 결합"
-scriptural_anchor = "레위기 25:8-23(희년). 일곱 번의 일곱 해로 이루어진 안식 주기가 마흔아홉째 해의 해방을 낳음. *'The land shall not be sold for ever: for the land is mine; for ye are strangers and sojourners with me'*(레위기 25:23)"
-position_within_seven_commandments = "두 번째 새 계명. 재산과 상속의 차원으로, 천재정치(통치), 세계 정부(조정), 비무장화(평화), 종교로서의 과학(종교·문화), 텔레파시 계발(인지), 형이상학적 해명(교리)과 나란히 놓입니다"
-distinguished_from = "자본주의(상속에 기초한 부의 집중을 허용), 공산주의(원전은 유인의 결여로 실패했다고 봄), 주류 인도주의(인도적 원조의 일반 윤리로, 대문자 H의 라엘 교리와 구별됨)"
-parallel_contemporary_articulations = "Steiner-Vallentyne left-libertarian school (Hillel Steiner, Peter Vallentyne); Georgism (Henry George); Freiwirtschaft (Silvio Gesell); property-owning democracy (Rawls, Anderson); inheritance-reform scholarship (Piketty); Universal Basic Income (UBI) movement"
-parallel_cross_cultural_traditions = "히브리 희년(레위기 25장), 초기 그리스도교의 재산 공유(사도행전 2장, 4장), 수도원의 공동 소유(베네딕도회, 프란치스코회), 이슬람의 자카트와 와크프, 불교의 승가, 원주민의 공동 재산 전통, 유토피아 공동체와 이스라엘의 키부츠"
-status_in_framework = "라엘의 기초 사회경제 교리. 일곱 가지 새 계명 가운데 하나로, 즉각적 개혁이 아니라 물병자리 시대를 위한 방향"
-principal_corpus_treatment = "*The Book Which Tells the Truth*(보릴롱, 1974), 제6장 — 주요 표명. 이후 더 넓은 새 계명 틀 안에서 맥락화"
+rows = [
+    ["type", "라엘의 사회경제 교리. 1973년 12월 접촉 중 야훼가 보릴롱에게 전한 일곱 가지 새 계명 가운데 두 번째"],
+    ["principal_source", "*The Book Which Tells the Truth*(보릴롱, 1974), 제6장(The New Commandments), Humanitarianism이라는 제목의 절"],
+    ["core_articulation", "완전한 재산 소유를 폐지하고 49년 임차 보유로 대체함. 가족의 집을 넘어서는 상속의 종식. 출생 시의 기회 균등과 한 생애에 걸친 능력에 따른 보상의 결합"],
+    ["scriptural_anchor", "레위기 25:8-23(희년). 일곱 번의 일곱 해로 이루어진 안식 주기가 마흔아홉째 해의 해방을 낳음. *'The land shall not be sold for ever: for the land is mine; for ye are strangers and sojourners with me'*(레위기 25:23)"],
+    ["position_within_seven_commandments", "두 번째 새 계명. 재산과 상속의 차원으로, 천재정치(통치), 세계 정부(조정), 비무장화(평화), 종교로서의 과학(종교·문화), 텔레파시 계발(인지), 형이상학적 해명(교리)과 나란히 놓입니다"],
+    ["distinguished_from", "자본주의(상속에 기초한 부의 집중을 허용), 공산주의(원전은 유인의 결여로 실패했다고 봄), 주류 인도주의(인도적 원조의 일반 윤리로, 대문자 H의 라엘 교리와 구별됨)"],
+    ["parallel_contemporary_articulations", "Steiner-Vallentyne left-libertarian school (Hillel Steiner, Peter Vallentyne); Georgism (Henry George); Freiwirtschaft (Silvio Gesell); property-owning democracy (Rawls, Anderson); inheritance-reform scholarship (Piketty); Universal Basic Income (UBI) movement"],
+    ["parallel_cross_cultural_traditions", "히브리 희년(레위기 25장), 초기 그리스도교의 재산 공유(사도행전 2장, 4장), 수도원의 공동 소유(베네딕도회, 프란치스코회), 이슬람의 자카트와 와크프, 불교의 승가, 원주민의 공동 재산 전통, 유토피아 공동체와 이스라엘의 키부츠"],
+    ["status_in_framework", "라엘의 기초 사회경제 교리. 일곱 가지 새 계명 가운데 하나로, 즉각적 개혁이 아니라 물병자리 시대를 위한 방향"],
+    ["principal_corpus_treatment", "*The Book Which Tells the Truth*(보릴롱, 1974), 제6장 — 주요 표명. 이후 더 넓은 새 계명 틀 안에서 맥락화"],
+]
 +++
 
 **Humanitarianism** is, in the Wheel of Heaven framework, the Raëlian doctrine
@@ -44,10 +46,10 @@ of property and inheritance — the second of the seven
 [Claude Vorilhon (Raël)](../rael/) during the December 1973 contact at the
 Puy-de-Lassolas crater and that Vorilhon recorded in
 [*The Book Which Tells the Truth*](../../library/the-book-which-tells-the-truth/)
-(1974). {% claim(type="framework", id="woh-claim-0049") %}Its proposal is stark: outright ownership is abolished in favour of
+(1974). {% <claim type="framework" id="woh-claim-0049"> %}Its proposal is stark: outright ownership is abolished in favour of
 forty-nine-year rental tenures, inheritance ends at the family home, and every
 person begins adult life on roughly equal financial footing, free thereafter to
-be rewarded for their own work rather than their parents'.{% end %} The forty-nine-year
+be rewarded for their own work rather than their parents'.{% </claim> %} The forty-nine-year
 term is not arbitrary — it is drawn directly from the Jubilee of Leviticus 25,
 whose cycle of seven sevens the source names as scriptural precedent.
 

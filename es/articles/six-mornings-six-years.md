@@ -44,7 +44,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes keyed by 1-based index to the
-# {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "El título francés porta la misma ambigüedad —*Les extra-terrestres m'ont emmené sur leur planète*—. Leído como «un planeta suyo», el título es defendible: el planeta de los Eternos es territorio de los Elohim, sede de su Consejo. Leído como «su planeta natal» —la lectura natural, y la que adoptan casi todos los resúmenes—, contradice el itinerario que el propio libro narra. El título no es tanto erróneo como el primer documento de la historia de la recepción del error." },
@@ -59,7 +59,7 @@ footnotes = [
 Al segundo libro del canon raeliano lo malinterpreta más que nada su propio
 título. *Los extraterrestres me llevaron a su planeta*, publicado en 1975,
 narra un viaje que nunca llega al planeta de los Elohim. La nave que recoge a
-{% wiki(slug="rael") %}Raël{% end %} en el Roc Plat poco después de la
+{% <wiki slug="rael"> %}Raël{% </wiki> %} en el Roc Plat poco después de la
 medianoche del 7 de octubre lo lleva primero a una base «situada relativamente
 cerca de la tierra», donde se imparte, bajo una cúpula transparente y un cielo
 negro y cuajado de estrellas, todo el primer bloque de enseñanza. Una segunda
@@ -69,8 +69,8 @@ recuerda del libro: el banquete de los cuarenta, los robots biológicos, la
 máquina, la noche. El mundo propio de los Elohim aparece exactamente una vez
 en la geografía del libro, enumerado junto al planeta de los Eternos, en una
 instrucción de meditación, como un elemento aparte
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=193) %}ETTMTTP 3:193{% end %}),
-y Raël nunca pone el pie en él.{{ footnote(id="1") }}
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={193}> %}ETTMTTP 3:193{% </libref> %}),
+y Raël nunca pone el pie en él.{{ <footnote id="1" /> }}
 
 Cincuenta años de resúmenes han fundido esos tres lugares en uno, y la fusión
 no es inocua. Dónde ocurre una revelación forma parte de lo que la revelación
@@ -80,7 +80,7 @@ incluso al mensajero son tres situaciones de habla distintas, y el segundo
 libro las mantiene separadas con una disciplina que sus lectores rara vez han
 igualado. Su propio capítulo 3 resbala exactamente una vez —al prometer a los
 elegidos la vida eterna «en el planeta de los Elohim»
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=216) %}ETTMTTP 3:216{% end %})
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={216}> %}ETTMTTP 3:216{% </libref> %})
 allí donde todos los demás pasajes dicen el planeta de los Eternos— y ese
 único desliz, en un libro por lo demás riguroso con su propio mapa, es la
 clase de dato que este artículo existe para recoger.
@@ -101,13 +101,13 @@ transmitido. La tesis en la que ambas disciplinas convergen es que el sistema
 más cuidadosamente diseñado del canon no es la cosmología, ni la soteriología,
 ni el programa político. Es el control de la divulgación. Desde la primera
 mañana en el cráter hasta la última dirección postal del tercer libro, el que
-habla —{% wiki(slug="yahweh") %}Yahvé{% end %}, aunque el primer libro retenga
+habla —{% <wiki slug="yahweh"> %}Yahvé{% </wiki> %}, aunque el primer libro retenga
 incluso eso— decide qué se dice, cuándo se dice, dónde se dice y quién carga
 con la culpa cuando algo ya dicho necesita cambiar. Se comporta, en el sentido
 técnico preciso, como su propio redactor.
 
 La tipificación de la afirmación va en la puerta. Que los
-{% wiki(slug="elohim") %}Elohim{% end %} existan y se encontraran con un
+{% <wiki slug="elohim"> %}Elohim{% </wiki> %} existan y se encontraran con un
 periodista francés en un cráter volcánico es una premisa de marco de este
 proyecto —explícita en el canon, no respaldada por la erudición dominante—.
 Toda afirmación de este artículo, en cambio, es una afirmación sobre los
@@ -128,17 +128,17 @@ información.
 
 El primer libro es un seminario. Seis mañanas consecutivas en el cráter del
 Puy de Lassolas, alrededor de una hora al día
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=1, verse=63) %}ETTMTTP 1:63{% end %}),
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={1} verse={63}> %}ETTMTTP 1:63{% </libref> %}),
 con el material especificado de antemano: «Vuelva mañana con la Biblia, a la
 misma hora, y traiga con qué tomar notas»
-({% libref(book="the-book-which-tells-the-truth", chapter=1, verse=63) %}TBWTT 1:63{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={63}> %}TBWTT 1:63{% </libref> %}).
 El método de la sesión es versículo-y-glosa —un pasaje leído de la Biblia
 francesa del testigo y luego descodificado como el cuaderno de operaciones de
 un proyecto de ingeniería planetaria— y el temario queda acotado en la primera
 mañana de enseñanza: «Solo son importantes las partes de la Biblia que voy a
 traducirle. De las demás, que no son más que palabrería poética, no le
 hablaré»
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=3) %}TBWTT 2:3{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={3}> %}TBWTT 2:3{% </libref> %}).
 El reparto de la palabra es tan desigual como el de cualquier dictado en la
 historia del género. De los 759 párrafos numerados del texto de referencia del
 proyecto, 643 pertenecen al que habla, 62 al narrador y 54 a Raël —y todos los
@@ -147,12 +147,12 @@ pregunta absolutamente nada. El libro es un diálogo solo en su borde; su
 núcleo es una conferencia con tribuna, y el conferenciante fija la lista de
 lecturas, el horario y la regla del secreto («no hable con nadie de nuestras
 conversaciones, de lo contrario no volveremos a vernos»,
-{% libref(book="the-book-which-tells-the-truth", chapter=1, verse=63) %}TBWTT 1:63{% end %}).
+{% <libref book="the-book-which-tells-the-truth" chapter={1} verse={63}> %}TBWTT 1:63{% </libref> %}).
 [*La religión de las religiones*](/articles/the-religion-of-religions/) ya ha
 sostenido que la revelación fundacional del raelismo es, antes que ninguna
 otra cosa, un seminario de estudio bíblico; lo que añade el análisis del
 discurso es que se trata de un seminario en el que el silencio del alumno es
-estructural.{{ footnote(id="5") }}
+estructural.{{ <footnote id="5" /> }}
 
 El segundo libro es un viaje, y pertenece a un género de largo linaje: la
 visita guiada al otro mundo, conducida por un intérprete angélico, con el
@@ -163,14 +163,14 @@ Lo que ETTMTTP añade al género es una tecnología de la recepción. Esta vez
 Raël no lleva cuaderno y se le dice que no lo necesitará: «todo lo que voy a
 decirle quedará grabado en su mente, pues aquí tenemos un medio técnico para
 que usted se acuerde de todo lo que va a oír»
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=22) %}ETTMTTP 2:22{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={22}> %}ETTMTTP 2:22{% </libref> %}).
 La promesa se cumple al final de la narración —«quedé sorprendido de darme
 cuenta de que escribía todo eso de un tirón sin ninguna vacilación»— y luego
 el libro escenifica sobre la página su propio tránsito a un tercer modo de
 recepción. La frase que introduce el capítulo de mandamientos llamado Las
 Claves se interrumpe a media oración: «Escribía pero no me sentía el autor de
 lo que aparecía en el papel. Los Elohim comenzaban a…»
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=132) %}ETTMTTP 2:132{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={132}> %}ETTMTTP 2:132{% </libref> %}).
 El instrumento receptor interrumpe su propia descripción de la recepción. Se
 piense lo que se piense de ello, es una pieza deliberada de composición: las
 notas de 1973 dieron paso a la memoria implantada de 1975, que da paso, en el
@@ -179,12 +179,12 @@ mismo volumen, a la escritura automática.
 El tercer libro no contiene encuentro alguno, y sus cuatro capítulos son
 cuatro géneros. El capítulo 1 es una rueda de prensa impresa: «las respuestas
 de Raël a las preguntas planteadas con mayor frecuencia por los periodistas»
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=1, verse=1) %}LWTE 1:1{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={1}> %}LWTE 1:1{% </libref> %}).
 El capítulo 2 es el levantamiento de un embargo: «revelaciones que los Elohim
 habían pedido a Raël mantener en secreto hasta tres años después de su viaje…
 Ahora que estamos en el año 34 (1979), estas cosas pueden ser conocidas por
 todos»
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=1) %}LWTE 2:1{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={1}> %}LWTE 2:1{% </libref> %}).
 El capítulo 3 es un sermón dictado con la autoridad propia de Raël, que
 legisla desde la casuística del suicidio hasta el deber de desobedecer a un
 Eloha que ordene matar. El capítulo 4 abre el canon a la congregación
@@ -192,13 +192,13 @@ Eloha que ordene matar. El capítulo 4 abre el canon a la congregación
 33 après Raël»—. La jerarquía de los hablantes se ha invertido. En 1973 Yahvé
 hablaba y Raël transcribía; en 1979 Yahvé habla solo dentro de marcos que Raël
 suministra («Yo, Yahvé, por las palabras de mi profeta Raël»,
-{% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=95) %}LWTE 2:95{% end %}),
+{% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={95}> %}LWTE 2:95{% </libref> %}),
 Raël legisla con voz propia y los laicos han entrado en el texto. El último
 gesto del último libro canónico es una dirección postal en Ginebra y una
 invitación a escribir para la transmisión del plan celular propio. Weber lo
 archivaría bajo la rutinización del carisma sin cambiar una palabra; el propio
 canon diría que la obra del mensajero siempre estuvo destinada a convertirse
-en un {% wiki(slug="embassy") %}proyecto de construcción{% end %}. Ambas
+en un {% <wiki slug="embassy"> %}proyecto de construcción{% </wiki> %}. Ambas
 lecturas caben en la misma página.
 
 ## Una noche, dos naves, tres mundos
@@ -228,7 +228,7 @@ Lassolas, en Auvernia; el segundo empieza en un paraje desierto entre dos
 arroyos del Périgord, cerca de la granja donde Raël se había instalado aquel
 verano. El libro 2 incluso corrige de pasada el topónimo del libro 1 —«Por lo
 demás, había llamado erróneamente a este lugar el Puy-de-la-Vache»
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=1, verse=63) %}ETTMTTP 1:63{% end %})—,
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={1} verse={63}> %}ETTMTTP 1:63{% </libref> %})—,
 una corrección cuya extraña vida póstuma se aborda más abajo.
 
 El segundo es que la base es donde el lector tiene más probabilidades de
@@ -237,7 +237,7 @@ ciegas —las naves no tienen portillas— y aguanta treinta párrafos de enseñ
 bajo el cielo negro de la sala abovedada antes de que el que habla encienda el
 mapa:
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=43) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={43}> %}
 Pero ustedes se preguntan sin duda dónde se encuentran. Ustedes están
 actualmente en una base situada relativamente cerca de la tierra. En el primer
 mensaje ustedes anotaron que nos desplazábamos siete veces más rápido que la
@@ -247,7 +247,7 @@ mucho más rápido todavía. No nos hacen falta más que algunos instantes para
 efectuar el trayecto que tardábamos cerca de dos meses en recorrer en aquella
 época, y continuamos progresando. Si quiere usted seguirme, vamos ahora a
 efectuar un pequeño viaje juntos.
-{% end %}
+{% </library> %}
 
 Un solo párrafo ejecuta tres operaciones a la vez: nombra el escenario
 retroactivamente, retira una afirmación del primer libro (la velocidad siete
@@ -257,7 +257,7 @@ la arquitectura y da nombre a la base: «me encontré en el gran navío que me
 depositó en la estación de observación. Allí volví a seguir el mismo circuito
 que la víspera y me encontré con mis ropas en el pequeño navío que me depositó
 allí donde me había tomado, en el Roc-Plat. Miré mi reloj: era medianoche»
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=131) %}ETTMTTP 2:131{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={131}> %}ETTMTTP 2:131{% </libref> %}).
 Todo lo enseñado entre el baño y la segunda nave —la rectificación del primer
 mensaje, la no intervención, la exégesis del budismo, la reafirmación de que
 no hay dios ni alma— fue enseñado en una estación cercana a la Tierra, antes
@@ -267,11 +267,11 @@ planeta de los Elohim» se equivocan por partida doble.
 El tercer detalle es el planeta que falta. El libro 1 no tenía mundo aparte
 alguno para los muertos recreados: los profetas vivían en «la residencia donde
 hemos reproducido la atmósfera terrestre»
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=68) %}TBWTT 7:68{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={68}> %}TBWTT 7:68{% </libref> %})
 en el planeta propio de los Elohim. El libro 2 amplía la geografía con una
 autocita exacta:
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=50) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={50}> %}
 En mi primer mensaje le había hablado de una residencia que se encuentra en
 nuestro planeta donde hombres de la Tierra eran mantenidos en vida gracias al
 secreto científico de la eternidad a partir de una célula, y entre los cuales
@@ -279,42 +279,42 @@ se encontraban Jesús, Moisés, Elías, etc. Esta residencia es en realidad muy
 grande, puesto que se trata de un planeta entero donde viven igualmente los
 miembros del consejo de los eternos. Mi nombre es Yahvé y soy el presidente
 del consejo de los eternos. […]
-{% end %}
+{% </library> %}
 
 La ampliación se declara como ampliación —«esta residencia es en realidad muy
 grande»— en lugar de colarse de contrabando, y el mismo párrafo liquida un
 nombre que el primer libro se había negado a dar (de lo que se hablará más
 abajo). A partir de aquí el canon tiene tres emplazamientos extraterrestres en
-juego: el {% wiki(slug="elohim-home-planet") %}planeta natal{% end %},
+juego: el {% <wiki slug="elohim-home-planet"> %}planeta natal{% </wiki> %},
 de atmósfera letal para humanos sin protección y ubicación reservada; el
 planeta de los Eternos, sede del
-{% wiki(slug="council-of-the-eternals") %}Consejo{% end %}, con una población
+{% <wiki slug="council-of-the-eternals"> %}Consejo{% </wiki> %}, con una población
 de 8.400 terrícolas recreados y 700 Elohim; y la estación de observación
 cercana a la Tierra. La instrucción de meditación de ETTMTTP 3:193 mantiene
 los dos primeros rigurosamente distintos. El desliz de 3:216 —«la
 reencarnación científica en el planeta de los Elohim»— es el único lugar donde
 el propio canon los confunde, y la confusión se ha propagado hacia fuera desde
-entonces, empezando por la cubierta del libro.{{ footnote(id="1") }}
+entonces, empezando por la cubierta del libro.{{ <footnote id="1" /> }}
 
 ## El que habla conserva las llaves
 
 Leído como discurso, el rasgo más llamativo del primer libro es cuánto de él
 trata de la gestión de su propia publicación. El encuentro lo escenifica el
 revelador antes de que ocurra («utilicé la telepatía para hacerle venir aquí»,
-{% libref(book="the-book-which-tells-the-truth", chapter=1, verse=34) %}TBWTT 1:34{% end %});
+{% <libref book="the-book-which-tells-the-truth" chapter={1} verse={34}> %}TBWTT 1:34{% </libref> %});
 la ausencia de pruebas la plantea el revelador antes de que pueda plantearla
 el testigo («¿Lamenta usted mucho no tener una cámara fotográfica…?»,
-{% libref(book="the-book-which-tells-the-truth", chapter=1, verse=42) %}TBWTT 1:42{% end %});
+{% <libref book="the-book-which-tells-the-truth" chapter={1} verse={42}> %}TBWTT 1:42{% </libref> %});
 y la publicación se encarga con una cláusula de espera: «Espere a saberlo todo
 antes de hablarles»
-({% libref(book="the-book-which-tells-the-truth", chapter=1, verse=44) %}TBWTT 1:44{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={44}> %}TBWTT 1:44{% </libref> %}).
 Dentro de las seis mañanas, la divulgación corre sobre un calendario de
 aplazamientos explícitos que después se redimen explícitamente. Preguntado por
 la distancia al planeta natal la primera mañana, el que habla responde: «Muy
 lejos; cuando le diga la distancia, comprenderá que no puede ir allí»
-({% libref(book="the-book-which-tells-the-truth", chapter=1, verse=51) %}TBWTT 1:51{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={51}> %}TBWTT 1:51{% </libref> %}).
 El pago llega cuatro capítulos después, en parasangas, por vía de la Cábala
-({% libref(book="the-book-which-tells-the-truth", chapter=5, verse=52) %}TBWTT 5:52{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={52}> %}TBWTT 5:52{% </libref> %})
 —un pasaje cuyo propio rastro documental ha auditado este proyecto en
 [*El libro más cercano a la verdad*](/articles/the-book-closest-to-the-truth/)—.
 
@@ -322,14 +322,14 @@ La reserva más honda es el nombre. Raël lo pregunta directamente la primera
 mañana —«¿Cómo se llama usted?»— y recibe, por respuesta, un dato
 demográfico: «Somos hombres como usted y vivimos en un planeta bastante
 semejante a la Tierra»
-({% libref(book="the-book-which-tells-the-truth", chapter=1, verse=53) %}TBWTT 1:52–53{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={53}> %}TBWTT 1:52–53{% </libref> %}).
 En ningún punto del primer libro se identifica el que habla. Ofrece una
 designación colectiva («pueden llamarnos «Elohim», puesto que hemos «venido
 del cielo»»,
-{% libref(book="the-book-which-tells-the-truth", chapter=7, verse=33) %}TBWTT 7:33{% end %})
+{% <libref book="the-book-which-tells-the-truth" chapter={7} verse={33}> %}TBWTT 7:33{% </libref> %})
 y, la última mañana, una posicional —el más anciano de los Eternos,
 presidente de su consejo, director de la creación de la vida en la Tierra
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=56) %}TBWTT 7:56{% end %})—,
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={56}> %}TBWTT 7:56{% </libref> %})—,
 pero el nombre personal solo llega en 1975, en pleno banquete, fundido con la
 ampliación de la geografía: «Mi nombre es Yahvé». La economía dramática es
 exacta. Y la disciplina se sostiene en la dirección en que un autor serial
@@ -341,25 +341,25 @@ La obra maestra del sistema es, sin embargo, la doctrina de la no prueba,
 porque convierte la debilidad probatoria de la revelación en su prueba
 central:
 
-{% library(book="the-book-which-tells-the-truth", chapter=6, verse=26) %}
+{% <library book="the-book-which-tells-the-truth" chapter={6} verse={26}> %}
 Nunca le ayudaremos abiertamente ni de ninguna manera que pueda servir de
 prueba a los escépticos, yendo el escepticismo a menudo a la par con la
 agresividad. Los inteligentes le creerán, pues lo que va a decir no tiene nada
 de místico. Eso es importante para nosotros; que se le crea sin prueba
 material nos prueba más que cualquier otra cosa que se es inteligente y por
 tanto digno de recibir de nosotros la herencia científica.
-{% end %}
+{% </library> %}
 
 Esto convive en tensión visible con la promesa, hecha la primera mañana, de
 «pruebas incontestables»
-({% libref(book="the-book-which-tells-the-truth", chapter=1, verse=44) %}TBWTT 1:44{% end %}),
+({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={44}> %}TBWTT 1:44{% </libref> %}),
 y el corpus nunca resuelve del todo en qué polo vive: el segundo libro ofrece
 testigos y una marca física en el brazo; el tercero oscila con tanta fuerza
 hacia el otro lado que pone la regla de la no prueba en boca del adversario,
 como burla: «Esas mismas personas ni siquiera te darán pruebas de su
 existencia para ayudarte a convencer a tus hermanos, ni ayuda financiera
 alguna»
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=66) %}LWTE 2:66{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={66}> %}LWTE 2:66{% </libref> %}).
 La pulla de Satán y la política de Yahvé son la misma frase con la valencia
 invertida, y el tercer libro lo sabe: la falta de pruebas se ha convertido en
 el precio de la lealtad, tasado por la oposición.
@@ -371,16 +371,16 @@ ya publicado, dos escenas que el libro de 1975 no contiene: la tentación a
 bordo de la nave de enlace, con sus miles de millones suizos y su invitación a
 fundar un engaño; y la filiación, en la que el que habla pasa del *vous* al
 *tu* y le dice a Raël «tú eres mi hijo y yo soy tu padre»
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=88) %}LWTE 2:88{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={88}> %}LWTE 2:88{% </libref> %}).
 Ambas llegan bajo un embargo anunciado solo en el momento de su expiración:
 «Yahvé me pidió no revelar este vínculo paterno hasta que hubieran pasado tres
 años»
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=90) %}LWTE 2:90{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={90}> %}LWTE 2:90{% </libref> %}).
 El dispositivo es elegante porque es infalsable y se sella a sí mismo —toda
 adición futura puede ser un secreto pasado— y porque el punto de inserción es
 narrativamente legal: el libro 2 había dejado sin narrar horas de la visita,
 «paseándome entre las numerosas fuentes… en compañía de los grandes profetas»
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=130) %}ETTMTTP 2:130{% end %}),
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={130}> %}ETTMTTP 2:130{% </libref> %}),
 y es exactamente ahí donde se aparcan las escenas nuevas.
 
 El segundo instrumento es la doctrina de la reparación, y se ve mejor en las
@@ -389,15 +389,15 @@ podrían destruir a una humanidad imprudente ha de convertirse en no
 intervención, el error se atribuye al escriba: «hay que rectificar un pasaje
 del mensaje que usted transcribió mal… Hay que precisar bien que no
 intervendremos»
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=23) %}ETTMTTP 2:23{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={23}> %}ETTMTTP 2:23{% </libref> %}).
 Cuando el rotundo «no podrían vivir allí» del libro 1 tiene que convivir con
 el viaje que narra el libro 2, la explicación es pedagógica: la negativa fue
 «igual que a veces se dice a los niños que si bebieran alcohol dejarían de
 crecer»
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=1, verse=12) %}LWTE 1:12{% end %})
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={12}> %}LWTE 1:12{% </libref> %})
 —las preguntas frecuentes del tercer libro comprimen toda su hermenéutica en
 una sola palabra, «psicología»
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=1, verse=5) %}LWTE 1:5{% end %})—.
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={5}> %}LWTE 1:5{% </libref> %})—.
 Y cuando faltan escenas enteras de un relato publicado, la respuesta es el
 embargo. Escriba, pedagogía, embargo: tres dispositivos, un invariante. El
 error nunca es de la fuente. La crítica de la redacción se inventó para
@@ -433,12 +433,12 @@ despegue de la nave la segunda mañana se describe como puro espectáculo —«s
 volvió rojo como caldeado, luego blanco como un metal calentado al blanco,
 luego azul violeta como una enorme chispa imposible de mirar, y desapareció
 por completo»
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=92) %}TBWTT 2:92{% end %})—
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={92}> %}TBWTT 2:92{% </libref> %})—
 y queda sin explicar durante tres capítulos, hasta que la lección sobre la
 propulsión suministra el mecanismo: para cabalgar rayos más rápidos que la
 luz, «dejamos la ventana óptica», y los observadores ven la nave iluminarse
 pasando por el blanco hasta el azul y desvanecerse
-({% libref(book="the-book-which-tells-the-truth", chapter=5, verse=53) %}TBWTT 5:53{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={53}> %}TBWTT 5:53{% </libref> %}).
 El suelo azulado y centelleante de la nave, anotado la primera mañana, se
 empareja dos capítulos después con el pavimento de zafiro bajo los pies de los
 Elohim en el Éxodo. La estatura de 1,20 metros del que habla, dada en la
@@ -447,20 +447,20 @@ como la razón de que los creadores fueran recordados como querubines. Sea lo
 que sea el primer libro, no es una transcripción reunida mañana a mañana sin
 plan alguno; el propio relato del narrador —notas «puestas en orden»,
 «clasificadas», «copiadas de nuevo»
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=75) %}TBWTT 7:75{% end %})—
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={75}> %}TBWTT 7:75{% </libref> %})—
 concede otro tanto, y la arquitectura transcapitular lo confirma.
 
 A través de los libros, las siembras se alargan. La más consecuente son seis
 palabras de la primera mañana: «Lo seguimos desde su nacimiento, e incluso
 antes»
-({% libref(book="the-book-which-tells-the-truth", chapter=1, verse=47) %}TBWTT 1:47{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={47}> %}TBWTT 1:47{% </libref> %}).
 La cláusula permanece inerte a lo largo del segundo libro —que, sin embargo,
 deposita los datos contiguos: una concepción fechada el 25 de diciembre de
 1945, un padre que era «según parece, un refugiado judío»
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=1, verse=7) %}ETTMTTP 1:7{% end %})—
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={1} verse={7}> %}ETTMTTP 1:7{% </libref> %})—
 y detona en el tercero, donde la escena de la filiación la cita de vuelta *con
 referencia de página* («Remítase a la pág. 8 de El libro que dice la verdad»,
-{% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=79) %}LWTE 2:79{% end %})
+{% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={79}> %}LWTE 2:79{% </libref> %})
 antes de resolverla: la inseminación a bordo de una nave, el borrado de
 memoria, el padre adoptivo elegido de una religión distinta de la de la madre.
 Los tres datos, publicados con cuatro y seis años de diferencia, encajan
@@ -477,14 +477,14 @@ Aquí corresponden dos patrones más de largo alcance. La exégesis del primer
 libro marcha del Génesis a los Hechos y entonces se detiene, explícitamente:
 «No vamos a continuar leyendo así la continuación de los Evangelios… Sabrá
 usted mismo traducirlas»
-({% libref(book="the-book-which-tells-the-truth", chapter=4, verse=117) %}TBWTT 4:116–117{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={4} verse={117}> %}TBWTT 4:116–117{% </libref> %}).
 Hay un libro canónico que llamativamente nunca se abre: el Apocalipsis.
 Permanece sellado durante seis años y luego se convierte en la espina dorsal
 del capítulo embargado de LWTE, descodificado sala del trono por sala del
 trono: el texto reservado liberado como la reserva. Frente a esto se alza el
 único anzuelo que el corpus deja caer: el cebo cabalístico del primer libro
 («Si un día puede encontrar un ejemplar…»,
-{% libref(book="the-book-which-tells-the-truth", chapter=5, verse=51) %}TBWTT 5:51{% end %})
+{% <libref book="the-book-which-tells-the-truth" chapter={5} verse={51}> %}TBWTT 5:51{% </libref> %})
 no se retoma nunca en ninguna de las dos secuelas. Una economía que reserva el
 Apocalipsis y olvida la Cábala es una economía con un sesgo hacia los textos
 que el público ya posee —lo cual es un dato sobre el público tanto como sobre
@@ -505,12 +505,12 @@ artículo lo califica con honestidad en ambas direcciones.
 La columna de lo mantenido es larga. El marco de los seis encuentros —13 de
 diciembre de 1973, seis mañanas, alrededor de una hora cada una— se reafirma
 dos veces en el segundo libro con precisión añadida y se repite en el tercero
-sin un solo desliz.{{ footnote(id="5") }} La cifra de los 25.000 años recorre
+sin un solo desliz.{{ <footnote id="5" /> }} La cifra de los 25.000 años recorre
 el corpus como su constante de anclaje: el presidente del Consejo tiene
 veinticinco mil años, ha habitado 25 cuerpos a razón de unos mil años cada uno
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=56) %}TBWTT 7:30, 7:56{% end %}),
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={56}> %}TBWTT 7:30, 7:56{% </libref> %}),
 y el libro 2 data el desembarco en la Tierra veinticinco mil años atrás
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=43) %}ETTMTTP 2:43{% end %})
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={43}> %}ETTMTTP 2:43{% </libref> %})
 —cuatro números, dos libros, un sistema—. Los cuarenta y pico comensales del
 banquete de 1975, un recuento de paso, reaparecen correctos en 1979 («los
 grandes profetas, cerca de 40 en total»); la propia historia de traducción de
@@ -519,16 +519,16 @@ en un cuarenta definido— se examina en [*Las cuarenta sillas*](/articles/the-f
 la geniocracia (elegibilidad con un 50 por ciento por encima de la media,
 derecho de voto con un 10) reaparecen textualmente, introducidos con una
 referencia cruzada explícita: «Como se dice en la primera parte de este libro»
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=84) %}ETTMTTP 3:84{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={84}> %}ETTMTTP 3:84{% </libref> %}).
 La aritmética del calendario raeliano se mantiene: 1946 como año 1 hace de
 1976 «el año 31»
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=172) %}ETTMTTP 3:172{% end %})
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={172}> %}ETTMTTP 3:172{% </libref> %})
 y de 1979 «el año 34»
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=1) %}LWTE 2:1{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={1}> %}LWTE 2:1{% </libref> %}).
 Y la cifra nueva más llamativa del tercer libro es en secreto un teorema de
 los dos primeros: 666 leído como generaciones, a veinte años cada una, sitúa
 la creación de los primeros humanos «hace unos 13.000 años»
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=208) %}LWTE 2:208{% end %})
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={208}> %}LWTE 2:208{% </libref> %})
 —lo que solo funciona porque el libro 1 había definido el «día» del Génesis
 como un periodo precesional de unos dos mil años y el libro 2 había datado el
 desembarco en 25.000: seis días de creación después de la llegada aterrizan
@@ -539,7 +539,7 @@ Otros dos hábitos del corpus complican el modelo del fabulador de manera
 interesante. Se autoetiqueta las novedades —«un segundo mensaje que completará
 el que le dicté en diciembre de 1973», «Hay una revelación importante que
 usted puede hacer desde ahora»
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=104) %}ETTMTTP 2:104{% end %})—
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={104}> %}ETTMTTP 2:104{% </libref> %})—
 en lugar de fingir que siempre estuvieron ahí. Y casi nunca vuelve a narrar lo
 que puede citar: el segundo y el tercer libro remiten al primero por número de
 página, como a una escritura, en vez de recontarlo y arriesgarse a la deriva.
@@ -552,15 +552,15 @@ archivero, no la de un improvisador.
 La columna de los fallos es más corta, y su forma es diagnóstica. El primer
 libro dice, de pasada, que «desde los veintidós mil años en que los creadores
 decidieron hacer su obra en la Tierra todo está previsto»
-({% libref(book="the-book-which-tells-the-truth", chapter=5, verse=4) %}TBWTT 5:4{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={4}> %}TBWTT 5:4{% </libref> %}).
 Los veintidós mil aparecen una vez y no vuelven a usarse. El libro 2 data el
 desembarco en veinticinco mil; y el tercer libro, al responder a una objeción,
 cita mal el primero —«En el primer libro, en la página 13, usted escribió que
 los Elohim habían creado el continente original hace 25.000 años»
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=1, verse=30) %}LWTE 1:30{% end %})—
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={30}> %}LWTE 1:30{% </libref> %})—
 y le atribuye la cifra redonda que ganó. Tomado con rigor, el corpus recibido
 hace desembarcar a los Elohim tres mil años antes de que decidieran
-venir.{{ footnote(id="4") }} Este es precisamente el perfil de fallo que el
+venir.{{ <footnote id="4" /> }} Este es precisamente el perfil de fallo que el
 experimento mental predice de un inventor: la cifra estrella se recuerda en
 todas partes; la incidental se pierde y luego queda sobrescrita en la memoria
 por la estrella. También es, para ser completos, el perfil de fallo de los
@@ -570,14 +570,14 @@ deciden nada y los libros de cuentas importan.
 
 El doblez más pronunciado es el Consejo. El libro 1 cuenta setecientos eternos
 y doscientos diez aprendices, con la aritmética desglosada
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=46) %}TBWTT 7:45–46{% end %});
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={46}> %}TBWTT 7:45–46{% </libref> %});
 el libro 2 sienta en su planeta a «los setecientos Elohim miembros del consejo
 de los eternos»
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=50) %}ETTMTTP 2:50{% end %})
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={50}> %}ETTMTTP 2:50{% </libref> %})
 —mantenido a través del intervalo—. Entonces el tercer libro, al descodificar
 la sala del trono de Apocalipsis 4, hace decir a Yahvé: «a mi alrededor
 estaban sentados otros 24 Eternos que representaban al Consejo de los Eternos»
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=128) %}LWTE 2:128{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={128}> %}LWTE 2:128{% </libref> %}).
 Los veinticuatro ancianos del Apocalipsis han impuesto su censo a un cuerpo
 que llevaba seis años contando setecientos; el participio «representaban» es
 la única salida de emergencia, y nada en el texto la abre. La misma firma de
@@ -595,12 +595,12 @@ a «unos setecientos» sin reconocimiento alguno. El anclaje de la nueva era
 resbala entre 1946 (el nacimiento de Raël, la aritmética de los dos primeros
 libros) y 1945 (Hiroshima, la retórica del tercer libro), con un testimonio
 francés fechado en el año 33 dentro de un capítulo cuyo editor dice año
-34.{{ footnote(id="6") }} Las probabilidades de la autodestrucción de la
+34.{{ <footnote id="6" /> }} Las probabilidades de la autodestrucción de la
 humanidad oscilan dentro de un mismo libro de nueve sobre diez a una entre mil
 y al noventa y nueve por ciento. Y un detalle recoge dos explicaciones
 canónicas incompatibles: el halo en torno a la cabeza del que habla en 1973,
 explicado dentro del libro 1 como una tecnología ya superada
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=4) %}TBWTT 7:4{% end %}),
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={4}> %}TBWTT 7:4{% </libref> %}),
 es reexplicado por el libro 3 como una puesta en escena psicológica para un
 testigo no preparado. Cada reparación es localmente elegante. En conjunto
 dejan costuras, y en las costuras es donde lee la disciplina.
@@ -635,7 +635,7 @@ El caso más claro es una reparación fosilizada. El libro 2 corrige el
 topónimo del libro 1 —«Por lo demás, había llamado erróneamente a este lugar
 el Puy-de-la-Vache»—, pero el libro 1 de esta edición ya reza «el cráter del
 Puy de Lassolas»
-({% libref(book="the-book-which-tells-the-truth", chapter=1, verse=3) %}TBWTT 1:3{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={3}> %}TBWTT 1:3{% </libref> %}).
 La corrección sobrevive mientras su objetivo ha sido enmendado en silencio:
 una reparación que apunta a una herida que ya no está ahí. Los críticos de
 manuscritos conocen íntimamente este artefacto —es como se detectan los tipos
@@ -648,14 +648,14 @@ edición histórica de 1974 instruía a Vorilhon a fundar— aparece dieciséis
 veces en el segundo libro y cero veces en el primero, cuyo texto hace ahora
 que Yahvé ordene, en diciembre de 1973: «A su movimiento ustedes lo llamarán
 el Movimiento Raeliano»
-({% libref(book="the-book-which-tells-the-truth", chapter=6, verse=29) %}TBWTT 6:29{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={29}> %}TBWTT 6:29{% </libref> %}).
 Tal como está impreso, el corpus hace que Yahvé nombre en 1973 una
 organización que el segundo libro dice creada solo en 1975, después de que
 MADECH hubiera sido fundada, dirigida y reestructurada. Presumiblemente la
 armonización pretendía ordenar el relato fundacional; en su lugar fabricó una
-contradicción.{{ footnote(id="2") }} En torno a estos dos anclajes se agrupan
+contradicción.{{ <footnote id="2" /> }} En torno a estos dos anclajes se agrupan
 los testigos menores: un texto de prueba sobre los huesos secos impreso con un
-número de capítulo imposible,{{ footnote(id="3") }} un libro de «1979» que
+número de capítulo imposible,{{ <footnote id="3" /> }} un libro de «1979» que
 cierra con una dirección de correo electrónico, dobletes franceses
 intercalados procedentes de una edición fuente bilingüe, la colisión de las
 fechas año 33 / año 34, y atribuciones de voz («Yahvé», «Narrador») que son
@@ -667,8 +667,8 @@ armonización, conflación, corrección fosilizada, acreción y encuadre editori
 necesita lo que necesita todo canon en esa condición: un aparato crítico. Las
 impresiones francesas de 1974, 1975 y 1979 cotejadas entre sí y contra las
 ediciones inglesas; las variantes consignadas; los estados de edición datados.
-El programa del {% wiki(slug="reference-corpus-of-the-raelian-canon") %}corpus
-de referencia{% end %} del proyecto y su [biblioteca](/library/) son el
+El programa del {% <wiki slug="reference-corpus-of-the-raelian-canon"> %}corpus
+de referencia{% </wiki> %} del proyecto y su [biblioteca](/library/) son el
 comienzo de ese trabajo, y este artículo es, entre otras cosas, una lista de
 los pasajes que un aparato debería visitar primero: TBWTT 5:4, TBWTT 6:29,
 ETTMTTP 2:72, ETTMTTP 3:216, las fechas de LWTE. El corpus califica las
@@ -697,13 +697,13 @@ La crítica más dura atañe a la ciencia, y muerde precisamente porque el canon
 apuesta tanto por ser la religión de la era científica. Las inyecciones de
 transferencia de memoria que el libro 1 refiere como pedagogía de los Elohim
 —y cita con aprobación a partir de experimentos terrestres con ratas
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=62) %}TBWTT 7:61–62{% end %})—
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={62}> %}TBWTT 7:61–62{% </libref> %})—
 cabalgaban un programa de investigación que se desmoronó en menos de una
-década. El planeta natal «a poco menos de un año luz» ({% libref(book="the-book-which-tells-the-truth", chapter=5, verse=52) %}TBWTT 5:52{% end %}) queda dentro de un
+década. El planeta natal «a poco menos de un año luz» ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={52}> %}TBWTT 5:52{% </libref> %}) queda dentro de un
 espacio vacío según todos los sondeos posteriores; el tercer libro sale al
 paso de la objeción con una hipótesis aportada por un miembro, y no con una
 revelación, acerca de una luz que se mueve en «una curva pronunciada»
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=1, verse=27) %}LWTE 1:27{% end %}),
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={27}> %}LWTE 1:27{% </libref> %}),
 ofrecida con una cautela que el canon rara vez usa: «Es una posibilidad». La
 crítica de Zygon lee todo el patrón como parasitario del prestigio de la
 ciencia a la vez que exento de su disciplina. Una auditoría justa debe
@@ -711,7 +711,7 @@ consignar tanto que la crítica acierta como que la respuesta del canon es, una
 vez más, el sistema que este artículo viene describiendo: la dificultad queda
 absorbida en el marco de la divulgación por etapas («todo eso será revelado
 con más detalle cuando lleguen oficialmente»), donde aguarda a la
-{% wiki(slug="embassy") %}embajada{% end %} como todo lo demás.
+{% <wiki slug="embassy"> %}embajada{% </wiki> %} como todo lo demás.
 
 ## Un canon en condiciones de laboratorio
 
@@ -747,8 +747,8 @@ liquidar.
 
 ## Lecturas adicionales
 
-- El {% wiki(slug="reference-corpus-of-the-raelian-canon") %}corpus de
-  referencia del canon raeliano{% end %}, el catálogo de todos los textos que
+- El {% <wiki slug="reference-corpus-of-the-raelian-canon"> %}corpus de
+  referencia del canon raeliano{% </wiki> %}, el catálogo de todos los textos que
   los tres libros citan o hacia los que apuntan —incluida la divergencia
   Dhorme/RNKJV de la que dependen las notas de aparato de este artículo—.
 - [*El libro más cercano a la
@@ -766,6 +766,6 @@ liquidar.
 - [*El hombre que apostó la Biblia a la
   Luna*](/articles/the-man-who-bet-the-bible-on-the-moon/), sobre Jean Sendy y
   la bibliografía francesa contigua al primer mensaje.
-- La {% wiki(slug="list-of-close-encounters") %}lista de encuentros
-  cercanos{% end %}, la cronología de referencia de los acontecimientos de
+- La {% <wiki slug="list-of-close-encounters"> %}lista de encuentros
+  cercanos{% </wiki> %}, la cronología de referencia de los acontecimientos de
   1973 y 1975 que presupone el análisis de marcos de este artículo.

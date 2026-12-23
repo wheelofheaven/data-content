@@ -175,37 +175,39 @@ id = "sitchin-12th-planet"
 note = "Sitchin (1976); the ancient-astronaut reading of Mesopotamian-biblical material."
 
 [extra.infobox]
-type = "Foundational scriptural corpus; the primary Hebrew-language text at the centre of the framework's reading"
-language = "Biblical Hebrew principally; Biblical Aramaic in select passages (Daniel 2:4b-7:28, Ezra 4:8-6:18 and 7:12-26, Jeremiah 10:11, Genesis 31:47)"
-canonical_structure = "Three sections in the Jewish canon: Torah (תּוֹרָה, 'Law' or 'Instruction'); Nevi'im (נְבִיאִים, 'Prophets'); Ketuvim (כְּתוּבִים, 'Writings'). The acronym TaNaKh is formed from their initial letters"
-book_count = "Twenty-four books in the Jewish canon (Torah: 5; Nevi'im: 8; Ketuvim: 11); thirty-nine in the Protestant Old Testament — the same content divided differently, with further deuterocanonical books in the Catholic and Orthodox canons"
-composition_period = "Approximately twelve centuries, from the late Bronze Age through the Persian-Hellenistic period (mainstream dating c. 12th-2nd centuries BCE; traditional Jewish dating is earlier for various books)"
-authorial_tradition = "Multiple authorial and redactional traditions across centuries; the Documentary Hypothesis identifies four Pentateuchal sources (J, E, D, P), with later redactional layers across the wider corpus"
-genealogical_lineage = "Principally the Eden lineage (the Israel-team creator-population) across the post-flood ages; the text reflects that lineage's cultural and religious development"
-principal_textual_witnesses = "The Masoretic Text (the Tiberian vocalized text — Aleppo Codex, Leningrad Codex); the Dead Sea Scrolls (2nd century BCE - 1st century CE); the Septuagint (3rd-2nd century BCE Greek translation); the Samaritan Pentateuch; and other witnesses"
-framework_position = "The centre of the framework's synthesis: the most direct and least mediated record of the alliance's communication with Earth, engaged by nearly every other corpus entry"
-distinguished_from = "The Christian Old Testament (the same content reorganized); the wider Christian Bible (which adds the New Testament); the Quran and the Book of Mormon (parallel content in other traditions); the Apocrypha and Pseudepigrapha (texts outside the Jewish canon)"
-status_in_framework = "Foundational; the source-textual base for nearly every entry, with the framework hermeneutic articulating the principal interpretive moves"
-principal_corpus_treatment = "Distributed across nearly every entry; the timeline volume's chapter-by-chapter Hebrew exegesis carries the fullest reading, with individual entries (Genesis, Adam and Eve, Eden, Antediluvian, Great Flood, Theomachy, Babel, Sodom and Gomorrah, Moses, Abraham, Noah, Elohim, Yahweh, and others) developing the passage-specific readings"
+rows = [
+    ["type", "Foundational scriptural corpus; the primary Hebrew-language text at the centre of the framework's reading"],
+    ["language", "Biblical Hebrew principally; Biblical Aramaic in select passages (Daniel 2:4b-7:28, Ezra 4:8-6:18 and 7:12-26, Jeremiah 10:11, Genesis 31:47)"],
+    ["canonical_structure", "Three sections in the Jewish canon: Torah (תּוֹרָה, 'Law' or 'Instruction'); Nevi'im (נְבִיאִים, 'Prophets'); Ketuvim (כְּתוּבִים, 'Writings'). The acronym TaNaKh is formed from their initial letters"],
+    ["book_count", "Twenty-four books in the Jewish canon (Torah: 5; Nevi'im: 8; Ketuvim: 11); thirty-nine in the Protestant Old Testament — the same content divided differently, with further deuterocanonical books in the Catholic and Orthodox canons"],
+    ["composition_period", "Approximately twelve centuries, from the late Bronze Age through the Persian-Hellenistic period (mainstream dating c. 12th-2nd centuries BCE; traditional Jewish dating is earlier for various books)"],
+    ["authorial_tradition", "Multiple authorial and redactional traditions across centuries; the Documentary Hypothesis identifies four Pentateuchal sources (J, E, D, P), with later redactional layers across the wider corpus"],
+    ["genealogical_lineage", "Principally the Eden lineage (the Israel-team creator-population) across the post-flood ages; the text reflects that lineage's cultural and religious development"],
+    ["principal_textual_witnesses", "The Masoretic Text (the Tiberian vocalized text — Aleppo Codex, Leningrad Codex); the Dead Sea Scrolls (2nd century BCE - 1st century CE); the Septuagint (3rd-2nd century BCE Greek translation); the Samaritan Pentateuch; and other witnesses"],
+    ["framework_position", "The centre of the framework's synthesis: the most direct and least mediated record of the alliance's communication with Earth, engaged by nearly every other corpus entry"],
+    ["distinguished_from", "The Christian Old Testament (the same content reorganized); the wider Christian Bible (which adds the New Testament); the Quran and the Book of Mormon (parallel content in other traditions); the Apocrypha and Pseudepigrapha (texts outside the Jewish canon)"],
+    ["status_in_framework", "Foundational; the source-textual base for nearly every entry, with the framework hermeneutic articulating the principal interpretive moves"],
+    ["principal_corpus_treatment", "Distributed across nearly every entry; the timeline volume's chapter-by-chapter Hebrew exegesis carries the fullest reading, with individual entries (Genesis, Adam and Eve, Eden, Antediluvian, Great Flood, Theomachy, Babel, Sodom and Gomorrah, Moses, Abraham, Noah, Elohim, Yahweh, and others) developing the passage-specific readings"],
+]
 +++
 
 The **Hebrew Bible** (Hebrew: תָּנָ״ךְ, *Tanakh*) is the twenty-four-book
 Hebrew-language scriptural corpus, organized into three sections — the **Torah**
 (Instruction), the **Nevi'im** (Prophets), and the **Ketuvim** (Writings) — whose
-initial letters give the acronym *Tanakh*.{{ footnote(id="1") }} It is the
+initial letters give the acronym *Tanakh*.{{ <footnote id="1" /> }} It is the
 canonical scripture of Judaism, the source of the Christian Old Testament, and a
 text Islam holds in respect while reading through the Quran. Composed across
 roughly twelve centuries and transmitted with unusual fidelity through the
-{% wiki(slug="masoretic-text") %}Masoretic{% end %} tradition, it is among the most closely studied bodies of writing in
+{% <wiki slug="masoretic-text"> %}Masoretic{% </wiki> %} tradition, it is among the most closely studied bodies of writing in
 human history — engaged by textual, archaeological, theological, and literary
 scholarship alike.
 
 In the Wheel of Heaven framework the Hebrew Bible is the primary source the
-corpus reads, the text at the centre of its synthesis. {% claim(type="framework", id="woh-claim-0053") %}The framework treats it
+corpus reads, the text at the centre of its synthesis. {% <claim type="framework" id="woh-claim-0053"> %}The framework treats it
 not as a book of religious myth requiring belief or allegory, but as a historical
 record — imperfect in its pre-scientific vocabulary, yet substantially accurate in
 what it reports about the [Elohim](../elohim/) and their interventions across the
-ages.{% end %} The corpus states the position in [Yahweh](../yahweh/)'s voice:
+ages.{% </claim> %} The corpus states the position in [Yahweh](../yahweh/)'s voice:
 
 > *"The Hebrew Bible is not a book of religious myths that require either literal
 > belief or allegorical reinterpretation; it is a historical record, imperfect in
@@ -254,16 +256,16 @@ The received Hebrew text is the **Masoretic Text**, the consonantal text supplie
 with vowels and cantillation marks by the Masoretes of Tiberias between roughly
 the 6th and 10th centuries CE; its principal manuscripts are the Aleppo Codex
 (c. 930 CE) and the complete Leningrad Codex (1008 CE). Three further witnesses
-anchor the text's history. The {% wiki(slug="dead-sea-scrolls") %}**Dead Sea Scrolls**{% end %} (c. 2nd century BCE – 1st
+anchor the text's history. The {% <wiki slug="dead-sea-scrolls"> %}**Dead Sea Scrolls**{% </wiki> %} (c. 2nd century BCE – 1st
 century CE) pushed the manuscript evidence back a full millennium. The
-{% wiki(slug="septuagint") %}**Septuagint**{% end %} (LXX), the 3rd–2nd-century-BCE Greek translation made in
+{% <wiki slug="septuagint"> %}**Septuagint**{% </wiki> %} (LXX), the 3rd–2nd-century-BCE Greek translation made in
 Alexandria, sometimes preserves a pre-Masoretic Hebrew reading. The **Samaritan
 Pentateuch** transmits an independent recension of the Torah. The witnesses vary
 in orthography, order, and occasional verses, but agree closely on the substance:
 the Great Isaiah Scroll (1QIsaᵃ, c. 125 BCE) matches the Masoretic Isaiah across
-more than a thousand years of copying.{{ footnote(id="6") }} Emanuel Tov's
+more than a thousand years of copying.{{ <footnote id="6" /> }} Emanuel Tov's
 *Textual Criticism of the Hebrew Bible* remains the standard synthesis of this
-material.{{ footnote(id="5") }}
+material.{{ <footnote id="5" /> }}
 
 ## The Wheel of Heaven reading
 
@@ -277,7 +279,7 @@ creator team whose laboratory lay in that land — the team that ran the
 the daughters of men, the creators' "direct descendants" (see
 [Hebrews](../hebrews/)); the text is the literature of that people. Its accuracy follows from continuity of
 contact: the line that produced it stayed in the closest and longest relationship
-with the alliance whose work it records.{{ footnote(id="3") }} The corpus states
+with the alliance whose work it records.{{ <footnote id="3" /> }} The corpus states
 the reading directly:
 
 > *"At the structural center of the synthesis is the Hebrew tradition. The Hebrew
@@ -325,7 +327,7 @@ Genesis — "let *us* make," "in *our* image," "as one of *us*" — are read at 
 value.
 
 Several other translation moves flatten the concrete Hebrew into theological
-abstraction:{{ footnote(id="4") }}
+abstraction:{{ <footnote id="4" /> }}
 
 - **taninim** (Genesis 1:21), the "great reptiles" or dragons of the creation
   account, softened to "whales" or "great sea creatures";
@@ -367,17 +369,17 @@ rather than relying on the received English. The
 [Wheel of Heaven Translation Program](https://docs.wheelofheaven.world/contributing/content/source-text-translation/)
 renders the Masoretic text into English with a verse-level apparatus, and each
 chapter is reviewed and signed off before it is published. It covers the whole of
-{% libref(book="genesis-woh") %}Genesis{% end %} and {% libref(book="daniel-woh") %}Daniel{% end %}, and the chapters
+{% <libref book="genesis-woh"> %}Genesis{% </libref> %} and {% <libref book="daniel-woh"> %}Daniel{% </libref> %}, and the chapters
 of the other books that the three canonical books cite:
-{% libref(book="exodus-woh") %}Exodus{% end %}, {% libref(book="numbers-woh") %}Numbers{% end %},
-{% libref(book="deuteronomy-woh") %}Deuteronomy{% end %}, {% libref(book="joshua-woh") %}Joshua{% end %},
-{% libref(book="judges-woh") %}Judges{% end %}, {% libref(book="1-samuel-woh") %}1 Samuel{% end %},
-{% libref(book="1-kings-woh") %}1 Kings{% end %}, {% libref(book="2-kings-woh") %}2 Kings{% end %},
-{% libref(book="isaiah-woh") %}Isaiah{% end %}, {% libref(book="jeremiah-woh") %}Jeremiah{% end %},
-{% libref(book="ezekiel-woh") %}Ezekiel{% end %}, {% libref(book="amos-woh") %}Amos{% end %}, {% libref(book="jonah-woh") %}Jonah{% end %},
-{% libref(book="zephaniah-woh") %}Zephaniah{% end %}, {% libref(book="zechariah-woh") %}Zechariah{% end %},
-{% libref(book="psalms-woh") %}Psalms{% end %}, {% libref(book="job-woh") %}Job{% end %}, {% libref(book="proverbs-woh") %}Proverbs{% end %}
-and {% libref(book="ecclesiastes-woh") %}Ecclesiastes{% end %}. The translation prints the divine
+{% <libref book="exodus-woh"> %}Exodus{% </libref> %}, {% <libref book="numbers-woh"> %}Numbers{% </libref> %},
+{% <libref book="deuteronomy-woh"> %}Deuteronomy{% </libref> %}, {% <libref book="joshua-woh"> %}Joshua{% </libref> %},
+{% <libref book="judges-woh"> %}Judges{% </libref> %}, {% <libref book="1-samuel-woh"> %}1 Samuel{% </libref> %},
+{% <libref book="1-kings-woh"> %}1 Kings{% </libref> %}, {% <libref book="2-kings-woh"> %}2 Kings{% </libref> %},
+{% <libref book="isaiah-woh"> %}Isaiah{% </libref> %}, {% <libref book="jeremiah-woh"> %}Jeremiah{% </libref> %},
+{% <libref book="ezekiel-woh"> %}Ezekiel{% </libref> %}, {% <libref book="amos-woh"> %}Amos{% </libref> %}, {% <libref book="jonah-woh"> %}Jonah{% </libref> %},
+{% <libref book="zephaniah-woh"> %}Zephaniah{% </libref> %}, {% <libref book="zechariah-woh"> %}Zechariah{% </libref> %},
+{% <libref book="psalms-woh"> %}Psalms{% </libref> %}, {% <libref book="job-woh"> %}Job{% </libref> %}, {% <libref book="proverbs-woh"> %}Proverbs{% </libref> %}
+and {% <libref book="ecclesiastes-woh"> %}Ecclesiastes{% </libref> %}. The translation prints the divine
 name as *YHWH* rather than "the LORD", and the canon's own readings sit in
 clearly marked reception notes beside the traditional and critical ones. Which chapters the canon cites, book by book, is
 set out in [Reference corpus of the Raëlian canon](../reference-corpus-of-the-raelian-canon/).
@@ -404,7 +406,7 @@ than against it, and shares much of its factual base.
 Wellhausen in *Prolegomena zur Geschichte Israels* (1878) and made accessible in
 Richard Friedman's *Who Wrote the Bible?* (1987) — reads the Pentateuch as woven
 from four sources (J, E, D, P), a reconstruction the alternation of the divine
-names *YHWH* and *Elohim* first suggested.{{ footnote(id="2") }} The framework
+names *YHWH* and *Elohim* first suggested.{{ <footnote id="2" /> }} The framework
 does not dispute the compositeness of the text. It reads the surviving content as
 a record of real events regardless of which source-layer preserved a given
 passage, and treats the seams as the marks of a memory transmitted through more

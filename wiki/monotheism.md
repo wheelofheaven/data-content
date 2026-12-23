@@ -72,7 +72,7 @@ or political allegiance.
 
 ## Israelite religion and the Hebrew Bible
 
-The {% wiki(slug="hebrew-bible") %}Hebrew Bible{% end %} preserves more than
+The {% <wiki slug="hebrew-bible"> %}Hebrew Bible{% </wiki> %} preserves more than
 one theological register. The Decalogue orders Israel to have no other *elohim*
 before Yahweh. Its language is covenantal and cultic: the authority who brought
 Israel from Egypt prohibits service to rivals. Exodus 15 and Psalm 89 exalt
@@ -82,7 +82,7 @@ Deuteronomy 32:8-9, in the older reading preserved by a Dead Sea Scroll and
 Greek witnesses, depicts the Most High allotting nations according to divine
 sons while Yahweh receives Jacob. Psalm 82 places *Elohim* in an assembly and
 has him judge among the *elohim*. These texts are central to the
-{% wiki(slug="plurality-of-gods") %}Plurality of Gods{% end %} entry and to the
+{% <wiki slug="plurality-of-gods"> %}Plurality of Gods{% </wiki> %} entry and to the
 [Age of Aries](/timeline/age-of-aries/).
 
 Isaiah 40-55 moves closer to what later theology calls ontological monotheism.
@@ -120,7 +120,7 @@ confess that Allah created the heavens and earth (29:61; 31:25; 39:38; 43:87).
 Their reported defence is mediational: other beings bring them nearer to Allah
 or intercede with him (10:18; 39:3). The dispute therefore concerns authorised
 worship and access as well as belief in a high creator. The
-{% wiki(slug="hanafiyya") %}Hanafiyya{% end %} frames Muhammad's mission as a
+{% <wiki slug="hanafiyya"> %}Hanafiyya{% </wiki> %} frames Muhammad's mission as a
 return to Abraham's unassociated worship rather than the invention of a new
 deity.
 
@@ -135,10 +135,10 @@ that only one creator exists.
 
 The framework therefore distinguishes two claims. The academically supported
 claim is that "monotheism" often obscures differences among ontology, cult,
-allegiance, representation, and creation. {% claim(type="speculative", id="woh-claim-0011") %}The stronger claim, specific to the
+allegiance, representation, and creation. {% <claim type="speculative" id="woh-claim-0011"> %}The stronger claim, specific to the
 corpus, is that some prophetic restorations preserved memory of real creators
 before later theology transformed their representative into one immaterial
-Absolute.{% end %} That second claim remains speculative.
+Absolute.{% </claim> %} That second claim remains speculative.
 
 The full case, including the strongest objections and falsification conditions,
 is developed in [*Monotheism Is the Wrong Question*](/articles/monotheism-is-the-wrong-question/).

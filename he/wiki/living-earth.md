@@ -27,16 +27,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "מסגרת קוסמולוגית יסודית; הגדיל הביולוגי של אשכול אינסוף–קוסמולוגיה פרקטלית–אפקט המסה"
-basic_premise = "כדור הארץ וכל כוכב לכת אחר הם יצורים חיים במובן המילולי, והקוסמוס הרחב חי בכל רמת ארגון"
-core_image = "'כדור הארץ חי כמו כל כוכבי הלכת, ולגידול הקטן שהוא האנושות קשה להבחין בכך בגלל פער הזמן הנובע מן ההבדל העצום במסה, המונע מכם לחוש בפעימותיו' (יהוה ב־*החייזרים לקחו אותי לכוכב שלהם*)"
-position_in_framework = "הגדיל הביולוגי של האשכול הקוסמולוגי: מה שאינסוף, קוסמולוגיה פרקטלית ואפקט המסה מתארים מבנית, כדור הארץ החי קורא כחי במובן המילולי"
-relationship_to_mass_effect = "אפקט המסה מסביר מדוע איננו יכולים לתפוס את חייו של כדור הארץ: הפער במסה ובזמן בין כדור הארץ לבני האדם דומה לפער בינינו לבין האטומים של גופנו"
-relationship_to_fractal_cosmology = "הקוסמולוגיה הפרקטלית מספקת את המבנה המקונן והדומה לעצמו — כל קנה מידה של הקוסמוס מכיל יצורים חיים שמרכיביהם הם עצמם יצורים חיים, בלי סוף"
-relationship_to_gaia_hypothesis = "קרובה מבנית להשערת גאיה של לאבלוק, והאמירה הראליאנית בת זמנה של עבודתו המוקדמת; אך כדור הארץ החי טוען למעמד של אורגניזם במובן המילולי (גאיה חזקה) ומרחיב זאת לכל כוכבי הלכת ולכל קנה מידה"
-distinguished_from = "רטוריקה מטפורית של 'כדור ארץ חי' (הטענה כאן מילולית); גאיה חלשה (ויסות עצמי ברמת המערכת, לא אורגניזם במובן המילולי); פאנפסיכיזם (התודעה כיסודית, לא ביולוגית); דת אנתרופומורפית של אלת אדמה (הטענה ביולוגית, לא פולחנית)"
-status_in_source_material = "נאמר במפורש על ידי יהוה בקטע 'לא אל ולא נשמה' ב־*החייזרים לקחו אותי לכוכב שלהם* (1975)"
-principal_text = "*החייזרים לקחו אותי לכוכב שלהם* (1975), 'לא אל ולא נשמה'; *הספר המגלה את האמת* (1974), 'האנושות: מחלה של היקום'"
+rows = [
+    ["type", "מסגרת קוסמולוגית יסודית; הגדיל הביולוגי של אשכול אינסוף–קוסמולוגיה פרקטלית–אפקט המסה"],
+    ["basic_premise", "כדור הארץ וכל כוכב לכת אחר הם יצורים חיים במובן המילולי, והקוסמוס הרחב חי בכל רמת ארגון"],
+    ["core_image", "'כדור הארץ חי כמו כל כוכבי הלכת, ולגידול הקטן שהוא האנושות קשה להבחין בכך בגלל פער הזמן הנובע מן ההבדל העצום במסה, המונע מכם לחוש בפעימותיו' (יהוה ב־*החייזרים לקחו אותי לכוכב שלהם*)"],
+    ["position_in_framework", "הגדיל הביולוגי של האשכול הקוסמולוגי: מה שאינסוף, קוסמולוגיה פרקטלית ואפקט המסה מתארים מבנית, כדור הארץ החי קורא כחי במובן המילולי"],
+    ["relationship_to_mass_effect", "אפקט המסה מסביר מדוע איננו יכולים לתפוס את חייו של כדור הארץ: הפער במסה ובזמן בין כדור הארץ לבני האדם דומה לפער בינינו לבין האטומים של גופנו"],
+    ["relationship_to_fractal_cosmology", "הקוסמולוגיה הפרקטלית מספקת את המבנה המקונן והדומה לעצמו — כל קנה מידה של הקוסמוס מכיל יצורים חיים שמרכיביהם הם עצמם יצורים חיים, בלי סוף"],
+    ["relationship_to_gaia_hypothesis", "קרובה מבנית להשערת גאיה של לאבלוק, והאמירה הראליאנית בת זמנה של עבודתו המוקדמת; אך כדור הארץ החי טוען למעמד של אורגניזם במובן המילולי (גאיה חזקה) ומרחיב זאת לכל כוכבי הלכת ולכל קנה מידה"],
+    ["distinguished_from", "רטוריקה מטפורית של 'כדור ארץ חי' (הטענה כאן מילולית); גאיה חלשה (ויסות עצמי ברמת המערכת, לא אורגניזם במובן המילולי); פאנפסיכיזם (התודעה כיסודית, לא ביולוגית); דת אנתרופומורפית של אלת אדמה (הטענה ביולוגית, לא פולחנית)"],
+    ["status_in_source_material", "נאמר במפורש על ידי יהוה בקטע 'לא אל ולא נשמה' ב־*החייזרים לקחו אותי לכוכב שלהם* (1975)"],
+    ["principal_text", "*החייזרים לקחו אותי לכוכב שלהם* (1975), 'לא אל ולא נשמה'; *הספר המגלה את האמת* (1974), 'האנושות: מחלה של היקום'"],
+]
 +++
 
 **Living Earth** is the Wheel of Heaven corpus's name for a claim the Raëlian
@@ -74,8 +76,8 @@ The reason is the [Mass Effect](../mass-effect/): "Time is, in fact, inversely
 proportional to the mass, or rather to the level of the form of life." A being as
 massive as the Earth lives far more slowly than we do — a single "palpitation"
 might span centuries — so its life is invisible to us for the same reason a red
-blood cell cannot register that it belongs to a person. {% claim(type="speculative", id="woh-claim-0025") %}We stand to the Earth as
-the cells of our body stand to us.{% end %} The absence of any perceptible heartbeat is
+blood cell cannot register that it belongs to a person. {% <claim type="speculative" id="woh-claim-0025"> %}We stand to the Earth as
+the cells of our body stand to us.{% </claim> %} The absence of any perceptible heartbeat is
 exactly what the framework predicts, not evidence against it.
 
 The Earth is one case of a general claim. "Everything in the universe is alive,"
@@ -186,7 +188,7 @@ The strong-Gaia version of the idea drew sharp criticism from neo-Darwinian
 biologists, who argued that natural selection acts on competing individuals and
 genes, not on a single planet that has no population to be selected among and no
 lineage of rival variants. Earth-system science kept the regulatory insight and
-dropped the organism. The corpus's {% wiki(slug="macrobiology") %}macrobiology{% end %}
+dropped the organism. The corpus's {% <wiki slug="macrobiology"> %}macrobiology{% </wiki> %}
 entry answers this objection directly, arguing that the canon supplies exactly what
 the critics find missing — a population of created worlds under a «natural
 selection, on the cosmic scale».

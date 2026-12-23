@@ -25,15 +25,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "先史時代と古代の人類の発展に地球外の影響があったと提唱する解釈の伝統/方法論的カテゴリー"
-principal_period = "近代的定式化:1950年代〜現在。より広い先行形態は19世紀後半のオカルト伝統と、それ以前の思弁的な取り組みにある"
-core_proposition = "地球外の存在が先史時代または古代に地球を訪れ、人類の文化的・宗教的・技術的発展に影響を与えた"
-candidate_evidence = "異例の古代遺跡。空から降りてくる存在をめぐる文化横断的な神話モチーフ。高度な前近代の天文学的知識。天上の存在との遭遇を含む宗教テクストの内容。世界各地の神話にわたる構造的類似"
-principal_proponents = "エーリッヒ・フォン・デニケン(普及者)、ゼカリア・シッチン(シュメール=アヌンナキの枠組み)、ジャン・サンディ(コーパスに最も影響を与えた人物)、マウロ・ビリーノ(現代のテクスト文献学的取り組み)、ポール・アンソニー・ウォリス、ロバート・テンプル、ロベール・シャルー、デイヴィッド・ハッチャー・チルドレス、ジョルジオ・ツォカロス、ロイド・パイ、その他"
-mainstream_status = "主流の考古学、宗教史、懐疑派の学術から疑似科学として退けられている。学術的・懐疑的な主要な取り組みはフェダー、コラヴィートほか"
-corpus_positioning = "Wheel of Heaven の枠組みは、より広い伝統の中で活動しつつ方法論的に分岐する:思弁的解釈ではなくヴォリロンの典拠テクストに根拠を置くこと、サンディとヴォリロンの総合、『ハムレットの臼』の歳差運動の枠組みの統合、規律ある認識論的多元主義の方法論"
-distinguished_from = "主流の考古学と宗教史(人類の文化的発展を自律的なものとして扱う)。狭義のUFOコンタクティーの伝統(古代ではなく現代の接触に焦点を当てる)。サイエンス・フィクション(明示的に虚構である)。さまざまなオカルト・秘教的伝統(異なる理論的枠組みの中で活動する)"
-status_in_framework = "コーパスが位置するより広い解釈の伝統。コーパスはこの系統の自覚的な一員でありながら、方法と内容においてそれとは異なる。現代の知的状況の中でこの枠組みを位置づけるための鍵となる範疇"
+rows = [
+    ["type", "先史時代と古代の人類の発展に地球外の影響があったと提唱する解釈の伝統/方法論的カテゴリー"],
+    ["principal_period", "近代的定式化:1950年代〜現在。より広い先行形態は19世紀後半のオカルト伝統と、それ以前の思弁的な取り組みにある"],
+    ["core_proposition", "地球外の存在が先史時代または古代に地球を訪れ、人類の文化的・宗教的・技術的発展に影響を与えた"],
+    ["candidate_evidence", "異例の古代遺跡。空から降りてくる存在をめぐる文化横断的な神話モチーフ。高度な前近代の天文学的知識。天上の存在との遭遇を含む宗教テクストの内容。世界各地の神話にわたる構造的類似"],
+    ["principal_proponents", "エーリッヒ・フォン・デニケン(普及者)、ゼカリア・シッチン(シュメール=アヌンナキの枠組み)、ジャン・サンディ(コーパスに最も影響を与えた人物)、マウロ・ビリーノ(現代のテクスト文献学的取り組み)、ポール・アンソニー・ウォリス、ロバート・テンプル、ロベール・シャルー、デイヴィッド・ハッチャー・チルドレス、ジョルジオ・ツォカロス、ロイド・パイ、その他"],
+    ["mainstream_status", "主流の考古学、宗教史、懐疑派の学術から疑似科学として退けられている。学術的・懐疑的な主要な取り組みはフェダー、コラヴィートほか"],
+    ["corpus_positioning", "Wheel of Heaven の枠組みは、より広い伝統の中で活動しつつ方法論的に分岐する:思弁的解釈ではなくヴォリロンの典拠テクストに根拠を置くこと、サンディとヴォリロンの総合、『ハムレットの臼』の歳差運動の枠組みの統合、規律ある認識論的多元主義の方法論"],
+    ["distinguished_from", "主流の考古学と宗教史(人類の文化的発展を自律的なものとして扱う)。狭義のUFOコンタクティーの伝統(古代ではなく現代の接触に焦点を当てる)。サイエンス・フィクション(明示的に虚構である)。さまざまなオカルト・秘教的伝統(異なる理論的枠組みの中で活動する)"],
+    ["status_in_framework", "コーパスが位置するより広い解釈の伝統。コーパスはこの系統の自覚的な一員でありながら、方法と内容においてそれとは異なる。現代の知的状況の中でこの枠組みを位置づけるための鍵となる範疇"],
+]
 +++
 
 **The ancient astronaut hypothesis** — also called the paleocontact hypothesis,
@@ -51,8 +53,8 @@ But where much of the field proceeds by speculative interpretation of ancient
 evidence, the corpus grounds its reading in the [Raëlian](../raelism/) canon — the
 contact account [Claude Vorilhon (Raël)](../rael/) reported in 1973 — and in the
 earlier, more disciplined work of [Jean Sendy](/wiki/jean-sendy/); and it is careful
-to distinguish its own position from the better-known reconstructions of {% wiki(slug="erich-von-daniken") %}Erich von
-Däniken{% end %} and {% wiki(slug="zecharia-sitchin") %}Zecharia Sitchin{% end %}. It should be said plainly at the outset that the
+to distinguish its own position from the better-known reconstructions of {% <wiki slug="erich-von-daniken"> %}Erich von
+Däniken{% </wiki> %} and {% <wiki slug="zecharia-sitchin"> %}Zecharia Sitchin{% </wiki> %}. It should be said plainly at the outset that the
 field as a whole is rejected by mainstream archaeology and the academic study of
 religion, which regard it as pseudoscience. The corpus shares many of those
 disciplines' specific objections while parting company on the underlying question
@@ -112,7 +114,7 @@ both matter disproportionately to Wheel of Heaven, for reasons given below.
 **Sitchin and the elaboration of the system.** Zecharia Sitchin's *The 12th
 Planet* (1976) and the twelve-volume *Earth Chronicles* that followed gave the
 field its most detailed single reconstruction: a planet "Nibiru" on a 3,600-year
-orbit, and the Sumerian {% wiki(slug="anunnaki") %}Anunnaki{% end %} as its inhabitants, who — on Sitchin's reading —
+orbit, and the Sumerian {% <wiki slug="anunnaki"> %}Anunnaki{% </wiki> %} as its inhabitants, who — on Sitchin's reading —
 engineered humanity as a labour force to mine gold. In the same year Robert
 Temple's *The Sirius Mystery* argued that the Dogon of Mali preserved knowledge of
 the companion star Sirius B that they could not have obtained unaided.
@@ -226,8 +228,8 @@ Heaven reading, the differences are worth stating directly. In the corpus:
 - the primary text is the Hebrew Bible, with the Sumerian material read as a
   parallel witness, where Sitchin gives the Sumerian sources priority.
 
-{% claim(type="framework", id="woh-claim-0001") %}On one point the corpus does stand with the field generally: it holds, as a canon
-claim, that the Sumerian Anunnaki and the biblical Elohim name the same creators.{% end %}
+{% <claim type="framework" id="woh-claim-0001"> %}On one point the corpus does stand with the field generally: it holds, as a canon
+claim, that the Sumerian Anunnaki and the biblical Elohim name the same creators.{% </claim> %}
 What it rejects is Sitchin's particular reconstruction of who those creators were
 and why they came. The disagreement is over interpretation, not over identity.
 

@@ -41,12 +41,14 @@ references = [
 ]
 
 [extra.infobox]
-type = "City in the Hijaz, western Saudi Arabia; holiest city of Islam"
-sanctuary = "The Kaʿba, within al-Masjid al-Ḥarām (the Sacred Mosque); the Black Stone set in its eastern corner; the well of Zamzam; the hills of al-Ṣafā and al-Marwa"
-quranic_names = "Makka (Q 48:24); Bakka (Q 3:96); Umm al-Qurā (Q 6:92; 42:7); al-Balad al-Amīn (Q 95:3)"
-religious_role = "Qibla (direction) of the five daily prayers; destination of the hajj, obligatory once in a lifetime for every Muslim able to make it (Q 3:97), and of the ʿumra"
-in_the_canon = "Not mentioned. The canon names Mohammed among the representatives of the religions (ETTMTTP-2:64) but never names Mecca, the Kaʿba, Ishmael, or Hagar"
-engaged_hypothesis = "Dan Gibson's argument that the earliest mosques faced Petra; carried at speculative strength, with David A. King's 'sacred geography' account as the standing objection and the tension left unresolved"
+rows = [
+    ["type", "City in the Hijaz, western Saudi Arabia; holiest city of Islam"],
+    ["sanctuary", "The Kaʿba, within al-Masjid al-Ḥarām (the Sacred Mosque); the Black Stone set in its eastern corner; the well of Zamzam; the hills of al-Ṣafā and al-Marwa"],
+    ["quranic_names", "Makka (Q 48:24); Bakka (Q 3:96); Umm al-Qurā (Q 6:92; 42:7); al-Balad al-Amīn (Q 95:3)"],
+    ["religious_role", "Qibla (direction) of the five daily prayers; destination of the hajj, obligatory once in a lifetime for every Muslim able to make it (Q 3:97), and of the ʿumra"],
+    ["in_the_canon", "Not mentioned. The canon names Mohammed among the representatives of the religions (ETTMTTP-2:64) but never names Mecca, the Kaʿba, Ishmael, or Hagar"],
+    ["engaged_hypothesis", "Dan Gibson's argument that the earliest mosques faced Petra; carried at speculative strength, with David A. King's 'sacred geography' account as the standing objection and the tension left unresolved"],
+]
 +++
 
 **Mecca** (Arabic <span class="arabic">مكة</span> *Makka*; officially
@@ -233,10 +235,10 @@ errors growing with distance from the target. Their analysis rests on Gibson's
 measurements and premises, and so it supports the survey from inside; it is not
 independent confirmation of it.
 
-{% claim(type="speculative", id="woh-claim-0024") %}On the revisionist reading,
+{% <claim type="speculative" id="woh-claim-0024"> %}On the revisionist reading,
 the survey sits within a convergence of further items: Mecca's absence from
 Ptolemy's Arabia, the irregular four-sided Kaʿba of al-Azraqī's measurements,
-and the tradition's own memory of a change of qibla.{% end %} Each item carries
+and the tradition's own memory of a change of qibla.{% </claim> %} Each item carries
 its own grade, and none is stronger than the survey. The Ptolemy argument is an argument from
 silence. Al-Azraqī wrote two centuries after the events, and Gibson's proposed
 match between his measurements and an altar at Petra concerns an unexcavated
@@ -280,13 +282,13 @@ this entry draws no reading of them from the canon.
 
 The canon does name the prophet of Islam, in a scene the Explainer
 [*The Forty Chairs*](/articles/the-forty-chairs/) examines.
-{% claim(type="framework", id="woh-claim-0038") %}In the table scene of the
+{% <claim type="framework" id="woh-claim-0038"> %}In the table scene of the
 second message, the speaker points out among the forty or so representatives of
 the religions « Mahomet dans les écrits duquel je suis appelé Allah car il
 n'osait pas me nommer par respect » ("Mohammed, in whose writings I am called
 Allah, for he did not dare to name me out of respect"; ETTMTTP-2:64): one of the
 contacted figures through whom, on the canon's account, the Elohim addressed
-particular peoples and eras in the register each could carry.{% end %} The corpus
+particular peoples and eras in the register each could carry.{% </claim> %} The corpus
 records Mohammed among these figures and does not adjudicate the Islamic
 tradition's account of his life, which this entry gives above in the tradition's
 own voice.
@@ -300,11 +302,11 @@ nothing about a House in Arabia, a son in the desert, or a pilgrimage. It is not
 evidence for or against any orientation survey, and no survey is evidence for
 it.
 
-{% claim(type="speculative", id="woh-claim-0024") %}Wheel of Heaven records the
+{% <claim type="speculative" id="woh-claim-0024"> %}Wheel of Heaven records the
 Petra reading and the Hijaz tradition side by side and deliberately leaves the
 tension between them standing: the corpus registers a convergence and a dispute.
 It does not conclude that the sanctuary moved, and it does not set the
-hypothesis aside.{% end %} The [Petra](../petra/)
+hypothesis aside.{% </claim> %} The [Petra](../petra/)
 and [Hanafiyya](../hanafiyya/) entries engage the hypothesis; this entry and the
 [Muhammad](../muhammad/) entry tell the tradition's account; neither family of
 entries is rewritten around the other. The tradition's own texts, the

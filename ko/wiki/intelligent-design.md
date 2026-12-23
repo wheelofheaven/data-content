@@ -26,17 +26,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "생물 체계의 기능적 복잡성은 지적 설계로 가장 잘 설명된다는 철학적·과학적 학설"
-two_senses = "넓은 의미: 지성에 의한 설계를 말하는 모든 학설로, 그 선행 형태는 아리스토텔레스의 목적론과 중세 스콜라 전통까지 거슬러 올라감. 좁은 의미: 1991년경 이후 디스커버리 연구소와 연계된 미국의 특정 지적 운동."
-foundational_modern_text = "필립 E. 존슨, *Darwin on Trial*(Regnery Gateway, 1991)"
-key_movement_figures = "필립 E. 존슨(1940–2019); 마이클 비히(1952년생); 윌리엄 뎀스키(1960년생); 스티븐 C. 마이어(1958년생); 조너선 웰스(1942년생); 폴 넬슨; 제이 리처즈; 더글러스 액스"
-principal_organisations = "디스커버리 연구소(시애틀, 1991년 설립); 과학과 문화 센터(1996년 설립, 원래 명칭은 과학과 문화 혁신 센터)"
-foundational_arguments = "환원 불가능한 복잡성(비히 1996); 명시된 복잡성 / 설계 추론(뎀스키 1998); 물리 상수의 미세 조정; 생물학적 정보의 기원; 자연발생의 어려움"
-historical_antecedents = "아리스토텔레스의 목적론; 중세 스콜라 전통(아퀴나스의 다섯째 길); 윌리엄 페일리의 *Natural Theology*(1802); 더 넓은 19세기 자연신학 전통"
-foundational_critique = "데이비드 흄, *Dialogues Concerning Natural Religion*(1779); 찰스 다윈, *On the Origin of Species*(1859); 더 넓은 주류 진화생물학 전통"
-landmark_court_case = "키츠밀러 대 도버 교육구 사건(펜실베이니아 중부 연방지방법원, 2005), 존 E. 존스 3세 판사; 지적 설계는 과학이 아니며 공립학교에서 이를 가르치는 것은 국교 설립 금지 조항에 위배된다는 139쪽 분량의 판결"
-relevant_scientific_alternative = "프랜시스 크릭과 레슬리 E. 오겔, \"Directed Panspermia,\" *Icarus* 19 (1973): 341–346; 크릭, *Life Itself*(1981) — 지구의 생명이 외계 지성에 의해 의도적으로 파종되었을 수 있다는 제안으로, 틀의 입장에 가장 가까운 주류 과학의 동족 개념"
-framework_position = "지적 설계의 핵심 주장(생물 체계는 지적 설계로 가장 잘 설명된다)은 다음과 같이 재해석됨: 지구의 생물학적 복잡성, 특히 인간은 지구 밖의 생물학적 문명인 엘로힘이 의도적으로 설계한 산물임. 코퍼스의 입장은 현대 지적 설계 운동보다 크릭-오겔의 지향 범종설 가설에 더 가까우며, 지적 설계와는 중심적인 설계 주장을 공유하면서도 설계자의 정체, 진화생물학과의 관계, 정치-종교적 맥락에서 차이를 보임."
+rows = [
+    ["type", "생물 체계의 기능적 복잡성은 지적 설계로 가장 잘 설명된다는 철학적·과학적 학설"],
+    ["two_senses", "넓은 의미: 지성에 의한 설계를 말하는 모든 학설로, 그 선행 형태는 아리스토텔레스의 목적론과 중세 스콜라 전통까지 거슬러 올라감. 좁은 의미: 1991년경 이후 디스커버리 연구소와 연계된 미국의 특정 지적 운동."],
+    ["foundational_modern_text", "필립 E. 존슨, *Darwin on Trial*(Regnery Gateway, 1991)"],
+    ["key_movement_figures", "필립 E. 존슨(1940–2019); 마이클 비히(1952년생); 윌리엄 뎀스키(1960년생); 스티븐 C. 마이어(1958년생); 조너선 웰스(1942년생); 폴 넬슨; 제이 리처즈; 더글러스 액스"],
+    ["principal_organisations", "디스커버리 연구소(시애틀, 1991년 설립); 과학과 문화 센터(1996년 설립, 원래 명칭은 과학과 문화 혁신 센터)"],
+    ["foundational_arguments", "환원 불가능한 복잡성(비히 1996); 명시된 복잡성 / 설계 추론(뎀스키 1998); 물리 상수의 미세 조정; 생물학적 정보의 기원; 자연발생의 어려움"],
+    ["historical_antecedents", "아리스토텔레스의 목적론; 중세 스콜라 전통(아퀴나스의 다섯째 길); 윌리엄 페일리의 *Natural Theology*(1802); 더 넓은 19세기 자연신학 전통"],
+    ["foundational_critique", "데이비드 흄, *Dialogues Concerning Natural Religion*(1779); 찰스 다윈, *On the Origin of Species*(1859); 더 넓은 주류 진화생물학 전통"],
+    ["landmark_court_case", "키츠밀러 대 도버 교육구 사건(펜실베이니아 중부 연방지방법원, 2005), 존 E. 존스 3세 판사; 지적 설계는 과학이 아니며 공립학교에서 이를 가르치는 것은 국교 설립 금지 조항에 위배된다는 139쪽 분량의 판결"],
+    ["relevant_scientific_alternative", "프랜시스 크릭과 레슬리 E. 오겔, \"Directed Panspermia,\" *Icarus* 19 (1973): 341–346; 크릭, *Life Itself*(1981) — 지구의 생명이 외계 지성에 의해 의도적으로 파종되었을 수 있다는 제안으로, 틀의 입장에 가장 가까운 주류 과학의 동족 개념"],
+    ["framework_position", "지적 설계의 핵심 주장(생물 체계는 지적 설계로 가장 잘 설명된다)은 다음과 같이 재해석됨: 지구의 생물학적 복잡성, 특히 인간은 지구 밖의 생물학적 문명인 엘로힘이 의도적으로 설계한 산물임. 코퍼스의 입장은 현대 지적 설계 운동보다 크릭-오겔의 지향 범종설 가설에 더 가까우며, 지적 설계와는 중심적인 설계 주장을 공유하면서도 설계자의 정체, 진화생물학과의 관계, 정치-종교적 맥락에서 차이를 보임."],
+]
 +++
 
 **Intelligent Design** (ID) is, in the broad sense, the claim that the functional
@@ -152,10 +154,10 @@ of intelligence rather than of undirected chemistry — and then parts from the 
 movement on almost everything else.
 
 On the reading developed from the [Raëlian](../raelism/) source material, life on
-Earth did not assemble itself from unguided chemistry. {% claim(type="framework", id="woh-claim-0001") %}It was **designed and
+Earth did not assemble itself from unguided chemistry. {% <claim type="framework" id="woh-claim-0001"> %}It was **designed and
 synthesized** by the [Elohim](../elohim/), an advanced civilization from a world
 outside the solar system, who built terrestrial plants, animals, and finally
-humanity in laboratories and released them into a prepared biosphere.{% end %} The
+humanity in laboratories and released them into a prepared biosphere.{% </claim> %} The
 [Genesis](../genesis/) creation account is read as a compressed record of that
 work — the "days" as ordered phases of engineering, the making of humanity "in
 our image" as the deliberate modeling of a species on its makers — and

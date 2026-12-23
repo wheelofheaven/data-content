@@ -25,13 +25,15 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "本框架對宗教與神話詞語之解讀的參考目錄"
-interpretive_method = "新埃烏赫梅羅斯主義釋經——將神話化的內容轉譯為與源典記述一致的實際運作詞語"
-methodological_lineage = "麥西尼的埃烏赫梅羅斯（公元前 3 世紀）；布林斯利·勒普爾·特倫奇（1960）；讓·桑迪（1968–1972）；艾力赫·馮·丹尼肯（1968）；撒迦利亞·西琴（1976–2010）；克勞德·沃里隆／雷爾（1974 年至今）；毛羅·比利諾（1990 年代至今）；保羅·華利斯（2018 年至今）"
-scope = "宇宙論詞語；敘事情節；人物與稱號；聖物與建築；符號與圖像母題；末世論詞語；神學概念"
-catalogue_columns = "詞語；本框架的解讀；本框架傳承中的主要來源"
-companion_catalogues = "[神話素與神話母題清單](../list-of-mythemes-and-mythological-motifs/)；[詞源學閱讀清單](../list-of-etymological-readings/)；[先知與宗教清單](../list-of-prophets-and-religions/)"
-caveat = "對廣泛有佐證之傳統中的詞語覆蓋最為完整；隨著本文集的覆蓋加深，本目錄可持續擴充"
+rows = [
+    ["type", "本框架對宗教與神話詞語之解讀的參考目錄"],
+    ["interpretive_method", "新埃烏赫梅羅斯主義釋經——將神話化的內容轉譯為與源典記述一致的實際運作詞語"],
+    ["methodological_lineage", "麥西尼的埃烏赫梅羅斯（公元前 3 世紀）；布林斯利·勒普爾·特倫奇（1960）；讓·桑迪（1968–1972）；艾力赫·馮·丹尼肯（1968）；撒迦利亞·西琴（1976–2010）；克勞德·沃里隆／雷爾（1974 年至今）；毛羅·比利諾（1990 年代至今）；保羅·華利斯（2018 年至今）"],
+    ["scope", "宇宙論詞語；敘事情節；人物與稱號；聖物與建築；符號與圖像母題；末世論詞語；神學概念"],
+    ["catalogue_columns", "詞語；本框架的解讀；本框架傳承中的主要來源"],
+    ["companion_catalogues", "[神話素與神話母題清單](../list-of-mythemes-and-mythological-motifs/)；[詞源學閱讀清單](../list-of-etymological-readings/)；[先知與宗教清單](../list-of-prophets-and-religions/)"],
+    ["caveat", "對廣泛有佐證之傳統中的詞語覆蓋最為完整；隨著本文集的覆蓋加深，本目錄可持續擴充"],
+]
 +++
 
 This entry catalogues the Wheel of Heaven framework's adopted neo-euhemeristic readings of religious, mythological, and traditional terms — its glossary of operational readings, presented as a navigable reference instrument. The corpus's interpretive method here is the one applied throughout the wiki and the long-form chapter material: each term's surface content is translated into operational terms consistent with the source material's account of the Elohim civilisation and the Earth project, on the working hypothesis that the relevant traditions preserve, in varying states of clarity, historical content that the operational translation recovers.
@@ -62,9 +64,9 @@ The modern neo-euhemeristic lineage that the framework draws on has several prin
 
 - **讓·桑迪** published *La Lune, clé de la Bible* (*The Moon: Outpost of the Gods*, 1968), *Ces dieux qui firent le ciel et la terre* (*Those Gods Who Made Heaven and Earth*, 1969), and *L'Ère du Verseau* (*The Age of Aquarius*, 1970) — the foundational works of the specifically philological-historiographic wing of the neo-euhemeristic tradition. Sendy's method is more textually careful than the broader ancient-astronaut literature; he reads the Hebrew Bible's specific lexical choices, syntactic features, and narrative details for their operational content, identifying *Elohim* as a plural creator-civilisation, Genesis 1 as a compressed account of the Earth project's preparatory and biological phases, and the broader Hebrew tradition as preserving authentic content despite subsequent theological transformation. Sendy is the corpus's principal scholarly antecedent.
 
-- {% wiki(slug="erich-von-daniken") %}**Erich von Däniken**{% end %} published *Erinnerungen an die Zukunft* (*Chariots of the Gods?*, 1968), which became the popular ancient-astronaut tradition's most widely read text. Von Däniken's approach is more associative and less philologically careful than Sendy's, but its global cultural impact established the ancient-astronaut interpretive frame as a recognised position in popular discourse. The framework's adopted positions are substantially more aligned with Sendy than with von Däniken, though the broader cultural recognition of the neo-euhemeristic frame derives substantially from von Däniken's work.
+- {% <wiki slug="erich-von-daniken"> %}**Erich von Däniken**{% </wiki> %} published *Erinnerungen an die Zukunft* (*Chariots of the Gods?*, 1968), which became the popular ancient-astronaut tradition's most widely read text. Von Däniken's approach is more associative and less philologically careful than Sendy's, but its global cultural impact established the ancient-astronaut interpretive frame as a recognised position in popular discourse. The framework's adopted positions are substantially more aligned with Sendy than with von Däniken, though the broader cultural recognition of the neo-euhemeristic frame derives substantially from von Däniken's work.
 
-- {% wiki(slug="zecharia-sitchin") %}**Zecharia Sitchin**{% end %} published *The 12th Planet* (1976) and twelve subsequent volumes in the *Earth Chronicles* series, developing a specifically Sumerian-source neo-euhemerism that identifies the Anunnaki of the Mesopotamian sources as the creator civilisation. Sitchin's lexical and philological claims are substantially contested within Assyriological scholarship, and the framework's adopted readings differ from Sitchin's on several specific points (most importantly, the framework reads humanity as a Late-Pleistocene synthesis from the Age of Leo, not as a Sitchin-style modification of an existing hominid stock from a much earlier period). The Sitchin tradition is nonetheless part of the broader neo-euhemeristic lineage and informs the corpus's broader interpretive work.
+- {% <wiki slug="zecharia-sitchin"> %}**Zecharia Sitchin**{% </wiki> %} published *The 12th Planet* (1976) and twelve subsequent volumes in the *Earth Chronicles* series, developing a specifically Sumerian-source neo-euhemerism that identifies the Anunnaki of the Mesopotamian sources as the creator civilisation. Sitchin's lexical and philological claims are substantially contested within Assyriological scholarship, and the framework's adopted readings differ from Sitchin's on several specific points (most importantly, the framework reads humanity as a Late-Pleistocene synthesis from the Age of Leo, not as a Sitchin-style modification of an existing hominid stock from a much earlier period). The Sitchin tradition is nonetheless part of the broader neo-euhemeristic lineage and informs the corpus's broader interpretive work.
 
 - **Claude Vorilhon (Raël)** published *Le Livre qui dit la vérité* (1974), *Les extra-terrestres m'ont emmené sur leur planète* (1976), and subsequent volumes, collectively the Raëlian source material. Vorilhon's text differs from the rest of the neo-euhemeristic lineage in two important respects: it is presented as a first-person contact narrative rather than as a textual reconstruction, and it provides a substantial body of specific operational content (about the Elohim civilisation, the cosmic chain, the future history of humanity, the Earth project's organisation) that the textual-reconstruction tradition can only partially access. The Raëlian source material is the corpus's principal source.
 

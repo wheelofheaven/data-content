@@ -30,17 +30,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Concepto cosmológico-cíclico; el patrón de auge y caída de las civilizaciones que el corpus lee como la realidad cósmica conservada en el saṃsāra de las tradiciones indias"
-sanskrit = "संसार (saṃsāra, «vagar a través de, fluir»)"
-principal_source = "*Los extraterrestres me llevaron a su planeta* (Vorilhon, 1975), capítulo «El segundo encuentro», sección «El budismo»; *Mensaje de los Diseñadores* consolidado (2005)"
-core_articulation = "Buddhist saṃsāra-cycle reread collectively-civilizationally: humanity faces cosmic-civilizational choice between escape from cycle (Golden Age, cosmic-civilizational engagement) or fall back into cycle (primitive-state restart, multi-millennial redevelopment in hostile world)"
-cosmic_civilizational_selection = "«una selección natural, a escala cósmica, de las especies capaces de escapar a su planeta»; las especies que dominan su agresividad alcanzan las estrellas, las que no lo hacen se autodestruyen en el umbral de las armas"
-buddhist_devils = "La agresividad hacia los semejantes; la agresividad hacia la naturaleza"
-buddhist_awakening = "Una Edad de Oro de la civilización en la que la ciencia está al servicio de los pueblos"
-swastika_connection = "La esvástica leída como el símbolo del ciclo conservado en distintas tradiciones (tratada en la entrada Esvástica)"
-distinguished_from = "El saṃsāra escatológico individual (la lectura tradicional india de la transmigración del alma); la Edad de Oro (la vida que produce una salida exitosa del ciclo); el Apocalipsis (el umbral concreto de la Era de Acuario a partir de 1945)"
-parallel_traditions = "Hindu saṃsāra (Vedic, Upanishadic, Vedantic engagement); Jain karma-cycle; Sikh cycle-content; Greek-Stoic eternal recurrence; Nietzschean eternal return; Mayan Long Count cycles; Norse Ragnarök-regeneration; Chinese cyclical traditions; various indigenous cyclical traditions"
-status_in_framework = "Concepto cosmológico-cíclico fundacional; el patrón cósmico que rompe una travesía exitosa de la Era de Acuario; integrado con los marcos de la Edad de Oro, el Apocalipsis, la Cadena cósmica y la Competencia cósmica"
+rows = [
+    ["type", "Concepto cosmológico-cíclico; el patrón de auge y caída de las civilizaciones que el corpus lee como la realidad cósmica conservada en el saṃsāra de las tradiciones indias"],
+    ["sanskrit", "संसार (saṃsāra, «vagar a través de, fluir»)"],
+    ["principal_source", "*Los extraterrestres me llevaron a su planeta* (Vorilhon, 1975), capítulo «El segundo encuentro», sección «El budismo»; *Mensaje de los Diseñadores* consolidado (2005)"],
+    ["core_articulation", "Buddhist saṃsāra-cycle reread collectively-civilizationally: humanity faces cosmic-civilizational choice between escape from cycle (Golden Age, cosmic-civilizational engagement) or fall back into cycle (primitive-state restart, multi-millennial redevelopment in hostile world)"],
+    ["cosmic_civilizational_selection", "«una selección natural, a escala cósmica, de las especies capaces de escapar a su planeta»; las especies que dominan su agresividad alcanzan las estrellas, las que no lo hacen se autodestruyen en el umbral de las armas"],
+    ["buddhist_devils", "La agresividad hacia los semejantes; la agresividad hacia la naturaleza"],
+    ["buddhist_awakening", "Una Edad de Oro de la civilización en la que la ciencia está al servicio de los pueblos"],
+    ["swastika_connection", "La esvástica leída como el símbolo del ciclo conservado en distintas tradiciones (tratada en la entrada Esvástica)"],
+    ["distinguished_from", "El saṃsāra escatológico individual (la lectura tradicional india de la transmigración del alma); la Edad de Oro (la vida que produce una salida exitosa del ciclo); el Apocalipsis (el umbral concreto de la Era de Acuario a partir de 1945)"],
+    ["parallel_traditions", "Hindu saṃsāra (Vedic, Upanishadic, Vedantic engagement); Jain karma-cycle; Sikh cycle-content; Greek-Stoic eternal recurrence; Nietzschean eternal return; Mayan Long Count cycles; Norse Ragnarök-regeneration; Chinese cyclical traditions; various indigenous cyclical traditions"],
+    ["status_in_framework", "Concepto cosmológico-cíclico fundacional; el patrón cósmico que rompe una travesía exitosa de la Era de Acuario; integrado con los marcos de la Edad de Oro, el Apocalipsis, la Cadena cósmica y la Competencia cósmica"],
+]
 +++
 
 **Saṃsāra** (Sanskrit संसार, "wandering through, flowing on") is the cycle of

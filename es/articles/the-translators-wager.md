@@ -71,7 +71,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes keyed by 1-based index to the
-# {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "Una Biblia interlineal imprime el texto original con una traducción dispuesta palabra bajo palabra, línea por línea, de modo que el lector pueda ver exactamente qué término traduce a cuál. El texto hebreo que subyace a toda la obra de Biglino es el texto masorético tal como se imprime en la Biblia Hebraica Stuttgartensia, que reproduce el Códice de Leningrado (1008 e.c.) —el manuscrito completo más antiguo de la Biblia hebrea—. El texto consonántico es mucho más antiguo; los puntos vocálicos fueron añadidos por los masoretas entre, aproximadamente, los siglos VI y IX e.c., razón por la cual Biglino cita el texto solo en consonantes." },
@@ -95,8 +95,8 @@ hebreo, una línea de pronunciación debajo, una línea de traducción
 literal debajo de esa —cuatrocientas páginas a lápiz, tardes y fines de
 semana, un ejercicio privado de un amante de las lenguas antiguas que,
 por entonces, esperaba a que comenzara un curso de chino—. Cotejando su
-trabajo con la Biblia interlineal{{ footnote(id="1") }} publicada por
-Edizioni San Paolo{{ footnote(id="2") }}, la casa católica cuyas
+trabajo con la Biblia interlineal{{ <footnote id="1" /> }} publicada por
+Edizioni San Paolo{{ <footnote id="2" /> }}, la casa católica cuyas
 ediciones surten los seminarios de Italia, halló algo que no debería
 haber estado allí: una palabra errónea en el hebreo de Éxodo 33:16,
 *elai* donde correspondía *jiwwada*, una errata arrastrada desde el
@@ -113,7 +113,7 @@ en sus propias palabras, con el corazón golpeándole en el pecho. La
 respuesta: *«La traducción literal que usted ejecutó corresponde casi
 exactamente a la nuestra. ¿Dónde vive? … Un encuentro más personal
 podría ser útil»*. El encuentro condujo a un contrato para los Cinco
-Rollos{{ footnote(id="3") }}; los Rollos condujeron al Libro de los Doce;
+Rollos{{ <footnote id="3" /> }}; los Rollos condujeron al Libro de los Doce;
 los Doce condujeron a Josué y Jueces. Mauro Biglino, autodidacta, pasaría
 la mayor parte de dos décadas como traductor acreditado de la Biblia
 hebrea para una de las editoriales católicas más consolidadas de Europa.
@@ -148,12 +148,12 @@ y amante de los silencios de sus montañas»*. Junto al antiguo arcediano
 Paul Wallis —cuya Serie del Edén este proyecto ha leído de cerca en [un
 Explicativo hermano](/articles/the-archdeacon-and-the-dragon/)—, Biglino
 es una de las dos voces vivas más consecuentes de la tradición que este
-proyecto llama {% wiki(slug="neo-euhemerism") %}neoevemerismo{% end %}, y
+proyecto llama {% <wiki slug="neo-euhemerism"> %}neoevemerismo{% </wiki> %}, y
 el corpus ya alberga una entrada metodológica completa bajo su nombre: el
-{% wiki(slug="biglino-method") %}método Biglino{% end %}.
+{% <wiki slug="biglino-method"> %}método Biglino{% </wiki> %}.
 
 Treinta y seis años antes de *Il libro che cambierà*, un periodista
-francés de automovilismo llamado Claude Vorilhon —{% wiki(slug="rael") %}Raël{% end %}—
+francés de automovilismo llamado Claude Vorilhon —{% <wiki slug="rael"> %}Raël{% </wiki> %}—
 publicó [*El Libro que dice la
 Verdad*](/library/the-book-which-tells-the-truth/), en el que relataba
 que el significado de esos mismos pasajes hebreos le había sido explicado
@@ -207,8 +207,8 @@ Sendy propuso en 1969 que la Biblia se leyera *«como Schliemann leyó a
 Homero»* y enunció, cuatro décadas antes que Biglino, tanto el método
 como su primer resultado —los Elohim plurales—. El corpus trata la
 coherencia-bajo-lectura-literal como un criterio formal, catalogado bajo
-las {% wiki(slug="sendys-conditions-of-coherence") %}condiciones de
-coherencia de Sendy{% end %}. Biglino llegó al mismo método desde la
+las {% <wiki slug="sendys-conditions-of-coherence"> %}condiciones de
+coherencia de Sendy{% </wiki> %}. Biglino llegó al mismo método desde la
 orilla opuesta: no desde la biblioteca de los antiguos astronautas hacia
 el hebreo, sino desde diecisiete libros publicados de hebreo interlineal
 hacia conclusiones que visiblemente no había ido a buscar. Guarda la
@@ -246,8 +246,8 @@ enigmas.*
 Lo que la apuesta rinde, a lo largo de trece años de libros, es menos una
 teoría que un léxico —un pequeño conjunto de términos hebreos leídos en
 su sentido concreto, cada uno un muro maestro del edificio teológico—. El
-corpus mantiene su propio {% wiki(slug="list-of-etymological-readings") %}catálogo
-de lecturas etimológicas{% end %}; lo que sigue es el de Biglino, citado
+corpus mantiene su propio {% <wiki slug="list-of-etymological-readings"> %}catálogo
+de lecturas etimológicas{% </wiki> %}; lo que sigue es el de Biglino, citado
 en la extensión que merece.
 
 **Elohim.** El sustantivo de forma plural
@@ -274,8 +274,8 @@ la ventaja de ser graciosa: *«Lui era dunque "un" Elohim (plurale) così
 come noi diremmo che Lorenzo il Magnifico era "un" de' Medici (plurale)»*
 —él era «un» Elohim del mismo modo que diríamos que Lorenzo el Magnífico
 era «un» Medici—. Sobre la pluralidad misma, como registra la entrada del
-corpus {% wiki(slug="plurality-of-gods") %}pluralidad de dioses{% end %},
-la literatura del consejo divino de la erudición dominante{{ footnote(id="9") }}
+corpus {% <wiki slug="plurality-of-gods"> %}pluralidad de dioses{% </wiki> %},
+la literatura del consejo divino de la erudición dominante{{ <footnote id="9" /> }}
 está más cerca de Biglino de lo que los lectores ocasionales suponen; él
 cita con aprobación a Michael Heiser justo en este punto, y la alianza de
 conveniencia entre el hebraísta evangélico y el literalista italiano es
@@ -283,11 +283,11 @@ una de las comedias silenciosas del campo.
 
 **Yahvé.** Un miembro de ese grupo, y a la luz de la evidencia textual no
 uno de rango superior. El pasaje portante de Biglino es el cántico de
-Moisés: Elyón —literalmente «el de arriba»{{ footnote(id="10") }}— divide
+Moisés: Elyón —literalmente «el de arriba»{{ <footnote id="10" /> }}— divide
 las naciones entre los hijos de los Elohim, y la familia de Jacob le toca
 a Yahvé
-({% libref(book="deuteronomy", chapter=32, verse=8) %}Deuteronomio
-32:8–9{% end %}).
+({% <libref book="deuteronomy" chapter={32} verse={8}> %}Deuteronomio
+32:8–9{% </libref> %}).
 
 > Debe subrayarse también que Israel no fue «elegido por», sino más bien
 > «asignado a» Yahvé… Está claro que el emparejamiento de la familia de
@@ -301,15 +301,15 @@ a Yahvé
 
 La figura que emerge de la asignación es descrita por el propio texto
 como *ish milchamah*, «hombre de guerra»
-({% libref(book="exodus", chapter=15, verse=3) %}Éxodo 15:3{% end %}),
+({% <libref book="exodus" chapter={15} verse={3}> %}Éxodo 15:3{% </libref> %}),
 celoso de rivales, pagado en tributo —Biglino no se cansa nunca del
-inventario de {% libref(book="numbers", chapter=31, verse=32) %}Números
-31{% end %}, con sus 675 ovejas, 72 reses, 61 asnos y treinta y dos
+inventario de {% <libref book="numbers" chapter={31} verse={32}> %}Números
+31{% </libref> %}, con sus 675 ovejas, 72 reses, 61 asnos y treinta y dos
 personas reservadas *«para el propio Yahvé, es decir, para él
 personalmente. Uno solo se pregunta para qué necesitaba un "Dios"
 espiritual y trascendental 32 vírgenes»*—. La degradación la completa
 Jefté, que dice a los amonitas, con las llanas palabras de
-{% libref(book="judges", chapter=11, verse=24) %}Jueces 11:24{% end %},
+{% <libref book="judges" chapter={11} verse={24}> %}Jueces 11:24{% </libref> %},
 que se queden con lo que su Elohim Quemós les da, como Israel se queda con
 lo que le da Yahvé:
 
@@ -323,14 +323,14 @@ lo que le da Yahvé:
 En cuanto al nombre mismo, la propuesta de Biglino es la más desarmante
 de la literatura: YHWH es un nombre propio extranjero, el residuo
 fonético de un sonido, exactamente como los cultos cargo
-melanesios{{ footnote(id="11") }} preservaron «John Frum» de «John from
+melanesios{{ <footnote id="11" /> }} preservaron «John Frum» de «John from
 America». *«El tetragrámaton no significaba nada en hebreo. Lo más
 probable… es que fuera la simple transcripción de sonidos que formaban un
 nombre propio perteneciente a otra lengua.»*
 
 **Kavod.** La palabra traducida convencionalmente como «gloria»
 (<span class="hebrew">כָּבוֹד</span>) se construye sobre la raíz *kbd*,
-«ser pesado»{{ footnote(id="4") }} —y Biglino sigue el peso—:
+«ser pesado»{{ <footnote id="4" /> }} —y Biglino sigue el peso—:
 
 > En resumen, el término kavod, que en la Biblia se traduce siempre como
 > «gloria», tiene en realidad el significado de «algo pesado». Era, de
@@ -353,14 +353,14 @@ llamada Gloria de Dios podía verse con cita previa; mataba a quien se le
 plantaba delante; mataba a quien estaba cerca cuando pasaba; y aun así
 uno podía salvarse de sus efectos mortales simplemente escondiéndose tras
 rocas del todo corrientes
-({% libref(book="exodus", chapter=33, verse=20) %}Éxodo 33{% end %})—.
+({% <libref book="exodus" chapter={33} verse={20}> %}Éxodo 33{% </libref> %})—.
 Ezequiel aporta el registro de vuelo: el kavod se eleva del suelo, se
 mueve, aterriza, y hace un gran estruendo al hacerlo. Moisés baja de su
 encuentro con la piel quemada.
 
 **Ruach.** El término vertido como «espíritu»
 (<span class="hebrew">רוּחַ</span>) significa viento, aliento, aire en
-movimiento{{ footnote(id="5") }} —*«en la extrema concreción de la
+movimiento{{ <footnote id="5" /> }} —*«en la extrema concreción de la
 antigua lengua hebrea, cualquier cosa que volara veloz por el aire solo
 podía referirse como una especie de "viento"»*— y en las narraciones se
 comporta como un vehículo: se cierne sobre las aguas del Génesis 1:2 como
@@ -374,7 +374,7 @@ solo ha sido "arrebatado" en una visión o en un sueño.»*
 **Tselem.** La lectura que el propio Biglino trata como su corte más
 hondo. El hombre está hecho *be-tselem Elohim* —y *tselem*
 (<span class="hebrew">צֶלֶם</span>), argumenta a partir de los léxicos
-estándar{{ footnote(id="6") }}, no es una semejanza abstracta—:
+estándar{{ <footnote id="6" /> }}, no es una semejanza abstracta—:
 
 > La palabra tselem no solo denota algo concreto y material, sino que
 > además contiene, en el significado original de la raíz semítica, el
@@ -405,7 +405,7 @@ a Biglino a un procedimiento:
 
 **Olam.** La palabra traducida como «eternidad»
 (<span class="hebrew">עוֹלָם</span>) significa el tiempo más remoto, larga
-duración{{ footnote(id="8") }} —*«La "eternidad" en sí es un concepto
+duración{{ <footnote id="8" /> }} —*«La "eternidad" en sí es un concepto
 ajeno a la Biblia… Ni en una sola instancia la palabra olam significa
 "eternidad" en la Biblia, y sin embargo se traduce como "eternidad" todo
 el tiempo»*—. Del mismo cajón: la Torá nunca habla de un alma inmortal;
@@ -420,7 +420,7 @@ preside dicta sentencia sobre sus colegas:
 > Yo dije: «Sois Elohim; todos sois hijos de Elyón. Pero moriréis como
 > Adán; caeréis como cualquier otro gobernante».
 >
-> — {% libref(book="psalms", chapter=82, verse=6) %}Salmo 82:6–7{% end %}
+> — {% <libref book="psalms" chapter={82} verse={6}> %}Salmo 82:6–7{% </libref> %}
 
 *«En resumen, deberíamos reconocer sin sombra de duda que en el Antiguo
 Testamento está escrito que el "Dios" de los teólogos muere como todos
@@ -437,13 +437,13 @@ alados, sino emisarios que *«caminan, se empolvan, se cansan, se
 disgustan, necesitan lavarse y descansar, comen dos veces el mismo día,
 deciden dónde pasar la noche»*; el *gan* del Edén, de una raíz que
 significa «cercar» —*«El Gan Edén era un laboratorio experimental»*—; la
-serpiente del {% wiki(slug="eden") %}Edén{% end %}, no un reptil, sino un
+serpiente del {% <wiki slug="eden"> %}Edén{% </wiki> %}, no un reptil, sino un
 Elohim rival, la transposición bíblica de Enki —con la observación,
 soltada con impasible seriedad, de que en los propios términos del relato
 *«la serpiente, la adversaria tentadora, dijo la verdad; ¡mientras que
 "Dios" engañaba!»*—; y la alianza, un contrato de soberano cuyos términos
-efectivamente escritos en {% libref(book="exodus", chapter=34, verse=27) %}Éxodo
-34{% end %} —órdenes operativas hasta el cabrito cocido en leche— guardan
+efectivamente escritos en {% <libref book="exodus" chapter={34} verse={27}> %}Éxodo
+34{% </libref> %} —órdenes operativas hasta el cabrito cocido en leche— guardan
 escaso parecido con las dos tablas de la memoria catequética.
 
 ## La auditoría
@@ -470,13 +470,13 @@ crítica, su resumen fue que los detractores de Biglino han llamado a su
 obra divulgadora, provocadora, excesiva —*«ma nessuno ha potuto sostenere
 che le sue traduzioni e le proposte di analisi del testo masoretico
 fossero errate, in malafede, o false»*— pero nadie ha podido sostener que
-sus traducciones y sus propuestas de análisis del {% wiki(slug="masoretic-text") %}texto masorético{% end %}
+sus traducciones y sus propuestas de análisis del {% <wiki slug="masoretic-text"> %}texto masorético{% </wiki> %}
 fueran erróneas, de mala fe o falsas.
 
 **Debate vivo.** Su argumento de que *bara* nunca denota creación de la
 nada —examina todas sus ocurrencias y halla actos ejercidos sobre
 material preexistente: cortar, despejar, hacer habitable— corre paralelo
-a una propuesta académica genuina{{ footnote(id="7") }}, impugnada en las
+a una propuesta académica genuina{{ <footnote id="7" /> }}, impugnada en las
 revistas más que expulsada de ellas entre risas. Su datación de la
 redacción monoteizante en los siglos del exilio y posexilio es, a grandes
 rasgos, la posición dominante. Su insistencia en que el «pecado original»
@@ -511,7 +511,7 @@ salvaje—.
 
 Una honestidad más que la auditoría debe: el primer libro de Biglino se
 apoyaba en Zecharia Sitchin, nombrando *The Earth Chronicles* como *«la
-fuente primaria»* de su marco sumerio —Nibiru, {% wiki(slug="anunnaki") %}anunnaki{% end %} mineros de oro y
+fuente primaria»* de su marco sumerio —Nibiru, {% <wiki slug="anunnaki"> %}anunnaki{% </wiki> %} mineros de oro y
 todo—. Los libros posteriores se apartan de ese andamiaje sin anuncio: el
 material sumerio se reasienta en la asiriología académica (Kramer,
 Pettinato, Castellino), Nibiru se desvanece, y Sitchin sobrevive solo
@@ -546,14 +546,14 @@ sobre su escritorio, o al menos en su lista de lecturas, junto a Kramer y
 Sitchin—. No demuestra que los leyera de cerca, y manifiestamente no lo
 convierte en raeliano: todo su método público es una negativa a decir
 quiénes eran los Elohim, que es la única pregunta que el canon raeliano
-responde en su primer capítulo. {% claim(type="inferred", id="woh-claim-0042") %}Donde la convergencia de Wallis con el
+responde en su primer capítulo. {% <claim type="inferred" id="woh-claim-0042"> %}Donde la convergencia de Wallis con el
 canon portaba el valor probatorio de la independencia total —dos lectores,
 sin contacto, misma lectura—, la convergencia de Biglino porta un valor
 distinto y, en cierto modo, más interesante: he aquí un traductor
 profesional que demostrablemente tuvo acceso a la supuesta clave de
 respuestas, declinó adoptarla, reconstruyó las preguntas solo desde el
 hebreo y llegó a un cuadro que los lectores del canon reconocerán línea
-por línea.{% end %} Las convergencias que siguen deben sopesarse con esa entrada
+por línea.{% </claim> %} Las convergencias que siguen deben sopesarse con esa entrada
 sobre la mesa. La ponemos ahí nosotros mismos, porque la disciplina que
 este proyecto practica —fuentes declaradas, influencia distinguida de
 convergencia— es la misma disciplina que el agnosticismo de manos vacías
@@ -575,7 +575,7 @@ el *tselem* de los Elohim, una nueva especie producida para ser
 complejas»*. La versión del canon, ofrecida como informe en primera
 persona hace cuarenta y siete años:
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=25) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={25}> %}
 Fue entonces cuando los más hábiles de entre nosotros quisieron crear un
 hombre semejante a nosotros, artificialmente. Cada equipo se puso a
 trabajar, y pronto pudimos comparar nuestras creaciones. Pero los
@@ -585,40 +585,40 @@ sembrar el pánico entre ellos. Temían que estos hombres fueran un peligro
 para ellos si sus aptitudes o poderes resultaban superiores a los de sus
 creadores. Tuvimos que comprometernos a dejarlos vivir primitivamente, a
 no revelarles nada científico y a mistificar nuestras acciones.
-{% end %}
+{% </library> %}
 
 El canon cita luego Génesis 1:26 —*hagamos al hombre a nuestra imagen,
 según nuestra semejanza*— y añade la glosa de seis palabras que
 representa, en forma comprimida, todo lo que argumenta el capítulo del
 *tselem* de Biglino: *«¡A nuestra imagen! Bien pueden ver que la
 semejanza es impactante»*
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=27) %}TBWTT 2:27{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={27}> %}TBWTT 2:27{% </libref> %}).
 Donde Biglino razona del léxico a la molécula, el canon habla de la
 molécula directamente —su relato de resucitar a los muertos a partir de
 restos óseos explica que *«en cada partícula de un ser vivo está toda la
 información necesaria para la reconstitución del ser entero»*
-({% libref(book="the-book-which-tells-the-truth", chapter=3, verse=184) %}TBWTT 3:184{% end %})—,
+({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={184}> %}TBWTT 3:184{% </libref> %})—,
 que es la afirmación que el *tselem*-como-ADN hace del Génesis, enunciada
 como ingeniería. El corpus archiva todo el complejo bajo
-{% wiki(slug="genetic-engineering") %}ingeniería genética{% end %} e
-{% wiki(slug="life-engineering") %}ingeniería de la vida{% end %}.
+{% <wiki slug="genetic-engineering"> %}ingeniería genética{% </wiki> %} e
+{% <wiki slug="life-engineering"> %}ingeniería de la vida{% </wiki> %}.
 
 **El Edén como instalación, la prohibición como política.** El laboratorio
 experimental cercado de Biglino, con su raíz de cerramiento y sus reglas
 de gestión, coincide con el relato del canon sobre la instalación del
-{% wiki(slug="eden") %}Edén{% end %} y sobre lo que el
-{% wiki(slug="tree-of-the-knowledge-of-good-and-evil") %}árbol
-prohibido{% end %} realmente era —control de acceso al conocimiento—. El
+{% <wiki slug="eden"> %}Edén{% </wiki> %} y sobre lo que el
+{% <wiki slug="tree-of-the-knowledge-of-good-and-evil"> %}árbol
+prohibido{% </wiki> %} realmente era —control de acceso al conocimiento—. El
 canon incluso aporta la definición del bien y del mal tal como la
 entendía la gestión:
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=57) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={57}> %}
 El mal —es decir, el deseo de convertirse en un pueblo igual a sus
 creadores, un pueblo científico e independiente—. El bien, para ellos,
 era que el hombre siguiera siendo un ser primitivo que vegetara sobre la
 Tierra. El mal era que quisiera progresar, arriesgándose a estar un día
 en condiciones de reunirse con sus creadores.
-{% end %}
+{% </library> %}
 
 La lectura que hace Biglino de la expulsión es la misma escena a ras de
 suelo: los humanos descubren la reproducción autónoma, la gestión
@@ -635,13 +635,13 @@ todo es un incidente de seguridad.
 tradición talmúdica de que originalmente tenía extremidades, y lee las
 serpientes gemelas del símbolo curativo como *«conocimiento profundo, con
 particular referencia a la doble hélice del ADN»*. La
-{% wiki(slug="serpent") %}Serpiente{% end %} del canon es la facción de
+{% <wiki slug="serpent"> %}Serpiente{% </wiki> %} del canon es la facción de
 creadores que *«amaban profundamente a sus pequeños hombres»* y les
 enseñaron contra las órdenes, fueron exiliados a la Tierra por ello, y son
 recordados en la iconografía de la serpiente-sabiduría del mundo —el
-{% wiki(slug="lucifer") %}Lucifer{% end %} de la taxonomía de cuatro
+{% <wiki slug="lucifer"> %}Lucifer{% </wiki> %} de la taxonomía de cuatro
 figuras del corpus, netamente distinguido de
-{% wiki(slug="satan") %}Satán{% end %}—. Y aquí la convergencia se vuelve
+{% <wiki slug="satan"> %}Satán{% </wiki> %}—. Y aquí la convergencia se vuelve
 inquietante en sus detalles, porque Biglino, trabajando desde Job y
 Zacarías, alcanza la misma desambiguación: su *satan* es una función, una
 fiscalía que trabaja *para* la autoridad que preside —*«a menudo es un
@@ -654,11 +654,11 @@ nunca fueron la misma persona.
 **El kavod en la montaña.** La máquina pesada, atronadora y letal de
 Biglino es el vehículo llanamente nombrado del canon:
 
-{% library(book="the-book-which-tells-the-truth", chapter=3, verse=33) %}
+{% <library book="the-book-which-tells-the-truth" chapter={3} verse={33}> %}
 Ahí tenéis la descripción de la «gloria» —en realidad la nave voladora—
 de los creadores, y como habréis podido notar, en el momento de la
 partida toma una coloración semejante a la del fuego.
-{% end %}
+{% </library> %}
 
 El catálogo etimológico del corpus ya había registrado la raíz *kbd*,
 «ser pesado», y la lectura operativa; Biglino aporta la balística
@@ -676,14 +676,14 @@ Salmo 82 y en el léxico de *olam*; el canon enuncia las longevidades y
 luego revela la maquinaria de la que los dioses agonizantes del salmo
 parecerían carecer:
 
-{% library(book="the-book-which-tells-the-truth", chapter=7, verse=30) %}
+{% <library book="the-book-which-tells-the-truth" chapter={7} verse={30}> %}
 Nuestro cuerpo vive en promedio diez veces más que el vuestro, como los
 primeros hombres de la Biblia. Entre setecientos cincuenta y mil
 doscientos años. Pero nuestra mente, y por tanto nuestro verdadero
 personaje, puede ser verdaderamente inmortal. Os expliqué que a partir de
 cualquier célula de un cuerpo se puede recrear el ser entero con nueva
 materia viva…
-{% end %}
+{% </library> %}
 
 La «eternidad» del canon no es, pues, un atributo divino, sino una
 tecnología —muestras de células, reconstitución, un consejo que decide
@@ -695,7 +695,7 @@ lo cual ningún versículo niega. Hasta su afectuosa especulación sobre las
 prácticas funerarias encuentra su contrapartida —el canon instruye que
 los restos de los dignos se conserven en tumbas precisamente para que
 puedan recrearse a partir de una partícula
-({% libref(book="the-book-which-tells-the-truth", chapter=6, verse=27) %}TBWTT 6:27{% end %})—.
+({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={27}> %}TBWTT 6:27{% </libref> %})—.
 
 **La edición.** El *grande inganno* de Biglino —el gran engaño— es una
 historia de la redacción: una crónica de colonización reescrita
@@ -709,7 +709,7 @@ fuentes mesopotámicas. El canon sostiene la afirmación estructuralmente
 idéntica, enunciada en su primer libro: una pluralidad de creadores
 colapsada por manos posteriores en *«un único Dios incomprensible»* —la
 posición que documenta la entrada del corpus
-{% wiki(slug="plurality-of-gods") %}pluralidad de dioses{% end %}, y la
+{% <wiki slug="plurality-of-gods"> %}pluralidad de dioses{% </wiki> %}, y la
 misma edición en dos etapas (escribas antiguos, luego iglesias
 traductoras) que Wallis reconstruye en *The Eden Conspiracy*—. Tres
 lectores ahora —un traductor, un arcediano, un supuesto contactado—
@@ -727,16 +727,16 @@ lo bastante subalterno como para que el reparto obre contra su
 importancia —*«Yahvé no es, ni puede considerarse, el Dios de la
 humanidad, sino un gobernador tribal que se ocupaba exclusivamente del
 clan que se le encomendó»*—. El canon lo promueve: Yahvé es el presidente
-del {% wiki(slug="council-of-the-eternals") %}Consejo de los Eternos{% end %},
+del {% <wiki slug="council-of-the-eternals"> %}Consejo de los Eternos{% </wiki> %},
 de veinticinco mil años de edad, el ser que *«dirigió la creación de la
 vida en la Tierra»*
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=56) %}TBWTT 7:56{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={56}> %}TBWTT 7:56{% </libref> %}).
 Colóquense las tres lecturas una junto a otra y el patrón es instructivo:
 Wallis prende el dragón sobre Yahvé, Biglino lo reduce a lugarteniente, el
 canon lo sienta a la cabecera de la mesa. Las tres coinciden en la
 gramática —un individuo entre una pluralidad de Elohim, con
-{% libref(book="deuteronomy", chapter=32, verse=9) %}Jacob como su
-porción{% end %}— y discrepan sobre el organigrama por encima de él. Vale
+{% <libref book="deuteronomy" chapter={32} verse={9}> %}Jacob como su
+porción{% </libref> %}— y discrepan sobre el organigrama por encima de él. Vale
 la pena señalar que el argumento de Biglino aquí es una inferencia a
 partir de la pobreza del reparto, y lo marca con un «a juzgar por»; la
 afirmación del canon es testimonio; ninguna es filología, y el corpus las
@@ -748,10 +748,10 @@ preocupado exclusivamente por la liberación de Israel, crucificado hacia
 los cuarenta y dos años, drogado en la cruz con una esponja soporífera,
 recuperado con vida de la tumba por dos figuras salidas de un haz de luz
 y, finalmente —los verbos griegos son pasivos—, *izado hacia arriba*. El
-canon lee a la misma figura como el hijo de {% wiki(slug="yahweh") %}Yahvé{% end %}
+canon lee a la misma figura como el hijo de {% <wiki slug="yahweh"> %}Yahvé{% </wiki> %}
 por madre humana, en una misión universal, sus «milagros» ciencia
 aplicada, su resurrección una recreación
-({% wiki(slug="jesus") %}Jesús{% end %} en el corpus). El abismo es
+({% <wiki slug="jesus"> %}Jesús{% </wiki> %} en el corpus). El abismo es
 ancho, y una convergencia dentro de él resulta más llamativa por ello:
 ambas lecturas toman la Anunciación literalmente como una paternidad
 física —Biglino glosa a Gabriel como un *Ghever-El*, un hombre que actúa
@@ -759,7 +759,7 @@ por un El, y corrige con sequedad el saludo del ángel a *«Hola, tú que te
 has hecho hermosa»*; el canon dice que los creadores *«podían aparearse
 con las hijas de los hombres que habían creado a su imagen y tener con
 ellas hijos excepcionales»*
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=55) %}TBWTT 2:55{% end %})—.
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={55}> %}TBWTT 2:55{% </libref> %})—.
 En la biología coinciden; en la misión, y en si algo se estaba preparando,
 se separan por completo.
 
@@ -771,7 +771,7 @@ quemada; su humanidad es *«una especie domesticada, dividida y encerrada
 en recintos culturales, sociales, políticos, geográficos e
 ideológicos»*. El registro emocional del canon es el opuesto: la creación
 como arte y amor, una facción castigada por amar demasiado a sus
-criaturas, un {% wiki(slug="great-flood") %}Diluvio{% end %} que fue [un
+criaturas, un {% <wiki slug="great-flood"> %}Diluvio{% </wiki> %} que fue [un
 reinicio, no un castigo](/articles/the-flood-was-a-reset-not-a-punishment/),
 y un final en el que los creadores esperan ser recibidos de vuelta. Aquí
 Biglino y los libros más oscuros de Wallis se sitúan juntos en un lado del
@@ -791,12 +791,12 @@ nota de ello»*. Su coautora Forni traza la misma línea en prosa jurídica:
 los libros tratan de *questioni penultime*, cuestiones penúltimas, y las
 últimas quedan fuera de alcance. El canon es precisamente una respuesta a
 la cuestión última —nombres, planeta, motivo, programa, y una petición:
-construid la {% wiki(slug="embassy") %}embajada{% end %}, preparad el
-{% wiki(slug="great-return") %}retorno{% end %}—. Y donde Biglino cierra
+construid la {% <wiki slug="embassy"> %}embajada{% </wiki> %}, preparad el
+{% <wiki slug="great-return"> %}retorno{% </wiki> %}—. Y donde Biglino cierra
 *La Bibbia non è un libro sacro* diciendo a los lectores que quien busque
 la verdad sobre Dios y los mundos espirituales *«debe buscarla en otra
 parte»*, la respuesta del corpus a la cuestión de Dios no es un mundo
-espiritual en absoluto, sino el {% wiki(slug="infinity") %}infinito{% end %}
+espiritual en absoluto, sino el {% <wiki slug="infinity"> %}infinito{% </wiki> %}
 —[el infinito en ambas
 direcciones](/articles/the-infinite-in-both-directions/), sin ninguna
 Persona en la cima porque no hay cima—. El traductor se detiene al borde
@@ -824,7 +824,7 @@ Segatti ofreció el aforismo de que *«si hubiera alguna certeza de Dios,
 Dios no sería»*. Ninguno de ellos se hizo biglinista, y ninguno necesitaba
 hacerlo; la importancia del acto es procedimental. La erudición bíblica
 dominante ha declinado, en lo esencial, enfrentarse a esta tradición —la
-academia estudia el *«fenomeno Biglino»*{{ footnote(id="12") }} como
+academia estudia el *«fenomeno Biglino»*{{ <footnote id="12" /> }} como
 sociología mientras deja la filología sin respuesta— y aquí, por una
 tarde, el enfrentamiento sucedió de verdad, sobre el registro, con el
 texto abierto.
@@ -857,18 +857,18 @@ entrada de linaje del corpus para toda la escuela reza ahora: Sendy
 (1963–74), von Däniken (1968), Vorilhon (1973–74), Sitchin (1976), Biglino
 (2010–), Wallis (2020–) —y de los seis, Biglino es el único que llegó al
 material como traductor en activo de la lengua fuente, razón por la cual
-{% wiki(slug="paul-wallis") %}Wallis{% end %} construyó sobre él y no al
+{% <wiki slug="paul-wallis"> %}Wallis{% </wiki> %} construyó sobre él y no al
 revés—.
 
 ## Cuánto vale la apuesta
 
-El corpus enfrenta el {% wiki(slug="biglino-method") %}método
-Biglino{% end %} como necesario pero no suficiente, y esta lectura de
+El corpus enfrenta el {% <wiki slug="biglino-method"> %}método
+Biglino{% </wiki> %} como necesario pero no suficiente, y esta lectura de
 cerca confirma la fórmula al tiempo que rellena su textura. Necesario: el
 plural restaurado, los términos sin traducir, la concreción recuperada
 —sin ese suelo, la propia lectura del canon de los
-{% libref(book="the-book-which-tells-the-truth", chapter=3, verse=251) %}Elohim
-como «los que vienen del cielo»{% end %} carece de interlocutor
+{% <libref book="the-book-which-tells-the-truth" chapter={3} verse={251}> %}Elohim
+como «los que vienen del cielo»{% </libref> %} carece de interlocutor
 filológico, y toda la conversación queda atrapada entre la devoción y el
 desdén—. No suficiente: por diseño, la apuesta no puede decir quién la
 ganó. Biglino prueba, a lo sumo, que el texto se lee coherentemente como
@@ -908,12 +908,12 @@ segunda pierna, y está abierta.
 
 ## Lecturas complementarias
 
-- La entrada {% wiki(slug="biglino-method") %}método Biglino{% end %},
+- La entrada {% <wiki slug="biglino-method"> %}método Biglino{% </wiki> %},
   para la formulación formal de la metodología que este artículo lee en
-  estado salvaje, y {% wiki(slug="sendys-conditions-of-coherence") %}las
-  condiciones de coherencia de Sendy{% end %} para su antepasado de 1969.
-- El {% wiki(slug="list-of-etymological-readings") %}catálogo de lecturas
-  etimológicas{% end %}, para las propias entradas del corpus sobre
+  estado salvaje, y {% <wiki slug="sendys-conditions-of-coherence"> %}las
+  condiciones de coherencia de Sendy{% </wiki> %} para su antepasado de 1969.
+- El {% <wiki slug="list-of-etymological-readings"> %}catálogo de lecturas
+  etimológicas{% </wiki> %}, para las propias entradas del corpus sobre
   *elohim*, *kavod*, *ruach* y *olam* comparadas más arriba.
 - [El arcediano y el
   dragón](/articles/the-archdeacon-and-the-dragon/), para el estudio

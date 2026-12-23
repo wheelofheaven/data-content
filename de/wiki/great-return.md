@@ -29,26 +29,28 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Erwartete offizielle Ankunft der Elohim auf der Erde; das eschatologische Schlussereignis des Rahmens"
-designation_origin = "Ausdrücklich benannt in der „Botschaft der Elohim“ vom 13. Dezember 1997, überliefert in *Intelligent Design: Messages from the Designers*"
-preconditions = "(1) Der aufrichtige Wunsch der Menschheit nach der Ankunft; (2) der Nachweis von Einigung und Weisheit, um fortgeschrittenes Wissen verantwortungsvoll zu empfangen; (3) der Bau der Botschaft („Dritter Tempel“) auf neutralem Gebiet; (4) eine Sicherheitsgarantie seitens der menschlichen Streitkräfte"
-knowledge_transfer = "Etwa 25.000 Jahre wissenschaftlichen Wissens, entsprechend dem Abstand zwischen der heutigen technologischen Leistungsfähigkeit der Menschheit und der der Elohim"
-embassy_location = "Ursprünglich in Israel vorgeschlagen (bevorzugt im Raum Jerusalem), mit sieben förmlichen Landgesuchen, die die israelischen Behörden zwischen etwa 1990 und 2015 ablehnten; am 6. August 2015 erklärte die von Vorilhon übermittelte Botschaft den Schutz Israels durch die Elohim für entzogen; spätere Vorschläge betrafen Gebiete der Palästinensischen Autonomiebehörde und andere Orte"
-comparative_eschatology = "Vom Korpus im Sinne einer Ähnlichkeit verglichen mit dem jüdischen Maschiach, der christlichen Parusie, dem islamischen Mahdi und der Wiederkehr Isas, dem buddhistischen Maitreya, dem hinduistischen Kalki, dem zoroastrischen Saoshyant, dem daoistischen Li Hong und dem weiteren kulturübergreifenden Muster eschatologischer Rettergestalten"
-chronological_placement = "Der Rahmen verortet die Große Rückkehr im Zeitalter des Wassermanns, mit der Gegenwart (frühes 21. Jahrhundert n. Chr.) als Übergangsphase; der Zeitpunkt gilt als abhängig von den Vorbedingungen, nicht als festes Datum"
-primary_sources = "Vorilhon, *Le Livre qui dit la vérité* (1974); *Les extra-terrestres m'ont emmené sur leur planète* (1976); die Sammlung der Botschaften, insbesondere die Botschaft vom 13. Dezember 1997; das umfassendere Publikationsverzeichnis der Raëlianischen Bewegung"
-framework_significance = "Das abschließende Ereignis des Rahmens des Korpus; der Moment, auf den das Projekt der Elohim auf der Erde ausgerichtet ist; die Eröffnung des Goldenen Zeitalters"
+rows = [
+    ["type", "Erwartete offizielle Ankunft der Elohim auf der Erde; das eschatologische Schlussereignis des Rahmens"],
+    ["designation_origin", "Ausdrücklich benannt in der „Botschaft der Elohim“ vom 13. Dezember 1997, überliefert in *Intelligent Design: Messages from the Designers*"],
+    ["preconditions", "(1) Der aufrichtige Wunsch der Menschheit nach der Ankunft; (2) der Nachweis von Einigung und Weisheit, um fortgeschrittenes Wissen verantwortungsvoll zu empfangen; (3) der Bau der Botschaft („Dritter Tempel“) auf neutralem Gebiet; (4) eine Sicherheitsgarantie seitens der menschlichen Streitkräfte"],
+    ["knowledge_transfer", "Etwa 25.000 Jahre wissenschaftlichen Wissens, entsprechend dem Abstand zwischen der heutigen technologischen Leistungsfähigkeit der Menschheit und der der Elohim"],
+    ["embassy_location", "Ursprünglich in Israel vorgeschlagen (bevorzugt im Raum Jerusalem), mit sieben förmlichen Landgesuchen, die die israelischen Behörden zwischen etwa 1990 und 2015 ablehnten; am 6. August 2015 erklärte die von Vorilhon übermittelte Botschaft den Schutz Israels durch die Elohim für entzogen; spätere Vorschläge betrafen Gebiete der Palästinensischen Autonomiebehörde und andere Orte"],
+    ["comparative_eschatology", "Vom Korpus im Sinne einer Ähnlichkeit verglichen mit dem jüdischen Maschiach, der christlichen Parusie, dem islamischen Mahdi und der Wiederkehr Isas, dem buddhistischen Maitreya, dem hinduistischen Kalki, dem zoroastrischen Saoshyant, dem daoistischen Li Hong und dem weiteren kulturübergreifenden Muster eschatologischer Rettergestalten"],
+    ["chronological_placement", "Der Rahmen verortet die Große Rückkehr im Zeitalter des Wassermanns, mit der Gegenwart (frühes 21. Jahrhundert n. Chr.) als Übergangsphase; der Zeitpunkt gilt als abhängig von den Vorbedingungen, nicht als festes Datum"],
+    ["primary_sources", "Vorilhon, *Le Livre qui dit la vérité* (1974); *Les extra-terrestres m'ont emmené sur leur planète* (1976); die Sammlung der Botschaften, insbesondere die Botschaft vom 13. Dezember 1997; das umfassendere Publikationsverzeichnis der Raëlianischen Bewegung"],
+    ["framework_significance", "Das abschließende Ereignis des Rahmens des Korpus; der Moment, auf den das Projekt der Elohim auf der Erde ausgerichtet ist; die Eröffnung des Goldenen Zeitalters"],
+]
 +++
 
 **The Great Return** is the Wheel of Heaven framework's name for the anticipated
 official arrival of the [Elohim](../elohim/) on Earth — the event the Raëlian
 source material is oriented toward, and the moment the corpus reads its
-comparative work as pointing to. {% claim(type="framework", id="woh-claim-0015") %}In the source material the return is not
+comparative work as pointing to. {% <claim type="framework" id="woh-claim-0015"> %}In the source material the return is not
 unconditional. Humanity must want it; must show enough unification and wisdom to
 receive advanced knowledge without misusing it; must build the
 [Embassy](../embassy/) — also called the [Third Temple](../third-temple/) — on
 neutral ground in a country with a mild climate; and must guarantee that the
-Elohim's craft will not be met by military force.{% end %} When those conditions are met,
+Elohim's craft will not be met by military force.{% </claim> %} When those conditions are met,
 the source material promises a transfer of roughly 25,000 years of scientific
 knowledge from the Elohim to the humanity they created.
 

@@ -25,15 +25,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "雷爾派的總括概念；耶和華在 1973 年 12 月接觸期間傳達給沃里隆的七項主要政治—宗教—文化指令"
-principal_source = "《揭示真相之書》（沃里隆，1974），第六章；《外星人帶我到他們的行星》（沃里隆，1975），〈關鍵〉一節；《歡迎外星人》（沃里隆，1979）；彙編於《來自設計者的訊息》（2005）"
-the_seven_commandments = "（1）天才政治——政治治理；（2）人道主義——財產與繼承；（3）世界政府——政治協調；（4）非軍事化——和平；（5）科學作為宗教——宗教文化；（6）心靈感應的培養——認知發展；（7）形上學的澄清——教義與宇宙論"
-source_textual_structure = "1974 年原版第六章：分四節（天才政治、人道主義、世界政府、你的使命），其中〈你的使命〉將雷爾派的機構任務與結構性誡命分開闡述；七項的列舉是後來忠於更廣泛語料的彙整"
-mosaic_decalogue_parallel = "與白羊座時代的摩西十誡（出埃及記 20:1-17；申命記 5:6-21）成對，作為水瓶座時代的後繼表述；兩者皆由耶和華傳達；轉變在於從個人倫理的禁令（「不可」）轉向集體文明的建設（「你們要發展」）"
-distinguished_from = "摩西十誡（白羊座時代的成對表述）；雷爾派使命（1974 年〈你的使命〉一節中另行闡述的機構任務）；大使館（特定的建築要求）；啟示（門檻時刻）；黃金時代（全面實施所要帶來的生活形式）"
-parallel_traditions = "摩西十誡；聖潔法典與申命記法典；登山寶訓；伊斯蘭五功；佛教八正道與五戒；印度教的人生四目標；儒家五倫；柏拉圖的 *Republic* 與 *Laws*；烏托邦傳統（摩爾、培根、康帕內拉）；啟蒙運動、社會主義與民主的綱領；《世界人權宣言》（1948）；聯合國永續發展目標（2015）"
-status_in_framework = "匯集七項水瓶座時代綱領要素的基礎總括概念；對語料的末世論與宇宙論架構具有承重作用"
-contingent_implementation = "並非立即的制度變革，而是歷經數個世紀逐步邁向的方向；全球規模的長期社會—政治—文化重組"
+rows = [
+    ["type", "雷爾派的總括概念；耶和華在 1973 年 12 月接觸期間傳達給沃里隆的七項主要政治—宗教—文化指令"],
+    ["principal_source", "《揭示真相之書》（沃里隆，1974），第六章；《外星人帶我到他們的行星》（沃里隆，1975），〈關鍵〉一節；《歡迎外星人》（沃里隆，1979）；彙編於《來自設計者的訊息》（2005）"],
+    ["the_seven_commandments", "（1）天才政治——政治治理；（2）人道主義——財產與繼承；（3）世界政府——政治協調；（4）非軍事化——和平；（5）科學作為宗教——宗教文化；（6）心靈感應的培養——認知發展；（7）形上學的澄清——教義與宇宙論"],
+    ["source_textual_structure", "1974 年原版第六章：分四節（天才政治、人道主義、世界政府、你的使命），其中〈你的使命〉將雷爾派的機構任務與結構性誡命分開闡述；七項的列舉是後來忠於更廣泛語料的彙整"],
+    ["mosaic_decalogue_parallel", "與白羊座時代的摩西十誡（出埃及記 20:1-17；申命記 5:6-21）成對，作為水瓶座時代的後繼表述；兩者皆由耶和華傳達；轉變在於從個人倫理的禁令（「不可」）轉向集體文明的建設（「你們要發展」）"],
+    ["distinguished_from", "摩西十誡（白羊座時代的成對表述）；雷爾派使命（1974 年〈你的使命〉一節中另行闡述的機構任務）；大使館（特定的建築要求）；啟示（門檻時刻）；黃金時代（全面實施所要帶來的生活形式）"],
+    ["parallel_traditions", "摩西十誡；聖潔法典與申命記法典；登山寶訓；伊斯蘭五功；佛教八正道與五戒；印度教的人生四目標；儒家五倫；柏拉圖的 *Republic* 與 *Laws*；烏托邦傳統（摩爾、培根、康帕內拉）；啟蒙運動、社會主義與民主的綱領；《世界人權宣言》（1948）；聯合國永續發展目標（2015）"],
+    ["status_in_framework", "匯集七項水瓶座時代綱領要素的基礎總括概念；對語料的末世論與宇宙論架構具有承重作用"],
+    ["contingent_implementation", "並非立即的制度變革，而是歷經數個世紀逐步邁向的方向；全球規模的長期社會—政治—文化重組"],
+]
 +++
 
 **The New Commandments** are, in the Wheel of Heaven framework, the seven
@@ -60,10 +62,10 @@ proposals. Each names a dimension of the same Aquarian-age reorganization, and
 each has, or will have, its own dedicated entry; the summaries below give only
 enough to place them.
 
-**1. [Geniocracy](../geniocracy/) — governance.** {% claim(type="framework", id="woh-claim-0032") %}A "selective democracy" that
+**1. [Geniocracy](../geniocracy/) — governance.** {% <claim type="framework" id="woh-claim-0032"> %}A "selective democracy" that
 ties political eligibility to measured intelligence: voting for those at least
 ten percent above the population average, eligibility for office for those at
-least fifty percent above.{% end %} The source argues the case through the
+least fifty percent above.{% </claim> %} The source argues the case through the
 cells-of-the-body metaphor — the foot does not vote on what the hand should
 lift — and through the example of Copernicus, condemned by a majority that
 lacked the knowledge to judge him.
@@ -191,9 +193,9 @@ socio-political-cultural core of a larger Aquarian-age plan that also includes
 the Mission and [Embassy](../embassy/) (the institutional task
 set apart in 1974), the [Apocalypse](../apocalypse/) as the threshold the age
 must navigate, and the [Golden Age](../golden-age/) as the form of life that
-full implementation is meant to produce. {% claim(type="framework", id="woh-claim-0033") %}The related doctrines of
+full implementation is meant to produce. {% <claim type="framework" id="woh-claim-0033"> %}The related doctrines of
 [Paradism](../paradism/) and [Cyberparadism](../cyberparadism/) work out the
-post-scarcity, post-money end-state toward which Humanitarianism points.{% end %}
+post-scarcity, post-money end-state toward which Humanitarianism points.{% </claim> %}
 
 ## Comparative and critical perspectives
 

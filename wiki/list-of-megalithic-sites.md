@@ -28,14 +28,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Reference catalogue of megalithic archaeological sites"
-scope = "Pre-Pottery Neolithic through pre-Columbian eras; primary focus on sites with substantial framework relevance"
-criteria_for_inclusion = "Substantial use of large stone blocks (megaliths); evidence of advanced construction technique; documented archaeoastronomical alignments; cultural prominence; or framework relevance for the corpus's interpretive work"
-date_ranges_represented = "From c. 9600 BCE (Göbekli Tepe and Pre-Pottery Neolithic complex) to c. 1600 CE (late pre-Columbian Andean and Mesoamerican)"
-catalogue_columns = "Site name; location; conventional dating; construction features; archaeoastronomy where applicable; framework reading"
-mainstream_archaeology_position = "Sites are products of human civilisations using documented construction techniques appropriate to their periods; framework readings of extreme antiquity or extraterrestrial-assistance are not endorsed by mainstream archaeology"
-framework_position = "Per-site registration at each thesis's own grade, with mainstream archaeology's accounts carried in full; no site, alignment or redating is evidence for the framework"
-caveat = "Coverage is selective rather than exhaustive; dating and construction-feature claims follow mainstream archaeological consensus where one exists, with contested or alternative claims explicitly flagged"
+rows = [
+    ["type", "Reference catalogue of megalithic archaeological sites"],
+    ["scope", "Pre-Pottery Neolithic through pre-Columbian eras; primary focus on sites with substantial framework relevance"],
+    ["criteria_for_inclusion", "Substantial use of large stone blocks (megaliths); evidence of advanced construction technique; documented archaeoastronomical alignments; cultural prominence; or framework relevance for the corpus's interpretive work"],
+    ["date_ranges_represented", "From c. 9600 BCE (Göbekli Tepe and Pre-Pottery Neolithic complex) to c. 1600 CE (late pre-Columbian Andean and Mesoamerican)"],
+    ["catalogue_columns", "Site name; location; conventional dating; construction features; archaeoastronomy where applicable; framework reading"],
+    ["mainstream_archaeology_position", "Sites are products of human civilisations using documented construction techniques appropriate to their periods; framework readings of extreme antiquity or extraterrestrial-assistance are not endorsed by mainstream archaeology"],
+    ["framework_position", "Per-site registration at each thesis's own grade, with mainstream archaeology's accounts carried in full; no site, alignment or redating is evidence for the framework"],
+    ["caveat", "Coverage is selective rather than exhaustive; dating and construction-feature claims follow mainstream archaeological consensus where one exists, with contested or alternative claims explicitly flagged"],
+]
 +++
 
 This entry catalogues megalithic sites of the ancient world — large stone structures whose construction features, dating, or astronomical alignments make them objects of substantial archaeological interest and, in many cases, objects of the Wheel of Heaven framework's interpretive engagement. *Megalith* derives from the Greek *megas* "great" + *lithos* "stone," and is used in archaeology to designate any structure incorporating large stone blocks as principal construction elements. The conventional archaeological literature treats the megalithic phenomenon as a feature of the Neolithic and Bronze Age periods (c. 9600 BCE through c. 1500 BCE in different regional contexts), with later megalithic traditions (Andean, Mesoamerican, sub-Saharan African) extending in some cases into the second millennium CE. The catalogue's scope encompasses this full range.
@@ -44,7 +46,7 @@ The corpus's interest in the catalogue is bifocal. At the level of mainstream ar
 
 The catalogue is paired with the [Ancient builders](../ancient-builders/) entry, which addresses the specific question of who built the various sites, and with the broader [Archaeoastronomy](../archaeoastronomy/) entry which addresses the systematic astronomical-alignment features of the relevant sites. The present catalogue addresses the sites themselves; the dedicated entries on each site develop the specific interpretive work at site-level depth where that work exists in the corpus.
 
-The reading on which the framework's interest depends is contested. Mainstream archaeology does not accept the framework's broader interpretive synthesis — does not accept that the megalithic record preserves operational evidence of non-terrestrial assistance, does not accept the extreme-antiquity dating claims of several sites in the alternative-archaeology tradition, and does not generally accept the broader ancient-astronaut interpretive frame. The catalogue handles this disagreement transparently. {% claim(type="inferred", id="woh-claim-0058") %}The conventional dating and the conventional archaeological account of each site are presented as the empirical baseline; the framework's adopted reading is registered separately.{% end %} Where the corpus's reading aligns with mainstream archaeology and merely contributes a different interpretive layer, no archaeological divergence is involved. Where the corpus adopts a non-mainstream dating or construction-feature claim, the divergence is explicitly flagged so that readers can assess the framework's contribution against the scholarly consensus.
+The reading on which the framework's interest depends is contested. Mainstream archaeology does not accept the framework's broader interpretive synthesis — does not accept that the megalithic record preserves operational evidence of non-terrestrial assistance, does not accept the extreme-antiquity dating claims of several sites in the alternative-archaeology tradition, and does not generally accept the broader ancient-astronaut interpretive frame. The catalogue handles this disagreement transparently. {% <claim type="inferred" id="woh-claim-0058"> %}The conventional dating and the conventional archaeological account of each site are presented as the empirical baseline; the framework's adopted reading is registered separately.{% </claim> %} Where the corpus's reading aligns with mainstream archaeology and merely contributes a different interpretive layer, no archaeological divergence is involved. Where the corpus adopts a non-mainstream dating or construction-feature claim, the divergence is explicitly flagged so that readers can assess the framework's contribution against the scholarly consensus.
 
 ## Methodology
 

@@ -25,29 +25,31 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Acontecimiento narrativo; el ataque del Consejo, a finales de la Era de Tauro, contra un movimiento humano organizado de venganza en las Ciudades de la Llanura"
-chronology = "Final de la Era de Tauro (situado convencionalmente hacia 2.000–1.800 a. e. c. según la cronología abrahámica); unos 2.500–3.000 años después de la intervención de Babel; durante la vida de Abraham"
-location = "Las Ciudades de la Llanura —Sodoma (סְדֹם), Gomorra (עֲמֹרָה) y las ciudades adicionales de Admá, Zeboim y Zoar—, en el valle bajo del Jordán, en el sur del Levante; el emplazamiento principal corresponde a la actual cuenca del mar Muerto"
-participants_council_side = "El Consejo de los Eternos del planeta de origen, que vigilaba la situación mediante observación a distancia; dos exploradores del Consejo (los «dos ángeles» de Génesis 19:1) enviados para verificar la amenaza; el personal del Consejo que llevó a cabo el ataque"
-participants_human_side = "La población de Sodoma y Gomorra: descendientes de la élite científica dispersada tras Babel que habían vuelto a reunir conocimientos durante la larga calma; Lot y su familia inmediata (el sobrino de Abraham, juzgado ajeno al movimiento y digno de ser preservado)"
-abraham_role = "Testigo e intercesor; la conversación de Mamré (Génesis 18) conserva su negociación sobre el umbral de justos; cuando no pudo alcanzarse ese umbral se autorizó el ataque, y su sobrino Lot fue evacuado de antemano"
-purpose_of_the_rebellion = "Venganza organizada: un plan dirigido por humanos para revertir por la fuerza la política de contención del Consejo, a partir de conocimientos científicos rescatados y reacumulados durante la larga calma entre Babel y Sodoma"
-council_intervention = "(1) reconocimiento por dos exploradores provistos de equipo personal (el «arma atómica de bolsillo» de la fuente); (2) evacuación de la pequeña población digna de ser preservada (Lot y su familia); (3) un ataque atómico dirigido contra las Ciudades de la Llanura; (4) la transformación geológica de la cuenca del mar Muerto"
-physical_signature = "La cuenca del mar Muerto: un lago terminal hipersalino a unos 430 metros bajo el nivel del mar, unas diez veces más salado que el agua de mar, sin vida acuática normal; predominio del cloruro de magnesio; concentraciones anómalas de metales pesados; salinas estériles en los alrededores"
-operational_consequence = "La reducción del linaje del Edén a «un estado muy primitivo» por la pérdida de su clase instruida; el paso de la fase de recuperación posterior a Babel a la recaída posterior a Sodoma; la inversión del simbolismo de la Serpiente de positivo a negativo, que alimentó la posterior confusión entre Diablo, Lucifer y Serpiente"
-distinguished_from = "La intervención de Babel (una propuesta de paz anterior dispersada, no una rebelión sofocada); el Gran Diluvio (un ataque muy anterior, a escala planetaria); el relato más amplio de la Teomaquia (dentro del cual Sodoma es una fase de finales de la Era de Tauro); la lectura convencional del «pecado de Sodoma» (el marco lee una rebelión político-militar, no una desviación sexual)"
-status_in_source_material = "Documentado; el pasaje principal de Yahvé figura en la sección «Sodoma y Gomorra» de *El libro que dice la verdad*"
-principal_text = "*El libro que dice la verdad* (1974), sección «Sodoma y Gomorra» (el pasaje principal de Yahvé); *timeline.epub*, capítulo de la Era de Tauro, secciones VI («Los dos exploradores, el ataque y el mar Muerto») y VII («El olvido y la transformación de la Serpiente»)"
+rows = [
+    ["type", "Acontecimiento narrativo; el ataque del Consejo, a finales de la Era de Tauro, contra un movimiento humano organizado de venganza en las Ciudades de la Llanura"],
+    ["chronology", "Final de la Era de Tauro (situado convencionalmente hacia 2.000–1.800 a. e. c. según la cronología abrahámica); unos 2.500–3.000 años después de la intervención de Babel; durante la vida de Abraham"],
+    ["location", "Las Ciudades de la Llanura —Sodoma (סְדֹם), Gomorra (עֲמֹרָה) y las ciudades adicionales de Admá, Zeboim y Zoar—, en el valle bajo del Jordán, en el sur del Levante; el emplazamiento principal corresponde a la actual cuenca del mar Muerto"],
+    ["participants_council_side", "El Consejo de los Eternos del planeta de origen, que vigilaba la situación mediante observación a distancia; dos exploradores del Consejo (los «dos ángeles» de Génesis 19:1) enviados para verificar la amenaza; el personal del Consejo que llevó a cabo el ataque"],
+    ["participants_human_side", "La población de Sodoma y Gomorra: descendientes de la élite científica dispersada tras Babel que habían vuelto a reunir conocimientos durante la larga calma; Lot y su familia inmediata (el sobrino de Abraham, juzgado ajeno al movimiento y digno de ser preservado)"],
+    ["abraham_role", "Testigo e intercesor; la conversación de Mamré (Génesis 18) conserva su negociación sobre el umbral de justos; cuando no pudo alcanzarse ese umbral se autorizó el ataque, y su sobrino Lot fue evacuado de antemano"],
+    ["purpose_of_the_rebellion", "Venganza organizada: un plan dirigido por humanos para revertir por la fuerza la política de contención del Consejo, a partir de conocimientos científicos rescatados y reacumulados durante la larga calma entre Babel y Sodoma"],
+    ["council_intervention", "(1) reconocimiento por dos exploradores provistos de equipo personal (el «arma atómica de bolsillo» de la fuente); (2) evacuación de la pequeña población digna de ser preservada (Lot y su familia); (3) un ataque atómico dirigido contra las Ciudades de la Llanura; (4) la transformación geológica de la cuenca del mar Muerto"],
+    ["physical_signature", "La cuenca del mar Muerto: un lago terminal hipersalino a unos 430 metros bajo el nivel del mar, unas diez veces más salado que el agua de mar, sin vida acuática normal; predominio del cloruro de magnesio; concentraciones anómalas de metales pesados; salinas estériles en los alrededores"],
+    ["operational_consequence", "La reducción del linaje del Edén a «un estado muy primitivo» por la pérdida de su clase instruida; el paso de la fase de recuperación posterior a Babel a la recaída posterior a Sodoma; la inversión del simbolismo de la Serpiente de positivo a negativo, que alimentó la posterior confusión entre Diablo, Lucifer y Serpiente"],
+    ["distinguished_from", "La intervención de Babel (una propuesta de paz anterior dispersada, no una rebelión sofocada); el Gran Diluvio (un ataque muy anterior, a escala planetaria); el relato más amplio de la Teomaquia (dentro del cual Sodoma es una fase de finales de la Era de Tauro); la lectura convencional del «pecado de Sodoma» (el marco lee una rebelión político-militar, no una desviación sexual)"],
+    ["status_in_source_material", "Documentado; el pasaje principal de Yahvé figura en la sección «Sodoma y Gomorra» de *El libro que dice la verdad*"],
+    ["principal_text", "*El libro que dice la verdad* (1974), sección «Sodoma y Gomorra» (el pasaje principal de Yahvé); *timeline.epub*, capítulo de la Era de Tauro, secciones VI («Los dos exploradores, el ataque y el mar Muerto») y VII («El olvido y la transformación de la Serpiente»)"],
+]
 +++
 
 **Sodom and Gomorrah** (Hebrew: סְדֹם וַעֲמֹרָה, *Sedom va-Amorah*) is the
 destruction of the Cities of the Plain recorded in [Genesis](../genesis/) 18–19.
-{% claim(type="framework", id="woh-claim-0062") %}In the Wheel of Heaven framework it is read as a targeted strike by the
+{% <claim type="framework" id="woh-claim-0062"> %}In the Wheel of Heaven framework it is read as a targeted strike by the
 home-world [Council of the Eternals](../council-of-the-eternals/) against an
 organized human vengeance movement: the descendants of the [Babel](../babel/)-era
 scientific elite, who had regathered forbidden knowledge at the Cities of the
 Plain and were preparing an expedition against the creators who had earlier tried
-to destroy them.{% end %} Structurally the event echoes the [Great Flood](../great-flood/)
+to destroy them.{% </claim> %} Structurally the event echoes the [Great Flood](../great-flood/)
 but on a tactical scale — a localized strike on a single rebel centre rather than
 a planetary reset — with [Abraham](../abraham/) interceding beforehand and his
 nephew Lot extracted before the blow fell. On this reading the "two angels" of

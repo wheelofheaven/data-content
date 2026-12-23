@@ -156,12 +156,14 @@ id = "deadly-voyager"
 note = "Synthèse savante accessible de Powell sur les indices relatifs à l'hypothèse de l'impact du Dryas récent accumulés depuis 2007."
 
 [extra.infobox]
-type = "Catégorie populaire et d'archéologie alternative désignant une civilisation perdue supposée derrière les grands monuments de pierre antiques ; le corpus l'aborde de manière sélective plutôt que d'en adopter le cadrage"
-principal_alternative_archaeology_claims = "Les grands monuments mégalithiques (Gizeh, Baalbek, Sacsayhuamán, Puma Punku, les moaï de l'île de Pâques, les temples de Malte et d'autres) sont trop sophistiqués pour les cultures auxquelles on les attribue habituellement ; une civilisation avancée perdue — atlante, lémurienne, antédiluvienne, la Race des bâtisseurs, selon les versions — en serait l'auteur"
-corpus_position = "Les monuments visibles ont été bâtis par les civilisations humaines auxquelles on les attribue, selon des méthodes que l'archéologie expérimentale a en grande partie reconstituées ; le cadrage fort d'une « race des Anciens bâtisseurs » est la lecture culturellement dépréciative à la manière de von Däniken que le corpus rejette"
-corpus_engaged_phenomena = "Les bases de haute montagne (andines, himalayennes, grecques) et sous-marines des créateurs exilés décrites dans la source Vorilhon ; la construction monumentale postdiluvienne comme véritable accomplissement humain ; les indices de Göbekli Tepe d'une construction monumentale bien antérieure à l'agriculture ; la diffusion interculturelle de la construction mégalithique"
-distinguished_from = "Le cadrage fort d'une « race des Anciens bâtisseurs » (non adopté) ; la tradition de l'Atlantide (abordée comme un sujet distinct) ; l'Hypothèse des anciens astronautes au sens large (dont les thèses sur les Bâtisseurs ne forment qu'un sous-ensemble)"
-status_in_framework = "Abordé de manière sélective : le contenu sur les bases des créateurs exilés relève du canon ; le cadrage de la « race des Bâtisseurs » est une tradition voisine dont le corpus se distingue ; les données humaines de la construction sont reprises au niveau descriptif de la recherche dominante"
+rows = [
+    ["type", "Catégorie populaire et d'archéologie alternative désignant une civilisation perdue supposée derrière les grands monuments de pierre antiques ; le corpus l'aborde de manière sélective plutôt que d'en adopter le cadrage"],
+    ["principal_alternative_archaeology_claims", "Les grands monuments mégalithiques (Gizeh, Baalbek, Sacsayhuamán, Puma Punku, les moaï de l'île de Pâques, les temples de Malte et d'autres) sont trop sophistiqués pour les cultures auxquelles on les attribue habituellement ; une civilisation avancée perdue — atlante, lémurienne, antédiluvienne, la Race des bâtisseurs, selon les versions — en serait l'auteur"],
+    ["corpus_position", "Les monuments visibles ont été bâtis par les civilisations humaines auxquelles on les attribue, selon des méthodes que l'archéologie expérimentale a en grande partie reconstituées ; le cadrage fort d'une « race des Anciens bâtisseurs » est la lecture culturellement dépréciative à la manière de von Däniken que le corpus rejette"],
+    ["corpus_engaged_phenomena", "Les bases de haute montagne (andines, himalayennes, grecques) et sous-marines des créateurs exilés décrites dans la source Vorilhon ; la construction monumentale postdiluvienne comme véritable accomplissement humain ; les indices de Göbekli Tepe d'une construction monumentale bien antérieure à l'agriculture ; la diffusion interculturelle de la construction mégalithique"],
+    ["distinguished_from", "Le cadrage fort d'une « race des Anciens bâtisseurs » (non adopté) ; la tradition de l'Atlantide (abordée comme un sujet distinct) ; l'Hypothèse des anciens astronautes au sens large (dont les thèses sur les Bâtisseurs ne forment qu'un sous-ensemble)"],
+    ["status_in_framework", "Abordé de manière sélective : le contenu sur les bases des créateurs exilés relève du canon ; le cadrage de la « race des Bâtisseurs » est une tradition voisine dont le corpus se distingue ; les données humaines de la construction sont reprises au niveau descriptif de la recherche dominante"],
+]
 +++
 
 Les **Anciens bâtisseurs** désignent, dans l'usage populaire et celui de
@@ -187,7 +189,7 @@ expérimentale ont en grande partie reconstituées — et il traite la thèse fo
 selon laquelle ces civilisations n'auraient pas pu bâtir leurs propres monuments,
 comme la lecture culturellement dépréciative contre laquelle il s'est déjà
 positionné dans l'entrée
-[Hypothèse des anciens astronautes](../ancient-astronaut-hypothesis/).{{ footnote(id="1") }}
+[Hypothèse des anciens astronautes](../ancient-astronaut-hypothesis/).{{ <footnote id="1" /> }}
 Ce que le cadre aborde est plus restreint : les bases des créateurs exilés
 décrites dans le matériau source sur les [Élohim](../elohim/), et la question de
 savoir si un savoir autrefois enseigné par ces créateurs transparaît encore dans
@@ -245,12 +247,12 @@ civilisations (Himalaya, Pérou, etc.) et également au fond des mers.
 Progressivement les bases des hautes montagnes furent abandonnées pour faire
 place à des bases sous-marines, moins accessibles aux hommes. Les créateurs
 bannis du début se cachaient sous les
-océans. »*{{ cite(id="the-book-which-tells-the-truth", text="[1]", title="Vorilhon (Raël), Le Livre qui dit la vérité (1974)") }}
+océans. »*{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="Vorilhon (Raël), Le Livre qui dit la vérité (1974)" /> }}
 Il s'agissait de sites opérationnels — laboratoires, logements, communications,
 énergie — et non de monuments destinés à être
-vus,{{ cite(id="extraterrestrials-took-me-to-their-planet", text="[2]", title="Vorilhon (Raël), Les Extra-terrestres m'ont emmené sur leur planète (1976)") }}
+vus,{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Vorilhon (Raël), Les Extra-terrestres m'ont emmené sur leur planète (1976)" /> }}
 et le cadre ne les identifie pas aux mégalithes
-visibles.{{ footnote(id="2") }}
+visibles.{{ <footnote id="2" /> }}
 
 **La faction bannie et la mer.** Les créateurs « bannis du début » qui
 « se cachaient sous les océans » sont, dans la géographie du canon, la
@@ -263,7 +265,7 @@ Serpent, et non ceux de Satan, qui sont restés près de la Terre et ont continu
 d'enseigner. La mémoire interculturelle des serpents, des dragons et des
 monstres marins — et les anomalies immergées que collectionne la tradition
 alternative, les structures débattues au large de Yonaguni, de Bimini et dans le
-golfe de Cambay{{ cite(id="underworld-hancock", text="[3]", title="Hancock, Underworld (2002)") }} —,
+golfe de Cambay{{ <cite id="underworld-hancock" text="[3]" title="Hancock, Underworld (2002)" /> }} —,
 le cadre les lit tout au plus comme une mémoire populaire de cette dissimulation
 (développée dans les entrées [Théomachie](../theomachy/) et Serpent). Il ne
 revendique aucun site immergé particulier comme base.
@@ -296,7 +298,7 @@ les bâtisseurs ont élevé des enceintes mégalithiques sculptées vers 9500 av
 notre ère, avant l'agriculture et bien avant le déluge de
 l'[Ère des Gémeaux](../../timeline/age-of-gemini/) que le corpus situe vers
 6 690 avant notre
-ère.{{ cite(id="gobekli-tepe-schmidt", text="[4]", title="Schmidt, Göbekli Tepe (2012)") }}{{ cite(id="dietrich-gobekli-antiquity-2012", text="[5]", title="Dietrich et al., Antiquity (2012)") }}{{ footnote(id="6") }}
+ère.{{ <cite id="gobekli-tepe-schmidt" text="[4]" title="Schmidt, Göbekli Tepe (2012)" /> }}{{ <cite id="dietrich-gobekli-antiquity-2012" text="[5]" title="Dietrich et al., Antiquity (2012)" /> }}{{ <footnote id="6" /> }}
 
 **Le motif interculturel.** Que la construction monumentale apparaisse, de façon
 apparemment indépendante, dans presque toutes les grandes civilisations — les
@@ -321,7 +323,7 @@ Là où les choses restent ouvertes, le cadre le dit. L'ampleur d'un éventuel
 développement antédiluvien est incertaine ; les indices du Dryas récent et
 Göbekli Tepe désignent tous deux des populations préagricoles plus capables que
 ne l'admettaient autrefois les manuels, sans pour autant donner raison à une
-Atlantide.{{ cite(id="firestone-pnas-2007", text="[6]", title="Firestone et al., PNAS (2007)") }}{{ cite(id="deadly-voyager", text="[7]", title="Powell, Deadly Voyager (2020)") }}{{ footnote(id="4") }}
+Atlantide.{{ <cite id="firestone-pnas-2007" text="[6]" title="Firestone et al., PNAS (2007)" /> }}{{ <cite id="deadly-voyager" text="[7]" title="Powell, Deadly Voyager (2020)" /> }}{{ <footnote id="4" /> }}
 Quelques traits particuliers — le transport des trilithes de Baalbek, les joints
 les plus serrés de Puma Punku — ne sont pas encore entièrement expliqués, et le
 corpus accepte de les laisser comme des questions ouvertes plutôt que de les
@@ -341,23 +343,23 @@ el-Ghurab a fait apparaître les bâtisseurs eux-mêmes : une agglomération qui
 logeait des milliers d'ouvriers organisés, approvisionnés et rémunérés — non des
 esclaves —, avec les boulangeries, les brasseries et les parcs à bestiaux
 nécessaires pour les
-nourrir.{{ cite(id="giza-and-the-pyramids", text="[8]", title="Lehner & Hawass, Giza and the Pyramids (2017)") }}{{ cite(id="the-complete-pyramids", text="[9]", title="Lehner, The Complete Pyramids (1997)") }}
+nourrir.{{ <cite id="giza-and-the-pyramids" text="[8]" title="Lehner & Hawass, Giza and the Pyramids (2017)" /> }}{{ <cite id="the-complete-pyramids" text="[9]" title="Lehner, The Complete Pyramids (1997)" /> }}
 Les papyrus du Ouadi el-Jarf, découverts en 2013, comprennent le carnet de bord
 du chef d'équipe Merer, qui consignait le transport par bateau du calcaire de
 Toura à travers le Nil pour le parement de la Grande Pyramide — un récit
-contemporain de l'opération, de la main même de l'équipe.{{ cite(id="journal-de-merer-tallet", text="[10]", title="Tallet, Le Journal de Merer (2017)") }}
+contemporain de l'opération, de la main même de l'équipe.{{ <cite id="journal-de-merer-tallet" text="[10]" title="Tallet, Le Journal de Merer (2017)" /> }}
 À Stonehenge, la géochimie a rattaché les grands sarsens à West Woods, à quelque
 25 km, et localisé les carrières des pierres bleues dans les collines de Preseli,
 ce qui laisse ouverte la question de la méthode de transport — non celle de la
-provenance.{{ cite(id="nash-sarsen-megaliths-2020", text="[11]", title="Nash et al., Science Advances (2020)") }}{{ cite(id="stonehenge-parker-pearson", text="[12]", title="Parker Pearson, Stonehenge (2012)") }}{{ cite(id="hengeworld", text="[13]", title="Pitts, Hengeworld (2000)") }}
+provenance.{{ <cite id="nash-sarsen-megaliths-2020" text="[11]" title="Nash et al., Science Advances (2020)" /> }}{{ <cite id="stonehenge-parker-pearson" text="[12]" title="Parker Pearson, Stonehenge (2012)" /> }}{{ <cite id="hengeworld" text="[13]" title="Pitts, Hengeworld (2000)" /> }}
 Dans les Andes, Jean-Pierre Protzen a reproduit sur place la maçonnerie
 polygonale inca par dressage au percuteur de pierre et par essais d'ajustement
 patients, avec les outils dont disposaient réellement les
-Incas.{{ cite(id="inca-architecture-ollantaytambo", text="[14]", title="Protzen, Inca Architecture and Construction at Ollantaytambo (1993)") }}
+Incas.{{ <cite id="inca-architecture-ollantaytambo" text="[14]" title="Protzen, Inca Architecture and Construction at Ollantaytambo (1993)" /> }}
 Sur l'île de Pâques, Terry Hunt et Carl Lipo ont « fait marcher » debout une
 réplique de moaï avec trois équipes et des cordes, conformément au récit des
 insulaires eux-mêmes selon lequel les statues
-marchaient.{{ cite(id="statues-that-walked", text="[15]", title="Hunt & Lipo, The Statues That Walked (2011)") }}
+marchaient.{{ <cite id="statues-that-walked" text="[15]" title="Hunt & Lipo, The Statues That Walked (2011)" /> }}
 Les temples de Malte, les tombes à couloir et les pyramides de l'Ancien Empire
 cèdent tous à la même combinaison de données de carrière, de reproduction
 expérimentale et de pur travail coordonné.
@@ -375,41 +377,41 @@ de cette tradition, défend dans *L'Empreinte des dieux*, *Magicians of the Gods
 et *America Before* l'existence d'une civilisation avancée détruite à la fin de
 la dernière période glaciaire et dont le souvenir aurait été conservé par ses
 héritiers de l'âge du
-Bronze ;{{ cite(id="fingerprints-of-the-gods", text="[16]", title="Hancock, L'Empreinte des dieux (1995)") }}{{ cite(id="magicians-of-the-gods", text="[17]", title="Hancock, Magicians of the Gods (2015)") }}{{ cite(id="america-before", text="[18]", title="Hancock, America Before (2019)") }}
+Bronze ;{{ <cite id="fingerprints-of-the-gods" text="[16]" title="Hancock, L'Empreinte des dieux (1995)" /> }}{{ <cite id="magicians-of-the-gods" text="[17]" title="Hancock, Magicians of the Gods (2015)" /> }}{{ <cite id="america-before" text="[18]" title="Hancock, America Before (2019)" /> }}
 il travaille dans le cadre d'une civilisation *humaine* perdue plutôt que d'une
 civilisation extraterrestre. Robert Schoch a défendu la thèse d'un Sphinx plus
 ancien pour des raisons
-géologiques,{{ cite(id="voices-of-the-rocks", text="[19]", title="Schoch, Voices of the Rocks (1999)") }}{{ footnote(id="3") }}
+géologiques,{{ <cite id="voices-of-the-rocks" text="[19]" title="Schoch, Voices of the Rocks (1999)" /> }}{{ <footnote id="3" /> }}
 [John Anthony West](/wiki/john-anthony-west/) a lu l'Égypte comme une science sacrée
-codée,{{ cite(id="serpent-in-the-sky", text="[20]", title="West, Serpent in the Sky (1993)") }}
+codée,{{ <cite id="serpent-in-the-sky" text="[20]" title="West, Serpent in the Sky (1993)" /> }}
 et Christopher Dunn a vu dans le granit de l'Ancien Empire des traces d'usinage
 et d'outils
-électriques.{{ cite(id="giza-power-plant", text="[21]", title="Dunn, The Giza Power Plant (1998)") }}
+électriques.{{ <cite id="giza-power-plant" text="[21]" title="Dunn, The Giza Power Plant (1998)" /> }}
 Les civilisations perdues nommées appartiennent à la même tradition :
 l'Atlantide de Platon, ravivée par Ignatius Donnelly en 1882 et développée à
 travers les lectures en transe d'Edgar Cayce et les travaux de
-Hancock,{{ cite(id="vidal-naquet-atlantis-story", text="[22]", title="Vidal-Naquet, L'Atlantide. Petite histoire d'un mythe platonicien (2005)") }}{{ cite(id="atlantis-antediluvian-world", text="[23]", title="Donnelly, Atlantis: The Antediluvian World (1882)") }}{{ cite(id="edgar-cayce-on-atlantis", text="[24]", title="Cayce, Edgar Cayce on Atlantis (1968)") }}
+Hancock,{{ <cite id="vidal-naquet-atlantis-story" text="[22]" title="Vidal-Naquet, L'Atlantide. Petite histoire d'un mythe platonicien (2005)" /> }}{{ <cite id="atlantis-antediluvian-world" text="[23]" title="Donnelly, Atlantis: The Antediluvian World (1882)" /> }}{{ <cite id="edgar-cayce-on-atlantis" text="[24]" title="Cayce, Edgar Cayce on Atlantis (1968)" /> }}
 et son pendant pacifique, « Mu » ou la
-Lémurie.{{ cite(id="lost-continent-of-mu", text="[25]", title="Churchward, The Lost Continent of Mu (1926)") }}
+Lémurie.{{ <cite id="lost-continent-of-mu" text="[25]" title="Churchward, The Lost Continent of Mu (1926)" /> }}
 Le corpus aborde l'Atlantide comme une véritable tradition interprétative sans en
-adopter les éléments accumulés, et n'adopte en rien Mu.{{ footnote(id="5") }}
+adopter les éléments accumulés, et n'adopte en rien Mu.{{ <footnote id="5" /> }}
 
 L'archéologie et l'égyptologie dominantes ont répondu à cet ensemble de travaux
 sur des bases constantes — des données choisies de manière sélective, des
 datations qui se heurtent à l'archéologie environnante, des contrôles omis — et
-{% claim(type="inferred", id="woh-claim-0058") %}le corpus, pour sa part,
+{% <claim type="inferred" id="woh-claim-0058"> %}le corpus, pour sa part,
 refuse de s'appuyer sur ces points faibles : sa chronologie provient de la source
 raëlienne et de la lecture précessionnelle du mythe (voir [Précession](../precession/) et
 [Mythologie comparée](../comparative-mythology/)), et non de la corrélation
-d'Orion ou de la redatation du Sphinx.{% end %} Il existe aussi une raison de rejeter le
+d'Orion ou de la redatation du Sphinx.{% </claim> %} Il existe aussi une raison de rejeter le
 cadrage fort qui n'est pas seulement archéologique. Dans ses formes anciennes,
 l'affirmation selon laquelle tel ou tel peuple « n'aurait pas pu » bâtir ses
 propres monuments véhiculait des présupposés racistes explicites sur ceux qui
 étaient capables de grandeur dans la pierre — une filiation qui passe par
 *Présence des extraterrestres* d'Erich von
-Däniken{{ cite(id="chariots-of-the-gods", text="[26]", title="Von Däniken, Présence des extraterrestres (1968)") }}
+Däniken{{ <cite id="chariots-of-the-gods" text="[26]" title="Von Däniken, Présence des extraterrestres (1968)" /> }}
 et, sur un autre registre, par la reconstruction des Anunnaki de Zecharia
-Sitchin.{{ cite(id="the-12th-planet", text="[27]", title="Sitchin, La Douzième Planète (1976)") }}
+Sitchin.{{ <cite id="the-12th-planet" text="[27]" title="Sitchin, La Douzième Planète (1976)" /> }}
 Le corpus rejette cet héritage par principe autant que sur la base des données.
 Les Égyptiens ont bâti les pyramides ; les Incas ont bâti Sacsayhuamán ; les
 Rapa Nui ont élevé les moaï ; les Maltais du Néolithique ont bâti leurs temples.

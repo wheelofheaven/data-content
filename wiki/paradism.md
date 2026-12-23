@@ -24,22 +24,24 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Socio-economic concept; principal New Commandments program-component articulating a post-scarcity, post-money society through advanced automation"
-principal_source = "*Extra-Terrestrials Took Me to Their Planet* (Vorilhon, 1975), 'Welcoming the Extra-Terrestrials' material, 'Society and Government' subsection; consolidated *Message from the Designers* (2005), 'Paradise on Earth' section; further corpus treatment in the Age of Aquarius timeline chapter and the Golden Age material"
-core_corpus_articulation = "Post-scarcity, fully-automated, post-money society in the image of the Elohim home planet; advanced automation and AI systems substituting for human menial labor; humans liberated to fulfillment, creation, intellectual exploration"
-principal_mechanism = "Advanced automation (biological robots, AI systems, robotic infrastructure) performing all menial labor; abundance-distribution replacing scarcity-allocation; a post-money society eliminating monetary exchange"
-post_capitalism_post_communism_framing = "Paradism as third-way alternative; capitalism rejected (enslaves to money, benefits few); communism rejected (places equality above liberty); Paradism preserves liberty and differentiation while eliminating material scarcity"
-transitional_vs_realized = "Transitional Paradism preserves differentiated reward for differentiated contribution; fully-realized Paradism (fully-automated future) eliminates money entirely"
-new_commandments_integration = "Principal Aquarian-age program-component integrated with Geniocracy, Humanitarianism, Cyberparadism, World Government, Demilitarization, Science as Religion, Telepathic Cultivation, Metaphysical Clarifications"
-organizational_engagement = "Paradism movement (paradism.org) — a spin-off advocacy body promoting the doctrine, distinct from and parallel to the Movement for Worldwide Geniocracy"
-contemporary_parallels = "Post-scarcity economics (Frase, Reich); Fully Automated Luxury Communism (Bastani); Universal Basic Income; transhumanism (Bostrom, Kurzweil); technological singularity discourse; utopian-socialist tradition (Morris, Bellamy); Star Trek Federation post-money society"
-status_in_framework = "Principal Aquarian-age program-component; the operational form of the Golden Age's post-scarcity content; a third-way alternative to twentieth-century economic systems"
+rows = [
+    ["type", "Socio-economic concept; principal New Commandments program-component articulating a post-scarcity, post-money society through advanced automation"],
+    ["principal_source", "*Extra-Terrestrials Took Me to Their Planet* (Vorilhon, 1975), 'Welcoming the Extra-Terrestrials' material, 'Society and Government' subsection; consolidated *Message from the Designers* (2005), 'Paradise on Earth' section; further corpus treatment in the Age of Aquarius timeline chapter and the Golden Age material"],
+    ["core_corpus_articulation", "Post-scarcity, fully-automated, post-money society in the image of the Elohim home planet; advanced automation and AI systems substituting for human menial labor; humans liberated to fulfillment, creation, intellectual exploration"],
+    ["principal_mechanism", "Advanced automation (biological robots, AI systems, robotic infrastructure) performing all menial labor; abundance-distribution replacing scarcity-allocation; a post-money society eliminating monetary exchange"],
+    ["post_capitalism_post_communism_framing", "Paradism as third-way alternative; capitalism rejected (enslaves to money, benefits few); communism rejected (places equality above liberty); Paradism preserves liberty and differentiation while eliminating material scarcity"],
+    ["transitional_vs_realized", "Transitional Paradism preserves differentiated reward for differentiated contribution; fully-realized Paradism (fully-automated future) eliminates money entirely"],
+    ["new_commandments_integration", "Principal Aquarian-age program-component integrated with Geniocracy, Humanitarianism, Cyberparadism, World Government, Demilitarization, Science as Religion, Telepathic Cultivation, Metaphysical Clarifications"],
+    ["organizational_engagement", "Paradism movement (paradism.org) — a spin-off advocacy body promoting the doctrine, distinct from and parallel to the Movement for Worldwide Geniocracy"],
+    ["contemporary_parallels", "Post-scarcity economics (Frase, Reich); Fully Automated Luxury Communism (Bastani); Universal Basic Income; transhumanism (Bostrom, Kurzweil); technological singularity discourse; utopian-socialist tradition (Morris, Bellamy); Star Trek Federation post-money society"],
+    ["status_in_framework", "Principal Aquarian-age program-component; the operational form of the Golden Age's post-scarcity content; a third-way alternative to twentieth-century economic systems"],
+]
 +++
 
-{% claim(type="framework", id="woh-claim-0033") %}**Paradism** is the Raëlian doctrine of a post-scarcity, fully automated, moneyless
+{% <claim type="framework" id="woh-claim-0033"> %}**Paradism** is the Raëlian doctrine of a post-scarcity, fully automated, moneyless
 society — a civilisation in which machines perform all necessary work, material
 scarcity is abolished, and people are freed from wage-labour to think, create, and
-fulfil themselves.{% end %} In the Wheel of Heaven framework it is read as the socio-economic
+fulfil themselves.{% </claim> %} In the Wheel of Heaven framework it is read as the socio-economic
 shape of the [Golden Age](../golden-age/): the form Aquarian-age society takes once
 automation is carried through to its conclusion, modelled on the world of the
 [Elohim](../elohim/), whose home planet the canon describes as already organised
@@ -227,8 +229,8 @@ commons and Marc Andreessen's *Techno-Optimist Manifesto* (2023). Its finding is
 of position. Andreessen promises abundance with wages, prices and accumulation kept
 in place, and rejects a basic income outright, while the canon treats abundance as
 the end of all three
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=96) %}ETTMTTP 3:96{% end %},
-{% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=98) %}3:98{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={96}> %}ETTMTTP 3:96{% </libref> %},
+{% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={98}> %}3:98{% </libref> %}).
 On that reading the venture capitalist is the conservative in the family, and the
 1970s text is the radical.
 

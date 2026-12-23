@@ -25,17 +25,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "将银河系中可被探测到的、能够通讯的地外文明数量表示为七个因子之乘积的概率公式"
-formulated_by = "弗兰克·德雷克（1930–2022）；1961 年 11 月 1 日于西弗吉尼亚州格林班克的美国国家射电天文台，为首届 SETI 会议（「海豚团」会议）而提出"
-equation = "N = R* \u00d7 fp \u00d7 ne \u00d7 fl \u00d7 fi \u00d7 fc \u00d7 L"
-parameters = "R*（恒星形成速率）；fp（拥有行星的恒星比例）；ne（每个拥有行星的恒星系中宜居行星的数量）；fl（宜居行星中发展出生命的比例）；fi（发展出智慧的比例）；fc（发展出可探测通信的比例）；L（通信文明的存续时间）"
-principal_purpose = "一份组织 SETI 计划所须面对之问题的议程；「量化我们无知的一种方式」（德雷克）——主要并非计算工具"
-parameter_constraint_status = "自 1995 年系外行星革命以来，天文学各项（R*、fp、ne）已得到较好的约束；生物学与文明各项（fl、fi、fc、L）仍有争议"
-principal_reformulations = "萨拉·西格的生物特征方程（2013）；弗兰克—沙利文的考古学重构（2016）；桑德伯格—德雷克斯勒—奥德的不确定性分析（2018）"
-principal_framing_question = "费米悖论（1950）：如果该方程的乐观取值意味着银河系中遍布文明，为何我们一个也没有观测到？"
-corpus_position = "本框架视该方程为可靠的科学，但认为它所引出的费米悖论已经解决——雷尔派源材料所报告的与耶洛因的接触确立了 N 大于一，而非留待估算"
-distinguished_from = "更广的 SETI 计划（该方程是其一部分）；费米悖论（该方程的乐观取值所引出的问题）；西格方程（聚焦生物特征，2013）；弗兰克—沙利文考古学方程（针对过去而非现存的文明，2016）"
-status_in_framework = "Substantive contemporary scientific formulation engaged within corpus framework's broader astrobiology engagement; principal resolution to Fermi Paradox articulated through alliance-contact framework"
+rows = [
+    ["type", "将银河系中可被探测到的、能够通讯的地外文明数量表示为七个因子之乘积的概率公式"],
+    ["formulated_by", "弗兰克·德雷克（1930–2022）；1961 年 11 月 1 日于西弗吉尼亚州格林班克的美国国家射电天文台，为首届 SETI 会议（「海豚团」会议）而提出"],
+    ["equation", "N = R* \u00d7 fp \u00d7 ne \u00d7 fl \u00d7 fi \u00d7 fc \u00d7 L"],
+    ["parameters", "R*（恒星形成速率）；fp（拥有行星的恒星比例）；ne（每个拥有行星的恒星系中宜居行星的数量）；fl（宜居行星中发展出生命的比例）；fi（发展出智慧的比例）；fc（发展出可探测通信的比例）；L（通信文明的存续时间）"],
+    ["principal_purpose", "一份组织 SETI 计划所须面对之问题的议程；「量化我们无知的一种方式」（德雷克）——主要并非计算工具"],
+    ["parameter_constraint_status", "自 1995 年系外行星革命以来，天文学各项（R*、fp、ne）已得到较好的约束；生物学与文明各项（fl、fi、fc、L）仍有争议"],
+    ["principal_reformulations", "萨拉·西格的生物特征方程（2013）；弗兰克—沙利文的考古学重构（2016）；桑德伯格—德雷克斯勒—奥德的不确定性分析（2018）"],
+    ["principal_framing_question", "费米悖论（1950）：如果该方程的乐观取值意味着银河系中遍布文明，为何我们一个也没有观测到？"],
+    ["corpus_position", "本框架视该方程为可靠的科学，但认为它所引出的费米悖论已经解决——雷尔派源材料所报告的与耶洛因的接触确立了 N 大于一，而非留待估算"],
+    ["distinguished_from", "更广的 SETI 计划（该方程是其一部分）；费米悖论（该方程的乐观取值所引出的问题）；西格方程（聚焦生物特征，2013）；弗兰克—沙利文考古学方程（针对过去而非现存的文明，2016）"],
+    ["status_in_framework", "Substantive contemporary scientific formulation engaged within corpus framework's broader astrobiology engagement; principal resolution to Fermi Paradox articulated through alliance-contact framework"],
+]
 +++
 
 **The Drake equation** is a formula for estimating the number of communicative
@@ -177,10 +179,10 @@ remained on Earth in continuing relationship with humanity — stayed close to t
 human population and the home world supervised from a distance. On this reading
 the galaxy is not empty; it is discreet.
 
-The equation keeps its value even so. {% claim(type="inferred", id="woh-claim-0067") %}Its four unconstrained terms —
+The equation keeps its value even so. {% <claim type="inferred" id="woh-claim-0067"> %}Its four unconstrained terms —
 f<sub>l</sub>, f<sub>i</sub>, f<sub>c</sub>, and L — describe the *general*
 galactic population, and about that broader census the framework claims no
-special knowledge.{% end %} The Elohim are one known civilization, not a survey of the
+special knowledge.{% </claim> %} The Elohim are one known civilization, not a survey of the
 Milky Way (the corpus reading of the wider field of civilizations is developed in
 [Cosmic Competition](../cosmic-competition/)). The framework resolves Earth's own
 case without pretending to have solved the equation for everyone else's.

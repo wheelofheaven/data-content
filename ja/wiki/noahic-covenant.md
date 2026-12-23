@@ -27,18 +27,20 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "洪水後の政治的・宗教的な出来事。追放された創造者たちのルシファーの派閥と、ノアに率いられた生き残りの人間たちとのあいだの同盟の創設"
-hebrew_term = "בְּרִית(brit、「契約、同盟、協定」)"
-biblical_location = "創世記8:20–9:17(主要な物語)。その後の言及はイザヤ書24:5、イザヤ書54:9、エレミヤ書33:20–26、ホセア書6:7"
-biblical_dating = "Cancer-Gemini boundary aftermath in corpus chronology (immediately following c. 6,690 BCE flood event); mainstream biblical chronology generally treats Genesis 9 as Priestly (P) source composition c. 6th century BCE"
-principal_source = "*The Book Which Tells the Truth*(ヴォリロン、1974年)、「The Truth」の章。*Message from the Designers*(2005年)に統合。コーパスでの主要な取り組みは双子座の時代の章"
-core_corpus_articulation = "追放された創造者たちのルシファーの派閥と、ノアに率いられた生き残りの人間たちとのあいだの私的な取り決め。同盟の創設であり、母星の評議会とは区別される。評議会が関与していなかったことは、後にバベルで評議会が驚いたことに示されている"
-covenant_parties = "追放された創造者たち(ルシファーの派閥、上位の当事者)。ノアとその家族(エデン系統の生存者、下位の当事者)"
-covenant_terms = "追放された創造者たち:今後いかなる人類の滅亡にも関与しないこと。人間の科学的進歩の正当性を認めること。人間:感謝、生産的な再建、捧げ物による儀礼的な承認"
-covenant_sign = "虹(ヘブライ語 קֶשֶׁת keshet、虹と武器としての弓という二重の意味)。地に向けて用いられた弓が、置かれた武器のしるしとして今は雲の中に掛けられている"
-seven_noahide_laws = "後のユダヤ教ラビによる定式化(タルムード、サンヘドリン56a–60a):偶像崇拝、冒涜、殺人、性的不品行、窃盗、生きた動物の肉を食べることの禁止。加えて、裁判所を設けるという積極的な義務"
-distinguished_from = "母星の評議会(契約の当事者ではない)。その後の聖書の諸契約(アブラハム、モーセ、ダビデ、新しい契約 ― 順を追った展開)。主流のキリスト教の契約神学(契約を、創造者と人間の私的な取り決めではなく、唯一の神的当事者との合意として扱う)"
-status_in_framework = "洪水後の基礎となる出来事。その後のすべての同盟の活動を構造づける系列を創始した、原初の契約"
+rows = [
+    ["type", "洪水後の政治的・宗教的な出来事。追放された創造者たちのルシファーの派閥と、ノアに率いられた生き残りの人間たちとのあいだの同盟の創設"],
+    ["hebrew_term", "בְּרִית(brit、「契約、同盟、協定」)"],
+    ["biblical_location", "創世記8:20–9:17(主要な物語)。その後の言及はイザヤ書24:5、イザヤ書54:9、エレミヤ書33:20–26、ホセア書6:7"],
+    ["biblical_dating", "Cancer-Gemini boundary aftermath in corpus chronology (immediately following c. 6,690 BCE flood event); mainstream biblical chronology generally treats Genesis 9 as Priestly (P) source composition c. 6th century BCE"],
+    ["principal_source", "*The Book Which Tells the Truth*(ヴォリロン、1974年)、「The Truth」の章。*Message from the Designers*(2005年)に統合。コーパスでの主要な取り組みは双子座の時代の章"],
+    ["core_corpus_articulation", "追放された創造者たちのルシファーの派閥と、ノアに率いられた生き残りの人間たちとのあいだの私的な取り決め。同盟の創設であり、母星の評議会とは区別される。評議会が関与していなかったことは、後にバベルで評議会が驚いたことに示されている"],
+    ["covenant_parties", "追放された創造者たち(ルシファーの派閥、上位の当事者)。ノアとその家族(エデン系統の生存者、下位の当事者)"],
+    ["covenant_terms", "追放された創造者たち:今後いかなる人類の滅亡にも関与しないこと。人間の科学的進歩の正当性を認めること。人間:感謝、生産的な再建、捧げ物による儀礼的な承認"],
+    ["covenant_sign", "虹(ヘブライ語 קֶשֶׁת keshet、虹と武器としての弓という二重の意味)。地に向けて用いられた弓が、置かれた武器のしるしとして今は雲の中に掛けられている"],
+    ["seven_noahide_laws", "後のユダヤ教ラビによる定式化(タルムード、サンヘドリン56a–60a):偶像崇拝、冒涜、殺人、性的不品行、窃盗、生きた動物の肉を食べることの禁止。加えて、裁判所を設けるという積極的な義務"],
+    ["distinguished_from", "母星の評議会(契約の当事者ではない)。その後の聖書の諸契約(アブラハム、モーセ、ダビデ、新しい契約 ― 順を追った展開)。主流のキリスト教の契約神学(契約を、創造者と人間の私的な取り決めではなく、唯一の神的当事者との合意として扱う)"],
+    ["status_in_framework", "洪水後の基礎となる出来事。その後のすべての同盟の活動を構造づける系列を創始した、原初の契約"],
+]
 +++
 
 **The Noahic Covenant** is the post-flood agreement recorded in Genesis
@@ -111,9 +113,9 @@ Council together. The creators who preserved Noah were the exiled Lucifer
 faction — the dissenting minority who had carried out the [Eden](../eden/)
 disclosure and been exiled for it, the same faction the serpent of Genesis 3
 stands for. They are not to be confused with [Satan](../satan/), who led the
-home-world abolitionists arguing that the human experiment should be ended; {% claim(type="framework", id="woh-claim-0010") %}the
+home-world abolitionists arguing that the human experiment should be ended; {% <claim type="framework" id="woh-claim-0010"> %}the
 flood was the abolitionist program carried out, and the ark was mounted against
-it.{% end %} Noah's family were the operational partners in that rescue, and the
+it.{% </claim> %} Noah's family were the operational partners in that rescue, and the
 covenant records their joint position now that the waters had gone down.
 
 The home-world Council is conspicuously absent from the scene. The text reports
@@ -125,9 +127,9 @@ the Council learns by observation, centuries on. The covenant, in short, is
 local — struck on the ground between the exiled creators and the survivors, not
 ratified from the home world.
 
-**The founding of the Alliance.** {% claim(type="speculative", id="woh-claim-0045") %}This is the moment [the Alliance](../the-alliance/)
+**The founding of the Alliance.** {% <claim type="speculative" id="woh-claim-0045"> %}This is the moment [the Alliance](../the-alliance/)
 comes into being: a cross-civilizational partnership with the exiled creators as
-senior partner and Noah's line as junior partner.{% end %} Its terms are mutual. The
+senior partner and Noah's line as junior partner.{% </claim> %} Its terms are mutual. The
 creators commit to take no part in any future destruction of humanity — a
 commitment that means something precisely because they have just refused to do
 so — and they acknowledge the legitimacy of human scientific progress,

@@ -25,14 +25,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Grundlegendes Kapitel von *The Book Which Tells the Truth* (1974); der Name des Rahmens für die wiedergewonnene historische Wirklichkeit, die in mystifizierter Form über die religiösen Traditionen hinweg bewahrt ist"
-principal_source_anchor = "*Le Livre qui dit la vérité* (*Das Buch, das die Wahrheit sagt*, 1974), Kapitel ‚Die Wahrheit‘ – Vorilhons grundlegender Quelltext"
-framework_definition = "Die zugrunde liegende historische Wirklichkeit – die Elohim, ihre Arbeit auf der Erde über die präzessionalen Zeitalter hinweg und die Kontaktmomente, die die religiösen Traditionen verzeichnen –, bewahrt, aber mystifiziert, und wiedergewinnbar durch etymologisches und rationales Lesen der Quelltexte"
-methodological_framework = "Vorilhons Etymologie als „Wissenschaft der Wahrheit“ (Wiedergewinnung der ursprünglichen Bedeutung des religiösen Vokabulars); Jean Sendys vier Bedingungen für das Lesen der Hebräischen Bibel (die Bibel kennen; die Möglichkeiten und Grenzen der Raumfahrt kennen; den aktuellen Stand von Biologie / Vorgeschichte / Geschichte / Evolution beherrschen; die „Erklärung durch das Unerklärliche“ ablehnen)"
-distinguished_from = "Philosophische Wahrheitstheorien (Korrespondenz-, Kohärenz-, pragmatistische, deflationäre Theorie), die untersuchen, was Wahrheit ist; hier bezeichnet „die Wahrheit“ einen bestimmten historischen Gehalt, keine erkenntnistheoretische Kategorie. Ebenfalls unterschieden von populären Rahmungen einer „Wahrheitsbewegung“ und von neuer Offenbarung – der Rahmen versteht sich als Wiederherstellung."
-self_positioning = "Wiederherstellung statt neuer Offenbarung – das Zusammensetzen dessen, was die Traditionen bewahrt haben, nicht der Empfang neuer Inhalte"
-status_in_framework = "Grundlegend; der Quelltext-Kern des Raëlismus und die Darstellung des Korpus dessen, was er wiedergewinnt"
-principal_corpus_treatment = "*Le Livre qui dit la vérité* (Vorilhon, 1974); Jean Sendys *Ces dieux qui firent le ciel et la terre* (1969) und *L'ère du Verseau* (1970) für die Methode"
+rows = [
+    ["type", "Grundlegendes Kapitel von *The Book Which Tells the Truth* (1974); der Name des Rahmens für die wiedergewonnene historische Wirklichkeit, die in mystifizierter Form über die religiösen Traditionen hinweg bewahrt ist"],
+    ["principal_source_anchor", "*Le Livre qui dit la vérité* (*Das Buch, das die Wahrheit sagt*, 1974), Kapitel ‚Die Wahrheit‘ – Vorilhons grundlegender Quelltext"],
+    ["framework_definition", "Die zugrunde liegende historische Wirklichkeit – die Elohim, ihre Arbeit auf der Erde über die präzessionalen Zeitalter hinweg und die Kontaktmomente, die die religiösen Traditionen verzeichnen –, bewahrt, aber mystifiziert, und wiedergewinnbar durch etymologisches und rationales Lesen der Quelltexte"],
+    ["methodological_framework", "Vorilhons Etymologie als „Wissenschaft der Wahrheit“ (Wiedergewinnung der ursprünglichen Bedeutung des religiösen Vokabulars); Jean Sendys vier Bedingungen für das Lesen der Hebräischen Bibel (die Bibel kennen; die Möglichkeiten und Grenzen der Raumfahrt kennen; den aktuellen Stand von Biologie / Vorgeschichte / Geschichte / Evolution beherrschen; die „Erklärung durch das Unerklärliche“ ablehnen)"],
+    ["distinguished_from", "Philosophische Wahrheitstheorien (Korrespondenz-, Kohärenz-, pragmatistische, deflationäre Theorie), die untersuchen, was Wahrheit ist; hier bezeichnet „die Wahrheit“ einen bestimmten historischen Gehalt, keine erkenntnistheoretische Kategorie. Ebenfalls unterschieden von populären Rahmungen einer „Wahrheitsbewegung“ und von neuer Offenbarung – der Rahmen versteht sich als Wiederherstellung."],
+    ["self_positioning", "Wiederherstellung statt neuer Offenbarung – das Zusammensetzen dessen, was die Traditionen bewahrt haben, nicht der Empfang neuer Inhalte"],
+    ["status_in_framework", "Grundlegend; der Quelltext-Kern des Raëlismus und die Darstellung des Korpus dessen, was er wiedergewinnt"],
+    ["principal_corpus_treatment", "*Le Livre qui dit la vérité* (Vorilhon, 1974); Jean Sendys *Ces dieux qui firent le ciel et la terre* (1969) und *L'ère du Verseau* (1970) für die Methode"],
+]
 +++
 
 **The Truth** (French *la Vérité*; Hebrew אֱמֶת, *emet*) is the opening chapter
@@ -72,9 +74,9 @@ without turning it back into myth.
 Its through-line is that the Bible is a human record of contact, garbled by the
 limits of the people who preserved it. The plural noun *Elohim*, conventionally
 rendered "God," is read as a genuine plural — a group, "those who came from the
-sky" — rather than a single deity. {% claim(type="framework", id="woh-claim-0039") %}The Genesis creation days become a compressed
+sky" — rather than a single deity. {% <claim type="framework" id="woh-claim-0039"> %}The Genesis creation days become a compressed
 account of deliberate biological work: a team synthesising plants, animals, and
-finally humanity "in their own image," in laboratories, on a young Earth.{% end %} Adam
+finally humanity "in their own image," in laboratories, on a young Earth.{% </claim> %} Adam
 and Eve are the first successful human results. The tree of knowledge is the
 scientific understanding the creators debated sharing; the Serpent is the faction
 that shared it. The expulsion from the garden is the creators withdrawing the new

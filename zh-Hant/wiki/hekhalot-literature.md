@@ -27,13 +27,15 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "古典時代晚期／中世紀早期猶太神祕主義文本的文集（前卡巴拉時期）"
-literal_meaning = "希伯來文 הֵיכָלוֹת（*hekhalot*），為 הֵיכָל（*hekhal*）的複數形，意為 '宮殿' 或 '殿堂' — 上升歷程中的七重天上宮殿"
-also_called = "梅爾卡瓦（戰車）神祕主義，得名於以西結的寶座異象（*ma'aseh merkavah*，'戰車之工'）"
-principal_works = "*Hekhalot Rabbati*（'大宮殿'）、*Hekhalot Zutarti*（'小宮殿'）、*Ma'aseh Merkavah*、*Merkavah Rabbah*、*3 Enoch*（希伯來文《以諾書》）；*Shi'ur Qomah* 嵌於此文集之中"
-practitioner = "*yored merkavah*（'下降至戰車者'），憑藉頌歌、天使之名與封印穿越諸宮殿而上升"
-dating = "有爭議：撰作／編纂約在公元 3 至 8 世紀之間（Scholem 主張較早，Schäfer 主張較晚且屬高昂時期的巴比倫）"
-key_figure = "天使梅塔特隆 — '臨在之君'、天上的書記，以及（在《3 Enoch》中）變容的先祖以諾"
+rows = [
+    ["type", "古典時代晚期／中世紀早期猶太神祕主義文本的文集（前卡巴拉時期）"],
+    ["literal_meaning", "希伯來文 הֵיכָלוֹת（*hekhalot*），為 הֵיכָל（*hekhal*）的複數形，意為 '宮殿' 或 '殿堂' — 上升歷程中的七重天上宮殿"],
+    ["also_called", "梅爾卡瓦（戰車）神祕主義，得名於以西結的寶座異象（*ma'aseh merkavah*，'戰車之工'）"],
+    ["principal_works", "*Hekhalot Rabbati*（'大宮殿'）、*Hekhalot Zutarti*（'小宮殿'）、*Ma'aseh Merkavah*、*Merkavah Rabbah*、*3 Enoch*（希伯來文《以諾書》）；*Shi'ur Qomah* 嵌於此文集之中"],
+    ["practitioner", "*yored merkavah*（'下降至戰車者'），憑藉頌歌、天使之名與封印穿越諸宮殿而上升"],
+    ["dating", "有爭議：撰作／編纂約在公元 3 至 8 世紀之間（Scholem 主張較早，Schäfer 主張較晚且屬高昂時期的巴比倫）"],
+    ["key_figure", "天使梅塔特隆 — '臨在之君'、天上的書記，以及（在《3 Enoch》中）變容的先祖以諾"],
+]
 +++
 
 The **Hekhalot literature** (Hebrew הֵיכָלוֹת, *hekhalot*, "palaces" or "halls") is the corpus of late-antique Jewish mystical writings that describes the ascent of the initiate through **seven concentric heavenly palaces** to the throne-room of God — the מֶרְכָּבָה (*merkavah*), the wheeled chariot-throne the prophet Ezekiel saw by the river Chebar. It is the **pre-Kabbalistic stratum** of Jewish mysticism: older than the [Zohar](../kabbalah/) and the classical [Kabbalah](../kabbalah/) by centuries, and the corpus within which the [**Shi'ur Qomah**](../shiur-qomah/) — the text behind the Raëlian canon's parasang figures — is transmitted.
@@ -66,7 +68,7 @@ The Hekhalot literature is the ancestor of the classical Kabbalah, though schola
 
 ## In the Wheel of Heaven framework
 
-The framework reads the Hekhalot / Merkavah tradition as a **late-antique preservation of structured-plurality content** — the throne surrounded by named angelic powers, the ascent to a governing celestial court — consonant with the corpus's broader [Plurality of Gods](../plurality-of-gods/) reading of the "divine" as an organized civilization of many beings rather than a monad. {% claim(type="inferred", id="woh-claim-0021") %}Its most concrete contribution is the [Shi'ur Qomah](../shiur-qomah/): embedded in this literature, quoted by it, and carried into print through the *Sefer Raziel ha-Mal'akh*, it supplies the two parasang measurements that [Yahweh](../yahweh/) attributes to "the Kabbalah" and that the framework reads as the [Elohim Home Planet](../elohim-home-planet/)'s astronomical distances.{% end %} Correctly locating that passage in the Hekhalot stratum — not in the *Zohar* — is what resolves the canon's apparent category error, since a passage from an esoteric Hebrew corpus genuinely did become a "book" one could procure.
+The framework reads the Hekhalot / Merkavah tradition as a **late-antique preservation of structured-plurality content** — the throne surrounded by named angelic powers, the ascent to a governing celestial court — consonant with the corpus's broader [Plurality of Gods](../plurality-of-gods/) reading of the "divine" as an organized civilization of many beings rather than a monad. {% <claim type="inferred" id="woh-claim-0021"> %}Its most concrete contribution is the [Shi'ur Qomah](../shiur-qomah/): embedded in this literature, quoted by it, and carried into print through the *Sefer Raziel ha-Mal'akh*, it supplies the two parasang measurements that [Yahweh](../yahweh/) attributes to "the Kabbalah" and that the framework reads as the [Elohim Home Planet](../elohim-home-planet/)'s astronomical distances.{% </claim> %} Correctly locating that passage in the Hekhalot stratum — not in the *Zohar* — is what resolves the canon's apparent category error, since a passage from an esoteric Hebrew corpus genuinely did become a "book" one could procure.
 
 The full argument is set out in the Explainer [**The Book Closest to the Truth**](/articles/the-book-closest-to-the-truth/), which reads the embedded text through the [*Shi'ur Qomah* — Wheel of Heaven Translation](/library/shiur-qomah-woh/).
 

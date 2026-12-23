@@ -28,17 +28,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Die wichtigste jüdische mystische und esoterische Tradition; die bedeutendste lebendige westliche esoterische Tradition mit einer ununterbrochenen Text- und Lehrlinie"
-literal_meaning = "Hebräisch קַבָּלָה (*Qabbalah*), „Empfang“ oder „empfangene Überlieferung“, von der Wurzel קבל (*q-b-l*, „empfangen“); die Tradition benennt sich nach ihrer Weitergabeweise – eine Lehre, die über eine Kette weitergereicht und nicht neu erdacht wird"
-principal_textual_corpus = "*Sefer Jezira* (Buch der Schöpfung, spätantik); *Sefer ha-Bahir* (spätes 12. Jh.); *Sohar* (Buch des Glanzes, spätes 13. Jh., Schimon bar Jochai zugeschrieben, verfasst von Moses de León); das lurianische Korpus (16. Jh., über Chaim Vital); das chassidische Korpus (ab dem 18. Jh.)"
-core_cosmological_structure = "*Ein Sof* (der unendliche, unoffenbare Ursprung) emaniert zehn *Sefirot* durch vier Welten (*Aziluth*, *Beriah*, *Jezirah*, *Assiah*); die *Sefirot* sind im *Etz Chaim* (Lebensbaum) auf drei Säulen angeordnet, verbunden durch zweiundzwanzig Pfade"
-the_ten_sefirot = "Keter (Krone), Chochma (Weisheit), Bina (Verstand), Chesed (Gnade), Gevura (Strenge), Tiferet (Schönheit), Nezach (Ewigkeit), Hod (Pracht), Jesod (Fundament), Malchut (Königtum)"
-historical_phases = "Grundlegung (Spätantike, Sefer Jezira); mittelalterliche Entstehung (12.–13. Jh., Provence und Spanien, Bahir und Sohar); lurianische Synthese (16. Jh., Safed); chassidische Entwicklung (ab dem 18. Jh., Osteuropa); moderne akademische und Erneuerungsphasen"
-framework_position = "Die positivste Bewertung, die der Korpus irgendeiner religiösen Tradition gibt: die Kabbala als „das der Wahrheit am nächsten stehende Buch“, ihre Sefirot-Kosmologie gelesen als bewahrte Erinnerung an die strukturierte Vielheit der Elohim"
-chain_of_tradition_claim = "*Schalschelet ha-Kabbala* („die Kette der Überlieferung“) – eine Lehre, empfangen von Mose über Josua, die Ältesten, die Propheten und die Große Versammlung; Kabbalisten verlegen ihr Alter über den Sinai hinaus bis in prähistorische Ursprünge zurück"
-distinguished_from = "Das etablierte rabbinische Judentum (das die Sefirot innerhalb eines strengen Monotheismus hält); christliche Kabbala / Cabala (christliche Aneignung der Renaissance); hermetische Qabalah (moderne westlich-esoterische Aneignung); die weitere jüdische mystische Tradition (die auch nicht-kabbalistische Strömungen umfasst)"
-status_in_source_material = "Belegt; die Passage 'At the Roots of All Religions' in *The Book Which Tells the Truth* ist die maßgebliche Quelle; späteres Material des Korpus erweitert die Lesart der *Sefirot* und der Parasangen-Angaben des *Schi'ur Koma*"
-principal_text_for_framework_engagement = "*The Book Which Tells the Truth* (1974), 'At the Roots of All Religions'; das *Schi'ur Koma* und seine Lesart als Heimatplanet der Elohim (siehe den Artikel 'The Book Closest to the Truth'); Jean Sendy, gestützt auf Alexandre Safrans *La Cabale* (1960)"
+rows = [
+    ["type", "Die wichtigste jüdische mystische und esoterische Tradition; die bedeutendste lebendige westliche esoterische Tradition mit einer ununterbrochenen Text- und Lehrlinie"],
+    ["literal_meaning", "Hebräisch קַבָּלָה (*Qabbalah*), „Empfang“ oder „empfangene Überlieferung“, von der Wurzel קבל (*q-b-l*, „empfangen“); die Tradition benennt sich nach ihrer Weitergabeweise – eine Lehre, die über eine Kette weitergereicht und nicht neu erdacht wird"],
+    ["principal_textual_corpus", "*Sefer Jezira* (Buch der Schöpfung, spätantik); *Sefer ha-Bahir* (spätes 12. Jh.); *Sohar* (Buch des Glanzes, spätes 13. Jh., Schimon bar Jochai zugeschrieben, verfasst von Moses de León); das lurianische Korpus (16. Jh., über Chaim Vital); das chassidische Korpus (ab dem 18. Jh.)"],
+    ["core_cosmological_structure", "*Ein Sof* (der unendliche, unoffenbare Ursprung) emaniert zehn *Sefirot* durch vier Welten (*Aziluth*, *Beriah*, *Jezirah*, *Assiah*); die *Sefirot* sind im *Etz Chaim* (Lebensbaum) auf drei Säulen angeordnet, verbunden durch zweiundzwanzig Pfade"],
+    ["the_ten_sefirot", "Keter (Krone), Chochma (Weisheit), Bina (Verstand), Chesed (Gnade), Gevura (Strenge), Tiferet (Schönheit), Nezach (Ewigkeit), Hod (Pracht), Jesod (Fundament), Malchut (Königtum)"],
+    ["historical_phases", "Grundlegung (Spätantike, Sefer Jezira); mittelalterliche Entstehung (12.–13. Jh., Provence und Spanien, Bahir und Sohar); lurianische Synthese (16. Jh., Safed); chassidische Entwicklung (ab dem 18. Jh., Osteuropa); moderne akademische und Erneuerungsphasen"],
+    ["framework_position", "Die positivste Bewertung, die der Korpus irgendeiner religiösen Tradition gibt: die Kabbala als „das der Wahrheit am nächsten stehende Buch“, ihre Sefirot-Kosmologie gelesen als bewahrte Erinnerung an die strukturierte Vielheit der Elohim"],
+    ["chain_of_tradition_claim", "*Schalschelet ha-Kabbala* („die Kette der Überlieferung“) – eine Lehre, empfangen von Mose über Josua, die Ältesten, die Propheten und die Große Versammlung; Kabbalisten verlegen ihr Alter über den Sinai hinaus bis in prähistorische Ursprünge zurück"],
+    ["distinguished_from", "Das etablierte rabbinische Judentum (das die Sefirot innerhalb eines strengen Monotheismus hält); christliche Kabbala / Cabala (christliche Aneignung der Renaissance); hermetische Qabalah (moderne westlich-esoterische Aneignung); die weitere jüdische mystische Tradition (die auch nicht-kabbalistische Strömungen umfasst)"],
+    ["status_in_source_material", "Belegt; die Passage 'At the Roots of All Religions' in *The Book Which Tells the Truth* ist die maßgebliche Quelle; späteres Material des Korpus erweitert die Lesart der *Sefirot* und der Parasangen-Angaben des *Schi'ur Koma*"],
+    ["principal_text_for_framework_engagement", "*The Book Which Tells the Truth* (1974), 'At the Roots of All Religions'; das *Schi'ur Koma* und seine Lesart als Heimatplanet der Elohim (siehe den Artikel 'The Book Closest to the Truth'); Jean Sendy, gestützt auf Alexandre Safrans *La Cabale* (1960)"],
+]
 +++
 
 **Kabbalah** (Hebrew: קַבָּלָה, *Qabbalah*, "received tradition") is the
@@ -196,10 +198,10 @@ source's praise into a specific claim — that the Kabbalah is "the closest book
 the truth" — and it can be traced to a particular text. In the same passage
 Yahweh cites two figures, the "height of the creator" at 236,000 *parasangs* and
 the "height of his heels" at 30 million, attributing them to "the Song of Songs
-(V)." {% claim(type="inferred", id="woh-claim-0021") %}Those numbers come not from the Zohar or the *sefirot* material at all, but
+(V)." {% <claim type="inferred" id="woh-claim-0021"> %}Those numbers come not from the Zohar or the *sefirot* material at all, but
 from the *Shi'ur Qomah* ("the Measure of the Stature"), a text of the
 pre-Kabbalistic *Hekhalot* literature in which the angel Metatron dictates the
-dimensions of the divine body.{% end %} The figure 236 is generated by *gematria* from
+dimensions of the divine body.{% </claim> %} The figure 236 is generated by *gematria* from
 Psalm 147:5, and the text was carried into print inside the *Sefer Raziel
 ha-Mal'akh* (Amsterdam, 1701) — which is why an esoteric Hebrew corpus could be
 described as a "book" one might obtain a copy of. On the framework's reading the

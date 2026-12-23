@@ -30,22 +30,24 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "跨越多個時代的敘事事件；耶洛因母星議會與地球上「被流放造物者—人類」聯盟之間的政治軍事衝突"
-beginning = "巨蟹座時代晚期（依本文集壓縮的時間線約為公元前 9,300–9,200 年）；路西法在伊甸向亞當與夏娃透露禁忌知識；政治上的定罪與被流放至地球"
-open_military_phase = "雙子座時代晚期（約公元前 6,690 年起）；議會在多個戰場對蛇派系採取軍事行動（軌道戰鬥、地表交戰，或許還有太陽系其他地方）"
-resolution = "金牛座時代初期；談判達成的和解與對最初流放者的赦免；與人類夥伴的聯盟之約延續下去"
-participants_council_side = "耶和華（議會主席）、撒但（母星廢除派領袖）、來自母星的各支議會軍事力量"
-participants_serpentine_side = "路西法（被流放造物者派系領袖）、最初被流放的耶洛因科學家、其後來自母星異議傳統的各方追隨者、人類聯盟夥伴（在洪水後各階段全面參與）"
-casualty_scope = "相當可觀；源典記載此衝突在規模、持續時間與破壞強度上都相當可觀，包括洪水前文明的毀滅，以及洪水後階段的大規模軍事交戰"
-geographical_scope = "多個戰場：在蛇派系設施所在地的地表交戰；議會太空船與蛇派系防禦系統之間的軌道戰鬥；或許還有太陽系其他地點的交戰"
-political_settlement = "僅赦免最初的流放者；並非對更廣的路西法派系運動的全面特赦；混血的拿非利人世系與洪水後的人類族群不在赦免之列；與人類夥伴的立約聯盟並未解除"
-cultural_afterlife = "作為跨文化的神戰模式，保存在全世界幾乎每一個主要神話傳統中；在希伯來聖經中主要透過 *liwyatan*／*nachash*／*tannin* 的詞彙保存"
-distinguished_from = "伊甸驅逐（引發更廣衝突的巨蟹座時代晚期具體事件）；大洪水（在更廣衝突中發生的雙子座時代具體毀滅事件）；巴別塔干預（議會針對洪水後人類技術計畫的具體干預）；所多瑪與蛾摩拉的打擊（年代較晚、性質不同的金牛座時代事件）；更廣的跨文化神戰模式（本文集將其讀作對此單一歷史事件的文化記憶）"
-status_in_source_material = "有大量記載；主要的源典段落既確立了此衝突的具體敘事脈絡，也確立了它與跨文化神戰模式的同一性"
-principal_text = "*揭示真相之書*（1974），〈伊甸〉、〈洪水〉、〈巴別〉及更廣的敘事章節；*timeline.epub* 巨蟹座時代一章（伊甸的揭示）；*timeline.epub* 雙子座時代一章（第 X–XII 節，詳論公開軍事階段、跨文化神戰的匯合與政治和解）；*timeline.epub* 金牛座時代一章（赦免）"
+rows = [
+    ["type", "跨越多個時代的敘事事件；耶洛因母星議會與地球上「被流放造物者—人類」聯盟之間的政治軍事衝突"],
+    ["beginning", "巨蟹座時代晚期（依本文集壓縮的時間線約為公元前 9,300–9,200 年）；路西法在伊甸向亞當與夏娃透露禁忌知識；政治上的定罪與被流放至地球"],
+    ["open_military_phase", "雙子座時代晚期（約公元前 6,690 年起）；議會在多個戰場對蛇派系採取軍事行動（軌道戰鬥、地表交戰，或許還有太陽系其他地方）"],
+    ["resolution", "金牛座時代初期；談判達成的和解與對最初流放者的赦免；與人類夥伴的聯盟之約延續下去"],
+    ["participants_council_side", "耶和華（議會主席）、撒但（母星廢除派領袖）、來自母星的各支議會軍事力量"],
+    ["participants_serpentine_side", "路西法（被流放造物者派系領袖）、最初被流放的耶洛因科學家、其後來自母星異議傳統的各方追隨者、人類聯盟夥伴（在洪水後各階段全面參與）"],
+    ["casualty_scope", "相當可觀；源典記載此衝突在規模、持續時間與破壞強度上都相當可觀，包括洪水前文明的毀滅，以及洪水後階段的大規模軍事交戰"],
+    ["geographical_scope", "多個戰場：在蛇派系設施所在地的地表交戰；議會太空船與蛇派系防禦系統之間的軌道戰鬥；或許還有太陽系其他地點的交戰"],
+    ["political_settlement", "僅赦免最初的流放者；並非對更廣的路西法派系運動的全面特赦；混血的拿非利人世系與洪水後的人類族群不在赦免之列；與人類夥伴的立約聯盟並未解除"],
+    ["cultural_afterlife", "作為跨文化的神戰模式，保存在全世界幾乎每一個主要神話傳統中；在希伯來聖經中主要透過 *liwyatan*／*nachash*／*tannin* 的詞彙保存"],
+    ["distinguished_from", "伊甸驅逐（引發更廣衝突的巨蟹座時代晚期具體事件）；大洪水（在更廣衝突中發生的雙子座時代具體毀滅事件）；巴別塔干預（議會針對洪水後人類技術計畫的具體干預）；所多瑪與蛾摩拉的打擊（年代較晚、性質不同的金牛座時代事件）；更廣的跨文化神戰模式（本文集將其讀作對此單一歷史事件的文化記憶）"],
+    ["status_in_source_material", "有大量記載；主要的源典段落既確立了此衝突的具體敘事脈絡，也確立了它與跨文化神戰模式的同一性"],
+    ["principal_text", "*揭示真相之書*（1974），〈伊甸〉、〈洪水〉、〈巴別〉及更廣的敘事章節；*timeline.epub* 巨蟹座時代一章（伊甸的揭示）；*timeline.epub* 雙子座時代一章（第 X–XII 節，詳論公開軍事階段、跨文化神戰的匯合與政治和解）；*timeline.epub* 金牛座時代一章（赦免）"],
+]
 +++
 
-{% claim(type="framework", id="woh-claim-0008") %}The **Theomachy** is the multi-age narrative event of the political-military conflict between the Elohim home-world Council and the exiled-creator-and-human alliance on Earth.{% end %} The conflict begins with **Lucifer's disclosure of forbidden knowledge to Adam and Eve** in Eden during the late Age of Cancer (c. 9,300-9,200 BCE on the corpus's compressed timeline), develops through the antediluvian period and the events leading to the Great Flood, reaches **open military expression** in the late Age of Gemini (c. 6,690 BCE forward) with substantial military engagement across multiple theaters, and resolves through the **negotiated settlement and pardon of the original exiles** in the early Age of Taurus. The conflict's principal participants are: on the Council side, Yahweh (Council president, moderate), Satan (home-world abolitionist faction leader), and various Council military forces from the home world; on the Serpentine side, Lucifer (the exiled-creator faction leader), the original exiled Eloha scientists, various subsequent adherents from the home-world dissenting tradition, and the human alliance partners with full participation in the post-flood phases.
+{% <claim type="framework" id="woh-claim-0008"> %}The **Theomachy** is the multi-age narrative event of the political-military conflict between the Elohim home-world Council and the exiled-creator-and-human alliance on Earth.{% </claim> %} The conflict begins with **Lucifer's disclosure of forbidden knowledge to Adam and Eve** in Eden during the late Age of Cancer (c. 9,300-9,200 BCE on the corpus's compressed timeline), develops through the antediluvian period and the events leading to the Great Flood, reaches **open military expression** in the late Age of Gemini (c. 6,690 BCE forward) with substantial military engagement across multiple theaters, and resolves through the **negotiated settlement and pardon of the original exiles** in the early Age of Taurus. The conflict's principal participants are: on the Council side, Yahweh (Council president, moderate), Satan (home-world abolitionist faction leader), and various Council military forces from the home world; on the Serpentine side, Lucifer (the exiled-creator faction leader), the original exiled Eloha scientists, various subsequent adherents from the home-world dissenting tradition, and the human alliance partners with full participation in the post-flood phases.
 
 The Wheel of Heaven framework's distinctive analytical contribution is registering this single historical event as the **underlying referent for the cross-cultural mythological pattern** that mainstream scholarship calls **Theomachy** — the battle of the gods. The pattern is preserved in virtually every major mythological tradition worldwide: the Greek Titanomachy and Gigantomachy, the Norse Aesir-Vanir war, the Hindu deva-asura conflicts, the Egyptian Horus-Set conflict, the Mesopotamian Marduk-Tiamat narrative, the Mesoamerican Quetzalcoatl-Tezcatlipoca opposition, the Slavic Perun-Veles conflict, and various other cultural-traditional articulations across virtually every continent and major cultural region. The framework's specific reading: the cross-cultural distribution of the Theomachy motif is not the result of cultural diffusion across continents that were, for most of human history, isolated from one another by the post-flood ocean barriers. It is the result of common memory — preserved by each lineage, in its own terms, from a period before those lineages were geographically separated, when the conflict was a contemporary reality that all of humanity could observe.
 
@@ -144,9 +146,9 @@ Mainstream comparative mythology has produced substantial work on Indo-European 
 
 Various alternative-history scholarly traditions have engaged substantially with Theomachy material as evidence of forgotten historical content.
 
-**Zecharia Sitchin's broader engagement**. {% wiki(slug="zecharia-sitchin") %}**Zecharia Sitchin**{% end %} (1920-2010) produced substantial alternative-history work engaging Mesopotamian and Hebrew material as evidence of extra-terrestrial-civilization presence in human prehistory. Sitchin's specific framework (the "Anunnaki" reading of Mesopotamian texts) is broadly compatible with the corpus's framework at the structural level, while differing in specific details.
+**Zecharia Sitchin's broader engagement**. {% <wiki slug="zecharia-sitchin"> %}**Zecharia Sitchin**{% </wiki> %} (1920-2010) produced substantial alternative-history work engaging Mesopotamian and Hebrew material as evidence of extra-terrestrial-civilization presence in human prehistory. Sitchin's specific framework (the "Anunnaki" reading of Mesopotamian texts) is broadly compatible with the corpus's framework at the structural level, while differing in specific details.
 
-**Erich von Däniken's broader work**. {% wiki(slug="erich-von-daniken") %}**Erich von Däniken**{% end %}'s broader alternative-history scholarship (*Chariots of the Gods?*, 1968, and various subsequent works) engaged substantial cross-cultural mythological material as evidence of extra-terrestrial-civilization presence, with substantial popular-cultural reach despite limited mainstream scholarly acceptance.
+**Erich von Däniken's broader work**. {% <wiki slug="erich-von-daniken"> %}**Erich von Däniken**{% </wiki> %}'s broader alternative-history scholarship (*Chariots of the Gods?*, 1968, and various subsequent works) engaged substantial cross-cultural mythological material as evidence of extra-terrestrial-civilization presence, with substantial popular-cultural reach despite limited mainstream scholarly acceptance.
 
 **The broader alternative-history landscape**. Various other alternative-history scholars (Graham Hancock, Robert Bauval, various others) have engaged substantial cross-cultural mythological material as evidence of forgotten historical content, with various specific framings and varying degrees of mainstream scholarly engagement.
 
@@ -474,9 +476,9 @@ The Wheel of Heaven corpus's Theomachy treatment is positioned within this schol
 
 The cross-cultural distribution of Theomachy traditions across virtually every major mythological tradition is one of the framework's principal comparative-observational findings. The pattern is global, with substantial structural correspondences appearing consistently across geographically and chronologically separated traditions.
 
-{% info(title="Explore the data") %}
+{% <info title="Explore the data"> %}
 The combat-myth parallels surveyed below are cross-referenced in the [Theomachy Cross-References](/datasets/theomachy-crossrefs/) dataset — eight traditions compared by champion, adversary, chaos-form, weapon, and outcome, as downloadable CC0 CSV and JSON.
-{% end %}
+{% </info> %}
 
 ### Greek Titanomachy and Gigantomachy
 

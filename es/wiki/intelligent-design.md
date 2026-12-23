@@ -26,17 +26,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Doctrina filosófica y científica según la cual la complejidad funcional de los sistemas biológicos se explica mejor por un diseño inteligente"
-two_senses = "Sentido amplio: cualquier doctrina del diseño por una inteligencia, con antecedentes que se remontan a la teleología aristotélica y a la tradición escolástica medieval. Sentido estricto: el movimiento intelectual estadounidense concreto, desde c. 1991, asociado al Discovery Institute."
-foundational_modern_text = "Phillip E. Johnson, *Darwin on Trial* (Regnery Gateway, 1991)"
-key_movement_figures = "Phillip E. Johnson (1940–2019); Michael Behe (n. 1952); William Dembski (n. 1960); Stephen C. Meyer (n. 1958); Jonathan Wells (n. 1942); Paul Nelson; Jay Richards; Douglas Axe"
-principal_organisations = "Discovery Institute (Seattle, fundado en 1991); Center for Science and Culture (fundado en 1996, originalmente Center for the Renewal of Science and Culture)"
-foundational_arguments = "Complejidad irreducible (Behe 1996); complejidad especificada / la inferencia de diseño (Dembski 1998); el ajuste fino de las constantes físicas; el origen de la información biológica; la dificultad de la abiogénesis"
-historical_antecedents = "La teleología aristotélica; la tradición escolástica medieval (la quinta vía de Tomás de Aquino); *Natural Theology* de William Paley (1802); la tradición más amplia de la teología natural del siglo XIX"
-foundational_critique = "David Hume, *Dialogues Concerning Natural Religion* (1779); Charles Darwin, *On the Origin of Species* (1859); la tradición más amplia de la biología evolutiva convencional"
-landmark_court_case = "Kitzmiller v. Dover Area School District (M.D. Pa. 2005), juez John E. Jones III; sentencia de 139 páginas que dictaminó que el DI no es ciencia y que enseñarlo en las escuelas públicas viola la Cláusula de Establecimiento"
-relevant_scientific_alternative = "Francis Crick y Leslie E. Orgel, «Directed Panspermia», *Icarus* 19 (1973): 341–346; Crick, *Life Itself* (1981): la propuesta de que la vida en la Tierra pudo haber sido sembrada deliberadamente por una inteligencia extraterrestre, el pariente científico convencional más cercano a la posición del marco"
-framework_position = "La afirmación central del DI (los sistemas biológicos se explican mejor por un diseño inteligente) se reinterpreta así: la complejidad biológica terrestre, en particular la humana, es producto de la ingeniería deliberada de los Elohim, una civilización biológica no terrestre. La posición del corpus está más cerca de la hipótesis de la panspermia dirigida de Crick y Orgel que del movimiento contemporáneo del DI: comparte con el DI la afirmación central del diseño, pero difiere en la identidad del diseñador, en la relación con la biología evolutiva y en el contexto político-religioso."
+rows = [
+    ["type", "Doctrina filosófica y científica según la cual la complejidad funcional de los sistemas biológicos se explica mejor por un diseño inteligente"],
+    ["two_senses", "Sentido amplio: cualquier doctrina del diseño por una inteligencia, con antecedentes que se remontan a la teleología aristotélica y a la tradición escolástica medieval. Sentido estricto: el movimiento intelectual estadounidense concreto, desde c. 1991, asociado al Discovery Institute."],
+    ["foundational_modern_text", "Phillip E. Johnson, *Darwin on Trial* (Regnery Gateway, 1991)"],
+    ["key_movement_figures", "Phillip E. Johnson (1940–2019); Michael Behe (n. 1952); William Dembski (n. 1960); Stephen C. Meyer (n. 1958); Jonathan Wells (n. 1942); Paul Nelson; Jay Richards; Douglas Axe"],
+    ["principal_organisations", "Discovery Institute (Seattle, fundado en 1991); Center for Science and Culture (fundado en 1996, originalmente Center for the Renewal of Science and Culture)"],
+    ["foundational_arguments", "Complejidad irreducible (Behe 1996); complejidad especificada / la inferencia de diseño (Dembski 1998); el ajuste fino de las constantes físicas; el origen de la información biológica; la dificultad de la abiogénesis"],
+    ["historical_antecedents", "La teleología aristotélica; la tradición escolástica medieval (la quinta vía de Tomás de Aquino); *Natural Theology* de William Paley (1802); la tradición más amplia de la teología natural del siglo XIX"],
+    ["foundational_critique", "David Hume, *Dialogues Concerning Natural Religion* (1779); Charles Darwin, *On the Origin of Species* (1859); la tradición más amplia de la biología evolutiva convencional"],
+    ["landmark_court_case", "Kitzmiller v. Dover Area School District (M.D. Pa. 2005), juez John E. Jones III; sentencia de 139 páginas que dictaminó que el DI no es ciencia y que enseñarlo en las escuelas públicas viola la Cláusula de Establecimiento"],
+    ["relevant_scientific_alternative", "Francis Crick y Leslie E. Orgel, «Directed Panspermia», *Icarus* 19 (1973): 341–346; Crick, *Life Itself* (1981): la propuesta de que la vida en la Tierra pudo haber sido sembrada deliberadamente por una inteligencia extraterrestre, el pariente científico convencional más cercano a la posición del marco"],
+    ["framework_position", "La afirmación central del DI (los sistemas biológicos se explican mejor por un diseño inteligente) se reinterpreta así: la complejidad biológica terrestre, en particular la humana, es producto de la ingeniería deliberada de los Elohim, una civilización biológica no terrestre. La posición del corpus está más cerca de la hipótesis de la panspermia dirigida de Crick y Orgel que del movimiento contemporáneo del DI: comparte con el DI la afirmación central del diseño, pero difiere en la identidad del diseñador, en la relación con la biología evolutiva y en el contexto político-religioso."],
+]
 +++
 
 **Intelligent Design** (ID) is, in the broad sense, the claim that the functional
@@ -152,10 +154,10 @@ of intelligence rather than of undirected chemistry — and then parts from the 
 movement on almost everything else.
 
 On the reading developed from the [Raëlian](../raelism/) source material, life on
-Earth did not assemble itself from unguided chemistry. {% claim(type="framework", id="woh-claim-0001") %}It was **designed and
+Earth did not assemble itself from unguided chemistry. {% <claim type="framework" id="woh-claim-0001"> %}It was **designed and
 synthesized** by the [Elohim](../elohim/), an advanced civilization from a world
 outside the solar system, who built terrestrial plants, animals, and finally
-humanity in laboratories and released them into a prepared biosphere.{% end %} The
+humanity in laboratories and released them into a prepared biosphere.{% </claim> %} The
 [Genesis](../genesis/) creation account is read as a compressed record of that
 work — the "days" as ordered phases of engineering, the making of humanity "in
 our image" as the deliberate modeling of a species on its makers — and

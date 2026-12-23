@@ -27,19 +27,21 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "가설적 물리·우주론 법칙; 질량 또는 규모와 시간 경험 사이의 관계를 표현하는 틀 개념"
-basic_premise = "시간의 주관적 경험은 질량과 복잡성에 따라 달라짐; 더 큰 존재는 각각의 주관적 순간을, 더 작은 존재의 주관적 순간보다 훨씬 긴 절대 시간 간격을 포괄하는 것으로 경험함"
-formal_articulation = "절대 시간 단위당 주관적 시간 간격은 질량 또는 규모에 반비례함; 같은 말로, 주관적 시간 단위가 포괄하는 절대 시간 간격은 질량 또는 규모에 비례함"
-domain = "우주론적 조직의 모든 규모로, 원자보다 작은 규모의 존재에서 인간 규모를 거쳐 행성 규모의 존재(행성들, 지구)와 은하 규모와 그 너머에 이름"
-mathematical_status = "코퍼스 안에서 아직 공식적으로 수학화되지 않음; 주로 야훼의 원전 진술과 코퍼스의 해석적 정교화를 통해 표현됨"
-relationship_to_relativity = "다른 현상: 일반 상대론의 중력 시간 지연은 주관적 시간이 아니라 물리적 시계의 속도에 관한 것이며, 매스 이펙트를 뒷받침하지 않습니다"
-relationship_to_biology = "다른 양: 상대 성장 척도 법칙(대사에 관한 클라이버 법칙, 수명 척도, 심박수 척도)과 시간 지각 연구(이글먼, 비트만)는 다른 것을 측정하며, 매스 이펙트를 뒷받침하지 않습니다"
-distinguished_from = "특수상대론적 시간 지연(질량이 아니라 속도에 근거함); 생물학적 시간 지각 단독(전체 틀이 아니라 그 일부); 일반적인 프랙털 우주론(시간적 규모 차원과 구별되는 공간적 자기 유사성 차원); 더 넓은 무한 틀(법칙 자체가 아니라 그 전제 조건)"
-status_in_source_material = "부분적; 라엘리안 원전 자료는 단 한 구절에서 명시적으로 표현하며, 코퍼스의 더 넓은 발전은 우주의 사슬 틀, 무한 틀, 다양한 주류 과학과의 대화를 통한 해석적 통합으로 상당히 확장됨"
-principal_text = "*외계인들이 나를 그들의 행성으로 데려갔다*(보릴롱/라엘, 1975), '신도 영혼도 아닌'; 이 틀을 적용하는 Wheel of Heaven 코퍼스의 여러 구절"
+rows = [
+    ["type", "가설적 물리·우주론 법칙; 질량 또는 규모와 시간 경험 사이의 관계를 표현하는 틀 개념"],
+    ["basic_premise", "시간의 주관적 경험은 질량과 복잡성에 따라 달라짐; 더 큰 존재는 각각의 주관적 순간을, 더 작은 존재의 주관적 순간보다 훨씬 긴 절대 시간 간격을 포괄하는 것으로 경험함"],
+    ["formal_articulation", "절대 시간 단위당 주관적 시간 간격은 질량 또는 규모에 반비례함; 같은 말로, 주관적 시간 단위가 포괄하는 절대 시간 간격은 질량 또는 규모에 비례함"],
+    ["domain", "우주론적 조직의 모든 규모로, 원자보다 작은 규모의 존재에서 인간 규모를 거쳐 행성 규모의 존재(행성들, 지구)와 은하 규모와 그 너머에 이름"],
+    ["mathematical_status", "코퍼스 안에서 아직 공식적으로 수학화되지 않음; 주로 야훼의 원전 진술과 코퍼스의 해석적 정교화를 통해 표현됨"],
+    ["relationship_to_relativity", "다른 현상: 일반 상대론의 중력 시간 지연은 주관적 시간이 아니라 물리적 시계의 속도에 관한 것이며, 매스 이펙트를 뒷받침하지 않습니다"],
+    ["relationship_to_biology", "다른 양: 상대 성장 척도 법칙(대사에 관한 클라이버 법칙, 수명 척도, 심박수 척도)과 시간 지각 연구(이글먼, 비트만)는 다른 것을 측정하며, 매스 이펙트를 뒷받침하지 않습니다"],
+    ["distinguished_from", "특수상대론적 시간 지연(질량이 아니라 속도에 근거함); 생물학적 시간 지각 단독(전체 틀이 아니라 그 일부); 일반적인 프랙털 우주론(시간적 규모 차원과 구별되는 공간적 자기 유사성 차원); 더 넓은 무한 틀(법칙 자체가 아니라 그 전제 조건)"],
+    ["status_in_source_material", "부분적; 라엘리안 원전 자료는 단 한 구절에서 명시적으로 표현하며, 코퍼스의 더 넓은 발전은 우주의 사슬 틀, 무한 틀, 다양한 주류 과학과의 대화를 통한 해석적 통합으로 상당히 확장됨"],
+    ["principal_text", "*외계인들이 나를 그들의 행성으로 데려갔다*(보릴롱/라엘, 1975), '신도 영혼도 아닌'; 이 틀을 적용하는 Wheel of Heaven 코퍼스의 여러 구절"],
+]
 +++
 
-The **Mass Effect**, also called the **Law of Masstime**, is the framework concept developed in the Wheel of Heaven corpus to articulate the relationship between mass-or-scale and the experience of time across the infinite hierarchy of cosmological scales. {% claim(type="speculative", id="woh-claim-0051") %}The framework holds that the subjective experience of time scales with mass and complexity: **a larger and more massive being experiences each subjective moment as encompassing a substantially longer interval of absolute time than a smaller being's subjective moment encompasses**.{% end %} Equivalently, smaller beings experience proportionally more subjective time per unit absolute time than larger beings — a eukaryotic cell, an ant, a human, an elephant, the Earth itself, and the gigantic being of whom the sun is an atom each operate within their own characteristic subjective-time scale, with the scale ratios reflecting the mass-or-complexity ratios across the broader cosmological hierarchy. The law's principal source-material warrant is the Yahweh-delivered passage in *Extra-Terrestrials Took Me to Their Planet* (1975), which establishes the framework in the broader cosmological context and connects it explicitly to the Infinity framework and the Cosmic Chain framework.
+The **Mass Effect**, also called the **Law of Masstime**, is the framework concept developed in the Wheel of Heaven corpus to articulate the relationship between mass-or-scale and the experience of time across the infinite hierarchy of cosmological scales. {% <claim type="speculative" id="woh-claim-0051"> %}The framework holds that the subjective experience of time scales with mass and complexity: **a larger and more massive being experiences each subjective moment as encompassing a substantially longer interval of absolute time than a smaller being's subjective moment encompasses**.{% </claim> %} Equivalently, smaller beings experience proportionally more subjective time per unit absolute time than larger beings — a eukaryotic cell, an ant, a human, an elephant, the Earth itself, and the gigantic being of whom the sun is an atom each operate within their own characteristic subjective-time scale, with the scale ratios reflecting the mass-or-complexity ratios across the broader cosmological hierarchy. The law's principal source-material warrant is the Yahweh-delivered passage in *Extra-Terrestrials Took Me to Their Planet* (1975), which establishes the framework in the broader cosmological context and connects it explicitly to the Infinity framework and the Cosmic Chain framework.
 
 The framework's specific content can be articulated in two equivalent formulations. The first formulation, focusing on subjective time per unit absolute time: the subjective time interval that a being experiences per unit of absolute time is inversely proportional to the being's mass-or-scale, with smaller beings experiencing more subjective time per unit absolute time and larger beings experiencing less. The second formulation, focusing on the absolute time encompassed within a unit of subjective time: the absolute time interval that one of a being's subjective moments encompasses is positively proportional to the being's mass-or-scale, with larger beings' subjective moments encompassing substantially more absolute time than smaller beings' subjective moments encompass. The two formulations are mathematically equivalent — they are alternative ways of articulating the same underlying scaling relationship — but they emphasize different aspects of the framework's content. The Yahweh passage uses the second formulation explicitly: *"when a millennium has gone by for you, the gigantic being of whom the sun is an atom has only had the time to take one step."* The corpus's broader engagement uses both formulations across various contexts.
 

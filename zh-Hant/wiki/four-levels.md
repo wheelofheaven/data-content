@@ -25,22 +25,24 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "倫理—實踐框架；無限—分形宇宙學—活的地球宇宙論在實踐上的對應"
-basic_premise = "在任何情境中，事物都必須在四個層級上加以衡量——無限、耶洛因、人類社會與個人自我——四者同時兼顧，並以愛為恆定不變的準則"
-the_four_levels = "第一層：無限（宇宙視角）；第二層：耶洛因（創造者）；第三層：人類社會（集體）；第四層：個人自我（個人意義）"
-operational_character = "多視角而非層級式——四個層級同時兼顧，以愛為整合的恆定準則"
-hierarchical_asymmetry = "各層級的分量並不相等：「最重要的層級是與無限相關的層級，因為一切事物都必須以此層級為準來評判。」無限為其他三個層級定向，而非凌駕其上"
-tension_resolution_function = "每個層級都制衡其他層級容易引發的一種失誤：第一層制衡自我膨脹；第二層制衡虛無主義；第三層制衡唯我論；第四層制衡集體暴政"
-position_in_framework = "宇宙論群組（無限、分形宇宙學、質量效應、活的地球）的倫理—實踐面——將該宇宙論轉化為生活指引的法則"
-distinguished_from = "層級式價值階梯（較高價值凌駕較低價值）；印度教的人生四目標（四種人生目的，而非四個評價角度）；斯多葛學派的關懷圈（範圍逐步擴大，而非多層級判斷）；有效利他主義的計算；洛夫克拉夫特式宇宙主義（將宇宙尺度解讀為絕望）"
-status_in_source_material = "由耶和華在《外星人帶我到他們的行星》（1975）〈關鍵〉中的〈人類〉一節直接陳述，《來自設計者的訊息》的常見問題中有逐層重述"
-principal_text = "《外星人帶我到他們的行星》（1975），〈關鍵〉章，〈人類〉一節；《來自設計者的訊息》中〈生命的目的是什麼？〉段落"
+rows = [
+    ["type", "倫理—實踐框架；無限—分形宇宙學—活的地球宇宙論在實踐上的對應"],
+    ["basic_premise", "在任何情境中，事物都必須在四個層級上加以衡量——無限、耶洛因、人類社會與個人自我——四者同時兼顧，並以愛為恆定不變的準則"],
+    ["the_four_levels", "第一層：無限（宇宙視角）；第二層：耶洛因（創造者）；第三層：人類社會（集體）；第四層：個人自我（個人意義）"],
+    ["operational_character", "多視角而非層級式——四個層級同時兼顧，以愛為整合的恆定準則"],
+    ["hierarchical_asymmetry", "各層級的分量並不相等：「最重要的層級是與無限相關的層級，因為一切事物都必須以此層級為準來評判。」無限為其他三個層級定向，而非凌駕其上"],
+    ["tension_resolution_function", "每個層級都制衡其他層級容易引發的一種失誤：第一層制衡自我膨脹；第二層制衡虛無主義；第三層制衡唯我論；第四層制衡集體暴政"],
+    ["position_in_framework", "宇宙論群組（無限、分形宇宙學、質量效應、活的地球）的倫理—實踐面——將該宇宙論轉化為生活指引的法則"],
+    ["distinguished_from", "層級式價值階梯（較高價值凌駕較低價值）；印度教的人生四目標（四種人生目的，而非四個評價角度）；斯多葛學派的關懷圈（範圍逐步擴大，而非多層級判斷）；有效利他主義的計算；洛夫克拉夫特式宇宙主義（將宇宙尺度解讀為絕望）"],
+    ["status_in_source_material", "由耶和華在《外星人帶我到他們的行星》（1975）〈關鍵〉中的〈人類〉一節直接陳述，《來自設計者的訊息》的常見問題中有逐層重述"],
+    ["principal_text", "《外星人帶我到他們的行星》（1975），〈關鍵〉章，〈人類〉一節；《來自設計者的訊息》中〈生命的目的是什麼？〉段落"],
+]
 +++
 
-{% claim(type="framework", id="woh-claim-0041") %}**Four Levels** is the name the Wheel of Heaven corpus gives to a rule stated by
+{% <claim type="framework" id="woh-claim-0041"> %}**Four Levels** is the name the Wheel of Heaven corpus gives to a rule stated by
 [Yahweh](../yahweh/) in the Raëlian source texts: that any situation should be
 weighed against four frames of reference at once — infinity, the
-[Elohim](../elohim/) who created us, human society, and the individual self.{% end %} The
+[Elohim](../elohim/) who created us, human society, and the individual self.{% </claim> %} The
 rule first appears in the "Humanity" section of "The Keys," in
 *Extra-Terrestrials Took Me to Their Planet* (1975):
 

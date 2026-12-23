@@ -25,22 +25,24 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "伦理—实践框架；无限—分形宇宙学—活的地球这一宇宙论在实践上的对应"
-basic_premise = "在任何情境中，事物都必须对照四个层级来衡量——无限、耶洛因、人类社会与个体自我——四者兼顾，以爱为恒常"
-the_four_levels = "第一层级：无限（宇宙视角）；第二层级：耶洛因（创造者）；第三层级：人类社会（集体）；第四层级：个体自我（个人意义）"
-operational_character = "多视角而非等级式——四个层级同时兼顾，以爱为整合的恒常"
-hierarchical_asymmetry = "各层级的分量并不相等：「最重要的层面是就无限而言的那个层面；正是就这一层面，必须判断一切事物。」 无限为其余三者定向，而非凌驾其上"
-tension_resolution_function = "每一层级都制约着其他层级容易引发的一种失败：第一层级制约膨胀的自我重要感；第二层级制约虚无主义；第三层级制约唯我论；第四层级制约集体暴政"
-position_in_framework = "宇宙论群组（无限、分形宇宙学、质量效应、活的地球）的伦理—实践一面——把这套宇宙论转化为生活指引的准则"
-distinguished_from = "等级式价值阶梯（较高价值凌驾较低价值）；印度教的人生四目标（puruṣārtha，是人生的四种目标，而非四种评判角度）；斯多葛派的关切同心圆（是范围的扩展，而非多层级的判断）；有效利他主义的计算；洛夫克拉夫特式的宇宙主义（把宇宙尺度读作绝望）"
-status_in_source_material = "由耶和华在《外星人带我去他们的行星》（1975）「钥匙」一章中的「人类」一节直接陈述，《来自设计者的信息》的问答部分逐层加以重述"
-principal_text = "《外星人带我去他们的行星》（1975），「钥匙」一章，「人类」一节；《来自设计者的信息》中「生命的目的是什么？」一段"
+rows = [
+    ["type", "伦理—实践框架；无限—分形宇宙学—活的地球这一宇宙论在实践上的对应"],
+    ["basic_premise", "在任何情境中，事物都必须对照四个层级来衡量——无限、耶洛因、人类社会与个体自我——四者兼顾，以爱为恒常"],
+    ["the_four_levels", "第一层级：无限（宇宙视角）；第二层级：耶洛因（创造者）；第三层级：人类社会（集体）；第四层级：个体自我（个人意义）"],
+    ["operational_character", "多视角而非等级式——四个层级同时兼顾，以爱为整合的恒常"],
+    ["hierarchical_asymmetry", "各层级的分量并不相等：「最重要的层面是就无限而言的那个层面；正是就这一层面，必须判断一切事物。」 无限为其余三者定向，而非凌驾其上"],
+    ["tension_resolution_function", "每一层级都制约着其他层级容易引发的一种失败：第一层级制约膨胀的自我重要感；第二层级制约虚无主义；第三层级制约唯我论；第四层级制约集体暴政"],
+    ["position_in_framework", "宇宙论群组（无限、分形宇宙学、质量效应、活的地球）的伦理—实践一面——把这套宇宙论转化为生活指引的准则"],
+    ["distinguished_from", "等级式价值阶梯（较高价值凌驾较低价值）；印度教的人生四目标（puruṣārtha，是人生的四种目标，而非四种评判角度）；斯多葛派的关切同心圆（是范围的扩展，而非多层级的判断）；有效利他主义的计算；洛夫克拉夫特式的宇宙主义（把宇宙尺度读作绝望）"],
+    ["status_in_source_material", "由耶和华在《外星人带我去他们的行星》（1975）「钥匙」一章中的「人类」一节直接陈述，《来自设计者的信息》的问答部分逐层加以重述"],
+    ["principal_text", "《外星人带我去他们的行星》（1975），「钥匙」一章，「人类」一节；《来自设计者的信息》中「生命的目的是什么？」一段"],
+]
 +++
 
-{% claim(type="framework", id="woh-claim-0041") %}**Four Levels** is the name the Wheel of Heaven corpus gives to a rule stated by
+{% <claim type="framework" id="woh-claim-0041"> %}**Four Levels** is the name the Wheel of Heaven corpus gives to a rule stated by
 [Yahweh](../yahweh/) in the Raëlian source texts: that any situation should be
 weighed against four frames of reference at once — infinity, the
-[Elohim](../elohim/) who created us, human society, and the individual self.{% end %} The
+[Elohim](../elohim/) who created us, human society, and the individual self.{% </claim> %} The
 rule first appears in the "Humanity" section of "The Keys," in
 *Extra-Terrestrials Took Me to Their Planet* (1975):
 

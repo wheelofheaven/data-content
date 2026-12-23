@@ -25,22 +25,24 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Socio-economic concept; principal New Commandments program-component articulating post-scarcity post-money society through advanced automation"
-principal_source = "《外星人带我去他们的行星》（沃里隆，1975），「迎接外星人」部分的「社会与政府」小节；汇编本 《来自设计者的信息》（2005），「人间乐园」一节；文集在水瓶座时代纪年章节与黄金时代材料中的进一步论述"
-core_corpus_articulation = "后稀缺、全自动化、后货币的社会，以耶洛因故乡行星为蓝本；先进的自动化与人工智能系统取代人类的繁重劳动；人类得以解放，追求自我实现、创造与智识探索"
-principal_mechanism = "Advanced automation (biological robots, AI systems, robotic infrastructure) performing all menial labor; abundance-distribution replacing scarcity-allocation; post-money society eliminating monetary exchange"
-post_capitalism_post_communism_framing = "乐园主义作为第三条道路；拒绝资本主义（使人受金钱奴役，只惠及少数人）；拒绝共产主义（把平等置于自由之上）；乐园主义在消除物质匮乏的同时保留自由与差异"
-transitional_vs_realized = "过渡期的乐园主义保留按不同贡献给予不同回报；完全实现的乐园主义（完全自动化的未来）则彻底废除金钱"
-new_commandments_integration = "水瓶座时代纲领的主要组成部分，与天才政治、人道主义、赛博乐园主义、世界政府、非军事化、以科学为宗教、心灵感应修习、形而上学澄清相整合"
-organizational_engagement = "乐园主义运动（paradism.org）——推广这一学说的衍生倡导团体，与世界天才政治运动（Movement for Worldwide Geniocracy）并行而相互独立"
-contemporary_parallels = "后稀缺经济学（Frase、Reich）；完全自动化奢华共产主义（Bastani）；全民基本收入；超人类主义（博斯特罗姆、库兹韦尔）；技术奇点论述；空想社会主义传统（莫里斯、贝拉米）；《星际迷航》联邦的无货币社会"
-status_in_framework = "水瓶座时代纲领的主要组成部分；黄金时代后稀缺内容的实际运作形式；相对于二十世纪各经济体制的第三条道路"
+rows = [
+    ["type", "Socio-economic concept; principal New Commandments program-component articulating post-scarcity post-money society through advanced automation"],
+    ["principal_source", "《外星人带我去他们的行星》（沃里隆，1975），「迎接外星人」部分的「社会与政府」小节；汇编本 《来自设计者的信息》（2005），「人间乐园」一节；文集在水瓶座时代纪年章节与黄金时代材料中的进一步论述"],
+    ["core_corpus_articulation", "后稀缺、全自动化、后货币的社会，以耶洛因故乡行星为蓝本；先进的自动化与人工智能系统取代人类的繁重劳动；人类得以解放，追求自我实现、创造与智识探索"],
+    ["principal_mechanism", "Advanced automation (biological robots, AI systems, robotic infrastructure) performing all menial labor; abundance-distribution replacing scarcity-allocation; post-money society eliminating monetary exchange"],
+    ["post_capitalism_post_communism_framing", "乐园主义作为第三条道路；拒绝资本主义（使人受金钱奴役，只惠及少数人）；拒绝共产主义（把平等置于自由之上）；乐园主义在消除物质匮乏的同时保留自由与差异"],
+    ["transitional_vs_realized", "过渡期的乐园主义保留按不同贡献给予不同回报；完全实现的乐园主义（完全自动化的未来）则彻底废除金钱"],
+    ["new_commandments_integration", "水瓶座时代纲领的主要组成部分，与天才政治、人道主义、赛博乐园主义、世界政府、非军事化、以科学为宗教、心灵感应修习、形而上学澄清相整合"],
+    ["organizational_engagement", "乐园主义运动（paradism.org）——推广这一学说的衍生倡导团体，与世界天才政治运动（Movement for Worldwide Geniocracy）并行而相互独立"],
+    ["contemporary_parallels", "后稀缺经济学（Frase、Reich）；完全自动化奢华共产主义（Bastani）；全民基本收入；超人类主义（博斯特罗姆、库兹韦尔）；技术奇点论述；空想社会主义传统（莫里斯、贝拉米）；《星际迷航》联邦的无货币社会"],
+    ["status_in_framework", "水瓶座时代纲领的主要组成部分；黄金时代后稀缺内容的实际运作形式；相对于二十世纪各经济体制的第三条道路"],
+]
 +++
 
-{% claim(type="framework", id="woh-claim-0033") %}**Paradism** is the Raëlian doctrine of a post-scarcity, fully automated, moneyless
+{% <claim type="framework" id="woh-claim-0033"> %}**Paradism** is the Raëlian doctrine of a post-scarcity, fully automated, moneyless
 society — a civilisation in which machines perform all necessary work, material
 scarcity is abolished, and people are freed from wage-labour to think, create, and
-fulfil themselves.{% end %} In the Wheel of Heaven framework it is read as the socio-economic
+fulfil themselves.{% </claim> %} In the Wheel of Heaven framework it is read as the socio-economic
 shape of the [Golden Age](../golden-age/): the form Aquarian-age society takes once
 automation is carried through to its conclusion, modelled on the world of the
 [Elohim](../elohim/), whose home planet the canon describes as already organised

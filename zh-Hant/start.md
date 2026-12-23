@@ -13,27 +13,27 @@ cta_url = "/timeline/"
 cta_label = "開啟時間線"
 +++
 
-{% route(label="十分鐘，五個步驟", unit="分鐘") %}
+{% <route label="十分鐘，五個步驟" unit="分鐘"> %}
 premise | 前提，以及提出它的人 | 1
 labels | 如何分辨資料與詮釋 | 2
 verse | 細讀一節經文 | 3
 against | 最有力的反對論證 | 2
 next | 接下來往哪裡去 | 2
-{% end %}
+{% </route> %}
 
 ## 1. 前提，以及提出它的人 {#premise}
 
 *約一分鐘。*
 
-Wheel of Heaven 提出：《創世記》稱為{% wiki(slug="elohim") %}耶洛因{% end %}的存在，是一個來自另一個世界、規模不大而科技先進的人類文明。
+Wheel of Heaven 提出：《創世記》稱為{% <wiki slug="elohim"> %}耶洛因{% </wiki> %}的存在，是一個來自另一個世界、規模不大而科技先進的人類文明。
 他們設計了地球上的生命，包括人類；許多傳統的宗教文本，以壓縮的形式保存了對他們這項工作的記憶。
 
-{% rows() %}
+{% <rows> %}
 來源 | 雷爾派訊息，由克勞德·沃里隆（雷爾）自 1974 年起出版。
 方法 | 本網站透過這一透鏡閱讀古代材料，並公開說明這一點。
 作者 | 一位[雷爾派](/zh-Hant/wiki/raelism/)作者，以筆名撰寫，並借助 AI 輔助。
 地位 | 並非國際雷爾運動的官方出版物。
-{% end %}
+{% </rows> %}
 
 詳情見[關於](/zh-Hant/about/)與[作者](/author/zara-zinsfuss/)頁面。
 
@@ -44,19 +44,19 @@ Wheel of Heaven 提出：《創世記》稱為{% wiki(slug="elohim") %}耶洛因
 主張在提出之處即加以標示，分為四類。
 帶標籤的句子下方有一條標籤顏色的細底線和一個圓點；點按圓點即可查看該標籤的含義。
 
-{% rows() %}
+{% <rows> %}
 claim:direct | 在一手資料中明確陳述，且並無爭議。
 claim:framework | 在雷爾派正典中明確陳述，但未被主流學術接受。
 claim:inferred | 對某份資料的合理解讀，而該資料並未明言。
 claim:speculative | 超出任何單一資料的綜合。
-{% end %}
+{% </rows> %}
 
 每類各舉一例，標示方式與條目中相同：
 
-- {% claim(type="direct") %}希伯來詞 *elohim* 在形式上是複數。{% end %}
-- {% claim(type="framework") %}耶洛因是一個由具形存在組成的文明。{% end %}
-- {% claim(type="inferred") %}巴別塔是作為獻給造物者的和平獻禮而建造的。{% end %}
-- {% claim(type="speculative") %}希臘、美索不達米亞與迦南的神祇爭戰故事，記憶的是同一場衝突。{% end %}
+- {% <claim type="direct"> %}希伯來詞 *elohim* 在形式上是複數。{% </claim> %}
+- {% <claim type="framework"> %}耶洛因是一個由具形存在組成的文明。{% </claim> %}
+- {% <claim type="inferred"> %}巴別塔是作為獻給造物者的和平獻禮而建造的。{% </claim> %}
+- {% <claim type="speculative"> %}希臘、美索不達米亞與迦南的神祇爭戰故事，記憶的是同一場衝突。{% </claim> %}
 
 一篇長文會包含不只一類主張。
 標籤標示的是論證所倚賴的那些主張；行文會隨處標明其餘的主張，使用「在此閱讀下」或「主流學術認為」之類的措辭。
@@ -66,42 +66,42 @@ claim:speculative | 超出任何單一資料的綜合。
 
 *約三分鐘。*
 
-{% library(book="genesis-woh", chapter=1, verse=26) %}
+{% <library book="genesis-woh" chapter={1} verse={26}> %}
 耶洛因說：「讓我們按我們的形象，依我們的樣式造人；讓他們管轄海中的魚、諸天的鳥、牲畜，以及全地，並一切爬行於大地之上的爬行物。」
-{% end %}
+{% </library> %}
 
 **希伯來文怎麼說。**
 說話者是 *Elohim*，一個在形式上為複數的名詞。
 動詞 *na'aseh*「讓我們造」是第一人稱複數，所有格 *be-tzalmenu*（「按我們的形象」）與 *ki-dmutenu*（「依我們的樣式」）也是。
 這些形式並無爭議。
 
-{% interlinear(script="he", dir="rtl", caption="《創世記》1:26 的開頭數詞，由右向左讀。標記的形式為複數。") %}
+{% <interlinear script="he" dir="rtl" caption="《創世記》1:26 的開頭數詞，由右向左讀。標記的形式為複數。"> %}
 וַיֹּאמֶר | vayyomer | 並說 | 動詞，單數
 אֱלֹהִים | Elohim | 耶洛因 | 名詞，形式上為複數 | *
 נַעֲשֶׂה | na'aseh | 讓我們造 | 動詞，複數 | *
 אָדָם | adam | 人 | 名詞，單數
 בְּצַלְמֵנוּ | be-tzalmenu | 按我們的形象 | 「我們的」，複數 | *
 כִּדְמוּתֵנוּ | ki-dmutenu | 依我們的樣式 | 「我們的」，複數 | *
-{% end %}
+{% </interlinear> %}
 
 **通常如何解讀。**
 讀者處理這個複數的方式主要有四種：
 
-{% rows() %}
+{% <rows> %}
 君王式的「我們」 | 莊嚴複數：一位說話者以複數自稱。
 三位一體 | 基督教之神三個位格的預示。
 議會 | 神對一個由隨侍天界存在組成之議會的發言。 | 今日多數學者
 多位造物者 | 字面上的複數：不只一位造物者。 | !Wheel of Heaven
-{% end %}
+{% </rows> %}
 
-今日多數聖經學者傾向議會說，並以{% libref(book="psalms", chapter=82, verse=1) %}詩篇 82 篇{% end %}與{% libref(book="1-kings", chapter=22, verse=19) %}列王紀上 22 章{% end %}中的天界集會作比較。
+今日多數聖經學者傾向議會說，並以{% <libref book="psalms" chapter={82} verse={1}> %}詩篇 82 篇{% </libref> %}與{% <libref book="1-kings" chapter={22} verse={19}> %}列王紀上 22 章{% </libref> %}中的天界集會作比較。
 
 **Wheel of Heaven 的提議。**
 第四種解讀：耶洛因以群體的方式商議，因為他們本來就是一個群體——一支即將按照自身的形體樣式造人的設計者團隊。
 名詞 *tselem*「形象」通常指具體的形體，如雕像或刻出的肖像，這與形體上的相似比與屬靈上的相似更相合。
 
 **理由。**
-複數的言說在同一類時刻反覆出現：造人之時、伊甸之後（「那人已經與我們中的一位相似」，{% libref(book="genesis-woh", chapter=3, verse=22) %}創世記 3:22{% end %}），以及在{% wiki(slug="babel") %}巴別{% end %}（{% libref(book="genesis-woh", chapter=11, verse=7) %}創世記 11:7{% end %}）。
+複數的言說在同一類時刻反覆出現：造人之時、伊甸之後（「那人已經與我們中的一位相似」，{% <libref book="genesis-woh" chapter={3} verse={22}> %}創世記 3:22{% </libref> %}），以及在{% <wiki slug="babel"> %}巴別{% </wiki> %}（{% <libref book="genesis-woh" chapter={11} verse={7}> %}創世記 11:7{% </libref> %}）。
 每一次，這些複數的說話者都就人類作出某項決定，隨即付諸行動。
 雷爾派訊息對創造給出了同樣的敘述，而這一敘述並不依賴於文法。
 
@@ -116,11 +116,11 @@ claim:speculative | 超出任何單一資料的綜合。
 Wheel of Heaven 接受這一文法，並不把論證建立在複數形式之上。
 它建立在文本以複數說話的段落上，也建立在雷爾派的敘述上；後者將單數動詞讀為一位代表為群體行事時的言說。
 
-{% compare(left="議會說", right="多位造物者說", shared="兩者都認真看待這個複數；分歧在於當時在場的是誰。") %}
+{% <compare left="議會說" right="多位造物者說" shared="兩者都認真看待這個複數；分歧在於當時在場的是誰。"> %}
 誰在說「我們」？ | 獨一的神，對一個由從屬存在組成的議會說 | 造物者們，彼此之間說
 單數動詞 | 獨一的神行事 | 一位代表為群體行事
 持此說者 | 今日多數聖經學者 | 雷爾派訊息與 Wheel of Heaven
-{% end %}
+{% </compare> %}
 
 單憑希伯來文無法在兩者之間作出裁決；[耶洛因](/zh-Hant/wiki/elohim/#what-would-revise-this-reading)條目列出了會削弱本專案閱讀的發現。
 
@@ -128,10 +128,10 @@ Wheel of Heaven 接受這一文法，並不把論證建立在複數形式之上�
 
 *約兩分鐘。*
 
-{% rows() %}
+{% <rows> %}
 跟隨故事 | [時間線](/zh-Hant/timeline/)以十二章講述這個故事，每一個歲差時代一章。 | | timeline
 查閱術語 | [耶洛因](/zh-Hant/wiki/elohim/)條目是本網站被連結最多的頁面；[百科](/zh-Hant/wiki/)收有約 150 個條目。 | | wiki
 閱讀原典 | [圖書館](/zh-Hant/library/)收有雷爾派諸書，以及《創世記》與其他文本的新譯本，原文並列，並為每個有爭議的詞加註。 | | library
 看完整篇幅的方法 | [《桑迪與雷爾〈訊息〉》](/zh-Hant/articles/sendy-and-the-raelian-messages/)逐段比較第一部雷爾派著作與讓·桑迪較早的作品，並權衡雷爾借用桑迪之說。 | | articles
 使用資料 | [神聖議會索引](/datasets/divine-council-index/)列出十二個傳統中的神聖議會及其出處位置，提供 CSV 與 JSON 格式，任何人都可以查驗或重複使用。 | | datasets
-{% end %}
+{% </rows> %}

@@ -26,17 +26,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "认为生物系统的功能复杂性最好由智能设计来解释的哲学与科学学说"
-two_senses = "广义：任何「由智能设计」的学说，其前身可追溯至亚里士多德的目的论与中世纪经院传统。狭义：约 1991 年起与发现研究所相关联的特定美国思想运动。"
-foundational_modern_text = "菲利普·E·约翰逊，*Darwin on Trial*（Regnery Gateway，1991）"
-key_movement_figures = "菲利普·E·约翰逊（1940–2019）；迈克尔·贝希（1952 年生）；威廉·邓勃斯基（1960 年生）；斯蒂芬·C·迈耶（1958 年生）；乔纳森·威尔斯（1942 年生）；Paul Nelson；Jay Richards；Douglas Axe"
-principal_organisations = "发现研究所（西雅图，1991 年成立）；科学与文化中心（1996 年成立，原名科学与文化复兴中心）"
-foundational_arguments = "不可化约的复杂性（贝希，1996）；特定复杂性／设计推论（邓勃斯基，1998）；物理常数的微调；生物信息的起源；生命自然发生的困难"
-historical_antecedents = "亚里士多德的目的论；中世纪经院传统（阿奎那的第五路）；威廉·佩利的 *Natural Theology*（1802）；更广的 19 世纪自然神学传统"
-foundational_critique = "大卫·休谟，*Dialogues Concerning Natural Religion*（1779）；查尔斯·达尔文，*On the Origin of Species*（1859）；更广的主流演化生物学传统"
-landmark_court_case = "基茨米勒诉多佛地区学区案（宾夕法尼亚中区联邦地区法院，2005），法官 John E. Jones III；长达 139 页的判决认定智能设计不是科学，在公立学校讲授它违反了确立条款"
-relevant_scientific_alternative = "弗朗西斯·克里克与莱斯利·E·奥格尔，\"Directed Panspermia\"，*Icarus* 19（1973）：341–346；克里克，*Life Itself*（1981）——提出地球上的生命可能是由外星智慧有意播种的，这是主流科学中与本框架立场最接近的同类主张"
-framework_position = "智能设计的核心主张（生物系统最好由智能设计来解释）在此被重新诠释为：地球上的生物复杂性，尤其是人类，是耶洛因——一个非地球的生物文明——有意进行工程设计的产物。文集的立场更接近克里克—奥格尔的定向泛种论假说，而非当代智能设计运动：与智能设计共享核心的设计主张，但在设计者的身份、与演化生物学的关系以及政治—宗教语境上有所不同。"
+rows = [
+    ["type", "认为生物系统的功能复杂性最好由智能设计来解释的哲学与科学学说"],
+    ["two_senses", "广义：任何「由智能设计」的学说，其前身可追溯至亚里士多德的目的论与中世纪经院传统。狭义：约 1991 年起与发现研究所相关联的特定美国思想运动。"],
+    ["foundational_modern_text", "菲利普·E·约翰逊，*Darwin on Trial*（Regnery Gateway，1991）"],
+    ["key_movement_figures", "菲利普·E·约翰逊（1940–2019）；迈克尔·贝希（1952 年生）；威廉·邓勃斯基（1960 年生）；斯蒂芬·C·迈耶（1958 年生）；乔纳森·威尔斯（1942 年生）；Paul Nelson；Jay Richards；Douglas Axe"],
+    ["principal_organisations", "发现研究所（西雅图，1991 年成立）；科学与文化中心（1996 年成立，原名科学与文化复兴中心）"],
+    ["foundational_arguments", "不可化约的复杂性（贝希，1996）；特定复杂性／设计推论（邓勃斯基，1998）；物理常数的微调；生物信息的起源；生命自然发生的困难"],
+    ["historical_antecedents", "亚里士多德的目的论；中世纪经院传统（阿奎那的第五路）；威廉·佩利的 *Natural Theology*（1802）；更广的 19 世纪自然神学传统"],
+    ["foundational_critique", "大卫·休谟，*Dialogues Concerning Natural Religion*（1779）；查尔斯·达尔文，*On the Origin of Species*（1859）；更广的主流演化生物学传统"],
+    ["landmark_court_case", "基茨米勒诉多佛地区学区案（宾夕法尼亚中区联邦地区法院，2005），法官 John E. Jones III；长达 139 页的判决认定智能设计不是科学，在公立学校讲授它违反了确立条款"],
+    ["relevant_scientific_alternative", "弗朗西斯·克里克与莱斯利·E·奥格尔，\"Directed Panspermia\"，*Icarus* 19（1973）：341–346；克里克，*Life Itself*（1981）——提出地球上的生命可能是由外星智慧有意播种的，这是主流科学中与本框架立场最接近的同类主张"],
+    ["framework_position", "智能设计的核心主张（生物系统最好由智能设计来解释）在此被重新诠释为：地球上的生物复杂性，尤其是人类，是耶洛因——一个非地球的生物文明——有意进行工程设计的产物。文集的立场更接近克里克—奥格尔的定向泛种论假说，而非当代智能设计运动：与智能设计共享核心的设计主张，但在设计者的身份、与演化生物学的关系以及政治—宗教语境上有所不同。"],
+]
 +++
 
 **Intelligent Design** (ID) is, in the broad sense, the claim that the functional
@@ -152,10 +154,10 @@ of intelligence rather than of undirected chemistry — and then parts from the 
 movement on almost everything else.
 
 On the reading developed from the [Raëlian](../raelism/) source material, life on
-Earth did not assemble itself from unguided chemistry. {% claim(type="framework", id="woh-claim-0001") %}It was **designed and
+Earth did not assemble itself from unguided chemistry. {% <claim type="framework" id="woh-claim-0001"> %}It was **designed and
 synthesized** by the [Elohim](../elohim/), an advanced civilization from a world
 outside the solar system, who built terrestrial plants, animals, and finally
-humanity in laboratories and released them into a prepared biosphere.{% end %} The
+humanity in laboratories and released them into a prepared biosphere.{% </claim> %} The
 [Genesis](../genesis/) creation account is read as a compressed record of that
 work — the "days" as ordered phases of engineering, the making of humanity "in
 our image" as the deliberate modeling of a species on its makers — and

@@ -26,25 +26,27 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "수 상징 개념. 요한계시록 13:18의 666을 창조로부터 핵 획득 문턱까지의 인간 세대 수로 읽음"
-value = "666 (Indo-Arabic numeral); χξϛ (Greek isopsephic representation: chi 600 + xi 60 + stigma 6); שש מאות ששים ושש (Hebrew transliteration)"
-principal_source = "요한계시록 13:18(원전 텍스트). *Let Us Welcome the Extra-Terrestrials*(보릴롱, 1979)와 *Message from the Designers*(2005) — 주요 코퍼스 해석. *timeline.epub* — 완성된 인간에 관한 정교화"
-core_articulation = "666 = 최초의 에덴 실험실 창조로부터 1945년 핵 획득 문턱까지의 인간 세대 수. 경전(LWTE-2:208–209)은 최초의 인간을 '약 13,000년 전'에 두고 666 × 20 = 13,320년으로 계산합니다. 기원전 11,375년이라는 날짜(1945 − 13,320)와 그것을 처녀자리–사자자리 경계 부근에 두는 것은 경전이 아니라 코퍼스 자체의 계산입니다"
-mathematical_features = "삼각수(T₃₆ = 666), 처음 일곱 소수의 제곱의 합(2² + 3² + 5² + 7² + 11² + 13² + 17² = 666), 하샤드 수(각 자릿수의 합으로 나누어떨어짐)"
-precessional_calculation = "13,320년 ÷ 대월(大月)당 2,160년 = 6.166 대월. 대년의 절반(12,960년, 정확히 6 대월)에 가까우며 360년이 초과합니다. 창조에서 묵시록에 이르는 궤적이 세차 주기의 대략 절반에 걸칩니다"
-distinguished_from = "주류의 네로 카이사르 게마트리아 해석(이레네우스와 이후의 학문 전통), 616 사본 이문(파피루스 115), 종교개혁기의 교황=짐승 해석, 현대 정치 인물에 대한 동일시, 음모론적 짐승의 표 해석"
-parallel_traditions = "Hebrew gematria tradition; Greek isopsephy tradition; Sanskrit-Indian numerical-symbolic traditions; Chinese numerical-symbolic traditions; Mesoamerican calendrical-numerical traditions; various indigenous numerical-symbolic traditions"
-status_in_framework = "코퍼스의 기원전 11,375년 창조 연대와 그 세차 연대기를 위한 기초적 연대·수학적 기준점"
-principal_corpus_treatment = "*Let Us Welcome the Extra-Terrestrials*(보릴롱, 1979), 'The Apocalypse of the Final Nuclear Cataclysm' 절. *Message from the Designers*(2005). *timeline.epub* — 완성된 인간에 관한 정교화"
+rows = [
+    ["type", "수 상징 개념. 요한계시록 13:18의 666을 창조로부터 핵 획득 문턱까지의 인간 세대 수로 읽음"],
+    ["value", "666 (Indo-Arabic numeral); χξϛ (Greek isopsephic representation: chi 600 + xi 60 + stigma 6); שש מאות ששים ושש (Hebrew transliteration)"],
+    ["principal_source", "요한계시록 13:18(원전 텍스트). *Let Us Welcome the Extra-Terrestrials*(보릴롱, 1979)와 *Message from the Designers*(2005) — 주요 코퍼스 해석. *timeline.epub* — 완성된 인간에 관한 정교화"],
+    ["core_articulation", "666 = 최초의 에덴 실험실 창조로부터 1945년 핵 획득 문턱까지의 인간 세대 수. 경전(LWTE-2:208–209)은 최초의 인간을 '약 13,000년 전'에 두고 666 × 20 = 13,320년으로 계산합니다. 기원전 11,375년이라는 날짜(1945 − 13,320)와 그것을 처녀자리–사자자리 경계 부근에 두는 것은 경전이 아니라 코퍼스 자체의 계산입니다"],
+    ["mathematical_features", "삼각수(T₃₆ = 666), 처음 일곱 소수의 제곱의 합(2² + 3² + 5² + 7² + 11² + 13² + 17² = 666), 하샤드 수(각 자릿수의 합으로 나누어떨어짐)"],
+    ["precessional_calculation", "13,320년 ÷ 대월(大月)당 2,160년 = 6.166 대월. 대년의 절반(12,960년, 정확히 6 대월)에 가까우며 360년이 초과합니다. 창조에서 묵시록에 이르는 궤적이 세차 주기의 대략 절반에 걸칩니다"],
+    ["distinguished_from", "주류의 네로 카이사르 게마트리아 해석(이레네우스와 이후의 학문 전통), 616 사본 이문(파피루스 115), 종교개혁기의 교황=짐승 해석, 현대 정치 인물에 대한 동일시, 음모론적 짐승의 표 해석"],
+    ["parallel_traditions", "Hebrew gematria tradition; Greek isopsephy tradition; Sanskrit-Indian numerical-symbolic traditions; Chinese numerical-symbolic traditions; Mesoamerican calendrical-numerical traditions; various indigenous numerical-symbolic traditions"],
+    ["status_in_framework", "코퍼스의 기원전 11,375년 창조 연대와 그 세차 연대기를 위한 기초적 연대·수학적 기준점"],
+    ["principal_corpus_treatment", "*Let Us Welcome the Extra-Terrestrials*(보릴롱, 1979), 'The Apocalypse of the Final Nuclear Cataclysm' 절. *Message from the Designers*(2005). *timeline.epub* — 완성된 인간에 관한 정교화"],
+]
 +++
 
 **The Number of Man** is the value **666** — written in the Greek of Revelation
 13:18 as χξϛ — that the seer calls "the number of the beast." In the Wheel of
 Heaven framework, following Claude Vorilhon (Raël)'s reading in *Let Us Welcome
-the Extra-Terrestrials* (1979), {% claim(type="framework", id="woh-claim-0050") %}it is taken not as a cipher hiding a name but as
+the Extra-Terrestrials* (1979), {% <claim type="framework" id="woh-claim-0050"> %}it is taken not as a cipher hiding a name but as
 a literal count: the number of human generations that will have lived on Earth
 between the creation of the first finalized humans in the [Elohim](../elohim/)'s
-laboratories and the moment humanity first turned nuclear energy to destruction.{% end %}
+laboratories and the moment humanity first turned nuclear energy to destruction.{% </claim> %}
 At roughly twenty years to a generation, 666 generations span some 13,320 years,
 and counting back from the atomic threshold of 1945 — the corpus's arithmetic,
 not the canon's — places that first creation near the Virgo–Leo precessional

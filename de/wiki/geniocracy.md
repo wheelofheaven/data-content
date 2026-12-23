@@ -25,16 +25,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Raëlianische Lehre von der Regierung; das erste der sieben Neuen Gebote, die Vorilhon beim Kontakt im Dezember 1973 übermittelt wurden"
-principal_source = "*Das Buch, das die Wahrheit sagt* (Vorilhon, 1974), Sechstes Kapitel (Die neuen Gebote), Abschnitt ‚Geniokratie‘; *Géniocratie* (Vorilhon, 1977), die eigens gewidmete systematische Ausformulierung"
-core_articulation = "Eine „selektive Demokratie“, die die politische Berechtigung nach gemessener Intelligenz gewichtet – das Wahlrecht ist denjenigen vorbehalten, die mindestens 10 % über dem Bevölkerungsdurchschnitt liegen, öffentliche Ämter denjenigen, die mindestens 50 % darüber liegen"
-position_within_seven_commandments = "Erstes Neues Gebot; die Dimension der Regierung, neben Humanitarismus, Weltregierung, Entmilitarisierung, Wissenschaft als Religion, Pflege der Telepathie und den metaphysischen Klarstellungen"
-principal_argument_structure = "Die Demokratie des allgemeinen Wahlrechts gewichtet jede Stimme gleich, unabhängig von der Fähigkeit des Wählers, die Fragen zu verstehen; Mehrheitsentscheidungen setzen sich häufig über Fachwissen hinweg (das Beispiel des Kopernikus); die Metapher von den Zellen des Körpers besagt, dass das politische Urteil denen gehören sollte, die dafür gerüstet sind; psychometrische Tests liefern das Kriterium der Berechtigung"
-distinguished_from = "Demokratie des allgemeinen Wahlrechts (gewichtet alle Stimmen gleich); Aristokratie (erbliche Autorität); Plutokratie (auf Reichtum beruhende Autorität); Monarchie (ein einzelner erblicher Herrscher); Theokratie (religiöse Autorität); Technokratie (spezialisierte Fachkompetenz statt allgemeiner Intelligenz); Meritokratie (nachgewiesene Leistung statt gemessener Intelligenz)"
-parallel_contemporary_articulations = "Plato's philosopher-kings (*Republic*); Confucian meritocratic civil-service tradition; twentieth-century technocracy movement (Howard Scott); Bertrand Russell's scientific-oligarchy engagement; epistocracy tradition (Jason Brennan, David Estlund); John Stuart Mill's plural-voting proposal; Robert Heinlein's political articulations; Singapore meritocratic-governance experiment"
-mainstream_critical_engagement = "Messvalidität (Stephen Jay Gould, *The Mismeasure of Man*); historische eugenische Bezüge (Galton und die Bilanz des 20. Jahrhunderts); demokratisch-egalitäre Einwände (Habermas, Rawls, Walzer); praktische Umsetzung und die Gefahr der Vereinnahmung"
-status_in_framework = "Grundlegende raëlianische Regierungslehre; das erste der sieben Neuen Gebote; eine richtungsweisende Orientierung für das Wassermann-Zeitalter, keine sofortige Reform"
-principal_corpus_treatment = "*The Book Which Tells the Truth* (Vorilhon, 1974), Sechstes Kapitel – die maßgebliche Formulierung; *Géniocratie* (Vorilhon, 1977) – die eigens gewidmete systematische Darstellung; spätere Einordnung in den weiteren Rahmen der Neuen Gebote"
+rows = [
+    ["type", "Raëlianische Lehre von der Regierung; das erste der sieben Neuen Gebote, die Vorilhon beim Kontakt im Dezember 1973 übermittelt wurden"],
+    ["principal_source", "*Das Buch, das die Wahrheit sagt* (Vorilhon, 1974), Sechstes Kapitel (Die neuen Gebote), Abschnitt ‚Geniokratie‘; *Géniocratie* (Vorilhon, 1977), die eigens gewidmete systematische Ausformulierung"],
+    ["core_articulation", "Eine „selektive Demokratie“, die die politische Berechtigung nach gemessener Intelligenz gewichtet – das Wahlrecht ist denjenigen vorbehalten, die mindestens 10 % über dem Bevölkerungsdurchschnitt liegen, öffentliche Ämter denjenigen, die mindestens 50 % darüber liegen"],
+    ["position_within_seven_commandments", "Erstes Neues Gebot; die Dimension der Regierung, neben Humanitarismus, Weltregierung, Entmilitarisierung, Wissenschaft als Religion, Pflege der Telepathie und den metaphysischen Klarstellungen"],
+    ["principal_argument_structure", "Die Demokratie des allgemeinen Wahlrechts gewichtet jede Stimme gleich, unabhängig von der Fähigkeit des Wählers, die Fragen zu verstehen; Mehrheitsentscheidungen setzen sich häufig über Fachwissen hinweg (das Beispiel des Kopernikus); die Metapher von den Zellen des Körpers besagt, dass das politische Urteil denen gehören sollte, die dafür gerüstet sind; psychometrische Tests liefern das Kriterium der Berechtigung"],
+    ["distinguished_from", "Demokratie des allgemeinen Wahlrechts (gewichtet alle Stimmen gleich); Aristokratie (erbliche Autorität); Plutokratie (auf Reichtum beruhende Autorität); Monarchie (ein einzelner erblicher Herrscher); Theokratie (religiöse Autorität); Technokratie (spezialisierte Fachkompetenz statt allgemeiner Intelligenz); Meritokratie (nachgewiesene Leistung statt gemessener Intelligenz)"],
+    ["parallel_contemporary_articulations", "Plato's philosopher-kings (*Republic*); Confucian meritocratic civil-service tradition; twentieth-century technocracy movement (Howard Scott); Bertrand Russell's scientific-oligarchy engagement; epistocracy tradition (Jason Brennan, David Estlund); John Stuart Mill's plural-voting proposal; Robert Heinlein's political articulations; Singapore meritocratic-governance experiment"],
+    ["mainstream_critical_engagement", "Messvalidität (Stephen Jay Gould, *The Mismeasure of Man*); historische eugenische Bezüge (Galton und die Bilanz des 20. Jahrhunderts); demokratisch-egalitäre Einwände (Habermas, Rawls, Walzer); praktische Umsetzung und die Gefahr der Vereinnahmung"],
+    ["status_in_framework", "Grundlegende raëlianische Regierungslehre; das erste der sieben Neuen Gebote; eine richtungsweisende Orientierung für das Wassermann-Zeitalter, keine sofortige Reform"],
+    ["principal_corpus_treatment", "*The Book Which Tells the Truth* (Vorilhon, 1974), Sechstes Kapitel – die maßgebliche Formulierung; *Géniocratie* (Vorilhon, 1977) – die eigens gewidmete systematische Darstellung; spätere Einordnung in den weiteren Rahmen der Neuen Gebote"],
+]
 +++
 
 **Geniocracy** (from Latin *genius*, "innate ability, natural talent," and
@@ -44,10 +46,10 @@ the first of the seven [New Commandments](../new-commandments/) that
 [Yahweh](../yahweh/) delivered to [Raël](../rael/) (Claude Vorilhon) during the
 December 1973 contact and that Vorilhon recorded in
 [*The Book Which Tells the Truth*](../../library/the-book-which-tells-the-truth/)
-(1974). {% claim(type="framework", id="woh-claim-0032") %}The doctrine proposes what its source calls a "selective democracy": the
+(1974). {% <claim type="framework" id="woh-claim-0032"> %}The doctrine proposes what its source calls a "selective democracy": the
 right to vote reserved for those whose measured intelligence is at least ten
 percent above the population average, and eligibility for public office reserved
-for those at least fifty percent above it.{% end %} Vorilhon set the doctrine out at
+for those at least fifty percent above it.{% </claim> %} Vorilhon set the doctrine out at
 length in a dedicated 1977 book, *Géniocratie* (English: *Geniocracy: Government
 of the People, for the People, by the Geniuses*), and founded the **Movement for
 Worldwide Geniocracy** the same year.

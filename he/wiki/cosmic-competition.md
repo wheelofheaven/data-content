@@ -27,20 +27,22 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "מושג של המסגרת; מבנה פרשני פנימי של הקורפוס המשלב כמה רמזים מחומר המקור הראלי לתיאור שיטתי של המצב הקוסמי־מדיני"
-basic_premise = "כמה אנושויות שנבראו בידי ברית האלוהים על כמה עולמות; כל אחת נבחנת מול הרף הנדרש לירושה (בגרות מוסרית ומדעית)"
-character = "Non-adversarial; evaluation rather than zero-sum conflict; multiple humanities can potentially qualify simultaneously"
-known_creations = "שלוש אנושויות ששרדו (לפי קריאת משל הזורע); כדור הארץ הוא אחת מהן; שתיים אחרות על כוכבי לכת 'קרובים יחסית'; ניסיון קודם אחד נכשל והוליד עולם של צמחים בלבד שעודנו קיים"
-qualification_categories = "בגרות מוסרית; בגרות מדעית; בגרות מדינית"
-operational_origin = "הגילוי בעידן הטלה (בסביבות 2,160–1,200 לפנה״ס) שהאלוהים עצמם נבראו, שהוביל לשינוי המדיניות ממגע ישיר למגע עקיף"
-explicit_articulation = "משל הזורע של ישוע (מתי יג 3–9, בערך 30 לספירה)"
-current_phase = "הערכה מבצעית של עידן הדלי; סף הירושה נעשה ניתן להכרעה בעשורים הנוכחיים"
-distinguished_from = "השרשרת הקוסמית (הדפוס החוזר הרחב); פרויקט כדור הארץ במובן הצר (פעולות הברית בצד הארצי); פתיחת עידן הדלי (השלב הנוכחי המסוים); האפוקליפסה (אירוע ההתגלות הרחב)"
-principal_text = "מתי יג:3–9 (משל הזורע); מתי יג:18–30 (פירושו של ישוע); מתי ו:10 (הבקשה המרכזית בתפילת ׳אבינו שבשמיים׳)"
-principal_framework_source = "*הספר המגלה את האמת* (וורילון/ראל, 1974), 'אנושויות מקבילות'"
+rows = [
+    ["type", "מושג של המסגרת; מבנה פרשני פנימי של הקורפוס המשלב כמה רמזים מחומר המקור הראלי לתיאור שיטתי של המצב הקוסמי־מדיני"],
+    ["basic_premise", "כמה אנושויות שנבראו בידי ברית האלוהים על כמה עולמות; כל אחת נבחנת מול הרף הנדרש לירושה (בגרות מוסרית ומדעית)"],
+    ["character", "Non-adversarial; evaluation rather than zero-sum conflict; multiple humanities can potentially qualify simultaneously"],
+    ["known_creations", "שלוש אנושויות ששרדו (לפי קריאת משל הזורע); כדור הארץ הוא אחת מהן; שתיים אחרות על כוכבי לכת 'קרובים יחסית'; ניסיון קודם אחד נכשל והוליד עולם של צמחים בלבד שעודנו קיים"],
+    ["qualification_categories", "בגרות מוסרית; בגרות מדעית; בגרות מדינית"],
+    ["operational_origin", "הגילוי בעידן הטלה (בסביבות 2,160–1,200 לפנה״ס) שהאלוהים עצמם נבראו, שהוביל לשינוי המדיניות ממגע ישיר למגע עקיף"],
+    ["explicit_articulation", "משל הזורע של ישוע (מתי יג 3–9, בערך 30 לספירה)"],
+    ["current_phase", "הערכה מבצעית של עידן הדלי; סף הירושה נעשה ניתן להכרעה בעשורים הנוכחיים"],
+    ["distinguished_from", "השרשרת הקוסמית (הדפוס החוזר הרחב); פרויקט כדור הארץ במובן הצר (פעולות הברית בצד הארצי); פתיחת עידן הדלי (השלב הנוכחי המסוים); האפוקליפסה (אירוע ההתגלות הרחב)"],
+    ["principal_text", "מתי יג:3–9 (משל הזורע); מתי יג:18–30 (פירושו של ישוע); מתי ו:10 (הבקשה המרכזית בתפילת ׳אבינו שבשמיים׳)"],
+    ["principal_framework_source", "*הספר המגלה את האמת* (וורילון/ראל, 1974), 'אנושויות מקבילות'"],
+]
 +++
 
-**Cosmic Competition** is the framework concept developed in the Wheel of Heaven corpus to organize the Raëlian source material's account of the broader cosmological situation in which Earth's humanity exists. {% claim(type="framework", id="woh-claim-0047") %}The framework reads Earth's humanity as one of multiple humanities created by the Elohim alliance on multiple worlds in our galactic neighborhood, with each humanity being evaluated against the standard of moral and scientific maturity required for **inheritance** — for receiving the alliance's accumulated knowledge and becoming the next link in the cosmic chain of creation.{% end %} The framework integrates several distinct strands of source material into a systematic account: the parable-of-the-sower passage of *The Book Which Tells the Truth* (1974), in which Jesus's parable is read as the explicit articulation of the multiple-humanities framework; the Aries-age discovery material concerning the Elohim's recognition that they themselves had been created within the same broader pattern; and the broader Aquarian-age inheritance-threshold material concerning the specific qualifications humanity must demonstrate.
+**Cosmic Competition** is the framework concept developed in the Wheel of Heaven corpus to organize the Raëlian source material's account of the broader cosmological situation in which Earth's humanity exists. {% <claim type="framework" id="woh-claim-0047"> %}The framework reads Earth's humanity as one of multiple humanities created by the Elohim alliance on multiple worlds in our galactic neighborhood, with each humanity being evaluated against the standard of moral and scientific maturity required for **inheritance** — for receiving the alliance's accumulated knowledge and becoming the next link in the cosmic chain of creation.{% </claim> %} The framework integrates several distinct strands of source material into a systematic account: the parable-of-the-sower passage of *The Book Which Tells the Truth* (1974), in which Jesus's parable is read as the explicit articulation of the multiple-humanities framework; the Aries-age discovery material concerning the Elohim's recognition that they themselves had been created within the same broader pattern; and the broader Aquarian-age inheritance-threshold material concerning the specific qualifications humanity must demonstrate.
 
 The framework's basic premise is straightforward: the Elohim civilization conducted creation experiments on multiple worlds, with the parable of the sower (Matthew 13:3-9, in the corpus's reading) preserving the specific record of four creation attempts of which three succeeded. The three successful humanities exist on Earth and on two other planets "relatively near to you" in the source's language. Each humanity is being evaluated, against the same standard, for whether it has reached the level of moral, scientific, and political maturity that would qualify it to receive the alliance's accumulated knowledge and continue the cosmic chain of creation. The competition is real in the specific sense that the alliance is comparing the development of multiple humanities and the first to reach the threshold becomes the inheritor — and the canon states the stakes plainly: the world that has not progressed "will be dominated by the other and annihilated" (TBWTT-4:88). The corpus adds no narrative of contact or rivalry between the humanities (woh-claim-0047).
 
@@ -359,8 +361,8 @@ Sendy's specific cosmic-competition development is more limited than the framewo
 
 The broader ancient-astronaut interpretive tradition includes various engagements with multiple-worlds questions. The principal cases:
 
-- {% wiki(slug="erich-von-daniken") %}**Erich von Däniken**{% end %} in *Chariots of the Gods* (1968) and successor works treats multiple-worlds creation as a possibility within his broader framework, but does not develop the specific cosmic-competition framework
-- {% wiki(slug="zecharia-sitchin") %}**Zecharia Sitchin**{% end %} in *The 12th Planet* (1976) and successor works develops a substantially different reading focused on the Anunnaki-Nibiru cosmology, with limited specific engagement with the cosmic-competition framework
+- {% <wiki slug="erich-von-daniken"> %}**Erich von Däniken**{% </wiki> %} in *Chariots of the Gods* (1968) and successor works treats multiple-worlds creation as a possibility within his broader framework, but does not develop the specific cosmic-competition framework
+- {% <wiki slug="zecharia-sitchin"> %}**Zecharia Sitchin**{% </wiki> %} in *The 12th Planet* (1976) and successor works develops a substantially different reading focused on the Anunnaki-Nibiru cosmology, with limited specific engagement with the cosmic-competition framework
 - **Various contemporary ancient-astronaut writers** (Tellinger, others) develop further engagements with multiple-worlds questions within their distinctive frameworks
 
 The corpus's cosmic-competition framework is structurally distinctive within the broader ancient-astronaut tradition in its specific integration of the parable-of-the-sower exegesis with the Aries-discovery material and the Aquarian-age inheritance-threshold material, producing a coherent framework that goes substantially beyond what the broader ancient-astronaut tradition has articulated.

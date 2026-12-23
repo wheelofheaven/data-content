@@ -25,15 +25,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Concept raëlien englobant ; les sept principales directives politiques, religieuses et culturelles transmises par Yahvé à Vorilhon lors du contact de décembre 1973"
-principal_source = "*Le Livre qui dit la vérité* (Vorilhon, 1974), sixième chapitre ; *Les extra-terrestres m'ont emmené sur leur planète* (Vorilhon, 1975), section « Les clés » ; *Accueillir les extra-terrestres* (Vorilhon, 1979) ; consolidé dans *Le Message donné par les extra-terrestres* (2005)"
-the_seven_commandments = "(1) Géniocratie — gouvernance politique ; (2) Humanitarisme — propriété et héritage ; (3) Gouvernement mondial — coordination politique ; (4) Démilitarisation — paix ; (5) La science comme religion — domaine religieux et culturel ; (6) Culture de la télépathie — développement cognitif ; (7) Éclaircissements métaphysiques — doctrine et cosmologie"
-source_textual_structure = "Chapitre VI originel de 1974 : quatre sections (Géniocratie, Humanitarisme, Gouvernement mondial, Votre mission), « Votre mission » exposant la tâche institutionnelle raëlienne à part des commandements structurels ; l'énumération en sept points est une consolidation ultérieure fidèle à l'ensemble du corpus"
-mosaic_decalogue_parallel = "Mis en regard du Décalogue mosaïque de l'ère du Bélier (Exode 20:1-17 ; Deutéronome 5:6-21) comme formulation qui lui succède à l'ère du Verseau ; tous deux transmis par Yahvé ; le passage se fait de l'interdiction éthique individuelle (« tu ne feras pas ») à la construction civilisationnelle collective (« vous développerez »)"
-distinguished_from = "Le Décalogue mosaïque (la formulation jumelle de l'ère du Bélier) ; la Mission raëlienne (la tâche institutionnelle mise à part dans la section « Votre mission » de 1974) ; l'Ambassade (l'exigence précise d'un bâtiment) ; l'Apocalypse (le moment du seuil) ; l'Âge d'or (la forme de vie que la mise en œuvre complète doit produire)"
-parallel_traditions = "Le Décalogue mosaïque ; le Code de sainteté et le Code deutéronomique ; le Sermon sur la montagne ; les cinq piliers de l'islam ; le Noble Chemin octuple et les cinq préceptes bouddhistes ; les *purushartha* hindous ; les cinq relations confucéennes ; la *République* et les *Lois* de Platon ; la tradition utopique (More, Bacon, Campanella) ; les programmes des Lumières, socialistes et démocratiques ; la Déclaration universelle des droits de l'homme (1948) ; les Objectifs de développement durable de l'ONU (2015)"
-status_in_framework = "Concept englobant fondateur réunissant les sept éléments du programme de l'ère du Verseau ; porteur pour l'architecture eschatologique et cosmologique du corpus"
-contingent_implementation = "Not immediate institutional change but directional orientation across centuries; long-term socio-political-cultural reorganization implementing the program at planetary civilizational scale"
+rows = [
+    ["type", "Concept raëlien englobant ; les sept principales directives politiques, religieuses et culturelles transmises par Yahvé à Vorilhon lors du contact de décembre 1973"],
+    ["principal_source", "*Le Livre qui dit la vérité* (Vorilhon, 1974), sixième chapitre ; *Les extra-terrestres m'ont emmené sur leur planète* (Vorilhon, 1975), section « Les clés » ; *Accueillir les extra-terrestres* (Vorilhon, 1979) ; consolidé dans *Le Message donné par les extra-terrestres* (2005)"],
+    ["the_seven_commandments", "(1) Géniocratie — gouvernance politique ; (2) Humanitarisme — propriété et héritage ; (3) Gouvernement mondial — coordination politique ; (4) Démilitarisation — paix ; (5) La science comme religion — domaine religieux et culturel ; (6) Culture de la télépathie — développement cognitif ; (7) Éclaircissements métaphysiques — doctrine et cosmologie"],
+    ["source_textual_structure", "Chapitre VI originel de 1974 : quatre sections (Géniocratie, Humanitarisme, Gouvernement mondial, Votre mission), « Votre mission » exposant la tâche institutionnelle raëlienne à part des commandements structurels ; l'énumération en sept points est une consolidation ultérieure fidèle à l'ensemble du corpus"],
+    ["mosaic_decalogue_parallel", "Mis en regard du Décalogue mosaïque de l'ère du Bélier (Exode 20:1-17 ; Deutéronome 5:6-21) comme formulation qui lui succède à l'ère du Verseau ; tous deux transmis par Yahvé ; le passage se fait de l'interdiction éthique individuelle (« tu ne feras pas ») à la construction civilisationnelle collective (« vous développerez »)"],
+    ["distinguished_from", "Le Décalogue mosaïque (la formulation jumelle de l'ère du Bélier) ; la Mission raëlienne (la tâche institutionnelle mise à part dans la section « Votre mission » de 1974) ; l'Ambassade (l'exigence précise d'un bâtiment) ; l'Apocalypse (le moment du seuil) ; l'Âge d'or (la forme de vie que la mise en œuvre complète doit produire)"],
+    ["parallel_traditions", "Le Décalogue mosaïque ; le Code de sainteté et le Code deutéronomique ; le Sermon sur la montagne ; les cinq piliers de l'islam ; le Noble Chemin octuple et les cinq préceptes bouddhistes ; les *purushartha* hindous ; les cinq relations confucéennes ; la *République* et les *Lois* de Platon ; la tradition utopique (More, Bacon, Campanella) ; les programmes des Lumières, socialistes et démocratiques ; la Déclaration universelle des droits de l'homme (1948) ; les Objectifs de développement durable de l'ONU (2015)"],
+    ["status_in_framework", "Concept englobant fondateur réunissant les sept éléments du programme de l'ère du Verseau ; porteur pour l'architecture eschatologique et cosmologique du corpus"],
+    ["contingent_implementation", "Not immediate institutional change but directional orientation across centuries; long-term socio-political-cultural reorganization implementing the program at planetary civilizational scale"],
+]
 +++
 
 **The New Commandments** are, in the Wheel of Heaven framework, the seven
@@ -60,10 +62,10 @@ proposals. Each names a dimension of the same Aquarian-age reorganization, and
 each has, or will have, its own dedicated entry; the summaries below give only
 enough to place them.
 
-**1. [Geniocracy](../geniocracy/) — governance.** {% claim(type="framework", id="woh-claim-0032") %}A "selective democracy" that
+**1. [Geniocracy](../geniocracy/) — governance.** {% <claim type="framework" id="woh-claim-0032"> %}A "selective democracy" that
 ties political eligibility to measured intelligence: voting for those at least
 ten percent above the population average, eligibility for office for those at
-least fifty percent above.{% end %} The source argues the case through the
+least fifty percent above.{% </claim> %} The source argues the case through the
 cells-of-the-body metaphor — the foot does not vote on what the hand should
 lift — and through the example of Copernicus, condemned by a majority that
 lacked the knowledge to judge him.
@@ -191,9 +193,9 @@ socio-political-cultural core of a larger Aquarian-age plan that also includes
 the Mission and [Embassy](../embassy/) (the institutional task
 set apart in 1974), the [Apocalypse](../apocalypse/) as the threshold the age
 must navigate, and the [Golden Age](../golden-age/) as the form of life that
-full implementation is meant to produce. {% claim(type="framework", id="woh-claim-0033") %}The related doctrines of
+full implementation is meant to produce. {% <claim type="framework" id="woh-claim-0033"> %}The related doctrines of
 [Paradism](../paradism/) and [Cyberparadism](../cyberparadism/) work out the
-post-scarcity, post-money end-state toward which Humanitarianism points.{% end %}
+post-scarcity, post-money end-state toward which Humanitarianism points.{% </claim> %}
 
 ## Comparative and critical perspectives
 

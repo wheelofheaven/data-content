@@ -25,17 +25,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Wahrscheinlichkeitsformel, die die Anzahl der nachweisbaren, kommunikationsfähigen außerirdischen Zivilisationen in der Milchstraße als Produkt aus sieben Faktoren ausdrückt"
-formulated_by = "Frank Drake (1930–2022); 1. November 1961 am National Radio Astronomy Observatory, Green Bank, West Virginia, für die erste SETI-Konferenz (das Treffen des „Order of the Dolphin“)"
-equation = "N = R* \u00d7 fp \u00d7 ne \u00d7 fl \u00d7 fi \u00d7 fc \u00d7 L"
-parameters = "R* (Sternentstehungsrate); fp (Anteil der Sterne mit Planeten); ne (Anzahl bewohnbarer Planeten pro Stern mit Planeten); fl (Anteil der bewohnbaren Planeten, auf denen Leben entsteht); fi (Anteil mit Intelligenz); fc (Anteil mit nachweisbarer Kommunikation); L (Lebensdauer kommunizierender Zivilisationen)"
-principal_purpose = "Eine Agenda, die die Fragen ordnet, mit denen sich ein SETI-Programm befassen muss; „eine Art, unsere Unwissenheit zu quantifizieren“ (Drake) – nicht in erster Linie ein Rechenwerkzeug"
-parameter_constraint_status = "Astronomical parameters (R*, fp, ne) substantially constrained post-1995 through exoplanet revolution; biological and civilizational parameters (fl, fi, fc, L) remain substantively contested"
-principal_reformulations = "Sara Seager's biosignature-detection equation (2013); Adam Frank and Woodruff Sullivan archaeological reformulation (2016); Anders Sandberg, Eric Drexler, Toby Ord uncertainty-propagation analysis (2018)"
-principal_framing_question = "The Fermi Paradox (1950): given optimistic parameter estimates implying substantial galactic civilization counts, why don't we observe any?"
-corpus_position = "Der Rahmen betrachtet die Gleichung als solide Wissenschaft, liest das von ihr erzeugte Fermi-Paradoxon aber als bereits gelöst – der in der raëlianischen Quelle berichtete Kontakt mit den Elohim legt N als größer als eins fest, statt es der Schätzung zu überlassen"
-distinguished_from = "Das umfassendere SETI-Programm (die Gleichung ist ein Teil davon); das Fermi-Paradoxon (die Frage, die die optimistischen Werte der Gleichung aufwerfen); die Seager-Gleichung (auf Biosignaturen ausgerichtet, 2013); die archäologische Frank-Sullivan-Gleichung (vergangene statt gegenwärtiger Zivilisationen, 2016)"
-status_in_framework = "Substantive contemporary scientific formulation engaged within corpus framework's broader astrobiology engagement; principal resolution to Fermi Paradox articulated through alliance-contact framework"
+rows = [
+    ["type", "Wahrscheinlichkeitsformel, die die Anzahl der nachweisbaren, kommunikationsfähigen außerirdischen Zivilisationen in der Milchstraße als Produkt aus sieben Faktoren ausdrückt"],
+    ["formulated_by", "Frank Drake (1930–2022); 1. November 1961 am National Radio Astronomy Observatory, Green Bank, West Virginia, für die erste SETI-Konferenz (das Treffen des „Order of the Dolphin“)"],
+    ["equation", "N = R* \u00d7 fp \u00d7 ne \u00d7 fl \u00d7 fi \u00d7 fc \u00d7 L"],
+    ["parameters", "R* (Sternentstehungsrate); fp (Anteil der Sterne mit Planeten); ne (Anzahl bewohnbarer Planeten pro Stern mit Planeten); fl (Anteil der bewohnbaren Planeten, auf denen Leben entsteht); fi (Anteil mit Intelligenz); fc (Anteil mit nachweisbarer Kommunikation); L (Lebensdauer kommunizierender Zivilisationen)"],
+    ["principal_purpose", "Eine Agenda, die die Fragen ordnet, mit denen sich ein SETI-Programm befassen muss; „eine Art, unsere Unwissenheit zu quantifizieren“ (Drake) – nicht in erster Linie ein Rechenwerkzeug"],
+    ["parameter_constraint_status", "Astronomical parameters (R*, fp, ne) substantially constrained post-1995 through exoplanet revolution; biological and civilizational parameters (fl, fi, fc, L) remain substantively contested"],
+    ["principal_reformulations", "Sara Seager's biosignature-detection equation (2013); Adam Frank and Woodruff Sullivan archaeological reformulation (2016); Anders Sandberg, Eric Drexler, Toby Ord uncertainty-propagation analysis (2018)"],
+    ["principal_framing_question", "The Fermi Paradox (1950): given optimistic parameter estimates implying substantial galactic civilization counts, why don't we observe any?"],
+    ["corpus_position", "Der Rahmen betrachtet die Gleichung als solide Wissenschaft, liest das von ihr erzeugte Fermi-Paradoxon aber als bereits gelöst – der in der raëlianischen Quelle berichtete Kontakt mit den Elohim legt N als größer als eins fest, statt es der Schätzung zu überlassen"],
+    ["distinguished_from", "Das umfassendere SETI-Programm (die Gleichung ist ein Teil davon); das Fermi-Paradoxon (die Frage, die die optimistischen Werte der Gleichung aufwerfen); die Seager-Gleichung (auf Biosignaturen ausgerichtet, 2013); die archäologische Frank-Sullivan-Gleichung (vergangene statt gegenwärtiger Zivilisationen, 2016)"],
+    ["status_in_framework", "Substantive contemporary scientific formulation engaged within corpus framework's broader astrobiology engagement; principal resolution to Fermi Paradox articulated through alliance-contact framework"],
+]
 +++
 
 **The Drake equation** is a formula for estimating the number of communicative
@@ -177,10 +179,10 @@ remained on Earth in continuing relationship with humanity — stayed close to t
 human population and the home world supervised from a distance. On this reading
 the galaxy is not empty; it is discreet.
 
-The equation keeps its value even so. {% claim(type="inferred", id="woh-claim-0067") %}Its four unconstrained terms —
+The equation keeps its value even so. {% <claim type="inferred" id="woh-claim-0067"> %}Its four unconstrained terms —
 f<sub>l</sub>, f<sub>i</sub>, f<sub>c</sub>, and L — describe the *general*
 galactic population, and about that broader census the framework claims no
-special knowledge.{% end %} The Elohim are one known civilization, not a survey of the
+special knowledge.{% </claim> %} The Elohim are one known civilization, not a survey of the
 Milky Way (the corpus reading of the wider field of civilizations is developed in
 [Cosmic Competition](../cosmic-competition/)). The framework resolves Earth's own
 case without pretending to have solved the equation for everyone else's.

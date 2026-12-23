@@ -24,14 +24,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "여러 문화에서 종교적·우주론적·형이상학적 의미를 부여받은 기하학적 형태, 비율, 비례의 총체. 성스러운 건축에서 기하학적 비율을 문화 간에 사용한 기록과, 그러한 형태가 고유한 의미를 지닌다고 보는 해석 전통을 모두 포함합니다"
-principal_geometric_forms = "황금비(φ ≈ 1.618); 플라톤 입체; 베시카 피스키스; 생명의 꽃; 생명의 나무 / 세피로트 도해; 스리 얀트라; 만다라; 원의 정사각형화; π와 √2 / √3의 관계; 조화 비율"
-historical_roots = "피타고라스(기원전 약 570-495); 플라톤(기원전 약 428-348; *티마이오스*); 비트루비우스(기원전 약 80-15; *건축십서*); 헤르메스주의 전통; 유클리드; 중세 스콜라와 대성당 건축가 전통; 르네상스의 부흥(파치올리, 레오나르도)"
-modern_revival = "신지학(블라바츠키); 인지학(슈타이너); 슈발레 드 뤼비크(이집트 상징론); 로버트 롤러; 키스 크리치로; 존 미셸; 드룬발로 멜기세덱; 레오노라 리트; 랜들 칼슨"
-corpus_position = "성스러운 건축에서 기하학적 비율을 문화 간에 사용한 기록과 특정 형태의 종교적·상징적 사용을 받아들입니다. 비전적 신성 기하학 전통은 서술적으로 다루되 그 가장 강한 형이상학적·인과적 주장은 채택하지 않으며, 동맹이 전수한 특정 기하학적 내용은 보릴롱과 상디의 원전을 통해 읽습니다"
-principal_corpus_engagement = "라엘리안 무한의 상징(다윗의 별 + 만자). 성막과 언약궤의 비례 사양. 플라톤 *Timaeus* 35b의 수적·기하학적 내용에 대한 상디의 분석. 전수된 전통의 일부로 읽는 문화 간 기하학적·상징적 내용"
-distinguished_from = "순수 수학(종교적 헌신 없는 기하학적 내용), 건축(구조적·미적 사용), 장식적 기하학 미술(종교적 틀 없는 장식), 가장 강한 '의식에 작용하는 기하학' 주장(서술적으로 다루되 채택하지 않음)"
-status_in_framework = "여러 층위에서 다룹니다. 기록된 문화 간 패턴은 실재하는 것으로 취급하며, 동맹 전수 해석은 확립된 사실이 아니라 공통 인지 및 전파와 나란히 놓이는 유보적 설명 틀의 하나로 제시합니다"
+rows = [
+    ["type", "여러 문화에서 종교적·우주론적·형이상학적 의미를 부여받은 기하학적 형태, 비율, 비례의 총체. 성스러운 건축에서 기하학적 비율을 문화 간에 사용한 기록과, 그러한 형태가 고유한 의미를 지닌다고 보는 해석 전통을 모두 포함합니다"],
+    ["principal_geometric_forms", "황금비(φ ≈ 1.618); 플라톤 입체; 베시카 피스키스; 생명의 꽃; 생명의 나무 / 세피로트 도해; 스리 얀트라; 만다라; 원의 정사각형화; π와 √2 / √3의 관계; 조화 비율"],
+    ["historical_roots", "피타고라스(기원전 약 570-495); 플라톤(기원전 약 428-348; *티마이오스*); 비트루비우스(기원전 약 80-15; *건축십서*); 헤르메스주의 전통; 유클리드; 중세 스콜라와 대성당 건축가 전통; 르네상스의 부흥(파치올리, 레오나르도)"],
+    ["modern_revival", "신지학(블라바츠키); 인지학(슈타이너); 슈발레 드 뤼비크(이집트 상징론); 로버트 롤러; 키스 크리치로; 존 미셸; 드룬발로 멜기세덱; 레오노라 리트; 랜들 칼슨"],
+    ["corpus_position", "성스러운 건축에서 기하학적 비율을 문화 간에 사용한 기록과 특정 형태의 종교적·상징적 사용을 받아들입니다. 비전적 신성 기하학 전통은 서술적으로 다루되 그 가장 강한 형이상학적·인과적 주장은 채택하지 않으며, 동맹이 전수한 특정 기하학적 내용은 보릴롱과 상디의 원전을 통해 읽습니다"],
+    ["principal_corpus_engagement", "라엘리안 무한의 상징(다윗의 별 + 만자). 성막과 언약궤의 비례 사양. 플라톤 *Timaeus* 35b의 수적·기하학적 내용에 대한 상디의 분석. 전수된 전통의 일부로 읽는 문화 간 기하학적·상징적 내용"],
+    ["distinguished_from", "순수 수학(종교적 헌신 없는 기하학적 내용), 건축(구조적·미적 사용), 장식적 기하학 미술(종교적 틀 없는 장식), 가장 강한 '의식에 작용하는 기하학' 주장(서술적으로 다루되 채택하지 않음)"],
+    ["status_in_framework", "여러 층위에서 다룹니다. 기록된 문화 간 패턴은 실재하는 것으로 취급하며, 동맹 전수 해석은 확립된 사실이 아니라 공통 인지 및 전파와 나란히 놓이는 유보적 설명 틀의 하나로 제시합니다"],
+]
 +++
 
 **Sacred Geometry** is the body of geometric forms, ratios, and proportions to
@@ -50,9 +52,9 @@ each should be handled. That specific ratios recur in sacred buildings and
 diagrams is well supported by architectural history and mathematical analysis.
 That those forms possess intrinsic metaphysical power, or encode a hidden
 universal wisdom, is a far stronger claim with far weaker support. The
-[Wheel of Heaven](../wheel-of-heaven/) {% claim(type="inferred", id="woh-claim-0058") %}framework accepts the documented pattern,
+[Wheel of Heaven](../wheel-of-heaven/) {% <claim type="inferred" id="woh-claim-0058"> %}framework accepts the documented pattern,
 engages the esoteric tradition as an adjacent body of scholarship, and reserves
-judgement on the strongest metaphysical claims{% end %} — while adding one reading of its
+judgement on the strongest metaphysical claims{% </claim> %} — while adding one reading of its
 own, offered as a working hypothesis rather than as fact: that part of the shared
 geometric knowledge was taught to early cultures rather than discovered
 independently.

@@ -101,13 +101,13 @@ old — and, in parts, far older than that. Viewers came out arguing about
 stranger stands at a threshold. The phrase is Nolan's invention; Homer never
 uses it. What it renders is real: *xenia*, the guest-friendship that Homeric
 society treats as the difference between the human world and the world
-outside it.{{ footnote(id="1") }} A modern adaptation coined a law, and the
+outside it.{{ <footnote id="1" /> }} A modern adaptation coined a law, and the
 coinage points straight back at a genuine ancient institution — which points,
 in turn, at something older still.
 
 That chain — adaptation, ancient source, older structure — is the subject of
 this Explainer. Nolan did not invent this world. Homer did not entirely
-invent it either.{{ footnote(id="2") }} The *Odyssey* never introduces its
+invent it either.{{ <footnote id="2" /> }} The *Odyssey* never introduces its
 cosmology. Poseidon's grudge, Athena's patronage, Zeus's council, Hermes
 running errands across the sea, Calypso on her island, the Cyclopes, the dead
 drinking blood at the edge of the world: none of this is explained, because
@@ -123,8 +123,8 @@ tradition that made the poem; the gods the poem takes for granted; the
 Anatolian and Near Eastern myths those gods demonstrably inherit; the Bronze
 Age memories embedded in the verse; and the scientific question of what oral
 transmission can and cannot preserve. Only then, with the trench walls
-exposed, does it ask what the {% wiki(slug="wheel-of-heaven") %}Wheel of
-Heaven{% end %} hypothesis proposes to read in them.
+exposed, does it ask what the {% <wiki slug="wheel-of-heaven"> %}Wheel of
+Heaven{% </wiki> %} hypothesis proposes to read in them.
 
 ## The singer, not the book
 
@@ -179,7 +179,7 @@ poet of the *Iliad*. The disagreements are real. The shared ground matters
 more here: the poem as we have it is the visible end of a long transmission
 line, with language demonstrably older than its fixing — verses that only
 scan if a consonant lost before the classical period is silently restored,
-formulas preserving grammatical cases that spoken Greek had abandoned.{{ footnote(id="3") }}
+formulas preserving grammatical cases that spoken Greek had abandoned.{{ <footnote id="3" /> }}
 
 For an investigation of cultural memory, this changes the instrument
 entirely. The *Odyssey* is not a witness statement from the Bronze Age. It is
@@ -268,7 +268,7 @@ sources.
 ## Greece was not an island
 
 The decisive change in twentieth-century
-{% wiki(slug="comparative-mythology") %}comparative scholarship{% end %} on
+{% <wiki slug="comparative-mythology"> %}comparative scholarship{% </wiki> %} on
 Greek myth was geographic: the Aegean stopped being studied as a sealed
 container. Greece
 sits at the western end of a corridor — Anatolia, Cyprus, the Levant,
@@ -305,18 +305,18 @@ give — tells how kingship in heaven passed through violence: Ouranos (Sky)
 suppresses his children inside Earth; Kronos, youngest of them, takes the
 sickle from his mother:
 
-{% library(book="theogony-woh", chapter=1, verse=178, verse_end=182) %}
+{% <library book="theogony-woh" chapter={1} verse={178} verse_end={182}> %}
 and the son reached out from the ambush with his
 left hand, and with his right he grasped the huge sickle,
 long and jagged-toothed, and swiftly he reaped the genitals
 of his own father, and flung them back to be carried away
 behind him; and not in vain did they fly from his hand;
-{% end %}
+{% </library> %}
 
 Kronos in turn, warned that his own son will depose him, swallows his
 children at birth — Hestia, Demeter, Hera, Hades, Poseidon — until Rhea hides
 the infant Zeus, who returns to overthrow him
-({% libref(book="theogony-woh", chapter=1, verse=453) %}Theogony 453-467{% end %}).
+({% <libref book="theogony-woh" chapter={1} verse={453}> %}Theogony 453-467{% </libref> %}).
 Sky, then the crooked-counselled harvester, then the storm god: three
 generations, two coups.
 
@@ -345,13 +345,13 @@ bends the inherited plot to its own social obsessions.
 
 After the Titanomachy — ten years of war between the older gods and the
 younger, shaking Olympus to its base
-({% libref(book="theogony-woh", chapter=1, verse=678) %}Theogony 678-686{% end %})
+({% <libref book="theogony-woh" chapter={1} verse={678}> %}Theogony 678-686{% </libref> %})
 — Hesiod gives Zeus one final enemy. Earth bears Typhoeus, a thing with "a
 hundred heads of a serpent, a dread dragon, flickering with dark tongues"
-({% libref(book="theogony-woh", chapter=1, verse=825) %}Theogony 825-826{% end %}),
+({% <libref book="theogony-woh" chapter={1} verse={825}> %}Theogony 825-826{% </libref> %}),
 and the storm god burns him down with the thunderbolt until the earth melts
 "like tin heated by the craft of young men in well-bored crucibles"
-({% libref(book="theogony-woh", chapter=1, verse=862) %}Theogony 862-863{% end %})
+({% <libref book="theogony-woh" chapter={1} verse={862}> %}Theogony 862-863{% </libref> %})
 and hurls him into Tartarus.
 
 The single combat of storm god and serpentine monster is the most widely
@@ -363,8 +363,8 @@ the Sea, with weapons forged and named by the craftsman god — the cycle is
 now available in the corpus's own translation in the
 [library](/library/baal-cycle-woh/) — and the Ugaritic serpent Litan, "the
 fleeing serpent, the twisting serpent," resurfaces nearly word for word,
-half a millennium later, as the {% wiki(slug="leviathan") %}Leviathan{% end %}
-of Isaiah 27:1.{{ footnote(id="4") }} In Babylon, Marduk takes the storm's
+half a millennium later, as the {% <wiki slug="leviathan"> %}Leviathan{% </wiki> %}
+of Isaiah 27:1.{{ <footnote id="4" /> }} In Babylon, Marduk takes the storm's
 weapons against Tiamat, the primordial sea, and builds heaven from her split
 body. Even the geography converges: the Song of Ullikummi has Teshub confront
 a monstrous challenger from the slopes of Mount Hazzi — the peak on the
@@ -374,12 +374,12 @@ Lane Fox showed in *Travelling Heroes* (2008), Euboean Greeks of the eighth
 century were sailing directly beneath that mountain. A story with an address
 is a story with a transmission route.
 
-{% info(title="Explore the data") %}
+{% <info title="Explore the data"> %}
 The combat-myth family — champion, adversary, chaos-form, weapon, outcome,
 across eight traditions — is tabulated in the
 [Theomachy Cross-References](/datasets/theomachy-crossrefs/) dataset, as
 downloadable CC0 CSV and JSON.
-{% end %}
+{% </info> %}
 
 ### The assembly of the gods
 
@@ -388,11 +388,11 @@ Mesopotamian literature convenes the *puḫur ilāni*, the assembly of the gods,
 to elect kings, authorise the Flood, and try cases; Ugaritic texts gather
 "the assembly of the sons of El" on the mountain of El; and the Hebrew Bible
 preserves the same institution in a psalm the corpus has examined repeatedly
-in its {% wiki(slug="plurality-of-gods") %}plurality readings{% end %}:
+in its {% <wiki slug="plurality-of-gods"> %}plurality readings{% </wiki> %}:
 
-{% library(book="psalms", chapter=82, verse=1) %}
+{% <library book="psalms" chapter={82} verse={1}> %}
 God standeth in the assembly of God, he judgeth among the gods.
-{% end %}
+{% </library> %}
 
 The parallel must be handled with the discipline it deserves. These are not
 "the same council." The Olympian assembly is a noble household quarrelling
@@ -415,13 +415,13 @@ one text. Hesiod tells how Zeus, angered by a sacrificial trick, withholds
 fire from humanity, and how one member of the divine class breaks the
 embargo:
 
-{% library(book="theogony-woh", chapter=1, verse=565, verse_end=569) %}
+{% <library book="theogony-woh" chapter={1} verse={565} verse_end={569}> %}
 But the good son of Iapetos deceived him,
 having stolen the far-seen gleam of unwearying fire
 in a hollow fennel-stalk; and it stung him to the depths of his heart,
 Zeus who thunders on high, and it angered his dear heart
 when he saw among men the far-seen gleam of fire.
-{% end %}
+{% </library> %}
 
 Prometheus is punished with the eagle and the liver; humanity is punished
 with Pandora; but the fire stays given, and with it — in the fuller version
@@ -436,7 +436,7 @@ structure that recurs is precise: **civilisational knowledge reaches humanity
 from the divine class, against or around the will of its ruler, through a
 sympathetic insider — and the transfer is treated as a crime.** Mainstream
 comparative scholarship registers the pattern as a mytheme, one of the
-best-attested in the {% wiki(slug="mytheme") %}motif inventory{% end %}. Why
+best-attested in the {% <wiki slug="mytheme"> %}motif inventory{% </wiki> %}. Why
 this particular plot, of all plots, should be the one so many traditions
 agree on is a question usually left standing.
 
@@ -515,7 +515,7 @@ foot — the vehicle remembered, its tactical use forgotten. The decipherment
 of Linear B by Michael Ventris in 1952 pushed the record deeper: the tablets
 of Pylos and Knossos, administrative documents of the fourteenth and
 thirteenth centuries BCE, already record offerings to Zeus, Hera, Hermes, and — dominant at
-Pylos, exactly as he dominates the *Odyssey*'s theology — Poseidon.{{ footnote(id="5") }}
+Pylos, exactly as he dominates the *Odyssey*'s theology — Poseidon.{{ <footnote id="5" /> }}
 Names, gods, objects, and institutions crossed the gap. The wreck of the
 Bronze Age world was carried, in solution, inside the verse.
 
@@ -527,7 +527,7 @@ knew, and destruction layers — Troy VI, Troy VIIa — falling between roughly
 1300 and 1180 BCE. Hittite state archives of the same century know a
 kingdom called Wilusa in that corner of Anatolia, a treaty with its king
 Alaksandu, a power called Ahhiyawa across the sea, and, in one letter, a
-past armed conflict "over Wilusa."{{ footnote(id="6") }} None of this is
+past armed conflict "over Wilusa."{{ <footnote id="6" /> }} None of this is
 Homer's war. All of it is the kind of sediment — a real place, real
 friction, real names in roughly the right shapes — that a poetic tradition
 can build a war around.
@@ -544,7 +544,7 @@ the age of heroes crossed that gap in one vehicle only — sung verse. When
 the alphabet arrived and the epics were eventually fixed, one of the
 earliest alphabetic inscriptions in existence, scratched on a cup in a
 colonial grave on Ischia, was already joking about Nestor's
-goblet.{{ footnote(id="7") }}
+goblet.{{ <footnote id="7" /> }}
 
 But the same dossier shows, just as clearly, what transmission does to its
 cargo. The German Egyptologist **Jan Assmann**, whose *Cultural Memory and
@@ -561,10 +561,10 @@ drifts toward the schematic and the memorable. Hesiod's own Muses, in the
 proem of the *Theogony*, state the epistemic terms with a candour no modern
 source-critic has improved on:
 
-{% library(book="theogony-woh", chapter=1, verse=27, verse_end=28) %}
+{% <library book="theogony-woh" chapter={1} verse={27} verse_end={28}> %}
 we know how to speak many false things that resemble genuine ones,
 and we know, when we wish, how to utter what is true.
-{% end %}
+{% </library> %}
 
 So the calibration, stated carefully: oral epic tradition preserves
 **structures, names, objects, relationships, and images** with demonstrable,
@@ -591,33 +591,33 @@ a hearing. A hearing — not a verdict.
 Everything to this point is mainstream scholarship, stated with its own
 confidence levels. What follows is not, and the corpus's practice is to say
 so plainly: this section reads the same material through the
-{% wiki(slug="raelism") %}Raëlian{% end %} canon, and its epistemic status
+{% <wiki slug="raelism"> %}Raëlian{% </wiki> %} canon, and its epistemic status
 is `speculative` — interpretive synthesis beyond what any single source
-states.{{ footnote(id="8") }}
+states.{{ <footnote id="8" /> }}
 
 The canon's own claim about Greece is brief and specific. In *The Book
-Which Tells the Truth* (1974), the {% wiki(slug="elohim") %}Elohim{% end %}
+Which Tells the Truth* (1974), the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}
 messenger lists the regions where the creators maintained installations,
 and Greece is named — with its mythology characterised as testimony:
 
-{% library(book="the-book-which-tells-the-truth", chapter=5, verse=54) %}
+{% <library book="the-book-which-tells-the-truth" chapter={5} verse={54}> %}
 The Kabbalah is the book closest to the truth, but almost all the religious books allude to us more or less clearly, especially in the countries where the creators had bases: in the cordillera of the Andes, in the Himalayas, in Greece where Mythology also contains great testimonies, the Buddhist religion, the Islamic, the Mormons — it would take pages to cite all the religions and sects that testify in a more or less obscure way to our work.
-{% end %}
+{% </library> %}
 
 On the canon's account, then, Greek mythology is not a foreign country to
 the biblical material the corpus usually works in. Both are downstream of
 the same history: a small, technologically advanced civilisation — the
-Elohim, whose {% wiki(slug="council-of-the-eternals") %}Council of the
-Eternals{% end %} under {% wiki(slug="yahweh") %}Yahweh{% end %} governed
+Elohim, whose {% <wiki slug="council-of-the-eternals"> %}Council of the
+Eternals{% </wiki> %} under {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %} governed
 the Earth project — its internal factional conflict, and the long cultural
 digestion of both by the humans who witnessed them. The corpus develops
 that reading systematically in the
-{% wiki(slug="theomachy") %}Theomachy{% end %} entry: {% claim(type="framework", id="woh-claim-0008") %}the war between an
+{% <wiki slug="theomachy"> %}Theomachy{% </wiki> %} entry: {% <claim type="framework" id="woh-claim-0008"> %}the war between an
 older displaced generation of divine figures and a younger established
 pantheon, preserved from Greece to Mesoamerica, is read as common memory of
-the Council-Serpentine conflict{% end %} — the political-military struggle that runs
-from the Eden disclosure through the {% wiki(slug="great-flood") %}Great
-Flood{% end %} to the negotiated pardon, across the
+the Council-Serpentine conflict{% </claim> %} — the political-military struggle that runs
+from the Eden disclosure through the {% <wiki slug="great-flood"> %}Great
+Flood{% </wiki> %} to the negotiated pardon, across the
 [Age of Cancer](/timeline/age-of-cancer/), the
 [Age of Gemini](/timeline/age-of-gemini/), and the
 [Age of Taurus](/timeline/age-of-taurus/).
@@ -629,28 +629,28 @@ gods behave like a governing class because, on this reading, the tradition
 is remembering one: councils and portfolios, factions and favourites,
 presidency and dissent — the institutional texture the
 ethnographic inventory kept finding is the texture of the Council itself.
-{% claim(type="speculative", id="woh-claim-0004") %}The succession myth — power passing violently between generations of the
+{% <claim type="speculative" id="woh-claim-0004"> %}The succession myth — power passing violently between generations of the
 divine class, the elders confined below — parallels the corpus's account of
 generational political conflict among the creators, with the defeated
-faction driven into concealment{% end %}; the Titanomachy's imprisoned elders and
-the {% wiki(slug="dragons") %}sea-dwelling dragon{% end %} of the Hebrew
+faction driven into concealment{% </claim> %}; the Titanomachy's imprisoned elders and
+the {% <wiki slug="dragons"> %}sea-dwelling dragon{% </wiki> %} of the Hebrew
 prophets are read as two cultural memories of the same marginalised party.
 The storm-god-against-serpent armature, tabulated across eight traditions
 in the dataset above, is read as the war itself — Council forces against
-the {% wiki(slug="serpentine-rebellion") %}Serpentine faction{% end %} —
+the {% <wiki slug="serpentine-rebellion"> %}Serpentine faction{% </wiki> %} —
 each tradition preserving the conflict in its own political vocabulary. The
 divine assemblies of Greece, Mesopotamia, Ugarit, and Psalm 82 are read as
 memories of one deliberative institution seen from different provinces of
 its jurisdiction. Human-divine interbreeding — Alcinous's kinship claim,
 the demigod genealogies, the Giants — connects to the
-{% wiki(slug="nephilim") %}Nephilim{% end %} material the corpus treats in
+{% <wiki slug="nephilim"> %}Nephilim{% </wiki> %} material the corpus treats in
 [*Watchers and the Nephilim*](/articles/watchers-and-the-nephilim/); the
 Gigantomachy's rule that the Giants could only be defeated with a mortal's
 help reads, on this account, like a remembered fact about a war in which
 humans fought. And Prometheus — a member of the divine class who transfers
 civilisational knowledge to humanity against the ruler's embargo and is
 savagely punished for it — occupies, structurally, the exact position the
-canon assigns to {% wiki(slug="lucifer") %}Lucifer{% end %}: the
+canon assigns to {% <wiki slug="lucifer"> %}Lucifer{% </wiki> %}: the
 sympathetic insider whose disclosure begins the whole conflict. The corpus
 reads the recurrence of this precise plot — knowledge, embargo, insider,
 punishment — as the strongest single Greek testimony, because it is the
@@ -727,7 +727,7 @@ forbids structure surviving that long; nothing in it licenses the
 assumption either. The honest statement is that the required fidelity is
 far beyond anything independently verified.
 
-Fourth, the {% wiki(slug="neo-euhemerism") %}category-substitution{% end %}
+Fourth, the {% <wiki slug="neo-euhemerism"> %}category-substitution{% </wiki> %}
 objection, which mainstream scholars of religion have pressed against
 Raëlism specifically: Susan Palmer, George Chryssides, and Stefano
 Bigliardi have each argued, in different registers, that translating gods
@@ -773,7 +773,7 @@ right, no tradition on Earth was ever able to forget.
 
 - [*The East Face of Homer*](/articles/the-east-face-of-homer/) — the second half of this pair: the corridor of Near Eastern transmission behind the strata excavated here, what the borrowing can and cannot prove, and the canon's reading of Greece inside the Elohimian sphere.
 - [*The Rain Over Helicon*](/articles/the-rain-over-helicon/) — the method audit behind both: how M. L. West grades a comparative case across Hesiod, Homer, poetic craft, and the contact routes, and where documented transmission stops and the framework reading begins.
-- The {% wiki(slug="theomachy") %}Theomachy{% end %} entry develops the corpus's full reading of the battle-of-the-gods pattern, including the Titanomachy and Gigantomachy sections summarised here.
+- The {% <wiki slug="theomachy"> %}Theomachy{% </wiki> %} entry develops the corpus's full reading of the battle-of-the-gods pattern, including the Titanomachy and Gigantomachy sections summarised here.
 - [*The Book Closest to the Truth*](/articles/the-book-closest-to-the-truth/) examines the canonical passage (TBWTT 5:54) on which this article's speculative layer rests.
 - [*Watchers and the Nephilim*](/articles/watchers-and-the-nephilim/) treats the human-divine interbreeding material in its biblical and Enochic forms.
 - [*Anunnaki and the Elohim*](/articles/anunnaki-and-the-elohim/) performs this article's exercise for Mesopotamia.

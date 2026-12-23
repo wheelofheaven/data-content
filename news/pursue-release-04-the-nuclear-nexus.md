@@ -41,7 +41,7 @@ On July 10, 2026 — four weeks after Release 03 — the United States Departmen
 
 That last addition is the tranche's defining structural feature. Where Release 03's news was the arrival of the civilian intelligence and law-enforcement agencies, Release 04's is the arrival of the **custodian of the nation's nuclear-weapons complex**. And the two files the Department and mainstream coverage lead with both take that complex as their setting.
 
-{{ figure(src="news/pursue-04-los-alamos-conference-1949", alt="Typewritten first page of a 1949 U.S. Atomic Energy Commission conference transcript on aerial phenomena observed over Los Alamos.", caption="The scientists' own words: the first page of the declassified transcript of the 1949 Los Alamos conference on aerial phenomena, at which Manhattan Project physicists debated the “green fireballs” over the atomic laboratory and reached no conventional explanation. Source: U.S. Atomic Energy Commission, via U.S. Department of War / PURSUE Release 04 — public domain (17 U.S.C. §105).") }}
+{{ <figure src="news/pursue-04-los-alamos-conference-1949" alt="Typewritten first page of a 1949 U.S. Atomic Energy Commission conference transcript on aerial phenomena observed over Los Alamos." caption="The scientists' own words: the first page of the declassified transcript of the 1949 Los Alamos conference on aerial phenomena, at which Manhattan Project physicists debated the “green fireballs” over the atomic laboratory and reached no conventional explanation. Source: U.S. Atomic Energy Commission, via U.S. Department of War / PURSUE Release 04 — public domain (17 U.S.C. §105)." /> }}
 
 The notable items include:
 
@@ -59,11 +59,11 @@ The notable items include:
 
 The release's three images are a single sequence — the three frames the *Columbia* astronauts shot of one object during STS-80, between November 19 and December 7, 1996. All three are reproduced here.
 
-{{ figure(src="news/pursue-04-sts80-1996-1", alt="Grainy NASA orbital photograph from the 1996 STS-80 mission, frame 1 of 3, showing a small unidentified object against the black of space.", caption="STS-80, frame 1 of 3. A NASA image from the Space Shuttle Columbia mission (November–December 1996), catalogued in the release as showing an unidentified object. Source: NASA, via U.S. Department of War / PURSUE Release 04 — public domain (17 U.S.C. §105).") }}
+{{ <figure src="news/pursue-04-sts80-1996-1" alt="Grainy NASA orbital photograph from the 1996 STS-80 mission, frame 1 of 3, showing a small unidentified object against the black of space." caption="STS-80, frame 1 of 3. A NASA image from the Space Shuttle Columbia mission (November–December 1996), catalogued in the release as showing an unidentified object. Source: NASA, via U.S. Department of War / PURSUE Release 04 — public domain (17 U.S.C. §105)." /> }}
 
-{{ figure(src="news/pursue-04-sts80-1996-2", alt="NASA orbital photograph from the 1996 STS-80 mission, frame 2 of 3, showing the same unidentified object.", caption="STS-80, frame 2 of 3 — the same object, later in the sequence.") }}
+{{ <figure src="news/pursue-04-sts80-1996-2" alt="NASA orbital photograph from the 1996 STS-80 mission, frame 2 of 3, showing the same unidentified object." caption="STS-80, frame 2 of 3 — the same object, later in the sequence." /> }}
 
-{{ figure(src="news/pursue-04-sts80-1996-3", alt="NASA orbital photograph from the 1996 STS-80 mission, frame 3 of 3, showing the same unidentified object.", caption="STS-80, frame 3 of 3. Source: NASA, via PURSUE Release 04 — public domain.") }}
+{{ <figure src="news/pursue-04-sts80-1996-3" alt="NASA orbital photograph from the 1996 STS-80 mission, frame 3 of 3, showing the same unidentified object." caption="STS-80, frame 3 of 3. Source: NASA, via PURSUE Release 04 — public domain." /> }}
 
 The Department's framing is continuous with the first three tranches: every item is catalogued as an **unresolved case**. Chief Pentagon spokesman Sean Parnell characterized the release as "not the last disclosure under the president's executive order," with further files to follow on the established rolling cadence.
 
@@ -118,7 +118,7 @@ None of this converts an unresolved case into a resolved one, and none of it is 
 
 1. **The unresolved-case framing remains in force.** No Release 04 item is characterized by the Department as confirmed non-conventional, and the corpus does not so characterize them. The tranche's structural development — the Energy Department's entry, and the nuclear-site subject matter — is independent of any verdict on the individual cases.
 
-2. **Selection effects at nuclear sites are real.** The concentration of Release 04's headline cases at weapons installations coincides with the canon's emphasis on the atomic threshold, and it is also consistent with the mundane fact that such installations are watched more closely than anywhere else. {% claim(type="inferred", id="woh-claim-0057") %}The corpus does not treat the clustering as evidence for the framework.{% end %}
+2. **Selection effects at nuclear sites are real.** The concentration of Release 04's headline cases at weapons installations coincides with the canon's emphasis on the atomic threshold, and it is also consistent with the mundane fact that such installations are watched more closely than anywhere else. {% <claim type="inferred" id="woh-claim-0057"> %}The corpus does not treat the clustering as evidence for the framework.{% </claim> %}
 
 3. **The 1949 transcript is documentary, not evidentiary as to the phenomenon.** It establishes what the Los Alamos scientists said, and that they did not reach a conventional explanation. It does not establish what the green fireballs were. LaPaz's own conclusion — "not a conventional meteorite fall" — is the assessment of a first-rank meteor astronomer, and is weighty as such, but it is a negative finding, not an identification.
 

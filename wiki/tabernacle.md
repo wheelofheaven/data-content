@@ -39,15 +39,17 @@ references = [
 ]
 
 [extra.infobox]
-type = "Portable sanctuary of the Israelite wilderness narrative"
-hebrew = "<span class=\"hebrew\">מִשְׁכָּן</span> *mishkan* ('dwelling', root *š-k-n*); <span class=\"hebrew\">אֹהֶל מוֹעֵד</span> *ohel moʿed* ('tent of meeting')"
-principal_passages = "Exodus 25–31 (instructions); 35–40 (execution); 33:7–11 (the tent outside the camp); Leviticus; Numbers 1–4"
-mainstream_account = "A Priestly (P) composition; for Wellhausen, the Temple projected into the wilderness; source critics distinguish it from the oracle tent of Exodus 33"
-framework_reading = "A residence built to the creators' plans for a team staying on Earth for a time; the place where they met the people's representatives and received food and goods"
-related_objects = "[Ark of the Covenant](../ark-of-the-covenant/); [Menorah](../menorah/); the altars, table and laver (no framework reading)"
+rows = [
+    ["type", "Portable sanctuary of the Israelite wilderness narrative"],
+    ["hebrew", "<span class=\"hebrew\">מִשְׁכָּן</span> *mishkan* ('dwelling', root *š-k-n*); <span class=\"hebrew\">אֹהֶל מוֹעֵד</span> *ohel moʿed* ('tent of meeting')"],
+    ["principal_passages", "Exodus 25–31 (instructions); 35–40 (execution); 33:7–11 (the tent outside the camp); Leviticus; Numbers 1–4"],
+    ["mainstream_account", "A Priestly (P) composition; for Wellhausen, the Temple projected into the wilderness; source critics distinguish it from the oracle tent of Exodus 33"],
+    ["framework_reading", "A residence built to the creators' plans for a team staying on Earth for a time; the place where they met the people's representatives and received food and goods"],
+    ["related_objects", "[Ark of the Covenant](../ark-of-the-covenant/); [Menorah](../menorah/); the altars, table and laver (no framework reading)"],
+]
 +++
 
-The **Tabernacle** (Hebrew <span class="hebrew">מִשְׁכָּן</span>, *mishkan*, "dwelling") is the portable sanctuary whose construction the book of Exodus specifies in chapters 25–31 and narrates in chapters 35–40; the text also calls it the *ohel moʿed*, the "tent of meeting". {% claim(type="framework", id="woh-claim-0075") %}The Raëlian canon calls the tent a residence the Israelites built to the creators' own plans, for a team of [Elohim](../elohim/) staying on Earth for a time{% end %}.
+The **Tabernacle** (Hebrew <span class="hebrew">מִשְׁכָּן</span>, *mishkan*, "dwelling") is the portable sanctuary whose construction the book of Exodus specifies in chapters 25–31 and narrates in chapters 35–40; the text also calls it the *ohel moʿed*, the "tent of meeting". {% <claim type="framework" id="woh-claim-0075"> %}The Raëlian canon calls the tent a residence the Israelites built to the creators' own plans, for a team of [Elohim](../elohim/) staying on Earth for a time{% </claim> %}.
 
 ## Name and terms
 
@@ -85,27 +87,27 @@ Christian reading turned the Tabernacle into typology. The Epistle to the Hebrew
 
 ## In the Wheel of Heaven reading
 
-{% claim(type="framework", id="woh-claim-0053") %}The framework reads the [Hebrew Bible](../hebrew-bible/) as a compressed, transmitted and theologically reworked record of the creators' engagement with humanity{% end %}. That posture licenses no specific reading on its own. The reading of the Tabernacle stands on its own record, which follows the canon's text in *The Book Which Tells the Truth* (Raël, 1974), chapter 3.
+{% <claim type="framework" id="woh-claim-0053"> %}The framework reads the [Hebrew Bible](../hebrew-bible/) as a compressed, transmitted and theologically reworked record of the creators' engagement with humanity{% </claim> %}. That posture licenses no specific reading on its own. The reading of the Tabernacle stands on its own record, which follows the canon's text in *The Book Which Tells the Truth* (Raël, 1974), chapter 3.
 
 ### A residence built to plan
 
-The canon's account opens with the offering. {% claim(type="framework", id="woh-claim-0075") %}A team of creators "was going to reside for a time on Earth and wanted fresh food", and asked the people of Israel to supply it regularly, together with riches to take back to its planet{% end %} (TBWTT-3:34). The canon calls this "a bit of colonization, if you like" and quotes the list of Exodus 25:2–7 (TBWTT-3:35). It then reads the structure:
+The canon's account opens with the offering. {% <claim type="framework" id="woh-claim-0075"> %}A team of creators "was going to reside for a time on Earth and wanted fresh food", and asked the people of Israel to supply it regularly, together with riches to take back to its planet{% </claim> %} (TBWTT-3:34). The canon calls this "a bit of colonization, if you like" and quotes the list of Exodus 25:2–7 (TBWTT-3:35). It then reads the structure:
 
 > Ils avaient également décidé de s'installer plus confortablement et demandèrent aux hommes de leur confectionner une résidence suivant leurs plans. C'est ce qui est dicté au chapitre XXVI de l'Exode. Dans cette résidence ils devaient rencontrer les représentants des hommes : c'est la tente du rendez-vous où les hommes apportaient nourriture et présents en gage de soumission.
 >
 > *They had also decided to settle more comfortably and asked men to fashion a residence for them according to their plans. This is what is dictated in chapter XXVI of Exodus. In this residence they were to meet the representatives of men: it is the tent of meeting, where men brought food and presents as a pledge of submission.* (TBWTT-3:36)
 
-{% claim(type="framework", id="woh-claim-0075") %}The canon reads the Tabernacle as a residence built to the creators' plans, the meeting place between the creators and the people's representatives, and the place where food and goods were delivered{% end %}. The "pattern" shown on the mountain becomes, on this reading, a set of plans. The offerings become provisioning. The canon extends the reading to the Levitical rules on who may approach: it says that the beginning of Leviticus "explains how the foods offered to the creators must be brought for their provisioning". It quotes Leviticus 21:17, where a descendant of Aaron with a blemish may not approach to offer "the food of his God", as a rule governing who came before the creators (TBWTT-3:43–45).
+{% <claim type="framework" id="woh-claim-0075"> %}The canon reads the Tabernacle as a residence built to the creators' plans, the meeting place between the creators and the people's representatives, and the place where food and goods were delivered{% </claim> %}. The "pattern" shown on the mountain becomes, on this reading, a set of plans. The offerings become provisioning. The canon extends the reading to the Levitical rules on who may approach: it says that the beginning of Leviticus "explains how the foods offered to the creators must be brought for their provisioning". It quotes Leviticus 21:17, where a descendant of Aaron with a blemish may not approach to offer "the food of his God", as a rule governing who came before the creators (TBWTT-3:43–45).
 
 ### Face to face, and the suit
 
-The canon quotes Exodus 33:9 and 33:11, the cloud at the door of the tent and Yahweh speaking with Moses "face to face, as a man speaketh unto his friend", and glosses it: "Just as today I can speak to you and you can speak to me, man to man" (TBWTT-3:38–40). It then sets beside it the refusal of Exodus 33:20, "Thou canst not see my face: for there shall no man see me, and live". {% claim(type="framework", id="woh-claim-0075") %}The canon resolves the two verses through a difference of atmosphere between the planets: a human could meet [Yahweh](../yahweh/) at the tent only while the creator was protected by a suit{% end %} (TBWTT-3:41–42).
+The canon quotes Exodus 33:9 and 33:11, the cloud at the door of the tent and Yahweh speaking with Moses "face to face, as a man speaketh unto his friend", and glosses it: "Just as today I can speak to you and you can speak to me, man to man" (TBWTT-3:38–40). It then sets beside it the refusal of Exodus 33:20, "Thou canst not see my face: for there shall no man see me, and live". {% <claim type="framework" id="woh-claim-0075"> %}The canon resolves the two verses through a difference of atmosphere between the planets: a human could meet [Yahweh](../yahweh/) at the tent only while the creator was protected by a suit{% </claim> %} (TBWTT-3:41–42).
 
 ### Two modes of contact
 
-The canon distinguishes two ways the creators kept in touch with Israel's leaders. Telepathy was possible "only when the Elohim were in proximity to Earth". When they were on their distant planet or elsewhere, they used "a transmitter-receiver that was carried in the 'ark of God'" (TBWTT-3:95–96). The tent of meeting belongs to the first mode: presence and direct exchange while the creators were near. {% claim(type="framework", id="woh-claim-0040") %}The Ark, kept within the Tabernacle, is read as a communication device for the times the creators were far away{% end %}. That reading is the [Ark of the Covenant](../ark-of-the-covenant/) entry's, and it extends to that one artifact only. The altars, the table and the laver have no framework reading.
+The canon distinguishes two ways the creators kept in touch with Israel's leaders. Telepathy was possible "only when the Elohim were in proximity to Earth". When they were on their distant planet or elsewhere, they used "a transmitter-receiver that was carried in the 'ark of God'" (TBWTT-3:95–96). The tent of meeting belongs to the first mode: presence and direct exchange while the creators were near. {% <claim type="framework" id="woh-claim-0040"> %}The Ark, kept within the Tabernacle, is read as a communication device for the times the creators were far away{% </claim> %}. That reading is the [Ark of the Covenant](../ark-of-the-covenant/) entry's, and it extends to that one artifact only. The altars, the table and the laver have no framework reading.
 
-The lampstand of Exodus 25:31–40 has its own reading. {% claim(type="framework", id="woh-claim-0069") %}The canon calls the seven-branched lampstand the lost memory of a console at the creators' headquarters, whose seven indicator lights kept contact with their other bases and with the craft in orbit{% end %} (TBWTT-3:294). The [Menorah](../menorah/) entry treats that reading and its alternatives.
+The lampstand of Exodus 25:31–40 has its own reading. {% <claim type="framework" id="woh-claim-0069"> %}The canon calls the seven-branched lampstand the lost memory of a console at the creators' headquarters, whose seven indicator lights kept contact with their other bases and with the craft in orbit{% </claim> %} (TBWTT-3:294). The [Menorah](../menorah/) entry treats that reading and its alternatives.
 
 ### What the reading does not claim
 

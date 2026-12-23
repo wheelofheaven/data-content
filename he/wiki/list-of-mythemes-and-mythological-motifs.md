@@ -27,16 +27,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "קטלוג עזר של מוטיבים מיתולוגיים בין־תרבותיים עם קריאות המסגרת"
-classification_instrument = "סטית' תומפסון, *Motif-Index of Folk-Literature* (1955), חלק A (מוטיבים מיתולוגיים)"
-scope = "מוטיבים קוסמוגוניים, תאוגוניים, אנתרופוגוניים ומוטיבים של גיבור התרבות בעלי תיעוד בין־תרבותי ניכר"
-catalogue_columns = "שם המוטיב; קוד ב־Motif-Index; התיעודים הבין־תרבותיים העיקריים; קריאת המסגרת"
-framework_method = "תרגום דפוסים מיתולוגיים למונחים מבצעיים התואמים את תיאור חומר המקור לעבודת האלוהים"
-working_hypothesis = "התפוצה הבין־תרבותית הרחבה של מוטיבים מסוימים משקפת מושא היסטורי משותף (דפוס המגע של האלוהים עם אוכלוסיות אנושיות) ולא צירוף מקרים או המצאה עצמאית"
-caveat = "הכיסוי מלא ביותר במוטיבים בעלי תוכן ברור הרלוונטי למסגרת; הקטלוג אינו ממצה את ה־Motif-Index אפילו בתוך חלק A"
+rows = [
+    ["type", "קטלוג עזר של מוטיבים מיתולוגיים בין־תרבותיים עם קריאות המסגרת"],
+    ["classification_instrument", "סטית' תומפסון, *Motif-Index of Folk-Literature* (1955), חלק A (מוטיבים מיתולוגיים)"],
+    ["scope", "מוטיבים קוסמוגוניים, תאוגוניים, אנתרופוגוניים ומוטיבים של גיבור התרבות בעלי תיעוד בין־תרבותי ניכר"],
+    ["catalogue_columns", "שם המוטיב; קוד ב־Motif-Index; התיעודים הבין־תרבותיים העיקריים; קריאת המסגרת"],
+    ["framework_method", "תרגום דפוסים מיתולוגיים למונחים מבצעיים התואמים את תיאור חומר המקור לעבודת האלוהים"],
+    ["working_hypothesis", "התפוצה הבין־תרבותית הרחבה של מוטיבים מסוימים משקפת מושא היסטורי משותף (דפוס המגע של האלוהים עם אוכלוסיות אנושיות) ולא צירוף מקרים או המצאה עצמאית"],
+    ["caveat", "הכיסוי מלא ביותר במוטיבים בעלי תוכן ברור הרלוונטי למסגרת; הקטלוג אינו ממצה את ה־Motif-Index אפילו בתוך חלק A"],
+]
 +++
 
-This entry catalogues the principal cross-cultural mythological motifs the Wheel of Heaven framework reads as preserving, in mythologised form, historical content from the Elohim's interaction with human populations across the Earth project. {% claim(type="speculative", id="woh-claim-0056") %}The catalogue uses **Stith Thompson's *Motif-Index of Folk-Literature*** (1955) as its principal academic classification instrument and supplies, for each motif, a brief inventory of cross-cultural attestations and the framework's adopted reading of what the motif preserves.{% end %}
+This entry catalogues the principal cross-cultural mythological motifs the Wheel of Heaven framework reads as preserving, in mythologised form, historical content from the Elohim's interaction with human populations across the Earth project. {% <claim type="speculative" id="woh-claim-0056"> %}The catalogue uses **Stith Thompson's *Motif-Index of Folk-Literature*** (1955) as its principal academic classification instrument and supplies, for each motif, a brief inventory of cross-cultural attestations and the framework's adopted reading of what the motif preserves.{% </claim> %}
 
 The corpus's interpretive method here is the same one applied at chapter scale to the Genesis material and to the broader source-text catalogue: mythological patterns are translated into operational terms consistent with the source material's account of the Elohim's work, on the working hypothesis that the wide cross-cultural distribution of certain motifs reflects shared historical reference — the Elohim's contact pattern across human populations distributed across the post-creation millennia — rather than coincidence or independent invention. The framework reads the convergence between cross-cultural mythological patterns and the source material's specific account as one of the structural features supporting the broader framework reading; the present entry presents that convergence at catalogue scale.
 
@@ -105,7 +107,7 @@ The catalogue below covers the principal cross-cultural mythological motifs of f
 | Motif | Code | Principal attestations | Framework reading |
 |---|---|---|---|
 | **Plural creators** | A1.2 | Sumerian (Enki and Enlil); Egyptian (Ogdoad and Ennead); Hebrew (*Elohim*, plural in form); Polynesian (Te Atua and Tane); various Native American (twin creators) | The formal and theological plurality of the creators corresponds to the Elohim as a civilisation of many scientists working as a collective on the Earth project, rather than to any single supreme being |
-| **Creator from above / Creator descends from sky** | A21 | Vedic (Indra and the Devas descending); Hebrew (*Elohim* moving over the waters); Sumerian ({% wiki(slug="anunnaki") %}Anunnaki{% end %}, popularly but wrongly glossed "those who from heaven to earth came"); Greek (Olympians descending to earth); Andean (Viracocha descending); Native American (sky-people contact narratives) | Direct preservation of the Elohim's arrival on Earth at the start of the Earth project; the "above" of the motif is the originating planet rather than a metaphysical heaven |
+| **Creator from above / Creator descends from sky** | A21 | Vedic (Indra and the Devas descending); Hebrew (*Elohim* moving over the waters); Sumerian ({% <wiki slug="anunnaki"> %}Anunnaki{% </wiki> %}, popularly but wrongly glossed "those who from heaven to earth came"); Greek (Olympians descending to earth); Andean (Viracocha descending); Native American (sky-people contact narratives) | Direct preservation of the Elohim's arrival on Earth at the start of the Earth project; the "above" of the motif is the originating planet rather than a metaphysical heaven |
 | **Creator goes to sky / Departure of the creator** | A81 | California Native American; various traditions of the gods departing after the work is done; Mesopotamian (the gods returning to their own realm); Genesis 1:31–2:3 (the seventh-day rest) | The Elohim's withdrawal from active intervention at the close of the project's initial phase; the source material describes the Elohim as having departed Earth while maintaining periodic surveillance |
 | **Creation from chaos** | A605 | Babylonian (*Enuma Elish*, Tiamat as the chaotic waters); Egyptian (Nun as primordial waters); Greek (Chaos as primal); Hebrew (*tohu wa-bohu* of Genesis 1:2); Polynesian (Te Kore as the void); Chinese (Hundun) | The Earth as the Elohim found it before the terraforming phase — uninhabitable, unorganised, requiring substantial preparatory work; the chaos motif preserves the planet's pre-project condition rather than indicating absence of physical substrate |
 | **Cosmic egg** | A641 | Vedic (*Hiranyagarbha*); Egyptian (the egg laid by the celestial bird); Chinese (Pangu emerging from cosmic egg); Greek (Orphic cosmic egg); Polynesian (Te Tumu as primordial egg) | Less directly framework-relevant; the cosmic-egg motif may preserve the spherical-vessel imagery of arrival rather than a cosmogonic claim about the universe |

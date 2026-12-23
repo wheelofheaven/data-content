@@ -26,15 +26,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "מושג פרשני יסודי; עמדת הקורפוס שהתנ״ך והמסורות המיתולוגיות הרחבות מתארים ישויות אלוהיות רבות ולא אל עליון אחד"
-basic_premise = "התנ״ך והתיעוד הדתי־מיתולוגי הרחב מתארים ישויות אלוהיות רבות, לא אל עליון אחד; המסגרת קוראת ריבוי זה כזיכרון המשומר של היוצרים הרבים בפועל (האלוהים)"
-principal_evidence = "*אלוהים* היא מילה רבת צורה; פעלים ברבים (*נַעֲשֶׂה אָדָם*, בראשית א 26); כינויי קניין ברבים (*בְּצַלְמֵנוּ*); פנייה עצמית ברבים (*כְּאַחַד מִמֶּנּוּ*, בראשית ג 22); *בני האלוהים* (בראשית ו, איוב א–ב, תהלים פב); וסצנות המועצה האלוהית במלכים א כב, איוב א–ב, ישעיהו ו ותהלים פב"
-the_first_mistake = "ניסוחו של יהוה במקור הראליאני: 'היא החליפה את המונח Elohim, המתייחס לבוראים, במונח יחידאי ״אל״, בעוד שלמעשה Elohim בעברית הוא ריבוי של Eloha. בדרך זו, הכנסייה הפכה את הבוראים לאל יחיד בלתי מובן.'"
-relationship_to_cosmic_chain = "הריבוי הוא דינמי ולא רק תיאורי: דרך השרשרת הקוסמית, האנושות נקראת כיוצרת עתידית בזכות עצמה — 'הנבראים יהפכו לבוראים כפי שהבוראים נבראו' — כך שהקריאה מציינת לא רק כמה ישויות אלוהיות קיימות, אלא גם מה האנושות עשויה להיות"
-mormon_lds_alignment = "התכנסות מבנית קרובה לתאולוגיה המורמונית (קדושי אחרית הימים) — דרשת קינג פולט של ג'וזף סמית' (1844), צמד השורות של לורנצו סנואו ('as man now is, God once was; as God now is, man may be'), דוקטרינות ריבוי האלוהים וההתעלות — ההקבלה הקרובה ביותר לקריאה זו מבין הדתות המרכזיות"
-distinguished_from = "המונותאיזם הנוצרי והיהודי המקובל; הפוליתאיזם המקובל; ריבוי העולמות הקוסמי (ריבוי העולמות המיושבים, מושג נפרד); הנותאיזם (אל עליון אחד מעל אחרים); מונרכיאניזם מודליסטי (אל אחד בכמה אופנים); פנתאיזם"
-status_in_source_material = "מתועד היטב; קטעי המפתח של יהוה מפוזרים בספרי המקור הראליאניים, ופרשנות עברית מפורטת מפותחת בחומר ציר הזמן של הקורפוס"
-principal_text = "*מסר מהמתכננים* (קטע 'הטעות הראשונה' על התרגום של הכנסייה ליחיד של *אלוהים*); *הספר המגלה את האמת* (1974, הניסוח של בראשית א); פרקי ציר הזמן של הקורפוס (מהגדי ועד הדגים) לפרשנות העברית המפורטת; כתבי ז'אן סנדי כחומר משלים"
+rows = [
+    ["type", "מושג פרשני יסודי; עמדת הקורפוס שהתנ״ך והמסורות המיתולוגיות הרחבות מתארים ישויות אלוהיות רבות ולא אל עליון אחד"],
+    ["basic_premise", "התנ״ך והתיעוד הדתי־מיתולוגי הרחב מתארים ישויות אלוהיות רבות, לא אל עליון אחד; המסגרת קוראת ריבוי זה כזיכרון המשומר של היוצרים הרבים בפועל (האלוהים)"],
+    ["principal_evidence", "*אלוהים* היא מילה רבת צורה; פעלים ברבים (*נַעֲשֶׂה אָדָם*, בראשית א 26); כינויי קניין ברבים (*בְּצַלְמֵנוּ*); פנייה עצמית ברבים (*כְּאַחַד מִמֶּנּוּ*, בראשית ג 22); *בני האלוהים* (בראשית ו, איוב א–ב, תהלים פב); וסצנות המועצה האלוהית במלכים א כב, איוב א–ב, ישעיהו ו ותהלים פב"],
+    ["the_first_mistake", "ניסוחו של יהוה במקור הראליאני: 'היא החליפה את המונח Elohim, המתייחס לבוראים, במונח יחידאי ״אל״, בעוד שלמעשה Elohim בעברית הוא ריבוי של Eloha. בדרך זו, הכנסייה הפכה את הבוראים לאל יחיד בלתי מובן.'"],
+    ["relationship_to_cosmic_chain", "הריבוי הוא דינמי ולא רק תיאורי: דרך השרשרת הקוסמית, האנושות נקראת כיוצרת עתידית בזכות עצמה — 'הנבראים יהפכו לבוראים כפי שהבוראים נבראו' — כך שהקריאה מציינת לא רק כמה ישויות אלוהיות קיימות, אלא גם מה האנושות עשויה להיות"],
+    ["mormon_lds_alignment", "התכנסות מבנית קרובה לתאולוגיה המורמונית (קדושי אחרית הימים) — דרשת קינג פולט של ג'וזף סמית' (1844), צמד השורות של לורנצו סנואו ('as man now is, God once was; as God now is, man may be'), דוקטרינות ריבוי האלוהים וההתעלות — ההקבלה הקרובה ביותר לקריאה זו מבין הדתות המרכזיות"],
+    ["distinguished_from", "המונותאיזם הנוצרי והיהודי המקובל; הפוליתאיזם המקובל; ריבוי העולמות הקוסמי (ריבוי העולמות המיושבים, מושג נפרד); הנותאיזם (אל עליון אחד מעל אחרים); מונרכיאניזם מודליסטי (אל אחד בכמה אופנים); פנתאיזם"],
+    ["status_in_source_material", "מתועד היטב; קטעי המפתח של יהוה מפוזרים בספרי המקור הראליאניים, ופרשנות עברית מפורטת מפותחת בחומר ציר הזמן של הקורפוס"],
+    ["principal_text", "*מסר מהמתכננים* (קטע 'הטעות הראשונה' על התרגום של הכנסייה ליחיד של *אלוהים*); *הספר המגלה את האמת* (1974, הניסוח של בראשית א); פרקי ציר הזמן של הקורפוס (מהגדי ועד הדגים) לפרשנות העברית המפורטת; כתבי ז'אן סנדי כחומר משלים"],
+]
 +++
 
 **Plurality of Gods** is the Wheel of Heaven reading that the
@@ -43,19 +45,19 @@ and mythological traditions — describes *many* divine beings rather than one
 supreme deity. The reading rests on a philological fact the standard English
 translation hides: the word rendered "God" through most of
 [Genesis](../genesis/) is *Elohim* (Hebrew אֱלֹהִים), and *Elohim* is
-plural in form — the plural of the singular *Eloah*. {% claim(type="framework", id="woh-claim-0009") %}Wheel of Heaven takes
+plural in form — the plural of the singular *Eloah*. {% <claim type="framework" id="woh-claim-0009"> %}Wheel of Heaven takes
 that plural at face value: the beings the text names *Elohim* are the actual,
 embodied [Elohim](../elohim/), a physical creator civilization, not one
-incomprehensible abstraction.{% end %}
+incomprehensible abstraction.{% </claim> %}
 
 Read this way, the plurality is not a residue to be explained away but the
 plainest datum in the text. The framework's specific contribution is to say what
 the plural refers to: not a pantheon of imagined gods, and not a poetic flourish
 of majesty, but the memory of the real makers — the plural teams that carried out
-the creation project the Genesis account compresses. {% claim(type="speculative", id="woh-claim-0011") %}The later Christian and
+the creation project the Genesis account compresses. {% <claim type="speculative" id="woh-claim-0011"> %}The later Christian and
 Jewish habit of collapsing *Elohim* into a singular "God" is, on this reading,
 the point at which the record of a plurality of creators hardened into the
-doctrine of one supreme being.{% end %}
+doctrine of one supreme being.{% </claim> %}
 
 ## A plural name
 
@@ -134,7 +136,7 @@ Yahweh's own articulation:
 > term God, whereas in fact Elohim in Hebrew is the plural of Eloha. In this way,
 > the Church transformed the creators into a single incomprehensible God."
 
-The mechanism was gradual and cumulative. The {% wiki(slug="septuagint") %}Septuagint{% end %} rendered *Elohim* with
+The mechanism was gradual and cumulative. The {% <wiki slug="septuagint"> %}Septuagint{% </wiki> %} rendered *Elohim* with
 the Greek *Theos*, the Vulgate with the Latin *Deus*, and the vernacular Bibles
 that followed with "God," "Dieu," "Gott," "Dios." Each step was defensible on its
 own terms; together they effaced a company of named, embodied makers into one
@@ -176,7 +178,7 @@ distributed patterns in the history of religion, and the framework reads its
 recurrence as meaningful without flattening the traditions into one another.
 
 The Mesopotamian record is the closest neighbour: the high triad of Anu, Enlil,
-and Ea presides over the broader assembly of the {% wiki(slug="anunnaki") %}Anunnaki{% end %}, and the councils of
+and Ea presides over the broader assembly of the {% <wiki slug="anunnaki"> %}Anunnaki{% </wiki> %}, and the councils of
 the *Enuma Elish* and *Atrahasis* deliberate over creation and flood much as the
 Hebrew council deliberates over Ahab or Sodom. Egypt orders its gods into the
 Heliopolitan Ennead and the Hermopolitan Ogdoad; Greece into the Olympian twelve,

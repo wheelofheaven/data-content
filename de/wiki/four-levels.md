@@ -25,22 +25,24 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Ethisch-praktischer Rahmen; das praktische Gegenstück zur Kosmologie aus Unendlichkeit, Fraktaler Kosmologie und Lebender Erde"
-basic_premise = "In jeder Situation sind die Dinge an vier Ebenen zu messen – dem Unendlichen, den Elohim, der menschlichen Gesellschaft und dem individuellen Selbst –, die zusammen gehalten werden, mit der Liebe als Konstante"
-the_four_levels = "Ebene 1: das Unendliche (kosmische Perspektive); Ebene 2: die Elohim (die Schöpfer); Ebene 3: die menschliche Gesellschaft (das Kollektiv); Ebene 4: das individuelle Selbst (persönlicher Sinn)"
-operational_character = "Multiperspektivisch, nicht hierarchisch – alle vier Ebenen werden zugleich gehalten, mit der Liebe als verbindender Konstante"
-hierarchical_asymmetry = "Die Ebenen sind nicht gleich gewichtet: „die wichtigste Ebene ist die, die sich auf die Unendlichkeit bezieht, denn im Verhältnis zu dieser Ebene müssen alle Dinge beurteilt werden.“ Das Unendliche gibt den anderen drei die Richtung, statt sie außer Kraft zu setzen"
-tension_resolution_function = "Each level addresses specific failure-modes the other levels can produce when isolated: Level 1 prevents anxious self-importance; Level 2 prevents nihilism; Level 3 prevents solipsism; Level 4 prevents collective-tyranny"
-position_in_framework = "Die ethisch-praktische Seite des kosmologischen Clusters (Unendlichkeit, Fraktale Kosmologie, Massenwirkung, Lebende Erde) – die Regel, die diese Kosmologie in Orientierung für das Leben übersetzt"
-distinguished_from = "Hierarchische Wertleitern (höhere Werte setzen niedrigere außer Kraft); die hinduistischen Purusharthas (vier Lebensziele, nicht vier Bewertungsperspektiven); die stoischen Kreise der Zuwendung (sich erweiternder Umfang, kein mehrstufiges Urteil); das Kalkül des effektiven Altruismus; Lovecrafts Kosmizismus (die kosmische Größenordnung als Verzweiflung gelesen)"
-status_in_source_material = "Von Jahwe direkt ausgesprochen im Abschnitt 'Humanity' von 'The Keys' in *Extra-Terrestrials Took Me to Their Planet* (1975), mit einer Neuformulierung Ebene für Ebene in den FAQ von *Message from the Designers*"
-principal_text = "*Extra-Terrestrials Took Me to Their Planet* (1975), Kapitel 'The Keys', Abschnitt 'Humanity'; die Passage 'What is the Purpose of Life?' in *Message from the Designers*"
+rows = [
+    ["type", "Ethisch-praktischer Rahmen; das praktische Gegenstück zur Kosmologie aus Unendlichkeit, Fraktaler Kosmologie und Lebender Erde"],
+    ["basic_premise", "In jeder Situation sind die Dinge an vier Ebenen zu messen – dem Unendlichen, den Elohim, der menschlichen Gesellschaft und dem individuellen Selbst –, die zusammen gehalten werden, mit der Liebe als Konstante"],
+    ["the_four_levels", "Ebene 1: das Unendliche (kosmische Perspektive); Ebene 2: die Elohim (die Schöpfer); Ebene 3: die menschliche Gesellschaft (das Kollektiv); Ebene 4: das individuelle Selbst (persönlicher Sinn)"],
+    ["operational_character", "Multiperspektivisch, nicht hierarchisch – alle vier Ebenen werden zugleich gehalten, mit der Liebe als verbindender Konstante"],
+    ["hierarchical_asymmetry", "Die Ebenen sind nicht gleich gewichtet: „die wichtigste Ebene ist die, die sich auf die Unendlichkeit bezieht, denn im Verhältnis zu dieser Ebene müssen alle Dinge beurteilt werden.“ Das Unendliche gibt den anderen drei die Richtung, statt sie außer Kraft zu setzen"],
+    ["tension_resolution_function", "Each level addresses specific failure-modes the other levels can produce when isolated: Level 1 prevents anxious self-importance; Level 2 prevents nihilism; Level 3 prevents solipsism; Level 4 prevents collective-tyranny"],
+    ["position_in_framework", "Die ethisch-praktische Seite des kosmologischen Clusters (Unendlichkeit, Fraktale Kosmologie, Massenwirkung, Lebende Erde) – die Regel, die diese Kosmologie in Orientierung für das Leben übersetzt"],
+    ["distinguished_from", "Hierarchische Wertleitern (höhere Werte setzen niedrigere außer Kraft); die hinduistischen Purusharthas (vier Lebensziele, nicht vier Bewertungsperspektiven); die stoischen Kreise der Zuwendung (sich erweiternder Umfang, kein mehrstufiges Urteil); das Kalkül des effektiven Altruismus; Lovecrafts Kosmizismus (die kosmische Größenordnung als Verzweiflung gelesen)"],
+    ["status_in_source_material", "Von Jahwe direkt ausgesprochen im Abschnitt 'Humanity' von 'The Keys' in *Extra-Terrestrials Took Me to Their Planet* (1975), mit einer Neuformulierung Ebene für Ebene in den FAQ von *Message from the Designers*"],
+    ["principal_text", "*Extra-Terrestrials Took Me to Their Planet* (1975), Kapitel 'The Keys', Abschnitt 'Humanity'; die Passage 'What is the Purpose of Life?' in *Message from the Designers*"],
+]
 +++
 
-{% claim(type="framework", id="woh-claim-0041") %}**Four Levels** is the name the Wheel of Heaven corpus gives to a rule stated by
+{% <claim type="framework" id="woh-claim-0041"> %}**Four Levels** is the name the Wheel of Heaven corpus gives to a rule stated by
 [Yahweh](../yahweh/) in the Raëlian source texts: that any situation should be
 weighed against four frames of reference at once — infinity, the
-[Elohim](../elohim/) who created us, human society, and the individual self.{% end %} The
+[Elohim](../elohim/) who created us, human society, and the individual self.{% </claim> %} The
 rule first appears in the "Humanity" section of "The Keys," in
 *Extra-Terrestrials Took Me to Their Planet* (1975):
 

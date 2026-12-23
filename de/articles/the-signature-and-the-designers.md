@@ -71,7 +71,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes keyed by 1-based index to the
-# {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "*Expelled: No Intelligence Allowed* (2008), eine Dokumentation, moderiert von dem Schauspieler, Juristen und Ökonomen Ben Stein, die argumentiert, dem Intelligenten Design zugeneigte Wissenschaftler würden beruflich bestraft. Ihre wissenschaftlichen Behauptungen und ihre Rhetorik wurden breit kritisiert, und ihre Verwendung von Interviewmaterial — darunter das von Richard Dawkins — war umstritten. Der hier zitierte Wortwechsel mit Dawkins ist im Film erhalten und wird von Stephen Meyer, der selbst für den Film interviewt wurde, in *Return of the God Hypothesis*, Kap. 13, wiedergegeben." },
@@ -102,7 +102,7 @@ Dawkins lachte die Frage nicht weg. Er beantwortete sie.
 > Einzelheiten der Biochemie und der Molekularbiologie an, so fände man
 > vielleicht die Signatur irgendeiner Art von Designer.
 
-Der Film war *Expelled: No Intelligence Allowed*{{ footnote(id="1") }}, und die
+Der Film war *Expelled: No Intelligence Allowed*{{ <footnote id="1" /> }}, und die
 Antwort war eine kleine Sensation, denn Dawkins hatte soeben mit eigener Stimme
 eingeräumt, dass das Leben auf der Erde *konstruiert* worden sein könnte —
 absichtsvoll hergestellt von früheren intelligenten Wesen und hierher gebracht —
@@ -133,10 +133,10 @@ zurück, weil es immer noch *Design* war. Meyer gelangte zu der Idee, das Leben
 sei entworfen worden, und schreckte zurück, weil der Designer bloß eine
 *Zivilisation* war. Zwischen den beiden Rückzügen liegt eine Position, auf die
 sich keiner der beiden Männer stellen will, und um sie geht es in diesem Artikel
-— um jene Position, die der {% wiki(slug="rael") %}raëlianische{% end %} Kanon
+— um jene Position, die der {% <wiki slug="rael"> %}raëlianische{% </wiki> %} Kanon
 seit 1974 ohne Entschuldigung einnimmt: dass das Leben auf der Erde von einem
 fortgeschrittenen, aber vollkommen physischen Volk konstruiert wurde, den
-{% wiki(slug="elohim") %}Elohim{% end %}, die ihrerseits von einem früheren Volk
+{% <wiki slug="elohim"> %}Elohim{% </wiki> %}, die ihrerseits von einem früheren Volk
 konstruiert wurden, in einer Kette ohne erstes Glied und ohne Gott an der Spitze.
 Nach der Darstellung des Kanons ist die Signatur real: Das Leben wurde entworfen.
 Eine Minderheit von Wissenschaftlern hat argumentiert, das Leben könnte
@@ -219,7 +219,7 @@ Antwort — irgendwo nahe dem Intelligenten Design — ist auf lehrreiche Weise
 falsch, und der Gelehrte, der es am klarsten sah, war überhaupt kein Raëlianer.
 2003 veröffentlichte der Religionssoziologe George Chryssides eine Studie über
 die Bewegung und gab ihr einen Titel, der zugleich ein Argument ist:
-**„Scientific Creationism: A Study of the Raëlian Church“**.{{ footnote(id="2") }}
+**„Scientific Creationism: A Study of the Raëlian Church“**.{{ <footnote id="2" /> }}
 Chryssides’ Punkt war, dass die raëlianische Darstellung der
 Menschheitsentstehung ihrer eigenen Logik nach zur kreationistischen Gattung
 gehört und nicht zur evolutionistischen: Sie hält daran fest, dass die Menschheit
@@ -248,7 +248,7 @@ dass lebende Systeme durch absichtsvolles intelligentes Handeln und nicht durch
 ungerichtete Prozesse gemacht wurden. Der Kanon stützt diese Prämisse nicht auf
 die Belege der Bewegung, und er behauptet nicht, die Biologie habe sie bestätigt;
 die etablierte Biologie akzeptiert nicht, dass Design nachgewiesen wurde. Der
-Eintrag {% wiki(slug="intelligent-design") %}Intelligentes Design{% end %} legt
+Eintrag {% <wiki slug="intelligent-design"> %}Intelligentes Design{% </wiki> %} legt
 die Überschneidung und den Unterschied dar. Die Meinungsverschiedenheit, wenn sie kommt, wird nicht davon
 handeln, ob das Leben entworfen ist. Sie wird davon handeln, wer die Designer
 sind, was über ihnen steht und ob das Argument das theologische Gewicht tragen
@@ -273,11 +273,11 @@ bakterielle Geißel ist ein Rotationsmotor — Antriebswelle, Lagerbuchse,
 Kreuzgelenk, Propeller —, gebaut aus etwa vierzig Proteinteilen, und sie lässt,
 so Behe, keinen allmählichen Zusammenbau zu, denn ein Motor ohne Antriebswelle ist
 kein schlechterer Motor, sondern gar kein Motor. Er nannte solche Systeme *nicht
-reduzierbar komplex*{{ footnote(id="4") }}: Entfernt man ein gut abgestimmtes
+reduzierbar komplex*{{ <footnote id="4" /> }}: Entfernt man ein gut abgestimmtes
 Teil, so verschlechtert sich die Funktion nicht, sie verschwindet, und damit gibt
 es kein abgestuftes Gefälle sich verbessernder Zwischenstufen, das die Selektion
 erklimmen könnte. Dembski gab der Intuition einen Formalismus. Was die Geißel
-besitze, argumentierte er, sei *spezifizierte Komplexität*{{ footnote(id="5") }} —
+besitze, argumentierte er, sei *spezifizierte Komplexität*{{ <footnote id="5" /> }} —
 ein Muster, das durch Zufall wild unwahrscheinlich und zugleich unabhängig als
 funktionale Beschreibung spezifizierbar ist —, und spezifizierte Komplexität hat
 in unserer gleichförmigen Erfahrung genau eine bekannte Quelle. Meyer trug das
@@ -372,7 +372,7 @@ schlüssigen Weltanschauung. Seine These ist die streng kreationistische, ohne
 Absicherung ausgesprochen: Die Genesis ist wörtliche Naturgeschichte. Die Erde
 ist Tausende von Jahren alt. Eine globale Flut hat den Grand Canyon
 ausgeschnitten und die Fossilien begraben. Die Sprachen der Welt zerstreuten sich
-in {% wiki(slug="genesis") %}Babel{% end %}. Was der Film
+in {% <wiki slug="genesis"> %}Babel{% </wiki> %}. Was der Film
 „Beobachtungswissenschaft“ nennt, bestätigt die Schrift, und was er „historische
 Wissenschaft“ nennt — die Tiefenzeit-Rekonstruktionen der etablierten Geologie
 und Biologie —, ist ein rivalisierendes Paradigma, das auf unbeweisbaren
@@ -392,7 +392,7 @@ besuchender Wissenschaftler *synthetisiert*. Die Wissenschaft des Films ist
 darauf gebaut, die junge Erde zu verteidigen. Der Kanon gibt die junge Erde
 kampflos preis, weil er sie nie brauchte.
 
-Bei der {% wiki(slug="great-flood") %}Sintflut{% end %} kommen sich die beiden
+Bei der {% <wiki slug="great-flood"> %}Sintflut{% </wiki> %} kommen sich die beiden
 Arten am nächsten, und der Punkt verlangt Genauigkeit, weil sich die Distanz
 hier leicht übertreiben lässt. Die Sintflut des Kanons war kein Jahr Regen. Sie
 war ein Atomschlag, vom Heimatplaneten der Elohim angeordnet, um alles zu
@@ -400,15 +400,15 @@ beenden, was die Schöpfer auf der Erde gemacht hatten, und das dritte Buch
 des Kanons sagt, in einem signierten Essay des raëlianischen Guides und
 Chemieingenieurs Marcel Terrusse, ausdrücklich, dass sie das Gestein neu
 schrieb. Der einzige
-{% wiki(slug="pangaea") %}Kontinent{% end %}, den die Schöpfer vom Meeresgrund
+{% <wiki slug="pangaea"> %}Kontinent{% </wiki> %}, den die Schöpfer vom Meeresgrund
 aufgeschüttet hatten, wurde von den Explosionen zerbrochen, seine Bruchstücke
 trieben „vom Zentrum der Erschütterung nach außen“, und die gesamte
 Landoberfläche wurde weggefegt: „alle lebende Materie, gewaltige Wälder,
 Tiere und selbst der Mensch“ wurde „sofort und alles zugleich“ begraben, in
-einem Ring um den Einschlagpunkt. {% claim(type="framework", id="woh-claim-0071") %}Die heutigen Kontinente sind die Stücke, noch
+einem Ring um den Einschlagpunkt. {% <claim type="framework" id="woh-claim-0071"> %}Die heutigen Kontinente sind die Stücke, noch
 immer in Bewegung. Die Fossillager sind das Grab, und der Kanon liest ihre
 Abfolge als Protokoll dessen, was wann starb, im Nachgang der ersten Explosion —
-nicht als hundert Millionen Jahre stiller Ablagerung.{% end %} In dieser einen Frage
+nicht als hundert Millionen Jahre stiller Ablagerung.{% </claim> %} In dieser einen Frage
 steht der Kanon mit Snelling und Wise gegen das Lehrbuch: Die Gesteinsschichten
 sind die Signatur einer Katastrophe. Er trennt sich von ihnen in allem, was
 diese Übereinstimmung umgibt — im Alter des Planeten, im Datum des Ereignisses,
@@ -448,7 +448,7 @@ sprachlich chirurgisch überarbeitet: Wo seine Entwürfe „creationists“ gesa
 hatten, sagte das gedruckte Buch „design proponents“. Die Überarbeitung wurde
 Jahre später in einem Gerichtssaal aufgedeckt, weil ein Entwurf die halbfertige
 Änderung als ein einziges verschmolzenes Wort bewahrt hatte —
-„cdesign proponentsists“{{ footnote(id="6") }} —, ein Fossil des exakten Moments,
+„cdesign proponentsists“{{ <footnote id="6" /> }} —, ein Fossil des exakten Moments,
 in dem eine Bewegung ihren Namen in einen anderen verwandelte. Das Gericht war
 *Kitzmiller v. Dover* (2005), und Richter John E. Jones III, ein konservativer
 Bush-Ernannter, entschied nach einem sechswöchigen Verfahren, dass das
@@ -458,7 +458,7 @@ die Establishment Clause verletze.
 
 Auch das Urteil kam nicht aus dem Nichts. Sechs Jahre zuvor war ein internes
 Strategiepapier des Discovery Institute durchgesickert. Es ist als Wedge
-Document{{ footnote(id="3") }} bekannt, und es benannte den leitenden Zweck der
+Document{{ <footnote id="3" /> }} bekannt, und es benannte den leitenden Zweck der
 Bewegung ohne Beschönigung: „den wissenschaftlichen Materialismus zu besiegen“
 und „materialistische Erklärungen durch das theistische Verständnis zu ersetzen,
 dass Natur und Mensch von Gott geschaffen sind“. Barbara Forrest und Paul Gross
@@ -544,7 +544,7 @@ ist der Regress: Ein außerirdischer Designer verschiebt das Rätsel nur.
 
 Die zweite ist jene, auf die er sich am schwersten stützt — das Argument, das er
 in seiner eigenen Zwischenüberschrift „The Right Skill Set“, das richtige
-Rüstzeug, nennt.{{ footnote(id="8") }} Jede Intelligenz *innerhalb* des Kosmos
+Rüstzeug, nennt.{{ <footnote id="8" /> }} Jede Intelligenz *innerhalb* des Kosmos
 entstand *nach* dem Anfang des Kosmos und mithin, nachdem dessen Feinabstimmung
 bereits feststand. Also konnte kein solches Wesen die Konstanten setzen; nur ein
 Geist, der „unabhängig vom materiellen Universum“ existiert, hat die kausale
@@ -607,24 +607,24 @@ ausgezeichneten ersten Moment, in dem das Rüstzeug hätte wirken können, und
 nichts, was je „gesetzt“ worden wäre.
 
 Der Kanon nimmt es weg, und er tat es ein halbes Jahrhundert, bevor Meyer
-schrieb. Als Yahweh {% wiki(slug="rael") %}Raël{% end %} die Gestalt der
+schrieb. Als Yahweh {% <wiki slug="rael"> %}Raël{% </wiki> %} die Gestalt der
 Wirklichkeit erklärt, sagt er, so unumwunden, wie Meyer das Gegenteil sagt, dass
 das Universum weder einen Rand im Raum noch einen Rand in der Zeit hat:
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=1, verse=94) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={1} verse={94}> %}
 Es ist ebenso töricht, den Anfang des Universums in der Zeit zu suchen, wie den
 Anfang des Raums zu suchen.
-{% end %}
+{% </library> %}
 
 Die Materie ist ewig; „nichts geht verloren, nichts wird erschaffen, alles wird
 umgewandelt“
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=34) %}ETTMTTP 2:34{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={34}> %}ETTMTTP 2:34{% </libref> %}).
 Es gab keinen Ursprung des Universums, und also gibt es kein Ursprungsereignis, bei
 dem die Konstanten von einem von außen hineinreichenden Geist eingestellt worden
 wären — denn es gibt kein Außen, und es gab keinen Anfang. Der Begleit-Explainer
 [*Das Unendliche in beiden Richtungen*](/articles/the-infinite-in-both-directions/)
 entfaltet diese Ontologie ausführlich: einen
-{% wiki(slug="fractal-cosmology") %}fraktalen Kosmos{% end %}, unendlich nach oben
+{% <wiki slug="fractal-cosmology"> %}fraktalen Kosmos{% </wiki> %}, unendlich nach oben
 und unten auf der Skala der Größe, ohne Zentrum und ohne ersten Moment, in dem
 unser ganzes beobachtbares Universum „ein Teilchen eines Atoms eines Moleküls“ im
 Körper eines ungeheuer größeren Wesens ist. Jener Artikel zeigt, dass dieses Bild
@@ -686,15 +686,15 @@ ohne Endpunkt in irgendeiner Richtung.
 Das ist die Position des Kanons, im Quellenmaterial so gelassen ausgesprochen wie
 eine Tatsache der Naturgeschichte:
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=1, verse=89) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={1} verse={89}> %}
 Die Elohim erschufen uns, und andere Menschen von einem anderen Planeten
 erschufen sie. Wer erschuf die Schöpfer der Elohim?
-{% end %}
+{% </library> %}
 
 Die Frage wird gestellt und dann *aufgelöst*, nicht beantwortet — denn in einem
 unendlichen Kosmos hat sie dieselbe Gestalt wie die Frage „Wo ist der Rand des
 Raums?“, und sie hat dieselbe Nicht-Antwort. Es gibt keinen ersten Designer. Die
-Kette der {% wiki(slug="forerunners") %}Macher{% end %} läuft ohne Ende rückwärts,
+Kette der {% <wiki slug="forerunners"> %}Macher{% </wiki> %} läuft ohne Ende rückwärts,
 so wie die Leiter der Skalen ohne Ende auf- und absteigt. Das ist keine
 Ausflucht; es ist der philosophisch disziplinierteste Zug des ganzen Rahmens, und
 es ist genau der Punkt, an dem er die Bewegung überdenkt, der er sonst ähnelt. Das
@@ -709,7 +709,7 @@ Religion* (1779) lässt David Hume seinen Skeptiker Philo den Designschluss um d
 Arguments willen einräumen und dann bemerken, wie wenig er hergibt: Der so
 erschlossene Designer „könnte“ endlich sein oder fehlbar oder ein Lehrling oder
 einer aus einem Ausschuss oder längst tot oder dem Gott der Verehrung völlig
-unähnlich.{{ footnote(id="10") }} Hume meinte das als Abriss — als Beweis, dass
+unähnlich.{{ <footnote id="10" /> }} Hume meinte das als Abriss — als Beweis, dass
 das Designargument, redlich durchgeführt, die Gottheit nicht erreichen kann, für
 die es gebaut wurde. Das ID als Bewegung hat dreißig Jahre darauf verwendet, Hume
 zu antworten, indem es die Lücke nach oben hin schloss und behauptete, der
@@ -719,10 +719,10 @@ darauf. Ja — der erschlossene Designer ist endlich, plural und dem Gott der
 Verehrung unähnlich. Er ist eine Zivilisation. Humes Reductio ist der Bauplan des
 Kanons. Der Designschluss unterbestimmt den Designer, und der redliche Endpunkt
 des Schlusses ist nicht Gott, sondern die Elohim — „Menschen wie ihr“
-({% libref(book="the-book-which-tells-the-truth", chapter=1, verse=53) %}TBWTT 1:53{% end %}),
+({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={53}> %}TBWTT 1:53{% </libref> %}),
 die von sich selbst ohne Erhabenheit sagen: „Ich bin einer von denen, die das
 Leben auf der Erde erschufen“
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=24) %}TBWTT 2:24{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={24}> %}TBWTT 2:24{% </libref> %}).
 
 Es gibt hier eine weitere Ironie, die den Kreis zurück zum Film schließt. Was
 Dawkins in *Expelled* einräumte — dass eine Zivilisation, die sich
@@ -735,10 +735,10 @@ weil auch der Designer erklärt werden müsse. Doch „auch der Designer muss er
 werden“ ist eine Forderung nach einem Grund, und die Forderung beißt nur, wenn
 man annimmt, die Kette müsse einen haben. Dawkins und Meyer teilen diese Annahme.
 Sie ist das Tiefste, was sie gemeinsam haben, verschüttet unter ihrer berühmten
-Uneinigkeit, und sie ist die Annahme, die der Kanon schlicht nicht macht. {% claim(type="speculative", id="woh-claim-0036") %}Streicht
+Uneinigkeit, und sie ist die Annahme, die der Kanon schlicht nicht macht. {% <claim type="speculative" id="woh-claim-0036"> %}Streicht
 man sie, so steht Dawkins’ eigener Satz: Die Signatur könnte da sein, und eine
 frühere evolvierte Zivilisation könnte sie hinterlassen haben, und diese
-Zivilisation muss weder Gott noch das letzte Wort sein.{% end %}
+Zivilisation muss weder Gott noch das letzte Wort sein.{% </claim> %}
 
 ## Was Kanon und Bewegung tatsächlich teilen
 
@@ -764,7 +764,7 @@ Ursprungsforschung sagt „Sucht weiter nach dem ungerichteten Pfad“ und Meyer
 reproduzieren beginnen.*
 
 Dieser letzte Halbsatz ist keine Rhetorik. Die Crick-Orgel-Arbeit zur gerichteten
-Panspermie{{ footnote(id="7") }} — zwei der größten Molekularbiologen des
+Panspermie{{ <footnote id="7" /> }} — zwei der größten Molekularbiologen des
 zwanzigsten Jahrhunderts schlagen 1973 in einer begutachteten Zeitschrift vor,
 das Leben auf der Erde sei absichtlich von einer außerirdischen Intelligenz
 ausgesät worden — hat gezeigt, dass die *Art* von Behauptung, um die es dem Kanon
@@ -793,18 +793,18 @@ Art von Antwort gegriffen haben. Und in den Jahren seither ist die Menschheit de
 vor jene Tür gegangen. 2010 brachte Craig Venters Institut eine Bakterienzelle zum
 Laufen, die auf einem chemisch synthetisierten Genom beruhte; 2016 veröffentlichte
 es ein *entworfenes* Minimalgenom, einen lebenden Organismus, dessen Bauplan aus
-473 Genen nach Vorgabe geschrieben und eingesetzt wurde.{{ footnote(id="9") }} Die
+473 Genen nach Vorgabe geschrieben und eingesetzt wurde.{{ <footnote id="9" /> }} Die
 Darstellung der Elohim im Kanon ist kein Märchen über Götter; sie ist eine
-Beschreibung {% wiki(slug="synthetic-genomics") %}Synthetischer Genomik{% end %},
+Beschreibung {% <wiki slug="synthetic-genomics"> %}Synthetischer Genomik{% </wiki> %},
 um 25.000 Jahre zu früh datiert. Die Elohim taten, so die Erzählung des Kanons,
 mit uns, was Venters Team mit *Mycoplasma* tat — und sagten uns, wir würden es
 unsererseits lernen:
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=102) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={102}> %}
 Der Mensch muss die Natur achten, solange er nicht fähig ist, sie neu zu
 erschaffen, solange er nicht fähig ist, selbst ein Schöpfer zu werden. Indem Sie
 die Natur achten, achten Sie jene, die sie erschufen, unsere Väter, die Elohim.
-{% end %}
+{% </library> %}
 
 Das ist der tiefste strukturelle Unterschied zwischen dem Kanon und jedem anderen
 Zweig der Designfamilie, und es ist ein Unterschied in der *Richtung*, in die der
@@ -818,22 +818,22 @@ Jahre voraus, deren Signatur in der Zelle kein Beweis des Übernatürlichen ist,
 sondern ein Lebenslauf, den wir zu lesen lernen, weil wir ihn zu schreiben lernen.
 Wenn der Rahmen Genesis 1,26 liest —
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=26) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={26}> %}
 «Lasst uns Menschen machen nach unserem Bilde, uns ähnlich! Und sie sollen
 herrschen über die Fische des Meeres und über die Vögel des Himmels und über das
 Vieh und über alle wilden Tiere und über alles Kriechende, das auf der Erde
 kriecht!» (Genesis, I-26)
-{% end %}
+{% </library> %}
 
 —, dann hört er nicht einen einsamen Gott, der im majestätischen Plural
 Selbstgespräche führt. Er hört ein
-{% wiki(slug="council-of-the-eternals") %}Team{% end %} von Wissenschaftlern an
+{% <wiki slug="council-of-the-eternals"> %}Team{% </wiki> %} von Wissenschaftlern an
 einer Laborbank, die Ergebnisse vergleichen — „die Geschicktesten unter uns
 wollten künstlich einen Menschen wie uns selbst erschaffen“
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=25) %}TBWTT 2:25{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={25}> %}TBWTT 2:25{% </libref> %})
 —, und die nächste Zeile liest sich weniger wie Lehre als wie ein Laborbuch: „Nach
 unserem Bilde! Sie können sehen, dass die Ähnlichkeit frappierend ist“
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=27) %}TBWTT 2:27{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={27}> %}TBWTT 2:27{% </libref> %}).
 
 ## Was tatsächlich zählen würde
 
@@ -848,7 +848,7 @@ Experiment berührt ein Wesen außerhalb des materiellen Universums, weshalb gen
 das Kitzmiller-Gericht ID unfalsifizierbar nennen konnte. Die Elohim sind der
 Untersuchung nicht entzogen, und das ist der eigentliche methodische Vorteil des
 Rahmens gegenüber dem ID der Bewegung — jener, den der
-{% wiki(slug="intelligent-design") %}Wiki-Eintrag{% end %} als die Frage nach den
+{% <wiki slug="intelligent-design"> %}Wiki-Eintrag{% </wiki> %} als die Frage nach den
 „empirischen Signaturen des Designs“ benennt. Wenn das irdische Leben oder
 speziell das menschliche Leben von einer auswärtigen Zivilisation konstruiert
 wurde, dann muss die Konstruktion *Spuren* hinterlassen haben, und die Spuren sind
@@ -919,9 +919,9 @@ es gibt keine Hand, und ihr Anschein ist der Rückstand eines blinden Prozesses,
 was die Position ist, die Tours schallendes Nein wegerklären muss; oder die Hand
 gehört jemandem. Jemandem mit einem Körper. Jemandem, der an einer Laborbank
 arbeitete, Ergebnisse mit einem Kollegen verglich und die Ähnlichkeit frappierend
-fand. {% claim(type="framework", id="woh-claim-0030") %}Jemandem, der gemacht wurde, wie wir gemacht wurden, von jemandem Früherem,
+fand. {% <claim type="framework" id="woh-claim-0030"> %}Jemandem, der gemacht wurde, wie wir gemacht wurden, von jemandem Früherem,
 in einer Linie, die hinter jeden Horizont zurückläuft, den wir sehen können, und
-die nie bei einem ersten oder einem letzten Macher ankommt.{% end %}
+die nie bei einem ersten oder einem letzten Macher ankommt.{% </claim> %}
 
 Diese dritte Antwort ist die, die Dawkins berührte und fallen ließ, und die, die
 Meyer aufhob und zurückwarf, und die, die der Kanon seit fünfzig Jahren einfach
@@ -948,16 +948,16 @@ der Letzte in der Reihe sein müsse.
 - [*Der Erzdiakon und der Drache*](/articles/the-archdeacon-and-the-dragon/) —
   wie ein amtierender Geistlicher allein durch Philologie unabhängig bei der
   pluralen, technischen Lesart der Genesis ankam.
-- Der Eintrag {% wiki(slug="intelligent-design") %}Intelligentes Design{% end %},
+- Der Eintrag {% <wiki slug="intelligent-design"> %}Intelligentes Design{% </wiki> %},
   für den vollständigen Vergleich der „gerichteten Konstruktion“ des Rahmens mit
   dem ID der Bewegung und dem Präzedenzfall der gerichteten Panspermie von Crick
   und Orgel.
-- Die Einträge {% wiki(slug="life-engineering") %}Lebensengineering{% end %},
-  {% wiki(slug="synthetic-genomics") %}Synthetische Genomik{% end %} und
-  {% wiki(slug="pantropy") %}Pantropie{% end %}, für die gegenwärtige
+- Die Einträge {% <wiki slug="life-engineering"> %}Lebensengineering{% </wiki> %},
+  {% <wiki slug="synthetic-genomics"> %}Synthetische Genomik{% </wiki> %} und
+  {% <wiki slug="pantropy"> %}Pantropie{% </wiki> %}, für die gegenwärtige
   Wissenschaft, die der Kanon als Wiedererlangung der Fähigkeit der Elohim liest.
-- Die Einträge {% wiki(slug="forerunners") %}Vorläufer{% end %} und
-  {% wiki(slug="cosmic-pluralism") %}Kosmischer Pluralismus{% end %}, für die
+- Die Einträge {% <wiki slug="forerunners"> %}Vorläufer{% </wiki> %} und
+  {% <wiki slug="cosmic-pluralism"> %}Kosmischer Pluralismus{% </wiki> %}, für die
   Ontologie der Designerkette, die Humes Regress ohne einen ersten Macher
   beantwortet.
 - [*Das Buch, das die Wahrheit sagt*](/library/the-book-which-tells-the-truth/),

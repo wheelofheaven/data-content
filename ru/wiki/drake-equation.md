@@ -25,17 +25,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Вероятностная формула, выражающая число обнаружимых внеземных цивилизаций, способных к общению, в Млечном Пути как произведение семи множителей"
-formulated_by = "Фрэнк Дрейк (1930–2022); 1 ноября 1961 года в Национальной радиоастрономической обсерватории в Грин-Бэнке (Западная Вирджиния), к первой конференции SETI (встреча «Ордена дельфина»)"
-equation = "N = R* \u00d7 fp \u00d7 ne \u00d7 fl \u00d7 fi \u00d7 fc \u00d7 L"
-parameters = "R* (темп звездообразования); fp (доля звёзд с планетами); ne (число пригодных для жизни планет на звезду с планетами); fl (доля пригодных для жизни планет, на которых возникает жизнь); fi (доля с разумом); fc (доля с обнаружимой связью); L (продолжительность существования цивилизаций, способных к связи)"
-principal_purpose = "Повестка, упорядочивающая вопросы, которыми должна заниматься программа SETI; «способ измерить наше невежество» (Дрейк) — прежде всего не инструмент расчёта"
-parameter_constraint_status = "Астрономические члены (R*, fp, ne) хорошо ограничены после экзопланетной революции 1995 года; биологические и цивилизационные члены (fl, fi, fc, L) остаются спорными"
-principal_reformulations = "Уравнение биосигнатур Сары Сигер (2013); археологическая переформулировка Фрэнка и Салливана (2016); анализ неопределённости Сандберга, Дрекслера и Орда (2018)"
-principal_framing_question = "Парадокс Ферми (1950): если оптимистичные значения уравнения предполагают галактику, полную цивилизаций, почему мы не наблюдаем ни одной?"
-corpus_position = "Рамка считает уравнение добротной наукой, но порождаемый им парадокс Ферми читает как уже разрешённый — контакт с Элохим, о котором сообщает раэлианский источник, устанавливает, что N больше единицы, а не оставляет это оценке"
-distinguished_from = "Программа SETI в целом (уравнение — лишь её часть); парадокс Ферми (вопрос, который ставят оптимистичные значения уравнения); уравнение Сигер (сосредоточено на биосигнатурах, 2013); археологическое уравнение Фрэнка и Салливана (прошлые, а не нынешние цивилизации, 2016)"
-status_in_framework = "Substantive contemporary scientific formulation engaged within corpus framework's broader astrobiology engagement; principal resolution to Fermi Paradox articulated through alliance-contact framework"
+rows = [
+    ["type", "Вероятностная формула, выражающая число обнаружимых внеземных цивилизаций, способных к общению, в Млечном Пути как произведение семи множителей"],
+    ["formulated_by", "Фрэнк Дрейк (1930–2022); 1 ноября 1961 года в Национальной радиоастрономической обсерватории в Грин-Бэнке (Западная Вирджиния), к первой конференции SETI (встреча «Ордена дельфина»)"],
+    ["equation", "N = R* \u00d7 fp \u00d7 ne \u00d7 fl \u00d7 fi \u00d7 fc \u00d7 L"],
+    ["parameters", "R* (темп звездообразования); fp (доля звёзд с планетами); ne (число пригодных для жизни планет на звезду с планетами); fl (доля пригодных для жизни планет, на которых возникает жизнь); fi (доля с разумом); fc (доля с обнаружимой связью); L (продолжительность существования цивилизаций, способных к связи)"],
+    ["principal_purpose", "Повестка, упорядочивающая вопросы, которыми должна заниматься программа SETI; «способ измерить наше невежество» (Дрейк) — прежде всего не инструмент расчёта"],
+    ["parameter_constraint_status", "Астрономические члены (R*, fp, ne) хорошо ограничены после экзопланетной революции 1995 года; биологические и цивилизационные члены (fl, fi, fc, L) остаются спорными"],
+    ["principal_reformulations", "Уравнение биосигнатур Сары Сигер (2013); археологическая переформулировка Фрэнка и Салливана (2016); анализ неопределённости Сандберга, Дрекслера и Орда (2018)"],
+    ["principal_framing_question", "Парадокс Ферми (1950): если оптимистичные значения уравнения предполагают галактику, полную цивилизаций, почему мы не наблюдаем ни одной?"],
+    ["corpus_position", "Рамка считает уравнение добротной наукой, но порождаемый им парадокс Ферми читает как уже разрешённый — контакт с Элохим, о котором сообщает раэлианский источник, устанавливает, что N больше единицы, а не оставляет это оценке"],
+    ["distinguished_from", "Программа SETI в целом (уравнение — лишь её часть); парадокс Ферми (вопрос, который ставят оптимистичные значения уравнения); уравнение Сигер (сосредоточено на биосигнатурах, 2013); археологическое уравнение Фрэнка и Салливана (прошлые, а не нынешние цивилизации, 2016)"],
+    ["status_in_framework", "Substantive contemporary scientific formulation engaged within corpus framework's broader astrobiology engagement; principal resolution to Fermi Paradox articulated through alliance-contact framework"],
+]
 +++
 
 **The Drake equation** is a formula for estimating the number of communicative
@@ -177,10 +179,10 @@ remained on Earth in continuing relationship with humanity — stayed close to t
 human population and the home world supervised from a distance. On this reading
 the galaxy is not empty; it is discreet.
 
-The equation keeps its value even so. {% claim(type="inferred", id="woh-claim-0067") %}Its four unconstrained terms —
+The equation keeps its value even so. {% <claim type="inferred" id="woh-claim-0067"> %}Its four unconstrained terms —
 f<sub>l</sub>, f<sub>i</sub>, f<sub>c</sub>, and L — describe the *general*
 galactic population, and about that broader census the framework claims no
-special knowledge.{% end %} The Elohim are one known civilization, not a survey of the
+special knowledge.{% </claim> %} The Elohim are one known civilization, not a survey of the
 Milky Way (the corpus reading of the wider field of civilizations is developed in
 [Cosmic Competition](../cosmic-competition/)). The framework resolves Earth's own
 case without pretending to have solved the equation for everyone else's.

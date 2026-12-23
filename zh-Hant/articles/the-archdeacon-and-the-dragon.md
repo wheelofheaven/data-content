@@ -78,7 +78,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes keyed by 1-based index to the
-# {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "四字神名（tetragrammaton，希臘文意為「四個字母」）即書寫為 יהוה 的希伯來聖名：*yod–he–waw–he*，YHWH。聖經希伯來文的書寫不記錄母音，因此其原本的讀音是重構出來的，慣常擬為 *Yahweh*（耶和華）。這個名字中的兩個 *h* 字母都是字母 *he*（ה）——這一事實在下文的審查中承載了大部分的分量。" },
@@ -114,13 +114,13 @@ footnotes = [
 的回聲》（*Echoes of Eden*，2022）、《伊甸陰謀》（*The Eden
 Conspiracy*，2023）、《伊甸入侵》（*The Invasion of Eden*，2024）、《伊
 甸之謎》（*The Eden Enigma*，2025）。一路走來，他與意大利語譯者
-{% wiki(slug="biglino-method") %}毛羅·比利諾{% end %}一道，成為本項目稱
-之為{% wiki(slug="neo-euhemerism") %}新歐赫美爾主義{% end %}的那一重釋傳
+{% <wiki slug="biglino-method"> %}毛羅·比利諾{% </wiki> %}一道，成為本項目稱
+之為{% <wiki slug="neo-euhemerism"> %}新歐赫美爾主義{% </wiki> %}的那一重釋傳
 統中，當今在世最具影響力的兩把聲音之一——這一傳統把古代敘事中的諸神解
 讀為對真實的、掌握技術的訪客的文化記憶。
 
 在飛盤受傷的四十六年前，一位名叫克勞德·沃里隆（Claude Vorilhon）的法國
-賽車記者——{% wiki(slug="rael") %}雷爾{% end %}——曾報告說，這同一批
+賽車記者——{% <wiki slug="rael"> %}雷爾{% </wiki> %}——曾報告說，這同一批
 《創世記》經節的含義，是由它們所描述的存有之一，在六天之內親口向他解說
 的。他於 1974 年出版的那本書，[《揭示真相之
 書》](/library/the-book-which-tells-the-truth/)，是雷爾運動典籍與本項目
@@ -229,7 +229,7 @@ class="hebrew">אֱלֹהִים</span>）帶有希伯來文的陽性複數詞尾
 
 他為整個綱領所用的證據文本——他稱之為「確鑿的鐵證」——是示劍（Shechem）
 的立約集會，約書亞在那裡把選擇擺在各支派面前：除掉你們祖先在大河那邊與
-在埃及所事奉的 *elohim*，去事奉耶和華（{% libref(book="joshua", chapter=24, verse=14) %}約書亞記 24:14–15{% end %}）。
+在埃及所事奉的 *elohim*，去事奉耶和華（{% <libref book="joshua" chapter={24} verse={14}> %}約書亞記 24:14–15{% </libref> %}）。
 在這裡，*elohim* 與耶和華不可能是同一個所指；這節經文呈現的是一位大能者
 對抗其他大能者、要求獨佔性的敬奉——瓦利斯指出，那正是「亞伯拉罕蘇美爾
 傳承中的那些存有，他們的故事被記載在楔形文字泥板中」。
@@ -238,17 +238,17 @@ class="hebrew">אֱלֹהִים</span>）帶有希伯來文的陽性複數詞尾
 解讀，且是作為既定的解說而非假說——<em>「Elohim 在希伯來文中是 Eloha 的複
 數」</em>是其最常反覆出現的觀察之一，而它對這個詞的釋義是功能性的、而非詞源
 性的：*「Elohim，字面意思是「那些從天而降者」」*
-（{% libref(book="the-book-which-tells-the-truth", chapter=3, verse=251) %}《揭示真相之書》3:251{% end %}）。
+（{% <libref book="the-book-which-tells-the-truth" chapter={3} verse={251}> %}《揭示真相之書》3:251{% </libref> %}）。
 讓·桑迪（Jean Sendy）早在 1969 年便以法文建立了這一語文學論據；比利諾於
 2010 年從希伯來文重新建構了它；本項目自己的
-{% wiki(slug="list-of-etymological-readings") %}詞源解讀目錄{% end %}承載
+{% <wiki slug="list-of-etymological-readings"> %}詞源解讀目錄{% </wiki> %}承載
 了整套機制。瓦利斯所增添的，是*來源出處*：同樣的解讀，卻是從神學院內
 部、由一位受訓練去抗拒它的人所達致，並且他一步步地記錄下了自己的抗拒。
 本典籍的維基早已正是以這樣的措辭把他登記在案——「比利諾一路進路在英語
 世界的主要普及者」，他「將語文學方法延伸至更廣泛的基督教文本傳統」。至
 於複數性本身，值得清楚地說：即便是主流學界，也比隨意的讀者所以為的更接
-近瓦利斯：神聖議會{{ footnote(id="8") }}——《詩篇》82 篇那個由 elohim 組
-成的集會、《申命記》32:8–9 把列國分給諸神之子的劃分{{ footnote(id="9") }}——
+近瓦利斯：神聖議會{{ <footnote id="8" /> }}——《詩篇》82 篇那個由 elohim 組
+成的集會、《申命記》32:8–9 把列國分給諸神之子的劃分{{ <footnote id="9" /> }}——
 都是教科書式的材料。無論怎麼讀，複數性都在文本之中。有爭議的，只是這些
 複數的存有*曾是*什麼。
 
@@ -274,9 +274,9 @@ class="hebrew">אֱלֹהִים</span>）帶有希伯來文的陽性複數詞尾
 他在那份名單中所留意到的，是一個聲音。庫庫爾坎、Ququmatz、羽蛇神；伊比
 利亞的 Coca；日本的闇龗（Kuraokami）與磯撫（Ikuchi）；阿爾巴尼亞的
 Kucedra；格魯吉亞的 Kholkhis；埃及的 Akhekh——一種反覆出現的 *k-k* 敲擊
-聲，貫穿於從中美洲到日本這些互不相關的語言的龍名之中。YHWH{{ footnote(id="1") }}
+聲，貫穿於從中美洲到日本這些互不相關的語言的龍名之中。YHWH{{ <footnote id="1" /> }}
 這個名字，帶著它那兩個近乎無聲的 *h*，似乎相去甚遠，而正是在此，瓦利斯
-求助於歷史音韻學。聲音隨時間而軟化；硬塞音向擦音弱化{{ footnote(id="3") }}；
+求助於歷史音韻學。聲音隨時間而軟化；硬塞音向擦音弱化{{ <footnote id="3" /> }}；
 而他主張，在更古老的閃語聲音世界裡，那個 *h* 絕非一絲耳語：
 
 > 這一聲音軟化的過程叫做塞擦化（affrication）。同樣的事也發生在閃語的 h
@@ -292,7 +292,7 @@ Kucedra；格魯吉亞的 Kholkhis；埃及的 Akhekh——一種反覆出現的
 《伊甸陰謀》以更多的鋪墊重建了這一論證。在那裡，起始的觀察是：YHWH 是作
 為一個陌生者的名字進入故事的：摩西在米甸並不認得它，而承載這名字的存
 有，對於表明身分的請求，以一個非答覆作了回應。瓦利斯的結論是，這名字是
-一個借詞{{ footnote(id="2") }}——繼而是某種比借詞更為罕見之物：
+一個借詞{{ <footnote id="2" /> }}——繼而是某種比借詞更為罕見之物：
 
 > 「耶和華」這個詞在希伯來正典中正是這樣登場的。因此，我們必須把
 > YHWH——最初書寫時不帶母音——想成一個外來的聲音，不附帶任何意義，並由
@@ -319,7 +319,7 @@ Kucedra；格魯吉亞的 Kholkhis；埃及的 Akhekh——一種反覆出現的
 > ——《伊甸陰謀》，第 6 章
 
 從那裡起，這一身分認定便貫穿整批耶和華文本蔓延開來。撒拉弗（seraphim）
-成了「以其火焰著稱的飛蛇」。摩西奉耶和華之命所舉起的銅蛇{{ footnote(id="10") }}——
+成了「以其火焰著稱的飛蛇」。摩西奉耶和華之命所舉起的銅蛇{{ <footnote id="10" /> }}——
 以色列敬奉了它數個世紀，直到希西家將它砸碎——成了耶和華自身的形象，而
 它的被毀則是「對 YHWH 本身一次刻意而激進的重新塑造」。耶和華的 *ap*（鼻
 孔、口鼻）所冒出的煙，以及《詩篇》18 篇中從他口中噴出的火，也一併歸入此
@@ -340,7 +340,7 @@ Kucedra；格魯吉亞的 Kholkhis；埃及的 Akhekh——一種反覆出現的
 
 作為歷史音韻學，這一詞源經不起檢驗，而決定性的問題在於一個字母。原始閃
 語確實有一個軟顎擦音——瓦利斯所援引的德文 *ach* 那個音——與一個咽音及
-一個普通的喉音 *h* 並存。{{ footnote(id="4") }}但希伯來文把這三個音歸入
+一個普通的喉音 *h* 並存。{{ <footnote id="4" /> }}但希伯來文把這三個音歸入
 了兩個字母，並保住了這筆帳：軟顎音與咽音合併為 *ḥet*（ח）；喉音 *h* 則
 留作 *he*（ה）。יהוה 這名字是用 *he* 拼寫的，而且用了兩次。一個其祖形曾
 帶有 *ach* 音的希伯來名字，本應以 *ḥet* 拼寫——例如「含」（Ham，חָם）這
@@ -351,12 +351,12 @@ Kucedra；格魯吉亞的 Kholkhis；埃及的 Akhekh——一種反覆出現的
 據——更古老的拼寫、相關語言中的同源詞——而它一項也沒有提供。這些比較對
 象自身也有麻煩：那份 *k-k* 龍名清單混雜了毫無親屬關係的語言（馬雅語、日
 語、阿爾巴尼亞語、格魯吉亞語），在這些語言之間，短名字之間的相似乃是統
-計上的常態，而非一個信號；而 Akhekh 本身{{ footnote(id="7") }}在埃及學的
+計上的常態，而非一個信號；而 Akhekh 本身{{ <footnote id="7" /> }}在埃及學的
 記錄中不過是個跑龍套的——巴奇維多利亞式彙編中一種與賽特相關、有翼的傳
 說沙漠生物，寬泛地意譯為「龍」，從來不是埃及的國族神祇，也從未在希伯來
 聖經中被點名。至於主流學界，則有一個可行的詞源，把 YHWH 溯源於動詞「是
-（to be）」{{ footnote(id="5") }}，以及一連串確鑿的證據——公元前十四世紀
-埃及地名表中「YHW 的沙蘇」{{ footnote(id="6") }}——恰恰指向瓦利斯自己的
+（to be）」{{ <footnote id="5" /> }}，以及一連串確鑿的證據——公元前十四世紀
+埃及地名表中「YHW 的沙蘇」{{ <footnote id="6" /> }}——恰恰指向瓦利斯自己的
 複述所安排的、那名字初次現身的那個地區，米甸。《伊甸陰謀》一個真正耐人
 尋味之處在於，他就站在米甸假說的門口，描述了它的景致，卻與它擦身而過。
 
@@ -378,9 +378,9 @@ Kucedra；格魯吉亞的 Kholkhis；埃及的 Akhekh——一種反覆出現的
 
 把 Akhekh 這個名字擱到一旁，那份清單上的其他每一項都很扎實：以色列王確
 實差人去求問以革倫的巴力·西卜（Baal-zebub）以得預後，並因繞過本地權柄而
-受責備（{% libref(book="2-kings", chapter=1, verse=3) %}列王紀下 1{% end %}）；
+受責備（{% <libref book="2-kings" chapter={1} verse={3}> %}列王紀下 1{% </libref> %}）；
 但以理的使者確實被「波斯的君」所耽延
-（{% libref(book="daniel", chapter=10, verse=13) %}但以理書 10:13{% end %}）；
+（{% <libref book="daniel" chapter={10} verse={13}> %}但以理書 10:13{% </libref> %}）；
 《申命記》32 章確實把列國分派給了諸神之子，而雅各是耶和華所分得的產業。
 瓦利斯的龍，是包裹在一項清醒觀察之外的一層生動包裝，而那項觀察，神聖議
 會的學術研究以其自己的詞彙也在陳述。包裝是他的；觀察則是文本的。
@@ -396,7 +396,7 @@ Kucedra；格魯吉亞的 Kholkhis；埃及的 Akhekh——一種反覆出現的
 **作為守衛設施的伊甸。** 瓦利斯把那園子讀作一個名為伊甸的地區之內的一個
 「封閉區域」，坐落於可開採的礦藏附近，其人類居住者處於受指示的狀態。典
 籍把同一個圍地讀作以色列團隊的實驗室與居住場所——是各創造者團隊中最傑出的團隊之一，
-甚至是最傑出的一個（{% libref(book="the-book-which-tells-the-truth", chapter=2, verse=28) %}《揭示真相之書》2:28{% end %}）。
+甚至是最傑出的一個（{% <libref book="the-book-which-tells-the-truth" chapter={2} verse={28}> %}《揭示真相之書》2:28{% </libref> %}）。
 兩種解讀都把《創世記》第 2 章的礦物勘查，當作一個神學從來派不上用場的操
 作性細節。
 
@@ -404,10 +404,10 @@ Kucedra；格魯吉亞的 Kholkhis；埃及的 Akhekh——一種反覆出現的
 管理決定——他們想要自己的勞動力「聰明到足以對其監督者有用，卻又沒有聰
 明到構成威脅」。典籍的版本，則是一道有著具體範圍的具體命令：
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=30) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={30}> %}
 意思是：你們可以學習你們想學的一切，閱讀我們在此供你們取用的所有書籍，
 但不要碰那些科學書籍，否則你們必死。
-{% end %}
+{% </library> %}
 
 **作為持異議締造者的蛇。** 這是諸趨同中最深的一個。瓦利斯把《創世記》第
 3 章的蛇讀作一個 elohim 的形象——「顯然，他登場時並不是一條蛇」——代表
@@ -415,26 +415,26 @@ Kucedra；格魯吉亞的 Kholkhis；埃及的 Akhekh——一種反覆出現的
 提升人類而為此被流放到地球。典籍的記述，則是以敘事而非推論的方式給出
 的：
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=35) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={35}> %}
 在這個團隊的所有科學家中，有少數幾位深愛著他們那些小小的人、他們的「造
 物」，想要給這些孩子一份完整的教育，把他們造就成像自己一樣的科學家。他
 們告訴這些幾乎已成年的年輕人，說他們可以從事科學研究，並將會像他們的創
 造者一樣強大。
-{% end %}
+{% </library> %}
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=39) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={39}> %}
 「蛇」——那一小群曾想要把真相教給亞當與夏娃的創造者——被原初行星的政府
 判定流放，要在地球上生活，而其他的創造者則不得不停止他們的實驗，離開地
 球。
-{% end %}
+{% </library> %}
 
 在《伊甸入侵》中，瓦利斯援引一則中國故事來使同一種形狀變得可見——那四
 條龍看出「天上宮殿裡的天帝其實根本不在乎人類」，於是違抗成規去幫助他
 們，結果被逐出天界，流放到地球的群山之下。他隨後把它逐點對應到《創世
 記》上，包括「一個龍族的行動者違抗成規以改善人類的處境」，以及「人類的
 龍族幫助者被放逐到地球流亡」。本項目的讀者會精確地認出那條弧線：它就是
-{% wiki(slug="lucifer") %}路西法{% end %}派系——《創世記》第 3 章的
-{% wiki(slug="serpent") %}蛇{% end %}——的生涯，正如本典籍五十年來所闡述
+{% <wiki slug="lucifer"> %}路西法{% </wiki> %}派系——《創世記》第 3 章的
+{% <wiki slug="serpent"> %}蛇{% </wiki> %}——的生涯，正如本典籍五十年來所闡述
 的那樣。
 
 **作為議會裁決、並有一位持異議恩主的洪水。** 瓦利斯：「經過一段激烈的辯
@@ -442,18 +442,18 @@ Kucedra；格魯吉亞的 Kholkhis；埃及的 Akhekh——一種反覆出現的
 《阿特拉哈西斯》的範式，其中恩基違抗恩利爾的敕令，向洪水英雄通風報信。
 典籍：
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=58) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={58}> %}
 於是他們從其遙遠的行星上決定，藉由發射核導彈來摧毀地球上的一切生命。但
 那些流亡者事先得知此事，便已請挪亞建造一艘火箭，要在那場大災變期間繞地
 球運行，其中載有每一物種的一對，以資保全。
-{% end %}
+{% </library> %}
 
 **作為一個航天文明之毀滅的巴別。** 瓦利斯把 *bab-el* 讀作「大能者的門
 戶」，交叉引述《埃努瑪·埃利什》（Enuma Elish）中那三百名駐紮「在諸天」
 的觀察者，並把這一段插曲稱為「一個掌握技術的航天文明被一股外星力量所抹
-除」。典籍則把{% wiki(slug="tower-of-babel") %}巴別{% end %}事件讀作以色
+除」。典籍則把{% <wiki slug="tower-of-babel"> %}巴別{% </wiki> %}事件讀作以色
 列子民的離散——他們在那些流亡創造者的幫助下著手「發動對太空的征服」之後
-（{% libref(book="the-book-which-tells-the-truth", chapter=2, verse=72) %}《揭示真相之書》2:72{% end %}）。
+（{% <libref book="the-book-which-tells-the-truth" chapter={2} verse={72}> %}《揭示真相之書》2:72{% </libref> %}）。
 
 **派系的議會。** 瓦利斯後期的著作組合出聖經的 *El-Ba'adat*——依他的譯
 法，「權能議會」——並解讀其內部的政治：
@@ -465,12 +465,12 @@ Kucedra；格魯吉亞的 Kholkhis；埃及的 Akhekh——一種反覆出現的
 >
 > ——《伊甸入侵》，第 9 章
 
-典籍的{% wiki(slug="council-of-the-eternals") %}永恆者議會{% end %}承載著同
-樣的內部政治，並帶有具名的立場：{% wiki(slug="satan") %}撒但{% end %}派
+典籍的{% <wiki slug="council-of-the-eternals"> %}永恆者議會{% </wiki> %}承載著同
+樣的內部政治，並帶有具名的立場：{% <wiki slug="satan"> %}撒但{% </wiki> %}派
 系，「反對在一顆像地球這樣近的行星上創造其他智慧存有」
-（{% libref(book="the-book-which-tells-the-truth", chapter=3, verse=251) %}《揭示真相之書》3:251{% end %}）；
+（{% <libref book="the-book-which-tells-the-truth" chapter={3} verse={251}> %}《揭示真相之書》3:251{% </libref> %}）；
 路西法派系，想要讓人類作為同儕受教育；以及居中主持二者的
-{% wiki(slug="yahweh") %}耶和華{% end %}。值得記下的是，本典籍自己的撒但
+{% <wiki slug="yahweh"> %}耶和華{% </wiki> %}。值得記下的是，本典籍自己的撒但
 條目早已把「大量的撒但–路西法區辨內容」歸功於《伊甸陰謀》：瓦利斯，一如
 典籍、也一如撒但這一形象的學術史家，拒絕那把伊甸的蛇與《約伯記》的控告
 者晚出地混為一談的做法——在這一區分上，第二聖殿時期的學術研究恰好與他
@@ -481,7 +481,7 @@ Kucedra；格魯吉亞的 Kholkhis；埃及的 Akhekh——一種反覆出現的
 手掩蓋希伯來祖先記憶的全部光譜」，同時堅持那些編修者「多半相信自己所做
 的是良善而虔敬的」。典籍則就一個更晚的建制持有結構上完全相同的主張：教
 會的翻譯體制把複數的耶洛因替換成了「一位單一而不可理解的神」——這正是
-{% wiki(slug="plurality-of-gods") %}眾神的複數性{% end %}條目所陳明的立
+{% <wiki slug="plurality-of-gods"> %}眾神的複數性{% </wiki> %}條目所陳明的立
 場。兩次編修，兩個時代，一套機制：一種複數性被坍縮為一個單數，而那些故
 事的操作性內容，恰恰在翻譯這一動作之中被弄得不可見了。瓦利斯的那句總
 結，用於哪一樁都成立：「這些文法上的小毛病，是那場把聖經從一座古接觸的
@@ -497,22 +497,22 @@ Kucedra；格魯吉亞的 Kholkhis；埃及的 Akhekh——一種反覆出現的
 「CH-CH 大龍」。典籍則把同一份爬蟲類的檔案分散到一幅全然不同的地圖上。
 它的耶和華斷然不是一個怪物；他是一個人——*「我們是像你們一樣的人，我們
 住在一顆與地球十分相似的行星上」*
-（{% libref(book="the-book-which-tells-the-truth", chapter=1, verse=53) %}《揭示真相之書》1:53{% end %}）——
+（{% <libref book="the-book-which-tells-the-truth" chapter={1} verse={53}> %}《揭示真相之書》1:53{% </libref> %}）——
 一位兩萬五千歲的議會主席
-（{% libref(book="the-book-which-tells-the-truth", chapter=7, verse=56) %}《揭示真相之書》7:56{% end %}）。
+（{% <libref book="the-book-which-tells-the-truth" chapter={7} verse={56}> %}《揭示真相之書》7:56{% </libref> %}）。
 真正的龍在典籍中確實存在，但作為*造物*：在為地球播種期間，由敵對的工程
 團隊所產出的奢靡之作——
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=22) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={22}> %}
 但另一些科學家團隊創造出了駭人的動物，那些怪物證明了那些曾不願讓他們在
 自己星球上進行實驗的人是對的。龍，或你們所命名的恐龍、雷龍，等等。
-{% end %}
+{% </library> %}
 
-——{% claim(type="framework", id="woh-claim-0022") %}而聖經*比喻性*的蛇與龍的語言，照典籍的解讀，則附著於那被流放的路西法
-派系。{% end %}本典籍的{% wiki(slug="dragons") %}龍{% end %}與
-{% wiki(slug="serpent") %}蛇{% end %}條目，把世界各地的蛇類傳說歸為兩
+——{% <claim type="framework" id="woh-claim-0022"> %}而聖經*比喻性*的蛇與龍的語言，照典籍的解讀，則附著於那被流放的路西法
+派系。{% </claim> %}本典籍的{% <wiki slug="dragons"> %}龍{% </wiki> %}與
+{% <wiki slug="serpent"> %}蛇{% </wiki> %}條目，把世界各地的蛇類傳說歸為兩
 簇——混沌之蛇（提亞瑪特〔Tiamat〕、阿波菲斯〔Apophis〕、
-{% wiki(slug="leviathan") %}利維坦{% end %}），保存著對創造之前的種種狀
+{% <wiki slug="leviathan"> %}利維坦{% </wiki> %}），保存著對創造之前的種種狀
 況與海洋災變的記憶；以及智慧之蛇（羽蛇神、那伽〔Nagas〕、雙蛇杖），保存
 著對那被流放派系之教導角色的記憶。如果 Akhekh 在那套分類法中屬於任何地
 方，那麼一頭與賽特相關的沙漠怪物，理應與阿波菲斯一同歸入混沌之蛇——與
@@ -524,28 +524,28 @@ Kucedra；格魯吉亞的 Kholkhis；埃及的 Akhekh——一種反覆出現的
 典籍而言，這節經文則是來自一場戰爭另一方的一份公報：被流放的蛇派系藏身
 於海洋之下的基地，而放逐他們的那個政府則許諾要了結此事——
 
-{% library(book="the-book-which-tells-the-truth", chapter=3, verse=271) %}
+{% <library book="the-book-which-tells-the-truth" chapter={3} verse={271}> %}
 為了不被人類打擾，創造者在高山之上設有基地，如今在那些地方發現了高度文
 明的痕跡（喜馬拉雅、秘魯等等），也在海底設有基地。高山上的基地逐漸被棄
 置，讓位給更難為人類所及的海底基地。那些起初被放逐的創造者藏身於海洋之
 下。
-{% end %}
+{% </library> %}
 
 兩種框架都把龍的語言讀作指涉締造者文明中真實的行動者。它們所分歧的，是
 究竟哪一個行動者——而這一分歧幾近完美地對稱。還有一處值得保留的轉折：
 在《伊甸的回聲》中，瓦利斯的蛇類形象是人類的*降級者*——Ququmatz 使最初
 之人的視力變暗——而那些施惠的教師則裝扮成魚而來，是美索不達米亞記憶中
-的 apkallū{{ footnote(id="11") }}。在典籍中，蛇派系*就是*那些教師。同一
+的 apkallū{{ <footnote id="11" /> }}。在典籍中，蛇派系*就是*那些教師。同一
 份比較檔案，被歸入相反的符號之下：可以說，在神鬥的戰場上，瓦利斯與典籍
 在同一場被記憶的戰爭中選擇了不同的陣營——本典籍以
-{% wiki(slug="theomachy") %}神鬥{% end %}來處理的那場衝突。
+{% <wiki slug="theomachy"> %}神鬥{% </wiki> %}來處理的那場衝突。
 
 **耶穌前來所要做的事。** 對瓦利斯而言，福音書搬演的是一場否棄：「耶穌從
 未把耶和華這個名字用作神的名字。就這麼簡單。到此為止。」他的耶穌是馬吉
-安{{ footnote(id="12") }}的昭雪——是一位父的啟示者，而這位父並不是、也
+安{{ <footnote id="12" /> }}的昭雪——是一位父的啟示者，而這位父並不是、也
 從來不是那些曠野敘事中的存有。典籍則把同一形象讀作連續性：耶穌是耶和華
 藉一位人類母親所生的兒子，受過那持懷疑態度的撒但的試驗
-（{% libref(book="the-book-which-tells-the-truth", chapter=4, verse=20) %}《揭示真相之書》4:20{% end %}），
+（{% <libref book="the-book-which-tells-the-truth" chapter={4} verse={20}> %}《揭示真相之書》4:20{% </libref> %}），
 並被差遣來為締造者的回歸而預備人類。瓦利斯把聖經一切為二之處，典籍讀到
 的卻是同一套管理之下的一項漫長計畫。再多的善意也無法縮小這一差別；它是
 這條路上最深的一處岔口。
@@ -569,10 +569,10 @@ Kucedra；格魯吉亞的 Kholkhis；埃及的 Akhekh——一種反覆出現的
 約有三分之二是良善的，並警告說「並不是我們人類是好人、而外星人是壞
 人」。典籍的情感基調則屬於不同的種類。它的創造是由那些「深愛著他們那些
 小小的人」的團隊所進行的一項藝術與科學之舉；它的
-{% wiki(slug="great-flood") %}大洪水{% end %}是[一次重置，而非懲
+{% <wiki slug="great-flood"> %}大洪水{% </wiki> %}是[一次重置，而非懲
 罰](/articles/the-flood-was-a-reset-not-a-punishment/)；它的結局不是一
-場要去抵抗的佔領，而是一次要去歡迎的{% wiki(slug="great-return") %}回歸{% end %}，
-並要為此建造一座{% wiki(slug="embassy") %}大使館{% end %}。瓦利斯以一名
+場要去抵抗的佔領，而是一次要去歡迎的{% <wiki slug="great-return"> %}回歸{% </wiki> %}，
+並要為此建造一座{% <wiki slug="embassy"> %}大使館{% </wiki> %}。瓦利斯以一名
 律師對那些以人類之名締結之條約的謹慎來掃視天空；典籍則擺開了一席筵席。
 
 **各自如何知曉自己所主張的。** 最後這一處分歧，正是本項目為之而建、要使
@@ -583,9 +583,9 @@ Kucedra；格魯吉亞的 Kholkhis；埃及的 Akhekh——一種反覆出現的
 `framework` 而非 `direct`，也正是為何本文帶著 `inferred` 的標籤。這兩種
 認識論相遇於那片奇異的中間地帶，在那裡，一位在任會吏長的文本考古與一位
 接觸者的匯報，趨同於同一個圍地、同一批持異議的科學家、同一場議會的表
-決。{% claim(type="inferred", id="woh-claim-0042") %}這種趨同並不證明兩種框架中的任何一種。但它確實確立了一點：那*文
+決。{% <claim type="inferred" id="woh-claim-0042"> %}這種趨同並不證明兩種框架中的任何一種。但它確實確立了一點：那*文
 本*——以複數被復原的方式來讀——不斷生成著這個故事，無論是誰在做那復原
-的工作。{% end %}
+的工作。{% </claim> %}
 
 ## 這份親緣的價值何在
 
@@ -627,15 +627,15 @@ Kucedra；格魯吉亞的 Kholkhis；埃及的 Akhekh——一種反覆出現的
 
 ## 延伸閱讀
 
-- {% wiki(slug="serpent") %}蛇{% end %}、
-  {% wiki(slug="lucifer") %}路西法{% end %}、
-  {% wiki(slug="satan") %}撒但{% end %}與
-  {% wiki(slug="yahweh") %}耶和華{% end %}諸條目，可資參看本文用以對照瓦
+- {% <wiki slug="serpent"> %}蛇{% </wiki> %}、
+  {% <wiki slug="lucifer"> %}路西法{% </wiki> %}、
+  {% <wiki slug="satan"> %}撒但{% </wiki> %}與
+  {% <wiki slug="yahweh"> %}耶和華{% </wiki> %}諸條目，可資參看本文用以對照瓦
   利斯那一眾角色的四形象政治分類法。
-- {% wiki(slug="theomachy") %}神鬥{% end %}條目，可資參看那場其龍之經文
+- {% <wiki slug="theomachy"> %}神鬥{% </wiki> %}條目，可資參看那場其龍之經文
   為兩種解讀所各執的戰爭。
-- {% wiki(slug="biglino-method") %}比利諾方法{% end %}與
-  {% wiki(slug="neo-euhemerism") %}新歐赫美爾主義{% end %}條目，可資參看
+- {% <wiki slug="biglino-method"> %}比利諾方法{% </wiki> %}與
+  {% <wiki slug="neo-euhemerism"> %}新歐赫美爾主義{% </wiki> %}條目，可資參看
   瓦利斯延伸進英語世界的那一傳統。
 - [《揭示真相之書》](/library/the-book-which-tells-the-truth/)，第 2 章與
   第 3 章，可資參看全文所引的典籍段落。

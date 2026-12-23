@@ -24,14 +24,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Foundational chapter of *The Book Which Tells the Truth* (1974); the framework's name for the recovered historical reality preserved in mystified form across the religious traditions"
-principal_source_anchor = "*Le Livre qui dit la vérité* (*The Book Which Tells the Truth*, 1974), 'The Truth' chapter — Vorilhon's foundational source text"
-framework_definition = "The underlying historical reality — the Elohim, their work on Earth across the precessional ages, and the contact moments the religious traditions record — preserved but mystified, and recoverable through etymological and rational reading of the source texts"
-methodological_framework = "Vorilhon's etymology-as-'science of the truth' (recovering the original meaning of religious vocabulary); Jean Sendy's four conditions for reading the Hebrew Bible (know the Bible; know the possibilities and limits of space flight; hold current biology / prehistory / history / evolution; refuse 'explanation by the Inexplicable')"
-distinguished_from = "Philosophical theories of truth (correspondence, coherence, pragmatist, deflationary), which analyse what truth is; here 'the Truth' names specific historical content, not an epistemological category. Also distinct from popular 'truth movement' framings, and from novel revelation — the framework positions itself as restoration."
-self_positioning = "Restoration rather than novel revelation — reassembling what the traditions preserved, not receiving new content"
-status_in_framework = "Foundational; the source-text core of Raëlism and the corpus's account of what it recovers"
-principal_corpus_treatment = "*Le Livre qui dit la vérité* (Vorilhon, 1974); Jean Sendy's *Ces dieux qui firent le ciel et la terre* (1969) and *L'ère du Verseau* (1970) for the method"
+rows = [
+    ["type", "Foundational chapter of *The Book Which Tells the Truth* (1974); the framework's name for the recovered historical reality preserved in mystified form across the religious traditions"],
+    ["principal_source_anchor", "*Le Livre qui dit la vérité* (*The Book Which Tells the Truth*, 1974), 'The Truth' chapter — Vorilhon's foundational source text"],
+    ["framework_definition", "The underlying historical reality — the Elohim, their work on Earth across the precessional ages, and the contact moments the religious traditions record — preserved but mystified, and recoverable through etymological and rational reading of the source texts"],
+    ["methodological_framework", "Vorilhon's etymology-as-'science of the truth' (recovering the original meaning of religious vocabulary); Jean Sendy's four conditions for reading the Hebrew Bible (know the Bible; know the possibilities and limits of space flight; hold current biology / prehistory / history / evolution; refuse 'explanation by the Inexplicable')"],
+    ["distinguished_from", "Philosophical theories of truth (correspondence, coherence, pragmatist, deflationary), which analyse what truth is; here 'the Truth' names specific historical content, not an epistemological category. Also distinct from popular 'truth movement' framings, and from novel revelation — the framework positions itself as restoration."],
+    ["self_positioning", "Restoration rather than novel revelation — reassembling what the traditions preserved, not receiving new content"],
+    ["status_in_framework", "Foundational; the source-text core of Raëlism and the corpus's account of what it recovers"],
+    ["principal_corpus_treatment", "*Le Livre qui dit la vérité* (Vorilhon, 1974); Jean Sendy's *Ces dieux qui firent le ciel et la terre* (1969) and *L'ère du Verseau* (1970) for the method"],
+]
 +++
 
 **The Truth** (French *la Vérité*; Hebrew אֱמֶת, *emet*) is the opening chapter
@@ -71,9 +73,9 @@ without turning it back into myth.
 Its through-line is that the Bible is a human record of contact, garbled by the
 limits of the people who preserved it. The plural noun *Elohim*, conventionally
 rendered "God," is read as a genuine plural — a group, "those who came from the
-sky" — rather than a single deity. {% claim(type="framework", id="woh-claim-0039") %}The Genesis creation days become a compressed
+sky" — rather than a single deity. {% <claim type="framework" id="woh-claim-0039"> %}The Genesis creation days become a compressed
 account of deliberate biological work: a team synthesising plants, animals, and
-finally humanity "in their own image," in laboratories, on a young Earth.{% end %} Adam
+finally humanity "in their own image," in laboratories, on a young Earth.{% </claim> %} Adam
 and Eve are the first successful human results. The tree of knowledge is the
 scientific understanding the creators debated sharing; the Serpent is the faction
 that shared it. The expulsion from the garden is the creators withdrawing the new

@@ -27,15 +27,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "遺伝物質を導入、改変、移転するために、生物の遺伝物質を意図的に改変する科学分野"
-foundational_period = "1970年代初頭――ポール・バーグによる最初の組換えDNA分子(1972年)。スタンレー・コーエンとハーバート・ボイヤーによる組換えDNAを用いた最初の細菌形質転換の成功(1973年)。アシロマ会議(1975年2月)"
-foundational_figures = "ポール・バーグ(スタンフォード大学、組換えDNA、1980年ノーベル賞)。スタンレー・コーエン(スタンフォード大学)とハーバート・ボイヤー(カリフォルニア大学サンフランシスコ校)(コーエン=ボイヤー法、1973年)。ヴェルナー・アーバー、ダニエル・ネイサンズ、ハミルトン・スミス(制限酵素、1978年ノーベル賞)。フレデリック・サンガー(DNA配列決定、1980年に二度目のノーベル賞)。キャリー・マリス(PCR、1993年ノーベル賞)。ジェニファー・ダウドナとエマニュエル・シャルパンティエ(CRISPR-Cas9、2020年ノーベル賞)"
-foundational_techniques = "制限酵素、DNAリガーゼ、ベクターとしてのプラスミド、細菌の形質転換、ポリメラーゼ連鎖反応(PCR)、DNA配列決定(サンガー法、その後の次世代シーケンシング)、ゲル電気泳動"
-contemporary_techniques = "CRISPR-Cas9(ゲノム編集、2012年以降)。CRISPR-Cas12、CRISPR-Cas13(変異型システム)。塩基編集。プライム編集。TALEN(転写活性化因子様エフェクターヌクレアーゼ)。ジンクフィンガーヌクレアーゼ。遺伝子ドライブ。mRNA技術(COVID-19ワクチンへの対応の中で急速に開発された)"
-regulatory_framework = "組換えDNA分子を用いる研究に関するNIHガイドライン(1976年、定期的に改訂)。USDA、FDA、EPAの規制権限(米国)。より厳格なEUの枠組み。バイオセーフティに関するカルタヘナ議定書(2003年)。大半の法域における各国ごとの違い。遺伝するヒトゲノム編集の、議論のある位置づけ"
-major_applications = "医療(1978年以降の組換えインスリン、組換え治療用タンパク質、遺伝子治療、CAR-T細胞療法、mRNAワクチン)。農業(Bt作物、ラウンドアップ・レディ作物、ゴールデンライス、より広いGMO産業)。工業(バイオプラスチック、バイオ燃料、組換え酵素)。研究(モデル生物、ノックアウト/ノックイン研究、細胞のリプログラミング)"
-related_disciplines = "合成生物学、合成ゲノミクス、パントロピー、生命工学(より広い包括的概念)、細胞生物学、分子生物学、生化学、バイオインフォマティクス、構造生物学"
-framework_significance = "この枠組みでは、エロヒムが地上の生命を合成するのに用いた工学的能力を人類が取り戻しつつあることとして読まれる。その能力の加速は、黙示の時代への移行の指標として読まれる"
+rows = [
+    ["type", "遺伝物質を導入、改変、移転するために、生物の遺伝物質を意図的に改変する科学分野"],
+    ["foundational_period", "1970年代初頭――ポール・バーグによる最初の組換えDNA分子(1972年)。スタンレー・コーエンとハーバート・ボイヤーによる組換えDNAを用いた最初の細菌形質転換の成功(1973年)。アシロマ会議(1975年2月)"],
+    ["foundational_figures", "ポール・バーグ(スタンフォード大学、組換えDNA、1980年ノーベル賞)。スタンレー・コーエン(スタンフォード大学)とハーバート・ボイヤー(カリフォルニア大学サンフランシスコ校)(コーエン=ボイヤー法、1973年)。ヴェルナー・アーバー、ダニエル・ネイサンズ、ハミルトン・スミス(制限酵素、1978年ノーベル賞)。フレデリック・サンガー(DNA配列決定、1980年に二度目のノーベル賞)。キャリー・マリス(PCR、1993年ノーベル賞)。ジェニファー・ダウドナとエマニュエル・シャルパンティエ(CRISPR-Cas9、2020年ノーベル賞)"],
+    ["foundational_techniques", "制限酵素、DNAリガーゼ、ベクターとしてのプラスミド、細菌の形質転換、ポリメラーゼ連鎖反応(PCR)、DNA配列決定(サンガー法、その後の次世代シーケンシング)、ゲル電気泳動"],
+    ["contemporary_techniques", "CRISPR-Cas9(ゲノム編集、2012年以降)。CRISPR-Cas12、CRISPR-Cas13(変異型システム)。塩基編集。プライム編集。TALEN(転写活性化因子様エフェクターヌクレアーゼ)。ジンクフィンガーヌクレアーゼ。遺伝子ドライブ。mRNA技術(COVID-19ワクチンへの対応の中で急速に開発された)"],
+    ["regulatory_framework", "組換えDNA分子を用いる研究に関するNIHガイドライン(1976年、定期的に改訂)。USDA、FDA、EPAの規制権限(米国)。より厳格なEUの枠組み。バイオセーフティに関するカルタヘナ議定書(2003年)。大半の法域における各国ごとの違い。遺伝するヒトゲノム編集の、議論のある位置づけ"],
+    ["major_applications", "医療(1978年以降の組換えインスリン、組換え治療用タンパク質、遺伝子治療、CAR-T細胞療法、mRNAワクチン)。農業(Bt作物、ラウンドアップ・レディ作物、ゴールデンライス、より広いGMO産業)。工業(バイオプラスチック、バイオ燃料、組換え酵素)。研究(モデル生物、ノックアウト/ノックイン研究、細胞のリプログラミング)"],
+    ["related_disciplines", "合成生物学、合成ゲノミクス、パントロピー、生命工学(より広い包括的概念)、細胞生物学、分子生物学、生化学、バイオインフォマティクス、構造生物学"],
+    ["framework_significance", "この枠組みでは、エロヒムが地上の生命を合成するのに用いた工学的能力を人類が取り戻しつつあることとして読まれる。その能力の加速は、黙示の時代への移行の指標として読まれる"],
+]
 +++
 
 **Genetic engineering** is the deliberate modification of an organism's genetic
@@ -163,9 +165,9 @@ science has independently raised the general possibility of engineered life, eve
 as it rejects the framework's particular account. The broader design question is
 developed in the [Intelligent design](../intelligent-design/) entry.
 
-**Contemporary engineering as recovery.** {% claim(type="inferred", id="woh-claim-0065") %}The framework reads today's genetic
+**Contemporary engineering as recovery.** {% <claim type="inferred" id="woh-claim-0065"> %}The framework reads today's genetic
 engineering as humanity recovering, on its own, the kind of capability the Elohim
-used at the creation.{% end %} The double helix in 1953, recombinant DNA in the early
+used at the creation.{% </claim> %} The double helix in 1953, recombinant DNA in the early
 1970s, and CRISPR in 2012 are read as milestones along that recovery. On the
 corpus's chronology the acceleration belongs to the present transitional period —
 the [Apocalypse](../apocalypse/), coextensive with the

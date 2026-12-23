@@ -25,15 +25,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "기초적 해석 개념. 히브리어 성경과 더 넓은 신화 전통이 하나의 지고한 신이 아니라 여러 신적 존재를 묘사한다는 코퍼스의 입장"
-basic_premise = "히브리어 성경과 더 넓은 종교·신화 기록은 하나의 지고한 신이 아니라 많은 신적 존재를 묘사합니다. 이 체계는 이 복수성을 실제의 복수 창조자들(엘로힘)에 대한 보존된 기억으로 읽습니다"
-principal_evidence = "*Elohim*은 형태상 복수입니다. 복수 동사(*na'aseh adam*, '사람을 만들자', 창세기 1:26), 복수 소유격(*be-tzalmenu*, '우리의 형상대로'), 복수 자기 지칭(*ke-achad mimenu*, '우리 중 하나같이', 창세기 3:22), *benei ha-Elohim*('엘로힘의 아들들', 창세기 6장, 욥기 1-2장, 시편 82편), 그리고 열왕기상 22장, 욥기 1-2장, 이사야 6장, 시편 82편의 신적 회의 장면"
-the_first_mistake = "라엘 원전에 나오는 야훼의 표명: '그것은 창조자들을 가리키는 엘로힘이라는 용어를 단수형 용어인 하나님으로 바꾸어 놓았습니다. 그러나 실제로 히브리어에서 엘로힘은 엘로하의 복수형입니다. 이렇게 하여 교회는 창조자들을 이해할 수 없는 단 하나의 하나님으로 바꾸어 놓았습니다.'"
-relationship_to_cosmic_chain = "복수성은 서술적일 뿐 아니라 역동적입니다. 우주의 사슬을 통해 인류는 그 자체로 미래의 창조자로 읽히며 — '창조자들이 창조되었던 것처럼 피조물도 창조자가 될 것입니다' — 이 해석은 신적 존재가 얼마나 많은지뿐 아니라 인류가 무엇이 될 수 있는지도 말합니다"
-mormon_lds_alignment = "모르몬(후기 성도) 신학과의 긴밀한 구조적 수렴 — 조지프 스미스의 킹 폴릿 설교(1844), 로렌조 스노의 2행시('as man now is, God once was; as God now is, man may be'), 복수의 엘로힘과 승영 교리 — 이 해석에 가장 가까운 주류 종교의 병행 사례"
-distinguished_from = "통상적인 그리스도교와 유대교의 유일신론, 통상적인 다신론, 우주적 다원론(거주 세계의 복수성, 별개의 개념), 단일신론(다른 신들 위의 하나의 지고한 신), 양태론적 단일신론(여러 양태의 한 신), 범신론"
-status_in_source_material = "잘 기록됨. 핵심적인 야훼 구절들이 라엘 원전 책들 전반에 분포하며, 상세한 히브리어 주해는 코퍼스의 연대기 자료에서 전개됩니다"
-principal_text = "*Message from the Designers*(*Elohim*을 단수로 옮긴 교회에 관한 '첫 번째 실수' 구절). *The Book Which Tells the Truth*(1974, 창세기 1장 표명). 상세한 히브리어 주해를 위한 코퍼스의 연대기 장들(염소자리부터 물고기자리까지). 보완 자료로서 장 상디의 저작들"
+rows = [
+    ["type", "기초적 해석 개념. 히브리어 성경과 더 넓은 신화 전통이 하나의 지고한 신이 아니라 여러 신적 존재를 묘사한다는 코퍼스의 입장"],
+    ["basic_premise", "히브리어 성경과 더 넓은 종교·신화 기록은 하나의 지고한 신이 아니라 많은 신적 존재를 묘사합니다. 이 체계는 이 복수성을 실제의 복수 창조자들(엘로힘)에 대한 보존된 기억으로 읽습니다"],
+    ["principal_evidence", "*Elohim*은 형태상 복수입니다. 복수 동사(*na'aseh adam*, '사람을 만들자', 창세기 1:26), 복수 소유격(*be-tzalmenu*, '우리의 형상대로'), 복수 자기 지칭(*ke-achad mimenu*, '우리 중 하나같이', 창세기 3:22), *benei ha-Elohim*('엘로힘의 아들들', 창세기 6장, 욥기 1-2장, 시편 82편), 그리고 열왕기상 22장, 욥기 1-2장, 이사야 6장, 시편 82편의 신적 회의 장면"],
+    ["the_first_mistake", "라엘 원전에 나오는 야훼의 표명: '그것은 창조자들을 가리키는 엘로힘이라는 용어를 단수형 용어인 하나님으로 바꾸어 놓았습니다. 그러나 실제로 히브리어에서 엘로힘은 엘로하의 복수형입니다. 이렇게 하여 교회는 창조자들을 이해할 수 없는 단 하나의 하나님으로 바꾸어 놓았습니다.'"],
+    ["relationship_to_cosmic_chain", "복수성은 서술적일 뿐 아니라 역동적입니다. 우주의 사슬을 통해 인류는 그 자체로 미래의 창조자로 읽히며 — '창조자들이 창조되었던 것처럼 피조물도 창조자가 될 것입니다' — 이 해석은 신적 존재가 얼마나 많은지뿐 아니라 인류가 무엇이 될 수 있는지도 말합니다"],
+    ["mormon_lds_alignment", "모르몬(후기 성도) 신학과의 긴밀한 구조적 수렴 — 조지프 스미스의 킹 폴릿 설교(1844), 로렌조 스노의 2행시('as man now is, God once was; as God now is, man may be'), 복수의 엘로힘과 승영 교리 — 이 해석에 가장 가까운 주류 종교의 병행 사례"],
+    ["distinguished_from", "통상적인 그리스도교와 유대교의 유일신론, 통상적인 다신론, 우주적 다원론(거주 세계의 복수성, 별개의 개념), 단일신론(다른 신들 위의 하나의 지고한 신), 양태론적 단일신론(여러 양태의 한 신), 범신론"],
+    ["status_in_source_material", "잘 기록됨. 핵심적인 야훼 구절들이 라엘 원전 책들 전반에 분포하며, 상세한 히브리어 주해는 코퍼스의 연대기 자료에서 전개됩니다"],
+    ["principal_text", "*Message from the Designers*(*Elohim*을 단수로 옮긴 교회에 관한 '첫 번째 실수' 구절). *The Book Which Tells the Truth*(1974, 창세기 1장 표명). 상세한 히브리어 주해를 위한 코퍼스의 연대기 장들(염소자리부터 물고기자리까지). 보완 자료로서 장 상디의 저작들"],
+]
 +++
 
 **Plurality of Gods** is the Wheel of Heaven reading that the
@@ -42,19 +44,19 @@ and mythological traditions — describes *many* divine beings rather than one
 supreme deity. The reading rests on a philological fact the standard English
 translation hides: the word rendered "God" through most of
 [Genesis](../genesis/) is *Elohim* (Hebrew אֱלֹהִים), and *Elohim* is
-plural in form — the plural of the singular *Eloah*. {% claim(type="framework", id="woh-claim-0009") %}Wheel of Heaven takes
+plural in form — the plural of the singular *Eloah*. {% <claim type="framework" id="woh-claim-0009"> %}Wheel of Heaven takes
 that plural at face value: the beings the text names *Elohim* are the actual,
 embodied [Elohim](../elohim/), a physical creator civilization, not one
-incomprehensible abstraction.{% end %}
+incomprehensible abstraction.{% </claim> %}
 
 Read this way, the plurality is not a residue to be explained away but the
 plainest datum in the text. The framework's specific contribution is to say what
 the plural refers to: not a pantheon of imagined gods, and not a poetic flourish
 of majesty, but the memory of the real makers — the plural teams that carried out
-the creation project the Genesis account compresses. {% claim(type="speculative", id="woh-claim-0011") %}The later Christian and
+the creation project the Genesis account compresses. {% <claim type="speculative" id="woh-claim-0011"> %}The later Christian and
 Jewish habit of collapsing *Elohim* into a singular "God" is, on this reading,
 the point at which the record of a plurality of creators hardened into the
-doctrine of one supreme being.{% end %}
+doctrine of one supreme being.{% </claim> %}
 
 ## A plural name
 
@@ -133,7 +135,7 @@ Yahweh's own articulation:
 > term God, whereas in fact Elohim in Hebrew is the plural of Eloha. In this way,
 > the Church transformed the creators into a single incomprehensible God."
 
-The mechanism was gradual and cumulative. The {% wiki(slug="septuagint") %}Septuagint{% end %} rendered *Elohim* with
+The mechanism was gradual and cumulative. The {% <wiki slug="septuagint"> %}Septuagint{% </wiki> %} rendered *Elohim* with
 the Greek *Theos*, the Vulgate with the Latin *Deus*, and the vernacular Bibles
 that followed with "God," "Dieu," "Gott," "Dios." Each step was defensible on its
 own terms; together they effaced a company of named, embodied makers into one
@@ -175,7 +177,7 @@ distributed patterns in the history of religion, and the framework reads its
 recurrence as meaningful without flattening the traditions into one another.
 
 The Mesopotamian record is the closest neighbour: the high triad of Anu, Enlil,
-and Ea presides over the broader assembly of the {% wiki(slug="anunnaki") %}Anunnaki{% end %}, and the councils of
+and Ea presides over the broader assembly of the {% <wiki slug="anunnaki"> %}Anunnaki{% </wiki> %}, and the councils of
 the *Enuma Elish* and *Atrahasis* deliberate over creation and flood much as the
 Hebrew council deliberates over Ahab or Sodom. Egypt orders its gods into the
 Heliopolitan Ennead and the Hermopolitan Ogdoad; Greece into the Olympian twelve,

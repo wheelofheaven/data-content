@@ -25,15 +25,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "先为设想、后成工程的实践：改造生物（尤其是人类），使其能在原本不宜生存的环境中存活"
-coined_by = "詹姆斯·布利什（1921–1975），美国科幻作家，见于 1952–1957 年发表、后结集为 *The Seedling Stars*（Gnome Press，1957）的小说"
-etymology = "希腊语 *pan*（「全部」）+ *tropē*（「转变、变化」），字面义为「转变一切」或「为适应任何地方而改变」"
-contrast_concept = "[地球化](../terraforming/)——改造环境以适应生物——同一时期创造的词（杰克·威廉森，*Astounding* 1942）"
-contemporary_research = "克里斯托弗·梅森在威尔康奈尔医学院关于以缓步动物 DNA 改造人类细胞的研究（2016 年起）；更广的 NASA 相关文献中关于为抵御深空辐射而进行「意志演化」的讨论；*Acta Astronautica*、*Astrobiology*、*Oncotarget*、*Frontiers in Physiology* 等航天医学期刊中的当代讨论"
-principal_target_environments = "火星（低重力、稀薄的二氧化碳大气、高辐射）；深空航行（银河宇宙辐射、微重力）；月球（较低重力、无大气、月尘危害）；木卫二、土卫二及其他海洋世界（地下水环境）；更广的系外行星环境"
-principal_modification_targets = "辐射耐受（缓步动物 Dsup 蛋白、黑色素通路、DNA 修复增强）；低重力下的骨密度维持；肌肉维持；心血管适应；温度耐受（源自极端微生物的抗冻蛋白、嗜热酶）；大气耐受（替代性氧载体、二氧化碳耐受）"
-framework_position = "本框架把人类本身读作耶洛因一次向异演化工程作业的产物——人类按耶洛因的生物形象构建，却针对地球的具体条件作了适应，创世记 1:26–27 保存了关于这一向异演化起源的作业性内容；文集在合成生物学、合成基因组学与生命工程方面更广的工作为这一作业性解读提供了技术背景"
-relationship_to_terraforming = "向异演化与地球化是在地外居住的两种主要途径：向异演化改造生物，地球化改造环境；本框架认为地球计划两者兼有——第 3 个 Yom 的大陆工程是一次地球化作业，第 5–6 个 Yamim 的生物合成是一次向异演化作业"
+rows = [
+    ["type", "先为设想、后成工程的实践：改造生物（尤其是人类），使其能在原本不宜生存的环境中存活"],
+    ["coined_by", "詹姆斯·布利什（1921–1975），美国科幻作家，见于 1952–1957 年发表、后结集为 *The Seedling Stars*（Gnome Press，1957）的小说"],
+    ["etymology", "希腊语 *pan*（「全部」）+ *tropē*（「转变、变化」），字面义为「转变一切」或「为适应任何地方而改变」"],
+    ["contrast_concept", "[地球化](../terraforming/)——改造环境以适应生物——同一时期创造的词（杰克·威廉森，*Astounding* 1942）"],
+    ["contemporary_research", "克里斯托弗·梅森在威尔康奈尔医学院关于以缓步动物 DNA 改造人类细胞的研究（2016 年起）；更广的 NASA 相关文献中关于为抵御深空辐射而进行「意志演化」的讨论；*Acta Astronautica*、*Astrobiology*、*Oncotarget*、*Frontiers in Physiology* 等航天医学期刊中的当代讨论"],
+    ["principal_target_environments", "火星（低重力、稀薄的二氧化碳大气、高辐射）；深空航行（银河宇宙辐射、微重力）；月球（较低重力、无大气、月尘危害）；木卫二、土卫二及其他海洋世界（地下水环境）；更广的系外行星环境"],
+    ["principal_modification_targets", "辐射耐受（缓步动物 Dsup 蛋白、黑色素通路、DNA 修复增强）；低重力下的骨密度维持；肌肉维持；心血管适应；温度耐受（源自极端微生物的抗冻蛋白、嗜热酶）；大气耐受（替代性氧载体、二氧化碳耐受）"],
+    ["framework_position", "本框架把人类本身读作耶洛因一次向异演化工程作业的产物——人类按耶洛因的生物形象构建，却针对地球的具体条件作了适应，创世记 1:26–27 保存了关于这一向异演化起源的作业性内容；文集在合成生物学、合成基因组学与生命工程方面更广的工作为这一作业性解读提供了技术背景"],
+    ["relationship_to_terraforming", "向异演化与地球化是在地外居住的两种主要途径：向异演化改造生物，地球化改造环境；本框架认为地球计划两者兼有——第 3 个 Yom 的大陆工程是一次地球化作业，第 5–6 个 Yamim 的生物合成是一次向异演化作业"],
+]
 +++
 
 **Pantropy** is the hypothetical practice of modifying organisms — particularly humans — through **genetic engineering** or other biotechnological intervention so that they can survive and reproduce in environments otherwise inhospitable to them. The concept stands in deliberate contrast and complementarity to **terraforming**: where terraforming modifies environments to fit organisms (raising atmospheric oxygen on Mars, melting Martian polar caps, introducing photosynthetic life), pantropy modifies organisms to fit environments (engineering Mars-tolerant humans rather than Earth-tolerant Mars). The term combines the Greek roots **πᾶν** (*pan*, "all") and **τροπή** (*tropē*, "turning, changing"), giving the literal sense of "turning everything" or "transformation to fit anywhere" — a name capturing the radical breadth of biological modification the concept proposes.
@@ -216,11 +218,11 @@ The framework's adopted position on this question is open; the corpus treats the
 The framework reads the contemporary scientific development of pantropy as a real engineering practice as humanity's gradual recovery of the technology that produced humanity itself. The pattern is consistent with the broader corpus reading of contemporary scientific development as a recapitulation of the engineering programmes that the Elohim conducted on Earth approximately 25,000 years ago:
 
 - **Synthetic biology** (treated in the dedicated [Synthetic Biology](../synthetic-biology/) entry) — the engineering of biological systems with novel functions, recapitulating the broader engineering capabilities the Elohim possessed
-- **{% wiki(slug="synthetic-genomics") %}Synthetic genomics{% end %}** (treated in the dedicated [Synthetic Genomics](../synthetic-genomics/) entry) — the construction of complete genomes from synthesised oligonucleotides, recapitulating the genome-construction capabilities required for organism synthesis
+- **{% <wiki slug="synthetic-genomics"> %}Synthetic genomics{% </wiki> %}** (treated in the dedicated [Synthetic Genomics](../synthetic-genomics/) entry) — the construction of complete genomes from synthesised oligonucleotides, recapitulating the genome-construction capabilities required for organism synthesis
 - **CRISPR-Cas9 and broader gene editing** — the targeted modification of specific genome locations, recapitulating the targeted-modification capabilities required for adaptive engineering
 - **Pantropy** — the integrated application of the above capabilities to specific environmental-adaptation problems, recapitulating the Elohim's Earth project
 
-The framework's adopted position is that the contemporary recovery is at a substantially earlier stage than the Elohim's full capabilities — the Elohim had 25,000-year-advanced technology relative to the contemporary terrestrial baseline — but that {% claim(type="inferred", id="woh-claim-0065") %}the trajectory of recovery is consistent with the broader corpus reading of the **Age of Apocalypse** (the Raëlian designation for the post-1945 period, treated in the dedicated [Age of Apocalypse](../apocalypse/) entry) as the period in which humanity recovers the foundational technologies that enable the eventual reception of the Elohim's return.{% end %}
+The framework's adopted position is that the contemporary recovery is at a substantially earlier stage than the Elohim's full capabilities — the Elohim had 25,000-year-advanced technology relative to the contemporary terrestrial baseline — but that {% <claim type="inferred" id="woh-claim-0065"> %}the trajectory of recovery is consistent with the broader corpus reading of the **Age of Apocalypse** (the Raëlian designation for the post-1945 period, treated in the dedicated [Age of Apocalypse](../apocalypse/) entry) as the period in which humanity recovers the foundational technologies that enable the eventual reception of the Elohim's return.{% </claim> %}
 
 ### Pantropy and the ethical question
 

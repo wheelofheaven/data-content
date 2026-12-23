@@ -60,7 +60,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes keyed by 1-based index to the
-# {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "L'ère raëlienne compte depuis la première explosion atomique au-dessus de Hiroshima, le 6 août 1945 : l'année civile suivante, 1946, est l'an 1, de sorte qu'une année grégorienne donnée N correspond à l'an N − 1945 de l'ère (2022, par exemple, était l'an 77). La chronologie astronomique propre au corpus place la frontière précessionnelle de l'Âge du Verseau aux alentours de 1950 ; les deux comptes encadrent la même charnière. Voir l'entrée wiki Apocalypse pour le traitement complet." },
@@ -83,7 +83,7 @@ environ un mile d'une ruine que les Arabes appelaient Khirbet Qumrân.
 Dans l'histoire telle qu'on la raconte d'ordinaire, un animal égaré de son
 troupeau l'entraîna en haut de l'éboulis, et une pierre qu'il lança dans
 une ouverture sombre répondit par le bruit d'une poterie qui se
-brise.{{ footnote(id="2") }} À l'intérieur de la grotte se dressaient des
+brise.{{ <footnote id="2" /> }} À l'intérieur de la grotte se dressaient des
 rangées de hautes jarres d'argile, la plupart vides, l'une contenant des
 paquets enveloppés de lin noirci par l'âge. Les paquets étaient de cuir,
 et le cuir était couvert d'écriture.
@@ -107,24 +107,24 @@ jarre de voix.
 
 Dix-huit mois avant que la pierre n'entre dans la grotte, un autre éclair
 s'était élevé au-dessus d'une autre mer. Le canon
-{% wiki(slug="rael") %}raëlien{% end %} — le matériau source fondateur de
+{% <wiki slug="rael"> %}raëlien{% </wiki> %} — le matériau source fondateur de
 ce projet — date de lui l'âge présent : la destruction atomique de
 Hiroshima, le 6 août 1945, marque l'ouverture de
-l'{% wiki(slug="apocalypse") %}Apocalypse{% end %}, l'âge du *dévoilement*
+l'{% <wiki slug="apocalypse"> %}Apocalypse{% </wiki> %}, l'âge du *dévoilement*
 au sens grec propre du mot, et le mouvement compte ses années depuis cette
-charnière, de sorte que 1946 est l'an un.{{ footnote(id="1") }} Le
+charnière, de sorte que 1946 est l'an un.{{ <footnote id="1" /> }} Le
 chapitre du premier message qui explique le compte porte exactement ce
 titre —
-{% libref(book="the-book-which-tells-the-truth", chapter=5, verse=1) %}« 1946, an 1 de l'ère nouvelle »{% end %} —
+{% <libref book="the-book-which-tells-the-truth" chapter={5} verse={1}> %}« 1946, an 1 de l'ère nouvelle »{% </libref> %} —
 et le choix du messager lui-même est arrimé au même événement :
 
-{% library(book="the-book-which-tells-the-truth", chapter=1, verse=47) %}
+{% <library book="the-book-which-tells-the-truth" chapter={1} verse={47}> %}
 Enfin, nous avons décidé de choisir quelqu'un après la première explosion atomique qui eut lieu en 1945 et vous êtes né en 1946. Nous vous suivons depuis votre naissance et même avant. Voilà pourquoi nous vous avons choisi.
-{% end %}
+{% </library> %}
 
-{% claim(type="speculative", id="woh-claim-0026") %}Placez les deux horloges côte à côte et la coïncidence se déclare
+{% <claim type="speculative" id="woh-claim-0026"> %}Placez les deux horloges côte à côte et la coïncidence se déclare
 d'elle-même : la plus ancienne bibliothèque de la Bible hébraïque s'est
-éveillée en l'an un.{% end %} Cet article porte sur cette coïncidence — ce qui a
+éveillée en l'an un.{% </claim> %} Cet article porte sur cette coïncidence — ce qui a
 exactement refait surface, entre quelles mains cela est passé, pourquoi il
 fallut quarante ans et un scandale pour que cela atteigne le public, et ce
 que cela a fait à notre image de l'Écriture. La prétention que la
@@ -139,8 +139,8 @@ chose.
 
 Le grec *apokalypsis* signifie un découvrement — le retrait d'un voile, la
 divulgation de ce qui était caché. Le sens catastrophique est une
-accrétion médiévale ; la {% wiki(slug="apocalypse") %}lecture du
-corpus{% end %}, à la suite du canon, prend le mot à son étymologie : l'âge
+accrétion médiévale ; la {% <wiki slug="apocalypse"> %}lecture du
+corpus{% </wiki> %}, à la suite du canon, prend le mot à son étymologie : l'âge
 qui s'ouvrit en 1945 est l'âge où les choses dissimulées deviennent
 lisibles, parce que l'humanité a enfin construit les instruments —
 scientifiques, archéologiques, philologiques — pour les lire. Sur ce
@@ -151,20 +151,20 @@ En décembre 1945, au pied des falaises du Jabal al-Tarif, en Haute-Égypte,
 un paysan nommé Muhammad Ali al-Samman déterra une jarre scellée et trouva
 treize codices coptes reliés en cuir — la bibliothèque de Nag Hammadi,
 cinquante-deux traités pour la plupart gnostiques, dont l'Évangile de
-Thomas, enfouis depuis le quatrième siècle.{{ footnote(id="7") }} En
+Thomas, enfouis depuis le quatrième siècle.{{ <footnote id="7" /> }} En
 l'espace d'environ un an, les jarres de Qumrân livrèrent les premiers
 manuscrits. Le 30 septembre 1946, Claude Vorilhon, plus tard
-{% wiki(slug="rael") %}Raël{% end %}, naquit — « si vous êtes né en 1946 ce n'est pas par hasard », dit le premier message à propos de la date
-({% libref(book="the-book-which-tells-the-truth", chapter=5, verse=7) %}LLQDV 5:7{% end %}).
+{% <wiki slug="rael"> %}Raël{% </wiki> %}, naquit — « si vous êtes né en 1946 ce n'est pas par hasard », dit le premier message à propos de la date
+({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={7}> %}LLQDV 5:7{% </libref> %}).
 En juin 1947, un pilote privé nommé Kenneth Arnold décrivit neuf objets
 au-dessus du mont Rainier se déplaçant « comme le ferait une soucoupe si on
 la faisait ricocher sur l'eau », et la presse forgea le terme qui nomma
-l'{% wiki(slug="ufology") %}ère moderne du contact{% end %} ; l'incident de
+l'{% <wiki slug="ufology"> %}ère moderne du contact{% </wiki> %} ; l'incident de
 Roswell suivit en moins de quinze jours. Le 29 novembre 1947, les Nations
 unies votèrent la partition de la Palestine. Le 16 décembre 1947, le
 premier transistor fonctionna aux Bell Labs — l'appareil dont dépend
 chaque instrument ultérieur de l'ère de l'information, y compris celui qui
-restitue cette phrase.{{ footnote(id="8") }} Le 14 mai 1948, l'État
+restitue cette phrase.{{ <footnote id="8" /> }} Le 14 mai 1948, l'État
 d'Israël fut proclamé ; les manuscrits avaient été annoncés au monde dans
 les journaux cinq semaines plus tôt.
 
@@ -211,8 +211,8 @@ Cet automne-là, l'autre moitié de la trouvaille — un second rouleau
 d'Isaïe, un rouleau d'hymnes et un manuel pour une guerre apocalyptique —
 parvint à Eleazar Sukenik, professeur d'archéologie à l'Université hébraïque,
 par l'intermédiaire d'un marchand arménien. Jérusalem se divisait déjà en
-zones armées, et la première authentification des {% wiki(slug="dead-sea-scrolls") %}Manuscrits de la mer
-Morte{% end %} fut accomplie de part et d'autre d'une barrière militaire : « Au
+zones armées, et la première authentification des {% <wiki slug="dead-sea-scrolls"> %}Manuscrits de la mer
+Morte{% </wiki> %} fut accomplie de part et d'autre d'une barrière militaire : « Au
 début, Sukenik dut scruter un fragment à travers une clôture de barbelés »,
 consigne Collins. Quelques jours plus tard, muni d'un laissez-passer pour la
 zone du marchand, Sukenik examina les manuscrits comme il faut, les jugea
@@ -238,7 +238,7 @@ d'Isaïe, le Manuel de discipline, le Commentaire d'Habaquq et l'Apocryphe
 de la Genèse ». Le directeur était absent ; un jeune docteur nommé John
 Trever, dont le passe-temps était la photographie, persuada les Syriaques
 de le laisser photographier les manuscrits, apparia l'écriture au Papyrus
-Nash{{ footnote(id="3") }}, et expédia par avion des tirages à William
+Nash{{ <footnote id="3" /> }}, et expédia par avion des tirages à William
 Foxwell Albright, l'autorité régnante en paléographie hébraïque. La réponse
 d'Albright data l'écriture du deuxième siècle av. J.-C. et déclara la
 trouvaille « la plus grande découverte de manuscrits des temps modernes ».
@@ -392,14 +392,14 @@ bibliothécaire qui avait du cran.
 
 Voilà pour le contenant. La cargaison est plus étrange que la contrebande.
 
-Chaque livre de la {% wiki(slug="hebrew-bible") %}Bible hébraïque{% end %}
+Chaque livre de la {% <wiki slug="hebrew-bible"> %}Bible hébraïque{% </wiki> %}
 sauf Esther refit surface dans les grottes — et de même, en masse, des
 livres que le canon ultérieur expulsa. Des fragments du
 [Livre d'Hénoch](/library/book-of-enoch/) réapparurent dans leur araméen
 d'origine, l'équivalent d'environ onze manuscrits pour la seule Grotte 4 ;
 avant Qumrân, le livre n'avait survécu qu'en éthiopien, et son origine juive
 pouvait encore être mise en doute. Le Livre des Jubilés — une réécriture de
-la {% wiki(slug="genesis") %}Genèse{% end %} sur un calendrier solaire de
+la {% <wiki slug="genesis"> %}Genèse{% </wiki> %} sur un calendrier solaire de
 364 jours — figure en une quinzaine d'exemplaires et est *cité comme une
 autorité* dans le propre Document de Damas de la secte. Collins expose sans
 détour l'arithmétique inconfortable : « Si l'on en juge par le nombre
@@ -414,9 +414,9 @@ Qumrân est le reçu : dans les derniers siècles av. J.-C., en Judée, en
 araméen, Hénoch était Écriture.
 
 Le texte des livres canoniques était tout aussi instable. Les grottes
-livrèrent des manuscrits hébreux concordant avec le {% wiki(slug="masoretic-text") %}texte massorétique{% end %},
+livrèrent des manuscrits hébreux concordant avec le {% <wiki slug="masoretic-text"> %}texte massorétique{% </wiki> %},
 d'autres concordant avec le Pentateuque samaritain, d'autres concordant avec
-la {% wiki(slug="septuagint") %}Septante{% end %} grecque là où elle diverge — dont un bref Jérémie hébreu d'un
+la {% <wiki slug="septuagint"> %}Septante{% </wiki> %} grecque là où elle diverge — dont un bref Jérémie hébreu d'un
 huitième plus maigre que le livre reçu — côte à côte dans la même collection,
 sans le moindre signe que la secte s'en souciât. Collins en énonce la
 conséquence : « Pour des chrétiens élevés dans la croyance en l'inspiration
@@ -426,7 +426,7 @@ fixés au temps du Christ. »
 
 Deux leçons récupérées des grottes importent plus à ce projet que tout le
 reste, et toutes deux concernent le mot
-{% wiki(slug="elohim") %}Élohim{% end %}.
+{% <wiki slug="elohim"> %}Élohim{% </wiki> %}.
 
 La première est une seule ligne du Deutéronome. Dans le texte reçu, le
 cantique de Moïse dit que le Très-Haut fixa les frontières des nations
@@ -435,10 +435,10 @@ lecteurs depuis toujours, puisque Israël n'existe pas encore dans la scène.
 Le fragment de Qumrân 4QDeut(j) préserve ce que le verset disait avant qu'un
 scribe ne le corrigeât : les nations furent divisées « selon le nombre des
 fils d'*Élohim* », chaque peuple attribué à l'un de la pluralité divine, avec
-{% wiki(slug="yahweh") %}Yahvé{% end %} recevant Jacob pour sa
-part.{{ footnote(id="5") }} La critique textuelle dominante, guère amie des
+{% <wiki slug="yahweh"> %}Yahvé{% </wiki> %} recevant Jacob pour sa
+part.{{ <footnote id="5" /> }} La critique textuelle dominante, guère amie des
 conclusions de ce corpus, juge la leçon de Qumrân originelle. Voici la
-{% wiki(slug="plurality-of-gods") %}pluralité{% end %} dont ce projet
+{% <wiki slug="plurality-of-gods"> %}pluralité{% </wiki> %} dont ce projet
 argumente, écrite sur cuir pour une fois, avec l'édition qui la retira prise
 sur le fait. C'est la variante la plus lourde de conséquences de tous les
 manuscrits, et la raison pour laquelle le fragment du Deutéronome apparaît
@@ -451,14 +451,14 @@ le roi-prêtre qui bénit Abraham dans la Genèse puis disparaît du récit. Le
 commentaire de Qumrân rassemble le Lévitique, Isaïe et les Psaumes autour
 d'un Jour des Expiations final où Melchisédek, officier *céleste*, exécute le
 jugement ; et pour asseoir la prétention, il cite le
-{% libref(book="psalms", chapter=82, verse=1) %}Psaume 82:1{% end %} —
+{% <libref book="psalms" chapter={82} verse={1}> %}Psaume 82:1{% </libref> %} —
 « Élohim se dresse dans l'assemblée d'El, au milieu des elohim il rend le
 jugement » — et nomme l'*elohim* qui se dresse :
-Melchisédek.{{ footnote(id="6") }} Une communauté de Judéens observant la
+Melchisédek.{{ <footnote id="6" /> }} Une communauté de Judéens observant la
 Torah, deux siècles avant les rabbins, lut *elohim* comme un mot qui pouvait
 désigner un membre d'une classe d'êtres puissants et l'appliqua à un individu
 qui n'était ni le Très-Haut ni une métaphore. Le
-{% wiki(slug="list-of-etymological-readings") %}dossier étymologique{% end %}
+{% <wiki slug="list-of-etymological-readings"> %}dossier étymologique{% </wiki> %}
 du corpus n'a jamais eu de meilleur témoin antique.
 
 Le dossier messianique issu des grottes court dans le même sens. La Règle de
@@ -471,7 +471,7 @@ de Londres à Los Angeles claironnèrent : "Le Fils de Dieu parmi les
 Manuscrits de la mer Morte !" » Un autre fragment, 4Q521, promet un messie à
 la venue duquel le Seigneur « guérira les blessés, rendra la vie aux morts et
 annoncera la bonne nouvelle aux pauvres » — le même triplet non isaïen que
-{% wiki(slug="jesus") %}Jésus{% end %} récite aux messagers du Baptiste en
+{% <wiki slug="jesus"> %}Jésus{% </wiki> %} récite aux messagers du Baptiste en
 Matthieu 11. Rien de tout cela ne fait du christianisme une franchise de
 Qumrân, et Collins consacre un chapitre patient à démonter les auteurs qui
 l'ont prétendu. Ce que cela montre est plus étroit et, pour ce projet, plus
@@ -510,7 +510,7 @@ s'ouvre sur un titre qui ne réclame aucun commentaire : « La règle de la
 guerre pour le déclenchement de l'attaque des fils de lumière contre la troupe
 des fils de ténèbres, l'armée de Bélial. » Sept batailles, trois échéant à
 chaque camp, la septième décidée par la main de Dieu. Leurs commentaires
-pesher{{ footnote(id="4") }} lisaient chaque ancienne prophétie comme des
+pesher{{ <footnote id="4" /> }} lisaient chaque ancienne prophétie comme des
 dépêches scellées adressées à eux-mêmes, « la dernière génération »,
 décodables par leur seul fondateur : « Dieu dit à Habaquq d'écrire ce qui
 adviendrait à la dernière génération, mais il ne lui fit pas connaître quand
@@ -533,9 +533,9 @@ guerre — la pureté derrière un rempart, l'humanité pré-triée en lumière 
 ténèbres, la fin comme la destruction des fils du mauvais lot. Le canon lit
 l'apocalypse comme un *dévoilement* — l'âge où les anciens textes deviennent
 lisibles comme des archives, et dont l'architecture requise n'est pas un
-réduit désertique mais une {% wiki(slug="embassy") %}ambassade{% end %} pour
-un {% wiki(slug="great-return") %}retour{% end %}
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=5) %}les bombes, LLQDV 7:5–6{% end %},
+réduit désertique mais une {% <wiki slug="embassy"> %}ambassade{% </wiki> %} pour
+un {% <wiki slug="great-return"> %}retour{% </wiki> %}
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={5}> %}les bombes, LLQDV 7:5–6{% </libref> %},
 demeurent le danger déclaré de l'âge, non son instrument). Un mouvement
 scella sa bibliothèque dans des jarres contre la fin de son monde. L'autre
 propose de bâtir une maison d'hôtes. Entre ces deux réponses à la même
@@ -572,12 +572,12 @@ leurs documents dans des grottes plus au sud — Wadi Murabba'at, Naḥal Ḥeve
 et parmi eux se trouvait une femme nommée Babatha, dont la sacoche de cuir
 pleine d'actes de propriété, récupérée par l'expédition de Yadin dans la
 Grotte des Lettres, comprenait des contrats rédigés en araméen *nabatéen*,
-sous la loi du royaume caravanier de {% wiki(slug="petra") %}Pétra{% end %}.{{ footnote(id="9") }}
+sous la loi du royaume caravanier de {% <wiki slug="petra"> %}Pétra{% </wiki> %}.{{ <footnote id="9" /> }}
 Le lien est plus ancien qu'elle : les Hasmonéens bâtirent Machéronte, de
 l'autre côté de l'eau par rapport à Qumrân, précisément « pour se garder des
 Nabatéens », et le seul philologue recruté pour l'équipe originelle de la
 Grotte 4 pour sa maîtrise du nabatéen, Jean Starcky, passa sa carrière entre
-les deux corpus. Les {% wiki(slug="nabataeans") %}Nabatéens{% end %} importent
+les deux corpus. Les {% <wiki slug="nabataeans"> %}Nabatéens{% </wiki> %} importent
 à ce corpus à cause de ce que leur histoire devient ensuite : le relevé des
 qiblas de Dan Gibson soutient que la géographie sacrée de l'islam primitif
 pointe vers Pétra, un argument que ce projet a examiné dans
@@ -600,7 +600,7 @@ du Livre, de Frederick Kiesler et Armand Bartos, est enterré aux deux tiers ;
 sa coupole blanche reproduit à l'échelle architecturale le couvercle des
 jarres de la Grotte 1, et il se dresse délibérément face à un mur autoportant
 de basalte noir — les fils de lumière et les fils de ténèbres, coulés dans le
-béton et la pierre.{{ footnote(id="10") }} On entre par un passage bas
+béton et la pierre.{{ <footnote id="10" /> }} On entre par un passage bas
 semblable à une bouche de grotte. Collins, observant les foules, s'autorisa
 une seule phrase de romancier sur ce que devinrent les manuscrits : « Des
 centaines de milliers de gens ont patienté pour entrevoir des fragments
@@ -668,11 +668,11 @@ lues en l'an 81.
 
 ## Pour aller plus loin
 
-- L'entrée {% wiki(slug="apocalypse") %}Apocalypse{% end %}, pour le
+- L'entrée {% <wiki slug="apocalypse"> %}Apocalypse{% </wiki> %}, pour le
   traitement complet de l'ère, du calendrier et de la distinction entre
   dévoilement et catastrophe sur laquelle cet article s'appuie.
-- Les entrées {% wiki(slug="elohim") %}Élohim{% end %} et
-  {% wiki(slug="plurality-of-gods") %}pluralité des dieux{% end %}, pour
+- Les entrées {% <wiki slug="elohim"> %}Élohim{% </wiki> %} et
+  {% <wiki slug="plurality-of-gods"> %}pluralité des dieux{% </wiki> %}, pour
   l'argument dont 4QDeut(j) et 11QMelchizedek sont les témoins manuscrits.
 - [L'archidiacre et le dragon](/articles/the-archdeacon-and-the-dragon/),
   pour l'érudition du conseil divin que la variante du Deutéronome ancre.

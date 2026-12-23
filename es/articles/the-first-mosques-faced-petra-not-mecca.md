@@ -57,7 +57,7 @@ footnotes = [
 +++
 
 Una dirección de oración es algo falsable. Una mezquita es un edificio; su muro
-de la *quibla*{{ footnote(id="1") }} tiene un acimut; ese acimut puede medirse con
+de la *quibla*{{ <footnote id="1" /> }} tiene un acimut; ese acimut puede medirse con
 una brújula y una localización por satélite y compararse con el rumbo de círculo
 máximo hacia cualquier punto de la Tierra. A diferencia de una doctrina, un muro
 no puede reinterpretarse hasta que concuerde. O apunta hacia donde la tradición
@@ -69,7 +69,7 @@ décadas y publicada como *Early Islamic Qiblas* (2017) y *Let the Stones Speak*
 (2023) — muchísimas de ellas no apuntan hacia donde la tradición dice que
 deberían. Durante aproximadamente el primer siglo islámico, sus muros de la
 quibla no miran hacia la ciudad hiyazí hoy llamada La
-Meca. Miran al norte, hacia {% wiki(slug="petra") %}Petra{% end %}, la
+Meca. Miran al norte, hacia {% <wiki slug="petra"> %}Petra{% </wiki> %}, la
 abandonada capital nabatea en las gargantas de arenisca del sur de Jordania.
 
 Esa es una afirmación, y es discutida. Lo que la hace merecedora de un ensayo
@@ -87,7 +87,7 @@ separado y el argumento vive o muere según converjan o no de verdad. Luego cede
 la palabra al opositor más serio de la hipótesis, el historiador de la astronomía
 islámica David A. King, cuya explicación alternativa hay que tomar en serio antes
 de creer nada de esto. Solo entonces lee el conjunto a través del marco de la
-{% wiki(slug="wheel-of-heaven") %}Wheel of Heaven{% end %} — no como una
+{% <wiki slug="wheel-of-heaven"> %}Wheel of Heaven{% </wiki> %} — no como una
 conclusión acabada, sino como una hipótesis que, si se sostiene, agudiza un patrón
 que el corpus ya sigue: la recuperación recurrente de un original abrahámico
 perdido.
@@ -134,8 +134,8 @@ cualquier banda, en lugar de forzarlo a encajar en una historia.
 El patrón que describe es cronológico. Las mezquitas más antiguas, de las primeras
 décadas del islam, miran hacia Petra. La orientación hacia La Meca aparece más
 tarde. Entremedias surge un grupo que él llama la quibla «intermedia», que data
-en torno a 87–88 AH{{ footnote(id="2") }} y asocia con el gobernador al-Ḥajjāj ibn
-Yūsuf{{ footnote(id="3") }} — una fase de transición, confusa, en la que las
+en torno a 87–88 AH{{ <footnote id="2" /> }} y asocia con el gobernador al-Ḥajjāj ibn
+Yūsuf{{ <footnote id="3" /> }} — una fase de transición, confusa, en la que las
 mezquitas reparten la diferencia, como si a los constructores se les hubiera dicho
 que la ciudad santa se había desplazado y no estuvieran seguros de dónde se
 hallaba ahora. Según los cálculos de Gibson, la quibla de Petra persiste desde los
@@ -217,7 +217,7 @@ hasta convertirse en algo sorprendente — que no existe evidencia segura alguna
 la existencia de La Meca como ciudad antes del islam.
 
 El candidato preislámico más sólido ha sido siempre una sola línea de la
-*Geografía* de Ptolomeo{{ footnote(id="6") }}: un lugar de Arabia llamado
+*Geografía* de Ptolomeo{{ <footnote id="6" /> }}: un lugar de Arabia llamado
 **Macoraba**. Durante generaciones la ecuación se sostuvo casi por la fuerza de las
 consonantes — Macoraba empieza por *M*, contiene una *r* y una *b*, por lo tanto
 Macoraba es La Meca, por lo tanto La Meca está en un mapa del siglo II. Gibson y, de
@@ -258,7 +258,7 @@ Tiene cuidado — más cuidado aquí del que a veces le conceden sus críticos �
 llamar a esto una identificación candidata y no una probada. La estructura de Petra
 no ha sido excavada ni estudiada con esta pregunta en mente, y una coincidencia de
 medidas es una pista, no un veredicto. Puesta junto al hábito nabateo de venerar a
-las divinidades en piedras erigidas cúbicas, o *betilos*{{ footnote(id="5") }}, se
+las divinidades en piedras erigidas cúbicas, o *betilos*{{ <footnote id="5" /> }}, se
 convierte en una pista sugerente. No se convierte en una demostración.
 
 ## El día en que la ciudad santa se desplazó
@@ -271,7 +271,7 @@ conjuntivo del argumento, claramente más conjetural que el estudio de las quibl
 que trata de explicar.
 
 El eje es la **segunda guerra civil** (683–692 d. C.) y el califato rival de
-ʿAbd Allāh ibn al-Zubayr{{ footnote(id="11") }}, que dominó la ciudad santa y
+ʿAbd Allāh ibn al-Zubayr{{ <footnote id="11" /> }}, que dominó la ciudad santa y
 reconstruyó la Kaaba durante su reinado antes de que el general omeya al-Ḥajjāj lo
 asediara y derrotara. La tradición literaria sitúa este asedio en La Meca, en el
 Hiyaz. Gibson lo sitúa en Petra, y señala rastros físicos: en la estructura que los
@@ -317,10 +317,10 @@ La cuarta hebra es la que más directamente toca el interés del corpus de la Ru
 del Cielo por la lengua, y es, en cierto modo, la más robusta, porque su fundamento
 es dominante.
 
-Los {% wiki(slug="nabataeans") %}nabateos{% end %} eran un pueblo de habla árabe
+Los {% <wiki slug="nabataeans"> %}nabateos{% </wiki> %} eran un pueblo de habla árabe
 que escribía en arameo. Su escritura aramea cursiva, ligadura a ligadura a lo largo
 de los siglos de la Antigüedad tardía, se convirtió en el alfabeto
-árabe.{{ footnote(id="9") }} Esto no es una afirmación de Gibson; es el hallazgo
+árabe.{{ <footnote id="9" /> }} Esto no es una afirmación de Gibson; es el hallazgo
 asentado de epigrafistas como Ahmad al-Jallad y Laïla Nehmé. La escritura en la que
 está escrito el Corán es una herencia nabatea. Eso es sencillamente cierto.
 
@@ -335,7 +335,7 @@ es que la lengua tras el Corán es el **árabe nabateo**: un árabe del norte en
 el artículo *al-* ya se había vuelto estándar, escrito por un pueblo tan habituado
 al arameo que su *árabe* rara vez aflora en el registro epigráfico bajo su propio
 nombre. Allí donde el artículo *al-* sí aparece antes del islam, una proporción
-llamativa de esas inscripciones está en escritura nabatea; y el *rasm*{{ footnote(id="4") }}
+llamativa de esas inscripciones está en escritura nabatea; y el *rasm*{{ <footnote id="4" /> }}
 nabateo, el esqueleto consonántico, concuerda una y otra vez con el Corán. En la
 frase de al-Jallad, la escritura aramea de los nabateos «proyecta una clara sombra
 árabe».
@@ -369,21 +369,21 @@ Apartemos por un momento la geografía y la mampostería y preguntemos cómo se
 llamaba a sí misma la nueva religión. La respuesta, en el estrato más temprano de
 la tradición, no es *Islām*.
 
-La biografía de Ibn Isḥāq{{ footnote(id="7") }} conserva una historia situada
+La biografía de Ibn Isḥāq{{ <footnote id="7" /> }} conserva una historia situada
 *antes* de la misión de Mahoma. Cuatro hombres de los Quraysh — Waraqa ibn Nawfal,
 ʿUbayd Allāh ibn Jaḥsh, ʿUthmān ibn al-Ḥuwayrith y Zayd ibn ʿAmr — concluyeron que
 su pueblo había corrompido la religión de su padre Abraham, que «la piedra
 alrededor de la cual giraban no tenía valor alguno; no podía oír, ni ver, ni dañar,
 ni ayudar», y resolvieron salir a buscar la fe verdadera. En palabras de Ibn Isḥāq,
 «se marcharon cada uno por su lado por las tierras, en busca de la
-{% wiki(slug="hanafiyya") %}Ḥanīfiyyah{% end %}, la religión de Abraham». La palabra
+{% <wiki slug="hanafiyya"> %}Ḥanīfiyyah{% </wiki> %}, la religión de Abraham». La palabra
 reaparece siete veces en el pasaje. Uno de los cuatro, Waraqa, es el mismo pariente
 cristiano de Khadīja que, en la narración canónica, confirma más tarde la primera
 revelación de Mahoma. A otro, Zayd, un monje en la Balqāʾ le dice que «el tiempo de
 un profeta que surgirá de tu propio país... se ha acercado. Será enviado con la
 Hanifiya, la religión de Abraham».
 
-Un *ḥanīf*{{ footnote(id="8") }} es aquel que se ha apartado de la idolatría hacia
+Un *ḥanīf*{{ <footnote id="8" /> }} es aquel que se ha apartado de la idolatría hacia
 el monoteísmo recto y primordial; la *Ḥanīfiyyah* es esa religión. Y el propio
 Corán emplea exactamente este vocabulario para definir lo que trae Mahoma. No se
 presenta como algo nuevo. Se presenta como la recuperación de lo más antiguo:
@@ -416,7 +416,7 @@ había construido con Agar y su hijo Ismael. Los propios ritos de la peregrinaci
 se narran como reescenificaciones de lo que hizo Abraham: la circunvalación de su
 altar, la carrera entre los aguaderos en memoria de la búsqueda de agua de Agar.
 Sea cual sea la geografía, la autocomprensión es inequívoca. Esta era la línea
-{% wiki(slug="abraham") %}abrahámica{% end %} de Agar e Ismael, dando un rodeo para
+{% <wiki slug="abraham"> %}abrahámica{% </wiki> %} de Agar e Ismael, dando un rodeo para
 recuperar una religión que creía perdida.
 
 ## Una lectura a través del marco
@@ -429,7 +429,7 @@ respuesta a David A. King. La lectura del corpus es interpretación superpuesta 
 trabajo. Se ofrece como `speculative`: una hipótesis sobre una hipótesis.
 
 Lo que el marco advierte es que el corpus ya ha visto esta forma antes. La lectura
-que Wheel of Heaven hace de {% wiki(slug="abraham") %}Abraham{% end %} no lo
+que Wheel of Heaven hace de {% <wiki slug="abraham"> %}Abraham{% </wiki> %} no lo
 trata como el fundador de una nueva fe. Lo trata como una figura *reclutada* tras la
 intervención de Sodoma — el líder probado y verificado en torno al cual se
 reorganizó un linaje disminuido, el fundador de un programa de recuperación. El
@@ -441,7 +441,7 @@ original que cree corrompido por los custodios anteriores.
 La Hanafiyya es ese patrón nombrándose a sí mismo en voz alta. Un movimiento cuya
 propia autodescripción más temprana es «la recuperación de la religión de Abraham»,
 dispuesto en torno a un altar atribuido a Abraham e Ismael, transmitido a través de
-la línea que la entrada de {% wiki(slug="abraham") %}Abraham{% end %} ya señala como
+la línea que la entrada de {% <wiki slug="abraham"> %}Abraham{% </wiki> %} ya señala como
 la rama que la alianza «protege» y en la que invierte junto a la línea del pacto —
 esto no es un dato nuevo que el corpus tenga que forzar para encajar. Es la propia
 tesis del corpus apareciendo con ropajes del siglo VII.
@@ -454,15 +454,15 @@ inconexas. La Hanafiyya enuncia esa lógica desde dentro — más antigua que el
 judaísmo y el cristianismo, recuperada en lugar de fundada.
 
 El segundo es **el léxico operativo transportado por la lengua**. La entrada de
-{% wiki(slug="muhammad") %}Mahoma{% end %} ya señala que el Corán conserva
+{% <wiki slug="muhammad"> %}Mahoma{% </wiki> %} ya señala que el Corán conserva
 vocabulario cognado de los términos operativos hebreos que el corpus rastrea:
 *malak* junto a *mal'akh* (mensajero), *rūḥ* junto a *ruaḥ* (espíritu, aliento),
 *sakīna* junto a *shekhinah*. Esos cognados pasan a través del
-arameo.{{ footnote(id="10") }} Si la lengua del Corán desciende del arameo nabateo,
+arameo.{{ <footnote id="10" /> }} Si la lengua del Corán desciende del arameo nabateo,
 entonces la nueva escritura heredó las palabras operativas del registro más antiguo
 por el mismo canal que transportó su alfabeto — los
-{% wiki(slug="nabataeans") %}nabateos{% end %}, un pueblo árabe alfabetizado en la
-lengua de {% wiki(slug="jesus") %}Jesús{% end %} y de la judería del Segundo Templo.
+{% <wiki slug="nabataeans"> %}nabateos{% </wiki> %}, un pueblo árabe alfabetizado en la
+lengua de {% <wiki slug="jesus"> %}Jesús{% </wiki> %} y de la judería del Segundo Templo.
 La restauración que la Hanafiyya reivindica en el plano de la religión se refleja en
 el plano del vocabulario.
 
@@ -477,24 +477,24 @@ el corpus lee en la historia editorial de los cánones hebreo y cristiano: un
 original sobrescrito por sus custodios, recuperable solo leyendo el registro contra
 sí mismo.
 
-Esta es la lectura ya existente que el {% wiki(slug="muhammad") %}marco{% end %} hace
+Esta es la lectura ya existente que el {% <wiki slug="muhammad"> %}marco{% </wiki> %} hace
 de Mahoma, sin alteración. El corpus sitúa su trayectoria en la primera mitad de la
 [Era de Piscis](/timeline/age-of-pisces/) — su período de amplia transmisión
 cultural del mensaje operativo a través de regiones civilizatorias. Una tradición de
 santuario reubicada y reformulada dentro de un solo siglo es consistente con esa
-imagen de tradiciones editadas en la transmisión. {% claim(type="speculative", id="woh-claim-0024") %}La hipótesis de Petra, leída a
+imagen de tradiciones editadas en la transmisión. {% <claim type="speculative" id="woh-claim-0024"> %}La hipótesis de Petra, leída a
 través del marco, no revoca al Mahoma del corpus. Aporta una geografía para la
-Hanafiyya que el corpus ya había nombrado.{% end %}
+Hanafiyya que el corpus ya había nombrado.{% </claim> %}
 
 ## Aquello de lo que la Hanafiyya se apartó
 
 Hay una tentación de leer el giro del *ḥanīf* como la historia conocida del
 monoteísmo reemplazando al politeísmo — muchos dioses colapsándose en uno. El marco
 de Wheel of Heaven rechaza esa lectura, y la razón llega hasta el centro del
-corpus. Los {% wiki(slug="elohim") %}Elohim{% end %} son una pluralidad: un
+corpus. Los {% <wiki slug="elohim"> %}Elohim{% </wiki> %} son una pluralidad: un
 [Consejo](/wiki/council-of-the-eternals/) de creadores finitos y corpóreos, el *Elohim*
 de forma plural que el texto hebreo conserva y que el corpus lee a lo largo de
-{% wiki(slug="plurality-of-gods") %}todo el registro{% end %}. El corpus se halla, si
+{% <wiki slug="plurality-of-gods"> %}todo el registro{% </wiki> %}. El corpus se halla, si
 acaso, *más cerca* de un panteón de seres reales y localizables que del Dios único
 abstracto, omnipresente, omnisciente y omnipotente de la teología desarrollada — un
 Dios que el material de origen raeliano nombra como un error de traducción, el
@@ -506,11 +506,11 @@ El contraste que el marco sí lee es entre la **idolatría** y el **conocimiento
 los creadores** — y el canon lo enuncia directamente, en el mismo colapso posterior
 a Sodoma que enmarca a Abraham como la figura de la recuperación:
 
-{% library(book="the-book-which-tells-the-truth", chapter=3, verse=4) %}
+{% <library book="the-book-which-tells-the-truth" chapter={3} verse={4}> %}
 Pero los hombres, habiendo recaído en un estado muy primitivo tras la destrucción de
 los más inteligentes y de centros de progreso como Sodoma y Gomorra, comenzaron
 estúpidamente a adorar pedazos de piedra e ídolos, olvidando quién los había creado.
-{% end %}
+{% </library> %}
 
 La falta que aquí se nombra no es creer en demasiados seres. Es adorar madera y
 piedra y oro — estatuas muertas — habiendo olvidado quién hizo realmente a la
@@ -519,7 +519,7 @@ abstracto; es la recuperación del conocimiento exacto de los hacedores reales. 
 veredicto de los cuatro buscadores sobre el ídolo que habían rodeado — que «no podía
 oír, ni ver, ni dañar, ni ayudar» — es un juicio sobre imágenes sin vida, no sobre
 la pluralidad. Leída a través del marco, la «unidad» de la
-{% wiki(slug="hanafiyya") %}Hanafiyya{% end %} es la unicidad de la *verdad sobre los
+{% <wiki slug="hanafiyya"> %}Hanafiyya{% </wiki> %} es la unicidad de la *verdad sobre los
 creadores* recuperada frente a la dispersión de ídolos sin sentido que la había
 sepultado — no el Uno de los filósofos. El giro que buscaban los *ḥunafāʾ* era un
 giro de vuelta hacia los Elohim, los dioses reales, a quienes su pueblo había
@@ -538,7 +538,7 @@ astronomía islámica medieval, y su objeción no es que las primeras mezquitas 
 hacia La Meca. Concede que muchas mezquitas tempranas no miran hacia la Meca hiyazí
 en el sentido geográfico estricto. Su objeción es a la inferencia de que, por ello,
 apuntaban a Petra. La alternativa de King es la **«geografía sagrada»
-folclórico-astronómica**{{ footnote(id="12") }} conservada en textos islámicos
+folclórico-astronómica**{{ <footnote id="12" /> }} conservada en textos islámicos
 medievales: los primeros musulmanes, carentes de trigonometría esférica, orientaban
 sus mezquitas hacia la Kaaba mediante esquemas no matemáticos — alineándose con la
 salida o la puesta de estrellas concretas, con las direcciones cardinales, con los
@@ -594,8 +594,8 @@ sobrevive a una remedición independiente.
 El corpus de Wheel of Heaven no necesita ese veredicto para extraer su propia
 conclusión, más estrecha. La parte de esto que descansa sobre el Corán e Ibn Isḥāq —
 que la nueva religión se entendió a sí misma como la
-{% wiki(slug="hanafiyya") %}Ḥanīfiyyah{% end %}, la religión recuperada de
-{% wiki(slug="abraham") %}Abraham{% end %}, a través de la línea de Agar e Ismael —
+{% <wiki slug="hanafiyya"> %}Ḥanīfiyyah{% </wiki> %}, la religión recuperada de
+{% <wiki slug="abraham"> %}Abraham{% </wiki> %}, a través de la línea de Agar e Ismael —
 se sostiene haya sido o no Petra la ciudad santa. Y esa parte es la parte para la
 que el corpus ya estaba preparado. El marco lee el linaje abrahámico como un programa
 de recuperación que no deja de producir tradiciones de restauración a lo largo de las

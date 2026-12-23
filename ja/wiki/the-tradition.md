@@ -26,24 +26,26 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "サンディに由来する基礎的な枠組みの概念:秘教的な教えの系譜の中で数千年にわたって手渡されてきた、保存された知識の文化横断的な総体"
-principal_articulator = "ジャン・サンディ(1910–1978年)。その著作で「伝統」を自らの枠組みの中心的な解釈の足場として定式化したフランスの著述家"
-principal_works = "*Les cahiers de cours de Moïse* (Julliard, 1963); *La Lune, clé de la Bible* (Julliard, 1968); *Les dieux nous sont nés* (Grasset, 1966); *Ces dieux qui firent le ciel et la terre* (Robert Laffont, 1969); *L'ère du Verseau* (Robert Laffont, 1970); *Nous autres, gens du Moyen Âge*"
-core_content = "洪水後の初期の時代におけるエロヒムとの接触に遡ることのできる、保存された知識(宇宙的、天文学的、宗教的、技術的)の総体。多くの文化的・宗教的伝統にわたって、祭司と教授の連鎖の中で手渡されてきた"
-principal_transmission_lineages = "エジプトの祭司団。ヘブライの預言者とラビの伝統(その主要な秘教的な流れとしてのカバラ)。ピタゴラス派・プラトン派のギリシアの哲学者たち。ヘルメス主義の伝統(ヘルメス・トリスメギストス、ヘルメス文書)。中世キリスト教の諸学派。そして後の西洋秘教の系譜"
-distinguished_from = "通常の社会学的な意味での伝統(ある文化が受け継ぐ慣習)。永遠の哲学の「諸宗教の超越的統一」(異なる立場に基づく)。そして大衆的なニューエイジの「叡智の伝統」(特定の内容を薄めてしまう)"
-sendy_central_position = "サンディは自らを「中世主義者」(*médiéviste*)と称した ― ルネサンスと啓蒙主義の「人文主義者」が迷信として退けた中世の知的伝統の側に立ったのである。その論拠は、中世の伝統の予見(金属の変成、飛行機械、月への旅、他の世界の生命)はその後20世紀の科学によって確認され、人文主義者による退けは誤りと示された、というものである"
-status_in_framework = "基礎概念。コーパスの文化横断的な統合を支える、サンディに由来する主要な足場"
-principal_corpus_treatment = "サンディの *L'ère du Verseau*(1970年)、とくに *Le Sceau de Salomon et la Tradition de Platon* と *Les Sources de la Tradition* の節。*Ces dieux qui firent le ciel et la terre*(1969年)。*Les cahiers de cours de Moïse*(1963年)。コーパスによるラエルの資料と *Hamlet's Mill* の歳差運動の再構成の統合によって拡張されている"
+rows = [
+    ["type", "サンディに由来する基礎的な枠組みの概念:秘教的な教えの系譜の中で数千年にわたって手渡されてきた、保存された知識の文化横断的な総体"],
+    ["principal_articulator", "ジャン・サンディ(1910–1978年)。その著作で「伝統」を自らの枠組みの中心的な解釈の足場として定式化したフランスの著述家"],
+    ["principal_works", "*Les cahiers de cours de Moïse* (Julliard, 1963); *La Lune, clé de la Bible* (Julliard, 1968); *Les dieux nous sont nés* (Grasset, 1966); *Ces dieux qui firent le ciel et la terre* (Robert Laffont, 1969); *L'ère du Verseau* (Robert Laffont, 1970); *Nous autres, gens du Moyen Âge*"],
+    ["core_content", "洪水後の初期の時代におけるエロヒムとの接触に遡ることのできる、保存された知識(宇宙的、天文学的、宗教的、技術的)の総体。多くの文化的・宗教的伝統にわたって、祭司と教授の連鎖の中で手渡されてきた"],
+    ["principal_transmission_lineages", "エジプトの祭司団。ヘブライの預言者とラビの伝統(その主要な秘教的な流れとしてのカバラ)。ピタゴラス派・プラトン派のギリシアの哲学者たち。ヘルメス主義の伝統(ヘルメス・トリスメギストス、ヘルメス文書)。中世キリスト教の諸学派。そして後の西洋秘教の系譜"],
+    ["distinguished_from", "通常の社会学的な意味での伝統(ある文化が受け継ぐ慣習)。永遠の哲学の「諸宗教の超越的統一」(異なる立場に基づく)。そして大衆的なニューエイジの「叡智の伝統」(特定の内容を薄めてしまう)"],
+    ["sendy_central_position", "サンディは自らを「中世主義者」(*médiéviste*)と称した ― ルネサンスと啓蒙主義の「人文主義者」が迷信として退けた中世の知的伝統の側に立ったのである。その論拠は、中世の伝統の予見(金属の変成、飛行機械、月への旅、他の世界の生命)はその後20世紀の科学によって確認され、人文主義者による退けは誤りと示された、というものである"],
+    ["status_in_framework", "基礎概念。コーパスの文化横断的な統合を支える、サンディに由来する主要な足場"],
+    ["principal_corpus_treatment", "サンディの *L'ère du Verseau*(1970年)、とくに *Le Sceau de Salomon et la Tradition de Platon* と *Les Sources de la Tradition* の節。*Ces dieux qui firent le ciel et la terre*(1969年)。*Les cahiers de cours de Moïse*(1963年)。コーパスによるラエルの資料と *Hamlet's Mill* の歳差運動の再構成の統合によって拡張されている"],
+]
 +++
 
 **The Tradition** (French *la Tradition*; Hebrew שַׁלְשֶׁלֶת הַקַּבָּלָה,
 *shalshelet ha-Kabbalah*, "chain of Tradition") is, in the Wheel of Heaven
-framework, {% claim(type="speculative", id="woh-claim-0046") %}the cross-cultural body of preserved knowledge — cosmic,
+framework, {% <claim type="speculative" id="woh-claim-0046"> %}the cross-cultural body of preserved knowledge — cosmic,
 astronomical, religious, and technical — handed down across millennia within a
 set of esoteric teaching lineages and, on the framework's reading, traceable to
 the instruction the [Elohim](../elohim/) gave humanity in the early post-flood
-ages.{% end %} The concept is principally the work of [Jean Sendy](/wiki/jean-sendy/)
+ages.{% </claim> %} The concept is principally the work of [Jean Sendy](/wiki/jean-sendy/)
 (1910–1978), the French author who argued across his books from 1963 to 1972
 that the ancient and medieval traditions of the West — Egyptian priestly, Hebrew
 prophetic, Greek philosophical, Hermetic, Christian-scholastic — preserve

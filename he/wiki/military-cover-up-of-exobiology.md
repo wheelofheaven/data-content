@@ -26,16 +26,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "השאלה השנויה במחלוקת אם ממשלות הסתירו חקירת UAP ומגע לכאורה; התחדדה בגל החשיפה של 2017–2024"
-documented_governmental_programs = "Project Sign 1947-1949; Project Grudge 1949-1952; Robertson Panel 1953; Project Blue Book 1952-1969; Condon Report 1968; AAWSAP 2008-2010; AATIP 2007-2012; UAP Task Force 2020-2022; AARO 2022-present"
-principal_2017_2024_disclosure_events = "כתבת AATIP של NYT (16 בדצמבר 2017); פרסום סרטוני הצי FLIR1,‏ Gimbal ו־GoFast על ידי הפנטגון (27 באפריל 2020); ההערכה הראשונית של ה־ODNI (25 ביוני 2021); שימוע בקונגרס עם דייוויד גרוש (26 ביולי 2023); דוח צוות המחקר העצמאי של נאס״א על UAP (14 בספטמבר 2023); שימועי המשך (13 בנובמבר 2024)"
-principal_whistleblowers = "David Grusch (2023 congressional testimony under oath; principal contemporary); Bob Lazar (1989-present; S-4 reverse-engineering claims); Robert Salas (1967 Malmstrom case); Phil Schneider (1995 lectures); Clifford Stone; Steven Greer (Disclosure Project 1993-present)"
-principal_historical_scholarship = "ריצ'רד דולן, UFOs and the National Security State (2000, 2009); לסלי קין, UFOs: Generals, Pilots, and Government Officials Go on the Record (2010); לואיס אליזונדו, Imminent (2024)"
-contested_document_tradition = "מסמכי Majestic 12 (MJ-12), שה־FBI קבע ב־1988 כי זויפו; מסורת המסמכים שהודלפו מאוחר יותר (Project Aquarius,‏ SOM 1-01)"
-principal_nuclear_facility_cases = "השבתת טילי המינוטמן בבסיס מאלמסטרום ב־1967 (רוברט סלאס); התיעוד של רוברט הייסטינגס ב־UFOs and Nukes של כ־150 מקרים; התדריך במועדון העיתונות הלאומי ב־2010"
-corpus_position = "Governmental cover-up substantively real across 1947-2017 period through demonstrated classified programs; 2017-2024 disclosure has substantially shifted question into mainstream-policy domain; substantive Vorilhon-source resolution operates through Embassy framework requiring international diplomatic recognition"
-distinguished_from = "סודיות ממשלתית כללית (קטגוריה רחבה יותר); תאוריית קונספירציה חסרת בסיס (רובד ראייתי שונה); תחום האופולוגיה הרחב; אסטרוביולוגיה"
-status_in_framework = "נושא אמפירי שנוי במחלוקת הנקרא דרך הקנון; ההיסטוריה המתועדת והטענות הבלתי מאומתות מוחזקות בנפרד"
+rows = [
+    ["type", "השאלה השנויה במחלוקת אם ממשלות הסתירו חקירת UAP ומגע לכאורה; התחדדה בגל החשיפה של 2017–2024"],
+    ["documented_governmental_programs", "Project Sign 1947-1949; Project Grudge 1949-1952; Robertson Panel 1953; Project Blue Book 1952-1969; Condon Report 1968; AAWSAP 2008-2010; AATIP 2007-2012; UAP Task Force 2020-2022; AARO 2022-present"],
+    ["principal_2017_2024_disclosure_events", "כתבת AATIP של NYT (16 בדצמבר 2017); פרסום סרטוני הצי FLIR1,‏ Gimbal ו־GoFast על ידי הפנטגון (27 באפריל 2020); ההערכה הראשונית של ה־ODNI (25 ביוני 2021); שימוע בקונגרס עם דייוויד גרוש (26 ביולי 2023); דוח צוות המחקר העצמאי של נאס״א על UAP (14 בספטמבר 2023); שימועי המשך (13 בנובמבר 2024)"],
+    ["principal_whistleblowers", "David Grusch (2023 congressional testimony under oath; principal contemporary); Bob Lazar (1989-present; S-4 reverse-engineering claims); Robert Salas (1967 Malmstrom case); Phil Schneider (1995 lectures); Clifford Stone; Steven Greer (Disclosure Project 1993-present)"],
+    ["principal_historical_scholarship", "ריצ'רד דולן, UFOs and the National Security State (2000, 2009); לסלי קין, UFOs: Generals, Pilots, and Government Officials Go on the Record (2010); לואיס אליזונדו, Imminent (2024)"],
+    ["contested_document_tradition", "מסמכי Majestic 12 (MJ-12), שה־FBI קבע ב־1988 כי זויפו; מסורת המסמכים שהודלפו מאוחר יותר (Project Aquarius,‏ SOM 1-01)"],
+    ["principal_nuclear_facility_cases", "השבתת טילי המינוטמן בבסיס מאלמסטרום ב־1967 (רוברט סלאס); התיעוד של רוברט הייסטינגס ב־UFOs and Nukes של כ־150 מקרים; התדריך במועדון העיתונות הלאומי ב־2010"],
+    ["corpus_position", "Governmental cover-up substantively real across 1947-2017 period through demonstrated classified programs; 2017-2024 disclosure has substantially shifted question into mainstream-policy domain; substantive Vorilhon-source resolution operates through Embassy framework requiring international diplomatic recognition"],
+    ["distinguished_from", "סודיות ממשלתית כללית (קטגוריה רחבה יותר); תאוריית קונספירציה חסרת בסיס (רובד ראייתי שונה); תחום האופולוגיה הרחב; אסטרוביולוגיה"],
+    ["status_in_framework", "נושא אמפירי שנוי במחלוקת הנקרא דרך הקנון; ההיסטוריה המתועדת והטענות הבלתי מאומתות מוחזקות בנפרד"],
+]
 +++
 
 **The military cover-up of exobiology** — increasingly called the
@@ -60,11 +62,11 @@ hearings and Pentagon press releases without settling the larger allegation
 either way.
 
 The Wheel of Heaven framework reads the question against its own account of
-contact. {% claim(type="inferred", id="woh-claim-0057") %}On the canon the [Elohim](../elohim/) are a real, advanced human
+contact. {% <claim type="inferred" id="woh-claim-0057"> %}On the canon the [Elohim](../elohim/) are a real, advanced human
 civilization, and contact on their terms is meant to be open, official, and
 mutually recognized — the [Embassy](../embassy/) of
 *[Message from the Designers](/wiki/message-from-the-designers/)*, not a leaked
-video.{% end %} A terrestrial cover-up, if it is real, is therefore a human institution
+video.{% </claim> %} A terrestrial cover-up, if it is real, is therefore a human institution
 withholding what the canon holds humanity is entitled to know.
 
 ## A note on terminology

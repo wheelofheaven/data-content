@@ -26,17 +26,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Философская и научная доктрина, согласно которой функциональная сложность биологических систем лучше всего объясняется разумным замыслом"
-two_senses = "Широкий смысл: любое учение о замысле разума, с предшественниками, восходящими к аристотелевской телеологии и средневековой схоластической традиции. Узкий смысл: конкретное американское интеллектуальное движение примерно с 1991 года, связанное с Discovery Institute."
-foundational_modern_text = "Филлип И. Джонсон, *Darwin on Trial* (Regnery Gateway, 1991)"
-key_movement_figures = "Филлип И. Джонсон (1940–2019); Майкл Бихи (род. 1952); Уильям Дембски (род. 1960); Стивен С. Мейер (род. 1958); Джонатан Уэллс (род. 1942); Пол Нельсон; Джей Ричардс; Дуглас Экс"
-principal_organisations = "Discovery Institute (Сиэтл, основан в 1991); Center for Science and Culture (основан в 1996, первоначально Center for the Renewal of Science and Culture)"
-foundational_arguments = "Неупрощаемая сложность (Бихи, 1996); определённая сложность / вывод о замысле (Дембски, 1998); тонкая настройка физических постоянных; происхождение биологической информации; трудности абиогенеза"
-historical_antecedents = "Аристотелевская телеология; средневековая схоластическая традиция (пятый путь Фомы Аквинского); *Natural Theology* Уильяма Пейли (1802); более широкая традиция естественной теологии XIX века"
-foundational_critique = "Дэвид Юм, *Dialogues Concerning Natural Religion* (1779); Чарльз Дарвин, *On the Origin of Species* (1859); более широкая традиция общепринятой эволюционной биологии"
-landmark_court_case = "«Китцмиллер против школьного округа Довер» (Средний округ Пенсильвании, 2005), судья Джон И. Джонс III; 139-страничное решение о том, что РЗ не является наукой и что его преподавание в государственных школах нарушает положение об установлении религии"
-relevant_scientific_alternative = "Фрэнсис Крик и Лесли И. Оргел, «Directed Panspermia», *Icarus* 19 (1973): 341–346; Крик, *Life Itself* (1981) — предположение, что жизнь на Земле могла быть намеренно посеяна внеземным разумом; ближайший аналог позиции рамки в общепринятой науке"
-framework_position = "Ключевое утверждение РЗ (биологические системы лучше всего объясняются разумным замыслом) переосмысляется так: земная биологическая сложность, особенно человек, есть продукт намеренной инженерии Элохим — неземной биологической цивилизации. Позиция корпуса ближе к гипотезе направленной панспермии Крика–Оргела, чем к современному движению РЗ: с РЗ её объединяет центральное утверждение о замысле, а отличают — представление о том, кто был создателем, отношение к эволюционной биологии и политико-религиозный контекст."
+rows = [
+    ["type", "Философская и научная доктрина, согласно которой функциональная сложность биологических систем лучше всего объясняется разумным замыслом"],
+    ["two_senses", "Широкий смысл: любое учение о замысле разума, с предшественниками, восходящими к аристотелевской телеологии и средневековой схоластической традиции. Узкий смысл: конкретное американское интеллектуальное движение примерно с 1991 года, связанное с Discovery Institute."],
+    ["foundational_modern_text", "Филлип И. Джонсон, *Darwin on Trial* (Regnery Gateway, 1991)"],
+    ["key_movement_figures", "Филлип И. Джонсон (1940–2019); Майкл Бихи (род. 1952); Уильям Дембски (род. 1960); Стивен С. Мейер (род. 1958); Джонатан Уэллс (род. 1942); Пол Нельсон; Джей Ричардс; Дуглас Экс"],
+    ["principal_organisations", "Discovery Institute (Сиэтл, основан в 1991); Center for Science and Culture (основан в 1996, первоначально Center for the Renewal of Science and Culture)"],
+    ["foundational_arguments", "Неупрощаемая сложность (Бихи, 1996); определённая сложность / вывод о замысле (Дембски, 1998); тонкая настройка физических постоянных; происхождение биологической информации; трудности абиогенеза"],
+    ["historical_antecedents", "Аристотелевская телеология; средневековая схоластическая традиция (пятый путь Фомы Аквинского); *Natural Theology* Уильяма Пейли (1802); более широкая традиция естественной теологии XIX века"],
+    ["foundational_critique", "Дэвид Юм, *Dialogues Concerning Natural Religion* (1779); Чарльз Дарвин, *On the Origin of Species* (1859); более широкая традиция общепринятой эволюционной биологии"],
+    ["landmark_court_case", "«Китцмиллер против школьного округа Довер» (Средний округ Пенсильвании, 2005), судья Джон И. Джонс III; 139-страничное решение о том, что РЗ не является наукой и что его преподавание в государственных школах нарушает положение об установлении религии"],
+    ["relevant_scientific_alternative", "Фрэнсис Крик и Лесли И. Оргел, «Directed Panspermia», *Icarus* 19 (1973): 341–346; Крик, *Life Itself* (1981) — предположение, что жизнь на Земле могла быть намеренно посеяна внеземным разумом; ближайший аналог позиции рамки в общепринятой науке"],
+    ["framework_position", "Ключевое утверждение РЗ (биологические системы лучше всего объясняются разумным замыслом) переосмысляется так: земная биологическая сложность, особенно человек, есть продукт намеренной инженерии Элохим — неземной биологической цивилизации. Позиция корпуса ближе к гипотезе направленной панспермии Крика–Оргела, чем к современному движению РЗ: с РЗ её объединяет центральное утверждение о замысле, а отличают — представление о том, кто был создателем, отношение к эволюционной биологии и политико-религиозный контекст."],
+]
 +++
 
 **Intelligent Design** (ID) is, in the broad sense, the claim that the functional
@@ -152,10 +154,10 @@ of intelligence rather than of undirected chemistry — and then parts from the 
 movement on almost everything else.
 
 On the reading developed from the [Raëlian](../raelism/) source material, life on
-Earth did not assemble itself from unguided chemistry. {% claim(type="framework", id="woh-claim-0001") %}It was **designed and
+Earth did not assemble itself from unguided chemistry. {% <claim type="framework" id="woh-claim-0001"> %}It was **designed and
 synthesized** by the [Elohim](../elohim/), an advanced civilization from a world
 outside the solar system, who built terrestrial plants, animals, and finally
-humanity in laboratories and released them into a prepared biosphere.{% end %} The
+humanity in laboratories and released them into a prepared biosphere.{% </claim> %} The
 [Genesis](../genesis/) creation account is read as a compressed record of that
 work — the "days" as ordered phases of engineering, the making of humanity "in
 our image" as the deliberate modeling of a species on its makers — and

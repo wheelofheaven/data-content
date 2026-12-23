@@ -86,7 +86,7 @@ almacén de historias. La cronología aporta una dirección; la arqueología apo
 ocasiones de contacto. Ninguna de estas piezas es igualmente segura, y pocas
 revelan al viajero exacto que transportó un relato. En conjunto, hacen visible
 a la Grecia arcaica dentro de un Mediterráneo oriental
-interconectado.{{ footnote(id="1") }}
+interconectado.{{ <footnote id="1" /> }}
 
 Ese método impone además una disciplina a Wheel of Heaven. El desplazamiento
 documentado de los relatos debe enunciarse antes de que empiece cualquier
@@ -168,7 +168,7 @@ reorganiza el relato en torno al consejo de Gea, la justicia de Zeus y el orden
 estable del Olimpo. El poema griego no es una tablilla hitita deteriorada. Es
 una teogonía griega construida con materiales heredados y recibidos. Al final
 del capítulo, West llama al resultado «una acumulación verdaderamente
-extraordinaria de materiales orientales».{{ footnote(id="2") }}
+extraordinaria de materiales orientales».{{ <footnote id="2" /> }}
 
 Ese es el apoyo más firme de todo el debate: dependencia con transformación. Un
 argumento útil sobre la influencia próximo-oriental debería empezar ahí, y no
@@ -256,7 +256,7 @@ vio las ciudades y conoció la mente de muchos pueblos, que sufrió en el mar y
 luchó por el regreso. El *Gilgamesh* babilónico estándar empieza con un hombre
 cuyo conocimiento procede de haberlo visto todo, de haber descubierto lo que
 estaba oculto y de haber traído noticia de antes del
-Diluvio.{{ footnote(id="3") }} Los dos comienzos presentan a héroes definidos
+Diluvio.{{ <footnote id="3" /> }} Los dos comienzos presentan a héroes definidos
 por el viaje, el sufrimiento, el conocimiento y el regreso desde una frontera
 que la gente corriente no cruza.
 
@@ -365,19 +365,19 @@ Todo lo anterior pertenece a la capa directa de este artículo: filología
 comparada, historia literaria y transmisión humana plausible, con la confianza
 calificada dentro de cada una. Lo que sigue cambia de categoría probatoria. Es
 `speculative` y `framework`, respaldado por Wheel of Heaven y por ninguna
-disciplina dominante.{{ footnote(id="4") }}
+disciplina dominante.{{ <footnote id="4" /> }}
 
 El anclaje canónico es conciso. En
-{% libref(book="the-book-which-tells-the-truth", chapter=5, verse=54) %}TBWTT 5:54{% end %},
-Grecia aparece entre las regiones donde los {% wiki(slug="elohim") %}Elohim{% end %}
+{% <libref book="the-book-which-tells-the-truth" chapter={5} verse={54}> %}TBWTT 5:54{% </libref> %},
+Grecia aparece entre las regiones donde los {% <wiki slug="elohim"> %}Elohim{% </wiki> %}
 mantenían bases, con la afirmación añadida de que su mitología contiene
 testimonios. La afirmación 0004 desarrolla un contenido posible para ese
 enunciado: la sucesión del cielo, las guerras divinas, la asamblea, las uniones
 entre dioses y humanos y la transferencia castigada de conocimiento se leen
 como memoria transformada del
-{% wiki(slug="theomachy") %}conflicto Consejo-Serpentino{% end %}. {% claim(type="framework", id="woh-claim-0007") %}La afirmación
+{% <wiki slug="theomachy"> %}conflicto Consejo-Serpentino{% </wiki> %}. {% <claim type="framework" id="woh-claim-0007"> %}La afirmación
 0007 sitúa a Grecia dentro de la esfera de actividad más amplia cuyo centro de
-gravedad el canon localiza en el Próximo Oriente.{% end %}
+gravedad el canon localiza en el Próximo Oriente.{% </claim> %}
 
 West cambia las condiciones bajo las cuales puede hacerse esa lectura. Un
 paralelo griego no puede tratarse como un segundo testigo independiente cuando
@@ -405,11 +405,11 @@ La distinción produce tres restricciones:
   relatos se desplazaron a través de personas; el marco no formula ninguna
   afirmación rival sobre su viaje.
 
-{% claim(type="speculative", id="woh-claim-0004") %}En la lectura de Wheel of Heaven, el candidato más fuerte a memoria retenida es
+{% <claim type="speculative" id="woh-claim-0004"> %}En la lectura de Wheel of Heaven, el candidato más fuerte a memoria retenida es
 la arquitectura, no el disfraz: una asamblea de gobierno dividida por la
 política a seguir, el conflicto entre facciones divinas, una sucesión de
 órdenes gobernantes, la intervención en el desarrollo humano y el castigo por
-la revelación no autorizada.{% end %} Incluso ahí, la transmisión literaria y la
+la revelación no autorizada.{% </claim> %} Incluso ahí, la transmisión literaria y la
 proyección social siguen siendo alternativas suficientes. El marco no ha
 producido todavía una particularidad textual que ellas no puedan explicar.
 
@@ -461,9 +461,9 @@ El argumento a favor de la influencia próximo-oriental sobrevive porque es
 mayor que sus paralelos más famosos y más cuidadoso que su eslogan. Hesíodo y
 Kumarbi proporcionan un caso de dependencia articulada. Las tradiciones de
 combate muestran una familia móvil cuyas diferencias siguen siendo legibles. El
-procedimiento poético y la dicción revelan contacto dentro del oficio. {% claim(type="direct", id="woh-claim-0005") %}La
+procedimiento poético y la dicción revelan contacto dentro del oficio. {% <claim type="direct" id="woh-claim-0005"> %}La
 *Odisea* y *Gilgamesh* revelan una fuerte relación narrativa sin fundir a sus
-héroes.{% end %} La arqueología y la historia social suministran varios corredores,
+héroes.{% </claim> %} La arqueología y la historia social suministran varios corredores,
 mientras nos niegan el itinerario de cada relato.
 
 El resultado no es ni un milagro autónomo llamado Grecia ni un copista pasivo
@@ -482,6 +482,6 @@ intemperie sigue siendo la pregunta.
 
 - [*El mundo tras la Odisea*](/articles/the-world-behind-the-odyssey/) — el primer artículo: la composición oral, la memoria de la Edad del Bronce y el mundo divino que Homero da por supuesto.
 - [*El rostro oriental de Homero*](/articles/the-east-face-of-homer/) — el segundo artículo: el corredor oriental, los límites del préstamo literario y las dos intervenciones griegas del canon.
-- La entrada {% wiki(slug="theomachy") %}Teomaquia{% end %} compara la familia del combate divino a través de las tradiciones.
+- La entrada {% <wiki slug="theomachy"> %}Teomaquia{% </wiki> %} compara la familia del combate divino a través de las tradiciones.
 - La [Teogonía](/library/theogony-woh/) y la [tablilla del Diluvio de Gilgamesh](/library/gilgamesh-woh/) están disponibles en las propias traducciones del corpus.
 - El conjunto de datos [Referencias cruzadas de la Teomaquia](/datasets/theomachy-crossrefs/) expone la capa de comparación pasaje a pasaje.

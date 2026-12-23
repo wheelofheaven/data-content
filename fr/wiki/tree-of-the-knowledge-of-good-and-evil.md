@@ -26,23 +26,25 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Symbolique et conceptuel ; principale désignation, en Genèse 2-3, des archives de connaissances scientifiques refusées aux premiers humains synthétiques"
-hebrew_term = "עֵץ הַדַּעַת טוֹב וָרָע (etz ha-daat tov va-ra) — « arbre de la connaissance du bien et du mal »"
-biblical_location = "Genèse 2:9, 2:16-17, 3:1-7, 3:11, 3:17, 3:22"
-biblical_dating = "Fin de l'ère du Lion / début de l'ère du Cancer dans la chronologie du corpus (la période d'activité du laboratoire d'Éden, vers 9 000 – 8 850 av. J.-C.) ; placement dans le jardin à la fin de l'ère du Lion, révélation et expulsion au début de l'ère du Cancer"
-principal_source = "*Le Livre qui dit la vérité* (Vorilhon, 1974), chapitre « La vérité », section « La Genèse » ; consolidé dans *Le Message donné par les extra-terrestres* (2005) ; développé dans le matériau de chronologie sur l'ère du Lion et l'ère du Cancer"
-core_corpus_articulation = "L'ensemble des connaissances scientifiques possédées par la civilisation créatrice des Élohim, refusées aux premiers humains synthétiques sur ordre du Conseil pour les empêcher de devenir les égaux des créateurs ; l'interdiction est politique (protéger la civilisation créatrice) plutôt que morale (éviter le péché)"
-paired_concept = "Arbre de vie (עֵץ הַחַיִּים *etz ha-chayyim*) — la technologie de longévité biologique des Élohim ; l'interdiction jumelle traitée dans l'entrée consacrée à l'Arbre de vie"
-serpent_identification = "La faction de Lucifer — une minorité de scientifiques Éloha de l'équipe d'Israël menée par un Éloha nommé Lucifer (« porteur de lumière ») ; l'hébreu *nachash* employé collectivement pour la faction qui accomplit la révélation"
-merism_content = "L'hébreu *tov va-ra* (« le bien et le mal ») est un mérisme biblique classique désignant la totalité de la connaissance morale ; après la révélation, les humains deviennent des agents moraux capables d'évaluation indépendante"
-disclosure_consequences = "L'exil de la faction de Lucifer sur Terre (le « serpent condamné à ramper ») ; l'expulsion d'Adam et Ève du jardin-laboratoire ; la garde des chérubins à l'épée flamboyante barrant l'accès à l'Arbre de vie (lecture du corpus : des soldats munis d'armes de désintégration atomique) ; la trajectoire ultérieure de développement scientifique"
-distinguished_from = "La lecture chrétienne dominante du « péché originel » (l'interdiction comme morale, le fait de manger comme chute) ; l'Arbre de vie (technologie jumelle de longévité biologique) ; la lecture gnostique d'un serpent positif (qui partage des traits structurels mais rejette plus radicalement le dieu créateur)"
-status_in_framework = "Contenu symbolique et conceptuel fondateur ; la principale formulation, par le cadre, de l'asymétrie originelle de connaissance entre créateurs et créés, et du premier acte de résistance contre elle"
+rows = [
+    ["type", "Symbolique et conceptuel ; principale désignation, en Genèse 2-3, des archives de connaissances scientifiques refusées aux premiers humains synthétiques"],
+    ["hebrew_term", "עֵץ הַדַּעַת טוֹב וָרָע (etz ha-daat tov va-ra) — « arbre de la connaissance du bien et du mal »"],
+    ["biblical_location", "Genèse 2:9, 2:16-17, 3:1-7, 3:11, 3:17, 3:22"],
+    ["biblical_dating", "Fin de l'ère du Lion / début de l'ère du Cancer dans la chronologie du corpus (la période d'activité du laboratoire d'Éden, vers 9 000 – 8 850 av. J.-C.) ; placement dans le jardin à la fin de l'ère du Lion, révélation et expulsion au début de l'ère du Cancer"],
+    ["principal_source", "*Le Livre qui dit la vérité* (Vorilhon, 1974), chapitre « La vérité », section « La Genèse » ; consolidé dans *Le Message donné par les extra-terrestres* (2005) ; développé dans le matériau de chronologie sur l'ère du Lion et l'ère du Cancer"],
+    ["core_corpus_articulation", "L'ensemble des connaissances scientifiques possédées par la civilisation créatrice des Élohim, refusées aux premiers humains synthétiques sur ordre du Conseil pour les empêcher de devenir les égaux des créateurs ; l'interdiction est politique (protéger la civilisation créatrice) plutôt que morale (éviter le péché)"],
+    ["paired_concept", "Arbre de vie (עֵץ הַחַיִּים *etz ha-chayyim*) — la technologie de longévité biologique des Élohim ; l'interdiction jumelle traitée dans l'entrée consacrée à l'Arbre de vie"],
+    ["serpent_identification", "La faction de Lucifer — une minorité de scientifiques Éloha de l'équipe d'Israël menée par un Éloha nommé Lucifer (« porteur de lumière ») ; l'hébreu *nachash* employé collectivement pour la faction qui accomplit la révélation"],
+    ["merism_content", "L'hébreu *tov va-ra* (« le bien et le mal ») est un mérisme biblique classique désignant la totalité de la connaissance morale ; après la révélation, les humains deviennent des agents moraux capables d'évaluation indépendante"],
+    ["disclosure_consequences", "L'exil de la faction de Lucifer sur Terre (le « serpent condamné à ramper ») ; l'expulsion d'Adam et Ève du jardin-laboratoire ; la garde des chérubins à l'épée flamboyante barrant l'accès à l'Arbre de vie (lecture du corpus : des soldats munis d'armes de désintégration atomique) ; la trajectoire ultérieure de développement scientifique"],
+    ["distinguished_from", "La lecture chrétienne dominante du « péché originel » (l'interdiction comme morale, le fait de manger comme chute) ; l'Arbre de vie (technologie jumelle de longévité biologique) ; la lecture gnostique d'un serpent positif (qui partage des traits structurels mais rejette plus radicalement le dieu créateur)"],
+    ["status_in_framework", "Contenu symbolique et conceptuel fondateur ; la principale formulation, par le cadre, de l'asymétrie originelle de connaissance entre créateurs et créés, et du premier acte de résistance contre elle"],
+]
 +++
 
 The **Tree of the Knowledge of Good and Evil** (Hebrew עֵץ הַדַּעַת טוֹב וָרָע,
 *etz ha-daat tov va-ra*) is one of the two named trees at the centre of the
-garden in {% wiki(slug="genesis") %}Genesis{% end %} 2–3, and the object of the
+garden in {% <wiki slug="genesis"> %}Genesis{% </wiki> %} 2–3, and the object of the
 single prohibition laid on the first humans: they may eat freely of every tree
 but this one. In the Wheel of Heaven framework the tree is read not as a
 botanical species but as the body of scientific knowledge held by the
@@ -66,9 +68,9 @@ later rabbinic and Christian interpreters worried over.
 
 The prohibition follows at Genesis 2:16–17:
 
-{% library(book="genesis-woh", chapter=2, verse=17) %}
+{% <library book="genesis-woh" chapter={2} verse={17}> %}
 but from the tree of knowing good and bad — you shall not eat from it. For on the day you eat from it, you shall surely die."
-{% end %}
+{% </library> %}
 
 The Hebrew doubles its verbs for emphasis: *akhol tokhel*, "you may freely eat,"
 of every other tree, but *mot tamut*, "you shall surely die," from this one. The
@@ -132,10 +134,10 @@ The framework takes the Genesis account as a compressed but accurate
 record of operational events at the [Eden](../eden/) installation, and
 reads its details concretely rather than allegorically.
 
-**The garden as laboratory, the tree as archive.** {% claim(type="framework", id="woh-claim-0018") %}Eden, on the corpus's
+**The garden as laboratory, the tree as archive.** {% <claim type="framework" id="woh-claim-0018"> %}Eden, on the corpus's
 reading, is the enclosed laboratory and habitation site of the Israel team of
 Elohim creators, where the first human lineage was synthesised, instructed, and
-observed.{% end %} The tree of knowledge is the body of scientific knowledge that team
+observed.{% </claim> %} The tree of knowledge is the body of scientific knowledge that team
 possessed — held, Vorilhon's account allows, in "books, data systems, direct
 neural records, some combination." The humans were given free use of the
 garden's general education; they were denied the scientific knowledge that would

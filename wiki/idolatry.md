@@ -85,7 +85,7 @@ agency: the object cannot speak, know, save, or explain its own manufacture.
 The critique develops inside the [Age of Aries](/timeline/age-of-aries/), where
 law, sanctuary, prophetic authority, and repeated covenant restoration organise
 the Israelite record. It coexists with the plural heavenly language documented
-in {% wiki(slug="plurality-of-gods") %}Plurality of Gods{% end %}. The image ban
+in {% <wiki slug="plurality-of-gods"> %}Plurality of Gods{% </wiki> %}. The image ban
 therefore does not automatically prove that every biblical author imagined an
 otherwise empty heaven.
 
@@ -114,7 +114,7 @@ beings as intercessors who bring them nearer to him (10:18; 29:61; 39:3, 38).
 The central Islamic category is **shirk**, associating partners with Allah.
 Images are condemned within a wider refusal of unauthorised daughters,
 intercessors, cult powers, and distributed worship. This is why the
-{% wiki(slug="hanafiyya") %}Hanafiyya{% end %} is described as turning away
+{% <wiki slug="hanafiyya"> %}Hanafiyya{% </wiki> %} is described as turning away
 from idolatry toward Abraham's unassociated worship. The [Age of
 Pisces](/timeline/age-of-pisces/) places that movement within the later
 prophetic sequence.
@@ -132,8 +132,8 @@ idols after **forgetting who had created them**. It later rejects both the
 singularisation of *Elohim* into an incomprehensible God and the treatment of
 crossed wood as though the cross were Christ.
 
-{% claim(type="speculative", id="woh-claim-0011") %}Wheel of Heaven therefore defines idolatry as a **collapse of memory and
-relation**{% end %}:
+{% <claim type="speculative" id="woh-claim-0011"> %}Wheel of Heaven therefore defines idolatry as a **collapse of memory and
+relation**{% </claim> %}:
 
 1. Living creators or their representatives interact with humanity.
 2. A name, sanctuary, tool, image, or rite preserves the contact.
@@ -144,7 +144,7 @@ relation**{% end %}:
 The framework accepts the prophetic diagnosis of misdirected service while
 changing the ontology behind it. The proper alternative is not one
 supernatural being in an empty universe, but remembered relation to the finite
-{% wiki(slug="elohim") %}Elohim{% end %}, commonly represented within a mission
+{% <wiki slug="elohim"> %}Elohim{% </wiki> %}, commonly represented within a mission
 by one Eloha or messenger.
 
 This interpretation does not mean every sacred object is an idol. A sign

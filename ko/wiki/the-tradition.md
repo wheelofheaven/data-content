@@ -26,24 +26,26 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "상디에게서 유래한 기초 개념: 비전적 가르침의 계보 안에서 수천 년에 걸쳐 전해진, 문화를 가로지르는 보존된 지식의 총체"
-principal_articulator = "장 상디(1910–1978), 전승을 자기 체계의 중심 해석적 뼈대로 표명한 프랑스 저자"
-principal_works = "*Les cahiers de cours de Moïse* (Julliard, 1963); *La Lune, clé de la Bible* (Julliard, 1968); *Les dieux nous sont nés* (Grasset, 1966); *Ces dieux qui firent le ciel et la terre* (Robert Laffont, 1969); *L'ère du Verseau* (Robert Laffont, 1970); *Nous autres, gens du Moyen Âge*"
-core_content = "대홍수 직후 시대의 엘로힘 접촉으로 거슬러 올라가는 보존된 지식(우주적, 천문학적, 종교적, 기술적)의 총체로, 여러 문화·종교 전통의 사제 및 교육 사슬 안에서 전해졌습니다"
-principal_transmission_lineages = "이집트 사제직, 히브리 예언 및 랍비 전통(카발라가 그 주요 비전적 흐름), 피타고라스·플라톤 계열의 그리스 철학자들, 헤르메스주의 전통(헤르메스 트리스메기스투스, 『헤르메스 문서』), 중세 그리스도교 학파들, 이후의 서구 비전 계보"
-distinguished_from = "일상적인 사회학적 의미의 전통(한 문화가 물려주는 관습), 영원주의의 '종교들의 초월적 일치'(다른 전제에 기초함), 대중적인 뉴에이지 '지혜 전통'(특정한 내용을 희석함)"
-sendy_central_position = "'중세주의자'(*médiéviste*)로서의 상디의 자기 규정 — 르네상스와 계몽주의 '인문주의자들'이 미신으로 일축한 중세 지적 전통의 편에 섭니다. 그 예견들(금속의 변성, 비행 기계, 달 여행, 다른 세계의 생명)은 이후 20세기 과학으로 확인된 반면, 인문주의자들의 일축은 반증되었다는 논거입니다"
-status_in_framework = "기초 개념. 코퍼스의 문화 간 통합을 위해 상디에게서 유래한 주요 뼈대"
-principal_corpus_treatment = "상디의 *L'ère du Verseau*(1970), 특히 *Le Sceau de Salomon et la Tradition de Platon*과 *Les Sources de la Tradition* 절. *Ces dieux qui firent le ciel et la terre*(1969). *Les cahiers de cours de Moïse*(1963). 코퍼스가 라엘 자료와 *Hamlet's Mill*의 세차 재구성을 통합하여 확장"
+rows = [
+    ["type", "상디에게서 유래한 기초 개념: 비전적 가르침의 계보 안에서 수천 년에 걸쳐 전해진, 문화를 가로지르는 보존된 지식의 총체"],
+    ["principal_articulator", "장 상디(1910–1978), 전승을 자기 체계의 중심 해석적 뼈대로 표명한 프랑스 저자"],
+    ["principal_works", "*Les cahiers de cours de Moïse* (Julliard, 1963); *La Lune, clé de la Bible* (Julliard, 1968); *Les dieux nous sont nés* (Grasset, 1966); *Ces dieux qui firent le ciel et la terre* (Robert Laffont, 1969); *L'ère du Verseau* (Robert Laffont, 1970); *Nous autres, gens du Moyen Âge*"],
+    ["core_content", "대홍수 직후 시대의 엘로힘 접촉으로 거슬러 올라가는 보존된 지식(우주적, 천문학적, 종교적, 기술적)의 총체로, 여러 문화·종교 전통의 사제 및 교육 사슬 안에서 전해졌습니다"],
+    ["principal_transmission_lineages", "이집트 사제직, 히브리 예언 및 랍비 전통(카발라가 그 주요 비전적 흐름), 피타고라스·플라톤 계열의 그리스 철학자들, 헤르메스주의 전통(헤르메스 트리스메기스투스, 『헤르메스 문서』), 중세 그리스도교 학파들, 이후의 서구 비전 계보"],
+    ["distinguished_from", "일상적인 사회학적 의미의 전통(한 문화가 물려주는 관습), 영원주의의 '종교들의 초월적 일치'(다른 전제에 기초함), 대중적인 뉴에이지 '지혜 전통'(특정한 내용을 희석함)"],
+    ["sendy_central_position", "'중세주의자'(*médiéviste*)로서의 상디의 자기 규정 — 르네상스와 계몽주의 '인문주의자들'이 미신으로 일축한 중세 지적 전통의 편에 섭니다. 그 예견들(금속의 변성, 비행 기계, 달 여행, 다른 세계의 생명)은 이후 20세기 과학으로 확인된 반면, 인문주의자들의 일축은 반증되었다는 논거입니다"],
+    ["status_in_framework", "기초 개념. 코퍼스의 문화 간 통합을 위해 상디에게서 유래한 주요 뼈대"],
+    ["principal_corpus_treatment", "상디의 *L'ère du Verseau*(1970), 특히 *Le Sceau de Salomon et la Tradition de Platon*과 *Les Sources de la Tradition* 절. *Ces dieux qui firent le ciel et la terre*(1969). *Les cahiers de cours de Moïse*(1963). 코퍼스가 라엘 자료와 *Hamlet's Mill*의 세차 재구성을 통합하여 확장"],
+]
 +++
 
 **The Tradition** (French *la Tradition*; Hebrew שַׁלְשֶׁלֶת הַקַּבָּלָה,
 *shalshelet ha-Kabbalah*, "chain of Tradition") is, in the Wheel of Heaven
-framework, {% claim(type="speculative", id="woh-claim-0046") %}the cross-cultural body of preserved knowledge — cosmic,
+framework, {% <claim type="speculative" id="woh-claim-0046"> %}the cross-cultural body of preserved knowledge — cosmic,
 astronomical, religious, and technical — handed down across millennia within a
 set of esoteric teaching lineages and, on the framework's reading, traceable to
 the instruction the [Elohim](../elohim/) gave humanity in the early post-flood
-ages.{% end %} The concept is principally the work of [Jean Sendy](/wiki/jean-sendy/)
+ages.{% </claim> %} The concept is principally the work of [Jean Sendy](/wiki/jean-sendy/)
 (1910–1978), the French author who argued across his books from 1963 to 1972
 that the ancient and medieval traditions of the West — Egyptian priestly, Hebrew
 prophetic, Greek philosophical, Hermetic, Christian-scholastic — preserve

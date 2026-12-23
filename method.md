@@ -18,7 +18,7 @@ cta_label = "Open the timeline"
 
 ## One hypothesis, read closely
 
-Wheel of Heaven is a single sustained reading of the ancient world's creation traditions, held together by one working hypothesis: {% claim(type="framework", id="woh-claim-0001") %}that the beings the Hebrew Bible calls [*Elohim*](/wiki/elohim/) — a noun plural in form that translation has long flattened into the singular "God" — were a small, technologically advanced human civilization from elsewhere, who came to Earth, prepared it, designed life here, and left a record of the work in the religious texts.{% end %}
+Wheel of Heaven is a single sustained reading of the ancient world's creation traditions, held together by one working hypothesis: {% <claim type="framework" id="woh-claim-0001"> %}that the beings the Hebrew Bible calls [*Elohim*](/wiki/elohim/) — a noun plural in form that translation has long flattened into the singular "God" — were a small, technologically advanced human civilization from elsewhere, who came to Earth, prepared it, designed life here, and left a record of the work in the religious texts.{% </claim> %}
 
 That sentence is the whole of what the project asks a reader to entertain. Everything else — the twelve ages, the comparative mythology, the philological detail, the [precessional](/wiki/precession/) chronology — is the working-out of that one hypothesis against the surviving evidence. The method is the discipline that keeps the working-out honest: how the reading is framed, what it reads from, and how it marks the difference between what a source says and what the project infers.
 
@@ -54,10 +54,10 @@ The framework premises, the claims labeled *framework*, are the canon's own; the
 
 The most concrete instrument of the method is the label on the individual statement. Key statements are underlined where they stand, with a small dot that opens a note, and each is labeled as one of four kinds:
 
-- {{ claim_badge(type="direct") }} — the claim is explicit in a primary source and uncontroversial in mainstream terms: a textual fact, an astronomical fact, a plain description of the project's own method.
-- {{ claim_badge(type="framework") }} — the claim is a foundational premise of the Wheel of Heaven reading, explicit in the Raëlian canon but not endorsed by mainstream scholarship. The Elohim hypothesis itself sits here.
-- {{ claim_badge(type="inferred") }} — the claim is a reasonable reading of a source, not literally stated but consistent with it.
-- {{ claim_badge(type="speculative") }} — the claim is interpretive synthesis that goes beyond what any single source states.
+- {{ <claim_badge type="direct" /> }} — the claim is explicit in a primary source and uncontroversial in mainstream terms: a textual fact, an astronomical fact, a plain description of the project's own method.
+- {{ <claim_badge type="framework" /> }} — the claim is a foundational premise of the Wheel of Heaven reading, explicit in the Raëlian canon but not endorsed by mainstream scholarship. The Elohim hypothesis itself sits here.
+- {{ <claim_badge type="inferred" /> }} — the claim is a reasonable reading of a source, not literally stated but consistent with it.
+- {{ <claim_badge type="speculative" /> }} — the claim is interpretive synthesis that goes beyond what any single source states.
 
 A label belongs to one statement, not to the page. Long pages contain claims of several kinds, so each is marked where it occurs, and the prose attributes it to the source, the scholarship, or the Wheel of Heaven reading as appropriate. Not every sentence is labeled, only those that carry the argument.
 

@@ -26,23 +26,25 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "סמל איקונוגרפי; הסמל העיקרי של התנועה הראלית ושל מסגרת Wheel of Heaven הרחבה"
-basic_form = "שני משולשים שווי צלעות שלובים היוצרים כוכב בן שישה קודקודים (מגן דוד), ובמרכזו סמל חקוק המייצג את הממד הזמני־המחזורי"
-original_central_element = "סווסטיקה (הצורה שמסר יהוה במגע של 13 בדצמבר 1973; עדיין בשימוש בסניפים האסייתיים של התנועה הראלית)"
-modified_central_element = "ספירלה בצורת גלקסיה (השינוי שאישרו האלוהים בעקבות הצעתו של ראל ב־1990; בשימוש בסניפים המערביים של התנועה הראלית מאז 1991)"
-spatial_dimension = "מגן דוד (שני משולשים שלובים המייצגים את העיקרון ההרמטי 'כמו למעלה כן למטה'; הממד המרחבי־הפרקטלי־הדומה־לעצמו של האינסוף)"
-temporal_dimension = "סווסטיקה או ספירלת גלקסיה (המייצגות את הזמן המחזורי־הנצחי; הממד הזמני של האינסוף)"
-source_status = "נמסר בידי יהוה לראל במגע של 13 בדצמבר 1973 בפּוּי־דה־לסולה; חקוק על כלי השיט של הברית ועל חליפתו של יהוה; יהוה זיהה אותו במפורש כמכיל 'את כל חוכמת העולם'"
-modification_date = "1990 (אישור השינוי); מ־8 בנובמבר 1991 ואילך (בשימוש מעשי בסניפים המערביים)"
-modification_rationale = "(1) הקלה על המשא ומתן על השגרירות בישראל שהחל ב־8 בנובמבר 1991; (2) כיבוד רגישויותיהם של קורבנות השואה והסיבוכים הרחבים שלאחר 1945 באירופה ובצפון אמריקה סביב הסווסטיקה"
-distinguished_from = "מגן דוד לבדו (עם ההיסטוריה שלו במסורת היהודית); צלב הקרס לבדו (עם היסטוריה דתית ארוכה שקדמה לנאצים); מסגרת האינסוף (שהסמל מייצג באופן איקונוגרפי); שאר הסמלים והסמלילים המוסדיים של התנועה"
-status_in_source_material = "מתועד; הקטעים העיקריים קובעים הן את צורת הסמל והן את המסגור של יהוה למשמעותו"
-principal_text = "*הספר המגלה את האמת* (1974), הפרק 'האנושות: מחלה של היקום' והתוכן 'שמירה על העם הנבחר'; *החייזרים לקחו אותי לכוכב שלהם* (1975), הסעיף 'לא אל ולא נשמה'; הקדמתו של אנתוני גריי ל־*Message from the Designers*, העוסקת בשינוי שאחרי 1990"
+rows = [
+    ["type", "סמל איקונוגרפי; הסמל העיקרי של התנועה הראלית ושל מסגרת Wheel of Heaven הרחבה"],
+    ["basic_form", "שני משולשים שווי צלעות שלובים היוצרים כוכב בן שישה קודקודים (מגן דוד), ובמרכזו סמל חקוק המייצג את הממד הזמני־המחזורי"],
+    ["original_central_element", "סווסטיקה (הצורה שמסר יהוה במגע של 13 בדצמבר 1973; עדיין בשימוש בסניפים האסייתיים של התנועה הראלית)"],
+    ["modified_central_element", "ספירלה בצורת גלקסיה (השינוי שאישרו האלוהים בעקבות הצעתו של ראל ב־1990; בשימוש בסניפים המערביים של התנועה הראלית מאז 1991)"],
+    ["spatial_dimension", "מגן דוד (שני משולשים שלובים המייצגים את העיקרון ההרמטי 'כמו למעלה כן למטה'; הממד המרחבי־הפרקטלי־הדומה־לעצמו של האינסוף)"],
+    ["temporal_dimension", "סווסטיקה או ספירלת גלקסיה (המייצגות את הזמן המחזורי־הנצחי; הממד הזמני של האינסוף)"],
+    ["source_status", "נמסר בידי יהוה לראל במגע של 13 בדצמבר 1973 בפּוּי־דה־לסולה; חקוק על כלי השיט של הברית ועל חליפתו של יהוה; יהוה זיהה אותו במפורש כמכיל 'את כל חוכמת העולם'"],
+    ["modification_date", "1990 (אישור השינוי); מ־8 בנובמבר 1991 ואילך (בשימוש מעשי בסניפים המערביים)"],
+    ["modification_rationale", "(1) הקלה על המשא ומתן על השגרירות בישראל שהחל ב־8 בנובמבר 1991; (2) כיבוד רגישויותיהם של קורבנות השואה והסיבוכים הרחבים שלאחר 1945 באירופה ובצפון אמריקה סביב הסווסטיקה"],
+    ["distinguished_from", "מגן דוד לבדו (עם ההיסטוריה שלו במסורת היהודית); צלב הקרס לבדו (עם היסטוריה דתית ארוכה שקדמה לנאצים); מסגרת האינסוף (שהסמל מייצג באופן איקונוגרפי); שאר הסמלים והסמלילים המוסדיים של התנועה"],
+    ["status_in_source_material", "מתועד; הקטעים העיקריים קובעים הן את צורת הסמל והן את המסגור של יהוה למשמעותו"],
+    ["principal_text", "*הספר המגלה את האמת* (1974), הפרק 'האנושות: מחלה של היקום' והתוכן 'שמירה על העם הנבחר'; *החייזרים לקחו אותי לכוכב שלהם* (1975), הסעיף 'לא אל ולא נשמה'; הקדמתו של אנתוני גריי ל־*Message from the Designers*, העוסקת בשינוי שאחרי 1990"],
+]
 +++
 
 The **Raëlian Symbol of Infinity** is the principal emblem of the Raëlian movement and the Wheel of Heaven framework: **two intertwined equilateral triangles forming a six-pointed star** (the Star of David) with a **central inscribed symbol** for the cyclic-temporal dimension. In the original form, delivered by Yahweh to Raël at the December 13, 1973 contact at Puy-de-Lassolas, that center is a **swastika**. A modified Western form, authorized by the Elohim at Raël's 1990 suggestion, replaces it with a **galaxy-shaped spiral** — a change made to ease the Israeli embassy negotiations initiated November 8, 1991 and to respect the sensitivities of Holocaust victims and the post-1945 European–North American complications around the swastika. The original form remains in use in Asian branches, where the swastika appears in nearly all Buddhist temples and carries no such complication.
 
-Yahweh assigns each element a meaning. {% claim(type="framework", id="woh-claim-0043") %}The **Star of David** encodes the **spatial dimension of infinity** through the Hermetic "as above, so below" principle — the same pattern of organization recurring, mirror-fashion, at every scale. The **swastika** (or, in the Western form, the **galaxy-spiral**) encodes the **temporal dimension** through the cyclic-eternal principle, in which the top becomes the bottom and the bottom the top.{% end %} The combined emblem distills the {% wiki(slug="mass-effect") %}Mass Effect{% end %}, Fractal Cosmology, and Infinity frameworks into one image, of which Yahweh says it "contains all the wisdom in the world."
+Yahweh assigns each element a meaning. {% <claim type="framework" id="woh-claim-0043"> %}The **Star of David** encodes the **spatial dimension of infinity** through the Hermetic "as above, so below" principle — the same pattern of organization recurring, mirror-fashion, at every scale. The **swastika** (or, in the Western form, the **galaxy-spiral**) encodes the **temporal dimension** through the cyclic-eternal principle, in which the top becomes the bottom and the bottom the top.{% </claim> %} The combined emblem distills the {% <wiki slug="mass-effect"> %}Mass Effect{% </wiki> %}, Fractal Cosmology, and Infinity frameworks into one image, of which Yahweh says it "contains all the wisdom in the world."
 
 The reading is source-grounded: the form and its meanings are stated explicitly across *The Book Which Tells the Truth* (1974) and *Extra-Terrestrials Took Me to Their Planet* (1975), with the 1990 modification documented in the *Message from the Designers* foreword by Anthony Grey. Where the corpus goes beyond the source — treating the emblem as the iconographic correlate of the wider Infinity architecture — it extends the given material rather than departing from it.
 

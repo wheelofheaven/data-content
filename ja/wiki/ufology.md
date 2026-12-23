@@ -26,16 +26,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "未確認飛行物体(UFO)と未確認航空現象(UAP)の報告、および地球上における人間以外の技術的存在という問題を研究する学際的な分野。主に主流科学の外で営まれている"
-disciplinary_origin = "ケネス・アーノルドの目撃(1947年6月24日、ワシントン州レーニア山)。1947年7月のロズウェルでの回収。米空軍のプロジェクト・サイン(1947〜1949年)、プロジェクト・グラッジ(1949〜1952年)、プロジェクト・ブルーブック(1952〜1969年)"
-principal_figures = "J・アレン・ハイネック(接近遭遇の分類。*The UFO Experience*、1972年)。ジャック・ヴァレ(*Passport to Magonia*、1969年。文化横断的な民間伝承の枠組み)。ドナルド・キーホー(初期の普及)。エドワード・ルッペルト(ブルーブックの責任者。「UFO」という語を造った)。ジョン・マック(ハーバード大学の精神科医。誘拐体験の研究)"
-principal_us_government_programs = "プロジェクト・サイン(1947〜1949年)。プロジェクト・グラッジ(1949〜1952年)。プロジェクト・ブルーブック(1952〜1969年)。AATIP(2007〜2012年)。UAPタスクフォース(2020年)。全領域異常解決局(AARO、2022年)"
-modern_uap_era = "2017年12月、AATIPについてのニューヨーク・タイムズの報道。2020年4月、国防総省によるFLIR1、Gimbal、GoFastの映像の公開。2021年6月、ODNIの評価。2023年7月、デイヴィッド・グラッシュが証言した議会公聴会。2023年9月、NASAのUAP報告書。2024年11月、続く公聴会"
-principal_civilian_organizations = "NICAP。APRO。CUFOS(1973年にハイネックが設立)。MUFON"
-principal_skeptics = "ドナルド・メンゼル。フィリップ・クラス。カール・セーガン。懐疑的調査委員会(CSICOP/CSI)"
-corpus_position = "ufology(UFO研究)を1973年のラエルの接触のより広い文脈として読み、多くのコンタクティー報告の一つとして取り組む。この枠組みは、UFO研究の未解決の問いからではなく、正典による接触の記述から出発する"
-distinguished_from = "宇宙生物学(地球外生命についての主流科学)。SETI(技術的信号の探索)。古代宇宙飛行士仮説(過去の歴史上の接触)。エクソポリティクス(政策の下位分野)"
-status_in_framework = "この枠組みの創始となる接触事例が位置する現代の分野。文書で確認される記録と地球外生命による解釈とは区別して扱われる"
+rows = [
+    ["type", "未確認飛行物体(UFO)と未確認航空現象(UAP)の報告、および地球上における人間以外の技術的存在という問題を研究する学際的な分野。主に主流科学の外で営まれている"],
+    ["disciplinary_origin", "ケネス・アーノルドの目撃(1947年6月24日、ワシントン州レーニア山)。1947年7月のロズウェルでの回収。米空軍のプロジェクト・サイン(1947〜1949年)、プロジェクト・グラッジ(1949〜1952年)、プロジェクト・ブルーブック(1952〜1969年)"],
+    ["principal_figures", "J・アレン・ハイネック(接近遭遇の分類。*The UFO Experience*、1972年)。ジャック・ヴァレ(*Passport to Magonia*、1969年。文化横断的な民間伝承の枠組み)。ドナルド・キーホー(初期の普及)。エドワード・ルッペルト(ブルーブックの責任者。「UFO」という語を造った)。ジョン・マック(ハーバード大学の精神科医。誘拐体験の研究)"],
+    ["principal_us_government_programs", "プロジェクト・サイン(1947〜1949年)。プロジェクト・グラッジ(1949〜1952年)。プロジェクト・ブルーブック(1952〜1969年)。AATIP(2007〜2012年)。UAPタスクフォース(2020年)。全領域異常解決局(AARO、2022年)"],
+    ["modern_uap_era", "2017年12月、AATIPについてのニューヨーク・タイムズの報道。2020年4月、国防総省によるFLIR1、Gimbal、GoFastの映像の公開。2021年6月、ODNIの評価。2023年7月、デイヴィッド・グラッシュが証言した議会公聴会。2023年9月、NASAのUAP報告書。2024年11月、続く公聴会"],
+    ["principal_civilian_organizations", "NICAP。APRO。CUFOS(1973年にハイネックが設立)。MUFON"],
+    ["principal_skeptics", "ドナルド・メンゼル。フィリップ・クラス。カール・セーガン。懐疑的調査委員会(CSICOP/CSI)"],
+    ["corpus_position", "ufology(UFO研究)を1973年のラエルの接触のより広い文脈として読み、多くのコンタクティー報告の一つとして取り組む。この枠組みは、UFO研究の未解決の問いからではなく、正典による接触の記述から出発する"],
+    ["distinguished_from", "宇宙生物学(地球外生命についての主流科学)。SETI(技術的信号の探索)。古代宇宙飛行士仮説(過去の歴史上の接触)。エクソポリティクス(政策の下位分野)"],
+    ["status_in_framework", "この枠組みの創始となる接触事例が位置する現代の分野。文書で確認される記録と地球外生命による解釈とは区別して扱われる"],
+]
 +++
 
 **Ufology** is the study of reports of **unidentified flying objects (UFOs)**
@@ -56,9 +58,9 @@ The Wheel of Heaven framework reads ufology as the broader context for its own
 founding case. Raëlism arose from a reported 1973 contact experienced by the
 French journalist Claude Vorilhon — later [Raël](../rael/) — and the
 [Elohim](../elohim/) of the canon are an advanced human civilization, not an
-unknown "alien" species. {% claim(type="inferred", id="woh-claim-0057") %}Read that way, ufology is the field within which that
+unknown "alien" species. {% <claim type="inferred" id="woh-claim-0057"> %}Read that way, ufology is the field within which that
 contact report sits: the framework engages the wider UFO/UAP record with
-interest, as consistent with its own account, without resting on it.{% end %}
+interest, as consistent with its own account, without resting on it.{% </claim> %}
 
 ## The field and its name
 

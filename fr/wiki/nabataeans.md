@@ -30,15 +30,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Peuple caravanier de commerce de l'Arabie du Nord antique ; bâtisseurs de Pétra ; transmetteurs de l'écriture passée de l'araméen à l'arabe"
-homeland = "Sud du Levant et nord-ouest de l'Arabie ; capitale à Pétra (Raqmū) ; centres secondaires à Hégra (Madāʾin Ṣāliḥ), Bosra, et ailleurs"
-flourished = "v. IVe siècle av. J.-C. – 106 apr. J.-C. (royaume indépendant) ; apogée sous Arétas IV (9 av. J.-C. – 40 apr. J.-C.) ; annexé par Rome comme Provincia Arabia en 106 apr. J.-C."
-spoken_language = "Une forme ancienne d'arabe (leur « langue maternelle »)"
-written_language = "Araméen cursif (l'écriture nabatéenne) et, plus tard, grec"
-script_legacy = "L'écriture araméenne nabatéenne est l'ancêtre direct de l'alphabet arabe moderne — admis par la recherche dominante, incontesté"
-linguistic_argument = "Durie (d'après al-Jallad) : l'arabe coranique descend de l'arabe nabatéen — l'article al-, le rasm et l'écriture pointent tous vers l'ancien royaume nabatéen"
-framework_reading = "Le médium humain de l'hypothèse de Pétra et de la restauration de la Hanafiyya ; un peuple arabophone écrivant en araméen, plaçant les racines linguistiques de l'islam dans le milieu araméo-abrahamique"
-distinguished_from = "Les Bédouins du Hedjaz (dont les philologues médiévaux cherchèrent à tort le dialecte comme source du Coran) ; les « Arabes » génériques ; les peuples ultérieurs à écriture arabe"
+rows = [
+    ["type", "Peuple caravanier de commerce de l'Arabie du Nord antique ; bâtisseurs de Pétra ; transmetteurs de l'écriture passée de l'araméen à l'arabe"],
+    ["homeland", "Sud du Levant et nord-ouest de l'Arabie ; capitale à Pétra (Raqmū) ; centres secondaires à Hégra (Madāʾin Ṣāliḥ), Bosra, et ailleurs"],
+    ["flourished", "v. IVe siècle av. J.-C. – 106 apr. J.-C. (royaume indépendant) ; apogée sous Arétas IV (9 av. J.-C. – 40 apr. J.-C.) ; annexé par Rome comme Provincia Arabia en 106 apr. J.-C."],
+    ["spoken_language", "Une forme ancienne d'arabe (leur « langue maternelle »)"],
+    ["written_language", "Araméen cursif (l'écriture nabatéenne) et, plus tard, grec"],
+    ["script_legacy", "L'écriture araméenne nabatéenne est l'ancêtre direct de l'alphabet arabe moderne — admis par la recherche dominante, incontesté"],
+    ["linguistic_argument", "Durie (d'après al-Jallad) : l'arabe coranique descend de l'arabe nabatéen — l'article al-, le rasm et l'écriture pointent tous vers l'ancien royaume nabatéen"],
+    ["framework_reading", "Le médium humain de l'hypothèse de Pétra et de la restauration de la Hanafiyya ; un peuple arabophone écrivant en araméen, plaçant les racines linguistiques de l'islam dans le milieu araméo-abrahamique"],
+    ["distinguished_from", "Les Bédouins du Hedjaz (dont les philologues médiévaux cherchèrent à tort le dialecte comme source du Coran) ; les « Arabes » génériques ; les peuples ultérieurs à écriture arabe"],
+]
 +++
 
 **Les Nabatéens** (araméen nabatéen <span class="arabic">נבטו</span> *Nabaṭu* ; grec <span class="arabic">Ναβαταῖοι</span> *Nabataîoi* ; arabe <span class="arabic">ٱلْأَنْبَاط</span> *al-Anbāṭ*) étaient un ancien peuple nord-arabique qui bâtit un riche royaume caravanier de commerce à travers le sud du Levant et le nord-ouest de l'Arabie, avec leur capitale taillée dans le roc à [Pétra](../petra/). Dans le cadre Wheel of Heaven, ils sont abordés avant tout comme le **médium humain et linguistique** par lequel passent l'hypothèse de Pétra et la restauration de la [Hanafiyya](../hanafiyya/) : un peuple arabophone dont la langue *écrite* était l'araméen, et dont l'écriture cursive araméenne devint l'alphabet dans lequel le Coran fut finalement consigné. Ce dernier fait — l'écriture nabatéenne comme ancêtre de l'écriture arabe — relève de la recherche dominante et est incontesté. Les conclusions que certains en tirent sur les origines de l'islam ne le sont pas, et l'entrée maintient les deux séparées.
@@ -71,7 +73,7 @@ L'argument répond à deux problèmes de longue date dans la recherche du dialec
 
 La résolution de Durie, sur les données d'al-Jallad, est que les deux problèmes se dissolvent si l'arabe coranique descend de l'**arabe nabatéen** plutôt que d'un dialecte bédouin hedjazien. Les Nabatéens parlaient l'arabe mais écrivaient en araméen, de sorte que leur *arabe* laissa peu d'inscriptions sous son propre nom — pourtant, là où l'article *al-* apparaît bien dans le registre préislamique, une part significative de ces inscriptions sont en écriture nabatéenne, et le *rasm* nabatéen (squelette consonantique) concorde fréquemment et de manière convaincante avec le Coran. Selon la formule d'al-Jallad, l'écriture araméenne des Nabatéens « projette une nette ombre arabe ».
 
-Durie lui-même signale une tension réelle que le corpus ne devrait pas masquer : le Coran 14:4 affirme que chaque messager fut envoyé « dans la langue de son peuple », et si la langue du Coran est de caractère nabatéen, il est, de l'aveu même de Durie, « difficile de voir comment cela aurait pu être La Mecque » dans le Hedjaz, dont le dialecte différait. La première solution proposée par Durie — que le vaste réseau commercial nabatéen aurait diffusé vers le sud un arabe véhiculaire — il finit par en douter. C'est précisément cette tension non résolue que Gibson résout en déplaçant la ville sainte du Coran vers le nord, à [Pétra](../petra/) — rendant l'argument linguistique et l'argument archéologique (qibla) mutuellement solidaires. {% claim(type="speculative", id="woh-claim-0024") %}Le corpus note qu'il s'agit là d'une *convergence de deux arguments contestés*, ce qui renforce l'hypothèse sans la trancher.{% end %}
+Durie lui-même signale une tension réelle que le corpus ne devrait pas masquer : le Coran 14:4 affirme que chaque messager fut envoyé « dans la langue de son peuple », et si la langue du Coran est de caractère nabatéen, il est, de l'aveu même de Durie, « difficile de voir comment cela aurait pu être La Mecque » dans le Hedjaz, dont le dialecte différait. La première solution proposée par Durie — que le vaste réseau commercial nabatéen aurait diffusé vers le sud un arabe véhiculaire — il finit par en douter. C'est précisément cette tension non résolue que Gibson résout en déplaçant la ville sainte du Coran vers le nord, à [Pétra](../petra/) — rendant l'argument linguistique et l'argument archéologique (qibla) mutuellement solidaires. {% <claim type="speculative" id="woh-claim-0024"> %}Le corpus note qu'il s'agit là d'une *convergence de deux arguments contestés*, ce qui renforce l'hypothèse sans la trancher.{% </claim> %}
 
 ### Luxenberg et la lecture syro-araméenne
 

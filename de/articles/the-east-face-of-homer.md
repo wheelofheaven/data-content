@@ -88,13 +88,13 @@ und Wissen bestimmen:
 > da er sein Leben wagte und die Heimkehr seiner Gefährten. (*Odyssee* 1,1–5)
 
 Das babylonische Epos — in seiner Standardfassung, Jahrhunderte vor Homer
-zusammengestellt{{ footnote(id="1") }} — beginnt mit einem ebensolchen Mann:
+zusammengestellt{{ <footnote id="1" /> }} — beginnt mit einem ebensolchen Mann:
 
 > [Von ihm, der] alles sah, [will ich] dem Lande [erzäh]len,
 > [von ihm, der] das [Ganz]e kannte, [will ich] seine ganze Geschichte [leh]ren. …
 > [Vollend]et war er an Weisheit, er, der das Ganze kan[nte];
 > er sah das [Ge]heime und öffnete, was verborgen war;
-> er brachte Kunde zurück aus der Zeit vor der Flut.{{ footnote(id="2") }}
+> er brachte Kunde zurück aus der Zeit vor der Flut.{{ <footnote id="2" /> }}
 
 Ein Weitgereister, der die Städte und den Sinn vieler sah; ein Weitgereister,
 der alles sah, öffnete, was verborgen war, und Wissen von jenseits einer
@@ -170,8 +170,8 @@ Der Schluss lautet: Wenn Homer bei Gilgamesch entlehnte, dann liegt Griechenland
 flussabwärts von Mesopotamien; und wenn der Quellgrund der abendländischen
 Literatur flussabwärts liegt, dann ist der Alte Orient der Ursprung der
 Zivilisation selbst — der biblische Schauplatz, das Land von
-{% wiki(slug="tower-of-babel") %}Babel{% end %} und
-{% wiki(slug="sodom-and-gomorrah") %}den Städten der Ebene{% end %}, hat den
+{% <wiki slug="tower-of-babel"> %}Babel{% </wiki> %} und
+{% <wiki slug="sodom-and-gomorrah"> %}den Städten der Ebene{% </wiki> %}, hat den
 Vorrang vor der klassischen Welt.
 
 Die Hälfte dieses Schlusses ist wahr, und nichts an ihm folgt aus der
@@ -185,8 +185,8 @@ bevor irgendeine griechische Literatur aufgeschrieben wurde. Die Archäologie ha
 diesen Vorrang Schicht für Schicht erwiesen, und niemand bestreitet ihn.
 
 Die literarische Entlehnung indes beweist etwas Kleineres und Genaueres:
-Kontakt und Prestige. {% claim(type="direct", id="woh-claim-0005") %}Archaische Griechen nahmen Stoff aus Kulturen auf, die
-sie als älter, reicher und gelehrter anerkannten als ihre eigene.{% end %} Die Entlehnung
+Kontakt und Prestige. {% <claim type="direct" id="woh-claim-0005"> %}Archaische Griechen nahmen Stoff aus Kulturen auf, die
+sie als älter, reicher und gelehrter anerkannten als ihre eigene.{% </claim> %} Die Entlehnung
 zeigt die Richtung der kulturellen Schwerkraft im achten Jahrhundert; sie zeigt
 für sich genommen nicht, wo die Zivilisation begann, ebenso wenig wie die
 Aufnahme arabischer Wissenschaft durch das mittelalterliche Europa Bagdad zum
@@ -210,22 +210,22 @@ Welt, und seine Dichter wussten es.
 Alles bis zu diesem Punkt ist etablierte Wissenschaft, mit ihren eigenen
 Zuversichtsgraden angegeben. Was folgt, ist die Lesart des Korpus, und ihr
 erkenntnistheoretischer Status ist `framework`: ausdrücklich im
-{% wiki(slug="raelism") %}raëlischen{% end %} Kanon, vom Korpus entwickelt und
-von keiner etablierten Disziplin gestützt.{{ footnote(id="3") }}
+{% <wiki slug="raelism"> %}raëlischen{% </wiki> %} Kanon, vom Korpus entwickelt und
+von keiner etablierten Disziplin gestützt.{{ <footnote id="3" /> }}
 
 Der Bericht des Kanons über Griechenland hat zwei Anker, Jahrhunderte
 voneinander entfernt gesetzt, und der Abstand zwischen ihnen ist das Argument.
 
 Der erste Anker ist aus dem Gegenstück vertraut.
-{% libref(book="the-book-which-tells-the-truth", chapter=5, verse=54) %}TBWTT 5:54{% end %}
+{% <libref book="the-book-which-tells-the-truth" chapter={5} verse={54}> %}TBWTT 5:54{% </libref> %}
 zählt die Regionen auf, in denen die Schöpfer — die
-{% wiki(slug="elohim") %}Elohim{% end %} — Stützpunkte unterhielten, und
+{% <wiki slug="elohim"> %}Elohim{% </wiki> %} — Stützpunkte unterhielten, und
 Griechenland wird neben den Anden und dem Himalaya genannt, mit einer angefügten
 Charakterisierung: ein Land, „wo auch die Mythologie große Zeugnisse enthält“.
 Nach der Darstellung des Kanons ist der griechische Mythos Zeugnis in demselben
 Sinn, in dem das biblische Korpus Zeugnis ist: eine menschliche Aufzeichnung
 derselben Schöpfer und derselben Ereignisse, durch die Überlieferung verwandelt.
-Der Eintrag {% wiki(slug="theomachy") %}Theomachie{% end %} und der
+Der Eintrag {% <wiki slug="theomachy"> %}Theomachie{% </wiki> %} und der
 Begleitartikel entfalten, woran diese Zeugnisse der Lesart nach erinnern; der
 Punkt hier ist, auf *wann* diese Schicht verweisen muss. Wovon die griechische
 Überlieferung auch zeugt, es war bereits in ihr eingebettet, als Hesiod die
@@ -236,19 +236,19 @@ Der zweite Anker gleicht dem ersten in nichts. In seiner Lesart des Buches
 Daniel berichtet der Kanon von einem einzelnen, datierten und unumwunden
 politischen Eingriff:
 
-{% library(book="the-book-which-tells-the-truth", chapter=3, verse=214) %}
+{% <library book="the-book-which-tells-the-truth" chapter={3} verse={214}> %}
 Wenn das jüdische Volk von den Persern und von den Griechen beherrscht wurde, so deshalb, weil die Schöpfer, um es für seinen Mangel an Glauben zu strafen, Männer von ihnen, «Engel», unter diese Völker setzten, um sie technische Fortschritte vollbringen zu lassen, die die großen Augenblicke ihrer Zivilisationen erklären.
-{% end %}
+{% </library> %}
 
 Die Stelle nennt sodann das Haupt der persischen Delegation: Michael, den Daniel
 genau dort beschreibt, wohin der Kanon weist —
 
-{% library(book="daniel", chapter=10, verse=13) %}
+{% <library book="daniel" chapter={10} verse={13}> %}
 Aber der Fürst des Königreichs Persien stand mir 21 Tage entgegen; und siehe, Michael, einer der ersten Fürsten, kam, um mir zu helfen, und ich trug daselbst den Sieg davon bei den Königen von Persien.
-{% end %}
+{% </library> %}
 
 — und Daniel 10,20 kündigt als Nächsten den „Fürsten von Griechenland“ an, und
-dort stehen die griechischen Emissäre des Kanons.{{ footnote(id="4") }} Die
+dort stehen die griechischen Emissäre des Kanons.{{ <footnote id="4" /> }} Die
 Vorsehung wird umgekehrt: Die Reiche, die Israel zermalmten, waren Rivalen,
 welche die Schöpfer zur Strafe *ausgerüstet* hatten. Die Emissäre sind
 Technologietransfer mit einem Delegationsleiter und einem Groll.
@@ -256,10 +256,10 @@ Technologietransfer mit einem Delegationsleiter und einem Groll.
 Nun trage man die beiden Anker auf einer Zeitleiste ein, denn die Chronologie
 leistet wirkliche Arbeit. Die persische Herrschaft über Judäa beginnt 539
 v. Chr.; die griechischen Königreiche übernehmen nach Alexander, im vierten
-Jahrhundert. {% claim(type="framework", id="woh-claim-0006") %}Die homerischen und hesiodeischen Gedichte kristallisierten im
+Jahrhundert. {% <claim type="framework" id="woh-claim-0006"> %}Die homerischen und hesiodeischen Gedichte kristallisierten im
 achten und siebten Jahrhundert — rund zweihundert Jahre, bevor der erste
 Emissär dieser Darstellung zufolge seinen Fuß unter die Griechen hätte setzen
-können.{% end %} Der Schluss ist einer, auf den sich das Korpus verpflichtet: **Die
+können.{% </claim> %} Der Schluss ist einer, auf den sich das Korpus verpflichtet: **Die
 Emissäre erklären nichts bei Homer.** Wer Griechenland in der klassischen Zeit
 auch belehrt haben mag — die *Odyssee* und die *Theogonie* waren bereits alt,
 als der Unterricht begann. Die belegte archaische Übertragung — die Dichter, die
@@ -275,10 +275,10 @@ eine Kontinuität. Griechenland erscheint im Kanon in der tiefen Schicht — als
 Region eines Stützpunkts, deren Mythologie Zeugnisse bewahrt — und erscheint
 erneut in der klassischen Schicht, als Empfängerin von Emissären in der Zeit der
 Reiche. Ein Wirken in zwei Momenten, Jahrhunderte auseinander, jedes Mal von
-anderer Art. {% claim(type="framework", id="woh-claim-0007") %}Das Korpus liest dies als den Mindestumriss einer fortdauernden
+anderer Art. {% <claim type="framework" id="woh-claim-0007"> %}Das Korpus liest dies als den Mindestumriss einer fortdauernden
 Tatsache: **Griechenland lag durchgehend innerhalb der elohimischen Sphäre** —
 desselben Wirkungsfeldes, dessen Schwerpunkt das biblische Korpus im Alten
-Orient verzeichnet, von Babel bis zu den Propheten.{% end %}
+Orient verzeichnet, von Babel bis zu den Propheten.{% </claim> %}
 
 So gelesen kommen das etablierte Bild und das kanonische Bild zur Deckung. Die
 Wissenschaft findet Griechenland kulturell in den Alten Orient eingebettet,
@@ -377,7 +377,7 @@ Aufzeichnungen weisen — nach Osten und nach unten.
 
 - [*Die Welt hinter der Odyssee*](/articles/the-world-behind-the-odyssey/) — die erste Hälfte dieses Paares: die mündliche Überlieferung, die Erinnerungen der Bronzezeit und die Theomachie-Lesarten, auf denen dieser Artikel aufbaut.
 - [*Der Regen über dem Helikon*](/articles/the-rain-over-helicon/) — die Methodenprüfung hinter beiden: wie M. L. West einen vergleichenden Fall über Hesiod, Homer, die Dichtkunst und die Kontaktwege hinweg abstuft und wo die belegte Übertragung endet und die Lesart des Rahmens beginnt.
-- Der Eintrag {% wiki(slug="theomachy") %}Theomachie{% end %} entfaltet das Muster der Götterschlacht über acht Überlieferungen hinweg.
+- Der Eintrag {% <wiki slug="theomachy"> %}Theomachie{% </wiki> %} entfaltet das Muster der Götterschlacht über acht Überlieferungen hinweg.
 - [*Anunnaki und die Elohim*](/articles/anunnaki-and-the-elohim/) führt die Übung an der tiefen Schicht für Mesopotamien selbst durch.
 - Die [Gilgamesch-Fluttafel](/library/gilgamesh-woh/) und die [Theogonie](/library/theogony-woh/) liegen in den eigenen Übersetzungen des Korpus vor.
 - Der Datensatz [Theomachie-Querverweise](/datasets/theomachy-crossrefs/) tabelliert die Familie des Kampfmythos, die dieses Artikelpaar durchquert.

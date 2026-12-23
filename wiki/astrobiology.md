@@ -26,15 +26,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Scientific field studying the origin, evolution, distribution, and future of life in the universe; the mainstream discipline the Wheel of Heaven framework reads through the lens of directed panspermia"
-discipline_founding = "*Exobiology* coined by Joshua Lederberg in 1960; NASA Exobiology Program established 1959–1960; *astrobiology* came into general use in the 1990s, formalised by the founding of the NASA Astrobiology Institute (1998)"
-principal_methodological_constraint = "Sendy's single-data-point problem (1970): biology has only terrestrial life as its one example, so any general laws drawn from it stay provisional until a second case is found or supplied"
-principal_research_methods = "Observational astronomy and atmospheric spectroscopy; laboratory simulation of planetary conditions and prebiotic chemistry; in-situ measurement (Mars rovers, the Europa Clipper); theoretical modelling; meteorite analysis; extremophile biology"
-principal_contemporary_programs = "Exoplanet detection (Kepler, TESS, JWST); Mars missions (Curiosity, Perseverance); Europa Clipper (launched 2024); SETI (Allen Telescope Array, Breakthrough Listen); origin-of-life research (RNA World, hydrothermal vents, metabolism-first)"
-principal_pre_modern_history = "Greek atomists (Anaxagoras, Democritus, Epicurus, Lucretius); medieval Islamic thought (al-Kindi, al-Biruni); the Renaissance plurality-of-worlds tradition (Nicholas of Cusa, Bruno, Kepler); early-modern writers (Fontenelle, Huygens); Flammarion in the nineteenth century"
-corpus_position = "Mainstream astrobiology engaged as legitimate science; the framework reads terrestrial life as the designed work of the Elohim — a concrete version of directed panspermia (Crick and Orgel, 1973) — while conceding the reading is not independently verified to scientific standards"
-distinguished_from = "SETI (the search for technosignals; one part of astrobiology); UFO/UAP studies (a distinct evidentiary register); the Ancient Astronaut Hypothesis (historical rather than contemporary evidence); xenobiology (designing non-Earth-like biochemistry)"
-status_in_framework = "The contemporary scientific discipline that engages the corpus's creation claim most directly; the field within which the framework locates its directed-panspermia reading"
+rows = [
+    ["type", "Scientific field studying the origin, evolution, distribution, and future of life in the universe; the mainstream discipline the Wheel of Heaven framework reads through the lens of directed panspermia"],
+    ["discipline_founding", "*Exobiology* coined by Joshua Lederberg in 1960; NASA Exobiology Program established 1959–1960; *astrobiology* came into general use in the 1990s, formalised by the founding of the NASA Astrobiology Institute (1998)"],
+    ["principal_methodological_constraint", "Sendy's single-data-point problem (1970): biology has only terrestrial life as its one example, so any general laws drawn from it stay provisional until a second case is found or supplied"],
+    ["principal_research_methods", "Observational astronomy and atmospheric spectroscopy; laboratory simulation of planetary conditions and prebiotic chemistry; in-situ measurement (Mars rovers, the Europa Clipper); theoretical modelling; meteorite analysis; extremophile biology"],
+    ["principal_contemporary_programs", "Exoplanet detection (Kepler, TESS, JWST); Mars missions (Curiosity, Perseverance); Europa Clipper (launched 2024); SETI (Allen Telescope Array, Breakthrough Listen); origin-of-life research (RNA World, hydrothermal vents, metabolism-first)"],
+    ["principal_pre_modern_history", "Greek atomists (Anaxagoras, Democritus, Epicurus, Lucretius); medieval Islamic thought (al-Kindi, al-Biruni); the Renaissance plurality-of-worlds tradition (Nicholas of Cusa, Bruno, Kepler); early-modern writers (Fontenelle, Huygens); Flammarion in the nineteenth century"],
+    ["corpus_position", "Mainstream astrobiology engaged as legitimate science; the framework reads terrestrial life as the designed work of the Elohim — a concrete version of directed panspermia (Crick and Orgel, 1973) — while conceding the reading is not independently verified to scientific standards"],
+    ["distinguished_from", "SETI (the search for technosignals; one part of astrobiology); UFO/UAP studies (a distinct evidentiary register); the Ancient Astronaut Hypothesis (historical rather than contemporary evidence); xenobiology (designing non-Earth-like biochemistry)"],
+    ["status_in_framework", "The contemporary scientific discipline that engages the corpus's creation claim most directly; the field within which the framework locates its directed-panspermia reading"],
+]
 +++
 
 **Astrobiology** is the scientific study of life in the universe — its origin,
@@ -160,8 +162,8 @@ mainstream astrobiology and the Wheel of Heaven reading reach for the same words
 
 ## The Wheel of Heaven reading
 
-{% claim(type="inferred", id="woh-claim-0067") %}The framework's account of terrestrial life is, in scientific vocabulary, a
-specific and detailed version of directed panspermia.{% end %}
+{% <claim type="inferred" id="woh-claim-0067"> %}The framework's account of terrestrial life is, in scientific vocabulary, a
+specific and detailed version of directed panspermia.{% </claim> %}
 
 On the reading developed from the [Raëlian](../raelism/) source material, life on
 Earth did not arise from unguided chemistry. It was **designed and synthesised**

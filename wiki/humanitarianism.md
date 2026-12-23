@@ -26,16 +26,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Raëlian socio-economic doctrine; the second of the seven New Commandments Yahweh delivered to Vorilhon during the December 1973 contact"
-principal_source = "*The Book Which Tells the Truth* (Vorilhon, 1974), Sixth Chapter (The New Commandments), the section titled Humanitarianism"
-core_articulation = "Abolition of outright property ownership in favour of forty-nine-year rental tenures; the end of inheritance beyond the family home; equality of opportunity at birth combined with merit-based reward across a single lifetime"
-scriptural_anchor = "Leviticus 25:8-23 (the Jubilee); the seven-times-seven sabbatical cycle producing the forty-ninth year of release; *'The land shall not be sold for ever: for the land is mine; for ye are strangers and sojourners with me'* (Leviticus 25:23)"
-position_within_seven_commandments = "Second New Commandment; the property-and-inheritance dimension, alongside Geniocracy (governance), World Government (coordination), Demilitarization (peace), Science as Religion (religious-cultural), Telepathic Cultivation (cognitive), and the Metaphysical Clarifications (doctrinal)"
-distinguished_from = "Capitalism (permits inheritance-based concentration of wealth); Communism (read by the source as failing for want of incentive); mainstream humanitarianism (the generic ethic of humanitarian aid, distinct from the capital-H Raëlian doctrine)"
-parallel_contemporary_articulations = "Georgism (Henry George); left-libertarianism (Steiner, Vallentyne); Freiwirtschaft (Silvio Gesell); property-owning democracy (Rawls, Anderson); distributism (Chesterton, Belloc); inheritance-reform scholarship (Piketty); Universal Basic Income; Zamenhof's Homaranismo (terminological parallel)"
-parallel_cross_cultural_traditions = "The Hebrew Jubilee (Leviticus 25); early Christian community-of-goods (Acts 2, 4); monastic common ownership (Benedictine, Franciscan); Islamic zakat and waqf; the Buddhist sangha; indigenous common-property traditions; the utopian communes and the Israeli kibbutz"
-status_in_framework = "Foundational Raëlian socio-economic doctrine; one of the seven New Commandments; a direction for the Aquarian age rather than an immediate reform"
-principal_corpus_treatment = "*The Book Which Tells the Truth* (Vorilhon, 1974), Sixth Chapter — the principal articulation; later contextualization within the wider New Commandments framework"
+rows = [
+    ["type", "Raëlian socio-economic doctrine; the second of the seven New Commandments Yahweh delivered to Vorilhon during the December 1973 contact"],
+    ["principal_source", "*The Book Which Tells the Truth* (Vorilhon, 1974), Sixth Chapter (The New Commandments), the section titled Humanitarianism"],
+    ["core_articulation", "Abolition of outright property ownership in favour of forty-nine-year rental tenures; the end of inheritance beyond the family home; equality of opportunity at birth combined with merit-based reward across a single lifetime"],
+    ["scriptural_anchor", "Leviticus 25:8-23 (the Jubilee); the seven-times-seven sabbatical cycle producing the forty-ninth year of release; *'The land shall not be sold for ever: for the land is mine; for ye are strangers and sojourners with me'* (Leviticus 25:23)"],
+    ["position_within_seven_commandments", "Second New Commandment; the property-and-inheritance dimension, alongside Geniocracy (governance), World Government (coordination), Demilitarization (peace), Science as Religion (religious-cultural), Telepathic Cultivation (cognitive), and the Metaphysical Clarifications (doctrinal)"],
+    ["distinguished_from", "Capitalism (permits inheritance-based concentration of wealth); Communism (read by the source as failing for want of incentive); mainstream humanitarianism (the generic ethic of humanitarian aid, distinct from the capital-H Raëlian doctrine)"],
+    ["parallel_contemporary_articulations", "Georgism (Henry George); left-libertarianism (Steiner, Vallentyne); Freiwirtschaft (Silvio Gesell); property-owning democracy (Rawls, Anderson); distributism (Chesterton, Belloc); inheritance-reform scholarship (Piketty); Universal Basic Income; Zamenhof's Homaranismo (terminological parallel)"],
+    ["parallel_cross_cultural_traditions", "The Hebrew Jubilee (Leviticus 25); early Christian community-of-goods (Acts 2, 4); monastic common ownership (Benedictine, Franciscan); Islamic zakat and waqf; the Buddhist sangha; indigenous common-property traditions; the utopian communes and the Israeli kibbutz"],
+    ["status_in_framework", "Foundational Raëlian socio-economic doctrine; one of the seven New Commandments; a direction for the Aquarian age rather than an immediate reform"],
+    ["principal_corpus_treatment", "*The Book Which Tells the Truth* (Vorilhon, 1974), Sixth Chapter — the principal articulation; later contextualization within the wider New Commandments framework"],
+]
 +++
 
 **Humanitarianism** is, in the Wheel of Heaven framework, the Raëlian doctrine
@@ -44,10 +46,10 @@ of property and inheritance — the second of the seven
 [Claude Vorilhon (Raël)](../rael/) during the December 1973 contact at the
 Puy-de-Lassolas crater and that Vorilhon recorded in
 [*The Book Which Tells the Truth*](../../library/the-book-which-tells-the-truth/)
-(1974). {% claim(type="framework", id="woh-claim-0049") %}Its proposal is stark: outright ownership is abolished in favour of
+(1974). {% <claim type="framework" id="woh-claim-0049"> %}Its proposal is stark: outright ownership is abolished in favour of
 forty-nine-year rental tenures, inheritance ends at the family home, and every
 person begins adult life on roughly equal financial footing, free thereafter to
-be rewarded for their own work rather than their parents'.{% end %} The forty-nine-year
+be rewarded for their own work rather than their parents'.{% </claim> %} The forty-nine-year
 term is not arbitrary — it is drawn directly from the Jubilee of Leviticus 25,
 whose cycle of seven sevens the source names as scriptural precedent.
 

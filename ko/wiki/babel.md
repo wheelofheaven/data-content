@@ -25,17 +25,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "대홍수 이후의 서사적 사건. 화해를 위한 시도로 읽히는 인간과 망명한 창조자들의 우주 계획, 그리고 그것을 끝낸 본국 평의회의 개입"
-chronology = "쌍둥이자리 시대 후기(코퍼스 연대기로 기원전 약 6,690년 이후). 대홍수와 노아 언약 이후, 소돔과 고모라 타격에 앞선 긴 황소자리 시대의 고요 이전"
-location = "시날 땅(성경) — 고대 수메르, 티그리스강과 유프라테스강 하류의 충적 평야. 주요 장소는 남부 메소포타미아의 바빌론–바벨 지역에 해당합니다"
-participants = "대홍수 이후의 에덴 계통 인류(원전의 '이스라엘 백성', 엘로힘의 아들들과 사람의 딸들의 결합을 통해 유대 민족이 된 집단), 망명한 루시퍼 파 창조자들, 본국의 영원자 평의회(개입한 측)"
-purpose_of_the_tower = "평화의 제물: 인간 대표단을 본국 행성에 보내 그들이 지적이고 평화로우며 감사할 줄 안다는 것을 보여 줌으로써 평의회 앞에서 인간 창조의 정당성을 변론하고 사면을 얻으려 한 동맹의 시도"
-technological_character = "성간 비행이 가능한 우주선(원전의 '거대한 로켓'). 코퍼스의 해석에서는 앞선 행성 간 우주선에 이은 2세대 우주선이며, 탑은 그 우주선 자체이거나 발사 시설입니다"
-council_intervention = "(1) 과학 엘리트를 대홍수 이후의 여러 대륙으로 흩음, (2) 연구 자료와 장비 파괴, (3) 하나의 언어를 서로 알아들을 수 없는 여러 언어로 분열시킴, (4) 우주 계획 종료"
-consequence = "망명한 루시퍼 파가 평화적 반대에서 공개적 반역으로 돌아섬. 소돔의 반역 이전까지 황소자리 시대 대부분에 걸친 긴 고요"
-distinguished_from = "대홍수(앞선 쌍둥이자리 시대의 타격), 소돔과 고모라 타격(이후 황소자리 시대의 타격 — 화해에 맞선 분산이 아니라 반역에 맞선 군사적 타격), 더 넓은 테오마키(바벨은 그 한 국면), 바벨을 반항으로 보는 통상적 해석(이 체계는 평화의 제물로 읽습니다)"
-status_in_source_material = "잘 기록됨. *진실을 말하는 책*의 '바벨탑' 절에 있는 야훼 구절이 이 체계의 핵심 내용을 직접 진술합니다"
-principal_text = "*진실을 말하는 책*(1974), '바벨탑' 절(주요 야훼 구절). 코퍼스의 쌍둥이자리 시대 자료에서 히브리어 주해, 엔메르카르 병행 사례, 더 넓은 서사 흐름의 맥락과 함께 전개됩니다"
+rows = [
+    ["type", "대홍수 이후의 서사적 사건. 화해를 위한 시도로 읽히는 인간과 망명한 창조자들의 우주 계획, 그리고 그것을 끝낸 본국 평의회의 개입"],
+    ["chronology", "쌍둥이자리 시대 후기(코퍼스 연대기로 기원전 약 6,690년 이후). 대홍수와 노아 언약 이후, 소돔과 고모라 타격에 앞선 긴 황소자리 시대의 고요 이전"],
+    ["location", "시날 땅(성경) — 고대 수메르, 티그리스강과 유프라테스강 하류의 충적 평야. 주요 장소는 남부 메소포타미아의 바빌론–바벨 지역에 해당합니다"],
+    ["participants", "대홍수 이후의 에덴 계통 인류(원전의 '이스라엘 백성', 엘로힘의 아들들과 사람의 딸들의 결합을 통해 유대 민족이 된 집단), 망명한 루시퍼 파 창조자들, 본국의 영원자 평의회(개입한 측)"],
+    ["purpose_of_the_tower", "평화의 제물: 인간 대표단을 본국 행성에 보내 그들이 지적이고 평화로우며 감사할 줄 안다는 것을 보여 줌으로써 평의회 앞에서 인간 창조의 정당성을 변론하고 사면을 얻으려 한 동맹의 시도"],
+    ["technological_character", "성간 비행이 가능한 우주선(원전의 '거대한 로켓'). 코퍼스의 해석에서는 앞선 행성 간 우주선에 이은 2세대 우주선이며, 탑은 그 우주선 자체이거나 발사 시설입니다"],
+    ["council_intervention", "(1) 과학 엘리트를 대홍수 이후의 여러 대륙으로 흩음, (2) 연구 자료와 장비 파괴, (3) 하나의 언어를 서로 알아들을 수 없는 여러 언어로 분열시킴, (4) 우주 계획 종료"],
+    ["consequence", "망명한 루시퍼 파가 평화적 반대에서 공개적 반역으로 돌아섬. 소돔의 반역 이전까지 황소자리 시대 대부분에 걸친 긴 고요"],
+    ["distinguished_from", "대홍수(앞선 쌍둥이자리 시대의 타격), 소돔과 고모라 타격(이후 황소자리 시대의 타격 — 화해에 맞선 분산이 아니라 반역에 맞선 군사적 타격), 더 넓은 테오마키(바벨은 그 한 국면), 바벨을 반항으로 보는 통상적 해석(이 체계는 평화의 제물로 읽습니다)"],
+    ["status_in_source_material", "잘 기록됨. *진실을 말하는 책*의 '바벨탑' 절에 있는 야훼 구절이 이 체계의 핵심 내용을 직접 진술합니다"],
+    ["principal_text", "*진실을 말하는 책*(1974), '바벨탑' 절(주요 야훼 구절). 코퍼스의 쌍둥이자리 시대 자료에서 히브리어 주해, 엔메르카르 병행 사례, 더 넓은 서사 흐름의 맥락과 함께 전개됩니다"],
+]
 +++
 
 **Babel** (Hebrew: בָּבֶל, *Bavel*) is the Tower of Babel episode of
@@ -82,9 +84,9 @@ component of the event. The corpus uses **Babel** for the whole episode and
 
 ## The Genesis 11 narrative
 
-{% library(book="genesis-woh", chapter=11, verse=1) %}
+{% <library book="genesis-woh" chapter={11} verse={1}> %}
 The whole land was of one lip and one set of words.
-{% end %}
+{% </library> %}
 
 The account is compact — nine verses closing the primeval history before the
 story narrows to Abraham. Its beats:
@@ -140,10 +142,10 @@ in his commentary, says that population became the Jewish people (LWTE-1:17–18
 
 **A peace offering, not defiance.** This is the framework's sharpest departure
 from the received reading. In Christian and Jewish tradition the Tower is
-hubris — humanity storming heaven, justly punished. {% claim(type="framework", id="woh-claim-0017") %}The canon reverses the
+hubris — humanity storming heaven, justly punished. {% <claim type="framework" id="woh-claim-0017"> %}The canon reverses the
 motive: the exiled creators wanted their people to fly to the home world "to
 obtain their pardon," to argue in person that the human creation was intelligent,
-peaceful and grateful and deserved to be allowed to live.{% end %} The rocket was a
+peaceful and grateful and deserved to be allowed to live.{% </claim> %} The rocket was a
 diplomatic mission, an attempt at reconciliation with the very Council that had
 ordered the Flood.
 

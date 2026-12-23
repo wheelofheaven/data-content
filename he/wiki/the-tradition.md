@@ -27,24 +27,26 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "מושג מסגרת יסודי שמקורו בסנדי: הגוף הבין־תרבותי של ידע משומר שנמסר לאורך אלפי שנים בשושלות הוראה אזוטריות"
-principal_articulator = "ז'אן סנדי (1910–1978), הסופר הצרפתי שספריו מנסחים את המסורת כפיגום הפרשני המרכזי של המסגרת שלו"
-principal_works = "*Les cahiers de cours de Moïse* (Julliard, 1963); *La Lune, clé de la Bible* (Julliard, 1968); *Les dieux nous sont nés* (Grasset, 1966); *Ces dieux qui firent le ciel et la terre* (Robert Laffont, 1969); *L'ère du Verseau* (Robert Laffont, 1970); *Nous autres, gens du Moyen Âge*"
-core_content = "גוף של ידע משומר (קוסמי, אסטרונומי, דתי, טכני) שניתן להתחקות אחריו עד למגע עם האלוהים בעידנים המוקדמים שלאחר המבול, ונמסר בשרשראות כוהניות והוראתיות במסורות תרבותיות־דתיות רבות"
-principal_transmission_lineages = "הכהונה המצרית; המסורת הנבואית והרבנית העברית (והקבלה כזרם האזוטרי העיקרי שלה); הפילוסופים היוונים הפיתגוראים־אפלטוניים; המסורת ההרמטית (הרמס טריסמגיסטוס, ה־Corpus Hermeticum); האסכולות הנוצריות של ימי הביניים; והשושלות האזוטריות המערביות המאוחרות"
-distinguished_from = "מסורת במובן הסוציולוגי הרגיל (המנהגים שתרבות מוסרת הלאה); 'האחדות הטרנסצנדנטית של הדתות' של הפרניאליזם (הנשענת על מחויבויות אחרות); ו'מסורת החוכמה' העממית של העידן החדש (המדללת את התוכן הספציפי)"
-sendy_central_position = "הזדהותו העצמית של סנדי כ'מדיאביסט' (*médiéviste*) — צידוד במסורת האינטלקטואלית של ימי הביניים שה'הומניסטים' של הרנסנס וההשכלה ביטלו כאמונה תפלה, בטענה שתחזיותיה (התמרת מתכות, מכונות מעופפות, מסע לירח, חיים בעולמות אחרים) אוששו מאז על ידי מדע המאה העשרים, ואילו הביטולים ההומניסטיים הופרכו"
-status_in_framework = "מושג יסוד; הפיגום העיקרי שמקורו בסנדי לשילוב הבין־תרבותי של הקורפוס"
-principal_corpus_treatment = "*L'ère du Verseau* של סנדי (1970), ובמיוחד הקטעים *Le Sceau de Salomon et la Tradition de Platon* ו־*Les Sources de la Tradition*; *Ces dieux qui firent le ciel et la terre* (1969); *Les cahiers de cours de Moïse* (1963); מורחב בשילוב הקורפוס של החומר הראליאני ושל השחזור הפרצסיוני של *Hamlet's Mill*"
+rows = [
+    ["type", "מושג מסגרת יסודי שמקורו בסנדי: הגוף הבין־תרבותי של ידע משומר שנמסר לאורך אלפי שנים בשושלות הוראה אזוטריות"],
+    ["principal_articulator", "ז'אן סנדי (1910–1978), הסופר הצרפתי שספריו מנסחים את המסורת כפיגום הפרשני המרכזי של המסגרת שלו"],
+    ["principal_works", "*Les cahiers de cours de Moïse* (Julliard, 1963); *La Lune, clé de la Bible* (Julliard, 1968); *Les dieux nous sont nés* (Grasset, 1966); *Ces dieux qui firent le ciel et la terre* (Robert Laffont, 1969); *L'ère du Verseau* (Robert Laffont, 1970); *Nous autres, gens du Moyen Âge*"],
+    ["core_content", "גוף של ידע משומר (קוסמי, אסטרונומי, דתי, טכני) שניתן להתחקות אחריו עד למגע עם האלוהים בעידנים המוקדמים שלאחר המבול, ונמסר בשרשראות כוהניות והוראתיות במסורות תרבותיות־דתיות רבות"],
+    ["principal_transmission_lineages", "הכהונה המצרית; המסורת הנבואית והרבנית העברית (והקבלה כזרם האזוטרי העיקרי שלה); הפילוסופים היוונים הפיתגוראים־אפלטוניים; המסורת ההרמטית (הרמס טריסמגיסטוס, ה־Corpus Hermeticum); האסכולות הנוצריות של ימי הביניים; והשושלות האזוטריות המערביות המאוחרות"],
+    ["distinguished_from", "מסורת במובן הסוציולוגי הרגיל (המנהגים שתרבות מוסרת הלאה); 'האחדות הטרנסצנדנטית של הדתות' של הפרניאליזם (הנשענת על מחויבויות אחרות); ו'מסורת החוכמה' העממית של העידן החדש (המדללת את התוכן הספציפי)"],
+    ["sendy_central_position", "הזדהותו העצמית של סנדי כ'מדיאביסט' (*médiéviste*) — צידוד במסורת האינטלקטואלית של ימי הביניים שה'הומניסטים' של הרנסנס וההשכלה ביטלו כאמונה תפלה, בטענה שתחזיותיה (התמרת מתכות, מכונות מעופפות, מסע לירח, חיים בעולמות אחרים) אוששו מאז על ידי מדע המאה העשרים, ואילו הביטולים ההומניסטיים הופרכו"],
+    ["status_in_framework", "מושג יסוד; הפיגום העיקרי שמקורו בסנדי לשילוב הבין־תרבותי של הקורפוס"],
+    ["principal_corpus_treatment", "*L'ère du Verseau* של סנדי (1970), ובמיוחד הקטעים *Le Sceau de Salomon et la Tradition de Platon* ו־*Les Sources de la Tradition*; *Ces dieux qui firent le ciel et la terre* (1969); *Les cahiers de cours de Moïse* (1963); מורחב בשילוב הקורפוס של החומר הראליאני ושל השחזור הפרצסיוני של *Hamlet's Mill*"],
+]
 +++
 
 **The Tradition** (French *la Tradition*; Hebrew שַׁלְשֶׁלֶת הַקַּבָּלָה,
 *shalshelet ha-Kabbalah*, "chain of Tradition") is, in the Wheel of Heaven
-framework, {% claim(type="speculative", id="woh-claim-0046") %}the cross-cultural body of preserved knowledge — cosmic,
+framework, {% <claim type="speculative" id="woh-claim-0046"> %}the cross-cultural body of preserved knowledge — cosmic,
 astronomical, religious, and technical — handed down across millennia within a
 set of esoteric teaching lineages and, on the framework's reading, traceable to
 the instruction the [Elohim](../elohim/) gave humanity in the early post-flood
-ages.{% end %} The concept is principally the work of [Jean Sendy](/wiki/jean-sendy/)
+ages.{% </claim> %} The concept is principally the work of [Jean Sendy](/wiki/jean-sendy/)
 (1910–1978), the French author who argued across his books from 1963 to 1972
 that the ancient and medieval traditions of the West — Egyptian priestly, Hebrew
 prophetic, Greek philosophical, Hermetic, Christian-scholastic — preserve

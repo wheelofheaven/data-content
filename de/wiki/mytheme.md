@@ -28,16 +28,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Technische Analyseeinheit in Claude Lévi-Strauss' strukturalanthropologischer Methode der Mythenforschung; zudem weiter gefasster populärer Begriff für wiederkehrende kulturübergreifende mythologische Motive"
-coined_by = "Claude Lévi-Strauss (1908–2009), französischer Strukturalanthropologe"
-principal_articulation = "Lévi-Strauss, ‚The Structural Study of Myth‘ (*Journal of American Folklore*, 1955), aufgenommen in *Strukturale Anthropologie* (1958); weiterentwickelt in den *Mythologiques* (4 Bde., 1964–1971)"
-linguistic_analogy = "Mythem : Mythos :: Phonem : Sprache; das Mythem ist die relationale Einheit, nicht der isolierte Inhalt"
-principal_methodology = "Variantenübergreifende Analyse: mehrere Varianten eines Mythos aus verschiedenen kulturellen Kontexten sammeln, die wiederkehrenden relationalen Elemente (Mytheme) bestimmen und sie in Spalten anordnen, um die zugrunde liegenden Strukturbeziehungen sichtbar zu machen (typischerweise binäre Oppositionen und ihre Vermittlungen)"
-canonical_example = "Der Ödipus-Mythos, in ‚The Structural Study of Myth‘ in vier Spalten analysiert: (1) überbewertete Verwandtschaftsbeziehungen; (2) unterbewertete Verwandtschaftsbeziehungen; (3) Verneinung des autochthonen Ursprungs des Menschen; (4) Fortbestehen des autochthonen Ursprungs des Menschen"
-broader_popular_usage = "Jedes wiederkehrende Erzählelement — Motiv, Figurentyp, Erzählmuster —, das in mehreren Kulturen auftritt; in diesem Gebrauch weitgehend gleichbedeutend mit ‚mythologisches Motiv‘"
-corpus_position = "Bezieht sich sowohl auf den strengen Sinn bei Lévi-Strauss als auch auf den weiteren populären Sinn; die methodische Verpflichtung des Korpus gilt der kulturübergreifenden Mustererkennung, nicht einer einzelnen methodischen Schule; der Begriff des Mythems ist ein Werkzeug unter mehreren innerhalb der umfassenderen Arbeit der Vergleichenden Mythologie"
-distinguished_from = "Motiv (der umfassendere Katalogisierungsbegriff bei Stith Thompson); Erzähltyp (der Begriff des Erzähltyps nach Aarne-Thompson-Uther); Archetyp (der jungianische Begriff psychologischer Muster); Erzählfunktion (der erzählstrukturelle Begriff nach Propp); Narrem (Eugene Dorfmans paralleler narratologischer Begriff)"
-status_in_framework = "Methodischer Fachbegriff innerhalb der umfassenderen Arbeit der Vergleichenden Mythologie; mit dem Eintrag [Vergleichende Mythologie](../comparative-mythology/) für die umfassendere disziplinäre Auseinandersetzung verknüpft"
+rows = [
+    ["type", "Technische Analyseeinheit in Claude Lévi-Strauss' strukturalanthropologischer Methode der Mythenforschung; zudem weiter gefasster populärer Begriff für wiederkehrende kulturübergreifende mythologische Motive"],
+    ["coined_by", "Claude Lévi-Strauss (1908–2009), französischer Strukturalanthropologe"],
+    ["principal_articulation", "Lévi-Strauss, ‚The Structural Study of Myth‘ (*Journal of American Folklore*, 1955), aufgenommen in *Strukturale Anthropologie* (1958); weiterentwickelt in den *Mythologiques* (4 Bde., 1964–1971)"],
+    ["linguistic_analogy", "Mythem : Mythos :: Phonem : Sprache; das Mythem ist die relationale Einheit, nicht der isolierte Inhalt"],
+    ["principal_methodology", "Variantenübergreifende Analyse: mehrere Varianten eines Mythos aus verschiedenen kulturellen Kontexten sammeln, die wiederkehrenden relationalen Elemente (Mytheme) bestimmen und sie in Spalten anordnen, um die zugrunde liegenden Strukturbeziehungen sichtbar zu machen (typischerweise binäre Oppositionen und ihre Vermittlungen)"],
+    ["canonical_example", "Der Ödipus-Mythos, in ‚The Structural Study of Myth‘ in vier Spalten analysiert: (1) überbewertete Verwandtschaftsbeziehungen; (2) unterbewertete Verwandtschaftsbeziehungen; (3) Verneinung des autochthonen Ursprungs des Menschen; (4) Fortbestehen des autochthonen Ursprungs des Menschen"],
+    ["broader_popular_usage", "Jedes wiederkehrende Erzählelement — Motiv, Figurentyp, Erzählmuster —, das in mehreren Kulturen auftritt; in diesem Gebrauch weitgehend gleichbedeutend mit ‚mythologisches Motiv‘"],
+    ["corpus_position", "Bezieht sich sowohl auf den strengen Sinn bei Lévi-Strauss als auch auf den weiteren populären Sinn; die methodische Verpflichtung des Korpus gilt der kulturübergreifenden Mustererkennung, nicht einer einzelnen methodischen Schule; der Begriff des Mythems ist ein Werkzeug unter mehreren innerhalb der umfassenderen Arbeit der Vergleichenden Mythologie"],
+    ["distinguished_from", "Motiv (der umfassendere Katalogisierungsbegriff bei Stith Thompson); Erzähltyp (der Begriff des Erzähltyps nach Aarne-Thompson-Uther); Archetyp (der jungianische Begriff psychologischer Muster); Erzählfunktion (der erzählstrukturelle Begriff nach Propp); Narrem (Eugene Dorfmans paralleler narratologischer Begriff)"],
+    ["status_in_framework", "Methodischer Fachbegriff innerhalb der umfassenderen Arbeit der Vergleichenden Mythologie; mit dem Eintrag [Vergleichende Mythologie](../comparative-mythology/) für die umfassendere disziplinäre Auseinandersetzung verknüpft"],
+]
 +++
 
 **Mytheme** is, in its strict technical sense, the principal analytical unit of **Claude Lévi-Strauss**'s structural-anthropological method for the study of myth. Lévi-Strauss articulated the concept principally in "The Structural Study of Myth" (*Journal of American Folklore*, 1955; subsequently incorporated as chapter eleven of *Structural Anthropology*, 1958) and developed it across the four-volume *Mythologiques* (1964-1971).

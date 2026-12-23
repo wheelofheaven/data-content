@@ -26,15 +26,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "מסורת פרשנית / קטגוריה מתודולוגית המציעה השפעה חוץ־ארצית על ההתפתחות האנושית הפרהיסטורית והעתיקה"
-principal_period = "ניסוח מודרני: שנות ה־50 של המאה ה־20 ועד היום; תקדימים רחבים במסורת האוקולטית של סוף המאה ה־19 ובעיסוק ספקולטיבי מוקדם יותר"
-core_proposition = "ישויות חוץ־ארציות ביקרו בכדור הארץ בעבר הפרהיסטורי או העתיק והשפיעו על ההתפתחות התרבותית, הדתית והטכנולוגית של האדם"
-candidate_evidence = "מונומנטים עתיקים חריגים; מוטיבים מיתולוגיים בין־תרבותיים של ישויות היורדות מן השמיים; ידע אסטרונומי מתוחכם טרום־מודרני; תוכן טקסטואלי־דתי של מפגשים שמימיים; דמיון מבני בין מיתולוגיות ברחבי העולם"
-principal_proponents = "אריך פון דניקן (מפיץ); זכריה סיטשין (מסגרת שומרית־אנונאקית); ז'אן סנדי (דמות ההשפעה העיקרית על הקורפוס); מאורו ביליינו (עיסוק טקסטואלי־פילולוגי בן זמננו); פול אנתוני וואליס; רוברט טמפל; רובר שארו; דייוויד האצ'ר צ'ילדרס; ג'ורג'ו צוקאלוס; לויד פאי; ואחרים"
-mainstream_status = "נדחית כפסאודו־מדע בידי הארכיאולוגיה המקובלת, חקר תולדות הדתות והמחקר הספקני; העיסוק האקדמי־ספקני העיקרי אצל פדר, קולוויטו ואחרים"
-corpus_positioning = "מסגרת Wheel of Heaven פועלת בתוך המסורת הרחבה אך נבדלת ממנה מתודולוגית: עיגון במקורות של וורילון במקום פרשנות ספקולטיבית; סינתזה של סנדי ווורילון; שילוב המסגרת הנקיפתית של Hamlet's Mill; מתודולוגיה ממושמעת של פלורליזם אפיסטמי"
-distinguished_from = "הארכיאולוגיה המקובלת וחקר תולדות הדתות (הרואים בהתפתחות התרבותית האנושית תהליך אוטונומי); מסורת המגע עם עב״מים במובן הצר (המתמקדת במגע בן זמננו ולא במגע קדום); מדע בדיוני (שהוא בדיוני במפורש); מסורות אוקולטיות ואזוטריות שונות (הפועלות במסגרות תיאורטיות אחרות)"
-status_in_framework = "המסורת הפרשנית הרחבה שבתוכה פועל הקורפוס; הקורפוס הוא בן מודע לעצמו של משפחה זו, הנבדל ממנה בשיטה ובתוכן; קטגוריית מפתח למיקום המסגרת בנוף האינטלקטואלי העכשווי"
+rows = [
+    ["type", "מסורת פרשנית / קטגוריה מתודולוגית המציעה השפעה חוץ־ארצית על ההתפתחות האנושית הפרהיסטורית והעתיקה"],
+    ["principal_period", "ניסוח מודרני: שנות ה־50 של המאה ה־20 ועד היום; תקדימים רחבים במסורת האוקולטית של סוף המאה ה־19 ובעיסוק ספקולטיבי מוקדם יותר"],
+    ["core_proposition", "ישויות חוץ־ארציות ביקרו בכדור הארץ בעבר הפרהיסטורי או העתיק והשפיעו על ההתפתחות התרבותית, הדתית והטכנולוגית של האדם"],
+    ["candidate_evidence", "מונומנטים עתיקים חריגים; מוטיבים מיתולוגיים בין־תרבותיים של ישויות היורדות מן השמיים; ידע אסטרונומי מתוחכם טרום־מודרני; תוכן טקסטואלי־דתי של מפגשים שמימיים; דמיון מבני בין מיתולוגיות ברחבי העולם"],
+    ["principal_proponents", "אריך פון דניקן (מפיץ); זכריה סיטשין (מסגרת שומרית־אנונאקית); ז'אן סנדי (דמות ההשפעה העיקרית על הקורפוס); מאורו ביליינו (עיסוק טקסטואלי־פילולוגי בן זמננו); פול אנתוני וואליס; רוברט טמפל; רובר שארו; דייוויד האצ'ר צ'ילדרס; ג'ורג'ו צוקאלוס; לויד פאי; ואחרים"],
+    ["mainstream_status", "נדחית כפסאודו־מדע בידי הארכיאולוגיה המקובלת, חקר תולדות הדתות והמחקר הספקני; העיסוק האקדמי־ספקני העיקרי אצל פדר, קולוויטו ואחרים"],
+    ["corpus_positioning", "מסגרת Wheel of Heaven פועלת בתוך המסורת הרחבה אך נבדלת ממנה מתודולוגית: עיגון במקורות של וורילון במקום פרשנות ספקולטיבית; סינתזה של סנדי ווורילון; שילוב המסגרת הנקיפתית של Hamlet's Mill; מתודולוגיה ממושמעת של פלורליזם אפיסטמי"],
+    ["distinguished_from", "הארכיאולוגיה המקובלת וחקר תולדות הדתות (הרואים בהתפתחות התרבותית האנושית תהליך אוטונומי); מסורת המגע עם עב״מים במובן הצר (המתמקדת במגע בן זמננו ולא במגע קדום); מדע בדיוני (שהוא בדיוני במפורש); מסורות אוקולטיות ואזוטריות שונות (הפועלות במסגרות תיאורטיות אחרות)"],
+    ["status_in_framework", "המסורת הפרשנית הרחבה שבתוכה פועל הקורפוס; הקורפוס הוא בן מודע לעצמו של משפחה זו, הנבדל ממנה בשיטה ובתוכן; קטגוריית מפתח למיקום המסגרת בנוף האינטלקטואלי העכשווי"],
+]
 +++
 
 **The ancient astronaut hypothesis** — also called the paleocontact hypothesis,
@@ -52,8 +54,8 @@ But where much of the field proceeds by speculative interpretation of ancient
 evidence, the corpus grounds its reading in the [Raëlian](../raelism/) canon — the
 contact account [Claude Vorilhon (Raël)](../rael/) reported in 1973 — and in the
 earlier, more disciplined work of [Jean Sendy](/wiki/jean-sendy/); and it is careful
-to distinguish its own position from the better-known reconstructions of {% wiki(slug="erich-von-daniken") %}Erich von
-Däniken{% end %} and {% wiki(slug="zecharia-sitchin") %}Zecharia Sitchin{% end %}. It should be said plainly at the outset that the
+to distinguish its own position from the better-known reconstructions of {% <wiki slug="erich-von-daniken"> %}Erich von
+Däniken{% </wiki> %} and {% <wiki slug="zecharia-sitchin"> %}Zecharia Sitchin{% </wiki> %}. It should be said plainly at the outset that the
 field as a whole is rejected by mainstream archaeology and the academic study of
 religion, which regard it as pseudoscience. The corpus shares many of those
 disciplines' specific objections while parting company on the underlying question
@@ -113,7 +115,7 @@ both matter disproportionately to Wheel of Heaven, for reasons given below.
 **Sitchin and the elaboration of the system.** Zecharia Sitchin's *The 12th
 Planet* (1976) and the twelve-volume *Earth Chronicles* that followed gave the
 field its most detailed single reconstruction: a planet "Nibiru" on a 3,600-year
-orbit, and the Sumerian {% wiki(slug="anunnaki") %}Anunnaki{% end %} as its inhabitants, who — on Sitchin's reading —
+orbit, and the Sumerian {% <wiki slug="anunnaki"> %}Anunnaki{% </wiki> %} as its inhabitants, who — on Sitchin's reading —
 engineered humanity as a labour force to mine gold. In the same year Robert
 Temple's *The Sirius Mystery* argued that the Dogon of Mali preserved knowledge of
 the companion star Sirius B that they could not have obtained unaided.
@@ -227,8 +229,8 @@ Heaven reading, the differences are worth stating directly. In the corpus:
 - the primary text is the Hebrew Bible, with the Sumerian material read as a
   parallel witness, where Sitchin gives the Sumerian sources priority.
 
-{% claim(type="framework", id="woh-claim-0001") %}On one point the corpus does stand with the field generally: it holds, as a canon
-claim, that the Sumerian Anunnaki and the biblical Elohim name the same creators.{% end %}
+{% <claim type="framework" id="woh-claim-0001"> %}On one point the corpus does stand with the field generally: it holds, as a canon
+claim, that the Sumerian Anunnaki and the biblical Elohim name the same creators.{% </claim> %}
 What it rejects is Sitchin's particular reconstruction of who those creators were
 and why they came. The disagreement is over interpretation, not over identity.
 

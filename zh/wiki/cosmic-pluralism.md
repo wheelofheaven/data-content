@@ -26,24 +26,26 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "认为宇宙中除地球之外还有许多世界（或许多*有居民的*世界）的哲学与科学学说"
-opposed_position = "亚里士多德的唯一世界宇宙论——认为只有一个世界（月下的地界加上月上的天球），别无其他"
-ancient_origin = "希腊原子论，由留基伯与德谟克利特提出（公元前 5 世纪）；由伊壁鸠鲁系统化（公元前 341–270 年）；经卢克莱修传入拉丁古代（*De Rerum Natura*，约公元前 50 年）"
-medieval_developments = "1277 年艾蒂安·唐皮耶的巴黎禁令为多世界论打开了哲学空间；让·布里丹（14 世纪）；尼科尔·奥雷姆（14 世纪）；库萨的尼古拉（*De Docta Ignorantia*，1440）"
-early_modern_milestones = "哥白尼（*De Revolutionibus*，1543）；布鲁诺（*De l'infinito universo e mondi*，1584；1600 年被处死）；开普勒；丰特奈尔（*Entretiens sur la pluralité des mondes*，1686）；惠更斯（*Cosmotheoros*，1698）；康德（*Allgemeine Naturgeschichte und Theorie des Himmels*，1755）"
-nineteenth_century = "休厄尔—布儒斯特之争（*Of the Plurality of Worlds*，1853；*More Worlds Than One*，1854）；帕西瓦尔·罗威尔与火星运河之争（19 世纪末至 20 世纪初）"
-twentieth_century = "德雷克方程（弗兰克·德雷克，1961）；自奥兹玛计划（1960）以来的 SETI；费米悖论（恩里科·费米，约 1950）"
-twenty_first_century = "首批系外行星发现于脉冲星 PSR B1257+12 周围（沃尔兹冈与弗雷尔，1992）；首颗主序星周围的系外行星飞马座 51b（马约尔与奎洛兹，1995；2019 年诺贝尔奖）；开普勒任务（2009–2018）；詹姆斯·韦伯太空望远镜的大气生物特征搜寻（2022 年起）；截至 2026 年已确认的系外行星超过 6,000 颗"
-framework_position = "是根基而非可选项：文集更广的论述必然要求宇宙多元论——耶洛因来自另一个世界，人类由外星智慧合成，而人类反过来也注定要在其他世界上创造新的人类"
-key_source_passage = "沃里隆（1974）：「自太初以来便是如此：人们在其他行星上创造与自己相似的人。循环不断延续。有的消亡，有的接替。我们是你们的创造者，而你们也将创造其他人类。」"
-key_biblical_cross_reference = "传道书 3:15——「现今的事早先就有了，将来的事早已也有了」"
+rows = [
+    ["type", "认为宇宙中除地球之外还有许多世界（或许多*有居民的*世界）的哲学与科学学说"],
+    ["opposed_position", "亚里士多德的唯一世界宇宙论——认为只有一个世界（月下的地界加上月上的天球），别无其他"],
+    ["ancient_origin", "希腊原子论，由留基伯与德谟克利特提出（公元前 5 世纪）；由伊壁鸠鲁系统化（公元前 341–270 年）；经卢克莱修传入拉丁古代（*De Rerum Natura*，约公元前 50 年）"],
+    ["medieval_developments", "1277 年艾蒂安·唐皮耶的巴黎禁令为多世界论打开了哲学空间；让·布里丹（14 世纪）；尼科尔·奥雷姆（14 世纪）；库萨的尼古拉（*De Docta Ignorantia*，1440）"],
+    ["early_modern_milestones", "哥白尼（*De Revolutionibus*，1543）；布鲁诺（*De l'infinito universo e mondi*，1584；1600 年被处死）；开普勒；丰特奈尔（*Entretiens sur la pluralité des mondes*，1686）；惠更斯（*Cosmotheoros*，1698）；康德（*Allgemeine Naturgeschichte und Theorie des Himmels*，1755）"],
+    ["nineteenth_century", "休厄尔—布儒斯特之争（*Of the Plurality of Worlds*，1853；*More Worlds Than One*，1854）；帕西瓦尔·罗威尔与火星运河之争（19 世纪末至 20 世纪初）"],
+    ["twentieth_century", "德雷克方程（弗兰克·德雷克，1961）；自奥兹玛计划（1960）以来的 SETI；费米悖论（恩里科·费米，约 1950）"],
+    ["twenty_first_century", "首批系外行星发现于脉冲星 PSR B1257+12 周围（沃尔兹冈与弗雷尔，1992）；首颗主序星周围的系外行星飞马座 51b（马约尔与奎洛兹，1995；2019 年诺贝尔奖）；开普勒任务（2009–2018）；詹姆斯·韦伯太空望远镜的大气生物特征搜寻（2022 年起）；截至 2026 年已确认的系外行星超过 6,000 颗"],
+    ["framework_position", "是根基而非可选项：文集更广的论述必然要求宇宙多元论——耶洛因来自另一个世界，人类由外星智慧合成，而人类反过来也注定要在其他世界上创造新的人类"],
+    ["key_source_passage", "沃里隆（1974）：「自太初以来便是如此：人们在其他行星上创造与自己相似的人。循环不断延续。有的消亡，有的接替。我们是你们的创造者，而你们也将创造其他人类。」"],
+    ["key_biblical_cross_reference", "传道书 3:15——「现今的事早先就有了，将来的事早已也有了」"],
+]
 +++
 
 **Cosmic pluralism** is the philosophical and scientific doctrine that the universe contains **many worlds beyond Earth** — and, in its stronger form, **many inhabited worlds**. The doctrine has developed across approximately 2,500 years of philosophical and scientific reflection and has stood, across most of that period, in opposition to the dominant Aristotelian unique-world cosmology that held there to be one world only. The 20th and 21st centuries have seen cosmic pluralism shift from contested philosophical speculation to an empirically grounded scientific position: the documented existence of more than **6,000 confirmed exoplanets** as of 2026, the increasing identification of potentially habitable worlds in the *habitable zones* of their host stars, the development of biosignature-detection technologies in space telescopes (JWST and successors), and the continuing programmes of the **Search for Extraterrestrial Intelligence (SETI)** have together moved the question of *whether* there are other worlds from open to settled, leaving open the question of whether the documented other worlds are *inhabited*.
 
 The doctrine should be distinguished from two related but distinct ideas with which it is sometimes conflated. The **quantum many-worlds interpretation** developed by Hugh Everett in 1957 concerns the metaphysics of quantum mechanical measurement and proposes that quantum branching produces multiple "worlds" in a logical-modal rather than cosmological-physical sense. The **multiverse cosmologies** of contemporary theoretical physics (eternal inflation, the string-theory landscape, mathematical-platonist multiverse proposals) concern the possible existence of disconnected or causally separated *universes* rather than additional inhabited worlds within our universe; the relationship between these contemporary multiverse cosmologies and classical cosmic pluralism is complex and lies outside the scope of this entry. The present entry treats cosmic pluralism in its classical sense: the doctrine of multiple worlds within the single physical universe, particularly with attention to the question of inhabitation.
 
-The Wheel of Heaven framework reads cosmic pluralism as **foundational rather than optional** to the corpus's broader account. The framework's central claims — that the Elohim came from another world, that humanity was synthesised by extraterrestrial intelligence approximately 13,000 years ago (c. 11,375 BCE), that humanity is in turn destined to create new humanities on other worlds — together require cosmic pluralism as a necessary metaphysical and physical commitment. The Raëlian source material's central passage on the topic, from Vorilhon's *Le Livre qui dit la vérité* (1974), formulates the position with particular clarity: "Since the beginning of time it has been so: people create other people like themselves on other planets. The cycle continues. Some die, others take over. We are your creators, and you will create other humanities." {% claim(type="inferred", id="woh-claim-0067") %}The framework's adopted reading goes beyond the empirical claim that other inhabited worlds *exist*: life *propagates* across the universe through advanced civilisations creating new life on other worlds, and terrestrial humanity is one instance of that pattern.{% end %}
+The Wheel of Heaven framework reads cosmic pluralism as **foundational rather than optional** to the corpus's broader account. The framework's central claims — that the Elohim came from another world, that humanity was synthesised by extraterrestrial intelligence approximately 13,000 years ago (c. 11,375 BCE), that humanity is in turn destined to create new humanities on other worlds — together require cosmic pluralism as a necessary metaphysical and physical commitment. The Raëlian source material's central passage on the topic, from Vorilhon's *Le Livre qui dit la vérité* (1974), formulates the position with particular clarity: "Since the beginning of time it has been so: people create other people like themselves on other planets. The cycle continues. Some die, others take over. We are your creators, and you will create other humanities." {% <claim type="inferred" id="woh-claim-0067"> %}The framework's adopted reading goes beyond the empirical claim that other inhabited worlds *exist*: life *propagates* across the universe through advanced civilisations creating new life on other worlds, and terrestrial humanity is one instance of that pattern.{% </claim> %}
 
 ## Etymology and conceptual scope
 

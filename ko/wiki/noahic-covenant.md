@@ -27,18 +27,20 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "대홍수 이후의 정치적·종교적 사건. 망명한 루시퍼 파 창조자들과 노아가 이끄는 생존 인류 사이의 동맹 창설"
-hebrew_term = "בְּרִית (brit, '언약, 동맹, 합의')"
-biblical_location = "창세기 8:20-9:17(주요 서사). 이후 이사야 24:5, 이사야 54:9, 예레미야 33:20-26, 호세아 6:7에서 언급"
-biblical_dating = "Cancer-Gemini boundary aftermath in corpus chronology (immediately following c. 6,690 BCE flood event); mainstream biblical chronology generally treats Genesis 9 as Priestly (P) source composition c. 6th century BCE"
-principal_source = "*The Book Which Tells the Truth*(보릴롱, 1974), 'The Truth' 장. *Message from the Designers*(2005)에서 통합. 쌍둥이자리 시대 장에서의 주요 코퍼스 논의"
-core_corpus_articulation = "망명한 루시퍼 파 창조자들과 노아가 이끄는 생존 인류 사이의 사적 약정. 동맹의 창설이며, 본국 평의회와는 구별됩니다. 평의회가 참여하지 않았다는 사실은 이후 바벨에서 평의회가 보인 놀라움에서 드러납니다"
-covenant_parties = "망명한 창조자들(루시퍼 파, 상위 당사자), 노아와 그 가족(에덴 계통의 생존자, 하위 당사자)"
-covenant_terms = "망명한 창조자들: 앞으로 있을 어떤 인류 파괴에도 가담하지 않음, 인간의 과학적 진보의 정당성 인정. 인간: 감사, 생산적 재건, 제물을 통한 의례적 인정"
-covenant_sign = "무지개(히브리어 קֶשֶׁת keshet, 무지개와 무기로서의 활이라는 이중 의미). 땅을 향해 쓰였던 활이 이제 내려놓은 무기의 표징으로 구름 속에 걸림"
-seven_noahide_laws = "후대 유대 랍비 전통의 표명(탈무드 산헤드린 56a-60a): 우상숭배, 신성모독, 살인, 성적 부도덕, 도둑질, 산 동물의 살을 먹는 것의 금지와, 법정을 세우라는 적극적 요구"
-distinguished_from = "본국 평의회(언약의 당사자가 아님), 이후의 성경 언약들(아브라함, 모세, 다윗, 새 언약 — 순차적 확장), 주류 그리스도교 언약 신학(언약을 창조자와 인간 사이의 사적 약정이 아니라 단일한 신적 당사자와의 합의로 봄)"
-status_in_framework = "대홍수 이후의 기초 사건. 이후 모든 동맹 활동을 구조화하는 연쇄를 연 최초의 언약"
+rows = [
+    ["type", "대홍수 이후의 정치적·종교적 사건. 망명한 루시퍼 파 창조자들과 노아가 이끄는 생존 인류 사이의 동맹 창설"],
+    ["hebrew_term", "בְּרִית (brit, '언약, 동맹, 합의')"],
+    ["biblical_location", "창세기 8:20-9:17(주요 서사). 이후 이사야 24:5, 이사야 54:9, 예레미야 33:20-26, 호세아 6:7에서 언급"],
+    ["biblical_dating", "Cancer-Gemini boundary aftermath in corpus chronology (immediately following c. 6,690 BCE flood event); mainstream biblical chronology generally treats Genesis 9 as Priestly (P) source composition c. 6th century BCE"],
+    ["principal_source", "*The Book Which Tells the Truth*(보릴롱, 1974), 'The Truth' 장. *Message from the Designers*(2005)에서 통합. 쌍둥이자리 시대 장에서의 주요 코퍼스 논의"],
+    ["core_corpus_articulation", "망명한 루시퍼 파 창조자들과 노아가 이끄는 생존 인류 사이의 사적 약정. 동맹의 창설이며, 본국 평의회와는 구별됩니다. 평의회가 참여하지 않았다는 사실은 이후 바벨에서 평의회가 보인 놀라움에서 드러납니다"],
+    ["covenant_parties", "망명한 창조자들(루시퍼 파, 상위 당사자), 노아와 그 가족(에덴 계통의 생존자, 하위 당사자)"],
+    ["covenant_terms", "망명한 창조자들: 앞으로 있을 어떤 인류 파괴에도 가담하지 않음, 인간의 과학적 진보의 정당성 인정. 인간: 감사, 생산적 재건, 제물을 통한 의례적 인정"],
+    ["covenant_sign", "무지개(히브리어 קֶשֶׁת keshet, 무지개와 무기로서의 활이라는 이중 의미). 땅을 향해 쓰였던 활이 이제 내려놓은 무기의 표징으로 구름 속에 걸림"],
+    ["seven_noahide_laws", "후대 유대 랍비 전통의 표명(탈무드 산헤드린 56a-60a): 우상숭배, 신성모독, 살인, 성적 부도덕, 도둑질, 산 동물의 살을 먹는 것의 금지와, 법정을 세우라는 적극적 요구"],
+    ["distinguished_from", "본국 평의회(언약의 당사자가 아님), 이후의 성경 언약들(아브라함, 모세, 다윗, 새 언약 — 순차적 확장), 주류 그리스도교 언약 신학(언약을 창조자와 인간 사이의 사적 약정이 아니라 단일한 신적 당사자와의 합의로 봄)"],
+    ["status_in_framework", "대홍수 이후의 기초 사건. 이후 모든 동맹 활동을 구조화하는 연쇄를 연 최초의 언약"],
+]
 +++
 
 **The Noahic Covenant** is the post-flood agreement recorded in Genesis
@@ -111,9 +113,9 @@ Council together. The creators who preserved Noah were the exiled Lucifer
 faction — the dissenting minority who had carried out the [Eden](../eden/)
 disclosure and been exiled for it, the same faction the serpent of Genesis 3
 stands for. They are not to be confused with [Satan](../satan/), who led the
-home-world abolitionists arguing that the human experiment should be ended; {% claim(type="framework", id="woh-claim-0010") %}the
+home-world abolitionists arguing that the human experiment should be ended; {% <claim type="framework" id="woh-claim-0010"> %}the
 flood was the abolitionist program carried out, and the ark was mounted against
-it.{% end %} Noah's family were the operational partners in that rescue, and the
+it.{% </claim> %} Noah's family were the operational partners in that rescue, and the
 covenant records their joint position now that the waters had gone down.
 
 The home-world Council is conspicuously absent from the scene. The text reports
@@ -125,9 +127,9 @@ the Council learns by observation, centuries on. The covenant, in short, is
 local — struck on the ground between the exiled creators and the survivors, not
 ratified from the home world.
 
-**The founding of the Alliance.** {% claim(type="speculative", id="woh-claim-0045") %}This is the moment [the Alliance](../the-alliance/)
+**The founding of the Alliance.** {% <claim type="speculative" id="woh-claim-0045"> %}This is the moment [the Alliance](../the-alliance/)
 comes into being: a cross-civilizational partnership with the exiled creators as
-senior partner and Noah's line as junior partner.{% end %} Its terms are mutual. The
+senior partner and Noah's line as junior partner.{% </claim> %} Its terms are mutual. The
 creators commit to take no part in any future destruction of humanity — a
 commitment that means something precisely because they have just refused to do
 so — and they acknowledge the legitimacy of human scientific progress,

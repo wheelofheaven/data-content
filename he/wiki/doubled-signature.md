@@ -28,19 +28,21 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "עיקרון הרמנויטי־פרשני לקריאת הסמליות של העידנים הנקיפתיים"
-basic_observation = "כל עידן נקיפתי מקודד את חתימתו האסטרונומית בצורה איקונוגרפית ודתית הן במזל הנוכחי שלו והן במזל שמנגד לו על ציר גלגל המזלות"
-mechanism = "האזכור הכפול והעודף מבטיח שהזהות האסטרונומית תשרוד את ההעברה התרבותית לאורך מאות שנים"
-zodiacal_opposition_axes = "טלה–מאזניים; שור–עקרב; תאומים–קשת; סרטן–גדי; אריה–דלי; בתולה–דגים"
-worked_cases = "דגים–בתולה (הנצרות); טלה–מאזניים (התקופה המוסאית); שור–עקרב (השחזור האברהמי); דלי–אריה (העידן הנוכחי)"
-principal_antecedent = "ג'ורג'ו דה סנטיאנה והרתה פון דכנד, *Hamlet's Mill: An Essay Investigating the Origins of Human Knowledge and its Transmission Through Myth* (בוסטון: Gambit, 1969)"
-distinguished_from = "מסגרת העידנים הנקיפתיים במובן הצר (המבנה את הכרונולוגיה הרחבה של הקורפוס); מסגרת התחרות הקוסמית (העוסקת באנושויות רבות); נקיפת השוויונות עצמה (התופעה האסטרונומית שביסוד)"
-status_in_source_material = "אינו מופיע בחומר המקור הראלי; עיקרון פרשני פנימי של הקורפוס השאוב מ־Hamlet's Mill ומוחל באופן שיטתי על מסגרת שנים־עשר העידנים של הקורפוס"
-principal_text = "Hamlet's Mill (סנטיאנה ופון דכנד, 1969); פרקים שונים בקורפוס של Wheel of Heaven המחילים את העיקרון"
-principal_framework_source = "ג'ורג'ו דה סנטיאנה והרתה פון דכנד, *Hamlet's Mill* (1969); ז'אן סנדי, *L'ère du Verseau* (1970)"
+rows = [
+    ["type", "עיקרון הרמנויטי־פרשני לקריאת הסמליות של העידנים הנקיפתיים"],
+    ["basic_observation", "כל עידן נקיפתי מקודד את חתימתו האסטרונומית בצורה איקונוגרפית ודתית הן במזל הנוכחי שלו והן במזל שמנגד לו על ציר גלגל המזלות"],
+    ["mechanism", "האזכור הכפול והעודף מבטיח שהזהות האסטרונומית תשרוד את ההעברה התרבותית לאורך מאות שנים"],
+    ["zodiacal_opposition_axes", "טלה–מאזניים; שור–עקרב; תאומים–קשת; סרטן–גדי; אריה–דלי; בתולה–דגים"],
+    ["worked_cases", "דגים–בתולה (הנצרות); טלה–מאזניים (התקופה המוסאית); שור–עקרב (השחזור האברהמי); דלי–אריה (העידן הנוכחי)"],
+    ["principal_antecedent", "ג'ורג'ו דה סנטיאנה והרתה פון דכנד, *Hamlet's Mill: An Essay Investigating the Origins of Human Knowledge and its Transmission Through Myth* (בוסטון: Gambit, 1969)"],
+    ["distinguished_from", "מסגרת העידנים הנקיפתיים במובן הצר (המבנה את הכרונולוגיה הרחבה של הקורפוס); מסגרת התחרות הקוסמית (העוסקת באנושויות רבות); נקיפת השוויונות עצמה (התופעה האסטרונומית שביסוד)"],
+    ["status_in_source_material", "אינו מופיע בחומר המקור הראלי; עיקרון פרשני פנימי של הקורפוס השאוב מ־Hamlet's Mill ומוחל באופן שיטתי על מסגרת שנים־עשר העידנים של הקורפוס"],
+    ["principal_text", "Hamlet's Mill (סנטיאנה ופון דכנד, 1969); פרקים שונים בקורפוס של Wheel of Heaven המחילים את העיקרון"],
+    ["principal_framework_source", "ג'ורג'ו דה סנטיאנה והרתה פון דכנד, *Hamlet's Mill* (1969); ז'אן סנדי, *L'ère du Verseau* (1970)"],
+]
 +++
 
-The **Doubled Signature** is a hermeneutic principle, drawn from Giorgio de Santillana and Hertha von Dechend's *Hamlet's Mill: An Essay Investigating the Origins of Human Knowledge and its Transmission Through Myth* (1969) and applied systematically by the Wheel of Heaven corpus, by which {% claim(type="speculative", id="woh-claim-0044") %}each precessional age encodes its astronomical signature in iconographic and religious form across two zodiacal signs: the current sign, which marks the constellation against which the vernal equinox rises, and its opposite across the zodiacal axis, which appears at the autumnal equinox and supplies the iconographic counterweight.{% end %} Encoding the signature in *two* symbolic complexes rather than one is the principle's operative feature: the redundancy lets the astronomical identity survive centuries of transmission during which the original meaning is lost, the first observers are forgotten, and later theological elaboration obscures the astronomical content.
+The **Doubled Signature** is a hermeneutic principle, drawn from Giorgio de Santillana and Hertha von Dechend's *Hamlet's Mill: An Essay Investigating the Origins of Human Knowledge and its Transmission Through Myth* (1969) and applied systematically by the Wheel of Heaven corpus, by which {% <claim type="speculative" id="woh-claim-0044"> %}each precessional age encodes its astronomical signature in iconographic and religious form across two zodiacal signs: the current sign, which marks the constellation against which the vernal equinox rises, and its opposite across the zodiacal axis, which appears at the autumnal equinox and supplies the iconographic counterweight.{% </claim> %} Encoding the signature in *two* symbolic complexes rather than one is the principle's operative feature: the redundancy lets the astronomical identity survive centuries of transmission during which the original meaning is lost, the first observers are forgotten, and later theological elaboration obscures the astronomical content.
 
 The corpus applies the principle across the twelve precessional ages of its chronology, developing four cases in detail. The **Pisces-Virgo signature** of the Christian era (fish-and-virgin) preserves the Piscean identity through the *ichthys*-bearing Christ paired with the Virgin Mary, whose virginity has been defended with exceptional theological insistence for two millennia — the mechanism, on this reading, by which the Virgo half was transmitted. The **Aries-Libra signature** of the Mosaic period (ram-and-balance) pairs the age's ram-iconography — Moses's horns, the shofar, the Passover lamb, the substitutionary ram of Isaac, the Egyptian Khnum, the Greek golden fleece — with the scales-of-justice imagery of the Mosaic legal-ethical tradition. The **Taurus-Scorpio signature** of the Abrahamic reconstruction (bull-and-scorpion) pairs the bull-cults of the age (Mesopotamian, Cretan, Egyptian, Indian) with the scorpion-iconography at the margins of the same traditions. The **Aquarius-Leo signature** of the present Aquarian age (water-bearer-and-lion) is being laid down now: water-imagery saturates information-age metaphor and Christian baptismal practice, while lion-imagery emerges through the Christian Lion-of-Judah motif, resurgent political-sovereignty imagery, and solar-illumination metaphor.
 

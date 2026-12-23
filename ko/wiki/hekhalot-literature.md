@@ -27,13 +27,15 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "고대 후기~중세 초기 유대교 신비주의 텍스트 코퍼스 (카발라 이전 시대)"
-literal_meaning = "히브리어 הֵיכָלוֹת(*hekhalot*)로, הֵיכָל(*hekhal*)의 복수형이며 '궁전' 또는 '전당'을 뜻함 — 상승의 일곱 천상 궁전"
-also_called = "메르카바(병거) 신비주의로, 에스겔의 보좌-환상에서 유래함 (*ma'aseh merkavah*, '병거의 작업')"
-principal_works = "*Hekhalot Rabbati* ('대(大) 궁전서'), *Hekhalot Zutarti* ('소(小) 궁전서'), *Ma'aseh Merkavah*, *Merkavah Rabbah*, *3 Enoch* (히브리어 에녹서); *Shi'ur Qomah*가 이 코퍼스 안에 포함되어 있음"
-practitioner = "*yored merkavah* ('병거로 내려가는 자')로, 찬가와 천사들의 이름, 그리고 인장(印章)으로 무장한 채 궁전들을 거쳐 상승한다"
-dating = "논쟁적: 대략 서기 3세기에서 8세기 사이에 작성·편집됨 (Scholem은 더 이른 시기를, Schäfer는 더 늦은 시기인 게오님 시대의 바빌로니아를 주장)"
-key_figure = "천사 Metatron — '임재(臨在)의 대공(大公)', 천상의 서기(書記), 그리고 (3 Enoch에서) 변모한 족장 에녹"
+rows = [
+    ["type", "고대 후기~중세 초기 유대교 신비주의 텍스트 코퍼스 (카발라 이전 시대)"],
+    ["literal_meaning", "히브리어 הֵיכָלוֹת(*hekhalot*)로, הֵיכָל(*hekhal*)의 복수형이며 '궁전' 또는 '전당'을 뜻함 — 상승의 일곱 천상 궁전"],
+    ["also_called", "메르카바(병거) 신비주의로, 에스겔의 보좌-환상에서 유래함 (*ma'aseh merkavah*, '병거의 작업')"],
+    ["principal_works", "*Hekhalot Rabbati* ('대(大) 궁전서'), *Hekhalot Zutarti* ('소(小) 궁전서'), *Ma'aseh Merkavah*, *Merkavah Rabbah*, *3 Enoch* (히브리어 에녹서); *Shi'ur Qomah*가 이 코퍼스 안에 포함되어 있음"],
+    ["practitioner", "*yored merkavah* ('병거로 내려가는 자')로, 찬가와 천사들의 이름, 그리고 인장(印章)으로 무장한 채 궁전들을 거쳐 상승한다"],
+    ["dating", "논쟁적: 대략 서기 3세기에서 8세기 사이에 작성·편집됨 (Scholem은 더 이른 시기를, Schäfer는 더 늦은 시기인 게오님 시대의 바빌로니아를 주장)"],
+    ["key_figure", "천사 Metatron — '임재(臨在)의 대공(大公)', 천상의 서기(書記), 그리고 (3 Enoch에서) 변모한 족장 에녹"],
+]
 +++
 
 The **Hekhalot literature** (Hebrew הֵיכָלוֹת, *hekhalot*, "palaces" or "halls") is the corpus of late-antique Jewish mystical writings that describes the ascent of the initiate through **seven concentric heavenly palaces** to the throne-room of God — the מֶרְכָּבָה (*merkavah*), the wheeled chariot-throne the prophet Ezekiel saw by the river Chebar. It is the **pre-Kabbalistic stratum** of Jewish mysticism: older than the [Zohar](../kabbalah/) and the classical [Kabbalah](../kabbalah/) by centuries, and the corpus within which the [**Shi'ur Qomah**](../shiur-qomah/) — the text behind the Raëlian canon's parasang figures — is transmitted.
@@ -66,7 +68,7 @@ The Hekhalot literature is the ancestor of the classical Kabbalah, though schola
 
 ## In the Wheel of Heaven framework
 
-The framework reads the Hekhalot / Merkavah tradition as a **late-antique preservation of structured-plurality content** — the throne surrounded by named angelic powers, the ascent to a governing celestial court — consonant with the corpus's broader [Plurality of Gods](../plurality-of-gods/) reading of the "divine" as an organized civilization of many beings rather than a monad. {% claim(type="inferred", id="woh-claim-0021") %}Its most concrete contribution is the [Shi'ur Qomah](../shiur-qomah/): embedded in this literature, quoted by it, and carried into print through the *Sefer Raziel ha-Mal'akh*, it supplies the two parasang measurements that [Yahweh](../yahweh/) attributes to "the Kabbalah" and that the framework reads as the [Elohim Home Planet](../elohim-home-planet/)'s astronomical distances.{% end %} Correctly locating that passage in the Hekhalot stratum — not in the *Zohar* — is what resolves the canon's apparent category error, since a passage from an esoteric Hebrew corpus genuinely did become a "book" one could procure.
+The framework reads the Hekhalot / Merkavah tradition as a **late-antique preservation of structured-plurality content** — the throne surrounded by named angelic powers, the ascent to a governing celestial court — consonant with the corpus's broader [Plurality of Gods](../plurality-of-gods/) reading of the "divine" as an organized civilization of many beings rather than a monad. {% <claim type="inferred" id="woh-claim-0021"> %}Its most concrete contribution is the [Shi'ur Qomah](../shiur-qomah/): embedded in this literature, quoted by it, and carried into print through the *Sefer Raziel ha-Mal'akh*, it supplies the two parasang measurements that [Yahweh](../yahweh/) attributes to "the Kabbalah" and that the framework reads as the [Elohim Home Planet](../elohim-home-planet/)'s astronomical distances.{% </claim> %} Correctly locating that passage in the Hekhalot stratum — not in the *Zohar* — is what resolves the canon's apparent category error, since a passage from an esoteric Hebrew corpus genuinely did become a "book" one could procure.
 
 The full argument is set out in the Explainer [**The Book Closest to the Truth**](/articles/the-book-closest-to-the-truth/), which reads the embedded text through the [*Shi'ur Qomah* — Wheel of Heaven Translation](/library/shiur-qomah-woh/).
 

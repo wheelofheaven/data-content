@@ -26,16 +26,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "研究不明飛行物（UFO）與不明空中現象（UAP）報告，以及地球上是否存在非人類技術的跨學科領域；大致在主流科學之外進行"
-disciplinary_origin = "Kenneth Arnold 的目擊事件，1947 年 6 月 24 日（華盛頓州雷尼爾山）；1947 年 7 月的羅斯威爾回收事件；美國空軍的信號計畫（Project Sign，1947–1949）、怨恨計畫（Project Grudge，1949–1952）與藍皮書計畫（Project Blue Book，1952–1969）"
-principal_figures = "J. Allen Hynek（近距離接觸分類；*The UFO Experience*，1972）；Jacques Vallée（*Passport to Magonia*，1969；跨文化民俗框架）；Donald Keyhoe（早期普及者）；Edward Ruppelt（藍皮書計畫主持人；創造「UFO」一詞）；John Mack（哈佛精神科醫師；綁架事件研究）"
-principal_us_government_programs = "信號計畫（Project Sign，1947–1949）；怨恨計畫（Project Grudge，1949–1952）；藍皮書計畫（Project Blue Book，1952–1969）；AATIP（2007–2012）；UAP 特別工作小組（2020）；全域異常解析辦公室（AARO，2022）"
-modern_uap_era = "2017 年 12 月《紐約時報》關於 AATIP 的報導；2020 年 4 月五角大廈發布 FLIR1、Gimbal 與 GoFast 影片；2021 年 6 月國家情報總監辦公室的評估；2023 年 7 月 David Grusch 出席的國會聽證會；2023 年 9 月 NASA UAP 報告；2024 年 11 月的後續聽證會"
-principal_civilian_organizations = "NICAP；APRO；CUFOS（1973 年由 Hynek 創立）；MUFON"
-principal_skeptics = "Donald Menzel；Philip Klass；Carl Sagan；懷疑論調查委員會（CSICOP／CSI）"
-corpus_position = "將 UFO 學解讀為 1973 年雷爾接觸事件的更廣泛背景，作為眾多接觸者報告之一加以探討；本框架以正典對接觸的記述為出發點，而非以 UFO 學的開放問題為出發點"
-distinguished_from = "天體生物學（研究地外生命的主流科學）；SETI（搜尋技術信號）；遠古外星人假說（歷史上的過往接觸）；外星政治學（政策子領域）"
-status_in_framework = "本框架的創始接觸案例所處的當代領域；有文獻記載的紀錄與外星人詮釋分開看待"
+rows = [
+    ["type", "研究不明飛行物（UFO）與不明空中現象（UAP）報告，以及地球上是否存在非人類技術的跨學科領域；大致在主流科學之外進行"],
+    ["disciplinary_origin", "Kenneth Arnold 的目擊事件，1947 年 6 月 24 日（華盛頓州雷尼爾山）；1947 年 7 月的羅斯威爾回收事件；美國空軍的信號計畫（Project Sign，1947–1949）、怨恨計畫（Project Grudge，1949–1952）與藍皮書計畫（Project Blue Book，1952–1969）"],
+    ["principal_figures", "J. Allen Hynek（近距離接觸分類；*The UFO Experience*，1972）；Jacques Vallée（*Passport to Magonia*，1969；跨文化民俗框架）；Donald Keyhoe（早期普及者）；Edward Ruppelt（藍皮書計畫主持人；創造「UFO」一詞）；John Mack（哈佛精神科醫師；綁架事件研究）"],
+    ["principal_us_government_programs", "信號計畫（Project Sign，1947–1949）；怨恨計畫（Project Grudge，1949–1952）；藍皮書計畫（Project Blue Book，1952–1969）；AATIP（2007–2012）；UAP 特別工作小組（2020）；全域異常解析辦公室（AARO，2022）"],
+    ["modern_uap_era", "2017 年 12 月《紐約時報》關於 AATIP 的報導；2020 年 4 月五角大廈發布 FLIR1、Gimbal 與 GoFast 影片；2021 年 6 月國家情報總監辦公室的評估；2023 年 7 月 David Grusch 出席的國會聽證會；2023 年 9 月 NASA UAP 報告；2024 年 11 月的後續聽證會"],
+    ["principal_civilian_organizations", "NICAP；APRO；CUFOS（1973 年由 Hynek 創立）；MUFON"],
+    ["principal_skeptics", "Donald Menzel；Philip Klass；Carl Sagan；懷疑論調查委員會（CSICOP／CSI）"],
+    ["corpus_position", "將 UFO 學解讀為 1973 年雷爾接觸事件的更廣泛背景，作為眾多接觸者報告之一加以探討；本框架以正典對接觸的記述為出發點，而非以 UFO 學的開放問題為出發點"],
+    ["distinguished_from", "天體生物學（研究地外生命的主流科學）；SETI（搜尋技術信號）；遠古外星人假說（歷史上的過往接觸）；外星政治學（政策子領域）"],
+    ["status_in_framework", "本框架的創始接觸案例所處的當代領域；有文獻記載的紀錄與外星人詮釋分開看待"],
+]
 +++
 
 **Ufology** is the study of reports of **unidentified flying objects (UFOs)**
@@ -56,9 +58,9 @@ The Wheel of Heaven framework reads ufology as the broader context for its own
 founding case. Raëlism arose from a reported 1973 contact experienced by the
 French journalist Claude Vorilhon — later [Raël](../rael/) — and the
 [Elohim](../elohim/) of the canon are an advanced human civilization, not an
-unknown "alien" species. {% claim(type="inferred", id="woh-claim-0057") %}Read that way, ufology is the field within which that
+unknown "alien" species. {% <claim type="inferred" id="woh-claim-0057"> %}Read that way, ufology is the field within which that
 contact report sits: the framework engages the wider UFO/UAP record with
-interest, as consistent with its own account, without resting on it.{% end %}
+interest, as consistent with its own account, without resting on it.{% </claim> %}
 
 ## The field and its name
 

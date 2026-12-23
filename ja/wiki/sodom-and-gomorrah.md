@@ -25,29 +25,31 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "物語上の出来事。牡牛座の時代後期に、低地の町々で組織された人間の復讐運動に対して評議会が行った攻撃"
-chronology = "牡牛座の時代の後期(アブラハムの年代学では慣例的に紀元前2,000–1,800年頃に置かれる)。バベルへの介入からおよそ2,500–3,000年後。アブラハムの生涯のあいだ"
-location = "低地の町々 ― ソドム(סְדֹם)、ゴモラ(עֲמֹרָה)、さらにアドマ、ツェボイム、ツォアルの町々 ― レバント南部のヨルダン渓谷下流。主要な場所は現在の死海盆地に相当する"
-participants_council_side = "遠隔観測によって状況を監視していた母星の永遠者の評議会。脅威を確かめるために送られた評議会の二人の斥候(創世記19:1の「二人の御使い」)。攻撃を実行した評議会の要員"
-participants_human_side = "ソドムとゴモラの住民 ― バベル後に離散した科学エリートの子孫であり、長い静穏のあいだに知識を再び集めていた。ロトとその近親者(アブラハムの甥。運動の一員ではなく、保存する価値があると判断された)"
-abraham_role = "証人であり執り成し手。マムレでの対話(創世記18章)は、正しい人々の数の閾値をめぐる彼の交渉を保存している。閾値が満たされなかったとき攻撃が承認され、彼の甥ロトは事前に救出された"
-purpose_of_the_rebellion = "組織された復讐:バベルとソドムのあいだの長い静穏のあいだに救い出され再び蓄積された科学知識を用いて、評議会の封じ込め政策を力ずくで覆そうとした、人間主導の計画"
-council_intervention = "(1)個人用の装備(原典の言う「携帯用原子兵器」)をもつ二人の斥候による偵察。(2)保存する価値のある少数の人々(ロトとその家族)の救出。(3)低地の町々への標的を定めた原子攻撃。(4)死海盆地の地質学的な変容"
-physical_signature = "死海盆地:海面下約430メートルにある高塩分の末端湖で、海水のおよそ10倍の塩分を含み、通常の水生生物は棲めない。塩化マグネシウムが優勢。異常な重金属の濃度。周囲の不毛な塩原"
-operational_consequence = "教育を受けた階層を失ったことによる、エデン系統の 「きわめて原始的な状態」への後退。バベル後の回復期からソドム後の逆戻りへの移行。蛇の象徴の肯定的なものから否定的なものへの反転。これが後の悪魔/ルシファー/蛇の混同を育んだ"
-distinguished_from = "バベルへの介入(反逆の鎮圧ではなく、より早い和平の申し出の離散)。大洪水(はるかに早い、惑星規模の攻撃)。より広いテオマキアの物語(ソドムはその牡牛座の時代後期の一局面)。従来の「ソドムの罪」の読解(この枠組みは性的逸脱ではなく政治的・軍事的な反逆として読む)"
-status_in_source_material = "記録されている。ヤハウェの主要な一節は *The Book Which Tells the Truth* の「Sodom and Gomorrah」の節にある"
-principal_text = "*The Book Which Tells the Truth*(1974年)、「Sodom and Gomorrah」の節(ヤハウェの主要な一節)。*timeline.epub*、牡牛座の時代の章、第VI節(「The Two Scouts, the Strike, and the Dead Sea」)と第VII節(「The Forgetting and the Transformation of the Serpent」)"
+rows = [
+    ["type", "物語上の出来事。牡牛座の時代後期に、低地の町々で組織された人間の復讐運動に対して評議会が行った攻撃"],
+    ["chronology", "牡牛座の時代の後期(アブラハムの年代学では慣例的に紀元前2,000–1,800年頃に置かれる)。バベルへの介入からおよそ2,500–3,000年後。アブラハムの生涯のあいだ"],
+    ["location", "低地の町々 ― ソドム(סְדֹם)、ゴモラ(עֲמֹרָה)、さらにアドマ、ツェボイム、ツォアルの町々 ― レバント南部のヨルダン渓谷下流。主要な場所は現在の死海盆地に相当する"],
+    ["participants_council_side", "遠隔観測によって状況を監視していた母星の永遠者の評議会。脅威を確かめるために送られた評議会の二人の斥候(創世記19:1の「二人の御使い」)。攻撃を実行した評議会の要員"],
+    ["participants_human_side", "ソドムとゴモラの住民 ― バベル後に離散した科学エリートの子孫であり、長い静穏のあいだに知識を再び集めていた。ロトとその近親者(アブラハムの甥。運動の一員ではなく、保存する価値があると判断された)"],
+    ["abraham_role", "証人であり執り成し手。マムレでの対話(創世記18章)は、正しい人々の数の閾値をめぐる彼の交渉を保存している。閾値が満たされなかったとき攻撃が承認され、彼の甥ロトは事前に救出された"],
+    ["purpose_of_the_rebellion", "組織された復讐:バベルとソドムのあいだの長い静穏のあいだに救い出され再び蓄積された科学知識を用いて、評議会の封じ込め政策を力ずくで覆そうとした、人間主導の計画"],
+    ["council_intervention", "(1)個人用の装備(原典の言う「携帯用原子兵器」)をもつ二人の斥候による偵察。(2)保存する価値のある少数の人々(ロトとその家族)の救出。(3)低地の町々への標的を定めた原子攻撃。(4)死海盆地の地質学的な変容"],
+    ["physical_signature", "死海盆地:海面下約430メートルにある高塩分の末端湖で、海水のおよそ10倍の塩分を含み、通常の水生生物は棲めない。塩化マグネシウムが優勢。異常な重金属の濃度。周囲の不毛な塩原"],
+    ["operational_consequence", "教育を受けた階層を失ったことによる、エデン系統の 「きわめて原始的な状態」への後退。バベル後の回復期からソドム後の逆戻りへの移行。蛇の象徴の肯定的なものから否定的なものへの反転。これが後の悪魔/ルシファー/蛇の混同を育んだ"],
+    ["distinguished_from", "バベルへの介入(反逆の鎮圧ではなく、より早い和平の申し出の離散)。大洪水(はるかに早い、惑星規模の攻撃)。より広いテオマキアの物語(ソドムはその牡牛座の時代後期の一局面)。従来の「ソドムの罪」の読解(この枠組みは性的逸脱ではなく政治的・軍事的な反逆として読む)"],
+    ["status_in_source_material", "記録されている。ヤハウェの主要な一節は *The Book Which Tells the Truth* の「Sodom and Gomorrah」の節にある"],
+    ["principal_text", "*The Book Which Tells the Truth*(1974年)、「Sodom and Gomorrah」の節(ヤハウェの主要な一節)。*timeline.epub*、牡牛座の時代の章、第VI節(「The Two Scouts, the Strike, and the Dead Sea」)と第VII節(「The Forgetting and the Transformation of the Serpent」)"],
+]
 +++
 
 **Sodom and Gomorrah** (Hebrew: סְדֹם וַעֲמֹרָה, *Sedom va-Amorah*) is the
 destruction of the Cities of the Plain recorded in [Genesis](../genesis/) 18–19.
-{% claim(type="framework", id="woh-claim-0062") %}In the Wheel of Heaven framework it is read as a targeted strike by the
+{% <claim type="framework" id="woh-claim-0062"> %}In the Wheel of Heaven framework it is read as a targeted strike by the
 home-world [Council of the Eternals](../council-of-the-eternals/) against an
 organized human vengeance movement: the descendants of the [Babel](../babel/)-era
 scientific elite, who had regathered forbidden knowledge at the Cities of the
 Plain and were preparing an expedition against the creators who had earlier tried
-to destroy them.{% end %} Structurally the event echoes the [Great Flood](../great-flood/)
+to destroy them.{% </claim> %} Structurally the event echoes the [Great Flood](../great-flood/)
 but on a tactical scale — a localized strike on a single rebel centre rather than
 a planetary reset — with [Abraham](../abraham/) interceding beforehand and his
 nephew Lot extracted before the blow fell. On this reading the "two angels" of

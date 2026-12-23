@@ -27,19 +27,21 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "假說性的物理宇宙論定律；闡述質量或尺度與時間體驗之關係的框架概念"
-basic_premise = "時間的主觀體驗隨質量與複雜性而縮放；較大的存在所體驗的每一個主觀瞬間，所涵蓋的絕對時間間隔遠長於較小存在之主觀瞬間所涵蓋者"
-formal_articulation = "每單位絕對時間的主觀時間間隔與質量或尺度成反比；等價地說，一個單位主觀時間間隔所涵蓋的絕對時間間隔與質量或尺度成正比"
-domain = "宇宙組織的所有尺度，從次原子尺度的存在，經過人類尺度，到行星尺度的存在（行星、地球），再到星系尺度及更遠"
-mathematical_status = "在本文集中尚未正式數學化；主要透過耶和華在源典中的陳述與本文集的詮釋闡發來表述"
-relationship_to_relativity = "不同的現象：廣義相對論的重力時間膨脹涉及物理時鐘的速率，而非主觀時間，並不支持質量效應"
-relationship_to_biology = "不同的量：異速生長標度律（代謝的克萊伯定律、壽命標度、心率標度）與時間知覺研究（Eagleman、Wittmann）測量的是其他事物，並不支持質量效應"
-distinguished_from = "狹義相對論的時間膨脹（以速度而非質量為基礎）；單獨的生物時間知覺（為子集而非完整框架）；一般的分形宇宙學（空間自相似維度，有別於時間縮放維度）；更廣的無限框架（為前提條件而非定律本身）"
-status_in_source_material = "部分；雷爾派源典在單一段落中有明確表述，本文集更廣的發展則透過與宇宙鏈框架、無限框架及多項主流科學研究的詮釋整合而大幅延伸"
-principal_text = "*外星人帶我到他們的行星*（沃里隆／雷爾，1975），〈既無神亦無靈魂〉；Wheel of Heaven 文集中應用此框架的多處段落"
+rows = [
+    ["type", "假說性的物理宇宙論定律；闡述質量或尺度與時間體驗之關係的框架概念"],
+    ["basic_premise", "時間的主觀體驗隨質量與複雜性而縮放；較大的存在所體驗的每一個主觀瞬間，所涵蓋的絕對時間間隔遠長於較小存在之主觀瞬間所涵蓋者"],
+    ["formal_articulation", "每單位絕對時間的主觀時間間隔與質量或尺度成反比；等價地說，一個單位主觀時間間隔所涵蓋的絕對時間間隔與質量或尺度成正比"],
+    ["domain", "宇宙組織的所有尺度，從次原子尺度的存在，經過人類尺度，到行星尺度的存在（行星、地球），再到星系尺度及更遠"],
+    ["mathematical_status", "在本文集中尚未正式數學化；主要透過耶和華在源典中的陳述與本文集的詮釋闡發來表述"],
+    ["relationship_to_relativity", "不同的現象：廣義相對論的重力時間膨脹涉及物理時鐘的速率，而非主觀時間，並不支持質量效應"],
+    ["relationship_to_biology", "不同的量：異速生長標度律（代謝的克萊伯定律、壽命標度、心率標度）與時間知覺研究（Eagleman、Wittmann）測量的是其他事物，並不支持質量效應"],
+    ["distinguished_from", "狹義相對論的時間膨脹（以速度而非質量為基礎）；單獨的生物時間知覺（為子集而非完整框架）；一般的分形宇宙學（空間自相似維度，有別於時間縮放維度）；更廣的無限框架（為前提條件而非定律本身）"],
+    ["status_in_source_material", "部分；雷爾派源典在單一段落中有明確表述，本文集更廣的發展則透過與宇宙鏈框架、無限框架及多項主流科學研究的詮釋整合而大幅延伸"],
+    ["principal_text", "*外星人帶我到他們的行星*（沃里隆／雷爾，1975），〈既無神亦無靈魂〉；Wheel of Heaven 文集中應用此框架的多處段落"],
+]
 +++
 
-The **Mass Effect**, also called the **Law of Masstime**, is the framework concept developed in the Wheel of Heaven corpus to articulate the relationship between mass-or-scale and the experience of time across the infinite hierarchy of cosmological scales. {% claim(type="speculative", id="woh-claim-0051") %}The framework holds that the subjective experience of time scales with mass and complexity: **a larger and more massive being experiences each subjective moment as encompassing a substantially longer interval of absolute time than a smaller being's subjective moment encompasses**.{% end %} Equivalently, smaller beings experience proportionally more subjective time per unit absolute time than larger beings — a eukaryotic cell, an ant, a human, an elephant, the Earth itself, and the gigantic being of whom the sun is an atom each operate within their own characteristic subjective-time scale, with the scale ratios reflecting the mass-or-complexity ratios across the broader cosmological hierarchy. The law's principal source-material warrant is the Yahweh-delivered passage in *Extra-Terrestrials Took Me to Their Planet* (1975), which establishes the framework in the broader cosmological context and connects it explicitly to the Infinity framework and the Cosmic Chain framework.
+The **Mass Effect**, also called the **Law of Masstime**, is the framework concept developed in the Wheel of Heaven corpus to articulate the relationship between mass-or-scale and the experience of time across the infinite hierarchy of cosmological scales. {% <claim type="speculative" id="woh-claim-0051"> %}The framework holds that the subjective experience of time scales with mass and complexity: **a larger and more massive being experiences each subjective moment as encompassing a substantially longer interval of absolute time than a smaller being's subjective moment encompasses**.{% </claim> %} Equivalently, smaller beings experience proportionally more subjective time per unit absolute time than larger beings — a eukaryotic cell, an ant, a human, an elephant, the Earth itself, and the gigantic being of whom the sun is an atom each operate within their own characteristic subjective-time scale, with the scale ratios reflecting the mass-or-complexity ratios across the broader cosmological hierarchy. The law's principal source-material warrant is the Yahweh-delivered passage in *Extra-Terrestrials Took Me to Their Planet* (1975), which establishes the framework in the broader cosmological context and connects it explicitly to the Infinity framework and the Cosmic Chain framework.
 
 The framework's specific content can be articulated in two equivalent formulations. The first formulation, focusing on subjective time per unit absolute time: the subjective time interval that a being experiences per unit of absolute time is inversely proportional to the being's mass-or-scale, with smaller beings experiencing more subjective time per unit absolute time and larger beings experiencing less. The second formulation, focusing on the absolute time encompassed within a unit of subjective time: the absolute time interval that one of a being's subjective moments encompasses is positively proportional to the being's mass-or-scale, with larger beings' subjective moments encompassing substantially more absolute time than smaller beings' subjective moments encompass. The two formulations are mathematically equivalent — they are alternative ways of articulating the same underlying scaling relationship — but they emphasize different aspects of the framework's content. The Yahweh passage uses the second formulation explicitly: *"when a millennium has gone by for you, the gigantic being of whom the sun is an atom has only had the time to take one step."* The corpus's broader engagement uses both formulations across various contexts.
 

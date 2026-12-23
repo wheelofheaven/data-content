@@ -26,13 +26,15 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "고대 우주인 해석 전통 안에서 히브리어 성경을 정합적으로 문자적으로 읽기 위한 전제 조건을 명시하는 방법론적 틀"
-developer = "장 상디(1910–1978), *Les cahiers de cours de Moïse*(1963), *Ces dieux qui firent le ciel et la terre*(1969), *L'Ère du Verseau*(1970) 및 고대 우주인·대안 역사 전통의 여러 저작을 쓴 프랑스 작가"
-principal_source = "*L'Ère du Verseau*(Robert Laffont, 1970), 제18장, 'Pour que le texte biblique apparaisse avec le relief et la cohérence d'un hologramme...'로 시작하는 절"
-the_five_conditions = "(1) 성경에 대한 친숙함; (2) 현대 물리학의 틀 안에서 우주 비행학에 대한 친숙함; (3) 생물학, 선사학, 역사, 진화에 대한 기초적이지만 명확하고 최신의 지식; (4) 설명할 수 없는 것으로 설명하기를 거부함(초자연의 배척); (5) 인간의 이성으로 이해할 수 있는 우주를 받아들임"
-relationship_to_biglino_method = "짝을 이루는 상보적 방법론: 상디는 독자가 충족해야 할 전제 조건을 명시하고, 비글리노는 세 단계의 작업 절차(원문에 익숙해짐; 전통적 해석을 제쳐 둠; 문자적으로 읽음)를 명시함. 상디는 독자가 갖추어야 할 것을, 비글리노는 독자가 해야 할 것을 제공함."
-distinguished_from = "주류 역사비평 방법(그 나름의 전제 조건 — 문헌학적 역량, 장르 인식, 고대 근동 비교 연구 — 이 있음); 고백적 신학 주석(신앙과 물려받은 신학적 틀을 전제함); 불트만의 비신화화 프로그램(신화적 내용을 구체적 기록으로 다시 읽지 않고 제거함); 순수한 현대 경험주의적 자연주의(상디의 입장은 인문주의적 경험주의가 아니라 중세적 합리주의임)"
-status_in_framework = "코퍼스가 보릴롱 이전에서 물려받은 주요 방법론적 유산; 비글리노 방법과 짝을 이루어 코퍼스의 주요 현대 해석학을 표현하는 체계적 전제 조건 틀; *햄릿의 맷돌*의 세차 통합, 보릴롱 원전 텍스트의 우선성, 절제된 인식론적 다원주의와 나란히 하는 더 넓은 코퍼스 방법론의 한 구성 요소"
+rows = [
+    ["type", "고대 우주인 해석 전통 안에서 히브리어 성경을 정합적으로 문자적으로 읽기 위한 전제 조건을 명시하는 방법론적 틀"],
+    ["developer", "장 상디(1910–1978), *Les cahiers de cours de Moïse*(1963), *Ces dieux qui firent le ciel et la terre*(1969), *L'Ère du Verseau*(1970) 및 고대 우주인·대안 역사 전통의 여러 저작을 쓴 프랑스 작가"],
+    ["principal_source", "*L'Ère du Verseau*(Robert Laffont, 1970), 제18장, 'Pour que le texte biblique apparaisse avec le relief et la cohérence d'un hologramme...'로 시작하는 절"],
+    ["the_five_conditions", "(1) 성경에 대한 친숙함; (2) 현대 물리학의 틀 안에서 우주 비행학에 대한 친숙함; (3) 생물학, 선사학, 역사, 진화에 대한 기초적이지만 명확하고 최신의 지식; (4) 설명할 수 없는 것으로 설명하기를 거부함(초자연의 배척); (5) 인간의 이성으로 이해할 수 있는 우주를 받아들임"],
+    ["relationship_to_biglino_method", "짝을 이루는 상보적 방법론: 상디는 독자가 충족해야 할 전제 조건을 명시하고, 비글리노는 세 단계의 작업 절차(원문에 익숙해짐; 전통적 해석을 제쳐 둠; 문자적으로 읽음)를 명시함. 상디는 독자가 갖추어야 할 것을, 비글리노는 독자가 해야 할 것을 제공함."],
+    ["distinguished_from", "주류 역사비평 방법(그 나름의 전제 조건 — 문헌학적 역량, 장르 인식, 고대 근동 비교 연구 — 이 있음); 고백적 신학 주석(신앙과 물려받은 신학적 틀을 전제함); 불트만의 비신화화 프로그램(신화적 내용을 구체적 기록으로 다시 읽지 않고 제거함); 순수한 현대 경험주의적 자연주의(상디의 입장은 인문주의적 경험주의가 아니라 중세적 합리주의임)"],
+    ["status_in_framework", "코퍼스가 보릴롱 이전에서 물려받은 주요 방법론적 유산; 비글리노 방법과 짝을 이루어 코퍼스의 주요 현대 해석학을 표현하는 체계적 전제 조건 틀; *햄릿의 맷돌*의 세차 통합, 보릴롱 원전 텍스트의 우선성, 절제된 인식론적 다원주의와 나란히 하는 더 넓은 코퍼스 방법론의 한 구성 요소"],
+]
 +++
 
 **Sendy's Conditions of Coherence** is the methodological framework articulated by **Jean Sendy** (1910–1978) in *L'Ère du Verseau* (Robert Laffont, 1970, chapter 18) specifying the five preconditions a reader must satisfy for the Hebrew Bible to appear, in his phrase, *"with the relief and coherence of a hologram."* Sendy's full formulation:
@@ -53,9 +55,9 @@ The five conditions are:
 
 The framework operates as the systematic methodological complement to Sendy's earlier articulation of the Schliemann-Homer literal-reading principle in *Ces dieux qui firent le ciel et la terre* (1969). The Schliemann-Homer parallel specifies the reading method: read the Hebrew Bible as Schliemann read Homer, taking the text in its concrete sense rather than as theological allegory. The Conditions of Coherence specify the equipment the reader must bring to make the method work: without the five preconditions, the Schliemann-style literal reading will not produce a coherent account, because the reader will lack the conceptual resources to recognize what the concrete sense actually refers to.
 
-The Wheel of Heaven framework engages the Conditions of Coherence as one of the corpus's principal methodological inheritances. {% claim(type="framework", id="woh-claim-0064") %}The corpus pairs Sendy's five preconditions with **Mauro Biglino**'s three-step operative method (treated in the [Biglino Method](../biglino-method/) entry) to articulate its complete contemporary hermeneutic: Sendy supplies what the reader must have; Biglino supplies what the reader must do.{% end %}
+The Wheel of Heaven framework engages the Conditions of Coherence as one of the corpus's principal methodological inheritances. {% <claim type="framework" id="woh-claim-0064"> %}The corpus pairs Sendy's five preconditions with **Mauro Biglino**'s three-step operative method (treated in the [Biglino Method](../biglino-method/) entry) to articulate its complete contemporary hermeneutic: Sendy supplies what the reader must have; Biglino supplies what the reader must do.{% </claim> %}
 
-The framework's most philosophically loaded condition is the fourth — the rejection of the supernatural — which Sendy formulates not as modern empiricist naturalism but as a return to what he calls the **"medieval postulate"** of rationalism. On Sendy's account, {% wiki(slug="the-tradition") %}the Tradition{% end %} is reliable transmitted knowledge from physical galactic visitors; what is wrong is the post-Plotinian Christian reinterpretation that introduced supernatural categories where the original texts had concrete physical referents. The fourth condition is methodologically operative for reading the Hebrew Bible, but it should not be confused with metaphysical naturalism in the doctrinal sense. The corpus accepts Sendy's medievalist-rationalist positioning and extends it.
+The framework's most philosophically loaded condition is the fourth — the rejection of the supernatural — which Sendy formulates not as modern empiricist naturalism but as a return to what he calls the **"medieval postulate"** of rationalism. On Sendy's account, {% <wiki slug="the-tradition"> %}the Tradition{% </wiki> %} is reliable transmitted knowledge from physical galactic visitors; what is wrong is the post-Plotinian Christian reinterpretation that introduced supernatural categories where the original texts had concrete physical referents. The fourth condition is methodologically operative for reading the Hebrew Bible, but it should not be confused with metaphysical naturalism in the doctrinal sense. The corpus accepts Sendy's medievalist-rationalist positioning and extends it.
 
 ## Source and context
 

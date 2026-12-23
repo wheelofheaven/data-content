@@ -27,16 +27,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "דוקטרינה חברתית־כלכלית ראליאנית; השנייה משבע המצוות החדשות שמסר יהוה לוורילון במגע של דצמבר 1973"
-principal_source = "*הספר המגלה את האמת* (וורילון, 1974), הפרק השישי (המצוות החדשות), הקטע שכותרתו הומניטריזם"
-core_articulation = "ביטול הבעלות המוחלטת על רכוש לטובת חכירות של ארבעים ותשע שנה; סוף הירושה מעבר לבית המשפחה; שוויון הזדמנויות בלידה בשילוב תגמול לפי הישגים במהלך חיים אחד"
-scriptural_anchor = "ויקרא כה 8–23 (היובל); מחזור השמיטה של שבע פעמים שבע השנים המוליד את שנת הדרור הארבעים ותשע; *'וְהָאָרֶץ לֹא תִמָּכֵר לִצְמִתֻת כִּי לִי הָאָרֶץ כִּי גֵרִים וְתוֹשָׁבִים אַתֶּם עִמָּדִי'* (ויקרא כה 23)"
-position_within_seven_commandments = "המצווה החדשה השנייה; ממד הרכוש והירושה, לצד הגאוניוקרטיה (ממשל), ממשלה עולמית (תיאום), פירוז (שלום), המדע כדת (דתי־תרבותי), טיפוח הטלפתיה (קוגניטיבי) וההבהרות המטפיזיות (דוקטרינרי)"
-distinguished_from = "קפיטליזם (מתיר ריכוז עושר על בסיס ירושה); קומוניזם (נקרא במקור ככושל מחוסר תמריץ); ההומניטריזם המקובל (האתיקה הכללית של סיוע הומניטרי, הנבדלת מן הדוקטרינה הראליאנית)"
-parallel_contemporary_articulations = "Steiner-Vallentyne left-libertarian school (Hillel Steiner, Peter Vallentyne); Georgism (Henry George); Freiwirtschaft (Silvio Gesell); property-owning democracy (Rawls, Anderson); inheritance-reform scholarship (Piketty); Universal Basic Income (UBI) movement"
-parallel_cross_cultural_traditions = "היובל העברי (ויקרא כה); שיתוף הנכסים של הנצרות הקדומה (מעשי השליחים ב, ד); בעלות משותפת במנזרים (בנדיקטינית, פרנציסקנית); הזכאת והווקף באסלאם; הסנגהה הבודהיסטית; מסורות רכוש משותף של עמים ילידיים; הקומונות האוטופיות והקיבוץ הישראלי"
-status_in_framework = "דוקטרינה חברתית־כלכלית ראליאנית יסודית; אחת משבע המצוות החדשות; כיוון לעידן הדלי ולא רפורמה מיידית"
-principal_corpus_treatment = "*הספר המגלה את האמת* (וורילון, 1974), הפרק השישי — הניסוח העיקרי; הקשר מאוחר יותר בתוך מסגרת המצוות החדשות הרחבה"
+rows = [
+    ["type", "דוקטרינה חברתית־כלכלית ראליאנית; השנייה משבע המצוות החדשות שמסר יהוה לוורילון במגע של דצמבר 1973"],
+    ["principal_source", "*הספר המגלה את האמת* (וורילון, 1974), הפרק השישי (המצוות החדשות), הקטע שכותרתו הומניטריזם"],
+    ["core_articulation", "ביטול הבעלות המוחלטת על רכוש לטובת חכירות של ארבעים ותשע שנה; סוף הירושה מעבר לבית המשפחה; שוויון הזדמנויות בלידה בשילוב תגמול לפי הישגים במהלך חיים אחד"],
+    ["scriptural_anchor", "ויקרא כה 8–23 (היובל); מחזור השמיטה של שבע פעמים שבע השנים המוליד את שנת הדרור הארבעים ותשע; *'וְהָאָרֶץ לֹא תִמָּכֵר לִצְמִתֻת כִּי לִי הָאָרֶץ כִּי גֵרִים וְתוֹשָׁבִים אַתֶּם עִמָּדִי'* (ויקרא כה 23)"],
+    ["position_within_seven_commandments", "המצווה החדשה השנייה; ממד הרכוש והירושה, לצד הגאוניוקרטיה (ממשל), ממשלה עולמית (תיאום), פירוז (שלום), המדע כדת (דתי־תרבותי), טיפוח הטלפתיה (קוגניטיבי) וההבהרות המטפיזיות (דוקטרינרי)"],
+    ["distinguished_from", "קפיטליזם (מתיר ריכוז עושר על בסיס ירושה); קומוניזם (נקרא במקור ככושל מחוסר תמריץ); ההומניטריזם המקובל (האתיקה הכללית של סיוע הומניטרי, הנבדלת מן הדוקטרינה הראליאנית)"],
+    ["parallel_contemporary_articulations", "Steiner-Vallentyne left-libertarian school (Hillel Steiner, Peter Vallentyne); Georgism (Henry George); Freiwirtschaft (Silvio Gesell); property-owning democracy (Rawls, Anderson); inheritance-reform scholarship (Piketty); Universal Basic Income (UBI) movement"],
+    ["parallel_cross_cultural_traditions", "היובל העברי (ויקרא כה); שיתוף הנכסים של הנצרות הקדומה (מעשי השליחים ב, ד); בעלות משותפת במנזרים (בנדיקטינית, פרנציסקנית); הזכאת והווקף באסלאם; הסנגהה הבודהיסטית; מסורות רכוש משותף של עמים ילידיים; הקומונות האוטופיות והקיבוץ הישראלי"],
+    ["status_in_framework", "דוקטרינה חברתית־כלכלית ראליאנית יסודית; אחת משבע המצוות החדשות; כיוון לעידן הדלי ולא רפורמה מיידית"],
+    ["principal_corpus_treatment", "*הספר המגלה את האמת* (וורילון, 1974), הפרק השישי — הניסוח העיקרי; הקשר מאוחר יותר בתוך מסגרת המצוות החדשות הרחבה"],
+]
 +++
 
 **Humanitarianism** is, in the Wheel of Heaven framework, the Raëlian doctrine
@@ -45,10 +47,10 @@ of property and inheritance — the second of the seven
 [Claude Vorilhon (Raël)](../rael/) during the December 1973 contact at the
 Puy-de-Lassolas crater and that Vorilhon recorded in
 [*The Book Which Tells the Truth*](../../library/the-book-which-tells-the-truth/)
-(1974). {% claim(type="framework", id="woh-claim-0049") %}Its proposal is stark: outright ownership is abolished in favour of
+(1974). {% <claim type="framework" id="woh-claim-0049"> %}Its proposal is stark: outright ownership is abolished in favour of
 forty-nine-year rental tenures, inheritance ends at the family home, and every
 person begins adult life on roughly equal financial footing, free thereafter to
-be rewarded for their own work rather than their parents'.{% end %} The forty-nine-year
+be rewarded for their own work rather than their parents'.{% </claim> %} The forty-nine-year
 term is not arbitrary — it is drawn directly from the Jubilee of Leviticus 25,
 whose cycle of seven sevens the source names as scriptural precedent.
 

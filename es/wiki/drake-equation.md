@@ -25,17 +25,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Fórmula probabilística que expresa el número de civilizaciones extraterrestres comunicativas detectables en la Vía Láctea como el producto de siete factores"
-formulated_by = "Frank Drake (1930-2022); 1 de noviembre de 1961, en el Observatorio Nacional de Radioastronomía de Green Bank (Virginia Occidental), para la primera conferencia SETI (la reunión de la «Orden del Delfín»)"
-equation = "N = R* \u00d7 fp \u00d7 ne \u00d7 fl \u00d7 fi \u00d7 fc \u00d7 L"
-parameters = "R* (ritmo de formación estelar); fp (fracción de estrellas con planetas); ne (número de planetas habitables por estrella con planetas); fl (fracción de planetas habitables en los que surge la vida); fi (fracción con inteligencia); fc (fracción con comunicación detectable); L (duración de las civilizaciones comunicativas)"
-principal_purpose = "Una agenda que organiza las preguntas que debe abordar un programa SETI; «una manera de cuantificar nuestra ignorancia» (Drake): no es principalmente una herramienta de cálculo"
-parameter_constraint_status = "Astronomical parameters (R*, fp, ne) substantially constrained post-1995 through exoplanet revolution; biological and civilizational parameters (fl, fi, fc, L) remain substantively contested"
-principal_reformulations = "Sara Seager's biosignature-detection equation (2013); Adam Frank and Woodruff Sullivan archaeological reformulation (2016); Anders Sandberg, Eric Drexler, Toby Ord uncertainty-propagation analysis (2018)"
-principal_framing_question = "The Fermi Paradox (1950): given optimistic parameter estimates implying substantial galactic civilization counts, why don't we observe any?"
-corpus_position = "El marco considera la ecuación ciencia sólida, pero lee la paradoja de Fermi que genera como ya resuelta: el contacto con los Elohim, referido en la fuente raeliana, establece que N es mayor que uno en lugar de dejarlo a la estimación"
-distinguished_from = "El programa SETI en sentido amplio (la ecuación es una parte de él); la paradoja de Fermi (la pregunta que plantean los valores optimistas de la ecuación); la ecuación de Seager (centrada en las biofirmas, 2013); la ecuación arqueológica de Frank y Sullivan (civilizaciones pasadas y no presentes, 2016)"
-status_in_framework = "Substantive contemporary scientific formulation engaged within corpus framework's broader astrobiology engagement; principal resolution to Fermi Paradox articulated through alliance-contact framework"
+rows = [
+    ["type", "Fórmula probabilística que expresa el número de civilizaciones extraterrestres comunicativas detectables en la Vía Láctea como el producto de siete factores"],
+    ["formulated_by", "Frank Drake (1930-2022); 1 de noviembre de 1961, en el Observatorio Nacional de Radioastronomía de Green Bank (Virginia Occidental), para la primera conferencia SETI (la reunión de la «Orden del Delfín»)"],
+    ["equation", "N = R* \u00d7 fp \u00d7 ne \u00d7 fl \u00d7 fi \u00d7 fc \u00d7 L"],
+    ["parameters", "R* (ritmo de formación estelar); fp (fracción de estrellas con planetas); ne (número de planetas habitables por estrella con planetas); fl (fracción de planetas habitables en los que surge la vida); fi (fracción con inteligencia); fc (fracción con comunicación detectable); L (duración de las civilizaciones comunicativas)"],
+    ["principal_purpose", "Una agenda que organiza las preguntas que debe abordar un programa SETI; «una manera de cuantificar nuestra ignorancia» (Drake): no es principalmente una herramienta de cálculo"],
+    ["parameter_constraint_status", "Astronomical parameters (R*, fp, ne) substantially constrained post-1995 through exoplanet revolution; biological and civilizational parameters (fl, fi, fc, L) remain substantively contested"],
+    ["principal_reformulations", "Sara Seager's biosignature-detection equation (2013); Adam Frank and Woodruff Sullivan archaeological reformulation (2016); Anders Sandberg, Eric Drexler, Toby Ord uncertainty-propagation analysis (2018)"],
+    ["principal_framing_question", "The Fermi Paradox (1950): given optimistic parameter estimates implying substantial galactic civilization counts, why don't we observe any?"],
+    ["corpus_position", "El marco considera la ecuación ciencia sólida, pero lee la paradoja de Fermi que genera como ya resuelta: el contacto con los Elohim, referido en la fuente raeliana, establece que N es mayor que uno en lugar de dejarlo a la estimación"],
+    ["distinguished_from", "El programa SETI en sentido amplio (la ecuación es una parte de él); la paradoja de Fermi (la pregunta que plantean los valores optimistas de la ecuación); la ecuación de Seager (centrada en las biofirmas, 2013); la ecuación arqueológica de Frank y Sullivan (civilizaciones pasadas y no presentes, 2016)"],
+    ["status_in_framework", "Substantive contemporary scientific formulation engaged within corpus framework's broader astrobiology engagement; principal resolution to Fermi Paradox articulated through alliance-contact framework"],
+]
 +++
 
 **The Drake equation** is a formula for estimating the number of communicative
@@ -177,10 +179,10 @@ remained on Earth in continuing relationship with humanity — stayed close to t
 human population and the home world supervised from a distance. On this reading
 the galaxy is not empty; it is discreet.
 
-The equation keeps its value even so. {% claim(type="inferred", id="woh-claim-0067") %}Its four unconstrained terms —
+The equation keeps its value even so. {% <claim type="inferred" id="woh-claim-0067"> %}Its four unconstrained terms —
 f<sub>l</sub>, f<sub>i</sub>, f<sub>c</sub>, and L — describe the *general*
 galactic population, and about that broader census the framework claims no
-special knowledge.{% end %} The Elohim are one known civilization, not a survey of the
+special knowledge.{% </claim> %} The Elohim are one known civilization, not a survey of the
 Milky Way (the corpus reading of the wider field of civilizations is developed in
 [Cosmic Competition](../cosmic-competition/)). The framework resolves Earth's own
 case without pretending to have solved the equation for everyone else's.

@@ -25,15 +25,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Concepto interpretativo fundacional; la postura del corpus según la cual la Biblia Hebrea y las tradiciones mitológicas en sentido amplio describen múltiples seres divinos y no una única deidad suprema"
-basic_premise = "La Biblia Hebrea y el registro religioso-mitológico en sentido amplio describen muchos seres divinos, no un único Dios supremo; el marco lee esta pluralidad como el recuerdo conservado de los creadores plurales reales (los Elohim)"
-principal_evidence = "*Elohim* es plural en su forma; verbos en plural (*na'aseh adam*, «hagamos al hombre», Génesis 1:26); posesivos en plural (*be-tzalmenu*, «a nuestra imagen»); autodesignación en plural (*ke-achad mimenu*, «como uno de nosotros», Génesis 3:22); los *benei ha-Elohim* («hijos de los Elohim», Génesis 6, Job 1-2, Salmo 82); y las escenas del consejo divino de 1 Reyes 22, Job 1-2, Isaías 6 y Salmo 82"
-the_first_mistake = "La formulación de Yahvé en la fuente raeliana: «Reemplazó el término Elohim, que designa a los creadores, por Dios, un término en singular, mientras que Elohim, en hebreo, es el plural de Eloha. Así, la Iglesia transformó a los creadores en un Dios único incomprensible.»"
-relationship_to_cosmic_chain = "La pluralidad es dinámica además de descriptiva: a través de la Cadena cósmica, la humanidad se lee como un futuro creador por derecho propio —«los creados se convertirán en creadores, así como los creadores fueron creados»—, de modo que la lectura nombra no solo cuántos seres divinos existen, sino también lo que la humanidad puede llegar a ser"
-mormon_lds_alignment = "Estrecha convergencia estructural con la teología mormona (Santos de los Últimos Días): el discurso de King Follett de Joseph Smith (1844), el pareado de Lorenzo Snow («como el hombre es ahora, Dios fue una vez; como Dios es ahora, el hombre puede llegar a ser»), las doctrinas de los Elohim plurales y de la exaltación; el paralelo más cercano a esta lectura dentro de las religiones establecidas"
-distinguished_from = "El monoteísmo cristiano y judío convencional; el politeísmo convencional; el pluralismo cósmico (la pluralidad de mundos habitados, un concepto distinto); el henoteísmo (una deidad suprema por encima de otras); el monarquianismo modalista (una deidad en varios modos); el panteísmo"
-status_in_source_material = "Bien documentado; los pasajes clave de Yahvé están repartidos por los libros fuente raelianos, y la exégesis hebrea detallada se desarrolla en el material de la cronología del corpus"
-principal_text = "*Mensaje de los Diseñadores* (el pasaje del «primer error» sobre la traducción en singular de *Elohim* por parte de la Iglesia); *El libro que dice la verdad* (1974, la formulación de Génesis 1); los capítulos de la cronología del corpus (de Capricornio a Piscis) para la exégesis hebrea detallada; las obras de Jean Sendy como material complementario"
+rows = [
+    ["type", "Concepto interpretativo fundacional; la postura del corpus según la cual la Biblia Hebrea y las tradiciones mitológicas en sentido amplio describen múltiples seres divinos y no una única deidad suprema"],
+    ["basic_premise", "La Biblia Hebrea y el registro religioso-mitológico en sentido amplio describen muchos seres divinos, no un único Dios supremo; el marco lee esta pluralidad como el recuerdo conservado de los creadores plurales reales (los Elohim)"],
+    ["principal_evidence", "*Elohim* es plural en su forma; verbos en plural (*na'aseh adam*, «hagamos al hombre», Génesis 1:26); posesivos en plural (*be-tzalmenu*, «a nuestra imagen»); autodesignación en plural (*ke-achad mimenu*, «como uno de nosotros», Génesis 3:22); los *benei ha-Elohim* («hijos de los Elohim», Génesis 6, Job 1-2, Salmo 82); y las escenas del consejo divino de 1 Reyes 22, Job 1-2, Isaías 6 y Salmo 82"],
+    ["the_first_mistake", "La formulación de Yahvé en la fuente raeliana: «Reemplazó el término Elohim, que designa a los creadores, por Dios, un término en singular, mientras que Elohim, en hebreo, es el plural de Eloha. Así, la Iglesia transformó a los creadores en un Dios único incomprensible.»"],
+    ["relationship_to_cosmic_chain", "La pluralidad es dinámica además de descriptiva: a través de la Cadena cósmica, la humanidad se lee como un futuro creador por derecho propio —«los creados se convertirán en creadores, así como los creadores fueron creados»—, de modo que la lectura nombra no solo cuántos seres divinos existen, sino también lo que la humanidad puede llegar a ser"],
+    ["mormon_lds_alignment", "Estrecha convergencia estructural con la teología mormona (Santos de los Últimos Días): el discurso de King Follett de Joseph Smith (1844), el pareado de Lorenzo Snow («como el hombre es ahora, Dios fue una vez; como Dios es ahora, el hombre puede llegar a ser»), las doctrinas de los Elohim plurales y de la exaltación; el paralelo más cercano a esta lectura dentro de las religiones establecidas"],
+    ["distinguished_from", "El monoteísmo cristiano y judío convencional; el politeísmo convencional; el pluralismo cósmico (la pluralidad de mundos habitados, un concepto distinto); el henoteísmo (una deidad suprema por encima de otras); el monarquianismo modalista (una deidad en varios modos); el panteísmo"],
+    ["status_in_source_material", "Bien documentado; los pasajes clave de Yahvé están repartidos por los libros fuente raelianos, y la exégesis hebrea detallada se desarrolla en el material de la cronología del corpus"],
+    ["principal_text", "*Mensaje de los Diseñadores* (el pasaje del «primer error» sobre la traducción en singular de *Elohim* por parte de la Iglesia); *El libro que dice la verdad* (1974, la formulación de Génesis 1); los capítulos de la cronología del corpus (de Capricornio a Piscis) para la exégesis hebrea detallada; las obras de Jean Sendy como material complementario"],
+]
 +++
 
 **Plurality of Gods** is the Wheel of Heaven reading that the
@@ -42,19 +44,19 @@ and mythological traditions — describes *many* divine beings rather than one
 supreme deity. The reading rests on a philological fact the standard English
 translation hides: the word rendered "God" through most of
 [Genesis](../genesis/) is *Elohim* (Hebrew אֱלֹהִים), and *Elohim* is
-plural in form — the plural of the singular *Eloah*. {% claim(type="framework", id="woh-claim-0009") %}Wheel of Heaven takes
+plural in form — the plural of the singular *Eloah*. {% <claim type="framework" id="woh-claim-0009"> %}Wheel of Heaven takes
 that plural at face value: the beings the text names *Elohim* are the actual,
 embodied [Elohim](../elohim/), a physical creator civilization, not one
-incomprehensible abstraction.{% end %}
+incomprehensible abstraction.{% </claim> %}
 
 Read this way, the plurality is not a residue to be explained away but the
 plainest datum in the text. The framework's specific contribution is to say what
 the plural refers to: not a pantheon of imagined gods, and not a poetic flourish
 of majesty, but the memory of the real makers — the plural teams that carried out
-the creation project the Genesis account compresses. {% claim(type="speculative", id="woh-claim-0011") %}The later Christian and
+the creation project the Genesis account compresses. {% <claim type="speculative" id="woh-claim-0011"> %}The later Christian and
 Jewish habit of collapsing *Elohim* into a singular "God" is, on this reading,
 the point at which the record of a plurality of creators hardened into the
-doctrine of one supreme being.{% end %}
+doctrine of one supreme being.{% </claim> %}
 
 ## A plural name
 
@@ -133,7 +135,7 @@ Yahweh's own articulation:
 > term God, whereas in fact Elohim in Hebrew is the plural of Eloha. In this way,
 > the Church transformed the creators into a single incomprehensible God."
 
-The mechanism was gradual and cumulative. The {% wiki(slug="septuagint") %}Septuagint{% end %} rendered *Elohim* with
+The mechanism was gradual and cumulative. The {% <wiki slug="septuagint"> %}Septuagint{% </wiki> %} rendered *Elohim* with
 the Greek *Theos*, the Vulgate with the Latin *Deus*, and the vernacular Bibles
 that followed with "God," "Dieu," "Gott," "Dios." Each step was defensible on its
 own terms; together they effaced a company of named, embodied makers into one
@@ -175,7 +177,7 @@ distributed patterns in the history of religion, and the framework reads its
 recurrence as meaningful without flattening the traditions into one another.
 
 The Mesopotamian record is the closest neighbour: the high triad of Anu, Enlil,
-and Ea presides over the broader assembly of the {% wiki(slug="anunnaki") %}Anunnaki{% end %}, and the councils of
+and Ea presides over the broader assembly of the {% <wiki slug="anunnaki"> %}Anunnaki{% </wiki> %}, and the councils of
 the *Enuma Elish* and *Atrahasis* deliberate over creation and flood much as the
 Hebrew council deliberates over Ahab or Sodom. Egypt orders its gods into the
 Heliopolitan Ennead and the Hermopolitan Ogdoad; Greece into the Olympian twelve,

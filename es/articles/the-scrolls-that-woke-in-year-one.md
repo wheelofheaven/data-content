@@ -60,7 +60,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes keyed by 1-based index to the
-# {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "La era raeliana cuenta desde la primera explosión atómica sobre Hiroshima el 6 de agosto de 1945: el año calendario siguiente, 1946, es el año 1, de modo que un año gregoriano N dado corresponde al año N − 1945 de la era (2022, por ejemplo, fue el año 77). La propia cronología astronómica del corpus sitúa el límite precesional de la Era de Acuario en torno a 1950; ambos cómputos enmarcan la misma bisagra. Véase la entrada wiki sobre el Apocalipsis para el tratamiento completo." },
@@ -83,7 +83,7 @@ un kilómetro y medio de una ruina que los árabes llamaban Khirbet
 Qumrán. En la historia tal como suele contarse, un animal descarriado de
 su rebaño lo llevó ladera arriba por el pedregal, y una piedra que
 arrojó a una abertura oscura respondió con el sonido de cerámica
-rompiéndose.{{ footnote(id="2") }} Dentro de la cueva se alzaban hileras
+rompiéndose.{{ <footnote id="2" /> }} Dentro de la cueva se alzaban hileras
 de altas tinajas de barro, la mayoría vacías, una de ellas con fardos
 envueltos en lino ennegrecido por la edad. Los fardos eran de cuero, y
 el cuero estaba cubierto de escritura.
@@ -106,26 +106,26 @@ tinaja de voces.
 
 Dieciocho meses antes de que la piedra entrara en la cueva, un destello
 distinto había ascendido sobre un mar distinto. El canon
-{% wiki(slug="rael") %}raeliano{% end %} —el material fundacional de
+{% <wiki slug="rael"> %}raeliano{% </wiki> %} —el material fundacional de
 origen de este proyecto— data la era presente a partir de él: la
 destrucción atómica de Hiroshima, el 6 de agosto de 1945, marca la
-apertura del {% wiki(slug="apocalypse") %}Apocalipsis{% end %}, la era
+apertura del {% <wiki slug="apocalypse"> %}Apocalipsis{% </wiki> %}, la era
 del *develamiento* en el sentido llano y griego de la palabra, y el
 movimiento cuenta sus años desde esa bisagra, de modo que 1946 es el año
-uno.{{ footnote(id="1") }} El capítulo del primer mensaje que explica el
+uno.{{ <footnote id="1" /> }} El capítulo del primer mensaje que explica el
 cómputo se titula exactamente así —
-{% libref(book="the-book-which-tells-the-truth", chapter=5, verse=1) %}«1946, año 1 de la nueva era»{% end %}—
+{% <libref book="the-book-which-tells-the-truth" chapter={5} verse={1}> %}«1946, año 1 de la nueva era»{% </libref> %}—
 y la propia elección del mensajero está fijada al mismo suceso:
 
-{% library(book="the-book-which-tells-the-truth", chapter=1, verse=47) %}
+{% <library book="the-book-which-tells-the-truth" chapter={1} verse={47}> %}
 Por último, decidimos escoger a alguien después de la primera explosión
 atómica, que tuvo lugar en 1945, y tú naciste en 1946. Te hemos estado
 observando desde tu nacimiento —e incluso antes—. Por eso te hemos
 elegido.
-{% end %}
+{% </library> %}
 
-{% claim(type="speculative", id="woh-claim-0026") %}Pon los dos relojes uno junto al otro y la coincidencia se declara sola:
-la biblioteca más antigua de la Biblia hebrea despertó en el año uno.{% end %}
+{% <claim type="speculative" id="woh-claim-0026"> %}Pon los dos relojes uno junto al otro y la coincidencia se declara sola:
+la biblioteca más antigua de la Biblia hebrea despertó en el año uno.{% </claim> %}
 Este artículo trata de esa coincidencia —qué salió exactamente a la luz,
 por qué manos pasó, por qué tardó cuarenta años y un escándalo en llegar
 al público, y qué le hizo a nuestra imagen de la Escritura—. La
@@ -139,8 +139,8 @@ debajo son comprobables, y la comprobación es el placer del asunto.
 
 El griego *apokalypsis* significa un descubrimiento —la retirada de un
 velo, la revelación de lo que estaba oculto—. El sentido catastrófico es
-una acreción medieval; la {% wiki(slug="apocalypse") %}lectura del
-corpus{% end %}, siguiendo al canon, toma la palabra en su etimología:
+una acreción medieval; la {% <wiki slug="apocalypse"> %}lectura del
+corpus{% </wiki> %}, siguiendo al canon, toma la palabra en su etimología:
 la era que se abrió en 1945 es la era en que lo oculto se vuelve
 legible, porque la humanidad ha construido por fin los instrumentos
 —científicos, arqueológicos, filológicos— para leerlo. Sobre ese marco,
@@ -152,21 +152,21 @@ Alto Egipto, un campesino llamado Muhammad Ali al-Samman desenterró una
 tinaja sellada y encontró trece códices coptos encuadernados en cuero
 —la biblioteca de Nag Hammadi, cincuenta y dos tratados en su mayoría
 gnósticos, incluido el Evangelio de Tomás, enterrados desde el siglo
-IV—.{{ footnote(id="7") }} Al cabo de aproximadamente un año, las
+IV—.{{ <footnote id="7" /> }} Al cabo de aproximadamente un año, las
 tinajas de Qumrán entregaron los primeros rollos. El 30 de septiembre
-de 1946 nació Claude Vorilhon, más tarde {% wiki(slug="rael") %}Raël{% end %}
+de 1946 nació Claude Vorilhon, más tarde {% <wiki slug="rael"> %}Raël{% </wiki> %}
 —«si naciste en 1946, no es por casualidad», dice el primer mensaje
 sobre la fecha
-({% libref(book="the-book-which-tells-the-truth", chapter=5, verse=7) %}TBWTT 5:7{% end %})—.
+({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={7}> %}TBWTT 5:7{% </libref> %})—.
 En junio de 1947 un piloto particular llamado Kenneth Arnold describió
 nueve objetos sobre el monte Rainier que se movían «como lo haría un
 platillo si lo hicieras rebotar sobre el agua», y la prensa acuñó el
-término que dio nombre a la {% wiki(slug="ufology") %}era de contacto
-moderna{% end %}; el incidente de Roswell siguió en un par de semanas. El
+término que dio nombre a la {% <wiki slug="ufology"> %}era de contacto
+moderna{% </wiki> %}; el incidente de Roswell siguió en un par de semanas. El
 29 de noviembre de 1947 las Naciones Unidas votaron partir Palestina. El
 16 de diciembre de 1947 funcionó el primer transistor en los Bell Labs
 —el dispositivo del que depende todo instrumento posterior de la era de
-la información, incluido el que compone esta frase—.{{ footnote(id="8") }}
+la información, incluido el que compone esta frase—.{{ <footnote id="8" /> }}
 El 14 de mayo de 1948 se declaró el estado de Israel; los rollos habían
 sido anunciados al mundo en la prensa cinco semanas antes.
 
@@ -212,7 +212,7 @@ Aquel otoño la otra mitad del hallazgo —un segundo rollo de Isaías, un
 rollo de himnos y un manual para una guerra apocalíptica— llegó a
 Eleazar Sukenik, profesor de arqueología en la Universidad Hebrea, a
 través de un anticuario armenio. Jerusalén se dividía ya en zonas
-armadas, y la primera autenticación de los {% wiki(slug="dead-sea-scrolls") %}Manuscritos del Mar Muerto{% end %} se
+armadas, y la primera autenticación de los {% <wiki slug="dead-sea-scrolls"> %}Manuscritos del Mar Muerto{% </wiki> %} se
 realizó a través de una barrera militar: «Al principio Sukenik tuvo que
 escrutar un fragmento a través de una alambrada», consigna Collins. Días
 después, con un pase para entrar en la zona del anticuario, Sukenik
@@ -239,7 +239,7 @@ rollo de Isaías, el Manual de Disciplina, el Comentario a Habacuc y el
 Apócrifo del Génesis»—. El director estaba ausente; un recién doctorado
 llamado John Trever, aficionado a la fotografía, convenció a los sirios
 de que le dejaran fotografiar los rollos, cotejó la escritura con el
-Papiro Nash{{ footnote(id="3") }} y envió por correo aéreo las copias a
+Papiro Nash{{ <footnote id="3" /> }} y envió por correo aéreo las copias a
 William Foxwell Albright, la máxima autoridad en paleografía hebrea. La
 respuesta de Albright databa la escritura en el siglo II a. C. y
 declaraba el hallazgo «el mayor descubrimiento de manuscritos de los
@@ -397,14 +397,14 @@ espinazo—.
 
 Basta ya del envase. La carga es más extraña que el contrabando.
 
-Todos los libros de la {% wiki(slug="hebrew-bible") %}Biblia
-Hebrea{% end %} salvo Ester aparecieron en las cuevas —y también, en
+Todos los libros de la {% <wiki slug="hebrew-bible"> %}Biblia
+Hebrea{% </wiki> %} salvo Ester aparecieron en las cuevas —y también, en
 cantidad, libros que el canon posterior expulsó—. Fragmentos del
 [Libro de Enoc](/library/book-of-enoch/) afloraron en su arameo
 original, alrededor de once manuscritos solo de la Cueva 4; antes de
 Qumrán, el libro había sobrevivido únicamente en etíope, y aún podía
 dudarse de su origen judío. El Libro de los Jubileos —un recuento del
-{% wiki(slug="genesis") %}Génesis{% end %} sobre un calendario solar de
+{% <wiki slug="genesis"> %}Génesis{% </wiki> %} sobre un calendario solar de
 364 días— aparece en unas quince copias y es *citado como autoridad* en
 el propio Documento de Damasco de la secta. Collins expone con
 franqueza la aritmética incómoda: «Si juzgamos por el número de copias
@@ -418,9 +418,9 @@ antes que como fantasía, Qumrán es el recibo: en los últimos siglos a.
 C., en Judea, en arameo, Enoc era Escritura.
 
 El texto de los libros canónicos estaba igualmente inestable. Las cuevas
-rindieron manuscritos hebreos que concuerdan con el {% wiki(slug="masoretic-text") %}texto masorético{% end %},
+rindieron manuscritos hebreos que concuerdan con el {% <wiki slug="masoretic-text"> %}texto masorético{% </wiki> %},
 otros que concuerdan con el Pentateuco samaritano, otros que concuerdan
-con la {% wiki(slug="septuagint") %}Septuaginta{% end %} griega donde esta diverge —incluido un Jeremías
+con la {% <wiki slug="septuagint"> %}Septuaginta{% </wiki> %} griega donde esta diverge —incluido un Jeremías
 hebreo breve, una octava parte más magro que el libro recibido—, unos
 junto a otros en la misma colección, sin señal alguna de que a la secta
 le importara. Collins deletrea la consecuencia: «Para los cristianos
@@ -431,7 +431,7 @@ definitiva en tiempos de Cristo».
 
 Dos lecturas recuperadas de las cuevas importan a este proyecto más que
 todas las demás, y ambas conciernen a la palabra
-{% wiki(slug="elohim") %}Elohim{% end %}.
+{% <wiki slug="elohim"> %}Elohim{% </wiki> %}.
 
 La primera es una sola línea del Deuteronomio. En el texto recibido, el
 cántico de Moisés dice que el Altísimo fijó las fronteras de las
@@ -441,10 +441,10 @@ existe en la escena—. El fragmento de Qumrán 4QDeut(j) conserva lo que
 el versículo decía antes de que un escriba lo corrigiera: las naciones
 se dividieron «según el número de los hijos de *Elohim*», cada pueblo
 asignado a uno de la pluralidad divina, recibiendo
-{% wiki(slug="yahweh") %}Yahvé{% end %} a Jacob como su
-porción.{{ footnote(id="5") }} La crítica textual dominante, nada amiga
+{% <wiki slug="yahweh"> %}Yahvé{% </wiki> %} a Jacob como su
+porción.{{ <footnote id="5" /> }} La crítica textual dominante, nada amiga
 de las conclusiones de este corpus, juzga original la lectura de Qumrán.
-Aquí está la {% wiki(slug="plurality-of-gods") %}pluralidad{% end %} de
+Aquí está la {% <wiki slug="plurality-of-gods"> %}pluralidad{% </wiki> %} de
 la que este proyecto argumenta, escrita sobre cuero por una vez, con la
 edición que la borró pillada en flagrante. Es la variante más
 trascendental de los rollos, y la razón de que el fragmento del
@@ -459,14 +459,14 @@ luego se esfuma del relato—. El comentario de Qumrán ensambla el
 Levítico, Isaías y los Salmos en torno a un Día de la Expiación final en
 el que Melquisedec, un oficial *celestial*, ejecuta el juicio; y para
 asegurar la afirmación cita el
-{% libref(book="psalms", chapter=82, verse=1) %}Salmo 82:1{% end %} —«Elohim
+{% <libref book="psalms" chapter={82} verse={1}> %}Salmo 82:1{% </libref> %} —«Elohim
 se yergue en la asamblea de El, en medio de los elohim imparte juicio»—
-y nombra al *elohim* que está en pie: Melquisedec.{{ footnote(id="6") }}
+y nombra al *elohim* que está en pie: Melquisedec.{{ <footnote id="6" /> }}
 Una comunidad de judeos observantes de la Torá, dos siglos antes de los
 rabinos, leyó *elohim* como una palabra que podía designar a un miembro
 de una clase de seres poderosos y la aplicó a un individuo que no era ni
-el Altísimo ni una metáfora. El {% wiki(slug="list-of-etymological-readings") %}caso
-etimológico{% end %} del corpus nunca ha tenido mejor testigo antiguo.
+el Altísimo ni una metáfora. El {% <wiki slug="list-of-etymological-readings"> %}caso
+etimológico{% </wiki> %} del corpus nunca ha tenido mejor testigo antiguo.
 
 El expediente mesiánico de las cuevas discurre en la misma dirección. La
 Regla de la Comunidad espera dos ungidos, «los mesías de Aarón e
@@ -478,7 +478,7 @@ consigna Collins, «periódicos de Londres a Los Ángeles pregonaron: "¡Hijo
 de Dios entre los Manuscritos del Mar Muerto!"»—. Otro fragmento, 4Q521,
 promete un mesías a cuya venida el Señor «sanará a los heridos, dará vida
 a los muertos y anunciará buenas nuevas a los pobres» —el mismo tríptico
-no isaiano que {% wiki(slug="jesus") %}Jesús{% end %} recita a los
+no isaiano que {% <wiki slug="jesus"> %}Jesús{% </wiki> %} recita a los
 mensajeros del Bautista en Mateo 11—. Nada de esto hace del cristianismo
 una franquicia de Qumrán, y Collins dedica un capítulo paciente a
 desmontar a los escritores que sostuvieron que sí. Lo que muestra es más
@@ -518,7 +518,7 @@ necesita comentario: «La regla de la guerra en el desencadenamiento del
 ataque de los hijos de la luz contra la compañía de los hijos de las
 tinieblas, el ejército de Belial». Siete batallas, tres cayendo de cada
 lado, la séptima decidida por la mano de Dios. Sus comentarios
-pesher{{ footnote(id="4") }} leían toda profecía antigua como despachos
+pesher{{ <footnote id="4" /> }} leían toda profecía antigua como despachos
 sellados dirigidos a ellos mismos, «la generación final», descifrables
 solo por su fundador: «Dios dijo a Habacuc que escribiera lo que habría
 de ocurrir a la generación final, pero no le dio a conocer cuándo
@@ -542,9 +542,9 @@ a la bisagra en posturas opuestas. Qumrán leyó el apocalipsis como guerra
 el fin como la destrucción de los hijos del bando equivocado—. El canon
 lee el apocalipsis como *develamiento* —la era en que los textos antiguos
 se vuelven legibles como registros, y cuya arquitectura requerida no es
-un reducto en el desierto sino una {% wiki(slug="embassy") %}embajada{% end %}
-para un {% wiki(slug="great-return") %}retorno{% end %}
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=5) %}las bombas, TBWTT 7:5–6{% end %},
+un reducto en el desierto sino una {% <wiki slug="embassy"> %}embajada{% </wiki> %}
+para un {% <wiki slug="great-return"> %}retorno{% </wiki> %}
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={5}> %}las bombas, TBWTT 7:5–6{% </libref> %},
 siguen siendo el peligro declarado de la era, no su instrumento)—. Un
 movimiento selló su biblioteca en tinajas contra el fin de su mundo. El
 otro propone construir una casa de huéspedes. Entre esas dos respuestas a
@@ -582,12 +582,12 @@ Murabba'at, Naḥal Ḥever— y entre ellos había una mujer llamada Babata,
 cuya cartera de cuero con escrituras de propiedad, recuperada por la
 expedición de Yadin en la Cueva de las Cartas, incluía contratos
 redactados en arameo *nabateo*, bajo la ley del reino caravanero de
-{% wiki(slug="petra") %}Petra{% end %}.{{ footnote(id="9") }} La conexión
+{% <wiki slug="petra"> %}Petra{% </wiki> %}.{{ <footnote id="9" /> }} La conexión
 es más antigua que ella: los asmoneos construyeron Maqueronte, al otro
 lado del agua desde Qumrán, precisamente «para guardarse de los
 nabateos», y el único filólogo reclutado para el equipo original de la
 Cueva 4 por su dominio del nabateo, Jean Starcky, pasó su carrera entre
-los dos corpus. Los {% wiki(slug="nabataeans") %}nabateos{% end %}
+los dos corpus. Los {% <wiki slug="nabataeans"> %}nabateos{% </wiki> %}
 importan a este corpus por adónde va su historia a continuación: el
 estudio de las quiblas de Dan Gibson sostiene que la geografía sagrada
 del islam temprano apunta a Petra, un argumento que este proyecto examinó
@@ -611,7 +611,7 @@ Libro, de Frederick Kiesler y Armand Bartos, está dos tercios bajo
 tierra; su cúpula blanca reproduce a escala arquitectónica la tapa de las
 tinajas de la Cueva 1, y se alza deliberadamente frente a un muro exento
 de basalto negro —los hijos de la luz y los hijos de las tinieblas,
-vertidos en hormigón y piedra—.{{ footnote(id="10") }} Se entra por un
+vertidos en hormigón y piedra—.{{ <footnote id="10" /> }} Se entra por un
 pasaje bajo semejante a la boca de una cueva. Collins, observando a la
 muchedumbre, se permitió una sola frase novelesca sobre aquello en que se
 convirtieron los rollos: «Cientos de miles de personas han esperado con
@@ -680,11 +680,11 @@ despiertas en el año uno, aún leídas en el año 81—.
 
 ## Lecturas adicionales
 
-- La entrada {% wiki(slug="apocalypse") %}Apocalipsis{% end %}, para el
+- La entrada {% <wiki slug="apocalypse"> %}Apocalipsis{% </wiki> %}, para el
   tratamiento completo de la era, el calendario y la distinción entre
   develamiento y catástrofe en la que este artículo se apoya.
-- Las entradas {% wiki(slug="elohim") %}Elohim{% end %} y
-  {% wiki(slug="plurality-of-gods") %}pluralidad de dioses{% end %},
+- Las entradas {% <wiki slug="elohim"> %}Elohim{% </wiki> %} y
+  {% <wiki slug="plurality-of-gods"> %}pluralidad de dioses{% </wiki> %},
   para el argumento del que 4QDeut(j) y 11QMelchizedek son los testigos
   manuscritos.
 - [El arcediano y el dragón](/articles/the-archdeacon-and-the-dragon/),

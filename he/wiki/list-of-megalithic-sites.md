@@ -28,14 +28,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "קטלוג עזר של אתרים ארכיאולוגיים מגליתיים"
-scope = "מהתקופה הנאוליתית הקדם־קרמית ועד התקופות הקדם־קולומביאניות; התמקדות עיקרית באתרים בעלי רלוונטיות ניכרת למסגרת"
-criteria_for_inclusion = "שימוש ניכר בגושי אבן גדולים (מגליתים); עדות לטכניקת בנייה מתקדמת; יישורים ארכיאואסטרונומיים מתועדים; בולטות תרבותית; או רלוונטיות למסגרת בעבודה הפרשנית של הקורפוס"
-date_ranges_represented = "מבסביבות 9600 לפנה״ס (גבקלי טפה ומכלול התקופה הנאוליתית הקדם־קרמית) עד בסביבות 1600 לספירה (סוף התקופה הקדם־קולומביאנית באנדים ובמסואמריקה)"
-catalogue_columns = "שם האתר; מקום; תיארוך מקובל; מאפייני בנייה; ארכיאואסטרונומיה היכן שרלוונטי; קריאת המסגרת"
-mainstream_archaeology_position = "האתרים הם תוצרים של ציוויליזציות אנושיות שהשתמשו בטכניקות בנייה מתועדות ההולמות את תקופותיהן; קריאות המסגרת של קדמוניות קיצונית או של סיוע חוץ־ארצי אינן מקובלות על הארכיאולוגיה המקובלת"
-framework_position = "רישום לפי אתר, בדרגה של כל תזה לגופה, כשתיאורי הארכאולוגיה המקובלת מובאים במלואם; שום אתר, כיוון או תיארוך מחדש אינו ראיה למסגרת"
-caveat = "הכיסוי סלקטיבי ולא ממצה; טענות התיארוך ומאפייני הבנייה הולכות בעקבות הקונצנזוס הארכיאולוגי המקובל היכן שהוא קיים, וטענות שנויות במחלוקת או חלופיות מסומנות במפורש"
+rows = [
+    ["type", "קטלוג עזר של אתרים ארכיאולוגיים מגליתיים"],
+    ["scope", "מהתקופה הנאוליתית הקדם־קרמית ועד התקופות הקדם־קולומביאניות; התמקדות עיקרית באתרים בעלי רלוונטיות ניכרת למסגרת"],
+    ["criteria_for_inclusion", "שימוש ניכר בגושי אבן גדולים (מגליתים); עדות לטכניקת בנייה מתקדמת; יישורים ארכיאואסטרונומיים מתועדים; בולטות תרבותית; או רלוונטיות למסגרת בעבודה הפרשנית של הקורפוס"],
+    ["date_ranges_represented", "מבסביבות 9600 לפנה״ס (גבקלי טפה ומכלול התקופה הנאוליתית הקדם־קרמית) עד בסביבות 1600 לספירה (סוף התקופה הקדם־קולומביאנית באנדים ובמסואמריקה)"],
+    ["catalogue_columns", "שם האתר; מקום; תיארוך מקובל; מאפייני בנייה; ארכיאואסטרונומיה היכן שרלוונטי; קריאת המסגרת"],
+    ["mainstream_archaeology_position", "האתרים הם תוצרים של ציוויליזציות אנושיות שהשתמשו בטכניקות בנייה מתועדות ההולמות את תקופותיהן; קריאות המסגרת של קדמוניות קיצונית או של סיוע חוץ־ארצי אינן מקובלות על הארכיאולוגיה המקובלת"],
+    ["framework_position", "רישום לפי אתר, בדרגה של כל תזה לגופה, כשתיאורי הארכאולוגיה המקובלת מובאים במלואם; שום אתר, כיוון או תיארוך מחדש אינו ראיה למסגרת"],
+    ["caveat", "הכיסוי סלקטיבי ולא ממצה; טענות התיארוך ומאפייני הבנייה הולכות בעקבות הקונצנזוס הארכיאולוגי המקובל היכן שהוא קיים, וטענות שנויות במחלוקת או חלופיות מסומנות במפורש"],
+]
 +++
 
 This entry catalogues megalithic sites of the ancient world — large stone structures whose construction features, dating, or astronomical alignments make them objects of substantial archaeological interest and, in many cases, objects of the Wheel of Heaven framework's interpretive engagement. *Megalith* derives from the Greek *megas* "great" + *lithos* "stone," and is used in archaeology to designate any structure incorporating large stone blocks as principal construction elements. The conventional archaeological literature treats the megalithic phenomenon as a feature of the Neolithic and Bronze Age periods (c. 9600 BCE through c. 1500 BCE in different regional contexts), with later megalithic traditions (Andean, Mesoamerican, sub-Saharan African) extending in some cases into the second millennium CE. The catalogue's scope encompasses this full range.
@@ -44,7 +46,7 @@ The corpus's interest in the catalogue is bifocal. At the level of mainstream ar
 
 The catalogue is paired with the [Ancient builders](../ancient-builders/) entry, which addresses the specific question of who built the various sites, and with the broader [Archaeoastronomy](../archaeoastronomy/) entry which addresses the systematic astronomical-alignment features of the relevant sites. The present catalogue addresses the sites themselves; the dedicated entries on each site develop the specific interpretive work at site-level depth where that work exists in the corpus.
 
-The reading on which the framework's interest depends is contested. Mainstream archaeology does not accept the framework's broader interpretive synthesis — does not accept that the megalithic record preserves operational evidence of non-terrestrial assistance, does not accept the extreme-antiquity dating claims of several sites in the alternative-archaeology tradition, and does not generally accept the broader ancient-astronaut interpretive frame. The catalogue handles this disagreement transparently. {% claim(type="inferred", id="woh-claim-0058") %}The conventional dating and the conventional archaeological account of each site are presented as the empirical baseline; the framework's adopted reading is registered separately.{% end %} Where the corpus's reading aligns with mainstream archaeology and merely contributes a different interpretive layer, no archaeological divergence is involved. Where the corpus adopts a non-mainstream dating or construction-feature claim, the divergence is explicitly flagged so that readers can assess the framework's contribution against the scholarly consensus.
+The reading on which the framework's interest depends is contested. Mainstream archaeology does not accept the framework's broader interpretive synthesis — does not accept that the megalithic record preserves operational evidence of non-terrestrial assistance, does not accept the extreme-antiquity dating claims of several sites in the alternative-archaeology tradition, and does not generally accept the broader ancient-astronaut interpretive frame. The catalogue handles this disagreement transparently. {% <claim type="inferred" id="woh-claim-0058"> %}The conventional dating and the conventional archaeological account of each site are presented as the empirical baseline; the framework's adopted reading is registered separately.{% </claim> %} Where the corpus's reading aligns with mainstream archaeology and merely contributes a different interpretive layer, no archaeological divergence is involved. Where the corpus adopts a non-mainstream dating or construction-feature claim, the divergence is explicitly flagged so that readers can assess the framework's contribution against the scholarly consensus.
 
 ## Methodology
 

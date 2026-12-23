@@ -66,9 +66,9 @@ filter, merge, and cite.
 
 ## How the table was built
 
-{% claim(type="inferred", id="woh-claim-0060") %}Each row is a passage in a
+{% <claim type="inferred" id="woh-claim-0060"> %}Each row is a passage in a
 primary text, read in a named edition, in which divine beings gather with a
-ruler.{% end %} The `scene_type` column says what kind of gathering it is:
+ruler.{% </claim> %} The `scene_type` column says what kind of gathering it is:
 
 - **assembly**: the gods gather to decide or to be addressed on a matter
   (*1 Kings* 22, *Enūma Eliš*, *Atra-ḫasīs*, the *Iliad*, Ovid, the *Völuspá*,

@@ -26,25 +26,27 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "数の象徴の概念。ヨハネの黙示録13:18の666を、創造から核の獲得の閾値までの人間の世代数として読む"
-value = "666 (Indo-Arabic numeral); χξϛ (Greek isopsephic representation: chi 600 + xi 60 + stigma 6); שש מאות ששים ושש (Hebrew transliteration)"
-principal_source = "ヨハネの黙示録13:18(原典テキスト)。*Let Us Welcome the Extra-Terrestrials*(ヴォリロン、1979年)と *Message from the Designers*(2005年)― コーパスの主要な解釈。*timeline.epub* ― 完成した人間という精緻化"
-core_articulation = "666 = 原初のエデンの実験室での創造から1945年の核の獲得の閾値までの人間の世代数。正典(LWTE-2:208–209)は最初の人間を 「およそ13,000年前」に置き、666 × 20 = 13,320年と計算する。紀元前11,375年(1945 − 13,320)という年代と、それを乙女座と獅子座の境界付近に置くことは、正典ではなくコーパス自身の計算である"
-mathematical_features = "三角数(T₃₆ = 666)。最初の七つの素数の平方の和(2² + 3² + 5² + 7² + 11² + 13² + 17² = 666)。ハーシャッド数(各桁の和で割り切れる)"
-precessional_calculation = "13,320年 ÷ 大月あたり2,160年 = 6.166大月。大年の半分(12,960年、ちょうど六大月)に近く、360年の超過がある。創造から黙示までの軌跡は歳差運動の周期のおよそ半分にわたる"
-distinguished_from = "主流のネロ・カエサルのゲマトリアによる読解(エイレナイオスとその後の学問的伝統)。616という異読(パピルス115)。宗教改革期の教皇を獣とみなす読解。現代の政治的人物への同定。陰謀論的な「獣の刻印」の読解"
-parallel_traditions = "Hebrew gematria tradition; Greek isopsephy tradition; Sanskrit-Indian numerical-symbolic traditions; Chinese numerical-symbolic traditions; Mesoamerican calendrical-numerical traditions; various indigenous numerical-symbolic traditions"
-status_in_framework = "コーパスの紀元前11,375年という創造の年代と、その歳差運動による年代学の、基礎となる年代学的・数学的な錨"
-principal_corpus_treatment = "*Let Us Welcome the Extra-Terrestrials*(ヴォリロン、1979年)、「The Apocalypse of the Final Nuclear Cataclysm」の節。*Message from the Designers*(2005年)。*timeline.epub* ― 完成した人間という精緻化"
+rows = [
+    ["type", "数の象徴の概念。ヨハネの黙示録13:18の666を、創造から核の獲得の閾値までの人間の世代数として読む"],
+    ["value", "666 (Indo-Arabic numeral); χξϛ (Greek isopsephic representation: chi 600 + xi 60 + stigma 6); שש מאות ששים ושש (Hebrew transliteration)"],
+    ["principal_source", "ヨハネの黙示録13:18(原典テキスト)。*Let Us Welcome the Extra-Terrestrials*(ヴォリロン、1979年)と *Message from the Designers*(2005年)― コーパスの主要な解釈。*timeline.epub* ― 完成した人間という精緻化"],
+    ["core_articulation", "666 = 原初のエデンの実験室での創造から1945年の核の獲得の閾値までの人間の世代数。正典(LWTE-2:208–209)は最初の人間を 「およそ13,000年前」に置き、666 × 20 = 13,320年と計算する。紀元前11,375年(1945 − 13,320)という年代と、それを乙女座と獅子座の境界付近に置くことは、正典ではなくコーパス自身の計算である"],
+    ["mathematical_features", "三角数(T₃₆ = 666)。最初の七つの素数の平方の和(2² + 3² + 5² + 7² + 11² + 13² + 17² = 666)。ハーシャッド数(各桁の和で割り切れる)"],
+    ["precessional_calculation", "13,320年 ÷ 大月あたり2,160年 = 6.166大月。大年の半分(12,960年、ちょうど六大月)に近く、360年の超過がある。創造から黙示までの軌跡は歳差運動の周期のおよそ半分にわたる"],
+    ["distinguished_from", "主流のネロ・カエサルのゲマトリアによる読解(エイレナイオスとその後の学問的伝統)。616という異読(パピルス115)。宗教改革期の教皇を獣とみなす読解。現代の政治的人物への同定。陰謀論的な「獣の刻印」の読解"],
+    ["parallel_traditions", "Hebrew gematria tradition; Greek isopsephy tradition; Sanskrit-Indian numerical-symbolic traditions; Chinese numerical-symbolic traditions; Mesoamerican calendrical-numerical traditions; various indigenous numerical-symbolic traditions"],
+    ["status_in_framework", "コーパスの紀元前11,375年という創造の年代と、その歳差運動による年代学の、基礎となる年代学的・数学的な錨"],
+    ["principal_corpus_treatment", "*Let Us Welcome the Extra-Terrestrials*(ヴォリロン、1979年)、「The Apocalypse of the Final Nuclear Cataclysm」の節。*Message from the Designers*(2005年)。*timeline.epub* ― 完成した人間という精緻化"],
+]
 +++
 
 **The Number of Man** is the value **666** — written in the Greek of Revelation
 13:18 as χξϛ — that the seer calls "the number of the beast." In the Wheel of
 Heaven framework, following Claude Vorilhon (Raël)'s reading in *Let Us Welcome
-the Extra-Terrestrials* (1979), {% claim(type="framework", id="woh-claim-0050") %}it is taken not as a cipher hiding a name but as
+the Extra-Terrestrials* (1979), {% <claim type="framework" id="woh-claim-0050"> %}it is taken not as a cipher hiding a name but as
 a literal count: the number of human generations that will have lived on Earth
 between the creation of the first finalized humans in the [Elohim](../elohim/)'s
-laboratories and the moment humanity first turned nuclear energy to destruction.{% end %}
+laboratories and the moment humanity first turned nuclear energy to destruction.{% </claim> %}
 At roughly twenty years to a generation, 666 generations span some 13,320 years,
 and counting back from the atomic threshold of 1945 — the corpus's arithmetic,
 not the canon's — places that first creation near the Virgo–Leo precessional

@@ -29,15 +29,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Метод толкования, читающий богов и божественных существ мифа как искажённую культурную память о реальных исторических фигурах — в современной форме это развитая цивилизация, принятая за богов"
-classical_origin = "Эвгемеризм, сформулированный Эвгемером Мессенским (ок. 340–260 гг. до н. э.) в *Hiera Anagraphē* (*Священной записи*); читал греческих богов как исторических царей и благодетелей, которых позднейшая традиция возвела в божественный статус"
-neo_euhemeristic_extension = "Видит за богами исторические фигуры, но не людей-царей, а технологически развитую цивилизацию, чьи возможности — полёт, медицина, металлургия, оружие — казались донаучным наблюдателям сверхъестественными"
-framework_relationship = "Рамка Wheel of Heaven читает миф неоэвгемеристически, но расширяет метод прецессионной астрономией (принцип удвоенной подписи, архитектура двенадцати эпох), рамкой продолжающегося альянса (Элохим как продолжающаяся реальность, а не только память) и конкретными исходными текстами Ворильона и Сенди"
-principal_contemporary_articulators = "Жан Сенди (1963–1972); Эрих фон Дэникен (*Chariots of the Gods?*, 1968); Захария Ситчин (*The 12th Planet*, 1976); Клод Ворильон (Раэль) (с 1974 года); Мауро Бильино; Пол Энтони Уоллис (*Escaping from Eden*, 2020); Робер Шарру"
-distinguished_from = "Классический эвгемеризм (боги как обожествлённые люди); гипотеза древних астронавтов (утверждение о содержании, а не метод прочтения); общепринятое сравнительное религиоведение (миф как культурно-символическое явление); сверхъестественно-теистические прочтения (боги как реальные сверхъестественные существа)"
-mainstream_scholarly_status = "Сам термин почти не употребляется в академической среде; наука рассматривает современную позицию как гипотезу «древних астронавтов» или «палеоконтакта» и отвергает её как псевдонауку. Классический эвгемеризм — хорошо изученная категория истории религии"
-status_in_framework = "Основополагающий метод; интерпретационная категория, помещающая рамку в более долгую историю прочтения мифа как истории и поддерживающая её сопоставления между традициями"
-principal_corpus_treatment = "Работы Жана Сенди (1963–1972) последовательно читают Еврейскую Библию неоэвгемеристически; рассказы Ворильона о контакте дают рамке её первичный исходный текст; корпус объединяет оба с прецессионной астрономией и рамкой продолжающегося альянса"
+rows = [
+    ["type", "Метод толкования, читающий богов и божественных существ мифа как искажённую культурную память о реальных исторических фигурах — в современной форме это развитая цивилизация, принятая за богов"],
+    ["classical_origin", "Эвгемеризм, сформулированный Эвгемером Мессенским (ок. 340–260 гг. до н. э.) в *Hiera Anagraphē* (*Священной записи*); читал греческих богов как исторических царей и благодетелей, которых позднейшая традиция возвела в божественный статус"],
+    ["neo_euhemeristic_extension", "Видит за богами исторические фигуры, но не людей-царей, а технологически развитую цивилизацию, чьи возможности — полёт, медицина, металлургия, оружие — казались донаучным наблюдателям сверхъестественными"],
+    ["framework_relationship", "Рамка Wheel of Heaven читает миф неоэвгемеристически, но расширяет метод прецессионной астрономией (принцип удвоенной подписи, архитектура двенадцати эпох), рамкой продолжающегося альянса (Элохим как продолжающаяся реальность, а не только память) и конкретными исходными текстами Ворильона и Сенди"],
+    ["principal_contemporary_articulators", "Жан Сенди (1963–1972); Эрих фон Дэникен (*Chariots of the Gods?*, 1968); Захария Ситчин (*The 12th Planet*, 1976); Клод Ворильон (Раэль) (с 1974 года); Мауро Бильино; Пол Энтони Уоллис (*Escaping from Eden*, 2020); Робер Шарру"],
+    ["distinguished_from", "Классический эвгемеризм (боги как обожествлённые люди); гипотеза древних астронавтов (утверждение о содержании, а не метод прочтения); общепринятое сравнительное религиоведение (миф как культурно-символическое явление); сверхъестественно-теистические прочтения (боги как реальные сверхъестественные существа)"],
+    ["mainstream_scholarly_status", "Сам термин почти не употребляется в академической среде; наука рассматривает современную позицию как гипотезу «древних астронавтов» или «палеоконтакта» и отвергает её как псевдонауку. Классический эвгемеризм — хорошо изученная категория истории религии"],
+    ["status_in_framework", "Основополагающий метод; интерпретационная категория, помещающая рамку в более долгую историю прочтения мифа как истории и поддерживающая её сопоставления между традициями"],
+    ["principal_corpus_treatment", "Работы Жана Сенди (1963–1972) последовательно читают Еврейскую Библию неоэвгемеристически; рассказы Ворильона о контакте дают рамке её первичный исходный текст; корпус объединяет оба с прецессионной астрономией и рамкой продолжающегося альянса"],
+]
 +++
 
 **Neo-Euhemerism** is the interpretive method that reads the gods and divine
@@ -49,9 +51,9 @@ updates **Euhemerism**, the ancient Greek approach named for
 kings elevated to divine status after their deaths. The classical method treated
 the historical figures behind the gods as exceptional humans; the neo-
 extension replaces "exceptional humans" with "advanced visitors" and keeps
-everything else. {% claim(type="framework", id="woh-claim-0064") %}In the [Wheel of Heaven](../wheel-of-heaven/) framework it is
+everything else. {% <claim type="framework" id="woh-claim-0064"> %}In the [Wheel of Heaven](../wheel-of-heaven/) framework it is
 the working method behind reading the [Elohim](../elohim/) as the historical
-civilization that the world's scriptures remember as gods.{% end %}
+civilization that the world's scriptures remember as gods.{% </claim> %}
 
 ## Euhemerus and the classical method
 
@@ -107,10 +109,10 @@ describe.
 
 The reading became a recognisable position in the mid-twentieth century, though
 its practitioners rarely used the word "euhemerism." **Jean Sendy** read the
-Hebrew Bible this way from 1963 onward; {% wiki(slug="erich-von-daniken") %}**Erich von Däniken**{% end %}'s *Chariots of the
-Gods?* (1968) carried a similar thesis to a mass audience; {% wiki(slug="zecharia-sitchin") %}**Zecharia Sitchin**{% end %}'s
+Hebrew Bible this way from 1963 onward; {% <wiki slug="erich-von-daniken"> %}**Erich von Däniken**{% </wiki> %}'s *Chariots of the
+Gods?* (1968) carried a similar thesis to a mass audience; {% <wiki slug="zecharia-sitchin"> %}**Zecharia Sitchin**{% </wiki> %}'s
 *The 12th Planet* (1976) and the *Earth Chronicles* built the most detailed
-single system, identifying the Sumerian {% wiki(slug="anunnaki") %}Anunnaki{% end %} with visitors from a putative
+single system, identifying the Sumerian {% <wiki slug="anunnaki"> %}Anunnaki{% </wiki> %} with visitors from a putative
 planet Nibiru; **Robert Charroux** developed a French popular version; and
 **Mauro Biglino** and **Paul Anthony Wallis** carried the reading into close work
 on the biblical text. Most of this literature is filed by scholarship under the

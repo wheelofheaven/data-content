@@ -29,15 +29,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "神話の神々や神的存在を、実在した歴史上の人物についての歪んだ文化的記憶として読む解釈の方法 ― その現代的な形では、神々と取り違えられた高度な文明として読む"
-classical_origin = "エウヘメリズム。メッセネのエウヘメロス(紀元前340–260年頃)が *Hiera Anagraphē*(『聖なる碑文』)で定式化した。ギリシアの神々を、後の伝統によって神の地位に高められた歴史上の王や恩人として読んだ"
-neo_euhemeristic_extension = "神々の背後にいる歴史上の人物を、人間の王ではなく、その能力 ― 飛行、医術、冶金、兵器 ― が前科学的な観察者には超自然的に見えた、技術的に高度な文明とみなす"
-framework_relationship = "Wheel of Heaven の枠組みは神話をネオ・エウヘメリズム的に読むが、その方法を歳差運動の天文学(二重の署名の原理、十二の時代の構造)、継続する同盟の枠組み(エロヒムは記憶だけでなく現在も続く現実である)、そしてヴォリロンとサンディの特定の原典テキストによって拡張する"
-principal_contemporary_articulators = "ジャン・サンディ(1963–1972年)。エーリッヒ・フォン・デニケン(*Chariots of the Gods?*、1968年)。ゼカリア・シッチン(*The 12th Planet*、1976年)。クロード・ヴォリロン(ラエル)(1974年以降)。マウロ・ビリーノ。ポール・アンソニー・ウォリス(*Escaping from Eden*、2020年)。ロベール・シャルー"
-distinguished_from = "古典的なエウヘメリズム(神格化された人間としての神々)。古代宇宙飛行士仮説(読解の方法ではなく内容についての主張)。主流の比較宗教学(文化的・象徴的な現象としての神話)。超自然的有神論の読解(実在する超自然的存在としての神々)"
-mainstream_scholarly_status = "この用語自体は学術的にはほとんど通用していない。学界は現代の立場を「古代宇宙飛行士」仮説または「古代接触(パレオコンタクト)」仮説として扱い、疑似科学として退けている。古典的なエウヘメリズムは宗教史においてよく研究された範疇である"
-status_in_framework = "基礎となる方法。神話を歴史として読むより長い歴史の中にこの枠組みを位置づけ、その伝統横断的な比較を支える解釈上の範疇"
-principal_corpus_treatment = "ジャン・サンディの著作(1963–1972年)は、ヘブライ語聖書を一貫してネオ・エウヘメリズム的に読む。ヴォリロンの接触の記述がこの枠組みの主要な原典テキストを提供する。コーパスは両者を歳差運動の天文学と継続する同盟の枠組みと統合する"
+rows = [
+    ["type", "神話の神々や神的存在を、実在した歴史上の人物についての歪んだ文化的記憶として読む解釈の方法 ― その現代的な形では、神々と取り違えられた高度な文明として読む"],
+    ["classical_origin", "エウヘメリズム。メッセネのエウヘメロス(紀元前340–260年頃)が *Hiera Anagraphē*(『聖なる碑文』)で定式化した。ギリシアの神々を、後の伝統によって神の地位に高められた歴史上の王や恩人として読んだ"],
+    ["neo_euhemeristic_extension", "神々の背後にいる歴史上の人物を、人間の王ではなく、その能力 ― 飛行、医術、冶金、兵器 ― が前科学的な観察者には超自然的に見えた、技術的に高度な文明とみなす"],
+    ["framework_relationship", "Wheel of Heaven の枠組みは神話をネオ・エウヘメリズム的に読むが、その方法を歳差運動の天文学(二重の署名の原理、十二の時代の構造)、継続する同盟の枠組み(エロヒムは記憶だけでなく現在も続く現実である)、そしてヴォリロンとサンディの特定の原典テキストによって拡張する"],
+    ["principal_contemporary_articulators", "ジャン・サンディ(1963–1972年)。エーリッヒ・フォン・デニケン(*Chariots of the Gods?*、1968年)。ゼカリア・シッチン(*The 12th Planet*、1976年)。クロード・ヴォリロン(ラエル)(1974年以降)。マウロ・ビリーノ。ポール・アンソニー・ウォリス(*Escaping from Eden*、2020年)。ロベール・シャルー"],
+    ["distinguished_from", "古典的なエウヘメリズム(神格化された人間としての神々)。古代宇宙飛行士仮説(読解の方法ではなく内容についての主張)。主流の比較宗教学(文化的・象徴的な現象としての神話)。超自然的有神論の読解(実在する超自然的存在としての神々)"],
+    ["mainstream_scholarly_status", "この用語自体は学術的にはほとんど通用していない。学界は現代の立場を「古代宇宙飛行士」仮説または「古代接触(パレオコンタクト)」仮説として扱い、疑似科学として退けている。古典的なエウヘメリズムは宗教史においてよく研究された範疇である"],
+    ["status_in_framework", "基礎となる方法。神話を歴史として読むより長い歴史の中にこの枠組みを位置づけ、その伝統横断的な比較を支える解釈上の範疇"],
+    ["principal_corpus_treatment", "ジャン・サンディの著作(1963–1972年)は、ヘブライ語聖書を一貫してネオ・エウヘメリズム的に読む。ヴォリロンの接触の記述がこの枠組みの主要な原典テキストを提供する。コーパスは両者を歳差運動の天文学と継続する同盟の枠組みと統合する"],
+]
 +++
 
 **Neo-Euhemerism** is the interpretive method that reads the gods and divine
@@ -49,9 +51,9 @@ updates **Euhemerism**, the ancient Greek approach named for
 kings elevated to divine status after their deaths. The classical method treated
 the historical figures behind the gods as exceptional humans; the neo-
 extension replaces "exceptional humans" with "advanced visitors" and keeps
-everything else. {% claim(type="framework", id="woh-claim-0064") %}In the [Wheel of Heaven](../wheel-of-heaven/) framework it is
+everything else. {% <claim type="framework" id="woh-claim-0064"> %}In the [Wheel of Heaven](../wheel-of-heaven/) framework it is
 the working method behind reading the [Elohim](../elohim/) as the historical
-civilization that the world's scriptures remember as gods.{% end %}
+civilization that the world's scriptures remember as gods.{% </claim> %}
 
 ## Euhemerus and the classical method
 
@@ -107,10 +109,10 @@ describe.
 
 The reading became a recognisable position in the mid-twentieth century, though
 its practitioners rarely used the word "euhemerism." **Jean Sendy** read the
-Hebrew Bible this way from 1963 onward; {% wiki(slug="erich-von-daniken") %}**Erich von Däniken**{% end %}'s *Chariots of the
-Gods?* (1968) carried a similar thesis to a mass audience; {% wiki(slug="zecharia-sitchin") %}**Zecharia Sitchin**{% end %}'s
+Hebrew Bible this way from 1963 onward; {% <wiki slug="erich-von-daniken"> %}**Erich von Däniken**{% </wiki> %}'s *Chariots of the
+Gods?* (1968) carried a similar thesis to a mass audience; {% <wiki slug="zecharia-sitchin"> %}**Zecharia Sitchin**{% </wiki> %}'s
 *The 12th Planet* (1976) and the *Earth Chronicles* built the most detailed
-single system, identifying the Sumerian {% wiki(slug="anunnaki") %}Anunnaki{% end %} with visitors from a putative
+single system, identifying the Sumerian {% <wiki slug="anunnaki"> %}Anunnaki{% </wiki> %} with visitors from a putative
 planet Nibiru; **Robert Charroux** developed a French popular version; and
 **Mauro Biglino** and **Paul Anthony Wallis** carried the reading into close work
 on the biblical text. Most of this literature is filed by scholarship under the

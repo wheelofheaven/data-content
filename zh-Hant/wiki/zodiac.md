@@ -28,18 +28,20 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "沿黃道分布的星座帶；歲差世界時代所依據的觀測框架"
-definition = "黃道兩側各延伸約 8° 的天空帶，劃分為十二個星座區域，以小型形象（動物、人物與無生命物）命名，太陽、月亮與行星在其視運動中穿行其間"
-the_twelve_signs = "白羊座（公羊）、金牛座（公牛）、雙子座（雙胞胎）、巨蟹座（螃蟹）、獅子座（獅子）、處女座（處女）、天秤座（天秤）、天蠍座（蠍子）、射手座（弓箭手）、摩羯座（海山羊）、水瓶座（持水者）、雙魚座（雙魚）"
-six_paired_oppositions = "白羊座↔天秤座、金牛座↔天蠍座、雙子座↔射手座、巨蟹座↔摩羯座、獅子座↔水瓶座、處女座↔雙魚座——產生雙重署名原則的六條軸線"
-ecliptic_basis = "黃道——太陽相對於恆星背景的視年路徑，由地球繞太陽的公轉運動產生，與天球赤道傾斜約 23.44°"
-constellational_basis = "十二個星座沿黃道所佔的角度範圍各不相同（現代 IAU 邊界；古典占星用法中理想化為每宮 30°）；各星座大小不一——處女座最大，巨蟹座最小"
-mechanism_of_precessional_relevance = "春分點以每約 2,160 年一個星座的速度在黃道上向後（向西）歲差移動，產生歲差時代序列（摩羯座 → 射手座 → 天蠍座 → …… → 雙魚座 → 水瓶座 → 回到摩羯座）"
-framework_reading = "黃道帶作為耶洛因的工程工具——為其地球計畫所設計的長期曆法，其名稱與兩兩相對的結構是功能性特徵，而非神秘的慣例"
-zodiacal_names_origin = "依語料的解讀，是耶洛因自己對十二個黃道區段的簡稱，經由洪水後的文化傳遞為人類文明所繼承，並在保留十二分結構的同時有所改動"
-distinguished_from = "主流占星學的回歸黃道帶（星座與季節位置掛鉤，而非與實際星座對應，與歲差脫鉤）；各文化中相當於黃道帶的體系（中國的十二生肖循環、印度的 nakshatra 體系、中美洲的曆法傳統），以各自的框架承載平行的內容；以及更廣泛的天文星座集合（88 個 IAU 星座，十二個黃道星座是其子集）"
-status_in_framework = "基礎性；黃道帶是世界時代年表在觀測—象徵上的補充，兩者共同構成語料的宇宙—年代架構"
-principal_corpus_treatment = "*timeline.epub*，尤其是天秤座章節的〈作為工程工具的黃道框架〉；Jean Sendy，*L'ère du Verseau*（1970），論摩西對黃道象徵的運用（*religion zodiacale*）"
+rows = [
+    ["type", "沿黃道分布的星座帶；歲差世界時代所依據的觀測框架"],
+    ["definition", "黃道兩側各延伸約 8° 的天空帶，劃分為十二個星座區域，以小型形象（動物、人物與無生命物）命名，太陽、月亮與行星在其視運動中穿行其間"],
+    ["the_twelve_signs", "白羊座（公羊）、金牛座（公牛）、雙子座（雙胞胎）、巨蟹座（螃蟹）、獅子座（獅子）、處女座（處女）、天秤座（天秤）、天蠍座（蠍子）、射手座（弓箭手）、摩羯座（海山羊）、水瓶座（持水者）、雙魚座（雙魚）"],
+    ["six_paired_oppositions", "白羊座↔天秤座、金牛座↔天蠍座、雙子座↔射手座、巨蟹座↔摩羯座、獅子座↔水瓶座、處女座↔雙魚座——產生雙重署名原則的六條軸線"],
+    ["ecliptic_basis", "黃道——太陽相對於恆星背景的視年路徑，由地球繞太陽的公轉運動產生，與天球赤道傾斜約 23.44°"],
+    ["constellational_basis", "十二個星座沿黃道所佔的角度範圍各不相同（現代 IAU 邊界；古典占星用法中理想化為每宮 30°）；各星座大小不一——處女座最大，巨蟹座最小"],
+    ["mechanism_of_precessional_relevance", "春分點以每約 2,160 年一個星座的速度在黃道上向後（向西）歲差移動，產生歲差時代序列（摩羯座 → 射手座 → 天蠍座 → …… → 雙魚座 → 水瓶座 → 回到摩羯座）"],
+    ["framework_reading", "黃道帶作為耶洛因的工程工具——為其地球計畫所設計的長期曆法，其名稱與兩兩相對的結構是功能性特徵，而非神秘的慣例"],
+    ["zodiacal_names_origin", "依語料的解讀，是耶洛因自己對十二個黃道區段的簡稱，經由洪水後的文化傳遞為人類文明所繼承，並在保留十二分結構的同時有所改動"],
+    ["distinguished_from", "主流占星學的回歸黃道帶（星座與季節位置掛鉤，而非與實際星座對應，與歲差脫鉤）；各文化中相當於黃道帶的體系（中國的十二生肖循環、印度的 nakshatra 體系、中美洲的曆法傳統），以各自的框架承載平行的內容；以及更廣泛的天文星座集合（88 個 IAU 星座，十二個黃道星座是其子集）"],
+    ["status_in_framework", "基礎性；黃道帶是世界時代年表在觀測—象徵上的補充，兩者共同構成語料的宇宙—年代架構"],
+    ["principal_corpus_treatment", "*timeline.epub*，尤其是天秤座章節的〈作為工程工具的黃道框架〉；Jean Sendy，*L'ère du Verseau*（1970），論摩西對黃道象徵的運用（*religion zodiacale*）"],
+]
 +++
 
 The **Zodiac** (Greek: ζῳδιακὸς κύκλος, *zōidiakos kyklos*, "circle of small
@@ -57,10 +59,10 @@ astronomy through Greek systematisation into modern astronomy and astrology
 alike.
 
 The zodiac matters to the Wheel of Heaven framework as the constellational
-backbone of its chronology. {% claim(type="framework", id="woh-claim-0003") %}The twelve signs name the twelve **precessional
+backbone of its chronology. {% <claim type="framework" id="woh-claim-0003"> %}The twelve signs name the twelve **precessional
 ages** — the roughly 2,160-year intervals through which the
 [precession of the equinoxes](../precession/) carries the spring equinox point
-backward around the [Great Year](../great-year/) of about 25,920 years.{% end %} On the
+backward around the [Great Year](../great-year/) of about 25,920 years.{% </claim> %} On the
 framework's reading the zodiac is not a mystical inheritance but an engineering
 instrument: the long-duration calendar the [Elohim](../elohim/) used to organise
 their project on Earth, its names and structure inherited — and mythologised —
@@ -181,18 +183,18 @@ The reading has a scholarly lineage. Its cross-cultural half rests on *Hamlet's
 Mill* (Giorgio de Santillana and Hertha von Dechend, 1969), the study of
 precession encoded in world mythology that the corpus adopts as interpretive
 infrastructure — honestly, as an inferred reading rather than settled
-fact.{{ cite(id="hamlets-mill", text="[1]", title="de Santillana & von Dechend, *Hamlet's Mill* (1969) — precessional content encoded in cross-cultural myth") }}
+fact.{{ <cite id="hamlets-mill" text="[1]" title="de Santillana & von Dechend, *Hamlet's Mill* (1969) — precessional content encoded in cross-cultural myth" /> }}
 Its biblical half draws on **讓·桑迪**, whose *L'ère du Verseau* (1970) reads
 Moses as working through a *religion zodiacale*: aware that the equinox had moved
 from Taurus into Aries, he cast the Golden Calf as a "calf, son of the Bull" —
 the old bull-cult surviving illegitimately into the age of the
-ram.{{ cite(id="the-coming-of-the-gods", text="[2]", title="Sendy, *L'Ère du Verseau* (1970) — Moses and the religion zodiacale; the precessional reading of biblical symbolism") }}
+ram.{{ <cite id="the-coming-of-the-gods" text="[2]" title="Sendy, *L'Ère du Verseau* (1970) — Moses and the religion zodiacale; the precessional reading of biblical symbolism" /> }}
 Sendy carries the same logic into the next age: Christianity as a *religion
 zodiacale* of Pisces, with the fish as its emblem and the Virgin as the paired
 opposite sign. The nineteenth-century "Gospel in the Stars" writers — Frances
 Rolleston, Joseph Seiss, Ethelbert Bullinger — pressed a related case that the
 constellations encode a Hebrew salvation
-narrative;{{ cite(id="mazzaroth-rolleston", text="[3]", title="Rolleston, *Mazzaroth; or, The Constellations* (1862)") }}{{ cite(id="the-gospels-in-the-stars", text="[4]", title="Seiss, *The Gospel in the Stars* (1882)") }}
+narrative;{{ <cite id="mazzaroth-rolleston" text="[3]" title="Rolleston, *Mazzaroth; or, The Constellations* (1862)" /> }}{{ <cite id="the-gospels-in-the-stars" text="[4]" title="Seiss, *The Gospel in the Stars* (1882)" /> }}
 the framework takes their evidence of an old zodiacal-encoding awareness
 seriously without endorsing the Christian reading they built on it. David
 Ulansey's account of the Mithraic *tauroctony* as a star-map of the

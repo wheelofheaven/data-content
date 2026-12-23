@@ -30,15 +30,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "末世論—宇宙論概念；人類若能成功度過水瓶座時代門檻，便可獲得的生活形式"
-principal_corpus_articulation = "沃里隆在《來自設計者的訊息》中的佛教一節（佛教覺悟的隱喻）；救贖論的雙重道路段落；語料時間線材料中關於七項特徵的表述"
-seven_principal_characteristics = "（1）透過奈米技術與自動化消除物質匱乏；（2）透過生物性回春與運算延續大幅延長壽命；（3）透過新誡命轉變社會與政治生活；（4）運算延續作為個人身分的一種選擇；（5）培養包括心靈感應在內的認知能力；（6）適合科學成熟時代的新靈性；（7）成熟為具創造能力的文明"
-contingent_realization = "取決於人類集體能否度過水瓶座時代門檻；並非自動實現，而是取決於廣大人口中個人選擇的累積效應"
-distinguished_from = "水瓶座時代（黃金時代可能在其中出現的更廣泛天文時期）；啟示（門檻—揭示的時刻）；網路樂園主義（當代的美學表述）；宇宙鏈（更廣泛的承續框架）；伊甸（原初的歷史黃金時代）"
-relationship_to_eden = "伊甸作為原初的歷史黃金時代——最初的人類與其造者和諧共處的實驗室；水瓶座時代的黃金時代則是在全球文明尺度上恢復並延伸此狀態"
-parallel_cross_cultural_traditions = "希臘／羅馬的人類時代（赫西俄德、奧維德）；印度教的 Satya/Treta/Dvapara/Kali 時（yuga）循環；中美洲長紀曆；佛教彌勒；北歐諸神黃昏及其再生；波斯瑣羅亞斯德教的 Frashokereti；中國的循環傳統；各種原住民的更新預言"
-contemporary_articulations = "Kurzweil's Singularity; e/acc movement; abundance-economy tradition (Diamandis, Kotler); broader 'Great Awakening' cultural engagement"
-status_in_framework = "基礎的末世論—宇宙論概念；成功度過水瓶座時代的內涵；宇宙鏈的傳承門檻"
+rows = [
+    ["type", "末世論—宇宙論概念；人類若能成功度過水瓶座時代門檻，便可獲得的生活形式"],
+    ["principal_corpus_articulation", "沃里隆在《來自設計者的訊息》中的佛教一節（佛教覺悟的隱喻）；救贖論的雙重道路段落；語料時間線材料中關於七項特徵的表述"],
+    ["seven_principal_characteristics", "（1）透過奈米技術與自動化消除物質匱乏；（2）透過生物性回春與運算延續大幅延長壽命；（3）透過新誡命轉變社會與政治生活；（4）運算延續作為個人身分的一種選擇；（5）培養包括心靈感應在內的認知能力；（6）適合科學成熟時代的新靈性；（7）成熟為具創造能力的文明"],
+    ["contingent_realization", "取決於人類集體能否度過水瓶座時代門檻；並非自動實現，而是取決於廣大人口中個人選擇的累積效應"],
+    ["distinguished_from", "水瓶座時代（黃金時代可能在其中出現的更廣泛天文時期）；啟示（門檻—揭示的時刻）；網路樂園主義（當代的美學表述）；宇宙鏈（更廣泛的承續框架）；伊甸（原初的歷史黃金時代）"],
+    ["relationship_to_eden", "伊甸作為原初的歷史黃金時代——最初的人類與其造者和諧共處的實驗室；水瓶座時代的黃金時代則是在全球文明尺度上恢復並延伸此狀態"],
+    ["parallel_cross_cultural_traditions", "希臘／羅馬的人類時代（赫西俄德、奧維德）；印度教的 Satya/Treta/Dvapara/Kali 時（yuga）循環；中美洲長紀曆；佛教彌勒；北歐諸神黃昏及其再生；波斯瑣羅亞斯德教的 Frashokereti；中國的循環傳統；各種原住民的更新預言"],
+    ["contemporary_articulations", "Kurzweil's Singularity; e/acc movement; abundance-economy tradition (Diamandis, Kotler); broader 'Great Awakening' cultural engagement"],
+    ["status_in_framework", "基礎的末世論—宇宙論概念；成功度過水瓶座時代的內涵；宇宙鏈的傳承門檻"],
+]
 +++
 
 **The Golden Age** is, in the Wheel of Heaven framework, the form of life that
@@ -58,19 +60,19 @@ age; and the maturation of humanity into a creating civilization able to carry
 the alliance's work to other worlds.
 
 The term is stated directly by [Raël](../rael/) in
-*Message from the Designers*.{{ cite(id="intelligent-design-message-from-the-designers", text="[1]", title="*Message from the Designers* — the consolidated English-language Raëlian source in which the Golden Age content is articulated.") }}
+*Message from the Designers*.{{ <cite id="intelligent-design-message-from-the-designers" text="[1]" title="*Message from the Designers* — the consolidated English-language Raëlian source in which the Golden Age content is articulated." /> }}
 Its clearest single statement comes in the "Buddhism" section of
 *Extra-Terrestrials Took Me to Their Planet* (1975), where Buddhist
 enlightenment is read not as an individual escape from rebirth but as a figure
 for a collective one — humanity's release from a cycle of self-destruction into
 *"a golden age of civilization in which science serves the people, thus
 producing an earthly paradise, where the blind can see and the deaf can hear by
-scientific means."*{{ cite(id="extraterrestrials-took-me-to-their-planet", text="[2]", title="Vorilhon, *Extra-Terrestrials Took Me to Their Planet* (1975) — the Buddhism section, the soteriological dual-path passage, and the 'golden age of interplanetary civilization' framing.") }}
+scientific means."*{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Vorilhon, *Extra-Terrestrials Took Me to Their Planet* (1975) — the Buddhism section, the soteriological dual-path passage, and the 'golden age of interplanetary civilization' framing." /> }}
 The "devils" that must be resisted are named plainly as aggression toward other
 people and toward nature; the "state of bliss" is a scientific-civilizational
 arrangement, not a metaphysical state. The closing phrase recasts the messianic
-promise of {% libref(book="isaiah", chapter=35, verse=5) %}Isaiah 35:5–6{% end %}
-as a technological rather than a miraculous restoration.{{ cite(id="isaiah", text="[4]", title="Isaiah 35:5–6 — the messianic-restoration passage echoed in the Buddhism-section Golden Age articulation.") }}
+promise of {% <libref book="isaiah" chapter={35} verse={5}> %}Isaiah 35:5–6{% </libref> %}
+as a technological rather than a miraculous restoration.{{ <cite id="isaiah" text="[4]" title="Isaiah 35:5–6 — the messianic-restoration passage echoed in the Buddhism-section Golden Age articulation." /> }}
 
 The Golden Age is kept distinct from the concepts nearest to it. The
 [Age of Aquarius](../../timeline/age-of-aquarius/) is the broader astronomical period
@@ -90,7 +92,7 @@ The phrase itself is Greek. Hesiod's *Works and Days* (c. 700 BCE) opens the
 Western tradition with five descending races of humanity — golden
 (χρύσεον γένος, *chryseon genos*), silver, bronze, heroic, and iron — the first
 living "as gods," without toil or sorrow, and each successive race falling
-further from that condition.{{ cite(id="theogony-and-works-and-days", text="[3]", title="Hesiod, *Works and Days*, lines 109–201 — the five descending races of humanity.") }}
+further from that condition.{{ <cite id="theogony-and-works-and-days" text="[3]" title="Hesiod, *Works and Days*, lines 109–201 — the five descending races of humanity." /> }}
 The gold is symbolic rather than literal: gold ranked highest in the classical
 scale of value, so a "golden" age named the highest quality of life, not an
 abundance of the metal. Strictly, Hesiod counted *races* (γένος, *genos*), not
@@ -115,7 +117,7 @@ discarding it. It reads the past Golden Age as literal history rather than
 symbol: [Eden](../eden/) was the laboratory in which the first humans lived in
 harmony with their makers, taught and provided for by the creators who had
 synthesized them — the historical Golden Age the older myths
-remember.{{ cite(id="the-book-which-tells-the-truth", text="[11]", title="Vorilhon, *The Book Which Tells the Truth* (1974) — the foundational Raëlian source preceding the *Extra-Terrestrials* volume.") }}
+remember.{{ <cite id="the-book-which-tells-the-truth" text="[11]" title="Vorilhon, *The Book Which Tells the Truth* (1974) — the foundational Raëlian source preceding the *Extra-Terrestrials* volume." /> }}
 The pro-human [Lucifer](../lucifer/) faction, exiled to Earth for disclosing
 that origin to humanity, remained among them; the memory of a lost age of ease
 under the "gods" is, on this reading, the memory of that laboratory. The Golden
@@ -126,11 +128,11 @@ shape is cyclical, closer to the Hindu yuga pattern than to Hesiod's straight
 decline: a past golden condition, a long intervening development, and a golden
 condition regained.
 
-The seven characteristics describe that regained condition concretely. {% claim(type="framework", id="woh-claim-0033") %}Material
+The seven characteristics describe that regained condition concretely. {% <claim type="framework" id="woh-claim-0033"> %}Material
 scarcity is dissolved by molecular manufacturing and full automation —
 *"nanotechnology will make agriculture and heavy industry redundant,"* in the
 source's phrase — so that the economic problem shifts from producing enough to
-distributing abundance{% end %}; this dimension is the subject of the
+distributing abundance{% </claim> %}; this dimension is the subject of the
 [Paradism](../paradism/) entry. Longevity is extended through biological
 rejuvenation, with computational continuation offered as a further option for
 personal identity. The [New Commandments](../new-commandments/) —
@@ -146,11 +148,11 @@ matures into a creating civilization in its own right — the point at which the
 [Cosmic Chain](../cosmic-chain/) turns and Earth's humanity becomes a maker of
 new humanities.
 
-The Golden Age is contingent, not fated. {% claim(type="framework", id="woh-claim-0015") %}Its realization depends on humanity's
+The Golden Age is contingent, not fated. {% <claim type="framework" id="woh-claim-0015"> %}Its realization depends on humanity's
 collective handling of the Aquarian-age threshold — the management of nuclear
 and other self-destructive capacities, the implementation of the New
 Commandments, and the preparation for open contact at the
-[Embassy](../embassy/).{% end %}{{ cite(id="lets-welcome-the-extraterrestrials", text="[12]", title="Vorilhon, *Let's Welcome the Extraterrestrials* (1979) — the embassy project and the Aquarian transition.") }}
+[Embassy](../embassy/).{% </claim> %}{{ <cite id="lets-welcome-the-extraterrestrials" text="[12]" title="Vorilhon, *Let's Welcome the Extraterrestrials* (1979) — the embassy project and the Aquarian transition." /> }}
 Raël frames the alternatives as a single choice with two outcomes: *"Either you
 will know the Golden Age on Earth because of your efforts which have contributed
 to world peace and the awakening of Mankind, or Humanity will destroy itself and
@@ -195,7 +197,7 @@ The **Hindu yuga cycle** is the closest structural parallel. Its four ages —
 Satya (or Kṛta), Treta, Dvapara, and Kali — descend from a first age of perfect
 *dharma* to the present age of conflict, then begin again, the whole *mahā-yuga*
 running some 4,320,000 years in the standard
-reckoning.{{ cite(id="bhagavad-gita", text="[5]", title="*Bhagavad Gita* — principal Hindu textual engagement with the yuga cycle.") }}
+reckoning.{{ <cite id="bhagavad-gita" text="[5]" title="*Bhagavad Gita* — principal Hindu textual engagement with the yuga cycle." /> }}
 Like the corpus framework, it pairs a lost golden condition with an eventual
 return and runs cyclically rather than as a one-way decline; unlike it, the yuga
 durations are vast and astronomical, and the mechanism is cosmic law rather than
@@ -209,20 +211,20 @@ religious rather than civilizational; the Raëlian movement's own registration o
 Raël in a Maitreya-like role is a claim internal to that tradition. The
 **Mahdi** traditions of Sunni and Shia Islam await a rightly-guided restorer
 (in Twelver Shi'ism, the occulted Twelfth
-Imam);{{ cite(id="the-qur-an", text="[8]", title="*The Qur'an* — the textual source standing behind the Mahdi eschatological tradition.") }}
+Imam);{{ <cite id="the-qur-an" text="[8]" title="*The Qur'an* — the textual source standing behind the Mahdi eschatological tradition." /> }}
 the **Christian millennial** traditions read a thousand-year reign from
-{% libref(book="revelation", chapter=20) %}Revelation 20{% end %}, placed
+{% <libref book="revelation" chapter={20}> %}Revelation 20{% </libref> %}, placed
 variously before, after, or allegorically within
-history.{{ cite(id="revelation", text="[9]", title="Revelation 20 — the New Testament basis for the Christian millennial thousand-year reign.") }}
+history.{{ <cite id="revelation" text="[9]" title="Revelation 20 — the New Testament basis for the Christian millennial thousand-year reign." /> }}
 These are future-eschatological parallels within distinct religious framings,
 and the differences — a personal savior, a supernatural consummation — are real
 and preserved.
 
 Other traditions carry the renewal without a single mediator. The Norse
 **Ragnarök** ends one world-order and regenerates another, repeopled by Líf and
-Lífþrasir;{{ cite(id="prose-edda", text="[6]", title="Snorri Sturluson, *Prose Edda* (c. 1220 CE) — Ragnarök and the regeneration of the world by Líf and Lífþrasir.") }}
+Lífþrasir;{{ <cite id="prose-edda" text="[6]" title="Snorri Sturluson, *Prose Edda* (c. 1220 CE) — Ragnarök and the regeneration of the world by Líf and Lífþrasir." /> }}
 the Zoroastrian **Frashokereti** renovates the world when Ahura Mazda finally
-overcomes Angra Mainyu;{{ cite(id="avesta", text="[7]", title="*Avesta* — the Zoroastrian source basis for the Frashokereti renewal.") }}
+overcomes Angra Mainyu;{{ <cite id="avesta" text="[7]" title="*Avesta* — the Zoroastrian source basis for the Frashokereti renewal." /> }}
 the Chinese dynastic and Daoist cycles trace rise, decline, and return at
 civilizational and cosmic scale; and a wide range of indigenous prophecies — the
 Hopi succession of worlds toward a coming fifth, among others — carry
@@ -233,12 +235,12 @@ what any single tradition states, it is `speculative`, and labelled so.
 The pattern surfaces in the present, too. Contemporary techno-optimism —
 Kurzweil's Singularity, the e/acc movement, the abundance-economy writing of
 Diamandis and Kotler, Andreessen's
-*Techno-Optimist Manifesto*{{ cite(id="the-techno-optimist-manifesto", text="[10]", title="Marc Andreessen, *The Techno-Optimist Manifesto* (October 2023) — contemporary techno-optimism aligned with Golden Age content.") }} —
+*Techno-Optimist Manifesto*{{ <cite id="the-techno-optimist-manifesto" text="[10]" title="Marc Andreessen, *The Techno-Optimist Manifesto* (October 2023) — contemporary techno-optimism aligned with Golden Age content." /> }} —
 describes a near-future of post-scarcity plenty that aligns closely with Golden
 Age content, usually without any framework commitment. The corpus registers such
 movements as a family resemblance — context, not equivalence — and
 [Cyberparadism](../cyberparadism/) as its explicit
-aesthetic.{{ cite(id="cyberparadism-manifesto", text="[13]", title="*Cyberparadism Manifesto* — the contemporary aesthetic articulation aligned with Golden Age content.") }}
+aesthetic.{{ <cite id="cyberparadism-manifesto" text="[13]" title="*Cyberparadism Manifesto* — the contemporary aesthetic articulation aligned with Golden Age content." /> }}
 
 ## Critical perspectives
 

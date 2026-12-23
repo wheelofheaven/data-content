@@ -28,18 +28,20 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Programme du gouvernement des États-Unis de déclassification et de publication des dossiers non résolus relatifs aux phénomènes anormaux non identifiés (UAP)"
-official_name = "Presidential Unsealing and Reporting System for UAP Encounters (PURSUE)"
-ordered_by = "Directive présidentielle du 19 février 2026 (aucun décret présidentiel numéroté n'a été publié)"
-statutory_context = "50 U.S.C. § 3373b — le canal de divulgation autorisée et les protections contre les représailles adoptés dans le National Defense Authorization Act pour l'exercice 2023 (décembre 2022)"
-administering_body = "Département de la Guerre des États-Unis, avec le soutien du Bureau du directeur du renseignement national (ODNI)"
-launched = "Première tranche publiée le 8 mai 2026 sur war.gov/UFO ; l'analyse juridique date la mise sur pied de la task force au 1er mai 2026"
-releases_to_date = "Neuf (8 mai, 22 mai, 12 juin, 10 juillet, 7 août, 18 septembre, 23 octobre, 20 novembre, 11 décembre 2026) ; d'autres publications annoncées comme en préparation"
-database = "Base de données consultable du portail : 602 fichiers répartis sur les neuf communiqués (état au 12 décembre 2026), filtrables par agence, communiqué, date de l'incident, lieu et type de fichier"
-contributing_agencies = "Département de la Guerre, NASA, CIA, FBI, Département de l'Énergie, Département d'État, Bureau exécutif du président et — depuis le sixième communiqué — une agence locale de maintien de l'ordre du Colorado, et — depuis le neuvième — la Federal Aviation Administration et la National Archives and Records Administration ; l'ODNI dans un rôle de coordination"
-corpus_position = "Enregistré comme contexte pour lire le canon (Âge du Verseau, §IX), non comme un signe du retour ; enregistré sans enrôlement — aucun fichier publié ne compte en faveur du cadre, aucun démenti ne compte contre lui"
-distinguished_from = "L'AARO (le bureau d'analyse permanent du Pentagone, qui statue sur les cas ; PURSUE publie des dossiers), la déclassification parcellaire de l'ère FOIA et la voie des auditions parlementaires de 2023–2024"
-status_in_framework = "Programme gouvernemental documenté, retenu à valeur documentaire ; explicitement pas l'événement de divulgation officiel et vérifié que la posture de réception du cadre nomme comme sa seule exception"
+rows = [
+    ["type", "Programme du gouvernement des États-Unis de déclassification et de publication des dossiers non résolus relatifs aux phénomènes anormaux non identifiés (UAP)"],
+    ["official_name", "Presidential Unsealing and Reporting System for UAP Encounters (PURSUE)"],
+    ["ordered_by", "Directive présidentielle du 19 février 2026 (aucun décret présidentiel numéroté n'a été publié)"],
+    ["statutory_context", "50 U.S.C. § 3373b — le canal de divulgation autorisée et les protections contre les représailles adoptés dans le National Defense Authorization Act pour l'exercice 2023 (décembre 2022)"],
+    ["administering_body", "Département de la Guerre des États-Unis, avec le soutien du Bureau du directeur du renseignement national (ODNI)"],
+    ["launched", "Première tranche publiée le 8 mai 2026 sur war.gov/UFO ; l'analyse juridique date la mise sur pied de la task force au 1er mai 2026"],
+    ["releases_to_date", "Neuf (8 mai, 22 mai, 12 juin, 10 juillet, 7 août, 18 septembre, 23 octobre, 20 novembre, 11 décembre 2026) ; d'autres publications annoncées comme en préparation"],
+    ["database", "Base de données consultable du portail : 602 fichiers répartis sur les neuf communiqués (état au 12 décembre 2026), filtrables par agence, communiqué, date de l'incident, lieu et type de fichier"],
+    ["contributing_agencies", "Département de la Guerre, NASA, CIA, FBI, Département de l'Énergie, Département d'État, Bureau exécutif du président et — depuis le sixième communiqué — une agence locale de maintien de l'ordre du Colorado, et — depuis le neuvième — la Federal Aviation Administration et la National Archives and Records Administration ; l'ODNI dans un rôle de coordination"],
+    ["corpus_position", "Enregistré comme contexte pour lire le canon (Âge du Verseau, §IX), non comme un signe du retour ; enregistré sans enrôlement — aucun fichier publié ne compte en faveur du cadre, aucun démenti ne compte contre lui"],
+    ["distinguished_from", "L'AARO (le bureau d'analyse permanent du Pentagone, qui statue sur les cas ; PURSUE publie des dossiers), la déclassification parcellaire de l'ère FOIA et la voie des auditions parlementaires de 2023–2024"],
+    ["status_in_framework", "Programme gouvernemental documenté, retenu à valeur documentaire ; explicitement pas l'événement de divulgation officiel et vérifié que la posture de réception du cadre nomme comme sa seule exception"],
+]
 +++
 
 **PURSUE** — le **Presidential Unsealing and Reporting System for UAP
@@ -72,10 +74,10 @@ et il publie aussi ses résultats négatifs.
 Le cadre Wheel of Heaven suit PURSUE de près — le corpus consigne une
 [dépêche](/news/pursue-release-06-warp-drives-and-the-tremonton-film/) à
 chaque communiqué — mais sous une discipline délibérée : l'enregistrement
-sans enrôlement. {% claim(type="inferred", id="woh-claim-0057") %}Aucun fichier publié par PURSUE n'est une preuve en faveur
+sans enrôlement. {% <claim type="inferred" id="woh-claim-0057"> %}Aucun fichier publié par PURSUE n'est une preuve en faveur
 du cadre, et aucun cas qu'il réfute n'est une preuve contre lui. Le récit du
 contact que propose le cadre repose sur les propres [rapports](../rael/) du
-canon, non sur un quelconque engin dans un quelconque ciel.{% end %}
+canon, non sur un quelconque engin dans un quelconque ciel.{% </claim> %}
 
 ## Le nom et le mandat
 

@@ -27,14 +27,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "더 넓은 예언자 틀 안의 기능적 범주. 이후 더 중심적인 인물의 길을 준비하는 사명을 지닌 예언자와 선견자"
-principal_source = "라엘 경전에서 명명된 것이 아니라 성경의 용법에서 물려받았습니다. 코퍼스는 특정 인물들(세례 요한, 바브, 엘리야, 19세기 바비·바하이 자료)과, 물병자리 시대 접촉을 위한 물고기자리 시대 후기의 준비에 관한 연대기 자료를 통해 이 범주를 다룹니다"
-biblical_grounding = "말라기 3:1('Behold, I will send my messenger, and he shall prepare the way before me'), 이사야 40:3('A voice cries in the wilderness: prepare the way of Yahweh'), 말라기 4:5-6(야훼의 날 이전 엘리야의 귀환), 마가복음 1:2-3, 마태복음 3:1-3, 누가복음 3:1-6, 요한복음 1:6-8과 1:19-28(예수의 선구자로서의 세례 요한)"
-core_corpus_articulation = "시대를 여는 예언자가 아니라 준비하는 예언자. 세례 요한이 1세기 유대를 예수를 위해 준비시켰듯이, 이후 시대를 여는 사명이 받아들여질 수 있는 문화적 조건을 가꿉니다"
-principal_forerunners = "세례 요한(예수의 선구자), 바브(바하울라의 선구자를 자처), 엘리야(히브리어 성경의 선구자 전통)"
-aquarian_age_preparation_focus = "코퍼스가 1973년 12월에 보고된 접촉을 위한 준비로 읽는 19세기와 20세기의 기반 작업: 비교 자료로 읽는 19세기 종교 창시자들, 신지학과 비전주의의 부흥(블라바츠키와 그 후계자들), 20세기 중반의 UFO 접촉자 전통(애덤스키, 반 타셀, 멩거, 프라이), 그리고 SF, 우주 경쟁, 1960년대 반문화의 더 넓은 모체"
-distinguished_from = "시대를 여는 예언자(모세, 예수, 라엘), 엘로힘 이전의 창조자 문명(우주의 사슬 항목에서 다룸), 전생(前生) 존재의 인물에 대한 후기 성도 교회의 '선구자' 용법"
-status_in_framework = "예언자 제도 안의 준비적 하위 범주. 코퍼스가 시대 전환마다 읽어 내는 반복 패턴으로, 주된 비중은 물병자리 시대를 위한 물고기자리 시대 후기의 준비에 있습니다. 이 범주는 프로젝트의 종합이며, 라엘 경전은 이 용어를 쓰지 않습니다."
+rows = [
+    ["type", "더 넓은 예언자 틀 안의 기능적 범주. 이후 더 중심적인 인물의 길을 준비하는 사명을 지닌 예언자와 선견자"],
+    ["principal_source", "라엘 경전에서 명명된 것이 아니라 성경의 용법에서 물려받았습니다. 코퍼스는 특정 인물들(세례 요한, 바브, 엘리야, 19세기 바비·바하이 자료)과, 물병자리 시대 접촉을 위한 물고기자리 시대 후기의 준비에 관한 연대기 자료를 통해 이 범주를 다룹니다"],
+    ["biblical_grounding", "말라기 3:1('Behold, I will send my messenger, and he shall prepare the way before me'), 이사야 40:3('A voice cries in the wilderness: prepare the way of Yahweh'), 말라기 4:5-6(야훼의 날 이전 엘리야의 귀환), 마가복음 1:2-3, 마태복음 3:1-3, 누가복음 3:1-6, 요한복음 1:6-8과 1:19-28(예수의 선구자로서의 세례 요한)"],
+    ["core_corpus_articulation", "시대를 여는 예언자가 아니라 준비하는 예언자. 세례 요한이 1세기 유대를 예수를 위해 준비시켰듯이, 이후 시대를 여는 사명이 받아들여질 수 있는 문화적 조건을 가꿉니다"],
+    ["principal_forerunners", "세례 요한(예수의 선구자), 바브(바하울라의 선구자를 자처), 엘리야(히브리어 성경의 선구자 전통)"],
+    ["aquarian_age_preparation_focus", "코퍼스가 1973년 12월에 보고된 접촉을 위한 준비로 읽는 19세기와 20세기의 기반 작업: 비교 자료로 읽는 19세기 종교 창시자들, 신지학과 비전주의의 부흥(블라바츠키와 그 후계자들), 20세기 중반의 UFO 접촉자 전통(애덤스키, 반 타셀, 멩거, 프라이), 그리고 SF, 우주 경쟁, 1960년대 반문화의 더 넓은 모체"],
+    ["distinguished_from", "시대를 여는 예언자(모세, 예수, 라엘), 엘로힘 이전의 창조자 문명(우주의 사슬 항목에서 다룸), 전생(前生) 존재의 인물에 대한 후기 성도 교회의 '선구자' 용법"],
+    ["status_in_framework", "예언자 제도 안의 준비적 하위 범주. 코퍼스가 시대 전환마다 읽어 내는 반복 패턴으로, 주된 비중은 물병자리 시대를 위한 물고기자리 시대 후기의 준비에 있습니다. 이 범주는 프로젝트의 종합이며, 라엘 경전은 이 용어를 쓰지 않습니다."],
+]
 +++
 
 **Forerunners** are, in the Wheel of Heaven framework, the functional class of
@@ -46,10 +48,10 @@ pattern the framework draws from him runs in both directions: backward, through
 the Hebrew prophets who cultivated messianic expectation across the Aries age,
 and forward, through the nineteenth- and twentieth-century figures whose cultural
 groundwork the corpus reads as preparation for the Aquarian-age contact of 1973.
-{% claim(type="speculative", id="woh-claim-0052") %}Within the roughly forty-figure [prophet](../prophet/) lineage the framework
+{% <claim type="speculative" id="woh-claim-0052"> %}Within the roughly forty-figure [prophet](../prophet/) lineage the framework
 tracks, Forerunners are the preparatory sub-class — not the inaugurators of an
 age ([Moses](../moses/), [Jesus](../jesus/), [Raël](../rael/)) but the ones who
-make an inauguration receivable.{% end %}
+make an inauguration receivable.{% </claim> %}
 
 "Forerunner" is inherited vocabulary, not a term of the Raëlian canon. The source
 material does not use it; the corpus adopts it from the biblical-theological

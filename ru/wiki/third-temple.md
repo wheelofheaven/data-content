@@ -29,15 +29,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Ожидаемый будущий Храм в Иерусалиме (в иудейской эсхатологии); функционально отождествляемый с Посольством, необходимым для Великого возвращения Элохим (в рамке Wheel of Heaven)"
-principal_biblical_sources = "Иезекииль 40–48 (главное архитектурное видение, ок. 573 г. до н. э.); Аггей 2:9; Захария 6:12–13; Исаия 2:2–4 / Михей 4:1–3"
-historical_predecessors = "Скиния (период Моисея, ок. XIV–XIII вв. до н. э.); Первый Храм (Храм Соломона, ок. 957–587 гг. до н. э., разрушен вавилонянами); Второй Храм (516 г. до н. э. – 70 г. н. э., разрушен римлянами)"
-contemporary_temple_mount_status = "Занята Куполом Скалы (691–692 гг. н. э.) и мечетью аль-Акса (705–715 гг. н. э.); третья святыня ислама; статус-кво с 1967 года: израильская охрана периметра, управление Вакфа (иорданского исламского религиозного фонда), спорный доступ евреев для молитвы"
-jewish_preparation_organizations = "Институт Храма (Махон ха-Микдаш, основан в 1987 году раввином Исраэлем Ариэлем); инициатива Синедриона; программы разведения рыжей телицы; более широкая традиция подготовки к Храму в религиозном сионизме"
-christian_engagement = "Диспенсационалистская эсхатология (Дарби, XIX век; Справочная Библия Скофилда, 1909; серия «Оставленные», 1995–2007); оспаривается амилленаристскими, постмилленаристскими и претеристскими христианскими позициями"
-raelian_identification = "Посольство, описанное в исходных текстах Ворильона (*Le Livre qui dit la vérité*, 1974, шестая глава «Новые заповеди», раздел «Ваша миссия»), отождествляется исходными текстами с Третьим Храмом еврейской библейской традиции"
-raelian_embassy_history = "Раэлианское движение впервые запросило землю для Посольства близ Иерусалима в 1991 году; израильская комиссия в 1993 году признала движение мирным, но премьер-министр Ицхак Рабин отказал, и ни одно последующее правительство к вопросу не вернулось; послание от 13 декабря 1997 года разрешило добиваться экстерриториального статуса у любой страны, сохранив за Израилем последнюю возможность; послание 2015 года объявило, что Элохим сняли с Израиля свою защиту"
-framework_significance = "Канон отождествляет Третий Храм с Посольством, построенным для Великого возвращения, накладывая его структуру на ожидание Храма, но не подменяя собственного смысла традиции"
+rows = [
+    ["type", "Ожидаемый будущий Храм в Иерусалиме (в иудейской эсхатологии); функционально отождествляемый с Посольством, необходимым для Великого возвращения Элохим (в рамке Wheel of Heaven)"],
+    ["principal_biblical_sources", "Иезекииль 40–48 (главное архитектурное видение, ок. 573 г. до н. э.); Аггей 2:9; Захария 6:12–13; Исаия 2:2–4 / Михей 4:1–3"],
+    ["historical_predecessors", "Скиния (период Моисея, ок. XIV–XIII вв. до н. э.); Первый Храм (Храм Соломона, ок. 957–587 гг. до н. э., разрушен вавилонянами); Второй Храм (516 г. до н. э. – 70 г. н. э., разрушен римлянами)"],
+    ["contemporary_temple_mount_status", "Занята Куполом Скалы (691–692 гг. н. э.) и мечетью аль-Акса (705–715 гг. н. э.); третья святыня ислама; статус-кво с 1967 года: израильская охрана периметра, управление Вакфа (иорданского исламского религиозного фонда), спорный доступ евреев для молитвы"],
+    ["jewish_preparation_organizations", "Институт Храма (Махон ха-Микдаш, основан в 1987 году раввином Исраэлем Ариэлем); инициатива Синедриона; программы разведения рыжей телицы; более широкая традиция подготовки к Храму в религиозном сионизме"],
+    ["christian_engagement", "Диспенсационалистская эсхатология (Дарби, XIX век; Справочная Библия Скофилда, 1909; серия «Оставленные», 1995–2007); оспаривается амилленаристскими, постмилленаристскими и претеристскими христианскими позициями"],
+    ["raelian_identification", "Посольство, описанное в исходных текстах Ворильона (*Le Livre qui dit la vérité*, 1974, шестая глава «Новые заповеди», раздел «Ваша миссия»), отождествляется исходными текстами с Третьим Храмом еврейской библейской традиции"],
+    ["raelian_embassy_history", "Раэлианское движение впервые запросило землю для Посольства близ Иерусалима в 1991 году; израильская комиссия в 1993 году признала движение мирным, но премьер-министр Ицхак Рабин отказал, и ни одно последующее правительство к вопросу не вернулось; послание от 13 декабря 1997 года разрешило добиваться экстерриториального статуса у любой страны, сохранив за Израилем последнюю возможность; послание 2015 года объявило, что Элохим сняли с Израиля свою защиту"],
+    ["framework_significance", "Канон отождествляет Третий Храм с Посольством, построенным для Великого возвращения, накладывая его структуру на ожидание Храма, но не подменяя собственного смысла традиции"],
+]
 +++
 
 The **Third Temple** (Hebrew **<span class="hebrew">בֵּית הַמִּקְדָּשׁ הַשְּׁלִישִׁי</span>** *Beit ha-Mikdash ha-Shlishi*, "the Third Holy House") is the future Temple that, in Jewish eschatological tradition, is to be built in Jerusalem to succeed the **First Temple** (Solomon's Temple, c. 957–587 BCE, destroyed by the Babylonians under Nebuchadnezzar II) and the **Second Temple** (516 BCE–70 CE, destroyed by the Romans under Titus). Its fullest biblical blueprint is the nine-chapter vision of the prophet [Ezekiel](/wiki/ezekiel/) (Ezekiel 40–48, c. 573 BCE), and its building is one of the works Jewish tradition assigns to the Messianic Age.
@@ -64,7 +66,7 @@ The obstacle to any literal rebuilding is the status of the **Temple Mount** (He
 
 ## The Wheel of Heaven reading
 
-The framework reads the Third Temple as the Embassy: the residence the Elohim asked humanity to prepare so that they can land openly and take up direct, continuous contact with the people they created. {% claim(type="framework", id="woh-claim-0016") %}The source material makes the identification itself — the building humanity is to raise is at once the embassy of the Elohim on Earth and the Third Temple the Hebrew prophets foresaw.{% end %}
+The framework reads the Third Temple as the Embassy: the residence the Elohim asked humanity to prepare so that they can land openly and take up direct, continuous contact with the people they created. {% <claim type="framework" id="woh-claim-0016"> %}The source material makes the identification itself — the building humanity is to raise is at once the embassy of the Elohim on Earth and the Third Temple the Hebrew prophets foresaw.{% </claim> %}
 
 **The reception residence.** The architectural specification is given in [*The Book Which Tells the Truth*](../../library/the-book-which-tells-the-truth/) (1974), in the "Your Mission" section of the New Commandments, where [Yahweh](../yahweh/) sets the terms: a residence in a country with a mild climate; seven guest rooms, each with its own bathroom; a conference room and a dining room for twenty-one; a swimming pool; and a roof terrace on which a spacecraft twelve meters across can land, all set within a walled park on neutral, extraterritorial ground. The full specification belongs to the [Embassy](../embassy/) entry; what matters here is that the same passage names the building the Elohim's embassy on Earth.
 

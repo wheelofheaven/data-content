@@ -28,15 +28,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "기초 개념. 종교를 인류와 그 창조자인 엘로힘 사이에 가꾸어 온 유대로 정의하는 이 체계의 정의"
-etymology = "라틴어 *religio*('종교적 의무, 세심한 준수, 신성함'). 가장 유력한 어원은 *religare*('묶다, 매다, 잇다')이며, 키케로는 *De Natura Deorum*에서 *relegere*('다시 읽다, 신중히 숙고하다')라는 대안 어원을 제시했습니다. 이 체계는 *religare* 어원에서 출발합니다"
-framework_definition = "인류와 엘로힘 — 의도적인 과학적 작업으로 지구 생명을 만들어 낸 문명 — 사이에 가꾸어 온 유대. 의례, 가르침, 텍스트 보존, 성스러운 건축의 방위를 통해 여러 세대에 걸쳐 유지됩니다"
-distinguished_from = "학계 종교학의 정의들(타일러, 뒤르켐, 엘리아데, 기어츠, 스마트, 아사드 — 문화적·상징적·경험적 틀). 마르크스·레닌의 '인민의 아편' 비판. 신무신론의 인지적 오류 틀. 영원주의의 초월적 일치 틀. 초자연적 유신론의 신적 계시 틀"
-principal_source_articulation = "보릴롱: '라틴어 religio에서 온 종교(religion)는 \"잇는 것\" 또는 \"끈\"을 뜻하며, 그것이 창조자들을 그들의 피조물과 하나로 묶습니다' (*외계인들을 환영하자*, 1979). 상디: 'l'étymologie définit parfaitement l'objet initial des religions : maintenir le lien entre les cieux et la Terre' (*L'ère du Verseau*, 1970)"
-raelian_movement_self_positioning = "'무신론적 종교'. *religare*의 의미(창조자와 피조물 사이에 가꾸어 온 유대)에서 종교이고, 초자연적 신성을 부정한다는 점에서 무신론입니다. 엘로힘은 신이 아니라 생물학적 존재이기 때문입니다"
-cross_cultural_pattern = "주요 문명 전반에서 유대를 지키는 제도로 기능한 사제직·건축·의례 복합체: 메소포타미아, 이집트, 베다, 그리스·로마, 중국, 메소아메리카, 샤머니즘 전통"
-status_in_framework = "기초 개념. 종교가 무엇인지에 대한 이 체계의 정의로, 코퍼스 전반에서 계시, 예언, 경전, 의례, 성스러운 건축을 다루는 방식의 토대"
-principal_corpus_treatment = "*Let Us Welcome the Extra-Terrestrials*(보릴롱, 1979) — 주요 원전 표명. *L'ère du Verseau*(상디, 1970), 특히 *La Religion* 절 — 라엘 이전의 표명. *timeline.epub* — 이후 코퍼스의 전개로, 노아의 대홍수 이전 공동체를 최초의 종교 공동체로 봅니다"
+rows = [
+    ["type", "기초 개념. 종교를 인류와 그 창조자인 엘로힘 사이에 가꾸어 온 유대로 정의하는 이 체계의 정의"],
+    ["etymology", "라틴어 *religio*('종교적 의무, 세심한 준수, 신성함'). 가장 유력한 어원은 *religare*('묶다, 매다, 잇다')이며, 키케로는 *De Natura Deorum*에서 *relegere*('다시 읽다, 신중히 숙고하다')라는 대안 어원을 제시했습니다. 이 체계는 *religare* 어원에서 출발합니다"],
+    ["framework_definition", "인류와 엘로힘 — 의도적인 과학적 작업으로 지구 생명을 만들어 낸 문명 — 사이에 가꾸어 온 유대. 의례, 가르침, 텍스트 보존, 성스러운 건축의 방위를 통해 여러 세대에 걸쳐 유지됩니다"],
+    ["distinguished_from", "학계 종교학의 정의들(타일러, 뒤르켐, 엘리아데, 기어츠, 스마트, 아사드 — 문화적·상징적·경험적 틀). 마르크스·레닌의 '인민의 아편' 비판. 신무신론의 인지적 오류 틀. 영원주의의 초월적 일치 틀. 초자연적 유신론의 신적 계시 틀"],
+    ["principal_source_articulation", "보릴롱: '라틴어 religio에서 온 종교(religion)는 \"잇는 것\" 또는 \"끈\"을 뜻하며, 그것이 창조자들을 그들의 피조물과 하나로 묶습니다' (*외계인들을 환영하자*, 1979). 상디: 'l'étymologie définit parfaitement l'objet initial des religions : maintenir le lien entre les cieux et la Terre' (*L'ère du Verseau*, 1970)"],
+    ["raelian_movement_self_positioning", "'무신론적 종교'. *religare*의 의미(창조자와 피조물 사이에 가꾸어 온 유대)에서 종교이고, 초자연적 신성을 부정한다는 점에서 무신론입니다. 엘로힘은 신이 아니라 생물학적 존재이기 때문입니다"],
+    ["cross_cultural_pattern", "주요 문명 전반에서 유대를 지키는 제도로 기능한 사제직·건축·의례 복합체: 메소포타미아, 이집트, 베다, 그리스·로마, 중국, 메소아메리카, 샤머니즘 전통"],
+    ["status_in_framework", "기초 개념. 종교가 무엇인지에 대한 이 체계의 정의로, 코퍼스 전반에서 계시, 예언, 경전, 의례, 성스러운 건축을 다루는 방식의 토대"],
+    ["principal_corpus_treatment", "*Let Us Welcome the Extra-Terrestrials*(보릴롱, 1979) — 주요 원전 표명. *L'ère du Verseau*(상디, 1970), 특히 *La Religion* 절 — 라엘 이전의 표명. *timeline.epub* — 이후 코퍼스의 전개로, 노아의 대홍수 이전 공동체를 최초의 종교 공동체로 봅니다"],
+]
 +++
 
 **Religion** (Latin *religio*, most plausibly from *religare*, "to bind, to tie,
@@ -129,11 +131,11 @@ the traditions are *about*. The academic definitions describe how religion
 operates; the framework's claim concerns what, on its reading, religion originally
 cultivated a link to.
 
-**Religion as an "atheist religion."** {% claim(type="direct", id="woh-claim-0027") %}The clearest modern statement of the
+**Religion as an "atheist religion."** {% <claim type="direct" id="woh-claim-0027"> %}The clearest modern statement of the
 framework's position is the [Raëlian](../raelism/) self-description as an "atheist
 religion" — religion in the *religare* sense of a cultivated bond between creators
 and created, atheist in the sense of denying any supernatural divinity, since the
-Elohim are biological beings rather than gods{% end %}:
+Elohim are biological beings rather than gods{% </claim> %}:
 
 > *"the Raelian Movement is a religion; it ties the creators of Humanity with
 > their creation, even if it is in fact an atheist religion, in the sense that it

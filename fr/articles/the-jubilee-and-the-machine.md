@@ -66,7 +66,7 @@ references = [
 ]
 
 # Explanatory footnotes — keyed by 1-based index to the
-# {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "Wörgl, qui comptait environ 4 200 habitants, émit ses Arbeitswertscheine (certificats de travail) à partir de juillet 1932. Chaque billet perdait un pour cent de sa valeur nominale par mois à moins qu'on n'achète et n'appose un timbre, de sorte que le conserver coûtait et que le dépenser était rationnel ; la ville employa la circulation accélérée à financer des routes, des travaux de pont et la remise au travail, tandis que le chômage autrichien montait. La brochure de guerre de Leonard Wise conserve le dossier de l'époque, dont le reportage de témoin oculaire de Claude Bourdet pour L'Illustration. Selon le récit classique, quelque deux cents communes autrichiennes s'apprêtaient à imiter le dispositif lorsque la Banque nationale d'Autriche fit valoir son monopole d'émission et que les tribunaux mirent fin à l'expérience en septembre 1933." },
@@ -96,7 +96,7 @@ de ses rues, reconstruisit son réseau d'eau, employa ses chômeurs à la
 construction d'un pont et paya ses impôts à elle-même par anticipation,
 tandis que le chômage continuait de grimper dans le reste du pays. Des
 visiteurs vinrent de toute l'Europe et d'Amérique contempler le
-miracle{{ footnote(id="1") }} ; quelque deux cents maires autrichiens
+miracle{{ <footnote id="1" /> }} ; quelque deux cents maires autrichiens
 s'apprêtèrent à l'imiter. Puis la Banque nationale d'Autriche fit valoir
 son monopole sur l'émission de la monnaie, les tribunaux lui donnèrent
 raison, et en septembre 1933 l'expérience fut close par la loi — une
@@ -110,7 +110,7 @@ appelée Eden : Silvio Gesell, un négociant allemand autodidacte qui
 avait fait fortune en important des instruments chirurgicaux à Buenos
 Aires et perdu son orthodoxie en regardant la monnaie argentine détruire
 et refaire les fortunes autour de lui
-{{ footnote(id="2") }}. Trois ans après la fermeture de Wörgl,
+{{ <footnote id="2" /> }}. Trois ans après la fermeture de Wörgl,
 l'économiste vivant le plus célèbre lui consacrerait une section du
 livre d'économie le plus influent du siècle — « l'étrange prophète
 Silvio Gesell, injustement négligé », écrivait Keynes, « dont l'œuvre
@@ -137,9 +137,9 @@ l'espèce — plutôt que l'accumulation. Et le dossier dispose d'un point
 de comparaison naturel, car le corpus que lit ce projet contient,
 transmis au fil de six matinées de décembre 1973 et prolongé en 1975, un
 membre compact et étrangement complet de la famille : la doctrine que
-les {% wiki(slug="new-commandments") %}Nouveaux
-commandements{% end %} nomment **Humanitarisme**, et son horizon plus
-lointain, le {% wiki(slug="paradism") %}Paradisme{% end %}. Les
+les {% <wiki slug="new-commandments"> %}Nouveaux
+commandements{% </wiki> %} nomment **Humanitarisme**, et son horizon plus
+lointain, le {% <wiki slug="paradism"> %}Paradisme{% </wiki> %}. Les
 affirmations propres du canon sont étiquetées `framework` dans tout ce
 projet — explicites dans la source, non avalisées par la recherche
 dominante. La lecture comparative qui suit est étiquetée pour ce qu'elle
@@ -149,15 +149,15 @@ est : `inferred`.
 
 La scène, dans le cadre, est le cratère d'un volcan éteint près de
 Clermont-Ferrand, où un journaliste de sport automobile de vingt-sept
-ans nommé Claude Vorilhon — {% wiki(slug="rael") %}Raël{% end %}, à
+ans nommé Claude Vorilhon — {% <wiki slug="rael"> %}Raël{% </wiki> %}, à
 partir de la deuxième matinée — rapporta six jours de conversation avec
-un visiteur qu'il finirait par appeler {% wiki(slug="yahweh") %}Yahvé{% end %}.
+un visiteur qu'il finirait par appeler {% <wiki slug="yahweh"> %}Yahvé{% </wiki> %}.
 Le sixième chapitre du livre qu'il publia l'année suivante est, quoi
 qu'il soit par ailleurs, une économie politique. Il s'ouvre sur la
-{% wiki(slug="geniocracy") %}géniocratie{% end %} — un gouvernement
+{% <wiki slug="geniocracy"> %}géniocratie{% </wiki> %} — un gouvernement
 sélectionné selon l'intelligence — et passe aussitôt à la propriété :
 
-{% library(book="the-book-which-tells-the-truth", chapter=6, verse=7) %}
+{% <library book="the-book-which-tells-the-truth" chapter={6} verse={7}> %}
 Votre monde est paralysé par le profit, et le communisme ne parvient pas
 à donner aux hommes une carotte suffisante pour qu'ils aient envie de
 faire des efforts et de progresser. Vous naissez égaux, cela aussi est
@@ -171,7 +171,7 @@ c'est le monde tout entier si vous savez vous organiser pour le rendre
 agréable. Cette orientation politique de l'humanité n'est pas le
 communisme, elle se préoccupe de l'avenir de l'humanité ; appelez-la
 l'Humanitarisme si vous voulez lui donner un nom.
-{% end %}
+{% </library> %}
 
 La mécanique est détaillée avec la patience d'un conseiller en prêts
 immobiliers. Un homme termine ses études à vingt et un ans, loue une
@@ -182,19 +182,19 @@ perpétuité. Le mérite est expressément préservé — le texte déroule
 l'exemple de deux fils, l'un travailleur et l'autre paresseux, et laisse
 le travailleur s'enrichir :
 
-{% library(book="the-book-which-tells-the-truth", chapter=6, verse=9) %}
+{% <library book="the-book-which-tells-the-truth" chapter={6} verse={9}> %}
 Le travailleur gagnera très vite plus d'argent que le paresseux. Il
 pourra alors louer une maison coûtant deux fois plus cher à la place de
 la première. … Mais à sa mort tout reviendra à la communauté, sauf la
 maison familiale qui reviendra à ses enfants. En quelque sorte, un homme
 peut faire fortune pour lui, selon son mérite, mais pas pour ses
 enfants. À chacun son mérite.
-{% end %}
+{% </library> %}
 
 Tout ce qui a de la valeur — terres, entreprises, actions, or,
 immeubles — appartient à la communauté et est reloué, pour quarante-neuf
 ans au plus, à ceux qui en ont acquis les moyens
-({% libref(book="the-book-which-tells-the-truth", chapter=6, verse=10) %}TBWTT 6:10{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={10}> %}TBWTT 6:10{% </libref> %}).
 Puis le texte fait quelque chose d'inhabituel pour son genre : il cite
 un précédent. Ce régime, dit-il,
 « est déjà prescrit dans la Bible », et il cite longuement Lévitique 25
@@ -202,18 +202,18 @@ un précédent. Ce régime, dit-il,
 foncière qui le sous-tend : *« la terre ne se vendra pas à perpétuité,
 car la terre est à moi, tandis que vous êtes des hôtes et des résidants
 chez moi »*
-({% libref(book="the-book-which-tells-the-truth", chapter=6, verse=13) %}TBWTT 6:11–13{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={13}> %}TBWTT 6:11–13{% </libref> %}).
 L'Humanitarisme se présente comme une restauration — le Jubilé réédité à
 l'échelle planétaire. Ses conditions préalables déclarées occupent le
 reste du sixième chapitre : le génie admis au pouvoir, qui « comprendra
 l'utilité de ces réformes », et un gouvernement mondial unique doté
 d'une nouvelle monnaie mondiale et d'une seconde langue commune
-({% libref(book="the-book-which-tells-the-truth", chapter=6, verse=16) %}TBWTT 6:14–16{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={16}> %}TBWTT 6:14–16{% </libref> %}).
 
 Le message de 1975 ajoute le second axe. Là où le premier livre
 réformait la tenure, le second s'attaque au travail lui-même :
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=37) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={37}> %}
 La science et la technique peuvent libérer totalement les hommes non
 seulement du souci de la faim dans le monde, mais également leur
 permettre de vivre sans obligation de travailler, les machines pouvant
@@ -221,9 +221,9 @@ très bien se charger des besognes quotidiennes toutes seules grâce à
 l'automatisation. … Ces machines fantastiques qui font le travail de
 cinq cents personnes doivent permettre à ces cinq cents personnes de
 vivre au lieu de servir à engraisser une seule personne: le patron.
-{% end %}
+{% </library> %}
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=38) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={38}> %}
 Aucun homme ne doit être au service d'un autre ni travailler pour un
 autre contre un salaire. Les machines peuvent très bien faire les
 corvées et se charger de tous les travaux, permettant à l'homme de se
@@ -233,37 +233,37 @@ rien d'autre que la nécessité de gagner de quoi vivre péniblement, il
 est même terriblement avilissant de se vendre, de vendre ainsi sa vie
 pour pouvoir manger en effectuant des travaux que de simples machines
 peuvent faire.
-{% end %}
+{% </library> %}
 
 Les Clés énoncent la séquence. Chacun a le droit de vivre décemment,
 qu'il travaille ou non
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=98) %}ETTMTTP 3:98{% end %}) ;
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={98}> %}ETTMTTP 3:98{% </libref> %}) ;
 ceux qui contribuent davantage peuvent avoir davantage, comme « une
 règle provisoire évidemment, en attendant que l'homme soit capable de
 faire accomplir toutes les besognes par des robots pour se consacrer
 uniquement à son épanouissement, après avoir supprimé totalement
 l'argent »
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=96) %}ETTMTTP 3:96{% end %}) ;
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={96}> %}ETTMTTP 3:96{% </libref> %}) ;
 dans l'intervalle, une monnaie mondiale unique remplace les monnaies
 nationales
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=162) %}ETTMTTP 3:162{% end %}) ;
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={162}> %}ETTMTTP 3:162{% </libref> %}) ;
 et la priorité technique est énoncée sous forme de commandement :
 « Mettez tout en oeuvre pour créer le robot biologique qui vous dégagera
 des basses besognes et vous permettra de vous épanouir »
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=100) %}ETTMTTP 3:100{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={100}> %}ETTMTTP 3:100{% </libref> %}).
 Raël inscrivit plus tard le programme dans les plans du mouvement
 lui-même. Répondant aux questions des lecteurs dans le troisième livre,
 il compta parmi ses objectifs un centre de recherches dont les travaux
 sur la « création de robots biologiques permettant la suppression du
 travail et donc de l'argent » seraient l'une des tâches
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=1, verse=24) %}LWTE 1:24{% end %})
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={24}> %}LWTE 1:24{% </libref> %})
 — c'est là son propre point de vue, non un texte dicté.
 
 Et le canon revendique un modèle. Interrogé sur la vie dans le monde
 même des créateurs, Yahvé décrit une civilisation qui a achevé le
 programme :
 
-{% library(book="the-book-which-tells-the-truth", chapter=7, verse=45) %}
+{% <library book="the-book-which-tells-the-truth" chapter={7} verse={45}> %}
 Tous les gens «travaillent» mais parce qu'ils en ont envie, étant donné
 qu'il n'y a pas d'argent chez nous. Ainsi, ceux qui «travaillent» font
 des choses toujours très bien faites puisque étant faites par vocation.
@@ -271,27 +271,27 @@ Seuls les éternels ont des missions bien précises comme par exemple la
 surveillance des cerveaux électroniques et des ordinateurs s'occupant
 des problèmes vitaux, comme l'énergie, la nourriture, l'organisation,
 etc.
-{% end %}
+{% </library> %}
 
 Sur le monde d'origine, les villes sont des structures uniques d'un
 kilomètre de côté, conçues chacune par un seul architecte, « des espèces
 de cubes afin de ne pas «manger» la campagne », et un
-{% wiki(slug="council-of-the-eternals") %}conseil de sept cents{% end %}
+{% <wiki slug="council-of-the-eternals"> %}conseil de sept cents{% </wiki> %}
 éternels surveille le substrat automatisé pour sept milliards d'habitants
 qui ne sont tenus de rien faire du tout
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=47) %}TBWTT 7:39–47{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={47}> %}TBWTT 7:39–47{% </libref> %}).
 Sur la planète des éternels décrite dans le deuxième message, environ
 quatre-vingt-dix mille robots biologiques servent un peu plus de neuf
 mille résidents
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=54) %}ETTMTTP 2:53–54{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={54}> %}ETTMTTP 2:53–54{% </libref> %}).
 Dans le cadre, c'est à *cela* que sert la doctrine : le programme
 terrestre est la copie d'un original qui fonctionne. La rencontre
 racontée dans le troisième livre pose la question dans les mêmes termes.
-Yahvé y dit que {% wiki(slug="satan") %}Satan{% end %}, le sceptique du
+Yahvé y dit que {% <wiki slug="satan"> %}Satan{% </wiki> %}, le sceptique du
 Conseil, « ne sera convaincu que lorsque les hommes seront unis, qu'ils
 auront supprimé l'argent et les armes, qu'il y a quelque chose de
 positif à attendre d'eux »
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=76) %}LWTE 2:76{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={76}> %}LWTE 2:76{% </libref> %}).
 La question de savoir si ce chapitre compte comme Message dicté n'est
 pas encore tranchée dans ce projet ; si c'est le cas, l'abolition de
 l'argent se tient à côté du désarmement comme l'une des deux preuves que
@@ -315,14 +315,14 @@ sabbats — sept fois sept —, et l'année de la libération la terre
 revient : les ventes de terre sont, en pratique, des baux dont le prix
 se fixe d'après le nombre de récoltes restantes, « car le pays est à
 moi, et vous êtes chez moi comme étrangers et comme habitants ». Que
-l'instruction ait jamais été exécutée est discuté{{ footnote(id="4") }} ;
+l'instruction ait jamais été exécutée est discuté{{ <footnote id="4" /> }} ;
 ce qui n'est pas discuté, c'est ce qu'elle *est* — une remise à zéro
 périodique des avoirs accumulés, fondée sur la prémisse que la terre
 elle-même n'est pas une marchandise mais un dépôt.
 
 La redécouverte moderne commença avec les physiocrates de la France du
 dix-huitième siècle, qui soutenaient que toute richesse nette remonte à
-la terre et proposaient l'*impôt unique* sur la rente{{ footnote(id="3") }}.
+la terre et proposaient l'*impôt unique* sur la rente{{ <footnote id="3" /> }}.
 Leur héritier, bien qu'il eût trouvé l'argument par lui-même, fut Henry
 George, imprimeur et journaliste de San Francisco qui vit la valeur des
 terres californiennes exploser plus vite que les salaires et se
@@ -349,7 +349,7 @@ travail au travailleur ; toutes deux rendent la base non gagnée à la
 communauté. George trace la ligne autour de la terre. L'Humanitarisme la
 trace autour de tout — « Actions, or, entreprises, argent liquide,
 immeubles, tout ce qui peut avoir de la valeur »
-({% libref(book="the-book-which-tells-the-truth", chapter=6, verse=10) %}TBWTT 6:10{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={10}> %}TBWTT 6:10{% </libref> %})
 — et la fait respecter par une horloge plutôt que par un impôt : le
 retour au bout de quarante-neuf ans. Là où George socialise un flux, le
 canon met un terme au stock.
@@ -396,7 +396,7 @@ dissipée dans la brume de la cascade et baptise le lieu **Éden**. Le
 second est ce que le livre mit en mouvement. Des sociétés Freiland
 surgirent à travers l'Europe en quelques mois ; l'unique expédition
 qu'elles montèrent fut arrêtée sur la côte africaine en 1894, et le
-mouvement se dispersa{{ footnote(id="5") }}. Mais parmi les lecteurs
+mouvement se dispersa{{ <footnote id="5" /> }}. Mais parmi les lecteurs
 attentifs du livre se trouvait un autre journaliste viennois. Theodor
 Herzl ouvre *Der Judenstaat* (1896) en mesurant son propre plan à celui
 de Hertzka — *Freiland*, écrivait-il, est une ingénieuse mais
@@ -408,12 +408,12 @@ commune, de production commune et sans salaires. Le kibboutz devint
 l'expérience volontaire de propriété commune la plus durable de
 l'époque moderne — « l'expérience qui n'a pas échoué » de Martin Buber
 — avant que la crise de la dette des années 1980 ne pousse la majeure
-partie du mouvement vers la privatisation{{ footnote(id="6") }}. Un
+partie du mouvement vers la privatisation{{ <footnote id="6" /> }}. Un
 siècle de fonctionnement, et une réadmission du marché à son terme : le
 dossier du kibboutz contient, en miniature, à la fois la promesse que
 fait l'axe du Jubilé et le problème d'incitation auquel les baux au
 mérite du canon sont conçus pour répondre
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=95) %}ETTMTTP 3:95{% end %} :
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={95}> %}ETTMTTP 3:95{% </libref> %} :
 « Il doit y avoir égalité des hommes entre eux au départ, à la
 naissance, mais pas après »).
 
@@ -489,7 +489,7 @@ comme instrument de transition — le canon en toutes lettres : « En
 attendant de pouvoir supprimer l'argent, créez une nouvelle monnaie
 mondiale remplaçant les monnaies nationales. C'est là la solution à la
 crise monétaire »
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=162) %}ETTMTTP 3:162{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={162}> %}ETTMTTP 3:162{% </libref> %}).
 Tous deux traitent la monnaie comme un outil qui a échappé à sa fonction
 et qu'il faut remettre au pas. Mais Gesell voulait la monnaie
 perfectionnée — des marchés tournant plus vite et plus proprement que
@@ -554,7 +554,7 @@ un revenu de base financé par les rentes sur tout ce qui est « donné »
 plutôt que fait, rentes d'emploi comprises —, et fournit ainsi
 l'instrument de transition vers lequel fait signe la règle intérimaire
 du canon
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=98) %}ETTMTTP 3:98{% end %}) :
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={98}> %}ETTMTTP 3:98{% </libref> %}) :
 une vie décente de plein droit, la contribution récompensée en sus. La
 principale différence tient à la portée et à l'horloge. Les philosophes
 mettent en commun le *non-fait* ; le canon met tout en commun et laisse
@@ -607,11 +607,11 @@ le cahier des charges familier. Les villes des
 « conçue par le même architecte », cubiques « afin de ne pas «manger» la
 campagne », leurs systèmes vitaux — énergie, nourriture, organisation —
 surveillés par des ordinateurs sous les yeux des éternels
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=47) %}TBWTT 7:45–47{% end %}) ;
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={47}> %}TBWTT 7:45–47{% </libref> %}) ;
 le programme terrestre prescrit des maisons communes pour cinquante
 mille habitants en pleine campagne pour la même raison déclarée : une
 planète de maisons individuelles avec jardin n'a plus de campagne
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=101) %}ETTMTTP 3:101{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={101}> %}ETTMTTP 3:101{% </libref> %}).
 Deux villes-organismes sans argent, cybernétisées et économes de la
 nature, spécifiées à moins de vingt ans d'intervalle, par des auteurs
 entre lesquels n'existe aucune chaîne de transmission plausible. Fresco
@@ -654,7 +654,7 @@ Le mouvement a produit son martyr, et son manifeste a sa place parmi
 les sources primaires de ce dossier. « L'information, c'est le
 pouvoir », écrivait Aaron Swartz dans le *Guerilla Open Access
 Manifesto* (2008). « Mais comme pour tout pouvoir, il y a ceux qui
-veulent le garder pour eux-mêmes. »{{ footnote(id="7") }}
+veulent le garder pour eux-mêmes. »{{ <footnote id="7" /> }}
 Son argument — que le patrimoine scientifique, largement financé sur
 fonds publics, appartient à tous et que son enclosure derrière des
 péages est un impôt privé sur l'héritage de l'espèce — est l'argument
@@ -666,10 +666,10 @@ matérielles ne prendrait que quelques années, affirme-t-il, pour peu
 « que toutes les capacités techniques et scientifiques […] se
 mettent à travailler d'arrache-pied, non plus pour des intérêts
 particuliers mais pour la communauté tout entière »
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=99) %}ETTMTTP 3:99{% end %})
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={99}> %}ETTMTTP 3:99{% </libref> %})
 — la production par les pairs, proposée en 1975 comme voie rapide vers
 l'âge d'or. Le mouvement esthétique contemporain que ce corpus suit
-sous le nom de {% wiki(slug="cyberparadism") %}Cyberparadisme{% end %}
+sous le nom de {% <wiki slug="cyberparadism"> %}Cyberparadisme{% </wiki> %}
 compte la collaboration open source parmi ses six Signes de l'abondance
 qui approche, aux côtés de l'énergie de fusion et de l'automatisation
 complète ; à en juger par le dossier, l'ordre est le bon, car l'open
@@ -690,7 +690,7 @@ jusqu'à ce que le plus grand nombre possible de prix soient en pratique
 nuls. » « Nous croyons que si nous rendons à la fois l'intelligence et
 l'énergie “trop bon marché pour être facturées”, le résultat ultime sera
 que tous les biens physiques deviendront aussi bon marché que des
-crayons. »{{ footnote(id="8") }} Le moteur porte un nom emprunté, avec
+crayons. »{{ <footnote id="8" /> }} Le moteur porte un nom emprunté, avec
 attribution, au philosophe Nick Land : « la machine techno-capitaliste,
 le moteur de la création matérielle, de la croissance et de l'abondance
 perpétuelles ». Les ennemis sont des idées — la propre liste du
@@ -698,7 +698,7 @@ manifeste passe par le « risque existentiel », la « durabilité », l'« ESG 
 le « principe de précaution », la « décroissance », les « limites de la
 croissance » —, et le document se clôt sur un rôle de Saints patrons
 en guise de citations
-{{ footnote(id="9") }}.
+{{ <footnote id="9" /> }}.
 
 La convergence avec le canon est précise. Tous deux tiennent que le
 problème matériel est soluble et que le solvant est la science ; tous
@@ -707,18 +707,18 @@ deux font de l'abondance énergétique la charnière (la fusion est la
 Cyberparadisme) ; tous deux regardent le conseil des limites comme le
 conseil du déclin — l'impératif propre du canon s'énonce : « profitez de
 la vie sur cette terre que la science peut transformer en paradis »
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=39) %}ETTMTTP 2:39{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={39}> %}ETTMTTP 2:39{% </libref> %}).
 Puis les chemins se croisent et se séparent avec fracas. Andreessen :
 « Nous croyons qu'un revenu universel de base transformerait les gens
 en animaux de zoo élevés par l'État. L'homme n'a pas été fait pour être
 élevé ; l'homme a été fait pour être utile, productif, fier. » Le
 canon : « Chaque être a droit à avoir de quoi vivre même s'il ne
 travaille pas »
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=98) %}ETTMTTP 3:98{% end %})
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={98}> %}ETTMTTP 3:98{% </libref> %})
 — et le travail accompli sous le fouet de la subsistance est
 « terriblement avilissant », une vente de sa vie pour effectuer « des
 travaux que de simples machines peuvent faire »
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=38) %}ETTMTTP 2:38{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={38}> %}ETTMTTP 2:38{% </libref> %}).
 Le manifeste affirme que le changement technologique « accroît » le
 besoin de travail humain et sanctifie la machine qui tourne aux marchés
 pour toujours. Le canon lit la même machine comme une chrysalide : les
@@ -772,7 +772,7 @@ que le canon revendique la description — une civilisation qui a mené le
 programme jusqu'à son terme et qui offre la copie terrestre comme son
 « bagage politique et humanitaire », transmissible, dit-il, « sans
 danger », contrairement au bagage scientifique
-({% libref(book="the-book-which-tells-the-truth", chapter=5, verse=65) %}TBWTT 5:65{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={65}> %}TBWTT 5:65{% </libref> %}).
 Cette dernière affirmation est exactement ce pour quoi existent les
 étiquettes de ce projet : elle est `framework` — explicite dans la
 source, invérifiable par aucune archive, et la raison pour laquelle la
@@ -802,7 +802,7 @@ que c'est la signature attendue d'une mise en œuvre à une échelle
 inférieure à celle d'une civilisation — sa propre doctrine désigne le
 gouvernement mondial et l'administration géniocratique comme conditions
 préalables
-({% libref(book="the-book-which-tells-the-truth", chapter=6, verse=14) %}TBWTT 6:14{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={14}> %}TBWTT 6:14{% </libref> %})
 —, mais un critique est en droit d'y entendre la plus vieille clause
 échappatoire de l'utopiste : le projet fonctionne, pourvu qu'une
 condition préalable soit remplie, que l'histoire n'a jamais fournie une
@@ -815,7 +815,7 @@ rassembler — a abattu toutes les tentatives du vingtième siècle de
 diriger une économie par intention, et elle s'applique de plein droit à
 la mécanique statistique de Fresco comme aux ordinateurs du canon
 s'occupant de « l'énergie, la nourriture, l'organisation »
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=45) %}TBWTT 7:45{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={45}> %}TBWTT 7:45{% </libref> %}).
 La réplique aujourd'hui courante — que l'intelligence artificielle à une
 échelle suffisante *est* le calculateur manquant — est précisément le
 pari vivant des années 2020, et il reste ouvert. Le plan de table a son
@@ -835,7 +835,7 @@ orientation plutôt que comme un dispositif opérationnel, et Raël
 lui-même, répondant aux lecteurs dans le troisième livre, laissa la
 réalisation du programme à des mouvements politiques non raëliens,
 tenus à distance
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=1, verse=87) %}LWTE 1:83–87{% end %}),
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={87}> %}LWTE 1:83–87{% </libref> %}),
 position qui est la sienne et non un texte dicté. Rien de cela
 n'acquitte l'objection. Elle est consignée ici dans sa propre voix.
 
@@ -844,11 +844,11 @@ la strate canonique de ce dossier est une limite. Évoquant la question
 de savoir si l'humanité héritera du rôle des créateurs, Yahvé remarque :
 « nous ne sommes pas sûrs que l'homme puisse jamais se stabiliser dans
 l'abondance »
-({% libref(book="the-book-which-tells-the-truth", chapter=5, verse=59) %}TBWTT 5:59{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={59}> %}TBWTT 5:59{% </libref> %})
 — et un message ultérieur, imprimé dans le troisième livre comme
 l'adresse de Yahvé à l'humanité, fixe à une sur cent les chances que
 l'espèce survive à sa propre épreuve
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=96) %}LWTE 2:96{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={96}> %}LWTE 2:96{% </libref> %}).
 La doctrine n'est pas la promesse que l'abondance arrivera ; elle est le
 cahier des charges de ce qu'il faut construire si l'agressivité est
 d'abord maîtrisée. La lecture radieuse du dossier — l'abondance comme
@@ -859,7 +859,7 @@ mouvement de George s'émietta en colonies de l'impôt unique et en
 campagnes municipales ; l'Afrique de Hertzka est l'Afrique vide de la
 littérature d'exploration, sans maître seulement dans l'imagination de
 l'arpenteur ; le chef-d'œuvre de Gesell porte une rhétorique d'époque
-que ses lecteurs modernes retranchent{{ footnote(id="10") }}. La
+que ses lecteurs modernes retranchent{{ <footnote id="10" /> }}. La
 généalogie est proposée comme le témoignage d'une structure de pensée
 récurrente, et non comme une communion des saints.
 
@@ -875,11 +875,11 @@ subsistance précède le travail, où le fruit est sur l'arbre avant que
 quiconque l'ait gagné. La lecture dominante prend le nom pour le
 raccourci culturel évident du paradis, ce qu'il est. La lecture du
 corpus descend d'une couche plus bas : dans le canon,
-{% wiki(slug="eden") %}l'Éden était une installation
-réelle{% end %} — le jardin-laboratoire des créateurs, une abondance
+{% <wiki slug="eden"> %}l'Éden était une installation
+réelle{% </wiki> %} — le jardin-laboratoire des créateurs, une abondance
 aménagée dans laquelle l'espèce a commencé —, et le monde même des
 créateurs fonctionne encore selon son économie
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=52) %}ETTMTTP 2:51–52{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={52}> %}ETTMTTP 2:51–52{% </libref> %}).
 Dans le cadre, le jardin récurrent des réformateurs est une mémoire qui
 se réalise sous forme de plan : le dossier que cet article a lu est
 celui d'une espèce qui rétro-conçoit, de l'intérieur de la pénurie, les
@@ -888,9 +888,9 @@ lecture `framework` reposant sur un motif `inferred`, et les deux
 étiquettes s'appliquent. Le motif lui-même, toutefois, figure dans les
 sources primaires, textuellement, trois fois.
 
-Ce que le cadre ajoute en dernier, c'est l'enjeu. L'{% wiki(slug="golden-age") %}Âge d'or{% end %}
+Ce que le cadre ajoute en dernier, c'est l'enjeu. L'{% <wiki slug="golden-age"> %}Âge d'or{% </wiki> %}
 du canon est l'une des branches d'une fourche dont l'autre branche — l'autodestruction
-que documente l'entrée {% wiki(slug="apocalypse") %}Apocalypse{% end %}
+que documente l'entrée {% <wiki slug="apocalypse"> %}Apocalypse{% </wiki> %}
 de ce projet — est atteinte par défaut. L'axe de la machine est lancé à
 pleine vitesse : l'automatisation que promettait le texte de 1975 est,
 à la décennie des grands modèles et de la robotique humanoïde, une ligne
@@ -907,26 +907,26 @@ propre folie.* Le canon l'a dit plus brièvement, en 1975, dans une
 phrase adressée à une espèce qui venait de construire les machines et
 n'avait pas encore décidé à quoi elles serviraient :
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=99) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={99}> %}
 Vous pouvez, en quelques années, faire un monde complètement différent.
 Vous êtes arrivés à l'âge d'or.
-{% end %}
+{% </library> %}
 
 ## Pour aller plus loin
 
-- Les entrées {% wiki(slug="humanitarianism") %}Humanitarisme{% end %},
-  {% wiki(slug="paradism") %}Paradisme{% end %} et
-  {% wiki(slug="geniocracy") %}géniocratie{% end %}, pour le contenu
+- Les entrées {% <wiki slug="humanitarianism"> %}Humanitarisme{% </wiki> %},
+  {% <wiki slug="paradism"> %}Paradisme{% </wiki> %} et
+  {% <wiki slug="geniocracy"> %}géniocratie{% </wiki> %}, pour le contenu
   doctrinal que cet article lit de manière comparative — et l'entrée
-  {% wiki(slug="new-commandments") %}Nouveaux commandements{% end %}
+  {% <wiki slug="new-commandments"> %}Nouveaux commandements{% </wiki> %}
   pour le programme en sept parties auquel ils appartiennent.
-- L'entrée {% wiki(slug="cyberparadism") %}Cyberparadisme{% end %}, pour
+- L'entrée {% <wiki slug="cyberparadism"> %}Cyberparadisme{% </wiki> %}, pour
   le mouvement esthétique contemporain — les Huit Lois et les Six Signes
   — à travers lequel le programme d'abondance circule comme culture
   visuelle.
-- Les entrées {% wiki(slug="golden-age") %}Âge d'or{% end %},
-  {% wiki(slug="great-return") %}Grand Retour{% end %} et
-  {% wiki(slug="embassy") %}Ambassade{% end %}, pour la fourche dont le
+- Les entrées {% <wiki slug="golden-age"> %}Âge d'or{% </wiki> %},
+  {% <wiki slug="great-return"> %}Grand Retour{% </wiki> %} et
+  {% <wiki slug="embassy"> %}Ambassade{% </wiki> %}, pour la fourche dont le
   programme est la branche lumineuse.
 - [*Le Livre qui dit la
   vérité*](/library/the-book-which-tells-the-truth/), chapitres 6 et 7,

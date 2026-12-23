@@ -26,23 +26,25 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Символико-понятийное; главное обозначение в Бытии 2–3 для архивов научного знания, утаённых от первых синтетических людей"
-hebrew_term = "עֵץ הַדַּעַת טוֹב וָרָע (etz ha-daat tov va-ra) — «древо познания добра и зла»"
-biblical_location = "Бытие 2:9, 2:16–17, 3:1–7, 3:11, 3:17, 3:22"
-biblical_dating = "Поздняя Эпоха Льва / ранняя Эпоха Рака в хронологии корпуса (рабочий период эдемской лаборатории, ок. 9000–8850 гг. до н. э.); помещение в саду — в позднем Льве, раскрытие и изгнание — в раннем Раке"
-principal_source = "*Книга, которая говорит правду* (Ворильон, 1974), глава «Истина», раздел «Бытие»; сведено в *Послании от Создателей* (2005); далее развито в материале хронологии об Эпохе Льва и Эпохе Рака"
-core_corpus_articulation = "Совокупность научного знания, которым обладала цивилизация создателей Элохим, утаённая от первых синтетических людей по приказу Совета, чтобы они не стали равными создателям; запрет политический (защитить цивилизацию создателей), а не моральный (избежать греха)"
-paired_concept = "Древо жизни (עֵץ הַחַיִּים etz ha-chayyim) — биологическая технология долголетия Элохим; парный запрет рассматривается в отдельной статье «Древо жизни»"
-serpent_identification = "Фракция Люцифера — меньшинство учёных Элоха из израильской команды во главе с Элоха по имени Люцифер («светоносец»); еврейское nachash употреблено собирательно для фракции, совершающей раскрытие"
-merism_content = "Еврейское tov va-ra («добро и зло») — классический библейский меризм, обозначающий всю полноту нравственного знания; после раскрытия люди становятся нравственными субъектами, способными к самостоятельной оценке"
-disclosure_consequences = "Изгнание фракции Люцифера на Землю («змей, проклятый ползать»); изгнание Адама и Евы из лабораторного сада; стража из херувимов и пламенного меча, преграждающая доступ к Древу жизни (прочтение корпуса: солдаты с оружием атомной дезинтеграции); последующий путь научного развития"
-distinguished_from = "Общепринятое христианское прочтение через «первородный грех» (запрет как нравственный, вкушение как падение); Древо жизни (парная биологическая технология долголетия); гностическое прочтение с положительным змеем (разделяет структурные черты, но отвергает бога-создателя гораздо решительнее)"
-status_in_framework = "Основополагающее символико-понятийное содержание; главное изложение в рамке изначальной асимметрии знания между создателями и созданными и первого акта сопротивления ей"
+rows = [
+    ["type", "Символико-понятийное; главное обозначение в Бытии 2–3 для архивов научного знания, утаённых от первых синтетических людей"],
+    ["hebrew_term", "עֵץ הַדַּעַת טוֹב וָרָע (etz ha-daat tov va-ra) — «древо познания добра и зла»"],
+    ["biblical_location", "Бытие 2:9, 2:16–17, 3:1–7, 3:11, 3:17, 3:22"],
+    ["biblical_dating", "Поздняя Эпоха Льва / ранняя Эпоха Рака в хронологии корпуса (рабочий период эдемской лаборатории, ок. 9000–8850 гг. до н. э.); помещение в саду — в позднем Льве, раскрытие и изгнание — в раннем Раке"],
+    ["principal_source", "*Книга, которая говорит правду* (Ворильон, 1974), глава «Истина», раздел «Бытие»; сведено в *Послании от Создателей* (2005); далее развито в материале хронологии об Эпохе Льва и Эпохе Рака"],
+    ["core_corpus_articulation", "Совокупность научного знания, которым обладала цивилизация создателей Элохим, утаённая от первых синтетических людей по приказу Совета, чтобы они не стали равными создателям; запрет политический (защитить цивилизацию создателей), а не моральный (избежать греха)"],
+    ["paired_concept", "Древо жизни (עֵץ הַחַיִּים etz ha-chayyim) — биологическая технология долголетия Элохим; парный запрет рассматривается в отдельной статье «Древо жизни»"],
+    ["serpent_identification", "Фракция Люцифера — меньшинство учёных Элоха из израильской команды во главе с Элоха по имени Люцифер («светоносец»); еврейское nachash употреблено собирательно для фракции, совершающей раскрытие"],
+    ["merism_content", "Еврейское tov va-ra («добро и зло») — классический библейский меризм, обозначающий всю полноту нравственного знания; после раскрытия люди становятся нравственными субъектами, способными к самостоятельной оценке"],
+    ["disclosure_consequences", "Изгнание фракции Люцифера на Землю («змей, проклятый ползать»); изгнание Адама и Евы из лабораторного сада; стража из херувимов и пламенного меча, преграждающая доступ к Древу жизни (прочтение корпуса: солдаты с оружием атомной дезинтеграции); последующий путь научного развития"],
+    ["distinguished_from", "Общепринятое христианское прочтение через «первородный грех» (запрет как нравственный, вкушение как падение); Древо жизни (парная биологическая технология долголетия); гностическое прочтение с положительным змеем (разделяет структурные черты, но отвергает бога-создателя гораздо решительнее)"],
+    ["status_in_framework", "Основополагающее символико-понятийное содержание; главное изложение в рамке изначальной асимметрии знания между создателями и созданными и первого акта сопротивления ей"],
+]
 +++
 
 The **Tree of the Knowledge of Good and Evil** (Hebrew עֵץ הַדַּעַת טוֹב וָרָע,
 *etz ha-daat tov va-ra*) is one of the two named trees at the centre of the
-garden in {% wiki(slug="genesis") %}Genesis{% end %} 2–3, and the object of the
+garden in {% <wiki slug="genesis"> %}Genesis{% </wiki> %} 2–3, and the object of the
 single prohibition laid on the first humans: they may eat freely of every tree
 but this one. In the Wheel of Heaven framework the tree is read not as a
 botanical species but as the body of scientific knowledge held by the
@@ -66,9 +68,9 @@ later rabbinic and Christian interpreters worried over.
 
 The prohibition follows at Genesis 2:16–17:
 
-{% library(book="genesis-woh", chapter=2, verse=17) %}
+{% <library book="genesis-woh" chapter={2} verse={17}> %}
 but from the tree of knowing good and bad — you shall not eat from it. For on the day you eat from it, you shall surely die."
-{% end %}
+{% </library> %}
 
 The Hebrew doubles its verbs for emphasis: *akhol tokhel*, "you may freely eat,"
 of every other tree, but *mot tamut*, "you shall surely die," from this one. The
@@ -132,10 +134,10 @@ The framework takes the Genesis account as a compressed but accurate
 record of operational events at the [Eden](../eden/) installation, and
 reads its details concretely rather than allegorically.
 
-**The garden as laboratory, the tree as archive.** {% claim(type="framework", id="woh-claim-0018") %}Eden, on the corpus's
+**The garden as laboratory, the tree as archive.** {% <claim type="framework" id="woh-claim-0018"> %}Eden, on the corpus's
 reading, is the enclosed laboratory and habitation site of the Israel team of
 Elohim creators, where the first human lineage was synthesised, instructed, and
-observed.{% end %} The tree of knowledge is the body of scientific knowledge that team
+observed.{% </claim> %} The tree of knowledge is the body of scientific knowledge that team
 possessed — held, Vorilhon's account allows, in "books, data systems, direct
 neural records, some combination." The humans were given free use of the
 garden's general education; they were denied the scientific knowledge that would

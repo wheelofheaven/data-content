@@ -26,14 +26,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Functional category within the broader Prophet framework; prophets and visionaries whose missions prepare the way for a subsequent, more central figure"
-principal_source = "Inherited from biblical usage rather than named in the Raëlian canon; the corpus engages the category through specific figures (John the Baptist, the Bab, Elijah, the nineteenth-century Babi and Baha'i material) and through the timeline material on the late-Piscean preparation for the Aquarian-age contact"
-biblical_grounding = "Malachi 3:1 ('Behold, I will send my messenger, and he shall prepare the way before me'); Isaiah 40:3 ('A voice cries in the wilderness: prepare the way of Yahweh'); Malachi 4:5-6 (Elijah's return before the day of Yahweh); Mark 1:2-3, Matthew 3:1-3, Luke 3:1-6, John 1:6-8 and 1:19-28 (John the Baptist as forerunner of Jesus)"
-core_corpus_articulation = "Preparatory rather than inaugural prophets; they cultivate the cultural conditions in which a subsequent age-inaugural mission can be received, as John the Baptist prepared first-century Judea for Jesus"
-principal_forerunners = "John the Baptist (forerunner of Jesus); the Bab (self-designated forerunner of Baha'u'llah); Elijah (Hebrew Bible forerunner tradition)"
-aquarian_age_preparation_focus = "The nineteenth- and twentieth-century groundwork the corpus reads as preparation for the reported December 1973 contact: the nineteenth-century religious founders, read as comparative material; the Theosophical and esoteric revival (Blavatsky and successors); the mid-century UFO-contactee tradition (Adamski, Van Tassel, Menger, Fry); and the broader matrix of science fiction, the space race, and 1960s counterculture"
-distinguished_from = "Age-inaugural prophets (Moses, Jesus, Raël); the pre-Elohim creator civilization (treated in the Cosmic Chain entry); the Latter-day Saint 'forerunner' usage for figures of the pre-mortal existence"
-status_in_framework = "A preparatory sub-category within the prophet institution; a recurring pattern the corpus reads across age-transitions, with its principal weight on the late-Piscean preparation for the Aquarian age. The category is the project's synthesis; the Raëlian canon does not use the term."
+rows = [
+    ["type", "Functional category within the broader Prophet framework; prophets and visionaries whose missions prepare the way for a subsequent, more central figure"],
+    ["principal_source", "Inherited from biblical usage rather than named in the Raëlian canon; the corpus engages the category through specific figures (John the Baptist, the Bab, Elijah, the nineteenth-century Babi and Baha'i material) and through the timeline material on the late-Piscean preparation for the Aquarian-age contact"],
+    ["biblical_grounding", "Malachi 3:1 ('Behold, I will send my messenger, and he shall prepare the way before me'); Isaiah 40:3 ('A voice cries in the wilderness: prepare the way of Yahweh'); Malachi 4:5-6 (Elijah's return before the day of Yahweh); Mark 1:2-3, Matthew 3:1-3, Luke 3:1-6, John 1:6-8 and 1:19-28 (John the Baptist as forerunner of Jesus)"],
+    ["core_corpus_articulation", "Preparatory rather than inaugural prophets; they cultivate the cultural conditions in which a subsequent age-inaugural mission can be received, as John the Baptist prepared first-century Judea for Jesus"],
+    ["principal_forerunners", "John the Baptist (forerunner of Jesus); the Bab (self-designated forerunner of Baha'u'llah); Elijah (Hebrew Bible forerunner tradition)"],
+    ["aquarian_age_preparation_focus", "The nineteenth- and twentieth-century groundwork the corpus reads as preparation for the reported December 1973 contact: the nineteenth-century religious founders, read as comparative material; the Theosophical and esoteric revival (Blavatsky and successors); the mid-century UFO-contactee tradition (Adamski, Van Tassel, Menger, Fry); and the broader matrix of science fiction, the space race, and 1960s counterculture"],
+    ["distinguished_from", "Age-inaugural prophets (Moses, Jesus, Raël); the pre-Elohim creator civilization (treated in the Cosmic Chain entry); the Latter-day Saint 'forerunner' usage for figures of the pre-mortal existence"],
+    ["status_in_framework", "A preparatory sub-category within the prophet institution; a recurring pattern the corpus reads across age-transitions, with its principal weight on the late-Piscean preparation for the Aquarian age. The category is the project's synthesis; the Raëlian canon does not use the term."],
+]
 +++
 
 **Forerunners** are, in the Wheel of Heaven framework, the functional class of
@@ -45,10 +47,10 @@ pattern the framework draws from him runs in both directions: backward, through
 the Hebrew prophets who cultivated messianic expectation across the Aries age,
 and forward, through the nineteenth- and twentieth-century figures whose cultural
 groundwork the corpus reads as preparation for the Aquarian-age contact of 1973.
-{% claim(type="speculative", id="woh-claim-0052") %}Within the roughly forty-figure [prophet](../prophet/) lineage the framework
+{% <claim type="speculative" id="woh-claim-0052"> %}Within the roughly forty-figure [prophet](../prophet/) lineage the framework
 tracks, Forerunners are the preparatory sub-class — not the inaugurators of an
 age ([Moses](../moses/), [Jesus](../jesus/), [Raël](../rael/)) but the ones who
-make an inauguration receivable.{% end %}
+make an inauguration receivable.{% </claim> %}
 
 "Forerunner" is inherited vocabulary, not a term of the Raëlian canon. The source
 material does not use it; the corpus adopts it from the biblical-theological

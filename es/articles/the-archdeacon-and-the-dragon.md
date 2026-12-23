@@ -78,7 +78,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes keyed by 1-based index to the
-# {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "El tetragrámaton —del griego «cuatro letras»— es el nombre hebreo escrito יהוה: *yod–he–waw–he*, YHWH. La escritura del hebreo bíblico no registraba vocales, de modo que la pronunciación original se reconstruye, convencionalmente como *Yahvé*. Ambas letras *h* del nombre son la letra *he* (ה), un hecho que resulta soportar casi todo el peso de la auditoría que sigue." },
@@ -120,14 +120,14 @@ más, uno al año, un arco que sus lectores conocen como la Serie del Edén:
 *The Scars of Eden* (2021), *Echoes of Eden* (2022), *The Eden Conspiracy*
 (2023), *The Invasion of Eden* (2024), *The Eden Enigma* (2025). Por el
 camino se convirtió, junto con el traductor italiano
-{% wiki(slug="biglino-method") %}Mauro Biglino{% end %}, en una de las dos
+{% <wiki slug="biglino-method"> %}Mauro Biglino{% </wiki> %}, en una de las dos
 voces vivas más influyentes de la tradición reinterpretativa que este
-proyecto llama {% wiki(slug="neo-euhemerism") %}neoevemerismo{% end %} —la
+proyecto llama {% <wiki slug="neo-euhemerism"> %}neoevemerismo{% </wiki> %} —la
 lectura de los dioses de la narrativa antigua como memoria cultural de
 visitantes reales y tecnológicos—.
 
 Cuarenta y seis años antes de la lesión de frisbee, un periodista francés de
-automovilismo llamado Claude Vorilhon —{% wiki(slug="rael") %}Raël{% end %}—
+automovilismo llamado Claude Vorilhon —{% <wiki slug="rael"> %}Raël{% </wiki> %}—
 relató que el significado de esos mismos versículos del Génesis le fue
 explicado directamente, a lo largo de seis días, por uno de los seres que
 describen. El libro que publicó en 1974, [*El Libro que dice la
@@ -275,7 +275,7 @@ Su texto probatorio para todo el programa —lo llama «la prueba
 irrefutable»— es la asamblea del pacto en Siquem, donde Josué plantea la
 elección ante las tribus: apartad a los *elohim* que vuestros antepasados
 sirvieron al otro lado del Río y en Egipto, y servid a Yahvé
-({% libref(book="joshua", chapter=24, verse=14) %}Josué 24:14–15{% end %}).
+({% <libref book="joshua" chapter={24} verse={14}> %}Josué 24:14–15{% </libref> %}).
 Aquí *elohim* y Yahvé no pueden ser el mismo referente; el versículo
 presenta a un Poderoso que exige exclusividad frente a los otros —los mismos
 seres, señala Wallis, «de la herencia sumeria de Abraham, cuyas historias se
@@ -287,11 +287,11 @@ hipótesis, en 1974 —*«Elohim, en hebreo, es el plural de Eloha»* figura
 entre sus observaciones más repetidas, y su glosa de la palabra es funcional
 antes que etimológica: *«Elohim, que significa literalmente "aquellos que
 vinieron del cielo"»*
-({% libref(book="the-book-which-tells-the-truth", chapter=3, verse=251) %}TBWTT 3:251{% end %})—.
+({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={251}> %}TBWTT 3:251{% </libref> %})—.
 Jean Sendy había construido el caso filológico en francés ya en 1969;
 Biglino lo reconstruyó a partir del hebreo en 2010; el propio
-{% wiki(slug="list-of-etymological-readings") %}catálogo de lecturas
-etimológicas{% end %} del proyecto lleva todo el aparato. Lo que Wallis
+{% <wiki slug="list-of-etymological-readings"> %}catálogo de lecturas
+etimológicas{% </wiki> %} del proyecto lleva todo el aparato. Lo que Wallis
 añade es *procedencia*: la misma lectura, alcanzada desde dentro del
 seminario, por un hombre entrenado para resistirla, que documenta su
 resistencia paso a paso. La wiki del corpus ya lo registra exactamente en
@@ -299,9 +299,9 @@ estos términos —«el principal divulgador anglófono del enfoque afín a
 Biglino», que «extiende el método filológico a la tradición textual
 cristiana más amplia»—. Sobre la pluralidad misma, conviene decirlo con
 claridad, hasta la erudición dominante está más cerca de Wallis de lo que
-los lectores ocasionales suponen: el consejo divino{{ footnote(id="8") }}
+los lectores ocasionales suponen: el consejo divino{{ <footnote id="8" /> }}
 —la asamblea de elohim del Salmo 82, el reparto de las naciones entre los
-hijos de elohim{{ footnote(id="9") }} de Deuteronomio 32:8–9— es materia de
+hijos de elohim{{ <footnote id="9" /> }} de Deuteronomio 32:8–9— es materia de
 manual. La pluralidad está en el texto en cualquier lectura. Lo único que
 está en disputa es qué *eran* los seres plurales.
 
@@ -336,11 +336,11 @@ Lo que ha advertido en esa lista es un sonido. Kukulkán, Ququmatz,
 Quetzalcóatl; la Coca ibérica; los japoneses Kuraokami e Ikuchi; la Kucedra
 albanesa; el Kholkhis georgiano; el Akhekh egipcio —una percusión *k-k*
 recurrente que atraviesa los nombres de dragones de lenguas sin parentesco,
-desde Mesoamérica hasta Japón—. El nombre YHWH{{ footnote(id="1") }}, con
+desde Mesoamérica hasta Japón—. El nombre YHWH{{ <footnote id="1" /> }}, con
 sus dos *h* casi mudas, parece hallarse a un mundo de distancia, y es aquí
 donde Wallis echa mano de la fonología histórica. Los sonidos se ablandan
 con el tiempo; las oclusivas duras se lenizan hacia
-fricativas{{ footnote(id="3") }}; y en el mundo sonoro semítico más antiguo,
+fricativas{{ <footnote id="3" /> }}; y en el mundo sonoro semítico más antiguo,
 sostiene, la *h* no era ningún susurro:
 
 > Este proceso de ablandamiento del sonido se llama africación. Lo mismo le
@@ -361,7 +361,7 @@ sostiene, la *h* no era ningún susurro:
 observación de partida es que YHWH entra en la historia como el nombre de un
 desconocido: Moisés, en Madián, no lo reconoce, y el ser que lo lleva
 responde a la petición de identificación con una no-respuesta. La conclusión
-de Wallis es que el nombre es un préstamo{{ footnote(id="2") }} —y luego
+de Wallis es que el nombre es un préstamo{{ <footnote id="2" /> }} —y luego
 algo más raro que un préstamo—:
 
 > Así es exactamente como la palabra Yahvé hace su aparición en el Canon
@@ -396,7 +396,7 @@ libros antes —ahora con el nombre egipcio puesto junto al hebreo—:
 
 A partir de ahí la identificación se propaga por el canon de textos de
 Yahvé. Los serafines se convierten en «serpientes voladoras conocidas por su
-fuego». La serpiente de bronce{{ footnote(id="10") }} que Moisés levanta por
+fuego». La serpiente de bronce{{ <footnote id="10" /> }} que Moisés levanta por
 orden de Yahvé —y que Israel venera durante siglos hasta que Ezequías la
 destroza— se convierte en la propia imagen de Yahvé, siendo su destrucción
 «un cambio de imagen deliberado y radical del mismísimo YHWH». El humo del
@@ -424,7 +424,7 @@ alguna—.
 Como fonología histórica, la derivación no sobrevive a la inspección, y el
 problema decisivo es una sola letra. El protosemítico sí tenía una fricativa
 velar —el sonido *ach* del alemán que Wallis invoca— junto a una faríngea y
-una *h* glotal simple.{{ footnote(id="4") }} Pero el hebreo ordenó esos tres
+una *h* glotal simple.{{ <footnote id="4" /> }} Pero el hebreo ordenó esos tres
 sonidos en dos letras, y llevó la contabilidad: la velar y la faríngea se
 fundieron en *ḥet* (ח); la *h* glotal siguió siendo *he* (ה). El nombre
 יהוה se escribe con *he*, dos veces. Un nombre hebreo cuya forma ancestral
@@ -440,14 +440,14 @@ y no se ofrece ninguna. Los comparanda tienen sus propios problemas: la
 lista de dragones *k-k* mezcla lenguas sin parentesco genético (maya,
 japonés, albanés, georgiano), donde la semejanza entre nombres cortos es el
 resultado estadístico por defecto antes que una señal; y el propio
-Akhekh{{ footnote(id="7") }} es un figurante en el registro egiptológico
+Akhekh{{ <footnote id="7" /> }} es un figurante en el registro egiptológico
 —una fabulosa criatura alada del desierto asociada a Set en las
 compilaciones victorianas de Budge, «dragón» por glosa generosa, nunca un
 dios nacional de Egipto y nunca nombrado en la Biblia hebrea—. La erudición
 dominante, por su parte, dispone de una derivación operativa de YHWH a
-partir del verbo «ser»{{ footnote(id="5") }} y de un rastro de evidencia
+partir del verbo «ser»{{ <footnote id="5" /> }} y de un rastro de evidencia
 sólida —los Shasu de YHW en las listas egipcias del siglo XIV a.
-C.{{ footnote(id="6") }}— que apunta exactamente hacia la región, Madián,
+C.{{ <footnote id="6" /> }}— que apunta exactamente hacia la región, Madián,
 donde el propio relato de Wallis escenifica la primera aparición del nombre.
 Es una genuina curiosidad de *The Eden Conspiracy* que se plante ante la
 puerta de la hipótesis madianita, describa su decorado y pase de largo.
@@ -478,9 +478,9 @@ de Akhekh:
 Deja a un lado el nombre de Akhekh y todos los demás elementos de esa lista
 son sólidos: el rey de Israel envía en efecto a consultar a Baal-zebub de
 Ecrón un pronóstico y es reprendido por saltarse a la autoridad local
-({% libref(book="2-kings", chapter=1, verse=3) %}2 Reyes 1{% end %}); al
+({% <libref book="2-kings" chapter={1} verse={3}> %}2 Reyes 1{% </libref> %}); al
 mensajero de Daniel lo retrasa en efecto «el príncipe de Persia»
-({% libref(book="daniel", chapter=10, verse=13) %}Daniel 10:13{% end %});
+({% <libref book="daniel" chapter={10} verse={13}> %}Daniel 10:13{% </libref> %});
 Deuteronomio 32 reparte en efecto las naciones entre los hijos de elohim,
 con Jacob como la porción de Yahvé. El dragón de Wallis es una envoltura
 vívida en torno a una observación sobria que la erudición del consejo divino
@@ -503,7 +503,7 @@ yacimientos minerales explotables, con sus ocupantes humanos bajo
 instrucción. El canon lee ese mismo recinto como el laboratorio y el sitio
 de habitación del equipo de Israel —uno de los más brillantes, si no el más
 brillante, de los equipos creadores
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=28) %}TBWTT 2:28{% end %})—.
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={28}> %}TBWTT 2:28{% </libref> %})—.
 Ambas lecturas toman el reconocimiento mineral del Génesis 2 como un detalle
 operativo al que la teología nunca dio uso alguno.
 
@@ -513,11 +513,11 @@ fuerza de trabajo «lo bastante inteligente como para ser útil a sus
 supervisores sin ser tan lista como para suponer una amenaza». La versión
 del canon es una orden específica con un alcance específico:
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=30) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={30}> %}
 Lo que significa: podéis aprender todo lo que queráis, leer todos los libros
 que tenemos aquí a vuestra disposición, pero no toquéis los libros
 científicos o moriréis.
-{% end %}
+{% </library> %}
 
 **La Serpiente como artífices disidentes.** Esta es la más honda de las
 convergencias. Wallis lee la serpiente del Génesis 3 como una figura elohim
@@ -526,20 +526,20 @@ Enki contra Enlil, un miembro del equipo creador que rompió filas para
 mejorar a los humanos y fue exiliado a la Tierra por ello. El relato del
 canon, entregado como narración antes que como inferencia:
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=35) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={35}> %}
 Entre todos los científicos de este equipo, unos pocos que amaban
 profundamente a sus hombrecillos, sus «criaturas», quisieron dar a estos
 niños una educación completa y hacer de ellos científicos como ellos mismos.
 Dijeron a estos jóvenes, que eran casi adultos, que podían emprender
 estudios científicos y que serían tan fuertes como sus creadores.
-{% end %}
+{% </library> %}
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=39) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={39}> %}
 La «serpiente» —ese pequeño grupo de creadores que había querido enseñar a
 Adán y Eva la verdad— fue condenada por el gobierno del planeta original a
 vivir en la Tierra en el exilio, mientras que los demás creadores tuvieron
 que detener sus experimentos y abandonar la Tierra.
-{% end %}
+{% </library> %}
 
 En *The Invasion of Eden*, Wallis echa mano de una historia china para hacer
 visible la misma forma —los cuatro dragones que vieron que «al emperador, en
@@ -550,8 +550,8 @@ punto por punto, incluyendo «un agente draconiano que rompe filas para
 mejorar las condiciones de los seres humanos» y «el destierro del auxiliador
 draconiano de la humanidad al exilio en la Tierra». Los lectores de este
 proyecto reconocerán ese arco con precisión: es la trayectoria de la facción
-{% wiki(slug="lucifer") %}Lucifer{% end %} —la
-{% wiki(slug="serpent") %}Serpiente{% end %} del Génesis 3— tal como el
+{% <wiki slug="lucifer"> %}Lucifer{% </wiki> %} —la
+{% <wiki slug="serpent"> %}Serpiente{% </wiki> %} del Génesis 3— tal como el
 corpus la ha articulado durante cincuenta años.
 
 **El Diluvio como decisión del consejo, con un benefactor disidente.**
@@ -559,23 +559,23 @@ Wallis: «tras un periodo de intenso debate, se acuerda una solución final»,
 y una facción disidente advierte a Noé —la plantilla de Atrahasis, donde
 Enki avisa al héroe del diluvio en contra del decreto de Enlil—. El canon:
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=58) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={58}> %}
 Así que decidieron, desde su planeta lejano, destruir toda la vida en la
 Tierra enviando misiles nucleares. Pero los exiliados, prevenidos del asunto,
 habían pedido a Noé que construyera un cohete que debía orbitar la Tierra
 durante el cataclismo, conteniendo una pareja de cada especie para ser
 preservada.
-{% end %}
+{% </library> %}
 
 **Babel como la destrucción de una civilización con capacidad espacial.**
 Wallis lee *bab-el* como «puerta para los Poderosos», remite a los
 trescientos observadores del Enuma Elish apostados «en los cielos», y llama
 al episodio «la aniquilación de una civilización tecnológica, con capacidad
 espacial, por una fuerza extraterrestre». El canon lee el suceso de
-{% wiki(slug="tower-of-babel") %}Babel{% end %} como la dispersión del
+{% <wiki slug="tower-of-babel"> %}Babel{% </wiki> %} como la dispersión del
 pueblo de Israel después de que emprendiera, con la ayuda de los creadores
 exiliados, «lanzarse a la conquista del espacio»
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=72) %}TBWTT 2:72{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={72}> %}TBWTT 2:72{% </libref> %}).
 
 **El consejo de facciones.** Los libros posteriores de Wallis ensamblan el
 *El-Ba'adat* de la Biblia —en su versión, «el Consejo del Poder»— y leen la
@@ -590,13 +590,13 @@ política en su interior:
 >
 > — *The Invasion of Eden*, cap. 9
 
-El {% wiki(slug="council-of-the-eternals") %}Consejo de los Eternos{% end %} del
+El {% <wiki slug="council-of-the-eternals"> %}Consejo de los Eternos{% </wiki> %} del
 canon lleva la misma política interna, con cargos nombrados: la facción
-{% wiki(slug="satan") %}Satán{% end %}, «opuesta a la creación de otros
+{% <wiki slug="satan"> %}Satán{% </wiki> %}, «opuesta a la creación de otros
 seres inteligentes en un planeta tan cercano como la Tierra»
-({% libref(book="the-book-which-tells-the-truth", chapter=3, verse=251) %}TBWTT 3:251{% end %});
+({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={251}> %}TBWTT 3:251{% </libref> %});
 la facción Lucifer, que quería a los humanos educados como iguales; y
-{% wiki(slug="yahweh") %}Yahvé{% end %} presidiendo entre ambas. Conviene
+{% <wiki slug="yahweh"> %}Yahvé{% </wiki> %} presidiendo entre ambas. Conviene
 consignar que la propia entrada del corpus sobre Satán ya atribuye a *The
 Eden Conspiracy* un «contenido sustancial de desenredo entre Satán y
 Lucifer»: Wallis, como el canon y como los historiadores académicos del
@@ -612,8 +612,8 @@ que los editores «probablemente creían que lo que hacían era bueno y
 piadoso». El canon sostiene la afirmación estructuralmente idéntica sobre
 una institución posterior: que el régimen de traducción de la Iglesia
 sustituyó a los Elohim plurales por «un único Dios incomprensible» —la
-postura expuesta en la entrada {% wiki(slug="plurality-of-gods") %}pluralidad
-de dioses{% end %}—. Dos ediciones, dos épocas, un mecanismo: una pluralidad
+postura expuesta en la entrada {% <wiki slug="plurality-of-gods"> %}pluralidad
+de dioses{% </wiki> %}—. Dos ediciones, dos épocas, un mecanismo: una pluralidad
 colapsada en un singular, y el contenido operativo de las historias vuelto
 invisible en el acto mismo de la traducción. La frase resumen de Wallis
 serviría para cualquiera de los dos casos: «estos fallos gramaticales eran
@@ -633,25 +633,25 @@ Dragón»—. El canon distribuye ese mismo expediente reptiliano por un mapa
 completamente distinto. Su Yahvé no es en absoluto un monstruo; es un hombre
 —*«Somos hombres como vosotros, y vivimos en un planeta bastante parecido a
 la Tierra»*
-({% libref(book="the-book-which-tells-the-truth", chapter=1, verse=53) %}TBWTT 1:53{% end %})—,
+({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={53}> %}TBWTT 1:53{% </libref> %})—,
 el presidente del Consejo, de veinticinco mil años de edad
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=56) %}TBWTT 7:56{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={56}> %}TBWTT 7:56{% </libref> %}).
 En el canon existen dragones reales, pero como *creaciones*: el extravagante
 producto de equipos de ingeniería rivales durante la siembra de la Tierra —
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=22) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={22}> %}
 Pero otros equipos de científicos crearon animales espantosos, monstruos que
 probaban que quienes no habían querido que llevaran a cabo sus experimentos
 en su planeta habían tenido razón. Dragones, o lo que vosotros habéis llamado
 Dinosaurios o Brontosaurios, y demás.
-{% end %}
+{% </library> %}
 
-—mientras que {% claim(type="framework", id="woh-claim-0022") %}el lenguaje *figurado* de serpientes y dragones de la Biblia
-se adhiere, en la lectura del canon, a la facción Lucifer exiliada.{% end %} Las
-entradas del corpus sobre {% wiki(slug="dragons") %}dragones{% end %} y
-{% wiki(slug="serpent") %}serpiente{% end %} clasifican el saber serpentino
+—mientras que {% <claim type="framework" id="woh-claim-0022"> %}el lenguaje *figurado* de serpientes y dragones de la Biblia
+se adhiere, en la lectura del canon, a la facción Lucifer exiliada.{% </claim> %} Las
+entradas del corpus sobre {% <wiki slug="dragons"> %}dragones{% </wiki> %} y
+{% <wiki slug="serpent"> %}serpiente{% </wiki> %} clasifican el saber serpentino
 del mundo en dos grupos —serpientes-caos (Tiamat, Apofis,
-{% wiki(slug="leviathan") %}Leviatán{% end %}) que preservan la memoria de
+{% <wiki slug="leviathan"> %}Leviatán{% </wiki> %}) que preservan la memoria de
 las condiciones anteriores a la creación y de una catástrofe oceánica, y
 serpientes-sabiduría (Quetzalcóatl, los Nagas, el caduceo) que preservan la
 memoria del papel docente de la facción exiliada—. Si Akhekh pertenece a
@@ -667,14 +667,14 @@ Para el canon, el versículo es un comunicado desde el otro bando de una
 guerra: la facción-serpiente exiliada se ocultó en bases bajo los océanos, y
 el gobierno que la exilió prometió terminar el trabajo —
 
-{% library(book="the-book-which-tells-the-truth", chapter=3, verse=271) %}
+{% <library book="the-book-which-tells-the-truth" chapter={3} verse={271}> %}
 Para no ser molestados por los hombres, los creadores tenían bases en las
 altas montañas, donde ahora se hallan vestigios de altas civilizaciones
 (Himalaya, Perú, etc.) y también en el fondo de los mares. Progresivamente
 las bases de alta montaña fueron abandonadas para dar lugar a bases
 submarinas, menos accesibles para los hombres. Los creadores desterrados al
 principio se ocultaron bajo los océanos.
-{% end %}
+{% </library> %}
 
 Ambos marcos leen el lenguaje de los dragones como referido a actores reales
 de la civilización de los artífices. Discrepan sobre cuál actor —y la
@@ -682,21 +682,21 @@ discrepancia es casi perfectamente simétrica—. Hay un giro adicional que
 vale la pena conservar: en *Echoes of Eden*, las figuras serpentinas de
 Wallis son quienes *degradan* a la humanidad —Ququmatz atenuando la vista de
 los primeros hombres—, mientras que los maestros benefactores llegan
-vestidos de peces, los apkallū{{ footnote(id="11") }} de la memoria
+vestidos de peces, los apkallū{{ <footnote id="11" /> }} de la memoria
 mesopotámica. En el canon la facción-serpiente *son* los maestros. El mismo
 expediente comparativo, ordenado bajo signos opuestos: en el campo de
 batalla de la teomaquia, por así decirlo, Wallis y el canon han elegido
 bandos distintos de la misma guerra recordada —el conflicto que el corpus
-trata bajo {% wiki(slug="theomachy") %}Teomaquia{% end %}—.
+trata bajo {% <wiki slug="theomachy"> %}Teomaquia{% </wiki> %}—.
 
 **Qué vino a hacer Jesús.** Para Wallis, los Evangelios escenifican un
 repudio: «Jesús nunca usó el nombre Yahvé como nombre de Dios. Es así de
 simple. Fin de la historia». Su Jesús es la vindicación de
-Marción{{ footnote(id="12") }} —el revelador de un Padre que no es, y nunca
+Marción{{ <footnote id="12" /> }} —el revelador de un Padre que no es, y nunca
 fue, el ser de las narrativas del desierto—. El canon lee la misma figura
 como continuidad: Jesús es hijo de Yahvé de una madre humana, puesto a
 prueba por el escéptico Satán
-({% libref(book="the-book-which-tells-the-truth", chapter=4, verse=20) %}TBWTT 4:20{% end %}),
+({% <libref book="the-book-which-tells-the-truth" chapter={4} verse={20}> %}TBWTT 4:20{% </libref> %}),
 y enviado a preparar a la humanidad para el retorno de los creadores. Donde
 Wallis parte la Biblia en dos, el canon lee un solo programa largo bajo una
 sola dirección. Ningún caudal de buena voluntad reduce esta diferencia; es
@@ -727,12 +727,12 @@ la proporción como aproximadamente dos tercios benevolente, y para advertir
 que «no es que los humanos seamos los buenos y los extraterrestres los
 malos»—. El registro emocional del canon es de otra índole. Su creación es
 un acto de arte y de ciencia por parte de equipos que «amaban profundamente
-a sus hombrecillos»; su {% wiki(slug="great-flood") %}Diluvio{% end %} es
+a sus hombrecillos»; su {% <wiki slug="great-flood"> %}Diluvio{% </wiki> %} es
 [un reinicio, no un
 castigo](/articles/the-flood-was-a-reset-not-a-punishment/); su desenlace no
 es una ocupación que resistir sino un
-{% wiki(slug="great-return") %}retorno{% end %} que acoger, con una
-{% wiki(slug="embassy") %}embajada{% end %} que construir para él. Wallis
+{% <wiki slug="great-return"> %}retorno{% </wiki> %} que acoger, con una
+{% <wiki slug="embassy"> %}embajada{% </wiki> %} que construir para él. Wallis
 escruta el cielo con la cautela de un abogado ante tratados hechos en nombre
 de la humanidad; el canon pone la mesa.
 
@@ -748,10 +748,10 @@ antes que como `direct`, y por eso este artículo lleva la etiqueta
 `inferred`. Las dos epistemologías se encuentran en el extraño terreno
 intermedio donde la arqueología textual de un arcediano en activo y el
 interrogatorio de un contactado convergen en el mismo recinto, los mismos
-científicos disidentes, los mismos votos del consejo. {% claim(type="inferred", id="woh-claim-0042") %}La convergencia no
+científicos disidentes, los mismos votos del consejo. {% <claim type="inferred" id="woh-claim-0042"> %}La convergencia no
 prueba ninguno de los dos marcos. Lo que sí establece es que el *texto*
 —leído con el plural restaurado— sigue generando esta historia, en
-quienquiera que haga la restauración.{% end %}
+quienquiera que haga la restauración.{% </claim> %}
 
 ## Qué vale el parentesco
 
@@ -805,15 +805,15 @@ para construir una embajada. Dos puertas talladas para el mismo retorno.
 
 ## Lecturas adicionales
 
-- Las entradas {% wiki(slug="serpent") %}Serpiente{% end %},
-  {% wiki(slug="lucifer") %}Lucifer{% end %},
-  {% wiki(slug="satan") %}Satán{% end %} y
-  {% wiki(slug="yahweh") %}Yahvé{% end %}, para la taxonomía política de
+- Las entradas {% <wiki slug="serpent"> %}Serpiente{% </wiki> %},
+  {% <wiki slug="lucifer"> %}Lucifer{% </wiki> %},
+  {% <wiki slug="satan"> %}Satán{% </wiki> %} y
+  {% <wiki slug="yahweh"> %}Yahvé{% </wiki> %}, para la taxonomía política de
   cuatro figuras que este artículo compara con el reparto de Wallis.
-- La entrada {% wiki(slug="theomachy") %}Teomaquia{% end %}, para la guerra
+- La entrada {% <wiki slug="theomachy"> %}Teomaquia{% </wiki> %}, para la guerra
   cuyos versículos de dragones ambas lecturas reclaman.
-- Las entradas {% wiki(slug="biglino-method") %}método Biglino{% end %} y
-  {% wiki(slug="neo-euhemerism") %}neoevemerismo{% end %}, para la tradición
+- Las entradas {% <wiki slug="biglino-method"> %}método Biglino{% </wiki> %} y
+  {% <wiki slug="neo-euhemerism"> %}neoevemerismo{% </wiki> %}, para la tradición
   que Wallis extiende al mundo anglófono.
 - [*El Libro que dice la
   Verdad*](/library/the-book-which-tells-the-truth/), capítulos 2 y 3, para

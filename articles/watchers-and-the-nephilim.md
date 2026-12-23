@@ -41,9 +41,9 @@ references = [
 ]
 +++
 
-Four names are routinely poured into one vessel: **Watchers**, **fallen angels**, **Nephilim**, and **giants**. Popular retellings use them almost interchangeably for the beings who descended before the {% wiki(slug="great-flood") %}Flood{% end %}, married human women, taught forbidden knowledge, and produced a violent antediluvian race. The terms belong to the same story, but they do not name the same generation.
+Four names are routinely poured into one vessel: **Watchers**, **fallen angels**, **Nephilim**, and **giants**. Popular retellings use them almost interchangeably for the beings who descended before the {% <wiki slug="great-flood"> %}Flood{% </wiki> %}, married human women, taught forbidden knowledge, and produced a violent antediluvian race. The terms belong to the same story, but they do not name the same generation.
 
-The distinction is simple: **the Watchers are the fathers; the Nephilim are the offspring**. Genesis names the *benei ha-Elohim* and the Nephilim without calling either group Watchers. The {% wiki(slug="book-of-enoch") %}Book of the Watchers{% end %} identifies the descending heavenly beings and then distinguishes them repeatedly from "their children," the giants. Wheel of Heaven preserves that genealogy. It reads the Watchers as the exiled {% wiki(slug="lucifer") %}Lucifer faction{% end %} of {% wiki(slug="elohim") %}the Elohim{% end %}, and the Nephilim as the hybrid children born from their unions with women of the {% wiki(slug="eden") %}Eden{% end %} lineage.
+The distinction is simple: **the Watchers are the fathers; the Nephilim are the offspring**. Genesis names the *benei ha-Elohim* and the Nephilim without calling either group Watchers. The {% <wiki slug="book-of-enoch"> %}Book of the Watchers{% </wiki> %} identifies the descending heavenly beings and then distinguishes them repeatedly from "their children," the giants. Wheel of Heaven preserves that genealogy. It reads the Watchers as the exiled {% <wiki slug="lucifer"> %}Lucifer faction{% </wiki> %} of {% <wiki slug="elohim"> %}the Elohim{% </wiki> %}, and the Nephilim as the hybrid children born from their unions with women of the {% <wiki slug="eden"> %}Eden{% </wiki> %} lineage.
 
 ## The two groups at a glance
 
@@ -64,7 +64,7 @@ The Aramaic term is the easier of the two. Singular *ʿîr* (עִיר), plural *
 
 > "Behold, a watcher and a holy one came down from the sky."
 >
-> — {% libref(book="daniel", chapter=4, verse=13) %}Daniel 4:13{% end %}
+> — {% <libref book="daniel" chapter={4} verse={13}> %}Daniel 4:13{% </libref> %}
 
 Daniel's Watcher is a heavenly official in good standing, and verse 17 speaks of a collective whose decree binds an earthly king. The word itself does not mean "fallen angel." Greek *egrēgoroi* (ἐγρήγοροι) reproduces the sense "wakeful ones"; from the Greek form came the Slavonic **Grigori**. In later Jewish, Christian, occult, and popular usage, however, "the Watchers" usually means the particular two hundred who descend in 1 Enoch. The class name has narrowed to its most famous transgressing members.
 
@@ -74,7 +74,7 @@ The ancient translations settled the reception even where the Hebrew did not. Th
 
 > "The Nephilim were in the earth in those days, and also after that, when the sons of God came unto the daughters of men, and they bare children to them: the same were the mighty men that were of old, the men of renown."
 >
-> — {% libref(book="genesis-woh", chapter=6, verse=4) %}Genesis 6:4{% end %}
+> — {% <libref book="genesis-woh" chapter={6} verse={4}> %}Genesis 6:4{% </libref> %}
 
 The verse is compressed. Its syntax associates the Nephilim with the unions but does not state with modern genealogical precision that "the Nephilim were their children." The earliest surviving expansion supplies that precision. In 1 Enoch the Watchers take wives, the women become pregnant, and they bear giants. The later judgment calls those giants "the children of the Watchers" and distinguishes them from "their fathers."
 
@@ -88,7 +88,7 @@ Third, later translation and popular culture favored a single visual type: the g
 
 > "Destroy the children of the Watchers … no request that their fathers make … shall be granted."
 >
-> — {% libref(book="book-of-enoch", chapter=10, verse=9) %}1 Enoch 10:9–10{% end %}
+> — {% <libref book="book-of-enoch" chapter={10} verse={9}> %}1 Enoch 10:9–10{% </libref> %}
 
 The punishments confirm the distinction. The Watchers are bound in the valleys of the earth. Their children are driven into mutual destruction. In 1 Enoch 15, the spirits released from the dead giants become the evil spirits of the later demonological tradition. On that account, Watchers are not Nephilim, and neither group is simply identical with the demons: the text assigns each category a different origin and fate.
 
@@ -96,9 +96,9 @@ The punishments confirm the distinction. The Watchers are bound in the valleys o
 
 The Book of the Watchers is the bridge between the names. Its two hundred "children of heaven," led by Shemihazah, correspond to the *benei ha-Elohim* of Genesis; its giants correspond to the Nephilim. Whether 1 Enoch expands Genesis 6:1–4 or both inherit an older Watchers tradition remains debated. George W. E. Nickelsburg, a scholar of Second Temple Judaism and the leading modern commentator on 1 Enoch, treated the received narrative as a literary composition with distinguishable marriage and forbidden-knowledge strands. The direction of dependence changes the history of the story, but not the genealogy inside it.
 
-Wheel of Heaven reads that genealogy historically through the canon. {% claim(type="framework", id="woh-claim-0012") %}The Watchers are the exiled creator-scientists who remained on Earth after the Eden disclosure, continued teaching the antediluvian civilization, and took human wives. The Nephilim are their children — biologically continuous with both the Elohim and the human population made in their image.{% end %} This is a framework claim grounded in the Raëlian source material; Genesis and 1 Enoch establish the textual pattern but cannot by themselves establish that historical ontology.
+Wheel of Heaven reads that genealogy historically through the canon. {% <claim type="framework" id="woh-claim-0012"> %}The Watchers are the exiled creator-scientists who remained on Earth after the Eden disclosure, continued teaching the antediluvian civilization, and took human wives. The Nephilim are their children — biologically continuous with both the Elohim and the human population made in their image.{% </claim> %} This is a framework claim grounded in the Raëlian source material; Genesis and 1 Enoch establish the textual pattern but cannot by themselves establish that historical ontology.
 
-The distinction also clarifies the {% wiki(slug="comparative-mythology") %}comparative myths{% end %}. Prometheus resembles the Watchers in transmitting restricted arts and suffering punishment; the Greek *hēmitheoi*, "half-gods," resemble the Nephilim as children of divine-human unions. The Mesopotamian **Apkallu** resemble the antediluvian teachers, while Gilgamesh — called two-thirds divine in the Akkadian epic and named among the giants in the Qumran *Book of Giants* — resembles the mixed-descent heroic generation. Amar Annus, an Assyriologist of Mesopotamian intellectual traditions, has argued that the Watchers story polemically inverts the prestigious Apkallu sages. These are structural comparisons, not automatic identities: the teacher and the hero remain different roles in each tradition.
+The distinction also clarifies the {% <wiki slug="comparative-mythology"> %}comparative myths{% </wiki> %}. Prometheus resembles the Watchers in transmitting restricted arts and suffering punishment; the Greek *hēmitheoi*, "half-gods," resemble the Nephilim as children of divine-human unions. The Mesopotamian **Apkallu** resemble the antediluvian teachers, while Gilgamesh — called two-thirds divine in the Akkadian epic and named among the giants in the Qumran *Book of Giants* — resembles the mixed-descent heroic generation. Amar Annus, an Assyriologist of Mesopotamian intellectual traditions, has argued that the Watchers story polemically inverts the prestigious Apkallu sages. These are structural comparisons, not automatic identities: the teacher and the hero remain different roles in each tradition.
 
 The verdict is therefore direct: **the Watchers and the Nephilim are not the same**. They are two generations of one event. Collapsing them loses the central movement of the story — beings from the creator class cross a boundary, and a new generation results.
 
@@ -127,8 +127,8 @@ In 1 Enoch 15–16, yes: the evil spirits arise from the bodies of the slain gia
 
 ## Further reading
 
-- The {% wiki(slug="watchers") %}Watchers{% end %} and {% wiki(slug="nephilim") %}Nephilim{% end %} entries, for the full textual and reception histories of each group.
-- The {% wiki(slug="lucifer") %}Lucifer{% end %} and {% wiki(slug="antediluvian") %}Antediluvian{% end %} entries, for the faction and period to which the corpus assigns the episode.
-- The {% wiki(slug="great-flood") %}Great Flood{% end %} entry, for the Council decision that closes the Watchers–Nephilim episode.
+- The {% <wiki slug="watchers"> %}Watchers{% </wiki> %} and {% <wiki slug="nephilim"> %}Nephilim{% </wiki> %} entries, for the full textual and reception histories of each group.
+- The {% <wiki slug="lucifer"> %}Lucifer{% </wiki> %} and {% <wiki slug="antediluvian"> %}Antediluvian{% </wiki> %} entries, for the faction and period to which the corpus assigns the episode.
+- The {% <wiki slug="great-flood"> %}Great Flood{% </wiki> %} entry, for the Council decision that closes the Watchers–Nephilim episode.
 - [Are Lucifer and Satan the Same?](../lucifer-and-satan/), for the related distinction between the Eden-disclosure faction and the home-world opposition.
 - [Are the Anunnaki the Elohim?](../anunnaki-and-the-elohim/), for the comparison between the Hebrew creator collective and its Mesopotamian counterpart.

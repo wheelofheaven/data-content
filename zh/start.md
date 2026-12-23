@@ -13,27 +13,27 @@ cta_url = "/timeline/"
 cta_label = "打开时间线"
 +++
 
-{% route(label="十分钟，五个步骤", unit="分钟") %}
+{% <route label="十分钟，五个步骤" unit="分钟"> %}
 premise | 前提，以及提出它的人 | 1
 labels | 如何区分源头与诠释 | 2
 verse | 细读一节经文 | 3
 against | 最有力的反驳 | 2
 next | 接下来去哪里 | 2
-{% end %}
+{% </route> %}
 
 ## 1. 前提，以及提出它的人 {#premise}
 
 *约一分钟。*
 
-Wheel of Heaven 提出，《创世记》称为{% wiki(slug="elohim") %}耶洛因{% end %}的存在，是一支来自另一个世界、小型而技术发达的人类文明。
+Wheel of Heaven 提出，《创世记》称为{% <wiki slug="elohim"> %}耶洛因{% </wiki> %}的存在，是一支来自另一个世界、小型而技术发达的人类文明。
 他们设计了地球上的生命，包括人类；许多传统的宗教文本以压缩的形式保存了对他们这项工作的记忆。
 
-{% rows() %}
+{% <rows> %}
 源头 | 雷尔派讯息，由克劳德·沃里隆（雷尔）自 1974 年起发表。
 方法 | 本站透过这一透镜阅读古代材料，并公开说明这一点。
 作者 | 一位[雷尔派](/zh/wiki/raelism/)作者，以笔名写作，并借助人工智能辅助。
 地位 | 不是雷尔运动的官方出版物。
-{% end %}
+{% </rows> %}
 
 [关于](/zh/about/)页与[作者](/author/zara-zinsfuss/)页提供详细信息。
 
@@ -44,19 +44,19 @@ Wheel of Heaven 提出，《创世记》称为{% wiki(slug="elohim") %}耶洛因
 论断在其提出之处即被标注，分为四种类型。
 被标注的句子带有一条与标签同色的细下划线和一个圆点；轻点圆点，即可查看该标签的含义。
 
-{% rows() %}
+{% <rows> %}
 claim:direct | 在一手资料中明确陈述，且并无争议。
 claim:framework | 在雷尔派正典中明确陈述，但不为主流学界所接受。
 claim:inferred | 对某一源头的合理解读，该源头并未逐字如此陈述。
 claim:speculative | 超出任何单一源头的综合。
-{% end %}
+{% </rows> %}
 
 每种各举一例，按其在条目中的样子标注：
 
-- {% claim(type="direct") %}希伯来词 *elohim* 在形式上是复数。{% end %}
-- {% claim(type="framework") %}耶洛因是一个由实体存在构成的文明。{% end %}
-- {% claim(type="inferred") %}巴别塔是作为献给造物者的和解之礼而建造的。{% end %}
-- {% claim(type="speculative") %}希腊、美索不达米亚与迦南的神战故事记住的是同一场冲突。{% end %}
+- {% <claim type="direct"> %}希伯来词 *elohim* 在形式上是复数。{% </claim> %}
+- {% <claim type="framework"> %}耶洛因是一个由实体存在构成的文明。{% </claim> %}
+- {% <claim type="inferred"> %}巴别塔是作为献给造物者的和解之礼而建造的。{% </claim> %}
+- {% <claim type="speculative"> %}希腊、美索不达米亚与迦南的神战故事记住的是同一场冲突。{% </claim> %}
 
 一篇较长的页面包含不止一种论断。
 标签标示的是论证所依赖的那些；其余的由行文随处标出，使用诸如「按这一阅读」或「主流学术认为」之类的说法。
@@ -66,42 +66,42 @@ claim:speculative | 超出任何单一源头的综合。
 
 *约三分钟。*
 
-{% library(book="genesis-woh", chapter=1, verse=26) %}
+{% <library book="genesis-woh" chapter={1} verse={26}> %}
 耶洛因说：「让我们按我们的形象，依我们的样式造人；让他们管理海中的鱼、诸天的飞鸟、牲畜、整片大地，以及在大地上爬行的一切爬行之物。」
-{% end %}
+{% </library> %}
 
 **希伯来文怎么说。**
 说话者是 *Elohim*，一个形式上为复数的名词。
 动词 *na'aseh*（「让我们造」）是第一人称复数，所有格 *be-tzalmenu*（「按我们的形象」）与 *ki-dmutenu*（「依我们的样式」）也是如此。
 这些形式本身并无争议。
 
-{% interlinear(script="he", dir="rtl", caption="《创世记》1:26 的开头几个词，从右向左读。带标记的形式是复数。") %}
+{% <interlinear script="he" dir="rtl" caption="《创世记》1:26 的开头几个词，从右向左读。带标记的形式是复数。"> %}
 וַיֹּאמֶר | vayyomer | 说 | 动词，单数
 אֱלֹהִים | Elohim | 耶洛因 | 名词，形式上为复数 | *
 נַעֲשֶׂה | na'aseh | 让我们造 | 动词，复数 | *
 אָדָם | adam | 人 | 名词，单数
 בְּצַלְמֵנוּ | be-tzalmenu | 按我们的形象 | 「我们的」，复数 | *
 כִּדְמוּתֵנוּ | ki-dmutenu | 依我们的样式 | 「我们的」，复数 | *
-{% end %}
+{% </interlinear> %}
 
 **通常如何解读。**
 读者解决这一复数的方式主要有四种：
 
-{% rows() %}
+{% <rows> %}
 君王式的「我们」 | 尊严复数：一位说话者以复数自称。
 三位一体 | 对基督教的神三个位格的预示。
 议会 | 神对一个由侍立的天上存在者组成的议会说话。 | 今天大多数学者
 多位造物者 | 字面意义上的复数：不止一位造物者。 | !Wheel of Heaven
-{% end %}
+{% </rows> %}
 
-今天大多数圣经学者倾向于议会说，并以{% libref(book="psalms", chapter=82, verse=1) %}诗篇 82 篇{% end %}与{% libref(book="1-kings", chapter=22, verse=19) %}列王纪上 22 章{% end %}中的天上集会作比较。
+今天大多数圣经学者倾向于议会说，并以{% <libref book="psalms" chapter={82} verse={1}> %}诗篇 82 篇{% </libref> %}与{% <libref book="1-kings" chapter={22} verse={19}> %}列王纪上 22 章{% </libref> %}中的天上集会作比较。
 
 **Wheel of Heaven 的提议。**
 第四种解读：耶洛因之所以作为一个群体商议，是因为他们本来就是一个群体，一支即将按自己的身体样貌造人的设计团队。
 名词 *tselem*（「形象」）通常指具体的形体，即一尊雕像或刻出的肖像，因此它更契合身体上的相似，而非精神上的相似。
 
 **理由。**
-复数的言语在同一类时刻反复出现：在造人之时，在伊甸之后（「那人已经与我们中的一位相似」，{% libref(book="genesis-woh", chapter=3, verse=22) %}创世记 3:22{% end %}），以及在{% wiki(slug="babel") %}巴别{% end %}（{% libref(book="genesis-woh", chapter=11, verse=7) %}创世记 11:7{% end %}）。
+复数的言语在同一类时刻反复出现：在造人之时，在伊甸之后（「那人已经与我们中的一位相似」，{% <libref book="genesis-woh" chapter={3} verse={22}> %}创世记 3:22{% </libref> %}），以及在{% <wiki slug="babel"> %}巴别{% </wiki> %}（{% <libref book="genesis-woh" chapter={11} verse={7}> %}创世记 11:7{% </libref> %}）。
 每一次，这些以复数说话的存在者都就人类作出某项决定，随后付诸行动。
 雷尔派讯息对创造给出了同样的叙述，而这一叙述并不依赖于语法。
 
@@ -116,11 +116,11 @@ claim:speculative | 超出任何单一源头的综合。
 Wheel of Heaven 接受这一语法，也不把自己的论证建立在复数形式之上。
 它建立在文本以复数说话的那些段落上，也建立在雷尔派的叙述上，后者将单数动词读作一位代表群体行事者的言语。
 
-{% compare(left="议会说", right="多位造物者说", shared="议会说与多位造物者说都认真对待这一复数；它们的分歧在于，当时在场的是谁。") %}
+{% <compare left="议会说" right="多位造物者说" shared="议会说与多位造物者说都认真对待这一复数；它们的分歧在于，当时在场的是谁。"> %}
 谁在说「我们」？ | 独一的神，对一个由从属存在者组成的议会说 | 造物者们，彼此之间说
 单数动词 | 独一的神行事 | 一位代表为群体行事
 持此说者 | 今天大多数圣经学者 | 雷尔派讯息与 Wheel of Heaven
-{% end %}
+{% </compare> %}
 
 单凭希伯来文无法在二者之间作出裁决，而[耶洛因](/zh/wiki/elohim/#what-would-revise-this-reading)条目列出了会削弱本项目这一阅读的发现。
 
@@ -128,10 +128,10 @@ Wheel of Heaven 接受这一语法，也不把自己的论证建立在复数形�
 
 *约两分钟。*
 
-{% rows() %}
+{% <rows> %}
 跟随故事 | [时间线](/zh/timeline/)以十二章讲述这个故事，每一章对应一个岁差时代。 | | timeline
 查阅术语 | [耶洛因](/zh/wiki/elohim/)条目是本站被链接最多的页面；[百科](/zh/wiki/)收有约 150 个条目。 | | wiki
 阅读源头 | [图书馆](/zh/library/)收有雷尔派书籍，以及《创世记》等文本的新译本，原文与译文并列，并为每一个有争议的词附上注释。 | | library
 看完整篇幅的方法 | [桑迪与雷尔派讯息](/zh/articles/sendy-and-the-raelian-messages/)将第一本雷尔派书籍与让·桑迪更早的著作逐段对照，并权衡雷尔借用桑迪之说的论据。 | | articles
 使用数据 | [神圣议会索引](/datasets/divine-council-index/)列出十二种传统中的神圣议会及其出处位置，提供 CSV 与 JSON 格式，任何人都可以核查或重新使用。 | | datasets
-{% end %}
+{% </rows> %}

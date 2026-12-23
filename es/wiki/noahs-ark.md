@@ -25,15 +25,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Embarcación bíblica; leída en el marco como una nave blindada construida bajo la dirección de la facción exiliada de Lucifer para preservar la vida a través del diluvio de la Era de Géminis"
-hebrew_term = "תֵּבָה (tevah, «recipiente sellado, cofre»); la misma palabra rara que se usa para la cesta del niño Moisés (Éxodo 2:3), distinta de la palabra corriente para barco (oniyyah) y del aron del Arca de la Alianza"
-biblical_location = "Génesis 6:14–9:18 (relato principal); referencias posteriores en Mateo 24:38; Lucas 17:27; Hebreos 11:7; 1 Pedro 3:20; 2 Pedro 2:5"
-biblical_dating = "Era de Géminis en la cronología del corpus (c. 6.690 a. e. c.); las cronologías tradicionales del Génesis la sitúan hacia 2300–3000 a. e. c. en los marcos de Ussher y de la Septuaginta"
-principal_source = "*El libro que dice la verdad* (Vorilhon, 1974), sección «El diluvio»; consolidado en *Mensaje de los Diseñadores* (2005)"
-specifications = "Madera de gofer sellada con brea (kopher) por dentro y por fuera; 300 × 50 × 30 codos; una sola ventana y una sola puerta; tres cubiertas (Génesis 6:14–16)"
-ark_reading = "Una nave sellada y blindada «elevada por encima de la tierra» (Génesis 7:17); la brea leída como blindaje, los 150 días (Génesis 7:24) como el intervalo de desintegración de la lluvia radiactiva, la carga como muestras genéticas y no como parejas de animales"
-mesopotamian_counterparts = "La embarcación de juncos y betún de Atra-ḫasīs y de Utnapishtim (Gilgamesh XI); la embarcación de Ziusudra (Génesis de Eridu sumerio)"
-distinguished_from = "La lectura dominante del barco de madera; el Arca de la Alianza (hebreo aron); las lecturas creacionistas de la Tierra joven de un diluvio global literal; las lecturas alternativas de los antiguos astronautas (Sitchin, von Däniken)"
+rows = [
+    ["type", "Embarcación bíblica; leída en el marco como una nave blindada construida bajo la dirección de la facción exiliada de Lucifer para preservar la vida a través del diluvio de la Era de Géminis"],
+    ["hebrew_term", "תֵּבָה (tevah, «recipiente sellado, cofre»); la misma palabra rara que se usa para la cesta del niño Moisés (Éxodo 2:3), distinta de la palabra corriente para barco (oniyyah) y del aron del Arca de la Alianza"],
+    ["biblical_location", "Génesis 6:14–9:18 (relato principal); referencias posteriores en Mateo 24:38; Lucas 17:27; Hebreos 11:7; 1 Pedro 3:20; 2 Pedro 2:5"],
+    ["biblical_dating", "Era de Géminis en la cronología del corpus (c. 6.690 a. e. c.); las cronologías tradicionales del Génesis la sitúan hacia 2300–3000 a. e. c. en los marcos de Ussher y de la Septuaginta"],
+    ["principal_source", "*El libro que dice la verdad* (Vorilhon, 1974), sección «El diluvio»; consolidado en *Mensaje de los Diseñadores* (2005)"],
+    ["specifications", "Madera de gofer sellada con brea (kopher) por dentro y por fuera; 300 × 50 × 30 codos; una sola ventana y una sola puerta; tres cubiertas (Génesis 6:14–16)"],
+    ["ark_reading", "Una nave sellada y blindada «elevada por encima de la tierra» (Génesis 7:17); la brea leída como blindaje, los 150 días (Génesis 7:24) como el intervalo de desintegración de la lluvia radiactiva, la carga como muestras genéticas y no como parejas de animales"],
+    ["mesopotamian_counterparts", "La embarcación de juncos y betún de Atra-ḫasīs y de Utnapishtim (Gilgamesh XI); la embarcación de Ziusudra (Génesis de Eridu sumerio)"],
+    ["distinguished_from", "La lectura dominante del barco de madera; el Arca de la Alianza (hebreo aron); las lecturas creacionistas de la Tierra joven de un diluvio global literal; las lecturas alternativas de los antiguos astronautas (Sitchin, von Däniken)"],
+]
 +++
 
 **Noah's Ark** (Hebrew תֵּבָה, *tevah*, a "sealed vessel" or "chest") is the
@@ -45,10 +47,10 @@ of creators — that preserved a small human crew and the genetic material of th
 biosphere through the [Great Flood](../great-flood/), read as a deliberate
 strike ordered against the antediluvian [Eden](../eden/) civilisation in the
 [Age of Gemini](../../timeline/age-of-gemini/) (c. 6,690 BCE in the corpus's
-reckoning). {% claim(type="framework", id="woh-claim-0010") %}On this reading the ark is not a feat of carpentry but the
+reckoning). {% <claim type="framework" id="woh-claim-0010"> %}On this reading the ark is not a feat of carpentry but the
 instrument of a technical rescue: its pitch is shielding, its "lifting up above
 the earth" is ascent into orbit, and its cargo is not breeding pairs of animals
-but single living cells from which the living world could be regrown.{% end %}
+but single living cells from which the living world could be regrown.{% </claim> %}
 
 ## The Genesis account
 

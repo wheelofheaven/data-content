@@ -30,26 +30,28 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "הגעתם הרשמית הצפויה של האלוהים לכדור הארץ; אירוע השיא האסכטולוגי של המסגרת"
-designation_origin = "נקרא כך במפורש ב»מסר האלוהים« מ־13 בדצמבר 1997, המשומר ב־*Intelligent Design: Messages from the Designers*"
-preconditions = "(1) רצון אמיתי של האנושות בהגעה; (2) הפגנת אחדות וחוכמה כדי לקבל ידע מתקדם באחריות; (3) בניית השגרירות (»בית המקדש השלישי«) בשטח ניטרלי; (4) ערובת ביטחון מצד הכוחות הצבאיים של בני האדם"
-knowledge_transfer = "כ־25,000 שנות ידע מדעי, השקולות לפער בין היכולת הטכנולוגית האנושית הנוכחית לזו של האלוהים"
-embassy_location = "הוצע תחילה בישראל (רצוי באזור ירושלים), ושבע בקשות רשמיות לקרקע נדחו על ידי הרשויות בישראל בין 1990 ל־2015 בקירוב; ב־6 באוגוסט 2015 הכריז המסר שנמסר באמצעות וורילון על הסרת הגנת האלוהים מישראל; הצעות מאוחרות יותר נגעו בשטחי הרשות הפלסטינית ובמקומות אחרים"
-comparative_eschatology = "מושווה בקורפוס, כדמיון, למשיח היהודי, לפרוסיה הנוצרית, למהדי ולשיבת עיסא באסלאם, למאיטרייה הבודהיסטי, לקלקי ההינדי, לסאושיאנט הזורואסטרי, ללי הונג הטאואיסטי ולדפוס המושיע האסכטולוגי הבין־תרבותי הרחב"
-chronological_placement = "המסגרת ממקמת את השיבה הגדולה בעידן הדלי, כשהתקופה העכשווית (תחילת המאה ה־21 לספירה) היא שלב המעבר; העיתוי נתפס כמותנה בתנאים המקדימים ולא כתאריך קבוע"
-primary_sources = "וורילון, *Le Livre qui dit la vérité* (1974); *Les extra-terrestres m'ont emmené sur leur planète* (1976); אוסף המסרים, ובמיוחד המסר מ־13 בדצמבר 1997; רשומת הפרסומים הרחבה של התנועה הראלית"
-framework_significance = "האירוע המכתיר של מסגרת הקורפוס; הרגע שאליו מכוון מיזם האלוהים על כדור הארץ; פתיחת תור הזהב"
+rows = [
+    ["type", "הגעתם הרשמית הצפויה של האלוהים לכדור הארץ; אירוע השיא האסכטולוגי של המסגרת"],
+    ["designation_origin", "נקרא כך במפורש ב»מסר האלוהים« מ־13 בדצמבר 1997, המשומר ב־*Intelligent Design: Messages from the Designers*"],
+    ["preconditions", "(1) רצון אמיתי של האנושות בהגעה; (2) הפגנת אחדות וחוכמה כדי לקבל ידע מתקדם באחריות; (3) בניית השגרירות (»בית המקדש השלישי«) בשטח ניטרלי; (4) ערובת ביטחון מצד הכוחות הצבאיים של בני האדם"],
+    ["knowledge_transfer", "כ־25,000 שנות ידע מדעי, השקולות לפער בין היכולת הטכנולוגית האנושית הנוכחית לזו של האלוהים"],
+    ["embassy_location", "הוצע תחילה בישראל (רצוי באזור ירושלים), ושבע בקשות רשמיות לקרקע נדחו על ידי הרשויות בישראל בין 1990 ל־2015 בקירוב; ב־6 באוגוסט 2015 הכריז המסר שנמסר באמצעות וורילון על הסרת הגנת האלוהים מישראל; הצעות מאוחרות יותר נגעו בשטחי הרשות הפלסטינית ובמקומות אחרים"],
+    ["comparative_eschatology", "מושווה בקורפוס, כדמיון, למשיח היהודי, לפרוסיה הנוצרית, למהדי ולשיבת עיסא באסלאם, למאיטרייה הבודהיסטי, לקלקי ההינדי, לסאושיאנט הזורואסטרי, ללי הונג הטאואיסטי ולדפוס המושיע האסכטולוגי הבין־תרבותי הרחב"],
+    ["chronological_placement", "המסגרת ממקמת את השיבה הגדולה בעידן הדלי, כשהתקופה העכשווית (תחילת המאה ה־21 לספירה) היא שלב המעבר; העיתוי נתפס כמותנה בתנאים המקדימים ולא כתאריך קבוע"],
+    ["primary_sources", "וורילון, *Le Livre qui dit la vérité* (1974); *Les extra-terrestres m'ont emmené sur leur planète* (1976); אוסף המסרים, ובמיוחד המסר מ־13 בדצמבר 1997; רשומת הפרסומים הרחבה של התנועה הראלית"],
+    ["framework_significance", "האירוע המכתיר של מסגרת הקורפוס; הרגע שאליו מכוון מיזם האלוהים על כדור הארץ; פתיחת תור הזהב"],
+]
 +++
 
 **The Great Return** is the Wheel of Heaven framework's name for the anticipated
 official arrival of the [Elohim](../elohim/) on Earth — the event the Raëlian
 source material is oriented toward, and the moment the corpus reads its
-comparative work as pointing to. {% claim(type="framework", id="woh-claim-0015") %}In the source material the return is not
+comparative work as pointing to. {% <claim type="framework" id="woh-claim-0015"> %}In the source material the return is not
 unconditional. Humanity must want it; must show enough unification and wisdom to
 receive advanced knowledge without misusing it; must build the
 [Embassy](../embassy/) — also called the [Third Temple](../third-temple/) — on
 neutral ground in a country with a mild climate; and must guarantee that the
-Elohim's craft will not be met by military force.{% end %} When those conditions are met,
+Elohim's craft will not be met by military force.{% </claim> %} When those conditions are met,
 the source material promises a transfer of roughly 25,000 years of scientific
 knowledge from the Elohim to the humanity they created.
 

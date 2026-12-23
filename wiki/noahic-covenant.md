@@ -27,18 +27,20 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Post-flood political-religious event; founding of the alliance between the exiled Lucifer faction of creators and the surviving humans led by Noah"
-hebrew_term = "בְּרִית (brit, 'covenant, alliance, agreement')"
-biblical_location = "Genesis 8:20-9:17 (the principal narrative); subsequent references at Isaiah 24:5, Isaiah 54:9, Jeremiah 33:20-26, Hosea 6:7"
-biblical_dating = "Immediately after the Age of Gemini flood event (c. 6,690 BCE in the corpus chronology); mainstream biblical scholarship treats Genesis 9 as Priestly (P) composition, c. 6th century BCE"
-principal_source = "*The Book Which Tells the Truth* (Vorilhon, 1974), 'The Truth' chapter; consolidated in *Message from the Designers* (2005); principal corpus engagement in the Age of Gemini chapter"
-core_corpus_articulation = "Private arrangement between the exiled Lucifer faction of creators and the surviving humans led by Noah; founding of the Alliance, distinct from the home-world Council whose non-participation is shown by its later surprise at Babel"
-covenant_parties = "Exiled creators (the Lucifer faction, senior party); Noah and his family (the Eden-lineage survivors, junior party)"
-covenant_terms = "Exiled creators: non-participation in any future destruction of humanity; acknowledgment of the legitimacy of human scientific progress. Humans: gratitude, productive rebuilding, ritual recognition through offerings"
-covenant_sign = "Rainbow (Hebrew קֶשֶׁת keshet, dual meaning rainbow + bow-as-weapon); the bow used against the earth now hung in the cloud as the token of a laid-down weapon"
-seven_noahide_laws = "Later Jewish rabbinic articulation (Talmud Sanhedrin 56a-60a): prohibitions of idolatry, blasphemy, murder, sexual immorality, theft, and eating flesh from a living animal; plus the positive requirement of courts of justice"
-distinguished_from = "The home-world Council (not a party to the covenant); the subsequent biblical covenants (Abrahamic, Mosaic, Davidic, New — sequential elaborations); mainstream Christian covenant theology (which treats the covenant as an agreement with a single divine party rather than as a private creator-human arrangement)"
-status_in_framework = "Foundational post-flood event; the originary covenant founding the sequence that structures all subsequent alliance activity"
+rows = [
+    ["type", "Post-flood political-religious event; founding of the alliance between the exiled Lucifer faction of creators and the surviving humans led by Noah"],
+    ["hebrew_term", "בְּרִית (brit, 'covenant, alliance, agreement')"],
+    ["biblical_location", "Genesis 8:20-9:17 (the principal narrative); subsequent references at Isaiah 24:5, Isaiah 54:9, Jeremiah 33:20-26, Hosea 6:7"],
+    ["biblical_dating", "Immediately after the Age of Gemini flood event (c. 6,690 BCE in the corpus chronology); mainstream biblical scholarship treats Genesis 9 as Priestly (P) composition, c. 6th century BCE"],
+    ["principal_source", "*The Book Which Tells the Truth* (Vorilhon, 1974), 'The Truth' chapter; consolidated in *Message from the Designers* (2005); principal corpus engagement in the Age of Gemini chapter"],
+    ["core_corpus_articulation", "Private arrangement between the exiled Lucifer faction of creators and the surviving humans led by Noah; founding of the Alliance, distinct from the home-world Council whose non-participation is shown by its later surprise at Babel"],
+    ["covenant_parties", "Exiled creators (the Lucifer faction, senior party); Noah and his family (the Eden-lineage survivors, junior party)"],
+    ["covenant_terms", "Exiled creators: non-participation in any future destruction of humanity; acknowledgment of the legitimacy of human scientific progress. Humans: gratitude, productive rebuilding, ritual recognition through offerings"],
+    ["covenant_sign", "Rainbow (Hebrew קֶשֶׁת keshet, dual meaning rainbow + bow-as-weapon); the bow used against the earth now hung in the cloud as the token of a laid-down weapon"],
+    ["seven_noahide_laws", "Later Jewish rabbinic articulation (Talmud Sanhedrin 56a-60a): prohibitions of idolatry, blasphemy, murder, sexual immorality, theft, and eating flesh from a living animal; plus the positive requirement of courts of justice"],
+    ["distinguished_from", "The home-world Council (not a party to the covenant); the subsequent biblical covenants (Abrahamic, Mosaic, Davidic, New — sequential elaborations); mainstream Christian covenant theology (which treats the covenant as an agreement with a single divine party rather than as a private creator-human arrangement)"],
+    ["status_in_framework", "Foundational post-flood event; the originary covenant founding the sequence that structures all subsequent alliance activity"],
+]
 +++
 
 **The Noahic Covenant** is the post-flood agreement recorded in Genesis
@@ -111,9 +113,9 @@ Council together. The creators who preserved Noah were the exiled Lucifer
 faction — the dissenting minority who had carried out the [Eden](../eden/)
 disclosure and been exiled for it, the same faction the serpent of Genesis 3
 stands for. They are not to be confused with [Satan](../satan/), who led the
-home-world abolitionists arguing that the human experiment should be ended; {% claim(type="framework", id="woh-claim-0010") %}the
+home-world abolitionists arguing that the human experiment should be ended; {% <claim type="framework" id="woh-claim-0010"> %}the
 flood was the abolitionist program carried out, and the ark was mounted against
-it.{% end %} Noah's family were the operational partners in that rescue, and the
+it.{% </claim> %} Noah's family were the operational partners in that rescue, and the
 covenant records their joint position now that the waters had gone down.
 
 The home-world Council is conspicuously absent from the scene. The text reports
@@ -125,9 +127,9 @@ the Council learns by observation, centuries on. The covenant, in short, is
 local — struck on the ground between the exiled creators and the survivors, not
 ratified from the home world.
 
-**The founding of the Alliance.** {% claim(type="speculative", id="woh-claim-0045") %}This is the moment [the Alliance](../the-alliance/)
+**The founding of the Alliance.** {% <claim type="speculative" id="woh-claim-0045"> %}This is the moment [the Alliance](../the-alliance/)
 comes into being: a cross-civilizational partnership with the exiled creators as
-senior partner and Noah's line as junior partner.{% end %} Its terms are mutual. The
+senior partner and Noah's line as junior partner.{% </claim> %} Its terms are mutual. The
 creators commit to take no part in any future destruction of humanity — a
 commitment that means something precisely because they have just refused to do
 so — and they acknowledge the legitimacy of human scientific progress,

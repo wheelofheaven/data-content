@@ -102,7 +102,7 @@ souvient sur la Terre sous le nom de Bouddha ; un peu plus loin, Mahomet.
 Puis vient la phrase sur laquelle tourne toute l'architecture du travail
 comparatif de ce corpus :
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=64) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={64}> %}
 À sa droite se trouve Moïse, à sa gauche Élie, à la gauche de Jésus est
 assis celui dont, sur Terre, on se souvient sous le nom de Bouddha. Un
 peu plus loin vous pouvez voir Mahomet dans les écrits duquel je suis
@@ -110,13 +110,13 @@ appelé Allah car il n'osait pas me nommer par respect. La quarantaine
 d'hommes et de femmes présents à ce repas sont tous des êtres
 représentatifs des religions créées à la suite de nos contacts sur la
 Terre.
-{% end %}
+{% </library> %}
 
 Cinq convives sont nommés. Les trente-cinq autres sont un nombre. Et même
 ce nombre est plus flou que ne le laisse croire la traduction anglaise :
 l'original français dit *la quarantaine d'hommes et de femmes* — environ
 quarante —, une rondeur que la traduction anglaise publiée a
-discrètement durcie en un décompte.{{ footnote(id="1") }} Le canon ne
+discrètement durcie en un décompte.{{ <footnote id="1" /> }} Le canon ne
 revient jamais à la table avec une liste. Il ne dit jamais qui était
 assis entre Bouddha et Mahomet, ni si la femme assise en face d'Élie a
 fondé une religion encore pratiquée ou une religion éteinte depuis trois
@@ -135,13 +135,13 @@ liste complète autoriserait une secte : les traditions sauvées
 l'un ni l'autre. Il affirme que la classe des traditions de contact
 authentiques est réelle, plurielle et *bornée* — une quarantaine de
 chaises, pas davantage — puis laisse le plan de table presque
-entièrement vide. {% claim(type="inferred", id="woh-claim-0054") %}Ce vide est un devoir à faire. Quelqu'un doit établir,
+entièrement vide. {% <claim type="inferred" id="woh-claim-0054"> %}Ce vide est un devoir à faire. Quelqu'un doit établir,
 tradition par tradition, avec des raisons énoncées publiquement, qui
-était plausiblement assis à cette table.{% end %} Et le canon relève l'enjeu de
+était plausiblement assis à cette table.{% </claim> %} Et le canon relève l'enjeu de
 ce devoir de sa propre voix, car il avait déjà averti, deux ans plus
 tôt, que l'époque serait encombrée de prétendants :
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=179) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={179}> %}
 Il est dit que quand les temps seront venus il y aura beaucoup de faux
 prophètes : tu n'as qu'à regarder autour de toi pour t'apercevoir que
 les temps sont arrivés. Faux prophètes que les faiseurs d'horoscopes,
@@ -157,19 +157,19 @@ l'univers, à qui on peut s'adresser comme à des adultes. Regarde autour
 de toi et tu verras la foule des sectes religieuses fanatiques et
 obscurantistes, qui attirent les jeunes gens perméables, ayant soif de
 vérité.
-{% end %}
+{% </library> %}
 
 Une quarantaine de lignées authentiques ; une foule de lignées fausses ;
 et un messager décrit, dans l'autolimitation la plus citée du canon,
 comme
-{% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=85) %}« le dernier prophète, et le premier qui s'adresserait aux hommes en leur demandant de comprendre et non de croire »{% end %}.
+{% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={85}> %}« le dernier prophète, et le premier qui s'adresserait aux hommes en leur demandant de comprendre et non de croire »{% </libref> %}.
 Une tradition qui porte cette épistémologie inscrite dans ses documents
 fondateurs n'a pas le droit d'attribuer les chaises au jugé. Elle doit à
 ses lecteurs un instrument.
 
 Le corpus, en fait, en construit un. Le
-{% wiki(slug="list-of-prophets-and-religions") %}catalogue des prophètes
-et des religions{% end %} du wiki classe les principales traditions du
+{% <wiki slug="list-of-prophets-and-religions"> %}catalogue des prophètes
+et des religions{% </wiki> %} du wiki classe les principales traditions du
 monde sur une échelle à cinq niveaux — canonique, très
 probable, probable, improbable, très improbable — et énonce cinq
 critères selon lesquels les classements sont faits. L'échelle est le
@@ -217,7 +217,7 @@ documents authentiques. Les rabbins menèrent une version plus lente et
 plus discrète du même processus ; le récit autrefois classique selon
 lequel un concile tenu à Yavné aurait clos le canon hébraïque vers 90 de
 notre ère se révèle être une légende savante du dix-neuvième
-siècle,{{ footnote(id="4") }} mais l'activité sous-jacente — des livres
+siècle,{{ <footnote id="4" /> }} mais l'activité sous-jacente — des livres
 pesés, disputés, admis, exclus, au fil des générations — n'a rien d'une
 légende.
 
@@ -232,7 +232,7 @@ l'*ʿilm al-rijāl*, « la science des hommes », compilait des biographies
 critiques des transmetteurs eux-mêmes — leur mémoire, leur honnêteté, la
 question de savoir si les dates de leur vie permettaient réellement les
 rencontres que la chaîne affirmait ; et chaque rapport était classé sur
-une échelle graduée allant du sain au forgé.{{ footnote(id="3") }} Les
+une échelle graduée allant du sain au forgé.{{ <footnote id="3" /> }} Les
 compilateurs médiévaux rejetèrent, selon leurs propres comptes,
 l'écrasante majorité de tout ce qu'ils examinèrent. On peut contester
 n'importe quel verdict particulier ; on ne peut contester la réussite de
@@ -288,12 +288,12 @@ cadre le fixe nettement plus haut, et la maxime se met à faire un
 travail de discrimination *entre* les rapports. Même moteur, carburant
 différent — et la démarche honnête, que l'instrument adopte, consiste à
 l'écrire sur l'étiquette plutôt qu'à faire passer l'a priori en
-contrebande dans les axiomes.{{ footnote(id="8") }}
+contrebande dans les axiomes.{{ <footnote id="8" /> }}
 
 La deuxième est l'exercice le plus soutenu du vingtième siècle en
 matière d'évaluation du témoignage sacré : la quête du Jésus historique,
 qui codifia sa boîte à outils sous le nom de « critères d'authenticité »
-— embarras, discontinuité, attestation multiple, cohérence.{{ footnote(id="2") }}
+— embarras, discontinuité, attestation multiple, cohérence.{{ <footnote id="2" /> }}
 Les critères sont les ancêtres directs de deux des tests du corpus, et
 leur nécrologie l'est aussi. Un recueil de 2012 dirigé par Chris Keith
 et Anthony Le Donne rassembla le verdict du domaine lui-même : les
@@ -336,7 +336,7 @@ conception de l'historiographie comme inférence bayésienne chez Aviezer
 Tucker — des hypothèses concurrentes évaluées selon la manière dont
 chacune prédit les éléments de preuve qui ont survécu, avec des a priori
 énoncés plutôt que cachés. Le corpus adopte la logique et refuse
-l'arithmétique, pour des raisons que la note énonce clairement.{{ footnote(id="8") }}
+l'arithmétique, pour des raisons que la note énonce clairement.{{ <footnote id="8" /> }}
 Ce que le cadre apporte, c'est la forme d'ensemble de l'instrument : la
 question n'est jamais « cette tradition est-elle prouvable ? », mais
 toujours « quelle hypothèse — contact authentique ou hypothèse nulle —
@@ -399,8 +399,8 @@ survivant averti, le serpent qui donne la connaissance, la guerre au
 ciel, la civilisation reçue en don — et que le cadre lit comme le résidu,
 dans des archives endommagées, des mêmes événements. Le corpus tient son
 propre
-{% wiki(slug="list-of-mythemes-and-mythological-motifs") %}catalogue de
-mythèmes et de motifs{% end %} précisément pour ce travail, indexé sur le
+{% <wiki slug="list-of-mythemes-and-mythological-motifs"> %}catalogue de
+mythèmes et de motifs{% </wiki> %} précisément pour ce travail, indexé sur le
 grand instrument de la discipline, le *Motif-Index* de Stith Thompson ;
 une poignée de motifs, présents ensemble et porteurs, comptent parmi les
 marqueurs d'authenticité les plus révélateurs qu'une tradition ancienne
@@ -411,7 +411,7 @@ laissent-ils des traces dans des documents que la tradition ne contrôle
 pas ? Les témoins hostiles comptent double : Tacite sur les chrétiens, le
 dossier de la police coloniale sur la pétition caodaïste de 1926, le
 journal du missionnaire quaker à la ville de Cornplanter en ce mois de
-juin où Handsome Lake eut sa vision.{{ footnote(id="9") }} Une tradition
+juin où Handsome Lake eut sa vision.{{ <footnote id="9" /> }} Une tradition
 dont la fondation n'existe que dans sa propre littérature rétrospective
 peut encore être authentique ; elle ne peut simplement pas *marquer de
 points* ici, et pour la haute antiquité le test se relâche, par
@@ -436,7 +436,7 @@ un champ de décombres — et c'est précisément pourquoi le catalogue
 maintient le zoroastrisme au niveau très probable tout en soupçonnant que
 sa fondation fut aussi réelle qu'aucune autre. Le test 4 est l'endroit où
 vivent le propre
-{% wiki(slug="reference-corpus-of-the-raelian-canon") %}programme de textes de référence{% end %}
+{% <wiki slug="reference-corpus-of-the-raelian-canon"> %}programme de textes de référence{% </wiki> %}
 et l'appareil de traduction du corpus : un projet qui évalue les chaînes
 de conservation des autres traditions est tenu de fixer et d'auditer la
 sienne, et l'obligation vaut même quand l'audit tranche contre le canon
@@ -466,9 +466,9 @@ et la balance penche.
 
 **Test 6 — Le test diachronique.** La contribution propre du canon, tirée
 du passage sur les faux prophètes cité plus haut, et le seul test
-explicitement temporel. Les {% wiki(slug="prophet") %}prophètes{% end %}
+explicitement temporel. Les {% <wiki slug="prophet"> %}prophètes{% </wiki> %}
 parlaient un vocabulaire religieux parce que leurs auditoires n'en
-pouvaient traiter aucun autre ; l'{% wiki(slug="apocalypse") %}Apocalypse{% end %}
+pouvaient traiter aucun autre ; l'{% <wiki slug="apocalypse"> %}Apocalypse{% </wiki> %}
 — l'âge de la révélation, compté à partir de 1945 — se définit
 précisément par l'arrivée d'un auditoire auquel on peut enfin
 s'adresser dans le vocabulaire de la science. Une révélation revendiquée
@@ -487,7 +487,7 @@ probable, probable, improbable, très improbable — et les niveaux sont
 ordinaux à dessein. Le corpus n'attribue pas de notes chiffrées, pour la
 raison qu'énonce la note sur Bayes : dans l'argumentation historique,
 des nombres aussi mous n'ajoutent pas de précision, ils en usurpent
-l'apparence.{{ footnote(id="8") }} L'échelle est le dispositif du corpus,
+l'apparence.{{ <footnote id="8" /> }} L'échelle est le dispositif du corpus,
 non celui du canon. Le canon nomme certains messagers et ne donne aucun
 niveau ; les niveaux sont une heuristique pour organiser la comparaison —
 où le corpus lit de près, et ce qu'il place à côté de quoi —, non un
@@ -499,7 +499,7 @@ christianisme, l'islam et le bouddhisme s'y tiennent parce que le message
 dicté nomme leurs figures fondatrices — Moïse, Élie, Jésus, Bouddha et
 Mahomet au repas (ETTMTTP 2:62–64) ; Moïse, Ézéchiel, Élie, Jésus, Mahomet
 et Bouddha comme les prédécesseurs du
-{% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=257) %}« dernier de la lignée des prophètes »{% end %}
+{% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={257}> %}« dernier de la lignée des prophètes »{% </libref> %}
 — et le Raëlisme s'y tient en tant que canon lui-même. L'instrument
 n'élit pas de membres à ce niveau et ne les y fait pas entrer par audit.
 Sa juridiction est celle des niveaux ouverts, ce qui est exactement la
@@ -567,14 +567,14 @@ le canon lui-même porte sur le processus est plus dur que celui de Weber
 et vise d'abord sa propre famille de traditions — les Églises qui ont
 enseveli les messages sous les monuments :
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=248) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={248}> %}
 Quittez ces Églises qui ne sont que des monuments élevés par des
 primitifs, des temples où ils pouvaient adorer des choses sans valeur,
 des morceaux de bois et des morceaux de métal. Les Élohim n'ont pas
 besoin de temple dans chaque ville pour se sentir aimés, il leur suffit
 que les hommes essaient de communiquer télépathiquement avec eux,
 retrouvant ainsi le sens originel de la prière.
-{% end %}
+{% </library> %}
 
 *Le sens originel* — l'expression concède la stratigraphie. Une
 tradition peut occuper un niveau canonique alors que son institution
@@ -599,7 +599,7 @@ sur une ligne de preuve indépendante, la reconstruction de la communauté
 primitive par Fred Donner a trouvé un mouvement œcuménique des
 « Croyants » — monothéiste, piétiste, apocalyptique, admettant juifs et
 chrétiens comme croyants aux côtés des Arabes du Prophète — qui ne s'est
-durci en confession délimitée que des générations plus tard.{{ footnote(id="12") }}
+durci en confession délimitée que des générations plus tard.{{ <footnote id="12" /> }}
 Deux méthodes sans lien, un seul résultat : la strate fondatrice de
 l'islam diffère de façon mesurable de l'institution qui en gère la
 mémoire, et la différence va exactement dans le sens que prédit le
@@ -632,7 +632,7 @@ pour l'orphelin et le voyageur. Le parallèle de Gibson est le bon : les
 premiers chrétiens étaient des disciples de « la Voie » avant
 qu'Antioche ne forge le mot « chrétien », et selon sa lecture, la
 Hanafiyya était à « l'islam » ce que la Voie était au christianisme —
-l'entrée {% wiki(slug="hanafiyya") %}Hanafiyya{% end %} du corpus porte le
+l'entrée {% <wiki slug="hanafiyya"> %}Hanafiyya{% </wiki> %} du corpus porte le
 dossier complet.
 
 Ce que l'institution a ensuite fait de cette strate, c'est le modèle de
@@ -645,7 +645,7 @@ connaît la fondation — la biographie, l'histoire de la conquête, la
 géographie des origines — fut composé et fixé par les savants de cet
 empire environ un siècle et demi à deux siècles après les événements, la
 sīra elle-même ne survivant que dans une recension plus tardive
-encore.{{ footnote(id="14") }} Les preuves matérielles contemporaines de
+encore.{{ <footnote id="14" /> }} Les preuves matérielles contemporaines de
 la fondation — les orientations dans les fondations, les monnaies et les
 inscriptions, le propre vocabulaire coranique des croyants et des
 *ḥunafāʾ* — ne cessent de contredire ce récit tardif, et le désaccord va
@@ -672,12 +672,12 @@ remarquablement pré-juridiques — une posture, une orientation de la
 personne. La version du canon fait de l'amour, précisément, le critère
 d'admission de l'espèce :
 
-{% library(book="the-book-which-tells-the-truth", chapter=4, verse=53) %}
+{% <library book="the-book-which-tells-the-truth" chapter={4} verse={53}> %}
 Les peuples qui ne parviendront pas à prouver leur intelligence seront
 détruits. Or les hommes ont presque prouvé qu'ils sont dignes d'être
 admis par leurs créateurs comme leurs égaux, il ne leur manque… qu'un
 peu d'amour. Amour entre eux et surtout envers leurs créateurs.
-{% end %}
+{% </library> %}
 
 **L'infini, dans le temps et dans l'espace.** Les strates fondatrices
 s'ouvrent sur l'immensité : l'*olam* hébraïque, le profond « à jamais »
@@ -710,23 +710,23 @@ bon ? ». Le canon énonce la norme depuis les deux bouts de la relation :
 les créateurs eux-mêmes, rapporte-t-il, « ne peuvent plus supporter de
 voir des créatures… se prosterner devant eux comme devant des idoles »
 (LWTE 2:22), et la condition que le livre fondateur pose au
-{% wiki(slug="great-return") %}retour{% end %} précise exactement la
+{% <wiki slug="great-return"> %}retour{% </wiki> %} précise exactement la
 posture —
-{% libref(book="the-book-which-tells-the-truth", chapter=6, verse=25) %}« sans mysticisme religieux, en hommes responsables mais respectant leurs créateurs »{% end %}.
+{% <libref book="the-book-which-tells-the-truth" chapter={6} verse={25}> %}« sans mysticisme religieux, en hommes responsables mais respectant leurs créateurs »{% </libref> %}.
 Le troisième livre condense toute la trajectoire en une phrase :
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=3, verse=30) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={3} verse={30}> %}
 Jusque-là les hommes vénéraient ceux qui les avaient créés capables de
 comprendre, ils doivent maintenant comprendre ceux qui les ont créés pour
 les aimer davantage.
-{% end %}
+{% </library> %}
 
 **Le refus de l'idole vide.** Le commandement contre les images est le
 trait du filigrane que la religion institutionnelle a mal lu le plus
 longtemps, parce que la mauvaise lecture flatte l'institution. Lu comme
 une interdiction d'*autres dieux*, il devient une charte de monopole
 confessionnel — lecture curieuse d'une écriture dont le propre mot pour
-désigner la partie divine, {% wiki(slug="elohim") %}Élohim{% end %}, est
+désigner la partie divine, {% <wiki slug="elohim"> %}Élohim{% </wiki> %}, est
 pluriel par sa forme. Lue dans les termes propres de la strate
 fondatrice, la cible est la vacuité : la chose fabriquée prise pour ses
 fabricants, la représentation éclipsant le référent. La définition du
@@ -740,13 +740,13 @@ instructif de la Bible hébraïque est le serpent d'airain : un authentique
 artefact du contact mosaïque, élevé comme étendard de guérison dans le
 désert — et des siècles plus tard, quand l'artefact lui-même était
 devenu un objet de culte recevant de l'encens, un roi réformateur
-{% libref(book="2-kings", chapter=18, verse=4) %}« mit en pièces le serpent d'airain que Moïse avait fait… et il l'appela Nehushtan »{% end %}
-— le brisa, et rétrograda son nom en « la chose de bronze ».{{ footnote(id="13") }}
+{% <libref book="2-kings" chapter={18} verse={4}> %}« mit en pièces le serpent d'airain que Moïse avait fait… et il l'appela Nehushtan »{% </libref> %}
+— le brisa, et rétrograda son nom en « la chose de bronze ».{{ <footnote id="13" /> }}
 La couche fondatrice préfère détruire sa propre relique plutôt que de
 laisser la relique dévorer la référence. Le même réflexe marque le
 bouddhisme ancien, qui refusa pendant des siècles de représenter son
 fondateur — le trône vide, les empreintes de pieds, la roue, le cheval
-sans cavalier, debout là où l'homme *n'est pas*{{ footnote(id="11") }} —
+sans cavalier, debout là où l'homme *n'est pas*{{ <footnote id="11" /> }} —
 et l'islam primitif, dont l'aniconisme commença comme la même discipline
 avant de se durcir en politique décorative de l'institution. Et les
 *ḥunafāʾ* rencontrés plus haut — les chercheurs qui jugèrent que la
@@ -761,7 +761,7 @@ désinvolture de gens qui rapportent plutôt qu'ils ne spéculent, que les
 cieux sont habités et administrés : les *bene elohim* du texte hébreu, le
 Dieu *des mondes* du Coran dès sa première ligne, les « mondes sans
 nombre » du dépôt mormon —
-{% libref(book="book-of-moses", chapter=1, verse=33) %}« Et j'ai créé des mondes sans nombre »{% end %}
+{% <libref book="book-of-moses" chapter={1} verse={33}> %}« Et j'ai créé des mondes sans nombre »{% </libref> %}
 — les systèmes de mille et de millions de mondes de la cosmologie
 bouddhique ancienne, chacun avec ses propres terres et ses propres cieux,
 à travers lesquels le dharma est dit valoir partout. Les institutions,
@@ -816,7 +816,7 @@ arrivent en 1953–1954, au rythme de la constitution des premières
 Églises — une séquence que documentent les propres archives du mouvement
 et que reconstitue l'histoire de Hugh Urban, jusqu'à la correspondance de
 1953 dans laquelle Hubbard pèse ce qu'il appelle « l'angle religieux »
-comme une question de positionnement et de recettes.{{ footnote(id="5") }}
+comme une question de positionnement et de recettes.{{ <footnote id="5" /> }}
 Une fondation qui complète après coup sa révélation est l'image inversée
 de ce que cherche le test 1 : ici, le récit ne naît pas d'un événement,
 c'est l'événement qui naît des besoins de l'organisation, avec dix-sept
@@ -825,7 +825,7 @@ ans de retard.
 *Test 2 — charge utile.* Le dépôt cosmologique, quand il vient, est le
 récit confidentiel OT III de 1967 : Xenu, la Confédération galactique, les
 volcans, les bombes à hydrogène, les thétans conditionnés par des
-implants, les engins qui ressemblent à des DC-8.{{ footnote(id="6") }}
+implants, les engins qui ressemblent à des DC-8.{{ <footnote id="6" /> }}
 Posez-lui la question de la charge utile : que contient ce dépôt que le
 milieu de son auteur n'aurait pas pu fournir ? La réponse est : rien,
 parce que le milieu en question est la propre bibliographie de Hubbard.
@@ -956,7 +956,7 @@ que les livres raëliens décriraient en 1973. Le corpus enregistre cette
 ressemblance comme une simple ressemblance — ni dépendance, ni identité
 des référents, ni preuve que la fondation mormone ait été un contact ; la
 comparaison est exposée dans l'entrée
-{% wiki(slug="joseph-smith") %}Joseph Smith{% end %}. Ce qui compte ici est la *forme* de la notation — un contenu que le milieu du
+{% <wiki slug="joseph-smith"> %}Joseph Smith{% </wiki> %}. Ce qui compte ici est la *forme* de la notation — un contenu que le milieu du
 fondateur peine à fournir, à l'endroit même où la tradition porte son
 plus grand poids.
 
@@ -965,7 +965,7 @@ Smith se tiennent onze témoins signataires dans les propres pages
 liminaires du livre — des hommes qui ont manié quelque chose, dont les
 déclarations étaient contemporaines, dont plusieurs rompirent plus tard
 avec Smith dans l'amertume et avaient toutes les raisons du monde de se
-rétracter, et ne le firent pas.{{ footnote(id="7") }} Le dossier des
+rétracter, et ne le firent pas.{{ <footnote id="7" /> }} Le dossier des
 témoins est compliqué — une « vue » de nature visionnaire, implication
 financière, culture commune de la chasse au trésor — et l'instrument pèse
 ces complications ; la biographie de Richard Bushman, sur laquelle le
@@ -981,7 +981,7 @@ scientologue, autour duquel elle se détend confortablement. Et au
 test 6, les deux ne relèvent même pas de la juridiction de la même
 époque : Smith parla avant 1945, dans le vocabulaire religieux que son
 auditoire pouvait traiter — le registre que le canon assigne aux
-{% wiki(slug="prophet") %}prophètes{% end %} d'avant l'Apocalypse ; Hubbard parla après, et choisit la pièce scellée.
+{% <wiki slug="prophet"> %}prophètes{% </wiki> %} d'avant l'Apocalypse ; Hubbard parla après, et choisit la pièce scellée.
 
 Jan Shipps a passé une carrière à soutenir que le mormonisme doit être
 étudié comme une authentique *nouvelle tradition religieuse* — comme on
@@ -1006,7 +1006,7 @@ fondateur, dans le même souffle où il nomme des religions qui font allusion au
 décerne son plus haut compliment à quelque chose qui n'est pas du tout
 une religion fondée par un prophète :
 
-{% library(book="the-book-which-tells-the-truth", chapter=5, verse=54) %}
+{% <library book="the-book-which-tells-the-truth" chapter={5} verse={54}> %}
 La Kabbale est le livre le plus proche de la vérité mais presque tous les
 livres religieux font allusion à nous plus ou moins clairement, surtout
 dans les pays où les créateurs avaient des bases : dans la cordillère des
@@ -1014,9 +1014,9 @@ Andes, dans l'Himalaya, en Grèce où la Mythologie contient aussi de
 grands témoignages, la religion Bouddhiste, Islamique, les Mormons, il
 faudrait des pages pour citer toutes les religions et sectes qui
 témoignent d'une façon plus ou moins obscure de notre œuvre.
-{% end %}
+{% </library> %}
 
-La {% wiki(slug="kabbalah") %}Kabbale{% end %} n'a pas de contact
+La {% <wiki slug="kabbalah"> %}Kabbale{% </wiki> %} n'a pas de contact
 fondateur. Elle n'a pas de Sinaï, pas de cratère, pas de visitation
 datée ; c'est une lignée de transmission — des siècles de gardiens
 anonymes et semi-anonymes compilant, glosant et chiffrant un matériau
@@ -1073,7 +1073,7 @@ résolument pas comme des positions établies du catalogue.
 dernière communauté gnostique vivante — araméophone, pratiquant le
 baptême répété dans l'eau vive, vénérant Jean le Baptiste et rejetant
 Jésus, portant dans le Ginza Rabba une cosmologie de mondes de lumière et
-d'êtres messagers qui descendent{{ footnote(id="10") }} — n'apparaît nulle
+d'êtres messagers qui descendent{{ <footnote id="10" /> }} — n'apparaît nulle
 part dans le catalogue actuel du corpus. Appliquez les tests à grands
 traits : la conservation est solide pour une minorité aussi ancienne (une
 lignée sacerdotale et scribale continue) ; la charge utile est
@@ -1100,7 +1100,7 @@ mois de juin-là, consigna l'effondrement, le retour à la vie et le
 contenu rapporté dans son journal à quelques jours de distance, et les
 papiers de la délégation le conservent — une proximité de témoin oculaire
 hostile ou neutre que presque rien d'autre dans l'aile moderne du
-catalogue ne peut égaler.{{ footnote(id="9") }} La charge utile est mince
+catalogue ne peut égaler.{{ <footnote id="9" /> }} La charge utile est mince
 dans les registres du cadre — le message est éthique et social plutôt
 que cosmologique — et l'hypothèse nulle (une vision de crise de mort
 imminente dans une culture riche en pratiques visionnaires) est
@@ -1130,9 +1130,9 @@ supérieurs du catalogue entretiennent une figure future *nommée et
 programmée* — le Maitreya du bouddhisme, le Kalki de l'hindouisme
 vishnouite — et le second livre du canon se clôt en s'adressant à
 l'attente bouddhiste en ses propres termes, sans nommer de figure :
-{% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=228) %}« tes écrits indiquent que le nouveau Bouddha doit naître en Occident ; reconnais les signes prévus ! »{% end %}
+{% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={228}> %}« tes écrits indiquent que le nouveau Bouddha doit naître en Occident ; reconnais les signes prévus ! »{% </libref> %}
 Une prophétologie qui compte une quarantaine de chaises et un
-{% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=257) %}« dernier de la lignée des prophètes »{% end %}
+{% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={257}> %}« dernier de la lignée des prophètes »{% </libref> %}
 a un intérêt structurel pour les figures d'attente : ce sont les chaises
 que les traditions elles-mêmes ont laissées visiblement vides, les
 cartons de réservation posés sur la table. L'instrument ne peut rien dire
@@ -1230,7 +1230,7 @@ est que les raisons devraient être imprimées.
 
 Revenons, pour finir, à la table. Cinq noms, trente-cinq silhouettes, et
 un nombre qui, dans la langue originale, est une approximation — *la
-quarantaine*, environ quarante.{{ footnote(id="1") }} Il n'aurait rien
+quarantaine*, environ quarante.{{ <footnote id="1" /> }} Il n'aurait rien
 coûté au canon d'imprimer une liste ; des révélations ont énuméré des
 choses bien plus ennuyeuses. Il a imprimé une *quantité* et un *critère*
 — des êtres « représentatifs des religions créées à la suite de nos
@@ -1262,18 +1262,18 @@ d'épaules — et publie à la place l'instrument par lequel elle les compare,
 
 ## Pour aller plus loin
 
-- La {% wiki(slug="list-of-prophets-and-religions") %}liste des prophètes
-  et des religions{% end %}, le catalogue de référence dont cet article
+- La {% <wiki slug="list-of-prophets-and-religions"> %}liste des prophètes
+  et des religions{% </wiki> %}, le catalogue de référence dont cet article
   formalise l'échelle comparative à cinq niveaux et les critères — y compris les
   tableaux complets que cet article ne reproduit délibérément pas.
-- Les entrées {% wiki(slug="prophet") %}prophète{% end %} et
-  {% wiki(slug="forerunners") %}précurseurs{% end %}, pour la
+- Les entrées {% <wiki slug="prophet"> %}prophète{% </wiki> %} et
+  {% <wiki slug="forerunners"> %}précurseurs{% </wiki> %}, pour la
   prophétologie du cadre et la reconstruction des quarante nommés.
-- L'entrée {% wiki(slug="apocalypse") %}Apocalypse{% end %}, pour la
+- L'entrée {% <wiki slug="apocalypse"> %}Apocalypse{% </wiki> %}, pour la
   catégorie des faux prophètes et le seuil de 1945 qui sous-tend le
   test 6.
-- Les entrées {% wiki(slug="religion") %}religion{% end %} et
-  {% wiki(slug="kabbalah") %}Kabbale{% end %}, pour le cadre de
+- Les entrées {% <wiki slug="religion"> %}religion{% </wiki> %} et
+  {% <wiki slug="kabbalah"> %}Kabbale{% </wiki> %}, pour le cadre de
   *religare* et le cas paradigmatique de la légitimité conservatoire.
 - [*La religion des religions*](/articles/the-religion-of-religions/),
   pour la classification du propre mouvement du canon par la même
@@ -1286,7 +1286,7 @@ d'épaules — et publie à la place l'instrument par lequel elle les compare,
   Mecque*](/articles/the-first-mosques-faced-petra-not-mecca/), pour le
   dossier complet de la qibla qui sous-tend le cas type de la section du
   filigrane, celui d'une strate fondatrice récupérée par la mesure — et
-  l'entrée {% wiki(slug="hanafiyya") %}Hanafiyya{% end %}, pour le nom que
+  l'entrée {% <wiki slug="hanafiyya"> %}Hanafiyya{% </wiki> %}, pour le nom que
   la strate se donne à elle-même et la lecture restaurationniste des
   origines islamiques.
 - [*Les Extra-terrestres m'ont emmené sur leur

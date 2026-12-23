@@ -27,14 +27,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Functional category within broader Prophet framework; figures whose missions prepare way for subsequent alliance-contact missions"
-principal_source = "Heredado del uso bíblico y no nombrado en el canon raeliano; el corpus aborda la categoría a través de figuras concretas (Juan el Bautista, el Báb, Elías, el material bábí y bahá'í del siglo XIX) y del material de la cronología sobre la preparación, a finales de la Era de Piscis, del contacto de la Era de Acuario"
-biblical_grounding = "Malaquías 3:1 («He aquí que yo envío a mi mensajero, y él preparará el camino delante de mí»); Isaías 40:3 («Una voz clama en el desierto: preparad el camino de Yahvé»); Malaquías 4:5-6 (el regreso de Elías antes del día de Yahvé); Marcos 1:2-3, Mateo 3:1-3, Lucas 3:1-6, Juan 1:6-8 y 1:19-28 (Juan el Bautista como precursor de Jesús)"
-core_corpus_articulation = "Profetas preparatorios, no inaugurales; cultivan las condiciones culturales en las que puede recibirse una misión posterior que inaugura una era, como Juan el Bautista preparó a la Judea del siglo I para Jesús"
-principal_forerunners = "Juan el Bautista (precursor de Jesús); el Báb (precursor autodesignado de Bahá'u'lláh); Elías (tradición del precursor en la Biblia Hebrea)"
-aquarian_age_preparation_focus = "El trabajo preparatorio de los siglos XIX y XX que el corpus lee como preparación del contacto referido de diciembre de 1973: los fundadores religiosos del siglo XIX, leídos como material comparativo; el renacimiento teosófico y esotérico (Blavatsky y sus sucesores); la tradición de los contactados OVNI de mediados de siglo (Adamski, Van Tassel, Menger, Fry); y la matriz más amplia de la ciencia ficción, la carrera espacial y la contracultura de los años sesenta"
-distinguished_from = "Los profetas que inauguran una era (Moisés, Jesús, Raël); la civilización creadora anterior a los Elohim (tratada en la entrada Cadena cósmica); el uso santo de los últimos días de «precursor» para figuras de la existencia premortal"
-status_in_framework = "Functional sub-category within Prophet framework; recurring structural pattern across alliance-cultivation history; principal Aquarian-age content concerns nineteenth-and-twentieth-century preparation"
+rows = [
+    ["type", "Functional category within broader Prophet framework; figures whose missions prepare way for subsequent alliance-contact missions"],
+    ["principal_source", "Heredado del uso bíblico y no nombrado en el canon raeliano; el corpus aborda la categoría a través de figuras concretas (Juan el Bautista, el Báb, Elías, el material bábí y bahá'í del siglo XIX) y del material de la cronología sobre la preparación, a finales de la Era de Piscis, del contacto de la Era de Acuario"],
+    ["biblical_grounding", "Malaquías 3:1 («He aquí que yo envío a mi mensajero, y él preparará el camino delante de mí»); Isaías 40:3 («Una voz clama en el desierto: preparad el camino de Yahvé»); Malaquías 4:5-6 (el regreso de Elías antes del día de Yahvé); Marcos 1:2-3, Mateo 3:1-3, Lucas 3:1-6, Juan 1:6-8 y 1:19-28 (Juan el Bautista como precursor de Jesús)"],
+    ["core_corpus_articulation", "Profetas preparatorios, no inaugurales; cultivan las condiciones culturales en las que puede recibirse una misión posterior que inaugura una era, como Juan el Bautista preparó a la Judea del siglo I para Jesús"],
+    ["principal_forerunners", "Juan el Bautista (precursor de Jesús); el Báb (precursor autodesignado de Bahá'u'lláh); Elías (tradición del precursor en la Biblia Hebrea)"],
+    ["aquarian_age_preparation_focus", "El trabajo preparatorio de los siglos XIX y XX que el corpus lee como preparación del contacto referido de diciembre de 1973: los fundadores religiosos del siglo XIX, leídos como material comparativo; el renacimiento teosófico y esotérico (Blavatsky y sus sucesores); la tradición de los contactados OVNI de mediados de siglo (Adamski, Van Tassel, Menger, Fry); y la matriz más amplia de la ciencia ficción, la carrera espacial y la contracultura de los años sesenta"],
+    ["distinguished_from", "Los profetas que inauguran una era (Moisés, Jesús, Raël); la civilización creadora anterior a los Elohim (tratada en la entrada Cadena cósmica); el uso santo de los últimos días de «precursor» para figuras de la existencia premortal"],
+    ["status_in_framework", "Functional sub-category within Prophet framework; recurring structural pattern across alliance-cultivation history; principal Aquarian-age content concerns nineteenth-and-twentieth-century preparation"],
+]
 +++
 
 **Forerunners** are, in the Wheel of Heaven framework, the functional class of
@@ -46,10 +48,10 @@ pattern the framework draws from him runs in both directions: backward, through
 the Hebrew prophets who cultivated messianic expectation across the Aries age,
 and forward, through the nineteenth- and twentieth-century figures whose cultural
 groundwork the corpus reads as preparation for the Aquarian-age contact of 1973.
-{% claim(type="speculative", id="woh-claim-0052") %}Within the roughly forty-figure [prophet](../prophet/) lineage the framework
+{% <claim type="speculative" id="woh-claim-0052"> %}Within the roughly forty-figure [prophet](../prophet/) lineage the framework
 tracks, Forerunners are the preparatory sub-class — not the inaugurators of an
 age ([Moses](../moses/), [Jesus](../jesus/), [Raël](../rael/)) but the ones who
-make an inauguration receivable.{% end %}
+make an inauguration receivable.{% </claim> %}
 
 "Forerunner" is inherited vocabulary, not a term of the Raëlian canon. The source
 material does not use it; the corpus adopts it from the biblical-theological

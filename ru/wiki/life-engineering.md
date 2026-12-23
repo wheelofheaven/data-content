@@ -25,13 +25,15 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Инженерная дисциплина, применяемая к живым системам"
-principal_sub_disciplines = "Генная инженерия; синтетическая биология; синтетическая геномика; ксенобиология"
-adjacent_fields = "Биоинформатика; системная биология; метаболическая инженерия; белковая инженерия; направленная эволюция; бесклеточная биология; биовычисления; тканевая инженерия"
-key_capability = "Чтение, запись и редактирование ДНК; конструирование организмов и биологических подсистем на генетическом и молекулярном уровне"
-foundational_milestones = "Первая рекомбинантная ДНК (Берг, Бойер, Коэн — 1972–73); первый коммерческий рекомбинантный препарат (Хумулин, 1982); первая полная последовательность генома (1995); первая клетка с синтетическим геномом (JCVI-syn1.0, 2010); первая минимальная синтетическая клетка (JCVI-syn3.0, 2016); CRISPR–Cas9 (Даудна и Шарпантье, 2012); первое одобрение генной терапии на основе CRISPR (Casgevy, 2023)"
-current_status = "Активная и быстро развивающаяся научная и промышленная область; возможности растут на порядки за десятилетие"
-framework_significance = "Современное земное развитие той способности, которую исходные тексты приписывают цивилизации Элохим; в рамке — самое конкретное совпадение между предсказанным источником и наблюдаемым развитием человечества в период Водолея"
+rows = [
+    ["type", "Инженерная дисциплина, применяемая к живым системам"],
+    ["principal_sub_disciplines", "Генная инженерия; синтетическая биология; синтетическая геномика; ксенобиология"],
+    ["adjacent_fields", "Биоинформатика; системная биология; метаболическая инженерия; белковая инженерия; направленная эволюция; бесклеточная биология; биовычисления; тканевая инженерия"],
+    ["key_capability", "Чтение, запись и редактирование ДНК; конструирование организмов и биологических подсистем на генетическом и молекулярном уровне"],
+    ["foundational_milestones", "Первая рекомбинантная ДНК (Берг, Бойер, Коэн — 1972–73); первый коммерческий рекомбинантный препарат (Хумулин, 1982); первая полная последовательность генома (1995); первая клетка с синтетическим геномом (JCVI-syn1.0, 2010); первая минимальная синтетическая клетка (JCVI-syn3.0, 2016); CRISPR–Cas9 (Даудна и Шарпантье, 2012); первое одобрение генной терапии на основе CRISPR (Casgevy, 2023)"],
+    ["current_status", "Активная и быстро развивающаяся научная и промышленная область; возможности растут на порядки за десятилетие"],
+    ["framework_significance", "Современное земное развитие той способности, которую исходные тексты приписывают цивилизации Элохим; в рамке — самое конкретное совпадение между предсказанным источником и наблюдаемым развитием человечества в период Водолея"],
+]
 +++
 
 **Life engineering** is the application of scientific and engineering methods to the deliberate design and construction of living organisms or biological systems with novel functions, characteristics, or capabilities. It is a contemporary scientific and industrial field, in active development since the early 1970s and expanding rapidly across the 2010s and 2020s. The term is used as an umbrella for several closely related disciplines — most prominently *genetic engineering*, *synthetic biology*, *synthetic genomics*, and *xenobiology* — that share the common project of treating living matter as something that can be designed at the molecular level rather than only observed and described.
@@ -169,7 +171,7 @@ The dedicated treatment lives in the [Synthetic biology](../synthetic-biology/) 
 
 ### Synthetic genomics
 
-{% wiki(slug="synthetic-genomics") %}Synthetic genomics{% end %} is the construction of complete genomes from chemically synthesised DNA — the most ambitious wing of life engineering and the one most directly comparable to the source material's account of the Elohim's work. Where genetic engineering modifies existing genomes and synthetic biology designs sub-systems within existing organisms, synthetic genomics constructs the genome itself, from the ground up, from designed sequence.
+{% <wiki slug="synthetic-genomics"> %}Synthetic genomics{% </wiki> %} is the construction of complete genomes from chemically synthesised DNA — the most ambitious wing of life engineering and the one most directly comparable to the source material's account of the Elohim's work. Where genetic engineering modifies existing genomes and synthetic biology designs sub-systems within existing organisms, synthetic genomics constructs the genome itself, from the ground up, from designed sequence.
 
 The field's principal achievements have been the products of the J. Craig Venter Institute and its collaborators across the 2000s and 2010s.
 
@@ -266,7 +268,7 @@ The field is in motion and several major scientific, ethical, and philosophical 
 
 ## In the Wheel of Heaven framework
 
-{% claim(type="inferred", id="woh-claim-0065") %}The contemporary development of life engineering is, on the Wheel of Heaven reading, the framework's most concrete predicted convergence with the source material — the one most amenable to verification on a near-term human timeline and the one most directly recoverable from the source's own statements about what humanity would learn to do.{% end %}
+{% <claim type="inferred" id="woh-claim-0065"> %}The contemporary development of life engineering is, on the Wheel of Heaven reading, the framework's most concrete predicted convergence with the source material — the one most amenable to verification on a near-term human timeline and the one most directly recoverable from the source's own statements about what humanity would learn to do.{% </claim> %}
 
 ### The source material's account
 
@@ -330,7 +332,7 @@ The framework's interest in the life-engineering convergence sits within a broad
 
 The broader ancient-astronaut interpretive tradition has, since von Däniken's *Chariots of the Gods?* (1968), attended to the question of whether the biological diversity of Earth could plausibly be a product of natural evolution alone or whether some form of intelligent design — by visiting non-terrestrial intelligences — is required. The corpus's reading is positioned within this broader tradition but is more specific in its claims and more disciplined in its sourcing. Where the broader ancient-astronaut literature has often treated biological design as a general hypothesis without specific developmental commitments, the corpus's reading treats it as a specific historical claim — the Earth project of c. 21,810 BCE through the present — supported by the convergence between contemporary human capability and the source material's account.
 
-The Sitchin tradition, in particular, has treated {% wiki(slug="anunnaki") %}the Anunnaki{% end %} of the Sumerian sources as the genetic engineers of humanity through the modification of an existing hominid stock — a position that differs from the framework's reading in several respects. The framework treats the synthesis of all terrestrial life as the Elohim's work rather than only the modification of pre-existing hominids; the framework reads the temporal placement of human creation in the Age of Leo (c. 11,375 BCE) rather than in the much earlier period Sitchin assigns; and the framework's reading is grounded in the Raëlian source material as primary text rather than in the Sumerian sources read through Sitchin's particular interpretive lens.
+The Sitchin tradition, in particular, has treated {% <wiki slug="anunnaki"> %}the Anunnaki{% </wiki> %} of the Sumerian sources as the genetic engineers of humanity through the modification of an existing hominid stock — a position that differs from the framework's reading in several respects. The framework treats the synthesis of all terrestrial life as the Elohim's work rather than only the modification of pre-existing hominids; the framework reads the temporal placement of human creation in the Age of Leo (c. 11,375 BCE) rather than in the much earlier period Sitchin assigns; and the framework's reading is grounded in the Raëlian source material as primary text rather than in the Sumerian sources read through Sitchin's particular interpretive lens.
 
 ### Intelligent-design positions in mainstream discourse
 

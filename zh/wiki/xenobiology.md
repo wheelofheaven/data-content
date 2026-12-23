@@ -48,12 +48,14 @@ references = [
 ]
 
 [extra.infobox]
-type = "合成生物学的一个分支；在较古老的含义上，指假想的外星生命的生物学"
-etymology = "希腊语 *xénos*（「陌生人、外来的」）+ *biología*；其现行含义由马库斯·施密特（2010）推广"
-principal_programmes = "异种核酸（XNA）；非天然碱基对与扩展的遗传字母表；非经典氨基酸与重新编码的遗传密码；用于生物封存的合成营养缺陷"
-landmarks = "马利埃尔的宣言（2009）；施密特的生物安全计划（2010）；可遗传、可演化的 XNA（Pinheiro 等，2012）；拥有六字母遗传字母表的半合成生物体（Malyshev 等，2014）；合成营养缺陷型（Mandell 等，2015）；八字母的 hachimoji DNA（Hoshika 等，2019）"
-in_the_canon = "正典将被造的生命描述为由地球化学成分合成，按其创造者的形象，并能与之生育后代。它没有描述任何非标准的生物化学，无论是对地球生命、对耶洛因，还是对其他世界"
-distinguished_from = "天体生物学／外空生物学（研究地球以外的生命）；合成基因组学（在标准生物化学之内的基因组设计）；向异演化（使生物体适应其他环境，无论其化学为何）"
+rows = [
+    ["type", "合成生物学的一个分支；在较古老的含义上，指假想的外星生命的生物学"],
+    ["etymology", "希腊语 *xénos*（「陌生人、外来的」）+ *biología*；其现行含义由马库斯·施密特（2010）推广"],
+    ["principal_programmes", "异种核酸（XNA）；非天然碱基对与扩展的遗传字母表；非经典氨基酸与重新编码的遗传密码；用于生物封存的合成营养缺陷"],
+    ["landmarks", "马利埃尔的宣言（2009）；施密特的生物安全计划（2010）；可遗传、可演化的 XNA（Pinheiro 等，2012）；拥有六字母遗传字母表的半合成生物体（Malyshev 等，2014）；合成营养缺陷型（Mandell 等，2015）；八字母的 hachimoji DNA（Hoshika 等，2019）"],
+    ["in_the_canon", "正典将被造的生命描述为由地球化学成分合成，按其创造者的形象，并能与之生育后代。它没有描述任何非标准的生物化学，无论是对地球生命、对耶洛因，还是对其他世界"],
+    ["distinguished_from", "天体生物学／外空生物学（研究地球以外的生命）；合成基因组学（在标准生物化学之内的基因组设计）；向异演化（使生物体适应其他环境，无论其化学为何）"],
+]
 +++
 
 **异种生物学**是[合成生物学](../synthetic-biology/)的一个分支，它以地球生命所用标准化学集合之外的化学来构建生物体和生物系统：DNA 与 RNA 之外的遗传聚合物、超过四个字母的遗传字母表，以及依赖二十种标准氨基酸之外的氨基酸的蛋白质。该领域的大部分动机来自生物安全，其目标是一道「遗传防火墙」，使工程生物体既无法与自然生物体交换基因，也无法在自然生物体中存活。
@@ -88,15 +90,15 @@ distinguished_from = "天体生物学／外空生物学（研究地球以外的�
 
 正典关于被造生命之材料的陈述不多，而且它们是报告：《揭示真相之书》（1974）与《外星人带我去他们的行星》（1975）中口授的讯息，以及雷尔在《让我们欢迎外星人》（1979）中他自己的评注。以下引文出自法文底本。
 
-{% claim(type="direct", id="woh-claim-0074") %}正典将耶洛因在地球上所造的生命描述为由化学合成而成：植物细胞是« à partir de rien d'autre que des produits chimiques »（「仅仅从化学产品」，TBWTT-2:16）创造出来的，此前他们在自己的母星上已经做过关于« cellules vivantes en éprouvettes »（「试管中的活细胞」，TBWTT-2:2）的工作。{% end %}雷尔的评注以同样的措辞解读《创世记》2:7——神用地上的尘土造人，所用的是希伯来语中陶匠的动词 *yāṣar*：创造者« a pris un peu des composants chimiques que l'on trouve dans la terre et ils les a combinés scientifiquement »（「取了一些在泥土中发现的化学成分，并科学地将它们组合起来」，LWTE-1:148）。
+{% <claim type="direct" id="woh-claim-0074"> %}正典将耶洛因在地球上所造的生命描述为由化学合成而成：植物细胞是« à partir de rien d'autre que des produits chimiques »（「仅仅从化学产品」，TBWTT-2:16）创造出来的，此前他们在自己的母星上已经做过关于« cellules vivantes en éprouvettes »（「试管中的活细胞」，TBWTT-2:2）的工作。{% </claim> %}雷尔的评注以同样的措辞解读《创世记》2:7——神用地上的尘土造人，所用的是希伯来语中陶匠的动词 *yāṣar*：创造者« a pris un peu des composants chimiques que l'on trouve dans la terre et ils les a combinés scientifiquement »（「取了一些在泥土中发现的化学成分，并科学地将它们组合起来」，LWTE-1:148）。
 
 讯息报告了相似性与相容性。人类是« à notre image »造的，而且« la ressemblance est frappante »（「相似之处令人惊讶」，TBWTT-2:27）；创造者能够« s'accoupler avec les filles des hommes »，并与她们生下« des enfants exceptionnels »（TBWTT-2:55）。同样的相似性延伸到其他世界：« les hommes créent d'autres hommes, semblables à eux-mêmes, sur d'autres mondes »（「人在其他世界上创造与自己相似的其他人」，TBWTT-3:279）。在另外两颗行星上有存在者« semblables aux hommes et créés par les mêmes créateurs »（TBWTT-4:49），而宇宙中有« une infinité de mondes habités par des êtres de type humanoïde »（TBWTT-7:23）。讯息也报告了差异。耶洛因的大气与地球的大气对彼此而言都无法呼吸（TBWTT-1:61；3:42），说话者呼吸的是« un air différent du vôtre »（「一种与你们不同的空气」，TBWTT-7:4）。
 
-{% claim(type="direct", id="woh-claim-0074") %}有一段陈述了一项前瞻性的计划，它是正典自己版本的[向异演化](../pantropy/)：当一颗行星不再宜居时，一个文明必须要么迁移，要么着手« la création d'une forme de vie humanoïde adaptée à un autre monde … Si le milieu ne peut s'adapter aux hommes, il faut créer un homme adapté au milieu »（「创造一种适应另一个世界的类人生命形式……如果环境无法适应人，就必须创造一种适应环境的人」，TBWTT-4:61），例如« une autre race d'hommes vivant dans une atmosphère totalement différente »。{% end %}这段话所提到的差异是生理上的，即大气。其中没有任何内容涉及遗传化学。
+{% <claim type="direct" id="woh-claim-0074"> %}有一段陈述了一项前瞻性的计划，它是正典自己版本的[向异演化](../pantropy/)：当一颗行星不再宜居时，一个文明必须要么迁移，要么着手« la création d'une forme de vie humanoïde adaptée à un autre monde … Si le milieu ne peut s'adapter aux hommes, il faut créer un homme adapté au milieu »（「创造一种适应另一个世界的类人生命形式……如果环境无法适应人，就必须创造一种适应环境的人」，TBWTT-4:61），例如« une autre race d'hommes vivant dans une atmosphère totalement différente »。{% </claim> %}这段话所提到的差异是生理上的，即大气。其中没有任何内容涉及遗传化学。
 
 关于遗传，讯息停留在蓝图的层面：细胞携带着« le plan physique et intellectuel de l'être »（ETTMTTP-2:30），身体按照受孕时由« les gènes du mâle et de la femelle »所确定的蓝图而形成（ETTMTTP-2:33）。
 
-{% claim(type="direct", id="woh-claim-0074") %}正典从未描述非标准的生物化学、替代的遗传化学，或耶洛因及其他世界之生命的分子构成。口授的讯息没有使用任何关于 DNA、核苷酸或氨基酸的词汇；它们唯一的遗传学术语是 ETTMTTP-2:33 中的« gènes »，这个词并未指明任何化学。{% end %}这一缺失是一种省略：它既不肯定也不否定一种普遍的生物化学。
+{% <claim type="direct" id="woh-claim-0074"> %}正典从未描述非标准的生物化学、替代的遗传化学，或耶洛因及其他世界之生命的分子构成。口授的讯息没有使用任何关于 DNA、核苷酸或氨基酸的词汇；它们唯一的遗传学术语是 ETTMTTP-2:33 中的« gènes »，这个词并未指明任何化学。{% </claim> %}这一缺失是一种省略：它既不肯定也不否定一种普遍的生物化学。
 
 ### 雷尔的字母表注解
 
@@ -106,13 +108,13 @@ distinguished_from = "天体生物学／外空生物学（研究地球以外的�
 
 ## 在 Wheel of Heaven 的解读中
 
-{% claim(type="inferred", id="woh-claim-0065") %}文集将人类获得生命工程能力（基因工程、合成生物学、合成基因组学）读作框架最具体的预测性趋同：正典以工程术语描述创造，并责成其造物在适当的时候做同样的工作，« créer ailleurs d'autres humanités, scientifiquement »（「科学地在别处创造其他的人类」，ETTMTTP-3:23）。{% end %}这一轨迹的登记里程碑是 2010 年由化学合成基因组控制的细菌细胞。异种生物学并不是这一解读所点名的学科之一，而这种趋同所得出的只是某种机制的可得性，仅此而已。生命如今能够被工程化——无论是在标准化学还是非标准化学中——并不能证明地球上的生命是被工程化的，从事这项工作的科学家也没有被拉来为任何东西背书。
+{% <claim type="inferred" id="woh-claim-0065"> %}文集将人类获得生命工程能力（基因工程、合成生物学、合成基因组学）读作框架最具体的预测性趋同：正典以工程术语描述创造，并责成其造物在适当的时候做同样的工作，« créer ailleurs d'autres humanités, scientifiquement »（「科学地在别处创造其他的人类」，ETTMTTP-3:23）。{% </claim> %}这一轨迹的登记里程碑是 2010 年由化学合成基因组控制的细菌细胞。异种生物学并不是这一解读所点名的学科之一，而这种趋同所得出的只是某种机制的可得性，仅此而已。生命如今能够被工程化——无论是在标准化学还是非标准化学中——并不能证明地球上的生命是被工程化的，从事这项工作的科学家也没有被拉来为任何东西背书。
 
 与正典的记述并置，对比在于所报告的特征。正典中被造的生命由其所生活之行星的化学构成，按其创造者的形象，并能与他们生育孩子。异种生物学的生物体则被有意造得陌生，使它们无法与自然生命混合。正典自己在 TBWTT-4:61 中的工程化类人适应的是一种不同的大气；这段话没有说明它们的化学，文集也不为它们指定任何化学。
 
-{% claim(type="framework", id="woh-claim-0047") %}按照正典，地球人类是耶洛因在若干个世界上所创造的若干个人类之一。{% end %}正典除了这些人类与其创造者的相似性之外，没有给出它们的生物学内容，文集也不作补充：它们是否与地球共享生物化学，是原始资料悬而未决的问题。
+{% <claim type="framework" id="woh-claim-0047"> %}按照正典，地球人类是耶洛因在若干个世界上所创造的若干个人类之一。{% </claim> %}正典除了这些人类与其创造者的相似性之外，没有给出它们的生物学内容，文集也不作补充：它们是否与地球共享生物化学，是原始资料悬而未决的问题。
 
-{% claim(type="inferred", id="woh-claim-0067") %}在科学自身的分类中，耶洛因假说是定向泛种论的一个实例，即弗朗西斯·克里克与莱斯利·奥格尔于 1973 年描述的那种可能性：地球上的生命是由一个先进文明有意播种的。{% end %}这一类别为该假说在科学可能性之中提供了一个位置；它并不是支持该假说的证据，天体生物学和异种生物学也都没有被拉来为框架背书。
+{% <claim type="inferred" id="woh-claim-0067"> %}在科学自身的分类中，耶洛因假说是定向泛种论的一个实例，即弗朗西斯·克里克与莱斯利·奥格尔于 1973 年描述的那种可能性：地球上的生命是由一个先进文明有意播种的。{% </claim> %}这一类别为该假说在科学可能性之中提供了一个位置；它并不是支持该假说的证据，天体生物学和异种生物学也都没有被拉来为框架背书。
 
 ### 解读的纪律
 

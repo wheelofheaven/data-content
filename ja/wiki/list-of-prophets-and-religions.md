@@ -32,17 +32,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "宗教伝統とその創始者の参考目録"
-scope = "主要な世界宗教、地域的・民族的伝統、古代宗教、新宗教運動"
-classification_instrument = "五段階の比較の尺度(正典的/非常に可能性が高い/可能性が高い/可能性が低い/非常に可能性が低い)。比較を整理するためのコーパス自身の発見的手法であり、正典は段階を示していない"
-tier_basis = "「正典的」は、口述されたメッセージが使者たちを名指していることを記録する。それ以外の段階は、各創始の物語を正典による接触の記述と照らし合わせたコーパスの作業上の比較を記録するものであり、真正性についての判定ではない"
-companion_entries = "[宗教](../religion/)、[聖書](../bible/)、[ラエル運動](../raelism/)、主要な伝統とその創始者についての個別項目"
-caveat = "目録は網羅的ではない。十分な歴史的記録と専用のウィキ項目を持つ伝統ほど網羅的である"
+rows = [
+    ["type", "宗教伝統とその創始者の参考目録"],
+    ["scope", "主要な世界宗教、地域的・民族的伝統、古代宗教、新宗教運動"],
+    ["classification_instrument", "五段階の比較の尺度(正典的/非常に可能性が高い/可能性が高い/可能性が低い/非常に可能性が低い)。比較を整理するためのコーパス自身の発見的手法であり、正典は段階を示していない"],
+    ["tier_basis", "「正典的」は、口述されたメッセージが使者たちを名指していることを記録する。それ以外の段階は、各創始の物語を正典による接触の記述と照らし合わせたコーパスの作業上の比較を記録するものであり、真正性についての判定ではない"],
+    ["companion_entries", "[宗教](../religion/)、[聖書](../bible/)、[ラエル運動](../raelism/)、主要な伝統とその創始者についての個別項目"],
+    ["caveat", "目録は網羅的ではない。十分な歴史的記録と専用のウィキ項目を持つ伝統ほど網羅的である"],
+]
 +++
 
 This entry catalogues the world's principal religious traditions and the prophets, founders, and visionaries associated with them, with an indication of how each tradition is positioned within the Wheel of Heaven framework's reading of religious history. The catalogue serves three functions: a navigation index for the wiki's coverage of individual traditions, a reference for the corpus's working positions in comparing different traditions, and a transparent statement of the methodology by which tier assignments are made.
 
-The framework reads a substantial majority of established religious traditions as preserving, in varying states of clarity and corruption, authentic testimonies of contact between the Elohim and human populations. The corpus's reading is not that one tradition is uniquely true and the others uniquely false, but that {% claim(type="framework", id="woh-claim-0038") %}the broad pattern of human religious history reflects a long sequence of contacts, distributed across time and geography, with the resulting traditions preserving the relevant content with varying degrees of fidelity to the original events{% end %}. The reading is developed at length in the [Religion](../religion/) entry; the present entry assumes that broader treatment and supplies the tabulated reference catalogue.
+The framework reads a substantial majority of established religious traditions as preserving, in varying states of clarity and corruption, authentic testimonies of contact between the Elohim and human populations. The corpus's reading is not that one tradition is uniquely true and the others uniquely false, but that {% <claim type="framework" id="woh-claim-0038"> %}the broad pattern of human religious history reflects a long sequence of contacts, distributed across time and geography, with the resulting traditions preserving the relevant content with varying degrees of fidelity to the original events{% </claim> %}. The reading is developed at length in the [Religion](../religion/) entry; the present entry assumes that broader treatment and supplies the tabulated reference catalogue.
 
 The tier scale is the corpus's own heuristic for organising comparison. The canon gives no tiers: it names some messengers and ranks no traditions, so no tier is a canon ranking. Nor is a tier an authenticity verdict: it records how closely, on the criteria below, the corpus reads a tradition's founding narrative against the canon's account of contact — a working position that decides where comparison reads most closely, not a finding that a contact did or did not occur. Still less is a tier an assessment of spiritual or moral worth. A tradition placed "unlikely" may have substantial spiritual, ethical, or cultural value for its practitioners, and may preserve genuine human wisdom developed by its founders and elaborated by its tradition.
 
@@ -72,7 +74,7 @@ The criteria by which the framework assigns traditions to the tiers include seve
 - **Textual preservation.** The tradition's core texts have been transmitted with sufficient fidelity that the original content can still be reconstructed.
 - **Resistance to alternative explanations.** The founding narrative is not adequately explained by available alternative hypotheses — psychological, cultural-syncretic, fraudulent, or otherwise.
 
-{% claim(type="inferred", id="woh-claim-0054") %}A tradition's classification reflects the cumulative balance of these criteria. The classifications are not point-estimates and are subject to revision as new evidence or interpretation emerges; the catalogue below represents the framework's adopted positions as of the current editorial pass.{% end %}
+{% <claim type="inferred" id="woh-claim-0054"> %}A tradition's classification reflects the cumulative balance of these criteria. The classifications are not point-estimates and are subject to revision as new evidence or interpretation emerges; the catalogue below represents the framework's adopted positions as of the current editorial pass.{% </claim> %}
 
 ### What the classifications do not claim
 
@@ -90,9 +92,9 @@ Four things the classifications do not claim are worth stating explicitly.
 
 The catalogue below covers the principal religious traditions of historical and contemporary significance, classified by the five-tier system described above. The catalogue is not exhaustive; coverage is most complete for traditions with substantial historical documentation and existing dedicated wiki entries. Traditions are ordered by approximate historical period, most recent first.
 
-{% info(title="Explore the data") %}
+{% <info title="Explore the data"> %}
 This catalogue is available as a downloadable dataset — the [Prophets & Religions Catalogue](/datasets/prophets-and-religions/) gives all 48 traditions with founder, period, framework-relevant content, and the corpus's comparative tier as CC0 CSV and JSON.
-{% end %}
+{% </info> %}
 
 | Tradition | Period | Founder(s) / Prophet(s) | Principal content relevant to framework | Tier |
 |---|---|---|---|---|
@@ -125,7 +127,7 @@ This catalogue is available as a downloadable dataset — the [Prophets & Religi
 | Jainism | 9th c. BCE–present | Parshvanatha; Mahavira | Twenty-four *tirthankaras*; *ahimsa*; ascetic tradition; jiva–ajiva dualism | Highly likely |
 | Sabaean / Harranian tradition | 12th c. BCE–10th c. CE | Hermes / Idris / Enoch | Sabian astral religion; the Harranian Sabians; transmission of late antique pagan philosophy to Islamic philosophy | Highly likely |
 | Ancient Egyptian religion | 31st c. BCE–4th c. CE | — | The *netjeru* (Ennead, Ogdoad); afterlife doctrine; pyramid and coffin texts; *Book of the Dead*; long temple tradition | Highly likely |
-| Sumerian religion | 31st c. BCE–6th c. BCE | — | {% wiki(slug="anunnaki") %}The Anunnaki{% end %}; *Enuma Elish*; *Gilgamesh*; the deluge tradition; cuneiform sources | Highly likely |
+| Sumerian religion | 31st c. BCE–6th c. BCE | — | {% <wiki slug="anunnaki"> %}The Anunnaki{% </wiki> %}; *Enuma Elish*; *Gilgamesh*; the deluge tradition; cuneiform sources | Highly likely |
 | Akkadian / Babylonian religion | 24th c. BCE–6th c. BCE | — | Continuation of Sumerian theology in Semitic form; *Enuma Elish*; astrological tradition | Highly likely |
 | Canaanite religion | 24th c. BCE–6th c. BCE | — | El, Baal, Asherah, Mot, Yam; Ugaritic texts; substrate of Hebrew Bible terminology | Highly likely |
 | Hittite religion | 17th c. BCE–8th c. BCE | — | "Thousand gods" syncretic pantheon; Anatolian–Hurrian–Mesopotamian fusion | Likely |

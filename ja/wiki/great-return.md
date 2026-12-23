@@ -29,26 +29,28 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "予期されているエロヒムの地球への公式な到来。この枠組みの頂点をなす終末論的出来事"
-designation_origin = "1997年12月13日の「エロヒムのメッセージ」で具体的に名づけられた。『インテリジェント・デザイン:設計者からのメッセージ』に収録"
-preconditions = "(1)人類がその到来を心から望むこと、(2)高度な知識を責任をもって受け取るための統一と英知を示すこと、(3)中立の領土に大使館(「第三神殿」)を建設すること、(4)人間の軍事力からの安全の保証"
-knowledge_transfer = "約25,000年分の科学的知識。現在の人類の技術力とエロヒムの技術力の差に相当する"
-embassy_location = "当初はイスラエル(できればエルサレム地域)に提案され、およそ1990年から2015年までのあいだに7回の正式な土地の要請がイスラエル当局によって拒否された。2015年8月6日、ヴォリロンを介したメッセージは、エロヒムによるイスラエルの保護が撤回されたことを宣言した。その後の提案はパレスチナ自治政府の領域やその他の場所に及んでいる"
-comparative_eschatology = "コーパスは類似として、ユダヤ教のマシアハ、キリスト教のパルーシア(再臨)、イスラームのマフディーとイーサーの帰還、仏教の弥勒、ヒンドゥー教のカルキ、ゾロアスター教のサオシュヤント、道教の李弘、そしてより広い文化横断的な終末の救世主のパターンと比較する"
-chronological_placement = "この枠組みは大いなる帰還を水瓶座の時代に置き、現代(21世紀初頭)をその移行期とする。その時期は固定された日付ではなく、前提条件次第のものとして扱われる"
-primary_sources = "ヴォリロン『*Le Livre qui dit la vérité*』(1974年)、『*Les extra-terrestres m'ont emmené sur leur planète*』(1976年)、メッセージ集、とりわけ1997年12月13日のメッセージ、より広いラエリアン・ムーブメントの出版記録"
-framework_significance = "コーパスの枠組みの頂点となる出来事。地球でのエロヒムの計画が目指す瞬間。黄金時代の始まり"
+rows = [
+    ["type", "予期されているエロヒムの地球への公式な到来。この枠組みの頂点をなす終末論的出来事"],
+    ["designation_origin", "1997年12月13日の「エロヒムのメッセージ」で具体的に名づけられた。『インテリジェント・デザイン:設計者からのメッセージ』に収録"],
+    ["preconditions", "(1)人類がその到来を心から望むこと、(2)高度な知識を責任をもって受け取るための統一と英知を示すこと、(3)中立の領土に大使館(「第三神殿」)を建設すること、(4)人間の軍事力からの安全の保証"],
+    ["knowledge_transfer", "約25,000年分の科学的知識。現在の人類の技術力とエロヒムの技術力の差に相当する"],
+    ["embassy_location", "当初はイスラエル(できればエルサレム地域)に提案され、およそ1990年から2015年までのあいだに7回の正式な土地の要請がイスラエル当局によって拒否された。2015年8月6日、ヴォリロンを介したメッセージは、エロヒムによるイスラエルの保護が撤回されたことを宣言した。その後の提案はパレスチナ自治政府の領域やその他の場所に及んでいる"],
+    ["comparative_eschatology", "コーパスは類似として、ユダヤ教のマシアハ、キリスト教のパルーシア(再臨)、イスラームのマフディーとイーサーの帰還、仏教の弥勒、ヒンドゥー教のカルキ、ゾロアスター教のサオシュヤント、道教の李弘、そしてより広い文化横断的な終末の救世主のパターンと比較する"],
+    ["chronological_placement", "この枠組みは大いなる帰還を水瓶座の時代に置き、現代(21世紀初頭)をその移行期とする。その時期は固定された日付ではなく、前提条件次第のものとして扱われる"],
+    ["primary_sources", "ヴォリロン『*Le Livre qui dit la vérité*』(1974年)、『*Les extra-terrestres m'ont emmené sur leur planète*』(1976年)、メッセージ集、とりわけ1997年12月13日のメッセージ、より広いラエリアン・ムーブメントの出版記録"],
+    ["framework_significance", "コーパスの枠組みの頂点となる出来事。地球でのエロヒムの計画が目指す瞬間。黄金時代の始まり"],
+]
 +++
 
 **The Great Return** is the Wheel of Heaven framework's name for the anticipated
 official arrival of the [Elohim](../elohim/) on Earth — the event the Raëlian
 source material is oriented toward, and the moment the corpus reads its
-comparative work as pointing to. {% claim(type="framework", id="woh-claim-0015") %}In the source material the return is not
+comparative work as pointing to. {% <claim type="framework" id="woh-claim-0015"> %}In the source material the return is not
 unconditional. Humanity must want it; must show enough unification and wisdom to
 receive advanced knowledge without misusing it; must build the
 [Embassy](../embassy/) — also called the [Third Temple](../third-temple/) — on
 neutral ground in a country with a mild climate; and must guarantee that the
-Elohim's craft will not be met by military force.{% end %} When those conditions are met,
+Elohim's craft will not be met by military force.{% </claim> %} When those conditions are met,
 the source material promises a transfer of roughly 25,000 years of scientific
 knowledge from the Elohim to the humanity they created.
 

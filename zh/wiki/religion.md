@@ -28,15 +28,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "基础概念；本框架对宗教的定义：人类与其创造者耶洛因之间经培育而维系的纽带"
-etymology = "拉丁语 *religio*（「宗教义务、谨严的奉行、神圣性」），最可能源自 *religare*（「捆绑、系结、连接」）；西塞罗在 *De Natura Deorum* 中提出另一种词源，即源自 *relegere*（「重读、仔细思量」）。本框架采用 *religare* 词源"
-framework_definition = "人类与耶洛因——通过有意的科学工作造出地球生命的文明——之间经培育而维系的纽带，借由仪式、教导、文本保存以及圣建筑的朝向代代相传"
-distinguished_from = "学院派宗教研究的定义（泰勒、涂尔干、伊利亚德、格尔茨、斯马特、阿萨德——文化—象征—体验的框架）；马克思／列宁「人民的鸦片」批判；新无神论的认知谬误框架；永恒主义的超验统一框架；超自然有神论的神启框架"
-principal_source_articulation = "沃里隆：「宗教（religion）一词源自拉丁语 religio，意为“联结者”或“纽带”，它将创造者与其造物联结在一起」（《让我们欢迎外星人》，1979）；桑迪：'l'étymologie définit parfaitement l'objet initial des religions : maintenir le lien entre les cieux et la Terre'（*L'ère du Verseau*，1970）"
-raelian_movement_self_positioning = "一种「无神论宗教」——在 *religare* 意义上是宗教（创造者与被造者之间经培育的纽带），在否认超自然神性的意义上是无神论，因为耶洛因是生物性的存在而非神"
-cross_cultural_pattern = "在各主要文明中作为维系联结之机构而运作的祭司—建筑—仪式复合体：美索不达米亚、埃及、吠陀、希腊—罗马、中国、中美洲以及各萨满传统"
-status_in_framework = "基础概念；本框架对宗教本质的定义，支撑着整个文集对启示、预言、圣典、仪式与圣建筑的处理"
-principal_corpus_treatment = "《让我们欢迎外星人》（沃里隆，1979）——主要的源材料表述；*L'ère du Verseau*（桑迪，1970），尤其是 *La Religion* 一节——雷尔派之前的表述；*timeline.epub*——文集后来的发展，以挪亚的洪水前群体为第一个宗教群体"
+rows = [
+    ["type", "基础概念；本框架对宗教的定义：人类与其创造者耶洛因之间经培育而维系的纽带"],
+    ["etymology", "拉丁语 *religio*（「宗教义务、谨严的奉行、神圣性」），最可能源自 *religare*（「捆绑、系结、连接」）；西塞罗在 *De Natura Deorum* 中提出另一种词源，即源自 *relegere*（「重读、仔细思量」）。本框架采用 *religare* 词源"],
+    ["framework_definition", "人类与耶洛因——通过有意的科学工作造出地球生命的文明——之间经培育而维系的纽带，借由仪式、教导、文本保存以及圣建筑的朝向代代相传"],
+    ["distinguished_from", "学院派宗教研究的定义（泰勒、涂尔干、伊利亚德、格尔茨、斯马特、阿萨德——文化—象征—体验的框架）；马克思／列宁「人民的鸦片」批判；新无神论的认知谬误框架；永恒主义的超验统一框架；超自然有神论的神启框架"],
+    ["principal_source_articulation", "沃里隆：「宗教（religion）一词源自拉丁语 religio，意为“联结者”或“纽带”，它将创造者与其造物联结在一起」（《让我们欢迎外星人》，1979）；桑迪：'l'étymologie définit parfaitement l'objet initial des religions : maintenir le lien entre les cieux et la Terre'（*L'ère du Verseau*，1970）"],
+    ["raelian_movement_self_positioning", "一种「无神论宗教」——在 *religare* 意义上是宗教（创造者与被造者之间经培育的纽带），在否认超自然神性的意义上是无神论，因为耶洛因是生物性的存在而非神"],
+    ["cross_cultural_pattern", "在各主要文明中作为维系联结之机构而运作的祭司—建筑—仪式复合体：美索不达米亚、埃及、吠陀、希腊—罗马、中国、中美洲以及各萨满传统"],
+    ["status_in_framework", "基础概念；本框架对宗教本质的定义，支撑着整个文集对启示、预言、圣典、仪式与圣建筑的处理"],
+    ["principal_corpus_treatment", "《让我们欢迎外星人》（沃里隆，1979）——主要的源材料表述；*L'ère du Verseau*（桑迪，1970），尤其是 *La Religion* 一节——雷尔派之前的表述；*timeline.epub*——文集后来的发展，以挪亚的洪水前群体为第一个宗教群体"],
+]
 +++
 
 **Religion** (Latin *religio*, most plausibly from *religare*, "to bind, to tie,
@@ -129,11 +131,11 @@ the traditions are *about*. The academic definitions describe how religion
 operates; the framework's claim concerns what, on its reading, religion originally
 cultivated a link to.
 
-**Religion as an "atheist religion."** {% claim(type="direct", id="woh-claim-0027") %}The clearest modern statement of the
+**Religion as an "atheist religion."** {% <claim type="direct" id="woh-claim-0027"> %}The clearest modern statement of the
 framework's position is the [Raëlian](../raelism/) self-description as an "atheist
 religion" — religion in the *religare* sense of a cultivated bond between creators
 and created, atheist in the sense of denying any supernatural divinity, since the
-Elohim are biological beings rather than gods{% end %}:
+Elohim are biological beings rather than gods{% </claim> %}:
 
 > *"the Raelian Movement is a religion; it ties the creators of Humanity with
 > their creation, even if it is in fact an atheist religion, in the sense that it

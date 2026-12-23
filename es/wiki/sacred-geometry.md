@@ -24,14 +24,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Conjunto de formas, razones y proporciones geométricas a las que diversas culturas atribuyen un significado religioso, cosmológico o metafísico; abarca tanto el uso intercultural documentado de razones geométricas en la arquitectura sagrada como la tradición interpretativa que considera que esas formas encierran un significado propio"
-principal_geometric_forms = "Proporción áurea (φ ≈ 1,618); sólidos platónicos; vesica piscis; Flor de la Vida; diagrama del Árbol de la Vida / sefirot; Sri Yantra; mandala; cuadratura del círculo; relaciones de π y √2 / √3; proporciones armónicas"
-historical_roots = "Pitágoras (c. 570-495 a. e. c.); Platón (c. 428-348 a. e. c.; *Timeo*); Vitruvio (c. 80-15 a. e. c.; *De Architectura*); tradición hermética; Euclides; tradiciones escolásticas medievales y de los constructores de catedrales; renacimiento renacentista (Pacioli, Leonardo)"
-modern_revival = "Teosofía (Blavatsky); antroposofía (Steiner); Schwaller de Lubicz (simbolismo egipcio); Robert Lawlor; Keith Critchlow; John Michell; Drunvalo Melchizedek; Leonora Leet; Randall Carlson"
-corpus_position = "Acepta el uso intercultural documentado de razones geométricas en la arquitectura sagrada y el uso simbólico-religioso de formas concretas; aborda de modo descriptivo la tradición esotérica de la Geometría Sagrada sin adoptar sus afirmaciones metafísico-causales más fuertes; lee contenidos geométricos concretos transmitidos por la alianza a través de las fuentes de Vorilhon y Sendy"
-principal_corpus_engagement = "El Símbolo raeliano del Infinito (estrella de David + esvástica); las especificaciones proporcionales del Tabernáculo y del Arca de la Alianza; el análisis de Sendy del contenido numérico-geométrico del *Timeo* de Platón (35b); contenidos geométrico-simbólicos interculturales leídos como parte de la tradición enseñada"
-distinguished_from = "Las matemáticas puras (contenido geométrico sin compromiso religioso); la arquitectura (uso estructural y estético); el arte geométrico decorativo (ornamento sin marco religioso); las afirmaciones más fuertes sobre una «geometría que afecta a la conciencia» (abordadas de modo descriptivo, no adoptadas)"
-status_in_framework = "Abordada en varios registros; el patrón intercultural documentado se trata como real; la lectura de la transmisión por la alianza se ofrece como un marco explicativo matizado junto a la cognición común y la difusión, no como un hecho establecido"
+rows = [
+    ["type", "Conjunto de formas, razones y proporciones geométricas a las que diversas culturas atribuyen un significado religioso, cosmológico o metafísico; abarca tanto el uso intercultural documentado de razones geométricas en la arquitectura sagrada como la tradición interpretativa que considera que esas formas encierran un significado propio"],
+    ["principal_geometric_forms", "Proporción áurea (φ ≈ 1,618); sólidos platónicos; vesica piscis; Flor de la Vida; diagrama del Árbol de la Vida / sefirot; Sri Yantra; mandala; cuadratura del círculo; relaciones de π y √2 / √3; proporciones armónicas"],
+    ["historical_roots", "Pitágoras (c. 570-495 a. e. c.); Platón (c. 428-348 a. e. c.; *Timeo*); Vitruvio (c. 80-15 a. e. c.; *De Architectura*); tradición hermética; Euclides; tradiciones escolásticas medievales y de los constructores de catedrales; renacimiento renacentista (Pacioli, Leonardo)"],
+    ["modern_revival", "Teosofía (Blavatsky); antroposofía (Steiner); Schwaller de Lubicz (simbolismo egipcio); Robert Lawlor; Keith Critchlow; John Michell; Drunvalo Melchizedek; Leonora Leet; Randall Carlson"],
+    ["corpus_position", "Acepta el uso intercultural documentado de razones geométricas en la arquitectura sagrada y el uso simbólico-religioso de formas concretas; aborda de modo descriptivo la tradición esotérica de la Geometría Sagrada sin adoptar sus afirmaciones metafísico-causales más fuertes; lee contenidos geométricos concretos transmitidos por la alianza a través de las fuentes de Vorilhon y Sendy"],
+    ["principal_corpus_engagement", "El Símbolo raeliano del Infinito (estrella de David + esvástica); las especificaciones proporcionales del Tabernáculo y del Arca de la Alianza; el análisis de Sendy del contenido numérico-geométrico del *Timeo* de Platón (35b); contenidos geométrico-simbólicos interculturales leídos como parte de la tradición enseñada"],
+    ["distinguished_from", "Las matemáticas puras (contenido geométrico sin compromiso religioso); la arquitectura (uso estructural y estético); el arte geométrico decorativo (ornamento sin marco religioso); las afirmaciones más fuertes sobre una «geometría que afecta a la conciencia» (abordadas de modo descriptivo, no adoptadas)"],
+    ["status_in_framework", "Abordada en varios registros; el patrón intercultural documentado se trata como real; la lectura de la transmisión por la alianza se ofrece como un marco explicativo matizado junto a la cognición común y la difusión, no como un hecho establecido"],
+]
 +++
 
 **Sacred Geometry** is the body of geometric forms, ratios, and proportions to
@@ -50,9 +52,9 @@ each should be handled. That specific ratios recur in sacred buildings and
 diagrams is well supported by architectural history and mathematical analysis.
 That those forms possess intrinsic metaphysical power, or encode a hidden
 universal wisdom, is a far stronger claim with far weaker support. The
-[Wheel of Heaven](../wheel-of-heaven/) {% claim(type="inferred", id="woh-claim-0058") %}framework accepts the documented pattern,
+[Wheel of Heaven](../wheel-of-heaven/) {% <claim type="inferred" id="woh-claim-0058"> %}framework accepts the documented pattern,
 engages the esoteric tradition as an adjacent body of scholarship, and reserves
-judgement on the strongest metaphysical claims{% end %} — while adding one reading of its
+judgement on the strongest metaphysical claims{% </claim> %} — while adding one reading of its
 own, offered as a working hypothesis rather than as fact: that part of the shared
 geometric knowledge was taught to early cultures rather than discovered
 independently.

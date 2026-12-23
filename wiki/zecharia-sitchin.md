@@ -39,15 +39,17 @@ references = [
 ]
 
 [extra.infobox]
-type = "Author; the most widely read systematizer of the ancient-astronaut reading of Mesopotamian and biblical sources"
-born = "1920, Baku (then Soviet Azerbaijan); raised in Mandatory Palestine"
-died = "2010, New York City"
-nationality = "American; Azerbaijani-born, Israeli-raised"
-known_for = "*The 12th Planet* (1976); the *Earth Chronicles*"
-key_claims = "The Anunnaki come from Nibiru, a planet on a 3,600-year orbit; they came to mine gold; they engineered humanity by splicing their genes into *Homo erectus*; essentially every ancient pantheon names the same beings"
-mainstream_status = "His cuneiform translations are rejected across Assyriology; no such planet exists in the solar system; *nibiru* denotes a crossing or marker-star — prominently Jupiter in *Enūma eliš* — not a hidden world"
-relation_to_wheel = "The corpus shares his broad direction — the gods as physically embodied makers — while discarding his apparatus (Nibiru, the orbit, gold-mining, the DNA chronology, the blanket merger of pantheons), and reads the Anunnaki through the Elohim and the *Message*, not through Sitchin"
-distinguished_from = "The text-led philological line the corpus prefers — Jean Sendy's plain-sense reading and Mauro Biglino's strict-literal Hebrew — which build no astronomical system and reach the embodied-makers reading from the words on the page"
+rows = [
+    ["type", "Author; the most widely read systematizer of the ancient-astronaut reading of Mesopotamian and biblical sources"],
+    ["born", "1920, Baku (then Soviet Azerbaijan); raised in Mandatory Palestine"],
+    ["died", "2010, New York City"],
+    ["nationality", "American; Azerbaijani-born, Israeli-raised"],
+    ["known_for", "*The 12th Planet* (1976); the *Earth Chronicles*"],
+    ["key_claims", "The Anunnaki come from Nibiru, a planet on a 3,600-year orbit; they came to mine gold; they engineered humanity by splicing their genes into *Homo erectus*; essentially every ancient pantheon names the same beings"],
+    ["mainstream_status", "His cuneiform translations are rejected across Assyriology; no such planet exists in the solar system; *nibiru* denotes a crossing or marker-star — prominently Jupiter in *Enūma eliš* — not a hidden world"],
+    ["relation_to_wheel", "The corpus shares his broad direction — the gods as physically embodied makers — while discarding his apparatus (Nibiru, the orbit, gold-mining, the DNA chronology, the blanket merger of pantheons), and reads the Anunnaki through the Elohim and the *Message*, not through Sitchin"],
+    ["distinguished_from", "The text-led philological line the corpus prefers — Jean Sendy's plain-sense reading and Mauro Biglino's strict-literal Hebrew — which build no astronomical system and reach the embodied-makers reading from the words on the page"],
+]
 +++
 
 **Zecharia Sitchin** (1920–2010) was an Azerbaijani-born American author who,
@@ -55,13 +57,13 @@ across the roughly thirteen volumes of his *Earth Chronicles* — beginning with
 the international best-seller *The 12th Planet* (1976) — advanced the single most
 detailed and widely read version of the claim that humanity was manufactured by
 visitors from another world. On his reading the Sumerian
-{% wiki(slug="anunnaki") %}Anunnaki{% end %} were flesh-and-blood astronauts from
+{% <wiki slug="anunnaki"> %}Anunnaki{% </wiki> %} were flesh-and-blood astronauts from
 a planet he called **Nibiru**, and the gods of every ancient culture are the
 mythologized memory of them. For the Wheel of Heaven corpus Sitchin matters for
 one blunt reason: more than any other writer, he put the Anunnaki question in
 front of a mass audience — and he is also the figure from whom the corpus most
-carefully distinguishes itself. {% claim(type="inferred", id="woh-claim-0068") %}It shares the broad direction of his work while
-rejecting nearly all of its machinery.{% end %}
+carefully distinguishes itself. {% <claim type="inferred" id="woh-claim-0068"> %}It shares the broad direction of his work while
+rejecting nearly all of its machinery.{% </claim> %}
 
 The distinction is easy to blur, because the conclusion sounds similar even where
 the route to it is not. Sitchin argued that the biblical and Mesopotamian "gods"
@@ -150,8 +152,8 @@ at the collective level: that the biblical and Mesopotamian gods remember the sa
 physically embodied makers, and that "god," here, is a pre-scientific culture's
 word for a technologically advanced civilization it could not otherwise describe —
 the reading method the corpus calls
-{% wiki(slug="neo-euhemerism") %}neo-euhemerism{% end %} and the wider field calls
-the {% wiki(slug="ancient-astronaut-hypothesis") %}ancient-astronaut hypothesis{% end %}.
+{% <wiki slug="neo-euhemerism"> %}neo-euhemerism{% </wiki> %} and the wider field calls
+the {% <wiki slug="ancient-astronaut-hypothesis"> %}ancient-astronaut hypothesis{% </wiki> %}.
 On that much, Sitchin and the corpus agree.
 
 The apparatus is everything the corpus sets aside: the planet Nibiru, the
@@ -159,13 +161,13 @@ The apparatus is everything the corpus sets aside: the planet Nibiru, the
 the blanket merger of every pantheon into a single Sumerian roster. None of it is
 load-bearing for the corpus, and most of it is what mainstream scholarship has
 specifically rejected. Wheel of Heaven reads the
-{% wiki(slug="anunnaki") %}Anunnaki{% end %} through the
-{% wiki(slug="elohim") %}Elohim{% end %} and the *Message* frame — the same
+{% <wiki slug="anunnaki"> %}Anunnaki{% </wiki> %} through the
+{% <wiki slug="elohim"> %}Elohim{% </wiki> %} and the *Message* frame — the same
 embodied creator-civilization remembered under a Mesopotamian name — rather than
 through Nibiru, and it treats the relationship between the Elohim and the various
 ancient pantheons as a matter for case-by-case comparison, not automatic identity.
 The antediluvian frame Sitchin folds into his chronology is read instead through
-the {% wiki(slug="sumerian-king-list") %}Sumerian King List{% end %} on its own
+the {% <wiki slug="sumerian-king-list"> %}Sumerian King List{% </wiki> %} on its own
 terms. Collective identity does not license merging every named deity into one
 individual: the Anunnaki and the Elohim can name the same civilization while each
 proposed mapping between a Sumerian and an Egyptian or Vedic figure remains a

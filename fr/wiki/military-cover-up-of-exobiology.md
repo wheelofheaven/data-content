@@ -25,16 +25,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "La question contestée de savoir si des gouvernements ont dissimulé des enquêtes sur les PAN et des contacts allégués ; avivée par la vague de divulgations de 2017–2024"
-documented_governmental_programs = "Project Sign 1947-1949; Project Grudge 1949-1952; Robertson Panel 1953; Project Blue Book 1952-1969; Condon Report 1968; AAWSAP 2008-2010; AATIP 2007-2012; UAP Task Force 2020-2022; AARO 2022-present"
-principal_2017_2024_disclosure_events = "NYT December 16, 2017 article disclosing AATIP; April 27, 2020 Pentagon UAP video releases; June 25, 2021 ODNI Preliminary Assessment; July 26, 2023 congressional hearings with David Grusch testimony; September 14, 2023 NASA UAP Independent Study Team report; November 13, 2024 follow-up congressional hearings"
-principal_whistleblowers = "David Grusch (2023 congressional testimony under oath; principal contemporary); Bob Lazar (1989-present; S-4 reverse-engineering claims); Robert Salas (1967 Malmstrom case); Phil Schneider (1995 lectures); Clifford Stone; Steven Greer (Disclosure Project 1993-present)"
-principal_historical_scholarship = "Richard Dolan, *UFOs and the National Security State* (2000, 2009) ; Leslie Kean, *UFOs: Generals, Pilots, and Government Officials Go on the Record* (2010) ; Luis Elizondo, *Imminent* (2024)"
-contested_document_tradition = "Majestic 12 documents (substantial authenticity disputes); substantial subsequent leaked-document tradition; the substantial CIA-MK-ULTRA-related psychological-operations engagement"
-principal_nuclear_facility_cases = "1967 Robert Salas Malmstrom AFB Minuteman missile shutdown; substantial Robert Hastings *UFOs and Nukes* documentation including approximately 150 documented multi-witness cases; 2010 National Press Club briefing"
-corpus_position = "Governmental cover-up substantively real across 1947-2017 period through demonstrated classified programs; 2017-2024 disclosure has substantially shifted question into mainstream-policy domain; substantive Vorilhon-source resolution operates through Embassy framework requiring international diplomatic recognition"
-distinguished_from = "Le secret gouvernemental en général (catégorie plus large) ; la théorie du complot infondée (un registre de preuves différent) ; le champ plus large de l'ufologie ; l'astrobiologie"
-status_in_framework = "Un sujet empirique contesté lu à travers le canon ; l'histoire documentée et les allégations non vérifiées sont tenues séparées"
+rows = [
+    ["type", "La question contestée de savoir si des gouvernements ont dissimulé des enquêtes sur les PAN et des contacts allégués ; avivée par la vague de divulgations de 2017–2024"],
+    ["documented_governmental_programs", "Project Sign 1947-1949; Project Grudge 1949-1952; Robertson Panel 1953; Project Blue Book 1952-1969; Condon Report 1968; AAWSAP 2008-2010; AATIP 2007-2012; UAP Task Force 2020-2022; AARO 2022-present"],
+    ["principal_2017_2024_disclosure_events", "NYT December 16, 2017 article disclosing AATIP; April 27, 2020 Pentagon UAP video releases; June 25, 2021 ODNI Preliminary Assessment; July 26, 2023 congressional hearings with David Grusch testimony; September 14, 2023 NASA UAP Independent Study Team report; November 13, 2024 follow-up congressional hearings"],
+    ["principal_whistleblowers", "David Grusch (2023 congressional testimony under oath; principal contemporary); Bob Lazar (1989-present; S-4 reverse-engineering claims); Robert Salas (1967 Malmstrom case); Phil Schneider (1995 lectures); Clifford Stone; Steven Greer (Disclosure Project 1993-present)"],
+    ["principal_historical_scholarship", "Richard Dolan, *UFOs and the National Security State* (2000, 2009) ; Leslie Kean, *UFOs: Generals, Pilots, and Government Officials Go on the Record* (2010) ; Luis Elizondo, *Imminent* (2024)"],
+    ["contested_document_tradition", "Majestic 12 documents (substantial authenticity disputes); substantial subsequent leaked-document tradition; the substantial CIA-MK-ULTRA-related psychological-operations engagement"],
+    ["principal_nuclear_facility_cases", "1967 Robert Salas Malmstrom AFB Minuteman missile shutdown; substantial Robert Hastings *UFOs and Nukes* documentation including approximately 150 documented multi-witness cases; 2010 National Press Club briefing"],
+    ["corpus_position", "Governmental cover-up substantively real across 1947-2017 period through demonstrated classified programs; 2017-2024 disclosure has substantially shifted question into mainstream-policy domain; substantive Vorilhon-source resolution operates through Embassy framework requiring international diplomatic recognition"],
+    ["distinguished_from", "Le secret gouvernemental en général (catégorie plus large) ; la théorie du complot infondée (un registre de preuves différent) ; le champ plus large de l'ufologie ; l'astrobiologie"],
+    ["status_in_framework", "Un sujet empirique contesté lu à travers le canon ; l'histoire documentée et les allégations non vérifiées sont tenues séparées"],
+]
 +++
 
 **The military cover-up of exobiology** — increasingly called the
@@ -59,11 +61,11 @@ hearings and Pentagon press releases without settling the larger allegation
 either way.
 
 The Wheel of Heaven framework reads the question against its own account of
-contact. {% claim(type="inferred", id="woh-claim-0057") %}On the canon the [Elohim](../elohim/) are a real, advanced human
+contact. {% <claim type="inferred" id="woh-claim-0057"> %}On the canon the [Elohim](../elohim/) are a real, advanced human
 civilization, and contact on their terms is meant to be open, official, and
 mutually recognized — the [Embassy](../embassy/) of
 *[Message from the Designers](/wiki/message-from-the-designers/)*, not a leaked
-video.{% end %} A terrestrial cover-up, if it is real, is therefore a human institution
+video.{% </claim> %} A terrestrial cover-up, if it is real, is therefore a human institution
 withholding what the canon holds humanity is entitled to know.
 
 ## A note on terminology

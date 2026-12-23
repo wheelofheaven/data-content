@@ -25,15 +25,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Raëlian umbrella concept; the seven principal political-religious-cultural directives Yahweh delivered to Vorilhon during the December 1973 contact"
-principal_source = "*The Book Which Tells the Truth* (Vorilhon, 1974), Sixth Chapter; *Extra-Terrestrials Took Me to Their Planet* (Vorilhon, 1975), 'The Keys' section; *Let Us Welcome the Extra-Terrestrials* (Vorilhon, 1979); consolidated in *Message from the Designers* (2005)"
-the_seven_commandments = "(1) Geniocracy — political-governance; (2) Humanitarianism — property-and-inheritance; (3) World Government — political-coordination; (4) Demilitarization — peace; (5) Science as Religion — religious-cultural; (6) Telepathic Cultivation — cognitive-developmental; (7) Metaphysical Clarifications — doctrinal-cosmological"
-source_textual_structure = "Original 1974 Chapter VI: four sections (Geniocracy, Humanitarianism, World Government, Your Mission), with Your Mission setting out the Raëlian institutional task apart from the structural commandments; the sevenfold enumeration is a later consolidation faithful to the wider corpus"
-mosaic_decalogue_parallel = "Paired with the Aries-age Mosaic Decalogue (Exodus 20:1-17; Deuteronomy 5:6-21) as the Aquarian-age successor articulation; both delivered by Yahweh; the shift is from individual-ethical prohibition ('thou shalt not') to collective-civilizational construction ('you shall develop')"
-distinguished_from = "the Mosaic Decalogue (the Aries-age paired articulation); the Raëlian Mission (the institutional task set apart in the 1974 'Your Mission' section); the Embassy (the specific building requirement); the Apocalypse (the threshold moment); the Golden Age (the form of life full implementation is meant to produce)"
-parallel_traditions = "The Mosaic Decalogue; the Holiness and Deuteronomic Codes; the Sermon on the Mount; the Islamic Five Pillars; the Buddhist Eightfold Path and Five Precepts; the Hindu purusharthas; the Confucian Five Relationships; Plato's *Republic* and *Laws*; the utopian tradition (More, Bacon, Campanella); Enlightenment, socialist, and democratic programs; the Universal Declaration of Human Rights (1948); the UN Sustainable Development Goals (2015)"
-status_in_framework = "Foundational umbrella concept gathering the seven Aquarian-age program elements; load-bearing for the corpus's eschatological and cosmological architecture"
-contingent_implementation = "Not an immediate institutional change but a direction to grow toward across centuries; long-term socio-political-cultural reorganization at planetary scale"
+rows = [
+    ["type", "Raëlian umbrella concept; the seven principal political-religious-cultural directives Yahweh delivered to Vorilhon during the December 1973 contact"],
+    ["principal_source", "*The Book Which Tells the Truth* (Vorilhon, 1974), Sixth Chapter; *Extra-Terrestrials Took Me to Their Planet* (Vorilhon, 1975), 'The Keys' section; *Let Us Welcome the Extra-Terrestrials* (Vorilhon, 1979); consolidated in *Message from the Designers* (2005)"],
+    ["the_seven_commandments", "(1) Geniocracy — political-governance; (2) Humanitarianism — property-and-inheritance; (3) World Government — political-coordination; (4) Demilitarization — peace; (5) Science as Religion — religious-cultural; (6) Telepathic Cultivation — cognitive-developmental; (7) Metaphysical Clarifications — doctrinal-cosmological"],
+    ["source_textual_structure", "Original 1974 Chapter VI: four sections (Geniocracy, Humanitarianism, World Government, Your Mission), with Your Mission setting out the Raëlian institutional task apart from the structural commandments; the sevenfold enumeration is a later consolidation faithful to the wider corpus"],
+    ["mosaic_decalogue_parallel", "Paired with the Aries-age Mosaic Decalogue (Exodus 20:1-17; Deuteronomy 5:6-21) as the Aquarian-age successor articulation; both delivered by Yahweh; the shift is from individual-ethical prohibition ('thou shalt not') to collective-civilizational construction ('you shall develop')"],
+    ["distinguished_from", "the Mosaic Decalogue (the Aries-age paired articulation); the Raëlian Mission (the institutional task set apart in the 1974 'Your Mission' section); the Embassy (the specific building requirement); the Apocalypse (the threshold moment); the Golden Age (the form of life full implementation is meant to produce)"],
+    ["parallel_traditions", "The Mosaic Decalogue; the Holiness and Deuteronomic Codes; the Sermon on the Mount; the Islamic Five Pillars; the Buddhist Eightfold Path and Five Precepts; the Hindu purusharthas; the Confucian Five Relationships; Plato's *Republic* and *Laws*; the utopian tradition (More, Bacon, Campanella); Enlightenment, socialist, and democratic programs; the Universal Declaration of Human Rights (1948); the UN Sustainable Development Goals (2015)"],
+    ["status_in_framework", "Foundational umbrella concept gathering the seven Aquarian-age program elements; load-bearing for the corpus's eschatological and cosmological architecture"],
+    ["contingent_implementation", "Not an immediate institutional change but a direction to grow toward across centuries; long-term socio-political-cultural reorganization at planetary scale"],
+]
 +++
 
 **The New Commandments** are, in the Wheel of Heaven framework, the seven
@@ -60,10 +62,10 @@ proposals. Each names a dimension of the same Aquarian-age reorganization, and
 each has, or will have, its own dedicated entry; the summaries below give only
 enough to place them.
 
-**1. [Geniocracy](../geniocracy/) — governance.** {% claim(type="framework", id="woh-claim-0032") %}A "selective democracy" that
+**1. [Geniocracy](../geniocracy/) — governance.** {% <claim type="framework" id="woh-claim-0032"> %}A "selective democracy" that
 ties political eligibility to measured intelligence: voting for those at least
 ten percent above the population average, eligibility for office for those at
-least fifty percent above.{% end %} The source argues the case through the
+least fifty percent above.{% </claim> %} The source argues the case through the
 cells-of-the-body metaphor — the foot does not vote on what the hand should
 lift — and through the example of Copernicus, condemned by a majority that
 lacked the knowledge to judge him.
@@ -191,9 +193,9 @@ socio-political-cultural core of a larger Aquarian-age plan that also includes
 the Mission and [Embassy](../embassy/) (the institutional task
 set apart in 1974), the [Apocalypse](../apocalypse/) as the threshold the age
 must navigate, and the [Golden Age](../golden-age/) as the form of life that
-full implementation is meant to produce. {% claim(type="framework", id="woh-claim-0033") %}The related doctrines of
+full implementation is meant to produce. {% <claim type="framework" id="woh-claim-0033"> %}The related doctrines of
 [Paradism](../paradism/) and [Cyberparadism](../cyberparadism/) work out the
-post-scarcity, post-money end-state toward which Humanitarianism points.{% end %}
+post-scarcity, post-money end-state toward which Humanitarianism points.{% </claim> %}
 
 ## Comparative and critical perspectives
 

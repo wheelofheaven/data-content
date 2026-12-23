@@ -29,18 +29,20 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Figure biblique ; principal partenaire humain de la faction Lucifer exilée dans l'opération de préservation de l'arche"
-hebrew_name = "נֹחַ (Noaḥ, « repos, consolation »)"
-biblical_dating = "Ère des Gémeaux dans la chronologie du corpus (env. 6 690 av. J.-C.) ; les chronologies traditionnelles de la Genèse situent le déluge entre env. 2300 et env. 3000 av. J.-C. dans les cadres d'Ussher et de la Septante"
-principal_source = "*Le Livre qui dit la vérité* (Vorilhon, 1974), section « Le déluge » ; repris dans *Le Message donné par les extra-terrestres* (2005)"
-mesopotamian_counterparts = "Ziusudra (sumérien), Atra-ḫasīs et Utnapishtim (akkadiens) — la figure du survivant du déluge que le récit de la Genèse retravaille"
-ark_reading = "Hébreu *tevah* (un coffre scellé, non un bateau) ; lue comme un engin blindé « élevé au-dessus de la terre » (Genèse 7:17), dont la cargaison était constituée d'échantillons génétiques plutôt que de couples d'animaux"
-post_flood_covenant = "Lue comme un arrangement privé entre les créateurs exilés présents sur le terrain et la famille de Noé (Genèse 9), distinct du Conseil du monde d'origine, dont la surprise à Babel montre qu'il en était séparé"
-distinguished_from = "La lecture dominante du reste juste ; la lecture critique des sources de l'hypothèse documentaire ; la lecture créationniste jeune-terrienne d'un déluge littéral et mondial"
+rows = [
+    ["type", "Figure biblique ; principal partenaire humain de la faction Lucifer exilée dans l'opération de préservation de l'arche"],
+    ["hebrew_name", "נֹחַ (Noaḥ, « repos, consolation »)"],
+    ["biblical_dating", "Ère des Gémeaux dans la chronologie du corpus (env. 6 690 av. J.-C.) ; les chronologies traditionnelles de la Genèse situent le déluge entre env. 2300 et env. 3000 av. J.-C. dans les cadres d'Ussher et de la Septante"],
+    ["principal_source", "*Le Livre qui dit la vérité* (Vorilhon, 1974), section « Le déluge » ; repris dans *Le Message donné par les extra-terrestres* (2005)"],
+    ["mesopotamian_counterparts", "Ziusudra (sumérien), Atra-ḫasīs et Utnapishtim (akkadiens) — la figure du survivant du déluge que le récit de la Genèse retravaille"],
+    ["ark_reading", "Hébreu *tevah* (un coffre scellé, non un bateau) ; lue comme un engin blindé « élevé au-dessus de la terre » (Genèse 7:17), dont la cargaison était constituée d'échantillons génétiques plutôt que de couples d'animaux"],
+    ["post_flood_covenant", "Lue comme un arrangement privé entre les créateurs exilés présents sur le terrain et la famille de Noé (Genèse 9), distinct du Conseil du monde d'origine, dont la surprise à Babel montre qu'il en était séparé"],
+    ["distinguished_from", "La lecture dominante du reste juste ; la lecture critique des sources de l'hypothèse documentaire ; la lecture créationniste jeune-terrienne d'un déluge littéral et mondial"],
+]
 +++
 
 **Noah** (Hebrew נֹחַ, *Noaḥ*, "rest" or "comfort") is the flood-survivor
-patriarch of {% wiki(slug="genesis") %}Genesis{% end %} 5–9: the man instructed
+patriarch of {% <wiki slug="genesis"> %}Genesis{% </wiki> %} 5–9: the man instructed
 to build an ark, preserve a remnant of life through a world-destroying
 cataclysm, and repopulate the earth afterward. In the Wheel of Heaven framework
 he is read as an Eden-lineage human — the on-the-ground partner of the exiled
@@ -105,11 +107,11 @@ The framework takes the Genesis account as a compressed, partly misremembered
 record of a real event and reads its details operationally, following the
 articulation in *The Book Which Tells the Truth*.
 
-**The flood as a Council-ordered strike.** {% claim(type="framework", id="woh-claim-0010") %}On the canon's reading the cataclysm
+**The flood as a Council-ordered strike.** {% <claim type="framework" id="woh-claim-0010"> %}On the canon's reading the cataclysm
 was not weather but a deliberate military action: the home-world
 [Council of the Eternals](../council-of-the-eternals/) resolved to destroy the
 antediluvian [Eden](../eden/) civilisation that had grown up on Earth under the
-continuing tutelage of the exiled creators.{% end %} The Genesis 7:11 imagery — the
+continuing tutelage of the exiled creators.{% </claim> %} The Genesis 7:11 imagery — the
 "fountains of the great deep" broken up, the "windows of heaven" opened — is read
 as the mechanical signature of high-energy weapons rather than as
 meteorological metaphor, and the 150-day interval (Genesis 7:24) as the interval

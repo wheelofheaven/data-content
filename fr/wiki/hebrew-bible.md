@@ -180,37 +180,39 @@ id = "sitchin-12th-planet"
 note = "Sitchin (1976) ; la lecture du matériau mésopotamien et biblique selon la théorie des anciens astronautes."
 
 [extra.infobox]
-type = "Corpus scripturaire fondateur ; le principal texte de langue hébraïque au centre de la lecture du cadre"
-language = "Principalement l'hébreu biblique ; l'araméen biblique dans certains passages (Daniel 2,4b-7,28, Esdras 4,8-6,18 et 7,12-26, Jérémie 10,11, Genèse 31,47)"
-canonical_structure = "Trois sections dans le canon juif : Torah (תּוֹרָה, « Loi » ou « Instruction ») ; Nevi'im (נְבִיאִים, « Prophètes ») ; Ketouvim (כְּתוּבִים, « Écrits »). L'acronyme TaNaKh est formé de leurs initiales"
-book_count = "Vingt-quatre livres dans le canon juif (Torah : 5 ; Nevi'im : 8 ; Ketouvim : 11) ; trente-neuf dans l'Ancien Testament protestant — le même contenu, divisé autrement, avec des livres deutérocanoniques supplémentaires dans les canons catholique et orthodoxe"
-composition_period = "Environ douze siècles, de la fin de l'âge du bronze à la période perse et hellénistique (datation dominante : XIIe-IIe siècles av. J.-C. ; la datation juive traditionnelle est plus ancienne pour divers livres)"
-authorial_tradition = "Plusieurs traditions d'auteurs et de rédacteurs sur des siècles ; l'hypothèse documentaire identifie quatre sources du Pentateuque (J, E, D, P), avec des couches rédactionnelles plus tardives dans l'ensemble du corpus"
-genealogical_lineage = "Principalement la lignée d'Éden (la population créée par l'équipe Israël) au fil des ères postdiluviennes ; le texte reflète le développement culturel et religieux de cette lignée"
-principal_textual_witnesses = "Le Texte massorétique (le texte vocalisé tibérien — Codex d'Alep, Codex de Leningrad) ; les manuscrits de la mer Morte (IIe siècle av. J.-C. - Ier siècle apr. J.-C.) ; la Septante (traduction grecque des IIIe-IIe siècles av. J.-C.) ; le Pentateuque samaritain ; et d'autres témoins"
-framework_position = "Le centre de la synthèse du cadre : le compte rendu le plus direct et le moins médiatisé de la communication de l'alliance avec la Terre, mobilisé par presque toutes les autres entrées du corpus"
-distinguished_from = "L'Ancien Testament chrétien (le même contenu réorganisé) ; la Bible chrétienne dans son ensemble (qui ajoute le Nouveau Testament) ; le Coran et le Livre de Mormon (contenu parallèle dans d'autres traditions) ; les Apocryphes et Pseudépigraphes (textes extérieurs au canon juif)"
-status_in_framework = "Fondateur ; la base textuelle de presque toutes les entrées, l'herméneutique du cadre formulant les principales opérations d'interprétation"
-principal_corpus_treatment = "Réparti dans presque toutes les entrées ; l'exégèse hébraïque chapitre par chapitre du volume chronologique en porte la lecture la plus complète, des entrées particulières (Genèse, Adam et Ève, Éden, Antédiluvien, Grand Déluge, Théomachie, Babel, Sodome et Gomorrhe, Moïse, Abraham, Noé, Élohim, Yahvé et d'autres) développant les lectures propres à chaque passage"
+rows = [
+    ["type", "Corpus scripturaire fondateur ; le principal texte de langue hébraïque au centre de la lecture du cadre"],
+    ["language", "Principalement l'hébreu biblique ; l'araméen biblique dans certains passages (Daniel 2,4b-7,28, Esdras 4,8-6,18 et 7,12-26, Jérémie 10,11, Genèse 31,47)"],
+    ["canonical_structure", "Trois sections dans le canon juif : Torah (תּוֹרָה, « Loi » ou « Instruction ») ; Nevi'im (נְבִיאִים, « Prophètes ») ; Ketouvim (כְּתוּבִים, « Écrits »). L'acronyme TaNaKh est formé de leurs initiales"],
+    ["book_count", "Vingt-quatre livres dans le canon juif (Torah : 5 ; Nevi'im : 8 ; Ketouvim : 11) ; trente-neuf dans l'Ancien Testament protestant — le même contenu, divisé autrement, avec des livres deutérocanoniques supplémentaires dans les canons catholique et orthodoxe"],
+    ["composition_period", "Environ douze siècles, de la fin de l'âge du bronze à la période perse et hellénistique (datation dominante : XIIe-IIe siècles av. J.-C. ; la datation juive traditionnelle est plus ancienne pour divers livres)"],
+    ["authorial_tradition", "Plusieurs traditions d'auteurs et de rédacteurs sur des siècles ; l'hypothèse documentaire identifie quatre sources du Pentateuque (J, E, D, P), avec des couches rédactionnelles plus tardives dans l'ensemble du corpus"],
+    ["genealogical_lineage", "Principalement la lignée d'Éden (la population créée par l'équipe Israël) au fil des ères postdiluviennes ; le texte reflète le développement culturel et religieux de cette lignée"],
+    ["principal_textual_witnesses", "Le Texte massorétique (le texte vocalisé tibérien — Codex d'Alep, Codex de Leningrad) ; les manuscrits de la mer Morte (IIe siècle av. J.-C. - Ier siècle apr. J.-C.) ; la Septante (traduction grecque des IIIe-IIe siècles av. J.-C.) ; le Pentateuque samaritain ; et d'autres témoins"],
+    ["framework_position", "Le centre de la synthèse du cadre : le compte rendu le plus direct et le moins médiatisé de la communication de l'alliance avec la Terre, mobilisé par presque toutes les autres entrées du corpus"],
+    ["distinguished_from", "L'Ancien Testament chrétien (le même contenu réorganisé) ; la Bible chrétienne dans son ensemble (qui ajoute le Nouveau Testament) ; le Coran et le Livre de Mormon (contenu parallèle dans d'autres traditions) ; les Apocryphes et Pseudépigraphes (textes extérieurs au canon juif)"],
+    ["status_in_framework", "Fondateur ; la base textuelle de presque toutes les entrées, l'herméneutique du cadre formulant les principales opérations d'interprétation"],
+    ["principal_corpus_treatment", "Réparti dans presque toutes les entrées ; l'exégèse hébraïque chapitre par chapitre du volume chronologique en porte la lecture la plus complète, des entrées particulières (Genèse, Adam et Ève, Éden, Antédiluvien, Grand Déluge, Théomachie, Babel, Sodome et Gomorrhe, Moïse, Abraham, Noé, Élohim, Yahvé et d'autres) développant les lectures propres à chaque passage"],
+]
 +++
 
 La **Bible hébraïque** (hébreu : תָּנָ״ךְ, *Tanakh*) est le corpus scripturaire
 de langue hébraïque en vingt-quatre livres, organisé en trois sections — la
 **Torah** (Instruction), les **Nevi'im** (Prophètes) et les **Ketouvim** (Écrits) —
-dont les initiales forment l'acronyme *Tanakh*.{{ footnote(id="1") }} C'est
+dont les initiales forment l'acronyme *Tanakh*.{{ <footnote id="1" /> }} C'est
 l'Écriture canonique du judaïsme, la source de l'Ancien Testament chrétien, et un
 texte que l'islam tient en respect tout en le lisant à travers le Coran. Composée
 sur environ douze siècles et transmise avec une fidélité inhabituelle par la
-tradition {% wiki(slug="masoretic-text") %}massorétique{% end %}, elle compte parmi les ensembles d'écrits les plus étudiés de
+tradition {% <wiki slug="masoretic-text"> %}massorétique{% </wiki> %}, elle compte parmi les ensembles d'écrits les plus étudiés de
 l'histoire humaine — par la recherche textuelle, archéologique, théologique et
 littéraire.
 
 Dans le cadre Wheel of Heaven, la Bible hébraïque est la source primaire que lit
-le corpus, le texte au centre de sa synthèse. {% claim(type="framework", id="woh-claim-0053") %}Le cadre la traite non pas
+le corpus, le texte au centre de sa synthèse. {% <claim type="framework" id="woh-claim-0053"> %}Le cadre la traite non pas
 comme un livre de mythes religieux exigeant la foi ou l'allégorie, mais comme un
 compte rendu historique — imparfait dans son vocabulaire préscientifique, mais
 substantiellement exact dans ce qu'il rapporte des [Élohim](../elohim/) et de
-leurs interventions au fil des ères.{% end %} Le corpus énonce cette position par la voix de [Yahvé](../yahweh/) :
+leurs interventions au fil des ères.{% </claim> %} Le corpus énonce cette position par la voix de [Yahvé](../yahweh/) :
 
 > *« La Bible hébraïque n'est pas un livre de mythes religieux qui exigeraient soit
 > une croyance littérale, soit une réinterprétation allégorique ; c'est un compte
@@ -261,16 +263,16 @@ Le texte hébreu reçu est le **Texte massorétique**, le texte consonantique mu
 voyelles et de signes de cantillation par les massorètes de Tibériade entre le
 VIe et le Xe siècle apr. J.-C. environ ; ses principaux manuscrits sont le Codex
 d'Alep (vers 930 apr. J.-C.) et le Codex de Leningrad, complet (1008 apr. J.-C.).
-Trois autres témoins ancrent l'histoire du texte. Les {% wiki(slug="dead-sea-scrolls") %}**manuscrits de la mer Morte**{% end %} (vers le IIe siècle av. J.-C. - Ier
+Trois autres témoins ancrent l'histoire du texte. Les {% <wiki slug="dead-sea-scrolls"> %}**manuscrits de la mer Morte**{% </wiki> %} (vers le IIe siècle av. J.-C. - Ier
 siècle apr. J.-C.) ont fait reculer les témoignages manuscrits d'un millénaire entier. La
-{% wiki(slug="septuagint") %}**Septante**{% end %} (LXX), la traduction grecque réalisée à Alexandrie aux
+{% <wiki slug="septuagint"> %}**Septante**{% </wiki> %} (LXX), la traduction grecque réalisée à Alexandrie aux
 IIIe-IIe siècles av. J.-C., conserve parfois une leçon hébraïque prémassorétique. Le
 **Pentateuque samaritain** transmet une recension indépendante de la Torah. Les
 témoins varient dans l'orthographe, l'ordre et quelques versets, mais concordent
 étroitement sur le fond : le Grand Rouleau d'Isaïe (1QIsaᵃ, vers 125 av. J.-C.)
-correspond à l'Isaïe massorétique à travers plus de mille ans de copies.{{ footnote(id="6") }}
+correspond à l'Isaïe massorétique à travers plus de mille ans de copies.{{ <footnote id="6" /> }}
 *Textual Criticism of the Hebrew Bible* d'Emanuel Tov reste la synthèse de
-référence de ce matériau.{{ footnote(id="5") }}
+référence de ce matériau.{{ <footnote id="5" /> }}
 
 ## La lecture de Wheel of Heaven
 
@@ -285,7 +287,7 @@ des fils d'Élohim avec les filles des hommes, des « descendants directs » d
 créateurs (voir [Hébreux](../hebrews/)) ; le texte est la littérature de ce peuple. Son exactitude
 découle de la continuité du contact : la lignée qui l'a produit est restée dans la
 relation la plus étroite et la plus longue avec l'alliance dont il consigne
-l'œuvre.{{ footnote(id="3") }} Le corpus énonce cette lecture directement :
+l'œuvre.{{ <footnote id="3" /> }} Le corpus énonce cette lecture directement :
 
 > *« Au centre structurel de la synthèse se trouve la tradition hébraïque. La Bible
 > hébraïque est, selon la lecture du corpus, le compte rendu le plus direct et le
@@ -336,7 +338,7 @@ verbes et pronoms pluriels de la Genèse — « faisons », « à *notre* ima
 « comme l'un de *nous* » — sont pris au pied de la lettre.
 
 Plusieurs autres opérations de traduction aplatissent l'hébreu concret en
-abstraction théologique :{{ footnote(id="4") }}
+abstraction théologique :{{ <footnote id="4" /> }}
 
 - **taninim** (Genèse 1,21), les « grands reptiles » ou dragons du récit de la
   création, adoucis en « baleines » ou « grands monstres marins » ;
@@ -380,17 +382,17 @@ au lieu de s'en remettre à la version anglaise reçue. Le
 [Programme de traduction de Wheel of Heaven](https://docs.wheelofheaven.world/contributing/content/source-text-translation/)
 rend le texte massorétique en anglais avec un apparat au niveau du verset, et
 chaque chapitre est révisé et validé avant d'être publié. Il couvre l'intégralité
-de {% libref(book="genesis-woh") %}la Genèse{% end %} et de {% libref(book="daniel-woh") %}Daniel{% end %}, ainsi que les
+de {% <libref book="genesis-woh"> %}la Genèse{% </libref> %} et de {% <libref book="daniel-woh"> %}Daniel{% </libref> %}, ainsi que les
 chapitres des autres livres que citent les trois livres canoniques :
-{% libref(book="exodus-woh") %}Exode{% end %}, {% libref(book="numbers-woh") %}Nombres{% end %},
-{% libref(book="deuteronomy-woh") %}Deutéronome{% end %}, {% libref(book="joshua-woh") %}Josué{% end %},
-{% libref(book="judges-woh") %}Juges{% end %}, {% libref(book="1-samuel-woh") %}1 Samuel{% end %},
-{% libref(book="1-kings-woh") %}1 Rois{% end %}, {% libref(book="2-kings-woh") %}2 Rois{% end %},
-{% libref(book="isaiah-woh") %}Isaïe{% end %}, {% libref(book="jeremiah-woh") %}Jérémie{% end %},
-{% libref(book="ezekiel-woh") %}Ézéchiel{% end %}, {% libref(book="amos-woh") %}Amos{% end %}, {% libref(book="jonah-woh") %}Jonas{% end %},
-{% libref(book="zephaniah-woh") %}Sophonie{% end %}, {% libref(book="zechariah-woh") %}Zacharie{% end %},
-{% libref(book="psalms-woh") %}Psaumes{% end %}, {% libref(book="job-woh") %}Job{% end %}, {% libref(book="proverbs-woh") %}Proverbes{% end %}
-et {% libref(book="ecclesiastes-woh") %}Ecclésiaste{% end %}. La traduction imprime le nom divin
+{% <libref book="exodus-woh"> %}Exode{% </libref> %}, {% <libref book="numbers-woh"> %}Nombres{% </libref> %},
+{% <libref book="deuteronomy-woh"> %}Deutéronome{% </libref> %}, {% <libref book="joshua-woh"> %}Josué{% </libref> %},
+{% <libref book="judges-woh"> %}Juges{% </libref> %}, {% <libref book="1-samuel-woh"> %}1 Samuel{% </libref> %},
+{% <libref book="1-kings-woh"> %}1 Rois{% </libref> %}, {% <libref book="2-kings-woh"> %}2 Rois{% </libref> %},
+{% <libref book="isaiah-woh"> %}Isaïe{% </libref> %}, {% <libref book="jeremiah-woh"> %}Jérémie{% </libref> %},
+{% <libref book="ezekiel-woh"> %}Ézéchiel{% </libref> %}, {% <libref book="amos-woh"> %}Amos{% </libref> %}, {% <libref book="jonah-woh"> %}Jonas{% </libref> %},
+{% <libref book="zephaniah-woh"> %}Sophonie{% </libref> %}, {% <libref book="zechariah-woh"> %}Zacharie{% </libref> %},
+{% <libref book="psalms-woh"> %}Psaumes{% </libref> %}, {% <libref book="job-woh"> %}Job{% </libref> %}, {% <libref book="proverbs-woh"> %}Proverbes{% </libref> %}
+et {% <libref book="ecclesiastes-woh"> %}Ecclésiaste{% </libref> %}. La traduction imprime le nom divin
 sous la forme *YHWH* plutôt que « le SEIGNEUR », et les lectures propres au canon figurent dans
 des notes de réception clairement signalées, à côté des lectures traditionnelles et critiques. Les chapitres que cite le canon, livre par livre, sont
 présentés dans [Corpus de référence du canon raëlien](../reference-corpus-of-the-raelian-canon/).
@@ -418,7 +420,7 @@ que contre elles, et partage une grande partie de leur base factuelle.
 classique de Julius Wellhausen dans *Prolegomena zur Geschichte Israels* (1878) et
 a été rendue accessible par *Who Wrote the Bible?* (1987) de Richard Friedman —
 lit le Pentateuque comme tissé de quatre sources (J, E, D, P), reconstruction que
-suggéra d'abord l'alternance des noms divins *YHWH* et *Elohim*.{{ footnote(id="2") }}
+suggéra d'abord l'alternance des noms divins *YHWH* et *Elohim*.{{ <footnote id="2" /> }}
 Le cadre ne conteste pas le caractère composite du texte. Il lit le contenu
 subsistant comme le compte rendu d'événements réels, quelle que soit la couche de
 sources qui a conservé un passage donné, et traite les coutures comme les marques

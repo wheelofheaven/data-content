@@ -26,16 +26,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Основополагающая космологическая рамка; биологическая составляющая комплекса Бесконечности, Фрактальной космологии и Массового эффекта"
-basic_premise = "Земля и любая другая планета — буквально живое существо, а космос в целом жив на каждом масштабе организации"
-core_image = "«Земля жива, как и все планеты, и маленькому росту, которым является человечество, трудно это заметить из-за запаздывания во времени, вызванного огромной разницей в массе, которое мешает вам воспринимать её пульсации» (Яхве в *Инопланетяне забрали меня на свою планету*)"
-position_in_framework = "Биологическая составляющая космологического комплекса: то, что Бесконечность, Фрактальная космология и Массовый эффект описывают структурно, Живая Земля читает как буквально живое"
-relationship_to_mass_effect = "Массовый эффект объясняет, почему мы не можем воспринимать жизнь Земли: разрыв в массе и времени между Землёй и людьми подобен разрыву между нами и атомами нашего собственного тела"
-relationship_to_fractal_cosmology = "Фрактальная космология даёт вложенную самоподобную структуру — каждый масштаб космоса содержит живых существ, чьи собственные составляющие тоже живые существа, и так без конца"
-relationship_to_gaia_hypothesis = "Структурно близка к гипотезе Геи Лавлока, а раэлианская формулировка современна его ранним работам; но Живая Земля утверждает буквальный статус организма (сильная Гея) и распространяет его на все планеты и на каждый масштаб"
-distinguished_from = "Метафорическая риторика о «живой Земле» (здесь утверждение буквальное); слабая Гея (саморегуляция на уровне систем, а не буквальный организм); панпсихизм (сознание как фундаментальное, а не биологическое); антропоморфная религия богини Земли (утверждение биологическое, а не благочестивое)"
-status_in_source_material = "Прямо изложено Яхве в разделе «Ни Бога, ни души» книги *Инопланетяне забрали меня на свою планету* (1975)"
-principal_text = "*Инопланетяне забрали меня на свою планету* (1975), «Ни Бога, ни души»; *Книга, которая говорит правду* (1974), «Человечество: болезнь Вселенной»"
+rows = [
+    ["type", "Основополагающая космологическая рамка; биологическая составляющая комплекса Бесконечности, Фрактальной космологии и Массового эффекта"],
+    ["basic_premise", "Земля и любая другая планета — буквально живое существо, а космос в целом жив на каждом масштабе организации"],
+    ["core_image", "«Земля жива, как и все планеты, и маленькому росту, которым является человечество, трудно это заметить из-за запаздывания во времени, вызванного огромной разницей в массе, которое мешает вам воспринимать её пульсации» (Яхве в *Инопланетяне забрали меня на свою планету*)"],
+    ["position_in_framework", "Биологическая составляющая космологического комплекса: то, что Бесконечность, Фрактальная космология и Массовый эффект описывают структурно, Живая Земля читает как буквально живое"],
+    ["relationship_to_mass_effect", "Массовый эффект объясняет, почему мы не можем воспринимать жизнь Земли: разрыв в массе и времени между Землёй и людьми подобен разрыву между нами и атомами нашего собственного тела"],
+    ["relationship_to_fractal_cosmology", "Фрактальная космология даёт вложенную самоподобную структуру — каждый масштаб космоса содержит живых существ, чьи собственные составляющие тоже живые существа, и так без конца"],
+    ["relationship_to_gaia_hypothesis", "Структурно близка к гипотезе Геи Лавлока, а раэлианская формулировка современна его ранним работам; но Живая Земля утверждает буквальный статус организма (сильная Гея) и распространяет его на все планеты и на каждый масштаб"],
+    ["distinguished_from", "Метафорическая риторика о «живой Земле» (здесь утверждение буквальное); слабая Гея (саморегуляция на уровне систем, а не буквальный организм); панпсихизм (сознание как фундаментальное, а не биологическое); антропоморфная религия богини Земли (утверждение биологическое, а не благочестивое)"],
+    ["status_in_source_material", "Прямо изложено Яхве в разделе «Ни Бога, ни души» книги *Инопланетяне забрали меня на свою планету* (1975)"],
+    ["principal_text", "*Инопланетяне забрали меня на свою планету* (1975), «Ни Бога, ни души»; *Книга, которая говорит правду* (1974), «Человечество: болезнь Вселенной»"],
+]
 +++
 
 **Living Earth** is the Wheel of Heaven corpus's name for a claim the Raëlian
@@ -73,8 +75,8 @@ The reason is the [Mass Effect](../mass-effect/): "Time is, in fact, inversely
 proportional to the mass, or rather to the level of the form of life." A being as
 massive as the Earth lives far more slowly than we do — a single "palpitation"
 might span centuries — so its life is invisible to us for the same reason a red
-blood cell cannot register that it belongs to a person. {% claim(type="speculative", id="woh-claim-0025") %}We stand to the Earth as
-the cells of our body stand to us.{% end %} The absence of any perceptible heartbeat is
+blood cell cannot register that it belongs to a person. {% <claim type="speculative" id="woh-claim-0025"> %}We stand to the Earth as
+the cells of our body stand to us.{% </claim> %} The absence of any perceptible heartbeat is
 exactly what the framework predicts, not evidence against it.
 
 The Earth is one case of a general claim. "Everything in the universe is alive,"
@@ -185,7 +187,7 @@ The strong-Gaia version of the idea drew sharp criticism from neo-Darwinian
 biologists, who argued that natural selection acts on competing individuals and
 genes, not on a single planet that has no population to be selected among and no
 lineage of rival variants. Earth-system science kept the regulatory insight and
-dropped the organism. The corpus's {% wiki(slug="macrobiology") %}macrobiology{% end %}
+dropped the organism. The corpus's {% <wiki slug="macrobiology"> %}macrobiology{% </wiki> %}
 entry answers this objection directly, arguing that the canon supplies exactly what
 the critics find missing — a population of created worlds under a «natural
 selection, on the cosmic scale».

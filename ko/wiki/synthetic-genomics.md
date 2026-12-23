@@ -26,14 +26,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "전체 유전체의 설계와 합성을 다루는 생명 공학의 공학 하위 분야"
-parent_field = "생명 공학"
-sister_fields = "유전공학; 합성생물학; 제노생물학"
-distinguishing_feature = "하위 체계나 단일 유전자 규모가 아니라 완전한 유전체 규모에서 작동함"
-foundational_milestones = "파지 φX174 유전체의 화학적 합성(스미스, 허치슨, 벤터, 2003); *Mycoplasma genitalium* 유전체 합성(깁슨 연구진, 2008); JCVI-syn1.0 — 완전히 합성된 유전체를 지닌 최초의 세포(깁슨 연구진, 2010); JCVI-syn3.0 — 473개 유전자의 최초 최소 합성 세포(허치슨 연구진, 2016); JCVI-syn3A — 안정화된 최소 세포 플랫폼(펠티에 연구진, 2021); Sc2.0 — 합성 *Saccharomyces cerevisiae* 유전체(국제 컨소시엄, 2011–현재)"
-key_techniques = "합성 올리고뉴클레오타이드의 위계적 조립; 유전체 이식; DNA 조립 숙주로서의 효모; 염색체 전체 합성"
-current_status = "활발한 과학 분야; 완전한 세균 유전체가 이제 일상적으로 합성됨; 진핵생물 유전체 작업이 진행 중; 다세포 생물 유전체 합성은 아직 달성되지 않음"
-framework_significance = "그 작업 규모 — 설계된 서열로부터 생물 전체를 구축함 — 가 원전 자료에 묘사된 엘로힘의 작업 규모와 가장 직접적으로 일치하는 하위 분야"
+rows = [
+    ["type", "전체 유전체의 설계와 합성을 다루는 생명 공학의 공학 하위 분야"],
+    ["parent_field", "생명 공학"],
+    ["sister_fields", "유전공학; 합성생물학; 제노생물학"],
+    ["distinguishing_feature", "하위 체계나 단일 유전자 규모가 아니라 완전한 유전체 규모에서 작동함"],
+    ["foundational_milestones", "파지 φX174 유전체의 화학적 합성(스미스, 허치슨, 벤터, 2003); *Mycoplasma genitalium* 유전체 합성(깁슨 연구진, 2008); JCVI-syn1.0 — 완전히 합성된 유전체를 지닌 최초의 세포(깁슨 연구진, 2010); JCVI-syn3.0 — 473개 유전자의 최초 최소 합성 세포(허치슨 연구진, 2016); JCVI-syn3A — 안정화된 최소 세포 플랫폼(펠티에 연구진, 2021); Sc2.0 — 합성 *Saccharomyces cerevisiae* 유전체(국제 컨소시엄, 2011–현재)"],
+    ["key_techniques", "합성 올리고뉴클레오타이드의 위계적 조립; 유전체 이식; DNA 조립 숙주로서의 효모; 염색체 전체 합성"],
+    ["current_status", "활발한 과학 분야; 완전한 세균 유전체가 이제 일상적으로 합성됨; 진핵생물 유전체 작업이 진행 중; 다세포 생물 유전체 합성은 아직 달성되지 않음"],
+    ["framework_significance", "그 작업 규모 — 설계된 서열로부터 생물 전체를 구축함 — 가 원전 자료에 묘사된 엘로힘의 작업 규모와 가장 직접적으로 일치하는 하위 분야"],
+]
 +++
 
 **Synthetic genomics** is the branch of [life engineering](../life-engineering/) concerned with the design, chemical synthesis, and assembly of complete genomes or large portions of genomes — the construction of an organism's entire hereditary material from designed sequence rather than from the modification of existing biological templates. It is the most ambitious wing of contemporary life engineering and the one whose scale of operation most directly approaches the scale at which the Raëlian source material describes the work of the Elohim civilisation. Where [synthetic biology](../synthetic-biology/) more broadly operates at the level of sub-systems and components, and where [genetic engineering](../genetic-engineering/) operates at the level of modifications to existing genomes, synthetic genomics operates at the level of the genome itself.
@@ -247,7 +249,7 @@ The source material describes plant cells created from chemical products (TBWTT-
 
 Contemporary terrestrial synthetic genomics is the sub-discipline that operates at the same scale, at the lower bound. The JCVI minimal cells are whole organisms constructed from designed DNA; the Sc2.0 yeast is a whole eukaryotic organism whose genome has been systematically redesigned and synthesised; the broader synthetic-genomics programme is the discipline whose scale of operation most directly matches the scale at which the source material describes the Elohim's work.
 
-The framework reads this scale match as one of the structural features of the convergence between contemporary terrestrial capability and the source material's account. {% claim(type="inferred", id="woh-claim-0065") %}The convergence is not merely that humanity is doing some kind of biological engineering; the convergence is that humanity is doing biological engineering *at the scale* the source material attributes to the Elohim — beginning with single-cell organisms, with the trajectory pointing toward larger scales.{% end %}
+The framework reads this scale match as one of the structural features of the convergence between contemporary terrestrial capability and the source material's account. {% <claim type="inferred" id="woh-claim-0065"> %}The convergence is not merely that humanity is doing some kind of biological engineering; the convergence is that humanity is doing biological engineering *at the scale* the source material attributes to the Elohim — beginning with single-cell organisms, with the trajectory pointing toward larger scales.{% </claim> %}
 
 ### The constructive epistemology at organism scale
 

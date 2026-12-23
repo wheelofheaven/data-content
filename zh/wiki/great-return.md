@@ -29,26 +29,28 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "预期中耶洛因正式抵达地球；本框架的终极末世事件"
-designation_origin = "在保存于《智能设计：来自设计者的讯息》中的 1997 年 12 月 13 日「耶洛因的讯息」里被明确命名"
-preconditions = "(1) 人类真诚希望他们到来；(2) 展现出团结与智慧，以负责任地接受先进知识；(3) 在中立领土上建造大使馆（「第三圣殿」）；(4) 人类军事力量提供安全保证"
-knowledge_transfer = "约 25,000 年的科学知识，相当于当前人类技术能力与耶洛因之间的差距"
-embassy_location = "最初提议设在以色列（最好是耶路撒冷一带），约 1990 年至 2015 年间以色列当局七次拒绝了正式的用地请求；2015 年 8 月 6 日，经沃里隆传达的讯息宣布撤回耶洛因对以色列的保护；此后的提议涉及巴勒斯坦权力机构的领土及其他地点"
-comparative_eschatology = "文集将其与犹太教的弥赛亚、基督教的再临（Parousia）、伊斯兰教的马赫迪与尔撒归来、佛教的弥勒、印度教的迦尔吉、琐罗亚斯德教的索什扬特、道教的李弘以及更广的跨文化末世救主模式作相似性的比较"
-chronological_placement = "本框架将大归来置于水瓶座时代，以当代（公元 21 世纪初）为过渡阶段；其时间被视为取决于前提条件，而非固定日期"
-primary_sources = "沃里隆，*Le Livre qui dit la vérité*（1974）；*Les extra-terrestres m'ont emmené sur leur planète*（1976）；讯息汇编，尤其是 1997 年 12 月 13 日的讯息；更广的雷尔运动出版记录"
-framework_significance = "文集框架的顶点事件；耶洛因地球计划所指向的时刻；黄金时代的开端"
+rows = [
+    ["type", "预期中耶洛因正式抵达地球；本框架的终极末世事件"],
+    ["designation_origin", "在保存于《智能设计：来自设计者的讯息》中的 1997 年 12 月 13 日「耶洛因的讯息」里被明确命名"],
+    ["preconditions", "(1) 人类真诚希望他们到来；(2) 展现出团结与智慧，以负责任地接受先进知识；(3) 在中立领土上建造大使馆（「第三圣殿」）；(4) 人类军事力量提供安全保证"],
+    ["knowledge_transfer", "约 25,000 年的科学知识，相当于当前人类技术能力与耶洛因之间的差距"],
+    ["embassy_location", "最初提议设在以色列（最好是耶路撒冷一带），约 1990 年至 2015 年间以色列当局七次拒绝了正式的用地请求；2015 年 8 月 6 日，经沃里隆传达的讯息宣布撤回耶洛因对以色列的保护；此后的提议涉及巴勒斯坦权力机构的领土及其他地点"],
+    ["comparative_eschatology", "文集将其与犹太教的弥赛亚、基督教的再临（Parousia）、伊斯兰教的马赫迪与尔撒归来、佛教的弥勒、印度教的迦尔吉、琐罗亚斯德教的索什扬特、道教的李弘以及更广的跨文化末世救主模式作相似性的比较"],
+    ["chronological_placement", "本框架将大归来置于水瓶座时代，以当代（公元 21 世纪初）为过渡阶段；其时间被视为取决于前提条件，而非固定日期"],
+    ["primary_sources", "沃里隆，*Le Livre qui dit la vérité*（1974）；*Les extra-terrestres m'ont emmené sur leur planète*（1976）；讯息汇编，尤其是 1997 年 12 月 13 日的讯息；更广的雷尔运动出版记录"],
+    ["framework_significance", "文集框架的顶点事件；耶洛因地球计划所指向的时刻；黄金时代的开端"],
+]
 +++
 
 **The Great Return** is the Wheel of Heaven framework's name for the anticipated
 official arrival of the [Elohim](../elohim/) on Earth — the event the Raëlian
 source material is oriented toward, and the moment the corpus reads its
-comparative work as pointing to. {% claim(type="framework", id="woh-claim-0015") %}In the source material the return is not
+comparative work as pointing to. {% <claim type="framework" id="woh-claim-0015"> %}In the source material the return is not
 unconditional. Humanity must want it; must show enough unification and wisdom to
 receive advanced knowledge without misusing it; must build the
 [Embassy](../embassy/) — also called the [Third Temple](../third-temple/) — on
 neutral ground in a country with a mild climate; and must guarantee that the
-Elohim's craft will not be met by military force.{% end %} When those conditions are met,
+Elohim's craft will not be met by military force.{% </claim> %} When those conditions are met,
 the source material promises a transfer of roughly 25,000 years of scientific
 knowledge from the Elohim to the humanity they created.
 

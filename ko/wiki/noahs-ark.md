@@ -25,15 +25,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "성경의 선박. 이 체계에서는 쌍둥이자리 시대 대홍수 동안 생명을 보존하기 위해 망명한 루시퍼 파의 지휘 아래 건조된 차폐 비행체로 읽힙니다"
-hebrew_term = "תֵּבָה(tevah, '봉인된 그릇, 상자'). 아기 모세의 바구니(출애굽기 2:3)에 쓰인 것과 같은 드문 단어로, 배를 뜻하는 일반 단어(oniyyah)나 언약궤의 aron과 구별됩니다"
-biblical_location = "창세기 6:14–9:18(주요 서사). 이후 마태복음 24:38, 누가복음 17:27, 히브리서 11:7, 베드로전서 3:20, 베드로후서 2:5에서 언급"
-biblical_dating = "코퍼스 연대기로 쌍둥이자리 시대(기원전 약 6,690년). 전통적 창세기 연대기는 어셔와 칠십인역 틀에서 기원전 약 2,300–3,000년으로 봅니다"
-principal_source = "*진실을 말하는 책*(보릴롱, 1974), '대홍수' 절. *설계자들로부터의 메시지*(2005)에서 통합"
-specifications = "안팎으로 역청(kopher)을 칠한 고페르 나무, 300 × 50 × 30 규빗, 창 하나와 문 하나, 세 층(창세기 6:14–16)"
-ark_reading = "'땅 위로 들어 올려진'(창세기 7:17) 봉인된 차폐 비행체. 역청은 차폐로, 150일(창세기 7:24)은 낙진 붕괴 기간으로, 화물은 동물 쌍이 아니라 유전 표본으로 읽힙니다"
-mesopotamian_counterparts = "아트라하시스와 우트나피슈팀(길가메시 서사시 XI)의 갈대와 역청으로 만든 배, 지우수드라의 배(수메르의 에리두 창세기)"
-distinguished_from = "나무 배라는 주류 해석, 언약궤(히브리어 aron), 젊은 지구론의 문자적 전 지구 홍수 해석, 고대 우주인 계열의 대안 해석(시친, 폰 데니켄)"
+rows = [
+    ["type", "성경의 선박. 이 체계에서는 쌍둥이자리 시대 대홍수 동안 생명을 보존하기 위해 망명한 루시퍼 파의 지휘 아래 건조된 차폐 비행체로 읽힙니다"],
+    ["hebrew_term", "תֵּבָה(tevah, '봉인된 그릇, 상자'). 아기 모세의 바구니(출애굽기 2:3)에 쓰인 것과 같은 드문 단어로, 배를 뜻하는 일반 단어(oniyyah)나 언약궤의 aron과 구별됩니다"],
+    ["biblical_location", "창세기 6:14–9:18(주요 서사). 이후 마태복음 24:38, 누가복음 17:27, 히브리서 11:7, 베드로전서 3:20, 베드로후서 2:5에서 언급"],
+    ["biblical_dating", "코퍼스 연대기로 쌍둥이자리 시대(기원전 약 6,690년). 전통적 창세기 연대기는 어셔와 칠십인역 틀에서 기원전 약 2,300–3,000년으로 봅니다"],
+    ["principal_source", "*진실을 말하는 책*(보릴롱, 1974), '대홍수' 절. *설계자들로부터의 메시지*(2005)에서 통합"],
+    ["specifications", "안팎으로 역청(kopher)을 칠한 고페르 나무, 300 × 50 × 30 규빗, 창 하나와 문 하나, 세 층(창세기 6:14–16)"],
+    ["ark_reading", "'땅 위로 들어 올려진'(창세기 7:17) 봉인된 차폐 비행체. 역청은 차폐로, 150일(창세기 7:24)은 낙진 붕괴 기간으로, 화물은 동물 쌍이 아니라 유전 표본으로 읽힙니다"],
+    ["mesopotamian_counterparts", "아트라하시스와 우트나피슈팀(길가메시 서사시 XI)의 갈대와 역청으로 만든 배, 지우수드라의 배(수메르의 에리두 창세기)"],
+    ["distinguished_from", "나무 배라는 주류 해석, 언약궤(히브리어 aron), 젊은 지구론의 문자적 전 지구 홍수 해석, 고대 우주인 계열의 대안 해석(시친, 폰 데니켄)"],
+]
 +++
 
 **Noah's Ark** (Hebrew תֵּבָה, *tevah*, a "sealed vessel" or "chest") is the
@@ -45,10 +47,10 @@ of creators — that preserved a small human crew and the genetic material of th
 biosphere through the [Great Flood](../great-flood/), read as a deliberate
 strike ordered against the antediluvian [Eden](../eden/) civilisation in the
 [Age of Gemini](../../timeline/age-of-gemini/) (c. 6,690 BCE in the corpus's
-reckoning). {% claim(type="framework", id="woh-claim-0010") %}On this reading the ark is not a feat of carpentry but the
+reckoning). {% <claim type="framework" id="woh-claim-0010"> %}On this reading the ark is not a feat of carpentry but the
 instrument of a technical rescue: its pitch is shielding, its "lifting up above
 the earth" is ascent into orbit, and its cargo is not breeding pairs of animals
-but single living cells from which the living world could be regrown.{% end %}
+but single living cells from which the living world could be regrown.{% </claim> %}
 
 ## The Genesis account
 

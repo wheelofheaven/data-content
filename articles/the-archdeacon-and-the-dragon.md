@@ -74,7 +74,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes keyed by 1-based index to the
-# {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "The tetragrammaton — Greek for 'four letters' — is the Hebrew name written יהוה: *yod–he–waw–he*, YHWH. Biblical Hebrew script recorded no vowels, so the original pronunciation is reconstructed, conventionally as *Yahweh*. Both of the name's *h* letters are the letter *he* (ה), a fact that turns out to carry most of the weight in the audit below." },
@@ -114,14 +114,14 @@ more books followed, one a year, an arc his readers know as the Eden
 Series: *The Scars of Eden* (2021), *Echoes of Eden* (2022), *The Eden
 Conspiracy* (2023), *The Invasion of Eden* (2024), *The Eden Enigma*
 (2025). Along the way he became, with the Italian translator
-{% wiki(slug="biglino-method") %}Mauro Biglino{% end %}, one of the two
+{% <wiki slug="biglino-method"> %}Mauro Biglino{% </wiki> %}, one of the two
 most consequential living voices of the reinterpretive tradition this
-project calls {% wiki(slug="neo-euhemerism") %}neo-euhemerism{% end %} —
+project calls {% <wiki slug="neo-euhemerism"> %}neo-euhemerism{% </wiki> %} —
 the reading of the gods of ancient narrative as cultural memory of real,
 technological visitors.
 
 Forty-six years before the frisbee injury, a French motor-racing
-journalist named Claude Vorilhon — {% wiki(slug="rael") %}Raël{% end %} —
+journalist named Claude Vorilhon — {% <wiki slug="rael"> %}Raël{% </wiki> %} —
 reported that the meaning of those same Genesis verses was explained to
 him directly, over six days, by one of the beings they describe. The book
 he published in 1974, [*The Book Which Tells the
@@ -262,7 +262,7 @@ Mesopotamian stories and becomes their summary:
 His proof-text for the whole program — he calls it "the smoking gun" — is
 the covenant assembly at Shechem, where Joshua sets the choice before the
 tribes: put away the *elohim* your ancestors served beyond the River and
-in Egypt, and serve Yahweh ({% libref(book="joshua", chapter=24, verse=14) %}Joshua 24:14–15{% end %}).
+in Egypt, and serve Yahweh ({% <libref book="joshua" chapter={24} verse={14}> %}Joshua 24:14–15{% </libref> %}).
 Here *elohim* and Yahweh cannot be the same referent; the verse presents
 one Powerful One demanding exclusivity against the others — the very
 beings, Wallis notes, "of Abraham's Sumerian heritage, whose stories are
@@ -274,20 +274,20 @@ hypothesis, in 1974 — *"Elohim in Hebrew is the plural of Eloha"* is among
 its most repeated observations, and its gloss on the word is functional
 rather than etymological: *"Elohim, that means literally «those come from
 the sky»"*
-({% libref(book="the-book-which-tells-the-truth", chapter=3, verse=251) %}TBWTT 3:251{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={251}> %}TBWTT 3:251{% </libref> %}).
 Jean Sendy had built the philological case in French by 1969; Biglino
 rebuilt it from the Hebrew in 2010; the project's own
-{% wiki(slug="list-of-etymological-readings") %}catalog of etymological
-readings{% end %} carries the whole apparatus. What Wallis adds is
+{% <wiki slug="list-of-etymological-readings"> %}catalog of etymological
+readings{% </wiki> %} carries the whole apparatus. What Wallis adds is
 *provenance*: the same reading, reached from inside the seminary, by a man
 trained to resist it, who documents his resistance step by step. The corpus's wiki already registers him in exactly these
 terms — "the principal Anglophone popularizer of the Biglino-adjacent
 approach," who "extends the philological method to the broader Christian
 textual tradition." On the plurality itself, it is worth saying clearly,
 even mainstream scholarship is closer to Wallis than casual readers
-assume: the divine council{{ footnote(id="8") }} — Psalm 82's assembly of
+assume: the divine council{{ <footnote id="8" /> }} — Psalm 82's assembly of
 elohim, Deuteronomy 32:8–9's division of the nations among the sons of
-elohim{{ footnote(id="9") }} — is textbook material. The plurality is in
+elohim{{ <footnote id="9" /> }} — is textbook material. The plurality is in
 the text on any reading. What is in dispute is only what the plural beings
 *were*.
 
@@ -322,10 +322,10 @@ What he has noticed in that list is a sound. Kukulkan, Ququmatz,
 Quetzalcoatl; the Iberian Coca; the Japanese Kuraokami and Ikuchi; the
 Albanian Kucedra; the Georgian Kholkhis; the Egyptian Akhekh — a
 recurrent *k-k* percussion running through the dragon-names of unrelated
-languages from Mesoamerica to Japan. The name YHWH{{ footnote(id="1") }}, with
+languages from Mesoamerica to Japan. The name YHWH{{ <footnote id="1" /> }}, with
 its two near-silent *h*'s, seems worlds away, and this is where Wallis
 reaches for historical phonology. Sounds soften over time; hard plosives
-lenite toward fricatives{{ footnote(id="3") }}; and in the older Semitic
+lenite toward fricatives{{ <footnote id="3" /> }}; and in the older Semitic
 sound-world, he argues, the *h* was no whisper:
 
 > This process of sound softening is called affrication. The same thing
@@ -345,7 +345,7 @@ sound-world, he argues, the *h* was no whisper:
 the starting observation is that YHWH enters the story as a stranger's
 name: Moses, at Midian, does not recognize it, and the being who bears it
 answers the request for identification with a non-answer. Wallis's
-conclusion is that the name is a loan word{{ footnote(id="2") }} — and
+conclusion is that the name is a loan word{{ <footnote id="2" /> }} — and
 then something rarer than a loan word:
 
 > That is exactly how the word Yahweh makes its appearance in the Hebrew
@@ -381,7 +381,7 @@ earlier — now with the Egyptian name set beside the Hebrew one:
 
 From there the identification propagates through the canon of Yahweh
 texts. The seraphim become "flying serpents known for their fire." The
-bronze serpent{{ footnote(id="10") }} Moses raises at Yahweh's command —
+bronze serpent{{ <footnote id="10" /> }} Moses raises at Yahweh's command —
 and which Israel venerates for centuries until Hezekiah smashes it —
 becomes Yahweh's own image, its destruction "a deliberate and radical
 rebranding of YHWH himself." The smoke from Yahweh's *ap* — nostrils,
@@ -406,7 +406,7 @@ own coinage, resting on no cited authority.
 As historical phonology, the derivation does not survive inspection, and
 the decisive problem is one letter. Proto-Semitic really did have a velar
 fricative — the German *ach* sound Wallis invokes — alongside a pharyngeal
-and a plain glottal *h*.{{ footnote(id="4") }} But Hebrew sorted those
+and a plain glottal *h*.{{ <footnote id="4" /> }} But Hebrew sorted those
 three sounds into two letters, and it kept the bookkeeping: the velar and
 the pharyngeal merged into *ḥet* (ח); the glottal *h* stayed *he* (ה). The
 name יהוה is spelled with *he*, twice. A Hebrew name whose ancestral form
@@ -421,13 +421,13 @@ spellings, cognates in related languages — and none is offered. The
 comparanda have their own troubles: the *k-k* dragon list mixes languages
 with no genetic relationship (Mayan, Japanese, Albanian, Georgian), where
 resemblance between short names is the statistical default rather than a
-signal; and Akhekh himself{{ footnote(id="7") }} is a walk-on in the
+signal; and Akhekh himself{{ <footnote id="7" /> }} is a walk-on in the
 Egyptological record — a fabulous winged desert creature associated with
 Set in Budge's Victorian compilations, "dragon" by generous gloss, never a
 national god of Egypt, and never named in the Hebrew Bible. Mainstream
 scholarship, for its part, has a working derivation of YHWH from the verb
-"to be"{{ footnote(id="5") }} and a trail of hard evidence — the Shasu of
-YHW in fourteenth-century-BCE Egyptian lists{{ footnote(id="6") }} —
+"to be"{{ <footnote id="5" /> }} and a trail of hard evidence — the Shasu of
+YHW in fourteenth-century-BCE Egyptian lists{{ <footnote id="6" /> }} —
 pointing toward exactly the region, Midian, where Wallis's own retelling
 stages the name's first appearance. It is a genuine curiosity of *The Eden
 Conspiracy* that he stands at the door of the Midianite hypothesis,
@@ -457,9 +457,9 @@ rather than in kind.* That claim has legs entirely independent of Akhekh:
 Set the Akhekh name aside and every other item on that list is solid: the
 king of Israel really does send to Baal-zebub of Ekron for a prognosis and
 is rebuked for bypassing the local authority
-({% libref(book="2-kings", chapter=1, verse=3) %}2 Kings 1{% end %});
+({% <libref book="2-kings" chapter={1} verse={3}> %}2 Kings 1{% </libref> %});
 Daniel's messenger really is delayed by "the prince of Persia"
-({% libref(book="daniel", chapter=10, verse=13) %}Daniel 10:13{% end %});
+({% <libref book="daniel" chapter={10} verse={13}> %}Daniel 10:13{% </libref> %});
 Deuteronomy 32 really does parcel the nations out among the sons of
 elohim, with Jacob as Yahweh's allotment. Wallis's dragon is a vivid
 wrapper around a sober observation that the divine-council scholarship
@@ -481,7 +481,7 @@ are specific.
 mineral deposits, its human occupants under instruction. The canon reads
 the same enclosure as the Israel team's laboratory and habitation site —
 one of the most brilliant, if not the most brilliant, of the creator teams
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=28) %}TBWTT 2:28{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={28}> %}TBWTT 2:28{% </libref> %}).
 Both readings take Genesis 2's mineral survey as an operational detail
 that theology never had a use for.
 
@@ -491,11 +491,11 @@ knowledge is a management decision by makers who wanted their workforce
 smart as to pose a threat." The canon's version is a specific order with a
 specific scope:
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=30) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={30}> %}
 Which means: you may learn everything you want, read all the books we have
 here at your disposal, but do not touch the scientific books or you will
 die.
-{% end %}
+{% </library> %}
 
 **The Serpent as dissenting makers.** This is the deepest of the
 convergences. Wallis reads the Genesis 3 serpent as an elohim figure —
@@ -504,20 +504,20 @@ against Enlil, a member of the making team who broke rank to upgrade the
 humans and was exiled to Earth for it. The canon's account, delivered as
 narrative rather than inference:
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=35) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={35}> %}
 Among all the scientists of this team, a few who deeply loved their little
 men, their "creatures," wanted to give these children a complete education
 and make them scientists like themselves. They told these young people,
 who were almost adults, that they could pursue scientific studies and
 would be as strong as their creators.
-{% end %}
+{% </library> %}
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=39) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={39}> %}
 The "serpent"—that small group of creators who had wanted to teach Adam
 and Eve the truth—was condemned by the government of the original planet
 to live on Earth in exile, while the other creators had to stop their
 experiments and leave the Earth.
-{% end %}
+{% </library> %}
 
 In *The Invasion of Eden*, Wallis reaches for a Chinese story to make the
 same shape visible — the four dragons who saw that "the emperor in his
@@ -528,8 +528,8 @@ point, including "a draconian agent breaking rank to improve conditions
 for the human beings" and "the banishment of the draconian helper of
 humanity to exile on Earth." Readers of this project will recognize that
 arc precisely: it is the career of the
-{% wiki(slug="lucifer") %}Lucifer{% end %} faction — the
-{% wiki(slug="serpent") %}Serpent{% end %} of Genesis 3 — as the corpus
+{% <wiki slug="lucifer"> %}Lucifer{% </wiki> %} faction — the
+{% <wiki slug="serpent"> %}Serpent{% </wiki> %} of Genesis 3 — as the corpus
 has articulated it for fifty years.
 
 **The Flood as council decision, with a dissenting benefactor.** Wallis:
@@ -537,22 +537,22 @@ has articulated it for fifty years.
 dissenting faction warns Noah — the Atrahasis template, where Enki tips
 off the flood hero against Enlil's decree. The canon:
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=58) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={58}> %}
 So they decided, from their distant planet, to destroy all life on Earth
 by sending nuclear missiles. But the exiles, forewarned of the matter, had
 asked Noah to build a rocket that was to orbit the Earth during the
 cataclysm, containing a couple of each species to be safeguarded.
-{% end %}
+{% </library> %}
 
 **Babel as the destruction of a spacefaring civilization.** Wallis reads
 *bab-el* as "gateway for the Powerful Ones," cross-references the Enuma
 Elish's three hundred observers stationed "in the heavens," and calls the
 episode "the obliteration of a technological, spacefaring civilization by
 an extraterrestrial force." The canon reads the
-{% wiki(slug="tower-of-babel") %}Babel{% end %} event as the scattering of
+{% <wiki slug="tower-of-babel"> %}Babel{% </wiki> %} event as the scattering of
 the people of Israel after they undertook, with the exiled creators' help,
 "to launch into the conquest of space"
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=72) %}TBWTT 2:72{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={72}> %}TBWTT 2:72{% </libref> %}).
 
 **The council of factions.** Wallis's later books assemble the Bible's
 *El-Ba'adat* — his rendering, "the Council of Power" — and read the
@@ -567,13 +567,13 @@ politics inside it:
 >
 > — *The Invasion of Eden*, ch. 9
 
-The canon's {% wiki(slug="council-of-the-eternals") %}Council of the
-Eternals{% end %} carries the same internal politics, with named
-positions: the {% wiki(slug="satan") %}Satan{% end %} faction, "opposed to
+The canon's {% <wiki slug="council-of-the-eternals"> %}Council of the
+Eternals{% </wiki> %} carries the same internal politics, with named
+positions: the {% <wiki slug="satan"> %}Satan{% </wiki> %} faction, "opposed to
 the creation of other intelligent beings on a planet as close as Earth"
-({% libref(book="the-book-which-tells-the-truth", chapter=3, verse=251) %}TBWTT 3:251{% end %});
+({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={251}> %}TBWTT 3:251{% </libref> %});
 the Lucifer faction, wanting the humans educated as peers; and
-{% wiki(slug="yahweh") %}Yahweh{% end %} presiding between them. It is
+{% <wiki slug="yahweh"> %}Yahweh{% </wiki> %} presiding between them. It is
 worth recording that the corpus's own Satan entry already credits *The
 Eden Conspiracy* with "substantial Satan–Lucifer disentanglement content":
 Wallis, like the canon and like the academic historians of the devil,
@@ -589,7 +589,7 @@ the full spectrum of Hebrew ancestral memory," while insisting the editors
 holds the structurally identical claim about a later institution: that the
 Church's translation regime replaced the plural Elohim with "a single
 incomprehensible God" — the position set out in the
-{% wiki(slug="plurality-of-gods") %}plurality of gods{% end %} entry. Two
+{% <wiki slug="plurality-of-gods"> %}plurality of gods{% </wiki> %} entry. Two
 edits, two eras, one mechanism: a plurality collapsed into a singular, and
 the operational content of the stories rendered invisible in the very act
 of translation. Wallis's summary sentence would serve either case: "these
@@ -608,25 +608,25 @@ fiery nostrils, tribute in gold and cattle — "CH-CH the Dragon." The canon
 distributes the same reptilian dossier across a wholly different map. Its
 Yahweh is emphatically not a monster; he is a man — *"We are men like you,
 and we live on a planet quite similar to Earth"*
-({% libref(book="the-book-which-tells-the-truth", chapter=1, verse=53) %}TBWTT 1:53{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={53}> %}TBWTT 1:53{% </libref> %})
 — the twenty-five-thousand-year-old president of the Council
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=56) %}TBWTT 7:56{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={56}> %}TBWTT 7:56{% </libref> %}).
 Actual dragons exist in the canon, but as *creations*: the extravagant
 output of rival engineering teams during the seeding of Earth —
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=22) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={22}> %}
 But other teams of scientists created appalling animals, monsters that
 proved that those who had not wanted them to carry out their experiments
 on their planet had been right. Dragons, or what you have named Dinosaurs
 or Brontosaurs, and so on.
-{% end %}
+{% </library> %}
 
-— while {% claim(type="framework", id="woh-claim-0022") %}the Bible's *figurative* serpent-and-dragon language attaches, in
-the canon's reading, to the exiled Lucifer faction.{% end %} The corpus's
-{% wiki(slug="dragons") %}dragons{% end %} and
-{% wiki(slug="serpent") %}serpent{% end %} entries sort the world's
+— while {% <claim type="framework" id="woh-claim-0022"> %}the Bible's *figurative* serpent-and-dragon language attaches, in
+the canon's reading, to the exiled Lucifer faction.{% </claim> %} The corpus's
+{% <wiki slug="dragons"> %}dragons{% </wiki> %} and
+{% <wiki slug="serpent"> %}serpent{% </wiki> %} entries sort the world's
 serpent-lore into two clusters — chaos-serpents (Tiamat, Apophis,
-{% wiki(slug="leviathan") %}Leviathan{% end %}) preserving memory of
+{% <wiki slug="leviathan"> %}Leviathan{% </wiki> %}) preserving memory of
 pre-creation conditions and oceanic catastrophe, and wisdom-serpents
 (Quetzalcoatl, the Nagas, the caduceus) preserving memory of the exiled
 faction's teaching role. If Akhekh belongs anywhere in that taxonomy, a
@@ -641,14 +641,14 @@ For the canon, the verse is a communiqué from the other side of a war: the
 exiled serpent-faction hid in bases beneath the oceans, and the government
 that exiled them promised to finish the job —
 
-{% library(book="the-book-which-tells-the-truth", chapter=3, verse=271) %}
+{% <library book="the-book-which-tells-the-truth" chapter={3} verse={271}> %}
 In order not to be disturbed by men, the creators had bases on the high
 mountains, where traces of high civilizations are now found (Himalaya,
 Peru, etc.) and also at the bottom of the seas. Progressively the
 high-mountain bases were abandoned to give place to submarine bases, less
 accessible to men. The creators banished at the beginning hid under the
 oceans.
-{% end %}
+{% </library> %}
 
 Both frames read the dragon-language as referring to real actors of the
 makers' civilization. They disagree about which actor — and the
@@ -656,20 +656,20 @@ disagreement is almost perfectly symmetrical. There is a further twist
 worth preserving: in *Echoes of Eden*, Wallis's serpent-figures are the
 *downgraders* of humanity — Ququmatz dimming the first people's sight —
 while the benefactor-teachers arrive dressed as fish, the
-apkallū{{ footnote(id="11") }} of Mesopotamian memory. In the canon the
+apkallū{{ <footnote id="11" /> }} of Mesopotamian memory. In the canon the
 serpent faction *are* the teachers. The same comparative dossier, sorted
 under opposite signs: on the theomachy's battlefield, so to speak, Wallis
 and the canon have picked different sides of the same remembered war —
 the conflict the corpus treats under
-{% wiki(slug="theomachy") %}Theomachy{% end %}.
+{% <wiki slug="theomachy"> %}Theomachy{% </wiki> %}.
 
 **What Jesus came to do.** For Wallis, the Gospels stage a repudiation:
 "Jesus never used the name Yahweh as a name for God. It's that simple.
-End of story." His Jesus is Marcion's{{ footnote(id="12") }} vindication —
+End of story." His Jesus is Marcion's{{ <footnote id="12" /> }} vindication —
 the revealer of a Father who is not, and never was, the being of the
 wilderness narratives. The canon reads the same figure as continuity:
 Jesus is Yahweh's son by a human mother, tested by the sceptical Satan
-({% libref(book="the-book-which-tells-the-truth", chapter=4, verse=20) %}TBWTT 4:20{% end %}),
+({% <libref book="the-book-which-tells-the-truth" chapter={4} verse={20}> %}TBWTT 4:20{% </libref> %}),
 and sent to prepare humanity for the creators' return. Where Wallis cuts
 the Bible in two, the canon reads one long program under one management.
 No amount of goodwill shrinks this difference; it is the deepest fork in
@@ -698,11 +698,11 @@ proof-texts and report the ratio as roughly two-thirds benevolent, and to
 warn that "it is not that we humans are the goodies and the ETs are the
 baddies." The canon's emotional register is different in kind. Its
 creation is an act of art and science by teams who "deeply loved their
-little men"; its {% wiki(slug="great-flood") %}Flood{% end %} is [a reset,
+little men"; its {% <wiki slug="great-flood"> %}Flood{% </wiki> %} is [a reset,
 not a punishment](/articles/the-flood-was-a-reset-not-a-punishment/); its
 ending is not an occupation to be resisted but a
-{% wiki(slug="great-return") %}return{% end %} to be welcomed, with an
-{% wiki(slug="embassy") %}embassy{% end %} to be built for it. Wallis
+{% <wiki slug="great-return"> %}return{% </wiki> %} to be welcomed, with an
+{% <wiki slug="embassy"> %}embassy{% </wiki> %} to be built for it. Wallis
 scans the sky with a lawyer's caution about treaties made in humanity's
 name; the canon sets a table.
 
@@ -717,9 +717,9 @@ argument can be checked; that is exactly why this project labels them
 `inferred`. The two epistemologies meet in the strange middle ground where
 a working archdeacon's textual archaeology and a contactee's debriefing
 converge on the same enclosure, the same dissenting scientists, the same
-council votes. {% claim(type="inferred", id="woh-claim-0042") %}The convergence does not prove either frame. It does
+council votes. {% <claim type="inferred" id="woh-claim-0042"> %}The convergence does not prove either frame. It does
 establish that the *text* — read with the plural restored — keeps
-generating this story, in whoever does the restoring.{% end %}
+generating this story, in whoever does the restoring.{% </claim> %}
 
 ## What the kinship is worth
 
@@ -771,15 +771,15 @@ build an embassy. Two doors carved for the same return.
 
 ## Further reading
 
-- The {% wiki(slug="serpent") %}Serpent{% end %},
-  {% wiki(slug="lucifer") %}Lucifer{% end %},
-  {% wiki(slug="satan") %}Satan{% end %}, and
-  {% wiki(slug="yahweh") %}Yahweh{% end %} entries, for the four-figure
+- The {% <wiki slug="serpent"> %}Serpent{% </wiki> %},
+  {% <wiki slug="lucifer"> %}Lucifer{% </wiki> %},
+  {% <wiki slug="satan"> %}Satan{% </wiki> %}, and
+  {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %} entries, for the four-figure
   political taxonomy this article compares against Wallis's cast.
-- The {% wiki(slug="theomachy") %}Theomachy{% end %} entry, for the war
+- The {% <wiki slug="theomachy"> %}Theomachy{% </wiki> %} entry, for the war
   whose dragon-verses both readings claim.
-- The {% wiki(slug="biglino-method") %}Biglino method{% end %} and
-  {% wiki(slug="neo-euhemerism") %}neo-euhemerism{% end %} entries, for
+- The {% <wiki slug="biglino-method"> %}Biglino method{% </wiki> %} and
+  {% <wiki slug="neo-euhemerism"> %}neo-euhemerism{% </wiki> %} entries, for
   the tradition Wallis extends into the Anglophone world.
 - [*The Book Which Tells the
   Truth*](/library/the-book-which-tells-the-truth/), chapters 2 and 3, for

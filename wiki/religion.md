@@ -28,15 +28,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Foundational concept; the framework's definition of religion as the cultivated bond between humanity and its creators, the Elohim"
-etymology = "Latin *religio* ('religious obligation, scrupulous observance, sanctity'), most plausibly from *religare* ('to bind, to tie, to link'); Cicero in *De Natura Deorum* offered the rival derivation from *relegere* ('to re-read, to consider carefully'). The framework works from the *religare* etymology"
-framework_definition = "The cultivated bond between humanity and the Elohim — the civilization that produced terrestrial life through deliberate scientific work — maintained across generations through ritual, instruction, textual preservation, and the orientation of sacred architecture"
-distinguished_from = "Academic religious-studies definitions (Tylor, Durkheim, Eliade, Geertz, Smart, Asad — cultural-symbolic-experiential framings); the Marx/Lenin 'opium of the people' critique; the New Atheist cognitive-error framing; the perennialist transcendent-unity framing; supernatural-theistic divine-revelation framings"
-principal_source_articulation = "Vorilhon: 'Religion from the Latin religio means \"that which links\" or \"the tie\", which unites the creators to their creation' (*Let Us Welcome the Extra-Terrestrials*, 1979); Sendy: 'l'étymologie définit parfaitement l'objet initial des religions : maintenir le lien entre les cieux et la Terre' (*L'ère du Verseau*, 1970)"
-raelian_movement_self_positioning = "An 'atheist religion' — religion in the *religare* sense (a cultivated bond between creators and created), atheist in denying supernatural divinity, since the Elohim are biological beings rather than gods"
-cross_cultural_pattern = "Priesthood-architecture-ritual complexes functioning as link-keeping institutions across major civilizations: Mesopotamian, Egyptian, Vedic, Greco-Roman, Chinese, Mesoamerican, and the shamanic traditions"
-status_in_framework = "Foundational concept; the framework's definition of what religion is, underpinning its treatment of revelation, prophecy, sacred text, ritual, and sacred architecture across the corpus"
-principal_corpus_treatment = "*Let Us Welcome the Extra-Terrestrials* (Vorilhon, 1979) — the principal source articulation; *L'ère du Verseau* (Sendy, 1970), especially the *La Religion* section — the pre-Raëlian articulation; *timeline.epub* — later corpus development, with Noah's pre-flood community as the first religious community"
+rows = [
+    ["type", "Foundational concept; the framework's definition of religion as the cultivated bond between humanity and its creators, the Elohim"],
+    ["etymology", "Latin *religio* ('religious obligation, scrupulous observance, sanctity'), most plausibly from *religare* ('to bind, to tie, to link'); Cicero in *De Natura Deorum* offered the rival derivation from *relegere* ('to re-read, to consider carefully'). The framework works from the *religare* etymology"],
+    ["framework_definition", "The cultivated bond between humanity and the Elohim — the civilization that produced terrestrial life through deliberate scientific work — maintained across generations through ritual, instruction, textual preservation, and the orientation of sacred architecture"],
+    ["distinguished_from", "Academic religious-studies definitions (Tylor, Durkheim, Eliade, Geertz, Smart, Asad — cultural-symbolic-experiential framings); the Marx/Lenin 'opium of the people' critique; the New Atheist cognitive-error framing; the perennialist transcendent-unity framing; supernatural-theistic divine-revelation framings"],
+    ["principal_source_articulation", "Vorilhon: 'Religion from the Latin religio means \"that which links\" or \"the tie\", which unites the creators to their creation' (*Let Us Welcome the Extra-Terrestrials*, 1979); Sendy: 'l'étymologie définit parfaitement l'objet initial des religions : maintenir le lien entre les cieux et la Terre' (*L'ère du Verseau*, 1970)"],
+    ["raelian_movement_self_positioning", "An 'atheist religion' — religion in the *religare* sense (a cultivated bond between creators and created), atheist in denying supernatural divinity, since the Elohim are biological beings rather than gods"],
+    ["cross_cultural_pattern", "Priesthood-architecture-ritual complexes functioning as link-keeping institutions across major civilizations: Mesopotamian, Egyptian, Vedic, Greco-Roman, Chinese, Mesoamerican, and the shamanic traditions"],
+    ["status_in_framework", "Foundational concept; the framework's definition of what religion is, underpinning its treatment of revelation, prophecy, sacred text, ritual, and sacred architecture across the corpus"],
+    ["principal_corpus_treatment", "*Let Us Welcome the Extra-Terrestrials* (Vorilhon, 1979) — the principal source articulation; *L'ère du Verseau* (Sendy, 1970), especially the *La Religion* section — the pre-Raëlian articulation; *timeline.epub* — later corpus development, with Noah's pre-flood community as the first religious community"],
+]
 +++
 
 **Religion** (Latin *religio*, most plausibly from *religare*, "to bind, to tie,
@@ -129,11 +131,11 @@ the traditions are *about*. The academic definitions describe how religion
 operates; the framework's claim concerns what, on its reading, religion originally
 cultivated a link to.
 
-**Religion as an "atheist religion."** {% claim(type="direct", id="woh-claim-0027") %}The clearest modern statement of the
+**Religion as an "atheist religion."** {% <claim type="direct" id="woh-claim-0027"> %}The clearest modern statement of the
 framework's position is the [Raëlian](../raelism/) self-description as an "atheist
 religion" — religion in the *religare* sense of a cultivated bond between creators
 and created, atheist in the sense of denying any supernatural divinity, since the
-Elohim are biological beings rather than gods{% end %}:
+Elohim are biological beings rather than gods{% </claim> %}:
 
 > *"the Raelian Movement is a religion; it ties the creators of Humanity with
 > their creation, even if it is in fact an atheist religion, in the sense that it

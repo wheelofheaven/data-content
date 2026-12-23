@@ -25,15 +25,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "聖書の船。この枠組みでは、双子座の時代の洪水を越えて生命を保存するために、追放されたルシファーの派閥の指揮の下で建造された遮蔽された乗り物として読まれる"
-hebrew_term = "תֵּבָה(tevah、「封じられた容器、箱」)。幼子モーセの籠(出エジプト記2:3)にも用いられる同じ稀な語であり、船を表す通常の語(oniyyah)とも、契約の箱の aron とも区別される"
-biblical_location = "創世記6:14〜9:18(主要な物語)。後の言及はマタイによる福音書24:38、ルカによる福音書17:27、ヘブライ人への手紙11:7、ペトロの手紙一3:20、ペトロの手紙二2:5"
-biblical_dating = "コーパスの年代学では双子座の時代(紀元前6,690年頃)。伝統的な創世記の年代学では、アッシャーと七十人訳の枠組みにおいて紀元前2,300–3,000年頃とされる"
-principal_source = "『真実を告げる書』(ヴォリロン、1974年)、「大洪水」の節。『設計者からのメッセージ』(2005年)に統合"
-specifications = "ゴフェルの木で造られ、内側と外側を瀝青(kopher)で塗り固められている。300×50×30キュビト。窓が一つ、戸が一つ。三層(創世記6:14〜16)"
-ark_reading = "「地の上に持ち上げられた」(創世記7:17)、封じられ、遮蔽された乗り物。瀝青は遮蔽として、150日(創世記7:24)は放射性降下物の減衰の期間として、積荷は動物のつがいではなく遺伝的試料として読まれる"
-mesopotamian_counterparts = "アトラ・ハシースとウトナピシュティム(ギルガメシュ第11書板)の、葦と瀝青の船。ジウスドラの船(シュメールの『エリドゥ創世記』)"
-distinguished_from = "主流の木造船という読解。契約の箱(ヘブライ語 aron)。若い地球説による字義的な全地球洪水の読解。古代宇宙飛行士説の別解釈(シッチン、フォン・デニケン)"
+rows = [
+    ["type", "聖書の船。この枠組みでは、双子座の時代の洪水を越えて生命を保存するために、追放されたルシファーの派閥の指揮の下で建造された遮蔽された乗り物として読まれる"],
+    ["hebrew_term", "תֵּבָה(tevah、「封じられた容器、箱」)。幼子モーセの籠(出エジプト記2:3)にも用いられる同じ稀な語であり、船を表す通常の語(oniyyah)とも、契約の箱の aron とも区別される"],
+    ["biblical_location", "創世記6:14〜9:18(主要な物語)。後の言及はマタイによる福音書24:38、ルカによる福音書17:27、ヘブライ人への手紙11:7、ペトロの手紙一3:20、ペトロの手紙二2:5"],
+    ["biblical_dating", "コーパスの年代学では双子座の時代(紀元前6,690年頃)。伝統的な創世記の年代学では、アッシャーと七十人訳の枠組みにおいて紀元前2,300–3,000年頃とされる"],
+    ["principal_source", "『真実を告げる書』(ヴォリロン、1974年)、「大洪水」の節。『設計者からのメッセージ』(2005年)に統合"],
+    ["specifications", "ゴフェルの木で造られ、内側と外側を瀝青(kopher)で塗り固められている。300×50×30キュビト。窓が一つ、戸が一つ。三層(創世記6:14〜16)"],
+    ["ark_reading", "「地の上に持ち上げられた」(創世記7:17)、封じられ、遮蔽された乗り物。瀝青は遮蔽として、150日(創世記7:24)は放射性降下物の減衰の期間として、積荷は動物のつがいではなく遺伝的試料として読まれる"],
+    ["mesopotamian_counterparts", "アトラ・ハシースとウトナピシュティム(ギルガメシュ第11書板)の、葦と瀝青の船。ジウスドラの船(シュメールの『エリドゥ創世記』)"],
+    ["distinguished_from", "主流の木造船という読解。契約の箱(ヘブライ語 aron)。若い地球説による字義的な全地球洪水の読解。古代宇宙飛行士説の別解釈(シッチン、フォン・デニケン)"],
+]
 +++
 
 **Noah's Ark** (Hebrew תֵּבָה, *tevah*, a "sealed vessel" or "chest") is the
@@ -45,10 +47,10 @@ of creators — that preserved a small human crew and the genetic material of th
 biosphere through the [Great Flood](../great-flood/), read as a deliberate
 strike ordered against the antediluvian [Eden](../eden/) civilisation in the
 [Age of Gemini](../../timeline/age-of-gemini/) (c. 6,690 BCE in the corpus's
-reckoning). {% claim(type="framework", id="woh-claim-0010") %}On this reading the ark is not a feat of carpentry but the
+reckoning). {% <claim type="framework" id="woh-claim-0010"> %}On this reading the ark is not a feat of carpentry but the
 instrument of a technical rescue: its pitch is shielding, its "lifting up above
 the earth" is ascent into orbit, and its cargo is not breeding pairs of animals
-but single living cells from which the living world could be regrown.{% end %}
+but single living cells from which the living world could be regrown.{% </claim> %}
 
 ## The Genesis account
 

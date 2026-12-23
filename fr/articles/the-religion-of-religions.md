@@ -71,7 +71,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes keyed by 1-based index to the
-# {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "*Emic* et *etic* sont les termes de l'anthropologie pour les deux points de vue sur une culture : la description émique travaille avec les catégories que les initiés utilisent eux-mêmes ; la description étique travaille avec les catégories comparatives de l'observateur. Un raëlien qui dit « nous sommes une religion athée » est émique ; un chercheur qui classe le mouvement parmi les « religions ovni » est étique. Chryssides fait la distinction explicitement lorsqu'il défend l'étiquette étique contre l'objection du mouvement." },
@@ -96,11 +96,11 @@ verte d'une seule pièce était sorti d'un appareil posé au sol, l'avait
 appelé par son nom et lui avait demandé de revenir le lendemain matin —
 avec une Bible. Six jours durant, selon son récit, le visiteur parcourut
 cette Bible avec lui, verset par verset, corrigeant les erreurs de
-traduction de trente siècles. {% claim(type="direct", id="woh-claim-0020") %}Le livre que Claude Vorilhon publia d'après
+traduction de trente siècles. {% <claim type="direct" id="woh-claim-0020"> %}Le livre que Claude Vorilhon publia d'après
 ses notes l'année suivante, [*Le Livre qui dit la
 vérité*](/library/the-book-which-tells-the-truth/), devint l'écriture
-fondatrice du mouvement que ce projet prend pour canon ;{% end %} l'homme lui-même
-devint {% wiki(slug="rael") %}Raël{% end %} ; et la question que cet
+fondatrice du mouvement que ce projet prend pour canon ;{% </claim> %} l'homme lui-même
+devint {% <wiki slug="rael"> %}Raël{% </wiki> %} ; et la question que cet
 Explicatif reprend est celle qui a discrètement mis en échec toute
 institution ayant tenté d'y répondre : *quel genre de chose est la
 religion qui en a résulté ?*
@@ -109,7 +109,7 @@ Le dossier institutionnel est franchement comique dans son désaccord. En
 1995, une commission d'enquête parlementaire française classa le Mouvement
 raëlien parmi les *sectes* qui « présentent des dangers pour l'individu…
 et aussi des dangers pour la collectivité » — formulation que la Cour
-européenne des droits de l'homme citerait plus tard, sans broncher.{{ footnote(id="3") }}
+européenne des droits de l'homme citerait plus tard, sans broncher.{{ <footnote id="3" /> }}
 Les autorités fiscales du Canada lui refusèrent la reconnaissance comme
 religion au motif déclaré que « les Élohim ne sont pas des dieux… ils ne
 correspondent pas à la jurisprudence » — une agence du revenu statuant sur
@@ -120,7 +120,7 @@ noire. Quatre juridictions, quatre verdicts : menace, non-religion,
 religion, Église.
 
 Les chercheurs ont fait mieux, mais ils l'ont fait par multiplication.
-Le {% wiki(slug="raelism") %}Raëlisme{% end %} est, dans la littérature
+Le {% <wiki slug="raelism"> %}Raëlisme{% </wiki> %} est, dans la littérature
 publiée, une « religion ovni » (Christopher Partridge, Benjamin Zeller),
 une « religion athée » (George Chryssides, Massimo Introvigne, et le
 mouvement lui-même), « la plus intégralement séculière de toutes les
@@ -143,7 +143,7 @@ préservées.
 
 Une dernière chose a sa place dans l'ouverture, car le lecteur mérite de
 connaître la position adoptée. Ce projet lit le matériau raëlien comme son
-canon ; ses affirmations sur les {% wiki(slug="elohim") %}Élohim{% end %}
+canon ; ses affirmations sur les {% <wiki slug="elohim"> %}Élohim{% </wiki> %}
 sont des affirmations de cadre, explicites dans ce matériau et non avalisées
 par l'érudition dominante. La catégorisation défendue ici est cependant une
 affirmation *inférée* sur l'institution humaine et ses textes — le genre
@@ -168,7 +168,7 @@ lorsqu'ils découvrirent que je n'étais pas baptisé, courant sur la pelouse
 dans leurs longues soutanes noires ! » raconta-t-il à Palmer vingt ans plus
 tard — et fut ensuite exclu du sacrement. La biographie, autrement dit,
 s'ouvre sur la ligne de faille exacte de la religion française du vingtième
-siècle : un enfant de la *laïcité*{{ footnote(id="2") }} passé par la
+siècle : un enfant de la *laïcité*{{ <footnote id="2" /> }} passé par la
 machine catholique, et rejeté à ses marges.
 
 À quinze ans, il fugua à Paris avec une guitare ; à dix-neuf, découvert par
@@ -189,9 +189,9 @@ Interrogé, dans le premier livre, sur les raisons pour lesquelles c'était
 lui, entre tous, qui avait été choisi, l'être donne une réponse qui est
 pratiquement une sociologie du choix :
 
-{% library(book="the-book-which-tells-the-truth", chapter=1, verse=46) %}
+{% <library book="the-book-which-tells-the-truth" chapter={1} verse={46}> %}
 Pour beaucoup de raisons. D'abord, il nous fallait quelqu'un qui soit dans un pays où les idées nouvelles sont bien reçues et où il est possible de les exprimer. La France est le pays où la démocratie est née et son image sur la Terre entière est celle du pays de la liberté. Ensuite, il fallait quelqu'un qui soit intelligent et ouvert à tout. Enfin et surtout, il nous fallait quelqu'un qui soit libre-penseur sans être antireligieux. Étant de père juif et de mère catholique, il se trouve que vous étiez le trait d'union idéal entre deux peuples très importants dans l'histoire du monde. D'autre part, votre activité ne vous prédisposant en rien à des révélations incroyables pour la plupart rendront vos dires plus crédibles. N'étant pas un scientifique, vous ne compliquerez pas la chose et l'expliquerez simplement. N'étant pas un littéraire, vous ne ferez pas de phrases compliquées et difficiles à lire du plus grande nombre.
-{% end %}
+{% </library> %}
 
 Une écriture qui fait du manque de qualifications de son messager la
 qualification fait quelque chose de précis, et Palmer le saisit dans son
@@ -201,9 +201,9 @@ au-dessus de la moyenne. » Le prophète éthique de Weber n'a jamais été
 tenu d'être impressionnant ; il était tenu d'être *envoyé*.
 
 Ce qu'un historien peut ajouter, c'est le milieu. En décembre 1973, la
-lecture de la Genèse par les {% wiki(slug="ancient-astronaut-hypothesis") %}anciens astronautes{% end %} était, en France, presque
-une lecture de poche courante — *La Lune, clé de la Bible* (1968) de {% wiki(slug="jean-sendy") %}Jean
-Sendy{% end %} avait déjà soutenu que les {% wiki(slug="elohim") %}Élohim{% end %}
+lecture de la Genèse par les {% <wiki slug="ancient-astronaut-hypothesis"> %}anciens astronautes{% </wiki> %} était, en France, presque
+une lecture de poche courante — *La Lune, clé de la Bible* (1968) de {% <wiki slug="jean-sendy"> %}Jean
+Sendy{% </wiki> %} avait déjà soutenu que les {% <wiki slug="elohim"> %}Élohim{% </wiki> %}
 étaient des « anges physiques » et la Genèse le journal de bord d'une
 colonisation, et l'ensemble du programme de Sendy fait l'objet de [son
 propre Explicatif dans cette
@@ -238,12 +238,12 @@ sorte de génie religieux. »
 Le fait le plus systématiquement sous-rapporté à propos du Raëlisme —
 sous-rapporté dans la couverture de presse, s'entend ; l'érudition des deux
 dernières décennies y a convergé — est ce en quoi consiste réellement la
-révélation fondatrice : un *séminaire sur la {% wiki(slug="hebrew-bible") %}Bible hébraïque{% end %} et les
+révélation fondatrice : un *séminaire sur la {% <wiki slug="hebrew-bible"> %}Bible hébraïque{% </wiki> %} et les
 Évangiles*, mené le texte ouvert sur les genoux du témoin, et seulement
 accessoirement le récit d'un atterrissage. La première demande de l'être est
 que Vorilhon revienne avec une Bible ; les six jours parcourent la Genèse, le
 Déluge, Babel, Sodome, la théophanie du Sinaï, les roues d'Ézéchiel, la
-carrière de {% wiki(slug="jesus") %}Jésus{% end %} lue comme un programme de communication planifié. La règle
+carrière de {% <wiki slug="jesus"> %}Jésus{% </wiki> %} lue comme un programme de communication planifié. La règle
 herméneutique est énoncée à l'intérieur du texte : la Bible est fiable
 partout où elle est étrange, parce que l'étrangeté est le résidu d'une
 technologie décrite par des témoins de l'âge du bronze, et la tâche consiste
@@ -263,21 +263,21 @@ Le canon affirme explicitement que son cadre s'étend au-delà de la Bible —
 et la phrase où il le dit, tirée du cinquième chapitre du livre de 1973, est
 la graine de tout ce que cet article fera dans sa seconde moitié :
 
-{% library(book="the-book-which-tells-the-truth", chapter=5, verse=54) %}
+{% <library book="the-book-which-tells-the-truth" chapter={5} verse={54}> %}
 La Kabbale est le livre le plus proche de la vérité mais presque tous les livres religieux font allusion à nous plus ou moins clairement, surtout dans les pays où les créateurs avaient des bases : dans la cordillère des Andes, dans l'Himalaya, en Grèce où la Mythologie contient aussi de grands témoignages, la religion Bouddhiste, Islamique, les Mormons, il faudrait des pages pour citer toutes les religions et sectes qui témoignent d'une façon plus ou moins obscure de notre œuvre.
-{% end %}
+{% </library> %}
 
-{% claim(type="direct", id="woh-claim-0027") %}Le bouddhisme, l'islam et les saints des derniers jours, nommés dans un livre
+{% <claim type="direct" id="woh-claim-0027"> %}Le bouddhisme, l'islam et les saints des derniers jours, nommés dans un livre
 de poche français de 1974 comme des témoins parallèles des mêmes événements
-que consigne la Bible{% end %} : le programme de religion comparée est dans le document
+que consigne la Bible{% </claim> %} : le programme de religion comparée est dans le document
 fondateur, à six jours d'âge. La charge du mouvement suit au chapitre suivant
-— répandre le message, préparer une {% wiki(slug="embassy") %}ambassade{% end %}
-pour le {% wiki(slug="great-return") %}retour{% end %} des créateurs — ainsi
+— répandre le message, préparer une {% <wiki slug="embassy"> %}ambassade{% </wiki> %}
+pour le {% <wiki slug="great-return"> %}retour{% </wiki> %} des créateurs — ainsi
 qu'un nom pour le messager :
 
-{% library(book="the-book-which-tells-the-truth", chapter=5, verse=66) %}
+{% <library book="the-book-which-tells-the-truth" chapter={5} verse={66}> %}
 Vous Claude Vorilhon, vous répandrez la vérité sous votre nom actuel que vous remplacerez progressivement par le nom que vous portez pour nous «RAËL». Ce qui veut dire littéralement «lumière de Dieu» et si l'on fait une traduction plus précise «lumière des Elohim» ou plus exactement «celui qui apporte la lumière des Elohim» ou «Ambassadeur des Elohim» car vous serez bel et bien notre ambassadeur sur la Terre et nous ne débarquerons officiellement que dans votre ambassade. RAËL peut être traduit plus simplement par «messager».
-{% end %}
+{% </library> %}
 
 Chryssides a remarqué de quel genre de scène il s'agit : « La première
 rencontre de Vorilhon avec le créateur est une sorte de vision inaugurale,
@@ -286,7 +286,7 @@ cette vision inaugurale est une mission conférée. » Un homme est appelé,
 objecte qu'il n'est personne, est renommé et envoyé — la forme d'Isaïe 6,
 d'Exode 3 et de Jérémie 1, et la tradition à laquelle appartient cette forme
 est celle dont le visiteur emploie le nom pluriel pour se désigner :
-{% libref(book="the-book-which-tells-the-truth", chapter=7, verse=33) %}« vous pouvez nous appeler « Élohim », puisque nous sommes « venus du ciel » »{% end %}.
+{% <libref book="the-book-which-tells-the-truth" chapter={7} verse={33}> %}« vous pouvez nous appeler « Élohim », puisque nous sommes « venus du ciel » »{% </libref> %}.
 
 ## L'escalade : du sténographe au fils
 
@@ -296,35 +296,35 @@ public, livre après livre, ce qui en fait un matériau inhabituellement bon
 pour observer le processus. Dans le premier livre, Raël est un sténographe
 avec une mission. Dans le second — *Les Extra-terrestres m'ont emmené sur leur
 planète*, publié en 1975 après ce que le canon date comme une seconde
-rencontre du 7 octobre 1975{{ footnote(id="5") }} — il est emmené sur le monde
+rencontre du 7 octobre 1975{{ <footnote id="5" /> }} — il est emmené sur le monde
 d'origine, et le récit livre la scène qui règle discrètement la question de
 classification de cet article. Lors d'un repas sur la planète des éternels,
 l'hôte identifie l'assemblée :
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=64) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={64}> %}
 À sa droite se trouve Moïse, à sa gauche Elie, à la gauche de Jésus est assis celui dont, sur Terre, on se souvient sous le nom de Bouddha. Un peu plus loin vous pouvez voir Mahomet dans les écrits duquel je suis appelé Allah car il n'osait pas me nommer par respect. La quarantaine d'hommes et de femmes présents à ce repas sont tous des êtres représentatifs des religions créées à la suite de nos contacts sur la Terre.
-{% end %}
+{% </library> %}
 
 C'est le paragraphe dont descend toute la prophétologie du mouvement — « le
 dernier de quarante prophètes » est une articulation de cette seule phrase, et
-le canon n'énumère jamais les quarante.{{ footnote(id="11") }} Ce que la phrase
+le canon n'énumère jamais les quarante.{{ <footnote id="11" /> }} Ce que la phrase
 énumère, c'est un ordre des places, et cet ordre est l'argument : une table
-juive — {% wiki(slug="moses") %}Moïse{% end %} à la droite, {% wiki(slug="elijah") %}Élie{% end %} l'invité éternel de chaque seder — étendue
-vers la gauche jusqu'à Bouddha, avec {% wiki(slug="muhammad") %}Mahomet{% end %} « un peu plus loin », et Yahvé
+juive — {% <wiki slug="moses"> %}Moïse{% </wiki> %} à la droite, {% <wiki slug="elijah"> %}Élie{% </wiki> %} l'invité éternel de chaque seder — étendue
+vers la gauche jusqu'à Bouddha, avec {% <wiki slug="muhammad"> %}Mahomet{% </wiki> %} « un peu plus loin », et Yahvé
 présidant comme le référent derrière le mot *Allah*. La théologie de toute
 expansion abrahamique est dans cet agencement spatial. Et l'hôte du repas est
 la figure que la Bible hébraïque désigne par le tétragramme :
-{% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=50) %}« Mon nom est Yahvé et je suis le président du conseil des éternels »{% end %}
-— le {% wiki(slug="yahweh") %}Yahvé{% end %} et le
-{% wiki(slug="council-of-the-eternals") %}Conseil des Éternels{% end %} que ce
+{% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={50}> %}« Mon nom est Yahvé et je suis le président du conseil des éternels »{% </libref> %}
+— le {% <wiki slug="yahweh"> %}Yahvé{% </wiki> %} et le
+{% <wiki slug="council-of-the-eternals"> %}Conseil des Éternels{% </wiki> %} que ce
 corpus traite à travers une douzaine d'entrées.
 
 Le même livre nomme la catégorie du mouvement lui-même, dans le passage dont
 cet article tire son titre :
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=105) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={105}> %}
 Vous êtes celui qui doit rassembler les hommes de toutes les religions. Car le mouvement que vous avez créé, le Mouvement Raëlien, doit être la religion des religions. J'insiste, c'est bel et bien une religion, mais une religion athée comme vous l'aviez déjà compris.
-{% end %}
+{% </library> %}
 
 Les deux moitiés de la formule méritent tout leur poids. *Religion des
 religions* : une méta-religion, dont la prétention est d'être le cadre dans
@@ -339,15 +339,15 @@ canon ne vit pas cela comme une tension, et la rhétorique du passage —
 Le troisième livre achève l'escalade. Dans *Accueillir les extra-terrestres*
 (1979), Yahvé révèle la paternité du messager :
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=2, verse=85) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={2} verse={85}> %}
 Celui que tu prenais pour ton père n'était pas ton père. C'est après l'explosion atomique d'Hiroshima que nous avons décidé que le moment était venu d'envoyer sur Terre un nouveau messager, le dernier prophète, et le premier qui s'adresserait aux hommes en leur demandant de comprendre et non de croire. Nous avons donc sélectionné une femme tout comme nous l'avions fait à l'époque de Jésus. Cette femme nous l'avons enlevée à bord d'un de nos engins et elle fut inséminée tout comme nous l'avions fait pour la mère de Jésus.
-{% end %}
+{% </library> %}
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=2, verse=87) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={2} verse={87}> %}
 Ton véritable père est également le père de Jésus, qui est donc ton frère, et ce père tu l'as en face de toi maintenant. Celui que tu as pris pour ton père était, comme Joseph, chargé de subvenir aux besoins de ta mère et de toi-même jusqu'à ce que tu sois capable de te débrouiller par toi-même.
-{% end %}
+{% </library> %}
 
-Messager, puis {% wiki(slug="prophet") %}prophète{% end %}, puis fils — la trajectoire que le christianisme mit
+Messager, puis {% <wiki slug="prophet"> %}prophète{% </wiki> %}, puis fils — la trajectoire que le christianisme mit
 trois siècles à formaliser, parcourue en six ans de livres de poche. Deux
 choses empêchent l'escalade d'être toute l'histoire. La première est la
 réserve que le même chapitre y attache, dans la pièce d'autolimitation la plus
@@ -361,12 +361,12 @@ divine.
 
 La séquence prophétique, entre-temps, est rendue résolument universelle. Le
 second livre se clôt sur quatre appels directs — aux chrétiens, aux juifs, aux
-bouddhistes ({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=228) %}« vos écrits indiquent que le nouveau Bouddha doit naître en Occident ; reconnaissez les signes annoncés ! »{% end %}),
+bouddhistes ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={228}> %}« vos écrits indiquent que le nouveau Bouddha doit naître en Occident ; reconnaissez les signes annoncés ! »{% </libref> %}),
 et aux musulmans — et son paragraphe de synthèse assigne à Raël sa place dans
 la lignée :
-{% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=257) %}« il est le dernier de la lignée des prophètes, le prophète de l'apocalypse, c'est-à-dire de l'époque où tout peut être compris »{% end %}.
+{% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={257}> %}« il est le dernier de la lignée des prophètes, le prophète de l'apocalypse, c'est-à-dire de l'époque où tout peut être compris »{% </libref> %}.
 L'appel bouddhiste fut finalement accompli plutôt que simplement imprimé : en
-janvier 2003, Raël publia *The Maitreya*,{{ footnote(id="4") }} revendiquant le
+janvier 2003, Raël publia *The Maitreya*,{{ <footnote id="4" /> }} revendiquant le
 manteau du futur Bouddha — un livre d'aphorismes de séminaire qui n'argumente
 jamais l'identification, se contentant de l'endosser, jusqu'au texte de
 quatrième de couverture (« Rencontrer le Maitreya de son vivant est une
@@ -381,9 +381,9 @@ Bouddha étaient ici aujourd'hui, ils seraient raëliens. »
 Ce que les étiquettes cherchent à saisir, c'est une structure doctrinale qui
 peut s'énoncer en un paragraphe, car le canon l'énonce en un seul :
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=30) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={30}> %}
 Comme nous vous l'avons déjà expliqué dans le premier message, il n'y a pas de dieu et évidemment pas d'âme. Après la mort, il n'y a rien si la science ne fait rien pour qu'il y ait quelque chose.
-{% end %}
+{% </library> %}
 
 Pas de dieu, parce que l'univers est infini et sans centre — la cosmologie
 argumentée en ETTMTTP 2:31–34 et traitée dans toute son ampleur dans [son
@@ -391,7 +391,7 @@ propre Explicatif](/articles/the-infinite-in-both-directions/) — et pas d'âme
 parce que la personne est information : un plan génétique plus une vie de
 mémoire, l'un et l'autre étant, selon le récit du canon, stockables, et
 stockés. Les Élohim tiennent des registres ; un
-{% wiki(slug="council-of-the-eternals") %}conseil{% end %} organise à leur endroit
+{% <wiki slug="council-of-the-eternals"> %}conseil{% </wiki> %} organise à leur endroit
 un jugement dernier digne de ce nom ; les dignes sont recréés à partir de leur
 code sur une planète réservée. La vie éternelle est un service, avec une
 politique d'admission. Le traité sur le clonage de 2001 rend le mécanisme
@@ -406,25 +406,25 @@ Autour de ce noyau, le mouvement bâtit, avec une rapidité frappante, tout
 l'équipement d'une Église. Une initiation — la « transmission du plan
 cellulaire », accomplie lors de quatre jours festifs du calendrier du mouvement
 (début avril, le 6 août, le 7 octobre et le 13 décembre — une année liturgique
-dont les fêtes sont Hiroshima et les deux rencontres).{{ footnote(id="7") }} Un
+dont les fêtes sont Hiroshima et les deux rencontres).{{ <footnote id="7" /> }} Un
 sacerdoce en six grades ascendants, de l'animateur au guide-évêque, avec Raël
 comme Guide des Guides réélu tous les sept ans. Une observance hebdomadaire —
 le dimanche, à 11 heures, une pensée dirigée vers les Élohim. Une pratique du
 corps, la « méditation sensuelle », dont l'instruction canonique dit :
-{% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=113) %}« Ta méditation ne sera pas une méditation sèche, mais au contraire une méditation sensuelle ; tu te laisseras envahir par la paix et par l'harmonie jusqu'à ce qu'elle devienne une jouissance »{% end %}
+{% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={113}> %}« Ta méditation ne sera pas une méditation sèche, mais au contraire une méditation sensuelle ; tu te laisseras envahir par la paix et par l'harmonie jusqu'à ce qu'elle devienne une jouissance »{% </libref> %}
 — l'organe expérientiel dont une religion a besoin lorsqu'elle a aboli l'âme à
 laquelle l'expérience était censée appartenir. Et une politique, publiée en
-1977 sous le titre *{% wiki(slug="geniocracy") %}La Géniocratie{% end %}* — la « démocratie sélective » des
+1977 sous le titre *{% <wiki slug="geniocracy"> %}La Géniocratie{% </wiki> %}* — la « démocratie sélective » des
 intelligents — que le mouvement porte depuis comme un programme idéal et que
-ses critiques portent comme la pièce à conviction n° 1.{{ footnote(id="12") }}
+ses critiques portent comme la pièce à conviction n° 1.{{ <footnote id="12" /> }}
 
 L'autodéfinition est élaborée avec le plus grand soin dans le troisième livre,
 et elle passe par une étymologie sur laquelle ce corpus a sa propre
-{% wiki(slug="religion") %}entrée{% end %} :
+{% <wiki slug="religion"> %}entrée{% </wiki> %} :
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=3, verse=25) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={3} verse={25}> %}
 Il est donc évident que le Mouvement Raëlien est bel et bien une religion, c'est-à-dire le lien unissant les créateurs de l'humanité à ladite humanité. Même s'il s'agit d'une religion athée, c'est-à-dire ne croyant pas à l'existence d'un dieu. Athée vient du grec «athéos» qui signifie «niant l'existence de toute divinité».
-{% end %}
+{% </library> %}
 
 *Religare*, relier : la religion comme lien maintenu entre créateurs et créés,
 la croyance au surnaturel étant reléguée au rang d'accident de la phase
@@ -433,7 +433,7 @@ primitive. Le même chapitre nomme les prophètes par lesquels le lien passait �
 désinvoltement que le reste — et le premier chapitre du même livre comprime
 tout le système en deux phrases qui pourraient tenir lieu de catéchisme au
 mouvement :
-{% libref(book="lets-welcome-the-extraterrestrials", chapter=1, verse=70) %}« Il n'y a pas de « Dieu », mais il y a les Élohim… il n'y a pas d'âme autonome s'envolant du corps après la mort, mais il y a le code génétique qui permet d'accéder à la vie éternelle »{% end %}.
+{% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={70}> %}« Il n'y a pas de « Dieu », mais il y a les Élohim… il n'y a pas d'âme autonome s'envolant du corps après la mort, mais il y a le code génétique qui permet d'accéder à la vie éternelle »{% </libref> %}.
 
 Chryssides, qui a lu ce matériau avec autant de soin que n'importe quel
 chercheur, a formulé la catégorie qu'il implique dans une phrase que cet
@@ -475,7 +475,7 @@ applique.
 Les étiquettes peuvent maintenant être passées en revue dans l'ordre, chacune
 face au texte.
 
-**« Secte. »** La classification française{{ footnote(id="3") }} est la seule
+**« Secte. »** La classification française{{ <footnote id="3" /> }} est la seule
 étiquette dépourvue de contenu analytique — la liste de 1995 fut compilée à
 partir de critères du renseignement policier, ne portait aucune définition
 légale du mot, et englobait des mouvements aussi dissemblables que les Témoins
@@ -487,7 +487,7 @@ est celui du mouvement lui-même : « religion athée ». Le dossier complet des
 guerres anti-sectes est repris deux sections plus bas, là où il a sa place —
 comme histoire, puisque comme taxonomie il est vide.
 
-**Religion ovni.** Étique,{{ footnote(id="1") }} exacte, et mal vécue de
+**Religion ovni.** Étique,{{ <footnote id="1" /> }} exacte, et mal vécue de
 l'intérieur — une déclaration raëlienne que cite Chryssides dit « La dimension
 ovni à elle seule est totalement ennuyeuse. C'est la dimension philosophique,
 la dimension religieuse qui nous intéresse. » Chryssides défend malgré tout
@@ -525,7 +525,7 @@ Chryssides, et le meilleur exposé en une ligne du mécanisme doctrinal : un ré
 des origines qui est « une alternative à la fois au créationnisme et à
 l'évolutionnisme », un dessein guidé sans Dieu-concepteur. Sa force est qu'elle
 capte la posture épistémique — le slogan du mouvement, sur son propre site
-internet, fut pendant des années « le {% wiki(slug="intelligent-design") %}dessein intelligent{% end %} pour les athées ». Sa
+internet, fut pendant des années « le {% <wiki slug="intelligent-design"> %}dessein intelligent{% </wiki> %} pour les athées ». Sa
 faiblesse est que la posture est aspiration, et l'aspiration a une échéance. Le
 modèle de succès des mouvements de Rodney Stark tient que les religions durables
 maintiennent leurs affirmations centrales prudemment non empiriques ; Palmer,
@@ -557,16 +557,16 @@ Gallagher, les adjectifs de Palmer, et celle pour laquelle les sources primaires
 ne cessent de voter. L'écriture fondatrice est un commentaire de la Bible. La
 scène de révélation est une mission conférée à la manière d'Isaïe. La figure qui
 préside est Yahvé ; le demi-frère du messager est Jésus ; le pivot du
-calendrier (1945, l'{% wiki(slug="apocalypse") %}Âge de l'Apocalypse{% end %}) est une lecture du livre scellé de
+calendrier (1945, l'{% <wiki slug="apocalypse"> %}Âge de l'Apocalypse{% </wiki> %}) est une lecture du livre scellé de
 Daniel et de l'Apocalypse de Jean ; l'eschatologie est le messianisme juif
 transposé à l'aéronautique — le canon demande une terre à Israël, et Chryssides
 énonce l'identification sans détour : « il est le mashiach, le messie, et
-l'ambassade proposée sera le nouveau {% wiki(slug="third-temple") %}Troisième
-Temple{% end %}. » L'islam est sous la tente, nommé — « Mahomet dans les écrits
+l'ambassade proposée sera le nouveau {% <wiki slug="third-temple"> %}Troisième
+Temple{% </wiki> %}. » L'islam est sous la tente, nommé — « Mahomet dans les écrits
 duquel je suis appelé Allah » — et le canon renvoie le Coran à ses lecteurs,
 choisissant, entre tous les passages, celui où chaque messager est congédié
 comme un faussaire :
-{% libref(book="quran-woh", chapter=21, verse=5) %}« Un amas de rêves ! Non, il l'a forgé ! Non, c'est un poète-voyant ! »{% end %}
+{% <libref book="quran-woh" chapter={21} verse={5}> %}« Un amas de rêves ! Non, il l'a forgé ! Non, c'est un poète-voyant ! »{% </libref> %}
 (Sourate 21:5, citée en ETTMTTP 2:106–109). Le mormonisme — la précédente
 nouvelle branche de la famille abrahamique — est revendiqué comme un frère dans
 les livres de 1973 comme de 1979. La phrase de synthèse de Palmer porte le poids
@@ -601,8 +601,8 @@ contemporaines et voir quelle forme elles partagent. Les contemporaines du
 Raëlisme sont les jeunes religions universalistes de l'ère industrielle, et
 trois d'entre elles rendent la comparaison précise — assez précise pour que ce
 projet entretienne des traductions de leurs textes fondateurs aux côtés du canon
-raëlien. Le propre {% wiki(slug="list-of-prophets-and-religions") %}catalogue de
-prophètes et de religions{% end %} du corpus place déjà les trois dans le
+raëlien. Le propre {% <wiki slug="list-of-prophets-and-religions"> %}catalogue de
+prophètes et de religions{% </wiki> %} du corpus place déjà les trois dans le
 deuxième palier de son échelle comparative (une heuristique propre au corpus, non un classement canonique) ; ce qui suit les lit côte à côte, dans
 leurs propres mots, comme les plus proches parents du canon.
 
@@ -615,18 +615,18 @@ tient que Krishna, Bouddha, Zoroastre, Moïse, Jésus et Mahomet furent des
 porter, chacune dépassée à l'heure dite. La prétention est annoncée dès la toute
 première ligne des *Paroles cachées*, dans la traduction de ce projet :
 
-{% library(book="hidden-words-woh", chapter=1, verse=1) %}
+{% <library book="hidden-words-woh" chapter={1} verse={1}> %}
 Il est le Glorieux, le Très-Glorieux. Voici ce qui fut fait descendre du royaume
 tout-puissant de la gloire, par la langue de la puissance et du pouvoir, sur les
 prophètes d'antan. Et Nous avons pris les gemmes de son sens et les avons revêtues
 du vêtement de la brièveté, en faveur des savants, afin qu'ils accomplissent
 l'alliance de Dieu et rendent Ses dépôts au sein de leur propre âme.
-{% end %}
+{% </library> %}
 
 *Fait descendre sur les prophètes d'antan ; distillé ici* — une révélation, de
 nombreux messagers, et une édition finale et compacte. La foi bâtit un centre
 administratif mondial sur les pentes du mont Carmel, adopta l'idéal d'une langue
-auxiliaire universelle,{{ footnote(id="8") }} et a été persécutée dans sa patrie
+auxiliaire universelle,{{ <footnote id="8" /> }} et a été persécutée dans sa patrie
 iranienne des années 1850 à nos jours. Les chercheurs la classent, sans grande
 controverse, comme une religion abrahamique indépendante — le précédent pour
 classer un nouvel universalisme par sa lignée plutôt que par sa taille.
@@ -637,25 +637,25 @@ une écriture automatique qu'elle-même ne pouvait lire — les oracles que ce
 projet traduit sous le titre *Oomoto Shin'yu*. La ligne d'ouverture annonce un
 âge nouveau en huit mots :
 
-{% library(book="oomoto-shinyu-woh", chapter=1, verse=1) %}
+{% <library book="oomoto-shinyu-woh" chapter={1} verse={1}> %}
 À travers les trois mille mondes, tous ensemble, la fleur de prunier s'ouvre ;
 l'âge de Ushitora no Konjin est advenu.
-{% end %}
+{% </library> %}
 
 Sous le successeur de Nao, Onisaburō — bateleur, sculpteur, auteur du dicton
 « l'art est la mère de la religion » —, Oomoto articula la doctrine qui donne
 son nom japonais à toute la classe comparative : *bankyō dōkon*, « toutes les
 religions jaillissent d'une même racine ». Les oracles centralisent la prétention
 géographiquement —
-{% libref(book="oomoto-shinyu-woh", chapter=1, verse=53) %}« les kami de chaque terre et les divinités tutélaires seront rassemblés à Ayabe… car c'est là la noble racine du monde »{% end %}
+{% <libref book="oomoto-shinyu-woh" chapter={1} verse={53}> %}« les kami de chaque terre et les divinités tutélaires seront rassemblés à Ayabe… car c'est là la noble racine du monde »{% </libref> %}
 — et promettent un *tatekae-tatenaoshi*, une « reconstruction et un renouvellement
 du fondement du monde »
-({% libref(book="oomoto-shinyu-woh", chapter=1, verse=56) %}Shin'yu ¶56{% end %}).
+({% <libref book="oomoto-shinyu-woh" chapter={1} verse={56}> %}Shin'yu ¶56{% </libref> %}).
 Oomoto adopta l'espéranto dans les années 1920 et publie encore dans cette langue ;
 sa porte de Kameoka porte la devise « un Dieu, un monde, une
-interlangue ».{{ footnote(id="8") }} Le 3 mars 1928, Onisaburō inaugura un festival
+interlangue ».{{ <footnote id="8" /> }} Le 3 mars 1928, Onisaburō inaugura un festival
 proclamant l'ouverture de l'âge de Miroku — Maitreya — avec lui-même pour
-héraut.{{ footnote(id="4") }} L'État japonais répondit à l'ampleur du mouvement
+héraut.{{ <footnote id="4" /> }} L'État japonais répondit à l'ampleur du mouvement
 par toute la violence de l'époque : des poursuites en 1921, et en 1935 une seconde
 répression au cours de laquelle les sièges d'Ayabe et de Kameoka furent dynamités
 et les dirigeants emprisonnés — le premier corps religieux poursuivi en vertu de
@@ -667,20 +667,20 @@ manière spirite française commença à recevoir des messages d'une entité qui
 s'identifiait, dans le corpus que ce projet traduit, avec une économie
 croissante :
 
-{% library(book="thanh-ngon-hiep-tuyen-woh", chapter=1, verse=69) %}
+{% <library book="thanh-ngon-hiep-tuyen-woh" chapter={1} verse={69}> %}
 Dīpaṃkara, l'Ancien Bouddha (Nhiên-Đăng Cổ-Phật), c'est Moi ;
 Śākyamuni (Thích-Ca Mâu-Ni), c'est Moi ;
 Taishang, le Commencement primordial (Thái-Thượng Nguơn-Thỉ), c'est Moi ;
 Et Je suis aussi appelé Cao Đài.
-{% end %}
+{% </library> %}
 
 Tout fondateur antérieur, un seul locuteur ; la prétention à l'unification en
 grammaire de la première personne. Les messages périodisent la révélation en
-trois « amnisties universelles »{{ footnote(id="9") }} — les religions antérieures
+trois « amnisties universelles »{{ <footnote id="9" /> }} — les religions antérieures
 furent les deux premières, brouillées dans la transmission ; la troisième se passe
 d'intermédiaires humains — et la joie de l'annonce survit à la traduction :
-{% libref(book="thanh-ngon-hiep-tuyen-woh", chapter=1, verse=73) %}« Réjouissez-vous ! Réjouissez-vous ! Nous avons rencontré la Troisième Amnistie universelle ; les Esprits, les Saints, les Immortels et les Bouddhas, dans une grande allégresse, éclatent d'un grand rire »{% end %}.
-La religion qui s'organisa autour des séances{{ footnote(id="10") }} tira son
+{% <libref book="thanh-ngon-hiep-tuyen-woh" chapter={1} verse={73}> %}« Réjouissez-vous ! Réjouissez-vous ! Nous avons rencontré la Troisième Amnistie universelle ; les Esprits, les Saints, les Immortels et les Bouddhas, dans une grande allégresse, éclatent d'un grand rire »{% </libref> %}.
+La religion qui s'organisa autour des séances{{ <footnote id="10" /> }} tira son
 anatomie administrative du catholicisme de son cadre colonial — un pape, des
 cardinaux, un Saint-Siège à Tây Ninh —, canonisa Victor Hugo parmi ses saints,
 compta des millions d'adhérents en une génération, et fut interdite purement et
@@ -758,7 +758,7 @@ exact et que l'inférence de l'empochage ne l'était pas. La grave allégation i
 consignée est la charge d'un ex-membre selon laquelle des fonds de l'ambassade
 auraient subventionné le retour de Raël à la course automobile ; les comptes du
 mouvement, tels que Palmer les a lus, cloisonnaient au contraire les commandites de
-course. Une religion de quelque soixante mille membres nominaux{{ footnote(id="6") }}
+course. Une religion de quelque soixante mille membres nominaux{{ <footnote id="6" /> }}
 détenant neuf millions de dollars en vue d'un bâtiment qu'il lui est interdit de
 construire tant qu'un gouvernement n'aura pas signé est, quoi qu'il en soit, un
 dispositif improbable pour un enrichissement personnel.
@@ -793,7 +793,7 @@ anti-sectes — et l'inscrit dans une plus longue série française : les Cathar
 Saint-Barthélemy, 1394, le Vél d'Hiv. La phrase-thèse du pamphlet est une définition
 que cet article, qui porte sur les définitions, se doit de consigner : « La «secte»,
 c'est la religion des autres » — *une « secte », c'est la religion des autres.* Trois
-ans plus tard, la liste Guyard lui donna raison,{{ footnote(id="3") }} et en 1998 des
+ans plus tard, la liste Guyard lui donna raison,{{ <footnote id="3" /> }} et en 1998 des
 raëliens défilèrent dans Paris en portant des étoiles jaunes. On peut trouver la
 rhétorique de l'Holocauste du pamphlet disproportionnée — ce corpus la trouve telle —
 et néanmoins relever le fait frappant à propos de sa méthode : Raël se défend en
@@ -838,8 +838,8 @@ adéquate. Une théorie sur toutes les religions appelle à être mise à l'épr
 toutes les religions. Le corpus de Wheel of Heaven fait aux livres raëliens
 exactement ce que des générations de chercheurs ont fait aux traditions que ces
 livres prétendent expliquer :
-{% wiki(slug="reference-corpus-of-the-raelian-canon") %}des textes de référence
-fixes{% end %}, une traduction avec appareil, un typage des affirmations, des
+{% <wiki slug="reference-corpus-of-the-raelian-canon"> %}des textes de référence
+fixes{% </wiki> %}, une traduction avec appareil, un typage des affirmations, des
 examens de provenance qui vont parfois à l'encontre du canon — l'examen de la
 Kabbale a trouvé la source imprimée de 1957 la plus probable pour le passage le plus
 technique du livre fondateur, et l'a dit. Cinquante ans après, le canon a survécu à
@@ -874,22 +874,22 @@ miniature — un temple qui est aussi une plateforme d'atterrissage, une eschato
 qui est aussi un protocole diplomatique, la plus ancienne promesse du livre le plus
 ancien de la famille reformulée en projet d'infrastructure :
 
-{% library(book="the-book-which-tells-the-truth", chapter=6, verse=25) %}
+{% <library book="the-book-which-tells-the-truth" chapter={6} verse={25}> %}
 Quand ils seront assez nombreux et qu'ils auront assez intensément envie de nous voir, sans mysticisme religieux, en hommes responsables mais respectant leurs créateurs, nous viendrons au grand jour et nous donnerons aux hommes de la Terre notre héritage scientifique.
-{% end %}
+{% </library> %}
 
 ## Pour aller plus loin
 
-- Les entrées {% wiki(slug="raelism") %}Raëlisme{% end %} et
-  {% wiki(slug="rael") %}Raël{% end %}, pour l'histoire institutionnelle du mouvement
+- Les entrées {% <wiki slug="raelism"> %}Raëlisme{% </wiki> %} et
+  {% <wiki slug="rael"> %}Raël{% </wiki> %}, pour l'histoire institutionnelle du mouvement
   et la biographie du fondateur sous forme de référence.
-- La {% wiki(slug="list-of-prophets-and-religions") %}liste des prophètes et des
-  religions{% end %}, pour le catalogue hiérarchisé du corpus qui sous-tend la section
+- La {% <wiki slug="list-of-prophets-and-religions"> %}liste des prophètes et des
+  religions{% </wiki> %}, pour le catalogue hiérarchisé du corpus qui sous-tend la section
   comparative de cet article.
-- L'entrée {% wiki(slug="religion") %}religion{% end %}, pour l'étymologie de
+- L'entrée {% <wiki slug="religion"> %}religion{% </wiki> %}, pour l'étymologie de
   *religare* sur laquelle repose l'autodéfinition du canon.
-- Les entrées {% wiki(slug="embassy") %}ambassade{% end %} et
-  {% wiki(slug="third-temple") %}Troisième Temple{% end %}, pour le projet de
+- Les entrées {% <wiki slug="embassy"> %}ambassade{% </wiki> %} et
+  {% <wiki slug="third-temple"> %}Troisième Temple{% </wiki> %}, pour le projet de
   construction sur lequel s'achève cet article.
 - [*L'infini dans les deux
   sens*](/articles/the-infinite-in-both-directions/), pour la cosmologie résumée ici

@@ -25,15 +25,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "ラエルの包括的な概念。1973年12月の接触の際にヤハウェがヴォリロンに伝えた、七つの主要な政治的・宗教的・文化的な指針"
-principal_source = "*The Book Which Tells the Truth*(ヴォリロン、1974年)、第6章。*Extra-Terrestrials Took Me to Their Planet*(ヴォリロン、1975年)、「The Keys」の節。*Let Us Welcome the Extra-Terrestrials*(ヴォリロン、1979年)。*Message from the Designers*(2005年)に統合"
-the_seven_commandments = "(1)ジェニオクラシー――政治的統治、(2)ヒューマニタリアニズム――財産と相続、(3)世界政府――政治的調整、(4)非武装化――平和、(5)宗教としての科学――宗教的・文化的、(6)テレパシーの涵養――認知的発達、(7)形而上学的な明確化――教義的・宇宙論的"
-source_textual_structure = "1974年の原典の第VI章:四つの節(Geniocracy、Humanitarianism、World Government、Your Mission)。Your Mission は、構造的な戒めとは別に、ラエル運動の制度的な任務を示している。七つの列挙は、より広いコーパスに忠実な後の統合である"
-mosaic_decalogue_parallel = "牡羊座の時代のモーセの十戒(出エジプト記20:1–17、申命記5:6–21)と対をなし、その水瓶座の時代における後継の定式化とされる。いずれもヤハウェによって伝えられた。移行は、個人の倫理的な禁止(「汝〜するなかれ」)から、集団的・文明的な建設(「汝ら発展させよ」)へのものである"
-distinguished_from = "モーセの十戒(牡羊座の時代の対をなす定式化)。ラエルの使命(1974年の「Your Mission」の節で別に示された制度的な任務)。大使館(特定の建物の要件)。黙示(閾値の瞬間)。黄金時代(完全な実施によって生まれるはずの生の形)"
-parallel_traditions = "モーセの十戒。神聖法典と申命記法典。山上の説教。イスラームの五行。仏教の八正道と五戒。ヒンドゥー教のプルシャールタ。儒教の五倫。プラトンの *Republic* と *Laws*。ユートピアの伝統(モア、ベーコン、カンパネッラ)。啓蒙主義、社会主義、民主主義の綱領。世界人権宣言(1948年)。国連の持続可能な開発目標(2015年)"
-status_in_framework = "水瓶座の時代の計画の七つの要素をまとめる、基礎となる包括的な概念。コーパスの終末論的・宇宙論的な構造を支える要"
-contingent_implementation = "即時の制度的変化ではなく、数世紀をかけて成長していくべき方向。惑星規模での長期的な社会的・政治的・文化的再編"
+rows = [
+    ["type", "ラエルの包括的な概念。1973年12月の接触の際にヤハウェがヴォリロンに伝えた、七つの主要な政治的・宗教的・文化的な指針"],
+    ["principal_source", "*The Book Which Tells the Truth*(ヴォリロン、1974年)、第6章。*Extra-Terrestrials Took Me to Their Planet*(ヴォリロン、1975年)、「The Keys」の節。*Let Us Welcome the Extra-Terrestrials*(ヴォリロン、1979年)。*Message from the Designers*(2005年)に統合"],
+    ["the_seven_commandments", "(1)ジェニオクラシー――政治的統治、(2)ヒューマニタリアニズム――財産と相続、(3)世界政府――政治的調整、(4)非武装化――平和、(5)宗教としての科学――宗教的・文化的、(6)テレパシーの涵養――認知的発達、(7)形而上学的な明確化――教義的・宇宙論的"],
+    ["source_textual_structure", "1974年の原典の第VI章:四つの節(Geniocracy、Humanitarianism、World Government、Your Mission)。Your Mission は、構造的な戒めとは別に、ラエル運動の制度的な任務を示している。七つの列挙は、より広いコーパスに忠実な後の統合である"],
+    ["mosaic_decalogue_parallel", "牡羊座の時代のモーセの十戒(出エジプト記20:1–17、申命記5:6–21)と対をなし、その水瓶座の時代における後継の定式化とされる。いずれもヤハウェによって伝えられた。移行は、個人の倫理的な禁止(「汝〜するなかれ」)から、集団的・文明的な建設(「汝ら発展させよ」)へのものである"],
+    ["distinguished_from", "モーセの十戒(牡羊座の時代の対をなす定式化)。ラエルの使命(1974年の「Your Mission」の節で別に示された制度的な任務)。大使館(特定の建物の要件)。黙示(閾値の瞬間)。黄金時代(完全な実施によって生まれるはずの生の形)"],
+    ["parallel_traditions", "モーセの十戒。神聖法典と申命記法典。山上の説教。イスラームの五行。仏教の八正道と五戒。ヒンドゥー教のプルシャールタ。儒教の五倫。プラトンの *Republic* と *Laws*。ユートピアの伝統(モア、ベーコン、カンパネッラ)。啓蒙主義、社会主義、民主主義の綱領。世界人権宣言(1948年)。国連の持続可能な開発目標(2015年)"],
+    ["status_in_framework", "水瓶座の時代の計画の七つの要素をまとめる、基礎となる包括的な概念。コーパスの終末論的・宇宙論的な構造を支える要"],
+    ["contingent_implementation", "即時の制度的変化ではなく、数世紀をかけて成長していくべき方向。惑星規模での長期的な社会的・政治的・文化的再編"],
+]
 +++
 
 **The New Commandments** are, in the Wheel of Heaven framework, the seven
@@ -60,10 +62,10 @@ proposals. Each names a dimension of the same Aquarian-age reorganization, and
 each has, or will have, its own dedicated entry; the summaries below give only
 enough to place them.
 
-**1. [Geniocracy](../geniocracy/) — governance.** {% claim(type="framework", id="woh-claim-0032") %}A "selective democracy" that
+**1. [Geniocracy](../geniocracy/) — governance.** {% <claim type="framework" id="woh-claim-0032"> %}A "selective democracy" that
 ties political eligibility to measured intelligence: voting for those at least
 ten percent above the population average, eligibility for office for those at
-least fifty percent above.{% end %} The source argues the case through the
+least fifty percent above.{% </claim> %} The source argues the case through the
 cells-of-the-body metaphor — the foot does not vote on what the hand should
 lift — and through the example of Copernicus, condemned by a majority that
 lacked the knowledge to judge him.
@@ -191,9 +193,9 @@ socio-political-cultural core of a larger Aquarian-age plan that also includes
 the Mission and [Embassy](../embassy/) (the institutional task
 set apart in 1974), the [Apocalypse](../apocalypse/) as the threshold the age
 must navigate, and the [Golden Age](../golden-age/) as the form of life that
-full implementation is meant to produce. {% claim(type="framework", id="woh-claim-0033") %}The related doctrines of
+full implementation is meant to produce. {% <claim type="framework" id="woh-claim-0033"> %}The related doctrines of
 [Paradism](../paradism/) and [Cyberparadism](../cyberparadism/) work out the
-post-scarcity, post-money end-state toward which Humanitarianism points.{% end %}
+post-scarcity, post-money end-state toward which Humanitarianism points.{% </claim> %}
 
 ## Comparative and critical perspectives
 

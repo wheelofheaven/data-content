@@ -29,18 +29,20 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "希伯来先知"
-hebrew = "<span class=\"hebrew\">אֵלִיָּהוּ</span> *Eliyyahu*"
-period = "公元前 9 世纪中叶，以色列王亚哈在位期间（约公元前 874–853 年）"
-precessional_age = "白羊座时代（按文集的推算，摩西时期与希伯来先知时期位于白羊座时代之内，约公元前 2065 年至公元前 95 年）"
-homeland = "基列的提斯比（约旦河以东，玛拿西半支派的地界）"
-principal_biblical_sources = "列王纪上 17–19、21 章；列王纪下 1–2 章"
-key_episodes = "针对亚哈的旱灾预言；基立溪；撒勒法的寡妇（使其子复活）；迦密山上与巴力先知的较量；何烈山显现（「微小的声音」）；拿伯的葡萄园；五十夫长及其五十人被毁灭；乘火车被接走；将外衣传给以利沙"
-ascension = "列王纪下 2:11——乘旋风升天，有火车火马将他与以利沙隔开"
-return_prophecy = "玛拉基书 4:5——「看哪，耶和华大而可畏之日未到以前，我必差遣先知以利亚到你们那里去」"
-new_testament_identification = "马太福音 11:14、17:10–13——施洗约翰被认定为「那应当来的以利亚」；马太福音 17:1–8——以利亚与摩西在登山变像时显现"
-later_tradition = "逾越节家宴上的以利亚之杯；每次割礼上的以利亚之椅；在伊斯兰传统中被认同为赫兹尔（al-Khidr）；天主教加尔默罗会追溯其起源至迦密山的先知们"
-framework_significance = "以利亚叙事中记载了多次作业性接触事件，包括乘火车被接走（希伯来圣经中仅次于以西结书第 1 章的最明确的飞行器记述）、何烈山显现、迦密山的介入以及何烈山上天使供食的事件"
+rows = [
+    ["type", "希伯来先知"],
+    ["hebrew", "<span class=\"hebrew\">אֵלִיָּהוּ</span> *Eliyyahu*"],
+    ["period", "公元前 9 世纪中叶，以色列王亚哈在位期间（约公元前 874–853 年）"],
+    ["precessional_age", "白羊座时代（按文集的推算，摩西时期与希伯来先知时期位于白羊座时代之内，约公元前 2065 年至公元前 95 年）"],
+    ["homeland", "基列的提斯比（约旦河以东，玛拿西半支派的地界）"],
+    ["principal_biblical_sources", "列王纪上 17–19、21 章；列王纪下 1–2 章"],
+    ["key_episodes", "针对亚哈的旱灾预言；基立溪；撒勒法的寡妇（使其子复活）；迦密山上与巴力先知的较量；何烈山显现（「微小的声音」）；拿伯的葡萄园；五十夫长及其五十人被毁灭；乘火车被接走；将外衣传给以利沙"],
+    ["ascension", "列王纪下 2:11——乘旋风升天，有火车火马将他与以利沙隔开"],
+    ["return_prophecy", "玛拉基书 4:5——「看哪，耶和华大而可畏之日未到以前，我必差遣先知以利亚到你们那里去」"],
+    ["new_testament_identification", "马太福音 11:14、17:10–13——施洗约翰被认定为「那应当来的以利亚」；马太福音 17:1–8——以利亚与摩西在登山变像时显现"],
+    ["later_tradition", "逾越节家宴上的以利亚之杯；每次割礼上的以利亚之椅；在伊斯兰传统中被认同为赫兹尔（al-Khidr）；天主教加尔默罗会追溯其起源至迦密山的先知们"],
+    ["framework_significance", "以利亚叙事中记载了多次作业性接触事件，包括乘火车被接走（希伯来圣经中仅次于以西结书第 1 章的最明确的飞行器记述）、何烈山显现、迦密山的介入以及何烈山上天使供食的事件"],
+]
 +++
 
 **Elijah** (Hebrew <span class="hebrew">אֵלִיָּהוּ</span>, *Eliyyahu*, conventionally Latinised as *Elias*; Arabic *Ilyās*) is one of the most theologically significant prophets of the Hebrew Bible. Active in the northern Kingdom of Israel during the reign of **King Ahab** (c. 874–853 BCE) and his son Ahaziah (c. 853–852 BCE), Elijah is depicted in 1 Kings 17–19 and 21 and in 2 Kings 1–2 as the principal prophetic opponent of Ahab's Tyrian queen **Jezebel** and her promotion of the Baal cult in northern Israel. He is best known for the **Mount Carmel contest** against the prophets of Baal (1 Kings 18), the **Horeb theophany** of the "still small voice" (1 Kings 19), and his **translation into the heavens in a chariot of fire** (2 Kings 2:11) — the latter making Elijah, alongside Enoch (Genesis 5:24), one of only two figures in the Hebrew Bible whom the canonical text describes as having been taken up without experiencing death. Elijah is also the figure whose prophesied return (Malachi 4:5) became central to subsequent Jewish messianic expectation and whom the New Testament Gospels identify with John the Baptist (Matthew 11:14, 17:10–13).
@@ -128,7 +130,7 @@ In **Carmelite Catholic tradition**, the religious order founded on Mount Carmel
 
 ## In the Wheel of Heaven framework
 
-{% claim(type="framework", id="woh-claim-0038") %}The framework reads the Elijah narrative as preserving multiple operational contact events with the Elohim.{% end %} The principal Vorilhon source-material discussion of Elijah occurs in chapter 3 of *Le Livre qui dit la vérité* ("Watching Over the Chosen People"), with the chapter titled "Elijah The Messenger" — the framework-relevant identification of Elijah as a *mal'akh*-type messenger figure, parallel to the operational reading of the *mal'akh* / *angelos* / "angel" vocabulary developed elsewhere in the corpus.
+{% <claim type="framework" id="woh-claim-0038"> %}The framework reads the Elijah narrative as preserving multiple operational contact events with the Elohim.{% </claim> %} The principal Vorilhon source-material discussion of Elijah occurs in chapter 3 of *Le Livre qui dit la vérité* ("Watching Over the Chosen People"), with the chapter titled "Elijah The Messenger" — the framework-relevant identification of Elijah as a *mal'akh*-type messenger figure, parallel to the operational reading of the *mal'akh* / *angelos* / "angel" vocabulary developed elsewhere in the corpus.
 
 ### The Vorilhon source-material passages
 

@@ -61,7 +61,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes keyed by 1-based index to the
-# {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "Griechisch *apokalypsis*, von *apo-* (weg) und *kalyptein* (bedecken): ein Aufdecken, eine Enthüllung. Der katastrophische Sinn — Feuer, Untergang, das Ende — ist eine spätere Anlagerung, die sich durch den Inhalt der Vision des Johannes an das Wort heftete, nicht durch ihren Titel. Der eigene Eintrag des Korpus behandelt die Wiederherstellung des wörtlichen Sinns als tragend: Das Zeitalter der Apokalypse ist das Zeitalter, in dem endlich alles verstanden werden kann." },
@@ -111,14 +111,14 @@ wuchs, und der Menschen, die von beiden verschlungen wurden.
 
 Dieses Projekt liest dieses Regal mit ungewöhnlicher Aufmerksamkeit, aus
 einem Grund, der gleich zu Beginn ausgesprochen werden sollte. Der
-raëlianische Kanon — das Korpus, das {% wiki(slug="rael") %}Raël{% end %}
+raëlianische Kanon — das Korpus, das {% <wiki slug="rael"> %}Raël{% </wiki> %}
 1973 empfing, und das Fundament von allem, was Wheel of Heaven tut —
 datiert die entscheidende Periode der Menschheitsgeschichte ab demselben
 Jahr, das Jacobsens Regal dokumentiert. Er nennt die Ära, die mit der
 Detonation über Hiroshima begann, das Zeitalter der
-{% wiki(slug="apocalypse") %}Apokalypse{% end %}, und er stellt über sie zwei
+{% <wiki slug="apocalypse"> %}Apokalypse{% </wiki> %}, und er stellt über sie zwei
 Behauptungen auf: dass *Apokalypse* Offenbarung bedeutet, das Zeitalter, in
-dem alles Verborgene endlich verstanden werden kann{{ footnote(id="1") }},
+dem alles Verborgene endlich verstanden werden kann{{ <footnote id="1" /> }},
 und dass dasselbe Zeitalter eine einzige, endgültige Frage stellt — ob eine
 Art, die soeben die Mittel zu ihrer eigenen Zerstörung erworben hat, die
 Aggression meistern kann, die sie auslösen würde. Jacobsen hat sich nie mit
@@ -173,23 +173,23 @@ verschiebt diese Grenze.
 Der Kanon hat für diese Arbeit einen Namen. Seine Lesart von *Apokalypse*
 als *Enthüllung* wird ausdrücklich ausgesprochen: dass „die Apokalypse, das
 heißt wörtlich das Zeitalter der Offenbarung, angekommen ist“
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=178) %}ETTMTTP 3:178{% end %}),
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={178}> %}ETTMTTP 3:178{% </libref> %}),
 „die Epoche, in der alles verstanden werden kann“
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=257) %}ETTMTTP 3:257{% end %})
-— und das Zeitalter erhält ein genaues Anfangsdatum{{ footnote(id="2") }}.
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={257}> %}ETTMTTP 3:257{% </libref> %})
+— und das Zeitalter erhält ein genaues Anfangsdatum{{ <footnote id="2" /> }}.
 Die Elohim erklären, dass sie ihren letzten Boten *wegen* der Bombe
 auswählten:
 
-{% library(book="the-book-which-tells-the-truth", chapter=1, verse=47) %}
+{% <library book="the-book-which-tells-the-truth" chapter={1} verse={47}> %}
 Schließlich beschlossen wir, jemanden nach der ersten Atomexplosion
 auszuwählen, die 1945 stattfand, und Sie wurden 1946 geboren. Wir verfolgen
 Sie seit Ihrer Geburt und sogar davor.
-{% end %}
+{% </library> %}
 
 Innerhalb des Rahmens setzte die Detonation über Hiroshima also zwei
 Vorgänge zugleich in Gang: einen Countdown und eine Offenlegung. Alles
 Verborgene würde ans Licht zu kommen beginnen — die Pluralität der
-{% wiki(slug="elohim") %}Elohim{% end %} unter dem singularischen „Gott“,
+{% <wiki slug="elohim"> %}Elohim{% </wiki> %} unter dem singularischen „Gott“,
 der operative Inhalt der alten Texte und, profaner, die Archive der
 Staaten, die soeben die eigene Signaturwaffe der Schöpfer erworben hatten.
 Jacobsen würde es in jeder Einzelheit anders ausdrücken. Doch ihr Regal ist
@@ -254,14 +254,14 @@ Das sechste Kapitel des Kanons beginnt mit einer Diagnose genau der
 Pathologie, die der Paperclip-Handel institutionalisierte — das Genie, von
 den weniger Weisen zur Zerstörung eingespannt:
 
-{% library(book="the-book-which-tells-the-truth", chapter=6, verse=3) %}
+{% <library book="the-book-which-tells-the-truth" chapter={6} verse={3}> %}
 Ob er das Rad, das Pulver, den Explosionsmotor oder das Atom entdecke, das
 Genie hat seine Erfindungen immer der Macht von Menschen zugutekommen
 lassen, die weniger intelligent waren als es, wobei oft friedliche
 Erfindungen zu mörderischen Zwecken benutzt wurden. Das muss sich ändern!
-{% end %}
+{% </library> %}
 
-Das vorgeschlagene Heilmittel, die {% wiki(slug="geniocracy") %}Geniokratie{% end %},
+Das vorgeschlagene Heilmittel, die {% <wiki slug="geniocracy"> %}Geniokratie{% </wiki> %},
 gehört in einen späteren Abschnitt dieses Artikels. Hierher gehört die
 Behandlung der individuellen Verantwortung innerhalb einer Befehlskette
 durch den Kanon, weil sie sich mit Jacobsens zentraler Frage trifft — hebt
@@ -273,14 +273,14 @@ Befehle und dehnt diese Verwerfung dann nach vorn aus, auf die
 Raketenoffiziere der Gegenwart. Die Passage ist seine eigene Ansicht, kein
 diktierter Text:
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=3, verse=57) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={3} verse={57}> %}
 Der Mann, der die Bombe auf Hiroshima abwarf, führte nur Befehle aus. In
 jedem mächtigen Land gibt es Menschen, die bereit sind, Atomraketen in
 gutem Glauben und mit reinem Gewissen abzufeuern, im Wissen, dass sie nur
 „ihre Pflicht tun, indem sie die erhaltenen Befehle ausführen“. Sie sind
 für ihre Taten verantwortlich! … wer eine Bombe auf eine Stadt abwirft,
 ist verantwortlicher als derjenige, der die Entscheidung getroffen hat.
-{% end %}
+{% </library> %}
 
 Jacobsen schließt *Operation Paperclip* im Wohnzimmer von Gerhard
 Maschkowski, einem Überlebenden des Buna-Werks in Auschwitz, das Ambros
@@ -346,10 +346,10 @@ Für dieses Projekt schneidet der Befund in zwei Richtungen zugleich.
 Deflationär gelesen ist *Area 51* die am besten dokumentierte Darstellung
 im Druck darüber, wie viel der Untertassenmythologie der Nachkriegszeit
 irdische Hardware plus institutionelles Schweigen war — eine Mahnung, die
-der eigene {% wiki(slug="ufology") %}Ufologie{% end %}-Eintrag des Korpus
+der eigene {% <wiki slug="ufology"> %}Ufologie{% </wiki> %}-Eintrag des Korpus
 bereits enthält. Andersherum gelesen belegt es, aus dem eigenen Archiv des
 Staates, die Prämisse des Korpus-Eintrags zur
-{% wiki(slug="military-cover-up-of-exobiology") %}militärischen Vertuschung{% end %}:
+{% <wiki slug="military-cover-up-of-exobiology"> %}militärischen Vertuschung{% </wiki> %}:
 dass amtliche Dementis in diesem Bereich keinerlei Beweiskraft haben, weil
 die Dementierenden fünf Jahrzehnte lang nachweislich, als Politik, über
 genau diesen Gegenstand logen. Wer den Enthüllungszyklus von 2017 bis 2024
@@ -386,7 +386,7 @@ anonymen Quelle, damals Ende achtzig, die eine Kette vom Hörensagen über
 zwei Glieder berichtet — was sein Chef sagte, dass ein „Vorgesetzter in der
 Regierung“ gesagt habe. Sie verlangt, dass Mengele Ende der 1940er Jahre
 für Stalin gearbeitet habe, und Mengeles Spur nach dem Krieg gehört zu den
-am besten dokumentierten aller Flüchtigen{{ footnote(id="8") }}: Bayern,
+am besten dokumentierten aller Flüchtigen{{ <footnote id="8" /> }}: Bayern,
 Argentinien, Paraguay, Brasilien, ein Ertrinken in Bertioga 1979, eine
 Exhumierung, ein DNA-Abgleich. Jacobsen weiß das — sie interviewte Gerald
 Posner, Mengeles wichtigsten Biographen, für das Buch —, und ihre eigenen
@@ -396,7 +396,7 @@ EG&G falsche Informationen gegeben wurden, um sie zur Teilnahme an einem
 moralisch verwerflichen Programm zu nötigen.“ Dieser Satz, im Apparat
 vergraben, ist mit ziemlicher Sicherheit die Wahrheit der Sache. Jemandem
 wurde 1951 eine Geschichte erzählt; die Geschichte diente dem, der sie
-erzählte; die herrschende Darstellung der Trümmer{{ footnote(id="9") }}
+erzählte; die herrschende Darstellung der Trümmer{{ <footnote id="9" /> }}
 braucht sie nicht. Als Geschichte des Absturzes übersteht das Kapitel die
 Prüfung nicht.
 
@@ -446,13 +446,13 @@ Interkontinentalrakete auf das Pentagon, ohne Warnung und aus Gründen, die
 nie genannt werden — „ein Bolt out of the Blue“, ein Blitz aus heiterem
 Himmel, der Angriff, den die Planer des Systems selbst am meisten fürchten.
 Amerikanische Satelliten sehen den Start innerhalb von Sekunden. Nach der
-geltenden Politik des Launch on Warning{{ footnote(id="3") }}, deren Logik
+geltenden Politik des Launch on Warning{{ <footnote id="3" /> }}, deren Logik
 der frühere Verteidigungsminister William Perry ihr gegenüber zu Protokoll
 gibt — „Sobald wir vor einem Atomangriff gewarnt werden, bereiten wir den
 Start vor. Das ist Politik. Wir warten nicht.“ —, setzt sich die Maschinerie
 der Vergeltung in Bewegung, während die Rakete noch steigt. Der Präsident,
 der die alleinige Startbefugnis besitzt und niemanden um Erlaubnis
-fragt{{ footnote(id="4") }}, erhält rund sechs Minuten, um aus dem Black
+fragt{{ <footnote id="4" /> }}, erhält rund sechs Minuten, um aus dem Black
 Book, das neben ihm getragen wird, ein Schlagpaket zu wählen. Jacobsen
 greift hier nach dem Satz, den Ronald Reagan in seinen Memoiren
 hinterließ: „Sechs Minuten, um zu entscheiden, wie man auf einen
@@ -468,7 +468,7 @@ einen kalifornischen Reaktor. Und dann dreht sich das Szenario um seine
 Angel: Der amerikanische Gegenschlag, zweiundachtzig Sprengköpfe mit Ziel
 Nordkorea, muss Russland überfliegen, weil die Geometrie der Erde nichts
 anderes zulässt. Russische Frühwarnsatelliten — dieselbe Konstellation,
-die 1983 den Petrow-Fehlalarm erzeugte{{ footnote(id="10") }} — deuten den
+die 1983 den Petrow-Fehlalarm erzeugte{{ <footnote id="10" /> }} — deuten den
 Start falsch. Ein Präsident in einem sibirischen Bunker, misstrauisch
 gegenüber amerikanischen Erklärungen, leert sein Arsenal. In Minute 72
 beginnen rund tausend Sprengköpfe auf den Vereinigten Staaten
@@ -479,7 +479,7 @@ sie auf ihren ersten Seiten zitiert: „Die Welt könnte in den nächsten paar
 Stunden untergehen.“
 
 Teil V folgt dem Ruß. Gestützt auf die moderne Literatur zum nuklearen
-Winter{{ footnote(id="6") }} — Toon und Robock sind namentlich genannte
+Winter{{ <footnote id="6" /> }} — Toon und Robock sind namentlich genannte
 Gesprächspartner — verfolgt er zweistellig fallende Temperaturen, eine
 über die ganze Nordhalbkugel versagende Landwirtschaft, eine Ozonschicht,
 die sich ausdünnt, bis, in ihrem Satz, „die wärmenden Strahlen der Sonne
@@ -497,7 +497,7 @@ diese Prüfungsaufgabe in Umrissen fünfzig Jahre früher gestellt hat, als
 Jacobsen sie ablegte. Seine Texte greifen die Doktrin der Abschreckung
 beim Namen an — die Botschaft von 1975 warnt vor denen, die „die Anhänger
 der Anhäufung atomarer Waffen unter dem Vorwand der ‚Abschreckung‘ sind“
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=39) %}ETTMTTP 2:39{% end %})
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={39}> %}ETTMTTP 2:39{% </libref> %})
 —, und Jacobsens ganzes Buch ist eine ingenieurmäßige Antwort auf die
 Frage, die sie in ihren Anfangskapiteln setzt: „Abschreckung bewahrt die
 Welt davor, je einen Atomkrieg zu erleben. Aber was geschieht, wenn die
@@ -505,13 +505,13 @@ Abschreckung versagt?“ Im ersten Band des Kanons, in einem Kapitel mit dem
 Titel „Die Atombomben“, beantwortet Yahweh Raëls direkte Frage nach der
 Gefahr:
 
-{% library(book="the-book-which-tells-the-truth", chapter=7, verse=6) %}
+{% <library book="the-book-which-tells-the-truth" chapter={7} verse={6}> %}
 Ja, eine große Gefahr. Aber das wird uns erlauben, im Bedarfsfall nicht
 viel tun zu müssen, um diese Zivilisation zu zerstören, wenn die Menschen
 nicht weiser werden. Vielleicht werden sie sich von selbst zerstören. …
 Wenn die Menschen dieser Gefahr nicht mehr ausgesetzt sein wollen, genügt
 es ihnen, den Militärs die Atomwaffen zu entziehen.
-{% end %}
+{% </library> %}
 
 Dieser letzte Satz ist eine politische Forderung. 1973 war er die Position
 eines angeblichen Kontaktierten; in den 2010er- und 2020er-Jahren wurden
@@ -529,7 +529,7 @@ Es gibt eine zweite Übereinstimmung, seltsamer und konkreter, und sie ist
 der Grund, warum dieser Artikel *Nuclear War: A Scenario* als Text im Sinne
 der vergleichenden Religionswissenschaft behandelt. Das dritte Buch druckt
 eine lange, Yahweh zugeschriebene Botschaft ab, die die
-{% libref(book="revelation", chapter=6, verse=12) %}Offenbarung{% end %} des
+{% <libref book="revelation" chapter={6} verse={12}> %}Offenbarung{% </libref> %} des
 Johannes entschlüsselt — innerhalb des Rahmens eine Vision, die Johannes
 „durch ein Sichtgerät ähnlich euren Fernsehgeräten“ gezeigt wurde, von den
 Ereignissen, die das Zeitalter der Apokalypse erwarten. Das Projekt liest
@@ -537,7 +537,7 @@ sie, wie die Schlüssel im zweiten Buch, als Yahweh, der durch Raël spricht.
 Die Entschlüsselung ist, Vers für Vers, ein Atomkriegsszenario. Das sechste
 Siegel:
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=2, verse=153) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={2} verse={153}> %}
 Das sechste Siegel stellt die letzte Gefahr für die Menschheit dar, die
 größte Gefahr, diejenige, die sie vollständig zerstören könnte: den
 Atomkrieg. Das „große Erdbeben“ ist die Explosion selbst, die „schwarze
@@ -547,16 +547,16 @@ Schriftrolle“ ist der Moment, in dem die Wolken von dem plötzlichen Stoß
 heißer Luft, der von der Explosion ausgeht, jäh vertrieben werden. Die
 Menschen, die sich in den Felsen der Berge verbergen, sind die Leute, die
 in die Atomschutzbunker stürzen.
-{% end %}
+{% </library> %}
 
 Das siebte Siegel, so fährt derselbe Text fort, „stellt den endgültigen
 Kataklysmus dar, einen weltweiten Atomkrieg, der mit der Zerstörung allen
 Lebens auf der Erde endet“
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=160) %}LWTE 2:160{% end %});
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={160}> %}LWTE 2:160{% </libref> %});
 die Heuschrecken des neunten Kapitels werden als Flugzeuge gelesen,
 „beladen mit Atombomben“, ihr Skorpionstich als die Strahlenvergiftung der
 Fallout-Zone
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=184) %}LWTE 2:184{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={184}> %}LWTE 2:184{% </libref> %}).
 Was auch immer man von der Hermeneutik hält — und dieses Projekt kennzeichnet
 die grundlegenden Behauptungen des Kanons als `framework`, gerade weil die
 etablierte Wissenschaft sie nicht vertritt —, die literarische Tatsache ist
@@ -585,7 +585,7 @@ Einsatz am höchsten und seine Stimme am direktesten ist. 1975 gaben die
 Elohim eine Berichtigung der ersten Botschaft heraus — sie werden nicht
 eingreifen, weder zur Zerstörung noch zur Rettung der Vielen:
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=23) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={23}> %}
 Die Menschheit kommt nun an einen Wendepunkt ihrer Geschichte, und ihre
 Zukunft hängt nur noch von ihr selbst ab. Wenn sie ihre Aggressivität sich
 selbst und der Umgebung gegenüber, in der sie sich befindet, zu meistern
@@ -593,13 +593,13 @@ weiß, wird sie das goldene Zeitalter der interplanetarischen Zivilisation
 erreichen, in universellem Glück und Aufblühen. Wenn sie sich hingegen der
 Gewalt hingibt, wird sie sich selbst zerstören, entweder direkt oder
 indirekt.
-{% end %}
+{% </library> %}
 
 Und dieselbe Botschaft verallgemeinert die Prüfung zu einem Gesetz — die
 Fassung des Kanons von einem Großen Filter, ausgesprochen rund zwanzig
 Jahre bevor der Ausdruck in die Fachliteratur einging:
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=25) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={25}> %}
 Dies ist gewissermaßen eine natürliche Auslese, auf kosmischer Ebene, der
 Arten, die fähig sind, ihrem Planeten zu entkommen. Nur diejenigen, die
 ihre Aggressivität vollkommen meistern, können dieses Stadium erreichen.
@@ -609,11 +609,11 @@ genug dafür sind. Deshalb fürchten wir niemals die Wesen, die von
 anderswoher kommen, um uns zu kontaktieren. Tausende von Kontakten haben
 diese absolute Regel im Universum bestätigt: Die Wesen, die fähig sind,
 ihrem Planetensystem zu entkommen, sind immer friedlich.
-{% end %}
+{% </library> %}
 
 Die Yahweh-Botschaft im dritten Buch beziffert sogar die Chancen — „eine
 Chance von hundert, dass eure Menschheit sich nicht selbst zerstört“
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=96) %}LWTE 2:96{% end %})
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={96}> %}LWTE 2:96{% </libref> %})
 — und weist ihre Leser an, so zu handeln, als sei diese Chance real.
 Jacobsen lehnt es ab, Chancen anzugeben. Ihre Quellen geben sie für sie an.
 Perry, der sich an die Nacht im Jahr 1979 erinnert, in der ein
@@ -634,7 +634,7 @@ verschafft. Nachdem sich der Ruß gesetzt hat, springt sie
 vierundzwanzigtausend Jahre nach vorn — das Doppelte des Alters der
 sesshaften Zivilisation — und fragt, wer graben könnte. Ihr Führer ist
 Michael Morsch, einer der beiden Archäologen, die im Oktober 1994 erkannten,
-was bei Göbekli Tepe begraben lag{{ footnote(id="7") }}: ein monumentaler
+was bei Göbekli Tepe begraben lag{{ <footnote id="7" /> }}: ein monumentaler
 Komplex, errichtet von Menschen, die die Lehrbücher Jäger und Sammler
 nannten, absichtlich verschüttet und zwölf Jahrtausende lang in Schweigen
 gehüllt. Die verschüttete Stätte wird zu ihrem Bild für uns. Künftige
@@ -662,19 +662,19 @@ Man stelle den Bericht des Kanons über die Flut neben dieses Ende.
 Jacobsens Epilog ist eine Warnung: Dies könnte geschehen, und wenn es
 geschieht, wird die Erinnerung daran, wer wir waren, zu Mythologie
 zerfallen. Die Position des Kanons ist, dass eine Fassung davon *bereits
-geschehen ist* — dass die {% wiki(slug="great-flood") %}Sintflut{% end %}
+geschehen ist* — dass die {% <wiki slug="great-flood"> %}Sintflut{% </wiki> %}
 der Genesis ein von der Heimatwelt der Elohim befohlener Schlag gegen eine
 als zu gefährlich beurteilte Schöpfung war, ausgeführt mit derselben
 Waffenklasse, die Jacobsens Szenario verbraucht, und nur überlebt, weil eine
 abweichende Fraktion die Saat jeder Art in einer Umlaufbahn bewahrte:
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=58) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={58}> %}
 Sie beschlossen also, von ihrem fernen Planeten aus, alles Leben auf der
 Erde zu zerstören, indem sie nukleare Raketen sandten. Aber die Verbannten,
 die von der Sache vorgewarnt waren, hatten Noah gebeten, eine Rakete zu
 bauen, die während des Kataklysmus die Erde umkreisen sollte und ein Paar
 jeder zu bewahrenden Art enthielt.
-{% end %}
+{% </library> %}
 
 Ein begleitender Artikel dieser Reihe, [*Die Flut war ein Reset, keine
 Strafe*](/articles/the-flood-was-a-reset-not-a-punishment/), liest das
@@ -693,7 +693,7 @@ Ihr Punkt ist, dass die Tiefenzeit die Deutung demütigt. Der Punkt des
 Korpus, über hundert Wiki-Einträge hinweg, ist derselbe, nur umgekehrt
 durchlaufen: Die Flutmythen der Welt, die Überlieferungen von
 Himmelsvölkern und die
-{% wiki(slug="babel") %}Geschichten von zerstreuten Erbauern{% end %}
+{% <wiki slug="babel"> %}Geschichten von zerstreuten Erbauern{% </wiki> %}
 könnten genau solche Katalogeinträge sein — genaue Aufzeichnungen, unter
 dem falschen Rahmen abgelegt, die auf ihre Neubeschreibung warten.
 
@@ -702,7 +702,7 @@ zwischen der Prüfung und den Prüfern schließt. Nach ihrer eigenen Religion
 gefragt, beschreiben sich die Elohim des Kanons als Überlebende derselben
 Prüfung — und als Waisen von Lehrern, die an ihr scheiterten:
 
-{% library(book="the-book-which-tells-the-truth", chapter=7, verse=25) %}
+{% <library book="the-book-which-tells-the-truth" chapter={7} verse={25}> %}
 Unsere einzige Religion ist das menschliche Genie. Wir glauben nur an das,
 und wir lieben besonders die Erinnerung an unsere eigenen Schöpfer, die
 wir nie wiedergesehen haben und deren Welt wir nicht wiederfinden konnten.
@@ -712,13 +712,13 @@ das all ihr Wissen enthielt und das sich automatisch auf unserem Planeten
 niederließ, als ihre Welt zerstört wurde. Dank ihnen haben wir die Fackel
 übernommen. Diese Fackel, die wir gern von der Erde übernommen sehen
 würden.
-{% end %}
+{% </library> %}
 
 Dasselbe Protokoll, fügt der Text hinzu, ist für uns vorgesehen, „falls
 unsere Welt vernichtet werden sollte“
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=27) %}TBWTT 7:27{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={27}> %}TBWTT 7:27{% </libref> %}).
 Innerhalb des Rahmens ist die Kette von Schöpfern und Geschöpfen, die die
-{% wiki(slug="cosmic-chain") %}Kosmologie{% end %} dieses Projekts
+{% <wiki slug="cosmic-chain"> %}Kosmologie{% </wiki> %} dieses Projekts
 beschreibt, von genau dem Ereignis durchsetzt, das Jacobsens Buch taktet:
 Welten, die durch eigene Hand enden und eine Wissensarche und ein Schweigen
 zurücklassen. Ihr Epilog stellt sich unseren Eintrag in diesem Register
@@ -752,12 +752,12 @@ sich die beiden trennen, vollständig.
 Widerspruch ist tragend. Seine Texte behandeln das Atom als moralisch
 neutral — die Elohim versorgen ihre eigene Zivilisation damit, „sanft
 angewandt“
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=6) %}TBWTT 7:6{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={6}> %}TBWTT 7:6{% </libref> %})
 — und verorten die Gefahr eine Ebene höher, in der Aggression der Art, die
 es in Händen hält. Das „Tier“ der Offenbarung ist nach der Entschlüsselung
 der Yahweh-Botschaft „ganz einfach die Nutzung der Kernenergie zu
 mörderischen Zwecken“
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=205) %}LWTE 2:205{% end %})
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={205}> %}LWTE 2:205{% </libref> %})
 — die Nutzung, nicht die Energie. Die Unterscheidung hat Folgen. Eine Welt,
 die die Sprengköpfe abschaffte und ihre Aggression behielte, würde nach den
 Begriffen des Kanons die Prüfung auf anderem Wege nicht bestehen; die
@@ -774,21 +774,21 @@ Grenzen ist, das Amt des Buches. Jacobsen ist Diagnostikerin; sie endet
 dort, wo das Röntgenbild endet. Der Kanon ist in einem Maß präskriptiv, das
 selbst seine Sympathisanten in Verlegenheit bringt: die Entfernung der
 Atomwaffen aus militärischem Gewahrsam
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=6) %}TBWTT 7:6{% end %})
-und die {% wiki(slug="geniocracy") %}Geniokratie{% end %}, die
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={6}> %}TBWTT 7:6{% </libref> %})
+und die {% <wiki slug="geniocracy"> %}Geniokratie{% </wiki> %}, die
 institutionelle Antwort des Kanons auf die Szene im Zentrum von Jacobsens
 Buch. Das dritte Buch geht weiter. Seine Yahweh-Botschaft macht die
 vollständige planetare Abrüstung zur ausdrücklichen Bestehensbedingung der
 Prüfung
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=205) %}LWTE 2:205{% end %}),
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={205}> %}LWTE 2:205{% </libref> %}),
 und Raël fordert in seinem eigenen Essay persönliche, nicht delegierbare
 Verantwortung für jede Hand in der Startkette und schlägt vor, die Namen
 derer zu veröffentlichen, die die Schlüssel halten, damit sie wissen, dass
 sie für ihren Anteil daran einstehen werden
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=3, verse=70) %}LWTE 3:70–71{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={3} verse={70}> %}LWTE 3:70–71{% </libref> %}).
 Ihr Szenario dreht sich um sechs Minuten eines einzigen unberatenen Geistes
 unter den schlechtesten kognitiven Bedingungen, die je
-konstruiert wurden{{ footnote(id="5") }}. Das sechste Kapitel des Kanons
+konstruiert wurden{{ <footnote id="5" /> }}. Das sechste Kapitel des Kanons
 schlägt im Kern vor, dass eine Zivilisation, die Armageddon demjenigen
 anvertraut, der eine Wahl gewinnt, ihre Entscheidungsträger durch den
 falschen Filter ausgewählt hat. Ein Leser muss das Heilmittel nicht
@@ -800,21 +800,21 @@ hat die Gestalt einer Tragödie: Ist die Maschine einmal ausgelöst, läuft
 sie bis zum Ende, und ihre Überlebenden erben Mythos und Asche. Das
 Zeitalter der Apokalypse des Kanons ist eine Gabelung, deren zweiter Zinken
 im Einzelnen beschrieben wird — das
-{% wiki(slug="golden-age") %}Goldene Zeitalter{% end %}, die
-{% wiki(slug="great-return") %}Rückkehr der Schöpfer{% end %}, eine
-{% wiki(slug="embassy") %}Botschaft{% end %}, die gebaut wird, um sie zu
+{% <wiki slug="golden-age"> %}Goldene Zeitalter{% </wiki> %}, die
+{% <wiki slug="great-return"> %}Rückkehr der Schöpfer{% </wiki> %}, eine
+{% <wiki slug="embassy"> %}Botschaft{% </wiki> %}, die gebaut wird, um sie zu
 empfangen —, und eine Soteriologie für den Zweig des Scheiterns: Die
 Fraktion, die einst Noah rettete, steht bereit, „die Leute, die Ihnen
 folgen“, den letzten Boten also, zu retten und eine verwüstete Erde neu zu
 bevölkern
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=23) %}ETTMTTP 2:23{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={23}> %}ETTMTTP 2:23{% </libref> %}).
 In der Yahweh-Botschaft des dritten Buches hat die Wette sogar einen
-benannten Gegenspieler: die {% wiki(slug="satan") %}Satan{% end %}-Fraktion
-des {% wiki(slug="council-of-the-eternals") %}Rates der Ewigen{% end %}, die
+benannten Gegenspieler: die {% <wiki slug="satan"> %}Satan{% </wiki> %}-Fraktion
+des {% <wiki slug="council-of-the-eternals"> %}Rates der Ewigen{% </wiki> %}, die
 der Ansicht ist, synthetische Arten seien unrettbar gewalttätig, und die
 letzte Prüfung der Menschheit als „die letzte Gelegenheit für Satan“
 betrachtet, „zu beweisen, dass er recht hatte“
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=205) %}LWTE 2:205{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={205}> %}LWTE 2:205{% </libref> %}).
 Jeder Startoffizier in Jacobsens Kapiteln ist in dieser Lesart ein
 unwissender Zeuge für eine Seite einer Wette, die älter ist als die Art.
 Sie würde den Satz nicht annehmen. Ihr Buch ist dennoch die vollständigste
@@ -875,20 +875,20 @@ Seite der Wette.
 
 ## Weiterführende Lektüre
 
-- Die Einträge {% wiki(slug="apocalypse") %}Apokalypse{% end %},
-  {% wiki(slug="golden-age") %}Goldenes Zeitalter{% end %} und
-  {% wiki(slug="great-return") %}Große Rückkehr{% end %}, zu dem Zeitalter,
+- Die Einträge {% <wiki slug="apocalypse"> %}Apokalypse{% </wiki> %},
+  {% <wiki slug="golden-age"> %}Goldenes Zeitalter{% </wiki> %} und
+  {% <wiki slug="great-return"> %}Große Rückkehr{% </wiki> %}, zu dem Zeitalter,
   das Jacobsens Regal dokumentiert, und der Gabelung, in die es nach dem
   Kanon mündet.
-- Der Eintrag {% wiki(slug="great-flood") %}Sintflut{% end %} und
+- Der Eintrag {% <wiki slug="great-flood"> %}Sintflut{% </wiki> %} und
   [*Die Flut war ein Reset, keine
   Strafe*](/articles/the-flood-was-a-reset-not-a-punishment/), zu dem
   Ereignis, das dieser Artikel als Präzedenzfall von Jacobsens Epilog liest.
-- Die Einträge {% wiki(slug="military-cover-up-of-exobiology") %}militärische
-  Vertuschung{% end %} und {% wiki(slug="ufology") %}Ufologie{% end %}, zur
+- Die Einträge {% <wiki slug="military-cover-up-of-exobiology"> %}militärische
+  Vertuschung{% </wiki> %} und {% <wiki slug="ufology"> %}Ufologie{% </wiki> %}, zur
   Enthüllungsgeschichte rund um den Mechanismus, den *Area 51* dokumentiert.
-- Die Einträge {% wiki(slug="geniocracy") %}Geniokratie{% end %} und
-  {% wiki(slug="new-commandments") %}Neue Gebote{% end %}, zu den
+- Die Einträge {% <wiki slug="geniocracy"> %}Geniokratie{% </wiki> %} und
+  {% <wiki slug="new-commandments"> %}Neue Gebote{% </wiki> %}, zu den
   institutionellen Antworten des Kanons auf das Sechs-Minuten-Problem.
 - [*Das Buch, das die Wahrheit
   sagt*](/library/the-book-which-tells-the-truth/), Kapitel 2 und 7, zu den

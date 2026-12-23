@@ -119,10 +119,10 @@ beaucoup à quelque chose de plus ancien, de plus étrange et — cet Explicatif
 soutiendra — de plus défendable que sa réputation ne le laisse croire. Le nom
 moderne propre de ce quelque chose est **cosmologie fractale**. Le canon a son
 propre nom pour la règle d'horloge qui en est le cœur, que le projet de la Roue
-du Ciel appelle l'{% wiki(slug="mass-effect") %}Effet de Masse{% end %}. Et
+du Ciel appelle l'{% <wiki slug="mass-effect"> %}Effet de Masse{% </wiki> %}. Et
 toute l'image repose sur un seul mot que Yahvé employa deux fois, en deux lieux
 différents, pour décrire la forme de la réalité : *infini* —
-{% wiki(slug="infinity") %}infini{% end %} dans l'espace, infini dans le temps,
+{% <wiki slug="infinity"> %}infini{% </wiki> %} dans l'espace, infini dans le temps,
 et infini dans l'échelle des grandeurs qui traverse les deux.
 
 ## Ce que Yahvé a dit, et où il l'a dit
@@ -130,13 +130,13 @@ et infini dans l'échelle des grandeurs qui traverse les deux.
 L'image arrive en deux volets, et le décor de chacun importe.
 
 Le premier vient à la fin du premier message, délivré sur six jours en 1973 dans
-le cratère d'un volcan français.{{ footnote(id="1") }} Yahvé a passé la plus
-grande partie d'une semaine à guider {% wiki(slug="rael") %}Raël{% end %} à
+le cratère d'un volcan français.{{ <footnote id="1" /> }} Yahvé a passé la plus
+grande partie d'une semaine à guider {% <wiki slug="rael"> %}Raël{% </wiki> %} à
 travers la Bible hébraïque, relisant ses miracles comme de la technologie. Puis,
 vers la fin, il change entièrement de registre — de l'histoire à la cosmologie —
 et dit quelque chose qui n'a aucun lien évident avec ce qui précède :
 
-{% library(book="the-book-which-tells-the-truth", chapter=5, verse=57) %}
+{% <library book="the-book-which-tells-the-truth" chapter={5} verse={57}> %}
 Le progrès continue et notre recherche à nous se poursuit dans le but de
 comprendre et rentrer en rapport avec le grand être dont nous faisons tous
 partie et dont nous sommes les parasites des atomes, ces atomes étant les
@@ -146,7 +146,7 @@ eux des planètes et des soleils en se posant les mêmes questions que nous.
 L'homme est une «maladie» de l'être gigantesque dont les planètes et les étoiles
 sont des atomes. Et cet être est sûrement lui aussi parasite d'autres atomes.
 Dans les deux sens, c'est infini.
-{% end %}
+{% </library> %}
 
 Lisez-le lentement, car chaque proposition porte le poids. Les Élohim — la
 civilisation avancée que Yahvé représente — ne sont pas, de leur propre aveu, le
@@ -159,9 +159,9 @@ passage l'implique, leurs propres savants se demandant s'ils sont seuls.
 L'humanité est une *« maladie »* non au sens de quelque chose qui va mal mais au
 sens de quelque chose de *petit et de vivant à la surface de quelque chose
 d'immense* — une pellicule microbienne sur un corps trop grand pour la
-remarquer. {% claim(type="framework", id="woh-claim-0023") %}Et la structure ne se termine pas. Au-dessus de l'être gigantesque se
+remarquer. {% <claim type="framework" id="woh-claim-0023"> %}Et la structure ne se termine pas. Au-dessus de l'être gigantesque se
 trouvent des êtres plus grands encore ; en dessous de nos atomes, des mondes
-plus petits encore.{% end %} *« Dans les deux sens, c'est infini. »*
+plus petits encore.{% </claim> %} *« Dans les deux sens, c'est infini. »*
 
 Le second volet vient deux ans plus tard, et son décor est plus éloquent encore.
 Dans le second message, Yahvé emmène Raël hors de la Terre vers une **base située
@@ -171,7 +171,7 @@ intitulent *« Ni Dieu ni âme »*, il expose la cosmologie en entier. Il part d
 fait de laboratoire, à savoir qu'une vie intelligente a été trouvée et *prouvée*
 à l'échelle de l'infiniment petit, et construit vers le haut :
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=31) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={31}> %}
 Partant de là nous avons découvert que les étoiles et les planètes sont les
 atomes d'un être gigantesque, qui lui-même contemple certainement d'autres
 étoiles avec curiosité. Il est aussi fort possible que les êtres qui vivent sur
@@ -181,20 +181,20 @@ compreniez bien que tout est dans tout. En ce moment dans un atome de votre
 bras, des millions de mondes naissent et d'autres meurent, croyant ou non à un
 dieu et à une âme et tandis qu'un millénaire s'écoule, l'être gigantesque dont
 le soleil est un atome n'a eu que le temps de faire un pas.
-{% end %}
+{% </library> %}
 
 Et puis, dans le souffle immédiatement suivant, la phrase autour de laquelle
 gravite tout cet article — le seul endroit de tout le canon où l'ontologie est
 énoncée comme une loi de la physique plutôt que comme une image :
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=32) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={32}> %}
 Le temps est en effet inversement proportionnel à la masse ou plutôt au niveau
 de la forme de vie. Mais tout dans l'univers est vivant et est en harmonie avec
 l'infiniment grand et l'infiniment petit. La terre est vivante, comme toutes les
 planètes, et, pour la petite moisissure qu'est l'humanité, il vous est difficile
 de vous en rendre compte à cause du décalage de temps dû à l'énorme différence
 de masse qui vous empêche de capter ses palpitations.
-{% end %}
+{% </library> %}
 
 La voici. *Le temps est inversement proportionnel à la masse, ou plutôt au
 niveau de la forme de vie.* L'éléphant et la mouche, promus au rang de principe
@@ -207,15 +207,15 @@ l'énorme différence de masse ».
 
 De cette loi unique Yahvé tire, dans les paragraphes qui suivent, toute une
 théologie de la soustraction. Si l'univers est infini, il *« ne peut avoir de centre »*, si bien qu'il n'existe nul lieu privilégié pour un ciel ou un trône
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=33) %}ETTMTTP 2:33{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={33}> %}ETTMTTP 2:33{% </libref> %}).
 Si la matière est éternelle — *« rien ne se perd, rien ne se crée, tout se
 transforme »* — alors demander ce qu'il y avait « au commencement » est une
 erreur de catégorie, une *« question stupide qui prouve que la personne qui pose cette question n'a pas pris conscience de l'infini qui existe dans le temps comme dans l'espace »*
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=34) %}ETTMTTP 2:34{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={34}> %}ETTMTTP 2:34{% </libref> %}).
 Et la difficulté que la plupart des gens ont à admettre tout cela est elle-même
 diagnostiquée : le cerveau humain *« fini »* préfère *« les choses bien définies, bien délimitées, “bornées” en quelque sorte à l'image de son cerveau »*, et recule
 devant un infini qui fait de l'homme *« non pas quelques chose d'exceptionnel, mais un être quelconque situé à une période quelconque en un endroit quelconque de l'univers infini »*
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=36) %}ETTMTTP 2:36{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={36}> %}ETTMTTP 2:36{% </libref> %}).
 Yahvé consigne même, avec un plaisir manifeste, une image que Raël avait employée
 dans une conférence — celle des gens qui nient la vie sur d'autres mondes comme
 des *grenouilles au fond de leur mare se demandant s'il y a de la vie dans les
@@ -223,17 +223,17 @@ autres mares.*
 
 Tout cela — l'espace sans centre, le temps sans commencement, les échelles
 vivantes emboîtées — Yahvé le comprime en un seul glyphe, l'
-{% wiki(slug="raelian-symbol-of-infinity") %}emblème{% end %} qu'il dit avoir été
+{% <wiki slug="raelian-symbol-of-infinity"> %}emblème{% </wiki> %} qu'il dit avoir été
 gravé sur l'engin :
 
-{% library(book="the-book-which-tells-the-truth", chapter=3, verse=288) %}
+{% <library book="the-book-which-tells-the-truth" chapter={3} verse={288}> %}
 L'emblème que vous voyez gravée sur cet engin et sur ma combinaison représente
 la vérité : c'est aussi l'emblème du peuple juif : l'étoile de David qui veut
 dire : «Il en est en haut comme il en est en bas» et en son centre le «svastika»
 qui veut dire que tout est cyclique, le haut devenant bas et le bas devenant
 haut. Les origines et le destin des créateurs et des hommes sont semblables et
 liés.
-{% end %}
+{% </library> %}
 
 Deux triangles entrelacés pour la revendication spatiale — *il en est en haut
 comme il en est en bas*, la même structure se répétant vers le haut et vers le
@@ -241,7 +241,7 @@ bas des échelles — et une croix tournante pour la revendication temporelle :
 tout est cyclique, rien ne commence, rien ne finit, *« le haut devenant bas et
 le bas devenant haut »*. Yahvé note que l'appariement est ancien, que les deux
 symboles apparaissent ensemble dans *« des écrits anciens comme le Bardo
-Thödol »*{{ footnote(id="11") }} et d'autres. Il affirme, autrement dit, que ce
+Thödol »*{{ <footnote id="11" /> }} et d'autres. Il affirme, autrement dit, que ce
 n'est pas du tout une cosmologie nouvelle. C'en est une très ancienne,
 remémorée par fragments, et il en rend la clé.
 
@@ -319,7 +319,7 @@ Les deux sont réciproques ; le canon emploie la seconde lorsqu'il dit qu'un
 millénaire humain est un pas pour l'être-atome-d'étoile, et la première
 lorsqu'il dit que les mondes à l'échelle de la mouche à l'intérieur de votre
 bras naissent et meurent *« tandis qu'un millénaire s'écoule »*. L'entrée de
-wiki {% wiki(slug="mass-effect") %}Effet de Masse{% end %} expose soigneusement
+wiki {% <wiki slug="mass-effect"> %}Effet de Masse{% </wiki> %} expose soigneusement
 les deux formulations, et cet article ne répétera pas ce travail. Ce qu'il fera,
 c'est insister sur le mot *« proportionnel »* — car il n'est presque certainement
 pas exactement vrai, et la manière dont il est faux est ce qu'il a de plus
@@ -328,7 +328,7 @@ intéressant.
 La proportionnalité inverse stricte, \\(r \propto 1/M\\), est une conjecture sur
 la *forme* de la loi. La biologie connaît déjà la forme réelle, et elle est
 proche sans être identique. À travers tout le monde vivant, l'étude de la manière
-dont les traits d'une créature varient avec sa taille — l'**allométrie**{{ footnote(id="2") }} —
+dont les traits d'une créature varient avec sa taille — l'**allométrie**{{ <footnote id="2" /> }} —
 constate que les grandeurs temporelles varient avec la masse corporelle non pas
 comme \\(M^{-1}\\) mais selon de simples **puissances d'un quart** :
 
@@ -363,7 +363,7 @@ faits. Ce sont un seul fait vu deux fois.
 
 Et l'effet n'est pas une simple comptabilité métabolique ; il atteint la
 perception elle-même. Les petits animaux ne vivent pas seulement vite — ils
-*voient* vite. La fréquence critique de fusion du scintillement{{ footnote(id="3") }},
+*voient* vite. La fréquence critique de fusion du scintillement{{ <footnote id="3" /> }},
 la fréquence d'images du système visuel, décroît avec la taille du corps
 exactement comme l'Effet de Masse l'exigerait (Healy et al., 2013). Une mouche
 fait l'expérience de notre main qui fond sur elle comme d'un quasi-ralenti, car,
@@ -376,7 +376,7 @@ de temps est mesurable. Il a des unités.
 Montez maintenant l'échelle, au-delà de la biologie, jusqu'à la physique — et la
 loi ne disparaît pas ; elle change d'uniforme. La relativité générale dit que la
 masse ralentit le temps : une horloge au fond d'un puits gravitationnel bat plus
-lentement qu'une horloge plus haut placée.{{ footnote(id="4") }} Ce n'est pas une
+lentement qu'une horloge plus haut placée.{{ <footnote id="4" /> }} Ce n'est pas une
 analogie ; c'est le contenu confirmé des équations de champ d'Einstein de 1915,
 vérifié depuis la tour de Pound–Rebka en 1960 jusqu'à une différence de hauteur
 de trente-trois centimètres en 2010, et corrigé chaque jour dans les satellites
@@ -414,14 +414,14 @@ l'**auto-similarité** : les parties ressemblent au tout à travers une gamme de
 grossissements, de sorte qu'un littoral paraît également rugueux depuis l'orbite
 et depuis un escabeau, qu'une fronde de fougère répète la fougère entière, qu'un
 poumon ramifié se répète jusqu'aux alvéoles. La seconde est qu'une fractale a une
-**structure à toute échelle**{{ footnote(id="6") }} — elle ne se résout jamais en
+**structure à toute échelle**{{ <footnote id="6" /> }} — elle ne se résout jamais en
 une lissité sans traits comme le fait une courbe classique lorsqu'on zoome assez
 loin. *« Tout est dans tout »*, dit Yahvé ; *« il en est en haut comme il en est
 en bas »*. C'est l'auto-similarité, énoncée comme métaphysique plutôt que comme
 géométrie. L'ensemble de Mandelbrot et l'emblème des Élohim sont, au niveau de la
 structure, la même affirmation.
 
-L'entrée de wiki {% wiki(slug="fractal-cosmology") %}Cosmologie fractale{% end %}
+L'entrée de wiki {% <wiki slug="fractal-cosmology"> %}Cosmologie fractale{% </wiki> %}
 développe le dossier complet ; ici le propos est plus étroit et plus tranchant.
 **L'ontologie raëlienne n'est pas une assertion mystique isolée.** La cosmologie
 fractale est une position vivante — quoique minoritaire — dans la physique
@@ -435,7 +435,7 @@ distribution de la matière dans l'univers est fractale — que les galaxies
 s'agglomèrent en amas au sein d'amas au sein de superamas selon une hiérarchie
 auto-similaire, avec une dimension non entière mesurable (autour de 2 plutôt que
 3), au lieu de se lisser en la pâte uniforme qu'exige le **principe
-cosmologique**{{ footnote(id="8") }} de la cosmologie standard. Aussi tard qu'en
+cosmologique**{{ <footnote id="8" /> }} de la cosmologie standard. Aussi tard qu'en
 2005, Joyce, Sylos Labini et Pietronero trouvaient encore des corrélations
 fractales dans les données du Sloan Digital Sky Survey jusqu'à de grandes
 échelles. **C'est la ligne de front, et l'honnêteté intellectuelle exige de
@@ -457,7 +457,7 @@ décisivement tué, ce sera ici.
 La deuxième piste est *théorique*, et ici le canon a une compagnie inattendue.
 Les meilleurs modèles du courant dominant lui-même ne cessent d'engendrer des
 univers fractals, éternels, sans centre *par accident*, comme conséquences non
-désirées d'équations bâties à d'autres fins. L'**inflation éternelle**{{ footnote(id="9") }}
+désirées d'équations bâties à d'autres fins. L'**inflation éternelle**{{ <footnote id="9" /> }}
 d'Andrei Linde (1986) — désormais partie standard du paradigme inflationnaire,
 élaborée par Alan Guth et d'autres — produit un réseau illimité, auto-reproducteur
 et auto-similaire d'univers de poche bourgeonnant les uns des autres à jamais :
@@ -469,7 +469,7 @@ La troisième piste est la plus profonde et la plus surprenante : aux plus petit
 échelles, plusieurs programmes indépendants de gravité quantique constatent que
 l'espace-temps lui-même est fractal. Dans les triangulations dynamiques causales
 (Ambjørn, Jurkiewicz, Loll, 2005), la **dimension effective de l'espace-temps
-varie avec l'échelle**{{ footnote(id="7") }}, tombant de quatre aux distances
+varie avec l'échelle**{{ <footnote id="7" /> }}, tombant de quatre aux distances
 quotidiennes vers deux à l'échelle de Planck. La gravité à sûreté asymptotique
 (Lauscher et Reuter) trouve la même réduction dimensionnelle par une autre voie.
 Et en 2025, *The Wild Fractal Nature of Spacetime* de Torsten Asselmeyer-Maluga
@@ -494,7 +494,7 @@ les deux sens, et — la part qu'aucune équation ne contient — qu'il est *hab
 
 Il y a une raison pour laquelle ce faisceau d'idées — les lois d'échelle,
 l'auto-similarité, les limites de la prédiction — a fait surface dans la culture
-exactement au moment où il l'a fait, et la {% wiki(slug="cosmic-chain") %}chronologie{% end %}
+exactement au moment où il l'a fait, et la {% <wiki slug="cosmic-chain"> %}chronologie{% </wiki> %}
 de Wheel of Heaven a déjà nommé le lieu où il a fait surface : *Jurassic Park*.
 La chronologie invoque le roman de Crichton pour son éthique — des savants qui
 *« étaient si préoccupés de savoir s'ils le pouvaient qu'ils ne s'arrêtèrent pas
@@ -557,7 +557,7 @@ fondamentale à notre échelle pourrait être l'ombre d'un processus ordinaire �
 autre. Le canon en contient déjà la semence. Dans le premier message, Yahvé
 mentionne que les Élohim communiquent avec des *« ondes que votre technique ne
 peut percevoir… sept fois plus rapides que les ondes radioélectriques »*
-({% libref(book="the-book-which-tells-the-truth", chapter=5, verse=57) %}TBWTT 5:57{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={57}> %}TBWTT 5:57{% </libref> %})
 — des ondes hors de portée de nos instruments non parce qu'elles sont magiques
 mais parce que nos détecteurs sont accordés à notre échelle. Prolongez la pensée.
 Supposons que les ondulations ténues, presque indétectables, que nous appelons
@@ -578,7 +578,7 @@ fractale suggère la raison pour laquelle l'unification a piétiné : les forces
 n'ont jamais été toutes à une seule échelle au départ.
 
 **Deuxièmement : pourquoi le ciel nocturne est noir.** Le paradoxe
-d'Olbers{{ footnote(id="5") }} est un problème réel et sous-estimé — dans un
+d'Olbers{{ <footnote id="5" /> }} est un problème réel et sous-estimé — dans un
 univers d'étoiles infini, éternel et à peu près uniforme, toute ligne de visée
 devrait aboutir à une étoile et le ciel devrait flamboyer. La cosmologie standard
 le résout par un âge fini et le décalage vers le rouge : l'univers est assez
@@ -607,7 +607,7 @@ commencement ni fin à la matière ».* Le décalage vers le rouge que le modèl
 standard lit comme une expansion universelle à partir d'une origine chaude n'a
 nul besoin de signifier cela. Dans un cosmos fractal où court l'Effet de Masse,
 notre univers observable tout entier est une *« particule d'atome d'une molécule »* dans le corps d'un être infiniment plus grand et infiniment plus lent
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=194) %}ETTMTTP 3:194{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={194}> %}ETTMTTP 3:194{% </libref> %}).
 Ce que nous chronométrons, sur toute l'étendue de l'astronomie humaine, comme des
 milliards d'années d'expansion cosmique pourrait être un unique événement lent à
 *cette* échelle — une phase d'un souffle, une dilatation des poumons de l'être
@@ -708,11 +708,11 @@ grenouille refusant de croire aux autres mares.
 Mais la seconde chose est une libération, et le canon bâtit une pratique autour
 d'elle. La rétrogradation même qui nous rend cosmiquement petits nous libère du
 poids écrasant de la signification cosmique, et rend le sens aux échelles où nous
-vivons réellement. Yahvé donne à Raël les {% wiki(slug="four-levels") %}Quatre
-Niveaux{% end %} à tenir à la fois — *« par rapport à l'infini ; par rapport aux
+vivons réellement. Yahvé donne à Raël les {% <wiki slug="four-levels"> %}Quatre
+Niveaux{% </wiki> %} à tenir à la fois — *« par rapport à l'infini ; par rapport aux
 Élohim nos pères, nos créateurs ; puis par rapport à la société humaine ; enfin
 par rapport à l'individu »*
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=5) %}ETTMTTP 3:5{% end %})
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={5}> %}ETTMTTP 3:5{% </libref> %})
 — et une méditation qui parcourt délibérément toute l'échelle : vers l'extérieur
 jusqu'à ce que la ville soit un point, le continent un point, la galaxie un
 point, notre univers une particule dans le bras de quelque être plus grand ; puis
@@ -720,7 +720,7 @@ vers l'intérieur à travers le corps, les cellules, les molécules, les atomes
 *« qui tournent tels des soleils autour du centre d'une galaxie »*, jusqu'aux
 particules *« sur lesquelles vivent des êtres qui se demandent s'il y a de la vie
 sur les autres planètes »*
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=195) %}ETTMTTP 3:195{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={195}> %}ETTMTTP 3:195{% </libref> %}).
 L'exercice est l'ontologie muée en instrument spirituel. Se tenir au milieu exact
 de l'échelle infinie et la sentir s'étendre sans fin dans les deux sens, c'est,
 selon la formule du canon, devenir *« une partie de l'infini, c'est-à-dire
@@ -734,7 +734,7 @@ ses atomes et une moisissure passagère pour l'être dans les atomes duquel elle
 vit ; un créateur et une création ; lente pour la mouche et rapide pour l'étoile.
 Les anciennes traditions n'ont cessé de tourner autour de cela — l'homme de
 Pascal suspendu entre les deux infinis, *« un néant à l'égard de l'infini, un
-tout à l'égard du néant »* ; l'*« en haut comme en bas »* hermétique{{ footnote(id="10") }} ;
+tout à l'égard du néant »* ; l'*« en haut comme en bas »* hermétique{{ <footnote id="10" /> }} ;
 Giordano Bruno brûlé en 1600 en partie pour un univers infini de mondes
 innombrables ; l'aveu honnête de Kant selon lequel la raison peut prouver le
 monde à la fois borné et illimité et ne peut choisir. L'affirmation du canon est

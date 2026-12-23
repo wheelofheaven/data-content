@@ -27,19 +27,21 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "נביא ערבי, מייסד הקהילה הדתית שהפכה לאסלאם"
-arabic = "<span class=\"arabic\">مُحَمَّد ٱبْن عَبْد ٱللَّٰه</span> *Muḥammad ibn ʿAbd Allāh*"
-name_meaning = "*Muḥammad* — »המשובח« או »מי שמשבחים אותו«, מן השורש הערבי *ḥ-m-d* »לשבח«"
-birth = "בסביבות 570 לספירה במכה (»שנת הפיל« המסורתית)"
-death = "8 ביוני 632 לספירה (12 ברביע אל־אוול, שנת 11 להג'רה) במדינה, בגיל 62 לערך"
-lineage = "חמולת בני האשם משבט קורייש; האב עבד אללה בן עבד אל־מוטלב (מת לפני הולדת מוחמד); האם אמינה בת והב (מתה בסביבות 576 לספירה); גודל בידי סבו מצד אביו עבד אל־מוטלב עד בסביבות 578, ואחר כך בידי דודו מצד אביו אבו טאלב"
-first_revelation = "בסביבות 610 לספירה במערת חירא (Ghār Ḥirāʾ) בג'בל א־נור ליד מכה, בגיל 40 לערך; סורת אל־עלק (קוראן 96:1–5), הפותחת בציווי *Iqraʾ* (»קרא«) שמסר המלאך ג'בריל (גבריאל)"
-hijra = "622 לספירה — ההגירה ממכה ליתרב (לימים מדינה), שייסדה את הלוח האסלאמי (שנת 1 להג'רה = השנה שהתחילה בהג'רה)"
-key_meccan_episodes = "ההתגלות הראשונה בחירא; חדיג'ה כמאמינה הראשונה; רדיפת המאמינים המוקדמת; האסרא והמעראג' (מסע הלילה והעלייה השמיימה); שנת האבל (619 לספירה — מות חדיג'ה ואבו טאלב)"
-key_medinan_episodes = "אמנת מדינה; קרב בדר (624); קרב אוחד (625); קרב החפיר (627); הסכם חודייבייה (628); כיבוש מכה (630); עליית הפרידה לרגל (632)"
-revelation_text = "הקוראן (<span class=\"arabic\">القرآن</span> *al-Qurʾān*), 114 סורות, שנמסרו במשך 22 שנה (בסביבות 610–632 לספירה); קודש טקסטואלית בימי הח'ליפה השלישי עות'מאן בן עפאן בסביבות 650 לספירה"
-hadith_tradition = "האמרות, המעשים וההסכמות השתוקות המיוחסים למוחמד, שנמסרו בשרשראות מוסרים (*isnād*) וקובצו בקבצים קנוניים במאה ה־9 לספירה — *Ṣaḥīḥ al-Bukhārī*, *Ṣaḥīḥ Muslim* וארבעת קובצי הסונן במסורת הסונית; *al-Kāfī* וקבצים אחרים במסורת השיעית"
-framework_significance = "אחד השליחים שהקאנון מונה ליד שולחנו של יהוה (ETTMTTP-2:64), מבין כארבעים נציגים שאינו מוסר להם רשימה או סדר; אירוע ההתגלות במערת חירא משמר תוכן מבצעי על מגע עם האלוהים בסוף עידן הדגים; האסרא והמעראג' משמרים תוכן מבצעי על אירוע העלאה בכלי טיס, הדומה להעלאות של חנוך ואליהו"
+rows = [
+    ["type", "נביא ערבי, מייסד הקהילה הדתית שהפכה לאסלאם"],
+    ["arabic", "<span class=\"arabic\">مُحَمَّد ٱبْن عَبْد ٱللَّٰه</span> *Muḥammad ibn ʿAbd Allāh*"],
+    ["name_meaning", "*Muḥammad* — »המשובח« או »מי שמשבחים אותו«, מן השורש הערבי *ḥ-m-d* »לשבח«"],
+    ["birth", "בסביבות 570 לספירה במכה (»שנת הפיל« המסורתית)"],
+    ["death", "8 ביוני 632 לספירה (12 ברביע אל־אוול, שנת 11 להג'רה) במדינה, בגיל 62 לערך"],
+    ["lineage", "חמולת בני האשם משבט קורייש; האב עבד אללה בן עבד אל־מוטלב (מת לפני הולדת מוחמד); האם אמינה בת והב (מתה בסביבות 576 לספירה); גודל בידי סבו מצד אביו עבד אל־מוטלב עד בסביבות 578, ואחר כך בידי דודו מצד אביו אבו טאלב"],
+    ["first_revelation", "בסביבות 610 לספירה במערת חירא (Ghār Ḥirāʾ) בג'בל א־נור ליד מכה, בגיל 40 לערך; סורת אל־עלק (קוראן 96:1–5), הפותחת בציווי *Iqraʾ* (»קרא«) שמסר המלאך ג'בריל (גבריאל)"],
+    ["hijra", "622 לספירה — ההגירה ממכה ליתרב (לימים מדינה), שייסדה את הלוח האסלאמי (שנת 1 להג'רה = השנה שהתחילה בהג'רה)"],
+    ["key_meccan_episodes", "ההתגלות הראשונה בחירא; חדיג'ה כמאמינה הראשונה; רדיפת המאמינים המוקדמת; האסרא והמעראג' (מסע הלילה והעלייה השמיימה); שנת האבל (619 לספירה — מות חדיג'ה ואבו טאלב)"],
+    ["key_medinan_episodes", "אמנת מדינה; קרב בדר (624); קרב אוחד (625); קרב החפיר (627); הסכם חודייבייה (628); כיבוש מכה (630); עליית הפרידה לרגל (632)"],
+    ["revelation_text", "הקוראן (<span class=\"arabic\">القرآن</span> *al-Qurʾān*), 114 סורות, שנמסרו במשך 22 שנה (בסביבות 610–632 לספירה); קודש טקסטואלית בימי הח'ליפה השלישי עות'מאן בן עפאן בסביבות 650 לספירה"],
+    ["hadith_tradition", "האמרות, המעשים וההסכמות השתוקות המיוחסים למוחמד, שנמסרו בשרשראות מוסרים (*isnād*) וקובצו בקבצים קנוניים במאה ה־9 לספירה — *Ṣaḥīḥ al-Bukhārī*, *Ṣaḥīḥ Muslim* וארבעת קובצי הסונן במסורת הסונית; *al-Kāfī* וקבצים אחרים במסורת השיעית"],
+    ["framework_significance", "אחד השליחים שהקאנון מונה ליד שולחנו של יהוה (ETTMTTP-2:64), מבין כארבעים נציגים שאינו מוסר להם רשימה או סדר; אירוע ההתגלות במערת חירא משמר תוכן מבצעי על מגע עם האלוהים בסוף עידן הדגים; האסרא והמעראג' משמרים תוכן מבצעי על אירוע העלאה בכלי טיס, הדומה להעלאות של חנוך ואליהו"],
+]
 +++
 
 **Muhammad ibn Abdullah** (Arabic <span class="arabic">مُحَمَّد ٱبْن عَبْد ٱللَّٰه</span>, *Muḥammad ibn ʿAbd Allāh*; c. 570 – 8 June 632 CE) was the Arabian prophet who founded the religious community that became **Islam**, the reciter of the **Qur'an** over a 22-year period of revelation (c. 610–632 CE), and the political leader who unified the Arabian Peninsula under the *ummah* polity during the last decade of his life. He is recognised by approximately one quarter of the contemporary human population — roughly 1.9 billion Muslims worldwide — as the final messenger (*khātam al-anbiyāʾ*, the "Seal of the Prophets") of the prophetic lineage that includes Ibrahim (Abraham), Musa (Moses), Dawud (David), Isa (Jesus), and the broader sequence of figures named in the Qur'an and the Hadith literature. Islam, the religious community he founded, is the second-largest religious tradition in the contemporary world after Christianity and is the principal religious affiliation of approximately fifty contemporary nation-states.
@@ -163,7 +165,7 @@ The framework's reading of Muhammad is developed within the canon's account of t
 
 ### Muhammad among the representatives at the table
 
-{% claim(type="framework", id="woh-claim-0038") %}In the canon, the prophets were operational interlocutors between the Elohim and specific peoples and eras, each delivering the message in the register his era and culture could carry.{% end %} The canon seats some forty representatives of the religions created after the Elohim's contacts at Yahweh's table (ETTMTTP-2:64) and gives no roster of the forty and no order among them. It calls Raël himself "the last of the line of the prophets" (ETTMTTP-3:257), a claim that both parallels and diverges from the Islamic identification of Muhammad as the *khātam al-anbiyāʾ*.
+{% <claim type="framework" id="woh-claim-0038"> %}In the canon, the prophets were operational interlocutors between the Elohim and specific peoples and eras, each delivering the message in the register his era and culture could carry.{% </claim> %} The canon seats some forty representatives of the religions created after the Elohim's contacts at Yahweh's table (ETTMTTP-2:64) and gives no roster of the forty and no order among them. It calls Raël himself "the last of the line of the prophets" (ETTMTTP-3:257), a claim that both parallels and diverges from the Islamic identification of Muhammad as the *khātam al-anbiyāʾ*.
 
 The framework's adopted reading does not propose a list of the forty; the corpus's [List of prophets and religions](../list-of-prophets-and-religions/) catalogues candidates across the major traditions. Of the pre-Muhammad figures below, the canon names Moses, Elijah, Ezekiel, the Buddha and Jesus (ETTMTTP-2:64, 3:257); Enoch, Noah, Abraham and Zoroaster are the corpus's candidates, not canon-named prophets. The pre-Muhammad figures the corpus discusses include: **Enoch** (antediluvian period), **Noah** (deluge period), **Abraham** (early second-millennium BCE, Age of Aries beginning), **Moses** (13th century BCE, Age of Aries middle period), **Elijah** (9th century BCE, Age of Aries late period — treated in the dedicated [Elijah](../elijah/) entry), **Ezekiel** (6th century BCE, Age of Aries-Pisces transition), **Zoroaster** (date contested, possibly mid-second millennium BCE or 6th century BCE), **the Buddha** (5th century BCE, early Age of Pisces), **Jesus** (1st century CE, early Age of Pisces) — treated in the dedicated [Jesus](../jesus/) entry — and **Muhammad** (7th century CE, mid Age of Pisces).
 

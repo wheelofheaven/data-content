@@ -29,18 +29,20 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Biblische Gestalt; wichtigster menschlicher Partner der verbannten Luzifer-Fraktion bei der Bewahrungsoperation der Arche"
-hebrew_name = "נֹחַ (Noaḥ, ‚Ruhe, Trost‘)"
-biblical_dating = "Zeitalter der Zwillinge in der Chronologie des Korpus (ca. 6.690 v. Chr.); traditionelle Chronologien der Genesis setzen die Sintflut im Rahmen von Ussher und der Septuaginta zwischen ca. 2300 und ca. 3000 v. Chr. an"
-principal_source = "*Das Buch, das die Wahrheit sagt* (Vorilhon, 1974), Abschnitt ‚Die Sintflut‘; zusammengeführt in *Botschaft der Designer* (2005)"
-mesopotamian_counterparts = "Ziusudra (sumerisch), Atra-ḫasīs und Utnapischtim (akkadisch) — die Gestalt des Flutüberlebenden, die der Bericht der Genesis umarbeitet"
-ark_reading = "Hebräisch *tevah* (eine versiegelte Truhe, kein Boot); gelesen als abgeschirmtes Fahrzeug, „über die Erde emporgehoben“ (Genesis 7,17), dessen Ladung genetische Proben statt physischer Tierpaare waren"
-post_flood_covenant = "Gelesen als private Vereinbarung zwischen den verbannten Schöpfern vor Ort und Noahs Familie (Genesis 9), unterschieden vom Rat auf dem Heimatplaneten, dessen Überraschung bei Babel seine Getrenntheit zeigt"
-distinguished_from = "Die etablierte Lesart vom gerechten Rest; die quellenkritische Lesart der Urkundenhypothese; die jung-erdkreationistische Lesart einer wörtlichen globalen Flut"
+rows = [
+    ["type", "Biblische Gestalt; wichtigster menschlicher Partner der verbannten Luzifer-Fraktion bei der Bewahrungsoperation der Arche"],
+    ["hebrew_name", "נֹחַ (Noaḥ, ‚Ruhe, Trost‘)"],
+    ["biblical_dating", "Zeitalter der Zwillinge in der Chronologie des Korpus (ca. 6.690 v. Chr.); traditionelle Chronologien der Genesis setzen die Sintflut im Rahmen von Ussher und der Septuaginta zwischen ca. 2300 und ca. 3000 v. Chr. an"],
+    ["principal_source", "*Das Buch, das die Wahrheit sagt* (Vorilhon, 1974), Abschnitt ‚Die Sintflut‘; zusammengeführt in *Botschaft der Designer* (2005)"],
+    ["mesopotamian_counterparts", "Ziusudra (sumerisch), Atra-ḫasīs und Utnapischtim (akkadisch) — die Gestalt des Flutüberlebenden, die der Bericht der Genesis umarbeitet"],
+    ["ark_reading", "Hebräisch *tevah* (eine versiegelte Truhe, kein Boot); gelesen als abgeschirmtes Fahrzeug, „über die Erde emporgehoben“ (Genesis 7,17), dessen Ladung genetische Proben statt physischer Tierpaare waren"],
+    ["post_flood_covenant", "Gelesen als private Vereinbarung zwischen den verbannten Schöpfern vor Ort und Noahs Familie (Genesis 9), unterschieden vom Rat auf dem Heimatplaneten, dessen Überraschung bei Babel seine Getrenntheit zeigt"],
+    ["distinguished_from", "Die etablierte Lesart vom gerechten Rest; die quellenkritische Lesart der Urkundenhypothese; die jung-erdkreationistische Lesart einer wörtlichen globalen Flut"],
+]
 +++
 
 **Noah** (Hebrew נֹחַ, *Noaḥ*, "rest" or "comfort") is the flood-survivor
-patriarch of {% wiki(slug="genesis") %}Genesis{% end %} 5–9: the man instructed
+patriarch of {% <wiki slug="genesis"> %}Genesis{% </wiki> %} 5–9: the man instructed
 to build an ark, preserve a remnant of life through a world-destroying
 cataclysm, and repopulate the earth afterward. In the Wheel of Heaven framework
 he is read as an Eden-lineage human — the on-the-ground partner of the exiled
@@ -105,11 +107,11 @@ The framework takes the Genesis account as a compressed, partly misremembered
 record of a real event and reads its details operationally, following the
 articulation in *The Book Which Tells the Truth*.
 
-**The flood as a Council-ordered strike.** {% claim(type="framework", id="woh-claim-0010") %}On the canon's reading the cataclysm
+**The flood as a Council-ordered strike.** {% <claim type="framework" id="woh-claim-0010"> %}On the canon's reading the cataclysm
 was not weather but a deliberate military action: the home-world
 [Council of the Eternals](../council-of-the-eternals/) resolved to destroy the
 antediluvian [Eden](../eden/) civilisation that had grown up on Earth under the
-continuing tutelage of the exiled creators.{% end %} The Genesis 7:11 imagery — the
+continuing tutelage of the exiled creators.{% </claim> %} The Genesis 7:11 imagery — the
 "fountains of the great deep" broken up, the "windows of heaven" opened — is read
 as the mechanical signature of high-energy weapons rather than as
 meteorological metaphor, and the 150-day interval (Genesis 7:24) as the interval

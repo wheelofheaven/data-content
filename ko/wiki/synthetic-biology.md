@@ -25,14 +25,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "살아 있는 체계에 적용되는 공학 분야"
-parent_field = "생명 공학"
-sister_fields = "유전공학; 합성 유전체학; 제노생물학"
-distinguishing_feature = "공학 분야의 실천(표준화, 모듈화, 추상화, 설계–제작–시험 주기)을 생물 체계에 적용함"
-foundational_milestones = "리프레실레이터(엘로위츠와 라이블러, 2000); 유전자 토글 스위치(가드너, 캔터, 콜린스, 2000); 최초의 바이러스 유전체 합성(위머, 2002); 바이오브릭스 표준과 표준 생물학적 부품 등록소(나이트, 2003); iGEM(2004); 반합성 아르테미시닌(키슬링 연구진, 2005년 이후); JCVI-syn1.0(2010)"
-key_techniques = "유전자 회로 설계; 대사 경로 공학; 단백질 공학(합리적 설계와 유도 진화); 무세포 반응 체계; CRISPR 기반 회로 구축"
-current_status = "활발한 과학 분야; 의약품, 식품, 소재, 산업용 화학 물질에 상업적으로 적용됨; 수십억 달러 규모의 산업 부문"
-framework_significance = "그 공학 분야의 어휘와 방법이 라엘리안 원전 자료에 나오는 엘로힘의 작업에 대한 작전적 묘사와 가장 직접적으로 일치하는 분야"
+rows = [
+    ["type", "살아 있는 체계에 적용되는 공학 분야"],
+    ["parent_field", "생명 공학"],
+    ["sister_fields", "유전공학; 합성 유전체학; 제노생물학"],
+    ["distinguishing_feature", "공학 분야의 실천(표준화, 모듈화, 추상화, 설계–제작–시험 주기)을 생물 체계에 적용함"],
+    ["foundational_milestones", "리프레실레이터(엘로위츠와 라이블러, 2000); 유전자 토글 스위치(가드너, 캔터, 콜린스, 2000); 최초의 바이러스 유전체 합성(위머, 2002); 바이오브릭스 표준과 표준 생물학적 부품 등록소(나이트, 2003); iGEM(2004); 반합성 아르테미시닌(키슬링 연구진, 2005년 이후); JCVI-syn1.0(2010)"],
+    ["key_techniques", "유전자 회로 설계; 대사 경로 공학; 단백질 공학(합리적 설계와 유도 진화); 무세포 반응 체계; CRISPR 기반 회로 구축"],
+    ["current_status", "활발한 과학 분야; 의약품, 식품, 소재, 산업용 화학 물질에 상업적으로 적용됨; 수십억 달러 규모의 산업 부문"],
+    ["framework_significance", "그 공학 분야의 어휘와 방법이 라엘리안 원전 자료에 나오는 엘로힘의 작업에 대한 작전적 묘사와 가장 직접적으로 일치하는 분야"],
+]
 +++
 
 **Synthetic biology** is the engineering-discipline branch of contemporary [life engineering](../life-engineering/). It applies engineering methods — standardisation, modularity, abstraction, characterisation, and design–build–test cycles — to the construction of biological systems with predetermined properties. The field is distinguished from older [genetic engineering](../genetic-engineering/), which it overlaps and extends, by its programmatic commitment to genuine engineering-discipline practice rather than the case-by-case empirical approach that characterised most pre-2000 biological-modification work; and from [synthetic genomics](../synthetic-genomics/), which it overlaps and includes, by its concern with sub-systems and components in addition to complete genomes.
@@ -285,7 +287,7 @@ The corpus's reading of synthetic biology sits within a broader landscape of how
 
 The mainstream scientific reading of synthetic biology treats the field as a contemporary engineering discipline with substantial scientific and commercial potential but without metaphysical or theological implications. The field is interpreted within the standard scientific worldview: living systems are products of evolution, the engineering of living systems is a contemporary human capability with practical implications, and the broader questions of meaning are not within the field's scope. This is the reading adopted by essentially all of the scientific literature on the field and is the framework against which any alternative reading must be measured.
 
-The corpus's reading does not contest the mainstream scientific reading's accuracy at the level of empirical facts; the field is what the mainstream literature describes it as. What the corpus's reading contests is the interpretive frame within which those facts are placed. {% claim(type="inferred", id="woh-claim-0065") %}The corpus reads the contemporary emergence of synthetic biology as the present-day local instance of a capability the source material attributes to a non-terrestrial civilisation in deep antiquity{% end %}; the mainstream scientific reading treats the contemporary emergence as the autonomous achievement of contemporary human science. The two readings are not necessarily contradictory at the level of empirical fact but are substantially different at the level of interpretive significance.
+The corpus's reading does not contest the mainstream scientific reading's accuracy at the level of empirical facts; the field is what the mainstream literature describes it as. What the corpus's reading contests is the interpretive frame within which those facts are placed. {% <claim type="inferred" id="woh-claim-0065"> %}The corpus reads the contemporary emergence of synthetic biology as the present-day local instance of a capability the source material attributes to a non-terrestrial civilisation in deep antiquity{% </claim> %}; the mainstream scientific reading treats the contemporary emergence as the autonomous achievement of contemporary human science. The two readings are not necessarily contradictory at the level of empirical fact but are substantially different at the level of interpretive significance.
 
 ### The transhumanist and futurist readings
 

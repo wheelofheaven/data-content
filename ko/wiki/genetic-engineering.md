@@ -27,15 +27,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "유전 물질을 도입·변경·전달하기 위해 생물의 유전 물질을 의도적으로 수정하는 과학 분야"
-foundational_period = "1970년대 초 — 폴 버그의 최초 재조합 DNA 분자(1972); 스탠리 코언과 허버트 보이어의 재조합 DNA를 이용한 최초의 성공적인 세균 형질전환(1973); 아실로마 회의(1975년 2월)"
-foundational_figures = "폴 버그(스탠퍼드, 재조합 DNA, 1980년 노벨상); 스탠리 코언(스탠퍼드)과 허버트 보이어(UCSF)(코언-보이어 기법, 1973); 베르너 아르버, 대니얼 네이선스, 해밀턴 스미스(제한 효소, 1978년 노벨상); 프레더릭 생어(DNA 염기서열 분석, 1980년 두 번째 노벨상); 캐리 멀리스(PCR, 1993년 노벨상); 제니퍼 다우드나와 에마뉘엘 샤르팡티에(CRISPR-Cas9, 2020년 노벨상)"
-foundational_techniques = "제한 효소; DNA 연결 효소; 벡터로서의 플라스미드; 세균 형질전환; 중합효소 연쇄 반응(PCR); DNA 염기서열 분석(생어 방법, 이후의 차세대 염기서열 분석); 겔 전기영동"
-contemporary_techniques = "CRISPR-Cas9(유전체 편집, 2012년 이후), CRISPR-Cas12·CRISPR-Cas13(변종 시스템), 염기 편집, 프라임 편집, TALEN(전사 활성인자 유사 효과기 뉴클레아제), 징크 핑거 뉴클레아제, 유전자 드라이브, mRNA 기술(COVID-19 백신 대응 중 급속히 발전)"
-regulatory_framework = "NIH 재조합 DNA 분자 연구 지침(1976, 정기 개정), USDA·FDA·EPA 규제 권한(미국), 더 엄격한 EU 체계, 바이오안전성에 관한 카르타헤나 의정서(2003), 대부분의 관할권에 걸친 국가별 차이, 유전 가능한 인간 유전체 편집의 논쟁적 지위"
-major_applications = "의료(1978년 이후의 재조합 인슐린, 재조합 치료 단백질, 유전자 치료, CAR-T 세포 치료, mRNA 백신); 농업(Bt 작물, 라운드업 레디 작물, 황금쌀, 더 넓은 GMO 산업); 산업(바이오플라스틱, 바이오 연료, 재조합 효소); 연구(모델 생물, 녹아웃/녹인 연구, 세포 재프로그래밍)"
-related_disciplines = "합성생물학; 합성 유전체학; 팬트로피; 생명 공학(더 넓은 상위 개념); 세포생물학; 분자생물학; 생화학; 생물정보학; 구조생물학"
-framework_significance = "이 체계는 이를 엘로힘이 지구 생명을 합성할 때 사용한 공학 능력을 인류가 되찾는 과정으로 읽으며, 그 능력의 가속을 묵시록 시대 전환의 표지로 읽습니다"
+rows = [
+    ["type", "유전 물질을 도입·변경·전달하기 위해 생물의 유전 물질을 의도적으로 수정하는 과학 분야"],
+    ["foundational_period", "1970년대 초 — 폴 버그의 최초 재조합 DNA 분자(1972); 스탠리 코언과 허버트 보이어의 재조합 DNA를 이용한 최초의 성공적인 세균 형질전환(1973); 아실로마 회의(1975년 2월)"],
+    ["foundational_figures", "폴 버그(스탠퍼드, 재조합 DNA, 1980년 노벨상); 스탠리 코언(스탠퍼드)과 허버트 보이어(UCSF)(코언-보이어 기법, 1973); 베르너 아르버, 대니얼 네이선스, 해밀턴 스미스(제한 효소, 1978년 노벨상); 프레더릭 생어(DNA 염기서열 분석, 1980년 두 번째 노벨상); 캐리 멀리스(PCR, 1993년 노벨상); 제니퍼 다우드나와 에마뉘엘 샤르팡티에(CRISPR-Cas9, 2020년 노벨상)"],
+    ["foundational_techniques", "제한 효소; DNA 연결 효소; 벡터로서의 플라스미드; 세균 형질전환; 중합효소 연쇄 반응(PCR); DNA 염기서열 분석(생어 방법, 이후의 차세대 염기서열 분석); 겔 전기영동"],
+    ["contemporary_techniques", "CRISPR-Cas9(유전체 편집, 2012년 이후), CRISPR-Cas12·CRISPR-Cas13(변종 시스템), 염기 편집, 프라임 편집, TALEN(전사 활성인자 유사 효과기 뉴클레아제), 징크 핑거 뉴클레아제, 유전자 드라이브, mRNA 기술(COVID-19 백신 대응 중 급속히 발전)"],
+    ["regulatory_framework", "NIH 재조합 DNA 분자 연구 지침(1976, 정기 개정), USDA·FDA·EPA 규제 권한(미국), 더 엄격한 EU 체계, 바이오안전성에 관한 카르타헤나 의정서(2003), 대부분의 관할권에 걸친 국가별 차이, 유전 가능한 인간 유전체 편집의 논쟁적 지위"],
+    ["major_applications", "의료(1978년 이후의 재조합 인슐린, 재조합 치료 단백질, 유전자 치료, CAR-T 세포 치료, mRNA 백신); 농업(Bt 작물, 라운드업 레디 작물, 황금쌀, 더 넓은 GMO 산업); 산업(바이오플라스틱, 바이오 연료, 재조합 효소); 연구(모델 생물, 녹아웃/녹인 연구, 세포 재프로그래밍)"],
+    ["related_disciplines", "합성생물학; 합성 유전체학; 팬트로피; 생명 공학(더 넓은 상위 개념); 세포생물학; 분자생물학; 생화학; 생물정보학; 구조생물학"],
+    ["framework_significance", "이 체계는 이를 엘로힘이 지구 생명을 합성할 때 사용한 공학 능력을 인류가 되찾는 과정으로 읽으며, 그 능력의 가속을 묵시록 시대 전환의 표지로 읽습니다"],
+]
 +++
 
 **Genetic engineering** is the deliberate modification of an organism's genetic
@@ -163,9 +165,9 @@ science has independently raised the general possibility of engineered life, eve
 as it rejects the framework's particular account. The broader design question is
 developed in the [Intelligent design](../intelligent-design/) entry.
 
-**Contemporary engineering as recovery.** {% claim(type="inferred", id="woh-claim-0065") %}The framework reads today's genetic
+**Contemporary engineering as recovery.** {% <claim type="inferred" id="woh-claim-0065"> %}The framework reads today's genetic
 engineering as humanity recovering, on its own, the kind of capability the Elohim
-used at the creation.{% end %} The double helix in 1953, recombinant DNA in the early
+used at the creation.{% </claim> %} The double helix in 1953, recombinant DNA in the early
 1970s, and CRISPR in 2012 are read as milestones along that recovery. On the
 corpus's chronology the acceleration belongs to the present transitional period —
 the [Apocalypse](../apocalypse/), coextensive with the

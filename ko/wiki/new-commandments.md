@@ -25,15 +25,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "라엘의 포괄 개념. 1973년 12월 접촉 중 야훼가 보릴롱에게 전한 일곱 가지 주요 정치·종교·문화 지침"
-principal_source = "*The Book Which Tells the Truth*(보릴롱, 1974), 제6장. *Extra-Terrestrials Took Me to Their Planet*(보릴롱, 1975), 'The Keys' 절. *Let Us Welcome the Extra-Terrestrials*(보릴롱, 1979). *Message from the Designers*(2005)에서 통합"
-the_seven_commandments = "(1) 천재정치 — 정치적 통치; (2) 휴머니타리아니즘 — 재산과 상속; (3) 세계 정부 — 정치적 조정; (4) 비무장화 — 평화; (5) 종교로서의 과학 — 종교·문화; (6) 텔레파시 계발 — 인지적 발달; (7) 형이상학적 해명 — 교리·우주론"
-source_textual_structure = "1974년 원본 제6장: 네 절(Geniocracy, Humanitarianism, World Government, Your Mission)로 이루어지며, Your Mission은 구조적 계명들과 별도로 라엘리안의 제도적 과제를 제시합니다. 일곱 가지 열거는 더 넓은 코퍼스에 충실한 후대의 통합입니다"
-mosaic_decalogue_parallel = "양자리 시대의 모세 십계명(출애굽기 20:1-17, 신명기 5:6-21)과 짝을 이루는 물병자리 시대의 후속 표명. 둘 다 야훼가 전했으며, 개인 윤리적 금지('하지 말라')에서 집단적·문명적 건설('발전시키라')로의 전환입니다"
-distinguished_from = "모세 십계명(양자리 시대의 짝 표명), 라엘리안 사명(1974년 'Your Mission' 절에서 별도로 제시된 제도적 과제), 대사관(특정 건축 요구), 묵시록(문턱의 순간), 황금시대(완전한 시행이 낳고자 하는 삶의 형태)"
-parallel_traditions = "모세 십계명, 성결 법전과 신명기 법전, 산상 설교, 이슬람의 다섯 기둥, 불교의 팔정도와 오계, 힌두교의 푸루샤르타, 유교의 오륜, 플라톤의 *Republic*과 *Laws*, 유토피아 전통(모어, 베이컨, 캄파넬라), 계몽주의·사회주의·민주주의 강령, 세계인권선언(1948), 유엔 지속가능발전목표(2015)"
-status_in_framework = "물병자리 시대의 일곱 프로그램 요소를 모으는 기초적 포괄 개념. 코퍼스의 종말론적·우주론적 구조를 떠받칩니다"
-contingent_implementation = "즉각적인 제도 변화가 아니라 수 세기에 걸쳐 향해 나아갈 방향. 행성 규모의 장기적인 사회·정치·문화 재편"
+rows = [
+    ["type", "라엘의 포괄 개념. 1973년 12월 접촉 중 야훼가 보릴롱에게 전한 일곱 가지 주요 정치·종교·문화 지침"],
+    ["principal_source", "*The Book Which Tells the Truth*(보릴롱, 1974), 제6장. *Extra-Terrestrials Took Me to Their Planet*(보릴롱, 1975), 'The Keys' 절. *Let Us Welcome the Extra-Terrestrials*(보릴롱, 1979). *Message from the Designers*(2005)에서 통합"],
+    ["the_seven_commandments", "(1) 천재정치 — 정치적 통치; (2) 휴머니타리아니즘 — 재산과 상속; (3) 세계 정부 — 정치적 조정; (4) 비무장화 — 평화; (5) 종교로서의 과학 — 종교·문화; (6) 텔레파시 계발 — 인지적 발달; (7) 형이상학적 해명 — 교리·우주론"],
+    ["source_textual_structure", "1974년 원본 제6장: 네 절(Geniocracy, Humanitarianism, World Government, Your Mission)로 이루어지며, Your Mission은 구조적 계명들과 별도로 라엘리안의 제도적 과제를 제시합니다. 일곱 가지 열거는 더 넓은 코퍼스에 충실한 후대의 통합입니다"],
+    ["mosaic_decalogue_parallel", "양자리 시대의 모세 십계명(출애굽기 20:1-17, 신명기 5:6-21)과 짝을 이루는 물병자리 시대의 후속 표명. 둘 다 야훼가 전했으며, 개인 윤리적 금지('하지 말라')에서 집단적·문명적 건설('발전시키라')로의 전환입니다"],
+    ["distinguished_from", "모세 십계명(양자리 시대의 짝 표명), 라엘리안 사명(1974년 'Your Mission' 절에서 별도로 제시된 제도적 과제), 대사관(특정 건축 요구), 묵시록(문턱의 순간), 황금시대(완전한 시행이 낳고자 하는 삶의 형태)"],
+    ["parallel_traditions", "모세 십계명, 성결 법전과 신명기 법전, 산상 설교, 이슬람의 다섯 기둥, 불교의 팔정도와 오계, 힌두교의 푸루샤르타, 유교의 오륜, 플라톤의 *Republic*과 *Laws*, 유토피아 전통(모어, 베이컨, 캄파넬라), 계몽주의·사회주의·민주주의 강령, 세계인권선언(1948), 유엔 지속가능발전목표(2015)"],
+    ["status_in_framework", "물병자리 시대의 일곱 프로그램 요소를 모으는 기초적 포괄 개념. 코퍼스의 종말론적·우주론적 구조를 떠받칩니다"],
+    ["contingent_implementation", "즉각적인 제도 변화가 아니라 수 세기에 걸쳐 향해 나아갈 방향. 행성 규모의 장기적인 사회·정치·문화 재편"],
+]
 +++
 
 **The New Commandments** are, in the Wheel of Heaven framework, the seven
@@ -60,10 +62,10 @@ proposals. Each names a dimension of the same Aquarian-age reorganization, and
 each has, or will have, its own dedicated entry; the summaries below give only
 enough to place them.
 
-**1. [Geniocracy](../geniocracy/) — governance.** {% claim(type="framework", id="woh-claim-0032") %}A "selective democracy" that
+**1. [Geniocracy](../geniocracy/) — governance.** {% <claim type="framework" id="woh-claim-0032"> %}A "selective democracy" that
 ties political eligibility to measured intelligence: voting for those at least
 ten percent above the population average, eligibility for office for those at
-least fifty percent above.{% end %} The source argues the case through the
+least fifty percent above.{% </claim> %} The source argues the case through the
 cells-of-the-body metaphor — the foot does not vote on what the hand should
 lift — and through the example of Copernicus, condemned by a majority that
 lacked the knowledge to judge him.
@@ -191,9 +193,9 @@ socio-political-cultural core of a larger Aquarian-age plan that also includes
 the Mission and [Embassy](../embassy/) (the institutional task
 set apart in 1974), the [Apocalypse](../apocalypse/) as the threshold the age
 must navigate, and the [Golden Age](../golden-age/) as the form of life that
-full implementation is meant to produce. {% claim(type="framework", id="woh-claim-0033") %}The related doctrines of
+full implementation is meant to produce. {% <claim type="framework" id="woh-claim-0033"> %}The related doctrines of
 [Paradism](../paradism/) and [Cyberparadism](../cyberparadism/) work out the
-post-scarcity, post-money end-state toward which Humanitarianism points.{% end %}
+post-scarcity, post-money end-state toward which Humanitarianism points.{% </claim> %}
 
 ## Comparative and critical perspectives
 

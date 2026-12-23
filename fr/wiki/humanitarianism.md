@@ -26,16 +26,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Doctrine socio-économique raëlienne ; le deuxième des sept Nouveaux Commandements transmis par Yahvé à Vorilhon lors du contact de décembre 1973"
-principal_source = "*Le Livre qui dit la vérité* (Vorilhon, 1974), sixième chapitre (« Les nouveaux commandements »), section intitulée « L'humanitarisme »"
-core_articulation = "Abolition de la pleine propriété au profit de baux de location de quarante-neuf ans ; fin de l'héritage au-delà de la maison familiale ; égalité des chances à la naissance combinée à une récompense au mérite sur la durée d'une seule vie"
-scriptural_anchor = "Lévitique 25:8-23 (le Jubilé) ; le cycle sabbatique de sept fois sept ans produisant la quarante-neuvième année de libération ; *'The land shall not be sold for ever: for the land is mine; for ye are strangers and sojourners with me'* (Lévitique 25:23)"
-position_within_seven_commandments = "Deuxième Nouveau Commandement ; la dimension de la propriété et de l'héritage, aux côtés de la Géniocratie (gouvernance), du Gouvernement mondial (coordination), de la Démilitarisation (paix), de la Science comme religion (dimension religieuse et culturelle), de la Culture télépathique (dimension cognitive) et des Clarifications métaphysiques (dimension doctrinale)"
-distinguished_from = "Le capitalisme (qui permet la concentration de la richesse par l'héritage) ; le communisme (lu par la source comme voué à l'échec faute d'incitation) ; l'humanitarisme au sens courant (l'éthique générique de l'aide humanitaire, distincte de la doctrine raëlienne de l'Humanitarisme avec majuscule)"
-parallel_contemporary_articulations = "Steiner-Vallentyne left-libertarian school (Hillel Steiner, Peter Vallentyne); Georgism (Henry George); Freiwirtschaft (Silvio Gesell); property-owning democracy (Rawls, Anderson); inheritance-reform scholarship (Piketty); Universal Basic Income (UBI) movement"
-parallel_cross_cultural_traditions = "Le Jubilé hébraïque (Lévitique 25) ; la communauté des biens des premiers chrétiens (Actes 2, 4) ; la propriété commune monastique (bénédictins, franciscains) ; la *zakat* et le *waqf* islamiques ; la *sangha* bouddhiste ; les traditions autochtones de propriété commune ; les communautés utopiques et le kibboutz israélien"
-status_in_framework = "Doctrine socio-économique raëlienne fondatrice ; l'un des sept Nouveaux Commandements ; une orientation pour l'ère du Verseau plutôt qu'une réforme immédiate"
-principal_corpus_treatment = "*Le Livre qui dit la vérité* (Vorilhon, 1974), sixième chapitre — la formulation principale ; contextualisation ultérieure dans le cadre plus large des Nouveaux Commandements"
+rows = [
+    ["type", "Doctrine socio-économique raëlienne ; le deuxième des sept Nouveaux Commandements transmis par Yahvé à Vorilhon lors du contact de décembre 1973"],
+    ["principal_source", "*Le Livre qui dit la vérité* (Vorilhon, 1974), sixième chapitre (« Les nouveaux commandements »), section intitulée « L'humanitarisme »"],
+    ["core_articulation", "Abolition de la pleine propriété au profit de baux de location de quarante-neuf ans ; fin de l'héritage au-delà de la maison familiale ; égalité des chances à la naissance combinée à une récompense au mérite sur la durée d'une seule vie"],
+    ["scriptural_anchor", "Lévitique 25:8-23 (le Jubilé) ; le cycle sabbatique de sept fois sept ans produisant la quarante-neuvième année de libération ; *'The land shall not be sold for ever: for the land is mine; for ye are strangers and sojourners with me'* (Lévitique 25:23)"],
+    ["position_within_seven_commandments", "Deuxième Nouveau Commandement ; la dimension de la propriété et de l'héritage, aux côtés de la Géniocratie (gouvernance), du Gouvernement mondial (coordination), de la Démilitarisation (paix), de la Science comme religion (dimension religieuse et culturelle), de la Culture télépathique (dimension cognitive) et des Clarifications métaphysiques (dimension doctrinale)"],
+    ["distinguished_from", "Le capitalisme (qui permet la concentration de la richesse par l'héritage) ; le communisme (lu par la source comme voué à l'échec faute d'incitation) ; l'humanitarisme au sens courant (l'éthique générique de l'aide humanitaire, distincte de la doctrine raëlienne de l'Humanitarisme avec majuscule)"],
+    ["parallel_contemporary_articulations", "Steiner-Vallentyne left-libertarian school (Hillel Steiner, Peter Vallentyne); Georgism (Henry George); Freiwirtschaft (Silvio Gesell); property-owning democracy (Rawls, Anderson); inheritance-reform scholarship (Piketty); Universal Basic Income (UBI) movement"],
+    ["parallel_cross_cultural_traditions", "Le Jubilé hébraïque (Lévitique 25) ; la communauté des biens des premiers chrétiens (Actes 2, 4) ; la propriété commune monastique (bénédictins, franciscains) ; la *zakat* et le *waqf* islamiques ; la *sangha* bouddhiste ; les traditions autochtones de propriété commune ; les communautés utopiques et le kibboutz israélien"],
+    ["status_in_framework", "Doctrine socio-économique raëlienne fondatrice ; l'un des sept Nouveaux Commandements ; une orientation pour l'ère du Verseau plutôt qu'une réforme immédiate"],
+    ["principal_corpus_treatment", "*Le Livre qui dit la vérité* (Vorilhon, 1974), sixième chapitre — la formulation principale ; contextualisation ultérieure dans le cadre plus large des Nouveaux Commandements"],
+]
 +++
 
 **Humanitarianism** is, in the Wheel of Heaven framework, the Raëlian doctrine
@@ -44,10 +46,10 @@ of property and inheritance — the second of the seven
 [Claude Vorilhon (Raël)](../rael/) during the December 1973 contact at the
 Puy-de-Lassolas crater and that Vorilhon recorded in
 [*The Book Which Tells the Truth*](../../library/the-book-which-tells-the-truth/)
-(1974). {% claim(type="framework", id="woh-claim-0049") %}Its proposal is stark: outright ownership is abolished in favour of
+(1974). {% <claim type="framework" id="woh-claim-0049"> %}Its proposal is stark: outright ownership is abolished in favour of
 forty-nine-year rental tenures, inheritance ends at the family home, and every
 person begins adult life on roughly equal financial footing, free thereafter to
-be rewarded for their own work rather than their parents'.{% end %} The forty-nine-year
+be rewarded for their own work rather than their parents'.{% </claim> %} The forty-nine-year
 term is not arbitrary — it is drawn directly from the Jubilee of Leviticus 25,
 whose cycle of seven sevens the source names as scriptural precedent.
 

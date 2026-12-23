@@ -75,7 +75,7 @@ footnotes = [
 ]
 +++
 
-An {% wiki(slug="idolatry") %}idol{% end %} is easiest to defeat after it has
+An {% <wiki slug="idolatry"> %}idol{% </wiki> %} is easiest to defeat after it has
 entered a museum.
 
 Behind glass, cut off from incense, procession, music, food, clothing, priests,
@@ -97,19 +97,19 @@ front of them. Biblical polemic attacks that claim by collapsing every layer
 back into lumber. It is brilliant rhetoric. It is not neutral ethnography.
 
 That matters because the same polemic was later made to carry an even larger
-argument. The history of {% wiki(slug="religion") %}Western religion{% end %}
+argument. The history of {% <wiki slug="religion"> %}Western religion{% </wiki> %}
 is usually drawn as the victory of
-{% wiki(slug="monotheism") %}monotheism{% end %}, **one** over **many**. Israel
-escaped {% wiki(slug="plurality-of-gods") %}Canaanite polytheism{% end %} and
+{% <wiki slug="monotheism"> %}monotheism{% </wiki> %}, **one** over **many**. Israel
+escaped {% <wiki slug="plurality-of-gods"> %}Canaanite polytheism{% </wiki> %} and
 discovered one God; Christianity universalised him; Islam purified the result
 into
-{% wiki(slug="hanafiyya") %}*tawhid*{% end %}, the uncompromising unity of
+{% <wiki slug="hanafiyya"> %}*tawhid*{% </wiki> %}, the uncompromising unity of
 Allah. On the other side of the line stand pagans and heathens, multiplying
 gods because they have not yet reached the abstraction, or because they have
 fallen away from it. The religious map becomes arithmetic.
 
 The trouble is that the ancient texts keep refusing to count properly.
-Deuteronomy can demand that Israel serve {% wiki(slug="yahweh") %}Yahweh{% end %}
+Deuteronomy can demand that Israel serve {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %}
 alone while remembering nations allotted to other divine sons. Psalm 82 seats
 Elohim in a council and has him
 judge *among the elohim*. Paul can write that there is one God and one Lord,
@@ -118,7 +118,7 @@ can condemn association (*shirk*) while repeatedly making its opponents admit
 that Allah created heaven and earth. In each case, the live question is not
 simply *how many beings exist?* It is: *Whom will you serve? Through whom may
 you approach? What may represent the absent? Who has authority? Who deserves
-the credit for creation?*{{ footnote(id="1") }}
+the credit for creation?*{{ <footnote id="1" /> }}
 
 This Explainer develops two claims, and they must be kept at different
 evidentiary distances. The first is historical: **monotheism and polytheism are
@@ -130,10 +130,10 @@ academic literature behind it.
 The second is the Wheel of Heaven hypothesis: **the prophetic war against
 idols may preserve a recurring restoration of memory, calling human beings away
 from dead substitutes and back to their actual makers, the
-{% wiki(slug="elohim") %}Elohim{% end %}, usually through the authority of one
-named Eloha or messenger**. {% claim(type="speculative", id="woh-claim-0011") %}On this reading, the later singular, immaterial,
+{% <wiki slug="elohim"> %}Elohim{% </wiki> %}, usually through the authority of one
+named Eloha or messenger**. {% <claim type="speculative" id="woh-claim-0011"> %}On this reading, the later singular, immaterial,
 omnipresent God is not what the oldest polemics were defending. He is what
-centuries of theology made from a more concrete history.{% end %} That claim is
+centuries of theology made from a more concrete history.{% </claim> %} That claim is
 `speculative`. It is not standard biblical scholarship, and it is not Islamic
 theology. Its value depends on whether it explains the textual remainder better
 than the categories it seeks to replace. The larger canonical architecture is
@@ -145,7 +145,7 @@ The word *monotheism* is younger than the telescope. It was coined and
 popularised by Christian philosophers in the second half of the seventeenth
 century; Henry More is usually credited with its first English use. The word
 names a real and important family of convictions, but it is not an ancient
-self-description shared by {% wiki(slug="moses") %}Moses{% end %}, Paul, and Muhammad. It is a ruler made in one
+self-description shared by {% <wiki slug="moses"> %}Moses{% </wiki> %}, Paul, and Muhammad. It is a ruler made in one
 intellectual workshop and laid retrospectively across very different religious
 worlds.
 
@@ -153,7 +153,7 @@ That ruler usually asks one question: **How many gods does this religion say
 exist?** The answer sorts traditions into boxes. One is monotheism. More than
 one is polytheism. Scholars created intermediate terms for evidence that would
 not cooperate. *Monolatry* names the worship of one while others may exist;
-*henotheism* names devotion to one supreme god within a plurality.{{ footnote(id="2") }}
+*henotheism* names devotion to one supreme god within a plurality.{{ <footnote id="2" /> }}
 Yet even these repairs keep number at the centre.
 
 A better first pass is a matrix:
@@ -177,7 +177,7 @@ different questions.
 Dan McClellan's recent survey of the category calls *monotheism* "unclear and
 fraught" and notes that it has served narratives of civilisational progress and
 decline. Mark S. Smith reached a more specific conclusion for the
-{% wiki(slug="hebrew-bible") %}Hebrew Bible{% end %}:
+{% <wiki slug="hebrew-bible"> %}Hebrew Bible{% </wiki> %}:
 there, monotheism is not simply a new stage after polytheism, but rhetoric that
 reinforces Israel's exclusive relation with its deity. Paula Fredriksen goes
 further for antiquity: statements of unique divinity often proclaim a god's
@@ -190,12 +190,12 @@ The Decalogue does not open with a philosophical proof. It opens with a rescue
 and a claim of jurisdiction, the same covenantal world traced through the
 [Age of Aries](/timeline/age-of-aries/):
 
-{% library(book="exodus", chapter=20, verse=2, verse_end=5) %}
+{% <library book="exodus" chapter={20} verse={2} verse_end={5}> %}
 I am Jehovah thy God, who have brought thee out of the land of Egypt, out of the house of bondage.
 Thou shalt have no other gods before me.
 Thou shalt not make thyself any graven image, or any form of what is in the heavens above, or what is in the earth beneath, or what is in the waters under the earth:
 thou shalt not bow down thyself to them, nor serve them.
-{% end %}
+{% </library> %}
 
 The sequence matters. "I brought you out" establishes a relationship; "no
 other *elohim* before me" makes it exclusive; the image ban polices its visible
@@ -214,7 +214,7 @@ every other throne.
 The Song of Moses preserves the most difficult evidence. In the older reading
 of Deuteronomy 32:8-9, attested by a Dead Sea Scroll and Greek witnesses, the
 Most High divides the nations "according to the number of the sons of God,"
-and Yahweh receives Jacob as his allotted portion.{{ footnote(id="3") }} A few
+and Yahweh receives Jacob as his allotted portion.{{ <footnote id="3" /> }} A few
 lines later Israel sacrifices to *shedim*, powers "not Eloha," to "gods newly
 come up." The poem condemns the transfer of loyalty. It does not inhabit an
 empty sky. [*The Scrolls That Woke in Year One*](/articles/the-scrolls-that-woke-in-year-one/)
@@ -222,12 +222,12 @@ traces the manuscript discovery and the older "sons of Elohim" reading in
 detail.
 
 Psalm 82, a central witness in the corpus's
-{% wiki(slug="plurality-of-gods") %}plurality reading{% end %}, is harder still
+{% <wiki slug="plurality-of-gods"> %}plurality reading{% </wiki> %}, is harder still
 to flatten:
 
-{% library(book="psalms", chapter=82, verse=1) %}
+{% <library book="psalms" chapter={82} verse={1}> %}
 God standeth in the assembly of God, he judgeth among the gods.
-{% end %}
+{% </library> %}
 
 The Hebrew repeats the same noun: *Elohim* stands in the assembly of El; in the
 midst of the *elohim* he judges. The accused rulers are told, "Ye are gods, and
@@ -248,7 +248,7 @@ populated heaven.
 ## Isaiah's axe, and what it actually cuts
 
 The strongest case for ontological monotheism arrives in the exilic poetry of
-the {% wiki(slug="prophet") %}prophet{% end %} Isaiah, chapters 40-55. Here
+the {% <wiki slug="prophet"> %}prophet{% </wiki> %} Isaiah, chapters 40-55. Here
 Yahweh says, "Before me there was no God formed, neither
 shall there be after me"; "I am the first, and I am the last; and beside me
 there is no God"; "I am Jehovah, and there is none else." These are not merely
@@ -259,10 +259,10 @@ his furnace. The carpenter stretches a line, chooses a tree, and makes an
 attractive human form. Half the timber heats his meal. Before the remainder he
 kneels:
 
-{% library(book="isaiah", chapter=44, verse=16, verse_end=17) %}
+{% <library book="isaiah" chapter={44} verse={16} verse_end={17}> %}
 He burneth part thereof in the fire; with part thereof he eateth flesh; he roasteth roast, and is satisfied: he warmeth himself also, and saith, Aha! I am warm, I have seen the fire.
 And with the remainder thereof he maketh a god, his graven image: he falleth down unto it, and worshippeth it, and prayeth unto it, and saith, Deliver me; for thou art my god.
-{% end %}
+{% </library> %}
 
 If any biblical text means "one being exists and every alleged god is inert
 matter," this is the candidate. A responsible thesis must not explain it away.
@@ -293,7 +293,7 @@ had created heaven. A newly manufactured statue underwent the *mis pi* and
 *pit pi*, the washing and opening of the mouth. It was led from the workshop to
 riverbank and orchard, purified, separated from its artisans, clothed, fed, and
 installed in a temple. Incantations assigned its birth to gods of craft and
-declared it "born in heaven, made on earth."{{ footnote(id="4") }}
+declared it "born in heaven, made on earth."{{ <footnote id="4" /> }}
 
 That last tension is the theology. Everyone could see that human hands had
 worked on earth. The rite denied that those hands exhausted the image's origin.
@@ -348,10 +348,10 @@ verses. He agrees with the Corinthian slogan that "an idol is nothing in the
 world" and that "there is no other God save one." A modern summary stops there.
 Paul does not:
 
-{% library(book="1-corinthians", chapter=8, verse=5, verse_end=6) %}
+{% <library book="1-corinthians" chapter={8} verse={5} verse_end={6}> %}
 For and if indeed there are those called gods, whether in heaven or on earth, (as there are gods many, and lords many,)
 yet to us there is one God, the Father, of whom all things, and we for him; and one Lord, Jesus Christ, by whom are all things, and we by him.
-{% end %}
+{% </library> %}
 
 The two words doing the historical work are **"to us."** Paul contrasts the
 many with the community's one God and one Lord. His formula is confessional and
@@ -376,12 +376,12 @@ judge.
 
 ## Islam as recovery, not invention
 
-This is where {% wiki(slug="muhammad") %}early Islam{% end %} becomes more than
+This is where {% <wiki slug="muhammad"> %}early Islam{% </wiki> %} becomes more than
 another example. The Qur'an does not present Muhammad as inventing a better
 metaphysics. It presents him as
 recalling humanity to an original covenant, confirming earlier messengers, and
 following the *millat Ibrahim*, the religion of
-{% wiki(slug="abraham") %}Abraham{% end %}.
+{% <wiki slug="abraham"> %}Abraham{% </wiki> %}.
 
 The central verse is categorical:
 
@@ -399,7 +399,7 @@ The earliest biography develops the same restoration drama. Ibn Ishaq's four
 seekers decide that the Quraysh have corrupted "the religion of their father
 Abraham." They reject the stone around which their people circle because "it
 could neither hear, nor see, nor hurt, nor help," and travel in search of the
-{% wiki(slug="hanafiyya") %}Hanafiyya{% end %}. The episode was written in the
+{% <wiki slug="hanafiyya"> %}Hanafiyya{% </wiki> %}. The episode was written in the
 form we possess more than a century after Muhammad, and Mun'im Sirry has shown
 that *hanif* had a more unstable prehistory than the later clean gloss
 "primordial monotheist" suggests. Still, the Qur'an's own restoration claim
@@ -408,11 +408,11 @@ does not depend on the biography.
 Nor does the Abrahamic-Ishmaelite association begin from nothing in the seventh
 century. The fifth-century Christian historian Sozomen presents Saracens as
 descendants of Ishmael, notes their circumcision and avoidance of pork, and
-says their forebears had adopted the gods of neighbouring peoples.{{ footnote(id="5") }}
+says their forebears had adopted the gods of neighbouring peoples.{{ <footnote id="5" /> }}
 His account supports the pre-Islamic circulation of an Arab-Ishmaelite
 genealogy. It does not support a straight biological line from Hagar through
 every Arab group to the
-{% wiki(slug="nabataeans") %}Nabataeans{% end %}, and this article does not
+{% <wiki slug="nabataeans"> %}Nabataeans{% </wiki> %}, and this article does not
 require one. A remembered ancestry can organise identity without functioning
 as a modern pedigree.
 
@@ -474,7 +474,7 @@ integer.
 Later Muslim theologians made this order metaphysically formidable. Khalil
 Andani's survey shows that *tawhid* became a field of debate over divine
 simplicity, attributes, causation, embodiment, transcendence, and
-intercession.{{ footnote(id="6") }} The Mu'tazila denied physical and temporal
+intercession.{{ <footnote id="6" /> }} The Mu'tazila denied physical and temporal
 qualities to God; Ash'aris affirmed eternal attributes without making them
 separate gods; philosophers identified God as necessary existence; Isma'ili
 thinkers pushed divine unity beyond ordinary predication; Sufis mapped
@@ -489,19 +489,19 @@ could be distributed among lesser beings and their objects.
 ## The Wheel of Heaven inversion
 
 Within the [Age of Aquarius](/timeline/age-of-aquarius/), the Wheel of Heaven
-canon begins by reversing the later settlement. {% claim(type="framework", id="woh-claim-0009") %}It accepts the ancient
+canon begins by reversing the later settlement. {% <claim type="framework" id="woh-claim-0009"> %}It accepts the ancient
 plurality and rejects the supernatural category. The Elohim are many, finite,
-embodied makers.{% end %} Yahweh is a named individual and {% wiki(slug="council-of-the-eternals") %}institutional president{% end %}, not
+embodied makers.{% </claim> %} Yahweh is a named individual and {% <wiki slug="council-of-the-eternals"> %}institutional president{% </wiki> %}, not
 being itself. Gabriel or
 Jibril is read as a messenger involved in prophetic contact, not an immaterial
-species hovering between creation and creator.{{ footnote(id="7") }}
+species hovering between creation and creator.{{ <footnote id="7" /> }}
 
 Its master claim about idolatry appears in precisely the period associated
 with Abraham:
 
-{% library(book="the-book-which-tells-the-truth", chapter=3, verse=4) %}
+{% <library book="the-book-which-tells-the-truth" chapter={3} verse={4}> %}
 But men, having fallen back into a very primitive state after the destruction of the most intelligent and of centers of progress like Sodom and Gomorrah, began stupidly to worship pieces of stone and idols, forgetting who had created them.
-{% end %}
+{% </library> %}
 
 The final clause supplies the frame: **forgetting who had created them**. The
 error is not belief that reality contains too many powerful beings. The canon's
@@ -516,9 +516,9 @@ not the Christ." [*The Translators' Wager*](/articles/the-translators-wager/)
 examines that plural-to-singular transformation across modern literalist
 readings.
 
-{% library(book="the-book-which-tells-the-truth", chapter=5, verse=21) %}
+{% <library book="the-book-which-tells-the-truth" chapter={5} verse={21}> %}
 However, their errors are great, particularly that of having put too much of the supernatural into the truth, of having badly translated the biblical writings by replacing in the usual Bibles the term Elohim, which designates the creators, with God, a term in the singular, whereas Elohim, in Hebrew, is the plural of Eloha, thus transforming the creators into a single incomprehensible God. The other errors are to have made people worship a piece of wood put in a cross in memory of Jesus Christ. A cross is not the Christ. A crossed piece of wood signifies nothing.
-{% end %}
+{% </library> %}
 
 This is not a marginal analogy. It is the canon's theory of religious history:
 
@@ -557,7 +557,7 @@ Elohim hypothesis at its foundation. Wheel of Heaven can therefore say that
 Islam's intervention was **corrective in function** while differing from its
 **theological self-explanation**. It restored attention from powerless cult
 objects and unauthorised intermediaries to the source of creation; the canon
-then offers a different account of what that source was.{{ footnote(id="8") }}
+then offers a different account of what that source was.{{ <footnote id="8" /> }}
 
 ## What this reading explains
 
@@ -578,7 +578,7 @@ do.
 **It explains the recurring grammar of restoration.** Abraham stands at the
 edge of the [Age of Taurus](/timeline/age-of-taurus/); Moses returns Israel to
 the covenant in the [Age of Aries](/timeline/age-of-aries/) after the calf;
-prophets accuse the people of forgetting; {% wiki(slug="jesus") %}Jesus{% end %} calls hearers back to the law's
+prophets accuse the people of forgetting; {% <wiki slug="jesus"> %}Jesus{% </wiki> %} calls hearers back to the law's
 weightier matters; and the Qur'an, within the
 [Age of Pisces](/timeline/age-of-pisces/), calls Abraham neither Jew nor
 Christian and commands Muhammad to follow his religion. New messages present
@@ -624,11 +624,11 @@ about community boundary-making than about what image worship replaced. G. R.
 Hawting's work makes the same warning for Islam: polemical "associators" cannot
 simply be turned into a photographic account of pre-Islamic religion.
 
-**The third objection is {% wiki(slug="neo-euhemerism") %}category substitution{% end %}.** Replacing "god" with
+**The third objection is {% <wiki slug="neo-euhemerism"> %}category substitution{% </wiki> %}.** Replacing "god" with
 "advanced being" does not automatically recover history. It may merely
 translate ancient mythology into the prestige language of the technological
 present. Susan Palmer and George Chryssides describe exactly this operation in
-{% wiki(slug="raelism") %}Raëlism{% end %}: supernatural narratives become
+{% <wiki slug="raelism"> %}Raëlism{% </wiki> %}: supernatural narratives become
 scientific narratives while retaining
 religious structure. Stefano Bigliardi presses the criticism further, arguing
 that the movement borrows scientific authority more readily than scientific
@@ -711,4 +711,4 @@ necessarily emptying heaven. They were clearing the line of sight.
 - [*The Religion of Religions*](/articles/the-religion-of-religions/) develops the full canonical model of revelation, recovery, and institutional overburden.
 - [*The Translators' Wager*](/articles/the-translators-wager/) follows the linguistic path by which plural *Elohim* became singular "God."
 - [*Did the First Mosques Face Petra?*](/articles/the-first-mosques-faced-petra-not-mecca/) presents the companion argument about the Hanafiyya and early Islamic geography.
-- The {% wiki(slug="monotheism") %}Monotheism{% end %}, {% wiki(slug="idolatry") %}Idolatry{% end %}, and {% wiki(slug="plurality-of-gods") %}Plurality of Gods{% end %} entries provide compact reference versions of the article's three main categories.
+- The {% <wiki slug="monotheism"> %}Monotheism{% </wiki> %}, {% <wiki slug="idolatry"> %}Idolatry{% </wiki> %}, and {% <wiki slug="plurality-of-gods"> %}Plurality of Gods{% </wiki> %} entries provide compact reference versions of the article's three main categories.

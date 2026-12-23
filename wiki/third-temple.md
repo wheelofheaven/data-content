@@ -28,15 +28,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Anticipated future Temple in Jerusalem (in Jewish eschatology); functionally identified with the Embassy required for the Elohim's Great Return (in the Wheel of Heaven framework)"
-principal_biblical_sources = "Ezekiel 40-48 (the principal architectural vision, c. 573 BCE); Haggai 2:9; Zechariah 6:12-13; Isaiah 2:2-4 / Micah 4:1-3"
-historical_predecessors = "The Tabernacle (Mosaic period, c. 14th-13th centuries BCE); the First Temple (Solomon's Temple, c. 957–587 BCE, destroyed by the Babylonians); the Second Temple (516 BCE–70 CE, destroyed by the Romans)"
-contemporary_temple_mount_status = "Occupied by the Dome of the Rock (691-692 CE) and the al-Aqsa Mosque (705-715 CE); the third-holiest site in Islam; status quo since 1967: Israeli perimeter security, Waqf (Jordanian Islamic religious trust) administration, contested Jewish prayer access"
-jewish_preparation_organizations = "The Temple Institute (Machon HaMikdash, founded 1987 by Rabbi Yisrael Ariel); the Sanhedrin Initiative; red heifer breeding programs; the broader Religious Zionist Temple-preparation tradition"
-christian_engagement = "Dispensationalist eschatology (Darby, 19th century; Scofield Reference Bible, 1909; the Left Behind series, 1995-2007); contested by amillennial, postmillennial, and preterist Christian positions"
-raelian_identification = "The Embassy specified in the Vorilhon source material (*Le Livre qui dit la vérité*, 1974, Sixth Chapter \"The New Commandments,\" Section \"Your Mission\") is identified by the source material with the Third Temple of the Hebrew biblical tradition"
-raelian_embassy_history = "The Raëlian Movement first requested Embassy land near Jerusalem in 1991; an Israeli commission in 1993 found the movement peaceful, but Prime Minister Yitzhak Rabin declined and no later government reopened the question; the December 13, 1997 message authorized seeking extraterritorial status from any nation, Israel keeping a final option; a 2015 message declared the Elohim's protection of Israel withdrawn"
-framework_significance = "The canon identifies the Third Temple with the Embassy built for the Great Return, mapping its structure onto the Temple expectation without replacing the tradition's own meaning"
+rows = [
+    ["type", "Anticipated future Temple in Jerusalem (in Jewish eschatology); functionally identified with the Embassy required for the Elohim's Great Return (in the Wheel of Heaven framework)"],
+    ["principal_biblical_sources", "Ezekiel 40-48 (the principal architectural vision, c. 573 BCE); Haggai 2:9; Zechariah 6:12-13; Isaiah 2:2-4 / Micah 4:1-3"],
+    ["historical_predecessors", "The Tabernacle (Mosaic period, c. 14th-13th centuries BCE); the First Temple (Solomon's Temple, c. 957–587 BCE, destroyed by the Babylonians); the Second Temple (516 BCE–70 CE, destroyed by the Romans)"],
+    ["contemporary_temple_mount_status", "Occupied by the Dome of the Rock (691-692 CE) and the al-Aqsa Mosque (705-715 CE); the third-holiest site in Islam; status quo since 1967: Israeli perimeter security, Waqf (Jordanian Islamic religious trust) administration, contested Jewish prayer access"],
+    ["jewish_preparation_organizations", "The Temple Institute (Machon HaMikdash, founded 1987 by Rabbi Yisrael Ariel); the Sanhedrin Initiative; red heifer breeding programs; the broader Religious Zionist Temple-preparation tradition"],
+    ["christian_engagement", "Dispensationalist eschatology (Darby, 19th century; Scofield Reference Bible, 1909; the Left Behind series, 1995-2007); contested by amillennial, postmillennial, and preterist Christian positions"],
+    ["raelian_identification", "The Embassy specified in the Vorilhon source material (*Le Livre qui dit la vérité*, 1974, Sixth Chapter \"The New Commandments,\" Section \"Your Mission\") is identified by the source material with the Third Temple of the Hebrew biblical tradition"],
+    ["raelian_embassy_history", "The Raëlian Movement first requested Embassy land near Jerusalem in 1991; an Israeli commission in 1993 found the movement peaceful, but Prime Minister Yitzhak Rabin declined and no later government reopened the question; the December 13, 1997 message authorized seeking extraterritorial status from any nation, Israel keeping a final option; a 2015 message declared the Elohim's protection of Israel withdrawn"],
+    ["framework_significance", "The canon identifies the Third Temple with the Embassy built for the Great Return, mapping its structure onto the Temple expectation without replacing the tradition's own meaning"],
+]
 +++
 
 The **Third Temple** (Hebrew **<span class="hebrew">בֵּית הַמִּקְדָּשׁ הַשְּׁלִישִׁי</span>** *Beit ha-Mikdash ha-Shlishi*, "the Third Holy House") is the future Temple that, in Jewish eschatological tradition, is to be built in Jerusalem to succeed the **First Temple** (Solomon's Temple, c. 957–587 BCE, destroyed by the Babylonians under Nebuchadnezzar II) and the **Second Temple** (516 BCE–70 CE, destroyed by the Romans under Titus). Its fullest biblical blueprint is the nine-chapter vision of the prophet [Ezekiel](../ezekiel/) (Ezekiel 40–48, c. 573 BCE), and its building is one of the works Jewish tradition assigns to the Messianic Age.
@@ -63,7 +65,7 @@ The obstacle to any literal rebuilding is the status of the **Temple Mount** (He
 
 ## The Wheel of Heaven reading
 
-The framework reads the Third Temple as the Embassy: the residence the Elohim asked humanity to prepare so that they can land openly and take up direct, continuous contact with the people they created. {% claim(type="framework", id="woh-claim-0016") %}The source material makes the identification itself — the building humanity is to raise is at once the embassy of the Elohim on Earth and the Third Temple the Hebrew prophets foresaw.{% end %}
+The framework reads the Third Temple as the Embassy: the residence the Elohim asked humanity to prepare so that they can land openly and take up direct, continuous contact with the people they created. {% <claim type="framework" id="woh-claim-0016"> %}The source material makes the identification itself — the building humanity is to raise is at once the embassy of the Elohim on Earth and the Third Temple the Hebrew prophets foresaw.{% </claim> %}
 
 **The reception residence.** The architectural specification is given in [*The Book Which Tells the Truth*](../../library/the-book-which-tells-the-truth/) (1974), in the "Your Mission" section of the New Commandments, where [Yahweh](../yahweh/) sets the terms: a residence in a country with a mild climate; seven guest rooms, each with its own bathroom; a conference room and a dining room for twenty-one; a swimming pool; and a roof terrace on which a spacecraft twelve meters across can land, all set within a walled park on neutral, extraterritorial ground. The full specification belongs to the [Embassy](../embassy/) entry; what matters here is that the same passage names the building the Elohim's embassy on Earth.
 

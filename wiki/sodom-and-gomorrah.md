@@ -25,29 +25,31 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Narrative event; the late-Taurus Council strike against an organized human vengeance movement at the Cities of the Plain"
-chronology = "Late Age of Taurus (conventionally placed c. 2,000–1,800 BCE on Abrahamic chronology); roughly 2,500–3,000 years after the Babel intervention; during Abraham's lifetime"
-location = "The Cities of the Plain — Sodom (סְדֹם), Gomorrah (עֲמֹרָה), and the additional cities Admah, Zeboiim, and Zoar — in the lower Jordan Valley of the southern Levant; the principal site corresponds to the modern Dead Sea basin"
-participants_council_side = "The home-world Council of the Eternals, monitoring the situation by remote observation; two Council scouts (the 'two angels' of Genesis 19:1) sent to verify the threat; the Council personnel who carried out the strike"
-participants_human_side = "The Sodom and Gomorrah population — descendants of the post-Babel scattered scientific elite who had regathered knowledge during the long quiet; Lot and his immediate family (Abraham's nephew, judged not part of the movement and worth preserving)"
-abraham_role = "Witness and intercessor; the Mamre conversation (Genesis 18) preserves his negotiation over the threshold of righteous people; when the threshold could not be met the strike was authorized, and his nephew Lot was extracted beforehand"
-purpose_of_the_rebellion = "Organized vengeance: a human-led plan to reverse the Council's containment policy by force, drawing on scientific knowledge salvaged and reaccumulated during the long quiet between Babel and Sodom"
-council_intervention = "(1) reconnaissance by two scouts equipped with personal hardware (the source's 'pocket atomic weapon'); (2) extraction of the small population worth preserving (Lot and his family); (3) a targeted atomic strike on the Cities of the Plain; (4) the geological transformation of the Dead Sea basin"
-physical_signature = "The Dead Sea basin: a hypersaline terminal lake about 430 metres below sea level, roughly ten times saltier than seawater, dead to normal aquatic life; magnesium-chloride dominance; anomalous heavy-metal concentrations; surrounding sterile salt flats"
-operational_consequence = "The reduction of the Eden lineage to 'a very primitive state' through the loss of its educated class; the shift from the post-Babel recovery phase to the post-Sodom relapse; the reversal of the Serpent symbolism from positive to negative, feeding the later Devil/Lucifer/Serpent conflation"
-distinguished_from = "The Babel intervention (an earlier peace overture dispersed, not a rebellion suppressed); the Great Flood (a far earlier, planetary-scale strike); the broader Theomachy narrative (within which Sodom is one late-Taurus phase); the conventional 'sin of Sodom' reading (the framework reads political-military rebellion, not sexual deviance)"
-status_in_source_material = "Documented; the principal Yahweh passage appears in the 'Sodom and Gomorrah' section of *The Book Which Tells the Truth*"
-principal_text = "*The Book Which Tells the Truth* (1974), 'Sodom and Gomorrah' section (the principal Yahweh passage); *timeline.epub*, Age of Taurus chapter, Sections VI ('The Two Scouts, the Strike, and the Dead Sea') and VII ('The Forgetting and the Transformation of the Serpent')"
+rows = [
+    ["type", "Narrative event; the late-Taurus Council strike against an organized human vengeance movement at the Cities of the Plain"],
+    ["chronology", "Late Age of Taurus (conventionally placed c. 2,000–1,800 BCE on Abrahamic chronology); roughly 2,500–3,000 years after the Babel intervention; during Abraham's lifetime"],
+    ["location", "The Cities of the Plain — Sodom (סְדֹם), Gomorrah (עֲמֹרָה), and the additional cities Admah, Zeboiim, and Zoar — in the lower Jordan Valley of the southern Levant; the principal site corresponds to the modern Dead Sea basin"],
+    ["participants_council_side", "The home-world Council of the Eternals, monitoring the situation by remote observation; two Council scouts (the 'two angels' of Genesis 19:1) sent to verify the threat; the Council personnel who carried out the strike"],
+    ["participants_human_side", "The Sodom and Gomorrah population — descendants of the post-Babel scattered scientific elite who had regathered knowledge during the long quiet; Lot and his immediate family (Abraham's nephew, judged not part of the movement and worth preserving)"],
+    ["abraham_role", "Witness and intercessor; the Mamre conversation (Genesis 18) preserves his negotiation over the threshold of righteous people; when the threshold could not be met the strike was authorized, and his nephew Lot was extracted beforehand"],
+    ["purpose_of_the_rebellion", "Organized vengeance: a human-led plan to reverse the Council's containment policy by force, drawing on scientific knowledge salvaged and reaccumulated during the long quiet between Babel and Sodom"],
+    ["council_intervention", "(1) reconnaissance by two scouts equipped with personal hardware (the source's 'pocket atomic weapon'); (2) extraction of the small population worth preserving (Lot and his family); (3) a targeted atomic strike on the Cities of the Plain; (4) the geological transformation of the Dead Sea basin"],
+    ["physical_signature", "The Dead Sea basin: a hypersaline terminal lake about 430 metres below sea level, roughly ten times saltier than seawater, dead to normal aquatic life; magnesium-chloride dominance; anomalous heavy-metal concentrations; surrounding sterile salt flats"],
+    ["operational_consequence", "The reduction of the Eden lineage to 'a very primitive state' through the loss of its educated class; the shift from the post-Babel recovery phase to the post-Sodom relapse; the reversal of the Serpent symbolism from positive to negative, feeding the later Devil/Lucifer/Serpent conflation"],
+    ["distinguished_from", "The Babel intervention (an earlier peace overture dispersed, not a rebellion suppressed); the Great Flood (a far earlier, planetary-scale strike); the broader Theomachy narrative (within which Sodom is one late-Taurus phase); the conventional 'sin of Sodom' reading (the framework reads political-military rebellion, not sexual deviance)"],
+    ["status_in_source_material", "Documented; the principal Yahweh passage appears in the 'Sodom and Gomorrah' section of *The Book Which Tells the Truth*"],
+    ["principal_text", "*The Book Which Tells the Truth* (1974), 'Sodom and Gomorrah' section (the principal Yahweh passage); *timeline.epub*, Age of Taurus chapter, Sections VI ('The Two Scouts, the Strike, and the Dead Sea') and VII ('The Forgetting and the Transformation of the Serpent')"],
+]
 +++
 
 **Sodom and Gomorrah** (Hebrew: סְדֹם וַעֲמֹרָה, *Sedom va-Amorah*) is the
 destruction of the Cities of the Plain recorded in [Genesis](../genesis/) 18–19.
-{% claim(type="framework", id="woh-claim-0062") %}In the Wheel of Heaven framework it is read as a targeted strike by the
+{% <claim type="framework" id="woh-claim-0062"> %}In the Wheel of Heaven framework it is read as a targeted strike by the
 home-world [Council of the Eternals](../council-of-the-eternals/) against an
 organized human vengeance movement: the descendants of the [Babel](../babel/)-era
 scientific elite, who had regathered forbidden knowledge at the Cities of the
 Plain and were preparing an expedition against the creators who had earlier tried
-to destroy them.{% end %} Structurally the event echoes the [Great Flood](../great-flood/)
+to destroy them.{% </claim> %} Structurally the event echoes the [Great Flood](../great-flood/)
 but on a tactical scale — a localized strike on a single rebel centre rather than
 a planetary reset — with [Abraham](../abraham/) interceding beforehand and his
 nephew Lot extracted before the blow fell. On this reading the "two angels" of

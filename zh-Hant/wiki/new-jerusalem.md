@@ -25,14 +25,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "為迎接耶洛因正式歸來而建造的水瓶座時代建築；耶洛因與人類公開接觸之所在"
-three_term_identification = "新耶路撒冷（基督教啟示文學的名稱）；第三聖殿（猶太歷史的名稱）；大使館（實務名稱）——同一座建築的三個名稱"
-principal_source = "《外星人帶我到他們的行星》（沃里隆，1975），〈致以色列人民〉；《歡迎外星人》（1979）；《來自設計者的訊息》（2005）"
-biblical_prefigurations = "以西結書 47:1-2（從殿的門檻流出的水）；使徒行傳 15:16（重建大衛的帳幕）；啟示錄 21:1-3（降下的新耶路撒冷）"
-original_location_preference = "以色列，耶路撒冷附近——最初伊甸作業的所在地"
-relocation_authorization = "1997 年 12 月 13 日來自耶和華的訊息——在以色列多次拒絕之後，授權向任何國家尋求治外法權地位；以色列保有「最後機會」的選項"
-distinguished_from = "大使館（實務規格，另有條目）；第三聖殿（猶太歷史的承續，另有條目）；歷史上的第一聖殿與第二聖殿"
-status_in_framework = "水瓶座時代的基礎建築；本時代轉變將由此向外輻射的實務中心"
+rows = [
+    ["type", "為迎接耶洛因正式歸來而建造的水瓶座時代建築；耶洛因與人類公開接觸之所在"],
+    ["three_term_identification", "新耶路撒冷（基督教啟示文學的名稱）；第三聖殿（猶太歷史的名稱）；大使館（實務名稱）——同一座建築的三個名稱"],
+    ["principal_source", "《外星人帶我到他們的行星》（沃里隆，1975），〈致以色列人民〉；《歡迎外星人》（1979）；《來自設計者的訊息》（2005）"],
+    ["biblical_prefigurations", "以西結書 47:1-2（從殿的門檻流出的水）；使徒行傳 15:16（重建大衛的帳幕）；啟示錄 21:1-3（降下的新耶路撒冷）"],
+    ["original_location_preference", "以色列，耶路撒冷附近——最初伊甸作業的所在地"],
+    ["relocation_authorization", "1997 年 12 月 13 日來自耶和華的訊息——在以色列多次拒絕之後，授權向任何國家尋求治外法權地位；以色列保有「最後機會」的選項"],
+    ["distinguished_from", "大使館（實務規格，另有條目）；第三聖殿（猶太歷史的承續，另有條目）；歷史上的第一聖殿與第二聖殿"],
+    ["status_in_framework", "水瓶座時代的基礎建築；本時代轉變將由此向外輻射的實務中心"],
+]
 +++
 
 **New Jerusalem** is, in the Wheel of Heaven framework, one of three names — alongside
@@ -208,10 +210,10 @@ accept the identification of a Raëlian Embassy with Ezekiel's Third Temple, whi
 to belong to the messianic age rather than to a diplomatic residence in an unnamed
 country.
 
-The corpus does not dispute that these are the consensus positions. {% claim(type="framework", id="woh-claim-0016") %}It presents the
+The corpus does not dispute that these are the consensus positions. {% <claim type="framework" id="woh-claim-0016"> %}It presents the
 immanent, physical reading — the descending city as the Embassy, the Elohim's return as
 the event Revelation 21 preserves — as the framework's own: a claim explicit in the
-Raëlian canon and foreign to the scholarship.{% end %} The two readings are left standing beside
+Raëlian canon and foreign to the scholarship.{% </claim> %} The two readings are left standing beside
 each other. The corpus's reading does not require dismissing the mainstream symbolic or
 eschatological interpretation; it adds a reading the mainstream does not make, and is
 honest that the addition rests on the canon rather than on academic agreement.

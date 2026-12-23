@@ -108,14 +108,14 @@ par endroits, bien davantage. Les spectateurs sont ressortis en débattant de
 chaque fois qu'un étranger se tient sur un seuil. L'expression est une
 invention de Nolan ; Homère ne l'emploie jamais. Ce qu'elle rend est réel : la
 *xenia*, l'amitié hospitalière que la société homérique tient pour la
-différence entre le monde humain et le monde du dehors.{{ footnote(id="1") }}
+différence entre le monde humain et le monde du dehors.{{ <footnote id="1" /> }}
 Une adaptation moderne a forgé une loi, et cette trouvaille renvoie tout droit
 à une véritable institution antique — qui renvoie, à son tour, à quelque chose
 de plus ancien encore.
 
 Cette chaîne — adaptation, source antique, structure plus ancienne — est le
 sujet de cet Explicatif. Nolan n'a pas inventé ce monde. Homère ne l'a pas
-entièrement inventé non plus.{{ footnote(id="2") }} L'*Odyssée* ne présente
+entièrement inventé non plus.{{ <footnote id="2" /> }} L'*Odyssée* ne présente
 jamais sa cosmologie. La rancune de Poséidon, le patronage d'Athéna, le
 conseil de Zeus, Hermès courant les commissions par-delà la mer, Calypso sur
 son île, les Cyclopes, les morts buvant le sang à la lisière du monde : rien
@@ -133,7 +133,7 @@ les mythes anatoliens et proche-orientaux dont ces dieux héritent
 manifestement ; les souvenirs de l'âge du bronze enchâssés dans le vers ; et la
 question scientifique de ce que la transmission orale peut et ne peut pas
 conserver. Alors seulement, les parois de la tranchée mises à nu, il demande ce
-que l'hypothèse de {% wiki(slug="wheel-of-heaven") %}Wheel of Heaven{% end %}
+que l'hypothèse de {% <wiki slug="wheel-of-heaven"> %}Wheel of Heaven{% </wiki> %}
 propose d'y lire.
 
 ## Le chanteur, non le livre
@@ -195,7 +195,7 @@ importe davantage ici : le poème tel que nous l'avons est l'extrémité visible
 d'une longue ligne de transmission, avec une langue manifestement plus ancienne
 que sa fixation — des vers qui ne se scandent que si l'on restitue en silence
 une consonne perdue avant l'époque classique, des formules conservant des cas
-grammaticaux que le grec parlé avait abandonnés.{{ footnote(id="3") }}
+grammaticaux que le grec parlé avait abandonnés.{{ <footnote id="3" /> }}
 
 Pour une enquête sur la mémoire culturelle, cela change entièrement
 l'instrument. L'*Odyssée* n'est pas une déposition de témoin de l'âge du
@@ -290,7 +290,7 @@ leur cas, nous pouvons parfois nommer les sources.
 ## La Grèce n'était pas une île
 
 Le changement décisif de la
-{% wiki(slug="comparative-mythology") %}recherche comparée{% end %} du vingtième
+{% <wiki slug="comparative-mythology"> %}recherche comparée{% </wiki> %} du vingtième
 siècle sur le mythe grec fut géographique : l'Égée cessa d'être étudiée comme un
 contenant scellé. La Grèce se tient à l'extrémité occidentale d'un corridor —
 Anatolie, Chypre, Levant, Mésopotamie, Égypte — par lequel biens, artisans,
@@ -328,18 +328,18 @@ besoin de donner — raconte comment la royauté du ciel passa par la violence :
 Ouranos (Ciel) étouffe ses enfants au sein de la Terre ; Cronos, le plus jeune
 d'entre eux, prend la faucille des mains de sa mère :
 
-{% library(book="theogony-woh", chapter=1, verse=178, verse_end=182) %}
+{% <library book="theogony-woh" chapter={1} verse={178} verse_end={182}> %}
 et de son embuscade le fils étendit la main gauche,
 et de la droite il saisit l'immense faucille,
 longue, aux dents dentelées, et prestement il moissonna les parties
 de son propre père, et les rejeta pour qu'elles fussent emportées
 derrière lui ; et ce ne fut pas en vain qu'elles s'envolèrent de sa main ;
-{% end %}
+{% </library> %}
 
 Cronos à son tour, averti que son propre fils le déposera, avale ses enfants à
 leur naissance — Hestia, Déméter, Héra, Hadès, Poséidon — jusqu'à ce que Rhéa
 cache l'enfant Zeus, qui revient le renverser
-({% libref(book="theogony-woh", chapter=1, verse=453) %}Théogonie 453-467{% end %}).
+({% <libref book="theogony-woh" chapter={1} verse={453}> %}Théogonie 453-467{% </libref> %}).
 Le Ciel, puis le moissonneur aux desseins tortueux, puis le dieu de l'orage :
 trois générations, deux coups d'État.
 
@@ -370,13 +370,13 @@ obsessions sociales.
 
 Après la Titanomachie — dix ans de guerre entre les dieux anciens et les plus
 jeunes, ébranlant l'Olympe jusqu'à ses fondations
-({% libref(book="theogony-woh", chapter=1, verse=678) %}Théogonie 678-686{% end %})
+({% <libref book="theogony-woh" chapter={1} verse={678}> %}Théogonie 678-686{% </libref> %})
 —, Hésiode donne à Zeus un dernier ennemi. La Terre enfante Typhée, une créature
 aux « cent têtes de serpent, dragon terrible, dardant des langues sombres »
-({% libref(book="theogony-woh", chapter=1, verse=825) %}Théogonie 825-826{% end %}),
+({% <libref book="theogony-woh" chapter={1} verse={825}> %}Théogonie 825-826{% </libref> %}),
 et le dieu de l'orage l'abat de la foudre jusqu'à ce que la terre fonde « comme
 l'étain chauffé par l'art de jeunes hommes dans des creusets bien percés »
-({% libref(book="theogony-woh", chapter=1, verse=862) %}Théogonie 862-863{% end %})
+({% <libref book="theogony-woh" chapter={1} verse={862}> %}Théogonie 862-863{% </libref> %})
 et le précipite dans le Tartare.
 
 Le combat singulier du dieu de l'orage et du monstre serpentin est l'armature la
@@ -389,7 +389,7 @@ dieu artisan — le cycle est désormais disponible dans la propre traduction du
 corpus, dans la [bibliothèque](/library/baal-cycle-woh/) —, et le serpent
 ougaritique Litan, « le serpent fuyard, le serpent tortueux », resurgit presque
 mot pour mot, un demi-millénaire plus tard, sous les traits du
-{% wiki(slug="leviathan") %}Léviathan{% end %} d'Isaïe 27:1.{{ footnote(id="4") }}
+{% <wiki slug="leviathan"> %}Léviathan{% </wiki> %} d'Isaïe 27:1.{{ <footnote id="4" /> }}
 À Babylone, Marduk saisit les armes de l'orage contre Tiamat, la mer
 primordiale, et bâtit le ciel de son corps fendu. Même la géographie converge :
 le Chant d'Ullikummi fait affronter à Teshub un adversaire monstrueux venu des
@@ -400,12 +400,12 @@ Typhon sur le mont Kasios nommément. Comme l'a montré Robin Lane Fox dans
 directement au pied de cette montagne. Un récit qui a une adresse est un récit
 qui a une route de transmission.
 
-{% info(title="Explorer les données") %}
+{% <info title="Explorer les données"> %}
 La famille du mythe de combat — champion, adversaire, forme-chaos, arme, issue,
 à travers huit traditions — est mise en tableau dans le jeu de données
 [Références croisées de la Théomachie](/datasets/theomachy-crossrefs/), sous
 forme de CSV et de JSON CC0 téléchargeables.
-{% end %}
+{% </info> %}
 
 ### L'assemblée des dieux
 
@@ -415,11 +415,11 @@ pour élire des rois, autoriser le Déluge et juger des affaires ; les textes
 ougaritiques rassemblent « l'assemblée des fils d'El » sur la montagne d'El ; et
 la Bible hébraïque conserve la même institution dans un psaume que le corpus a
 examiné à maintes reprises dans ses
-{% wiki(slug="plurality-of-gods") %}lectures plurielles{% end %} :
+{% <wiki slug="plurality-of-gods"> %}lectures plurielles{% </wiki> %} :
 
-{% library(book="psalms", chapter=82, verse=1) %}
+{% <library book="psalms" chapter={82} verse={1}> %}
 Dieu se tient dans l'assemblée de Dieu ; il juge au milieu des dieux.
-{% end %}
+{% </library> %}
 
 Le parallèle doit être manié avec la discipline qu'il mérite. Ce ne sont pas
 « le même conseil ». L'assemblée olympienne est une maisonnée noble qui se
@@ -443,13 +443,13 @@ vaste qu'aucun texte isolé. Hésiode raconte comment Zeus, courroucé par une r
 sacrificielle, refuse le feu à l'humanité, et comment un membre de la classe
 divine brise l'embargo :
 
-{% library(book="theogony-woh", chapter=1, verse=565, verse_end=569) %}
+{% <library book="theogony-woh" chapter={1} verse={565} verse_end={569}> %}
 Mais le bon fils de Japet le trompa,
 ayant dérobé l'éclat visible au loin du feu infatigable
 dans une férule creuse ; et cela le piqua jusqu'au fond du cœur,
 Zeus qui tonne dans les hauteurs, et cela courrouça son cœur
 quand il vit parmi les hommes l'éclat visible au loin du feu.
-{% end %}
+{% </library> %}
 
 Prométhée est puni par l'aigle et le foie ; l'humanité est punie par Pandore ;
 mais le feu reste donné, et avec lui — dans la version plus complète de
@@ -465,7 +465,7 @@ est précise : **le savoir civilisationnel parvient à l'humanité depuis la cla
 divine, contre la volonté de son souverain ou en la contournant, par l'entremise
 d'un initié bienveillant — et le transfert est traité comme un crime.**
 L'érudition comparée dominante enregistre le schéma comme un mythème, l'un des
-mieux attestés du {% wiki(slug="mytheme") %}répertoire des motifs{% end %}.
+mieux attestés du {% <wiki slug="mytheme"> %}répertoire des motifs{% </wiki> %}.
 Pourquoi cette intrigue précise, entre toutes, devrait être celle sur laquelle
 tant de traditions s'accordent est une question que l'on laisse d'ordinaire en
 suspens.
@@ -547,7 +547,7 @@ tactique oublié. Le déchiffrement du linéaire B par Michael Ventris en 1952
 approfondit encore le registre : les tablettes de Pylos et de Cnossos, documents
 administratifs du quatorzième et du treizième siècle avant notre ère, consignent
 déjà des offrandes à Zeus, Héra, Hermès et — dominant à Pylos, exactement comme
-il domine la théologie de l'*Odyssée* — Poséidon.{{ footnote(id="5") }} Noms,
+il domine la théologie de l'*Odyssée* — Poséidon.{{ <footnote id="5" /> }} Noms,
 dieux, objets et institutions franchirent l'abîme. L'épave du monde de l'âge du
 bronze fut transportée, en solution, à l'intérieur du vers.
 
@@ -560,7 +560,7 @@ tombant entre 1300 et 1180 avant notre ère environ. Les archives d'État hittit
 du même siècle connaissent un royaume appelé Wilusa dans ce coin de l'Anatolie,
 un traité avec son roi Alaksandu, une puissance appelée Ahhiyawa de l'autre côté
 de la mer, et, dans une lettre, un conflit armé passé « au sujet de
-Wilusa ».{{ footnote(id="6") }} Rien de tout cela n'est la guerre d'Homère. Tout
+Wilusa ».{{ <footnote id="6" /> }} Rien de tout cela n'est la guerre d'Homère. Tout
 cela est le genre de sédiment — un lieu réel, une friction réelle, des noms réels
 aux formes à peu près justes — autour duquel une tradition poétique peut bâtir
 une guerre.
@@ -577,7 +577,7 @@ savaient de l'âge des héros franchit cet abîme par un seul véhicule — le v
 chanté. Quand l'alphabet arriva et que les épopées furent enfin fixées, l'une
 des plus anciennes inscriptions alphabétiques qui soient, gravée sur une coupe
 dans une tombe coloniale d'Ischia, plaisantait déjà sur le gobelet de
-Nestor.{{ footnote(id="7") }}
+Nestor.{{ <footnote id="7" /> }}
 
 Mais le même dossier montre, tout aussi clairement, ce que la transmission fait à
 sa cargaison. L'égyptologue allemand **Jan Assmann**, dont *Cultural Memory and
@@ -595,10 +595,10 @@ le contenu dérive vers le schématique et le mémorable. Les Muses d'Hésiode
 elles-mêmes, dans le proème de la *Théogonie*, énoncent les termes épistémiques
 avec une franchise qu'aucun critique des sources moderne n'a surpassée :
 
-{% library(book="theogony-woh", chapter=1, verse=27, verse_end=28) %}
+{% <library book="theogony-woh" chapter={1} verse={27} verse_end={28}> %}
 nous savons dire mainte chose fausse qui ressemble à la vérité,
 et nous savons, quand nous le voulons, proférer ce qui est vrai.
-{% end %}
+{% </library> %}
 
 Voici donc la calibration, énoncée avec soin : la tradition épique orale
 conserve **structures, noms, objets, relations et images** avec une fidélité
@@ -626,34 +626,34 @@ bien de l'héritage, ou bien de la mémoire, et les états de service du poème 
 Tout ce qui précède relève de l'érudition dominante, énoncée avec ses propres
 niveaux de confiance. Ce qui suit ne l'est pas, et l'usage du corpus est de le
 dire clairement : cette section lit la même matière à travers le canon
-{% wiki(slug="raelism") %}raëlien{% end %}, et son statut épistémique est
+{% <wiki slug="raelism"> %}raëlien{% </wiki> %}, et son statut épistémique est
 `speculative` — synthèse interprétative allant au-delà de ce qu'énonce toute
-source isolée.{{ footnote(id="8") }}
+source isolée.{{ <footnote id="8" /> }}
 
 La prétention propre du canon au sujet de la Grèce est brève et précise. Dans
 *Le Livre qui dit la vérité* (1974), le messager des
-{% wiki(slug="elohim") %}Élohim{% end %} énumère les régions où les créateurs
+{% <wiki slug="elohim"> %}Élohim{% </wiki> %} énumère les régions où les créateurs
 entretenaient des installations, et la Grèce est nommée — sa mythologie étant
 caractérisée comme un témoignage :
 
-{% library(book="the-book-which-tells-the-truth", chapter=5, verse=54) %}
+{% <library book="the-book-which-tells-the-truth" chapter={5} verse={54}> %}
 La Kabbale est le livre le plus proche de la vérité mais presque tous les livres religieux font allusion à nous plus ou moins clairement, surtout dans les pays où les créateurs avaient des bases : dans la cordillère des Andes, dans l'Himalaya, en Grèce où la Mythologie contient aussi de grands témoignages, la religion Bouddhiste, Islamique, les Mormons, il faudrait des pages pour citer toutes les religions et sectes qui témoignent d'une façon plus ou moins obscure de notre œuvre.
-{% end %}
+{% </library> %}
 
 Selon le récit du canon, donc, la mythologie grecque n'est pas un pays étranger à
 la matière biblique dans laquelle le corpus travaille habituellement. L'une et
 l'autre découlent de la même histoire : une petite civilisation technologiquement
 avancée — les Élohim, dont le
-{% wiki(slug="council-of-the-eternals") %}Conseil des Éternels{% end %}, sous
-{% wiki(slug="yahweh") %}Yahvé{% end %}, gouvernait le projet Terre —, son
+{% <wiki slug="council-of-the-eternals"> %}Conseil des Éternels{% </wiki> %}, sous
+{% <wiki slug="yahweh"> %}Yahvé{% </wiki> %}, gouvernait le projet Terre —, son
 conflit interne de factions, et la longue digestion culturelle de l'un et de
 l'autre par les humains qui en furent témoins. Le corpus développe cette lecture
-systématiquement dans l'entrée {% wiki(slug="theomachy") %}Théomachie{% end %} :
-{% claim(type="framework", id="woh-claim-0008") %}la guerre entre une génération plus ancienne et déplacée de figures divines et un
+systématiquement dans l'entrée {% <wiki slug="theomachy"> %}Théomachie{% </wiki> %} :
+{% <claim type="framework" id="woh-claim-0008"> %}la guerre entre une génération plus ancienne et déplacée de figures divines et un
 panthéon plus jeune et établi, conservée de la Grèce à la Mésoamérique, est lue
-comme la mémoire commune du conflit Conseil-Serpentine{% end %} — la lutte politico-militaire
+comme la mémoire commune du conflit Conseil-Serpentine{% </claim> %} — la lutte politico-militaire
 qui court de la révélation d'Éden, à travers le
-{% wiki(slug="great-flood") %}Grand Déluge{% end %}, jusqu'au pardon négocié, en
+{% <wiki slug="great-flood"> %}Grand Déluge{% </wiki> %}, jusqu'au pardon négocié, en
 passant par l'[Ère du Cancer](/timeline/age-of-cancer/), l'[Ère des
 Gémeaux](/timeline/age-of-gemini/) et l'[Ère du Taureau](/timeline/age-of-taurus/).
 
@@ -663,29 +663,29 @@ l'ordre où les preuves ont été présentées : les dieux homériques se compor
 comme une classe dirigeante parce que, selon cette lecture, la tradition s'en
 souvient : conseils et portefeuilles, factions et favoris, présidence et
 dissidence — la texture institutionnelle que l'inventaire ethnographique ne
-cessait de trouver est la texture du Conseil lui-même. {% claim(type="speculative", id="woh-claim-0004") %}Le mythe de succession —
+cessait de trouver est la texture du Conseil lui-même. {% <claim type="speculative" id="woh-claim-0004"> %}Le mythe de succession —
 le pouvoir passant avec violence entre les générations de la classe divine, les
 aînés relégués en bas — fait écho au récit du corpus d'un conflit politique entre
 générations chez les créateurs, la faction vaincue étant contrainte à la
-clandestinité{% end %} ; les aînés emprisonnés de la Titanomachie et le
-{% wiki(slug="dragons") %}dragon des mers{% end %} des prophètes hébreux sont lus
+clandestinité{% </claim> %} ; les aînés emprisonnés de la Titanomachie et le
+{% <wiki slug="dragons"> %}dragon des mers{% </wiki> %} des prophètes hébreux sont lus
 comme deux mémoires culturelles du même parti marginalisé. L'armature du dieu de
 l'orage contre le serpent, mise en tableau à travers huit traditions dans le jeu
 de données ci-dessus, est lue comme la guerre elle-même — les forces du Conseil
-contre la {% wiki(slug="serpentine-rebellion") %}faction Serpentine{% end %} —
+contre la {% <wiki slug="serpentine-rebellion"> %}faction Serpentine{% </wiki> %} —
 chaque tradition conservant le conflit dans son propre vocabulaire politique. Les
 assemblées divines de la Grèce, de la Mésopotamie, d'Ougarit et du Psaume 82 sont
 lues comme les mémoires d'une seule institution délibérante vue depuis différentes
 provinces de sa juridiction. Le métissage humano-divin — la prétention de parenté
 d'Alcinoos, les généalogies de demi-dieux, les Géants — se rattache à la matière
-des {% wiki(slug="nephilim") %}Néphilim{% end %} que le corpus traite dans
+des {% <wiki slug="nephilim"> %}Néphilim{% </wiki> %} que le corpus traite dans
 [*Les Veilleurs et les Néphilim*](/articles/watchers-and-the-nephilim/) ; la règle
 de la Gigantomachie selon laquelle les Géants ne pouvaient être vaincus qu'avec
 l'aide d'un mortel se lit, selon ce récit, comme un fait dont on se souvient à
 propos d'une guerre où des humains combattirent. Et Prométhée — un membre de la
 classe divine qui transfère le savoir civilisationnel à l'humanité contre
 l'embargo du souverain et en est cruellement puni — occupe, structurellement, la
-position exacte que le canon assigne à {% wiki(slug="lucifer") %}Lucifer{% end %} :
+position exacte que le canon assigne à {% <wiki slug="lucifer"> %}Lucifer{% </wiki> %} :
 l'initié bienveillant dont la révélation ouvre tout le conflit. Le corpus lit la
 récurrence de cette intrigue précise — savoir, embargo, initié, châtiment — comme
 le plus fort témoignage grec isolé, parce que c'est l'élément le moins explicable
@@ -764,7 +764,7 @@ l'autorise. L'énoncé honnête est que la fidélité requise dépasse de loin t
 qui a été vérifié de façon indépendante.
 
 Quatrièmement, l'objection de la
-{% wiki(slug="neo-euhemerism") %}substitution de catégorie{% end %}, que des
+{% <wiki slug="neo-euhemerism"> %}substitution de catégorie{% </wiki> %}, que des
 spécialistes dominants de la religion ont opposée au Raëlisme en particulier :
 Susan Palmer, George Chryssides et Stefano Bigliardi ont soutenu chacun, sur des
 registres différents, que traduire les dieux en êtres avancés redécrit la
@@ -808,7 +808,7 @@ dit vrai, aucune tradition sur Terre ne fut jamais capable d'oublier.
 
 - [*La face orientale d'Homère*](/articles/the-east-face-of-homer/) — la seconde moitié de ce diptyque : le corridor de transmission proche-orientale derrière les strates exhumées ici, ce que l'emprunt peut et ne peut pas prouver, et la lecture canonique de la Grèce à l'intérieur de la sphère élohimienne.
 - [*La pluie sur l'Hélicon*](/articles/the-rain-over-helicon/) — l'audit de méthode qui sous-tend les deux : comment M. L. West gradue un dossier comparatif à travers Hésiode, Homère, le métier poétique et les routes de contact, et où s'arrête la transmission documentée et où commence la lecture du cadre.
-- L'entrée {% wiki(slug="theomachy") %}Théomachie{% end %} développe la lecture complète du corpus du motif de la bataille des dieux, y compris les sections sur la Titanomachie et la Gigantomachie résumées ici.
+- L'entrée {% <wiki slug="theomachy"> %}Théomachie{% </wiki> %} développe la lecture complète du corpus du motif de la bataille des dieux, y compris les sections sur la Titanomachie et la Gigantomachie résumées ici.
 - [*Le livre le plus proche de la vérité*](/articles/the-book-closest-to-the-truth/) examine le passage canonique (TBWTT 5:54) sur lequel repose la strate spéculative de cet article.
 - [*Les Veilleurs et les Néphilim*](/articles/watchers-and-the-nephilim/) traite la matière du métissage humano-divin sous ses formes bibliques et hénochiennes.
 - [*Les Anunnaki et les Élohim*](/articles/anunnaki-and-the-elohim/) accomplit l'exercice de cet article pour la Mésopotamie.

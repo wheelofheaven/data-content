@@ -25,13 +25,15 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Corpus of late-antique / early-medieval Jewish mystical texts (pre-Kabbalistic)"
-literal_meaning = "Hebrew הֵיכָלוֹת (*hekhalot*), plural of הֵיכָל (*hekhal*), 'palace' or 'hall' — the seven heavenly palaces of the ascent"
-also_called = "Merkavah (chariot) mysticism, after Ezekiel's throne-vision (*ma'aseh merkavah*, 'the work of the chariot')"
-principal_works = "*Hekhalot Rabbati* ('the Greater Palaces'), *Hekhalot Zutarti* ('the Lesser Palaces'), *Ma'aseh Merkavah*, *Merkavah Rabbah*, *3 Enoch* (the Hebrew Book of Enoch); the *Shi'ur Qomah* is embedded within the corpus"
-practitioner = "The *yored merkavah* ('descender to the chariot'), who ascends through the palaces armed with hymns, angelic names, and seals"
-dating = "Contested: composition / redaction between roughly the 3rd and 8th centuries CE (Scholem argued earlier, Schäfer later and geonic-Babylonian)"
-key_figure = "The angel Metatron — 'Prince of the Presence,' heavenly scribe, and (in 3 Enoch) the transfigured patriarch Enoch"
+rows = [
+    ["type", "Corpus of late-antique / early-medieval Jewish mystical texts (pre-Kabbalistic)"],
+    ["literal_meaning", "Hebrew הֵיכָלוֹת (*hekhalot*), plural of הֵיכָל (*hekhal*), 'palace' or 'hall' — the seven heavenly palaces of the ascent"],
+    ["also_called", "Merkavah (chariot) mysticism, after Ezekiel's throne-vision (*ma'aseh merkavah*, 'the work of the chariot')"],
+    ["principal_works", "*Hekhalot Rabbati* ('the Greater Palaces'), *Hekhalot Zutarti* ('the Lesser Palaces'), *Ma'aseh Merkavah*, *Merkavah Rabbah*, *3 Enoch* (the Hebrew Book of Enoch); the *Shi'ur Qomah* is embedded within the corpus"],
+    ["practitioner", "The *yored merkavah* ('descender to the chariot'), who ascends through the palaces armed with hymns, angelic names, and seals"],
+    ["dating", "Contested: composition / redaction between roughly the 3rd and 8th centuries CE (Scholem argued earlier, Schäfer later and geonic-Babylonian)"],
+    ["key_figure", "The angel Metatron — 'Prince of the Presence,' heavenly scribe, and (in 3 Enoch) the transfigured patriarch Enoch"],
+]
 +++
 
 The **Hekhalot literature** (Hebrew הֵיכָלוֹת, *hekhalot*, "palaces" or "halls") is the corpus of late-antique Jewish mystical writings that describes the ascent of the initiate through **seven concentric heavenly palaces** to the throne-room of God — the מֶרְכָּבָה (*merkavah*), the wheeled chariot-throne the prophet Ezekiel saw by the river Chebar. It is the **pre-Kabbalistic stratum** of Jewish mysticism: older than the [Zohar](../kabbalah/) and the classical [Kabbalah](../kabbalah/) by centuries, and the corpus within which the [**Shi'ur Qomah**](../shiur-qomah/) — the text behind the Raëlian canon's parasang figures — is transmitted.
@@ -64,7 +66,7 @@ The Hekhalot literature is the ancestor of the classical Kabbalah, though schola
 
 ## In the Wheel of Heaven framework
 
-The framework reads the Hekhalot / Merkavah tradition as a **late-antique preservation of structured-plurality content** — the throne surrounded by named angelic powers, the ascent to a governing celestial court — consonant with the corpus's broader [Plurality of Gods](../plurality-of-gods/) reading of the "divine" as an organized civilization of many beings rather than a monad. {% claim(type="inferred", id="woh-claim-0021") %}Its most concrete contribution is the [Shi'ur Qomah](../shiur-qomah/): embedded in this literature, quoted by it, and carried into print through the *Sefer Raziel ha-Mal'akh*, it supplies the two parasang measurements that [Yahweh](../yahweh/) attributes to "the Kabbalah" and that the framework reads as the [Elohim Home Planet](../elohim-home-planet/)'s astronomical distances.{% end %} Correctly locating that passage in the Hekhalot stratum — not in the *Zohar* — is what resolves the canon's apparent category error, since a passage from an esoteric Hebrew corpus genuinely did become a "book" one could procure.
+The framework reads the Hekhalot / Merkavah tradition as a **late-antique preservation of structured-plurality content** — the throne surrounded by named angelic powers, the ascent to a governing celestial court — consonant with the corpus's broader [Plurality of Gods](../plurality-of-gods/) reading of the "divine" as an organized civilization of many beings rather than a monad. {% <claim type="inferred" id="woh-claim-0021"> %}Its most concrete contribution is the [Shi'ur Qomah](../shiur-qomah/): embedded in this literature, quoted by it, and carried into print through the *Sefer Raziel ha-Mal'akh*, it supplies the two parasang measurements that [Yahweh](../yahweh/) attributes to "the Kabbalah" and that the framework reads as the [Elohim Home Planet](../elohim-home-planet/)'s astronomical distances.{% </claim> %} Correctly locating that passage in the Hekhalot stratum — not in the *Zohar* — is what resolves the canon's apparent category error, since a passage from an esoteric Hebrew corpus genuinely did become a "book" one could procure.
 
 The full argument is set out in the Explainer [**The Book Closest to the Truth**](/articles/the-book-closest-to-the-truth/), which reads the embedded text through the [*Shi'ur Qomah* — Wheel of Heaven Translation](/library/shiur-qomah-woh/).
 

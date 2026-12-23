@@ -25,17 +25,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Religious-iconographic symbol; hexagram comprising two intertwined equilateral triangles forming a six-pointed star; substantial cross-cultural distribution across multiple religious-traditional contexts"
-basic_form = "上向きと下向きの二つの正三角形が組み合わさってできる六芒星(ヘキサグラム)。中央の六角形を囲む六つの外側の頂点"
-hebrew_designation = "*Magen David*(מָגֵן דָּוִד、「ダビデの盾」)。中世と近代を通じたユダヤ教の標準的な名称"
-oldest_known_usage = "ヘキサグラムは、ユダヤとの結びつきよりはるか以前から、メソポタミア、地中海、南アジアの諸伝統で文化横断的に用いられてきた。ユダヤのシンボルとしての特定の同定は近代のものである(17世紀以降)"
-principal_traditional_meanings = "宇宙的な照応(「上にあるがごとく、下にもしかり」、ヘルメス主義)。男性原理と女性原理の結合(ヒンドゥー教のシャトコナ)。対立物と四元素の結合(ヘルメス主義・錬金術)。護符の印章(ソロモンの封印)。ユダヤ人のアイデンティティ(近代)。創造者たちと人類との同盟(サンディ)。無限の空間的側面(ラエルの枠組み)"
-principal_cross_cultural_traditions = "ヒンドゥー教(シャトコナ)。ヘルメス主義・錬金術(四元素の図形)。ソロモンの封印(中世のユダヤ教、キリスト教、イスラームの文脈における魔術的・護符的な使用)。メソポタミアと地中海のヘキサグラムの使用。近代のユダヤとシオニズムの使用。ラエルの枠組み"
-position_in_raelian_framework = "ラエルの無限のシンボル(中央に卍または銀河の渦巻きを置く複合的な紋章)の外側の構成要素。「上にあるがごとく、下にもしかり」を通じて無限の空間的側面を表す。サンディの読解では、創造者たち(上向きの三角形)と人類(下向きの三角形)との同盟の印章"
-modern_jewish_symbol_status = "おおよそ19世紀後半以来のユダヤ教の主要なシンボル。第1回シオニスト会議(1897年)でシオニズム運動に採用された。ナチス政権下では識別用の黄色いバッジとして強制された。イスラエルの国旗に置かれた(1948年)"
-distinguished_from = "卍(ラエルの無限のシンボルのもう一つの構成要素)。ラエルの無限のシンボルそのもの(別項目)。五芒星その他の星形。特定の国家的・政治的使用としてのイスラエルの国旗"
-status_in_source_material = "記録されている。ヤハウェの言葉がこのシンボルに「上にあるがごとく、下にもしかり」という意味を与え、サンディが同盟の契約という読解を加えている"
-principal_text = "*The Book Which Tells the Truth*(1974年)、「Watching Over the Chosen People」。*Extra-Terrestrials Took Me to Their Planet*(1975年)、「Neither God nor Soul」。ジャン・サンディ、*L'ère du Verseau*(1970年)"
+rows = [
+    ["type", "Religious-iconographic symbol; hexagram comprising two intertwined equilateral triangles forming a six-pointed star; substantial cross-cultural distribution across multiple religious-traditional contexts"],
+    ["basic_form", "上向きと下向きの二つの正三角形が組み合わさってできる六芒星(ヘキサグラム)。中央の六角形を囲む六つの外側の頂点"],
+    ["hebrew_designation", "*Magen David*(מָגֵן דָּוִד、「ダビデの盾」)。中世と近代を通じたユダヤ教の標準的な名称"],
+    ["oldest_known_usage", "ヘキサグラムは、ユダヤとの結びつきよりはるか以前から、メソポタミア、地中海、南アジアの諸伝統で文化横断的に用いられてきた。ユダヤのシンボルとしての特定の同定は近代のものである(17世紀以降)"],
+    ["principal_traditional_meanings", "宇宙的な照応(「上にあるがごとく、下にもしかり」、ヘルメス主義)。男性原理と女性原理の結合(ヒンドゥー教のシャトコナ)。対立物と四元素の結合(ヘルメス主義・錬金術)。護符の印章(ソロモンの封印)。ユダヤ人のアイデンティティ(近代)。創造者たちと人類との同盟(サンディ)。無限の空間的側面(ラエルの枠組み)"],
+    ["principal_cross_cultural_traditions", "ヒンドゥー教(シャトコナ)。ヘルメス主義・錬金術(四元素の図形)。ソロモンの封印(中世のユダヤ教、キリスト教、イスラームの文脈における魔術的・護符的な使用)。メソポタミアと地中海のヘキサグラムの使用。近代のユダヤとシオニズムの使用。ラエルの枠組み"],
+    ["position_in_raelian_framework", "ラエルの無限のシンボル(中央に卍または銀河の渦巻きを置く複合的な紋章)の外側の構成要素。「上にあるがごとく、下にもしかり」を通じて無限の空間的側面を表す。サンディの読解では、創造者たち(上向きの三角形)と人類(下向きの三角形)との同盟の印章"],
+    ["modern_jewish_symbol_status", "おおよそ19世紀後半以来のユダヤ教の主要なシンボル。第1回シオニスト会議(1897年)でシオニズム運動に採用された。ナチス政権下では識別用の黄色いバッジとして強制された。イスラエルの国旗に置かれた(1948年)"],
+    ["distinguished_from", "卍(ラエルの無限のシンボルのもう一つの構成要素)。ラエルの無限のシンボルそのもの(別項目)。五芒星その他の星形。特定の国家的・政治的使用としてのイスラエルの国旗"],
+    ["status_in_source_material", "記録されている。ヤハウェの言葉がこのシンボルに「上にあるがごとく、下にもしかり」という意味を与え、サンディが同盟の契約という読解を加えている"],
+    ["principal_text", "*The Book Which Tells the Truth*(1974年)、「Watching Over the Chosen People」。*Extra-Terrestrials Took Me to Their Planet*(1975年)、「Neither God nor Soul」。ジャン・サンディ、*L'ère du Verseau*(1970年)"],
+]
 +++
 
 **The Star of David** (Hebrew מָגֵן דָּוִד, *Magen David*, "Shield of David") is a
@@ -44,12 +46,12 @@ six-pointed star formed by two interlocked equilateral triangles — a
 on the flag of Israel, but that identification is comparatively recent: the
 figure became the principal Jewish symbol only in the early-modern and modern
 periods, and the hexagram itself is far older and appears across many unrelated
-traditions. {% claim(type="framework", id="woh-claim-0043") %}In the Wheel of Heaven framework the Star of David is the outer
+traditions. {% <claim type="framework" id="woh-claim-0043"> %}In the Wheel of Heaven framework the Star of David is the outer
 component of the [Raëlian Symbol of Infinity](../raelian-symbol-of-infinity/),
 where the two interlocked triangles carry the meaning [Yahweh](../yahweh/)
 assigns them — "as above, so below," the correspondence of the very large and the
 very small that the [Infinity](../infinity/) framework calls its spatial
-dimension.{% end %} To that reading [Jean Sendy](/wiki/jean-sendy/) adds a second: that the
+dimension.{% </claim> %} To that reading [Jean Sendy](/wiki/jean-sendy/) adds a second: that the
 same figure, the seal of Solomon, marks the alliance between the creators and
 their human creation, the upward triangle standing for "the heavens" and the
 downward for "men."

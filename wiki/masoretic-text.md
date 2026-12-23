@@ -32,18 +32,20 @@ references = [
 ]
 
 [extra.infobox]
-type = "The authoritative vocalized Hebrew text of the Tanakh"
-language = "Hebrew (with Aramaic portions)"
-produced_by = "the Masoretes, esp. the Ben Asher family of Tiberias"
-date = "c. 7th–10th c. CE"
-components = "Consonantal text; vowel points (niqqud); cantillation accents (te'amim); marginal Masorah notes"
-key_manuscripts = "Aleppo Codex (c. 930 CE); Leningrad Codex (1008 CE)"
-standard_edition = "Biblia Hebraica Stuttgartensia (BHS) and Biblia Hebraica Quinta (BHQ), based on the Leningrad Codex"
-framework_significance = "The base text of the corpus's Hebrew reading: its consonants are read directly, while its medieval vocalization is treated as a later interpretive layer"
+rows = [
+    ["type", "The authoritative vocalized Hebrew text of the Tanakh"],
+    ["language", "Hebrew (with Aramaic portions)"],
+    ["produced_by", "the Masoretes, esp. the Ben Asher family of Tiberias"],
+    ["date", "c. 7th–10th c. CE"],
+    ["components", "Consonantal text; vowel points (niqqud); cantillation accents (te'amim); marginal Masorah notes"],
+    ["key_manuscripts", "Aleppo Codex (c. 930 CE); Leningrad Codex (1008 CE)"],
+    ["standard_edition", "Biblia Hebraica Stuttgartensia (BHS) and Biblia Hebraica Quinta (BHQ), based on the Leningrad Codex"],
+    ["framework_significance", "The base text of the corpus's Hebrew reading: its consonants are read directly, while its medieval vocalization is treated as a later interpretive layer"],
+]
 +++
 
 The **Masoretic Text** (MT) is the authoritative Hebrew text of the
-{% wiki(slug="hebrew-bible") %}Hebrew Bible{% end %} (Tanakh): the ancient
+{% <wiki slug="hebrew-bible"> %}Hebrew Bible{% </wiki> %} (Tanakh): the ancient
 consonantal text together with the vowel-pointing, cantillation, and marginal
 notes fixed by the **Masoretes** — the Jewish scribe-scholars of the early
 medieval period, and above all the **Ben Asher** family of Tiberias, working
@@ -141,15 +143,15 @@ choice. Text critics accordingly weigh the MT against the older witnesses rather
 than treating it as automatically decisive, and where the MT and those witnesses
 diverge the difference can carry weight.
 
-The best-known case is {% libref(book="deuteronomy", chapter=32, verse=8) %}Deuteronomy
-32:8{% end %}. The MT reads that the Most High divided the nations "according to
+The best-known case is {% <libref book="deuteronomy" chapter={32} verse={8}> %}Deuteronomy
+32:8{% </libref> %}. The MT reads that the Most High divided the nations "according to
 the number of the **sons of Israel**" (*bene Yisrael*); a Qumran fragment
 (4QDeut(j)) and the Septuagint instead read "sons of God" (*bene Elohim*) or
 "angels of God." Most textual critics judge the shorter, stranger reading the
 older one and the Masoretic "sons of Israel" a later adjustment — a case, on the
 mainstream analysis, in which the consonantal witnesses behind the Greek and the
 Scroll preserve something the received Hebrew text smoothed away. Genesis and the
-rest of the {% wiki(slug="genesis") %}primeval history{% end %} show far less of
+rest of the {% <wiki slug="genesis"> %}primeval history{% </wiki> %} show far less of
 this kind of divergence, but the Deuteronomy example is the standing reminder
 that the MT is one witness with a datable editorial history, not a fixed point
 outside of it.
@@ -158,9 +160,9 @@ outside of it.
 
 The framework's engagement with the MT is, first, methodological, and it stays
 carefully inside what the text-critical facts allow. Mauro Biglino's strict-literal
-reading — treated in the {% wiki(slug="biglino-method") %}Biglino Method{% end %}
-entry, and in the biographical entry on {% wiki(slug="mauro-biglino") %}Mauro
-Biglino{% end %} — works from the Masoretic *consonants* while treating the
+reading — treated in the {% <wiki slug="biglino-method"> %}Biglino Method{% </wiki> %}
+entry, and in the biographical entry on {% <wiki slug="mauro-biglino"> %}Mauro
+Biglino{% </wiki> %} — works from the Masoretic *consonants* while treating the
 vowel-pointing as a later interpretive layer that can be set aside where it
 carries theological freight the consonants do not settle. Biglino himself came to
 this from the translation desk: he spent years rendering the Masoretic Text into
@@ -173,8 +175,8 @@ that conclusion is registered as his, and hedged, throughout the corpus.
 
 Second, the divergences between the MT and the older witnesses are exactly where
 the corpus watches most closely. The Deuteronomy 32:8 case above is read, on the
-framework's account, as touching the {% wiki(slug="plurality-of-gods") %}plurality
-of gods{% end %} question: the older "sons of God" reading fits a divine-council
+framework's account, as touching the {% <wiki slug="plurality-of-gods"> %}plurality
+of gods{% </wiki> %} question: the older "sons of God" reading fits a divine-council
 picture that the Masoretic "sons of Israel" reads out of the verse. That the
 older reading is likely original is a mainstream text-critical judgement; that it
 preserves the memory of an actual plural company of creators is the framework's

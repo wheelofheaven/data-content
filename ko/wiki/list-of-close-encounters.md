@@ -26,16 +26,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "보고된 전근대의 근접 조우와 공중 현상에 관한 참고 목록"
-scope = "기원전 약 1460년부터 기원후 1499년까지(전근대, 콜럼버스의 조우 이전, 과학 혁명 이전 시기)"
-principal_source = "자크 발레와 크리스 오벡, *Wonders in the Sky: Unexplained Aerial Objects from Antiquity to Modern Times*(Tarcher/Penguin, 2009)"
-classification_instrument = "J. 앨런 하이넥의 근접 조우 분류(CE1–CE5, 1972년과 이후의 추가분)를, 의도적인 신에우헤메로스주의적 해석 조치로서 전근대 기록에 적용함"
-geographic_coverage = "지중해 분지, 서유럽, 동지중해, 동아시아(특히 중국과 일본), 근동; 아메리카(1492년 이전)와 사하라 이남 아프리카는 드물게 다룸"
-total_entries = "약 3,000년 기간에 걸쳐 보고된 약 130건의 조우"
-catalogue_columns = "조우; 연도; 장소; 설명(보고된 내용과 해당되는 경우 틀의 독법을 결합함); 판별 가능한 경우 하이넥 분류"
-companion_catalogues = "[신화소와 신화적 모티프 목록](../list-of-mythemes-and-mythological-motifs/); [거석 유적 목록](../list-of-megalithic-sites/)"
-framework_position = "목록에 실린 조우들은 에덴 이후 시기 전반에 걸쳐 지구에 있었던 엘로힘과 관련 존재의 작전상 현존에 관한 문서화된 역사 기록을 보존함; 문화 횡단적인 현상학적 연속성은 민담의 우연이나 평행적 창작이 아니라 단일한 현상의 증거로 읽힘"
-caveat = "출처의 신뢰도는 항목마다 크게 다름; 많은 조우가 후대의 단일 연대기나 보고와 윤색의 경계가 불분명한 문학적 맥락에만 남아 있음; 목록은 보고를 전해진 그대로 제시하고 틀의 독법은 따로 표시함"
+rows = [
+    ["type", "보고된 전근대의 근접 조우와 공중 현상에 관한 참고 목록"],
+    ["scope", "기원전 약 1460년부터 기원후 1499년까지(전근대, 콜럼버스의 조우 이전, 과학 혁명 이전 시기)"],
+    ["principal_source", "자크 발레와 크리스 오벡, *Wonders in the Sky: Unexplained Aerial Objects from Antiquity to Modern Times*(Tarcher/Penguin, 2009)"],
+    ["classification_instrument", "J. 앨런 하이넥의 근접 조우 분류(CE1–CE5, 1972년과 이후의 추가분)를, 의도적인 신에우헤메로스주의적 해석 조치로서 전근대 기록에 적용함"],
+    ["geographic_coverage", "지중해 분지, 서유럽, 동지중해, 동아시아(특히 중국과 일본), 근동; 아메리카(1492년 이전)와 사하라 이남 아프리카는 드물게 다룸"],
+    ["total_entries", "약 3,000년 기간에 걸쳐 보고된 약 130건의 조우"],
+    ["catalogue_columns", "조우; 연도; 장소; 설명(보고된 내용과 해당되는 경우 틀의 독법을 결합함); 판별 가능한 경우 하이넥 분류"],
+    ["companion_catalogues", "[신화소와 신화적 모티프 목록](../list-of-mythemes-and-mythological-motifs/); [거석 유적 목록](../list-of-megalithic-sites/)"],
+    ["framework_position", "목록에 실린 조우들은 에덴 이후 시기 전반에 걸쳐 지구에 있었던 엘로힘과 관련 존재의 작전상 현존에 관한 문서화된 역사 기록을 보존함; 문화 횡단적인 현상학적 연속성은 민담의 우연이나 평행적 창작이 아니라 단일한 현상의 증거로 읽힘"],
+    ["caveat", "출처의 신뢰도는 항목마다 크게 다름; 많은 조우가 후대의 단일 연대기나 보고와 윤색의 경계가 불분명한 문학적 맥락에만 남아 있음; 목록은 보고를 전해진 그대로 제시하고 틀의 독법은 따로 표시함"],
+]
 +++
 
 This entry catalogues reported close encounters with aerial phenomena and their occupants across the pre-modern period, from approximately 1460 BCE through 1499 CE. The catalogue follows the cataloguing work of **Jacques Vallée and Chris Aubeck** in *Wonders in the Sky: Unexplained Aerial Objects from Antiquity to Modern Times* (Tarcher/Penguin, 2009), the principal contemporary scholarly compilation of pre-modern reports, which examines approximately 500 pre-1880 incidents drawn from chronicles, religious texts, military histories, monastic annals, and other documentary sources.

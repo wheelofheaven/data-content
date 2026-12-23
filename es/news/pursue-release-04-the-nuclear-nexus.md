@@ -46,7 +46,7 @@ El 10 de julio de 2026 —cuatro semanas después de la Versión 03— el Depart
 
 Esa última incorporación es el rasgo estructural definitorio del lote. Donde la noticia de la Versión 03 fue la llegada de las agencias civiles de inteligencia y de las fuerzas del orden, la de la Versión 04 es la llegada del **custodio del complejo de armas nucleares de la nación**. Y los dos archivos con los que encabezan tanto el Departamento como la cobertura mayoritaria toman ambos ese complejo como escenario.
 
-{{ figure(src="news/pursue-04-los-alamos-conference-1949", alt="Primera página mecanografiada de una transcripción de una conferencia de 1949 de la Comisión de Energía Atómica de EE. UU. sobre fenómenos aéreos observados sobre Los Álamos.", caption="Las palabras de los propios científicos: la primera página de la transcripción desclasificada de la conferencia de Los Álamos de 1949 sobre fenómenos aéreos, en la que físicos del Proyecto Manhattan debatieron las « bolas de fuego verdes » sobre el laboratorio atómico y no alcanzaron ninguna explicación convencional. Fuente: Comisión de Energía Atómica de EE. UU., vía U.S. Department of War / PURSUE Versión 04 — dominio público (17 U.S.C. §105).") }}
+{{ <figure src="news/pursue-04-los-alamos-conference-1949" alt="Primera página mecanografiada de una transcripción de una conferencia de 1949 de la Comisión de Energía Atómica de EE. UU. sobre fenómenos aéreos observados sobre Los Álamos." caption="Las palabras de los propios científicos: la primera página de la transcripción desclasificada de la conferencia de Los Álamos de 1949 sobre fenómenos aéreos, en la que físicos del Proyecto Manhattan debatieron las « bolas de fuego verdes » sobre el laboratorio atómico y no alcanzaron ninguna explicación convencional. Fuente: Comisión de Energía Atómica de EE. UU., vía U.S. Department of War / PURSUE Versión 04 — dominio público (17 U.S.C. §105)." /> }}
 
 Los elementos notables incluyen:
 
@@ -64,11 +64,11 @@ Los elementos notables incluyen:
 
 Las tres imágenes del lote son una única secuencia —los tres fotogramas que los astronautas del *Columbia* tomaron de un objeto durante la STS-80, entre el 19 de noviembre y el 7 de diciembre de 1996. Las tres se reproducen aquí.
 
-{{ figure(src="news/pursue-04-sts80-1996-1", alt="Fotografía orbital granulada de la NASA de la misión STS-80 de 1996, fotograma 1 de 3, que muestra un pequeño objeto no identificado contra el negro del espacio.", caption="STS-80, fotograma 1 de 3. Una imagen de la NASA de la misión del transbordador espacial Columbia (noviembre-diciembre de 1996), catalogada en el lote como muestra de un objeto no identificado. Fuente: NASA, vía U.S. Department of War / PURSUE Versión 04 — dominio público (17 U.S.C. §105).") }}
+{{ <figure src="news/pursue-04-sts80-1996-1" alt="Fotografía orbital granulada de la NASA de la misión STS-80 de 1996, fotograma 1 de 3, que muestra un pequeño objeto no identificado contra el negro del espacio." caption="STS-80, fotograma 1 de 3. Una imagen de la NASA de la misión del transbordador espacial Columbia (noviembre-diciembre de 1996), catalogada en el lote como muestra de un objeto no identificado. Fuente: NASA, vía U.S. Department of War / PURSUE Versión 04 — dominio público (17 U.S.C. §105)." /> }}
 
-{{ figure(src="news/pursue-04-sts80-1996-2", alt="Fotografía orbital de la NASA de la misión STS-80 de 1996, fotograma 2 de 3, que muestra el mismo objeto no identificado.", caption="STS-80, fotograma 2 de 3 —el mismo objeto, más adelante en la secuencia.") }}
+{{ <figure src="news/pursue-04-sts80-1996-2" alt="Fotografía orbital de la NASA de la misión STS-80 de 1996, fotograma 2 de 3, que muestra el mismo objeto no identificado." caption="STS-80, fotograma 2 de 3 —el mismo objeto, más adelante en la secuencia." /> }}
 
-{{ figure(src="news/pursue-04-sts80-1996-3", alt="Fotografía orbital de la NASA de la misión STS-80 de 1996, fotograma 3 de 3, que muestra el mismo objeto no identificado.", caption="STS-80, fotograma 3 de 3. Fuente: NASA, vía PURSUE Versión 04 — dominio público.") }}
+{{ <figure src="news/pursue-04-sts80-1996-3" alt="Fotografía orbital de la NASA de la misión STS-80 de 1996, fotograma 3 de 3, que muestra el mismo objeto no identificado." caption="STS-80, fotograma 3 de 3. Fuente: NASA, vía PURSUE Versión 04 — dominio público." /> }}
 
 El encuadre del Departamento es continuo con los tres primeros lotes: todos los elementos están catalogados como **casos no resueltos**. El portavoz jefe del Pentágono, Sean Parnell, caracterizó el lote como « no la última divulgación bajo la orden ejecutiva del presidente », con más archivos por venir en la cadencia periódica establecida.
 
@@ -123,7 +123,7 @@ Nada de esto convierte un caso no resuelto en uno resuelto, y nada de ello es pr
 
 1. **El encuadre de caso-no-resuelto sigue vigente.** Ningún elemento de la Versión 04 es caracterizado por el Departamento como confirmadamente no convencional, y el corpus tampoco los caracteriza así. El desarrollo estructural del lote —la entrada del Departamento de Energía y el tema de las instalaciones nucleares— es independiente de cualquier veredicto sobre los casos individuales.
 
-2. **Los efectos de selección en instalaciones nucleares son reales.** La concentración de los casos destacados de la Versión 04 en instalaciones de armamento coincide con el énfasis del canon en el umbral atómico, y también es coherente con el hecho mundano de que tales instalaciones se vigilan más de cerca que ningún otro lugar. {% claim(type="inferred", id="woh-claim-0057") %}El corpus no trata la agrupación como prueba a favor del marco.{% end %}
+2. **Los efectos de selección en instalaciones nucleares son reales.** La concentración de los casos destacados de la Versión 04 en instalaciones de armamento coincide con el énfasis del canon en el umbral atómico, y también es coherente con el hecho mundano de que tales instalaciones se vigilan más de cerca que ningún otro lugar. {% <claim type="inferred" id="woh-claim-0057"> %}El corpus no trata la agrupación como prueba a favor del marco.{% </claim> %}
 
 3. **La transcripción de 1949 es documental, no probatoria en cuanto al fenómeno.** Establece lo que los científicos de Los Álamos dijeron, y que no alcanzaron una explicación convencional. No establece lo que fueron las bolas de fuego verdes. La propia conclusión de LaPaz —« no una caída de meteorito convencional »— es la evaluación de un astrónomo de meteoros de primer orden, y tiene peso como tal, pero es un hallazgo negativo, no una identificación.
 

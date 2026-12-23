@@ -25,17 +25,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Formule probabiliste exprimant le nombre de civilisations extraterrestres communicantes et détectables dans la Voie lactée comme le produit de sept facteurs"
-formulated_by = "Frank Drake (1930-2022) ; le 1er novembre 1961 au National Radio Astronomy Observatory, à Green Bank (Virginie-Occidentale), pour la première conférence SETI (la réunion de l'« Ordre du Dauphin »)"
-equation = "N = R* \u00d7 fp \u00d7 ne \u00d7 fl \u00d7 fi \u00d7 fc \u00d7 L"
-parameters = "R* (taux de formation des étoiles) ; fp (fraction des étoiles dotées de planètes) ; ne (nombre de planètes habitables par étoile dotée de planètes) ; fl (fraction des planètes habitables où la vie apparaît) ; fi (fraction dotée d'intelligence) ; fc (fraction dotée d'une communication détectable) ; L (durée de vie des civilisations communicantes)"
-principal_purpose = "Un programme organisant les questions qu'un projet SETI doit aborder ; « une manière de quantifier notre ignorance » (Drake) — et non, d'abord, un outil de calcul"
-parameter_constraint_status = "Astronomical parameters (R*, fp, ne) substantially constrained post-1995 through exoplanet revolution; biological and civilizational parameters (fl, fi, fc, L) remain substantively contested"
-principal_reformulations = "Sara Seager's biosignature-detection equation (2013); Adam Frank and Woodruff Sullivan archaeological reformulation (2016); Anders Sandberg, Eric Drexler, Toby Ord uncertainty-propagation analysis (2018)"
-principal_framing_question = "The Fermi Paradox (1950): given optimistic parameter estimates implying substantial galactic civilization counts, why don't we observe any?"
-corpus_position = "Le cadre tient l'équation pour de la science solide, mais lit le paradoxe de Fermi qu'elle engendre comme déjà résolu — le contact avec les Élohim, rapporté dans la source raëlienne, établit que N est supérieur à un au lieu de le laisser à l'estimation"
-distinguished_from = "Le programme SETI au sens large (dont l'équation n'est qu'une partie) ; le paradoxe de Fermi (la question que soulèvent les valeurs optimistes de l'équation) ; l'équation de Seager (centrée sur les biosignatures, 2013) ; l'équation archéologique de Frank et Sullivan (civilisations passées plutôt que présentes, 2016)"
-status_in_framework = "Substantive contemporary scientific formulation engaged within corpus framework's broader astrobiology engagement; principal resolution to Fermi Paradox articulated through alliance-contact framework"
+rows = [
+    ["type", "Formule probabiliste exprimant le nombre de civilisations extraterrestres communicantes et détectables dans la Voie lactée comme le produit de sept facteurs"],
+    ["formulated_by", "Frank Drake (1930-2022) ; le 1er novembre 1961 au National Radio Astronomy Observatory, à Green Bank (Virginie-Occidentale), pour la première conférence SETI (la réunion de l'« Ordre du Dauphin »)"],
+    ["equation", "N = R* \u00d7 fp \u00d7 ne \u00d7 fl \u00d7 fi \u00d7 fc \u00d7 L"],
+    ["parameters", "R* (taux de formation des étoiles) ; fp (fraction des étoiles dotées de planètes) ; ne (nombre de planètes habitables par étoile dotée de planètes) ; fl (fraction des planètes habitables où la vie apparaît) ; fi (fraction dotée d'intelligence) ; fc (fraction dotée d'une communication détectable) ; L (durée de vie des civilisations communicantes)"],
+    ["principal_purpose", "Un programme organisant les questions qu'un projet SETI doit aborder ; « une manière de quantifier notre ignorance » (Drake) — et non, d'abord, un outil de calcul"],
+    ["parameter_constraint_status", "Astronomical parameters (R*, fp, ne) substantially constrained post-1995 through exoplanet revolution; biological and civilizational parameters (fl, fi, fc, L) remain substantively contested"],
+    ["principal_reformulations", "Sara Seager's biosignature-detection equation (2013); Adam Frank and Woodruff Sullivan archaeological reformulation (2016); Anders Sandberg, Eric Drexler, Toby Ord uncertainty-propagation analysis (2018)"],
+    ["principal_framing_question", "The Fermi Paradox (1950): given optimistic parameter estimates implying substantial galactic civilization counts, why don't we observe any?"],
+    ["corpus_position", "Le cadre tient l'équation pour de la science solide, mais lit le paradoxe de Fermi qu'elle engendre comme déjà résolu — le contact avec les Élohim, rapporté dans la source raëlienne, établit que N est supérieur à un au lieu de le laisser à l'estimation"],
+    ["distinguished_from", "Le programme SETI au sens large (dont l'équation n'est qu'une partie) ; le paradoxe de Fermi (la question que soulèvent les valeurs optimistes de l'équation) ; l'équation de Seager (centrée sur les biosignatures, 2013) ; l'équation archéologique de Frank et Sullivan (civilisations passées plutôt que présentes, 2016)"],
+    ["status_in_framework", "Substantive contemporary scientific formulation engaged within corpus framework's broader astrobiology engagement; principal resolution to Fermi Paradox articulated through alliance-contact framework"],
+]
 +++
 
 **The Drake equation** is a formula for estimating the number of communicative
@@ -177,10 +179,10 @@ remained on Earth in continuing relationship with humanity — stayed close to t
 human population and the home world supervised from a distance. On this reading
 the galaxy is not empty; it is discreet.
 
-The equation keeps its value even so. {% claim(type="inferred", id="woh-claim-0067") %}Its four unconstrained terms —
+The equation keeps its value even so. {% <claim type="inferred" id="woh-claim-0067"> %}Its four unconstrained terms —
 f<sub>l</sub>, f<sub>i</sub>, f<sub>c</sub>, and L — describe the *general*
 galactic population, and about that broader census the framework claims no
-special knowledge.{% end %} The Elohim are one known civilization, not a survey of the
+special knowledge.{% </claim> %} The Elohim are one known civilization, not a survey of the
 Milky Way (the corpus reading of the wider field of civilizations is developed in
 [Cosmic Competition](../cosmic-competition/)). The framework resolves Earth's own
 case without pretending to have solved the equation for everyone else's.

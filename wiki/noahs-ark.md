@@ -25,15 +25,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Biblical vessel; read in the framework as a shielded craft built under the exiled Lucifer faction's direction to preserve life through the Age of Gemini flood"
-hebrew_term = "תֵּבָה (tevah, 'sealed vessel, chest'); the same rare word used for the basket of the infant Moses (Exodus 2:3), distinct from the ordinary word for ship (oniyyah) and from the aron of the Ark of the Covenant"
-biblical_location = "Genesis 6:14–9:18 (principal narrative); later references at Matthew 24:38; Luke 17:27; Hebrews 11:7; 1 Peter 3:20; 2 Peter 2:5"
-biblical_dating = "Age of Gemini in the corpus chronology (c. 6,690 BCE); traditional Genesis chronologies place it c. 2,300–3,000 BCE in Ussher and Septuagint frames"
-principal_source = "*The Book Which Tells the Truth* (Vorilhon, 1974), 'The Flood' section; consolidated in *Message from the Designers* (2005)"
-specifications = "Gopher wood sealed with pitch (kopher) within and without; 300 × 50 × 30 cubits; a single window and a single door; three decks (Genesis 6:14–16)"
-ark_reading = "A sealed, shielded craft 'lifted up above the earth' (Genesis 7:17); pitch read as shielding, the 150 days (Genesis 7:24) as the fallout-decay interval, the cargo as genetic samples rather than animal pairs"
-mesopotamian_counterparts = "The reed-and-bitumen vessel of Atra-ḫasīs and Utnapishtim (Gilgamesh XI); the vessel of Ziusudra (Sumerian Eridu Genesis)"
-distinguished_from = "The mainstream wooden-boat reading; the Ark of the Covenant (Hebrew aron); young-earth literal-global-flood readings; ancient-astronaut alternative readings (Sitchin, von Däniken)"
+rows = [
+    ["type", "Biblical vessel; read in the framework as a shielded craft built under the exiled Lucifer faction's direction to preserve life through the Age of Gemini flood"],
+    ["hebrew_term", "תֵּבָה (tevah, 'sealed vessel, chest'); the same rare word used for the basket of the infant Moses (Exodus 2:3), distinct from the ordinary word for ship (oniyyah) and from the aron of the Ark of the Covenant"],
+    ["biblical_location", "Genesis 6:14–9:18 (principal narrative); later references at Matthew 24:38; Luke 17:27; Hebrews 11:7; 1 Peter 3:20; 2 Peter 2:5"],
+    ["biblical_dating", "Age of Gemini in the corpus chronology (c. 6,690 BCE); traditional Genesis chronologies place it c. 2,300–3,000 BCE in Ussher and Septuagint frames"],
+    ["principal_source", "*The Book Which Tells the Truth* (Vorilhon, 1974), 'The Flood' section; consolidated in *Message from the Designers* (2005)"],
+    ["specifications", "Gopher wood sealed with pitch (kopher) within and without; 300 × 50 × 30 cubits; a single window and a single door; three decks (Genesis 6:14–16)"],
+    ["ark_reading", "A sealed, shielded craft 'lifted up above the earth' (Genesis 7:17); pitch read as shielding, the 150 days (Genesis 7:24) as the fallout-decay interval, the cargo as genetic samples rather than animal pairs"],
+    ["mesopotamian_counterparts", "The reed-and-bitumen vessel of Atra-ḫasīs and Utnapishtim (Gilgamesh XI); the vessel of Ziusudra (Sumerian Eridu Genesis)"],
+    ["distinguished_from", "The mainstream wooden-boat reading; the Ark of the Covenant (Hebrew aron); young-earth literal-global-flood readings; ancient-astronaut alternative readings (Sitchin, von Däniken)"],
+]
 +++
 
 **Noah's Ark** (Hebrew תֵּבָה, *tevah*, a "sealed vessel" or "chest") is the
@@ -45,10 +47,10 @@ of creators — that preserved a small human crew and the genetic material of th
 biosphere through the [Great Flood](../great-flood/), read as a deliberate
 strike ordered against the antediluvian [Eden](../eden/) civilisation in the
 [Age of Gemini](../../timeline/age-of-gemini/) (c. 6,690 BCE in the corpus's
-reckoning). {% claim(type="framework", id="woh-claim-0010") %}On this reading the ark is not a feat of carpentry but the
+reckoning). {% <claim type="framework" id="woh-claim-0010"> %}On this reading the ark is not a feat of carpentry but the
 instrument of a technical rescue: its pitch is shielding, its "lifting up above
 the earth" is ascent into orbit, and its cargo is not breeding pairs of animals
-but single living cells from which the living world could be regrown.{% end %}
+but single living cells from which the living world could be regrown.{% </claim> %}
 
 ## The Genesis account
 

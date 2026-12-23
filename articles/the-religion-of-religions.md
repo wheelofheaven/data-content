@@ -67,7 +67,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes keyed by 1-based index to the
-# {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "*Emic* and *etic* are anthropology's terms for the two vantage points on a culture: emic description works with the categories the insiders themselves use; etic description works with the observer's comparative categories. A Raëlian saying 'we are an atheistic religion' is emic; a scholar filing the movement under 'UFO religions' is etic. Chryssides makes the distinction explicitly when defending the etic label against the movement's objection." },
@@ -91,11 +91,11 @@ down saying a small bearded man in a green one-piece suit had stepped out
 of a landed craft, addressed him by name, and asked him to return the next
 morning — with a Bible. For six consecutive days, by his account, the
 visitor worked through that Bible with him, verse by verse, correcting the
-translation errors of thirty centuries. {% claim(type="direct", id="woh-claim-0020") %}The book Claude Vorilhon published
+translation errors of thirty centuries. {% <claim type="direct" id="woh-claim-0020"> %}The book Claude Vorilhon published
 from his notes the following year, [*The Book Which Tells the
 Truth*](/library/the-book-which-tells-the-truth/), became the founding
-scripture of the movement this project takes as its canon;{% end %} the man himself
-became {% wiki(slug="rael") %}Raël{% end %}; and this Explainer takes up a
+scripture of the movement this project takes as its canon;{% </claim> %} the man himself
+became {% <wiki slug="rael"> %}Raël{% </wiki> %}; and this Explainer takes up a
 question on which institutions and scholars have repeatedly disagreed:
 *what kind of religion resulted?*
 
@@ -103,7 +103,7 @@ The institutional record is notably inconsistent. In 1995 a
 French parliamentary commission filed the Raëlian Movement among the
 *sectes* that "present dangers for the individual… and also dangers for
 the community" — the wording later quoted, deadpan, by the European Court
-of Human Rights.{{ footnote(id="3") }} Canada's tax authorities refused it
+of Human Rights.{{ <footnote id="3" /> }} Canada's tax authorities refused it
 recognition as a religion on the stated ground that "the Elohim are not
 gods… they do not correspond to jurisprudence" — a revenue agency ruling
 on the ontology of divinity. The United States granted it tax exemption
@@ -112,7 +112,7 @@ corporation in the same year France blacklisted it. Four jurisdictions,
 four verdicts: menace, non-religion, religion, church.
 
 Scholars have proposed several overlapping categories.
-{% wiki(slug="raelism") %}Raëlism{% end %} is, in the published
+{% <wiki slug="raelism"> %}Raëlism{% </wiki> %} is, in the published
 literature, a "UFO religion" (Christopher Partridge, Benjamin Zeller), an
 "atheistic religion" (George Chryssides, Massimo Introvigne, and the
 movement itself), "the most thoroughly secular of all the UFO religions"
@@ -132,7 +132,7 @@ differences visible.
 
 The project's stance should be explicit. It reads the Raëlian source
 material as its canon;
-its claims about the {% wiki(slug="elohim") %}Elohim{% end %} are
+its claims about the {% <wiki slug="elohim"> %}Elohim{% </wiki> %} are
 framework claims, explicit in that material and not endorsed by mainstream
 scholarship. The categorization argued here, though, is an *inferred*
 claim about the human institution and its texts — the kind of claim a
@@ -155,7 +155,7 @@ Catholic boarding school, he took communion without having been baptized —
 baptized, running around on the lawn in their long black cassocks!" he
 told Palmer twenty years later — and was barred from the sacrament
 thereafter. His biography thus opens on a fault line
-of twentieth-century French religion: a child of *laïcité*{{ footnote(id="2") }}
+of twentieth-century French religion: a child of *laïcité*{{ <footnote id="2" /> }}
 processed through, and then excluded from, a Catholic institution.
 
 At fifteen he ran away to Paris with a guitar; at nineteen, discovered by
@@ -174,7 +174,7 @@ of conventional religious qualifications.
 Asked, in the first book, why he of all people had been chosen, the being
 gives a sociological rationale for the choice:
 
-{% library(book="the-book-which-tells-the-truth", chapter=1, verse=46) %}
+{% <library book="the-book-which-tells-the-truth" chapter={1} verse={46}> %}
 For many reasons. First, we needed someone in a country where new ideas
 are well received and it is possible to express them. France is the
 country where democracy was born, and its image throughout the world is
@@ -188,7 +188,7 @@ unbelievable, which will make your words more credible. Not being a
 scientist, you will not complicate matters and will explain them simply.
 Not being a literary man, you will not write convoluted sentences that are
 hard for most people to read.
-{% end %}
+{% </library> %}
 
 A text that makes its messenger's lack of qualifications a qualification
 is making a specific claim about authority, and Palmer catches it in her
@@ -198,9 +198,9 @@ beings." In Weberian terms, his authority rests on being *sent*, not on
 prior religious standing.
 
 What a historian can add is the milieu. By December 1973 the
-{% wiki(slug="ancient-astronaut-hypothesis") %}ancient-astronaut reading{% end %} of Genesis was, in France, nearly mainstream
-paperback fare — {% wiki(slug="jean-sendy") %}Jean Sendy{% end %}'s *La Lune, clé de la Bible* (1968) had
-already argued that the {% wiki(slug="elohim") %}Elohim{% end %} were "physical
+{% <wiki slug="ancient-astronaut-hypothesis"> %}ancient-astronaut reading{% </wiki> %} of Genesis was, in France, nearly mainstream
+paperback fare — {% <wiki slug="jean-sendy"> %}Jean Sendy{% </wiki> %}'s *La Lune, clé de la Bible* (1968) had
+already argued that the {% <wiki slug="elohim"> %}Elohim{% </wiki> %} were "physical
 angels" and Genesis the log of a colonization, and Sendy's whole
 program is the subject of [its own Explainer in this
 series](/articles/the-man-who-bet-the-bible-on-the-moon/). Palmer's
@@ -230,11 +230,11 @@ artist, a kind of religious genius."
 ## Six days of Bible study
 
 Press accounts often foreground the landed craft, but the founding
-revelation is structured largely as a *seminar on the {% wiki(slug="hebrew-bible") %}Hebrew Bible{% end %} and the
+revelation is structured largely as a *seminar on the {% <wiki slug="hebrew-bible"> %}Hebrew Bible{% </wiki> %} and the
 Gospels*, conducted with the text open on the witness's knees. The
 being's first request is that Vorilhon return with a Bible; the six days
 run through Genesis, the Flood, Babel, Sodom, the Sinai theophany,
-Ezekiel's wheels, the career of {% wiki(slug="jesus") %}Jesus{% end %} read as a planned communications
+Ezekiel's wheels, the career of {% <wiki slug="jesus"> %}Jesus{% </wiki> %} read as a planned communications
 program. The hermeneutic rule is stated inside the text: the Bible is
 reliable wherever it is strange, because the strangeness is the residue of
 technology described by Bronze Age witnesses, and the task is to strip the
@@ -252,7 +252,7 @@ The canon is explicit that its frame extends past the Bible — and the
 sentence in which it says so, from the fifth chapter of the 1973 book,
 provides the canonical basis for the later comparison:
 
-{% library(book="the-book-which-tells-the-truth", chapter=5, verse=54) %}
+{% <library book="the-book-which-tells-the-truth" chapter={5} verse={54}> %}
 The Kabbalah is the book closest to the truth, but almost all the
 religious books allude to us more or less clearly, especially in the
 countries where the creators had bases: in the cordillera of the Andes, in
@@ -260,18 +260,18 @@ the Himalayas, in Greece where Mythology also contains great testimonies,
 the Buddhist religion, the Islamic, the Mormons — it would take pages to
 cite all the religions and sects that testify in a more or less obscure
 way to our work.
-{% end %}
+{% </library> %}
 
-{% claim(type="direct", id="woh-claim-0027") %}Buddhism, Islam, and the Latter-day Saints are therefore presented in the
+{% <claim type="direct" id="woh-claim-0027"> %}Buddhism, Islam, and the Latter-day Saints are therefore presented in the
 1974 founding document as parallel witnesses to the events recorded in the
-Bible.{% end %} Comparative religion was part of the initial message, not a later
+Bible.{% </claim> %} Comparative religion was part of the initial message, not a later
 addition.
 The movement's charge follows in the next chapter — spread the message,
-prepare an {% wiki(slug="embassy") %}embassy{% end %} for the creators'
-{% wiki(slug="great-return") %}return{% end %} — along with a name for
+prepare an {% <wiki slug="embassy"> %}embassy{% </wiki> %} for the creators'
+{% <wiki slug="great-return"> %}return{% </wiki> %} — along with a name for
 the messenger:
 
-{% library(book="the-book-which-tells-the-truth", chapter=5, verse=66) %}
+{% <library book="the-book-which-tells-the-truth" chapter={5} verse={66}> %}
 You, Claude Vorilhon, you will spread the truth under your present name,
 which you will progressively replace with the name that you bear for us,
 «RAËL». Which means literally «light of God», and if one makes a more
@@ -279,7 +279,7 @@ precise translation, «light of the Elohim», or more exactly «he who brings
 the light of the Elohim», or «Ambassador of the Elohim», for you will
 indeed be our ambassador on the Earth, and we will officially land only in
 your embassy. RAËL can be translated more simply as «messenger».
-{% end %}
+{% </library> %}
 
 Chryssides noticed what kind of scene this is: "Vorilhon's first encounter
 with the creator is a kind of inaugural vision, comparable to that of
@@ -287,7 +287,7 @@ Isaiah in the Jerusalem Temple… Like Isaiah, this inaugural vision is a
 commissioning." A man is called, objects that he is nobody, is renamed,
 and is sent — the form of Isaiah 6, Exodus 3, and Jeremiah 1, and the
 tradition that owns that form is the one whose plural noun the visitor
-uses for himself: {% libref(book="the-book-which-tells-the-truth", chapter=7, verse=33) %}"you can call us «Elohim», since we have «come from the sky»"{% end %}.
+uses for himself: {% <libref book="the-book-which-tells-the-truth" chapter={7} verse={33}> %}"you can call us «Elohim», since we have «come from the sky»"{% </libref> %}.
 
 ## The escalation: from stenographer to son
 
@@ -296,43 +296,43 @@ making the development unusually easy to trace. In the first book Raël is
 a stenographer with a mission. In the
 second — *Extraterrestrials Took Me to Their Planet*, published in 1975
 after what the canon dates as a 7 October 1975 second
-encounter{{ footnote(id="5") }} — he is taken to the home world, and the
+encounter{{ <footnote id="5" /> }} — he is taken to the home world, and the
 narrative provides central evidence for this article's classification. At
 a meal on the planet of the eternals, the host
 identifies the company:
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=64) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={64}> %}
 At his right is found Moses, at his left Elijah, at the left of Jesus is
 seated the one whom, on Earth, one remembers under the name of Buddha. A
 little further you can see Mohammed in whose writings I am called Allah
 for he did not dare to name me out of respect. The forty men and women
 present at this meal are all beings representative of the religions
 created following our contacts on the Earth.
-{% end %}
+{% </library> %}
 
 This paragraph provides the textual basis for the movement's later
 prophetology. The phrase "the last of forty prophets" develops this
-sentence, although the canon never enumerates the forty.{{ footnote(id="11") }}
-What the sentence does enumerate is a seating order: {% wiki(slug="moses") %}Moses{% end %} at the right
-hand, {% wiki(slug="elijah") %}Elijah{% end %} beside him, Buddha to the left of Jesus, {% wiki(slug="muhammad") %}Muhammad{% end %} "a little
+sentence, although the canon never enumerates the forty.{{ <footnote id="11" /> }}
+What the sentence does enumerate is a seating order: {% <wiki slug="moses"> %}Moses{% </wiki> %} at the right
+hand, {% <wiki slug="elijah"> %}Elijah{% </wiki> %} beside him, Buddha to the left of Jesus, {% <wiki slug="muhammad"> %}Muhammad{% </wiki> %} "a little
 further," and Yahweh presiding as the referent behind the word *Allah*.
 The arrangement places Jewish, Christian, Buddhist, and Islamic figures
 within one claimed lineage. The host of the meal is the figure the Hebrew
 Bible calls
-by the tetragrammaton: {% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=50) %}"My name is Yahweh and I am the president of the council of the eternals"{% end %}
-— the {% wiki(slug="yahweh") %}Yahweh{% end %} and
-{% wiki(slug="council-of-the-eternals") %}Council of the Eternals{% end %}
+by the tetragrammaton: {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={50}> %}"My name is Yahweh and I am the president of the council of the eternals"{% </libref> %}
+— the {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %} and
+{% <wiki slug="council-of-the-eternals"> %}Council of the Eternals{% </wiki> %}
 discussed throughout this corpus.
 
 The same book names the category of the movement itself, in the passage
 this article takes its title from:
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=105) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={105}> %}
 You are the one who must assemble the men of all the religions. For the
 movement you have created, the Raelian Movement, must be the religion of
 religions. I insist, it is well and truly a religion, but an atheistic
 religion as you had already understood.
-{% end %}
+{% </library> %}
 
 Both halves of the formula deserve their full weight. *Religion of
 religions*: a meta-religion, whose claim is to be the frame in which all
@@ -348,7 +348,7 @@ reader may find them difficult to reconcile.
 The third book completes the escalation. In *Let's Welcome the
 Extraterrestrials* (1979), Yahweh discloses the messenger's paternity:
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=2, verse=85) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={2} verse={85}> %}
 The person whom you looked upon as your father was not your real father.
 After the explosion at Hiroshima, we decided that the time had come for us
 to send a new messenger on Earth. He would be the last prophet, but the
@@ -356,17 +356,17 @@ first one to address Mankind asking them to understand and not to believe.
 We then selected a woman, as we had done in the time of Jesus. This woman
 was taken aboard one of our ships and inseminated as we had done with the
 mother of Jesus.
-{% end %}
+{% </library> %}
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=2, verse=87) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={2} verse={87}> %}
 Your real father is also the father of Jesus, and that makes you brothers.
 You are presently looking at your father. Your foster-father was like
 Joseph, he was to take care of you and your mother until such time as you
 could provide for yourself.
-{% end %}
+{% </library> %}
 
 Across the three books, the messenger's status changes from commissioned
-witness to {% wiki(slug="prophet") %}prophet{% end %} and son. Two qualifications keep that escalation from
+witness to {% <wiki slug="prophet"> %}prophet{% </wiki> %} and son. Two qualifications keep that escalation from
 being the whole story. The first is the rider the
 same chapter attaches, in the canon's most quoted piece of
 self-limitation: "It is not the messenger who is important, but the
@@ -379,11 +379,11 @@ sonship narratives.
 
 The prophetic sequence, meanwhile, is made pointedly universal. The second
 book closes with four direct appeals — to Christians, to Jews, to
-Buddhists ({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=228) %}"your writings indicate that the new Buddha must be born in the West; recognize the foreseen signs!"{% end %}),
+Buddhists ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={228}> %}"your writings indicate that the new Buddha must be born in the West; recognize the foreseen signs!"{% </libref> %}),
 and to Muslims — and its summary paragraph assigns Raël his place in the
-line: {% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=257) %}"he is the last of the line of the prophets, the prophet of the apocalypse, that is to say of the epoch when everything can be understood"{% end %}.
+line: {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={257}> %}"he is the last of the line of the prophets, the prophet of the apocalypse, that is to say of the epoch when everything can be understood"{% </libref> %}.
 The Buddhist appeal was eventually performed rather than merely printed:
-in January 2003 Raël published *The Maitreya*,{{ footnote(id="4") }}
+in January 2003 Raël published *The Maitreya*,{{ <footnote id="4" /> }}
 claiming the mantle of the future Buddha — a book of seminar aphorisms
 that assumes rather than argues the identification, down to the back cover
 copy ("Meeting the Maitreya while he is still alive is an opportunity that
@@ -397,11 +397,11 @@ would be Raelian."
 
 The labels describe a doctrinal structure that the canon states concisely:
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=30) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={30}> %}
 As we have already explained to you in the first message, there is no god
 and obviously no soul. After death, there is nothing if science does
 nothing so that there be something.
-{% end %}
+{% </library> %}
 
 No god, because the universe is infinite and uncentered — the cosmology
 argued at ETTMTTP 2:31–34 and treated at full length in [its own
@@ -409,7 +409,7 @@ Explainer](/articles/the-infinite-in-both-directions/) — and no soul,
 because the person is information: a genetic plan plus a lifetime of
 memory, both of which are, on the canon's account, stored.
 The Elohim keep records; a
-{% wiki(slug="council-of-the-eternals") %}council{% end %} conducts a final
+{% <wiki slug="council-of-the-eternals"> %}council{% </wiki> %} conducts a final
 judgment; those judged worthy are recreated from
 their code on a reserved planet. Access to eternal life therefore depends
 on judgment rather than an immortal soul. The 2001 cloning tract makes the
@@ -424,27 +424,27 @@ Around that core, the movement quickly developed the institutions and
 practices of a church. Its initiation, the "transmission of the cellular
 plan," is performed on four festival days: one in early April and the
 others on 6 August, 7 October, and 13 December. The calendar thus
-commemorates Hiroshima and the two reported encounters.{{ footnote(id="7") }} Its
+commemorates Hiroshima and the two reported encounters.{{ <footnote id="7" /> }} Its
 priesthood has six ascending grades, from animator to bishop-guide, with
 Raël as Guide of Guides re-elected every seven years. Members direct their
 thoughts toward the Elohim each Sunday at 11 a.m. The movement also
 practices "sensual meditation," whose canonical instruction reads:
-{% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=113) %}"Your meditation shall not be a dry meditation, but on the contrary a sensual meditation; you shall let yourself be invaded by peace and by harmony until it becomes an enjoyment"{% end %}
+{% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={113}> %}"Your meditation shall not be a dry meditation, but on the contrary a sensual meditation; you shall let yourself be invaded by peace and by harmony until it becomes an enjoyment"{% </libref> %}
 — an embodied religious practice within a system that rejects an immortal
-soul. Its political program, published in 1977 as *{% wiki(slug="geniocracy") %}Geniocracy{% end %}*, advocates
+soul. Its political program, published in 1977 as *{% <wiki slug="geniocracy"> %}Geniocracy{% </wiki> %}*, advocates
 the "selective democracy" of the intelligent. The movement has retained it
-as an aspiration, while critics cite it as evidence of elitism.{{ footnote(id="12") }}
+as an aspiration, while critics cite it as evidence of elitism.{{ <footnote id="12" /> }}
 
 The third book develops this self-definition through an etymology
-discussed in the corpus's {% wiki(slug="religion") %}religion entry{% end %}:
+discussed in the corpus's {% <wiki slug="religion"> %}religion entry{% </wiki> %}:
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=3, verse=25) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={3} verse={25}> %}
 Thus it becomes clear that the Raelian Movement is a religion; it ties the
 creators of Humanity with their creation, even if it is in fact an atheist
 religion, in the sense that it does not believe in the existence of a God
 - atheist from the Greek atheos which means "denying the existence of any
 form of divinity".
-{% end %}
+{% </library> %}
 
 *Religare*, to bind back: religion as the maintained link between
 creators and created, with belief in the supernatural treated, in the
@@ -453,7 +453,7 @@ link ran through — "Jesus… Moses, Buddha, Mohammed, Joseph Smith, and
 all the other great prophets" (LWTE 3:27), the 1830 American prophet
 included as casually as the rest — and the first chapter of the same book
 compresses the whole system into two sentences that could serve as the
-movement's catechism: {% libref(book="lets-welcome-the-extraterrestrials", chapter=1, verse=70) %}"There is no "God", but there are the Elohim… there is no autonomous soul flying from the body after death, but there is the genetic code which allows access to eternal life"{% end %}.
+movement's catechism: {% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={70}> %}"There is no "God", but there are the Elohim… there is no autonomous soul flying from the body after death, but there is the genetic code which allows access to eternal life"{% </libref> %}.
 
 Chryssides formulated the category it implies in a passage that provides a
 useful analytic key: "suppose it were the case that the
@@ -488,7 +488,7 @@ explanations for a recognizable religious structure.
 
 The labels can now be audited in order, each against the text.
 
-**"Secte."** The French classification{{ footnote(id="3") }} does little
+**"Secte."** The French classification{{ <footnote id="3" /> }} does little
 taxonomic work here. The 1995 list was compiled from police
 intelligence criteria, carried no legal definition of the word, and swept
 in movements as unlike as the Jehovah's Witnesses and the Order of the
@@ -499,7 +499,7 @@ movement's own description, "atheistic religion." The label matters to
 the movement's political history, which is
 examined below, but it does not describe its beliefs.
 
-**UFO religion.** Etic,{{ footnote(id="1") }} accurate, and rejected by
+**UFO religion.** Etic,{{ <footnote id="1" /> }} accurate, and rejected by
 some adherents — a Raëlian statement Chryssides quotes runs "The UFO dimension
 alone is totally boring. It is the philosophical, the religious dimension
 which interest us." Chryssides defends the label anyway, on the
@@ -534,7 +534,7 @@ offers a concise account of the doctrinal mechanism: an account of
 origins that is "an alternative both to creationism and to evolutionism,"
 guided design without a designer-God. Its strength is that it captures
 the epistemic posture — the movement's slogan, on its own website, was
-for years "{% wiki(slug="intelligent-design") %}intelligent design{% end %} for atheists." Its weakness is that the
+for years "{% <wiki slug="intelligent-design"> %}intelligent design{% </wiki> %} for atheists." Its weakness is that the
 posture is aspirational, and that aspiration has a due date. Rodney Stark's
 model of movement success holds that durable religions keep their core
 claims safely non-empirical; Palmer, applying Stark's criteria to Raëlism,
@@ -564,16 +564,16 @@ and Palmer's adjectives are the labels most directly supported by the
 primary sources. The founding scripture is a Bible commentary. The
 revelation scene resembles
 Isaiah's commissioning. The presiding figure is Yahweh; the messenger's
-half-brother is Jesus; the calendar's pivot (1945, the {% wiki(slug="apocalypse") %}Age of Apocalypse{% end %})
+half-brother is Jesus; the calendar's pivot (1945, the {% <wiki slug="apocalypse"> %}Age of Apocalypse{% </wiki> %})
 is a reading of Daniel's sealed book and John's Revelation; the
 eschatology is Jewish messianism relocated to aeronautics — the canon
 asks Israel for land, and Chryssides states the identification without
 hedging: "he is the mashiach, the messiah, and the proposed embassy will
-be the new {% wiki(slug="third-temple") %}Third Temple{% end %}." Islam
+be the new {% <wiki slug="third-temple"> %}Third Temple{% </wiki> %}." Islam
 is included explicitly — "Mohammed in whose writings I am called
 Allah" — and the canon quotes the Qur'an back at its readers, choosing a
 passage in which a messenger is dismissed as a
-forger: {% libref(book="quran-woh", chapter=21, verse=5) %}"A jumble of dreams! No, he has forged it! No, he is a poet-seer!"{% end %}
+forger: {% <libref book="quran-woh" chapter={21} verse={5}> %}"A jumble of dreams! No, he has forged it! No, he is a poet-seer!"{% </libref> %}
 (Sura 21:5, cited at ETTMTTP 2:106–109). Mormonism is also claimed as a
 sibling in both the 1973 and 1979 books. Palmer summarizes the cultural
 continuity:
@@ -606,8 +606,8 @@ Comparison with other young universalist religions provides a second way
 to test the classification. The Bahá'í Faith, Oomoto, and Cao Đài are not
 the only possible comparanda, but this project maintains translations of
 their founding texts alongside the Raëlian canon. The corpus's own
-{% wiki(slug="list-of-prophets-and-religions") %}catalog of prophets and
-religions{% end %} already places all three in the second tier of its comparative scale (the corpus's own heuristic, not a canon ranking). What follows reads them side by side, in their own
+{% <wiki slug="list-of-prophets-and-religions"> %}catalog of prophets and
+religions{% </wiki> %} already places all three in the second tier of its comparative scale (the corpus's own heuristic, not a canon ranking). What follows reads them side by side, in their own
 words, as especially relevant comparanda.
 
 **The Bahá'í Faith** (declared 1863) provides the clearest precedent. Out of Shi'i
@@ -620,20 +620,20 @@ bear and followed in time by later manifestations. The first line of the
 *Hidden Words*, in this project's translation, presents revelation as
 something already given to earlier prophets:
 
-{% library(book="hidden-words-woh", chapter=1, verse=1) %}
+{% <library book="hidden-words-woh" chapter={1} verse={1}> %}
 He is the Glorious, the Most Glorious. This is that which was sent down
 from the omnipotent realm of glory, by the tongue of power and might, upon
 the prophets of old. And We have taken the gems of its meaning and clothed
 them in the garment of brevity, as a favour unto the learned, that they
 may fulfil the covenant of God and render up His trusts within their own
 souls.
-{% end %}
+{% </library> %}
 
 *Sent down upon the prophets of old; distilled here* — one revelation
 expressed through many messengers and presented here in concentrated form.
 The faith built a world administrative center on the slopes of Mount
 Carmel, adopted the ideal of
-a universal auxiliary language,{{ footnote(id="8") }} and has been
+a universal auxiliary language,{{ <footnote id="8" /> }} and has been
 persecuted in its Iranian homeland from the 1850s to the present.
 Scholars class it, without much controversy, as an independent Abrahamic
 religion — the precedent for classifying a new universalism by its
@@ -645,24 +645,24 @@ producing — through automatic writing she herself could not read — the
 oracles this project translates as the *Oomoto Shin'yu*. The opening
 line announces a new age in eight words:
 
-{% library(book="oomoto-shinyu-woh", chapter=1, verse=1) %}
+{% <library book="oomoto-shinyu-woh" chapter={1} verse={1}> %}
 Throughout the three-thousand worlds, all together, the plum blossom
 opens; the age of Ushitora no Konjin has come to be.
-{% end %}
+{% </library> %}
 
 Under Nao's successor Onisaburō — artist, organizer, and author of the
 dictum "art is the mother of religion" — Oomoto articulated its formula
 for religious unity as *bankyō dōkon*,
 "all religions spring from the same root." The oracles give this claim a
-geographic center — {% libref(book="oomoto-shinyu-woh", chapter=1, verse=53) %}"the kami of every land and the guardian deities will be gathered to Ayabe… for this is the noble root of the world"{% end %}
+geographic center — {% <libref book="oomoto-shinyu-woh" chapter={1} verse={53}> %}"the kami of every land and the guardian deities will be gathered to Ayabe… for this is the noble root of the world"{% </libref> %}
 — and promise a *tatekae-tatenaoshi*, a "reconstruction and renewal of
 the world's foundation"
-({% libref(book="oomoto-shinyu-woh", chapter=1, verse=56) %}Shin'yu ¶56{% end %}).
+({% <libref book="oomoto-shinyu-woh" chapter={1} verse={56}> %}Shin'yu ¶56{% </libref> %}).
 Oomoto adopted Esperanto in the 1920s and continues to publish in it; its
 Kameoka gate carries the motto "one God, one world, one
-interlanguage."{{ footnote(id="8") }} On 3 March 1928 Onisaburō
+interlanguage."{{ <footnote id="8" /> }} On 3 March 1928 Onisaburō
 inaugurated a festival proclaiming the opening of the age of Miroku —
-Maitreya — with himself as its herald.{{ footnote(id="4") }} The
+Maitreya — with himself as its herald.{{ <footnote id="4" /> }} The
 Japanese state prosecuted the movement in 1921 and launched a second,
 more destructive suppression in 1935, when the headquarters at Ayabe and
 Kameoka were dynamited and the leadership
@@ -675,21 +675,21 @@ spiritist fashion began receiving messages from an entity that
 identified itself, in the corpus this project translates, in increasingly
 comprehensive terms:
 
-{% library(book="thanh-ngon-hiep-tuyen-woh", chapter=1, verse=69) %}
+{% <library book="thanh-ngon-hiep-tuyen-woh" chapter={1} verse={69}> %}
 Dīpaṃkara, the Ancient Buddha (Nhiên-Đăng Cổ-Phật), is I;
 Śākyamuni (Thích-Ca Mâu-Ni) is I;
 Taishang, the Primordial Beginning (Thái-Thượng Nguơn-Thỉ), is I;
 And I am also called Cao Đài.
-{% end %}
+{% </library> %}
 
 Several earlier religious figures are identified with one speaker, making
 the unification claim in first-person grammar. The messages periodize
 revelation into three "universal
-amnesties"{{ footnote(id="9") }} — the prior religions were the first
+amnesties"{{ <footnote id="9" /> }} — the prior religions were the first
 two, garbled in transmission; the third dispenses with human
 intermediaries — and the joy of the announcement survives translation:
-{% libref(book="thanh-ngon-hiep-tuyen-woh", chapter=1, verse=73) %}"Rejoice! Rejoice! We have met with the Third Universal Amnesty; the Spirits, Saints, Immortals, and Buddhas in great gladness break into great laughter"{% end %}.
-The religion that organized itself around the séances{{ footnote(id="10") }}
+{% <libref book="thanh-ngon-hiep-tuyen-woh" chapter={1} verse={73}> %}"Rejoice! Rejoice! We have met with the Third Universal Amnesty; the Spirits, Saints, Immortals, and Buddhas in great gladness break into great laughter"{% </libref> %}.
+The religion that organized itself around the séances{{ <footnote id="10" /> }}
 took its administrative structure from the Catholicism of its colonial
 setting — a pope, cardinals, a Holy See at Tây Ninh — canonized Victor
 Hugo among its saints, counted millions of adherents within a
@@ -767,7 +767,7 @@ revenue figure was accurate and the pocketing inference was not. A
 specific internal allegation on record is an ex-member's charge that
 embassy funds subsidized Raël's return to motor racing; the movement's
 books, as Palmer read them, ring-fenced the racing sponsorships instead.
-An organization claiming sixty-some thousand nominal members{{ footnote(id="6") }}
+An organization claiming sixty-some thousand nominal members{{ <footnote id="6" /> }}
 and holding nine million dollars for a building that requires government
 approval does not, on those facts alone, substantiate the charge that it
 was designed chiefly for personal enrichment.
@@ -802,7 +802,7 @@ persecution: the Cathars, the Saint Bartholomew's Day massacre, the 1394
 expulsion of the Jews, and the Vél d'Hiv roundup. Its thesis is a definition
 directly relevant here: "La «secte», c'est la religion des autres" — *a
 "cult" is other people's religion.* Three years later, the Guyard list
-placed the movement within the classification he opposed,{{ footnote(id="3") }}
+placed the movement within the classification he opposed,{{ <footnote id="3" /> }}
 and in 1998 Raëlians marched in
 Paris wearing yellow stars. The pamphlet's Holocaust analogy is
 disproportionate, but its method remains notable: Raël defends himself by
@@ -842,8 +842,8 @@ about the origin of all religions." That claim makes a critical,
 comparative, source-driven reading of the canon appropriate. A theory
 about all religions should be tested against the traditions it claims to
 explain. The Wheel of Heaven corpus applies familiar scholarly methods to
-the Raëlian books: {% wiki(slug="reference-corpus-of-the-raelian-canon") %}fixed
-reference texts{% end %}, translation with apparatus, claim-typing,
+the Raëlian books: {% <wiki slug="reference-corpus-of-the-raelian-canon"> %}fixed
+reference texts{% </wiki> %}, translation with apparatus, claim-typing,
 provenance audits that sometimes cut against the canon. The Kabbalah audit,
 for example, identified the likely 1957 print source for the founding
 book's most technical passage. This method has disclosed both meaningful
@@ -871,25 +871,25 @@ return conditional on that preparation. The embassy's double character —
 temple and landing pad, eschatological expectation and diplomatic protocol
 — condenses the article's classification argument:
 
-{% library(book="the-book-which-tells-the-truth", chapter=6, verse=25) %}
+{% <library book="the-book-which-tells-the-truth" chapter={6} verse={25}> %}
 When they are numerous enough and have intensely enough the desire to see
 us, without religious mysticism, as responsible men but respecting their
 creators, we will come in broad daylight and we will give the men of the
 Earth our scientific inheritance.
-{% end %}
+{% </library> %}
 
 ## Further reading
 
-- The {% wiki(slug="raelism") %}Raëlism{% end %} and
-  {% wiki(slug="rael") %}Raël{% end %} entries, for the movement's
+- The {% <wiki slug="raelism"> %}Raëlism{% </wiki> %} and
+  {% <wiki slug="rael"> %}Raël{% </wiki> %} entries, for the movement's
   institutional history and the founder's biography in reference form.
-- The {% wiki(slug="list-of-prophets-and-religions") %}list of prophets
-  and religions{% end %}, for the corpus's tiered catalog behind this
+- The {% <wiki slug="list-of-prophets-and-religions"> %}list of prophets
+  and religions{% </wiki> %}, for the corpus's tiered catalog behind this
   article's comparative section.
-- The {% wiki(slug="religion") %}religion{% end %} entry, for the
+- The {% <wiki slug="religion"> %}religion{% </wiki> %} entry, for the
   *religare* etymology the canon's self-definition runs on.
-- The {% wiki(slug="embassy") %}embassy{% end %} and
-  {% wiki(slug="third-temple") %}Third Temple{% end %} entries, for the
+- The {% <wiki slug="embassy"> %}embassy{% </wiki> %} and
+  {% <wiki slug="third-temple"> %}Third Temple{% </wiki> %} entries, for the
   building project this article ends on.
 - [*The Infinite in Both
   Directions*](/articles/the-infinite-in-both-directions/), for the

@@ -30,19 +30,21 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "태양계 밖 행성. 이 체계가 지구 생명을 설계한 것으로 읽는 문명인 엘로힘의 정치적·문명적 중심"
-principal_source = "클로드 보릴롱, *Message from the Designers*(Tagman Press, 2005), *Le Livre qui dit la vérité*(1974), *Les Extra-Terrestres m'ont emmené sur leur planète*(1975), *Accueillir les Extra-Terrestres*(1979)를 통합함"
-location_from_home_star = "236,000 파라상(약 708억 km, 약 474 AU). 모항성은 태양보다 훨씬 크다고 묘사됩니다"
-location_from_earth = "30,000,000 파라상(약 9조 km, 대략 1광년) — 알려진 항성 간 거리와 충돌하는 수치로, 원전은 이를 의도적 은폐와 가변 광속 우주론으로 설명합니다"
-parasang_unit = "원전이 빛이 1초에 이동하는 거리(약 300,000 km)로 재정의한 단위. 이 단어는 도로 거리를 재던 고대 페르시아 단위에서 빌려 왔습니다"
-environment = "온화한 기온, 무성한 초목과 이국적인 식물, 쪽빛 바다. 원전이 낙원 같다고 묘사하는 풍경"
-civilization = "~7 billion inhabitants; seven provinces; official language closely resembling ancient Hebrew"
-council_of_eternals = "약 700명의 엘로힘 구성원과 약 8,400명의 부활한 인간, 의장은 야훼(약 25,000년 전 최초로 복제되고 기억이 이전된 개인)"
-economy = "Post-scarcity; atom-based energy; biological robots performing mechanical labor; intellectual-creative activity as principal human pursuit"
-travel_technology = "광속의 일곱 배로 나아가는 원자 기반 추진. 접촉 당시(1973–75) 지구까지의 여정은 약 두 달이 걸렸고, 1975년에는 훨씬 짧아졌습니다"
-relationship_to_planet_of_eternals = "원전은 두 가지 해석을 허용합니다. 본국 행성이 곧 영원자들의 행성이라는 해석(단일 행성)과, 영원자들의 행성이 같은 계의 더 작은 두 번째 세계라는 해석(두 행성)입니다. 이 체계는 둘 다 원전과 양립하는 것으로 다룹니다."
-distinguished_from = "지구 근처에 주둔한 은하 간 우주선(승무원 아홉 명: 지방 대표 일곱 명과 선박 장교 두 명), 엘로힘의 지구 기반 시설들(안데스, 히말라야, 그리스 등), 코퍼스가 엘로힘의 항성과 동일시하지 않는 모르몬교의 콜롭"
-status_in_framework = "이 체계의 주요 외계 장소: 영원자 평의회의 소재지이자 부활한 예언자들의 거처이며, 지구 프로젝트를 운영하는 문명의 정치적 중심"
+rows = [
+    ["type", "태양계 밖 행성. 이 체계가 지구 생명을 설계한 것으로 읽는 문명인 엘로힘의 정치적·문명적 중심"],
+    ["principal_source", "클로드 보릴롱, *Message from the Designers*(Tagman Press, 2005), *Le Livre qui dit la vérité*(1974), *Les Extra-Terrestres m'ont emmené sur leur planète*(1975), *Accueillir les Extra-Terrestres*(1979)를 통합함"],
+    ["location_from_home_star", "236,000 파라상(약 708억 km, 약 474 AU). 모항성은 태양보다 훨씬 크다고 묘사됩니다"],
+    ["location_from_earth", "30,000,000 파라상(약 9조 km, 대략 1광년) — 알려진 항성 간 거리와 충돌하는 수치로, 원전은 이를 의도적 은폐와 가변 광속 우주론으로 설명합니다"],
+    ["parasang_unit", "원전이 빛이 1초에 이동하는 거리(약 300,000 km)로 재정의한 단위. 이 단어는 도로 거리를 재던 고대 페르시아 단위에서 빌려 왔습니다"],
+    ["environment", "온화한 기온, 무성한 초목과 이국적인 식물, 쪽빛 바다. 원전이 낙원 같다고 묘사하는 풍경"],
+    ["civilization", "~7 billion inhabitants; seven provinces; official language closely resembling ancient Hebrew"],
+    ["council_of_eternals", "약 700명의 엘로힘 구성원과 약 8,400명의 부활한 인간, 의장은 야훼(약 25,000년 전 최초로 복제되고 기억이 이전된 개인)"],
+    ["economy", "Post-scarcity; atom-based energy; biological robots performing mechanical labor; intellectual-creative activity as principal human pursuit"],
+    ["travel_technology", "광속의 일곱 배로 나아가는 원자 기반 추진. 접촉 당시(1973–75) 지구까지의 여정은 약 두 달이 걸렸고, 1975년에는 훨씬 짧아졌습니다"],
+    ["relationship_to_planet_of_eternals", "원전은 두 가지 해석을 허용합니다. 본국 행성이 곧 영원자들의 행성이라는 해석(단일 행성)과, 영원자들의 행성이 같은 계의 더 작은 두 번째 세계라는 해석(두 행성)입니다. 이 체계는 둘 다 원전과 양립하는 것으로 다룹니다."],
+    ["distinguished_from", "지구 근처에 주둔한 은하 간 우주선(승무원 아홉 명: 지방 대표 일곱 명과 선박 장교 두 명), 엘로힘의 지구 기반 시설들(안데스, 히말라야, 그리스 등), 코퍼스가 엘로힘의 항성과 동일시하지 않는 모르몬교의 콜롭"],
+    ["status_in_framework", "이 체계의 주요 외계 장소: 영원자 평의회의 소재지이자 부활한 예언자들의 거처이며, 지구 프로젝트를 운영하는 문명의 정치적 중심"],
+]
 +++
 
 **The Elohim Home Planet** is, in the Wheel of Heaven framework, the extrasolar
@@ -53,9 +55,9 @@ civilization. It is described across the three Raëlian source books consolidate
 as *Message from the Designers*: a world roughly one light-year from Earth, mild
 and lush and ringed by azure seas, home to some seven billion people whose
 official language is close to ancient Hebrew, and organized as a post-scarcity
-civilization far in advance of Earth's. {% claim(type="framework", id="woh-claim-0001") %}The corpus reads it as the political and
+civilization far in advance of Earth's. {% <claim type="framework" id="woh-claim-0001"> %}The corpus reads it as the political and
 civilizational center of the makers who, on its account, engineered terrestrial
-life{% end %} — the place the [Yahweh](../yahweh/)-led Council directs the long Earth
+life{% </claim> %} — the place the [Yahweh](../yahweh/)-led Council directs the long Earth
 project from, and the home the resurrected prophets are said to inhabit. (This
 entry also covers what the source calls the *Planet of the Eternals*, treated
 below as a reading of the same material.)

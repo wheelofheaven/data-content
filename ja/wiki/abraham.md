@@ -28,19 +28,21 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "聖書の人物。ソドム後の評議会による忠誠の試練で確証されたエデン系統の族長。三つのアブラハムの宗教とバハイ教の始祖たる族長"
-hebrew_name = "אַבְרָהָם(アヴラハム、「多くの者の父」)。もとはאַבְרָם(アヴラム、「高められた父」)"
-arabic_name = "إبراهيم (Ibrāhīm)"
-biblical_dating = "コーパスの年代学では牡牛座と牡羊座の境界(主流の伝統的年代学では牡牛座の時代末期、紀元前2000〜1900年頃)。創世記はアブラハムを、レフ・レハの召命時に75歳(創12:4)、イサク誕生時に100歳(創21:5)、死去時に175歳(創25:7)と記録する"
-principal_biblical_location = "創世記11:26〜25:18。後続の言及は出エジプト記3:6〜15、ヨシュア記24:2〜3、イザヤ書41:8、51:2、詩篇105:6〜9、マタイ1:1〜2、ルカ3:34、ローマ4章、ガラテヤ3章、ヘブライ11:8〜19、ヤコブ2:21〜23"
-principal_source = "*The Book Which Tells the Truth*(ヴォリロン、1974年)、「The Truth」の章、「The Sacrifice of Abraham」の節。統合版 *Message from the Designers*(2005年)。*timeline.epub* ― 主に牡牛座の時代の章、第VIII節と第IX節におけるコーパスの詳しい取り組み"
-core_corpus_articulation = "ソドム後の評議会による登用と確証の人物。その試された忠誠を軸に、減少したエデン系統の集団が再編された。牡羊座の時代の回復計画の始祖たる族長"
-covenant_role = "アブラハム契約(創世記15章、17章):地理的約束(ナイルからユーフラテスまで)、子孫の約束(星と砂のように多く)、身体的な印としての契約制度である割礼(*brit milah*)"
-loyalty_test = "アケダー/イサクの犠牲(創世記22章)――来訪した担当官が行った評議会の正式な忠誠の試練。ヘブライ語 *nissah*(「試した」)が冒頭の節からこの挿話を枠づけ、*ki atah yadati*(「今こそわたしは知った」)が経験的調査という枠組みを裏づける"
-key_figures = "サラ(妻、イサクの母)、ハガル(エジプト人の女奴隷、イシュマエルの母)、イサク(サラによる契約の系統の息子)、イシュマエル(ハガルによるアラブ系統の息子)、ケトラ(サラ亡き後の三番目の妻。ミディアンを含む六人の息子の母)、ロト(甥、ソドムの生存者)"
-three_faiths_status = "ユダヤ教(イサクを通じて)、キリスト教(イエスの系図を経たイサクを通じて)、イスラーム(イブラーヒーム、原初の一神教徒ハニーフとしてのイシュマエルを通じて)、バハイ教(バハオラに至るケトラの系統を通じて)の始祖たる族長"
-distinguished_from = "主流の「比類なく信仰深い個人」という読解。古代宇宙飛行士説の別解釈(シッチン、ビリーノ)。主流の聖書学による文書仮説の資料批評的読解。族長物語を後代の文学的構成として扱うミニマリズムの歴史批評的取り組み(ヴァン・セターズ)"
-status_in_framework = "牡牛座から牡羊座への移行期を基礎づける人物。試された始祖たる族長。ソドム滅亡後の回復計画の主要な創始者。牡羊座の時代におけるエデン系統の政治的・宗教的体制を構造的に開始した人物"
+rows = [
+    ["type", "聖書の人物。ソドム後の評議会による忠誠の試練で確証されたエデン系統の族長。三つのアブラハムの宗教とバハイ教の始祖たる族長"],
+    ["hebrew_name", "אַבְרָהָם(アヴラハム、「多くの者の父」)。もとはאַבְרָם(アヴラム、「高められた父」)"],
+    ["arabic_name", "إبراهيم (Ibrāhīm)"],
+    ["biblical_dating", "コーパスの年代学では牡牛座と牡羊座の境界(主流の伝統的年代学では牡牛座の時代末期、紀元前2000〜1900年頃)。創世記はアブラハムを、レフ・レハの召命時に75歳(創12:4)、イサク誕生時に100歳(創21:5)、死去時に175歳(創25:7)と記録する"],
+    ["principal_biblical_location", "創世記11:26〜25:18。後続の言及は出エジプト記3:6〜15、ヨシュア記24:2〜3、イザヤ書41:8、51:2、詩篇105:6〜9、マタイ1:1〜2、ルカ3:34、ローマ4章、ガラテヤ3章、ヘブライ11:8〜19、ヤコブ2:21〜23"],
+    ["principal_source", "*The Book Which Tells the Truth*(ヴォリロン、1974年)、「The Truth」の章、「The Sacrifice of Abraham」の節。統合版 *Message from the Designers*(2005年)。*timeline.epub* ― 主に牡牛座の時代の章、第VIII節と第IX節におけるコーパスの詳しい取り組み"],
+    ["core_corpus_articulation", "ソドム後の評議会による登用と確証の人物。その試された忠誠を軸に、減少したエデン系統の集団が再編された。牡羊座の時代の回復計画の始祖たる族長"],
+    ["covenant_role", "アブラハム契約(創世記15章、17章):地理的約束(ナイルからユーフラテスまで)、子孫の約束(星と砂のように多く)、身体的な印としての契約制度である割礼(*brit milah*)"],
+    ["loyalty_test", "アケダー/イサクの犠牲(創世記22章)――来訪した担当官が行った評議会の正式な忠誠の試練。ヘブライ語 *nissah*(「試した」)が冒頭の節からこの挿話を枠づけ、*ki atah yadati*(「今こそわたしは知った」)が経験的調査という枠組みを裏づける"],
+    ["key_figures", "サラ(妻、イサクの母)、ハガル(エジプト人の女奴隷、イシュマエルの母)、イサク(サラによる契約の系統の息子)、イシュマエル(ハガルによるアラブ系統の息子)、ケトラ(サラ亡き後の三番目の妻。ミディアンを含む六人の息子の母)、ロト(甥、ソドムの生存者)"],
+    ["three_faiths_status", "ユダヤ教(イサクを通じて)、キリスト教(イエスの系図を経たイサクを通じて)、イスラーム(イブラーヒーム、原初の一神教徒ハニーフとしてのイシュマエルを通じて)、バハイ教(バハオラに至るケトラの系統を通じて)の始祖たる族長"],
+    ["distinguished_from", "主流の「比類なく信仰深い個人」という読解。古代宇宙飛行士説の別解釈(シッチン、ビリーノ)。主流の聖書学による文書仮説の資料批評的読解。族長物語を後代の文学的構成として扱うミニマリズムの歴史批評的取り組み(ヴァン・セターズ)"],
+    ["status_in_framework", "牡牛座から牡羊座への移行期を基礎づける人物。試された始祖たる族長。ソドム滅亡後の回復計画の主要な創始者。牡羊座の時代におけるエデン系統の政治的・宗教的体制を構造的に開始した人物"],
+]
 +++
 
 **Abraham** (Hebrew אַבְרָהָם, *Avraham*; Arabic إبراهيم, *Ibrāhīm*) is the founding
@@ -101,16 +103,16 @@ operation mounted after a period of collapse, and reads its details
 operationally.
 
 **Abraham as recruitment.** The *lekh lekha* call is read as a recruitment: after
-{% claim(type="framework", id="woh-claim-0062") %}the destruction of the rebel centre at Sodom, a verified-loyal figure was needed
-around whom the surviving Eden lineage could be reorganised.{% end %} The promise of "a
+{% <claim type="framework" id="woh-claim-0062"> %}the destruction of the rebel centre at Sodom, a verified-loyal figure was needed
+around whom the surviving Eden lineage could be reorganised.{% </claim> %} The promise of "a
 great nation" is read as the charter of that reorganisation rather than as a
 reward for private piety. On this reading Abraham is chosen for reliability, not
 for uniqueness of faith.
 
-**The covenant as a political program.** {% claim(type="speculative", id="woh-claim-0045") %}The land-and-descendants covenant is
+**The covenant as a political program.** {% <claim type="speculative" id="woh-claim-0045"> %}The land-and-descendants covenant is
 read as the founding instrument of the [Alliance](../the-alliance/) — a durable
 arrangement, in the line of the earlier [Noahic covenant](../noahic-covenant/),
-by which a human lineage is cultivated over generations.{% end %} The circumcision sign of
+by which a human lineage is cultivated over generations.{% </claim> %} The circumcision sign of
 Genesis 17 is read as the covenant's marker of membership.
 
 **The Mamre visitation.** The three visitors of Genesis 18, who eat, are addressed

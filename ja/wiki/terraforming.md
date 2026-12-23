@@ -26,13 +26,15 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "他の世界を地球の生命が居住できるようにすることを目指す惑星工学の分野"
-adjacent_fields = "宇宙生物学、惑星科学、ゼノバイオロジー、合成生物学、ジオエンジニアリング、気候科学"
-term_coined = "ジャック・ウィリアムソン『*Collision Orbit*』、1942年(SFの文脈)。カール・セーガン、*Science*、1961年(科学の文脈)"
-principal_targets = "火星(最もよく研究されている)、金星(より思弁的)、月、水星、木星と土星の衛星(さまざまに論じられている)、自由浮遊型の居住施設とシェルワールド(代替的なパラテラフォーミングの構想)"
-foundational_milestones = "用語の造語(ウィリアムソン、1942年)。最初の科学的提案(セーガン、藻類による金星のテラフォーミング、1961年)。最初の火星テラフォーミングの提案(セーガン、極冠の気化、1971年)。基礎的な科学的論考(マッケイ、1982年以降。フォッグ『*Terraforming*』、1995年)。CO2保有量の分析(ジャコスキーとエドワーズ、2018年)。シリカエアロゲルによるパラテラフォーミング(ワーズワースら、2019年)"
-current_status = "活発な研究分野。いかなる規模でもテラフォーミングは試みられていない。火星の全面的なテラフォーミングは現在の技術では実現不可能と評価されている。局所的なパラテラフォーミングの構想が活発に研究されている"
-framework_significance = "創世記1章の最初の四つの時代の惑星工学的作業――大気の分離、水循環の確立、大陸の作業、天文学的な較正――は、この枠組みでは、生物学的合成に先立つ地球プロジェクトの準備段階におけるエロヒムによる地球のテラフォーミングとして読まれる"
+rows = [
+    ["type", "他の世界を地球の生命が居住できるようにすることを目指す惑星工学の分野"],
+    ["adjacent_fields", "宇宙生物学、惑星科学、ゼノバイオロジー、合成生物学、ジオエンジニアリング、気候科学"],
+    ["term_coined", "ジャック・ウィリアムソン『*Collision Orbit*』、1942年(SFの文脈)。カール・セーガン、*Science*、1961年(科学の文脈)"],
+    ["principal_targets", "火星(最もよく研究されている)、金星(より思弁的)、月、水星、木星と土星の衛星(さまざまに論じられている)、自由浮遊型の居住施設とシェルワールド(代替的なパラテラフォーミングの構想)"],
+    ["foundational_milestones", "用語の造語(ウィリアムソン、1942年)。最初の科学的提案(セーガン、藻類による金星のテラフォーミング、1961年)。最初の火星テラフォーミングの提案(セーガン、極冠の気化、1971年)。基礎的な科学的論考(マッケイ、1982年以降。フォッグ『*Terraforming*』、1995年)。CO2保有量の分析(ジャコスキーとエドワーズ、2018年)。シリカエアロゲルによるパラテラフォーミング(ワーズワースら、2019年)"],
+    ["current_status", "活発な研究分野。いかなる規模でもテラフォーミングは試みられていない。火星の全面的なテラフォーミングは現在の技術では実現不可能と評価されている。局所的なパラテラフォーミングの構想が活発に研究されている"],
+    ["framework_significance", "創世記1章の最初の四つの時代の惑星工学的作業――大気の分離、水循環の確立、大陸の作業、天文学的な較正――は、この枠組みでは、生物学的合成に先立つ地球プロジェクトの準備段階におけるエロヒムによる地球のテラフォーミングとして読まれる"],
+]
 +++
 
 **Terraforming** is the deliberate large-scale modification of a planet, moon, or other celestial body to make its environmental conditions habitable for terrestrial life — most often with reference to making the body habitable for unmodified humans, but increasingly with reference to making it habitable for any class of Earth-derived organisms. The term is constructed from the Latin *terra* (earth) and the English verb *to form*, meaning literally *to make Earth-like*. It is the planetary-scale counterpart of the climate-engineering and geoengineering proposals that have been developed for the management of Earth's own climate, and it draws on the same atmospheric, geological, and ecological sciences applied at the much larger scale of complete planetary transformation.
@@ -240,7 +242,7 @@ The framework reading of the first four *yamim* as terraforming operations carri
 
 The convergence reading that the [life engineering](../life-engineering/) entry develops for the biological side of the source material's account is partially applicable to the terraforming side, but with substantial differences in current state.
 
-{% claim(type="inferred", id="woh-claim-0065") %}On the biological side, the convergence is strong: contemporary terrestrial life engineering is developing capabilities that match, at the lower bound of scale, the capabilities the source material attributes to the Elohim.{% end %} The convergence at the level of methodology and the convergence at the level of scale (treated in the synthetic-biology and synthetic-genomics entries respectively) together constitute the framework's principal evidence for the convergence reading.
+{% <claim type="inferred" id="woh-claim-0065"> %}On the biological side, the convergence is strong: contemporary terrestrial life engineering is developing capabilities that match, at the lower bound of scale, the capabilities the source material attributes to the Elohim.{% </claim> %} The convergence at the level of methodology and the convergence at the level of scale (treated in the synthetic-biology and synthetic-genomics entries respectively) together constitute the framework's principal evidence for the convergence reading.
 
 On the terraforming side, the convergence is more limited. Contemporary terrestrial terraforming science has not yet developed the capability to terraform a planet, even in principle. The science has, however, developed the conceptual framework within which terraforming would be understood — the categories of operations (atmospheric engineering, hydrospheric engineering, continental engineering, astronomical calibration), the timescales, the energy requirements, the limits. The contemporary terrestrial discipline is, in this sense, the *theoretical* counterpart of the operational capability the source material attributes to the Elohim. The gap between theoretical understanding and operational capability is substantial, but the theoretical framework is established.
 

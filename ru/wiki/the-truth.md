@@ -25,14 +25,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Основополагающая глава *Книги, которая говорит правду* (1974); имя, которое рамка даёт восстановленной исторической реальности, сохранённой в мистифицированной форме в религиозных традициях"
-principal_source_anchor = "*Le Livre qui dit la vérité* (*Книга, которая говорит правду*, 1974), глава «Истина» — основополагающий исходный текст Ворильона"
-framework_definition = "Лежащая в основе историческая реальность — Элохим, их работа на Земле на протяжении прецессионных эпох и моменты контакта, записанные религиозными традициями, — сохранённая, но мистифицированная и восстановимая через этимологическое и рациональное прочтение исходных текстов"
-methodological_framework = "Этимология Ворильона как «наука истины» (восстановление первоначального смысла религиозной лексики); четыре условия Жана Сенди для чтения Еврейской Библии (знать Библию; знать возможности и пределы космических полётов; владеть современной биологией, доисторией, историей, эволюцией; отвергать «объяснение Необъяснимым»)"
-distinguished_from = "Философские теории истины (корреспондентная, когерентная, прагматистская, дефляционная), которые анализируют, что есть истина; здесь же «Истина» называет конкретное историческое содержание, а не эпистемологическую категорию. Также отличается от популярных трактовок «движения за правду» и от нового откровения — рамка видит себя восстановлением."
-self_positioning = "Восстановление, а не новое откровение — воссоздание того, что сохранили традиции, а не получение нового содержания"
-status_in_framework = "Основополагающее; ядро исходных текстов Раэлизма и изложение корпусом того, что он восстанавливает"
-principal_corpus_treatment = "*Le Livre qui dit la vérité* (Ворильон, 1974); *Ces dieux qui firent le ciel et la terre* (1969) и *L'ère du Verseau* (1970) Жана Сенди — для метода"
+rows = [
+    ["type", "Основополагающая глава *Книги, которая говорит правду* (1974); имя, которое рамка даёт восстановленной исторической реальности, сохранённой в мистифицированной форме в религиозных традициях"],
+    ["principal_source_anchor", "*Le Livre qui dit la vérité* (*Книга, которая говорит правду*, 1974), глава «Истина» — основополагающий исходный текст Ворильона"],
+    ["framework_definition", "Лежащая в основе историческая реальность — Элохим, их работа на Земле на протяжении прецессионных эпох и моменты контакта, записанные религиозными традициями, — сохранённая, но мистифицированная и восстановимая через этимологическое и рациональное прочтение исходных текстов"],
+    ["methodological_framework", "Этимология Ворильона как «наука истины» (восстановление первоначального смысла религиозной лексики); четыре условия Жана Сенди для чтения Еврейской Библии (знать Библию; знать возможности и пределы космических полётов; владеть современной биологией, доисторией, историей, эволюцией; отвергать «объяснение Необъяснимым»)"],
+    ["distinguished_from", "Философские теории истины (корреспондентная, когерентная, прагматистская, дефляционная), которые анализируют, что есть истина; здесь же «Истина» называет конкретное историческое содержание, а не эпистемологическую категорию. Также отличается от популярных трактовок «движения за правду» и от нового откровения — рамка видит себя восстановлением."],
+    ["self_positioning", "Восстановление, а не новое откровение — воссоздание того, что сохранили традиции, а не получение нового содержания"],
+    ["status_in_framework", "Основополагающее; ядро исходных текстов Раэлизма и изложение корпусом того, что он восстанавливает"],
+    ["principal_corpus_treatment", "*Le Livre qui dit la vérité* (Ворильон, 1974); *Ces dieux qui firent le ciel et la terre* (1969) и *L'ère du Verseau* (1970) Жана Сенди — для метода"],
+]
 +++
 
 **The Truth** (French *la Vérité*; Hebrew אֱמֶת, *emet*) is the opening chapter
@@ -72,9 +74,9 @@ without turning it back into myth.
 Its through-line is that the Bible is a human record of contact, garbled by the
 limits of the people who preserved it. The plural noun *Elohim*, conventionally
 rendered "God," is read as a genuine plural — a group, "those who came from the
-sky" — rather than a single deity. {% claim(type="framework", id="woh-claim-0039") %}The Genesis creation days become a compressed
+sky" — rather than a single deity. {% <claim type="framework" id="woh-claim-0039"> %}The Genesis creation days become a compressed
 account of deliberate biological work: a team synthesising plants, animals, and
-finally humanity "in their own image," in laboratories, on a young Earth.{% end %} Adam
+finally humanity "in their own image," in laboratories, on a young Earth.{% </claim> %} Adam
 and Eve are the first successful human results. The tree of knowledge is the
 scientific understanding the creators debated sharing; the Serpent is the faction
 that shared it. The expulsion from the garden is the creators withdrawing the new

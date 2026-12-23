@@ -26,25 +26,27 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Zahlensymbolisches Konzept; die 666 aus Offenbarung 13,18, gelesen als die Zahl der menschlichen Generationen von der Erschaffung bis zur Schwelle des Atomwaffenbesitzes"
-value = "666 (Indo-Arabic numeral); χξϛ (Greek isopsephic representation: chi 600 + xi 60 + stigma 6); שש מאות ששים ושש (Hebrew transliteration)"
-principal_source = "Offenbarung 13,18 (der Quelltext); *Let Us Welcome the Extra-Terrestrials* (Vorilhon, 1979) und *Message from the Designers* (2005) – die maßgebliche Deutung im Korpus; *timeline.epub* – die Präzisierung zu den vollendeten Menschen"
-core_articulation = "666 = Zahl der menschlichen Generationen von der ursprünglichen Erschaffung im Eden-Labor bis zur Schwelle des Atomwaffenbesitzes 1945; der Kanon (LWTE-2:208–209) setzt die ersten Menschen „vor etwa 13.000 Jahren“ an und rechnet 666 × 20 = 13.320 Jahre; das Datum 11.375 v. Chr. (1945 − 13.320) und seine Einordnung nahe der Grenze von Jungfrau und Löwe sind die eigene Rechnung des Korpus, nicht die des Kanons"
-mathematical_features = "Dreieckszahl (T₃₆ = 666); Summe der Quadrate der ersten sieben Primzahlen (2² + 3² + 5² + 7² + 11² + 13² + 17² = 666); Harshad-Zahl (durch ihre Quersumme teilbar)"
-precessional_calculation = "13,320 years / 2,160 years per Great Month = 6.166... Great Months; structurally close to half a complete Great Year (12,960 years exact half); creation-to-Apocalypse trajectory across approximately half of complete precessional cycle"
-distinguished_from = "Die etablierte Gematria-Lesart „Nero Caesar“ (Irenäus und die spätere wissenschaftliche Tradition); die Textvariante 616 (Papyrus 115); Lesarten der Reformationszeit, die das Papsttum als Tier deuten; Identifizierungen mit zeitgenössischen politischen Gestalten; verschwörungstheoretische Lesarten des Malzeichens des Tieres"
-parallel_traditions = "Hebrew gematria tradition; Greek isopsephy tradition; Sanskrit-Indian numerical-symbolic traditions; Chinese numerical-symbolic traditions; Mesoamerican calendrical-numerical traditions; various indigenous numerical-symbolic traditions"
-status_in_framework = "Grundlegender chronologisch-mathematischer Ankerpunkt für das Schöpfungsdatum des Korpus, 11.375 v. Chr., und für seine präzessionale Chronologie"
-principal_corpus_treatment = "*Let Us Welcome the Extra-Terrestrials* (Vorilhon, 1979), Abschnitt 'The Apocalypse of the Final Nuclear Cataclysm'; *Message from the Designers* (2005); *timeline.epub* – die Präzisierung zu den vollendeten Menschen"
+rows = [
+    ["type", "Zahlensymbolisches Konzept; die 666 aus Offenbarung 13,18, gelesen als die Zahl der menschlichen Generationen von der Erschaffung bis zur Schwelle des Atomwaffenbesitzes"],
+    ["value", "666 (Indo-Arabic numeral); χξϛ (Greek isopsephic representation: chi 600 + xi 60 + stigma 6); שש מאות ששים ושש (Hebrew transliteration)"],
+    ["principal_source", "Offenbarung 13,18 (der Quelltext); *Let Us Welcome the Extra-Terrestrials* (Vorilhon, 1979) und *Message from the Designers* (2005) – die maßgebliche Deutung im Korpus; *timeline.epub* – die Präzisierung zu den vollendeten Menschen"],
+    ["core_articulation", "666 = Zahl der menschlichen Generationen von der ursprünglichen Erschaffung im Eden-Labor bis zur Schwelle des Atomwaffenbesitzes 1945; der Kanon (LWTE-2:208–209) setzt die ersten Menschen „vor etwa 13.000 Jahren“ an und rechnet 666 × 20 = 13.320 Jahre; das Datum 11.375 v. Chr. (1945 − 13.320) und seine Einordnung nahe der Grenze von Jungfrau und Löwe sind die eigene Rechnung des Korpus, nicht die des Kanons"],
+    ["mathematical_features", "Dreieckszahl (T₃₆ = 666); Summe der Quadrate der ersten sieben Primzahlen (2² + 3² + 5² + 7² + 11² + 13² + 17² = 666); Harshad-Zahl (durch ihre Quersumme teilbar)"],
+    ["precessional_calculation", "13,320 years / 2,160 years per Great Month = 6.166... Great Months; structurally close to half a complete Great Year (12,960 years exact half); creation-to-Apocalypse trajectory across approximately half of complete precessional cycle"],
+    ["distinguished_from", "Die etablierte Gematria-Lesart „Nero Caesar“ (Irenäus und die spätere wissenschaftliche Tradition); die Textvariante 616 (Papyrus 115); Lesarten der Reformationszeit, die das Papsttum als Tier deuten; Identifizierungen mit zeitgenössischen politischen Gestalten; verschwörungstheoretische Lesarten des Malzeichens des Tieres"],
+    ["parallel_traditions", "Hebrew gematria tradition; Greek isopsephy tradition; Sanskrit-Indian numerical-symbolic traditions; Chinese numerical-symbolic traditions; Mesoamerican calendrical-numerical traditions; various indigenous numerical-symbolic traditions"],
+    ["status_in_framework", "Grundlegender chronologisch-mathematischer Ankerpunkt für das Schöpfungsdatum des Korpus, 11.375 v. Chr., und für seine präzessionale Chronologie"],
+    ["principal_corpus_treatment", "*Let Us Welcome the Extra-Terrestrials* (Vorilhon, 1979), Abschnitt 'The Apocalypse of the Final Nuclear Cataclysm'; *Message from the Designers* (2005); *timeline.epub* – die Präzisierung zu den vollendeten Menschen"],
+]
 +++
 
 **The Number of Man** is the value **666** — written in the Greek of Revelation
 13:18 as χξϛ — that the seer calls "the number of the beast." In the Wheel of
 Heaven framework, following Claude Vorilhon (Raël)'s reading in *Let Us Welcome
-the Extra-Terrestrials* (1979), {% claim(type="framework", id="woh-claim-0050") %}it is taken not as a cipher hiding a name but as
+the Extra-Terrestrials* (1979), {% <claim type="framework" id="woh-claim-0050"> %}it is taken not as a cipher hiding a name but as
 a literal count: the number of human generations that will have lived on Earth
 between the creation of the first finalized humans in the [Elohim](../elohim/)'s
-laboratories and the moment humanity first turned nuclear energy to destruction.{% end %}
+laboratories and the moment humanity first turned nuclear energy to destruction.{% </claim> %}
 At roughly twenty years to a generation, 666 generations span some 13,320 years,
 and counting back from the atomic threshold of 1945 — the corpus's arithmetic,
 not the canon's — places that first creation near the Virgo–Leo precessional

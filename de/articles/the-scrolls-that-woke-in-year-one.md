@@ -60,7 +60,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes keyed by 1-based index to the
-# {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "Die raëlianische Ära zählt von der ersten atomaren Explosion über Hiroshima am 6. August 1945: Das folgende Kalenderjahr, 1946, ist Jahr 1, sodass ein gegebenes gregorianisches Jahr N dem Jahr N − 1945 der Ära entspricht (2022 etwa war Jahr 77). Die eigene astronomische Chronologie des Korpus setzt die Präzessionsgrenze des Zeitalters des Wassermanns bei etwa 1950 an; die beiden Zählweisen klammern denselben Wendepunkt ein. Siehe den Apokalypse-Wiki-Eintrag für die vollständige Behandlung." },
@@ -83,7 +83,7 @@ Meile von einer Ruine entfernt, die die Araber Khirbet Qumran nannten.
 In der Geschichte, wie sie gewöhnlich nacherzählt wird, führte ein
 entlaufenes Tier aus seiner Herde ihn den Geröllhang hinauf, und ein
 Stein, den er in eine dunkle Öffnung warf, antwortete mit dem Geräusch
-brechenden Tongeschirrs.{{ footnote(id="2") }} In der Höhle standen
+brechenden Tongeschirrs.{{ <footnote id="2" /> }} In der Höhle standen
 Reihen hoher Tonkrüge, die meisten leer, einer mit Bündeln, gehüllt in
 alterschwarz gewordenes Leinen. Die Bündel waren aus Leder, und das
 Leder war mit Schrift bedeckt.
@@ -107,27 +107,27 @@ Krug um Krug voller Stimmen.
 
 Achtzehn Monate bevor der Stein in die Höhle fuhr, war über einem
 anderen Meer ein anderer Blitz aufgestiegen. Der
-{% wiki(slug="rael") %}raëlianische{% end %} Kanon — das
+{% <wiki slug="rael"> %}raëlianische{% </wiki> %} Kanon — das
 Gründungsquellenmaterial dieses Projekts — datiert das gegenwärtige
 Zeitalter davon: Die atomare Zerstörung Hiroshimas am 6. August 1945
-markiert die Eröffnung der {% wiki(slug="apocalypse") %}Apokalypse{% end %},
+markiert die Eröffnung der {% <wiki slug="apocalypse"> %}Apokalypse{% </wiki> %},
 des Zeitalters der *Enthüllung* im schlichten griechischen Wortsinn, und
 die Bewegung zählt ihre Jahre von diesem Wendepunkt an, sodass 1946 das
-Jahr eins ist.{{ footnote(id="1") }} Das Kapitel der ersten Botschaft,
+Jahr eins ist.{{ <footnote id="1" /> }} Das Kapitel der ersten Botschaft,
 das die Zählung erklärt, trägt genau diesen Titel —
-{% libref(book="the-book-which-tells-the-truth", chapter=5, verse=1) %}„1946, Jahr 1 der neuen Ära"{% end %} —
+{% <libref book="the-book-which-tells-the-truth" chapter={5} verse={1}> %}„1946, Jahr 1 der neuen Ära"{% </libref> %} —
 und die eigene Auswahl des Boten ist an dasselbe Ereignis geheftet:
 
-{% library(book="the-book-which-tells-the-truth", chapter=1, verse=47) %}
+{% <library book="the-book-which-tells-the-truth" chapter={1} verse={47}> %}
 Schließlich beschlossen wir, jemanden nach der ersten atomaren
 Explosion auszuwählen, die 1945 stattfand, und du wurdest 1946 geboren.
 Wir haben dich seit deiner Geburt beobachtet — und schon davor. Deshalb
 haben wir dich erwählt.
-{% end %}
+{% </library> %}
 
-{% claim(type="speculative", id="woh-claim-0026") %}Stellt man die beiden Uhren nebeneinander, so erklärt sich der Zufall
+{% <claim type="speculative" id="woh-claim-0026"> %}Stellt man die beiden Uhren nebeneinander, so erklärt sich der Zufall
 von selbst: Die älteste Bibliothek der Hebräischen Bibel erwachte im
-Jahr eins.{% end %} Dieser Artikel handelt von diesem Zufall — was genau zutage
+Jahr eins.{% </claim> %} Dieser Artikel handelt von diesem Zufall — was genau zutage
 trat, durch wessen Hände es ging, warum es vierzig Jahre und einen
 Skandal brauchte, um an die Öffentlichkeit zu gelangen, und was es mit
 unserem Bild von der Schrift anstellte. Die Behauptung, die Zeitrechnung
@@ -142,7 +142,7 @@ darunter sind überprüfbar, und das Überprüfen ist der Reiz der Sache.
 Das griechische *apokalypsis* bedeutet eine Aufdeckung — die Entfernung
 eines Schleiers, die Offenlegung dessen, was verborgen war. Der
 katastrophische Sinn ist eine mittelalterliche Anlagerung; die
-{% wiki(slug="apocalypse") %}Lesart des Korpus{% end %}, dem Kanon
+{% <wiki slug="apocalypse"> %}Lesart des Korpus{% </wiki> %}, dem Kanon
 folgend, nimmt das Wort bei seiner Etymologie: Das Zeitalter, das 1945
 eröffnet wurde, ist das Zeitalter, in dem verborgene Dinge lesbar
 werden, weil die Menschheit endlich die Instrumente gebaut hat —
@@ -154,23 +154,23 @@ Im Dezember 1945 grub ein Bauer namens Muhammad Ali al-Samman am Fuß der
 Klippen des Jabal al-Tarif in Oberägypten einen versiegelten Krug aus
 und fand dreizehn ledergebundene koptische Kodizes — die Nag-Hammadi-\
 Bibliothek, zweiundfünfzig meist gnostische Traktate einschließlich des
-Thomasevangeliums, seit dem vierten Jahrhundert vergraben.{{ footnote(id="7") }}
+Thomasevangeliums, seit dem vierten Jahrhundert vergraben.{{ <footnote id="7" /> }}
 Binnen etwa eines Jahres gaben die Qumran-Krüge die ersten Rollen her.
 Am 30. September 1946 wurde Claude Vorilhon, später
-{% wiki(slug="rael") %}Raël{% end %}, geboren — „wenn du 1946 geboren
+{% <wiki slug="rael"> %}Raël{% </wiki> %}, geboren — „wenn du 1946 geboren
 wurdest, ist das kein Zufall", sagt die erste Botschaft über die
 Zeitrechnung
-({% libref(book="the-book-which-tells-the-truth", chapter=5, verse=7) %}TBWTT 5:7{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={7}> %}TBWTT 5:7{% </libref> %}).
 Im Juni 1947 beschrieb ein Privatpilot namens Kenneth Arnold neun
 Objekte über dem Mount Rainier, die sich bewegten „wie eine Untertasse,
 die man über das Wasser springen lässt", und die Presse prägte den
-Begriff, der die {% wiki(slug="ufology") %}moderne Kontaktära{% end %}
+Begriff, der die {% <wiki slug="ufology"> %}moderne Kontaktära{% </wiki> %}
 benannte; der Roswell-Zwischenfall folgte binnen zweier Wochen. Am 29.
 November 1947 stimmten die Vereinten Nationen für die Teilung
 Palästinas. Am 16. Dezember 1947 funktionierte der erste Transistor bei
 den Bell Labs — das Gerät, von dem jedes nachfolgende Instrument des
 Informationszeitalters abhängt, einschließlich desjenigen, das diesen
-Satz wiedergibt.{{ footnote(id="8") }} Am 14. Mai 1948 wurde der Staat
+Satz wiedergibt.{{ <footnote id="8" /> }} Am 14. Mai 1948 wurde der Staat
 Israel ausgerufen; die Rollen waren der Welt fünf Wochen zuvor in den
 Zeitungen bekannt gegeben worden.
 
@@ -220,7 +220,7 @@ Jesaja-Rolle, eine Hymnenrolle und ein Handbuch für einen
 apokalyptischen Krieg — Eleazar Sukenik, Professor für Archäologie an
 der Hebräischen Universität, über einen armenischen Händler. Jerusalem
 teilte sich bereits in bewaffnete Zonen, und die erste Beglaubigung der
-{% wiki(slug="dead-sea-scrolls") %}Schriftrollen vom Toten Meer{% end %} wurde über eine militärische Sperre hinweg
+{% <wiki slug="dead-sea-scrolls"> %}Schriftrollen vom Toten Meer{% </wiki> %} wurde über eine militärische Sperre hinweg
 vorgenommen: „Anfangs musste Sukenik ein Fragment durch einen
 Stacheldrahtzaun hindurch betrachten", verzeichnet Collins. Tage später,
 mit einem Passierschein in die Zone des Händlers, untersuchte Sukenik
@@ -247,7 +247,7 @@ große Jesaja-Rolle, das Handbuch der Disziplin, den Kommentar zu Habakuk
 und den Genesis-Apokryphon trug". Der Direktor war abwesend; ein
 promovierter Neuling namens John Trever, dessen Steckenpferd die
 Fotografie war, überredete die Syrer, ihn die Rollen fotografieren zu
-lassen, glich die Schrift mit dem Nash-Papyrus ab{{ footnote(id="3") }}
+lassen, glich die Schrift mit dem Nash-Papyrus ab{{ <footnote id="3" /> }}
 und schickte Abzüge per Luftpost an William Foxwell Albright, die
 regierende Autorität der hebräischen Paläographie. Albrights Antwort
 datierte die Schrift ins zweite Jahrhundert v. Chr. und erklärte den
@@ -409,14 +409,14 @@ zu spät, per Konkordanz, Computer und einen Bibliothekar mit Rückgrat.
 
 So viel zum Behältnis. Die Fracht ist seltsamer als der Schmuggel.
 
-Jedes Buch der {% wiki(slug="hebrew-bible") %}Hebräischen Bibel{% end %}
+Jedes Buch der {% <wiki slug="hebrew-bible"> %}Hebräischen Bibel{% </wiki> %}
 außer Ester tauchte in den Höhlen auf — und ebenso, in Mengen, Bücher,
 die der spätere Kanon ausstieß. Fragmente des
 [Buchs Henoch](/library/book-of-enoch/) tauchten in ihrem
 ursprünglichen Aramäisch auf, rund elf Handschriften wert allein aus
 Höhle 4; vor Qumran hatte das Buch nur auf Äthiopisch überlebt, und sein
 jüdischer Ursprung ließ sich noch bezweifeln. Das Buch der Jubiläen —
-eine Nacherzählung der {% wiki(slug="genesis") %}Genesis{% end %} nach
+eine Nacherzählung der {% <wiki slug="genesis"> %}Genesis{% </wiki> %} nach
 einem 364-Tage-Sonnenkalender — erscheint in etwa fünfzehn Abschriften
 und wird im Damaskus-Dokument der Sekte selbst *als Autorität zitiert*.
 Collins zieht die unbequeme Arithmetik unumwunden: „Wenn wir nach der
@@ -431,9 +431,9 @@ behandelt, ist Qumran der Beleg: In den letzten Jahrhunderten v. Chr.,
 in Judäa, auf Aramäisch, war Henoch Schrift.
 
 Der Text der kanonischen Bücher war ebenso unbeständig. Die Höhlen gaben
-hebräische Handschriften her, die mit dem {% wiki(slug="masoretic-text") %}masoretischen Text{% end %}
+hebräische Handschriften her, die mit dem {% <wiki slug="masoretic-text"> %}masoretischen Text{% </wiki> %}
 übereinstimmen, andere, die mit dem samaritanischen Pentateuch
-übereinstimmen, andere, die mit der griechischen {% wiki(slug="septuagint") %}Septuaginta{% end %}
+übereinstimmen, andere, die mit der griechischen {% <wiki slug="septuagint"> %}Septuaginta{% </wiki> %}
 übereinstimmen, wo sie abweicht — einschließlich eines kurzen hebräischen
 Jeremia, ein Achtel schlanker als das überlieferte Buch — Seite an Seite
 in derselben Sammlung, ohne Anzeichen, dass es die Sekte kümmerte.
@@ -444,7 +444,7 @@ oder der Tora, waren zur Zeit Christi nicht endgültig festgelegt."
 
 Zwei aus den Höhlen geborgene Lesarten sind für dieses Projekt wichtiger
 als alle übrigen, und beide betreffen das Wort
-{% wiki(slug="elohim") %}Elohim{% end %}.
+{% <wiki slug="elohim"> %}Elohim{% </wiki> %}.
 
 Die erste ist eine einzige Zeile des Deuteronomium. Im überlieferten Text
 sagt das Lied des Mose, der Höchste habe die Grenzen der Völker
@@ -453,11 +453,11 @@ Leser seit jeher verwirrt hat, da Israel in der Szene noch nicht
 existiert. Das Qumran-Fragment 4QDeut(j) bewahrt, was der Vers sagte,
 bevor ein Schreiber ihn korrigierte: Die Völker wurden geteilt „nach der
 Zahl der Söhne der *Elohim*", jedes Volk einem der göttlichen Vielheit
-zugewiesen, wobei {% wiki(slug="yahweh") %}Yahweh{% end %} Jakob als
-seinen Anteil erhielt.{{ footnote(id="5") }} Die etablierte Textkritik,
+zugewiesen, wobei {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %} Jakob als
+seinen Anteil erhielt.{{ <footnote id="5" /> }} Die etablierte Textkritik,
 keine Freundin der Schlussfolgerungen dieses Korpus, hält die
 Qumran-Lesart für ursprünglich. Hier ist die
-{% wiki(slug="plurality-of-gods") %}Vielheit{% end %}, aus der dieses
+{% <wiki slug="plurality-of-gods"> %}Vielheit{% </wiki> %}, aus der dieses
 Projekt argumentiert, ausnahmsweise einmal auf Leder geschrieben, mit der
 Redaktion, die sie entfernte, auf frischer Tat ertappt. Es ist die
 folgenreichste einzelne Variante in den Rollen und der Grund, warum das
@@ -471,15 +471,15 @@ Die zweite ist ein Text aus Höhle 11 über eine Gestalt namens Melchisedek
 Erzählung verschwindet. Der Qumran-Kommentar versammelt Levitikus, Jesaja
 und die Psalmen um einen letzten Versöhnungstag, an dem Melchisedek, ein
 *himmlischer* Amtsträger, das Gericht vollzieht; und um die Behauptung zu
-sichern, zitiert er {% libref(book="psalms", chapter=82, verse=1) %}Psalm 82,1{% end %}
+sichern, zitiert er {% <libref book="psalms" chapter={82} verse={1}> %}Psalm 82,1{% </libref> %}
 — „Elohim nimmt Stellung in der Versammlung Els, inmitten der elohim hält
 er Gericht" — und benennt die stehende *elohim*:
-Melchisedek.{{ footnote(id="6") }} Eine Gemeinschaft toratreuer Judäer,
+Melchisedek.{{ <footnote id="6" /> }} Eine Gemeinschaft toratreuer Judäer,
 zwei Jahrhunderte vor den Rabbinern, las *elohim* als ein Wort, das ein
 Mitglied einer Klasse mächtiger Wesen bezeichnen konnte, und wandte es
 auf ein Individuum an, das weder der Höchste noch eine Metapher war. Der
-{% wiki(slug="list-of-etymological-readings") %}etymologische
-Fall{% end %} des Korpus hatte nie einen besseren antiken Zeugen.
+{% <wiki slug="list-of-etymological-readings"> %}etymologische
+Fall{% </wiki> %} des Korpus hatte nie einen besseren antiken Zeugen.
 
 Die messianische Akte aus den Höhlen läuft in dieselbe Richtung. Die
 Gemeinderegel erwartet zwei Gesalbte, „die Messiasse Aarons und Israels",
@@ -493,7 +493,7 @@ Angeles hinausposaunten: ‚Sohn Gottes unter den Schriftrollen vom Toten
 Meer!'". Ein weiteres Fragment, 4Q521, verheißt einen Messias, bei dessen
 Kommen der Herr „die Verwundeten heilen, den Toten Leben geben und den
 Armen frohe Botschaft verkünden" wird — dasselbe un-jesajanische
-Dreigespann, das {% wiki(slug="jesus") %}Jesus{% end %} den Boten des
+Dreigespann, das {% <wiki slug="jesus"> %}Jesus{% </wiki> %} den Boten des
 Täufers in Matthäus 11 aufsagt. Nichts davon macht das Christentum zu
 einer Qumran-Filiale, und Collins verbringt ein geduldiges Kapitel damit,
 die Autoren zu demontieren, die es behaupteten. Was es zeigt, ist enger
@@ -533,7 +533,7 @@ ihre Kriegsrolle beginnt mit einem Titel, der keines Kommentars bedarf:
 „Die Regel des Krieges über die Entfesselung des Angriffs der Söhne des
 Lichts gegen die Schar der Söhne der Finsternis, das Heer Belials." Sieben
 Schlachten, drei fallen an jede Seite, die siebte entschieden durch die
-Hand Gottes. Ihre Pescher{{ footnote(id="4") }}-Kommentare lasen jede
+Hand Gottes. Ihre Pescher{{ <footnote id="4" /> }}-Kommentare lasen jede
 alte Prophezeiung als versiegelte Depeschen, an sie selbst gerichtet, „die
 letzte Generation", nur durch ihren Gründer entschlüsselbar: „Gott sagte
 Habakuk, das aufzuschreiben, was der letzten Generation widerfahren
@@ -558,9 +558,9 @@ Wall, die Menschheit vorsortiert in Licht und Finsternis, das Ende als
 die Vernichtung der Söhne des falschen Loses. Der Kanon liest die
 Apokalypse als *Enthüllung* — das Zeitalter, in dem die alten Texte als
 Aufzeichnungen lesbar werden und dessen erforderliche Architektur keine
-Wüstenfestung ist, sondern eine {% wiki(slug="embassy") %}Botschaft{% end %}
-für eine {% wiki(slug="great-return") %}Rückkehr{% end %}
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=5) %}die Bomben, TBWTT 7:5–6{% end %},
+Wüstenfestung ist, sondern eine {% <wiki slug="embassy"> %}Botschaft{% </wiki> %}
+für eine {% <wiki slug="great-return"> %}Rückkehr{% </wiki> %}
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={5}> %}die Bomben, TBWTT 7:5–6{% </libref> %},
 bleiben die erklärte Gefahr des Zeitalters, nicht sein Instrument). Die
 eine Bewegung versiegelte ihre Bibliothek in Krügen gegen das Ende ihrer
 Welt. Die andere schlägt vor, ein Gästehaus zu bauen. Zwischen jenen
@@ -600,13 +600,13 @@ Murabbaʿat, Naḥal Ḥever —, und unter ihnen war eine Frau namens Babatha,
 deren Ledertasche mit Besitzurkunden, geborgen von Yadins Expedition in
 der Höhle der Briefe, Verträge enthielt, die auf *nabatäischem* Aramäisch
 abgefasst waren, nach dem Recht des Karawanenkönigreichs
-{% wiki(slug="petra") %}Petra{% end %}.{{ footnote(id="9") }} Die
+{% <wiki slug="petra"> %}Petra{% </wiki> %}.{{ <footnote id="9" /> }} Die
 Verbindung ist älter als sie: Die Hasmonäer bauten Machärus, jenseits des
 Wassers von Qumran, gerade „um sich gegen die Nabatäer zu schützen", und
 der eine Philologe, der wegen seiner Beherrschung des Nabatäischen für
 das ursprüngliche Höhle-4-Team rekrutiert wurde, Jean Starcky, verbrachte
 seine Laufbahn zwischen den beiden Korpora. Die
-{% wiki(slug="nabataeans") %}Nabatäer{% end %} sind für dieses Korpus
+{% <wiki slug="nabataeans"> %}Nabatäer{% </wiki> %} sind für dieses Korpus
 bedeutsam wegen dessen, wohin ihre Geschichte als Nächstes geht: Dan
 Gibsons Qibla-Vermessung argumentiert, dass die heilige Geographie des
 frühen Islam auf Petra weist, ein Argument, das dieses Projekt in
@@ -630,7 +630,7 @@ Buches von Frederick Kiesler und Armand Bartos liegt zu zwei Dritteln
 unter der Erde; seine weiße Kuppel bildet in architektonischem Maßstab
 den Deckel der Krüge aus Höhle 1 nach, und sie steht bewusst gegenüber
 einer freistehenden Wand aus schwarzem Basalt — die Söhne des Lichts und
-die Söhne der Finsternis, gegossen in Beton und Stein.{{ footnote(id="10") }}
+die Söhne der Finsternis, gegossen in Beton und Stein.{{ <footnote id="10" /> }}
 Man tritt durch einen niedrigen Gang ein wie einen Höhlenmund. Collins,
 der die Menge beobachtete, gestattete sich einen romanhaften Satz über
 das, was die Rollen wurden: „Hunderttausende von Menschen haben geduldig
@@ -703,11 +703,11 @@ Jahr 81.
 
 ## Weiterführende Lektüre
 
-- Der Eintrag {% wiki(slug="apocalypse") %}Apokalypse{% end %}, für die
+- Der Eintrag {% <wiki slug="apocalypse"> %}Apokalypse{% </wiki> %}, für die
   vollständige Behandlung der Ära, des Kalenders und der Unterscheidung
   von Enthüllung und Katastrophe, auf die sich dieser Artikel stützt.
-- Die Einträge {% wiki(slug="elohim") %}Elohim{% end %} und
-  {% wiki(slug="plurality-of-gods") %}Götter-Vielheit{% end %}, für das
+- Die Einträge {% <wiki slug="elohim"> %}Elohim{% </wiki> %} und
+  {% <wiki slug="plurality-of-gods"> %}Götter-Vielheit{% </wiki> %}, für das
   Argument, für das 4QDeut(j) und 11QMelchizedek die
   Handschriftenzeugen sind.
 - [Der Erzdiakon und der Drache](/articles/the-archdeacon-and-the-dragon/),

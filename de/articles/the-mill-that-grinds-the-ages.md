@@ -82,7 +82,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes keyed by 1-based index to the
-# {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "Die Präzession in Kürze: Die Erde dreht sich wie ein Kreisel, dessen Achse geneigt ist, und die Gravitationswirkung von Sonne und Mond auf ihren Äquatorwulst lässt diese Achse einen langsamen Kegel beschreiben — ein voller Umlauf in etwa 25.772 Jahren beim modernen Wert von 50,29 Bogensekunden pro Jahr (etwa 1° alle 71,6 Jahre). Die Folge am Horizont ist, dass das Sternbild, das den Sonnenaufgang der Frühlingstagundnachtgleiche beherbergt, langsam rückwärts durch den Tierkreis wandert. Die traditionellen runden Zahlen — 72 Jahre pro Grad, 2.160 pro Zeichen, 25.920 für den ganzen Zyklus — überschätzen den modernen Wert um etwa 0,6 %, eine Rundung, die saubere Arithmetik erkauft (2⁶ × 3⁴ × 5). Die eigenen Einträge des Korpus zu Präzession, Großem Jahr und Weltzeitalter tragen den vollständigen Fachapparat." },
@@ -125,8 +125,8 @@ Zwei Wissenschaftshistoriker verbrachten die 1960er Jahre damit, an
 diesem Faden zu ziehen — Giorgio de Santillana vom MIT und Hertha von
 Dechend aus Frankfurt, beide von Berufs wegen misstrauisch gegen hübsche
 Zufälle und beide am Ende überzeugt, etwas gefunden zu haben, das älter
-war als die Literatur.{{ footnote(id="4") }} Das Buch, das sie 1969
-veröffentlichten, *{% wiki(slug="hamlets-mill") %}Hamlet's Mill{% end %}: An Essay Investigating the Origins of
+war als die Literatur.{{ <footnote id="4" /> }} Das Buch, das sie 1969
+veröffentlichten, *{% <wiki slug="hamlets-mill"> %}Hamlet's Mill{% </wiki> %}: An Essay Investigating the Origins of
 Human Knowledge and Its Transmission Through Myth*, ist das
 interpretatorische Instrument, das dieser Explainer aufgreift: die
 These, dass die großen Mythen der Welt die Ruinen einer Fachsprache
@@ -136,11 +136,11 @@ sollten — durch die Münder von Barden, Ammen und Zauberern, die kein
 Wort von dem mehr verstanden, was sie da bewahrten —, die langsamste und
 majestätischste Tatsache war, die der Astronomie mit bloßem Auge
 zugänglich ist: die
-{% wiki(slug="precession") %}Präzession der Tagundnachtgleichen{% end %},
+{% <wiki slug="precession"> %}Präzession der Tagundnachtgleichen{% </wiki> %},
 das Rad, das sich einmal in sechsundzwanzigtausend Jahren dreht und die
-Geschichte in {% wiki(slug="world-age") %}Weltzeitalter{% end %} teilt.
+Geschichte in {% <wiki slug="world-age"> %}Weltzeitalter{% </wiki> %} teilt.
 Dieses Projekt hat die Geschichte des Mannes, der die Genesis nach jenem
-Rad las, bereits erzählt — {% wiki(slug="jean-sendy") %}Jean Sendy{% end %}, in [Der Mann, der die Bibel auf
+Rad las, bereits erzählt — {% <wiki slug="jean-sendy"> %}Jean Sendy{% </wiki> %}, in [Der Mann, der die Bibel auf
 den Mond verwettete](/articles/the-man-who-bet-the-bible-on-the-moon/) —
 und das Korpus betreibt die Zeitalter als seinen Arbeitskalender über
 die gesamte [Zeitleiste](/timeline/) hinweg. Was folgt, ist die
@@ -158,7 +158,7 @@ Die Erde dreht sich wie ein Kreisel, und wie ein Kreisel taumelt sie.
 Ihre Achse beschreibt einen langsamen Kegel vor den Sternen, einen
 vollen Umlauf in etwa 25.772 Jahren nach moderner Messung — 25.920 in
 der gerundeten Rechnung, die die Tradition bevorzugt, weil 25.920 sich
-schön teilen lässt und 25.772 nicht.{{ footnote(id="1") }} Die sichtbare
+schön teilen lässt und 25.772 nicht.{{ <footnote id="1" /> }} Die sichtbare
 Folge ist eine schleichende Verschiebung des gesamten Himmelsgerüsts.
 Der Polarstern ist eine Ernennung auf Zeit: Thuban bekleidete das Amt,
 als die Pyramiden gebaut wurden, Polaris bekleidet es jetzt, Wega wird
@@ -167,18 +167,18 @@ Sonnenaufgang der Frühlingstagundnachtgleiche beherbergt — das am besten
 beobachtbare, datierbare Ereignis am archaischen Himmel —, wandert
 rückwärts durch den Tierkreis, um etwa ein Grad alle 72 Jahre, ein
 ganzes Sternbild alle 2.160. Im Zeitalter der frühen sumerischen Städte
-ging die Äquinoktialsonne im Stier auf. Im Zeitalter des {% wiki(slug="moses") %}Mose{% end %} ging sie
+ging die Äquinoktialsonne im Stier auf. Im Zeitalter des {% <wiki slug="moses"> %}Mose{% </wiki> %} ging sie
 im Widder auf. Bei der Geburt des Christentums glitt sie in die Fische,
 wo sie technisch noch immer steht; die Grenze des Wassermanns liegt nach
 der siderischen Rechnung ein paar Jahrhunderte voraus, oder ein paar
 Jahrzehnte hinter uns nach den Rechnungen, die dieses Korpus und seine
-Quellen bevorzugen.{{ footnote(id="2") }}
+Quellen bevorzugen.{{ <footnote id="2" /> }}
 
 Die Entdeckung dieser Bewegung wird herkömmlich Hipparch von Rhodos
 zugeschrieben, um 128 v. Chr., der seine eigenen Messungen des Sterns
 Spica mit denen verglich, die Timocharis hundertfünfzig Jahre zuvor
 gemacht hatte, und dabei feststellte, dass der ganze Himmel sich
-verschoben hatte.{{ footnote(id="3") }} Das Ausmaß der Sache verdient
+verschoben hatte.{{ <footnote id="3" /> }} Das Ausmaß der Sache verdient
 einen Augenblick der Achtung. Ein Mann, der in jeder klaren Nacht eines
 fünfzigjährigen Arbeitslebens den Himmel beobachtete, würde den
 Äquinoktialpunkt um etwa zwei Drittel eines Grades wandern sehen — ein
@@ -249,7 +249,7 @@ barsten, der Wellenbaum splitterte, der Behälter stürzte herab, der
 massige Mühlstein riss entzwei* — und wo das Wasser durch das Loch im
 versunkenen Mühlstein strömt, ist bis auf den heutigen Tag ein Strudel
 im Meer, und darum ist das Meer salzig. In Finnland trägt dieselbe
-Geschichte andere Gewänder: Der Schmied Ilmarinen schmiedet den *{% wiki(slug="sampo") %}Sampo{% end %}*
+Geschichte andere Gewänder: Der Schmied Ilmarinen schmiedet den *{% <wiki slug="sampo"> %}Sampo{% </wiki> %}*
 mit seinem vielfarbigen Deckel — das Wort, so bemerkten die Philologen
 schließlich, stammt vom Sanskrit *skambha*, dem Weltpfeiler — und er
 mahlt Mehl und Salz und Geld aus, bis er gestohlen, auf See umkämpft und
@@ -324,7 +324,7 @@ einstige und künftige König ist die Konfiguration des Himmels im Goldenen
 Zeitalter, unter den Horizont der Zeit gegangen, fällig zur Rückkehr,
 wenn das Rad sich vollendet. Leser dieses Korpus werden die Gestalt jener
 Verheißung wiedererkennen; die Version des Kanons von einem Aufbruch und
-einer terminierten {% wiki(slug="great-return") %}Rückkehr{% end %} wird
+einer terminierten {% <wiki slug="great-return"> %}Rückkehr{% </wiki> %} wird
 am Ende dieses Artikels erörtert, und die Resonanz ist eine, die das
 Projekt als Erbschaft und nicht als Zufall liest.
 
@@ -411,13 +411,13 @@ die Strecke zu durchwandern, wo sich der Befund häuft, in der Ordnung, in
 der die Präzession tatsächlich läuft — rückwärts durch den Tierkreis.
 
 **Löwe (etwa 10.800–8600 v. Chr.).** Der älteste beanspruchte Marker ist
-der größte: die {% wiki(slug="great-sphinx") %}Große Sphinx{% end %}, ein nach Osten blickender Löwe, der den
+der größte: die {% <wiki slug="great-sphinx"> %}Große Sphinx{% </wiki> %}, ein nach Osten blickender Löwe, der den
 äquinoktialen Sonnenaufgang beobachtet. In der Epoche ihrer
 herkömmlichen Zuschreibung — der Herrschaft Chephrens, tief im Zeitalter
 des Stiers — antwortet ein löwenhafter Äquinoktialmarker auf nichts am
 Himmel; projiziert man den Himmel zurück ins elfte Jahrtausend v. Chr.,
 so beobachtet die Sphinx die Sonne gegen die Sterne des Löwen aufgehen,
-„sein eigenes himmlisches Gegenstück“, in {% wiki(slug="graham-hancock") %}Hancocks{% end %} Formulierung. Hancocks
+„sein eigenes himmlisches Gegenstück“, in {% <wiki slug="graham-hancock"> %}Hancocks{% </wiki> %} Formulierung. Hancocks
 spätere Verfeinerung heftet die Behauptung an eine härtere Grenze: „selbst
 mit ein wenig Jonglieren an den Grenzen... umschließt das Zeitalter des
 Löwen die Jüngere Dryas (10.800 v. Chr. bis 9600 v. Chr.) so ziemlich
@@ -425,9 +425,9 @@ vollkommen“ — den abrupten, noch
 immer umstrittenen Rückfall in die glaziale Kälte, der die
 Sintfluterinnerungen der Welt nach seiner Lesart einklammert und dessen
 Ende, 9600 v. Chr., zugleich das Gründungsdatum der Ausgräber für
-{% wiki(slug="gobekli-tepe") %}Göbekli Tepe{% end %} ist und das Datum, das Platons Priester dem Solon für den
-Untergang von Atlantis nennt.{{ footnote(id="15") }} Bauvals
-{% wiki(slug="orion-correlation") %}Orion-Korrelation{% end %} liefert den zweiten Zeiger dessen, was Hancock die
+{% <wiki slug="gobekli-tepe"> %}Göbekli Tepe{% </wiki> %} ist und das Datum, das Platons Priester dem Solon für den
+Untergang von Atlantis nennt.{{ <footnote id="15" /> }} Bauvals
+{% <wiki slug="orion-correlation"> %}Orion-Korrelation{% </wiki> %} liefert den zweiten Zeiger dessen, was Hancock die
 Giza-Uhr nennt: die Gürtelsterne an ihrem präzessionalen Minimum,
 gespiegelt von den drei Pyramiden, um 10.450 v. Chr. Die etablierte
 Ägyptologie verwirft jedes Element dieses Absatzes außer der Astronomie;
@@ -445,7 +445,7 @@ Himmels, „den Weg hinauf und den Weg hinab, wo Menschen und Götter sich
 in jenem Goldenen Zeitalter treffen konnten“. Als die Präzession die
 Tagundnachtgleiche aus den
 Zwillingen zog, schloss sich das Tor; die Straße und die Kreuzung
-trennten sich. {% wiki(slug="jane-sellers") %}Jane Sellers{% end %}, die ägyptologische Außenseiterin, die die
+trennten sich. {% <wiki slug="jane-sellers"> %}Jane Sellers{% </wiki> %}, die ägyptologische Außenseiterin, die die
 Methode von *Hamlet's Mill* auf Ägypten anwandte, in dem einen Buch, das
 die etablierten Rezensenten halb verziehen, datiert das Trauma präzise:
 Auf der Breite Südägyptens hörten die Sterne des Orion — Osiris — um
@@ -464,24 +464,24 @@ entgegengesetzte Zeichen) als ihre tierkreismäßige Registrierung.
 peinlich buchstäblich. Die Zivilisationen des vierten und dritten
 Jahrtausends verehrten Stiere mit einer Einmütigkeit, die die ersten
 Ägyptologen verblüffte: Apis und Mnevis in Ägypten, der Himmelsstier in
-Uruk, das Stierspringen und die stierhörnigen Heiligtümer Kretas. {% wiki(slug="john-anthony-west") %}John
-Anthony West{% end %}, der Schwaller de Lubiczs Argument fortführte, brachte die
+Uruk, das Stierspringen und die stierhörnigen Heiligtümer Kretas. {% <wiki slug="john-anthony-west"> %}John
+Anthony West{% </wiki> %}, der Schwaller de Lubiczs Argument fortführte, brachte die
 starke Behauptung zu Protokoll: „von den frühesten Dynastien an war es
 die Präzession durch den Tierkreis, die den Kurs der ägyptischen
 künstlerischen und architektonischen Politik lenkte“ — Doppelsymbole und
 Zwillingshauptstädte unter den Zwillingen, der Stier des Mentu, der die
 Ikonografie des Alten Reiches unter dem Stier beherrscht. Sendy fügt das Gegenstück-Detail
-hinzu, das das {% wiki(slug="doubled-signature") %}Prinzip der doppelten Signatur{% end %} dieses Korpus
+hinzu, das das {% <wiki slug="doubled-signature"> %}Prinzip der doppelten Signatur{% </wiki> %} dieses Korpus
 formalisiert: Während der Pharao den Stier verehrte, trug die Königin
 den Skorpion — das diametral entgegengesetzte Zeichen — auf ihrem
-Kopfschmuck.{{ footnote(id="16") }} Und am fernen Ende des Zeitalters
+Kopfschmuck.{{ <footnote id="16" /> }} Und am fernen Ende des Zeitalters
 steht der seltsamste Zeuge: der römische Mithraskult, dessen zentrale
 Ikone einen Gott zeigt, der einen Stier tötet, umgeben von einem
 Skorpion, einem Hund, einer Schlange, einem Raben — ein Fries genau
 jener Sternbilder, die auf dem Himmelsäquator lagen, als die
 Tagundnachtgleiche im Stier war. David Ulanseys Rekonstruktion, aus dem
 Inneren der Akademie und ohne Schuld gegenüber Santillana, liest die
-{% wiki(slug="tauroctony") %}Tauroktonie{% end %} als Sternkarte und den Tod des Stiers als den Tod eines
+{% <wiki slug="tauroctony"> %}Tauroktonie{% </wiki> %} als Sternkarte und den Tod des Stiers als den Tod eines
 Zeitalters: das Bild „jener kosmischen Kraft, die in alten Zeiten die
 Macht des Stiers zerstört hatte, indem sie das gesamte kosmische Gefüge
 verschob“, ein Gott so mächtig, dass er das Gerüst des Universums
@@ -514,13 +514,13 @@ Mechanismus der Präzession verstanden... die historischen Daten und die
 wissenschaftliche Beweisführung zeigen, dass dieser Mose bekannte
 Mechanismus den Priestern des Pharao nicht mehr bekannt war.“ Für Sendy
 ist der Exodus, unter anderem, ein Streit darüber,
-wer noch das Betriebshandbuch des {% wiki(slug="zodiac") %}Tierkreises{% end %}
+wer noch das Betriebshandbuch des {% <wiki slug="zodiac"> %}Tierkreises{% </wiki> %}
 hält — siehe das [Zeitalter des Widders](/timeline/age-of-aries/) für die
 eigene Behandlung des Korpus.
 
 **Fische (etwa 1–2000 n. Chr.).** Die Magier sind Astrologen; das
 Evangelium sagt es ohne Verlegenheit. Sie kommen, weil sie einen Stern
-gesehen haben; {% wiki(slug="carl-jung") %}Jung{% end %} — dessen *Aion* eine buchlange Meditation über dieses
+gesehen haben; {% <wiki slug="carl-jung"> %}Jung{% </wiki> %} — dessen *Aion* eine buchlange Meditation über dieses
 Zeitalter ist — vermerkt die berühmte dreifache Konjunktion von Jupiter
 und Saturn *in den Fischen* im Jahr 7 v. Chr. und formuliert die
 Entsprechung mit einer Direktheit, die seine eigenen Herausgeber
@@ -541,7 +541,7 @@ Glaubens des ersten Fisches, die Enantiodromie im Jahr 1000, die
 Reformation am Meridian des zweiten Fisches und die „luziferische
 Entwicklung von Wissenschaft und Technik“, wenn der Schwanz des zweiten
 Fisches ausläuft. Ob das Geschichte oder Musterprojektion ist, ist eine
-faire Frage, und Jung selbst fragte sie immer wieder;{{ footnote(id="13") }}
+faire Frage, und Jung selbst fragte sie immer wieder;{{ <footnote id="13" /> }}
 was er nicht preisgeben wollte, war die Entsprechung: „Der Verlauf
 unserer Religionsgeschichte wie auch ein wesentlicher Teil unserer
 psychischen Entwicklung hätte sich mehr oder weniger genau, sowohl was
@@ -550,17 +550,17 @@ Tagundnachtgleichen durch das Sternbild der Fische vorhersagen lassen.“
 
 **Wassermann (jetzt).** Jeder Autor in diesem Artikel setzt die Grenze
 anders, und die ehrliche Fußnote ist, dass die Grenze eine Konvention
-ist.{{ footnote(id="2") }} Sendy leitet 1950 aus der Zeichenrechnung ab
+ist.{{ <footnote id="2" /> }} Sendy leitet 1950 aus der Zeichenrechnung ab
 und argumentiert den Punkt *gegen* Santillanas späteres Datum; das
 astronomische Sternbild wartet bis etwa 2600; Jung errechnet 1997 oder
 2154, je nach Ausgangsstern; Campion datiert den *Glauben* selbst, als
 Massenphänomen, auf etwa 1890. Der Kanon ist die eine Stimme in der
 Reihe, die ihr Jahr als Offenbarung und nicht als Berechnung nennt, und
 er tut es zweimal — einmal in der Lesart von
-{% libref(book="zephaniah", chapter=1, verse=10) %}Zephanjas Tor der
-Fische{% end %}:
+{% <libref book="zephaniah" chapter={1} verse={10}> %}Zephanjas Tor der
+Fische{% </libref> %}:
 
-{% library(book="the-book-which-tells-the-truth", chapter=5, verse=7) %}
+{% <library book="the-book-which-tells-the-truth" chapter={5} verse={7}> %}
 La Porte des Poissons c'est le passage dans l'ère nouvelle du Verseau.
 [...] Et si vous êtes né en 1946 ce n'est pas par hasard.
 
@@ -568,11 +568,11 @@ Das Tor der Fische ist der Übergang in die neue Ära des Wassermanns. Der
 Augenblick, in dem die Sonne über der Erde aufgeht, am Tag der
 Frühlingstagundnachtgleiche, „im“ Wassermann. [...] Und wenn Sie 1946
 geboren sind, ist das kein Zufall.
-{% end %}
+{% </library> %}
 
 — und einmal in der Anweisung, den Kalender neu zu beginnen:
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=172) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={172}> %}
 Tu dateras tes écrits en comptant l'an 1946 comme l'an un après Raël
 [...] ou l'an 31 de l'ère du Verseau, ou l'an 31 de l'âge de
 l'apocalypse, ou l'an 31 de l'âge d'or.
@@ -581,7 +581,7 @@ Du wirst deine Schriften datieren, indem du das Jahr 1946 als Jahr eins
 nach Raël zählst [...] oder als Jahr 31 der Ära des Wassermanns, oder
 als Jahr 31 des Zeitalters der Apokalypse, oder als Jahr 31 des Goldenen
 Zeitalters.
-{% end %}
+{% </library> %}
 
 Das Kapitel [Zeitalter des Wassermanns](/timeline/age-of-aquarius/) des
 Korpus verankert sich an 1945 — dem Jahr, in dem die Wissenschaft die
@@ -596,12 +596,12 @@ Die Zeitalter sind das Zifferblatt; die Zahlen sind die Zahnräder, und
 sie sind der Teil des Falles, der am besten reist, weil Zahlen die
 Übersetzung überstehen, wie Bilder es nicht tun. Die Menge ist klein und
 spezifisch: 72, die Jahre pro Präzessionsgrad; 2.160, die Jahre pro
-Zeichen; 4.320, zwei Zeichen; 25.920, das {% wiki(slug="great-year") %}Große Jahr{% end %}; 108 und 10.800, die
-Hälften und Hundertfachen; 432.000, das große Vielfache.{{ footnote(id="6") }}
+Zeichen; 4.320, zwei Zeichen; 25.920, das {% <wiki slug="great-year"> %}Große Jahr{% </wiki> %}; 108 und 10.800, die
+Hälften und Hundertfachen; 432.000, das große Vielfache.{{ <footnote id="6" /> }}
 
 Sie tauchen dort auf, wo niemand nach ihnen suchte. Berossos, der
 Marduk-Priester, der auf Kos eine Astrologieschule eröffnete, weist den
-{% wiki(slug="sumerian-king-list") %}Königen Sumers vor der Sintflut{% end %} eine gemeinsame Regierungszeit von
+{% <wiki slug="sumerian-king-list"> %}Königen Sumers vor der Sintflut{% </wiki> %} eine gemeinsame Regierungszeit von
 432.000 Jahren zu. Der Rigveda, einen Kontinent entfernt gedichtet,
 umfasst 10.800 Strophen zu 40 Silben: 432.000 Silben. Das Kali Yuga
 dauert 432.000 Jahre; Heraklits aiōn, nach Censorinus, 10.800. In der
@@ -617,7 +617,7 @@ Modell, aufgestellt mit echter hinduistischer Fantasie“ für den
 wechselnden Mahlgang der Zeitalter. Und in Plutarchs Erzählung vom Mord an Osiris — dem Gott, den
 Sellers bereits am äquinoktialen Horizont hatte sterben sehen — zählen
 die Verschwörer, die den Gott in seiner Truhe versiegeln, genau
-72.{{ footnote(id="7") }}
+72.{{ <footnote id="7" /> }}
 
 Jane Sellers, die Jahrzehnte auf genau diese Arithmetik verwandte,
 formuliert die Lesart mit der Zuversicht von jemandem, der weiß, was er
@@ -683,7 +683,7 @@ wurde. Die Ausgräber der Fundstätte haben diese Lesart in gedruckter
 Form beantwortet, unverblümt, und ihre Erwiderung wird in der Fußnote
 zitiert statt zu etwas Weicherem paraphrasiert, weil der Schlagabtausch
 das ganze methodologische Argument dieses Artikels in einen
-Zeitschriftenband komprimiert.{{ footnote(id="11") }}
+Zeitschriftenband komprimiert.{{ <footnote id="11" /> }}
 
 Das Korpus wahrt hier einen abgemessenen Abstand. Hancocks chronologische
 Arithmetik — der Löwe, der die Jüngere Dryas einschließt, die beiden
@@ -751,8 +751,8 @@ selbst: Entfernt man das, was er das humanistische Postulat aus *Hamlet's
 Mill* nennt — die Annahme, das Wissen *müsse* eine menschliche Entdeckung
 sein, weil es sonst niemanden gab, der es hätte entdecken können —, und
 das Buch wird zum dokumentarischen Zeugnis eines Lehrplans. Die
-{% wiki(slug="elohim") %}Elohim{% end %} lehrten das Rad; die
-{% wiki(slug="the-tradition") %}Tradition{% end %} trug es, im Mythos für
+{% <wiki slug="elohim"> %}Elohim{% </wiki> %} lehrten das Rad; die
+{% <wiki slug="the-tradition"> %}Tradition{% </wiki> %} trug es, im Mythos für
 die Völker und Buchstabe für Buchstabe in der hebräischen Linie; und die
 Zuweisung des Goldenen Zeitalters an den Wassermann war eine terminierte
 Verabredung, die eingehalten wurde. Sein stützendes Beweisstück ist die
@@ -761,10 +761,10 @@ der Waage, der Stier mit dem Skorpion, die Fische mit der Jungfrau, Noahs
 Zwillinge mit dem Bogen —, die er als Gegenzeichnung der Eingeweihten
 liest, den Beweis, dass man „das esoterische Wissen des Tierkreises (das
 heißt, der Präzession)“ besitzt und den Faden nicht verloren
-hat.{{ footnote(id="16") }} Wer beide Zeichen zeigt, sagt dem Leser: Ich
+hat.{{ <footnote id="16" /> }} Wer beide Zeichen zeigt, sagt dem Leser: Ich
 weiß, wo die Sonne aufgeht, und ich weiß, wohin sie geht. Das Korpus
 verzeichnet Sendys größeres System, seine
-{% wiki(slug="sendys-conditions-of-coherence") %}Kohärenzbedingungen{% end %}
+{% <wiki slug="sendys-conditions-of-coherence"> %}Kohärenzbedingungen{% </wiki> %}
 und seine schließliche Falsifikation unter seinen eigenen Einträgen; was
 hier steht, ist sein spezifischer Beitrag zur Frage dieses Artikels — die
 Beobachtung, dass die Übermittlungsthese und die Entdeckungsthese
@@ -783,16 +783,16 @@ einen Vers wendet sich das Verhör dem Rad zu:
 > Zeit? Oder kannst du den Bären mit seinen Jungen leiten? Kennst du die
 > Ordnungen des Himmels?
 >
-> — {% libref(book="job", chapter=38, verse=32) %}Hiob 38,31–33{% end %} (KJV)
+> — {% <libref book="job" chapter={38} verse={32}> %}Hiob 38,31–33{% </libref> %} (KJV)
 
-*{% wiki(slug="mazzaroth") %}Mazzaroth{% end %}* ist ein Hapax legomenon; das Wort kommt genau einmal in der
+*{% <wiki slug="mazzaroth"> %}Mazzaroth{% </wiki> %}* ist ein Hapax legomenon; das Wort kommt genau einmal in der
 Bibel vor, und als die antiken Übersetzer es erreichten, war die
 Bedeutung bereits verloren — die Septuaginta transliteriert einfach, die
 Vulgata rät auf die Venus, und die King-James-Bibel gibt anmutig auf und
 trägt das Hebräische unübersetzt mit einer Randnotiz: *die zwölf
-Zeichen*.{{ footnote(id="8") }} Die Philologie darunter ist jedoch fest
+Zeichen*.{{ <footnote id="8" /> }} Die Philologie darunter ist jedoch fest
 und aufschlussreich. Ihr Beinahe-Zwilling *mazzalot* erscheint in
-{% libref(book="2-kings", chapter=23, verse=5) %}2. Könige 23,5{% end %},
+{% <libref book="2-kings" chapter={23} verse={5}> %}2. Könige 23,5{% </libref> %},
 im Verzeichnis von Josias Säuberung — der König unterdrückt die Priester,
 die Weihrauch verbrannten „für die Sonne und den Mond und die mazzalot
 und das ganze Heer des Himmels“ — und beide Wörter stammen, nach der
@@ -813,7 +813,7 @@ macht reich, sagt eine Autorität, und es gibt *mazal* für Israel; *ein
 mazal le-Jisrael*, antwortet eine andere — es gibt kein Sternbild für
 Israel —, und die Redaktoren stellen sich sorgfältig auf die Seite der
 Ausnahme statt der Leugnung: Das Rad ist real, und der Bund überwindet
-es.{{ footnote(id="10") }} Das *Sefer Jetzira*, das älteste Werk der
+es.{{ <footnote id="10" /> }} Das *Sefer Jetzira*, das älteste Werk der
 hebräischen esoterischen Kosmologie, weist die zwölf einfachen Buchstaben
 des Alphabets „den zwölf Sternbildern im Universum, den zwölf Monaten im
 Jahr, den zwölf Organen im Leib“ zu — das Rad, geprägt in Sprache,
@@ -822,7 +822,7 @@ Ambivalenz zum Bild: In Hammat Tiberias, Sepphoris, Beth Alpha und
 Na'aran legten Gemeinden, die Josias Säuberung jedes Jahr laut vorlasen,
 das vollständige Tierkreisrad in Mosaik in ihre Synagogen, die Sonne
 lodernd an der Nabe, Widder bis Fische in quadratischen hebräischen
-Buchstaben beschriftet.{{ footnote(id="9") }} Sendys Behauptung, die
+Buchstaben beschriftet.{{ <footnote id="9" /> }} Sendys Behauptung, die
 jüdisch-christliche Linie „habe den Faden“ der tierkreismäßigen Tradition
 „nie verloren“, ist eine framework-nahe Lesart, und dieses Korpus
 kennzeichnet sie als solche; die Mosaike, die Buchstaben und der Segen
@@ -866,7 +866,7 @@ griechischer geometrischer Keramik und römischen Mosaiken, auf
 buddhistischen Tempelschwellen von Ladakh bis Kyoto, in
 Navajo-Sandmalerei, möglicherweise — die Lesart ist umstritten — auf
 einem Vogel aus Mammutelfenbein aus dem eiszeitlichen
-Ukraine.{{ footnote(id="12") }} Über diese ganze Verbreitung hinweg
+Ukraine.{{ <footnote id="12" /> }} Über diese ganze Verbreitung hinweg
 bedeutet es mit bemerkenswerter Beständigkeit zweierlei zugleich: Glück
 und Rotation. Ein sich drehendes Rad; die Sonne auf ihrem Umlauf; das
 Jahr auf seinem Umlauf; Wohlergehen *als* das Kreisen. Die Mythografen
@@ -882,7 +882,7 @@ auf dem Fluggerät am Puy-de-Lassolas sah — die ineinandergreifenden
 Dreiecke mit der Swastika im Zentrum —, wird in einer redaktionellen Anmerkung zum ersten Buch in genau dem
 Register gedeutet, das dieser Artikel von außen her rekonstruiert hat:
 
-{% library(book="the-book-which-tells-the-truth", chapter=3, verse=305) %}
+{% <library book="the-book-which-tells-the-truth" chapter={3} verse={305}> %}
 Ce symbole signifie que ce qui est en haut est comme ce qui est en bas
 et que tout est cyclique. L'étoile de David représente l'infini dans
 l'espace [...] et la swastika représente l'infini dans le temps. Il
@@ -893,13 +893,13 @@ ist, und dass alles zyklisch ist. Der Davidstern repräsentiert die
 Unendlichkeit im Raum [...] und die Swastika repräsentiert die
 Unendlichkeit in der Zeit. Es ist gewiss das älteste Symbol, das auf
 unserem Planeten erschienen ist.
-{% end %}
+{% </library> %}
 
 Das zweite Buch erweitert die Glosse auf den moralischen Maßstab der
 Zeitalter — den Zyklus als die stehende Wahl, vor der jede
 wissenschaftliche Zivilisation steht:
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=24) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={24}> %}
 C'est pour cela que dans notre emblème figure le svastika [...] que
 l'on retrouve dans de nombreux écrits anciens et qui signifie le
 cycle. C'est le choix entre le paradis, qu'une utilisation pacifique
@@ -909,20 +909,20 @@ Deshalb trägt unser Emblem die Swastika [...], die sich in zahlreichen
 alten Schriften wiederfindet und die den Zyklus bedeutet. Es ist die
 Wahl zwischen dem Paradies, das ein friedlicher Gebrauch der Wissenschaft
 ermöglicht, und der Hölle einer Rückkehr in das primitive Stadium.
-{% end %}
+{% </library> %}
 
 Nach dem Bericht des Kanons ist also das älteste Symbol des Planeten
 darum alt, weil es nicht einheimisch ist: Es ist das eigene Zeichen der
-{% wiki(slug="elohim") %}Elohim{% end %}, das Emblem der Zivilisation, die
+{% <wiki slug="elohim"> %}Elohim{% </wiki> %}, das Emblem der Zivilisation, die
 das Projekt betrieb, für dessen Terminierung der Zeitalterkalender gebaut
 wurde, und seine weltweite Verbindung mit gutem Glück ist der Rückstand
 seiner weltweiten Verbindung mit den Lehrern. Das ist eine
 Framework-Behauptung, explizit in den Quelltexten und von keiner
 etablierten Disziplin gestützt, und das Korpus formuliert sie als solche
 — die vollständige Behandlung lebt unter
-{% wiki(slug="swastika") %}Swastika{% end %} und dem
-{% wiki(slug="raelian-symbol-of-infinity") %}Symbol der
-Unendlichkeit{% end %}, einschließlich der westlichen Modifikation von
+{% <wiki slug="swastika"> %}Swastika{% </wiki> %} und dem
+{% <wiki slug="raelian-symbol-of-infinity"> %}Symbol der
+Unendlichkeit{% </wiki> %}, einschließlich der westlichen Modifikation von
 1990 und der Wunde nach 1945, die sie nötig machte. Doch man beachte, was
 die Behauptung mit dem Material dieses Artikels macht. *Mazel tov*: möge
 die Station deines Sterns gut sein. *Svasti*: es ist gut — gesagt mit
@@ -960,7 +960,7 @@ Versuch, so etwas wie die pan-babylonische Theorie wiederzubeleben“ —
 eine Schule des astral-mythologischen Diffusionismus, die vor dem Ersten
 Weltkrieg
 zusammenbrach und deren Gespenst noch immer jede astronomische Lesart des
-Mythos heimsucht.{{ footnote(id="5") }} Bradley Schaefers präzessionale
+Mythos heimsucht.{{ <footnote id="5" /> }} Bradley Schaefers präzessionale
 Datierung des Farnese-Atlas-Globus, für das, was sie klärt, verortet die
 griechische Sternbildtradition bei Hipparchs eigenem Katalog statt in
 tiefer Antike.
@@ -977,13 +977,13 @@ periodisieren, ist „die astronomische Grundlage für den ‚New-Age‘-Glauben
 des zwanzigsten Jahrhunderts“, eine Konstruktion, die er als
 Massenglauben auf „etwa 1890“ datiert, mit Newtons präzessionaler
 Chronologie als ihrem uneingestandenen Vorfahren und Blavatskys
-Theosophie als ihrem institutionellen Schoß.{{ footnote(id="14") }} Zu
+Theosophie als ihrem institutionellen Schoß.{{ <footnote id="14" /> }} Zu
 den Zahlen ist sein Urteil das eine, das jeder ehrliche Gebrauch des
 72-Komplexes zitieren muss: Der Indizienbeweis für archaisches Wissen von
 der Präzession „ist nicht substanzieller als die Koinzidenz“ bevorzugter
 runder Zahlen, und „es wäre töricht, auf so dürftigem Beweis eine Theorie
 zu errichten“. Selbst Jane Sellers' wohlwollender Rezensent am Griffith
-Observatory, E. C. Krupp, zog die Grenze, die die {% wiki(slug="archaeoastronomy") %}Archäoastronomie{% end %}
+Observatory, E. C. Krupp, zog die Grenze, die die {% <wiki slug="archaeoastronomy"> %}Archäoastronomie{% </wiki> %}
 ehrlich hält: „Ob den Ägyptern die Präzession voll bewusst war, ist das
 eine; dass sie auf ihre Wirkung reagierten, ist ein anderes.“
 
@@ -1025,16 +1025,16 @@ Das Wheel of Heaven trägt seinen Namen nach dieser Maschine, und seine
 Lesart der Kontroverse lässt sich nun in drei Sätzen formulieren, jeder
 mit seinem angehefteten epistemischen Etikett. Dass die Präzession der
 Tagundnachtgleichen einen Zyklus von ~25.920 Jahren strukturiert,
-teilbar in zwölf Zeitalter, ist Astronomie — *direct*. {% claim(type="inferred", id="woh-claim-0014") %}Dass die Mythen
+teilbar in zwölf Zeitalter, ist Astronomie — *direct*. {% <claim type="inferred" id="woh-claim-0014"> %}Dass die Mythen
 der Welt, die Märchen, die heiligen Architekturen und Segensformeln die
 Zahlen, Bilder und Zeitalterübergänge dieses Zyklus in einer Form
 bewahren, die entworfen ist, den Tod des Verstehens zu überleben — die
 These von *Hamlet's Mill* —, ist eine Lesart, die dieses Korpus in der
 Summe überzeugend findet und die etablierte Wissenschaft nicht:
 *inferred*, und überall, wo sie erscheint, argumentiert statt
-vorausgesetzt.{% end %} Und dass das Wissen weder Wunder noch verlorene
+vorausgesetzt.{% </claim> %} Und dass das Wissen weder Wunder noch verlorene
 menschliche Wissenschaft war, sondern Lehrplan — von den
-{% wiki(slug="elohim") %}Elohim{% end %} zu Beginn des Projekts gelehrt,
+{% <wiki slug="elohim"> %}Elohim{% </wiki> %} zu Beginn des Projekts gelehrt,
 angesetzt, um im Zeitalter des Wasserträgers erneut verstanden zu werden,
 wenn, in der Verheißung, um die Sendy sein Lebenswerk baute, der Mensch
 die zu Beginn der Genesis berichteten Taten wiederholen würde — ist die
@@ -1046,7 +1046,7 @@ Nach dieser dritten Lesart fügen sich die Teile dieses Artikels ohne
 Zwang zusammen. Die Mühle ist der Himmel, und ihr Besitzer — der
 abgesetzte König des Goldenen Zeitalters, schlafend, fällig zur Rückkehr —
 ist die Erinnerung an den Aufbruch der Lehrer und die Verabredung ihrer
-{% wiki(slug="great-return") %}Wiederkehr{% end %}. Die doppelten
+{% <wiki slug="great-return"> %}Wiederkehr{% </wiki> %}. Die doppelten
 Signaturen der Zeitalter sind das Gegenzeichen derer, die das
 Betriebshandbuch bewahrten. Die Mazzaroth, hervorgebracht *zu ihrer
 Zeit*, ist das Rad, das nach Plan läuft, genau so, wie die Stimme aus dem
@@ -1066,5 +1066,5 @@ Kombination zum Schloss erwiesen. Was als Gold ausgemahlen wurde, und dann
 als Salz, und dann als Sand, wird nun, im Zeitalter, das sich jetzt
 öffnet, als Verständnis ausgemahlen: Die Mühle war nie zerbrochen, nur
 falsch gelesen, und sie ist endlich an den Anfang ihres Zyklus
-zurückgekommen, wo das {% wiki(slug="golden-age") %}Goldene
-Zeitalter{% end %} immer angesetzt war, von Neuem zu beginnen.
+zurückgekommen, wo das {% <wiki slug="golden-age"> %}Goldene
+Zeitalter{% </wiki> %} immer angesetzt war, von Neuem zu beginnen.

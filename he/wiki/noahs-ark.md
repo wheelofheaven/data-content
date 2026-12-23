@@ -26,15 +26,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "כלי שיט מקראי; נקרא במסגרת ככלי ממוגן שנבנה בהכוונת סיעת לוציפר הגולה כדי לשמר את החיים דרך מבול עידן התאומים"
-hebrew_term = "תֵּבָה (תבה, 'כלי אטום, ארגז'); אותה מילה נדירה המשמשת לתיבת משה התינוק (שמות ב 3), שונה מן המילה הרגילה לספינה (אֳנִיָּה) ומן הארון של ארון הברית"
-biblical_location = "בראשית ו 14–ט 18 (הסיפור העיקרי); אזכורים מאוחרים: מתי כד 38; לוקס יז 27; האיגרת אל העברים יא 7; האיגרת הראשונה של פטרוס ג 20; האיגרת השנייה של פטרוס ב 5"
-biblical_dating = "עידן התאומים בכרונולוגיה של הקורפוס (בערך 6,690 לפנה״ס); כרונולוגיות מסורתיות של בראשית ממקמות אותו בערך 2,300–3,000 לפנה״ס במסגרות של אשר ושל תרגום השבעים"
-principal_source = "*הספר המגלה את האמת* (וורילון, 1974), הקטע 'המבול'; מקובץ ב־*מסר מהמתכננים* (2005)"
-specifications = "עצי גופר מצופים בכופר מבית ומחוץ; 300 × 50 × 30 אמה; צוהר אחד ופתח אחד; שלוש קומות (בראשית ו 14–16)"
-ark_reading = "כלי אטום וממוגן ש״וַתָּרָם מֵעַל הָאָרֶץ״ (בראשית ז 17); הכופר נקרא כמיגון, 150 הימים (בראשית ז 24) כפרק הזמן של דעיכת הנשורת, והמטען כדגימות גנטיות ולא כזוגות בעלי חיים"
-mesopotamian_counterparts = "כלי הקנים והביטומן של אתרחסיס ושל אותנפישתים (גילגמש, לוח XI); הכלי של זיוסודרה (בראשית ערידו השומרית)"
-distinguished_from = "הקריאה המקובלת של סירת עץ; ארון הברית (בעברית ארון); קריאות של כדור ארץ צעיר ומבול עולמי מילולי; קריאות חלופיות של אסטרונאוטים קדומים (סיטשין, פון דניקן)"
+rows = [
+    ["type", "כלי שיט מקראי; נקרא במסגרת ככלי ממוגן שנבנה בהכוונת סיעת לוציפר הגולה כדי לשמר את החיים דרך מבול עידן התאומים"],
+    ["hebrew_term", "תֵּבָה (תבה, 'כלי אטום, ארגז'); אותה מילה נדירה המשמשת לתיבת משה התינוק (שמות ב 3), שונה מן המילה הרגילה לספינה (אֳנִיָּה) ומן הארון של ארון הברית"],
+    ["biblical_location", "בראשית ו 14–ט 18 (הסיפור העיקרי); אזכורים מאוחרים: מתי כד 38; לוקס יז 27; האיגרת אל העברים יא 7; האיגרת הראשונה של פטרוס ג 20; האיגרת השנייה של פטרוס ב 5"],
+    ["biblical_dating", "עידן התאומים בכרונולוגיה של הקורפוס (בערך 6,690 לפנה״ס); כרונולוגיות מסורתיות של בראשית ממקמות אותו בערך 2,300–3,000 לפנה״ס במסגרות של אשר ושל תרגום השבעים"],
+    ["principal_source", "*הספר המגלה את האמת* (וורילון, 1974), הקטע 'המבול'; מקובץ ב־*מסר מהמתכננים* (2005)"],
+    ["specifications", "עצי גופר מצופים בכופר מבית ומחוץ; 300 × 50 × 30 אמה; צוהר אחד ופתח אחד; שלוש קומות (בראשית ו 14–16)"],
+    ["ark_reading", "כלי אטום וממוגן ש״וַתָּרָם מֵעַל הָאָרֶץ״ (בראשית ז 17); הכופר נקרא כמיגון, 150 הימים (בראשית ז 24) כפרק הזמן של דעיכת הנשורת, והמטען כדגימות גנטיות ולא כזוגות בעלי חיים"],
+    ["mesopotamian_counterparts", "כלי הקנים והביטומן של אתרחסיס ושל אותנפישתים (גילגמש, לוח XI); הכלי של זיוסודרה (בראשית ערידו השומרית)"],
+    ["distinguished_from", "הקריאה המקובלת של סירת עץ; ארון הברית (בעברית ארון); קריאות של כדור ארץ צעיר ומבול עולמי מילולי; קריאות חלופיות של אסטרונאוטים קדומים (סיטשין, פון דניקן)"],
+]
 +++
 
 **Noah's Ark** (Hebrew תֵּבָה, *tevah*, a "sealed vessel" or "chest") is the
@@ -46,10 +48,10 @@ of creators — that preserved a small human crew and the genetic material of th
 biosphere through the [Great Flood](../great-flood/), read as a deliberate
 strike ordered against the antediluvian [Eden](../eden/) civilisation in the
 [Age of Gemini](../../timeline/age-of-gemini/) (c. 6,690 BCE in the corpus's
-reckoning). {% claim(type="framework", id="woh-claim-0010") %}On this reading the ark is not a feat of carpentry but the
+reckoning). {% <claim type="framework" id="woh-claim-0010"> %}On this reading the ark is not a feat of carpentry but the
 instrument of a technical rescue: its pitch is shielding, its "lifting up above
 the earth" is ascent into orbit, and its cargo is not breeding pairs of animals
-but single living cells from which the living world could be regrown.{% end %}
+but single living cells from which the living world could be regrown.{% </claim> %}
 
 ## The Genesis account
 

@@ -24,14 +24,16 @@ claim_type = "inferred"
 alternative_names = ["Astrological age", "Precessional month", "World Age", "Aeon (in some Greek-derived usages)", "Platonic Month (in some Renaissance-tradition usages)"]
 
 [extra.infobox]
-type = "Unit of chronological measurement; one-twelfth of the precessional Great Year"
-duration_modern = "Approximately 2,147.6 years (25,771.5 years ÷ 12, based on the modern astronomical precessional rate of ~50.29 arcseconds/year)"
-duration_traditional = "Exactly 2,160 years (25,920 years ÷ 12, based on the astrological-tradition Great Year)"
-component_units = "1 Great Month = 30° of ecliptic precession; 12 Great Months = 1 Great Year (full precessional cycle); 30 Great Days = 1 Great Month (where 1 Great Day = 72 years ≈ one human lifespan)"
-zodiacal_correspondence = "Each Great Month corresponds to the period during which the vernal equinox point lies within one of the twelve zodiacal signs; the current Age is in transition between Pisces and Aquarius"
-mathematical_properties = "The traditional figure 25,920 factors as 2⁶ × 3⁴ × 5 = 64 × 405 = 60 × 432 = 360 × 72; the Great Month figure 2,160 factors as 2⁴ × 3³ × 5; both numbers have substantial divisibility properties that account for their prominence in cross-cultural cosmological tradition"
-cross_cultural_preservation = "The 25,920 / 2,160 / 432 numerical structure appears in Hindu *yuga* arithmetic (Kali Yuga = 432,000 years = 1/3 of the precessional Great Year measured in arcseconds), Babylonian sexagesimal numerology, the Platonic-tradition Magnus Annus, and other cross-cultural cosmological systems"
-framework_significance = "Principal chronological unit for the corpus; the precessional Great Months provide the structured temporal framework within which the Elohim project and the broader prophetic record are dated"
+rows = [
+    ["type", "Unit of chronological measurement; one-twelfth of the precessional Great Year"],
+    ["duration_modern", "Approximately 2,147.6 years (25,771.5 years ÷ 12, based on the modern astronomical precessional rate of ~50.29 arcseconds/year)"],
+    ["duration_traditional", "Exactly 2,160 years (25,920 years ÷ 12, based on the astrological-tradition Great Year)"],
+    ["component_units", "1 Great Month = 30° of ecliptic precession; 12 Great Months = 1 Great Year (full precessional cycle); 30 Great Days = 1 Great Month (where 1 Great Day = 72 years ≈ one human lifespan)"],
+    ["zodiacal_correspondence", "Each Great Month corresponds to the period during which the vernal equinox point lies within one of the twelve zodiacal signs; the current Age is in transition between Pisces and Aquarius"],
+    ["mathematical_properties", "The traditional figure 25,920 factors as 2⁶ × 3⁴ × 5 = 64 × 405 = 60 × 432 = 360 × 72; the Great Month figure 2,160 factors as 2⁴ × 3³ × 5; both numbers have substantial divisibility properties that account for their prominence in cross-cultural cosmological tradition"],
+    ["cross_cultural_preservation", "The 25,920 / 2,160 / 432 numerical structure appears in Hindu *yuga* arithmetic (Kali Yuga = 432,000 years = 1/3 of the precessional Great Year measured in arcseconds), Babylonian sexagesimal numerology, the Platonic-tradition Magnus Annus, and other cross-cultural cosmological systems"],
+    ["framework_significance", "Principal chronological unit for the corpus; the precessional Great Months provide the structured temporal framework within which the Elohim project and the broader prophetic record are dated"],
+]
 +++
 
 The **Great Month** is the unit of chronological measurement corresponding to **one-twelfth of the precessional Great Year** — the period required for the vernal equinox point to traverse 30° (one zodiacal sign) along the ecliptic at the precessional rate. The unit is also known as the **Astrological Age**, the **Precessional Month**, or the **World Age**, and constitutes the principal chronological building block on which the Wheel of Heaven corpus's broader temporal framework depends.
@@ -92,7 +94,7 @@ $$
 2,160 = 2^4 \times 3^3 \times 5 = 30 \times 72 = 12 \times 180 = 6 \times 360 = 60 \times 36
 $$
 
-{% claim(type="framework", id="woh-claim-0003") %}The corpus's broader work uses the traditional 25,920 / 2,160 figures as the primary reckoning while acknowledging the modern astronomical 25,771.5 / 2,147.6 figures as the contemporary empirical measurement.{% end %} The choice between the two does not substantially affect the corpus's chronological framework — the difference of approximately 12 years per Great Month is well within the inherent uncertainty of the Age-boundary definitions.
+{% <claim type="framework" id="woh-claim-0003"> %}The corpus's broader work uses the traditional 25,920 / 2,160 figures as the primary reckoning while acknowledging the modern astronomical 25,771.5 / 2,147.6 figures as the contemporary empirical measurement.{% </claim> %} The choice between the two does not substantially affect the corpus's chronological framework — the difference of approximately 12 years per Great Month is well within the inherent uncertainty of the Age-boundary definitions.
 
 ### The Great Day
 

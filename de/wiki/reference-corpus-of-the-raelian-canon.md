@@ -124,11 +124,11 @@ Dieser Artikel katalogisiert *das, was der Kanon selbst namentlich nennt und ein
 
 1. **Direkter Verweis.** Ein Text, eine Persönlichkeit oder Tradition, die der Kanon ausdrücklich nennt, aus der er zitiert oder der er nummerierte Kapitel- und Versangaben zuordnet.
 2. **Indirekter Verweis.** Ein Text, eine Persönlichkeit, Tradition, Sprache oder ein Motiv, das der Kanon ohne förmliches Zitat einbezieht — durch Paraphrase, etymologische Lesart, Namensnennung in Listen oder Anspielung auf charakteristische Inhalte.
-3. **Vom Leser eingebrachter Kontext.** Material, das ein Leser oder Kommentator von außen an den Kanon herantragen mag (Sendy, Sitchin, Biglino, prä-astronautische Literatur im Allgemeinen). Diese dritte Kategorie liegt **außerhalb des Geltungsbereichs** dieses Artikels{{ footnote(id="6") }}. Sie ist andernorts in der Quellentaxonomie des Projekts katalogisiert.
+3. **Vom Leser eingebrachter Kontext.** Material, das ein Leser oder Kommentator von außen an den Kanon herantragen mag (Sendy, Sitchin, Biglino, prä-astronautische Literatur im Allgemeinen). Diese dritte Kategorie liegt **außerhalb des Geltungsbereichs** dieses Artikels{{ <footnote id="6" /> }}. Sie ist andernorts in der Quellentaxonomie des Projekts katalogisiert.
 
 Die Trennlinie zwischen (1) und (2) ist nicht immer scharf. Wo der Kanon eine Tradition nennt, aber keinen bestimmten Text zitiert — etwa „die griechische Mythologie“ oder „die Mormonen“ — steht der Eintrag in der sekundären Ebene. Wo der Kanon wortgetreu zitiert oder eine Kapitel- und Versangabe liefert, steht er in der primären Ebene.
 
-Die Textgrundlage dieses Katalogs ist die englischsprachige Gesamtausgabe von 2005, *Intelligent Design — Message From the Designers*{{ cite(id="intelligent-design-message-from-the-designers", text="[1]", title="Die englische Gesamtausgabe von 2005, die alle drei kanonischen Bücher vereint") }}{{ footnote(id="1") }}, die alle drei kanonischen Bücher vereint. Wo die ursprünglichen französischen Ausgaben in ihrer Behandlung biblischer Zitate von der englischen Übersetzung abweichen, vermerkt der Kanon selbst die Divergenz: Die französischen Bände stützen sich überwiegend auf die Bibelübersetzung von **Édouard Dhorme**{{ cite(id="dhorme-bible", text="[2]", title="Dhorme (1956–1959); die französische Bibelübersetzung, die Raël zu Rate zog") }}{{ footnote(id="2") }}, während die englische Gesamtausgabe für die meisten Zitate die **Restored Name King James Version** (RNKJV){{ cite(id="rnkjv", text="[3]", title="Restored Name King James Version; stellt Elohim und Jahwe im Text wieder her") }} verwendet, mit gelegentlichem Rückgriff auf die **New King James Version**, die **American Standard Version**, die **Webster Bible**, die **Hebrew Names Version** und die **Darby Translation**. Diese editorischen Entscheidungen sind selbst direkte Verweise auf bestimmte Texttraditionen und werden unten katalogisiert.
+Die Textgrundlage dieses Katalogs ist die englischsprachige Gesamtausgabe von 2005, *Intelligent Design — Message From the Designers*{{ <cite id="intelligent-design-message-from-the-designers" text="[1]" title="Die englische Gesamtausgabe von 2005, die alle drei kanonischen Bücher vereint" /> }}{{ <footnote id="1" /> }}, die alle drei kanonischen Bücher vereint. Wo die ursprünglichen französischen Ausgaben in ihrer Behandlung biblischer Zitate von der englischen Übersetzung abweichen, vermerkt der Kanon selbst die Divergenz: Die französischen Bände stützen sich überwiegend auf die Bibelübersetzung von **Édouard Dhorme**{{ <cite id="dhorme-bible" text="[2]" title="Dhorme (1956–1959); die französische Bibelübersetzung, die Raël zu Rate zog" /> }}{{ <footnote id="2" /> }}, während die englische Gesamtausgabe für die meisten Zitate die **Restored Name King James Version** (RNKJV){{ <cite id="rnkjv" text="[3]" title="Restored Name King James Version; stellt Elohim und Jahwe im Text wieder her" /> }} verwendet, mit gelegentlichem Rückgriff auf die **New King James Version**, die **American Standard Version**, die **Webster Bible**, die **Hebrew Names Version** und die **Darby Translation**. Diese editorischen Entscheidungen sind selbst direkte Verweise auf bestimmte Texttraditionen und werden unten katalogisiert.
 
 ---
 
@@ -140,26 +140,26 @@ Dies sind Texte, Persönlichkeiten und Traditionen, die der Kanon ausdrücklich 
 
 Der größte und am präzisesten zitierte Referenzbestand des Kanons ist die Hebräische Bibel. Die Bücher, die er zitiert, mit den zitierten Kapiteln; jedes verweist auf die eigene Übersetzung des Korpus aus dem Hebräischen, die jedes zitierte Kapitel abdeckt:
 
-- **Genesis** — Kapitel 1–11, 19, 22, 28, 35. Der Anfang von *Die Wahrheit* ist eine Kapitel-für-Kapitel-Neulektüre der Urgeschichte (Schöpfung, Garten, Sintflut, Turm zu Babel, Sodom und Gomorra, Bindung Isaaks, Jakobsleiter). {% libref(book="genesis-woh") %}Übersetzung{% end %} (das ganze Buch).
-- **Exodus** — Kapitel 3, 13, 14, 16, 17, 19, 20, 24, 25, 33 (brennender Dornbusch, Wolken- und Feuersäule, Teilung des Meeres, Manna, Sinai, die Ältesten, die die Elohim sehen, die Lade, „kein Mensch wird mich sehen und leben“). {% libref(book="exodus-woh") %}Übersetzung{% end %}.
-- **Levitikus** — Kapitel 17 und 25 (das Blut als Leben; das Jubeljahr). {% libref(book="leviticus-woh") %}Übersetzung{% end %}.
-- **Numeri** — Kapitel 11, 18, 21, 33 (das Manna, die Anteile der Priester, die eherne Schlange, die Stationen der Wüstenwanderung). {% libref(book="numbers-woh") %}Übersetzung{% end %}.
-- **Deuteronomium** — Kapitel 4 (die Stimme aus dem Feuer am Horeb). {% libref(book="deuteronomy-woh") %}Übersetzung{% end %}.
-- **Josua** — Kapitel 3, 5, 6, 10 (der Durchzug durch den Jordan, der Anführer des Heeres JHWHs, der Fall Jerichos, gelesen als Episode einer Schallwaffe, die stillstehende Sonne). {% libref(book="joshua-woh") %}Übersetzung{% end %}.
-- **Richter** — Kapitel 6, 7, 13 (Gideon; die Geburt Simsons, dessen Kraft der Kanon telepathisch liest). {% libref(book="judges-woh") %}Übersetzung{% end %}.
-- **1 Samuel** — Kapitel 3, 5, 6, 17 (die Berufung Samuels, die Lade bei den Philistern, David und Goliat). {% libref(book="1-samuel-woh") %}Übersetzung{% end %}.
-- **2 Samuel** — Kapitel 6 (Usa und die Lade). {% libref(book="2-samuel-woh") %}Übersetzung{% end %}.
-- **1 Könige / 2 Könige** — 1 Könige 1, 2, 6, 8, 13, 17, 18, 19, 22 und 2 Könige 1, 2, 4, 17; Elias Feuerwagen und Aufstieg (2 Könige 2) werden als Aufstieg in einem Raumschiff gelesen. {% libref(book="1-kings-woh") %}1 Könige{% end %} und {% libref(book="2-kings-woh") %}2 Könige{% end %}.
-- **Hiob** — Kapitel 1, 2, 37, mit einer eigenen Fußnote, die eine Divergenz zwischen der französischen Dhorme-Übersetzung und der englischen RNKJV bei 37,18 hervorhebt. {% libref(book="job-woh") %}Übersetzung{% end %}.
-- **Psalmen** — Psalmen 8, 19, 33, 139, 147. {% libref(book="psalms-woh") %}Übersetzung{% end %}.
-- **Sprichwörter** — Kapitel 8 und 10. {% libref(book="proverbs-woh") %}Übersetzung{% end %}.
-- **Kohelet** — Kapitel 3. {% libref(book="ecclesiastes-woh") %}Übersetzung{% end %}.
-- **Jesaja** — Kapitel 6, 13–15, 24–27, 29, 32, 40, 42–45, 48, 53, 54, 65. {% libref(book="isaiah-woh") %}Übersetzung{% end %}.
-- **Jeremia** — Kapitel 10. {% libref(book="jeremiah-woh") %}Übersetzung{% end %}.
-- **Ezechiel** — Kapitel 1, 2, 3, 8, 10, 11, 37, 40, 42–44. Kapitel 1 wird als vollständige Schauplatzbeschreibung einer Landung der Elohim behandelt; Kapitel 37 (das Tal der Totengebeine) wird in *Außerirdische brachten mich auf ihren Planeten* als Beschreibung der biologischen Schöpfungsmaschine interpretiert. {% libref(book="ezekiel-woh") %}Übersetzung{% end %}.
-- **Daniel** — im apokalyptischen Kontext erwähnt (Kapitel 3, 6, 10, 12). {% libref(book="daniel-woh") %}Übersetzung{% end %} (das ganze Buch).
-- **Amos** 4, **Jona** 2, **Micha** 5, **Zefanja** 1, **Sacharja** 4, 5, 9 — {% libref(book="amos-woh") %}Amos{% end %}, {% libref(book="jonah-woh") %}Jona{% end %}, {% libref(book="micah-woh") %}Micha{% end %}, {% libref(book="zephaniah-woh") %}Zefanja{% end %} und {% libref(book="zechariah-woh") %}Sacharja{% end %}.
-- **Weisheit Salomos** und **Tobit** (deuterokanonisch) — Weisheit 6 und 13, Tobit 12. {% libref(book="wisdom-of-solomon-woh") %}Weisheit Salomos{% end %} und {% libref(book="tobit-woh") %}Tobit{% end %}, übersetzt aus dem Griechischen der Septuaginta.
+- **Genesis** — Kapitel 1–11, 19, 22, 28, 35. Der Anfang von *Die Wahrheit* ist eine Kapitel-für-Kapitel-Neulektüre der Urgeschichte (Schöpfung, Garten, Sintflut, Turm zu Babel, Sodom und Gomorra, Bindung Isaaks, Jakobsleiter). {% <libref book="genesis-woh"> %}Übersetzung{% </libref> %} (das ganze Buch).
+- **Exodus** — Kapitel 3, 13, 14, 16, 17, 19, 20, 24, 25, 33 (brennender Dornbusch, Wolken- und Feuersäule, Teilung des Meeres, Manna, Sinai, die Ältesten, die die Elohim sehen, die Lade, „kein Mensch wird mich sehen und leben“). {% <libref book="exodus-woh"> %}Übersetzung{% </libref> %}.
+- **Levitikus** — Kapitel 17 und 25 (das Blut als Leben; das Jubeljahr). {% <libref book="leviticus-woh"> %}Übersetzung{% </libref> %}.
+- **Numeri** — Kapitel 11, 18, 21, 33 (das Manna, die Anteile der Priester, die eherne Schlange, die Stationen der Wüstenwanderung). {% <libref book="numbers-woh"> %}Übersetzung{% </libref> %}.
+- **Deuteronomium** — Kapitel 4 (die Stimme aus dem Feuer am Horeb). {% <libref book="deuteronomy-woh"> %}Übersetzung{% </libref> %}.
+- **Josua** — Kapitel 3, 5, 6, 10 (der Durchzug durch den Jordan, der Anführer des Heeres JHWHs, der Fall Jerichos, gelesen als Episode einer Schallwaffe, die stillstehende Sonne). {% <libref book="joshua-woh"> %}Übersetzung{% </libref> %}.
+- **Richter** — Kapitel 6, 7, 13 (Gideon; die Geburt Simsons, dessen Kraft der Kanon telepathisch liest). {% <libref book="judges-woh"> %}Übersetzung{% </libref> %}.
+- **1 Samuel** — Kapitel 3, 5, 6, 17 (die Berufung Samuels, die Lade bei den Philistern, David und Goliat). {% <libref book="1-samuel-woh"> %}Übersetzung{% </libref> %}.
+- **2 Samuel** — Kapitel 6 (Usa und die Lade). {% <libref book="2-samuel-woh"> %}Übersetzung{% </libref> %}.
+- **1 Könige / 2 Könige** — 1 Könige 1, 2, 6, 8, 13, 17, 18, 19, 22 und 2 Könige 1, 2, 4, 17; Elias Feuerwagen und Aufstieg (2 Könige 2) werden als Aufstieg in einem Raumschiff gelesen. {% <libref book="1-kings-woh"> %}1 Könige{% </libref> %} und {% <libref book="2-kings-woh"> %}2 Könige{% </libref> %}.
+- **Hiob** — Kapitel 1, 2, 37, mit einer eigenen Fußnote, die eine Divergenz zwischen der französischen Dhorme-Übersetzung und der englischen RNKJV bei 37,18 hervorhebt. {% <libref book="job-woh"> %}Übersetzung{% </libref> %}.
+- **Psalmen** — Psalmen 8, 19, 33, 139, 147. {% <libref book="psalms-woh"> %}Übersetzung{% </libref> %}.
+- **Sprichwörter** — Kapitel 8 und 10. {% <libref book="proverbs-woh"> %}Übersetzung{% </libref> %}.
+- **Kohelet** — Kapitel 3. {% <libref book="ecclesiastes-woh"> %}Übersetzung{% </libref> %}.
+- **Jesaja** — Kapitel 6, 13–15, 24–27, 29, 32, 40, 42–45, 48, 53, 54, 65. {% <libref book="isaiah-woh"> %}Übersetzung{% </libref> %}.
+- **Jeremia** — Kapitel 10. {% <libref book="jeremiah-woh"> %}Übersetzung{% </libref> %}.
+- **Ezechiel** — Kapitel 1, 2, 3, 8, 10, 11, 37, 40, 42–44. Kapitel 1 wird als vollständige Schauplatzbeschreibung einer Landung der Elohim behandelt; Kapitel 37 (das Tal der Totengebeine) wird in *Außerirdische brachten mich auf ihren Planeten* als Beschreibung der biologischen Schöpfungsmaschine interpretiert. {% <libref book="ezekiel-woh"> %}Übersetzung{% </libref> %}.
+- **Daniel** — im apokalyptischen Kontext erwähnt (Kapitel 3, 6, 10, 12). {% <libref book="daniel-woh"> %}Übersetzung{% </libref> %} (das ganze Buch).
+- **Amos** 4, **Jona** 2, **Micha** 5, **Zefanja** 1, **Sacharja** 4, 5, 9 — {% <libref book="amos-woh"> %}Amos{% </libref> %}, {% <libref book="jonah-woh"> %}Jona{% </libref> %}, {% <libref book="micah-woh"> %}Micha{% </libref> %}, {% <libref book="zephaniah-woh"> %}Zefanja{% </libref> %} und {% <libref book="zechariah-woh"> %}Sacharja{% </libref> %}.
+- **Weisheit Salomos** und **Tobit** (deuterokanonisch) — Weisheit 6 und 13, Tobit 12. {% <libref book="wisdom-of-solomon-woh"> %}Weisheit Salomos{% </libref> %} und {% <libref book="tobit-woh"> %}Tobit{% </libref> %}, übersetzt aus dem Griechischen der Septuaginta.
 
 Im Lesemodus verweisen die eigenen Schriftzitate des Kanons (zum Beispiel „(Exodus, III-2)“) auf den zitierten Vers dieser Übersetzungen.
 
@@ -167,12 +167,12 @@ Der Pentateuch und die prophetischen Bücher sind die dichtesten Zitierorte. Das
 
 ### Neues Testament / christliche Schriften
 
-- **Matthäusevangelium** — ausgiebig zitiert in *Die Rolle Christi*. Zitate aus den Kapiteln 1–10, 13, 14, 15, 17, 19, 23, 25, 26, 27, 28. Das Gleichnis vom Sämann (Matthäus 13) erhält eine spezifische Lesart als Beschreibung der Aussaat von Leben auf mehreren Welten. {% libref(book="matthew-woh") %}Übersetzung{% end %}.
-- **Markusevangelium** — zitiert aus Kapitel 16 (Himmelfahrt und die Passage „sie werden Schlangen aufheben“). {% libref(book="mark-woh") %}Übersetzung{% end %}.
-- **Lukasevangelium** — zitiert aus Kapitel 21 (das Gleichnis vom Feigenbaum). {% libref(book="luke-woh") %}Übersetzung{% end %}.
-- **Apostelgeschichte** — zitiert aus den Kapiteln 2 (Pfingsten), 12 (Befreiung des Petrus aus dem Gefängnis), 15, 17. {% libref(book="acts-woh") %}Übersetzung{% end %}.
-- **1 Thessalonicher** — Kapitel 5 („der Tag des Herrn kommt wie ein Dieb in der Nacht“), in *Empfangen wir die Außerirdischen*. {% libref(book="1-thessalonians-woh") %}Übersetzung{% end %}.
-- **Offenbarung / Apokalypse des Johannes** — ausführlich behandelt in *Die neuen Offenbarungen*, das die Kapitel 1, 4–10, 12, 13, 16 und 21 zitiert und sie als ein Diktat liest, das Johannes über etwas erteilt wurde, das als visueller Anzeigeapparat beschrieben wird. {% libref(book="revelation-woh") %}Übersetzung{% end %}.
+- **Matthäusevangelium** — ausgiebig zitiert in *Die Rolle Christi*. Zitate aus den Kapiteln 1–10, 13, 14, 15, 17, 19, 23, 25, 26, 27, 28. Das Gleichnis vom Sämann (Matthäus 13) erhält eine spezifische Lesart als Beschreibung der Aussaat von Leben auf mehreren Welten. {% <libref book="matthew-woh"> %}Übersetzung{% </libref> %}.
+- **Markusevangelium** — zitiert aus Kapitel 16 (Himmelfahrt und die Passage „sie werden Schlangen aufheben“). {% <libref book="mark-woh"> %}Übersetzung{% </libref> %}.
+- **Lukasevangelium** — zitiert aus Kapitel 21 (das Gleichnis vom Feigenbaum). {% <libref book="luke-woh"> %}Übersetzung{% </libref> %}.
+- **Apostelgeschichte** — zitiert aus den Kapiteln 2 (Pfingsten), 12 (Befreiung des Petrus aus dem Gefängnis), 15, 17. {% <libref book="acts-woh"> %}Übersetzung{% </libref> %}.
+- **1 Thessalonicher** — Kapitel 5 („der Tag des Herrn kommt wie ein Dieb in der Nacht“), in *Empfangen wir die Außerirdischen*. {% <libref book="1-thessalonians-woh"> %}Übersetzung{% </libref> %}.
+- **Offenbarung / Apokalypse des Johannes** — ausführlich behandelt in *Die neuen Offenbarungen*, das die Kapitel 1, 4–10, 12, 13, 16 und 21 zitiert und sie als ein Diktat liest, das Johannes über etwas erteilt wurde, das als visueller Anzeigeapparat beschrieben wird. {% <libref book="revelation-woh"> %}Übersetzung{% </libref> %}.
 
 ### Bestimmte Bibelübersetzungen als Bezugspunkte
 
@@ -185,7 +185,7 @@ Der Kanon setzt sich nicht nur mit dem biblischen Text auseinander, sondern auch
 
 ### Weitere namentlich genannte Texte
 
-- **Die Kabbala** — in *Das Ende der Welt*, Kapitel *An der Wurzel aller Religionen*, als „das Buch, das der Wahrheit am nächsten kommt“ genannt. Der Kanon schreibt ihr eine bestimmte kosmologische Passage zur „Höhe des Schöpfers“ und zur Entfernung zwischen Erde und Heimatplanet der Elohim zu, gemessen in *Parasangen*. (Der Verweis auf eine Passage des *Cantica Canticorum* innerhalb der Kabbala deutet hier auf die Tradition des *Schi’ur Qoma* esoterischer Spekulation über den Körper Gottes hin{{ cite(id="shiur-qomah", text="[4]", title="Schi’ur Qoma; die frühe jüdisch-mystische Tradition zum Körper Gottes") }}{{ footnote(id="4") }}.)
+- **Die Kabbala** — in *Das Ende der Welt*, Kapitel *An der Wurzel aller Religionen*, als „das Buch, das der Wahrheit am nächsten kommt“ genannt. Der Kanon schreibt ihr eine bestimmte kosmologische Passage zur „Höhe des Schöpfers“ und zur Entfernung zwischen Erde und Heimatplanet der Elohim zu, gemessen in *Parasangen*. (Der Verweis auf eine Passage des *Cantica Canticorum* innerhalb der Kabbala deutet hier auf die Tradition des *Schi’ur Qoma* esoterischer Spekulation über den Körper Gottes hin{{ <cite id="shiur-qomah" text="[4]" title="Schi’ur Qoma; die frühe jüdisch-mystische Tradition zum Körper Gottes" /> }}{{ <footnote id="4" /> }}.)
 - **Der Koran** — in *Außerirdische brachten mich auf ihren Planeten* mit kapitel- und versgenauer Präzision zitiert. Direkte Zitate umfassen **Sure 21:1–5**, **Sure 54:1** und **Sure 56:15–24**.
 - **Das Buch Henoch** — im Kommentar *Ja... ich bin Raëlianer* als einer der Texte genannt, die der Wahrheit des Kanons näher stehen.
 
@@ -193,11 +193,11 @@ Der Kanon setzt sich nicht nur mit dem biblischen Text auseinander, sondern auch
 
 Der Kanon nennt eine Liste historischer und traditioneller religiöser Persönlichkeiten und identifiziert sie als von den Elohim gesandte Boten („Propheten“). Die wiederkehrende Aufzählung:
 
-- **{% wiki(slug="moses") %}Mose{% end %}**
-- **{% wiki(slug="elijah") %}Elia{% end %}** (in einigen Zitaten als *EliYah* transliteriert)
-- **{% wiki(slug="jesus") %}Jesus{% end %}**
+- **{% <wiki slug="moses"> %}Mose{% </wiki> %}**
+- **{% <wiki slug="elijah"> %}Elia{% </wiki> %}** (in einigen Zitaten als *EliYah* transliteriert)
+- **{% <wiki slug="jesus"> %}Jesus{% </wiki> %}**
 - **Buddha** — in *Außerirdische brachten mich auf ihren Planeten*, Kapitel *Buddhismus*, mit einer kurzen biographischen Skizze versehen.
-- **{% wiki(slug="muhammad") %}Mohammed{% end %}** — in dessen Schriften der Anführer der Elohim „aus Respekt“ *Allah* genannt worden sein soll.
+- **{% <wiki slug="muhammad"> %}Mohammed{% </wiki> %}** — in dessen Schriften der Anführer der Elohim „aus Respekt“ *Allah* genannt worden sein soll.
 - **Joseph Smith** — in *Eine atheistische Religion* zusammen mit den vier Genannten aufgeführt.
 
 Weitere innerhalb biblischer Zitate genannte Persönlichkeiten, die eine für Wheel of Heaven relevante Auslegung erhalten, sind Adam, Eva, Set, Enosch, Henoch, Noah, Lot, Abraham, Isaak, Jakob, Josef, Simson, Ezechiel, Johannes (der Seher von Patmos), Petrus und Josef (Ehemann Marias). Sie sind nicht für sich genommen Quellentraditionen, sondern Figuren, deren biblische Erzählungen der Kanon neu liest.
@@ -229,11 +229,11 @@ Im Kapitel *An der Wurzel aller Religionen* (und im eng verwandten Kommentarteil
 - **Chronik von Akakor** — in derselben Liste, neben dem Popol Vuh, als lateinamerikanisches Zeugnis genannt.
 - **Gilgamesch-Epos**, als „sumerisch-babylonisch“ gekennzeichnet — in derselben Liste genannt.
 
-Die Liste *Ja... ich bin Raëlianer* ist ein Kommentar eines Anhängers und keine Aussage Raëls selbst, erscheint aber innerhalb der kanonischen Gesamtausgabe und artikuliert dieselbe Lesart, die der Kanon in *An der Wurzel aller Religionen* etabliert{{ footnote(id="3") }}.
+Die Liste *Ja... ich bin Raëlianer* ist ein Kommentar eines Anhängers und keine Aussage Raëls selbst, erscheint aber innerhalb der kanonischen Gesamtausgabe und artikuliert dieselbe Lesart, die der Kanon in *An der Wurzel aller Religionen* etabliert{{ <footnote id="3" /> }}.
 
 ### Sprachen, die philologisch einbezogen werden
 
-Der Kanon betreibt anhaltende etymologische Lesungen und behandelt Wortgeschichten als Zeugnisse eigenen Rechts{{ footnote(id="5") }}. Zu den ausdrücklich herangezogenen Sprachen gehören:
+Der Kanon betreibt anhaltende etymologische Lesungen und behandelt Wortgeschichten als Zeugnisse eigenen Rechts{{ <footnote id="5" /> }}. Zu den ausdrücklich herangezogenen Sprachen gehören:
 
 - **Hebräisch** — vor allem der Plural *Elohim*, gelesen als „diejenigen, die vom Himmel kamen“; *Jahwe*; *edenische* Terminologie.
 - **Aramäisch** — die Wurzel von *Messias* / *meschika* wird als „vom Herrn Gesalbter“ gelesen.

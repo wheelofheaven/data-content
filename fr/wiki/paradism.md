@@ -25,22 +25,24 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Socio-economic concept; principal New Commandments program-component articulating post-scarcity post-money society through advanced automation"
-principal_source = "*Les extra-terrestres m'ont emmené sur leur planète* (Vorilhon, 1975), matériau « Accueillir les extra-terrestres », sous-section « Société et gouvernement » ; *Le Message donné par les extra-terrestres* (2005), version consolidée, section « Le paradis sur Terre » ; traitement complémentaire dans le corpus au chapitre de chronologie sur l'ère du Verseau et dans le matériau sur l'Âge d'or"
-core_corpus_articulation = "Société post-pénurie, entièrement automatisée et post-monétaire, à l'image de la planète d'origine des Élohim ; l'automatisation avancée et les systèmes d'IA se substituant au travail manuel humain ; les humains libérés pour l'épanouissement, la création et l'exploration intellectuelle"
-principal_mechanism = "Advanced automation (biological robots, AI systems, robotic infrastructure) performing all menial labor; abundance-distribution replacing scarcity-allocation; post-money society eliminating monetary exchange"
-post_capitalism_post_communism_framing = "Le paradisme comme troisième voie ; capitalisme rejeté (asservit à l'argent, profite à une minorité) ; communisme rejeté (place l'égalité au-dessus de la liberté) ; le paradisme préserve la liberté et la différenciation tout en éliminant la rareté matérielle"
-transitional_vs_realized = "Le paradisme de transition préserve une rétribution différenciée pour une contribution différenciée ; le paradisme pleinement réalisé (avenir entièrement automatisé) supprime complètement l'argent"
-new_commandments_integration = "Principale composante du programme de l'Ère du Verseau, intégrée à la Géniocratie, à l'Humanitarisme, au Cyberparadisme, au Gouvernement mondial, à la Démilitarisation, à la science comme religion, à la culture de la télépathie et aux éclaircissements métaphysiques"
-organizational_engagement = "Paradism organization (paradism.org) operates as spin-off political-organizational engagement parallel to Movement for Worldwide Geniocracy"
-contemporary_parallels = "Économie de la post-rareté (Frase, Reich) ; Fully Automated Luxury Communism (Bastani) ; revenu universel de base ; transhumanisme (Bostrom, Kurzweil) ; discours sur la singularité technologique ; tradition socialiste utopique (Morris, Bellamy) ; la société sans argent de la Fédération de Star Trek"
-status_in_framework = "Principal Aquarian-age program-component; operational form of Golden Age post-scarcity content; substantive third-way alternative to twentieth-century dominant economic systems"
+rows = [
+    ["type", "Socio-economic concept; principal New Commandments program-component articulating post-scarcity post-money society through advanced automation"],
+    ["principal_source", "*Les extra-terrestres m'ont emmené sur leur planète* (Vorilhon, 1975), matériau « Accueillir les extra-terrestres », sous-section « Société et gouvernement » ; *Le Message donné par les extra-terrestres* (2005), version consolidée, section « Le paradis sur Terre » ; traitement complémentaire dans le corpus au chapitre de chronologie sur l'ère du Verseau et dans le matériau sur l'Âge d'or"],
+    ["core_corpus_articulation", "Société post-pénurie, entièrement automatisée et post-monétaire, à l'image de la planète d'origine des Élohim ; l'automatisation avancée et les systèmes d'IA se substituant au travail manuel humain ; les humains libérés pour l'épanouissement, la création et l'exploration intellectuelle"],
+    ["principal_mechanism", "Advanced automation (biological robots, AI systems, robotic infrastructure) performing all menial labor; abundance-distribution replacing scarcity-allocation; post-money society eliminating monetary exchange"],
+    ["post_capitalism_post_communism_framing", "Le paradisme comme troisième voie ; capitalisme rejeté (asservit à l'argent, profite à une minorité) ; communisme rejeté (place l'égalité au-dessus de la liberté) ; le paradisme préserve la liberté et la différenciation tout en éliminant la rareté matérielle"],
+    ["transitional_vs_realized", "Le paradisme de transition préserve une rétribution différenciée pour une contribution différenciée ; le paradisme pleinement réalisé (avenir entièrement automatisé) supprime complètement l'argent"],
+    ["new_commandments_integration", "Principale composante du programme de l'Ère du Verseau, intégrée à la Géniocratie, à l'Humanitarisme, au Cyberparadisme, au Gouvernement mondial, à la Démilitarisation, à la science comme religion, à la culture de la télépathie et aux éclaircissements métaphysiques"],
+    ["organizational_engagement", "Paradism organization (paradism.org) operates as spin-off political-organizational engagement parallel to Movement for Worldwide Geniocracy"],
+    ["contemporary_parallels", "Économie de la post-rareté (Frase, Reich) ; Fully Automated Luxury Communism (Bastani) ; revenu universel de base ; transhumanisme (Bostrom, Kurzweil) ; discours sur la singularité technologique ; tradition socialiste utopique (Morris, Bellamy) ; la société sans argent de la Fédération de Star Trek"],
+    ["status_in_framework", "Principal Aquarian-age program-component; operational form of Golden Age post-scarcity content; substantive third-way alternative to twentieth-century dominant economic systems"],
+]
 +++
 
-{% claim(type="framework", id="woh-claim-0033") %}**Paradism** is the Raëlian doctrine of a post-scarcity, fully automated, moneyless
+{% <claim type="framework" id="woh-claim-0033"> %}**Paradism** is the Raëlian doctrine of a post-scarcity, fully automated, moneyless
 society — a civilisation in which machines perform all necessary work, material
 scarcity is abolished, and people are freed from wage-labour to think, create, and
-fulfil themselves.{% end %} In the Wheel of Heaven framework it is read as the socio-economic
+fulfil themselves.{% </claim> %} In the Wheel of Heaven framework it is read as the socio-economic
 shape of the [Golden Age](../golden-age/): the form Aquarian-age society takes once
 automation is carried through to its conclusion, modelled on the world of the
 [Elohim](../elohim/), whose home planet the canon describes as already organised

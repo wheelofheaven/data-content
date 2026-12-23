@@ -26,19 +26,21 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Аравийский пророк, основатель религиозной общины, ставшей исламом"
-arabic = "<span class=\"arabic\">مُحَمَّد ٱبْن عَبْد ٱللَّٰه</span> *Muḥammad ibn ʿAbd Allāh*"
-name_meaning = "*Мухаммад* — «Восхваляемый» или «Тот, кого восхваляют», от арабского корня *ḥ-m-d* «восхвалять»"
-birth = "ок. 570 г. н. э. в Мекке (традиционный «Год слона»)"
-death = "8 июня 632 г. н. э. (12 раби аль-авваля 11 г. х.) в Медине, в возрасте около 62 лет"
-lineage = "Род Бану Хашим из племени курайш; отец — Абдуллах ибн Абд аль-Мутталиб (умер до рождения Мухаммада); мать — Амина бинт Вахб (умерла ок. 576 г. н. э.); воспитывался дедом по отцу Абд аль-Мутталибом примерно до 578 года, затем дядей по отцу Абу Талибом"
-first_revelation = "ок. 610 г. н. э. в пещере Хира (Ghār Ḥirāʾ) на горе Джабаль ан-Нур близ Мекки, в возрасте около 40 лет; сура «аль-Алак» (Коран 96:1–5), начинающаяся повелением *Икра* («Читай»), переданным ангелом Джибрилом (Гавриилом)"
-hijra = "622 г. н. э. — переселение из Мекки в Ясриб (впоследствии Медину), положившее начало исламскому летоисчислению (1 г. х. = год, начинающийся с хиджры)"
-key_meccan_episodes = "Первое откровение в Хире; Хадиджа — первая уверовавшая; ранние гонения на последователей; Исра и Мирадж (ночное путешествие и вознесение); Год скорби (619 г. н. э. — смерть Хадиджи и Абу Талиба)"
-key_medinan_episodes = "Мединская конституция; битва при Бадре (624); битва при Ухуде (625); Битва у рва (627); Худайбийский договор (628); взятие Мекки (630); Прощальное паломничество (632)"
-revelation_text = "Коран (<span class=\"arabic\">القرآن</span> *аль-Кур’ан*), 114 сур, передававшихся на протяжении 22 лет (ок. 610–632 гг. н. э.); текстуально канонизирован при третьем халифе Усмане ибн Аффане ок. 650 г. н. э."
-hadith_tradition = "Переданные изречения, поступки и молчаливые одобрения Мухаммада, передававшиеся через цепочки передатчиков (*иснад*) и собранные в канонические своды в IX веке н. э. — *Сахих аль-Бухари*, *Сахих Муслим* и четыре сборника Сунан в суннитской традиции; *аль-Кафи* и другие сборники в шиитской традиции"
-framework_significance = "Один из посланников, которых канон называет за столом Яхве (ETTMTTP-2:64), среди примерно сорока представителей, для которых он не даёт ни списка, ни порядка; откровение в пещере Хира сохраняет операционное содержание о контакте с Элохим в поздней Эпохе Рыб; Исра и Мирадж сохраняют операционное содержание о восхищении на летательном аппарате, сопоставимом с восхищениями Еноха и Илии"
+rows = [
+    ["type", "Аравийский пророк, основатель религиозной общины, ставшей исламом"],
+    ["arabic", "<span class=\"arabic\">مُحَمَّد ٱبْن عَبْد ٱللَّٰه</span> *Muḥammad ibn ʿAbd Allāh*"],
+    ["name_meaning", "*Мухаммад* — «Восхваляемый» или «Тот, кого восхваляют», от арабского корня *ḥ-m-d* «восхвалять»"],
+    ["birth", "ок. 570 г. н. э. в Мекке (традиционный «Год слона»)"],
+    ["death", "8 июня 632 г. н. э. (12 раби аль-авваля 11 г. х.) в Медине, в возрасте около 62 лет"],
+    ["lineage", "Род Бану Хашим из племени курайш; отец — Абдуллах ибн Абд аль-Мутталиб (умер до рождения Мухаммада); мать — Амина бинт Вахб (умерла ок. 576 г. н. э.); воспитывался дедом по отцу Абд аль-Мутталибом примерно до 578 года, затем дядей по отцу Абу Талибом"],
+    ["first_revelation", "ок. 610 г. н. э. в пещере Хира (Ghār Ḥirāʾ) на горе Джабаль ан-Нур близ Мекки, в возрасте около 40 лет; сура «аль-Алак» (Коран 96:1–5), начинающаяся повелением *Икра* («Читай»), переданным ангелом Джибрилом (Гавриилом)"],
+    ["hijra", "622 г. н. э. — переселение из Мекки в Ясриб (впоследствии Медину), положившее начало исламскому летоисчислению (1 г. х. = год, начинающийся с хиджры)"],
+    ["key_meccan_episodes", "Первое откровение в Хире; Хадиджа — первая уверовавшая; ранние гонения на последователей; Исра и Мирадж (ночное путешествие и вознесение); Год скорби (619 г. н. э. — смерть Хадиджи и Абу Талиба)"],
+    ["key_medinan_episodes", "Мединская конституция; битва при Бадре (624); битва при Ухуде (625); Битва у рва (627); Худайбийский договор (628); взятие Мекки (630); Прощальное паломничество (632)"],
+    ["revelation_text", "Коран (<span class=\"arabic\">القرآن</span> *аль-Кур’ан*), 114 сур, передававшихся на протяжении 22 лет (ок. 610–632 гг. н. э.); текстуально канонизирован при третьем халифе Усмане ибн Аффане ок. 650 г. н. э."],
+    ["hadith_tradition", "Переданные изречения, поступки и молчаливые одобрения Мухаммада, передававшиеся через цепочки передатчиков (*иснад*) и собранные в канонические своды в IX веке н. э. — *Сахих аль-Бухари*, *Сахих Муслим* и четыре сборника Сунан в суннитской традиции; *аль-Кафи* и другие сборники в шиитской традиции"],
+    ["framework_significance", "Один из посланников, которых канон называет за столом Яхве (ETTMTTP-2:64), среди примерно сорока представителей, для которых он не даёт ни списка, ни порядка; откровение в пещере Хира сохраняет операционное содержание о контакте с Элохим в поздней Эпохе Рыб; Исра и Мирадж сохраняют операционное содержание о восхищении на летательном аппарате, сопоставимом с восхищениями Еноха и Илии"],
+]
 +++
 
 **Muhammad ibn Abdullah** (Arabic <span class="arabic">مُحَمَّد ٱبْن عَبْد ٱللَّٰه</span>, *Muḥammad ibn ʿAbd Allāh*; c. 570 – 8 June 632 CE) was the Arabian prophet who founded the religious community that became **Islam**, the reciter of the **Qur'an** over a 22-year period of revelation (c. 610–632 CE), and the political leader who unified the Arabian Peninsula under the *ummah* polity during the last decade of his life. He is recognised by approximately one quarter of the contemporary human population — roughly 1.9 billion Muslims worldwide — as the final messenger (*khātam al-anbiyāʾ*, the "Seal of the Prophets") of the prophetic lineage that includes Ibrahim (Abraham), Musa (Moses), Dawud (David), Isa (Jesus), and the broader sequence of figures named in the Qur'an and the Hadith literature. Islam, the religious community he founded, is the second-largest religious tradition in the contemporary world after Christianity and is the principal religious affiliation of approximately fifty contemporary nation-states.
@@ -162,7 +164,7 @@ The framework's reading of Muhammad is developed within the canon's account of t
 
 ### Muhammad among the representatives at the table
 
-{% claim(type="framework", id="woh-claim-0038") %}In the canon, the prophets were operational interlocutors between the Elohim and specific peoples and eras, each delivering the message in the register his era and culture could carry.{% end %} The canon seats some forty representatives of the religions created after the Elohim's contacts at Yahweh's table (ETTMTTP-2:64) and gives no roster of the forty and no order among them. It calls Raël himself "the last of the line of the prophets" (ETTMTTP-3:257), a claim that both parallels and diverges from the Islamic identification of Muhammad as the *khātam al-anbiyāʾ*.
+{% <claim type="framework" id="woh-claim-0038"> %}In the canon, the prophets were operational interlocutors between the Elohim and specific peoples and eras, each delivering the message in the register his era and culture could carry.{% </claim> %} The canon seats some forty representatives of the religions created after the Elohim's contacts at Yahweh's table (ETTMTTP-2:64) and gives no roster of the forty and no order among them. It calls Raël himself "the last of the line of the prophets" (ETTMTTP-3:257), a claim that both parallels and diverges from the Islamic identification of Muhammad as the *khātam al-anbiyāʾ*.
 
 The framework's adopted reading does not propose a list of the forty; the corpus's [List of prophets and religions](../list-of-prophets-and-religions/) catalogues candidates across the major traditions. Of the pre-Muhammad figures below, the canon names Moses, Elijah, Ezekiel, the Buddha and Jesus (ETTMTTP-2:64, 3:257); Enoch, Noah, Abraham and Zoroaster are the corpus's candidates, not canon-named prophets. The pre-Muhammad figures the corpus discusses include: **Enoch** (antediluvian period), **Noah** (deluge period), **Abraham** (early second-millennium BCE, Age of Aries beginning), **Moses** (13th century BCE, Age of Aries middle period), **Elijah** (9th century BCE, Age of Aries late period — treated in the dedicated [Elijah](../elijah/) entry), **Ezekiel** (6th century BCE, Age of Aries-Pisces transition), **Zoroaster** (date contested, possibly mid-second millennium BCE or 6th century BCE), **the Buddha** (5th century BCE, early Age of Pisces), **Jesus** (1st century CE, early Age of Pisces) — treated in the dedicated [Jesus](../jesus/) entry — and **Muhammad** (7th century CE, mid Age of Pisces).
 

@@ -29,18 +29,20 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "聖書の人物。方舟による保存の作戦における、追放されたルシファーの派閥の主要な人間のパートナー"
-hebrew_name = "נֹחַ(Noaḥ、「休息、慰め」)"
-biblical_dating = "コーパスの年代学では双子座の時代(紀元前6,690年頃)。伝統的な創世記の年代学では、アッシャーと七十人訳の枠組みにおいて洪水は紀元前2300年頃から紀元前3000年頃のあいだに置かれる"
-principal_source = "『真実を告げる書』(ヴォリロン、1974年)、「大洪水」の節。『設計者からのメッセージ』(2005年)に統合"
-mesopotamian_counterparts = "ジウスドラ(シュメール)、アトラ・ハシースとウトナピシュティム(アッカド)。創世記の記述が作り直した、洪水の生存者の人物"
-ark_reading = "ヘブライ語 *tevah*(船ではなく、封じられた箱)。「地の上に持ち上げられた」(創世記7:17)遮蔽された乗り物として読まれ、その積荷は動物の実物のつがいではなく遺伝的試料であった"
-post_flood_covenant = "地上にいた追放された創造者たちとノアの家族とのあいだの私的な取り決めとして読まれる(創世記9章)。母星の評議会とは区別され、評議会が別個であることは、バベルでの評議会の驚きに示されている"
-distinguished_from = "主流の「義なる残りの者」という読解。文書仮説による資料批判的な読解。若い地球創造論による字義的な全地球洪水の読解"
+rows = [
+    ["type", "聖書の人物。方舟による保存の作戦における、追放されたルシファーの派閥の主要な人間のパートナー"],
+    ["hebrew_name", "נֹחַ(Noaḥ、「休息、慰め」)"],
+    ["biblical_dating", "コーパスの年代学では双子座の時代(紀元前6,690年頃)。伝統的な創世記の年代学では、アッシャーと七十人訳の枠組みにおいて洪水は紀元前2300年頃から紀元前3000年頃のあいだに置かれる"],
+    ["principal_source", "『真実を告げる書』(ヴォリロン、1974年)、「大洪水」の節。『設計者からのメッセージ』(2005年)に統合"],
+    ["mesopotamian_counterparts", "ジウスドラ(シュメール)、アトラ・ハシースとウトナピシュティム(アッカド)。創世記の記述が作り直した、洪水の生存者の人物"],
+    ["ark_reading", "ヘブライ語 *tevah*(船ではなく、封じられた箱)。「地の上に持ち上げられた」(創世記7:17)遮蔽された乗り物として読まれ、その積荷は動物の実物のつがいではなく遺伝的試料であった"],
+    ["post_flood_covenant", "地上にいた追放された創造者たちとノアの家族とのあいだの私的な取り決めとして読まれる(創世記9章)。母星の評議会とは区別され、評議会が別個であることは、バベルでの評議会の驚きに示されている"],
+    ["distinguished_from", "主流の「義なる残りの者」という読解。文書仮説による資料批判的な読解。若い地球創造論による字義的な全地球洪水の読解"],
+]
 +++
 
 **Noah** (Hebrew נֹחַ, *Noaḥ*, "rest" or "comfort") is the flood-survivor
-patriarch of {% wiki(slug="genesis") %}Genesis{% end %} 5–9: the man instructed
+patriarch of {% <wiki slug="genesis"> %}Genesis{% </wiki> %} 5–9: the man instructed
 to build an ark, preserve a remnant of life through a world-destroying
 cataclysm, and repopulate the earth afterward. In the Wheel of Heaven framework
 he is read as an Eden-lineage human — the on-the-ground partner of the exiled
@@ -105,11 +107,11 @@ The framework takes the Genesis account as a compressed, partly misremembered
 record of a real event and reads its details operationally, following the
 articulation in *The Book Which Tells the Truth*.
 
-**The flood as a Council-ordered strike.** {% claim(type="framework", id="woh-claim-0010") %}On the canon's reading the cataclysm
+**The flood as a Council-ordered strike.** {% <claim type="framework" id="woh-claim-0010"> %}On the canon's reading the cataclysm
 was not weather but a deliberate military action: the home-world
 [Council of the Eternals](../council-of-the-eternals/) resolved to destroy the
 antediluvian [Eden](../eden/) civilisation that had grown up on Earth under the
-continuing tutelage of the exiled creators.{% end %} The Genesis 7:11 imagery — the
+continuing tutelage of the exiled creators.{% </claim> %} The Genesis 7:11 imagery — the
 "fountains of the great deep" broken up, the "windows of heaven" opened — is read
 as the mechanical signature of high-energy weapons rather than as
 meteorological metaphor, and the 150-day interval (Genesis 7:24) as the interval

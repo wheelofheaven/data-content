@@ -48,12 +48,14 @@ references = [
 ]
 
 [extra.infobox]
-type = "Zweig der synthetischen Biologie; in einem älteren Sinn die Biologie hypothetischen außerirdischen Lebens"
-etymology = "Griechisch *xénos* (‚Fremder, fremd‘) + *biología*; im heutigen Sinn von Markus Schmidt (2010) verbreitet"
-principal_programmes = "Xeno-Nukleinsäuren (XNAs); unnatürliche Basenpaare und erweiterte genetische Alphabete; nicht kanonische Aminosäuren und umkodierte genetische Codes; synthetische Auxotrophie zur biologischen Eindämmung"
-landmarks = "Marlières Manifest (2009); Schmidts Biosicherheitsprogramm (2010); vererbbare und evolutionsfähige XNAs (Pinheiro et al., 2012); ein halbsynthetischer Organismus mit einem genetischen Alphabet aus sechs Buchstaben (Malyshev et al., 2014); synthetische Auxotrophe (Mandell et al., 2015); Hachimoji-DNA mit acht Buchstaben (Hoshika et al., 2019)"
-in_the_canon = "Der Kanon beschreibt erschaffenes Leben als aus irdischen chemischen Bestandteilen synthetisiert, nach dem Bild seiner Schöpfer und mit ihnen fortpflanzungsfähig. Er beschreibt keine nicht standardmäßige Biochemie, weder für das Leben der Erde noch für die Elohim noch für andere Welten"
-distinguished_from = "Astrobiologie/Exobiologie (die Erforschung von Leben jenseits der Erde); synthetische Genomik (Genomentwurf innerhalb der Standardbiochemie); Pantropie (Anpassung von Organismen an andere Umgebungen, unabhängig von ihrer Chemie)"
+rows = [
+    ["type", "Zweig der synthetischen Biologie; in einem älteren Sinn die Biologie hypothetischen außerirdischen Lebens"],
+    ["etymology", "Griechisch *xénos* (‚Fremder, fremd‘) + *biología*; im heutigen Sinn von Markus Schmidt (2010) verbreitet"],
+    ["principal_programmes", "Xeno-Nukleinsäuren (XNAs); unnatürliche Basenpaare und erweiterte genetische Alphabete; nicht kanonische Aminosäuren und umkodierte genetische Codes; synthetische Auxotrophie zur biologischen Eindämmung"],
+    ["landmarks", "Marlières Manifest (2009); Schmidts Biosicherheitsprogramm (2010); vererbbare und evolutionsfähige XNAs (Pinheiro et al., 2012); ein halbsynthetischer Organismus mit einem genetischen Alphabet aus sechs Buchstaben (Malyshev et al., 2014); synthetische Auxotrophe (Mandell et al., 2015); Hachimoji-DNA mit acht Buchstaben (Hoshika et al., 2019)"],
+    ["in_the_canon", "Der Kanon beschreibt erschaffenes Leben als aus irdischen chemischen Bestandteilen synthetisiert, nach dem Bild seiner Schöpfer und mit ihnen fortpflanzungsfähig. Er beschreibt keine nicht standardmäßige Biochemie, weder für das Leben der Erde noch für die Elohim noch für andere Welten"],
+    ["distinguished_from", "Astrobiologie/Exobiologie (die Erforschung von Leben jenseits der Erde); synthetische Genomik (Genomentwurf innerhalb der Standardbiochemie); Pantropie (Anpassung von Organismen an andere Umgebungen, unabhängig von ihrer Chemie)"],
+]
 +++
 
 Die **Xenobiologie** ist der Zweig der [synthetischen
@@ -169,12 +171,12 @@ und *Außerirdische brachten mich auf ihren Planeten* (1975) sowie Raëls eigene
 Kommentar in *Empfangen wir die Außerirdischen* (1979). Die Zitate unten stammen aus
 dem französischen Grundtext.
 
-{% claim(type="direct", id="woh-claim-0074") %}Der Kanon beschreibt das von den Elohim
+{% <claim type="direct" id="woh-claim-0074"> %}Der Kanon beschreibt das von den Elohim
 auf der Erde geschaffene Leben als aus Chemie synthetisiert: Pflanzenzellen,
 geschaffen « à partir de rien d'autre que des produits chimiques » („aus nichts
 anderem als chemischen Produkten“, TBWTT-2:16), nach früheren Arbeiten auf ihrer
 Heimatwelt an « cellules vivantes en éprouvettes » („lebenden Zellen in
-Reagenzgläsern“, TBWTT-2:2).{% end %} Raëls Kommentar liest Genesis 2:7, wo Gott den
+Reagenzgläsern“, TBWTT-2:2).{% </claim> %} Raëls Kommentar liest Genesis 2:7, wo Gott den
 Menschen aus dem Staub des Erdbodens formt, mit dem hebräischen Töpferverb *yāṣar*, in
 denselben Begriffen: Der Schöpfer « a pris un peu des composants chimiques que l'on
 trouve dans la terre et ils les a combinés scientifiquement » („nahm ein wenig von den
@@ -195,7 +197,7 @@ Atmosphäre der Elohim und die der Erde sind jeweils für die anderen nicht atem
 (TBWTT-1:61; 3:42), und der Sprecher atmet « un air différent du vôtre » („eine andere
 Luft als die Ihre“, TBWTT-7:4).
 
-{% claim(type="direct", id="woh-claim-0074") %}Eine Passage formuliert einen
+{% <claim type="direct" id="woh-claim-0074"> %}Eine Passage formuliert einen
 vorausschauenden Plan, der die eigene Version der [Pantropie](../pantropy/) im Kanon
 ist: Wenn ein Planet aufhört, bewohnbar zu sein, muss eine Zivilisation entweder
 umziehen oder « la création d'une forme de vie humanoïde adaptée à un autre monde … Si
@@ -203,7 +205,7 @@ le milieu ne peut s'adapter aux hommes, il faut créer un homme adapté au milie
 unternehmen („die Erschaffung einer an eine andere Welt angepassten humanoiden
 Lebensform … Wenn sich die Umwelt nicht an die Menschen anpassen kann, muss man einen
 an die Umwelt angepassten Menschen erschaffen“, TBWTT-4:61), zum Beispiel « une autre
-race d'hommes vivant dans une atmosphère totalement différente ».{% end %} Der
+race d'hommes vivant dans une atmosphère totalement différente ».{% </claim> %} Der
 Unterschied, den die Passage nennt, ist physiologisch, eine Atmosphäre. Nichts darin
 betrifft genetische Chemie.
 
@@ -212,12 +214,12 @@ plan physique et intellectuel de l'être » (ETTMTTP-2:30), und der Körper bild
 nach dem Plan, der bei der Empfängnis durch « les gènes du mâle et de la femelle »
 festgelegt wird (ETTMTTP-2:33).
 
-{% claim(type="direct", id="woh-claim-0074") %}Der Kanon beschreibt nirgends eine
+{% <claim type="direct" id="woh-claim-0074"> %}Der Kanon beschreibt nirgends eine
 nicht standardmäßige Biochemie, alternative genetische Chemien oder die molekulare
 Zusammensetzung der Elohim oder des Lebens auf anderen Welten. Die diktierten
 Botschaften verwenden kein Vokabular von DNA, Nukleotiden oder Aminosäuren; ihr
 einziger genetischer Begriff sind die « gènes » von ETTMTTP-2:33, die keine Chemie
-benennen.{% end %} Die Abwesenheit ist eine Auslassung: Sie bejaht eine universelle
+benennen.{% </claim> %} Die Abwesenheit ist eine Auslassung: Sie bejaht eine universelle
 Biochemie weder, noch verneint sie sie.
 
 ### Raëls Alphabet-Glosse
@@ -246,13 +248,13 @@ und Buchstabe tut das nicht.
 
 ## In der Lesart von Wheel of Heaven
 
-{% claim(type="inferred", id="woh-claim-0065") %}Der Korpus liest den Erwerb der
+{% <claim type="inferred" id="woh-claim-0065"> %}Der Korpus liest den Erwerb der
 Fähigkeit zum Lebensengineering durch die Menschheit (Gentechnik, synthetische
 Biologie, synthetische Genomik) als die konkreteste vorhergesagte Konvergenz des
 Rahmens: Der Kanon beschreibt die Schöpfung in ingenieurtechnischen Begriffen und
 beauftragt seine Geschöpfe, mit der Zeit dieselbe Arbeit zu tun, « créer ailleurs
 d'autres humanités, scientifiquement » („anderswo andere Menschheiten zu erschaffen,
-wissenschaftlich“, ETTMTTP-3:23).{% end %} Der verzeichnete Meilenstein dieser
+wissenschaftlich“, ETTMTTP-3:23).{% </claim> %} Der verzeichnete Meilenstein dieser
 Entwicklung ist die Bakterienzelle von 2010, die von einem chemisch synthetisierten
 Genom gesteuert wird. Die Xenobiologie gehört nicht zu den Disziplinen, die die Lesart
 nennt, und die Konvergenz ergibt die Verfügbarkeit eines Mechanismus und nichts
@@ -269,16 +271,16 @@ mit natürlichem Leben vermischen können. Die eigenen technisch erzeugten Human
 des Kanons in TBWTT-4:61 sind an eine andere Atmosphäre angepasst; die Passage lässt
 ihre Chemie unbestimmt, und der Korpus weist ihnen keine zu.
 
-{% claim(type="framework", id="woh-claim-0047") %}Dem Kanon zufolge ist die Menschheit
+{% <claim type="framework" id="woh-claim-0047"> %}Dem Kanon zufolge ist die Menschheit
 der Erde eine von mehreren Menschheiten, die die Elohim auf mehreren Welten
-erschufen.{% end %} Der Kanon gibt der Biologie dieser Menschheiten keinen Inhalt über
+erschufen.{% </claim> %} Der Kanon gibt der Biologie dieser Menschheiten keinen Inhalt über
 ihre Ähnlichkeit mit ihren Schöpfern hinaus, und der Korpus liefert keinen: Ob sie die
 Biochemie der Erde teilen, ist eine Frage, die die Quellen offenlassen.
 
-{% claim(type="inferred", id="woh-claim-0067") %}In der eigenen Taxonomie der
+{% <claim type="inferred" id="woh-claim-0067"> %}In der eigenen Taxonomie der
 Wissenschaft ist die Elohim-Hypothese ein Fall gerichteter Panspermie, der
 Möglichkeit, die Francis Crick und Leslie Orgel 1973 beschrieben, dass das Leben auf
-der Erde absichtlich von einer fortgeschrittenen Zivilisation ausgesät wurde.{% end %}
+der Erde absichtlich von einer fortgeschrittenen Zivilisation ausgesät wurde.{% </claim> %}
 Die Kategorie verschafft der Hypothese einen Platz unter den wissenschaftlichen
 Möglichkeiten; sie ist kein Beleg für sie, und weder die Astrobiologie noch die
 Xenobiologie wird für den Rahmen vereinnahmt.

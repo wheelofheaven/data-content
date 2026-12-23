@@ -23,14 +23,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Unidad de medida cronológica; la duodécima parte del Gran Año precesional"
-duration_modern = "Unos 2147,6 años (25 771,5 años ÷ 12, según la tasa precesional astronómica moderna de ~50,29 segundos de arco por año)"
-duration_traditional = "Exactamente 2160 años (25 920 años ÷ 12, según el Gran Año de la tradición astrológica)"
-component_units = "1 Gran Mes = 30° de precesión eclíptica; 12 Grandes Meses = 1 Gran Año (ciclo precesional completo); 30 Grandes Días = 1 Gran Mes (donde 1 Gran Día = 72 años ≈ una vida humana)"
-zodiacal_correspondence = "Cada Gran Mes corresponde al período durante el cual el punto del equinoccio de primavera se encuentra en uno de los doce signos zodiacales; la Era actual está en transición entre Piscis y Acuario"
-mathematical_properties = "La cifra tradicional 25 920 se descompone como 2⁶ × 3⁴ × 5 = 64 × 405 = 60 × 432 = 360 × 72; la cifra del Gran Mes, 2160, se descompone como 2⁴ × 3³ × 5; ambos números tienen notables propiedades de divisibilidad que explican su prominencia en la tradición cosmológica intercultural"
-cross_cultural_preservation = "La estructura numérica 25 920 / 2160 / 432 aparece en la aritmética hindú de los *yugas* (Kali Yuga = 432 000 años = 1/3 del Gran Año precesional medido en segundos de arco), en la numerología sexagesimal babilónica, en el Magnus Annus de la tradición platónica y en otros sistemas cosmológicos de diversas culturas"
-framework_significance = "Principal unidad cronológica del corpus; los Grandes Meses precesionales proporcionan el marco temporal estructurado dentro del cual se datan el proyecto de los Elohim y el registro profético más amplio"
+rows = [
+    ["type", "Unidad de medida cronológica; la duodécima parte del Gran Año precesional"],
+    ["duration_modern", "Unos 2147,6 años (25 771,5 años ÷ 12, según la tasa precesional astronómica moderna de ~50,29 segundos de arco por año)"],
+    ["duration_traditional", "Exactamente 2160 años (25 920 años ÷ 12, según el Gran Año de la tradición astrológica)"],
+    ["component_units", "1 Gran Mes = 30° de precesión eclíptica; 12 Grandes Meses = 1 Gran Año (ciclo precesional completo); 30 Grandes Días = 1 Gran Mes (donde 1 Gran Día = 72 años ≈ una vida humana)"],
+    ["zodiacal_correspondence", "Cada Gran Mes corresponde al período durante el cual el punto del equinoccio de primavera se encuentra en uno de los doce signos zodiacales; la Era actual está en transición entre Piscis y Acuario"],
+    ["mathematical_properties", "La cifra tradicional 25 920 se descompone como 2⁶ × 3⁴ × 5 = 64 × 405 = 60 × 432 = 360 × 72; la cifra del Gran Mes, 2160, se descompone como 2⁴ × 3³ × 5; ambos números tienen notables propiedades de divisibilidad que explican su prominencia en la tradición cosmológica intercultural"],
+    ["cross_cultural_preservation", "La estructura numérica 25 920 / 2160 / 432 aparece en la aritmética hindú de los *yugas* (Kali Yuga = 432 000 años = 1/3 del Gran Año precesional medido en segundos de arco), en la numerología sexagesimal babilónica, en el Magnus Annus de la tradición platónica y en otros sistemas cosmológicos de diversas culturas"],
+    ["framework_significance", "Principal unidad cronológica del corpus; los Grandes Meses precesionales proporcionan el marco temporal estructurado dentro del cual se datan el proyecto de los Elohim y el registro profético más amplio"],
+]
 +++
 
 The **Great Month** is the unit of chronological measurement corresponding to **one-twelfth of the precessional Great Year** — the period required for the vernal equinox point to traverse 30° (one zodiacal sign) along the ecliptic at the precessional rate. The unit is also known as the **Astrological Age**, the **Precessional Month**, or the **World Age**, and constitutes the principal chronological building block on which the Wheel of Heaven corpus's broader temporal framework depends.
@@ -91,7 +93,7 @@ $$
 2,160 = 2^4 \times 3^3 \times 5 = 30 \times 72 = 12 \times 180 = 6 \times 360 = 60 \times 36
 $$
 
-{% claim(type="framework", id="woh-claim-0003") %}The corpus's broader work uses the traditional 25,920 / 2,160 figures as the primary reckoning while acknowledging the modern astronomical 25,771.5 / 2,147.6 figures as the contemporary empirical measurement.{% end %} The choice between the two does not substantially affect the corpus's chronological framework — the difference of approximately 12 years per Great Month is well within the inherent uncertainty of the Age-boundary definitions.
+{% <claim type="framework" id="woh-claim-0003"> %}The corpus's broader work uses the traditional 25,920 / 2,160 figures as the primary reckoning while acknowledging the modern astronomical 25,771.5 / 2,147.6 figures as the contemporary empirical measurement.{% </claim> %} The choice between the two does not substantially affect the corpus's chronological framework — the difference of approximately 12 years per Great Month is well within the inherent uncertainty of the Age-boundary definitions.
 
 ### The Great Day
 

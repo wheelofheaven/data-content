@@ -25,17 +25,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Religious-iconographic symbol; hexagram comprising two intertwined equilateral triangles forming a six-pointed star; substantial cross-cultural distribution across multiple religious-traditional contexts"
-basic_form = "Deux triangles équilatéraux entrelacés, l'un pointant vers le haut et l'autre vers le bas, formant une étoile à six branches (hexagramme) ; six pointes extérieures autour d'un hexagone central"
-hebrew_designation = "*Magen David* (מָגֵן דָּוִד, « Bouclier de David »), le nom juif usuel aux époques médiévale et moderne"
-oldest_known_usage = "L'hexagramme connaît un usage interculturel dans les traditions mésopotamiennes, méditerranéennes et sud-asiatiques, bien antérieur à toute association juive ; son identification spécifique comme symbole juif est moderne (à partir du XVIIe siècle)"
-principal_traditional_meanings = "Correspondance cosmique (« ce qui est en haut est comme ce qui est en bas », hermétique) ; union des principes masculin et féminin (Shatkona hindou) ; union des contraires et des quatre éléments (hermétisme alchimique) ; sceau protecteur (sceau de Salomon) ; identité juive (moderne) ; l'alliance entre les créateurs et l'humanité (Sendy) ; la dimension spatiale de l'infini (cadre raëlien)"
-principal_cross_cultural_traditions = "Hindoue (Shatkona) ; hermétique et alchimique (la figure des quatre éléments) ; le sceau de Salomon (usage magique et protecteur dans les contextes juif, chrétien et islamique médiévaux) ; usage mésopotamien et méditerranéen de l'hexagramme ; usage juif et sioniste moderne ; cadre raëlien"
-position_in_raelian_framework = "Composante extérieure du symbole raëlien de l'infini (l'emblème composite avec, au centre, un svastika ou une spirale galactique) ; représente la dimension spatiale de l'infini à travers « ce qui est en haut est comme ce qui est en bas » ; dans la lecture de Sendy, le sceau de l'alliance entre les créateurs (triangle pointé vers le haut) et l'humanité (triangle pointé vers le bas)"
-modern_jewish_symbol_status = "Le principal symbole juif depuis la fin du XIXe siècle environ ; adopté par le mouvement sioniste lors du premier Congrès sioniste (1897) ; imposé comme insigne jaune d'identification sous le régime nazi ; placé sur le drapeau d'Israël (1948)"
-distinguished_from = "Le svastika (l'autre composante du symbole raëlien de l'infini) ; le symbole raëlien de l'infini lui-même (entrée dédiée) ; le pentagramme et les autres formes d'étoile ; le drapeau d'Israël en tant qu'usage national et politique spécifique"
-status_in_source_material = "Documenté ; les passages de Yahvé donnent au symbole sa signification « ce qui est en haut est comme ce qui est en bas », et Sendy y ajoute la lecture de l'alliance"
-principal_text = "*Le Livre qui dit la vérité* (1974), matériau de « La surveillance des élus » (le principal passage de Yahvé sur l'emblème) ; *Les Extra-terrestres m'ont emmené sur leur planète* (1975), section « Ni Dieu ni âme » (la formulation explicite du « ce qui est en haut est comme ce qui est en bas » et le renvoi au Bardo Thödol) ; Jean Sendy, *L'ère du Verseau* (1970), contribution interprétative lisant le sceau de Salomon comme le pacte de l'alliance"
+rows = [
+    ["type", "Religious-iconographic symbol; hexagram comprising two intertwined equilateral triangles forming a six-pointed star; substantial cross-cultural distribution across multiple religious-traditional contexts"],
+    ["basic_form", "Deux triangles équilatéraux entrelacés, l'un pointant vers le haut et l'autre vers le bas, formant une étoile à six branches (hexagramme) ; six pointes extérieures autour d'un hexagone central"],
+    ["hebrew_designation", "*Magen David* (מָגֵן דָּוִד, « Bouclier de David »), le nom juif usuel aux époques médiévale et moderne"],
+    ["oldest_known_usage", "L'hexagramme connaît un usage interculturel dans les traditions mésopotamiennes, méditerranéennes et sud-asiatiques, bien antérieur à toute association juive ; son identification spécifique comme symbole juif est moderne (à partir du XVIIe siècle)"],
+    ["principal_traditional_meanings", "Correspondance cosmique (« ce qui est en haut est comme ce qui est en bas », hermétique) ; union des principes masculin et féminin (Shatkona hindou) ; union des contraires et des quatre éléments (hermétisme alchimique) ; sceau protecteur (sceau de Salomon) ; identité juive (moderne) ; l'alliance entre les créateurs et l'humanité (Sendy) ; la dimension spatiale de l'infini (cadre raëlien)"],
+    ["principal_cross_cultural_traditions", "Hindoue (Shatkona) ; hermétique et alchimique (la figure des quatre éléments) ; le sceau de Salomon (usage magique et protecteur dans les contextes juif, chrétien et islamique médiévaux) ; usage mésopotamien et méditerranéen de l'hexagramme ; usage juif et sioniste moderne ; cadre raëlien"],
+    ["position_in_raelian_framework", "Composante extérieure du symbole raëlien de l'infini (l'emblème composite avec, au centre, un svastika ou une spirale galactique) ; représente la dimension spatiale de l'infini à travers « ce qui est en haut est comme ce qui est en bas » ; dans la lecture de Sendy, le sceau de l'alliance entre les créateurs (triangle pointé vers le haut) et l'humanité (triangle pointé vers le bas)"],
+    ["modern_jewish_symbol_status", "Le principal symbole juif depuis la fin du XIXe siècle environ ; adopté par le mouvement sioniste lors du premier Congrès sioniste (1897) ; imposé comme insigne jaune d'identification sous le régime nazi ; placé sur le drapeau d'Israël (1948)"],
+    ["distinguished_from", "Le svastika (l'autre composante du symbole raëlien de l'infini) ; le symbole raëlien de l'infini lui-même (entrée dédiée) ; le pentagramme et les autres formes d'étoile ; le drapeau d'Israël en tant qu'usage national et politique spécifique"],
+    ["status_in_source_material", "Documenté ; les passages de Yahvé donnent au symbole sa signification « ce qui est en haut est comme ce qui est en bas », et Sendy y ajoute la lecture de l'alliance"],
+    ["principal_text", "*Le Livre qui dit la vérité* (1974), matériau de « La surveillance des élus » (le principal passage de Yahvé sur l'emblème) ; *Les Extra-terrestres m'ont emmené sur leur planète* (1975), section « Ni Dieu ni âme » (la formulation explicite du « ce qui est en haut est comme ce qui est en bas » et le renvoi au Bardo Thödol) ; Jean Sendy, *L'ère du Verseau* (1970), contribution interprétative lisant le sceau de Salomon comme le pacte de l'alliance"],
+]
 +++
 
 **The Star of David** (Hebrew מָגֵן דָּוִד, *Magen David*, "Shield of David") is a
@@ -44,12 +46,12 @@ six-pointed star formed by two interlocked equilateral triangles — a
 on the flag of Israel, but that identification is comparatively recent: the
 figure became the principal Jewish symbol only in the early-modern and modern
 periods, and the hexagram itself is far older and appears across many unrelated
-traditions. {% claim(type="framework", id="woh-claim-0043") %}In the Wheel of Heaven framework the Star of David is the outer
+traditions. {% <claim type="framework" id="woh-claim-0043"> %}In the Wheel of Heaven framework the Star of David is the outer
 component of the [Raëlian Symbol of Infinity](../raelian-symbol-of-infinity/),
 where the two interlocked triangles carry the meaning [Yahweh](../yahweh/)
 assigns them — "as above, so below," the correspondence of the very large and the
 very small that the [Infinity](../infinity/) framework calls its spatial
-dimension.{% end %} To that reading [Jean Sendy](/wiki/jean-sendy/) adds a second: that the
+dimension.{% </claim> %} To that reading [Jean Sendy](/wiki/jean-sendy/) adds a second: that the
 same figure, the seal of Solomon, marks the alliance between the creators and
 their human creation, the upward triangle standing for "the heavens" and the
 downward for "men."

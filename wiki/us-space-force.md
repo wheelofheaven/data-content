@@ -25,20 +25,22 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Sixth and youngest branch of the U.S. Armed Forces; established December 20, 2019; operates under the Department of the Air Force; mission focused on military operations in the space domain"
-establishment_date = "December 20, 2019, through the National Defense Authorization Act for Fiscal Year 2020, signed by President Donald Trump"
-predecessor = "Air Force Space Command (1982–2019; subsumed into the USSF)"
-parent_department = "Department of the Air Force (parallel to the U.S. Marine Corps under the Department of the Navy)"
-principal_commands = "Space Operations Command (SpOC); Space Systems Command (SSC); Space Training and Readiness Command (STARCOM)"
-service_member_designation = "Guardians (adopted December 18, 2020)"
-principal_missions = "Satellite operations; missile warning and missile-defense support; space situational awareness; GPS operations; offensive and defensive space operations; space domain awareness"
-fy2024_budget = "Approximately $30 billion (up from $15.4 billion at its 2020 establishment)"
-international_parallels = "Russia's VKS Space Forces (2015); China's PLA Aerospace Force (2024, reorganized from the PLA Strategic Support Force of 2015); France's Commandement de l'espace (2019); the UK's Space Command (2021)"
-bipartisan_continuity = "Established under the first Trump administration (2017–2021); maintained and expanded under the Biden administration (2021–2025); continued under the second Trump administration (2025–present)"
-uap_disclosure_intersection = "Founded during the 2017–2024 UAP disclosure wave; its space-domain-awareness mission overlaps with UAP-detection capability, though the corpus reads the founding as ordinary military reorganization rather than disclosure preparation"
-corpus_position = "Documented mainstream military development, engaged descriptively; alternative-ufological 'secret space program' claims connecting the branch to UAP retrieval are labelled speculative and lack documentary support; the Raëlian canon does not treat the Space Force as principal content"
-distinguished_from = "NASA (the civilian space agency); the U.S. military branches that operated in space before 2019; the broader UAP cover-up-and-disclosure question (treated in the military cover-up of exobiology entry)"
-status_in_framework = "A documented contemporary development with a light framework angle; peripheral to the canon, whose own answer to the disclosure question is the Embassy rather than any military branch"
+rows = [
+    ["type", "Sixth and youngest branch of the U.S. Armed Forces; established December 20, 2019; operates under the Department of the Air Force; mission focused on military operations in the space domain"],
+    ["establishment_date", "December 20, 2019, through the National Defense Authorization Act for Fiscal Year 2020, signed by President Donald Trump"],
+    ["predecessor", "Air Force Space Command (1982–2019; subsumed into the USSF)"],
+    ["parent_department", "Department of the Air Force (parallel to the U.S. Marine Corps under the Department of the Navy)"],
+    ["principal_commands", "Space Operations Command (SpOC); Space Systems Command (SSC); Space Training and Readiness Command (STARCOM)"],
+    ["service_member_designation", "Guardians (adopted December 18, 2020)"],
+    ["principal_missions", "Satellite operations; missile warning and missile-defense support; space situational awareness; GPS operations; offensive and defensive space operations; space domain awareness"],
+    ["fy2024_budget", "Approximately $30 billion (up from $15.4 billion at its 2020 establishment)"],
+    ["international_parallels", "Russia's VKS Space Forces (2015); China's PLA Aerospace Force (2024, reorganized from the PLA Strategic Support Force of 2015); France's Commandement de l'espace (2019); the UK's Space Command (2021)"],
+    ["bipartisan_continuity", "Established under the first Trump administration (2017–2021); maintained and expanded under the Biden administration (2021–2025); continued under the second Trump administration (2025–present)"],
+    ["uap_disclosure_intersection", "Founded during the 2017–2024 UAP disclosure wave; its space-domain-awareness mission overlaps with UAP-detection capability, though the corpus reads the founding as ordinary military reorganization rather than disclosure preparation"],
+    ["corpus_position", "Documented mainstream military development, engaged descriptively; alternative-ufological 'secret space program' claims connecting the branch to UAP retrieval are labelled speculative and lack documentary support; the Raëlian canon does not treat the Space Force as principal content"],
+    ["distinguished_from", "NASA (the civilian space agency); the U.S. military branches that operated in space before 2019; the broader UAP cover-up-and-disclosure question (treated in the military cover-up of exobiology entry)"],
+    ["status_in_framework", "A documented contemporary development with a light framework angle; peripheral to the canon, whose own answer to the disclosure question is the Embassy rather than any military branch"],
+]
 +++
 
 **The U.S. Space Force** (USSF) is the sixth and youngest branch of the United
@@ -196,11 +198,11 @@ limits.
 
 Skeptics of the ufological readings make the straightforward point that a
 documented military bureaucracy needs no exotic explanation, and that the burden
-of proof for any "secret space program" claim has not been met. {% claim(type="inferred", id="woh-claim-0057") %}The framework
+of proof for any "secret space program" claim has not been met. {% <claim type="inferred" id="woh-claim-0057"> %}The framework
 agrees on the essentials: it distinguishes what is established — a mundane
 military branch, founded for stated and sufficient reasons — from what is
 speculative — any covert UAP mission — and it declines to let the second borrow
-credibility from the first.{% end %} That discipline, reporting the documented and
+credibility from the first.{% </claim> %} That discipline, reporting the documented and
 flagging the speculative as speculative, is the whole of the corpus's interest in
 the Space Force.
 

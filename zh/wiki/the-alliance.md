@@ -24,20 +24,22 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "跨文明政治机构；耶洛因方与人类方之间的正式伙伴关系"
-formation_event = "挪亚之约（创世记 9:8–17），在洪水后的祭坛旁；按文集年表约公元前 6,690 年，双子座时代晚期"
-founding_parties = "被流放的路西法派系创造者（资深伙伴）；以挪亚为首的伊甸血统人类幸存者（资浅伙伴）"
-subsequent_expansion = "在金牛座时代流亡创造者获赦（约公元前 4,000–3,800 年）之后，扩展至包括耶洛因文明"
-distinguished_from = "耶洛因文明（故乡世界约 70 亿人）；永恒者议会（故乡世界的统治机构）；路西法派系（创造者中的异见分支）；先知传统（联盟所使用的一种接触机制）"
-operational_modes = "直接接触（洪水前至白羊座早期）；通过先知的间接接触（白羊座中期至双鱼座晚期）；为公开回归作准备（水瓶座时代）"
-current_status = "活跃中；处于 1945 年后水瓶座时代的准备阶段；为在大使馆的公开回归作准备"
-principal_text = "创世记 9:8–17（挪亚之约）；希伯来圣经后续的立约材料（亚伯拉罕之约、摩西之约、大卫之约）；希伯来圣经中以联盟为中介的历史叙事"
-principal_framework_source = "《揭示真相之书》（沃里隆／雷尔，1974）；在 Wheel of Heaven 文集中得到广泛展开"
+rows = [
+    ["type", "跨文明政治机构；耶洛因方与人类方之间的正式伙伴关系"],
+    ["formation_event", "挪亚之约（创世记 9:8–17），在洪水后的祭坛旁；按文集年表约公元前 6,690 年，双子座时代晚期"],
+    ["founding_parties", "被流放的路西法派系创造者（资深伙伴）；以挪亚为首的伊甸血统人类幸存者（资浅伙伴）"],
+    ["subsequent_expansion", "在金牛座时代流亡创造者获赦（约公元前 4,000–3,800 年）之后，扩展至包括耶洛因文明"],
+    ["distinguished_from", "耶洛因文明（故乡世界约 70 亿人）；永恒者议会（故乡世界的统治机构）；路西法派系（创造者中的异见分支）；先知传统（联盟所使用的一种接触机制）"],
+    ["operational_modes", "直接接触（洪水前至白羊座早期）；通过先知的间接接触（白羊座中期至双鱼座晚期）；为公开回归作准备（水瓶座时代）"],
+    ["current_status", "活跃中；处于 1945 年后水瓶座时代的准备阶段；为在大使馆的公开回归作准备"],
+    ["principal_text", "创世记 9:8–17（挪亚之约）；希伯来圣经后续的立约材料（亚伯拉罕之约、摩西之约、大卫之约）；希伯来圣经中以联盟为中介的历史叙事"],
+    ["principal_framework_source", "《揭示真相之书》（沃里隆／雷尔，1974）；在 Wheel of Heaven 文集中得到广泛展开"],
+]
 +++
 
 **The Alliance** is the formal cross-civilizational political body that, on the Wheel of Heaven corpus's reading, structures the long historical relationship between the Elohim civilization and the Eden-lineage human population. It is one of the framework's principal interpretive constructions — the category the corpus uses to organize the Raëlian source material's account of the operational history connecting the Elohim creators with their human creations across the post-Flood millennia. On this reading the Alliance is not a metaphor or a theological abstraction but a historical political entity with a founding moment, founding parties, operations across documented history, and a projected future.
 
-{% claim(type="speculative", id="woh-claim-0045") %}The Alliance came into being at the post-Flood Noahic covenant, when the exiled Lucifer-faction creators and the surviving humans who had built the ark formalized their joint position against the home-world Council that had ordered the destruction of both.{% end %} Genesis 9:8–17 records the terms — the creators' commitment never to join another destruction of humanity, the humans' commitment to gratitude and recognition through ritual offerings, the rainbow as the covenant's visible sign. The framework reads the passage as the operational record of the Alliance's founding: a private arrangement between two parties who had just acted together against the Council's orders, not the cosmic-theological event the conventional reading imagines.
+{% <claim type="speculative" id="woh-claim-0045"> %}The Alliance came into being at the post-Flood Noahic covenant, when the exiled Lucifer-faction creators and the surviving humans who had built the ark formalized their joint position against the home-world Council that had ordered the destruction of both.{% </claim> %} Genesis 9:8–17 records the terms — the creators' commitment never to join another destruction of humanity, the humans' commitment to gratitude and recognition through ritual offerings, the rainbow as the covenant's visible sign. The framework reads the passage as the operational record of the Alliance's founding: a private arrangement between two parties who had just acted together against the Council's orders, not the cosmic-theological event the conventional reading imagines.
 
 Its subsequent history is one of expansion and transformation. The Taurus-age pardon of the exiled Lucifer-faction creators reintegrated them with the Elohim civilization, extending the Alliance to include the home-world Council and the Eloha population that had previously been adversarial. The Aries-age discovery that the Elohim themselves had been created shifted how the Alliance operated, direct contact giving way to indirect contact through the prophetic tradition. The Piscean-age missions extended its engagement to multiple cultural traditions through Jesus, Muhammad, and the pluriform prophetic strategy. The Aquarian age — opening with the atomic threshold of 1945 and the messages Raël received in 1973–1975 — is the age in which the Alliance prepares for its open return at the embassy.
 

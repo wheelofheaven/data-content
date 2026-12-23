@@ -24,14 +24,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Gesamtheit geometrischer Formen, Verhältnisse und Proportionen, denen kulturübergreifend religiöse, kosmologische oder metaphysische Bedeutung beigemessen wird; umfasst sowohl den belegten kulturübergreifenden Gebrauch geometrischer Verhältnisse in sakraler Architektur als auch die Deutungstradition, die diesen Formen eine innewohnende Bedeutung zuschreibt"
-principal_geometric_forms = "Goldener Schnitt (φ ≈ 1,618); platonische Körper; Vesica piscis; Blume des Lebens; Baum des Lebens / Sephiroth-Diagramm; Sri Yantra; Mandala; Quadratur des Kreises; Beziehungen von π und √2 / √3; harmonische Verhältnisse"
-historical_roots = "Pythagoras (ca. 570–495 v. Chr.); Platon (ca. 428–348 v. Chr.; *Timaios*); Vitruv (ca. 80–15 v. Chr.; *De Architectura*); hermetische Tradition; Euklid; mittelalterliche Scholastik und Traditionen der Kathedralbauer; Wiederbelebung in der Renaissance (Pacioli, Leonardo)"
-modern_revival = "Theosophie (Blavatsky); Anthroposophie (Steiner); Schwaller de Lubicz (ägyptisch-symbolisch); Robert Lawlor; Keith Critchlow; John Michell; Drunvalo Melchizedek; Leonora Leet; Randall Carlson"
-corpus_position = "Akzeptiert den belegten kulturübergreifenden Gebrauch geometrischer Verhältnisse in sakraler Architektur und den religiös-symbolischen Gebrauch bestimmter Formen; behandelt die esoterische Tradition der Heiligen Geometrie deskriptiv, ohne ihre stärksten metaphysisch-kausalen Behauptungen zu übernehmen; liest bestimmte, von der Allianz übermittelte geometrische Inhalte anhand der Quellen von Vorilhon und Sendy"
-principal_corpus_engagement = "Raëlianisches Unendlichkeits-Symbol (Davidstern + Swastika); proportionale Vorgaben für Stiftshütte und Bundeslade; Sendys Analyse des numerisch-geometrischen Gehalts von Platons *Timaios* 35b; kulturübergreifende geometrisch-symbolische Inhalte, gelesen als Teil der gelehrten Tradition"
-distinguished_from = "Reine Mathematik (geometrischer Gehalt ohne religiöse Bindung); Architektur (struktureller und ästhetischer Gebrauch); dekorative geometrische Kunst (Ornament ohne religiösen Rahmen); die stärksten Behauptungen einer „bewusstseinsverändernden Geometrie“ (deskriptiv behandelt, nicht übernommen)"
-status_in_framework = "Auf mehreren Ebenen behandelt; das belegte kulturübergreifende Muster wird als real betrachtet; die Lesart der Übermittlung durch die Allianz wird als ein vorsichtig formulierter Erklärungsrahmen neben gemeinsamer Kognition und Diffusion angeboten, nicht als gesicherte Tatsache"
+rows = [
+    ["type", "Gesamtheit geometrischer Formen, Verhältnisse und Proportionen, denen kulturübergreifend religiöse, kosmologische oder metaphysische Bedeutung beigemessen wird; umfasst sowohl den belegten kulturübergreifenden Gebrauch geometrischer Verhältnisse in sakraler Architektur als auch die Deutungstradition, die diesen Formen eine innewohnende Bedeutung zuschreibt"],
+    ["principal_geometric_forms", "Goldener Schnitt (φ ≈ 1,618); platonische Körper; Vesica piscis; Blume des Lebens; Baum des Lebens / Sephiroth-Diagramm; Sri Yantra; Mandala; Quadratur des Kreises; Beziehungen von π und √2 / √3; harmonische Verhältnisse"],
+    ["historical_roots", "Pythagoras (ca. 570–495 v. Chr.); Platon (ca. 428–348 v. Chr.; *Timaios*); Vitruv (ca. 80–15 v. Chr.; *De Architectura*); hermetische Tradition; Euklid; mittelalterliche Scholastik und Traditionen der Kathedralbauer; Wiederbelebung in der Renaissance (Pacioli, Leonardo)"],
+    ["modern_revival", "Theosophie (Blavatsky); Anthroposophie (Steiner); Schwaller de Lubicz (ägyptisch-symbolisch); Robert Lawlor; Keith Critchlow; John Michell; Drunvalo Melchizedek; Leonora Leet; Randall Carlson"],
+    ["corpus_position", "Akzeptiert den belegten kulturübergreifenden Gebrauch geometrischer Verhältnisse in sakraler Architektur und den religiös-symbolischen Gebrauch bestimmter Formen; behandelt die esoterische Tradition der Heiligen Geometrie deskriptiv, ohne ihre stärksten metaphysisch-kausalen Behauptungen zu übernehmen; liest bestimmte, von der Allianz übermittelte geometrische Inhalte anhand der Quellen von Vorilhon und Sendy"],
+    ["principal_corpus_engagement", "Raëlianisches Unendlichkeits-Symbol (Davidstern + Swastika); proportionale Vorgaben für Stiftshütte und Bundeslade; Sendys Analyse des numerisch-geometrischen Gehalts von Platons *Timaios* 35b; kulturübergreifende geometrisch-symbolische Inhalte, gelesen als Teil der gelehrten Tradition"],
+    ["distinguished_from", "Reine Mathematik (geometrischer Gehalt ohne religiöse Bindung); Architektur (struktureller und ästhetischer Gebrauch); dekorative geometrische Kunst (Ornament ohne religiösen Rahmen); die stärksten Behauptungen einer „bewusstseinsverändernden Geometrie“ (deskriptiv behandelt, nicht übernommen)"],
+    ["status_in_framework", "Auf mehreren Ebenen behandelt; das belegte kulturübergreifende Muster wird als real betrachtet; die Lesart der Übermittlung durch die Allianz wird als ein vorsichtig formulierter Erklärungsrahmen neben gemeinsamer Kognition und Diffusion angeboten, nicht als gesicherte Tatsache"],
+]
 +++
 
 **Sacred Geometry** is the body of geometric forms, ratios, and proportions to
@@ -50,9 +52,9 @@ each should be handled. That specific ratios recur in sacred buildings and
 diagrams is well supported by architectural history and mathematical analysis.
 That those forms possess intrinsic metaphysical power, or encode a hidden
 universal wisdom, is a far stronger claim with far weaker support. The
-[Wheel of Heaven](../wheel-of-heaven/) {% claim(type="inferred", id="woh-claim-0058") %}framework accepts the documented pattern,
+[Wheel of Heaven](../wheel-of-heaven/) {% <claim type="inferred" id="woh-claim-0058"> %}framework accepts the documented pattern,
 engages the esoteric tradition as an adjacent body of scholarship, and reserves
-judgement on the strongest metaphysical claims{% end %} — while adding one reading of its
+judgement on the strongest metaphysical claims{% </claim> %} — while adding one reading of its
 own, offered as a working hypothesis rather than as fact: that part of the shared
 geometric knowledge was taught to early cultures rather than discovered
 independently.

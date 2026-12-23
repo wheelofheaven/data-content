@@ -24,23 +24,25 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Iconographic emblem; principal symbol of the Raëlian movement and the broader Wheel of Heaven framework"
-basic_form = "Two intertwined equilateral triangles forming a six-pointed star (the Star of David), with a central inscribed symbol representing the cyclic-temporal dimension"
-original_central_element = "Swastika (the form delivered by Yahweh at the December 13, 1973 contact; remains in use in Asian Raëlian movement branches)"
-modified_central_element = "Galaxy-shaped spiral (the modification authorized by the Elohim at Raël's 1990 suggestion; in use in Western Raëlian movement branches since 1991)"
-spatial_dimension = "Star of David (two intertwined triangles representing the Hermetic 'as above, so below' principle; the spatial-fractal-self-similar dimension of infinity)"
-temporal_dimension = "Swastika or galaxy-spiral (representing cyclic-eternal time; the temporal dimension of infinity)"
-source_status = "Delivered by Yahweh to Raël at the December 13, 1973 contact at Puy-de-Lassolas; engraved on the alliance craft and on Yahweh's suit; explicitly identified by Yahweh as containing 'all the wisdom in the world'"
-modification_date = "1990 (modification authorized); November 8, 1991 onward (Western branches in operational use)"
-modification_rationale = "(1) Facilitating the Israeli embassy negotiations initiated November 8, 1991; (2) respecting the sensitivities of Holocaust victims and the broader post-1945 European-North American complications around the swastika"
-distinguished_from = "The Star of David alone (with its own Jewish-tradition history); the swastika alone (with a long pre-Nazi religious history); the Infinity framework (which the symbol represents iconographically); the movement's other institutional symbols and emblems"
-status_in_source_material = "Documented; the principal passages establish both the symbol's form and Yahweh's framing of its meaning"
-principal_text = "*The Book Which Tells the Truth* (1974), 'Mankind: A Disease of the Universe' chapter and 'Watching Over the Chosen People' content; *Extra-Terrestrials Took Me to Their Planet* (1975), 'Neither God nor Soul' section; the *Message from the Designers* foreword by Anthony Grey treating the post-1990 modification"
+rows = [
+    ["type", "Iconographic emblem; principal symbol of the Raëlian movement and the broader Wheel of Heaven framework"],
+    ["basic_form", "Two intertwined equilateral triangles forming a six-pointed star (the Star of David), with a central inscribed symbol representing the cyclic-temporal dimension"],
+    ["original_central_element", "Swastika (the form delivered by Yahweh at the December 13, 1973 contact; remains in use in Asian Raëlian movement branches)"],
+    ["modified_central_element", "Galaxy-shaped spiral (the modification authorized by the Elohim at Raël's 1990 suggestion; in use in Western Raëlian movement branches since 1991)"],
+    ["spatial_dimension", "Star of David (two intertwined triangles representing the Hermetic 'as above, so below' principle; the spatial-fractal-self-similar dimension of infinity)"],
+    ["temporal_dimension", "Swastika or galaxy-spiral (representing cyclic-eternal time; the temporal dimension of infinity)"],
+    ["source_status", "Delivered by Yahweh to Raël at the December 13, 1973 contact at Puy-de-Lassolas; engraved on the alliance craft and on Yahweh's suit; explicitly identified by Yahweh as containing 'all the wisdom in the world'"],
+    ["modification_date", "1990 (modification authorized); November 8, 1991 onward (Western branches in operational use)"],
+    ["modification_rationale", "(1) Facilitating the Israeli embassy negotiations initiated November 8, 1991; (2) respecting the sensitivities of Holocaust victims and the broader post-1945 European-North American complications around the swastika"],
+    ["distinguished_from", "The Star of David alone (with its own Jewish-tradition history); the swastika alone (with a long pre-Nazi religious history); the Infinity framework (which the symbol represents iconographically); the movement's other institutional symbols and emblems"],
+    ["status_in_source_material", "Documented; the principal passages establish both the symbol's form and Yahweh's framing of its meaning"],
+    ["principal_text", "*The Book Which Tells the Truth* (1974), 'Mankind: A Disease of the Universe' chapter and 'Watching Over the Chosen People' content; *Extra-Terrestrials Took Me to Their Planet* (1975), 'Neither God nor Soul' section; the *Message from the Designers* foreword by Anthony Grey treating the post-1990 modification"],
+]
 +++
 
 The **Raëlian Symbol of Infinity** is the principal emblem of the Raëlian movement and the Wheel of Heaven framework: **two intertwined equilateral triangles forming a six-pointed star** (the Star of David) with a **central inscribed symbol** for the cyclic-temporal dimension. In the original form, delivered by Yahweh to Raël at the December 13, 1973 contact at Puy-de-Lassolas, that center is a **swastika**. A modified Western form, authorized by the Elohim at Raël's 1990 suggestion, replaces it with a **galaxy-shaped spiral** — a change made to ease the Israeli embassy negotiations initiated November 8, 1991 and to respect the sensitivities of Holocaust victims and the post-1945 European–North American complications around the swastika. The original form remains in use in Asian branches, where the swastika appears in nearly all Buddhist temples and carries no such complication.
 
-Yahweh assigns each element a meaning. {% claim(type="framework", id="woh-claim-0043") %}The **Star of David** encodes the **spatial dimension of infinity** through the Hermetic "as above, so below" principle — the same pattern of organization recurring, mirror-fashion, at every scale. The **swastika** (or, in the Western form, the **galaxy-spiral**) encodes the **temporal dimension** through the cyclic-eternal principle, in which the top becomes the bottom and the bottom the top.{% end %} The combined emblem distills the {% wiki(slug="mass-effect") %}Mass Effect{% end %}, Fractal Cosmology, and Infinity frameworks into one image, of which Yahweh says it "contains all the wisdom in the world."
+Yahweh assigns each element a meaning. {% <claim type="framework" id="woh-claim-0043"> %}The **Star of David** encodes the **spatial dimension of infinity** through the Hermetic "as above, so below" principle — the same pattern of organization recurring, mirror-fashion, at every scale. The **swastika** (or, in the Western form, the **galaxy-spiral**) encodes the **temporal dimension** through the cyclic-eternal principle, in which the top becomes the bottom and the bottom the top.{% </claim> %} The combined emblem distills the {% <wiki slug="mass-effect"> %}Mass Effect{% </wiki> %}, Fractal Cosmology, and Infinity frameworks into one image, of which Yahweh says it "contains all the wisdom in the world."
 
 The reading is source-grounded: the form and its meanings are stated explicitly across *The Book Which Tells the Truth* (1974) and *Extra-Terrestrials Took Me to Their Planet* (1975), with the 1990 modification documented in the *Message from the Designers* foreword by Anthony Grey. Where the corpus goes beyond the source — treating the emblem as the iconographic correlate of the wider Infinity architecture — it extends the given material rather than departing from it.
 

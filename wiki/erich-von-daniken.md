@@ -35,20 +35,22 @@ references = [
 ]
 
 [extra.infobox]
-type = "Author; principal populariser of the ancient-astronaut hypothesis"
-full_name = "Erich Anton Paul von Däniken"
-born = "14 April 1935, Zofingen, Switzerland"
-nationality = "Swiss"
-known_for = "*Chariots of the Gods?* (1968)"
-notable_works = "*Chariots of the Gods?* (1968); *Gods from Outer Space* / *Return to the Stars* (1970); *The Gold of the Gods* (1973); *The Eyes of the Sphinx* (1996)"
-output = "Some thirty books, translated into more than thirty languages, selling in the tens of millions"
-mainstream_status = "Rejected by mainstream archaeology and the history of religion as pseudoarchaeology (Story, Feder, Colavito)"
-relation_to_wheel = "The field's founder and populariser: the corpus shares his general direction — ancient 'gods' as embodied visitors — but declines his monument-led method and specific claims, grounding its reading in Sendy, Biglino, and the Raëlian *Message*"
+rows = [
+    ["type", "Author; principal populariser of the ancient-astronaut hypothesis"],
+    ["full_name", "Erich Anton Paul von Däniken"],
+    ["born", "14 April 1935, Zofingen, Switzerland"],
+    ["nationality", "Swiss"],
+    ["known_for", "*Chariots of the Gods?* (1968)"],
+    ["notable_works", "*Chariots of the Gods?* (1968); *Gods from Outer Space* / *Return to the Stars* (1970); *The Gold of the Gods* (1973); *The Eyes of the Sphinx* (1996)"],
+    ["output", "Some thirty books, translated into more than thirty languages, selling in the tens of millions"],
+    ["mainstream_status", "Rejected by mainstream archaeology and the history of religion as pseudoarchaeology (Story, Feder, Colavito)"],
+    ["relation_to_wheel", "The field's founder and populariser: the corpus shares his general direction — ancient 'gods' as embodied visitors — but declines his monument-led method and specific claims, grounding its reading in Sendy, Biglino, and the Raëlian *Message*"],
+]
 +++
 
 **Erich von Däniken** (born 1935) is the Swiss author whose *Chariots of the
 Gods?* (1968) launched the modern popular
-{% wiki(slug="ancient-astronaut-hypothesis") %}ancient-astronaut{% end %}
+{% <wiki slug="ancient-astronaut-hypothesis"> %}ancient-astronaut{% </wiki> %}
 genre and made the idea of prehistoric visitors a fixture of twentieth-century
 popular culture. More than any other single writer, he is the reason the phrase
 "ancient astronauts" means anything to a general reader: his books have sold in
@@ -82,7 +84,7 @@ current.
 
 Von Däniken's characteristic move is to catalogue apparent anomalies and to read
 each as a trace of visiting technology. The recurring exhibits are well known:
-the {% wiki(slug="list-of-megalithic-sites") %}megalithic sites{% end %} and
+the {% <wiki slug="list-of-megalithic-sites"> %}megalithic sites{% </wiki> %} and
 pyramids whose engineering he argues exceeds the means of their builders; the
 Nazca lines of Peru, read as runways or signalling grids laid out for craft in
 the air; the Piri Reis map, offered as evidence of an aerial survey of the
@@ -94,7 +96,7 @@ technological beings; strange episodes in the ancient record are memories of
 contact that the witnesses lacked the concepts to describe.
 
 The reading is, in the corpus's own vocabulary, a form of
-{% wiki(slug="neo-euhemerism") %}neo-euhemerism{% end %} — the treatment of the
+{% <wiki slug="neo-euhemerism"> %}neo-euhemerism{% </wiki> %} — the treatment of the
 gods of the old traditions as real figures later mythologised. What distinguishes
 von Däniken within that broader family is his emphasis on physical monuments and
 material anomalies rather than on close reading of texts, and the confidence with
@@ -147,18 +149,18 @@ exempt the field's founder from the same standard.
 
 Wheel of Heaven keeps a deliberate and precise distance. What it shares with von
 Däniken is the general direction: the identification of the ancient "gods" — the
-plural {% wiki(slug="elohim") %}Elohim{% end %} of the Hebrew Bible, the
-{% wiki(slug="anunnaki") %}Anunnaki{% end %} of the cuneiform record — with
+plural {% <wiki slug="elohim"> %}Elohim{% </wiki> %} of the Hebrew Bible, the
+{% <wiki slug="anunnaki"> %}Anunnaki{% </wiki> %} of the cuneiform record — with
 embodied visitors rather than with metaphors for transcendence. On that founding
 intuition the corpus and von Däniken agree, and the corpus credits him plainly as
 the man who put it before the world.
 
-{% claim(type="inferred", id="woh-claim-0068") %}What the corpus declines is the method and most of the specific claims.{% end %} Von
+{% <claim type="inferred" id="woh-claim-0068"> %}What the corpus declines is the method and most of the specific claims.{% </claim> %} Von
 Däniken reasons from monuments and material anomalies toward contact, and does
 so, on the mainstream reading the corpus accepts, loosely — assembling
 resemblances, understating human achievement, and presenting the merely
 suggestive as settled. The corpus grounds its own reading elsewhere: in the close
-philological line that runs from {% wiki(slug="jean-sendy") %}Jean Sendy{% end %}
+philological line that runs from {% <wiki slug="jean-sendy"> %}Jean Sendy{% </wiki> %}
 through Mauro Biglino, who work from the Hebrew text rather than from runways and
 maps, and in the Raëlian *Message* as its primary source. Sendy, who reached the
 literal plural-Elohim reading five years before *Chariots* appeared, gave von

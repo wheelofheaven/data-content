@@ -25,14 +25,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Сооружение эпохи Водолея, предназначенное для официального возвращения Элохим; место открытого контакта Элохим и людей"
-three_term_identification = "Новый Иерусалим (христианско-апокалиптическое название); Третий Храм (иудейско-историческое название); Посольство (рабочее название) — три названия одного здания"
-principal_source = "*Инопланетяне забрали меня на свою планету* (Ворильон, 1975), «Народу Израиля»; *Встретим инопланетян* (1979); *Послание от Создателей* (2005)"
-biblical_prefigurations = "Иезекииль 47:1–2 (вода из-под порога храма); Деяния 15:16 («восстановлю скинию Давидову»); Откровение 21:1–3 (нисходящий Новый Иерусалим)"
-original_location_preference = "Израиль, вблизи Иерусалима — место первоначальной эдемской операции"
-relocation_authorization = "Послание Яхве от 13 декабря 1997 года — разрешение добиваться экстерриториального статуса у любой страны после отказов Израиля; за Израилем сохраняется возможность «последнего шанса»"
-distinguished_from = "Посольство (рабочие характеристики, отдельная статья); Третий Храм (иудейско-историческая преемственность, отдельная статья); исторические Первый и Второй Храмы"
-status_in_framework = "Основополагающее сооружение эпохи Водолея; рабочий центр, из которого должно распространяться преображение эпохи"
+rows = [
+    ["type", "Сооружение эпохи Водолея, предназначенное для официального возвращения Элохим; место открытого контакта Элохим и людей"],
+    ["three_term_identification", "Новый Иерусалим (христианско-апокалиптическое название); Третий Храм (иудейско-историческое название); Посольство (рабочее название) — три названия одного здания"],
+    ["principal_source", "*Инопланетяне забрали меня на свою планету* (Ворильон, 1975), «Народу Израиля»; *Встретим инопланетян* (1979); *Послание от Создателей* (2005)"],
+    ["biblical_prefigurations", "Иезекииль 47:1–2 (вода из-под порога храма); Деяния 15:16 («восстановлю скинию Давидову»); Откровение 21:1–3 (нисходящий Новый Иерусалим)"],
+    ["original_location_preference", "Израиль, вблизи Иерусалима — место первоначальной эдемской операции"],
+    ["relocation_authorization", "Послание Яхве от 13 декабря 1997 года — разрешение добиваться экстерриториального статуса у любой страны после отказов Израиля; за Израилем сохраняется возможность «последнего шанса»"],
+    ["distinguished_from", "Посольство (рабочие характеристики, отдельная статья); Третий Храм (иудейско-историческая преемственность, отдельная статья); исторические Первый и Второй Храмы"],
+    ["status_in_framework", "Основополагающее сооружение эпохи Водолея; рабочий центр, из которого должно распространяться преображение эпохи"],
+]
 +++
 
 **New Jerusalem** is, in the Wheel of Heaven framework, one of three names — alongside
@@ -208,10 +210,10 @@ accept the identification of a Raëlian Embassy with Ezekiel's Third Temple, whi
 to belong to the messianic age rather than to a diplomatic residence in an unnamed
 country.
 
-The corpus does not dispute that these are the consensus positions. {% claim(type="framework", id="woh-claim-0016") %}It presents the
+The corpus does not dispute that these are the consensus positions. {% <claim type="framework" id="woh-claim-0016"> %}It presents the
 immanent, physical reading — the descending city as the Embassy, the Elohim's return as
 the event Revelation 21 preserves — as the framework's own: a claim explicit in the
-Raëlian canon and foreign to the scholarship.{% end %} The two readings are left standing beside
+Raëlian canon and foreign to the scholarship.{% </claim> %} The two readings are left standing beside
 each other. The corpus's reading does not require dismissing the mainstream symbolic or
 eschatological interpretation; it adds a reading the mainstream does not make, and is
 honest that the addition rests on the canon rather than on academic agreement.

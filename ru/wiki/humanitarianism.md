@@ -26,16 +26,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Раэлианское социально-экономическое учение; вторая из семи Новых заповедей, переданных Яхве Ворильону во время контакта в декабре 1973 года"
-principal_source = "*Книга, которая говорит правду* (Ворильон, 1974), шестая глава (Новые заповеди), раздел «Гуманитаризм»"
-core_articulation = "Отмена безусловной собственности в пользу аренды сроком на сорок девять лет; прекращение наследования, кроме семейного дома; равенство возможностей при рождении в сочетании с вознаграждением по заслугам в пределах одной жизни"
-scriptural_anchor = "Левит 25:8–23 (юбилей); субботний цикл семь раз по семь, дающий сорок девятый год освобождения; *«Землю не должно продавать навсегда, ибо Моя земля: вы пришельцы и поселенцы у Меня»* (Левит 25:23)"
-position_within_seven_commandments = "Вторая Новая заповедь; измерение собственности и наследования, наряду с Гениократией (управление), Мировым правительством (координация), Демилитаризацией (мир), Наукой как религией (религиозно-культурное), Развитием телепатии (познавательное) и Метафизическими разъяснениями (вероучительное)"
-distinguished_from = "Капитализм (допускает концентрацию богатства через наследование); коммунизм (по прочтению источника, потерпевший неудачу из-за отсутствия стимула); общепринятый гуманитаризм (общая этика гуманитарной помощи, отличная от раэлианского учения о Гуманитаризме с большой буквы)"
-parallel_contemporary_articulations = "Steiner-Vallentyne left-libertarian school (Hillel Steiner, Peter Vallentyne); Georgism (Henry George); Freiwirtschaft (Silvio Gesell); property-owning democracy (Rawls, Anderson); inheritance-reform scholarship (Piketty); Universal Basic Income (UBI) movement"
-parallel_cross_cultural_traditions = "Еврейский юбилей (Левит 25); раннехристианская общность имущества (Деяния 2, 4); монашеская общая собственность (бенедиктинцы, францисканцы); исламские закят и вакф; буддийская сангха; традиции общинной собственности коренных народов; утопические коммуны и израильский кибуц"
-status_in_framework = "Основополагающее раэлианское социально-экономическое учение; одна из семи Новых заповедей; направление для эпохи Водолея, а не немедленная реформа"
-principal_corpus_treatment = "*Книга, которая говорит правду* (Ворильон, 1974), шестая глава — основное изложение; позднейшее осмысление в более широкой рамке Новых заповедей"
+rows = [
+    ["type", "Раэлианское социально-экономическое учение; вторая из семи Новых заповедей, переданных Яхве Ворильону во время контакта в декабре 1973 года"],
+    ["principal_source", "*Книга, которая говорит правду* (Ворильон, 1974), шестая глава (Новые заповеди), раздел «Гуманитаризм»"],
+    ["core_articulation", "Отмена безусловной собственности в пользу аренды сроком на сорок девять лет; прекращение наследования, кроме семейного дома; равенство возможностей при рождении в сочетании с вознаграждением по заслугам в пределах одной жизни"],
+    ["scriptural_anchor", "Левит 25:8–23 (юбилей); субботний цикл семь раз по семь, дающий сорок девятый год освобождения; *«Землю не должно продавать навсегда, ибо Моя земля: вы пришельцы и поселенцы у Меня»* (Левит 25:23)"],
+    ["position_within_seven_commandments", "Вторая Новая заповедь; измерение собственности и наследования, наряду с Гениократией (управление), Мировым правительством (координация), Демилитаризацией (мир), Наукой как религией (религиозно-культурное), Развитием телепатии (познавательное) и Метафизическими разъяснениями (вероучительное)"],
+    ["distinguished_from", "Капитализм (допускает концентрацию богатства через наследование); коммунизм (по прочтению источника, потерпевший неудачу из-за отсутствия стимула); общепринятый гуманитаризм (общая этика гуманитарной помощи, отличная от раэлианского учения о Гуманитаризме с большой буквы)"],
+    ["parallel_contemporary_articulations", "Steiner-Vallentyne left-libertarian school (Hillel Steiner, Peter Vallentyne); Georgism (Henry George); Freiwirtschaft (Silvio Gesell); property-owning democracy (Rawls, Anderson); inheritance-reform scholarship (Piketty); Universal Basic Income (UBI) movement"],
+    ["parallel_cross_cultural_traditions", "Еврейский юбилей (Левит 25); раннехристианская общность имущества (Деяния 2, 4); монашеская общая собственность (бенедиктинцы, францисканцы); исламские закят и вакф; буддийская сангха; традиции общинной собственности коренных народов; утопические коммуны и израильский кибуц"],
+    ["status_in_framework", "Основополагающее раэлианское социально-экономическое учение; одна из семи Новых заповедей; направление для эпохи Водолея, а не немедленная реформа"],
+    ["principal_corpus_treatment", "*Книга, которая говорит правду* (Ворильон, 1974), шестая глава — основное изложение; позднейшее осмысление в более широкой рамке Новых заповедей"],
+]
 +++
 
 **Humanitarianism** is, in the Wheel of Heaven framework, the Raëlian doctrine
@@ -44,10 +46,10 @@ of property and inheritance — the second of the seven
 [Claude Vorilhon (Raël)](../rael/) during the December 1973 contact at the
 Puy-de-Lassolas crater and that Vorilhon recorded in
 [*The Book Which Tells the Truth*](../../library/the-book-which-tells-the-truth/)
-(1974). {% claim(type="framework", id="woh-claim-0049") %}Its proposal is stark: outright ownership is abolished in favour of
+(1974). {% <claim type="framework" id="woh-claim-0049"> %}Its proposal is stark: outright ownership is abolished in favour of
 forty-nine-year rental tenures, inheritance ends at the family home, and every
 person begins adult life on roughly equal financial footing, free thereafter to
-be rewarded for their own work rather than their parents'.{% end %} The forty-nine-year
+be rewarded for their own work rather than their parents'.{% </claim> %} The forty-nine-year
 term is not arbitrary — it is drawn directly from the Jubilee of Leviticus 25,
 whose cycle of seven sevens the source names as scriptural precedent.
 

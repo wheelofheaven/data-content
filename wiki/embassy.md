@@ -118,29 +118,31 @@ id = "loeb-interstellar"
 note = "Loeb's extension of the search-for-artifacts argument and the Galileo Project observational program."
 
 [extra.infobox]
-type = "Designated physical structure for the formal arrival of the Elohim alliance"
-basic_specifications = "≈4 km² site (1 km radius); conference room for 21; dining room for 21; seven guest rooms with separate bathrooms; swimming pool; landing platform for 12-m spacecraft; protective wall (max 2 stories); residence ≥1,000 m from the wall"
-legal_requirement = "Extraterritorial status granted by host country"
-preferred_original_location = "Israel near Jerusalem (per 1973-1974 source material)"
-current_authorization = "All nations of Earth (per the December 13, 1997 message from Yahweh)"
-identification_with_third_temple = "Yes; the source explicitly identifies the embassy as the Third Temple of Jewish apocalyptic tradition"
-prophetic_imagery = "Ezekiel 47:1-2; Acts 15:16; Isaiah 2:2-4; Micah 4:1-3"
-current_state_2026 = "2024 Memorandum of Collaboration with undisclosed national government; site acquisition phase 2025-2027; planning and construction 2027-2030"
-project_responsibility = "International Raëlian Movement; Daniel Turcotte as Raëlian guide responsible for the embassy project"
-distinguished_from = "The Solomonic First Temple; the Second Temple; the broader Apocalypse event; the Cosmic Competition framework"
-status_in_source_material = "Substantially source-grounded; detailed architectural specifications come directly from Raëlian source material"
-principal_text = "*The Book Which Tells the Truth* (Vorilhon/Raël, 1974), 'The New Commandments — Your Mission'; *Extra-Terrestrials Took Me to Their Planet* (1975); the December 13, 1997 message"
+rows = [
+    ["type", "Designated physical structure for the formal arrival of the Elohim alliance"],
+    ["basic_specifications", "≈4 km² site (1 km radius); conference room for 21; dining room for 21; seven guest rooms with separate bathrooms; swimming pool; landing platform for 12-m spacecraft; protective wall (max 2 stories); residence ≥1,000 m from the wall"],
+    ["legal_requirement", "Extraterritorial status granted by host country"],
+    ["preferred_original_location", "Israel near Jerusalem (per 1973-1974 source material)"],
+    ["current_authorization", "All nations of Earth (per the December 13, 1997 message from Yahweh)"],
+    ["identification_with_third_temple", "Yes; the source explicitly identifies the embassy as the Third Temple of Jewish apocalyptic tradition"],
+    ["prophetic_imagery", "Ezekiel 47:1-2; Acts 15:16; Isaiah 2:2-4; Micah 4:1-3"],
+    ["current_state_2026", "2024 Memorandum of Collaboration with undisclosed national government; site acquisition phase 2025-2027; planning and construction 2027-2030"],
+    ["project_responsibility", "International Raëlian Movement; Daniel Turcotte as Raëlian guide responsible for the embassy project"],
+    ["distinguished_from", "The Solomonic First Temple; the Second Temple; the broader Apocalypse event; the Cosmic Competition framework"],
+    ["status_in_source_material", "Substantially source-grounded; detailed architectural specifications come directly from Raëlian source material"],
+    ["principal_text", "*The Book Which Tells the Truth* (Vorilhon/Raël, 1974), 'The New Commandments — Your Mission'; *Extra-Terrestrials Took Me to Their Planet* (1975); the December 13, 1997 message"],
+]
 +++
 
 The **Embassy** is the designated physical structure, on land granted extraterritorial status by a host country, prepared to receive the formal arrival of the Elohim alliance and to host the meetings between the alliance and humanity's representatives that the arrival will inaugurate. It is the most concrete element of the Aquarian-age program the alliance has proposed, with architectural specifications given in the 1973 contact between Yahweh and Raël (Claude Vorilhon) at the Roc Plat crater of Clermont-Ferrand and elaborated in later communications. It is the **physical-operational center** at which the projected Aquarian-age inheritance event will occur — where the alliance's accumulated knowledge will be transmitted to humanity after its open return, and from which the Aquarian-age transformation will operate across the following centuries.
 
 The specifications — enumerated in full under *In primary sources* below — cover the site (roughly 4 km² with at least a 1 km radius, extraterritorial status, air space free of military or radar surveillance), the operational facilities (conference and dining rooms for 21, seven guest rooms with separate bathrooms, a swimming pool, a roof-terrace landing platform for a 12-metre alliance craft), and the security features (a metal door sealing the alliance area under the terrace, an aseptic chamber, walls blocking any exterior view). They reflect a structure that must house two species — humans and Elohim, biologically similar but with distinct biochemistries requiring aseptic separation — and serve both the ceremonial inheritance event and the millennia of alliance-humanity meetings the source projects.
 
-{% claim(type="framework", id="woh-claim-0016") %}The embassy's identification with the Jewish prophetic-apocalyptic **Third Temple** is central.{% end %} The source names the embassy as the Third Temple, the successor, in Jewish expectation, to the Solomonic First Temple (built c. 950 BCE, destroyed by the Babylonians in 586 BCE) and the Second Temple (built c. 516 BCE, expanded by Herod, destroyed by the Romans in 70 CE); the corpus draws no line of reception sites running from those temples to the embassy (the canon calls Solomon's Temple « la première résidence pour l'accueil des Elohim », TBWTT-3:102, but says nothing of a succession). The original preference was Israel near Jerusalem — the site of the alliance's original Eden operation and of the extended Eden-lineage human project. The framework reads **Ezekiel 47:1-2** (waters issuing from the threshold of the temple) as the direct prefiguration of the embassy's role: the temple as the source from which the Aquarian-age waters of understanding flow outward, transforming the world they reach.{{ footnote(id="3") }} Israel has not granted the requested extraterritorial status across formal requests from 1991 onward, and the December 13, 1997 message from Yahweh authorized the Raëlian movement to seek it from "all nations on Earth," with Israel keeping only a final option to grant before the embassy is built elsewhere.{{ footnote(id="4") }}
+{% <claim type="framework" id="woh-claim-0016"> %}The embassy's identification with the Jewish prophetic-apocalyptic **Third Temple** is central.{% </claim> %} The source names the embassy as the Third Temple, the successor, in Jewish expectation, to the Solomonic First Temple (built c. 950 BCE, destroyed by the Babylonians in 586 BCE) and the Second Temple (built c. 516 BCE, expanded by Herod, destroyed by the Romans in 70 CE); the corpus draws no line of reception sites running from those temples to the embassy (the canon calls Solomon's Temple « la première résidence pour l'accueil des Elohim », TBWTT-3:102, but says nothing of a succession). The original preference was Israel near Jerusalem — the site of the alliance's original Eden operation and of the extended Eden-lineage human project. The framework reads **Ezekiel 47:1-2** (waters issuing from the threshold of the temple) as the direct prefiguration of the embassy's role: the temple as the source from which the Aquarian-age waters of understanding flow outward, transforming the world they reach.{{ <footnote id="3" /> }} Israel has not granted the requested extraterritorial status across formal requests from 1991 onward, and the December 13, 1997 message from Yahweh authorized the Raëlian movement to seek it from "all nations on Earth," with Israel keeping only a final option to grant before the embassy is built elsewhere.{{ <footnote id="4" /> }}
 
 As of 2026 the project is at the most advanced stage in its half-century history, after three decades of diplomatic engagement (detailed under *The history of the embassy project* below) — most significantly the 2024 Memorandum of Collaboration signed with an undisclosed national government, with construction projected for 2027–2030. The corpus registers this timeline without endorsing its dates — progress depends on the diplomatic negotiations and host-country conditions — but treats the project's existence and current stage as present facts.
 
-The embassy is the most **source-grounded** element of the corpus's apparatus.{{ footnote(id="1") }} Unlike the Cosmic Competition, the Doubled Signature, and the Cosmic Chain — which involve corpus construction beyond the source material — its specifications, location, requirements, and projected role come straight from the Raëlian sources; the corpus mainly integrates them with the Aquarian-age framework. Its construction timeline is organizational history, not a test of the canon's premise.{{ footnote(id="2") }}
+The embassy is the most **source-grounded** element of the corpus's apparatus.{{ <footnote id="1" /> }} Unlike the Cosmic Competition, the Doubled Signature, and the Cosmic Chain — which involve corpus construction beyond the source material — its specifications, location, requirements, and projected role come straight from the Raëlian sources; the corpus mainly integrates them with the Aquarian-age framework. Its construction timeline is organizational history, not a test of the canon's premise.{{ <footnote id="2" /> }}
 
 ## Etymology and naming
 
@@ -178,7 +180,7 @@ As an operational project the embassy is largely a Raëlian-movement initiative;
 
 **The Second Temple** was begun c. 538 BCE after the Exile and largely complete by 516 BCE; Herod the Great expanded it from c. 20 BCE (the "Herodian Temple"), and the Romans under Titus destroyed it in 70 CE during the Jewish Revolt.
 
-**The Third Temple in Jewish prophetic tradition.** Prophetic-apocalyptic tradition has long anticipated a Third Temple in the messianic age, with material across the prophetic books (particularly the "Ezekiel's Temple" of Ezekiel 40–48){{ cite(id="halperin-faces-of-the-chariot", text="[1]", title="Halperin, *The Faces of the Chariot* (1988) — the reception of Ezekiel's temple vision") }} and the rabbinic-apocalyptic tradition.{{ cite(id="maimonides-mishneh-torah", text="[2]", title="Maimonides, *Mishneh Torah, Hilchot Melachim* 11:1 — the Temple in the messianic age") }}
+**The Third Temple in Jewish prophetic tradition.** Prophetic-apocalyptic tradition has long anticipated a Third Temple in the messianic age, with material across the prophetic books (particularly the "Ezekiel's Temple" of Ezekiel 40–48){{ <cite id="halperin-faces-of-the-chariot" text="[1]" title="Halperin, *The Faces of the Chariot* (1988) — the reception of Ezekiel's temple vision" /> }} and the rabbinic-apocalyptic tradition.{{ <cite id="maimonides-mishneh-torah" text="[2]" title="Maimonides, *Mishneh Torah, Hilchot Melachim* 11:1 — the Temple in the messianic age" /> }}
 
 **Contemporary Jewish positions** range from the Temple Movement, which presses for active preparation, through traditional views that place construction in the messianic age but not by ordinary human initiative, to secular-Israeli views that regard it as politically destabilizing. Mainstream Jewish scholarship does not engage the embassy project directly, and broadly does not accept its identification with the Third Temple.
 
@@ -190,9 +192,9 @@ Christian theology has produced two millennia of scholarship on the Parousia (th
 
 Extraterritorial-status arrangements for diplomatic missions are well developed in international law.
 
-**The Vienna Convention on Diplomatic Relations** (signed 1961, in force 1964) is the principal framework for diplomatic missions and extraterritorial status, setting mission protocols and the immunities and privileges of diplomatic personnel.{{ cite(id="vienna-convention-diplomatic-relations", text="[3]", title="Vienna Convention on Diplomatic Relations (1961)") }}
+**The Vienna Convention on Diplomatic Relations** (signed 1961, in force 1964) is the principal framework for diplomatic missions and extraterritorial status, setting mission protocols and the immunities and privileges of diplomatic personnel.{{ <cite id="vienna-convention-diplomatic-relations" text="[3]" title="Vienna Convention on Diplomatic Relations (1961)" /> }}
 
-**Vatican City** is the principal example of a sovereign extraterritorial entity — about 0.49 km² within Rome, the spiritual and administrative center of the Roman Catholic Church, established by the Lateran Treaty of 1929, which granted the Holy See full sovereignty over the territory.{{ cite(id="lateran-treaty", text="[4]", title="Lateran Treaty (1929) — establishing Vatican City State") }}
+**Vatican City** is the principal example of a sovereign extraterritorial entity — about 0.49 km² within Rome, the spiritual and administrative center of the Roman Catholic Church, established by the Lateran Treaty of 1929, which granted the Holy See full sovereignty over the territory.{{ <cite id="lateran-treaty" text="[4]" title="Lateran Treaty (1929) — establishing Vatican City State" /> }}
 
 **Sovereign Military Order of Malta** is a sovereign subject of international law without controlling territory in the conventional sense, holding extraterritorial properties in Rome and diplomatic relationships worldwide.
 
@@ -206,7 +208,7 @@ Extraterrestrial contact has drawn recent academic and governmental attention, t
 
 ### The 1973-1974 specifications
 
-The principal source for the specifications is "The New Commandments — Your Mission" in *The Book Which Tells the Truth* (Vorilhon/Raël, 1974).{{ cite(id="the-book-which-tells-the-truth", text="[5]", title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974), 'The New Commandments — Your Mission' — the embassy specifications") }} It details the residence (maximum two stories, at least 1,000 metres from the park walls, screened by an inner barrier of trees and bushes, with two entrances of its own), the surrounding park (walls preventing any exterior view, two entrances in the wall — one south, one north), the facilities (seven guest rooms each with a separate bathroom, a conference room and a dining room for 21, a swimming pool, a roof terrace able to receive a 12-metre-diameter craft), the air-space restriction (no military or radar surveillance), the extraterritorial-status requirement, and the prophet's own permitted residence there with his wife, children, servants, and invited guests.
+The principal source for the specifications is "The New Commandments — Your Mission" in *The Book Which Tells the Truth* (Vorilhon/Raël, 1974).{{ <cite id="the-book-which-tells-the-truth" text="[5]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974), 'The New Commandments — Your Mission' — the embassy specifications" /> }} It details the residence (maximum two stories, at least 1,000 metres from the park walls, screened by an inner barrier of trees and bushes, with two entrances of its own), the surrounding park (walls preventing any exterior view, two entrances in the wall — one south, one north), the facilities (seven guest rooms each with a separate bathroom, a conference room and a dining room for 21, a swimming pool, a roof terrace able to receive a 12-metre-diameter craft), the air-space restriction (no military or radar surveillance), the extraterritorial-status requirement, and the prophet's own permitted residence there with his wife, children, servants, and invited guests.
 
 Security features separate the alliance-officer area from the human area: the seven rooms sit directly under the terrace, sealed by a thick metal door (lockable from inside, kept permanently closed), with an aseptic chamber at the conference-room entrance for biosecurity.
 
@@ -216,7 +218,7 @@ The source also sets out supporting practices: a national representative in each
 
 ### The 1975 Roc Plat second contact
 
-The main elaborations appear in *Extra-Terrestrials Took Me to Their Planet* (Vorilhon/Raël, 1975), recording the second contact between Raël and the alliance on October 7, 1975 at Roc Plat.{{ cite(id="extraterrestrials-took-me-to-their-planet", text="[6]", title="Vorilhon (Raël), *Extra-Terrestrials Took Me to Their Planet* (1975) — the Roc Plat second-contact elaborations") }} They clarify the embassy's role and name Raël as the prophet responsible for organizing the project.
+The main elaborations appear in *Extra-Terrestrials Took Me to Their Planet* (Vorilhon/Raël, 1975), recording the second contact between Raël and the alliance on October 7, 1975 at Roc Plat.{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[6]" title="Vorilhon (Raël), *Extra-Terrestrials Took Me to Their Planet* (1975) — the Roc Plat second-contact elaborations" /> }} They clarify the embassy's role and name Raël as the prophet responsible for organizing the project.
 
 On Raël's role: "You are the one whose coming was announced in all the religions by the ancient prophets, our representatives. You are the one who will bring back the shepherds' flock before the water is spilled, the one who will bring back to their creators those they have created."
 
@@ -386,11 +388,11 @@ The alliance's home-world residence is the seat of its day-to-day activity — *
 
 Extraterrestrial contact has drawn recent academic and governmental attention, reshaping the landscape in which the embassy project operates.
 
-**Christopher Mellon** (former Deputy Assistant Secretary of Defense for Intelligence) has been a leading advocate for UAP (Unidentified Aerial Phenomena) transparency, with op-eds and policy advocacy across 2017–2025.{{ footnote(id="5") }}
+**Christopher Mellon** (former Deputy Assistant Secretary of Defense for Intelligence) has been a leading advocate for UAP (Unidentified Aerial Phenomena) transparency, with op-eds and policy advocacy across 2017–2025.{{ <footnote id="5" /> }}
 
-**Luis Elizondo** (former director of the U.S. Department of Defense's Advanced Aerospace Threat Identification Program, AATIP) rose to prominence after the December 2017 *New York Times* articles on AATIP and the Tom DeLonge / To the Stars Academy disclosures. His 2024 book *Imminent: Inside the Pentagon's Hunt for UFOs* documented the government's UAP investigation programs.{{ cite(id="elizondo-imminent", text="[7]", title="Elizondo, *Imminent: Inside the Pentagon's Hunt for UFOs* (2024)") }}
+**Luis Elizondo** (former director of the U.S. Department of Defense's Advanced Aerospace Threat Identification Program, AATIP) rose to prominence after the December 2017 *New York Times* articles on AATIP and the Tom DeLonge / To the Stars Academy disclosures. His 2024 book *Imminent: Inside the Pentagon's Hunt for UFOs* documented the government's UAP investigation programs.{{ <cite id="elizondo-imminent" text="[7]" title="Elizondo, *Imminent: Inside the Pentagon's Hunt for UFOs* (2024)" /> }}
 
-**David Grusch** (former U.S. intelligence officer, retired) testified to the U.S. House Oversight Committee on July 26, 2023 about alleged government UAP retrieval programs, driving much of the subsequent congressional and media engagement.{{ cite(id="grusch-congressional-testimony", text="[8]", title="Grusch, Testimony to the U.S. House Oversight Committee (July 26, 2023)") }}
+**David Grusch** (former U.S. intelligence officer, retired) testified to the U.S. House Oversight Committee on July 26, 2023 about alleged government UAP retrieval programs, driving much of the subsequent congressional and media engagement.{{ <cite id="grusch-congressional-testimony" text="[8]" title="Grusch, Testimony to the U.S. House Oversight Committee (July 26, 2023)" /> }}
 
 **Congressional hearings.** Congress held multiple UAP hearings across 2022–2025 with bipartisan engagement; the 2023 UAP Disclosure Act, though heavily amended in committee, marked serious engagement with the disclosure question.
 
@@ -402,7 +404,7 @@ Academic work on UAP has grown in recent years.
 
 **The Stanford Sol Foundation** (established 2023, led by Garry Nolan and Peter Skafish) engages UAP questions through conferences and publications, focused on the empirical phenomena rather than religious-prophetic frameworks.
 
-**The Harvard Galileo Project** (established 2021, led by Avi Loeb) conducts empirical research on UAP and extraterrestrial intelligence, centered on observational methodology, across 2021–2025.{{ cite(id="loeb-extraterrestrial", text="[9]", title="Loeb, *Extraterrestrial* (2021) — the ʻOumuamua argument") }}{{ cite(id="loeb-interstellar", text="[10]", title="Loeb, *Interstellar* (2023) — the Galileo Project") }}
+**The Harvard Galileo Project** (established 2021, led by Avi Loeb) conducts empirical research on UAP and extraterrestrial intelligence, centered on observational methodology, across 2021–2025.{{ <cite id="loeb-extraterrestrial" text="[9]" title="Loeb, *Extraterrestrial* (2021) — the ʻOumuamua argument" /> }}{{ <cite id="loeb-interstellar" text="[10]" title="Loeb, *Interstellar* (2023) — the Galileo Project" /> }}
 
 **Other work** spans conferences and initiatives across many universities and organizations, as the field expands from its former peripheral status. The framework is structurally compatible with academic UAP studies on the empirical question while extending well beyond what they address.
 
@@ -456,7 +458,7 @@ The Christian tradition preserves rich material on the **Parousia** (the project
 
 **Later development.** Christian theology has elaborated the Parousia across two millennia — the amillennialist, premillennialist, and postmillennialist frameworks within Protestantism; Catholic and Orthodox positions on its place in eschatology; and contemporary historical-theological scholarship.
 
-The corpus notes the resemblance between the Parousia and the canon's expected return, which the canon itself addresses to the Christian reader ("you have reread a hundred times that Jesus would return", ETTMTTP-3:226).{{ cite(id="wright-resurrection-son-of-god", text="[11]", title="Wright, *The Resurrection of the Son of God* (2003) — resurrection and Parousia") }}{{ cite(id="sandt-zangenberg-matthew-james-didache", text="[12]", title="van de Sandt & Zangenberg, *Matthew, James, and Didache* (2008)") }}
+The corpus notes the resemblance between the Parousia and the canon's expected return, which the canon itself addresses to the Christian reader ("you have reread a hundred times that Jesus would return", ETTMTTP-3:226).{{ <cite id="wright-resurrection-son-of-god" text="[11]" title="Wright, *The Resurrection of the Son of God* (2003) — resurrection and Parousia" /> }}{{ <cite id="sandt-zangenberg-matthew-james-didache" text="[12]" title="van de Sandt & Zangenberg, *Matthew, James, and Didache* (2008)" /> }}
 
 ### Islamic Mahdi traditions
 
@@ -468,7 +470,7 @@ The Islamic tradition preserves rich material on anticipated figures.
 
 **Mahdi and Isa.** Various traditions develop the coordinated arrival of both figures.
 
-The corpus notes the resemblance between the Mahdi and Isa traditions and the canon's expected return.{{ cite(id="sachedina-islamic-messianism", text="[13]", title="Sachedina, *Islamic Messianism* (1981) — the Mahdi in Twelver Shi'ism") }}{{ cite(id="cook-muslim-apocalyptic", text="[14]", title="Cook, *Studies in Muslim Apocalyptic* (2002)") }}
+The corpus notes the resemblance between the Mahdi and Isa traditions and the canon's expected return.{{ <cite id="sachedina-islamic-messianism" text="[13]" title="Sachedina, *Islamic Messianism* (1981) — the Mahdi in Twelver Shi'ism" /> }}{{ <cite id="cook-muslim-apocalyptic" text="[14]" title="Cook, *Studies in Muslim Apocalyptic* (2002)" /> }}
 
 ### Buddhist Maitreya tradition
 
@@ -480,22 +482,22 @@ The Buddhist tradition preserves the **Maitreya** — the next Buddha after Śā
 
 ### Hindu Kalki avatar
 
-The Hindu tradition preserves the **Kalki avatar** — the tenth and final avatar of Vishnu, expected at the end of the present Kali Yuga to restore righteousness. Puranic texts describe him appearing on a white horse, wielding a sword, conducting the cleansing that ends the Kali Yuga and begins the Satya Yuga. Kalki operates within Hindu cyclic cosmology (treated more fully in the [Cosmic Chain](../cosmic-chain/) entry), marking the transition between cosmic ages. The corpus notes its resemblance to the canon's expected return, in Hindu cosmological terms.{{ cite(id="doniger-the-hindus", text="[15]", title="Doniger, *The Hindus: An Alternative History* (2009) — the Kalki avatar") }}
+The Hindu tradition preserves the **Kalki avatar** — the tenth and final avatar of Vishnu, expected at the end of the present Kali Yuga to restore righteousness. Puranic texts describe him appearing on a white horse, wielding a sword, conducting the cleansing that ends the Kali Yuga and begins the Satya Yuga. Kalki operates within Hindu cyclic cosmology (treated more fully in the [Cosmic Chain](../cosmic-chain/) entry), marking the transition between cosmic ages. The corpus notes its resemblance to the canon's expected return, in Hindu cosmological terms.{{ <cite id="doniger-the-hindus" text="[15]" title="Doniger, *The Hindus: An Alternative History* (2009) — the Kalki avatar" /> }}
 
 ### Zoroastrian Saoshyant
 
-The Zoroastrian tradition preserves the **Saoshyant** — the savior figure (or three successive saviors) who conducts the renewal at the end of the present cosmic age. The Avesta, Pahlavi literature, and later traditions develop it in detail; the principal figure, Astvat-ereta, conducts the *frashokereti* (cosmic renewal), restoring the cosmos to its original perfect state. The Saoshyant is widely held to have shaped Jewish, Christian, and Islamic eschatology, especially through the Persian period of Israelite history and the Hellenistic religious synthesis. The corpus notes its resemblance to the canon's expected return; that influence on Western eschatology also means that several of the resemblances between traditions are shared descent among the traditions themselves.{{ cite(id="boyce-zoroastrians", text="[16]", title="Boyce, *Zoroastrians* (2001) — the Saoshyant and frashokereti") }}
+The Zoroastrian tradition preserves the **Saoshyant** — the savior figure (or three successive saviors) who conducts the renewal at the end of the present cosmic age. The Avesta, Pahlavi literature, and later traditions develop it in detail; the principal figure, Astvat-ereta, conducts the *frashokereti* (cosmic renewal), restoring the cosmos to its original perfect state. The Saoshyant is widely held to have shaped Jewish, Christian, and Islamic eschatology, especially through the Persian period of Israelite history and the Hellenistic religious synthesis. The corpus notes its resemblance to the canon's expected return; that influence on Western eschatology also means that several of the resemblances between traditions are shared descent among the traditions themselves.{{ <cite id="boyce-zoroastrians" text="[16]" title="Boyce, *Zoroastrians* (2001) — the Saoshyant and frashokereti" /> }}
 
 ### Indigenous return-of-creators traditions
 
 Various indigenous traditions preserve material on anticipated returns of creator-figures.
 
-**Mesoamerican Quetzalcoatl.** The Aztec and wider Mesoamerican tradition preserves the return of Quetzalcoatl (the feathered serpent deity), which carried weight early in the Spanish conquest — Moctezuma II reportedly first identifying Cortés as Quetzalcoatl returning, though scholarship has since debated that account.{{ cite(id="carrasco-quetzalcoatl", text="[17]", title="Carrasco, *Quetzalcoatl and the Irony of Empire* (1982) — the return-prophecy") }}
+**Mesoamerican Quetzalcoatl.** The Aztec and wider Mesoamerican tradition preserves the return of Quetzalcoatl (the feathered serpent deity), which carried weight early in the Spanish conquest — Moctezuma II reportedly first identifying Cortés as Quetzalcoatl returning, though scholarship has since debated that account.{{ <cite id="carrasco-quetzalcoatl" text="[17]" title="Carrasco, *Quetzalcoatl and the Irony of Empire* (1982) — the return-prophecy" /> }}
 
 **Other traditions** across many regions — Polynesian, North American, South American, African, Australian Aboriginal, and others — preserve return-of-creator content in their own terms. The corpus notes their resemblance to the canon's expected return, each in its own cultural terms.
 
 ### The resemblance
 
-The traditions' return expectations resemble the canon's: a returning figure or party, a renewal at the turn of an age, in several cases a sanctuary prepared for the arrival. The corpus records this as resemblance, not as evidence of an underlying reality.{{ footnote(id="6") }} The canon itself makes one identification — the embassy as the Third Temple — and addresses several traditions' expectations in its own words, calling on the Christian, the child of Israel, the Buddhist, and the Muslim to recognize their own expectation in its message (ETTMTTP-3:226–229); it says of the Buddhist writings only that they indicate "the new Buddha must be born in the West" (ETTMTTP-3:228). The name Maitreya belongs to Raël's post-canon writings, not to the canon.
+The traditions' return expectations resemble the canon's: a returning figure or party, a renewal at the turn of an age, in several cases a sanctuary prepared for the arrival. The corpus records this as resemblance, not as evidence of an underlying reality.{{ <footnote id="6" /> }} The canon itself makes one identification — the embassy as the Third Temple — and addresses several traditions' expectations in its own words, calling on the Christian, the child of Israel, the Buddhist, and the Muslim to recognize their own expectation in its message (ETTMTTP-3:226–229); it says of the Buddhist writings only that they indicate "the new Buddha must be born in the West" (ETTMTTP-3:228). The name Maitreya belongs to Raël's post-canon writings, not to the canon.
 
 Mainstream scholarship explains the recurrence through each tradition's internal development and through diffusion — Zoroastrian eschatology's influence on Jewish, Christian, and Islamic expectation is the best-documented channel — and the corpus does not set that explanation aside. The resemblance places the traditions beside the canon's expected return for comparison; it does not show that they remember the same events.

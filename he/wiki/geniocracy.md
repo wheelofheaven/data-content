@@ -26,16 +26,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "דוקטרינת ממשל ראליאנית; הראשונה משבע המצוות החדשות שנמסרו לוורילון במגע של דצמבר 1973"
-principal_source = "*הספר המגלה את האמת* (וורילון, 1974), הפרק השישי (המצוות החדשות), הסעיף שכותרתו גניוקרטיה; *Géniocratie* (וורילון, 1977), הניסוח השיטתי הייעודי"
-core_articulation = "'דמוקרטיה סלקטיבית' השוקלת זכאות פוליטית לפי אינטליגנציה מדודה — זכות ההצבעה שמורה למי שנמצאים לפחות 10% מעל ממוצע האוכלוסייה, ומשרה ציבורית למי שנמצאים לפחות 50% מעליו"
-position_within_seven_commandments = "המצווה החדשה הראשונה; ממד הממשל, לצד ההומניטריזם, ממשלה עולמית, פירוז, המדע כדת, טיפוח הטלפתיה וההבהרות המטפיזיות"
-principal_argument_structure = "דמוקרטיה של זכות בחירה כללית שוקלת כל קול באופן שווה בלי קשר ליכולת הבוחר להבין את הסוגיות; שלטון הרוב גובר לעתים קרובות על ידע מומחה (הדוגמה של קופרניקוס); מטפורת תאי הגוף גורסת שהשיפוט הפוליטי צריך להיות בידי המצוידים לו; מבחנים פסיכומטריים מספקים את קריטריון הזכאות"
-distinguished_from = "דמוקרטיה של זכות בחירה כללית (שוקלת כל הקולות באופן שווה); אריסטוקרטיה (סמכות תורשתית); פלוטוקרטיה (סמכות מבוססת עושר); מונרכיה (שליט תורשתי יחיד); תאוקרטיה (סמכות דתית); טכנוקרטיה (מומחיות טכנית מתמחה ולא אינטליגנציה כללית); מריטוקרטיה (הישגים מוכחים ולא אינטליגנציה מדודה)"
-parallel_contemporary_articulations = "Plato's philosopher-kings (*Republic*); Confucian meritocratic civil-service tradition; twentieth-century technocracy movement (Howard Scott); Bertrand Russell's scientific-oligarchy engagement; epistocracy tradition (Jason Brennan, David Estlund); John Stuart Mill's plural-voting proposal; Robert Heinlein's political articulations; Singapore meritocratic-governance experiment"
-mainstream_critical_engagement = "תוקף המדידה (סטיבן ג'יי גולד, *The Mismeasure of Man*); הקשרים אאוגניים היסטוריים (גלטון והתיעוד של המאה העשרים); התנגדויות דמוקרטיות־שוויוניות (הברמאס, רולס, וולצר); יישום מעשי והסיכון להשתלטות"
-status_in_framework = "דוקטרינת ממשל ראליאנית יסודית; הראשונה משבע המצוות החדשות; אוריינטציה כיוונית לעידן הדלי ולא רפורמה מיידית"
-principal_corpus_treatment = "*הספר המגלה את האמת* (וורילון, 1974), הפרק השישי — הניסוח העיקרי; *Géniocratie* (וורילון, 1977) — ההצגה השיטתית הייעודית; הקשר מאוחר יותר בתוך מסגרת המצוות החדשות הרחבה"
+rows = [
+    ["type", "דוקטרינת ממשל ראליאנית; הראשונה משבע המצוות החדשות שנמסרו לוורילון במגע של דצמבר 1973"],
+    ["principal_source", "*הספר המגלה את האמת* (וורילון, 1974), הפרק השישי (המצוות החדשות), הסעיף שכותרתו גניוקרטיה; *Géniocratie* (וורילון, 1977), הניסוח השיטתי הייעודי"],
+    ["core_articulation", "'דמוקרטיה סלקטיבית' השוקלת זכאות פוליטית לפי אינטליגנציה מדודה — זכות ההצבעה שמורה למי שנמצאים לפחות 10% מעל ממוצע האוכלוסייה, ומשרה ציבורית למי שנמצאים לפחות 50% מעליו"],
+    ["position_within_seven_commandments", "המצווה החדשה הראשונה; ממד הממשל, לצד ההומניטריזם, ממשלה עולמית, פירוז, המדע כדת, טיפוח הטלפתיה וההבהרות המטפיזיות"],
+    ["principal_argument_structure", "דמוקרטיה של זכות בחירה כללית שוקלת כל קול באופן שווה בלי קשר ליכולת הבוחר להבין את הסוגיות; שלטון הרוב גובר לעתים קרובות על ידע מומחה (הדוגמה של קופרניקוס); מטפורת תאי הגוף גורסת שהשיפוט הפוליטי צריך להיות בידי המצוידים לו; מבחנים פסיכומטריים מספקים את קריטריון הזכאות"],
+    ["distinguished_from", "דמוקרטיה של זכות בחירה כללית (שוקלת כל הקולות באופן שווה); אריסטוקרטיה (סמכות תורשתית); פלוטוקרטיה (סמכות מבוססת עושר); מונרכיה (שליט תורשתי יחיד); תאוקרטיה (סמכות דתית); טכנוקרטיה (מומחיות טכנית מתמחה ולא אינטליגנציה כללית); מריטוקרטיה (הישגים מוכחים ולא אינטליגנציה מדודה)"],
+    ["parallel_contemporary_articulations", "Plato's philosopher-kings (*Republic*); Confucian meritocratic civil-service tradition; twentieth-century technocracy movement (Howard Scott); Bertrand Russell's scientific-oligarchy engagement; epistocracy tradition (Jason Brennan, David Estlund); John Stuart Mill's plural-voting proposal; Robert Heinlein's political articulations; Singapore meritocratic-governance experiment"],
+    ["mainstream_critical_engagement", "תוקף המדידה (סטיבן ג'יי גולד, *The Mismeasure of Man*); הקשרים אאוגניים היסטוריים (גלטון והתיעוד של המאה העשרים); התנגדויות דמוקרטיות־שוויוניות (הברמאס, רולס, וולצר); יישום מעשי והסיכון להשתלטות"],
+    ["status_in_framework", "דוקטרינת ממשל ראליאנית יסודית; הראשונה משבע המצוות החדשות; אוריינטציה כיוונית לעידן הדלי ולא רפורמה מיידית"],
+    ["principal_corpus_treatment", "*הספר המגלה את האמת* (וורילון, 1974), הפרק השישי — הניסוח העיקרי; *Géniocratie* (וורילון, 1977) — ההצגה השיטתית הייעודית; הקשר מאוחר יותר בתוך מסגרת המצוות החדשות הרחבה"],
+]
 +++
 
 **Geniocracy** (from Latin *genius*, "innate ability, natural talent," and
@@ -45,10 +47,10 @@ the first of the seven [New Commandments](../new-commandments/) that
 [Yahweh](../yahweh/) delivered to [Raël](../rael/) (Claude Vorilhon) during the
 December 1973 contact and that Vorilhon recorded in
 [*The Book Which Tells the Truth*](../../library/the-book-which-tells-the-truth/)
-(1974). {% claim(type="framework", id="woh-claim-0032") %}The doctrine proposes what its source calls a "selective democracy": the
+(1974). {% <claim type="framework" id="woh-claim-0032"> %}The doctrine proposes what its source calls a "selective democracy": the
 right to vote reserved for those whose measured intelligence is at least ten
 percent above the population average, and eligibility for public office reserved
-for those at least fifty percent above it.{% end %} Vorilhon set the doctrine out at
+for those at least fifty percent above it.{% </claim> %} Vorilhon set the doctrine out at
 length in a dedicated 1977 book, *Géniocratie* (English: *Geniocracy: Government
 of the People, for the People, by the Geniuses*), and founded the **Movement for
 Worldwide Geniocracy** the same year.

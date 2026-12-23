@@ -26,16 +26,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "前現代所報告之近距離接觸與空中現象的參考目錄"
-scope = "約公元前 1460 年至公元 1499 年（前現代、哥倫布接觸之前、科學革命之前的時期）"
-principal_source = "Jacques Vallée 與 Chris Aubeck，*Wonders in the Sky: Unexplained Aerial Objects from Antiquity to Modern Times*（Tarcher/Penguin，2009）"
-classification_instrument = "J·艾倫·海尼克的近距離接觸分類（CE1–CE5，1972 年及其後的增補），作為刻意的新埃烏赫梅羅斯主義詮釋手法應用於前現代記述"
-geographic_coverage = "地中海盆地、西歐、東地中海、東亞（尤其是中國與日本）、近東，美洲（1492 年以前）與撒哈拉以南非洲的覆蓋稀疏"
-total_entries = "約 3,000 年期間約 130 起被報告的接觸"
-catalogue_columns = "接觸；年份；地點；描述（在適用處結合所報告的內容與本框架的解讀）；可判定時的海尼克分類"
-companion_catalogues = "[神話素與神話母題清單](../list-of-mythemes-and-mythological-motifs/)；[巨石遺址清單](../list-of-megalithic-sites/)"
-framework_position = "所編錄的接觸保存了伊甸之後時期耶洛因及相關存在在地球上實際活動的歷史紀錄；跨文化的現象學連續性被讀作單一現象的證據，而非民間傳說的巧合或平行的虛構"
-caveat = "各條目的來源可靠性差異很大；許多接觸僅見於單一的晚期編年史，或見於報告與潤飾界線不清的文學語境；本目錄按流傳下來的樣貌呈現這些報告，並另行標示本框架的解讀"
+rows = [
+    ["type", "前現代所報告之近距離接觸與空中現象的參考目錄"],
+    ["scope", "約公元前 1460 年至公元 1499 年（前現代、哥倫布接觸之前、科學革命之前的時期）"],
+    ["principal_source", "Jacques Vallée 與 Chris Aubeck，*Wonders in the Sky: Unexplained Aerial Objects from Antiquity to Modern Times*（Tarcher/Penguin，2009）"],
+    ["classification_instrument", "J·艾倫·海尼克的近距離接觸分類（CE1–CE5，1972 年及其後的增補），作為刻意的新埃烏赫梅羅斯主義詮釋手法應用於前現代記述"],
+    ["geographic_coverage", "地中海盆地、西歐、東地中海、東亞（尤其是中國與日本）、近東，美洲（1492 年以前）與撒哈拉以南非洲的覆蓋稀疏"],
+    ["total_entries", "約 3,000 年期間約 130 起被報告的接觸"],
+    ["catalogue_columns", "接觸；年份；地點；描述（在適用處結合所報告的內容與本框架的解讀）；可判定時的海尼克分類"],
+    ["companion_catalogues", "[神話素與神話母題清單](../list-of-mythemes-and-mythological-motifs/)；[巨石遺址清單](../list-of-megalithic-sites/)"],
+    ["framework_position", "所編錄的接觸保存了伊甸之後時期耶洛因及相關存在在地球上實際活動的歷史紀錄；跨文化的現象學連續性被讀作單一現象的證據，而非民間傳說的巧合或平行的虛構"],
+    ["caveat", "各條目的來源可靠性差異很大；許多接觸僅見於單一的晚期編年史，或見於報告與潤飾界線不清的文學語境；本目錄按流傳下來的樣貌呈現這些報告，並另行標示本框架的解讀"],
+]
 +++
 
 This entry catalogues reported close encounters with aerial phenomena and their occupants across the pre-modern period, from approximately 1460 BCE through 1499 CE. The catalogue follows the cataloguing work of **Jacques Vallée and Chris Aubeck** in *Wonders in the Sky: Unexplained Aerial Objects from Antiquity to Modern Times* (Tarcher/Penguin, 2009), the principal contemporary scholarly compilation of pre-modern reports, which examines approximately 500 pre-1880 incidents drawn from chronicles, religious texts, military histories, monastic annals, and other documentary sources.

@@ -26,17 +26,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Doctrine philosophique et scientifique selon laquelle la complexité fonctionnelle des systèmes biologiques s'explique le mieux par un dessein intelligent"
-two_senses = "Sens large : toute doctrine d'un dessein par une intelligence, avec des antécédents remontant à la téléologie aristotélicienne et à la tradition scolastique médiévale. Sens étroit : le mouvement intellectuel américain spécifique, à partir de 1991 environ, associé au Discovery Institute."
-foundational_modern_text = "Phillip E. Johnson, *Darwin on Trial* (Regnery Gateway, 1991)"
-key_movement_figures = "Phillip E. Johnson (1940–2019) ; Michael Behe (né en 1952) ; William Dembski (né en 1960) ; Stephen C. Meyer (né en 1958) ; Jonathan Wells (né en 1942) ; Paul Nelson ; Jay Richards ; Douglas Axe"
-principal_organisations = "Discovery Institute (Seattle, fondé en 1991) ; Center for Science and Culture (fondé en 1996, à l'origine Center for the Renewal of Science and Culture)"
-foundational_arguments = "Complexité irréductible (Behe, 1996) ; complexité spécifiée / l'inférence du dessein (Dembski, 1998) ; le réglage fin des constantes physiques ; l'origine de l'information biologique ; la difficulté de l'abiogenèse"
-historical_antecedents = "Téléologie aristotélicienne ; la tradition scolastique médiévale (la cinquième voie de Thomas d'Aquin) ; *Natural Theology* de William Paley (1802) ; la tradition plus large de la théologie naturelle du XIXe siècle"
-foundational_critique = "David Hume, *Dialogues sur la religion naturelle* (1779) ; Charles Darwin, *L'Origine des espèces* (1859) ; la tradition plus large de la biologie évolutionniste courante"
-landmark_court_case = "Kitzmiller v. Dover Area School District (M.D. Pa. 2005), juge John E. Jones III ; jugement de 139 pages établissant que l'ID n'est pas une science et que son enseignement dans les écoles publiques viole la clause d'établissement"
-relevant_scientific_alternative = "Francis Crick et Leslie E. Orgel, « Directed Panspermia », *Icarus* 19 (1973) : 341–346 ; Crick, *Life Itself* (1981) — la proposition selon laquelle la vie sur Terre pourrait avoir été délibérément ensemencée par une intelligence extraterrestre, le parent scientifique courant le plus proche de la position du cadre"
-framework_position = "L'affirmation centrale de l'ID (les systèmes biologiques s'expliquent le mieux par un dessein intelligent) est réinterprétée ainsi : la complexité biologique terrestre, en particulier l'être humain, est le produit d'une ingénierie délibérée des Élohim, une civilisation biologique non terrestre. La position du corpus est plus proche de l'hypothèse de la panspermie dirigée de Crick et Orgel que du mouvement ID contemporain : elle partage avec l'ID l'affirmation centrale du dessein, mais s'en écarte sur l'identité du concepteur, sur le rapport à la biologie évolutionniste et sur le contexte politico-religieux."
+rows = [
+    ["type", "Doctrine philosophique et scientifique selon laquelle la complexité fonctionnelle des systèmes biologiques s'explique le mieux par un dessein intelligent"],
+    ["two_senses", "Sens large : toute doctrine d'un dessein par une intelligence, avec des antécédents remontant à la téléologie aristotélicienne et à la tradition scolastique médiévale. Sens étroit : le mouvement intellectuel américain spécifique, à partir de 1991 environ, associé au Discovery Institute."],
+    ["foundational_modern_text", "Phillip E. Johnson, *Darwin on Trial* (Regnery Gateway, 1991)"],
+    ["key_movement_figures", "Phillip E. Johnson (1940–2019) ; Michael Behe (né en 1952) ; William Dembski (né en 1960) ; Stephen C. Meyer (né en 1958) ; Jonathan Wells (né en 1942) ; Paul Nelson ; Jay Richards ; Douglas Axe"],
+    ["principal_organisations", "Discovery Institute (Seattle, fondé en 1991) ; Center for Science and Culture (fondé en 1996, à l'origine Center for the Renewal of Science and Culture)"],
+    ["foundational_arguments", "Complexité irréductible (Behe, 1996) ; complexité spécifiée / l'inférence du dessein (Dembski, 1998) ; le réglage fin des constantes physiques ; l'origine de l'information biologique ; la difficulté de l'abiogenèse"],
+    ["historical_antecedents", "Téléologie aristotélicienne ; la tradition scolastique médiévale (la cinquième voie de Thomas d'Aquin) ; *Natural Theology* de William Paley (1802) ; la tradition plus large de la théologie naturelle du XIXe siècle"],
+    ["foundational_critique", "David Hume, *Dialogues sur la religion naturelle* (1779) ; Charles Darwin, *L'Origine des espèces* (1859) ; la tradition plus large de la biologie évolutionniste courante"],
+    ["landmark_court_case", "Kitzmiller v. Dover Area School District (M.D. Pa. 2005), juge John E. Jones III ; jugement de 139 pages établissant que l'ID n'est pas une science et que son enseignement dans les écoles publiques viole la clause d'établissement"],
+    ["relevant_scientific_alternative", "Francis Crick et Leslie E. Orgel, « Directed Panspermia », *Icarus* 19 (1973) : 341–346 ; Crick, *Life Itself* (1981) — la proposition selon laquelle la vie sur Terre pourrait avoir été délibérément ensemencée par une intelligence extraterrestre, le parent scientifique courant le plus proche de la position du cadre"],
+    ["framework_position", "L'affirmation centrale de l'ID (les systèmes biologiques s'expliquent le mieux par un dessein intelligent) est réinterprétée ainsi : la complexité biologique terrestre, en particulier l'être humain, est le produit d'une ingénierie délibérée des Élohim, une civilisation biologique non terrestre. La position du corpus est plus proche de l'hypothèse de la panspermie dirigée de Crick et Orgel que du mouvement ID contemporain : elle partage avec l'ID l'affirmation centrale du dessein, mais s'en écarte sur l'identité du concepteur, sur le rapport à la biologie évolutionniste et sur le contexte politico-religieux."],
+]
 +++
 
 **Intelligent Design** (ID) is, in the broad sense, the claim that the functional
@@ -152,10 +154,10 @@ of intelligence rather than of undirected chemistry — and then parts from the 
 movement on almost everything else.
 
 On the reading developed from the [Raëlian](../raelism/) source material, life on
-Earth did not assemble itself from unguided chemistry. {% claim(type="framework", id="woh-claim-0001") %}It was **designed and
+Earth did not assemble itself from unguided chemistry. {% <claim type="framework" id="woh-claim-0001"> %}It was **designed and
 synthesized** by the [Elohim](../elohim/), an advanced civilization from a world
 outside the solar system, who built terrestrial plants, animals, and finally
-humanity in laboratories and released them into a prepared biosphere.{% end %} The
+humanity in laboratories and released them into a prepared biosphere.{% </claim> %} The
 [Genesis](../genesis/) creation account is read as a compressed record of that
 work — the "days" as ordered phases of engineering, the making of humanity "in
 our image" as the deliberate modeling of a species on its makers — and

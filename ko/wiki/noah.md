@@ -29,18 +29,20 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "성경 인물. 방주 보존 작전에서 망명한 루시퍼 파의 주요 인간 협력자"
-hebrew_name = "נֹחַ (Noaḥ, '안식, 위로')"
-biblical_dating = "코퍼스 연대기로 쌍둥이자리 시대(기원전 약 6,690년). 전통적 창세기 연대기는 어셔와 칠십인역 틀에서 대홍수를 기원전 약 2300년에서 약 3000년 사이로 봅니다"
-principal_source = "*진실을 말하는 책*(보릴롱, 1974), '대홍수' 절. *설계자들로부터의 메시지*(2005)에서 통합"
-mesopotamian_counterparts = "지우수드라(수메르), 아트라하시스와 우트나피슈팀(아카드) — 창세기 기사가 다시 빚어낸 홍수 생존자 인물"
-ark_reading = "히브리어 *tevah*(배가 아니라 봉인된 상자). 물리적 동물 쌍이 아니라 유전 표본을 화물로 실은, '땅 위로 들어 올려진'(창세기 7:17) 차폐 비행체로 읽힙니다"
-post_flood_covenant = "땅 위의 망명한 창조자들과 노아의 가족 사이의 사적 약정(창세기 9장)으로 읽히며, 바벨에서 놀라움을 보인 것에서 별개임이 드러나는 본국 평의회와 구별됩니다"
-distinguished_from = "주류의 의로운 남은 자 해석, 문서 가설의 자료 비평적 해석, 젊은 지구 창조론의 문자적 전 지구 홍수 해석"
+rows = [
+    ["type", "성경 인물. 방주 보존 작전에서 망명한 루시퍼 파의 주요 인간 협력자"],
+    ["hebrew_name", "נֹחַ (Noaḥ, '안식, 위로')"],
+    ["biblical_dating", "코퍼스 연대기로 쌍둥이자리 시대(기원전 약 6,690년). 전통적 창세기 연대기는 어셔와 칠십인역 틀에서 대홍수를 기원전 약 2300년에서 약 3000년 사이로 봅니다"],
+    ["principal_source", "*진실을 말하는 책*(보릴롱, 1974), '대홍수' 절. *설계자들로부터의 메시지*(2005)에서 통합"],
+    ["mesopotamian_counterparts", "지우수드라(수메르), 아트라하시스와 우트나피슈팀(아카드) — 창세기 기사가 다시 빚어낸 홍수 생존자 인물"],
+    ["ark_reading", "히브리어 *tevah*(배가 아니라 봉인된 상자). 물리적 동물 쌍이 아니라 유전 표본을 화물로 실은, '땅 위로 들어 올려진'(창세기 7:17) 차폐 비행체로 읽힙니다"],
+    ["post_flood_covenant", "땅 위의 망명한 창조자들과 노아의 가족 사이의 사적 약정(창세기 9장)으로 읽히며, 바벨에서 놀라움을 보인 것에서 별개임이 드러나는 본국 평의회와 구별됩니다"],
+    ["distinguished_from", "주류의 의로운 남은 자 해석, 문서 가설의 자료 비평적 해석, 젊은 지구 창조론의 문자적 전 지구 홍수 해석"],
+]
 +++
 
 **Noah** (Hebrew נֹחַ, *Noaḥ*, "rest" or "comfort") is the flood-survivor
-patriarch of {% wiki(slug="genesis") %}Genesis{% end %} 5–9: the man instructed
+patriarch of {% <wiki slug="genesis"> %}Genesis{% </wiki> %} 5–9: the man instructed
 to build an ark, preserve a remnant of life through a world-destroying
 cataclysm, and repopulate the earth afterward. In the Wheel of Heaven framework
 he is read as an Eden-lineage human — the on-the-ground partner of the exiled
@@ -105,11 +107,11 @@ The framework takes the Genesis account as a compressed, partly misremembered
 record of a real event and reads its details operationally, following the
 articulation in *The Book Which Tells the Truth*.
 
-**The flood as a Council-ordered strike.** {% claim(type="framework", id="woh-claim-0010") %}On the canon's reading the cataclysm
+**The flood as a Council-ordered strike.** {% <claim type="framework" id="woh-claim-0010"> %}On the canon's reading the cataclysm
 was not weather but a deliberate military action: the home-world
 [Council of the Eternals](../council-of-the-eternals/) resolved to destroy the
 antediluvian [Eden](../eden/) civilisation that had grown up on Earth under the
-continuing tutelage of the exiled creators.{% end %} The Genesis 7:11 imagery — the
+continuing tutelage of the exiled creators.{% </claim> %} The Genesis 7:11 imagery — the
 "fountains of the great deep" broken up, the "windows of heaven" opened — is read
 as the mechanical signature of high-energy weapons rather than as
 meteorological metaphor, and the 150-day interval (Genesis 7:24) as the interval

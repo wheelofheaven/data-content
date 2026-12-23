@@ -23,14 +23,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Единица хронологического измерения; одна двенадцатая прецессионного Великого Года"
-duration_modern = "Около 2147,6 года (25 771,5 года ÷ 12, исходя из современной астрономической скорости прецессии ~50,29 угловой секунды в год)"
-duration_traditional = "Ровно 2160 лет (25 920 лет ÷ 12, исходя из Великого Года астрологической традиции)"
-component_units = "1 Великий Месяц = 30° прецессии по эклиптике; 12 Великих Месяцев = 1 Великий Год (полный прецессионный цикл); 30 Великих Дней = 1 Великий Месяц (где 1 Великий День = 72 года ≈ одна человеческая жизнь)"
-zodiacal_correspondence = "Каждый Великий Месяц соответствует периоду, в течение которого точка весеннего равноденствия находится в одном из двенадцати зодиакальных знаков; нынешняя Эпоха находится в переходе от Рыб к Водолею"
-mathematical_properties = "Традиционное число 25 920 раскладывается как 2⁶ × 3⁴ × 5 = 64 × 405 = 60 × 432 = 360 × 72; число Великого Месяца 2160 — как 2⁴ × 3³ × 5; оба числа обладают богатыми свойствами делимости, что объясняет их видное место в межкультурной космологической традиции"
-cross_cultural_preservation = "Числовая структура 25 920 / 2160 / 432 встречается в индуистской арифметике *юг* (Кали-юга = 432 000 лет = 1/3 прецессионного Великого Года, измеренного в угловых секундах), вавилонской шестидесятеричной нумерологии, Magnus Annus платоновской традиции и других межкультурных космологических системах"
-framework_significance = "Основная хронологическая единица корпуса; прецессионные Великие Месяцы дают структурированную временную рамку, в которой датируются проект Элохим и более широкая пророческая летопись"
+rows = [
+    ["type", "Единица хронологического измерения; одна двенадцатая прецессионного Великого Года"],
+    ["duration_modern", "Около 2147,6 года (25 771,5 года ÷ 12, исходя из современной астрономической скорости прецессии ~50,29 угловой секунды в год)"],
+    ["duration_traditional", "Ровно 2160 лет (25 920 лет ÷ 12, исходя из Великого Года астрологической традиции)"],
+    ["component_units", "1 Великий Месяц = 30° прецессии по эклиптике; 12 Великих Месяцев = 1 Великий Год (полный прецессионный цикл); 30 Великих Дней = 1 Великий Месяц (где 1 Великий День = 72 года ≈ одна человеческая жизнь)"],
+    ["zodiacal_correspondence", "Каждый Великий Месяц соответствует периоду, в течение которого точка весеннего равноденствия находится в одном из двенадцати зодиакальных знаков; нынешняя Эпоха находится в переходе от Рыб к Водолею"],
+    ["mathematical_properties", "Традиционное число 25 920 раскладывается как 2⁶ × 3⁴ × 5 = 64 × 405 = 60 × 432 = 360 × 72; число Великого Месяца 2160 — как 2⁴ × 3³ × 5; оба числа обладают богатыми свойствами делимости, что объясняет их видное место в межкультурной космологической традиции"],
+    ["cross_cultural_preservation", "Числовая структура 25 920 / 2160 / 432 встречается в индуистской арифметике *юг* (Кали-юга = 432 000 лет = 1/3 прецессионного Великого Года, измеренного в угловых секундах), вавилонской шестидесятеричной нумерологии, Magnus Annus платоновской традиции и других межкультурных космологических системах"],
+    ["framework_significance", "Основная хронологическая единица корпуса; прецессионные Великие Месяцы дают структурированную временную рамку, в которой датируются проект Элохим и более широкая пророческая летопись"],
+]
 +++
 
 The **Great Month** is the unit of chronological measurement corresponding to **one-twelfth of the precessional Great Year** — the period required for the vernal equinox point to traverse 30° (one zodiacal sign) along the ecliptic at the precessional rate. The unit is also known as the **Astrological Age**, the **Precessional Month**, or the **World Age**, and constitutes the principal chronological building block on which the Wheel of Heaven corpus's broader temporal framework depends.
@@ -91,7 +93,7 @@ $$
 2,160 = 2^4 \times 3^3 \times 5 = 30 \times 72 = 12 \times 180 = 6 \times 360 = 60 \times 36
 $$
 
-{% claim(type="framework", id="woh-claim-0003") %}The corpus's broader work uses the traditional 25,920 / 2,160 figures as the primary reckoning while acknowledging the modern astronomical 25,771.5 / 2,147.6 figures as the contemporary empirical measurement.{% end %} The choice between the two does not substantially affect the corpus's chronological framework — the difference of approximately 12 years per Great Month is well within the inherent uncertainty of the Age-boundary definitions.
+{% <claim type="framework" id="woh-claim-0003"> %}The corpus's broader work uses the traditional 25,920 / 2,160 figures as the primary reckoning while acknowledging the modern astronomical 25,771.5 / 2,147.6 figures as the contemporary empirical measurement.{% </claim> %} The choice between the two does not substantially affect the corpus's chronological framework — the difference of approximately 12 years per Great Month is well within the inherent uncertainty of the Age-boundary definitions.
 
 ### The Great Day
 

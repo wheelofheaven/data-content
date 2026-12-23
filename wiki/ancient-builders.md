@@ -151,12 +151,14 @@ id = "deadly-voyager"
 note = "Powell's accessible scholarly synthesis of the YDIH evidence accumulated since 2007."
 
 [extra.infobox]
-type = "Popular and alternative-archaeology category for a proposed lost civilization behind the major ancient stone monuments; the corpus engages it selectively rather than adopting the framing"
-principal_alternative_archaeology_claims = "The major megalithic monuments (Giza, Baalbek, Sacsayhuamán, Puma Punku, the Easter Island moai, the Maltese temples, and others) are too sophisticated for the cultures conventionally credited with them; a lost advanced civilization — variously Atlantean, Lemurian, pre-flood, the Builder Race — did the work"
-corpus_position = "The visible monuments were built by the human civilizations to whom they are attributed, using methods experimental archaeology has largely reconstructed; the strong 'Ancient Builder race' framing is the von Däniken-style culturally dismissive reading the corpus rejects"
-corpus_engaged_phenomena = "The exiled creators' high-mountain (Andean, Himalayan, Greek) and submarine bases described in the Vorilhon source; post-flood monumental building as genuine human achievement; the Göbekli Tepe evidence for monumental construction long before agriculture; the cross-cultural spread of megalithic building"
-distinguished_from = "The strong 'Ancient Builder race' framing (not adopted); the Atlantis tradition (engaged as a separate subject); the broader Ancient Astronaut Hypothesis (within which Builder claims are one subset)"
-status_in_framework = "Selectively engaged: the exiled-creators' base content is canon; the 'Builder race' framing is an adjacent tradition the corpus differs from; the human building record is taken at the mainstream descriptive level"
+rows = [
+    ["type", "Popular and alternative-archaeology category for a proposed lost civilization behind the major ancient stone monuments; the corpus engages it selectively rather than adopting the framing"],
+    ["principal_alternative_archaeology_claims", "The major megalithic monuments (Giza, Baalbek, Sacsayhuamán, Puma Punku, the Easter Island moai, the Maltese temples, and others) are too sophisticated for the cultures conventionally credited with them; a lost advanced civilization — variously Atlantean, Lemurian, pre-flood, the Builder Race — did the work"],
+    ["corpus_position", "The visible monuments were built by the human civilizations to whom they are attributed, using methods experimental archaeology has largely reconstructed; the strong 'Ancient Builder race' framing is the von Däniken-style culturally dismissive reading the corpus rejects"],
+    ["corpus_engaged_phenomena", "The exiled creators' high-mountain (Andean, Himalayan, Greek) and submarine bases described in the Vorilhon source; post-flood monumental building as genuine human achievement; the Göbekli Tepe evidence for monumental construction long before agriculture; the cross-cultural spread of megalithic building"],
+    ["distinguished_from", "The strong 'Ancient Builder race' framing (not adopted); the Atlantis tradition (engaged as a separate subject); the broader Ancient Astronaut Hypothesis (within which Builder claims are one subset)"],
+    ["status_in_framework", "Selectively engaged: the exiled-creators' base content is canon; the 'Builder race' framing is an adjacent tradition the corpus differs from; the human building record is taken at the mainstream descriptive level"],
+]
 +++
 
 **Ancient Builders** is, in popular and alternative-archaeology usage, the
@@ -180,7 +182,7 @@ reconstructed — and it treats the strong claim, that those civilizations could
 not have built their own monuments, as the culturally dismissive reading it
 already set itself against in the
 [Ancient Astronaut Hypothesis](../ancient-astronaut-hypothesis/)
-entry.{{ footnote(id="1") }} What the framework does engage is narrower: the
+entry.{{ <footnote id="1" /> }} What the framework does engage is narrower: the
 exiled creators' bases described in the [Elohim](../elohim/) source material, and
 the question of whether knowledge those creators once taught still shows through
 in the earliest and most precocious construction. The entry keeps the two apart —
@@ -231,12 +233,12 @@ civilizations (in the Himalayas and Peru, for example), as well as at the bottom
 of the sea. Gradually the mountain stations were abandoned in favor of submarine
 bases less accessible to humans. The creators who had been banished at the outset
 had hidden themselves in the
-oceans."*{{ cite(id="the-book-which-tells-the-truth", text="[1]", title="Vorilhon (Raël), The Book Which Tells the Truth (1974)") }}
+oceans."*{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="Vorilhon (Raël), The Book Which Tells the Truth (1974)" /> }}
 These were operational sites — laboratories, housing, communications, power — not
 monuments meant to be
-seen,{{ cite(id="extraterrestrials-took-me-to-their-planet", text="[2]", title="Vorilhon (Raël), Extraterrestrials Took Me to Their Planet (1976)") }}
+seen,{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Vorilhon (Raël), Extraterrestrials Took Me to Their Planet (1976)" /> }}
 and the framework does not identify them with the visible
-megaliths.{{ footnote(id="2") }}
+megaliths.{{ <footnote id="2" /> }}
 
 **The banished faction and the sea.** The creators "banished at the outset" who
 "hidden themselves in the oceans" are, in the canon's geography, the exiled
@@ -248,7 +250,7 @@ rather than its protection; it was the Serpent's people, not Satan's, who stayed
 near Earth and went on teaching. The cross-cultural memory of serpents, dragons,
 and sea-monsters — and the submerged anomalies the alternative tradition
 collects, the debated structures off Yonaguni, Bimini, and in the Gulf of
-Cambay{{ cite(id="underworld-hancock", text="[3]", title="Hancock, Underworld (2002)") }} —
+Cambay{{ <cite id="underworld-hancock" text="[3]" title="Hancock, Underworld (2002)" /> }} —
 the framework reads, at most, as folk-memory of this concealment (developed in
 the [Theomachy](../theomachy/) and Serpent entries). It claims no specific
 submerged site as a base.
@@ -278,7 +280,7 @@ exhibit is [Göbekli Tepe](../gobekli-tepe/), whose builders raised carved
 megalithic enclosures around 9500 BCE, before agriculture and long before the
 [Age of Gemini](../../timeline/age-of-gemini/) flood the corpus places at
 c. 6,690
-BCE.{{ cite(id="gobekli-tepe-schmidt", text="[4]", title="Schmidt, Göbekli Tepe (2012)") }}{{ cite(id="dietrich-gobekli-antiquity-2012", text="[5]", title="Dietrich et al., Antiquity (2012)") }}{{ footnote(id="6") }}
+BCE.{{ <cite id="gobekli-tepe-schmidt" text="[4]" title="Schmidt, Göbekli Tepe (2012)" /> }}{{ <cite id="dietrich-gobekli-antiquity-2012" text="[5]" title="Dietrich et al., Antiquity (2012)" /> }}{{ <footnote id="6" /> }}
 
 **The cross-cultural pattern.** That monumental building appears, seemingly
 independently, across nearly every major civilization — Egyptian pyramids and
@@ -301,7 +303,7 @@ Where things remain open, the framework says so. The extent of any pre-flood
 development is uncertain; the Younger Dryas evidence and Göbekli Tepe both point
 to more capable pre-agricultural populations than the textbook once allowed,
 without vindicating an
-Atlantis.{{ cite(id="firestone-pnas-2007", text="[6]", title="Firestone et al., PNAS (2007)") }}{{ cite(id="deadly-voyager", text="[7]", title="Powell, Deadly Voyager (2020)") }}{{ footnote(id="4") }}
+Atlantis.{{ <cite id="firestone-pnas-2007" text="[6]" title="Firestone et al., PNAS (2007)" /> }}{{ <cite id="deadly-voyager" text="[7]" title="Powell, Deadly Voyager (2020)" /> }}{{ <footnote id="4" /> }}
 A few specific features — the transport of the Baalbek trilithons, the tightest
 joints at Puma Punku — are not yet fully accounted for, and the corpus is content
 to leave them as open questions rather than force them toward either a mundane or
@@ -319,21 +321,21 @@ At Giza, the excavation since the 1990s of the workers' town at Heit el-Ghurab
 has produced the builders themselves: a settlement that housed thousands of
 organized, provisioned, and paid laborers — not slaves — with the bakeries,
 breweries, and stockyards to feed
-them.{{ cite(id="giza-and-the-pyramids", text="[8]", title="Lehner & Hawass, Giza and the Pyramids (2017)") }}{{ cite(id="the-complete-pyramids", text="[9]", title="Lehner, The Complete Pyramids (1997)") }}
+them.{{ <cite id="giza-and-the-pyramids" text="[8]" title="Lehner & Hawass, Giza and the Pyramids (2017)" /> }}{{ <cite id="the-complete-pyramids" text="[9]" title="Lehner, The Complete Pyramids (1997)" /> }}
 The Wadi al-Jarf papyri, found in 2013, include the logbook of the foreman Merer,
 who recorded ferrying Tura limestone across the Nile for the Great Pyramid's
 casing — a contemporary account of the operation in the crew's own
-hand.{{ cite(id="journal-de-merer-tallet", text="[10]", title="Tallet, Le Journal de Merer (2017)") }}
+hand.{{ <cite id="journal-de-merer-tallet" text="[10]" title="Tallet, Le Journal de Merer (2017)" /> }}
 At Stonehenge, geochemistry has matched the great sarsens to West Woods, some
 25 km away, and located the bluestone quarries in the Preseli Hills, leaving the
 transport method — not the source — as the open
-question.{{ cite(id="nash-sarsen-megaliths-2020", text="[11]", title="Nash et al., Science Advances (2020)") }}{{ cite(id="stonehenge-parker-pearson", text="[12]", title="Parker Pearson, Stonehenge (2012)") }}{{ cite(id="hengeworld", text="[13]", title="Pitts, Hengeworld (2000)") }}
+question.{{ <cite id="nash-sarsen-megaliths-2020" text="[11]" title="Nash et al., Science Advances (2020)" /> }}{{ <cite id="stonehenge-parker-pearson" text="[12]" title="Parker Pearson, Stonehenge (2012)" /> }}{{ <cite id="hengeworld" text="[13]" title="Pitts, Hengeworld (2000)" /> }}
 In the Andes, Jean-Pierre Protzen reproduced Inca polygonal masonry on site by
 hammer-stone dressing and patient test-fitting, with the tools the Inca actually
-had.{{ cite(id="inca-architecture-ollantaytambo", text="[14]", title="Protzen, Inca Architecture and Construction at Ollantaytambo (1993)") }}
+had.{{ <cite id="inca-architecture-ollantaytambo" text="[14]" title="Protzen, Inca Architecture and Construction at Ollantaytambo (1993)" /> }}
 On Easter Island, Terry Hunt and Carl Lipo "walked" a replica moai upright with
 three teams and ropes, matching the islanders' own account that the statues
-walked.{{ cite(id="statues-that-walked", text="[15]", title="Hunt & Lipo, The Statues That Walked (2011)") }}
+walked.{{ <cite id="statues-that-walked" text="[15]" title="Hunt & Lipo, The Statues That Walked (2011)" /> }}
 The Maltese temples, the passage tombs, and the pyramids of the Old Kingdom all
 yield to the same combination of quarry evidence, experimental replication, and
 sheer coordinated labor.
@@ -349,37 +351,37 @@ The alternative writers deserve a fair hearing on the same terms.
 argues across *Fingerprints of the Gods*, *Magicians of the Gods*, and
 *America Before* for an advanced civilization destroyed at the end of the last Ice
 Age and remembered by its Bronze Age
-heirs;{{ cite(id="fingerprints-of-the-gods", text="[16]", title="Hancock, Fingerprints of the Gods (1995)") }}{{ cite(id="magicians-of-the-gods", text="[17]", title="Hancock, Magicians of the Gods (2015)") }}{{ cite(id="america-before", text="[18]", title="Hancock, America Before (2019)") }}
+heirs;{{ <cite id="fingerprints-of-the-gods" text="[16]" title="Hancock, Fingerprints of the Gods (1995)" /> }}{{ <cite id="magicians-of-the-gods" text="[17]" title="Hancock, Magicians of the Gods (2015)" /> }}{{ <cite id="america-before" text="[18]" title="Hancock, America Before (2019)" /> }}
 he works within a lost-*human*-civilization frame rather than an extraterrestrial
 one. Robert Schoch pressed the older-Sphinx case on geological
-grounds,{{ cite(id="voices-of-the-rocks", text="[19]", title="Schoch, Voices of the Rocks (1999)") }}{{ footnote(id="3") }}
+grounds,{{ <cite id="voices-of-the-rocks" text="[19]" title="Schoch, Voices of the Rocks (1999)" /> }}{{ <footnote id="3" /> }}
 [John Anthony West](../john-anthony-west/) read Egypt as an encoded sacred
-science,{{ cite(id="serpent-in-the-sky", text="[20]", title="West, Serpent in the Sky (1993)") }}
+science,{{ <cite id="serpent-in-the-sky" text="[20]" title="West, Serpent in the Sky (1993)" /> }}
 and Christopher Dunn read machining and power tools into Old Kingdom
-granite.{{ cite(id="giza-power-plant", text="[21]", title="Dunn, The Giza Power Plant (1998)") }}
+granite.{{ <cite id="giza-power-plant" text="[21]" title="Dunn, The Giza Power Plant (1998)" /> }}
 The named lost civilizations belong to the same tradition: Plato's Atlantis,
 revived by Ignatius Donnelly in 1882 and elaborated through Edgar Cayce's trance
 readings and Hancock's
-work,{{ cite(id="vidal-naquet-atlantis-story", text="[22]", title="Vidal-Naquet, The Atlantis Story (2007)") }}{{ cite(id="atlantis-antediluvian-world", text="[23]", title="Donnelly, Atlantis: The Antediluvian World (1882)") }}{{ cite(id="edgar-cayce-on-atlantis", text="[24]", title="Cayce, Edgar Cayce on Atlantis (1968)") }}
+work,{{ <cite id="vidal-naquet-atlantis-story" text="[22]" title="Vidal-Naquet, The Atlantis Story (2007)" /> }}{{ <cite id="atlantis-antediluvian-world" text="[23]" title="Donnelly, Atlantis: The Antediluvian World (1882)" /> }}{{ <cite id="edgar-cayce-on-atlantis" text="[24]" title="Cayce, Edgar Cayce on Atlantis (1968)" /> }}
 and its Pacific counterpart, "Mu" or
-Lemuria.{{ cite(id="lost-continent-of-mu", text="[25]", title="Churchward, The Lost Continent of Mu (1926)") }}
+Lemuria.{{ <cite id="lost-continent-of-mu" text="[25]" title="Churchward, The Lost Continent of Mu (1926)" /> }}
 The corpus engages Atlantis as a real interpretive tradition without adopting its
-accreted specifics, and does not adopt Mu at all.{{ footnote(id="5") }}
+accreted specifics, and does not adopt Mu at all.{{ <footnote id="5" /> }}
 
 Mainstream archaeology and Egyptology have answered this body of work on
 consistent grounds — evidence chosen selectively, dates that collide with the
-surrounding archaeology, controls left out — and {% claim(type="inferred", id="woh-claim-0058") %}the corpus, for its part,
+surrounding archaeology, controls left out — and {% <claim type="inferred" id="woh-claim-0058"> %}the corpus, for its part,
 declines to lean on the weak points: its chronology comes from the Raëlian source
 and from the precessional reading of myth (see [Precession](../precession/) and
 [Comparative Mythology](../comparative-mythology/)), not from the Orion
-correlation or the Sphinx redating.{% end %} There is also a reason to reject the strong
+correlation or the Sphinx redating.{% </claim> %} There is also a reason to reject the strong
 framing that is not only archaeological. In its older forms, the claim that this
 or that people "could not" have built its own monuments carried explicit racial
 assumptions about who was capable of greatness in stone — a lineage that runs
 through Erich von Däniken's *Chariots of the
-Gods?*{{ cite(id="chariots-of-the-gods", text="[26]", title="Von Däniken, Chariots of the Gods? (1968)") }}
+Gods?*{{ <cite id="chariots-of-the-gods" text="[26]" title="Von Däniken, Chariots of the Gods? (1968)" /> }}
 and, in a different key, Zecharia Sitchin's Anunnaki
-reconstruction.{{ cite(id="the-12th-planet", text="[27]", title="Sitchin, The 12th Planet (1976)") }}
+reconstruction.{{ <cite id="the-12th-planet" text="[27]" title="Sitchin, The 12th Planet (1976)" /> }}
 The corpus rejects that inheritance on principle as much as on evidence. The
 Egyptians built the pyramids; the Inca built Sacsayhuamán; the Rapa Nui raised the
 moai; the Neolithic Maltese built their temples. The framework's own, quite

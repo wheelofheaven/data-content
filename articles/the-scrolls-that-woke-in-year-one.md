@@ -56,7 +56,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes keyed by 1-based index to the
-# {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "The Raëlian era counts from the first atomic explosion over Hiroshima on August 6, 1945: the following calendar year, 1946, is year 1, so a given Gregorian year N corresponds to year N − 1945 of the era (2022, for instance, was year 77). The corpus's own astronomical chronology places the precessional boundary of the Age of Aquarius at approximately 1950; the two reckonings bracket the same hinge. See the Apocalypse wiki entry for the full treatment." },
@@ -78,7 +78,7 @@ above the northwest shore of the Dead Sea, about a mile from a ruin the
 Arabs called Khirbet Qumran. In the story as it is usually retold, a
 stray animal from his herd led him up the scree, and a stone he threw
 into a dark opening answered with the sound of breaking
-pottery.{{ footnote(id="2") }} Inside the cave stood rows of tall clay
+pottery.{{ <footnote id="2" /> }} Inside the cave stood rows of tall clay
 jars, most empty, one holding bundles wrapped in linen gone black with
 age. The bundles were leather, and the leather was covered in writing.
 
@@ -97,26 +97,26 @@ hundred manuscripts would eventually come out of eleven caves in those
 cliffs. Two millennia of silence, and then jar after jar of voices.
 
 Eighteen months before the stone went into the cave, a different flash
-had gone up over a different sea. The {% wiki(slug="rael") %}Raëlian{% end %}
+had gone up over a different sea. The {% <wiki slug="rael"> %}Raëlian{% </wiki> %}
 canon — the founding source material of this project — dates the
 present age from it: the atomic destruction of Hiroshima on August 6,
-1945 marks the opening of the {% wiki(slug="apocalypse") %}Apocalypse{% end %},
+1945 marks the opening of the {% <wiki slug="apocalypse"> %}Apocalypse{% </wiki> %},
 the age of *unveiling* in the word's plain Greek sense, and the
 movement counts its years from that hinge, so that 1946 is year
-one.{{ footnote(id="1") }} The chapter of the first message that
+one.{{ <footnote id="1" /> }} The chapter of the first message that
 explains the count is titled exactly that —
-{% libref(book="the-book-which-tells-the-truth", chapter=5, verse=1) %}"1946, year 1 of the new era"{% end %} —
+{% <libref book="the-book-which-tells-the-truth" chapter={5} verse={1}> %}"1946, year 1 of the new era"{% </libref> %} —
 and the messenger's own selection is pinned to the same event:
 
-{% library(book="the-book-which-tells-the-truth", chapter=1, verse=47) %}
+{% <library book="the-book-which-tells-the-truth" chapter={1} verse={47}> %}
 Lastly, we decided to choose someone after the first atomic explosion,
 which took place in 1945, and you were born in 1946. We have been
 watching you since your birth—and even before. That is why we have
 chosen you.
-{% end %}
+{% </library> %}
 
-{% claim(type="speculative", id="woh-claim-0026") %}Set the two clocks side by side and the coincidence declares itself:
-the oldest library of the Hebrew Bible woke up in year one.{% end %} This
+{% <claim type="speculative" id="woh-claim-0026"> %}Set the two clocks side by side and the coincidence declares itself:
+the oldest library of the Hebrew Bible woke up in year one.{% </claim> %} This
 article is about that coincidence — what exactly surfaced, through
 whose hands it passed, why it took forty years and a scandal to reach
 the public, and what it did to our picture of scripture. The claim
@@ -130,7 +130,7 @@ are checkable, and the checking is the pleasure of the thing.
 
 The Greek *apokalypsis* means an uncovering — the removal of a veil,
 the disclosure of what was hidden. The catastrophic sense is a
-medieval accretion; the {% wiki(slug="apocalypse") %}corpus's reading{% end %},
+medieval accretion; the {% <wiki slug="apocalypse"> %}corpus's reading{% </wiki> %},
 following the canon, takes the word at its etymology: the age that
 opened in 1945 is the age in which concealed things become legible,
 because humanity has finally built the instruments — scientific,
@@ -141,21 +141,21 @@ In December 1945, at the base of the Jabal al-Tarif cliffs in Upper
 Egypt, a farmer named Muhammad Ali al-Samman dug up a sealed jar and
 found thirteen leather-bound Coptic codices — the Nag Hammadi library,
 fifty-two mostly Gnostic treatises including the Gospel of Thomas,
-buried since the fourth century.{{ footnote(id="7") }} Within about a
+buried since the fourth century.{{ <footnote id="7" /> }} Within about a
 year, the Qumran jars gave up the first scrolls. On September 30,
-1946, Claude Vorilhon, later {% wiki(slug="rael") %}Raël{% end %}, was
+1946, Claude Vorilhon, later {% <wiki slug="rael"> %}Raël{% </wiki> %}, was
 born — "if you were born in 1946, it is not by chance," the first
 message says of the timing
-({% libref(book="the-book-which-tells-the-truth", chapter=5, verse=7) %}TBWTT 5:7{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={7}> %}TBWTT 5:7{% </libref> %}).
 In June 1947 a private pilot named Kenneth Arnold described nine
 objects over Mount Rainier moving "like a saucer would if you skipped
 it across the water," and the press coined the term that named the
-{% wiki(slug="ufology") %}modern contact era{% end %}; the Roswell
+{% <wiki slug="ufology"> %}modern contact era{% </wiki> %}; the Roswell
 incident followed within a fortnight. On November 29, 1947 the United
 Nations voted to partition Palestine. On December 16, 1947 the first
 transistor worked at Bell Labs — the device on which every subsequent
 instrument of the information age, including the one rendering this
-sentence, depends.{{ footnote(id="8") }} On May 14, 1948 the state of
+sentence, depends.{{ <footnote id="8" /> }} On May 14, 1948 the state of
 Israel was declared; the scrolls had been announced to the world in
 the papers five weeks earlier.
 
@@ -199,7 +199,7 @@ That autumn the other half of the find — a second Isaiah scroll, a
 scroll of hymns, and a manual for an apocalyptic war — reached Eleazar
 Sukenik, professor of archaeology at the Hebrew University, through an
 Armenian dealer. Jerusalem was already dividing into armed zones, and
-the first authentication of the {% wiki(slug="dead-sea-scrolls") %}Dead Sea Scrolls{% end %} was performed across
+the first authentication of the {% <wiki slug="dead-sea-scrolls"> %}Dead Sea Scrolls{% </wiki> %} was performed across
 a military barrier: "Initially Sukenik had to peer at a fragment
 through a barbed wire fence," Collins records. Days later, with a pass
 into the dealer's zone, Sukenik examined the scrolls properly, judged
@@ -224,7 +224,7 @@ scroll, the Manual of Discipline, the Commentary on Habakkuk and the
 Genesis Apocryphon." The director was away; a recent PhD named John
 Trever, whose hobby was photography, talked the Syrians into letting
 him photograph the scrolls, matched the script to the Nash
-Papyrus{{ footnote(id="3") }}, and airmailed prints to William Foxwell
+Papyrus{{ <footnote id="3" /> }}, and airmailed prints to William Foxwell
 Albright, the reigning authority on Hebrew palaeography. Albright's
 reply dated the script to the second century BCE and pronounced the
 find "the greatest manuscript discovery of modern times." The Yale
@@ -372,14 +372,14 @@ computer, and one librarian with a spine.
 
 So much for the container. The cargo is stranger than the smuggling.
 
-Every book of the {% wiki(slug="hebrew-bible") %}Hebrew Bible{% end %}
+Every book of the {% <wiki slug="hebrew-bible"> %}Hebrew Bible{% </wiki> %}
 except Esther turned up in the caves — and so, in bulk, did books the
 later canon expelled. Fragments of the
 [Book of Enoch](/library/book-of-enoch/) surfaced in
 their original Aramaic, roughly eleven manuscripts' worth from Cave 4
 alone; before Qumran, the book had survived only in Ethiopic, and its
 Jewish origin could still be doubted. The Book of Jubilees — a
-retelling of {% wiki(slug="genesis") %}Genesis{% end %} on a 364-day
+retelling of {% <wiki slug="genesis"> %}Genesis{% </wiki> %} on a 364-day
 solar calendar — appears in around fifteen copies and is *cited as an
 authority* in the sect's own Damascus Document. Collins draws the
 uncomfortable arithmetic plainly: "If we judge by the number of copies
@@ -393,9 +393,9 @@ which treats the Watchers material of Enoch — the descent of the
 the last centuries BCE, in Judea, in Aramaic, Enoch was scripture.
 
 The text of the canonical books was equally unsettled. The caves
-yielded Hebrew manuscripts agreeing with the {% wiki(slug="masoretic-text") %}Masoretic text{% end %}, others
+yielded Hebrew manuscripts agreeing with the {% <wiki slug="masoretic-text"> %}Masoretic text{% </wiki> %}, others
 agreeing with the Samaritan Pentateuch, others agreeing with the Greek
-{% wiki(slug="septuagint") %}Septuagint{% end %} where it diverges — including a short Hebrew Jeremiah
+{% <wiki slug="septuagint"> %}Septuagint{% </wiki> %} where it diverges — including a short Hebrew Jeremiah
 one-eighth leaner than the received book — side by side in the same
 collection, with no sign the sect cared. Collins spells out the
 consequence: "For Christians brought up to believe in verbal
@@ -405,7 +405,7 @@ definitively fixed in the time of Christ."
 
 Two readings recovered from the caves matter more to this project
 than all the rest, and both concern the word
-{% wiki(slug="elohim") %}Elohim{% end %}.
+{% <wiki slug="elohim"> %}Elohim{% </wiki> %}.
 
 The first is a single line of Deuteronomy. In the received text, Moses'
 song says the Most High fixed the boundaries of the nations "according
@@ -414,10 +414,10 @@ readers forever, since Israel does not yet exist in the scene. The
 Qumran fragment 4QDeut(j) preserves what the verse said before a
 scribe corrected it: the nations were divided "according to the number
 of the sons of *Elohim*," each people allotted to one of the divine
-plurality, with {% wiki(slug="yahweh") %}Yahweh{% end %} receiving
-Jacob as his portion.{{ footnote(id="5") }} Mainstream textual
+plurality, with {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %} receiving
+Jacob as his portion.{{ <footnote id="5" /> }} Mainstream textual
 criticism, no friend of this corpus's conclusions, judges the Qumran
-reading original. Here is the {% wiki(slug="plurality-of-gods") %}plurality{% end %}
+reading original. Here is the {% <wiki slug="plurality-of-gods"> %}plurality{% </wiki> %}
 this project argues from, written on leather for once, with the edit
 that removed it caught in the act. It is the
 single most consequential variant in the scrolls, and the reason the
@@ -430,15 +430,15 @@ the priest-king who blesses Abraham in Genesis and then vanishes from
 the narrative. The Qumran commentary assembles Leviticus, Isaiah, and
 the Psalms around a final Day of Atonement at which Melchizedek, a
 *heavenly* officer, executes the judgment; and to secure the claim it
-quotes {% libref(book="psalms", chapter=82, verse=1) %}Psalm 82:1{% end %}
+quotes {% <libref book="psalms" chapter={82} verse={1}> %}Psalm 82:1{% </libref> %}
 — "Elohim stands in the assembly of El, in the midst of elohim he
 judges" — and names the standing *elohim*:
-Melchizedek.{{ footnote(id="6") }} A community of Torah-observant
+Melchizedek.{{ <footnote id="6" /> }} A community of Torah-observant
 Judeans, two centuries before the rabbis, read *elohim* as a word that
 could designate a member of a class of powerful beings and applied it
 to an individual who was neither the Most High nor a metaphor. The
-corpus's {% wiki(slug="list-of-etymological-readings") %}etymological
-case{% end %} has never had a better ancient witness.
+corpus's {% <wiki slug="list-of-etymological-readings"> %}etymological
+case{% </wiki> %} has never had a better ancient witness.
 
 The messianic file from the caves runs in the same direction. The
 Community Rule expects two anointed ones, "the messiahs of Aaron and
@@ -450,7 +450,7 @@ finally published in 1992, Collins records, "newspapers from London to
 Los Angeles trumpeted: 'Son of God among the Dead Sea Scrolls!'"
 Another fragment, 4Q521, promises a messiah at whose coming the Lord
 "will heal the wounded, give life to the dead and preach good news to
-the poor" — the same un-Isaianic triplet {% wiki(slug="jesus") %}Jesus{% end %}
+the poor" — the same un-Isaianic triplet {% <wiki slug="jesus"> %}Jesus{% </wiki> %}
 recites to the Baptist's messengers in Matthew 11. None of this makes
 Christianity a Qumran franchise, and Collins spends a patient chapter
 dismantling the writers who claimed it does. What it shows is narrower
@@ -489,7 +489,7 @@ needs no commentary: "The rule of the war on the unleashing of the
 attack of the sons of light against the company of the sons of
 darkness, the army of Belial." Seven battles, three falling to each
 side, the seventh decided by the hand of God. Their
-pesher{{ footnote(id="4") }} commentaries read every old prophecy as
+pesher{{ <footnote id="4" /> }} commentaries read every old prophecy as
 sealed dispatches addressed to themselves, "the final generation,"
 decodable only by their founder: "God told Habakkuk to write down that
 which would happen to the final generation, but He did not make known
@@ -512,9 +512,9 @@ behind a rampart, humanity pre-sorted into light and darkness, the
 end as the destruction of the sons of the wrong lot. The canon reads
 apocalypse as *unveiling* — the age in which the old texts become
 readable as records, and whose required architecture is not a desert
-redoubt but an {% wiki(slug="embassy") %}embassy{% end %} for a
-{% wiki(slug="great-return") %}return{% end %}
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=5) %}the bombs, TBWTT 7:5–6{% end %},
+redoubt but an {% <wiki slug="embassy"> %}embassy{% </wiki> %} for a
+{% <wiki slug="great-return"> %}return{% </wiki> %}
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={5}> %}the bombs, TBWTT 7:5–6{% </libref> %},
 remain the age's stated danger, not its instrument). One movement
 sealed its library in jars against the end of its world. The other
 proposes to build a guest house. Between those two responses to the
@@ -550,12 +550,12 @@ into caves further south — Wadi Murabba'at, Naḥal Ḥever — and among
 them was a woman named Babatha, whose leather satchel of property
 deeds, recovered by Yadin's expedition in the Cave of Letters,
 included contracts drawn up in *Nabataean* Aramaic, under the law of
-the caravan kingdom of {% wiki(slug="petra") %}Petra{% end %}.{{ footnote(id="9") }}
+the caravan kingdom of {% <wiki slug="petra"> %}Petra{% </wiki> %}.{{ <footnote id="9" /> }}
 The connection is older than her: the Hasmoneans built Machaerus,
 across the water from Qumran, precisely "to guard against the
 Nabateans," and the one philologist recruited to the original Cave 4
 team for his command of Nabataean, Jean Starcky, spent his career
-between the two corpora. The {% wiki(slug="nabataeans") %}Nabataeans{% end %}
+between the two corpora. The {% <wiki slug="nabataeans"> %}Nabataeans{% </wiki> %}
 matter to this corpus because of where their story goes next: Dan
 Gibson's qibla survey argues that early Islam's sacred geography
 points at Petra, an argument this project examined in
@@ -578,7 +578,7 @@ Book, by Frederick Kiesler and Armand Bartos, is two-thirds
 underground; its white dome reproduces at architectural scale the lid
 of the Cave 1 jars, and it stands deliberately opposite a
 free-standing wall of black basalt — the sons of light and the sons of
-darkness, poured in concrete and stone.{{ footnote(id="10") }} You
+darkness, poured in concrete and stone.{{ <footnote id="10" /> }} You
 enter through a low passage like a cave mouth. Collins, watching the
 crowds, permitted himself one novelistic sentence about what the
 scrolls became: "Hundreds of thousands of people have waited patiently
@@ -645,11 +645,11 @@ read in year 81.
 
 ## Further reading
 
-- The {% wiki(slug="apocalypse") %}Apocalypse{% end %} entry, for the
+- The {% <wiki slug="apocalypse"> %}Apocalypse{% </wiki> %} entry, for the
   full treatment of the era, the calendar, and the
   unveiling-versus-catastrophe distinction this article leans on.
-- The {% wiki(slug="elohim") %}Elohim{% end %} and
-  {% wiki(slug="plurality-of-gods") %}plurality of gods{% end %}
+- The {% <wiki slug="elohim"> %}Elohim{% </wiki> %} and
+  {% <wiki slug="plurality-of-gods"> %}plurality of gods{% </wiki> %}
   entries, for the argument to which 4QDeut(j) and 11QMelchizedek are
   the manuscript witnesses.
 - [The Archdeacon and the Dragon](/articles/the-archdeacon-and-the-dragon/),

@@ -29,26 +29,28 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "預期中耶洛因正式抵達地球；本框架作為頂點的末世事件"
-designation_origin = "在 1997 年 12 月 13 日的〈耶洛因的訊息〉中被明確命名，該訊息保存於 *Intelligent Design: Messages from the Designers*"
-preconditions = "（1）人類真心渴望其到來；（2）展現團結與智慧，以負責任地接受先進知識；（3）在中立領土上建造大使館（「第三聖殿」）；（4）人類軍事力量提供安全保證"
-knowledge_transfer = "約 25,000 年的科學知識，相當於當前人類技術能力與耶洛因技術能力之間的差距"
-embassy_location = "最初提議設於以色列（最好是耶路撒冷地區），約 1990 至 2015 年間七次正式的土地請求均遭以色列當局拒絕；2015 年 8 月 6 日，經由沃里隆傳達的訊息宣布耶洛因已撤回對以色列的保護；其後的提議涉及巴勒斯坦自治政府的領土及其他地點"
-comparative_eschatology = "語料將其作為相似之處，與猶太教的彌賽亞（Mashiach）、基督教的再臨（Parousia）、伊斯蘭的馬赫迪與爾撒的回歸、佛教的彌勒、印度教的迦爾基、瑣羅亞斯德教的 Saoshyant、道教的李弘，以及更廣泛的跨文化末世救主模式相比較"
-chronological_placement = "本框架將大歸來置於水瓶座時代，以當代（西元 21 世紀初）為過渡階段；其時間被視為取決於先決條件，而非固定的日期"
-primary_sources = "沃里隆，*Le Livre qui dit la vérité*（1974）；*Les extra-terrestres m'ont emmené sur leur planète*（1976）；訊息彙編，特別是 1997 年 12 月 13 日的訊息；更廣的雷爾運動出版紀錄"
-framework_significance = "語料框架的頂點事件；耶洛因地球計畫所指向的時刻；黃金時代的開啟"
+rows = [
+    ["type", "預期中耶洛因正式抵達地球；本框架作為頂點的末世事件"],
+    ["designation_origin", "在 1997 年 12 月 13 日的〈耶洛因的訊息〉中被明確命名，該訊息保存於 *Intelligent Design: Messages from the Designers*"],
+    ["preconditions", "（1）人類真心渴望其到來；（2）展現團結與智慧，以負責任地接受先進知識；（3）在中立領土上建造大使館（「第三聖殿」）；（4）人類軍事力量提供安全保證"],
+    ["knowledge_transfer", "約 25,000 年的科學知識，相當於當前人類技術能力與耶洛因技術能力之間的差距"],
+    ["embassy_location", "最初提議設於以色列（最好是耶路撒冷地區），約 1990 至 2015 年間七次正式的土地請求均遭以色列當局拒絕；2015 年 8 月 6 日，經由沃里隆傳達的訊息宣布耶洛因已撤回對以色列的保護；其後的提議涉及巴勒斯坦自治政府的領土及其他地點"],
+    ["comparative_eschatology", "語料將其作為相似之處，與猶太教的彌賽亞（Mashiach）、基督教的再臨（Parousia）、伊斯蘭的馬赫迪與爾撒的回歸、佛教的彌勒、印度教的迦爾基、瑣羅亞斯德教的 Saoshyant、道教的李弘，以及更廣泛的跨文化末世救主模式相比較"],
+    ["chronological_placement", "本框架將大歸來置於水瓶座時代，以當代（西元 21 世紀初）為過渡階段；其時間被視為取決於先決條件，而非固定的日期"],
+    ["primary_sources", "沃里隆，*Le Livre qui dit la vérité*（1974）；*Les extra-terrestres m'ont emmené sur leur planète*（1976）；訊息彙編，特別是 1997 年 12 月 13 日的訊息；更廣的雷爾運動出版紀錄"],
+    ["framework_significance", "語料框架的頂點事件；耶洛因地球計畫所指向的時刻；黃金時代的開啟"],
+]
 +++
 
 **The Great Return** is the Wheel of Heaven framework's name for the anticipated
 official arrival of the [Elohim](../elohim/) on Earth — the event the Raëlian
 source material is oriented toward, and the moment the corpus reads its
-comparative work as pointing to. {% claim(type="framework", id="woh-claim-0015") %}In the source material the return is not
+comparative work as pointing to. {% <claim type="framework" id="woh-claim-0015"> %}In the source material the return is not
 unconditional. Humanity must want it; must show enough unification and wisdom to
 receive advanced knowledge without misusing it; must build the
 [Embassy](../embassy/) — also called the [Third Temple](../third-temple/) — on
 neutral ground in a country with a mild climate; and must guarantee that the
-Elohim's craft will not be met by military force.{% end %} When those conditions are met,
+Elohim's craft will not be met by military force.{% </claim> %} When those conditions are met,
 the source material promises a transfer of roughly 25,000 years of scientific
 knowledge from the Elohim to the humanity they created.
 

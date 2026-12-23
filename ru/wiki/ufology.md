@@ -26,16 +26,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Междисциплинарная область, изучающая сообщения о неопознанных летающих объектах (НЛО) и неопознанных аномальных явлениях (НЛЯ), а также вопрос о нечеловеческом технологическом присутствии на Земле; развивается в основном вне общепринятой науки"
-disciplinary_origin = "Наблюдение Кеннета Арнольда 24 июня 1947 года (гора Рейнир, штат Вашингтон); подбор обломков в Розуэлле в июле 1947 года; программы ВВС США Project Sign (1947–1949), Project Grudge (1949–1952) и Project Blue Book (1952–1969)"
-principal_figures = "Дж. Аллен Хайнек (классификация близких встреч; *The UFO Experience*, 1972); Жак Валле (*Passport to Magonia*, 1969; межкультурная фольклорная рамка); Дональд Кихо (ранняя популяризация); Эдвард Руппельт (руководитель проекта Blue Book; ввёл термин «НЛО» (UFO)); Джон Мак (психиатр из Гарварда; исследование похищений)"
-principal_us_government_programs = "Project Sign (1947–1949); Project Grudge (1949–1952); Project Blue Book (1952–1969); AATIP (2007–2012); UAP Task Force (2020); Управление по разрешению аномалий во всех средах (AARO, 2022)"
-modern_uap_era = "Декабрь 2017 — статья New York Times об AATIP; апрель 2020 — публикация Пентагоном видео FLIR1, Gimbal и GoFast; июнь 2021 — оценка ODNI; июль 2023 — слушания в Конгрессе с Дэвидом Грушем; сентябрь 2023 — доклад NASA по НЛЯ; ноябрь 2024 — повторные слушания"
-principal_civilian_organizations = "NICAP; APRO; CUFOS (основан в 1973 году Хайнеком); MUFON"
-principal_skeptics = "Дональд Мензел; Филип Класс; Карл Саган; Комитет скептических расследований (CSICOP / CSI)"
-corpus_position = "Читает уфологию как более широкий контекст контакта Раэля 1973 года, рассматриваемого как одно из многих сообщений контактёров; рамка исходит из изложения контакта в каноне, а не из открытого вопроса уфологии"
-distinguished_from = "Астробиология (общепринятая наука о внеземной жизни); SETI (поиск технологических сигналов); гипотеза древних астронавтов (контакт в историческом прошлом); экзополитика (политическая подобласть)"
-status_in_framework = "Современная область, в которой находится основополагающий случай контакта рамки; документированные данные и инопланетная интерпретация разведены"
+rows = [
+    ["type", "Междисциплинарная область, изучающая сообщения о неопознанных летающих объектах (НЛО) и неопознанных аномальных явлениях (НЛЯ), а также вопрос о нечеловеческом технологическом присутствии на Земле; развивается в основном вне общепринятой науки"],
+    ["disciplinary_origin", "Наблюдение Кеннета Арнольда 24 июня 1947 года (гора Рейнир, штат Вашингтон); подбор обломков в Розуэлле в июле 1947 года; программы ВВС США Project Sign (1947–1949), Project Grudge (1949–1952) и Project Blue Book (1952–1969)"],
+    ["principal_figures", "Дж. Аллен Хайнек (классификация близких встреч; *The UFO Experience*, 1972); Жак Валле (*Passport to Magonia*, 1969; межкультурная фольклорная рамка); Дональд Кихо (ранняя популяризация); Эдвард Руппельт (руководитель проекта Blue Book; ввёл термин «НЛО» (UFO)); Джон Мак (психиатр из Гарварда; исследование похищений)"],
+    ["principal_us_government_programs", "Project Sign (1947–1949); Project Grudge (1949–1952); Project Blue Book (1952–1969); AATIP (2007–2012); UAP Task Force (2020); Управление по разрешению аномалий во всех средах (AARO, 2022)"],
+    ["modern_uap_era", "Декабрь 2017 — статья New York Times об AATIP; апрель 2020 — публикация Пентагоном видео FLIR1, Gimbal и GoFast; июнь 2021 — оценка ODNI; июль 2023 — слушания в Конгрессе с Дэвидом Грушем; сентябрь 2023 — доклад NASA по НЛЯ; ноябрь 2024 — повторные слушания"],
+    ["principal_civilian_organizations", "NICAP; APRO; CUFOS (основан в 1973 году Хайнеком); MUFON"],
+    ["principal_skeptics", "Дональд Мензел; Филип Класс; Карл Саган; Комитет скептических расследований (CSICOP / CSI)"],
+    ["corpus_position", "Читает уфологию как более широкий контекст контакта Раэля 1973 года, рассматриваемого как одно из многих сообщений контактёров; рамка исходит из изложения контакта в каноне, а не из открытого вопроса уфологии"],
+    ["distinguished_from", "Астробиология (общепринятая наука о внеземной жизни); SETI (поиск технологических сигналов); гипотеза древних астронавтов (контакт в историческом прошлом); экзополитика (политическая подобласть)"],
+    ["status_in_framework", "Современная область, в которой находится основополагающий случай контакта рамки; документированные данные и инопланетная интерпретация разведены"],
+]
 +++
 
 **Ufology** is the study of reports of **unidentified flying objects (UFOs)**
@@ -56,9 +58,9 @@ The Wheel of Heaven framework reads ufology as the broader context for its own
 founding case. Raëlism arose from a reported 1973 contact experienced by the
 French journalist Claude Vorilhon — later [Raël](../rael/) — and the
 [Elohim](../elohim/) of the canon are an advanced human civilization, not an
-unknown "alien" species. {% claim(type="inferred", id="woh-claim-0057") %}Read that way, ufology is the field within which that
+unknown "alien" species. {% <claim type="inferred" id="woh-claim-0057"> %}Read that way, ufology is the field within which that
 contact report sits: the framework engages the wider UFO/UAP record with
-interest, as consistent with its own account, without resting on it.{% end %}
+interest, as consistent with its own account, without resting on it.{% </claim> %}
 
 ## The field and its name
 

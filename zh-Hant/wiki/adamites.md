@@ -22,18 +22,20 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "伊甸階段經工程設計的人類族群；依本框架的解讀，即最初的 *adam* 群體"
-hebrew = "<span class=\"hebrew\">אָדָם</span> *adam*（希伯來聖經《創世記》1–5 章敘事中的集合詞，既用作人名，也用作集體稱謂）"
-etymology = "源自希伯來語字根 <span class=\"hebrew\">א-ד-ם</span>（*ʾ-d-m*），與 <span class=\"hebrew\">אֲדָמָה</span> *adamah*（「土地、泥土」）、<span class=\"hebrew\">אָדֹם</span> *adom*（「紅色」）及 <span class=\"hebrew\">דָּם</span> *dam*（「血」）同源；本框架採用的語文學解讀認為 *adam* 保存了「地球人、屬於土地者」的字面意義——正適合一個為特定地球環境而設計的族群"
-period = "獅子座時代（約公元前 11,010–8,850 年）為最初的合成與伊甸階段；其後的巨蟹座與雙子座時代（至約公元前 4,335 年）為伊甸之後與大洪水之後的族群歷史"
-location = "依本框架的解讀為 Gan Eden（「伊甸園」）——更廣泛的伊甸地區內一處特定的運作場址；其地理位置的認定視為未定"
-principal_biblical_sources = "創世記 1:26–5:5（創造、伊甸階段、驅逐與直系後裔）；創世記 6:1–4（關於流放時期結合的更廣泛 *bnei ha-Elohim*／拿非利人敘事）"
-framework_significance = "依本框架的解讀，最初經過工程設計的人類族群；伊甸階段的族群，以及作為伊甸敘事保存下來的蛇之揭示所涉及的族群；被載上方舟並送回其創造之地的人類種族之一（TBWTT-2:62, 2:68）"
-distinct_from = "早期基督教的亞當派（Adamians），於公元 2 至 4 世紀活躍於北非，以儀式性裸體模仿墮落前的亞當——此為無關的現象，於下文的歷史辨析一節處理"
-relationship_to_archaic_admixture = "當代基因組研究已確定，所有非洲以外的現代人類都攜帶約 1–4% 的尼安德塔人 DNA，美拉尼西亞、澳洲原住民與巴布亞族群另攜帶 2–5% 的丹尼索瓦人 DNA，並有證據顯示曾與至少另一個「超古老」人族譜系混血。本框架僅將此紀錄作為主流背景登錄，不從中作出任何族群層面或遺傳學上的推論。"
+rows = [
+    ["type", "伊甸階段經工程設計的人類族群；依本框架的解讀，即最初的 *adam* 群體"],
+    ["hebrew", "<span class=\"hebrew\">אָדָם</span> *adam*（希伯來聖經《創世記》1–5 章敘事中的集合詞，既用作人名，也用作集體稱謂）"],
+    ["etymology", "源自希伯來語字根 <span class=\"hebrew\">א-ד-ם</span>（*ʾ-d-m*），與 <span class=\"hebrew\">אֲדָמָה</span> *adamah*（「土地、泥土」）、<span class=\"hebrew\">אָדֹם</span> *adom*（「紅色」）及 <span class=\"hebrew\">דָּם</span> *dam*（「血」）同源；本框架採用的語文學解讀認為 *adam* 保存了「地球人、屬於土地者」的字面意義——正適合一個為特定地球環境而設計的族群"],
+    ["period", "獅子座時代（約公元前 11,010–8,850 年）為最初的合成與伊甸階段；其後的巨蟹座與雙子座時代（至約公元前 4,335 年）為伊甸之後與大洪水之後的族群歷史"],
+    ["location", "依本框架的解讀為 Gan Eden（「伊甸園」）——更廣泛的伊甸地區內一處特定的運作場址；其地理位置的認定視為未定"],
+    ["principal_biblical_sources", "創世記 1:26–5:5（創造、伊甸階段、驅逐與直系後裔）；創世記 6:1–4（關於流放時期結合的更廣泛 *bnei ha-Elohim*／拿非利人敘事）"],
+    ["framework_significance", "依本框架的解讀，最初經過工程設計的人類族群；伊甸階段的族群，以及作為伊甸敘事保存下來的蛇之揭示所涉及的族群；被載上方舟並送回其創造之地的人類種族之一（TBWTT-2:62, 2:68）"],
+    ["distinct_from", "早期基督教的亞當派（Adamians），於公元 2 至 4 世紀活躍於北非，以儀式性裸體模仿墮落前的亞當——此為無關的現象，於下文的歷史辨析一節處理"],
+    ["relationship_to_archaic_admixture", "當代基因組研究已確定，所有非洲以外的現代人類都攜帶約 1–4% 的尼安德塔人 DNA，美拉尼西亞、澳洲原住民與巴布亞族群另攜帶 2–5% 的丹尼索瓦人 DNA，並有證據顯示曾與至少另一個「超古老」人族譜系混血。本框架僅將此紀錄作為主流背景登錄，不從中作出任何族群層面或遺傳學上的推論。"],
+]
 +++
 
-The **Adamites**, in the Wheel of Heaven framework, are the distinct community of engineered humans synthesised by the Elohim during the *yom* 6 phase of the Earth project (the framework's reading places this in the Age of Leo, c. 11,010 – 8,850 BCE) and resident within the **Gan Eden** (the Garden of Eden) during the immediate post-synthesis phase. The framework reads the Adamites as the original engineered human population — the *adam* of Genesis 1:26–2:7, philologically named for the Hebrew *adamah* ("earth, soil") — designed in the biological image of the Elohim and adapted for the specific terrestrial conditions of the antediluvian world (the broader pre-deluge supercontinent treated in the [Pangaea](../pangaea/) entry). The framework reads the subsequent Eden narrative (Genesis 3) as the **disclosure episode**: a faction of the creators — the *Serpent* of the canonical text — revealed withheld knowledge to the Adamites and was exiled for it. {% claim(type="framework", id="woh-claim-0019") %}Through the antediluvian age the Adamites lived in contact with that exiled faction, whose members took wives among the daughters of men (Genesis 6:1–2; TBWTT-2:50–51); the resulting **hybrid lineages** are part of what the Flood decision was taken against.{% end %} The framework connects those unions to the Genesis 6:1–4 *bnei ha-Elohim*–*bnot ha-adam* passage (the "sons of God" and the "daughters of men") and the broader Watcher / Nephilim tradition developed in 1 Enoch and other Second Temple-period apocalyptic literature.
+The **Adamites**, in the Wheel of Heaven framework, are the distinct community of engineered humans synthesised by the Elohim during the *yom* 6 phase of the Earth project (the framework's reading places this in the Age of Leo, c. 11,010 – 8,850 BCE) and resident within the **Gan Eden** (the Garden of Eden) during the immediate post-synthesis phase. The framework reads the Adamites as the original engineered human population — the *adam* of Genesis 1:26–2:7, philologically named for the Hebrew *adamah* ("earth, soil") — designed in the biological image of the Elohim and adapted for the specific terrestrial conditions of the antediluvian world (the broader pre-deluge supercontinent treated in the [Pangaea](../pangaea/) entry). The framework reads the subsequent Eden narrative (Genesis 3) as the **disclosure episode**: a faction of the creators — the *Serpent* of the canonical text — revealed withheld knowledge to the Adamites and was exiled for it. {% <claim type="framework" id="woh-claim-0019"> %}Through the antediluvian age the Adamites lived in contact with that exiled faction, whose members took wives among the daughters of men (Genesis 6:1–2; TBWTT-2:50–51); the resulting **hybrid lineages** are part of what the Flood decision was taken against.{% </claim> %} The framework connects those unions to the Genesis 6:1–4 *bnei ha-Elohim*–*bnot ha-adam* passage (the "sons of God" and the "daughters of men") and the broader Watcher / Nephilim tradition developed in 1 Enoch and other Second Temple-period apocalyptic literature.
 
 The Adamites of the framework's reading should not be confused with the **early Christian sect** of the same name (the **Adamians**, active principally in North Africa from the 2nd through 4th centuries CE), which practised ritual nudity in imitation of pre-Fall Adam and which is treated separately in the historical-disambiguation section below. The two are unrelated phenomena that happen to share an English-language designation derived from the same Hebrew etymological root.
 

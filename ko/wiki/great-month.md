@@ -23,14 +23,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "연대 측정 단위; 세차 대년의 12분의 1"
-duration_modern = "약 2,147.6년(25,771.5년 ÷ 12, 현대 천문학의 세차 속도 연간 약 50.29각초에 근거함)"
-duration_traditional = "정확히 2,160년(25,920년 ÷ 12, 점성술 전통의 대년에 근거함)"
-component_units = "1대월 = 황도 세차 30°; 12대월 = 1대년(세차 주기 전체); 30대일 = 1대월(1대일 = 72년 ≈ 인간의 한 생애)"
-zodiacal_correspondence = "각 대월은 춘분점이 열두 황도 별자리 가운데 하나 안에 있는 기간에 해당함; 현 시대는 물고기자리에서 물병자리로 넘어가는 전환기에 있음"
-mathematical_properties = "전통적 수치 25,920은 2⁶ × 3⁴ × 5 = 64 × 405 = 60 × 432 = 360 × 72로 인수분해됨; 대월 수치 2,160은 2⁴ × 3³ × 5로 인수분해됨; 두 수 모두 높은 약수 성질을 지녀 문화 횡단적 우주론 전통에서 두드러지는 이유가 됨"
-cross_cultural_preservation = "25,920 / 2,160 / 432의 수 구조는 힌두교의 *유가* 산술(칼리 유가 = 432,000년 = 각초로 잰 세차 대년의 3분의 1), 바빌로니아의 60진법 수비학, 플라톤 전통의 대년(Magnus Annus), 그 밖의 문화 횡단적 우주론 체계에 나타남"
-framework_significance = "코퍼스의 주요 연대 단위; 세차 대월은 엘로힘 프로젝트와 더 넓은 예언 기록의 연대를 정하는 구조화된 시간 틀을 제공함"
+rows = [
+    ["type", "연대 측정 단위; 세차 대년의 12분의 1"],
+    ["duration_modern", "약 2,147.6년(25,771.5년 ÷ 12, 현대 천문학의 세차 속도 연간 약 50.29각초에 근거함)"],
+    ["duration_traditional", "정확히 2,160년(25,920년 ÷ 12, 점성술 전통의 대년에 근거함)"],
+    ["component_units", "1대월 = 황도 세차 30°; 12대월 = 1대년(세차 주기 전체); 30대일 = 1대월(1대일 = 72년 ≈ 인간의 한 생애)"],
+    ["zodiacal_correspondence", "각 대월은 춘분점이 열두 황도 별자리 가운데 하나 안에 있는 기간에 해당함; 현 시대는 물고기자리에서 물병자리로 넘어가는 전환기에 있음"],
+    ["mathematical_properties", "전통적 수치 25,920은 2⁶ × 3⁴ × 5 = 64 × 405 = 60 × 432 = 360 × 72로 인수분해됨; 대월 수치 2,160은 2⁴ × 3³ × 5로 인수분해됨; 두 수 모두 높은 약수 성질을 지녀 문화 횡단적 우주론 전통에서 두드러지는 이유가 됨"],
+    ["cross_cultural_preservation", "25,920 / 2,160 / 432의 수 구조는 힌두교의 *유가* 산술(칼리 유가 = 432,000년 = 각초로 잰 세차 대년의 3분의 1), 바빌로니아의 60진법 수비학, 플라톤 전통의 대년(Magnus Annus), 그 밖의 문화 횡단적 우주론 체계에 나타남"],
+    ["framework_significance", "코퍼스의 주요 연대 단위; 세차 대월은 엘로힘 프로젝트와 더 넓은 예언 기록의 연대를 정하는 구조화된 시간 틀을 제공함"],
+]
 +++
 
 The **Great Month** is the unit of chronological measurement corresponding to **one-twelfth of the precessional Great Year** — the period required for the vernal equinox point to traverse 30° (one zodiacal sign) along the ecliptic at the precessional rate. The unit is also known as the **Astrological Age**, the **Precessional Month**, or the **World Age**, and constitutes the principal chronological building block on which the Wheel of Heaven corpus's broader temporal framework depends.
@@ -91,7 +93,7 @@ $$
 2,160 = 2^4 \times 3^3 \times 5 = 30 \times 72 = 12 \times 180 = 6 \times 360 = 60 \times 36
 $$
 
-{% claim(type="framework", id="woh-claim-0003") %}The corpus's broader work uses the traditional 25,920 / 2,160 figures as the primary reckoning while acknowledging the modern astronomical 25,771.5 / 2,147.6 figures as the contemporary empirical measurement.{% end %} The choice between the two does not substantially affect the corpus's chronological framework — the difference of approximately 12 years per Great Month is well within the inherent uncertainty of the Age-boundary definitions.
+{% <claim type="framework" id="woh-claim-0003"> %}The corpus's broader work uses the traditional 25,920 / 2,160 figures as the primary reckoning while acknowledging the modern astronomical 25,771.5 / 2,147.6 figures as the contemporary empirical measurement.{% </claim> %} The choice between the two does not substantially affect the corpus's chronological framework — the difference of approximately 12 years per Great Month is well within the inherent uncertainty of the Age-boundary definitions.
 
 ### The Great Day
 

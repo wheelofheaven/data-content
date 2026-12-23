@@ -27,15 +27,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Die wissenschaftliche Disziplin der gezielten Veränderung des Erbguts eines Organismus, um genetisches Material einzuführen, zu verändern oder zu übertragen"
-foundational_period = "Frühe 1970er Jahre — Paul Bergs erstes rekombinantes DNA-Molekül (1972); die erste erfolgreiche bakterielle Transformation mit rekombinanter DNA durch Stanley Cohen und Herbert Boyer (1973); die Asilomar-Konferenz (Februar 1975)"
-foundational_figures = "Paul Berg (Stanford, rekombinante DNA, Nobelpreis 1980); Stanley Cohen (Stanford) und Herbert Boyer (UCSF) (Cohen-Boyer-Technik, 1973); Werner Arber, Daniel Nathans, Hamilton Smith (Restriktionsenzyme, Nobelpreis 1978); Frederick Sanger (DNA-Sequenzierung, zweiter Nobelpreis 1980); Kary Mullis (PCR, Nobelpreis 1993); Jennifer Doudna und Emmanuelle Charpentier (CRISPR-Cas9, Nobelpreis 2020)"
-foundational_techniques = "Restriktionsenzyme; DNA-Ligase; Plasmide als Vektoren; bakterielle Transformation; Polymerase-Kettenreaktion (PCR); DNA-Sequenzierung (Sanger-Methode, später Sequenzierung der nächsten Generation); Gelelektrophorese"
-contemporary_techniques = "CRISPR-Cas9 (genome editing, 2012 onward); CRISPR-Cas12, CRISPR-Cas13 (variant systems); base editing; prime editing; TALENs (transcription activator-like effector nucleases); zinc finger nucleases; gene drives; mRNA technology (substantively developed during the COVID-19 vaccine response)"
-regulatory_framework = "NIH Guidelines for Research Involving Recombinant DNA Molecules (1976, regelmäßig aktualisiert); Regulierungszuständigkeit von USDA, FDA und EPA (USA); der restriktivere EU-Rahmen; Cartagena-Protokoll über die biologische Sicherheit (2003); nationale Unterschiede in den meisten Rechtsordnungen; der umstrittene Status der vererbbaren Bearbeitung des menschlichen Genoms"
-major_applications = "Medizinisch (rekombinantes Insulin ab 1978, rekombinante therapeutische Proteine, Gentherapie, CAR-T-Zelltherapie, mRNA-Impfstoffe); landwirtschaftlich (Bt-Pflanzen, Roundup-Ready-Pflanzen, Goldener Reis, die weitere GVO-Industrie); industriell (Biokunststoffe, Biokraftstoffe, rekombinante Enzyme); Forschung (Modellorganismen, Knockout-/Knock-in-Studien, zelluläre Reprogrammierung)"
-related_disciplines = "Synthetische Biologie; synthetische Genomik; Pantropie; Lebensengineering (der umfassendere Oberbegriff); Zellbiologie; Molekularbiologie; Biochemie; Bioinformatik; Strukturbiologie"
-framework_significance = "Vom Rahmen gelesen als die Wiedererlangung jener technischen Fähigkeit durch die Menschheit, mit der die Elohim das irdische Leben synthetisiert haben; die Beschleunigung dieser Fähigkeit gilt als Kennzeichen des Übergangs zum Zeitalter der Apokalypse"
+rows = [
+    ["type", "Die wissenschaftliche Disziplin der gezielten Veränderung des Erbguts eines Organismus, um genetisches Material einzuführen, zu verändern oder zu übertragen"],
+    ["foundational_period", "Frühe 1970er Jahre — Paul Bergs erstes rekombinantes DNA-Molekül (1972); die erste erfolgreiche bakterielle Transformation mit rekombinanter DNA durch Stanley Cohen und Herbert Boyer (1973); die Asilomar-Konferenz (Februar 1975)"],
+    ["foundational_figures", "Paul Berg (Stanford, rekombinante DNA, Nobelpreis 1980); Stanley Cohen (Stanford) und Herbert Boyer (UCSF) (Cohen-Boyer-Technik, 1973); Werner Arber, Daniel Nathans, Hamilton Smith (Restriktionsenzyme, Nobelpreis 1978); Frederick Sanger (DNA-Sequenzierung, zweiter Nobelpreis 1980); Kary Mullis (PCR, Nobelpreis 1993); Jennifer Doudna und Emmanuelle Charpentier (CRISPR-Cas9, Nobelpreis 2020)"],
+    ["foundational_techniques", "Restriktionsenzyme; DNA-Ligase; Plasmide als Vektoren; bakterielle Transformation; Polymerase-Kettenreaktion (PCR); DNA-Sequenzierung (Sanger-Methode, später Sequenzierung der nächsten Generation); Gelelektrophorese"],
+    ["contemporary_techniques", "CRISPR-Cas9 (genome editing, 2012 onward); CRISPR-Cas12, CRISPR-Cas13 (variant systems); base editing; prime editing; TALENs (transcription activator-like effector nucleases); zinc finger nucleases; gene drives; mRNA technology (substantively developed during the COVID-19 vaccine response)"],
+    ["regulatory_framework", "NIH Guidelines for Research Involving Recombinant DNA Molecules (1976, regelmäßig aktualisiert); Regulierungszuständigkeit von USDA, FDA und EPA (USA); der restriktivere EU-Rahmen; Cartagena-Protokoll über die biologische Sicherheit (2003); nationale Unterschiede in den meisten Rechtsordnungen; der umstrittene Status der vererbbaren Bearbeitung des menschlichen Genoms"],
+    ["major_applications", "Medizinisch (rekombinantes Insulin ab 1978, rekombinante therapeutische Proteine, Gentherapie, CAR-T-Zelltherapie, mRNA-Impfstoffe); landwirtschaftlich (Bt-Pflanzen, Roundup-Ready-Pflanzen, Goldener Reis, die weitere GVO-Industrie); industriell (Biokunststoffe, Biokraftstoffe, rekombinante Enzyme); Forschung (Modellorganismen, Knockout-/Knock-in-Studien, zelluläre Reprogrammierung)"],
+    ["related_disciplines", "Synthetische Biologie; synthetische Genomik; Pantropie; Lebensengineering (der umfassendere Oberbegriff); Zellbiologie; Molekularbiologie; Biochemie; Bioinformatik; Strukturbiologie"],
+    ["framework_significance", "Vom Rahmen gelesen als die Wiedererlangung jener technischen Fähigkeit durch die Menschheit, mit der die Elohim das irdische Leben synthetisiert haben; die Beschleunigung dieser Fähigkeit gilt als Kennzeichen des Übergangs zum Zeitalter der Apokalypse"],
+]
 +++
 
 **Genetic engineering** is the deliberate modification of an organism's genetic
@@ -163,9 +165,9 @@ science has independently raised the general possibility of engineered life, eve
 as it rejects the framework's particular account. The broader design question is
 developed in the [Intelligent design](../intelligent-design/) entry.
 
-**Contemporary engineering as recovery.** {% claim(type="inferred", id="woh-claim-0065") %}The framework reads today's genetic
+**Contemporary engineering as recovery.** {% <claim type="inferred" id="woh-claim-0065"> %}The framework reads today's genetic
 engineering as humanity recovering, on its own, the kind of capability the Elohim
-used at the creation.{% end %} The double helix in 1953, recombinant DNA in the early
+used at the creation.{% </claim> %} The double helix in 1953, recombinant DNA in the early
 1970s, and CRISPR in 2012 are read as milestones along that recovery. On the
 corpus's chronology the acceleration belongs to the present transitional period —
 the [Apocalypse](../apocalypse/), coextensive with the

@@ -26,16 +26,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Marco cosmológico fundacional; la vertiente biológica del grupo formado por el Infinito, la Cosmología fractal y el Efecto de masa"
-basic_premise = "La Tierra, como todos los demás planetas, es un ser vivo en sentido literal, y el cosmos en su conjunto está vivo en cada escala de organización"
-core_image = "«La Tierra está viva, como todos los planetas, y, para el pequeño moho que es la humanidad, les es difícil darse cuenta de ello a causa del desfase de tiempo debido a la enorme diferencia de masa que les impide captar sus palpitaciones» (Yahvé en *Los extraterrestres me llevaron a su planeta*)"
-position_in_framework = "La vertiente biológica del grupo cosmológico: lo que el Infinito, la Cosmología fractal y el Efecto de masa describen estructuralmente, la Tierra viva lo lee como literalmente vivo"
-relationship_to_mass_effect = "El Efecto de masa explica por qué no podemos percibir la vida de la Tierra: la diferencia de masa y de tiempo entre la Tierra y los humanos es como la que hay entre nosotros y los átomos de nuestro propio cuerpo"
-relationship_to_fractal_cosmology = "La Cosmología fractal aporta la estructura anidada y autosemejante: cada escala del cosmos alberga seres vivos cuyos propios constituyentes son seres vivos, sin fin"
-relationship_to_gaia_hypothesis = "Estructuralmente cercana a la hipótesis Gaia de Lovelock, y la formulación raeliana es contemporánea de sus primeros trabajos; pero la Tierra viva afirma la condición literal de organismo (Gaia fuerte) y la extiende a todos los planetas y a todas las escalas"
-distinguished_from = "La retórica metafórica de la «Tierra viva» (aquí la afirmación es literal); la Gaia débil (autorregulación a nivel de sistema, no un organismo literal); el panpsiquismo (la conciencia como fundamental, no biológico); la religión antropomórfica de la diosa Tierra (la afirmación es biológica, no devocional)"
-status_in_source_material = "Expuesto directamente por Yahvé en la sección «Ni Dios ni alma» de *Los extraterrestres me llevaron a su planeta* (1975)"
-principal_text = "*Los extraterrestres me llevaron a su planeta* (1975), «Ni Dios ni alma»; *El libro que dice la verdad* (1974), «La humanidad: una enfermedad del universo»"
+rows = [
+    ["type", "Marco cosmológico fundacional; la vertiente biológica del grupo formado por el Infinito, la Cosmología fractal y el Efecto de masa"],
+    ["basic_premise", "La Tierra, como todos los demás planetas, es un ser vivo en sentido literal, y el cosmos en su conjunto está vivo en cada escala de organización"],
+    ["core_image", "«La Tierra está viva, como todos los planetas, y, para el pequeño moho que es la humanidad, les es difícil darse cuenta de ello a causa del desfase de tiempo debido a la enorme diferencia de masa que les impide captar sus palpitaciones» (Yahvé en *Los extraterrestres me llevaron a su planeta*)"],
+    ["position_in_framework", "La vertiente biológica del grupo cosmológico: lo que el Infinito, la Cosmología fractal y el Efecto de masa describen estructuralmente, la Tierra viva lo lee como literalmente vivo"],
+    ["relationship_to_mass_effect", "El Efecto de masa explica por qué no podemos percibir la vida de la Tierra: la diferencia de masa y de tiempo entre la Tierra y los humanos es como la que hay entre nosotros y los átomos de nuestro propio cuerpo"],
+    ["relationship_to_fractal_cosmology", "La Cosmología fractal aporta la estructura anidada y autosemejante: cada escala del cosmos alberga seres vivos cuyos propios constituyentes son seres vivos, sin fin"],
+    ["relationship_to_gaia_hypothesis", "Estructuralmente cercana a la hipótesis Gaia de Lovelock, y la formulación raeliana es contemporánea de sus primeros trabajos; pero la Tierra viva afirma la condición literal de organismo (Gaia fuerte) y la extiende a todos los planetas y a todas las escalas"],
+    ["distinguished_from", "La retórica metafórica de la «Tierra viva» (aquí la afirmación es literal); la Gaia débil (autorregulación a nivel de sistema, no un organismo literal); el panpsiquismo (la conciencia como fundamental, no biológico); la religión antropomórfica de la diosa Tierra (la afirmación es biológica, no devocional)"],
+    ["status_in_source_material", "Expuesto directamente por Yahvé en la sección «Ni Dios ni alma» de *Los extraterrestres me llevaron a su planeta* (1975)"],
+    ["principal_text", "*Los extraterrestres me llevaron a su planeta* (1975), «Ni Dios ni alma»; *El libro que dice la verdad* (1974), «La humanidad: una enfermedad del universo»"],
+]
 +++
 
 **Living Earth** is the Wheel of Heaven corpus's name for a claim the Raëlian
@@ -73,8 +75,8 @@ The reason is the [Mass Effect](../mass-effect/): "Time is, in fact, inversely
 proportional to the mass, or rather to the level of the form of life." A being as
 massive as the Earth lives far more slowly than we do — a single "palpitation"
 might span centuries — so its life is invisible to us for the same reason a red
-blood cell cannot register that it belongs to a person. {% claim(type="speculative", id="woh-claim-0025") %}We stand to the Earth as
-the cells of our body stand to us.{% end %} The absence of any perceptible heartbeat is
+blood cell cannot register that it belongs to a person. {% <claim type="speculative" id="woh-claim-0025"> %}We stand to the Earth as
+the cells of our body stand to us.{% </claim> %} The absence of any perceptible heartbeat is
 exactly what the framework predicts, not evidence against it.
 
 The Earth is one case of a general claim. "Everything in the universe is alive,"
@@ -185,7 +187,7 @@ The strong-Gaia version of the idea drew sharp criticism from neo-Darwinian
 biologists, who argued that natural selection acts on competing individuals and
 genes, not on a single planet that has no population to be selected among and no
 lineage of rival variants. Earth-system science kept the regulatory insight and
-dropped the organism. The corpus's {% wiki(slug="macrobiology") %}macrobiology{% end %}
+dropped the organism. The corpus's {% <wiki slug="macrobiology"> %}macrobiology{% </wiki> %}
 entry answers this objection directly, arguing that the canon supplies exactly what
 the critics find missing — a population of created worlds under a «natural
 selection, on the cosmic scale».

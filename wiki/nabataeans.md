@@ -25,15 +25,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Ancient North Arabian caravan-trade people; builders of Petra; transmitters of the Aramaic-to-Arabic script"
-homeland = "Southern Levant and northwest Arabia; capital at Petra (Raqmū); secondary centres at Hegra (Madāʾin Ṣāliḥ), Bosra, and elsewhere"
-flourished = "c. 4th century BCE – 106 CE (independent kingdom); height under Aretas IV (9 BCE – 40 CE); annexed by Rome as Provincia Arabia in 106 CE"
-spoken_language = "An early form of Arabic (their 'mother tongue')"
-written_language = "Cursive Aramaic (the Nabataean script) and, later, Greek"
-script_legacy = "The Nabataean Aramaic script is the direct ancestor of the modern Arabic alphabet — mainstream, uncontested"
-linguistic_argument = "Durie (after al-Jallad): Qur'anic Arabic descends from Nabataean Arabic — the al- article, the rasm, and the script all point to the former Nabataean realm"
-framework_reading = "The human medium of the Petra hypothesis and Hanafiyya restoration; an Arabic people writing in Aramaic, placing Islam's linguistic roots in the Aramaic-Abrahamic milieu"
-distinguished_from = "The Bedouin of the Hijaz (whose dialect medieval philologists wrongly sought as the Qur'an's source); generic 'Arabs'; the later Arabic-script peoples"
+rows = [
+    ["type", "Ancient North Arabian caravan-trade people; builders of Petra; transmitters of the Aramaic-to-Arabic script"],
+    ["homeland", "Southern Levant and northwest Arabia; capital at Petra (Raqmū); secondary centres at Hegra (Madāʾin Ṣāliḥ), Bosra, and elsewhere"],
+    ["flourished", "c. 4th century BCE – 106 CE (independent kingdom); height under Aretas IV (9 BCE – 40 CE); annexed by Rome as Provincia Arabia in 106 CE"],
+    ["spoken_language", "An early form of Arabic (their 'mother tongue')"],
+    ["written_language", "Cursive Aramaic (the Nabataean script) and, later, Greek"],
+    ["script_legacy", "The Nabataean Aramaic script is the direct ancestor of the modern Arabic alphabet — mainstream, uncontested"],
+    ["linguistic_argument", "Durie (after al-Jallad): Qur'anic Arabic descends from Nabataean Arabic — the al- article, the rasm, and the script all point to the former Nabataean realm"],
+    ["framework_reading", "The human medium of the Petra hypothesis and Hanafiyya restoration; an Arabic people writing in Aramaic, placing Islam's linguistic roots in the Aramaic-Abrahamic milieu"],
+    ["distinguished_from", "The Bedouin of the Hijaz (whose dialect medieval philologists wrongly sought as the Qur'an's source); generic 'Arabs'; the later Arabic-script peoples"],
+]
 +++
 
 **The Nabataeans** (Nabataean Aramaic <span class="arabic">נבטו</span> *Nabaṭu*; Greek <span class="arabic">Ναβαταῖοι</span> *Nabataîoi*; Arabic <span class="arabic">ٱلْأَنْبَاط</span> *al-Anbāṭ*) were an ancient North Arabian people who built a wealthy caravan-trade kingdom across the southern Levant and northwest Arabia, with their rock-cut capital at [Petra](../petra/). In the Wheel of Heaven framework they are engaged primarily as the **human and linguistic medium** through which the Petra hypothesis and the [Hanafiyya](../hanafiyya/) restoration run: an Arabic-speaking people whose *written* language was Aramaic, and whose cursive Aramaic script became the alphabet in which the Quran was eventually written. That last fact — the Nabataean script as ancestor of the Arabic script — is mainstream and uncontested. The conclusions some build on it about Islamic origins are not, and the entry keeps the two apart.
@@ -66,7 +68,7 @@ The argument addresses two long-standing problems in the search for the Quran's 
 
 Durie's resolution, on al-Jallad's data, is that both problems dissolve if Quranic Arabic descends from **Nabataean Arabic** rather than from a Hijazi Bedouin dialect. The Nabataeans spoke Arabic but wrote in Aramaic, so their *Arabic* left few inscriptions under its own name — yet where the *al-* article does appear in the pre-Islamic record, a significant share of those inscriptions are in Nabataean script, and the Nabataean *rasm* (consonantal skeleton) frequently and convincingly agrees with the Quran. In al-Jallad's phrase, the Aramaic script of the Nabataeans "casts a clear Arabic shadow."
 
-Durie himself flags a genuine tension that the corpus should not paper over: Quran 14:4 states that every messenger was sent "in the language of his people," and if the Quran's language is Nabataean in character it is, on Durie's own admission, "hard to see how this could have been Mecca" in the Hijaz, whose dialect differed. Durie's first proposed solution — that the far-reaching Nabataean trade network spread a lingua-franca Arabic south — he ultimately doubts. It is precisely this unresolved tension that Gibson resolves by relocating the Quran's holy city north to [Petra](../petra/) — making the linguistic argument and the archaeological (qibla) argument mutually supporting. {% claim(type="speculative", id="woh-claim-0024") %}The corpus notes that this is a *convergence of two contested arguments*, which strengthens the hypothesis without settling it.{% end %}
+Durie himself flags a genuine tension that the corpus should not paper over: Quran 14:4 states that every messenger was sent "in the language of his people," and if the Quran's language is Nabataean in character it is, on Durie's own admission, "hard to see how this could have been Mecca" in the Hijaz, whose dialect differed. Durie's first proposed solution — that the far-reaching Nabataean trade network spread a lingua-franca Arabic south — he ultimately doubts. It is precisely this unresolved tension that Gibson resolves by relocating the Quran's holy city north to [Petra](../petra/) — making the linguistic argument and the archaeological (qibla) argument mutually supporting. {% <claim type="speculative" id="woh-claim-0024"> %}The corpus notes that this is a *convergence of two contested arguments*, which strengthens the hypothesis without settling it.{% </claim> %}
 
 ### Luxenberg and the Syro-Aramaic reading
 

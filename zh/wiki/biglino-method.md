@@ -26,15 +26,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "解读希伯来圣经的诠释学方法；施里曼—桑迪字面解读传统在当代的主要表述"
-developer = "毛罗·比利诺（1950–），意大利译者与学者；十余年间为 Edizioni San Paolo（圣保禄出版社，隶属梵蒂冈体系的天主教出版社）翻译了希伯来圣经中的十七卷书；自 2010 年起成为独立作者"
-principal_source = "*Il libro che cambierà per sempre le nostre idee sulla Bibbia*（2011）；明确阐述其方法论的 *The Naked Bible*（与 Giorgio Cattaneo 合著，英文版 2022）"
-methodology = "三个步骤：(1) 熟悉希伯来原文；(2) 搁置累积的传统解释；(3) 按字面阅读文本，取词语的具体含义"
-slogan = "「假装圣经只是在讲述真相」——比利诺最主要的方法论表述"
-methodological_precedent = "海因里希·施里曼对荷马史诗的字面解读，促成了特洛伊的确认与发掘（1870 年代）；让·桑迪在 *Ces dieux qui firent le ciel et la terre*（1969）中明确援引此例作为解读圣经的范式，比比利诺的独立表述早约四十年"
-distinguished_from = "主流历史批判法（视文本为复合体，寻求原始来源层）；宗派神学释经（透过承袭的神学框架阅读）；寓意释经（把字面叙事读作神学内容的密码）"
-corpus_position = "必要但不充分：文集接受字面解读原则，并将其应用于希伯来词语与叙事，同时把比利诺的立场与更广的《哈姆雷特的磨坊》岁差框架、沃里隆原始文本的首要地位、跨文化比较研究以及严谨的认识论多元方法相整合"
-status_in_framework = "直接研究希伯来圣经的当代主要方法论表述；文集更广诠释学中的一个组成部分，与桑迪的框架、沃里隆所受的启示以及《哈姆雷特的磨坊》的整合并列"
+rows = [
+    ["type", "解读希伯来圣经的诠释学方法；施里曼—桑迪字面解读传统在当代的主要表述"],
+    ["developer", "毛罗·比利诺（1950–），意大利译者与学者；十余年间为 Edizioni San Paolo（圣保禄出版社，隶属梵蒂冈体系的天主教出版社）翻译了希伯来圣经中的十七卷书；自 2010 年起成为独立作者"],
+    ["principal_source", "*Il libro che cambierà per sempre le nostre idee sulla Bibbia*（2011）；明确阐述其方法论的 *The Naked Bible*（与 Giorgio Cattaneo 合著，英文版 2022）"],
+    ["methodology", "三个步骤：(1) 熟悉希伯来原文；(2) 搁置累积的传统解释；(3) 按字面阅读文本，取词语的具体含义"],
+    ["slogan", "「假装圣经只是在讲述真相」——比利诺最主要的方法论表述"],
+    ["methodological_precedent", "海因里希·施里曼对荷马史诗的字面解读，促成了特洛伊的确认与发掘（1870 年代）；让·桑迪在 *Ces dieux qui firent le ciel et la terre*（1969）中明确援引此例作为解读圣经的范式，比比利诺的独立表述早约四十年"],
+    ["distinguished_from", "主流历史批判法（视文本为复合体，寻求原始来源层）；宗派神学释经（透过承袭的神学框架阅读）；寓意释经（把字面叙事读作神学内容的密码）"],
+    ["corpus_position", "必要但不充分：文集接受字面解读原则，并将其应用于希伯来词语与叙事，同时把比利诺的立场与更广的《哈姆雷特的磨坊》岁差框架、沃里隆原始文本的首要地位、跨文化比较研究以及严谨的认识论多元方法相整合"],
+    ["status_in_framework", "直接研究希伯来圣经的当代主要方法论表述；文集更广诠释学中的一个组成部分，与桑迪的框架、沃里隆所受的启示以及《哈姆雷特的磨坊》的整合并列"],
+]
 +++
 
 The **Biglino Method** is the interpretive methodology developed by Italian translator and scholar **Mauro Biglino** (1950–) for reading the Hebrew Bible. The method consists of three commitments:
@@ -134,7 +136,7 @@ From 2010 onward, Biglino published his own works developing the implications:
 
 The Italian publishing context shaped Biglino's reception. *Il libro che cambierà per sempre le nostre idee sulla Bibbia* was published by Mondadori (one of Italy's major mainstream publishers), reached substantial readership, and produced the surrounding cultural conversation that the subsequent works extended. In Italy, Biglino is a recognizable public figure in religious-cultural debate; in the Anglophone world, his reception is more limited, though *The Naked Bible* (2022) has reached wider audiences.
 
-The independent works also record a quiet change of sources. *Il libro che cambierà* named {% wiki(slug="zecharia-sitchin") %}Zecharia Sitchin{% end %}'s *Earth Chronicles* as its principal frame for the Mesopotamian material — Nibiru, the gold-mining Anunnaki, the whole Sitchinian apparatus. The later books walk away from that scaffolding without announcement: the Sumerian and Akkadian parallels are re-sourced to academic Assyriology (Kramer, Pettinato, Castellino), Nibiru disappears, and Sitchin survives only as a bibliography entry and an occasional "famous and controversial" aside. The trajectory runs opposite to the usual career in the field, where authors tend to drift from the texts toward the mythology of the surrounding literature; Biglino began inside that literature's gravity and pulled himself back toward the consonants. The corpus reads the movement as the method disciplining its own practitioner — a point developed in the Explainer [*The Translator's Wager*](/articles/the-translators-wager/).
+The independent works also record a quiet change of sources. *Il libro che cambierà* named {% <wiki slug="zecharia-sitchin"> %}Zecharia Sitchin{% </wiki> %}'s *Earth Chronicles* as its principal frame for the Mesopotamian material — Nibiru, the gold-mining Anunnaki, the whole Sitchinian apparatus. The later books walk away from that scaffolding without announcement: the Sumerian and Akkadian parallels are re-sourced to academic Assyriology (Kramer, Pettinato, Castellino), Nibiru disappears, and Sitchin survives only as a bibliography entry and an occasional "famous and controversial" aside. The trajectory runs opposite to the usual career in the field, where authors tend to drift from the texts toward the mythology of the surrounding literature; Biglino began inside that literature's gravity and pulled himself back toward the consonants. The corpus reads the movement as the method disciplining its own practitioner — a point developed in the Explainer [*The Translator's Wager*](/articles/the-translators-wager/).
 
 ### The genealogical relationship
 
@@ -142,7 +144,7 @@ The Sendy-Biglino genealogy operates as a case of methodological convergence rat
 
 The convergence itself is methodologically significant. When two independent figures, working from different starting points in different decades, arrive at the same hermeneutic commitments and the same principal textual observations (the plurality of *Elohim*, the political rather than theological character of the prohibitions, the concrete rather than allegorical character of the narratives), the convergence suggests that the text is producing the methodology when engaged closely rather than the methodology producing pre-selected readings of the text.
 
-The corpus position registers both contributions. Sendy is the principal pre-Vorilhon methodological influence on the broader Wheel of Heaven framework; Biglino is the principal contemporary methodological articulator whose work has reached substantial reading audiences in Italy and (more recently) the Anglophone world. {% claim(type="framework", id="woh-claim-0064") %}The corpus methodology synthesizes both contributions within the broader framework structured by the *Hamlet's Mill* precessional integration and the Vorilhon source-textual primacy.{% end %}
+The corpus position registers both contributions. Sendy is the principal pre-Vorilhon methodological influence on the broader Wheel of Heaven framework; Biglino is the principal contemporary methodological articulator whose work has reached substantial reading audiences in Italy and (more recently) the Anglophone world. {% <claim type="framework" id="woh-claim-0064"> %}The corpus methodology synthesizes both contributions within the broader framework structured by the *Hamlet's Mill* precessional integration and the Vorilhon source-textual primacy.{% </claim> %}
 
 ## The three-step methodology
 
@@ -210,7 +212,7 @@ The methodology is closely tied to its principal articulator. A brief biographic
 
 Mauro Biglino was born in 1950. His early academic training was in religious studies and classical languages. From approximately 1990 to 2007, he worked as a Hebrew Bible translator for **Edizioni San Paolo** (the Pauline Editions, the Italian publishing arm of the Society of St. Paul, a Catholic religious congregation founded by Saint James Alberione). The Pauline Editions publish religious materials for Catholic readers, with substantial Vatican connections through the broader Catholic publishing infrastructure.
 
-The seventeen-year period of professional translation work is the foundation of Biglino's subsequent authority on the Hebrew text. He translated seventeen books of the Hebrew Bible into Italian, working from the {% wiki(slug="masoretic-text") %}Masoretic Text{% end %} in close collaboration with the Pauline Editions editorial board. The published editions appeared as bilingual Hebrew-Italian volumes with extensive apparatus.
+The seventeen-year period of professional translation work is the foundation of Biglino's subsequent authority on the Hebrew text. He translated seventeen books of the Hebrew Bible into Italian, working from the {% <wiki slug="masoretic-text"> %}Masoretic Text{% </wiki> %} in close collaboration with the Pauline Editions editorial board. The published editions appeared as bilingual Hebrew-Italian volumes with extensive apparatus.
 
 From 2010 onward, Biglino began publishing independent works developing his own readings of the texts. The transition from Pauline Editions translator to independent author marked a methodological as well as institutional shift — Biglino moved from working within a Catholic theological framework that constrained his published interpretive observations to working independently, where his observations could appear without the constraining apparatus.
 

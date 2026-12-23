@@ -27,16 +27,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "קטלוג עזר של מפגשים מקרוב ותופעות אוויריות טרום־מודרניים שדווחו"
-scope = "בסביבות 1460 לפנה״ס עד 1499 לספירה (התקופה הטרום־מודרנית, שלפני המפגש עם קולומבוס ושלפני המהפכה המדעית)"
-principal_source = "ז'אק ואלה וכריס אובק, *Wonders in the Sky: Unexplained Aerial Objects from Antiquity to Modern Times* (Tarcher/Penguin, 2009)"
-classification_instrument = "סיווג המפגשים מקרוב של ג'יי אלן הייניק (CE1–CE5, 1972 ותוספות מאוחרות), המוחל על תיאורים טרום־מודרניים כצעד פרשני נאו־אוהמריסטי מכוון"
-geographic_coverage = "אגן הים התיכון, מערב אירופה, מזרח הים התיכון, מזרח אסיה (במיוחד סין ויפן), המזרח הקרוב, עם כיסוי דליל של אמריקה (לפני 1492) ושל אפריקה שמדרום לסהרה"
-total_entries = "כ־130 מפגשים מדווחים לאורך תקופה של כ־3,000 שנה"
-catalogue_columns = "מפגש; שנה; מקום; תיאור (המשלב את התוכן המדווח עם קריאת המסגרת היכן שרלוונטי); סיווג הייניק היכן שניתן לקבוע"
-companion_catalogues = "[רשימת מיתמות ומוטיבים מיתולוגיים](../list-of-mythemes-and-mythological-motifs/); [רשימת אתרים מגליתיים](../list-of-megalithic-sites/)"
-framework_position = "המפגשים שבקטלוג משמרים את הרישום ההיסטורי המתועד של נוכחות מבצעית של האלוהים ושל נוכחות קשורה על כדור הארץ לאורך התקופה שאחרי עדן; הרציפות הפנומנולוגית הבין־תרבותית נקראת כראיה לתופעה אחת ולא כצירוף מקרים פולקלוריסטי או כהמצאה מקבילה"
-caveat = "מהימנות המקורות משתנה במידה ניכרת בין הרשומות; מפגשים רבים שרדו רק בכרוניקה מאוחרת אחת או בהקשרים ספרותיים שבהם הגבול בין דיווח לקישוט אינו ברור; הקטלוג מציג את הדיווחים כפי שהועברו, וקריאות המסגרת מצוינות בנפרד"
+rows = [
+    ["type", "קטלוג עזר של מפגשים מקרוב ותופעות אוויריות טרום־מודרניים שדווחו"],
+    ["scope", "בסביבות 1460 לפנה״ס עד 1499 לספירה (התקופה הטרום־מודרנית, שלפני המפגש עם קולומבוס ושלפני המהפכה המדעית)"],
+    ["principal_source", "ז'אק ואלה וכריס אובק, *Wonders in the Sky: Unexplained Aerial Objects from Antiquity to Modern Times* (Tarcher/Penguin, 2009)"],
+    ["classification_instrument", "סיווג המפגשים מקרוב של ג'יי אלן הייניק (CE1–CE5, 1972 ותוספות מאוחרות), המוחל על תיאורים טרום־מודרניים כצעד פרשני נאו־אוהמריסטי מכוון"],
+    ["geographic_coverage", "אגן הים התיכון, מערב אירופה, מזרח הים התיכון, מזרח אסיה (במיוחד סין ויפן), המזרח הקרוב, עם כיסוי דליל של אמריקה (לפני 1492) ושל אפריקה שמדרום לסהרה"],
+    ["total_entries", "כ־130 מפגשים מדווחים לאורך תקופה של כ־3,000 שנה"],
+    ["catalogue_columns", "מפגש; שנה; מקום; תיאור (המשלב את התוכן המדווח עם קריאת המסגרת היכן שרלוונטי); סיווג הייניק היכן שניתן לקבוע"],
+    ["companion_catalogues", "[רשימת מיתמות ומוטיבים מיתולוגיים](../list-of-mythemes-and-mythological-motifs/); [רשימת אתרים מגליתיים](../list-of-megalithic-sites/)"],
+    ["framework_position", "המפגשים שבקטלוג משמרים את הרישום ההיסטורי המתועד של נוכחות מבצעית של האלוהים ושל נוכחות קשורה על כדור הארץ לאורך התקופה שאחרי עדן; הרציפות הפנומנולוגית הבין־תרבותית נקראת כראיה לתופעה אחת ולא כצירוף מקרים פולקלוריסטי או כהמצאה מקבילה"],
+    ["caveat", "מהימנות המקורות משתנה במידה ניכרת בין הרשומות; מפגשים רבים שרדו רק בכרוניקה מאוחרת אחת או בהקשרים ספרותיים שבהם הגבול בין דיווח לקישוט אינו ברור; הקטלוג מציג את הדיווחים כפי שהועברו, וקריאות המסגרת מצוינות בנפרד"],
+]
 +++
 
 This entry catalogues reported close encounters with aerial phenomena and their occupants across the pre-modern period, from approximately 1460 BCE through 1499 CE. The catalogue follows the cataloguing work of **Jacques Vallée and Chris Aubeck** in *Wonders in the Sky: Unexplained Aerial Objects from Antiquity to Modern Times* (Tarcher/Penguin, 2009), the principal contemporary scholarly compilation of pre-modern reports, which examines approximately 500 pre-1880 incidents drawn from chronicles, religious texts, military histories, monastic annals, and other documentary sources.

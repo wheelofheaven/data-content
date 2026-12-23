@@ -25,15 +25,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Vaisseau biblique ; lu dans le cadre comme un engin blindé construit sous la direction de la faction Lucifer exilée pour préserver la vie à travers le déluge de l'ère des Gémeaux"
-hebrew_term = "תֵּבָה (*tevah*, « vaisseau scellé, coffre ») ; le même mot rare désigne la corbeille de Moïse enfant (Exode 2:3), distinct du mot ordinaire pour navire (*oniyyah*) et de l'*aron* de l'Arche d'alliance"
-biblical_location = "Genèse 6:14–9:18 (récit principal) ; mentions ultérieures en Matthieu 24:38 ; Luc 17:27 ; Hébreux 11:7 ; 1 Pierre 3:20 ; 2 Pierre 2:5"
-biblical_dating = "Ère des Gémeaux dans la chronologie du corpus (env. 6 690 av. J.-C.) ; les chronologies traditionnelles de la Genèse la situent vers 2300–3000 av. J.-C. dans les cadres d'Ussher et de la Septante"
-principal_source = "*Le Livre qui dit la vérité* (Vorilhon, 1974), section « Le déluge » ; repris dans *Le Message donné par les extra-terrestres* (2005)"
-specifications = "Bois de gopher enduit de poix (*kopher*) à l'intérieur et à l'extérieur ; 300 × 50 × 30 coudées ; une seule fenêtre et une seule porte ; trois étages (Genèse 6:14–16)"
-ark_reading = "Un engin scellé et blindé « élevé au-dessus de la terre » (Genèse 7:17) ; la poix lue comme un blindage, les 150 jours (Genèse 7:24) comme l'intervalle de décroissance des retombées, la cargaison comme des échantillons génétiques plutôt que des couples d'animaux"
-mesopotamian_counterparts = "L'embarcation de roseaux et de bitume d'Atra-ḫasīs et d'Utnapishtim (Gilgamesh XI) ; l'embarcation de Ziusudra (Genèse d'Eridu sumérienne)"
-distinguished_from = "La lecture dominante d'un bateau en bois ; l'Arche d'alliance (hébreu *aron*) ; les lectures jeune-terriennes d'un déluge littéral et mondial ; les lectures alternatives des anciens astronautes (Sitchin, von Däniken)"
+rows = [
+    ["type", "Vaisseau biblique ; lu dans le cadre comme un engin blindé construit sous la direction de la faction Lucifer exilée pour préserver la vie à travers le déluge de l'ère des Gémeaux"],
+    ["hebrew_term", "תֵּבָה (*tevah*, « vaisseau scellé, coffre ») ; le même mot rare désigne la corbeille de Moïse enfant (Exode 2:3), distinct du mot ordinaire pour navire (*oniyyah*) et de l'*aron* de l'Arche d'alliance"],
+    ["biblical_location", "Genèse 6:14–9:18 (récit principal) ; mentions ultérieures en Matthieu 24:38 ; Luc 17:27 ; Hébreux 11:7 ; 1 Pierre 3:20 ; 2 Pierre 2:5"],
+    ["biblical_dating", "Ère des Gémeaux dans la chronologie du corpus (env. 6 690 av. J.-C.) ; les chronologies traditionnelles de la Genèse la situent vers 2300–3000 av. J.-C. dans les cadres d'Ussher et de la Septante"],
+    ["principal_source", "*Le Livre qui dit la vérité* (Vorilhon, 1974), section « Le déluge » ; repris dans *Le Message donné par les extra-terrestres* (2005)"],
+    ["specifications", "Bois de gopher enduit de poix (*kopher*) à l'intérieur et à l'extérieur ; 300 × 50 × 30 coudées ; une seule fenêtre et une seule porte ; trois étages (Genèse 6:14–16)"],
+    ["ark_reading", "Un engin scellé et blindé « élevé au-dessus de la terre » (Genèse 7:17) ; la poix lue comme un blindage, les 150 jours (Genèse 7:24) comme l'intervalle de décroissance des retombées, la cargaison comme des échantillons génétiques plutôt que des couples d'animaux"],
+    ["mesopotamian_counterparts", "L'embarcation de roseaux et de bitume d'Atra-ḫasīs et d'Utnapishtim (Gilgamesh XI) ; l'embarcation de Ziusudra (Genèse d'Eridu sumérienne)"],
+    ["distinguished_from", "La lecture dominante d'un bateau en bois ; l'Arche d'alliance (hébreu *aron*) ; les lectures jeune-terriennes d'un déluge littéral et mondial ; les lectures alternatives des anciens astronautes (Sitchin, von Däniken)"],
+]
 +++
 
 **Noah's Ark** (Hebrew תֵּבָה, *tevah*, a "sealed vessel" or "chest") is the
@@ -45,10 +47,10 @@ of creators — that preserved a small human crew and the genetic material of th
 biosphere through the [Great Flood](../great-flood/), read as a deliberate
 strike ordered against the antediluvian [Eden](../eden/) civilisation in the
 [Age of Gemini](../../timeline/age-of-gemini/) (c. 6,690 BCE in the corpus's
-reckoning). {% claim(type="framework", id="woh-claim-0010") %}On this reading the ark is not a feat of carpentry but the
+reckoning). {% <claim type="framework" id="woh-claim-0010"> %}On this reading the ark is not a feat of carpentry but the
 instrument of a technical rescue: its pitch is shielding, its "lifting up above
 the earth" is ascent into orbit, and its cargo is not breeding pairs of animals
-but single living cells from which the living world could be regrown.{% end %}
+but single living cells from which the living world could be regrown.{% </claim> %}
 
 ## The Genesis account
 

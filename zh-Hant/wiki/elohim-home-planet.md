@@ -30,19 +30,21 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "系外行星；耶洛因的政治與文明中心，本框架認為是此文明以工程造出了地球生命"
-principal_source = "克勞德·沃里隆，*來自設計者的訊息*（Tagman Press，2005），彙編了 *Le Livre qui dit la vérité*（1974）、*Les Extra-Terrestres m'ont emmené sur leur planète*（1975）與 *Accueillir les Extra-Terrestres*（1979）"
-location_from_home_star = "236,000 帕拉桑（約 708 億公里，約 474 天文單位）；其母恆星被描述為比太陽大得多"
-location_from_earth = "30,000,000 帕拉桑（約 9 兆公里，大約一光年）——此數字與已知的恆星距離相矛盾，來源以有意的模糊化與光速可變的宇宙論加以處理"
-parasang_unit = "來源將此單位重新定義為光在一秒內行進的距離（約 300,000 公里）；此詞借自古波斯的道路距離單位"
-environment = "氣候溫和；植被繁茂，花草奇異；蔚藍的海洋；來源描述為如樂園般的景觀"
-civilization = "~7 billion inhabitants; seven provinces; official language closely resembling ancient Hebrew"
-council_of_eternals = "約 700 名耶洛因成員加上約 8,400 名復活的人類，由耶和華主持（第一位被複製並轉移記憶的個體，約 25,000 年前）"
-economy = "Post-scarcity; atom-based energy; biological robots performing mechanical labor; intellectual-creative activity as principal human pursuit"
-travel_technology = "以原子為基礎的推進，速度為光速的七倍；在接觸當時（1973–75），前往地球的旅程約需兩個月，到 1975 年已大為縮短"
-relationship_to_planet_of_eternals = "來源容許兩種解讀：母星即是永恆者行星（單一行星），或永恆者行星是同一星系中第二顆較小的世界（雙行星）。本框架視兩者皆與來源相容。"
-distinguished_from = "停駐在地球附近的星際飛船（九名乘員：七名省區代表加上兩名船艦軍官）；耶洛因在地球上的設施（安地斯、喜馬拉雅、希臘等地）；摩門教的 Kolob，語料並不將其等同於耶洛因的恆星"
-status_in_framework = "本框架中主要的地外地點：永恆者議會的所在地、復活先知的家園，以及主導地球計畫之文明的政治中心"
+rows = [
+    ["type", "系外行星；耶洛因的政治與文明中心，本框架認為是此文明以工程造出了地球生命"],
+    ["principal_source", "克勞德·沃里隆，*來自設計者的訊息*（Tagman Press，2005），彙編了 *Le Livre qui dit la vérité*（1974）、*Les Extra-Terrestres m'ont emmené sur leur planète*（1975）與 *Accueillir les Extra-Terrestres*（1979）"],
+    ["location_from_home_star", "236,000 帕拉桑（約 708 億公里，約 474 天文單位）；其母恆星被描述為比太陽大得多"],
+    ["location_from_earth", "30,000,000 帕拉桑（約 9 兆公里，大約一光年）——此數字與已知的恆星距離相矛盾，來源以有意的模糊化與光速可變的宇宙論加以處理"],
+    ["parasang_unit", "來源將此單位重新定義為光在一秒內行進的距離（約 300,000 公里）；此詞借自古波斯的道路距離單位"],
+    ["environment", "氣候溫和；植被繁茂，花草奇異；蔚藍的海洋；來源描述為如樂園般的景觀"],
+    ["civilization", "~7 billion inhabitants; seven provinces; official language closely resembling ancient Hebrew"],
+    ["council_of_eternals", "約 700 名耶洛因成員加上約 8,400 名復活的人類，由耶和華主持（第一位被複製並轉移記憶的個體，約 25,000 年前）"],
+    ["economy", "Post-scarcity; atom-based energy; biological robots performing mechanical labor; intellectual-creative activity as principal human pursuit"],
+    ["travel_technology", "以原子為基礎的推進，速度為光速的七倍；在接觸當時（1973–75），前往地球的旅程約需兩個月，到 1975 年已大為縮短"],
+    ["relationship_to_planet_of_eternals", "來源容許兩種解讀：母星即是永恆者行星（單一行星），或永恆者行星是同一星系中第二顆較小的世界（雙行星）。本框架視兩者皆與來源相容。"],
+    ["distinguished_from", "停駐在地球附近的星際飛船（九名乘員：七名省區代表加上兩名船艦軍官）；耶洛因在地球上的設施（安地斯、喜馬拉雅、希臘等地）；摩門教的 Kolob，語料並不將其等同於耶洛因的恆星"],
+    ["status_in_framework", "本框架中主要的地外地點：永恆者議會的所在地、復活先知的家園，以及主導地球計畫之文明的政治中心"],
+]
 +++
 
 **The Elohim Home Planet** is, in the Wheel of Heaven framework, the extrasolar
@@ -53,9 +55,9 @@ civilization. It is described across the three Raëlian source books consolidate
 as *Message from the Designers*: a world roughly one light-year from Earth, mild
 and lush and ringed by azure seas, home to some seven billion people whose
 official language is close to ancient Hebrew, and organized as a post-scarcity
-civilization far in advance of Earth's. {% claim(type="framework", id="woh-claim-0001") %}The corpus reads it as the political and
+civilization far in advance of Earth's. {% <claim type="framework" id="woh-claim-0001"> %}The corpus reads it as the political and
 civilizational center of the makers who, on its account, engineered terrestrial
-life{% end %} — the place the [Yahweh](../yahweh/)-led Council directs the long Earth
+life{% </claim> %} — the place the [Yahweh](../yahweh/)-led Council directs the long Earth
 project from, and the home the resurrected prophets are said to inhabit. (This
 entry also covers what the source calls the *Planet of the Eternals*, treated
 below as a reading of the same material.)

@@ -44,15 +44,17 @@ references = [
 ]
 
 [extra.infobox]
-type = "Tragbares Heiligtum der israelitischen Wüstenerzählung"
-hebrew = "<span class=\"hebrew\">מִשְׁכָּן</span> *mischkan* (‚Wohnung‘, Wurzel *š-k-n*); <span class=\"hebrew\">אֹהֶל מוֹעֵד</span> *ohel moʿed* (‚Zelt der Begegnung‘)"
-principal_passages = "Exodus 25–31 (Anweisungen); 35–40 (Ausführung); 33:7–11 (das Zelt außerhalb des Lagers); Levitikus; Numeri 1–4"
-mainstream_account = "Eine priesterschriftliche (P) Komposition; für Wellhausen der in die Wüste projizierte Tempel; Quellenkritiker unterscheiden sie vom Orakelzelt von Exodus 33"
-framework_reading = "Eine nach den Plänen der Schöpfer gebaute Residenz für ein Team, das sich eine Zeit lang auf der Erde aufhielt; der Ort, an dem es die Vertreter des Volkes traf und Nahrung und Güter empfing"
-related_objects = "[Bundeslade](/wiki/ark-of-the-covenant/); [Menora](../menorah/); die Altäre, der Tisch und das Becken (keine Lesart des Rahmens)"
+rows = [
+    ["type", "Tragbares Heiligtum der israelitischen Wüstenerzählung"],
+    ["hebrew", "<span class=\"hebrew\">מִשְׁכָּן</span> *mischkan* (‚Wohnung‘, Wurzel *š-k-n*); <span class=\"hebrew\">אֹהֶל מוֹעֵד</span> *ohel moʿed* (‚Zelt der Begegnung‘)"],
+    ["principal_passages", "Exodus 25–31 (Anweisungen); 35–40 (Ausführung); 33:7–11 (das Zelt außerhalb des Lagers); Levitikus; Numeri 1–4"],
+    ["mainstream_account", "Eine priesterschriftliche (P) Komposition; für Wellhausen der in die Wüste projizierte Tempel; Quellenkritiker unterscheiden sie vom Orakelzelt von Exodus 33"],
+    ["framework_reading", "Eine nach den Plänen der Schöpfer gebaute Residenz für ein Team, das sich eine Zeit lang auf der Erde aufhielt; der Ort, an dem es die Vertreter des Volkes traf und Nahrung und Güter empfing"],
+    ["related_objects", "[Bundeslade](/wiki/ark-of-the-covenant/); [Menora](../menorah/); die Altäre, der Tisch und das Becken (keine Lesart des Rahmens)"],
+]
 +++
 
-Die **Stiftshütte** (hebräisch <span class="hebrew">מִשְׁכָּן</span>, *mischkan*, „Wohnung“) ist das tragbare Heiligtum, dessen Bau das Buch Exodus in den Kapiteln 25–31 festlegt und in den Kapiteln 35–40 erzählt; der Text nennt es auch *ohel moʿed*, das „Zelt der Begegnung“. {% claim(type="framework", id="woh-claim-0075") %}Der raëlianische Kanon nennt das Zelt eine Residenz, die die Israeliten nach den eigenen Plänen der Schöpfer bauten, für ein Team von [Elohim](../elohim/), das sich eine Zeit lang auf der Erde aufhielt{% end %}.
+Die **Stiftshütte** (hebräisch <span class="hebrew">מִשְׁכָּן</span>, *mischkan*, „Wohnung“) ist das tragbare Heiligtum, dessen Bau das Buch Exodus in den Kapiteln 25–31 festlegt und in den Kapiteln 35–40 erzählt; der Text nennt es auch *ohel moʿed*, das „Zelt der Begegnung“. {% <claim type="framework" id="woh-claim-0075"> %}Der raëlianische Kanon nennt das Zelt eine Residenz, die die Israeliten nach den eigenen Plänen der Schöpfer bauten, für ein Team von [Elohim](../elohim/), das sich eine Zeit lang auf der Erde aufhielt{% </claim> %}.
 
 ## Name und Begriffe
 
@@ -90,27 +92,27 @@ Die christliche Lektüre machte die Stiftshütte zur Typologie. Der Hebräerbrie
 
 ## In der Lesart von Wheel of Heaven
 
-{% claim(type="framework", id="woh-claim-0053") %}Der Rahmen liest die [Hebräische Bibel](../hebrew-bible/) als ein verdichtetes, überliefertes und theologisch überarbeitetes Zeugnis des Wirkens der Schöpfer an der Menschheit{% end %}. Diese Haltung begründet für sich genommen keine bestimmte Lesart. Die Lesart der Stiftshütte steht auf ihrem eigenen Befund, der dem Text des Kanons in *Das Buch, das die Wahrheit sagt* (Raël, 1974), Kapitel 3, folgt.
+{% <claim type="framework" id="woh-claim-0053"> %}Der Rahmen liest die [Hebräische Bibel](../hebrew-bible/) als ein verdichtetes, überliefertes und theologisch überarbeitetes Zeugnis des Wirkens der Schöpfer an der Menschheit{% </claim> %}. Diese Haltung begründet für sich genommen keine bestimmte Lesart. Die Lesart der Stiftshütte steht auf ihrem eigenen Befund, der dem Text des Kanons in *Das Buch, das die Wahrheit sagt* (Raël, 1974), Kapitel 3, folgt.
 
 ### Eine nach Plan gebaute Residenz
 
-Die Darstellung des Kanons beginnt mit der Gabe. {% claim(type="framework", id="woh-claim-0075") %}Ein Schöpferteam „wollte einige Zeit auf der Erde residieren und hatte Lust auf frische Nahrung“ und bat das Volk Israel, sie ihm regelmäßig zu liefern, zusammen mit Reichtümern, die auf seinen Planeten zurückzubringen waren{% end %} (TBWTT-3:34). Der Kanon nennt dies „ein wenig Kolonisierung, wenn Sie so wollen“ und zitiert die Liste von Exodus 25:2–7 (TBWTT-3:35). Dann liest er den Bau:
+Die Darstellung des Kanons beginnt mit der Gabe. {% <claim type="framework" id="woh-claim-0075"> %}Ein Schöpferteam „wollte einige Zeit auf der Erde residieren und hatte Lust auf frische Nahrung“ und bat das Volk Israel, sie ihm regelmäßig zu liefern, zusammen mit Reichtümern, die auf seinen Planeten zurückzubringen waren{% </claim> %} (TBWTT-3:34). Der Kanon nennt dies „ein wenig Kolonisierung, wenn Sie so wollen“ und zitiert die Liste von Exodus 25:2–7 (TBWTT-3:35). Dann liest er den Bau:
 
 > Ils avaient également décidé de s'installer plus confortablement et demandèrent aux hommes de leur confectionner une résidence suivant leurs plans. C'est ce qui est dicté au chapitre XXVI de l'Exode. Dans cette résidence ils devaient rencontrer les représentants des hommes : c'est la tente du rendez-vous où les hommes apportaient nourriture et présents en gage de soumission.
 >
 > *Sie hatten auch beschlossen, sich bequemer einzurichten, und baten die Menschen, ihnen nach ihren Plänen eine Residenz anzufertigen. Das ist es, was in Kapitel XXVI des Exodus diktiert wird. In dieser Residenz sollten sie die Vertreter der Menschen treffen: es ist die Stiftshütte, wohin die Menschen Nahrung und Geschenke als Pfand der Unterwerfung brachten.* (TBWTT-3:36)
 
-{% claim(type="framework", id="woh-claim-0075") %}Der Kanon liest die Stiftshütte als eine nach den Plänen der Schöpfer gebaute Residenz, als Treffpunkt zwischen den Schöpfern und den Vertretern des Volkes und als den Ort, an dem Nahrung und Güter abgeliefert wurden{% end %}. Das auf dem Berg gezeigte „Muster“ wird nach dieser Lesart zu einem Satz von Plänen. Die Opfergaben werden zur Versorgung. Der Kanon dehnt die Lesart auf die levitischen Regeln darüber aus, wer herantreten darf: Er sagt, dass der Anfang des Levitikus „erklärt, wie die den Schöpfern dargebrachten Speisen für ihre Versorgung gebracht werden müssen“. Er zitiert Levitikus 21:17, wo ein Nachkomme Aarons mit einem Makel nicht herantreten darf, um „die Speise seines Gottes“ darzubringen, als eine Regel darüber, wer vor die Schöpfer trat (TBWTT-3:43–45).
+{% <claim type="framework" id="woh-claim-0075"> %}Der Kanon liest die Stiftshütte als eine nach den Plänen der Schöpfer gebaute Residenz, als Treffpunkt zwischen den Schöpfern und den Vertretern des Volkes und als den Ort, an dem Nahrung und Güter abgeliefert wurden{% </claim> %}. Das auf dem Berg gezeigte „Muster“ wird nach dieser Lesart zu einem Satz von Plänen. Die Opfergaben werden zur Versorgung. Der Kanon dehnt die Lesart auf die levitischen Regeln darüber aus, wer herantreten darf: Er sagt, dass der Anfang des Levitikus „erklärt, wie die den Schöpfern dargebrachten Speisen für ihre Versorgung gebracht werden müssen“. Er zitiert Levitikus 21:17, wo ein Nachkomme Aarons mit einem Makel nicht herantreten darf, um „die Speise seines Gottes“ darzubringen, als eine Regel darüber, wer vor die Schöpfer trat (TBWTT-3:43–45).
 
 ### Von Angesicht zu Angesicht, und der Anzug
 
-Der Kanon zitiert Exodus 33:9 und 33:11, die Wolke am Eingang des Zeltes und Jahwe, der mit Mose „von Angesicht zu Angesicht, wie ein Mann mit seinem Freunde redet“, spricht, und kommentiert: „Wie ich heute zu Ihnen sprechen kann und Sie zu mir sprechen können, von Mensch zu Mensch“ (TBWTT-3:38–40). Dann stellt er die Weigerung von Exodus 33:20 daneben: „Mein Angesicht kannst du nicht sehen; denn kein Mensch wird leben, der mich sieht!“ {% claim(type="framework", id="woh-claim-0075") %}Der Kanon löst die beiden Verse durch einen Unterschied der Atmosphäre zwischen den Planeten auf: Ein Mensch konnte [Jahwe](../yahweh/) am Zelt nur treffen, solange der Schöpfer durch einen Anzug geschützt war{% end %} (TBWTT-3:41–42).
+Der Kanon zitiert Exodus 33:9 und 33:11, die Wolke am Eingang des Zeltes und Jahwe, der mit Mose „von Angesicht zu Angesicht, wie ein Mann mit seinem Freunde redet“, spricht, und kommentiert: „Wie ich heute zu Ihnen sprechen kann und Sie zu mir sprechen können, von Mensch zu Mensch“ (TBWTT-3:38–40). Dann stellt er die Weigerung von Exodus 33:20 daneben: „Mein Angesicht kannst du nicht sehen; denn kein Mensch wird leben, der mich sieht!“ {% <claim type="framework" id="woh-claim-0075"> %}Der Kanon löst die beiden Verse durch einen Unterschied der Atmosphäre zwischen den Planeten auf: Ein Mensch konnte [Jahwe](../yahweh/) am Zelt nur treffen, solange der Schöpfer durch einen Anzug geschützt war{% </claim> %} (TBWTT-3:41–42).
 
 ### Zwei Weisen des Kontakts
 
-Der Kanon unterscheidet zwei Weisen, auf die die Schöpfer mit den Führern Israels in Verbindung blieben. Telepathie war „nur möglich, wenn die Elohim sich in der Nähe der Erde befanden“. Wenn sie auf ihrem fernen Planeten oder anderswo waren, benutzten sie „einen Sender-Empfänger, der in der ‚Lade Gottes‘ transportiert wurde“ (TBWTT-3:95–96). Das Zelt der Begegnung gehört zur ersten Weise: Gegenwart und unmittelbarer Austausch, solange die Schöpfer nahe waren. {% claim(type="framework", id="woh-claim-0040") %}Die in der Stiftshütte aufbewahrte Lade wird als Kommunikationsgerät für die Zeiten gelesen, in denen die Schöpfer weit entfernt waren{% end %}. Diese Lesart gehört dem Eintrag [Bundeslade](/wiki/ark-of-the-covenant/) und erstreckt sich nur auf dieses eine Artefakt. Die Altäre, der Tisch und das Becken haben keine Lesart des Rahmens.
+Der Kanon unterscheidet zwei Weisen, auf die die Schöpfer mit den Führern Israels in Verbindung blieben. Telepathie war „nur möglich, wenn die Elohim sich in der Nähe der Erde befanden“. Wenn sie auf ihrem fernen Planeten oder anderswo waren, benutzten sie „einen Sender-Empfänger, der in der ‚Lade Gottes‘ transportiert wurde“ (TBWTT-3:95–96). Das Zelt der Begegnung gehört zur ersten Weise: Gegenwart und unmittelbarer Austausch, solange die Schöpfer nahe waren. {% <claim type="framework" id="woh-claim-0040"> %}Die in der Stiftshütte aufbewahrte Lade wird als Kommunikationsgerät für die Zeiten gelesen, in denen die Schöpfer weit entfernt waren{% </claim> %}. Diese Lesart gehört dem Eintrag [Bundeslade](/wiki/ark-of-the-covenant/) und erstreckt sich nur auf dieses eine Artefakt. Die Altäre, der Tisch und das Becken haben keine Lesart des Rahmens.
 
-Der Leuchter von Exodus 25:31–40 hat seine eigene Lesart. {% claim(type="framework", id="woh-claim-0069") %}Der Kanon nennt den siebenarmigen Leuchter die verlorene Erinnerung an eine Konsole im Hauptquartier der Schöpfer, deren sieben Kontrollleuchten den Kontakt mit ihren anderen Stützpunkten und mit dem Fahrzeug in der Umlaufbahn hielten{% end %} (TBWTT-3:294). Der Eintrag [Menora](../menorah/) behandelt diese Lesart und ihre Alternativen.
+Der Leuchter von Exodus 25:31–40 hat seine eigene Lesart. {% <claim type="framework" id="woh-claim-0069"> %}Der Kanon nennt den siebenarmigen Leuchter die verlorene Erinnerung an eine Konsole im Hauptquartier der Schöpfer, deren sieben Kontrollleuchten den Kontakt mit ihren anderen Stützpunkten und mit dem Fahrzeug in der Umlaufbahn hielten{% </claim> %} (TBWTT-3:294). Der Eintrag [Menora](../menorah/) behandelt diese Lesart und ihre Alternativen.
 
 ### Was die Lesart nicht behauptet
 

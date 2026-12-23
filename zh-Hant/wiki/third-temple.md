@@ -29,15 +29,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "預期中未來位於耶路撒冷的聖殿（猶太教末世論）；在功能上等同於耶洛因大歸來所需的大使館（Wheel of Heaven 框架）"
-principal_biblical_sources = "以西結書 40–48（主要的建築異象，約公元前 573 年）；哈該書 2:9；撒迦利亞書 6:12–13；以賽亞書 2:2–4／彌迦書 4:1–3"
-historical_predecessors = "會幕（摩西時期，約公元前 14–13 世紀）；第一聖殿（所羅門聖殿，約公元前 957–587 年，為巴比倫人所毀）；第二聖殿（公元前 516 年至公元 70 年，為羅馬人所毀）"
-contemporary_temple_mount_status = "為圓頂清真寺（公元 691–692 年）與阿克薩清真寺（公元 705–715 年）所佔據；伊斯蘭教第三聖地；1967 年以來的現狀：以色列負責周邊安全，瓦合甫（約旦伊斯蘭宗教基金會）負責管理，猶太人的祈禱權有爭議"
-jewish_preparation_organizations = "聖殿學院（Machon HaMikdash，1987 年由拉比 Yisrael Ariel 創立）；公會倡議（Sanhedrin Initiative）；紅母牛培育計畫；更廣泛的宗教錫安主義聖殿預備傳統"
-christian_engagement = "時代論末世論（達秘，19 世紀；《司可福串珠聖經》，1909；《末世迷蹤》系列，1995-2007）；受到無千禧年論、後千禧年論與過去論等基督教立場的質疑"
-raelian_identification = "沃里隆源典中所規定的大使館（*Le Livre qui dit la vérité*，1974，第六章〈新誡命〉，〈你的使命〉一節）被源典等同於希伯來聖經傳統中的第三聖殿"
-raelian_embassy_history = "雷爾運動於 1991 年首次請求在耶路撒冷附近取得大使館用地；1993 年一個以色列委員會認定該運動是和平的，但總理伊扎克·拉賓拒絕了，此後沒有任何政府重啟此問題；1997 年 12 月 13 日的訊息授權向任何國家尋求治外法權地位，以色列保有最後的選項；2015 年的一則訊息宣布耶洛因已撤回對以色列的保護"
-framework_significance = "正典將第三聖殿等同於為大歸來而建的大使館，把其結構對應到對聖殿的期待之上，但不取代此傳統自身的意義"
+rows = [
+    ["type", "預期中未來位於耶路撒冷的聖殿（猶太教末世論）；在功能上等同於耶洛因大歸來所需的大使館（Wheel of Heaven 框架）"],
+    ["principal_biblical_sources", "以西結書 40–48（主要的建築異象，約公元前 573 年）；哈該書 2:9；撒迦利亞書 6:12–13；以賽亞書 2:2–4／彌迦書 4:1–3"],
+    ["historical_predecessors", "會幕（摩西時期，約公元前 14–13 世紀）；第一聖殿（所羅門聖殿，約公元前 957–587 年，為巴比倫人所毀）；第二聖殿（公元前 516 年至公元 70 年，為羅馬人所毀）"],
+    ["contemporary_temple_mount_status", "為圓頂清真寺（公元 691–692 年）與阿克薩清真寺（公元 705–715 年）所佔據；伊斯蘭教第三聖地；1967 年以來的現狀：以色列負責周邊安全，瓦合甫（約旦伊斯蘭宗教基金會）負責管理，猶太人的祈禱權有爭議"],
+    ["jewish_preparation_organizations", "聖殿學院（Machon HaMikdash，1987 年由拉比 Yisrael Ariel 創立）；公會倡議（Sanhedrin Initiative）；紅母牛培育計畫；更廣泛的宗教錫安主義聖殿預備傳統"],
+    ["christian_engagement", "時代論末世論（達秘，19 世紀；《司可福串珠聖經》，1909；《末世迷蹤》系列，1995-2007）；受到無千禧年論、後千禧年論與過去論等基督教立場的質疑"],
+    ["raelian_identification", "沃里隆源典中所規定的大使館（*Le Livre qui dit la vérité*，1974，第六章〈新誡命〉，〈你的使命〉一節）被源典等同於希伯來聖經傳統中的第三聖殿"],
+    ["raelian_embassy_history", "雷爾運動於 1991 年首次請求在耶路撒冷附近取得大使館用地；1993 年一個以色列委員會認定該運動是和平的，但總理伊扎克·拉賓拒絕了，此後沒有任何政府重啟此問題；1997 年 12 月 13 日的訊息授權向任何國家尋求治外法權地位，以色列保有最後的選項；2015 年的一則訊息宣布耶洛因已撤回對以色列的保護"],
+    ["framework_significance", "正典將第三聖殿等同於為大歸來而建的大使館，把其結構對應到對聖殿的期待之上，但不取代此傳統自身的意義"],
+]
 +++
 
 The **Third Temple** (Hebrew **<span class="hebrew">בֵּית הַמִּקְדָּשׁ הַשְּׁלִישִׁי</span>** *Beit ha-Mikdash ha-Shlishi*, "the Third Holy House") is the future Temple that, in Jewish eschatological tradition, is to be built in Jerusalem to succeed the **First Temple** (Solomon's Temple, c. 957–587 BCE, destroyed by the Babylonians under Nebuchadnezzar II) and the **Second Temple** (516 BCE–70 CE, destroyed by the Romans under Titus). Its fullest biblical blueprint is the nine-chapter vision of the prophet [Ezekiel](/wiki/ezekiel/) (Ezekiel 40–48, c. 573 BCE), and its building is one of the works Jewish tradition assigns to the Messianic Age.
@@ -64,7 +66,7 @@ The obstacle to any literal rebuilding is the status of the **Temple Mount** (He
 
 ## The Wheel of Heaven reading
 
-The framework reads the Third Temple as the Embassy: the residence the Elohim asked humanity to prepare so that they can land openly and take up direct, continuous contact with the people they created. {% claim(type="framework", id="woh-claim-0016") %}The source material makes the identification itself — the building humanity is to raise is at once the embassy of the Elohim on Earth and the Third Temple the Hebrew prophets foresaw.{% end %}
+The framework reads the Third Temple as the Embassy: the residence the Elohim asked humanity to prepare so that they can land openly and take up direct, continuous contact with the people they created. {% <claim type="framework" id="woh-claim-0016"> %}The source material makes the identification itself — the building humanity is to raise is at once the embassy of the Elohim on Earth and the Third Temple the Hebrew prophets foresaw.{% </claim> %}
 
 **The reception residence.** The architectural specification is given in [*The Book Which Tells the Truth*](../../library/the-book-which-tells-the-truth/) (1974), in the "Your Mission" section of the New Commandments, where [Yahweh](../yahweh/) sets the terms: a residence in a country with a mild climate; seven guest rooms, each with its own bathroom; a conference room and a dining room for twenty-one; a swimming pool; and a roof terrace on which a spacecraft twelve meters across can land, all set within a walled park on neutral, extraterritorial ground. The full specification belongs to the [Embassy](../embassy/) entry; what matters here is that the same passage names the building the Elohim's embassy on Earth.
 

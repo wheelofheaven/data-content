@@ -28,16 +28,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Interdisciplinary field studying reports of unidentified flying objects (UFOs) and unidentified aerial phenomena (UAP), and the question of a non-human technological presence on Earth; practised largely outside mainstream science"
-disciplinary_origin = "Kenneth Arnold's sighting, June 24, 1947 (Mount Rainier, Washington); the Roswell recovery, July 1947; the U.S. Air Force's Project Sign (1947–1949), Project Grudge (1949–1952), and Project Blue Book (1952–1969)"
-principal_figures = "J. Allen Hynek (close-encounter classification; *The UFO Experience*, 1972); Jacques Vallée (*Passport to Magonia*, 1969; the cross-cultural folklore framework); Donald Keyhoe (early popularization); Edward Ruppelt (Blue Book director; coined 'UFO'); John Mack (Harvard psychiatrist; abduction research)"
-principal_us_government_programs = "Project Sign (1947–1949); Project Grudge (1949–1952); Project Blue Book (1952–1969); AATIP (2007–2012); UAP Task Force (2020); All-Domain Anomaly Resolution Office (AARO, 2022)"
-modern_uap_era = "December 2017 New York Times report on AATIP; April 2020 Pentagon release of the FLIR1, Gimbal, and GoFast videos; June 2021 ODNI assessment; July 2023 congressional hearing with David Grusch; September 2023 NASA UAP report; November 2024 follow-up hearings"
-principal_civilian_organizations = "NICAP; APRO; CUFOS (founded 1973 by Hynek); MUFON"
-principal_skeptics = "Donald Menzel; Philip Klass; Carl Sagan; the Committee for Skeptical Inquiry (CSICOP / CSI)"
-corpus_position = "Reads ufology as the broader context for the 1973 Raël contact, engaged as one contactee report among many; the framework works from the canon's account of contact rather than from ufology's open question"
-distinguished_from = "Astrobiology (the mainstream science of extraterrestrial life); SETI (the search for technological signals); the Ancient Astronaut Hypothesis (historical past-contact); exopolitics (the policy subfield)"
-status_in_framework = "The contemporary field within which the framework's founding contact case sits; documented record and ET-interpretation kept apart"
+rows = [
+    ["type", "Interdisciplinary field studying reports of unidentified flying objects (UFOs) and unidentified aerial phenomena (UAP), and the question of a non-human technological presence on Earth; practised largely outside mainstream science"],
+    ["disciplinary_origin", "Kenneth Arnold's sighting, June 24, 1947 (Mount Rainier, Washington); the Roswell recovery, July 1947; the U.S. Air Force's Project Sign (1947–1949), Project Grudge (1949–1952), and Project Blue Book (1952–1969)"],
+    ["principal_figures", "J. Allen Hynek (close-encounter classification; *The UFO Experience*, 1972); Jacques Vallée (*Passport to Magonia*, 1969; the cross-cultural folklore framework); Donald Keyhoe (early popularization); Edward Ruppelt (Blue Book director; coined 'UFO'); John Mack (Harvard psychiatrist; abduction research)"],
+    ["principal_us_government_programs", "Project Sign (1947–1949); Project Grudge (1949–1952); Project Blue Book (1952–1969); AATIP (2007–2012); UAP Task Force (2020); All-Domain Anomaly Resolution Office (AARO, 2022)"],
+    ["modern_uap_era", "December 2017 New York Times report on AATIP; April 2020 Pentagon release of the FLIR1, Gimbal, and GoFast videos; June 2021 ODNI assessment; July 2023 congressional hearing with David Grusch; September 2023 NASA UAP report; November 2024 follow-up hearings"],
+    ["principal_civilian_organizations", "NICAP; APRO; CUFOS (founded 1973 by Hynek); MUFON"],
+    ["principal_skeptics", "Donald Menzel; Philip Klass; Carl Sagan; the Committee for Skeptical Inquiry (CSICOP / CSI)"],
+    ["corpus_position", "Reads ufology as the broader context for the 1973 Raël contact, engaged as one contactee report among many; the framework works from the canon's account of contact rather than from ufology's open question"],
+    ["distinguished_from", "Astrobiology (the mainstream science of extraterrestrial life); SETI (the search for technological signals); the Ancient Astronaut Hypothesis (historical past-contact); exopolitics (the policy subfield)"],
+    ["status_in_framework", "The contemporary field within which the framework's founding contact case sits; documented record and ET-interpretation kept apart"],
+]
 +++
 
 **Ufology** is the study of reports of **unidentified flying objects (UFOs)**
@@ -58,9 +60,9 @@ The Wheel of Heaven framework reads ufology as the broader context for its own
 founding case. Raëlism arose from a reported 1973 contact experienced by the
 French journalist Claude Vorilhon — later [Raël](../rael/) — and the
 [Elohim](../elohim/) of the canon are an advanced human civilization, not an
-unknown "alien" species. {% claim(type="inferred", id="woh-claim-0057") %}Read that way, ufology is the field within which that
+unknown "alien" species. {% <claim type="inferred" id="woh-claim-0057"> %}Read that way, ufology is the field within which that
 contact report sits: the framework engages the wider UFO/UAP record with
-interest, as consistent with its own account, without resting on it.{% end %}
+interest, as consistent with its own account, without resting on it.{% </claim> %}
 
 ## The field and its name
 

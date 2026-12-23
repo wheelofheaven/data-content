@@ -24,17 +24,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Post-flood narrative event; a human-and-exiled-creator space project read as a bid for reconciliation, and the home-world Council intervention that ended it"
-chronology = "Late Age of Gemini (c. 6,690 BCE onward in the corpus chronology); after the Great Flood and the Noahic covenant; before the long Taurus-age quiet that preceded the Sodom and Gomorrah strike"
-location = "The land of Shinar (biblical) — ancient Sumer, in the alluvial plain of the lower Tigris and Euphrates; the principal site corresponds to the Babylon-Babel area of southern Mesopotamia"
-participants = "The post-flood Eden-lineage humans (the source's 'people of Israel', the population that, through the unions of the sons of Elohim with the daughters of men, became the Jewish people); the exiled Lucifer faction of creators; the home-world Council of the Eternals (the intervening party)"
-purpose_of_the_tower = "A peace offering: the alliance's attempt to argue the human creation's case before the Council by sending a delegation of humans to the home world to show they were intelligent, peaceful and grateful — and to win a pardon"
-technological_character = "An interstellar-capable spacecraft (the source's 'immense rocket'); on the corpus reading a second-generation craft following earlier interplanetary ones, with the Tower being either the craft itself or its launch facility"
-council_intervention = "(1) scattering of the scientific elite across the post-flood continents; (2) destruction of the research materials and instruments; (3) fragmentation of the single language into mutually unintelligible tongues; (4) termination of the space program"
-consequence = "The exiled Lucifer faction turns from peaceful dissent toward open rebellion; a long quiet across most of the Age of Taurus before the Sodom rebellion"
-distinguished_from = "The Great Flood (the earlier Gemini-age strike); the Sodom and Gomorrah strike (the later Taurus-age one — a military strike against rebellion, not a dispersal against reconciliation); the broader Theomachy (of which Babel is one phase); and the conventional reading of Babel as defiance (the framework reads it as a peace offering)"
-status_in_source_material = "Well documented; the Yahweh passage in the 'Tower of Babel' section of *The Book Which Tells the Truth* states the framework's core content directly"
-principal_text = "*The Book Which Tells the Truth* (1974), 'The Tower of Babel' section (the principal Yahweh passage); developed in the corpus's Age of Gemini material with Hebrew exegesis, the Enmerkar parallel, and the wider narrative-arc context"
+rows = [
+    ["type", "Post-flood narrative event; a human-and-exiled-creator space project read as a bid for reconciliation, and the home-world Council intervention that ended it"],
+    ["chronology", "Late Age of Gemini (c. 6,690 BCE onward in the corpus chronology); after the Great Flood and the Noahic covenant; before the long Taurus-age quiet that preceded the Sodom and Gomorrah strike"],
+    ["location", "The land of Shinar (biblical) — ancient Sumer, in the alluvial plain of the lower Tigris and Euphrates; the principal site corresponds to the Babylon-Babel area of southern Mesopotamia"],
+    ["participants", "The post-flood Eden-lineage humans (the source's 'people of Israel', the population that, through the unions of the sons of Elohim with the daughters of men, became the Jewish people); the exiled Lucifer faction of creators; the home-world Council of the Eternals (the intervening party)"],
+    ["purpose_of_the_tower", "A peace offering: the alliance's attempt to argue the human creation's case before the Council by sending a delegation of humans to the home world to show they were intelligent, peaceful and grateful — and to win a pardon"],
+    ["technological_character", "An interstellar-capable spacecraft (the source's 'immense rocket'); on the corpus reading a second-generation craft following earlier interplanetary ones, with the Tower being either the craft itself or its launch facility"],
+    ["council_intervention", "(1) scattering of the scientific elite across the post-flood continents; (2) destruction of the research materials and instruments; (3) fragmentation of the single language into mutually unintelligible tongues; (4) termination of the space program"],
+    ["consequence", "The exiled Lucifer faction turns from peaceful dissent toward open rebellion; a long quiet across most of the Age of Taurus before the Sodom rebellion"],
+    ["distinguished_from", "The Great Flood (the earlier Gemini-age strike); the Sodom and Gomorrah strike (the later Taurus-age one — a military strike against rebellion, not a dispersal against reconciliation); the broader Theomachy (of which Babel is one phase); and the conventional reading of Babel as defiance (the framework reads it as a peace offering)"],
+    ["status_in_source_material", "Well documented; the Yahweh passage in the 'Tower of Babel' section of *The Book Which Tells the Truth* states the framework's core content directly"],
+    ["principal_text", "*The Book Which Tells the Truth* (1974), 'The Tower of Babel' section (the principal Yahweh passage); developed in the corpus's Age of Gemini material with Hebrew exegesis, the Enmerkar parallel, and the wider narrative-arc context"],
+]
 +++
 
 **Babel** (Hebrew: בָּבֶל, *Bavel*) is the Tower of Babel episode of
@@ -81,9 +83,9 @@ component of the event. The corpus uses **Babel** for the whole episode and
 
 ## The Genesis 11 narrative
 
-{% library(book="genesis-woh", chapter=11, verse=1) %}
+{% <library book="genesis-woh" chapter={11} verse={1}> %}
 The whole land was of one lip and one set of words.
-{% end %}
+{% </library> %}
 
 The account is compact — nine verses closing the primeval history before the
 story narrows to Abraham. Its beats:
@@ -139,10 +141,10 @@ in his commentary, says that population became the Jewish people (LWTE-1:17–18
 
 **A peace offering, not defiance.** This is the framework's sharpest departure
 from the received reading. In Christian and Jewish tradition the Tower is
-hubris — humanity storming heaven, justly punished. {% claim(type="framework", id="woh-claim-0017") %}The canon reverses the
+hubris — humanity storming heaven, justly punished. {% <claim type="framework" id="woh-claim-0017"> %}The canon reverses the
 motive: the exiled creators wanted their people to fly to the home world "to
 obtain their pardon," to argue in person that the human creation was intelligent,
-peaceful and grateful and deserved to be allowed to live.{% end %} The rocket was a
+peaceful and grateful and deserved to be allowed to live.{% </claim> %} The rocket was a
 diplomatic mission, an attempt at reconciliation with the very Council that had
 ordered the Flood.
 

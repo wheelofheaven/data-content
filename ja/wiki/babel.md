@@ -25,17 +25,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "洪水後の物語上の出来事。和解の試みとして読まれる、人間と追放された創造者たちによる宇宙計画と、それを終わらせた母星の評議会の介入"
-chronology = "双子座の時代の後期(コーパスの年代学では紀元前6,690年頃以降)。大洪水とノアの契約の後。ソドムとゴモラへの攻撃に先立つ、牡牛座の時代の長い静穏の前"
-location = "シンアルの地(聖書)― 古代シュメール、ティグリス川とユーフラテス川下流の沖積平野。主要な場所はメソポタミア南部のバビロン=バベル地域に相当する"
-participants = "洪水後のエデン系統の人間(原典の言う「イスラエルの民」。エロヒムの子らと人の娘たちとの結合を通じてユダヤ民族となった集団)。追放された創造者たちのルシファーの派閥。母星の永遠者の評議会(介入した側)"
-purpose_of_the_tower = "和平の申し出:人間の代表団を母星に送り、人間が知的で、平和的で、感謝に満ちていることを示して、評議会の前で人類という創造物の弁護を行い、赦しを得ようとした同盟の試み"
-technological_character = "恒星間航行が可能な宇宙船(原典の言う「巨大なロケット」)。コーパスの読解では、それ以前の惑星間航行船に続く第二世代の船であり、塔はその船そのもの、あるいはその打ち上げ施設である"
-council_intervention = "(1)洪水後の諸大陸への科学エリートの離散。(2)研究資料と機器の破壊。(3)単一の言語の、互いに理解できない言葉への分裂。(4)宇宙計画の終結"
-consequence = "追放されたルシファーの派閥は、平和的な異議から公然たる反逆へと転じる。ソドムでの反逆に先立ち、牡牛座の時代の大半にわたる長い静穏が続く"
-distinguished_from = "大洪水(より早い双子座の時代の攻撃)。ソドムとゴモラへの攻撃(後の牡牛座の時代の攻撃 ― 和解に対する離散ではなく、反逆に対する軍事攻撃)。より広いテオマキア(バベルはその一局面)。そしてバベルを反抗とみなす従来の読解(この枠組みは和平の申し出として読む)"
-status_in_source_material = "十分に記録されている。『真実を告げる書』の「バベルの塔」の節にあるヤハウェの一節が、この枠組みの中核的内容を直接述べている"
-principal_text = "『真実を告げる書』(1974年)、「バベルの塔」の節(ヤハウェの主要な一節)。コーパスの双子座の時代の資料で、ヘブライ語の釈義、エンメルカルとの並行、より広い物語の流れの文脈とともに展開される"
+rows = [
+    ["type", "洪水後の物語上の出来事。和解の試みとして読まれる、人間と追放された創造者たちによる宇宙計画と、それを終わらせた母星の評議会の介入"],
+    ["chronology", "双子座の時代の後期(コーパスの年代学では紀元前6,690年頃以降)。大洪水とノアの契約の後。ソドムとゴモラへの攻撃に先立つ、牡牛座の時代の長い静穏の前"],
+    ["location", "シンアルの地(聖書)― 古代シュメール、ティグリス川とユーフラテス川下流の沖積平野。主要な場所はメソポタミア南部のバビロン=バベル地域に相当する"],
+    ["participants", "洪水後のエデン系統の人間(原典の言う「イスラエルの民」。エロヒムの子らと人の娘たちとの結合を通じてユダヤ民族となった集団)。追放された創造者たちのルシファーの派閥。母星の永遠者の評議会(介入した側)"],
+    ["purpose_of_the_tower", "和平の申し出:人間の代表団を母星に送り、人間が知的で、平和的で、感謝に満ちていることを示して、評議会の前で人類という創造物の弁護を行い、赦しを得ようとした同盟の試み"],
+    ["technological_character", "恒星間航行が可能な宇宙船(原典の言う「巨大なロケット」)。コーパスの読解では、それ以前の惑星間航行船に続く第二世代の船であり、塔はその船そのもの、あるいはその打ち上げ施設である"],
+    ["council_intervention", "(1)洪水後の諸大陸への科学エリートの離散。(2)研究資料と機器の破壊。(3)単一の言語の、互いに理解できない言葉への分裂。(4)宇宙計画の終結"],
+    ["consequence", "追放されたルシファーの派閥は、平和的な異議から公然たる反逆へと転じる。ソドムでの反逆に先立ち、牡牛座の時代の大半にわたる長い静穏が続く"],
+    ["distinguished_from", "大洪水(より早い双子座の時代の攻撃)。ソドムとゴモラへの攻撃(後の牡牛座の時代の攻撃 ― 和解に対する離散ではなく、反逆に対する軍事攻撃)。より広いテオマキア(バベルはその一局面)。そしてバベルを反抗とみなす従来の読解(この枠組みは和平の申し出として読む)"],
+    ["status_in_source_material", "十分に記録されている。『真実を告げる書』の「バベルの塔」の節にあるヤハウェの一節が、この枠組みの中核的内容を直接述べている"],
+    ["principal_text", "『真実を告げる書』(1974年)、「バベルの塔」の節(ヤハウェの主要な一節)。コーパスの双子座の時代の資料で、ヘブライ語の釈義、エンメルカルとの並行、より広い物語の流れの文脈とともに展開される"],
+]
 +++
 
 **Babel** (Hebrew: בָּבֶל, *Bavel*) is the Tower of Babel episode of
@@ -82,9 +84,9 @@ component of the event. The corpus uses **Babel** for the whole episode and
 
 ## The Genesis 11 narrative
 
-{% library(book="genesis-woh", chapter=11, verse=1) %}
+{% <library book="genesis-woh" chapter={11} verse={1}> %}
 The whole land was of one lip and one set of words.
-{% end %}
+{% </library> %}
 
 The account is compact — nine verses closing the primeval history before the
 story narrows to Abraham. Its beats:
@@ -140,10 +142,10 @@ in his commentary, says that population became the Jewish people (LWTE-1:17–18
 
 **A peace offering, not defiance.** This is the framework's sharpest departure
 from the received reading. In Christian and Jewish tradition the Tower is
-hubris — humanity storming heaven, justly punished. {% claim(type="framework", id="woh-claim-0017") %}The canon reverses the
+hubris — humanity storming heaven, justly punished. {% <claim type="framework" id="woh-claim-0017"> %}The canon reverses the
 motive: the exiled creators wanted their people to fly to the home world "to
 obtain their pardon," to argue in person that the human creation was intelligent,
-peaceful and grateful and deserved to be allowed to live.{% end %} The rocket was a
+peaceful and grateful and deserved to be allowed to live.{% </claim> %} The rocket was a
 diplomatic mission, an attempt at reconciliation with the very Council that had
 ordered the Flood.
 

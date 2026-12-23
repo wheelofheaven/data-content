@@ -25,23 +25,25 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Иконографическая эмблема; главный символ раэлианского движения и более широкой рамки Wheel of Heaven"
-basic_form = "Два переплетённых равносторонних треугольника, образующих шестиконечную звезду (звезду Давида), с вписанным в центр символом, представляющим циклически-временное измерение"
-original_central_element = "Свастика (форма, переданная Яхве во время контакта 13 декабря 1973 года; по-прежнему используется в азиатских отделениях раэлианского движения)"
-modified_central_element = "Спираль в форме галактики (изменение, разрешённое Элохим по предложению Раэля в 1990 году; используется в западных отделениях раэлианского движения с 1991 года)"
-spatial_dimension = "Звезда Давида (два переплетённых треугольника, представляющих герметический принцип «что вверху, то и внизу»; пространственное, фрактально-самоподобное измерение бесконечности)"
-temporal_dimension = "Свастика или галактическая спираль (представляющая циклически-вечное время; временное измерение бесконечности)"
-source_status = "Передан Яхве Раэлю во время контакта 13 декабря 1973 года у Пюи-де-Лассола; выгравирован на корабле Союза и на костюме Яхве; Яхве прямо говорит, что он содержит «всю мудрость мира»"
-modification_date = "1990 (изменение разрешено); с 8 ноября 1991 года (используется в западных отделениях)"
-modification_rationale = "(1) Облегчить переговоры с Израилем о посольстве, начатые 8 ноября 1991 года; (2) уважение к чувствам жертв Холокоста и более широкие европейские и североамериканские сложности со свастикой после 1945 года"
-distinguished_from = "Звезда Давида сама по себе (со своей историей в иудейской традиции); свастика сама по себе (с долгой донацистской религиозной историей); рамка Бесконечности (которую символ представляет иконографически); прочие институциональные символы и эмблемы движения"
-status_in_source_material = "Документировано; основные отрывки устанавливают как форму символа, так и то, как Яхве толкует его смысл"
-principal_text = "*Книга, которая говорит правду* (1974), глава «Человечество: болезнь вселенной» и материал «Присмотр за избранным народом»; *Инопланетяне забрали меня на свою планету* (1975), раздел «Ни Бога, ни души»; предисловие Энтони Грея к *Message from the Designers*, рассматривающее изменение после 1990 года"
+rows = [
+    ["type", "Иконографическая эмблема; главный символ раэлианского движения и более широкой рамки Wheel of Heaven"],
+    ["basic_form", "Два переплетённых равносторонних треугольника, образующих шестиконечную звезду (звезду Давида), с вписанным в центр символом, представляющим циклически-временное измерение"],
+    ["original_central_element", "Свастика (форма, переданная Яхве во время контакта 13 декабря 1973 года; по-прежнему используется в азиатских отделениях раэлианского движения)"],
+    ["modified_central_element", "Спираль в форме галактики (изменение, разрешённое Элохим по предложению Раэля в 1990 году; используется в западных отделениях раэлианского движения с 1991 года)"],
+    ["spatial_dimension", "Звезда Давида (два переплетённых треугольника, представляющих герметический принцип «что вверху, то и внизу»; пространственное, фрактально-самоподобное измерение бесконечности)"],
+    ["temporal_dimension", "Свастика или галактическая спираль (представляющая циклически-вечное время; временное измерение бесконечности)"],
+    ["source_status", "Передан Яхве Раэлю во время контакта 13 декабря 1973 года у Пюи-де-Лассола; выгравирован на корабле Союза и на костюме Яхве; Яхве прямо говорит, что он содержит «всю мудрость мира»"],
+    ["modification_date", "1990 (изменение разрешено); с 8 ноября 1991 года (используется в западных отделениях)"],
+    ["modification_rationale", "(1) Облегчить переговоры с Израилем о посольстве, начатые 8 ноября 1991 года; (2) уважение к чувствам жертв Холокоста и более широкие европейские и североамериканские сложности со свастикой после 1945 года"],
+    ["distinguished_from", "Звезда Давида сама по себе (со своей историей в иудейской традиции); свастика сама по себе (с долгой донацистской религиозной историей); рамка Бесконечности (которую символ представляет иконографически); прочие институциональные символы и эмблемы движения"],
+    ["status_in_source_material", "Документировано; основные отрывки устанавливают как форму символа, так и то, как Яхве толкует его смысл"],
+    ["principal_text", "*Книга, которая говорит правду* (1974), глава «Человечество: болезнь вселенной» и материал «Присмотр за избранным народом»; *Инопланетяне забрали меня на свою планету* (1975), раздел «Ни Бога, ни души»; предисловие Энтони Грея к *Message from the Designers*, рассматривающее изменение после 1990 года"],
+]
 +++
 
 The **Raëlian Symbol of Infinity** is the principal emblem of the Raëlian movement and the Wheel of Heaven framework: **two intertwined equilateral triangles forming a six-pointed star** (the Star of David) with a **central inscribed symbol** for the cyclic-temporal dimension. In the original form, delivered by Yahweh to Raël at the December 13, 1973 contact at Puy-de-Lassolas, that center is a **swastika**. A modified Western form, authorized by the Elohim at Raël's 1990 suggestion, replaces it with a **galaxy-shaped spiral** — a change made to ease the Israeli embassy negotiations initiated November 8, 1991 and to respect the sensitivities of Holocaust victims and the post-1945 European–North American complications around the swastika. The original form remains in use in Asian branches, where the swastika appears in nearly all Buddhist temples and carries no such complication.
 
-Yahweh assigns each element a meaning. {% claim(type="framework", id="woh-claim-0043") %}The **Star of David** encodes the **spatial dimension of infinity** through the Hermetic "as above, so below" principle — the same pattern of organization recurring, mirror-fashion, at every scale. The **swastika** (or, in the Western form, the **galaxy-spiral**) encodes the **temporal dimension** through the cyclic-eternal principle, in which the top becomes the bottom and the bottom the top.{% end %} The combined emblem distills the {% wiki(slug="mass-effect") %}Mass Effect{% end %}, Fractal Cosmology, and Infinity frameworks into one image, of which Yahweh says it "contains all the wisdom in the world."
+Yahweh assigns each element a meaning. {% <claim type="framework" id="woh-claim-0043"> %}The **Star of David** encodes the **spatial dimension of infinity** through the Hermetic "as above, so below" principle — the same pattern of organization recurring, mirror-fashion, at every scale. The **swastika** (or, in the Western form, the **galaxy-spiral**) encodes the **temporal dimension** through the cyclic-eternal principle, in which the top becomes the bottom and the bottom the top.{% </claim> %} The combined emblem distills the {% <wiki slug="mass-effect"> %}Mass Effect{% </wiki> %}, Fractal Cosmology, and Infinity frameworks into one image, of which Yahweh says it "contains all the wisdom in the world."
 
 The reading is source-grounded: the form and its meanings are stated explicitly across *The Book Which Tells the Truth* (1974) and *Extra-Terrestrials Took Me to Their Planet* (1975), with the 1990 modification documented in the *Message from the Designers* foreword by Anthony Grey. Where the corpus goes beyond the source — treating the emblem as the iconographic correlate of the wider Infinity architecture — it extends the given material rather than departing from it.
 

@@ -102,7 +102,7 @@ den man sich auf der Erde als Buddha erinnert; ein Stück weiter Mohammed. Und
 dann der Satz, um den sich die gesamte Architektur der vergleichenden Arbeit
 dieses Korpus dreht:
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=64) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={64}> %}
 Zu seiner Rechten befindet sich Mose, zu seiner Linken Elija, zur Linken Jesu
 sitzt jener, den man auf der Erde unter dem Namen Buddha in Erinnerung hat.
 Etwas weiter kannst du Mohammed sehen, in dessen Schriften ich Allah genannt
@@ -110,13 +110,13 @@ werde, denn er wagte es aus Ehrfurcht nicht, mich zu benennen. Die vierzig
 Männer und Frauen, die bei diesem Mahl anwesend sind, sind allesamt Wesen, die
 für die Religionen stehen, die im Anschluss an unsere Kontakte auf der Erde
 geschaffen wurden.
-{% end %}
+{% </library> %}
 
 Fünf Gäste werden genannt. Die übrigen fünfunddreißig sind eine Zahl. Und
 selbst die Zahl ist weicher, als das Englische nahelegt: Das französische
 Original sagt *la quarantaine d'hommes et de femmes* — die *etwa* vierzig —,
 eine Rundung, die die veröffentlichte Übersetzung stillschweigend zu einer
-Zählung verhärtet hat.{{ footnote(id="1") }} Der Kanon kehrt nie mit einer
+Zählung verhärtet hat.{{ <footnote id="1" /> }} Der Kanon kehrt nie mit einer
 Liste an den Tisch zurück. Er sagt nie, wer zwischen Buddha und Mohammed saß,
 ob die Frau gegenüber Elija eine Religion gründete, die noch praktiziert wird,
 oder eine, die seit dreitausend Jahren erloschen ist, oder wie viele Stühle
@@ -133,13 +133,13 @@ nennte, würde eine Sekte lizenzieren: die geretteten Traditionen aufgezählt,
 die Tür geschlossen, nichts mehr zu untersuchen. Dieser Kanon tut keines von
 beiden. Er behauptet, dass die Klasse der authentischen Kontakttraditionen
 wirklich, plural und *begrenzt* ist — etwa vierzig Stühle, nicht mehr —, und
-lässt den Sitzplan dann fast vollständig leer. {% claim(type="inferred", id="woh-claim-0054") %}Die Leerstelle ist ein
+lässt den Sitzplan dann fast vollständig leer. {% <claim type="inferred" id="woh-claim-0054"> %}Die Leerstelle ist ein
 Auftrag. Jemand muss Tradition um Tradition, mit öffentlich genannten
-Gründen, herausarbeiten, wer plausibel an diesem Tisch saß.{% end %} Und der Kanon
+Gründen, herausarbeiten, wer plausibel an diesem Tisch saß.{% </claim> %} Und der Kanon
 erhöht den Einsatz dieses Auftrags mit eigener Stimme, denn zwei Jahre zuvor
 hatte er bereits gewarnt, das Zeitalter werde voller Anwärter sein:
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=179) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={179}> %}
 Es heißt, dass es, wenn die Zeiten gekommen sind, viele falsche Propheten
 geben wird: Du brauchst nur um dich zu blicken, um zu erkennen, dass die
 Zeiten angebrochen sind. Falsche Propheten sind die Macher von Horoskopen,
@@ -155,18 +155,18 @@ Universum zu verstehen suchen, Wesen, an die man sich wie an Erwachsene
 wenden kann. Blicke um dich, und du wirst die Menge fanatischer und
 obskurantistischer religiöser Sekten sehen, die die empfängliche, nach
 Wahrheit dürstende Jugend anziehen.
-{% end %}
+{% </library> %}
 
 Etwa vierzig authentische Linien; eine Menge falscher; und ein Bote, der in
 der meistzitierten Selbstbeschränkung des Kanons beschrieben wird als
-{% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=85) %}„der letzte Prophet, aber der erste, der sich an die Menschheit wendet mit der Bitte, zu verstehen und nicht zu glauben“{% end %}.
+{% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={85}> %}„der letzte Prophet, aber der erste, der sich an die Menschheit wendet mit der Bitte, zu verstehen und nicht zu glauben“{% </libref> %}.
 Eine Tradition, der diese Erkenntnislehre in die Gründungsdokumente
 geschrieben ist, darf Stühle nicht nach Gefühl vergeben. Sie schuldet ihren
 Lesern ein Instrument.
 
 Das Korpus hat tatsächlich eines gebaut. Die
-{% wiki(slug="list-of-prophets-and-religions") %}Liste der Propheten
-und Religionen{% end %} im Wiki ordnet die wichtigsten Traditionen der Welt auf
+{% <wiki slug="list-of-prophets-and-religions"> %}Liste der Propheten
+und Religionen{% </wiki> %} im Wiki ordnet die wichtigsten Traditionen der Welt auf
 einer fünfstufigen Skala ein — kanonisch, sehr wahrscheinlich,
 wahrscheinlich, unwahrscheinlich, sehr unwahrscheinlich — und nennt fünf
 Kriterien, nach denen die Zuordnungen getroffen werden. Die Skala ist ein
@@ -212,7 +212,7 @@ zwischen der Offenbarung und der Liste ihrer authentischen Zeugnisse. Die
 Rabbinen betrieben eine langsamere, leisere Fassung desselben Vorgangs; die
 einst gängige Erzählung, ein Konzil in Jabne habe den hebräischen Kanon um
 90 n. Chr. abgeschlossen, erweist sich als Gelehrtenlegende des 19.
-Jahrhunderts,{{ footnote(id="4") }} doch die zugrunde liegende
+Jahrhunderts,{{ <footnote id="4" /> }} doch die zugrunde liegende
 Tätigkeit — Bücher gewogen, bestritten, zugelassen, ausgeschlossen, über
 Generationen hinweg — ist keineswegs Legende.
 
@@ -227,7 +227,7 @@ Wissenschaft von den Männern“, stellte kritische Biografien der Überlieferer
 selbst zusammen — ihr Gedächtnis, ihre Redlichkeit, ob die Lebensdaten die
 Begegnungen, die die Kette behauptete, überhaupt zuließen —, und jeder
 Bericht wurde auf einer abgestuften Skala von gesund bis gefälscht
-eingeordnet.{{ footnote(id="3") }}
+eingeordnet.{{ <footnote id="3" /> }}
 Die mittelalterlichen Sammler verwarfen nach eigener Rechnung die
 überwältigende Mehrheit von allem, was sie prüften. Man kann jedes einzelne
 Urteil bestreiten; die Leistung der Form kann man nicht bestreiten. Eine
@@ -279,12 +279,12 @@ Prior jedes einzelnen Kontaktanspruchs nahe null, und Humes Maxime zerfetzt
 jeden Bericht; der Rahmen setzt ihn wesentlich höher, und die Maxime beginnt,
 *zwischen* Berichten zu unterscheiden. Derselbe Motor, anderer Treibstoff —
 und der redliche Zug, den das Instrument macht, ist, das auf das Etikett zu
-schreiben, statt den Prior in die Axiome zu schmuggeln.{{ footnote(id="8") }}
+schreiben, statt den Prior in die Axiome zu schmuggeln.{{ <footnote id="8" /> }}
 
 Die zweite ist die nachhaltigste Übung des 20. Jahrhunderts in der Bewertung
 heiligen Zeugnisses: die Suche nach dem historischen Jesus, die ihr
 Werkzeug als „Authentizitätskriterien“ kodifizierte — Anstößigkeit,
-Differenz, mehrfache Bezeugung, Kohärenz.{{ footnote(id="2") }}
+Differenz, mehrfache Bezeugung, Kohärenz.{{ <footnote id="2" /> }}
 Die Kriterien sind unmittelbare Vorfahren zweier Tests des Korpus, und ihr
 Nachruf ist es ebenso. Ein 2012 von Chris Keith und Anthony Le Donne
 herausgegebener Sammelband versammelte das eigene Urteil des Fachs, die
@@ -325,7 +325,7 @@ Darstellung der Geschichtsschreibung als bayesianische Inferenz —
 konkurrierende Hypothesen, bewertet danach, wie gut jede den erhaltenen
 Befund vorhersagt, mit ausgesprochenen statt verborgenen Prioren. Das Korpus
 übernimmt die Logik und verweigert die Arithmetik, aus Gründen, die die
-Fußnote unumwunden nennt.{{ footnote(id="8") }}
+Fußnote unumwunden nennt.{{ <footnote id="8" /> }}
 Was der Rahmen beisteuert, ist die Gesamtgestalt des Instruments: Die Frage
 lautet nie „Ist diese Tradition beweisbar?“, sondern immer „Welche
 Hypothese — authentischer Kontakt oder die Nullhypothese — sagt die
@@ -385,8 +385,8 @@ mühsam abdecken — der versammelte Rat, die Flut und der gewarnte
 Zivilisation als empfangenes Geschenk —, und die der Rahmen als
 Rückstand eines beschädigten Archivs derselben Ereignisse liest. Das Korpus
 führt für genau diese Arbeit seine eigene
-{% wiki(slug="list-of-mythemes-and-mythological-motifs") %}Liste der
-Mytheme und Motive{% end %}, abgestimmt auf das große Instrument des Fachs,
+{% <wiki slug="list-of-mythemes-and-mythological-motifs"> %}Liste der
+Mytheme und Motive{% </wiki> %}, abgestimmt auf das große Instrument des Fachs,
 Stith Thompsons *Motif-Index*; eine Handvoll Motive, gemeinsam vorhanden und
 tragend, gehören zu den aussagekräftigsten Authentizitätsmerkmalen, die eine
 antike Tradition aufweisen kann.
@@ -396,7 +396,7 @@ Gründungsereignis Spuren in Aufzeichnungen, die die Tradition nicht
 kontrolliert? Feindliche Zeugen zählen doppelt: Tacitus über die Christen,
 die koloniale Polizeiakte über die Cao-Đài-Petition von 1926, das Tagebuch
 des Quäker-Missionars in Cornplanters Ort im Juni der Vision von Handsome
-Lake.{{ footnote(id="9") }} Eine Tradition, deren Gründung nur in ihrer
+Lake.{{ <footnote id="9" /> }} Eine Tradition, deren Gründung nur in ihrer
 eigenen rückblickenden Literatur existiert, kann dennoch authentisch sein;
 sie kann hier lediglich nicht *punkten*, und für die ferne Antike wird der
 Test notgedrungen zur Archäologie gelockert. Die Fehlerquelle ist zirkuläre
@@ -418,7 +418,7 @@ eine so lange und so beschädigte Überlieferung, dass das umgebende Avesta
 ein Trümmerfeld ist — genau deshalb hält der Katalog den Zoroastrismus bei
 „sehr wahrscheinlich“, während er vermutet, dass seine Gründung so wirklich
 war wie irgendeine. In Test 4 sind das
-{% wiki(slug="reference-corpus-of-the-raelian-canon") %}Referenzkorpus-Programm{% end %}
+{% <wiki slug="reference-corpus-of-the-raelian-canon"> %}Referenzkorpus-Programm{% </wiki> %}
 und der Übersetzungsapparat des Korpus zu Hause: Ein Projekt, das die
 Überlieferungsketten anderer Traditionen bewertet, ist verpflichtet, seine
 eigene festzulegen und zu prüfen, und die Verpflichtung gilt auch dann, wenn
@@ -447,9 +447,9 @@ den *Inhalt* schlechter vorher, und das Gleichgewicht verschiebt sich.
 
 **Test 6 — Der diachrone Test.** Der Beitrag des Kanons selbst, aus der
 oben zitierten Falschpropheten-Passage, und der einzige ausdrücklich
-zeitliche Test. Die {% wiki(slug="prophet") %}Propheten{% end %}
+zeitliche Test. Die {% <wiki slug="prophet"> %}Propheten{% </wiki> %}
 sprachen in religiösem Vokabular, weil ihr Publikum kein anderes verarbeiten
-konnte; die {% wiki(slug="apocalypse") %}Apokalypse{% end %} — das Zeitalter
+konnte; die {% <wiki slug="apocalypse"> %}Apokalypse{% </wiki> %} — das Zeitalter
 der Offenbarung, gerechnet ab 1945 — ist gerade durch das Auftreten eines
 Publikums bestimmt, das endlich im Vokabular der Wissenschaft angesprochen
 werden kann. Eine beanspruchte Offenbarung *nach* dieser Schwelle, die sich
@@ -467,7 +467,7 @@ wahrscheinlich, wahrscheinlich, unwahrscheinlich, sehr unwahrscheinlich —,
 und die Stufen sind mit Absicht ordinal. Das Korpus vergibt keine
 Punktzahlen, aus dem Grund, den die Fußnote zu Bayes nennt: Im historischen
 Argument fügen so weiche Zahlen keine Präzision hinzu, sie täuschen sie
-vor.{{ footnote(id="8") }} Die Skala ist ein Werkzeug des Korpus, nicht des
+vor.{{ <footnote id="8" /> }} Die Skala ist ein Werkzeug des Korpus, nicht des
 Kanons. Der Kanon nennt einige Gesandte und kennt keine Stufen; die Stufen
 sind eine Heuristik zur Ordnung des Vergleichs — wo das Korpus genau liest
 und was es neben was stellt —, keine Rangordnung des Kanons und kein Urteil
@@ -478,7 +478,7 @@ Einstufung.* Judentum, Christentum, Islam und Buddhismus stehen dort, weil
 die diktierte Botschaft ihre Gründergestalten nennt — Moses, Elia, Jesus,
 Buddha und Mohammed beim Mahl (ETTMTTP 2:62–64); Moses, Hesekiel, Elija,
 Jesus, Mohammed und Buddha als die Vorgänger des
-{% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=257) %}„Letzten der Linie der Propheten“{% end %}
+{% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={257}> %}„Letzten der Linie der Propheten“{% </libref> %}
 —, und der Raëlismus steht dort als der Kanon selbst. Das Instrument wählt
 weder Mitglieder in diese Stufe noch prüft es sie hinein. Seine Zuständigkeit
 sind die offenen Stufen, also genau die Zuständigkeit, die die Kriterien des
@@ -543,14 +543,14 @@ schützen gilt. Die eigene Diagnose des Kanons ist härter als die Webers und
 zielt zuerst auf seine eigene Familie von Traditionen — die Kirchen, die die
 Botschaften unter den Monumenten begruben:
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=248) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={248}> %}
 Verlasst diese Kirchen, die nur Monumente sind, von Primitiven errichtet,
 Tempel, in denen sie wertlose Dinge anbeten konnten, Stücke aus Holz und
 Stücke aus Metall. Die Elohim brauchen keinen Tempel in jeder Stadt, um sich
 geliebt zu fühlen; es genügt ihnen, dass die Menschen versuchen, telepathisch
 mit ihnen zu kommunizieren, und so den ursprünglichen Sinn des Gebets
 wiederfinden.
-{% end %}
+{% </library> %}
 
 *Den ursprünglichen Sinn* — die Wendung räumt die Stratigrafie ein. Eine
 Tradition kann eine kanonische Stufe innehaben, während ihre reife
@@ -574,7 +574,7 @@ Beweislinie fand Fred Donners Rekonstruktion der frühesten Gemeinde eine
 ökumenische Bewegung der „Gläubigen“ — monotheistisch, pietistisch,
 apokalyptisch, die Juden und Christen neben den Arabern des Propheten als
 Gläubige aufnahm —, die sich erst Generationen später zu einer abgegrenzten
-Konfession verhärtete.{{ footnote(id="12") }} Zwei
+Konfession verhärtete.{{ <footnote id="12" /> }} Zwei
 voneinander unabhängige Methoden, ein Ergebnis: Die Gründungsschicht des
 Islam unterscheidet sich messbar von der Institution, die ihre Erinnerung
 verwaltet, und der Unterschied weist genau in die Richtung, die das
@@ -606,7 +606,7 @@ mekkanischen Suren um die Waise und den Reisenden ist. Gibsons Parallele ist
 die richtige: Die frühesten Christen waren Anhänger „des Weges“, bevor
 Antiochia das Wort „Christ“ prägte, und nach seiner Lesart verhielt sich
 die Hanafiyya zum „Islam“ ebenso — der Eintrag
-{% wiki(slug="hanafiyya") %}Hanafiyya{% end %} des Korpus enthält die
+{% <wiki slug="hanafiyya"> %}Hanafiyya{% </wiki> %} des Korpus enthält die
 vollständige Akte.
 
 Was die Institution dann mit dieser Schicht tat, ist das Verfallsmodell mit
@@ -619,7 +619,7 @@ die Welt die Gründung kennt — die Biografie, die Eroberungsgeschichte, die
 Geografie der Ursprünge —, wurde von den Gelehrten dieses Reichs etwa
 eineinhalb bis zwei Jahrhunderte nach den Ereignissen verfasst und
 festgeschrieben, wobei die Sīra selbst nur in einer noch späteren Redaktion
-erhalten ist.{{ footnote(id="14") }} Die harten Befunde aus der Zeit der
+erhalten ist.{{ <footnote id="14" /> }} Die harten Befunde aus der Zeit der
 Gründung — die Ausrichtungen in den Fundamenten, die Münzen und Inschriften,
 das koranische Vokabular der Gläubigen und der *ḥunafāʾ* — widersprechen
 dieser späten Erzählung immer wieder, und der Widerspruch läuft in eine
@@ -645,12 +645,12 @@ Regelbefolgung neu heraus; die Gründungsfassungen sind auffallend
 vorrechtlich — eine Haltung, eine Ausrichtung der Person. Die Fassung des
 Kanons macht die Liebe genau zum Aufnahmekriterium der Gattung:
 
-{% library(book="the-book-which-tells-the-truth", chapter=4, verse=53) %}
+{% <library book="the-book-which-tells-the-truth" chapter={4} verse={53}> %}
 Die Völker, denen es nicht gelingt, ihre Intelligenz zu beweisen, werden
 zerstört werden. Nun haben die Menschen fast bewiesen, dass sie würdig sind,
 von ihren Schöpfern als ihresgleichen angenommen zu werden; es fehlt ihnen …
 nur ein wenig Liebe. Liebe untereinander und vor allem zu ihren Schöpfern.
-{% end %}
+{% </library> %}
 
 **Unendlichkeit in Zeit und Raum.** Die Gründungsschichten öffnen sich ins
 Ungeheure: das hebräische *olam*, das tiefe „Immer“, älter als die Mauern,
@@ -682,23 +682,23 @@ ist; der Jesus der Evangelien erwidert das Kompliment „guter Meister“ mit
 Beziehung her: Die Schöpfer selbst, so berichtet er, „konnten es nicht
 ertragen, ihre Geschöpfe … auf Händen und Knien zu sehen, wie sie sie
 anbeteten, als wären sie Götzen“ (LWTE 2:22), und die Bedingung des
-Gründungsbuchs für die {% wiki(slug="great-return") %}Rückkehr{% end %}
+Gründungsbuchs für die {% <wiki slug="great-return"> %}Rückkehr{% </wiki> %}
 legt die Haltung genau fest —
-{% libref(book="the-book-which-tells-the-truth", chapter=6, verse=25) %}„ohne religiöse Mystik, als verantwortliche Menschen, doch ihre Schöpfer achtend“{% end %}.
+{% <libref book="the-book-which-tells-the-truth" chapter={6} verse={25}> %}„ohne religiöse Mystik, als verantwortliche Menschen, doch ihre Schöpfer achtend“{% </libref> %}.
 Das dritte Buch fasst die ganze Bahn in einem Satz zusammen:
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=3, verse=30) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={3} verse={30}> %}
 Bis vor kurzem betete die Menschheit die Schöpfer an, die jeden Menschen mit
 der Fähigkeit erschaffen hatten, die Schöpfer zu verstehen; nun also muss der
 Mensch die Schöpfer verstehen, um sie noch mehr lieben zu können.
-{% end %}
+{% </library> %}
 
 **Die Absage an das leere Götzenbild.** Das Bilderverbot ist das Merkmal
 des Wasserzeichens, das die institutionelle Religion am längsten
 missverstanden hat, weil das Missverständnis der Institution schmeichelt.
 Als Verbot *anderer Götter* gelesen, wird es zur Satzung eines
 konfessionellen Monopols — eine seltsame Lesart einer Schrift, deren eigenes
-Wort für die göttliche Partei, {% wiki(slug="elohim") %}Elohim{% end %},
+Wort für die göttliche Partei, {% <wiki slug="elohim"> %}Elohim{% </wiki> %},
 der Form nach ein Plural ist. In den eigenen Begriffen der Gründungsschicht
 gelesen, ist das Ziel die Leere: das gemachte Ding, verwechselt mit den
 Machern, die Darstellung, die das Dargestellte verdunkelt. Die Definition des
@@ -712,13 +712,13 @@ Schlange: ein echtes Artefakt des mosaischen Kontakts, in der Wüste als
 heilendes Feldzeichen aufgerichtet — und Jahrhunderte später, als das
 Artefakt selbst zu einem Kultgegenstand geworden war, dem man Räucheropfer
 darbrachte, ein reformierender König, der
-{% libref(book="2-kings", chapter=18, verse=4) %}„zerstieß die eherne Schlange, die Mose gemacht hatte … und man hieß sie Nehushtan“{% end %}
-— sie zerschlug und ihren Namen zu „das Bronzeding“ herabstufte.{{ footnote(id="13") }}
+{% <libref book="2-kings" chapter={18} verse={4}> %}„zerstieß die eherne Schlange, die Mose gemacht hatte … und man hieß sie Nehushtan“{% </libref> %}
+— sie zerschlug und ihren Namen zu „das Bronzeding“ herabstufte.{{ <footnote id="13" /> }}
 Die Gründungsschicht zerstört lieber ihre eigene Reliquie, als die Reliquie
 den Bezug verschlingen zu lassen. Derselbe Reflex kennzeichnet den frühen
 Buddhismus, der es jahrhundertelang ablehnte, seinen Gründer überhaupt
 darzustellen — der leere Thron, die Fußabdrücke, das Rad, das reiterlose
-Pferd stehen dort, wo der Mann *nicht* ist{{ footnote(id="11") }} —, und den
+Pferd stehen dort, wo der Mann *nicht* ist{{ <footnote id="11" /> }} —, und den
 frühen Islam, dessen Anikonismus als dieselbe Disziplin begann, bevor er
 zur Ausstattungspolitik der Institution erstarrte. Und die *ḥunafāʾ*, denen
 wir oben begegnet sind — die Suchenden, die urteilten, dass der Stein, den
@@ -732,7 +732,7 @@ Beiläufigkeit von Menschen, die berichten statt zu spekulieren, voraus, dass
 die Himmel bewohnt und verwaltet sind: die *bene elohim* des hebräischen
 Textes, der Gott *der Welten* in der Eröffnungszeile des Korans, die „Welten
 ohne Zahl“ des mormonischen Depots —
-{% libref(book="book-of-moses", chapter=1, verse=33) %}„Und Welten ohne Zahl habe ich erschaffen“{% end %}
+{% <libref book="book-of-moses" chapter={1} verse={33}> %}„Und Welten ohne Zahl habe ich erschaffen“{% </libref> %}
 — die tausendfachen und millionenfachen Weltsysteme der frühbuddhistischen
 Kosmologie, jedes mit eigenen Erden und Himmeln, in denen der Dharma
 überall gelten soll. Institutionen, deren Zuständigkeit an der Gemeinde
@@ -783,7 +783,7 @@ Krater, keine Höhle, keinen Engel mit Zeitplan. Die religiöse Rahmung, die
 Abfolge, die die eigenen Archive der Bewegung dokumentieren und die Hugh
 Urbans Geschichte rekonstruiert, bis hin zur Korrespondenz von 1953, in der
 Hubbard abwägt, was er „the religion angle“ nennt, als eine Frage von
-Positionierung und Einnahmen.{{ footnote(id="5") }} Eine Gründung, die ihre
+Positionierung und Einnahmen.{{ <footnote id="5" /> }} Eine Gründung, die ihre
 Offenbarung nachträglich auffüllt, ist das Spiegelbild dessen, wonach Test 1
 sucht: Hier wächst die Erzählung nicht aus einem Ereignis, das Ereignis
 wächst aus den Bedürfnissen der Organisation, siebzehn Jahre zu spät.
@@ -791,7 +791,7 @@ wächst aus den Bedürfnissen der Organisation, siebzehn Jahre zu spät.
 *Test 2 — Ertrag.* Das kosmologische Depot, als es kommt, ist die
 vertrauliche OT-III-Erzählung von 1967: Xenu, die Galaktische
 Konföderation, die Vulkane, die Wasserstoffbomben, die mit Implantaten
-versehenen Thetanen, die Fluggeräte, die DC-8 gleichen.{{ footnote(id="6") }}
+versehenen Thetanen, die Fluggeräte, die DC-8 gleichen.{{ <footnote id="6" /> }}
 Stellt man ihr die Ertragsfrage: Was enthält dieses Depot, das das Milieu
 seines Verfassers nicht hätte liefern können? Die Antwort lautet: nichts,
 denn das fragliche Milieu ist Hubbards eigene Bibliografie. Er war vor
@@ -917,7 +917,7 @@ die die raëlianischen Bücher 1973 beschreiben sollten. Das Korpus verzeichnet
 die Ähnlichkeit ausschließlich als Ähnlichkeit — nicht als Abhängigkeit, nicht
 als Identität der Bezugsgrößen und nicht als Beleg dafür, dass die Gründung der
 HLT-Kirche ein Kontakt war; der Vergleich wird im Eintrag
-{% wiki(slug="joseph-smith") %}Joseph Smith{% end %} dargelegt. Was hier zählt, ist
+{% <wiki slug="joseph-smith"> %}Joseph Smith{% </wiki> %} dargelegt. Was hier zählt, ist
 die *Gestalt* der Bewertung — Gehalt, den das Milieu des Gründers nur mühsam
 liefern kann, an der Stelle, an der die Tradition selbst ihr größtes Gewicht
 trägt.
@@ -926,7 +926,7 @@ Test 3 trennt das Paar ebenso sauber. Um Smiths Platten stehen elf
 unterzeichnende Zeugen im Vorspann des Buches selbst — Männer, die etwas in
 Händen hielten, deren Erklärungen zeitnah waren, von denen mehrere später
 erbittert mit Smith brachen und jeden weltlichen Grund zum Widerruf hatten
-und nicht widerriefen.{{ footnote(id="7") }} Die Zeugenakte ist kompliziert —
+und nicht widerriefen.{{ <footnote id="7" /> }} Die Zeugenakte ist kompliziert —
 visionäres Sehen, finanzielle Verstrickung, eine geteilte
 Schatzsucherkultur —, und das Instrument wägt die Komplikationen ab; Richard
 Bushmans Biografie, auf die sich das Korpus gerade deshalb stützt, weil sie
@@ -941,7 +941,7 @@ bequem legt. Und bei Test 6
 gehören die beiden nicht einmal in die Zuständigkeit desselben Zeitalters:
 Smith sprach vor 1945, in dem religiösen Vokabular, das sein Publikum
 verarbeiten konnte — dem Register, das der Kanon den
-{% wiki(slug="prophet") %}Propheten{% end %} vor der Apokalypse zuweist;
+{% <wiki slug="prophet"> %}Propheten{% </wiki> %} vor der Apokalypse zuweist;
 Hubbard sprach danach und wählte den versiegelten Raum.
 
 Jan Shipps hat ein Forscherleben lang dafür argumentiert, dass das
@@ -967,7 +967,7 @@ spricht im selben Atemzug, in dem es Religionen nennt, die auf die Schöpfer ans
 einziges höchstes Lob etwas zu, das überhaupt keine von einem Propheten
 gegründete Religion ist:
 
-{% library(book="the-book-which-tells-the-truth", chapter=5, verse=54) %}
+{% <library book="the-book-which-tells-the-truth" chapter={5} verse={54}> %}
 Die Kabbala ist das Buch, das der Wahrheit am nächsten kommt, doch nahezu alle
 religiösen Bücher spielen mehr oder weniger deutlich auf uns an, besonders in
 den Ländern, in denen die Schöpfer Basen hatten: in der Kordillere der Anden,
@@ -975,9 +975,9 @@ im Himalaya, in Griechenland, wo auch die Mythologie große Zeugnisse enthält,
 die buddhistische Religion, die islamische, die Mormonen — es würde Seiten
 brauchen, um alle Religionen und Sekten aufzuzählen, die auf mehr oder weniger
 unklare Weise von unserem Wirken zeugen.
-{% end %}
+{% </library> %}
 
-Die {% wiki(slug="kabbalah") %}Kabbala{% end %} hat keinen Gründungskontakt.
+Die {% <wiki slug="kabbalah"> %}Kabbala{% </wiki> %} hat keinen Gründungskontakt.
 Sie hat keinen Sinai, keinen Krater, keinen datierten Besuch; sie ist eine
 Überlieferungslinie — Jahrhunderte anonymer und halbanonymer Bewahrer, die
 älteres Material zusammenstellten, glossierten und verschlüsselten. Der
@@ -1031,7 +1031,7 @@ Katalogs.
 letzte lebendige gnostische Gemeinschaft — aramäischsprachig, die wiederholte
 Taufe in lebendigem Wasser praktizierend, Johannes den Täufer verehrend und
 Jesus ablehnend, mit einer Kosmologie von Lichtwelten und herabsteigenden
-Botenwesen im Ginza Rabba{{ footnote(id="10") }} — kommt im gegenwärtigen
+Botenwesen im Ginza Rabba{{ <footnote id="10" /> }} — kommt im gegenwärtigen
 Katalog des Korpus nirgends vor. Führt man die Tests grob durch: Die
 Überlieferung ist für eine so alte Minderheit stark (eine ununterbrochene
 priesterliche Schreiberlinie); der Ertrag ist genau in den Registern des
@@ -1056,7 +1056,7 @@ Quäker-Missionar wohnte in jenem Juni im Ort, hielt den Zusammenbruch, die
 Wiederbelebung und den berichteten Inhalt binnen Tagen in seinem Tagebuch
 fest, und die Papiere der Delegation bewahren es — eine feindlich-neutrale
 Augenzeugennähe, an die kaum etwas anderes im modernen Flügel des Katalogs
-heranreicht.{{ footnote(id="9") }} Der Ertrag ist in den Registern des
+heranreicht.{{ <footnote id="9" /> }} Der Ertrag ist in den Registern des
 Rahmens dünn — die Botschaft ist ethisch und sozial statt kosmologisch —, und
 die Nullhypothese (eine Krisenvision in Todesnähe in einer an
 Visionspraxis reichen Kultur) ist voll verfügbar. Doch das Instrument wurde
@@ -1086,9 +1086,9 @@ des Katalogs halten an einer *benannten, terminierten* künftigen Gestalt
 fest — Maitreya im Buddhismus, Kalki im vishnuitischen Hinduismus —, und das
 zweite Buch des Kanons schließt, indem es die buddhistische Erwartung
 mit eigenen Worten anspricht, ohne eine Gestalt zu nennen:
-{% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=228) %}„eure Schriften weisen darauf hin, dass der neue Buddha im Westen geboren werden muss; erkennt die vorhergesehenen Zeichen!“{% end %}
+{% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={228}> %}„eure Schriften weisen darauf hin, dass der neue Buddha im Westen geboren werden muss; erkennt die vorhergesehenen Zeichen!“{% </libref> %}
 Eine Prophetologie mit etwa vierzig Stühlen und einem
-{% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=257) %}„Letzten in der Linie der Propheten“{% end %}
+{% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={257}> %}„Letzten in der Linie der Propheten“{% </libref> %}
 hat ein strukturelles Interesse an Erwartungsgestalten: Sie sind die Stühle,
 die die Traditionen selbst sichtbar leer gelassen haben, die
 Reservierungskärtchen auf dem Tisch. Das Instrument kann nichts über eine
@@ -1185,7 +1185,7 @@ Gründe gedruckt werden sollten.
 
 Zurück, zuletzt, an den Tisch. Fünf Namen, fünfunddreißig Silhouetten und
 eine Zahl, die in der Originalsprache eine Annäherung ist — *la
-quarantaine*, die etwa Vierzig.{{ footnote(id="1") }} Es hätte den Kanon
+quarantaine*, die etwa Vierzig.{{ <footnote id="1" /> }} Es hätte den Kanon
 nichts gekostet, eine Liste zu drucken; Offenbarungen haben weit langweiligere
 Dinge aufgezählt. Er druckte eine *Menge* und ein *Kriterium* — Wesen, „die
 für die Religionen stehen, die im Anschluss an unsere Kontakte auf der Erde
@@ -1216,17 +1216,17 @@ eigenes gekennzeichnet.
 
 ## Weiterführende Literatur
 
-- Die {% wiki(slug="list-of-prophets-and-religions") %}Liste der Propheten
-  und Religionen{% end %}, der Referenzkatalog, dessen fünfstufige Vergleichsskala und
+- Die {% <wiki slug="list-of-prophets-and-religions"> %}Liste der Propheten
+  und Religionen{% </wiki> %}, der Referenzkatalog, dessen fünfstufige Vergleichsskala und
   Kriterien dieser Artikel formalisiert — einschließlich der vollständigen
   Tabellen, die dieser Artikel bewusst nicht wiederholt.
-- Die Einträge {% wiki(slug="prophet") %}Prophet{% end %} und
-  {% wiki(slug="forerunners") %}Vorläufer{% end %}, für die Prophetologie
+- Die Einträge {% <wiki slug="prophet"> %}Prophet{% </wiki> %} und
+  {% <wiki slug="forerunners"> %}Vorläufer{% </wiki> %}, für die Prophetologie
   des Rahmens und die Rekonstruktion der benannten Vierzig.
-- Der Eintrag {% wiki(slug="apocalypse") %}Apokalypse{% end %}, für die
+- Der Eintrag {% <wiki slug="apocalypse"> %}Apokalypse{% </wiki> %}, für die
   Kategorie der falschen Propheten und die Schwelle von 1945 hinter Test 6.
-- Die Einträge {% wiki(slug="religion") %}Religion{% end %} und
-  {% wiki(slug="kabbalah") %}Kabbala{% end %}, für den *religare*-Rahmen und
+- Die Einträge {% <wiki slug="religion"> %}Religion{% </wiki> %} und
+  {% <wiki slug="kabbalah"> %}Kabbala{% </wiki> %}, für den *religare*-Rahmen und
   den Paradefall kustodialer Legitimität.
 - [*Die Religion der Religionen*](/articles/the-religion-of-religions/),
   für die Einordnung der eigenen Bewegung des Kanons durch dieselbe
@@ -1239,7 +1239,7 @@ eigenes gekennzeichnet.
   Mekka*](/articles/the-first-mosques-faced-petra-not-mecca/), für die
   vollständige Qibla-Akte hinter dem Musterfall des Wasserzeichen-Abschnitts,
   einer durch Messung wiedergewonnenen Gründungsschicht — und der Eintrag
-  {% wiki(slug="hanafiyya") %}Hanafiyya{% end %}, für den Namen, den die
+  {% <wiki slug="hanafiyya"> %}Hanafiyya{% </wiki> %}, für den Namen, den die
   Schicht sich selbst gab, und die restaurative Lesart der islamischen
   Ursprünge.
 - [*Außerirdische brachten mich auf ihren

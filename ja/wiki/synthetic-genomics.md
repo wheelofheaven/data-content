@@ -26,14 +26,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "ゲノム全体の設計と合成を扱う、生命工学の工学的下位分野"
-parent_field = "生命工学"
-sister_fields = "遺伝子工学、合成生物学、ゼノバイオロジー"
-distinguishing_feature = "サブシステムや単一遺伝子のスケールではなく、完全なゲノムのスケールで働く"
-foundational_milestones = "ファージφX174ゲノムの化学合成(スミス、ハチソン、ヴェンター、2003年)。*Mycoplasma genitalium* ゲノムの合成(ギブソンら、2008年)。JCVI-syn1.0――完全に合成されたゲノムを持つ最初の細胞(ギブソンら、2010年)。JCVI-syn3.0――473遺伝子の最初の最小合成細胞(ハチソンら、2016年)。JCVI-syn3A――安定化された最小細胞プラットフォーム(ペルティエら、2021年)。Sc2.0――合成 *Saccharomyces cerevisiae* ゲノム(国際コンソーシアム、2011年〜現在)"
-key_techniques = "合成オリゴヌクレオチドの階層的組み立て、ゲノム移植、DNA組み立ての宿主としての酵母、染色体全体の合成"
-current_status = "活発な科学分野。完全な細菌ゲノムは今や日常的に合成されている。真核生物ゲノムの作業は進行中。多細胞生物のゲノム合成はまだ達成されていない"
-framework_significance = "その作業スケール――設計された配列からの生物全体の構築――が、典拠資料に記述されたエロヒムの仕事のスケールに最も直接的に一致する下位分野"
+rows = [
+    ["type", "ゲノム全体の設計と合成を扱う、生命工学の工学的下位分野"],
+    ["parent_field", "生命工学"],
+    ["sister_fields", "遺伝子工学、合成生物学、ゼノバイオロジー"],
+    ["distinguishing_feature", "サブシステムや単一遺伝子のスケールではなく、完全なゲノムのスケールで働く"],
+    ["foundational_milestones", "ファージφX174ゲノムの化学合成(スミス、ハチソン、ヴェンター、2003年)。*Mycoplasma genitalium* ゲノムの合成(ギブソンら、2008年)。JCVI-syn1.0――完全に合成されたゲノムを持つ最初の細胞(ギブソンら、2010年)。JCVI-syn3.0――473遺伝子の最初の最小合成細胞(ハチソンら、2016年)。JCVI-syn3A――安定化された最小細胞プラットフォーム(ペルティエら、2021年)。Sc2.0――合成 *Saccharomyces cerevisiae* ゲノム(国際コンソーシアム、2011年〜現在)"],
+    ["key_techniques", "合成オリゴヌクレオチドの階層的組み立て、ゲノム移植、DNA組み立ての宿主としての酵母、染色体全体の合成"],
+    ["current_status", "活発な科学分野。完全な細菌ゲノムは今や日常的に合成されている。真核生物ゲノムの作業は進行中。多細胞生物のゲノム合成はまだ達成されていない"],
+    ["framework_significance", "その作業スケール――設計された配列からの生物全体の構築――が、典拠資料に記述されたエロヒムの仕事のスケールに最も直接的に一致する下位分野"],
+]
 +++
 
 **Synthetic genomics** is the branch of [life engineering](../life-engineering/) concerned with the design, chemical synthesis, and assembly of complete genomes or large portions of genomes — the construction of an organism's entire hereditary material from designed sequence rather than from the modification of existing biological templates. It is the most ambitious wing of contemporary life engineering and the one whose scale of operation most directly approaches the scale at which the Raëlian source material describes the work of the Elohim civilisation. Where [synthetic biology](../synthetic-biology/) more broadly operates at the level of sub-systems and components, and where [genetic engineering](../genetic-engineering/) operates at the level of modifications to existing genomes, synthetic genomics operates at the level of the genome itself.
@@ -247,7 +249,7 @@ The source material describes plant cells created from chemical products (TBWTT-
 
 Contemporary terrestrial synthetic genomics is the sub-discipline that operates at the same scale, at the lower bound. The JCVI minimal cells are whole organisms constructed from designed DNA; the Sc2.0 yeast is a whole eukaryotic organism whose genome has been systematically redesigned and synthesised; the broader synthetic-genomics programme is the discipline whose scale of operation most directly matches the scale at which the source material describes the Elohim's work.
 
-The framework reads this scale match as one of the structural features of the convergence between contemporary terrestrial capability and the source material's account. {% claim(type="inferred", id="woh-claim-0065") %}The convergence is not merely that humanity is doing some kind of biological engineering; the convergence is that humanity is doing biological engineering *at the scale* the source material attributes to the Elohim — beginning with single-cell organisms, with the trajectory pointing toward larger scales.{% end %}
+The framework reads this scale match as one of the structural features of the convergence between contemporary terrestrial capability and the source material's account. {% <claim type="inferred" id="woh-claim-0065"> %}The convergence is not merely that humanity is doing some kind of biological engineering; the convergence is that humanity is doing biological engineering *at the scale* the source material attributes to the Elohim — beginning with single-cell organisms, with the trajectory pointing toward larger scales.{% </claim> %}
 
 ### The constructive epistemology at organism scale
 

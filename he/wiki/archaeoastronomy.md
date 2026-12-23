@@ -31,14 +31,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "תחום מדעי בין־תחומי החוקר את הידע, הפרקטיקות והאמונות האסטרונומיים של תרבויות עתיקות וקדם־מודרניות; הדיסציפלינה האמפירית הרלוונטית ביותר למסגרת הכרונולוגית של הקורפוס"
-disciplinary_emergence = "סר נורמן לוקייר (*The Dawn of Astronomy*, 1894); אלכסנדר תום (שנות החמישים–השבעים); ג'רלד הוקינס (*Stonehenge Decoded*, 1965); התגבשות לדיסציפלינה נפרדת במהלך שנות השישים והשבעים"
-principal_methodological_framework = "Green vs. brown archaeoastronomy distinction (Ruggles); statistical-quantitative analysis (green) vs. intensive cultural-ethnographic engagement (brown)"
-principal_research_methods = "סקרי שדה עם מדידות תאודוליט של אזימוטים של כיוונים; שחזור אסטרונומי של שמי העבר; עבודה אתנוגרפית ואתנו־היסטורית; ניתוח סטטיסטי של אוכלוסיות כיוונים; סימולציה ממוחשבת של תנאים שמימיים עתיקים; ניתוח משולב ארכאולוגי־אסטרונומי"
-principal_documented_phenomena = "יישורים סולאריים (היפוכים, שוויונות, ימי אמצע הרבעון); יישורים ירחיים (מחזור עמידת הירח בן 18.6 שנים); יישורים כוכביים (הזריחה ההליאקלית של סיריוס, אוריון, כימה ואחרים); יישורים פלנטריים (בעיקר נוגה); תוכן נקיפתי (מידתו שנויה במחלוקת); תוכן לוחי־מתמטי; תוכן קוסמולוגי־דתי רחב"
-principal_corpus_engagement = "הארכאו־אסטרונומיה המקובלת כבסיס האמפירי למסגרת הכרונולוגית של הקורפוס; השערת הקידוד הפרצסיוני של *Hamlet's Mill* כמחויבות המתודולוגית הנושאת; מודעות לפרצסיה שקדמה להיפרכוס, שנלמדה דרך מגע עם היוצרים, כטענה הייחודית של הקורפוס"
-distinguished_from = "אסטרולוגיה (מסורת ההתאמה בין שמים לארץ); תולדות האסטרונומיה (חקר הידע האסטרונומי בעיקר דרך תיעוד כתוב); פסאודו־ארכאו־אסטרונומיה (המסורת החלופית שאת שיטתה מבקרת הארכאו־אסטרונומיה המקובלת)"
-status_in_framework = "הדיסציפלינה האמפירית הרלוונטית ביותר למסגרת הכרונולוגית של הקורפוס; מאמצת את השערת *Hamlet's Mill* כתשתית מוסקת; מבחינה בין ארכאו־אסטרונומיה קפדנית לבין המסורת החלופית הספקולטיבית תוך קריאה הוגנת של שתיהן"
+rows = [
+    ["type", "תחום מדעי בין־תחומי החוקר את הידע, הפרקטיקות והאמונות האסטרונומיים של תרבויות עתיקות וקדם־מודרניות; הדיסציפלינה האמפירית הרלוונטית ביותר למסגרת הכרונולוגית של הקורפוס"],
+    ["disciplinary_emergence", "סר נורמן לוקייר (*The Dawn of Astronomy*, 1894); אלכסנדר תום (שנות החמישים–השבעים); ג'רלד הוקינס (*Stonehenge Decoded*, 1965); התגבשות לדיסציפלינה נפרדת במהלך שנות השישים והשבעים"],
+    ["principal_methodological_framework", "Green vs. brown archaeoastronomy distinction (Ruggles); statistical-quantitative analysis (green) vs. intensive cultural-ethnographic engagement (brown)"],
+    ["principal_research_methods", "סקרי שדה עם מדידות תאודוליט של אזימוטים של כיוונים; שחזור אסטרונומי של שמי העבר; עבודה אתנוגרפית ואתנו־היסטורית; ניתוח סטטיסטי של אוכלוסיות כיוונים; סימולציה ממוחשבת של תנאים שמימיים עתיקים; ניתוח משולב ארכאולוגי־אסטרונומי"],
+    ["principal_documented_phenomena", "יישורים סולאריים (היפוכים, שוויונות, ימי אמצע הרבעון); יישורים ירחיים (מחזור עמידת הירח בן 18.6 שנים); יישורים כוכביים (הזריחה ההליאקלית של סיריוס, אוריון, כימה ואחרים); יישורים פלנטריים (בעיקר נוגה); תוכן נקיפתי (מידתו שנויה במחלוקת); תוכן לוחי־מתמטי; תוכן קוסמולוגי־דתי רחב"],
+    ["principal_corpus_engagement", "הארכאו־אסטרונומיה המקובלת כבסיס האמפירי למסגרת הכרונולוגית של הקורפוס; השערת הקידוד הפרצסיוני של *Hamlet's Mill* כמחויבות המתודולוגית הנושאת; מודעות לפרצסיה שקדמה להיפרכוס, שנלמדה דרך מגע עם היוצרים, כטענה הייחודית של הקורפוס"],
+    ["distinguished_from", "אסטרולוגיה (מסורת ההתאמה בין שמים לארץ); תולדות האסטרונומיה (חקר הידע האסטרונומי בעיקר דרך תיעוד כתוב); פסאודו־ארכאו־אסטרונומיה (המסורת החלופית שאת שיטתה מבקרת הארכאו־אסטרונומיה המקובלת)"],
+    ["status_in_framework", "הדיסציפלינה האמפירית הרלוונטית ביותר למסגרת הכרונולוגית של הקורפוס; מאמצת את השערת *Hamlet's Mill* כתשתית מוסקת; מבחינה בין ארכאו־אסטרונומיה קפדנית לבין המסורת החלופית הספקולטיבית תוך קריאה הוגנת של שתיהן"],
+]
 +++
 
 **Archaeoastronomy** is the interdisciplinary study of how ancient and
@@ -182,10 +184,10 @@ correctly dated. What the corpus adds is a reading of the *pattern*: the
 recurrence of the same astronomical content across cultures that had no ordinary
 contact, and above all the traces of precessional awareness that the
 [Hamlet's Mill](/wiki/hamlets-mill/) thesis (Giorgio de Santillana and Hertha von
-Dechend, 1969) finds encoded in the world's mythology. {% claim(type="inferred", id="woh-claim-0014") %}The corpus adopts that
+Dechend, 1969) finds encoded in the world's mythology. {% <claim type="inferred" id="woh-claim-0014"> %}The corpus adopts that
 precessional-encoding thesis as interpretive infrastructure — honestly, as an
 inferred reading rather than an established fact, with the mainstream verdict
-that it remains unproven kept in plain view.{% end %}
+that it remains unproven kept in plain view.{% </claim> %}
 
 Where the corpus parts from the mainstream is on a single empirical claim: that
 explicit awareness of precession existed well before Hipparchus. On the

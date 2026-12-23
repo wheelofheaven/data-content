@@ -28,15 +28,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Grundlegendes Konzept; die Definition von Religion im Rahmen als gepflegte Bindung zwischen der Menschheit und ihren Schöpfern, den Elohim"
-etymology = "Lateinisch *religio* („religiöse Verpflichtung, gewissenhafte Beachtung, Heiligkeit“), am plausibelsten von *religare* („binden, festbinden, verknüpfen“); Cicero bot in *De Natura Deorum* die konkurrierende Ableitung von *relegere* („wieder lesen, sorgfältig bedenken“) an. Der Rahmen arbeitet mit der Etymologie von *religare*"
-framework_definition = "Die gepflegte Bindung zwischen der Menschheit und den Elohim – der Zivilisation, die das irdische Leben durch gezielte wissenschaftliche Arbeit hervorgebracht hat –, über Generationen bewahrt durch Ritual, Unterweisung, Textüberlieferung und die Ausrichtung sakraler Architektur"
-distinguished_from = "Religionswissenschaftliche Definitionen (Tylor, Durkheim, Eliade, Geertz, Smart, Asad – kulturell-symbolisch-erfahrungsbezogene Rahmungen); die Kritik von Marx und Lenin an Religion als „Opium des Volkes“; die Rahmung des Neuen Atheismus als kognitiver Irrtum; die perennialistische Rahmung einer transzendenten Einheit; übernatürlich-theistische Rahmungen göttlicher Offenbarung"
-principal_source_articulation = "Vorilhon: „Religion, vom lateinischen religio, bedeutet ‚das, was verbindet‘ oder ‚das Band‘, das die Schöpfer mit ihrer Schöpfung vereint“ (*Let Us Welcome the Extra-Terrestrials*, 1979); Sendy: 'l'étymologie définit parfaitement l'objet initial des religions : maintenir le lien entre les cieux et la Terre' (*L'ère du Verseau*, 1970)"
-raelian_movement_self_positioning = "Eine „atheistische Religion“ – Religion im Sinne von *religare* (eine gepflegte Bindung zwischen Schöpfern und Geschaffenen), atheistisch in der Ablehnung übernatürlicher Göttlichkeit, da die Elohim biologische Wesen und keine Götter sind"
-cross_cultural_pattern = "Priesthood-architecture-ritual complexes operating as link-maintenance institutions across virtually every major civilization: Mesopotamian, Egyptian, Vedic / Hindu, Greek and Roman, Chinese, Mesoamerican, various indigenous traditions"
-status_in_framework = "Grundlegendes Konzept; die Definition dessen, was Religion ist, im Rahmen; Grundlage für die Behandlung von Offenbarung, Prophetie, heiligem Text, Ritual und sakraler Architektur im gesamten Korpus"
-principal_corpus_treatment = "*Let Us Welcome the Extra-Terrestrials* (Vorilhon, 1979) – die maßgebliche Formulierung in den Quellen; *L'ère du Verseau* (Sendy, 1970), besonders der Abschnitt *La Religion* – die vor-raëlianische Formulierung; *timeline.epub* – spätere Entfaltung im Korpus, mit Noahs vorsintflutlicher Gemeinschaft als erster religiöser Gemeinschaft"
+rows = [
+    ["type", "Grundlegendes Konzept; die Definition von Religion im Rahmen als gepflegte Bindung zwischen der Menschheit und ihren Schöpfern, den Elohim"],
+    ["etymology", "Lateinisch *religio* („religiöse Verpflichtung, gewissenhafte Beachtung, Heiligkeit“), am plausibelsten von *religare* („binden, festbinden, verknüpfen“); Cicero bot in *De Natura Deorum* die konkurrierende Ableitung von *relegere* („wieder lesen, sorgfältig bedenken“) an. Der Rahmen arbeitet mit der Etymologie von *religare*"],
+    ["framework_definition", "Die gepflegte Bindung zwischen der Menschheit und den Elohim – der Zivilisation, die das irdische Leben durch gezielte wissenschaftliche Arbeit hervorgebracht hat –, über Generationen bewahrt durch Ritual, Unterweisung, Textüberlieferung und die Ausrichtung sakraler Architektur"],
+    ["distinguished_from", "Religionswissenschaftliche Definitionen (Tylor, Durkheim, Eliade, Geertz, Smart, Asad – kulturell-symbolisch-erfahrungsbezogene Rahmungen); die Kritik von Marx und Lenin an Religion als „Opium des Volkes“; die Rahmung des Neuen Atheismus als kognitiver Irrtum; die perennialistische Rahmung einer transzendenten Einheit; übernatürlich-theistische Rahmungen göttlicher Offenbarung"],
+    ["principal_source_articulation", "Vorilhon: „Religion, vom lateinischen religio, bedeutet ‚das, was verbindet‘ oder ‚das Band‘, das die Schöpfer mit ihrer Schöpfung vereint“ (*Let Us Welcome the Extra-Terrestrials*, 1979); Sendy: 'l'étymologie définit parfaitement l'objet initial des religions : maintenir le lien entre les cieux et la Terre' (*L'ère du Verseau*, 1970)"],
+    ["raelian_movement_self_positioning", "Eine „atheistische Religion“ – Religion im Sinne von *religare* (eine gepflegte Bindung zwischen Schöpfern und Geschaffenen), atheistisch in der Ablehnung übernatürlicher Göttlichkeit, da die Elohim biologische Wesen und keine Götter sind"],
+    ["cross_cultural_pattern", "Priesthood-architecture-ritual complexes operating as link-maintenance institutions across virtually every major civilization: Mesopotamian, Egyptian, Vedic / Hindu, Greek and Roman, Chinese, Mesoamerican, various indigenous traditions"],
+    ["status_in_framework", "Grundlegendes Konzept; die Definition dessen, was Religion ist, im Rahmen; Grundlage für die Behandlung von Offenbarung, Prophetie, heiligem Text, Ritual und sakraler Architektur im gesamten Korpus"],
+    ["principal_corpus_treatment", "*Let Us Welcome the Extra-Terrestrials* (Vorilhon, 1979) – die maßgebliche Formulierung in den Quellen; *L'ère du Verseau* (Sendy, 1970), besonders der Abschnitt *La Religion* – die vor-raëlianische Formulierung; *timeline.epub* – spätere Entfaltung im Korpus, mit Noahs vorsintflutlicher Gemeinschaft als erster religiöser Gemeinschaft"],
+]
 +++
 
 **Religion** (Latin *religio*, most plausibly from *religare*, "to bind, to tie,
@@ -129,11 +131,11 @@ the traditions are *about*. The academic definitions describe how religion
 operates; the framework's claim concerns what, on its reading, religion originally
 cultivated a link to.
 
-**Religion as an "atheist religion."** {% claim(type="direct", id="woh-claim-0027") %}The clearest modern statement of the
+**Religion as an "atheist religion."** {% <claim type="direct" id="woh-claim-0027"> %}The clearest modern statement of the
 framework's position is the [Raëlian](../raelism/) self-description as an "atheist
 religion" — religion in the *religare* sense of a cultivated bond between creators
 and created, atheist in the sense of denying any supernatural divinity, since the
-Elohim are biological beings rather than gods{% end %}:
+Elohim are biological beings rather than gods{% </claim> %}:
 
 > *"the Raelian Movement is a religion; it ties the creators of Humanity with
 > their creation, even if it is in fact an atheist religion, in the sense that it

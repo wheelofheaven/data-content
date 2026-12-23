@@ -25,22 +25,24 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Socio-economic concept; principal New Commandments program-component articulating post-scarcity post-money society through advanced automation"
-principal_source = "*Extra-Terrestrials Took Me to Their Planet*(보릴롱, 1975), 'Welcoming the Extra-Terrestrials' 자료의 'Society and Government' 소절. 통합본 *Message from the Designers*(2005)의 'Paradise on Earth' 절. 물병자리 시대 연대기 장과 황금시대 자료에서의 추가 코퍼스 논의"
-core_corpus_articulation = "엘로힘의 본국 행성을 본뜬, 결핍 이후의 완전 자동화·화폐 이후 사회. 고도의 자동화와 AI 시스템이 인간의 단순 노동을 대신하고, 인간은 자기실현, 창조, 지적 탐구로 해방됩니다"
-principal_mechanism = "Advanced automation (biological robots, AI systems, robotic infrastructure) performing all menial labor; abundance-distribution replacing scarcity-allocation; post-money society eliminating monetary exchange"
-post_capitalism_post_communism_framing = "제3의 길로서의 파라디즘; 자본주의는 거부됨(돈에 예속시키고 소수에게만 이롭다); 공산주의는 거부됨(평등을 자유보다 위에 둔다); 파라디즘은 물질적 결핍을 없애면서 자유와 차이를 보존함"
-transitional_vs_realized = "과도기 파라디즘은 서로 다른 기여에 서로 다른 보상을 유지함; 완전히 실현된 파라디즘(완전 자동화된 미래)은 돈을 완전히 없앰"
-new_commandments_integration = "천재정치, 휴머니타리아니즘, 사이버파라디즘, 세계 정부, 비무장화, 종교로서의 과학, 텔레파시 계발, 형이상학적 해명과 통합된 물병자리 시대 프로그램의 주요 구성 요소"
-organizational_engagement = "파라디즘 운동(paradism.org) — 이 교리를 홍보하는 파생 옹호 단체로, 세계 천재정치 운동과 구별되며 그와 나란히 활동합니다"
-contemporary_parallels = "탈결핍 경제학(프레이즈, 라이시); 완전 자동화된 화려한 공산주의(바스타니); 보편적 기본소득; 트랜스휴머니즘(보스트롬, 커즈와일); 기술적 특이점 담론; 유토피아 사회주의 전통(모리스, 벨러미); *스타트렉* 연방의 돈 없는 사회"
-status_in_framework = "물병자리 시대 프로그램의 주요 구성 요소. 황금시대가 지닌 결핍 이후 내용의 실무적 형태이자 20세기 경제 체제에 대한 제3의 대안"
+rows = [
+    ["type", "Socio-economic concept; principal New Commandments program-component articulating post-scarcity post-money society through advanced automation"],
+    ["principal_source", "*Extra-Terrestrials Took Me to Their Planet*(보릴롱, 1975), 'Welcoming the Extra-Terrestrials' 자료의 'Society and Government' 소절. 통합본 *Message from the Designers*(2005)의 'Paradise on Earth' 절. 물병자리 시대 연대기 장과 황금시대 자료에서의 추가 코퍼스 논의"],
+    ["core_corpus_articulation", "엘로힘의 본국 행성을 본뜬, 결핍 이후의 완전 자동화·화폐 이후 사회. 고도의 자동화와 AI 시스템이 인간의 단순 노동을 대신하고, 인간은 자기실현, 창조, 지적 탐구로 해방됩니다"],
+    ["principal_mechanism", "Advanced automation (biological robots, AI systems, robotic infrastructure) performing all menial labor; abundance-distribution replacing scarcity-allocation; post-money society eliminating monetary exchange"],
+    ["post_capitalism_post_communism_framing", "제3의 길로서의 파라디즘; 자본주의는 거부됨(돈에 예속시키고 소수에게만 이롭다); 공산주의는 거부됨(평등을 자유보다 위에 둔다); 파라디즘은 물질적 결핍을 없애면서 자유와 차이를 보존함"],
+    ["transitional_vs_realized", "과도기 파라디즘은 서로 다른 기여에 서로 다른 보상을 유지함; 완전히 실현된 파라디즘(완전 자동화된 미래)은 돈을 완전히 없앰"],
+    ["new_commandments_integration", "천재정치, 휴머니타리아니즘, 사이버파라디즘, 세계 정부, 비무장화, 종교로서의 과학, 텔레파시 계발, 형이상학적 해명과 통합된 물병자리 시대 프로그램의 주요 구성 요소"],
+    ["organizational_engagement", "파라디즘 운동(paradism.org) — 이 교리를 홍보하는 파생 옹호 단체로, 세계 천재정치 운동과 구별되며 그와 나란히 활동합니다"],
+    ["contemporary_parallels", "탈결핍 경제학(프레이즈, 라이시); 완전 자동화된 화려한 공산주의(바스타니); 보편적 기본소득; 트랜스휴머니즘(보스트롬, 커즈와일); 기술적 특이점 담론; 유토피아 사회주의 전통(모리스, 벨러미); *스타트렉* 연방의 돈 없는 사회"],
+    ["status_in_framework", "물병자리 시대 프로그램의 주요 구성 요소. 황금시대가 지닌 결핍 이후 내용의 실무적 형태이자 20세기 경제 체제에 대한 제3의 대안"],
+]
 +++
 
-{% claim(type="framework", id="woh-claim-0033") %}**Paradism** is the Raëlian doctrine of a post-scarcity, fully automated, moneyless
+{% <claim type="framework" id="woh-claim-0033"> %}**Paradism** is the Raëlian doctrine of a post-scarcity, fully automated, moneyless
 society — a civilisation in which machines perform all necessary work, material
 scarcity is abolished, and people are freed from wage-labour to think, create, and
-fulfil themselves.{% end %} In the Wheel of Heaven framework it is read as the socio-economic
+fulfil themselves.{% </claim> %} In the Wheel of Heaven framework it is read as the socio-economic
 shape of the [Golden Age](../golden-age/): the form Aquarian-age society takes once
 automation is carried through to its conclusion, modelled on the world of the
 [Elohim](../elohim/), whose home planet the canon describes as already organised

@@ -25,17 +25,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "洪水后的叙事事件；人类与流亡创造者共同进行的太空计划，被解读为寻求和解的尝试，以及终结这一计划的故乡世界议会干预"
-chronology = "双子座时代晚期（按文集纪年约公元前 6,690 年起）；在大洪水与挪亚之约之后；在所多玛与蛾摩拉打击之前那段漫长的金牛座时代沉寂之前"
-location = "示拿地（圣经）——古代苏美尔，位于底格里斯河与幼发拉底河下游的冲积平原；主要地点对应美索不达米亚南部的巴比伦—巴别一带"
-participants = "洪水后的伊甸血统人类（源材料中的「以色列人」，即通过耶洛因之子与人的女子结合而成为犹太民族的群体）；流亡的路西法创造者派系；故乡世界的永恒者议会（干预方）"
-purpose_of_the_tower = "一份和平献礼：联盟试图在议会面前为人类这一造物陈情，派遣一支人类代表团前往故乡世界，以表明人类聪慧、和平且心怀感激——并赢得赦免"
-technological_character = "一艘具备星际航行能力的航天器（源材料中的「巨大火箭」）；按文集的解读，这是继更早的行星际航天器之后的第二代飞行器，而塔本身要么就是该飞行器，要么是其发射设施"
-council_intervention = "（1）将科学精英分散到洪水后的各大陆；（2）销毁研究材料与仪器；（3）把单一语言分裂为彼此无法理解的多种语言；（4）终止太空计划"
-consequence = "流亡的路西法派系从和平异见转向公开反叛；在所多玛的反叛之前，金牛座时代的大部分时间里是一段漫长的沉寂"
-distinguished_from = "大洪水（较早的双子座时代打击）；所多玛与蛾摩拉打击（较晚的金牛座时代打击——针对反叛的军事打击，而非针对和解的驱散）；更广的神战（巴别是其中一个阶段）；以及将巴别视为反抗的传统解读（本框架将其解读为和平献礼）"
-status_in_source_material = "记载充分；《揭示真相之书》「巴别塔」一节中的耶和华段落直接陈述了本框架的核心内容"
-principal_text = "《揭示真相之书》（1974），「巴别塔」一节（主要的耶和华段落）；在文集的双子座时代材料中展开，包括希伯来语释经、恩美卡平行文本及更广的叙事弧背景"
+rows = [
+    ["type", "洪水后的叙事事件；人类与流亡创造者共同进行的太空计划，被解读为寻求和解的尝试，以及终结这一计划的故乡世界议会干预"],
+    ["chronology", "双子座时代晚期（按文集纪年约公元前 6,690 年起）；在大洪水与挪亚之约之后；在所多玛与蛾摩拉打击之前那段漫长的金牛座时代沉寂之前"],
+    ["location", "示拿地（圣经）——古代苏美尔，位于底格里斯河与幼发拉底河下游的冲积平原；主要地点对应美索不达米亚南部的巴比伦—巴别一带"],
+    ["participants", "洪水后的伊甸血统人类（源材料中的「以色列人」，即通过耶洛因之子与人的女子结合而成为犹太民族的群体）；流亡的路西法创造者派系；故乡世界的永恒者议会（干预方）"],
+    ["purpose_of_the_tower", "一份和平献礼：联盟试图在议会面前为人类这一造物陈情，派遣一支人类代表团前往故乡世界，以表明人类聪慧、和平且心怀感激——并赢得赦免"],
+    ["technological_character", "一艘具备星际航行能力的航天器（源材料中的「巨大火箭」）；按文集的解读，这是继更早的行星际航天器之后的第二代飞行器，而塔本身要么就是该飞行器，要么是其发射设施"],
+    ["council_intervention", "（1）将科学精英分散到洪水后的各大陆；（2）销毁研究材料与仪器；（3）把单一语言分裂为彼此无法理解的多种语言；（4）终止太空计划"],
+    ["consequence", "流亡的路西法派系从和平异见转向公开反叛；在所多玛的反叛之前，金牛座时代的大部分时间里是一段漫长的沉寂"],
+    ["distinguished_from", "大洪水（较早的双子座时代打击）；所多玛与蛾摩拉打击（较晚的金牛座时代打击——针对反叛的军事打击，而非针对和解的驱散）；更广的神战（巴别是其中一个阶段）；以及将巴别视为反抗的传统解读（本框架将其解读为和平献礼）"],
+    ["status_in_source_material", "记载充分；《揭示真相之书》「巴别塔」一节中的耶和华段落直接陈述了本框架的核心内容"],
+    ["principal_text", "《揭示真相之书》（1974），「巴别塔」一节（主要的耶和华段落）；在文集的双子座时代材料中展开，包括希伯来语释经、恩美卡平行文本及更广的叙事弧背景"],
+]
 +++
 
 **Babel** (Hebrew: בָּבֶל, *Bavel*) is the Tower of Babel episode of
@@ -82,9 +84,9 @@ component of the event. The corpus uses **Babel** for the whole episode and
 
 ## The Genesis 11 narrative
 
-{% library(book="genesis-woh", chapter=11, verse=1) %}
+{% <library book="genesis-woh" chapter={11} verse={1}> %}
 The whole land was of one lip and one set of words.
-{% end %}
+{% </library> %}
 
 The account is compact — nine verses closing the primeval history before the
 story narrows to Abraham. Its beats:
@@ -140,10 +142,10 @@ in his commentary, says that population became the Jewish people (LWTE-1:17–18
 
 **A peace offering, not defiance.** This is the framework's sharpest departure
 from the received reading. In Christian and Jewish tradition the Tower is
-hubris — humanity storming heaven, justly punished. {% claim(type="framework", id="woh-claim-0017") %}The canon reverses the
+hubris — humanity storming heaven, justly punished. {% <claim type="framework" id="woh-claim-0017"> %}The canon reverses the
 motive: the exiled creators wanted their people to fly to the home world "to
 obtain their pardon," to argue in person that the human creation was intelligent,
-peaceful and grateful and deserved to be allowed to live.{% end %} The rocket was a
+peaceful and grateful and deserved to be allowed to live.{% </claim> %} The rocket was a
 diplomatic mission, an attempt at reconciliation with the very Council that had
 ordered the Flood.
 

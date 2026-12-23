@@ -25,22 +25,24 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "倫理的・実践的な枠組み。無限・フラクタル宇宙論・生きている地球という宇宙論の実践面での対応物"
-basic_premise = "あらゆる状況において、物事は四つのレベル ― 無限、エロヒム、人間社会、個人の自己 ― に照らして量られなければならない。四つはともに保たれ、愛がその不変の要素となる"
-the_four_levels = "レベル1:無限(宇宙的な視点)。レベル2:エロヒム(創造者たち)。レベル3:人間社会(集団)。レベル4:個人の自己(個人的な意味)"
-operational_character = "階層的ではなく多視点的 ― 四つのレベルすべてが同時に保たれ、愛が統合する不変の要素となる"
-hierarchical_asymmetry = "各レベルは同じ重みではない:「最も重要なレベルは無限に関わるものである。なぜなら、万物はこのレベルとの関係において判断されなければならないからである。」無限は他の三つを覆すのではなく、方向づける"
-tension_resolution_function = "各レベルは、他のレベルが招きやすい失敗を抑える:レベル1は肥大した自尊心を、レベル2はニヒリズムを、レベル3は独我論を、レベル4は集団による専制を抑える"
-position_in_framework = "宇宙論の一群(無限、フラクタル宇宙論、質量効果、生きている地球)の倫理的・実践的な側面 ― その宇宙論を生きるための指針へと変える規則"
-distinguished_from = "階層的な価値の梯子(上位の価値が下位の価値を覆す)。ヒンドゥー教のプルシャールタ(四つの評価の角度ではなく、人生の四つの目的)。ストア派の関心の同心円(多層的な判断ではなく、範囲の拡大)。効果的利他主義の計算。ラヴクラフト的コズミシズム(宇宙的な尺度を絶望として読む)"
-status_in_source_material = "*Extra-Terrestrials Took Me to Their Planet*(1975年)の「The Keys」にある「Humanity」の節でヤハウェによって直接述べられ、*Message from the Designers* のFAQでレベルごとに改めて述べられている"
-principal_text = "*Extra-Terrestrials Took Me to Their Planet*(1975年)、「The Keys」の章、「Humanity」の節。*Message from the Designers* の「What is the Purpose of Life?」の一節"
+rows = [
+    ["type", "倫理的・実践的な枠組み。無限・フラクタル宇宙論・生きている地球という宇宙論の実践面での対応物"],
+    ["basic_premise", "あらゆる状況において、物事は四つのレベル ― 無限、エロヒム、人間社会、個人の自己 ― に照らして量られなければならない。四つはともに保たれ、愛がその不変の要素となる"],
+    ["the_four_levels", "レベル1:無限(宇宙的な視点)。レベル2:エロヒム(創造者たち)。レベル3:人間社会(集団)。レベル4:個人の自己(個人的な意味)"],
+    ["operational_character", "階層的ではなく多視点的 ― 四つのレベルすべてが同時に保たれ、愛が統合する不変の要素となる"],
+    ["hierarchical_asymmetry", "各レベルは同じ重みではない:「最も重要なレベルは無限に関わるものである。なぜなら、万物はこのレベルとの関係において判断されなければならないからである。」無限は他の三つを覆すのではなく、方向づける"],
+    ["tension_resolution_function", "各レベルは、他のレベルが招きやすい失敗を抑える:レベル1は肥大した自尊心を、レベル2はニヒリズムを、レベル3は独我論を、レベル4は集団による専制を抑える"],
+    ["position_in_framework", "宇宙論の一群(無限、フラクタル宇宙論、質量効果、生きている地球)の倫理的・実践的な側面 ― その宇宙論を生きるための指針へと変える規則"],
+    ["distinguished_from", "階層的な価値の梯子(上位の価値が下位の価値を覆す)。ヒンドゥー教のプルシャールタ(四つの評価の角度ではなく、人生の四つの目的)。ストア派の関心の同心円(多層的な判断ではなく、範囲の拡大)。効果的利他主義の計算。ラヴクラフト的コズミシズム(宇宙的な尺度を絶望として読む)"],
+    ["status_in_source_material", "*Extra-Terrestrials Took Me to Their Planet*(1975年)の「The Keys」にある「Humanity」の節でヤハウェによって直接述べられ、*Message from the Designers* のFAQでレベルごとに改めて述べられている"],
+    ["principal_text", "*Extra-Terrestrials Took Me to Their Planet*(1975年)、「The Keys」の章、「Humanity」の節。*Message from the Designers* の「What is the Purpose of Life?」の一節"],
+]
 +++
 
-{% claim(type="framework", id="woh-claim-0041") %}**Four Levels** is the name the Wheel of Heaven corpus gives to a rule stated by
+{% <claim type="framework" id="woh-claim-0041"> %}**Four Levels** is the name the Wheel of Heaven corpus gives to a rule stated by
 [Yahweh](../yahweh/) in the Raëlian source texts: that any situation should be
 weighed against four frames of reference at once — infinity, the
-[Elohim](../elohim/) who created us, human society, and the individual self.{% end %} The
+[Elohim](../elohim/) who created us, human society, and the individual self.{% </claim> %} The
 rule first appears in the "Humanity" section of "The Keys," in
 *Extra-Terrestrials Took Me to Their Planet* (1975):
 

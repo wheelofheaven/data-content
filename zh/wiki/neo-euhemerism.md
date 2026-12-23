@@ -29,15 +29,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "将神话中的诸神与神圣存在解读为对真实历史人物之混淆的文化记忆的诠释方法——在其现代形式中，是被误认为神的先进文明"
-classical_origin = "神话即历史论（Euhemerism），由墨西拿的埃乌赫梅罗斯（约公元前 340–260 年）在 *Hiera Anagraphē*（《圣铭》）中提出；将希腊诸神解读为被后世传统抬升至神圣地位的历史上的君王与恩人"
-neo_euhemeristic_extension = "认为诸神背后的历史人物并非人类君王，而是一个技术先进的文明，其能力——飞行、医术、冶金、武器——在前科学时代的观察者看来是超自然的"
-framework_relationship = "Wheel of Heaven 框架以新埃乌赫梅罗斯主义的方式解读神话，但以岁差天文学（双重署名原则、十二时代架构）、持续联盟框架（耶洛因是持续存在的实在，而不仅是记忆）以及沃里隆与桑迪的具体源文本扩展了这一方法"
-principal_contemporary_articulators = "让·桑迪（1963–1972）；埃里希·冯·丹尼肯（*Chariots of the Gods?*，1968）；撒迦利亚·西琴（*The 12th Planet*，1976）；克洛德·沃里隆（雷尔）（1974 年起）；毛罗·比利诺；保罗·安东尼·沃利斯（*Escaping from Eden*，2020）；罗贝尔·夏鲁"
-distinguished_from = "古典神话即历史论（诸神是被神化的人）；远古外星人假说（是内容主张，而非解读方法）；主流比较宗教学（神话是文化—象征现象）；超自然有神论的解读（诸神是真实的超自然存在）"
-mainstream_scholarly_status = "这一术语本身在学术界很少使用；学术界将这一现代立场视为「远古外星人」或「古代接触」假说加以讨论，并斥之为伪科学。古典神话即历史论则是宗教史中研究充分的范畴"
-status_in_framework = "基础性方法；将本框架置于以神话为历史的更长解读史之中、并支撑其跨传统比较的诠释范畴"
-principal_corpus_treatment = "让·桑迪的著作（1963–1972）通篇以新埃乌赫梅罗斯主义的方式解读希伯来圣经；沃里隆的接触记述提供了本框架的主要源文本；文集将两者与岁差天文学及持续联盟框架相整合"
+rows = [
+    ["type", "将神话中的诸神与神圣存在解读为对真实历史人物之混淆的文化记忆的诠释方法——在其现代形式中，是被误认为神的先进文明"],
+    ["classical_origin", "神话即历史论（Euhemerism），由墨西拿的埃乌赫梅罗斯（约公元前 340–260 年）在 *Hiera Anagraphē*（《圣铭》）中提出；将希腊诸神解读为被后世传统抬升至神圣地位的历史上的君王与恩人"],
+    ["neo_euhemeristic_extension", "认为诸神背后的历史人物并非人类君王，而是一个技术先进的文明，其能力——飞行、医术、冶金、武器——在前科学时代的观察者看来是超自然的"],
+    ["framework_relationship", "Wheel of Heaven 框架以新埃乌赫梅罗斯主义的方式解读神话，但以岁差天文学（双重署名原则、十二时代架构）、持续联盟框架（耶洛因是持续存在的实在，而不仅是记忆）以及沃里隆与桑迪的具体源文本扩展了这一方法"],
+    ["principal_contemporary_articulators", "让·桑迪（1963–1972）；埃里希·冯·丹尼肯（*Chariots of the Gods?*，1968）；撒迦利亚·西琴（*The 12th Planet*，1976）；克洛德·沃里隆（雷尔）（1974 年起）；毛罗·比利诺；保罗·安东尼·沃利斯（*Escaping from Eden*，2020）；罗贝尔·夏鲁"],
+    ["distinguished_from", "古典神话即历史论（诸神是被神化的人）；远古外星人假说（是内容主张，而非解读方法）；主流比较宗教学（神话是文化—象征现象）；超自然有神论的解读（诸神是真实的超自然存在）"],
+    ["mainstream_scholarly_status", "这一术语本身在学术界很少使用；学术界将这一现代立场视为「远古外星人」或「古代接触」假说加以讨论，并斥之为伪科学。古典神话即历史论则是宗教史中研究充分的范畴"],
+    ["status_in_framework", "基础性方法；将本框架置于以神话为历史的更长解读史之中、并支撑其跨传统比较的诠释范畴"],
+    ["principal_corpus_treatment", "让·桑迪的著作（1963–1972）通篇以新埃乌赫梅罗斯主义的方式解读希伯来圣经；沃里隆的接触记述提供了本框架的主要源文本；文集将两者与岁差天文学及持续联盟框架相整合"],
+]
 +++
 
 **Neo-Euhemerism** is the interpretive method that reads the gods and divine
@@ -49,9 +51,9 @@ updates **Euhemerism**, the ancient Greek approach named for
 kings elevated to divine status after their deaths. The classical method treated
 the historical figures behind the gods as exceptional humans; the neo-
 extension replaces "exceptional humans" with "advanced visitors" and keeps
-everything else. {% claim(type="framework", id="woh-claim-0064") %}In the [Wheel of Heaven](../wheel-of-heaven/) framework it is
+everything else. {% <claim type="framework" id="woh-claim-0064"> %}In the [Wheel of Heaven](../wheel-of-heaven/) framework it is
 the working method behind reading the [Elohim](../elohim/) as the historical
-civilization that the world's scriptures remember as gods.{% end %}
+civilization that the world's scriptures remember as gods.{% </claim> %}
 
 ## Euhemerus and the classical method
 
@@ -107,10 +109,10 @@ describe.
 
 The reading became a recognisable position in the mid-twentieth century, though
 its practitioners rarely used the word "euhemerism." **让·桑迪** read the
-Hebrew Bible this way from 1963 onward; {% wiki(slug="erich-von-daniken") %}**Erich von Däniken**{% end %}'s *Chariots of the
-Gods?* (1968) carried a similar thesis to a mass audience; {% wiki(slug="zecharia-sitchin") %}**Zecharia Sitchin**{% end %}'s
+Hebrew Bible this way from 1963 onward; {% <wiki slug="erich-von-daniken"> %}**Erich von Däniken**{% </wiki> %}'s *Chariots of the
+Gods?* (1968) carried a similar thesis to a mass audience; {% <wiki slug="zecharia-sitchin"> %}**Zecharia Sitchin**{% </wiki> %}'s
 *The 12th Planet* (1976) and the *Earth Chronicles* built the most detailed
-single system, identifying the Sumerian {% wiki(slug="anunnaki") %}Anunnaki{% end %} with visitors from a putative
+single system, identifying the Sumerian {% <wiki slug="anunnaki"> %}Anunnaki{% </wiki> %} with visitors from a putative
 planet Nibiru; **Robert Charroux** developed a French popular version; and
 **Mauro Biglino** and **Paul Anthony Wallis** carried the reading into close work
 on the biblical text. Most of this literature is filed by scholarship under the

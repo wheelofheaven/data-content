@@ -23,18 +23,20 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "United States government declassification and public-release program for unresolved records on unidentified anomalous phenomena (UAP)"
-official_name = "Presidential Unsealing and Reporting System for UAP Encounters (PURSUE)"
-ordered_by = "Presidential directive of February 19, 2026 (no numbered executive order has been published)"
-statutory_context = "50 U.S.C. § 3373b — the authorized-disclosure channel and anti-reprisal protections enacted in the FY2023 National Defense Authorization Act (December 2022)"
-administering_body = "U.S. Department of War, with support from the Office of the Director of National Intelligence (ODNI)"
-launched = "First tranche published May 8, 2026 at war.gov/UFO; legal analysis dates the task force's stand-up to May 1, 2026"
-releases_to_date = "Nine (May 8, May 22, June 12, July 10, August 7, September 18, October 23, November 20, December 11, 2026); further releases announced as in work"
-database = "Searchable portal database of 602 files across the nine releases (as captured December 12, 2026), filterable by agency, release, incident date, location, and file type"
-contributing_agencies = "Department of War, NASA, CIA, FBI, Department of Energy, Department of State, Executive Office of the President, and — from the sixth release — a local law-enforcement agency in Colorado, and — from the ninth — the Federal Aviation Administration and the National Archives and Records Administration; ODNI in a coordinating role"
-corpus_position = "Registered as context for reading the canon (Age of Aquarius §IX), not as a sign of the return; registered without enlistment — no released file counts for the framework, no debunking counts against it"
-distinguished_from = "AARO (the Pentagon's standing analysis office, which adjudicates cases; PURSUE releases records), FOIA-era piecemeal declassification, and the congressional-hearing track of 2023–2024"
-status_in_framework = "Documented government program, carried at documentary strength; explicitly not the official, verified disclosure event the framework's reception posture names as its single exception"
+rows = [
+    ["type", "United States government declassification and public-release program for unresolved records on unidentified anomalous phenomena (UAP)"],
+    ["official_name", "Presidential Unsealing and Reporting System for UAP Encounters (PURSUE)"],
+    ["ordered_by", "Presidential directive of February 19, 2026 (no numbered executive order has been published)"],
+    ["statutory_context", "50 U.S.C. § 3373b — the authorized-disclosure channel and anti-reprisal protections enacted in the FY2023 National Defense Authorization Act (December 2022)"],
+    ["administering_body", "U.S. Department of War, with support from the Office of the Director of National Intelligence (ODNI)"],
+    ["launched", "First tranche published May 8, 2026 at war.gov/UFO; legal analysis dates the task force's stand-up to May 1, 2026"],
+    ["releases_to_date", "Nine (May 8, May 22, June 12, July 10, August 7, September 18, October 23, November 20, December 11, 2026); further releases announced as in work"],
+    ["database", "Searchable portal database of 602 files across the nine releases (as captured December 12, 2026), filterable by agency, release, incident date, location, and file type"],
+    ["contributing_agencies", "Department of War, NASA, CIA, FBI, Department of Energy, Department of State, Executive Office of the President, and — from the sixth release — a local law-enforcement agency in Colorado, and — from the ninth — the Federal Aviation Administration and the National Archives and Records Administration; ODNI in a coordinating role"],
+    ["corpus_position", "Registered as context for reading the canon (Age of Aquarius §IX), not as a sign of the return; registered without enlistment — no released file counts for the framework, no debunking counts against it"],
+    ["distinguished_from", "AARO (the Pentagon's standing analysis office, which adjudicates cases; PURSUE releases records), FOIA-era piecemeal declassification, and the congressional-hearing track of 2023–2024"],
+    ["status_in_framework", "Documented government program, carried at documentary strength; explicitly not the official, verified disclosure event the framework's reception posture names as its single exception"],
+]
 +++
 
 **PURSUE** — the **Presidential Unsealing and Reporting System for UAP
@@ -62,9 +64,9 @@ government could not identify, and it publishes its negatives too.
 The Wheel of Heaven framework tracks PURSUE closely — the corpus files a
 [dispatch](/news/pursue-release-06-warp-drives-and-the-tremonton-film/) on
 each release — but under a deliberate discipline: registration without
-enlistment. {% claim(type="inferred", id="woh-claim-0057") %}No file PURSUE releases is evidence for the framework, and no case
+enlistment. {% <claim type="inferred" id="woh-claim-0057"> %}No file PURSUE releases is evidence for the framework, and no case
 it debunks is evidence against it. The framework's account of contact rests on
-the canon's own [reports](../rael/), not on any craft in any sky.{% end %}
+the canon's own [reports](../rael/), not on any craft in any sky.{% </claim> %}
 
 ## The name and the mandate
 

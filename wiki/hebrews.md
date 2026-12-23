@@ -39,17 +39,19 @@ references = [
 ]
 
 [extra.infobox]
-type = "Biblical name for Abraham and his descendants; in the canon, the people of Israel"
-hebrew = "<span class=\"hebrew\">עִבְרִי</span> *ʿIvri* (singular); <span class=\"hebrew\">עִבְרִים</span> *ʿIvrim* (plural)"
-first_attested = "Genesis 14:13, 'Abram the Hebrew'"
-etymologies = "From the eponym Eber (Genesis 10:21; 11:14–17); from *ʿeber*, 'beyond, across' (Joshua 24:2–3; Septuagint *peratēs*); in connection with the *ḫabiru / ʿapiru* of second-millennium texts. None is settled"
-usage = "Mostly by foreigners about Israelites, or by Israelites speaking to foreigners (Genesis 39–43; Exodus 1–3; 1 Samuel 4, 13–14; Jonah 1:9)"
-mainstream_origin = "Israel emerges from an Iron Age I highland population; first named outside the Bible on the Merneptah stele (late 13th century BCE)"
-jewish_self_understanding = "Election by covenant, love and oath (Exodus 19:5–6; Deuteronomy 7:6–8)"
-framework_reading = "The canon's people of Israel: made by the creator team of that land, judged the most successful at a competition, and descended from the unions of Genesis 6, a link the canon offers tentatively"
+rows = [
+    ["type", "Biblical name for Abraham and his descendants; in the canon, the people of Israel"],
+    ["hebrew", "<span class=\"hebrew\">עִבְרִי</span> *ʿIvri* (singular); <span class=\"hebrew\">עִבְרִים</span> *ʿIvrim* (plural)"],
+    ["first_attested", "Genesis 14:13, 'Abram the Hebrew'"],
+    ["etymologies", "From the eponym Eber (Genesis 10:21; 11:14–17); from *ʿeber*, 'beyond, across' (Joshua 24:2–3; Septuagint *peratēs*); in connection with the *ḫabiru / ʿapiru* of second-millennium texts. None is settled"],
+    ["usage", "Mostly by foreigners about Israelites, or by Israelites speaking to foreigners (Genesis 39–43; Exodus 1–3; 1 Samuel 4, 13–14; Jonah 1:9)"],
+    ["mainstream_origin", "Israel emerges from an Iron Age I highland population; first named outside the Bible on the Merneptah stele (late 13th century BCE)"],
+    ["jewish_self_understanding", "Election by covenant, love and oath (Exodus 19:5–6; Deuteronomy 7:6–8)"],
+    ["framework_reading", "The canon's people of Israel: made by the creator team of that land, judged the most successful at a competition, and descended from the unions of Genesis 6, a link the canon offers tentatively"],
+]
 +++
 
-The **Hebrews** (Hebrew <span class="hebrew">עִבְרִים</span>, *ʿIvrim*; singular *ʿIvri*) are, in the Hebrew Bible, [Abraham](../abraham/) and the people descended from him, a name used mostly by foreigners or in speaking to them; the people call themselves Israel. {% claim(type="framework", id="woh-claim-0076") %}The Raëlian canon calls the people of Israel the people made by the creator team whose laboratory lay in that land, chosen by the creators and descended from them{% end %}, and offers the link between those two statements tentatively.
+The **Hebrews** (Hebrew <span class="hebrew">עִבְרִים</span>, *ʿIvrim*; singular *ʿIvri*) are, in the Hebrew Bible, [Abraham](../abraham/) and the people descended from him, a name used mostly by foreigners or in speaking to them; the people call themselves Israel. {% <claim type="framework" id="woh-claim-0076"> %}The Raëlian canon calls the people of Israel the people made by the creator team whose laboratory lay in that land, chosen by the creators and descended from them{% </claim> %}, and offers the link between those two statements tentatively.
 
 ## Name and etymology
 
@@ -83,21 +85,21 @@ Election in this theology means obligation as much as privilege. Amos makes the 
 
 ## In the Wheel of Heaven reading
 
-{% claim(type="framework", id="woh-claim-0053") %}The framework reads the [Hebrew Bible](../hebrew-bible/) as a compressed, transmitted and theologically reworked record of the creators' engagement with humanity{% end %}. That posture licenses no specific reading. The reading of Israel rests on the canon's own statements, in *The Book Which Tells the Truth* (1974), *Extraterrestrials Took Me to Their Planet* (1975) and *Let's Welcome the Extraterrestrials* (1979). The three books belong to one authorial tradition, so their agreement counts as one source.
+{% <claim type="framework" id="woh-claim-0053"> %}The framework reads the [Hebrew Bible](../hebrew-bible/) as a compressed, transmitted and theologically reworked record of the creators' engagement with humanity{% </claim> %}. That posture licenses no specific reading. The reading of Israel rests on the canon's own statements, in *The Book Which Tells the Truth* (1974), *Extraterrestrials Took Me to Their Planet* (1975) and *Let's Welcome the Extraterrestrials* (1979). The three books belong to one authorial tradition, so their agreement counts as one source.
 
 ### The laboratory and the competition
 
-The canon places one of the creator teams, "one of the most brilliant, if not the most brilliant", in "the country you today call Israel", then near Greece and Turkey on the single continent. {% claim(type="framework", id="woh-claim-0018") %}It calls that team's territory "what you call the earthly paradise"{% end %}, the subject of the [Eden](../eden/) entry, and says "the man created there was the most intelligent" (TBWTT-2:28). The canon names the country but no site within it, and the framework identifies none. The canon then refers to competitions among the creator teams, held to judge their work:
+The canon places one of the creator teams, "one of the most brilliant, if not the most brilliant", in "the country you today call Israel", then near Greece and Turkey on the single continent. {% <claim type="framework" id="woh-claim-0018"> %}It calls that team's territory "what you call the earthly paradise"{% </claim> %}, the subject of the [Eden](../eden/) entry, and says "the man created there was the most intelligent" (TBWTT-2:28). The canon names the country but no site within it, and the framework identifies none. The canon then refers to competitions among the creator teams, held to judge their work:
 
 > Et surtout le peuple d'Israël, qui fut lors d'un de ces concours dont je vous parlais précédemment, élu par le jury scientifique comme le type humanoïde terrestre le plus réussi sur le plan intelligence et génie. Ce qui explique que ce peuple s'est toujours considéré comme le peuple élu de Dieu.
 >
 > *And especially the people of Israel, who, during one of those competitions I spoke to you about earlier, were chosen by the scientific jury as the most successful terrestrial humanoid type in terms of intelligence and genius. This explains why this people has always considered itself the people chosen by God.* (TBWTT-2:43)
 
-{% claim(type="framework", id="woh-claim-0076") %}The canon gives the creators' judgement at that competition as the origin of Israel's self-understanding as the chosen people{% end %}. The framework records this as the canon's account of how a self-understanding arose. It does not adopt it as a ranking of peoples, and it makes no claim about the abilities or worth of any person. Where the canon uses the word "race" (TBWTT-2:43; LWTE-1:18), that is the canon's 1970s wording, and it is not a category of this corpus.
+{% <claim type="framework" id="woh-claim-0076"> %}The canon gives the creators' judgement at that competition as the origin of Israel's self-understanding as the chosen people{% </claim> %}. The framework records this as the canon's account of how a self-understanding arose. It does not adopt it as a ranking of peoples, and it makes no claim about the abilities or worth of any person. Where the canon uses the word "race" (TBWTT-2:43; LWTE-1:18), that is the canon's 1970s wording, and it is not a category of this corpus.
 
 ### Descent, and the canon's "perhaps"
 
-The second canonical book adds a different statement: "the Jews are our direct descendants on the Earth … They are the descendants of the sons of Elohim and the daughters of men of whom Genesis speaks" (ETTMTTP-2:104; restated for "the people of Israel" at 2:123). The reference is to Genesis 6:1–4, where the *benei ha-elohim*, the "sons of [Elohim](../elohim/)" (a Hebrew word plural in form), take wives from among the daughters of men. {% claim(type="framework", id="woh-claim-0012") %}The framework identifies the unions of Genesis 6 with the exiled creators' unions with human women in the canon's account{% end %}. The questions about who the [Watchers](../watchers/) and the [Nephilim](../nephilim/) were, which the framework keeps distinct, belong to those entries.
+The second canonical book adds a different statement: "the Jews are our direct descendants on the Earth … They are the descendants of the sons of Elohim and the daughters of men of whom Genesis speaks" (ETTMTTP-2:104; restated for "the people of Israel" at 2:123). The reference is to Genesis 6:1–4, where the *benei ha-elohim*, the "sons of [Elohim](../elohim/)" (a Hebrew word plural in form), take wives from among the daughters of men. {% <claim type="framework" id="woh-claim-0012"> %}The framework identifies the unions of Genesis 6 with the exiled creators' unions with human women in the canon's account{% </claim> %}. The questions about who the [Watchers](../watchers/) and the [Nephilim](../nephilim/) were, which the framework keeps distinct, belong to those entries.
 
 The canon's own readers saw a tension between a people elected as a laboratory creation and a people descended from the creators. In the third book a reader asks directly: "Is this not contradictory?" (LWTE-1:17). The answer is the canon's harmonization, given by Raël in his commentary voice rather than in a dictated Message, and it is tentative:
 
@@ -105,11 +107,11 @@ The canon's own readers saw a tension between a people elected as a laboratory c
 >
 > *The people chosen by our creators the Elohim as the most successful was the people of Israel, the people that had been created in the laboratory located at that place on our planet. It is perhaps precisely because this people was the most successful that the sons of Elohim let themselves be tempted by its daughters and had children by them, from whom the Jewish people does indeed descend.* (LWTE-1:18)
 
-{% claim(type="framework", id="woh-claim-0076") %}The canon reconciles its two statements by making the laboratory-made people of Israel the population by whose daughters the sons of Elohim "let themselves be tempted" and had children, so that it became the Jewish people{% end %}. It offers this link with a "perhaps" (*peut-être*). The framework therefore presents the election and the descent as two canonical statements with a tentative bridge between them. It does not present them as one settled genealogy. The canon speaks of descent through the unions of Genesis 6 and does not speak of genetics, and the framework asserts no population-genetic claim.
+{% <claim type="framework" id="woh-claim-0076"> %}The canon reconciles its two statements by making the laboratory-made people of Israel the population by whose daughters the sons of Elohim "let themselves be tempted" and had children, so that it became the Jewish people{% </claim> %}. It offers this link with a "perhaps" (*peut-être*). The framework therefore presents the election and the descent as two canonical statements with a tentative bridge between them. It does not present them as one settled genealogy. The canon speaks of descent through the unions of Genesis 6 and does not speak of genetics, and the framework asserts no population-genetic claim.
 
 ### Custody and tutelage
 
-The canon also narrates Israel's history as a tutelage. It reads the exodus as the creators' work to free the people of Israel, which they guided "to the country we intended for them" (TBWTT-3:10). It reads the later deportation and dispersion as a sanction, taking up 2 Kings 17:23, where the Bible gives the exile of the northern kingdom as judgement (TBWTT-3:140–142). The earlier dispersal at [Babel](../babel/) has its own reading, set out in that entry. {% claim(type="framework", id="woh-claim-0076") %}The canon describes Israel as entrusted with a message meant for all humanity, which it kept "jealously" instead of spreading, and the Jewish people as the preservers of the Bible, which serves as testimony to the creators' coming{% end %} (ETTMTTP-2:124; TBWTT-4:35, 5:25). It reads the twentieth-century return of Jews to the land as one of the signs it lists for the present age, the people of Israel having "participated in the safeguarding of the truth" (TBWTT-3:225; 5:25, 5:31).
+The canon also narrates Israel's history as a tutelage. It reads the exodus as the creators' work to free the people of Israel, which they guided "to the country we intended for them" (TBWTT-3:10). It reads the later deportation and dispersion as a sanction, taking up 2 Kings 17:23, where the Bible gives the exile of the northern kingdom as judgement (TBWTT-3:140–142). The earlier dispersal at [Babel](../babel/) has its own reading, set out in that entry. {% <claim type="framework" id="woh-claim-0076"> %}The canon describes Israel as entrusted with a message meant for all humanity, which it kept "jealously" instead of spreading, and the Jewish people as the preservers of the Bible, which serves as testimony to the creators' coming{% </claim> %} (ETTMTTP-2:124; TBWTT-4:35, 5:25). It reads the twentieth-century return of Jews to the land as one of the signs it lists for the present age, the people of Israel having "participated in the safeguarding of the truth" (TBWTT-3:225; 5:25, 5:31).
 
 ### What the reading does not claim
 

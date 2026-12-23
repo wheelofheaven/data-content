@@ -26,20 +26,22 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "הזרוע השישית והצעירה ביותר של הכוחות המזוינים של ארה״ב; הוקמה ב־20 בדצמבר 2019; פועלת תחת מחלקת חיל האוויר; משימתה מתמקדת בפעולות צבאיות במרחב החלל"
-establishment_date = "20 בדצמבר 2019, באמצעות חוק הרשאת ההגנה הלאומית לשנת הכספים 2020, שנחתם על ידי הנשיא דונלד טראמפ"
-predecessor = "Air Force Space Command (1982-2019; subsumed into USSF)"
-parent_department = "מחלקת חיל האוויר (בדומה לחיל הנחתים של ארה״ב תחת מחלקת הצי)"
-principal_commands = "פיקוד מבצעי החלל (SpOC); פיקוד מערכות החלל (SSC); פיקוד האימונים והכשירות בחלל (STARCOM)"
-service_member_designation = "Guardians, »שומרים« (אומץ ב־18 בדצמבר 2020)"
-principal_missions = "הפעלת לוויינים; התרעה מפני טילים ותמיכה בהגנה מפני טילים; מודעות מצבית בחלל; הפעלת GPS; פעולות חלל התקפיות והגנתיות; מודעות למרחב החלל"
-fy2024_budget = "כ־30 מיליארד דולר (עלייה מ־15.4 מיליארד דולר בעת הקמתה ב־2020)"
-international_parallels = "כוחות החלל VKS של רוסיה (2015); כוח התעופה והחלל של צבא השחרור העממי של סין (2024, אורגן מחדש מכוח התמיכה האסטרטגית של צבא השחרור העממי משנת 2015); Commandement de l'espace של צרפת (2019); פיקוד החלל של בריטניה (2021)"
-bipartisan_continuity = "הוקמה תחת ממשל טראמפ הראשון (2017–2021); נשמרה והורחבה תחת ממשל ביידן (2021–2025); נמשכת תחת ממשל טראמפ השני (2025–היום)"
-uap_disclosure_intersection = "נוסדה במהלך גל חשיפת ה־UAP של 2017–2024; משימת המודעות למרחב החלל שלה חופפת ליכולת גילוי UAP, אף שהקורפוס קורא את הקמתה כארגון מחדש צבאי רגיל ולא כהכנה לחשיפה"
-corpus_position = "התפתחות צבאית מתועדת ומקובלת, הנדונה באופן תיאורי; טענות אופולוגיות חלופיות על 'תוכנית חלל סודית' הקושרות את הזרוע לאיסוף UAP מסומנות כספקולטיביות וחסרות תמיכה תיעודית; הקנון הראליאני אינו מטפל בכוח החלל כתוכן עיקרי"
-distinguished_from = "נאס״א (סוכנות החלל האזרחית); זרועות הצבא של ארה״ב שפעלו בחלל לפני 2019; השאלה הרחבה של הסתרת ה־UAP וחשיפתו (נדונה בערך על ההסתרה הצבאית של האקסוביולוגיה)"
-status_in_framework = "התפתחות עכשווית מתועדת עם זווית קלה של המסגרת; שולית לקנון, שתשובתו שלו לשאלת החשיפה היא השגרירות ולא זרוע צבאית כלשהי"
+rows = [
+    ["type", "הזרוע השישית והצעירה ביותר של הכוחות המזוינים של ארה״ב; הוקמה ב־20 בדצמבר 2019; פועלת תחת מחלקת חיל האוויר; משימתה מתמקדת בפעולות צבאיות במרחב החלל"],
+    ["establishment_date", "20 בדצמבר 2019, באמצעות חוק הרשאת ההגנה הלאומית לשנת הכספים 2020, שנחתם על ידי הנשיא דונלד טראמפ"],
+    ["predecessor", "Air Force Space Command (1982-2019; subsumed into USSF)"],
+    ["parent_department", "מחלקת חיל האוויר (בדומה לחיל הנחתים של ארה״ב תחת מחלקת הצי)"],
+    ["principal_commands", "פיקוד מבצעי החלל (SpOC); פיקוד מערכות החלל (SSC); פיקוד האימונים והכשירות בחלל (STARCOM)"],
+    ["service_member_designation", "Guardians, »שומרים« (אומץ ב־18 בדצמבר 2020)"],
+    ["principal_missions", "הפעלת לוויינים; התרעה מפני טילים ותמיכה בהגנה מפני טילים; מודעות מצבית בחלל; הפעלת GPS; פעולות חלל התקפיות והגנתיות; מודעות למרחב החלל"],
+    ["fy2024_budget", "כ־30 מיליארד דולר (עלייה מ־15.4 מיליארד דולר בעת הקמתה ב־2020)"],
+    ["international_parallels", "כוחות החלל VKS של רוסיה (2015); כוח התעופה והחלל של צבא השחרור העממי של סין (2024, אורגן מחדש מכוח התמיכה האסטרטגית של צבא השחרור העממי משנת 2015); Commandement de l'espace של צרפת (2019); פיקוד החלל של בריטניה (2021)"],
+    ["bipartisan_continuity", "הוקמה תחת ממשל טראמפ הראשון (2017–2021); נשמרה והורחבה תחת ממשל ביידן (2021–2025); נמשכת תחת ממשל טראמפ השני (2025–היום)"],
+    ["uap_disclosure_intersection", "נוסדה במהלך גל חשיפת ה־UAP של 2017–2024; משימת המודעות למרחב החלל שלה חופפת ליכולת גילוי UAP, אף שהקורפוס קורא את הקמתה כארגון מחדש צבאי רגיל ולא כהכנה לחשיפה"],
+    ["corpus_position", "התפתחות צבאית מתועדת ומקובלת, הנדונה באופן תיאורי; טענות אופולוגיות חלופיות על 'תוכנית חלל סודית' הקושרות את הזרוע לאיסוף UAP מסומנות כספקולטיביות וחסרות תמיכה תיעודית; הקנון הראליאני אינו מטפל בכוח החלל כתוכן עיקרי"],
+    ["distinguished_from", "נאס״א (סוכנות החלל האזרחית); זרועות הצבא של ארה״ב שפעלו בחלל לפני 2019; השאלה הרחבה של הסתרת ה־UAP וחשיפתו (נדונה בערך על ההסתרה הצבאית של האקסוביולוגיה)"],
+    ["status_in_framework", "התפתחות עכשווית מתועדת עם זווית קלה של המסגרת; שולית לקנון, שתשובתו שלו לשאלת החשיפה היא השגרירות ולא זרוע צבאית כלשהי"],
+]
 +++
 
 **The U.S. Space Force** (USSF) is the sixth and youngest branch of the United
@@ -197,11 +199,11 @@ limits.
 
 Skeptics of the ufological readings make the straightforward point that a
 documented military bureaucracy needs no exotic explanation, and that the burden
-of proof for any "secret space program" claim has not been met. {% claim(type="inferred", id="woh-claim-0057") %}The framework
+of proof for any "secret space program" claim has not been met. {% <claim type="inferred" id="woh-claim-0057"> %}The framework
 agrees on the essentials: it distinguishes what is established — a mundane
 military branch, founded for stated and sufficient reasons — from what is
 speculative — any covert UAP mission — and it declines to let the second borrow
-credibility from the first.{% end %} That discipline, reporting the documented and
+credibility from the first.{% </claim> %} That discipline, reporting the documented and
 flagging the speculative as speculative, is the whole of the corpus's interest in
 the Space Force.
 

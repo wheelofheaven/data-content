@@ -44,7 +44,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes (a, b, c, …) keyed by 1-based index to
-# the {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# the {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "Der moderne Beiname — geprägt vom Assyriologen Thorkild Jacobsen — für die fragmentarische sumerische Flutkomposition, katalogisiert als ETCSL 1.7.4. Es ist die älteste erhaltene Fluterzählung, von der jedoch nur etwa ein Drittel des Textes überliefert ist." },
@@ -74,7 +74,7 @@ Die babylonische Flutgeschichte in *Gilgamesch* XI sagt genau das, laut, im
 Munde eines der Götter, die sie geplant haben. Nachdem die Wasser zurückgewichen
 sind, nachdem das Boot des Überlebenden auf Grund läuft und sein Opfer raucht,
 gerät die Versammlung der Götter in Streit, und der Weiseste unter ihnen wendet
-sich gegen den Gott, der die {% wiki(slug="great-flood") %}Sintflut{% end %} angeordnet hat: Du hättest einen Löwen nehmen sollen. Einen Wolf. Eine
+sich gegen den Gott, der die {% <wiki slug="great-flood"> %}Sintflut{% </wiki> %} angeordnet hat: Du hättest einen Löwen nehmen sollen. Einen Wolf. Eine
 Hungersnot. Eine Seuche. Irgendetwas, das einige nimmt und den Rest lässt. *Lege
 die Sünde auf den Sünder.* Er sagt, im Nachhinein, dass die Flut das falsche
 Instrument gewesen sei — und der Text hält die Klage fest, ohne zu zucken.
@@ -93,7 +93,7 @@ gegen den Beschluss. Die hebräischen und henochischen Berichte legen Beschluss
 und Rettung in eine Hand. Ich werde die Texte genau genug lesen, um zu zeigen,
 welches Merkmal jeder von ihnen trägt, die etablierte Erklärung für ihr
 Wiederkehren abzuwägen und dann darzulegen, was der
-{% wiki(slug="wheel-of-heaven") %}Wheel of Heaven{% end %}-Rahmen daraus macht.
+{% <wiki slug="wheel-of-heaven"> %}Wheel of Heaven{% </wiki> %}-Rahmen daraus macht.
 Wo die Lektüre von dem, was die Worte sagen, zu dem übergeht, was sie bedeuten
 könnten, markiere ich die Grenze.
 
@@ -101,8 +101,8 @@ könnten, markiere ich die Grenze.
 
 Der fragmentarischste Zeuge zeigt zufällig die Knochen am deutlichsten. Die
 sumerische Komposition, die moderne Gelehrte
-{% libref(book="flood-story-woh") %}*Flood Story*{% end %} (die „Eridu Genesis",
-ETCSL c.1.7.4){{ footnote(id="1") }} nennen, ist nur in Lücken{{ footnote(id="2") }} überliefert — etwa hundertvierzig Zeilen
+{% <libref book="flood-story-woh"> %}*Flood Story*{% </libref> %} (die „Eridu Genesis",
+ETCSL c.1.7.4){{ <footnote id="1" /> }} nennen, ist nur in Lücken{{ <footnote id="2" /> }} überliefert — etwa hundertvierzig Zeilen
 gehen über ihre Tafel hinweg verloren —, aber wo sie lesbar ist, ist sie bis zur
 Trockenheit prozedural. Das Königtum „steigt vom Himmel herab"; fünf Städte
 werden gegründet und *nach gemessenem Maß zugeteilt*, jede einem namentlich
@@ -112,12 +112,12 @@ des Zorns.
 
 Die diagnostische Zeile ist die Warnung des Überlebenden (Segment C, Zeile 24):
 
-{% library(book="flood-story-woh", chapter=1, verse=24, interlinear=true) %}
+{% <library book="flood-story-woh" chapter={1} verse={24} interlinear={true}> %}
 Es ist ein abgeschlossener Urteilsspruch; das Wort der Versammlung kann nicht widerrufen werden.
-{% end %}
+{% </library> %}
 
 Das Sumerische hier ist Gerichtsvokabular: 𒁲𒌀𒆷 (*di-til-la*), ein *abgeschlossener
-Gerichtsfall*; *puḫrum*{{ footnote(id="3") }}, die *Versammlung*; *šu gi₄-gi₄ nu-ĝal₂*, „es gibt kein
+Gerichtsfall*; *puḫrum*{{ <footnote id="3" /> }}, die *Versammlung*; *šu gi₄-gi₄ nu-ĝal₂*, „es gibt kein
 Zurückziehen der Hand" — keinen Widerruf. Die Entscheidung, die Menschheit zu
 fluten, hat die grammatische Gestalt eines ratifizierten Urteilsspruchs, der dem
 Bereich der Berufung entzogen ist. Die
@@ -125,19 +125,19 @@ Begleitzeile (C:23) gibt den Inhalt des Urteils als *verhängtes Schicksal* an �
 das sumerische *nam tar*, „ein Schicksal schneiden" — über „die Saat der
 Menschheit". Und die Zeile, die folgt (C:26), rahmt die Folge in
 Verwaltungsbegriffen: „Sein Königtum, seine Amtszeit, ist herausgerissen
-worden." Die vorsintflutliche{{ footnote(id="4") }}
+worden." Die vorsintflutliche{{ <footnote id="4" /> }}
 politische Ordnung, einige Segmente zuvor *nach gemessenem Maß* eingerichtet,
 wird förmlich abgewickelt.
 
 Die babylonische Tradition macht den Rat ausdrücklich. In
-{% library(book="gilgamesh-woh", chapter=11, verse=14, verse_end=19, interlinear=true) %}
+{% <library book="gilgamesh-woh" chapter={11} verse={14} verse_end={19} interlinear={true}> %}
 als die Herzen der großen Götter sich regten, eine Flut heraufzuführen.
 Ihr Vater Anu band sie durch Eid,
 ihr Ratgeber — der Krieger Enlil,
 ihr Thronträger Ninurta,
 ihr Kanalinspektor Ennugi —
 Fürst Ea war mit ihnen, durch denselben Eid gebunden.
-{% end %}
+{% </library> %}
 
 Die Götter werden durch ihre Ämter eingeführt — Ratgeber, Thronträger,
 Kanalinspektor — so, wie man die Mitglieder eines Gremiums protokollieren würde.
@@ -191,7 +191,7 @@ sich die babylonischen Anweisungen wie ein technisches Lastenheft:
 > seine Breite und seine Länge seien gleich.
 > Wie den apsû mache sein Überdach vollständig."
 
-Die Erzählung Utnapischtims{{ footnote(id="5") }}, die folgt, ist eine der konkretesten technischen
+Die Erzählung Utnapischtims{{ <footnote id="5" /> }}, die folgt, ist eine der konkretesten technischen
 Passagen der antiken Literatur, alles in akkadischen Maßeinheiten: ein Rumpf von
 einem *ikû* Fläche, Wände zehn *nindan* hoch, sechs Decks, die das Innere in
 sieben unterteilen, neun innere Abteilungen, Bitumen und Asphalt gegossen nach
@@ -199,20 +199,20 @@ dem *šar*. Dies ist ein Mann, der ein Bauprotokoll abliest.
 
 Das Hebräische bewahrt das Lastenheft und ändert strukturell fast nichts:
 
-{% library(book="genesis-woh", chapter=6, verse=14, verse_end=15, interlinear=true) %}
+{% <library book="genesis-woh" chapter={6} verse={14} verse_end={15} interlinear={true}> %}
 Mache dir eine Arche aus Gopherholz. Mache die Arche mit Kammern und überziehe sie innen und außen mit Pech. So sollst du sie machen: die Länge der Arche dreihundert Ellen, ihre Breite fünfzig Ellen und ihre Höhe dreißig Ellen.
-{% end %}
+{% </library> %}
 
 Derselbe überzogene Rumpf, dieselbe maßliche Präzision, dasselbe in Decks und
-Kammern gegliederte Innere („unteres, zweites und drittes Deck", {% libref(book="genesis-woh", chapter=6, verse=16) %}Genesis 6:16{% end %}). Und dieselbe definierende Ladung, zweimal genannt und mit dem
+Kammern gegliederte Innere („unteres, zweites und drittes Deck", {% <libref book="genesis-woh" chapter={6} verse={16}> %}Genesis 6:16{% </libref> %}). Und dieselbe definierende Ladung, zweimal genannt und mit dem
 beigefügten Zweck: Die Vögel werden zu je sieben an Bord gebracht, in der älteren der beiden
 hebräischen Flutquellen, ausdrücklich
-{% library(book="genesis-woh", chapter=7, verse=3, interlinear=true) %}
+{% <library book="genesis-woh" chapter={7} verse={3} interlinear={true}> %}
 um Saat am Leben zu erhalten auf dem Antlitz der ganzen Erde.
-{% end %}
+{% </library> %}
 
 Diese Wendung — hebräisch לְחַיּוֹת זֶרַע (*l-ḥayyot zeraʿ*), „Saat am Leben erhalten" —
-liest sich wie eine Lehnübersetzung{{ footnote(id="6") }} des akkadischen *zēr napšāti*. Über alle drei Traditionen hinweg ist die
+liest sich wie eine Lehnübersetzung{{ <footnote id="6" /> }} des akkadischen *zēr napšāti*. Über alle drei Traditionen hinweg ist die
 Tugend des Überlebenden nur der halbe Grund, weshalb er gewählt wird; die andere
 Hälfte ist, dass er ausgerüstet werden kann, um einen bewahrten Zuchtbestand über
 die Lücke zu tragen, die die Flut öffnet. Sein Boot ist weniger eine Zuflucht
@@ -227,7 +227,7 @@ hatte — trifft ein, sieht, dass jemand überlebt hat, und gerät in Wut, dass
 überhaupt jemand überlebte. Ea antwortet ihm, und er plädiert nicht für die
 Unschuld des Überlebenden. Er geht gegen die politische Maßnahme vor:
 
-{% library(book="gilgamesh-woh", chapter=11, verse=179, verse_end=187, interlinear=true) %}
+{% <library book="gilgamesh-woh" chapter={11} verse={179} verse_end={187} interlinear={true}> %}
 „Du, Weiser der Götter, Krieger —
 wie, oh wie konntest du, ohne Rat zu halten, eine Flut heraufführen?!
 Lege die Sünde auf den Sünder;
@@ -237,36 +237,36 @@ Statt eine Flut heraufzuführen, lass einen Löwen aufstehen und das Volk vermin
 Statt eine Flut heraufzuführen, lass einen Wolf aufstehen und das Volk vermindern!
 Statt eine Flut heraufzuführen, lass eine Hungersnot eingesetzt werden und das Land verheeren!
 Statt eine Flut heraufzuführen, lass Erra aufstehen und das Land verheeren!"
-{% end %}
+{% </library> %}
 
 Folgen Sie dem eigentlichen Argument. *Lege die Sünde auf den Sünder* — das
 akkadische *bēl ḫīṭīti emid ḫīṭa-šu* — ist, wie der hauseigene Kommentar
 anmerkt, eine der frühesten Artikulationen *verhältnismäßiger, individualisierter*
 Gerechtigkeit in der nahöstlichen Literatur — dasselbe Prinzip, das Ezechiel
 später als „die Seele, die sündigt, sie soll sterben" fassen würde
-({% libref(book="ezekiel", chapter=18, verse=20) %}Ezechiel 18:20{% end %}).
+({% <libref book="ezekiel" chapter={18} verse={20}> %}Ezechiel 18:20{% </libref> %}).
 Ea gibt zu, dass die Menschheit schuldig war; sein Streit gilt dem Instrument.
 Eine Flut bestraft kollektiv, wo das Vergehen Auswahl verlangte, und er benennt
 die selektiven Werkzeuge eines nach dem anderen — Löwe, Wolf, Hungersnot, Pest —
 jedes davon imstande, eine Bevölkerung auszudünnen, ohne sie auszulöschen. Der
-Kommentar zur Atraḫasīs{{ footnote(id="7") }}-Tradition macht den Punkt noch schärfer. Im älteren Epos begegnen die Götter
+Kommentar zur Atraḫasīs{{ <footnote id="7" /> }}-Tradition macht den Punkt noch schärfer. Im älteren Epos begegnen die Götter
 der wachsenden Bevölkerung zunächst mit Pest, dann mit Dürre und Hungersnot, und
 erst als diese versagen, eskaliert der Rat zur totalen Sintflut. Zwei von Eas
 vier Alternativen, Hungersnot und Pest, sind Maßnahmen, die jenes Epos bereits
 im Einsatz gezeigt hatte. Ea erinnert Enlil daran, dass es einen abgestuften
 Werkzeugkasten gab und dass er über ihn hinweg zum stumpfen Instrument griff.
 
-Dies ist die Sprache einer Nachbesprechung, keiner Theodizee{{ footnote(id="8") }}. Die Beteiligten
+Dies ist die Sprache einer Nachbesprechung, keiner Theodizee{{ <footnote id="8" /> }}. Die Beteiligten
 debattieren *darüber, ob die Operation korrekt durchgeführt wurde*. Und der Rest
 der babylonischen Szene bestätigt, dass die Flut über das hinausging, was ihre
 eigenen Planer beabsichtigten. Die Sintflut ängstigt die Götter, die sie
 herabriefen:
 
-{% library(book="gilgamesh-woh", chapter=11, verse=111, verse_end=113, interlinear=true) %}
+{% <library book="gilgamesh-woh" chapter={11} verse={111} verse_end={113} interlinear={true}> %}
 Die Götter selbst fürchteten sich vor der Flut;
 sie wichen zurück, sie flohen hinauf zum Himmel des Anu.
 Die Götter kauerten wie Hunde, zusammengeduckt an der Außenmauer.
-{% end %}
+{% </library> %}
 
 Die Göttin Ischtar — die in der Versammlung *für* die Flut gesprochen hatte —
 bricht zusammen und widerruft ihre eigene Stimme: „Wie konnte ich Böses sprechen
@@ -284,27 +284,27 @@ mesopotamischen Texte sind dünn beim Motiv — das babylonische *Atraḫasīs* 
 Überbevölkerung und *Lärm*; das Sumerische ist zu zerbrochen, um sicher zu sein.
 Die hebräische Tradition liefert ein Motiv, gibt es aber abstrakt an: Die Erde
 war „mit Gewalttat erfüllt". Es ist die
-{% wiki(slug="elohim") %}henochische{% end %} Tradition — das {% wiki(slug="book-of-enoch") %}*Buch der Wächter*{% end %}{{ footnote(id="9") }},
+{% <wiki slug="elohim"> %}henochische{% </wiki> %} Tradition — das {% <wiki slug="book-of-enoch"> %}*Buch der Wächter*{% </wiki> %}{{ <footnote id="9" /> }},
 1 Henoch 6–11 —, die den mechanisch konkretesten Bericht darüber bewahrt, *was
 schiefging*, und sie liest sich weniger wie eine Moralgeschichte als wie ein
 Vorfallbericht.
 
 Der Auslöser ist dasselbe Ereignis, das die Genesis in drei kryptischen Versen
 benennt und dann fallen lässt: Eine Gruppe der
-{% wiki(slug="elohim") %}Söhne der Elohim{% end %} nimmt sich
+{% <wiki slug="elohim"> %}Söhne der Elohim{% </wiki> %} nimmt sich
 menschliche Frauen. Henoch benennt sie — zweihundert von ihnen, mit einer Liste
 ihrer Anführer — und datiert und verortet den Abstieg:
 
-{% library(book="book-of-enoch-woh", chapter=6, verse=6, interlinear=true) %}
+{% <library book="book-of-enoch-woh" chapter={6} verse={6} interlinear={true}> %}
 Und sie waren insgesamt zweihundert, die in den Tagen Jareds auf den Gipfel des Berges Hermon herabstiegen.
-{% end %}
+{% </library> %}
 
 Was folgt, ist nicht nur Begierde. Die Wächter lehren, und der Lehrplan liest
 sich wie ein unbefugter Technologietransfer:
 
-{% library(book="book-of-enoch-woh", chapter=8, verse=1, interlinear=true) %}
+{% <library book="book-of-enoch-woh" chapter={8} verse={1} interlinear={true}> %}
 Und Asael lehrte die Menschen, Schwerter und Messer und Schilde und Brustpanzer zu machen; und er zeigte ihnen die Metalle der Erde und ihre Bearbeitung, und Armreife und Schmuck, und den Gebrauch von Antimon und die Verschönerung der Augenlider, und allerlei kostbare Steine, und alle Farbstoffe — und die Welt wurde verändert.
-{% end %}
+{% </library> %}
 
 Metallurgie, Waffenschmiedekunst, Bergbau, Kosmetik, und dann — im nächsten Vers
 — Zauberei, Wurzelschneiden und die Wahrsagungen aus Blitz, Sternen, Kometen,
@@ -313,25 +313,25 @@ Bevölkerung nicht haben sollte, und *die Welt wurde verändert*. Die Folge
 eskaliert durch ihre hybriden Nachkommen, die Riesen, die die Arbeit des Volkes
 verzehren und dann das Volk selbst, bis schließlich der Planet selbst Beschwerde
 einlegt: „die Erde brachte eine Klage gegen die Gesetzlosen vor"
-({% libref(book="book-of-enoch-woh", chapter=7, verse=6) %}1 Henoch 7:6{% end %}).
+({% <libref book="book-of-enoch-woh" chapter={7} verse={6}> %}1 Henoch 7:6{% </libref> %}).
 
 Nun trifft die Flut ein, und Henoch rahmt sie mit einem Vokabular, das kein
 anderer Zeuge so ausdrücklich macht. Sie ist *Sanierung*. Der Auftrag an
-{% wiki(slug="noah") %}Noah{% end %} und der Auftrag, aufzuräumen, werden im selben
+{% <wiki slug="noah"> %}Noah{% </wiki> %} und der Auftrag, aufzuräumen, werden im selben
 Atemzug gegeben:
 
-{% library(book="book-of-enoch-woh", chapter=10, verse=2, interlinear=true) %}
+{% <library book="book-of-enoch-woh" chapter={10} verse={2} interlinear={true}> %}
 Geh zu Noah und sage ihm in meinem Namen: Verbirg dich. Und offenbare ihm das Ende, das kommt, denn die ganze Erde wird untergehen, und das Wasser der Flut ist im Begriff, über die ganze Erde zu kommen, und es wird alles vernichten, was auf ihr ist. Und nun lehre ihn, damit er entkomme und damit seine Saat durch alle Generationen des Zeitalters bestehe.
-{% end %}
+{% </library> %}
 
 Dieselben zwei Töne klingen wieder an: *lehre ihn* — der Überlebende wird
 unterwiesen, nicht nur verschont — und *damit seine Saat bestehe*, wobei das Ziel
 das Überleben einer Linie ist. Der eigentliche Zweck der Flut ist, wenn Henoch
 ihn nennt, Dekontamination statt Strafe:
 
-{% library(book="book-of-enoch-woh", chapter=10, verse=7, interlinear=true) %}
+{% <library book="book-of-enoch-woh" chapter={10} verse={7} interlinear={true}> %}
 Und heile die Erde, die die Wächter verderbt haben; und verkünde die Heilung der Erde, damit sie die Plage heilen und damit nicht alle Menschensöhne durch das ganze Geheimnis zugrunde gehen, das die Wächter überliefert und ihre Söhne gelehrt haben.
-{% end %}
+{% </library> %}
 
 *Heile die Erde, die die Wächter verderbt haben.* Die Flut ist gepaart mit einer
 Reihe von Sanierungsanordnungen an namentlich genannte Agenten: Binde den
@@ -339,14 +339,14 @@ Rädelsführer und versiegle ihn in einer Grube; hetze die hybriden Riesen
 gegeneinander, sodass sie einander vernichten; dann „reinige die Erde von aller
 Unreinheit", damit „die Pflanze der Gerechtigkeit und Wahrheit" neu gepflanzt
 werden kann
-({% libref(book="book-of-enoch-woh", chapter=10, verse=16) %}1 Henoch 10:16{% end %}).
+({% <libref book="book-of-enoch-woh" chapter={10} verse={16}> %}1 Henoch 10:16{% </libref> %}).
 Die gesamte Abfolge ist die Logik eines Resets: Eine Kontamination wird von oben
 eingeführt; sie breitet sich außer Kontrolle aus; das kontaminierte Medium wird
 ausgemerzt; ein reiner Saatbestand wird durch die Ausmerzung hindurch bewahrt;
 und das System wird vom bewahrten Bestand aus neu gestartet. Henoch endet mit
 einem Versprechen, dass die Methode nicht erneut gebraucht werde — „ich werde
 nicht wieder Zorn und Plage über sie senden" — derselbe Ton, den die Genesis
-später als {% wiki(slug="noahic-covenant") %}Bund{% end %} anschlagen wird.
+später als {% <wiki slug="noahic-covenant"> %}Bund{% </wiki> %} anschlagen wird.
 
 ## Das Hebräische bewahrt die Mechanik und schreibt die Theologie um
 
@@ -364,21 +364,21 @@ Schwalbe und einen Raben; die Genesis einen Raben und eine Taube); das Opfer nac
 der Flut; und — das Detail, das literarische Abhängigkeit statt Zufall beweist —
 der Gott, der dieses Opfer *riecht*.
 
-{% library(book="genesis-woh", chapter=8, verse=21, interlinear=true) %}
+{% <library book="genesis-woh" chapter={8} verse={21} interlinear={true}> %}
 YHWH roch den beschwichtigenden Duft, und YHWH sprach in seinem Herzen: „Ich will den Erdboden nicht wieder verfluchen um des Menschen willen, denn das Sinnen des menschlichen Herzens ist böse von seiner Jugend an; und ich will nicht wieder alles Lebendige erschlagen, wie ich getan habe."
-{% end %}
+{% </library> %}
 
 Das hebräische רֵיחַ הַנִּיחֹחַ (*reaḥ ha-nîḥoaḥ*), „der beschwichtigende Duft", ist das
-lexikalische Beinahe-Verwandte{{ footnote(id="10") }} des akkadischen *erīšu ṭābu*, „der süße Wohlgeruch", den die
+lexikalische Beinahe-Verwandte{{ <footnote id="10" /> }} des akkadischen *erīšu ṭābu*, „der süße Wohlgeruch", den die
 Götter in Gilgamesch riechen — und der hauseigene Kommentar markiert diese
 Paarung als eine der direktesten mesopotamisch-hebräischen lexikalischen
 Entsprechungen in der gesamten Fluttradition. Die Grammatik des Riechens ist
 geteilt; was das Hebräische darum herum herausstreicht, ist der aufschlussreiche
 Teil. In Gilgamesch liest sich derselbe Moment:
 
-{% library(book="gilgamesh-woh", chapter=11, verse=159, interlinear=true) %}
+{% <library book="gilgamesh-woh" chapter={11} verse={159} interlinear={true}> %}
 Die Götter sammelten sich wie Fliegen um den Herrn des Opfers.
-{% end %}
+{% </library> %}
 
 Die mesopotamischen Götter *drängen sich wie Fliegen um den Altar*, weil sie
 durch die sieben Tage der Flut gehungert haben — keine Menschen, keine Opfer,
@@ -392,16 +392,16 @@ nie außer Kontrolle gerät. Das Gremium, der bindende Eid, die Schlupfloch-Warn
 die um den Eid herumführt, der Streit nach der Flut — die ganze Maschinerie, die
 existiert, *weil es mehrere Entscheidungsträger gibt* — wird zu einem einzigen
 Willen verdichtet. Es gibt keine Ea-gegen-Enlil-Debatte in der Genesis, weil es
-keinen Enlil und keinen Ea gibt, nur {% wiki(slug="yahweh") %}YHWH{% end %}.
+keinen Enlil und keinen Ea gibt, nur {% <wiki slug="yahweh"> %}YHWH{% </wiki> %}.
 
 Die schärfste hebräische Änderung ist jedoch etwas Hinzugefügtes statt
 Entferntes: die *Schlussfolgerung, die der Gott des Überlebenden* hinterher
 zieht. Stellen Sie den angegebenen Grund für die Flut neben den angegebenen
 Grund, sie nie zu wiederholen. Davor:
-{% libref(book="genesis-woh", chapter=6, verse=5) %}Genesis 6:5{% end %} — „jedes
+{% <libref book="genesis-woh" chapter={6} verse={5}> %}Genesis 6:5{% </libref> %} — „jedes
 Sinnen der Gedanken seines Herzens war nur böse den ganzen Tag" — *darum
-vernichte*. Danach: {% libref(book="genesis-woh", chapter=8, verse=21) %}Genesis
-8:21{% end %} — „das Sinnen des menschlichen Herzens ist böse von seiner Jugend
+vernichte*. Danach: {% <libref book="genesis-woh" chapter={8} verse={21}> %}Genesis
+8:21{% </libref> %} — „das Sinnen des menschlichen Herzens ist böse von seiner Jugend
 an" — *darum vernichte nie wieder auf diese Weise*. Die identische Diagnose
 bringt entgegengesetzte Entscheidungen hervor. Der Kommentar zum Vers liest diese
 Umkehrung, mit der rabbinischen Tradition, als den theologischen Durchbruch der
@@ -414,9 +414,9 @@ das sie gezielt war. Der hebräische Text gelangt selbst zu dieser
 Schlussfolgerung und beantwortet sie, indem er die Methode für immer ausmustert
 und die Ausmusterung in einem Bund bindet:
 
-{% library(book="genesis-woh", chapter=9, verse=11, interlinear=true) %}
+{% <library book="genesis-woh" chapter={9} verse={11} interlinear={true}> %}
 Ich will meinen Bund mit euch aufrichten: Nie wieder soll alles Fleisch ausgerottet werden durch die Wasser einer Flut; nie wieder soll es eine Flut geben, um das Land zu verderben.
-{% end %}
+{% </library> %}
 
 Ein Bund, das Instrument nie wieder zu gebrauchen, liest sich weniger wie
 Zufriedenheit mit einer gut vollstreckten Strafe als wie ein Betreiber, der ein
@@ -426,7 +426,7 @@ Akteur zu sich selbst gesprochen.
 
 ## Warum kehren diese Merkmale über vier Literaturen hinweg wieder?
 
-Die ehrliche etablierte Antwort lautet *Diffusion*{{ footnote(id="11") }}, und sie ist stark. Die
+Die ehrliche etablierte Antwort lautet *Diffusion*{{ <footnote id="11" /> }}, und sie ist stark. Die
 sumerischen, akkadischen und hebräischen Texte gehen aus einer kontinuierlichen,
 nachweislich verflochtenen Schreiberwelt hervor. Keilschriftliches Flutmaterial
 zirkulierte zwei Jahrtausende lang; ein Fragment der Gilgamesch-Flut auf
@@ -463,11 +463,11 @@ Betriebsprotokoll geformt war.
 ## Die Lektüre durch den Rahmen
 
 *Alles ab hier ist Deutung. Die obige genaue Lektüre steht für sich; was folgt,
-ist die {% wiki(slug="wheel-of-heaven") %}Wheel of Heaven{% end %}-Lesart davon
+ist die {% <wiki slug="wheel-of-heaven"> %}Wheel of Heaven{% </wiki> %}-Lesart davon
 und sollte als solche gewichtet werden.*
 
 Der Rahmen geht von der grundlegenden Behauptung des Korpus aus: dass die
-{% wiki(slug="elohim") %}Elohim{% end %} der Genesis kein abstraktes Absolutes
+{% <wiki slug="elohim"> %}Elohim{% </wiki> %} der Genesis kein abstraktes Absolutes
 waren, sondern eine reale, fortgeschrittene Zivilisation von endlicher Kapazität
 — Macher, die mit Materialien arbeiteten, Entscheidungen im Rat trafen und sich
 irren konnten. Liest man das Flutmaterial mit dieser Prämisse, hören die Texte
@@ -510,10 +510,10 @@ dieses Bild einer gegen sich selbst gespaltenen Institution:
 
 Der Kanon macht diese Lesart konkret, statt sie als Schlussfolgerung stehen zu
 lassen. In
-{% libref(book="the-book-which-tells-the-truth", chapter=2, verse=58) %}*Das Buch,
-das die Wahrheit sagt*{% end %} ist die Flut das Ergebnis einer politischen
+{% <libref book="the-book-which-tells-the-truth" chapter={2} verse={58}> %}*Das Buch,
+das die Wahrheit sagt*{% </libref> %} ist die Flut das Ergebnis einer politischen
 Spaltung innerhalb der Macher-Zivilisation. Eine Fraktion — die heimatliche
-Autorität auf dem {% wiki(slug="elohim-home-planet") %}„fernen Planeten"{% end %} —
+Autorität auf dem {% <wiki slug="elohim-home-planet"> %}„fernen Planeten"{% </wiki> %} —
 entschließt sich, das Leben auf der Erde zu zerstören, und tut es mit
 Nuklearwaffen; die Sintflut ist der *Nebeneffekt* dieses Schlags, die durch die
 Explosion aufgeworfene Flutwelle, kein moralisierter Regen. Eine zweite Fraktion,
@@ -522,9 +522,9 @@ von der Entscheidung und lassen Noah, unfähig, sie zu verhindern, ein Gefährt
 bauen und „ein Paar jeder Spezies" bewahren, was der Kanon sogleich in modernen Begriffen
 glossiert:
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=58) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={58}> %}
 In Wirklichkeit — und Ihr wissenschaftliches Wissen wird es Ihnen bald erlauben, das zu verstehen — genügt es, eine lebende Zelle jeder Spezies zu haben, männlich und weiblich, um dann das ganze Wesen wiederherzustellen.
-{% end %}
+{% </library> %}
 
 Das Boot wird zu einem gestuften Gefährt, das eine genetische Bibliothek birgt;
 danach „überwachen die Macher die Radioaktivität und lassen sie verschwinden",
@@ -533,7 +533,7 @@ Fortpflanzung neu — wobei Noah „einen Anteil an allen Ernten" seinen Wohltä
 für ihren *Lebensunterhalt* zusagt. Stellt man das neben die genaue Lektüre, so
 fügen sich die Entsprechungen Punkt für Punkt: Die *Saat aller lebenden Wesen*
 wird zur bewahrten Zelllinie; die *drei Decks* der
-{% wiki(slug="noahs-ark") %}Arche{% end %} werden zu den *drei Stufen* des
+{% <wiki slug="noahs-ark"> %}Arche{% </wiki> %} werden zu den *drei Stufen* des
 Gefährts; das *gerochene Opfer* wird zum Tribut, den eine neu gestartete
 Bevölkerung den Machern schuldet, die sich davon nährten; und das *durch Eid
 gebundene Gremium* wird zu einer in Fraktionen gespaltenen Macher-Zivilisation,
@@ -545,20 +545,20 @@ Menschen aussieht, die die Begriffe verloren hatten, um zu beschreiben, woran si
 sich erinnerten.
 
 Der spätere Bericht des Kanons benennt die Parteien. In den *Neuen Offenbarungen* von
-{% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=26) %}*Empfangen
-wir die Außerirdischen*{% end %} bringt {% wiki(slug="satan") %}Satan{% end %}
+{% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={26}> %}*Empfangen
+wir die Außerirdischen*{% </libref> %} bringt {% <wiki slug="satan"> %}Satan{% </wiki> %}
 Beweise menschlicher Gewalt vor den Rat der Ewigen, und
-{% wiki(slug="yahweh") %}Yahweh{% end %}, sein Präsident, beschließt, das auf der
+{% <wiki slug="yahweh"> %}Yahweh{% </wiki> %}, sein Präsident, beschließt, das auf der
 Erde erschaffene Leben zu zerstören. Die verbannte Gruppe
-{% wiki(slug="lucifer") %}Luzifers{% end %} will den Verlust ihrer Schöpfung
+{% <wiki slug="lucifer"> %}Luzifers{% </wiki> %} will den Verlust ihrer Schöpfung
 nicht hinnehmen und hilft Noah, das Gefährt zu bauen. Erst nach dem Ereignis
 ändert der Rat seinen Kurs:
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=2, verse=28) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={2} verse={28}> %}
 Sie entscheiden also, nie wieder zu versuchen, die Menschheit zu zerstören und helfen
 Luzifer, die Lebensformen, die in der „Arche“ gerettet worden waren, wieder auf der
 Erde anzusiedeln.
-{% end %}
+{% </library> %}
 
 Der Beschluss des Rates lautete Vernichtung. Der Reset ist das, was die
 Verbannten daraus machten, und was der Rat übernahm, als die Vernichtung
@@ -585,9 +585,9 @@ beschreibt keine zur Eroberung neigende Zivilisation. Aber Raffinesse ist nicht
 die Abwesenheit von Meinungsverschiedenheit. Gegensätzliche Überzeugungen, stark
 genug gehegt, können dort enden, wo dieser Essay begann: in einer Waffe, die
 nicht zielen kann. Zwei Klarstellungen folgen. Die erste: Dies ist nicht die
-{% wiki(slug="ancient-astronaut-hypothesis") %}„Prä-Astronautik"{% end %}-Lesart der populären randständigen Literatur, eine Linie, die der
+{% <wiki slug="ancient-astronaut-hypothesis"> %}„Prä-Astronautik"{% </wiki> %}-Lesart der populären randständigen Literatur, eine Linie, die der
 eigene Apparat des Korpus ausdrücklich von sich weist. Es ist nicht die Sitchin-Lesart der sumerischen
-{% wiki(slug="anunnaki") %}*Anunnaki*{% end %}{{ footnote(id="12") }}, und es findet kein technisches Vokabular,
+{% <wiki slug="anunnaki"> %}*Anunnaki*{% </wiki> %}{{ <footnote id="12" /> }}, und es findet kein technisches Vokabular,
 das unter den göttlichen Namen verborgen wäre. Der Fall ruht
 allein auf der narrativen Gestalt — darauf, dass die mesopotamischen
 Flutgeschichten als Entscheidung, Vollzug und Nachprüfung gebaut sind. Die zweite: Die genaue Lektüre
@@ -641,7 +641,7 @@ Planeten bis zu den Berggipfeln bedeckt. Er beschreibt einen Schlag von der
 Heimatwelt, dessen Explosion eine Flutwelle aufwarf, die alles Leben auf der
 Landfläche des einzigen Kontinents zerstörte, mit Folgen für die Kontinente
 selbst, die der Korpus in seinem Eintrag zu
-{% wiki(slug="pangaea") %}Pangaea{% end %} behandelt. Auch diesen Bericht
+{% <wiki slug="pangaea"> %}Pangaea{% </wiki> %} behandelt. Auch diesen Bericht
 akzeptiert die etablierte Geologie nicht, und der Korpus hält die
 Meinungsverschiedenheit dort fest. Was die Geologie nicht behandelt, ist, warum
 die literarische Tradition, über vier Korpora hinweg, das Ereignis als einen
@@ -666,10 +666,10 @@ versagt hatte und nie wieder gebraucht werden darf. Henoch bewahrt die Begründu
 die die anderen verlieren, und gibt sie als Dekontamination — *heile die Erde, die
 die Wächter verderbt haben, damit seine Saat bestehe.*
 
-{% claim(type="framework", id="woh-claim-0010") %}Durch den Rahmen ist dies, was von einer realen Operation durch
+{% <claim type="framework" id="woh-claim-0010"> %}Durch den Rahmen ist dies, was von einer realen Operation durch
 Macher von hoher, aber endlicher Kapazität übrigbleibt: Eine Partei beschloss
 die Zerstörung, eine andere bewahrte eine Linie gegen diesen Beschluss, und das
-Gremium als Ganzes beschloss hinterher, es nie wieder zu tun.{% end %} Ohne den Rahmen bleibt es seltsamer und interessanter als Strafe: vier
+Gremium als Ganzes beschloss hinterher, es nie wieder zu tun.{% </claim> %} Ohne den Rahmen bleibt es seltsamer und interessanter als Strafe: vier
 Literaturen, ein Überlieferungsstrom, die die Sintflut als eine Beratung
 erinnern. Die Flut, die die Texte tatsächlich bewahren, war nie
 schlicht Zorn. Sie war eine Entscheidung, von jemandem getroffen, schlecht

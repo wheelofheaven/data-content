@@ -88,7 +88,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes keyed by 1-based index to the
-# {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "A pre-metric Persian unit of walking distance, roughly the ground covered in an hour — about 5.5 to 6 kilometers. Herodotus reckons it at thirty stades. It entered rabbinic Hebrew as the *parsah* (פַּרְסָה, plural פַּרְסָאוֹת *parsa'ot*, from Persian *farsang*) and remained the standard long-distance unit of the Babylonian Talmud." },
@@ -110,7 +110,7 @@ footnotes = [
 Sometime in the last centuries of antiquity — the exact date is one of the
 things this Explainer is about — a Hebrew writer set down the height of God.
 He did it in units. The figure is delivered by an angel, sworn like an
-affidavit, and priced in *parasangs*{{ footnote(id="1") }}, the Persian
+affidavit, and priced in *parasangs*{{ <footnote id="1" /> }}, the Persian
 league a traveler's feet knew as an hour's walk: from the seat of glory
 upward, 118 myriads; from the seat of glory downward, 118 myriads; the height
 entire, 236 myriads of thousands. The text goes on to measure the soles, the
@@ -121,13 +121,13 @@ and a span is the fullness of the whole world.
 
 Nineteen or so centuries later, in December 1973, a twenty-seven-year-old
 French motor-racing journalist named Claude Vorilhon —
-{% wiki(slug="rael") %}Raël{% end %} — reported that a being called
-{% wiki(slug="yahweh") %}Yahweh{% end %} spent six days explaining the Hebrew
+{% <wiki slug="rael"> %}Raël{% </wiki> %} — reported that a being called
+{% <wiki slug="yahweh"> %}Yahweh{% </wiki> %} spent six days explaining the Hebrew
 Bible to him inside a volcanic crater in the Auvergne. In the book he
 published the following year, the being pauses over one tradition above all
 the others:
 
-{% library(book="the-book-which-tells-the-truth", chapter=5, verse=51) %}
+{% <library book="the-book-which-tells-the-truth" chapter={5} verse={51}> %}
 Traces of the truth — there are not only in the Bible and the Gospels;
 testimonies are found in practically all the religions. The Kabbalah notably
 is one of the books richest in testimonies, but it would not have been easy
@@ -137,24 +137,24 @@ description in the Song of Songs (V) of the planet of the creators as well as
 the distance that separates it from the Earth. It is said there that the
 «height of the creator» is 236,000 «parasangs» and that the «height of his
 heels» is 30 million «parasangs».
-{% end %}
+{% </library> %}
 
 Three paragraphs later comes the flat superlative that gives this Explainer
 its title: *"The Kabbalah is the book closest to the truth"*
-({% libref(book="the-book-which-tells-the-truth", chapter=5, verse=54) %}TBWTT 5:54{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={54}> %}TBWTT 5:54{% </libref> %}).
 
 Most of the claims in the Raëlian canon are readings — a laboratory behind
-{% wiki(slug="genesis") %}Genesis{% end %}, a reset behind the
-{% wiki(slug="great-flood") %}flood{% end %}. This one is a citation. It
+{% <wiki slug="genesis"> %}Genesis{% </wiki> %}, a reset behind the
+{% <wiki slug="great-flood"> %}flood{% </wiki> %}. This one is a citation. It
 names a corpus, a chapter, two numbers, and a unit, and every element can be
 checked. Doing the checking honestly takes the whole length of this article,
 because the trail runs through the strangest text in Jewish mysticism, a
 three-way scholarly fight about its age, a millennium of theological
 embarrassment about its contents, and — at the very end — a cheap French
 paperback with a telltale translation error. The destination is worth
-stating up front: {% claim(type="inferred", id="woh-claim-0021") %}**the passage Yahweh quotes exists.** It is called the
+stating up front: {% <claim type="inferred" id="woh-claim-0021"> %}**the passage Yahweh quotes exists.** It is called the
 *Shi'ur Qomah* (Hebrew שִׁעוּר קוֹמָה, *šiʿur qômāh*, "the Measure of the
-Stature"){% end %}, and the Wheel of Heaven project has translated it in full:
+Stature"){% </claim> %}, and the Wheel of Heaven project has translated it in full:
 [*Shi'ur Qomah* — Wheel of Heaven Translation](/library/shiur-qomah-woh/).
 What the numbers *mean* is exactly the point at which the mainstream and the
 canon part ways, and this article will mark that line when it comes to it.
@@ -162,7 +162,7 @@ canon part ways, and this article will mark that line when it comes to it.
 ## What the Kabbalah is — and is not
 
 The canon's own phrasing contains a puzzle, and it begins with the word. The
-{% wiki(slug="kabbalah") %}Kabbalah{% end %} is not a book. Hebrew
+{% <wiki slug="kabbalah"> %}Kabbalah{% </wiki> %} is not a book. Hebrew
 קַבָּלָה (*qabbalah*) means "reception," "that which is received," from the
 root ק־ב־ל (*q-b-l*), "to receive" — an ordinary, working verb of the
 language (a *kabbalah* is a shop receipt in modern Israel; *kabbalat
@@ -176,7 +176,7 @@ Joshua to the Elders, the Elders to the Prophets, and the Prophets to the
 Men of the Great Assembly"* (Pirkei Avot 1:1). The tradition's
 self-description — שַׁלְשֶׁלֶת הַקַּבָּלָה, *shalshelet ha-Kabbalah*, "the
 chain of the Tradition" — reaches back through
-{% wiki(slug="moses") %}Moses{% end %} and keeps going. Alexandre Safran
+{% <wiki slug="moses"> %}Moses{% </wiki> %} and keeps going. Alexandre Safran
 (1910–2006), who was Chief Rabbi of Romania through the war years and then
 Chief Rabbi of Geneva for half a century, put the traditional claim in a
 sentence: *"The Kabbalah exceeds, in antiquity, the Revelation of Sinai; it
@@ -185,7 +185,7 @@ of Israel."* Rabbinic Judaism institutionalized the caution as much as the
 content. The early rabbis recognized two esoteric curricula — מַעֲשֵׂה
 בְּרֵאשִׁית (*ma'aseh bereshit*), "the work of creation," the secrets
 behind the first chapter of Genesis, and מַעֲשֵׂה מֶרְכָּבָה (*ma'aseh
-merkavah*), "the work of the chariot,"{{ footnote(id="3") }} the secrets
+merkavah*), "the work of the chariot,"{{ <footnote id="3" /> }} the secrets
 behind Ezekiel's throne-vision — and the Mishnah forbids expounding the
 second even before a single student, unless he is wise and understands of
 his own accord (Hagigah 2:1).
@@ -207,7 +207,7 @@ of a second-century sage, though modern scholarship attributes it
 principally to Moses de León — and it articulates the mature system: the
 unknowable infinite Godhead, אֵין סוֹף (*Ein Sof*, "Without End"),
 unfolding toward the world through ten *sefirot* arranged as the
-{% wiki(slug="tree-of-life") %}Tree of Life{% end %}. Isaac Luria's circle
+{% <wiki slug="tree-of-life"> %}Tree of Life{% </wiki> %}. Isaac Luria's circle
 at Safed rebuilt the system once more in the sixteenth century around
 cosmic catastrophe and repair. This is the library the word "Kabbalah"
 normally names — and none of it is the source of Yahweh's quotation. In
@@ -223,7 +223,7 @@ requires a word most readers will not have met.
 Between roughly the third and eighth centuries CE — the dating fight gets
 its own section below — anonymous Jewish mystics produced a body of
 writings that scholarship calls the **Hekhalot literature**, from
-הֵיכָלוֹת (*hekhalot*), "palaces" or "halls."{{ footnote(id="2") }} These
+הֵיכָלוֹת (*hekhalot*), "palaces" or "halls."{{ <footnote id="2" /> }} These
 texts describe the ascent of the initiate through seven concentric
 heavenly palaces, each with armed angelic gatekeepers, to the throne-room
 of God — the מֶרְכָּבָה (*merkavah*), the wheeled chariot-throne that the
@@ -240,7 +240,7 @@ total, permanent, unforgettable knowledge of Torah. The principal works
 carry names like *Hekhalot Rabbati* ("The Greater Palaces"), *Hekhalot
 Zutarti* ("The Lesser Palaces"), *Merkavah Rabbah* ("The Great Chariot"),
 and *3 Enoch* — and all of them are written in the names of the great
-second-century rabbis{{ footnote(id="4") }} Ishmael and Akiva, who serve
+second-century rabbis{{ <footnote id="4" /> }} Ishmael and Akiva, who serve
 the tradition as its two licensed travelers: Akiva, in the Talmud's famous
 legend, the only one of four sages to enter the *pardes* — the orchard,
 paradise — and come out whole.
@@ -271,14 +271,14 @@ reproduced from exactly there — folio 37b of the Amsterdam 1701 edition.
 
 The *Shi'ur Qomah* announces itself as testimony — a deposition, angelically
 notarized. Rabbi Ishmael reports the oath of the angel
-Metatron{{ footnote(id="8") }}:
+Metatron{{ <footnote id="8" /> }}:
 
-{% library(book="shiur-qomah-woh", chapter=1, verse=2, interlinear=true) %}
+{% <library book="shiur-qomah-woh" chapter={1} verse={2} interlinear={true}> %}
 R. Yishmael said: Metatron, the Great Prince of Testimony, said to me: I
 testify with this testimony by YHWH, the Elohim of Israel, the living and
 enduring God, exalted and great, lofty and uplifted, who rescues us and
 redeems us and delivers me from every evil thing.
-{% end %}
+{% </library> %}
 
 The text's name states its business. שִׁעוּר (*shiʿur*) is "measure,"
 "quantity," "amount" — the same word a modern Israeli uses for a school
@@ -288,31 +288,31 @@ floor of a building — and in the Aramaic of the period it can mean simply
 preferred to hear it, the measure of the body. The question the text
 answers is posed inside it, in Rabbi Ishmael's own voice:
 
-{% library(book="shiur-qomah-woh", chapter=1, verse=9, interlinear=true) %}
+{% <library book="shiur-qomah-woh" chapter={1} verse={9} interlinear={true}> %}
 R. Yishmael says: how great is the measure of the stature of the Holy One,
 blessed be He, who is concealed from all creatures.
-{% end %}
+{% </library> %}
 
 And the answer arrives under oath:
 
-{% library(book="shiur-qomah-woh", chapter=1, verse=3, interlinear=true) %}
+{% <library book="shiur-qomah-woh" chapter={1} verse={3} interlinear={true}> %}
 From the seat of his glory upward, 118 myriads, and from the seat of his
 glory downward, 118 myriads. His height is 236 myriads of thousands of
 parasangs.
-{% end %}
+{% </library> %}
 
 The symmetry — 118 up, 118 down — is deliberate, and so is the idiom, and
 following both requires two facts about how Hebrew handles numbers. First:
 the Hebrew of this literature writes no numerals. Quantities are spelled
 out in words, stacked from named blocks — the אֶלֶף (*elef*), one
 thousand, and the רִבּוֹא (*ribbo*), the myriad of ten
-thousand.{{ footnote(id="5") }} "His height is 236 myriads of thousands of
+thousand.{{ <footnote id="5" /> }} "His height is 236 myriads of thousands of
 parasangs" — רוּמֵיהּ מָאתַיִם וּשְׁלֹשִׁים וְשִׁשָּׁה רִבְבוֹת אֲלָפִים
 פַּרְסָאוֹת — therefore unpacks as 236 × 10,000 × 1,000: two billion, three
 hundred sixty million parasangs. Second: every Hebrew letter doubles as a
 number (א = 1, ב = 2, and so on up to ת = 400), which means every Hebrew
 word is also a sum — the interpretive art called
-gematria.{{ footnote(id="7") }} That is where the 236 comes from. Psalm
+gematria.{{ <footnote id="7" /> }} That is where the 236 comes from. Psalm
 147:5 praises God as גָּדוֹל אֲדוֹנֵינוּ וְרַב כֹּחַ (*gadol adoneinu
 ve-rav koaḥ*), "Great is our Lord and mighty in power" — and the letters of
 *ve-rav koaḥ* count out as ו 6 + ר 200 + ב 2 + כ 20 + ח 8 = 236. The
@@ -323,12 +323,12 @@ calves, thighs, loins, neck, skull, beard, eyes, shoulders, arms, fingers,
 toes — each with a dimension, and each with an unpronounceable name. The
 soles come first:
 
-{% library(book="shiur-qomah-woh", chapter=1, verse=10, interlinear=true) %}
+{% <library book="shiur-qomah-woh" chapter={1} verse={10} interlinear={true}> %}
 The soles of his feet fill the whole world entire, as it is said: 'Thus said
 YHWH: the skies are my throne and the land is my footstool.'
-{% end %}
+{% </library> %}
 
-In the *Sefer Raziel* recension{{ footnote(id="6") }} — the printed one, the
+In the *Sefer Raziel* recension{{ <footnote id="6" /> }} — the printed one, the
 procurable one — the height of those soles is שְׁלֹשׁ רִבְבוֹת אֲלָפִים
 פַּרְסָאוֹת (*shalosh rivevot alafim parsa'ot*): three myriads of
 thousands, thirty million parasangs. And in the Sefer Haqqomah recension —
@@ -340,7 +340,7 @@ name is Parmeseh." There is Yahweh's second figure, sitting in the
 manuscripts. The first figure is stranger and more interesting. The critical
 text says 236 myriads of thousands — 2.36 billion. Yahweh says 236,000. But
 the tradition itself already carries the truncated form: the tenth-century
-Karaite{{ footnote(id="11") }} polemicist al-Qirqisānī, quoting the text in
+Karaite{{ <footnote id="11" /> }} polemicist al-Qirqisānī, quoting the text in
 order to mock it, reports that "His height from the sole of His foot up to
 His entire stature comprises 236,000 parasangs." Copyists and hostile
 witnesses had been dropping the myriads for a thousand years before anyone
@@ -357,34 +357,34 @@ accident of homonymy or a scribe's quiet joke, that the *parsot* of his
 feet measure so many *parsa'ot*. And the text totals itself, in a
 summation that abandons precision altogether:
 
-{% library(book="shiur-qomah-woh", chapter=1, verse=39, interlinear=true) %}
+{% <library book="shiur-qomah-woh" chapter={1} verse={39} interlinear={true}> %}
 It turns out that the whole measure entire is a great-many-myriads of
 myriads of thousands of parasangs in height, and a thousand thousand
 myriads of parasangs in breadth.
-{% end %}
+{% </library> %}
 
 Two more features of the text matter for everything that follows. The first
 is its conversion table. Someone — the text stages it as Metatron
 pre-empting Rabbi Ishmael's arithmetic — defines the unit:
 
-{% library(book="shiur-qomah-woh", chapter=1, verse=31, interlinear=true) %}
+{% <library book="shiur-qomah-woh" chapter={1} verse={31} interlinear={true}> %}
 Declare the reckoning of the parasangs — how great they are. Each and every
 parasang is three miles; each and every mile is 10,000 cubits; each cubit is
 ⟨…⟩ spans by his span; and his span is the fullness of the whole world
 entire.
-{% end %}
+{% </library> %}
 
 These are divine parasangs. Each one is built out of spans, and each span is
 a universe wide. The second feature is the promise attached to knowing all
 this — the most-quoted lines of the text in the whole later tradition, and
 on their face the strangest:
 
-{% library(book="shiur-qomah-woh", chapter=1, verse=41, interlinear=true) %}
+{% <library book="shiur-qomah-woh" chapter={1} verse={41} interlinear={true}> %}
 R. Yishmael said: I and R. Akiva are guarantors in this matter — that
 whoever knows this measure of our Creator and the praise of the Holy One,
 blessed be He, is assured that he is a child of the world to come; provided
 only that he recites it as Mishnah every single day.
-{% end %}
+{% </library> %}
 
 Two sages standing surety, in the technical legal sense, for the salvation
 of anyone who *recites the measurements daily*. Whatever else this text may
@@ -397,12 +397,12 @@ first glance this is another category slip — the Song of Songs is a biblical
 book, eight chapters of love poetry, and no parasang appears anywhere in it.
 Its fifth chapter contains the bride's praise of her beloved's body:
 
-{% library(book="song-of-solomon", chapter=5, verse=10, verse_end=15) %}
+{% <library book="song-of-solomon" chapter={5} verse={10} verse_end={15}> %}
 My beloved is white and ruddy, the chiefest among ten thousand. His head is
 as the most fine gold... His hands are as rings of gold set with beryl: his
 body is as ivory work overlaid with sapphires. His legs are as pillars of
 marble, set upon sockets of fine gold.
-{% end %}
+{% </library> %}
 
 The link runs deeper than a glance shows. Second-century tradition read the
 Song's beloved as God himself, seen by all Israel at the Red Sea and at
@@ -463,7 +463,7 @@ further still, into the first two centuries. Cohen, in 1983, dismantled
 the early dating piece by piece — the Marcus parallel dissolves on
 inspection, the Origen report is secondhand — and rebuilt the case for
 composition in Babylonia in the sixth or seventh century, early in the age
-of the geonim{{ footnote(id="9") }}: late enough to quote the completed
+of the geonim{{ <footnote id="9" /> }}: late enough to quote the completed
 Talmud, early enough that Eleazar ha-Kallir, the great liturgical poet of
 Byzantine Palestine, already alludes to the text and to its psalm-verse.
 Peter Schäfer (b. 1943) — the historian of Judaism at Berlin and later
@@ -505,10 +505,10 @@ dangerously, on the warrant of Exodus 23:21, "for my name is in him" — he
 is called יהוה הַקָּטָן, "the lesser YHWH." Our text knows this figure
 intimately and handles him with precision:
 
-{% library(book="shiur-qomah-woh", chapter=1, verse=56, interlinear=true) %}
+{% <library book="shiur-qomah-woh" chapter={1} verse={56} interlinear={true}> %}
 And this youth — his stature fills the world, and the Holy One, blessed be
 He, calls him 'youth.' And this youth is Metatron, Prince of the Presence.
-{% end %}
+{% </library> %}
 
 A servant whose stature fills the world, in attendance on a Master whose
 *span* is the world: the *Shi'ur Qomah* keeps the two bodies rigorously
@@ -545,12 +545,12 @@ paradoxically transformed into its opposite: the spiritual." The text
 itself says as much at its center. Having priced the beard at a myriad and
 a half of parasangs, it stops dead before the face:
 
-{% library(book="shiur-qomah-woh", chapter=1, verse=19, interlinear=true) %}
+{% <library book="shiur-qomah-woh" chapter={1} verse={19} interlinear={true}> %}
 His beard, a myriad and 1,500 parasangs. Its name is HADRAQMASYA. And the
 appearance of the face and the appearance of the cheeks is like the form
 of a breath and in the shape of a soul; no creature is able to recognize
 it.
-{% end %}
+{% </library> %}
 
 The dissent should be heard too: David Halperin, whose *The Faces of the
 Chariot* (1988) remains the fullest account of how the merkavah tradition
@@ -564,7 +564,7 @@ categories: he, 'as it were,' is like a human being and yet hidden... God is
 transcendent and immanent, at the same time hidden and revealed." What the
 mystic actually takes away is the *names*: "the 'nonsense' is the message:
 everything consists of names." On this reading the *Shi'ur Qomah* is
-apophatic{{ footnote(id="10") }} theology conducted by overdose — liturgy
+apophatic{{ <footnote id="10" /> }} theology conducted by overdose — liturgy
 and theurgy, in Cohen's summary phrase, a daily recitation whose reward the
 two tannaim guarantee.
 
@@ -605,25 +605,25 @@ Qomah* is a garbled record of two real distances, preserved by a tradition
 that faithfully recited what it had stopped understanding — and he supplies
 the missing key, the unit:
 
-{% library(book="the-book-which-tells-the-truth", chapter=5, verse=52) %}
+{% <library book="the-book-which-tells-the-truth" chapter={5} verse={52}> %}
 The parasang, which, like the parsec, is a unit of measure, equals the
 distance that light travels in one second, that is, about 300,000
 kilometers. Our planet is at 30 million parasangs, that is, about nine
 thousand billion kilometers, or a little less than a light-year.
-{% end %}
+{% </library> %}
 
 The arithmetic is checkable. Thirty million light-seconds is
 8.99 × 10¹² kilometers — 0.95 light-years, "a little less than a light-year,"
 exactly as the book says; for scale, mainstream astronomy places the nearest
 known star, Proxima Centauri, at 4.25 light-years. The second figure is
 handled in the next breath: the 236,000 parasangs are the distance from the
-{% wiki(slug="elohim-home-planet") %}planet of the creators{% end %} to its
+{% <wiki slug="elohim-home-planet"> %}planet of the creators{% </wiki> %} to its
 own sun — 70.8 billion kilometers, says the canon, which is 473 astronomical
 units, a planet orbiting roughly sixteen times farther out than Neptune,
 around "a big star" whose greater luminosity would make such an orbit
 habitable. And the anatomical language gets a decoding rule of its own: the
 "height of the heels" is *"the distance at which his heels rest on a
-planet"* ({% libref(book="the-book-which-tells-the-truth", chapter=5, verse=53) %}TBWTT 5:53{% end %})
+planet"* ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={53}> %}TBWTT 5:53{% </libref> %})
 — the body of the Creator stands, so to speak, with its feet on Earth and
 its seat of glory at home, and the limb-measurements are stations on a
 route. Where the mystical tradition saw a body too vast to picture, the
@@ -662,7 +662,7 @@ the tradition's own chain-of-custody story — a teaching older than Sinai,
 received rather than composed, delivered to Adam by an angel according to
 the very book that carried the fragment into print — rhymes with the
 canon's account of what it actually was: information handed down from
-{% wiki(slug="elohim") %}elsewhere{% end %}, guarded by people who knew it
+{% <wiki slug="elohim"> %}elsewhere{% </wiki> %}, guarded by people who knew it
 was important long after they had forgotten why.
 
 ## What could Claude Vorilhon have known in 1973?
@@ -704,7 +704,7 @@ item.)
 who spent his Paris career writing on mysticism and had published a
 scholarly volume on the Kabbalah with Grasset in 1947, distilled his
 subject into *La Kabbale*, no. 1105 in the Que
-sais-je?{{ footnote(id="12") }} series — in print continuously from 1957,
+sais-je?{{ <footnote id="12" /> }} series — in print continuously from 1957,
 revised 1967, available in any French railway-station bookshop for a few
 francs. In it he compresses Scholem's page into one paragraph. In it, the
 hyperbolic dimensions of the Creator's body "ont leur analogie dans le
@@ -729,7 +729,7 @@ What the audit did *not* find matters just as much. No pre-1973 source —
 not Scholem, not Sérouya, not the encyclopedias, not the paleoastronautic
 literature — equates the parasang with a light-second. The historical
 parasang is six kilometers of Persian road; the
-parsec{{ footnote(id="13") }} is an unrelated coinage of 1913; the leap to
+parsec{{ <footnote id="13" /> }} is an unrelated coinage of 1913; the leap to
 "the distance light travels in one second," which turns a devotional text
 into two coherent astronomical distances, appears for the first time in
 *The Book Which Tells the Truth* itself. The skeptical reading of the audit
@@ -739,7 +739,7 @@ with an original numerological flourish on top. The canon-internal reading
 is also available, and the canon itself supplies it: Yahweh tells Vorilhon
 he was chosen in part because he lived in "a country where new ideas are
 well received"
-({% libref(book="the-book-which-tells-the-truth", chapter=1, verse=46) %}TBWTT 1:46{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={46}> %}TBWTT 1:46{% </libref> %})
 — a messenger meets his sources where his culture keeps them, and
 a being explaining an esoteric Hebrew text to a Frenchman in 1973 might
 reasonably quote it in the only form the Frenchman's world had transmitted

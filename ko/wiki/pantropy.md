@@ -25,15 +25,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "생물(특히 인간)을 본래라면 살 수 없는 환경에서 생존하도록 수정하는, 사변에서 출발해 공학이 된 실천"
-coined_by = "제임스 블리시(1921–1975), 미국의 과학소설 작가; 1952–1957년에 발표되어 *The Seedling Stars*(Gnome Press, 1957)로 묶인 단편들에서"
-etymology = "그리스어 *판*(\"모든\") + *트로페*(\"돌림, 바꿈\")로, 문자적으로 \"모든 것을 바꿈\" 또는 \"어디에나 맞도록 변형함\"이라는 뜻"
-contrast_concept = "[테라포밍](../terraforming/) — 환경을 생물에 맞게 수정함 — 같은 시기에 만들어진 용어(잭 윌리엄슨, *Astounding* 1942)"
-contemporary_research = "웨일 코넬에서 크리스토퍼 메이슨이 수행한 완보동물 DNA로 수정한 인간 세포 연구(2016년 이후); 심우주 방사선 저항을 위한 \"의지적 진화\"에 관한 NASA 관련 문헌; *Acta Astronautica*, *Astrobiology*, *Oncotarget*, *Frontiers in Physiology* 등 우주의학 학술지의 현대 논의"
-principal_target_environments = "화성(저중력, 희박한 CO₂ 대기, 강한 방사선); 심우주 이동(은하 우주선, 미세중력); 달(더 낮은 중력, 대기 없음, 월면 먼지 위험); 유로파, 엔셀라두스 등 바다 세계(지하의 수성 환경); 더 넓은 외계 행성 맥락"
-principal_modification_targets = "방사선 내성(완보동물의 Dsup 단백질, 멜라닌 경로, DNA 복구 강화); 저중력에서의 골밀도 유지; 근육 유지; 심혈관 적응; 열 내성(극한성 생물 유래 부동 단백질, 호열성 효소); 대기 내성(대체 산소 운반체, CO₂ 내성)"
-framework_position = "틀은 인류 자체를 엘로힘의 팬트로피 공학 작업의 산물로 읽음 — 인간은 엘로힘의 생물학적 형상대로 만들어졌으되 지구의 특정 조건에 맞게 조정되었으며, 창세기 1:26–27이 이 팬트로피적 기원에 관한 작전적 내용을 보존함; 합성생물학, 합성 유전체학, 생명 공학에 관한 코퍼스의 더 넓은 작업이 이 작전적 독법의 기술적 맥락을 제공함"
-relationship_to_terraforming = "팬트로피와 테라포밍은 외계 거주의 두 가지 주요 접근법임: 팬트로피는 생물을, 테라포밍은 환경을 수정함; 틀은 지구 프로젝트가 둘 다를 포함했다고 읽음 — 셋째 날(*욤* 3)의 대륙 공학은 테라포밍 작업으로, 다섯째·여섯째 날(*야밈* 5–6)의 생물학적 합성은 팬트로피 작업으로"
+rows = [
+    ["type", "생물(특히 인간)을 본래라면 살 수 없는 환경에서 생존하도록 수정하는, 사변에서 출발해 공학이 된 실천"],
+    ["coined_by", "제임스 블리시(1921–1975), 미국의 과학소설 작가; 1952–1957년에 발표되어 *The Seedling Stars*(Gnome Press, 1957)로 묶인 단편들에서"],
+    ["etymology", "그리스어 *판*(\"모든\") + *트로페*(\"돌림, 바꿈\")로, 문자적으로 \"모든 것을 바꿈\" 또는 \"어디에나 맞도록 변형함\"이라는 뜻"],
+    ["contrast_concept", "[테라포밍](../terraforming/) — 환경을 생물에 맞게 수정함 — 같은 시기에 만들어진 용어(잭 윌리엄슨, *Astounding* 1942)"],
+    ["contemporary_research", "웨일 코넬에서 크리스토퍼 메이슨이 수행한 완보동물 DNA로 수정한 인간 세포 연구(2016년 이후); 심우주 방사선 저항을 위한 \"의지적 진화\"에 관한 NASA 관련 문헌; *Acta Astronautica*, *Astrobiology*, *Oncotarget*, *Frontiers in Physiology* 등 우주의학 학술지의 현대 논의"],
+    ["principal_target_environments", "화성(저중력, 희박한 CO₂ 대기, 강한 방사선); 심우주 이동(은하 우주선, 미세중력); 달(더 낮은 중력, 대기 없음, 월면 먼지 위험); 유로파, 엔셀라두스 등 바다 세계(지하의 수성 환경); 더 넓은 외계 행성 맥락"],
+    ["principal_modification_targets", "방사선 내성(완보동물의 Dsup 단백질, 멜라닌 경로, DNA 복구 강화); 저중력에서의 골밀도 유지; 근육 유지; 심혈관 적응; 열 내성(극한성 생물 유래 부동 단백질, 호열성 효소); 대기 내성(대체 산소 운반체, CO₂ 내성)"],
+    ["framework_position", "틀은 인류 자체를 엘로힘의 팬트로피 공학 작업의 산물로 읽음 — 인간은 엘로힘의 생물학적 형상대로 만들어졌으되 지구의 특정 조건에 맞게 조정되었으며, 창세기 1:26–27이 이 팬트로피적 기원에 관한 작전적 내용을 보존함; 합성생물학, 합성 유전체학, 생명 공학에 관한 코퍼스의 더 넓은 작업이 이 작전적 독법의 기술적 맥락을 제공함"],
+    ["relationship_to_terraforming", "팬트로피와 테라포밍은 외계 거주의 두 가지 주요 접근법임: 팬트로피는 생물을, 테라포밍은 환경을 수정함; 틀은 지구 프로젝트가 둘 다를 포함했다고 읽음 — 셋째 날(*욤* 3)의 대륙 공학은 테라포밍 작업으로, 다섯째·여섯째 날(*야밈* 5–6)의 생물학적 합성은 팬트로피 작업으로"],
+]
 +++
 
 **Pantropy** is the hypothetical practice of modifying organisms — particularly humans — through **genetic engineering** or other biotechnological intervention so that they can survive and reproduce in environments otherwise inhospitable to them. The concept stands in deliberate contrast and complementarity to **terraforming**: where terraforming modifies environments to fit organisms (raising atmospheric oxygen on Mars, melting Martian polar caps, introducing photosynthetic life), pantropy modifies organisms to fit environments (engineering Mars-tolerant humans rather than Earth-tolerant Mars). The term combines the Greek roots **πᾶν** (*pan*, "all") and **τροπή** (*tropē*, "turning, changing"), giving the literal sense of "turning everything" or "transformation to fit anywhere" — a name capturing the radical breadth of biological modification the concept proposes.
@@ -216,11 +218,11 @@ The framework's adopted position on this question is open; the corpus treats the
 The framework reads the contemporary scientific development of pantropy as a real engineering practice as humanity's gradual recovery of the technology that produced humanity itself. The pattern is consistent with the broader corpus reading of contemporary scientific development as a recapitulation of the engineering programmes that the Elohim conducted on Earth approximately 25,000 years ago:
 
 - **Synthetic biology** (treated in the dedicated [Synthetic Biology](../synthetic-biology/) entry) — the engineering of biological systems with novel functions, recapitulating the broader engineering capabilities the Elohim possessed
-- **{% wiki(slug="synthetic-genomics") %}Synthetic genomics{% end %}** (treated in the dedicated [Synthetic Genomics](../synthetic-genomics/) entry) — the construction of complete genomes from synthesised oligonucleotides, recapitulating the genome-construction capabilities required for organism synthesis
+- **{% <wiki slug="synthetic-genomics"> %}Synthetic genomics{% </wiki> %}** (treated in the dedicated [Synthetic Genomics](../synthetic-genomics/) entry) — the construction of complete genomes from synthesised oligonucleotides, recapitulating the genome-construction capabilities required for organism synthesis
 - **CRISPR-Cas9 and broader gene editing** — the targeted modification of specific genome locations, recapitulating the targeted-modification capabilities required for adaptive engineering
 - **Pantropy** — the integrated application of the above capabilities to specific environmental-adaptation problems, recapitulating the Elohim's Earth project
 
-The framework's adopted position is that the contemporary recovery is at a substantially earlier stage than the Elohim's full capabilities — the Elohim had 25,000-year-advanced technology relative to the contemporary terrestrial baseline — but that {% claim(type="inferred", id="woh-claim-0065") %}the trajectory of recovery is consistent with the broader corpus reading of the **Age of Apocalypse** (the Raëlian designation for the post-1945 period, treated in the dedicated [Age of Apocalypse](../apocalypse/) entry) as the period in which humanity recovers the foundational technologies that enable the eventual reception of the Elohim's return.{% end %}
+The framework's adopted position is that the contemporary recovery is at a substantially earlier stage than the Elohim's full capabilities — the Elohim had 25,000-year-advanced technology relative to the contemporary terrestrial baseline — but that {% <claim type="inferred" id="woh-claim-0065"> %}the trajectory of recovery is consistent with the broader corpus reading of the **Age of Apocalypse** (the Raëlian designation for the post-1945 period, treated in the dedicated [Age of Apocalypse](../apocalypse/) entry) as the period in which humanity recovers the foundational technologies that enable the eventual reception of the Elohim's return.{% </claim> %}
 
 ### Pantropy and the ethical question
 

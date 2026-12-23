@@ -26,17 +26,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "נוסחה הסתברותית המבטאת את מספר הציוויליזציות החוץ־ארציות המתקשרות שניתן לגלות בשביל החלב כמכפלה של שבעה גורמים"
-formulated_by = "פרנק דרייק (1930–2022); 1 בנובמבר 1961 במצפה הרדיו־אסטרונומי הלאומי, גרין בנק, מערב וירג'יניה, לקראת כנס SETI הראשון (מפגש 'מסדר הדולפין')"
-equation = "N = R* \u00d7 fp \u00d7 ne \u00d7 fl \u00d7 fi \u00d7 fc \u00d7 L"
-parameters = "R* (קצב היווצרות הכוכבים); fp (שיעור הכוכבים שיש להם כוכבי לכת); ne (מספר כוכבי הלכת הכשירים לחיים לכל כוכב בעל כוכבי לכת); fl (שיעור כוכבי הלכת הכשירים לחיים שבהם מתפתחים חיים); fi (השיעור שבו מתפתחת תבונה); fc (השיעור שבו מתפתחת תקשורת ניתנת לגילוי); L (משך חייהן של ציוויליזציות מתקשרות)"
-principal_purpose = "סדר יום המארגן את השאלות שתוכנית SETI חייבת לעסוק בהן; 'דרך לכמת את בורותנו' (דרייק) — ולא בעיקר כלי לחישוב"
-parameter_constraint_status = "האיברים האסטרונומיים (R*,‏ fp,‏ ne) מוגבלים היטב מאז מהפכת כוכבי הלכת החוץ־שמשיים של 1995; האיברים הביולוגיים והציוויליזציוניים (fl,‏ fi,‏ fc,‏ L) נותרו שנויים במחלוקת"
-principal_reformulations = "משוואת הסמנים הביולוגיים של שרה סיגר (2013); הניסוח הארכאולוגי מחדש של פרנק וסאליבן (2016); ניתוח אי־הוודאות של סנדברג, דרקסלר ואורד (2018)"
-principal_framing_question = "פרדוקס פרמי (1950): אם הערכים האופטימיים של המשוואה מרמזים על גלקסיה מלאה בציוויליזציות, מדוע איננו צופים באף אחת?"
-corpus_position = "המסגרת מתייחסת למשוואה כמדע תקין אך קוראת את פרדוקס פרמי שהיא מעוררת כפתור כבר — המגע עם האלוהים, המדווח במקור הראליאני, קובע ש־N גדול מאחד במקום להשאירו להערכה"
-distinguished_from = "תוכנית SETI הרחבה (המשוואה היא חלק אחד ממנה); פרדוקס פרמי (השאלה שמעוררים הערכים האופטימיים של המשוואה); משוואת סיגר (ממוקדת בסמנים ביולוגיים, 2013); המשוואה הארכאולוגית של פרנק וסאליבן (ציוויליזציות עבר ולא הווה, 2016)"
-status_in_framework = "Substantive contemporary scientific formulation engaged within corpus framework's broader astrobiology engagement; principal resolution to Fermi Paradox articulated through alliance-contact framework"
+rows = [
+    ["type", "נוסחה הסתברותית המבטאת את מספר הציוויליזציות החוץ־ארציות המתקשרות שניתן לגלות בשביל החלב כמכפלה של שבעה גורמים"],
+    ["formulated_by", "פרנק דרייק (1930–2022); 1 בנובמבר 1961 במצפה הרדיו־אסטרונומי הלאומי, גרין בנק, מערב וירג'יניה, לקראת כנס SETI הראשון (מפגש 'מסדר הדולפין')"],
+    ["equation", "N = R* \u00d7 fp \u00d7 ne \u00d7 fl \u00d7 fi \u00d7 fc \u00d7 L"],
+    ["parameters", "R* (קצב היווצרות הכוכבים); fp (שיעור הכוכבים שיש להם כוכבי לכת); ne (מספר כוכבי הלכת הכשירים לחיים לכל כוכב בעל כוכבי לכת); fl (שיעור כוכבי הלכת הכשירים לחיים שבהם מתפתחים חיים); fi (השיעור שבו מתפתחת תבונה); fc (השיעור שבו מתפתחת תקשורת ניתנת לגילוי); L (משך חייהן של ציוויליזציות מתקשרות)"],
+    ["principal_purpose", "סדר יום המארגן את השאלות שתוכנית SETI חייבת לעסוק בהן; 'דרך לכמת את בורותנו' (דרייק) — ולא בעיקר כלי לחישוב"],
+    ["parameter_constraint_status", "האיברים האסטרונומיים (R*,‏ fp,‏ ne) מוגבלים היטב מאז מהפכת כוכבי הלכת החוץ־שמשיים של 1995; האיברים הביולוגיים והציוויליזציוניים (fl,‏ fi,‏ fc,‏ L) נותרו שנויים במחלוקת"],
+    ["principal_reformulations", "משוואת הסמנים הביולוגיים של שרה סיגר (2013); הניסוח הארכאולוגי מחדש של פרנק וסאליבן (2016); ניתוח אי־הוודאות של סנדברג, דרקסלר ואורד (2018)"],
+    ["principal_framing_question", "פרדוקס פרמי (1950): אם הערכים האופטימיים של המשוואה מרמזים על גלקסיה מלאה בציוויליזציות, מדוע איננו צופים באף אחת?"],
+    ["corpus_position", "המסגרת מתייחסת למשוואה כמדע תקין אך קוראת את פרדוקס פרמי שהיא מעוררת כפתור כבר — המגע עם האלוהים, המדווח במקור הראליאני, קובע ש־N גדול מאחד במקום להשאירו להערכה"],
+    ["distinguished_from", "תוכנית SETI הרחבה (המשוואה היא חלק אחד ממנה); פרדוקס פרמי (השאלה שמעוררים הערכים האופטימיים של המשוואה); משוואת סיגר (ממוקדת בסמנים ביולוגיים, 2013); המשוואה הארכאולוגית של פרנק וסאליבן (ציוויליזציות עבר ולא הווה, 2016)"],
+    ["status_in_framework", "Substantive contemporary scientific formulation engaged within corpus framework's broader astrobiology engagement; principal resolution to Fermi Paradox articulated through alliance-contact framework"],
+]
 +++
 
 **The Drake equation** is a formula for estimating the number of communicative
@@ -178,10 +180,10 @@ remained on Earth in continuing relationship with humanity — stayed close to t
 human population and the home world supervised from a distance. On this reading
 the galaxy is not empty; it is discreet.
 
-The equation keeps its value even so. {% claim(type="inferred", id="woh-claim-0067") %}Its four unconstrained terms —
+The equation keeps its value even so. {% <claim type="inferred" id="woh-claim-0067"> %}Its four unconstrained terms —
 f<sub>l</sub>, f<sub>i</sub>, f<sub>c</sub>, and L — describe the *general*
 galactic population, and about that broader census the framework claims no
-special knowledge.{% end %} The Elohim are one known civilization, not a survey of the
+special knowledge.{% </claim> %} The Elohim are one known civilization, not a survey of the
 Milky Way (the corpus reading of the wider field of civilizations is developed in
 [Cosmic Competition](../cosmic-competition/)). The framework resolves Earth's own
 case without pretending to have solved the equation for everyone else's.

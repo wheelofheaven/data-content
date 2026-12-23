@@ -26,15 +26,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "מושג־על ראליאני; שבע ההנחיות הפוליטיות־דתיות־תרבותיות העיקריות שמסר יהוה לוורילון במגע של דצמבר 1973"
-principal_source = "*הספר המגלה את האמת* (וורילון, 1974), הפרק השישי; *החייזרים לקחו אותי לכוכב שלהם* (וורילון, 1975), הקטע 'המפתחות'; *בואו נקבל את פני החייזרים* (וורילון, 1979); מקובץ ב־*מסר מהמתכננים* (2005)"
-the_seven_commandments = "(1) גניוקרטיה — ממשל מדיני; (2) הומניטריזם — רכוש וירושה; (3) ממשלה עולמית — תיאום מדיני; (4) פירוז — שלום; (5) המדע כדת — דתי־תרבותי; (6) טיפוח הטלפתיה — התפתחות קוגניטיבית; (7) הבהרות מטפיזיות — דוקטרינרי־קוסמולוגי"
-source_textual_structure = "הפרק השישי המקורי מ־1974: ארבעה קטעים (גאוניוקרטיה, הומניטריזם, ממשלה עולמית, משימתך), כש'משימתך' מתווה את המשימה המוסדית הראליאנית בנפרד מן המצוות המבניות; המנייה בת שבעת הסעיפים היא איחוד מאוחר יותר הנאמן לקורפוס הרחב"
-mosaic_decalogue_parallel = "מוצמד לעשרת הדיברות של משה מעידן הטלה (שמות כ 1–17; דברים ה 6–21) כניסוח היורש של עידן הדלי; שניהם נמסרו על ידי יהוה; המעבר הוא מאיסור אתי־אישי ('לא תעשה') לבנייה קולקטיבית־ציוויליזציונית ('תפתחו')"
-distinguished_from = "עשרת הדיברות של משה (הניסוח המקביל של עידן הטלה); המשימה הראליאנית (המשימה המוסדית שהופרדה בקטע 'משימתך' של 1974); השגרירות (דרישת הבנייה הספציפית); האפוקליפסה (רגע הסף); תור הזהב (צורת החיים שיישום מלא אמור להניב)"
-parallel_traditions = "עשרת הדיברות של משה; קובץ הקדושה וחוקת דברים; הדרשה על ההר; חמשת עמודי האסלאם; הדרך המתומנת וחמשת הכללים הבודהיסטיים; הפורושרתות ההינדיות; חמשת היחסים הקונפוציאניים; *המדינה* ו*החוקים* של אפלטון; המסורת האוטופית (מור, בייקון, קמפנלה); תוכניות ההשכלה, הסוציאליזם והדמוקרטיה; ההכרזה לכל באי עולם בדבר זכויות האדם (1948); יעדי הפיתוח בר־הקיימא של האו״ם (2015)"
-status_in_framework = "מושג־על יסודי המכנס את שבעת רכיבי התוכנית של עידן הדלי; נושא משקל בארכיטקטורה האסכטולוגית והקוסמולוגית של הקורפוס"
-contingent_implementation = "לא שינוי מוסדי מיידי אלא כיוון שאליו יש לצמוח לאורך מאות שנים; ארגון מחדש חברתי־פוליטי־תרבותי ארוך טווח בקנה מידה פלנטרי"
+rows = [
+    ["type", "מושג־על ראליאני; שבע ההנחיות הפוליטיות־דתיות־תרבותיות העיקריות שמסר יהוה לוורילון במגע של דצמבר 1973"],
+    ["principal_source", "*הספר המגלה את האמת* (וורילון, 1974), הפרק השישי; *החייזרים לקחו אותי לכוכב שלהם* (וורילון, 1975), הקטע 'המפתחות'; *בואו נקבל את פני החייזרים* (וורילון, 1979); מקובץ ב־*מסר מהמתכננים* (2005)"],
+    ["the_seven_commandments", "(1) גניוקרטיה — ממשל מדיני; (2) הומניטריזם — רכוש וירושה; (3) ממשלה עולמית — תיאום מדיני; (4) פירוז — שלום; (5) המדע כדת — דתי־תרבותי; (6) טיפוח הטלפתיה — התפתחות קוגניטיבית; (7) הבהרות מטפיזיות — דוקטרינרי־קוסמולוגי"],
+    ["source_textual_structure", "הפרק השישי המקורי מ־1974: ארבעה קטעים (גאוניוקרטיה, הומניטריזם, ממשלה עולמית, משימתך), כש'משימתך' מתווה את המשימה המוסדית הראליאנית בנפרד מן המצוות המבניות; המנייה בת שבעת הסעיפים היא איחוד מאוחר יותר הנאמן לקורפוס הרחב"],
+    ["mosaic_decalogue_parallel", "מוצמד לעשרת הדיברות של משה מעידן הטלה (שמות כ 1–17; דברים ה 6–21) כניסוח היורש של עידן הדלי; שניהם נמסרו על ידי יהוה; המעבר הוא מאיסור אתי־אישי ('לא תעשה') לבנייה קולקטיבית־ציוויליזציונית ('תפתחו')"],
+    ["distinguished_from", "עשרת הדיברות של משה (הניסוח המקביל של עידן הטלה); המשימה הראליאנית (המשימה המוסדית שהופרדה בקטע 'משימתך' של 1974); השגרירות (דרישת הבנייה הספציפית); האפוקליפסה (רגע הסף); תור הזהב (צורת החיים שיישום מלא אמור להניב)"],
+    ["parallel_traditions", "עשרת הדיברות של משה; קובץ הקדושה וחוקת דברים; הדרשה על ההר; חמשת עמודי האסלאם; הדרך המתומנת וחמשת הכללים הבודהיסטיים; הפורושרתות ההינדיות; חמשת היחסים הקונפוציאניים; *המדינה* ו*החוקים* של אפלטון; המסורת האוטופית (מור, בייקון, קמפנלה); תוכניות ההשכלה, הסוציאליזם והדמוקרטיה; ההכרזה לכל באי עולם בדבר זכויות האדם (1948); יעדי הפיתוח בר־הקיימא של האו״ם (2015)"],
+    ["status_in_framework", "מושג־על יסודי המכנס את שבעת רכיבי התוכנית של עידן הדלי; נושא משקל בארכיטקטורה האסכטולוגית והקוסמולוגית של הקורפוס"],
+    ["contingent_implementation", "לא שינוי מוסדי מיידי אלא כיוון שאליו יש לצמוח לאורך מאות שנים; ארגון מחדש חברתי־פוליטי־תרבותי ארוך טווח בקנה מידה פלנטרי"],
+]
 +++
 
 **The New Commandments** are, in the Wheel of Heaven framework, the seven
@@ -61,10 +63,10 @@ proposals. Each names a dimension of the same Aquarian-age reorganization, and
 each has, or will have, its own dedicated entry; the summaries below give only
 enough to place them.
 
-**1. [Geniocracy](../geniocracy/) — governance.** {% claim(type="framework", id="woh-claim-0032") %}A "selective democracy" that
+**1. [Geniocracy](../geniocracy/) — governance.** {% <claim type="framework" id="woh-claim-0032"> %}A "selective democracy" that
 ties political eligibility to measured intelligence: voting for those at least
 ten percent above the population average, eligibility for office for those at
-least fifty percent above.{% end %} The source argues the case through the
+least fifty percent above.{% </claim> %} The source argues the case through the
 cells-of-the-body metaphor — the foot does not vote on what the hand should
 lift — and through the example of Copernicus, condemned by a majority that
 lacked the knowledge to judge him.
@@ -192,9 +194,9 @@ socio-political-cultural core of a larger Aquarian-age plan that also includes
 the Mission and [Embassy](../embassy/) (the institutional task
 set apart in 1974), the [Apocalypse](../apocalypse/) as the threshold the age
 must navigate, and the [Golden Age](../golden-age/) as the form of life that
-full implementation is meant to produce. {% claim(type="framework", id="woh-claim-0033") %}The related doctrines of
+full implementation is meant to produce. {% <claim type="framework" id="woh-claim-0033"> %}The related doctrines of
 [Paradism](../paradism/) and [Cyberparadism](../cyberparadism/) work out the
-post-scarcity, post-money end-state toward which Humanitarianism points.{% end %}
+post-scarcity, post-money end-state toward which Humanitarianism points.{% </claim> %}
 
 ## Comparative and critical perspectives
 

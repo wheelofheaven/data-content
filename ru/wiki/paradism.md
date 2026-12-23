@@ -25,22 +25,24 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Socio-economic concept; principal New Commandments program-component articulating post-scarcity post-money society through advanced automation"
-principal_source = "*Инопланетяне забрали меня на свою планету* (Ворильон, 1975), материал «Встретим инопланетян», подраздел «Общество и правительство»; сводное *Послание от Создателей* (2005), раздел «Рай на Земле»; дальнейшая трактовка в корпусе — в главе хронологии об Эпохе Водолея и в материале о Золотом веке"
-core_corpus_articulation = "Общество постдефицита, полной автоматизации и без денег — по образу родной планеты Элохим; передовая автоматизация и системы ИИ заменяют человеческий чёрный труд; люди освобождаются для самореализации, творчества и интеллектуального поиска"
-principal_mechanism = "Advanced automation (biological robots, AI systems, robotic infrastructure) performing all menial labor; abundance-distribution replacing scarcity-allocation; post-money society eliminating monetary exchange"
-post_capitalism_post_communism_framing = "Парадизм как третий путь; капитализм отвергается (порабощает деньгами, выгоден немногим); коммунизм отвергается (ставит равенство выше свободы); парадизм сохраняет свободу и различия, устраняя материальный дефицит"
-transitional_vs_realized = "Переходный парадизм сохраняет дифференцированное вознаграждение за дифференцированный вклад; полностью осуществлённый парадизм (полностью автоматизированное будущее) целиком устраняет деньги"
-new_commandments_integration = "Главная составляющая программы Эпохи Водолея, интегрированная с гениократией, гуманитаризмом, киберпарадизмом, мировым правительством, демилитаризацией, наукой как религией, развитием телепатии и метафизическими разъяснениями"
-organizational_engagement = "Движение «Парадизм» (paradism.org) — отделившаяся просветительская организация, продвигающая это учение, отдельная от Движения за всемирную гениократию и действующая параллельно ему"
-contemporary_parallels = "Экономика постдефицита (Фрейз, Райх); «Полностью автоматизированный роскошный коммунизм» (Бастани); безусловный базовый доход; трансгуманизм (Бостром, Курцвейл); дискурс технологической сингулярности; утопически-социалистическая традиция (Моррис, Беллами); безденежное общество Федерации из «Звёздного пути»"
-status_in_framework = "Главная составляющая программы эпохи Водолея; рабочая форма постдефицитного содержания Золотого века; третий путь в сравнении с экономическими системами XX века"
+rows = [
+    ["type", "Socio-economic concept; principal New Commandments program-component articulating post-scarcity post-money society through advanced automation"],
+    ["principal_source", "*Инопланетяне забрали меня на свою планету* (Ворильон, 1975), материал «Встретим инопланетян», подраздел «Общество и правительство»; сводное *Послание от Создателей* (2005), раздел «Рай на Земле»; дальнейшая трактовка в корпусе — в главе хронологии об Эпохе Водолея и в материале о Золотом веке"],
+    ["core_corpus_articulation", "Общество постдефицита, полной автоматизации и без денег — по образу родной планеты Элохим; передовая автоматизация и системы ИИ заменяют человеческий чёрный труд; люди освобождаются для самореализации, творчества и интеллектуального поиска"],
+    ["principal_mechanism", "Advanced automation (biological robots, AI systems, robotic infrastructure) performing all menial labor; abundance-distribution replacing scarcity-allocation; post-money society eliminating monetary exchange"],
+    ["post_capitalism_post_communism_framing", "Парадизм как третий путь; капитализм отвергается (порабощает деньгами, выгоден немногим); коммунизм отвергается (ставит равенство выше свободы); парадизм сохраняет свободу и различия, устраняя материальный дефицит"],
+    ["transitional_vs_realized", "Переходный парадизм сохраняет дифференцированное вознаграждение за дифференцированный вклад; полностью осуществлённый парадизм (полностью автоматизированное будущее) целиком устраняет деньги"],
+    ["new_commandments_integration", "Главная составляющая программы Эпохи Водолея, интегрированная с гениократией, гуманитаризмом, киберпарадизмом, мировым правительством, демилитаризацией, наукой как религией, развитием телепатии и метафизическими разъяснениями"],
+    ["organizational_engagement", "Движение «Парадизм» (paradism.org) — отделившаяся просветительская организация, продвигающая это учение, отдельная от Движения за всемирную гениократию и действующая параллельно ему"],
+    ["contemporary_parallels", "Экономика постдефицита (Фрейз, Райх); «Полностью автоматизированный роскошный коммунизм» (Бастани); безусловный базовый доход; трансгуманизм (Бостром, Курцвейл); дискурс технологической сингулярности; утопически-социалистическая традиция (Моррис, Беллами); безденежное общество Федерации из «Звёздного пути»"],
+    ["status_in_framework", "Главная составляющая программы эпохи Водолея; рабочая форма постдефицитного содержания Золотого века; третий путь в сравнении с экономическими системами XX века"],
+]
 +++
 
-{% claim(type="framework", id="woh-claim-0033") %}**Paradism** is the Raëlian doctrine of a post-scarcity, fully automated, moneyless
+{% <claim type="framework" id="woh-claim-0033"> %}**Paradism** is the Raëlian doctrine of a post-scarcity, fully automated, moneyless
 society — a civilisation in which machines perform all necessary work, material
 scarcity is abolished, and people are freed from wage-labour to think, create, and
-fulfil themselves.{% end %} In the Wheel of Heaven framework it is read as the socio-economic
+fulfil themselves.{% </claim> %} In the Wheel of Heaven framework it is read as the socio-economic
 shape of the [Golden Age](../golden-age/): the form Aquarian-age society takes once
 automation is carried through to its conclusion, modelled on the world of the
 [Elohim](../elohim/), whose home planet the canon describes as already organised

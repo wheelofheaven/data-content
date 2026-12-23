@@ -78,7 +78,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes keyed by 1-based index to the
-# {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "Das Tetragrammaton — griechisch für ‚vier Buchstaben' — ist der hebräische Name, geschrieben יהוה: *jod–he–waw–he*, YHWH. Die biblisch-hebräische Schrift verzeichnete keine Vokale, sodass die ursprüngliche Aussprache rekonstruiert ist, herkömmlich als *Yahweh*. Beide *h*-Buchstaben des Namens sind der Buchstabe *he* (ה) — eine Tatsache, die sich als tragend für die untenstehende Prüfung erweist." },
@@ -121,15 +121,15 @@ folgten, eines pro Jahr, ein Bogen, den seine Leser als Eden Series kennen:
 *The Scars of Eden* (2021), *Echoes of Eden* (2022), *The Eden Conspiracy*
 (2023), *The Invasion of Eden* (2024), *The Eden Enigma* (2025). Unterwegs
 wurde er, gemeinsam mit dem italienischen Übersetzer
-{% wiki(slug="biglino-method") %}Mauro Biglino{% end %}, zu einer der beiden
+{% <wiki slug="biglino-method"> %}Mauro Biglino{% </wiki> %}, zu einer der beiden
 folgenreichsten lebenden Stimmen jener neu deutenden Tradition, die dieses
-Projekt {% wiki(slug="neo-euhemerism") %}Neo-Euhemerismus{% end %} nennt —
+Projekt {% <wiki slug="neo-euhemerism"> %}Neo-Euhemerismus{% </wiki> %} nennt —
 die Lesart der Götter der antiken Erzählung als kulturelle Erinnerung an
 reale, technologische Besucher.
 
 Sechsundvierzig Jahre vor der Frisbee-Verletzung berichtete ein
 französischer Motorsportjournalist namens Claude Vorilhon —
-{% wiki(slug="rael") %}Raël{% end %} —, dass ihm die Bedeutung eben dieser
+{% <wiki slug="rael"> %}Raël{% </wiki> %} —, dass ihm die Bedeutung eben dieser
 Genesis-Verse unmittelbar, über sechs Tage hinweg, von einem der Wesen
 erklärt wurde, die sie beschreiben. Das 1974 veröffentlichte Werk,
 [*Das Buch, das die Wahrheit
@@ -282,7 +282,7 @@ Sein Beleg für das ganze Programm — er nennt ihn „the smoking gun" — ist 
 Bundesversammlung zu Sichem, wo Josua den Stämmen die Wahl vorlegt: Legt die
 *elohim* ab, denen eure Vorfahren jenseits des Stroms und in Ägypten
 dienten, und dient Yahweh
-({% libref(book="joshua", chapter=24, verse=14) %}Josua 24,14–15{% end %}).
+({% <libref book="joshua" chapter={24} verse={14}> %}Josua 24,14–15{% </libref> %}).
 Hier können *elohim* und Yahweh nicht derselbe Bezug sein; der Vers stellt
 einen Mächtigen dar, der Ausschließlichkeit gegen die anderen fordert — eben
 jene Wesen, bemerkt Wallis, „aus Abrahams sumerischem Erbe, deren
@@ -294,11 +294,11 @@ Hypothese, bereits 1974 — *„Elohim ist im Hebräischen der Plural von Eloha"
 gehört zu seinen meistwiederholten Beobachtungen, und seine Glosse zum Wort
 ist funktional statt etymologisch: *„Elohim, das bedeutet wörtlich «jene, die
 vom Himmel kamen»"*
-({% libref(book="the-book-which-tells-the-truth", chapter=3, verse=251) %}TBWTT 3:251{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={251}> %}TBWTT 3:251{% </libref> %}).
 Jean Sendy hatte das philologische Argument bis 1969 auf Französisch
 aufgebaut; Biglino baute es 2010 aus dem Hebräischen neu auf; der eigene
-{% wiki(slug="list-of-etymological-readings") %}Katalog etymologischer
-Lesarten{% end %} des Projekts trägt den ganzen Apparat. Was Wallis
+{% <wiki slug="list-of-etymological-readings"> %}Katalog etymologischer
+Lesarten{% </wiki> %} des Projekts trägt den ganzen Apparat. Was Wallis
 hinzufügt, ist *Herkunft*: dieselbe Lesart, von innerhalb des Priesterseminars
 erreicht, von einem Mann, der darauf trainiert war, ihr zu widerstehen, und
 der seinen Widerstand Schritt für Schritt dokumentiert. Das Wiki des Korpus
@@ -307,9 +307,9 @@ anglophonen Popularisierer des Biglino-nahen Ansatzes", der „die
 philologische Methode auf die breitere christliche Texttradition ausdehnt".
 Was die Vielheit selbst betrifft, so ist es wert, klar zu sagen: Selbst die
 etablierte Forschung steht Wallis näher, als beiläufige Leser vermuten: Der
-göttliche Rat{{ footnote(id="8") }} — die Versammlung von Elohim in Psalm 82,
+göttliche Rat{{ <footnote id="8" /> }} — die Versammlung von Elohim in Psalm 82,
 die Aufteilung der Völker unter die Söhne der Elohim in Deuteronomium
-32,8–9{{ footnote(id="9") }} — ist Lehrbuchstoff. Die Vielheit steht bei
+32,8–9{{ <footnote id="9" /> }} — ist Lehrbuchstoff. Die Vielheit steht bei
 jeder Lesart im Text. Strittig ist allein, was die pluralen Wesen *waren*.
 
 ## Ein Drache namens Yahweh
@@ -343,10 +343,10 @@ Was er in dieser Liste bemerkt hat, ist ein Klang. Kukulkan, Ququmatz,
 Quetzalcoatl; die iberische Coca; die japanischen Kuraokami und Ikuchi; die
 albanische Kucedra; der georgische Kholkhis; der ägyptische Akhekh — ein
 wiederkehrendes *k-k*-Schlagen, das durch die Drachennamen unverwandter
-Sprachen von Mesoamerika bis Japan läuft. Der Name YHWH{{ footnote(id="1") }}
+Sprachen von Mesoamerika bis Japan läuft. Der Name YHWH{{ <footnote id="1" /> }}
 mit seinen zwei fast stummen *h* scheint Welten entfernt, und hier greift
 Wallis zur historischen Phonologie. Laute erweichen mit der Zeit; harte
-Verschlusslaute lenieren zu Reibelauten{{ footnote(id="3") }}; und in der
+Verschlusslaute lenieren zu Reibelauten{{ <footnote id="3" /> }}; und in der
 älteren semitischen Lautwelt, argumentiert er, war das *h* kein Flüstern:
 
 > Dieser Vorgang der Lauterweichung heißt Affrikation. Dasselbe ist mit dem
@@ -368,7 +368,7 @@ Verschlusslaute lenieren zu Reibelauten{{ footnote(id="3") }}; und in der
 Ausgangsbeobachtung, dass YHWH als Name eines Fremden in die Geschichte
 eintritt: Mose, in Midian, erkennt ihn nicht, und das Wesen, das ihn trägt,
 beantwortet die Bitte um Identifikation mit einer Nicht-Antwort. Wallis'
-Schluss ist, dass der Name ein Lehnwort{{ footnote(id="2") }} ist — und dann
+Schluss ist, dass der Name ein Lehnwort{{ <footnote id="2" /> }} ist — und dann
 etwas Selteneres als ein Lehnwort:
 
 > Genau so tritt das Wort Yahweh im hebräischen Kanon auf. Wir müssen YHWH,
@@ -405,7 +405,7 @@ gestellt:
 
 Von dort aus breitet sich die Identifikation durch den Kanon der Yahweh-Texte
 aus. Die Seraphim werden zu „fliegenden Schlangen, bekannt für ihr Feuer".
-Die bronzene Schlange{{ footnote(id="10") }}, die Mose auf Yahwehs Befehl
+Die bronzene Schlange{{ <footnote id="10" /> }}, die Mose auf Yahwehs Befehl
 aufrichtet — und die Israel jahrhundertelang verehrt, bis Hiskia sie
 zerschlägt —, wird zu Yahwehs eigenem Bild, ihre Zerstörung zu „einer
 bewussten und radikalen Umetikettierung von YHWH selbst". Der Rauch aus
@@ -433,7 +433,7 @@ Als historische Phonologie übersteht die Ableitung die Prüfung nicht, und das
 entscheidende Problem ist ein einziger Buchstabe. Das Ursemitische besaß
 tatsächlich einen velaren Reibelaut — den deutschen *ach*-Laut, den Wallis
 anführt — neben einem pharyngalen und einem einfachen glottalen
-*h*.{{ footnote(id="4") }} Aber das Hebräische ordnete jene drei Laute zwei
+*h*.{{ <footnote id="4" /> }} Aber das Hebräische ordnete jene drei Laute zwei
 Buchstaben zu und führte die Buchhaltung genau: Der velare und der pharyngale
 verschmolzen zu *ḥet* (ח); das glottale *h* blieb *he* (ה). Der Name יהוה
 wird mit *he* geschrieben, zweimal. Ein hebräischer Name, dessen ältere Form
@@ -449,14 +449,14 @@ Schreibungen, Kognaten in verwandten Sprachen —, und keiner wird geboten. Die
 Vergleichsfälle haben ihre eigenen Schwierigkeiten: Die *k-k*-Drachenliste
 mischt Sprachen ohne genetische Verwandtschaft (Maya, Japanisch, Albanisch,
 Georgisch), wo Ähnlichkeit zwischen kurzen Namen eher der statistische
-Normalfall als ein Signal ist; und Akhekh selbst{{ footnote(id="7") }} ist im
+Normalfall als ein Signal ist; und Akhekh selbst{{ <footnote id="7" /> }} ist im
 ägyptologischen Befund ein Statist — ein fabelhaftes geflügeltes Wüstenwesen,
 das in Budges viktorianischen Kompilationen mit Set verbunden ist, „Drache"
 per großzügiger Glosse, nie ein Nationalgott Ägyptens und nie in der
 Hebräischen Bibel genannt. Die etablierte Forschung ihrerseits hat eine
-funktionierende Ableitung von YHWH aus dem Verb „sein"{{ footnote(id="5") }}
+funktionierende Ableitung von YHWH aus dem Verb „sein"{{ <footnote id="5" /> }}
 und eine Spur harter Belege — die Schasu von YHW in ägyptischen Listen des
-14. Jahrhunderts v. Chr.{{ footnote(id="6") }} —, die genau auf die Region,
+14. Jahrhunderts v. Chr.{{ <footnote id="6" /> }} —, die genau auf die Region,
 Midian, weist, wo Wallis' eigene Nacherzählung das erste Auftreten des Namens
 ansiedelt. Es ist eine echte Kuriosität von *The Eden Conspiracy*, dass er
 vor der Tür der midianitischen Hypothese steht, ihre Kulisse beschreibt und an
@@ -487,9 +487,9 @@ ganz unabhängig von Akhekh auf eigenen Beinen:
 Lässt man den Namen Akhekh beiseite, so ist jeder andere Punkt auf dieser
 Liste solide: Der König von Israel sendet tatsächlich zu Baal-Zebub von Ekron
 um eine Prognose und wird getadelt, weil er die örtliche Autorität umgeht
-({% libref(book="2-kings", chapter=1, verse=3) %}2. Könige 1{% end %});
+({% <libref book="2-kings" chapter={1} verse={3}> %}2. Könige 1{% </libref> %});
 Daniels Bote wird tatsächlich vom „Fürsten von Persien" aufgehalten
-({% libref(book="daniel", chapter=10, verse=13) %}Daniel 10,13{% end %});
+({% <libref book="daniel" chapter={10} verse={13}> %}Daniel 10,13{% </libref> %});
 Deuteronomium 32 teilt die Völker tatsächlich unter die Söhne der Elohim auf,
 mit Jakob als Yahwehs Anteil. Wallis' Drache ist eine lebhafte Verpackung um
 eine nüchterne Beobachtung, die die Forschung zum göttlichen Rat in ihrem
@@ -511,7 +511,7 @@ Zone" innerhalb einer Region namens Eden, angesiedelt nahe abbaubaren
 Mineralvorkommen, ihre menschlichen Bewohner unter Anweisung. Der Kanon liest
 dieselbe Umzäunung als das Labor und den Wohnort des Israel-Teams — des
 eines der brillantesten, wenn nicht des brillantesten der Schöpferteams
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=28) %}TBWTT 2:28{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={28}> %}TBWTT 2:28{% </libref> %}).
 Beide Lesarten nehmen die Mineralienübersicht von Genesis 2 als
 betrieblichen Detailpunkt, für den die Theologie nie eine Verwendung hatte.
 
@@ -521,11 +521,11 @@ Erkenntnis eine Führungsentscheidung von Machern, die ihre Belegschaft
 dass sie eine Bedrohung darstellt", haben wollten. Die Fassung des Kanons ist
 ein bestimmter Befehl mit bestimmtem Geltungsbereich:
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=30) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={30}> %}
 Das heißt: Ihr dürft alles lernen, was ihr wollt, alle Bücher lesen, die wir
 hier zu eurer Verfügung haben, aber rührt die wissenschaftlichen Bücher nicht
 an, oder ihr werdet sterben.
-{% end %}
+{% </library> %}
 
 **Die Schlange als abtrünnige Macher.** Dies ist die tiefste der
 Konvergenzen. Wallis liest die Schlange von Genesis 3 als eine
@@ -535,21 +535,21 @@ Reihe brach, um die Menschen aufzuwerten, und dafür auf die Erde verbannt
 wurde. Der Bericht des Kanons, als Erzählung statt als Schlussfolgerung
 geliefert:
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=35) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={35}> %}
 Unter all den Wissenschaftlern dieses Teams wollten einige wenige, die ihre
 kleinen Menschen, ihre „Geschöpfe", zutiefst liebten, diesen Kindern eine
 vollständige Bildung geben und sie zu Wissenschaftlern wie sich selbst
 machen. Sie sagten diesen jungen Leuten, die fast erwachsen waren, dass sie
 wissenschaftliche Studien betreiben könnten und so stark sein würden wie ihre
 Schöpfer.
-{% end %}
+{% </library> %}
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=39) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={39}> %}
 Die „Schlange" — jene kleine Gruppe von Schöpfern, die Adam und Eva die
 Wahrheit hatten lehren wollen — wurde von der Regierung des ursprünglichen
 Planeten dazu verurteilt, im Exil auf der Erde zu leben, während die übrigen
 Schöpfer ihre Experimente einstellen und die Erde verlassen mussten.
-{% end %}
+{% </library> %}
 
 In *The Invasion of Eden* greift Wallis zu einer chinesischen Geschichte, um
 dieselbe Gestalt sichtbar zu machen — die vier Drachen, die sahen, dass „der
@@ -560,8 +560,8 @@ Punkt für Punkt der Genesis zu, einschließlich „eines drakonischen Agenten,
 der aus der Reihe bricht, um die Lage der Menschen zu verbessern", und „der
 Verbannung des drakonischen Helfers der Menschheit ins Exil auf der Erde".
 Leser dieses Projekts werden diesen Bogen genau wiedererkennen: Es ist die
-Laufbahn der {% wiki(slug="lucifer") %}Luzifer{% end %}-Fraktion — der
-{% wiki(slug="serpent") %}Schlange{% end %} von Genesis 3 —, wie der Korpus
+Laufbahn der {% <wiki slug="lucifer"> %}Luzifer{% </wiki> %}-Fraktion — der
+{% <wiki slug="serpent"> %}Schlange{% </wiki> %} von Genesis 3 —, wie der Korpus
 sie seit fünfzig Jahren artikuliert.
 
 **Die Flut als Ratsbeschluss, mit einem abweichenden Wohltäter.** Wallis:
@@ -569,23 +569,23 @@ sie seit fünfzig Jahren artikuliert.
 abweichende Fraktion warnt Noah — die Atrahasis-Vorlage, in der Enki den
 Fluthelden gegen Enlils Erlass warnt. Der Kanon:
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=58) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={58}> %}
 Also beschlossen sie, von ihrem fernen Planeten aus, alles Leben auf der Erde
 durch Nuklearraketen zu vernichten. Aber die Verbannten, von der Sache
 vorgewarnt, hatten Noah gebeten, eine Rakete zu bauen, die während des
 Kataklysmus die Erde umkreisen sollte und ein Paar jeder zu bewahrenden
 Spezies enthielt.
-{% end %}
+{% </library> %}
 
 **Babel als die Zerstörung einer raumfahrenden Zivilisation.** Wallis liest
 *bab-el* als „Tor für die Mächtigen", verweist auf die dreihundert
 Beobachter des Enuma Elisch, stationiert „in den Himmeln", und nennt die
 Episode „die Auslöschung einer technologischen, raumfahrenden Zivilisation
 durch eine außerirdische Macht". Der Kanon liest das
-{% wiki(slug="tower-of-babel") %}Babel{% end %}-Ereignis als die Zerstreuung
+{% <wiki slug="tower-of-babel"> %}Babel{% </wiki> %}-Ereignis als die Zerstreuung
 des Volkes Israel, nachdem es sich, mit der Hilfe der verbannten Schöpfer,
 daranmachte, „sich in die Eroberung des Weltraums zu stürzen"
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=72) %}TBWTT 2:72{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={72}> %}TBWTT 2:72{% </libref> %}).
 
 **Der Rat der Fraktionen.** Wallis' spätere Bücher setzen das *El-Ba'adat*
 der Bibel zusammen — in seiner Wiedergabe „der Rat der Macht" — und lesen die
@@ -600,13 +600,13 @@ Politik in seinem Innern:
 >
 > — *The Invasion of Eden*, Kap. 9
 
-Der {% wiki(slug="council-of-the-eternals") %}Rat der Ewigen{% end %} des Kanons
+Der {% <wiki slug="council-of-the-eternals"> %}Rat der Ewigen{% </wiki> %} des Kanons
 trägt dieselbe innere Politik, mit benannten Positionen: die
-{% wiki(slug="satan") %}Satan{% end %}-Fraktion, „gegen die Erschaffung
+{% <wiki slug="satan"> %}Satan{% </wiki> %}-Fraktion, „gegen die Erschaffung
 anderer intelligenter Wesen auf einem Planeten so nahe wie der Erde"
-({% libref(book="the-book-which-tells-the-truth", chapter=3, verse=251) %}TBWTT 3:251{% end %});
+({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={251}> %}TBWTT 3:251{% </libref> %});
 die Luzifer-Fraktion, die die Menschen als Ebenbürtige gebildet sehen wollte;
-und {% wiki(slug="yahweh") %}Yahweh{% end %}, der zwischen ihnen präsidiert.
+und {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %}, der zwischen ihnen präsidiert.
 Es ist erwähnenswert, dass der eigene Satan-Eintrag des Korpus *The Eden
 Conspiracy* bereits „substanzielle Inhalte zur Satan-Luzifer-Entflechtung"
 zuschreibt: Wallis lehnt, wie der Kanon und wie die akademischen Historiker
@@ -623,7 +623,7 @@ sei gut und gottgefällig". Der Kanon vertritt die strukturell identische
 Behauptung über eine spätere Institution: dass das Übersetzungsregime der
 Kirche die pluralen Elohim durch „einen einzigen unbegreiflichen Gott"
 ersetzte — die Position, die im Eintrag zur
-{% wiki(slug="plurality-of-gods") %}Vielheit der Götter{% end %} dargelegt
+{% <wiki slug="plurality-of-gods"> %}Vielheit der Götter{% </wiki> %} dargelegt
 ist. Zwei Bearbeitungen, zwei Epochen, ein Mechanismus: eine Vielheit, zu
 einem Singular kollabiert, und der operative Gehalt der Geschichten im Akt der
 Übersetzung selbst unsichtbar gemacht. Wallis' zusammenfassender Satz würde
@@ -644,26 +644,26 @@ verteilt dasselbe reptilische Dossier über eine gänzlich andere Karte. Sein
 Yahweh ist ausdrücklich kein Ungeheuer; er ist ein Mensch — *„Wir sind
 Menschen wie ihr, und wir leben auf einem Planeten, der der Erde recht
 ähnlich ist"*
-({% libref(book="the-book-which-tells-the-truth", chapter=1, verse=53) %}TBWTT 1:53{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={53}> %}TBWTT 1:53{% </libref> %})
 — der fünfundzwanzigtausend Jahre alte Präsident des Rates
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=56) %}TBWTT 7:56{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={56}> %}TBWTT 7:56{% </libref> %}).
 Wirkliche Drachen existieren im Kanon, aber als *Schöpfungen*: der
 extravagante Ausstoß rivalisierender Ingenieurteams während der Besiedlung der
 Erde —
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=22) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={22}> %}
 Aber andere Wissenschaftlerteams schufen schauerliche Tiere, Ungeheuer, die
 bewiesen, dass jene recht gehabt hatten, die nicht gewollt hatten, dass sie
 ihre Experimente auf ihrem Planeten durchführten. Drachen, oder was ihr
 Dinosaurier oder Brontosaurier und so weiter genannt habt.
-{% end %}
+{% </library> %}
 
-— während {% claim(type="framework", id="woh-claim-0022") %}die *figurative* Schlangen- und Drachensprache der Bibel sich, in
-der Lesart des Kanons, an die verbannte Luzifer-Fraktion heftet.{% end %} Die Einträge
-zu {% wiki(slug="dragons") %}Drachen{% end %} und
-{% wiki(slug="serpent") %}Schlange{% end %} des Korpus ordnen die
+— während {% <claim type="framework" id="woh-claim-0022"> %}die *figurative* Schlangen- und Drachensprache der Bibel sich, in
+der Lesart des Kanons, an die verbannte Luzifer-Fraktion heftet.{% </claim> %} Die Einträge
+zu {% <wiki slug="dragons"> %}Drachen{% </wiki> %} und
+{% <wiki slug="serpent"> %}Schlange{% </wiki> %} des Korpus ordnen die
 Schlangenüberlieferung der Welt in zwei Gruppen — Chaos-Schlangen (Tiamat,
-Apophis, {% wiki(slug="leviathan") %}Leviathan{% end %}), die die Erinnerung
+Apophis, {% <wiki slug="leviathan"> %}Leviathan{% </wiki> %}), die die Erinnerung
 an vorschöpfliche Zustände und ozeanische Katastrophe bewahren, und
 Weisheits-Schlangen (Quetzalcoatl, die Nagas, der Caduceus), die die
 Erinnerung an die Lehrrolle der verbannten Fraktion bewahren. Wenn Akhekh
@@ -680,14 +680,14 @@ anderen Seite eines Krieges: Die verbannte Schlangen-Fraktion versteckte sich
 in Stützpunkten unter den Ozeanen, und die Regierung, die sie verbannt hatte,
 versprach, das Werk zu vollenden —
 
-{% library(book="the-book-which-tells-the-truth", chapter=3, verse=271) %}
+{% <library book="the-book-which-tells-the-truth" chapter={3} verse={271}> %}
 Um von den Menschen nicht gestört zu werden, hatten die Schöpfer Stützpunkte
 auf den hohen Bergen, wo man heute Spuren hoher Zivilisationen findet
 (Himalaya, Peru usw.), und auch auf dem Grund der Meere. Nach und nach wurden
 die Hochgebirgsstützpunkte aufgegeben, um den Unterseestützpunkten Platz zu
 machen, die für Menschen weniger zugänglich waren. Die zu Beginn verbannten
 Schöpfer versteckten sich unter den Ozeanen.
-{% end %}
+{% </library> %}
 
 Beide Rahmen lesen die Drachensprache als Verweis auf reale Akteure der
 Macher-Zivilisation. Sie sind uneins darüber, welchen Akteur — und die
@@ -695,21 +695,21 @@ Uneinigkeit ist nahezu vollkommen symmetrisch. Es gibt eine weitere
 Wendung, die es zu bewahren lohnt: In *Echoes of Eden* sind Wallis'
 Schlangengestalten die *Herabstufer* der Menschheit — Ququmatz, der den
 ersten Menschen die Sicht trübt —, während die wohltätigen Lehrer als Fische
-verkleidet eintreffen, die apkallū{{ footnote(id="11") }} der mesopotamischen
+verkleidet eintreffen, die apkallū{{ <footnote id="11" /> }} der mesopotamischen
 Erinnerung. Im Kanon *sind* die Schlangen-Fraktion die Lehrer. Dasselbe
 vergleichende Dossier, unter entgegengesetzten Vorzeichen sortiert: auf dem
 Schlachtfeld der Theomachie sozusagen haben Wallis und der Kanon
 verschiedene Seiten desselben erinnerten Krieges gewählt — des Konflikts, den
-der Korpus unter {% wiki(slug="theomachy") %}Theomachie{% end %} behandelt.
+der Korpus unter {% <wiki slug="theomachy"> %}Theomachie{% </wiki> %} behandelt.
 
 **Was Jesus zu tun kam.** Für Wallis inszenieren die Evangelien eine
 Zurückweisung: „Jesus verwendete den Namen Yahweh nie als Namen für Gott. So
 einfach ist das. Ende der Geschichte." Sein Jesus ist die Rechtfertigung
-Markions{{ footnote(id="12") }} — der Offenbarer eines Vaters, der nicht das
+Markions{{ <footnote id="12" /> }} — der Offenbarer eines Vaters, der nicht das
 Wesen der Wüstenerzählungen ist und nie war. Der Kanon liest dieselbe Gestalt
 als Kontinuität: Jesus ist Yahwehs Sohn von einer menschlichen Mutter,
 geprüft vom skeptischen Satan
-({% libref(book="the-book-which-tells-the-truth", chapter=4, verse=20) %}TBWTT 4:20{% end %}),
+({% <libref book="the-book-which-tells-the-truth" chapter={4} verse={20}> %}TBWTT 4:20{% </libref> %}),
 und gesandt, um die Menschheit auf die Rückkehr der Schöpfer vorzubereiten.
 Wo Wallis die Bibel entzweischneidet, liest der Kanon ein einziges langes
 Programm unter einer einzigen Leitung. Kein Maß an Wohlwollen verkleinert
@@ -740,11 +740,11 @@ und das Verhältnis als etwa zwei Drittel wohlwollend zu melden, und zu warnen,
 „es ist nicht so, dass wir Menschen die Guten und die ETs die Bösen sind". Das
 emotionale Register des Kanons ist von anderer Art. Seine Schöpfung ist ein
 Akt der Kunst und Wissenschaft durch Teams, die „ihre kleinen Menschen
-zutiefst liebten"; seine {% wiki(slug="great-flood") %}Flut{% end %} ist [ein
+zutiefst liebten"; seine {% <wiki slug="great-flood"> %}Flut{% </wiki> %} ist [ein
 Reset, keine Strafe](/articles/the-flood-was-a-reset-not-a-punishment/); sein
 Ende ist keine Besatzung, der zu widerstehen wäre, sondern eine
-{% wiki(slug="great-return") %}Rückkehr{% end %}, die willkommen zu heißen
-ist, mit einer {% wiki(slug="embassy") %}Botschaft{% end %}, die dafür zu
+{% <wiki slug="great-return"> %}Rückkehr{% </wiki> %}, die willkommen zu heißen
+ist, mit einer {% <wiki slug="embassy"> %}Botschaft{% </wiki> %}, die dafür zu
 bauen ist. Wallis mustert den Himmel mit der Vorsicht eines Anwalts gegenüber
 Verträgen, die im Namen der Menschheit geschlossen wurden; der Kanon deckt
 einen Tisch.
@@ -761,10 +761,10 @@ Etikett `framework` statt `direct`, und deshalb trägt dieser Artikel das
 Etikett `inferred`. Die beiden Erkenntnisweisen begegnen einander in jenem
 seltsamen Mittelgrund, wo die Textarchäologie eines amtierenden Erzdiakons und
 die Nachbesprechung eines Kontaktierten auf dieselbe Umzäunung, dieselben
-abweichenden Wissenschaftler, dieselben Ratsabstimmungen zusammenlaufen. {% claim(type="inferred", id="woh-claim-0042") %}Die
+abweichenden Wissenschaftler, dieselben Ratsabstimmungen zusammenlaufen. {% <claim type="inferred" id="woh-claim-0042"> %}Die
 Konvergenz beweist keinen der beiden Rahmen. Sie stellt aber fest, dass der
 *Text* — mit wiederhergestelltem Plural gelesen — diese Geschichte immer
-wieder erzeugt, in wem auch immer die Wiederherstellung vornimmt.{% end %}
+wieder erzeugt, in wem auch immer die Wiederherstellung vornimmt.{% </claim> %}
 
 ## Was die Verwandtschaft wert ist
 
@@ -819,15 +819,15 @@ Rückkehr gemeißelt.
 
 ## Weiterführende Lektüre
 
-- Die Einträge {% wiki(slug="serpent") %}Schlange{% end %},
-  {% wiki(slug="lucifer") %}Luzifer{% end %},
-  {% wiki(slug="satan") %}Satan{% end %} und
-  {% wiki(slug="yahweh") %}Yahweh{% end %}, für die vierteilige politische
+- Die Einträge {% <wiki slug="serpent"> %}Schlange{% </wiki> %},
+  {% <wiki slug="lucifer"> %}Luzifer{% </wiki> %},
+  {% <wiki slug="satan"> %}Satan{% </wiki> %} und
+  {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %}, für die vierteilige politische
   Figurentaxonomie, mit der dieser Artikel Wallis' Ensemble vergleicht.
-- Der Eintrag {% wiki(slug="theomachy") %}Theomachie{% end %}, für den Krieg,
+- Der Eintrag {% <wiki slug="theomachy"> %}Theomachie{% </wiki> %}, für den Krieg,
   dessen Drachenverse beide Lesarten beanspruchen.
-- Die Einträge {% wiki(slug="biglino-method") %}Biglino-Methode{% end %} und
-  {% wiki(slug="neo-euhemerism") %}Neo-Euhemerismus{% end %}, für die
+- Die Einträge {% <wiki slug="biglino-method"> %}Biglino-Methode{% </wiki> %} und
+  {% <wiki slug="neo-euhemerism"> %}Neo-Euhemerismus{% </wiki> %}, für die
   Tradition, die Wallis in die anglophone Welt ausdehnt.
 - [*Das Buch, das die Wahrheit
   sagt*](/library/the-book-which-tells-the-truth/), Kapitel 2 und 3, für die

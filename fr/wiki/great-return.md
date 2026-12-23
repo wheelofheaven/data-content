@@ -29,26 +29,28 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Arrivée officielle attendue des Élohim sur Terre ; l'événement eschatologique culminant du cadre"
-designation_origin = "Nommé explicitement dans le « Message des Élohim » du 13 décembre 1997, conservé dans *Le Message donné par les extra-terrestres*"
-preconditions = "(1) Le désir sincère de l'humanité de voir cette arrivée ; (2) la démonstration d'une unification et d'une sagesse suffisantes pour recevoir de manière responsable des connaissances avancées ; (3) la construction de l'Ambassade (« Troisième Temple ») sur un territoire neutre ; (4) une garantie de sécurité de la part des forces militaires humaines"
-knowledge_transfer = "Environ 25 000 ans de connaissances scientifiques, soit l'écart entre les capacités technologiques humaines actuelles et celles des Élohim"
-embassy_location = "Initialement proposée en Israël (de préférence dans la région de Jérusalem), sept demandes officielles de terrain ayant été refusées par les autorités israéliennes entre 1990 et 2015 environ ; le 6 août 2015, le message transmis par Vorilhon a déclaré retirée la protection d'Israël par les Élohim ; les propositions ultérieures ont concerné les territoires de l'Autorité palestinienne et d'autres lieux"
-comparative_eschatology = "Comparé par le corpus, à titre de ressemblance, au Machia'h juif, à la Parousie chrétienne, au Mahdi islamique et au retour d'Issa, à Maitreya dans le bouddhisme, à Kalki dans l'hindouisme, au Saoshyant zoroastrien, à Li Hong dans le taoïsme, et au schéma eschatologique interculturel plus large du sauveur"
-chronological_placement = "Le cadre situe le Grand Retour dans l'ère du Verseau, la période contemporaine (début du XXIe siècle de notre ère) constituant la phase de transition ; le moment est considéré comme subordonné aux conditions préalables plutôt que comme une date fixe"
-primary_sources = "Vorilhon, *Le Livre qui dit la vérité* (1974); *Les Extra-terrestres m'ont emmené sur leur planète* (1976); the Messages collection, particularly the December 13, 1997 message; the broader Raëlian Movement publication record"
-framework_significance = "L'événement culminant du cadre du corpus ; le moment vers lequel est orienté le projet des Élohim sur Terre ; l'ouverture de l'Âge d'or"
+rows = [
+    ["type", "Arrivée officielle attendue des Élohim sur Terre ; l'événement eschatologique culminant du cadre"],
+    ["designation_origin", "Nommé explicitement dans le « Message des Élohim » du 13 décembre 1997, conservé dans *Le Message donné par les extra-terrestres*"],
+    ["preconditions", "(1) Le désir sincère de l'humanité de voir cette arrivée ; (2) la démonstration d'une unification et d'une sagesse suffisantes pour recevoir de manière responsable des connaissances avancées ; (3) la construction de l'Ambassade (« Troisième Temple ») sur un territoire neutre ; (4) une garantie de sécurité de la part des forces militaires humaines"],
+    ["knowledge_transfer", "Environ 25 000 ans de connaissances scientifiques, soit l'écart entre les capacités technologiques humaines actuelles et celles des Élohim"],
+    ["embassy_location", "Initialement proposée en Israël (de préférence dans la région de Jérusalem), sept demandes officielles de terrain ayant été refusées par les autorités israéliennes entre 1990 et 2015 environ ; le 6 août 2015, le message transmis par Vorilhon a déclaré retirée la protection d'Israël par les Élohim ; les propositions ultérieures ont concerné les territoires de l'Autorité palestinienne et d'autres lieux"],
+    ["comparative_eschatology", "Comparé par le corpus, à titre de ressemblance, au Machia'h juif, à la Parousie chrétienne, au Mahdi islamique et au retour d'Issa, à Maitreya dans le bouddhisme, à Kalki dans l'hindouisme, au Saoshyant zoroastrien, à Li Hong dans le taoïsme, et au schéma eschatologique interculturel plus large du sauveur"],
+    ["chronological_placement", "Le cadre situe le Grand Retour dans l'ère du Verseau, la période contemporaine (début du XXIe siècle de notre ère) constituant la phase de transition ; le moment est considéré comme subordonné aux conditions préalables plutôt que comme une date fixe"],
+    ["primary_sources", "Vorilhon, *Le Livre qui dit la vérité* (1974); *Les Extra-terrestres m'ont emmené sur leur planète* (1976); the Messages collection, particularly the December 13, 1997 message; the broader Raëlian Movement publication record"],
+    ["framework_significance", "L'événement culminant du cadre du corpus ; le moment vers lequel est orienté le projet des Élohim sur Terre ; l'ouverture de l'Âge d'or"],
+]
 +++
 
 **The Great Return** is the Wheel of Heaven framework's name for the anticipated
 official arrival of the [Elohim](../elohim/) on Earth — the event the Raëlian
 source material is oriented toward, and the moment the corpus reads its
-comparative work as pointing to. {% claim(type="framework", id="woh-claim-0015") %}In the source material the return is not
+comparative work as pointing to. {% <claim type="framework" id="woh-claim-0015"> %}In the source material the return is not
 unconditional. Humanity must want it; must show enough unification and wisdom to
 receive advanced knowledge without misusing it; must build the
 [Embassy](../embassy/) — also called the [Third Temple](../third-temple/) — on
 neutral ground in a country with a mild climate; and must guarantee that the
-Elohim's craft will not be met by military force.{% end %} When those conditions are met,
+Elohim's craft will not be met by military force.{% </claim> %} When those conditions are met,
 the source material promises a transfer of roughly 25,000 years of scientific
 knowledge from the Elohim to the humanity they created.
 

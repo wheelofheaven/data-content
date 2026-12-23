@@ -27,18 +27,20 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Politisch-religiöses Ereignis nach der Sintflut; Gründung der Allianz zwischen der verbannten Luzifer-Fraktion der Schöpfer und den überlebenden Menschen unter Noahs Führung"
-hebrew_term = "בְּרִית (brit, ‚Bund, Bündnis, Vereinbarung‘)"
-biblical_location = "Genesis 8:20-9:17 (the principal narrative); subsequent references in Isaiah 24:5, Isaiah 54:9, Jeremiah 33:20-26, Hosea 6:7"
-biblical_dating = "Cancer-Gemini boundary aftermath in corpus chronology (immediately following c. 6,690 BCE flood event); mainstream biblical chronology generally treats Genesis 9 as Priestly (P) source composition c. 6th century BCE"
-principal_source = "*The Book Which Tells the Truth* (Vorilhon, 1974), Kapitel 'The Truth'; zusammengeführt in *Message from the Designers* (2005); maßgebliche Behandlung im Korpus im Kapitel zum Zeitalter der Zwillinge"
-core_corpus_articulation = "Private Vereinbarung zwischen der verbannten Luzifer-Fraktion der Schöpfer und den überlebenden Menschen unter Noahs Führung; Gründung der Allianz, unterschieden vom Rat auf dem Heimatplaneten, dessen Nichtbeteiligung sich an seiner späteren Überraschung bei Babel zeigt"
-covenant_parties = "Verbannte Schöpfer (die Luzifer-Fraktion, ranghöhere Partei); Noah und seine Familie (die Überlebenden der Eden-Linie, rangniedere Partei)"
-covenant_terms = "Verbannte Schöpfer: keine Beteiligung an einer künftigen Vernichtung der Menschheit; Anerkennung der Rechtmäßigkeit menschlichen wissenschaftlichen Fortschritts. Menschen: Dankbarkeit, tatkräftiger Wiederaufbau, rituelle Anerkennung durch Opfergaben"
-covenant_sign = "Regenbogen (hebräisch קֶשֶׁת keschet, Doppelbedeutung Regenbogen + Bogen als Waffe); der gegen die Erde gebrauchte Bogen, nun in die Wolken gehängt als Zeichen einer niedergelegten Waffe"
-seven_noahide_laws = "Spätere jüdisch-rabbinische Formulierung (Talmud Sanhedrin 56a–60a): Verbote von Götzendienst, Gotteslästerung, Mord, sexueller Unzucht, Diebstahl und dem Verzehr von Fleisch eines lebenden Tieres; dazu das positive Gebot, Gerichte einzusetzen"
-distinguished_from = "Der Rat auf dem Heimatplaneten (keine Partei des Bundes); die späteren biblischen Bünde (Abrahams-, Mose-, Davids- und Neuer Bund – aufeinanderfolgende Ausgestaltungen); die etablierte christliche Bundestheologie (die den Bund als Vereinbarung mit einer einzigen göttlichen Partei versteht, nicht als private Vereinbarung zwischen Schöpfern und Menschen)"
-status_in_framework = "Grundlegendes Ereignis nach der Sintflut; der ursprüngliche Bund, der die Abfolge begründet, die alle spätere Tätigkeit der Allianz strukturiert"
+rows = [
+    ["type", "Politisch-religiöses Ereignis nach der Sintflut; Gründung der Allianz zwischen der verbannten Luzifer-Fraktion der Schöpfer und den überlebenden Menschen unter Noahs Führung"],
+    ["hebrew_term", "בְּרִית (brit, ‚Bund, Bündnis, Vereinbarung‘)"],
+    ["biblical_location", "Genesis 8:20-9:17 (the principal narrative); subsequent references in Isaiah 24:5, Isaiah 54:9, Jeremiah 33:20-26, Hosea 6:7"],
+    ["biblical_dating", "Cancer-Gemini boundary aftermath in corpus chronology (immediately following c. 6,690 BCE flood event); mainstream biblical chronology generally treats Genesis 9 as Priestly (P) source composition c. 6th century BCE"],
+    ["principal_source", "*The Book Which Tells the Truth* (Vorilhon, 1974), Kapitel 'The Truth'; zusammengeführt in *Message from the Designers* (2005); maßgebliche Behandlung im Korpus im Kapitel zum Zeitalter der Zwillinge"],
+    ["core_corpus_articulation", "Private Vereinbarung zwischen der verbannten Luzifer-Fraktion der Schöpfer und den überlebenden Menschen unter Noahs Führung; Gründung der Allianz, unterschieden vom Rat auf dem Heimatplaneten, dessen Nichtbeteiligung sich an seiner späteren Überraschung bei Babel zeigt"],
+    ["covenant_parties", "Verbannte Schöpfer (die Luzifer-Fraktion, ranghöhere Partei); Noah und seine Familie (die Überlebenden der Eden-Linie, rangniedere Partei)"],
+    ["covenant_terms", "Verbannte Schöpfer: keine Beteiligung an einer künftigen Vernichtung der Menschheit; Anerkennung der Rechtmäßigkeit menschlichen wissenschaftlichen Fortschritts. Menschen: Dankbarkeit, tatkräftiger Wiederaufbau, rituelle Anerkennung durch Opfergaben"],
+    ["covenant_sign", "Regenbogen (hebräisch קֶשֶׁת keschet, Doppelbedeutung Regenbogen + Bogen als Waffe); der gegen die Erde gebrauchte Bogen, nun in die Wolken gehängt als Zeichen einer niedergelegten Waffe"],
+    ["seven_noahide_laws", "Spätere jüdisch-rabbinische Formulierung (Talmud Sanhedrin 56a–60a): Verbote von Götzendienst, Gotteslästerung, Mord, sexueller Unzucht, Diebstahl und dem Verzehr von Fleisch eines lebenden Tieres; dazu das positive Gebot, Gerichte einzusetzen"],
+    ["distinguished_from", "Der Rat auf dem Heimatplaneten (keine Partei des Bundes); die späteren biblischen Bünde (Abrahams-, Mose-, Davids- und Neuer Bund – aufeinanderfolgende Ausgestaltungen); die etablierte christliche Bundestheologie (die den Bund als Vereinbarung mit einer einzigen göttlichen Partei versteht, nicht als private Vereinbarung zwischen Schöpfern und Menschen)"],
+    ["status_in_framework", "Grundlegendes Ereignis nach der Sintflut; der ursprüngliche Bund, der die Abfolge begründet, die alle spätere Tätigkeit der Allianz strukturiert"],
+]
 +++
 
 **The Noahic Covenant** is the post-flood agreement recorded in Genesis
@@ -111,9 +113,9 @@ Council together. The creators who preserved Noah were the exiled Lucifer
 faction — the dissenting minority who had carried out the [Eden](../eden/)
 disclosure and been exiled for it, the same faction the serpent of Genesis 3
 stands for. They are not to be confused with [Satan](../satan/), who led the
-home-world abolitionists arguing that the human experiment should be ended; {% claim(type="framework", id="woh-claim-0010") %}the
+home-world abolitionists arguing that the human experiment should be ended; {% <claim type="framework" id="woh-claim-0010"> %}the
 flood was the abolitionist program carried out, and the ark was mounted against
-it.{% end %} Noah's family were the operational partners in that rescue, and the
+it.{% </claim> %} Noah's family were the operational partners in that rescue, and the
 covenant records their joint position now that the waters had gone down.
 
 The home-world Council is conspicuously absent from the scene. The text reports
@@ -125,9 +127,9 @@ the Council learns by observation, centuries on. The covenant, in short, is
 local — struck on the ground between the exiled creators and the survivors, not
 ratified from the home world.
 
-**The founding of the Alliance.** {% claim(type="speculative", id="woh-claim-0045") %}This is the moment [the Alliance](../the-alliance/)
+**The founding of the Alliance.** {% <claim type="speculative" id="woh-claim-0045"> %}This is the moment [the Alliance](../the-alliance/)
 comes into being: a cross-civilizational partnership with the exiled creators as
-senior partner and Noah's line as junior partner.{% end %} Its terms are mutual. The
+senior partner and Noah's line as junior partner.{% </claim> %} Its terms are mutual. The
 creators commit to take no part in any future destruction of humanity — a
 commitment that means something precisely because they have just refused to do
 so — and they acknowledge the legitimacy of human scientific progress,

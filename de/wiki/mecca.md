@@ -46,12 +46,14 @@ references = [
 ]
 
 [extra.infobox]
-type = "Stadt im Hidschas, Westen Saudi-Arabiens; heiligste Stadt des Islam"
-sanctuary = "Die Kaʿba in al-Masjid al-Ḥarām (der Heiligen Moschee); der Schwarze Stein in ihrer Ostecke; der Brunnen Zamzam; die Hügel al-Ṣafā und al-Marwa"
-quranic_names = "Makka (Q 48:24); Bakka (Q 3:96); Umm al-Qurā (Q 6:92; 42:7); al-Balad al-Amīn (Q 95:3)"
-religious_role = "Qibla (Richtung) der fünf täglichen Gebete; Ziel des Hadsch, einmal im Leben Pflicht für jeden Muslim, der ihn vollziehen kann (Q 3:97), und der ʿUmra"
-in_the_canon = "Nicht erwähnt. Der Kanon nennt Mohammed unter den Vertretern der Religionen (ETTMTTP-2:64), nennt aber nie Mekka, die Kaʿba, Ismael oder Hagar"
-engaged_hypothesis = "Dan Gibsons These, dass die frühesten Moscheen nach Petra ausgerichtet waren; auf spekulativer Stufe geführt, mit David A. Kings Darstellung der ‚heiligen Geografie‘ als stehendem Einwand und offen gelassener Spannung"
+rows = [
+    ["type", "Stadt im Hidschas, Westen Saudi-Arabiens; heiligste Stadt des Islam"],
+    ["sanctuary", "Die Kaʿba in al-Masjid al-Ḥarām (der Heiligen Moschee); der Schwarze Stein in ihrer Ostecke; der Brunnen Zamzam; die Hügel al-Ṣafā und al-Marwa"],
+    ["quranic_names", "Makka (Q 48:24); Bakka (Q 3:96); Umm al-Qurā (Q 6:92; 42:7); al-Balad al-Amīn (Q 95:3)"],
+    ["religious_role", "Qibla (Richtung) der fünf täglichen Gebete; Ziel des Hadsch, einmal im Leben Pflicht für jeden Muslim, der ihn vollziehen kann (Q 3:97), und der ʿUmra"],
+    ["in_the_canon", "Nicht erwähnt. Der Kanon nennt Mohammed unter den Vertretern der Religionen (ETTMTTP-2:64), nennt aber nie Mekka, die Kaʿba, Ismael oder Hagar"],
+    ["engaged_hypothesis", "Dan Gibsons These, dass die frühesten Moscheen nach Petra ausgerichtet waren; auf spekulativer Stufe geführt, mit David A. Kings Darstellung der ‚heiligen Geografie‘ als stehendem Einwand und offen gelassener Spannung"],
+]
 +++
 
 **Mekka** (arabisch <span class="arabic">مكة</span> *Makka*; offiziell *Makka
@@ -259,11 +261,11 @@ Ausrichtung auf Petra vereinbar sind, wobei die Fehler mit der Entfernung vom
 Ziel wachsen. Ihre Analyse beruht auf Gibsons Messungen und Prämissen, und so
 stützt sie die Untersuchung von innen; sie ist keine unabhängige Bestätigung.
 
-{% claim(type="speculative", id="woh-claim-0024") %}Nach der revisionistischen
+{% <claim type="speculative" id="woh-claim-0024"> %}Nach der revisionistischen
 Lesart steht die Untersuchung innerhalb einer Konvergenz weiterer Elemente:
 Mekkas Fehlen im Arabien des Ptolemäus, die unregelmäßige vierseitige Kaʿba
 von al-Azraqīs Maßen und die eigene Erinnerung der Tradition an einen Wechsel
-der Qibla.{% end %} Jedes Element trägt seine eigene Einstufung, und keines
+der Qibla.{% </claim> %} Jedes Element trägt seine eigene Einstufung, und keines
 ist stärker als die Untersuchung. Das Ptolemäus-Argument ist ein Argument aus
 dem Schweigen. Al-Azraqī schrieb zwei Jahrhunderte nach den Ereignissen, und
 Gibsons vorgeschlagene Übereinstimmung zwischen seinen Maßen und einem Altar
@@ -313,14 +315,14 @@ ab.
 
 Der Kanon nennt jedoch den Propheten des Islam, in einer Szene, die der
 Explainer [*Die vierzig Stühle*](/de/articles/the-forty-chairs/) untersucht.
-{% claim(type="framework", id="woh-claim-0038") %}In der Tischszene der
+{% <claim type="framework" id="woh-claim-0038"> %}In der Tischszene der
 zweiten Botschaft weist der Sprecher unter den etwa vierzig Vertretern der
 Religionen auf « Mahomet dans les écrits duquel je suis appelé Allah car il
 n'osait pas me nommer par respect » hin („Mohammed, in dessen Schriften ich
 Allah genannt werde, denn er wagte nicht, mich aus Respekt zu nennen“;
 ETTMTTP-2:64): eine der kontaktierten Gestalten, durch die sich nach der
 Darstellung des Kanons die Elohim an bestimmte Völker und Epochen in dem
-Register wandten, das jede tragen konnte.{% end %} Der Korpus verzeichnet
+Register wandten, das jede tragen konnte.{% </claim> %} Der Korpus verzeichnet
 Mohammed unter diesen Gestalten und entscheidet nicht über den Bericht der
 islamischen Tradition von seinem Leben, den dieser Eintrag oben in der eigenen
 Stimme der Tradition wiedergibt.
@@ -334,11 +336,11 @@ und sagt nichts über ein Haus in Arabien, einen Sohn in der Wüste oder eine
 Pilgerfahrt. Sie ist kein Beleg für oder gegen irgendeine Untersuchung der
 Ausrichtung, und keine Untersuchung ist ein Beleg für sie.
 
-{% claim(type="speculative", id="woh-claim-0024") %}Wheel of Heaven
+{% <claim type="speculative" id="woh-claim-0024"> %}Wheel of Heaven
 verzeichnet die Petra-Lesart und die Tradition des Hidschas nebeneinander und
 lässt die Spannung zwischen ihnen bewusst bestehen: Der Korpus hält eine
 Konvergenz und einen Streit fest. Er schließt nicht, dass das Heiligtum
-verlegt wurde, und er legt die Hypothese nicht beiseite.{% end %} Die Einträge
+verlegt wurde, und er legt die Hypothese nicht beiseite.{% </claim> %} Die Einträge
 [Petra](../petra/) und [Hanafiyya](../hanafiyya/) setzen sich mit der
 Hypothese auseinander; dieser Eintrag und der Eintrag [Mohammed](../muhammad/)
 erzählen den Bericht der Tradition; keine der beiden Gruppen von Einträgen

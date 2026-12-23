@@ -25,20 +25,22 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Sexta y más reciente rama de las Fuerzas Armadas de EE. UU.; creada el 20 de diciembre de 2019; depende del Departamento de la Fuerza Aérea; su misión se centra en las operaciones militares en el dominio espacial"
-establishment_date = "20 de diciembre de 2019, mediante la Ley de Autorización de Defensa Nacional para el año fiscal 2020, firmada por el presidente Donald Trump"
-predecessor = "Air Force Space Command (1982-2019; subsumed into USSF)"
-parent_department = "Departamento de la Fuerza Aérea (en paralelo al Cuerpo de Marines de EE. UU. dentro del Departamento de la Marina)"
-principal_commands = "Mando de Operaciones Espaciales (SpOC); Mando de Sistemas Espaciales (SSC); Mando de Entrenamiento y Preparación Espacial (STARCOM)"
-service_member_designation = "Guardianes («Guardians», adoptado el 18 de diciembre de 2020)"
-principal_missions = "Operaciones de satélites; alerta de misiles y apoyo a la defensa antimisiles; conocimiento de la situación espacial; operaciones del GPS; operaciones espaciales ofensivas y defensivas; conocimiento del dominio espacial"
-fy2024_budget = "Approximately $30 billion (increased from $15.4 billion at 2020 establishment)"
-international_parallels = "Russia VKS Space Forces (2015); China PLA Aerospace Force (2024, reorganized from PLA Strategic Support Force 2015); France Commandement de l'espace (2019); UK Space Command (2021); substantial subsequent national space-military establishments"
-bipartisan_continuity = "Trump administration 2017-2021 (establishment); Biden administration 2021-2025 (maintenance and expansion); Trump administration 2025-present (continuation)"
-uap_disclosure_intersection = "Establishment in temporal proximity to 2017-2024 UAP disclosure transformation; broader space-domain awareness mission operates at intersection with substantial UAP detection capability"
-corpus_position = "Documented mainstream military development; substantial alternative-ufological engagement connecting USSF to broader UAP framework with substantively varying methodological support; Vorilhon source does not articulate USSF substantively as principal corpus content; engaged at descriptive level"
-distinguished_from = "La NASA (la agencia espacial civil); las ramas militares de EE. UU. que operaban en el espacio antes de 2019; la cuestión más amplia del encubrimiento y la divulgación de los UAP (tratada en la entrada sobre el encubrimiento militar de la exobiología)"
-status_in_framework = "Un hecho contemporáneo documentado con un ángulo ligero en el marco; periférico respecto del canon, cuya propia respuesta a la cuestión de la divulgación es la Embajada y no ninguna rama militar"
+rows = [
+    ["type", "Sexta y más reciente rama de las Fuerzas Armadas de EE. UU.; creada el 20 de diciembre de 2019; depende del Departamento de la Fuerza Aérea; su misión se centra en las operaciones militares en el dominio espacial"],
+    ["establishment_date", "20 de diciembre de 2019, mediante la Ley de Autorización de Defensa Nacional para el año fiscal 2020, firmada por el presidente Donald Trump"],
+    ["predecessor", "Air Force Space Command (1982-2019; subsumed into USSF)"],
+    ["parent_department", "Departamento de la Fuerza Aérea (en paralelo al Cuerpo de Marines de EE. UU. dentro del Departamento de la Marina)"],
+    ["principal_commands", "Mando de Operaciones Espaciales (SpOC); Mando de Sistemas Espaciales (SSC); Mando de Entrenamiento y Preparación Espacial (STARCOM)"],
+    ["service_member_designation", "Guardianes («Guardians», adoptado el 18 de diciembre de 2020)"],
+    ["principal_missions", "Operaciones de satélites; alerta de misiles y apoyo a la defensa antimisiles; conocimiento de la situación espacial; operaciones del GPS; operaciones espaciales ofensivas y defensivas; conocimiento del dominio espacial"],
+    ["fy2024_budget", "Approximately $30 billion (increased from $15.4 billion at 2020 establishment)"],
+    ["international_parallels", "Russia VKS Space Forces (2015); China PLA Aerospace Force (2024, reorganized from PLA Strategic Support Force 2015); France Commandement de l'espace (2019); UK Space Command (2021); substantial subsequent national space-military establishments"],
+    ["bipartisan_continuity", "Trump administration 2017-2021 (establishment); Biden administration 2021-2025 (maintenance and expansion); Trump administration 2025-present (continuation)"],
+    ["uap_disclosure_intersection", "Establishment in temporal proximity to 2017-2024 UAP disclosure transformation; broader space-domain awareness mission operates at intersection with substantial UAP detection capability"],
+    ["corpus_position", "Documented mainstream military development; substantial alternative-ufological engagement connecting USSF to broader UAP framework with substantively varying methodological support; Vorilhon source does not articulate USSF substantively as principal corpus content; engaged at descriptive level"],
+    ["distinguished_from", "La NASA (la agencia espacial civil); las ramas militares de EE. UU. que operaban en el espacio antes de 2019; la cuestión más amplia del encubrimiento y la divulgación de los UAP (tratada en la entrada sobre el encubrimiento militar de la exobiología)"],
+    ["status_in_framework", "Un hecho contemporáneo documentado con un ángulo ligero en el marco; periférico respecto del canon, cuya propia respuesta a la cuestión de la divulgación es la Embajada y no ninguna rama militar"],
+]
 +++
 
 **The U.S. Space Force** (USSF) is the sixth and youngest branch of the United
@@ -196,11 +198,11 @@ limits.
 
 Skeptics of the ufological readings make the straightforward point that a
 documented military bureaucracy needs no exotic explanation, and that the burden
-of proof for any "secret space program" claim has not been met. {% claim(type="inferred", id="woh-claim-0057") %}The framework
+of proof for any "secret space program" claim has not been met. {% <claim type="inferred" id="woh-claim-0057"> %}The framework
 agrees on the essentials: it distinguishes what is established — a mundane
 military branch, founded for stated and sufficient reasons — from what is
 speculative — any covert UAP mission — and it declines to let the second borrow
-credibility from the first.{% end %} That discipline, reporting the documented and
+credibility from the first.{% </claim> %} That discipline, reporting the documented and
 flagging the speculative as speculative, is the whole of the corpus's interest in
 the Space Force.
 

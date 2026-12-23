@@ -28,19 +28,21 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Biblische Gestalt; Patriarch der Eden-Linie, durch die Loyalitätsprüfung des Rates nach Sodom bestätigt; Stammvater dreier abrahamitischer Religionen sowie des Bahá'í-Glaubens"
-hebrew_name = "אַבְרָהָם (Avraham, ‚Vater der Menge‘); ursprünglich אַבְרָם (Avram, ‚erhabener Vater‘)"
-arabic_name = "إبراهيم (Ibrāhīm)"
-biblical_dating = "Grenze Stier–Widder in der Chronologie des Korpus (spätes Zeitalter des Stiers, ca. 2000–1900 v. Chr. in der traditionellen Mainstream-Chronologie); Genesis gibt Abrahams Alter beim Ruf lekh lekha mit 75 Jahren an (Gen 12,4), bei Isaaks Geburt mit 100 (Gen 21,5), bei seinem Tod mit 175 (Gen 25,7)"
-principal_biblical_location = "Genesis 11,26–25,18; spätere Bezugnahmen in Exodus 3,6–15, Josua 24,2–3, Jesaja 41,8; 51,2, Psalm 105,6–9, Matthäus 1,1–2, Lukas 3,34, Römer 4, Galater 3, Hebräer 11,8–19, Jakobus 2,21–23"
-principal_source = "*The Book Which Tells the Truth* (Vorilhon, 1974), Kapitel 'The Truth', Abschnitt 'The Sacrifice of Abraham'; zusammengeführt in *Message from the Designers* (2005); *timeline.epub* – ausführliche Behandlung im Korpus vor allem im Kapitel zum Zeitalter des Stiers, Abschnitte VIII und IX"
-core_corpus_articulation = "Gestalt der Rekrutierung und Bestätigung durch den Rat nach Sodom; geprüfte Loyalität, um die herum sich die geschrumpfte Bevölkerung der Eden-Linie neu ordnete; Stammvater des Wiederaufbauprogramms im Zeitalter des Widders"
-covenant_role = "Abrahamitischer Bund (Genesis 15, 17): Landverheißung (vom Nil bis zum Euphrat); Nachkommenverheißung (zahlreich wie die Sterne und der Sand); Beschneidung (*brit mila*) als Bundesinstitution mit körperlichem Zeichen"
-loyalty_test = "Akeda / Opferung Isaaks (Genesis 22) — förmliche Loyalitätsprüfung des Rates durch einen besuchenden Offizier; das hebräische *nissah* (‚prüfte‘) rahmt die Episode vom ersten Vers an; *ki atah yadati* (‚denn nun weiß ich‘) bestätigt die Rahmung als empirische Untersuchung"
-key_figures = "Sara (Ehefrau, Mutter Isaaks); Hagar (ägyptische Magd, Mutter Ismaels); Isaak (Sohn der Bundeslinie durch Sara); Ismael (Sohn der arabischen Linie durch Hagar); Ketura (dritte Frau nach Sara; Mutter sechs weiterer Söhne, darunter Midian); Lot (Neffe, Überlebender von Sodom)"
-three_faiths_status = "Stammvater des Judentums (durch Isaak), des Christentums (durch Isaak über die Genealogie Jesu), des Islam (durch Ismael, als Ibrahim, Hanif und ursprünglicher Monotheist) und des Bahá'í-Glaubens (über die Linie Keturas bis zu Bahá'u'lláh)"
-distinguished_from = "Mainstream-Lesart als einzigartig gläubiges Individuum; alternative Lesarten der Prä-Astronautik (Sitchin, Biglino); quellenkritische Lesart der Urkundenhypothese in der Mainstream-Bibelwissenschaft; minimalistische historisch-kritische Auseinandersetzung (Van Seters), die die Patriarchenerzählungen als spätere literarische Komposition behandelt"
-status_in_framework = "Grundlegende Übergangsgestalt zwischen Stier und Widder; geprüfter Stammvater; maßgeblicher Begründer des Wiederaufbauprogramms nach der Zerstörung Sodoms; struktureller Begründer der politisch-religiösen Ordnung der Eden-Linie im Zeitalter des Widders"
+rows = [
+    ["type", "Biblische Gestalt; Patriarch der Eden-Linie, durch die Loyalitätsprüfung des Rates nach Sodom bestätigt; Stammvater dreier abrahamitischer Religionen sowie des Bahá'í-Glaubens"],
+    ["hebrew_name", "אַבְרָהָם (Avraham, ‚Vater der Menge‘); ursprünglich אַבְרָם (Avram, ‚erhabener Vater‘)"],
+    ["arabic_name", "إبراهيم (Ibrāhīm)"],
+    ["biblical_dating", "Grenze Stier–Widder in der Chronologie des Korpus (spätes Zeitalter des Stiers, ca. 2000–1900 v. Chr. in der traditionellen Mainstream-Chronologie); Genesis gibt Abrahams Alter beim Ruf lekh lekha mit 75 Jahren an (Gen 12,4), bei Isaaks Geburt mit 100 (Gen 21,5), bei seinem Tod mit 175 (Gen 25,7)"],
+    ["principal_biblical_location", "Genesis 11,26–25,18; spätere Bezugnahmen in Exodus 3,6–15, Josua 24,2–3, Jesaja 41,8; 51,2, Psalm 105,6–9, Matthäus 1,1–2, Lukas 3,34, Römer 4, Galater 3, Hebräer 11,8–19, Jakobus 2,21–23"],
+    ["principal_source", "*The Book Which Tells the Truth* (Vorilhon, 1974), Kapitel 'The Truth', Abschnitt 'The Sacrifice of Abraham'; zusammengeführt in *Message from the Designers* (2005); *timeline.epub* – ausführliche Behandlung im Korpus vor allem im Kapitel zum Zeitalter des Stiers, Abschnitte VIII und IX"],
+    ["core_corpus_articulation", "Gestalt der Rekrutierung und Bestätigung durch den Rat nach Sodom; geprüfte Loyalität, um die herum sich die geschrumpfte Bevölkerung der Eden-Linie neu ordnete; Stammvater des Wiederaufbauprogramms im Zeitalter des Widders"],
+    ["covenant_role", "Abrahamitischer Bund (Genesis 15, 17): Landverheißung (vom Nil bis zum Euphrat); Nachkommenverheißung (zahlreich wie die Sterne und der Sand); Beschneidung (*brit mila*) als Bundesinstitution mit körperlichem Zeichen"],
+    ["loyalty_test", "Akeda / Opferung Isaaks (Genesis 22) — förmliche Loyalitätsprüfung des Rates durch einen besuchenden Offizier; das hebräische *nissah* (‚prüfte‘) rahmt die Episode vom ersten Vers an; *ki atah yadati* (‚denn nun weiß ich‘) bestätigt die Rahmung als empirische Untersuchung"],
+    ["key_figures", "Sara (Ehefrau, Mutter Isaaks); Hagar (ägyptische Magd, Mutter Ismaels); Isaak (Sohn der Bundeslinie durch Sara); Ismael (Sohn der arabischen Linie durch Hagar); Ketura (dritte Frau nach Sara; Mutter sechs weiterer Söhne, darunter Midian); Lot (Neffe, Überlebender von Sodom)"],
+    ["three_faiths_status", "Stammvater des Judentums (durch Isaak), des Christentums (durch Isaak über die Genealogie Jesu), des Islam (durch Ismael, als Ibrahim, Hanif und ursprünglicher Monotheist) und des Bahá'í-Glaubens (über die Linie Keturas bis zu Bahá'u'lláh)"],
+    ["distinguished_from", "Mainstream-Lesart als einzigartig gläubiges Individuum; alternative Lesarten der Prä-Astronautik (Sitchin, Biglino); quellenkritische Lesart der Urkundenhypothese in der Mainstream-Bibelwissenschaft; minimalistische historisch-kritische Auseinandersetzung (Van Seters), die die Patriarchenerzählungen als spätere literarische Komposition behandelt"],
+    ["status_in_framework", "Grundlegende Übergangsgestalt zwischen Stier und Widder; geprüfter Stammvater; maßgeblicher Begründer des Wiederaufbauprogramms nach der Zerstörung Sodoms; struktureller Begründer der politisch-religiösen Ordnung der Eden-Linie im Zeitalter des Widders"],
+]
 +++
 
 **Abraham** (Hebrew אַבְרָהָם, *Avraham*; Arabic إبراهيم, *Ibrāhīm*) is the founding
@@ -101,16 +103,16 @@ operation mounted after a period of collapse, and reads its details
 operationally.
 
 **Abraham as recruitment.** The *lekh lekha* call is read as a recruitment: after
-{% claim(type="framework", id="woh-claim-0062") %}the destruction of the rebel centre at Sodom, a verified-loyal figure was needed
-around whom the surviving Eden lineage could be reorganised.{% end %} The promise of "a
+{% <claim type="framework" id="woh-claim-0062"> %}the destruction of the rebel centre at Sodom, a verified-loyal figure was needed
+around whom the surviving Eden lineage could be reorganised.{% </claim> %} The promise of "a
 great nation" is read as the charter of that reorganisation rather than as a
 reward for private piety. On this reading Abraham is chosen for reliability, not
 for uniqueness of faith.
 
-**The covenant as a political program.** {% claim(type="speculative", id="woh-claim-0045") %}The land-and-descendants covenant is
+**The covenant as a political program.** {% <claim type="speculative" id="woh-claim-0045"> %}The land-and-descendants covenant is
 read as the founding instrument of the [Alliance](../the-alliance/) — a durable
 arrangement, in the line of the earlier [Noahic covenant](../noahic-covenant/),
-by which a human lineage is cultivated over generations.{% end %} The circumcision sign of
+by which a human lineage is cultivated over generations.{% </claim> %} The circumcision sign of
 Genesis 17 is read as the covenant's marker of membership.
 
 **The Mamre visitation.** The three visitors of Genesis 18, who eat, are addressed

@@ -27,17 +27,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "דוקטרינה פילוסופית ומדעית שלפיה המורכבות התפקודית של מערכות ביולוגיות מוסברת בצורה הטובה ביותר בתכנון תבוני"
-two_senses = "המובן הרחב: כל דוקטרינה של תכנון בידי תבונה, עם תקדימים המגיעים עד הטלאולוגיה האריסטוטלית והמסורת הסכולסטית של ימי הביניים. המובן הצר: התנועה האינטלקטואלית האמריקנית המסוימת מבסביבות 1991 ואילך, הקשורה למכון דיסקברי."
-foundational_modern_text = "פיליפ א' ג'ונסון, *Darwin on Trial* (Regnery Gateway, 1991)"
-key_movement_figures = "פיליפ א' ג'ונסון (1940–2019); מייקל בהי (נ' 1952); ויליאם דמבסקי (נ' 1960); סטיבן ס' מאייר (נ' 1958); ג'ונתן ולס (נ' 1942); פול נלסון; ג'יי ריצ'רדס; דאגלס אקס"
-principal_organisations = "מכון דיסקברי (סיאטל, נוסד 1991); המרכז למדע ותרבות (נוסד 1996, במקור המרכז לחידוש המדע והתרבות)"
-foundational_arguments = "מורכבות בלתי ניתנת לצמצום (בהי 1996); מורכבות מוגדרת / היסק התכנון (דמבסקי 1998); הכוונון העדין של הקבועים הפיזיקליים; מקור המידע הביולוגי; קושי האביוגנזה"
-historical_antecedents = "הטלאולוגיה האריסטוטלית; המסורת הסכולסטית של ימי הביניים (הדרך החמישית של אקווינס); *Natural Theology* של ויליאם פיילי (1802); מסורת התאולוגיה הטבעית הרחבה של המאה ה־19"
-foundational_critique = "דייוויד יום, *Dialogues Concerning Natural Religion* (1779); צ'ארלס דרווין, *On the Origin of Species* (1859); מסורת הביולוגיה האבולוציונית המקובלת הרחבה"
-landmark_court_case = "Kitzmiller v. Dover Area School District (M.D. Pa. 2005), השופט ג'ון א' ג'ונס השלישי; פסק דין בן 139 עמודים שקבע שתכנון תבוני אינו מדע ושהוראתו בבתי ספר ציבוריים מפרה את סעיף הממסד"
-relevant_scientific_alternative = "פרנסיס קריק ולסלי א' אורגל, \"Directed Panspermia\", *Icarus* 19 (1973): 341–346; קריק, *Life Itself* (1981) — ההצעה שהחיים על כדור הארץ אולי נזרעו במכוון בידי תבונה חוץ־ארצית, המקבילה המדעית־המקובלת הקרובה ביותר לעמדת המסגרת"
-framework_position = "טענת הליבה של התכנון התבוני (מערכות ביולוגיות מוסברות בצורה הטובה ביותר בתכנון תבוני) מתפרשת מחדש כך: המורכבות הביולוגית הארצית, ובמיוחד בני האדם, היא תוצר של הנדסה מכוונת בידי האלוהים, ציוויליזציה ביולוגית לא־ארצית. עמדת הקורפוס קרובה יותר להשערת הפנספרמיה המכוונת של קריק ואורגל מאשר לתנועת התכנון התבוני בת זמננו: היא חולקת עם התכנון התבוני את טענת התכנון המרכזית, אך נבדלת ממנה בזהות המתכנן, ביחס לביולוגיה האבולוציונית ובהקשר המדיני־דתי."
+rows = [
+    ["type", "דוקטרינה פילוסופית ומדעית שלפיה המורכבות התפקודית של מערכות ביולוגיות מוסברת בצורה הטובה ביותר בתכנון תבוני"],
+    ["two_senses", "המובן הרחב: כל דוקטרינה של תכנון בידי תבונה, עם תקדימים המגיעים עד הטלאולוגיה האריסטוטלית והמסורת הסכולסטית של ימי הביניים. המובן הצר: התנועה האינטלקטואלית האמריקנית המסוימת מבסביבות 1991 ואילך, הקשורה למכון דיסקברי."],
+    ["foundational_modern_text", "פיליפ א' ג'ונסון, *Darwin on Trial* (Regnery Gateway, 1991)"],
+    ["key_movement_figures", "פיליפ א' ג'ונסון (1940–2019); מייקל בהי (נ' 1952); ויליאם דמבסקי (נ' 1960); סטיבן ס' מאייר (נ' 1958); ג'ונתן ולס (נ' 1942); פול נלסון; ג'יי ריצ'רדס; דאגלס אקס"],
+    ["principal_organisations", "מכון דיסקברי (סיאטל, נוסד 1991); המרכז למדע ותרבות (נוסד 1996, במקור המרכז לחידוש המדע והתרבות)"],
+    ["foundational_arguments", "מורכבות בלתי ניתנת לצמצום (בהי 1996); מורכבות מוגדרת / היסק התכנון (דמבסקי 1998); הכוונון העדין של הקבועים הפיזיקליים; מקור המידע הביולוגי; קושי האביוגנזה"],
+    ["historical_antecedents", "הטלאולוגיה האריסטוטלית; המסורת הסכולסטית של ימי הביניים (הדרך החמישית של אקווינס); *Natural Theology* של ויליאם פיילי (1802); מסורת התאולוגיה הטבעית הרחבה של המאה ה־19"],
+    ["foundational_critique", "דייוויד יום, *Dialogues Concerning Natural Religion* (1779); צ'ארלס דרווין, *On the Origin of Species* (1859); מסורת הביולוגיה האבולוציונית המקובלת הרחבה"],
+    ["landmark_court_case", "Kitzmiller v. Dover Area School District (M.D. Pa. 2005), השופט ג'ון א' ג'ונס השלישי; פסק דין בן 139 עמודים שקבע שתכנון תבוני אינו מדע ושהוראתו בבתי ספר ציבוריים מפרה את סעיף הממסד"],
+    ["relevant_scientific_alternative", "פרנסיס קריק ולסלי א' אורגל, \"Directed Panspermia\", *Icarus* 19 (1973): 341–346; קריק, *Life Itself* (1981) — ההצעה שהחיים על כדור הארץ אולי נזרעו במכוון בידי תבונה חוץ־ארצית, המקבילה המדעית־המקובלת הקרובה ביותר לעמדת המסגרת"],
+    ["framework_position", "טענת הליבה של התכנון התבוני (מערכות ביולוגיות מוסברות בצורה הטובה ביותר בתכנון תבוני) מתפרשת מחדש כך: המורכבות הביולוגית הארצית, ובמיוחד בני האדם, היא תוצר של הנדסה מכוונת בידי האלוהים, ציוויליזציה ביולוגית לא־ארצית. עמדת הקורפוס קרובה יותר להשערת הפנספרמיה המכוונת של קריק ואורגל מאשר לתנועת התכנון התבוני בת זמננו: היא חולקת עם התכנון התבוני את טענת התכנון המרכזית, אך נבדלת ממנה בזהות המתכנן, ביחס לביולוגיה האבולוציונית ובהקשר המדיני־דתי."],
+]
 +++
 
 **Intelligent Design** (ID) is, in the broad sense, the claim that the functional
@@ -153,10 +155,10 @@ of intelligence rather than of undirected chemistry — and then parts from the 
 movement on almost everything else.
 
 On the reading developed from the [Raëlian](../raelism/) source material, life on
-Earth did not assemble itself from unguided chemistry. {% claim(type="framework", id="woh-claim-0001") %}It was **designed and
+Earth did not assemble itself from unguided chemistry. {% <claim type="framework" id="woh-claim-0001"> %}It was **designed and
 synthesized** by the [Elohim](../elohim/), an advanced civilization from a world
 outside the solar system, who built terrestrial plants, animals, and finally
-humanity in laboratories and released them into a prepared biosphere.{% end %} The
+humanity in laboratories and released them into a prepared biosphere.{% </claim> %} The
 [Genesis](../genesis/) creation account is read as a compressed record of that
 work — the "days" as ordered phases of engineering, the making of humanity "in
 our image" as the deliberate modeling of a species on its makers — and

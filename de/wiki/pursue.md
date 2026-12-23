@@ -28,18 +28,20 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Programm der US-Regierung zur Deklassifizierung und öffentlichen Freigabe ungelöster Aufzeichnungen über unidentifizierte anomale Phänomene (UAP)"
-official_name = "Presidential Unsealing and Reporting System for UAP Encounters (PURSUE)"
-ordered_by = "Präsidialdirektive vom 19. Februar 2026 (eine nummerierte Executive Order wurde nicht veröffentlicht)"
-statutory_context = "50 U.S.C. § 3373b — der Kanal für autorisierte Offenlegungen samt Repressalienschutz, verabschiedet im National Defense Authorization Act für das Haushaltsjahr 2023 (Dezember 2022)"
-administering_body = "U.S. Department of War, unterstützt durch das Office of the Director of National Intelligence (ODNI)"
-launched = "Erste Tranche veröffentlicht am 8. Mai 2026 auf war.gov/UFO; die Rechtsanalyse datiert die Einrichtung der Task Force auf den 1. Mai 2026"
-releases_to_date = "Neun (8. Mai, 22. Mai, 12. Juni, 10. Juli, 7. August, 18. September, 23. Oktober, 20. November, 11. Dezember 2026); weitere Veröffentlichungen als in Arbeit angekündigt"
-database = "Durchsuchbare Portaldatenbank mit 602 Akten über die neun Veröffentlichungen (Stand der Erfassung: 12. Dezember 2026), filterbar nach Behörde, Veröffentlichung, Vorfallsdatum, Ort und Dateityp"
-contributing_agencies = "Department of War, NASA, CIA, FBI, Department of Energy, Department of State, Executive Office of the President und — seit der sechsten Veröffentlichung — eine lokale Strafverfolgungsbehörde in Colorado sowie — seit der neunten — die Federal Aviation Administration und die National Archives and Records Administration; ODNI in koordinierender Rolle"
-corpus_position = "Registriert als Kontext für die Lektüre des Kanons (Wassermann-Zeitalter, §IX), nicht als Zeichen der Rückkehr; registriert ohne Indienstnahme — keine freigegebene Akte zählt für den Rahmen, keine Widerlegung zählt gegen ihn"
-distinguished_from = "AARO (das ständige Analysebüro des Pentagons, das Fälle bewertet; PURSUE gibt Aufzeichnungen frei), der stückweisen Deklassifizierung der FOIA-Ära und dem kongressionalen Anhörungsstrang von 2023–2024"
-status_in_framework = "Dokumentiertes Regierungsprogramm, geführt in dokumentarischer Stärke; ausdrücklich nicht das offizielle, verifizierte Offenlegungsereignis, das die Rezeptionshaltung des Rahmens als ihre einzige Ausnahme benennt"
+rows = [
+    ["type", "Programm der US-Regierung zur Deklassifizierung und öffentlichen Freigabe ungelöster Aufzeichnungen über unidentifizierte anomale Phänomene (UAP)"],
+    ["official_name", "Presidential Unsealing and Reporting System for UAP Encounters (PURSUE)"],
+    ["ordered_by", "Präsidialdirektive vom 19. Februar 2026 (eine nummerierte Executive Order wurde nicht veröffentlicht)"],
+    ["statutory_context", "50 U.S.C. § 3373b — der Kanal für autorisierte Offenlegungen samt Repressalienschutz, verabschiedet im National Defense Authorization Act für das Haushaltsjahr 2023 (Dezember 2022)"],
+    ["administering_body", "U.S. Department of War, unterstützt durch das Office of the Director of National Intelligence (ODNI)"],
+    ["launched", "Erste Tranche veröffentlicht am 8. Mai 2026 auf war.gov/UFO; die Rechtsanalyse datiert die Einrichtung der Task Force auf den 1. Mai 2026"],
+    ["releases_to_date", "Neun (8. Mai, 22. Mai, 12. Juni, 10. Juli, 7. August, 18. September, 23. Oktober, 20. November, 11. Dezember 2026); weitere Veröffentlichungen als in Arbeit angekündigt"],
+    ["database", "Durchsuchbare Portaldatenbank mit 602 Akten über die neun Veröffentlichungen (Stand der Erfassung: 12. Dezember 2026), filterbar nach Behörde, Veröffentlichung, Vorfallsdatum, Ort und Dateityp"],
+    ["contributing_agencies", "Department of War, NASA, CIA, FBI, Department of Energy, Department of State, Executive Office of the President und — seit der sechsten Veröffentlichung — eine lokale Strafverfolgungsbehörde in Colorado sowie — seit der neunten — die Federal Aviation Administration und die National Archives and Records Administration; ODNI in koordinierender Rolle"],
+    ["corpus_position", "Registriert als Kontext für die Lektüre des Kanons (Wassermann-Zeitalter, §IX), nicht als Zeichen der Rückkehr; registriert ohne Indienstnahme — keine freigegebene Akte zählt für den Rahmen, keine Widerlegung zählt gegen ihn"],
+    ["distinguished_from", "AARO (das ständige Analysebüro des Pentagons, das Fälle bewertet; PURSUE gibt Aufzeichnungen frei), der stückweisen Deklassifizierung der FOIA-Ära und dem kongressionalen Anhörungsstrang von 2023–2024"],
+    ["status_in_framework", "Dokumentiertes Regierungsprogramm, geführt in dokumentarischer Stärke; ausdrücklich nicht das offizielle, verifizierte Offenlegungsereignis, das die Rezeptionshaltung des Rahmens als ihre einzige Ausnahme benennt"],
+]
 +++
 
 **PURSUE** — das **Presidential Unsealing and Reporting System for UAP
@@ -71,11 +73,11 @@ veröffentlicht auch seine Negativbefunde.
 Der Wheel-of-Heaven-Rahmen verfolgt PURSUE genau — der Korpus legt zu jeder
 Veröffentlichung eine
 [Meldung](/news/pursue-release-06-warp-drives-and-the-tremonton-film/) ab —,
-aber unter einer bewussten Disziplin: Registrierung ohne Indienstnahme. {% claim(type="inferred", id="woh-claim-0057") %}Keine
+aber unter einer bewussten Disziplin: Registrierung ohne Indienstnahme. {% <claim type="inferred" id="woh-claim-0057"> %}Keine
 Akte, die PURSUE freigibt, ist ein Beleg für den Rahmen, und kein Fall, den
 es widerlegt, ist ein Beleg gegen ihn. Die Kontaktdarstellung des Rahmens
 ruht auf den eigenen [Berichten](../rael/) des Kanons, nicht auf irgendeinem
-Fluggerät an irgendeinem Himmel.{% end %}
+Fluggerät an irgendeinem Himmel.{% </claim> %}
 
 ## Name und Mandat
 

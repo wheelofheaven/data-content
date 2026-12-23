@@ -26,19 +26,21 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "מסגרת קוסמולוגית יסודית המנסחת את התפשטותו האינסופית של הקוסמוס לאורך ממדי מרחב, זמן והיררכיה"
-basic_premise = "הקוסמוס אינסופי בשלושה ממדים המחזקים זה את זה: התפשטות במרחב (אין גבול, אין קצה, אין מרכז), התפשטות בזמן (אין התחלה, אין סוף) וקנה מידה היררכי (אין קנה מידה קטן ביותר, אין קנה מידה גדול ביותר)"
-core_image = "אין התחלה ואין סוף לחומר, שכן 'דבר אינו אובד, דבר אינו נברא, הכול משתנה' (יהוה ב־*החייזרים לקחו אותי לכוכב שלהם*)"
-domain = "כל המבנה הקוסמולוגי בכל קני המידה, בכל הזמנים, בכל המקומות"
-mathematical_status = "שונה מן המתמטיקה הטרנספיניטית הקנטוריאנית המקובלת (המטפלת בסדרי אינסוף בתוך תורת הקבוצות); האינסוף של המסגרת הוא פיזיקלי־קוסמולוגי ולא קבוצתי, כשהאינסוף המתמטי הוא ניסוח אחד בתוכו"
-relationship_to_mainstream_cosmology = "שונה מקוסמולוגיית המפץ הגדול (גיל סופי של כ־13.8 מיליארד שנה, היקף נצפה סופי הנקבע על ידי האופק הקוסמי, הומוגני ואיזוטרופי בקני מידה גדולים לפי העיקרון הקוסמולוגי); המסגרת גורסת שהקוסמוס אינסופי בגילו, אינסופי בהיקפו, ופרקטלי־היררכי־דומה לעצמו ולא הומוגני ואיזוטרופי"
-relationship_to_other_framework_entries = "Foundational; Fractal Cosmology operates as spatial dimension within Infinity; Mass Effect operates as temporal dimension; Cosmic Chain operates as causal-cosmic-civilizational dimension; Four Levels operates as ethical-practical correlate"
-distinguished_from = "קוסמולוגיית המפץ הגדול (גיל סופי והיקף נצפה סופי); האינסוף המתמטי לבדו (ניסוח אחד, לא המסגרת היסודית); מסגרת האל העל־טבעי (המזהה את 'אלוהים' עם האינסוף); הצעות המולטיוורס המקובלות (מבנים של יקומים מרובים ולא ההיררכיה האינסופית הפתוחה)"
-status_in_source_material = "מקורות ראליאניים מנסחים את המסגרת במפורש בכמה קטעים; ניסוח הקורפוס של שלושה ממדים המחזקים זה את זה חורג ממה שהמקור מספק ישירות"
-principal_text = "*הספר המגלה את האמת* (וורילון/ראל, 1974); *החייזרים לקחו אותי לכוכב שלהם* (1975), 'לא אל ולא נשמה'; *בואו נקבל את פני החייזרים* (1979), 'מי ברא את בורא הבוראים?' וקטעי שאלות ותשובות שונים; סעיף II בחתימת הקורפוס של Wheel of Heaven"
+rows = [
+    ["type", "מסגרת קוסמולוגית יסודית המנסחת את התפשטותו האינסופית של הקוסמוס לאורך ממדי מרחב, זמן והיררכיה"],
+    ["basic_premise", "הקוסמוס אינסופי בשלושה ממדים המחזקים זה את זה: התפשטות במרחב (אין גבול, אין קצה, אין מרכז), התפשטות בזמן (אין התחלה, אין סוף) וקנה מידה היררכי (אין קנה מידה קטן ביותר, אין קנה מידה גדול ביותר)"],
+    ["core_image", "אין התחלה ואין סוף לחומר, שכן 'דבר אינו אובד, דבר אינו נברא, הכול משתנה' (יהוה ב־*החייזרים לקחו אותי לכוכב שלהם*)"],
+    ["domain", "כל המבנה הקוסמולוגי בכל קני המידה, בכל הזמנים, בכל המקומות"],
+    ["mathematical_status", "שונה מן המתמטיקה הטרנספיניטית הקנטוריאנית המקובלת (המטפלת בסדרי אינסוף בתוך תורת הקבוצות); האינסוף של המסגרת הוא פיזיקלי־קוסמולוגי ולא קבוצתי, כשהאינסוף המתמטי הוא ניסוח אחד בתוכו"],
+    ["relationship_to_mainstream_cosmology", "שונה מקוסמולוגיית המפץ הגדול (גיל סופי של כ־13.8 מיליארד שנה, היקף נצפה סופי הנקבע על ידי האופק הקוסמי, הומוגני ואיזוטרופי בקני מידה גדולים לפי העיקרון הקוסמולוגי); המסגרת גורסת שהקוסמוס אינסופי בגילו, אינסופי בהיקפו, ופרקטלי־היררכי־דומה לעצמו ולא הומוגני ואיזוטרופי"],
+    ["relationship_to_other_framework_entries", "Foundational; Fractal Cosmology operates as spatial dimension within Infinity; Mass Effect operates as temporal dimension; Cosmic Chain operates as causal-cosmic-civilizational dimension; Four Levels operates as ethical-practical correlate"],
+    ["distinguished_from", "קוסמולוגיית המפץ הגדול (גיל סופי והיקף נצפה סופי); האינסוף המתמטי לבדו (ניסוח אחד, לא המסגרת היסודית); מסגרת האל העל־טבעי (המזהה את 'אלוהים' עם האינסוף); הצעות המולטיוורס המקובלות (מבנים של יקומים מרובים ולא ההיררכיה האינסופית הפתוחה)"],
+    ["status_in_source_material", "מקורות ראליאניים מנסחים את המסגרת במפורש בכמה קטעים; ניסוח הקורפוס של שלושה ממדים המחזקים זה את זה חורג ממה שהמקור מספק ישירות"],
+    ["principal_text", "*הספר המגלה את האמת* (וורילון/ראל, 1974); *החייזרים לקחו אותי לכוכב שלהם* (1975), 'לא אל ולא נשמה'; *בואו נקבל את פני החייזרים* (1979), 'מי ברא את בורא הבוראים?' וקטעי שאלות ותשובות שונים; סעיף II בחתימת הקורפוס של Wheel of Heaven"],
+]
 +++
 
-**Infinity** is the foundational cosmological framework of the Wheel of Heaven corpus. It holds that **the cosmos is infinite along three mutually reinforcing dimensions**: infinite in **spatial extent** (no boundary, no edge, no center), infinite in **temporal extent** (no beginning, no end), and infinite in **hierarchical scale** (no smallest scale, no largest scale). Its source warrant is the Yahweh-delivered passages in *The Book Which Tells the Truth* (1974) and *Extra-Terrestrials Took Me to Their Planet* (1975), developed through the Outro Section II of *timeline.epub*. Within it, **Fractal Cosmology** is the spatial dimension, the **{% wiki(slug="mass-effect") %}Mass Effect{% end %}** the temporal-scaling dimension, the **Cosmic Chain** the causal-cosmic-civilizational dimension, and the **Four Levels** the ethical-practical correlate.
+**Infinity** is the foundational cosmological framework of the Wheel of Heaven corpus. It holds that **the cosmos is infinite along three mutually reinforcing dimensions**: infinite in **spatial extent** (no boundary, no edge, no center), infinite in **temporal extent** (no beginning, no end), and infinite in **hierarchical scale** (no smallest scale, no largest scale). Its source warrant is the Yahweh-delivered passages in *The Book Which Tells the Truth* (1974) and *Extra-Terrestrials Took Me to Their Planet* (1975), developed through the Outro Section II of *timeline.epub*. Within it, **Fractal Cosmology** is the spatial dimension, the **{% <wiki slug="mass-effect"> %}Mass Effect{% </wiki> %}** the temporal-scaling dimension, the **Cosmic Chain** the causal-cosmic-civilizational dimension, and the **Four Levels** the ethical-practical correlate.
 
 The framework is structurally distinct from mainstream Big Bang cosmology, which holds the universe **finite in age** (about 13.8 billion years), **finite in observable extent** (the cosmic horizon), and **homogeneous-and-isotropic** at large scales (the cosmological principle). Infinity rejects each: the cosmos is infinite in age (the Big Bang being at most the start of our observable region, not of being itself), infinite in extent (the cosmic horizon bounding our observation, not being itself), and **fractal-hierarchical-self-similar** rather than homogeneous, each scale revealing further structure rather than smoothing into uniformity. It is therefore not a refinement of mainstream cosmology but a structurally different position.
 
@@ -270,7 +272,7 @@ The cosmos extends indefinitely in time. There is **no beginning** — any era p
 
 #### 3. Hierarchical infinity
 
-The cosmos extends indefinitely in scale. {% claim(type="framework", id="woh-claim-0023") %}There is **no smallest scale**: the atoms of our bodies contain, on the source's claim, intelligent beings whose worlds we cannot perceive, whose atoms contain smaller beings still, without termination.{% end %} There is **no largest scale**: the Earth is a particle of an atom of an atom of the hand of a gigantic being, itself one figure in a vastly larger world containing yet more gigantic beings, without termination. The same process runs upward and downward — no privileged scale, no asymmetry — symmetric across the infinite hierarchy, framing both the Fractal Cosmology framework's spatial-self-similar content and the Mass Effect framework's time-scaling content.
+The cosmos extends indefinitely in scale. {% <claim type="framework" id="woh-claim-0023"> %}There is **no smallest scale**: the atoms of our bodies contain, on the source's claim, intelligent beings whose worlds we cannot perceive, whose atoms contain smaller beings still, without termination.{% </claim> %} There is **no largest scale**: the Earth is a particle of an atom of an atom of the hand of a gigantic being, itself one figure in a vastly larger world containing yet more gigantic beings, without termination. The same process runs upward and downward — no privileged scale, no asymmetry — symmetric across the infinite hierarchy, framing both the Fractal Cosmology framework's spatial-self-similar content and the Mass Effect framework's time-scaling content.
 
 ### The integration of the three dimensions
 

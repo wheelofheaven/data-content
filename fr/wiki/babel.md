@@ -25,17 +25,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Événement narratif postdiluvien ; un projet spatial mené par les humains et les créateurs exilés, lu comme une tentative de réconciliation, et l'intervention du Conseil du monde d'origine qui y mit fin"
-chronology = "Fin de l'ère des Gémeaux (à partir d'env. 6 690 av. J.-C. dans la chronologie du corpus) ; après le Déluge et l'alliance noachique ; avant le long calme de l'ère du Taureau qui précéda la frappe sur Sodome et Gomorrhe"
-location = "Le pays de Shinar (biblique) — l'ancienne Sumer, dans la plaine alluviale du cours inférieur du Tigre et de l'Euphrate ; le site principal correspond à la région de Babylone-Babel, dans le sud de la Mésopotamie"
-participants = "Les humains postdiluviens de la lignée d'Éden (le « peuple d'Israël » de la source, la population qui, par les unions des fils des Élohim avec les filles des hommes, devint le peuple juif) ; la faction Lucifer exilée, parmi les créateurs ; le Conseil des Éternels du monde d'origine (la partie qui intervint)"
-purpose_of_the_tower = "Une offrande de paix : la tentative de l'alliance de plaider la cause de la création humaine devant le Conseil en envoyant une délégation d'humains sur le monde d'origine pour montrer qu'ils étaient intelligents, pacifiques et reconnaissants — et obtenir un pardon"
-technological_character = "Un vaisseau capable de voyages interstellaires (l'« immense fusée » de la source) ; selon la lecture du corpus, un engin de deuxième génération succédant à des engins interplanétaires antérieurs, la Tour étant soit l'engin lui-même, soit son installation de lancement"
-council_intervention = "(1) dispersion de l'élite scientifique sur les continents postdiluviens ; (2) destruction du matériel et des instruments de recherche ; (3) fragmentation de la langue unique en langues mutuellement inintelligibles ; (4) arrêt du programme spatial"
-consequence = "La faction Lucifer exilée passe de la dissidence pacifique à la rébellion ouverte ; un long calme couvre la plus grande partie de l'ère du Taureau avant la rébellion de Sodome"
-distinguished_from = "Le Déluge (la frappe antérieure de l'ère des Gémeaux) ; la frappe sur Sodome et Gomorrhe (la frappe ultérieure de l'ère du Taureau — une frappe militaire contre une rébellion, et non une dispersion opposée à une réconciliation) ; la Théomachie au sens large (dont Babel est une phase) ; et la lecture conventionnelle de Babel comme défi (le cadre la lit comme une offrande de paix)"
-status_in_source_material = "Bien documenté ; le passage de Yahvé dans la section « La Tour de Babel » du *Livre qui dit la vérité* énonce directement le contenu central du cadre"
-principal_text = "*Le Livre qui dit la vérité* (1974), section « La Tour de Babel » (le principal passage de Yahvé) ; développé dans le matériau du corpus sur l'ère des Gémeaux, avec l'exégèse hébraïque, le parallèle d'Enmerkar et le contexte plus large de l'arc narratif"
+rows = [
+    ["type", "Événement narratif postdiluvien ; un projet spatial mené par les humains et les créateurs exilés, lu comme une tentative de réconciliation, et l'intervention du Conseil du monde d'origine qui y mit fin"],
+    ["chronology", "Fin de l'ère des Gémeaux (à partir d'env. 6 690 av. J.-C. dans la chronologie du corpus) ; après le Déluge et l'alliance noachique ; avant le long calme de l'ère du Taureau qui précéda la frappe sur Sodome et Gomorrhe"],
+    ["location", "Le pays de Shinar (biblique) — l'ancienne Sumer, dans la plaine alluviale du cours inférieur du Tigre et de l'Euphrate ; le site principal correspond à la région de Babylone-Babel, dans le sud de la Mésopotamie"],
+    ["participants", "Les humains postdiluviens de la lignée d'Éden (le « peuple d'Israël » de la source, la population qui, par les unions des fils des Élohim avec les filles des hommes, devint le peuple juif) ; la faction Lucifer exilée, parmi les créateurs ; le Conseil des Éternels du monde d'origine (la partie qui intervint)"],
+    ["purpose_of_the_tower", "Une offrande de paix : la tentative de l'alliance de plaider la cause de la création humaine devant le Conseil en envoyant une délégation d'humains sur le monde d'origine pour montrer qu'ils étaient intelligents, pacifiques et reconnaissants — et obtenir un pardon"],
+    ["technological_character", "Un vaisseau capable de voyages interstellaires (l'« immense fusée » de la source) ; selon la lecture du corpus, un engin de deuxième génération succédant à des engins interplanétaires antérieurs, la Tour étant soit l'engin lui-même, soit son installation de lancement"],
+    ["council_intervention", "(1) dispersion de l'élite scientifique sur les continents postdiluviens ; (2) destruction du matériel et des instruments de recherche ; (3) fragmentation de la langue unique en langues mutuellement inintelligibles ; (4) arrêt du programme spatial"],
+    ["consequence", "La faction Lucifer exilée passe de la dissidence pacifique à la rébellion ouverte ; un long calme couvre la plus grande partie de l'ère du Taureau avant la rébellion de Sodome"],
+    ["distinguished_from", "Le Déluge (la frappe antérieure de l'ère des Gémeaux) ; la frappe sur Sodome et Gomorrhe (la frappe ultérieure de l'ère du Taureau — une frappe militaire contre une rébellion, et non une dispersion opposée à une réconciliation) ; la Théomachie au sens large (dont Babel est une phase) ; et la lecture conventionnelle de Babel comme défi (le cadre la lit comme une offrande de paix)"],
+    ["status_in_source_material", "Bien documenté ; le passage de Yahvé dans la section « La Tour de Babel » du *Livre qui dit la vérité* énonce directement le contenu central du cadre"],
+    ["principal_text", "*Le Livre qui dit la vérité* (1974), section « La Tour de Babel » (le principal passage de Yahvé) ; développé dans le matériau du corpus sur l'ère des Gémeaux, avec l'exégèse hébraïque, le parallèle d'Enmerkar et le contexte plus large de l'arc narratif"],
+]
 +++
 
 **Babel** (Hebrew: בָּבֶל, *Bavel*) is the Tower of Babel episode of
@@ -82,9 +84,9 @@ component of the event. The corpus uses **Babel** for the whole episode and
 
 ## The Genesis 11 narrative
 
-{% library(book="genesis-woh", chapter=11, verse=1) %}
+{% <library book="genesis-woh" chapter={11} verse={1}> %}
 The whole land was of one lip and one set of words.
-{% end %}
+{% </library> %}
 
 The account is compact — nine verses closing the primeval history before the
 story narrows to Abraham. Its beats:
@@ -140,10 +142,10 @@ in his commentary, says that population became the Jewish people (LWTE-1:17–18
 
 **A peace offering, not defiance.** This is the framework's sharpest departure
 from the received reading. In Christian and Jewish tradition the Tower is
-hubris — humanity storming heaven, justly punished. {% claim(type="framework", id="woh-claim-0017") %}The canon reverses the
+hubris — humanity storming heaven, justly punished. {% <claim type="framework" id="woh-claim-0017"> %}The canon reverses the
 motive: the exiled creators wanted their people to fly to the home world "to
 obtain their pardon," to argue in person that the human creation was intelligent,
-peaceful and grateful and deserved to be allowed to live.{% end %} The rocket was a
+peaceful and grateful and deserved to be allowed to live.{% </claim> %} The rocket was a
 diplomatic mission, an attempt at reconciliation with the very Council that had
 ordered the Flood.
 

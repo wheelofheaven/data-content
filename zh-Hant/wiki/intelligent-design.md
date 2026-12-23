@@ -26,17 +26,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "主張生物系統的功能複雜性最好以智慧設計來解釋的哲學與科學學說"
-two_senses = "廣義：任何「由智慧設計」的學說，其先驅可追溯至亞里斯多德的目的論與中世紀經院傳統。狹義：約 1991 年起與發現研究所相關的特定美國思想運動。"
-foundational_modern_text = "菲利普·E·約翰遜，*Darwin on Trial*（Regnery Gateway，1991）"
-key_movement_figures = "菲利普·E·約翰遜（1940–2019）；麥可·貝希（生於 1952）；威廉·鄧勃斯基（生於 1960）；史蒂芬·C·邁爾（生於 1958）；喬納森·威爾斯（生於 1942）；保羅·尼爾森；傑伊·理查茲；道格拉斯·阿克斯"
-principal_organisations = "發現研究所（西雅圖，創立於 1991）；科學與文化中心（創立於 1996，原名科學與文化復興中心）"
-foundational_arguments = "不可化約的複雜性（貝希 1996）；特定複雜性／設計推論（鄧勃斯基 1998）；物理常數的微調；生物資訊的起源；自然發生的困難"
-historical_antecedents = "亞里斯多德的目的論；中世紀經院傳統（阿奎那的第五路）；威廉·佩利的 *Natural Theology*（1802）；更廣的 19 世紀自然神學傳統"
-foundational_critique = "大衛·休謨，*Dialogues Concerning Natural Religion*（1779）；查爾斯·達爾文，*On the Origin of Species*（1859）；更廣的主流演化生物學傳統"
-landmark_court_case = "基茨米勒訴多佛學區案（賓夕法尼亞州中區聯邦地方法院，2005），法官約翰·E·瓊斯三世；長達 139 頁的判決認定 ID 不是科學，並認定在公立學校教授 ID 違反禁止設立國教條款"
-relevant_scientific_alternative = "法蘭西斯·克里克與萊斯利·E·奧格爾，\"Directed Panspermia,\" *Icarus* 19 (1973): 341–346；克里克，*Life Itself*（1981）——主張地球上的生命可能是由地外智慧刻意播種的提案，為主流科學中與本框架立場最接近的同類"
-framework_position = "ID 的核心主張（生物系統最好以智慧設計來解釋）被重新詮釋為：地球生物的複雜性，尤其是人類，是耶洛因——一個非地球的生物文明——刻意工程設計的產物。本文集的立場更接近克里克—奧格爾的定向泛種論假說，而非當代 ID 運動：與 ID 共享核心的設計主張，但在設計者的身分、與演化生物學的關係，以及政治宗教背景上有所不同。"
+rows = [
+    ["type", "主張生物系統的功能複雜性最好以智慧設計來解釋的哲學與科學學說"],
+    ["two_senses", "廣義：任何「由智慧設計」的學說，其先驅可追溯至亞里斯多德的目的論與中世紀經院傳統。狹義：約 1991 年起與發現研究所相關的特定美國思想運動。"],
+    ["foundational_modern_text", "菲利普·E·約翰遜，*Darwin on Trial*（Regnery Gateway，1991）"],
+    ["key_movement_figures", "菲利普·E·約翰遜（1940–2019）；麥可·貝希（生於 1952）；威廉·鄧勃斯基（生於 1960）；史蒂芬·C·邁爾（生於 1958）；喬納森·威爾斯（生於 1942）；保羅·尼爾森；傑伊·理查茲；道格拉斯·阿克斯"],
+    ["principal_organisations", "發現研究所（西雅圖，創立於 1991）；科學與文化中心（創立於 1996，原名科學與文化復興中心）"],
+    ["foundational_arguments", "不可化約的複雜性（貝希 1996）；特定複雜性／設計推論（鄧勃斯基 1998）；物理常數的微調；生物資訊的起源；自然發生的困難"],
+    ["historical_antecedents", "亞里斯多德的目的論；中世紀經院傳統（阿奎那的第五路）；威廉·佩利的 *Natural Theology*（1802）；更廣的 19 世紀自然神學傳統"],
+    ["foundational_critique", "大衛·休謨，*Dialogues Concerning Natural Religion*（1779）；查爾斯·達爾文，*On the Origin of Species*（1859）；更廣的主流演化生物學傳統"],
+    ["landmark_court_case", "基茨米勒訴多佛學區案（賓夕法尼亞州中區聯邦地方法院，2005），法官約翰·E·瓊斯三世；長達 139 頁的判決認定 ID 不是科學，並認定在公立學校教授 ID 違反禁止設立國教條款"],
+    ["relevant_scientific_alternative", "法蘭西斯·克里克與萊斯利·E·奧格爾，\"Directed Panspermia,\" *Icarus* 19 (1973): 341–346；克里克，*Life Itself*（1981）——主張地球上的生命可能是由地外智慧刻意播種的提案，為主流科學中與本框架立場最接近的同類"],
+    ["framework_position", "ID 的核心主張（生物系統最好以智慧設計來解釋）被重新詮釋為：地球生物的複雜性，尤其是人類，是耶洛因——一個非地球的生物文明——刻意工程設計的產物。本文集的立場更接近克里克—奧格爾的定向泛種論假說，而非當代 ID 運動：與 ID 共享核心的設計主張，但在設計者的身分、與演化生物學的關係，以及政治宗教背景上有所不同。"],
+]
 +++
 
 **Intelligent Design** (ID) is, in the broad sense, the claim that the functional
@@ -152,10 +154,10 @@ of intelligence rather than of undirected chemistry — and then parts from the 
 movement on almost everything else.
 
 On the reading developed from the [Raëlian](../raelism/) source material, life on
-Earth did not assemble itself from unguided chemistry. {% claim(type="framework", id="woh-claim-0001") %}It was **designed and
+Earth did not assemble itself from unguided chemistry. {% <claim type="framework" id="woh-claim-0001"> %}It was **designed and
 synthesized** by the [Elohim](../elohim/), an advanced civilization from a world
 outside the solar system, who built terrestrial plants, animals, and finally
-humanity in laboratories and released them into a prepared biosphere.{% end %} The
+humanity in laboratories and released them into a prepared biosphere.{% </claim> %} The
 [Genesis](../genesis/) creation account is read as a compressed record of that
 work — the "days" as ordered phases of engineering, the making of humanity "in
 our image" as the deliberate modeling of a species on its makers — and

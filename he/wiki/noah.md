@@ -30,18 +30,20 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "דמות מקראית; השותף האנושי העיקרי של סיעת לוציפר הגולה במבצע שימור החיים בתיבה"
-hebrew_name = "נֹחַ (Noaḥ, 'מנוחה, נחמה')"
-biblical_dating = "עידן התאומים בכרונולוגיה של הקורפוס (בערך 6,690 לפנה״ס); כרונולוגיות מסורתיות של בראשית ממקמות את המבול בין 2300 ל־3000 לפנה״ס בקירוב במסגרות של אשר ושל תרגום השבעים"
-principal_source = "*הספר המגלה את האמת* (וורילון, 1974), הקטע 'המבול'; מקובץ ב־*מסר מהמתכננים* (2005)"
-mesopotamian_counterparts = "זיוסודרה (השומרי), אתרחסיס ואותנפישתים (האכדיים) — דמות שורד המבול שסיפור בראשית מעבד מחדש"
-ark_reading = "*תבה* עברית (ארגז אטום, לא סירה); נקראת ככלי ממוגן ש״וַתָּרָם מֵעַל הָאָרֶץ״ (בראשית ז 17), שמטענו היה דגימות גנטיות ולא זוגות בעלי חיים פיזיים"
-post_flood_covenant = "נקרא כהסדר פרטי בין היוצרים הגולים שעל הקרקע לבין משפחת נח (בראשית ט), הנבדל ממועצת כוכב הבית, שהפתעתה בבבל מראה את נפרדותה"
-distinguished_from = "קריאת השארית הצדיקה המקובלת; הקריאה הביקורתית־מקורותית של השערת התעודות; קריאת המבול העולמי המילולית של בריאתנות כדור הארץ הצעיר"
+rows = [
+    ["type", "דמות מקראית; השותף האנושי העיקרי של סיעת לוציפר הגולה במבצע שימור החיים בתיבה"],
+    ["hebrew_name", "נֹחַ (Noaḥ, 'מנוחה, נחמה')"],
+    ["biblical_dating", "עידן התאומים בכרונולוגיה של הקורפוס (בערך 6,690 לפנה״ס); כרונולוגיות מסורתיות של בראשית ממקמות את המבול בין 2300 ל־3000 לפנה״ס בקירוב במסגרות של אשר ושל תרגום השבעים"],
+    ["principal_source", "*הספר המגלה את האמת* (וורילון, 1974), הקטע 'המבול'; מקובץ ב־*מסר מהמתכננים* (2005)"],
+    ["mesopotamian_counterparts", "זיוסודרה (השומרי), אתרחסיס ואותנפישתים (האכדיים) — דמות שורד המבול שסיפור בראשית מעבד מחדש"],
+    ["ark_reading", "*תבה* עברית (ארגז אטום, לא סירה); נקראת ככלי ממוגן ש״וַתָּרָם מֵעַל הָאָרֶץ״ (בראשית ז 17), שמטענו היה דגימות גנטיות ולא זוגות בעלי חיים פיזיים"],
+    ["post_flood_covenant", "נקרא כהסדר פרטי בין היוצרים הגולים שעל הקרקע לבין משפחת נח (בראשית ט), הנבדל ממועצת כוכב הבית, שהפתעתה בבבל מראה את נפרדותה"],
+    ["distinguished_from", "קריאת השארית הצדיקה המקובלת; הקריאה הביקורתית־מקורותית של השערת התעודות; קריאת המבול העולמי המילולית של בריאתנות כדור הארץ הצעיר"],
+]
 +++
 
 **Noah** (Hebrew נֹחַ, *Noaḥ*, "rest" or "comfort") is the flood-survivor
-patriarch of {% wiki(slug="genesis") %}Genesis{% end %} 5–9: the man instructed
+patriarch of {% <wiki slug="genesis"> %}Genesis{% </wiki> %} 5–9: the man instructed
 to build an ark, preserve a remnant of life through a world-destroying
 cataclysm, and repopulate the earth afterward. In the Wheel of Heaven framework
 he is read as an Eden-lineage human — the on-the-ground partner of the exiled
@@ -106,11 +108,11 @@ The framework takes the Genesis account as a compressed, partly misremembered
 record of a real event and reads its details operationally, following the
 articulation in *The Book Which Tells the Truth*.
 
-**The flood as a Council-ordered strike.** {% claim(type="framework", id="woh-claim-0010") %}On the canon's reading the cataclysm
+**The flood as a Council-ordered strike.** {% <claim type="framework" id="woh-claim-0010"> %}On the canon's reading the cataclysm
 was not weather but a deliberate military action: the home-world
 [Council of the Eternals](../council-of-the-eternals/) resolved to destroy the
 antediluvian [Eden](../eden/) civilisation that had grown up on Earth under the
-continuing tutelage of the exiled creators.{% end %} The Genesis 7:11 imagery — the
+continuing tutelage of the exiled creators.{% </claim> %} The Genesis 7:11 imagery — the
 "fountains of the great deep" broken up, the "windows of heaven" opened — is read
 as the mechanical signature of high-energy weapons rather than as
 meteorological metaphor, and the 150-day interval (Genesis 7:24) as the interval

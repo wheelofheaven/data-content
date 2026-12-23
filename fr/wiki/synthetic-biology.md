@@ -25,14 +25,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Discipline d'ingénierie appliquée aux systèmes vivants"
-parent_field = "Ingénierie du vivant"
-sister_fields = "Ingénierie génétique ; génomique de synthèse ; xénobiologie"
-distinguishing_feature = "Pratique propre aux disciplines d'ingénierie (standardisation, modularité, abstraction, cycles conception–construction–test) appliquée aux systèmes biologiques"
-foundational_milestones = "Répressilateur (Elowitz et Leibler, 2000) ; interrupteur génétique à bascule (Gardner, Cantor et Collins, 2000) ; première synthèse d'un génome viral (Wimmer, 2002) ; standard BioBricks et Registry of Standard Biological Parts (Knight, 2003) ; iGEM (2004) ; artémisinine semi-synthétique (Keasling et collègues, à partir de 2005) ; JCVI-syn1.0 (2010)"
-key_techniques = "Conception de circuits génétiques ; ingénierie des voies métaboliques ; ingénierie des protéines (conception rationnelle et évolution dirigée) ; systèmes réactionnels acellulaires ; construction de circuits fondée sur CRISPR"
-current_status = "Discipline scientifique active ; déploiement commercial dans les produits pharmaceutiques, l'alimentation, les matériaux et la chimie industrielle ; secteur industriel de plusieurs milliards de dollars"
-framework_significance = "La discipline dont le vocabulaire et les méthodes d'ingénierie correspondent le plus directement à la description opérationnelle du travail des Élohim dans le matériau source raëlien"
+rows = [
+    ["type", "Discipline d'ingénierie appliquée aux systèmes vivants"],
+    ["parent_field", "Ingénierie du vivant"],
+    ["sister_fields", "Ingénierie génétique ; génomique de synthèse ; xénobiologie"],
+    ["distinguishing_feature", "Pratique propre aux disciplines d'ingénierie (standardisation, modularité, abstraction, cycles conception–construction–test) appliquée aux systèmes biologiques"],
+    ["foundational_milestones", "Répressilateur (Elowitz et Leibler, 2000) ; interrupteur génétique à bascule (Gardner, Cantor et Collins, 2000) ; première synthèse d'un génome viral (Wimmer, 2002) ; standard BioBricks et Registry of Standard Biological Parts (Knight, 2003) ; iGEM (2004) ; artémisinine semi-synthétique (Keasling et collègues, à partir de 2005) ; JCVI-syn1.0 (2010)"],
+    ["key_techniques", "Conception de circuits génétiques ; ingénierie des voies métaboliques ; ingénierie des protéines (conception rationnelle et évolution dirigée) ; systèmes réactionnels acellulaires ; construction de circuits fondée sur CRISPR"],
+    ["current_status", "Discipline scientifique active ; déploiement commercial dans les produits pharmaceutiques, l'alimentation, les matériaux et la chimie industrielle ; secteur industriel de plusieurs milliards de dollars"],
+    ["framework_significance", "La discipline dont le vocabulaire et les méthodes d'ingénierie correspondent le plus directement à la description opérationnelle du travail des Élohim dans le matériau source raëlien"],
+]
 +++
 
 **Synthetic biology** is the engineering-discipline branch of contemporary [life engineering](../life-engineering/). It applies engineering methods — standardisation, modularity, abstraction, characterisation, and design–build–test cycles — to the construction of biological systems with predetermined properties. The field is distinguished from older [genetic engineering](../genetic-engineering/), which it overlaps and extends, by its programmatic commitment to genuine engineering-discipline practice rather than the case-by-case empirical approach that characterised most pre-2000 biological-modification work; and from [synthetic genomics](../synthetic-genomics/), which it overlaps and includes, by its concern with sub-systems and components in addition to complete genomes.
@@ -285,7 +287,7 @@ The corpus's reading of synthetic biology sits within a broader landscape of how
 
 The mainstream scientific reading of synthetic biology treats the field as a contemporary engineering discipline with substantial scientific and commercial potential but without metaphysical or theological implications. The field is interpreted within the standard scientific worldview: living systems are products of evolution, the engineering of living systems is a contemporary human capability with practical implications, and the broader questions of meaning are not within the field's scope. This is the reading adopted by essentially all of the scientific literature on the field and is the framework against which any alternative reading must be measured.
 
-The corpus's reading does not contest the mainstream scientific reading's accuracy at the level of empirical facts; the field is what the mainstream literature describes it as. What the corpus's reading contests is the interpretive frame within which those facts are placed. {% claim(type="inferred", id="woh-claim-0065") %}The corpus reads the contemporary emergence of synthetic biology as the present-day local instance of a capability the source material attributes to a non-terrestrial civilisation in deep antiquity{% end %}; the mainstream scientific reading treats the contemporary emergence as the autonomous achievement of contemporary human science. The two readings are not necessarily contradictory at the level of empirical fact but are substantially different at the level of interpretive significance.
+The corpus's reading does not contest the mainstream scientific reading's accuracy at the level of empirical facts; the field is what the mainstream literature describes it as. What the corpus's reading contests is the interpretive frame within which those facts are placed. {% <claim type="inferred" id="woh-claim-0065"> %}The corpus reads the contemporary emergence of synthetic biology as the present-day local instance of a capability the source material attributes to a non-terrestrial civilisation in deep antiquity{% </claim> %}; the mainstream scientific reading treats the contemporary emergence as the autonomous achievement of contemporary human science. The two readings are not necessarily contradictory at the level of empirical fact but are substantially different at the level of interpretive significance.
 
 ### The transhumanist and futurist readings
 

@@ -25,14 +25,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "《揭示真相之书》（1974）的基础性章节；本框架对以神秘化形式保存在各宗教传统中、被重新发现的历史实相的称呼"
-principal_source_anchor = "*Le Livre qui dit la vérité*（《揭示真相之书》，1974），'The Truth' 一章——沃里隆的基础性源文本"
-framework_definition = "潜在的历史实相——耶洛因、他们跨越各岁差时代在地球上的工作，以及各宗教传统所记录的接触时刻——虽被保存却遭神秘化，可通过对源文本的词源学与理性解读加以恢复"
-methodological_framework = "沃里隆以词源学为「真理之学」（恢复宗教词汇的本义）；让·桑迪解读希伯来圣经的四个条件（了解圣经；了解太空飞行的可能与限度；掌握当前的生物学／史前史／历史／演化知识；拒绝「以不可解释者来解释」）"
-distinguished_from = "哲学上的各种真理理论（符合论、融贯论、实用主义、紧缩论），分析的是真理为何物；此处「真理」指的是具体的历史内容，而非认识论范畴。亦有别于通俗的「真相运动」框架，以及新的启示——本框架将自身定位为恢复。"
-self_positioning = "恢复而非新的启示——重新拼合各传统所保存的内容，而非领受新内容"
-status_in_framework = "基础性；雷尔派的源文本核心，以及文集对其所恢复之内容的阐述"
-principal_corpus_treatment = "*Le Livre qui dit la vérité*（沃里隆，1974）；方法上参照让·桑迪的 *Ces dieux qui firent le ciel et la terre*（1969）与 *L'ère du Verseau*（1970）"
+rows = [
+    ["type", "《揭示真相之书》（1974）的基础性章节；本框架对以神秘化形式保存在各宗教传统中、被重新发现的历史实相的称呼"],
+    ["principal_source_anchor", "*Le Livre qui dit la vérité*（《揭示真相之书》，1974），'The Truth' 一章——沃里隆的基础性源文本"],
+    ["framework_definition", "潜在的历史实相——耶洛因、他们跨越各岁差时代在地球上的工作，以及各宗教传统所记录的接触时刻——虽被保存却遭神秘化，可通过对源文本的词源学与理性解读加以恢复"],
+    ["methodological_framework", "沃里隆以词源学为「真理之学」（恢复宗教词汇的本义）；让·桑迪解读希伯来圣经的四个条件（了解圣经；了解太空飞行的可能与限度；掌握当前的生物学／史前史／历史／演化知识；拒绝「以不可解释者来解释」）"],
+    ["distinguished_from", "哲学上的各种真理理论（符合论、融贯论、实用主义、紧缩论），分析的是真理为何物；此处「真理」指的是具体的历史内容，而非认识论范畴。亦有别于通俗的「真相运动」框架，以及新的启示——本框架将自身定位为恢复。"],
+    ["self_positioning", "恢复而非新的启示——重新拼合各传统所保存的内容，而非领受新内容"],
+    ["status_in_framework", "基础性；雷尔派的源文本核心，以及文集对其所恢复之内容的阐述"],
+    ["principal_corpus_treatment", "*Le Livre qui dit la vérité*（沃里隆，1974）；方法上参照让·桑迪的 *Ces dieux qui firent le ciel et la terre*（1969）与 *L'ère du Verseau*（1970）"],
+]
 +++
 
 **The Truth** (French *la Vérité*; Hebrew אֱמֶת, *emet*) is the opening chapter
@@ -72,9 +74,9 @@ without turning it back into myth.
 Its through-line is that the Bible is a human record of contact, garbled by the
 limits of the people who preserved it. The plural noun *Elohim*, conventionally
 rendered "God," is read as a genuine plural — a group, "those who came from the
-sky" — rather than a single deity. {% claim(type="framework", id="woh-claim-0039") %}The Genesis creation days become a compressed
+sky" — rather than a single deity. {% <claim type="framework" id="woh-claim-0039"> %}The Genesis creation days become a compressed
 account of deliberate biological work: a team synthesising plants, animals, and
-finally humanity "in their own image," in laboratories, on a young Earth.{% end %} Adam
+finally humanity "in their own image," in laboratories, on a young Earth.{% </claim> %} Adam
 and Eve are the first successful human results. The tree of knowledge is the
 scientific understanding the creators debated sharing; the Serpent is the faction
 that shared it. The expulsion from the garden is the creators withdrawing the new

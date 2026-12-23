@@ -26,23 +26,25 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "象徴的・概念的。最初の合成人間から差し控えられた科学知識の蓄積を指す、創世記2–3章の主要な呼称"
-hebrew_term = "עֵץ הַדַּעַת טוֹב וָרָע(etz ha-daat tov va-ra)――「善悪の知識の木」"
-biblical_location = "創世記2:9、2:16〜17、3:1〜7、3:11、3:17、3:22"
-biblical_dating = "コーパスの年代学では獅子座の時代後期/蟹座の時代初期(エデンの実験室の稼働期、紀元前9,000–8,850年頃)。園への設置は獅子座の時代後期、開示と追放は蟹座の時代初期"
-principal_source = "*The Book Which Tells the Truth*(ヴォリロン、1974年)、「The Truth」の章、「Genesis」の節。*Message from the Designers*(2005年)に統合。獅子座の時代と蟹座の時代の年表の資料でさらに展開されている"
-core_corpus_articulation = "エロヒムの創造者文明が保有する科学知識の総体であり、最初の合成人間が創造者たちと対等になるのを防ぐため、評議会の命令によって彼らから差し控えられた。この禁止は道徳的なもの(罪を避ける)ではなく政治的なもの(創造者文明を守る)である"
-paired_concept = "生命の樹(עֵץ הַחַיִּים etz ha-chayyim)― エロヒムの生物学的な長寿技術。対をなす禁止は生命の樹の専用項目で扱う"
-serpent_identification = "ルシファーの派閥 ― ルシファー(「光をもたらす者」)と呼ばれるエロハに率いられた、イスラエル・チームのエロハ科学者たちの少数派。ヘブライ語 nachash は、開示を行う派閥を集合的に指して用いられる"
-merism_content = "ヘブライ語 tov va-ra(「善と悪」)は、道徳的知識の全体を名指す古典的な聖書のメリスムス(両極表現)である。開示の後、人間は独立した評価を行うことのできる道徳的主体となる"
-disclosure_consequences = "ルシファーの派閥の地球への追放(「這うよう呪われた蛇」)。アダムとエバの実験室の園からの追放。生命の樹への接近を阻むケルビムと炎の剣の守り(コーパスの読解:原子分解兵器をもつ兵士たち)。その後の科学的発展の軌跡"
-distinguished_from = "主流のキリスト教の「原罪」の読解(禁止は道徳的なもの、食べることは堕落)。生命の樹(対をなす生物学的な長寿技術)。グノーシス主義の蛇を肯定する読解(構造的な特徴を共有するが、創造神をより全面的に拒む)"
-status_in_framework = "基礎となる象徴的・概念的な内容。創造者と被造物とのあいだの原初の知識の非対称性と、それに対する最初の抵抗の行為についての、この枠組みの主要な定式化"
+rows = [
+    ["type", "象徴的・概念的。最初の合成人間から差し控えられた科学知識の蓄積を指す、創世記2–3章の主要な呼称"],
+    ["hebrew_term", "עֵץ הַדַּעַת טוֹב וָרָע(etz ha-daat tov va-ra)――「善悪の知識の木」"],
+    ["biblical_location", "創世記2:9、2:16〜17、3:1〜7、3:11、3:17、3:22"],
+    ["biblical_dating", "コーパスの年代学では獅子座の時代後期/蟹座の時代初期(エデンの実験室の稼働期、紀元前9,000–8,850年頃)。園への設置は獅子座の時代後期、開示と追放は蟹座の時代初期"],
+    ["principal_source", "*The Book Which Tells the Truth*(ヴォリロン、1974年)、「The Truth」の章、「Genesis」の節。*Message from the Designers*(2005年)に統合。獅子座の時代と蟹座の時代の年表の資料でさらに展開されている"],
+    ["core_corpus_articulation", "エロヒムの創造者文明が保有する科学知識の総体であり、最初の合成人間が創造者たちと対等になるのを防ぐため、評議会の命令によって彼らから差し控えられた。この禁止は道徳的なもの(罪を避ける)ではなく政治的なもの(創造者文明を守る)である"],
+    ["paired_concept", "生命の樹(עֵץ הַחַיִּים etz ha-chayyim)― エロヒムの生物学的な長寿技術。対をなす禁止は生命の樹の専用項目で扱う"],
+    ["serpent_identification", "ルシファーの派閥 ― ルシファー(「光をもたらす者」)と呼ばれるエロハに率いられた、イスラエル・チームのエロハ科学者たちの少数派。ヘブライ語 nachash は、開示を行う派閥を集合的に指して用いられる"],
+    ["merism_content", "ヘブライ語 tov va-ra(「善と悪」)は、道徳的知識の全体を名指す古典的な聖書のメリスムス(両極表現)である。開示の後、人間は独立した評価を行うことのできる道徳的主体となる"],
+    ["disclosure_consequences", "ルシファーの派閥の地球への追放(「這うよう呪われた蛇」)。アダムとエバの実験室の園からの追放。生命の樹への接近を阻むケルビムと炎の剣の守り(コーパスの読解:原子分解兵器をもつ兵士たち)。その後の科学的発展の軌跡"],
+    ["distinguished_from", "主流のキリスト教の「原罪」の読解(禁止は道徳的なもの、食べることは堕落)。生命の樹(対をなす生物学的な長寿技術)。グノーシス主義の蛇を肯定する読解(構造的な特徴を共有するが、創造神をより全面的に拒む)"],
+    ["status_in_framework", "基礎となる象徴的・概念的な内容。創造者と被造物とのあいだの原初の知識の非対称性と、それに対する最初の抵抗の行為についての、この枠組みの主要な定式化"],
+]
 +++
 
 The **Tree of the Knowledge of Good and Evil** (Hebrew עֵץ הַדַּעַת טוֹב וָרָע,
 *etz ha-daat tov va-ra*) is one of the two named trees at the centre of the
-garden in {% wiki(slug="genesis") %}Genesis{% end %} 2–3, and the object of the
+garden in {% <wiki slug="genesis"> %}Genesis{% </wiki> %} 2–3, and the object of the
 single prohibition laid on the first humans: they may eat freely of every tree
 but this one. In the Wheel of Heaven framework the tree is read not as a
 botanical species but as the body of scientific knowledge held by the
@@ -66,9 +68,9 @@ later rabbinic and Christian interpreters worried over.
 
 The prohibition follows at Genesis 2:16–17:
 
-{% library(book="genesis-woh", chapter=2, verse=17) %}
+{% <library book="genesis-woh" chapter={2} verse={17}> %}
 but from the tree of knowing good and bad — you shall not eat from it. For on the day you eat from it, you shall surely die."
-{% end %}
+{% </library> %}
 
 The Hebrew doubles its verbs for emphasis: *akhol tokhel*, "you may freely eat,"
 of every other tree, but *mot tamut*, "you shall surely die," from this one. The
@@ -132,10 +134,10 @@ The framework takes the Genesis account as a compressed but accurate
 record of operational events at the [Eden](../eden/) installation, and
 reads its details concretely rather than allegorically.
 
-**The garden as laboratory, the tree as archive.** {% claim(type="framework", id="woh-claim-0018") %}Eden, on the corpus's
+**The garden as laboratory, the tree as archive.** {% <claim type="framework" id="woh-claim-0018"> %}Eden, on the corpus's
 reading, is the enclosed laboratory and habitation site of the Israel team of
 Elohim creators, where the first human lineage was synthesised, instructed, and
-observed.{% end %} The tree of knowledge is the body of scientific knowledge that team
+observed.{% </claim> %} The tree of knowledge is the body of scientific knowledge that team
 possessed — held, Vorilhon's account allows, in "books, data systems, direct
 neural records, some combination." The humans were given free use of the
 garden's general education; they were denied the scientific knowledge that would

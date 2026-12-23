@@ -48,12 +48,14 @@ references = [
 ]
 
 [extra.infobox]
-type = "Branche de la biologie de synthèse ; dans un sens plus ancien, biologie d'une hypothétique vie extraterrestre"
-etymology = "Grec *xénos* (« étranger ») + *biología* ; dans son sens actuel, popularisé par Markus Schmidt (2010)"
-principal_programmes = "Acides xéno-nucléiques (XNA) ; paires de bases non naturelles et alphabets génétiques étendus ; acides aminés non canoniques et codes génétiques recodés ; auxotrophie synthétique pour le confinement biologique"
-landmarks = "Le manifeste de Marlière (2009) ; le programme de biosécurité de Schmidt (2010) ; des XNA héréditaires et capables d'évoluer (Pinheiro et al., 2012) ; un organisme semi-synthétique à alphabet génétique de six lettres (Malyshev et al., 2014) ; des auxotrophes synthétiques (Mandell et al., 2015) ; l'ADN hachimoji à huit lettres (Hoshika et al., 2019)"
-in_the_canon = "Le canon décrit le vivant créé comme synthétisé à partir de composants chimiques terrestres, à l'image de ses créateurs et interfécond avec eux. Il ne décrit aucune biochimie non standard, ni pour le vivant terrestre, ni pour les Élohim, ni pour d'autres mondes"
-distinguished_from = "Astrobiologie/exobiologie (l'étude de la vie hors de la Terre) ; génomique de synthèse (conception de génomes dans le cadre de la biochimie standard) ; pantropie (adaptation d'organismes à d'autres environnements, quelle que soit leur chimie)"
+rows = [
+    ["type", "Branche de la biologie de synthèse ; dans un sens plus ancien, biologie d'une hypothétique vie extraterrestre"],
+    ["etymology", "Grec *xénos* (« étranger ») + *biología* ; dans son sens actuel, popularisé par Markus Schmidt (2010)"],
+    ["principal_programmes", "Acides xéno-nucléiques (XNA) ; paires de bases non naturelles et alphabets génétiques étendus ; acides aminés non canoniques et codes génétiques recodés ; auxotrophie synthétique pour le confinement biologique"],
+    ["landmarks", "Le manifeste de Marlière (2009) ; le programme de biosécurité de Schmidt (2010) ; des XNA héréditaires et capables d'évoluer (Pinheiro et al., 2012) ; un organisme semi-synthétique à alphabet génétique de six lettres (Malyshev et al., 2014) ; des auxotrophes synthétiques (Mandell et al., 2015) ; l'ADN hachimoji à huit lettres (Hoshika et al., 2019)"],
+    ["in_the_canon", "Le canon décrit le vivant créé comme synthétisé à partir de composants chimiques terrestres, à l'image de ses créateurs et interfécond avec eux. Il ne décrit aucune biochimie non standard, ni pour le vivant terrestre, ni pour les Élohim, ni pour d'autres mondes"],
+    ["distinguished_from", "Astrobiologie/exobiologie (l'étude de la vie hors de la Terre) ; génomique de synthèse (conception de génomes dans le cadre de la biochimie standard) ; pantropie (adaptation d'organismes à d'autres environnements, quelle que soit leur chimie)"],
+]
 +++
 
 La **xénobiologie** est la branche de la [biologie de
@@ -176,11 +178,11 @@ et ce sont des rapports : les messages dictés du *Livre qui dit la vérité*
 propre commentaire de Raël dans *Accueillir les extra-terrestres* (1979). Les
 citations ci-dessous sont tirées du texte de base français.
 
-{% claim(type="direct", id="woh-claim-0074") %}Le canon décrit le vivant que
+{% <claim type="direct" id="woh-claim-0074"> %}Le canon décrit le vivant que
 les Élohim ont fait sur Terre comme synthétisé à partir de la chimie : des
 cellules végétales créées « à partir de rien d'autre que des produits
 chimiques » (TBWTT-2:16), après des travaux antérieurs sur leur monde
-d'origine sur des « cellules vivantes en éprouvettes » (TBWTT-2:2).{% end %}
+d'origine sur des « cellules vivantes en éprouvettes » (TBWTT-2:2).{% </claim> %}
 Le commentaire de Raël lit Genèse 2,7, où Dieu forme l'homme de la poussière
 du sol avec le verbe hébreu du potier, *yāṣar*, dans les mêmes termes : le
 créateur « a pris un peu des composants chimiques que l'on trouve dans la
@@ -199,13 +201,13 @@ divergences. L'atmosphère des Élohim et celle de la Terre sont chacune
 irrespirables pour l'autre (TBWTT-1:61 ; 3:42), et celui qui parle respire
 « un air différent du vôtre » (TBWTT-7:4).
 
-{% claim(type="direct", id="woh-claim-0074") %}Un passage énonce un projet
+{% <claim type="direct" id="woh-claim-0074"> %}Un passage énonce un projet
 d'avenir qui est la version propre du canon de la [pantropie](../pantropy/) :
 lorsqu'une planète cesse d'être habitable, une civilisation doit soit se
 déplacer, soit entreprendre « la création d'une forme de vie humanoïde adaptée
 à un autre monde … Si le milieu ne peut s'adapter aux hommes, il faut créer un
 homme adapté au milieu » (TBWTT-4:61), par exemple « une autre race d'hommes
-vivant dans une atmosphère totalement différente ».{% end %} La différence que
+vivant dans une atmosphère totalement différente ».{% </claim> %} La différence que
 nomme le passage est physiologique, une atmosphère. Rien en lui ne concerne la
 chimie génétique.
 
@@ -214,12 +216,12 @@ Sur l'hérédité, les messages restent au niveau d'un plan : la cellule porte
 forme selon le plan défini à la conception par « les gènes du mâle et de la
 femelle » (ETTMTTP-2:33).
 
-{% claim(type="direct", id="woh-claim-0074") %}Le canon ne décrit nulle part
+{% <claim type="direct" id="woh-claim-0074"> %}Le canon ne décrit nulle part
 de biochimie non standard, de chimies génétiques alternatives, ni la
 composition moléculaire des Élohim ou de la vie sur d'autres mondes. Les
 messages dictés n'emploient aucun vocabulaire de l'ADN, des nucléotides ou des
 acides aminés ; leur seul terme génétique est le mot « gènes » d'ETTMTTP-2:33,
-qui ne nomme aucune chimie.{% end %} L'absence est une omission : elle
+qui ne nomme aucune chimie.{% </claim> %} L'absence est une omission : elle
 n'affirme ni ne nie une biochimie universelle.
 
 ### La glose de l'alphabet de Raël
@@ -245,12 +247,12 @@ courante ; son analogie d'un atome par lettre, non.
 
 ## Dans la lecture de Wheel of Heaven
 
-{% claim(type="inferred", id="woh-claim-0065") %}Le corpus lit l'acquisition
+{% <claim type="inferred" id="woh-claim-0065"> %}Le corpus lit l'acquisition
 par l'humanité de la capacité d'ingénierie du vivant (génie génétique,
 biologie de synthèse, génomique de synthèse) comme la convergence prédite la
 plus concrète du cadre : le canon décrit la création en termes d'ingénierie et
 charge ses créatures d'accomplir le même travail en temps voulu, « créer
-ailleurs d'autres humanités, scientifiquement » (ETTMTTP-3:23).{% end %} Le
+ailleurs d'autres humanités, scientifiquement » (ETTMTTP-3:23).{% </claim> %} Le
 jalon enregistré de cette trajectoire est la cellule bactérienne de 2010
 contrôlée par un génome synthétisé chimiquement. La xénobiologie n'est pas
 l'une des disciplines que nomme la lecture, et la convergence n'apporte que la
@@ -267,17 +269,17 @@ ne puissent se mêler au vivant naturel. Les humanoïdes conçus du canon en
 TBWTT-4:61 sont adaptés à une atmosphère différente ; le passage laisse leur
 chimie non précisée, et le corpus ne leur en assigne aucune.
 
-{% claim(type="framework", id="woh-claim-0047") %}Selon le canon, l'humanité
+{% <claim type="framework" id="woh-claim-0047"> %}Selon le canon, l'humanité
 terrestre est l'une de plusieurs humanités que les Élohim ont créées sur
-plusieurs mondes.{% end %} Le canon ne donne à la biologie de ces humanités
+plusieurs mondes.{% </claim> %} Le canon ne donne à la biologie de ces humanités
 aucun contenu au-delà de leur ressemblance avec leurs créateurs, et le corpus
 n'en fournit aucun : la question de savoir si elles partagent la biochimie
 terrestre est une question que les sources laissent ouverte.
 
-{% claim(type="inferred", id="woh-claim-0067") %}Dans la taxonomie propre de
+{% <claim type="inferred" id="woh-claim-0067"> %}Dans la taxonomie propre de
 la science, l'hypothèse des Élohim est un cas de panspermie dirigée, la
 possibilité que Francis Crick et Leslie Orgel décrivirent en 1973, celle d'une
-vie sur Terre délibérément semée par une civilisation avancée.{% end %} La
+vie sur Terre délibérément semée par une civilisation avancée.{% </claim> %} La
 catégorie donne à l'hypothèse une place parmi les possibilités scientifiques ;
 elle n'en constitue pas une preuve, et ni l'astrobiologie ni la xénobiologie
 ne sont enrôlées au service du cadre.

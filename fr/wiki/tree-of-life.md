@@ -176,23 +176,25 @@ id = "book-of-enoch"
 note = "Le matériau d'arbre sacré de 1 Hénoch, dont des références à l'Arbre de Vie."
 
 [extra.infobox]
-hebrew_name = "עֵץ הַחַיִּים (ʿēṣ ha-ḥayyîm)"
-greek_name = "τὸ ξύλον τῆς ζωῆς (to xylon tēs zōēs, dans la Septante et le Nouveau Testament)"
-latin_name = "lignum vitae"
-arabic_name = "شجرة الخلد (shajarat al-khuld, « arbre de l'immortalité », dans la tradition coranique)"
-type = "Biotechnologie d'extension cellulaire et de prolongation de la durée de vie ; sous sa forme mûre, technologie de clonage et de transfert de mémoire produisant l'immortalité pratique"
-biblical_appearance = "Genèse 2:9 (l'Arbre de Vie dans le jardin) ; Genèse 3:22–24 (l'interdiction d'accès après la divulgation) ; Proverbes 3:18, 11:30, 13:12, 15:4 (usages figurés de la tradition de sagesse) ; Ézéchiel 47:12 (les arbres au bord du fleuve de vie) ; Apocalypse 2:7, 22:2, 22:14, 22:19 (l'Arbre de Vie dans la Nouvelle Jérusalem)"
-operational_phases = "1) Élément originel de l'installation d'Éden (restreint au personnel de l'alliance) ; 2) Phase de concession patriarcale post-Éden (longévité limitée pour certains dirigeants, vers 8 850–6 690 AEC) ; 3) Phase restreinte post-Déluge (accès humain progressivement réduit) ; 4) Phase de longévité Éloha de base (700–1 200 ans par corps, norme de la civilisation Élohim) ; 5) Phase de clonage et de transfert de mémoire des Éternels (immortalité pratique, le Conseil des Éternels)"
-recipients_in_framework = "Les dirigeants patriarcaux de la lignée d'Éden via la concession de longévité post-Éden (Adam, Seth, Énosh, Qénân, Mahalaléel, Yéred, Mathusalem, Lamek, Noé, et d'autres) ; la civilisation Élohim plus large (~7 milliards d'individus à la durée de vie naturellement étendue) ; les Éternels sur la Planète des Éternels (~700 membres du Conseil plus ~8 400 humains ressuscités, y compris des figures pré-Déluge extraites avant leur mort naturelle telles que Hénoch)"
-distinguished_from = "L'Arbre de la Connaissance du Bien et du Mal (l'arbre parallèle d'Éden) ; la technologie de résurrection spécifiquement (transfert cellulaire associé au transfert de mémoire pour des individus précédemment décédés) ; le traitement de longévité Éloha de base (le plus simple « petit ajustement chirurgical »)"
-current_status = "Opérationnel sur le monde d'origine Élohim et sur la Planète des Éternels ; concessions de longévité côté Terre retirées après les restrictions post-Déluge du Conseil ; extension projetée à l'humanité à la suite du retour ouvert de l'ère du Verseau"
-principal_text = "Genèse 2:9 ; Genèse 3:22–24 ; les généalogies patriarcales de Genèse 5 ; Apocalypse 22:2"
-principal_framework_source = "*Le Livre qui dit la vérité* (Vorilhon/Raël, 1974), chapitre 2 ; *Les Extra-terrestres m'ont emmené sur leur planète* (1975)"
+rows = [
+    ["hebrew_name", "עֵץ הַחַיִּים (ʿēṣ ha-ḥayyîm)"],
+    ["greek_name", "τὸ ξύλον τῆς ζωῆς (to xylon tēs zōēs, dans la Septante et le Nouveau Testament)"],
+    ["latin_name", "lignum vitae"],
+    ["arabic_name", "شجرة الخلد (shajarat al-khuld, « arbre de l'immortalité », dans la tradition coranique)"],
+    ["type", "Biotechnologie d'extension cellulaire et de prolongation de la durée de vie ; sous sa forme mûre, technologie de clonage et de transfert de mémoire produisant l'immortalité pratique"],
+    ["biblical_appearance", "Genèse 2:9 (l'Arbre de Vie dans le jardin) ; Genèse 3:22–24 (l'interdiction d'accès après la divulgation) ; Proverbes 3:18, 11:30, 13:12, 15:4 (usages figurés de la tradition de sagesse) ; Ézéchiel 47:12 (les arbres au bord du fleuve de vie) ; Apocalypse 2:7, 22:2, 22:14, 22:19 (l'Arbre de Vie dans la Nouvelle Jérusalem)"],
+    ["operational_phases", "1) Élément originel de l'installation d'Éden (restreint au personnel de l'alliance) ; 2) Phase de concession patriarcale post-Éden (longévité limitée pour certains dirigeants, vers 8 850–6 690 AEC) ; 3) Phase restreinte post-Déluge (accès humain progressivement réduit) ; 4) Phase de longévité Éloha de base (700–1 200 ans par corps, norme de la civilisation Élohim) ; 5) Phase de clonage et de transfert de mémoire des Éternels (immortalité pratique, le Conseil des Éternels)"],
+    ["recipients_in_framework", "Les dirigeants patriarcaux de la lignée d'Éden via la concession de longévité post-Éden (Adam, Seth, Énosh, Qénân, Mahalaléel, Yéred, Mathusalem, Lamek, Noé, et d'autres) ; la civilisation Élohim plus large (~7 milliards d'individus à la durée de vie naturellement étendue) ; les Éternels sur la Planète des Éternels (~700 membres du Conseil plus ~8 400 humains ressuscités, y compris des figures pré-Déluge extraites avant leur mort naturelle telles que Hénoch)"],
+    ["distinguished_from", "L'Arbre de la Connaissance du Bien et du Mal (l'arbre parallèle d'Éden) ; la technologie de résurrection spécifiquement (transfert cellulaire associé au transfert de mémoire pour des individus précédemment décédés) ; le traitement de longévité Éloha de base (le plus simple « petit ajustement chirurgical »)"],
+    ["current_status", "Opérationnel sur le monde d'origine Élohim et sur la Planète des Éternels ; concessions de longévité côté Terre retirées après les restrictions post-Déluge du Conseil ; extension projetée à l'humanité à la suite du retour ouvert de l'ère du Verseau"],
+    ["principal_text", "Genèse 2:9 ; Genèse 3:22–24 ; les généalogies patriarcales de Genèse 5 ; Apocalypse 22:2"],
+    ["principal_framework_source", "*Le Livre qui dit la vérité* (Vorilhon/Raël, 1974), chapitre 2 ; *Les Extra-terrestres m'ont emmené sur leur planète* (1975)"],
+]
 +++
 
 L'**Arbre de Vie** (hébreu : <span class="hebrew">עֵץ הַחַיִּים</span>, *ʿēṣ ha-ḥayyîm* ; grec : *to xylon tēs zōēs* ; latin : *lignum vitae*) est la figure introduite en Genèse 2:9 comme l'un des deux arbres nommés du jardin d'Éden, aux côtés de l'Arbre de la Connaissance du Bien et du Mal. L'Arbre de Vie apparaît dans le récit de la Genèse de la Bible hébraïque comme la source d'une vie prolongée qui, après l'événement de la divulgation d'Éden, fut interdite à l'accès humain par les chérubins postés à l'entrée du jardin avec le *lahaṭ ha-ḥereb ha-mithappeḵet* — l'« épée flamboyante qui tournoie en tous sens » (Genèse 3:24). L'Arbre apparaît ensuite à travers la littérature de sagesse de la Bible hébraïque dans des usages figurés-symboliques (Proverbes 3:18, 11:30, 13:12, 15:4), dans la vision du fleuve de vie d'Ézéchiel (Ézéchiel 47:12), et finalement dans l'Apocalypse du Nouveau Testament comme l'Arbre de Vie dans la Nouvelle Jérusalem (Apocalypse 2:7, 22:2, 22:14). La figure a fait l'objet d'une élaboration théologique, mystique et culturelle substantielle à travers deux millénaires et demi, la tradition chrétienne traitant typiquement l'Arbre de Vie comme un symbole théologique de la vie éternelle et la tradition kabbalistique développant l'Arbre de Vie comme le principal diagramme cosmologique des dix attributs divins émanés (les Sefirot).
 
-Selon la lecture développée dans le matériau source raëlien et adoptée par le corpus Wheel of Heaven, l'Arbre de Vie est lu comme une biotechnologie historique précise plutôt que comme un symbole théologique ou un arbre botanique littéral.{{ footnote(id="1") }} L'Arbre de Vie est la **technique d'extension cellulaire** que la civilisation Élohim a développée pour prolonger la durée de vie naturelle — une technologie aux multiples phases opérationnelles à travers l'histoire plus large du cadre. Dans sa phase originelle d'installation à Éden, l'Arbre était une infrastructure restreinte de l'installation d'Éden, accessible au personnel de l'alliance mais non aux humains synthétisés (l'interdiction de Genèse 3:22 reflétant la politique spécifique du Conseil du monde d'origine consistant à refuser la longévité à la création terrestre). Dans sa phase patriarcale post-Éden, la faction Lucifer exilée négocia avec le Conseil pour accorder le traitement de longévité à certains dirigeants de la lignée d'Éden, produisant les longévités bibliques consignées (Adam à 930 ans, Mathusalem à 969, Noé à 950, et la généalogie patriarcale plus large de Genèse 5). Sous sa forme contemporaine mûre sur le monde d'origine, l'Arbre de Vie opère comme la technologie de clonage et de transfert de mémoire qui produit l'immortalité pratique du Conseil des Éternels — avec Yahvé comme premier bénéficiaire réussi à travers 25 corps successifs et 25 000 ans d'existence personnelle continue.
+Selon la lecture développée dans le matériau source raëlien et adoptée par le corpus Wheel of Heaven, l'Arbre de Vie est lu comme une biotechnologie historique précise plutôt que comme un symbole théologique ou un arbre botanique littéral.{{ <footnote id="1" /> }} L'Arbre de Vie est la **technique d'extension cellulaire** que la civilisation Élohim a développée pour prolonger la durée de vie naturelle — une technologie aux multiples phases opérationnelles à travers l'histoire plus large du cadre. Dans sa phase originelle d'installation à Éden, l'Arbre était une infrastructure restreinte de l'installation d'Éden, accessible au personnel de l'alliance mais non aux humains synthétisés (l'interdiction de Genèse 3:22 reflétant la politique spécifique du Conseil du monde d'origine consistant à refuser la longévité à la création terrestre). Dans sa phase patriarcale post-Éden, la faction Lucifer exilée négocia avec le Conseil pour accorder le traitement de longévité à certains dirigeants de la lignée d'Éden, produisant les longévités bibliques consignées (Adam à 930 ans, Mathusalem à 969, Noé à 950, et la généalogie patriarcale plus large de Genèse 5). Sous sa forme contemporaine mûre sur le monde d'origine, l'Arbre de Vie opère comme la technologie de clonage et de transfert de mémoire qui produit l'immortalité pratique du Conseil des Éternels — avec Yahvé comme premier bénéficiaire réussi à travers 25 corps successifs et 25 000 ans d'existence personnelle continue.
 
 Cette lecture est contestée. Au sein de la tradition théologique chrétienne, l'Arbre de Vie est lu diversement comme un symbole théologique de la vie éternelle, comme une préfiguration typologique de l'œuvre rédemptrice du Christ, ou comme un trait littéral d'une création édénique originelle réelle mais inaccessible. Au sein de la tradition juive kabbalistique, l'Arbre de Vie a été développé à travers les périodes médiévale et moderne comme le principal diagramme cosmologique des dix attributs divins émanés, avec une élaboration théosophico-mystique substantielle. Au sein de l'érudition biblique historico-critique courante, l'Arbre de Vie de la Genèse est lu comme un motif littéraire-mythologique puisant dans la tradition plus large du proche-orient antique de l'arbre sacré, des parallèles mésopotamiens, égyptiens et cananéens fournissant le contexte textuel-historique. Au sein de la biologie courante, aucun arbre biologique produisant la longévité humaine n'a été identifié, le matériau de la Genèse étant traité comme un récit religieux plutôt que comme renvoyant à une biotechnologie réelle. Au sein de la trajectoire contemporaine de la recherche sur la longévité (facteurs de Yamanaka, reprogrammation cellulaire partielle, recherche sur les télomères, interventions sénolytiques), des progrès substantiels ont été accomplis vers des technologies qui, bien que distinctes de la lecture spécifique du cadre, démontrent qu'une extension de la durée de vie à des échelles biologiques dépassant les limites humaines conventionnelles est plausiblement réalisable. La lecture du corpus est structurellement distinctive : elle accepte l'observation de l'érudition courante selon laquelle le matériau de l'Arbre de Vie de la Genèse reflète la tradition plus large du proche-orient antique de l'arbre sacré, mais recadre l'ontologie sous-jacente en lisant tout ce matériau comme préservant la mémoire fragmentaire d'une biotechnologie réelle développée par la civilisation Élohim et transmise par concessions limitées à des partenaires humains spécifiques à travers l'histoire plus large du cadre.
 
@@ -247,9 +249,9 @@ La convergence inter-traditionnelle sur une imagerie substantielle d'arbre sacr�
 
 ## Le récit conventionnel
 
-{% library(book="genesis-woh", chapter=2, verse=9) %}
+{% <library book="genesis-woh" chapter={2} verse={9}> %}
 YHWH-Elohim fit germer du sol tout arbre désirable à la vue et bon à manger — et au milieu du jardin, l'arbre de vie et l'arbre de la connaissance du bien et du mal.
-{% end %}
+{% </library> %}
 
 Le matériau de l'Arbre de Vie a fait l'objet d'un traitement conventionnel-savant et théologique substantiel à travers de multiples traditions.
 
@@ -271,10 +273,10 @@ L'érudition biblique historico-critique courante traite le matériau de l'Arbre
 
 Les principaux travaux récents de l'érudition courante sur l'arbre sacré incluent :
 
-- *The Assyrian Sacred Tree: A History of Interpretations* (2007) de **Mariana Giovino** — traitement exhaustif de la tradition iconographique de l'arbre sacré assyrien et de sa réception savante{{ cite(id="giovino-assyrian-sacred-tree", text="[1]", title="Giovino, *The Assyrian Sacred Tree: A History of Interpretations* (2007)") }}
-- « The Assyrian Tree of Life » (1993) de **Simo Parpola** et les travaux apparentés — engagement substantiel avec le matériau de l'arbre sacré assyrien, dont la proposition controversée selon laquelle la tradition iconographique préserve un système cosmologique-philosophique structuré{{ cite(id="parpola-assyrian-tree-of-life", text="[2]", title="Parpola, « The Assyrian Tree of Life » (Journal of Near Eastern Studies, 1993)") }}
-- *The Eden Narrative* (1985) de **Howard N. Wallace** — traitement substantiel du matériau de Genèse 2–3 dans son contexte proche-oriental{{ cite(id="wallace-eden-narrative", text="[3]", title="Wallace, *The Eden Narrative* (1985)") }}
-- *Echoes of Eden: Genesis 2–3 and Symbolism of the Eden Garden in Biblical Hebrew Literature* (2000) de **Terje Stordalen** — traitement savant exhaustif de la réception littéraire et théologique du matériau d'Éden à travers la Bible hébraïque{{ cite(id="stordalen-echoes-of-eden", text="[4]", title="Stordalen, *Echoes of Eden* (2000)") }}
+- *The Assyrian Sacred Tree: A History of Interpretations* (2007) de **Mariana Giovino** — traitement exhaustif de la tradition iconographique de l'arbre sacré assyrien et de sa réception savante{{ <cite id="giovino-assyrian-sacred-tree" text="[1]" title="Giovino, *The Assyrian Sacred Tree: A History of Interpretations* (2007)" /> }}
+- « The Assyrian Tree of Life » (1993) de **Simo Parpola** et les travaux apparentés — engagement substantiel avec le matériau de l'arbre sacré assyrien, dont la proposition controversée selon laquelle la tradition iconographique préserve un système cosmologique-philosophique structuré{{ <cite id="parpola-assyrian-tree-of-life" text="[2]" title="Parpola, « The Assyrian Tree of Life » (Journal of Near Eastern Studies, 1993)" /> }}
+- *The Eden Narrative* (1985) de **Howard N. Wallace** — traitement substantiel du matériau de Genèse 2–3 dans son contexte proche-oriental{{ <cite id="wallace-eden-narrative" text="[3]" title="Wallace, *The Eden Narrative* (1985)" /> }}
+- *Echoes of Eden: Genesis 2–3 and Symbolism of the Eden Garden in Biblical Hebrew Literature* (2000) de **Terje Stordalen** — traitement savant exhaustif de la réception littéraire et théologique du matériau d'Éden à travers la Bible hébraïque{{ <cite id="stordalen-echoes-of-eden" text="[4]" title="Stordalen, *Echoes of Eden* (2000)" /> }}
 
 ### La tradition théologique chrétienne
 
@@ -286,7 +288,7 @@ La tradition théologique chrétienne a développé une élaboration substantiel
 
 **La lecture littérale-historique.** Les traditions chrétiennes conservatrices ont généralement traité l'Arbre de Vie d'Éden comme un trait littéral d'une création originelle réelle, le récit de la Genèse étant lu comme une description historiquement exacte des conditions originelles. Les diverses traditions créationnistes développent cette lecture avec une élaboration substantielle du cadre de la création originelle.
 
-**La tradition iconographique médiévale du *lignum vitae*.** L'art chrétien médiéval a développé une iconographie élaborée du *lignum vitae*, la croix du Christ étant dépeinte comme l'Arbre de Vie renouvelé portant du fruit (le corps du Christ, l'Eucharistie, les saints, les diverses réalités théologiques). Le *Lignum Vitae* de Bonaventure (vers 1260) est le principal traitement théologique-méditatif médiéval, structurant la pratique contemplative chrétienne autour du motif de l'Arbre de Vie.{{ cite(id="bonaventure-lignum-vitae", text="[5]", title="Bonaventure, *The Tree of Life (Lignum Vitae)* (vers 1260)") }}
+**La tradition iconographique médiévale du *lignum vitae*.** L'art chrétien médiéval a développé une iconographie élaborée du *lignum vitae*, la croix du Christ étant dépeinte comme l'Arbre de Vie renouvelé portant du fruit (le corps du Christ, l'Eucharistie, les saints, les diverses réalités théologiques). Le *Lignum Vitae* de Bonaventure (vers 1260) est le principal traitement théologique-méditatif médiéval, structurant la pratique contemplative chrétienne autour du motif de l'Arbre de Vie.{{ <cite id="bonaventure-lignum-vitae" text="[5]" title="Bonaventure, *The Tree of Life (Lignum Vitae)* (vers 1260)" /> }}
 
 ### La tradition théologique juive
 
@@ -314,7 +316,7 @@ Le principal matériau de l'Arbre de Vie de la Bible hébraïque apparaît dans 
 
 > *« Et de la terre Yahvé Élohim fit pousser tout arbre agréable à voir et bon à manger ; l'arbre de vie (ʿēṣ ha-ḥayyîm) aussi au milieu du jardin, et l'arbre de la connaissance du bien et du mal. »*
 
-{% claim(type="framework", id="woh-claim-0018") %}Le cadre lit ce passage comme le registre opérationnel de l'infrastructure spécifique de l'installation d'Éden, l'Arbre de Vie et l'Arbre de la Connaissance du Bien et du Mal étant les deux principales ressources technologiques à accès restreint de l'installation.{% end %}
+{% <claim type="framework" id="woh-claim-0018"> %}Le cadre lit ce passage comme le registre opérationnel de l'infrastructure spécifique de l'installation d'Éden, l'Arbre de Vie et l'Arbre de la Connaissance du Bien et du Mal étant les deux principales ressources technologiques à accès restreint de l'installation.{% </claim> %}
 
 **Genèse 3:22–24** consigne l'interdiction d'accès post-divulgation :
 
@@ -342,7 +344,7 @@ Genèse 5 préserve la généalogie patriarcale avec des âges spécifiques cons
 - Lamek : 777 ans (Genèse 5:31)
 - Noé : 950 ans (Genèse 9:29)
 
-Le cadre lit ces âges spécifiques consignés comme substantiellement exacts par rapport aux longévités réelles des individus nommés.{{ footnote(id="3") }} La généalogie de Genèse 5 est par conséquent la principale preuve de source primaire de la présence opérationnelle de l'Arbre de Vie durant la période antédiluvienne — préservant le registre biographique d'êtres qui reçurent le traitement de longévité dans une mesure limitée.
+Le cadre lit ces âges spécifiques consignés comme substantiellement exacts par rapport aux longévités réelles des individus nommés.{{ <footnote id="3" /> }} La généalogie de Genèse 5 est par conséquent la principale preuve de source primaire de la présence opérationnelle de l'Arbre de Vie durant la période antédiluvienne — préservant le registre biographique d'êtres qui reçurent le traitement de longévité dans une mesure limitée.
 
 ### Les références figurées de la tradition de sagesse
 
@@ -383,7 +385,7 @@ Le cadre lit ces passages comme préservant la mémoire prophétique-visionnaire
 
 ### Le matériau source raëlien
 
-Les principaux passages du matériau source raëlien sur l'Arbre de Vie apparaissent dans *Le Livre qui dit la vérité* (1974), chapitre 2 (« Vérité »),{{ cite(id="the-book-which-tells-the-truth", text="[6]", title="Vorilhon (Raël), *Le Livre qui dit la vérité* (1974), ch. 2 — la concession de longévité patriarcale") }} avec un matériau complémentaire substantiel dans *Les Extra-terrestres m'ont emmené sur leur planète* (1975).{{ cite(id="extraterrestrials-took-me-to-their-planet", text="[7]", title="Vorilhon (Raël), *Les Extra-terrestres m'ont emmené sur leur planète* (1975) — la technologie de transfert cellulaire et les 25 corps de Yahvé") }}
+Les principaux passages du matériau source raëlien sur l'Arbre de Vie apparaissent dans *Le Livre qui dit la vérité* (1974), chapitre 2 (« Vérité »),{{ <cite id="the-book-which-tells-the-truth" text="[6]" title="Vorilhon (Raël), *Le Livre qui dit la vérité* (1974), ch. 2 — la concession de longévité patriarcale" /> }} avec un matériau complémentaire substantiel dans *Les Extra-terrestres m'ont emmené sur leur planète* (1975).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[7]" title="Vorilhon (Raël), *Les Extra-terrestres m'ont emmené sur leur planète* (1975) — la technologie de transfert cellulaire et les 25 corps de Yahvé" /> }}
 
 Le principal contenu du matériau source sur l'Arbre de Vie :
 
@@ -440,7 +442,7 @@ La trajectoire de recherche contemporaine (traitée plus complètement dans *Ré
 
 Le cadre lit l'Arbre de Vie comme ayant cinq phases opérationnelles distinctes à travers l'histoire plus large :
 
-**Phase I : Installation originelle d'Éden (vers 11 375 AEC)**.{{ footnote(id="2") }} L'Arbre de Vie comme infrastructure restreinte de l'installation d'Éden, accessible au personnel de l'alliance mais explicitement interdit aux humains synthétisés. L'interdiction de Genèse 3:22 reflète la politique spécifique du Conseil du monde d'origine consistant à refuser la longévité à la création terrestre. La présence de l'Arbre de Vie dans l'installation originelle d'Éden le rendait opérationnellement disponible au personnel de l'alliance conduisant le programme éducatif avec Adam et Ève, mais la technologie ne fut pas transférée aux humains synthétisés durant la période pré-divulgation.
+**Phase I : Installation originelle d'Éden (vers 11 375 AEC)**.{{ <footnote id="2" /> }} L'Arbre de Vie comme infrastructure restreinte de l'installation d'Éden, accessible au personnel de l'alliance mais explicitement interdit aux humains synthétisés. L'interdiction de Genèse 3:22 reflète la politique spécifique du Conseil du monde d'origine consistant à refuser la longévité à la création terrestre. La présence de l'Arbre de Vie dans l'installation originelle d'Éden le rendait opérationnellement disponible au personnel de l'alliance conduisant le programme éducatif avec Adam et Ève, mais la technologie ne fut pas transférée aux humains synthétisés durant la période pré-divulgation.
 
 **Phase II : Concession patriarcale post-Éden (vers 8 850–6 690 AEC)**. La négociation de la faction Lucifer exilée avec le Conseil pour accorder le traitement de longévité à certains dirigeants de la lignée d'Éden. La concession était conditionnelle, limitée et non héréditaire — les enfants des patriarches à longue durée de vie n'héritaient pas automatiquement du traitement. Les longévités bibliques consignées (930 pour Adam, 969 pour Mathusalem, 950 pour Noé, la généalogie plus large de Genèse 5) reflètent les longévités spécifiques atteintes par les patriarches qui reçurent le traitement limité. Le cadre lit cela comme la réalité opérationnelle du règlement post-Éden : les créateurs exilés, ayant été condamnés à demeurer sur Terre, furent autorisés à accorder une longévité limitée à certains dirigeants humains comme démonstration continue que la création humaine valait d'être préservée.
 
@@ -574,9 +576,9 @@ L'Arbre de Vie kabbalistique (*ʿEṣ Ḥayyim* en hébreu, avec la même constr
 
 **Les développements lurianiques.** Isaac Luria (1534–1572) développa des extensions cosmologiques élaborées de la structure de base des Sefirot, dont les concepts de *Tzimtzum* (contraction divine), de *Shevirat ha-Kelim* (le bris des vases), et de *Tikkun* (réparation/restauration). L'Arbre de Vie lurianique est le cadre cosmologique kabbalistique le plus extensivement développé.
 
-**Les principaux textes.** Le *Sefer Yetzirah* (« Livre de la Formation », composé quelque part entre le IIIe et le VIe siècle EC) fournit le matériau fondateur ;{{ cite(id="sefer-yetzirah", text="[8]", title="*Sefer Yetzirah* (trad. Kaplan, 1997) — le cadre fondateur des sefirot") }} le *Bahir* (XIIe siècle) développe le cadre kabbalistique médiéval précoce ; le *Zohar* (composé sous sa forme préservée vers la fin du XIIIe siècle) fournit le principal texte classique de la Kabbale ;{{ cite(id="zohar-pritzker", text="[9]", title="Le Zohar, édition Pritzker (Matt et al., 2003–2017)") }} les divers ouvrages lurianiques (préservés par Hayyim Vital et d'autres disciples) développent la synthèse lurianique.{{ cite(id="major-trends-jewish-mysticism", text="[10]", title="Scholem, *Major Trends in Jewish Mysticism* (1941)") }}{{ cite(id="idel-kabbalah-new-perspectives", text="[11]", title="Idel, *Kabbalah: New Perspectives* (1988)") }}{{ cite(id="matt-essential-kabbalah", text="[12]", title="Matt, *The Essential Kabbalah* (1996)") }}
+**Les principaux textes.** Le *Sefer Yetzirah* (« Livre de la Formation », composé quelque part entre le IIIe et le VIe siècle EC) fournit le matériau fondateur ;{{ <cite id="sefer-yetzirah" text="[8]" title="*Sefer Yetzirah* (trad. Kaplan, 1997) — le cadre fondateur des sefirot" /> }} le *Bahir* (XIIe siècle) développe le cadre kabbalistique médiéval précoce ; le *Zohar* (composé sous sa forme préservée vers la fin du XIIIe siècle) fournit le principal texte classique de la Kabbale ;{{ <cite id="zohar-pritzker" text="[9]" title="Le Zohar, édition Pritzker (Matt et al., 2003–2017)" /> }} les divers ouvrages lurianiques (préservés par Hayyim Vital et d'autres disciples) développent la synthèse lurianique.{{ <cite id="major-trends-jewish-mysticism" text="[10]" title="Scholem, *Major Trends in Jewish Mysticism* (1941)" /> }}{{ <cite id="idel-kabbalah-new-perspectives" text="[11]" title="Idel, *Kabbalah: New Perspectives* (1988)" /> }}{{ <cite id="matt-essential-kabbalah" text="[12]" title="Matt, *The Essential Kabbalah* (1996)" /> }}
 
-La relation du cadre à l'Arbre de Vie kabbalistique est critique-respectueuse. Le matériau source raëlien identifie la Kabbale comme *« le livre le plus proche de la vérité »* de toute tradition religieuse — une approbation frappante qui enregistre une reconnaissance substantielle de la préservation par la tradition kabbalistique d'un contenu exact.{{ footnote(id="4") }} Le cadre respecte spécifiquement :
+La relation du cadre à l'Arbre de Vie kabbalistique est critique-respectueuse. Le matériau source raëlien identifie la Kabbale comme *« le livre le plus proche de la vérité »* de toute tradition religieuse — une approbation frappante qui enregistre une reconnaissance substantielle de la préservation par la tradition kabbalistique d'un contenu exact.{{ <footnote id="4" /> }} Le cadre respecte spécifiquement :
 
 - La reconnaissance par la tradition kabbalistique que la réalité sous-jacente implique une pluralité structurée d'êtres/principes apparentés plutôt qu'une simple unicité monothéiste
 - Le vocabulaire kabbalistique des *sefirot* comme préservant la mémoire fragmentaire de la réalité cosmico-politico-structurelle plus large
@@ -589,7 +591,7 @@ Le cadre n'adopte pas l'Arbre de Vie kabbalistique comme forme opérationnelle d
 
 La tradition théologique chrétienne a développé un engagement élaboré avec les thèmes de l'immortalité et de la résurrection qui touchent au matériau de l'Arbre de Vie. Les principales positions :
 
-**Les développements patristiques.** La théologie patristique (Irénée, Origène, Grégoire de Nysse, Augustin) développa un traitement substantiel de la mortalité humaine, de la condition originelle édénique et de la restauration eschatologique. La doctrine augustinienne du péché originel encadre spécifiquement l'interdiction édénique de l'Arbre de Vie comme partie du cadre plus large de la condition humaine que le récit chrétien du salut aborde.{{ cite(id="city-of-god", text="[13]", title="Augustin, *La Cité de Dieu* — l'interdiction de l'Arbre de Vie dans le cadre du péché originel") }}
+**Les développements patristiques.** La théologie patristique (Irénée, Origène, Grégoire de Nysse, Augustin) développa un traitement substantiel de la mortalité humaine, de la condition originelle édénique et de la restauration eschatologique. La doctrine augustinienne du péché originel encadre spécifiquement l'interdiction édénique de l'Arbre de Vie comme partie du cadre plus large de la condition humaine que le récit chrétien du salut aborde.{{ <cite id="city-of-god" text="[13]" title="Augustin, *La Cité de Dieu* — l'interdiction de l'Arbre de Vie dans le cadre du péché originel" /> }}
 
 **La tradition médiévale du *lignum vitae*.** Le *Lignum Vitae* de Bonaventure (vers 1260) développe la méditation sur la vie et la passion du Christ structurée autour du motif de l'Arbre de Vie, avec la croix du Christ comme Arbre de Vie renouvelé. La tradition iconographique médiévale développe une imagerie élaborée du *lignum vitae* dans l'art ecclésial, la croix étant typiquement dépeinte comme un arbre stylisé portant du fruit (le corps du Christ, l'Eucharistie, les saints, diverses réalités théologiques).
 
@@ -605,9 +607,9 @@ Le cadre n'adopte pas les lectures théologiques chrétiennes spécifiques. Le c
 
 La recherche contemporaine sur la longévité a produit des résultats substantiels pertinents pour la lecture du cadre. Les principaux domaines :
 
-**Les facteurs de Yamanaka et la reprogrammation cellulaire partielle.** Shinya Yamanaka et ses collègues de l'université de Kyoto démontrèrent en 2006 (prix Nobel 2012) que quatre facteurs de transcription (Oct4, Sox2, Klf4, c-Myc) peuvent reprogrammer des cellules adultes vers un état pluripotent similaire à celui des cellules souches embryonnaires.{{ cite(id="takahashi-yamanaka-2006", text="[14]", title="Takahashi & Yamanaka, « Induction of Pluripotent Stem Cells… » (Cell, 2006)") }} La découverte a substantiellement façonné la recherche ultérieure sur la longévité.{{ footnote(id="5") }}
+**Les facteurs de Yamanaka et la reprogrammation cellulaire partielle.** Shinya Yamanaka et ses collègues de l'université de Kyoto démontrèrent en 2006 (prix Nobel 2012) que quatre facteurs de transcription (Oct4, Sox2, Klf4, c-Myc) peuvent reprogrammer des cellules adultes vers un état pluripotent similaire à celui des cellules souches embryonnaires.{{ <cite id="takahashi-yamanaka-2006" text="[14]" title="Takahashi & Yamanaka, « Induction of Pluripotent Stem Cells… » (Cell, 2006)" /> }} La découverte a substantiellement façonné la recherche ultérieure sur la longévité.{{ <footnote id="5" /> }}
 
-**La recherche sur la reprogrammation cellulaire partielle.** Le laboratoire de David Sinclair à la Harvard Medical School a été particulièrement actif,{{ cite(id="sinclair-lifespan", text="[15]", title="Sinclair & LaPlante, *Lifespan* (2019)") }} démontrant sur des modèles murins que la reprogrammation partielle peut :
+**La recherche sur la reprogrammation cellulaire partielle.** Le laboratoire de David Sinclair à la Harvard Medical School a été particulièrement actif,{{ <cite id="sinclair-lifespan" text="[15]" title="Sinclair & LaPlante, *Lifespan* (2019)" /> }} démontrant sur des modèles murins que la reprogrammation partielle peut :
 
 - Restaurer la vision chez des souris âgées
 - Inverser certains marqueurs du vieillissement cellulaire dans divers tissus
@@ -615,7 +617,7 @@ La recherche contemporaine sur la longévité a produit des résultats substanti
 
 D'autres laboratoires (Juan Carlos Izpisua Belmonte au Salk Institute, Vittorio Sebastiano à Stanford) ont produit des résultats complémentaires. La trajectoire de la recherche est claire : le vieillissement cellulaire est, au moins en partie, réversible, et les techniques pour l'inverser sont progressivement affinées.
 
-**Autres principaux mécanismes du vieillissement et interventions.** La recherche contemporaine a identifié plusieurs contributeurs principaux au vieillissement, chacun avec sa recherche d'intervention associée :{{ cite(id="hallmarks-of-aging", text="[16]", title="López-Otín et al., « The Hallmarks of Aging » (Cell, 2013)") }}{{ cite(id="ending-aging-de-grey", text="[17]", title="de Grey & Rae, *Ending Aging* (2007) — le cadre de rajeunissement SENS") }}
+**Autres principaux mécanismes du vieillissement et interventions.** La recherche contemporaine a identifié plusieurs contributeurs principaux au vieillissement, chacun avec sa recherche d'intervention associée :{{ <cite id="hallmarks-of-aging" text="[16]" title="López-Otín et al., « The Hallmarks of Aging » (Cell, 2013)" /> }}{{ <cite id="ending-aging-de-grey" text="[17]" title="de Grey & Rae, *Ending Aging* (2007) — le cadre de rajeunissement SENS" /> }}
 
 - **Le raccourcissement des télomères** — la perte progressive des séquences d'ADN protectrices aux extrémités des chromosomes ; la recherche sur l'activation de la télomérase vise à y remédier
 - **L'accumulation de cellules sénescentes** — des cellules qui ont cessé de se diviser mais résistent à la mort cellulaire normale ; la recherche sur les médicaments sénolytiques vise à éliminer sélectivement ces cellules
@@ -633,7 +635,7 @@ Le traitement détaillé de la trajectoire de recherche contemporaine en lien av
 
 ### Sendy sur l'Arbre de Vie
 
-**Jean Sendy** développa le principal antécédent savant de la lecture du cadre de l'Arbre de Vie. *Ces dieux qui firent le ciel et la terre* (1969) de Sendy et les travaux apparentés traitent l'Arbre de Vie de la Genèse comme renvoyant à une biotechnologie réelle d'extension de la longévité plutôt qu'à un symbole théologique ou un motif mythologique.{{ cite(id="those-gods-who-made-heaven-and-earth", text="[18]", title="Sendy, *Ces dieux qui firent le ciel et la terre* (1969)") }} Les contributions spécifiques de Sendy incluent :
+**Jean Sendy** développa le principal antécédent savant de la lecture du cadre de l'Arbre de Vie. *Ces dieux qui firent le ciel et la terre* (1969) de Sendy et les travaux apparentés traitent l'Arbre de Vie de la Genèse comme renvoyant à une biotechnologie réelle d'extension de la longévité plutôt qu'à un symbole théologique ou un motif mythologique.{{ <cite id="those-gods-who-made-heaven-and-earth" text="[18]" title="Sendy, *Ces dieux qui firent le ciel et la terre* (1969)" /> }} Les contributions spécifiques de Sendy incluent :
 
 - La lecture philologique-historique de l'hébreu *ʿēṣ ha-ḥayyîm* comme préservant un contenu opérationnel substantiel
 - La reconnaissance que les longévités patriarcales de Genèse 5 devraient être lues comme substantiellement exactes plutôt que comme symboliques
@@ -644,7 +646,7 @@ La lecture du cadre de l'Arbre de Vie est structurellement alignée sur l'approc
 
 ### Biglino sur l'Arbre de Vie
 
-L'engagement strictement traductionnel de **Mauro Biglino** avec le matériau de l'Arbre de Vie est développé à travers ses ouvrages.{{ cite(id="the-naked-bible", text="[19]", title="Biglino & Cattaneo, *The Naked Bible* (2022)") }} Les contributions spécifiques de Biglino incluent :
+L'engagement strictement traductionnel de **Mauro Biglino** avec le matériau de l'Arbre de Vie est développé à travers ses ouvrages.{{ <cite id="the-naked-bible" text="[19]" title="Biglino & Cattaneo, *The Naked Bible* (2022)" /> }} Les contributions spécifiques de Biglino incluent :
 
 - L'hébreu *ʿēṣ ha-ḥayyîm* lu comme renvoyant à une biotechnologie spécifique plutôt qu'à un symbole théologique
 - Les longévités patriarcales lues littéralement comme les longévités réelles atteintes par les individus nommés
@@ -655,7 +657,7 @@ La lecture du cadre est largement alignée sur celle de Biglino au niveau métho
 
 ### Wallis sur l'Arbre de Vie
 
-L'engagement de **Paul Anthony Wallis** avec le matériau de l'Arbre de Vie dans son corpus plus large développe un traitement substantiel de la biotechnologie sous-jacente et de son histoire opérationnelle.{{ cite(id="wallis-eden-conspiracy", text="[20]", title="Wallis, *The Eden Conspiracy* (2024)") }} Les contributions spécifiques de Wallis incluent la lecture structurelle de l'infrastructure spécifique de l'installation d'Éden (dont l'Arbre de Vie comme composante clé), le traitement soigneux des concessions patriarcales post-Éden comme événements historiques-opérationnels, et l'engagement comparatif avec des références parallèles à une biotechnologie antique.
+L'engagement de **Paul Anthony Wallis** avec le matériau de l'Arbre de Vie dans son corpus plus large développe un traitement substantiel de la biotechnologie sous-jacente et de son histoire opérationnelle.{{ <cite id="wallis-eden-conspiracy" text="[20]" title="Wallis, *The Eden Conspiracy* (2024)" /> }} Les contributions spécifiques de Wallis incluent la lecture structurelle de l'infrastructure spécifique de l'installation d'Éden (dont l'Arbre de Vie comme composante clé), le traitement soigneux des concessions patriarcales post-Éden comme événements historiques-opérationnels, et l'engagement comparatif avec des références parallèles à une biotechnologie antique.
 
 ### La relation du cadre au paysage plus large
 
@@ -663,7 +665,7 @@ La lecture du corpus de l'Arbre de Vie se positionne au sein de ce paysage comme
 
 ## Observations comparatives
 
-L'imagerie de l'arbre sacré apparaît à travers une gamme extraordinairement large de traditions culturelles-religieuses dans le monde. Le corpus lit ce schéma interculturel comme preuve de réalités opérationnelles plus larges préservées sous forme fragmentaire à travers les diverses traditions.{{ footnote(id="6") }} Les principaux cas interculturels méritent un traitement.
+L'imagerie de l'arbre sacré apparaît à travers une gamme extraordinairement large de traditions culturelles-religieuses dans le monde. Le corpus lit ce schéma interculturel comme preuve de réalités opérationnelles plus larges préservées sous forme fragmentaire à travers les diverses traditions.{{ <footnote id="6" /> }} Les principaux cas interculturels méritent un traitement.
 
 ### L'Yggdrasil nordique
 
@@ -675,7 +677,7 @@ La tradition nordique préserve l'**Yggdrasil** (« le cheval d'Odin » ou « ar
 - Diverses créatures habitent l'arbre : **Ratatoskr** (l'écureuil portant les messages entre le sommet et le bas), l'**aigle** au sommet, **Níðhöggr** (le dragon aux racines), divers **cerfs** broutant les branches
 - L'arbre sera le **centre du Ragnarök** — la bataille cosmique finale où le monde est détruit et renouvelé
 
-Les principales sources sont l'*Edda poétique* (en particulier la *Völuspá* et le *Grímnismál*){{ cite(id="poetic-edda", text="[21]", title="*The Poetic Edda* (trad. Larrington, 2014) — le matériau d'Yggdrasil") }} et l'*Edda en prose* de Snorri Sturluson (en particulier le *Gylfaginning*).{{ cite(id="prose-edda", text="[22]", title="Sturluson, *The Prose Edda* (trad. Byock) — le Gylfaginning sur Yggdrasil") }} Le cadre lit la tradition d'Yggdrasil comme préservant la mémoire fragmentaire de la structure cosmico-politique au sein de laquelle opère l'Arbre de Vie, le cadrage culturel-religieux nordique étant l'élaboration distinctive de la tradition du matériau sous-jacent.
+Les principales sources sont l'*Edda poétique* (en particulier la *Völuspá* et le *Grímnismál*){{ <cite id="poetic-edda" text="[21]" title="*The Poetic Edda* (trad. Larrington, 2014) — le matériau d'Yggdrasil" /> }} et l'*Edda en prose* de Snorri Sturluson (en particulier le *Gylfaginning*).{{ <cite id="prose-edda" text="[22]" title="Sturluson, *The Prose Edda* (trad. Byock) — le Gylfaginning sur Yggdrasil" /> }} Le cadre lit la tradition d'Yggdrasil comme préservant la mémoire fragmentaire de la structure cosmico-politique au sein de laquelle opère l'Arbre de Vie, le cadrage culturel-religieux nordique étant l'élaboration distinctive de la tradition du matériau sous-jacent.
 
 ### L'Arbre de Vie égyptien
 
@@ -697,7 +699,7 @@ Le cadre lit le matériau égyptien de l'arbre sacré comme préservant la mémo
 
 La tradition mésopotamienne préserve un matériau substantiel d'arbre sacré à travers les périodes sumérienne, akkadienne et assyrienne. Les principaux cas :
 
-**L'arbre akkadien *kishkanu*** d'Éridu est décrit dans des textes cunéiformes comme l'arbre cosmique au centre du monde, associé au dieu Enki/Ea et donnant accès aux eaux du monde souterrain.{{ cite(id="black-green-mesopotamia", text="[23]", title="Black & Green, *Gods, Demons and Symbols of Ancient Mesopotamia* (1992)") }}
+**L'arbre akkadien *kishkanu*** d'Éridu est décrit dans des textes cunéiformes comme l'arbre cosmique au centre du monde, associé au dieu Enki/Ea et donnant accès aux eaux du monde souterrain.{{ <cite id="black-green-mesopotamia" text="[23]" title="Black & Green, *Gods, Demons and Symbols of Ancient Mesopotamia* (1992)" /> }}
 
 **L'arbre sumérien *huluppu*** d'*Inanna et l'Arbre Huluppu* (vers le début du IIe millénaire AEC) est l'arbre sacré planté par Inanna, finalement habité par l'oiseau *anzu*, le *kiskil-lila* (un démon féminin, souvent identifié à la Lilith ultérieure), et le serpent que nul charme n'apprivoise.
 
@@ -711,7 +713,7 @@ La tradition mésoaméricaine préserve un matériau substantiel d'arbre-monde �
 
 **Le fromager (ceiba)** est le principal arbre sacré à travers les cultures mésoaméricaines, les Mayas traitant spécifiquement le *yaxche* (le fromager géant) comme l'arbre cosmique reliant le monde souterrain, la terre et le ciel.
 
-**L'arbre-monde maya** (*Wakah-Chan*) apparaît sous une forme iconographique élaborée à travers l'art monumental maya, l'arbre étant dépeint comme reliant les niveaux cosmiques et soutenant diverses fonctions cosmico-politiques.{{ cite(id="schele-freidel-forest-of-kings", text="[28]", title="Schele & Freidel, *A Forest of Kings* (1990) — l'arbre-monde Wakah-Chan") }}{{ cite(id="tedlock-popol-vuh", text="[29]", title="Tedlock (trad.), *Popol Vuh* (1996)") }}
+**L'arbre-monde maya** (*Wakah-Chan*) apparaît sous une forme iconographique élaborée à travers l'art monumental maya, l'arbre étant dépeint comme reliant les niveaux cosmiques et soutenant diverses fonctions cosmico-politiques.{{ <cite id="schele-freidel-forest-of-kings" text="[28]" title="Schele & Freidel, *A Forest of Kings* (1990) — l'arbre-monde Wakah-Chan" /> }}{{ <cite id="tedlock-popol-vuh" text="[29]" title="Tedlock (trad.), *Popol Vuh* (1996)" /> }}
 
 **L'arbre-monde aztèque** préserve une imagerie parallèle au sein du cadre cosmologique aztèque distinctif, l'arbre-monde étant associé aux diverses divinités directionnelles et au cadre cosmico-cyclique.
 
@@ -721,7 +723,7 @@ Le cadre lit le matériau mésoaméricain de l'arbre-monde comme préservant la 
 
 La tradition hindoue préserve un matériau substantiel d'arbre sacré sous deux formes principales.
 
-**L'Ashvattha (figuier sacré / Pippala)** est l'arbre cosmique de la *Bhagavad Gita* (15.1–3), décrit comme l'*aśvattha* éternel aux racines au ciel et aux branches s'étendant vers le bas dans la terre.{{ cite(id="bhagavad-gita", text="[24]", title="*The Bhagavad Gita* (trad. Easwaran) — l'Ashvattha cosmique, ch. 15") }} La tradition védico-upanishadique développe l'*Ashvattha* extensivement, la *Katha Upanishad* (6.1) et d'autres textes upanishadiques principaux traitant l'arbre cosmique avec une élaboration philosophique-métaphysique substantielle.{{ cite(id="doniger-hindu-myths", text="[25]", title="Doniger, *Hindu Myths: A Sourcebook* (1975)") }}
+**L'Ashvattha (figuier sacré / Pippala)** est l'arbre cosmique de la *Bhagavad Gita* (15.1–3), décrit comme l'*aśvattha* éternel aux racines au ciel et aux branches s'étendant vers le bas dans la terre.{{ <cite id="bhagavad-gita" text="[24]" title="*The Bhagavad Gita* (trad. Easwaran) — l'Ashvattha cosmique, ch. 15" /> }} La tradition védico-upanishadique développe l'*Ashvattha* extensivement, la *Katha Upanishad* (6.1) et d'autres textes upanishadiques principaux traitant l'arbre cosmique avec une élaboration philosophique-métaphysique substantielle.{{ <cite id="doniger-hindu-myths" text="[25]" title="Doniger, *Hindu Myths: A Sourcebook* (1975)" /> }}
 
 **Le Kalpavriksha** (कल्पवृक्ष, « arbre qui exauce les vœux ») est l'arbre divin du paradis dans la tradition hindoue et bouddhiste, procurant tous les désirs à ceux qui l'approchent. La tradition du *Kalpavriksha* apparaît à travers la littérature védique, puranique et hindoue plus large, avec une élaboration substantielle en lien avec le cadre cosmico-cyclique et les diverses traditions paradisiaques.
 
@@ -731,7 +733,7 @@ Le cadre lit le matériau hindou de l'arbre sacré comme préservant la mémoire
 
 La tradition chinoise préserve un matériau substantiel d'arbre sacré dans de multiples traditions.
 
-**Le Fusang** (扶桑) est l'arbre-soleil oriental dans la cosmologie chinoise, décrit dans le *Shan Hai Jing* (Classique des montagnes et des mers) et d'autres sources classiques.{{ cite(id="shan-hai-jing", text="[26]", title="*Shan Hai Jing (Classic of Mountains and Seas)* (trad. Birrell) — l'arbre-soleil Fusang") }}{{ cite(id="birrell-chinese-mythology", text="[27]", title="Birrell, *Chinese Mythology: An Introduction* (1993)") }} L'arbre était la demeure des dix soleils de l'antiquité, chaque soleil se levant tour à tour depuis le Fusang.
+**Le Fusang** (扶桑) est l'arbre-soleil oriental dans la cosmologie chinoise, décrit dans le *Shan Hai Jing* (Classique des montagnes et des mers) et d'autres sources classiques.{{ <cite id="shan-hai-jing" text="[26]" title="*Shan Hai Jing (Classic of Mountains and Seas)* (trad. Birrell) — l'arbre-soleil Fusang" /> }}{{ <cite id="birrell-chinese-mythology" text="[27]" title="Birrell, *Chinese Mythology: An Introduction* (1993)" /> }} L'arbre était la demeure des dix soleils de l'antiquité, chaque soleil se levant tour à tour depuis le Fusang.
 
 **Le Jianmu** (建木) est l'arbre-monde central de la cosmologie chinoise, décrit comme l'axe cosmique reliant le ciel et la terre au centre du monde. Le Jianmu fournit le principal cadre cosmologique chinois au sein duquel opèrent les diverses autres traditions d'arbre sacré.
 

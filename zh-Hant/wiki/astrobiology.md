@@ -26,15 +26,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "研究宇宙中生命之起源、演化、分布與未來的科學領域；Wheel of Heaven 框架透過定向泛種論的視角加以解讀的主流學科"
-discipline_founding = "*Exobiology*（外空生物學）一詞由 Joshua Lederberg 於 1960 年創造；NASA 外空生物學計畫成立於 1959–1960 年；*astrobiology*（天體生物學）一詞於 1990 年代普遍使用，並隨 NASA 天體生物學研究所（1998）的成立而正式化"
-principal_methodological_constraint = "桑迪的單一數據點問題（1970）：生物學只有地球生命這一個例子，因此從中歸納出的任何一般法則，在找到或獲得第二個案例之前都只是暫時的"
-principal_research_methods = "觀測天文學與大氣光譜學；行星條件與前生物化學的實驗室模擬；原位測量（火星探測車、歐羅巴快船）；理論建模；隕石分析；極端微生物生物學"
-principal_contemporary_programs = "系外行星偵測（克卜勒、TESS、JWST）；火星任務（好奇號、毅力號）；歐羅巴快船（2024 年發射）；SETI（艾倫望遠鏡陣列、突破聆聽）；生命起源研究（RNA 世界、熱液噴口、代謝優先）"
-principal_pre_modern_history = "希臘原子論者（阿那克薩哥拉、德謨克利特、伊比鳩魯、盧克萊修）；中世紀伊斯蘭思想（肯迪、比魯尼）；文藝復興時期的世界多元論傳統（庫薩的尼古拉、布魯諾、克卜勒）；近代早期作家（豐特奈爾、惠更斯）；十九世紀的弗拉馬利翁"
-corpus_position = "將主流天體生物學作為正當科學加以探討；本框架將地球生命解讀為耶洛因的設計之作——定向泛種論（Crick 與 Orgel，1973）的一種具體版本——同時承認此解讀尚未依科學標準獲得獨立驗證"
-distinguished_from = "SETI（搜尋技術特徵；天體生物學的一部分）；UFO/UAP 研究（另一種證據層次）；遠古外星人假說（歷史的而非當代的證據）；異生物學（設計非地球型的生物化學）"
-status_in_framework = "最直接探討語料創造主張的當代科學學科；本框架在其中定位其定向泛種論解讀的領域"
+rows = [
+    ["type", "研究宇宙中生命之起源、演化、分布與未來的科學領域；Wheel of Heaven 框架透過定向泛種論的視角加以解讀的主流學科"],
+    ["discipline_founding", "*Exobiology*（外空生物學）一詞由 Joshua Lederberg 於 1960 年創造；NASA 外空生物學計畫成立於 1959–1960 年；*astrobiology*（天體生物學）一詞於 1990 年代普遍使用，並隨 NASA 天體生物學研究所（1998）的成立而正式化"],
+    ["principal_methodological_constraint", "桑迪的單一數據點問題（1970）：生物學只有地球生命這一個例子，因此從中歸納出的任何一般法則，在找到或獲得第二個案例之前都只是暫時的"],
+    ["principal_research_methods", "觀測天文學與大氣光譜學；行星條件與前生物化學的實驗室模擬；原位測量（火星探測車、歐羅巴快船）；理論建模；隕石分析；極端微生物生物學"],
+    ["principal_contemporary_programs", "系外行星偵測（克卜勒、TESS、JWST）；火星任務（好奇號、毅力號）；歐羅巴快船（2024 年發射）；SETI（艾倫望遠鏡陣列、突破聆聽）；生命起源研究（RNA 世界、熱液噴口、代謝優先）"],
+    ["principal_pre_modern_history", "希臘原子論者（阿那克薩哥拉、德謨克利特、伊比鳩魯、盧克萊修）；中世紀伊斯蘭思想（肯迪、比魯尼）；文藝復興時期的世界多元論傳統（庫薩的尼古拉、布魯諾、克卜勒）；近代早期作家（豐特奈爾、惠更斯）；十九世紀的弗拉馬利翁"],
+    ["corpus_position", "將主流天體生物學作為正當科學加以探討；本框架將地球生命解讀為耶洛因的設計之作——定向泛種論（Crick 與 Orgel，1973）的一種具體版本——同時承認此解讀尚未依科學標準獲得獨立驗證"],
+    ["distinguished_from", "SETI（搜尋技術特徵；天體生物學的一部分）；UFO/UAP 研究（另一種證據層次）；遠古外星人假說（歷史的而非當代的證據）；異生物學（設計非地球型的生物化學）"],
+    ["status_in_framework", "最直接探討語料創造主張的當代科學學科；本框架在其中定位其定向泛種論解讀的領域"],
+]
 +++
 
 **Astrobiology** is the scientific study of life in the universe — its origin,
@@ -160,8 +162,8 @@ mainstream astrobiology and the Wheel of Heaven reading reach for the same words
 
 ## The Wheel of Heaven reading
 
-{% claim(type="inferred", id="woh-claim-0067") %}The framework's account of terrestrial life is, in scientific vocabulary, a
-specific and detailed version of directed panspermia.{% end %}
+{% <claim type="inferred" id="woh-claim-0067"> %}The framework's account of terrestrial life is, in scientific vocabulary, a
+specific and detailed version of directed panspermia.{% </claim> %}
 
 On the reading developed from the [Raëlian](../raelism/) source material, life on
 Earth did not arise from unguided chemistry. It was **designed and synthesised**

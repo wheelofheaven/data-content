@@ -25,17 +25,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Religious-iconographic symbol; hexagram comprising two intertwined equilateral triangles forming a six-pointed star; substantial cross-cultural distribution across multiple religious-traditional contexts"
-basic_form = "兩個相互交錯的等邊三角形，一個尖端朝上，一個尖端朝下，構成六角星（六芒星）；六個外角環繞一個中央六邊形"
-hebrew_designation = "*Magen David*（מָגֵן דָּוִד，「大衛之盾」），中世紀與現代時期通行的猶太名稱"
-oldest_known_usage = "六芒星在美索不達米亞、地中海與南亞傳統中有跨文化的使用，遠早於任何猶太關聯；作為特定猶太符號的認定是現代的（十七世紀起）"
-principal_traditional_meanings = "宇宙對應（「如其在上，如其在下」，赫密士）；陽性與陰性原理的結合（印度教 Shatkona）；對立面與四元素的結合（赫密士—煉金術）；護身印記（所羅門之印）；猶太身分（現代）；創造者與人類之間的聯盟（桑迪）；無限的空間維度（雷爾派框架）"
-principal_cross_cultural_traditions = "印度教（Shatkona）；赫密士—煉金術（四元素圖形）；所羅門之印（中世紀猶太、基督教與伊斯蘭脈絡中的魔法—護身用途）；美索不達米亞與地中海的六芒星用法；現代猶太與錫安主義用法；雷爾派框架"
-position_in_raelian_framework = "雷爾派無限符號的外圍組成部分（中央為卐字或星系旋渦的複合徽記）；透過「如其在上，如其在下」代表無限的空間維度；在桑迪的解讀中，是創造者（向上的三角形）與人類（向下的三角形）之間聯盟的印記"
-modern_jewish_symbol_status = "約自十九世紀末以來的主要猶太符號；於第一屆錫安主義大會（1897）被錫安主義運動採用；在納粹政權下被強制用作黃色識別徽章；置於以色列國旗上（1948）"
-distinguished_from = "卐字（雷爾派無限符號的另一組成部分）；雷爾派無限符號本身（另有條目）；五芒星及其他星形；作為特定國家—政治用途的以色列國旗"
-status_in_source_material = "有文獻記載；耶和華的段落賦予此符號「如其在上，如其在下」的意義，桑迪則補充了聯盟—盟約的解讀"
-principal_text = "《揭示真相之書》（1974），〈看顧選民〉；《外星人帶我到他們的行星》（1975），〈既無神也無靈魂〉；Jean Sendy，*L'ère du Verseau*（1970）"
+rows = [
+    ["type", "Religious-iconographic symbol; hexagram comprising two intertwined equilateral triangles forming a six-pointed star; substantial cross-cultural distribution across multiple religious-traditional contexts"],
+    ["basic_form", "兩個相互交錯的等邊三角形，一個尖端朝上，一個尖端朝下，構成六角星（六芒星）；六個外角環繞一個中央六邊形"],
+    ["hebrew_designation", "*Magen David*（מָגֵן דָּוִד，「大衛之盾」），中世紀與現代時期通行的猶太名稱"],
+    ["oldest_known_usage", "六芒星在美索不達米亞、地中海與南亞傳統中有跨文化的使用，遠早於任何猶太關聯；作為特定猶太符號的認定是現代的（十七世紀起）"],
+    ["principal_traditional_meanings", "宇宙對應（「如其在上，如其在下」，赫密士）；陽性與陰性原理的結合（印度教 Shatkona）；對立面與四元素的結合（赫密士—煉金術）；護身印記（所羅門之印）；猶太身分（現代）；創造者與人類之間的聯盟（桑迪）；無限的空間維度（雷爾派框架）"],
+    ["principal_cross_cultural_traditions", "印度教（Shatkona）；赫密士—煉金術（四元素圖形）；所羅門之印（中世紀猶太、基督教與伊斯蘭脈絡中的魔法—護身用途）；美索不達米亞與地中海的六芒星用法；現代猶太與錫安主義用法；雷爾派框架"],
+    ["position_in_raelian_framework", "雷爾派無限符號的外圍組成部分（中央為卐字或星系旋渦的複合徽記）；透過「如其在上，如其在下」代表無限的空間維度；在桑迪的解讀中，是創造者（向上的三角形）與人類（向下的三角形）之間聯盟的印記"],
+    ["modern_jewish_symbol_status", "約自十九世紀末以來的主要猶太符號；於第一屆錫安主義大會（1897）被錫安主義運動採用；在納粹政權下被強制用作黃色識別徽章；置於以色列國旗上（1948）"],
+    ["distinguished_from", "卐字（雷爾派無限符號的另一組成部分）；雷爾派無限符號本身（另有條目）；五芒星及其他星形；作為特定國家—政治用途的以色列國旗"],
+    ["status_in_source_material", "有文獻記載；耶和華的段落賦予此符號「如其在上，如其在下」的意義，桑迪則補充了聯盟—盟約的解讀"],
+    ["principal_text", "《揭示真相之書》（1974），〈看顧選民〉；《外星人帶我到他們的行星》（1975），〈既無神也無靈魂〉；Jean Sendy，*L'ère du Verseau*（1970）"],
+]
 +++
 
 **The Star of David** (Hebrew מָגֵן דָּוִד, *Magen David*, "Shield of David") is a
@@ -44,12 +46,12 @@ six-pointed star formed by two interlocked equilateral triangles — a
 on the flag of Israel, but that identification is comparatively recent: the
 figure became the principal Jewish symbol only in the early-modern and modern
 periods, and the hexagram itself is far older and appears across many unrelated
-traditions. {% claim(type="framework", id="woh-claim-0043") %}In the Wheel of Heaven framework the Star of David is the outer
+traditions. {% <claim type="framework" id="woh-claim-0043"> %}In the Wheel of Heaven framework the Star of David is the outer
 component of the [Raëlian Symbol of Infinity](../raelian-symbol-of-infinity/),
 where the two interlocked triangles carry the meaning [Yahweh](../yahweh/)
 assigns them — "as above, so below," the correspondence of the very large and the
 very small that the [Infinity](../infinity/) framework calls its spatial
-dimension.{% end %} To that reading [讓·桑迪](/wiki/jean-sendy/) adds a second: that the
+dimension.{% </claim> %} To that reading [讓·桑迪](/wiki/jean-sendy/) adds a second: that the
 same figure, the seal of Solomon, marks the alliance between the creators and
 their human creation, the upward triangle standing for "the heavens" and the
 downward for "men."

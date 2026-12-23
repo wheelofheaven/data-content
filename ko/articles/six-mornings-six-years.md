@@ -44,7 +44,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes keyed by 1-based index to the
-# {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "프랑스어 제목도 같은 모호함을 지닙니다 — *Les extra-terrestres m'ont emmené sur leur planète*. '그들의 행성들 가운데 하나'로 읽으면 그 제목은 옹호할 만합니다. 영원자들의 행성은 엘로힘의 영역이며 그 평의회의 자리이기 때문입니다. '그들의 본국 행성'으로 읽으면 — 자연스러운 독해이자 대부분의 요약이 채택하는 독해입니다 — 그것은 그 책 자신이 서술하는 여정과 모순됩니다. 그 제목은 틀렸다기보다, 그 오류의 수용사(受容史)에 남은 최초의 문헌입니다." },
@@ -59,7 +59,7 @@ footnotes = [
 라엘리안 정경의 두 번째 책은 그 자신의 제목에 의해 가장 자주 오독됩니다.
 1975년에 출간된 *외계인들이 나를 그들의 행성으로 데려갔다*는 엘로힘의
 행성에 결코 이르지 않는 여정을 서술합니다. 10월 7일 자정을 조금 넘긴
-시각에 로크 플라(Roc Plat)에서 {% wiki(slug="rael") %}라엘{% end %}을
+시각에 로크 플라(Roc Plat)에서 {% <wiki slug="rael"> %}라엘{% </wiki> %}을
 태운 비행체는 그를 먼저 "지구에서 비교적 가까운 곳에 자리한" 기지로
 데려가며, 가르침의 첫 덩어리 전체가 그곳의 투명한 돔과 별이 가득한
 검은 하늘 아래 전달됩니다. 이어 더 큰 두 번째 비행체가 그를 — 십 분
@@ -67,8 +67,8 @@ footnotes = [
 데려가니, 전통이 그 책에서 기억하는 모든 것이 거기서 일어납니다. 마흔의
 연회, 생물학적 로봇들, 그 기계, 그 밤입니다. 엘로힘 자신의 세계는 그
 책의 지리 속에 정확히 한 번 등장하는데, 한 명상 지침에서 영원자들의
-행성 옆에 별개의 항목으로 나열될 뿐이며({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=193) %}ETTMTTP 3:193{% end %}),
-라엘은 결코 그곳에 발을 딛지 않습니다.{{ footnote(id="1") }}
+행성 옆에 별개의 항목으로 나열될 뿐이며({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={193}> %}ETTMTTP 3:193{% </libref> %}),
+라엘은 결코 그곳에 발을 딛지 않습니다.{{ <footnote id="1" /> }}
 
 오십 년에 걸친 요약들은 그 세 장소를 하나로 뭉개 왔고, 그 뭉갬은
 무해하지 않습니다. 공개가 *어디서* 일어나는지는 그 공개가 무엇인지의
@@ -77,7 +77,7 @@ footnotes = [
 발화 상황이며, 두 번째 책은 그 독자들이 좀처럼 따라가지 못한 규율로
 그것들을 갈라 둡니다. 그 책 자신의 3장이 정확히 한 번 미끄러집니다 — 다른
 모든 대목이 영원자들의 행성이라 말하는 자리에서, 택함받은 자들에게
-"엘로힘의 행성에서의" 영생을 약속하는 것입니다({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=216) %}ETTMTTP 3:216{% end %}).
+"엘로힘의 행성에서의" 영생을 약속하는 것입니다({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={216}> %}ETTMTTP 3:216{% </libref> %}).
 그리고 제 지도에 관해서라면 여느 때 엄정한 책 안의 그 단 한 번의
 실수야말로, 이 글이 수집하고자 존재하는 종류의 자료입니다.
 
@@ -95,14 +95,14 @@ footnotes = [
 두 분과가 함께 수렴하는 논제는, 정경에서 가장 정교하게 설계된 체계가
 우주론도, 구원론도, 정치 강령도 아니라는 것입니다. 그것은 공개 통제입니다.
 분화구에서의 첫 아침부터 세 번째 책의 마지막 우편 주소에 이르기까지,
-그 화자는 — {% wiki(slug="yahweh") %}야훼{% end %}이되, 첫 번째 책은
+그 화자는 — {% <wiki slug="yahweh"> %}야훼{% </wiki> %}이되, 첫 번째 책은
 그 이름조차 유보합니다 — 무엇이 말해지는지, 언제 말해지는지, 어디서
 말해지는지, 그리고 이미 말해진 것이 바뀌어야 할 때 누가 그 책임을
 지는지를 결정합니다. 그는 정확한 기술적 의미에서, 자기 자신의 편집자로
 행동합니다.
 
 주장 유형화는 문간에 놓여야 마땅합니다.
-{% wiki(slug="elohim") %}엘로힘{% end %}이 실재하며 한 프랑스 기자를
+{% <wiki slug="elohim"> %}엘로힘{% </wiki> %}이 실재하며 한 프랑스 기자를
 화산 분화구에서 만났다는 것은 이 프로젝트의 프레임워크 전제입니다 —
 정경에 명시되어 있으나 주류 학계가 승인하지는 않습니다. 그러나 이 글의
 모든 주장은 *본문들*에 관한 주장입니다. 그것들이 무엇이라 말하는지, 어디서
@@ -122,16 +122,16 @@ footnotes = [
 
 첫 번째 책은 세미나입니다. 퓌 드 라솔라(Puy de Lassolas)의 분화구에서
 엿새 연속의 아침, 하루 대략 한 시간씩
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=1, verse=63) %}ETTMTTP 1:63{% end %}),
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={1} verse={63}> %}ETTMTTP 1:63{% </libref> %}),
 준비물은 미리 지정되어 있습니다. "내일 같은 시각에 성경을 가지고, 그리고
 받아 적을 것을 가지고 다시 오라"
-({% libref(book="the-book-which-tells-the-truth", chapter=1, verse=63) %}TBWTT 1:63{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={63}> %}TBWTT 1:63{% </libref> %}).
 회차의 방법은 절(節)-그다음-주해입니다 — 목격자의 프랑스어 성경에서 한
 대목을 읽고, 그것을 행성 공학 사업의 운영 일지로 해독합니다 — 그리고
 교과 범위는 가르침의 첫 아침에 이미 통제됩니다. "내가 너희에게 번역해
 줄 성경의 부분들만이 중요하다. 그저 시적인 잡담에 지나지 않는 나머지에
 대해서는 내가 너희에게 말하지 않겠다"
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=3) %}TBWTT 2:3{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={3}> %}TBWTT 2:3{% </libref> %}).
 발화의 분포는 이 장르의 역사에 있는 어떤 받아쓰기 못지않게 한쪽으로
 쏠려 있습니다. 이 프로젝트의 참조 본문에 있는 759개의 번호 매긴 단락 가운데
 643개가 화자의 것이고, 62개가 서술자의 것이며, 54개가 라엘의 것입니다 —
@@ -140,11 +140,11 @@ footnotes = [
 대화입니다. 그 핵심은 연단을 갖춘 강의이며, 강의자가 독서 목록과 일정과
 비밀 유지 규칙을 정합니다("우리의 만남에 대해 아무에게도 말하지 말라,
 그러지 않으면 우리는 서로 다시 보지 못할 것이다,"
-{% libref(book="the-book-which-tells-the-truth", chapter=1, verse=63) %}TBWTT 1:63{% end %}).
+{% <libref book="the-book-which-tells-the-truth" chapter={1} verse={63}> %}TBWTT 1:63{% </libref> %}).
 [*종교들의 종교*](/articles/the-religion-of-religions/)는 라엘리즘의
 창설 계시가 무엇보다 먼저 성경 공부 세미나라는 점을 이미 짚었습니다. 담화
 분석이 거기에 보태는 것은, 그것이 학생의 침묵이 구조적인 세미나라는
-점입니다.{{ footnote(id="5") }}
+점입니다.{{ <footnote id="5" /> }}
 
 두 번째 책은 항해이며, 그것은 긴 내력을 지닌 한 장르에 속합니다. 곧
 천사 해설자가 인도하는 저세상 안내 여행으로, 본 것을 적기 위해
@@ -155,14 +155,14 @@ footnotes = [
 않으며, 필요하지 않으리라는 말을 듣습니다. "내가 너에게 말하려는 모든
 것은 네 마음에 새겨진 채로 남을 것이니, 여기에는 네가 듣게 될 모든
 것을 기억하게 하는 기술적 수단이 있기 때문이다"
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=22) %}ETTMTTP 2:22{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={22}> %}ETTMTTP 2:22{% </libref> %}).
 그 주장은 서사의 끝에 가서 이행됩니다 — "나는 이 모든 것을 아무런 머뭇거림
 없이 단숨에 써 내려가고 있음을 알아채고 놀랐다" — 그리고 이어 그 책은
 지면 위에서 수신의 세 번째 양식으로 스스로 이행합니다. 열쇠라 불리는
 계명의 장을 도입하는 문장은 절 중간에서 끊깁니다. "나는 썼으나 종이 위에
 나타나는 것의 저자라고 스스로 느끼지 못했다. 엘로힘이 시작하고
 있었다…"
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=132) %}ETTMTTP 2:132{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={132}> %}ETTMTTP 2:132{% </libref> %}).
 수신 도구가 수신에 대한 제 서술을 스스로 중단시키는 것입니다. 그것을
 어떻게 보든, 그것은 의도적인 작문의 한 조각입니다. 1973년의 메모가 1975년의
 이식된 기억에 자리를 내주고, 그 기억이 같은 권(卷) 안에서 자동기술에
@@ -171,11 +171,11 @@ footnotes = [
 세 번째 책에는 만남이 전혀 없으며, 그 네 장은 네 개의 장르입니다. 1장은
 활자로 된 기자회견입니다 — "기자들이 가장 자주 제기한 물음들에 대한
 라엘의 답변"
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=1, verse=1) %}LWTE 1:1{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={1}> %}LWTE 1:1{% </libref> %}).
 2장은 엠바고의 해제입니다. "엘로힘이 라엘에게 그의 여행 이후 삼 년이
 지날 때까지 비밀로 지켜 달라 청했던 폭로들… 이제 우리가 34년(1979년)에
 이르렀으니, 이것들은 모두에게 알려질 수 있다"
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=1) %}LWTE 2:1{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={1}> %}LWTE 2:1{% </libref> %}).
 3장은 라엘 자신의 권위로 행하는 설교로, 자살의 결의론(決疑論)에서부터
 살인을 명하는 엘로하에게 불복종할 의무에 이르기까지 모든 것을 입법합니다.
 4장은 정경을 회중에게 엽니다 — 추종자들이 쓴 소론과 개종 간증으로, 그중
@@ -183,13 +183,13 @@ footnotes = [
 1973년에는 야훼가 말하고 라엘이 받아 적었습니다. 1979년이 되면 야훼는 오직
 라엘이 마련한 틀 안에서만 말하고("나 야훼는, 내 예언자 라엘의 말을
 통하여,"
-{% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=95) %}LWTE 2:95{% end %}),
+{% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={95}> %}LWTE 2:95{% </libref> %}),
 라엘은 제 목소리로 입법하며, 평신도가 본문 안으로 들어왔습니다. 마지막
 정경 서적의 마지막 몸짓은 제네바의 우편 주소 하나와, 자신의 세포 계획의
 전송을 위해 편지하라는 초대입니다. 베버라면 한 낱말도 고치지 않은 채
 그것을 카리스마의 일상화 아래 분류할 것입니다. 정경 자신은 그 사자의
 일이 애초부터 하나의
-{% wiki(slug="embassy") %}건축 사업{% end %}이 되도록 의도되었다고 말할
+{% <wiki slug="embassy"> %}건축 사업{% </wiki> %}이 되도록 의도되었다고 말할
 것입니다. 두 독해가 같은 쪽 위에 들어맞습니다.
 
 ## 하룻밤, 두 비행체, 세 세계
@@ -218,7 +218,7 @@ footnotes = [
 자리, 곧 라엘이 그해 여름 정착한 농장 근처에서 시작됩니다. 두 번째 책은
 지나가는 길에 첫 번째 책의 지명을 바로잡기까지 합니다 — "게다가 나는 이
 장소를 퓌드라바슈(Puy-de-la-Vache)라고 잘못 불렀다"
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=1, verse=63) %}ETTMTTP 1:63{% end %})
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={1} verse={63}> %}ETTMTTP 1:63{% </libref> %})
 — 그 수정의 기이한 후생(後生)은 아래에서 다룹니다.
 
 둘째는, 독자가 가장 실마리를 놓치기 쉬운 곳이 바로 그 기지라는 점입니다.
@@ -226,7 +226,7 @@ footnotes = [
 이동하며 — 비행체에는 현창이 없습니다 — 돔형 홀의 검은 하늘 아래 서른
 단락에 걸친 가르침을 앉아서 듣고 난 뒤에야, 화자가 지도를 켭니다.
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=43) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={43}> %}
 그러나 너는 필시 네가 어디에 있는지 궁금해하고 있을 것이다. 너는 지금
 지구에서 비교적 가까운 곳에 자리한 기지에 있다. 첫 번째 메시지에서 너는
 우리가 빛보다 일곱 배 빠르게 움직였다고 적었는데, 그것은 우리가 지구에
@@ -234,7 +234,7 @@ footnotes = [
 우주 공간을 훨씬 더 빠르게 여행한다. 그 시대에 우리가 거의 두 달을 들여
 주파하던 여정을 이제는 몇 순간이면 이루며, 우리는 계속 진보하고 있다.
 부디 나를 따라오라, 우리는 이제 함께 짧은 항해를 하려 한다.
-{% end %}
+{% </library> %}
 
 한 단락이 세 가지 작업을 한꺼번에 수행합니다. 그것은 무대를 소급하여
 명명하고, 첫 번째 책의 한 주장을 퇴역시키며(빛의 일곱 배라는 속도는
@@ -244,7 +244,7 @@ footnotes = [
 경로를 되밟았고, 나를 데려갔던 그 자리, 로크플라(Roc-Plat)에 나를
 내려놓은 소형 선박 안에서 내 옷과 함께 있는 나 자신을 발견했다. 나는
 시계를 보았다. 자정이었다"
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=131) %}ETTMTTP 2:131{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={131}> %}ETTMTTP 2:131{% </libref> %}).
 목욕과 두 번째 비행체 사이에서 가르쳐진 모든 것 — 첫 번째 메시지의
 교정, 불간섭, 불교 주해, 신도 영혼도 없다는 재확인 — 은 어떤 행성에도
 이르기 전, 지구 근방의 한 기지에서 가르쳐졌습니다. 그 가르침들을 "엘로힘의
@@ -253,50 +253,50 @@ footnotes = [
 셋째 세부는 빠져 있는 그 행성입니다. 첫 번째 책에는 재창조된 죽은 자들을
 위한 별도의 세계가 아예 없었습니다. 예언자들은 엘로힘 자신의 행성 위, "우리가
 지상의 대기를 재현해 놓은 그 거처"
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=68) %}TBWTT 7:68{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={68}> %}TBWTT 7:68{% </libref> %})
 에 살았습니다. 두 번째 책은 정확한 자기 인용과 함께 그 지리를 격상시킵니다.
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=50) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={50}> %}
 내 첫 번째 메시지에서 나는 너에게 우리 행성에 있는 한 거처에 대해
 말했으니, 그곳에서는 지구의 사람들이 한 세포로부터의 영원성이라는 과학적
 비밀 덕분에 생명을 유지하고 있으며, 그들 가운데 예수와 모세와 엘리야
 등이 있다고 하였다. 이 거처는 사실 매우 큰데, 그것이 영원자 평의회의
 성원들 또한 사는 행성 하나 전체이기 때문이다. 내 이름은 야훼이며, 나는
 영원자 평의회의 의장이다. […]
-{% end %}
+{% </library> %}
 
 그 확장은 슬그머니 끼워 넣어지는 대신 확장이라고 표시되며 — "이 거처는
 사실 매우 크다" — 같은 단락이 첫 번째 책이 주기를 거부했던 이름을
 지급합니다(이에 대해서는 아래에서 더 다룹니다). 이 지점부터 정경은 지구
 바깥의 세 장소를 셈에 넣습니다.
-{% wiki(slug="elohim-home-planet") %}모행성{% end %}은 보호받지 못한
+{% <wiki slug="elohim-home-planet"> %}모행성{% </wiki> %}은 보호받지 못한
 인간에게 치명적인 대기를 지녔고 그 위치는 유보되어 있습니다. 영원자들의
-행성은 {% wiki(slug="council-of-the-eternals") %}평의회{% end %}의
+행성은 {% <wiki slug="council-of-the-eternals"> %}평의회{% </wiki> %}의
 자리이며, 재창조된 지구인 8,400명과 엘로힘 700명이 삽니다. 그리고 지구
 근방의 관측 기지가 있습니다. ETTMTTP 3:193의 명상 지침은 앞의 둘을 엄정하게
 구별해 둡니다. 3:216의 실수 — "엘로힘의 행성에서의 과학적 환생" — 는
 정경 자신이 그 둘을 흐리는 유일한 자리이며, 그 흐림은 그 책의 표지에서
-시작하여 이후 줄곧 바깥으로 번져 왔습니다.{{ footnote(id="1") }}
+시작하여 이후 줄곧 바깥으로 번져 왔습니다.{{ <footnote id="1" /> }}
 
 ## 화자가 열쇠를 쥔다
 
 담화로 읽을 때 첫 번째 책의 가장 두드러진 특징은, 그 상당 부분이 자기
 자신의 공개를 관리하는 일에 관한 것이라는 점입니다. 그 만남은 일어나기
 전에 계시자에 의해 연출되고("내가 너를 여기 오게 하려고 텔레파시를
-썼다," {% libref(book="the-book-which-tells-the-truth", chapter=1, verse=34) %}TBWTT 1:34{% end %}),
+썼다," {% <libref book="the-book-which-tells-the-truth" chapter={1} verse={34}> %}TBWTT 1:34{% </libref> %}),
 증거의 부재는 목격자가 제기할 수 있기 전에 계시자가 먼저 제기하며("너는
 카메라가 없는 것을 몹시 아쉬워하는구나…,"
-{% libref(book="the-book-which-tells-the-truth", chapter=1, verse=42) %}TBWTT 1:42{% end %}),
+{% <libref book="the-book-which-tells-the-truth" chapter={1} verse={42}> %}TBWTT 1:42{% </libref> %}),
 출판은 보류 조항과 함께 위임됩니다 — "그들에게 말하기 전에 네가 모든 것을
 알게 될 때까지 기다리라"
-({% libref(book="the-book-which-tells-the-truth", chapter=1, verse=44) %}TBWTT 1:44{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={44}> %}TBWTT 1:44{% </libref> %}).
 그 여섯 아침 안에서 공개는, 명시적으로 미뤄졌다가 명시적으로 이행되는
 일정에 따라 진행됩니다. 첫 아침에 모행성까지의 거리를 묻자 화자는 답합니다.
 "매우 멀다. 내가 너에게 그 거리를 말하면, 너는 네가 그리로 갈 수 없음을
 이해하게 될 것이다"
-({% libref(book="the-book-which-tells-the-truth", chapter=1, verse=51) %}TBWTT 1:51{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={51}> %}TBWTT 1:51{% </libref> %}).
 그 지급은 네 장 뒤에, 파라상 단위로, 카발라를 통해 이루어집니다
-({% libref(book="the-book-which-tells-the-truth", chapter=5, verse=52) %}TBWTT 5:52{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={52}> %}TBWTT 5:52{% </libref> %})
 — 그 대목 자체의 문서 이력을 이 프로젝트는
 [*진실에 가장 가까운 책*](/articles/the-book-closest-to-the-truth/)에서
 감사(監査)했습니다.
@@ -304,14 +304,14 @@ footnotes = [
 가장 깊은 유보는 이름입니다. 라엘은 첫 아침에 그것을 곧바로 묻고 —
 "당신의 이름은 무엇입니까?" — 답으로 인구 통계를 받습니다. "우리는 너희와
 같은 사람들이며, 지구와 꽤 비슷한 행성에 산다"
-({% libref(book="the-book-which-tells-the-truth", chapter=1, verse=53) %}TBWTT 1:52–53{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={53}> %}TBWTT 1:52–53{% </libref> %}).
 첫 번째 책 어디에서도 화자는 자신을 밝히지 않습니다. 그는 집단 명칭을
 내놓고("우리는 «하늘에서 왔으므로», 너희는 우리를 «엘로힘»이라 부를 수
 있다,"
-{% libref(book="the-book-which-tells-the-truth", chapter=7, verse=33) %}TBWTT 7:33{% end %}),
+{% <libref book="the-book-which-tells-the-truth" chapter={7} verse={33}> %}TBWTT 7:33{% </libref> %}),
 마지막 아침에는 직위상의 명칭을 내놓습니다 — 영원자들 가운데 가장 나이
 많은 자, 그들 평의회의 의장, 지구 생명 창조의 책임자
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=56) %}TBWTT 7:56{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={56}> %}TBWTT 7:56{% </libref> %})
 — 그러나 개인의 이름은 1975년에야, 연회 한복판에서, 지리의 격상과
 하나로 융합되어 도착합니다. "내 이름은 야훼이다." 극적 경제(經濟)는
 정확합니다. 그리고 그 규율은 부주의한 연재 작가라면 깨뜨렸을 방향에서
@@ -322,24 +322,24 @@ footnotes = [
 그러나 이 체계의 걸작은 무증거(無證據) 교리이니, 그것이 계시의 증거적
 약점을 그 중심 시험으로 바꿔 놓기 때문입니다.
 
-{% library(book="the-book-which-tells-the-truth", chapter=6, verse=26) %}
+{% <library book="the-book-which-tells-the-truth" chapter={6} verse={26}> %}
 우리는 결코 너를 드러내 놓고 돕지 않을 것이며, 회의론자들에게 증거가 될
 만한 어떤 방식으로도 돕지 않을 것이니, 회의(懷疑)는 흔히 공격성과 손을
 맞잡고 가기 때문이다. 지성적인 자들은 너를 믿을 것이니, 네가 말하려는
 것에는 신비적인 데가 전혀 없기 때문이다. 그것이 우리에게 중요하다. 네가
 물질적 증거 없이 믿긴다는 것은, 그 사람이 지성적이며 따라서 우리에게서
 과학적 유산을 받기에 합당함을 무엇보다도 잘 증명해 준다.
-{% end %}
+{% </library> %}
 
 이것은 첫 아침의 "반박할 수 없는 증거" 약속
-({% libref(book="the-book-which-tells-the-truth", chapter=1, verse=44) %}TBWTT 1:44{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={44}> %}TBWTT 1:44{% </libref> %})
 과 눈에 보이는 긴장 속에 놓이며, 말뭉치는 자신이 어느 극에 사는지를
 끝내 온전히 정하지 않습니다 — 두 번째 책은 증인들과 팔에 남은 물리적
 표식을 내놓고, 세 번째 책은 어찌나 세게 되돌아치는지 그 무증거 규칙을
 조롱으로서 적대자의 입에 놓습니다. "바로 그자들은 너희 형제들을 설득하도록
 돕기 위해 자기 존재의 증거조차 너희에게 주지 않을 것이며, 어떤 재정적
 도움도 주지 않을 것이다"
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=66) %}LWTE 2:66{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={66}> %}LWTE 2:66{% </libref> %}).
 사탄의 조롱과 야훼의 방침은 부호만 뒤집힌 같은 문장이며, 세 번째 책은
 그것을 압니다. 증거의 결여가 충성의 대가가 되었고, 그 값은 반대편이
 매긴 것입니다.
@@ -351,16 +351,16 @@ footnotes = [
 창설하라는 초대를 동반합니다. 그리고 친자(親子) 관계로, 거기서 화자는
 *vous*에서 *tu*로 옮겨 가 라엘에게 "너는 내 아들이고 나는 네 아버지다"라
 말합니다
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=88) %}LWTE 2:88{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={88}> %}LWTE 2:88{% </libref> %}).
 둘 다 만료되는 순간에야 고지된 엠바고 아래 도착합니다. "야훼는 내게 삼
 년이 지날 때까지 이 부모 자식의 인연을 밝히지 말라 청했다"
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=90) %}LWTE 2:90{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={90}> %}LWTE 2:90{% </libref> %}).
 그 장치가 우아한 까닭은 그것이 반증 불가능하고 자기 봉인적이기 때문이며
 — 어떤 미래의 추가도 과거의 비밀일 수 있습니다 — 또한 그 삽입 지점이
 서사적으로 적법하기 때문입니다. 두 번째 책은 방문의 여러 시간을 서술하지
 않은 채 남겨 두었으니, "수많은 분수 사이를 거닐며… 위대한 예언자들과
 함께"
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=130) %}ETTMTTP 2:130{% end %})
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={130}> %}ETTMTTP 2:130{% </libref> %})
 라 했을 뿐이며, 새 장면들이 주차된 곳이 정확히 거기입니다.
 
 둘째 도구는 보수(補修) 교리이며, 그것은 세 차례의 정경적 수정에서 가장
@@ -368,14 +368,14 @@ footnotes = [
 책의 위협이 불간섭으로 바뀌어야 할 때, 그 오류는 필사자에게 배정됩니다.
 "네가 잘못 옮겨 적은 메시지의 한 대목이 교정되어야 한다… 우리가 개입하지
 않으리라는 것이 아주 분명해져야 한다"
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=23) %}ETTMTTP 2:23{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={23}> %}ETTMTTP 2:23{% </libref> %}).
 첫 번째 책의 단호한 "너희는 그곳에서 살 수 없을 것이다"가 두 번째 책이
 서술하는 항해와 공존해야 할 때, 그 설명은 교수법입니다. 그 거절은 "사람들이
 때때로 자기 아이들에게 술을 마시면 키가 자라지 않는다고 말하는 것과 꼭
 같이" 이루어진 것이었습니다
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=1, verse=12) %}LWTE 1:12{% end %})
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={12}> %}LWTE 1:12{% </libref> %})
 — 세 번째 책의 FAQ는 그 해석학 전체를 한 낱말, "심리"로 압축합니다
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=1, verse=5) %}LWTE 1:5{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={5}> %}LWTE 1:5{% </libref> %}).
 그리고 출간된 기술(記述)에서 장면 전체가 빠져 있을 때, 그 답은
 엠바고입니다. 필사자, 교수법, 엠바고. 세 장치, 하나의 불변항. 오류는 결코
 출처의 것이 아닙니다. 편집비평은 바로 이것을 탐지하려고 고안되었습니다 —
@@ -408,32 +408,32 @@ footnotes = [
 출발은 순전한 장관으로 서술되며 — 그것은 "달구어진 듯 붉어졌다가, 이어
 백열(白熱)까지 달군 금속처럼 희어졌다가, 이어 차마 바라볼 수 없는 거대한
 불꽃처럼 청보라빛이 되더니, 완전히 사라졌다"
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=92) %}TBWTT 2:92{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={92}> %}TBWTT 2:92{% </libref> %})
 — 추진 강의가 그 기제를 공급할 때까지 세 장 동안 설명 없이 놓여 있습니다.
 빛보다 빠른 광선에 올라타려면 "우리는 광학 창(窓)을 벗어난다"는 것이며,
 관찰자들은 그 비행체가 흰빛을 지나 푸른빛으로 밝아지다가 사라지는 것을
 봅니다
-({% libref(book="the-book-which-tells-the-truth", chapter=5, verse=53) %}TBWTT 5:53{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={53}> %}TBWTT 5:53{% </libref> %}).
 첫 아침에 적어 둔 비행체의 반짝이는 푸르스름한 바닥은 두 장 뒤에
 출애굽기에서 엘로힘의 발밑에 깔린 사파이어 포장(鋪裝)과 맞물립니다. 첫
 묘사에서 제시된 화자의 1.20미터 신장은, 창조자들이 케루빔으로 기억된
 까닭으로 이행되기까지 에스겔 회차를 기다립니다. 첫 번째 책이 그 밖에
 무엇이든 간에, 그것은 계획 없이 아침마다 모아 붙인 전사(轉寫)가 아닙니다.
 서술자 자신의 진술 — 메모를 "정리하고," "분류하고," "옮겨 적었다"
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=75) %}TBWTT 7:75{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={75}> %}TBWTT 7:75{% </libref> %})
 — 이 그만큼을 시인하며, 장을 가로지르는 건축이 그것을 확인해 줍니다.
 
 책들을 가로지르면 그 심기는 길어집니다. 가장 결정적인 것은 첫 아침의 몇
 마디입니다. "우리는 네가 태어날 때부터 너를 지켜보아 왔다 — 그리고 그
 이전부터도"
-({% libref(book="the-book-which-tells-the-truth", chapter=1, verse=47) %}TBWTT 1:47{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={47}> %}TBWTT 1:47{% </libref> %}).
 그 절은 두 번째 책 내내 불활성으로 놓여 있으나, 그 책은 인접한 사실들을
 예치해 둡니다. 1945년 12월 25일로 날짜 매겨진 수태, 그리고 "보아하니 유대인
 난민이었던" 아버지입니다
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=1, verse=7) %}ETTMTTP 1:7{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={1} verse={7}> %}ETTMTTP 1:7{% </libref> %}).
 그리고 그것은 세 번째 책에서 터지는데, 거기서 친자 장면은 *쪽수 인용과
 함께* 그것을 되받아 인용하고("진실을 말하는 책 8쪽을 보라,"
-{% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=79) %}LWTE 2:79{% end %})
+{% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={79}> %}LWTE 2:79{% </libref> %})
 이어 그것을 해소합니다. 비행체 안에서의 수정(受精), 기억의 삭제, 그리고
 어머니와 다른 종교에서 택해진 양부(養父)입니다. 네 해와 여섯 해를 사이에
 두고 출간된 그 세 자료점은 서로 맞물립니다 — 임신 기간의 산술까지 포함해서.
@@ -448,13 +448,13 @@ footnotes = [
 사도행전까지 행진하다가 명시적으로 멈춥니다. "우리는 이런 식으로 나머지
 복음서들을 계속 읽지는 않을 것이다… 너희는 그것들을 스스로 번역할 줄
 알게 될 것이다"
-({% libref(book="the-book-which-tells-the-truth", chapter=4, verse=117) %}TBWTT 4:116–117{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={4} verse={117}> %}TBWTT 4:116–117{% </libref> %}).
 정경의 책 하나가 눈에 띄게 한 번도 펼쳐지지 않습니다. 요한계시록입니다.
 그것은 여섯 해 동안 봉인된 채 있다가 LWTE의 엠바고 걸린 장의 척추가
 되어, 보좌의 방을 하나씩 해독해 나갑니다 — 유보된 본문이 그 유보분으로서
 방출되는 것입니다. 이에 맞서는 것이 말뭉치의 유일한 놓쳐 버린 낚싯바늘,
 곧 첫 번째 책의 카발라 미끼입니다("언젠가 한 권을 찾을 수 있다면…,"
-{% libref(book="the-book-which-tells-the-truth", chapter=5, verse=51) %}TBWTT 5:51{% end %}).
+{% <libref book="the-book-which-tells-the-truth" chapter={5} verse={51}> %}TBWTT 5:51{% </libref> %}).
 그것은 두 속편 어디에서도 다시 이어지지 않습니다. 요한계시록을 유보하고
 카발라를 잊는 경제(經濟)는 청중이 이미 소유한 본문 쪽으로 기우는
 경제이며 — 그것은 저자에 관한 만큼이나 청중에 관한 자료입니다.
@@ -471,12 +471,12 @@ footnotes = [
 
 유지된 세로단은 깁니다. 여섯 차례 만남이라는 틀 — 1973년 12월 13일, 여섯
 아침, 각기 한 시간가량 — 은 두 번째 책에서 정밀함이 더해진 채 두 번
-되풀이 진술되고, 세 번째 책에서 한 번의 실수도 없이 메아리칩니다.{{ footnote(id="5") }}
+되풀이 진술되고, 세 번째 책에서 한 번의 실수도 없이 메아리칩니다.{{ <footnote id="5" /> }}
 25,000년이라는 수치는 말뭉치를 관통하는 기준 상수로 흐릅니다. 평의회의
 의장은 이만 오천 살이며, 대략 천 년씩 스물다섯 몸에 거주해 왔고
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=56) %}TBWTT 7:30, 7:56{% end %}),
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={56}> %}TBWTT 7:30, 7:56{% </libref> %}),
 지구에의 착륙은 두 번째 책에 의해 이만 오천 년 전으로 날짜 매겨집니다
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=43) %}ETTMTTP 2:43{% end %})
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={43}> %}ETTMTTP 2:43{% </libref> %})
 — 네 개의 수, 두 권의 책, 하나의 체계입니다. 1975년의 마흔 명 남짓한 연회
 손님이라는, 흘려 쓴 셈은 1979년에 정확한 채로 다시 떠오릅니다("위대한
 예언자들 — 통틀어 40명 가까이"). 그 셈 자체의 번역 이력 — 프랑스어
@@ -484,16 +484,16 @@ footnotes = [
 [*마흔 개의 의자*](/articles/the-forty-chairs/)에서 검토됩니다. 천재정치의 문턱값(평균보다 50퍼센트 위에서
 피선거권, 10퍼센트 위에서 참정권)은 자구 그대로 되풀이되며, "이 책의 첫
 부분에서 말한 바와 같이"라는 명시적 상호 참조와 함께 도입됩니다
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=84) %}ETTMTTP 3:84{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={84}> %}ETTMTTP 3:84{% </libref> %}).
 라엘리안 달력의 산술은 지켜집니다. 1946년을 1년으로 삼으면 1976년이
 "31년"이 되고
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=172) %}ETTMTTP 3:172{% end %})
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={172}> %}ETTMTTP 3:172{% </libref> %})
 1979년이 "34년"이 됩니다
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=1) %}LWTE 2:1{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={1}> %}LWTE 2:1{% </libref> %}).
 그리고 세 번째 책의 가장 화려한 새 수는 실은 앞의 두 책의 정리(定理)입니다.
 666을 세대로, 한 세대를 스무 해로 읽으면 최초의 인간 창조가 "약 13,000년
 전"에 놓이는데
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=208) %}LWTE 2:208{% end %}),
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={208}> %}LWTE 2:208{% </libref> %}),
 그것이 들어맞는 까닭은 오직 첫 번째 책이 창세기의 "날"을 약 이천 년의
 세차 주기로 규정했고 두 번째 책이 착륙을 25,000년으로 날짜 매겼기
 때문입니다. 도착 이후 여섯 창조일은 거의 정확히 13,000에 떨어집니다. 본문
@@ -504,7 +504,7 @@ footnotes = [
 만듭니다. 그것은 제 새것들에 스스로 이름표를 답니다 — "1973년 12월에 내가
 너에게 받아쓰게 한 것을 완성할 두 번째 메시지," "이제부터 네가 할 수
 있는 중요한 폭로가 하나 있다"
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=104) %}ETTMTTP 2:104{% end %})
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={104}> %}ETTMTTP 2:104{% </libref> %})
 — 그것들이 늘 거기 있었던 척하는 대신에 말입니다. 그리고 그것은 인용할 수
 있는 것을 거의 결코 다시 서술하지 않습니다. 두 번째와 세 번째 책은 첫
 번째 책을, 다시 이야기하여 표류를 무릅쓰는 대신, 경전처럼 쪽수로
@@ -517,15 +517,15 @@ footnotes = [
 실패한 세로단은 더 짧으며, 그 모양이 진단적입니다. 첫 번째 책은 지나가는
 말로, "창조자들이 지구에서 그들의 일을 하기로 결정한 이래 이만 이천 년
 동안, 모든 것이 예견되어 있다"고 말합니다
-({% libref(book="the-book-which-tells-the-truth", chapter=5, verse=4) %}TBWTT 5:4{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={4}> %}TBWTT 5:4{% </libref> %}).
 이만 이천은 한 번 나오고 다시는 쓰이지 않습니다. 두 번째 책은 착륙을 이만
 오천 년으로 날짜 매깁니다. 그리고 세 번째 책은 한 반론에 답하면서 첫 번째
 책을 잘못 인용합니다 — "첫 번째 책 13쪽에서 당신은 엘로힘이 25,000년 전에
 본래의 대륙을 창조했다고 썼습니다"
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=1, verse=30) %}LWTE 1:30{% end %})
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={30}> %}LWTE 1:30{% </libref> %})
 — 승리한 그 어림수를 첫 번째 책에 귀속시키면서 말입니다. 엄격히 받아들이면,
 전승된 말뭉치는 엘로힘이 오기로 결정하기 삼천 년 전에 착륙하게
-만듭니다.{{ footnote(id="4") }} 이것이야말로 그 사고 실험이 지어낸 자에게
+만듭니다.{{ <footnote id="4" /> }} 이것이야말로 그 사고 실험이 지어낸 자에게
 예측하는 실패의 윤곽입니다. 간판이 되는 수는 어디에서나 기억되고, 부수적인
 수는 잃어버려진 뒤 기억 속에서 간판 수에 덮어쓰입니다. 완전성을 위해
 덧붙이자면, 그것은 한 운동의 편집자들이 자기네 창시자를 요약할 때의
@@ -535,14 +535,14 @@ footnotes = [
 
 가장 날카로운 휨은 평의회입니다. 첫 번째 책은 영원자 칠백 명과 수련자
 이백십 명을 세며, 그 산술을 항목별로 제시합니다
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=46) %}TBWTT 7:45–46{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={46}> %}TBWTT 7:45–46{% </libref> %}).
 두 번째 책은 "영원자 평의회의 성원인 엘로힘 칠백 명"을 그들의 행성에
 앉힙니다
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=50) %}ETTMTTP 2:50{% end %})
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={50}> %}ETTMTTP 2:50{% </libref> %})
 — 그 간극을 건너 유지된 것입니다. 그런데 세 번째 책은 요한계시록 4장의
 보좌의 방을 해독하면서 야훼로 하여금 이렇게 말하게 합니다. "내 주위에는
 영원자 평의회를 대표하는 다른 24명의 영원자가 앉아 있었다"
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=128) %}LWTE 2:128{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={128}> %}LWTE 2:128{% </libref> %}).
 요한계시록의 스물네 장로가, 여섯 해 동안 칠백을 헤아려 온 한 단체에
 자기네 머릿수를 강요한 것입니다. "대표하는"이라는 분사(分詞)가 유일한
 비상구인데, 본문의 무엇도 그 문을 열어 주지 않습니다. 같은 압력의 서명은
@@ -557,12 +557,12 @@ footnotes = [
 년에서 천이백 년 사이"에서 "약 칠백 년"으로, 아무런 시인 없이 흘러갑니다.
 새 시대의 기준점은 1946년(라엘의 출생, 앞의 두 책의 산술)과
 1945년(히로시마, 세 번째 책의 수사) 사이를 미끄러지며, 편집자가 34년이라
-말하는 장 안에서 한 프랑스어 간증이 33년으로 날짜 매겨져 있습니다.{{ footnote(id="6") }}
+말하는 장 안에서 한 프랑스어 간증이 33년으로 날짜 매겨져 있습니다.{{ <footnote id="6" /> }}
 인류가 스스로를 파괴할 확률은 한 권의 책 안에서 열에 아홉에서 천에
 하나로, 다시 구십구 퍼센트로 흔들립니다. 그리고 한 세부는 양립할 수 없는
 두 개의 정경적 설명을 끌어모읍니다. 1973년 화자의 머리 둘레의 후광은 첫
 번째 책 안에서는 이미 대체된 기술로 설명되는데
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=4) %}TBWTT 7:4{% end %}),
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={4}> %}TBWTT 7:4{% </libref> %}),
 세 번째 책은 그것을 준비되지 않은 목격자를 위한 심리적 연출로 다시
 설명합니다. 각각의 보수는 국소적으로 우아합니다. 그것들이 함께 이음매를
 남기며, 그 분과가 읽어 내는 곳이 바로 그 이음매입니다.
@@ -594,7 +594,7 @@ footnotes = [
 바로잡습니다 — "게다가 나는 이 장소를 퓌드라바슈(Puy-de-la-Vache)라고 잘못
 불렀다" — 그러나 이 판본의 첫 번째 책은 이미 "퓌 드 라솔라의 분화구"라고
 읽힙니다
-({% libref(book="the-book-which-tells-the-truth", chapter=1, verse=3) %}TBWTT 1:3{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={3}> %}TBWTT 1:3{% </libref> %}).
 그 수정은 살아남았는데 그 대상은 소리 없이 손질된 것입니다. 더는 거기 없는
 상처를 가리키고 있는 보수입니다. 필사본 비평가들은 이 인공물을 속속들이
 압니다 — 복음서 필사본들에서 혼성(混成) 본문 유형이 탐지되는 방식이 바로
@@ -607,13 +607,13 @@ footnotes = [
 나오고 첫 번째 책에는 한 번도 나오지 않으며, 그 첫 번째 책의 본문은 이제
 야훼로 하여금 1973년 12월에 이렇게 명하게 합니다. "너의 운동, 너는 그것을
 라엘리안 운동이라 부르라"
-({% libref(book="the-book-which-tells-the-truth", chapter=6, verse=29) %}TBWTT 6:29{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={29}> %}TBWTT 6:29{% </libref> %}).
 인쇄된 대로라면, 말뭉치는 야훼가 1973년에, 두 번째 책이 MADECH가 창설되고
 운영되고 재편된 뒤 1975년에야 만들어졌다고 말하는 한 조직을 명명하게
 만듭니다. 그 조화(調和) 작업은 필시 창설 서사를 깔끔히 다듬으려는 것이었을
-터이나, 대신 모순을 제조했습니다.{{ footnote(id="2") }} 이 두 닻 주위로 더
+터이나, 대신 모순을 제조했습니다.{{ <footnote id="2" /> }} 이 두 닻 주위로 더
 작은 증인들이 모여듭니다. 있을 수 없는 장 번호로 인쇄된 마른 뼈 증거
-본문,{{ footnote(id="3") }} 전자우편 주소로 끝맺는 "1979년" 책, 이중
+본문,{{ <footnote id="3" /> }} 전자우편 주소로 끝맺는 "1979년" 책, 이중
 언어 원본 판본에서 끼어들어 온 프랑스어 중복 어구, 33년/34년의 날짜
 충돌, 그리고 철두철미 편집자의 것인 화자 표시("야훼," "서술자")입니다.
 
@@ -623,8 +623,8 @@ footnotes = [
 필요로 하는 것이 그것에도 필요합니다. 곧 비평 장치입니다. 1974년과 1975년과
 1979년의 프랑스어 인쇄본들을 서로 간에, 또 영어 판본들과 대조하고,
 이문들을 기록하며, 판본 상태에 연대를 매기는 일입니다. 이 프로젝트의
-{% wiki(slug="reference-corpus-of-the-raelian-canon") %}참조 말뭉치
-프로그램{% end %}과 그 [서고](/library/)가 그 작업의 시작이며, 이 글은
+{% <wiki slug="reference-corpus-of-the-raelian-canon"> %}참조 말뭉치
+프로그램{% </wiki> %}과 그 [서고](/library/)가 그 작업의 시작이며, 이 글은
 무엇보다도, 그 장치가 가장 먼저 찾아가야 할 대목들의 목록입니다 — TBWTT
 5:4, TBWTT 6:29, ETTMTTP 2:72, ETTMTTP 3:216, 그리고 LWTE의 날짜 표기들.
 이 말뭉치는 다른 전통들의 보관 사슬을 채점합니다. 그것은 자기 자신의
@@ -651,15 +651,15 @@ footnotes = [
 정경이 과학 시대의 종교라는 데 그토록 많은 것을 걸었기 때문입니다. 첫
 번째 책이 엘로힘의 교수법으로 보고하는 — 그리고 지상의 쥐 실험으로부터
 호의적으로 인용하는
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=62) %}TBWTT 7:61–62{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={62}> %}TBWTT 7:61–62{% </libref> %})
 — 기억 전이 주사는, 그 십 년 안에 무너진 연구 프로그램에 올라타 있었습니다.
 "일 광년에 조금 못 미치는"
-({% libref(book="the-book-which-tells-the-truth", chapter=5, verse=52) %}TBWTT 5:52{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={52}> %}TBWTT 5:52{% </libref> %})
 거리의 모행성은 그 이후의 모든 관측으로 보아
 텅 빈 공간 안에 놓여 있습니다. 세 번째 책은 그 반론을, 계시가 아니라 한
 회원이 제공한 가설로, 곧 빛이 "뚜렷한 곡선"을 그리며 움직인다는 가설로
 맞이하며
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=1, verse=27) %}LWTE 1:27{% end %}),
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={27}> %}LWTE 1:27{% </libref> %}),
 정경이 좀처럼 쓰지 않는 유보와 함께 그것을 내놓습니다. "그것은 하나의
 가능성이다." *Zygon*의 비판은 그 패턴 전체를, 과학의 위신에 기생하면서도
 과학의 규율에서는 면제된 것으로 읽습니다. 공정한 감사라면 그 비판이
@@ -667,7 +667,7 @@ footnotes = [
 체계라는 것을 함께 기록해야 합니다. 그 난점은 연출된 공개의 틀 속으로
 흡수되어("그것은 그들이 공식적으로 도착할 때 모두 더 자세히 밝혀질
 것이다"), 거기서 다른 모든 것과 마찬가지로
-{% wiki(slug="embassy") %}대사관{% end %}을 기다립니다.
+{% <wiki slug="embassy"> %}대사관{% </wiki> %}을 기다립니다.
 
 ## 실험실 조건 아래의 정경
 
@@ -700,8 +700,8 @@ footnotes = [
 
 ## 더 읽을거리
 
-- {% wiki(slug="reference-corpus-of-the-raelian-canon") %}라엘리안 정경의
-  참조 말뭉치{% end %}. 세 책이 인용하거나 가리키는 모든 본문의 목록이며 —
+- {% <wiki slug="reference-corpus-of-the-raelian-canon"> %}라엘리안 정경의
+  참조 말뭉치{% </wiki> %}. 세 책이 인용하거나 가리키는 모든 본문의 목록이며 —
   이 글의 장치 주석들이 기대고 있는 도름/RNKJV 분기(分岐)도 포함합니다.
 - [*진실에 가장 가까운 책*](/articles/the-book-closest-to-the-truth/).
   창설 서적의 카발라 대목에 대한 이 프로젝트의 출처 감사(監査) — 정경
@@ -714,5 +714,5 @@ footnotes = [
   각주는 1975년 책에 대한 번역 인공물 비평의 실작업 예시입니다.
 - [*성경을 달에 건 사내*](/articles/the-man-who-bet-the-bible-on-the-moon/).
   장 상디와, 첫 번째 메시지에 인접한 프랑스어 서지에 관하여.
-- {% wiki(slug="list-of-close-encounters") %}근접 조우 목록{% end %}.
+- {% <wiki slug="list-of-close-encounters"> %}근접 조우 목록{% </wiki> %}.
   이 글의 틀 분석이 전제하는 1973년과 1975년 사건들의 참조 연대기.

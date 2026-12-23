@@ -26,16 +26,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "기초 우주론 틀. 무한–프랙탈 우주론–매스 이펙트 군의 생물학적 갈래"
-basic_premise = "지구와 다른 모든 행성은 문자 그대로 살아 있는 존재이며, 더 넓은 우주는 모든 조직 규모에서 살아 있습니다"
-core_image = "'지구는 모든 행성처럼 살아 있으며, 인류라는 작은 성장물에게는 막대한 질량 차이로 인한 시간의 어긋남 때문에 이를 알아차리기 어렵습니다. 그 어긋남이 여러분이 지구의 고동을 지각하지 못하게 합니다'(*외계인들이 나를 그들의 행성으로 데려갔다*에서 야훼)"
-position_in_framework = "우주론 군의 생물학적 갈래: 무한, 프랙탈 우주론, 매스 이펙트가 구조적으로 기술하는 것을 살아 있는 지구는 문자 그대로 살아 있는 것으로 읽습니다"
-relationship_to_mass_effect = "매스 이펙트는 우리가 지구의 생명을 지각할 수 없는 이유를 설명합니다. 지구와 인간 사이의 질량과 시간의 차이는 우리와 우리 몸의 원자 사이의 차이와 같습니다"
-relationship_to_fractal_cosmology = "프랙탈 우주론은 중첩된 자기 유사 구조를 제공합니다 — 우주의 각 규모에는 살아 있는 존재들이 있고, 그들의 구성 요소 또한 끝없이 살아 있는 존재들입니다"
-relationship_to_gaia_hypothesis = "러브록의 가이아 가설과 구조적으로 가깝고, 라엘의 진술은 그의 초기 작업과 동시대입니다. 그러나 살아 있는 지구는 문자 그대로의 유기체 지위(강한 가이아)를 주장하며, 이를 모든 행성과 모든 규모로 확장합니다"
-distinguished_from = "은유적 '살아 있는 지구' 수사(여기서의 주장은 문자 그대로임), 약한 가이아(문자 그대로의 유기체가 아니라 시스템 수준의 자기 조절), 범심론(생물학적이 아니라 의식이 근본적), 의인화된 대지 여신 종교(주장은 신앙적이 아니라 생물학적임)"
-status_in_source_material = "*Extra-Terrestrials Took Me to Their Planet*(1975)의 'Neither God nor Soul' 절에서 야훼가 직접 진술합니다"
-principal_text = "*Extra-Terrestrials Took Me to Their Planet*(1975), 'Neither God nor Soul'. *The Book Which Tells the Truth*(1974), 'Mankind: A Disease of the Universe'"
+rows = [
+    ["type", "기초 우주론 틀. 무한–프랙탈 우주론–매스 이펙트 군의 생물학적 갈래"],
+    ["basic_premise", "지구와 다른 모든 행성은 문자 그대로 살아 있는 존재이며, 더 넓은 우주는 모든 조직 규모에서 살아 있습니다"],
+    ["core_image", "'지구는 모든 행성처럼 살아 있으며, 인류라는 작은 성장물에게는 막대한 질량 차이로 인한 시간의 어긋남 때문에 이를 알아차리기 어렵습니다. 그 어긋남이 여러분이 지구의 고동을 지각하지 못하게 합니다'(*외계인들이 나를 그들의 행성으로 데려갔다*에서 야훼)"],
+    ["position_in_framework", "우주론 군의 생물학적 갈래: 무한, 프랙탈 우주론, 매스 이펙트가 구조적으로 기술하는 것을 살아 있는 지구는 문자 그대로 살아 있는 것으로 읽습니다"],
+    ["relationship_to_mass_effect", "매스 이펙트는 우리가 지구의 생명을 지각할 수 없는 이유를 설명합니다. 지구와 인간 사이의 질량과 시간의 차이는 우리와 우리 몸의 원자 사이의 차이와 같습니다"],
+    ["relationship_to_fractal_cosmology", "프랙탈 우주론은 중첩된 자기 유사 구조를 제공합니다 — 우주의 각 규모에는 살아 있는 존재들이 있고, 그들의 구성 요소 또한 끝없이 살아 있는 존재들입니다"],
+    ["relationship_to_gaia_hypothesis", "러브록의 가이아 가설과 구조적으로 가깝고, 라엘의 진술은 그의 초기 작업과 동시대입니다. 그러나 살아 있는 지구는 문자 그대로의 유기체 지위(강한 가이아)를 주장하며, 이를 모든 행성과 모든 규모로 확장합니다"],
+    ["distinguished_from", "은유적 '살아 있는 지구' 수사(여기서의 주장은 문자 그대로임), 약한 가이아(문자 그대로의 유기체가 아니라 시스템 수준의 자기 조절), 범심론(생물학적이 아니라 의식이 근본적), 의인화된 대지 여신 종교(주장은 신앙적이 아니라 생물학적임)"],
+    ["status_in_source_material", "*Extra-Terrestrials Took Me to Their Planet*(1975)의 'Neither God nor Soul' 절에서 야훼가 직접 진술합니다"],
+    ["principal_text", "*Extra-Terrestrials Took Me to Their Planet*(1975), 'Neither God nor Soul'. *The Book Which Tells the Truth*(1974), 'Mankind: A Disease of the Universe'"],
+]
 +++
 
 **Living Earth** is the Wheel of Heaven corpus's name for a claim the Raëlian
@@ -73,8 +75,8 @@ The reason is the [Mass Effect](../mass-effect/): "Time is, in fact, inversely
 proportional to the mass, or rather to the level of the form of life." A being as
 massive as the Earth lives far more slowly than we do — a single "palpitation"
 might span centuries — so its life is invisible to us for the same reason a red
-blood cell cannot register that it belongs to a person. {% claim(type="speculative", id="woh-claim-0025") %}We stand to the Earth as
-the cells of our body stand to us.{% end %} The absence of any perceptible heartbeat is
+blood cell cannot register that it belongs to a person. {% <claim type="speculative" id="woh-claim-0025"> %}We stand to the Earth as
+the cells of our body stand to us.{% </claim> %} The absence of any perceptible heartbeat is
 exactly what the framework predicts, not evidence against it.
 
 The Earth is one case of a general claim. "Everything in the universe is alive,"
@@ -185,7 +187,7 @@ The strong-Gaia version of the idea drew sharp criticism from neo-Darwinian
 biologists, who argued that natural selection acts on competing individuals and
 genes, not on a single planet that has no population to be selected among and no
 lineage of rival variants. Earth-system science kept the regulatory insight and
-dropped the organism. The corpus's {% wiki(slug="macrobiology") %}macrobiology{% end %}
+dropped the organism. The corpus's {% <wiki slug="macrobiology"> %}macrobiology{% </wiki> %}
 entry answers this objection directly, arguing that the canon supplies exactly what
 the critics find missing — a population of created worlds under a «natural
 selection, on the cosmic scale».

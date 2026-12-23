@@ -24,14 +24,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "諸文化にわたって宗教的、宇宙論的、形而上学的な意味を与えられてきた幾何学的な形、比率、均整の総体。聖なる建築における幾何学的比率の、文書で確認される文化横断的な使用と、それらの形が固有の意味を帯びるとみなす解釈の伝統の両方を含む"
-principal_geometric_forms = "黄金比(φ ≈ 1.618)、プラトン立体、ヴェシカ・パイシス、フラワー・オブ・ライフ、生命の樹/セフィロトの図、シュリー・ヤントラ、曼荼羅、円の正方形化、πと√2/√3の関係、調和比"
-historical_roots = "ピュタゴラス(紀元前570〜495年頃)、プラトン(紀元前428〜348年頃、『ティマイオス』)、ウィトルウィウス(紀元前80〜15年頃、『*De Architectura*』)、ヘルメス主義の伝統、エウクレイデス、中世スコラ学と大聖堂建築者の伝統、ルネサンスの復興(パチョーリ、レオナルド)"
-modern_revival = "神智学(ブラヴァツキー)、人智学(シュタイナー)、シュワレ・ド・リュビッチ(エジプトの象徴学)、ロバート・ローラー、キース・クリッチロウ、ジョン・ミッチェル、ドランヴァロ・メルキゼデク、レオノーラ・リート、ランドール・カールソン"
-corpus_position = "聖なる建築における幾何学的比率の、文書で確認される文化横断的な使用と、特定の形の宗教的・象徴的な使用を受け入れる。秘教的な神聖幾何学の伝統には記述的に取り組み、その最も強い形而上学的・因果的な主張は採らない。同盟によって伝えられた特定の幾何学的内容を、ヴォリロンとサンディの原典を通して読む"
-principal_corpus_engagement = "ラエルの無限のシンボル(ダビデの星+卍)。幕屋と契約の箱の比率の仕様。プラトン *Timaeus* 35b の数的・幾何学的内容についてのサンディの分析。教えられた伝統の一部として読まれる文化横断的な幾何学的・象徴的内容"
-distinguished_from = "純粋数学(宗教的な立場を伴わない幾何学的内容)。建築(構造的・美的な使用)。装飾的な幾何学芸術(宗教的枠組みを伴わない装飾)。最も強い「意識に作用する幾何学」の主張(記述的に取り組むが、採らない)"
-status_in_framework = "複数の水準で取り組まれる。文書で確認される文化横断的なパターンは実在のものとして扱われる。同盟による伝達という読解は、共通の認知や伝播と並ぶ、留保つきの一つの説明の枠組みとして提示され、確立した事実としては提示されない"
+rows = [
+    ["type", "諸文化にわたって宗教的、宇宙論的、形而上学的な意味を与えられてきた幾何学的な形、比率、均整の総体。聖なる建築における幾何学的比率の、文書で確認される文化横断的な使用と、それらの形が固有の意味を帯びるとみなす解釈の伝統の両方を含む"],
+    ["principal_geometric_forms", "黄金比(φ ≈ 1.618)、プラトン立体、ヴェシカ・パイシス、フラワー・オブ・ライフ、生命の樹/セフィロトの図、シュリー・ヤントラ、曼荼羅、円の正方形化、πと√2/√3の関係、調和比"],
+    ["historical_roots", "ピュタゴラス(紀元前570〜495年頃)、プラトン(紀元前428〜348年頃、『ティマイオス』)、ウィトルウィウス(紀元前80〜15年頃、『*De Architectura*』)、ヘルメス主義の伝統、エウクレイデス、中世スコラ学と大聖堂建築者の伝統、ルネサンスの復興(パチョーリ、レオナルド)"],
+    ["modern_revival", "神智学(ブラヴァツキー)、人智学(シュタイナー)、シュワレ・ド・リュビッチ(エジプトの象徴学)、ロバート・ローラー、キース・クリッチロウ、ジョン・ミッチェル、ドランヴァロ・メルキゼデク、レオノーラ・リート、ランドール・カールソン"],
+    ["corpus_position", "聖なる建築における幾何学的比率の、文書で確認される文化横断的な使用と、特定の形の宗教的・象徴的な使用を受け入れる。秘教的な神聖幾何学の伝統には記述的に取り組み、その最も強い形而上学的・因果的な主張は採らない。同盟によって伝えられた特定の幾何学的内容を、ヴォリロンとサンディの原典を通して読む"],
+    ["principal_corpus_engagement", "ラエルの無限のシンボル(ダビデの星+卍)。幕屋と契約の箱の比率の仕様。プラトン *Timaeus* 35b の数的・幾何学的内容についてのサンディの分析。教えられた伝統の一部として読まれる文化横断的な幾何学的・象徴的内容"],
+    ["distinguished_from", "純粋数学(宗教的な立場を伴わない幾何学的内容)。建築(構造的・美的な使用)。装飾的な幾何学芸術(宗教的枠組みを伴わない装飾)。最も強い「意識に作用する幾何学」の主張(記述的に取り組むが、採らない)"],
+    ["status_in_framework", "複数の水準で取り組まれる。文書で確認される文化横断的なパターンは実在のものとして扱われる。同盟による伝達という読解は、共通の認知や伝播と並ぶ、留保つきの一つの説明の枠組みとして提示され、確立した事実としては提示されない"],
+]
 +++
 
 **Sacred Geometry** is the body of geometric forms, ratios, and proportions to
@@ -50,9 +52,9 @@ each should be handled. That specific ratios recur in sacred buildings and
 diagrams is well supported by architectural history and mathematical analysis.
 That those forms possess intrinsic metaphysical power, or encode a hidden
 universal wisdom, is a far stronger claim with far weaker support. The
-[Wheel of Heaven](../wheel-of-heaven/) {% claim(type="inferred", id="woh-claim-0058") %}framework accepts the documented pattern,
+[Wheel of Heaven](../wheel-of-heaven/) {% <claim type="inferred" id="woh-claim-0058"> %}framework accepts the documented pattern,
 engages the esoteric tradition as an adjacent body of scholarship, and reserves
-judgement on the strongest metaphysical claims{% end %} — while adding one reading of its
+judgement on the strongest metaphysical claims{% </claim> %} — while adding one reading of its
 own, offered as a working hypothesis rather than as fact: that part of the shared
 geometric knowledge was taught to early cultures rather than discovered
 independently.

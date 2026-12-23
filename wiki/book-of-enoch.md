@@ -37,13 +37,15 @@ references = [
 ]
 
 [extra.infobox]
-type = "Composite Second Temple Jewish apocalyptic work (pseudepigraphon)"
-attributed_author = "Enoch, seventh antediluvian patriarch (Genesis 5:24)"
-composition = "3rd c. BCE – 1st c. CE, Second Temple Judaism"
-language = "Ge'ez (full text); Aramaic and Greek fragments"
-canon_status = "Canonical in Ethiopian Orthodoxy; otherwise pseudepigraphal"
-sections = "Book of the Watchers (1–36); Book of Parables (37–71); Astronomical Book (72–82); Book of Dreams (83–90); Epistle of Enoch (91–108)"
-framework_reading = "The Book of the Watchers as the fullest ancient memory of the exiled Lucifer-faction Elohim and their hybrid Nephilim offspring"
+rows = [
+    ["type", "Composite Second Temple Jewish apocalyptic work (pseudepigraphon)"],
+    ["attributed_author", "Enoch, seventh antediluvian patriarch (Genesis 5:24)"],
+    ["composition", "3rd c. BCE – 1st c. CE, Second Temple Judaism"],
+    ["language", "Ge'ez (full text); Aramaic and Greek fragments"],
+    ["canon_status", "Canonical in Ethiopian Orthodoxy; otherwise pseudepigraphal"],
+    ["sections", "Book of the Watchers (1–36); Book of Parables (37–71); Astronomical Book (72–82); Book of Dreams (83–90); Epistle of Enoch (91–108)"],
+    ["framework_reading", "The Book of the Watchers as the fullest ancient memory of the exiled Lucifer-faction Elohim and their hybrid Nephilim offspring"],
+]
 +++
 
 The **Book of Enoch** — cited by scholars as **1 Enoch** to distinguish it from
@@ -56,15 +58,15 @@ the third century BCE and the first century CE, and surviving complete only in
 **Ge'ez** (classical Ethiopic), the language in which it remained canonical
 scripture. For the Wheel of Heaven corpus its opening booklet, the **Book of the
 Watchers** (chapters 1–36), is the most detailed ancient account of the events
-that {% libref(book="genesis-woh", chapter=6, verse=1) %}Genesis 6:1–4{% end %}
-compresses into four verses: the descent of the {% wiki(slug="watchers") %}Watchers{% end %},
+that {% <libref book="genesis-woh" chapter={6} verse={1}> %}Genesis 6:1–4{% </libref> %}
+compresses into four verses: the descent of the {% <wiki slug="watchers"> %}Watchers{% </wiki> %},
 their unions with human women, their transmission of forbidden arts, and the
-giant {% wiki(slug="nephilim") %}Nephilim{% end %} whose violence precipitates
-the {% wiki(slug="great-flood") %}Flood{% end %}.
+giant {% <wiki slug="nephilim"> %}Nephilim{% </wiki> %} whose violence precipitates
+the {% <wiki slug="great-flood"> %}Flood{% </wiki> %}.
 
 This entry explains what 1 Enoch is and how the corpus reads it. The translated
-text itself lives separately, at {% libref(book="book-of-enoch") %}the project's
-Book of Enoch{% end %} — R. H. Charles's 1917 rendering of the Ethiopic, from
+text itself lives separately, at {% <libref book="book-of-enoch"> %}the project's
+Book of Enoch{% </libref> %} — R. H. Charles's 1917 rendering of the Ethiopic, from
 which the quotations below are drawn.
 
 ## Composition and survival
@@ -125,12 +127,12 @@ leader **Shemihazah**, fearing he alone will bear the guilt, binds the company
 by mutual oath on the summit of **Mount Hermon** — the text deriving the
 mountain's name from the oath (*ḥerem*) sworn there.
 
-{% library(book="book-of-enoch", chapter=6, verse=1) %}
+{% <library book="book-of-enoch" chapter={6} verse={1}> %}
 And it came to pass when the children of men had multiplied that in those days
 were born unto them beautiful and comely daughters. And the angels, the children
 of the heaven, saw and lusted after them, and said to one another: 'Come, let us
 choose us wives from among the children of men and beget us children.'
-{% end %}
+{% </library> %}
 
 Two things then follow, and the text litigates them separately. First, the
 Watchers **teach**: under **Asael** (the Ethiopic Azâzêl) they transmit a
@@ -147,7 +149,7 @@ earth laid accusation against the lawless ones."
 
 The four archangels Michael, Uriel, Raphael, and Gabriel carry the earth's cry
 upward, and the response is a sequence of commissions: Uriel is sent to warn
-{% wiki(slug="noah") %}Noah{% end %} of the coming deluge; Raphael binds Azazel
+{% <wiki slug="noah"> %}Noah{% </wiki> %} of the coming deluge; Raphael binds Azazel
 in a desert pit; Gabriel sets the giants against one another; and Michael binds
 Shemihazah's company "for seventy generations" until the final judgment. The
 Book of the Watchers thereby supplies what Genesis leaves unstated — a causal
@@ -160,7 +162,7 @@ whose transgression is improper revelation. The doubled indictment — the
 Watchers condemned both for what they fathered and for what they taught — gives
 the tradition its shape; the fuller analysis of the strands, the named chiefs,
 and the Mesopotamian background of the material belongs to the dedicated
-{% wiki(slug="watchers") %}Watchers{% end %} entry.
+{% <wiki slug="watchers"> %}Watchers{% </wiki> %} entry.
 
 ## Reception
 
@@ -188,17 +190,17 @@ themselves datable editorial events rather than fixed facts.
 
 On the corpus's reading, stated in the direct voice the project assigns to
 framework-internal claims: the Book of the Watchers is the Second Temple Jewish
-memory of the **exiled creator faction** of the {% wiki(slug="antediluvian") %}antediluvian{% end %}
-period. The Watchers are the {% wiki(slug="lucifer") %}Lucifer{% end %} faction
-of the {% wiki(slug="elohim") %}Elohim{% end %} — the dissident scientists
-permanently exiled on Earth after the {% wiki(slug="eden") %}Eden{% end %}
-settlement, who continued to teach the Eden lineage across the age. {% claim(type="framework", id="woh-claim-0012") %}The Nephilim
-are their hybrid offspring with women of that lineage.{% end %} The forbidden arts are
+memory of the **exiled creator faction** of the {% <wiki slug="antediluvian"> %}antediluvian{% </wiki> %}
+period. The Watchers are the {% <wiki slug="lucifer"> %}Lucifer{% </wiki> %} faction
+of the {% <wiki slug="elohim"> %}Elohim{% </wiki> %} — the dissident scientists
+permanently exiled on Earth after the {% <wiki slug="eden"> %}Eden{% </wiki> %}
+settlement, who continued to teach the Eden lineage across the age. {% <claim type="framework" id="woh-claim-0012"> %}The Nephilim
+are their hybrid offspring with women of that lineage.{% </claim> %} The forbidden arts are
 **technology transfer** — the sciences the home world had prohibited, taught in
 defiance of the containment policy — and the text's own legal theory, that the
 teachers bear responsibility for the uses of the teaching, preserves the
 prosecuting authority's case against the faction. The Flood is the home-world
-{% wiki(slug="theomachy") %}Council{% end %}'s response: the {% wiki(slug="great-flood") %}reset{% end %}
+{% <wiki slug="theomachy"> %}Council{% </wiki> %}'s response: the {% <wiki slug="great-flood"> %}reset{% </wiki> %}
 that ended the antediluvian world.
 
 The two scholarly strands map onto two remembered activities of one historical
@@ -207,9 +209,9 @@ that group would carry both charges, imperfectly harmonized. The perspective of
 the text is the winning side's: the teaching is a crime and the teachers are
 criminals, where the corpus reads the same knowledge as the reason the Eden
 lineage's trajectory was what it was. This is why the corpus values the book so
-highly and reads it against its own grain — the same {% wiki(slug="doubled-signature") %}doubled
-preservation{% end %} by which one episode survives in two national records with
-opposite valences, the {% wiki(slug="serpent") %}Eden disclosure{% end %} and the
+highly and reads it against its own grain — the same {% <wiki slug="doubled-signature"> %}doubled
+preservation{% </wiki> %} by which one episode survives in two national records with
+opposite valences, the {% <wiki slug="serpent"> %}Eden disclosure{% </wiki> %} and the
 antediluvian teaching belonging, on this account, to one continuous story.
 
 The claim is **framework**, not established history. Mainstream scholarship reads
@@ -231,8 +233,8 @@ the **Grigori**, imprisoned and grieving in the fifth heaven. **3 Enoch** (the
 *Sefer Hekhalot*, or Hebrew Book of Enoch) is later still, a work of Jewish
 mysticism in which the patriarch is taken up and transfigured into the great
 angel **Metatron**, "the lesser YHWH." It belongs not to the apocalyptic
-tradition of 1 Enoch but to the {% wiki(slug="hekhalot-literature") %}Hekhalot
-literature{% end %}, the pre-Kabbalistic corpus of heavenly-ascent texts, and is
+tradition of 1 Enoch but to the {% <wiki slug="hekhalot-literature"> %}Hekhalot
+literature{% </wiki> %}, the pre-Kabbalistic corpus of heavenly-ascent texts, and is
 treated there. The three books share a patriarch and little else; when the
 corpus speaks of "the Book of Enoch" without qualification, it means 1 Enoch,
 and above all its Book of the Watchers.

@@ -30,15 +30,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Altes nordarabisches Karawanenhandels-Volk; Erbauer Petras; Überträger der aramäisch-zu-arabischen Schrift"
-homeland = "Südliche Levante und Nordwesten Arabiens; Hauptstadt in Petra (Raqmū); sekundäre Zentren in Hegra (Madāʾin Ṣāliḥ), Bosra und andernorts"
-flourished = "ca. 4. Jh. v. u. Z. – 106 n. u. Z. (unabhängiges Königreich); Höhepunkt unter Aretas IV. (9 v. u. Z. – 40 n. u. Z.); 106 n. u. Z. von Rom als Provincia Arabia annektiert"
-spoken_language = "Eine frühe Form des Arabischen (ihre „Muttersprache“)"
-written_language = "Kursives Aramäisch (die nabatäische Schrift) und, später, Griechisch"
-script_legacy = "Die nabatäisch-aramäische Schrift ist der direkte Vorläufer des modernen arabischen Alphabets — Mainstream, unstrittig"
-linguistic_argument = "Durie (nach al-Jallad): Das koranische Arabisch stammt vom nabatäischen Arabisch ab — der Artikel al-, der rasm und die Schrift weisen allesamt auf das ehemalige nabatäische Reich"
-framework_reading = "Das menschliche Medium der Petra-Hypothese und der Restauration der Hanafiyya; ein arabisches Volk, das auf Aramäisch schrieb und damit die sprachlichen Wurzeln des Islam in das aramäisch-abrahamitische Milieu stellt"
-distinguished_from = "Die Beduinen des Hedschas (deren Dialekt die mittelalterlichen Philologen fälschlich als Quelle des Korans suchten); generische „Araber“; die späteren Völker arabischer Schrift"
+rows = [
+    ["type", "Altes nordarabisches Karawanenhandels-Volk; Erbauer Petras; Überträger der aramäisch-zu-arabischen Schrift"],
+    ["homeland", "Südliche Levante und Nordwesten Arabiens; Hauptstadt in Petra (Raqmū); sekundäre Zentren in Hegra (Madāʾin Ṣāliḥ), Bosra und andernorts"],
+    ["flourished", "ca. 4. Jh. v. u. Z. – 106 n. u. Z. (unabhängiges Königreich); Höhepunkt unter Aretas IV. (9 v. u. Z. – 40 n. u. Z.); 106 n. u. Z. von Rom als Provincia Arabia annektiert"],
+    ["spoken_language", "Eine frühe Form des Arabischen (ihre „Muttersprache“)"],
+    ["written_language", "Kursives Aramäisch (die nabatäische Schrift) und, später, Griechisch"],
+    ["script_legacy", "Die nabatäisch-aramäische Schrift ist der direkte Vorläufer des modernen arabischen Alphabets — Mainstream, unstrittig"],
+    ["linguistic_argument", "Durie (nach al-Jallad): Das koranische Arabisch stammt vom nabatäischen Arabisch ab — der Artikel al-, der rasm und die Schrift weisen allesamt auf das ehemalige nabatäische Reich"],
+    ["framework_reading", "Das menschliche Medium der Petra-Hypothese und der Restauration der Hanafiyya; ein arabisches Volk, das auf Aramäisch schrieb und damit die sprachlichen Wurzeln des Islam in das aramäisch-abrahamitische Milieu stellt"],
+    ["distinguished_from", "Die Beduinen des Hedschas (deren Dialekt die mittelalterlichen Philologen fälschlich als Quelle des Korans suchten); generische „Araber“; die späteren Völker arabischer Schrift"],
+]
 +++
 
 **Die Nabatäer** (nabatäisch-aramäisch <span class="arabic">נבטו</span> *Nabaṭu*; griechisch <span class="arabic">Ναβαταῖοι</span> *Nabataîoi*; arabisch <span class="arabic">ٱلْأَنْبَاط</span> *al-Anbāṭ*) waren ein altes nordarabisches Volk, das ein wohlhabendes Karawanenhandels-Königreich über die südliche Levante und den Nordwesten Arabiens errichtete, mit seiner in den Fels gehauenen Hauptstadt in [Petra](../petra/). Im Wheel-of-Heaven-Rahmen werden sie in erster Linie als das **menschliche und sprachliche Medium** behandelt, durch das die Petra-Hypothese und die [Hanafiyya](../hanafiyya/)-Restauration verlaufen: ein arabischsprachiges Volk, dessen *Schrift*sprache Aramäisch war und dessen kursive aramäische Schrift zum Alphabet wurde, in dem schließlich der Koran geschrieben wurde. Diese letzte Tatsache — die nabatäische Schrift als Vorläufer der arabischen Schrift — ist Mainstream und unstrittig. Die Schlussfolgerungen, die manche daraus über die Ursprünge des Islam ziehen, sind es nicht, und der Eintrag hält die beiden auseinander.
@@ -71,7 +73,7 @@ Das Argument behandelt zwei langjährige Probleme bei der Suche nach dem ursprü
 
 Duries Lösung auf Grundlage von al-Jallads Daten lautet, dass sich beide Probleme auflösen, wenn das koranische Arabisch vom **nabatäischen Arabisch** abstammt statt von einem hedschasischen Beduinendialekt. Die Nabatäer sprachen Arabisch, schrieben aber auf Aramäisch, sodass ihr *Arabisch* unter eigenem Namen nur wenige Inschriften hinterließ — doch dort, wo der Artikel *al-* im vorislamischen Befund auftaucht, ist ein erheblicher Teil dieser Inschriften in nabatäischer Schrift, und das nabatäische *rasm* (Konsonantengerüst) stimmt häufig und überzeugend mit dem Koran überein. In al-Jallads Formulierung „wirft die aramäische Schrift der Nabatäer einen deutlichen arabischen Schatten“.
 
-Durie selbst weist auf eine echte Spannung hin, die der Korpus nicht übertünchen sollte: Koran 14,4 besagt, dass jeder Gesandte „in der Sprache seines Volkes“ gesandt wurde, und wenn die Sprache des Korans nabatäischen Charakter hat, ist es nach Duries eigenem Eingeständnis „schwer zu sehen, wie dies Mekka“ im Hedschas gewesen sein könnte, dessen Dialekt sich unterschied. Duries ersten Lösungsvorschlag — dass das weitreichende nabatäische Handelsnetz ein Lingua-franca-Arabisch nach Süden verbreitete — zieht er letztlich in Zweifel. Genau diese ungelöste Spannung löst Gibson, indem er die heilige Stadt des Korans nach Norden nach [Petra](../petra/) verlegt — wodurch das sprachwissenschaftliche Argument und das archäologische (Qibla-)Argument einander stützen. {% claim(type="speculative", id="woh-claim-0024") %}Der Korpus merkt an, dass es sich hierbei um eine *Konvergenz zweier umstrittener Argumente* handelt, die die Hypothese stärkt, ohne sie zu entscheiden.{% end %}
+Durie selbst weist auf eine echte Spannung hin, die der Korpus nicht übertünchen sollte: Koran 14,4 besagt, dass jeder Gesandte „in der Sprache seines Volkes“ gesandt wurde, und wenn die Sprache des Korans nabatäischen Charakter hat, ist es nach Duries eigenem Eingeständnis „schwer zu sehen, wie dies Mekka“ im Hedschas gewesen sein könnte, dessen Dialekt sich unterschied. Duries ersten Lösungsvorschlag — dass das weitreichende nabatäische Handelsnetz ein Lingua-franca-Arabisch nach Süden verbreitete — zieht er letztlich in Zweifel. Genau diese ungelöste Spannung löst Gibson, indem er die heilige Stadt des Korans nach Norden nach [Petra](../petra/) verlegt — wodurch das sprachwissenschaftliche Argument und das archäologische (Qibla-)Argument einander stützen. {% <claim type="speculative" id="woh-claim-0024"> %}Der Korpus merkt an, dass es sich hierbei um eine *Konvergenz zweier umstrittener Argumente* handelt, die die Hypothese stärkt, ohne sie zu entscheiden.{% </claim> %}
 
 ### Luxenberg und die syro-aramäische Lesart
 

@@ -25,14 +25,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "應用於生命系統的工程學科"
-parent_field = "生命工程"
-sister_fields = "遺傳工程；合成基因組學；異種生物學"
-distinguishing_feature = "將工程學科的實踐（標準化、模組化、抽象化、設計—建造—測試循環）應用於生物系統"
-foundational_milestones = "壓抑振盪子（埃洛維茨與萊布勒，2000）；基因撥動開關（加德納、坎托與柯林斯，2000）；首次合成病毒基因組（溫默，2002）；BioBricks 標準與標準生物元件登錄庫（奈特，2003）；iGEM（2004）；半合成青蒿素（基斯林等人，2005 年起）；JCVI-syn1.0（2010）"
-key_techniques = "基因迴路設計；代謝途徑工程；蛋白質工程（理性設計與定向演化）；無細胞反應系統；以 CRISPR 為基礎的迴路建構"
-current_status = "活躍的科學學科；已在製藥、食品、材料與工業化學品方面商業化應用；數十億美元規模的產業部門"
-framework_significance = "其工程學科的詞彙與方法最直接符合雷爾派源典對耶洛因工作之實際運作描述的學科"
+rows = [
+    ["type", "應用於生命系統的工程學科"],
+    ["parent_field", "生命工程"],
+    ["sister_fields", "遺傳工程；合成基因組學；異種生物學"],
+    ["distinguishing_feature", "將工程學科的實踐（標準化、模組化、抽象化、設計—建造—測試循環）應用於生物系統"],
+    ["foundational_milestones", "壓抑振盪子（埃洛維茨與萊布勒，2000）；基因撥動開關（加德納、坎托與柯林斯，2000）；首次合成病毒基因組（溫默，2002）；BioBricks 標準與標準生物元件登錄庫（奈特，2003）；iGEM（2004）；半合成青蒿素（基斯林等人，2005 年起）；JCVI-syn1.0（2010）"],
+    ["key_techniques", "基因迴路設計；代謝途徑工程；蛋白質工程（理性設計與定向演化）；無細胞反應系統；以 CRISPR 為基礎的迴路建構"],
+    ["current_status", "活躍的科學學科；已在製藥、食品、材料與工業化學品方面商業化應用；數十億美元規模的產業部門"],
+    ["framework_significance", "其工程學科的詞彙與方法最直接符合雷爾派源典對耶洛因工作之實際運作描述的學科"],
+]
 +++
 
 **Synthetic biology** is the engineering-discipline branch of contemporary [life engineering](../life-engineering/). It applies engineering methods — standardisation, modularity, abstraction, characterisation, and design–build–test cycles — to the construction of biological systems with predetermined properties. The field is distinguished from older [genetic engineering](../genetic-engineering/), which it overlaps and extends, by its programmatic commitment to genuine engineering-discipline practice rather than the case-by-case empirical approach that characterised most pre-2000 biological-modification work; and from [synthetic genomics](../synthetic-genomics/), which it overlaps and includes, by its concern with sub-systems and components in addition to complete genomes.
@@ -285,7 +287,7 @@ The corpus's reading of synthetic biology sits within a broader landscape of how
 
 The mainstream scientific reading of synthetic biology treats the field as a contemporary engineering discipline with substantial scientific and commercial potential but without metaphysical or theological implications. The field is interpreted within the standard scientific worldview: living systems are products of evolution, the engineering of living systems is a contemporary human capability with practical implications, and the broader questions of meaning are not within the field's scope. This is the reading adopted by essentially all of the scientific literature on the field and is the framework against which any alternative reading must be measured.
 
-The corpus's reading does not contest the mainstream scientific reading's accuracy at the level of empirical facts; the field is what the mainstream literature describes it as. What the corpus's reading contests is the interpretive frame within which those facts are placed. {% claim(type="inferred", id="woh-claim-0065") %}The corpus reads the contemporary emergence of synthetic biology as the present-day local instance of a capability the source material attributes to a non-terrestrial civilisation in deep antiquity{% end %}; the mainstream scientific reading treats the contemporary emergence as the autonomous achievement of contemporary human science. The two readings are not necessarily contradictory at the level of empirical fact but are substantially different at the level of interpretive significance.
+The corpus's reading does not contest the mainstream scientific reading's accuracy at the level of empirical facts; the field is what the mainstream literature describes it as. What the corpus's reading contests is the interpretive frame within which those facts are placed. {% <claim type="inferred" id="woh-claim-0065"> %}The corpus reads the contemporary emergence of synthetic biology as the present-day local instance of a capability the source material attributes to a non-terrestrial civilisation in deep antiquity{% </claim> %}; the mainstream scientific reading treats the contemporary emergence as the autonomous achievement of contemporary human science. The two readings are not necessarily contradictory at the level of empirical fact but are substantially different at the level of interpretive significance.
 
 ### The transhumanist and futurist readings
 

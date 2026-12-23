@@ -25,14 +25,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "《揭示真相之書》（1974）的基礎章節；本框架對以神秘化形式保存在各宗教傳統中、經重新發現之歷史實相的稱呼"
-principal_source_anchor = "*Le Livre qui dit la vérité*（《揭示真相之書》，1974），〈真相〉章——沃里隆的基礎來源文本"
-framework_definition = "潛在的歷史實相——耶洛因、他們在各歲差時代於地球上的工作，以及各宗教傳統所記錄的接觸時刻——雖被保存卻已神秘化，可透過對來源文本的詞源學與理性解讀而重新發現"
-methodological_framework = "沃里隆以詞源學為「真相之科學」（還原宗教詞彙的原始意義）；Jean Sendy 解讀希伯來聖經的四個條件（了解聖經；了解太空飛行的可能與極限；掌握當前的生物學／史前史／歷史／演化；拒絕「以不可解釋者來解釋」）"
-distinguished_from = "哲學上的真理理論（符應論、融貫論、實用主義、緊縮論），它們分析真理是什麼；此處的「真相」指特定的歷史內容，而非認識論範疇。亦有別於通俗的「真相運動」框架，以及新的啟示——本框架將自身定位為恢復。"
-self_positioning = "是恢復而非新的啟示——重新組合各傳統所保存的內容，而非領受新的內容"
-status_in_framework = "基礎性；雷爾派的來源文本核心，以及語料對其所重新發現之內容的記述"
-principal_corpus_treatment = "*Le Livre qui dit la vérité*（沃里隆，1974）；Jean Sendy 的 *Ces dieux qui firent le ciel et la terre*（1969）與 *L'ère du Verseau*（1970），作為方法依據"
+rows = [
+    ["type", "《揭示真相之書》（1974）的基礎章節；本框架對以神秘化形式保存在各宗教傳統中、經重新發現之歷史實相的稱呼"],
+    ["principal_source_anchor", "*Le Livre qui dit la vérité*（《揭示真相之書》，1974），〈真相〉章——沃里隆的基礎來源文本"],
+    ["framework_definition", "潛在的歷史實相——耶洛因、他們在各歲差時代於地球上的工作，以及各宗教傳統所記錄的接觸時刻——雖被保存卻已神秘化，可透過對來源文本的詞源學與理性解讀而重新發現"],
+    ["methodological_framework", "沃里隆以詞源學為「真相之科學」（還原宗教詞彙的原始意義）；Jean Sendy 解讀希伯來聖經的四個條件（了解聖經；了解太空飛行的可能與極限；掌握當前的生物學／史前史／歷史／演化；拒絕「以不可解釋者來解釋」）"],
+    ["distinguished_from", "哲學上的真理理論（符應論、融貫論、實用主義、緊縮論），它們分析真理是什麼；此處的「真相」指特定的歷史內容，而非認識論範疇。亦有別於通俗的「真相運動」框架，以及新的啟示——本框架將自身定位為恢復。"],
+    ["self_positioning", "是恢復而非新的啟示——重新組合各傳統所保存的內容，而非領受新的內容"],
+    ["status_in_framework", "基礎性；雷爾派的來源文本核心，以及語料對其所重新發現之內容的記述"],
+    ["principal_corpus_treatment", "*Le Livre qui dit la vérité*（沃里隆，1974）；Jean Sendy 的 *Ces dieux qui firent le ciel et la terre*（1969）與 *L'ère du Verseau*（1970），作為方法依據"],
+]
 +++
 
 **The Truth** (French *la Vérité*; Hebrew אֱמֶת, *emet*) is the opening chapter
@@ -72,9 +74,9 @@ without turning it back into myth.
 Its through-line is that the Bible is a human record of contact, garbled by the
 limits of the people who preserved it. The plural noun *Elohim*, conventionally
 rendered "God," is read as a genuine plural — a group, "those who came from the
-sky" — rather than a single deity. {% claim(type="framework", id="woh-claim-0039") %}The Genesis creation days become a compressed
+sky" — rather than a single deity. {% <claim type="framework" id="woh-claim-0039"> %}The Genesis creation days become a compressed
 account of deliberate biological work: a team synthesising plants, animals, and
-finally humanity "in their own image," in laboratories, on a young Earth.{% end %} Adam
+finally humanity "in their own image," in laboratories, on a young Earth.{% </claim> %} Adam
 and Eve are the first successful human results. The tree of knowledge is the
 scientific understanding the creators debated sharing; the Serpent is the faction
 that shared it. The expulsion from the garden is the creators withdrawing the new

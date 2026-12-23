@@ -15,7 +15,7 @@ cta_label = "Ouvrir la chronologie"
 
 ## Une hypothèse, lue de près
 
-Wheel of Heaven est une lecture unique et soutenue des traditions de création du monde ancien, tenue ensemble par une hypothèse de travail unique : {% claim(type="framework", id="woh-claim-0001") %}que les êtres que la Bible hébraïque appelle [*Elohim*](/fr/wiki/elohim/) — un nom de forme plurielle que la traduction a longtemps aplati au singulier « Dieu » — étaient une petite civilisation humaine technologiquement avancée venue d'ailleurs, qui est venue sur Terre, l'a préparée, y a conçu la vie, et a laissé un témoignage de ce travail dans les textes religieux.{% end %}
+Wheel of Heaven est une lecture unique et soutenue des traditions de création du monde ancien, tenue ensemble par une hypothèse de travail unique : {% <claim type="framework" id="woh-claim-0001"> %}que les êtres que la Bible hébraïque appelle [*Elohim*](/fr/wiki/elohim/) — un nom de forme plurielle que la traduction a longtemps aplati au singulier « Dieu » — étaient une petite civilisation humaine technologiquement avancée venue d'ailleurs, qui est venue sur Terre, l'a préparée, y a conçu la vie, et a laissé un témoignage de ce travail dans les textes religieux.{% </claim> %}
 
 Cette phrase constitue la totalité de ce que le projet demande au lecteur d'envisager. Tout le reste — les douze âges, la mythologie comparée, le détail philologique, la chronologie [précessionnelle](/fr/wiki/precession/) — est l'élaboration de cette unique hypothèse face aux preuves subsistantes. La méthode est la discipline qui garde cette élaboration honnête : comment la lecture est cadrée, à partir de quoi elle lit, et comment elle marque la différence entre ce qu'une source dit et ce que le projet infère.
 
@@ -51,10 +51,10 @@ Les prémisses du cadre, les affirmations étiquetées *cadre*, appartiennent au
 
 L'instrument le plus concret de la méthode est l'étiquette posée sur l'affirmation elle-même. Les affirmations importantes sont soulignées dans le texte, avec un petit point qui ouvre une note, et chacune relève de l'une de quatre catégories :
 
-- {{ claim_badge(type="direct") }} — l'affirmation est explicite dans une source primaire et non controversée en termes courants : un fait textuel, un fait astronomique, une description simple de la méthode même du projet.
-- {{ claim_badge(type="framework") }} — l'affirmation est une prémisse fondatrice de la lecture Wheel of Heaven, explicite dans le canon raëlien mais non endossée par l'érudition dominante. L'hypothèse des Elohim elle-même se situe ici.
-- {{ claim_badge(type="inferred") }} — l'affirmation est une lecture raisonnable d'une source, non littéralement énoncée mais compatible avec elle.
-- {{ claim_badge(type="speculative") }} — l'affirmation est une synthèse interprétative qui va au-delà de ce qu'énonce une source unique.
+- {{ <claim_badge type="direct" /> }} — l'affirmation est explicite dans une source primaire et non controversée en termes courants : un fait textuel, un fait astronomique, une description simple de la méthode même du projet.
+- {{ <claim_badge type="framework" /> }} — l'affirmation est une prémisse fondatrice de la lecture Wheel of Heaven, explicite dans le canon raëlien mais non endossée par l'érudition dominante. L'hypothèse des Elohim elle-même se situe ici.
+- {{ <claim_badge type="inferred" /> }} — l'affirmation est une lecture raisonnable d'une source, non littéralement énoncée mais compatible avec elle.
+- {{ <claim_badge type="speculative" /> }} — l'affirmation est une synthèse interprétative qui va au-delà de ce qu'énonce une source unique.
 
 Une étiquette porte sur une affirmation, non sur la page. Les longues pages contiennent des affirmations de plusieurs types ; chacune est donc signalée là où elle apparaît, et la prose l'attribue, selon le cas, à la source, à l'érudition ou à la lecture de Wheel of Heaven. Toutes les phrases ne sont pas étiquetées, seulement celles qui portent l'argumentation.
 

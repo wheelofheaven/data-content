@@ -28,18 +28,20 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "황도를 따라 놓인 별자리의 띠. 세차 세계 시대의 바탕이 되는 관측 틀"
-definition = "황도 양쪽으로 약 8°씩 뻗어 있는 하늘의 띠로, 태양, 달, 행성들이 겉보기 천체 운동 속에서 지나가는 작은 형상들(동물, 인간, 무생물)의 이름을 딴 열두 별자리 구역으로 나뉨"
-the_twelve_signs = "양자리(숫양), 황소자리(황소), 쌍둥이자리(쌍둥이), 게자리(게), 사자자리(사자), 처녀자리(처녀), 천칭자리(저울), 전갈자리(전갈), 사수자리(궁수), 염소자리(바다염소), 물병자리(물 긷는 자), 물고기자리(물고기들)"
-six_paired_oppositions = "양자리↔천칭자리, 황소자리↔전갈자리, 쌍둥이자리↔사수자리, 게자리↔염소자리, 사자자리↔물병자리, 처녀자리↔물고기자리 — 이중 서명 원리를 낳는 여섯 축"
-ecliptic_basis = "황도 — 지구가 태양 주위를 공전하는 운동으로 생기는, 별을 배경으로 한 태양의 겉보기 연주 경로로, 천구 적도에 대해 약 23.44° 기울어져 있음"
-constellational_basis = "열두 별자리는 황도를 따라 서로 다른 각도 범위를 차지합니다(현대 IAU 경계, 고전 점성술 용법에서는 궁마다 30°로 이상화). 별자리의 크기는 같지 않으며, 처녀자리가 가장 크고 게자리가 가장 작습니다"
-mechanism_of_precessional_relevance = "춘분점은 약 2,160년마다 한 별자리씩 황도대를 거슬러(서쪽으로) 세차 이동하여 세차 시대의 순서를 만듦(염소자리 → 사수자리 → 전갈자리 → ... → 물고기자리 → 물병자리 → 다시 염소자리)"
-framework_reading = "엘로힘의 공학 도구로서의 황도대 — 지구에서의 프로젝트를 위해 고안된 장기 달력이며, 그 이름과 대립 쌍 구조는 신비적 관례가 아니라 기능적 특징입니다"
-zodiacal_names_origin = "코퍼스의 해석에서, 황도의 열두 구간을 가리키는 엘로힘 자신의 약칭. 대홍수 이후의 문화 전수를 통해 인간 문명에 전해졌고, 열두 겹 구조는 보존된 채 변형되었습니다"
-distinguished_from = "주류 점성술의 회귀 황도대(실제 별자리가 아니라 계절적 위치에 묶인 궁으로, 세차와 분리됨), 각자의 틀 안에서 유사한 내용을 담는 문화 간 황도대 대응물(중국의 12지, 인도의 낙샤트라 체계, 메소아메리카 역법 전통), 더 넓은 천문학적 별자리 집합(IAU 88개 별자리, 황도 12궁은 그 부분집합)"
-status_in_framework = "기초. 황도대는 세계의 시대 연대기의 관측적·상징적 보완물이며, 둘이 함께 코퍼스의 우주적·연대적 구조를 이룹니다"
-principal_corpus_treatment = "*timeline.epub*, 특히 천칭자리 장의 'The Zodiacal Framework as Engineering Tool'. 모세의 황도 상징 사용(*religion zodiacale*)에 관한 장 상디, *L'ère du Verseau*(1970)"
+rows = [
+    ["type", "황도를 따라 놓인 별자리의 띠. 세차 세계 시대의 바탕이 되는 관측 틀"],
+    ["definition", "황도 양쪽으로 약 8°씩 뻗어 있는 하늘의 띠로, 태양, 달, 행성들이 겉보기 천체 운동 속에서 지나가는 작은 형상들(동물, 인간, 무생물)의 이름을 딴 열두 별자리 구역으로 나뉨"],
+    ["the_twelve_signs", "양자리(숫양), 황소자리(황소), 쌍둥이자리(쌍둥이), 게자리(게), 사자자리(사자), 처녀자리(처녀), 천칭자리(저울), 전갈자리(전갈), 사수자리(궁수), 염소자리(바다염소), 물병자리(물 긷는 자), 물고기자리(물고기들)"],
+    ["six_paired_oppositions", "양자리↔천칭자리, 황소자리↔전갈자리, 쌍둥이자리↔사수자리, 게자리↔염소자리, 사자자리↔물병자리, 처녀자리↔물고기자리 — 이중 서명 원리를 낳는 여섯 축"],
+    ["ecliptic_basis", "황도 — 지구가 태양 주위를 공전하는 운동으로 생기는, 별을 배경으로 한 태양의 겉보기 연주 경로로, 천구 적도에 대해 약 23.44° 기울어져 있음"],
+    ["constellational_basis", "열두 별자리는 황도를 따라 서로 다른 각도 범위를 차지합니다(현대 IAU 경계, 고전 점성술 용법에서는 궁마다 30°로 이상화). 별자리의 크기는 같지 않으며, 처녀자리가 가장 크고 게자리가 가장 작습니다"],
+    ["mechanism_of_precessional_relevance", "춘분점은 약 2,160년마다 한 별자리씩 황도대를 거슬러(서쪽으로) 세차 이동하여 세차 시대의 순서를 만듦(염소자리 → 사수자리 → 전갈자리 → ... → 물고기자리 → 물병자리 → 다시 염소자리)"],
+    ["framework_reading", "엘로힘의 공학 도구로서의 황도대 — 지구에서의 프로젝트를 위해 고안된 장기 달력이며, 그 이름과 대립 쌍 구조는 신비적 관례가 아니라 기능적 특징입니다"],
+    ["zodiacal_names_origin", "코퍼스의 해석에서, 황도의 열두 구간을 가리키는 엘로힘 자신의 약칭. 대홍수 이후의 문화 전수를 통해 인간 문명에 전해졌고, 열두 겹 구조는 보존된 채 변형되었습니다"],
+    ["distinguished_from", "주류 점성술의 회귀 황도대(실제 별자리가 아니라 계절적 위치에 묶인 궁으로, 세차와 분리됨), 각자의 틀 안에서 유사한 내용을 담는 문화 간 황도대 대응물(중국의 12지, 인도의 낙샤트라 체계, 메소아메리카 역법 전통), 더 넓은 천문학적 별자리 집합(IAU 88개 별자리, 황도 12궁은 그 부분집합)"],
+    ["status_in_framework", "기초. 황도대는 세계의 시대 연대기의 관측적·상징적 보완물이며, 둘이 함께 코퍼스의 우주적·연대적 구조를 이룹니다"],
+    ["principal_corpus_treatment", "*timeline.epub*, 특히 천칭자리 장의 'The Zodiacal Framework as Engineering Tool'. 모세의 황도 상징 사용(*religion zodiacale*)에 관한 장 상디, *L'ère du Verseau*(1970)"],
+]
 +++
 
 The **Zodiac** (Greek: ζῳδιακὸς κύκλος, *zōidiakos kyklos*, "circle of small
@@ -57,10 +59,10 @@ astronomy through Greek systematisation into modern astronomy and astrology
 alike.
 
 The zodiac matters to the Wheel of Heaven framework as the constellational
-backbone of its chronology. {% claim(type="framework", id="woh-claim-0003") %}The twelve signs name the twelve **precessional
+backbone of its chronology. {% <claim type="framework" id="woh-claim-0003"> %}The twelve signs name the twelve **precessional
 ages** — the roughly 2,160-year intervals through which the
 [precession of the equinoxes](../precession/) carries the spring equinox point
-backward around the [Great Year](../great-year/) of about 25,920 years.{% end %} On the
+backward around the [Great Year](../great-year/) of about 25,920 years.{% </claim> %} On the
 framework's reading the zodiac is not a mystical inheritance but an engineering
 instrument: the long-duration calendar the [Elohim](../elohim/) used to organise
 their project on Earth, its names and structure inherited — and mythologised —
@@ -181,18 +183,18 @@ The reading has a scholarly lineage. Its cross-cultural half rests on *Hamlet's
 Mill* (Giorgio de Santillana and Hertha von Dechend, 1969), the study of
 precession encoded in world mythology that the corpus adopts as interpretive
 infrastructure — honestly, as an inferred reading rather than settled
-fact.{{ cite(id="hamlets-mill", text="[1]", title="de Santillana & von Dechend, *Hamlet's Mill* (1969) — precessional content encoded in cross-cultural myth") }}
+fact.{{ <cite id="hamlets-mill" text="[1]" title="de Santillana & von Dechend, *Hamlet's Mill* (1969) — precessional content encoded in cross-cultural myth" /> }}
 Its biblical half draws on **Jean Sendy**, whose *L'ère du Verseau* (1970) reads
 Moses as working through a *religion zodiacale*: aware that the equinox had moved
 from Taurus into Aries, he cast the Golden Calf as a "calf, son of the Bull" —
 the old bull-cult surviving illegitimately into the age of the
-ram.{{ cite(id="the-coming-of-the-gods", text="[2]", title="Sendy, *L'Ère du Verseau* (1970) — Moses and the religion zodiacale; the precessional reading of biblical symbolism") }}
+ram.{{ <cite id="the-coming-of-the-gods" text="[2]" title="Sendy, *L'Ère du Verseau* (1970) — Moses and the religion zodiacale; the precessional reading of biblical symbolism" /> }}
 Sendy carries the same logic into the next age: Christianity as a *religion
 zodiacale* of Pisces, with the fish as its emblem and the Virgin as the paired
 opposite sign. The nineteenth-century "Gospel in the Stars" writers — Frances
 Rolleston, Joseph Seiss, Ethelbert Bullinger — pressed a related case that the
 constellations encode a Hebrew salvation
-narrative;{{ cite(id="mazzaroth-rolleston", text="[3]", title="Rolleston, *Mazzaroth; or, The Constellations* (1862)") }}{{ cite(id="the-gospels-in-the-stars", text="[4]", title="Seiss, *The Gospel in the Stars* (1882)") }}
+narrative;{{ <cite id="mazzaroth-rolleston" text="[3]" title="Rolleston, *Mazzaroth; or, The Constellations* (1862)" /> }}{{ <cite id="the-gospels-in-the-stars" text="[4]" title="Seiss, *The Gospel in the Stars* (1882)" /> }}
 the framework takes their evidence of an old zodiacal-encoding awareness
 seriously without endorsing the Christian reading they built on it. David
 Ulansey's account of the Mithraic *tauroctony* as a star-map of the

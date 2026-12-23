@@ -44,15 +44,17 @@ references = [
 ]
 
 [extra.infobox]
-type = "Santuario portátil del relato israelita del desierto"
-hebrew = "<span class=\"hebrew\">מִשְׁכָּן</span> *mishkan* («morada», raíz *š-k-n*); <span class=\"hebrew\">אֹהֶל מוֹעֵד</span> *ohel moʿed* («tienda de reunión»)"
-principal_passages = "Éxodo 25–31 (instrucciones); 35–40 (ejecución); 33:7–11 (la tienda fuera del campamento); Levítico; Números 1–4"
-mainstream_account = "Una composición sacerdotal (P); para Wellhausen, el Templo proyectado en el desierto; los críticos de las fuentes la distinguen de la tienda oracular de Éxodo 33"
-framework_reading = "Una residencia construida según los planos de los creadores para un equipo que permanecía en la Tierra durante un tiempo; el lugar donde se reunían con los representantes del pueblo y recibían alimentos y bienes"
-related_objects = "[Arca de la Alianza](/wiki/ark-of-the-covenant/); [Menorá](../menorah/); los altares, la mesa y la pila (sin lectura del marco)"
+rows = [
+    ["type", "Santuario portátil del relato israelita del desierto"],
+    ["hebrew", "<span class=\"hebrew\">מִשְׁכָּן</span> *mishkan* («morada», raíz *š-k-n*); <span class=\"hebrew\">אֹהֶל מוֹעֵד</span> *ohel moʿed* («tienda de reunión»)"],
+    ["principal_passages", "Éxodo 25–31 (instrucciones); 35–40 (ejecución); 33:7–11 (la tienda fuera del campamento); Levítico; Números 1–4"],
+    ["mainstream_account", "Una composición sacerdotal (P); para Wellhausen, el Templo proyectado en el desierto; los críticos de las fuentes la distinguen de la tienda oracular de Éxodo 33"],
+    ["framework_reading", "Una residencia construida según los planos de los creadores para un equipo que permanecía en la Tierra durante un tiempo; el lugar donde se reunían con los representantes del pueblo y recibían alimentos y bienes"],
+    ["related_objects", "[Arca de la Alianza](/wiki/ark-of-the-covenant/); [Menorá](../menorah/); los altares, la mesa y la pila (sin lectura del marco)"],
+]
 +++
 
-El **Tabernáculo** (hebreo <span class="hebrew">מִשְׁכָּן</span>, *mishkan*, «morada») es el santuario portátil cuya construcción el libro del Éxodo especifica en los capítulos 25–31 y narra en los capítulos 35–40; el texto lo llama también *ohel moʿed*, la «tienda de reunión». {% claim(type="framework", id="woh-claim-0075") %}El canon raeliano llama a la tienda una residencia que los israelitas construyeron según los planos de los propios creadores, para un equipo de [Elohim](../elohim/) que permanecía en la Tierra durante un tiempo{% end %}.
+El **Tabernáculo** (hebreo <span class="hebrew">מִשְׁכָּן</span>, *mishkan*, «morada») es el santuario portátil cuya construcción el libro del Éxodo especifica en los capítulos 25–31 y narra en los capítulos 35–40; el texto lo llama también *ohel moʿed*, la «tienda de reunión». {% <claim type="framework" id="woh-claim-0075"> %}El canon raeliano llama a la tienda una residencia que los israelitas construyeron según los planos de los propios creadores, para un equipo de [Elohim](../elohim/) que permanecía en la Tierra durante un tiempo{% </claim> %}.
 
 ## Nombre y términos
 
@@ -90,27 +92,27 @@ La lectura cristiana convirtió el Tabernáculo en tipología. La Epístola a lo
 
 ## En la lectura de Wheel of Heaven
 
-{% claim(type="framework", id="woh-claim-0053") %}El marco lee la [Biblia hebrea](../hebrew-bible/) como un registro comprimido, transmitido y reelaborado teológicamente de la relación de los creadores con la humanidad{% end %}. Esa postura no autoriza por sí sola ninguna lectura concreta. La lectura del Tabernáculo se sostiene sobre su propio registro, que sigue el texto del canon en *El libro que dice la verdad* (Raël, 1974), capítulo 3.
+{% <claim type="framework" id="woh-claim-0053"> %}El marco lee la [Biblia hebrea](../hebrew-bible/) como un registro comprimido, transmitido y reelaborado teológicamente de la relación de los creadores con la humanidad{% </claim> %}. Esa postura no autoriza por sí sola ninguna lectura concreta. La lectura del Tabernáculo se sostiene sobre su propio registro, que sigue el texto del canon en *El libro que dice la verdad* (Raël, 1974), capítulo 3.
 
 ### Una residencia construida según un plano
 
-El relato del canon se abre con la ofrenda. {% claim(type="framework", id="woh-claim-0075") %}Un equipo de creadores «iba a residir durante un tiempo en la Tierra y quería alimentos frescos», y pidió al pueblo de Israel que se los suministrara regularmente, junto con riquezas para llevar de vuelta a su planeta{% end %} (TBWTT-3:34). El canon lo llama «un poco de colonización, si se quiere» y cita la lista de Éxodo 25:2–7 (TBWTT-3:35). Lee luego la estructura:
+El relato del canon se abre con la ofrenda. {% <claim type="framework" id="woh-claim-0075"> %}Un equipo de creadores «iba a residir durante un tiempo en la Tierra y quería alimentos frescos», y pidió al pueblo de Israel que se los suministrara regularmente, junto con riquezas para llevar de vuelta a su planeta{% </claim> %} (TBWTT-3:34). El canon lo llama «un poco de colonización, si se quiere» y cita la lista de Éxodo 25:2–7 (TBWTT-3:35). Lee luego la estructura:
 
 > Ils avaient également décidé de s'installer plus confortablement et demandèrent aux hommes de leur confectionner une résidence suivant leurs plans. C'est ce qui est dicté au chapitre XXVI de l'Exode. Dans cette résidence ils devaient rencontrer les représentants des hommes : c'est la tente du rendez-vous où les hommes apportaient nourriture et présents en gage de soumission.
 >
 > *También habían decidido instalarse más cómodamente y pidieron a los hombres que les confeccionaran una residencia según sus planos. Es lo que se dicta en el capítulo XXVI del Éxodo. En esta residencia debían reunirse con los representantes de los hombres: es la tienda de reunión, adonde los hombres llevaban alimentos y presentes en prenda de sumisión.* (TBWTT-3:36)
 
-{% claim(type="framework", id="woh-claim-0075") %}El canon lee el Tabernáculo como una residencia construida según los planos de los creadores, el lugar de encuentro entre los creadores y los representantes del pueblo, y el lugar donde se entregaban alimentos y bienes{% end %}. El «modelo» mostrado en el monte se convierte, según esta lectura, en un conjunto de planos. Las ofrendas se convierten en abastecimiento. El canon extiende la lectura a las normas levíticas sobre quién puede acercarse: dice que el comienzo del Levítico «explica cómo deben llevarse los alimentos ofrecidos a los creadores para su abastecimiento». Cita Levítico 21:17, donde un descendiente de Aarón con un defecto no puede acercarse a ofrecer «el alimento de su Dios», como una norma que regulaba quién se presentaba ante los creadores (TBWTT-3:43–45).
+{% <claim type="framework" id="woh-claim-0075"> %}El canon lee el Tabernáculo como una residencia construida según los planos de los creadores, el lugar de encuentro entre los creadores y los representantes del pueblo, y el lugar donde se entregaban alimentos y bienes{% </claim> %}. El «modelo» mostrado en el monte se convierte, según esta lectura, en un conjunto de planos. Las ofrendas se convierten en abastecimiento. El canon extiende la lectura a las normas levíticas sobre quién puede acercarse: dice que el comienzo del Levítico «explica cómo deben llevarse los alimentos ofrecidos a los creadores para su abastecimiento». Cita Levítico 21:17, donde un descendiente de Aarón con un defecto no puede acercarse a ofrecer «el alimento de su Dios», como una norma que regulaba quién se presentaba ante los creadores (TBWTT-3:43–45).
 
 ### Cara a cara, y el traje
 
-El canon cita Éxodo 33:9 y 33:11, la nube a la puerta de la tienda y Yahvé hablando con Moisés «cara a cara, como habla un hombre con su amigo», y lo glosa: «Igual que hoy yo puedo hablarte y tú puedes hablarme, de hombre a hombre» (TBWTT-3:38–40). Pone luego a su lado la negativa de Éxodo 33:20: «No podrás ver mi rostro: porque no me verá hombre, y vivirá». {% claim(type="framework", id="woh-claim-0075") %}El canon resuelve los dos versículos mediante una diferencia de atmósfera entre los planetas: un humano solo podía encontrarse con [Yahvé](../yahweh/) en la tienda mientras el creador estaba protegido por un traje{% end %} (TBWTT-3:41–42).
+El canon cita Éxodo 33:9 y 33:11, la nube a la puerta de la tienda y Yahvé hablando con Moisés «cara a cara, como habla un hombre con su amigo», y lo glosa: «Igual que hoy yo puedo hablarte y tú puedes hablarme, de hombre a hombre» (TBWTT-3:38–40). Pone luego a su lado la negativa de Éxodo 33:20: «No podrás ver mi rostro: porque no me verá hombre, y vivirá». {% <claim type="framework" id="woh-claim-0075"> %}El canon resuelve los dos versículos mediante una diferencia de atmósfera entre los planetas: un humano solo podía encontrarse con [Yahvé](../yahweh/) en la tienda mientras el creador estaba protegido por un traje{% </claim> %} (TBWTT-3:41–42).
 
 ### Dos modos de contacto
 
-El canon distingue dos maneras en que los creadores se mantenían en contacto con los dirigentes de Israel. La telepatía era posible «solo cuando los Elohim se encontraban cerca de la Tierra». Cuando estaban en su lejano planeta o en otro lugar, utilizaban «un emisor-receptor que se transportaba en el "arca de Dios"» (TBWTT-3:95–96). La tienda de reunión pertenece al primer modo: presencia e intercambio directo mientras los creadores estaban cerca. {% claim(type="framework", id="woh-claim-0040") %}El Arca, guardada dentro del Tabernáculo, se lee como un dispositivo de comunicación para los periodos en que los creadores estaban lejos{% end %}. Esa lectura corresponde a la entrada [Arca de la Alianza](/wiki/ark-of-the-covenant/), y se extiende solo a ese artefacto. Los altares, la mesa y la pila no tienen lectura del marco.
+El canon distingue dos maneras en que los creadores se mantenían en contacto con los dirigentes de Israel. La telepatía era posible «solo cuando los Elohim se encontraban cerca de la Tierra». Cuando estaban en su lejano planeta o en otro lugar, utilizaban «un emisor-receptor que se transportaba en el "arca de Dios"» (TBWTT-3:95–96). La tienda de reunión pertenece al primer modo: presencia e intercambio directo mientras los creadores estaban cerca. {% <claim type="framework" id="woh-claim-0040"> %}El Arca, guardada dentro del Tabernáculo, se lee como un dispositivo de comunicación para los periodos en que los creadores estaban lejos{% </claim> %}. Esa lectura corresponde a la entrada [Arca de la Alianza](/wiki/ark-of-the-covenant/), y se extiende solo a ese artefacto. Los altares, la mesa y la pila no tienen lectura del marco.
 
-El candelabro de Éxodo 25:31–40 tiene su propia lectura. {% claim(type="framework", id="woh-claim-0069") %}El canon llama al candelabro de siete brazos el recuerdo perdido de una consola del cuartel general de los creadores, cuyas siete luces indicadoras mantenían el contacto con sus otras bases y con la nave en órbita{% end %} (TBWTT-3:294). La entrada [Menorá](../menorah/) trata esa lectura y sus alternativas.
+El candelabro de Éxodo 25:31–40 tiene su propia lectura. {% <claim type="framework" id="woh-claim-0069"> %}El canon llama al candelabro de siete brazos el recuerdo perdido de una consola del cuartel general de los creadores, cuyas siete luces indicadoras mantenían el contacto con sus otras bases y con la nave en órbita{% </claim> %} (TBWTT-3:294). La entrada [Menorá](../menorah/) trata esa lectura y sus alternativas.
 
 ### Lo que la lectura no afirma
 

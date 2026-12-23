@@ -199,28 +199,30 @@ id = "sturluson-prose-edda"
 note = "Sturluson (vers 1220) ; tradition mythologique nordique principale, incluant la figure de Loki au contenu substantiellement parallèle."
 
 [extra.infobox]
-type = "Figure ; chef éloha d'une faction politique sur le monde d'origine"
-position = "Chef de la faction politique du monde d'origine opposée à la création d'êtres synthétiques capables d'égaler ou de dépasser leurs créateurs ; membre du Conseil des Éternels ; rôle institutionnel adversaire dans la structure politique plus large des Élohim"
-location = "Monde d'origine (la planète des Élohim) ; jamais sur Terre dans l'articulation du matériau source"
-political_position = "Opposition de principe au programme terrestre tout au long de son histoire ; la position selon laquelle les créations synthétiques capables d'égaler leurs créateurs sont fondamentalement dangereuses ; plaidoyer pour la destruction humaine durant la crise antédiluvienne ; position sceptique continue après le Déluge, tout en acceptant le vote majoritaire du Conseil de ne plus jamais détruire l'humanité"
-distinguished_from = "Lucifer (chef de la faction des créateurs exilés sur Terre, l'agent de divulgation d'Éden) ; le Serpent (la faction de Lucifer collectivement dans le rôle de divulgation d'Éden) ; le Diable (le *diabolos* grec, désignant la fonction institutionnelle adversaire de Satan) ; la figure théologique médiévale-chrétienne (la personnification amalgamée du mal cosmique combinant des éléments des quatre figures originellement distinctes)"
-hebrew_etymology = "*satan* (שָׂטָן), nom commun dérivé de la racine hébraïque *s-t-n* signifiant « s'opposer », « faire obstacle », « être hostile à » ; la forme nominale signifie « adversaire », « accusateur », « opposant » ; apparaît comme nom commun dans des contextes non théologiques (adversaires politiques, opposants militaires, procureurs) ; la forme à article défini *ha-satan* (הַשָּׂטָן, « le satan ») est la désignation institutionnelle spécifique de la Bible hébraïque"
-greek_designation = "*diabolos* (διάβολος, « calomniateur », « celui qui parle contre ») ; mot grec du Nouveau Testament pour « le diable » ; dans son sens linguistique premier, « le calomniateur » — la figure qui parle contre autrui, qui cherche à mettre en cause, qui soulève des objections et des contestations ; précisément la fonction qu'accomplit Satan dans la mise à l'épreuve des prophètes"
-principal_episodes = "L'incident de laboratoire sur le monde d'origine et l'opposition politique au programme biologique originel ; la période antédiluvienne durant laquelle Satan accumula les preuves de l'agressivité humaine ; la période de la décision de destruction conduisant au Grand Déluge ; la découverte postdiluvienne de la Chaîne cosmique et le vote du Conseil ; le rôle institutionnel de mise à l'épreuve des prophètes à travers la tradition prophétique subséquente ; la mise à l'épreuve de Job (Job 1-2) ; la mise à l'épreuve de Jésus (Matthieu 4, 1-11 ; Luc 4, 1-13)"
-status_in_source_material = "Documenté dans les principaux passages du matériau source, qui établissent à la fois le rôle politico-factionnel de Satan et son démêlage d'avec Lucifer, le Serpent et la tradition amalgamée"
-principal_text = "*Le Livre qui dit la vérité* (1974) ; *Les Extra-terrestres m'ont emmené sur leur planète* (1975), section « Satan » et contenu « Les humains ne pouvaient comprendre » ; chapitre de l'Ère du Cancer de *timeline.epub* (sections III-IV, avec traitement substantiel de la taxonomie à quatre figures) ; chapitre de l'Ère des Gémeaux de *timeline.epub* (section III, avec le contenu de la Décision) ; chapitre de l'Ère des Poissons de *timeline.epub* (le contenu de la mise à l'épreuve de Jésus)"
+rows = [
+    ["type", "Figure ; chef éloha d'une faction politique sur le monde d'origine"],
+    ["position", "Chef de la faction politique du monde d'origine opposée à la création d'êtres synthétiques capables d'égaler ou de dépasser leurs créateurs ; membre du Conseil des Éternels ; rôle institutionnel adversaire dans la structure politique plus large des Élohim"],
+    ["location", "Monde d'origine (la planète des Élohim) ; jamais sur Terre dans l'articulation du matériau source"],
+    ["political_position", "Opposition de principe au programme terrestre tout au long de son histoire ; la position selon laquelle les créations synthétiques capables d'égaler leurs créateurs sont fondamentalement dangereuses ; plaidoyer pour la destruction humaine durant la crise antédiluvienne ; position sceptique continue après le Déluge, tout en acceptant le vote majoritaire du Conseil de ne plus jamais détruire l'humanité"],
+    ["distinguished_from", "Lucifer (chef de la faction des créateurs exilés sur Terre, l'agent de divulgation d'Éden) ; le Serpent (la faction de Lucifer collectivement dans le rôle de divulgation d'Éden) ; le Diable (le *diabolos* grec, désignant la fonction institutionnelle adversaire de Satan) ; la figure théologique médiévale-chrétienne (la personnification amalgamée du mal cosmique combinant des éléments des quatre figures originellement distinctes)"],
+    ["hebrew_etymology", "*satan* (שָׂטָן), nom commun dérivé de la racine hébraïque *s-t-n* signifiant « s'opposer », « faire obstacle », « être hostile à » ; la forme nominale signifie « adversaire », « accusateur », « opposant » ; apparaît comme nom commun dans des contextes non théologiques (adversaires politiques, opposants militaires, procureurs) ; la forme à article défini *ha-satan* (הַשָּׂטָן, « le satan ») est la désignation institutionnelle spécifique de la Bible hébraïque"],
+    ["greek_designation", "*diabolos* (διάβολος, « calomniateur », « celui qui parle contre ») ; mot grec du Nouveau Testament pour « le diable » ; dans son sens linguistique premier, « le calomniateur » — la figure qui parle contre autrui, qui cherche à mettre en cause, qui soulève des objections et des contestations ; précisément la fonction qu'accomplit Satan dans la mise à l'épreuve des prophètes"],
+    ["principal_episodes", "L'incident de laboratoire sur le monde d'origine et l'opposition politique au programme biologique originel ; la période antédiluvienne durant laquelle Satan accumula les preuves de l'agressivité humaine ; la période de la décision de destruction conduisant au Grand Déluge ; la découverte postdiluvienne de la Chaîne cosmique et le vote du Conseil ; le rôle institutionnel de mise à l'épreuve des prophètes à travers la tradition prophétique subséquente ; la mise à l'épreuve de Job (Job 1-2) ; la mise à l'épreuve de Jésus (Matthieu 4, 1-11 ; Luc 4, 1-13)"],
+    ["status_in_source_material", "Documenté dans les principaux passages du matériau source, qui établissent à la fois le rôle politico-factionnel de Satan et son démêlage d'avec Lucifer, le Serpent et la tradition amalgamée"],
+    ["principal_text", "*Le Livre qui dit la vérité* (1974) ; *Les Extra-terrestres m'ont emmené sur leur planète* (1975), section « Satan » et contenu « Les humains ne pouvaient comprendre » ; chapitre de l'Ère du Cancer de *timeline.epub* (sections III-IV, avec traitement substantiel de la taxonomie à quatre figures) ; chapitre de l'Ère des Gémeaux de *timeline.epub* (section III, avec le contenu de la Décision) ; chapitre de l'Ère des Poissons de *timeline.epub* (le contenu de la mise à l'épreuve de Jésus)"],
+]
 
 +++
 
-**Satan** (שָׂטָן, hébreu : « adversaire », « accusateur », « opposant ») est une **figure éloha du monde d'origine**, chef de la faction politique au sein de la civilisation des Élohim qui s'est constamment opposée à la création d'êtres synthétiques capables d'égaler ou de dépasser leurs créateurs. Sa position n'a pas varié depuis avant le début du programme terrestre : des êtres faits à l'image même des Élohim sont dangereux, et aucun protocole, aucune surveillance ni aucune distance géographique ne permet d'en contenir le risque. Lorsque l'accident de laboratoire sur le monde d'origine fit les premières victimes (voir le prologue sur le monde d'origine de l'entrée {% wiki(slug="dragons") %}Dragons{% end %}), la faction de Satan s'en servit pour imposer l'arrêt du programme biologique sur place. Lorsque les scientifiques s'installèrent sur Terre, sa faction les observa avec méfiance et intervint périodiquement, par l'intermédiaire du Conseil des Éternels, pour imposer des restrictions. Lorsque la création humaine se montra capable de la désobéissance que Satan avait prédite, sa voix fut la plus forte dans les salles du conseil pour réclamer sa destruction.
+**Satan** (שָׂטָן, hébreu : « adversaire », « accusateur », « opposant ») est une **figure éloha du monde d'origine**, chef de la faction politique au sein de la civilisation des Élohim qui s'est constamment opposée à la création d'êtres synthétiques capables d'égaler ou de dépasser leurs créateurs. Sa position n'a pas varié depuis avant le début du programme terrestre : des êtres faits à l'image même des Élohim sont dangereux, et aucun protocole, aucune surveillance ni aucune distance géographique ne permet d'en contenir le risque. Lorsque l'accident de laboratoire sur le monde d'origine fit les premières victimes (voir le prologue sur le monde d'origine de l'entrée {% <wiki slug="dragons"> %}Dragons{% </wiki> %}), la faction de Satan s'en servit pour imposer l'arrêt du programme biologique sur place. Lorsque les scientifiques s'installèrent sur Terre, sa faction les observa avec méfiance et intervint périodiquement, par l'intermédiaire du Conseil des Éternels, pour imposer des restrictions. Lorsque la création humaine se montra capable de la désobéissance que Satan avait prédite, sa voix fut la plus forte dans les salles du conseil pour réclamer sa destruction.
 
-La contribution analytique du cadre consiste à démêler Satan de trois figures que la tradition religieuse occidentale a amalgamées en une unique personnification du mal cosmique, de la période du Second Temple à la théologie chrétienne ultérieure. Les quatre sont distinctes : **Satan** (le chef de l'opposition au Conseil sur le monde d'origine, jamais venu sur Terre) ; **Lucifer** (le chef de la faction des créateurs exilés sur Terre, l'agent de divulgation d'Éden) ; **le Serpent** (la faction de Lucifer collectivement dans le rôle de divulgation d'Éden) ; et **le Diable** (le grec *diabolos*, « calomniateur », pour la fonction d'adversaire de Satan dans la mise à l'épreuve des prophètes). La figure chrétienne moderne de Satan/Lucifer/le Diable est le produit d'environ deux mille ans d'amalgame de ces quatre figures. Le corpus expose la taxonomie originelle et le mécanisme de sa perte — l'effondrement post-Sodome du cadre éducatif qui avait préservé les distinctions, l'influence dualiste perse sur le judaïsme du Second Temple, et l'élaboration chrétienne de la figure amalgamée en démonologie médiévale{{ footnote(id="1") }}.
+La contribution analytique du cadre consiste à démêler Satan de trois figures que la tradition religieuse occidentale a amalgamées en une unique personnification du mal cosmique, de la période du Second Temple à la théologie chrétienne ultérieure. Les quatre sont distinctes : **Satan** (le chef de l'opposition au Conseil sur le monde d'origine, jamais venu sur Terre) ; **Lucifer** (le chef de la faction des créateurs exilés sur Terre, l'agent de divulgation d'Éden) ; **le Serpent** (la faction de Lucifer collectivement dans le rôle de divulgation d'Éden) ; et **le Diable** (le grec *diabolos*, « calomniateur », pour la fonction d'adversaire de Satan dans la mise à l'épreuve des prophètes). La figure chrétienne moderne de Satan/Lucifer/le Diable est le produit d'environ deux mille ans d'amalgame de ces quatre figures. Le corpus expose la taxonomie originelle et le mécanisme de sa perte — l'effondrement post-Sodome du cadre éducatif qui avait préservé les distinctions, l'influence dualiste perse sur le judaïsme du Second Temple, et l'élaboration chrétienne de la figure amalgamée en démonologie médiévale{{ <footnote id="1" /> }}.
 
-Dans le matériau source, Satan est un opposant de principe, non un démon : *« Satan n'était que l'un des Élohim, dirigeant en quelque sorte un parti politique sur la planète, qui s'opposait à la création d'êtres artificiels à leur image par d'autres Élohim qui pensaient eux-mêmes pouvoir créer des êtres positifs et non violents. »*{{ cite(id="the-book-which-tells-the-truth", text="[1]", title="Vorilhon (Raël), *Le Livre qui dit la vérité* (1974) — section « Satan », formulation fondatrice de Satan comme chef de la faction d'opposition") }} Satan est un homme politique, non un démon : il dirige un parti, et ce parti a un programme assorti d'arguments. La justesse de ces arguments — que des créations synthétiques capables d'égaler leurs créateurs deviendront inévitablement dangereuses — est une question centrale que le corpus met à l'épreuve à travers l'histoire humaine, de l'expulsion d'Éden à nos jours, et les éléments restent mitigés et contestés. Le cadre laisse la question ouverte.
+Dans le matériau source, Satan est un opposant de principe, non un démon : *« Satan n'était que l'un des Élohim, dirigeant en quelque sorte un parti politique sur la planète, qui s'opposait à la création d'êtres artificiels à leur image par d'autres Élohim qui pensaient eux-mêmes pouvoir créer des êtres positifs et non violents. »*{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="Vorilhon (Raël), *Le Livre qui dit la vérité* (1974) — section « Satan », formulation fondatrice de Satan comme chef de la faction d'opposition" /> }} Satan est un homme politique, non un démon : il dirige un parti, et ce parti a un programme assorti d'arguments. La justesse de ces arguments — que des créations synthétiques capables d'égaler leurs créateurs deviendront inévitablement dangereuses — est une question centrale que le corpus met à l'épreuve à travers l'histoire humaine, de l'expulsion d'Éden à nos jours, et les éléments restent mitigés et contestés. Le cadre laisse la question ouverte.
 
-Durant la période postdiluvienne, le rôle de Satan est la mise à l'épreuve des prophètes par entretien contradictoire. Après que le Conseil eut voté de ne plus jamais détruire l'humanité — un revirement consécutif à la découverte par les Élohim qu'ils avaient eux-mêmes été créés (la {% wiki(slug="cosmic-chain") %}Chaîne cosmique{% end %}) —, son opposition persistante fut institutionnalisée dans la fonction de mise à l'épreuve. *« Satan est toujours convaincu du mal présent en l'Homme, mais il s'incline devant la majorité de ceux qui, derrière Yahvé, pensent le contraire au sein du conseil des Éternels. »*{{ cite(id="extraterrestrials-took-me-to-their-planet", text="[2]", title="Vorilhon (Raël), *Les Extra-terrestres m'ont emmené sur leur planète* (1975) — passage sur la transformation postdiluvienne, soumission institutionnelle de Satan à la majorité du Conseil") }} La logique est opérationnelle : un prophète qui pourrait être retourné par l'épreuve serait un risque ; un prophète qui résisterait serait digne de confiance, précisément parce que le scepticisme motivé de l'opposition met au jour toute faiblesse. Les cas documentés — la mise à l'épreuve de Job ({% libref(book="job-woh", chapter=1) %}Job 1{% end %}-{% libref(book="job-woh", chapter=2) %}2{% end %}){{ footnote(id="2") }} et celle de Jésus ({% libref(book="matthew-woh", chapter=4, verse=1) %}Matthieu 4, 1-11{% end %} ; {% libref(book="luke-woh", chapter=4, verse=1) %}Luc 4, 1-13{% end %}) — montrent la procédure{{ footnote(id="3") }}.
+Durant la période postdiluvienne, le rôle de Satan est la mise à l'épreuve des prophètes par entretien contradictoire. Après que le Conseil eut voté de ne plus jamais détruire l'humanité — un revirement consécutif à la découverte par les Élohim qu'ils avaient eux-mêmes été créés (la {% <wiki slug="cosmic-chain"> %}Chaîne cosmique{% </wiki> %}) —, son opposition persistante fut institutionnalisée dans la fonction de mise à l'épreuve. *« Satan est toujours convaincu du mal présent en l'Homme, mais il s'incline devant la majorité de ceux qui, derrière Yahvé, pensent le contraire au sein du conseil des Éternels. »*{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Vorilhon (Raël), *Les Extra-terrestres m'ont emmené sur leur planète* (1975) — passage sur la transformation postdiluvienne, soumission institutionnelle de Satan à la majorité du Conseil" /> }} La logique est opérationnelle : un prophète qui pourrait être retourné par l'épreuve serait un risque ; un prophète qui résisterait serait digne de confiance, précisément parce que le scepticisme motivé de l'opposition met au jour toute faiblesse. Les cas documentés — la mise à l'épreuve de Job ({% <libref book="job-woh" chapter={1}> %}Job 1{% </libref> %}-{% <libref book="job-woh" chapter={2}> %}2{% </libref> %}){{ <footnote id="2" /> }} et celle de Jésus ({% <libref book="matthew-woh" chapter={4} verse={1}> %}Matthieu 4, 1-11{% </libref> %} ; {% <libref book="luke-woh" chapter={4} verse={1}> %}Luc 4, 1-13{% </libref> %}) — montrent la procédure{{ <footnote id="3" /> }}.
 
-La lecture est ancrée dans la source. Le matériau raëlien énonce explicitement le rôle factionnel de Satan dans *Le Livre qui dit la vérité* (1974), *Les Extra-terrestres m'ont emmené sur leur planète* (1975) et le corpus plus large,{{ cite(id="lets-welcome-the-extraterrestrials", text="[10]", title="Vorilhon (Raël), *Accueillir les extra-terrestres* (1979) — cadre politico-institutionnel plus large du Conseil") }}{{ cite(id="intelligent-design-message-from-the-designers", text="[11]", title="Vorilhon (Raël), *Intelligent Design: Message from the Designers* — édition canonique réunissant les trois ouvrages raëliens du matériau source") }} avec un développement ultérieur dans *timeline.epub* (Ère du Cancer, la taxonomie à quatre figures ; Ère des Gémeaux, la Décision ; Ère des Poissons, la mise à l'épreuve de Jésus). L'histoire de l'amalgame — en particulier la perte post-Sodome des distinctions — dépasse le matériau source tout en restant ancrée dans son traitement des quatre figures : un ancrage dans la source avec un prolongement systématique par le corpus.
+La lecture est ancrée dans la source. Le matériau raëlien énonce explicitement le rôle factionnel de Satan dans *Le Livre qui dit la vérité* (1974), *Les Extra-terrestres m'ont emmené sur leur planète* (1975) et le corpus plus large,{{ <cite id="lets-welcome-the-extraterrestrials" text="[10]" title="Vorilhon (Raël), *Accueillir les extra-terrestres* (1979) — cadre politico-institutionnel plus large du Conseil" /> }}{{ <cite id="intelligent-design-message-from-the-designers" text="[11]" title="Vorilhon (Raël), *Intelligent Design: Message from the Designers* — édition canonique réunissant les trois ouvrages raëliens du matériau source" /> }} avec un développement ultérieur dans *timeline.epub* (Ère du Cancer, la taxonomie à quatre figures ; Ère des Gémeaux, la Décision ; Ère des Poissons, la mise à l'épreuve de Jésus). L'histoire de l'amalgame — en particulier la perte post-Sodome des distinctions — dépasse le matériau source tout en restant ancrée dans son traitement des quatre figures : un ancrage dans la source avec un prolongement systématique par le corpus.
 
 ## Étymologie et dénomination
 
@@ -228,15 +230,15 @@ Les désignations de Satan à travers les traditions linguistiques et religieuse
 
 ### L'hébreu « satan » comme nom commun
 
-Dans la Bible hébraïque, **satan** (שָׂטָן) est un **nom commun**, non un nom propre{{ footnote(id="4") }}. Il dérive de la racine *s-t-n* (שׂ-ט-ן), « s'opposer », « faire obstacle », « être hostile à », et signifie « adversaire », « accusateur », « opposant ».
+Dans la Bible hébraïque, **satan** (שָׂטָן) est un **nom commun**, non un nom propre{{ <footnote id="4" /> }}. Il dérive de la racine *s-t-n* (שׂ-ט-ן), « s'opposer », « faire obstacle », « être hostile à », et signifie « adversaire », « accusateur », « opposant ».
 
 La Bible hébraïque emploie *satan* comme nom commun dans des contextes non théologiques :
 
-- **{% libref(book="1-samuel", chapter=29, verse=4) %}1 Samuel 29, 4{% end %}** : David comme *satan* (adversaire) potentiel pour les Philistins
-- **{% libref(book="2-samuel", chapter=19, verse=22) %}2 Samuel 19, 22{% end %}** : les opposants politiques de David comme *satanim* (adversaires)
-- **{% libref(book="1-kings", chapter=5, verse=4) %}1 Rois 5, 4 (5, 18 hébreu){% end %}** : Salomon n'a aucun *satan* (adversaire) sous son règne
-- **{% libref(book="1-kings", chapter=11, verse=14) %}1 Rois 11, 14, 23, 25{% end %}** : Dieu suscite des *satanim* (adversaires) contre Salomon — des opposants géopolitiques
-- **{% libref(book="numbers", chapter=22, verse=22) %}Nombres 22, 22, 32{% end %}** : l'ange de Yahvé se tient en *satan* (adversaire) contre Balaam
+- **{% <libref book="1-samuel" chapter={29} verse={4}> %}1 Samuel 29, 4{% </libref> %}** : David comme *satan* (adversaire) potentiel pour les Philistins
+- **{% <libref book="2-samuel" chapter={19} verse={22}> %}2 Samuel 19, 22{% </libref> %}** : les opposants politiques de David comme *satanim* (adversaires)
+- **{% <libref book="1-kings" chapter={5} verse={4}> %}1 Rois 5, 4 (5, 18 hébreu){% </libref> %}** : Salomon n'a aucun *satan* (adversaire) sous son règne
+- **{% <libref book="1-kings" chapter={11} verse={14}> %}1 Rois 11, 14, 23, 25{% </libref> %}** : Dieu suscite des *satanim* (adversaires) contre Salomon — des opposants géopolitiques
+- **{% <libref book="numbers" chapter={22} verse={22}> %}Nombres 22, 22, 32{% </libref> %}** : l'ange de Yahvé se tient en *satan* (adversaire) contre Balaam
 
 « Satan » est donc une désignation relationnelle, non un nom propre : la figure est nommée d'après sa fonction — l'opposition contradictoire —, non d'après une identité individuelle.
 
@@ -244,21 +246,21 @@ La Bible hébraïque emploie *satan* comme nom commun dans des contextes non th�
 
 La forme définie **ha-satan** (הַשָּׂטָן, « le satan », « l'adversaire ») est la désignation institutionnelle, dans la Bible hébraïque, de la figure qui exerce l'opposition contradictoire au sein du conseil divin :
 
-- **{% libref(book="job-woh", chapter=1, verse=6) %}Job 1, 6-12{% end %}, {% libref(book="job-woh", chapter=2, verse=1) %}2, 1-7{% end %}** : le principal passage sur Satan ; la figure se présente devant Yahvé parmi les *benei ha-Elohim* (fils des Élohim) et entre dans le dialogue institutionnel
+- **{% <libref book="job-woh" chapter={1} verse={6}> %}Job 1, 6-12{% </libref> %}, {% <libref book="job-woh" chapter={2} verse={1}> %}2, 1-7{% </libref> %}** : le principal passage sur Satan ; la figure se présente devant Yahvé parmi les *benei ha-Elohim* (fils des Élohim) et entre dans le dialogue institutionnel
 - **Zacharie 3, 1-2** : la figure se tient à la droite de Josué le grand prêtre « pour s'opposer à lui » (*l'sitno*) ; Yahvé la réprimande
-- **{% libref(book="1-chronicles", chapter=21, verse=1) %}1 Chroniques 21, 1{% end %}** : la figure incite David à faire un recensement (le parallèle {% libref(book="2-samuel", chapter=24, verse=1) %}2 Samuel 24, 1{% end %} nomme Yahvé comme instigateur)
+- **{% <libref book="1-chronicles" chapter={21} verse={1}> %}1 Chroniques 21, 1{% </libref> %}** : la figure incite David à faire un recensement (le parallèle {% <libref book="2-samuel" chapter={24} verse={1}> %}2 Samuel 24, 1{% </libref> %} nomme Yahvé comme instigateur)
 
 La figure est un membre du conseil divin titulaire de la charge d'opposition contradictoire — le titulaire d'une fonction, non l'incarnation du mal.
 
 ### Le grec « diabolos » comme désignation fonctionnelle
 
-Le grec **diabolos** (διάβολος, « calomniateur », « celui qui parle contre ») est la traduction néotestamentaire de *satan*{{ footnote(id="5") }}, de *diaballein* (διαβάλλειν, « jeter à travers », « calomnier »). Il signifie « le calomniateur » — celui qui met en cause, soulève des objections, conteste — et préserve le caractère fonctionnel.
+Le grec **diabolos** (διάβολος, « calomniateur », « celui qui parle contre ») est la traduction néotestamentaire de *satan*{{ <footnote id="5" /> }}, de *diaballein* (διαβάλλειν, « jeter à travers », « calomnier »). Il signifie « le calomniateur » — celui qui met en cause, soulève des objections, conteste — et préserve le caractère fonctionnel.
 
 Emplois néotestamentaires de *diabolos* :
 
-- **{% libref(book="matthew-woh", chapter=4, verse=1) %}Matthieu 4, 1, 5, 8, 11{% end %}** : le récit de la mise à l'épreuve au désert
-- **{% libref(book="luke-woh", chapter=4, verse=2) %}Luc 4, 2-13{% end %}** : la mise à l'épreuve parallèle au désert
-- **{% libref(book="john", chapter=8, verse=44) %}Jean 8, 44{% end %}** : « les désirs du *diabolos* votre père »
+- **{% <libref book="matthew-woh" chapter={4} verse={1}> %}Matthieu 4, 1, 5, 8, 11{% </libref> %}** : le récit de la mise à l'épreuve au désert
+- **{% <libref book="luke-woh" chapter={4} verse={2}> %}Luc 4, 2-13{% </libref> %}** : la mise à l'épreuve parallèle au désert
+- **{% <libref book="john" chapter={8} verse={44}> %}Jean 8, 44{% </libref> %}** : « les désirs du *diabolos* votre père »
 - **Passages pauliniens et autres** : désignation institutionnelle continue
 
 Les deux termes nomment la figure par sa fonction, non par un nom personnel. L'élaboration médiévale de *diabolos* en « Diable » à la peau rouge, aux cornes et aux sabots fendus est une surcouche culturelle qui a occulté le sens originel.
@@ -268,7 +270,7 @@ Les deux termes nomment la figure par sa fonction, non par un nom personnel. L'�
 Autres désignations dans la tradition transculturelle :
 
 - **Latin** : *Satanas* (de l'hébreu) ; *Diabolus* (du grec)
-- **Arabe** : *Shaytan* (شيطان), la désignation coranique, parallèle à l'hébreu *satan*{{ cite(id="the-qur-an", text="[3]", title="*Le Coran* — le matériau sur Shaytan et Iblîs parallèle à l'hébreu *satan*") }}
+- **Arabe** : *Shaytan* (شيطان), la désignation coranique, parallèle à l'hébreu *satan*{{ <cite id="the-qur-an" text="[3]" title="*Le Coran* — le matériau sur Shaytan et Iblîs parallèle à l'hébreu *satan*" /> }}
 - **Araméen** : *Satana* (סטנא), le terme apparenté d'adversaire
 - **Guèze** : *Saytan*, dans la tradition chrétienne éthiopienne
 
@@ -288,13 +290,13 @@ La compréhension conventionnelle de Satan est stratifiée : la Bible hébraïqu
 
 Selon la recherche dominante, le *satan* de la Bible hébraïque est une figure limitée et institutionnelle, non la personnification du mal cosmique de la tradition ultérieure.
 
-**L'épisode de Job**. Job (composé approximativement entre le VIe et le IVe siècle av. J.-C.) en donne la formulation principale. La figure apparaît en {% libref(book="job-woh", chapter=1, verse=6) %}Job 1, 6-12{% end %} et {% libref(book="job-woh", chapter=2, verse=1) %}Job 2, 1-7{% end %} comme membre du conseil divin (*benei ha-Elohim*, « fils des Élohim ») agissant en examinateur contradictoire — en termes collégiaux avec Yahvé, dans un dialogue institutionnel, et avec l'autorisation explicite de Yahvé.
+**L'épisode de Job**. Job (composé approximativement entre le VIe et le IVe siècle av. J.-C.) en donne la formulation principale. La figure apparaît en {% <libref book="job-woh" chapter={1} verse={6}> %}Job 1, 6-12{% </libref> %} et {% <libref book="job-woh" chapter={2} verse={1}> %}Job 2, 1-7{% </libref> %} comme membre du conseil divin (*benei ha-Elohim*, « fils des Élohim ») agissant en examinateur contradictoire — en termes collégiaux avec Yahvé, dans un dialogue institutionnel, et avec l'autorisation explicite de Yahvé.
 
 **L'épisode de Zacharie**. Zacharie 3, 1-2 (fin du VIe – début du Ve siècle av. J.-C.) conserve le même rôle institutionnel — la figure se tient à la droite de Josué le grand prêtre « pour s'opposer à lui » (*l'sitno*). Yahvé la réprimande, mais il s'agit d'une opposition contradictoire au sein du conseil, non du mal cosmique.
 
-**Le glissement du Chroniste**. {% libref(book="1-chronicles", chapter=21, verse=1) %}1 Chroniques 21, 1{% end %} (vers le IVe siècle av. J.-C.) diffère : « Satan se dressa contre Israël, et il incita David à dénombrer Israël. » Le parallèle {% libref(book="2-samuel", chapter=24, verse=1) %}2 Samuel 24, 1{% end %} attribue l'incitation à Yahvé : « La colère de Yahvé s'enflamma de nouveau contre Israël, et il incita David contre eux. » La substitution marque le développement précoce de Satan en figure indépendante de l'action directe de Yahvé.
+**Le glissement du Chroniste**. {% <libref book="1-chronicles" chapter={21} verse={1}> %}1 Chroniques 21, 1{% </libref> %} (vers le IVe siècle av. J.-C.) diffère : « Satan se dressa contre Israël, et il incita David à dénombrer Israël. » Le parallèle {% <libref book="2-samuel" chapter={24} verse={1}> %}2 Samuel 24, 1{% </libref> %} attribue l'incitation à Yahvé : « La colère de Yahvé s'enflamma de nouveau contre Israël, et il incita David contre eux. » La substitution marque le développement précoce de Satan en figure indépendante de l'action directe de Yahvé.
 
-**Le contexte plus large**. Le traitement de la Bible hébraïque est limité au regard de la tradition ultérieure. La figure n'est pas une présence cosmique dans la Genèse, l'Exode ou le début du Pentateuque ; le serpent d'Éden n'est pas identifié à Satan dans le texte hébreu{{ cite(id="genesis", text="[4]", title="Genèse — le récit du serpent d'Éden (chapitre 3) ; la figure n'est pas identifiée à Satan dans le texte hébreu") }} (une identification postbiblique) ; la personnification du mal cosmique est absente de la Bible hébraïque.
+**Le contexte plus large**. Le traitement de la Bible hébraïque est limité au regard de la tradition ultérieure. La figure n'est pas une présence cosmique dans la Genèse, l'Exode ou le début du Pentateuque ; le serpent d'Éden n'est pas identifié à Satan dans le texte hébreu{{ <cite id="genesis" text="[4]" title="Genèse — le récit du serpent d'Éden (chapitre 3) ; la figure n'est pas identifiée à Satan dans le texte hébreu" /> }} (une identification postbiblique) ; la personnification du mal cosmique est absente de la Bible hébraïque.
 
 ### Les développements de la période du Second Temple
 
@@ -302,17 +304,17 @@ La période du Second Temple (vers le VIe siècle av. J.-C. – Ier siècle apr.
 
 **Le dualisme perse**. Le zoroastrisme achéménide opposait Ahura Mazda (le bien) à Angra Mainyu / Ahriman (le mal). Le contact juif postexilique avec ce dualisme a façonné la démonologie juive, et la figure limitée du *satan* a absorbé certains aspects du cadre dualiste.
 
-**Les Veilleurs**. {% wiki(slug="book-of-enoch") %}1 Hénoch{% end %} (vers le IIIe siècle av. J.-C. – Ier siècle apr. J.-C.) développe le récit de la rébellion angélique à partir du matériau des *benei ha-Elohim* de {% libref(book="genesis-woh", chapter=6, verse=1) %}Genèse 6, 1-4{% end %}. Les Veilleurs — des anges nommés qui descendirent et engendrèrent une descendance avec des femmes humaines, Azazel parmi leurs chefs — deviennent dans ce cadre la principale source du mal dans le monde.{{ cite(id="1-enoch-the-book-of-the-watchers", text="[5]", title="*1 Hénoch : le Livre des Veilleurs* — le matériau des Veilleurs et d'Azazel comme principale source du Second Temple pour le développement de la figure du mal cosmique") }}{{ cite(id="book-of-enoch", text="[6]", title="*Livre d'Hénoch* — l'élaboration, dans le corpus hénochique plus large, du récit de la rébellion angélique") }} Ce matériau façonne les traditions du mal cosmique à travers le judaïsme du Second Temple.
+**Les Veilleurs**. {% <wiki slug="book-of-enoch"> %}1 Hénoch{% </wiki> %} (vers le IIIe siècle av. J.-C. – Ier siècle apr. J.-C.) développe le récit de la rébellion angélique à partir du matériau des *benei ha-Elohim* de {% <libref book="genesis-woh" chapter={6} verse={1}> %}Genèse 6, 1-4{% </libref> %}. Les Veilleurs — des anges nommés qui descendirent et engendrèrent une descendance avec des femmes humaines, Azazel parmi leurs chefs — deviennent dans ce cadre la principale source du mal dans le monde.{{ <cite id="1-enoch-the-book-of-the-watchers" text="[5]" title="*1 Hénoch : le Livre des Veilleurs* — le matériau des Veilleurs et d'Azazel comme principale source du Second Temple pour le développement de la figure du mal cosmique" /> }}{{ <cite id="book-of-enoch" text="[6]" title="*Livre d'Hénoch* — l'élaboration, dans le corpus hénochique plus large, du récit de la rébellion angélique" /> }} Ce matériau façonne les traditions du mal cosmique à travers le judaïsme du Second Temple.
 
 **Qumrân**. Les manuscrits de la mer Morte opposent un « Esprit de vérité » à un « Esprit de fausseté » (ou « Bélial »), poussant les traditions du mal cosmique vers le cadre dualiste qui influença ensuite le christianisme.
 
-**L'amalgame intertestamentaire**. Au cours de la période, des figures distinctes convergèrent vers la figure unifiée du mal cosmique de la tradition chrétienne : le *satan* de la Bible hébraïque (opposition institutionnelle) ; le serpent d'Éden ({% libref(book="genesis-woh", chapter=3) %}Genèse 3{% end %}) ; l'étoile du matin d'{% libref(book="isaiah-woh", chapter=14, verse=12) %}Isaïe 14, 12{% end %} (hébreu *helel ben shachar*, « astre brillant, fils de l'aurore ») ; le roi de Tyr d'{% libref(book="ezekiel-woh", chapter=28, verse=11) %}Ézéchiel 28, 11-19{% end %} ; les Veilleurs ; et d'autres figures d'adversaires.
+**L'amalgame intertestamentaire**. Au cours de la période, des figures distinctes convergèrent vers la figure unifiée du mal cosmique de la tradition chrétienne : le *satan* de la Bible hébraïque (opposition institutionnelle) ; le serpent d'Éden ({% <libref book="genesis-woh" chapter={3}> %}Genèse 3{% </libref> %}) ; l'étoile du matin d'{% <libref book="isaiah-woh" chapter={14} verse={12}> %}Isaïe 14, 12{% </libref> %} (hébreu *helel ben shachar*, « astre brillant, fils de l'aurore ») ; le roi de Tyr d'{% <libref book="ezekiel-woh" chapter={28} verse={11}> %}Ézéchiel 28, 11-19{% </libref> %} ; les Veilleurs ; et d'autres figures d'adversaires.
 
 ### Le développement de la tradition chrétienne
 
 La théologie néotestamentaire, patristique et médiévale a produit la personnification du mal cosmique qui domine l'imaginaire occidental depuis près de deux mille ans.
 
-**La figure néotestamentaire**. Le Nouveau Testament fait de Satan le principal adversaire cosmique de Jésus et de sa mission : la mise à l'épreuve au désert ({% libref(book="matthew-woh", chapter=4, verse=1) %}Matthieu 4, 1-11{% end %} ; {% libref(book="luke-woh", chapter=4, verse=1) %}Luc 4, 1-13{% end %}) ; la possession et l'exorcisme dans les Synoptiques ; les références de Paul ; et le dragon d'{% libref(book="revelation-woh", chapter=12) %}Apocalypse 12{% end %}, « le grand dragon, le serpent ancien, appelé le diable et Satan ».
+**La figure néotestamentaire**. Le Nouveau Testament fait de Satan le principal adversaire cosmique de Jésus et de sa mission : la mise à l'épreuve au désert ({% <libref book="matthew-woh" chapter={4} verse={1}> %}Matthieu 4, 1-11{% </libref> %} ; {% <libref book="luke-woh" chapter={4} verse={1}> %}Luc 4, 1-13{% </libref> %}) ; la possession et l'exorcisme dans les Synoptiques ; les références de Paul ; et le dragon d'{% <libref book="revelation-woh" chapter={12}> %}Apocalypse 12{% </libref> %}, « le grand dragon, le serpent ancien, appelé le diable et Satan ».
 
 **Le développement patristique**. Justin Martyr, Origène, Augustin et d'autres élaborèrent la figure satan-lucifer-diable en une personnification du mal cosmique, avec un récit de chute du ciel tiré d'Isaïe 14, 12 et de Luc 10, 18.
 
@@ -326,7 +328,7 @@ La théologie néotestamentaire, patristique et médiévale a produit la personn
 
 L'islam préserve un matériau parallèle sur **shaytan** (شيطان) et **Iblîs** (إبليس).
 
-**Iblîs dans le Coran**. Iblîs refuse de se prosterner devant Adam sur ordre divin ({% libref(book="quran-woh", chapter=2, verse=34) %}Coran 2, 34{% end %}, {% libref(book="quran-woh", chapter=7, verse=11) %}7, 11-13{% end %}, {% libref(book="quran-woh", chapter=15, verse=28) %}15, 28-44{% end %}, {% libref(book="quran-woh", chapter=17, verse=61) %}17, 61-65{% end %}, {% libref(book="quran-woh", chapter=18, verse=50) %}18, 50{% end %}, {% libref(book="quran-woh", chapter=20, verse=116) %}20, 116{% end %}, {% libref(book="quran-woh", chapter=38, verse=71) %}38, 71-85{% end %}). Son refus est orgueil et rébellion, et un répit lui est accordé jusqu'au jugement pour éprouver l'humanité — une fonction d'épreuve parallèle au *satan* hébreu.
+**Iblîs dans le Coran**. Iblîs refuse de se prosterner devant Adam sur ordre divin ({% <libref book="quran-woh" chapter={2} verse={34}> %}Coran 2, 34{% </libref> %}, {% <libref book="quran-woh" chapter={7} verse={11}> %}7, 11-13{% </libref> %}, {% <libref book="quran-woh" chapter={15} verse={28}> %}15, 28-44{% </libref> %}, {% <libref book="quran-woh" chapter={17} verse={61}> %}17, 61-65{% </libref> %}, {% <libref book="quran-woh" chapter={18} verse={50}> %}18, 50{% </libref> %}, {% <libref book="quran-woh" chapter={20} verse={116}> %}20, 116{% </libref> %}, {% <libref book="quran-woh" chapter={38} verse={71}> %}38, 71-85{% </libref> %}). Son refus est orgueil et rébellion, et un répit lui est accordé jusqu'au jugement pour éprouver l'humanité — une fonction d'épreuve parallèle au *satan* hébreu.
 
 **Shaytan comme catégorie**. Le *shaytan* coranique (pluriel *shayatin*) est une classe plus large de figures adverses — Iblîs et des entités subordonnées — qui agissent comme tentateurs.
 
@@ -336,7 +338,7 @@ L'islam préserve un matériau parallèle sur **shaytan** (شيطان) et **Ibl�
 
 La recherche dominante sur la Bible hébraïque s'est attachée à distinguer le *satan* de la personnification ultérieure du mal cosmique. **Peggy L. Day** (1988), **Marvin H. Pope** (1973), **Norman C. Habel** (1985), l'histoire en quatre volumes de **Jeffrey Burton Russell**, **Elaine Pagels** (1995) et **Henry Ansgar Kelly** (2006) en sont les principales voix — traitées en détail sous *Réinterprétations modernes* plus bas. *Satan: A Biography* de Kelly s'aligne structurellement sur le récit de l'amalgame proposé par le corpus tout en partant d'une justification historico-philologique dominante.
 
-**L'approche strictement traductionnelle de Mauro Biglino**. Les travaux de Biglino sur la Bible hébraïque (*The Naked Bible: The Truth About the Most Famous Book in History*, avec Giorgio Cattaneo, Uno, 2022){{ cite(id="the-naked-bible", text="[7]", title="Biglino & Cattaneo, *The Naked Bible* (2022) — traduction strictement littérale de l'hébreu incluant le matériau sur le *satan*") }} rejoignent le corpus sur le caractère originel de la figure, en soutenant qu'un hébreu strictement littéral révèle un contenu que la traduction dominante occulte.{{ cite(id="the-bible-is-not-a-sacred-book", text="[8]", title="Biglino, *The Book That Will Forever Change Our Ideas About the Bible* / *The Bible Is Not a Sacred Book* — série sur la Bible hébraïque en lecture strictement littérale, argument philologique fondateur") }}
+**L'approche strictement traductionnelle de Mauro Biglino**. Les travaux de Biglino sur la Bible hébraïque (*The Naked Bible: The Truth About the Most Famous Book in History*, avec Giorgio Cattaneo, Uno, 2022){{ <cite id="the-naked-bible" text="[7]" title="Biglino & Cattaneo, *The Naked Bible* (2022) — traduction strictement littérale de l'hébreu incluant le matériau sur le *satan*" /> }} rejoignent le corpus sur le caractère originel de la figure, en soutenant qu'un hébreu strictement littéral révèle un contenu que la traduction dominante occulte.{{ <cite id="the-bible-is-not-a-sacred-book" text="[8]" title="Biglino, *The Book That Will Forever Change Our Ideas About the Bible* / *The Bible Is Not a Sacred Book* — série sur la Bible hébraïque en lecture strictement littérale, argument philologique fondateur" /> }}
 
 Le cadre s'aligne sur la recherche dominante quant au caractère originel limité et institutionnel de la figure ; sa contribution propre est la taxonomie à quatre figures distinguant Satan de Lucifer, du Serpent et du Diable avec une précision opérationnelle que la recherche dominante n'a pas produite.
 
@@ -346,7 +348,7 @@ Le matériau primaire sur Satan est un ensemble de passages livrés par Yahvé �
 
 ### Le passage de Job dans *Le Livre qui dit la vérité*
 
-Le premier passage établissant le rôle institutionnel de Satan se trouve dans *Le Livre qui dit la vérité* (1974), section « Satan »{{ cite(id="the-book-which-tells-the-truth", text="[1]", title="Vorilhon (Raël), *Le Livre qui dit la vérité* (1974) — section « Satan », exégèse du passage de Job") }} :
+Le premier passage établissant le rôle institutionnel de Satan se trouve dans *Le Livre qui dit la vérité* (1974), section « Satan »{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="Vorilhon (Raël), *Le Livre qui dit la vérité* (1974) — section « Satan », exégèse du passage de Job" /> }} :
 
 > *« Dans le Livre de Job, chapitre 1, vous avez l'explication de Satan : »*
 >
@@ -376,7 +378,7 @@ Le passage établit plusieurs composantes :
 
 ### Le passage « Les humains ne pouvaient comprendre »
 
-Le passage suivant, dans *Les Extra-terrestres m'ont emmené sur leur planète* (1975), situe Satan dans la dynamique factionnelle{{ cite(id="extraterrestrials-took-me-to-their-planet", text="[2]", title="Vorilhon (Raël), *Les Extra-terrestres m'ont emmené sur leur planète* (1975) — section « Les humains ne pouvaient comprendre », contexte antédiluvien de la décision de destruction") }} :
+Le passage suivant, dans *Les Extra-terrestres m'ont emmené sur leur planète* (1975), situe Satan dans la dynamique factionnelle{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Vorilhon (Raël), *Les Extra-terrestres m'ont emmené sur leur planète* (1975) — section « Les humains ne pouvaient comprendre », contexte antédiluvien de la décision de destruction" /> }} :
 
 > *« Au fil du temps, Satan accumule les preuves de l'agressivité de l'Homme en observant la manière dont les humains s'entretuent avec les armes qui leur sont données par les fils du groupe exilé des Élohim de Lucifer. Ce dernier est engagé dans des relations "tendres" avec les filles des hommes qui parviennent à recevoir des armes en échange de leurs charmes, sous le faux prétexte de les donner à leurs pères ou à leurs frères afin qu'ils puissent chasser pour se nourrir. En réalité, les hommes choisissent de se livrer entre eux à d'abominables batailles avec cet arsenal. »*
 >
@@ -392,13 +394,13 @@ Le passage fixe le rôle de Satan dans la décision antédiluvienne de destructi
 
 ### Le passage de la transformation postdiluvienne
 
-La transformation postdiluvienne de Satan apparaît dans le même ouvrage{{ cite(id="extraterrestrials-took-me-to-their-planet", text="[2]", title="Vorilhon (Raël), *Les Extra-terrestres m'ont emmené sur leur planète* (1975) — découverte de la Chaîne cosmique et vote postdiluvien du Conseil") }} :
+La transformation postdiluvienne de Satan apparaît dans le même ouvrage{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Vorilhon (Raël), *Les Extra-terrestres m'ont emmené sur leur planète* (1975) — découverte de la Chaîne cosmique et vote postdiluvien du Conseil" /> }} :
 
 > *« Ce n'est qu'alors que les Élohim découvrirent qu'ils avaient eux aussi été créés de la même manière qu'ils avaient créé l'homme, scientifiquement, dans un laboratoire, par d'autres personnes venant d'un autre monde. Ils décidèrent alors de ne plus jamais détruire l'humanité, et aidèrent le groupe de Lucifer à réimplanter les formes de vie préservées dans l'"arche". Satan est toujours convaincu du mal présent en l'Homme, mais il s'incline devant la majorité de ceux qui, derrière Yahvé, pensent le contraire au sein du conseil des Éternels. Yahvé comprit, à travers le message contenu dans le vaisseau spatial sans équipage venant d'une autre planète qui atterrit sur leur planète, que si les hommes sont violents, ils s'"autodétruiront" lorsqu'ils découvriront les énergies leur permettant d'entrer dans un niveau interplanétaire de civilisation. »*
 
 Le passage fixe la position postdiluvienne de Satan :
 
-**1. La Chaîne cosmique**. Les Élohim apprirent qu'ils avaient eux aussi été créés — voir l'entrée {% wiki(slug="cosmic-chain") %}Chaîne cosmique{% end %}.
+**1. La Chaîne cosmique**. Les Élohim apprirent qu'ils avaient eux aussi été créés — voir l'entrée {% <wiki slug="cosmic-chain"> %}Chaîne cosmique{% </wiki> %}.
 
 **2. Le vote du Conseil**. Le Conseil vota de ne plus jamais détruire l'humanité, leur propre statut de créés motivant ce revirement.
 
@@ -406,7 +408,7 @@ Le passage fixe la position postdiluvienne de Satan :
 
 ### Les passages sur la mise à l'épreuve des prophètes
 
-Le rôle de Satan dans la mise à l'épreuve des prophètes apparaît dans le contenu relatif à Jésus{{ cite(id="extraterrestrials-took-me-to-their-planet", text="[2]", title="Vorilhon (Raël), *Les Extra-terrestres m'ont emmené sur leur planète* (1975) — fonction de mise à l'épreuve des prophètes et étymologie de diabolos") }} :
+Le rôle de Satan dans la mise à l'épreuve des prophètes apparaît dans le contenu relatif à Jésus{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Vorilhon (Raël), *Les Extra-terrestres m'ont emmené sur leur planète* (1975) — fonction de mise à l'épreuve des prophètes et étymologie de diabolos" /> }} :
 
 > *« Des messages d'une telle importance ne pouvaient être confiés qu'à des personnes dignes de confiance, et tout d'abord, les Élohim devaient s'assurer que leurs élus étaient fidèles à leurs créateurs, afin qu'ils ne trahissent pas ce qui leur était révélé. C'est ainsi que Satan reçut la responsabilité de mettre les prophètes à l'épreuve. »*
 >
@@ -422,7 +424,7 @@ Le passage établit :
 
 ### Les passages sur la mise à l'épreuve de Jésus
 
-La mise à l'épreuve de Jésus cite le récit du désert de {% libref(book="matthew-woh", chapter=4, verse=1) %}Matthieu 4, 1-11{% end %} avec une exégèse :
+La mise à l'épreuve de Jésus cite le récit du désert de {% <libref book="matthew-woh" chapter={4} verse={1}> %}Matthieu 4, 1-11{% </libref> %} avec une exégèse :
 
 > *« Jésus, par exemple, fut conduit au désert pendant quarante jours pour sa période d'initiation, et fut à certains moments confronté au "diable" pour voir s'il renierait son père : »*
 >
@@ -436,11 +438,11 @@ Le passage applique la lecture de l'épreuve par un calomniateur au récit du d�
 
 **2. L'issue**. Jésus réussit les trois et se montre fiable.
 
-**3. L'achèvement**. *« Alors le diable le laisse ; et voici, des anges vinrent et le servaient. »* ({% libref(book="matthew-woh", chapter=4, verse=11) %}Matthieu 4, 11{% end %}) — les officiers de l'alliance reprennent le contact et Jésus est libéré pour sa mission.
+**3. L'achèvement**. *« Alors le diable le laisse ; et voici, des anges vinrent et le servaient. »* ({% <libref book="matthew-woh" chapter={4} verse={11}> %}Matthieu 4, 11{% </libref> %}) — les officiers de l'alliance reprennent le contact et Jésus est libéré pour sa mission.
 
 ### Le passage du débat au Conseil
 
-La position factionnelle persistante de Satan apparaît dans *Les Extra-terrestres m'ont emmené sur leur planète* (1975), dans le récit de la rencontre avec les Élohim{{ cite(id="extraterrestrials-took-me-to-their-planet", text="[2]", title="Vorilhon (Raël), *Les Extra-terrestres m'ont emmené sur leur planète* (1975) — rencontre du Périgord, position d'opposition persistante de Satan") }} :
+La position factionnelle persistante de Satan apparaît dans *Les Extra-terrestres m'ont emmené sur leur planète* (1975), dans le récit de la rencontre avec les Élohim{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Vorilhon (Raël), *Les Extra-terrestres m'ont emmené sur leur planète* (1975) — rencontre du Périgord, position d'opposition persistante de Satan" /> }} :
 
 > *« Je dois te prévenir que parmi les Élohim, il n'y a pas qu'une seule opinion quant à l'avenir de l'Humanité sur Terre. Yahvé pense que les hommes sont bons, et il estime que nous devrions les laisser progresser par eux-mêmes, convaincu que s'ils sont négatifs, ils s'autodétruiront. »*
 >
@@ -452,14 +454,14 @@ Satan maintient son opposition dans le cadre du règlement postdiluvien, et diri
 
 Le matériau d'appui s'étend sur plusieurs passages :
 
-- Le prologue sur le monde d'origine (l'incident de laboratoire et l'arrêt du programme) : {% wiki(slug="dragons") %}Dragons{% end %}
-- La taxonomie à quatre figures : {% wiki(slug="lucifer") %}Lucifer{% end %} et {% wiki(slug="serpent") %}Serpent{% end %}
-- La dynamique du Conseil : {% wiki(slug="council-of-the-eternals") %}Conseil des Éternels{% end %}
-- La position modérée de Yahvé : {% wiki(slug="yahweh") %}Yahvé{% end %}
-- La décision de destruction : {% wiki(slug="great-flood") %}Grand Déluge{% end %}
-- La découverte de la Chaîne cosmique : {% wiki(slug="cosmic-chain") %}Chaîne cosmique{% end %}
-- Le récit de la Théomachie : {% wiki(slug="theomachy") %}Théomachie{% end %}
-- La mise à l'épreuve de Jésus : {% wiki(slug="jesus") %}Jésus{% end %}
+- Le prologue sur le monde d'origine (l'incident de laboratoire et l'arrêt du programme) : {% <wiki slug="dragons"> %}Dragons{% </wiki> %}
+- La taxonomie à quatre figures : {% <wiki slug="lucifer"> %}Lucifer{% </wiki> %} et {% <wiki slug="serpent"> %}Serpent{% </wiki> %}
+- La dynamique du Conseil : {% <wiki slug="council-of-the-eternals"> %}Conseil des Éternels{% </wiki> %}
+- La position modérée de Yahvé : {% <wiki slug="yahweh"> %}Yahvé{% </wiki> %}
+- La décision de destruction : {% <wiki slug="great-flood"> %}Grand Déluge{% </wiki> %}
+- La découverte de la Chaîne cosmique : {% <wiki slug="cosmic-chain"> %}Chaîne cosmique{% </wiki> %}
+- Le récit de la Théomachie : {% <wiki slug="theomachy"> %}Théomachie{% </wiki> %}
+- La mise à l'épreuve de Jésus : {% <wiki slug="jesus"> %}Jésus{% </wiki> %}
 
 ## Le contenu de la figure
 
@@ -472,15 +474,15 @@ Satan dirige le parti d'opposition du Conseil — la faction qui s'est constamme
 La contribution centrale du cadre est de distinguer Satan de trois figures que la tradition occidentale a amalgamées :
 
 - **Satan** : le chef de l'opposition au Conseil sur le monde d'origine, jamais venu sur Terre — la faction opposée à la création d'êtres à l'image même des Élohim ; sa mise à l'épreuve postdiluvienne des prophètes prolonge cette opposition.
-- **Lucifer** : le chef de la faction des créateurs exilés sur Terre et l'agent de divulgation d'Éden, qui militait pour une divulgation complète à l'humanité de ses origines et des interdits du Conseil ; plus tard l'instructeur de l'humanité et le partenaire postdiluvien de l'alliance pour la création humaine. Voir l'entrée {% wiki(slug="lucifer") %}Lucifer{% end %}.
-- **Le Serpent** : la faction de Lucifer collectivement dans le rôle de divulgation — le *ha-nachash* hébreu du récit de Genèse 3, avec une tradition serpentine transculturelle plus large. Voir l'entrée {% wiki(slug="serpent") %}Serpent{% end %}.
+- **Lucifer** : le chef de la faction des créateurs exilés sur Terre et l'agent de divulgation d'Éden, qui militait pour une divulgation complète à l'humanité de ses origines et des interdits du Conseil ; plus tard l'instructeur de l'humanité et le partenaire postdiluvien de l'alliance pour la création humaine. Voir l'entrée {% <wiki slug="lucifer"> %}Lucifer{% </wiki> %}.
+- **Le Serpent** : la faction de Lucifer collectivement dans le rôle de divulgation — le *ha-nachash* hébreu du récit de Genèse 3, avec une tradition serpentine transculturelle plus large. Voir l'entrée {% <wiki slug="serpent"> %}Serpent{% </wiki> %}.
 - **Le Diable / *diabolos*** : non une figure distincte, mais la désignation grecque du rôle de Satan dans la mise à l'épreuve des prophètes — le calomniateur-examinateur qui vérifie les prophètes par entretien contradictoire.
 
 Chacune diffère par sa localisation (monde d'origine ou Terre), sa position politique et son rôle narratif. L'amalgame des quatre en une seule personnification du mal cosmique a occulté la structure politique originelle.
 
 ### L'histoire de l'amalgame
 
-**Sodome comme catalyseur**. Le corpus lit la destruction de Sodome et Gomorrhe (voir l'entrée {% wiki(slug="sodom-and-gomorrah") %}Sodome et Gomorrhe{% end %}) comme la rupture qui mit fin au cadre préservant les distinctions : la classe instruite détruite, la population post-Sodome ne put plus les maintenir.
+**Sodome comme catalyseur**. Le corpus lit la destruction de Sodome et Gomorrhe (voir l'entrée {% <wiki slug="sodom-and-gomorrah"> %}Sodome et Gomorrhe{% </wiki> %}) comme la rupture qui mit fin au cadre préservant les distinctions : la classe instruite détruite, la population post-Sodome ne put plus les maintenir.
 
 **Fusion progressive**. De Sodome à la littérature prophétique tardive, les quatre figures fusionnèrent. Le Serpent fut associé à la rébellion plutôt qu'au rôle de divulgation de la faction de Lucifer, le Serpent rebelle à l'opposition de Satan sur le monde d'origine, et Lucifer aux deux.
 
@@ -506,21 +508,21 @@ L'opposition de Satan survit au vote postdiluvien — *« Satan est toujours con
 
 Satan apparaît dans plusieurs entrées ; chacune en traite une facette différente :
 
-- {% wiki(slug="lucifer") %}Lucifer{% end %} — l'opposition au Conseil sur le monde d'origine, dont se distingue la faction de Lucifer basée sur Terre
-- {% wiki(slug="serpent") %}Serpent{% end %} — la taxonomie à quatre figures séparant Satan du Serpent
-- {% wiki(slug="council-of-the-eternals") %}Conseil des Éternels{% end %} — le rôle factionnel de Satan dans la dynamique du Conseil
-- {% wiki(slug="yahweh") %}Yahvé{% end %} — la politique entre le président du Conseil et le chef de l'opposition
-- {% wiki(slug="great-flood") %}Grand Déluge{% end %} — le rôle de Satan dans l'accumulation des preuves et leur présentation au Conseil lors de la décision de destruction
-- {% wiki(slug="theomachy") %}Théomachie{% end %} — la position de Satan du côté du Conseil dans le conflit à travers les ères
-- {% wiki(slug="cosmic-chain") %}Chaîne cosmique{% end %} — la réaction de Satan à la découverte que les Élohim avaient eux-mêmes été créés
-- {% wiki(slug="jesus") %}Jésus{% end %} — la fonction de mise à l'épreuve des prophètes appliquée à Jésus
-- {% wiki(slug="prophet") %}Prophète{% end %} — la fonction de mise à l'épreuve à travers la tradition prophétique
+- {% <wiki slug="lucifer"> %}Lucifer{% </wiki> %} — l'opposition au Conseil sur le monde d'origine, dont se distingue la faction de Lucifer basée sur Terre
+- {% <wiki slug="serpent"> %}Serpent{% </wiki> %} — la taxonomie à quatre figures séparant Satan du Serpent
+- {% <wiki slug="council-of-the-eternals"> %}Conseil des Éternels{% </wiki> %} — le rôle factionnel de Satan dans la dynamique du Conseil
+- {% <wiki slug="yahweh"> %}Yahvé{% </wiki> %} — la politique entre le président du Conseil et le chef de l'opposition
+- {% <wiki slug="great-flood"> %}Grand Déluge{% </wiki> %} — le rôle de Satan dans l'accumulation des preuves et leur présentation au Conseil lors de la décision de destruction
+- {% <wiki slug="theomachy"> %}Théomachie{% </wiki> %} — la position de Satan du côté du Conseil dans le conflit à travers les ères
+- {% <wiki slug="cosmic-chain"> %}Chaîne cosmique{% </wiki> %} — la réaction de Satan à la découverte que les Élohim avaient eux-mêmes été créés
+- {% <wiki slug="jesus"> %}Jésus{% </wiki> %} — la fonction de mise à l'épreuve des prophètes appliquée à Jésus
+- {% <wiki slug="prophet"> %}Prophète{% </wiki> %} — la fonction de mise à l'épreuve à travers la tradition prophétique
 
 ## Distinction par rapport aux concepts adjacents
 
 ### Satan et Lucifer
 
-{% claim(type="framework", id="woh-claim-0013") %}Lucifer est le chef de la faction des créateurs exilés sur Terre ; Satan est le chef de l'opposition au Conseil sur le monde d'origine — des localisations, des positions et des rôles différents.{% end %} Ce sont des opposants politiques, non des personnifications du bien et du mal : Lucifer prône la divulgation complète à l'humanité ; Satan s'oppose entièrement à la création humaine. L'amalgame chrétien des deux est le produit de deux mille ans de développement qui ont occulté leurs identités distinctes.
+{% <claim type="framework" id="woh-claim-0013"> %}Lucifer est le chef de la faction des créateurs exilés sur Terre ; Satan est le chef de l'opposition au Conseil sur le monde d'origine — des localisations, des positions et des rôles différents.{% </claim> %} Ce sont des opposants politiques, non des personnifications du bien et du mal : Lucifer prône la divulgation complète à l'humanité ; Satan s'oppose entièrement à la création humaine. L'amalgame chrétien des deux est le produit de deux mille ans de développement qui ont occulté leurs identités distinctes.
 
 ### Satan et le Serpent
 
@@ -569,11 +571,11 @@ La figure de Satan a des parallèles transculturels dans le monde entier.
 
 ### Angra Mainyu / Ahriman zoroastrien
 
-L'*Angra Mainyu* zoroastrien (avestique : 𐬀𐬢𐬭𐬀⸱𐬨𐬀𐬌𐬥𐬌𐬌𐬎, « esprit destructeur ») est la figure du mal cosmique du zoroastrisme, opposée à **Ahura Mazda** (le bien, la lumière, la vérité, l'ordre) et associée au chaos et à la tromperie.{{ cite(id="avesta", text="[9]", title="*Avesta* — écriture zoroastrienne ; le cadre cosmico-dualiste Angra Mainyu / Ahura Mazda") }} Le nom pehlevi ultérieur est **Ahriman**. Les deux principes sont coéternels, l'ordre cosmique étant structuré par leur opposition — le dualisme que le contact achéménide a transmis au développement du *satan* au Second Temple. Le corpus lit la figure zoroastrienne comme une possible mémoire culturelle de la même opposition cosmico-politique, une formulation du motif plus large de la {% wiki(slug="theomachy") %}Théomachie{% end %}.
+L'*Angra Mainyu* zoroastrien (avestique : 𐬀𐬢𐬭𐬀⸱𐬨𐬀𐬌𐬥𐬌𐬌𐬎, « esprit destructeur ») est la figure du mal cosmique du zoroastrisme, opposée à **Ahura Mazda** (le bien, la lumière, la vérité, l'ordre) et associée au chaos et à la tromperie.{{ <cite id="avesta" text="[9]" title="*Avesta* — écriture zoroastrienne ; le cadre cosmico-dualiste Angra Mainyu / Ahura Mazda" /> }} Le nom pehlevi ultérieur est **Ahriman**. Les deux principes sont coéternels, l'ordre cosmique étant structuré par leur opposition — le dualisme que le contact achéménide a transmis au développement du *satan* au Second Temple. Le corpus lit la figure zoroastrienne comme une possible mémoire culturelle de la même opposition cosmico-politique, une formulation du motif plus large de la {% <wiki slug="theomachy"> %}Théomachie{% </wiki> %}.
 
 ### Figures adverses védiques et hindoues
 
-Les *asuras* (असुर), qu'il vaut mieux rendre par « les puissants » que par « démons », s'opposent aux *devas* de l'ordre établi ; leurs conflits sont traités dans l'entrée {% wiki(slug="theomachy") %}Théomachie{% end %}. Parmi les figures nommées figurent **Vritra** (le dragon-serpent tué par Indra), **Bali** (vaincu par l'avatar Vamana de Vishnou), **Hiranyakashipu** (vaincu par Narasimha) et **Mahishasura** (vaincu par Durga). Les conflits entre devas et asuras sont cycliques, récurrents à travers les âges cosmiques — ce que le corpus lit comme la mémoire d'un conflit historique en plusieurs phases.
+Les *asuras* (असुर), qu'il vaut mieux rendre par « les puissants » que par « démons », s'opposent aux *devas* de l'ordre établi ; leurs conflits sont traités dans l'entrée {% <wiki slug="theomachy"> %}Théomachie{% </wiki> %}. Parmi les figures nommées figurent **Vritra** (le dragon-serpent tué par Indra), **Bali** (vaincu par l'avatar Vamana de Vishnou), **Hiranyakashipu** (vaincu par Narasimha) et **Mahishasura** (vaincu par Durga). Les conflits entre devas et asuras sont cycliques, récurrents à travers les âges cosmiques — ce que le corpus lit comme la mémoire d'un conflit historique en plusieurs phases.
 
 ### Mara bouddhique
 
@@ -581,11 +583,11 @@ Les *asuras* (असुर), qu'il vaut mieux rendre par « les puissants » que
 
 ### Seth égyptien
 
-**Seth** (*Soutekh*), dieu du chaos, des déserts et du désordre, assassine Osiris, combat Horus, et se voit finalement laisser le désert et les terres étrangères tandis qu'Horus prend la royauté. Le corpus lit Seth comme la mémoire de la faction serpentine/de Lucifer dans sa marginalisation après le conflit — conservant un certain pouvoir mais exclue du centre ; voir l'entrée {% wiki(slug="theomachy") %}Théomachie{% end %}.
+**Seth** (*Soutekh*), dieu du chaos, des déserts et du désordre, assassine Osiris, combat Horus, et se voit finalement laisser le désert et les terres étrangères tandis qu'Horus prend la royauté. Le corpus lit Seth comme la mémoire de la faction serpentine/de Lucifer dans sa marginalisation après le conflit — conservant un certain pouvoir mais exclue du centre ; voir l'entrée {% <wiki slug="theomachy"> %}Théomachie{% </wiki> %}.
 
 ### Figures adverses mésopotamiennes
 
-**Pazuzu** est un démon de la maladie doté d'une fonction apotropaïque (il écarte d'autres maux). La tradition magique compte aussi **Lamashtu** (fausses couches et mort des nourrissons) et **Lilitu** (précurseur de la Lilith hébraïque) — contexte des figures adverses de la Bible hébraïque. **Tiamat**, la mère serpentine de l'*Enuma Elish*, est parallèle à la tradition serpentine/de Lucifer plutôt qu'à Satan en particulier ; voir l'entrée {% wiki(slug="theomachy") %}Théomachie{% end %}.
+**Pazuzu** est un démon de la maladie doté d'une fonction apotropaïque (il écarte d'autres maux). La tradition magique compte aussi **Lamashtu** (fausses couches et mort des nourrissons) et **Lilitu** (précurseur de la Lilith hébraïque) — contexte des figures adverses de la Bible hébraïque. **Tiamat**, la mère serpentine de l'*Enuma Elish*, est parallèle à la tradition serpentine/de Lucifer plutôt qu'à Satan en particulier ; voir l'entrée {% <wiki slug="theomachy"> %}Théomachie{% </wiki> %}.
 
 ### Figures chinoises d'opposition à la bureaucratie cosmique
 
@@ -603,4 +605,4 @@ Les figures de fripon des Amériques autochtones — Coyote, le Corbeau du Nord-
 
 Le corpus traite la large distribution des figures d'opposition de principe comme l'indice d'un motif commun. La recherche dominante l'explique par le développement indépendant, un substrat cognitivo-archétypal commun (l'« ombre » de Jung) et une diffusion limitée ; le corpus le lit comme la mémoire commune d'une structure politique réelle — la politique des Élohim au sein de laquelle opère l'opposition de Satan. Chaque tradition garde le motif dans son propre cadrage : le dualisme zoroastrien, les asuras cycliques de l'hindouisme, la mise à l'épreuve des prophètes par le Mara bouddhique, le Seth égyptien marginalisé, le Loki nordique moralement complexe et les traditions autochtones.
 
-Le corpus ne rejette pas l'explication dominante — la diffusion, un substrat commun et le développement indépendant peuvent tous y contribuer. Il ajoute le fondement historico-politique sous les points communs : la structure politique éloha que ces figures enregistrent comme mémoire culturelle{{ footnote(id="6") }}. Son geste distinctif est le **cadrage de l'opposition de principe** — lire ces figures non comme des personnifications du mal cosmique, mais comme une opposition politique de principe au sein d'un ordre cosmico-politique fonctionnel, remplaçant l'axe bien contre mal de l'imaginaire occidental par une dynamique institutionnelle.
+Le corpus ne rejette pas l'explication dominante — la diffusion, un substrat commun et le développement indépendant peuvent tous y contribuer. Il ajoute le fondement historico-politique sous les points communs : la structure politique éloha que ces figures enregistrent comme mémoire culturelle{{ <footnote id="6" /> }}. Son geste distinctif est le **cadrage de l'opposition de principe** — lire ces figures non comme des personnifications du mal cosmique, mais comme une opposition politique de principe au sein d'un ordre cosmico-politique fonctionnel, remplaçant l'axe bien contre mal de l'imaginaire occidental par une dynamique institutionnelle.

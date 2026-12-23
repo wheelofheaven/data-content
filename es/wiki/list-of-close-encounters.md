@@ -26,16 +26,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Catálogo de referencia de encuentros cercanos y fenómenos aéreos premodernos registrados"
-scope = "c. 1460 a. e. c. a 1499 e. c. (período premoderno, anterior al encuentro colombino y a la revolución científica)"
-principal_source = "Jacques Vallée y Chris Aubeck, *Wonders in the Sky: Unexplained Aerial Objects from Antiquity to Modern Times* (Tarcher/Penguin, 2009)"
-classification_instrument = "La clasificación de encuentros cercanos de J. Allen Hynek (EC1–EC5, 1972 y añadidos posteriores), aplicada a relatos premodernos como un movimiento interpretativo neoevemerista deliberado"
-geographic_coverage = "Cuenca mediterránea, Europa occidental, Mediterráneo oriental, Asia oriental (sobre todo China y Japón), Oriente Próximo, con escasa cobertura de América (antes de 1492) y del África subsahariana"
-total_entries = "Unos 130 encuentros registrados a lo largo de un período de c. 3000 años"
-catalogue_columns = "Encuentro; año; lugar; descripción (que combina el contenido registrado con la lectura del marco cuando procede); clasificación de Hynek cuando es determinable"
-companion_catalogues = "[Lista de mitemas y motivos mitológicos](../list-of-mythemes-and-mythological-motifs/); [Lista de yacimientos megalíticos](../list-of-megalithic-sites/)"
-framework_position = "Los encuentros catalogados conservan el registro histórico documentado de la presencia operativa de los Elohim y afines en la Tierra durante el período posterior al Edén; la continuidad fenomenológica intercultural se lee como prueba de un fenómeno unitario y no como coincidencia folclórica o invención paralela"
-caveat = "La fiabilidad de las fuentes varía mucho de una entrada a otra; muchos encuentros sobreviven solo en crónicas tardías únicas o en contextos literarios donde la línea entre informe y adorno no está clara; el catálogo presenta los informes tal como se transmitieron, indicando por separado las lecturas del marco"
+rows = [
+    ["type", "Catálogo de referencia de encuentros cercanos y fenómenos aéreos premodernos registrados"],
+    ["scope", "c. 1460 a. e. c. a 1499 e. c. (período premoderno, anterior al encuentro colombino y a la revolución científica)"],
+    ["principal_source", "Jacques Vallée y Chris Aubeck, *Wonders in the Sky: Unexplained Aerial Objects from Antiquity to Modern Times* (Tarcher/Penguin, 2009)"],
+    ["classification_instrument", "La clasificación de encuentros cercanos de J. Allen Hynek (EC1–EC5, 1972 y añadidos posteriores), aplicada a relatos premodernos como un movimiento interpretativo neoevemerista deliberado"],
+    ["geographic_coverage", "Cuenca mediterránea, Europa occidental, Mediterráneo oriental, Asia oriental (sobre todo China y Japón), Oriente Próximo, con escasa cobertura de América (antes de 1492) y del África subsahariana"],
+    ["total_entries", "Unos 130 encuentros registrados a lo largo de un período de c. 3000 años"],
+    ["catalogue_columns", "Encuentro; año; lugar; descripción (que combina el contenido registrado con la lectura del marco cuando procede); clasificación de Hynek cuando es determinable"],
+    ["companion_catalogues", "[Lista de mitemas y motivos mitológicos](../list-of-mythemes-and-mythological-motifs/); [Lista de yacimientos megalíticos](../list-of-megalithic-sites/)"],
+    ["framework_position", "Los encuentros catalogados conservan el registro histórico documentado de la presencia operativa de los Elohim y afines en la Tierra durante el período posterior al Edén; la continuidad fenomenológica intercultural se lee como prueba de un fenómeno unitario y no como coincidencia folclórica o invención paralela"],
+    ["caveat", "La fiabilidad de las fuentes varía mucho de una entrada a otra; muchos encuentros sobreviven solo en crónicas tardías únicas o en contextos literarios donde la línea entre informe y adorno no está clara; el catálogo presenta los informes tal como se transmitieron, indicando por separado las lecturas del marco"],
+]
 +++
 
 This entry catalogues reported close encounters with aerial phenomena and their occupants across the pre-modern period, from approximately 1460 BCE through 1499 CE. The catalogue follows the cataloguing work of **Jacques Vallée and Chris Aubeck** in *Wonders in the Sky: Unexplained Aerial Objects from Antiquity to Modern Times* (Tarcher/Penguin, 2009), the principal contemporary scholarly compilation of pre-modern reports, which examines approximately 500 pre-1880 incidents drawn from chronicles, religious texts, military histories, monastic annals, and other documentary sources.

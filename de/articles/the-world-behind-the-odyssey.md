@@ -108,13 +108,13 @@ Verpflichtungskodex, den die Figuren des Films anrufen, sooft ein Fremder an
 einer Schwelle steht. Die Wendung ist Nolans Erfindung; Homer gebraucht sie nie.
 Was sie wiedergibt, ist wirklich: die *xenia*, die Gastfreundschaft, die die
 homerische Gesellschaft als den Unterschied zwischen der menschlichen Welt und
-der Welt außerhalb ihrer behandelt.{{ footnote(id="1") }} Eine moderne Adaption
+der Welt außerhalb ihrer behandelt.{{ <footnote id="1" /> }} Eine moderne Adaption
 prägte ein Gesetz, und die Prägung weist geradewegs zurück auf eine echte antike
 Institution — die ihrerseits auf etwas noch Älteres weist.
 
 Diese Kette — Adaption, antike Quelle, ältere Struktur — ist der Gegenstand
 dieses Explainers. Nolan erfand diese Welt nicht. Auch Homer erfand sie nicht
-zur Gänze.{{ footnote(id="2") }} Die *Odyssee* führt ihre Kosmologie nie ein.
+zur Gänze.{{ <footnote id="2" /> }} Die *Odyssee* führt ihre Kosmologie nie ein.
 Poseidons Groll, Athenas Schirmherrschaft, Zeus' Rat, Hermes, der über das Meer
 Botengänge erledigt, Kalypso auf ihrer Insel, die Zyklopen, die Toten, die am
 Rand der Welt Blut trinken: nichts davon wird erklärt, weil man annahm, das
@@ -132,7 +132,7 @@ Mythen, die diese Götter nachweislich beerben; die Erinnerungen der Bronzezeit,
 die in den Versen eingebettet sind; und die wissenschaftliche Frage, was
 mündliche Überlieferung bewahren kann und was nicht. Erst dann, mit freigelegten
 Grabungswänden, fragt er, was die Hypothese von
-{% wiki(slug="wheel-of-heaven") %}Wheel of Heaven{% end %} in ihnen zu lesen
+{% <wiki slug="wheel-of-heaven"> %}Wheel of Heaven{% </wiki> %} in ihnen zu lesen
 vorschlägt.
 
 ## Der Sänger, nicht das Buch
@@ -196,7 +196,7 @@ hier mehr: Das Gedicht, wie wir es besitzen, ist das sichtbare Ende einer langen
 Fixierung — Verse, die nur skandieren, wenn ein vor der klassischen Zeit
 verlorener Konsonant stillschweigend wiederhergestellt wird, Formeln, die
 grammatische Fälle bewahren, welche das gesprochene Griechisch aufgegeben
-hatte.{{ footnote(id="3") }}
+hatte.{{ <footnote id="3" /> }}
 
 Für eine Untersuchung des kulturellen Gedächtnisses verändert dies das
 Instrument von Grund auf. Die *Odyssee* ist keine Zeugenaussage aus der
@@ -291,7 +291,7 @@ Beschaffenheit, und in ihrem Fall können wir die Quellen bisweilen benennen.
 ## Griechenland war keine Insel
 
 Die entscheidende Wende der
-{% wiki(slug="comparative-mythology") %}vergleichenden Forschung{% end %} des
+{% <wiki slug="comparative-mythology"> %}vergleichenden Forschung{% </wiki> %} des
 zwanzigsten Jahrhunderts zum griechischen Mythos war geographisch: Die Ägäis
 wurde nicht länger als ein abgeschlossener Behälter untersucht. Griechenland
 liegt am westlichen Ende eines Korridors — Anatolien, Zypern, die Levante,
@@ -330,18 +330,18 @@ muss — erzählt, wie das Königtum im Himmel durch Gewalt weiterging: Uranos (
 Himmel) unterdrückt seine Kinder im Innern der Erde; Kronos, der jüngste von
 ihnen, nimmt die Sichel aus der Hand seiner Mutter:
 
-{% library(book="theogony-woh", chapter=1, verse=178, verse_end=182) %}
+{% <library book="theogony-woh" chapter={1} verse={178} verse_end={182}> %}
 und der Sohn langte aus dem Hinterhalt mit seiner
 linken Hand hervor, und mit der rechten ergriff er die gewaltige Sichel,
 lang und mit gezackten Zähnen, und rasch mähte er die Scham
 seines eigenen Vaters und schleuderte sie hinter sich, dass sie
 davongetragen würden; und nicht vergeblich entflohen sie seiner Hand;
-{% end %}
+{% </library> %}
 
 Kronos wiederum, gewarnt, dass sein eigener Sohn ihn stürzen werde, verschlingt
 seine Kinder bei der Geburt — Hestia, Demeter, Hera, Hades, Poseidon —, bis Rhea
 den Säugling Zeus verbirgt, der zurückkehrt, um ihn zu stürzen
-({% libref(book="theogony-woh", chapter=1, verse=453) %}Theogonie 453–467{% end %}).
+({% <libref book="theogony-woh" chapter={1} verse={453}> %}Theogonie 453–467{% </libref> %}).
 Der Himmel, dann der krummsinnige Schnitter, dann der Sturmgott: drei
 Generationen, zwei Umstürze.
 
@@ -372,13 +372,13 @@ Handlung nach ihren eigenen gesellschaftlichen Zwängen.
 
 Nach der Titanomachie — zehn Jahren Krieg zwischen den älteren und den jüngeren
 Göttern, der den Olymp bis in die Grundfesten erschütterte
-({% libref(book="theogony-woh", chapter=1, verse=678) %}Theogonie 678–686{% end %})
+({% <libref book="theogony-woh" chapter={1} verse={678}> %}Theogonie 678–686{% </libref> %})
 — gibt Hesiod Zeus einen letzten Feind. Die Erde gebiert Typhoeus, ein Wesen mit
 „hundert Schlangenköpfen, ein schrecklicher Drache, zuckend mit dunklen Zungen"
-({% libref(book="theogony-woh", chapter=1, verse=825) %}Theogonie 825–826{% end %}),
+({% <libref book="theogony-woh" chapter={1} verse={825}> %}Theogonie 825–826{% </libref> %}),
 und der Sturmgott brennt ihn mit dem Blitz nieder, bis die Erde schmilzt „wie
 Zinn, erhitzt durch die Kunst junger Männer in wohlgebohrten Schmelztiegeln"
-({% libref(book="theogony-woh", chapter=1, verse=862) %}Theogonie 862–863{% end %}),
+({% <libref book="theogony-woh" chapter={1} verse={862}> %}Theogonie 862–863{% </libref> %}),
 und schleudert ihn in den Tartaros.
 
 Der Zweikampf von Sturmgott und schlangenartigem Ungeheuer ist das am weitesten
@@ -391,7 +391,7 @@ Handwerkergott geschmiedet und benannt hat — der Zyklus liegt nun in der eigen
 Übersetzung des Korpus in der [Bibliothek](/library/baal-cycle-woh/) vor —, und
 die ugaritische Schlange Litan, „die flüchtende Schlange, die sich windende
 Schlange", taucht ein halbes Jahrtausend später fast wortwörtlich wieder auf als
-der {% wiki(slug="leviathan") %}Leviathan{% end %} von Jesaja 27,1.{{ footnote(id="4") }}
+der {% <wiki slug="leviathan"> %}Leviathan{% </wiki> %} von Jesaja 27,1.{{ <footnote id="4" /> }}
 In Babylon ergreift Marduk die Waffen des Sturms gegen Tiamat, das urzeitliche
 Meer, und baut aus ihrem gespaltenen Leib den Himmel. Selbst die Geographie
 konvergiert: Im Lied von Ullikummi stellt sich Teschub einem ungeheuerlichen
@@ -403,12 +403,12 @@ zeigte, segelten euböische Griechen des achten Jahrhunderts unmittelbar unter
 jenem Berg hindurch. Eine Geschichte mit einer Anschrift ist eine Geschichte mit
 einem Übertragungsweg.
 
-{% info(title="Die Daten erkunden") %}
+{% <info title="Die Daten erkunden"> %}
 Die Familie des Kampfmythos — Kämpfer, Widersacher, Chaosgestalt, Waffe, Ausgang,
 über acht Überlieferungen hinweg — ist im Datensatz
 [Theomachie-Querverweise](/datasets/theomachy-crossrefs/) tabelliert, als
 herunterladbares CC0-CSV und -JSON.
-{% end %}
+{% </info> %}
 
 ### Die Versammlung der Götter
 
@@ -418,11 +418,11 @@ Versammlung der Götter, ein, um Könige zu wählen, die Flut zu bewilligen und
 Rechtsfälle zu verhandeln; ugaritische Texte versammeln „die Versammlung der
 Söhne Els" auf dem Berg Els; und die Hebräische Bibel bewahrt dieselbe
 Institution in einem Psalm, den das Korpus wiederholt in seinen
-{% wiki(slug="plurality-of-gods") %}Vielheitslesarten{% end %} untersucht hat:
+{% <wiki slug="plurality-of-gods"> %}Vielheitslesarten{% </wiki> %} untersucht hat:
 
-{% library(book="psalms", chapter=82, verse=1) %}
+{% <library book="psalms" chapter={82} verse={1}> %}
 Gott steht in der Versammlung Gottes, inmitten der Götter hält er Gericht.
-{% end %}
+{% </library> %}
 
 Die Parallele muss mit der Disziplin behandelt werden, die sie verdient. Dies ist
 nicht „derselbe Rat". Die olympische Versammlung ist ein Adelshaus, das unter
@@ -447,13 +447,13 @@ jeder einzelne Text. Hesiod erzählt, wie Zeus, erzürnt durch einen Opferbetrug
 der Menschheit das Feuer vorenthält und wie ein Mitglied der göttlichen Klasse
 das Verbot bricht:
 
-{% library(book="theogony-woh", chapter=1, verse=565, verse_end=569) %}
+{% <library book="theogony-woh" chapter={1} verse={565} verse_end={569}> %}
 Doch der gute Sohn des Iapetos täuschte ihn,
 da er den weithin sichtbaren Glanz des unermüdlichen Feuers gestohlen hatte
 in einem hohlen Fenchelstengel; und es stach ihn bis in die Tiefen des Herzens,
 Zeus, der in der Höhe donnert, und es erzürnte sein liebes Herz,
 als er unter den Menschen den weithin sichtbaren Glanz des Feuers sah.
-{% end %}
+{% </library> %}
 
 Prometheus wird mit dem Adler und der Leber bestraft; die Menschheit wird mit
 Pandora bestraft; doch das Feuer bleibt gegeben, und mit ihm — in der
@@ -469,7 +469,7 @@ wiederkehrt, ist genau: **zivilisatorisches Wissen erreicht die Menschheit aus d
 göttlichen Klasse, gegen oder am Willen ihres Herrschers vorbei, durch einen
 wohlgesinnten Insider — und die Weitergabe wird als Verbrechen behandelt.** Die
 etablierte vergleichende Forschung verbucht das Muster als ein Mythem, eines der
-bestbezeugten im {% wiki(slug="mytheme") %}Motivbestand{% end %}. Warum
+bestbezeugten im {% <wiki slug="mytheme"> %}Motivbestand{% </wiki> %}. Warum
 ausgerechnet diese Handlung, von allen Handlungen, jene sein sollte, in der so
 viele Überlieferungen übereinstimmen, ist eine Frage, die gewöhnlich
 stehenbleibt.
@@ -555,7 +555,7 @@ Entzifferung von Linear B durch Michael Ventris im Jahr 1952 trieb die
 Überlieferung tiefer: Die Tafeln von Pylos und Knossos, Verwaltungsdokumente des
 vierzehnten und dreizehnten Jahrhunderts v. Chr., verzeichnen bereits Opfergaben
 an Zeus, Hera, Hermes und — vorherrschend in Pylos, genau wie er die Theologie
-der *Odyssee* beherrscht — Poseidon.{{ footnote(id="5") }} Namen, Götter,
+der *Odyssee* beherrscht — Poseidon.{{ <footnote id="5" /> }} Namen, Götter,
 Gegenstände und Institutionen überschritten die Kluft. Das Wrack der
 bronzezeitlichen Welt wurde, in Lösung, in den Versen fortgetragen.
 
@@ -568,7 +568,7 @@ Akropolis, die Schliemann kannte, und Zerstörungsschichten — Troja VI, Troja 
 desselben Jahrhunderts kennen ein Königreich namens Wilusa in jenem Winkel
 Anatoliens, einen Vertrag mit seinem König Alaksandu, eine Macht namens Ahhiyawa
 jenseits des Meeres und, in einem Brief, einen vergangenen bewaffneten Konflikt
-„um Wilusa".{{ footnote(id="6") }} Nichts davon ist Homers Krieg. All dies ist
+„um Wilusa".{{ <footnote id="6" /> }} Nichts davon ist Homers Krieg. All dies ist
 jene Art von Sediment — ein wirklicher Ort, wirkliche Reibung, wirkliche Namen in
 ungefähr den richtigen Gestalten —, um die eine dichterische Überlieferung einen
 Krieg herum aufbauen kann.
@@ -585,7 +585,7 @@ Heldenzeitalter wussten, überschritt jene Kluft in einem einzigen Vehikel — d
 gesungenen Vers. Als das Alphabet eintraf und die Epen schließlich fixiert wurden,
 scherzte eine der frühesten überhaupt vorhandenen Alphabetinschriften, in einen
 Becher in einem Kolonialgrab auf Ischia geritzt, bereits über den Becher des
-Nestor.{{ footnote(id="7") }}
+Nestor.{{ <footnote id="7" /> }}
 
 Doch dasselbe Dossier zeigt, ebenso deutlich, was die Überlieferung mit ihrer
 Fracht anstellt. Der deutsche Ägyptologe **Jan Assmann**, dessen *Das kulturelle
@@ -603,10 +603,10 @@ abdriftet. Hesiods eigene Musen benennen im Proömium der *Theogonie* die
 erkenntnistheoretischen Bedingungen mit einer Offenheit, die kein moderner
 Quellenkritiker übertroffen hat:
 
-{% library(book="theogony-woh", chapter=1, verse=27, verse_end=28) %}
+{% <library book="theogony-woh" chapter={1} verse={27} verse_end={28}> %}
 wir wissen, viele falsche Dinge zu sagen, die echten gleichen,
 und wir wissen, wenn wir wollen, das Wahre zu verkünden.
-{% end %}
+{% </library> %}
 
 Die Kalibrierung, sorgfältig formuliert, lautet also: Die mündliche
 Epentradition bewahrt **Strukturen, Namen, Gegenstände, Beziehungen und Bilder**
@@ -635,34 +635,34 @@ Gehör — kein Urteil.
 Alles bis zu diesem Punkt ist etablierte Wissenschaft, mit ihren eigenen
 Zuversichtsgraden angegeben. Was folgt, ist es nicht, und die Übung des Korpus
 ist es, das unumwunden zu sagen: Dieser Abschnitt liest dasselbe Material durch
-den {% wiki(slug="raelism") %}raëlischen{% end %} Kanon, und sein
+den {% <wiki slug="raelism"> %}raëlischen{% </wiki> %} Kanon, und sein
 erkenntnistheoretischer Status ist `speculative` — deutende Synthese jenseits
-dessen, was irgendeine einzelne Quelle aussagt.{{ footnote(id="8") }}
+dessen, was irgendeine einzelne Quelle aussagt.{{ <footnote id="8" /> }}
 
 Der eigene Anspruch des Kanons über Griechenland ist knapp und bestimmt. In *Das
 Buch, das die Wahrheit sagt* (1974) zählt der Bote der
-{% wiki(slug="elohim") %}Elohim{% end %} die Regionen auf, in denen die Schöpfer
+{% <wiki slug="elohim"> %}Elohim{% </wiki> %} die Regionen auf, in denen die Schöpfer
 Anlagen unterhielten, und Griechenland wird genannt — mit seiner Mythologie als
 Zeugnis charakterisiert:
 
-{% library(book="the-book-which-tells-the-truth", chapter=5, verse=54) %}
+{% <library book="the-book-which-tells-the-truth" chapter={5} verse={54}> %}
 Die Kabbala ist das Buch, das der Wahrheit am nächsten ist, doch fast alle religiösen Bücher spielen mehr oder weniger deutlich auf uns an, besonders in den Ländern, in denen die Schöpfer Stützpunkte hatten: in der Kordillere der Anden, im Himalaya, in Griechenland, wo auch die Mythologie große Zeugnisse enthält, die buddhistische Religion, die islamische, die Mormonen — es würde Seiten füllen, alle Religionen und Sekten aufzuzählen, die auf mehr oder weniger dunkle Weise von unserem Werk zeugen.
-{% end %}
+{% </library> %}
 
 Nach der Darstellung des Kanons ist die griechische Mythologie also kein fremdes
 Land für das biblische Material, in dem das Korpus gewöhnlich arbeitet. Beide
 sind Ausfluss derselben Geschichte: einer kleinen, technologisch
 fortgeschrittenen Zivilisation — der Elohim, deren
-{% wiki(slug="council-of-the-eternals") %}Rat der Ewigen{% end %} unter
-{% wiki(slug="yahweh") %}Yahweh{% end %} das Erdprojekt lenkte —, ihres inneren
+{% <wiki slug="council-of-the-eternals"> %}Rat der Ewigen{% </wiki> %} unter
+{% <wiki slug="yahweh"> %}Yahweh{% </wiki> %} das Erdprojekt lenkte —, ihres inneren
 Fraktionskonflikts und der langen kulturellen Verarbeitung beider durch die
 Menschen, die sie erlebten. Das Korpus entwickelt diese Lesart systematisch im
-Eintrag {% wiki(slug="theomachy") %}Theomachie{% end %}: {% claim(type="framework", id="woh-claim-0008") %}Der Krieg zwischen einer
+Eintrag {% <wiki slug="theomachy"> %}Theomachie{% </wiki> %}: {% <claim type="framework" id="woh-claim-0008"> %}Der Krieg zwischen einer
 älteren, verdrängten Generation göttlicher Gestalten und einem jüngeren,
 etablierten Pantheon, von Griechenland bis Mesoamerika bewahrt, wird als
-gemeinsame Erinnerung an den Rat-Serpentinen-Konflikt gelesen{% end %} — den
+gemeinsame Erinnerung an den Rat-Serpentinen-Konflikt gelesen{% </claim> %} — den
 politisch-militärischen Kampf, der von der Eden-Enthüllung über die
-{% wiki(slug="great-flood") %}Große Flut{% end %} bis zur ausgehandelten
+{% <wiki slug="great-flood"> %}Große Flut{% </wiki> %} bis zur ausgehandelten
 Begnadigung reicht, quer durch das
 [Zeitalter des Krebses](/timeline/age-of-cancer/), das
 [Zeitalter der Zwillinge](/timeline/age-of-gemini/) und das
@@ -675,24 +675,24 @@ homerischen Götter verhalten sich wie eine herrschende Klasse, weil, dieser
 Lesart nach, die Überlieferung sich an eine erinnert — Räte und
 Geschäftsbereiche, Fraktionen und Günstlinge, Vorsitz und Widerspruch —; die
 institutionelle Beschaffenheit, die das ethnographische Verzeichnis immer wieder
-fand, ist die Beschaffenheit des Rates selbst. {% claim(type="speculative", id="woh-claim-0004") %}Der Nachfolgemythos — Macht, die
+fand, ist die Beschaffenheit des Rates selbst. {% <claim type="speculative" id="woh-claim-0004"> %}Der Nachfolgemythos — Macht, die
 gewaltsam zwischen Generationen der göttlichen Klasse übergeht, die Ältesten unten
 eingeschlossen — entspricht der Darstellung des Korpus von einem generationellen
 politischen Konflikt unter den Schöpfern, bei dem die besiegte Fraktion in die
-Verborgenheit getrieben wird{% end %}; die eingekerkerten Ältesten der Titanomachie und der
-{% wiki(slug="dragons") %}im Meer hausende Drache{% end %} der hebräischen
+Verborgenheit getrieben wird{% </claim> %}; die eingekerkerten Ältesten der Titanomachie und der
+{% <wiki slug="dragons"> %}im Meer hausende Drache{% </wiki> %} der hebräischen
 Propheten werden als zwei kulturelle Erinnerungen an dieselbe an den Rand
 gedrängte Partei gelesen. Das Gerüst vom Sturmgott gegen die Schlange, im obigen
 Datensatz über acht Überlieferungen hinweg tabelliert, wird als der Krieg selbst
 gelesen — Kräfte des Rates gegen die
-{% wiki(slug="serpentine-rebellion") %}Serpentinen-Fraktion{% end %} —, wobei
+{% <wiki slug="serpentine-rebellion"> %}Serpentinen-Fraktion{% </wiki> %} —, wobei
 jede Überlieferung den Konflikt in ihrem eigenen politischen Vokabular bewahrt.
 Die göttlichen Versammlungen Griechenlands, Mesopotamiens, Ugarits und des 82.
 Psalms werden als Erinnerungen an eine einzige beratende Institution gelesen,
 gesehen aus verschiedenen Provinzen ihres Zuständigkeitsbereichs. Die Vermischung
 von Mensch und Gott — Alkinoos' Verwandtschaftsanspruch, die Halbgott-Genealogien,
 die Giganten — verbindet sich mit dem
-{% wiki(slug="nephilim") %}Nephilim{% end %}-Stoff, den das Korpus in
+{% <wiki slug="nephilim"> %}Nephilim{% </wiki> %}-Stoff, den das Korpus in
 [*Die Wächter und die Nephilim*](/articles/watchers-and-the-nephilim/) behandelt;
 die Regel der Gigantomachie, dass die Giganten nur mit der Hilfe eines Sterblichen
 besiegt werden konnten, liest sich nach dieser Darstellung wie eine erinnerte
@@ -700,7 +700,7 @@ Tatsache über einen Krieg, in dem Menschen kämpften. Und Prometheus — ein Mi
 der göttlichen Klasse, das zivilisatorisches Wissen entgegen dem Verbot des
 Herrschers an die Menschheit weitergibt und dafür grausam bestraft wird — nimmt
 strukturell genau die Stellung ein, die der Kanon
-{% wiki(slug="lucifer") %}Luzifer{% end %} zuweist: den wohlgesinnten Insider,
+{% <wiki slug="lucifer"> %}Luzifer{% </wiki> %} zuweist: den wohlgesinnten Insider,
 dessen Enthüllung den ganzen Konflikt beginnt. Das Korpus liest die Wiederkehr
 genau dieser Handlung — Wissen, Verbot, Insider, Bestrafung — als das stärkste
 einzelne griechische Zeugnis, weil sie das Element ist, das sich am wenigsten als
@@ -783,7 +783,7 @@ rechtfertigt die Annahme auch. Die redliche Feststellung lautet, dass die
 verlangte Treue weit über allem liegt, was unabhängig bestätigt ist.
 
 Viertens der Einwand der
-{% wiki(slug="neo-euhemerism") %}Kategorienersetzung{% end %}, den etablierte
+{% <wiki slug="neo-euhemerism"> %}Kategorienersetzung{% </wiki> %}, den etablierte
 Religionswissenschaftler eigens gegen den Raëlismus vorgebracht haben: Susan
 Palmer, George Chryssides und Stefano Bigliardi haben jeweils, in verschiedenen
 Registern, argumentiert, dass die Übersetzung von Göttern in fortgeschrittene
@@ -830,7 +830,7 @@ wenn der Kanon recht hat, keine Überlieferung auf Erden je vergessen konnte.
 
 - [*Die Ostseite Homers*](/articles/the-east-face-of-homer/) — die zweite Hälfte dieses Paares: der Korridor altorientalischer Übertragung hinter den hier freigelegten Schichten, was die Entlehnung beweisen kann und was nicht, und die Lesart des Kanons zu Griechenland innerhalb der elohimischen Sphäre.
 - [*Der Regen über dem Helikon*](/articles/the-rain-over-helicon/) — die Methodenprüfung hinter beiden: wie M. L. West einen vergleichenden Fall über Hesiod, Homer, die Dichtkunst und die Kontaktwege hinweg abstuft und wo die belegte Übertragung endet und die Lesart des Rahmens beginnt.
-- Der Eintrag {% wiki(slug="theomachy") %}Theomachie{% end %} entfaltet die vollständige Lesart des Korpus zum Muster der Götterschlacht, einschließlich der hier zusammengefassten Abschnitte zur Titanomachie und Gigantomachie.
+- Der Eintrag {% <wiki slug="theomachy"> %}Theomachie{% </wiki> %} entfaltet die vollständige Lesart des Korpus zum Muster der Götterschlacht, einschließlich der hier zusammengefassten Abschnitte zur Titanomachie und Gigantomachie.
 - [*Das Buch, das der Wahrheit am nächsten ist*](/articles/the-book-closest-to-the-truth/) untersucht die kanonische Stelle (TBWTT 5:54), auf der die spekulative Schicht dieses Artikels ruht.
 - [*Die Wächter und die Nephilim*](/articles/watchers-and-the-nephilim/) behandelt den Stoff der Vermischung von Mensch und Gott in seinen biblischen und henochischen Formen.
 - [*Anunnaki und die Elohim*](/articles/anunnaki-and-the-elohim/) führt die Übung dieses Artikels für Mesopotamien durch.

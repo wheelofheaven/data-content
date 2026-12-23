@@ -79,7 +79,7 @@ footnotes = [
 ]
 +++
 
-Ein {% wiki(slug="idolatry") %}Götze{% end %} lässt sich am leichtesten
+Ein {% <wiki slug="idolatry"> %}Götze{% </wiki> %} lässt sich am leichtesten
 besiegen, nachdem er in ein Museum gelangt ist.
 
 Hinter Glas, abgeschnitten von Weihrauch, Prozession, Musik, Speise, Kleidung,
@@ -104,13 +104,13 @@ an, indem sie jede Schicht wieder auf bloßes Bauholz zusammenfallen lässt. Es
 ist glänzende Rhetorik. Es ist keine neutrale Ethnographie.
 
 Das ist von Bedeutung, weil dieselbe Polemik später ein noch größeres Argument
-tragen musste. Die Geschichte der {% wiki(slug="religion") %}westlichen
-Religion{% end %} wird gewöhnlich als der Sieg des
-{% wiki(slug="monotheism") %}Monotheismus{% end %} gezeichnet, **eins** über
+tragen musste. Die Geschichte der {% <wiki slug="religion"> %}westlichen
+Religion{% </wiki> %} wird gewöhnlich als der Sieg des
+{% <wiki slug="monotheism"> %}Monotheismus{% </wiki> %} gezeichnet, **eins** über
 **viele**. Israel entkam dem
-{% wiki(slug="plurality-of-gods") %}kanaanäischen Polytheismus{% end %} und
+{% <wiki slug="plurality-of-gods"> %}kanaanäischen Polytheismus{% </wiki> %} und
 entdeckte einen Gott; das Christentum machte ihn universal; der Islam läuterte
-das Ergebnis zum {% wiki(slug="hanafiyya") %}*tawhid*{% end %}, der
+das Ergebnis zum {% <wiki slug="hanafiyya"> %}*tawhid*{% </wiki> %}, der
 kompromisslosen Einheit Allahs. Auf der anderen Seite der Linie stehen die Heiden
 und Ungläubigen, die Götter vervielfachen, weil sie die Abstraktion noch nicht
 erreicht haben oder weil sie von ihr abgefallen sind. Die religiöse Landkarte
@@ -118,7 +118,7 @@ wird zur Arithmetik.
 
 Das Problem ist, dass die antiken Texte sich beharrlich weigern, richtig zu
 zählen. Das Deuteronomium kann verlangen, dass Israel allein
-{% wiki(slug="yahweh") %}Yahweh{% end %} diene, und zugleich Völker im Gedächtnis
+{% <wiki slug="yahweh"> %}Yahweh{% </wiki> %} diene, und zugleich Völker im Gedächtnis
 behalten, die anderen göttlichen Söhnen zugeteilt sind. Psalm 82 setzt Elohim in
 einen Rat und lässt ihn *inmitten der elohim* richten. Paulus kann schreiben, es
 gebe einen Gott und einen Herrn, und im selben Atemzug „viele Götter und viele
@@ -127,7 +127,7 @@ dabei seine Gegner immer wieder zugestehen lassen, dass Allah Himmel und Erde
 erschaffen hat. In jedem Fall ist die lebendige Frage nicht einfach *wie viele
 Wesen existieren?* Sie lautet: *Wem gilt der Dienst? Durch wen darf man sich
 nähern? Was darf das Abwesende vertreten? Wer besitzt Autorität? Wem gebührt das
-Verdienst der Schöpfung?*{{ footnote(id="1") }}
+Verdienst der Schöpfung?*{{ <footnote id="1" /> }}
 
 Dieser Explainer entwickelt zwei Behauptungen, und sie müssen in
 unterschiedlichem Beweisabstand gehalten werden. Die erste ist historisch:
@@ -140,11 +140,11 @@ wissenschaftliche Literatur hinter sich.
 Die zweite ist die Hypothese von Wheel of Heaven: **Der prophetische Krieg gegen
 die Götzen bewahrt womöglich eine wiederkehrende Wiederherstellung der
 Erinnerung, die die Menschen von toten Ersatzbildern weg und zurück zu ihren
-tatsächlichen Schöpfern ruft, den {% wiki(slug="elohim") %}Elohim{% end %},
-gewöhnlich durch die Autorität eines einzelnen benannten Eloha oder Boten**. {% claim(type="speculative", id="woh-claim-0011") %}Nach
+tatsächlichen Schöpfern ruft, den {% <wiki slug="elohim"> %}Elohim{% </wiki> %},
+gewöhnlich durch die Autorität eines einzelnen benannten Eloha oder Boten**. {% <claim type="speculative" id="woh-claim-0011"> %}Nach
 dieser Lesart ist der spätere einzelne, immaterielle, allgegenwärtige Gott nicht
 das, was die ältesten Polemiken verteidigten. Er ist das, was Jahrhunderte der
-Theologie aus einer konkreteren Geschichte machten.{% end %} Diese Behauptung ist
+Theologie aus einer konkreteren Geschichte machten.{% </claim> %} Diese Behauptung ist
 `speculative`. Sie ist keine gängige Bibelwissenschaft, und sie ist keine
 islamische Theologie. Ihr Wert hängt davon ab, ob sie den textlichen Rest besser
 erklärt als die Kategorien, die sie ersetzen will. Die größere kanonische
@@ -157,7 +157,7 @@ Das Wort *Monotheismus* ist jünger als das Teleskop. Es wurde von christlichen
 Philosophen in der zweiten Hälfte des siebzehnten Jahrhunderts geprägt und
 verbreitet; Henry More wird gewöhnlich der erste englische Gebrauch
 zugeschrieben. Das Wort benennt eine reale und wichtige Familie von
-Überzeugungen, aber es ist keine antike Selbstbeschreibung, die {% wiki(slug="moses") %}Mose{% end %}, Paulus und
+Überzeugungen, aber es ist keine antike Selbstbeschreibung, die {% <wiki slug="moses"> %}Mose{% </wiki> %}, Paulus und
 Mohammed teilten. Es ist ein Lineal, in einer einzigen geistigen Werkstatt
 gefertigt und rückblickend über sehr unterschiedliche religiöse Welten gelegt.
 
@@ -167,7 +167,7 @@ Eine ist Monotheismus. Mehr als eine ist Polytheismus. Die Gelehrten schufen
 Zwischenbegriffe für Befunde, die sich nicht fügen wollten. *Monolatrie* benennt
 die Verehrung eines Einzigen, während andere existieren mögen; *Henotheismus*
 benennt die Hingabe an einen höchsten Gott innerhalb einer
-Vielheit.{{ footnote(id="2") }} Doch selbst diese Ausbesserungen stellen die Zahl
+Vielheit.{{ <footnote id="2" /> }} Doch selbst diese Ausbesserungen stellen die Zahl
 in den Mittelpunkt.
 
 Ein besserer erster Zugriff ist eine Matrix:
@@ -192,7 +192,7 @@ beantworten.
 Dan McClellans jüngste Bestandsaufnahme der Kategorie nennt den *Monotheismus*
 „unklar und belastet“ und merkt an, dass er Erzählungen von zivilisatorischem
 Fortschritt und Verfall gedient hat. Mark S. Smith gelangte für die
-{% wiki(slug="hebrew-bible") %}Hebräische Bibel{% end %} zu einem genaueren
+{% <wiki slug="hebrew-bible"> %}Hebräische Bibel{% </wiki> %} zu einem genaueren
 Schluss: Dort ist der Monotheismus nicht einfach eine neue Stufe nach dem
 Polytheismus, sondern Rhetorik, die Israels ausschließliche Beziehung zu seiner
 Gottheit bekräftigt. Paula Fredriksen geht für die Antike weiter: Aussagen über
@@ -206,12 +206,12 @@ Der Dekalog beginnt nicht mit einem philosophischen Beweis. Er beginnt mit einer
 Rettung und einem Anspruch auf Zuständigkeit — dieselbe Bundeswelt, die durch das
 [Zeitalter des Widders](/timeline/age-of-aries/) verfolgt wird:
 
-{% library(book="exodus", chapter=20, verse=2, verse_end=5) %}
+{% <library book="exodus" chapter={20} verse={2} verse_end={5}> %}
 Ich bin Yahweh, dein Gott, der dich aus dem Land Ägypten herausgeführt hat, aus dem Haus der Knechtschaft.
 Du sollst keine anderen Götter neben mir haben.
 Du sollst dir kein geschnitztes Bild machen noch irgendein Abbild dessen, was oben im Himmel, was unten auf der Erde oder was in den Wassern unter der Erde ist:
 du sollst dich nicht vor ihnen niederwerfen, noch ihnen dienen.
-{% end %}
+{% </library> %}
 
 Die Abfolge ist von Bedeutung. „Ich habe dich herausgeführt“ stiftet eine
 Beziehung; „keine anderen *elohim* neben mir“ macht sie ausschließlich; das
@@ -232,7 +232,7 @@ Das Lied des Mose bewahrt den schwierigsten Befund. In der älteren Lesart von
 Deuteronomium 32,8–9, bezeugt durch eine Schriftrolle vom Toten Meer und
 griechische Zeugen, teilt der Höchste die Völker „nach der Zahl der Söhne
 Gottes“, und Yahweh empfängt Jakob als seinen zugeteilten
-Anteil.{{ footnote(id="3") }} Wenige Zeilen später opfert Israel den *shedim*,
+Anteil.{{ <footnote id="3" /> }} Wenige Zeilen später opfert Israel den *shedim*,
 Mächten, „die nicht Eloha sind“, „Göttern, die neu aufgekommen sind“. Das Gedicht
 verurteilt die Übertragung der Loyalität. Es bewohnt keinen leeren Himmel.
 [*Die Schriftrollen, die im Jahr eins erwachten*](/articles/the-scrolls-that-woke-in-year-one/)
@@ -240,12 +240,12 @@ verfolgt die Handschriftenentdeckung und die ältere Lesart „Söhne der Elohim
 Detail.
 
 Psalm 82, ein zentraler Zeuge der
-{% wiki(slug="plurality-of-gods") %}Vielheitslesart{% end %} des Korpus, lässt
+{% <wiki slug="plurality-of-gods"> %}Vielheitslesart{% </wiki> %} des Korpus, lässt
 sich noch schwerer glätten:
 
-{% library(book="psalms", chapter=82, verse=1) %}
+{% <library book="psalms" chapter={82} verse={1}> %}
 Gott steht in der Versammlung Gottes, inmitten der Götter hält er Gericht.
-{% end %}
+{% </library> %}
 
 Das Hebräische wiederholt dasselbe Nomen: *Elohim* steht in der Versammlung Els;
 inmitten der *elohim* hält er Gericht. Den angeklagten Herrschern wird gesagt:
@@ -268,7 +268,7 @@ unvergleichliche Herrschaft über einen bevölkerten Himmel bedeuten.
 ## Jesajas Axt, und was sie tatsächlich schlägt
 
 Der stärkste Fall für einen ontologischen Monotheismus tritt in der
-Exilsdichtung des {% wiki(slug="prophet") %}Propheten{% end %} Jesaja auf, den
+Exilsdichtung des {% <wiki slug="prophet"> %}Propheten{% </wiki> %} Jesaja auf, den
 Kapiteln 40–55. Hier sagt Yahweh: „Vor mir wurde kein Gott gebildet, und nach mir
 wird es keinen geben“; „Ich bin der Erste und ich bin der Letzte, und außer mir
 gibt es keinen Gott“; „Ich bin Yahweh, und es ist kein anderer.“ Das sind nicht
@@ -280,10 +280,10 @@ ermüdet an seinem Ofen. Der Zimmermann spannt eine Schnur, wählt einen Baum un
 formt eine ansprechende Menschengestalt. Die eine Hälfte des Holzes heizt sein
 Mahl. Vor der übrigen kniet er nieder:
 
-{% library(book="isaiah", chapter=44, verse=16, verse_end=17) %}
+{% <library book="isaiah" chapter={44} verse={16} verse_end={17}> %}
 Einen Teil davon verbrennt er im Feuer; mit einem Teil davon isst er Fleisch, brät einen Braten und wird satt; auch wärmt er sich und sagt: Ha! Mir ist warm, ich sehe das Feuer.
 Und aus dem Rest davon macht er einen Gott, sein geschnitztes Bild: er wirft sich davor nieder, betet es an, fleht zu ihm und sagt: Errette mich, denn du bist mein Gott.
-{% end %}
+{% </library> %}
 
 Wenn irgendein biblischer Text meint „ein Wesen existiert, und jeder angebliche
 Gott ist träge Materie“, dann dieser. Eine verantwortungsvolle These darf ihn
@@ -318,7 +318,7 @@ durchlief das *mis pi* und *pit pi*, die Waschung und Öffnung des Mundes. Sie
 wurde aus der Werkstatt an Flussufer und Obstgarten geführt, gereinigt, von ihren
 Handwerkern getrennt, gekleidet, gespeist und in einem Tempel aufgestellt.
 Beschwörungen wiesen ihre Geburt den Göttern des Handwerks zu und erklärten sie
-für „im Himmel geboren, auf Erden gemacht“.{{ footnote(id="4") }}
+für „im Himmel geboren, auf Erden gemacht“.{{ <footnote id="4" /> }}
 
 Diese letzte Spannung ist die Theologie. Jeder konnte sehen, dass menschliche
 Hände auf Erden gewirkt hatten. Der Ritus leugnete, dass diese Hände den Ursprung
@@ -377,10 +377,10 @@ Problem in sechs Versen ein. Er stimmt der korinthischen Parole zu, dass „ein
 Götze nichts ist in der Welt“ und dass „es keinen anderen Gott gibt als einen
 einzigen“. Eine moderne Zusammenfassung hört dort auf. Paulus nicht:
 
-{% library(book="1-corinthians", chapter=8, verse=5, verse_end=6) %}
+{% <library book="1-corinthians" chapter={8} verse={5} verse_end={6}> %}
 Denn wenn es tatsächlich sogenannte Götter gibt, sei es im Himmel oder auf Erden — wie es ja viele Götter und viele Herren gibt —,
 so ist doch für uns ein Gott, der Vater, von dem alle Dinge sind und wir für ihn; und ein Herr, Jesus Christus, durch den alle Dinge sind und wir durch ihn.
-{% end %}
+{% </library> %}
 
 Die beiden Worte, die die historische Arbeit leisten, sind **„für uns“.** Paulus
 stellt die vielen dem einen Gott und einen Herrn der Gemeinschaft gegenüber.
@@ -408,11 +408,11 @@ und Richter neu.
 
 ## Islam als Wiedergewinnung, nicht als Erfindung
 
-Hier wird der {% wiki(slug="muhammad") %}frühe Islam{% end %} mehr als nur ein
+Hier wird der {% <wiki slug="muhammad"> %}frühe Islam{% </wiki> %} mehr als nur ein
 weiteres Beispiel. Der Koran stellt Mohammed nicht als Erfinder einer besseren
 Metaphysik dar. Er stellt ihn dar als einen, der die Menschheit an einen
 ursprünglichen Bund erinnert, frühere Boten bestätigt und der *millat Ibrahim*
-folgt, der Religion {% wiki(slug="abraham") %}Abrahams{% end %}.
+folgt, der Religion {% <wiki slug="abraham"> %}Abrahams{% </wiki> %}.
 
 Der zentrale Vers ist kategorisch:
 
@@ -431,7 +431,7 @@ Die früheste Biographie entfaltet dasselbe Wiederherstellungsdrama. Ibn Isḥā
 vier Suchende befinden, dass die Quraisch „die Religion ihres Vaters Abraham“
 verdorben haben. Sie verwerfen den Stein, um den ihr Volk zieht, weil er „weder
 hören noch sehen, weder schaden noch helfen“ konnte, und reisen auf der Suche
-nach der {% wiki(slug="hanafiyya") %}Hanafiyya{% end %}. Die Episode wurde in der
+nach der {% <wiki slug="hanafiyya"> %}Hanafiyya{% </wiki> %}. Die Episode wurde in der
 Gestalt, die wir besitzen, mehr als ein Jahrhundert nach Mohammed
 niedergeschrieben, und Mun'im Sirry hat gezeigt, dass *hanif* eine unbeständigere
 Vorgeschichte hatte, als die spätere saubere Glosse „ursprünglicher Monotheist“
@@ -442,11 +442,11 @@ Auch die abrahamitisch-ismaelitische Verbindung beginnt im siebten Jahrhundert
 nicht aus dem Nichts. Der christliche Historiker Sozomenos aus dem fünften
 Jahrhundert stellt die Sarazenen als Nachkommen Ismaels dar, vermerkt ihre
 Beschneidung und ihren Verzicht auf Schweinefleisch und sagt, ihre Vorfahren
-hätten die Götter benachbarter Völker übernommen.{{ footnote(id="5") }} Sein
+hätten die Götter benachbarter Völker übernommen.{{ <footnote id="5" /> }} Sein
 Bericht stützt den vorislamischen Umlauf einer arabisch-ismaelitischen
 Genealogie. Er stützt keine gerade biologische Linie von Hagar durch jede
 arabische Gruppe hindurch bis zu den
-{% wiki(slug="nabataeans") %}Nabatäern{% end %}, und dieser Artikel verlangt keine
+{% <wiki slug="nabataeans"> %}Nabatäern{% </wiki> %}, und dieser Artikel verlangt keine
 solche. Eine erinnerte Abstammung kann Identität ordnen, ohne als moderner
 Stammbaum zu fungieren.
 
@@ -514,7 +514,7 @@ erste ganze Zahl.
 Spätere muslimische Theologen machten diese Ordnung metaphysisch gewaltig. Khalil
 Andanis Überblick zeigt, dass *tawhid* zu einem Feld der Debatte über göttliche
 Einfachheit, Attribute, Verursachung, Verkörperung, Transzendenz und Fürsprache
-wurde.{{ footnote(id="6") }} Die Muʿtazila sprach Gott physische und zeitliche
+wurde.{{ <footnote id="6" /> }} Die Muʿtazila sprach Gott physische und zeitliche
 Eigenschaften ab; die Aschʿariten bejahten ewige Attribute, ohne sie zu getrennten
 Göttern zu machen; Philosophen bestimmten Gott als notwendiges Sein; ismailitische
 Denker trieben die göttliche Einheit über die gewöhnliche Prädikation hinaus;
@@ -530,20 +530,20 @@ Zugang unter geringere Wesen und ihre Objekte verteilt werden konnten.
 ## Die Umkehrung durch Wheel of Heaven
 
 Innerhalb des [Zeitalters des Wassermanns](/timeline/age-of-aquarius/) beginnt
-der Kanon von Wheel of Heaven damit, die spätere Übereinkunft umzukehren. {% claim(type="framework", id="woh-claim-0009") %}Er nimmt
+der Kanon von Wheel of Heaven damit, die spätere Übereinkunft umzukehren. {% <claim type="framework" id="woh-claim-0009"> %}Er nimmt
 die antike Pluralität an und verwirft die übernatürliche Kategorie. Die Elohim
-sind viele, endliche, verkörperte Schöpfer.{% end %} Yahweh ist ein benanntes Individuum
-und {% wiki(slug="council-of-the-eternals") %}institutioneller Präsident{% end %}, nicht das Sein selbst. Gabriel oder Jibril wird
+sind viele, endliche, verkörperte Schöpfer.{% </claim> %} Yahweh ist ein benanntes Individuum
+und {% <wiki slug="council-of-the-eternals"> %}institutioneller Präsident{% </wiki> %}, nicht das Sein selbst. Gabriel oder Jibril wird
 als ein Bote gelesen, der am prophetischen Kontakt beteiligt ist, nicht als eine
 immaterielle Spezies, die zwischen Schöpfung und Schöpfer
-schwebt.{{ footnote(id="7") }}
+schwebt.{{ <footnote id="7" /> }}
 
 Sein zentraler Anspruch über den Götzendienst erscheint genau in der mit Abraham
 verbundenen Epoche:
 
-{% library(book="the-book-which-tells-the-truth", chapter=3, verse=4) %}
+{% <library book="the-book-which-tells-the-truth" chapter={3} verse={4}> %}
 Doch die Menschen, die nach der Zerstörung der Intelligentesten und von Zentren des Fortschritts wie Sodom und Gomorra in einen sehr primitiven Zustand zurückgefallen waren, begannen törichterweise, Steinbrocken und Götzen anzubeten, und vergaßen, wer sie erschaffen hatte.
-{% end %}
+{% </library> %}
 
 Der Schlusssatz liefert den Rahmen: **und vergaßen, wer sie erschaffen hatte**.
 Der Fehler ist nicht der Glaube, die Wirklichkeit enthalte zu viele mächtige
@@ -559,9 +559,9 @@ worden, gekreuztes Holz anzubeten, obwohl „ein Kreuz nicht der Christus ist“
 [*Die Wette des Übersetzers*](/articles/the-translators-wager/) untersucht diese
 Verwandlung vom Plural zum Singular quer durch moderne literalistische Lesarten.
 
-{% library(book="the-book-which-tells-the-truth", chapter=5, verse=21) %}
+{% <library book="the-book-which-tells-the-truth" chapter={5} verse={21}> %}
 Ihre Irrtümer sind jedoch groß, besonders der, zu viel des Übernatürlichen in die Wahrheit gelegt zu haben, die biblischen Schriften schlecht übersetzt zu haben, indem man in den gebräuchlichen Bibeln den Begriff Elohim, der die Schöpfer bezeichnet, durch Gott ersetzte, einen Begriff im Singular, wo doch Elohim im Hebräischen der Plural von Eloha ist, und so die Schöpfer in einen einzigen unbegreiflichen Gott verwandelte. Die anderen Irrtümer bestehen darin, die Menschen ein Stück Holz anbeten zu lassen, das zum Gedenken an Jesus Christus in ein Kreuz gefügt wurde. Ein Kreuz ist nicht der Christus. Ein gekreuztes Stück Holz bedeutet nichts.
-{% end %}
+{% </library> %}
 
 Dies ist keine nebensächliche Analogie. Es ist die Theorie des Kanons von der
 Religionsgeschichte:
@@ -602,7 +602,7 @@ of Heaven kann daher sagen, dass der Eingriff des Islam **in seiner Funktion
 korrigierend** war, während er sich von seiner **theologischen Selbstdeutung**
 unterscheidet. Er lenkte die Aufmerksamkeit von machtlosen Kultobjekten und nicht
 autorisierten Mittlern zurück zur Quelle der Schöpfung; der Kanon bietet sodann
-eine andere Darstellung dessen, was diese Quelle war.{{ footnote(id="8") }}
+eine andere Darstellung dessen, was diese Quelle war.{{ <footnote id="8" /> }}
 
 ## Was diese Lesart erklärt
 
@@ -624,7 +624,7 @@ tun, was lebendige Repräsentanten und erinnerte Schöpfer angeblich taten.
 **Sie erklärt die wiederkehrende Grammatik der Wiederherstellung.** Abraham steht
 am Rand des [Zeitalters des Stiers](/timeline/age-of-taurus/); Mose führt Israel
 im [Zeitalter des Widders](/timeline/age-of-aries/) nach dem Kalb zum Bund zurück;
-Propheten werfen dem Volk das Vergessen vor; {% wiki(slug="jesus") %}Jesus{% end %} ruft seine Hörer zu den
+Propheten werfen dem Volk das Vergessen vor; {% <wiki slug="jesus"> %}Jesus{% </wiki> %} ruft seine Hörer zu den
 gewichtigeren Anliegen des Gesetzes zurück; und der Koran nennt, innerhalb des
 [Zeitalters der Fische](/timeline/age-of-pisces/), Abraham weder Jude noch Christ
 und gebietet Mohammed, seiner Religion zu folgen. Neue Botschaften geben sich als
@@ -674,11 +674,11 @@ als über das, was die Bildverehrung ersetzte. G. R. Hawtings Arbeit spricht
 dieselbe Warnung für den Islam aus: Polemische „Beigeseller“ lassen sich nicht
 einfach in eine fotografische Darstellung der vorislamischen Religion verwandeln.
 
-**Der dritte Einwand ist die {% wiki(slug="neo-euhemerism") %}Kategorienersetzung{% end %}.** „Gott“ durch
+**Der dritte Einwand ist die {% <wiki slug="neo-euhemerism"> %}Kategorienersetzung{% </wiki> %}.** „Gott“ durch
 „fortgeschrittenes Wesen“ zu ersetzen gewinnt nicht automatisch Geschichte
 zurück. Es mag bloß die antike Mythologie in die Prestigesprache der
 technologischen Gegenwart übersetzen. Susan Palmer und George Chryssides
-beschreiben genau diesen Vorgang im {% wiki(slug="raelism") %}Raëlismus{% end %}:
+beschreiben genau diesen Vorgang im {% <wiki slug="raelism"> %}Raëlismus{% </wiki> %}:
 Übernatürliche Erzählungen werden zu wissenschaftlichen Erzählungen, während sie
 die religiöse Struktur beibehalten. Stefano Bigliardi treibt die Kritik weiter und
 argumentiert, dass die Bewegung sich wissenschaftliche Autorität bereitwilliger
@@ -767,4 +767,4 @@ nicht notwendigerweise den Himmel. Sie räumten die Sichtlinie frei.
 - [*Die Religion der Religionen*](/articles/the-religion-of-religions/) entfaltet das vollständige kanonische Modell von Offenbarung, Wiedergewinnung und institutioneller Überlast.
 - [*Die Wette des Übersetzers*](/articles/the-translators-wager/) verfolgt den sprachlichen Weg, auf dem das plurale *Elohim* zum singularischen „Gott“ wurde.
 - [*Waren die ersten Moscheen nach Petra ausgerichtet?*](/articles/the-first-mosques-faced-petra-not-mecca/) legt das Begleitargument über die Hanafiyya und die frühe islamische Geographie dar.
-- Die Einträge {% wiki(slug="monotheism") %}Monotheismus{% end %}, {% wiki(slug="idolatry") %}Götzendienst{% end %} und {% wiki(slug="plurality-of-gods") %}Götter-Vielheit{% end %} bieten kompakte Nachschlageversionen der drei Hauptkategorien des Artikels.
+- Die Einträge {% <wiki slug="monotheism"> %}Monotheismus{% </wiki> %}, {% <wiki slug="idolatry"> %}Götzendienst{% </wiki> %} und {% <wiki slug="plurality-of-gods"> %}Götter-Vielheit{% </wiki> %} bieten kompakte Nachschlageversionen der drei Hauptkategorien des Artikels.

@@ -34,16 +34,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Capital caravanera nabatea excavada en la roca; Patrimonio de la Humanidad de la UNESCO; centro geográfico de la hipótesis de Petra-como-Meca-original"
-location = "Wadi Musa, gobernación de Ma'an, sur de Jordania; aproximadamente 1.080 km al norte de la actual La Meca"
-nabataean_name = "רקמו (Raqmū / Reqem), la designación propia del reino; 'Petra' (πέτρα, 'roca') es el nombre grecorromano"
-flourished = "c. siglo IV a. e. c. – siglo II e. c. como capital nabatea; anexionada por Roma en el 106 e. c. (Provincia Arabia); declinó tras el terremoto del 363 e. c. y posteriores"
-mainstream_status = "Capital del reino nabateo; importante ciudad caravanera helenístico-romana; población mixta pagana-cristiana hasta la era bizantina"
-hypothesis = "El argumento de Dan Gibson (Qur'anic Geography 2011; Let the Stones Speak 2023) de que Petra fue la ciudad santa original, la quibla y el foco de peregrinación del islam temprano antes de que el santuario fuera reubicado en el Hiyaz"
-principal_evidence = "Orientaciones de quibla hacia Petra en las mezquitas tempranas (1–c.100 AH); ausencia de La Meca en la Geografía de Ptolomeo; las irregulares medidas de la Kaaba de al-Azraqī; sustrato arameo-nabateo del árabe coránico"
-principal_critic = "David A. King — las orientaciones de quibla reflejan una alineación de 'dirección sagrada' no geográfica (folclórico-astronómica) hacia la Kaaba, no una orientación hacia Petra"
-framework_reading = "Abordada, no adoptada: de ser correcta, reubica la geografía de la Hanafiyya (religión de Abraham) en la capital nabatea; converge con la lectura del corpus del islam temprano como un movimiento de restauración abrahámica en la Era de Piscis"
-distinguished_from = "La Meca hiyazí de la tradición islámica de la corriente principal; el revisionismo maximalista de Hagarism de Crone y Cook; el modelo de quibla folclórico-astronómico de King"
+rows = [
+    ["type", "Capital caravanera nabatea excavada en la roca; Patrimonio de la Humanidad de la UNESCO; centro geográfico de la hipótesis de Petra-como-Meca-original"],
+    ["location", "Wadi Musa, gobernación de Ma'an, sur de Jordania; aproximadamente 1.080 km al norte de la actual La Meca"],
+    ["nabataean_name", "רקמו (Raqmū / Reqem), la designación propia del reino; 'Petra' (πέτρα, 'roca') es el nombre grecorromano"],
+    ["flourished", "c. siglo IV a. e. c. – siglo II e. c. como capital nabatea; anexionada por Roma en el 106 e. c. (Provincia Arabia); declinó tras el terremoto del 363 e. c. y posteriores"],
+    ["mainstream_status", "Capital del reino nabateo; importante ciudad caravanera helenístico-romana; población mixta pagana-cristiana hasta la era bizantina"],
+    ["hypothesis", "El argumento de Dan Gibson (Qur'anic Geography 2011; Let the Stones Speak 2023) de que Petra fue la ciudad santa original, la quibla y el foco de peregrinación del islam temprano antes de que el santuario fuera reubicado en el Hiyaz"],
+    ["principal_evidence", "Orientaciones de quibla hacia Petra en las mezquitas tempranas (1–c.100 AH); ausencia de La Meca en la Geografía de Ptolomeo; las irregulares medidas de la Kaaba de al-Azraqī; sustrato arameo-nabateo del árabe coránico"],
+    ["principal_critic", "David A. King — las orientaciones de quibla reflejan una alineación de 'dirección sagrada' no geográfica (folclórico-astronómica) hacia la Kaaba, no una orientación hacia Petra"],
+    ["framework_reading", "Abordada, no adoptada: de ser correcta, reubica la geografía de la Hanafiyya (religión de Abraham) en la capital nabatea; converge con la lectura del corpus del islam temprano como un movimiento de restauración abrahámica en la Era de Piscis"],
+    ["distinguished_from", "La Meca hiyazí de la tradición islámica de la corriente principal; el revisionismo maximalista de Hagarism de Crone y Cook; el modelo de quibla folclórico-astronómico de King"],
+]
 +++
 
 **Petra** (griego <span class="arabic">Πέτρα</span> *Pétra*, «roca»; arameo nabateo <span class="arabic">רקמו</span> *Raqmū*; hebreo <span class="arabic">רֶקֶם</span> *Reqem*; árabe <span class="arabic">ٱلْبَتْرَاء</span> *al-Batrāʾ*) es la capital excavada en la roca del reino **nabateo** en el sur de la actual Jordania. En el marco Wheel of Heaven se aborda en dos registros distintos que deben mantenerse separados. El primero es la ciudad incontrovertida por la corriente principal: la capital caravanera helenístico-romana de los nabateos, anexionada por Roma en el 106 e. c., abandonada como centro importante en la antigüedad tardía y redescubierta para la erudición europea por Johann Ludwig Burckhardt en 1812. El segundo es Petra como centro geográfico de una **hipótesis revisionista** —asociada principalmente con el investigador canadiense **Dan Gibson**— que sostiene que Petra, y no la ciudad hiyazí hoy llamada **La Meca**, fue la ciudad santa original, la *quibla* (dirección de la oración) y el foco de peregrinación del islam temprano.
@@ -110,7 +112,7 @@ Esta es la hebra que el corpus encuentra más generativa, porque la lectura Whee
 
 ## En el marco Wheel of Heaven
 
-La posición del marco respecto de la hipótesis de Petra es **abordarla, no adoptarla**. El corpus no afirma que Petra fuera la Meca original; trata el argumento de Gibson como una lectura revisionista seria cuyo valor de verdad está sin resolver, y declina reescribir las entradas canónicas existentes —[Mahoma](../muhammad/), con su nacimiento hiyazí y la Cueva de Hira, y [Abraham](../abraham/)— en torno a él. {% claim(type="speculative", id="woh-claim-0024") %}Lo que el marco sí hace es registrar la *implicación*: si Gibson tiene razón, la geografía de la restauración de la Hanafiyya se sitúa en la capital nabatea, y varios rasgos que el corpus ya rastrea adquieren un escenario más nítido.{% end %}
+La posición del marco respecto de la hipótesis de Petra es **abordarla, no adoptarla**. El corpus no afirma que Petra fuera la Meca original; trata el argumento de Gibson como una lectura revisionista seria cuyo valor de verdad está sin resolver, y declina reescribir las entradas canónicas existentes —[Mahoma](../muhammad/), con su nacimiento hiyazí y la Cueva de Hira, y [Abraham](../abraham/)— en torno a él. {% <claim type="speculative" id="woh-claim-0024"> %}Lo que el marco sí hace es registrar la *implicación*: si Gibson tiene razón, la geografía de la restauración de la Hanafiyya se sitúa en la capital nabatea, y varios rasgos que el corpus ya rastrea adquieren un escenario más nítido.{% </claim> %}
 
 - **La lectura de la restauración abrahámica.** El corpus lee el pacto abrahámico como un programa de recuperación y las tradiciones posabrahámicas como desarrollos sucesivos «cultivados por la alianza». La autocomprensión del islam temprano como la religión redescubierta de Abraham encaja directamente con este patrón, y un escenario en Petra —con un altar central atribuido a Abraham e Ismael— daría al patrón un lugar concreto.
 - **El contexto de la Era de Piscis.** La carrera de Mahoma cae en la [Era de Piscis](../../timeline/age-of-pisces/) temprana a media, que el corpus lee como el período de amplia transmisión cultural del mensaje operativo a través de las regiones civilizatorias. La reubicación y reformulación de una tradición de santuario a lo largo del primer siglo islámico es consistente con la imagen más amplia del corpus de tradiciones editadas y consolidadas en la transmisión.

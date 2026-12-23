@@ -25,20 +25,22 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "美国武装部队第六个、也是最年轻的军种；成立于 2019 年 12 月 20 日；隶属空军部；使命聚焦于太空领域的军事行动"
-establishment_date = "2019 年 12 月 20 日，通过唐纳德·特朗普总统签署的《2020 财年国防授权法》成立"
-predecessor = "Air Force Space Command (1982-2019; subsumed into USSF)"
-parent_department = "空军部（与隶属海军部的美国海军陆战队情形相仿）"
-principal_commands = "太空作战司令部（SpOC）；太空系统司令部（SSC）；太空训练与战备司令部（STARCOM）"
-service_member_designation = "守护者（Guardians，2020 年 12 月 18 日采用）"
-principal_missions = "卫星运行；导弹预警与导弹防御支援；太空态势感知；GPS 运行；进攻性与防御性太空作战；太空领域感知"
-fy2024_budget = "约 300 亿美元（高于 2020 年成立时的 154 亿美元）"
-international_parallels = "俄罗斯空天军的太空部队（2015）；中国人民解放军航天部队（2024 年，由 2015 年组建的解放军战略支援部队改组而来）；法国太空司令部（Commandement de l'espace，2019）；英国太空司令部（2021）"
-bipartisan_continuity = "成立于特朗普第一届政府时期（2017–2021）；在拜登政府时期（2021–2025）得到维持与扩充；在特朗普第二届政府时期（2025 年至今）延续"
-uap_disclosure_intersection = "成立于 2017–2024 年 UAP 披露浪潮期间；其太空领域感知使命与 UAP 探测能力有所重叠，但文集将其成立解读为普通的军事改组，而非为披露做准备"
-corpus_position = "有据可查的主流军事发展，作描述性讨论；把该军种与 UAP 回收联系起来的另类飞碟学「秘密太空计划」主张被标为思辨性的，缺乏文献支持；雷尔派正典并未把太空军作为主要内容"
-distinguished_from = "NASA（民用航天机构）；2019 年之前在太空领域活动的美国各军种；更广的 UAP 掩盖与披露问题（见「军方对外星生物学的掩盖」条目）"
-status_in_framework = "有据可查的当代发展，与本框架关联较浅；处于正典的边缘，正典自身对披露问题的回答是大使馆，而非任何军种"
+rows = [
+    ["type", "美国武装部队第六个、也是最年轻的军种；成立于 2019 年 12 月 20 日；隶属空军部；使命聚焦于太空领域的军事行动"],
+    ["establishment_date", "2019 年 12 月 20 日，通过唐纳德·特朗普总统签署的《2020 财年国防授权法》成立"],
+    ["predecessor", "Air Force Space Command (1982-2019; subsumed into USSF)"],
+    ["parent_department", "空军部（与隶属海军部的美国海军陆战队情形相仿）"],
+    ["principal_commands", "太空作战司令部（SpOC）；太空系统司令部（SSC）；太空训练与战备司令部（STARCOM）"],
+    ["service_member_designation", "守护者（Guardians，2020 年 12 月 18 日采用）"],
+    ["principal_missions", "卫星运行；导弹预警与导弹防御支援；太空态势感知；GPS 运行；进攻性与防御性太空作战；太空领域感知"],
+    ["fy2024_budget", "约 300 亿美元（高于 2020 年成立时的 154 亿美元）"],
+    ["international_parallels", "俄罗斯空天军的太空部队（2015）；中国人民解放军航天部队（2024 年，由 2015 年组建的解放军战略支援部队改组而来）；法国太空司令部（Commandement de l'espace，2019）；英国太空司令部（2021）"],
+    ["bipartisan_continuity", "成立于特朗普第一届政府时期（2017–2021）；在拜登政府时期（2021–2025）得到维持与扩充；在特朗普第二届政府时期（2025 年至今）延续"],
+    ["uap_disclosure_intersection", "成立于 2017–2024 年 UAP 披露浪潮期间；其太空领域感知使命与 UAP 探测能力有所重叠，但文集将其成立解读为普通的军事改组，而非为披露做准备"],
+    ["corpus_position", "有据可查的主流军事发展，作描述性讨论；把该军种与 UAP 回收联系起来的另类飞碟学「秘密太空计划」主张被标为思辨性的，缺乏文献支持；雷尔派正典并未把太空军作为主要内容"],
+    ["distinguished_from", "NASA（民用航天机构）；2019 年之前在太空领域活动的美国各军种；更广的 UAP 掩盖与披露问题（见「军方对外星生物学的掩盖」条目）"],
+    ["status_in_framework", "有据可查的当代发展，与本框架关联较浅；处于正典的边缘，正典自身对披露问题的回答是大使馆，而非任何军种"],
+]
 +++
 
 **The U.S. Space Force** (USSF) is the sixth and youngest branch of the United
@@ -196,11 +198,11 @@ limits.
 
 Skeptics of the ufological readings make the straightforward point that a
 documented military bureaucracy needs no exotic explanation, and that the burden
-of proof for any "secret space program" claim has not been met. {% claim(type="inferred", id="woh-claim-0057") %}The framework
+of proof for any "secret space program" claim has not been met. {% <claim type="inferred" id="woh-claim-0057"> %}The framework
 agrees on the essentials: it distinguishes what is established — a mundane
 military branch, founded for stated and sufficient reasons — from what is
 speculative — any covert UAP mission — and it declines to let the second borrow
-credibility from the first.{% end %} That discipline, reporting the documented and
+credibility from the first.{% </claim> %} That discipline, reporting the documented and
 flagging the speculative as speculative, is the whole of the corpus's interest in
 the Space Force.
 

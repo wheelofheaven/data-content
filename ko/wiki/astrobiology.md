@@ -26,15 +26,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "우주에서 생명의 기원, 진화, 분포, 미래를 연구하는 과학 분야. Wheel of Heaven 체계가 유도 범종설의 관점에서 읽는 주류 학문"
-discipline_founding = "*Exobiology*(외계생물학)는 1960년 조슈아 레더버그가 만든 용어. NASA 외계생물학 프로그램은 1959–1960년에 설립. *astrobiology*(우주생물학)는 1990년대에 일반화되었고, NASA 우주생물학 연구소 설립(1998)으로 공식화되었습니다"
-principal_methodological_constraint = "상디의 단일 데이터 문제(1970): 생물학에는 지구 생명이라는 단 하나의 사례만 있으므로, 거기서 끌어낸 일반 법칙은 두 번째 사례가 발견되거나 제공될 때까지 잠정적입니다"
-principal_research_methods = "관측 천문학과 대기 분광학, 행성 조건과 전생물 화학의 실험실 시뮬레이션, 현장 측정(화성 탐사차, 유로파 클리퍼), 이론적 모델링, 운석 분석, 극한 생물학"
-principal_contemporary_programs = "외계 행성 탐지(케플러, TESS, JWST), 화성 임무(큐리오시티, 퍼서비어런스), 유로파 클리퍼(2024년 발사), SETI(앨런 망원경 배열, 브레이크스루 리슨), 생명 기원 연구(RNA 세계, 열수 분출구, 대사 우선설)"
-principal_pre_modern_history = "그리스 원자론자들(아낙사고라스, 데모크리토스, 에피쿠로스, 루크레티우스), 중세 이슬람 사상(알킨디, 알비루니), 르네상스의 세계 복수성 전통(니콜라우스 쿠자누스, 브루노, 케플러), 근대 초기 저술가들(퐁트넬, 하위헌스), 19세기의 플라마리옹"
-corpus_position = "주류 우주생물학을 정당한 과학으로 다룹니다. 이 체계는 지구 생명을 엘로힘이 설계한 작품 — 유도 범종설(크릭과 오겔, 1973)의 구체적 형태 — 으로 읽되, 이 해석이 과학적 기준으로 독립적으로 검증되지 않았음을 인정합니다"
-distinguished_from = "SETI(기술 신호 탐색, 우주생물학의 일부), UFO/UAP 연구(별개의 증거 영역), 고대 우주인 가설(현대가 아닌 역사적 증거), 이종생물학(지구와 다른 생화학의 설계)"
-status_in_framework = "코퍼스의 창조 주장을 가장 직접적으로 다루는 현대 과학 학문. 이 체계가 유도 범종설 해석을 위치시키는 분야"
+rows = [
+    ["type", "우주에서 생명의 기원, 진화, 분포, 미래를 연구하는 과학 분야. Wheel of Heaven 체계가 유도 범종설의 관점에서 읽는 주류 학문"],
+    ["discipline_founding", "*Exobiology*(외계생물학)는 1960년 조슈아 레더버그가 만든 용어. NASA 외계생물학 프로그램은 1959–1960년에 설립. *astrobiology*(우주생물학)는 1990년대에 일반화되었고, NASA 우주생물학 연구소 설립(1998)으로 공식화되었습니다"],
+    ["principal_methodological_constraint", "상디의 단일 데이터 문제(1970): 생물학에는 지구 생명이라는 단 하나의 사례만 있으므로, 거기서 끌어낸 일반 법칙은 두 번째 사례가 발견되거나 제공될 때까지 잠정적입니다"],
+    ["principal_research_methods", "관측 천문학과 대기 분광학, 행성 조건과 전생물 화학의 실험실 시뮬레이션, 현장 측정(화성 탐사차, 유로파 클리퍼), 이론적 모델링, 운석 분석, 극한 생물학"],
+    ["principal_contemporary_programs", "외계 행성 탐지(케플러, TESS, JWST), 화성 임무(큐리오시티, 퍼서비어런스), 유로파 클리퍼(2024년 발사), SETI(앨런 망원경 배열, 브레이크스루 리슨), 생명 기원 연구(RNA 세계, 열수 분출구, 대사 우선설)"],
+    ["principal_pre_modern_history", "그리스 원자론자들(아낙사고라스, 데모크리토스, 에피쿠로스, 루크레티우스), 중세 이슬람 사상(알킨디, 알비루니), 르네상스의 세계 복수성 전통(니콜라우스 쿠자누스, 브루노, 케플러), 근대 초기 저술가들(퐁트넬, 하위헌스), 19세기의 플라마리옹"],
+    ["corpus_position", "주류 우주생물학을 정당한 과학으로 다룹니다. 이 체계는 지구 생명을 엘로힘이 설계한 작품 — 유도 범종설(크릭과 오겔, 1973)의 구체적 형태 — 으로 읽되, 이 해석이 과학적 기준으로 독립적으로 검증되지 않았음을 인정합니다"],
+    ["distinguished_from", "SETI(기술 신호 탐색, 우주생물학의 일부), UFO/UAP 연구(별개의 증거 영역), 고대 우주인 가설(현대가 아닌 역사적 증거), 이종생물학(지구와 다른 생화학의 설계)"],
+    ["status_in_framework", "코퍼스의 창조 주장을 가장 직접적으로 다루는 현대 과학 학문. 이 체계가 유도 범종설 해석을 위치시키는 분야"],
+]
 +++
 
 **Astrobiology** is the scientific study of life in the universe — its origin,
@@ -160,8 +162,8 @@ mainstream astrobiology and the Wheel of Heaven reading reach for the same words
 
 ## The Wheel of Heaven reading
 
-{% claim(type="inferred", id="woh-claim-0067") %}The framework's account of terrestrial life is, in scientific vocabulary, a
-specific and detailed version of directed panspermia.{% end %}
+{% <claim type="inferred" id="woh-claim-0067"> %}The framework's account of terrestrial life is, in scientific vocabulary, a
+specific and detailed version of directed panspermia.{% </claim> %}
 
 On the reading developed from the [Raëlian](../raelism/) source material, life on
 Earth did not arise from unguided chemistry. It was **designed and synthesised**

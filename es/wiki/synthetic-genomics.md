@@ -26,14 +26,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Subdisciplina de ingeniería dentro de la ingeniería de la vida dedicada al diseño y la síntesis de genomas completos"
-parent_field = "Ingeniería de la vida"
-sister_fields = "Ingeniería genética; biología sintética; xenobiología"
-distinguishing_feature = "Opera a la escala de genomas completos y no a la de subsistemas o genes individuales"
-foundational_milestones = "Síntesis química del genoma del fago φX174 (Smith, Hutchison y Venter, 2003); síntesis del genoma de *Mycoplasma genitalium* (Gibson y colaboradores, 2008); JCVI-syn1.0, primera célula con un genoma totalmente sintético (Gibson y colaboradores, 2010); JCVI-syn3.0, primera célula sintética mínima, 473 genes (Hutchison y colaboradores, 2016); JCVI-syn3A, plataforma estabilizada de célula mínima (Pelletier y colaboradores, 2021); Sc2.0, genoma sintético de *Saccharomyces cerevisiae* (consorcio internacional, 2011–hoy)"
-key_techniques = "Ensamblaje jerárquico de oligonucleótidos sintéticos; trasplante de genomas; la levadura como huésped para el ensamblaje del ADN; síntesis de cromosomas completos"
-current_status = "Disciplina científica activa; los genomas bacterianos completos se sintetizan ya de forma rutinaria; el trabajo con genomas eucariotas sigue en curso; aún no se ha logrado la síntesis de genomas multicelulares"
-framework_significance = "La subdisciplina cuya escala operativa (la construcción de organismos completos a partir de una secuencia diseñada) coincide más directamente con la escala de la obra de los Elohim descrita en el material de fuente"
+rows = [
+    ["type", "Subdisciplina de ingeniería dentro de la ingeniería de la vida dedicada al diseño y la síntesis de genomas completos"],
+    ["parent_field", "Ingeniería de la vida"],
+    ["sister_fields", "Ingeniería genética; biología sintética; xenobiología"],
+    ["distinguishing_feature", "Opera a la escala de genomas completos y no a la de subsistemas o genes individuales"],
+    ["foundational_milestones", "Síntesis química del genoma del fago φX174 (Smith, Hutchison y Venter, 2003); síntesis del genoma de *Mycoplasma genitalium* (Gibson y colaboradores, 2008); JCVI-syn1.0, primera célula con un genoma totalmente sintético (Gibson y colaboradores, 2010); JCVI-syn3.0, primera célula sintética mínima, 473 genes (Hutchison y colaboradores, 2016); JCVI-syn3A, plataforma estabilizada de célula mínima (Pelletier y colaboradores, 2021); Sc2.0, genoma sintético de *Saccharomyces cerevisiae* (consorcio internacional, 2011–hoy)"],
+    ["key_techniques", "Ensamblaje jerárquico de oligonucleótidos sintéticos; trasplante de genomas; la levadura como huésped para el ensamblaje del ADN; síntesis de cromosomas completos"],
+    ["current_status", "Disciplina científica activa; los genomas bacterianos completos se sintetizan ya de forma rutinaria; el trabajo con genomas eucariotas sigue en curso; aún no se ha logrado la síntesis de genomas multicelulares"],
+    ["framework_significance", "La subdisciplina cuya escala operativa (la construcción de organismos completos a partir de una secuencia diseñada) coincide más directamente con la escala de la obra de los Elohim descrita en el material de fuente"],
+]
 +++
 
 **Synthetic genomics** is the branch of [life engineering](../life-engineering/) concerned with the design, chemical synthesis, and assembly of complete genomes or large portions of genomes — the construction of an organism's entire hereditary material from designed sequence rather than from the modification of existing biological templates. It is the most ambitious wing of contemporary life engineering and the one whose scale of operation most directly approaches the scale at which the Raëlian source material describes the work of the Elohim civilisation. Where [synthetic biology](../synthetic-biology/) more broadly operates at the level of sub-systems and components, and where [genetic engineering](../genetic-engineering/) operates at the level of modifications to existing genomes, synthetic genomics operates at the level of the genome itself.
@@ -247,7 +249,7 @@ The source material describes plant cells created from chemical products (TBWTT-
 
 Contemporary terrestrial synthetic genomics is the sub-discipline that operates at the same scale, at the lower bound. The JCVI minimal cells are whole organisms constructed from designed DNA; the Sc2.0 yeast is a whole eukaryotic organism whose genome has been systematically redesigned and synthesised; the broader synthetic-genomics programme is the discipline whose scale of operation most directly matches the scale at which the source material describes the Elohim's work.
 
-The framework reads this scale match as one of the structural features of the convergence between contemporary terrestrial capability and the source material's account. {% claim(type="inferred", id="woh-claim-0065") %}The convergence is not merely that humanity is doing some kind of biological engineering; the convergence is that humanity is doing biological engineering *at the scale* the source material attributes to the Elohim — beginning with single-cell organisms, with the trajectory pointing toward larger scales.{% end %}
+The framework reads this scale match as one of the structural features of the convergence between contemporary terrestrial capability and the source material's account. {% <claim type="inferred" id="woh-claim-0065"> %}The convergence is not merely that humanity is doing some kind of biological engineering; the convergence is that humanity is doing biological engineering *at the scale* the source material attributes to the Elohim — beginning with single-cell organisms, with the trajectory pointing toward larger scales.{% </claim> %}
 
 ### The constructive epistemology at organism scale
 

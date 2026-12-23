@@ -44,7 +44,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes (a, b, c, …) keyed by 1-based index to
-# the {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# the {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "El apodo moderno —acuñado por el asiriólogo Thorkild Jacobsen— de la fragmentaria composición sumeria del diluvio catalogada como ETCSL 1.7.4. Es el relato del diluvio más antiguo que se conserva, aunque solo se preserva alrededor de un tercio de su texto." },
@@ -74,7 +74,7 @@ en voz alta, en boca de uno de los dioses que lo planearon. Después de que las
 aguas se retiran, después de que la barca del superviviente encalla y su
 ofrenda humea, la asamblea de los dioses cae en disputa, y el más sabio de
 ellos se vuelve contra el dios que ordenó el
-{% wiki(slug="great-flood") %}diluvio{% end %}: deberías haber usado un león. Un lobo. Una hambruna. Una peste. Cualquier cosa que
+{% <wiki slug="great-flood"> %}diluvio{% </wiki> %}: deberías haber usado un león. Un lobo. Una hambruna. Una peste. Cualquier cosa que
 se lleve a algunos y deje al resto. *Pon el pecado sobre el pecador.* Está
 diciendo, después del hecho, que el diluvio había sido el instrumento
 equivocado, y el texto registra la queja sin pestañear.
@@ -92,15 +92,15 @@ rescata. Los relatos hebreo y enóquico ponen el decreto y el rescate en una sol
 mano. Leeré los textos con la atención suficiente para mostrar qué rasgo lleva cada
 uno, sopesaré la explicación dominante de por qué se repiten, y luego expondré qué
 hace de ellos el marco de la
-{% wiki(slug="wheel-of-heaven") %}Wheel of Heaven{% end %}. Allí donde la lectura
+{% <wiki slug="wheel-of-heaven"> %}Wheel of Heaven{% </wiki> %}. Allí donde la lectura
 pasa de lo que las palabras dicen a lo que podrían significar, marco la línea.
 
 ## El decreto se toma en consejo, no con ira
 
 El testigo más fragmentario resulta mostrar el esqueleto con mayor claridad. La
 composición sumeria que los estudiosos modernos llaman la
-{% libref(book="flood-story-woh") %}*Historia del Diluvio*{% end %} (la «Génesis de
-Eridú», ETCSL c.1.7.4){{ footnote(id="1") }} sobrevive solo en lagunas{{ footnote(id="2") }} —unas ciento cuarenta líneas
+{% <libref book="flood-story-woh"> %}*Historia del Diluvio*{% </libref> %} (la «Génesis de
+Eridú», ETCSL c.1.7.4){{ <footnote id="1" /> }} sobrevive solo en lagunas{{ <footnote id="2" /> }} —unas ciento cuarenta líneas
 perdidas a lo largo de su tablilla— pero donde es legible resulta procedimental
 hasta la sequedad. La realeza «desciende del cielo»; se fundan cinco ciudades y
 *se asignan por medida calibrada*, cada una entregada a un supervisor nombrado;
@@ -109,12 +109,12 @@ mano del vocabulario de un veredicto antes que del de la ira.
 
 La línea diagnóstica es la advertencia del superviviente (segmento C, línea 24):
 
-{% library(book="flood-story-woh", chapter=1, verse=24, interlinear=true) %}
+{% <library book="flood-story-woh" chapter={1} verse={24} interlinear={true}> %}
 Es un veredicto concluido; la palabra de la asamblea no puede ser revocada.
-{% end %}
+{% </library> %}
 
 El sumerio aquí es vocabulario forense: 𒁲𒌀𒆷 (*di-til-la*), un *caso judicial
-completado*; *puḫrum*{{ footnote(id="3") }}, la *asamblea*; *šu gi₄-gi₄ nu-ĝal₂*, «no hay
+completado*; *puḫrum*{{ <footnote id="3" /> }}, la *asamblea*; *šu gi₄-gi₄ nu-ĝal₂*, «no hay
 retorno de la mano»: ninguna revocación. La decisión de inundar a la humanidad
 tiene la forma gramatical de un fallo ratificado que ha quedado fuera del alcance
 de toda apelación. La
@@ -122,19 +122,19 @@ línea acompañante (C:23) enuncia el contenido del fallo como un *destino
 decretado* —el sumerio *nam tar*, «cortar un destino»— sobre «la simiente de la
 humanidad». Y la línea que sigue (C:26) enmarca la consecuencia en términos
 administrativos: «Su realeza, su periodo de mandato, ha sido arrancado». El orden
-político antediluviano{{ footnote(id="4") }},
+político antediluviano{{ <footnote id="4" /> }},
 establecido *por medida calibrada* unos pocos segmentos antes, está siendo
 formalmente liquidado.
 
 La tradición babilónica explicita el consejo. En
-{% library(book="gilgamesh-woh", chapter=11, verse=14, verse_end=19, interlinear=true) %}
+{% <library book="gilgamesh-woh" chapter={11} verse={14} verse_end={19} interlinear={true}> %}
 cuando los corazones de los grandes dioses se movieron a desatar un diluvio.
 Su padre Anu los obligó por juramento,
 su consejero —el guerrero Enlil—,
 su portador del trono, Ninurta,
 su inspector de canales, Ennugi—
 el príncipe Ea estaba con ellos, ligado por el mismo juramento.
-{% end %}
+{% </library> %}
 
 Los dioses son presentados por sus cargos —consejero, portador del trono,
 inspector de canales— como se levantaría acta de los miembros de una junta. Un
@@ -185,7 +185,7 @@ instrucciones babilónicas se leen como un pliego de ingeniería:
 > que su anchura y su longitud sean iguales.
 > Como el apsû, haz completo su techo inferior.»
 
-La narración de Utnapishtim{{ footnote(id="5") }} que sigue es uno de los pasajes técnicamente
+La narración de Utnapishtim{{ <footnote id="5" /> }} que sigue es uno de los pasajes técnicamente
 más concretos de toda la literatura antigua, todo él en unidades de medida
 acadias: un casco de un *ikû* de superficie, muros de diez *nindan* de alto, seis
 cubiertas que dividen el interior en siete, nueve compartimentos internos,
@@ -194,20 +194,20 @@ construcción.
 
 El hebreo conserva el pliego y cambia casi nada estructural:
 
-{% library(book="genesis-woh", chapter=6, verse=14, verse_end=15, interlinear=true) %}
+{% <library book="genesis-woh" chapter={6} verse={14} verse_end={15} interlinear={true}> %}
 Hazte un arca de madera de gofer. Haz el arca con compartimentos, y recúbrela por dentro y por fuera con pez. Así la harás: la longitud del arca, trescientos codos; su anchura, cincuenta codos; y su altura, treinta codos.
-{% end %}
+{% </library> %}
 
 El mismo casco recubierto, la misma precisión dimensional, el mismo interior con
-cubiertas y compartimentos («cubiertas baja, segunda y tercera», {% libref(book="genesis-woh", chapter=6, verse=16) %}Génesis 6:16{% end %}). Y el mismo cargamento definitorio, enunciado dos veces y con el
+cubiertas y compartimentos («cubiertas baja, segunda y tercera», {% <libref book="genesis-woh" chapter={6} verse={16}> %}Génesis 6:16{% </libref> %}). Y el mismo cargamento definitorio, enunciado dos veces y con el
 propósito adjunto: las aves son llevadas a bordo de siete en siete, en la más antigua de las dos
 fuentes hebreas del diluvio, explícitamente
-{% library(book="genesis-woh", chapter=7, verse=3, interlinear=true) %}
+{% <library book="genesis-woh" chapter={7} verse={3} interlinear={true}> %}
 para conservar viva la simiente sobre la faz de toda la tierra.
-{% end %}
+{% </library> %}
 
 Esa frase —el hebreo לְחַיּוֹת זֶרַע (*l-ḥayyot zeraʿ*), «conservar viva la simiente»—
-se lee como un calco{{ footnote(id="6") }} del acadio *zēr napšāti*. A través de las tres tradiciones, la virtud del
+se lee como un calco{{ <footnote id="6" /> }} del acadio *zēr napšāti*. A través de las tres tradiciones, la virtud del
 superviviente es solo la mitad de la razón por la que es elegido; la otra mitad
 es que puede ser equipado para transportar una reserva reproductora preservada a
 través de la brecha que abre el diluvio. Su barca es menos un refugio que una
@@ -221,7 +221,7 @@ Enlil —el dios que había empujado el diluvio a través de la asamblea— lleg
 que alguien sobrevivió, y monta en cólera por que alguien lo hiciera. Ea le
 responde, y no alega la inocencia del superviviente. Va contra la política:
 
-{% library(book="gilgamesh-woh", chapter=11, verse=179, verse_end=187, interlinear=true) %}
+{% <library book="gilgamesh-woh" chapter={11} verse={179} verse_end={187} interlinear={true}> %}
 «Tú, sabio de los dioses, guerrero,
 ¿cómo, ay cómo, sin tomar consejo, desataste un diluvio?
 Pon el pecado sobre el pecador;
@@ -231,19 +231,19 @@ En lugar de desatar un diluvio, ¡que se alce un león y mengüe al pueblo!
 En lugar de desatar un diluvio, ¡que se alce un lobo y mengüe al pueblo!
 En lugar de desatar un diluvio, ¡que se instaure la hambruna y asole la tierra!
 En lugar de desatar un diluvio, ¡que se alce Erra y asole la tierra!»
-{% end %}
+{% </library> %}
 
 Sigamos el argumento real. *Pon el pecado sobre el pecador* —el acadio *bēl
 ḫīṭīti emid ḫīṭa-šu*— es, como señala el comentario de la casa, una de las
 primeras articulaciones de una justicia *proporcionada e individualizada* en la
 literatura del Próximo Oriente, el mismo principio que Ezequiel formularía más
 tarde como «el alma que peca, esa morirá»
-({% libref(book="ezekiel", chapter=18, verse=20) %}Ezequiel 18:20{% end %}).
+({% <libref book="ezekiel" chapter={18} verse={20}> %}Ezequiel 18:20{% </libref> %}).
 Ea concede que la humanidad era culpable; su disputa es con el instrumento. Un
 diluvio castiga colectivamente allí donde la ofensa pedía selección, y nombra las
 herramientas selectivas una tras otra —león, lobo, hambruna, peste—, cada una de
 ellas capaz de adelgazar una población sin borrarla. El
-comentario sobre la tradición del Atraḫasīs{{ footnote(id="7") }} agudiza aún más el punto. En la epopeya más antigua, los
+comentario sobre la tradición del Atraḫasīs{{ <footnote id="7" /> }} agudiza aún más el punto. En la epopeya más antigua, los
 dioses responden a la población creciente primero con la peste, luego con la
 sequía y la hambruna, y solo cuando estas fracasan el consejo escala hasta el
 diluvio total. Dos de las cuatro alternativas de Ea, la hambruna y la peste, son
@@ -251,16 +251,16 @@ medidas que esa epopeya ya había mostrado en uso. Ea le recuerda a Enlil que
 existía un instrumental graduado y que él, pasando por encima de él, echó mano del
 instrumento contundente.
 
-Este es el lenguaje de una revisión posterior a la acción, no de una teodicea{{ footnote(id="8") }}. Los
+Este es el lenguaje de una revisión posterior a la acción, no de una teodicea{{ <footnote id="8" /> }}. Los
 participantes debaten *si la operación se ejecutó correctamente*. Y el resto de la
 escena babilónica confirma que el diluvio excedió lo que sus propios planificadores
 pretendían. El diluvio aterroriza a los dioses que lo invocaron:
 
-{% library(book="gilgamesh-woh", chapter=11, verse=111, verse_end=113, interlinear=true) %}
+{% <library book="gilgamesh-woh" chapter={11} verse={111} verse_end={113} interlinear={true}> %}
 Los dioses mismos temieron el diluvio;
 retrocedieron, huyeron hacia el cielo de Anu.
 Los dioses se acobardaron como perros, agazapados contra el muro exterior.
-{% end %}
+{% </library> %}
 
 La diosa Ishtar —que había hablado *a favor* del diluvio en la asamblea— se
 desmorona y se retracta de su propio voto: «¿Cómo pude hablar maldad en la
@@ -276,25 +276,25 @@ Un reinicio implica algo *de lo que* reiniciar. Los textos mesopotámicos son
 parcos en el motivo —el *Atraḫasīs* babilónico da la superpoblación y el *ruido*;
 el sumerio está demasiado fragmentado como para estar seguros—. La tradición
 hebrea aporta un motivo pero lo enuncia de forma abstracta: la tierra estaba
-«llena de violencia». Es la tradición {% wiki(slug="elohim") %}enóquica{% end %} —el {% wiki(slug="book-of-enoch") %}*Libro de los Vigilantes*{% end %}{{ footnote(id="9") }},
+«llena de violencia». Es la tradición {% <wiki slug="elohim"> %}enóquica{% </wiki> %} —el {% <wiki slug="book-of-enoch"> %}*Libro de los Vigilantes*{% </wiki> %}{{ <footnote id="9" /> }},
 1 Enoc 6–11— la que conserva el relato más mecánicamente específico de *qué
 salió mal*, y se lee menos como una fábula moral que como un informe de incidente.
 
 El detonante es el mismo suceso que el Génesis nombra en tres crípticos versículos
-y luego abandona: un grupo de los {% wiki(slug="elohim") %}hijos de los Elohim{% end %} toma
+y luego abandona: un grupo de los {% <wiki slug="elohim"> %}hijos de los Elohim{% </wiki> %} toma
 esposas humanas. Enoc los nombra —doscientos de ellos, con un registro de sus
 jefes— y data y localiza el descenso:
 
-{% library(book="book-of-enoch-woh", chapter=6, verse=6, interlinear=true) %}
+{% <library book="book-of-enoch-woh" chapter={6} verse={6} interlinear={true}> %}
 Y eran en total doscientos, que descendieron en los días de Jared sobre la cumbre del monte Hermón.
-{% end %}
+{% </library> %}
 
 Lo que sigue no es solo lujuria. Los Vigilantes enseñan, y el currículo se lee
 como una transferencia no autorizada de tecnología:
 
-{% library(book="book-of-enoch-woh", chapter=8, verse=1, interlinear=true) %}
+{% <library book="book-of-enoch-woh" chapter={8} verse={1} interlinear={true}> %}
 Y Asael enseñó a los hombres a fabricar espadas y cuchillos y escudos y corazas; y les mostró los metales de la tierra y su elaboración, y los brazaletes y los ornamentos, y el uso del antimonio, y el embellecimiento de los párpados, y toda clase de piedras preciosas, y todos los tintes; y el mundo cambió.
-{% end %}
+{% </library> %}
 
 Metalurgia, fabricación de armas, minería, cosméticos y luego —en el versículo
 siguiente— hechicería, corte de raíces, y las adivinaciones del relámpago, las
@@ -303,37 +303,37 @@ conocimiento que la población no estaba destinada a poseer, y *el mundo cambió
 La consecuencia escala a través de su descendencia híbrida, los gigantes, que
 consumen la labor del pueblo y luego al pueblo mismo, hasta que el planeta mismo
 presenta una querella: «la tierra interpuso una querella contra los inicuos»
-({% libref(book="book-of-enoch-woh", chapter=7, verse=6) %}1 Enoc 7:6{% end %}).
+({% <libref book="book-of-enoch-woh" chapter={7} verse={6}> %}1 Enoc 7:6{% </libref> %}).
 
 Ahora llega el diluvio, y Enoc lo enmarca con un vocabulario que ningún otro
-testigo explicita tanto. Es *remediación*. La comisión a {% wiki(slug="noah") %}Noé{% end %} y la
+testigo explicita tanto. Es *remediación*. La comisión a {% <wiki slug="noah"> %}Noé{% </wiki> %} y la
 comisión de limpiar se dan en el mismo aliento:
 
-{% library(book="book-of-enoch-woh", chapter=10, verse=2, interlinear=true) %}
+{% <library book="book-of-enoch-woh" chapter={10} verse={2} interlinear={true}> %}
 Ve a Noé, y dile en mi nombre: Ocúltate. Y revélale el fin que se aproxima, pues toda la tierra perecerá, y el agua del diluvio está a punto de venir sobre toda la tierra, y destruirá todo lo que hay sobre ella. Y ahora enséñale, para que escape, y para que su simiente perdure por todas las generaciones del mundo.
-{% end %}
+{% </library> %}
 
 Las mismas dos notas suenan de nuevo: *enséñale* —el superviviente es instruido,
 no solo perdonado— y *para que su simiente perdure*, siendo el fin la supervivencia
 de una línea. El propósito mismo del diluvio, cuando Enoc lo enuncia, es la
 descontaminación antes que la pena:
 
-{% library(book="book-of-enoch-woh", chapter=10, verse=7, interlinear=true) %}
+{% <library book="book-of-enoch-woh" chapter={10} verse={7} interlinear={true}> %}
 Y sana la tierra, que los Vigilantes han corrompido; y proclama la sanación de la tierra, para que sanen la plaga, y para que no todos los hijos de los hombres perezcan a causa de todo el misterio que los Vigilantes transmitieron y enseñaron a sus hijos.
-{% end %}
+{% </library> %}
 
 *Sana la tierra, que los Vigilantes han corrompido.* El diluvio se empareja con
 una serie de órdenes de remediación dadas a agentes nombrados: atar al cabecilla
 y sellarlo en un foso; enfrentar entre sí a los gigantes híbridos para que se
 destruyan mutuamente; luego «limpia la tierra de toda inmundicia» para que «la
 planta de la justicia y la verdad» pueda ser replantada
-({% libref(book="book-of-enoch-woh", chapter=10, verse=16) %}1 Enoc 10:16{% end %}).
+({% <libref book="book-of-enoch-woh" chapter={10} verse={16}> %}1 Enoc 10:16{% </libref> %}).
 Toda la secuencia es la lógica de un reinicio: una contaminación se introduce desde
 arriba; se propaga más allá de todo control; el medio contaminado es purgado; se
 preserva una reserva-semilla limpia a través de la purga; y el sistema se reinicia
 a partir de la reserva preservada. Enoc termina con una promesa de que el método no
 hará falta de nuevo —«no enviaré de nuevo ira ni plaga sobre ella»—, la misma nota
-que el Génesis golpeará más tarde como un {% wiki(slug="noahic-covenant") %}pacto{% end %}.
+que el Génesis golpeará más tarde como un {% <wiki slug="noahic-covenant"> %}pacto{% </wiki> %}.
 
 ## El hebreo conserva la mecánica y reescribe la teología
 
@@ -351,20 +351,20 @@ y un cuervo; el Génesis un cuervo y una paloma); la ofrenda posdiluviana; y —
 detalle que prueba la dependencia literaria antes que la coincidencia— el dios
 *oliendo* esa ofrenda.
 
-{% library(book="genesis-woh", chapter=8, verse=21, interlinear=true) %}
+{% <library book="genesis-woh" chapter={8} verse={21} interlinear={true}> %}
 YHWH olió el aroma grato, y YHWH dijo en su corazón: «No volveré a maldecir la tierra a causa del hombre, pues la inclinación del corazón del hombre es mala desde su juventud; y no volveré a herir a todo ser viviente como lo he hecho.»
-{% end %}
+{% </library> %}
 
-El hebreo רֵיחַ הַנִּיחֹחַ (*reaḥ ha-nîḥoaḥ*), «el aroma grato», es el casi-cognado{{ footnote(id="10") }}
+El hebreo רֵיחַ הַנִּיחֹחַ (*reaḥ ha-nîḥoaḥ*), «el aroma grato», es el casi-cognado{{ <footnote id="10" /> }}
 léxico del acadio *erīšu ṭābu*, «el dulce sabor», que los dioses huelen en
 Gilgamesh, y el comentario de la casa señala este emparejamiento como una de las
 correspondencias léxicas mesopotámico-hebreas más directas de toda la tradición del
 diluvio. La gramática del olfato es compartida; lo que el hebreo despoja a su
 alrededor es la parte reveladora. En Gilgamesh el mismo momento se lee:
 
-{% library(book="gilgamesh-woh", chapter=11, verse=159, interlinear=true) %}
+{% <library book="gilgamesh-woh" chapter={11} verse={159} interlinear={true}> %}
 Los dioses se agolparon como moscas alrededor del señor-del-sacrificio.
-{% end %}
+{% </library> %}
 
 Los dioses mesopotámicos *se agolpan ante el altar como moscas* porque han pasado
 hambre durante los siete días de diluvio: sin humanos, sin ofrendas, sin dioses
@@ -377,15 +377,15 @@ la asamblea a un único agente que nunca pierde el control. El comité, el juram
 vinculante, la advertencia-resquicio que sortea el juramento, la disputa posterior
 al diluvio —toda la maquinaria que existe *porque hay múltiples decisores*— queda
 comprimida en una sola voluntad. No hay debate de Ea-contra-Enlil en el Génesis
-porque no hay Enlil ni Ea, solo {% wiki(slug="yahweh") %}YHWH{% end %}.
+porque no hay Enlil ni Ea, solo {% <wiki slug="yahweh"> %}YHWH{% </wiki> %}.
 
 El cambio hebreo más agudo, sin embargo, es algo añadido antes que eliminado: la
 *conclusión que el dios del superviviente extrae* después. Pon la razón declarada
 del diluvio junto a la razón declarada para no repetirlo jamás. Antes:
-{% libref(book="genesis-woh", chapter=6, verse=5) %}Génesis 6:5{% end %} —«toda
+{% <libref book="genesis-woh" chapter={6} verse={5}> %}Génesis 6:5{% </libref> %} —«toda
 inclinación de los pensamientos de su corazón era de continuo solamente mala»—
-*por lo tanto, destruir*. Después: {% libref(book="genesis-woh", chapter=8, verse=21) %}Génesis
-8:21{% end %} —«la inclinación del corazón del hombre es mala desde su
+*por lo tanto, destruir*. Después: {% <libref book="genesis-woh" chapter={8} verse={21}> %}Génesis
+8:21{% </libref> %} —«la inclinación del corazón del hombre es mala desde su
 juventud»— *por lo tanto, nunca volver a destruir así*. El diagnóstico idéntico
 produce decisiones opuestas. El comentario sobre el versículo lee esta inversión,
 con la tradición rabínica, como el avance teológico de toda la narración: el mal
@@ -397,9 +397,9 @@ había eliminado aquello a lo que apuntaba. El texto hebreo alcanza esa conclusi
 por sí mismo, y la responde retirando el método para siempre y atando la retirada
 a un pacto:
 
-{% library(book="genesis-woh", chapter=9, verse=11, interlinear=true) %}
+{% <library book="genesis-woh" chapter={9} verse={11} interlinear={true}> %}
 Estableceré mi pacto con vosotros: nunca más será exterminada toda carne por las aguas de un diluvio; nunca más habrá un diluvio para arruinar la tierra.
-{% end %}
+{% </library> %}
 
 Un pacto de no volver a usar nunca el instrumento se lee menos como satisfacción
 ante un castigo bien ejecutado que como un operario retirando una herramienta que
@@ -408,7 +408,7 @@ lanzado contra Enlil, ahora pronunciada por el único actor hebreo a sí mismo.
 
 ## ¿Por qué se repiten estos rasgos a través de cuatro literaturas?
 
-La honesta respuesta dominante es la *difusión*{{ footnote(id="11") }}, y es sólida. Los textos
+La honesta respuesta dominante es la *difusión*{{ <footnote id="11" /> }}, y es sólida. Los textos
 sumerio, acadio y hebreo emergen de un mundo escribal continuo y
 demostrablemente interconectado. El material cuneiforme del diluvio circuló
 durante dos milenios; se halló un fragmento del diluvio de Gilgamesh en acadio en
@@ -442,11 +442,11 @@ por qué aquello que se copiaba ya tenía la forma de un registro de operaciones
 ## Leyéndolo a través del marco
 
 *Todo a partir de aquí es interpretación. La lectura atenta de arriba se sostiene
-por sí misma; lo que sigue es la lectura que la {% wiki(slug="wheel-of-heaven") %}Wheel of Heaven{% end %}
+por sí misma; lo que sigue es la lectura que la {% <wiki slug="wheel-of-heaven"> %}Wheel of Heaven{% </wiki> %}
 hace de ella, y debe sopesarse como tal.*
 
 El marco parte de la afirmación fundacional del corpus: que los
-{% wiki(slug="elohim") %}Elohim{% end %} del Génesis no eran un absoluto
+{% <wiki slug="elohim"> %}Elohim{% </wiki> %} del Génesis no eran un absoluto
 abstracto sino una civilización real y avanzada de capacidad finita —artífices que
 trabajaban con materiales, tomaban decisiones en consejo y podían equivocarse—.
 Léase el material del diluvio con esa premisa y los textos dejan de leerse como una
@@ -485,10 +485,10 @@ a la superficie encaja con esa imagen de una institución dividida contra sí mi
   permite replantar una línea limpia.
 
 El canon hace concreta esta lectura en vez de dejarla como inferencia. En
-{% libref(book="the-book-which-tells-the-truth", chapter=2, verse=58) %}*El Libro
-que dice la Verdad*{% end %}, el diluvio es el resultado de una escisión política
+{% <libref book="the-book-which-tells-the-truth" chapter={2} verse={58}> %}*El Libro
+que dice la Verdad*{% </libref> %}, el diluvio es el resultado de una escisión política
 dentro de la civilización-artífice. Una facción —la autoridad de origen en el
-{% wiki(slug="elohim-home-planet") %}«planeta lejano»{% end %}— resuelve destruir
+{% <wiki slug="elohim-home-planet"> %}«planeta lejano»{% </wiki> %}— resuelve destruir
 la vida en la Tierra, y lo hace con armamento nuclear; el diluvio es el *efecto
 secundario* de ese golpe, el maremoto levantado por la explosión, no una lluvia
 moralizada. Una segunda facción, los exiliados que se habían ligado a la humanidad,
@@ -496,9 +496,9 @@ conocen la decisión de antemano y, incapaces de impedirla, hacen que Noé
 construya una nave y preserve «una pareja de cada especie», lo que el canon glosa de inmediato en
 términos modernos:
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=58) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={58}> %}
 En realidad —y vuestro conocimiento científico pronto os permitirá entenderlo— basta con tener una célula viva de cada especie, macho y hembra, para reconstituir luego el ser entero.
-{% end %}
+{% </library> %}
 
 La barca se convierte en una nave escalonada que contiene una biblioteca genética;
 después, los artífices «vigilan la radiactividad y la hacen desaparecer», prueban la
@@ -506,7 +506,7 @@ atmósfera soltando animales, y reinician la agricultura y la reproducción —c
 prometiendo «una parte de todas las cosechas» a sus benefactores para su
 *subsistencia*—. Pon eso junto a la lectura atenta y las correspondencias se alinean
 punto por punto: la *semilla de todo lo viviente* se convierte en la línea-celular
-preservada; las *tres cubiertas* del {% wiki(slug="noahs-ark") %}arca{% end %} se convierten en las *tres fases* de la nave; la
+preservada; las *tres cubiertas* del {% <wiki slug="noahs-ark"> %}arca{% </wiki> %} se convierten en las *tres fases* de la nave; la
 *ofrenda olida* se convierte en el tributo que una población reiniciada debe a los
 artífices que se alimentaban de ella; y el *comité ligado por juramento* se
 convierte en una civilización-artífice escindida en facciones, una ordenando el
@@ -517,19 +517,19 @@ registro así tras miles de años de retransmisión por personas que habían per
 conceptos para describir lo que recordaban.
 
 El relato posterior del canon nombra a las partes. En las *Nuevas Revelaciones* de
-{% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=26) %}*Acojamos
-a los extraterrestres*{% end %}, {% wiki(slug="satan") %}Satán{% end %} presenta
+{% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={26}> %}*Acojamos
+a los extraterrestres*{% </libref> %}, {% <wiki slug="satan"> %}Satán{% </wiki> %} presenta
 pruebas de la violencia humana ante el Consejo de los Eternos, y
-{% wiki(slug="yahweh") %}Yahvé{% end %}, su presidente, decide destruir la vida
-creada en la Tierra. El grupo exiliado de {% wiki(slug="lucifer") %}Lucifer{% end %}
+{% <wiki slug="yahweh"> %}Yahvé{% </wiki> %}, su presidente, decide destruir la vida
+creada en la Tierra. El grupo exiliado de {% <wiki slug="lucifer"> %}Lucifer{% </wiki> %}
 no acepta la pérdida de su creación y ayuda a Noé a construir la nave. Solo después
 del suceso cambia de rumbo el Consejo:
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=2, verse=28) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={2} verse={28}> %}
 Fue en aquel momento que decidieron nunca más tratar de destruir a la Humanidad,
 ayudando al equipo de Lucifer a reimplantar en la Tierra las formas de vida que
 habían sido preservadas en la arca (…)
-{% end %}
+{% </library> %}
 
 La decisión del Consejo fue la destrucción. El reinicio es lo que los exiliados
 hicieron de ella, y lo que el Consejo adoptó una vez consumada la destrucción.
@@ -553,8 +553,8 @@ guerra; el corpus no describe una civilización dada a la conquista. Pero la
 sofisticación no es la ausencia de desacuerdo. Las convicciones opuestas, sostenidas
 con la fuerza suficiente, pueden terminar donde este ensayo comenzó: en un arma que
 no puede apuntar. Caben dos aclaraciones. La primera: esta no es la lectura de los
-{% wiki(slug="ancient-astronaut-hypothesis") %}«antiguos astronautas»{% end %} de la escritura marginal popular, un linaje que el
-propio aparato del corpus desautoriza explícitamente. No es la lectura de Sitchin de los {% wiki(slug="anunnaki") %}*Anunnaki*{% end %}{{ footnote(id="12") }} sumerios,
+{% <wiki slug="ancient-astronaut-hypothesis"> %}«antiguos astronautas»{% </wiki> %} de la escritura marginal popular, un linaje que el
+propio aparato del corpus desautoriza explícitamente. No es la lectura de Sitchin de los {% <wiki slug="anunnaki"> %}*Anunnaki*{% </wiki> %}{{ <footnote id="12" /> }} sumerios,
 y no encuentra ningún vocabulario de ingeniería escondido bajo los nombres
 divinos. El caso descansa solo en la forma narrativa
 —en que las historias mesopotámicas del diluvio están construidas como una
@@ -606,7 +606,7 @@ el diluvio de la Tierra joven que Montgomery somete a prueba: no hay lluvia que
 cubra el planeta hasta las cumbres. Describe un golpe desde el mundo de origen cuya
 explosión levantó un maremoto que destruyó toda la vida en la superficie emergida
 del continente único, con consecuencias para los propios continentes que el corpus
-trata en su entrada sobre {% wiki(slug="pangaea") %}Pangea{% end %}. La geología
+trata en su entrada sobre {% <wiki slug="pangaea"> %}Pangea{% </wiki> %}. La geología
 dominante tampoco acepta ese relato, y el corpus registra allí el desacuerdo. Lo
 que la geología no aborda es por qué la tradición literaria, a través de cuatro
 corpus, recuerda el suceso como una decisión, una advertencia dada a sus espaldas y
@@ -628,10 +628,10 @@ debe volver a usarse. Enoc conserva la razón que los demás pierden, y la da co
 descontaminación: *sana la tierra, que los Vigilantes han corrompido, para que su
 simiente perdure.*
 
-{% claim(type="framework", id="woh-claim-0010") %}A través del marco, esto es lo que sobrevive de una operación real
+{% <claim type="framework" id="woh-claim-0010"> %}A través del marco, esto es lo que sobrevive de una operación real
 llevada a cabo por artífices de capacidad alta pero finita: una parte decidió
 destruir, otra preservó una línea contra esa decisión, y el cuerpo en su conjunto
-resolvió después no volver a hacerlo jamás.{% end %} Sin el marco, sigue siendo
+resolvió después no volver a hacerlo jamás.{% </claim> %} Sin el marco, sigue siendo
 algo más extraño y más interesante que un castigo: cuatro literaturas, una sola
 corriente de transmisión, recordando el diluvio como una deliberación. El diluvio que los textos realmente preservan nunca fue simple ira. Fue una
 decisión, tomada por alguien, ejecutada mal, y abjurada una vez consumada.

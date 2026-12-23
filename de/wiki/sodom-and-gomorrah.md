@@ -25,29 +25,31 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Erzählereignis; der Schlag des Rates am Ende des Stier-Zeitalters gegen eine organisierte menschliche Rachebewegung in den Städten der Ebene"
-chronology = "Spätes Zeitalter des Stiers (in der abrahamitischen Chronologie üblicherweise ca. 2.000–1.800 v. Chr. angesetzt); rund 2.500–3.000 Jahre nach dem Eingreifen bei Babel; zu Lebzeiten Abrahams"
-location = "Die Städte der Ebene – Sodom (סְדֹם), Gomorra (עֲמֹרָה) und die weiteren Städte Adma, Zebojim und Zoar – im unteren Jordantal der südlichen Levante; der Hauptschauplatz entspricht dem heutigen Becken des Toten Meeres"
-participants_council_side = "Der Rat der Ewigen auf dem Heimatplaneten, der die Lage durch Fernbeobachtung verfolgte; zwei Kundschafter des Rates (die „zwei Engel“ aus Genesis 19,1), entsandt, um die Bedrohung zu prüfen; das Personal des Rates, das den Schlag ausführte"
-participants_human_side = "Die Bevölkerung von Sodom und Gomorra – Nachkommen der nach Babel zerstreuten wissenschaftlichen Elite, die während der langen Ruhe Wissen wieder gesammelt hatten; Lot und seine engste Familie (Abrahams Neffe, als nicht zur Bewegung gehörig und als bewahrenswert beurteilt)"
-abraham_role = "Zeuge und Fürsprecher; das Gespräch in Mamre (Genesis 18) bewahrt seine Verhandlung über die Mindestzahl der Gerechten; als diese nicht erreicht werden konnte, wurde der Schlag genehmigt, und sein Neffe Lot wurde zuvor herausgeholt"
-purpose_of_the_rebellion = "Organisierte Rache: ein von Menschen geführter Plan, die Eindämmungspolitik des Rates mit Gewalt umzukehren, gestützt auf wissenschaftliches Wissen, das während der langen Ruhe zwischen Babel und Sodom gerettet und neu angesammelt worden war"
-council_intervention = "(1) Erkundung durch zwei Kundschafter mit persönlicher Ausrüstung (die „pocket atomic weapon“ der Quelle); (2) Herausholen der kleinen, bewahrenswerten Gruppe (Lot und seine Familie); (3) ein gezielter Atomschlag auf die Städte der Ebene; (4) die geologische Umgestaltung des Beckens des Toten Meeres"
-physical_signature = "Das Becken des Toten Meeres: ein hypersaliner Endsee etwa 430 Meter unter dem Meeresspiegel, rund zehnmal salziger als Meerwasser, ohne gewöhnliches Wasserleben; Vorherrschaft von Magnesiumchlorid; anomale Schwermetallkonzentrationen; umgebende sterile Salzebenen"
-operational_consequence = "Die Rückführung der Eden-Linie in „einen sehr primitiven Zustand“ durch den Verlust ihrer gebildeten Schicht; der Übergang von der Erholungsphase nach Babel zum Rückfall nach Sodom; die Umkehrung der Schlangensymbolik von positiv zu negativ, die die spätere Vermengung von Teufel, Luzifer und Schlange speiste"
-distinguished_from = "Das Eingreifen bei Babel (eine frühere Friedensinitiative, zerstreut, keine niedergeschlagene Rebellion); die Sintflut (ein weit früherer Schlag in planetarem Maßstab); die umfassendere Erzählung der Theomachie (in der Sodom eine Phase am Ende des Stier-Zeitalters ist); die herkömmliche Lesart der „Sünde Sodoms“ (der Rahmen liest eine politisch-militärische Rebellion, keine sexuelle Abweichung)"
-status_in_source_material = "Belegt; die maßgebliche Jahwe-Passage steht im Abschnitt 'Sodom and Gomorrah' von *The Book Which Tells the Truth*"
-principal_text = "*The Book Which Tells the Truth* (1974), Abschnitt 'Sodom and Gomorrah' (die maßgebliche Jahwe-Passage); *timeline.epub*, Kapitel zum Zeitalter des Stiers, Abschnitte VI ('The Two Scouts, the Strike, and the Dead Sea') und VII ('The Forgetting and the Transformation of the Serpent')"
+rows = [
+    ["type", "Erzählereignis; der Schlag des Rates am Ende des Stier-Zeitalters gegen eine organisierte menschliche Rachebewegung in den Städten der Ebene"],
+    ["chronology", "Spätes Zeitalter des Stiers (in der abrahamitischen Chronologie üblicherweise ca. 2.000–1.800 v. Chr. angesetzt); rund 2.500–3.000 Jahre nach dem Eingreifen bei Babel; zu Lebzeiten Abrahams"],
+    ["location", "Die Städte der Ebene – Sodom (סְדֹם), Gomorra (עֲמֹרָה) und die weiteren Städte Adma, Zebojim und Zoar – im unteren Jordantal der südlichen Levante; der Hauptschauplatz entspricht dem heutigen Becken des Toten Meeres"],
+    ["participants_council_side", "Der Rat der Ewigen auf dem Heimatplaneten, der die Lage durch Fernbeobachtung verfolgte; zwei Kundschafter des Rates (die „zwei Engel“ aus Genesis 19,1), entsandt, um die Bedrohung zu prüfen; das Personal des Rates, das den Schlag ausführte"],
+    ["participants_human_side", "Die Bevölkerung von Sodom und Gomorra – Nachkommen der nach Babel zerstreuten wissenschaftlichen Elite, die während der langen Ruhe Wissen wieder gesammelt hatten; Lot und seine engste Familie (Abrahams Neffe, als nicht zur Bewegung gehörig und als bewahrenswert beurteilt)"],
+    ["abraham_role", "Zeuge und Fürsprecher; das Gespräch in Mamre (Genesis 18) bewahrt seine Verhandlung über die Mindestzahl der Gerechten; als diese nicht erreicht werden konnte, wurde der Schlag genehmigt, und sein Neffe Lot wurde zuvor herausgeholt"],
+    ["purpose_of_the_rebellion", "Organisierte Rache: ein von Menschen geführter Plan, die Eindämmungspolitik des Rates mit Gewalt umzukehren, gestützt auf wissenschaftliches Wissen, das während der langen Ruhe zwischen Babel und Sodom gerettet und neu angesammelt worden war"],
+    ["council_intervention", "(1) Erkundung durch zwei Kundschafter mit persönlicher Ausrüstung (die „pocket atomic weapon“ der Quelle); (2) Herausholen der kleinen, bewahrenswerten Gruppe (Lot und seine Familie); (3) ein gezielter Atomschlag auf die Städte der Ebene; (4) die geologische Umgestaltung des Beckens des Toten Meeres"],
+    ["physical_signature", "Das Becken des Toten Meeres: ein hypersaliner Endsee etwa 430 Meter unter dem Meeresspiegel, rund zehnmal salziger als Meerwasser, ohne gewöhnliches Wasserleben; Vorherrschaft von Magnesiumchlorid; anomale Schwermetallkonzentrationen; umgebende sterile Salzebenen"],
+    ["operational_consequence", "Die Rückführung der Eden-Linie in „einen sehr primitiven Zustand“ durch den Verlust ihrer gebildeten Schicht; der Übergang von der Erholungsphase nach Babel zum Rückfall nach Sodom; die Umkehrung der Schlangensymbolik von positiv zu negativ, die die spätere Vermengung von Teufel, Luzifer und Schlange speiste"],
+    ["distinguished_from", "Das Eingreifen bei Babel (eine frühere Friedensinitiative, zerstreut, keine niedergeschlagene Rebellion); die Sintflut (ein weit früherer Schlag in planetarem Maßstab); die umfassendere Erzählung der Theomachie (in der Sodom eine Phase am Ende des Stier-Zeitalters ist); die herkömmliche Lesart der „Sünde Sodoms“ (der Rahmen liest eine politisch-militärische Rebellion, keine sexuelle Abweichung)"],
+    ["status_in_source_material", "Belegt; die maßgebliche Jahwe-Passage steht im Abschnitt 'Sodom and Gomorrah' von *The Book Which Tells the Truth*"],
+    ["principal_text", "*The Book Which Tells the Truth* (1974), Abschnitt 'Sodom and Gomorrah' (die maßgebliche Jahwe-Passage); *timeline.epub*, Kapitel zum Zeitalter des Stiers, Abschnitte VI ('The Two Scouts, the Strike, and the Dead Sea') und VII ('The Forgetting and the Transformation of the Serpent')"],
+]
 +++
 
 **Sodom and Gomorrah** (Hebrew: סְדֹם וַעֲמֹרָה, *Sedom va-Amorah*) is the
 destruction of the Cities of the Plain recorded in [Genesis](../genesis/) 18–19.
-{% claim(type="framework", id="woh-claim-0062") %}In the Wheel of Heaven framework it is read as a targeted strike by the
+{% <claim type="framework" id="woh-claim-0062"> %}In the Wheel of Heaven framework it is read as a targeted strike by the
 home-world [Council of the Eternals](../council-of-the-eternals/) against an
 organized human vengeance movement: the descendants of the [Babel](../babel/)-era
 scientific elite, who had regathered forbidden knowledge at the Cities of the
 Plain and were preparing an expedition against the creators who had earlier tried
-to destroy them.{% end %} Structurally the event echoes the [Great Flood](../great-flood/)
+to destroy them.{% </claim> %} Structurally the event echoes the [Great Flood](../great-flood/)
 but on a tactical scale — a localized strike on a single rebel centre rather than
 a planetary reset — with [Abraham](../abraham/) interceding beforehand and his
 nephew Lot extracted before the blow fell. On this reading the "two angels" of

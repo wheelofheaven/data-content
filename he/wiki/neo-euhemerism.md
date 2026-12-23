@@ -30,15 +30,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "שיטה פרשנית הקוראת את האלים והישויות האלוהיות של המיתוס כזיכרון תרבותי משובש של דמויות היסטוריות אמיתיות — בצורתה המודרנית, ציוויליזציה מתקדמת שנחשבה בטעות לאלים"
-classical_origin = "האוהמריזם, שנוסח על ידי אוהמרוס ממסנה (בערך 340–260 לפנה״ס) ב־*Hiera Anagraphē* (*הכתובת הקדושה*); קרא את האלים היוונים כמלכים ומיטיבים היסטוריים שהמסורת המאוחרת העלתה למעמד אלוהי"
-neo_euhemeristic_extension = "מזהה את הדמויות ההיסטוריות שמאחורי האלים לא כמלכים אנושיים אלא כציוויליזציה מתקדמת טכנולוגית שיכולותיה — תעופה, רפואה, מטלורגיה, נשק — נראו על־טבעיות בעיני צופים קדם־מדעיים"
-framework_relationship = "המסגרת של Wheel of Heaven קוראת את המיתוס באופן ניאו־אוהמריסטי, אך מרחיבה את השיטה באסטרונומיה פרצסיונית (עקרון החתימה הכפולה, הארכיטקטורה של שנים־עשר העידנים), במסגרת הברית המתמשכת (האלוהים כמציאות נמשכת ולא רק כזיכרון) ובטקסטי המקור המסוימים של וורילון וסנדי"
-principal_contemporary_articulators = "ז'אן סנדי (1963–1972); אריך פון דניקן (*Chariots of the Gods?*, 1968); זכריה סיטשין (*The 12th Planet*, 1976); קלוד וורילון (ראל) (מ־1974 ואילך); מאורו ביגלינו; פול אנתוני וואליס (*Escaping from Eden*, 2020); רובר שארו"
-distinguished_from = "האוהמריזם הקלאסי (אלים כבני אדם שהואלהו); השערת האסטרונאוטים הקדומים (טענת תוכן ולא שיטת קריאה); חקר הדתות ההשוואתי המקובל (המיתוס כתופעה תרבותית־סמלית); קריאות על־טבעיות־תאיסטיות (אלים כישויות על־טבעיות ממשיות)"
-mainstream_scholarly_status = "למונח עצמו מעט תפוצה אקדמית; המחקר עוסק בעמדה המודרנית כהשערת 'האסטרונאוטים הקדומים' או 'המגע הקדום' ודוחה אותה כפסאודו־מדע. האוהמריזם הקלאסי הוא קטגוריה נחקרת היטב בתולדות הדתות"
-status_in_framework = "שיטת יסוד; הקטגוריה הפרשנית הממקמת את המסגרת בתוך ההיסטוריה הארוכה של קריאת המיתוס כהיסטוריה, ותומכת בהשוואות הבין־מסורתיות שלה"
-principal_corpus_treatment = "עבודתו של ז'אן סנדי (1963–1972) קוראת את התנ״ך באופן ניאו־אוהמריסטי לכל אורכה; תיאורי המגע של וורילון מספקים את טקסט המקור העיקרי של המסגרת; הקורפוס משלב את שניהם עם אסטרונומיה פרצסיונית ועם מסגרת הברית המתמשכת"
+rows = [
+    ["type", "שיטה פרשנית הקוראת את האלים והישויות האלוהיות של המיתוס כזיכרון תרבותי משובש של דמויות היסטוריות אמיתיות — בצורתה המודרנית, ציוויליזציה מתקדמת שנחשבה בטעות לאלים"],
+    ["classical_origin", "האוהמריזם, שנוסח על ידי אוהמרוס ממסנה (בערך 340–260 לפנה״ס) ב־*Hiera Anagraphē* (*הכתובת הקדושה*); קרא את האלים היוונים כמלכים ומיטיבים היסטוריים שהמסורת המאוחרת העלתה למעמד אלוהי"],
+    ["neo_euhemeristic_extension", "מזהה את הדמויות ההיסטוריות שמאחורי האלים לא כמלכים אנושיים אלא כציוויליזציה מתקדמת טכנולוגית שיכולותיה — תעופה, רפואה, מטלורגיה, נשק — נראו על־טבעיות בעיני צופים קדם־מדעיים"],
+    ["framework_relationship", "המסגרת של Wheel of Heaven קוראת את המיתוס באופן ניאו־אוהמריסטי, אך מרחיבה את השיטה באסטרונומיה פרצסיונית (עקרון החתימה הכפולה, הארכיטקטורה של שנים־עשר העידנים), במסגרת הברית המתמשכת (האלוהים כמציאות נמשכת ולא רק כזיכרון) ובטקסטי המקור המסוימים של וורילון וסנדי"],
+    ["principal_contemporary_articulators", "ז'אן סנדי (1963–1972); אריך פון דניקן (*Chariots of the Gods?*, 1968); זכריה סיטשין (*The 12th Planet*, 1976); קלוד וורילון (ראל) (מ־1974 ואילך); מאורו ביגלינו; פול אנתוני וואליס (*Escaping from Eden*, 2020); רובר שארו"],
+    ["distinguished_from", "האוהמריזם הקלאסי (אלים כבני אדם שהואלהו); השערת האסטרונאוטים הקדומים (טענת תוכן ולא שיטת קריאה); חקר הדתות ההשוואתי המקובל (המיתוס כתופעה תרבותית־סמלית); קריאות על־טבעיות־תאיסטיות (אלים כישויות על־טבעיות ממשיות)"],
+    ["mainstream_scholarly_status", "למונח עצמו מעט תפוצה אקדמית; המחקר עוסק בעמדה המודרנית כהשערת 'האסטרונאוטים הקדומים' או 'המגע הקדום' ודוחה אותה כפסאודו־מדע. האוהמריזם הקלאסי הוא קטגוריה נחקרת היטב בתולדות הדתות"],
+    ["status_in_framework", "שיטת יסוד; הקטגוריה הפרשנית הממקמת את המסגרת בתוך ההיסטוריה הארוכה של קריאת המיתוס כהיסטוריה, ותומכת בהשוואות הבין־מסורתיות שלה"],
+    ["principal_corpus_treatment", "עבודתו של ז'אן סנדי (1963–1972) קוראת את התנ״ך באופן ניאו־אוהמריסטי לכל אורכה; תיאורי המגע של וורילון מספקים את טקסט המקור העיקרי של המסגרת; הקורפוס משלב את שניהם עם אסטרונומיה פרצסיונית ועם מסגרת הברית המתמשכת"],
+]
 +++
 
 **Neo-Euhemerism** is the interpretive method that reads the gods and divine
@@ -50,9 +52,9 @@ updates **Euhemerism**, the ancient Greek approach named for
 kings elevated to divine status after their deaths. The classical method treated
 the historical figures behind the gods as exceptional humans; the neo-
 extension replaces "exceptional humans" with "advanced visitors" and keeps
-everything else. {% claim(type="framework", id="woh-claim-0064") %}In the [Wheel of Heaven](../wheel-of-heaven/) framework it is
+everything else. {% <claim type="framework" id="woh-claim-0064"> %}In the [Wheel of Heaven](../wheel-of-heaven/) framework it is
 the working method behind reading the [Elohim](../elohim/) as the historical
-civilization that the world's scriptures remember as gods.{% end %}
+civilization that the world's scriptures remember as gods.{% </claim> %}
 
 ## Euhemerus and the classical method
 
@@ -108,10 +110,10 @@ describe.
 
 The reading became a recognisable position in the mid-twentieth century, though
 its practitioners rarely used the word "euhemerism." **Jean Sendy** read the
-Hebrew Bible this way from 1963 onward; {% wiki(slug="erich-von-daniken") %}**Erich von Däniken**{% end %}'s *Chariots of the
-Gods?* (1968) carried a similar thesis to a mass audience; {% wiki(slug="zecharia-sitchin") %}**Zecharia Sitchin**{% end %}'s
+Hebrew Bible this way from 1963 onward; {% <wiki slug="erich-von-daniken"> %}**Erich von Däniken**{% </wiki> %}'s *Chariots of the
+Gods?* (1968) carried a similar thesis to a mass audience; {% <wiki slug="zecharia-sitchin"> %}**Zecharia Sitchin**{% </wiki> %}'s
 *The 12th Planet* (1976) and the *Earth Chronicles* built the most detailed
-single system, identifying the Sumerian {% wiki(slug="anunnaki") %}Anunnaki{% end %} with visitors from a putative
+single system, identifying the Sumerian {% <wiki slug="anunnaki"> %}Anunnaki{% </wiki> %} with visitors from a putative
 planet Nibiru; **Robert Charroux** developed a French popular version; and
 **Mauro Biglino** and **Paul Anthony Wallis** carried the reading into close work
 on the biblical text. Most of this literature is filed by scholarship under the

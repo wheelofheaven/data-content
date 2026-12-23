@@ -30,17 +30,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Cosmological-cyclical concept; the pattern of civilizational rise and fall the corpus reads as the cosmic reality preserved in the Indian traditions' saṃsāra"
-sanskrit = "संसार (saṃsāra, 'wandering through, flowing on')"
-principal_source = "*Extra-Terrestrials Took Me to Their Planet* (Vorilhon, 1975), 'The Second Encounter' chapter, 'Buddhism' section; consolidated *Message from the Designers* (2005)"
-core_articulation = "Buddhist saṃsāra reread collectively: humanity faces a cosmic choice between escaping the cycle (a Golden Age of science in the people's service) and falling back into it (a primitive-state restart, redeveloping over millennia in a hostile world)"
-cosmic_civilizational_selection = "'Natural selection at the cosmic level for species capable of leaving their planet'; species that master their aggressiveness reach the stars, species that do not self-destruct at the weapons threshold"
-buddhist_devils = "Aggressiveness toward fellow humans; aggressiveness toward nature"
-buddhist_awakening = "A Golden Age of civilization in which science serves the people"
-swastika_connection = "The swastika read as the cycle-symbol preserved across traditions (treated in the Swastika entry)"
-distinguished_from = "Individual-eschatological saṃsāra (the traditional Indian soul-transmigration reading); the Golden Age (the life successful cycle-escape produces); the Apocalypse (the specific 1945-onward Aquarian threshold)"
-parallel_traditions = "Hindu saṃsāra; Jain karma-cycle; Sikh cycle-content; Greek-Stoic eternal recurrence; Nietzschean eternal return; Mayan Long Count cycles; Norse Ragnarök regeneration; Chinese dynastic cycle; various indigenous cyclical traditions"
-status_in_framework = "Foundational cosmological-cyclical concept; the cosmic pattern that successful Aquarian-age navigation breaks; integrated with the Golden Age, Apocalypse, Cosmic Chain, and Cosmic Competition frameworks"
+rows = [
+    ["type", "Cosmological-cyclical concept; the pattern of civilizational rise and fall the corpus reads as the cosmic reality preserved in the Indian traditions' saṃsāra"],
+    ["sanskrit", "संसार (saṃsāra, 'wandering through, flowing on')"],
+    ["principal_source", "*Extra-Terrestrials Took Me to Their Planet* (Vorilhon, 1975), 'The Second Encounter' chapter, 'Buddhism' section; consolidated *Message from the Designers* (2005)"],
+    ["core_articulation", "Buddhist saṃsāra reread collectively: humanity faces a cosmic choice between escaping the cycle (a Golden Age of science in the people's service) and falling back into it (a primitive-state restart, redeveloping over millennia in a hostile world)"],
+    ["cosmic_civilizational_selection", "'Natural selection at the cosmic level for species capable of leaving their planet'; species that master their aggressiveness reach the stars, species that do not self-destruct at the weapons threshold"],
+    ["buddhist_devils", "Aggressiveness toward fellow humans; aggressiveness toward nature"],
+    ["buddhist_awakening", "A Golden Age of civilization in which science serves the people"],
+    ["swastika_connection", "The swastika read as the cycle-symbol preserved across traditions (treated in the Swastika entry)"],
+    ["distinguished_from", "Individual-eschatological saṃsāra (the traditional Indian soul-transmigration reading); the Golden Age (the life successful cycle-escape produces); the Apocalypse (the specific 1945-onward Aquarian threshold)"],
+    ["parallel_traditions", "Hindu saṃsāra; Jain karma-cycle; Sikh cycle-content; Greek-Stoic eternal recurrence; Nietzschean eternal return; Mayan Long Count cycles; Norse Ragnarök regeneration; Chinese dynastic cycle; various indigenous cyclical traditions"],
+    ["status_in_framework", "Foundational cosmological-cyclical concept; the cosmic pattern that successful Aquarian-age navigation breaks; integrated with the Golden Age, Apocalypse, Cosmic Chain, and Cosmic Competition frameworks"],
+]
 +++
 
 **Saṃsāra** (Sanskrit संसार, "wandering through, flowing on") is the cycle of

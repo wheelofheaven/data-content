@@ -95,29 +95,29 @@ wir noch nicht haben, weil wir zu nah gestanden haben und selbst das Gewebe
 unter dem Mikroskop gewesen sind?
 
 Der raëlianische Kanon stellt die Prämisse ohne Absicherung auf. In der zweiten
-Botschaft, wo er darlegt, wie {% wiki(slug="elohim") %}die Elohim{% end %} die Zukunft einer Zivilisation
-vorhersehen können, die sie nicht beherrschen, bittet {% wiki(slug="yahweh") %}Yahweh{% end %} {% wiki(slug="rael") %}Raël{% end %}, ein einziges
+Botschaft, wo er darlegt, wie {% <wiki slug="elohim"> %}die Elohim{% </wiki> %} die Zukunft einer Zivilisation
+vorhersehen können, die sie nicht beherrschen, bittet {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %} {% <wiki slug="rael"> %}Raël{% </wiki> %}, ein einziges
 Bild vor Augen zu behalten:
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=2, verse=101) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={2} verse={101}> %}
 Genau dasselbe gilt für die Menschheit, wenn man jeden Menschen wie eine Zelle
 des großen Wesens im Werden betrachtet, das heißt der Menschheit.
-{% end %}
+{% </library> %}
 
 Ein Wesen im Werden — und nicht als Redewendung: ein einziger Organismus, der
 sich noch bildet, dessen Bestandteilzellen Sie und ich und jeder sind, der je
-gelebt hat.{{ footnote(id="1") }}
+gelebt hat.{{ <footnote id="1" /> }}
 Die Behauptung ist für sich genommen erstaunlich genug. Was sie zum Keim einer
 Disziplin statt zu einem Andachtsbild macht, ist der Satz, den Yahweh
 unmittelbar daneben stellt: dass sich die Zukunft der Menschheit, *weil* sie ein
 solcher Organismus ist, so vorhersagen lässt, wie ein Embryologe die eines
 Fötus vorhersagt.
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=2, verse=99) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={2} verse={99}> %}
 Deshalb können wir zwar die Zukunft von Individuen nicht vorhersagen, wohl aber
 vorhersagen, was einem lebendigen Organismus während der Schwangerschaft oder
 einer Menschheit im Lauf ihrer Entwicklung normalerweise widerfahren sollte.
-{% end %}
+{% </library> %}
 
 Diese beiden Sätze zusammen beschreiben eine Wissenschaft. Ihr Gegenstand ist
 die Menschheit-als-Organismus. Ihre Methode ist die entwicklungsbezogene
@@ -130,10 +130,10 @@ Organismus, anders als ein Fötus, daran scheitern kann, geboren zu werden.
 
 Das Wheel-of-Heaven-Projekt hat einen Namen für die Teile dieses Bildes. Den
 Vergleich der Menschheiten über die Welten hinweg nennt es
-{% wiki(slug="cosmic-competition") %}Kosmischen Wettbewerb{% end %}; den
-Fehlermodus nennt es {% wiki(slug="samsara") %}Saṃsāra{% end %}; den
-erfolgreichen Ausgang nennt es das {% wiki(slug="golden-age") %}Goldene
-Zeitalter{% end %}. Was es noch nicht hat, ist ein Name für die *Wissenschaft
+{% <wiki slug="cosmic-competition"> %}Kosmischen Wettbewerb{% </wiki> %}; den
+Fehlermodus nennt es {% <wiki slug="samsara"> %}Saṃsāra{% </wiki> %}; den
+erfolgreichen Ausgang nennt es das {% <wiki slug="golden-age"> %}Goldene
+Zeitalter{% </wiki> %}. Was es noch nicht hat, ist ein Name für die *Wissenschaft
 selbst* — die Disziplin, die den Organismus als Organismus untersuchen würde.
 Dieser Explainer schlägt einen vor und argumentiert, dass die Hälfte der
 Disziplin bereits existiert, verstreut über ein Jahrhundert an Arbeit unter
@@ -141,7 +141,7 @@ anderen Überschriften.
 
 ## Eine Disziplin, die es noch nicht gibt
 
-Nennen wir es **zivilisatorische Morphologie**{{ footnote(id="2") }} — die Lehre
+Nennen wir es **zivilisatorische Morphologie**{{ <footnote id="2" /> }} — die Lehre
 von der Form, dem Wachstum und der Umwandlung der Menschheit als eines einzigen
 sich entwickelnden planetaren Körpers.
 
@@ -173,13 +173,13 @@ Summe und die Bahn aller Zivilisationen.
 Andere Namen taugten ebenso, und jeder erfasst etwas, das die anderen verfehlen.
 Der schlichteste ist **zivilisatorische Biologie** — die Bezeichnung, nach der
 ein mit *Soziobiologie* und *Astrobiologie* aufgewachsener Leser zuerst greift.
-Ein anderer ist **{% wiki(slug="macrobiology") %}Makrobiologie{% end %}**, und ihre Symmetrie ist genau genug, um bei
-ihr innezuhalten: {% claim(type="speculative", id="woh-claim-0025") %}Die Mikrobiologie untersucht die Zelle und die Einheiten ihrer
+Ein anderer ist **{% <wiki slug="macrobiology"> %}Makrobiologie{% </wiki> %}**, und ihre Symmetrie ist genau genug, um bei
+ihr innezuhalten: {% <claim type="speculative" id="woh-claim-0025"> %}Die Mikrobiologie untersucht die Zelle und die Einheiten ihrer
 Skala, also würde eine Makrobiologie die Systeme untersuchen, die *aus*
 biologischen Einheiten zusammengesetzt sind, so wie eine Zelle aus
 mikrobiologischen zusammengesetzt ist — die Menschheit verhält sich zum Menschen
 wie der Mensch zur Zelle, eine weitere Sprosse auf derselben Leiter, die der
-vorige Explainer ohne Ende hinauf- und hinabstieg.{% end %} Das ältere und genauere Wort
+vorige Explainer ohne Ende hinauf- und hinabstieg.{% </claim> %} Das ältere und genauere Wort
 aber ist **Morphologie**, die Lehre von der *Form*, und es ist das, das man vorn
 behalten sollte. Eine Morphologie beansprucht nur, die Gestalt des Ganzen zu
 lesen; eine *Biologie* behauptet, dass das Ganze selbst lebendig ist. Das Zweite
@@ -246,7 +246,7 @@ Es gibt drei — und der Kanon liefert stillschweigend den stärksten von ihnen.
 Der erste Weg um die Wand herum ist der, den Diamond tatsächlich gegangen ist:
 die Orte finden, an denen die Geschichte durch Zufall von selbst etwas ablaufen
 ließ, das einem kontrollierten Experiment nahekommt. Er nennt sie **natürliche
-Experimente der Geschichte**,{{ footnote(id="3") }} und sein Eröffnungsfall ist
+Experimente der Geschichte**,{{ <footnote id="3" /> }} und sein Eröffnungsfall ist
 der sauberste in der Literatur.
 
 Um 1000 n. Chr. besiedelte eine Bevölkerung polynesischer Bauern Neuseeland und
@@ -388,11 +388,11 @@ Geoffrey West verbrachte seine Laufbahn damit zu messen, wie lebendige Dinge
 skalieren — wie Herzschlag, Lebensspanne und Energieverbrauch eines Tieres sich
 mit seiner Größe ändern — und fand über den ganzen Baum des Lebens hinweg jene
 erstaunliche Regelmäßigkeit, die „Das Unendliche in beiden Richtungen“ bereits ins
-Zentrum dieses Projekts gerückt hat: die {% wiki(slug="mass-effect") %}Viertelpotenzgesetze{% end %},
+Zentrum dieses Projekts gerückt hat: die {% <wiki slug="mass-effect"> %}Viertelpotenzgesetze{% </wiki> %},
 die eine Maus und einen Wal dasselbe Milliarden-Herzschläge-Leben in
 unterschiedlichem Tempo leben lassen. Biologische Organismen skalieren
 **sublinear**: Verdoppelt man die Masse eines Tieres, so braucht es weniger als
-die doppelte Energie, weil ein {% wiki(slug="fractal-cosmology") %}fraktales Versorgungsnetz{% end %} mit der Größe effizienter
+die doppelte Energie, weil ein {% <wiki slug="fractal-cosmology"> %}fraktales Versorgungsnetz{% </wiki> %} mit der Größe effizienter
 wird. Sublineare Skalierung hat eine Folge, die West unverblümt benennt — sie
 erzeugt „begrenztes Wachstum und eine endliche Lebensspanne“. Das Tier wächst
 schnell, wenn es jung ist, wird langsamer, hält an und stirbt.
@@ -405,7 +405,7 @@ sie ist eine andere Art Ding, eines, dessen „soziale Stoffwechselrate“ die e
 Erhaltungskosten übertrifft und das daher ohne die eingebaute Decke wächst, die
 Tiere tötet. Das klingt wie eine gute Nachricht und ist in Wahrheit die schärfste
 Warnung der Disziplin. Superlineares Wachstum erzeugt, durch dieselben Gleichungen
-geschickt, eine **Singularität in endlicher Zeit**{{ footnote(id="4") }}: Die
+geschickt, eine **Singularität in endlicher Zeit**{{ <footnote id="4" /> }}: Die
 Mathematik rast in endlicher Zeit ins Unendliche, was unmöglich ist, sodass das
 System entweder kollabieren oder sich mit einer fundamentalen Innovation
 zurückstellen muss. Und um sich weiter zurückzustellen, „muss die Zeit zwischen
@@ -429,7 +429,7 @@ Phase eingetreten ist, in der er sich entweder gänzlich umwandelt oder sich sel
 zerreißt.
 
 Und der Organismus ließ ein passendes Nervensystem wachsen. Der Begriff dafür ist
-alt — die **Noosphäre**,{{ footnote(id="5") }} die „denkende Schicht“ der Erde, die
+alt — die **Noosphäre**,{{ <footnote id="5" /> }} die „denkende Schicht“ der Erde, die
 Vladimir Vernadsky und Pierre Teilhard de Chardin in den 1920er- und
 1930er-Jahren vorschlugen: der Gedanke, dass die Erde, sobald eine Art fähig wird,
 ihren ganzen Planeten umzugestalten und ihre Geister zu einem einzigen Netz aus
@@ -447,8 +447,8 @@ dieselben fortgeschrittenen Lösungen konvergiert. Was immer man von der Metaphy
 hält, der empirische Kern ist nun buchstäblich aus dem Orbit sichtbar: Ein Planet,
 der vor acht Jahrzehnten kein integriertes Nervensystem hatte, hat nun eines, das
 die Signale von acht Milliarden Zellen mit Lichtgeschwindigkeit über sich
-hinträgt. Der Kanon benannte die Schwelle genau — das {% wiki(slug="apocalypse") %}Zeitalter
-der Apokalypse{% end %}, das Zeitalter der *Offenbarung*, datiert auf 1945,
+hinträgt. Der Kanon benannte die Schwelle genau — das {% <wiki slug="apocalypse"> %}Zeitalter
+der Apokalypse{% </wiki> %}, das Zeitalter der *Offenbarung*, datiert auf 1945,
 bestimmt durch den Augenblick, in dem die Menschheit sich sowohl mit dem Atom
 zerstören als auch über die Ozeane hinweg sprechen und mit elektronischen Augen
 sehen konnte. Morphologisch gelesen ist das die Beschreibung eines Organismus,
@@ -487,8 +487,8 @@ Disziplin wird ihn gehen müssen.
 
 Den zweiten Weg können wir nicht gehen, aber jemand anderes kann es — und dies ist
 der stille, radikale Beitrag des Kanons. Eine Zivilisation, die überhaupt nicht im
-Exemplar steckt: eine, die außerhalb steht, die {% wiki(slug="life-engineering") %}menschliches Leben{% end %} auf {% wiki(slug="cosmic-pluralism") %}vielen
-Welten{% end %} geschaffen hat, absichtlich, als Experiment, und jedes bis zu seinem
+Exemplar steckt: eine, die außerhalb steht, die {% <wiki slug="life-engineering"> %}menschliches Leben{% </wiki> %} auf {% <wiki slug="cosmic-pluralism"> %}vielen
+Welten{% </wiki> %} geschaffen hat, absichtlich, als Experiment, und jedes bis zu seinem
 Ausgang hat ablaufen sehen. Eine solche Zivilisation besäße genau den Datensatz,
 den die Embryologie hat und der Geschichte fehlt: *viele Instanzen desselben
 Vorgangs, bis zum Ende beobachtet, von außen*. Sie hätte die Grundlinie. Sie
@@ -499,17 +499,17 @@ ist die Verteilung, welches von beidem*. Das ist keine dem Kanon aufgehäufte
 Spekulation; es ist, was der Kanon ausdrücklich behauptet, dass die Elohim es
 können, und warum:
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=2, verse=98) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={2} verse={98}> %}
 Ebenso wissen wir, die wir es gewohnt sind, auf einer Unendlichkeit von Planeten
 Leben zu erschaffen, was einer Menschheit widerfährt, die Ihren Stand der Technik
 erreicht hat, ohne ein gleichwertiges Niveau der Weisheit erreicht zu haben.
-{% end %}
+{% </library> %}
 
 Liest man das als Behauptung über *Methode*, so ist es genau die Auflösung des
 Stichprobe-von-eins-Problems. Die Elohim sind zivilisatorische Morphologen, die
 das eine haben, was die Disziplin braucht und sich niemals selbst verschaffen
-kann: eine Population von Exemplaren. Eine {% wiki(slug="cosmic-competition") %}uneigennützige
-lebenschaffende Zivilisation{% end %} — die nicht aus Gier oder Eroberung
+kann: eine Population von Exemplaren. Eine {% <wiki slug="cosmic-competition"> %}uneigennützige
+lebenschaffende Zivilisation{% </wiki> %} — die nicht aus Gier oder Eroberung
 erschafft, sondern als Selbstverständlichkeit, „auf einer Unendlichkeit von
 Planeten“ — würde über die kosmische Zeit hinweg die vergleichende Embryologie der
 Menschheiten anhäufen. Sie kennte die Gestalt, weil sie die Gestalt gesehen hätte,
@@ -539,11 +539,11 @@ nicht überlebt. Der Kanon zuckt an dieser Stelle nicht zurück. Er benennt sie 
 macht sie zum Zentrum des ganzen Bildes.
 
 Der Name, den er verwendet, ist aus dem Osten entlehnt. In der zweiten Botschaft
-liest Yahweh die buddhistische Lehre vom {% wiki(slug="samsara") %}Saṃsāra{% end %}
+liest Yahweh die buddhistische Lehre vom {% <wiki slug="samsara"> %}Saṃsāra{% </wiki> %}
 — dem Rad von Tod und Wiedergeburt — neu, nicht als Tatsache über einzelne Seelen,
 sondern als Tatsache über *Menschheiten*:
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=24) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={24}> %}
 Tatsächlich ist es eine sehr gute Beschreibung, die nicht auf das Individuum
 zutrifft, sondern auf die gesamte Menschheit, die den Dämonen widerstehen muss,
 die sie jedes Mal, wenn sie in der Lage ist zu wählen, in den Zyklus zurückfallen
@@ -554,20 +554,20 @@ Dienst der Menschen steht … Es ist die Wahl zwischen dem Paradies, das ein
 friedlicher Gebrauch der Wissenschaft erlaubt, und der Hölle einer Rückkehr in das
 primitive Stadium, in dem der Mensch die Natur erleidet, statt sie zu beherrschen,
 um von ihr zu profitieren.
-{% end %}
+{% </library> %}
 
 Dies ist der Fehlermodus, als Kosmologie formuliert. Eine Menschheit, die die
 Schwelle wirklicher Macht erreicht — die Macht, ihren Planeten zu verlassen, und
 ebenso die Macht, sich selbst zu beenden —, steht vor einer Gabelung. Meistert sie
 ihre Aggression, so reift sie ins Goldene Zeitalter, das „goldene Zeitalter der
-interplanetaren Zivilisation“ ({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=23) %}ETTMTTP 2:23{% end %}).
+interplanetaren Zivilisation“ ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={23}> %}ETTMTTP 2:23{% </libref> %}).
 Scheitert sie, so zerstört sie sich selbst, und die Überlebenden — wenn es welche
 gibt — beginnen von neuem beim primitiven Stadium, „ein neuer langsamer Aufstieg
 vom Zustand des Primitiven hin zu dem eines entwickelten Volkes, in einer
 feindseligen Welt, mit allem, was dies an Leiden mit sich bringt“. Das Rad dreht
 sich; der Organismus erleidet eine Fehlgeburt; eine andere Menschheit, auf dieser
 oder einer anderen Welt, beginnt die Schwangerschaft von vorn. Das ist es, was die
-{% wiki(slug="swastika") %}Swastika{% end %} im Zentrum des Emblems der Elohim
+{% <wiki slug="swastika"> %}Swastika{% </wiki> %} im Zentrum des Emblems der Elohim
 bedeutet, nach Yahwehs eigener Deutung — keine politische Obszönität, sondern das
 älteste menschliche Zeichen für den Zyklus, „die Svastika oder das Gammadion-Kreuz,
 das man in zahlreichen alten Schriften findet und das den Zyklus bezeichnet“.
@@ -575,13 +575,13 @@ das man in zahlreichen alten Schriften findet und das den Zyklus bezeichnet“.
 Und die Auslese ist nicht sanft. Yahweh formuliert sie als ein Gesetz, das „auf
 kosmischem Maßstab“ wirkt:
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=25) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={25}> %}
 Dies ist gewissermaßen eine natürliche Auslese, auf kosmischem Maßstab, der Arten,
 die fähig sind, ihren Planeten zu verlassen. Nur diejenigen, die ihre Aggressivität
 vollkommen meistern, können dieses Stadium erreichen. Die anderen zerstören sich
 selbst, sobald ihr wissenschaftliches und technisches Niveau es ihnen erlaubt,
 Waffen zu erfinden, die dafür mächtig genug sind.
-{% end %}
+{% </library> %}
 
 Ein Morphologe, der die Mainstream-Wissenschaft liest, wird dies sofort erkennen,
 denn die Mainstream-Wissenschaft hat ihren eigenen Namen dafür: den **Großen
@@ -597,12 +597,12 @@ er sich weigert, den Filter zu einer Wand aus reinem Zufall zu machen. Er macht 
 zu einer *Prüfung der Reife* — und, entscheidend, er macht ihn gewinnbar, wenn auch
 kaum:
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=2, verse=96) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={2} verse={96}> %}
 Es besteht leider nur eine Chance von hundert, dass Ihre Menschheit sich nicht
 selbst zerstört, und jeder Raëlianer muss so handeln, als wäre die Menschheit weise
 genug, diese winzige Chance, dem endgültigen Kataklysmus zu entkommen, zu begreifen
 und zu ergreifen, um in das Goldene Zeitalter einzutreten.
-{% end %}
+{% </library> %}
 
 Eins von hundert — eine brutale Zahl, und das mit Absicht. Ihre Logik durchschneidet
 jeden der obigen Fatalismen. Spengler sagte, der Tod sei vom Kalender festgelegt;
@@ -619,8 +619,8 @@ Umwandlung zählt — die Meisterung der Aggression vor dem Erwerb weltvernichte
 Macht — und dass dies, und nur dies, meint, was es heißt, „dem Zyklus zu entkommen“.
 Der Gedanke, dass konkurrierende Menschheiten parallel laufen gelassen und an einem
 einzigen Maßstab der Reife gemessen werden — die Erde ein Exemplar unter mehreren,
-„mehrere Menschheiten im Wettbewerb“ um das Erbe der {% wiki(slug="cosmic-chain") %}kosmischen
-Kette{% end %} —, ist die Art des Kanons zu sagen, dass die Embryologie eine
+„mehrere Menschheiten im Wettbewerb“ um das Erbe der {% <wiki slug="cosmic-chain"> %}kosmischen
+Kette{% </wiki> %} —, ist die Art des Kanons zu sagen, dass die Embryologie eine
 Bestehensgrenze hat und dass nicht jeder Embryo sie erreicht.
 
 Das ist der Befund, den das Bruchstück trägt: Wir sind ein Organismus in dem einen
@@ -655,7 +655,7 @@ ist kein hypothetisches Abgleiten. Es ist genau der Zug, mit dem die Totalitaris
 des zwanzigsten Jahrhunderts das Verausgaben von Menschen für die „Gesundheit“ der
 Rasse oder des Staates rechtfertigten — die Organismus-Metapher zur Waffe gemacht,
 das Individuum auf Gewebe reduziert. Statistiker haben einen kühleren Namen für
-denselben Fehler, den **ökologischen Fehlschluss**{{ footnote(id="6") }}: das
+denselben Fehler, den **ökologischen Fehlschluss**{{ <footnote id="6" /> }}: das
 Individuum aus dem Aggregat zu erschließen, eine Eigenschaft des Ganzen als
 Eigenschaft jedes Teils zu behandeln. Baut man eine Wissenschaft auf „jeder Mensch
 ist eine Zelle“, so hat man den ökologischen Fehlschluss in ihr Fundament
@@ -673,8 +673,8 @@ darf. Die Biologie beschreibt einen Körper, ohne zu schließen, dass der Körpe
 Zellen fressen dürfe; eine zivilisatorische Morphologie kann den Art-Organismus
 beschreiben und zugleich darauf beharren, wie der Kanon es in der Tat tut, dass
 seinem Zweck durch das Gedeihen der Zellen gedient ist, nicht durch ihr Verausgaben.
-Raël ist, auf die Frage eines Lesers antwortend, genau in diesem Punkt nachdrücklich: {% wiki(slug="infinity") %}Das Unendliche{% end %} ist
-„unendlich“ gleichgültig gegenüber unseren Entscheidungen ({% libref(book="lets-welcome-the-extraterrestrials", chapter=1, verse=44) %}LWTE 1:44{% end %}),
+Raël ist, auf die Frage eines Lesers antwortend, genau in diesem Punkt nachdrücklich: {% <wiki slug="infinity"> %}Das Unendliche{% </wiki> %} ist
+„unendlich“ gleichgültig gegenüber unseren Entscheidungen ({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={44}> %}LWTE 1:44{% </libref> %}),
 was bedeutet, dass keinem kosmischen Körper unser Opfer geschuldet ist; und das
 Leben des Einzelnen „hat nur die Bedeutung, die wir ihm geben“, ein von innen
 zugewiesener Wert, nicht ein von oben entzogener. Der Organismus, den dieses Projekt

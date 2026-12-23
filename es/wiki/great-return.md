@@ -29,26 +29,28 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Llegada oficial anticipada de los Elohim a la Tierra; el acontecimiento escatológico culminante del marco"
-designation_origin = "Nombrado expresamente en el «Mensaje de los Elohim» del 13 de diciembre de 1997, conservado en *Diseño inteligente: Mensaje de los Diseñadores*"
-preconditions = "(1) El deseo genuino de la humanidad de que se produzca la llegada; (2) demostrar unificación y sabiduría para recibir con responsabilidad un conocimiento avanzado; (3) construir la Embajada («Tercer Templo») en territorio neutral; (4) garantía de seguridad por parte de las fuerzas militares humanas"
-knowledge_transfer = "Unos 25 000 años de conocimiento científico, equivalentes a la distancia entre la capacidad tecnológica humana actual y la de los Elohim"
-embassy_location = "Propuesta inicialmente en Israel (preferiblemente en la zona de Jerusalén), con siete solicitudes formales de terreno denegadas por las autoridades israelíes entre aproximadamente 1990 y 2015; el 6 de agosto de 2015, el mensaje transmitido por Vorilhon declaró retirada la protección de los Elohim sobre Israel; las propuestas posteriores han incluido territorios de la Autoridad Palestina y otros lugares"
-comparative_eschatology = "Comparado por el corpus, como semejanza, con el Mashíaj judío, la Parusía cristiana, el Mahdi islámico y el regreso de Isa, el Maitreya budista, el Kalki hindú, el Saoshyant zoroástrico, el Li Hong taoísta y el patrón escatológico intercultural más amplio del salvador"
-chronological_placement = "El marco sitúa el Gran Regreso en la Era de Acuario, con el período contemporáneo (comienzos del siglo XXI e. c.) como fase de transición; el momento se considera supeditado a las condiciones previas y no una fecha fija"
-primary_sources = "Vorilhon, *Le Livre qui dit la vérité* (1974); *Les extra-terrestres m'ont emmené sur leur planète* (1976); la colección de Mensajes, en particular el mensaje del 13 de diciembre de 1997; el registro de publicaciones del Movimiento Raeliano en general"
-framework_significance = "El acontecimiento culminante del marco del corpus; el momento hacia el que se orienta el proyecto de los Elohim en la Tierra; la apertura de la Edad de Oro"
+rows = [
+    ["type", "Llegada oficial anticipada de los Elohim a la Tierra; el acontecimiento escatológico culminante del marco"],
+    ["designation_origin", "Nombrado expresamente en el «Mensaje de los Elohim» del 13 de diciembre de 1997, conservado en *Diseño inteligente: Mensaje de los Diseñadores*"],
+    ["preconditions", "(1) El deseo genuino de la humanidad de que se produzca la llegada; (2) demostrar unificación y sabiduría para recibir con responsabilidad un conocimiento avanzado; (3) construir la Embajada («Tercer Templo») en territorio neutral; (4) garantía de seguridad por parte de las fuerzas militares humanas"],
+    ["knowledge_transfer", "Unos 25 000 años de conocimiento científico, equivalentes a la distancia entre la capacidad tecnológica humana actual y la de los Elohim"],
+    ["embassy_location", "Propuesta inicialmente en Israel (preferiblemente en la zona de Jerusalén), con siete solicitudes formales de terreno denegadas por las autoridades israelíes entre aproximadamente 1990 y 2015; el 6 de agosto de 2015, el mensaje transmitido por Vorilhon declaró retirada la protección de los Elohim sobre Israel; las propuestas posteriores han incluido territorios de la Autoridad Palestina y otros lugares"],
+    ["comparative_eschatology", "Comparado por el corpus, como semejanza, con el Mashíaj judío, la Parusía cristiana, el Mahdi islámico y el regreso de Isa, el Maitreya budista, el Kalki hindú, el Saoshyant zoroástrico, el Li Hong taoísta y el patrón escatológico intercultural más amplio del salvador"],
+    ["chronological_placement", "El marco sitúa el Gran Regreso en la Era de Acuario, con el período contemporáneo (comienzos del siglo XXI e. c.) como fase de transición; el momento se considera supeditado a las condiciones previas y no una fecha fija"],
+    ["primary_sources", "Vorilhon, *Le Livre qui dit la vérité* (1974); *Les extra-terrestres m'ont emmené sur leur planète* (1976); la colección de Mensajes, en particular el mensaje del 13 de diciembre de 1997; el registro de publicaciones del Movimiento Raeliano en general"],
+    ["framework_significance", "El acontecimiento culminante del marco del corpus; el momento hacia el que se orienta el proyecto de los Elohim en la Tierra; la apertura de la Edad de Oro"],
+]
 +++
 
 **The Great Return** is the Wheel of Heaven framework's name for the anticipated
 official arrival of the [Elohim](../elohim/) on Earth — the event the Raëlian
 source material is oriented toward, and the moment the corpus reads its
-comparative work as pointing to. {% claim(type="framework", id="woh-claim-0015") %}In the source material the return is not
+comparative work as pointing to. {% <claim type="framework" id="woh-claim-0015"> %}In the source material the return is not
 unconditional. Humanity must want it; must show enough unification and wisdom to
 receive advanced knowledge without misusing it; must build the
 [Embassy](../embassy/) — also called the [Third Temple](../third-temple/) — on
 neutral ground in a country with a mild climate; and must guarantee that the
-Elohim's craft will not be met by military force.{% end %} When those conditions are met,
+Elohim's craft will not be met by military force.{% </claim> %} When those conditions are met,
 the source material promises a transfer of roughly 25,000 years of scientific
 knowledge from the Elohim to the humanity they created.
 

@@ -24,14 +24,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "יחידת מדידה כרונולוגית; אחד חלקי שנים־עשר של השנה הגדולה הנקיפתית"
-duration_modern = "כ־2,147.6 שנים (25,771.5 שנים ÷ 12, לפי קצב הנקיפה האסטרונומי המודרני של כ־50.29 שניות קשת לשנה)"
-duration_traditional = "2,160 שנים בדיוק (25,920 שנים ÷ 12, לפי השנה הגדולה של המסורת האסטרולוגית)"
-component_units = "חודש גדול אחד = 30° של נקיפה לאורך המילקה; 12 חודשים גדולים = שנה גדולה אחת (מחזור נקיפה שלם); 30 ימים גדולים = חודש גדול אחד (כשיום גדול אחד = 72 שנים ≈ אורך חיי אדם)"
-zodiacal_correspondence = "כל חודש גדול תואם את התקופה שבה נקודת השוויון האביבי נמצאת בתוך אחד משנים־עשר המזלות; העידן הנוכחי נמצא במעבר בין הדגים לדלי"
-mathematical_properties = "המספר המסורתי 25,920 מתפרק ל־2⁶ × 3⁴ × 5 = 64 × 405 = 60 × 432 = 360 × 72; מספר החודש הגדול 2,160 מתפרק ל־2⁴ × 3³ × 5; לשני המספרים תכונות התחלקות ניכרות המסבירות את בולטותם במסורת הקוסמולוגית הבין־תרבותית"
-cross_cultural_preservation = "המבנה המספרי 25,920 / 2,160 / 432 מופיע בחשבון ה*יוגות* ההינדי (קאלי יוגה = 432,000 שנים = שליש מהשנה הגדולה הנקיפתית כשהיא נמדדת בשניות קשת), בנומרולוגיה הבבלית בשיטה השישימית, ב־Magnus Annus של המסורת האפלטונית ובמערכות קוסמולוגיות בין־תרבותיות אחרות"
-framework_significance = "יחידת הזמן העיקרית של הקורפוס; החודשים הגדולים הנקיפתיים מספקים את המסגרת הזמנית המובנית שבתוכה מתוארכים פרויקט האלוהים והרישום הנבואי הרחב"
+rows = [
+    ["type", "יחידת מדידה כרונולוגית; אחד חלקי שנים־עשר של השנה הגדולה הנקיפתית"],
+    ["duration_modern", "כ־2,147.6 שנים (25,771.5 שנים ÷ 12, לפי קצב הנקיפה האסטרונומי המודרני של כ־50.29 שניות קשת לשנה)"],
+    ["duration_traditional", "2,160 שנים בדיוק (25,920 שנים ÷ 12, לפי השנה הגדולה של המסורת האסטרולוגית)"],
+    ["component_units", "חודש גדול אחד = 30° של נקיפה לאורך המילקה; 12 חודשים גדולים = שנה גדולה אחת (מחזור נקיפה שלם); 30 ימים גדולים = חודש גדול אחד (כשיום גדול אחד = 72 שנים ≈ אורך חיי אדם)"],
+    ["zodiacal_correspondence", "כל חודש גדול תואם את התקופה שבה נקודת השוויון האביבי נמצאת בתוך אחד משנים־עשר המזלות; העידן הנוכחי נמצא במעבר בין הדגים לדלי"],
+    ["mathematical_properties", "המספר המסורתי 25,920 מתפרק ל־2⁶ × 3⁴ × 5 = 64 × 405 = 60 × 432 = 360 × 72; מספר החודש הגדול 2,160 מתפרק ל־2⁴ × 3³ × 5; לשני המספרים תכונות התחלקות ניכרות המסבירות את בולטותם במסורת הקוסמולוגית הבין־תרבותית"],
+    ["cross_cultural_preservation", "המבנה המספרי 25,920 / 2,160 / 432 מופיע בחשבון ה*יוגות* ההינדי (קאלי יוגה = 432,000 שנים = שליש מהשנה הגדולה הנקיפתית כשהיא נמדדת בשניות קשת), בנומרולוגיה הבבלית בשיטה השישימית, ב־Magnus Annus של המסורת האפלטונית ובמערכות קוסמולוגיות בין־תרבותיות אחרות"],
+    ["framework_significance", "יחידת הזמן העיקרית של הקורפוס; החודשים הגדולים הנקיפתיים מספקים את המסגרת הזמנית המובנית שבתוכה מתוארכים פרויקט האלוהים והרישום הנבואי הרחב"],
+]
 +++
 
 The **Great Month** is the unit of chronological measurement corresponding to **one-twelfth of the precessional Great Year** — the period required for the vernal equinox point to traverse 30° (one zodiacal sign) along the ecliptic at the precessional rate. The unit is also known as the **Astrological Age**, the **Precessional Month**, or the **World Age**, and constitutes the principal chronological building block on which the Wheel of Heaven corpus's broader temporal framework depends.
@@ -92,7 +94,7 @@ $$
 2,160 = 2^4 \times 3^3 \times 5 = 30 \times 72 = 12 \times 180 = 6 \times 360 = 60 \times 36
 $$
 
-{% claim(type="framework", id="woh-claim-0003") %}The corpus's broader work uses the traditional 25,920 / 2,160 figures as the primary reckoning while acknowledging the modern astronomical 25,771.5 / 2,147.6 figures as the contemporary empirical measurement.{% end %} The choice between the two does not substantially affect the corpus's chronological framework — the difference of approximately 12 years per Great Month is well within the inherent uncertainty of the Age-boundary definitions.
+{% <claim type="framework" id="woh-claim-0003"> %}The corpus's broader work uses the traditional 25,920 / 2,160 figures as the primary reckoning while acknowledging the modern astronomical 25,771.5 / 2,147.6 figures as the contemporary empirical measurement.{% </claim> %} The choice between the two does not substantially affect the corpus's chronological framework — the difference of approximately 12 years per Great Month is well within the inherent uncertainty of the Age-boundary definitions.
 
 ### The Great Day
 

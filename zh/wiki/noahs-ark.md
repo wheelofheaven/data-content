@@ -25,15 +25,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "圣经中的船只；本框架将其解读为在流亡的路西法派系指导下建造的屏护飞行器，用以让生命度过双子座时代的洪水"
-hebrew_term = "תֵּבָה（tevah，「密封的容器、箱子」）；与婴孩摩西的篮子（出埃及记 2:3）所用的是同一个罕见词，有别于表示船的普通词（oniyyah），也有别于约柜的 aron"
-biblical_location = "创世记 6:14–9:18（主要叙事）；后来的提及见马太福音 24:38；路加福音 17:27；希伯来书 11:7；彼得前书 3:20；彼得后书 2:5"
-biblical_dating = "按文集纪年为双子座时代（约公元前 6,690 年）；传统的创世记纪年在乌雪与七十士译本框架中将其定于约公元前 2,300–3,000 年"
-principal_source = "《揭示真相之书》（沃里隆，1974），「洪水」一节；汇编于《来自设计者的信息》（2005）"
-specifications = "歌斐木建造，里外抹上松香（kopher）；长 300 肘、宽 50 肘、高 30 肘；一扇窗、一扇门；分上中下三层（创世记 6:14–16）"
-ark_reading = "一艘密封、有屏护的飞行器，「从地上升起」（创世记 7:17）；松香被解读为屏护层，150 天（创世记 7:24）被解读为放射性沉降物的衰变期，所载货物被解读为遗传样本而非成对的动物"
-mesopotamian_counterparts = "阿特拉哈西斯与乌特纳皮什提姆的芦苇沥青船（《吉尔伽美什史诗》第十一块泥板）；朱苏德拉之船（苏美尔《埃利都创世记》）"
-distinguished_from = "主流的木船解读；约柜（希伯来语 aron）；年轻地球论的字面全球洪水解读；远古外星人的另类解读（西琴、冯·丹尼肯）"
+rows = [
+    ["type", "圣经中的船只；本框架将其解读为在流亡的路西法派系指导下建造的屏护飞行器，用以让生命度过双子座时代的洪水"],
+    ["hebrew_term", "תֵּבָה（tevah，「密封的容器、箱子」）；与婴孩摩西的篮子（出埃及记 2:3）所用的是同一个罕见词，有别于表示船的普通词（oniyyah），也有别于约柜的 aron"],
+    ["biblical_location", "创世记 6:14–9:18（主要叙事）；后来的提及见马太福音 24:38；路加福音 17:27；希伯来书 11:7；彼得前书 3:20；彼得后书 2:5"],
+    ["biblical_dating", "按文集纪年为双子座时代（约公元前 6,690 年）；传统的创世记纪年在乌雪与七十士译本框架中将其定于约公元前 2,300–3,000 年"],
+    ["principal_source", "《揭示真相之书》（沃里隆，1974），「洪水」一节；汇编于《来自设计者的信息》（2005）"],
+    ["specifications", "歌斐木建造，里外抹上松香（kopher）；长 300 肘、宽 50 肘、高 30 肘；一扇窗、一扇门；分上中下三层（创世记 6:14–16）"],
+    ["ark_reading", "一艘密封、有屏护的飞行器，「从地上升起」（创世记 7:17）；松香被解读为屏护层，150 天（创世记 7:24）被解读为放射性沉降物的衰变期，所载货物被解读为遗传样本而非成对的动物"],
+    ["mesopotamian_counterparts", "阿特拉哈西斯与乌特纳皮什提姆的芦苇沥青船（《吉尔伽美什史诗》第十一块泥板）；朱苏德拉之船（苏美尔《埃利都创世记》）"],
+    ["distinguished_from", "主流的木船解读；约柜（希伯来语 aron）；年轻地球论的字面全球洪水解读；远古外星人的另类解读（西琴、冯·丹尼肯）"],
+]
 +++
 
 **Noah's Ark** (Hebrew תֵּבָה, *tevah*, a "sealed vessel" or "chest") is the
@@ -45,10 +47,10 @@ of creators — that preserved a small human crew and the genetic material of th
 biosphere through the [Great Flood](../great-flood/), read as a deliberate
 strike ordered against the antediluvian [Eden](../eden/) civilisation in the
 [Age of Gemini](../../timeline/age-of-gemini/) (c. 6,690 BCE in the corpus's
-reckoning). {% claim(type="framework", id="woh-claim-0010") %}On this reading the ark is not a feat of carpentry but the
+reckoning). {% <claim type="framework" id="woh-claim-0010"> %}On this reading the ark is not a feat of carpentry but the
 instrument of a technical rescue: its pitch is shielding, its "lifting up above
 the earth" is ascent into orbit, and its cargo is not breeding pairs of animals
-but single living cells from which the living world could be regrown.{% end %}
+but single living cells from which the living world could be regrown.{% </claim> %}
 
 ## The Genesis account
 

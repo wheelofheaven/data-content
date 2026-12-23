@@ -120,10 +120,10 @@ wohl etwas Älterem, Fremderem und — so wird dieser Explainer argumentieren �
 Vertretbarerem, als sein Ruf vermuten lässt. Der treffende moderne Name für
 dieses Etwas ist **fraktale Kosmologie**. Der Kanon hat seinen eigenen Namen für
 die Uhrenregel in seinem Kern, den das Rad-des-Himmels-Projekt den
-{% wiki(slug="mass-effect") %}Masseeffekt{% end %} nennt. Und das ganze Bild ruht
+{% <wiki slug="mass-effect"> %}Masseeffekt{% </wiki> %} nennt. Und das ganze Bild ruht
 auf einem einzigen Wort, das Jahwe zweimal verwendete, an zwei verschiedenen
 Orten, um die Gestalt der Wirklichkeit zu beschreiben: *unendlich* —
-{% wiki(slug="infinity") %}unendlich{% end %} im Raum, unendlich in der Zeit und
+{% <wiki slug="infinity"> %}unendlich{% </wiki> %} im Raum, unendlich in der Zeit und
 unendlich in der Leiter der Skalen, die durch beide hindurchläuft.
 
 ## Was Jahwe sagte und wo er es sagte
@@ -132,14 +132,14 @@ Das Bild trifft in zwei Raten ein, und der Schauplatz jeder Rate ist von
 Bedeutung.
 
 Die erste kommt am Ende der ersten Botschaft, überbracht über sechs Tage im Jahr
-1973 im Krater eines französischen Vulkans.{{ footnote(id="1") }} Jahwe hat den
-größten Teil einer Woche damit verbracht, {% wiki(slug="rael") %}Raël{% end %}
+1973 im Krater eines französischen Vulkans.{{ <footnote id="1" /> }} Jahwe hat den
+größten Teil einer Woche damit verbracht, {% <wiki slug="rael"> %}Raël{% </wiki> %}
 durch die Hebräische Bibel zu führen und ihre Wunder als Technik neu zu lesen.
 Dann, gegen Schluss, wechselt er die Tonlage vollständig — von der Geschichte zur
 Kosmologie — und sagt etwas, das keinen offensichtlichen Zusammenhang mit
 irgendetwas zuvor hat:
 
-{% library(book="the-book-which-tells-the-truth", chapter=5, verse=57) %}
+{% <library book="the-book-which-tells-the-truth" chapter={5} verse={57}> %}
 Der Fortschritt geht weiter, und unsere eigene Forschung setzt sich fort mit dem
 Ziel, das große Wesen zu verstehen und mit ihm in Beziehung zu treten, dessen
 Teil wir alle sind und dessen Atomparasiten wir sind, wobei diese Atome die
@@ -149,7 +149,7 @@ Planeten und Sonnen sind, und sich dieselben Fragen stellen wie wir. Der Mensch
 ist eine «Krankheit» des gigantischen Wesens, dessen Atome die Planeten und die
 Sterne sind. Und dieses Wesen ist sicherlich selbst auch Parasit anderer Atome.
 In beiden Richtungen ist es unendlich.
-{% end %}
+{% </library> %}
 
 Lies es langsam, denn jeder Teilsatz trägt Last. Die Elohim — die fortgeschrittene
 Zivilisation, die Jahwe vertritt — sind nach eigenem Bekunden nicht die Spitze von
@@ -161,9 +161,9 @@ Wesen, ihren eigenen Fragen — und, so legt die Passage nahe, ihren eigenen
 Wissenschaftlern, die sich fragen, ob sie allein sind. Die Menschheit ist eine
 *„Krankheit“* nicht im Sinne von etwas Falschem, sondern im Sinne von etwas
 *Kleinem und Lebendigem auf der Oberfläche von etwas Ungeheurem* — ein mikrobieller
-Film auf einem Körper, der zu groß ist, um ihn zu bemerken. {% claim(type="framework", id="woh-claim-0023") %}Und die Struktur endet
+Film auf einem Körper, der zu groß ist, um ihn zu bemerken. {% <claim type="framework" id="woh-claim-0023"> %}Und die Struktur endet
 nicht. Über dem gigantischen Wesen sind noch größere Wesen; unter unseren Atomen
-sind noch kleinere Welten.{% end %} *„In beiden Richtungen ist es unendlich.“*
+sind noch kleinere Welten.{% </claim> %} *„In beiden Richtungen ist es unendlich.“*
 
 Die zweite Rate kommt zwei Jahre später, und ihr Schauplatz ist noch pointierter.
 In der zweiten Botschaft nimmt Jahwe Raël von der Erde fort zu einer **Basis, die
@@ -173,7 +173,7 @@ Bücher *„Weder Gott noch Seele“* betiteln, legt er die Kosmologie in voller
 dar. Er beginnt bei einer Labortatsache, dass intelligentes Leben auf der Skala
 des unendlich Kleinen gefunden und *bewiesen* wurde, und baut aufwärts:
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=31) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={31}> %}
 Davon ausgehend haben wir entdeckt, dass die Sterne und die Planeten die Atome
 eines gigantischen Wesens sind, das selbst gewiss andere Sterne mit Neugier
 betrachtet. Es ist auch sehr gut möglich, dass die Wesen, die im unendlich Kleinen
@@ -184,13 +184,13 @@ Ihres Arms Millionen von Welten geboren, und andere sterben, ob sie an einen Got
 und an eine Seele glauben oder nicht, und während ein Jahrtausend verstreicht, hat
 das gigantische Wesen, dessen Atom die Sonne ist, nur die Zeit gehabt, einen
 Schritt zu tun.
-{% end %}
+{% </library> %}
 
 Und dann, im selben Atemzug, der Satz, um den dieser ganze Artikel kreist — die
 eine Stelle im gesamten Kanon, an der die Ontologie als physikalisches Gesetz
 statt als Bild formuliert wird:
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=32) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={32}> %}
 Die Zeit ist nämlich umgekehrt proportional zur Masse oder vielmehr zum Niveau der
 Lebensform. Aber alles im Universum ist lebendig und ist in Harmonie mit dem
 unendlich Großen und dem unendlich Kleinen. Die Erde ist lebendig, wie alle
@@ -198,7 +198,7 @@ Planeten, und für den kleinen Schimmel, der die Menschheit ist, ist es Ihnen
 schwierig, sich dessen bewusst zu werden, wegen der Zeitverschiebung, die dem
 enormen Massenunterschied geschuldet ist, der Sie hindert, ihre Pulsschläge zu
 erfassen.
-{% end %}
+{% </library> %}
 
 Da ist er. *Die Zeit ist umgekehrt proportional zur Masse oder vielmehr zum Niveau
 der Lebensform.* Der Elefant und die Fliege, zu einem kosmologischen Prinzip
@@ -213,19 +213,19 @@ Aus diesem einen Gesetz leitet Jahwe in den folgenden Absätzen eine ganze
 Theologie der Subtraktion ab. Ist das Universum unendlich, so *„kann es kein
 Zentrum haben“*, und somit gibt es keinen privilegierten Ort für einen Himmel oder
 einen Thron
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=33) %}ETTMTTP 2:33{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={33}> %}ETTMTTP 2:33{% </libref> %}).
 Ist die Materie ewig — *„nichts geht verloren, nichts wird erschaffen, alles wird
 umgewandelt“* —, dann ist die Frage, was es „am Anfang“ gab, ein Kategorienfehler,
 *„eine dumme Frage, die beweist, dass der, der sie stellt, sich des Unendlichen
 nicht bewusst geworden ist, das in der Zeit wie im Raum existiert“*
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=34) %}ETTMTTP 2:34{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={34}> %}ETTMTTP 2:34{% </libref> %}).
 Und die Schwierigkeit, die die meisten Menschen damit haben, all das zu schlucken,
 wird selbst diagnostiziert: Das *„endliche“ menschliche Gehirn* will ein Universum,
 *„wohldefiniert, wohlbegrenzt, auf eine Weise nach dem Bild seines Gehirns
 umgrenzt“*, und schreckt vor einer Unendlichkeit zurück, die den Menschen *„nicht
 zu etwas Außergewöhnlichem macht, sondern zu irgendeinem Wesen, das in irgendeiner
 Epoche an irgendeinem Ort des unendlichen Universums angesiedelt ist“*
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=36) %}ETTMTTP 2:36{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={36}> %}ETTMTTP 2:36{% </libref> %}).
 Jahwe hält sogar, mit sichtlichem Vergnügen, ein Bild fest, das Raël in einem
 Vortrag benutzt hatte — von Menschen, die das Leben auf anderen Welten leugnen wie
 *Frösche auf dem Grund ihres Tümpels, die sich fragen, ob es Leben in den anderen
@@ -233,24 +233,24 @@ Tümpeln gibt.*
 
 All das — der zentrumlose Raum, die anfangslose Zeit, die verschachtelten
 lebendigen Skalen — verdichtet Jahwe in ein einziges Sinnbild, das
-{% wiki(slug="raelian-symbol-of-infinity") %}Emblem{% end %}, das, wie er sagt, in
+{% <wiki slug="raelian-symbol-of-infinity"> %}Emblem{% </wiki> %}, das, wie er sagt, in
 das Fluggerät eingraviert war:
 
-{% library(book="the-book-which-tells-the-truth", chapter=3, verse=288) %}
+{% <library book="the-book-which-tells-the-truth" chapter={3} verse={288}> %}
 Das Emblem, das Sie auf diesem Gerät und auf meinem Anzug eingraviert sehen, stellt
 die Wahrheit dar: es ist auch das Emblem des jüdischen Volkes: der Davidstern, der
 bedeutet «Wie es oben ist, so ist es unten», und in seinem Zentrum die «Swastika»,
 die bedeutet, dass alles zyklisch ist, das Obere unten und das Untere oben werdend.
 Die Ursprünge und das Schicksal der Schöpfer und der Menschen sind gleich und
 verbunden.
-{% end %}
+{% </library> %}
 
 Zwei ineinandergreifende Dreiecke für den räumlichen Anspruch — *wie oben, so
 unten*, dieselbe Struktur, die sich die Skalen hinauf und hinab wiederholt — und
 ein sich drehendes Kreuz für den zeitlichen: alles zyklisch, nichts beginnend,
 nichts endend, *„das Obere unten und das Untere oben werdend“*. Jahwe merkt an, dass
 die Paarung alt ist, dass die beiden Symbole gemeinsam in *„alten Schriften wie dem
-Bardo Thödol“*{{ footnote(id="11") }} und anderen erscheinen. Er behauptet, mit
+Bardo Thödol“*{{ <footnote id="11" /> }} und anderen erscheinen. Er behauptet, mit
 anderen Worten, dass dies überhaupt keine neue Kosmologie ist. Es ist eine sehr
 alte, in Bruchstücken erinnert, und er reicht den Schlüssel zurück.
 
@@ -326,7 +326,7 @@ Die beiden sind Kehrwerte; der Kanon verwendet den zweiten, wenn er sagt, ein
 menschliches Jahrtausend sei ein Schritt für das Stern-Atom-Wesen, und den ersten,
 wenn er sagt, die fliegengroßen Welten in deinem Arm würden geboren und stürben,
 *„während ein Jahrtausend verstreicht“*. Der Wiki-Eintrag zum
-{% wiki(slug="mass-effect") %}Masseeffekt{% end %} legt beide Formulierungen
+{% <wiki slug="mass-effect"> %}Masseeffekt{% </wiki> %} legt beide Formulierungen
 sorgfältig dar, und dieser Artikel wird diese Mühe nicht wiederholen. Was er tun
 wird, ist auf das Wort *„proportional“* zu drücken — denn es ist mit ziemlicher
 Sicherheit nicht genau wahr, und die Art, in der es falsch ist, ist das
@@ -336,7 +336,7 @@ Strenge umgekehrte Proportionalität, \\(r \propto 1/M\\), ist eine Vermutung ü
 *Form* des Gesetzes. Die Biologie kennt die wirkliche Form bereits, und sie ist nah,
 aber nicht identisch. Über die ganze lebendige Welt hinweg findet die Lehre davon,
 wie die Merkmale eines Geschöpfs mit seiner Größe skalieren — die
-**Allometrie**{{ footnote(id="2") }} —, dass zeitliche Größen mit der Körpermasse
+**Allometrie**{{ <footnote id="2" /> }} —, dass zeitliche Größen mit der Körpermasse
 nicht als \\(M^{-1}\\), sondern als einfache **Viertelpotenzen** skalieren:
 
 - die Stoffwechselrate — das Tempo, in dem ein Körper die Welt durchbrennt —
@@ -370,7 +370,7 @@ zweimal gesehen.
 
 Und der Effekt ist nicht bloß stoffwechselbezogene Buchführung; er reicht bis in die
 Wahrnehmung selbst. Kleine Tiere leben nicht nur schnell — sie *sehen* schnell. Die
-kritische Flimmerverschmelzungsfrequenz{{ footnote(id="3") }}, die Bildrate des
+kritische Flimmerverschmelzungsfrequenz{{ <footnote id="3" /> }}, die Bildrate des
 Sehsystems, skaliert mit der Körpergröße genau so herab, wie es der Masseeffekt
 verlangen würde (Healy et al., 2013). Eine Fliege erlebt unsere zustoßende Hand in so
 etwas wie Zeitlupe, weil unsere Sekunde für die Fliege wahrhaftig mehr Augenblicke
@@ -382,7 +382,7 @@ Zeitverschiebung ist messbar. Sie hat Einheiten.
 Nun schiebe die Skala hinauf, über die Biologie hinaus, in die Physik — und das
 Gesetz verschwindet nicht; es wechselt die Uniform. Die Allgemeine
 Relativitätstheorie sagt, dass Masse die Zeit verlangsamt: Eine Uhr tief in einem
-Gravitationstopf tickt langsamer als eine weiter oben.{{ footnote(id="4") }} Dies ist
+Gravitationstopf tickt langsamer als eine weiter oben.{{ <footnote id="4" /> }} Dies ist
 keine Analogie; es ist der bestätigte Gehalt von Einsteins Feldgleichungen von 1915,
 geprüft vom Pound-Rebka-Turm im Jahr 1960 bis zu einem Höhenunterschied von
 dreiunddreißig Zentimetern im Jahr 2010 und Tag für Tag in den GPS-Satelliten über
@@ -420,13 +420,13 @@ gleichen dem Ganzen über eine Spanne von Vergrößerungen hinweg, sodass eine
 Küstenlinie aus dem Orbit ebenso rau aussieht wie von einer Trittleiter, ein Farnwedel
 den ganzen Farn wiederholt, eine sich verzweigende Lunge sich bis hinab zu den
 Lungenbläschen wiederholt. Die zweite ist, dass ein Fraktal **Struktur auf jeder
-Skala**{{ footnote(id="6") }} hat — es löst sich niemals in merkmallose Glätte auf, wie
+Skala**{{ <footnote id="6" /> }} hat — es löst sich niemals in merkmallose Glätte auf, wie
 es eine klassische Kurve tut, wenn man weit genug hineinzoomt. *„Alles ist in allem“*,
 sagt Jahwe; *„wie es oben ist, so ist es unten.“* Das ist Selbstähnlichkeit, als
 Metaphysik statt als Geometrie formuliert. Die Mandelbrot-Menge und das Emblem der
 Elohim sind, auf der Ebene der Struktur, dieselbe Behauptung.
 
-Der Wiki-Eintrag zur {% wiki(slug="fractal-cosmology") %}Fraktalen Kosmologie{% end %}
+Der Wiki-Eintrag zur {% <wiki slug="fractal-cosmology"> %}Fraktalen Kosmologie{% </wiki> %}
 entfaltet den vollen Fall; hier ist der Punkt enger und schärfer. **Die raëlianische
 Ontologie ist keine einsame mystische Behauptung.** Die fraktale Kosmologie ist eine
 lebendige — wenn auch von einer Minderheit gehaltene — Position in der Fachphysik, und
@@ -439,7 +439,7 @@ und seine Mitarbeiter anhand von Galaxien-Durchmusterungsdaten, dass die Verteil
 der Materie im Universum fraktal sei — dass Galaxien sich in Haufen in Haufen in
 Superhaufen in einer selbstähnlichen Hierarchie ballen, mit einer messbaren
 nicht-ganzzahligen Dimension (um 2 statt 3), statt sich zu jenem gleichförmigen Brei
-zu verwischen, den das **kosmologische Prinzip**{{ footnote(id="8") }} der
+zu verwischen, den das **kosmologische Prinzip**{{ <footnote id="8" /> }} der
 Standardkosmologie verlangt. Noch 2005 fanden Joyce, Sylos Labini und Pietronero in
 den Daten des Sloan Digital Sky Survey fraktale Korrelationen bis hin zu großen
 Skalen. **Dies ist die Front, und die intellektuelle Ehrlichkeit gebietet zu berichten,
@@ -459,7 +459,7 @@ das unendliche Fraktal des Kanons je entscheidend erlegt, so wird es hier erlegt
 Das zweite Gleis ist *theoretisch*, und hier hat der Kanon unerwartete Gesellschaft.
 Die besten Modelle des Mainstreams selbst erzeugen immer wieder *aus Versehen* fraktale,
 ewige, zentrumlose Universen, als ungewollte Folgen von Gleichungen, die zu anderen
-Zwecken gebaut wurden. Andrei Lindes **ewige Inflation**{{ footnote(id="9") }} (1986) —
+Zwecken gebaut wurden. Andrei Lindes **ewige Inflation**{{ <footnote id="9" /> }} (1986) —
 inzwischen ein Standardbestandteil des inflationären Paradigmas, ausgearbeitet von Alan
 Guth und anderen — bringt eine unbegrenzte, sich selbst reproduzierende, selbstähnliche
 Anordnung von Taschenuniversen hervor, die für immer auseinander hervorknospen: ein
@@ -470,7 +470,7 @@ Unendlichkeit nicht; die Mathematik reichte sie ihnen.
 Das dritte Gleis ist das tiefste und das überraschendste: Auf den kleinsten Skalen
 finden mehrere unabhängige Programme der Quantengravitation, dass die Raumzeit selbst
 fraktal ist. In den kausalen dynamischen Triangulationen (Ambjørn, Jurkiewicz, Loll,
-2005) *läuft* die effektive **Dimension der Raumzeit mit der Skala**{{ footnote(id="7") }}
+2005) *läuft* die effektive **Dimension der Raumzeit mit der Skala**{{ <footnote id="7" /> }}
 und fällt von vier bei Alltagsdistanzen gegen zwei auf der Planck-Skala. Die Gravitation
 der asymptotischen Sicherheit (Lauscher und Reuter) findet dieselbe Dimensionsreduktion
 auf einem anderen Weg. Und 2025 leitet Torsten Asselmeyer-Malugas *The Wild Fractal
@@ -493,7 +493,7 @@ ganzen Weg* läuft, und — der Teil, den keine Gleichung enthält — dass es *
 
 Es gibt einen Grund, warum dieses Bündel von Ideen — Skalierung, Selbstähnlichkeit, die
 Grenzen der Vorhersage — genau dann in der Kultur auftauchte, als es das tat, und die
-{% wiki(slug="cosmic-chain") %}Zeitleiste{% end %} von Wheel of Heaven hat den Ort, an dem
+{% <wiki slug="cosmic-chain"> %}Zeitleiste{% </wiki> %} von Wheel of Heaven hat den Ort, an dem
 es auftauchte, bereits benannt: *Jurassic Park*. Die Zeitleiste ruft Crichtons Roman um
 seiner Ethik willen auf — Wissenschaftler, die *„so sehr damit beschäftigt waren, ob sie
 es könnten, dass sie nicht innehielten, um zu bedenken, ob sie es sollten.“* Doch das Buch
@@ -549,7 +549,7 @@ Kraft zeigt, der Schatten eines gewöhnlichen Vorgangs auf einer anderen sein. D
 enthält bereits den Keim davon. In der ersten Botschaft erwähnt Jahwe, dass die Elohim mit
 *„Wellen, die Ihre Technik nicht wahrnehmen kann … siebenmal schneller als die
 radioelektrischen Wellen“* kommunizieren
-({% libref(book="the-book-which-tells-the-truth", chapter=5, verse=57) %}TBWTT 5:57{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={57}> %}TBWTT 5:57{% </libref> %})
 — Wellen außerhalb unserer Instrumente nicht, weil sie magisch wären, sondern weil unsere
 Detektoren auf unsere Skala gestimmt sind. Denke den Gedanken weiter. Angenommen, die
 schwachen, fast unnachweisbaren Kräuselungen, die wir Gravitationswellen nennen, sind
@@ -567,7 +567,7 @@ verwendet, die Kräfte auf einer einzigen Skala zu vereinen. Die fraktale Ontolo
 Grund nahe, warum die Vereinigung ins Stocken geriet: Die Kräfte waren von Anfang an nie alle
 auf einer Skala.
 
-**Zweitens: warum der Nachthimmel schwarz ist.** Das Olberssche Paradoxon{{ footnote(id="5") }}
+**Zweitens: warum der Nachthimmel schwarz ist.** Das Olberssche Paradoxon{{ <footnote id="5" /> }}
 ist ein echtes und unterschätztes Problem — in einem unendlichen, ewigen, annähernd
 gleichförmigen Universum von Sternen müsste jede Sichtlinie auf einem Stern enden und der
 Himmel erstrahlen. Die Standardkosmologie löst es mit endlichem Alter und Rotverschiebung: Das
@@ -593,7 +593,7 @@ Die Rotverschiebung, die das Standardmodell als universelle Ausdehnung aus einem
 Ursprung liest, muss überhaupt nichts dergleichen bedeuten. In einem fraktalen Kosmos, in dem
 der Masseeffekt läuft, ist unser gesamtes beobachtbares Universum ein *„Teilchen eines Atoms
 eines Moleküls“* im Körper eines ungeheuer größeren, ungeheuer langsameren Wesens
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=194) %}ETTMTTP 3:194{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={194}> %}ETTMTTP 3:194{% </libref> %}).
 Was wir über die ganze Spanne der menschlichen Astronomie als Milliarden Jahre kosmischer
 Ausdehnung takten, könnte ein einziges langsames Ereignis auf *jener* Skala sein — eine Phase
 eines Atemzugs, eine Weitung der Lungen des höheren Wesens oder eine von innen nach außen
@@ -681,16 +681,16 @@ gegenüber unseren Entscheidungen *„unendlich gleichgültig“*. Das ist der S
 Doch das zweite Ding ist eine Befreiung, und der Kanon baut eine Praxis um sie herum. Dieselbe
 Herabstufung, die uns kosmisch klein macht, befreit uns vom erdrückenden Gewicht kosmischer
 Bedeutung und gibt den Skalen, auf denen wir tatsächlich leben, den Sinn zurück. Jahwe gibt Raël
-die {% wiki(slug="four-levels") %}Vier Ebenen{% end %}, um sie zugleich zu halten — *„in Bezug auf
+die {% <wiki slug="four-levels"> %}Vier Ebenen{% </wiki> %}, um sie zugleich zu halten — *„in Bezug auf
 das Unendliche; in Bezug auf die Elohim, unsere Väter, unsere Schöpfer; dann in Bezug auf die
 menschliche Gesellschaft; schließlich in Bezug auf das Individuum“*
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=5) %}ETTMTTP 3:5{% end %})
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={5}> %}ETTMTTP 3:5{% </libref> %})
 — und eine Meditation, die die ganze Leiter bewusst durchläuft: nach außen, bis die Stadt ein Punkt
 ist, der Kontinent ein Punkt, die Galaxie ein Punkt, unser Universum ein Teilchen im Arm irgendeines
 größeren Wesens; dann nach innen durch den Körper, die Zellen, die Moleküle, die Atome, *„die sich
 wie Sonnen um das Zentrum einer Galaxie drehen“*, hinab zu den Teilchen, *„auf denen Wesen leben,
 die sich fragen, ob es Leben auf den anderen Planeten gibt“*
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=195) %}ETTMTTP 3:195{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={195}> %}ETTMTTP 3:195{% </libref> %}).
 Die Übung ist die Ontologie, in ein spirituelles Instrument verwandelt. In der genauen Mitte der
 unendlichen Leiter zu sitzen und zu fühlen, wie sie sich ohne Ende in beide Richtungen erstreckt,
 heißt, mit der Formulierung des Kanons, *„ein Teil des Unendlichen zu werden, das heißt viel und
@@ -703,7 +703,7 @@ Mensch ohne Widerspruch eine ganze Welt für die Wesen in seinen Atomen und ein 
 für das Wesen sein, in dessen Atomen er lebt; ein Schöpfer und ein Geschöpf; langsam für die Fliege
 und schnell für den Stern. Die alten Überlieferungen umkreisten dies immer wieder — Pascals Mensch,
 zwischen den beiden Unendlichkeiten schwebend, *„ein Nichts gegenüber dem Unendlichen, ein All
-gegenüber dem Nichts“*; das hermetische *wie oben, so unten*{{ footnote(id="10") }}; Giordano Bruno,
+gegenüber dem Nichts“*; das hermetische *wie oben, so unten*{{ <footnote id="10" /> }}; Giordano Bruno,
 1600 unter anderem für ein unendliches Universum unzähliger Welten verbrannt; Kants ehrliches
 Eingeständnis, dass die Vernunft die Welt sowohl als begrenzt als auch als unbegrenzt beweisen kann
 und nicht zu wählen vermag. Die Behauptung des Kanons ist, dass dies keine unabhängigen

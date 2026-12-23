@@ -88,13 +88,13 @@ et le savoir :
 > tandis qu'il risquait sa vie et le retour sain et sauf de ses compagnons. (*Odyssée* 1.1–5)
 
 L'épopée babylonienne — dans sa version standard, compilée des siècles avant
-Homère{{ footnote(id="1") }} — commence par un homme du même genre :
+Homère{{ <footnote id="1" /> }} — commence par un homme du même genre :
 
 > [De celui qui] vit toute chose, que [je par]le au pays,
 > [de celui qui] connut [la tota]lité, [que j'ensei]gne son histoire entière. …
 > [Il fut parf]ait en sagesse, lui qui conn[ut] la totalité ;
 > il vit le [se]cret, et ouvrit ce qui était caché ;
-> il rapporta un savoir d'avant le Déluge.{{ footnote(id="2") }}
+> il rapporta un savoir d'avant le Déluge.{{ <footnote id="2" /> }}
 
 Un grand voyageur qui vit les cités et les esprits de bien des peuples ; un
 grand voyageur qui vit toute chose, ouvrit ce qui était caché et rapporta un
@@ -168,8 +168,8 @@ franchir à l'aveugle.
 L'inférence est celle-ci : si Homère a emprunté à Gilgamesh, alors la Grèce est
 en aval de la Mésopotamie ; et si la source de la littérature occidentale est
 en aval, alors le Proche-Orient est l'origine de la civilisation elle-même — le
-théâtre biblique, le pays de {% wiki(slug="tower-of-babel") %}Babel{% end %}
-et {% wiki(slug="sodom-and-gomorrah") %}des villes de la plaine{% end %},
+théâtre biblique, le pays de {% <wiki slug="tower-of-babel"> %}Babel{% </wiki> %}
+et {% <wiki slug="sodom-and-gomorrah"> %}des villes de la plaine{% </wiki> %},
 détient l'aînesse sur le monde classique.
 
 La moitié de cette conclusion est vraie, et rien de tout cela ne découle de
@@ -184,9 +184,9 @@ que la moindre littérature grecque ne fût mise par écrit. L'archéologie a
 établi cette antériorité, strate par strate, et personne ne la conteste.
 
 L'emprunt littéraire, lui, prouve quelque chose de plus restreint et de plus
-précis : un contact, et un prestige. {% claim(type="direct", id="woh-claim-0005") %}Les Grecs archaïques absorbèrent une
+précis : un contact, et un prestige. {% <claim type="direct" id="woh-claim-0005"> %}Les Grecs archaïques absorbèrent une
 matière venue de cultures qu'ils reconnaissaient comme plus anciennes, plus
-riches et plus savantes que la leur.{% end %} L'emprunt montre la direction de la
+riches et plus savantes que la leur.{% </claim> %} L'emprunt montre la direction de la
 gravité culturelle au huitième siècle ; il ne montre pas à lui seul où la
 civilisation commença, pas plus que l'absorption de la science arabe par
 l'Europe médiévale ne fait de Bagdad l'origine de l'Europe. Glisser de « les
@@ -210,22 +210,22 @@ poètes le savaient.
 Tout ce qui précède relève de l'érudition dominante, énoncée avec ses propres
 niveaux de confiance. Ce qui suit est la lecture du corpus, et son statut
 épistémique est `framework` : explicite dans le canon
-{% wiki(slug="raelism") %}raëlien{% end %}, développé par le corpus, et
-endossé par aucune discipline dominante.{{ footnote(id="3") }}
+{% <wiki slug="raelism"> %}raëlien{% </wiki> %}, développé par le corpus, et
+endossé par aucune discipline dominante.{{ <footnote id="3" /> }}
 
 Le récit du canon au sujet de la Grèce possède deux ancrages, séparés par des
 siècles, et la distance entre eux constitue l'argument.
 
 Le premier ancrage est déjà familier par le texte compagnon.
-{% libref(book="the-book-which-tells-the-truth", chapter=5, verse=54) %}LLQDV 5:54{% end %}
+{% <libref book="the-book-which-tells-the-truth" chapter={5} verse={54}> %}LLQDV 5:54{% </libref> %}
 énumère les régions où les créateurs — les
-{% wiki(slug="elohim") %}Élohim{% end %} — entretenaient des bases, et la
+{% <wiki slug="elohim"> %}Élohim{% </wiki> %} — entretenaient des bases, et la
 Grèce y est nommée aux côtés des Andes et de l'Himalaya, avec une
 caractérisation attachée : un pays « où la Mythologie contient aussi de grands
 témoignages ». Selon le récit du canon, le mythe grec est un témoignage au
 même sens que le corpus biblique est un témoignage : une relation humaine,
 transformée par la transmission, des mêmes créateurs et des mêmes événements.
-L'entrée {% wiki(slug="theomachy") %}Théomachie{% end %} et l'article compagnon
+L'entrée {% <wiki slug="theomachy"> %}Théomachie{% </wiki> %} et l'article compagnon
 développent ce dont ces témoignages sont lus comme se souvenant ; le point
 important ici est le *moment* auquel cette strate doit se rapporter. Ce dont la
 tradition grecque témoigne y était déjà enchâssé quand Hésiode systématisa la
@@ -236,19 +236,19 @@ Le second ancrage ne ressemble en rien au premier. Dans sa lecture du livre de
 Daniel, le canon rapporte une intervention ponctuelle, datée et franchement
 politique :
 
-{% library(book="the-book-which-tells-the-truth", chapter=3, verse=214) %}
+{% <library book="the-book-which-tells-the-truth" chapter={3} verse={214}> %}
 Si le peuple juif a été dominé par les Perses et par les Grecs, c'est parce que les créateurs, pour le punir de son manque de foi, ont placé des hommes à eux, des «anges», parmi ces peuples, afin de leur faire accomplir des progrès techniques expliquant les grands moments de leurs civilisations.
-{% end %}
+{% </library> %}
 
 Le passage nomme ensuite le chef de la délégation perse : Michel, que Daniel
 décrit exactement là où le canon pointe —
 
-{% library(book="daniel", chapter=10, verse=13) %}
+{% <library book="daniel" chapter={10} verse={13}> %}
 Mais le chef du royaume de Perse s'est tenu devant moi vingt et un jours, et voici que Michel, un des premiers chefs, est venu à mon secours, et je suis resté là auprès des rois de Perse.
-{% end %}
+{% </library> %}
 
 — et Daniel 10:20 annonce ensuite le « chef de la Grèce », qui est la place
-qu'occupent les émissaires grecs du canon.{{ footnote(id="4") }} La providence
+qu'occupent les émissaires grecs du canon.{{ <footnote id="4" /> }} La providence
 est inversée : les empires qui écrasèrent Israël étaient des rivaux que les
 créateurs avaient *équipés*, en guise de châtiment. Les émissaires sont un
 transfert de technologie doté d'un chef de délégation et d'un grief.
@@ -256,9 +256,9 @@ transfert de technologie doté d'un chef de délégation et d'un grief.
 Plaçons maintenant les deux ancrages sur une frise chronologique, car la
 chronologie fait ici un travail réel. La domination perse sur la Judée commence
 en 539 avant notre ère ; les royaumes grecs prennent le relais après Alexandre,
-au quatrième siècle. {% claim(type="framework", id="woh-claim-0006") %}Les poèmes homériques et hésiodiques cristallisèrent au
+au quatrième siècle. {% <claim type="framework" id="woh-claim-0006"> %}Les poèmes homériques et hésiodiques cristallisèrent au
 huitième et au septième siècle — soit environ deux cents ans avant que le
-premier émissaire de ce récit ait pu poser le pied chez les Grecs.{% end %} La
+premier émissaire de ce récit ait pu poser le pied chez les Grecs.{% </claim> %} La
 conclusion est de celles auxquelles le corpus se lie : **les émissaires
 n'expliquent rien chez Homère.** Quels qu'aient été les précepteurs de la Grèce
 à l'époque classique, l'*Odyssée* et la *Théogonie* étaient déjà anciennes
@@ -275,10 +275,10 @@ l'un et l'autre : une continuité. La Grèce apparaît dans le canon à la strat
 profonde — une région de bases dont la mythologie conserve des témoignages — et
 reparaît à la strate classique, recevant des émissaires à l'époque des empires.
 Un engagement à deux moments, séparés par des siècles, de nature différente
-chaque fois. {% claim(type="framework", id="woh-claim-0007") %}Le corpus y lit le contour minimal d'un fait continu : **la Grèce
+chaque fois. {% <claim type="framework" id="woh-claim-0007"> %}Le corpus y lit le contour minimal d'un fait continu : **la Grèce
 se tint tout du long à l'intérieur de la sphère élohimienne** — le même champ
 d'activité dont le corpus biblique consigne le centre de gravité au
-Proche-Orient, de Babel aux prophètes.{% end %}
+Proche-Orient, de Babel aux prophètes.{% </claim> %}
 
 Lus de la sorte, le tableau dominant et le tableau canonique viennent se
 superposer exactement. L'érudition trouve la Grèce culturellement enchâssée
@@ -376,7 +376,7 @@ poursuit là où les registres pointent — vers l'est, et vers le bas.
 
 - [*Le monde derrière l'Odyssée*](/articles/the-world-behind-the-odyssey/) — la première moitié de ce diptyque : la tradition orale, les souvenirs de l'âge du bronze et les lectures théomachiques sur lesquelles cet article s'appuie.
 - [*La pluie sur l'Hélicon*](/articles/the-rain-over-helicon/) — l'audit de méthode qui sous-tend les deux : comment M. L. West gradue un dossier comparatif à travers Hésiode, Homère, le métier poétique et les routes de contact, et où s'arrête la transmission documentée et où commence la lecture du cadre.
-- L'entrée {% wiki(slug="theomachy") %}Théomachie{% end %} développe le motif de la bataille des dieux à travers huit traditions.
+- L'entrée {% <wiki slug="theomachy"> %}Théomachie{% </wiki> %} développe le motif de la bataille des dieux à travers huit traditions.
 - [*Les Anunnaki et les Élohim*](/articles/anunnaki-and-the-elohim/) accomplit l'exercice de la strate profonde pour la Mésopotamie elle-même.
 - La [tablette du déluge de Gilgamesh](/library/gilgamesh-woh/) et la [Théogonie](/library/theogony-woh/) sont disponibles dans les traductions propres du corpus.
 - Le jeu de données [Références croisées de la Théomachie](/datasets/theomachy-crossrefs/) met en tableau la famille du mythe de combat que ce diptyque traverse.

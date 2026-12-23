@@ -25,16 +25,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "ラエルの統治の教義。1973年12月の接触の際にヴォリロンに伝えられた七つの新しい戒めの第一"
-principal_source = "『真実を告げる書』(ヴォリロン、1974年)第六章(新しい戒律)、「ジェニオクラシー」と題された節。『*Géniocratie*』(ヴォリロン、1977年)、専門的かつ体系的な定式化"
-core_articulation = "測定された知能によって政治的資格に重みをつける「選択的民主主義」― 投票権は人口平均より少なくとも10%高い人々に、公職は少なくとも50%高い人々に限られる"
-position_within_seven_commandments = "第一の新しい戒め。統治の次元であり、人道主義、世界政府、非軍事化、宗教としての科学、テレパシーの涵養、形而上学的な明確化と並ぶ"
-principal_argument_structure = "普通選挙の民主主義は、有権者が問題を理解する能力にかかわらず、すべての票を等しく量る。多数決はしばしば専門的知識を覆す(コペルニクスの例)。体の細胞の比喩は、政治的判断はそれにふさわしい能力をもつ者に属するべきだとする。心理測定的な検査が資格の基準を提供する"
-distinguished_from = "普通選挙の民主主義(すべての票を等しく量る)。貴族制(世襲の権威)。金権政治(富に基づく権威)。君主制(単一の世襲の支配者)。神権政治(宗教的権威)。テクノクラシー(一般的な知能ではなく専門的な技術的知見)。メリトクラシー(測定された知能ではなく実証された業績)"
-parallel_contemporary_articulations = "Plato's philosopher-kings (*Republic*); Confucian meritocratic civil-service tradition; twentieth-century technocracy movement (Howard Scott); Bertrand Russell's scientific-oligarchy engagement; epistocracy tradition (Jason Brennan, David Estlund); John Stuart Mill's plural-voting proposal; Robert Heinlein's political articulations; Singapore meritocratic-governance experiment"
-mainstream_critical_engagement = "測定の妥当性(スティーヴン・ジェイ・グールド、*The Mismeasure of Man*)。歴史的な優生学との結びつき(ゴルトンと20世紀の記録)。民主主義的・平等主義的な異論(ハーバーマス、ロールズ、ウォルツァー)。実際の実施と、権力に掌握される危険"
-status_in_framework = "ラエルの基礎となる統治の教義。七つの新しい戒めの第一。即時の改革ではなく、水瓶座の時代に向けた方向づけ"
-principal_corpus_treatment = "*The Book Which Tells the Truth*(ヴォリロン、1974年)、第6章 ― 主要な定式化。*Géniocratie*(ヴォリロン、1977年)― 専門の体系的な解説。その後、より広い新しい戒めの枠組みの中で文脈づけられた"
+rows = [
+    ["type", "ラエルの統治の教義。1973年12月の接触の際にヴォリロンに伝えられた七つの新しい戒めの第一"],
+    ["principal_source", "『真実を告げる書』(ヴォリロン、1974年)第六章(新しい戒律)、「ジェニオクラシー」と題された節。『*Géniocratie*』(ヴォリロン、1977年)、専門的かつ体系的な定式化"],
+    ["core_articulation", "測定された知能によって政治的資格に重みをつける「選択的民主主義」― 投票権は人口平均より少なくとも10%高い人々に、公職は少なくとも50%高い人々に限られる"],
+    ["position_within_seven_commandments", "第一の新しい戒め。統治の次元であり、人道主義、世界政府、非軍事化、宗教としての科学、テレパシーの涵養、形而上学的な明確化と並ぶ"],
+    ["principal_argument_structure", "普通選挙の民主主義は、有権者が問題を理解する能力にかかわらず、すべての票を等しく量る。多数決はしばしば専門的知識を覆す(コペルニクスの例)。体の細胞の比喩は、政治的判断はそれにふさわしい能力をもつ者に属するべきだとする。心理測定的な検査が資格の基準を提供する"],
+    ["distinguished_from", "普通選挙の民主主義(すべての票を等しく量る)。貴族制(世襲の権威)。金権政治(富に基づく権威)。君主制(単一の世襲の支配者)。神権政治(宗教的権威)。テクノクラシー(一般的な知能ではなく専門的な技術的知見)。メリトクラシー(測定された知能ではなく実証された業績)"],
+    ["parallel_contemporary_articulations", "Plato's philosopher-kings (*Republic*); Confucian meritocratic civil-service tradition; twentieth-century technocracy movement (Howard Scott); Bertrand Russell's scientific-oligarchy engagement; epistocracy tradition (Jason Brennan, David Estlund); John Stuart Mill's plural-voting proposal; Robert Heinlein's political articulations; Singapore meritocratic-governance experiment"],
+    ["mainstream_critical_engagement", "測定の妥当性(スティーヴン・ジェイ・グールド、*The Mismeasure of Man*)。歴史的な優生学との結びつき(ゴルトンと20世紀の記録)。民主主義的・平等主義的な異論(ハーバーマス、ロールズ、ウォルツァー)。実際の実施と、権力に掌握される危険"],
+    ["status_in_framework", "ラエルの基礎となる統治の教義。七つの新しい戒めの第一。即時の改革ではなく、水瓶座の時代に向けた方向づけ"],
+    ["principal_corpus_treatment", "*The Book Which Tells the Truth*(ヴォリロン、1974年)、第6章 ― 主要な定式化。*Géniocratie*(ヴォリロン、1977年)― 専門の体系的な解説。その後、より広い新しい戒めの枠組みの中で文脈づけられた"],
+]
 +++
 
 **Geniocracy** (from Latin *genius*, "innate ability, natural talent," and
@@ -44,10 +46,10 @@ the first of the seven [New Commandments](../new-commandments/) that
 [Yahweh](../yahweh/) delivered to [Raël](../rael/) (Claude Vorilhon) during the
 December 1973 contact and that Vorilhon recorded in
 [*The Book Which Tells the Truth*](../../library/the-book-which-tells-the-truth/)
-(1974). {% claim(type="framework", id="woh-claim-0032") %}The doctrine proposes what its source calls a "selective democracy": the
+(1974). {% <claim type="framework" id="woh-claim-0032"> %}The doctrine proposes what its source calls a "selective democracy": the
 right to vote reserved for those whose measured intelligence is at least ten
 percent above the population average, and eligibility for public office reserved
-for those at least fifty percent above it.{% end %} Vorilhon set the doctrine out at
+for those at least fifty percent above it.{% </claim> %} Vorilhon set the doctrine out at
 length in a dedicated 1977 book, *Géniocratie* (English: *Geniocracy: Government
 of the People, for the People, by the Geniuses*), and founded the **Movement for
 Worldwide Geniocracy** the same year.

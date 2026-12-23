@@ -26,17 +26,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "宗教符号；已知最古老的符号之一，跨文化地分布于大多数主要宗教传统"
-basic_form = "四臂直角弯折的十字，相邻各臂通常依次旋转 90 度；主要朝向为右旋（顺时针，即本义的 *svastika*）与左旋（逆时针，*sauvastika*）"
-sanskrit_etymology = "*Svastika*（सुस्तिक）源自 *sv-*（好、善）与 *asti*（存在），加后缀 *-ka*；主要含义为「安康」「好运」「吉祥」"
-oldest_known_usage = "约公元前 10,000 年；梅津文化（乌克兰），雕刻的猛犸象牙手镯"
-principal_traditional_meanings = "吉祥、好运、安康（印度教）；循环的宇宙时间（佛教、耆那教）；永恒、时间上的无限，以及进步与倒退之间的抉择（雷尔派框架）"
-principal_cross_cultural_traditions = "印度教（svastika）、佛教（佛足印，卍 manji）、耆那教（八吉祥）、欧洲旧石器与新石器时代（梅津、库库特尼—特里波利、温查）、欧洲青铜与铁器时代（希腊几何纹陶器、伊特鲁里亚、罗马、凯尔特—日耳曼—斯拉夫—波罗的）、美索不达米亚、古代地中海、美洲原住民（纳瓦霍、霍皮）以及各种原住民传统"
-position_in_raelian_framework = "最初的雷尔派无限符号的核心元素（1973 年至今，亚洲的雷尔派分支仍在使用）；西方分支于 1990 年将其改为星系旋涡；通过循环—永恒原则代表无限的时间维度"
-post_1945_situation = "纳粹的挪用（1920–1945）在大屠杀之后的欧洲与北美造成了文化—政治上的复杂局面；法律限制因司法管辖区而异（德国刑法典第 86 条禁止纳粹特有的用法；其他欧洲国家有类似法律）；1945 年后，印度教—佛教侨民社群的正名努力致力于将纳粹之前的宗教用法与纳粹的挪用区分开来"
-distinguished_from = "大卫之星（该徽记的另一组成部分，另有条目）；作为复合徽记的雷尔派无限符号（另有条目）；纳粹的 *Hakenkreuz*（1920 年被采纳为纳粹党符号的顺时针倾斜形式）；更广的太阳十字类别（包括非卐字的带臂十字形式）"
-status_in_source_material = "记载充分；耶和华传达的段落既确立了该符号在雷尔派框架中的含义，也确认了它与跨文化传统用法的同一性"
-principal_text = "《揭示真相之书》（1974），「看护选民」相关内容（耶和华论此徽记的主要段落）；《外星人带我去他们的行星》（1975），「佛教」／「魔鬼」一节（卍字作为循环）；《外星人带我去他们的行星》（1975），「既无上帝亦无灵魂」一节（与《中阴闻教得度》的对照）"
+rows = [
+    ["type", "宗教符号；已知最古老的符号之一，跨文化地分布于大多数主要宗教传统"],
+    ["basic_form", "四臂直角弯折的十字，相邻各臂通常依次旋转 90 度；主要朝向为右旋（顺时针，即本义的 *svastika*）与左旋（逆时针，*sauvastika*）"],
+    ["sanskrit_etymology", "*Svastika*（सुस्तिक）源自 *sv-*（好、善）与 *asti*（存在），加后缀 *-ka*；主要含义为「安康」「好运」「吉祥」"],
+    ["oldest_known_usage", "约公元前 10,000 年；梅津文化（乌克兰），雕刻的猛犸象牙手镯"],
+    ["principal_traditional_meanings", "吉祥、好运、安康（印度教）；循环的宇宙时间（佛教、耆那教）；永恒、时间上的无限，以及进步与倒退之间的抉择（雷尔派框架）"],
+    ["principal_cross_cultural_traditions", "印度教（svastika）、佛教（佛足印，卍 manji）、耆那教（八吉祥）、欧洲旧石器与新石器时代（梅津、库库特尼—特里波利、温查）、欧洲青铜与铁器时代（希腊几何纹陶器、伊特鲁里亚、罗马、凯尔特—日耳曼—斯拉夫—波罗的）、美索不达米亚、古代地中海、美洲原住民（纳瓦霍、霍皮）以及各种原住民传统"],
+    ["position_in_raelian_framework", "最初的雷尔派无限符号的核心元素（1973 年至今，亚洲的雷尔派分支仍在使用）；西方分支于 1990 年将其改为星系旋涡；通过循环—永恒原则代表无限的时间维度"],
+    ["post_1945_situation", "纳粹的挪用（1920–1945）在大屠杀之后的欧洲与北美造成了文化—政治上的复杂局面；法律限制因司法管辖区而异（德国刑法典第 86 条禁止纳粹特有的用法；其他欧洲国家有类似法律）；1945 年后，印度教—佛教侨民社群的正名努力致力于将纳粹之前的宗教用法与纳粹的挪用区分开来"],
+    ["distinguished_from", "大卫之星（该徽记的另一组成部分，另有条目）；作为复合徽记的雷尔派无限符号（另有条目）；纳粹的 *Hakenkreuz*（1920 年被采纳为纳粹党符号的顺时针倾斜形式）；更广的太阳十字类别（包括非卐字的带臂十字形式）"],
+    ["status_in_source_material", "记载充分；耶和华传达的段落既确立了该符号在雷尔派框架中的含义，也确认了它与跨文化传统用法的同一性"],
+    ["principal_text", "《揭示真相之书》（1974），「看护选民」相关内容（耶和华论此徽记的主要段落）；《外星人带我去他们的行星》（1975），「佛教」／「魔鬼」一节（卍字作为循环）；《外星人带我去他们的行星》（1975），「既无上帝亦无灵魂」一节（与《中阴闻教得度》的对照）"],
+]
 +++
 
 The **swastika** is one of the oldest religious symbols, with archaeological evidence extending back at least 12,000 years to Paleolithic Europe. It is a **cross with four arms bent at right angles**, typically rotated 90 degrees between successive arms, in a right-facing (clockwise, *svastika* proper in Hindu tradition) or left-facing (counter-clockwise, *sauvastika*) orientation. Its cross-cultural reach spans most major traditions: it is a principal auspicious symbol in Hindu tradition (Sanskrit *svastika*, "well-being" or "good fortune"); appears in nearly all Buddhist temples, notably on the Buddhapada (Buddha's footprint) and in the Chinese 卍 (*manji*) form; is one of the eight auspicious symbols (*ashtamangala*) in Jain tradition; and had pre-Nazi use across European, Mesopotamian, Mediterranean, Native American, and other traditions. Its meaning varies by tradition but consistently carries auspicious, protective, and cosmic-cyclic content.
@@ -144,7 +146,7 @@ The passage acknowledges the Sanskrit "well-being" etymology, names the swastika
 
 ### Related framework material
 
-The swastika threads through several entries: the composite [Raëlian Symbol of Infinity](../raelian-symbol-of-infinity/); the {% wiki(slug="mass-effect") %}Mass Effect{% end %} time-scaling it partly represents; the [Cosmic Chain](../cosmic-chain/) recursive-creation cycle it figures; and the [Infinity](../infinity/) framework whose temporal dimension it encodes.
+The swastika threads through several entries: the composite [Raëlian Symbol of Infinity](../raelian-symbol-of-infinity/); the {% <wiki slug="mass-effect"> %}Mass Effect{% </wiki> %} time-scaling it partly represents; the [Cosmic Chain](../cosmic-chain/) recursive-creation cycle it figures; and the [Infinity](../infinity/) framework whose temporal dimension it encodes.
 
 ## The concept's content
 
@@ -160,7 +162,7 @@ The swastika threads through several entries: the composite [Raëlian Symbol of 
 
 ### Semantic content and operational status
 
-{% claim(type="framework", id="woh-claim-0043") %}Within the framework the swastika carries the cyclic-eternal principle (*"everything is cyclic, the top becoming the bottom, and the bottom in turn becoming the top"*), representing infinity's temporal dimension against the Star of David's spatial one{% end %}; the "cycle" as the recurring choice between civilizational progress and regression; and, via the Sanskrit etymology the corpus explicitly accepts, "well-being." As the element Yahweh delivered at the December 13, 1973 contact, it is alliance-attributed rather than a movement creation. The original form remains in operational use in Asian Raëlian branches (Japan, South Korea, Taiwan, and others); the 1990 galaxy-spiral replaces it in the West while preserving the same cyclic-temporal meaning.
+{% <claim type="framework" id="woh-claim-0043"> %}Within the framework the swastika carries the cyclic-eternal principle (*"everything is cyclic, the top becoming the bottom, and the bottom in turn becoming the top"*), representing infinity's temporal dimension against the Star of David's spatial one{% </claim> %}; the "cycle" as the recurring choice between civilizational progress and regression; and, via the Sanskrit etymology the corpus explicitly accepts, "well-being." As the element Yahweh delivered at the December 13, 1973 contact, it is alliance-attributed rather than a movement creation. The original form remains in operational use in Asian Raëlian branches (Japan, South Korea, Taiwan, and others); the 1990 galaxy-spiral replaces it in the West while preserving the same cyclic-temporal meaning.
 
 ## Application across the corpus
 

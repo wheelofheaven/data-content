@@ -29,18 +29,20 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Библейский персонаж; главный человеческий партнёр изгнанной фракции Люцифера в операции по сохранению жизни на ковчеге"
-hebrew_name = "נֹחַ (Noaḥ, «покой, утешение»)"
-biblical_dating = "Эпоха Близнецов в хронологии корпуса (ок. 6690 г. до н. э.); традиционные хронологии Бытия относят потоп примерно к 2300–3000 гг. до н. э. в системах Ашшера и Септуагинты"
-principal_source = "*Книга, которая говорит правду* (Ворильон, 1974), раздел «Потоп»; сведено в *Послании от Создателей* (2005)"
-mesopotamian_counterparts = "Зиусудра (шумерский), Атра-хасис и Утнапиштим (аккадские) — фигура спасшегося от потопа, которую перерабатывает рассказ Бытия"
-ark_reading = "Иврит *tevah* (запечатанный ящик, а не лодка); прочитывается как экранированный аппарат, «поднявшийся над землёй» (Бытие 7:17), груз которого составляли генетические образцы, а не физические пары животных"
-post_flood_covenant = "Прочитывается как частное соглашение между изгнанными создателями на земле и семьёй Ноя (Бытие 9), отличное от Совета родного мира, чьё удивление при Вавилоне показывает его обособленность"
-distinguished_from = "Общепринятое прочтение о праведном остатке; источниковедческое прочтение в рамках документальной гипотезы; младоземельное креационистское прочтение о буквальном всемирном потопе"
+rows = [
+    ["type", "Библейский персонаж; главный человеческий партнёр изгнанной фракции Люцифера в операции по сохранению жизни на ковчеге"],
+    ["hebrew_name", "נֹחַ (Noaḥ, «покой, утешение»)"],
+    ["biblical_dating", "Эпоха Близнецов в хронологии корпуса (ок. 6690 г. до н. э.); традиционные хронологии Бытия относят потоп примерно к 2300–3000 гг. до н. э. в системах Ашшера и Септуагинты"],
+    ["principal_source", "*Книга, которая говорит правду* (Ворильон, 1974), раздел «Потоп»; сведено в *Послании от Создателей* (2005)"],
+    ["mesopotamian_counterparts", "Зиусудра (шумерский), Атра-хасис и Утнапиштим (аккадские) — фигура спасшегося от потопа, которую перерабатывает рассказ Бытия"],
+    ["ark_reading", "Иврит *tevah* (запечатанный ящик, а не лодка); прочитывается как экранированный аппарат, «поднявшийся над землёй» (Бытие 7:17), груз которого составляли генетические образцы, а не физические пары животных"],
+    ["post_flood_covenant", "Прочитывается как частное соглашение между изгнанными создателями на земле и семьёй Ноя (Бытие 9), отличное от Совета родного мира, чьё удивление при Вавилоне показывает его обособленность"],
+    ["distinguished_from", "Общепринятое прочтение о праведном остатке; источниковедческое прочтение в рамках документальной гипотезы; младоземельное креационистское прочтение о буквальном всемирном потопе"],
+]
 +++
 
 **Noah** (Hebrew נֹחַ, *Noaḥ*, "rest" or "comfort") is the flood-survivor
-patriarch of {% wiki(slug="genesis") %}Genesis{% end %} 5–9: the man instructed
+patriarch of {% <wiki slug="genesis"> %}Genesis{% </wiki> %} 5–9: the man instructed
 to build an ark, preserve a remnant of life through a world-destroying
 cataclysm, and repopulate the earth afterward. In the Wheel of Heaven framework
 he is read as an Eden-lineage human — the on-the-ground partner of the exiled
@@ -105,11 +107,11 @@ The framework takes the Genesis account as a compressed, partly misremembered
 record of a real event and reads its details operationally, following the
 articulation in *The Book Which Tells the Truth*.
 
-**The flood as a Council-ordered strike.** {% claim(type="framework", id="woh-claim-0010") %}On the canon's reading the cataclysm
+**The flood as a Council-ordered strike.** {% <claim type="framework" id="woh-claim-0010"> %}On the canon's reading the cataclysm
 was not weather but a deliberate military action: the home-world
 [Council of the Eternals](../council-of-the-eternals/) resolved to destroy the
 antediluvian [Eden](../eden/) civilisation that had grown up on Earth under the
-continuing tutelage of the exiled creators.{% end %} The Genesis 7:11 imagery — the
+continuing tutelage of the exiled creators.{% </claim> %} The Genesis 7:11 imagery — the
 "fountains of the great deep" broken up, the "windows of heaven" opened — is read
 as the mechanical signature of high-energy weapons rather than as
 meteorological metaphor, and the 150-day interval (Genesis 7:24) as the interval

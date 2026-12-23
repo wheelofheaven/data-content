@@ -44,7 +44,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes keyed by 1-based index to the
-# {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "法文書名帶著同樣的歧義——*Les extra-terrestres m'ont emmené sur leur planète*。若讀作「他們的某一顆行星」，這書名站得住腳：永恆者的行星確是耶洛因的領地，是其議會的所在。若讀作「他們的母星」——這是自然的讀法，也是多數摘要所採取的讀法——它便與這本書自己所敘述的行程相矛盾。與其說這書名是錯的，不如說它是這一錯誤之接受史上的第一份文獻。" },
@@ -58,22 +58,22 @@ footnotes = [
 
 雷爾派正典的第二本書，最常被誤讀的，正是它自己的書名。1975 年出版的
 *《外星人帶我到他們的行星》*，所敘述的是一趟從未抵達耶洛因行星的旅程。
-10 月 7 日午夜稍後在羅克普拉接走{% wiki(slug="rael") %}雷爾{% end %}的那艘
+10 月 7 日午夜稍後在羅克普拉接走{% <wiki slug="rael"> %}雷爾{% </wiki> %}的那艘
 飛行器，先是把他載到一座「位置相對靠近地球」的基地，而整個第一段教學，都是
 在一頂透明穹頂與一片綴滿星辰的黑色天空底下傳授的。接著，第二艘更大的飛行器
 把他帶走——十分鐘的酷寒，沒有舷窗，沒有景觀——前往永恆者的行星；傳統從這
 本書裡所記得的一切，都發生在那裡：四十人的餐宴、生物機器人、那部機器、那
 一夜。耶洛因自己的世界，在這本書的地理中恰恰出現一次：在一則冥想指示裡，
 作為一個獨立的項目，被列在永恆者的行星旁邊
-（{% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=193) %}ETTMTTP 3:193{% end %}），
-而雷爾從未踏足其上。{{ footnote(id="1") }}
+（{% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={193}> %}ETTMTTP 3:193{% </libref> %}），
+而雷爾從未踏足其上。{{ <footnote id="1" /> }}
 
 五十年來的種種摘要，把那三個地方壓成了一個，而這番壓縮並非無害。一場披露
 發生在何處，乃是這場披露之所是的一部分。一場在觀測哨所裡的簡報、一場在某個
 救世論帝國之首都行星上的國宴，以及一個連信使都被扣住不讓見的母星，是三種
 不同的言說情境；而第二本書以一種它的讀者鮮少企及的紀律，把它們彼此分開。
 它自己的第三章恰恰失手一次——應許選民在「耶洛因的行星上」得永生
-（{% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=216) %}ETTMTTP 3:216{% end %}），
+（{% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={216}> %}ETTMTTP 3:216{% </libref> %}），
 而其他每一處段落說的都是永恆者的行星——而那唯一一次失手，出現在一本對自己
 的地圖在其餘各處都嚴謹之至的書中，正是本文之所以存在、要去蒐集的那一類
 資料。
@@ -90,12 +90,12 @@ footnotes = [
 門則是本義上的文本批判：我們所收到的文本，在它的接縫與修補之中，就它如何被
 傳承透露了什麼。兩門學科所共同趨向的論題是：這部正典中被最精心設計的那套
 系統，既不是宇宙論，也不是救世論或政治綱領。它是披露控制。從火山口裡的第一
-個早晨，到第三本書最後那個通訊地址，那位講話者——{% wiki(slug="yahweh") %}耶和華{% end %}，
+個早晨，到第三本書最後那個通訊地址，那位講話者——{% <wiki slug="yahweh"> %}耶和華{% </wiki> %}，
 儘管第一本書連這個名字都扣住不說——決定什麼被說出、何時被說出、在何處被說
 出，以及當已經說出的某事需要改動時，由誰來擔這個過失。用精確的技術意義來
 說，他的所作所為，就是他自己的編修者。
 
-主張分類屬於開篇。{% wiki(slug="elohim") %}耶洛因{% end %}存在、並曾在一座
+主張分類屬於開篇。{% <wiki slug="elohim"> %}耶洛因{% </wiki> %}存在、並曾在一座
 火山口中會見一位法國記者——這是本計畫的一項框架性前提：明載於正典，卻不為
 主流學術所背書。然而本文中的每一項主張，都是關於那些*文本*的主張：它們說了
 什麼、在哪裡彼此相合、在哪裡繃緊、它們的版本狀態透露了什麼。一位對正典一無
@@ -112,23 +112,23 @@ footnotes = [
 
 第一本書是一場研討班。在 Puy de Lassolas 的火山口裡，一連六個早晨，每天大約
 一小時
-（{% libref(book="extraterrestrials-took-me-to-their-planet", chapter=1, verse=63) %}ETTMTTP 1:63{% end %}），
+（{% <libref book="extraterrestrials-took-me-to-their-planet" chapter={1} verse={63}> %}ETTMTTP 1:63{% </libref> %}），
 教材事先便已指定：「明天同一時間帶著聖經回來，也帶點能記筆記的東西」
-（{% libref(book="the-book-which-tells-the-truth", chapter=1, verse=63) %}TBWTT 1:63{% end %}）。
+（{% <libref book="the-book-which-tells-the-truth" chapter={1} verse={63}> %}TBWTT 1:63{% </libref> %}）。
 授課方法是先讀節、再解節——從這位見證人的法文聖經中讀出一段，再把它解碼為
 一項行星工程計畫的作業日誌——而課綱在教學的第一個早晨就設下了門檻：「聖經裡
 只有我將要為你翻譯的那些部分才重要。其餘那些，不過是詩意的閒談，我不會對你
 講」
-（{% libref(book="the-book-which-tells-the-truth", chapter=2, verse=3) %}TBWTT 2:3{% end %}）。
+（{% <libref book="the-book-which-tells-the-truth" chapter={2} verse={3}> %}TBWTT 2:3{% </libref> %}）。
 話語的分配之偏斜，比得上這一體裁史上任何一場口授。本計畫的參考文本共 759 個
 編號段落，其中 643 段屬於那位講話者，62 段屬於敘述者，54 段屬於雷爾——而
 雷爾的每一段，都落在第一章與最後一章裡。從第二章到第六章，他什麼也沒有問。
 這本書只在邊緣處是一場對話；它的核心是一場有講台的講課，而講課者設定了書
 單、時程，以及保密規則（「不要對任何人提起我們的會面，否則我們將不會再
-見」，{% libref(book="the-book-which-tells-the-truth", chapter=1, verse=63) %}TBWTT 1:63{% end %}）。
+見」，{% <libref book="the-book-which-tells-the-truth" chapter={1} verse={63}> %}TBWTT 1:63{% </libref> %}）。
 [*眾宗教之宗教*](/articles/the-religion-of-religions/)已經指出過：雷爾運動的
 奠基啟示，在成為別的任何東西之前，首先是一場查經研討班；而話語分析所添上的
-一點是：這是一場學生的沉默乃屬結構性的研討班。{{ footnote(id="5") }}
+一點是：這是一場學生的沉默乃屬結構性的研討班。{{ <footnote id="5" /> }}
 
 第二本書是一趟航行，而它屬於一個有著悠久譜系的體裁：由一位天使般的解說者
 引領、遊歷另一個世界，而那位見者返回之後寫下他所見。以諾文獻便運行在這一
@@ -136,32 +136,32 @@ footnotes = [
 個問題，本文並不裁決。ETTMTTP 為這一體裁所添加的，是一種接收的技術。這一次
 雷爾沒有帶筆記本，並且被告知他不需要：「我將要對你說的一切，都會銘刻在你的
 心裡，因為在這裡我們有一種技術手段，讓你記住你將要聽見的一切」
-（{% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=22) %}ETTMTTP 2:22{% end %}）。
+（{% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={22}> %}ETTMTTP 2:22{% </libref> %}）。
 這項聲言在敘事末尾得到了兌現——「我很驚訝地注意到，我一氣呵成地寫下了這一
 切，毫無遲疑」——而接著，這本書便在頁面上演示了它自己向第三種接收模式的
 過渡。那句引出名為《鑰匙》之誡命章節的句子，在子句中途斷了：「我在寫，卻不
 覺得自己是紙上所浮現之物的作者。耶洛因開始……」
-（{% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=132) %}ETTMTTP 2:132{% end %}）。
+（{% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={132}> %}ETTMTTP 2:132{% </libref> %}）。
 這具接收儀器，打斷了它自己對接收的描述。無論人們怎麼看待這一點，它都是一項
 刻意的構作：1973 年的筆記讓位給了 1975 年的植入記憶，而後者又在同一卷書裡，
 讓位給了自動書寫。
 
 第三本書根本沒有相遇，而它的四章是四種體裁。第一章是印在紙上的記者會——
 「雷爾對記者們最常提出的那些問題的回答」
-（{% libref(book="lets-welcome-the-extraterrestrials", chapter=1, verse=1) %}LWTE 1:1{% end %}）。
+（{% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={1}> %}LWTE 1:1{% </libref> %}）。
 第二章是一道禁令的解除：「耶洛因曾要求雷爾保密、直到他那趟旅程之後三年的
 種種啟示……如今我們已在第 34 年（1979），這些事可以為眾人所知了」
-（{% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=1) %}LWTE 2:1{% end %}）。
+（{% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={1}> %}LWTE 2:1{% </libref> %}）。
 第三章是一篇以雷爾自身權威所發的講道，從自殺的決疑論一路立法到違抗一位命人
 行兇之耶洛因的義務。第四章則把正典向會眾敞開——追隨者所寫的文章與皈依見
 證，其中一篇的落款日期是「an 33 après Raël」。講話者的位階已經倒轉。1973 年
 是耶和華說、雷爾抄錄；到了 1979 年，耶和華只在雷爾所提供的框架之內說話
 （「我，耶和華，藉著我的先知雷爾之口」，
-{% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=95) %}LWTE 2:95{% end %}），
+{% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={95}> %}LWTE 2:95{% </libref> %}），
 雷爾以自己的聲音立法，而信眾也已進入了文本。最後一本正典之書的最後一個動
 作，是一個日內瓦的通訊地址，以及一份邀請：寫信來，以傳輸自己的細胞計畫。
 韋伯會把這個歸入卡里斯瑪的例行化之下，一個字都不必改；而正典自己則會說，
-信使的工作原本就註定要變成一項{% wiki(slug="embassy") %}建造工程{% end %}。
+信使的工作原本就註定要變成一項{% <wiki slug="embassy"> %}建造工程{% </wiki> %}。
 兩種讀法都合於同一頁。
 
 ## 一夜、兩艘飛行器、三個世界
@@ -187,20 +187,20 @@ footnotes = [
 相遇發生在奧弗涅的 Puy de Lassolas 火山口；第二次則始於佩里戈爾兩條溪流之間
 的一處荒僻所在，靠近雷爾那年夏天落腳的農莊。第二本書甚至在順路經過時訂正了
 第一本書的地名——「而且，我曾誤把這個地方稱作 Puy-de-la-Vache」
-（{% libref(book="extraterrestrials-took-me-to-their-planet", chapter=1, verse=63) %}ETTMTTP 1:63{% end %}）
+（{% <libref book="extraterrestrials-took-me-to-their-planet" chapter={1} verse={63}> %}ETTMTTP 1:63{% </libref> %}）
 ——這則訂正的奇特後世，下文會談到。
 
 第二是：這座基地正是讀者最容易跟丟線索之處，因為文本連對雷爾本人都扣住了
 地點不說。他是盲著走的——那些飛行器沒有舷窗——而且在穹頂大廳的黑色天空底下
 坐聽了三十個段落的教學之後，那位講話者才把地圖打開：
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=43) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={43}> %}
 但你無疑正在想，你究竟身在何處。你目前身處一座位置相對靠近地球的基地。在
 第一則訊息裡你記下我們的移動速度是光速的七倍，那在兩萬五千年前、我們降落
 於地球之時是真的。自那以來我們進步了許多，如今我們在太空中行進得還要快得
 多。那個時代我們要花將近兩個月才能走完的路程，如今我們只需片刻，而且我們
 還在繼續進步。若你願意跟我來，我們現在要一起做一趟小小的旅行。
-{% end %}
+{% </library> %}
 
 一個段落同時執行了三項操作：它追溯地命名了場景，它讓第一本書的一項主張退役
 （七倍光速，被改派給兩萬五千年前的技術），並且它宣告了旅程的下一階段。返程
@@ -208,64 +208,64 @@ footnotes = [
 它把我放到了觀測站。在那裡，我重走了一遍前一天的同一段流程，然後發現自己
 已穿好衣服、身在那艘小型飛行器中，它把我放回了它接我的地方，羅克普拉。我
 看了看錶：是午夜」
-（{% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=131) %}ETTMTTP 2:131{% end %}）。
+（{% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={131}> %}ETTMTTP 2:131{% </libref> %}）。
 在沐浴與第二艘飛行器之間所教的一切——對第一則訊息的訂正、不干預、佛教釋
 義、關於既無神亦無靈魂的重申——都是在一座近地的觀測站上教的，早於抵達任何
 一顆行星。那些把這些教導安置在「耶洛因的行星上」的摘要，錯了兩重。
 
 第三個細節，是那顆缺席的行星。第一本書根本沒有為被再造的死者設置一個獨立的
 世界：眾先知住在耶洛因自己行星上「我們複製了地球大氣的那處居所」
-（{% libref(book="the-book-which-tells-the-truth", chapter=7, verse=68) %}TBWTT 7:68{% end %}）
+（{% <libref book="the-book-which-tells-the-truth" chapter={7} verse={68}> %}TBWTT 7:68{% </libref> %}）
 裡。第二本書則以一段準確的自我引述升級了這幅地理：
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=50) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={50}> %}
 在我的第一則訊息裡，我曾對你談起我們行星上的一處居所，地球的人們在那裡靠著
 自一個細胞而來的永生科學秘密被維持著生命，其中有耶穌、摩西、以利亞等等。
 這處居所其實非常之大，因為它是一整顆行星，永恆者議會的成員也住在那上面。
 我的名是耶和華，我是永恆者議會的主席。［……］
-{% end %}
+{% </library> %}
 
 這番擴大被標明為一次擴大——「這處居所其實非常之大」——而不是偷渡進來的；
 而同一個段落，也支付出了第一本書曾拒絕給出的一個名字（下文詳述）。從這一點
 起，正典手上便有三處地球之外的地點：耶洛因的
-{% wiki(slug="elohim-home-planet") %}母星{% end %}，其大氣對無防護的人類是
+{% <wiki slug="elohim-home-planet"> %}母星{% </wiki> %}，其大氣對無防護的人類是
 致命的，位置被扣住不說；永恆者的行星，
-{% wiki(slug="council-of-the-eternals") %}議會{% end %}的所在，人口為 8,400
+{% <wiki slug="council-of-the-eternals"> %}議會{% </wiki> %}的所在，人口為 8,400
 名被再造的地球人與 700 名耶洛因；以及那座近地觀測站。ETTMTTP 3:193 的那則
 冥想指示，把前兩者嚴格地區分開來。3:216 處的那次失手——「在耶洛因的行星上
 的科學轉世」——是正典自身唯一一處把它們混作一談的地方，而這番混淆此後便
-一路向外擴散，最先就是從這本書的封面開始。{{ footnote(id="1") }}
+一路向外擴散，最先就是從這本書的封面開始。{{ <footnote id="1" /> }}
 
 ## 講話者握著鑰匙
 
 當作話語來讀，第一本書最引人注目的特徵，是其中有多大一部分是在談它自己的
 釋出之管理。這場相遇是由那位啟示者在它發生之前便安排好的（「我用心靈感應
-讓你來這裡」，{% libref(book="the-book-which-tells-the-truth", chapter=1, verse=34) %}TBWTT 1:34{% end %}）；
+讓你來這裡」，{% <libref book="the-book-which-tells-the-truth" chapter={1} verse={34}> %}TBWTT 1:34{% </libref> %}）；
 證據的闕如，是由那位啟示者在見證人來得及提出之前便先提出的（「你非常懊悔
 沒有帶相機……」，
-{% libref(book="the-book-which-tells-the-truth", chapter=1, verse=42) %}TBWTT 1:42{% end %}）；
+{% <libref book="the-book-which-tells-the-truth" chapter={1} verse={42}> %}TBWTT 1:42{% </libref> %}）；
 而這次出版，則是附著一道扣留條款委派下來的——「等你全都知道了，再去對他們
 說」
-（{% libref(book="the-book-which-tells-the-truth", chapter=1, verse=44) %}TBWTT 1:44{% end %}）。
+（{% <libref book="the-book-which-tells-the-truth" chapter={1} verse={44}> %}TBWTT 1:44{% </libref> %}）。
 在這六個早晨之內，披露按一份明言的延宕時程進行，而那些延宕日後又被明言地
 兌現。第一個早晨，被問及到母星的距離時，這位講話者回答：「非常遠；等我告訴
 你那個距離，你就會明白你去不了」
-（{% libref(book="the-book-which-tells-the-truth", chapter=1, verse=51) %}TBWTT 1:51{% end %}）。
+（{% <libref book="the-book-which-tells-the-truth" chapter={1} verse={51}> %}TBWTT 1:51{% </libref> %}）。
 這筆款項在四章之後支付，以帕拉桑為單位，經由卡巴拉而來
-（{% libref(book="the-book-which-tells-the-truth", chapter=5, verse=52) %}TBWTT 5:52{% end %}）
+（{% <libref book="the-book-which-tells-the-truth" chapter={5} verse={52}> %}TBWTT 5:52{% </libref> %}）
 ——這一段自身的紙面來歷，本計畫已在
 [*最接近真理的書*](/articles/the-book-closest-to-the-truth/)中審計過。
 
 最深的一次扣留，是那個名字。雷爾在第一個早晨就直接問過——「你叫什麼名
 字？」——而所得到的回答，是一份人口統計：「我們是跟你們一樣的人，我們住在
 一顆與地球頗為相似的行星上」
-（{% libref(book="the-book-which-tells-the-truth", chapter=1, verse=53) %}TBWTT 1:52–53{% end %}）。
+（{% <libref book="the-book-which-tells-the-truth" chapter={1} verse={53}> %}TBWTT 1:52–53{% </libref> %}）。
 第一本書中沒有任何一處，這位講話者表明過自己的身分。他給出一個集體的稱謂
 （「你們可以稱我們為«Elohim»，因為我們是«從天而降的»」，
-{% libref(book="the-book-which-tells-the-truth", chapter=7, verse=33) %}TBWTT 7:33{% end %}），
+{% <libref book="the-book-which-tells-the-truth" chapter={7} verse={33}> %}TBWTT 7:33{% </libref> %}），
 並在最後一個早晨給出一個職位上的稱謂——永恆者中最年長的一位、他們議會的
 主席、地球生命創造工程的主持人
-（{% libref(book="the-book-which-tells-the-truth", chapter=7, verse=56) %}TBWTT 7:56{% end %}）
+（{% <libref book="the-book-which-tells-the-truth" chapter={7} verse={56}> %}TBWTT 7:56{% </libref> %}）
 ——但那個人名，要到 1975 年、在餐宴進行之中、與地理的升級焊接在一起時才
 出現：「我的名是耶和華。」戲劇經濟學算得絲毫不差。而這一紀律，恰恰在一個
 粗心的連載作者會破功的方向上守住了：第一本書從未用過那個它還沒有的名字。
@@ -275,20 +275,20 @@ footnotes = [
 不過，這套系統的傑作是那條無證據教義，因為它把這場啟示在證據上的弱點，
 轉換成了它的核心考驗：
 
-{% library(book="the-book-which-tells-the-truth", chapter=6, verse=26) %}
+{% <library book="the-book-which-tells-the-truth" chapter={6} verse={26}> %}
 我們絕不會公開地幫助你，也不會以任何可能成為懷疑者之證據的方式幫助你，因為
 懷疑往往與攻擊性同行。有智慧的人會相信你，因為你將要說的一切毫無神秘之處。
 這對我們而言很重要；你在沒有物質證據的情況下被人相信，比任何別的事情都更能
 向我們證明：一個人是有智慧的，因而配從我們這裡領受科學的遺產。
-{% end %}
+{% </library> %}
 
 這與第一個早晨那句「無可爭辯的證據」的許諾
-（{% libref(book="the-book-which-tells-the-truth", chapter=1, verse=44) %}TBWTT 1:44{% end %}）
+（{% <libref book="the-book-which-tells-the-truth" chapter={1} verse={44}> %}TBWTT 1:44{% </libref> %}）
 之間存在著顯而易見的張力，而這一文集從未徹底安頓下來、究竟住在哪一極——
 第二本書提供了目擊者，以及手臂上的一個物理印記；第三本書則擺盪得如此之猛，
 以致把那條無證據規則放進了對手的嘴裡，當作譏嘲：「這些同一批人甚至不會給你
 他們存在的證據、好幫你說服你的弟兄，也不會給任何財務援助」
-（{% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=66) %}LWTE 2:66{% end %}）。
+（{% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={66}> %}LWTE 2:66{% </libref> %}）。
 撒但的嘲弄與耶和華的政策是同一句話，只是價數顛倒了過來；而第三本書對此心知
 肚明：證據的闕如已經變成了忠誠的代價，由反對方標出價碼。
 
@@ -297,27 +297,27 @@ footnotes = [
 之中插入了兩個 1975 年那本書所沒有的場景——中繼飛船上的那場試探，連同它的
 瑞士億萬資金與創立一場騙局的邀請；以及那場父系認定，在其中講話者從 *vous*
 切換到 *tu*，並告訴雷爾「你是我的兒子，而我是你的父親」
-（{% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=88) %}LWTE 2:88{% end %}）。
+（{% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={88}> %}LWTE 2:88{% </libref> %}）。
 兩者都是在一道直到期滿才宣告的禁令之下抵達的：「耶和華要求我在三年過去之前
 不要透露這層親子關係」
-（{% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=90) %}LWTE 2:90{% end %}）。
+（{% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={90}> %}LWTE 2:90{% </libref> %}）。
 這個裝置之所以優雅，是因為它不可證偽且自我密合——任何未來的增補都可以是
 一樁過去的秘密——也因為插入點在敘事上是合法的：第二本書留下了這趟造訪中好
 幾個小時未被敘述，「在眾多噴泉之間漫步……與那些偉大的先知為伴」
-（{% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=130) %}ETTMTTP 2:130{% end %}），
+（{% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={130}> %}ETTMTTP 2:130{% </libref> %}），
 而新場景恰恰就停放在那裡。
 
 第二件工具是修補教義，而它在三則正典訂正中看得最清楚。當第一本書那句「耶洛
 因可以毀滅一個不明智的人類」的威脅必須變成不干預時，錯誤被歸給了抄錄者：
 「訊息中有一段必須加以訂正，那是你轉錄得不好的……必須說得非常清楚：我們不
 會介入」
-（{% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=23) %}ETTMTTP 2:23{% end %}）。
+（{% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={23}> %}ETTMTTP 2:23{% </libref> %}）。
 當第一本書那句斷然的「你不可能在那裡生活」必須與第二本書所敘述的那趟航行
 並存時，解釋則是教學法：那次拒絕「就好比人們有時會告訴自己的孩子，說喝了酒
 就長不高了」
-（{% libref(book="lets-welcome-the-extraterrestrials", chapter=1, verse=12) %}LWTE 1:12{% end %}）
+（{% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={12}> %}LWTE 1:12{% </libref> %}）
 ——第三本書的問答把它整套詮釋學壓縮成了一個詞，「心理學」
-（{% libref(book="lets-welcome-the-extraterrestrials", chapter=1, verse=5) %}LWTE 1:5{% end %}）。
+（{% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={5}> %}LWTE 1:5{% </libref> %}）。
 而當整段整段的場景從一份已出版的敘述中缺席時，答案是禁令。抄錄者、教學法、
 禁令：三件裝置，一個不變量。錯誤從來不是源頭的。編修批判之所以被發明出來，
 要偵測的正是這件事——以傳承鏈條上其餘一切為代價，對文本背後的權威所作的
@@ -343,28 +343,28 @@ footnotes = [
 在第一本書之內，這些埋設是短程而乾淨的。第二個早晨飛行器的起飛被描述為純粹
 的奇觀——它「像被加熱一般轉紅，然後像被燒到白熱的金屬一般轉白，接著轉為藍
 紫色，像一顆巨大到無法直視的火花，然後完全消失」
-（{% libref(book="the-book-which-tells-the-truth", chapter=2, verse=92) %}TBWTT 2:92{% end %}）
+（{% <libref book="the-book-which-tells-the-truth" chapter={2} verse={92}> %}TBWTT 2:92{% </libref> %}）
 ——並且未加解釋地擱了三章，直到那場推進系統的講課提供了機制：為了乘著射線
 超過光速，「我們離開光學窗口」，而觀察者會看見飛行器由白轉藍地愈發明亮、
 然後消失
-（{% libref(book="the-book-which-tells-the-truth", chapter=5, verse=53) %}TBWTT 5:53{% end %}）。
+（{% <libref book="the-book-which-tells-the-truth" chapter={5} verse={53}> %}TBWTT 5:53{% </libref> %}）。
 第一個早晨所記下的、飛行器上那片閃著藍光的地板，兩章之後便與出埃及記裡耶洛
 因腳下的藍寶石鋪道對上了。那位講話者 1.20 公尺的身量，在最初的描述中便已
 給出，卻要等到以西結的那一場，才被兌現為創造者們何以被記憶成基路伯的緣由。
 無論第一本書還是別的什麼，它都不是一份沒有計畫、一個早晨一個早晨拼起來的
 逐字稿；敘述者自己的交代——筆記被「整理」、「分類」、「重抄」
-（{% libref(book="the-book-which-tells-the-truth", chapter=7, verse=75) %}TBWTT 7:75{% end %}）
+（{% <libref book="the-book-which-tells-the-truth" chapter={7} verse={75}> %}TBWTT 7:75{% </libref> %}）
 ——已經承認了這一點，而跨章節的建築結構則證實了它。
 
 跨越這幾本書，埋設的射程拉長了。其中最具後果的，是第一個早晨的一句話：「自
 你出生以來我們一直在看顧你——甚至更早以前」
-（{% libref(book="the-book-which-tells-the-truth", chapter=1, verse=47) %}TBWTT 1:47{% end %}）。
+（{% <libref book="the-book-which-tells-the-truth" chapter={1} verse={47}> %}TBWTT 1:47{% </libref> %}）。
 這個子句在第二本書裡始終不動——然而第二本書卻存放下了相鄰的事實：一次日期
 定在 1945 年 12 月 25 日的受孕，一位「似乎是猶太難民」的父親
-（{% libref(book="extraterrestrials-took-me-to-their-planet", chapter=1, verse=7) %}ETTMTTP 1:7{% end %}）
+（{% <libref book="extraterrestrials-took-me-to-their-planet" chapter={1} verse={7}> %}ETTMTTP 1:7{% </libref> %}）
 ——而它在第三本書中引爆：那場父系認定的場景*帶著頁碼引註*把它引了回來
 （「參見《揭示真相之書》第 8 頁」，
-{% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=79) %}LWTE 2:79{% end %}），
+{% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={79}> %}LWTE 2:79{% </libref> %}），
 然後才把它解開：在一艘飛行器上進行的人工授精、記憶的抹除，以及一位刻意選自
 與母親不同宗教的養父。這三個資料點，出版時間相隔四年與六年，卻榫接得嚴絲
 合縫——連妊娠的算術都對得上。
@@ -377,12 +377,12 @@ footnotes = [
 還有兩個長程的樣式屬於此處。第一本書的釋經從創世記一路行進到使徒行傳，然後
 明言地停住：「我們不會這樣繼續讀完福音書的其餘部分……你自己會懂得怎麼翻譯
 它們」
-（{% libref(book="the-book-which-tells-the-truth", chapter=4, verse=117) %}TBWTT 4:116–117{% end %}）。
+（{% <libref book="the-book-which-tells-the-truth" chapter={4} verse={117}> %}TBWTT 4:116–117{% </libref> %}）。
 有一本正典之書顯眼地始終沒有被翻開：啟示錄。它封存了六年，然後成了 LWTE 那
 被禁令扣住之章節的脊骨，一間寶座廳一間寶座廳地被解碼——那份被保留的文本，
 被當作儲備而釋出。與此相對的，是這一文集唯一一根被放掉的鉤子：第一本書那句
 卡巴拉的誘餌（「如果有一天你能找到一本……」，
-{% libref(book="the-book-which-tells-the-truth", chapter=5, verse=51) %}TBWTT 5:51{% end %}），
+{% <libref book="the-book-which-tells-the-truth" chapter={5} verse={51}> %}TBWTT 5:51{% </libref> %}），
 在兩本續作中都不曾被接續。一套儲備了啟示錄卻忘記了卡巴拉的經濟學，是一套
 偏向讀者手上已經有的文本的經濟學——而這既是一項關於作者的資料，也同樣是
 一項關於讀者的資料。
@@ -398,25 +398,25 @@ footnotes = [
 
 守住的那一欄很長。六次會面的框架——1973 年 12 月 13 日、六個早晨、每次約一
 小時——在第二本書中以更高的精確度被重述了兩次，又在第三本書中被回響，未見
-一處閃失。{{ footnote(id="5") }}兩萬五千年這個數字貫穿整個文集，充當它的錨定
+一處閃失。{{ <footnote id="5" /> }}兩萬五千年這個數字貫穿整個文集，充當它的錨定
 常數：議會的主席有兩萬五千歲，住過 25 具身體、每具約一千年
-（{% libref(book="the-book-which-tells-the-truth", chapter=7, verse=56) %}TBWTT 7:30, 7:56{% end %}），
+（{% <libref book="the-book-which-tells-the-truth" chapter={7} verse={56}> %}TBWTT 7:30, 7:56{% </libref> %}），
 而在地球上的降落，被第二本書定在兩萬五千年前
-（{% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=43) %}ETTMTTP 2:43{% end %}）
+（{% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={43}> %}ETTMTTP 2:43{% </libref> %}）
 ——四個數字，兩本書，一套系統。1975 年那四十來位餐宴賓客，一個隨手給出的
 計數，到 1979 年又正確地浮現（「那些偉大的先知——總共將近 40 位」）；這個
 計數本身的翻譯史——法文的 *la quarantaine*，被英文版硬化成一個確定的四十
 ——則在[*《四十把椅子》*](/articles/the-forty-chairs/)中受到檢視。天才政治的門檻（任職資格為高於平均值
 百分之五十，投票權為百分之十）逐字重現，並帶著一則明言的交叉引註被引入：
 「如同本書第一部分所說的」
-（{% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=84) %}ETTMTTP 3:84{% end %}）。
+（{% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={84}> %}ETTMTTP 3:84{% </libref> %}）。
 雷爾派的曆法算術也守住了：以 1946 年為第 1 年，那麼 1976 年便是「第 31 年」
-（{% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=172) %}ETTMTTP 3:172{% end %}），
+（{% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={172}> %}ETTMTTP 3:172{% </libref> %}），
 1979 年便是「第 34 年」
-（{% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=1) %}LWTE 2:1{% end %}）。
+（{% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={1}> %}LWTE 2:1{% </libref> %}）。
 而第三本書最炫目的那個新數字，暗中其實是前兩本書的一條定理：把 666 讀作
 世代，每代二十年，便把最初的人類之創造放在「大約 13,000 年前」
-（{% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=208) %}LWTE 2:208{% end %}）
+（{% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={208}> %}LWTE 2:208{% </libref> %}）
 ——而這之所以行得通，只因為第一本書已把創世記的「日」界定為一段約兩千年的
 歲差週期，而第二本書已把降落定在兩萬五千年前：抵達之後六個創造日，落點幾乎
 不差地正在 13,000。正文中沒有人把這道算式演算出來。它就這麼算對了，橫跨三本
@@ -425,7 +425,7 @@ footnotes = [
 這一文集還有兩個習慣，以一種有趣的方式使捏造者模型變得複雜。它為自己的新
 東西貼上標籤——「一則第二訊息，它將補全我在 1973 年 12 月對你口授的那一
 則」、「有一項重要的啟示，你從現在起可以作出」
-（{% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=104) %}ETTMTTP 2:104{% end %}）
+（{% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={104}> %}ETTMTTP 2:104{% </libref> %}）
 ——而不是假裝它們一直都在。而且它幾乎從不重新敘述它可以引註的東西：第二與
 第三本書像引經典那樣以頁碼指涉第一本書，而不是把它複述一遍、冒著漂移的風
 險。一個偽造者當然可以採取這兩種習慣，但它們是一個把自己過去的文本當作固定
@@ -435,13 +435,13 @@ footnotes = [
 
 失手的那一欄比較短，而它的形狀有診斷價值。第一本書順帶說了一句：「自創造者
 們決定在地球上進行他們的工作以來的這兩萬兩千年裡，一切都已預見」
-（{% libref(book="the-book-which-tells-the-truth", chapter=5, verse=4) %}TBWTT 5:4{% end %}）。
+（{% <libref book="the-book-which-tells-the-truth" chapter={5} verse={4}> %}TBWTT 5:4{% </libref> %}）。
 兩萬兩千出現了一次，此後再未被用過。第二本書把降落定在兩萬五千年；而第三本
 書在回答一項異議時誤引了第一本書——「在第一本書第 13 頁，你寫道耶洛因在
 25,000 年前創造了那塊原初的大陸」
-（{% libref(book="lets-welcome-the-extraterrestrials", chapter=1, verse=30) %}LWTE 1:30{% end %}）
+（{% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={30}> %}LWTE 1:30{% </libref> %}）
 ——把那個勝出的整數歸給了它。嚴格看來，我們所收到的這一文集，讓耶洛因在他們
-決定前來的三千年之前就降落了。{{ footnote(id="4") }}這恰恰是那個思想實驗所
+決定前來的三千年之前就降落了。{{ <footnote id="4" /> }}這恰恰是那個思想實驗所
 預測的、一位發明者的失手側寫：旗艦數字處處被記得；順帶的那個則被遺失，然後
 在記憶中被旗艦數字覆寫。而為求完整，它同樣也是一場運動自己的編輯在總結其
 創始人時的失手側寫——那則誤引是出自一位提問者之口——而這正是何以單一資料點
@@ -449,12 +449,12 @@ footnotes = [
 
 彎折得最厲害的是議會。第一本書數出七百位永恆者與二百一十位受訓者，並把算術
 逐項列出
-（{% libref(book="the-book-which-tells-the-truth", chapter=7, verse=46) %}TBWTT 7:45–46{% end %}）；
+（{% <libref book="the-book-which-tells-the-truth" chapter={7} verse={46}> %}TBWTT 7:45–46{% </libref> %}）；
 第二本書則把「永恆者議會那七百位耶洛因成員」安置在他們的行星上
-（{% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=50) %}ETTMTTP 2:50{% end %}）
+（{% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={50}> %}ETTMTTP 2:50{% </libref> %}）
 ——跨過這段間隔，守住了。然後第三本書在解碼啟示錄第四章的寶座廳時，讓耶和華
 說：「在我周圍坐著另外 24 位永恆者，代表著永恆者議會」
-（{% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=128) %}LWTE 2:128{% end %}）。
+（{% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={128}> %}LWTE 2:128{% </libref> %}）。
 啟示錄的二十四位長老，把他們的人頭數強加到了一個已經有六年之久都是七百人的
 機構上；分詞「代表著」是唯一的逃生口，而文本中沒有任何東西把它打開。同一道
 壓力的簽名，出現在每一處有證明文本攤在桌上的地方：數字、頭銜與場景，都朝著
@@ -467,11 +467,11 @@ footnotes = [
 五十到一千二百年之間」漂移到了「大約七百年」。新紀元的錨點在 1946 年（雷爾
 的出生，前兩本書的算術）與 1945 年（廣島，第三本書的修辭）之間滑動，而在
 一個編者說是第 34 年的章節裡，有一篇法文見證的落款日期是第
-33 年。{{ footnote(id="6") }}人類自我毀滅的機率，在同一本書之內從十分之九
+33 年。{{ <footnote id="6" /> }}人類自我毀滅的機率，在同一本書之內從十分之九
 擺盪到千分之一、再到百分之九十九。還有一個細節收集到了兩種互不相容的正典
 解釋：1973 年那位講話者頭部周圍的光環，在第一本書內被解釋為一項此後已被
 取代的技術
-（{% libref(book="the-book-which-tells-the-truth", chapter=7, verse=4) %}TBWTT 7:4{% end %}），
+（{% <libref book="the-book-which-tells-the-truth" chapter={7} verse={4}> %}TBWTT 7:4{% </libref> %}），
 而第三本書卻把它重新解釋為對一位毫無準備之見證人所作的心理布置。每一則修
 補，在局部都很優雅。合起來，它們留下了接縫；而接縫，正是這門學科讀取之處。
 
@@ -497,7 +497,7 @@ footnotes = [
 最清楚的一例，是一則化石化的修補。第二本書訂正了第一本書的地名——「而且，
 我曾誤把這個地方稱作 Puy-de-la-Vache」——但這個版本的第一本書，已經讀作
 「Puy de Lassolas 的火山口」
-（{% libref(book="the-book-which-tells-the-truth", chapter=1, verse=3) %}TBWTT 1:3{% end %}）。
+（{% <libref book="the-book-which-tells-the-truth" chapter={1} verse={3}> %}TBWTT 1:3{% </libref> %}）。
 訂正存活了下來，而它的對象卻已被悄悄改訂：一則修補，指向一道不再存在的傷
 口。寫本批評者對這種人工痕跡再熟悉不過——福音書寫本中的混合文本類型，正是
 這樣被偵測出來的——而在此處，它為自己定了年代：這次改訂晚於 1975 年，因為
@@ -506,12 +506,12 @@ footnotes = [
 最大的一道接縫是組織上的。MADECH——歷史上的 1974 年版本吩咐沃里隆去創立的
 那個協會的縮寫——在第二本書中出現十六次，在第一本書中則出現零次，而第一本書
 的文本如今讓耶和華在 1973 年 12 月下令：「你們的運動，你要稱它為雷爾運動」
-（{% libref(book="the-book-which-tells-the-truth", chapter=6, verse=29) %}TBWTT 6:29{% end %}）。
+（{% <libref book="the-book-which-tells-the-truth" chapter={6} verse={29}> %}TBWTT 6:29{% </libref> %}）。
 照所印的文字，這一文集讓耶和華在 1973 年命名了一個組織，而第二本書卻說它遲
 至 1975 年、在 MADECH 已被創立、領導並改組之後才被建立起來。這番調和大概本
-意是要把奠基敘事整理乾淨；結果它反倒製造出了一個矛盾。{{ footnote(id="2") }}
+意是要把奠基敘事整理乾淨；結果它反倒製造出了一個矛盾。{{ <footnote id="2" /> }}
 環繞著這兩個錨點的，是一些較小的見證：一段印著不可能之章號的枯骨證明文
-本、{{ footnote(id="3") }}一本以電子郵件地址作結的「1979 年」之書、來自某個
+本、{{ <footnote id="3" /> }}一本以電子郵件地址作結的「1979 年」之書、來自某個
 雙語源版本而交錯夾入的法文重出段落、第 33 年／第 34 年的落款日期衝突，以及
 那些徹頭徹尾出於編輯之手的講話者標註（「耶和華」、「敘述者」）。
 
@@ -519,8 +519,8 @@ footnotes = [
 歲、卻已經展現出調和、混合、化石化訂正、增生與編輯框架的正典，需要的正是
 每一部處在這種狀態下的正典所需要的東西：一套校勘裝置。把 1974、1975 與 1979
 年的法文印本彼此對校，並與英文版本對校；把異文記錄下來；把版本狀態定年。
-本計畫的{% wiki(slug="reference-corpus-of-the-raelian-canon") %}參考文集
-計畫{% end %}及其[書庫](/library/)，是這項工作的開端；而本文，除了別的以外，
+本計畫的{% <wiki slug="reference-corpus-of-the-raelian-canon"> %}參考文集
+計畫{% </wiki> %}及其[書庫](/library/)，是這項工作的開端；而本文，除了別的以外，
 也是一份清單，列出一套校勘裝置最先該走訪的那些段落——TBWTT 5:4、TBWTT
 6:29、ETTMTTP 2:72、ETTMTTP 3:216，以及 LWTE 的那些落款日期。這一文集為別的
 傳統的保管鏈打分數；它欠自己的正典同樣的鑑識，而這份義務，即便在發現並不
@@ -541,19 +541,19 @@ footnotes = [
 更難應付的批評關乎科學，而它之所以咬得準，恰恰是因為正典把那麼多賭注押在
 自己是科學時代的宗教這一點上。第一本書報導為耶洛因教學法的那些記憶轉移注射
 ——並且贊許地引用了地球上的老鼠實驗
-（{% libref(book="the-book-which-tells-the-truth", chapter=7, verse=62) %}TBWTT 7:61–62{% end %}）
+（{% <libref book="the-book-which-tells-the-truth" chapter={7} verse={62}> %}TBWTT 7:61–62{% </libref> %}）
 ——所搭乘的，是一個在十年之內便垮掉的研究綱領。那顆「略少於一光年」
-（{% libref(book="the-book-which-tells-the-truth", chapter=5, verse=52) %}TBWTT 5:52{% end %}）
+（{% <libref book="the-book-which-tells-the-truth" chapter={5} verse={52}> %}TBWTT 5:52{% </libref> %}）
 之外的母星，按此後的每一次巡天觀測，都坐落在空無一物的太空之中；第三本書迎向這項
 異議，靠的是一位成員所提供的假說，而不是一則啟示，說光是沿著「一道明顯的
 曲線」行進的
-（{% libref(book="lets-welcome-the-extraterrestrials", chapter=1, verse=27) %}LWTE 1:27{% end %}），
+（{% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={27}> %}LWTE 1:27{% </libref> %}），
 而且是帶著一句正典鮮少使用的保留提出的：「那是一種可能。」Zygon 的那篇批
 評，把整個樣式讀作寄生於科學的威望、卻豁免於科學的紀律。一份公允的審計必須
 同時記下兩件事：這項批評打中了；而正典對它的回應，又一次是本文一直在描述的
 那套系統：困難被吸收進了分階段披露的框架（「等他們正式抵達時，那一切都會
 更詳細地被揭示」），在那裡，它像別的一切一樣，等著
-{% wiki(slug="embassy") %}大使館{% end %}。
+{% <wiki slug="embassy"> %}大使館{% </wiki> %}。
 
 ## 實驗室條件下的一部正典
 
@@ -579,8 +579,8 @@ footnotes = [
 
 ## 延伸閱讀
 
-- {% wiki(slug="reference-corpus-of-the-raelian-canon") %}雷爾派正典的參考
-  文集{% end %}，那份把這三本書所引用或所指涉的每一份文本都編目下來的清單
+- {% <wiki slug="reference-corpus-of-the-raelian-canon"> %}雷爾派正典的參考
+  文集{% </wiki> %}，那份把這三本書所引用或所指涉的每一份文本都編目下來的清單
   ——包括本文那些校勘註記所仰賴的 Dhorme／RNKJV 分歧。
 - [*最接近真理的書*](/articles/the-book-closest-to-the-truth/)，本計畫對
   奠基之書那段卡巴拉文字所作的來源審計——把文本批判施行於正典自己最技術性的
@@ -591,5 +591,5 @@ footnotes = [
   註腳，正是一則對 1975 年那本書所作的翻譯產物批判的示範演算。
 - [*那個把聖經押在月球上的人*](/articles/the-man-who-bet-the-bible-on-the-moon/)，
   關於讓·桑迪，以及緊鄰第一則訊息的那份法國書目。
-- {% wiki(slug="list-of-close-encounters") %}近距離接觸清單{% end %}，本文的
+- {% <wiki slug="list-of-close-encounters"> %}近距離接觸清單{% </wiki> %}，本文的
   框架分析所預設的、1973 與 1975 年事件的參考年表。

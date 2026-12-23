@@ -48,12 +48,14 @@ references = [
 ]
 
 [extra.infobox]
-type = "Rama de la biología sintética; en un sentido más antiguo, la biología de una hipotética vida extraterrestre"
-etymology = "Griego *xénos* («extranjero, ajeno») + *biología*; en su sentido actual, popularizado por Markus Schmidt (2010)"
-principal_programmes = "Ácidos xenonucleicos (XNA); pares de bases no naturales y alfabetos genéticos ampliados; aminoácidos no canónicos y códigos genéticos recodificados; auxotrofia sintética para la biocontención"
-landmarks = "El manifiesto de Marlière (2009); el programa de bioseguridad de Schmidt (2010); XNA heredables y evolucionables (Pinheiro et al., 2012); un organismo semisintético con un alfabeto genético de seis letras (Malyshev et al., 2014); auxótrofos sintéticos (Mandell et al., 2015); ADN hachimoji de ocho letras (Hoshika et al., 2019)"
-in_the_canon = "El canon describe la vida creada como sintetizada a partir de componentes químicos terrestres, a imagen de sus creadores e interfecunda con ellos. No describe ninguna bioquímica no estándar, ni para la vida de la Tierra, ni para los Elohim, ni para otros mundos"
-distinguished_from = "Astrobiología/exobiología (el estudio de la vida más allá de la Tierra); genómica sintética (diseño de genomas dentro de la bioquímica estándar); pantropía (adaptación de organismos a otros entornos, sea cual sea su química)"
+rows = [
+    ["type", "Rama de la biología sintética; en un sentido más antiguo, la biología de una hipotética vida extraterrestre"],
+    ["etymology", "Griego *xénos* («extranjero, ajeno») + *biología*; en su sentido actual, popularizado por Markus Schmidt (2010)"],
+    ["principal_programmes", "Ácidos xenonucleicos (XNA); pares de bases no naturales y alfabetos genéticos ampliados; aminoácidos no canónicos y códigos genéticos recodificados; auxotrofia sintética para la biocontención"],
+    ["landmarks", "El manifiesto de Marlière (2009); el programa de bioseguridad de Schmidt (2010); XNA heredables y evolucionables (Pinheiro et al., 2012); un organismo semisintético con un alfabeto genético de seis letras (Malyshev et al., 2014); auxótrofos sintéticos (Mandell et al., 2015); ADN hachimoji de ocho letras (Hoshika et al., 2019)"],
+    ["in_the_canon", "El canon describe la vida creada como sintetizada a partir de componentes químicos terrestres, a imagen de sus creadores e interfecunda con ellos. No describe ninguna bioquímica no estándar, ni para la vida de la Tierra, ni para los Elohim, ni para otros mundos"],
+    ["distinguished_from", "Astrobiología/exobiología (el estudio de la vida más allá de la Tierra); genómica sintética (diseño de genomas dentro de la bioquímica estándar); pantropía (adaptación de organismos a otros entornos, sea cual sea su química)"],
+]
 +++
 
 La **xenobiología** es la rama de la [biología sintética](../synthetic-biology/)
@@ -172,12 +174,12 @@ extraterrestres me llevaron a su planeta* (1975), y el comentario propio de Raë
 en *Acojamos a los extraterrestres* (1979). Las citas que siguen proceden del
 texto base francés.
 
-{% claim(type="direct", id="woh-claim-0074") %}El canon describe la vida que los
+{% <claim type="direct" id="woh-claim-0074"> %}El canon describe la vida que los
 Elohim hicieron en la Tierra como sintetizada a partir de la química: células
 vegetales creadas « à partir de rien d'autre que des produits chimiques » («a
 partir de nada más que productos químicos», TBWTT-2:16), tras un trabajo
 anterior en su mundo de origen con « cellules vivantes en éprouvettes »
-(«células vivas en probetas», TBWTT-2:2).{% end %} El comentario de Raël lee en
+(«células vivas en probetas», TBWTT-2:2).{% </claim> %} El comentario de Raël lee en
 los mismos términos Génesis 2:7, donde Dios forma al hombre del polvo de la
 tierra con el verbo hebreo del alfarero, *yāṣar*: el creador « a pris un peu des
 composants chimiques que l'on trouve dans la terre et ils les a combinés
@@ -198,7 +200,7 @@ atmósfera de los Elohim y la de la Tierra son irrespirables cada una para los
 habitantes de la otra (TBWTT-1:61; 3:42), y quien habla respira « un air
 différent du vôtre » («un aire diferente del vuestro», TBWTT-7:4).
 
-{% claim(type="direct", id="woh-claim-0074") %}Un pasaje enuncia un plan de
+{% <claim type="direct" id="woh-claim-0074"> %}Un pasaje enuncia un plan de
 futuro que es la versión propia del canon de la [pantropía](../pantropy/):
 cuando un planeta deja de ser habitable, una civilización debe trasladarse o
 emprender « la création d'une forme de vie humanoïde adaptée à un autre monde …
@@ -206,7 +208,7 @@ Si le milieu ne peut s'adapter aux hommes, il faut créer un homme adapté au
 milieu » («la creación de una forma de vida humanoide adaptada a otro mundo … Si
 el medio no puede adaptarse a los hombres, hay que crear un hombre adaptado al
 medio», TBWTT-4:61), por ejemplo « une autre race d'hommes vivant dans une
-atmosphère totalement différente ».{% end %} La diferencia que nombra el pasaje
+atmosphère totalement différente ».{% </claim> %} La diferencia que nombra el pasaje
 es fisiológica, una atmósfera. Nada en él atañe a la química genética.
 
 En materia de herencia, los mensajes se quedan en el nivel de un plano: la
@@ -214,12 +216,12 @@ célula lleva « le plan physique et intellectuel de l'être » (ETTMTTP-2:30), 
 cuerpo se forma según el plano definido en la concepción por « les gènes du mâle
 et de la femelle » (ETTMTTP-2:33).
 
-{% claim(type="direct", id="woh-claim-0074") %}El canon no describe en ningún
+{% <claim type="direct" id="woh-claim-0074"> %}El canon no describe en ningún
 lugar una bioquímica no estándar, químicas genéticas alternativas ni la
 composición molecular de los Elohim o de la vida en otros mundos. Los mensajes
 dictados no usan ningún vocabulario de ADN, nucleótidos o aminoácidos; su único
 término genético son los « gènes » de ETTMTTP-2:33, que no nombran ninguna
-química.{% end %} La ausencia es una omisión: ni afirma ni niega una bioquímica
+química.{% </claim> %} La ausencia es una omisión: ni afirma ni niega una bioquímica
 universal.
 
 ### La glosa del alfabeto de Raël
@@ -249,13 +251,13 @@ analogía de un átomo por letra, no.
 
 ## En la lectura de Wheel of Heaven
 
-{% claim(type="inferred", id="woh-claim-0065") %}El corpus lee la adquisición
+{% <claim type="inferred" id="woh-claim-0065"> %}El corpus lee la adquisición
 por la humanidad de la capacidad de ingeniería de la vida (ingeniería genética,
 biología sintética, genómica sintética) como la convergencia predicha más
 concreta del marco: el canon describe la creación en términos de ingeniería y
 encarga a sus criaturas hacer con el tiempo el mismo trabajo, « créer ailleurs
 d'autres humanités, scientifiquement » («crear en otros lugares otras
-humanidades, científicamente», ETTMTTP-3:23).{% end %} El hito registrado de esa
+humanidades, científicamente», ETTMTTP-3:23).{% </claim> %} El hito registrado de esa
 trayectoria es la célula bacteriana de 2010 controlada por un genoma sintetizado
 químicamente. La xenobiología no es una de las disciplinas que nombra la
 lectura, y la convergencia aporta la disponibilidad de un mecanismo y nada más.
@@ -271,16 +273,16 @@ la vida natural. Los propios humanoides diseñados del canon en TBWTT-4:61 está
 adaptados a una atmósfera diferente; el pasaje deja sin precisar su química, y
 el corpus no les asigna ninguna.
 
-{% claim(type="framework", id="woh-claim-0047") %}Según el canon, la humanidad
+{% <claim type="framework" id="woh-claim-0047"> %}Según el canon, la humanidad
 de la Tierra es una de las varias humanidades que los Elohim crearon en varios
-mundos.{% end %} El canon no da a la biología de esas humanidades más contenido
+mundos.{% </claim> %} El canon no da a la biología de esas humanidades más contenido
 que su semejanza con sus creadores, y el corpus no aporta ninguno: si comparten
 la bioquímica de la Tierra es una pregunta que las fuentes dejan abierta.
 
-{% claim(type="inferred", id="woh-claim-0067") %}En la propia taxonomía de la
+{% <claim type="inferred" id="woh-claim-0067"> %}En la propia taxonomía de la
 ciencia, la hipótesis de los Elohim es un caso de panspermia dirigida, la
 posibilidad que Francis Crick y Leslie Orgel describieron en 1973 de una vida en
-la Tierra sembrada deliberadamente por una civilización avanzada.{% end %} La
+la Tierra sembrada deliberadamente por una civilización avanzada.{% </claim> %} La
 categoría proporciona a la hipótesis un lugar entre las posibilidades
 científicas; no es una prueba a su favor, y ni la astrobiología ni la
 xenobiología se enrolan a favor del marco.

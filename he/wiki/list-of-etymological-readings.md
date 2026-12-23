@@ -27,13 +27,15 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "קטלוג עזר של קריאות אטימולוגיות של המסגרת במונחים דתיים ומיתולוגיים"
-philological_method = "אטימולוגיה מחקרית מקובלת של מונחים בשפת המקור, הנקראת דרך העדשה הפרשנית המבצעית של המסגרת"
-methodological_lineage = "ז'אן סנדי (1968–1972), יסוד פילולוגי־היסטוריוגרפי; מאורו ביליינו (2012 ואילך), פילולוגיה עברית קפדנית; פול וואליס (2020 ואילך), פילולוגיה בזיקה נוצרית; סינתזה רחבה של הקורפוס"
-scope = "עברית (הקטגוריה הגדולה ביותר); יוונית (הברית החדשה, קלאסית, פילוסופית); סנסקריט (וֶדית והינדית); שומרית ואכדית; לטינית; בין־לשונית"
-catalogue_columns = "מילה; צורה בשפת המקור עם תעתיק; אטימולוגיה מקובלת; קריאת המסגרת"
-companion_catalogues = "[רשימת קריאות פרשניות](../list-of-exegetic-readings/); [רשימת מיתמות ומוטיבים מיתולוגיים](../list-of-mythemes-and-mythological-motifs/); [רשימת הנביאים והדתות](../list-of-prophets-and-religions/)"
-caveat = "האטימולוגיות המקובלות הולכות בעקבות המחקר הפילולוגי המקובל; קריאות המסגרת הן העמדות שהקורפוס אימץ, ועשויות לסטות מהפרשנויות המקובלות בנקודות מסוימות, והסטיות מסומנות במקומן"
+rows = [
+    ["type", "קטלוג עזר של קריאות אטימולוגיות של המסגרת במונחים דתיים ומיתולוגיים"],
+    ["philological_method", "אטימולוגיה מחקרית מקובלת של מונחים בשפת המקור, הנקראת דרך העדשה הפרשנית המבצעית של המסגרת"],
+    ["methodological_lineage", "ז'אן סנדי (1968–1972), יסוד פילולוגי־היסטוריוגרפי; מאורו ביליינו (2012 ואילך), פילולוגיה עברית קפדנית; פול וואליס (2020 ואילך), פילולוגיה בזיקה נוצרית; סינתזה רחבה של הקורפוס"],
+    ["scope", "עברית (הקטגוריה הגדולה ביותר); יוונית (הברית החדשה, קלאסית, פילוסופית); סנסקריט (וֶדית והינדית); שומרית ואכדית; לטינית; בין־לשונית"],
+    ["catalogue_columns", "מילה; צורה בשפת המקור עם תעתיק; אטימולוגיה מקובלת; קריאת המסגרת"],
+    ["companion_catalogues", "[רשימת קריאות פרשניות](../list-of-exegetic-readings/); [רשימת מיתמות ומוטיבים מיתולוגיים](../list-of-mythemes-and-mythological-motifs/); [רשימת הנביאים והדתות](../list-of-prophets-and-religions/)"],
+    ["caveat", "האטימולוגיות המקובלות הולכות בעקבות המחקר הפילולוגי המקובל; קריאות המסגרת הן העמדות שהקורפוס אימץ, ועשויות לסטות מהפרשנויות המקובלות בנקודות מסוימות, והסטיות מסומנות במקומן"],
+]
 +++
 
 This entry catalogues the Wheel of Heaven framework's adopted etymological readings of religious, mythological, and traditional terms. The corpus uses careful philological method — drawn principally from the Sendy–Biglino tradition — to recover the literal meaning of source-language terms, and reads those literal meanings for the operational content the framework's broader interpretive synthesis identifies. The catalogue presents each term in its source language and script with transliteration, the standard scholarly etymology, and the framework's adopted reading, organised by source-language tradition (Hebrew, Greek, Sanskrit, Sumerian and Akkadian, Latin, and cross-linguistic) so that etymological convergences across language families can be assessed.
@@ -181,7 +183,7 @@ The Sumerian and Akkadian traditions supply the terminology of the earliest writ
 
 | Word | Source-language form | Standard etymology | Framework reading |
 |---|---|---|---|
-| {% wiki(slug="anunnaki") %}**Anunnaki**{% end %} | 𒀭𒀀𒉣𒈾𒆠 *DINGIR-Anunnaki* | "Princely offspring of An," or "those of princely seed." Composed of *anu* "sky, the god An" + *naki* (variously analysed). The term designates a major class of gods in the Sumerian and subsequent Mesopotamian pantheons | The Elohim civilisation as preserved in the Mesopotamian tradition; the framework reads the *Anunnaki* terminology as the Mesopotamian counterpart of the Hebrew *Elohim*, with the framework's adopted reading following the Sendy and Vorilhon traditions rather than the {% wiki(slug="zecharia-sitchin") %}Sitchin{% end %}-specific reading of the Anunnaki as genetic engineers of pre-existing hominids (a Sitchin-tradition position the framework declines) |
+| {% <wiki slug="anunnaki"> %}**Anunnaki**{% </wiki> %} | 𒀭𒀀𒉣𒈾𒆠 *DINGIR-Anunnaki* | "Princely offspring of An," or "those of princely seed." Composed of *anu* "sky, the god An" + *naki* (variously analysed). The term designates a major class of gods in the Sumerian and subsequent Mesopotamian pantheons | The Elohim civilisation as preserved in the Mesopotamian tradition; the framework reads the *Anunnaki* terminology as the Mesopotamian counterpart of the Hebrew *Elohim*, with the framework's adopted reading following the Sendy and Vorilhon traditions rather than the {% <wiki slug="zecharia-sitchin"> %}Sitchin{% </wiki> %}-specific reading of the Anunnaki as genetic engineers of pre-existing hominids (a Sitchin-tradition position the framework declines) |
 | **An** | 𒀭 *An* (Sumerian) / *Anu* (Akkadian) | "Heaven, sky, the god An." The Sumerian sky-god, head of the early Sumerian pantheon. Cognate with Akkadian *Anu*. The cuneiform sign 𒀭 is also the determinative for divine names | A specific senior Elohim representative for the early Mesopotamian period; the framework reads *An* as the corresponding figure to the *El Elyon* of the Canaanite-Hebrew tradition for the broader cultural area |
 | **Enki** | 𒀭𒂗𒆠 *Enki* (Sumerian) / *Ea* (Akkadian) | "Lord of the earth." From *en* "lord" + *ki* "earth." The Sumerian god of wisdom, water, and creation; the principal divine figure responsible for the creation of humanity and for the warning of Atrahasis/Utnapishtim before the flood | A specific Elohim representative tasked with terrestrial operations including the synthesis of humanity and the management of the flood-preservation operation; the framework reads *Enki* as preserving operational content about a specific historical figure whose Mesopotamian biography corresponds to specific Elohim-project activities |
 | **Enlil** | 𒀭𒂗𒇸 *Enlil* | "Lord of the wind/breath." From *en* "lord" + *lil* "wind, breath." The Sumerian god of the storm, wind, and royal authority; chief of the Sumerian pantheon in the classical Sumerian period | A specific senior Elohim representative for the Mesopotamian period; the framework reads *Enlil* as a different specific historical figure than *Enki*, with the two corresponding to distinct Elohim figures within the council structure |

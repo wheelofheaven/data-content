@@ -26,23 +26,25 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Symbolisch-begrifflich; die maßgebliche Bezeichnung in Genesis 2–3 für die Archive wissenschaftlichen Wissens, die den ersten synthetischen Menschen vorenthalten wurden"
-hebrew_term = "עֵץ הַדַּעַת טוֹב וָרָע (etz ha-daat tov va-ra) — ‚Baum der Erkenntnis des Guten und Bösen‘"
-biblical_location = "Genesis 2,9; 2,16–17; 3,1–7; 3,11; 3,17; 3,22"
-biblical_dating = "Spätes Zeitalter des Löwen / frühes Zeitalter des Krebses in der Chronologie des Korpus (die Betriebszeit des Eden-Labors, ca. 9.000 – 8.850 v. Chr.); Pflanzung im Garten im späten Löwen, Enthüllung und Vertreibung im frühen Krebs"
-principal_source = "*The Book Which Tells the Truth* (Vorilhon, 1974), Kapitel 'The Truth', Abschnitt 'Genesis'; zusammengeführt in *Message from the Designers* (2005); weiterentwickelt im Timeline-Material zum Zeitalter des Löwen und zum Zeitalter des Krebses"
-core_corpus_articulation = "Die Gesamtheit des wissenschaftlichen Wissens der Schöpferzivilisation der Elohim, den ersten synthetischen Menschen auf Anordnung des Rates vorenthalten, damit sie den Schöpfern nicht ebenbürtig würden; das Verbot ist politisch (Schutz der Schöpferzivilisation), nicht moralisch (Vermeidung von Sünde)"
-paired_concept = "Baum des Lebens (עֵץ הַחַיִּים etz ha-chayyim) – die Technologie der Elohim für biologische Langlebigkeit; das gepaarte Verbot wird im eigenen Eintrag Baum des Lebens behandelt"
-serpent_identification = "Luzifer-Fraktion – eine Minderheit von Eloha-Wissenschaftlern des Israel-Teams unter Führung eines Eloha namens Luzifer („Lichtbringer“); das hebräische nachasch wird kollektiv für die Fraktion verwendet, die die Enthüllung vollzieht"
-merism_content = "Hebräisch tov va-ra („gut und böse“) ist ein klassischer biblischer Merismus, der die Gesamtheit des moralischen Wissens benennt; nach der Enthüllung werden die Menschen zu moralisch Handelnden, die zu eigenständigem Urteil fähig sind"
-disclosure_consequences = "Verbannung der Luzifer-Fraktion auf die Erde (die „zum Kriechen verfluchte Schlange“); Vertreibung Adams und Evas aus dem Labor-Garten; die Wache der Cherubim mit dem flammenden Schwert, die den Zugang zum Baum des Lebens versperrt (Lesart des Korpus: Soldaten mit atomaren Desintegrationswaffen); der anschließende Weg wissenschaftlicher Entwicklung"
-distinguished_from = "Die etablierte christliche Lesart der „Erbsünde“ (Verbot als moralisch, Essen als Sündenfall); der Baum des Lebens (gepaarte Technologie für biologische Langlebigkeit); die gnostische Lesart einer positiven Schlange (teilt strukturelle Merkmale, verwirft den Schöpfergott aber umfassender)"
-status_in_framework = "Grundlegender symbolisch-begrifflicher Gehalt; die maßgebliche Formulierung des Rahmens für das ursprüngliche Wissensgefälle zwischen Schöpfern und Geschaffenen und für den ersten Akt des Widerstands dagegen"
+rows = [
+    ["type", "Symbolisch-begrifflich; die maßgebliche Bezeichnung in Genesis 2–3 für die Archive wissenschaftlichen Wissens, die den ersten synthetischen Menschen vorenthalten wurden"],
+    ["hebrew_term", "עֵץ הַדַּעַת טוֹב וָרָע (etz ha-daat tov va-ra) — ‚Baum der Erkenntnis des Guten und Bösen‘"],
+    ["biblical_location", "Genesis 2,9; 2,16–17; 3,1–7; 3,11; 3,17; 3,22"],
+    ["biblical_dating", "Spätes Zeitalter des Löwen / frühes Zeitalter des Krebses in der Chronologie des Korpus (die Betriebszeit des Eden-Labors, ca. 9.000 – 8.850 v. Chr.); Pflanzung im Garten im späten Löwen, Enthüllung und Vertreibung im frühen Krebs"],
+    ["principal_source", "*The Book Which Tells the Truth* (Vorilhon, 1974), Kapitel 'The Truth', Abschnitt 'Genesis'; zusammengeführt in *Message from the Designers* (2005); weiterentwickelt im Timeline-Material zum Zeitalter des Löwen und zum Zeitalter des Krebses"],
+    ["core_corpus_articulation", "Die Gesamtheit des wissenschaftlichen Wissens der Schöpferzivilisation der Elohim, den ersten synthetischen Menschen auf Anordnung des Rates vorenthalten, damit sie den Schöpfern nicht ebenbürtig würden; das Verbot ist politisch (Schutz der Schöpferzivilisation), nicht moralisch (Vermeidung von Sünde)"],
+    ["paired_concept", "Baum des Lebens (עֵץ הַחַיִּים etz ha-chayyim) – die Technologie der Elohim für biologische Langlebigkeit; das gepaarte Verbot wird im eigenen Eintrag Baum des Lebens behandelt"],
+    ["serpent_identification", "Luzifer-Fraktion – eine Minderheit von Eloha-Wissenschaftlern des Israel-Teams unter Führung eines Eloha namens Luzifer („Lichtbringer“); das hebräische nachasch wird kollektiv für die Fraktion verwendet, die die Enthüllung vollzieht"],
+    ["merism_content", "Hebräisch tov va-ra („gut und böse“) ist ein klassischer biblischer Merismus, der die Gesamtheit des moralischen Wissens benennt; nach der Enthüllung werden die Menschen zu moralisch Handelnden, die zu eigenständigem Urteil fähig sind"],
+    ["disclosure_consequences", "Verbannung der Luzifer-Fraktion auf die Erde (die „zum Kriechen verfluchte Schlange“); Vertreibung Adams und Evas aus dem Labor-Garten; die Wache der Cherubim mit dem flammenden Schwert, die den Zugang zum Baum des Lebens versperrt (Lesart des Korpus: Soldaten mit atomaren Desintegrationswaffen); der anschließende Weg wissenschaftlicher Entwicklung"],
+    ["distinguished_from", "Die etablierte christliche Lesart der „Erbsünde“ (Verbot als moralisch, Essen als Sündenfall); der Baum des Lebens (gepaarte Technologie für biologische Langlebigkeit); die gnostische Lesart einer positiven Schlange (teilt strukturelle Merkmale, verwirft den Schöpfergott aber umfassender)"],
+    ["status_in_framework", "Grundlegender symbolisch-begrifflicher Gehalt; die maßgebliche Formulierung des Rahmens für das ursprüngliche Wissensgefälle zwischen Schöpfern und Geschaffenen und für den ersten Akt des Widerstands dagegen"],
+]
 +++
 
 The **Tree of the Knowledge of Good and Evil** (Hebrew עֵץ הַדַּעַת טוֹב וָרָע,
 *etz ha-daat tov va-ra*) is one of the two named trees at the centre of the
-garden in {% wiki(slug="genesis") %}Genesis{% end %} 2–3, and the object of the
+garden in {% <wiki slug="genesis"> %}Genesis{% </wiki> %} 2–3, and the object of the
 single prohibition laid on the first humans: they may eat freely of every tree
 but this one. In the Wheel of Heaven framework the tree is read not as a
 botanical species but as the body of scientific knowledge held by the
@@ -66,9 +68,9 @@ later rabbinic and Christian interpreters worried over.
 
 The prohibition follows at Genesis 2:16–17:
 
-{% library(book="genesis-woh", chapter=2, verse=17) %}
+{% <library book="genesis-woh" chapter={2} verse={17}> %}
 but from the tree of knowing good and bad — you shall not eat from it. For on the day you eat from it, you shall surely die."
-{% end %}
+{% </library> %}
 
 The Hebrew doubles its verbs for emphasis: *akhol tokhel*, "you may freely eat,"
 of every other tree, but *mot tamut*, "you shall surely die," from this one. The
@@ -132,10 +134,10 @@ The framework takes the Genesis account as a compressed but accurate
 record of operational events at the [Eden](../eden/) installation, and
 reads its details concretely rather than allegorically.
 
-**The garden as laboratory, the tree as archive.** {% claim(type="framework", id="woh-claim-0018") %}Eden, on the corpus's
+**The garden as laboratory, the tree as archive.** {% <claim type="framework" id="woh-claim-0018"> %}Eden, on the corpus's
 reading, is the enclosed laboratory and habitation site of the Israel team of
 Elohim creators, where the first human lineage was synthesised, instructed, and
-observed.{% end %} The tree of knowledge is the body of scientific knowledge that team
+observed.{% </claim> %} The tree of knowledge is the body of scientific knowledge that team
 possessed — held, Vorilhon's account allows, in "books, data systems, direct
 neural records, some combination." The humans were given free use of the
 garden's general education; they were denied the scientific knowledge that would

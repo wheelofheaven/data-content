@@ -56,7 +56,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes keyed by 1-based index to the
-# {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "Greek *apokalypsis*, from *apo-* (away) and *kalyptein* (to cover): an uncovering, an unveiling. The catastrophic sense — fire, ruin, the end — is a later accretion that attached to the word through the content of John's vision rather than its title. The corpus's own entry treats the restoration of the literal sense as load-bearing: the Age of Apocalypse is the age in which everything can finally be understood." },
@@ -102,13 +102,13 @@ secrecy that grew around the weapons, and the people consumed by both.
 
 This project reads that shelf with unusual attention, for a reason worth
 stating at the outset. The Raëlian canon — the corpus received by
-{% wiki(slug="rael") %}Raël{% end %} in 1973 and the foundation of
+{% <wiki slug="rael"> %}Raël{% </wiki> %} in 1973 and the foundation of
 everything Wheel of Heaven does — dates the decisive period of human
 history from the same year Jacobsen's shelf documents. It calls the era
 that opened with the Hiroshima detonation the Age of
-{% wiki(slug="apocalypse") %}Apocalypse{% end %}, and it makes two claims
+{% <wiki slug="apocalypse"> %}Apocalypse{% </wiki> %}, and it makes two claims
 about it: that *apocalypse* means revelation, the age in which everything
-hidden can finally be understood{{ footnote(id="1") }}, and that the same
+hidden can finally be understood{{ <footnote id="1" /> }}, and that the same
 age poses a single, terminal question — whether a species that has just
 acquired the means of its own destruction can master the aggression that
 would trigger it. Jacobsen has never engaged the canon. Nothing in her
@@ -158,21 +158,21 @@ she writes moves the edge.
 The canon has a name for this labor. Its reading of *apocalypse* as
 *unveiling* is set out in so many words: "the apocalypse, that is to say
 literally the age of revelation, has arrived"
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=178) %}ETTMTTP 3:178{% end %}),
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={178}> %}ETTMTTP 3:178{% </libref> %}),
 "the epoch when everything can be understood"
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=257) %}ETTMTTP 3:257{% end %})
-— and the age is given a precise opening date{{ footnote(id="2") }}. The
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={257}> %}ETTMTTP 3:257{% </libref> %})
+— and the age is given a precise opening date{{ <footnote id="2" /> }}. The
 Elohim state that they chose their last messenger *because of* the bomb:
 
-{% library(book="the-book-which-tells-the-truth", chapter=1, verse=47) %}
+{% <library book="the-book-which-tells-the-truth" chapter={1} verse={47}> %}
 Lastly, we decided to choose someone after the first atomic explosion,
 which took place in 1945, and you were born in 1946. We have been watching
 you since your birth—and even before.
-{% end %}
+{% </library> %}
 
 Within the frame, then, the detonation over Hiroshima opened two processes
 at once: a countdown and a disclosure. Everything hidden would begin
-coming to light — the plurality of the {% wiki(slug="elohim") %}Elohim{% end %}
+coming to light — the plurality of the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}
 under the singular "God," the operational content of the old texts, and,
 more mundanely, the archives of the states that had just acquired the
 creators' own signature weapon. Jacobsen would put it differently in every
@@ -232,14 +232,14 @@ The canon's sixth chapter opens with a diagnosis of the same pathology the Paper
 bargain institutionalized — genius harnessed by the less wise for
 destruction:
 
-{% library(book="the-book-which-tells-the-truth", chapter=6, verse=3) %}
+{% <library book="the-book-which-tells-the-truth" chapter={6} verse={3}> %}
 Whether he discovers the wheel, gunpowder, the internal-combustion engine,
 or the atom, the genius has always made the power of men less intelligent
 than himself benefit from his inventions, often using peaceful inventions
 for murderous ends. This must change!
-{% end %}
+{% </library> %}
 
-The proposed remedy, {% wiki(slug="geniocracy") %}geniocracy{% end %},
+The proposed remedy, {% <wiki slug="geniocracy"> %}geniocracy{% </wiki> %},
 belongs to a later section of this article. What belongs here is the
 canon's treatment of individual responsibility inside a chain of command,
 because it converges with Jacobsen's central question — does accomplishment
@@ -250,14 +250,14 @@ defense of orders in both cases, and then extends the refusal forward, to
 the missileers of the present. The passage is his own view, not dictated
 text:
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=3, verse=57) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={3} verse={57}> %}
 The man who launched the bomb on Hiroshima was only following orders. In
 every powerful country, there are people who are ready to launch nuclear
 missiles in good faith and with a clear conscience, knowing that they are
 only “doing their duty in executing the orders received”. They are
 responsible for their actions! … the man who delivers a bomb on a city is
 more responsible than the one who made the decision.
-{% end %}
+{% </library> %}
 
 Jacobsen closes *Operation Paperclip* in the living room of Gerhard
 Maschkowski, a survivor of the Auschwitz Buna plant Ambros managed. She
@@ -315,10 +315,10 @@ charges of a CIA conspiracy and cover-up."
 For this project the record cuts in two directions at once. Read deflationarily, *Area
 51* is the best documented account in print of how much of the postwar
 saucer mythology was terrestrial hardware plus institutional silence — a
-caution the corpus's own {% wiki(slug="ufology") %}ufology{% end %} entry
+caution the corpus's own {% <wiki slug="ufology"> %}ufology{% </wiki> %} entry
 already carries. Read the other way, it establishes, from the state's own
 archive, the premise of the corpus's
-{% wiki(slug="military-cover-up-of-exobiology") %}military cover-up{% end %}
+{% <wiki slug="military-cover-up-of-exobiology"> %}military cover-up{% </wiki> %}
 entry: that official denials in this domain carry no evidentiary weight
 whatsoever, because the deniers spent five decades demonstrably lying, by
 policy, about exactly this subject. A reader who wants to dismiss the 2017–2024
@@ -352,7 +352,7 @@ quickly. It rests on a single anonymous source, then in his late eighties,
 reporting a hearsay chain two links deep — what his boss said a
 "government superior" said. It requires Mengele to have worked for Stalin
 in the late 1940s, and Mengele's postwar trail is among the best
-documented of any fugitive's{{ footnote(id="8") }}: Bavaria, Argentina,
+documented of any fugitive's{{ <footnote id="8" /> }}: Bavaria, Argentina,
 Paraguay, Brazil, a drowning at Bertioga in 1979, an exhumation, a DNA
 match. Jacobsen knows this — she interviewed Gerald Posner, Mengele's
 principal biographer, for the book — and her own endnotes carry the
@@ -361,7 +361,7 @@ possibility that the elite EG&G engineers were given false information as
 a means of coercing them into participating in a morally reprehensible
 program." That sentence, buried in the apparatus, is almost certainly the
 truth of the matter. Somebody was told a story in 1951; the story served
-its teller; the mainstream account of the debris{{ footnote(id="9") }} has
+its teller; the mainstream account of the debris{{ <footnote id="9" /> }} has
 no need of it. As history of the crash, the chapter does not survive.
 
 What survives is the same thing that survived the audit of Paul Wallis's
@@ -404,12 +404,12 @@ The scenario runs as follows. North Korea launches a single
 intercontinental missile at the Pentagon, without warning and for reasons
 never given — "a Bolt out of the Blue," the attack the system's own
 planners fear most. American satellites see the launch within seconds.
-Under the standing policy of Launch on Warning{{ footnote(id="3") }},
+Under the standing policy of Launch on Warning{{ <footnote id="3" /> }},
 whose logic former defense secretary William Perry states to her on the
 record — "Once we are warned of a nuclear attack, we prepare to launch.
 This is policy. We do not wait." — the machinery of retaliation begins
 moving while the missile is still climbing. The president, who holds sole
-launch authority and asks no one's permission{{ footnote(id="4") }}, is
+launch authority and asks no one's permission{{ <footnote id="4" /> }}, is
 given roughly six minutes to choose a strike package from the Black Book
 carried beside him. Jacobsen reaches here for the sentence Ronald Reagan
 left in his memoirs: "Six minutes to decide how to respond to a blip on a
@@ -423,7 +423,7 @@ the scenario turns on its hinge: the American counterstrike, eighty-two
 warheads bound for North Korea, must overfly Russia, because the
 geometry of the Earth allows nothing else. Russian early-warning
 satellites — the same constellation that generated the Petrov false alarm
-of 1983{{ footnote(id="10") }} — misread the launch. A president in a
+of 1983{{ <footnote id="10" /> }} — misread the launch. A president in a
 Siberian bunker, distrustful of American explanations, empties his
 arsenal. At minute 72, roughly a thousand warheads begin landing on the
 United States. "There is no such thing as a small nuclear war" is the
@@ -432,7 +432,7 @@ corollary from the STRATCOM commander she quotes in her opening pages:
 "The world could end in the next couple of hours."
 
 Part V follows the soot. Built on the modern nuclear-winter
-literature{{ footnote(id="6") }} — Toon and Robock are named
+literature{{ <footnote id="6" /> }} — Toon and Robock are named
 interviewees — it tracks temperatures falling by double digits,
 agriculture failing across the northern hemisphere, the ozone layer
 thinning until, in her sentence, "the sun's warming rays are now killer
@@ -449,19 +449,19 @@ exam paper, in outline, fifty years before Jacobsen sat it. Its texts
 attack the doctrine of deterrence by name — the 1975 message warns
 against "those… who are partisans of the accumulation of atomic weapons
 under pretext of 'dissuasion'"
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=39) %}ETTMTTP 2:39{% end %})
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={39}> %}ETTMTTP 2:39{% </libref> %})
 — and Jacobsen's whole book is an engineering answer to the question she
 plants in her opening chapters: "deterrence keeps the world safe from
 ever having a nuclear war. But what happens if deterrence fails?" The canon's first volume, in a chapter titled "The atomic bombs,"
 has Yahweh answer Raël's direct question about the danger:
 
-{% library(book="the-book-which-tells-the-truth", chapter=7, verse=6) %}
+{% <library book="the-book-which-tells-the-truth" chapter={7} verse={6}> %}
 Yes, a great danger. But that will allow us, in case of need, not to have
 much to do to destroy this civilization if men do not grow wiser. Perhaps
 they will destroy themselves. … If men no longer want to be exposed to
 this peril, it suffices for them to take the atomic weapons away from the
 military.
-{% end %}
+{% </library> %}
 
 That last sentence is a policy. In
 1973 it was the position of a claimed contactee; in the 2010s and 2020s,
@@ -477,14 +477,14 @@ There is a second convergence, stranger and more specific, and it is the
 reason this article treats *Nuclear War: A Scenario* as a text in the
 comparative-religion sense. The third book prints a long message
 attributed to Yahweh that decodes the Book of
-{% libref(book="revelation", chapter=6, verse=12) %}Revelation{% end %} —
+{% <libref book="revelation" chapter={6} verse={12}> %}Revelation{% </libref> %} —
 within the frame, a vision shown to John "through a visualizer similar to
 your television sets" of the events awaiting the Age of Apocalypse.
 The project reads it, like the Keys in the second book, as Yahweh speaking
 through Raël. The decode is, verse by verse, a nuclear-war
 scenario. The sixth seal:
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=2, verse=153) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={2} verse={153}> %}
 The sixth seal represents the final danger for Humanity, the greatest
 danger, the one which could destroy it completely: the atomic war. The
 'great earthquake' is the explosion itself, the 'black sun' is the
@@ -493,15 +493,15 @@ darken the moon. 'The sky receded as a scroll' is when the clouds are
 chased abruptly by the sudden surge of hot air coming from the explosion.
 The men who hide in the rocks of the mountains are the people who rush
 into antinuclear shelters.
-{% end %}
+{% </library> %}
 
 The seventh seal, the same text continues, "represents the final
 cataclysm, a worldwide atomic war, which ends with the destruction of all
 life on Earth"
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=160) %}LWTE 2:160{% end %});
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={160}> %}LWTE 2:160{% </libref> %});
 the locusts of the ninth chapter are read as aircraft "loaded with atomic
 bombs," their scorpion sting the radiation poisoning of the fallout zone
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=184) %}LWTE 2:184{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={184}> %}LWTE 2:184{% </libref> %}).
 Whatever one makes of the hermeneutics — and this project labels the
 canon's foundational claims `framework` precisely because mainstream
 scholarship does not endorse them — the literary fact is arresting on its
@@ -529,20 +529,20 @@ highest and its voice most direct. In 1975 the Elohim issued a correction
 to the first message — they will not intervene, in destruction or in
 rescue of the many:
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=23) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={23}> %}
 Humanity is now arriving at a turning point of its history and its future
 depends now only on itself. If it knows how to master its aggressiveness
 towards itself and towards the environment in which it finds itself, it
 will attain the golden age of interplanetary civilization, in universal
 happiness and blossoming. If, on the contrary, it lets itself go to
 violence, it will destroy itself by itself either directly or indirectly.
-{% end %}
+{% </library> %}
 
 And the same message generalizes the exam to a law — the canon's version
 of a Great Filter, stated some twenty years before the phrase entered the
 academic literature:
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=25) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={25}> %}
 This is, in a way, a natural selection, on the cosmic scale, of the
 species capable of escaping their planet. Only those who perfectly master
 their aggressiveness can attain this stage. The others self-destruct as
@@ -551,11 +551,11 @@ weapons powerful enough for that. This is why we never fear the beings
 who come from elsewhere to contact us. Thousands of contacts have
 confirmed this absolute rule in the universe: the beings capable of
 escaping their planetary system are always pacific.
-{% end %}
+{% </library> %}
 
 The Yahweh message in the third book even quantifies the odds — "one chance in one hundred that
 your Humanity will not self-destroy"
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=96) %}LWTE 2:96{% end %})
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={96}> %}LWTE 2:96{% </libref> %})
 — and instructs its readers to act as if the chance were live. Jacobsen
 declines to give odds. Her sources give them for her. Perry, recalling the
 night in 1979 when a training tape convinced NORAD's computers that
@@ -573,7 +573,7 @@ her place in this project's comparative file. After the soot settles, she
 jumps forward twenty-four thousand years — twice the age of settled
 civilization — and asks who might dig. Her guide is Michael Morsch, one
 of the two archaeologists who in October 1994 recognized what lay buried
-at Göbekli Tepe{{ footnote(id="7") }}: a monumental complex built by
+at Göbekli Tepe{{ <footnote id="7" /> }}: a monumental complex built by
 people the textbooks called hunter-gatherers, deliberately interred, and
 holding its silence for twelve millennia. The buried site becomes her
 figure for us. Future humans, if there are any, may stand over the
@@ -597,18 +597,18 @@ Set the canon's account of the Flood beside that ending. Jacobsen's
 epilogue is a warning: this could
 happen, and if it does, the record of who we were will decay into
 mythology. The canon's position is that a version of it *already
-happened* — that the {% wiki(slug="great-flood") %}Great Flood{% end %} of
+happened* — that the {% <wiki slug="great-flood"> %}Great Flood{% </wiki> %} of
 Genesis was a strike ordered from the Elohim's home world against a
 creation judged too dangerous, executed with the same class of weapon
 Jacobsen's scenario spends, and survived only because a dissenting
 faction preserved the seed of every species in orbit:
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=58) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={58}> %}
 So they decided, from their distant planet, to destroy all life on Earth
 by sending nuclear missiles. But the exiles, forewarned of the matter, had
 asked Noah to build a rocket that was to orbit the Earth during the
 cataclysm, containing a couple of each species to be safeguarded.
-{% end %}
+{% </library> %}
 
 A companion article in this series, [*The Flood Was a Reset, Not a
 Punishment*](/articles/the-flood-was-a-reset-not-a-punishment/), reads
@@ -624,7 +624,7 @@ as the bone of a giant — an accurate record filed under the only frame
 available. Her point is that deep time humiliates interpretation. The corpus's point,
 across a hundred wiki entries, is the same one run in reverse: the
 world's flood myths, sky-people traditions, and
-{% wiki(slug="babel") %}scattered-builder stories{% end %} may be exactly
+{% <wiki slug="babel"> %}scattered-builder stories{% </wiki> %} may be exactly
 such catalogue entries — accurate records filed under the wrong frame,
 waiting for re-description.
 
@@ -633,7 +633,7 @@ between the exam and the examiners. Asked about their own religion, the
 Elohim of the canon describe themselves as survivors of the same test —
 and as orphans of teachers who failed it:
 
-{% library(book="the-book-which-tells-the-truth", chapter=7, verse=25) %}
+{% <library book="the-book-which-tells-the-truth" chapter={7} verse={25}> %}
 Our only religion is human genius. We believe only in that, and we
 particularly love the memory of our own creators, whom we have never seen
 again and whose world we have not been able to find again. They must have
@@ -642,13 +642,13 @@ our planet an immense craft containing all their knowledge, which landed
 automatically on our planet when their world was destroyed. Thanks to
 them we took up the torch. This torch that we would like to see taken up
 by the Earth.
-{% end %}
+{% </library> %}
 
 The same protocol, the text adds, is prepared for us "in case our world
 were annihilated"
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=27) %}TBWTT 7:27{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={27}> %}TBWTT 7:27{% </libref> %}).
 Within the frame, the chain of creators and creations that this project's
-{% wiki(slug="cosmic-chain") %}cosmology{% end %} describes is punctuated
+{% <wiki slug="cosmic-chain"> %}cosmology{% </wiki> %} describes is punctuated
 by exactly the event Jacobsen's book clocks: worlds that end at their own
 hands, leaving a knowledge-ark and a silence. Her epilogue imagines our
 entry in that ledger. The canon claims the ledger has entries already.
@@ -678,11 +678,11 @@ weapons "were the enemy of us all." The canon disagrees, and the
 disagreement is load-bearing. Its texts treat the atom as morally
 neutral — the Elohim power their own civilization with it, "applied
 gently"
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=6) %}TBWTT 7:6{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={6}> %}TBWTT 7:6{% </libref> %})
 — and locate the danger one level up, in the aggression of the species
 holding it. The "beast" of Revelation, on the Yahweh message's decode, "is simply
 the use of nuclear energy for murderous means"
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=205) %}LWTE 2:205{% end %})
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={205}> %}LWTE 2:205{% </libref> %})
 — the use, and not the energy. The distinction has consequences.
 A world that abolished the warheads while keeping its aggression would,
 on the canon's terms, fail the exam by other means; the exam is about
@@ -697,19 +697,19 @@ prescribing nothing, and the criticism, while fair as far as it goes,
 mistakes the book's office. Jacobsen is a diagnostician; she ends where
 the x-ray ends. The canon is prescriptive to a degree that embarrasses
 even its sympathizers: the removal of atomic weapons from military custody
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=6) %}TBWTT 7:6{% end %}),
-and {% wiki(slug="geniocracy") %}geniocracy{% end %}, the canon's
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={6}> %}TBWTT 7:6{% </libref> %}),
+and {% <wiki slug="geniocracy"> %}geniocracy{% </wiki> %}, the canon's
 institutional answer to the scene at the center of Jacobsen's book. The
 third book goes further. Its Yahweh message makes total planetary
 disarmament the explicit pass-condition of the exam
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=205) %}LWTE 2:205{% end %}),
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={205}> %}LWTE 2:205{% </libref> %}),
 and Raël, in his own essay, asks for personal, non-delegable
 responsibility for every hand in the launch chain, proposing that the
 names of those who hold the keys be published so that they know they
 will answer for their turn of it
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=3, verse=70) %}LWTE 3:70–71{% end %}). Her
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={3} verse={70}> %}LWTE 3:70–71{% </libref> %}). Her
 scenario turns on six minutes of one unadvised mind under the worst
-cognitive conditions ever engineered{{ footnote(id="5") }}. The canon's
+cognitive conditions ever engineered{{ <footnote id="5" /> }}. The canon's
 sixth chapter proposes, in effect, that a civilization which entrusts
 Armageddon to whoever wins an election has chosen its decision-makers by
 the wrong filter. A reader need not endorse the remedy to notice that
@@ -719,20 +719,20 @@ Jacobsen's reporting states the disease in the canon's exact terms.
 shape of tragedy: the machine, once triggered, runs to the end, and her
 survivors inherit myth and ash. The canon's Age of Apocalypse is a fork,
 with the second tine described in detail — the
-{% wiki(slug="golden-age") %}Golden Age{% end %}, the
-{% wiki(slug="great-return") %}return of the creators{% end %}, an
-{% wiki(slug="embassy") %}embassy{% end %} built to receive them — and a
+{% <wiki slug="golden-age"> %}Golden Age{% </wiki> %}, the
+{% <wiki slug="great-return"> %}return of the creators{% </wiki> %}, an
+{% <wiki slug="embassy"> %}embassy{% </wiki> %} built to receive them — and a
 soteriology for the failure branch: the faction that once saved Noah
 stands ready to save "the people who follow" the last messenger and
 repopulate a devastated Earth
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=23) %}ETTMTTP 2:23{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={23}> %}ETTMTTP 2:23{% </libref> %}).
 In the third book's Yahweh message, the wager even has a named
-adversary: the {% wiki(slug="satan") %}Satan{% end %} faction of the
-{% wiki(slug="council-of-the-eternals") %}Council of the Eternals{% end %},
+adversary: the {% <wiki slug="satan"> %}Satan{% </wiki> %} faction of the
+{% <wiki slug="council-of-the-eternals"> %}Council of the Eternals{% </wiki> %},
 which holds that synthetic species are irredeemably violent and regards
 humanity's final test as "the last opportunity for Satan to prove that he
 was right"
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=205) %}LWTE 2:205{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={205}> %}LWTE 2:205{% </libref> %}).
 Every launch officer in Jacobsen's chapters is, on that reading, an
 unwitting witness for one side of a wager older than the species. She
 would not accept the sentence. Her book is, nonetheless, the most
@@ -787,20 +787,20 @@ and the canon are on the same side of the wager.
 
 ## Further reading
 
-- The {% wiki(slug="apocalypse") %}Apocalypse{% end %},
-  {% wiki(slug="golden-age") %}Golden Age{% end %}, and
-  {% wiki(slug="great-return") %}Great Return{% end %} entries, for the
+- The {% <wiki slug="apocalypse"> %}Apocalypse{% </wiki> %},
+  {% <wiki slug="golden-age"> %}Golden Age{% </wiki> %}, and
+  {% <wiki slug="great-return"> %}Great Return{% </wiki> %} entries, for the
   age Jacobsen's shelf documents and the fork the canon claims it ends in.
-- The {% wiki(slug="great-flood") %}Great Flood{% end %} entry and
+- The {% <wiki slug="great-flood"> %}Great Flood{% </wiki> %} entry and
   [*The Flood Was a Reset, Not a
   Punishment*](/articles/the-flood-was-a-reset-not-a-punishment/), for
   the event this article reads as the precedent of Jacobsen's epilogue.
-- The {% wiki(slug="military-cover-up-of-exobiology") %}military
-  cover-up{% end %} and {% wiki(slug="ufology") %}ufology{% end %}
+- The {% <wiki slug="military-cover-up-of-exobiology"> %}military
+  cover-up{% </wiki> %} and {% <wiki slug="ufology"> %}ufology{% </wiki> %}
   entries, for the disclosure record around the mechanism *Area 51*
   documents.
-- The {% wiki(slug="geniocracy") %}geniocracy{% end %} and
-  {% wiki(slug="new-commandments") %}New Commandments{% end %} entries,
+- The {% <wiki slug="geniocracy"> %}geniocracy{% </wiki> %} and
+  {% <wiki slug="new-commandments"> %}New Commandments{% </wiki> %} entries,
   for the canon's institutional answers to the six-minute problem.
 - [*The Book Which Tells the
   Truth*](/library/the-book-which-tells-the-truth/), chapters 2 and 7, for the canon passages quoted throughout, and

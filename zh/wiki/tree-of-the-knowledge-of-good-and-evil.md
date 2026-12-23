@@ -26,23 +26,25 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "象征—概念性的；创世记 2-3 章对向最初的合成人类保留的科学知识库的主要称谓"
-hebrew_term = "עֵץ הַדַּעַת טוֹב וָרָע（etz ha-daat tov va-ra）——「分别善恶的知识之树」"
-biblical_location = "创世记 2:9、2:16–17、3:1–7、3:11、3:17、3:22"
-biblical_dating = "按文集纪年为狮子座时代晚期／巨蟹座时代早期（伊甸实验室的运作时期，约公元前 9,000–8,850 年）；狮子座晚期被置于园中，巨蟹座早期发生披露与驱逐"
-principal_source = "《揭示真相之书》（沃里隆，1974），「真实」一章，「创世记」一节；汇编于 《来自设计者的信息》（2005）；在狮子座时代与巨蟹座时代的纪年材料中进一步展开"
-core_corpus_articulation = "耶洛因创造者文明所掌握的科学知识总体，依议会命令向最初的合成人类保留，以防他们成为与创造者平等的存在；这一禁令是政治性的（保护创造者文明），而非道德性的（避免罪）"
-paired_concept = "生命树（עֵץ הַחַיִּים etz ha-chayyim）——耶洛因的生物长寿技术；成对的禁令见「生命树」专门条目"
-serpent_identification = "路西法派系——以色列团队中少数耶洛哈科学家，由一位名叫路西法（「带来光明者」）的耶洛哈领导；希伯来语 nachash 被集体用于指称实施披露的这一派系"
-merism_content = "希伯来语 tov va-ra（「善与恶」）是典型的圣经两极表达法（merism），指称道德知识的全体；披露之后，人类成为能够独立判断的道德主体"
-disclosure_consequences = "路西法派系被流放到地球（「蛇受诅咒用肚子行走」）；亚当与夏娃被逐出实验室花园；基路伯与发火焰的剑把守，阻止接近生命树（文集解读：手持原子分解武器的士兵）；此后的科学发展轨迹"
-distinguished_from = "主流基督教的「原罪」解读（禁令是道德性的，吃果子即堕落）；生命树（成对的生物长寿技术）；诺斯替派对蛇的正面解读（有共同的结构特征，但更彻底地拒斥造物主神）"
-status_in_framework = "基础性的象征—概念内容；本框架对创造者与被造者之间原初知识不对称、以及对此的第一次反抗的主要表述"
+rows = [
+    ["type", "象征—概念性的；创世记 2-3 章对向最初的合成人类保留的科学知识库的主要称谓"],
+    ["hebrew_term", "עֵץ הַדַּעַת טוֹב וָרָע（etz ha-daat tov va-ra）——「分别善恶的知识之树」"],
+    ["biblical_location", "创世记 2:9、2:16–17、3:1–7、3:11、3:17、3:22"],
+    ["biblical_dating", "按文集纪年为狮子座时代晚期／巨蟹座时代早期（伊甸实验室的运作时期，约公元前 9,000–8,850 年）；狮子座晚期被置于园中，巨蟹座早期发生披露与驱逐"],
+    ["principal_source", "《揭示真相之书》（沃里隆，1974），「真实」一章，「创世记」一节；汇编于 《来自设计者的信息》（2005）；在狮子座时代与巨蟹座时代的纪年材料中进一步展开"],
+    ["core_corpus_articulation", "耶洛因创造者文明所掌握的科学知识总体，依议会命令向最初的合成人类保留，以防他们成为与创造者平等的存在；这一禁令是政治性的（保护创造者文明），而非道德性的（避免罪）"],
+    ["paired_concept", "生命树（עֵץ הַחַיִּים etz ha-chayyim）——耶洛因的生物长寿技术；成对的禁令见「生命树」专门条目"],
+    ["serpent_identification", "路西法派系——以色列团队中少数耶洛哈科学家，由一位名叫路西法（「带来光明者」）的耶洛哈领导；希伯来语 nachash 被集体用于指称实施披露的这一派系"],
+    ["merism_content", "希伯来语 tov va-ra（「善与恶」）是典型的圣经两极表达法（merism），指称道德知识的全体；披露之后，人类成为能够独立判断的道德主体"],
+    ["disclosure_consequences", "路西法派系被流放到地球（「蛇受诅咒用肚子行走」）；亚当与夏娃被逐出实验室花园；基路伯与发火焰的剑把守，阻止接近生命树（文集解读：手持原子分解武器的士兵）；此后的科学发展轨迹"],
+    ["distinguished_from", "主流基督教的「原罪」解读（禁令是道德性的，吃果子即堕落）；生命树（成对的生物长寿技术）；诺斯替派对蛇的正面解读（有共同的结构特征，但更彻底地拒斥造物主神）"],
+    ["status_in_framework", "基础性的象征—概念内容；本框架对创造者与被造者之间原初知识不对称、以及对此的第一次反抗的主要表述"],
+]
 +++
 
 The **Tree of the Knowledge of Good and Evil** (Hebrew עֵץ הַדַּעַת טוֹב וָרָע,
 *etz ha-daat tov va-ra*) is one of the two named trees at the centre of the
-garden in {% wiki(slug="genesis") %}Genesis{% end %} 2–3, and the object of the
+garden in {% <wiki slug="genesis"> %}Genesis{% </wiki> %} 2–3, and the object of the
 single prohibition laid on the first humans: they may eat freely of every tree
 but this one. In the Wheel of Heaven framework the tree is read not as a
 botanical species but as the body of scientific knowledge held by the
@@ -66,9 +68,9 @@ later rabbinic and Christian interpreters worried over.
 
 The prohibition follows at Genesis 2:16–17:
 
-{% library(book="genesis-woh", chapter=2, verse=17) %}
+{% <library book="genesis-woh" chapter={2} verse={17}> %}
 but from the tree of knowing good and bad — you shall not eat from it. For on the day you eat from it, you shall surely die."
-{% end %}
+{% </library> %}
 
 The Hebrew doubles its verbs for emphasis: *akhol tokhel*, "you may freely eat,"
 of every other tree, but *mot tamut*, "you shall surely die," from this one. The
@@ -132,10 +134,10 @@ The framework takes the Genesis account as a compressed but accurate
 record of operational events at the [Eden](../eden/) installation, and
 reads its details concretely rather than allegorically.
 
-**The garden as laboratory, the tree as archive.** {% claim(type="framework", id="woh-claim-0018") %}Eden, on the corpus's
+**The garden as laboratory, the tree as archive.** {% <claim type="framework" id="woh-claim-0018"> %}Eden, on the corpus's
 reading, is the enclosed laboratory and habitation site of the Israel team of
 Elohim creators, where the first human lineage was synthesised, instructed, and
-observed.{% end %} The tree of knowledge is the body of scientific knowledge that team
+observed.{% </claim> %} The tree of knowledge is the body of scientific knowledge that team
 possessed — held, Vorilhon's account allows, in "books, data systems, direct
 neural records, some combination." The humans were given free use of the
 garden's general education; they were denied the scientific knowledge that would

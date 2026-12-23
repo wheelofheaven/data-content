@@ -44,22 +44,24 @@ references = [
 ]
 
 [extra.infobox]
-sumerian_form = "𒀭𒀀𒉣𒈾 (a-nun-na)"
-transliteration = "Anuna / Anunna / Anunnakū"
-meaning = "\"offspring of the prince\" — descendants of the sky-god An"
-source_corpus = "Sumerian and Akkadian texts (attested from the mid-3rd millennium BCE)"
-distinguished_from = "the Igigi, the laboring junior gods of *Atra-ḫasīs*"
-relation_to_elohim = "The same creator-civilization under a Mesopotamian name (framework claim)"
-popular_mistranslation = "\"those who from heaven to earth came\" — a modern gloss, not a reading the source language bears"
+rows = [
+    ["sumerian_form", "𒀭𒀀𒉣𒈾 (a-nun-na)"],
+    ["transliteration", "Anuna / Anunna / Anunnakū"],
+    ["meaning", "\"offspring of the prince\" — descendants of the sky-god An"],
+    ["source_corpus", "Sumerian and Akkadian texts (attested from the mid-3rd millennium BCE)"],
+    ["distinguished_from", "the Igigi, the laboring junior gods of *Atra-ḫasīs*"],
+    ["relation_to_elohim", "The same creator-civilization under a Mesopotamian name (framework claim)"],
+    ["popular_mistranslation", "\"those who from heaven to earth came\" — a modern gloss, not a reading the source language bears"],
+]
 +++
 
 **Anunnaki** (Sumerian 𒀭𒀀𒉣𒈾, *a-nun-na*) is the collective name, in the
 cuneiform traditions of Sumer and Babylonia, for the great gods whose councils
 frame the creation of humanity and the decision to send the Flood. In the
-Wheel of Heaven framework the Anunnaki are the {% wiki(slug="elohim") %}Elohim{% end %}
+Wheel of Heaven framework the Anunnaki are the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}
 remembered under a Mesopotamian name: the same physically embodied
 creator-civilization the Hebrew Bible calls the plural *Elohim*, read through
-the same {% wiki(slug="neo-euhemerism") %}euhemeristic frame{% end %} that
+the same {% <wiki slug="neo-euhemerism"> %}euhemeristic frame{% </wiki> %} that
 treats both corpora as compressed records of real makers rather than metaphors
 for transcendence.
 
@@ -97,9 +99,9 @@ The Mesopotamian record is internally layered in a way the slogans flatten.
 The Anunnaki are not a stable set of names. In older material they are the
 senior gods, while a second collective — the **Igigi**, Akkadian *Igīgū*, of
 uncertain etymology — performs the manual labor. In
-{% libref(book="atrahasis") %}Atra-ḫasīs{% end %} it is the Igigi who revolt
+{% <libref book="atrahasis"> %}Atra-ḫasīs{% </libref> %} it is the Igigi who revolt
 against digging the rivers, and humanity is created precisely to take over that
-toil. By the time of {% libref(book="enuma-elish") %}Enūma eliš{% end %} the
+toil. By the time of {% <libref book="enuma-elish"> %}Enūma eliš{% </libref> %} the
 Anunnaki are divided by the hundreds between heaven and the underworld, and in
 still later texts they drift toward a chthonic, underworld association. The
 terms overlap in some compositions and oppose one another in others. Thorkild
@@ -120,12 +122,12 @@ to carry. *Enūma eliš* gives the same account in a Babylonian key — Ea fashi
 humanity from the blood of Qingu "that the gods may be at ease."
 
 That is the same structural claim the corpus reads out of
-{% wiki(slug="genesis") %}Genesis{% end %}: humanity as a made thing, fashioned
+{% <wiki slug="genesis"> %}Genesis{% </wiki> %}: humanity as a made thing, fashioned
 by a plurality of powerful makers for reasons of their own. The plural
-self-address of {% libref(book="genesis-woh", chapter=1, verse=26) %}Genesis 1:26{% end %} —
+self-address of {% <libref book="genesis-woh" chapter={1} verse={26}> %}Genesis 1:26{% </libref> %} —
 "let **us** make man in **our** image" — is the Hebrew counterpart to the
 Mesopotamian workshop, and the case for reading it as literal plurality is
-developed in the {% wiki(slug="plurality-of-gods") %}Plurality of Gods{% end %}
+developed in the {% <wiki slug="plurality-of-gods"> %}Plurality of Gods{% </wiki> %}
 entry. The tablets describe a procedure with a purpose, a method, and a
 workforce — closer to an industrial account than to a hymn.
 
@@ -134,13 +136,13 @@ workforce — closer to an industrial account than to a hymn.
 Enki's role is the sharpest single point of contact. He is the crafty,
 humanity-favoring god who, against the council's decision, warns his human
 client of the coming Flood — the exact narrative function the corpus assigns to
-the dissenting {% wiki(slug="lucifer") %}Lucifer faction{% end %} among the
-Elohim, and to the {% wiki(slug="serpent") %}Serpent{% end %} in Eden. The
+the dissenting {% <wiki slug="lucifer"> %}Lucifer faction{% </wiki> %} among the
+Elohim, and to the {% <wiki slug="serpent"> %}Serpent{% </wiki> %} in Eden. The
 Sumerologist Samuel Noah Kramer's studies of the Enki myths describe a god who
 takes humanity's side against his own council. Wheel of Heaven reads that
 recurring figure — the maker who breaks ranks to protect the made — as one of
 the load-bearing convergences between the traditions, and the council-decreed
-deluge itself is treated in the {% wiki(slug="great-flood") %}Great Flood{% end %}
+deluge itself is treated in the {% <wiki slug="great-flood"> %}Great Flood{% </wiki> %}
 entry.
 
 The wider comparative field preserves the pattern without sharing the names:
@@ -154,15 +156,15 @@ identification; the wider parallels describe a recurring mythic type.
 
 ## In the Wheel of Heaven framework
 
-{% claim(type="framework", id="woh-claim-0002") %}At the level of the corpus's canonical frame the verdict is direct: **the
+{% <claim type="framework" id="woh-claim-0002"> %}At the level of the corpus's canonical frame the verdict is direct: **the
 Anunnaki are the Elohim**, the same creator-civilization remembered under a
-Mesopotamian name.{% end %} *Anunnaki* is registered among the alternative names of the
-{% wiki(slug="elohim") %}Elohim{% end %} not as a loose typological resemblance
+Mesopotamian name.{% </claim> %} *Anunnaki* is registered among the alternative names of the
+{% <wiki slug="elohim"> %}Elohim{% </wiki> %} not as a loose typological resemblance
 but as an identification of the underlying beings, while the two traditions
 preserve different names, emphases, and narrative layers. What the cuneiform
 record supplies is a structural series that matches the biblical one — plural
 makers, the fashioning of humanity, labor assigned to the made, conflict within
-the {% wiki(slug="council-of-the-eternals") %}council{% end %}, a council-decreed
+the {% <wiki slug="council-of-the-eternals"> %}council{% </wiki> %}, a council-decreed
 Flood, and a dissenter who preserves a human line.
 
 The identity is stated as framework, not as established history. The cuneiform
@@ -191,6 +193,6 @@ The full case — the table of correspondences, the philology, and the boundary
 against Sitchin — is developed in
 [*Are the Anunnaki the Elohim?*](/articles/anunnaki-and-the-elohim/) The
 antediluvian frame that surrounds these gods is set out in the
-{% wiki(slug="sumerian-king-list") %}Sumerian King List{% end %} entry, and the
-conflict among the makers in the {% wiki(slug="theomachy") %}Theomachy{% end %}
+{% <wiki slug="sumerian-king-list"> %}Sumerian King List{% </wiki> %} entry, and the
+conflict among the makers in the {% <wiki slug="theomachy"> %}Theomachy{% </wiki> %}
 entry.

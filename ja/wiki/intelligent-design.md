@@ -26,17 +26,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "生物システムの機能的複雑性は知的設計によって最もよく説明されるとする哲学的・科学的学説"
-two_senses = "広義:知性による設計を説くあらゆる学説で、その先行形態はアリストテレスの目的論と中世スコラ学の伝統にまでさかのぼる。狭義:ディスカバリー研究所と結びついた、1991年頃以降のアメリカの特定の知的運動。"
-foundational_modern_text = "フィリップ・E・ジョンソン『*Darwin on Trial*』(レグネリー・ゲートウェイ、1991年)"
-key_movement_figures = "フィリップ・E・ジョンソン(1940〜2019年)、マイケル・ベーエ(1952年生)、ウィリアム・デムスキー(1960年生)、スティーヴン・C・マイヤー(1958年生)、ジョナサン・ウェルズ(1942年生)、ポール・ネルソン、ジェイ・リチャーズ、ダグラス・アックス"
-principal_organisations = "ディスカバリー研究所(シアトル、1991年設立)。科学と文化センター(1996年設立、当初は科学と文化の再生センター)"
-foundational_arguments = "還元不能な複雑性(ベーエ、1996年)。特定された複雑性/設計推論(デムスキー、1998年)。物理定数の微調整。生物学的情報の起源。生命の自然発生の困難"
-historical_antecedents = "アリストテレスの目的論。中世スコラ学の伝統(アクィナスの第五の道)。ウィリアム・ペイリー『*Natural Theology*』(1802年)。より広い19世紀の自然神学の伝統"
-foundational_critique = "デイヴィッド・ヒューム『*Dialogues Concerning Natural Religion*』(1779年)。チャールズ・ダーウィン『*On the Origin of Species*』(1859年)。より広い主流の進化生物学の伝統"
-landmark_court_case = "キッツミラー対ドーヴァー地区学区裁判(ペンシルベニア中部地区連邦地裁、2005年)、ジョン・E・ジョーンズ三世判事。IDは科学ではなく、公立学校でそれを教えることは国教樹立禁止条項に違反するとした139ページの判決"
-relevant_scientific_alternative = "フランシス・クリックとレスリー・E・オーゲル「Directed Panspermia」、*Icarus* 19 (1973): 341–346。クリック『*Life Itself*』(1981年)――地球の生命は地球外の知性によって意図的に播種された可能性があるという提案で、この枠組みの立場に最も近い主流科学上の対応物"
-framework_position = "IDの中核的主張(生物システムは知的設計によって最もよく説明される)は次のように再解釈される:地上の生物学的複雑性、とりわけ人間は、地球外の生物学的文明であるエロヒムによる意図的な工学の産物である。コーパスの立場は現代のID運動よりもクリックとオーゲルの意図的パンスペルミア仮説に近く、中心的な設計の主張をIDと共有しつつ、設計者の正体、進化生物学との関係、政治的・宗教的文脈において異なる。"
+rows = [
+    ["type", "生物システムの機能的複雑性は知的設計によって最もよく説明されるとする哲学的・科学的学説"],
+    ["two_senses", "広義:知性による設計を説くあらゆる学説で、その先行形態はアリストテレスの目的論と中世スコラ学の伝統にまでさかのぼる。狭義:ディスカバリー研究所と結びついた、1991年頃以降のアメリカの特定の知的運動。"],
+    ["foundational_modern_text", "フィリップ・E・ジョンソン『*Darwin on Trial*』(レグネリー・ゲートウェイ、1991年)"],
+    ["key_movement_figures", "フィリップ・E・ジョンソン(1940〜2019年)、マイケル・ベーエ(1952年生)、ウィリアム・デムスキー(1960年生)、スティーヴン・C・マイヤー(1958年生)、ジョナサン・ウェルズ(1942年生)、ポール・ネルソン、ジェイ・リチャーズ、ダグラス・アックス"],
+    ["principal_organisations", "ディスカバリー研究所(シアトル、1991年設立)。科学と文化センター(1996年設立、当初は科学と文化の再生センター)"],
+    ["foundational_arguments", "還元不能な複雑性(ベーエ、1996年)。特定された複雑性/設計推論(デムスキー、1998年)。物理定数の微調整。生物学的情報の起源。生命の自然発生の困難"],
+    ["historical_antecedents", "アリストテレスの目的論。中世スコラ学の伝統(アクィナスの第五の道)。ウィリアム・ペイリー『*Natural Theology*』(1802年)。より広い19世紀の自然神学の伝統"],
+    ["foundational_critique", "デイヴィッド・ヒューム『*Dialogues Concerning Natural Religion*』(1779年)。チャールズ・ダーウィン『*On the Origin of Species*』(1859年)。より広い主流の進化生物学の伝統"],
+    ["landmark_court_case", "キッツミラー対ドーヴァー地区学区裁判(ペンシルベニア中部地区連邦地裁、2005年)、ジョン・E・ジョーンズ三世判事。IDは科学ではなく、公立学校でそれを教えることは国教樹立禁止条項に違反するとした139ページの判決"],
+    ["relevant_scientific_alternative", "フランシス・クリックとレスリー・E・オーゲル「Directed Panspermia」、*Icarus* 19 (1973): 341–346。クリック『*Life Itself*』(1981年)――地球の生命は地球外の知性によって意図的に播種された可能性があるという提案で、この枠組みの立場に最も近い主流科学上の対応物"],
+    ["framework_position", "IDの中核的主張(生物システムは知的設計によって最もよく説明される)は次のように再解釈される:地上の生物学的複雑性、とりわけ人間は、地球外の生物学的文明であるエロヒムによる意図的な工学の産物である。コーパスの立場は現代のID運動よりもクリックとオーゲルの意図的パンスペルミア仮説に近く、中心的な設計の主張をIDと共有しつつ、設計者の正体、進化生物学との関係、政治的・宗教的文脈において異なる。"],
+]
 +++
 
 **Intelligent Design** (ID) is, in the broad sense, the claim that the functional
@@ -152,10 +154,10 @@ of intelligence rather than of undirected chemistry — and then parts from the 
 movement on almost everything else.
 
 On the reading developed from the [Raëlian](../raelism/) source material, life on
-Earth did not assemble itself from unguided chemistry. {% claim(type="framework", id="woh-claim-0001") %}It was **designed and
+Earth did not assemble itself from unguided chemistry. {% <claim type="framework" id="woh-claim-0001"> %}It was **designed and
 synthesized** by the [Elohim](../elohim/), an advanced civilization from a world
 outside the solar system, who built terrestrial plants, animals, and finally
-humanity in laboratories and released them into a prepared biosphere.{% end %} The
+humanity in laboratories and released them into a prepared biosphere.{% </claim> %} The
 [Genesis](../genesis/) creation account is read as a compressed record of that
 work — the "days" as ordered phases of engineering, the making of humanity "in
 our image" as the deliberate modeling of a species on its makers — and

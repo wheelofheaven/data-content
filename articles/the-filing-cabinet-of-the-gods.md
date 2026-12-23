@@ -107,10 +107,10 @@ sea-dragon, down through the Hebrew Bible into the tablets of a
 Bronze-Age port city; and what the index's most stubborn entries look
 like when they are read together, as a set. Mainstream scholarship has
 serious explanations for the recurrence, and they will be given their
-full weight here. The {% wiki(slug="wheel-of-heaven") %}Wheel of
-Heaven{% end %} framework then adds a further reading — that the
+full weight here. The {% <wiki slug="wheel-of-heaven"> %}Wheel of
+Heaven{% </wiki> %} framework then adds a further reading — that the
 pattern behaves like a damaged archive of contact with the
-{% wiki(slug="elohim") %}Elohim{% end %} — and that reading will be
+{% <wiki slug="elohim"> %}Elohim{% </wiki> %} — and that reading will be
 argued rather than assumed, with its limits stated plainly.
 
 ## The smallest element that persists
@@ -133,7 +133,7 @@ lives.
 His answer was classification. Working first as the reviser of the
 Finnish folklorist Antti Aarne's tale-type register — the ancestor of
 what is now cited as the Aarne–Thompson–Uther index — Thompson
-concluded that whole plots were too coarse a unit.{{ footnote(id="1") }}
+concluded that whole plots were too coarse a unit.{{ <footnote id="1" /> }}
 Tales dissolve and recombine; what persists is smaller. He called the
 persistent unit a *motif* and defined it with a plainness that has
 never been improved on: "the smallest element in a tale having a power
@@ -188,7 +188,7 @@ attempts to undo or mar the work of the creator" (A60). The deluge
 (A1010) carries one of the longest attestation lists in the whole
 index, spanning, in Thompson's own citations, Ireland, Greece, Egypt,
 Persia, India, China, Korea, Siberia, Polynesia, Hawaii, the Eskimo,
-the Maya, and a dozen South American peoples.{{ footnote(id="2") }}
+the Maya, and a dozen South American peoples.{{ <footnote id="2" /> }}
 Man is made from clay at A1241. The gods teach people all they know at
 A1404. And at A580 stands the entry that should give any reader of
 this project a moment's pause: *"Culture hero's (divinity's) expected
@@ -212,7 +212,7 @@ und Endzeit* — "Creation and Chaos in Primal Time and End Time." Its
 argument scandalized the guild. Scattered through the Psalms, Job, and
 the prophets, Gunkel observed, are poetic fragments in which Yahweh
 battles a sea monster — called Leviathan in some passages,
-{% wiki(slug="leviathan") %}Rahab{% end %} in others, "the dragon" or
+{% <wiki slug="leviathan"> %}Rahab{% </wiki> %} in others, "the dragon" or
 simply "the Sea" in others still — and these fragments are not
 decoration. They are the debris of a full combat myth, older than
 Israel, in which a god establishes the ordered world by defeating the
@@ -251,15 +251,15 @@ demonstrated two things. The first is that Gunkel was right about the
 inheritance and wrong about the lender: the imagery is Canaanite, not
 Babylonian. The proof text is a taunt addressed to Baal in the Baal
 cycle, where Death reminds the storm god of his greatest
-victory:{{ footnote(id="3") }}
+victory:{{ <footnote id="3" /> }}
 
-{% library(book="baal-cycle-woh", chapter=5, verse=1) %}
+{% <library book="baal-cycle-woh" chapter={5} verse={1}> %}
 Because you smote Leviathan the twisting serpent, (and) made an end of
 the crooked serpent, the tyrant with seven heads, the skies will
 become hot (and) will shine.
-{% end %}
+{% </library> %}
 
-Set beside it the oracle of {% libref(book="isaiah", chapter=27, verse=1) %}Isaiah 27:1{% end %},
+Set beside it the oracle of {% <libref book="isaiah" chapter={27} verse={1}> %}Isaiah 27:1{% </libref> %},
 composed the better part of a millennium after Ugarit burned:
 
 > On that day the Lord with his hard and great and strong sword will
@@ -273,15 +273,15 @@ across roughly a thousand years and a change of language, religion,
 and empire. Day pressed the philology further: the Hebrew word
 rendered "crooked," *ʿăqallātōn*, occurs nowhere else in the entire
 Hebrew Bible, and its precise cognate stands in the corresponding slot
-of the Ugaritic line.{{ footnote(id="4") }} A poetic formula had been
+of the Ugaritic line.{{ <footnote id="4" /> }} A poetic formula had been
 transmitted intact, syllable by syllable, through centuries in which
 no scribe could have known its origin. The seven heads travelled too:
 the goddess Anat boasts of smiting "the crooked serpent, the tyrant
-with the seven heads," and {% libref(book="psalms", chapter=74, verse=14) %}Psalm 74{% end %}
+with the seven heads," and {% <libref book="psalms" chapter={74} verse={14}> %}Psalm 74{% </libref> %}
 still remembers the plural — "you crushed the *heads* of Leviathan" —
 while the dragon of Revelation 12, at the far end of the biblical
 corpus, surfaces with seven heads still attached. In
-{% libref(book="job", chapter=26, verse=13) %}Job 26:13{% end %} the
+{% <libref book="job" chapter={26} verse={13}> %}Job 26:13{% </libref> %} the
 old formula flickers past in a doxology: "his hand pierced the
 twisting serpent."
 
@@ -310,7 +310,7 @@ case studies map the workshop. The Yahwist's garden story in Genesis
 2–3, on Batto's reading, is built from the older Babylonian *Atrahasis*
 tradition — a first humanity that is an experimental prototype rather
 than a finished design, an overreach toward divine prerogatives, a
-creator who must decide what to do about the creature.{{ footnote(id="5") }}
+creator who must decide what to do about the creature.{{ <footnote id="5" /> }}
 The Priestly writer of Genesis 1, composing amid the wreckage of the
 Babylonian exile, answered *Enuma Elish* on its own terms — a creation
 account in which the deep (Hebrew *təhôm*, the etymological cousin of
@@ -375,19 +375,19 @@ monotheism. The scholarly explanation is projection: heaven imagined
 as a royal court because courts were the government people knew. The
 framework reading, stated in the canon's own direct voice: the
 plurality is remembered administration. The Raëlian canon names the
-body — {% libref(book="the-book-which-tells-the-truth", chapter=7, verse=56) %}Yahweh presides over the Council of the Eternals{% end %} —
+body — {% <libref book="the-book-which-tells-the-truth" chapter={7} verse={56}> %}Yahweh presides over the Council of the Eternals{% </libref> %} —
 and the project reads the council scenes of Psalm 82, Ugarit, and
 Nippur as the same institution seen through different national
 memories: organized plurality, with rank, decree, dissent, and
-{% wiki(slug="council-of-the-eternals") %}minutes kept{% end %}.
+{% <wiki slug="council-of-the-eternals"> %}minutes kept{% </wiki> %}.
 
 **The divided gods.** Inside the council, the traditions remember
 faction. The clearest ancient template is the Mesopotamian pairing of
-{% wiki(slug="plurality-of-gods") %}Enki and Enlil{% end %}: Enki the
+{% <wiki slug="plurality-of-gods"> %}Enki and Enlil{% </wiki> %}: Enki the
 craftsman of humanity, keeper of the *me* — the arts of civilization —
 and serial protector of the creature he made; Enlil the executive who
 decrees plague, famine, and finally flood when mankind's noise
-becomes unbearable.{{ footnote(id="6") }} The same seating chart
+becomes unbearable.{{ <footnote id="6" /> }} The same seating chart
 recurs with other names: Prometheus against Zeus, fire-giver against
 sky-executive; the serpent of Eden against the Elohim who forbid the
 tree; the Watchers of 1 Enoch against the heaven that binds them.
@@ -399,15 +399,15 @@ misbehaves. The framework reads them as politics: the canon describes
 a creator team split precisely along this seam, a faction of the
 Elohim's own scientists who sided with their creation and were exiled
 for it —
-{% libref(book="the-book-which-tells-the-truth", chapter=2, verse=28) %}the serpent of Eden, in the canon's account, names that faction{% end %} —
+{% <libref book="the-book-which-tells-the-truth" chapter={2} verse={28}> %}the serpent of Eden, in the canon's account, names that faction{% </libref> %} —
 and on that reading the recurrence of the teacher-against-executive
 scene is one conflict remembered from many vantage points. The
 comparative claim stays hedged: Prometheus is not Enki, and this
 project's own editorial rules forbid the equation. The claim is
 functional homology — the same *office* recurring — and the office is
 what wants explaining. The project's term for the whole cluster is
-{% wiki(slug="theomachy") %}Theomachy{% end %}, and the
-{% wiki(slug="serpentine-rebellion") %}Serpentine Rebellion{% end %}
+{% <wiki slug="theomachy"> %}Theomachy{% </wiki> %}, and the
+{% <wiki slug="serpentine-rebellion"> %}Serpentine Rebellion{% </wiki> %}
 entry carries the canon's internal detail.
 
 **The flood and the warned survivor.** A1010 — "Deluge. Inundation of
@@ -418,11 +418,11 @@ of animals and men preserved*, plus A1006.1, *new race from single
 pair after world calamity*. Assembled, those five numbers are a plot:
 judgment decreed from above, one lineage warned, a preserving vessel,
 a repopulated world. The plot runs from
-{% libref(book="atrahasis", chapter=3, verse=1) %}Atrahasis{% end %}
+{% <libref book="atrahasis" chapter={3} verse={1}> %}Atrahasis{% </libref> %}
 and Ziusudra of the
-{% libref(book="eridu-genesis", chapter=1, verse=1) %}Eridu Genesis{% end %}
+{% <libref book="eridu-genesis" chapter={1} verse={1}> %}Eridu Genesis{% </libref> %}
 through Uta-napishti of
-{% libref(book="epic-of-gilgamesh", chapter=11, verse=1) %}Gilgamesh's eleventh tablet{% end %}
+{% <libref book="epic-of-gilgamesh" chapter={11} verse={1}> %}Gilgamesh's eleventh tablet{% </libref> %}
 to Noah, Deucalion, and Manu. Two features of the oldest versions
 deserve more attention than they usually get. The decision to flood
 the world is a *council* decision — carried in the assembly, over
@@ -436,11 +436,11 @@ make one God do both, and the seams show — which is the subject of
 this project's companion Explainer,
 [The Flood Was a Reset, Not a Punishment](/articles/the-flood-was-a-reset-not-a-punishment/),
 and of the canon's own flood account at
-{% libref(book="the-book-which-tells-the-truth", chapter=2, verse=58) %}TBWTT 2:58{% end %}.
+{% <libref book="the-book-which-tells-the-truth" chapter={2} verse={58}> %}TBWTT 2:58{% </libref> %}.
 The framework reading follows the canon directly: a managed
 civilizational reset, ordered by the council, subverted from within by
 the faction that had created humanity — with
-{% wiki(slug="noahs-ark") %}the ark{% end %} remembered as the
+{% <wiki slug="noahs-ark"> %}the ark{% </wiki> %} remembered as the
 preserving enclosure of A1005.2, "only best types preserved."
 
 **The serpent who gives knowledge.** Thompson files the Eden scene at
@@ -463,8 +463,8 @@ the one who transfers to humans something the ruling divine order had
 reserved — knowledge, healing, civilization — and takes the
 consequences. That office, on the canon's account, was real and held
 by the exiled creator-faction; the
-{% wiki(slug="serpent") %}Serpent{% end %} and
-{% wiki(slug="tree-of-the-knowledge-of-good-and-evil") %}Tree of Knowledge{% end %}
+{% <wiki slug="serpent"> %}Serpent{% </wiki> %} and
+{% <wiki slug="tree-of-the-knowledge-of-good-and-evil"> %}Tree of Knowledge{% </wiki> %}
 entries carry the reading in full.
 
 **The war in heaven.** A162, *conflicts of the gods*; A162.1, *fight
@@ -478,7 +478,7 @@ and often as politics frozen into liturgy: the pantheon of the
 conquered becoming the demons of the conqueror. The framework reading
 is again the canon's, stated directly: conflict among the Elohim and
 their factions is part of the remembered record —
-{% wiki(slug="elohimian-space-wars") %}the project's entry on the wars{% end %}
+{% <wiki slug="elohimian-space-wars"> %}the project's entry on the wars{% </wiki> %}
 assembles the material — and the persistence of the war-in-heaven
 scene across unconnected traditions is read as multiple exposures of
 the same photograph. The comparative caution holds here with special
@@ -501,7 +501,7 @@ begins; the body becomes building material — Marduk splits Tiamat
 framework's reading, and its relation to the serpent-teacher motif
 just above, is developed in the project's Explainer on Paul Wallis,
 [The Archdeacon and the Dragon](/articles/the-archdeacon-and-the-dragon/),
-and in the {% wiki(slug="dragons") %}Dragons{% end %} entry; the short
+and in the {% <wiki slug="dragons"> %}Dragons{% </wiki> %} entry; the short
 form is that the dragon-combat cluster is read as the victors' version
 of the same factional history the serpent cluster preserves from the
 other side — the chaos-monster as the demonized memory of the losing
@@ -517,7 +517,7 @@ love with men*. Genesis 6 gives the scene four verses and visible
 discomfort; 1 Enoch gives it a full narrative — two hundred Watchers,
 an oath sworn on Mount Hermon, giant offspring, and a catalogue of
 what the Watchers taught their wives:
-{% libref(book="book-of-enoch", chapter=8, verse=1) %}metallurgy, weapons, cosmetics, enchantments, astrology{% end %}
+{% <libref book="book-of-enoch" chapter={8} verse={1}> %}metallurgy, weapons, cosmetics, enchantments, astrology{% </libref> %}
 — forbidden arts and forbidden unions in a single package. Greece
 staffs its heroic age almost entirely with the mixed-born: Heracles,
 Perseus, Achilles, and Gilgamesh before any of them, two-thirds god by
@@ -527,10 +527,10 @@ as the political technology by which exceptional men were explained
 and dynasties chartered — and that reading is plainly right about how
 the motif was *used*. The framework reading concerns where it *began*:
 a canon whose creators are flesh-and-blood
-{% wiki(slug="life-engineering") %}genetic engineers{% end %} makes
+{% <wiki slug="life-engineering"> %}genetic engineers{% </wiki> %} makes
 boundary-crossing offspring a live biological possibility rather than
 a metaphor, and the project reads the
-{% wiki(slug="antediluvian") %}antediluvian{% end %} hybrid traditions
+{% <wiki slug="antediluvian"> %}antediluvian{% </wiki> %} hybrid traditions
 as distorted records of it. The honest caution, owed to the reader and
 enforced by this project's editorial rules: nothing in the comparative
 record *requires* the biological reading; kingship propaganda accounts
@@ -550,7 +550,7 @@ Babylonian priest writing his nation's history in Greek, records that
 in the first year a being called Oannes rose from the Erythraean sea
 and "gave men the knowledge of letters and sciences and arts of every
 kind" — and adds, in the surviving epitome, that since that time
-nothing further has been discovered.{{ footnote(id="7") }} Behind
+nothing further has been discovered.{{ <footnote id="7" /> }} Behind
 Oannes stand the seven Apkallu, the antediluvian sages of Mesopotamian
 tradition, whose transformation into the Watchers of Enochic Judaism
 Amar Annus has traced philologically — one more dragon-test, run on a
@@ -568,7 +568,7 @@ through emissaries the traditions remember under many names. Of all
 the clusters, this one maps most exactly onto the canon — down to
 A580, the *expected return at the proper time*, which is the motif
 under which Thompson would have filed the
-{% wiki(slug="great-return") %}Great Return{% end %} itself.
+{% <wiki slug="great-return"> %}Great Return{% </wiki> %} itself.
 
 Eight scenes; one repertory company. A council above humanity. A
 faction inside the council. A reset, and a warned survivor. A
@@ -608,7 +608,7 @@ words. Calvert Watkins reconstructed an actual Proto-Indo-European
 poetic formula — *hero SLAYS serpent*, with the same verb root
 surfacing in Vedic *áhann áhim* and its Iranian and Greek cognates —
 making the dragon-slayings of Indra and his cousins a genuine family
-inheritance, older than any surviving text.{{ footnote(id="8") }}
+inheritance, older than any surviving text.{{ <footnote id="8" /> }}
 Michael Witzel's *The Origins of the World's Mythologies* pushes the
 logic to its maximum: a "Laurasian" story-line — creation, divine
 generations, dragon-fight, flood, culture heroes, final destruction —
@@ -630,7 +630,7 @@ the modern cognitive science of religion, in the sober version, as a
 transmission bias — Pascal Boyer's "minimally counterintuitive"
 concepts, story-shapes that human memory retains and retells
 preferentially, so that folklore evolves toward them as surely as
-moths toward crypsis.{{ footnote(id="9") }} This family of
+moths toward crypsis.{{ <footnote id="9" /> }} This family of
 explanations is almost certainly right about *form*: why gods are
 person-shaped, why monsters are animal-compounds, why the dead return
 in stories everywhere. Its weakness is specificity. Minds biased
@@ -712,15 +712,15 @@ The third layer is the framework's own, and the project's rules
 require it to be stated plainly and labelled honestly. The Raëlian
 canon — this project's Tier 0 source — describes, as remembered
 history: a plural scientific civilization, the Elohim, organized under
-{% libref(book="the-book-which-tells-the-truth", chapter=7, verse=56) %}a president and a council{% end %};
+{% <libref book="the-book-which-tells-the-truth" chapter={7} verse={56}> %}a president and a council{% </libref> %};
 an internal conflict over the status of the human creation, with a
 creator-faction exiled to Earth and remembered as
-{% libref(book="the-book-which-tells-the-truth", chapter=2, verse=28) %}the serpent{% end %};
+{% <libref book="the-book-which-tells-the-truth" chapter={2} verse={28}> %}the serpent{% </libref> %};
 a decreed planetary reset survived through inside help —
-{% libref(book="the-book-which-tells-the-truth", chapter=2, verse=58) %}the Flood{% end %};
+{% <libref book="the-book-which-tells-the-truth" chapter={2} verse={58}> %}the Flood{% </libref> %};
 hybrid births; progressive transfers of knowledge through chosen
 emissaries; wars among the factions; and a promised
-{% wiki(slug="great-return") %}return{% end %}. Set that inventory
+{% <wiki slug="great-return"> %}return{% </wiki> %}. Set that inventory
 beside the eight scenes and the mapping is one-to-one — council,
 faction, reset-with-warned-survivor, serpent-teacher, war in heaven,
 demonized loser, crossed lineage, civilization received, expected
@@ -809,8 +809,8 @@ scale. The
 keys the corpus's readings to Thompson's codes — each entry carrying
 the motif number, the principal cross-cultural attestations, and the
 framework reading, with the mainstream alternatives registered
-alongside; the {% wiki(slug="mytheme") %}Mytheme{% end %} and
-{% wiki(slug="comparative-mythology") %}Comparative Mythology{% end %}
+alongside; the {% <wiki slug="mytheme"> %}Mytheme{% </wiki> %} and
+{% <wiki slug="comparative-mythology"> %}Comparative Mythology{% </wiki> %}
 entries hold the methodological apparatus. The catalogue's design
 takes for granted a development Thompson could not have imagined: motif
 indexing is becoming computational. Corpus tagging, motif detectors

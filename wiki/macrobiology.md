@@ -27,22 +27,24 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Proposed discipline / corpus concept: the study of living systems composed of biological individuals — humanity and planetary life read as organisms one scale up"
-core_premise = "Humanity is a living system one level of individuality above the person: a body-in-formation whose cells are persons, whose organs are institutions, whose nervous system is the planetary communication net — an organism the way a multicellular body or an insect colony is an organism"
-etymology = "From Greek *makrós* ('large') + *bíos* ('life'); the exact mirror of *microbiology* (*mikrós*, 'small'). Names, by symmetry, the study of the living systems composed of biological individuals, as microbiology studies the systems composed of the units below the cell"
-scientific_basis = "The mainstream biology of individuality: the major evolutionary transitions (Maynard Smith & Szathmáry, 1995); superorganism theory (Wheeler, 1911; Hölldobler & Wilson, 2009); organismality as graded cooperation-vs-conflict (Queller & Strassmann, 2009; Godfrey-Smith, 2009); the Gaia hypothesis (Lovelock & Margulis, 1974)"
-the_gaia_problem = "The Gaia hypothesis (planet-as-organism) was checked by the objection of W. Ford Doolittle (1981) and Richard Dawkins (1982): with no population of planets reproducing with variation, natural selection cannot have built a planetary organism — Earth has no parents and no rivals"
-the_corpus_answer = "The canon supplies the missing population: the Elohim create life «on an infinity of planets» (LWTE 2:98) under «a natural selection, on the cosmic scale» (ETTMTTP 2:25) — a breeder, a population of humanities, and a selective filter, exactly what a science of planetary organisms requires and could never obtain for itself"
-status_in_source_material = "The humanity-as-organism premise is explicit canon (LWTE 2:97–103; ETTMTTP 2:32, 'all in the universe is living… The earth is living, like all the planets'). 'Macrobiology' as the discipline's name, and its synthesis with the mainstream biology of individuality, is corpus-internal interpretive construction"
-epistemic_status = "Speculative in the corpus's strict sense: interpretive synthesis running ahead of any single source. The defensible claim is that humanity is *becoming* one organism by a process biology recognizes and can test for — not that it already is one"
-relationship_to_civilizational_morphology = "The biological counterpart of the discipline the companion article *The Shape of Humanity* names *civilizational morphology*. Morphology reads the shape of the whole; a biology asserts the whole is alive. Macrobiology is the name that commits to the aliveness the canon states outright"
-distinguished_from = "Astrobiology (life in the universe, at or below our scale); civilizational morphology (the same object, named to hedge the aliveness claim); the Gaia hypothesis (planet-only, and without the population selection requires); sociobiology (behavior of social animals, not the whole-as-individual)"
-principal_text = "*Let's Welcome the Extra-terrestrials* (Vorilhon/Raël, 1979), ch. 2 §§104–111 (humanity as 'a great being in gestation'); *Extra-Terrestrials Took Me to Their Planet* (1975), 'Neither God nor Soul' (2:32) and 'The Second Encounter' (2:24–25)"
+rows = [
+    ["type", "Proposed discipline / corpus concept: the study of living systems composed of biological individuals — humanity and planetary life read as organisms one scale up"],
+    ["core_premise", "Humanity is a living system one level of individuality above the person: a body-in-formation whose cells are persons, whose organs are institutions, whose nervous system is the planetary communication net — an organism the way a multicellular body or an insect colony is an organism"],
+    ["etymology", "From Greek *makrós* ('large') + *bíos* ('life'); the exact mirror of *microbiology* (*mikrós*, 'small'). Names, by symmetry, the study of the living systems composed of biological individuals, as microbiology studies the systems composed of the units below the cell"],
+    ["scientific_basis", "The mainstream biology of individuality: the major evolutionary transitions (Maynard Smith & Szathmáry, 1995); superorganism theory (Wheeler, 1911; Hölldobler & Wilson, 2009); organismality as graded cooperation-vs-conflict (Queller & Strassmann, 2009; Godfrey-Smith, 2009); the Gaia hypothesis (Lovelock & Margulis, 1974)"],
+    ["the_gaia_problem", "The Gaia hypothesis (planet-as-organism) was checked by the objection of W. Ford Doolittle (1981) and Richard Dawkins (1982): with no population of planets reproducing with variation, natural selection cannot have built a planetary organism — Earth has no parents and no rivals"],
+    ["the_corpus_answer", "The canon supplies the missing population: the Elohim create life «on an infinity of planets» (LWTE 2:98) under «a natural selection, on the cosmic scale» (ETTMTTP 2:25) — a breeder, a population of humanities, and a selective filter, exactly what a science of planetary organisms requires and could never obtain for itself"],
+    ["status_in_source_material", "The humanity-as-organism premise is explicit canon (LWTE 2:97–103; ETTMTTP 2:32, 'all in the universe is living… The earth is living, like all the planets'). 'Macrobiology' as the discipline's name, and its synthesis with the mainstream biology of individuality, is corpus-internal interpretive construction"],
+    ["epistemic_status", "Speculative in the corpus's strict sense: interpretive synthesis running ahead of any single source. The defensible claim is that humanity is *becoming* one organism by a process biology recognizes and can test for — not that it already is one"],
+    ["relationship_to_civilizational_morphology", "The biological counterpart of the discipline the companion article *The Shape of Humanity* names *civilizational morphology*. Morphology reads the shape of the whole; a biology asserts the whole is alive. Macrobiology is the name that commits to the aliveness the canon states outright"],
+    ["distinguished_from", "Astrobiology (life in the universe, at or below our scale); civilizational morphology (the same object, named to hedge the aliveness claim); the Gaia hypothesis (planet-only, and without the population selection requires); sociobiology (behavior of social animals, not the whole-as-individual)"],
+    ["principal_text", "*Let's Welcome the Extra-terrestrials* (Vorilhon/Raël, 1979), ch. 2 §§104–111 (humanity as 'a great being in gestation'); *Extra-Terrestrials Took Me to Their Planet* (1975), 'Neither God nor Soul' (2:32) and 'The Second Encounter' (2:24–25)"],
+]
 +++
 
-{% claim(type="speculative", id="woh-claim-0025") %}**Macrobiology** is the Wheel of Heaven corpus's name for the study of living
+{% <claim type="speculative" id="woh-claim-0025"> %}**Macrobiology** is the Wheel of Heaven corpus's name for the study of living
 systems *composed of* biological individuals — humanity and planetary life read
-as organisms one scale up.{% end %} Its symmetry is exact: microbiology studies the cell
+as organisms one scale up.{% </claim> %} Its symmetry is exact: microbiology studies the cell
 and the units below it, so a macrobiology would study the systems built *from*
 biological units the way a cell is built from microbiological ones — **humanity
 standing to the human as the human stands to the cell**. The term takes at face
@@ -162,40 +164,40 @@ Gaia objection.
 The axiom is stated flatly in the second message, in the section titled "Neither
 God nor Soul":
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=32) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={32}> %}
 But all in the universe is living and is in harmony with the infinitely large and
 the infinitely small. The earth is living, like all the planets, and, for the
 little mould that is humanity, it is difficult for you to realize it because of
 the time lag due to the enormous difference of mass which prevents you from
 capturing its palpitations.
-{% end %}
+{% </library> %}
 
-The {% wiki(slug="mass-effect") %}Mass Effect{% end %} explains why the aliveness
+The {% <wiki slug="mass-effect"> %}Mass Effect{% </wiki> %} explains why the aliveness
 is imperceptible — the larger body's clock runs too slow for its cells to
 register — but the assertion itself is straight biology: the Earth *is living*,
 and humanity is "the little mould" upon it, a film of small living things on the
 surface of a larger one. One rung further in, humanity is an organism in its own
-right. {% wiki(slug="yahweh") %}Yahweh{% end %} asks {% wiki(slug="rael") %}Raël{% end %}
+right. {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %} asks {% <wiki slug="rael"> %}Raël{% </wiki> %}
 to hold the picture exactly:
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=2, verse=101) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={2} verse={101}> %}
 It is exactly the same thing for humanity, considering each human to be like a
 cell of the great being in gestation, that is, Humanity.
-{% end %}
+{% </library> %}
 
 And the resource that a science of planetary organisms needs — a population of
 specimens under selection — the canon states as the Elohim's own method. They
 create life "on an infinity of planets"
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=98) %}LWTE 2:98{% end %}),
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={98}> %}LWTE 2:98{% </libref> %}),
 and the outcomes are filtered:
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=25) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={25}> %}
 This is, in a way, a natural selection, on the cosmic scale, of the species
 capable of escaping their planet. Only those who perfectly master their
 aggressiveness can attain this stage. The others self-destruct as soon as their
 scientific and technological level permits them to invent weapons powerful enough
 for that.
-{% end %}
+{% </library> %}
 
 ## The Wheel of Heaven reading
 
@@ -206,7 +208,7 @@ population — the humanities seeded across the cosmos — and that it *does* un
 differential reproduction, filtered by a selection pressure stated with total
 specificity: the capacity to master aggression before acquiring the power to
 self-destruct. The worlds that pass propagate onward along the
-{% wiki(slug="cosmic-chain") %}Cosmic Chain{% end %}; the worlds that fail are
+{% <wiki slug="cosmic-chain"> %}Cosmic Chain{% </wiki> %}; the worlds that fail are
 removed from the population by their own hand. That is not a metaphor for
 selection but a description of it, with a substrate (planetary humanities), a
 variation (their differing wisdom-to-power ratios), and a filter (the maturity
@@ -215,7 +217,7 @@ terms, precisely where the Gaia hypothesis was impossible** — because the cano
 supplies the one resource biology could never find for itself: a breeder,
 standing outside the specimen, with a population of specimens and a record of how
 they run. This is the framework the corpus elsewhere calls
-{% wiki(slug="cosmic-competition") %}Cosmic Competition{% end %}.
+{% <wiki slug="cosmic-competition"> %}Cosmic Competition{% </wiki> %}.
 
 Applied to the present, the mainstream criterion and the canon converge on the
 same diagnosis: a **major transition in individuality caught in the act**. In a
@@ -229,9 +231,9 @@ unfinished is the suppression of *conflict* — the one thing a completed transi
 requires, the reason your cells almost never turn cancer — and its unfinished
 name in the canon is aggression. When the transition fails to master conflict
 before the power to self-destruct arrives, the organism does not mature but
-miscarries: the failure mode the corpus calls {% wiki(slug="samsara") %}saṃsāra{% end %},
+miscarries: the failure mode the corpus calls {% <wiki slug="samsara"> %}saṃsāra{% </wiki> %},
 the wheel begun again. When it succeeds, the result is the
-{% wiki(slug="golden-age") %}Golden Age{% end %}. Biology and canon describe one
+{% <wiki slug="golden-age"> %}Golden Age{% </wiki> %}. Biology and canon describe one
 process and agree on where humanity stands in it: near the hinge, and not yet
 safe.
 
@@ -268,13 +270,13 @@ the framework describes rather than as independent poetic invention.
 - **The Puruṣa Sūkta** (Ṛgveda 10.90) derives the world and the orders of human
   society from the sacrificed body of a primordial cosmic Man — society and cosmos
   as one dismembered organism.
-- **Adam Kadmon**, the primordial cosmic Man of {% wiki(slug="kabbalah") %}Kabbalah{% end %},
+- **Adam Kadmon**, the primordial cosmic Man of {% <wiki slug="kabbalah"> %}Kabbalah{% </wiki> %},
   figures humanity and cosmos as a single anthropic body whose form maps the
   divine emanations.
 - **The Hermetic "as above, so below"** (the Emerald Tablet) states the
   macrocosm–microcosm correspondence between the cosmic body and the human one —
   the same principle the source material assigns to the Star of David of the
-  {% wiki(slug="raelian-symbol-of-infinity") %}Raëlian emblem{% end %}.
+  {% <wiki slug="raelian-symbol-of-infinity"> %}Raëlian emblem{% </wiki> %}.
 - **Thomas Hobbes's *Leviathan*** (1651) draws the commonwealth as "an Artificial
   Man," and **Herbert Spencer's "The Social Organism"** (1860) built a sociology
   on the analogy — while insisting, importantly, that unlike a real body the
@@ -312,7 +314,7 @@ the move by which twentieth-century tyrannies justified spending persons for the
 Society and Its Enemies*. *The Shape of Humanity* cross-examines this at length;
 the entry restates the guardrail rather than re-arguing it. *To describe a whole
 is not to license the dissolution of its parts.* The canon is emphatic on the
-point: {% wiki(slug="infinity") %}the Infinite{% end %} is "infinitely
+point: {% <wiki slug="infinity"> %}the Infinite{% </wiki> %} is "infinitely
 indifferent" to us, so no cosmic body is owed our sacrifice, and the individual's
 life "has only the importance that we give it." The organism macrobiology
 describes matures *by* the free awakening of its cells, one at a time — the
@@ -320,7 +322,7 @@ opposite of the totalitarian body that matures by consuming them.
 
 ## Distinguishing from adjacent concepts
 
-- **vs. {% wiki(slug="astrobiology") %}astrobiology{% end %}.** Astrobiology
+- **vs. {% <wiki slug="astrobiology"> %}astrobiology{% </wiki> %}.** Astrobiology
   studies life *in* the universe at or below our own scale — its origin,
   distribution, and detection. Macrobiology studies life *as* the universe's
   larger living units — the systems for which persons and planets are the cells.
@@ -333,8 +335,8 @@ opposite of the totalitarian body that matures by consuming them.
 - **vs. sociobiology.** Sociobiology explains the social behavior of animals in
   terms of individual fitness; macrobiology treats the social whole as itself the
   individual.
-- **vs. {% wiki(slug="fractal-cosmology") %}Fractal Cosmology{% end %} and
-  {% wiki(slug="mass-effect") %}Mass Effect{% end %}.** Those describe the infinite
+- **vs. {% <wiki slug="fractal-cosmology"> %}Fractal Cosmology{% </wiki> %} and
+  {% <wiki slug="mass-effect"> %}Mass Effect{% </wiki> %}.** Those describe the infinite
   ladder of living scales and the scaling of time along it; macrobiology is the
   study of the living systems on one rung of that ladder — the rung one step above
   the human.

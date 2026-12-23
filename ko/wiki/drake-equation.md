@@ -25,17 +25,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "우리 은하에서 탐지 가능한, 교신하는 외계 문명의 수를 일곱 가지 인자의 곱으로 나타내는 확률 공식"
-formulated_by = "프랭크 드레이크(1930-2022). 1961년 11월 1일 웨스트버지니아주 그린뱅크의 국립 전파천문대에서 최초의 SETI 회의('돌고래 기사단' 모임)를 위해 정식화"
-equation = "N = R* \u00d7 fp \u00d7 ne \u00d7 fl \u00d7 fi \u00d7 fc \u00d7 L"
-parameters = "R*(별의 형성률); fp(행성을 가진 별의 비율); ne(행성을 가진 별 하나당 거주 가능한 행성의 수); fl(생명이 발생하는 거주 가능 행성의 비율); fi(지성이 생기는 비율); fc(탐지 가능한 통신을 하는 비율); L(통신하는 문명의 존속 기간)"
-principal_purpose = "SETI 프로그램이 다루어야 할 질문들을 정리한 의제. '우리의 무지를 정량화하는 방법'(드레이크) — 주로 계산 도구는 아닙니다"
-parameter_constraint_status = "천문학적 항(R*, fp, ne)은 1995년 외계 행성 혁명 이후 잘 제약되어 있으나, 생물학적·문명적 항(fl, fi, fc, L)은 여전히 논쟁 중입니다"
-principal_reformulations = "사라 시거의 생명 지표 방정식(2013), 프랭크–설리번의 고고학적 재정식화(2016), 샌드버그–드렉슬러–오드의 불확실성 분석(2018)"
-principal_framing_question = "페르미 역설(1950): 방정식의 낙관적인 값이 문명으로 가득한 은하를 함축한다면, 왜 우리는 하나도 관측하지 못하는가?"
-corpus_position = "이 체계는 방정식을 건전한 과학으로 다루지만, 그것이 낳는 페르미 역설은 이미 해결된 것으로 읽습니다. 라엘 원전에 보고된 엘로힘과의 접촉은 N을 추정에 맡기지 않고 1보다 큰 값으로 확정합니다"
-distinguished_from = "더 넓은 SETI 프로그램(방정식은 그 일부), 페르미 역설(방정식의 낙관적인 값이 제기하는 질문), 시거 방정식(생명 지표 중심, 2013), 프랭크–설리번 고고학적 방정식(현재가 아닌 과거 문명, 2016)"
-status_in_framework = "Substantive contemporary scientific formulation engaged within corpus framework's broader astrobiology engagement; principal resolution to Fermi Paradox articulated through alliance-contact framework"
+rows = [
+    ["type", "우리 은하에서 탐지 가능한, 교신하는 외계 문명의 수를 일곱 가지 인자의 곱으로 나타내는 확률 공식"],
+    ["formulated_by", "프랭크 드레이크(1930-2022). 1961년 11월 1일 웨스트버지니아주 그린뱅크의 국립 전파천문대에서 최초의 SETI 회의('돌고래 기사단' 모임)를 위해 정식화"],
+    ["equation", "N = R* \u00d7 fp \u00d7 ne \u00d7 fl \u00d7 fi \u00d7 fc \u00d7 L"],
+    ["parameters", "R*(별의 형성률); fp(행성을 가진 별의 비율); ne(행성을 가진 별 하나당 거주 가능한 행성의 수); fl(생명이 발생하는 거주 가능 행성의 비율); fi(지성이 생기는 비율); fc(탐지 가능한 통신을 하는 비율); L(통신하는 문명의 존속 기간)"],
+    ["principal_purpose", "SETI 프로그램이 다루어야 할 질문들을 정리한 의제. '우리의 무지를 정량화하는 방법'(드레이크) — 주로 계산 도구는 아닙니다"],
+    ["parameter_constraint_status", "천문학적 항(R*, fp, ne)은 1995년 외계 행성 혁명 이후 잘 제약되어 있으나, 생물학적·문명적 항(fl, fi, fc, L)은 여전히 논쟁 중입니다"],
+    ["principal_reformulations", "사라 시거의 생명 지표 방정식(2013), 프랭크–설리번의 고고학적 재정식화(2016), 샌드버그–드렉슬러–오드의 불확실성 분석(2018)"],
+    ["principal_framing_question", "페르미 역설(1950): 방정식의 낙관적인 값이 문명으로 가득한 은하를 함축한다면, 왜 우리는 하나도 관측하지 못하는가?"],
+    ["corpus_position", "이 체계는 방정식을 건전한 과학으로 다루지만, 그것이 낳는 페르미 역설은 이미 해결된 것으로 읽습니다. 라엘 원전에 보고된 엘로힘과의 접촉은 N을 추정에 맡기지 않고 1보다 큰 값으로 확정합니다"],
+    ["distinguished_from", "더 넓은 SETI 프로그램(방정식은 그 일부), 페르미 역설(방정식의 낙관적인 값이 제기하는 질문), 시거 방정식(생명 지표 중심, 2013), 프랭크–설리번 고고학적 방정식(현재가 아닌 과거 문명, 2016)"],
+    ["status_in_framework", "Substantive contemporary scientific formulation engaged within corpus framework's broader astrobiology engagement; principal resolution to Fermi Paradox articulated through alliance-contact framework"],
+]
 +++
 
 **The Drake equation** is a formula for estimating the number of communicative
@@ -177,10 +179,10 @@ remained on Earth in continuing relationship with humanity — stayed close to t
 human population and the home world supervised from a distance. On this reading
 the galaxy is not empty; it is discreet.
 
-The equation keeps its value even so. {% claim(type="inferred", id="woh-claim-0067") %}Its four unconstrained terms —
+The equation keeps its value even so. {% <claim type="inferred" id="woh-claim-0067"> %}Its four unconstrained terms —
 f<sub>l</sub>, f<sub>i</sub>, f<sub>c</sub>, and L — describe the *general*
 galactic population, and about that broader census the framework claims no
-special knowledge.{% end %} The Elohim are one known civilization, not a survey of the
+special knowledge.{% </claim> %} The Elohim are one known civilization, not a survey of the
 Milky Way (the corpus reading of the wider field of civilizations is developed in
 [Cosmic Competition](../cosmic-competition/)). The framework resolves Earth's own
 case without pretending to have solved the equation for everyone else's.

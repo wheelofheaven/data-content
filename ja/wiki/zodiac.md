@@ -28,18 +28,20 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "黄道に沿った星座の帯。歳差運動による世界の時代の基礎にある観測上の枠組み"
-definition = "黄道の両側に約8°ずつ広がる天の帯。太陽、月、惑星がその見かけの天体運動で通過する、小さな像(動物、人間、無生物)にちなんで名づけられた十二の星座領域に分けられる"
-the_twelve_signs = "牡羊座(雄羊)、牡牛座(雄牛)、双子座(双子)、蟹座(蟹)、獅子座(獅子)、乙女座(乙女)、天秤座(天秤)、蠍座(蠍)、射手座(射手)、山羊座(海の山羊)、水瓶座(水を運ぶ者)、魚座(魚)"
-six_paired_oppositions = "牡羊座↔天秤座、牡牛座↔蠍座、双子座↔射手座、蟹座↔山羊座、獅子座↔水瓶座、乙女座↔魚座――二重の署名の原則を生む六つの軸"
-ecliptic_basis = "黄道――恒星を背景とした太陽の見かけの年周経路。太陽の周りを回る地球の公転運動によって生じ、天の赤道に対して約23.44°傾いている"
-constellational_basis = "十二の星座は黄道に沿ってさまざまな角度の範囲を占める(現代のIAUの境界。古典的な占星術の用法では理想化された一宮30°)。星座の大きさは等しくない ― 乙女座が最大で、蟹座が最小である"
-mechanism_of_precessional_relevance = "春分点は黄道十二宮を約2,160年に一星座の割合で逆行(西向き)し、歳差運動の時代の連続を生む(山羊座 → 射手座 → 蠍座 → ……→ 魚座 → 水瓶座 → 再び山羊座へ)"
-framework_reading = "エロヒムの工学的道具としての黄道帯 ― 地球での計画のために考案された長期の暦であり、その名称と対をなす対立の構造は、神秘的な慣習ではなく機能的な特徴である"
-zodiacal_names_origin = "コーパスの読解では、黄道の十二の区分を表すエロヒム自身の略記であり、洪水後の文化的伝達を通じて人類の文明に受け継がれ、十二分割の構造を保ったまま変化した"
-distinguished_from = "主流の占星術のトロピカル黄道帯(星座宮は実際の星座ではなく季節上の位置に結びつけられ、歳差運動から切り離されている)。それぞれの枠組みの中で並行する内容を担う、文化横断的な黄道帯の相当物(中国の十二支、インドのナクシャトラの体系、メソアメリカの暦の伝統)。そしてより広い天文学上の星座の集合(IAUの88星座。黄道十二星座はその一部)"
-status_in_framework = "基礎的。黄道帯は世界の時代の年代学を観測と象徴の面から補完するものであり、両者が合わさってコーパスの宇宙的・年代学的な構造を形づくる"
-principal_corpus_treatment = "*timeline.epub*、とくに天秤座の章の「The Zodiacal Framework as Engineering Tool」。ジャン・サンディ、*L'ère du Verseau*(1970年)、モーセによる黄道帯の象徴の使用(*religion zodiacale*)について"
+rows = [
+    ["type", "黄道に沿った星座の帯。歳差運動による世界の時代の基礎にある観測上の枠組み"],
+    ["definition", "黄道の両側に約8°ずつ広がる天の帯。太陽、月、惑星がその見かけの天体運動で通過する、小さな像(動物、人間、無生物)にちなんで名づけられた十二の星座領域に分けられる"],
+    ["the_twelve_signs", "牡羊座(雄羊)、牡牛座(雄牛)、双子座(双子)、蟹座(蟹)、獅子座(獅子)、乙女座(乙女)、天秤座(天秤)、蠍座(蠍)、射手座(射手)、山羊座(海の山羊)、水瓶座(水を運ぶ者)、魚座(魚)"],
+    ["six_paired_oppositions", "牡羊座↔天秤座、牡牛座↔蠍座、双子座↔射手座、蟹座↔山羊座、獅子座↔水瓶座、乙女座↔魚座――二重の署名の原則を生む六つの軸"],
+    ["ecliptic_basis", "黄道――恒星を背景とした太陽の見かけの年周経路。太陽の周りを回る地球の公転運動によって生じ、天の赤道に対して約23.44°傾いている"],
+    ["constellational_basis", "十二の星座は黄道に沿ってさまざまな角度の範囲を占める(現代のIAUの境界。古典的な占星術の用法では理想化された一宮30°)。星座の大きさは等しくない ― 乙女座が最大で、蟹座が最小である"],
+    ["mechanism_of_precessional_relevance", "春分点は黄道十二宮を約2,160年に一星座の割合で逆行(西向き)し、歳差運動の時代の連続を生む(山羊座 → 射手座 → 蠍座 → ……→ 魚座 → 水瓶座 → 再び山羊座へ)"],
+    ["framework_reading", "エロヒムの工学的道具としての黄道帯 ― 地球での計画のために考案された長期の暦であり、その名称と対をなす対立の構造は、神秘的な慣習ではなく機能的な特徴である"],
+    ["zodiacal_names_origin", "コーパスの読解では、黄道の十二の区分を表すエロヒム自身の略記であり、洪水後の文化的伝達を通じて人類の文明に受け継がれ、十二分割の構造を保ったまま変化した"],
+    ["distinguished_from", "主流の占星術のトロピカル黄道帯(星座宮は実際の星座ではなく季節上の位置に結びつけられ、歳差運動から切り離されている)。それぞれの枠組みの中で並行する内容を担う、文化横断的な黄道帯の相当物(中国の十二支、インドのナクシャトラの体系、メソアメリカの暦の伝統)。そしてより広い天文学上の星座の集合(IAUの88星座。黄道十二星座はその一部)"],
+    ["status_in_framework", "基礎的。黄道帯は世界の時代の年代学を観測と象徴の面から補完するものであり、両者が合わさってコーパスの宇宙的・年代学的な構造を形づくる"],
+    ["principal_corpus_treatment", "*timeline.epub*、とくに天秤座の章の「The Zodiacal Framework as Engineering Tool」。ジャン・サンディ、*L'ère du Verseau*(1970年)、モーセによる黄道帯の象徴の使用(*religion zodiacale*)について"],
+]
 +++
 
 The **Zodiac** (Greek: ζῳδιακὸς κύκλος, *zōidiakos kyklos*, "circle of small
@@ -57,10 +59,10 @@ astronomy through Greek systematisation into modern astronomy and astrology
 alike.
 
 The zodiac matters to the Wheel of Heaven framework as the constellational
-backbone of its chronology. {% claim(type="framework", id="woh-claim-0003") %}The twelve signs name the twelve **precessional
+backbone of its chronology. {% <claim type="framework" id="woh-claim-0003"> %}The twelve signs name the twelve **precessional
 ages** — the roughly 2,160-year intervals through which the
 [precession of the equinoxes](../precession/) carries the spring equinox point
-backward around the [Great Year](../great-year/) of about 25,920 years.{% end %} On the
+backward around the [Great Year](../great-year/) of about 25,920 years.{% </claim> %} On the
 framework's reading the zodiac is not a mystical inheritance but an engineering
 instrument: the long-duration calendar the [Elohim](../elohim/) used to organise
 their project on Earth, its names and structure inherited — and mythologised —
@@ -181,18 +183,18 @@ The reading has a scholarly lineage. Its cross-cultural half rests on *Hamlet's
 Mill* (Giorgio de Santillana and Hertha von Dechend, 1969), the study of
 precession encoded in world mythology that the corpus adopts as interpretive
 infrastructure — honestly, as an inferred reading rather than settled
-fact.{{ cite(id="hamlets-mill", text="[1]", title="de Santillana & von Dechend, *Hamlet's Mill* (1969) — precessional content encoded in cross-cultural myth") }}
+fact.{{ <cite id="hamlets-mill" text="[1]" title="de Santillana & von Dechend, *Hamlet's Mill* (1969) — precessional content encoded in cross-cultural myth" /> }}
 Its biblical half draws on **Jean Sendy**, whose *L'ère du Verseau* (1970) reads
 Moses as working through a *religion zodiacale*: aware that the equinox had moved
 from Taurus into Aries, he cast the Golden Calf as a "calf, son of the Bull" —
 the old bull-cult surviving illegitimately into the age of the
-ram.{{ cite(id="the-coming-of-the-gods", text="[2]", title="Sendy, *L'Ère du Verseau* (1970) — Moses and the religion zodiacale; the precessional reading of biblical symbolism") }}
+ram.{{ <cite id="the-coming-of-the-gods" text="[2]" title="Sendy, *L'Ère du Verseau* (1970) — Moses and the religion zodiacale; the precessional reading of biblical symbolism" /> }}
 Sendy carries the same logic into the next age: Christianity as a *religion
 zodiacale* of Pisces, with the fish as its emblem and the Virgin as the paired
 opposite sign. The nineteenth-century "Gospel in the Stars" writers — Frances
 Rolleston, Joseph Seiss, Ethelbert Bullinger — pressed a related case that the
 constellations encode a Hebrew salvation
-narrative;{{ cite(id="mazzaroth-rolleston", text="[3]", title="Rolleston, *Mazzaroth; or, The Constellations* (1862)") }}{{ cite(id="the-gospels-in-the-stars", text="[4]", title="Seiss, *The Gospel in the Stars* (1882)") }}
+narrative;{{ <cite id="mazzaroth-rolleston" text="[3]" title="Rolleston, *Mazzaroth; or, The Constellations* (1862)" /> }}{{ <cite id="the-gospels-in-the-stars" text="[4]" title="Seiss, *The Gospel in the Stars* (1882)" /> }}
 the framework takes their evidence of an old zodiacal-encoding awareness
 seriously without endorsing the Christian reading they built on it. David
 Ulansey's account of the Mithraic *tauroctony* as a star-map of the

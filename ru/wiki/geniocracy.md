@@ -25,16 +25,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Раэлианское учение о правлении; первая из семи Новых заповедей, переданных Ворильону во время контакта в декабре 1973 года"
-principal_source = "*Книга, которая говорит правду* (Ворильон, 1974), шестая глава («Новые заповеди»), раздел «Гениократия»; *Géniocratie* (Ворильон, 1977) — специальное систематическое изложение"
-core_articulation = "«Избирательная демократия», соотносящая политическую правоспособность с измеренным интеллектом: право голоса — для тех, кто превосходит средний уровень населения не менее чем на 10%, право занимать государственные должности — для тех, кто превосходит его не менее чем на 50%"
-position_within_seven_commandments = "Первая Новая заповедь; измерение управления, наряду с Гуманитаризмом, Мировым правительством, Демилитаризацией, Наукой как религией, Развитием телепатии и Метафизическими разъяснениями"
-principal_argument_structure = "Демократия всеобщего избирательного права придаёт каждому голосу равный вес независимо от способности избирателя понимать вопросы; правило большинства часто перевешивает экспертное знание (пример Коперника); метафора клеток тела утверждает, что политическое суждение должно принадлежать тем, кто для него подготовлен; критерий правоспособности даёт психометрическое тестирование"
-distinguished_from = "Демократия всеобщего избирательного права (равный вес всех голосов); аристократия (наследственная власть); плутократия (власть богатства); монархия (единоличный наследственный правитель); теократия (религиозная власть); технократия (специализированная техническая экспертиза, а не общий интеллект); меритократия (доказанные достижения, а не измеренный интеллект)"
-parallel_contemporary_articulations = "Plato's philosopher-kings (*Republic*); Confucian meritocratic civil-service tradition; twentieth-century technocracy movement (Howard Scott); Bertrand Russell's scientific-oligarchy engagement; epistocracy tradition (Jason Brennan, David Estlund); John Stuart Mill's plural-voting proposal; Robert Heinlein's political articulations; Singapore meritocratic-governance experiment"
-mainstream_critical_engagement = "Валидность измерения (Стивен Джей Гулд, *The Mismeasure of Man*); исторические связи с евгеникой (Гальтон и опыт XX века); демократически-эгалитарные возражения (Хабермас, Ролз, Уолцер); практическая реализация и риск захвата"
-status_in_framework = "Основополагающее раэлианское учение об управлении; первая из семи Новых заповедей; направляющий ориентир для эпохи Водолея, а не немедленная реформа"
-principal_corpus_treatment = "*Книга, которая говорит правду* (Ворильон, 1974), шестая глава — основное изложение; *Géniocratie* (Ворильон, 1977) — специальное систематическое изложение; позднейшее осмысление в более широкой рамке Новых заповедей"
+rows = [
+    ["type", "Раэлианское учение о правлении; первая из семи Новых заповедей, переданных Ворильону во время контакта в декабре 1973 года"],
+    ["principal_source", "*Книга, которая говорит правду* (Ворильон, 1974), шестая глава («Новые заповеди»), раздел «Гениократия»; *Géniocratie* (Ворильон, 1977) — специальное систематическое изложение"],
+    ["core_articulation", "«Избирательная демократия», соотносящая политическую правоспособность с измеренным интеллектом: право голоса — для тех, кто превосходит средний уровень населения не менее чем на 10%, право занимать государственные должности — для тех, кто превосходит его не менее чем на 50%"],
+    ["position_within_seven_commandments", "Первая Новая заповедь; измерение управления, наряду с Гуманитаризмом, Мировым правительством, Демилитаризацией, Наукой как религией, Развитием телепатии и Метафизическими разъяснениями"],
+    ["principal_argument_structure", "Демократия всеобщего избирательного права придаёт каждому голосу равный вес независимо от способности избирателя понимать вопросы; правило большинства часто перевешивает экспертное знание (пример Коперника); метафора клеток тела утверждает, что политическое суждение должно принадлежать тем, кто для него подготовлен; критерий правоспособности даёт психометрическое тестирование"],
+    ["distinguished_from", "Демократия всеобщего избирательного права (равный вес всех голосов); аристократия (наследственная власть); плутократия (власть богатства); монархия (единоличный наследственный правитель); теократия (религиозная власть); технократия (специализированная техническая экспертиза, а не общий интеллект); меритократия (доказанные достижения, а не измеренный интеллект)"],
+    ["parallel_contemporary_articulations", "Plato's philosopher-kings (*Republic*); Confucian meritocratic civil-service tradition; twentieth-century technocracy movement (Howard Scott); Bertrand Russell's scientific-oligarchy engagement; epistocracy tradition (Jason Brennan, David Estlund); John Stuart Mill's plural-voting proposal; Robert Heinlein's political articulations; Singapore meritocratic-governance experiment"],
+    ["mainstream_critical_engagement", "Валидность измерения (Стивен Джей Гулд, *The Mismeasure of Man*); исторические связи с евгеникой (Гальтон и опыт XX века); демократически-эгалитарные возражения (Хабермас, Ролз, Уолцер); практическая реализация и риск захвата"],
+    ["status_in_framework", "Основополагающее раэлианское учение об управлении; первая из семи Новых заповедей; направляющий ориентир для эпохи Водолея, а не немедленная реформа"],
+    ["principal_corpus_treatment", "*Книга, которая говорит правду* (Ворильон, 1974), шестая глава — основное изложение; *Géniocratie* (Ворильон, 1977) — специальное систематическое изложение; позднейшее осмысление в более широкой рамке Новых заповедей"],
+]
 +++
 
 **Geniocracy** (from Latin *genius*, "innate ability, natural talent," and
@@ -44,10 +46,10 @@ the first of the seven [New Commandments](../new-commandments/) that
 [Yahweh](../yahweh/) delivered to [Raël](../rael/) (Claude Vorilhon) during the
 December 1973 contact and that Vorilhon recorded in
 [*The Book Which Tells the Truth*](../../library/the-book-which-tells-the-truth/)
-(1974). {% claim(type="framework", id="woh-claim-0032") %}The doctrine proposes what its source calls a "selective democracy": the
+(1974). {% <claim type="framework" id="woh-claim-0032"> %}The doctrine proposes what its source calls a "selective democracy": the
 right to vote reserved for those whose measured intelligence is at least ten
 percent above the population average, and eligibility for public office reserved
-for those at least fifty percent above it.{% end %} Vorilhon set the doctrine out at
+for those at least fifty percent above it.{% </claim> %} Vorilhon set the doctrine out at
 length in a dedicated 1977 book, *Géniocratie* (English: *Geniocracy: Government
 of the People, for the People, by the Geniuses*), and founded the **Movement for
 Worldwide Geniocracy** the same year.

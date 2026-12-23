@@ -91,18 +91,20 @@ author = "Michael S. Heiser"
 date = "2015"
 
 [extra.infobox]
-type = "Author, former senior churchman; principal Anglophone voice of the contemporary paleocontact reading of the Bible"
-full_name = "Paul Anthony Wallis"
-nationality = "British-born; based in Australia"
-prior_career = "Thirty-three years in church-based ministry: Anglican priest, church-planter, 'Church Doctor' (intentional interim minister), theological educator (fifteen years, training pastors in hermeneutics), Archdeacon in the Anglican Church in Australia; earlier books on Celtic spirituality and Eastern Orthodox mysticism"
-turning_point = "A sports injury and enforced convalescence (c. 2019) spent re-reading Genesis from the interlinear Hebrew and Septuagint; the resulting 'anomalies' produced Escaping from Eden (2020) and the end of his church career"
-principal_works = "The Eden Series: *Escaping from Eden* (2020); *The Scars of Eden* (2021); *Echoes of Eden* (2022); *The Eden Conspiracy* (2023); *The Invasion of Eden* (2024); *The Eden Enigma* (2025)"
-method = "Root meanings of key words; theological overlay set aside; mainstream source criticism (documentary hypothesis, C6th-BCE redaction) accepted as platform; comparative triangulation against Mesopotamian, Mesoamerican, African, Pacific, and other traditions"
-media = "The 5th Kind TV (YouTube), through which his conversations with Erich von Däniken, Mauro Biglino, and others are published"
-signature_readings = "elohim = 'the Powerful Ones'; benei elohim = 'the God-like ones' (a distinct species); El Elyon = 'above the others' (the Council's president); El Shaddai = 'the Destroyer'; YHWH as loan word — 'the memory of a sound' — linked by affrication to the Egyptian dragon-name Akhekh; kavod = 'a heavy thing'; ruach = a hovering, wind-making craft; olam = 'the Great Beyond', not 'eternal'; the Seba Hassamayim ('Sky Armies'); bab-el = 'gateway of the Powerful Ones'; Ur of the Chaldees relocated to the Haldi country of Ararat/Urartu"
-relation_to_corpus = "Independent fellow-traveler: converges on the plural Elohim, Eden as installation, the Serpent as dissenting faction, the Flood as council decision; diverges on Yahweh's identity, Jesus's mission, and the survival of a Source-God above the Elohim; never cites the Raëlian source material or Sitchin"
-distinguished_from = "Mauro Biglino (whose Hebrew-translation career Wallis popularizes and extends rather than duplicates); Erich von Däniken (artifact-led popularization rather than text-led philology); Zecharia Sitchin (whose Nibiru apparatus Wallis never adopts); Michael Heiser (who assembles the same divine-council data against all paleocontact readings)"
-status_in_framework = "Registered across the corpus (Eden, Serpent, Lucifer, Satan, Theomachy, and other entries) as 'the principal Anglophone popularizer of the Biglino-adjacent approach'; full-length comparison in the Explainer 'The Archdeacon and the Dragon'"
+rows = [
+    ["type", "Author, former senior churchman; principal Anglophone voice of the contemporary paleocontact reading of the Bible"],
+    ["full_name", "Paul Anthony Wallis"],
+    ["nationality", "British-born; based in Australia"],
+    ["prior_career", "Thirty-three years in church-based ministry: Anglican priest, church-planter, 'Church Doctor' (intentional interim minister), theological educator (fifteen years, training pastors in hermeneutics), Archdeacon in the Anglican Church in Australia; earlier books on Celtic spirituality and Eastern Orthodox mysticism"],
+    ["turning_point", "A sports injury and enforced convalescence (c. 2019) spent re-reading Genesis from the interlinear Hebrew and Septuagint; the resulting 'anomalies' produced Escaping from Eden (2020) and the end of his church career"],
+    ["principal_works", "The Eden Series: *Escaping from Eden* (2020); *The Scars of Eden* (2021); *Echoes of Eden* (2022); *The Eden Conspiracy* (2023); *The Invasion of Eden* (2024); *The Eden Enigma* (2025)"],
+    ["method", "Root meanings of key words; theological overlay set aside; mainstream source criticism (documentary hypothesis, C6th-BCE redaction) accepted as platform; comparative triangulation against Mesopotamian, Mesoamerican, African, Pacific, and other traditions"],
+    ["media", "The 5th Kind TV (YouTube), through which his conversations with Erich von Däniken, Mauro Biglino, and others are published"],
+    ["signature_readings", "elohim = 'the Powerful Ones'; benei elohim = 'the God-like ones' (a distinct species); El Elyon = 'above the others' (the Council's president); El Shaddai = 'the Destroyer'; YHWH as loan word — 'the memory of a sound' — linked by affrication to the Egyptian dragon-name Akhekh; kavod = 'a heavy thing'; ruach = a hovering, wind-making craft; olam = 'the Great Beyond', not 'eternal'; the Seba Hassamayim ('Sky Armies'); bab-el = 'gateway of the Powerful Ones'; Ur of the Chaldees relocated to the Haldi country of Ararat/Urartu"],
+    ["relation_to_corpus", "Independent fellow-traveler: converges on the plural Elohim, Eden as installation, the Serpent as dissenting faction, the Flood as council decision; diverges on Yahweh's identity, Jesus's mission, and the survival of a Source-God above the Elohim; never cites the Raëlian source material or Sitchin"],
+    ["distinguished_from", "Mauro Biglino (whose Hebrew-translation career Wallis popularizes and extends rather than duplicates); Erich von Däniken (artifact-led popularization rather than text-led philology); Zecharia Sitchin (whose Nibiru apparatus Wallis never adopts); Michael Heiser (who assembles the same divine-council data against all paleocontact readings)"],
+    ["status_in_framework", "Registered across the corpus (Eden, Serpent, Lucifer, Satan, Theomachy, and other entries) as 'the principal Anglophone popularizer of the Biglino-adjacent approach'; full-length comparison in the Explainer 'The Archdeacon and the Dragon'"],
+]
 +++
 
 **Paul Anthony Wallis** is an Australian author and former senior churchman
@@ -114,18 +116,18 @@ position from inside the institution most invested in the conventional
 reading: thirty-three years in Anglican ministry, fifteen of them training
 pastors in hermeneutics, ending as an archdeacon in the Anglican Church in
 Australia. Within the contemporary reinterpretive landscape the corpus
-places him beside {% wiki(slug="biglino-method") %}Mauro Biglino{% end %}
+places him beside {% <wiki slug="biglino-method"> %}Mauro Biglino{% </wiki> %}
 as one of the two most consequential living voices of
-{% wiki(slug="neo-euhemerism") %}neo-euhemerism{% end %}, and registers
+{% <wiki slug="neo-euhemerism"> %}neo-euhemerism{% </wiki> %}, and registers
 him across its entries as "the principal Anglophone popularizer of the
 Biglino-adjacent approach."
 
 Wallis's independence is part of his evidential value to this project. A
 full-text search of the six Eden books finds no mention of
-{% wiki(slug="rael") %}Raël{% end %}, of the Raëlian source material, or —
-more surprisingly for the genre — of Zecharia Sitchin. {% claim(type="inferred", id="woh-claim-0042") %}His convergences
+{% <wiki slug="rael"> %}Raël{% </wiki> %}, of the Raëlian source material, or —
+more surprisingly for the genre — of Zecharia Sitchin. {% <claim type="inferred" id="woh-claim-0042"> %}His convergences
 with the framework were reached from the text alone, which is precisely
-what makes them worth mapping.{% end %} The full-length comparison lives in the
+what makes them worth mapping.{% </claim> %} The full-length comparison lives in the
 Explainer [*The Archdeacon and the
 Dragon*](/articles/the-archdeacon-and-the-dragon/); this entry gives the
 biographical and bibliographical record.
@@ -178,7 +180,7 @@ geographically we are spiritually close! We are a good team."
 ## Method
 
 Wallis's method is continuous with the
-{% wiki(slug="biglino-method") %}Biglino Method{% end %} while carrying
+{% <wiki slug="biglino-method"> %}Biglino Method{% </wiki> %} while carrying
 his own emphases. Its elements:
 
 - **Anomalies as portals.** "Anomalies are supposed to be our friends.
@@ -337,8 +339,8 @@ have misunderstood."
 Wallis's argument rests on a small, fixed lexicon of Hebrew and Greek
 words returned to their concrete root senses; the same retranslations
 recur book to book. Several parallel readings the corpus catalogs in the
-{% wiki(slug="list-of-etymological-readings") %}list of etymological
-readings{% end %}; others are distinctively his own.
+{% <wiki slug="list-of-etymological-readings"> %}list of etymological
+readings{% </wiki> %}; others are distinctively his own.
 
 **The plural and the Council**
 
@@ -428,7 +430,7 @@ individuals," and Mauro Biglino's tally of some twenty distinct beings in
 the text.
 
 This is, structurally, the
-{% wiki(slug="council-of-the-eternals") %}Council of the Eternals{% end %} of
+{% <wiki slug="council-of-the-eternals"> %}Council of the Eternals{% </wiki> %} of
 the Raëlian canon — a governing body of the Elohim, deliberating over the
 human project and presided over by one of their number. The convergence
 is striking given Wallis's independence from the source material. The
@@ -469,13 +471,13 @@ overlords. His emblem of the benevolent pole is the Chinese tale of the
 four dragons who "break rank" to bring water to starving humans against
 the sky-emperor's will and are punished for it, buried each beneath a
 mountain. It is the same shape he reads in Genesis 3: the
-{% wiki(slug="serpent") %}Serpent{% end %} is a Council member who
+{% <wiki slug="serpent"> %}Serpent{% </wiki> %} is a Council member who
 performs an "unauthorized upgrade" on humanity and is exiled to Earth for
 it — a dissenting benefactor, not a tempter.
 
 Here Wallis and the canon read the same figure from opposite ends. In the
 Raëlian frame the serpent-and-dragon imagery belongs to
-{% wiki(slug="lucifer") %}Lucifer{% end %}'s faction — the Elohim who
+{% <wiki slug="lucifer"> %}Lucifer{% </wiki> %}'s faction — the Elohim who
 broke the Council's discipline to give humanity the knowledge of its own
 making, were punished for it, and in part remained on Earth to help the
 people they had raised. Wallis's benevolent dragon — the one who breaks
@@ -509,11 +511,11 @@ discourse once we actually get talking."
 
 Beyond the Council polity and the dragon treated above, the convergences
 are specific and load-bearing: the plural Elohim; the
-{% wiki(slug="eden") %}Eden{% end %} enclosure as a managed installation
+{% <wiki slug="eden"> %}Eden{% </wiki> %} enclosure as a managed installation
 near exploitable resources, with the prohibition on the tree a matter of
-policy rather than morality; the {% wiki(slug="serpent") %}Serpent{% end %}
+policy rather than morality; the {% <wiki slug="serpent"> %}Serpent{% </wiki> %}
 as a dissenting member of the making team, exiled to Earth for upgrading
-the humans; the {% wiki(slug="great-flood") %}Flood{% end %} as a council
+the humans; the {% <wiki slug="great-flood"> %}Flood{% </wiki> %} as a council
 decision with a dissenting benefactor forewarning Noah; Babel as the
 destruction of a spacefaring capability; and a monotheizing edit that
 concealed all of it. The corpus's Satan entry additionally credits *The
@@ -524,7 +526,7 @@ Eden serpent with the Job prosecutor.
 The divergences are equally structural, and honestly held. Wallis
 subordinates Yahweh beneath El Elyon and pins the Bible's dragon-imagery
 on him; the corpus keeps Yahweh a man and president of the
-{% wiki(slug="council-of-the-eternals") %}Council of the Eternals{% end %}
+{% <wiki slug="council-of-the-eternals"> %}Council of the Eternals{% </wiki> %}
 (both set out above). Wallis reads Jesus *against* Yahweh; the corpus
 reads Jesus as Yahweh's son and envoy. Wallis retains a Source-God above
 the Powerful Ones; the corpus's ontology has no such being — above the
@@ -532,7 +534,7 @@ Elohim it finds only [the infinite in both
 directions](/articles/the-infinite-in-both-directions/). And where the
 later Eden Series weighs the evidence for exploitation and invasion, the
 corpus reads a project conducted, on the whole, in love, with a
-{% wiki(slug="great-return") %}return{% end %} to be welcomed rather than
+{% <wiki slug="great-return"> %}return{% </wiki> %} to be welcomed rather than
 an occupation to be resisted — a difference that narrows, notably, in
 Wallis's own closing image of contact-as-neighbours. The full argument
 for both lists, with the philological audit of the Akhekh reading, is in

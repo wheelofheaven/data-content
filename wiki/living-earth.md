@@ -25,16 +25,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Foundational cosmological framework; the biological strand of the Infinity–Fractal-Cosmology–Mass-Effect cluster"
-basic_premise = "The Earth and every other planet is a literal living being, and the wider cosmos is alive at every scale of organization"
-core_image = "'The Earth is alive like all the planets, and for the small growth that is humanity, it is difficult to notice this because of the time lag due to the enormous difference in mass, which prevents you from perceiving its palpitations' (Yahweh in *Extra-Terrestrials Took Me to Their Planet*)"
-position_in_framework = "The biological strand of the cosmological cluster: what Infinity, Fractal Cosmology, and Mass Effect describe structurally, Living Earth reads as literally alive"
-relationship_to_mass_effect = "Mass Effect explains why we cannot perceive Earth's life: the mass-and-time gap between Earth and humans is like the gap between us and the atoms of our own bodies"
-relationship_to_fractal_cosmology = "Fractal Cosmology supplies the nested self-similar structure — each scale of the cosmos holds living beings whose own constituents are living beings, without end"
-relationship_to_gaia_hypothesis = "Structurally close to Lovelock's Gaia hypothesis, and the Raëlian statement is contemporaneous with his early work; but Living Earth asserts literal organism-status (strong Gaia) and extends it to all planets and every scale"
-distinguished_from = "Metaphorical 'living Earth' rhetoric (the claim here is literal); weak Gaia (systems-level self-regulation, not a literal organism); panpsychism (consciousness-fundamental, not biological); anthropomorphic Earth-goddess religion (the claim is biological, not devotional)"
-status_in_source_material = "Stated directly by Yahweh in the 'Neither God nor Soul' section of *Extra-Terrestrials Took Me to Their Planet* (1975)"
-principal_text = "*Extra-Terrestrials Took Me to Their Planet* (1975), 'Neither God nor Soul'; *The Book Which Tells the Truth* (1974), 'Mankind: A Disease of the Universe'"
+rows = [
+    ["type", "Foundational cosmological framework; the biological strand of the Infinity–Fractal-Cosmology–Mass-Effect cluster"],
+    ["basic_premise", "The Earth and every other planet is a literal living being, and the wider cosmos is alive at every scale of organization"],
+    ["core_image", "'The Earth is alive like all the planets, and for the small growth that is humanity, it is difficult to notice this because of the time lag due to the enormous difference in mass, which prevents you from perceiving its palpitations' (Yahweh in *Extra-Terrestrials Took Me to Their Planet*)"],
+    ["position_in_framework", "The biological strand of the cosmological cluster: what Infinity, Fractal Cosmology, and Mass Effect describe structurally, Living Earth reads as literally alive"],
+    ["relationship_to_mass_effect", "Mass Effect explains why we cannot perceive Earth's life: the mass-and-time gap between Earth and humans is like the gap between us and the atoms of our own bodies"],
+    ["relationship_to_fractal_cosmology", "Fractal Cosmology supplies the nested self-similar structure — each scale of the cosmos holds living beings whose own constituents are living beings, without end"],
+    ["relationship_to_gaia_hypothesis", "Structurally close to Lovelock's Gaia hypothesis, and the Raëlian statement is contemporaneous with his early work; but Living Earth asserts literal organism-status (strong Gaia) and extends it to all planets and every scale"],
+    ["distinguished_from", "Metaphorical 'living Earth' rhetoric (the claim here is literal); weak Gaia (systems-level self-regulation, not a literal organism); panpsychism (consciousness-fundamental, not biological); anthropomorphic Earth-goddess religion (the claim is biological, not devotional)"],
+    ["status_in_source_material", "Stated directly by Yahweh in the 'Neither God nor Soul' section of *Extra-Terrestrials Took Me to Their Planet* (1975)"],
+    ["principal_text", "*Extra-Terrestrials Took Me to Their Planet* (1975), 'Neither God nor Soul'; *The Book Which Tells the Truth* (1974), 'Mankind: A Disease of the Universe'"],
+]
 +++
 
 **Living Earth** is the Wheel of Heaven corpus's name for a claim the Raëlian
@@ -72,8 +74,8 @@ The reason is the [Mass Effect](../mass-effect/): "Time is, in fact, inversely
 proportional to the mass, or rather to the level of the form of life." A being as
 massive as the Earth lives far more slowly than we do — a single "palpitation"
 might span centuries — so its life is invisible to us for the same reason a red
-blood cell cannot register that it belongs to a person. {% claim(type="speculative", id="woh-claim-0025") %}We stand to the Earth as
-the cells of our body stand to us.{% end %} The absence of any perceptible heartbeat is
+blood cell cannot register that it belongs to a person. {% <claim type="speculative" id="woh-claim-0025"> %}We stand to the Earth as
+the cells of our body stand to us.{% </claim> %} The absence of any perceptible heartbeat is
 exactly what the framework predicts, not evidence against it.
 
 The Earth is one case of a general claim. "Everything in the universe is alive,"
@@ -184,7 +186,7 @@ The strong-Gaia version of the idea drew sharp criticism from neo-Darwinian
 biologists, who argued that natural selection acts on competing individuals and
 genes, not on a single planet that has no population to be selected among and no
 lineage of rival variants. Earth-system science kept the regulatory insight and
-dropped the organism. The corpus's {% wiki(slug="macrobiology") %}macrobiology{% end %}
+dropped the organism. The corpus's {% <wiki slug="macrobiology"> %}macrobiology{% </wiki> %}
 entry answers this objection directly, arguing that the canon supplies exactly what
 the critics find missing — a population of created worlds under a «natural
 selection, on the cosmic scale».

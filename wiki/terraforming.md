@@ -25,13 +25,15 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Planetary-engineering discipline aimed at making other worlds habitable for terrestrial life"
-adjacent_fields = "Astrobiology; planetary science; xenobiology; synthetic biology; geoengineering; climate science"
-term_coined = "Jack Williamson, *Collision Orbit*, 1942 (science-fiction context); Carl Sagan, *Science*, 1961 (scientific context)"
-principal_targets = "Mars (most studied); Venus (more speculative); Moon, Mercury, Jovian and Saturnian moons (variously discussed); free-floating habitats and shell worlds (alternative paraterraforming concepts)"
-foundational_milestones = "Coining of the term (Williamson, 1942); first scientific proposal (Sagan, Venus terraforming via algae, 1961); first Mars terraforming proposal (Sagan, polar-cap vaporisation, 1971); foundational scientific treatments (McKay, 1982 onward; Fogg, *Terraforming*, 1995); CO2-inventory analysis (Jakosky and Edwards, 2018); silica-aerogel paraterraforming (Wordsworth et al., 2019)"
-current_status = "Active research field; no terraforming has been attempted at any scale; full-scale Mars terraforming assessed as infeasible with present technology; localised paraterraforming concepts under active study"
-framework_significance = "The planetary-engineering operations of the first four ages of Genesis 1 — atmospheric separation, water-cycle establishment, continental work, astronomical calibration — are read on the framework as the Elohim's terraforming of Earth during the preparation phase of the Earth project, prior to biological synthesis"
+rows = [
+    ["type", "Planetary-engineering discipline aimed at making other worlds habitable for terrestrial life"],
+    ["adjacent_fields", "Astrobiology; planetary science; xenobiology; synthetic biology; geoengineering; climate science"],
+    ["term_coined", "Jack Williamson, *Collision Orbit*, 1942 (science-fiction context); Carl Sagan, *Science*, 1961 (scientific context)"],
+    ["principal_targets", "Mars (most studied); Venus (more speculative); Moon, Mercury, Jovian and Saturnian moons (variously discussed); free-floating habitats and shell worlds (alternative paraterraforming concepts)"],
+    ["foundational_milestones", "Coining of the term (Williamson, 1942); first scientific proposal (Sagan, Venus terraforming via algae, 1961); first Mars terraforming proposal (Sagan, polar-cap vaporisation, 1971); foundational scientific treatments (McKay, 1982 onward; Fogg, *Terraforming*, 1995); CO2-inventory analysis (Jakosky and Edwards, 2018); silica-aerogel paraterraforming (Wordsworth et al., 2019)"],
+    ["current_status", "Active research field; no terraforming has been attempted at any scale; full-scale Mars terraforming assessed as infeasible with present technology; localised paraterraforming concepts under active study"],
+    ["framework_significance", "The planetary-engineering operations of the first four ages of Genesis 1 — atmospheric separation, water-cycle establishment, continental work, astronomical calibration — are read on the framework as the Elohim's terraforming of Earth during the preparation phase of the Earth project, prior to biological synthesis"],
+]
 +++
 
 **Terraforming** is the deliberate large-scale modification of a planet, moon, or other celestial body to make its environmental conditions habitable for terrestrial life — most often with reference to making the body habitable for unmodified humans, but increasingly with reference to making it habitable for any class of Earth-derived organisms. The term is constructed from the Latin *terra* (earth) and the English verb *to form*, meaning literally *to make Earth-like*. It is the planetary-scale counterpart of the climate-engineering and geoengineering proposals that have been developed for the management of Earth's own climate, and it draws on the same atmospheric, geological, and ecological sciences applied at the much larger scale of complete planetary transformation.
@@ -239,7 +241,7 @@ The framework reading of the first four *yamim* as terraforming operations carri
 
 The convergence reading that the [life engineering](../life-engineering/) entry develops for the biological side of the source material's account is partially applicable to the terraforming side, but with substantial differences in current state.
 
-{% claim(type="inferred", id="woh-claim-0065") %}On the biological side, the convergence is strong: contemporary terrestrial life engineering is developing capabilities that match, at the lower bound of scale, the capabilities the source material attributes to the Elohim.{% end %} The convergence at the level of methodology and the convergence at the level of scale (treated in the synthetic-biology and synthetic-genomics entries respectively) together constitute the framework's principal evidence for the convergence reading.
+{% <claim type="inferred" id="woh-claim-0065"> %}On the biological side, the convergence is strong: contemporary terrestrial life engineering is developing capabilities that match, at the lower bound of scale, the capabilities the source material attributes to the Elohim.{% </claim> %} The convergence at the level of methodology and the convergence at the level of scale (treated in the synthetic-biology and synthetic-genomics entries respectively) together constitute the framework's principal evidence for the convergence reading.
 
 On the terraforming side, the convergence is more limited. Contemporary terrestrial terraforming science has not yet developed the capability to terraform a planet, even in principle. The science has, however, developed the conceptual framework within which terraforming would be understood — the categories of operations (atmospheric engineering, hydrospheric engineering, continental engineering, astronomical calibration), the timescales, the energy requirements, the limits. The contemporary terrestrial discipline is, in this sense, the *theoretical* counterpart of the operational capability the source material attributes to the Elohim. The gap between theoretical understanding and operational capability is substantial, but the theoretical framework is established.
 

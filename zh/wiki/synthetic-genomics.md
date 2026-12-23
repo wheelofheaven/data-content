@@ -26,14 +26,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "生命工程中关注全基因组设计与合成的工程分支学科"
-parent_field = "生命工程"
-sister_fields = "基因工程；合成生物学；异种生物学"
-distinguishing_feature = "在完整基因组的尺度上运作，而非子系统或单基因尺度"
-foundational_milestones = "化学合成噬菌体 φX174 基因组（Smith、Hutchison 与 Venter，2003）；合成 *Mycoplasma genitalium* 基因组（Gibson 等，2008）；JCVI-syn1.0——第一个拥有完全合成基因组的细胞（Gibson 等，2010）；JCVI-syn3.0——第一个最小合成细胞，473 个基因（Hutchison 等，2016）；JCVI-syn3A——稳定化的最小细胞平台（Pelletier 等，2021）；Sc2.0——合成 *Saccharomyces cerevisiae* 基因组（国际联合体，2011 年至今）"
-key_techniques = "合成寡核苷酸的分级组装；基因组移植；以酵母为 DNA 组装宿主；全染色体合成"
-current_status = "活跃的科学学科；完整的细菌基因组如今已可常规合成；真核基因组的工作正在进行；多细胞生物基因组的合成尚未实现"
-framework_significance = "其作业尺度——依据设计序列构建完整生物体——与原始材料所描述的耶洛因工作尺度最直接吻合的分支学科"
+rows = [
+    ["type", "生命工程中关注全基因组设计与合成的工程分支学科"],
+    ["parent_field", "生命工程"],
+    ["sister_fields", "基因工程；合成生物学；异种生物学"],
+    ["distinguishing_feature", "在完整基因组的尺度上运作，而非子系统或单基因尺度"],
+    ["foundational_milestones", "化学合成噬菌体 φX174 基因组（Smith、Hutchison 与 Venter，2003）；合成 *Mycoplasma genitalium* 基因组（Gibson 等，2008）；JCVI-syn1.0——第一个拥有完全合成基因组的细胞（Gibson 等，2010）；JCVI-syn3.0——第一个最小合成细胞，473 个基因（Hutchison 等，2016）；JCVI-syn3A——稳定化的最小细胞平台（Pelletier 等，2021）；Sc2.0——合成 *Saccharomyces cerevisiae* 基因组（国际联合体，2011 年至今）"],
+    ["key_techniques", "合成寡核苷酸的分级组装；基因组移植；以酵母为 DNA 组装宿主；全染色体合成"],
+    ["current_status", "活跃的科学学科；完整的细菌基因组如今已可常规合成；真核基因组的工作正在进行；多细胞生物基因组的合成尚未实现"],
+    ["framework_significance", "其作业尺度——依据设计序列构建完整生物体——与原始材料所描述的耶洛因工作尺度最直接吻合的分支学科"],
+]
 +++
 
 **Synthetic genomics** is the branch of [life engineering](../life-engineering/) concerned with the design, chemical synthesis, and assembly of complete genomes or large portions of genomes — the construction of an organism's entire hereditary material from designed sequence rather than from the modification of existing biological templates. It is the most ambitious wing of contemporary life engineering and the one whose scale of operation most directly approaches the scale at which the Raëlian source material describes the work of the Elohim civilisation. Where [synthetic biology](../synthetic-biology/) more broadly operates at the level of sub-systems and components, and where [genetic engineering](../genetic-engineering/) operates at the level of modifications to existing genomes, synthetic genomics operates at the level of the genome itself.
@@ -247,7 +249,7 @@ The source material describes plant cells created from chemical products (TBWTT-
 
 Contemporary terrestrial synthetic genomics is the sub-discipline that operates at the same scale, at the lower bound. The JCVI minimal cells are whole organisms constructed from designed DNA; the Sc2.0 yeast is a whole eukaryotic organism whose genome has been systematically redesigned and synthesised; the broader synthetic-genomics programme is the discipline whose scale of operation most directly matches the scale at which the source material describes the Elohim's work.
 
-The framework reads this scale match as one of the structural features of the convergence between contemporary terrestrial capability and the source material's account. {% claim(type="inferred", id="woh-claim-0065") %}The convergence is not merely that humanity is doing some kind of biological engineering; the convergence is that humanity is doing biological engineering *at the scale* the source material attributes to the Elohim — beginning with single-cell organisms, with the trajectory pointing toward larger scales.{% end %}
+The framework reads this scale match as one of the structural features of the convergence between contemporary terrestrial capability and the source material's account. {% <claim type="inferred" id="woh-claim-0065"> %}The convergence is not merely that humanity is doing some kind of biological engineering; the convergence is that humanity is doing biological engineering *at the scale* the source material attributes to the Elohim — beginning with single-cell organisms, with the trajectory pointing toward larger scales.{% </claim> %}
 
 ### The constructive epistemology at organism scale
 

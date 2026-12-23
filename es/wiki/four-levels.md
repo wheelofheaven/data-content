@@ -25,22 +25,24 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Marco ético-práctico; el correlato práctico de la cosmología del Infinito, la Cosmología fractal y la Tierra viva"
-basic_premise = "En toda situación, las cosas deben sopesarse según cuatro niveles —el Infinito, los Elohim, la sociedad humana y el propio individuo— considerados a la vez, con el amor como constante"
-the_four_levels = "Nivel 1: el Infinito (perspectiva cósmica); Nivel 2: los Elohim (los creadores); Nivel 3: la sociedad humana (lo colectivo); Nivel 4: el propio individuo (el sentido personal)"
-operational_character = "Multiperspectivista, no jerárquico: los cuatro niveles se sostienen a la vez, con el amor como constante integradora"
-hierarchical_asymmetry = "Los niveles no tienen el mismo peso: «el plano más importante es el que tiene relación con el infinito; es con relación a este plano que hay que juzgar todas las cosas». El Infinito orienta los otros tres en lugar de anularlos"
-tension_resolution_function = "Each level addresses specific failure-modes the other levels can produce when isolated: Level 1 prevents anxious self-importance; Level 2 prevents nihilism; Level 3 prevents solipsism; Level 4 prevents collective-tyranny"
-position_in_framework = "La vertiente ético-práctica del grupo cosmológico (Infinito, Cosmología fractal, Efecto de masa, Tierra viva): la regla que convierte esa cosmología en una guía para la vida"
-distinguished_from = "Las escalas jerárquicas de valores (los valores superiores anulan a los inferiores); los purusharthas hindúes (cuatro fines de la vida, no cuatro ángulos de evaluación); los círculos de interés estoicos (ampliación del alcance, no juicio en varios niveles); el cálculo del altruismo eficaz; el cosmicismo lovecraftiano (la escala cósmica leída como desesperación)"
-status_in_source_material = "Expuesto directamente por Yahvé en la sección «La humanidad» de «Las claves» en *Los extraterrestres me llevaron a su planeta* (1975), con una reformulación nivel por nivel en las preguntas frecuentes de *Mensaje de los Diseñadores*"
-principal_text = "*Los extraterrestres me llevaron a su planeta* (1975), capítulo «Las claves», sección «La humanidad»; el pasaje «¿Cuál es el sentido de la vida?» en *Mensaje de los Diseñadores*"
+rows = [
+    ["type", "Marco ético-práctico; el correlato práctico de la cosmología del Infinito, la Cosmología fractal y la Tierra viva"],
+    ["basic_premise", "En toda situación, las cosas deben sopesarse según cuatro niveles —el Infinito, los Elohim, la sociedad humana y el propio individuo— considerados a la vez, con el amor como constante"],
+    ["the_four_levels", "Nivel 1: el Infinito (perspectiva cósmica); Nivel 2: los Elohim (los creadores); Nivel 3: la sociedad humana (lo colectivo); Nivel 4: el propio individuo (el sentido personal)"],
+    ["operational_character", "Multiperspectivista, no jerárquico: los cuatro niveles se sostienen a la vez, con el amor como constante integradora"],
+    ["hierarchical_asymmetry", "Los niveles no tienen el mismo peso: «el plano más importante es el que tiene relación con el infinito; es con relación a este plano que hay que juzgar todas las cosas». El Infinito orienta los otros tres en lugar de anularlos"],
+    ["tension_resolution_function", "Each level addresses specific failure-modes the other levels can produce when isolated: Level 1 prevents anxious self-importance; Level 2 prevents nihilism; Level 3 prevents solipsism; Level 4 prevents collective-tyranny"],
+    ["position_in_framework", "La vertiente ético-práctica del grupo cosmológico (Infinito, Cosmología fractal, Efecto de masa, Tierra viva): la regla que convierte esa cosmología en una guía para la vida"],
+    ["distinguished_from", "Las escalas jerárquicas de valores (los valores superiores anulan a los inferiores); los purusharthas hindúes (cuatro fines de la vida, no cuatro ángulos de evaluación); los círculos de interés estoicos (ampliación del alcance, no juicio en varios niveles); el cálculo del altruismo eficaz; el cosmicismo lovecraftiano (la escala cósmica leída como desesperación)"],
+    ["status_in_source_material", "Expuesto directamente por Yahvé en la sección «La humanidad» de «Las claves» en *Los extraterrestres me llevaron a su planeta* (1975), con una reformulación nivel por nivel en las preguntas frecuentes de *Mensaje de los Diseñadores*"],
+    ["principal_text", "*Los extraterrestres me llevaron a su planeta* (1975), capítulo «Las claves», sección «La humanidad»; el pasaje «¿Cuál es el sentido de la vida?» en *Mensaje de los Diseñadores*"],
+]
 +++
 
-{% claim(type="framework", id="woh-claim-0041") %}**Four Levels** is the name the Wheel of Heaven corpus gives to a rule stated by
+{% <claim type="framework" id="woh-claim-0041"> %}**Four Levels** is the name the Wheel of Heaven corpus gives to a rule stated by
 [Yahweh](../yahweh/) in the Raëlian source texts: that any situation should be
 weighed against four frames of reference at once — infinity, the
-[Elohim](../elohim/) who created us, human society, and the individual self.{% end %} The
+[Elohim](../elohim/) who created us, human society, and the individual self.{% </claim> %} The
 rule first appears in the "Humanity" section of "The Keys," in
 *Extra-Terrestrials Took Me to Their Planet* (1975):
 

@@ -27,19 +27,21 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "假說性的宇宙論框架；闡述宇宙在無限的尺度層級中具有空間自相似結構的概念"
-basic_premise = "宇宙在各尺度上表現出自相似性，相同的基本組織模式在每一個考察尺度上反覆出現，向兩個方向無限延伸，既找不到底，也找不到頂"
-core_image = "地球不過是一個巨大存在之手的原子之原子中的一個粒子，那存在凝望著一片星空，而這星空又構成另一個更巨大存在的手、腹或腳，那更巨大的存在又置身於一片天空之下，如此類推，以至無窮"
-domain = "宇宙組織的所有尺度，從次原子尺度（依源典的主張，我們原子之原子上存在著智慧生命），經過人類尺度，到行星、恆星、星系、星系際尺度及更遠"
-mathematical_status = "在結構上與數學分形詞彙相符（曼德博，1975 年起）；在本文集中尚未正式數學化；主要透過源典段落與本文集的詮釋闡發來表述"
-relationship_to_mainstream_cosmology = "有別於主流大霹靂宇宙學中以宇宙學原理為基礎的均勻性與各向同性框架；位於當代宇宙學辯論中具爭議的分形宇宙學一方（Pietronero、Coleman-Pietronero、Baryshev）；依本框架的解讀，大霹靂至多是我們可觀測區域的開端，而非存在本身的開端"
-relationship_to_mass_effect = "姊妹框架；分形宇宙學處理宇宙自相似性的空間維度；質量效應處理時間維度；兩者皆在更廣的無限框架中運作"
-distinguished_from = "主流大霹靂宇宙論（主張大尺度上的均勻與各向同性，而非分形自相似）；單獨的質量效應框架（時間維度而非空間維度）；更廣的無限框架（將分形宇宙學包含為其中一個具體維度）；各種主流多重宇宙提案（主張特定的多宇宙結構，而非本框架所闡述的開放式層級自相似結構）"
-status_in_source_material = "明確；雷爾派來源材料在多處段落中闡述了無限的層級結構，而語料以 *分形宇宙學* 作為技術名稱，反映了與後來發展出的數學詞彙之間的契合"
-principal_text = "*外星人帶我到他們的行星*（沃里隆／雷爾，1975），論無限層級的多處段落；*歡迎外星人*（1979），〈誰創造了創造者的創造者？〉及多處問答段落；Wheel of Heaven 文集在 *timeline.epub* 中的結語處理"
+rows = [
+    ["type", "假說性的宇宙論框架；闡述宇宙在無限的尺度層級中具有空間自相似結構的概念"],
+    ["basic_premise", "宇宙在各尺度上表現出自相似性，相同的基本組織模式在每一個考察尺度上反覆出現，向兩個方向無限延伸，既找不到底，也找不到頂"],
+    ["core_image", "地球不過是一個巨大存在之手的原子之原子中的一個粒子，那存在凝望著一片星空，而這星空又構成另一個更巨大存在的手、腹或腳，那更巨大的存在又置身於一片天空之下，如此類推，以至無窮"],
+    ["domain", "宇宙組織的所有尺度，從次原子尺度（依源典的主張，我們原子之原子上存在著智慧生命），經過人類尺度，到行星、恆星、星系、星系際尺度及更遠"],
+    ["mathematical_status", "在結構上與數學分形詞彙相符（曼德博，1975 年起）；在本文集中尚未正式數學化；主要透過源典段落與本文集的詮釋闡發來表述"],
+    ["relationship_to_mainstream_cosmology", "有別於主流大霹靂宇宙學中以宇宙學原理為基礎的均勻性與各向同性框架；位於當代宇宙學辯論中具爭議的分形宇宙學一方（Pietronero、Coleman-Pietronero、Baryshev）；依本框架的解讀，大霹靂至多是我們可觀測區域的開端，而非存在本身的開端"],
+    ["relationship_to_mass_effect", "姊妹框架；分形宇宙學處理宇宙自相似性的空間維度；質量效應處理時間維度；兩者皆在更廣的無限框架中運作"],
+    ["distinguished_from", "主流大霹靂宇宙論（主張大尺度上的均勻與各向同性，而非分形自相似）；單獨的質量效應框架（時間維度而非空間維度）；更廣的無限框架（將分形宇宙學包含為其中一個具體維度）；各種主流多重宇宙提案（主張特定的多宇宙結構，而非本框架所闡述的開放式層級自相似結構）"],
+    ["status_in_source_material", "明確；雷爾派來源材料在多處段落中闡述了無限的層級結構，而語料以 *分形宇宙學* 作為技術名稱，反映了與後來發展出的數學詞彙之間的契合"],
+    ["principal_text", "*外星人帶我到他們的行星*（沃里隆／雷爾，1975），論無限層級的多處段落；*歡迎外星人*（1979），〈誰創造了創造者的創造者？〉及多處問答段落；Wheel of Heaven 文集在 *timeline.epub* 中的結語處理"],
+]
 +++
 
-**Fractal Cosmology** is the Wheel of Heaven corpus's name for the spatially self-similar structure of the cosmos across an infinite hierarchy of scales. The framework holds that **the cosmos exhibits self-similarity across scales, with the same fundamental patterns of organization recurring at every scale of examination, indefinitely in both directions without finding any bottom or any top**. Its source warrant is the Yahweh-delivered passages in *Extra-Terrestrials Took Me to Their Planet* (1975) and the later Raëlian material; the corpus adopts *fractal cosmology* as a technical designation because the structure aligns with the fractal vocabulary Benoît Mandelbrot was developing in the same period the material was delivered. It is the **spatial dimension** of the broader Infinity framework, with the **{% wiki(slug="mass-effect") %}Mass Effect{% end %}** framework as the corresponding **temporal dimension**.
+**Fractal Cosmology** is the Wheel of Heaven corpus's name for the spatially self-similar structure of the cosmos across an infinite hierarchy of scales. The framework holds that **the cosmos exhibits self-similarity across scales, with the same fundamental patterns of organization recurring at every scale of examination, indefinitely in both directions without finding any bottom or any top**. Its source warrant is the Yahweh-delivered passages in *Extra-Terrestrials Took Me to Their Planet* (1975) and the later Raëlian material; the corpus adopts *fractal cosmology* as a technical designation because the structure aligns with the fractal vocabulary Benoît Mandelbrot was developing in the same period the material was delivered. It is the **spatial dimension** of the broader Infinity framework, with the **{% <wiki slug="mass-effect"> %}Mass Effect{% </wiki> %}** framework as the corresponding **temporal dimension**.
 
 The framework's central image is the source's formulation: *"The Earth is but a particle of the atom of the atoms of the hand of a gigantic being, who contemplates a starlit sky which composes the hand, the stomach or the foot of a being even more gigantic, who finds himself under a sky, etc., etc., ad infinitum."* The observable universe — the galaxies of the night sky, the cosmic microwave background at its furthest reach — is, on this reading, a fragment of a single atom in the body of a vastly larger being we cannot perceive, who is in turn one figure in a still vaster world of countless such beings. The pattern runs the other way too: the atoms of our own bodies contain beings whose worlds we cannot perceive, all the way down without bottom. The corpus takes this not as poetic metaphor but as cosmological description — the same patterns of organization (gravitational structure, particle and energy interactions, the emergence of life and consciousness in suitable environments) recurring at scales that differ by staggering factors.
 
@@ -156,7 +158,7 @@ The framework's central image appears in the "Who Created the Creator of the Cre
 
 > *"Once we have attained sufficient open-mindedness, we can understand that in space the Earth is but a particle of the atom of the atoms of the hand of a gigantic being, who contemplates a starlit sky which composes the hand, the stomach or the foot of a being even more gigantic, who finds himself under a sky, etc., etc., ad infinitum. The same process applies for the infinitely small. On the atom of the atoms of our hands, there exist intelligent beings for whom these particles are planets and stars, and these beings are composed of atoms of which the particles are the stars and the planets on which there are intelligent beings, etc., etc., also to infinity."*
 
-The image is symmetric. {% claim(type="framework", id="woh-claim-0023") %}Downward, the atoms of our hands contain intelligent beings whose atoms contain still smaller beings, indefinitely. Upward, Earth is a particle of an atom of an atom of a gigantic being who is one figure in a vastly larger world, indefinitely.{% end %} There is no privileged scale and no asymmetry between the directions, and the source's "etc., etc., ad infinitum" and "etc., etc., also to infinity" register the recursion as open-ended rather than fixed at any number of levels.
+The image is symmetric. {% <claim type="framework" id="woh-claim-0023"> %}Downward, the atoms of our hands contain intelligent beings whose atoms contain still smaller beings, indefinitely. Upward, Earth is a particle of an atom of an atom of a gigantic being who is one figure in a vastly larger world, indefinitely.{% </claim> %} There is no privileged scale and no asymmetry between the directions, and the source's "etc., etc., ad infinitum" and "etc., etc., also to infinity" register the recursion as open-ended rather than fixed at any number of levels.
 
 ### The mini-world thought experiment
 

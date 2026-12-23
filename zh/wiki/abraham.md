@@ -28,19 +28,21 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "圣经人物；伊甸血统的族长，经所多玛事件后的议会忠诚考验得到验证；三大亚伯拉罕宗教及巴哈伊信仰的始祖"
-hebrew_name = "אַבְרָהָם（Avraham，「多国之父」）；原名 אַבְרָם（Avram，「尊贵之父」）"
-arabic_name = "إبراهيم (Ibrāhīm)"
-biblical_dating = "文集年表中的金牛座—白羊座交界（金牛座时代晚期，按主流传统年表约公元前 2000–1900 年）；《创世记》记载亚伯拉罕在 lekh lekha 呼召时 75 岁（创 12:4），以撒出生时 100 岁（创 21:5），去世时 175 岁（创 25:7）"
-principal_biblical_location = "创世记 11:26–25:18；后续提及见出埃及记 3:6–15、约书亚记 24:2–3、以赛亚书 41:8、51:2、诗篇 105:6–9、马太福音 1:1–2、路加福音 3:34、罗马书 4 章、加拉太书 3 章、希伯来书 11:8–19、雅各书 2:21–23"
-principal_source = "《揭示真相之书》（沃里隆，1974），「真实」一章，「亚伯拉罕的献祭」一节；汇编本 《来自设计者的信息》（2005）；*timeline.epub*——文集的展开论述，主要见于金牛座时代一章第 VIII、IX 节"
-core_corpus_articulation = "所多玛事件后议会招募与验证的人物；经考验其忠诚，衰减的伊甸血统人口围绕他重新组织；白羊座时代复兴计划的始祖"
-covenant_role = "亚伯拉罕之约（创世记 15、17 章）：土地应许（从尼罗河到幼发拉底河）；后裔应许（多如星辰与海沙）；割礼（*brit milah*）作为以身体标记为凭的立约制度"
-loyalty_test = "阿克达／以撒献祭（创世记 22 章）——由来访官员执行的正式议会忠诚考验；希伯来文 *nissah*（「试验」）自首节起即为该事件定调；*ki atah yadati*（「现在我知道了」）印证了实证考察的框架"
-key_figures = "撒拉（妻子，以撒之母）；夏甲（埃及使女，以实玛利之母）；以撒（经撒拉所出的立约之子）；以实玛利（经夏甲所出的阿拉伯血统之子）；基土拉（撒拉之后的第三位妻子；另生六子，包括米甸）；罗得（侄子，所多玛幸存者）"
-three_faiths_status = "犹太教的始祖（经以撒）、基督教的始祖（经以撒，借耶稣家谱）、伊斯兰教的始祖（经以实玛利，作为易卜拉欣、原初一神信仰者哈尼夫）、巴哈伊信仰的始祖（经基土拉血统至巴哈欧拉）"
-distinguished_from = "主流的「唯一忠信个人」解读；远古外星人理论的其他解读（西琴、比利诺）；主流圣经学界的底本假说来源批判解读；将族长叙事视为晚期文学创作的极简主义历史批判研究（Van Seters）"
-status_in_framework = "金牛座—白羊座过渡期的奠基人物；经过考验的始祖；所多玛毁灭后复兴计划的主要创立者；白羊座时代伊甸血统政治—宗教格局的结构性开创者"
+rows = [
+    ["type", "圣经人物；伊甸血统的族长，经所多玛事件后的议会忠诚考验得到验证；三大亚伯拉罕宗教及巴哈伊信仰的始祖"],
+    ["hebrew_name", "אַבְרָהָם（Avraham，「多国之父」）；原名 אַבְרָם（Avram，「尊贵之父」）"],
+    ["arabic_name", "إبراهيم (Ibrāhīm)"],
+    ["biblical_dating", "文集年表中的金牛座—白羊座交界（金牛座时代晚期，按主流传统年表约公元前 2000–1900 年）；《创世记》记载亚伯拉罕在 lekh lekha 呼召时 75 岁（创 12:4），以撒出生时 100 岁（创 21:5），去世时 175 岁（创 25:7）"],
+    ["principal_biblical_location", "创世记 11:26–25:18；后续提及见出埃及记 3:6–15、约书亚记 24:2–3、以赛亚书 41:8、51:2、诗篇 105:6–9、马太福音 1:1–2、路加福音 3:34、罗马书 4 章、加拉太书 3 章、希伯来书 11:8–19、雅各书 2:21–23"],
+    ["principal_source", "《揭示真相之书》（沃里隆，1974），「真实」一章，「亚伯拉罕的献祭」一节；汇编本 《来自设计者的信息》（2005）；*timeline.epub*——文集的展开论述，主要见于金牛座时代一章第 VIII、IX 节"],
+    ["core_corpus_articulation", "所多玛事件后议会招募与验证的人物；经考验其忠诚，衰减的伊甸血统人口围绕他重新组织；白羊座时代复兴计划的始祖"],
+    ["covenant_role", "亚伯拉罕之约（创世记 15、17 章）：土地应许（从尼罗河到幼发拉底河）；后裔应许（多如星辰与海沙）；割礼（*brit milah*）作为以身体标记为凭的立约制度"],
+    ["loyalty_test", "阿克达／以撒献祭（创世记 22 章）——由来访官员执行的正式议会忠诚考验；希伯来文 *nissah*（「试验」）自首节起即为该事件定调；*ki atah yadati*（「现在我知道了」）印证了实证考察的框架"],
+    ["key_figures", "撒拉（妻子，以撒之母）；夏甲（埃及使女，以实玛利之母）；以撒（经撒拉所出的立约之子）；以实玛利（经夏甲所出的阿拉伯血统之子）；基土拉（撒拉之后的第三位妻子；另生六子，包括米甸）；罗得（侄子，所多玛幸存者）"],
+    ["three_faiths_status", "犹太教的始祖（经以撒）、基督教的始祖（经以撒，借耶稣家谱）、伊斯兰教的始祖（经以实玛利，作为易卜拉欣、原初一神信仰者哈尼夫）、巴哈伊信仰的始祖（经基土拉血统至巴哈欧拉）"],
+    ["distinguished_from", "主流的「唯一忠信个人」解读；远古外星人理论的其他解读（西琴、比利诺）；主流圣经学界的底本假说来源批判解读；将族长叙事视为晚期文学创作的极简主义历史批判研究（Van Seters）"],
+    ["status_in_framework", "金牛座—白羊座过渡期的奠基人物；经过考验的始祖；所多玛毁灭后复兴计划的主要创立者；白羊座时代伊甸血统政治—宗教格局的结构性开创者"],
+]
 +++
 
 **Abraham** (Hebrew אַבְרָהָם, *Avraham*; Arabic إبراهيم, *Ibrāhīm*) is the founding
@@ -101,16 +103,16 @@ operation mounted after a period of collapse, and reads its details
 operationally.
 
 **Abraham as recruitment.** The *lekh lekha* call is read as a recruitment: after
-{% claim(type="framework", id="woh-claim-0062") %}the destruction of the rebel centre at Sodom, a verified-loyal figure was needed
-around whom the surviving Eden lineage could be reorganised.{% end %} The promise of "a
+{% <claim type="framework" id="woh-claim-0062"> %}the destruction of the rebel centre at Sodom, a verified-loyal figure was needed
+around whom the surviving Eden lineage could be reorganised.{% </claim> %} The promise of "a
 great nation" is read as the charter of that reorganisation rather than as a
 reward for private piety. On this reading Abraham is chosen for reliability, not
 for uniqueness of faith.
 
-**The covenant as a political program.** {% claim(type="speculative", id="woh-claim-0045") %}The land-and-descendants covenant is
+**The covenant as a political program.** {% <claim type="speculative" id="woh-claim-0045"> %}The land-and-descendants covenant is
 read as the founding instrument of the [Alliance](../the-alliance/) — a durable
 arrangement, in the line of the earlier [Noahic covenant](../noahic-covenant/),
-by which a human lineage is cultivated over generations.{% end %} The circumcision sign of
+by which a human lineage is cultivated over generations.{% </claim> %} The circumcision sign of
 Genesis 17 is read as the covenant's marker of membership.
 
 **The Mamre visitation.** The three visitors of Genesis 18, who eat, are addressed

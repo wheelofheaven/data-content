@@ -25,16 +25,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "정부가 UAP 조사와 이른바 접촉을 은폐해 왔는지에 관한 논쟁적 문제. 2017–2024년 공개 물결로 첨예해졌습니다"
-documented_governmental_programs = "Project Sign 1947-1949; Project Grudge 1949-1952; Robertson Panel 1953; Project Blue Book 1952-1969; Condon Report 1968; AAWSAP 2008-2010; AATIP 2007-2012; UAP Task Force 2020-2022; AARO 2022-present"
-principal_2017_2024_disclosure_events = "NYT AATIP 보도(2017년 12월 16일), 국방부의 해군 영상 FLIR1, Gimbal, GoFast 공개(2020년 4월 27일), ODNI 예비 평가(2021년 6월 25일), 데이비드 그러시가 출석한 의회 청문회(2023년 7월 26일), NASA UAP 독립 연구팀 보고서(2023년 9월 14일), 후속 청문회(2024년 11월 13일)"
-principal_whistleblowers = "David Grusch (2023 congressional testimony under oath; principal contemporary); Bob Lazar (1989-present; S-4 reverse-engineering claims); Robert Salas (1967 Malmstrom case); Phil Schneider (1995 lectures); Clifford Stone; Steven Greer (Disclosure Project 1993-present)"
-principal_historical_scholarship = "리처드 돌런, UFOs and the National Security State(2000, 2009). 레슬리 킨, UFOs: Generals, Pilots, and Government Officials Go on the Record(2010). 루이스 엘리존도, Imminent(2024)"
-contested_document_tradition = "1988년 FBI가 조작으로 판정한 마제스틱 12(MJ-12) 문서. 이후의 유출 문서 전통(프로젝트 아쿠아리우스, SOM 1-01)"
-principal_nuclear_facility_cases = "1967년 맘스트롬 공군기지의 미니트맨 정지 사건(로버트 살라스), 약 150건을 기록한 로버트 헤이스팅스의 UFOs and Nukes, 2010년 내셔널 프레스 클럽 브리핑"
-corpus_position = "Governmental cover-up substantively real across 1947-2017 period through demonstrated classified programs; 2017-2024 disclosure has substantially shifted question into mainstream-policy domain; substantive Vorilhon-source resolution operates through Embassy framework requiring international diplomatic recognition"
-distinguished_from = "일반적인 정부 기밀(더 넓은 범주), 근거 없는 음모론(다른 증거 영역), 더 넓은 UFO학 분야, 우주생물학"
-status_in_framework = "경전을 통해 읽는 논쟁적 경험 주제. 기록된 역사와 검증되지 않은 주장을 분리해 다룹니다"
+rows = [
+    ["type", "정부가 UAP 조사와 이른바 접촉을 은폐해 왔는지에 관한 논쟁적 문제. 2017–2024년 공개 물결로 첨예해졌습니다"],
+    ["documented_governmental_programs", "Project Sign 1947-1949; Project Grudge 1949-1952; Robertson Panel 1953; Project Blue Book 1952-1969; Condon Report 1968; AAWSAP 2008-2010; AATIP 2007-2012; UAP Task Force 2020-2022; AARO 2022-present"],
+    ["principal_2017_2024_disclosure_events", "NYT AATIP 보도(2017년 12월 16일), 국방부의 해군 영상 FLIR1, Gimbal, GoFast 공개(2020년 4월 27일), ODNI 예비 평가(2021년 6월 25일), 데이비드 그러시가 출석한 의회 청문회(2023년 7월 26일), NASA UAP 독립 연구팀 보고서(2023년 9월 14일), 후속 청문회(2024년 11월 13일)"],
+    ["principal_whistleblowers", "David Grusch (2023 congressional testimony under oath; principal contemporary); Bob Lazar (1989-present; S-4 reverse-engineering claims); Robert Salas (1967 Malmstrom case); Phil Schneider (1995 lectures); Clifford Stone; Steven Greer (Disclosure Project 1993-present)"],
+    ["principal_historical_scholarship", "리처드 돌런, UFOs and the National Security State(2000, 2009). 레슬리 킨, UFOs: Generals, Pilots, and Government Officials Go on the Record(2010). 루이스 엘리존도, Imminent(2024)"],
+    ["contested_document_tradition", "1988년 FBI가 조작으로 판정한 마제스틱 12(MJ-12) 문서. 이후의 유출 문서 전통(프로젝트 아쿠아리우스, SOM 1-01)"],
+    ["principal_nuclear_facility_cases", "1967년 맘스트롬 공군기지의 미니트맨 정지 사건(로버트 살라스), 약 150건을 기록한 로버트 헤이스팅스의 UFOs and Nukes, 2010년 내셔널 프레스 클럽 브리핑"],
+    ["corpus_position", "Governmental cover-up substantively real across 1947-2017 period through demonstrated classified programs; 2017-2024 disclosure has substantially shifted question into mainstream-policy domain; substantive Vorilhon-source resolution operates through Embassy framework requiring international diplomatic recognition"],
+    ["distinguished_from", "일반적인 정부 기밀(더 넓은 범주), 근거 없는 음모론(다른 증거 영역), 더 넓은 UFO학 분야, 우주생물학"],
+    ["status_in_framework", "경전을 통해 읽는 논쟁적 경험 주제. 기록된 역사와 검증되지 않은 주장을 분리해 다룹니다"],
+]
 +++
 
 **The military cover-up of exobiology** — increasingly called the
@@ -59,11 +61,11 @@ hearings and Pentagon press releases without settling the larger allegation
 either way.
 
 The Wheel of Heaven framework reads the question against its own account of
-contact. {% claim(type="inferred", id="woh-claim-0057") %}On the canon the [Elohim](../elohim/) are a real, advanced human
+contact. {% <claim type="inferred" id="woh-claim-0057"> %}On the canon the [Elohim](../elohim/) are a real, advanced human
 civilization, and contact on their terms is meant to be open, official, and
 mutually recognized — the [Embassy](../embassy/) of
 *[Message from the Designers](/wiki/message-from-the-designers/)*, not a leaked
-video.{% end %} A terrestrial cover-up, if it is real, is therefore a human institution
+video.{% </claim> %} A terrestrial cover-up, if it is real, is therefore a human institution
 withholding what the canon holds humanity is entitled to know.
 
 ## A note on terminology

@@ -40,7 +40,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes keyed by 1-based index to the
-# {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "The French title carries the same ambiguity — *Les extra-terrestres m'ont emmené sur leur planète*. Read as 'a planet of theirs,' the title is defensible: the planet of the Eternals is Elohim territory, seat of their Council. Read as 'their home planet' — the natural reading, and the one most summaries adopt — it contradicts the itinerary the book itself narrates. The title is not wrong so much as it is the first document in the reception history of the error." },
@@ -55,7 +55,7 @@ footnotes = [
 The second book of the Raëlian canon is misread most often by its own
 title. *Extra-Terrestrials Took Me To Their Planet*, published in 1975,
 narrates a journey that never reaches the Elohim's planet. The craft
-that collects {% wiki(slug="rael") %}Raël{% end %} at the Roc Plat a
+that collects {% <wiki slug="rael"> %}Raël{% </wiki> %} at the Roc Plat a
 little after midnight on 7 October carries him first to a base
 "situated relatively near the earth," where the whole first block of
 teaching is delivered under a transparent dome and a black, star-filled
@@ -65,8 +65,8 @@ everything the tradition remembers from the book takes place: the
 banquet of the forty, the biological robots, the machine, the night.
 The Elohim's own world appears exactly once in the book's geography,
 listed beside the planet of the Eternals in a meditation instruction as
-a separate item ({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=193) %}ETTMTTP 3:193{% end %}),
-and Raël never sets foot on it.{{ footnote(id="1") }}
+a separate item ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={193}> %}ETTMTTP 3:193{% </libref> %}),
+and Raël never sets foot on it.{{ <footnote id="1" /> }}
 
 Fifty years of summaries have collapsed those three places into one,
 and the collapse is not harmless. Where a disclosure happens is part of
@@ -76,7 +76,7 @@ world withheld even from the messenger are three different speech
 situations, and the second book keeps them apart with a discipline its
 readers have rarely matched. Its own chapter 3 slips exactly once —
 promising the elect eternal life "on the planet of the Elohim"
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=216) %}ETTMTTP 3:216{% end %})
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={216}> %}ETTMTTP 3:216{% </libref> %})
 where every other passage says the planet of the Eternals — and that
 single lapse, in a book otherwise rigorous about its own map, is the
 kind of datum this article exists to collect.
@@ -97,14 +97,14 @@ transmitted. The thesis both disciplines converge on is that the most
 carefully engineered system in the canon is not the cosmology, the
 soteriology, or the political program. It is disclosure control. From
 the first morning in the crater to the last mailing address in the
-third book, the speaker — {% wiki(slug="yahweh") %}Yahweh{% end %},
+third book, the speaker — {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %},
 though the first book withholds even that — decides what is said, when
 it is said, where it is said, and who takes the blame when something
 already said needs to change. He behaves, in the precise technical
 sense, as his own redactor.
 
 The claim-typing belongs at the door. That the
-{% wiki(slug="elohim") %}Elohim{% end %} exist and met a French
+{% <wiki slug="elohim"> %}Elohim{% </wiki> %} exist and met a French
 journalist in a volcanic crater is a framework premise of this project
 — explicit in the canon, not endorsed by mainstream scholarship. Every
 claim in this article, though, is a claim about the *texts*: what they
@@ -126,17 +126,17 @@ differences carry information.
 
 The first book is a seminar. Six consecutive mornings in the crater of
 the Puy de Lassolas, roughly an hour a day
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=1, verse=63) %}ETTMTTP 1:63{% end %}),
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={1} verse={63}> %}ETTMTTP 1:63{% </libref> %}),
 with materials specified in advance: "Come back tomorrow with the
 Bible, at the same time, and bring something to take notes with"
-({% libref(book="the-book-which-tells-the-truth", chapter=1, verse=63) %}TBWTT 1:63{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={63}> %}TBWTT 1:63{% </libref> %}).
 The session method is verse-then-gloss — a passage read from the
 witness's French Bible, then decoded as the operations log of a
 planetary engineering project — and the syllabus is gated on the first
 morning of teaching: "Only the parts of the Bible I am going to
 translate for you are important. The others, which are merely poetic
 chatter, I will not speak to you about"
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=3) %}TBWTT 2:3{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={3}> %}TBWTT 2:3{% </libref> %}).
 The distribution of speech is as lopsided as any dictation in the
 history of the genre. Of the 759 numbered paragraphs in the project's
 reference text, 643 belong to the speaker, 62 to the narrator, 54 to
@@ -145,12 +145,12 @@ From chapter 2 through chapter 6 he asks nothing at all. The book is a
 dialogue only at its rim; its core is a lecture with a rostrum, and the
 lecturer sets the reading list, the schedule, and the secrecy rule
 ("speak to no one about our meetings, otherwise we shall not see each
-other again," {% libref(book="the-book-which-tells-the-truth", chapter=1, verse=63) %}TBWTT 1:63{% end %}).
+other again," {% <libref book="the-book-which-tells-the-truth" chapter={1} verse={63}> %}TBWTT 1:63{% </libref> %}).
 [*The Religion of Religions*](/articles/the-religion-of-religions/) has
 already made the point that the founding revelation of Raëlism is,
 before anything else, a Bible-study seminar; what the discourse
 analysis adds is that it is a seminar in which the student's silence is
-structural.{{ footnote(id="5") }}
+structural.{{ <footnote id="5" /> }}
 
 The second book is a voyage, and it belongs to a genre with a long
 pedigree: the guided tour of the other world, conducted by an angelic
@@ -163,7 +163,7 @@ and is told he will not
 need one: "all that I am going to tell you will remain engraved in your
 mind, for here we have a technical means for you to remember all that
 you are going to hear"
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=22) %}ETTMTTP 2:22{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={22}> %}ETTMTTP 2:22{% </libref> %}).
 The claim is redeemed at the end of the narrative — "I was surprised to
 notice that I was writing all this in one stroke without any
 hesitation" — and then the book performs its own transition into a
@@ -171,7 +171,7 @@ third mode of reception on the page. The sentence that introduces the
 chapter of commandments called The Keys breaks off mid-clause: "I wrote
 but I did not feel myself the author of what appeared on the paper. The
 Elohim were beginning to…"
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=132) %}ETTMTTP 2:132{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={132}> %}ETTMTTP 2:132{% </libref> %}).
 The receiving instrument interrupts its own description of reception.
 Whatever one makes of that, it is a deliberate piece of composition: the
 notes of 1973 gave way to the implanted memory of 1975, which gives way,
@@ -180,11 +180,11 @@ in the same volume, to automatic writing.
 The third book has no encounter at all, and its four chapters are four
 genres. Chapter 1 is a press conference in print — "Rael's answers to
 those questions that were most frequently raised by journalists"
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=1, verse=1) %}LWTE 1:1{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={1}> %}LWTE 1:1{% </libref> %}).
 Chapter 2 is an embargo lifting: "revelations that the Elohim had asked
 Rael to keep secret until three years after his journey… Now that we
 are in the year 34 (1979), these things can be known to all"
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=1) %}LWTE 2:1{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={1}> %}LWTE 2:1{% </libref> %}).
 Chapter 3 is a sermon in Raël's own authority, legislating everything
 from suicide casuistry to the duty of disobeying an Eloha who commands
 murder. Chapter 4 opens the canon to the congregation — essays and
@@ -192,14 +192,14 @@ conversion testimonials by followers, one of them datelined "an 33
 après Raël." The speaker hierarchy has inverted. In 1973 Yahweh spoke
 and Raël transcribed; by 1979 Yahweh speaks only inside frames Raël
 supplies ("I, Yahweh, through the words of my prophet Rael,"
-{% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=95) %}LWTE 2:95{% end %}),
+{% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={95}> %}LWTE 2:95{% </libref> %}),
 Raël legislates in his own voice, and the laity have entered the text.
 The last gesture of the last canonical book is a postal address in
 Geneva and an invitation to write for the transmission of one's
 cellular plan. Weber would file that under the routinization of
 charisma without changing a word; the canon itself would say the
 messenger's work was always meant to become a
-{% wiki(slug="embassy") %}construction project{% end %}. Both readings
+{% <wiki slug="embassy"> %}construction project{% </wiki> %}. Both readings
 fit the same page.
 
 ## One night, two craft, three worlds
@@ -230,7 +230,7 @@ spot between two streams in the Périgord, near the farm where Raël had
 settled that summer. Book 2 even corrects book 1's place-name on the
 way past — "I had, moreover, wrongly called this place the
 Puy-de-la-Vache"
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=1, verse=63) %}ETTMTTP 1:63{% end %})
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={1} verse={63}> %}ETTMTTP 1:63{% </libref> %})
 — a correction whose strange afterlife is taken up below.
 
 The second is that the base is where the reader is most likely to lose
@@ -239,7 +239,7 @@ He travels blind — the craft have no portholes — and sits through
 thirty paragraphs of teaching under the domed hall's black sky before
 the speaker turns the map on:
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=43) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={43}> %}
 But you are no doubt wondering where you find yourself. You are
 currently in a base situated relatively near the earth. In the first
 message you noted that we moved seven times faster than light, this was
@@ -249,7 +249,7 @@ still. It takes us only a few instants to effect the journey we put
 nearly two months to cover at that epoch, and we continue to progress.
 If you will kindly follow me we are now going to effect a little voyage
 together.
-{% end %}
+{% </library> %}
 
 One paragraph performs three operations at once: it names the setting
 retroactively, it retires a claim from the first book (the
@@ -261,7 +261,7 @@ station. There, I refollowed the same circuit as the day before and I
 found myself with my clothes in the small vessel which set me down
 where it had taken me, at the Roc-Plat. I looked at my watch: it was
 midnight"
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=131) %}ETTMTTP 2:131{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={131}> %}ETTMTTP 2:131{% </libref> %}).
 Everything taught between the bath and the second craft — the
 rectification of the first message, non-intervention, the Buddhism
 exegesis, the restatement that there is no god and no soul — was taught
@@ -271,11 +271,11 @@ place those teachings "on the Elohim's planet" are wrong twice over.
 The third detail is the planet that is missing. Book 1 had no separate
 world for the recreated dead at all: the prophets lived in "the
 residence where we have reproduced the terrestrial atmosphere"
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=68) %}TBWTT 7:68{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={68}> %}TBWTT 7:68{% </libref> %})
 on the Elohim's own planet. Book 2 upgrades the geography with an
 accurate self-citation:
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=50) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={50}> %}
 In my first message I had spoken to you of a residence found on our
 planet where men of the Earth were maintained in life thanks to the
 scientific secret of eternity from a cell, and among whom were found
@@ -283,42 +283,42 @@ Jesus, Moses, Elijah, etc. This residence is in fact very big since it
 is a planet entire where also live the members of the council of the
 eternals. My name is Yahweh and I am the president of the council of
 the eternals. […]
-{% end %}
+{% </library> %}
 
 The enlargement is flagged as an enlargement — "this residence is in
 fact very big" — rather than smuggled in, and the same paragraph pays
 out a name the first book had refused to give (of which more below).
 From this point the canon has three off-Earth locations in play: the
-{% wiki(slug="elohim-home-planet") %}home planet{% end %}, atmosphere
+{% <wiki slug="elohim-home-planet"> %}home planet{% </wiki> %}, atmosphere
 lethal to unprotected humans, location withheld; the planet of the
 Eternals, seat of the
-{% wiki(slug="council-of-the-eternals") %}Council{% end %}, population
+{% <wiki slug="council-of-the-eternals"> %}Council{% </wiki> %}, population
 8,400 recreated Terrans and 700 Elohim; and the near-Earth observation
 station. The meditation instruction at ETTMTTP 3:193 keeps the first
 two rigorously distinct. The lapse at 3:216 — "scientific reincarnation
 on the planet of the Elohim" — is the only place the canon itself
 blurs them, and the blur has propagated outward ever since, starting
-with the cover of the book.{{ footnote(id="1") }}
+with the cover of the book.{{ <footnote id="1" /> }}
 
 ## The speaker keeps the keys
 
 Read as discourse, the first book's most striking feature is how much
 of it is about the management of its own release. The encounter is
 staged by the revealer before it happens ("I used telepathy to make you
-come here," {% libref(book="the-book-which-tells-the-truth", chapter=1, verse=34) %}TBWTT 1:34{% end %});
+come here," {% <libref book="the-book-which-tells-the-truth" chapter={1} verse={34}> %}TBWTT 1:34{% </libref> %});
 the absence of evidence is raised by the revealer before the witness
 can raise it ("You very much regret not having a camera…,"
-{% libref(book="the-book-which-tells-the-truth", chapter=1, verse=42) %}TBWTT 1:42{% end %});
+{% <libref book="the-book-which-tells-the-truth" chapter={1} verse={42}> %}TBWTT 1:42{% </libref> %});
 and the publication is commissioned with a hold clause — "Wait until
 you know everything before speaking to them"
-({% libref(book="the-book-which-tells-the-truth", chapter=1, verse=44) %}TBWTT 1:44{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={44}> %}TBWTT 1:44{% </libref> %}).
 Within the six mornings, disclosure runs on a schedule of explicit
 deferrals that are then explicitly redeemed. Asked the distance to the
 home planet on the first morning, the speaker answers: "Very far; when
 I tell you the distance, you will understand that you cannot go there"
-({% libref(book="the-book-which-tells-the-truth", chapter=1, verse=51) %}TBWTT 1:51{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={51}> %}TBWTT 1:51{% </libref> %}).
 The payment comes four chapters later, in parasangs, via the Kabbalah
-({% libref(book="the-book-which-tells-the-truth", chapter=5, verse=52) %}TBWTT 5:52{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={52}> %}TBWTT 5:52{% </libref> %})
 — a passage whose own paper trail this project has audited in
 [*The Book Closest to the Truth*](/articles/the-book-closest-to-the-truth/).
 
@@ -326,15 +326,15 @@ The deepest withholding is the name. Raël asks it directly on the
 first morning — "What is your name?" — and receives, in reply, a
 demographic: "We are men like you, and we live on a planet quite
 similar to Earth"
-({% libref(book="the-book-which-tells-the-truth", chapter=1, verse=53) %}TBWTT 1:52–53{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={53}> %}TBWTT 1:52–53{% </libref> %}).
 Nowhere in the first book does the speaker identify himself. He offers
 a collective designation ("you can call us «Elohim», since we have
 «come from the sky»,"
-{% libref(book="the-book-which-tells-the-truth", chapter=7, verse=33) %}TBWTT 7:33{% end %})
+{% <libref book="the-book-which-tells-the-truth" chapter={7} verse={33}> %}TBWTT 7:33{% </libref> %})
 and, on the last morning, a positional one — the oldest of the
 Eternals, president of their council, director of the creation of life
 on Earth
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=56) %}TBWTT 7:56{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={56}> %}TBWTT 7:56{% </libref> %})
 — but the personal name arrives only in 1975, mid-banquet, fused to
 the geography upgrade: "My name is Yahweh." The dramatic economy is
 exact. And the discipline holds in the direction a careless serial
@@ -346,7 +346,7 @@ The masterpiece of the system, though, is the no-proof doctrine,
 because it converts the revelation's evidential weakness into its
 central test:
 
-{% library(book="the-book-which-tells-the-truth", chapter=6, verse=26) %}
+{% <library book="the-book-which-tells-the-truth" chapter={6} verse={26}> %}
 We will never help you openly nor in any way that could serve as proof
 to the skeptics, skepticism often going hand in hand with
 aggressiveness. The intelligent will believe you, for what you are
@@ -354,18 +354,18 @@ going to say has nothing mystical. That is important for us; that you
 be believed without material proof proves to us more than anything else
 that one is intelligent and therefore worthy of receiving from us the
 scientific inheritance.
-{% end %}
+{% </library> %}
 
 This sits in visible tension with the first morning's promise of
 "indisputable evidence"
-({% libref(book="the-book-which-tells-the-truth", chapter=1, verse=44) %}TBWTT 1:44{% end %}),
+({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={44}> %}TBWTT 1:44{% </libref> %}),
 and the corpus never fully settles which pole it lives at — the second
 book offers witnesses and a physical mark on the arm; the third swings
 back so hard that it places the no-proof rule in the mouth of the
 adversary, as mockery: "These same people will not even give you proofs
 of their existence to help you to convince your brothers, nor any
 financial aid"
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=66) %}LWTE 2:66{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={66}> %}LWTE 2:66{% </libref> %}).
 Satan's taunt and Yahweh's policy are the same sentence with the
 valence flipped, and the third book knows it: the lack of evidence has
 become the cost of loyalty, priced by the opposition.
@@ -378,16 +378,16 @@ already-published 1975 voyage two scenes the 1975 book does not contain
 invitation to found a hoax; and the filiation, in which the speaker
 switches from *vous* to *tu* and tells Raël "you are my son and I am
 your father"
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=88) %}LWTE 2:88{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={88}> %}LWTE 2:88{% </libref> %}).
 Both arrive under an embargo announced only at its expiry: "Yahweh
 asked me not to reveal this parental tie until three years had passed"
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=90) %}LWTE 2:90{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={90}> %}LWTE 2:90{% </libref> %}).
 The device is elegant because it is unfalsifiable and self-sealing —
 any future addition can be a past secret — and because the insertion
 point is narratively legal: book 2 had left hours of the visit
 unnarrated, "strolling among the numerous fountains… in company of the
 great prophets"
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=130) %}ETTMTTP 2:130{% end %}),
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={130}> %}ETTMTTP 2:130{% </libref> %}),
 and that is exactly where the new scenes are parked.
 
 The second instrument is the repair doctrine, and it is best seen in
@@ -396,15 +396,15 @@ could destroy an unwise humanity needs to become non-intervention, the
 error is assigned to the scribe: "a passage of the message must be
 rectified which you transcribed badly… It must be made quite clear that
 we will not intervene"
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=23) %}ETTMTTP 2:23{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={23}> %}ETTMTTP 2:23{% </libref> %}).
 When book 1's flat "you could not live there" has to coexist with the
 voyage book 2 narrates, the explanation is pedagogy: the refusal was
 "just as people sometimes tell their children that if they drank
 alcohol they would stop growing"
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=1, verse=12) %}LWTE 1:12{% end %})
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={12}> %}LWTE 1:12{% </libref> %})
 — the third book's FAQ compresses its whole hermeneutic into one word,
 "psychology"
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=1, verse=5) %}LWTE 1:5{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={5}> %}LWTE 1:5{% </libref> %}).
 And when whole scenes are missing from a published account, the answer
 is embargo. Scribe, pedagogy, embargo: three devices, one invariant.
 The error is never the source's. Redaction criticism was invented to
@@ -440,12 +440,12 @@ departure of the craft on the second morning is described as pure
 spectacle — it "turned red as if heated, then white like a metal heated
 white-hot, then blue-violet like an enormous spark impossible to look
 at, and disappeared completely"
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=92) %}TBWTT 2:92{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={92}> %}TBWTT 2:92{% </libref> %})
 — and sits unexplained for three chapters until the propulsion lecture
 supplies the mechanism: to ride rays faster than light, "we leave the
 optical window," and observers see the craft brighten through white
 into blue and vanish
-({% libref(book="the-book-which-tells-the-truth", chapter=5, verse=53) %}TBWTT 5:53{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={53}> %}TBWTT 5:53{% </libref> %}).
 The sparkling bluish floor of the craft, noted on the first morning, is
 matched two chapters later to the sapphire pavement under the feet of
 the Elohim in Exodus. The speaker's 1.20-meter stature, given in the
@@ -454,21 +454,21 @@ the reason the creators were remembered as cherubim. Whatever else the
 first book is, it is not a transcript assembled morning by morning
 without a plan; the narrator's own account — notes "put in order,"
 "classified," "recopied"
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=75) %}TBWTT 7:75{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={75}> %}TBWTT 7:75{% </libref> %})
 — concedes as much, and the cross-chapter architecture confirms it.
 
 Across the books, the plants lengthen. The most consequential is six
 words on the first morning: "We have been watching you since your
 birth—and even before"
-({% libref(book="the-book-which-tells-the-truth", chapter=1, verse=47) %}TBWTT 1:47{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={47}> %}TBWTT 1:47{% </libref> %}).
 The clause sits inert through the second book — which, however,
 deposits the adjacent facts: a conception dated 25 December 1945, a
 father who was "it seems, a Jewish refugee"
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=1, verse=7) %}ETTMTTP 1:7{% end %})
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={1} verse={7}> %}ETTMTTP 1:7{% </libref> %})
 — and detonates in the third, where the filiation scene quotes it back
 *with a page citation* ("Refer to pg. 8 of The Book Which Tells The
 Truth,"
-{% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=79) %}LWTE 2:79{% end %})
+{% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={79}> %}LWTE 2:79{% </libref> %})
 before resolving it: the insemination aboard a craft, the memory wipe,
 the foster father chosen from a different religion than the mother's.
 The three data points, published four and six years apart, dovetail —
@@ -484,13 +484,13 @@ Two more long-range patterns belong here. The first book's exegesis
 marches from Genesis through Acts and then stops, explicitly: "We are
 not going to continue reading thus the rest of the Gospels… You will
 know how to translate them yourself"
-({% libref(book="the-book-which-tells-the-truth", chapter=4, verse=117) %}TBWTT 4:116–117{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={4} verse={117}> %}TBWTT 4:116–117{% </libref> %}).
 One canonical book is conspicuously never opened: Revelation. It stays
 sealed for six years and then becomes the spine of LWTE's embargoed
 chapter, decoded throne room by throne room — the reserved text
 released as the reserve. Against this stands the corpus's one dropped
 hook: the first book's Kabbalah tease ("If one day you can find a
-copy…," {% libref(book="the-book-which-tells-the-truth", chapter=5, verse=51) %}TBWTT 5:51{% end %})
+copy…," {% <libref book="the-book-which-tells-the-truth" chapter={5} verse={51}> %}TBWTT 5:51{% </libref> %})
 is never resumed in either sequel. An economy that reserves Revelation
 and forgets the Kabbalah is an economy with a bias toward texts the
 audience already owns — which is a datum about the audience as much as
@@ -511,13 +511,13 @@ directions.
 The maintained column is long. The six-meetings frame — 13 December
 1973, six mornings, about an hour each — is restated twice in the
 second book with added precision and echoed in the third without a
-slip.{{ footnote(id="5") }} The 25,000-year figure runs through the
+slip.{{ <footnote id="5" /> }} The 25,000-year figure runs through the
 corpus as its anchor constant: the president of the Council is
 twenty-five thousand years old, has inhabited 25 bodies at roughly a
 thousand years each
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=56) %}TBWTT 7:30, 7:56{% end %}),
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={56}> %}TBWTT 7:30, 7:56{% </libref> %}),
 and the landing on Earth is dated twenty-five thousand years back by
-book 2 ({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=43) %}ETTMTTP 2:43{% end %})
+book 2 ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={43}> %}ETTMTTP 2:43{% </libref> %})
 — four numbers, two books, one system. The forty-or-so banquet guests
 of 1975, a throwaway count, resurface correct in 1979 ("the great
 prophets – nearly 40 in all"); the count's own translation history —
@@ -526,16 +526,16 @@ definite forty — is examined in [*The Forty Chairs*](/articles/the-forty-chair
 thresholds (eligibility at 50 percent above average, franchise at 10)
 recur verbatim, introduced with an explicit cross-reference, "As is
 said in the first part of this book"
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=84) %}ETTMTTP 3:84{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={84}> %}ETTMTTP 3:84{% </libref> %}).
 The Raëlian calendar arithmetic is kept: 1946 as year 1 makes 1976
 "the year 31"
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=172) %}ETTMTTP 3:172{% end %})
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={172}> %}ETTMTTP 3:172{% </libref> %})
 and 1979 "the year 34"
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=1) %}LWTE 2:1{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={1}> %}LWTE 2:1{% </libref> %}).
 And the third book's flashiest new number is secretly a theorem of the
 first two: 666 read as generations, at twenty years each, puts the
 creation of the first humans "some 13,000 years ago"
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=208) %}LWTE 2:208{% end %})
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={208}> %}LWTE 2:208{% </libref> %})
 — which works only because book 1 had defined the Genesis "day" as a
 precessional period of about two thousand years and book 2 had dated
 the landing at 25,000: six creation-days after arrival lands almost
@@ -546,7 +546,7 @@ Two further habits of the corpus complicate the fabricator model in an
 interesting way. It self-labels its novelties — "a second message which
 will complete the one I dictated to you in December 1973," "There is an
 important revelation you can make from now on"
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=104) %}ETTMTTP 2:104{% end %})
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={104}> %}ETTMTTP 2:104{% </libref> %})
 — rather than pretending they were always there. And it almost never
 re-narrates what it can cite: the second and third books refer to the
 first by page number, like scripture, rather than retelling it and
@@ -559,15 +559,15 @@ posture of an archivist, not an improviser.
 The failed column is shorter, and its shape is diagnostic. The first
 book says, in passing, that "for the twenty-two thousand years since
 the creators decided to do their work on Earth, everything is foreseen"
-({% libref(book="the-book-which-tells-the-truth", chapter=5, verse=4) %}TBWTT 5:4{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={4}> %}TBWTT 5:4{% </libref> %}).
 Twenty-two thousand appears once and is never used again. Book 2 dates
 the landing at twenty-five thousand; and the third book, answering an
 objection, mis-cites the first — "In the first book on page 13, you
 wrote that the Elohim had created the original continent 25,000 years
-ago" ({% libref(book="lets-welcome-the-extraterrestrials", chapter=1, verse=30) %}LWTE 1:30{% end %})
+ago" ({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={30}> %}LWTE 1:30{% </libref> %})
 — attributing to it the round figure that won. Taken strictly, the
 received corpus has the Elohim landing three thousand years before they
-decided to come.{{ footnote(id="4") }} This is precisely the failure
+decided to come.{{ <footnote id="4" /> }} This is precisely the failure
 profile the thought experiment predicts of an inventor: the flagship
 number is remembered everywhere; the incidental one is lost, then
 overwritten in memory by the flagship. It is also, for completeness,
@@ -577,14 +577,14 @@ single data points decide nothing and ledgers matter.
 
 The sharpest bend is the Council. Book 1 counts seven hundred eternals
 and two hundred ten trainees, with the arithmetic itemized
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=46) %}TBWTT 7:45–46{% end %});
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={46}> %}TBWTT 7:45–46{% </libref> %});
 book 2 seats "the seven hundred Elohim members of the council of the
 eternals" on their planet
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=50) %}ETTMTTP 2:50{% end %})
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={50}> %}ETTMTTP 2:50{% </libref> %})
 — maintained across the gap. Then the third book, decoding the throne
 room of Revelation 4, has Yahweh say: "around me were sitting 24 other
 Eternals representing the Council of the Eternals"
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=128) %}LWTE 2:128{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={128}> %}LWTE 2:128{% </libref> %}).
 Revelation's twenty-four elders have imposed their headcount on a body
 that had numbered seven hundred for six years; the participle
 "representing" is the only escape hatch, and nothing in the text opens
@@ -602,12 +602,12 @@ years" to "about seven hundred" without acknowledgment. The new era's
 anchor slides between 1946 (Raël's birth, the first two books'
 arithmetic) and 1945 (Hiroshima, the third book's rhetoric), with one
 French testimonial datelined year 33 in a chapter whose editor says
-year 34.{{ footnote(id="6") }} The odds of humanity's self-destruction
+year 34.{{ <footnote id="6" /> }} The odds of humanity's self-destruction
 wobble within a single book from nine-in-ten to one-in-a-thousand to
 ninety-nine percent. And one detail collects two incompatible canonical
 explanations: the halo around the speaker's head in 1973, explained
 inside book 1 as a technology since superseded
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=4) %}TBWTT 7:4{% end %}),
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={4}> %}TBWTT 7:4{% </libref> %}),
 is re-explained by book 3 as psychological staging for an unprepared
 witness. Each repair is locally graceful. Jointly they leave seams, and
 the seams are where the discipline reads.
@@ -643,7 +643,7 @@ The clearest case is a fossilized repair. Book 2 corrects book 1's
 place-name — "I had, moreover, wrongly called this place the
 Puy-de-la-Vache" — but this edition's book 1 already reads "the crater
 of the Puy de Lassolas"
-({% libref(book="the-book-which-tells-the-truth", chapter=1, verse=3) %}TBWTT 1:3{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={3}> %}TBWTT 1:3{% </libref> %}).
 The correction survives while its target has been silently emended: a
 repair pointing at a wound that is no longer there. Manuscript critics
 know this artifact intimately — it is how conflated text-types are
@@ -656,14 +656,14 @@ association the historical 1974 edition instructed Vorilhon to found —
 occurs sixteen times in the second book and zero times in the first,
 whose text now has Yahweh command, in December 1973, "Your movement you
 will call it the Raëlian Movement"
-({% libref(book="the-book-which-tells-the-truth", chapter=6, verse=29) %}TBWTT 6:29{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={29}> %}TBWTT 6:29{% </libref> %}).
 As printed, the corpus has Yahweh naming in 1973 an organization the
 second book says was created only in 1975, after MADECH had been
 founded, led, and restructured. The harmonization was presumably meant
 to tidy the founding narrative; it manufactured a contradiction
-instead.{{ footnote(id="2") }} Around these two anchors cluster the
+instead.{{ <footnote id="2" /> }} Around these two anchors cluster the
 smaller witnesses: a dry-bones proof-text printed with an impossible
-chapter number,{{ footnote(id="3") }} a "1979" book that closes with an
+chapter number,{{ <footnote id="3" /> }} a "1979" book that closes with an
 email address, interleaved French doublets from a bilingual source
 edition, the year-33/year-34 dateline collision, and speaker
 attributions ("Yahweh," "Narrator") that are editorial through and
@@ -676,8 +676,8 @@ and editorial framing needs what every canon in that condition needs:
 a critical apparatus. The French printings of 1974, 1975, and 1979
 collated against each other and against the English editions; the
 variants recorded; the edition-states dated. The project's
-{% wiki(slug="reference-corpus-of-the-raelian-canon") %}reference-corpus
-program{% end %} and its [library](/library/) are the beginning of that
+{% <wiki slug="reference-corpus-of-the-raelian-canon"> %}reference-corpus
+program{% </wiki> %} and its [library](/library/) are the beginning of that
 work, and this article is, among other things, a list of the passages
 an apparatus should visit first — TBWTT 5:4, TBWTT 6:29, ETTMTTP 2:72,
 ETTMTTP 3:216, the LWTE datelines. The corpus grades other traditions'
@@ -706,13 +706,13 @@ because the canon stakes so much on being the religion of the
 scientific age. The memory-transfer injections that book 1 reports as
 Elohim pedagogy — and cites approvingly from terrestrial rat
 experiments
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=62) %}TBWTT 7:61–62{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={62}> %}TBWTT 7:61–62{% </libref> %})
 — rode a research program that collapsed within the decade. The home
-planet "a little less than a light-year" ({% libref(book="the-book-which-tells-the-truth", chapter=5, verse=52) %}TBWTT 5:52{% end %}) away sits inside empty space
+planet "a little less than a light-year" ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={52}> %}TBWTT 5:52{% </libref> %}) away sits inside empty space
 by every survey since; the third book meets the objection with a
 member-supplied hypothesis, rather than a revelation, about light
 moving in "a pronounced curve"
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=1, verse=27) %}LWTE 1:27{% end %}),
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={27}> %}LWTE 1:27{% </libref> %}),
 offered with a hedge the canon rarely uses: "That is a possibility."
 The Zygon critique reads the whole pattern as parasitic on science's
 prestige while exempt from its discipline. A fair audit must record
@@ -720,7 +720,7 @@ both that the criticism lands and that the canon's response to it is,
 again, the system this article has been describing: the difficulty is
 absorbed into the staged-disclosure frame ("that will all be revealed
 in more detail when they will officially arrive"), where it awaits the
-{% wiki(slug="embassy") %}embassy{% end %} like everything else.
+{% <wiki slug="embassy"> %}embassy{% </wiki> %} like everything else.
 
 ## A canon under laboratory conditions
 
@@ -757,8 +757,8 @@ is simply, as of this writing, unredeemed.
 
 ## Further reading
 
-- The {% wiki(slug="reference-corpus-of-the-raelian-canon") %}reference
-  corpus of the Raëlian canon{% end %}, the catalogue of every text the
+- The {% <wiki slug="reference-corpus-of-the-raelian-canon"> %}reference
+  corpus of the Raëlian canon{% </wiki> %}, the catalogue of every text the
   three books quote or gesture toward — including the Dhorme/RNKJV
   divergence this article's apparatus notes depend on.
 - [*The Book Closest to the
@@ -777,6 +777,6 @@ is simply, as of this writing, unredeemed.
 - [*The Man Who Bet the Bible on the
   Moon*](/articles/the-man-who-bet-the-bible-on-the-moon/), on Jean
   Sendy and the French bibliography adjacent to the first message.
-- The {% wiki(slug="list-of-close-encounters") %}list of close
-  encounters{% end %}, the reference chronology of the 1973 and 1975
+- The {% <wiki slug="list-of-close-encounters"> %}list of close
+  encounters{% </wiki> %}, the reference chronology of the 1973 and 1975
   events this article's frame analysis presupposes.

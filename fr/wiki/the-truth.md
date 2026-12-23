@@ -25,14 +25,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Chapitre fondateur du *Livre qui dit la vérité* (1974) ; le nom que le cadre donne à la réalité historique retrouvée, conservée sous une forme mystifiée à travers les traditions religieuses"
-principal_source_anchor = "*Le Livre qui dit la vérité* (1974) — le texte source fondateur de Vorilhon, qui porte la Vérité dans son titre"
-framework_definition = "La réalité historique sous-jacente — les Élohim, leur travail sur Terre au fil des ères précessionnelles et les moments de contact que consignent les traditions religieuses —, conservée mais mystifiée, et récupérable par une lecture étymologique et rationnelle des textes sources"
-methodological_framework = "L'étymologie comme « science de la vérité » chez Vorilhon (retrouver le sens originel du vocabulaire religieux) ; les quatre conditions de Jean Sendy pour lire la Bible hébraïque (connaître la Bible ; connaître les possibilités et les limites du vol spatial ; maîtriser la biologie, la préhistoire, l'histoire et l'évolution actuelles ; refuser « l'explication par l'Inexplicable »)"
-distinguished_from = "Les théories philosophiques de la vérité (correspondance, cohérence, pragmatisme, déflationnisme), qui analysent ce qu'est la vérité ; ici, « la Vérité » désigne un contenu historique précis, non une catégorie épistémologique. Distincte également des approches populaires du « mouvement pour la vérité » et d'une révélation nouvelle — le cadre se présente comme une restauration."
-self_positioning = "Restauration plutôt que révélation nouvelle — rassembler ce que les traditions ont conservé, et non recevoir un contenu nouveau"
-status_in_framework = "Fondateur ; le noyau textuel du Raëlisme et le récit, par le corpus, de ce qu'il retrouve"
-principal_corpus_treatment = "*Le Livre qui dit la vérité* (Vorilhon, 1974) — principal ancrage du titre dans le texte source ; *Ces dieux qui firent le ciel et la terre* (1969) et *L'ère du Verseau* (1970) de Sendy — principales formulations méthodologiques ; l'intégration ultérieure dans le corpus plus large"
+rows = [
+    ["type", "Chapitre fondateur du *Livre qui dit la vérité* (1974) ; le nom que le cadre donne à la réalité historique retrouvée, conservée sous une forme mystifiée à travers les traditions religieuses"],
+    ["principal_source_anchor", "*Le Livre qui dit la vérité* (1974) — le texte source fondateur de Vorilhon, qui porte la Vérité dans son titre"],
+    ["framework_definition", "La réalité historique sous-jacente — les Élohim, leur travail sur Terre au fil des ères précessionnelles et les moments de contact que consignent les traditions religieuses —, conservée mais mystifiée, et récupérable par une lecture étymologique et rationnelle des textes sources"],
+    ["methodological_framework", "L'étymologie comme « science de la vérité » chez Vorilhon (retrouver le sens originel du vocabulaire religieux) ; les quatre conditions de Jean Sendy pour lire la Bible hébraïque (connaître la Bible ; connaître les possibilités et les limites du vol spatial ; maîtriser la biologie, la préhistoire, l'histoire et l'évolution actuelles ; refuser « l'explication par l'Inexplicable »)"],
+    ["distinguished_from", "Les théories philosophiques de la vérité (correspondance, cohérence, pragmatisme, déflationnisme), qui analysent ce qu'est la vérité ; ici, « la Vérité » désigne un contenu historique précis, non une catégorie épistémologique. Distincte également des approches populaires du « mouvement pour la vérité » et d'une révélation nouvelle — le cadre se présente comme une restauration."],
+    ["self_positioning", "Restauration plutôt que révélation nouvelle — rassembler ce que les traditions ont conservé, et non recevoir un contenu nouveau"],
+    ["status_in_framework", "Fondateur ; le noyau textuel du Raëlisme et le récit, par le corpus, de ce qu'il retrouve"],
+    ["principal_corpus_treatment", "*Le Livre qui dit la vérité* (Vorilhon, 1974) — principal ancrage du titre dans le texte source ; *Ces dieux qui firent le ciel et la terre* (1969) et *L'ère du Verseau* (1970) de Sendy — principales formulations méthodologiques ; l'intégration ultérieure dans le corpus plus large"],
+]
 +++
 
 **The Truth** (French *la Vérité*; Hebrew אֱמֶת, *emet*) is the opening chapter
@@ -72,9 +74,9 @@ without turning it back into myth.
 Its through-line is that the Bible is a human record of contact, garbled by the
 limits of the people who preserved it. The plural noun *Elohim*, conventionally
 rendered "God," is read as a genuine plural — a group, "those who came from the
-sky" — rather than a single deity. {% claim(type="framework", id="woh-claim-0039") %}The Genesis creation days become a compressed
+sky" — rather than a single deity. {% <claim type="framework" id="woh-claim-0039"> %}The Genesis creation days become a compressed
 account of deliberate biological work: a team synthesising plants, animals, and
-finally humanity "in their own image," in laboratories, on a young Earth.{% end %} Adam
+finally humanity "in their own image," in laboratories, on a young Earth.{% </claim> %} Adam
 and Eve are the first successful human results. The tree of knowledge is the
 scientific understanding the creators debated sharing; the Serpent is the faction
 that shared it. The expulsion from the garden is the creators withdrawing the new

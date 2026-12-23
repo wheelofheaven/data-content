@@ -24,20 +24,22 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Межцивилизационный политический орган; формальное партнёрство между Элоха и людьми"
-formation_event = "Завет с Ноем (Бытие 9:8–17), у жертвенника после потопа; ок. 6690 г. до н. э. по хронологии корпуса, поздняя Эпоха Близнецов"
-founding_parties = "Изгнанные создатели из фракции Люцифера (старший партнёр); уцелевшие люди эдемской линии во главе с Ноем (младший партнёр)"
-subsequent_expansion = "Расширен с включением цивилизации Элохим после помилования изгнанных создателей в Эпоху Тельца, ок. 4000–3800 гг. до н. э."
-distinguished_from = "Цивилизация Элохим (~7 млрд на родной планете); Совет Вечных (правящий орган родного мира); фракция Люцифера (несогласная часть создателей); пророческая традиция (механизм контакта, которым пользовался Альянс)"
-operational_modes = "Прямой контакт (от допотопного времени до раннего Овна); косвенный контакт через пророков (от середины Овна до поздних Рыб); подготовка к открытому возвращению (Эпоха Водолея)"
-current_status = "Действует; работает в фазе подготовки Эпохи Водолея после 1945 года; готовится к открытому возвращению в посольство"
-principal_text = "Бытие 9:8–17 (Завет с Ноем); последующий материал о заветах в Еврейской Библии (с Авраамом, Моисеем, Давидом); повествование Еврейской Библии об истории при посредничестве альянса"
-principal_framework_source = "*Книга, которая говорит правду* (Ворильон/Раэль, 1974); широко развито в корпусе Wheel of Heaven"
+rows = [
+    ["type", "Межцивилизационный политический орган; формальное партнёрство между Элоха и людьми"],
+    ["formation_event", "Завет с Ноем (Бытие 9:8–17), у жертвенника после потопа; ок. 6690 г. до н. э. по хронологии корпуса, поздняя Эпоха Близнецов"],
+    ["founding_parties", "Изгнанные создатели из фракции Люцифера (старший партнёр); уцелевшие люди эдемской линии во главе с Ноем (младший партнёр)"],
+    ["subsequent_expansion", "Расширен с включением цивилизации Элохим после помилования изгнанных создателей в Эпоху Тельца, ок. 4000–3800 гг. до н. э."],
+    ["distinguished_from", "Цивилизация Элохим (~7 млрд на родной планете); Совет Вечных (правящий орган родного мира); фракция Люцифера (несогласная часть создателей); пророческая традиция (механизм контакта, которым пользовался Альянс)"],
+    ["operational_modes", "Прямой контакт (от допотопного времени до раннего Овна); косвенный контакт через пророков (от середины Овна до поздних Рыб); подготовка к открытому возвращению (Эпоха Водолея)"],
+    ["current_status", "Действует; работает в фазе подготовки Эпохи Водолея после 1945 года; готовится к открытому возвращению в посольство"],
+    ["principal_text", "Бытие 9:8–17 (Завет с Ноем); последующий материал о заветах в Еврейской Библии (с Авраамом, Моисеем, Давидом); повествование Еврейской Библии об истории при посредничестве альянса"],
+    ["principal_framework_source", "*Книга, которая говорит правду* (Ворильон/Раэль, 1974); широко развито в корпусе Wheel of Heaven"],
+]
 +++
 
 **The Alliance** is the formal cross-civilizational political body that, on the Wheel of Heaven corpus's reading, structures the long historical relationship between the Elohim civilization and the Eden-lineage human population. It is one of the framework's principal interpretive constructions — the category the corpus uses to organize the Raëlian source material's account of the operational history connecting the Elohim creators with their human creations across the post-Flood millennia. On this reading the Alliance is not a metaphor or a theological abstraction but a historical political entity with a founding moment, founding parties, operations across documented history, and a projected future.
 
-{% claim(type="speculative", id="woh-claim-0045") %}The Alliance came into being at the post-Flood Noahic covenant, when the exiled Lucifer-faction creators and the surviving humans who had built the ark formalized their joint position against the home-world Council that had ordered the destruction of both.{% end %} Genesis 9:8–17 records the terms — the creators' commitment never to join another destruction of humanity, the humans' commitment to gratitude and recognition through ritual offerings, the rainbow as the covenant's visible sign. The framework reads the passage as the operational record of the Alliance's founding: a private arrangement between two parties who had just acted together against the Council's orders, not the cosmic-theological event the conventional reading imagines.
+{% <claim type="speculative" id="woh-claim-0045"> %}The Alliance came into being at the post-Flood Noahic covenant, when the exiled Lucifer-faction creators and the surviving humans who had built the ark formalized their joint position against the home-world Council that had ordered the destruction of both.{% </claim> %} Genesis 9:8–17 records the terms — the creators' commitment never to join another destruction of humanity, the humans' commitment to gratitude and recognition through ritual offerings, the rainbow as the covenant's visible sign. The framework reads the passage as the operational record of the Alliance's founding: a private arrangement between two parties who had just acted together against the Council's orders, not the cosmic-theological event the conventional reading imagines.
 
 Its subsequent history is one of expansion and transformation. The Taurus-age pardon of the exiled Lucifer-faction creators reintegrated them with the Elohim civilization, extending the Alliance to include the home-world Council and the Eloha population that had previously been adversarial. The Aries-age discovery that the Elohim themselves had been created shifted how the Alliance operated, direct contact giving way to indirect contact through the prophetic tradition. The Piscean-age missions extended its engagement to multiple cultural traditions through Jesus, Muhammad, and the pluriform prophetic strategy. The Aquarian age — opening with the atomic threshold of 1945 and the messages Raël received in 1973–1975 — is the age in which the Alliance prepares for its open return at the embassy.
 

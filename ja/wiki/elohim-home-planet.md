@@ -30,19 +30,21 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "太陽系外惑星。この枠組みが地上の生命を設計したと読む文明であるエロヒムの、政治的・文明的な中心"
-principal_source = "クロード・ヴォリロン『設計者からのメッセージ』(タグマン・プレス、2005年)。『*Le Livre qui dit la vérité*』(1974年)、『*Les Extra-Terrestres m'ont emmené sur leur planète*』(1975年)、『*Accueillir les Extra-Terrestres*』(1979年)を一冊にまとめたもの"
-location_from_home_star = "236,000パラサング(約708億km、約474AU)。母星の恒星は太陽よりはるかに大きいと描かれている"
-location_from_earth = "30,000,000パラサング(約9兆km、およそ1光年)― 既知の恒星間距離と矛盾する数値であり、原典はこれを意図的な曖昧化と光速可変の宇宙論によって説明している"
-parasang_unit = "原典が、光が1秒間に進む距離(約30万km)として再定義した単位。この語は古代ペルシアの道のりの尺度から借用されている"
-environment = "穏やかな気温。豊かな植生と珍しい植物相。紺碧の海。原典が楽園のようだと描く風景"
-civilization = "~7 billion inhabitants; seven provinces; official language closely resembling ancient Hebrew"
-council_of_eternals = "約700人のエロヒムの成員と約8,400人の復活した人間。ヤハウェ(約25,000年前、最初にクローン化され記憶を移された個人)が議長を務める"
-economy = "Post-scarcity; atom-based energy; biological robots performing mechanical labor; intellectual-creative activity as principal human pursuit"
-travel_technology = "光速の7倍で進む原子に基づく推進。接触の時点(1973–75年)では地球までの旅に約2か月かかったが、1975年にははるかに短くなっていた"
-relationship_to_planet_of_eternals = "原典は二つの読解を許す:母惑星がそのまま永遠者の惑星である(単一惑星説)か、永遠者の惑星は同じ星系にある二つ目のより小さな世界である(二惑星説)か。この枠組みは両者を原典と両立するものとして扱う。"
-distinguished_from = "地球の近くに駐留する銀河間宇宙船(乗員9人:7人の地方代表と2人の船の士官)。地球上のエロヒムの施設(アンデス、ヒマラヤ、ギリシアなど)。モルモン教のコロブ(コーパスはエロヒムの恒星と同一視しない)"
-status_in_framework = "この枠組みにおける主要な地球外の場所:永遠者の評議会の所在地であり、復活した預言者たちの住まいであり、地球計画を運営する文明の政治的中心"
+rows = [
+    ["type", "太陽系外惑星。この枠組みが地上の生命を設計したと読む文明であるエロヒムの、政治的・文明的な中心"],
+    ["principal_source", "クロード・ヴォリロン『設計者からのメッセージ』(タグマン・プレス、2005年)。『*Le Livre qui dit la vérité*』(1974年)、『*Les Extra-Terrestres m'ont emmené sur leur planète*』(1975年)、『*Accueillir les Extra-Terrestres*』(1979年)を一冊にまとめたもの"],
+    ["location_from_home_star", "236,000パラサング(約708億km、約474AU)。母星の恒星は太陽よりはるかに大きいと描かれている"],
+    ["location_from_earth", "30,000,000パラサング(約9兆km、およそ1光年)― 既知の恒星間距離と矛盾する数値であり、原典はこれを意図的な曖昧化と光速可変の宇宙論によって説明している"],
+    ["parasang_unit", "原典が、光が1秒間に進む距離(約30万km)として再定義した単位。この語は古代ペルシアの道のりの尺度から借用されている"],
+    ["environment", "穏やかな気温。豊かな植生と珍しい植物相。紺碧の海。原典が楽園のようだと描く風景"],
+    ["civilization", "~7 billion inhabitants; seven provinces; official language closely resembling ancient Hebrew"],
+    ["council_of_eternals", "約700人のエロヒムの成員と約8,400人の復活した人間。ヤハウェ(約25,000年前、最初にクローン化され記憶を移された個人)が議長を務める"],
+    ["economy", "Post-scarcity; atom-based energy; biological robots performing mechanical labor; intellectual-creative activity as principal human pursuit"],
+    ["travel_technology", "光速の7倍で進む原子に基づく推進。接触の時点(1973–75年)では地球までの旅に約2か月かかったが、1975年にははるかに短くなっていた"],
+    ["relationship_to_planet_of_eternals", "原典は二つの読解を許す:母惑星がそのまま永遠者の惑星である(単一惑星説)か、永遠者の惑星は同じ星系にある二つ目のより小さな世界である(二惑星説)か。この枠組みは両者を原典と両立するものとして扱う。"],
+    ["distinguished_from", "地球の近くに駐留する銀河間宇宙船(乗員9人:7人の地方代表と2人の船の士官)。地球上のエロヒムの施設(アンデス、ヒマラヤ、ギリシアなど)。モルモン教のコロブ(コーパスはエロヒムの恒星と同一視しない)"],
+    ["status_in_framework", "この枠組みにおける主要な地球外の場所:永遠者の評議会の所在地であり、復活した預言者たちの住まいであり、地球計画を運営する文明の政治的中心"],
+]
 +++
 
 **The Elohim Home Planet** is, in the Wheel of Heaven framework, the extrasolar
@@ -53,9 +55,9 @@ civilization. It is described across the three Raëlian source books consolidate
 as *Message from the Designers*: a world roughly one light-year from Earth, mild
 and lush and ringed by azure seas, home to some seven billion people whose
 official language is close to ancient Hebrew, and organized as a post-scarcity
-civilization far in advance of Earth's. {% claim(type="framework", id="woh-claim-0001") %}The corpus reads it as the political and
+civilization far in advance of Earth's. {% <claim type="framework" id="woh-claim-0001"> %}The corpus reads it as the political and
 civilizational center of the makers who, on its account, engineered terrestrial
-life{% end %} — the place the [Yahweh](../yahweh/)-led Council directs the long Earth
+life{% </claim> %} — the place the [Yahweh](../yahweh/)-led Council directs the long Earth
 project from, and the home the resurrected prophets are said to inhabit. (This
 entry also covers what the source calls the *Planet of the Eternals*, treated
 below as a reading of the same material.)

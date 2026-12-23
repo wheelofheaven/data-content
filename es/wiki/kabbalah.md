@@ -28,17 +28,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "La principal tradición mística y esotérica judía; la principal tradición esotérica occidental viva con una línea textual y pedagógica continua"
-literal_meaning = "Hebreo קַבָּלָה (*Qabbalah*), «recepción» o «tradición recibida», de la raíz קבל (*q-b-l*, «recibir»); la tradición se nombra por su modo de transmisión: una enseñanza transmitida a lo largo de una cadena y no razonada de nuevo"
-principal_textual_corpus = "*Séfer Yetzirá* (Libro de la Formación, Antigüedad tardía); *Séfer ha-Bahir* (finales del siglo XII); *Zóhar* (Libro del Esplendor, finales del siglo XIII, atribuido a Shimón bar Yojái, escrito por Moisés de León); el corpus luriánico (siglo XVI, a través de Jaim Vital); el corpus jasídico (desde el siglo XVIII)"
-core_cosmological_structure = "*Ein Sof* (la fuente infinita y no manifestada) que emana diez *sefirot* a través de cuatro mundos (*Atziluth*, *Beriah*, *Yetzirah*, *Asiyah*); las *sefirot* dispuestas en el *Etz Chaim* (Árbol de la Vida) sobre tres columnas unidas por veintidós senderos"
-the_ten_sefirot = "Kéter (Corona), Jojmá (Sabiduría), Biná (Entendimiento), Jésed (Misericordia), Guevurá (Severidad), Tiféret (Belleza), Nétsaj (Eternidad), Hod (Esplendor), Yesod (Fundamento), Maljut (Reino)"
-historical_phases = "Fundacional (Antigüedad tardía, Séfer Yetzirá); surgimiento medieval (siglos XII–XIII, Provenza y España, Bahir y Zóhar); síntesis luriánica (siglo XVI, Safed); desarrollo jasídico (desde el siglo XVIII, Europa del Este); fases académica y de renovación modernas"
-framework_position = "La valoración más positiva que el corpus hace de una tradición religiosa: la Cábala como «el libro más cercano a la verdad», cuya cosmología de las sefirot se lee como un recuerdo conservado de la pluralidad estructurada de los Elohim"
-chain_of_tradition_claim = "*Shalshelet ha-Kabbalah* («la cadena de la tradición»): una enseñanza recibida de Moisés a través de Josué, los Ancianos, los Profetas y la Gran Asamblea; los cabalistas hacen remontar su antigüedad más allá del Sinaí, hasta orígenes prehistóricos"
-distinguished_from = "El judaísmo rabínico dominante (que mantiene las sefirot dentro de un monoteísmo estricto); la Cábala cristiana (apropiación cristiana renacentista); la Qabalah hermética (apropiación esotérica occidental moderna); la tradición mística judía en sentido amplio (que incluye corrientes no cabalísticas)"
-status_in_source_material = "Documentado; el pasaje «En las raíces de todas las religiones» de *El libro que dice la verdad* es la fuente principal; el material posterior del corpus amplía la lectura de las *sefirot* y de las cifras en parasangas del *Shi'ur Qomah*"
-principal_text_for_framework_engagement = "*El libro que dice la verdad* (1974), «En las raíces de todas las religiones»; el *Shi'ur Qomah* y su lectura en clave del planeta de origen de los Elohim (véase el Explicativo «El libro más cercano a la verdad»); Jean Sendy, a partir de *La Cabale* (1960) de Alexandre Safran"
+rows = [
+    ["type", "La principal tradición mística y esotérica judía; la principal tradición esotérica occidental viva con una línea textual y pedagógica continua"],
+    ["literal_meaning", "Hebreo קַבָּלָה (*Qabbalah*), «recepción» o «tradición recibida», de la raíz קבל (*q-b-l*, «recibir»); la tradición se nombra por su modo de transmisión: una enseñanza transmitida a lo largo de una cadena y no razonada de nuevo"],
+    ["principal_textual_corpus", "*Séfer Yetzirá* (Libro de la Formación, Antigüedad tardía); *Séfer ha-Bahir* (finales del siglo XII); *Zóhar* (Libro del Esplendor, finales del siglo XIII, atribuido a Shimón bar Yojái, escrito por Moisés de León); el corpus luriánico (siglo XVI, a través de Jaim Vital); el corpus jasídico (desde el siglo XVIII)"],
+    ["core_cosmological_structure", "*Ein Sof* (la fuente infinita y no manifestada) que emana diez *sefirot* a través de cuatro mundos (*Atziluth*, *Beriah*, *Yetzirah*, *Asiyah*); las *sefirot* dispuestas en el *Etz Chaim* (Árbol de la Vida) sobre tres columnas unidas por veintidós senderos"],
+    ["the_ten_sefirot", "Kéter (Corona), Jojmá (Sabiduría), Biná (Entendimiento), Jésed (Misericordia), Guevurá (Severidad), Tiféret (Belleza), Nétsaj (Eternidad), Hod (Esplendor), Yesod (Fundamento), Maljut (Reino)"],
+    ["historical_phases", "Fundacional (Antigüedad tardía, Séfer Yetzirá); surgimiento medieval (siglos XII–XIII, Provenza y España, Bahir y Zóhar); síntesis luriánica (siglo XVI, Safed); desarrollo jasídico (desde el siglo XVIII, Europa del Este); fases académica y de renovación modernas"],
+    ["framework_position", "La valoración más positiva que el corpus hace de una tradición religiosa: la Cábala como «el libro más cercano a la verdad», cuya cosmología de las sefirot se lee como un recuerdo conservado de la pluralidad estructurada de los Elohim"],
+    ["chain_of_tradition_claim", "*Shalshelet ha-Kabbalah* («la cadena de la tradición»): una enseñanza recibida de Moisés a través de Josué, los Ancianos, los Profetas y la Gran Asamblea; los cabalistas hacen remontar su antigüedad más allá del Sinaí, hasta orígenes prehistóricos"],
+    ["distinguished_from", "El judaísmo rabínico dominante (que mantiene las sefirot dentro de un monoteísmo estricto); la Cábala cristiana (apropiación cristiana renacentista); la Qabalah hermética (apropiación esotérica occidental moderna); la tradición mística judía en sentido amplio (que incluye corrientes no cabalísticas)"],
+    ["status_in_source_material", "Documentado; el pasaje «En las raíces de todas las religiones» de *El libro que dice la verdad* es la fuente principal; el material posterior del corpus amplía la lectura de las *sefirot* y de las cifras en parasangas del *Shi'ur Qomah*"],
+    ["principal_text_for_framework_engagement", "*El libro que dice la verdad* (1974), «En las raíces de todas las religiones»; el *Shi'ur Qomah* y su lectura en clave del planeta de origen de los Elohim (véase el Explicativo «El libro más cercano a la verdad»); Jean Sendy, a partir de *La Cabale* (1960) de Alexandre Safran"],
+]
 +++
 
 **Kabbalah** (Hebrew: קַבָּלָה, *Qabbalah*, "received tradition") is the
@@ -196,10 +198,10 @@ source's praise into a specific claim — that the Kabbalah is "the closest book
 the truth" — and it can be traced to a particular text. In the same passage
 Yahweh cites two figures, the "height of the creator" at 236,000 *parasangs* and
 the "height of his heels" at 30 million, attributing them to "the Song of Songs
-(V)." {% claim(type="inferred", id="woh-claim-0021") %}Those numbers come not from the Zohar or the *sefirot* material at all, but
+(V)." {% <claim type="inferred" id="woh-claim-0021"> %}Those numbers come not from the Zohar or the *sefirot* material at all, but
 from the *Shi'ur Qomah* ("the Measure of the Stature"), a text of the
 pre-Kabbalistic *Hekhalot* literature in which the angel Metatron dictates the
-dimensions of the divine body.{% end %} The figure 236 is generated by *gematria* from
+dimensions of the divine body.{% </claim> %} The figure 236 is generated by *gematria* from
 Psalm 147:5, and the text was carried into print inside the *Sefer Raziel
 ha-Mal'akh* (Amsterdam, 1701) — which is why an esoteric Hebrew corpus could be
 described as a "book" one might obtain a copy of. On the framework's reading the

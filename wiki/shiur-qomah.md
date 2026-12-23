@@ -25,14 +25,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Text of the Hekhalot / Merkavah mystical corpus; anthropomorphic 'measure of the divine body'"
-literal_meaning = "Hebrew שִׁעוּר (*shiʿur*, 'measure, quantity') + קוֹמָה (*qomah*, 'stature, height'; in Aramaic 'body'): 'the Measure of the Stature'"
-corpus = "Hekhalot / Merkavah literature (pre-Kabbalistic Jewish mysticism)"
-dating = "Contested: Scholem — 2nd c. CE; Cohen — geonic 6th–7th c. CE; Schäfer — no single datable 'text' ('the one text is an illusion')"
-attributed_to = "Pseudepigraphically to the tannaim R. Ishmael and R. Akiva, reporting a revelation from the angel Metatron"
-key_figure = "236 (myriads of thousands of) parasangs — the height of the Creator, derived by gematria from Psalm 147:5"
-printed_in = "*Sefer Raziel ha-Mal'akh* (Amsterdam, 1701, fol. 37b); *Merkavah Shelemah* (Jerusalem, 1921); critical edition: M. S. Cohen (TSAJ 9, 1985)"
-wheel_of_heaven_reading = "The parasang figures read as a garbled record of two real astronomical distances once the *parasang* is taken as a light-second"
+rows = [
+    ["type", "Text of the Hekhalot / Merkavah mystical corpus; anthropomorphic 'measure of the divine body'"],
+    ["literal_meaning", "Hebrew שִׁעוּר (*shiʿur*, 'measure, quantity') + קוֹמָה (*qomah*, 'stature, height'; in Aramaic 'body'): 'the Measure of the Stature'"],
+    ["corpus", "Hekhalot / Merkavah literature (pre-Kabbalistic Jewish mysticism)"],
+    ["dating", "Contested: Scholem — 2nd c. CE; Cohen — geonic 6th–7th c. CE; Schäfer — no single datable 'text' ('the one text is an illusion')"],
+    ["attributed_to", "Pseudepigraphically to the tannaim R. Ishmael and R. Akiva, reporting a revelation from the angel Metatron"],
+    ["key_figure", "236 (myriads of thousands of) parasangs — the height of the Creator, derived by gematria from Psalm 147:5"],
+    ["printed_in", "*Sefer Raziel ha-Mal'akh* (Amsterdam, 1701, fol. 37b); *Merkavah Shelemah* (Jerusalem, 1921); critical edition: M. S. Cohen (TSAJ 9, 1985)"],
+    ["wheel_of_heaven_reading", "The parasang figures read as a garbled record of two real astronomical distances once the *parasang* is taken as a light-second"],
+]
 +++
 
 The **Shi'ur Qomah** (Hebrew שִׁעוּר קוֹמָה, *šiʿur qômāh*, "the Measure of the Stature") is one of the strangest and most provocative texts in Jewish mysticism: a head-to-foot enumeration of the **cosmic dimensions of the divine body**, given limb by limb in the vast distance-unit called the *[parasang](../elohim-home-planet/)*, with each limb assigned an unpronounceable secret name. It belongs to the [**Hekhalot / Merkavah literature**](../hekhalot-literature/) — the "palace" and "chariot" mysticism of late antiquity that precedes the classical [Kabbalah](../kabbalah/) by centuries. Within the Wheel of Heaven framework the Shi'ur Qomah has a specific and load-bearing role: it is the actual text behind the two measurements [Yahweh](../yahweh/) attributes to "the Kabbalah" in *The Book Which Tells the Truth* — the "height of the creator" (236,000 parasangs) and the "height of his heels" (30 million).
@@ -75,7 +77,7 @@ Although esoteric for most of its life, the Shi'ur Qomah eventually became a boo
 
 ## In the Wheel of Heaven framework
 
-{% claim(type="inferred", id="woh-claim-0021") %}The corpus reads the Shi'ur Qomah as **the specific text behind the canon's parasang figures** — resolving a long-standing source-tension, since the "Kabbalah" the passage cites is not the medieval classical Kabbalah at all, but this older Hekhalot stratum.{% end %} Where the mystical tradition saw a divine body too vast to picture, the framework supplies the missing key: [Yahweh](../yahweh/) redefines the *parasang* as the distance light travels in one second (~300,000 km), so that the two figures become the [Elohim Home Planet](../elohim-home-planet/)'s distance from its own star (236,000 parasangs ≈ 70.8 billion km) and from Earth (30 million parasangs ≈ 0.95 light-year). On this reading the measurements are not mystical hyperbole but a garbled record of two real distances, preserved by a tradition that faithfully recited what it had stopped understanding.
+{% <claim type="inferred" id="woh-claim-0021"> %}The corpus reads the Shi'ur Qomah as **the specific text behind the canon's parasang figures** — resolving a long-standing source-tension, since the "Kabbalah" the passage cites is not the medieval classical Kabbalah at all, but this older Hekhalot stratum.{% </claim> %} Where the mystical tradition saw a divine body too vast to picture, the framework supplies the missing key: [Yahweh](../yahweh/) redefines the *parasang* as the distance light travels in one second (~300,000 km), so that the two figures become the [Elohim Home Planet](../elohim-home-planet/)'s distance from its own star (236,000 parasangs ≈ 70.8 billion km) and from Earth (30 million parasangs ≈ 0.95 light-year). On this reading the measurements are not mystical hyperbole but a garbled record of two real distances, preserved by a tradition that faithfully recited what it had stopped understanding.
 
 The framework marks its own claim honestly: mainstream scholarship explains the same manuscript variance as ordinary textual fluidity in a literature that (per Schäfer) never had a fixed text. Both readings predict the same manuscripts. What makes the Shi'ur Qomah singular, on the corpus's account, is that of all the world's scriptures it is the only one that assigns the divine a magnitude **in named units and then defines the unit** — theophany transmitted as data, however corrupted.
 

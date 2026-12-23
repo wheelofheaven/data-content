@@ -62,7 +62,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes keyed by 1-based index to the
-# {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "El calendario raeliano cuenta los años «después de Hiroshima» (a. H.), con el Año Nuevo cada 6 de agosto. La correspondencia observable —el 6 de agosto de 2003 abrió el año 58, el 6 de agosto de 2024 abrió el año 79, febrero de 2026 cae en el año 80— significa que el año N empieza el 6 de agosto del año gregoriano 1945+N, de modo que el año que empezó el 6 de agosto de 1946 es el año 1. La propia entrada del corpus sobre el Apocalipsis mantiene ambos relojes: 1946 como la apertura operativa según el cómputo del material fuente, y en torno a 1950 como el límite precesional según la cronología astronómica del corpus, tratando el desfase como un rasgo de la datación y no como un problema de ella." },
@@ -77,7 +77,7 @@ footnotes = [
 +++
 
 En algún momento del invierno que unió 1946 con 1947 —los relatos nunca
-se pusieron de acuerdo sobre el mes{{ footnote(id="2") }}—, un joven
+se pusieron de acuerdo sobre el mes{{ <footnote id="2" /> }}—, un joven
 pastor de los beduinos ta'amireh llamado Muhammed edh-Dhib, «el lobo»,
 arrojó una piedra a un hueco en los riscos que dominan la orilla
 noroeste del Mar Muerto y oyó que algo se rompía. Las tinajas que
@@ -99,23 +99,23 @@ haber conocido—.
 Este proyecto lleva un segundo calendario, y en él la fecha del hallazgo
 se lee de otra manera. El material de origen raeliano cuenta los años
 desde 1946 —«el año uno después de Rael»
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=172) %}ETTMTTP 3:172{% end %}),
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={172}> %}ETTMTTP 3:172{% </libref> %}),
 el año siguiente al destello atómico sobre Hiroshima—, y su texto fundacional
 encabeza su quinto capítulo con la fórmula fundacional de la era —*«1946,
 año 1 de la nueva era»*—
-({% libref(book="the-book-which-tells-the-truth", chapter=5, verse=1) %}TBWTT 5:1{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={1}> %}TBWTT 5:1{% </libref> %}).
 El ser que dictó ese texto explicó la elección del mensajero en el mismo
 aliento:
 
-{% library(book="the-book-which-tells-the-truth", chapter=1, verse=47) %}
+{% <library book="the-book-which-tells-the-truth" chapter={1} verse={47}> %}
 Por último, decidimos escoger a alguien después de la primera explosión
 atómica, que tuvo lugar en 1945, y tú naciste en 1946. Te hemos estado
 observando desde tu nacimiento —e incluso antes—. Por eso te hemos
 elegido.
-{% end %}
+{% </library> %}
 
-Según la aritmética propia de la era{{ footnote(id="1") }}, el año uno
-se abrió el 6 de agosto de 1946; Claude Vorilhon —{% wiki(slug="rael") %}Raël{% end %}—
+Según la aritmética propia de la era{{ <footnote id="1" /> }}, el año uno
+se abrió el 6 de agosto de 1946; Claude Vorilhon —{% <wiki slug="rael"> %}Raël{% </wiki> %}—
 nació ocho semanas después de comenzado, el 30 de septiembre de 1946. Y
 en algún momento de los meses a un lado u otro de aquel otoño, la piedra
 de un pastor resquebrajó una tinaja, y libros sellados desde el año 68
@@ -140,30 +140,30 @@ Empecemos por el marco que el propio canon aporta, porque resulta ser
 una cita. Cuando el texto fundacional trabaja a través del libro de
 Daniel, reproduce la instrucción final del ángel al profeta:
 
-{% library(book="the-book-which-tells-the-truth", chapter=3, verse=222) %}
+{% <library book="the-book-which-tells-the-truth" chapter={3} verse={222}> %}
 «Pero tú, Daniel, cierra las palabras y sella el libro hasta el tiempo
 del fin: muchos correrán de aquí para allá, y la ciencia se
 aumentará.» (Daniel, XII-4)
-{% end %}
+{% </library> %}
 
 Y la glosa que sigue es toda la teoría de la revelación del canon en una
 sola frase: *«Estas palabras, de hecho, solo pueden comprenderse cuando
 el hombre ha alcanzado un nivel suficiente de conocimiento científico
 —es decir, ahora»*
-({% libref(book="the-book-which-tells-the-truth", chapter=3, verse=223) %}TBWTT 3:223{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={223}> %}TBWTT 3:223{% </libref> %}).
 Entre las señales que enumera para el «ahora»: *«Cuando el pueblo de
 Israel recupere su país tras la larga dispersión. El estado de Israel
 fue creado hace algunas décadas, al mismo tiempo que la explosión
 científica de los hombres de la Tierra»*
-({% libref(book="the-book-which-tells-the-truth", chapter=3, verse=225) %}TBWTT 3:225{% end %}).
-El {% wiki(slug="apocalypse") %}Apocalipsis{% end %}, en el uso del
+({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={225}> %}TBWTT 3:225{% </libref> %}).
+El {% <wiki slug="apocalypse"> %}Apocalipsis{% </wiki> %}, en el uso del
 corpus, no es una catástrofe; es el *apokalypsis* griego, el
 develamiento —un período, no un suceso, en el que las cosas selladas
 están programadas para abrirse—.
 
 Ahora pongamos junto a eso la autocomprensión de las gentes que poseían
 las tinajas. La comunidad de Qumrán leía la Escritura a través de un
-género de su propia invención, el pesher{{ footnote(id="3") }}, y el
+género de su propia invención, el pesher{{ <footnote id="3" /> }}, y el
 comentario a Habacuc —uno de los tres rollos del primer brazado de
 edh-Dhib— declara la hermenéutica sin rodeos:
 
@@ -180,16 +180,16 @@ generación final. La comunidad se creía a sí misma esa generación; se
 equivocó por diecinueve siglos, o —la lectura que este artículo existe
 para considerar— su biblioteca iba dirigida, como todos sus profetas, a
 una generación final que no podía conocer. En cualquier caso, el hecho
-físico es lo bastante extraño como para enunciarlo con claridad. {% claim(type="speculative", id="woh-claim-0026") %}Una
+físico es lo bastante extraño como para enunciarlo con claridad. {% <claim type="speculative" id="woh-claim-0026"> %}Una
 comunidad obsesionada con el desellado programado de los libros selló
 sus propios libros en tinajas; las tinajas sobrevivieron a la comunidad,
 a su templo, a su imperio y a las vocales de su lengua; y se abrieron en
 el primer año de una era cuyo texto fundacional cita, como su carta, el
-versículo sobre el libro sellado hasta el tiempo del fin.{% end %} Daniel de
+versículo sobre el libro sellado hasta el tiempo del fin.{% </claim> %} Daniel de
 nuevo, ocho versículos después, tal como lo cita el canon: *«Anda,
 Daniel, pues estas palabras están cerradas y selladas hasta el tiempo
 del fin»*
-({% libref(book="the-book-which-tells-the-truth", chapter=3, verse=226) %}TBWTT 3:226{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={226}> %}TBWTT 3:226{% </libref> %}).
 
 Los rollos no volvieron solos, y el artículo complementario documenta el
 racimo del año uno con toda amplitud —la bomba, ENIAC, los platillos
@@ -198,10 +198,10 @@ existencia la misma semana en que Sukenik se llevó el Rollo de la Guerra
 a casa desde Belén—. El canon lee esa ventana como una era de
 develamiento que se abre en 1945–46, ligada al *«ruido de un clamor
 desde la puerta del pescado»* de Sofonías
-({% libref(book="zephaniah", chapter=1, verse=10) %}Sofonías 1:10{% end %})
+({% <libref book="zephaniah" chapter={1} verse={10}> %}Sofonías 1:10{% </libref> %})
 —*«el paso a la nueva era de Acuario… Y si naciste en 1946, no es por
 casualidad»*
-({% libref(book="the-book-which-tells-the-truth", chapter=5, verse=7) %}TBWTT 5:7{% end %})—.
+({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={7}> %}TBWTT 5:7{% </libref> %})—.
 Un escéptico responderá que la historia es densa y que los lectores
 ávidos de patrones siempre encuentran constelaciones, y esta página lo
 concede —su frontmatter dice `speculative`, no `inferred`—. Pero la
@@ -227,7 +227,7 @@ propios rankings de popularidad como dato —unas treinta y seis copias de
 Salmos, treinta de Deuteronomio, veintiuna de Isaías—. La pieza central,
 de los tres primeros de edh-Dhib, es el Gran Rollo de Isaías: 7,34
 metros de cuero, cincuenta y cuatro columnas, los sesenta y seis
-capítulos completos, copiado hacia el 125 a. C.{{ footnote(id="8") }}
+capítulos completos, copiado hacia el 125 a. C.{{ <footnote id="8" /> }}
 —un libro bíblico completo un milenio más antiguo que los códices que
 hay detrás de toda Biblia moderna, que difiere de ellos en más de 2.600
 particularidades y sin embargo, en sustancia, es el mismo libro—. Ambas
@@ -259,12 +259,12 @@ empíricamente. Antes del canon había una biblioteca —textos plurales,
 ediciones plurales, «una colección de libros autoritativos» que aún no
 era «una colección autoritativa de libros»— y la fijación llegó después,
 por comité humano, exactamente como exige el
-{% wiki(slug="plurality-of-gods") %}relato del gran editado{% end %} del
+{% <wiki slug="plurality-of-gods"> %}relato del gran editado{% </wiki> %} del
 corpus. Los rollos incluso pillaron a los editores en el acto. En
-{% libref(book="deuteronomy", chapter=32, verse=8) %}Deuteronomio
-32:8{% end %}, el {% wiki(slug="masoretic-text") %}texto masorético{% end %} dice que el Altísimo repartió las
+{% <libref book="deuteronomy" chapter={32} verse={8}> %}Deuteronomio
+32:8{% </libref> %}, el {% <wiki slug="masoretic-text"> %}texto masorético{% </wiki> %} dice que el Altísimo repartió las
 naciones «según el número de los hijos de Israel»; el fragmento de la
-Cueva 4 4QDeutj lee *«hijos de elohim»*{{ footnote(id="5") }} —la
+Cueva 4 4QDeutj lee *«hijos de elohim»*{{ <footnote id="5" /> }} —la
 lectura que la erudición dominante juzga original, y su reemplazo una
 «alteración antipoliteísta», en la expresión de Tov—. El versículo sobre
 el que se apoyan la literatura del consejo divino, Paul Wallis, Mauro
@@ -279,13 +279,13 @@ La revelación más honda no fueron los textos bíblicos, sino sus
 compañeros de estantería, porque la biblioteca conservó libros que los
 cánones posteriores tiraron —y los conservó en abundancia—.
 
-{% wiki(slug="book-of-enoch") %}El Libro de Enoc{% end %}, citado como Escritura en la carta de Judas del Nuevo
+{% <wiki slug="book-of-enoch"> %}El Libro de Enoc{% </wiki> %}, citado como Escritura en la carta de Judas del Nuevo
 Testamento y luego expulsado de toda Biblia salvo la de Etiopía,
 sobrevivió en Qumrán en once manuscritos arameos (4Q201–212) —más copias
 que la mayoría de los libros bíblicos—. Los fragmentos más antiguos de
 su Libro Astronómico datan de principios del siglo II a. C., empujando
 la composición aún más atrás; en ellos el ángel Uriel enseña a Enoc el
-calendario solar de 364 días{{ footnote(id="4") }} por el que se regía
+calendario solar de 364 días{{ <footnote id="4" /> }} por el que se regía
 toda la comunidad. [Jubileos](/library/book-of-jubilees/), el recuento
 del Génesis como una cronología de ciclos de cuarenta y nueve años,
 sobrevivió en al menos catorce y quizá dieciséis copias —mejor
@@ -296,7 +296,7 @@ propias reglas «igualmente como autoritativos»; no había línea donde se
 detuviera la Escritura. El corpus de este proyecto, que ha traducido y
 puesto en estantería a [Enoc](/library/book-of-enoch/) y a Jubileos en
 su propia
-{% wiki(slug="reference-corpus-of-the-raelian-canon") %}biblioteca{% end %}
+{% <wiki slug="reference-corpus-of-the-raelian-canon"> %}biblioteca{% </wiki> %}
 precisamente porque la memoria de la tradición es más ancha que su
 canon, toma el punto como vindicación de método: los libros que los
 concilios cortaron no eran curiosidades marginales. En el estrato más
@@ -304,16 +304,16 @@ antiguo accesible de la tradición, eran el plan de estudios central.
 
 Y qué libros son. La literatura enóquica es la propia expansión de la
 tradición hebrea de
-{% libref(book="genesis", chapter=6, verse=1) %}Génesis 6:1–4{% end %}
+{% <libref book="genesis" chapter={6} verse={1}> %}Génesis 6:1–4{% </libref> %}
 —los hijos de los Elohim que tomaron esposas humanas, los gigantes que
 siguieron, los Vigilantes que enseñaron artes prohibidas y fueron
 castigados por ello— el texto-semilla de todo lo que este corpus trata
-bajo las narrativas de la {% wiki(slug="serpent") %}Serpiente{% end %} y
-de los {% wiki(slug="adamites") %}Adamitas{% end %}, y de la propia
+bajo las narrativas de la {% <wiki slug="serpent"> %}Serpiente{% </wiki> %} y
+de los {% <wiki slug="adamites"> %}Adamitas{% </wiki> %}, y de la propia
 afirmación del canon de que los creadores *«podían aparearse con las
 hijas de los hombres que habían creado a su imagen y tener por ellas
 hijos excepcionales»*
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=55) %}TBWTT 2:55{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={55}> %}TBWTT 2:55{% </libref> %}).
 Qumrán guardaba una obra enóquica más que los cánones perdieron tan por
 completo que solo los herejes de Mani la recordaban: el Libro de los
 Gigantes, en unos diez manuscritos, en el que los hijos gigantes de los
@@ -339,7 +339,7 @@ simiente es tuya»*— que el niño es suyo. Déjese a un lado todo marco
 interpretativo y la escena aún atestigua esto: los judíos del período
 del Segundo Templo hallaban del todo pensable que un niño humano pudiera
 ser engendrado por los seres del cielo, y escribieron drama doméstico
-sobre esa posibilidad. El corpus lee a {% wiki(slug="noah") %}Noé{% end %}
+sobre esa posibilidad. El corpus lee a {% <wiki slug="noah"> %}Noé{% </wiki> %}
 dentro de exactamente ese mundo.
 
 ## La liberación programada
@@ -348,12 +348,12 @@ Si un tema organiza los rollos sectarios, es el tiempo —tiempo medido,
 periodizado, con cuenta atrás— y aquí las preocupaciones de la
 biblioteca y las de este proyecto corren tan en paralelo que la sección
 casi puede escribirse sola. El corpus lleva el nombre de la
-{% wiki(slug="wheel-of-heaven") %}rueda del cielo{% end %}; su cronología
-se rige por {% wiki(slug="world-age") %}eras del mundo{% end %} cortadas
-del {% wiki(slug="great-year") %}ciclo precesional{% end %}; su
-{% wiki(slug="great-return") %}escatología es un retorno
-programado{% end %}. La cronología de la comunidad de Qumrán se regía por
-jubileos{{ footnote(id="7") }} cortados de un calendario de semanas
+{% <wiki slug="wheel-of-heaven"> %}rueda del cielo{% </wiki> %}; su cronología
+se rige por {% <wiki slug="world-age"> %}eras del mundo{% </wiki> %} cortadas
+del {% <wiki slug="great-year"> %}ciclo precesional{% </wiki> %}; su
+{% <wiki slug="great-return"> %}escatología es un retorno
+programado{% </wiki> %}. La cronología de la comunidad de Qumrán se regía por
+jubileos{{ <footnote id="7" /> }} cortados de un calendario de semanas
 perfectas, y su escatología era una liberación programada.
 
 Primero el calendario. Frente al año lunar del templo, la comunidad
@@ -390,18 +390,18 @@ final se asigna a un ejecutor con nombre:
 >
 > — 11QMelchizedek, aplicando el Salmo 82:1 a Melquisedec (trad. Vermes)
 
-El *elohim* del {% libref(book="psalms", chapter=82, verse=1) %}Salmo
-82{% end %}{{ footnote(id="6") }}, en este texto judío precristiano, es
+El *elohim* del {% <libref book="psalms" chapter={82} verse={1}> %}Salmo
+82{% </libref> %}{{ <footnote id="6" /> }}, en este texto judío precristiano, es
 Melquisedec —un ser celestial que no es Yahvé, que preside en el consejo
 de los dioses, que «ejecutará la venganza de los juicios de Dios» contra
 Belial y sus espíritus, y cuyo «año de gracia» (la expresión está tomada
-de {% libref(book="isaiah", chapter=61, verse=2) %}Isaías 61{% end %},
+de {% <libref book="isaiah" chapter={61} verse={2}> %}Isaías 61{% </libref> %},
 con Melquisedec puesto donde el texto tenía a Yahvé) cae al término del
 décimo jubileo, cuando «se hará expiación por todos los hijos de la
 luz»—. Los lectores del corpus no necesitarán ayuda con esto. Una
 pluralidad de elohim; individuos con nombre dentro de ella que ostentan
 cargos y jurisdicciones; un
-{% wiki(slug="council-of-the-eternals") %}consejo{% end %} que juzga; una
+{% <wiki slug="council-of-the-eternals"> %}consejo{% </wiki> %} que juzga; una
 liberación que llega no cuando los hombres la merecen sino cuando la
 cuenta se completa —el rollo es el mundo del consejo divino del marco,
 escrito por manos hebreas un siglo antes del cristianismo, y estuvo
@@ -410,16 +410,16 @@ Cánticos del Sacrificio del Sábado —la liturgia angélica en diez copias,
 donde a las huestes que adoran se las llama *elohim* y *elim*, «los
 semejantes a dioses», y el ciclo culmina ante la *merkavah*, el trono-
 carro de Ezequiel— la liturgia que la erudición trata como el semillero
-de la posterior {% wiki(slug="hekhalot-literature") %}mística de la
-merkavah{% end %} que el corpus lee operativamente. Y en siete
+de la posterior {% <wiki slug="hekhalot-literature"> %}mística de la
+merkavah{% </wiki> %} que el corpus lee operativamente. Y en siete
 manuscritos repartidos por cinco cuevas yacía la Nueva Jerusalén aramea,
 en la que un ángel con una caña de medir de siete codos guía a un
 vidente por una ciudad de dimensiones colosales, exactamente enumeradas
 —doce puertas con los nombres de las tribus, manzana tras manzana
 uniforme— el antepasado directo de la ciudad medida del Apocalipsis y la
 familia textual que hay detrás de las entradas
-{% wiki(slug="new-jerusalem") %}Nueva Jerusalén{% end %} y
-{% wiki(slug="embassy") %}embajada{% end %} de este corpus: el futuro
+{% <wiki slug="new-jerusalem"> %}Nueva Jerusalén{% </wiki> %} y
+{% <wiki slug="embassy"> %}embajada{% </wiki> %} de este corpus: el futuro
 llegando como arquitectura, especificado hasta el codo, esperando su
 terreno.
 
@@ -460,7 +460,7 @@ humana a compartir; los textos, una vez liberados, no contenían nada que
 iglesia alguna necesitara ocultar. El escándalo fue de lentitud, no de
 supresión —digno de recordar cada vez que este corpus sopesa
 afirmaciones de
-{% wiki(slug="military-cover-up-of-exobiology") %}ocultamiento{% end %}
+{% <wiki slug="military-cover-up-of-exobiology"> %}ocultamiento{% </wiki> %}
 en otros lugares—.
 
 Y el desellado, una vez comenzado, no se detuvo. Todo el corpus está
@@ -471,7 +471,7 @@ la dirección opuesta; nuevos fragmentos griegos de Zacarías y Nahúm
 salieron de la Cueva del Horror en 2021, los primeros en sesenta años; y
 en 2025 un equipo de Groninga entrenó un modelo de IA para redatar los
 manuscritos —sus constructores lo llamaron, con acierto,
-Enoc{{ footnote(id="8") }}— y empezó a retrasar algunos de los rollos
+Enoc{{ <footnote id="8" /> }}— y empezó a retrasar algunos de los rollos
 hacia las propias vidas de sus autores. Los libros sellados contra el
 tiempo del fin siguen abriéndose, según un calendario que ningún editor
 controla.
@@ -532,8 +532,8 @@ el muro negro mantenía su puesto enfrente, porque la guerra de la luz y
 las tinieblas no ha terminado. El corpus sostiene que la cuenta que los
 pactistas llevaban sigue corriendo —sobre una rueda más antigua que su
 calendario— y que lo que aguardaban bajo el nombre del décimo jubileo es
-lo que él aguarda bajo el nombre del {% wiki(slug="great-return") %}Retorno{% end %}.
-En esa lectura, los {% wiki(slug="dead-sea-scrolls") %}Manuscritos del Mar Muerto{% end %} no son meramente el
+lo que él aguarda bajo el nombre del {% <wiki slug="great-return"> %}Retorno{% </wiki> %}.
+En esa lectura, los {% <wiki slug="dead-sea-scrolls"> %}Manuscritos del Mar Muerto{% </wiki> %} no son meramente el
 primer gran suceso arqueológico de la era. Son la primera entrega del
 año uno: el correo sellado de la tradición, matasellado en la caída del
 Templo, dirigido al tiempo del fin, y abierto —de madrugada, por un niño
@@ -546,7 +546,7 @@ con una piedra— justo a tiempo.
   complementario —lo que *pasó* con las tinajas: el descubrimiento, el
   escándalo editorial de cuarenta años y la sincronicidad del año uno
   con toda amplitud—.
-- La entrada {% wiki(slug="apocalypse") %}Apocalipsis{% end %}, para el
+- La entrada {% <wiki slug="apocalypse"> %}Apocalipsis{% </wiki> %}, para el
   tratamiento completo de marco de 1945–46 como la apertura de la era
   del develamiento, y el capítulo [Era de
   Acuario](/timeline/age-of-aquarius/) de la Cronología para el racimo
@@ -554,9 +554,9 @@ con una piedra— justo a tiempo.
 - Las traducciones del [Libro de Enoc](/library/book-of-enoch/) y de
   [Jubileos](/library/book-of-jubilees/) del corpus, para los dos libros
   perdidos que las cuevas devolvieron al núcleo de la tradición.
-- Las entradas {% wiki(slug="plurality-of-gods") %}pluralidad de
-  dioses{% end %} y {% wiki(slug="council-of-the-eternals") %}Consejo de los
-  Eternos{% end %}, para la lectura de marco de los textos del consejo
+- Las entradas {% <wiki slug="plurality-of-gods"> %}pluralidad de
+  dioses{% </wiki> %} y {% <wiki slug="council-of-the-eternals"> %}Consejo de los
+  Eternos{% </wiki> %}, para la lectura de marco de los textos del consejo
   divino que 4QDeutj y 11QMelchizedek portan en forma antigua.
 - [Las primeras mezquitas miraban a Petra, no a La
   Meca](/articles/the-first-mosques-faced-petra-not-mecca/), para el

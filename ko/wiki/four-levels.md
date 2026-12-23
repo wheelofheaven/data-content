@@ -25,22 +25,24 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "윤리적·실천적 틀. 무한–프랙탈 우주론–살아 있는 지구 우주론의 실천적 짝"
-basic_premise = "모든 상황에서 사물은 네 단계 — 무한, 엘로힘, 인간 사회, 개인 — 에 비추어 함께 저울질되어야 하며, 사랑이 그 상수입니다"
-the_four_levels = "1단계: 무한(우주적 관점). 2단계: 엘로힘(창조자들). 3단계: 인간 사회(집단). 4단계: 개인(개인적 의미)"
-operational_character = "위계적이 아니라 다관점적 — 네 단계를 동시에 견지하며, 사랑이 이를 통합하는 상수입니다"
-hierarchical_asymmetry = "단계들의 비중은 같지 않습니다: '가장 중요한 단계는 무한에 관한 단계이며, 모든 것은 바로 이 단계에 비추어 판단해야 합니다.' 무한은 나머지 세 단계를 압도하는 것이 아니라 방향을 잡아 줍니다"
-tension_resolution_function = "각 단계는 다른 단계들이 불러오는 실패를 견제합니다. 1단계는 부풀려진 자기 중요성을, 2단계는 허무주의를, 3단계는 유아론을, 4단계는 집단의 폭정을 견제합니다"
-position_in_framework = "우주론 군(무한, 프랙탈 우주론, 매스 이펙트, 살아 있는 지구)의 윤리적·실천적 측면 — 그 우주론을 삶의 지침으로 바꾸는 규칙"
-distinguished_from = "위계적 가치 사다리(상위 가치가 하위 가치를 압도), 힌두교의 푸루샤르타(네 가지 평가 각도가 아니라 삶의 네 목표), 스토아학파의 관심의 원(다층적 판단이 아니라 범위의 확장), 효과적 이타주의의 계산, 러브크래프트식 우주주의(우주적 규모를 절망으로 읽음)"
-status_in_source_material = "*Extra-Terrestrials Took Me to Their Planet*(1975)의 'The Keys' 중 'Humanity' 절에서 야훼가 직접 진술하며, *Message from the Designers* FAQ에서 단계별로 다시 진술됩니다"
-principal_text = "*Extra-Terrestrials Took Me to Their Planet*(1975), 'The Keys' 장, 'Humanity' 절. *Message from the Designers*의 'What is the Purpose of Life?' 구절"
+rows = [
+    ["type", "윤리적·실천적 틀. 무한–프랙탈 우주론–살아 있는 지구 우주론의 실천적 짝"],
+    ["basic_premise", "모든 상황에서 사물은 네 단계 — 무한, 엘로힘, 인간 사회, 개인 — 에 비추어 함께 저울질되어야 하며, 사랑이 그 상수입니다"],
+    ["the_four_levels", "1단계: 무한(우주적 관점). 2단계: 엘로힘(창조자들). 3단계: 인간 사회(집단). 4단계: 개인(개인적 의미)"],
+    ["operational_character", "위계적이 아니라 다관점적 — 네 단계를 동시에 견지하며, 사랑이 이를 통합하는 상수입니다"],
+    ["hierarchical_asymmetry", "단계들의 비중은 같지 않습니다: '가장 중요한 단계는 무한에 관한 단계이며, 모든 것은 바로 이 단계에 비추어 판단해야 합니다.' 무한은 나머지 세 단계를 압도하는 것이 아니라 방향을 잡아 줍니다"],
+    ["tension_resolution_function", "각 단계는 다른 단계들이 불러오는 실패를 견제합니다. 1단계는 부풀려진 자기 중요성을, 2단계는 허무주의를, 3단계는 유아론을, 4단계는 집단의 폭정을 견제합니다"],
+    ["position_in_framework", "우주론 군(무한, 프랙탈 우주론, 매스 이펙트, 살아 있는 지구)의 윤리적·실천적 측면 — 그 우주론을 삶의 지침으로 바꾸는 규칙"],
+    ["distinguished_from", "위계적 가치 사다리(상위 가치가 하위 가치를 압도), 힌두교의 푸루샤르타(네 가지 평가 각도가 아니라 삶의 네 목표), 스토아학파의 관심의 원(다층적 판단이 아니라 범위의 확장), 효과적 이타주의의 계산, 러브크래프트식 우주주의(우주적 규모를 절망으로 읽음)"],
+    ["status_in_source_material", "*Extra-Terrestrials Took Me to Their Planet*(1975)의 'The Keys' 중 'Humanity' 절에서 야훼가 직접 진술하며, *Message from the Designers* FAQ에서 단계별로 다시 진술됩니다"],
+    ["principal_text", "*Extra-Terrestrials Took Me to Their Planet*(1975), 'The Keys' 장, 'Humanity' 절. *Message from the Designers*의 'What is the Purpose of Life?' 구절"],
+]
 +++
 
-{% claim(type="framework", id="woh-claim-0041") %}**Four Levels** is the name the Wheel of Heaven corpus gives to a rule stated by
+{% <claim type="framework" id="woh-claim-0041"> %}**Four Levels** is the name the Wheel of Heaven corpus gives to a rule stated by
 [Yahweh](../yahweh/) in the Raëlian source texts: that any situation should be
 weighed against four frames of reference at once — infinity, the
-[Elohim](../elohim/) who created us, human society, and the individual self.{% end %} The
+[Elohim](../elohim/) who created us, human society, and the individual self.{% </claim> %} The
 rule first appears in the "Humanity" section of "The Keys," in
 *Extra-Terrestrials Took Me to Their Planet* (1975):
 

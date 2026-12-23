@@ -29,18 +29,20 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "רצועת קבוצות הכוכבים לאורך המילקה; המסגרת התצפיתית שבבסיס עידני העולם הפרצסיוניים"
-definition = "רצועת השמיים המשתרעת כ־8° לכל צד של המילקה, ומחולקת לשנים־עשר אזורים של קבוצות כוכבים הקרויים על שם דמויות קטנות (בעלי חיים, בני אדם ועצמים דוממים), שהשמש, הירח וכוכבי הלכת חוצים בתנועתם השמימית הנראית"
-the_twelve_signs = "טלה, שור, תאומים, סרטן, אריה, בתולה, מאזניים, עקרב, קשת, גדי (עז־הים), דלי (שואב המים), דגים"
-six_paired_oppositions = "טלה↔מאזניים, שור↔עקרב, תאומים↔קשת, סרטן↔גדי, אריה↔דלי, בתולה↔דגים — שישה צירים המולידים את עקרון החתימה הכפולה"
-ecliptic_basis = "המילקה — המסלול השנתי הנראה של השמש על רקע הכוכבים, הנוצר מתנועת כדור הארץ במסלולו סביב השמש, ונוטה כ־23.44° למשווה השמימי"
-constellational_basis = "שתים־עשרה קבוצות הכוכבים תופסות היקפים זוויתיים שונים לאורך המילקה (גבולות IAU מודרניים; 30° אידיאליות לכל מזל בשימוש האסטרולוגי הקלאסי); קבוצות הכוכבים אינן שוות בגודלן — הבתולה הגדולה ביותר, הסרטן הקטנה ביותר"
-mechanism_of_precessional_relevance = "השוויון האביבי נוקף אחורה (מערבה) דרך גלגל המזלות בקצב של כקבוצת כוכבים אחת לכל 2,160 שנים, ויוצר את רצף העידנים הנקיפתיים (גדי ← קשת ← עקרב ← ... ← דגים ← דלי ← וחזרה לגדי)"
-framework_reading = "הזודיאק ככלי ההנדסי של האלוהים — לוח השנה ארוך הטווח שתוכנן עבור המיזם שלהם על כדור הארץ, ששמותיו ומבנה הניגודים הזוגיים שלו הם מאפיינים תפקודיים ולא מוסכמות מיסטיות"
-zodiacal_names_origin = "לפי קריאת הקורפוס, הקיצור של האלוהים עצמם לשנים־עשר מקטעי המילקה, שעבר בירושה לציוויליזציות האנושיות דרך מסירה תרבותית שלאחר המבול ושונה תוך שמירת המבנה בן שנים־עשר החלקים"
-distinguished_from = "הזודיאק הטרופי של האסטרולוגיה המקובלת (מזלות הקשורים למיקומים עונתיים ולא לקבוצות הכוכבים בפועל, מנותקים מן הפרצסיה); המקבילות הבין־תרבותיות לזודיאק (מחזור שנים־עשר החיות הסיני, שיטת הנקשטרות ההודית, מסורות לוח השנה המסו־אמריקניות) הנושאות תוכן מקביל במסגורים משלהן; וקבוצת קבוצות הכוכבים האסטרונומית הרחבה (88 קבוצות הכוכבים של IAU, ששתים־עשרה המזלות הן תת־קבוצה שלהן)"
-status_in_framework = "יסודי; הזודיאק הוא ההשלמה התצפיתית־סמלית לכרונולוגיית עידני העולם, ושניהם יחד יוצרים את הארכיטקטורה הקוסמית־כרונולוגית של הקורפוס"
-principal_corpus_treatment = "*timeline.epub*, ובמיוחד 'The Zodiacal Framework as Engineering Tool' בפרק המאזניים; ז'אן סנדי, *L'ère du Verseau* (1970), על השימוש של משה בסמליות הזודיאקלית (ה־*religion zodiacale*)"
+rows = [
+    ["type", "רצועת קבוצות הכוכבים לאורך המילקה; המסגרת התצפיתית שבבסיס עידני העולם הפרצסיוניים"],
+    ["definition", "רצועת השמיים המשתרעת כ־8° לכל צד של המילקה, ומחולקת לשנים־עשר אזורים של קבוצות כוכבים הקרויים על שם דמויות קטנות (בעלי חיים, בני אדם ועצמים דוממים), שהשמש, הירח וכוכבי הלכת חוצים בתנועתם השמימית הנראית"],
+    ["the_twelve_signs", "טלה, שור, תאומים, סרטן, אריה, בתולה, מאזניים, עקרב, קשת, גדי (עז־הים), דלי (שואב המים), דגים"],
+    ["six_paired_oppositions", "טלה↔מאזניים, שור↔עקרב, תאומים↔קשת, סרטן↔גדי, אריה↔דלי, בתולה↔דגים — שישה צירים המולידים את עקרון החתימה הכפולה"],
+    ["ecliptic_basis", "המילקה — המסלול השנתי הנראה של השמש על רקע הכוכבים, הנוצר מתנועת כדור הארץ במסלולו סביב השמש, ונוטה כ־23.44° למשווה השמימי"],
+    ["constellational_basis", "שתים־עשרה קבוצות הכוכבים תופסות היקפים זוויתיים שונים לאורך המילקה (גבולות IAU מודרניים; 30° אידיאליות לכל מזל בשימוש האסטרולוגי הקלאסי); קבוצות הכוכבים אינן שוות בגודלן — הבתולה הגדולה ביותר, הסרטן הקטנה ביותר"],
+    ["mechanism_of_precessional_relevance", "השוויון האביבי נוקף אחורה (מערבה) דרך גלגל המזלות בקצב של כקבוצת כוכבים אחת לכל 2,160 שנים, ויוצר את רצף העידנים הנקיפתיים (גדי ← קשת ← עקרב ← ... ← דגים ← דלי ← וחזרה לגדי)"],
+    ["framework_reading", "הזודיאק ככלי ההנדסי של האלוהים — לוח השנה ארוך הטווח שתוכנן עבור המיזם שלהם על כדור הארץ, ששמותיו ומבנה הניגודים הזוגיים שלו הם מאפיינים תפקודיים ולא מוסכמות מיסטיות"],
+    ["zodiacal_names_origin", "לפי קריאת הקורפוס, הקיצור של האלוהים עצמם לשנים־עשר מקטעי המילקה, שעבר בירושה לציוויליזציות האנושיות דרך מסירה תרבותית שלאחר המבול ושונה תוך שמירת המבנה בן שנים־עשר החלקים"],
+    ["distinguished_from", "הזודיאק הטרופי של האסטרולוגיה המקובלת (מזלות הקשורים למיקומים עונתיים ולא לקבוצות הכוכבים בפועל, מנותקים מן הפרצסיה); המקבילות הבין־תרבותיות לזודיאק (מחזור שנים־עשר החיות הסיני, שיטת הנקשטרות ההודית, מסורות לוח השנה המסו־אמריקניות) הנושאות תוכן מקביל במסגורים משלהן; וקבוצת קבוצות הכוכבים האסטרונומית הרחבה (88 קבוצות הכוכבים של IAU, ששתים־עשרה המזלות הן תת־קבוצה שלהן)"],
+    ["status_in_framework", "יסודי; הזודיאק הוא ההשלמה התצפיתית־סמלית לכרונולוגיית עידני העולם, ושניהם יחד יוצרים את הארכיטקטורה הקוסמית־כרונולוגית של הקורפוס"],
+    ["principal_corpus_treatment", "*timeline.epub*, ובמיוחד 'The Zodiacal Framework as Engineering Tool' בפרק המאזניים; ז'אן סנדי, *L'ère du Verseau* (1970), על השימוש של משה בסמליות הזודיאקלית (ה־*religion zodiacale*)"],
+]
 +++
 
 The **Zodiac** (Greek: ζῳδιακὸς κύκλος, *zōidiakos kyklos*, "circle of small
@@ -58,10 +60,10 @@ astronomy through Greek systematisation into modern astronomy and astrology
 alike.
 
 The zodiac matters to the Wheel of Heaven framework as the constellational
-backbone of its chronology. {% claim(type="framework", id="woh-claim-0003") %}The twelve signs name the twelve **precessional
+backbone of its chronology. {% <claim type="framework" id="woh-claim-0003"> %}The twelve signs name the twelve **precessional
 ages** — the roughly 2,160-year intervals through which the
 [precession of the equinoxes](../precession/) carries the spring equinox point
-backward around the [Great Year](../great-year/) of about 25,920 years.{% end %} On the
+backward around the [Great Year](../great-year/) of about 25,920 years.{% </claim> %} On the
 framework's reading the zodiac is not a mystical inheritance but an engineering
 instrument: the long-duration calendar the [Elohim](../elohim/) used to organise
 their project on Earth, its names and structure inherited — and mythologised —
@@ -182,18 +184,18 @@ The reading has a scholarly lineage. Its cross-cultural half rests on *Hamlet's
 Mill* (Giorgio de Santillana and Hertha von Dechend, 1969), the study of
 precession encoded in world mythology that the corpus adopts as interpretive
 infrastructure — honestly, as an inferred reading rather than settled
-fact.{{ cite(id="hamlets-mill", text="[1]", title="de Santillana & von Dechend, *Hamlet's Mill* (1969) — precessional content encoded in cross-cultural myth") }}
+fact.{{ <cite id="hamlets-mill" text="[1]" title="de Santillana & von Dechend, *Hamlet's Mill* (1969) — precessional content encoded in cross-cultural myth" /> }}
 Its biblical half draws on **Jean Sendy**, whose *L'ère du Verseau* (1970) reads
 Moses as working through a *religion zodiacale*: aware that the equinox had moved
 from Taurus into Aries, he cast the Golden Calf as a "calf, son of the Bull" —
 the old bull-cult surviving illegitimately into the age of the
-ram.{{ cite(id="the-coming-of-the-gods", text="[2]", title="Sendy, *L'Ère du Verseau* (1970) — Moses and the religion zodiacale; the precessional reading of biblical symbolism") }}
+ram.{{ <cite id="the-coming-of-the-gods" text="[2]" title="Sendy, *L'Ère du Verseau* (1970) — Moses and the religion zodiacale; the precessional reading of biblical symbolism" /> }}
 Sendy carries the same logic into the next age: Christianity as a *religion
 zodiacale* of Pisces, with the fish as its emblem and the Virgin as the paired
 opposite sign. The nineteenth-century "Gospel in the Stars" writers — Frances
 Rolleston, Joseph Seiss, Ethelbert Bullinger — pressed a related case that the
 constellations encode a Hebrew salvation
-narrative;{{ cite(id="mazzaroth-rolleston", text="[3]", title="Rolleston, *Mazzaroth; or, The Constellations* (1862)") }}{{ cite(id="the-gospels-in-the-stars", text="[4]", title="Seiss, *The Gospel in the Stars* (1882)") }}
+narrative;{{ <cite id="mazzaroth-rolleston" text="[3]" title="Rolleston, *Mazzaroth; or, The Constellations* (1862)" /> }}{{ <cite id="the-gospels-in-the-stars" text="[4]" title="Seiss, *The Gospel in the Stars* (1882)" /> }}
 the framework takes their evidence of an old zodiacal-encoding awareness
 seriously without endorsing the Christian reading they built on it. David
 Ulansey's account of the Mithraic *tauroctony* as a star-map of the

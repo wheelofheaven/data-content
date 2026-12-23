@@ -25,23 +25,25 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "圖像徽記；雷爾運動及更廣的 Wheel of Heaven 框架的主要符號"
-basic_form = "兩個交織的等邊三角形構成六芒星（大衛之星），中央內嵌一個代表循環時間維度的符號"
-original_central_element = "卐字（耶和華在 1973 年 12 月 13 日接觸時所交付的形式；亞洲的雷爾運動分支仍在使用）"
-modified_central_element = "星系形螺旋（耶洛因應雷爾 1990 年的建議所授權的修改；自 1991 年起用於西方的雷爾運動分支）"
-spatial_dimension = "大衛之星（兩個交織的三角形，代表赫密士「如其在上，如其在下」的原則；無限的空間—分形—自相似維度）"
-temporal_dimension = "卐字或星系螺旋（代表循環永恆的時間；無限的時間維度）"
-source_status = "由耶和華在 1973 年 12 月 13 日於拉索拉山的接觸中交付給雷爾；刻於聯盟飛行器上及耶和華的服裝上；耶和華明確指出它包含「世上所有的智慧」"
-modification_date = "1990 年（授權修改）；1991 年 11 月 8 日起（西方分支實際使用）"
-modification_rationale = "（1）促成 1991 年 11 月 8 日展開的以色列大使館談判；（2）尊重大屠殺受害者的感受，以及 1945 年後歐洲與北美圍繞卐字更廣的複雜情結"
-distinguished_from = "單獨的大衛之星（有其自身的猶太傳統歷史）；單獨的卐字（有悠久的納粹之前宗教歷史）；無限框架（此符號在圖像上所代表者）；運動的其他機構符號與徽記"
-status_in_source_material = "有文獻記載；主要段落既確立了符號的形式，也確立了耶和華對其意義的界定"
-principal_text = "*揭示真相之書*（1974），〈人類：宇宙的一種疾病〉一章及〈看顧選民〉的內容；*外星人帶我到他們的行星*（1975），〈既無神亦無靈魂〉一節；*來自設計者的訊息* 中安東尼·格雷論及 1990 年後修改的序言"
+rows = [
+    ["type", "圖像徽記；雷爾運動及更廣的 Wheel of Heaven 框架的主要符號"],
+    ["basic_form", "兩個交織的等邊三角形構成六芒星（大衛之星），中央內嵌一個代表循環時間維度的符號"],
+    ["original_central_element", "卐字（耶和華在 1973 年 12 月 13 日接觸時所交付的形式；亞洲的雷爾運動分支仍在使用）"],
+    ["modified_central_element", "星系形螺旋（耶洛因應雷爾 1990 年的建議所授權的修改；自 1991 年起用於西方的雷爾運動分支）"],
+    ["spatial_dimension", "大衛之星（兩個交織的三角形，代表赫密士「如其在上，如其在下」的原則；無限的空間—分形—自相似維度）"],
+    ["temporal_dimension", "卐字或星系螺旋（代表循環永恆的時間；無限的時間維度）"],
+    ["source_status", "由耶和華在 1973 年 12 月 13 日於拉索拉山的接觸中交付給雷爾；刻於聯盟飛行器上及耶和華的服裝上；耶和華明確指出它包含「世上所有的智慧」"],
+    ["modification_date", "1990 年（授權修改）；1991 年 11 月 8 日起（西方分支實際使用）"],
+    ["modification_rationale", "（1）促成 1991 年 11 月 8 日展開的以色列大使館談判；（2）尊重大屠殺受害者的感受，以及 1945 年後歐洲與北美圍繞卐字更廣的複雜情結"],
+    ["distinguished_from", "單獨的大衛之星（有其自身的猶太傳統歷史）；單獨的卐字（有悠久的納粹之前宗教歷史）；無限框架（此符號在圖像上所代表者）；運動的其他機構符號與徽記"],
+    ["status_in_source_material", "有文獻記載；主要段落既確立了符號的形式，也確立了耶和華對其意義的界定"],
+    ["principal_text", "*揭示真相之書*（1974），〈人類：宇宙的一種疾病〉一章及〈看顧選民〉的內容；*外星人帶我到他們的行星*（1975），〈既無神亦無靈魂〉一節；*來自設計者的訊息* 中安東尼·格雷論及 1990 年後修改的序言"],
+]
 +++
 
 The **Raëlian Symbol of Infinity** is the principal emblem of the Raëlian movement and the Wheel of Heaven framework: **two intertwined equilateral triangles forming a six-pointed star** (the Star of David) with a **central inscribed symbol** for the cyclic-temporal dimension. In the original form, delivered by Yahweh to Raël at the December 13, 1973 contact at Puy-de-Lassolas, that center is a **swastika**. A modified Western form, authorized by the Elohim at Raël's 1990 suggestion, replaces it with a **galaxy-shaped spiral** — a change made to ease the Israeli embassy negotiations initiated November 8, 1991 and to respect the sensitivities of Holocaust victims and the post-1945 European–North American complications around the swastika. The original form remains in use in Asian branches, where the swastika appears in nearly all Buddhist temples and carries no such complication.
 
-Yahweh assigns each element a meaning. {% claim(type="framework", id="woh-claim-0043") %}The **Star of David** encodes the **spatial dimension of infinity** through the Hermetic "as above, so below" principle — the same pattern of organization recurring, mirror-fashion, at every scale. The **swastika** (or, in the Western form, the **galaxy-spiral**) encodes the **temporal dimension** through the cyclic-eternal principle, in which the top becomes the bottom and the bottom the top.{% end %} The combined emblem distills the {% wiki(slug="mass-effect") %}Mass Effect{% end %}, Fractal Cosmology, and Infinity frameworks into one image, of which Yahweh says it "contains all the wisdom in the world."
+Yahweh assigns each element a meaning. {% <claim type="framework" id="woh-claim-0043"> %}The **Star of David** encodes the **spatial dimension of infinity** through the Hermetic "as above, so below" principle — the same pattern of organization recurring, mirror-fashion, at every scale. The **swastika** (or, in the Western form, the **galaxy-spiral**) encodes the **temporal dimension** through the cyclic-eternal principle, in which the top becomes the bottom and the bottom the top.{% </claim> %} The combined emblem distills the {% <wiki slug="mass-effect"> %}Mass Effect{% </wiki> %}, Fractal Cosmology, and Infinity frameworks into one image, of which Yahweh says it "contains all the wisdom in the world."
 
 The reading is source-grounded: the form and its meanings are stated explicitly across *The Book Which Tells the Truth* (1974) and *Extra-Terrestrials Took Me to Their Planet* (1975), with the 1990 modification documented in the *Message from the Designers* foreword by Anthony Grey. Where the corpus goes beyond the source — treating the emblem as the iconographic correlate of the wider Infinity architecture — it extends the given material rather than departing from it.
 

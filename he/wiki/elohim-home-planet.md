@@ -31,19 +31,21 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "כוכב לכת חוץ־שמשי; המרכז הפוליטי והציוויליזציוני של האלוהים, הציוויליזציה שלפי קריאת המסגרת הנדסה את החיים הארציים"
-principal_source = "קלוד וורילון, *Message from the Designers* (Tagman Press, 2005), המאגד את *Le Livre qui dit la vérité* (1974), *Les Extra-Terrestres m'ont emmené sur leur planète* (1975) ו־*Accueillir les Extra-Terrestres* (1979)"
-location_from_home_star = "236,000 פרסות (כ־70.8 מיליארד ק״מ, כ־474 יחידות אסטרונומיות); כוכב הבית מתואר כגדול בהרבה מן השמש"
-location_from_earth = "30,000,000 פרסות (כ־9 טריליון ק״מ, בערך שנת אור אחת) — נתון הסותר מרחקים כוכביים ידועים, והמקור מתמודד עמו באמצעות ערפול מכוון וקוסמולוגיה של מהירות אור משתנה"
-parasang_unit = "יחידה שהמקור מגדיר מחדש כמרחק שהאור עובר בשנייה אחת (כ־300,000 ק״מ); המילה שאולה ממידת מרחק דרכים פרסית עתיקה"
-environment = "טמפרטורה נוחה; צמחייה עשירה וצומח אקזוטי; ימים תכולים; נוף שהמקור מתאר כגן עדן"
-civilization = "~7 billion inhabitants; seven provinces; official language closely resembling ancient Hebrew"
-council_of_eternals = "כ־700 חברים מן האלוהים ועוד כ־8,400 בני אדם שהוקמו לתחייה, בראשות יהוה (הפרט הראשון ששובט וזכרונו הועבר, לפני כ־25,000 שנה)"
-economy = "Post-scarcity; atom-based energy; biological robots performing mechanical labor; intellectual-creative activity as principal human pursuit"
-travel_technology = "הנעה מבוססת אטום במהירות של פי שבעה ממהירות האור; המסע לכדור הארץ ארך כחודשיים בזמן המגע (1973–75), ופחות בהרבה עד 1975"
-relationship_to_planet_of_eternals = "המקור מתיר שתי קריאות: כוכב הבית הוא כוכב הנצחיים (כוכב אחד), או שכוכב הנצחיים הוא עולם שני וקטן יותר באותה מערכת (שני כוכבים). המסגרת רואה בשתיהן קריאות התואמות את המקור."
-distinguished_from = "הספינה הבין־גלקטית המוצבת בקרבת כדור הארץ (צוות של תשעה: שבעה נציגי מחוזות ועוד שני קציני כלי); המתקנים של האלוהים על כדור הארץ (באנדים, בהימלאיה, ביוון ובמקומות נוספים); הקולוב המורמוני, שהקורפוס אינו מזהה עם כוכבם של האלוהים"
-status_in_framework = "המקום החוץ־ארצי העיקרי במסגרת: מושב מועצת הנצחיים ומשכנם של הנביאים שהוקמו לתחייה, והמרכז הפוליטי של הציוויליזציה המנהלת את מיזם כדור הארץ"
+rows = [
+    ["type", "כוכב לכת חוץ־שמשי; המרכז הפוליטי והציוויליזציוני של האלוהים, הציוויליזציה שלפי קריאת המסגרת הנדסה את החיים הארציים"],
+    ["principal_source", "קלוד וורילון, *Message from the Designers* (Tagman Press, 2005), המאגד את *Le Livre qui dit la vérité* (1974), *Les Extra-Terrestres m'ont emmené sur leur planète* (1975) ו־*Accueillir les Extra-Terrestres* (1979)"],
+    ["location_from_home_star", "236,000 פרסות (כ־70.8 מיליארד ק״מ, כ־474 יחידות אסטרונומיות); כוכב הבית מתואר כגדול בהרבה מן השמש"],
+    ["location_from_earth", "30,000,000 פרסות (כ־9 טריליון ק״מ, בערך שנת אור אחת) — נתון הסותר מרחקים כוכביים ידועים, והמקור מתמודד עמו באמצעות ערפול מכוון וקוסמולוגיה של מהירות אור משתנה"],
+    ["parasang_unit", "יחידה שהמקור מגדיר מחדש כמרחק שהאור עובר בשנייה אחת (כ־300,000 ק״מ); המילה שאולה ממידת מרחק דרכים פרסית עתיקה"],
+    ["environment", "טמפרטורה נוחה; צמחייה עשירה וצומח אקזוטי; ימים תכולים; נוף שהמקור מתאר כגן עדן"],
+    ["civilization", "~7 billion inhabitants; seven provinces; official language closely resembling ancient Hebrew"],
+    ["council_of_eternals", "כ־700 חברים מן האלוהים ועוד כ־8,400 בני אדם שהוקמו לתחייה, בראשות יהוה (הפרט הראשון ששובט וזכרונו הועבר, לפני כ־25,000 שנה)"],
+    ["economy", "Post-scarcity; atom-based energy; biological robots performing mechanical labor; intellectual-creative activity as principal human pursuit"],
+    ["travel_technology", "הנעה מבוססת אטום במהירות של פי שבעה ממהירות האור; המסע לכדור הארץ ארך כחודשיים בזמן המגע (1973–75), ופחות בהרבה עד 1975"],
+    ["relationship_to_planet_of_eternals", "המקור מתיר שתי קריאות: כוכב הבית הוא כוכב הנצחיים (כוכב אחד), או שכוכב הנצחיים הוא עולם שני וקטן יותר באותה מערכת (שני כוכבים). המסגרת רואה בשתיהן קריאות התואמות את המקור."],
+    ["distinguished_from", "הספינה הבין־גלקטית המוצבת בקרבת כדור הארץ (צוות של תשעה: שבעה נציגי מחוזות ועוד שני קציני כלי); המתקנים של האלוהים על כדור הארץ (באנדים, בהימלאיה, ביוון ובמקומות נוספים); הקולוב המורמוני, שהקורפוס אינו מזהה עם כוכבם של האלוהים"],
+    ["status_in_framework", "המקום החוץ־ארצי העיקרי במסגרת: מושב מועצת הנצחיים ומשכנם של הנביאים שהוקמו לתחייה, והמרכז הפוליטי של הציוויליזציה המנהלת את מיזם כדור הארץ"],
+]
 +++
 
 **The Elohim Home Planet** is, in the Wheel of Heaven framework, the extrasolar
@@ -54,9 +56,9 @@ civilization. It is described across the three Raëlian source books consolidate
 as *Message from the Designers*: a world roughly one light-year from Earth, mild
 and lush and ringed by azure seas, home to some seven billion people whose
 official language is close to ancient Hebrew, and organized as a post-scarcity
-civilization far in advance of Earth's. {% claim(type="framework", id="woh-claim-0001") %}The corpus reads it as the political and
+civilization far in advance of Earth's. {% <claim type="framework" id="woh-claim-0001"> %}The corpus reads it as the political and
 civilizational center of the makers who, on its account, engineered terrestrial
-life{% end %} — the place the [Yahweh](../yahweh/)-led Council directs the long Earth
+life{% </claim> %} — the place the [Yahweh](../yahweh/)-led Council directs the long Earth
 project from, and the home the resurrected prophets are said to inhabit. (This
 entry also covers what the source calls the *Planet of the Eternals*, treated
 below as a reading of the same material.)

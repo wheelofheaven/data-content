@@ -25,17 +25,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Religious-iconographic symbol; hexagram comprising two intertwined equilateral triangles forming a six-pointed star; substantial cross-cultural distribution across multiple religious-traditional contexts"
-basic_form = "위를 향한 것과 아래를 향한 것, 두 개의 맞물린 정삼각형이 이루는 육각별(헥사그램). 중앙 육각형을 둘러싼 여섯 개의 바깥 꼭짓점"
-hebrew_designation = "*Magen David*(מָגֵן דָּוִד, '다윗의 방패'), 중세와 근대에 걸친 표준 유대 명칭"
-oldest_known_usage = "헥사그램은 유대와의 어떤 연관보다 훨씬 앞서 메소포타미아, 지중해, 남아시아 전통에 걸쳐 문화 간에 사용되었습니다. 이것을 특정하게 유대 상징으로 동일시하는 것은 근대(17세기 이후)의 일입니다"
-principal_traditional_meanings = "우주적 대응('위에서와 같이 아래에서도', 헤르메스주의), 남성 원리와 여성 원리의 결합(힌두교 샤트코나), 대립물과 4원소의 결합(헤르메스주의·연금술), 보호의 인장(솔로몬의 인장), 유대 정체성(근대), 창조자와 인류 사이의 동맹(상디), 무한의 공간적 차원(라엘 체계)"
-principal_cross_cultural_traditions = "힌두교(샤트코나), 헤르메스주의·연금술(4원소 도형), 솔로몬의 인장(중세 유대교·그리스도교·이슬람 맥락의 주술적·보호적 사용), 메소포타미아와 지중해의 헥사그램 사용, 근대 유대교 및 시온주의의 사용, 라엘 체계"
-position_in_raelian_framework = "라엘리안 무한의 상징(중앙에 만자 또는 은하 나선이 있는 복합 상징)의 바깥 구성 요소. '위에서와 같이 아래에서도'를 통해 무한의 공간적 차원을 나타내며, 상디의 해석에서는 창조자들(위를 향한 삼각형)과 인류(아래를 향한 삼각형) 사이 동맹의 인장입니다"
-modern_jewish_symbol_status = "대략 19세기 후반 이후의 주요 유대 상징. 제1차 시온주의 대회(1897)에서 시온주의 운동이 채택했고, 나치 정권 아래에서는 노란 식별 배지로 강제되었으며, 이스라엘 국기(1948)에 들어갔습니다"
-distinguished_from = "만자(라엘리안 무한의 상징의 다른 구성 요소), 라엘리안 무한의 상징 자체(별도 항목), 펜타그램과 다른 별 형태, 특정한 국가적·정치적 사용으로서의 이스라엘 국기"
-status_in_source_material = "기록됨. 야훼의 구절들이 상징에 '위에서와 같이 아래에서도'라는 의미를 부여하고, 상디가 동맹·언약 해석을 덧붙입니다"
-principal_text = "*The Book Which Tells the Truth*(1974), 'Watching Over the Chosen People'. *Extra-Terrestrials Took Me to Their Planet*(1975), 'Neither God nor Soul'. 장 상디, *L'ère du Verseau*(1970)"
+rows = [
+    ["type", "Religious-iconographic symbol; hexagram comprising two intertwined equilateral triangles forming a six-pointed star; substantial cross-cultural distribution across multiple religious-traditional contexts"],
+    ["basic_form", "위를 향한 것과 아래를 향한 것, 두 개의 맞물린 정삼각형이 이루는 육각별(헥사그램). 중앙 육각형을 둘러싼 여섯 개의 바깥 꼭짓점"],
+    ["hebrew_designation", "*Magen David*(מָגֵן דָּוִד, '다윗의 방패'), 중세와 근대에 걸친 표준 유대 명칭"],
+    ["oldest_known_usage", "헥사그램은 유대와의 어떤 연관보다 훨씬 앞서 메소포타미아, 지중해, 남아시아 전통에 걸쳐 문화 간에 사용되었습니다. 이것을 특정하게 유대 상징으로 동일시하는 것은 근대(17세기 이후)의 일입니다"],
+    ["principal_traditional_meanings", "우주적 대응('위에서와 같이 아래에서도', 헤르메스주의), 남성 원리와 여성 원리의 결합(힌두교 샤트코나), 대립물과 4원소의 결합(헤르메스주의·연금술), 보호의 인장(솔로몬의 인장), 유대 정체성(근대), 창조자와 인류 사이의 동맹(상디), 무한의 공간적 차원(라엘 체계)"],
+    ["principal_cross_cultural_traditions", "힌두교(샤트코나), 헤르메스주의·연금술(4원소 도형), 솔로몬의 인장(중세 유대교·그리스도교·이슬람 맥락의 주술적·보호적 사용), 메소포타미아와 지중해의 헥사그램 사용, 근대 유대교 및 시온주의의 사용, 라엘 체계"],
+    ["position_in_raelian_framework", "라엘리안 무한의 상징(중앙에 만자 또는 은하 나선이 있는 복합 상징)의 바깥 구성 요소. '위에서와 같이 아래에서도'를 통해 무한의 공간적 차원을 나타내며, 상디의 해석에서는 창조자들(위를 향한 삼각형)과 인류(아래를 향한 삼각형) 사이 동맹의 인장입니다"],
+    ["modern_jewish_symbol_status", "대략 19세기 후반 이후의 주요 유대 상징. 제1차 시온주의 대회(1897)에서 시온주의 운동이 채택했고, 나치 정권 아래에서는 노란 식별 배지로 강제되었으며, 이스라엘 국기(1948)에 들어갔습니다"],
+    ["distinguished_from", "만자(라엘리안 무한의 상징의 다른 구성 요소), 라엘리안 무한의 상징 자체(별도 항목), 펜타그램과 다른 별 형태, 특정한 국가적·정치적 사용으로서의 이스라엘 국기"],
+    ["status_in_source_material", "기록됨. 야훼의 구절들이 상징에 '위에서와 같이 아래에서도'라는 의미를 부여하고, 상디가 동맹·언약 해석을 덧붙입니다"],
+    ["principal_text", "*The Book Which Tells the Truth*(1974), 'Watching Over the Chosen People'. *Extra-Terrestrials Took Me to Their Planet*(1975), 'Neither God nor Soul'. 장 상디, *L'ère du Verseau*(1970)"],
+]
 +++
 
 **The Star of David** (Hebrew מָגֵן דָּוִד, *Magen David*, "Shield of David") is a
@@ -44,12 +46,12 @@ six-pointed star formed by two interlocked equilateral triangles — a
 on the flag of Israel, but that identification is comparatively recent: the
 figure became the principal Jewish symbol only in the early-modern and modern
 periods, and the hexagram itself is far older and appears across many unrelated
-traditions. {% claim(type="framework", id="woh-claim-0043") %}In the Wheel of Heaven framework the Star of David is the outer
+traditions. {% <claim type="framework" id="woh-claim-0043"> %}In the Wheel of Heaven framework the Star of David is the outer
 component of the [Raëlian Symbol of Infinity](../raelian-symbol-of-infinity/),
 where the two interlocked triangles carry the meaning [Yahweh](../yahweh/)
 assigns them — "as above, so below," the correspondence of the very large and the
 very small that the [Infinity](../infinity/) framework calls its spatial
-dimension.{% end %} To that reading [Jean Sendy](/wiki/jean-sendy/) adds a second: that the
+dimension.{% </claim> %} To that reading [Jean Sendy](/wiki/jean-sendy/) adds a second: that the
 same figure, the seal of Solomon, marks the alliance between the creators and
 their human creation, the upward triangle standing for "the heavens" and the
 downward for "men."

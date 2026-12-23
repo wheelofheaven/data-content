@@ -122,19 +122,21 @@ author = "Maryse Péloquin"
 date = "2004"
 
 [extra.infobox]
-type = "Author and translator; first finished articulator of the literal plural-Elohim reading of the Hebrew Bible"
-full_name = "Jean Sendy, born Dimitri Abelson"
-born = "16 November 1910, Petrograd (Russian Empire)"
-died = "24 April 1978, Coulommiers, France"
-nationality = "Russian-born, of a Jewish émigré family from Kaunas; carried through Finland, Norway, and New York (Ellis Island, May 1919) to Paris; naturalized French in 1938"
-prior_career = "1930s Parisian avant-garde (photographed by Wols); London correspondent for the Resistance-founded Parisien libéré after the war; translator of Raymond Chandler, James Hadley Chase, Peter Cheyney, and Fredric Brown; translator of documents on the Katyn massacre and the German-Soviet pact; subtitler of The Graduate"
-principal_works = "*Les cahiers de cours de Moïse* (1963); *Les dieux nous sont nés* (1966); *La lune, clé de la Bible* (1968); *Ces dieux qui firent le ciel et la terre* (1969); *Nous autres, gens du Moyen Âge* (1969); *L'Ère du Verseau* (1970); *Les temps messianiques* (1975)"
-method = "Read the Bible 'as Schliemann read Homer' — the text taken at the letter, exegetical accumulation set aside — under the five conditions of coherence; claims held in three separated registers (affirmed / argued / believed)"
-signature_theses = "The Torah as course notes of a pre-Mosaic teaching; Genesis as the log of a cosmonaut recolonization of a glacial Earth (~21,000 BCE); the creation 'days' as precessional epochs of 2,160 years; Eden as biological installation; the Flood as decommissioning, the tebah as capsule; Babel as launch infrastructure; the medieval postulate (pre-Renaissance exegesis closer to the text than Enlightenment secularism); the Kabbalah, via Chief Rabbi Alexandre Safran, as a teaching older than Moses"
-the_wager = "A falsifiable prediction published with a deadline: traces of the Elohim's lunar staging base — 'a single pottery shard would suffice' — found within a year of the first crewed landing, failing which 'my hypothesis is to be held false.' Apollo found nothing; by his own charlatan-clause the lunar ark stands refuted as formulated"
-relation_to_corpus = "Principal pre-Raëlian methodological inheritance: the conditions of coherence, the Schliemann principle, the precessional world-age spine, and the working-hypothesis register; converges with the canon on the plural physical Elohim, the laboratory Eden, the Flood, Babel, and the age-turn; diverges on creation (his Elohim recolonize, they do not create life), on Yahweh (Principle, not president), and on the return (an archive to excavate, not an embassy to build)"
-distinguished_from = "Erich von Däniken (artifact-led popularization, five years after the Cahiers); Zecharia Sitchin (Mesopotamian apparatus, no documented contact in either direction); Mauro Biglino and Paul Wallis (later independent re-derivations of the literal method); Pauwels–Bergier 'fantastic realism' (an association he detested)"
-status_in_framework = "Registered across the corpus as the tradition's conscience and its first finished voice; formal methodology entry at Sendy's Conditions of Coherence; full-length study in the Explainer 'The Man Who Bet the Bible on the Moon'"
+rows = [
+    ["type", "Author and translator; first finished articulator of the literal plural-Elohim reading of the Hebrew Bible"],
+    ["full_name", "Jean Sendy, born Dimitri Abelson"],
+    ["born", "16 November 1910, Petrograd (Russian Empire)"],
+    ["died", "24 April 1978, Coulommiers, France"],
+    ["nationality", "Russian-born, of a Jewish émigré family from Kaunas; carried through Finland, Norway, and New York (Ellis Island, May 1919) to Paris; naturalized French in 1938"],
+    ["prior_career", "1930s Parisian avant-garde (photographed by Wols); London correspondent for the Resistance-founded Parisien libéré after the war; translator of Raymond Chandler, James Hadley Chase, Peter Cheyney, and Fredric Brown; translator of documents on the Katyn massacre and the German-Soviet pact; subtitler of The Graduate"],
+    ["principal_works", "*Les cahiers de cours de Moïse* (1963); *Les dieux nous sont nés* (1966); *La lune, clé de la Bible* (1968); *Ces dieux qui firent le ciel et la terre* (1969); *Nous autres, gens du Moyen Âge* (1969); *L'Ère du Verseau* (1970); *Les temps messianiques* (1975)"],
+    ["method", "Read the Bible 'as Schliemann read Homer' — the text taken at the letter, exegetical accumulation set aside — under the five conditions of coherence; claims held in three separated registers (affirmed / argued / believed)"],
+    ["signature_theses", "The Torah as course notes of a pre-Mosaic teaching; Genesis as the log of a cosmonaut recolonization of a glacial Earth (~21,000 BCE); the creation 'days' as precessional epochs of 2,160 years; Eden as biological installation; the Flood as decommissioning, the tebah as capsule; Babel as launch infrastructure; the medieval postulate (pre-Renaissance exegesis closer to the text than Enlightenment secularism); the Kabbalah, via Chief Rabbi Alexandre Safran, as a teaching older than Moses"],
+    ["the_wager", "A falsifiable prediction published with a deadline: traces of the Elohim's lunar staging base — 'a single pottery shard would suffice' — found within a year of the first crewed landing, failing which 'my hypothesis is to be held false.' Apollo found nothing; by his own charlatan-clause the lunar ark stands refuted as formulated"],
+    ["relation_to_corpus", "Principal pre-Raëlian methodological inheritance: the conditions of coherence, the Schliemann principle, the precessional world-age spine, and the working-hypothesis register; converges with the canon on the plural physical Elohim, the laboratory Eden, the Flood, Babel, and the age-turn; diverges on creation (his Elohim recolonize, they do not create life), on Yahweh (Principle, not president), and on the return (an archive to excavate, not an embassy to build)"],
+    ["distinguished_from", "Erich von Däniken (artifact-led popularization, five years after the Cahiers); Zecharia Sitchin (Mesopotamian apparatus, no documented contact in either direction); Mauro Biglino and Paul Wallis (later independent re-derivations of the literal method); Pauwels–Bergier 'fantastic realism' (an association he detested)"],
+    ["status_in_framework", "Registered across the corpus as the tradition's conscience and its first finished voice; formal methodology entry at Sendy's Conditions of Coherence; full-length study in the Explainer 'The Man Who Bet the Bible on the Moon'"],
+]
 +++
 
 **Jean Sendy** (1910–1978) was a Russian-born French author and
@@ -340,8 +342,8 @@ physics; elementary but recent knowledge of biology, prehistory,
 history, and evolution; refusal of any "explanation by the
 Inexplicable"; and the implicit fifth, acceptance of a universe
 intelligible to human reason. That entry treats the framework in
-full, including its pairing with the Biglino Method — {% claim(type="framework", id="woh-claim-0064") %}Sendy supplies
-what the reader must *have*, Biglino what the reader must *do*{% end %} — and
+full, including its pairing with the Biglino Method — {% <claim type="framework" id="woh-claim-0064"> %}Sendy supplies
+what the reader must *have*, Biglino what the reader must *do*{% </claim> %} — and
 the medievalist-rationalist positioning of the fourth condition,
 which rejects the supernatural not as Enlightenment naturalism but as
 the recovery of a pre-Plotinian reading in which the Tradition is

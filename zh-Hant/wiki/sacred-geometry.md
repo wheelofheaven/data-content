@@ -24,14 +24,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "在各文化中被賦予宗教、宇宙論或形上學意義的幾何形式、比例與比率之總體；涵蓋神聖建築中有文獻記載的跨文化幾何比例運用，以及視這些形式本身帶有內在意義的詮釋傳統"
-principal_geometric_forms = "黃金比例（φ ≈ 1.618）；柏拉圖立體；魚鰾形（vesica piscis）；生命之花；生命之樹／質點圖；室利延陀羅；曼荼羅；化圓為方；π 與 √2／√3 的關係；和聲比例"
-historical_roots = "畢達哥拉斯（約公元前 570–495 年）；柏拉圖（約公元前 428–348 年；*Timaeus*）；維特魯威（約公元前 80–15 年；*De Architectura*）；赫密士傳統；歐幾里得；中世紀經院與大教堂建造者傳統；文藝復興的復興（帕西奧利、達文西）"
-modern_revival = "神智學（布拉瓦茨基）；人智學（史代納）；施瓦勒·德·盧比克（埃及象徵學）；羅伯特·勞勒；基思·克里奇洛；約翰·米歇爾；德隆瓦洛·默基瑟德；萊奧諾拉·利特；蘭德爾·卡爾森"
-corpus_position = "接受神聖建築中有文獻記載的跨文化幾何比例運用，以及特定形式的宗教象徵用途；以描述的方式探討神秘學的神聖幾何傳統，但不採納其最強的形上因果主張；透過沃里隆與桑迪的來源解讀特定經由聯盟傳授的幾何內容"
-principal_corpus_engagement = "雷爾派無限符號（大衛之星＋卐字）；會幕與約櫃的比例規格；桑迪對柏拉圖 *Timaeus* 35b 數字—幾何內容的分析；作為所傳授傳統之一部分而解讀的跨文化幾何象徵內容"
-distinguished_from = "純數學（不帶宗教承諾的幾何內容）；建築（結構與美學上的運用）；裝飾性幾何藝術（不具宗教框架的紋飾）；最強的「影響意識的幾何」主張（以描述方式探討，不予採納）"
-status_in_framework = "在多個層次上探討；有文獻記載的跨文化模式被視為真實；聯盟傳授的解讀作為一種有所保留的解釋框架提出，與共同認知說和傳播說並列，而非既定事實"
+rows = [
+    ["type", "在各文化中被賦予宗教、宇宙論或形上學意義的幾何形式、比例與比率之總體；涵蓋神聖建築中有文獻記載的跨文化幾何比例運用，以及視這些形式本身帶有內在意義的詮釋傳統"],
+    ["principal_geometric_forms", "黃金比例（φ ≈ 1.618）；柏拉圖立體；魚鰾形（vesica piscis）；生命之花；生命之樹／質點圖；室利延陀羅；曼荼羅；化圓為方；π 與 √2／√3 的關係；和聲比例"],
+    ["historical_roots", "畢達哥拉斯（約公元前 570–495 年）；柏拉圖（約公元前 428–348 年；*Timaeus*）；維特魯威（約公元前 80–15 年；*De Architectura*）；赫密士傳統；歐幾里得；中世紀經院與大教堂建造者傳統；文藝復興的復興（帕西奧利、達文西）"],
+    ["modern_revival", "神智學（布拉瓦茨基）；人智學（史代納）；施瓦勒·德·盧比克（埃及象徵學）；羅伯特·勞勒；基思·克里奇洛；約翰·米歇爾；德隆瓦洛·默基瑟德；萊奧諾拉·利特；蘭德爾·卡爾森"],
+    ["corpus_position", "接受神聖建築中有文獻記載的跨文化幾何比例運用，以及特定形式的宗教象徵用途；以描述的方式探討神秘學的神聖幾何傳統，但不採納其最強的形上因果主張；透過沃里隆與桑迪的來源解讀特定經由聯盟傳授的幾何內容"],
+    ["principal_corpus_engagement", "雷爾派無限符號（大衛之星＋卐字）；會幕與約櫃的比例規格；桑迪對柏拉圖 *Timaeus* 35b 數字—幾何內容的分析；作為所傳授傳統之一部分而解讀的跨文化幾何象徵內容"],
+    ["distinguished_from", "純數學（不帶宗教承諾的幾何內容）；建築（結構與美學上的運用）；裝飾性幾何藝術（不具宗教框架的紋飾）；最強的「影響意識的幾何」主張（以描述方式探討，不予採納）"],
+    ["status_in_framework", "在多個層次上探討；有文獻記載的跨文化模式被視為真實；聯盟傳授的解讀作為一種有所保留的解釋框架提出，與共同認知說和傳播說並列，而非既定事實"],
+]
 +++
 
 **Sacred Geometry** is the body of geometric forms, ratios, and proportions to
@@ -50,9 +52,9 @@ each should be handled. That specific ratios recur in sacred buildings and
 diagrams is well supported by architectural history and mathematical analysis.
 That those forms possess intrinsic metaphysical power, or encode a hidden
 universal wisdom, is a far stronger claim with far weaker support. The
-[Wheel of Heaven](../wheel-of-heaven/) {% claim(type="inferred", id="woh-claim-0058") %}framework accepts the documented pattern,
+[Wheel of Heaven](../wheel-of-heaven/) {% <claim type="inferred" id="woh-claim-0058"> %}framework accepts the documented pattern,
 engages the esoteric tradition as an adjacent body of scholarship, and reserves
-judgement on the strongest metaphysical claims{% end %} — while adding one reading of its
+judgement on the strongest metaphysical claims{% </claim> %} — while adding one reading of its
 own, offered as a working hypothesis rather than as fact: that part of the shared
 geometric knowledge was taught to early cultures rather than discovered
 independently.

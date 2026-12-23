@@ -25,15 +25,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Biblisches Gefäß; im Rahmen gelesen als abgeschirmtes Fahrzeug, unter der Leitung der verbannten Luzifer-Fraktion gebaut, um das Leben durch die Sintflut des Zwillinge-Zeitalters zu bewahren"
-hebrew_term = "תֵּבָה (tevah, „versiegeltes Gefäß, Kasten“); dasselbe seltene Wort, das für den Korb des Säuglings Mose verwendet wird (Exodus 2,3), unterschieden vom gewöhnlichen Wort für Schiff (oniyyah) und vom aron der Bundeslade"
-biblical_location = "Genesis 6,14–9,18 (Haupterzählung); spätere Bezüge in Matthäus 24,38; Lukas 17,27; Hebräer 11,7; 1. Petrus 3,20; 2. Petrus 2,5"
-biblical_dating = "Zeitalter der Zwillinge in der Chronologie des Korpus (ca. 6.690 v. Chr.); traditionelle Chronologien der Genesis setzen sie im Rahmen von Ussher und der Septuaginta um ca. 2.300–3.000 v. Chr. an"
-principal_source = "*Das Buch, das die Wahrheit sagt* (Vorilhon, 1974), Abschnitt ‚Die Sintflut‘; zusammengeführt in *Botschaft der Designer* (2005)"
-specifications = "Goferholz, innen und außen mit Pech (kopher) abgedichtet; 300 × 50 × 30 Ellen; ein einziges Fenster und eine einzige Tür; drei Decks (Genesis 6,14–16)"
-ark_reading = "Ein versiegeltes, abgeschirmtes Fahrzeug, „über die Erde emporgehoben“ (Genesis 7,17); das Pech gelesen als Abschirmung, die 150 Tage (Genesis 7,24) als Abklingzeit des Fallouts, die Ladung als genetische Proben statt Tierpaaren"
-mesopotamian_counterparts = "Das Gefäß aus Schilf und Bitumen von Atra-ḫasīs und Utnapischtim (Gilgamesch XI); das Gefäß des Ziusudra (sumerische Eridu-Genesis)"
-distinguished_from = "Die etablierte Lesart als Holzboot; die Bundeslade (hebräisch aron); jung-erdkreationistische Lesarten einer wörtlichen globalen Flut; alternative Prä-Astronautik-Lesarten (Sitchin, von Däniken)"
+rows = [
+    ["type", "Biblisches Gefäß; im Rahmen gelesen als abgeschirmtes Fahrzeug, unter der Leitung der verbannten Luzifer-Fraktion gebaut, um das Leben durch die Sintflut des Zwillinge-Zeitalters zu bewahren"],
+    ["hebrew_term", "תֵּבָה (tevah, „versiegeltes Gefäß, Kasten“); dasselbe seltene Wort, das für den Korb des Säuglings Mose verwendet wird (Exodus 2,3), unterschieden vom gewöhnlichen Wort für Schiff (oniyyah) und vom aron der Bundeslade"],
+    ["biblical_location", "Genesis 6,14–9,18 (Haupterzählung); spätere Bezüge in Matthäus 24,38; Lukas 17,27; Hebräer 11,7; 1. Petrus 3,20; 2. Petrus 2,5"],
+    ["biblical_dating", "Zeitalter der Zwillinge in der Chronologie des Korpus (ca. 6.690 v. Chr.); traditionelle Chronologien der Genesis setzen sie im Rahmen von Ussher und der Septuaginta um ca. 2.300–3.000 v. Chr. an"],
+    ["principal_source", "*Das Buch, das die Wahrheit sagt* (Vorilhon, 1974), Abschnitt ‚Die Sintflut‘; zusammengeführt in *Botschaft der Designer* (2005)"],
+    ["specifications", "Goferholz, innen und außen mit Pech (kopher) abgedichtet; 300 × 50 × 30 Ellen; ein einziges Fenster und eine einzige Tür; drei Decks (Genesis 6,14–16)"],
+    ["ark_reading", "Ein versiegeltes, abgeschirmtes Fahrzeug, „über die Erde emporgehoben“ (Genesis 7,17); das Pech gelesen als Abschirmung, die 150 Tage (Genesis 7,24) als Abklingzeit des Fallouts, die Ladung als genetische Proben statt Tierpaaren"],
+    ["mesopotamian_counterparts", "Das Gefäß aus Schilf und Bitumen von Atra-ḫasīs und Utnapischtim (Gilgamesch XI); das Gefäß des Ziusudra (sumerische Eridu-Genesis)"],
+    ["distinguished_from", "Die etablierte Lesart als Holzboot; die Bundeslade (hebräisch aron); jung-erdkreationistische Lesarten einer wörtlichen globalen Flut; alternative Prä-Astronautik-Lesarten (Sitchin, von Däniken)"],
+]
 +++
 
 **Noah's Ark** (Hebrew תֵּבָה, *tevah*, a "sealed vessel" or "chest") is the
@@ -45,10 +47,10 @@ of creators — that preserved a small human crew and the genetic material of th
 biosphere through the [Great Flood](../great-flood/), read as a deliberate
 strike ordered against the antediluvian [Eden](../eden/) civilisation in the
 [Age of Gemini](../../timeline/age-of-gemini/) (c. 6,690 BCE in the corpus's
-reckoning). {% claim(type="framework", id="woh-claim-0010") %}On this reading the ark is not a feat of carpentry but the
+reckoning). {% <claim type="framework" id="woh-claim-0010"> %}On this reading the ark is not a feat of carpentry but the
 instrument of a technical rescue: its pitch is shielding, its "lifting up above
 the earth" is ascent into orbit, and its cargo is not breeding pairs of animals
-but single living cells from which the living world could be regrown.{% end %}
+but single living cells from which the living world could be regrown.{% </claim> %}
 
 ## The Genesis account
 

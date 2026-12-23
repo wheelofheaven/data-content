@@ -26,24 +26,26 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "源自桑迪的基礎框架概念：在秘傳教學譜系中歷經數千年傳下、跨文化的保存知識總體"
-principal_articulator = "Jean Sendy（1910–1978），法國作家，其著作將傳統闡述為其框架的核心詮釋骨架"
-principal_works = "*Les cahiers de cours de Moïse* (Julliard, 1963); *La Lune, clé de la Bible* (Julliard, 1968); *Les dieux nous sont nés* (Grasset, 1966); *Ces dieux qui firent le ciel et la terre* (Robert Laffont, 1969); *L'ère du Verseau* (Robert Laffont, 1970); *Nous autres, gens du Moyen Âge*"
-core_content = "可追溯至洪水後早期各時代與耶洛因接觸的保存知識總體（宇宙、天文、宗教、技術），在眾多文化—宗教傳統的祭司與教學鏈中傳承"
-principal_transmission_lineages = "埃及祭司階層；希伯來先知與拉比傳統（以卡巴拉為其主要秘傳流派）；畢達哥拉斯—柏拉圖派希臘哲學家；赫密士傳統（三重偉大的赫密士、*Corpus Hermeticum*）；中世紀基督教學派；以及後來的西方秘傳譜系"
-distinguished_from = "一般社會學意義上的傳統（一個文化所傳承的習俗）；永恆主義的「諸宗教的超越性統一」（建立在不同的承諾之上）；以及通俗新時代運動的「智慧傳統」（稀釋了特定內容）"
-sendy_central_position = "桑迪自認為「中世紀主義者」（*médiéviste*）——站在被文藝復興與啟蒙運動「人文主義者」斥為迷信的中世紀思想傳統一邊，理由是其預見（金屬嬗變、飛行器、登月旅行、其他世界上的生命）此後已被二十世紀科學證實，而人文主義者的否定則已被證偽"
-status_in_framework = "基礎概念；源自桑迪、供語料進行跨文化整合的主要骨架"
-principal_corpus_treatment = "桑迪的 *L'ère du Verseau*（1970），尤其是其中 *Le Sceau de Salomon et la Tradition de Platon* 與 *Les Sources de la Tradition* 兩節；*Ces dieux qui firent le ciel et la terre*（1969）；*Les cahiers de cours de Moïse*（1963）；並由語料對雷爾派材料與《哈姆雷特之磨》歲差重建的整合加以延伸"
+rows = [
+    ["type", "源自桑迪的基礎框架概念：在秘傳教學譜系中歷經數千年傳下、跨文化的保存知識總體"],
+    ["principal_articulator", "Jean Sendy（1910–1978），法國作家，其著作將傳統闡述為其框架的核心詮釋骨架"],
+    ["principal_works", "*Les cahiers de cours de Moïse* (Julliard, 1963); *La Lune, clé de la Bible* (Julliard, 1968); *Les dieux nous sont nés* (Grasset, 1966); *Ces dieux qui firent le ciel et la terre* (Robert Laffont, 1969); *L'ère du Verseau* (Robert Laffont, 1970); *Nous autres, gens du Moyen Âge*"],
+    ["core_content", "可追溯至洪水後早期各時代與耶洛因接觸的保存知識總體（宇宙、天文、宗教、技術），在眾多文化—宗教傳統的祭司與教學鏈中傳承"],
+    ["principal_transmission_lineages", "埃及祭司階層；希伯來先知與拉比傳統（以卡巴拉為其主要秘傳流派）；畢達哥拉斯—柏拉圖派希臘哲學家；赫密士傳統（三重偉大的赫密士、*Corpus Hermeticum*）；中世紀基督教學派；以及後來的西方秘傳譜系"],
+    ["distinguished_from", "一般社會學意義上的傳統（一個文化所傳承的習俗）；永恆主義的「諸宗教的超越性統一」（建立在不同的承諾之上）；以及通俗新時代運動的「智慧傳統」（稀釋了特定內容）"],
+    ["sendy_central_position", "桑迪自認為「中世紀主義者」（*médiéviste*）——站在被文藝復興與啟蒙運動「人文主義者」斥為迷信的中世紀思想傳統一邊，理由是其預見（金屬嬗變、飛行器、登月旅行、其他世界上的生命）此後已被二十世紀科學證實，而人文主義者的否定則已被證偽"],
+    ["status_in_framework", "基礎概念；源自桑迪、供語料進行跨文化整合的主要骨架"],
+    ["principal_corpus_treatment", "桑迪的 *L'ère du Verseau*（1970），尤其是其中 *Le Sceau de Salomon et la Tradition de Platon* 與 *Les Sources de la Tradition* 兩節；*Ces dieux qui firent le ciel et la terre*（1969）；*Les cahiers de cours de Moïse*（1963）；並由語料對雷爾派材料與《哈姆雷特之磨》歲差重建的整合加以延伸"],
+]
 +++
 
 **The Tradition** (French *la Tradition*; Hebrew שַׁלְשֶׁלֶת הַקַּבָּלָה,
 *shalshelet ha-Kabbalah*, "chain of Tradition") is, in the Wheel of Heaven
-framework, {% claim(type="speculative", id="woh-claim-0046") %}the cross-cultural body of preserved knowledge — cosmic,
+framework, {% <claim type="speculative" id="woh-claim-0046"> %}the cross-cultural body of preserved knowledge — cosmic,
 astronomical, religious, and technical — handed down across millennia within a
 set of esoteric teaching lineages and, on the framework's reading, traceable to
 the instruction the [Elohim](../elohim/) gave humanity in the early post-flood
-ages.{% end %} The concept is principally the work of [讓·桑迪](/wiki/jean-sendy/)
+ages.{% </claim> %} The concept is principally the work of [讓·桑迪](/wiki/jean-sendy/)
 (1910–1978), the French author who argued across his books from 1963 to 1972
 that the ancient and medieval traditions of the West — Egyptian priestly, Hebrew
 prophetic, Greek philosophical, Hermetic, Christian-scholastic — preserve

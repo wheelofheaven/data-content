@@ -30,19 +30,21 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Внесолнечная планета; политический и цивилизационный центр Элохим — цивилизации, которая, согласно прочтению рамки, сконструировала земную жизнь"
-principal_source = "Клод Ворильон, *Message from the Designers* (Tagman Press, 2005), объединяющее *Le Livre qui dit la vérité* (1974), *Les Extra-Terrestres m'ont emmené sur leur planète* (1975) и *Accueillir les Extra-Terrestres* (1979)"
-location_from_home_star = "236 000 парасангов (~70,8 млрд км, ~474 а. е.); родная звезда описана как гораздо более крупная, чем Солнце"
-location_from_earth = "30 000 000 парасангов (~9 трлн км, примерно один световой год) — величина, противоречащая известным звёздным расстояниям, что источник объясняет намеренным запутыванием и космологией переменной скорости света"
-parasang_unit = "Единица, которую источник переопределяет как расстояние, проходимое светом за одну секунду (~300 000 км); слово заимствовано из древнеперсидской меры дорожного расстояния"
-environment = "Мягкая температура; пышная растительность и экзотическая флора; лазурные моря; ландшафт, который источник описывает как райский"
-civilization = "~7 billion inhabitants; seven provinces; official language closely resembling ancient Hebrew"
-council_of_eternals = "~700 членов-Элохим и ~8400 воскрешённых людей под председательством Яхве (первого клонированного индивида с переносом памяти, ~25 000 лет назад)"
-economy = "Post-scarcity; atom-based energy; biological robots performing mechanical labor; intellectual-creative activity as principal human pursuit"
-travel_technology = "Атомная тяга со скоростью в семь раз выше скорости света; путь до Земли занимал около двух месяцев на момент контакта (1973–1975) и гораздо меньше к 1975 году"
-relationship_to_planet_of_eternals = "Источник допускает два прочтения: родная планета И ЕСТЬ Планета Вечных (одна планета) либо Планета Вечных — второй, меньший мир в той же системе (две планеты). Рамка считает оба совместимыми с источником."
-distinguished_from = "Межгалактический корабль, находящийся вблизи Земли (экипаж из девяти: семь представителей провинций и два офицера судна); земные базы Элохим (в Андах, Гималаях, Греции и в других местах); мормонский Колоб, который корпус не отождествляет со звездой Элохим"
-status_in_framework = "Главное внеземное место в рамке: резиденция Совета Вечных и дом воскрешённых пророков, политический центр цивилизации, ведущей проект Земли"
+rows = [
+    ["type", "Внесолнечная планета; политический и цивилизационный центр Элохим — цивилизации, которая, согласно прочтению рамки, сконструировала земную жизнь"],
+    ["principal_source", "Клод Ворильон, *Message from the Designers* (Tagman Press, 2005), объединяющее *Le Livre qui dit la vérité* (1974), *Les Extra-Terrestres m'ont emmené sur leur planète* (1975) и *Accueillir les Extra-Terrestres* (1979)"],
+    ["location_from_home_star", "236 000 парасангов (~70,8 млрд км, ~474 а. е.); родная звезда описана как гораздо более крупная, чем Солнце"],
+    ["location_from_earth", "30 000 000 парасангов (~9 трлн км, примерно один световой год) — величина, противоречащая известным звёздным расстояниям, что источник объясняет намеренным запутыванием и космологией переменной скорости света"],
+    ["parasang_unit", "Единица, которую источник переопределяет как расстояние, проходимое светом за одну секунду (~300 000 км); слово заимствовано из древнеперсидской меры дорожного расстояния"],
+    ["environment", "Мягкая температура; пышная растительность и экзотическая флора; лазурные моря; ландшафт, который источник описывает как райский"],
+    ["civilization", "~7 billion inhabitants; seven provinces; official language closely resembling ancient Hebrew"],
+    ["council_of_eternals", "~700 членов-Элохим и ~8400 воскрешённых людей под председательством Яхве (первого клонированного индивида с переносом памяти, ~25 000 лет назад)"],
+    ["economy", "Post-scarcity; atom-based energy; biological robots performing mechanical labor; intellectual-creative activity as principal human pursuit"],
+    ["travel_technology", "Атомная тяга со скоростью в семь раз выше скорости света; путь до Земли занимал около двух месяцев на момент контакта (1973–1975) и гораздо меньше к 1975 году"],
+    ["relationship_to_planet_of_eternals", "Источник допускает два прочтения: родная планета И ЕСТЬ Планета Вечных (одна планета) либо Планета Вечных — второй, меньший мир в той же системе (две планеты). Рамка считает оба совместимыми с источником."],
+    ["distinguished_from", "Межгалактический корабль, находящийся вблизи Земли (экипаж из девяти: семь представителей провинций и два офицера судна); земные базы Элохим (в Андах, Гималаях, Греции и в других местах); мормонский Колоб, который корпус не отождествляет со звездой Элохим"],
+    ["status_in_framework", "Главное внеземное место в рамке: резиденция Совета Вечных и дом воскрешённых пророков, политический центр цивилизации, ведущей проект Земли"],
+]
 +++
 
 **The Elohim Home Planet** is, in the Wheel of Heaven framework, the extrasolar
@@ -53,9 +55,9 @@ civilization. It is described across the three Raëlian source books consolidate
 as *Message from the Designers*: a world roughly one light-year from Earth, mild
 and lush and ringed by azure seas, home to some seven billion people whose
 official language is close to ancient Hebrew, and organized as a post-scarcity
-civilization far in advance of Earth's. {% claim(type="framework", id="woh-claim-0001") %}The corpus reads it as the political and
+civilization far in advance of Earth's. {% <claim type="framework" id="woh-claim-0001"> %}The corpus reads it as the political and
 civilizational center of the makers who, on its account, engineered terrestrial
-life{% end %} — the place the [Yahweh](../yahweh/)-led Council directs the long Earth
+life{% </claim> %} — the place the [Yahweh](../yahweh/)-led Council directs the long Earth
 project from, and the home the resurrected prophets are said to inhabit. (This
 entry also covers what the source calls the *Planet of the Eternals*, treated
 below as a reading of the same material.)

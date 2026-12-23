@@ -44,15 +44,17 @@ references = [
 ]
 
 [extra.infobox]
-type = "Sanctuaire portatif du récit israélite du désert"
-hebrew = "<span class=\"hebrew\">מִשְׁכָּן</span> *mishkan* (« demeure », racine *š-k-n*) ; <span class=\"hebrew\">אֹהֶל מוֹעֵד</span> *ohel moʿed* (« tente de la rencontre »)"
-principal_passages = "Exode 25–31 (instructions) ; 35–40 (exécution) ; 33,7–11 (la tente hors du camp) ; Lévitique ; Nombres 1–4"
-mainstream_account = "Une composition sacerdotale (P) ; pour Wellhausen, le Temple projeté dans le désert ; les critiques des sources la distinguent de la tente oraculaire d'Exode 33"
-framework_reading = "Une résidence construite selon les plans des créateurs pour une équipe séjournant quelque temps sur Terre ; le lieu où ils rencontraient les représentants du peuple et recevaient nourriture et biens"
-related_objects = "[Arche d'alliance](/wiki/ark-of-the-covenant/) ; [Menorah](../menorah/) ; les autels, la table et la cuve (aucune lecture du cadre)"
+rows = [
+    ["type", "Sanctuaire portatif du récit israélite du désert"],
+    ["hebrew", "<span class=\"hebrew\">מִשְׁכָּן</span> *mishkan* (« demeure », racine *š-k-n*) ; <span class=\"hebrew\">אֹהֶל מוֹעֵד</span> *ohel moʿed* (« tente de la rencontre »)"],
+    ["principal_passages", "Exode 25–31 (instructions) ; 35–40 (exécution) ; 33,7–11 (la tente hors du camp) ; Lévitique ; Nombres 1–4"],
+    ["mainstream_account", "Une composition sacerdotale (P) ; pour Wellhausen, le Temple projeté dans le désert ; les critiques des sources la distinguent de la tente oraculaire d'Exode 33"],
+    ["framework_reading", "Une résidence construite selon les plans des créateurs pour une équipe séjournant quelque temps sur Terre ; le lieu où ils rencontraient les représentants du peuple et recevaient nourriture et biens"],
+    ["related_objects", "[Arche d'alliance](/wiki/ark-of-the-covenant/) ; [Menorah](../menorah/) ; les autels, la table et la cuve (aucune lecture du cadre)"],
+]
 +++
 
-Le **Tabernacle** (hébreu <span class="hebrew">מִשְׁכָּן</span>, *mishkan*, « demeure ») est le sanctuaire portatif dont le livre de l'Exode précise la construction aux chapitres 25–31 et la raconte aux chapitres 35–40 ; le texte l'appelle aussi *ohel moʿed*, la « tente de la rencontre ». {% claim(type="framework", id="woh-claim-0075") %}Le canon raëlien appelle la tente une résidence que les Israélites construisirent selon les plans mêmes des créateurs, pour une équipe d'[Élohim](../elohim/) séjournant quelque temps sur Terre{% end %}.
+Le **Tabernacle** (hébreu <span class="hebrew">מִשְׁכָּן</span>, *mishkan*, « demeure ») est le sanctuaire portatif dont le livre de l'Exode précise la construction aux chapitres 25–31 et la raconte aux chapitres 35–40 ; le texte l'appelle aussi *ohel moʿed*, la « tente de la rencontre ». {% <claim type="framework" id="woh-claim-0075"> %}Le canon raëlien appelle la tente une résidence que les Israélites construisirent selon les plans mêmes des créateurs, pour une équipe d'[Élohim](../elohim/) séjournant quelque temps sur Terre{% </claim> %}.
 
 ## Nom et termes
 
@@ -90,25 +92,25 @@ La lecture chrétienne a fait du Tabernacle une typologie. L'Épître aux Hébre
 
 ## Dans la lecture de Wheel of Heaven
 
-{% claim(type="framework", id="woh-claim-0053") %}Le cadre lit la [Bible hébraïque](../hebrew-bible/) comme des annales comprimées, transmises et théologiquement remaniées de l'engagement des créateurs auprès de l'humanité{% end %}. Cette posture n'autorise à elle seule aucune lecture particulière. La lecture du Tabernacle repose sur son propre dossier, qui suit le texte du canon dans *Le Livre qui dit la vérité* (Raël, 1974), chapitre 3.
+{% <claim type="framework" id="woh-claim-0053"> %}Le cadre lit la [Bible hébraïque](../hebrew-bible/) comme des annales comprimées, transmises et théologiquement remaniées de l'engagement des créateurs auprès de l'humanité{% </claim> %}. Cette posture n'autorise à elle seule aucune lecture particulière. La lecture du Tabernacle repose sur son propre dossier, qui suit le texte du canon dans *Le Livre qui dit la vérité* (Raël, 1974), chapitre 3.
 
 ### Une résidence construite selon des plans
 
-Le récit du canon s'ouvre sur l'offrande. {% claim(type="framework", id="woh-claim-0075") %}Une équipe de créateurs « allait résider quelque temps sur la Terre et avait envie de nourriture fraîche », et demanda au peuple d'Israël de lui en fournir régulièrement, ainsi que des richesses à ramener sur sa planète{% end %} (TBWTT-3:34). Le canon appelle cela « un peu de la colonisation si vous voulez » et cite la liste d'Exode 25,2–7 (TBWTT-3:35). Il lit ensuite la structure :
+Le récit du canon s'ouvre sur l'offrande. {% <claim type="framework" id="woh-claim-0075"> %}Une équipe de créateurs « allait résider quelque temps sur la Terre et avait envie de nourriture fraîche », et demanda au peuple d'Israël de lui en fournir régulièrement, ainsi que des richesses à ramener sur sa planète{% </claim> %} (TBWTT-3:34). Le canon appelle cela « un peu de la colonisation si vous voulez » et cite la liste d'Exode 25,2–7 (TBWTT-3:35). Il lit ensuite la structure :
 
 > Ils avaient également décidé de s'installer plus confortablement et demandèrent aux hommes de leur confectionner une résidence suivant leurs plans. C'est ce qui est dicté au chapitre XXVI de l'Exode. Dans cette résidence ils devaient rencontrer les représentants des hommes : c'est la tente du rendez-vous où les hommes apportaient nourriture et présents en gage de soumission. (TBWTT-3:36)
 
-{% claim(type="framework", id="woh-claim-0075") %}Le canon lit le Tabernacle comme une résidence construite selon les plans des créateurs, le lieu de rencontre entre les créateurs et les représentants du peuple, et le lieu où étaient livrés nourriture et biens{% end %}. Le « modèle » montré sur la montagne devient, selon cette lecture, un jeu de plans. Les offrandes deviennent un ravitaillement. Le canon étend la lecture aux règles lévitiques sur ceux qui peuvent s'approcher : il dit que le début du Lévitique « explique comment les aliments offerts aux créateurs doivent être amenés pour leur ravitaillement ». Il cite Lévitique 21,17, où un descendant d'Aaron atteint d'une tare ne peut s'approcher pour offrir « l'aliment de son Dieu », comme une règle déterminant qui se présentait devant les créateurs (TBWTT-3:43–45).
+{% <claim type="framework" id="woh-claim-0075"> %}Le canon lit le Tabernacle comme une résidence construite selon les plans des créateurs, le lieu de rencontre entre les créateurs et les représentants du peuple, et le lieu où étaient livrés nourriture et biens{% </claim> %}. Le « modèle » montré sur la montagne devient, selon cette lecture, un jeu de plans. Les offrandes deviennent un ravitaillement. Le canon étend la lecture aux règles lévitiques sur ceux qui peuvent s'approcher : il dit que le début du Lévitique « explique comment les aliments offerts aux créateurs doivent être amenés pour leur ravitaillement ». Il cite Lévitique 21,17, où un descendant d'Aaron atteint d'une tare ne peut s'approcher pour offrir « l'aliment de son Dieu », comme une règle déterminant qui se présentait devant les créateurs (TBWTT-3:43–45).
 
 ### Face à face, et le scaphandre
 
-Le canon cite Exode 33,9 et 33,11, la nuée à l'entrée de la tente et Iahvé parlant à Moïse « face à face, comme parle un homme à son prochain », et commente : « Comme aujourd'hui je peux vous parler et vous pouvez me parler, d'homme à homme » (TBWTT-3:38–40). Il place ensuite à côté le refus d'Exode 33,20 : « Tu ne peux voir ma Face car l'homme ne peut me voir et vivre ! » {% claim(type="framework", id="woh-claim-0075") %}Le canon résout les deux versets par une différence d'atmosphère entre les planètes : un humain ne pouvait rencontrer [Yahvé](../yahweh/) à la tente que si le créateur était protégé par un scaphandre{% end %} (TBWTT-3:41–42).
+Le canon cite Exode 33,9 et 33,11, la nuée à l'entrée de la tente et Iahvé parlant à Moïse « face à face, comme parle un homme à son prochain », et commente : « Comme aujourd'hui je peux vous parler et vous pouvez me parler, d'homme à homme » (TBWTT-3:38–40). Il place ensuite à côté le refus d'Exode 33,20 : « Tu ne peux voir ma Face car l'homme ne peut me voir et vivre ! » {% <claim type="framework" id="woh-claim-0075"> %}Le canon résout les deux versets par une différence d'atmosphère entre les planètes : un humain ne pouvait rencontrer [Yahvé](../yahweh/) à la tente que si le créateur était protégé par un scaphandre{% </claim> %} (TBWTT-3:41–42).
 
 ### Deux modes de contact
 
-Le canon distingue deux manières dont les créateurs restaient en contact avec les chefs d'Israël. La télépathie n'était possible « que quand les Elohim étaient à proximité de la Terre ». Quand ils étaient sur leur lointaine planète ou ailleurs, ils utilisaient « un émetteur-récepteur qui était transporté dans l'“arche de Dieu” » (TBWTT-3:95–96). La tente de la rencontre relève du premier mode : la présence et l'échange direct tant que les créateurs étaient proches. {% claim(type="framework", id="woh-claim-0040") %}L'Arche, gardée dans le Tabernacle, est lue comme un appareil de communication pour les périodes où les créateurs étaient loin{% end %}. Cette lecture est celle de l'entrée [Arche d'alliance](/wiki/ark-of-the-covenant/), et elle ne s'étend qu'à ce seul objet. Les autels, la table et la cuve n'ont aucune lecture dans le cadre.
+Le canon distingue deux manières dont les créateurs restaient en contact avec les chefs d'Israël. La télépathie n'était possible « que quand les Elohim étaient à proximité de la Terre ». Quand ils étaient sur leur lointaine planète ou ailleurs, ils utilisaient « un émetteur-récepteur qui était transporté dans l'“arche de Dieu” » (TBWTT-3:95–96). La tente de la rencontre relève du premier mode : la présence et l'échange direct tant que les créateurs étaient proches. {% <claim type="framework" id="woh-claim-0040"> %}L'Arche, gardée dans le Tabernacle, est lue comme un appareil de communication pour les périodes où les créateurs étaient loin{% </claim> %}. Cette lecture est celle de l'entrée [Arche d'alliance](/wiki/ark-of-the-covenant/), et elle ne s'étend qu'à ce seul objet. Les autels, la table et la cuve n'ont aucune lecture dans le cadre.
 
-Le chandelier d'Exode 25,31–40 a sa propre lecture. {% claim(type="framework", id="woh-claim-0069") %}Le canon appelle le chandelier à sept branches le souvenir perdu d'un central situé au Q.G. des créateurs, dont les sept témoins lumineux maintenaient le contact avec leurs autres bases et avec l'engin en orbite{% end %} (TBWTT-3:294). L'entrée [Menorah](../menorah/) traite cette lecture et ses alternatives.
+Le chandelier d'Exode 25,31–40 a sa propre lecture. {% <claim type="framework" id="woh-claim-0069"> %}Le canon appelle le chandelier à sept branches le souvenir perdu d'un central situé au Q.G. des créateurs, dont les sept témoins lumineux maintenaient le contact avec leurs autres bases et avec l'engin en orbite{% </claim> %} (TBWTT-3:294). L'entrée [Menorah](../menorah/) traite cette lecture et ses alternatives.
 
 ### Ce que la lecture n'affirme pas
 

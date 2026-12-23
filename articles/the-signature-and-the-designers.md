@@ -67,7 +67,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes keyed by 1-based index to the
-# {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "*Expelled: No Intelligence Allowed* (2008), a documentary hosted by the actor, lawyer and economist Ben Stein, arguing that scientists sympathetic to Intelligent Design are professionally punished. Its scientific claims and its rhetoric were widely criticized, and its use of interview footage — including Richard Dawkins's — was contested. The Dawkins exchange quoted here is preserved in the film and recounted by Stephen Meyer, who was himself interviewed for it, in *Return of the God Hypothesis*, ch. 13." },
@@ -97,7 +97,7 @@ question off. He answered it.
 > that; if you looked at the details of biochemistry and molecular biology
 > you might find a signature of some sort of a designer.
 
-The film was *Expelled: No Intelligence Allowed*{{ footnote(id="1") }}, and
+The film was *Expelled: No Intelligence Allowed*{{ <footnote id="1" /> }}, and
 the answer was a small sensation, because Dawkins had just conceded, in his
 own voice, that life on Earth might have been *engineered* — deliberately
 made by prior intelligent beings and delivered here — and that the fact might
@@ -125,9 +125,9 @@ evolved civilization and recoiled because it was still *design*. Meyer
 reached the idea that life was designed and recoiled because the designer was
 merely a *civilization*. Between the two recoils there is a position that
 neither man will stand on, and it is the position this article is about — the
-one the {% wiki(slug="rael") %}Raëlian{% end %} canon has occupied, without
+one the {% <wiki slug="rael"> %}Raëlian{% </wiki> %} canon has occupied, without
 apology, since 1974: that life on Earth was engineered by an advanced but
-entirely physical people, the {% wiki(slug="elohim") %}Elohim{% end %}, who
+entirely physical people, the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}, who
 were themselves engineered by an earlier people, in a chain with no first
 link and no God at the top. On the canon's account the signature is real:
 life was designed. A minority of scientists have argued that life may have been
@@ -205,7 +205,7 @@ intuitive answer — somewhere near Intelligent Design — is wrong in an
 instructive way, and the scholar who saw it most clearly was not a Raëlian at
 all. In 2003 the sociologist of religion George Chryssides published a study
 of the movement, and gave it a title that is also an argument:
-**"Scientific Creationism: A Study of the Raëlian Church."**{{ footnote(id="2") }}
+**"Scientific Creationism: A Study of the Raëlian Church."**{{ <footnote id="2" /> }}
 Chryssides's point was that the Raëlian account of human origins belongs, by
 its own logic, to the creationist genus and not to the evolutionist one: it
 holds that humanity was *made*, deliberately, by intelligent agents, and that
@@ -231,7 +231,7 @@ deliberate intelligent action rather than by undirected processes. The canon
 does not hold it on the movement's evidence, and it does not claim that
 biology has confirmed it; mainstream biology does not accept that design has
 been detected. The
-{% wiki(slug="intelligent-design") %}Intelligent Design{% end %} entry sets
+{% <wiki slug="intelligent-design"> %}Intelligent Design{% </wiki> %} entry sets
 out the overlap and the difference. The disagreement, when it comes, will not be about
 whether life is designed. It will be about who the designers are, and what
 stands above them, and whether the argument can carry the theological weight
@@ -255,11 +255,11 @@ flagellum is a rotary motor — a driveshaft, a bushing, a universal joint, a
 propeller — built of some forty protein parts, and it does not, Behe argued,
 admit of a gradual assembly, because a motor missing its driveshaft is not a
 worse motor but no motor at all. He called such systems *irreducibly
-complex*{{ footnote(id="4") }}: remove one well-matched part and function does
+complex*{{ <footnote id="4" /> }}: remove one well-matched part and function does
 not degrade, it vanishes, so there is no graded slope of improving
 intermediates for selection to climb. Dembski gave the intuition a
 formalism. What the flagellum has, he argued, is *specified
-complexity*{{ footnote(id="5") }} — a pattern both wildly improbable by chance
+complexity*{{ <footnote id="5" /> }} — a pattern both wildly improbable by chance
 and independently specifiable as a functional description — and specified
 complexity, in our uniform experience, has exactly one known source. Meyer
 carried the argument to its most defensible ground: not the machine but the
@@ -347,7 +347,7 @@ serious, confident, internally coherent worldview. Its thesis is the
 strict-creationist one, stated without hedging: Genesis is literal natural
 history. The Earth is thousands of years old. A global Flood carved the Grand
 Canyon and buried the fossils. The languages of the world scattered at
-{% wiki(slug="genesis") %}Babel{% end %}. What the film calls "observational
+{% <wiki slug="genesis"> %}Babel{% </wiki> %}. What the film calls "observational
 science" confirms Scripture, and what it calls "historical science" — the
 deep-time reconstructions of mainstream geology and biology — is a rival
 paradigm resting on unprovable assumptions.
@@ -365,21 +365,21 @@ laboratories, by a team of visiting scientists. The film's science is built to
 defend the young Earth. The canon gives the young Earth away without a fight,
 because it never needed it.
 
-The {% wiki(slug="great-flood") %}Flood{% end %} is where the two species
+The {% <wiki slug="great-flood"> %}Flood{% </wiki> %} is where the two species
 come nearest, and the point deserves exactness, because it is easy to
 overstate the distance. The canon's Flood was not a year of rain. It was a
 nuclear strike, ordered from the Elohim's home planet to end everything the
 creators had made on Earth, and the canon's third book, in a signed essay by
 the Raëlian guide and chemical engineer Marcel Terrusse, is explicit that it
-rewrote the rocks. The single {% wiki(slug="pangaea") %}continent{% end %} the creators
+rewrote the rocks. The single {% <wiki slug="pangaea"> %}continent{% </wiki> %} the creators
 had raised from the seabed was broken by the blasts, its fragments sent
 "drifting outwards from the centre of the shock," and the whole land surface
 was swept: "all the living matter including immense forests, animals and even
 Man" went under "immediately and all together," in a ring around the point of
-impact. {% claim(type="framework", id="woh-claim-0071") %}Today's continents are the pieces, still moving. The fossil beds are
+impact. {% <claim type="framework" id="woh-claim-0071"> %}Today's continents are the pieces, still moving. The fossil beds are
 the burial, and the canon reads their sequence as a record of what died when,
 in the aftermath of the initial explosion, and not as a hundred million years
-of quiet deposition.{% end %} On that one question the canon stands with Snelling and
+of quiet deposition.{% </claim> %} On that one question the canon stands with Snelling and
 Wise against the textbook: the rock record is the signature of a catastrophe.
 It parts from them on everything around the agreement — the age of the
 planet, the date of the event, its cause, and the identity of its author.
@@ -415,7 +415,7 @@ preparation, *Of Pandas and People*, had its language surgically revised: where
 its drafts had said "creationists," the published book said "design
 proponents." The revision was caught, years later, in a courtroom, because one
 draft preserved the half-finished edit as a single fused word —
-"cdesign proponentsists"{{ footnote(id="6") }} — a fossil of the exact moment
+"cdesign proponentsists"{{ <footnote id="6" /> }} — a fossil of the exact moment
 one movement changed its name into another. The court was *Kitzmiller v.
 Dover* (2005), and Judge John E. Jones III, a conservative Bush appointee,
 ruled after a six-week trial that Intelligent Design "is not science," that it
@@ -424,7 +424,7 @@ violates the Establishment Clause.
 
 The judgment did not come from nowhere either. Six years earlier, an internal
 Discovery Institute strategy memo had leaked. It is known as the Wedge
-Document{{ footnote(id="3") }}, and it stated the movement's governing purpose
+Document{{ <footnote id="3" /> }}, and it stated the movement's governing purpose
 without euphemism: "to defeat scientific materialism," and "to replace
 materialistic explanations with the theistic understanding that nature and
 human beings are created by God." Barbara Forrest and Paul Gross laid the
@@ -503,7 +503,7 @@ regress: an alien designer only relocates the mystery.
 > challenge farther back in time and out into space.
 
 The second is the one he leans on hardest — the argument he titles, in his own
-section heading, "The Right Skill Set."{{ footnote(id="8") }} Any intelligence
+section heading, "The Right Skill Set."{{ <footnote id="8" /> }} Any intelligence
 *within* the cosmos arose *after* the beginning of the cosmos, and therefore
 after its fine-tuning was already fixed. So no such being could have set the
 constants; only a mind existing "independently of the material universe" has
@@ -563,23 +563,23 @@ becomes inapplicable, because there is no privileged first moment for the
 skill to have acted at, and nothing that was ever "set."
 
 The canon takes it away, and it did so half a century before Meyer wrote. When
-Yahweh explains the shape of reality to {% wiki(slug="rael") %}Raël{% end %},
+Yahweh explains the shape of reality to {% <wiki slug="rael"> %}Raël{% </wiki> %},
 he states, as flatly as Meyer states the opposite, that the universe has no
 edge in space and no edge in time:
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=1, verse=94) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={1} verse={94}> %}
 It is as foolish to search for the beginning of the universe in time as it is
 to search for the beginning of space.
-{% end %}
+{% </library> %}
 
 Matter is eternal; "nothing is lost, nothing is created, all is transformed"
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=34) %}ETTMTTP 2:34{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={34}> %}ETTMTTP 2:34{% </libref> %}).
 There was no origin of the universe, and so there is no origin event at which
 the constants were dialed in by a mind reaching from outside — because there is
 no outside, and there was no beginning. The companion Explainer
 [*The Infinite in Both Directions*](/articles/the-infinite-in-both-directions/)
-develops this ontology at length: a {% wiki(slug="fractal-cosmology") %}fractal
-cosmos{% end %}, infinite up and down the scale of size, with no centre and no
+develops this ontology at length: a {% <wiki slug="fractal-cosmology"> %}fractal
+cosmos{% </wiki> %}, infinite up and down the scale of size, with no centre and no
 first moment, in which our whole observable universe is "a particle of an atom
 of a molecule" in the body of a vastly larger being. That article shows the
 picture is not a mystical indulgence but a recognizable, if minority, position
@@ -634,15 +634,15 @@ made maker, with no terminus in either direction.
 That is the canon's position, stated in the source material
 as calmly as a fact of natural history:
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=1, verse=89) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={1} verse={89}> %}
 The Elohim created us, and other people from another planet created them. Who
 created the creators of the Elohim?
-{% end %}
+{% </library> %}
 
 The question is posed and then *dissolved*, not answered — because in an
 infinite cosmos it is the same shape of question as "where is the edge of
 space," and it has the same non-answer. There is no first designer. The chain
-of {% wiki(slug="forerunners") %}makers{% end %} runs backward without end, as
+of {% <wiki slug="forerunners"> %}makers{% </wiki> %} runs backward without end, as
 the ladder of scales runs up and down without end. This is not evasion; it is
 the single most philosophically disciplined feature of the whole framework,
 and it is the exact point on which it out-thinks the movement it otherwise
@@ -657,7 +657,7 @@ Religion* (1779), David Hume let his skeptic Philo grant the design inference
 for the sake of argument, and then observe how little it delivers: the
 designer thus inferred "might be" finite, or fallible, or an apprentice, or
 one of a committee, or long dead, or utterly unlike the God of
-worship.{{ footnote(id="10") }} Hume meant this as a demolition — a proof that
+worship.{{ <footnote id="10" /> }} Hume meant this as a demolition — a proof that
 the design argument, run honestly, cannot reach the deity it was built to
 reach. Movement ID has spent thirty years trying to answer Hume by closing the
 gap upward, arguing that the designer really is singular and transcendent
@@ -667,10 +667,10 @@ finite, plural, and unlike the God of worship. It is a civilization. Hume's
 reductio is the canon's blueprint. The design inference under-determines the
 designer, and the honest terminus of the inference is not God but the Elohim —
 "men like you"
-({% libref(book="the-book-which-tells-the-truth", chapter=1, verse=53) %}TBWTT 1:53{% end %}),
+({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={53}> %}TBWTT 1:53{% </libref> %}),
 who say of themselves, without grandeur, "I am one of those who created life on
 Earth"
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=24) %}TBWTT 2:24{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={24}> %}TBWTT 2:24{% </libref> %}).
 
 There is a further irony here, one that closes the circle back to
 the film. What Dawkins conceded in *Expelled* — that a civilization "evolved by
@@ -683,9 +683,9 @@ But "the designer, too, must be explained" is a demand for a bottom, and the
 demand only bites if you assume the chain must have one. Dawkins and Meyer share
 that assumption. It is the deepest thing they have in common, buried under
 their famous disagreement, and it is the assumption the canon simply does not
-make. {% claim(type="speculative", id="woh-claim-0036") %}Strip it away and Dawkins's own sentence stands: the signature could be
+make. {% <claim type="speculative" id="woh-claim-0036"> %}Strip it away and Dawkins's own sentence stands: the signature could be
 there, and a prior evolved civilization could have left it, and that
-civilization need be neither God nor the last word.{% end %}
+civilization need be neither God nor the last word.{% </claim> %}
 
 ## What the canon and the movement actually share
 
@@ -710,7 +710,7 @@ itself: *someone made it — someone whose methods we are now, ourselves,
 beginning to reproduce.*
 
 That last clause is not rhetoric. The Crick-Orgel directed-panspermia
-paper{{ footnote(id="7") }} — two of the twentieth century's greatest molecular
+paper{{ <footnote id="7" /> }} — two of the twentieth century's greatest molecular
 biologists proposing, in a peer-reviewed journal in 1973, that life on Earth
 was deliberately seeded by an extraterrestrial intelligence — established that
 the canon's *kind* of claim is speakable in serious biology. Crick's *Life
@@ -735,17 +735,17 @@ same kind of answer. And in the years since, humanity has walked most of the way
 the door. In 2010 Craig Venter's institute booted a bacterial cell running a
 chemically synthesized genome; in 2016 they published a *designed* minimal
 genome, a living organism whose 473-gene blueprint was written to
-specification and installed.{{ footnote(id="9") }} The canon's account of the
+specification and installed.{{ <footnote id="9" /> }} The canon's account of the
 Elohim is not a fairy tale about gods; it is a description of
-{% wiki(slug="synthetic-genomics") %}synthetic genomics{% end %}, dated 25,000
+{% <wiki slug="synthetic-genomics"> %}synthetic genomics{% </wiki> %}, dated 25,000
 years early. The Elohim, on the canon's telling, did to us what Venter's team
 did to *Mycoplasma* — and told us we would learn to do it in turn:
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=102) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={102}> %}
 Man must respect nature as long as he is not capable of recreating it, as long
 as he is not capable of becoming himself a creator. In respecting nature, you
 respect those who created it, our fathers the Elohim.
-{% end %}
+{% </library> %}
 
 This is the deepest structural difference between the canon and every other
 branch of the design family, and it is a difference in the *direction* the
@@ -758,21 +758,21 @@ tens of millennia ahead, whose signature in the cell is not a proof of the
 supernatural but a résumé we are learning to read because we are learning to
 write it. When the framework reads Genesis 1:26 —
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=26) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={26}> %}
 «Let us make man in our image, after our likeness! And let them have dominion
 over the fish of the sea, and over the fowl of the air, and over the cattle,
 and over all the wild beasts, and over every creeping thing that creepeth upon
 the earth!» (Genesis, I-26)
-{% end %}
+{% </library> %}
 
 — it does not hear a solitary God soliloquizing in the royal plural. It hears a
-{% wiki(slug="council-of-the-eternals") %}team{% end %} of scientists at a bench,
+{% <wiki slug="council-of-the-eternals"> %}team{% </wiki> %} of scientists at a bench,
 comparing results — "the most skilled among us wanted to create a man like
 ourselves, artificially"
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=25) %}TBWTT 2:25{% end %}) —
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={25}> %}TBWTT 2:25{% </libref> %}) —
 and the next line reads less like doctrine than like a lab notebook: "In our
 image! You can see that the resemblance is striking"
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=27) %}TBWTT 2:27{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={27}> %}TBWTT 2:27{% </libref> %}).
 
 ## What would actually count
 
@@ -786,7 +786,7 @@ Meyer's transcendent mind is, by construction, beyond investigation: no
 experiment bears on a being outside the material universe, which is exactly
 why the Kitzmiller court could call ID unfalsifiable. The Elohim are not beyond
 investigation, and this is the framework's real methodological advantage over
-movement ID — the one the {% wiki(slug="intelligent-design") %}wiki entry{% end %}
+movement ID — the one the {% <wiki slug="intelligent-design"> %}wiki entry{% </wiki> %}
 names as the "empirical signatures of design" question. If terrestrial life,
 or human life specifically, was engineered by an outside civilization, then
 the engineering should have left *marks*, and the marks are the research
@@ -849,9 +849,9 @@ reach; or there is no hand and the appearance of one is the residue of a blind
 process, which is the position that has to explain away Tour's resounding No;
 or the hand belongs to someone. Someone with a body. Someone who worked at a
 bench, compared results with a colleague, and found the resemblance striking.
-{% claim(type="framework", id="woh-claim-0030") %}Someone who was made, as we were made, by someone earlier, in a line that runs
+{% <claim type="framework" id="woh-claim-0030"> %}Someone who was made, as we were made, by someone earlier, in a line that runs
 back past every horizon we can see and never arrives at a first maker or a
-final one.{% end %}
+final one.{% </claim> %}
 
 That third answer is the one Dawkins touched and dropped, and the one Meyer
 lifted and threw back, and the one the canon has simply been holding, in the
@@ -877,15 +877,15 @@ watchmaker had to be the last one in the line.
 - [*The Archdeacon and the Dragon*](/articles/the-archdeacon-and-the-dragon/) —
   a serving churchman's independent arrival, by philology alone, at the plural,
   engineered reading of Genesis.
-- The {% wiki(slug="intelligent-design") %}Intelligent Design{% end %} entry,
+- The {% <wiki slug="intelligent-design"> %}Intelligent Design{% </wiki> %} entry,
   for the full comparison of the framework's "directed engineering" position
   with movement ID and the Crick-Orgel directed-panspermia precedent.
-- The {% wiki(slug="life-engineering") %}Life engineering{% end %},
-  {% wiki(slug="synthetic-genomics") %}Synthetic genomics{% end %}, and
-  {% wiki(slug="pantropy") %}Pantropy{% end %} entries, for the contemporary
+- The {% <wiki slug="life-engineering"> %}Life engineering{% </wiki> %},
+  {% <wiki slug="synthetic-genomics"> %}Synthetic genomics{% </wiki> %}, and
+  {% <wiki slug="pantropy"> %}Pantropy{% </wiki> %} entries, for the contemporary
   science the canon reads as the recovery of the Elohim's capability.
-- The {% wiki(slug="forerunners") %}Forerunners{% end %} and
-  {% wiki(slug="cosmic-pluralism") %}Cosmic pluralism{% end %} entries, for the
+- The {% <wiki slug="forerunners"> %}Forerunners{% </wiki> %} and
+  {% <wiki slug="cosmic-pluralism"> %}Cosmic pluralism{% </wiki> %} entries, for the
   chain-of-designers ontology that answers Hume's regress without a first maker.
 - [*The Book Which Tells the Truth*](/library/the-book-which-tells-the-truth/),
   chapter 2, for the canon's account of the laboratory creation quoted

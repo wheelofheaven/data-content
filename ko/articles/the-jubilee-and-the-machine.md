@@ -66,7 +66,7 @@ references = [
 ]
 
 # Explanatory footnotes — keyed by 1-based index to the
-# {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "인구 약 4,200명의 뵈르글은 1932년 7월부터 아르바이츠베르트샤이네(Arbeitswertscheine, 노동 증서)를 발행했습니다. 각 지폐는 인지를 사서 붙이지 않으면 매달 액면가의 1퍼센트를 잃었으므로, 보유하는 것은 비용이 들고 쓰는 것이 합리적이었습니다. 마을은 이렇게 빨라진 유통을 도로, 교량 공사, 재고용의 재원으로 삼았고, 그동안 오스트리아의 실업은 계속 늘어났습니다. 레너드 와이즈의 전시 소책자는 『릴뤼스트라시옹(L'Illustration)』에 실린 클로드 부르데의 목격 보고를 포함해 당대의 기록을 보존하고 있습니다. 통설에 따르면 오스트리아 국립은행이 은행권 발행 독점을 주장하고 법원이 1933년 9월 실험을 끝내기 전에, 오스트리아의 약 이백 개 지자체가 이 제도를 본뜰 채비를 하고 있었습니다." },
@@ -92,7 +92,7 @@ footnotes = [
 돌았습니다. 마을은 거리를 다시 포장하고, 상수도를 새로 짓고, 실업자들을
 다리 공사에 투입하고, 세금을 미리 자기 자신에게 납부했으며, 그동안 주변
 나라의 실업은 계속 치솟았습니다. 유럽과 미국 각지에서 방문객들이 이
-기적을 보러 왔고{{ footnote(id="1") }}, 오스트리아의 촌장 약 이백 명이
+기적을 보러 왔고{{ <footnote id="1" /> }}, 오스트리아의 촌장 약 이백 명이
 이를 본뜰 채비를 했습니다. 그러자 오스트리아 국립은행이 화폐 발행에 대한
 독점권을 주장했고, 법원이 이에 동의했으며, 1933년 9월 실험은 법에 의해
 폐쇄되었습니다 — 그 지지자들이 지칠 줄 모르고 되풀이했듯, 작동하던 해답이
@@ -102,7 +102,7 @@ footnotes = [
 이름의 정원 공동체에서 세상을 떠난 한 사람의 것이었습니다. 실비오 게젤 —
 부에노스아이레스에 외과 기구를 수입해 돈을 벌었고, 아르헨티나의 통화가 주위의
 재산을 파괴하고 다시 만드는 것을 지켜보며 정통 이론을 버린 독학의 독일
-상인입니다{{ footnote(id="2") }}. 뵈르글이 폐쇄된 지 삼 년 뒤, 당대 가장
+상인입니다{{ <footnote id="2" /> }}. 뵈르글이 폐쇄된 지 삼 년 뒤, 당대 가장
 유명한 경제학자가 그 세기 가장 영향력 있는 경제학 책의 한 절을 그에게
 바쳤습니다. 케인스는 "이상하고 부당하게 무시된 예언자 실비오 게젤, 그의
 저작에는 깊은 통찰의 섬광이 담겨 있다"라고 쓴 뒤, 그의 직업 세계가 아직도
@@ -122,9 +122,9 @@ footnotes = [
 것입니다. 그리고 이 계열에는 자연스러운 비교 기준점이 있습니다. 이
 프로젝트가 읽는 말뭉치에는, 1973년 12월 여섯 날 아침에 걸쳐 전달되고
 1975년에 확장된, 이 가문의 간결하고 기이할 만큼 완결된 한 구성원이 들어
-있기 때문입니다. {% wiki(slug="new-commandments") %}새
-계명{% end %}이 **휴머니타리아니즘**이라 이름 붙인 교리, 그리고 그 더 긴 지평인
-{% wiki(slug="paradism") %}파라디즘{% end %}입니다. 정경 자체의 주장은 이
+있기 때문입니다. {% <wiki slug="new-commandments"> %}새
+계명{% </wiki> %}이 **휴머니타리아니즘**이라 이름 붙인 교리, 그리고 그 더 긴 지평인
+{% <wiki slug="paradism"> %}파라디즘{% </wiki> %}입니다. 정경 자체의 주장은 이
 프로젝트 전체에서 `framework` — 원천에 명시되어 있으나 주류 학계가 승인하지
 않은 것 — 로 표시됩니다. 뒤따르는 비교 읽기는 그 실체 그대로
 `inferred`로 표시됩니다.
@@ -133,13 +133,13 @@ footnotes = [
 
 틀 안에서, 장면은 클레르몽페랑 근처 사화산의 분화구입니다. 그곳에서
 스물일곱 살의 모터스포츠 기자 클로드 보릴롱 — 둘째 날 아침부터는
-{% wiki(slug="rael") %}라엘{% end %} — 은 훗날 {% wiki(slug="yahweh") %}야훼{% end %}라
+{% <wiki slug="rael"> %}라엘{% </wiki> %} — 은 훗날 {% <wiki slug="yahweh"> %}야훼{% </wiki> %}라
 부르게 될 방문자와 엿새 동안 나눈 대화를 보고했습니다. 그가 이듬해 펴낸 책의
 여섯째 장은, 그것이 그 밖에 무엇이든 간에, 하나의 정치경제학입니다. 그 장은
-{% wiki(slug="geniocracy") %}천재정치{% end %} — 지능으로 선별된 통치 — 로
+{% <wiki slug="geniocracy"> %}천재정치{% </wiki> %} — 지능으로 선별된 통치 — 로
 시작하여 곧바로 재산 문제로 나아갑니다.
 
-{% library(book="the-book-which-tells-the-truth", chapter=6, verse=7) %}
+{% <library book="the-book-which-tells-the-truth" chapter={6} verse={7}> %}
 여러분의 세계는 이익으로 마비되어 있고, 공산주의는 사람들에게 노력하고
 진보하고 싶은 욕구를 일으킬 충분한 당근을 주는 데 이르지 못합니다. 여러분은
 평등하게 태어납니다. 이것도 성경의 글들에 있습니다. 권력은 여러분을 재산에서
@@ -150,7 +150,7 @@ footnotes = [
 유산, 여러분 자녀의 유산, 그것은 여러분이 그것을 쾌적하게 만들도록 조직할 줄
 안다면 세계 전체입니다. 이 인류의 정치적 방향은 공산주의가 아닙니다. 그것은
 인류의 미래를 염려합니다. 이름을 주고 싶다면 그것을 인도주의라 부르십시오.
-{% end %}
+{% </library> %}
 
 그 구조는 주택담보대출 상담사의 인내심으로 차근차근 풀이됩니다. 한 사람이
 스물한 살에 학업을 마치고, 집 한 채를 마흔아홉 해 동안 임차하여, 일흔 살에는
@@ -159,41 +159,41 @@ footnotes = [
 보존됩니다 — 본문은 하나는 부지런하고 하나는 게으른 두 아들의 예를 들고,
 부지런한 쪽이 부유해지도록 둡니다.
 
-{% library(book="the-book-which-tells-the-truth", chapter=6, verse=9) %}
+{% <library book="the-book-which-tells-the-truth" chapter={6} verse={9}> %}
 부지런한 자는 게으른 자보다 훨씬 빨리 더 많은 돈을 벌 것입니다. 그는 그때
 첫째 것 대신 두 배 비싼 집을 임차할 수 있을 것입니다. … 그러나 그의 죽음으로
 모든 것이 공동체에 돌아갑니다, 가족의 집을 제외하고, 그것은 그 자녀들에게
 돌아갑니다. 어떤 의미에서, 사람은 자기를 위해, 그 공로에 따라 재산을 모을 수
 있으나, 그 자녀들을 위해서는 못합니다. 각 사람에게 그 공로를.
-{% end %}
+{% </library> %}
 
 가치 있는 모든 것 — 토지, 기업, 주식, 금, 건물 — 은 공동체에 속하며, 그
 수단을 벌어들인 이들에게 최대 마흔아홉 해 동안 다시 임대됩니다
-({% libref(book="the-book-which-tells-the-truth", chapter=6, verse=10) %}TBWTT 6:10{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={10}> %}TBWTT 6:10{% </libref> %}).
 그리고 본문은 이 장르로서는 드문 일을 합니다. 선례를 인용하는 것입니다.
 마흔아홉 해라는 기한은 "이미 성경에 정해져 있습니다"라고 본문은 말하고,
 레위기 25장을 길게 인용합니다 — 일곱 번의 일곱 해로 세는 안식년, 그리고 그
 밑에 놓인 토지 보유의 원리입니다. *"땅은 영영히 팔지 못할지니, 이는 땅이 내
 것임이요, 너희는 내게 대하여 나그네요 거류민임이라"*
-({% libref(book="the-book-which-tells-the-truth", chapter=6, verse=13) %}TBWTT 6:11–13{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={13}> %}TBWTT 6:11–13{% </libref> %}).
 휴머니타리아니즘은 자신을 회복으로 — 행성 규모로 재발행된 희년으로 —
 제시합니다. 그것이 내세우는 전제 조건은 여섯째 장의 나머지 부분입니다.
 "이 개혁들의 유용성을 이해할" 권좌의 천재들, 그리고 새 세계 통화와 공통의
 제2언어를 갖춘 단일 세계 정부입니다
-({% libref(book="the-book-which-tells-the-truth", chapter=6, verse=16) %}TBWTT 6:14–16{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={16}> %}TBWTT 6:14–16{% </libref> %}).
 
 1975년의 메시지는 둘째 축을 더합니다. 첫 책이 보유를 개혁했다면, 둘째 책은
 노동 자체를 공격합니다.
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=37) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={37}> %}
 과학과 기술은, 세계의 굶주림의 걱정에서 인간을 완전히 해방할 수 있을 뿐
 아니라, 기계가 자동화 덕분에 일상의 노역을 온통 혼자 떠맡을 수 있으므로,
 일할 의무 없이 사는 것도 인간에게 가능하게 할 수 있습니다. … 오백 명의 일을
 하는 이 환상적인 기계들은, 단 한 사람, 즉 고용주를 살찌우는 데 쓰이는 대신,
 이 오백 명을 살게 해야 합니다.
-{% end %}
+{% </library> %}
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=38) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={38}> %}
 어떤 인간도 다른 사람의 봉사에 있어서도 안 되고 임금과 맞바꿔 다른 사람을
 위해 일해서도 안 됩니다. 기계는 노역을 충분히 하고 모든 일을 떠맡을 수 있어,
 인간이, 그것을 위해 만들어진 유일한 것, 즉 생각하고, 창조하고, 개화하는 것에
@@ -201,51 +201,51 @@ footnotes = [
 무엇으로도 동기 부여되지 않을 때, 아무 신성한 것이 없으며, 자기를 파는 것,
 이렇게 단순한 기계가 할 수 있는 일을 하여 먹을 수 있도록 자기 삶을 파는 것은
 심지어 끔찍하게 비천하게 합니다.
-{% end %}
+{% </library> %}
 
 「열쇠」는 그 순서를 명시합니다. 모든 사람은 일하든 일하지 않든 떳떳하게 살
 권리를 가집니다
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=98) %}ETTMTTP 3:98{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={98}> %}ETTMTTP 3:98{% </libref> %}).
 더 많이 기여하는 이는 더 많이 가질 수 있는데, 이는 "명백히 잠정적인 규칙이며,
 인간이 금전을 완전히 폐지한 후 자기 꽃피움에만 전념하기 위해 모든 하찮은 일을
 로봇에게 수행시킬 수 있게 되기를 기다리는 동안의 것"입니다
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=96) %}ETTMTTP 3:96{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={96}> %}ETTMTTP 3:96{% </libref> %}).
 그 사이에는 단일 세계 통화가 국가 통화를 대체합니다
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=162) %}ETTMTTP 3:162{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={162}> %}ETTMTTP 3:162{% </libref> %}).
 그리고 공학적 우선순위는 하나의 계명으로 진술됩니다. "그대들을 하찮은 일에서
 해방하고 꽃피움을 가능하게 할 생물 로봇을 창조하기 위해 모든 것을 다하십시오"
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=100) %}ETTMTTP 3:100{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={100}> %}ETTMTTP 3:100{% </libref> %}).
 라엘은 훗날 이 프로그램을 운동 자체의 계획에 써 넣었습니다. 셋째 책에서
 독자들의 질문에 답하며, 그는 운동의 목표 가운데 하나로 "생물학적 로봇의
 창조가 노동의 철폐, 그리고 그 결과로 돈의 철폐를 가능하게 할" 연구 센터를
 꼽았습니다
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=1, verse=24) %}LWTE 1:24{% end %})
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={24}> %}LWTE 1:24{% </libref> %})
 — 이는 그 자신의 견해이며, 구술된 텍스트가 아닙니다.
 
 그리고 정경은 하나의 본보기를 주장합니다. 창조자들 자신의 세계에서의 삶에
 대해 질문받자, 야훼는 그 프로그램을 이미 완수한 문명을 묘사합니다.
 
-{% library(book="the-book-which-tells-the-truth", chapter=7, verse=45) %}
+{% <library book="the-book-which-tells-the-truth" chapter={7} verse={45}> %}
 모든 사람은 「일」하지만, 그것은 그들이 하고 싶기 때문입니다. 우리 곳에는 돈이
 없기 때문입니다. 그리하여, 「일」하는 자들은, 천직으로 행해지므로, 늘 매우 잘
 된 일을 합니다. 영원자들만이 매우 정확한 사명을 가집니다. 예를 들어, 에너지,
 식량, 조직 등 생명적 문제를 다루는 전자 두뇌와 컴퓨터의 감시 같은.
-{% end %}
+{% </library> %}
 
 고향 세계에서 도시는 각기 한 명의 건축가가 설계한 킬로미터 규모의 단일
 구조물로, "일종의 정육면체"이며 이는 "시골을 「먹어」 치우지 않기 위함"입니다.
-그리고 {% wiki(slug="council-of-the-eternals") %}칠백 명의 영원자 평의회{% end %}가
+그리고 {% <wiki slug="council-of-the-eternals"> %}칠백 명의 영원자 평의회{% </wiki> %}가
 아무 일도 할 의무가 없는 칠십억 명을 위해 자동화된 기반을 감독합니다
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=47) %}TBWTT 7:39–47{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={47}> %}TBWTT 7:39–47{% </libref> %}).
 둘째 메시지에 묘사된 영원자들의 행성에서는, 약 구만 체의 생물학적 로봇이
 구천 명을 조금 넘는 거주자를 섬깁니다
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=54) %}ETTMTTP 2:53–54{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={54}> %}ETTMTTP 2:53–54{% </libref> %}).
 틀 안에서, 바로 이것이 이 교리의 *목적*입니다. 지상의 프로그램은 작동하는
 원본의 사본입니다. 셋째 책에 서술된 만남도 질문을 같은 용어로 제기합니다.
-거기서 야훼는 평의회의 회의론자인 {% wiki(slug="satan") %}사탄{% end %}이
+거기서 야훼는 평의회의 회의론자인 {% <wiki slug="satan"> %}사탄{% </wiki> %}이
 "인간이 하나로 뭉치고 돈과 모든 무기가 파괴될 때까지는, 인간에게서 무언가
 좋은 것을 기대할 수 있다고 확신하지 않을 것"이라고 말합니다
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=76) %}LWTE 2:76{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={76}> %}LWTE 2:76{% </libref> %}).
 그 장이 구술된 메시지로 간주되는지는 이 프로젝트에서 아직 정해지지
 않았습니다. 만일 그렇다면, 돈의 폐지는 군비 철폐와 나란히, 인류가 내놓아야
 할 두 가지 증명 가운데 하나로 자리합니다.
@@ -264,13 +264,13 @@ footnotes = [
 레위기 25장은 해들을 안식년 단위로 — 일곱 번의 일곱 해로 — 세도록 명하고,
 해방의 해에 땅은 돌아옵니다. 토지 매매는 사실상 남은 수확의 횟수로 값을
 매긴 임대이니, "이는 땅이 내 것임이요, 너희는 내게 대하여 나그네요
-거류민임이라." 그 지시가 실제로 시행된 적이 있는지는 논쟁거리입니다{{ footnote(id="4") }}.
+거류민임이라." 그 지시가 실제로 시행된 적이 있는지는 논쟁거리입니다{{ <footnote id="4" /> }}.
 논쟁되지 않는 것은 그것이 *무엇인가*입니다 — 축적된 보유 재산의 주기적
 재설정으로, 땅 자체는 상품이 아니라 신탁이라는 전제 위에 세워진 것입니다.
 
 근대의 재발견은 18세기 프랑스의 중농주의자들에게서 시작되었습니다. 그들은
 모든 순부(純富)가 땅으로 거슬러 올라간다고 주장하며, 지대에 대한 단일세인
-*impôt unique*를 제안했습니다{{ footnote(id="3") }}. 그 논증을 스스로
+*impôt unique*를 제안했습니다{{ <footnote id="3" /> }}. 그 논증을 스스로
 찾아냈음에도 그들의 상속자가 된 이는 헨리 조지였습니다. 캘리포니아의 땅값이
 임금보다 앞서 폭등하는 것을 지켜본 샌프란시스코의 인쇄공이자 기자였던 그는
 『진보와 빈곤』(1879)에서 왜 부와 함께 결핍이 늘어나는지를 물었습니다. 그의
@@ -289,7 +289,7 @@ footnotes = [
 다 노동의 열매를 노동자에게 남겨 두고, 둘 다 노력 없이 얻은 기반을 공동체로
 돌려줍니다. 조지는 선을 땅에 긋습니다. 휴머니타리아니즘은 그 선을 모든 것
 둘레에 긋습니다 — "주식, 금, 기업, 현금, 건물, 가치를 가질 수 있는 모든 것"
-({% libref(book="the-book-which-tells-the-truth", chapter=6, verse=10) %}TBWTT 6:10{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={10}> %}TBWTT 6:10{% </libref> %})
 — 그리고 그것을 세금이 아니라 시계로, 곧 마흔아홉 해의 반환으로 집행합니다.
 조지가 흐름을 사회화한다면, 정경은 저량(貯量)에 일몰 기한을 정합니다.
 
@@ -324,7 +324,7 @@ sociales Zukunftsbild*(『프라이란트: 사회적 미래상』, 1890)은 "사
 정착민은 대천사의 불타는 칼이 폭포의 물안개 속에 흩어졌다고 선언하고 그곳을
 **에덴**이라 명명합니다. 둘째는 이 책이 움직이게 만든 것입니다. 프라이란트
 협회들은 몇 달 만에 유럽 전역에 생겨났습니다. 그들이 꾸린 단 하나의 원정대는
-1894년 아프리카 해안에서 되돌려 보내졌고 운동은 해산했습니다{{ footnote(id="5") }}.
+1894년 아프리카 해안에서 되돌려 보내졌고 운동은 해산했습니다{{ <footnote id="5" /> }}.
 그러나 이 책을 꼼꼼히 읽은 이들 가운데 또 한 사람의 빈 출신 기자가
 있었습니다. 테오도어 헤르츨은 *Der Judenstaat*(『유대 국가』, 1896)를 자기
 계획을 헤르츠카의 계획에 견주는 데서 시작합니다 — 『프라이란트』는 그가
@@ -334,10 +334,10 @@ sociales Zukunftsbild*(『프라이란트: 사회적 미래상』, 1890)은 "사
 공동의 땅, 공동의 생산, 임금 없음으로 이루어진 실제의 공동체입니다. 키부츠는
 근대의 기록에서 가장 오래 지속된 자발적 공동 소유의 실험 — 마르틴 부버가 말한
 "실패하지 않은 실험" — 이 되었다가, 1980년대의 부채 위기로 운동의 대부분이
-사유화로 밀려났습니다{{ footnote(id="6") }}. 한 세기의 운영, 그리고 그 끝에서
+사유화로 밀려났습니다{{ <footnote id="6" /> }}. 한 세기의 운영, 그리고 그 끝에서
 시장을 다시 받아들인 것. 키부츠의 기록은 희년 축이 하는 약속과, 정경의 공로
 임대가 해결하도록 설계된 유인 문제를 축소판으로 함께 담고 있습니다
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=95) %}ETTMTTP 3:95{% end %}:
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={95}> %}ETTMTTP 3:95{% </libref> %}:
 "출발점에서, 탄생에서 인간들 사이에 평등이 있어야 하지만 그 후에는 그렇지
 않습니다").
 
@@ -400,7 +400,7 @@ sociales Zukunftsbild*(『프라이란트: 사회적 미래상』, 1890)은 "사
 둘 다 과도기의 수단으로 단일 세계 통화를 처방합니다 — 정경은 바로 이렇게
 말합니다. "금전을 폐지할 수 있게 되기를 기다리는 동안, 국가 통화를 대체하는
 새로운 세계 통화를 만드십시오. 그것이 통화 위기의 해결책입니다"
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=162) %}ETTMTTP 3:162{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={162}> %}ETTMTTP 3:162{% </libref> %}).
 둘 다 돈을 제 기능에서 벗어나 버린, 다시 길들여야 할 도구로 다룹니다. 그러나
 게젤은 돈이 완성되기를 — 시장이 금이 허락했던 것보다 더 빠르고 깨끗하게
 돌아가기를 — 원했던 반면, 정경은 완성된 돈조차 비계(飛階)로, 로봇이 도착하면
@@ -447,7 +447,7 @@ sociales Zukunftsbild*(『프라이란트: 사회적 미래상』, 1890)은 "사
 몫을 영구적인 현금 흐름으로 바꿉니다 — 만들어진 것이 아니라 "주어진" 모든 것,
 고용 지대까지 포함한 것에 대한 지대로 충당되는 기본소득입니다 — 그리하여 정경의
 잠정 규칙
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=98) %}ETTMTTP 3:98{% end %})이
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={98}> %}ETTMTTP 3:98{% </libref> %})이
 가리키는 과도기적 수단을 제공합니다. 권리로서의 떳떳한 생활, 그리고 그 위에
 얹히는 기여에 대한 보상입니다. 주된 차이는 범위와 시계입니다. 철학자들은
 *만들어지지 않은 것*을 공유하고, 정경은 모든 것을 공유하되 공로가 그 어느
@@ -484,10 +484,10 @@ Culture*(『비너스 프로젝트: 한 문화의 재설계』, 1995)는 삽화�
 한 변이 일 킬로미터인 단일 구조물로, 각각 "같은 건축가에 의해 구상"되며, "시골을
 「먹어」 치우지 않기 위해" 정육면체이고, 그 생명 체계 — 에너지, 식량, 조직 —
 는 영원자들의 눈 아래 컴퓨터가 감독합니다
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=47) %}TBWTT 7:45–47{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={47}> %}TBWTT 7:45–47{% </libref> %}).
 지상의 프로그램은 같은 이유를 들어 들판 한가운데에 오만 명을 위한 공동 주택을
 처방하니, 정원 딸린 단독 주택의 행성에는 더는 들판이 남지 않는다는 것입니다
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=101) %}ETTMTTP 3:101{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={101}> %}ETTMTTP 3:101{% </libref> %}).
 화폐가 없고, 사이버네이션으로 운영되며, 자연을 아끼는 두 개의 도시 유기체가,
 그럴듯한 전달 경로가 전혀 없는 저자들에 의해 이십 년 사이를 두고 명세되었습니다.
 프레스코는 무표정하게 이 프로젝트의 주제의 천장을 스치기까지 합니다. "세계의
@@ -519,7 +519,7 @@ Culture*(『비너스 프로젝트: 한 문화의 재설계』, 1995)는 삽화�
 
 이 운동은 그 순교자를 낳았고, 그의 선언문은 이 계열의 일차 자료에 속합니다.
 "정보는 힘이다." 에런 스워츠는 『게릴라 오픈 액세스 선언』(2008)에 이렇게
-썼습니다. "그러나 모든 힘이 그렇듯, 그것을 자기만 가지려는 자들이 있다."{{ footnote(id="7") }}
+썼습니다. "그러나 모든 힘이 그렇듯, 그것을 자기만 가지려는 자들이 있다."{{ <footnote id="7" /> }}
 그의 논증 — 대부분 공적 자금으로 만들어진 과학의 기록은 모두의 것이며, 그것을
 유료 장벽 뒤에 가두는 것은 인류의 유산에 매기는 사적 세금이라는 것 — 은 페인의
 지대 논증을 지식 경제로 옮겨 놓은 것입니다. 만들어지지 않은 공유지가
@@ -527,9 +527,9 @@ Culture*(『비너스 프로젝트: 한 문화의 재설계』, 1995)는 삽화�
 향합니다. 물질적 구속으로부터의 해방은 몇 년이면 족하다고 정경은 주장하는데,
 그 조건은 "모든 기술적·과학적 능력이 … 더는 개별 이익을 위해서가 아니라 공동체
 전체를 위해 … 힘껏 일하기 시작하면"입니다
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=99) %}ETTMTTP 3:99{% end %})
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={99}> %}ETTMTTP 3:99{% </libref> %})
 — 1975년에 황금시대로 가는 지름길로 제안된 동료 생산입니다. 이 말뭉치가
-{% wiki(slug="cyberparadism") %}사이버파라디즘{% end %}으로 추적하는 동시대의
+{% <wiki slug="cyberparadism"> %}사이버파라디즘{% </wiki> %}으로 추적하는 동시대의
 미학 운동은 다가오는 풍요의 여섯 징표 가운데 하나로, 핵융합 에너지와 완전
 자동화와 나란히 오픈소스 협업을 꼽습니다. 이 계열의 증거로 보면 그 배열은
 옳습니다. 오픈소스는 이미 산업 규모에 이른 유일한 징표이기 때문입니다.
@@ -544,27 +544,27 @@ Culture*(『비너스 프로젝트: 한 문화의 재설계』, 1995)는 삽화�
 "우리는 가능한 한 많은 가격이 사실상 영이 될 때까지, 기술의 적용을 통해 경제
 전반에서 가격을 떨어뜨리도록 밀어붙여야 한다고 믿는다." "우리는 지능과 에너지를
 모두 '계량할 필요도 없을 만큼 값싸게' 만든다면, 궁극적 결과로 모든 물리적 재화가
-연필만큼 값싸질 것이라고 믿는다."{{ footnote(id="8") }} 그 엔진에는 철학자 닉
+연필만큼 값싸질 것이라고 믿는다."{{ <footnote id="8" /> }} 그 엔진에는 철학자 닉
 랜드에게서 출처를 밝히고 빌려 온 이름이 있습니다. "기술-자본 기계, 영구적인 물질적
 창조와 성장과 풍요의 엔진." 적은 관념들입니다 — 선언 자체의 목록은 "실존적
 위험", "지속 가능성", "ESG", "사전 예방 원칙", "탈성장", "성장의 한계"를 거쳐
-가며 — 그리고 문서는 인용 대신 수호성인들의 명단으로 끝을 맺습니다{{ footnote(id="9") }}.
+가며 — 그리고 문서는 인용 대신 수호성인들의 명단으로 끝을 맺습니다{{ <footnote id="9" /> }}.
 
 정경과의 수렴은 구체적입니다. 둘 다 물질적 문제는 풀 수 있으며 그 용매는
 과학이라고 봅니다. 둘 다 에너지의 풍요를 경첩으로 다룹니다(핵융합은 선언의 "두
 번째 은탄환"이자 사이버파라디즘의 여섯 징표 가운데 첫째입니다). 둘 다 한계에 대한
 권고를 쇠퇴에 대한 권고로 여깁니다 — 정경 자체의 명령은 "과학이 낙원으로
 변모시킬 수 있는 이 지상에서의 삶을 누리십시오"입니다
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=39) %}ETTMTTP 2:39{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={39}> %}ETTMTTP 2:39{% </libref> %}).
 그러다 두 길은 쨍 하는 소리와 함께 엇갈려 갈라집니다. 앤드리슨: "우리는
 보편적 기본소득이 사람들을 국가가 사육하는 동물원의 동물로 만들 것이라고
 믿는다. 인간은 사육되도록 만들어지지 않았다. 인간은 쓸모 있도록, 생산적이도록,
 자부심을 갖도록 만들어졌다." 정경: "각 존재는 비록 일하지 않더라도 살 수 있는
 것을 가질 권리를 가집니다"
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=98) %}ETTMTTP 3:98{% end %})
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={98}> %}ETTMTTP 3:98{% </libref> %})
 — 그리고 생계의 채찍 아래 행해지는 노동은 "끔찍하게 비천하게" 하는 것, "단순한
 기계가 할 수 있는 일"을 하기 위해 자기 삶을 파는 것입니다
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=38) %}ETTMTTP 2:38{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={38}> %}ETTMTTP 2:38{% </libref> %}).
 선언은 기술 변화가 인간 노동의 필요를 "증가시킨다"고 고집하며, 시장으로 영원히
 돌아가는 기계를 신성시합니다. 정경은 같은 기계를 번데기로 읽습니다. 시장과 돈은
 유충 단계의 도구이며, 성체의 형태 — "생각하고, 창조하고, 개화하는 것" — 에는
@@ -607,7 +607,7 @@ Culture*(『비너스 프로젝트: 한 문화의 재설계』, 1995)는 삽화�
 반면, 정경은 묘사를 주장합니다 — 프로그램을 끝까지 운용한 문명이 그 지상의 사본을
 자신의 "정치적·인도적 짐"으로 내놓으며, 이는 과학적 짐에 따를 위험 없이 넘겨줄 수
 있다고 말한다는 것입니다
-({% libref(book="the-book-which-tells-the-truth", chapter=5, verse=65) %}TBWTT 5:65{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={65}> %}TBWTT 5:65{% </libref> %}).
 이 마지막 주장이야말로 이 프로젝트의 표지가 존재하는 이유입니다. 그것은
 `framework` — 원천에 명시되어 있고, 어떤 기록 보관소로도 검증할 수 없으며, 이
 비교를 단지 깔끔한 것이 아니라 흥미로운 것으로 만드는 이유 — 입니다.
@@ -629,7 +629,7 @@ Culture*(『비너스 프로젝트: 한 문화의 재설계』, 1995)는 삽화�
 의해 중단되었거나, 시장을 다시 받아들였습니다. 정경은 이것이 문명 이하 규모의
 실행에서 예측되는 특징이라고 답할 것입니다 — 그 교리 자체가 세계 정부와
 천재정치적 행정을 전제 조건으로 명시하기 때문입니다
-({% libref(book="the-book-which-tells-the-truth", chapter=6, verse=14) %}TBWTT 6:14{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={14}> %}TBWTT 6:14{% </libref> %})
 — 그러나 비평가는 이를 유토피아주의자의 가장 오래된 면책 조항으로 들을 권리가
 있습니다. 설계는 작동한다, 역사가 단 한 번도 제공한 적 없는 전제 조건이 주어진다면.
 
@@ -638,7 +638,7 @@ Culture*(『비너스 프로젝트: 한 문화의 재설계』, 1995)는 삽화�
 나른다는 것 — 은 의도에 따라 경제를 운영하려던 20세기의 모든 시도를 베어
 넘어뜨렸으며, 프레스코의 통계 역학에도, "에너지, 식량, 조직"을 감독하는 정경의
 컴퓨터에도 고스란히 적용됩니다
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=45) %}TBWTT 7:45{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={45}> %}TBWTT 7:45{% </libref> %}).
 지금 통용되는 재반론 — 충분한 규모의 기계 지능이 *바로* 그 빠진 계산기라는 것 —
 은 정확히 2020년대의 살아 있는 내기이며, 아직 결판나지 않은 내기입니다. 좌석
 배치표에는 아이러니가 있습니다. 하이에크는 앤드리슨의 수호성인 가운데 하나이니,
@@ -652,17 +652,17 @@ Culture*(『비너스 프로젝트: 한 문화의 재설계』, 1995)는 삽화�
 강력합니다. 말뭉치는 이 계명을 작동 지침이 아니라 방향 제시로 다루며, 라엘 자신도
 셋째 책에서 독자들에게 답하며 프로그램의 실현을 라엘리안이 아닌 정치 운동들에
 거리를 두고 맡겼습니다
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=1, verse=87) %}LWTE 1:83–87{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={87}> %}LWTE 1:83–87{% </libref> %}).
 이는 그 자신의 입장이며 구술된 텍스트가 아닙니다. 그 어느 것도 반론을 해소하지
 않습니다. 반론은 여기에 그 자신의 목소리로 기록됩니다.
 
 **정경은 자신의 풍요에 단서를 답니다.** 이 계열의 정경 지층에서 가장 기이한 문장은
 하나의 한계입니다. 인류가 창조자들의 역할을 물려받을 것인지를 논하며, 야훼는
 말합니다. "우리는 사람이 풍요 속에서 언젠가 안정될 수 있다고 확신하지 않습니다"
-({% libref(book="the-book-which-tells-the-truth", chapter=5, verse=59) %}TBWTT 5:59{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={59}> %}TBWTT 5:59{% </libref> %})
 — 그리고 셋째 책에 인류를 향한 야훼의 말로 실린 나중의 메시지는, 인류가 자신의
 시험을 견뎌 낼 확률을 백분의 일로 잡습니다
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=96) %}LWTE 2:96{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={96}> %}LWTE 2:96{% </libref> %}).
 이 교리는 풍요가 도래한다는 약속이 아닙니다. 그것은 공격성을 먼저 다스린다면
 무엇을 지어야 하는지에 대한 명세입니다. 이 계열에 대한 낙천적 읽기 — 운명으로서의
 풍요 — 는 앤드리슨의 것이며, 계열 안의 다른 누구의 것도 아닙니다.
@@ -670,7 +670,7 @@ Culture*(『비너스 프로젝트: 한 문화의 재설계』, 1995)는 삽화�
 **그리고 이 계열의 구성원들은 그들 시대의 사람들이었습니다.** 조지의 운동은
 단일세 식민지와 지방 자치 운동으로 쪼개졌습니다. 헤르츠카의 아프리카는 탐험 문헌의
 텅 빈 아프리카로, 측량사의 상상 속에서만 주인이 없습니다. 게젤의 대표작은 그의
-현대 연구자들이 잘라 내는 시대의 수사를 담고 있습니다{{ footnote(id="10") }}. 이
+현대 연구자들이 잘라 내는 시대의 수사를 담고 있습니다{{ <footnote id="10" /> }}. 이
 계보는 되풀이되는 사유 구조의 증거로 제시되는 것이지, 성인들의 통공(通功)으로
 제시되는 것이 아닙니다.
 
@@ -684,10 +684,10 @@ Culture*(『비너스 프로젝트: 한 문화의 재설계』, 1995)는 삽화�
 노동에 앞서는 곳, 누가 벌기도 전에 열매가 나무에 달려 있는 곳입니다. 주류의
 읽기는 이 이름을 낙원을 가리키는 뻔한 문화적 약칭으로 받아들이며, 실제로 그렇습니다.
 말뭉치의 읽기는 한 층 더 깊이 내려갑니다. 정경에서
-{% wiki(slug="eden") %}에덴은 실재한
-시설이었습니다{% end %} — 창조자들의 실험실 정원, 인류가 시작된 공학적으로 설계된
+{% <wiki slug="eden"> %}에덴은 실재한
+시설이었습니다{% </wiki> %} — 창조자들의 실험실 정원, 인류가 시작된 공학적으로 설계된
 풍요이며 — 창조자들 자신의 세계는 지금도 그 경제학으로 돌아갑니다
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=52) %}ETTMTTP 2:51–52{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={52}> %}ETTMTTP 2:51–52{% </libref> %}).
 틀 안에서, 개혁가들이 되풀이하는 정원은 하나의 기억이 계획의 형태로 스스로를
 풀어내는 것입니다. 이 글이 읽어 온 계열은 희소성의 안쪽에서, 자신이 창조되었던
 작동 조건을 역설계하는 한 종(種)입니다. 이것은 `inferred` 패턴 위에 놓인
@@ -695,8 +695,8 @@ Culture*(『비너스 프로젝트: 한 문화의 재설계』, 1995)는 삽화�
 문자 그대로, 세 번 있습니다.
 
 틀이 마지막으로 더하는 것은 판돈입니다. 정경의
-{% wiki(slug="golden-age") %}황금시대{% end %}는 한 갈래 길의 한쪽이며, 다른 쪽 —
-이 프로젝트의 {% wiki(slug="apocalypse") %}묵시록{% end %} 항목이 기록하는
+{% <wiki slug="golden-age"> %}황금시대{% </wiki> %}는 한 갈래 길의 한쪽이며, 다른 쪽 —
+이 프로젝트의 {% <wiki slug="apocalypse"> %}묵시록{% </wiki> %} 항목이 기록하는
 자기 파괴 — 은 아무것도 하지 않으면 이르게 되는 곳입니다. 기계 축은 질주하고
 있습니다. 1975년의 텍스트가 약속한 자동화는, 대형 모델과 휴머노이드 로봇공학의
 십 년에 이르러, 하나의 자본 지출 항목이 되었습니다. 희년 축은 그렇지 않습니다.
@@ -709,23 +709,23 @@ Culture*(『비너스 프로젝트: 한 문화의 재설계』, 1995)는 삽화�
 어리석음 말고는 아무것도.* 정경은 1975년에, 막 기계를 지었으나 그것이 무엇을 위한
 것인지 아직 정하지 못한 한 종을 향한 문장으로, 더 짧게 말했습니다.
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=99) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={99}> %}
 그대들은 몇 년 만에 완전히 다른 세계를 만들 수 있습니다. 그대들은 황금시대에
 도달했습니다.
-{% end %}
+{% </library> %}
 
 ## 더 읽을거리
 
-- {% wiki(slug="humanitarianism") %}휴머니타리아니즘{% end %},
-  {% wiki(slug="paradism") %}파라디즘{% end %},
-  {% wiki(slug="geniocracy") %}천재정치{% end %} 항목: 이 글이 비교적으로 읽는
+- {% <wiki slug="humanitarianism"> %}휴머니타리아니즘{% </wiki> %},
+  {% <wiki slug="paradism"> %}파라디즘{% </wiki> %},
+  {% <wiki slug="geniocracy"> %}천재정치{% </wiki> %} 항목: 이 글이 비교적으로 읽는
   교리의 내용을 다룹니다. 그리고 그것들이 속한 일곱 부분의 프로그램에 대해서는
-  {% wiki(slug="new-commandments") %}새 계명{% end %} 항목을 보십시오.
-- {% wiki(slug="cyberparadism") %}사이버파라디즘{% end %} 항목: 풍요의 프로그램이
+  {% <wiki slug="new-commandments"> %}새 계명{% </wiki> %} 항목을 보십시오.
+- {% <wiki slug="cyberparadism"> %}사이버파라디즘{% </wiki> %} 항목: 풍요의 프로그램이
   시각 문화로 유통되는 동시대의 미학 운동 — 여덟 법칙과 여섯 징표 — 을 다룹니다.
-- {% wiki(slug="golden-age") %}황금시대{% end %},
-  {% wiki(slug="great-return") %}대귀환{% end %},
-  {% wiki(slug="embassy") %}대사관{% end %} 항목: 이 프로그램이 그 밝은 쪽 갈래인
+- {% <wiki slug="golden-age"> %}황금시대{% </wiki> %},
+  {% <wiki slug="great-return"> %}대귀환{% </wiki> %},
+  {% <wiki slug="embassy"> %}대사관{% </wiki> %} 항목: 이 프로그램이 그 밝은 쪽 갈래인
   갈림길을 다룹니다.
 - [*진실을 말하는
   책*](/library/the-book-which-tells-the-truth/) 제6장과 제7장, 그리고 [*외계인들이

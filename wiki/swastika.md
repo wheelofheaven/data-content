@@ -26,17 +26,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Religious symbol; one of the oldest known, with cross-cultural distribution across most major religious traditions"
-basic_form = "Cross with four arms bent at right angles, typically rotated 90 degrees between successive arms; principal orientations are right-facing (clockwise, *svastika* proper) and left-facing (counter-clockwise, *sauvastika*)"
-sanskrit_etymology = "*Svastika* (सुस्तिक) from *sv-* (good, well) and *asti* (to be) plus the *-ka* suffix; principal meaning 'well-being,' 'good fortune,' 'auspiciousness'"
-oldest_known_usage = "Approximately 10,000 BCE; Mezin culture (Ukraine), carved-mammoth-ivory bracelet"
-principal_traditional_meanings = "Auspiciousness, good fortune, well-being (Hindu); cyclic cosmic time (Buddhist, Jain); eternity, infinity in time, and the choice between progress and regression (Raëlian framework)"
-principal_cross_cultural_traditions = "Hindu (svastika), Buddhist (Buddhapada, manji 卍), Jain (ashtamangala), Paleolithic and Neolithic European (Mezin, Cucuteni-Trypillian, Vinča), Bronze Age and Iron Age European (Greek geometric pottery, Etruscan, Roman, Celtic-Germanic-Slavic-Baltic), Mesopotamian, ancient Mediterranean, Native American (Navajo, Hopi), various indigenous traditions"
-position_in_raelian_framework = "Central element of the original Raëlian Symbol of Infinity (1973–present, still used in Asian Raëlian branches); modified to a galaxy-spiral in Western branches (1990); represents the temporal dimension of infinity through the cyclic-eternal principle"
-post_1945_situation = "Nazi appropriation (1920-1945) produced cultural-political complications in post-Holocaust Europe and North America; legal restrictions vary by jurisdiction (Germany's StGB §86 prohibits Nazi-specific usage; other European countries have similar laws); post-1945 reclamation efforts in Hindu-Buddhist diaspora communities work to distinguish the pre-Nazi religious usage from the Nazi appropriation"
-distinguished_from = "The Star of David (the emblem's other component, separate entry); the Raëlian Symbol of Infinity as composite emblem (separate entry); the Nazi *Hakenkreuz* (the tilted-clockwise form adopted as NSDAP symbol in 1920); the broader sun-cross category (which includes non-swastika cross-with-arms forms)"
-status_in_source_material = "Well documented; the Yahweh-delivered passages establish both the symbol's Raëlian-framework meaning and its identification with cross-cultural traditional usage"
-principal_text = "*The Book Which Tells the Truth* (1974), 'Watching Over the Chosen People' content (the principal Yahweh passage on the emblem); *Extra-Terrestrials Took Me to Their Planet* (1975), 'Buddhism' / 'Devils' section (the swastika as cycle); *Extra-Terrestrials Took Me to Their Planet* (1975), 'Neither God nor Soul' section (the Bardo Thodol cross-reference)"
+rows = [
+    ["type", "Religious symbol; one of the oldest known, with cross-cultural distribution across most major religious traditions"],
+    ["basic_form", "Cross with four arms bent at right angles, typically rotated 90 degrees between successive arms; principal orientations are right-facing (clockwise, *svastika* proper) and left-facing (counter-clockwise, *sauvastika*)"],
+    ["sanskrit_etymology", "*Svastika* (सुस्तिक) from *sv-* (good, well) and *asti* (to be) plus the *-ka* suffix; principal meaning 'well-being,' 'good fortune,' 'auspiciousness'"],
+    ["oldest_known_usage", "Approximately 10,000 BCE; Mezin culture (Ukraine), carved-mammoth-ivory bracelet"],
+    ["principal_traditional_meanings", "Auspiciousness, good fortune, well-being (Hindu); cyclic cosmic time (Buddhist, Jain); eternity, infinity in time, and the choice between progress and regression (Raëlian framework)"],
+    ["principal_cross_cultural_traditions", "Hindu (svastika), Buddhist (Buddhapada, manji 卍), Jain (ashtamangala), Paleolithic and Neolithic European (Mezin, Cucuteni-Trypillian, Vinča), Bronze Age and Iron Age European (Greek geometric pottery, Etruscan, Roman, Celtic-Germanic-Slavic-Baltic), Mesopotamian, ancient Mediterranean, Native American (Navajo, Hopi), various indigenous traditions"],
+    ["position_in_raelian_framework", "Central element of the original Raëlian Symbol of Infinity (1973–present, still used in Asian Raëlian branches); modified to a galaxy-spiral in Western branches (1990); represents the temporal dimension of infinity through the cyclic-eternal principle"],
+    ["post_1945_situation", "Nazi appropriation (1920-1945) produced cultural-political complications in post-Holocaust Europe and North America; legal restrictions vary by jurisdiction (Germany's StGB §86 prohibits Nazi-specific usage; other European countries have similar laws); post-1945 reclamation efforts in Hindu-Buddhist diaspora communities work to distinguish the pre-Nazi religious usage from the Nazi appropriation"],
+    ["distinguished_from", "The Star of David (the emblem's other component, separate entry); the Raëlian Symbol of Infinity as composite emblem (separate entry); the Nazi *Hakenkreuz* (the tilted-clockwise form adopted as NSDAP symbol in 1920); the broader sun-cross category (which includes non-swastika cross-with-arms forms)"],
+    ["status_in_source_material", "Well documented; the Yahweh-delivered passages establish both the symbol's Raëlian-framework meaning and its identification with cross-cultural traditional usage"],
+    ["principal_text", "*The Book Which Tells the Truth* (1974), 'Watching Over the Chosen People' content (the principal Yahweh passage on the emblem); *Extra-Terrestrials Took Me to Their Planet* (1975), 'Buddhism' / 'Devils' section (the swastika as cycle); *Extra-Terrestrials Took Me to Their Planet* (1975), 'Neither God nor Soul' section (the Bardo Thodol cross-reference)"],
+]
 +++
 
 The **swastika** is one of the oldest religious symbols, with archaeological evidence extending back at least 12,000 years to Paleolithic Europe. It is a **cross with four arms bent at right angles**, typically rotated 90 degrees between successive arms, in a right-facing (clockwise, *svastika* proper in Hindu tradition) or left-facing (counter-clockwise, *sauvastika*) orientation. Its cross-cultural reach spans most major traditions: it is a principal auspicious symbol in Hindu tradition (Sanskrit *svastika*, "well-being" or "good fortune"); appears in nearly all Buddhist temples, notably on the Buddhapada (Buddha's footprint) and in the Chinese 卍 (*manji*) form; is one of the eight auspicious symbols (*ashtamangala*) in Jain tradition; and had pre-Nazi use across European, Mesopotamian, Mediterranean, Native American, and other traditions. Its meaning varies by tradition but consistently carries auspicious, protective, and cosmic-cyclic content.
@@ -144,7 +146,7 @@ The passage acknowledges the Sanskrit "well-being" etymology, names the swastika
 
 ### Related framework material
 
-The swastika threads through several entries: the composite [Raëlian Symbol of Infinity](../raelian-symbol-of-infinity/); the {% wiki(slug="mass-effect") %}Mass Effect{% end %} time-scaling it partly represents; the [Cosmic Chain](../cosmic-chain/) recursive-creation cycle it figures; and the [Infinity](../infinity/) framework whose temporal dimension it encodes.
+The swastika threads through several entries: the composite [Raëlian Symbol of Infinity](../raelian-symbol-of-infinity/); the {% <wiki slug="mass-effect"> %}Mass Effect{% </wiki> %} time-scaling it partly represents; the [Cosmic Chain](../cosmic-chain/) recursive-creation cycle it figures; and the [Infinity](../infinity/) framework whose temporal dimension it encodes.
 
 ## The concept's content
 
@@ -160,7 +162,7 @@ The swastika threads through several entries: the composite [Raëlian Symbol of 
 
 ### Semantic content and operational status
 
-{% claim(type="framework", id="woh-claim-0043") %}Within the framework the swastika carries the cyclic-eternal principle (*"everything is cyclic, the top becoming the bottom, and the bottom in turn becoming the top"*), representing infinity's temporal dimension against the Star of David's spatial one{% end %}; the "cycle" as the recurring choice between civilizational progress and regression; and, via the Sanskrit etymology the corpus explicitly accepts, "well-being." As the element Yahweh delivered at the December 13, 1973 contact, it is alliance-attributed rather than a movement creation. The original form remains in operational use in Asian Raëlian branches (Japan, South Korea, Taiwan, and others); the 1990 galaxy-spiral replaces it in the West while preserving the same cyclic-temporal meaning.
+{% <claim type="framework" id="woh-claim-0043"> %}Within the framework the swastika carries the cyclic-eternal principle (*"everything is cyclic, the top becoming the bottom, and the bottom in turn becoming the top"*), representing infinity's temporal dimension against the Star of David's spatial one{% </claim> %}; the "cycle" as the recurring choice between civilizational progress and regression; and, via the Sanskrit etymology the corpus explicitly accepts, "well-being." As the element Yahweh delivered at the December 13, 1973 contact, it is alliance-attributed rather than a movement creation. The original form remains in operational use in Asian Raëlian branches (Japan, South Korea, Taiwan, and others); the 1990 galaxy-spiral replaces it in the West while preserving the same cyclic-temporal meaning.
 
 ## Application across the corpus
 

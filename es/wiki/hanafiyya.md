@@ -29,14 +29,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Término coránico e islámico temprano para el monoteísmo primordial de Abraham; supuesto autonombre original del islam temprano"
-arabic = "<span class=\"arabic\">ٱلْحَنِيفِيَّة</span> *al-Ḥanīfiyyah*; singular <span class=\"arabic\">حَنِيف</span> *ḥanīf*; plural <span class=\"arabic\">حُنَفَاء</span> *ḥunafāʾ*"
-root = "<span class=\"arabic\">ح-ن-ف</span> (*ḥ-n-f*), «inclinar, apartarse (del error hacia lo recto)»"
-quranic_basis = "Abraham como ḥanīf y muslim, ni judío ni cristiano (Corán 3:67); mandato de seguir millat Ibrāhīm ḥanīfan (Corán 16:123, 2:135, 6:161, 3:95, 4:125)"
-pre_islamic_seekers = "Waraqa ibn Nawfal, ʿUbayd Allāh ibn Jaḥsh, ʿUthmān ibn al-Ḥuwayrith, Zayd ibn ʿAmr — los cuatro ḥunafāʾ qurašíes de la Sīra de Ibn Isḥāq que buscaron la religión de Abraham antes de Mahoma"
-revisionist_claim = "Gibson: «Hanafiyya» fue el nombre original del movimiento antes de «islam» (sumisión); paralelo al «Camino» que precedió al «cristianismo»"
-framework_reading = "La instancia más clara del patrón de restauración abrahámica del corpus; un monoteísmo conscientemente restauracionista transmitido a través de la línea de Agar-Ismael"
-distinguished_from = "La posterior escuela jurídica suní llamada así por Abū Ḥanīfa (el madhhab ḥanafí — sin relación pese a la raíz compartida); el «islam» como nombre consolidado posterior; el «monoteísmo» genérico"
+rows = [
+    ["type", "Término coránico e islámico temprano para el monoteísmo primordial de Abraham; supuesto autonombre original del islam temprano"],
+    ["arabic", "<span class=\"arabic\">ٱلْحَنِيفِيَّة</span> *al-Ḥanīfiyyah*; singular <span class=\"arabic\">حَنِيف</span> *ḥanīf*; plural <span class=\"arabic\">حُنَفَاء</span> *ḥunafāʾ*"],
+    ["root", "<span class=\"arabic\">ح-ن-ف</span> (*ḥ-n-f*), «inclinar, apartarse (del error hacia lo recto)»"],
+    ["quranic_basis", "Abraham como ḥanīf y muslim, ni judío ni cristiano (Corán 3:67); mandato de seguir millat Ibrāhīm ḥanīfan (Corán 16:123, 2:135, 6:161, 3:95, 4:125)"],
+    ["pre_islamic_seekers", "Waraqa ibn Nawfal, ʿUbayd Allāh ibn Jaḥsh, ʿUthmān ibn al-Ḥuwayrith, Zayd ibn ʿAmr — los cuatro ḥunafāʾ qurašíes de la Sīra de Ibn Isḥāq que buscaron la religión de Abraham antes de Mahoma"],
+    ["revisionist_claim", "Gibson: «Hanafiyya» fue el nombre original del movimiento antes de «islam» (sumisión); paralelo al «Camino» que precedió al «cristianismo»"],
+    ["framework_reading", "La instancia más clara del patrón de restauración abrahámica del corpus; un monoteísmo conscientemente restauracionista transmitido a través de la línea de Agar-Ismael"],
+    ["distinguished_from", "La posterior escuela jurídica suní llamada así por Abū Ḥanīfa (el madhhab ḥanafí — sin relación pese a la raíz compartida); el «islam» como nombre consolidado posterior; el «monoteísmo» genérico"],
+]
 +++
 
 **Hanafiyya** (árabe <span class="arabic">ٱلْحَنِيفِيَّة</span> *al-Ḥanīfiyyah*, de <span class="arabic">حَنِيف</span> *ḥanīf*) es el término coránico e islámico temprano para el monoteísmo puro y primordial de **Abraham** — la *millat Ibrāhīm*, «la religión de Abraham», entendida como el culto recto que precedió tanto al judaísmo como al cristianismo y al que la misión de Mahoma se presenta como un retorno. El término nombra una *restauración*: no una nueva revelación, sino la recuperación de una religión original que se considera perdida o corrompida. Esa autocomprensión restauracionista es lo que hace de la Hanafiyya un elemento central de la lectura Wheel of Heaven de los orígenes islámicos, y lo que la vincula al tratamiento más amplio que el corpus hace de [Abraham](../abraham/) como figura fundacional de un programa de recuperación.
@@ -99,9 +101,9 @@ La glosa estándar traduce el giro del *ḥanīf* como el monoteísmo que reempl
 
 Lo que el marco lee, en cambio, es un contraste entre la **idolatría** y el **conocimiento de los creadores**. El canon lo afirma directamente, y lo sitúa en el mismo colapso posterior a Sodoma que enmarca a [Abraham](../abraham/) como figura de recuperación:
 
-{% library(book="the-book-which-tells-the-truth", chapter=3, verse=4) %}
+{% <library book="the-book-which-tells-the-truth" chapter={3} verse={4}> %}
 Pero los hombres, habiendo recaído en un estado muy primitivo tras la destrucción de los más inteligentes y de centros de progreso como Sodoma y Gomorra, comenzaron estúpidamente a adorar pedazos de piedra e ídolos, olvidando quién los había creado.
-{% end %}
+{% </library> %}
 
 El error no es creer en demasiados seres; es adorar madera y piedra y oro — estatuas sin sentido — *habiendo olvidado quién creó realmente a la humanidad*. El remedio no es la abstracción de lo divino en un único punto, sino la recuperación del conocimiento exacto de los creadores reales, los [Elohim](../elohim/). Leído así, el «giro hacia lo recto» del *ḥanīf* es un giro de las imágenes falsas de vuelta a los verdaderos hacedores — y las propias palabras de los cuatro buscadores son ese mismo rechazo: la piedra que rodeaban «no tenía valor alguno; no podía oír, ni ver, ni dañar, ni ayudar». Ese es un veredicto sobre los **ídolos**, no sobre la pluralidad. La «unidad» que la Hanafiyya recupera, según la lectura del marco, es la unicidad de la *verdad acerca de los creadores* frente a la dispersión de imágenes muertas que los habían reemplazado — no el Uno de los filósofos. Esta es una lectura `framework`: las premisas de la pluralidad de los Elohim y de la idolatría-como-olvido son explícitas en el canon raeliano, mientras que su aplicación a la distinción *ḥanīf*/idólatra es la síntesis interpretativa del corpus.
 

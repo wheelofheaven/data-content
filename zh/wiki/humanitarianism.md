@@ -26,16 +26,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "雷尔派社会—经济学说；耶和华在 1973 年 12 月接触期间向沃里隆传达的七条新诫命中的第二条"
-principal_source = "《揭示真相之书》（沃里隆，1974），第六章（新诫命），题为 Humanitarianism 的一节"
-core_articulation = "废除完全的财产所有权，代之以四十九年的租赁期；除家宅外终止继承；出生时机会平等，并在一生之中按功绩给予回报"
-scriptural_anchor = "利未记 25:8-23（禧年）；七乘七的安息年周期产生第四十九年的豁免；「地不可永卖，因为地是我的；你们在我面前是客旅、是寄居的。」（利未记 25:23）"
-position_within_seven_commandments = "第二条新诫命；财产与继承的维度，与天才政治（治理）、世界政府（协调）、非军事化（和平）、科学即宗教（宗教—文化）、心灵感应的培养（认知）以及形而上的澄清（教义）并列"
-distinguished_from = "资本主义（允许基于继承的财富集中）；共产主义（源材料认为其因缺乏激励而失败）；主流人道主义（人道援助的一般伦理，有别于首字母大写的雷尔派学说）"
-parallel_contemporary_articulations = "Steiner-Vallentyne left-libertarian school (Hillel Steiner, Peter Vallentyne); Georgism (Henry George); Freiwirtschaft (Silvio Gesell); property-owning democracy (Rawls, Anderson); inheritance-reform scholarship (Piketty); Universal Basic Income (UBI) movement"
-parallel_cross_cultural_traditions = "希伯来禧年（利未记 25）；早期基督徒的凡物公用（使徒行传 2、4）；修道院的共同所有制（本笃会、方济各会）；伊斯兰的天课与瓦克夫；佛教僧团；原住民的共同财产传统；乌托邦公社与以色列基布兹"
-status_in_framework = "基础性的雷尔派社会—经济学说；七条新诫命之一；是水瓶座时代的方向，而非即刻的改革"
-principal_corpus_treatment = "《揭示真相之书》（沃里隆，1974），第六章——主要表述；后来在更广的新诫命框架中被置于语境之中"
+rows = [
+    ["type", "雷尔派社会—经济学说；耶和华在 1973 年 12 月接触期间向沃里隆传达的七条新诫命中的第二条"],
+    ["principal_source", "《揭示真相之书》（沃里隆，1974），第六章（新诫命），题为 Humanitarianism 的一节"],
+    ["core_articulation", "废除完全的财产所有权，代之以四十九年的租赁期；除家宅外终止继承；出生时机会平等，并在一生之中按功绩给予回报"],
+    ["scriptural_anchor", "利未记 25:8-23（禧年）；七乘七的安息年周期产生第四十九年的豁免；「地不可永卖，因为地是我的；你们在我面前是客旅、是寄居的。」（利未记 25:23）"],
+    ["position_within_seven_commandments", "第二条新诫命；财产与继承的维度，与天才政治（治理）、世界政府（协调）、非军事化（和平）、科学即宗教（宗教—文化）、心灵感应的培养（认知）以及形而上的澄清（教义）并列"],
+    ["distinguished_from", "资本主义（允许基于继承的财富集中）；共产主义（源材料认为其因缺乏激励而失败）；主流人道主义（人道援助的一般伦理，有别于首字母大写的雷尔派学说）"],
+    ["parallel_contemporary_articulations", "Steiner-Vallentyne left-libertarian school (Hillel Steiner, Peter Vallentyne); Georgism (Henry George); Freiwirtschaft (Silvio Gesell); property-owning democracy (Rawls, Anderson); inheritance-reform scholarship (Piketty); Universal Basic Income (UBI) movement"],
+    ["parallel_cross_cultural_traditions", "希伯来禧年（利未记 25）；早期基督徒的凡物公用（使徒行传 2、4）；修道院的共同所有制（本笃会、方济各会）；伊斯兰的天课与瓦克夫；佛教僧团；原住民的共同财产传统；乌托邦公社与以色列基布兹"],
+    ["status_in_framework", "基础性的雷尔派社会—经济学说；七条新诫命之一；是水瓶座时代的方向，而非即刻的改革"],
+    ["principal_corpus_treatment", "《揭示真相之书》（沃里隆，1974），第六章——主要表述；后来在更广的新诫命框架中被置于语境之中"],
+]
 +++
 
 **Humanitarianism** is, in the Wheel of Heaven framework, the Raëlian doctrine
@@ -44,10 +46,10 @@ of property and inheritance — the second of the seven
 [Claude Vorilhon (Raël)](../rael/) during the December 1973 contact at the
 Puy-de-Lassolas crater and that Vorilhon recorded in
 [*The Book Which Tells the Truth*](../../library/the-book-which-tells-the-truth/)
-(1974). {% claim(type="framework", id="woh-claim-0049") %}Its proposal is stark: outright ownership is abolished in favour of
+(1974). {% <claim type="framework" id="woh-claim-0049"> %}Its proposal is stark: outright ownership is abolished in favour of
 forty-nine-year rental tenures, inheritance ends at the family home, and every
 person begins adult life on roughly equal financial footing, free thereafter to
-be rewarded for their own work rather than their parents'.{% end %} The forty-nine-year
+be rewarded for their own work rather than their parents'.{% </claim> %} The forty-nine-year
 term is not arbitrary — it is drawn directly from the Jubilee of Leviticus 25,
 whose cycle of seven sevens the source names as scriptural precedent.
 

@@ -30,19 +30,21 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Planète extrasolaire ; centre politique et civilisationnel des Élohim, la civilisation dont le cadre lit qu'elle a conçu la vie terrestre"
-principal_source = "Claude Vorilhon, *Message from the Designers* (Tagman Press, 2005), consolidating *Le Livre qui dit la vérité* (1974), *Les Extra-terrestres m'ont emmené sur leur planète* (1975), and *Accueillir les extra-terrestres* (1979)"
-location_from_home_star = "236,000 parasangs (~70.8 billion kilometers); home star substantially larger than the Sun"
-location_from_earth = "30 000 000 de parasanges (~9 000 milliards de km, environ une année-lumière) — un chiffre en conflit avec les distances stellaires connues, que la source explique par une obfuscation délibérée et par une cosmologie à vitesse de la lumière variable"
-parasang_unit = "Une unité que la source redéfinit comme la distance parcourue par la lumière en une seconde (~300 000 km) ; le mot est emprunté à une ancienne mesure perse des distances routières"
-environment = "Mild temperature; lush vegetation with exotic flora; azure seas; agricultural-ecological character described as paradisal"
-civilization = "~7 billion inhabitants; seven provinces; official language closely resembling ancient Hebrew"
-council_of_eternals = "~700 membres Élohim plus ~8 400 humains ressuscités, présidés par Yahvé (le premier individu cloné et ayant bénéficié d'un transfert de mémoire, il y a ~25 000 ans)"
-economy = "Post-scarcity; atom-based energy; biological robots performing mechanical labor; intellectual-creative activity as principal human pursuit"
-travel_technology = "Atom-based propulsion at 7× lightspeed at time of Vorilhon contact (1973-1975); journey to Earth ~2 months; subsequent technological advance to substantially shorter journey times"
-relationship_to_planet_of_eternals = "La source autorise deux lectures : la planète d'origine EST la Planète des Éternels (une seule planète), ou la Planète des Éternels est un second monde, plus petit, dans le même système (deux planètes). Le cadre considère les deux comme compatibles avec la source."
-distinguished_from = "Le vaisseau intergalactique stationné près de la Terre (neuf membres d'équipage : sept représentants provinciaux plus deux officiers du vaisseau) ; les installations terrestres des Élohim (andine, himalayenne, grecque et autres) ; le Kolob mormon, que le corpus n'identifie pas à l'étoile des Élohim"
-status_in_framework = "Le principal lieu extraterrestre du cadre : le siège du Conseil des Éternels et la demeure des prophètes ressuscités, ainsi que le centre politique de la civilisation qui dirige le projet terrestre"
+rows = [
+    ["type", "Planète extrasolaire ; centre politique et civilisationnel des Élohim, la civilisation dont le cadre lit qu'elle a conçu la vie terrestre"],
+    ["principal_source", "Claude Vorilhon, *Message from the Designers* (Tagman Press, 2005), consolidating *Le Livre qui dit la vérité* (1974), *Les Extra-terrestres m'ont emmené sur leur planète* (1975), and *Accueillir les extra-terrestres* (1979)"],
+    ["location_from_home_star", "236,000 parasangs (~70.8 billion kilometers); home star substantially larger than the Sun"],
+    ["location_from_earth", "30 000 000 de parasanges (~9 000 milliards de km, environ une année-lumière) — un chiffre en conflit avec les distances stellaires connues, que la source explique par une obfuscation délibérée et par une cosmologie à vitesse de la lumière variable"],
+    ["parasang_unit", "Une unité que la source redéfinit comme la distance parcourue par la lumière en une seconde (~300 000 km) ; le mot est emprunté à une ancienne mesure perse des distances routières"],
+    ["environment", "Mild temperature; lush vegetation with exotic flora; azure seas; agricultural-ecological character described as paradisal"],
+    ["civilization", "~7 billion inhabitants; seven provinces; official language closely resembling ancient Hebrew"],
+    ["council_of_eternals", "~700 membres Élohim plus ~8 400 humains ressuscités, présidés par Yahvé (le premier individu cloné et ayant bénéficié d'un transfert de mémoire, il y a ~25 000 ans)"],
+    ["economy", "Post-scarcity; atom-based energy; biological robots performing mechanical labor; intellectual-creative activity as principal human pursuit"],
+    ["travel_technology", "Atom-based propulsion at 7× lightspeed at time of Vorilhon contact (1973-1975); journey to Earth ~2 months; subsequent technological advance to substantially shorter journey times"],
+    ["relationship_to_planet_of_eternals", "La source autorise deux lectures : la planète d'origine EST la Planète des Éternels (une seule planète), ou la Planète des Éternels est un second monde, plus petit, dans le même système (deux planètes). Le cadre considère les deux comme compatibles avec la source."],
+    ["distinguished_from", "Le vaisseau intergalactique stationné près de la Terre (neuf membres d'équipage : sept représentants provinciaux plus deux officiers du vaisseau) ; les installations terrestres des Élohim (andine, himalayenne, grecque et autres) ; le Kolob mormon, que le corpus n'identifie pas à l'étoile des Élohim"],
+    ["status_in_framework", "Le principal lieu extraterrestre du cadre : le siège du Conseil des Éternels et la demeure des prophètes ressuscités, ainsi que le centre politique de la civilisation qui dirige le projet terrestre"],
+]
 +++
 
 **The Elohim Home Planet** is, in the Wheel of Heaven framework, the extrasolar
@@ -53,9 +55,9 @@ civilization. It is described across the three Raëlian source books consolidate
 as *Message from the Designers*: a world roughly one light-year from Earth, mild
 and lush and ringed by azure seas, home to some seven billion people whose
 official language is close to ancient Hebrew, and organized as a post-scarcity
-civilization far in advance of Earth's. {% claim(type="framework", id="woh-claim-0001") %}The corpus reads it as the political and
+civilization far in advance of Earth's. {% <claim type="framework" id="woh-claim-0001"> %}The corpus reads it as the political and
 civilizational center of the makers who, on its account, engineered terrestrial
-life{% end %} — the place the [Yahweh](../yahweh/)-led Council directs the long Earth
+life{% </claim> %} — the place the [Yahweh](../yahweh/)-led Council directs the long Earth
 project from, and the home the resurrected prophets are said to inhabit. (This
 entry also covers what the source calls the *Planet of the Eternals*, treated
 below as a reading of the same material.)

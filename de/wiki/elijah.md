@@ -29,18 +29,20 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Hebräischer Prophet"
-hebrew = "<span class=\"hebrew\">אֵלִיָּהוּ</span> *Eliyyahu*"
-period = "Mitte des 9. Jahrhunderts v. Chr., während der Herrschaft König Ahabs von Israel (ca. 874–853 v. Chr.)"
-precessional_age = "Zeitalter des Widders (die Rechnung des Korpus legt die mosaische und hebräisch-prophetische Periode in das Zeitalter des Widders, ca. 2065 v. Chr. bis 95 v. Chr.)"
-homeland = "Tischbe in Gilead (östlich des Jordan, im Gebiet des halben Stammes Manasse)"
-principal_biblical_sources = "1 Könige 17–19, 21; 2 Könige 1–2"
-key_episodes = "Die Dürreprophezeiung gegen Ahab; der Bach Krit; die Witwe von Sarepta (Auferweckung ihres Sohnes); der Wettstreit auf dem Karmel mit den Propheten Baals; die Theophanie am Horeb („stilles, sanftes Sausen“); Nabots Weinberg; die Vernichtung der Hauptleute und ihrer Fünfzig; die Entrückung im feurigen Wagen; die Übergabe des Mantels an Elisa"
-ascension = "2 Könige 2,11 — in einem Wirbelsturm in den Himmel aufgenommen, während ein feuriger Wagen mit feurigen Pferden ihn von Elisa trennte"
-return_prophecy = "Maleachi 4,5 — „Ich will euch senden den Propheten Elia, ehe der große und schreckliche Tag JHWHs kommt“"
-new_testament_identification = "Matthäus 11,14; 17,10–13 — Johannes der Täufer wird als „Elia, der da kommen soll“ identifiziert; Matthäus 17,1–8 — Elia erscheint mit Mose bei der Verklärung"
-later_tradition = "Der Becher des Elia beim Pessach-Seder; der Stuhl des Elia bei jeder Brit Mila; in der islamischen Tradition mit al-Chidr identifiziert; der katholische Karmeliterorden führt seinen Ursprung auf die Propheten des Karmel zurück"
-framework_significance = "Mehrere operative Kontaktereignisse in den Elia-Erzählungen, darunter die Entrückung im feurigen Wagen (der deutlichste Bericht über ein Fluggerät in der Hebräischen Bibel nach Hesekiel 1), die Theophanie am Horeb, das Eingreifen auf dem Karmel und die Speisung durch den Engel am Horeb"
+rows = [
+    ["type", "Hebräischer Prophet"],
+    ["hebrew", "<span class=\"hebrew\">אֵלִיָּהוּ</span> *Eliyyahu*"],
+    ["period", "Mitte des 9. Jahrhunderts v. Chr., während der Herrschaft König Ahabs von Israel (ca. 874–853 v. Chr.)"],
+    ["precessional_age", "Zeitalter des Widders (die Rechnung des Korpus legt die mosaische und hebräisch-prophetische Periode in das Zeitalter des Widders, ca. 2065 v. Chr. bis 95 v. Chr.)"],
+    ["homeland", "Tischbe in Gilead (östlich des Jordan, im Gebiet des halben Stammes Manasse)"],
+    ["principal_biblical_sources", "1 Könige 17–19, 21; 2 Könige 1–2"],
+    ["key_episodes", "Die Dürreprophezeiung gegen Ahab; der Bach Krit; die Witwe von Sarepta (Auferweckung ihres Sohnes); der Wettstreit auf dem Karmel mit den Propheten Baals; die Theophanie am Horeb („stilles, sanftes Sausen“); Nabots Weinberg; die Vernichtung der Hauptleute und ihrer Fünfzig; die Entrückung im feurigen Wagen; die Übergabe des Mantels an Elisa"],
+    ["ascension", "2 Könige 2,11 — in einem Wirbelsturm in den Himmel aufgenommen, während ein feuriger Wagen mit feurigen Pferden ihn von Elisa trennte"],
+    ["return_prophecy", "Maleachi 4,5 — „Ich will euch senden den Propheten Elia, ehe der große und schreckliche Tag JHWHs kommt“"],
+    ["new_testament_identification", "Matthäus 11,14; 17,10–13 — Johannes der Täufer wird als „Elia, der da kommen soll“ identifiziert; Matthäus 17,1–8 — Elia erscheint mit Mose bei der Verklärung"],
+    ["later_tradition", "Der Becher des Elia beim Pessach-Seder; der Stuhl des Elia bei jeder Brit Mila; in der islamischen Tradition mit al-Chidr identifiziert; der katholische Karmeliterorden führt seinen Ursprung auf die Propheten des Karmel zurück"],
+    ["framework_significance", "Mehrere operative Kontaktereignisse in den Elia-Erzählungen, darunter die Entrückung im feurigen Wagen (der deutlichste Bericht über ein Fluggerät in der Hebräischen Bibel nach Hesekiel 1), die Theophanie am Horeb, das Eingreifen auf dem Karmel und die Speisung durch den Engel am Horeb"],
+]
 +++
 
 **Elijah** (Hebrew <span class="hebrew">אֵלִיָּהוּ</span>, *Eliyyahu*, conventionally Latinised as *Elias*; Arabic *Ilyās*) is one of the most theologically significant prophets of the Hebrew Bible. Active in the northern Kingdom of Israel during the reign of **King Ahab** (c. 874–853 BCE) and his son Ahaziah (c. 853–852 BCE), Elijah is depicted in 1 Kings 17–19 and 21 and in 2 Kings 1–2 as the principal prophetic opponent of Ahab's Tyrian queen **Jezebel** and her promotion of the Baal cult in northern Israel. He is best known for the **Mount Carmel contest** against the prophets of Baal (1 Kings 18), the **Horeb theophany** of the "still small voice" (1 Kings 19), and his **translation into the heavens in a chariot of fire** (2 Kings 2:11) — the latter making Elijah, alongside Enoch (Genesis 5:24), one of only two figures in the Hebrew Bible whom the canonical text describes as having been taken up without experiencing death. Elijah is also the figure whose prophesied return (Malachi 4:5) became central to subsequent Jewish messianic expectation and whom the New Testament Gospels identify with John the Baptist (Matthew 11:14, 17:10–13).
@@ -128,7 +130,7 @@ In **Carmelite Catholic tradition**, the religious order founded on Mount Carmel
 
 ## In the Wheel of Heaven framework
 
-{% claim(type="framework", id="woh-claim-0038") %}The framework reads the Elijah narrative as preserving multiple operational contact events with the Elohim.{% end %} The principal Vorilhon source-material discussion of Elijah occurs in chapter 3 of *Le Livre qui dit la vérité* ("Watching Over the Chosen People"), with the chapter titled "Elijah The Messenger" — the framework-relevant identification of Elijah as a *mal'akh*-type messenger figure, parallel to the operational reading of the *mal'akh* / *angelos* / "angel" vocabulary developed elsewhere in the corpus.
+{% <claim type="framework" id="woh-claim-0038"> %}The framework reads the Elijah narrative as preserving multiple operational contact events with the Elohim.{% </claim> %} The principal Vorilhon source-material discussion of Elijah occurs in chapter 3 of *Le Livre qui dit la vérité* ("Watching Over the Chosen People"), with the chapter titled "Elijah The Messenger" — the framework-relevant identification of Elijah as a *mal'akh*-type messenger figure, parallel to the operational reading of the *mal'akh* / *angelos* / "angel" vocabulary developed elsewhere in the corpus.
 
 ### The Vorilhon source-material passages
 

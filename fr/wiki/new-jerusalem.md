@@ -25,14 +25,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Édifice de l'ère du Verseau construit pour accueillir le retour officiel des Élohim ; le siège du contact ouvert entre Élohim et humains"
-three_term_identification = "Nouvelle Jérusalem (nom apocalyptique chrétien) ; Troisième Temple (nom historique juif) ; Ambassade (nom opérationnel) — trois noms pour un seul bâtiment"
-principal_source = "*Les extra-terrestres m'ont emmené sur leur planète* (Vorilhon, 1975), « Au peuple d'Israël » ; *Accueillir les extra-terrestres* (1979) ; *Le Message donné par les extra-terrestres* (2005)"
-biblical_prefigurations = "Ézéchiel 47:1-2 (l'eau qui sort du seuil du temple) ; Actes 15:16 (relever le tabernacle de David) ; Apocalypse 21:1-3 (la Nouvelle Jérusalem qui descend)"
-original_location_preference = "Israël, près de Jérusalem — le site de l'opération originelle d'Éden"
-relocation_authorization = "December 13, 1997 Yahweh message — formal authorization to seek permission from any nation following Israeli refusals; Israel preserved as 'last chance' option"
-distinguished_from = "L'Ambassade (spécifications opérationnelles, entrée dédiée) ; le Troisième Temple (succession historique juive, entrée dédiée) ; les Premier et Second Temples historiques"
-status_in_framework = "Édifice fondateur de l'ère du Verseau ; le centre opérationnel d'où doit rayonner la transformation de l'ère"
+rows = [
+    ["type", "Édifice de l'ère du Verseau construit pour accueillir le retour officiel des Élohim ; le siège du contact ouvert entre Élohim et humains"],
+    ["three_term_identification", "Nouvelle Jérusalem (nom apocalyptique chrétien) ; Troisième Temple (nom historique juif) ; Ambassade (nom opérationnel) — trois noms pour un seul bâtiment"],
+    ["principal_source", "*Les extra-terrestres m'ont emmené sur leur planète* (Vorilhon, 1975), « Au peuple d'Israël » ; *Accueillir les extra-terrestres* (1979) ; *Le Message donné par les extra-terrestres* (2005)"],
+    ["biblical_prefigurations", "Ézéchiel 47:1-2 (l'eau qui sort du seuil du temple) ; Actes 15:16 (relever le tabernacle de David) ; Apocalypse 21:1-3 (la Nouvelle Jérusalem qui descend)"],
+    ["original_location_preference", "Israël, près de Jérusalem — le site de l'opération originelle d'Éden"],
+    ["relocation_authorization", "December 13, 1997 Yahweh message — formal authorization to seek permission from any nation following Israeli refusals; Israel preserved as 'last chance' option"],
+    ["distinguished_from", "L'Ambassade (spécifications opérationnelles, entrée dédiée) ; le Troisième Temple (succession historique juive, entrée dédiée) ; les Premier et Second Temples historiques"],
+    ["status_in_framework", "Édifice fondateur de l'ère du Verseau ; le centre opérationnel d'où doit rayonner la transformation de l'ère"],
+]
 +++
 
 **New Jerusalem** is, in the Wheel of Heaven framework, one of three names — alongside
@@ -208,10 +210,10 @@ accept the identification of a Raëlian Embassy with Ezekiel's Third Temple, whi
 to belong to the messianic age rather than to a diplomatic residence in an unnamed
 country.
 
-The corpus does not dispute that these are the consensus positions. {% claim(type="framework", id="woh-claim-0016") %}It presents the
+The corpus does not dispute that these are the consensus positions. {% <claim type="framework" id="woh-claim-0016"> %}It presents the
 immanent, physical reading — the descending city as the Embassy, the Elohim's return as
 the event Revelation 21 preserves — as the framework's own: a claim explicit in the
-Raëlian canon and foreign to the scholarship.{% end %} The two readings are left standing beside
+Raëlian canon and foreign to the scholarship.{% </claim> %} The two readings are left standing beside
 each other. The corpus's reading does not require dismissing the mainstream symbolic or
 eschatological interpretation; it adds a reading the mainstream does not make, and is
 honest that the addition rests on the canon rather than on academic agreement.

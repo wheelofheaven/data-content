@@ -31,22 +31,24 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "אירוע סיפורי רב־עידני; סכסוך מדיני־צבאי בין מועצת עולם הבית של האלוהים לבין ברית הבוראים הגולים ובני האדם על כדור הארץ"
-beginning = "סוף עידן הסרטן (בסביבות 9,300–9,200 לפנה״ס בציר הזמן הדחוס של הקורפוס); חשיפת הידע האסור בידי לוציפר לאדם ולחוה בעדן; הגינוי המדיני וההגליה לכדור הארץ"
-open_military_phase = "סוף עידן התאומים (מבסביבות 6,690 לפנה״ס ואילך); פעולה צבאית של המועצה נגד הסיעה הנחשית בכמה זירות (לחימה במסלול, התקלויות על פני השטח, ואולי גם במקומות אחרים במערכת השמש)"
-resolution = "תחילת עידן השור; הסדר שהושג במשא ומתן וחנינה לגולים המקוריים; ברית הברית עם השותפים האנושיים נמשכת"
-participants_council_side = "יהוה (נשיא המועצה), השטן (מנהיג סיעת הביטול בעולם הבית), כוחות צבאיים שונים של המועצה מעולם הבית"
-participants_serpentine_side = "לוציפר (מנהיג סיעת הבוראים הגולים), מדעני האלוהים הגולים המקוריים, תומכים מאוחרים שונים ממסורת המתנגדים בעולם הבית, שותפי הברית האנושיים (בהשתתפות מלאה בשלבים שאחרי המבול)"
-casualty_scope = "ניכר; המקור רושם את הסכסוך כניכר בהיקפו, במשכו ובעוצמתו ההרסנית, עם חורבן הציוויליזציה שלפני המבול ומעורבות צבאית ניכרת בשלב שאחרי המבול"
-geographical_scope = "כמה זירות: התקלויות על פני כדור הארץ באתרי המתקנים של הסיעה הנחשית; לחימה במסלול בין חלליות המועצה למערכות ההגנה הנחשיות; ואולי התקלויות במקומות אחרים במערכת השמש"
-political_settlement = "חנינה לגולים המקוריים בלבד; לא חנינה כללית לתנועת סיעת לוציפר הרחבה; שושלות הנפילים הכלאיות ואוכלוסיית בני האדם שאחרי המבול אינן צד לחנינה; ברית הברית עם השותפים האנושיים לא בוטלה"
-cultural_afterlife = "נשמרה כמעט בכל מסורת מיתולוגית מרכזית ברחבי העולם כדפוס התאומכיה הבין־תרבותי; נשמרה במקרא העברי בעיקר באמצעות אוצר המילים *לויתן*/*נחש*/*תנין*"
-distinguished_from = "הגירוש מעדן (האירוע המסוים של סוף הסרטן הפותח את הסכסוך הרחב); המבול הגדול (האירוע ההרסני המסוים של עידן התאומים הפועל בתוך הסכסוך הרחב); ההתערבות במגדל בבל (התערבות המועצה המסוימת נגד הפרויקט הטכנולוגי האנושי שאחרי המבול); המכה בסדום ועמורה (אירוע מאוחר יותר כרונולוגית בעידן השור, בעל אופי מבצעי נבדל); דפוס התאומכיה הבין־תרבותי הרחב (שהקורפוס קורא כזיכרון תרבותי של אירוע היסטורי יחיד זה)"
-status_in_source_material = "מתועד במידה ניכרת; קטעי המקור העיקריים קובעים הן את קשת הסיפור המסוימת של הסכסוך והן את זיהויו עם דפוס התאומכיה הבין־תרבותי"
-principal_text = "*הספר המגלה את האמת* (1974), 'עדן', 'המבול', 'בבל' ופרקי סיפור רחבים; *timeline.epub*, פרק עידן הסרטן (החשיפה בעדן); *timeline.epub*, פרק עידן התאומים (סעיפים X–XII, עם טיפול מקיף בשלב הצבאי הגלוי, בהתכנסות התאומכיה הבין־תרבותית ובהסדר המדיני); *timeline.epub*, פרק עידן השור (החנינה)"
+rows = [
+    ["type", "אירוע סיפורי רב־עידני; סכסוך מדיני־צבאי בין מועצת עולם הבית של האלוהים לבין ברית הבוראים הגולים ובני האדם על כדור הארץ"],
+    ["beginning", "סוף עידן הסרטן (בסביבות 9,300–9,200 לפנה״ס בציר הזמן הדחוס של הקורפוס); חשיפת הידע האסור בידי לוציפר לאדם ולחוה בעדן; הגינוי המדיני וההגליה לכדור הארץ"],
+    ["open_military_phase", "סוף עידן התאומים (מבסביבות 6,690 לפנה״ס ואילך); פעולה צבאית של המועצה נגד הסיעה הנחשית בכמה זירות (לחימה במסלול, התקלויות על פני השטח, ואולי גם במקומות אחרים במערכת השמש)"],
+    ["resolution", "תחילת עידן השור; הסדר שהושג במשא ומתן וחנינה לגולים המקוריים; ברית הברית עם השותפים האנושיים נמשכת"],
+    ["participants_council_side", "יהוה (נשיא המועצה), השטן (מנהיג סיעת הביטול בעולם הבית), כוחות צבאיים שונים של המועצה מעולם הבית"],
+    ["participants_serpentine_side", "לוציפר (מנהיג סיעת הבוראים הגולים), מדעני האלוהים הגולים המקוריים, תומכים מאוחרים שונים ממסורת המתנגדים בעולם הבית, שותפי הברית האנושיים (בהשתתפות מלאה בשלבים שאחרי המבול)"],
+    ["casualty_scope", "ניכר; המקור רושם את הסכסוך כניכר בהיקפו, במשכו ובעוצמתו ההרסנית, עם חורבן הציוויליזציה שלפני המבול ומעורבות צבאית ניכרת בשלב שאחרי המבול"],
+    ["geographical_scope", "כמה זירות: התקלויות על פני כדור הארץ באתרי המתקנים של הסיעה הנחשית; לחימה במסלול בין חלליות המועצה למערכות ההגנה הנחשיות; ואולי התקלויות במקומות אחרים במערכת השמש"],
+    ["political_settlement", "חנינה לגולים המקוריים בלבד; לא חנינה כללית לתנועת סיעת לוציפר הרחבה; שושלות הנפילים הכלאיות ואוכלוסיית בני האדם שאחרי המבול אינן צד לחנינה; ברית הברית עם השותפים האנושיים לא בוטלה"],
+    ["cultural_afterlife", "נשמרה כמעט בכל מסורת מיתולוגית מרכזית ברחבי העולם כדפוס התאומכיה הבין־תרבותי; נשמרה במקרא העברי בעיקר באמצעות אוצר המילים *לויתן*/*נחש*/*תנין*"],
+    ["distinguished_from", "הגירוש מעדן (האירוע המסוים של סוף הסרטן הפותח את הסכסוך הרחב); המבול הגדול (האירוע ההרסני המסוים של עידן התאומים הפועל בתוך הסכסוך הרחב); ההתערבות במגדל בבל (התערבות המועצה המסוימת נגד הפרויקט הטכנולוגי האנושי שאחרי המבול); המכה בסדום ועמורה (אירוע מאוחר יותר כרונולוגית בעידן השור, בעל אופי מבצעי נבדל); דפוס התאומכיה הבין־תרבותי הרחב (שהקורפוס קורא כזיכרון תרבותי של אירוע היסטורי יחיד זה)"],
+    ["status_in_source_material", "מתועד במידה ניכרת; קטעי המקור העיקריים קובעים הן את קשת הסיפור המסוימת של הסכסוך והן את זיהויו עם דפוס התאומכיה הבין־תרבותי"],
+    ["principal_text", "*הספר המגלה את האמת* (1974), 'עדן', 'המבול', 'בבל' ופרקי סיפור רחבים; *timeline.epub*, פרק עידן הסרטן (החשיפה בעדן); *timeline.epub*, פרק עידן התאומים (סעיפים X–XII, עם טיפול מקיף בשלב הצבאי הגלוי, בהתכנסות התאומכיה הבין־תרבותית ובהסדר המדיני); *timeline.epub*, פרק עידן השור (החנינה)"],
+]
 +++
 
-{% claim(type="framework", id="woh-claim-0008") %}The **Theomachy** is the multi-age narrative event of the political-military conflict between the Elohim home-world Council and the exiled-creator-and-human alliance on Earth.{% end %} The conflict begins with **Lucifer's disclosure of forbidden knowledge to Adam and Eve** in Eden during the late Age of Cancer (c. 9,300-9,200 BCE on the corpus's compressed timeline), develops through the antediluvian period and the events leading to the Great Flood, reaches **open military expression** in the late Age of Gemini (c. 6,690 BCE forward) with substantial military engagement across multiple theaters, and resolves through the **negotiated settlement and pardon of the original exiles** in the early Age of Taurus. The conflict's principal participants are: on the Council side, Yahweh (Council president, moderate), Satan (home-world abolitionist faction leader), and various Council military forces from the home world; on the Serpentine side, Lucifer (the exiled-creator faction leader), the original exiled Eloha scientists, various subsequent adherents from the home-world dissenting tradition, and the human alliance partners with full participation in the post-flood phases.
+{% <claim type="framework" id="woh-claim-0008"> %}The **Theomachy** is the multi-age narrative event of the political-military conflict between the Elohim home-world Council and the exiled-creator-and-human alliance on Earth.{% </claim> %} The conflict begins with **Lucifer's disclosure of forbidden knowledge to Adam and Eve** in Eden during the late Age of Cancer (c. 9,300-9,200 BCE on the corpus's compressed timeline), develops through the antediluvian period and the events leading to the Great Flood, reaches **open military expression** in the late Age of Gemini (c. 6,690 BCE forward) with substantial military engagement across multiple theaters, and resolves through the **negotiated settlement and pardon of the original exiles** in the early Age of Taurus. The conflict's principal participants are: on the Council side, Yahweh (Council president, moderate), Satan (home-world abolitionist faction leader), and various Council military forces from the home world; on the Serpentine side, Lucifer (the exiled-creator faction leader), the original exiled Eloha scientists, various subsequent adherents from the home-world dissenting tradition, and the human alliance partners with full participation in the post-flood phases.
 
 The Wheel of Heaven framework's distinctive analytical contribution is registering this single historical event as the **underlying referent for the cross-cultural mythological pattern** that mainstream scholarship calls **Theomachy** — the battle of the gods. The pattern is preserved in virtually every major mythological tradition worldwide: the Greek Titanomachy and Gigantomachy, the Norse Aesir-Vanir war, the Hindu deva-asura conflicts, the Egyptian Horus-Set conflict, the Mesopotamian Marduk-Tiamat narrative, the Mesoamerican Quetzalcoatl-Tezcatlipoca opposition, the Slavic Perun-Veles conflict, and various other cultural-traditional articulations across virtually every continent and major cultural region. The framework's specific reading: the cross-cultural distribution of the Theomachy motif is not the result of cultural diffusion across continents that were, for most of human history, isolated from one another by the post-flood ocean barriers. It is the result of common memory — preserved by each lineage, in its own terms, from a period before those lineages were geographically separated, when the conflict was a contemporary reality that all of humanity could observe.
 
@@ -145,9 +147,9 @@ Mainstream comparative mythology has produced substantial work on Indo-European 
 
 Various alternative-history scholarly traditions have engaged substantially with Theomachy material as evidence of forgotten historical content.
 
-**Zecharia Sitchin's broader engagement**. {% wiki(slug="zecharia-sitchin") %}**Zecharia Sitchin**{% end %} (1920-2010) produced substantial alternative-history work engaging Mesopotamian and Hebrew material as evidence of extra-terrestrial-civilization presence in human prehistory. Sitchin's specific framework (the "Anunnaki" reading of Mesopotamian texts) is broadly compatible with the corpus's framework at the structural level, while differing in specific details.
+**Zecharia Sitchin's broader engagement**. {% <wiki slug="zecharia-sitchin"> %}**Zecharia Sitchin**{% </wiki> %} (1920-2010) produced substantial alternative-history work engaging Mesopotamian and Hebrew material as evidence of extra-terrestrial-civilization presence in human prehistory. Sitchin's specific framework (the "Anunnaki" reading of Mesopotamian texts) is broadly compatible with the corpus's framework at the structural level, while differing in specific details.
 
-**Erich von Däniken's broader work**. {% wiki(slug="erich-von-daniken") %}**Erich von Däniken**{% end %}'s broader alternative-history scholarship (*Chariots of the Gods?*, 1968, and various subsequent works) engaged substantial cross-cultural mythological material as evidence of extra-terrestrial-civilization presence, with substantial popular-cultural reach despite limited mainstream scholarly acceptance.
+**Erich von Däniken's broader work**. {% <wiki slug="erich-von-daniken"> %}**Erich von Däniken**{% </wiki> %}'s broader alternative-history scholarship (*Chariots of the Gods?*, 1968, and various subsequent works) engaged substantial cross-cultural mythological material as evidence of extra-terrestrial-civilization presence, with substantial popular-cultural reach despite limited mainstream scholarly acceptance.
 
 **The broader alternative-history landscape**. Various other alternative-history scholars (Graham Hancock, Robert Bauval, various others) have engaged substantial cross-cultural mythological material as evidence of forgotten historical content, with various specific framings and varying degrees of mainstream scholarly engagement.
 
@@ -475,9 +477,9 @@ The Wheel of Heaven corpus's Theomachy treatment is positioned within this schol
 
 The cross-cultural distribution of Theomachy traditions across virtually every major mythological tradition is one of the framework's principal comparative-observational findings. The pattern is global, with substantial structural correspondences appearing consistently across geographically and chronologically separated traditions.
 
-{% info(title="Explore the data") %}
+{% <info title="Explore the data"> %}
 The combat-myth parallels surveyed below are cross-referenced in the [Theomachy Cross-References](/datasets/theomachy-crossrefs/) dataset — eight traditions compared by champion, adversary, chaos-form, weapon, and outcome, as downloadable CC0 CSV and JSON.
-{% end %}
+{% </info> %}
 
 ### Greek Titanomachy and Gigantomachy
 

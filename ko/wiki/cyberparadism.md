@@ -52,17 +52,19 @@ footnotes = [
 ]
 
 [extra.infobox]
-type = "현대의 미학적·문화적 운동; 첨단 기술과 자연 세계의 조화를 그리는, 파라디즘의 시각적·개념적 짝"
-relation_to_paradism = "파라디즘의 미학적·문화적 짝. 라엘리안 교리가 정치경제로 진술하는 탈희소성, 완전 자동화의 같은 내용을 시각 언어와 문화적 분위기로 표현한 것이며, 디지털/AI 시대에 컴퓨팅과 로봇공학을 통해 실현됨"
-formalization = "Personal Aesthetics Wiki 항목(기원의 장); github.com/zarazinsfuss/cyberparadism-manifesto의 『사이버파라디즘 선언』(2023년 4–5월); zarazinsfuss.github.io/cyberparadism의 필드 가이드와 갤러리를 갖춘 2026년 웹사이트 판"
-principal_articulator = "『사이버파라디즘 선언』의 저자(zarazinsfuss); 더 넓은 Aesthetics Wiki 기여자 커뮤니티"
-core_principles = "여덟 법칙: 풍요, 형평, 자유, 조화, 보존, 인정, 책임, 단순함"
-principal_signs = "핵융합 에너지; 반중력; 합성 생명 공학; 테라포밍; 완전 자동화; 오픈소스 협업"
-aesthetic_lineage = "사이버프렙(위키가 그 하위 범주로 분류함); 포스트 사이버펑크; 솔라펑크; 더 넓은 현대 미학 생태계"
-distinguished_from = "사이버펑크(디스토피아적 대조물); 사이버프렙(생태적 강조가 없는 사촌); 솔라펑크(첨단 기술의 강조가 없는 사촌); 아톰펑크(레트로퓨처리즘적 평행물); 바이오펑크(관련되지만 별개)"
-framework_relationship = "프레임워크 자신의 내용이 문화 속에서 떠오르는 현대의 미학으로 읽힘: 최초의 사이버파라디즘으로서의 에덴, 우주적 사이버파라디즘으로서의 영원자들의 행성, 실현의 순간으로서의 물병자리 시대의 문턱"
-status_in_framework = "물병자리 시대의 지향과 정렬된 현대의 문화 현상; 프레임워크 내용 그 자체가 아니라 프레임워크 내용의 문화적 수용"
-principal_sources = "『사이버파라디즘 선언』(zarazinsfuss, 2023); Personal Aesthetics Wiki 항목; 2026년 필드 가이드; 더 넓은 사이버파라디즘 시각 문화"
+rows = [
+    ["type", "현대의 미학적·문화적 운동; 첨단 기술과 자연 세계의 조화를 그리는, 파라디즘의 시각적·개념적 짝"],
+    ["relation_to_paradism", "파라디즘의 미학적·문화적 짝. 라엘리안 교리가 정치경제로 진술하는 탈희소성, 완전 자동화의 같은 내용을 시각 언어와 문화적 분위기로 표현한 것이며, 디지털/AI 시대에 컴퓨팅과 로봇공학을 통해 실현됨"],
+    ["formalization", "Personal Aesthetics Wiki 항목(기원의 장); github.com/zarazinsfuss/cyberparadism-manifesto의 『사이버파라디즘 선언』(2023년 4–5월); zarazinsfuss.github.io/cyberparadism의 필드 가이드와 갤러리를 갖춘 2026년 웹사이트 판"],
+    ["principal_articulator", "『사이버파라디즘 선언』의 저자(zarazinsfuss); 더 넓은 Aesthetics Wiki 기여자 커뮤니티"],
+    ["core_principles", "여덟 법칙: 풍요, 형평, 자유, 조화, 보존, 인정, 책임, 단순함"],
+    ["principal_signs", "핵융합 에너지; 반중력; 합성 생명 공학; 테라포밍; 완전 자동화; 오픈소스 협업"],
+    ["aesthetic_lineage", "사이버프렙(위키가 그 하위 범주로 분류함); 포스트 사이버펑크; 솔라펑크; 더 넓은 현대 미학 생태계"],
+    ["distinguished_from", "사이버펑크(디스토피아적 대조물); 사이버프렙(생태적 강조가 없는 사촌); 솔라펑크(첨단 기술의 강조가 없는 사촌); 아톰펑크(레트로퓨처리즘적 평행물); 바이오펑크(관련되지만 별개)"],
+    ["framework_relationship", "프레임워크 자신의 내용이 문화 속에서 떠오르는 현대의 미학으로 읽힘: 최초의 사이버파라디즘으로서의 에덴, 우주적 사이버파라디즘으로서의 영원자들의 행성, 실현의 순간으로서의 물병자리 시대의 문턱"],
+    ["status_in_framework", "물병자리 시대의 지향과 정렬된 현대의 문화 현상; 프레임워크 내용 그 자체가 아니라 프레임워크 내용의 문화적 수용"],
+    ["principal_sources", "『사이버파라디즘 선언』(zarazinsfuss, 2023); Personal Aesthetics Wiki 항목; 2026년 필드 가이드; 더 넓은 사이버파라디즘 시각 문화"],
+]
 
 [[extra.references]]
 id = "cyberparadism-manifesto"
@@ -178,17 +180,17 @@ note = "영원자들의 행성에 관한 보릴롱의 접촉 기록. 성숙한 �
 
 **사이버파라디즘**은 첨단 기술과 자연 세계가 서로 맞서지 않고 함께
 어우러져 희소성을 풍요로 바꾸는 미래를 그리는 현대의 미학적·문화적
-운동입니다. 이 운동은 먼저 Aesthetics Wiki에서 공식화되었고{{ footnote(id="1") }}
-이어서 『사이버파라디즘 선언』(2023){{ cite(id="cyberparadism-manifesto", text="[1]", title="Cyberparadism Manifesto, zarazinsfuss, 2023") }}에서
+운동입니다. 이 운동은 먼저 Aesthetics Wiki에서 공식화되었고{{ <footnote id="1" /> }}
+이어서 『사이버파라디즘 선언』(2023){{ <cite id="cyberparadism-manifesto" text="[1]" title="Cyberparadism Manifesto, zarazinsfuss, 2023" /> }}에서
 체계적으로 정리되었습니다. 이 선언은 운동을 **여덟 법칙**, 곧 풍요, 형평, 자유,
 조화, 보존, 인정, 책임, 단순함과 **여섯
 표징**, 곧 핵융합 에너지, 반중력, 합성 생명 공학, 테라포밍,
 완전 자동화, 오픈소스 협업을 중심으로 조직합니다.
 
 Wheel of Heaven 프레임워크에서 사이버파라디즘은
-{% claim(type="framework", id="woh-claim-0033") %}[파라디즘](../paradism/), 곧 [엘로힘](../elohim/)의 본국 행성을 본뜬
+{% <claim type="framework" id="woh-claim-0033"> %}[파라디즘](../paradism/), 곧 [엘로힘](../elohim/)의 본국 행성을 본뜬
 탈희소성, 완전 자동화, 화폐 없는 사회에 관한
-라엘리안 교리{% end %}의 미학적·문화적 짝으로 읽힙니다. 파라디즘이 그 내용을 정치경제로 진술한다면,
+라엘리안 교리{% </claim> %}의 미학적·문화적 짝으로 읽힙니다. 파라디즘이 그 내용을 정치경제로 진술한다면,
 곧 기계가 필요한 노동을 수행하고, 화폐가 사라지며, 사람들이 해방되어
 생각하고 창조하게 된다고 진술한다면, 사이버파라디즘은 그것에 얼굴을 부여합니다.
 프로그램이 아니라 시각 언어와 문화적 분위기입니다. 둘은 아주 가까워서, 코퍼스는
@@ -207,11 +209,11 @@ Wheel of Heaven 프레임워크에서 사이버파라디즘은
 
 Personal Aesthetics Wiki는 인터넷 태생의 미학을 커뮤니티가 편집하는
 목록이며, 그 항목에서 사이버파라디즘이 처음 모습을
-갖추었습니다{{ cite(id="aesthetics-wiki-cyberparadism", text="[2]", title="Personal Aesthetics Wiki entry on Cyberparadism — the origin venue") }}.
+갖추었습니다{{ <cite id="aesthetics-wiki-cyberparadism" text="[2]" title="Personal Aesthetics Wiki entry on Cyberparadism — the origin venue" /> }}.
 2023년 4월과 5월 GitHub에 공개된 『사이버파라디즘 선언』은 그 항목을
 체계적 진술로 확장했으며, 2026년부터는 이 미학 자체의 웹사이트가
 가볍게 교정한 판을 필드 가이드 및
-갤러리와 함께 싣고 있습니다{{ cite(id="cyberparadism-field-guide", text="[27]", title="Cyberparadism: Field Guide, 2026") }}.
+갤러리와 함께 싣고 있습니다{{ <cite id="cyberparadism-field-guide" text="[27]" title="Cyberparadism: Field Guide, 2026" /> }}.
 선언은 앨런 케이의 제사(題詞), <em>「미래를 예측하는 가장 좋은 방법은 그것을
 발명하는 것이다」</em>로 시작하며, 자신의 어조에 대해 명시적입니다. *「이것은 정치적이거나
 경제적인 선언이 아니다. 이는 사이버파라디즘과 그 파생물의 미학적 원칙을
@@ -230,7 +232,7 @@ Personal Aesthetics Wiki는 인터넷 태생의 미학을 커뮤니티가 편집
 그것과 통합되어야 한다는 이 운동 특유의 요구를 담고 있습니다. 책임은 거대한
 기술적 힘의 윤리적 비용을 저울질합니다. 그리고 단순함은 미니멀리즘을
 양식이 아니라 디자인 원리로 다룹니다. 선언은 이 법칙들이 <em>「본질상
-위계적인 것이 아니라 하나의 전체를 이루는 상호 보완적인 면들」</em>이라고 강조합니다{{ footnote(id="2") }}.
+위계적인 것이 아니라 하나의 전체를 이루는 상호 보완적인 면들」</em>이라고 강조합니다{{ <footnote id="2" /> }}.
 이어서 여섯 표징은 법칙들이 실현될 구체적 기술들을 명명합니다.
 「깨끗하고 풍부한 에너지의 성배」로서의 핵융합 에너지,
 지속 가능한 우주 비행을 위한 반중력, 농업과 생태 복원을 위한 합성 생명 공학,
@@ -239,29 +241,29 @@ Personal Aesthetics Wiki는 인터넷 태생의 미학을 커뮤니티가 편집
 
 약 여섯 달 더 오래된 텍스트인 선언은 2023년 11월, 마크 앤드리슨의
 『기술 낙관주의자 선언』(2023년 10월
-16일){{ cite(id="the-techno-optimist-manifesto", text="[3]", title="Andreessen, The Techno-Optimist Manifesto, 2023") }}과의
+16일){{ <cite id="the-techno-optimist-manifesto" text="[3]" title="Andreessen, The Techno-Optimist Manifesto, 2023" /> }}과의
 유사성에 관한 메모를 덧붙였습니다. *「사이버파라디즘 선언을 아주 많이 떠올리게 한다. 한번 살펴보라.」*
 둘 다 앞선 10년의 기술 비관주의에 맞서 명시적 기술 낙관주의로 향한
-2020년대 초의 전환에 속합니다{{ footnote(id="3") }}. 2026년 판은 그 연결을
+2020년대 초의 전환에 속합니다{{ <footnote id="3" /> }}. 2026년 판은 그 연결을
 유지하지만 선을 더 분명히 긋습니다. 앤드리슨의 텍스트는 시장, 에너지, 성장에 관한
 경제적 논증인 반면, 사이버파라디즘은 더 넓고 더 비전적입니다.
 곧 정책적 입장이 아니라 미학이자 문명의 이미지이며, 그 중심에는
 자연, 형평, 생명의 보존, 그리고 테라포밍과 우주 개척이라는 긴 지평이
 있습니다.
 
-{{ figure(src="wiki/cyberparadism-atrium-garden", alt="계단식 공중 정원, 중앙의 나무, 반사하는 물이 있는 햇빛 가득한 거대한 실내 아트리움과 한가로이 쉬는 사람들. 사이버파라디즘의 실내.", caption="사이버파라디즘적 구조물의 내부. 건물이 정원과 사람 모두의 서식지가 되는 바이오필릭 아트리움.") }}
+{{ <figure src="wiki/cyberparadism-atrium-garden" alt="계단식 공중 정원, 중앙의 나무, 반사하는 물이 있는 햇빛 가득한 거대한 실내 아트리움과 한가로이 쉬는 사람들. 사이버파라디즘의 실내." caption="사이버파라디즘적 구조물의 내부. 건물이 정원과 사람 모두의 서식지가 되는 바이오필릭 아트리움." /> }}
 
 ## 어원과 명명
 
 이 이름은 <em>사이버-</em>와 *파라다이스*를 결합한 것입니다. 접두사는 그리스어
 κυβερνήτης(*kybernētēs*, 「키잡이」)에서 내려왔으며, 노버트
-위너의 『사이버네틱스』(1948){{ cite(id="wiener-cybernetics", text="[4]", title="Wiener, Cybernetics, 1948") }}를 통해 현대에 쓰이게 되었습니다.
+위너의 『사이버네틱스』(1948){{ <cite id="wiener-cybernetics" text="[4]" title="Wiener, Cybernetics, 1948" /> }}를 통해 현대에 쓰이게 되었습니다.
 거기서부터 컴퓨팅의 어휘 전반으로 퍼졌습니다. 윌리엄 깁슨의
-『뉴로맨서』(1984){{ cite(id="gibson-neuromancer", text="[5]", title="Gibson, Neuromancer, 1984 — the cyberspace coinage") }}에서 만들어진 *사이버스페이스*,
+『뉴로맨서』(1984){{ <cite id="gibson-neuromancer" text="[5]" title="Gibson, Neuromancer, 1984 — the cyberspace coinage" /> }}에서 만들어진 *사이버스페이스*,
 이어서 *사이보그*, *사이버네틱*, *사이버펑크*입니다. *파라다이스*는 반대 방향에서 옵니다.
 고대 페르시아어 *paridaida*(「담으로 둘러싼 울타리」)에서 그리스어 παράδεισος(*paradeisos*)를 거쳐 왔으며,
 이는 칠십인역이
-{% libref(book="genesis-woh", chapter=2, verse=8) %}창세기 2:8{% end %}의 [에덴](../eden/) 동산을 옮기는 데 쓴 말입니다{{ footnote(id="4") }}.
+{% <libref book="genesis-woh" chapter={2} verse={8}> %}창세기 2:8{% </libref> %}의 [에덴](../eden/) 동산을 옮기는 데 쓴 말입니다{{ <footnote id="4" /> }}.
 따라서 이 합성어는 「사이버네틱 낙원」으로 읽힙니다. 곧 동산을 가리키는 가장 오래된 말을
 기계 시대에 맞춘 것입니다. 선언은 다른 이름들, 곧
 *사이버 파라다이스*, *사이버제네시스*, *네오제네시스*를 기록하는데, 이들은 각각 공간적,
@@ -270,7 +272,7 @@ Personal Aesthetics Wiki는 인터넷 태생의 미학을 커뮤니티가 편집
 ## 미학과 계보
 
 사이버파라디즘의 이미지에는 알아볼 수 있는 문법이 있으며, 2026년 필드 가이드가
-이를 정리합니다{{ cite(id="cyberparadism-field-guide", text="[27]", title="Cyberparadism: Field Guide — visual language, shape language, palette") }}.
+이를 정리합니다{{ <cite id="cyberparadism-field-guide" text="[27]" title="Cyberparadism: Field Guide — visual language, shape language, palette" /> }}.
 환경은 야생적이거나 울창하거나 지질학적으로 극적이며 화면의 대부분을 차지합니다.
 건조된 세계는 그 안의 작고 경계 지어진 고립 지역으로, 도시가 아니라 캠퍼스, 정원,
 돔, 환초, 테라스입니다. 기술은 성숙하고 조용한 것으로 읽히며,
@@ -285,30 +287,30 @@ Personal Aesthetics Wiki는 인터넷 태생의 미학을 커뮤니티가 편집
 한 장면에 많아야 한 번 쓰이는 단 하나의 선명한 강조색 폴리(folly)가 있습니다.
 배경은 해안과 석호에서 고원의 골짜기와 닫힌 아트리움을 거쳐 구름 위의 플랫폼과
 외계 행성의 개척지에 이릅니다. 이 외양은 실재하는 디자인 전통들의 계보에 기댑니다.
-버크민스터 풀러의 지오데식과 「우주선 지구호」{{ cite(id="fuller-spaceship-earth", text="[6]", title="Fuller, Operating Manual for Spaceship Earth, 1969") }},
-프라이 오토의 인장 구조물{{ cite(id="otto-hangende-dach", text="[7]", title="Otto, Das Hängende Dach, 1954") }},
-파올로 솔레리의 아콜로지{{ cite(id="soleri-arcology", text="[8]", title="Soleri, Arcology: The City in the Image of Man, 1969") }},
-그리고 재닌 베니어스 이후의 생체 모방 전통{{ cite(id="benyus-biomimicry", text="[9]", title="Benyus, Biomimicry, 1997") }}이며, 디스토피아적 반대편의 동요와 희소성보다
+버크민스터 풀러의 지오데식과 「우주선 지구호」{{ <cite id="fuller-spaceship-earth" text="[6]" title="Fuller, Operating Manual for Spaceship Earth, 1969" /> }},
+프라이 오토의 인장 구조물{{ <cite id="otto-hangende-dach" text="[7]" title="Otto, Das Hängende Dach, 1954" /> }},
+파올로 솔레리의 아콜로지{{ <cite id="soleri-arcology" text="[8]" title="Soleri, Arcology: The City in the Image of Man, 1969" /> }},
+그리고 재닌 베니어스 이후의 생체 모방 전통{{ <cite id="benyus-biomimicry" text="[9]" title="Benyus, Biomimicry, 1997" /> }}이며, 디스토피아적 반대편의 동요와 희소성보다
 평온과 공동의 목적을 귀하게 여깁니다.
 
-그 반대편은 이 운동이 대조물로 선언한 사이버펑크입니다{{ footnote(id="5") }}.
+그 반대편은 이 운동이 대조물로 선언한 사이버펑크입니다{{ <footnote id="5" /> }}.
 사이버파라디즘은 *사이버-* 접두사를 유지하고 내용을 뒤집어,
 기업 디스토피아를 통합된 풍요로 바꿉니다. 둘 사이에 더 가까운 친척들이 있습니다.
 **사이버프렙**은 사이버펑크에 대한 깨끗하고 낙관적인 반대 흐름을 제공하며,
 Personal Aesthetics Wiki는 사이버파라디즘을 그 하위 범주로 분류합니다.
 차이는 야생인데, 사이버프렙은 야생을 요구하지 않습니다. 닐 스티븐슨의 『다이아몬드 시대』
-(1995){{ cite(id="stephenson-diamond-age", text="[12]", title="Stephenson, The Diamond Age, 1995") }}와 그 동류의 **포스트 사이버펑크**는
+(1995){{ <cite id="stephenson-diamond-age" text="[12]" title="Stephenson, The Diamond Age, 1995" /> }}와 그 동류의 **포스트 사이버펑크**는
 첨단 기술이 사회에 무엇을 하는지에 대한 성숙한 주의를, 유토피아나 디스토피아로
 무너지지 않은 채 제공합니다. 그리고 가장 가까운 사촌인 **솔라펑크**는
-『솔라펑크』(2018){{ cite(id="solarpunk-anthology-2018", text="[23]", title="Solarpunk, World Weaver Press, 2018") }},
-『선볼트』(2017){{ cite(id="sunvault-anthology", text="[24]", title="Sunvault: Stories of Solarpunk and Eco-Speculation, 2017") }},
-『다종 도시』(2021){{ cite(id="multispecies-cities-anthology", text="[25]", title="Multispecies Cities: Solarpunk Urban Futures, 2021") }} 같은 선집들이 이끌며,
+『솔라펑크』(2018){{ <cite id="solarpunk-anthology-2018" text="[23]" title="Solarpunk, World Weaver Press, 2018" /> }},
+『선볼트』(2017){{ <cite id="sunvault-anthology" text="[24]" title="Sunvault: Stories of Solarpunk and Eco-Speculation, 2017" /> }},
+『다종 도시』(2021){{ <cite id="multispecies-cities-anthology" text="[25]" title="Multispecies Cities: Solarpunk Urban Futures, 2021" /> }} 같은 선집들이 이끌며,
 생태적 헌신과 자연과 기술의 통합이라는 어휘를 제공합니다.
 사이버파라디즘이 솔라펑크와 다른 점은 주로 규모와 기술적 어조입니다.
 솔라펑크가 지역적이고 저기술적인 쪽으로 기우는 반면, 사이버파라디즘은 핵융합,
 자동화, 그리고 우주적 개척지를 받아들입니다.
 
-{{ figure(src="wiki/cyberparadism-forest-pods", alt="굽은 보행로로 이어진, 오래된 숲의 우듬지 사이의 구형과 돔형 주거 포드. 나무들과 조화를 이루는 사이버파라디즘의 숲 정착지.", caption="숲에 깃든 정착지. 나무를 뚫고 지은 것이 아니라 나무를 둘러싸고 지은 건축.") }}
+{{ <figure src="wiki/cyberparadism-forest-pods" alt="굽은 보행로로 이어진, 오래된 숲의 우듬지 사이의 구형과 돔형 주거 포드. 나무들과 조화를 이루는 사이버파라디즘의 숲 정착지." caption="숲에 깃든 정착지. 나무를 뚫고 지은 것이 아니라 나무를 둘러싸고 지은 건축." /> }}
 
 ## Wheel of Heaven의 독해
 
@@ -326,7 +328,7 @@ Personal Aesthetics Wiki는 사이버파라디즘을 그 하위 범주로 분류
 [루시퍼](../lucifer/) 분파는, 이 미학이 지금 미래로 그리는 조건을 만들어 냈습니다.
 [영원자들의 행성](../elohim-home-planet/), 곧 [라엘](../rael/)이
 그의 접촉 기록에서 묘사하는 엘로힘의 본국
-행성{{ cite(id="les-extra-terrestres-m-ont-emmen-sur-leur-plan-te", text="[26]", title="Vorilhon, Les Extra-Terrestres m'ont emmené sur leur planète, 1975") }}이
+행성{{ <cite id="les-extra-terrestres-m-ont-emmen-sur-leur-plan-te" text="[26]" title="Vorilhon, Les Extra-Terrestres m'ont emmené sur leur planète, 1975" /> }}이
 둘째입니다. 생물학과 기술이 통합되고, 수명이 매우 길며, 협동적 질서를 갖춘
 탈희소성 문명으로서, 모든 사이버파라디즘 원칙의 행성 규모의 성숙한 형태입니다.
 **물병자리 시대의 문턱**이 셋째입니다. 인류가 그 기술을 상속하고, 그 조건을
@@ -340,10 +342,10 @@ Personal Aesthetics Wiki는 사이버파라디즘을 그 하위 범주로 분류
 묘사합니다. 사이버파라디즘 자체는 계명이 아닙니다. 그것은 정경을 전혀 알지 못하는
 문화가 그럼에도 같은 목적지를 알아보는 미학이며, 코퍼스는 이를
 [이중 서명](../doubled-signature/)의 한 사례, 곧 물병자리 시대의 문화가 그 출처를 댈 수
-없는 기억을 되찾는 양상으로 읽습니다{{ footnote(id="6") }}. 이 독해에서 엘로힘 문명은 그 자체로
+없는 기억을 되찾는 양상으로 읽습니다{{ <footnote id="6" /> }}. 이 독해에서 엘로힘 문명은 그 자체로
 사이버파라디즘적이며, 현대의 사이버파라디즘은 그 먼 문화적 메아리입니다.
 
-{{ figure(src="wiki/cyberparadism-orbital-habitat", alt="머리 위로 휘어 오르는 회전 궤도 거주지의 푸른 내부, 그 안쪽 표면을 따라 이어진 정원과 호수, 거대한 창 너머로 보이는 푸른 행성. 우주적·문명적 사이버파라디즘.", caption="영원자들의 행성의 어조. 살아 있는 풍경 전체를 우주로 실어 나르는 회전 궤도 거주지.") }}
+{{ <figure src="wiki/cyberparadism-orbital-habitat" alt="머리 위로 휘어 오르는 회전 궤도 거주지의 푸른 내부, 그 안쪽 표면을 따라 이어진 정원과 호수, 거대한 창 너머로 보이는 푸른 행성. 우주적·문명적 사이버파라디즘." caption="영원자들의 행성의 어조. 살아 있는 풍경 전체를 우주로 실어 나르는 회전 궤도 거주지." /> }}
 
 ## 비교의 흐름
 
@@ -360,15 +362,15 @@ Personal Aesthetics Wiki는 사이버파라디즘을 그 하위 범주로 분류
 디아만디스와 코틀러의 풍요론은 기술적 자신감을 공유하지만, 그것을 생태적 통합이
 아니라 성장 그 자체로 밀어붙이며, 바로 그 지점에서 사이버파라디즘은 그들과
 갈라집니다. 픽션에서 이 비전은 더 오래되었고 흔히 더 온전합니다. 화폐 없는
-*스타트렉*의 연방{{ cite(id="star-trek-tng", text="[14]", title="Star Trek: The Next Generation, 1987–1994") }},
-이언 M. 뱅크스의 탈희소성 컬처{{ cite(id="banks-culture-series", text="[10]", title="Banks, The Culture series, 1987–2012") }}, 그리고 어슐러 K. 르
-귄의 협동적 아나레스{{ cite(id="le-guin-dispossessed", text="[11]", title="Le Guin, The Dispossessed, 1974") }}는 각각 그 성숙한 판본을 그려 내며,
-토머스 모어의 『유토피아』(1516){{ cite(id="mores-utopia", text="[13]", title="More, Utopia, 1516") }}가 이 전통 전체의 첫머리에서 그렇게 합니다.
-미야자키 하야오의 영화들, 곧 『바람계곡의 나우시카』{{ cite(id="miyazaki-nausicaa", text="[15]", title="Miyazaki, Nausicaä of the Valley of the Wind, 1984") }},
-『천공의 성 라퓨타』{{ cite(id="miyazaki-castle-in-the-sky", text="[16]", title="Miyazaki, Castle in the Sky, 1986") }},
-『원령공주』{{ cite(id="miyazaki-princess-mononoke", text="[17]", title="Miyazaki, Princess Mononoke, 1997") }}, 그리고 픽사의
-『월-E』{{ cite(id="wall-e", text="[18]", title="WALL-E, Pixar, 2008") }}와 브래드 버드의
-『투모로우랜드』{{ cite(id="tomorrowland-film", text="[19]", title="Tomorrowland, 2015") }}는 기술과 회복된 자연의 같은 화해를
+*스타트렉*의 연방{{ <cite id="star-trek-tng" text="[14]" title="Star Trek: The Next Generation, 1987–1994" /> }},
+이언 M. 뱅크스의 탈희소성 컬처{{ <cite id="banks-culture-series" text="[10]" title="Banks, The Culture series, 1987–2012" /> }}, 그리고 어슐러 K. 르
+귄의 협동적 아나레스{{ <cite id="le-guin-dispossessed" text="[11]" title="Le Guin, The Dispossessed, 1974" /> }}는 각각 그 성숙한 판본을 그려 내며,
+토머스 모어의 『유토피아』(1516){{ <cite id="mores-utopia" text="[13]" title="More, Utopia, 1516" /> }}가 이 전통 전체의 첫머리에서 그렇게 합니다.
+미야자키 하야오의 영화들, 곧 『바람계곡의 나우시카』{{ <cite id="miyazaki-nausicaa" text="[15]" title="Miyazaki, Nausicaä of the Valley of the Wind, 1984" /> }},
+『천공의 성 라퓨타』{{ <cite id="miyazaki-castle-in-the-sky" text="[16]" title="Miyazaki, Castle in the Sky, 1986" /> }},
+『원령공주』{{ <cite id="miyazaki-princess-mononoke" text="[17]" title="Miyazaki, Princess Mononoke, 1997" /> }}, 그리고 픽사의
+『월-E』{{ <cite id="wall-e" text="[18]" title="WALL-E, Pixar, 2008" /> }}와 브래드 버드의
+『투모로우랜드』{{ <cite id="tomorrowland-film" text="[19]" title="Tomorrowland, 2015" /> }}는 기술과 회복된 자연의 같은 화해를
 대중 영화로 가져갑니다. 프레임워크는 이것들을 독립적으로 도달한, 하나의 가능성에 대한
 수렴하는 인식으로 읽습니다. 프레임워크 고유의 주장은 그것이 널리 공유하는 풍요가 아니라,
 그 기억이 어디에서 오는지에 대한 설명입니다.
@@ -380,11 +382,11 @@ Personal Aesthetics Wiki는 사이버파라디즘을 그 하위 범주로 분류
 고르지 않습니다. 핵융합, 반중력, 보편적 분자 제조는 달성된 기술이 아니라
 여전히 가설이며, 그림은 그것들이 도래하리라는 입증이 아닙니다. 미학으로서
 사이버파라디즘은 또한 자신의 약속들과 분리될 수 있습니다. 그 실질 없이 그 표면만
-걸칠 수 있다는 것입니다. 두 영화가 이 점을 반증으로 보여 줍니다. 『엘리시움』(2013){{ cite(id="elysium-film", text="[21]", title="Elysium, dir. Neill Blomkamp, 2013") }}은
+걸칠 수 있다는 것입니다. 두 영화가 이 점을 반증으로 보여 줍니다. 『엘리시움』(2013){{ <cite id="elysium-film" text="[21]" title="Elysium, dir. Neill Blomkamp, 2013" /> }}은
 한 고립 지역을 위한 호화로운 궤도 낙원을 세우고 그 아래 행성은
 희소성 속에 버려 두는데, 이는 형평의 법칙에 대한 명백한 위반 위에 덧씌운 사이버파라디즘적 외양입니다.
-『쥬라기 월드』(2015){{ cite(id="jurassic-world", text="[20]", title="Jurassic World, dir. Colin Trevorrow, 2015") }}와, 더 조용한 음조로
-『오블리비언』(2013){{ cite(id="oblivion-film", text="[22]", title="Oblivion, dir. Joseph Kosinski, 2013") }}은 조화로운 기술의
+『쥬라기 월드』(2015){{ <cite id="jurassic-world" text="[20]" title="Jurassic World, dir. Colin Trevorrow, 2015" /> }}와, 더 조용한 음조로
+『오블리비언』(2013){{ <cite id="oblivion-film" text="[22]" title="Oblivion, dir. Joseph Kosinski, 2013" /> }}은 조화로운 기술의
 표면을 붕괴와 은폐의 이야기에 붙입니다. 운동의 내부에서 읽으면
 이것들은 경고의 사례, 곧 법칙 없는 미학이 그것이 응답하려는
 디스토피아를 낳는다는 증거입니다.

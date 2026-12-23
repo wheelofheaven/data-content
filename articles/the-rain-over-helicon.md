@@ -79,7 +79,7 @@ workshop of poetry, not merely its store of stories. Chronology supplies a
 direction; archaeology supplies occasions of contact. None of these pieces is
 equally certain, and few reveal the exact traveller who carried a tale. Taken
 together, they make archaic Greece visible inside an interconnected eastern
-Mediterranean world.{{ footnote(id="1") }}
+Mediterranean world.{{ <footnote id="1" /> }}
 
 That method also sets a discipline for Wheel of Heaven. The documented
 movement of stories must be stated before any deeper reading of those stories
@@ -157,7 +157,7 @@ in place of Zeus has its own Greek ritual afterlife. Hesiod reorganises the
 story around Gaia's counsel, Zeus's justice, and the stable order of Olympus.
 The Greek poem is not a damaged Hittite tablet. It is a Greek theogony built
 with inherited and received materials. At the chapter's end, West calls the
-result “a truly extraordinary accumulation of oriental materials.”{{ footnote(id="2") }}
+result “a truly extraordinary accumulation of oriental materials.”{{ <footnote id="2" /> }}
 
 That is the strongest footing in the whole debate: dependence with
 transformation. A useful argument about Near Eastern influence should begin
@@ -240,7 +240,7 @@ asks the Muse to sing of a far-wandering man who saw the cities and learned
 the minds of many people, suffered at sea, and struggled for return. The
 Standard Babylonian *Gilgamesh* opens with a man whose knowledge comes from
 seeing everything, uncovering what was hidden, and bringing back intelligence
-from before the Flood.{{ footnote(id="3") }} The two beginnings introduce
+from before the Flood.{{ <footnote id="3" /> }} The two beginnings introduce
 heroes defined by travel, suffering, knowledge, and return from a boundary
 ordinary people do not cross.
 
@@ -344,18 +344,18 @@ Everything above belongs to the direct layer of this article: comparative
 philology, literary history, and plausible human transmission, with
 confidence graded inside each. What follows changes evidential category. It
 is `speculative` and `framework`, endorsed by Wheel of Heaven and by no
-mainstream discipline.{{ footnote(id="4") }}
+mainstream discipline.{{ <footnote id="4" /> }}
 
 The canonical anchor is concise. In
-{% libref(book="the-book-which-tells-the-truth", chapter=5, verse=54) %}TBWTT 5:54{% end %},
-Greece appears among regions where the {% wiki(slug="elohim") %}Elohim{% end %}
+{% <libref book="the-book-which-tells-the-truth" chapter={5} verse={54}> %}TBWTT 5:54{% </libref> %},
+Greece appears among regions where the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}
 maintained bases, with the added statement that its mythology contains
 testimonies. Claim 0004 develops one possible content for that statement: the
 succession of heaven, the divine wars, the assembly, divine-human unions, and
 the punished transfer of knowledge are read as transformed memory of the
-{% wiki(slug="theomachy") %}Council–Serpentine conflict{% end %}. {% claim(type="framework", id="woh-claim-0007") %}Claim 0007
+{% <wiki slug="theomachy"> %}Council–Serpentine conflict{% </wiki> %}. {% <claim type="framework" id="woh-claim-0007"> %}Claim 0007
 places Greece within the wider sphere of activity whose centre of gravity the
-canon locates in the Near East.{% end %}
+canon locates in the Near East.{% </claim> %}
 
 West changes the conditions under which that reading can be made. A Greek
 parallel cannot be treated as an independent second witness when scholarship
@@ -381,10 +381,10 @@ The distinction yields three constraints:
 - No documented trade route becomes a canonical mechanism. The stories moved
   through people; the framework makes no rival claim about their journey.
 
-{% claim(type="speculative", id="woh-claim-0004") %}On Wheel of Heaven's reading, the strongest candidate for retained memory is
+{% <claim type="speculative" id="woh-claim-0004"> %}On Wheel of Heaven's reading, the strongest candidate for retained memory is
 the architecture, not the costume: a governing assembly divided by policy,
 conflict between divine factions, a succession of ruling orders, intervention
-in human development, and punishment for unauthorised disclosure.{% end %} Even there,
+in human development, and punishment for unauthorised disclosure.{% </claim> %} Even there,
 literary transmission and social projection remain sufficient alternatives.
 The framework has not yet produced a textual particular that they cannot
 explain.
@@ -433,8 +433,8 @@ The case for Near Eastern influence survives because it is larger than its
 most famous parallels and more careful than its slogan. Hesiod and Kumarbi
 provide an articulated dependence case. The combat traditions show a mobile
 family whose differences remain legible. Poetic procedure and diction reveal
-contact inside the craft. {% claim(type="direct", id="woh-claim-0005") %}The *Odyssey* and *Gilgamesh* disclose a strong
-narrative relationship without collapsing their heroes.{% end %} Archaeology and
+contact inside the craft. {% <claim type="direct" id="woh-claim-0005"> %}The *Odyssey* and *Gilgamesh* disclose a strong
+narrative relationship without collapsing their heroes.{% </claim> %} Archaeology and
 social history supply several corridors, while refusing us the itinerary of
 each tale.
 
@@ -453,6 +453,6 @@ the weather remains the question.
 
 - [*The World Behind the Odyssey*](/articles/the-world-behind-the-odyssey/) — the first article: oral composition, Bronze Age memory, and the divine world Homer assumes.
 - [*The East Face of Homer*](/articles/the-east-face-of-homer/) — the second article: the eastern corridor, the limits of literary borrowing, and the canon's two Greek engagements.
-- The {% wiki(slug="theomachy") %}Theomachy{% end %} entry compares the divine-combat family across traditions.
+- The {% <wiki slug="theomachy"> %}Theomachy{% </wiki> %} entry compares the divine-combat family across traditions.
 - The [Theogony](/library/theogony-woh/) and the [Gilgamesh flood tablet](/library/gilgamesh-woh/) are available in the corpus's own translations.
 - The [Theomachy Cross-References](/datasets/theomachy-crossrefs/) dataset exposes the comparison layer passage by passage.

@@ -24,14 +24,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "在各文化中被赋予宗教、宇宙论或形而上学意义的几何形式、比例与尺度之总体；既涵盖圣建筑中有据可查的跨文化几何比例运用，也涵盖认为这些形式本身承载内在意义的诠释传统"
-principal_geometric_forms = "黄金比例（φ ≈ 1.618）；柏拉图立体；鱼形光轮（vesica piscis）；生命之花；生命之树／塞非罗特图；室利延陀罗；曼荼罗；化圆为方；π 与 √2／√3 的关系；和谐比例"
-historical_roots = "毕达哥拉斯（约公元前 570–495 年）；柏拉图（约公元前 428–348 年；《蒂迈欧篇》）；维特鲁威（约公元前 80–15 年；*De Architectura*）；赫尔墨斯传统；欧几里得；中世纪经院与大教堂建造者传统；文艺复兴时期的复兴（帕乔利、达·芬奇）"
-modern_revival = "神智学（布拉瓦茨基）；人智学（施泰纳）；Schwaller de Lubicz（埃及象征学）；Robert Lawlor；Keith Critchlow；John Michell；Drunvalo Melchizedek；Leonora Leet；Randall Carlson"
-corpus_position = "接受圣建筑中有据可查的跨文化几何比例运用，以及特定形式的宗教象征用法；对神秘主义的神圣几何传统作描述性讨论，而不采纳其最强的形而上因果主张；借沃里隆与桑迪的源材料解读特定的、由联盟传授的几何内容"
-principal_corpus_engagement = "雷尔派无限符号（大卫之星 + 卐字）；会幕与约柜的比例规格；桑迪对柏拉图 *Timaeus* 35b 数理—几何内容的分析；被解读为所传授传统之一部分的跨文化几何—象征内容"
-distinguished_from = "纯数学（不带宗教承诺的几何内容）；建筑学（结构与美学上的运用）；装饰性几何艺术（不带宗教框架的纹饰）；最强的「影响意识的几何」主张（作描述性讨论，不予采纳）"
-status_in_framework = "在多个层面上加以讨论；有据可查的跨文化模式被视为真实存在；联盟传授的解读作为一种有所保留的解释框架提出，与共同认知说和传播说并列，而非既定事实"
+rows = [
+    ["type", "在各文化中被赋予宗教、宇宙论或形而上学意义的几何形式、比例与尺度之总体；既涵盖圣建筑中有据可查的跨文化几何比例运用，也涵盖认为这些形式本身承载内在意义的诠释传统"],
+    ["principal_geometric_forms", "黄金比例（φ ≈ 1.618）；柏拉图立体；鱼形光轮（vesica piscis）；生命之花；生命之树／塞非罗特图；室利延陀罗；曼荼罗；化圆为方；π 与 √2／√3 的关系；和谐比例"],
+    ["historical_roots", "毕达哥拉斯（约公元前 570–495 年）；柏拉图（约公元前 428–348 年；《蒂迈欧篇》）；维特鲁威（约公元前 80–15 年；*De Architectura*）；赫尔墨斯传统；欧几里得；中世纪经院与大教堂建造者传统；文艺复兴时期的复兴（帕乔利、达·芬奇）"],
+    ["modern_revival", "神智学（布拉瓦茨基）；人智学（施泰纳）；Schwaller de Lubicz（埃及象征学）；Robert Lawlor；Keith Critchlow；John Michell；Drunvalo Melchizedek；Leonora Leet；Randall Carlson"],
+    ["corpus_position", "接受圣建筑中有据可查的跨文化几何比例运用，以及特定形式的宗教象征用法；对神秘主义的神圣几何传统作描述性讨论，而不采纳其最强的形而上因果主张；借沃里隆与桑迪的源材料解读特定的、由联盟传授的几何内容"],
+    ["principal_corpus_engagement", "雷尔派无限符号（大卫之星 + 卐字）；会幕与约柜的比例规格；桑迪对柏拉图 *Timaeus* 35b 数理—几何内容的分析；被解读为所传授传统之一部分的跨文化几何—象征内容"],
+    ["distinguished_from", "纯数学（不带宗教承诺的几何内容）；建筑学（结构与美学上的运用）；装饰性几何艺术（不带宗教框架的纹饰）；最强的「影响意识的几何」主张（作描述性讨论，不予采纳）"],
+    ["status_in_framework", "在多个层面上加以讨论；有据可查的跨文化模式被视为真实存在；联盟传授的解读作为一种有所保留的解释框架提出，与共同认知说和传播说并列，而非既定事实"],
+]
 +++
 
 **Sacred Geometry** is the body of geometric forms, ratios, and proportions to
@@ -50,9 +52,9 @@ each should be handled. That specific ratios recur in sacred buildings and
 diagrams is well supported by architectural history and mathematical analysis.
 That those forms possess intrinsic metaphysical power, or encode a hidden
 universal wisdom, is a far stronger claim with far weaker support. The
-[Wheel of Heaven](../wheel-of-heaven/) {% claim(type="inferred", id="woh-claim-0058") %}framework accepts the documented pattern,
+[Wheel of Heaven](../wheel-of-heaven/) {% <claim type="inferred" id="woh-claim-0058"> %}framework accepts the documented pattern,
 engages the esoteric tradition as an adjacent body of scholarship, and reserves
-judgement on the strongest metaphysical claims{% end %} — while adding one reading of its
+judgement on the strongest metaphysical claims{% </claim> %} — while adding one reading of its
 own, offered as a working hypothesis rather than as fact: that part of the shared
 geometric knowledge was taught to early cultures rather than discovered
 independently.

@@ -26,16 +26,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "ラエルの社会経済的教義。1973年12月の接触の際にヤハウェがヴォリロンに伝えた七つの新しい戒めの第二"
-principal_source = "*The Book Which Tells the Truth*(ヴォリロン、1974年)、第6章(The New Commandments)、Humanitarianism と題された節"
-core_articulation = "完全な所有権を廃して49年間の賃借保有とすること。家族の住居を超える相続の廃止。生まれながらの機会の平等と、一生涯における功績に基づく報酬との組み合わせ"
-scriptural_anchor = "レビ記25:8–23(ヨベル)。七の七倍の安息年の周期が、解放の第49年を生む。*'The land shall not be sold for ever: for the land is mine; for ye are strangers and sojourners with me'*(レビ記25:23)"
-position_within_seven_commandments = "第二の新しい戒め。所有と相続の次元であり、ジニオクラシー(統治)、世界政府(調整)、非軍事化(平和)、宗教としての科学(宗教的・文化的)、テレパシーの涵養(認知的)、形而上学的な明確化(教義的)と並ぶ"
-distinguished_from = "資本主義(相続に基づく富の集中を許す)。共産主義(原典はインセンティブの欠如によって失敗したと読む)。主流の人道主義(人道援助の一般的な倫理であり、大文字のHで表されるラエルの教義とは異なる)"
-parallel_contemporary_articulations = "Steiner-Vallentyne left-libertarian school (Hillel Steiner, Peter Vallentyne); Georgism (Henry George); Freiwirtschaft (Silvio Gesell); property-owning democracy (Rawls, Anderson); inheritance-reform scholarship (Piketty); Universal Basic Income (UBI) movement"
-parallel_cross_cultural_traditions = "ヘブライのヨベル(レビ記25章)。初期キリスト教の財産共有(使徒言行録2章、4章)。修道院の共同所有(ベネディクト会、フランシスコ会)。イスラームのザカートとワクフ。仏教のサンガ。先住民の共有財産の伝統。ユートピア的コミューンとイスラエルのキブツ"
-status_in_framework = "ラエルの基礎となる社会経済的教義。七つの新しい戒めの一つ。即時の改革ではなく、水瓶座の時代に向けた方向性"
-principal_corpus_treatment = "*The Book Which Tells the Truth*(ヴォリロン、1974年)、第6章 ― 主要な定式化。その後、より広い新しい戒めの枠組みの中で文脈づけられた"
+rows = [
+    ["type", "ラエルの社会経済的教義。1973年12月の接触の際にヤハウェがヴォリロンに伝えた七つの新しい戒めの第二"],
+    ["principal_source", "*The Book Which Tells the Truth*(ヴォリロン、1974年)、第6章(The New Commandments)、Humanitarianism と題された節"],
+    ["core_articulation", "完全な所有権を廃して49年間の賃借保有とすること。家族の住居を超える相続の廃止。生まれながらの機会の平等と、一生涯における功績に基づく報酬との組み合わせ"],
+    ["scriptural_anchor", "レビ記25:8–23(ヨベル)。七の七倍の安息年の周期が、解放の第49年を生む。*'The land shall not be sold for ever: for the land is mine; for ye are strangers and sojourners with me'*(レビ記25:23)"],
+    ["position_within_seven_commandments", "第二の新しい戒め。所有と相続の次元であり、ジニオクラシー(統治)、世界政府(調整)、非軍事化(平和)、宗教としての科学(宗教的・文化的)、テレパシーの涵養(認知的)、形而上学的な明確化(教義的)と並ぶ"],
+    ["distinguished_from", "資本主義(相続に基づく富の集中を許す)。共産主義(原典はインセンティブの欠如によって失敗したと読む)。主流の人道主義(人道援助の一般的な倫理であり、大文字のHで表されるラエルの教義とは異なる)"],
+    ["parallel_contemporary_articulations", "Steiner-Vallentyne left-libertarian school (Hillel Steiner, Peter Vallentyne); Georgism (Henry George); Freiwirtschaft (Silvio Gesell); property-owning democracy (Rawls, Anderson); inheritance-reform scholarship (Piketty); Universal Basic Income (UBI) movement"],
+    ["parallel_cross_cultural_traditions", "ヘブライのヨベル(レビ記25章)。初期キリスト教の財産共有(使徒言行録2章、4章)。修道院の共同所有(ベネディクト会、フランシスコ会)。イスラームのザカートとワクフ。仏教のサンガ。先住民の共有財産の伝統。ユートピア的コミューンとイスラエルのキブツ"],
+    ["status_in_framework", "ラエルの基礎となる社会経済的教義。七つの新しい戒めの一つ。即時の改革ではなく、水瓶座の時代に向けた方向性"],
+    ["principal_corpus_treatment", "*The Book Which Tells the Truth*(ヴォリロン、1974年)、第6章 ― 主要な定式化。その後、より広い新しい戒めの枠組みの中で文脈づけられた"],
+]
 +++
 
 **Humanitarianism** is, in the Wheel of Heaven framework, the Raëlian doctrine
@@ -44,10 +46,10 @@ of property and inheritance — the second of the seven
 [Claude Vorilhon (Raël)](../rael/) during the December 1973 contact at the
 Puy-de-Lassolas crater and that Vorilhon recorded in
 [*The Book Which Tells the Truth*](../../library/the-book-which-tells-the-truth/)
-(1974). {% claim(type="framework", id="woh-claim-0049") %}Its proposal is stark: outright ownership is abolished in favour of
+(1974). {% <claim type="framework" id="woh-claim-0049"> %}Its proposal is stark: outright ownership is abolished in favour of
 forty-nine-year rental tenures, inheritance ends at the family home, and every
 person begins adult life on roughly equal financial footing, free thereafter to
-be rewarded for their own work rather than their parents'.{% end %} The forty-nine-year
+be rewarded for their own work rather than their parents'.{% </claim> %} The forty-nine-year
 term is not arbitrary — it is drawn directly from the Jubilee of Leviticus 25,
 whose cycle of seven sevens the source names as scriptural precedent.
 

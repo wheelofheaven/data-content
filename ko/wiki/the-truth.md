@@ -25,14 +25,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "*The Book Which Tells the Truth*(1974)의 기초 장. 여러 종교 전통에 신비화된 형태로 보존된, 되찾은 역사적 실재를 가리키는 이 체계의 이름"
-principal_source_anchor = "*Le Livre qui dit la vérité*(*The Book Which Tells the Truth*, 1974), 'The Truth' 장 — 보릴롱의 기초 원전 텍스트"
-framework_definition = "근저에 있는 역사적 실재 — 엘로힘, 세차 시대들에 걸친 그들의 지구 작업, 종교 전통들이 기록한 접촉의 순간들 — 는 보존되었으나 신비화되었고, 원전 텍스트를 어원적·합리적으로 읽음으로써 되찾을 수 있습니다"
-methodological_framework = "'진리의 과학'으로서의 어원학이라는 보릴롱의 방법(종교 어휘의 본래 의미를 되찾음). 히브리어 성경을 읽기 위한 장 상디의 네 조건(성경을 알 것, 우주 비행의 가능성과 한계를 알 것, 현재의 생물학·선사학·역사학·진화론을 갖출 것, '불가해한 것에 의한 설명'을 거부할 것)"
-distinguished_from = "진리가 무엇인지를 분석하는 철학적 진리론(대응설, 정합설, 실용주의, 축소주의)과 구별됩니다. 여기서 '진리'는 인식론적 범주가 아니라 특정한 역사적 내용을 가리킵니다. 대중적 '진실 운동'의 틀과도, 새로운 계시와도 구별되며, 이 체계는 스스로를 복원으로 위치 짓습니다."
-self_positioning = "새로운 계시가 아니라 복원 — 새로운 내용을 받는 것이 아니라 전통들이 보존해 온 것을 다시 짜 맞춤"
-status_in_framework = "기초. 라엘리즘의 원전 텍스트 핵심이자, 코퍼스가 무엇을 되찾는지에 대한 설명"
-principal_corpus_treatment = "*Le Livre qui dit la vérité*(보릴롱, 1974). 방법론에 관해서는 장 상디의 *Ces dieux qui firent le ciel et la terre*(1969)와 *L'ère du Verseau*(1970)"
+rows = [
+    ["type", "*The Book Which Tells the Truth*(1974)의 기초 장. 여러 종교 전통에 신비화된 형태로 보존된, 되찾은 역사적 실재를 가리키는 이 체계의 이름"],
+    ["principal_source_anchor", "*Le Livre qui dit la vérité*(*The Book Which Tells the Truth*, 1974), 'The Truth' 장 — 보릴롱의 기초 원전 텍스트"],
+    ["framework_definition", "근저에 있는 역사적 실재 — 엘로힘, 세차 시대들에 걸친 그들의 지구 작업, 종교 전통들이 기록한 접촉의 순간들 — 는 보존되었으나 신비화되었고, 원전 텍스트를 어원적·합리적으로 읽음으로써 되찾을 수 있습니다"],
+    ["methodological_framework", "'진리의 과학'으로서의 어원학이라는 보릴롱의 방법(종교 어휘의 본래 의미를 되찾음). 히브리어 성경을 읽기 위한 장 상디의 네 조건(성경을 알 것, 우주 비행의 가능성과 한계를 알 것, 현재의 생물학·선사학·역사학·진화론을 갖출 것, '불가해한 것에 의한 설명'을 거부할 것)"],
+    ["distinguished_from", "진리가 무엇인지를 분석하는 철학적 진리론(대응설, 정합설, 실용주의, 축소주의)과 구별됩니다. 여기서 '진리'는 인식론적 범주가 아니라 특정한 역사적 내용을 가리킵니다. 대중적 '진실 운동'의 틀과도, 새로운 계시와도 구별되며, 이 체계는 스스로를 복원으로 위치 짓습니다."],
+    ["self_positioning", "새로운 계시가 아니라 복원 — 새로운 내용을 받는 것이 아니라 전통들이 보존해 온 것을 다시 짜 맞춤"],
+    ["status_in_framework", "기초. 라엘리즘의 원전 텍스트 핵심이자, 코퍼스가 무엇을 되찾는지에 대한 설명"],
+    ["principal_corpus_treatment", "*Le Livre qui dit la vérité*(보릴롱, 1974). 방법론에 관해서는 장 상디의 *Ces dieux qui firent le ciel et la terre*(1969)와 *L'ère du Verseau*(1970)"],
+]
 +++
 
 **The Truth** (French *la Vérité*; Hebrew אֱמֶת, *emet*) is the opening chapter
@@ -72,9 +74,9 @@ without turning it back into myth.
 Its through-line is that the Bible is a human record of contact, garbled by the
 limits of the people who preserved it. The plural noun *Elohim*, conventionally
 rendered "God," is read as a genuine plural — a group, "those who came from the
-sky" — rather than a single deity. {% claim(type="framework", id="woh-claim-0039") %}The Genesis creation days become a compressed
+sky" — rather than a single deity. {% <claim type="framework" id="woh-claim-0039"> %}The Genesis creation days become a compressed
 account of deliberate biological work: a team synthesising plants, animals, and
-finally humanity "in their own image," in laboratories, on a young Earth.{% end %} Adam
+finally humanity "in their own image," in laboratories, on a young Earth.{% </claim> %} Adam
 and Eve are the first successful human results. The tree of knowledge is the
 scientific understanding the creators debated sharing; the Serpent is the faction
 that shared it. The expulsion from the garden is the creators withdrawing the new

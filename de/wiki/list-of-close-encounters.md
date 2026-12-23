@@ -26,16 +26,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Nachschlagekatalog vormoderner berichteter Nahbegegnungen und Himmelserscheinungen"
-scope = "ca. 1460 v. Chr. bis 1499 n. Chr. (vormoderne Zeit, vor der Begegnung mit Amerika und vor der wissenschaftlichen Revolution)"
-principal_source = "Jacques Vallée und Chris Aubeck, *Wonders in the Sky: Unexplained Aerial Objects from Antiquity to Modern Times* (Tarcher/Penguin, 2009)"
-classification_instrument = "J. Allen Hyneks Klassifikation der Nahbegegnungen (CE1–CE5, 1972 und spätere Ergänzungen), auf vormoderne Berichte angewandt als bewusster neo-euhemeristischer Deutungsschritt"
-geographic_coverage = "Mittelmeerraum, Westeuropa, östlicher Mittelmeerraum, Ostasien (besonders China und Japan), Naher Osten, mit spärlicher Abdeckung Amerikas (vor 1492) und Afrikas südlich der Sahara"
-total_entries = "Etwa 130 berichtete Begegnungen über den Zeitraum von ca. 3000 Jahren"
-catalogue_columns = "Begegnung; Jahr; Ort; Beschreibung (verbindet den berichteten Inhalt, wo zutreffend, mit der Lesart des Rahmens); Hynek-Klassifikation, soweit bestimmbar"
-companion_catalogues = "[Liste der Mytheme und mythologischen Motive](../list-of-mythemes-and-mythological-motifs/); [Liste megalithischer Stätten](../list-of-megalithic-sites/)"
-framework_position = "Die katalogisierten Begegnungen bewahren die dokumentierte historische Überlieferung operativer Präsenz der Elohim und verwandter Präsenz auf der Erde in der Zeit nach Eden; die kulturübergreifende phänomenologische Kontinuität wird als Beleg für ein einheitliches Phänomen gelesen, nicht als folkloristischer Zufall oder parallele Erfindung"
-caveat = "Die Verlässlichkeit der Quellen schwankt zwischen den Einträgen erheblich; viele Begegnungen sind nur in einzelnen späten Chroniken oder in literarischen Zusammenhängen erhalten, in denen die Grenze zwischen Bericht und Ausschmückung unklar ist; der Katalog gibt die Berichte so wieder, wie sie überliefert sind, und kennzeichnet die Lesarten des Rahmens gesondert"
+rows = [
+    ["type", "Nachschlagekatalog vormoderner berichteter Nahbegegnungen und Himmelserscheinungen"],
+    ["scope", "ca. 1460 v. Chr. bis 1499 n. Chr. (vormoderne Zeit, vor der Begegnung mit Amerika und vor der wissenschaftlichen Revolution)"],
+    ["principal_source", "Jacques Vallée und Chris Aubeck, *Wonders in the Sky: Unexplained Aerial Objects from Antiquity to Modern Times* (Tarcher/Penguin, 2009)"],
+    ["classification_instrument", "J. Allen Hyneks Klassifikation der Nahbegegnungen (CE1–CE5, 1972 und spätere Ergänzungen), auf vormoderne Berichte angewandt als bewusster neo-euhemeristischer Deutungsschritt"],
+    ["geographic_coverage", "Mittelmeerraum, Westeuropa, östlicher Mittelmeerraum, Ostasien (besonders China und Japan), Naher Osten, mit spärlicher Abdeckung Amerikas (vor 1492) und Afrikas südlich der Sahara"],
+    ["total_entries", "Etwa 130 berichtete Begegnungen über den Zeitraum von ca. 3000 Jahren"],
+    ["catalogue_columns", "Begegnung; Jahr; Ort; Beschreibung (verbindet den berichteten Inhalt, wo zutreffend, mit der Lesart des Rahmens); Hynek-Klassifikation, soweit bestimmbar"],
+    ["companion_catalogues", "[Liste der Mytheme und mythologischen Motive](../list-of-mythemes-and-mythological-motifs/); [Liste megalithischer Stätten](../list-of-megalithic-sites/)"],
+    ["framework_position", "Die katalogisierten Begegnungen bewahren die dokumentierte historische Überlieferung operativer Präsenz der Elohim und verwandter Präsenz auf der Erde in der Zeit nach Eden; die kulturübergreifende phänomenologische Kontinuität wird als Beleg für ein einheitliches Phänomen gelesen, nicht als folkloristischer Zufall oder parallele Erfindung"],
+    ["caveat", "Die Verlässlichkeit der Quellen schwankt zwischen den Einträgen erheblich; viele Begegnungen sind nur in einzelnen späten Chroniken oder in literarischen Zusammenhängen erhalten, in denen die Grenze zwischen Bericht und Ausschmückung unklar ist; der Katalog gibt die Berichte so wieder, wie sie überliefert sind, und kennzeichnet die Lesarten des Rahmens gesondert"],
+]
 +++
 
 This entry catalogues reported close encounters with aerial phenomena and their occupants across the pre-modern period, from approximately 1460 BCE through 1499 CE. The catalogue follows the cataloguing work of **Jacques Vallée and Chris Aubeck** in *Wonders in the Sky: Unexplained Aerial Objects from Antiquity to Modern Times* (Tarcher/Penguin, 2009), the principal contemporary scholarly compilation of pre-modern reports, which examines approximately 500 pre-1880 incidents drawn from chronicles, religious texts, military histories, monastic annals, and other documentary sources.

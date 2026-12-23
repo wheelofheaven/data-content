@@ -25,20 +25,22 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "米軍の6番目にして最も新しい軍種。2019年12月20日創設。空軍省の下で活動する。宇宙領域における軍事作戦に焦点を当てた任務"
-establishment_date = "2019年12月20日、ドナルド・トランプ大統領が署名した2020会計年度国防権限法によって"
-predecessor = "Air Force Space Command (1982-2019; subsumed into USSF)"
-parent_department = "空軍省(海軍省の下にある米海兵隊と並行する位置づけ)"
-principal_commands = "宇宙作戦コマンド(SpOC)、宇宙システム・コマンド(SSC)、宇宙訓練即応コマンド(STARCOM)"
-service_member_designation = "ガーディアン(2020年12月18日採用)"
-principal_missions = "衛星運用。ミサイル警戒およびミサイル防衛支援。宇宙状況把握。GPS運用。攻勢的・防御的宇宙作戦。宇宙領域把握"
-fy2024_budget = "約300億ドル(2020年の創設時の154億ドルから増加)"
-international_parallels = "ロシアのVKS宇宙軍(2015年)。中国の人民解放軍航空宇宙部隊(2024年、2015年創設の人民解放軍戦略支援部隊から再編)。フランスの Commandement de l'espace(2019年)。英国の宇宙コマンド(2021年)"
-bipartisan_continuity = "第一次トランプ政権(2017–2021年)の下で創設。バイデン政権(2021–2025年)の下で維持・拡大。第二次トランプ政権(2025年–現在)の下で継続"
-uap_disclosure_intersection = "2017–2024年のUAP開示の波の中で創設された。その宇宙領域把握の任務はUAP探知能力と重なるが、コーパスはこの創設を開示の準備ではなく通常の軍事再編として読む"
-corpus_position = "文書で確認される主流の軍事的展開であり、記述的に取り組む。この軍種をUAP回収と結びつける代替的UFO研究の「秘密宇宙計画」の主張は推測的と位置づけられ、文書による裏づけを欠く。ラエルの正典は宇宙軍を主要な内容として扱わない"
-distinguished_from = "NASA(民間の宇宙機関)。2019年以前に宇宙で活動していた米軍の各軍種。より広いUAPの隠蔽と開示の問題(地球外生物学の軍による隠蔽の項目で扱う)"
-status_in_framework = "枠組みとの関わりが薄い、文書で確認される現代の展開。正典にとっては周辺的であり、開示の問題に対する正典自身の答えは、いかなる軍種でもなく大使館である"
+rows = [
+    ["type", "米軍の6番目にして最も新しい軍種。2019年12月20日創設。空軍省の下で活動する。宇宙領域における軍事作戦に焦点を当てた任務"],
+    ["establishment_date", "2019年12月20日、ドナルド・トランプ大統領が署名した2020会計年度国防権限法によって"],
+    ["predecessor", "Air Force Space Command (1982-2019; subsumed into USSF)"],
+    ["parent_department", "空軍省(海軍省の下にある米海兵隊と並行する位置づけ)"],
+    ["principal_commands", "宇宙作戦コマンド(SpOC)、宇宙システム・コマンド(SSC)、宇宙訓練即応コマンド(STARCOM)"],
+    ["service_member_designation", "ガーディアン(2020年12月18日採用)"],
+    ["principal_missions", "衛星運用。ミサイル警戒およびミサイル防衛支援。宇宙状況把握。GPS運用。攻勢的・防御的宇宙作戦。宇宙領域把握"],
+    ["fy2024_budget", "約300億ドル(2020年の創設時の154億ドルから増加)"],
+    ["international_parallels", "ロシアのVKS宇宙軍(2015年)。中国の人民解放軍航空宇宙部隊(2024年、2015年創設の人民解放軍戦略支援部隊から再編)。フランスの Commandement de l'espace(2019年)。英国の宇宙コマンド(2021年)"],
+    ["bipartisan_continuity", "第一次トランプ政権(2017–2021年)の下で創設。バイデン政権(2021–2025年)の下で維持・拡大。第二次トランプ政権(2025年–現在)の下で継続"],
+    ["uap_disclosure_intersection", "2017–2024年のUAP開示の波の中で創設された。その宇宙領域把握の任務はUAP探知能力と重なるが、コーパスはこの創設を開示の準備ではなく通常の軍事再編として読む"],
+    ["corpus_position", "文書で確認される主流の軍事的展開であり、記述的に取り組む。この軍種をUAP回収と結びつける代替的UFO研究の「秘密宇宙計画」の主張は推測的と位置づけられ、文書による裏づけを欠く。ラエルの正典は宇宙軍を主要な内容として扱わない"],
+    ["distinguished_from", "NASA(民間の宇宙機関)。2019年以前に宇宙で活動していた米軍の各軍種。より広いUAPの隠蔽と開示の問題(地球外生物学の軍による隠蔽の項目で扱う)"],
+    ["status_in_framework", "枠組みとの関わりが薄い、文書で確認される現代の展開。正典にとっては周辺的であり、開示の問題に対する正典自身の答えは、いかなる軍種でもなく大使館である"],
+]
 +++
 
 **The U.S. Space Force** (USSF) is the sixth and youngest branch of the United
@@ -196,11 +198,11 @@ limits.
 
 Skeptics of the ufological readings make the straightforward point that a
 documented military bureaucracy needs no exotic explanation, and that the burden
-of proof for any "secret space program" claim has not been met. {% claim(type="inferred", id="woh-claim-0057") %}The framework
+of proof for any "secret space program" claim has not been met. {% <claim type="inferred" id="woh-claim-0057"> %}The framework
 agrees on the essentials: it distinguishes what is established — a mundane
 military branch, founded for stated and sufficient reasons — from what is
 speculative — any covert UAP mission — and it declines to let the second borrow
-credibility from the first.{% end %} That discipline, reporting the documented and
+credibility from the first.{% </claim> %} That discipline, reporting the documented and
 flagging the speculative as speculative, is the whole of the corpus's interest in
 the Space Force.
 

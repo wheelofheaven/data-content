@@ -28,18 +28,20 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "美國政府針對不明異常現象(UAP)未結案紀錄的解密與公開釋出計畫"
-official_name = "Presidential Unsealing and Reporting System for UAP Encounters(總統 UAP 接觸啟封與通報系統,PURSUE)"
-ordered_by = "2026 年 2 月 19 日的總統指令(至今未有任何經編號的行政命令公布)"
-statutory_context = "50 U.S.C. § 3373b——2023 財政年度《國防授權法》(2022 年 12 月制定)所創設的授權揭露管道與反報復保護"
-administering_body = "美國戰爭部,由國家情報總監辦公室(ODNI)提供支援"
-launched = "第一批於 2026 年 5 月 8 日在 war.gov/UFO 公布;法律分析將特別工作組的成立定於 2026 年 5 月 1 日"
-releases_to_date = "九批(2026 年 5 月 8 日、5 月 22 日、6 月 12 日、7 月 10 日、8 月 7 日、9 月 18 日、10 月 23 日、11 月 20 日、12 月 11 日);官方宣布後續釋出正在準備中"
-database = "入口網站的可檢索資料庫,涵蓋九批共 602 份檔案(2026 年 12 月 12 日擷取),可依機關、批次、事件日期、地點與檔案類型篩選"
-contributing_agencies = "戰爭部、NASA、CIA、FBI、能源部、國務院、總統行政辦公室,以及——自第六批起——科羅拉多州的一個地方執法機關,以及——自第九批起——聯邦航空總署與國家檔案和紀錄管理局;ODNI 居協調角色"
-corpus_position = "登錄為閱讀正典(「水瓶座時代」第九節)的背景,而非回歸的徵兆;登錄而不徵用——任何釋出的檔案不為框架作證,任何證偽也不構成對框架的反證"
-distinguished_from = "AARO(五角大廈的常設分析辦公室,負責裁定案件;PURSUE 釋出的是紀錄)、FOIA 時代的零碎解密,以及 2023–2024 年的國會聽證軌道"
-status_in_framework = "有文獻可稽的政府計畫,以文獻強度記載;明確不是框架接收姿態所指名的那唯一例外——官方的、經驗證的揭露事件"
+rows = [
+    ["type", "美國政府針對不明異常現象(UAP)未結案紀錄的解密與公開釋出計畫"],
+    ["official_name", "Presidential Unsealing and Reporting System for UAP Encounters(總統 UAP 接觸啟封與通報系統,PURSUE)"],
+    ["ordered_by", "2026 年 2 月 19 日的總統指令(至今未有任何經編號的行政命令公布)"],
+    ["statutory_context", "50 U.S.C. § 3373b——2023 財政年度《國防授權法》(2022 年 12 月制定)所創設的授權揭露管道與反報復保護"],
+    ["administering_body", "美國戰爭部,由國家情報總監辦公室(ODNI)提供支援"],
+    ["launched", "第一批於 2026 年 5 月 8 日在 war.gov/UFO 公布;法律分析將特別工作組的成立定於 2026 年 5 月 1 日"],
+    ["releases_to_date", "九批(2026 年 5 月 8 日、5 月 22 日、6 月 12 日、7 月 10 日、8 月 7 日、9 月 18 日、10 月 23 日、11 月 20 日、12 月 11 日);官方宣布後續釋出正在準備中"],
+    ["database", "入口網站的可檢索資料庫,涵蓋九批共 602 份檔案(2026 年 12 月 12 日擷取),可依機關、批次、事件日期、地點與檔案類型篩選"],
+    ["contributing_agencies", "戰爭部、NASA、CIA、FBI、能源部、國務院、總統行政辦公室,以及——自第六批起——科羅拉多州的一個地方執法機關,以及——自第九批起——聯邦航空總署與國家檔案和紀錄管理局;ODNI 居協調角色"],
+    ["corpus_position", "登錄為閱讀正典(「水瓶座時代」第九節)的背景,而非回歸的徵兆;登錄而不徵用——任何釋出的檔案不為框架作證,任何證偽也不構成對框架的反證"],
+    ["distinguished_from", "AARO(五角大廈的常設分析辦公室,負責裁定案件;PURSUE 釋出的是紀錄)、FOIA 時代的零碎解密,以及 2023–2024 年的國會聽證軌道"],
+    ["status_in_framework", "有文獻可稽的政府計畫,以文獻強度記載;明確不是框架接收姿態所指名的那唯一例外——官方的、經驗證的揭露事件"],
+]
 +++
 
 **PURSUE**——**「總統 UAP 接觸啟封與通報系統」(Presidential Unsealing and
@@ -61,9 +63,9 @@ Information Act)提出申請;其二,它**橫跨全政府**——不僅取用軍�
 
 Wheel of Heaven 框架密切追蹤 PURSUE——文集為每一批解密都立有
 [快訊](/news/pursue-release-06-warp-drives-and-the-tremonton-film/)——但恪守
-一項自覺的紀律:登錄而不徵用。{% claim(type="inferred", id="woh-claim-0057") %}PURSUE 釋出的任何檔案都不是支持框架的證據,它
+一項自覺的紀律:登錄而不徵用。{% <claim type="inferred" id="woh-claim-0057"> %}PURSUE 釋出的任何檔案都不是支持框架的證據,它
 所證偽的任何案例也不是反對框架的證據。框架對接觸的記述,立足於源典自身的
-[報告](../rael/),而非任何天空中的任何飛行器。{% end %}
+[報告](../rael/),而非任何天空中的任何飛行器。{% </claim> %}
 
 ## 名稱與職權
 

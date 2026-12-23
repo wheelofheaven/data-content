@@ -40,7 +40,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes (a, b, c, …) keyed by 1-based index to
-# the {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# the {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "The modern nickname — coined by the Assyriologist Thorkild Jacobsen — for the fragmentary Sumerian flood composition catalogued as ETCSL 1.7.4. It is the oldest surviving flood narrative, though only about a third of its text is preserved." },
@@ -69,7 +69,7 @@ The Babylonian flood story in *Gilgamesh* XI says exactly this, out loud, in the
 mouth of one of the gods who planned it. After the waters recede, after the
 survivor's boat grounds and his offering smokes, the assembly of the gods falls
 to quarrelling, and the wisest among them turns on the god who ordered the
-{% wiki(slug="great-flood") %}deluge{% end %}: you should have used a lion. A wolf. A famine. A plague. Anything that
+{% <wiki slug="great-flood"> %}deluge{% </wiki> %}: you should have used a lion. A wolf. A famine. A plague. Anything that
 takes some and leaves the rest. *Lay the sin upon the sinner.* He is saying,
 after the fact, that the flood had been the wrong instrument — and the text
 records the complaint without flinching.
@@ -85,7 +85,7 @@ the texts do not divide the parts in the same way. The Mesopotamian accounts set
 a rescuing god against the decree. The Hebrew and Enochic accounts put the
 decree and the rescue in one hand. I will read the texts closely enough to show
 which feature each one carries, weigh the mainstream explanation for why they
-recur, and then set out what the {% wiki(slug="wheel-of-heaven") %}Wheel of Heaven{% end %}
+recur, and then set out what the {% <wiki slug="wheel-of-heaven"> %}Wheel of Heaven{% </wiki> %}
 frame makes of them. Where the reading turns from what the words say to what they
 might mean, I mark the line.
 
@@ -93,8 +93,8 @@ might mean, I mark the line.
 
 The most fragmentary witness happens to show the bones most clearly. The
 Sumerian composition modern scholars call the
-{% libref(book="flood-story-woh") %}*Flood Story*{% end %} (the "Eridu Genesis,"
-ETCSL c.1.7.4){{ footnote(id="1") }} survives only in lacunae{{ footnote(id="2") }} — roughly a hundred and forty lines
+{% <libref book="flood-story-woh"> %}*Flood Story*{% </libref> %} (the "Eridu Genesis,"
+ETCSL c.1.7.4){{ <footnote id="1" /> }} survives only in lacunae{{ <footnote id="2" /> }} — roughly a hundred and forty lines
 lost across its tablet — but where it is legible it is procedural to the point
 of dryness. Kingship "descends from heaven"; five cities are founded and
 *assigned by gauged measure*, each handed to a named overseer; irrigation
@@ -103,31 +103,31 @@ vocabulary of a verdict rather than of anger.
 
 The diagnostic line is the survivor's warning (segment C, line 24):
 
-{% library(book="flood-story-woh", chapter=1, verse=24, interlinear=true) %}
+{% <library book="flood-story-woh" chapter={1} verse={24} interlinear={true}> %}
 It is a concluded verdict; the word of the assembly cannot be revoked.
-{% end %}
+{% </library> %}
 
 The Sumerian here is courtroom vocabulary: 𒁲𒌀𒆷 (*di-til-la*), a *completed
-court-case*; *puḫrum*{{ footnote(id="3") }}, the *assembly*; *šu gi₄-gi₄ nu-ĝal₂*, "there is no
+court-case*; *puḫrum*{{ <footnote id="3" /> }}, the *assembly*; *šu gi₄-gi₄ nu-ĝal₂*, "there is no
 returning the hand" — no revocation. The decision to flood humanity has the
 grammatical shape of a ratified ruling that has passed out of the reach of
 appeal. The
 companion line (C:23) states the content of the ruling as a *destiny decreed* —
 the Sumerian *nam tar*, "to cut a destiny" — over "the seed of humankind." And
 the line that follows (C:26) frames the consequence in administrative terms:
-"Its kingship, its term of office, has been torn out." The antediluvian{{ footnote(id="4") }}
+"Its kingship, its term of office, has been torn out." The antediluvian{{ <footnote id="4" /> }}
 political order, set up *by gauged measure* a few segments earlier, is being
 formally wound down.
 
 The Babylonian tradition makes the council explicit. In
-{% library(book="gilgamesh-woh", chapter=11, verse=14, verse_end=19, interlinear=true) %}
+{% <library book="gilgamesh-woh" chapter={11} verse={14} verse_end={19} interlinear={true}> %}
 when the great gods' hearts were moved to bring on a flood.
 Their father Anu bound them by oath,
 their counsellor — the warrior Enlil,
 their throne-bearer Ninurta,
 their canal-inspector Ennugi —
 Prince Ea was with them, bound by the same oath.
-{% end %}
+{% </library> %}
 
 The gods are introduced by their offices — counsellor, throne-bearer,
 canal-inspector — the way one would minute the members of a board. An oath
@@ -177,7 +177,7 @@ engineering brief:
 > let her breadth and her length be equal.
 > Like the apsû, make her under-roof complete."
 
-Utnapishtim{{ footnote(id="5") }}'s narration that follows is one of the most concretely technical
+Utnapishtim{{ <footnote id="5" /> }}'s narration that follows is one of the most concretely technical
 passages in ancient literature, all of it in Akkadian units of measure: a hull
 of one *ikû* in area, walls ten *nindan* high, six decks dividing the interior
 into seven, nine internal compartments, bitumen and asphalt poured by the *šar*.
@@ -185,20 +185,20 @@ This is a man reading off a build sheet.
 
 Hebrew keeps the brief and changes almost nothing structural:
 
-{% library(book="genesis-woh", chapter=6, verse=14, verse_end=15, interlinear=true) %}
+{% <library book="genesis-woh" chapter={6} verse={14} verse_end={15} interlinear={true}> %}
 Make for yourself an ark of gopher wood. Make the ark with compartments, and coat it inside and out with pitch. This is how you shall make it: the length of the ark three hundred cubits, its breadth fifty cubits, and its height thirty cubits.
-{% end %}
+{% </library> %}
 
 Same coated hull, same dimensional precision, same decked-and-compartmented
-interior ("lower, second, and third decks," {% libref(book="genesis-woh", chapter=6, verse=16) %}Genesis 6:16{% end %}). And the same defining cargo, stated twice and with the
+interior ("lower, second, and third decks," {% <libref book="genesis-woh" chapter={6} verse={16}> %}Genesis 6:16{% </libref> %}). And the same defining cargo, stated twice and with the
 purpose attached: the birds are brought aboard by sevens, in the older of the two
 Hebrew flood sources, explicitly
-{% library(book="genesis-woh", chapter=7, verse=3, interlinear=true) %}
+{% <library book="genesis-woh" chapter={7} verse={3} interlinear={true}> %}
 to keep seed alive on the face of all the land.
-{% end %}
+{% </library> %}
 
 That phrase — Hebrew לְחַיּוֹת זֶרַע (*l-ḥayyot zeraʿ*), "to keep seed alive" —
-reads like a calque{{ footnote(id="6") }} of the Akkadian *zēr napšāti*. Across all three traditions the survivor's virtue
+reads like a calque{{ <footnote id="6" /> }} of the Akkadian *zēr napšāti*. Across all three traditions the survivor's virtue
 is only half the reason he is chosen; the other half is that he can be equipped
 to carry a preserved breeding stock across the gap the flood opens. His boat is
 less a refuge than a vault.
@@ -211,7 +211,7 @@ Enlil — the god who had pushed the flood through the assembly — arrives, see
 that someone lived, and flies into a rage that anyone did. Ea answers him, and
 he does not plead the survivor's innocence. He goes after the policy:
 
-{% library(book="gilgamesh-woh", chapter=11, verse=179, verse_end=187, interlinear=true) %}
+{% <library book="gilgamesh-woh" chapter={11} verse={179} verse_end={187} interlinear={true}> %}
 "You, sage of the gods, warrior —
 how, oh how, without taking counsel, did you bring on a flood?!
 Lay the sin upon the sinner;
@@ -221,35 +221,35 @@ Instead of bringing on a flood, let a lion arise and diminish the people!
 Instead of bringing on a flood, let a wolf arise and diminish the people!
 Instead of bringing on a flood, let famine be set up and lay waste the land!
 Instead of bringing on a flood, let Erra arise and lay waste the land!"
-{% end %}
+{% </library> %}
 
 Follow the actual argument. *Lay the sin upon the sinner* — the Akkadian *bēl
 ḫīṭīti emid ḫīṭa-šu* — is, as the in-house commentary notes, one of the earliest
 articulations of *proportionate, individualized* justice in Near Eastern
 literature — the same principle Ezekiel would later put as "the soul that sins,
 it shall die"
-({% libref(book="ezekiel", chapter=18, verse=20) %}Ezekiel 18:20{% end %}).
+({% <libref book="ezekiel" chapter={18} verse={20}> %}Ezekiel 18:20{% </libref> %}).
 Ea grants that humanity was guilty; his quarrel is with the instrument. A flood
 punishes collectively where the offence called for selection, and he names the
 selective tools one after another — lion, wolf, famine, pestilence — each of
 them able to thin a population without erasing it. The
-commentary on the Atraḫasīs{{ footnote(id="7") }} tradition makes the point sharper still. In the older epic the gods meet the
+commentary on the Atraḫasīs{{ <footnote id="7" /> }} tradition makes the point sharper still. In the older epic the gods meet the
 growing population first with plague, then with drought and famine, and only
 when those fail does the council escalate to total deluge. Two of Ea's four
 alternatives, famine and plague, are measures that epic had already shown in
 use. Ea is reminding Enlil that a graduated toolkit existed and that he reached
 past it for the blunt instrument.
 
-This is the language of an after-action review, not a theodicy{{ footnote(id="8") }}. The participants
+This is the language of an after-action review, not a theodicy{{ <footnote id="8" /> }}. The participants
 are debating *whether the operation was run correctly*. And the rest of the
 Babylonian scene confirms that the flood exceeded what its own planners
 intended. The deluge frightens the gods who called it down:
 
-{% library(book="gilgamesh-woh", chapter=11, verse=111, verse_end=113, interlinear=true) %}
+{% <library book="gilgamesh-woh" chapter={11} verse={111} verse_end={113} interlinear={true}> %}
 The gods themselves were afraid of the flood;
 they shrank back, they fled up to the heaven of Anu.
 The gods cowered like dogs, crouching against the outer wall.
-{% end %}
+{% </library> %}
 
 The goddess Ishtar — who had spoken *for* the flood in assembly — breaks down
 and recants her own vote: "How could I have spoken evil in the assembly of the
@@ -265,25 +265,25 @@ A reset implies something to reset *from*. The Mesopotamian texts are thin on
 motive — the Babylonian *Atraḫasīs* gives overpopulation and *noise*; the
 Sumerian is too broken to be sure. The Hebrew tradition supplies a motive but
 states it abstractly: the earth was "filled with violence." It is the
-{% wiki(slug="elohim") %}Enochic{% end %} tradition — the {% wiki(slug="book-of-enoch") %}*Book of the Watchers*{% end %}{{ footnote(id="9") }},
+{% <wiki slug="elohim"> %}Enochic{% </wiki> %} tradition — the {% <wiki slug="book-of-enoch"> %}*Book of the Watchers*{% </wiki> %}{{ <footnote id="9" /> }},
 1 Enoch 6–11 — that preserves the most mechanically specific account of *what
 went wrong*, and it reads less like a morality tale than an incident report.
 
 The trigger is the same event Genesis names in three cryptic verses and then
-drops: a group of the {% wiki(slug="elohim") %}sons of the Elohim{% end %} take
+drops: a group of the {% <wiki slug="elohim"> %}sons of the Elohim{% </wiki> %} take
 human wives. Enoch names them — two hundred of them, with a roster of their
 chiefs — and dates and locates the descent:
 
-{% library(book="book-of-enoch-woh", chapter=6, verse=6, interlinear=true) %}
+{% <library book="book-of-enoch-woh" chapter={6} verse={6} interlinear={true}> %}
 And they were in all two hundred, who descended in the days of Jared upon the summit of Mount Hermon.
-{% end %}
+{% </library> %}
 
 What follows is not only lust. The Watchers teach, and the curriculum reads
 like an unauthorized transfer of technology:
 
-{% library(book="book-of-enoch-woh", chapter=8, verse=1, interlinear=true) %}
+{% <library book="book-of-enoch-woh" chapter={8} verse={1} interlinear={true}> %}
 And Asael taught men to make swords and knives and shields and breastplates; and he showed them the metals of the earth and the working of them, and bracelets and ornaments, and the use of antimony, and the beautifying of the eyelids, and all kinds of costly stones, and all the dyes — and the world was changed.
-{% end %}
+{% </library> %}
 
 Metallurgy, weaponsmithing, mining, cosmetics, and then — in the next verse —
 sorcery, root-cutting, and the divinations of lightning, stars, comets, sun,
@@ -292,37 +292,37 @@ meant to have, and *the world was changed*. The consequence escalates through
 their hybrid offspring, the giants, who consume the people's labor and then the
 people themselves, until the planet itself files a grievance:
 "the earth brought a complaint against the lawless ones"
-({% libref(book="book-of-enoch-woh", chapter=7, verse=6) %}1 Enoch 7:6{% end %}).
+({% <libref book="book-of-enoch-woh" chapter={7} verse={6}> %}1 Enoch 7:6{% </libref> %}).
 
 Now the flood arrives, and Enoch frames it with a vocabulary no other witness
-makes so explicit. It is *remediation*. The commission to {% wiki(slug="noah") %}Noah{% end %} and the
+makes so explicit. It is *remediation*. The commission to {% <wiki slug="noah"> %}Noah{% </wiki> %} and the
 commission to clean up are given in the same breath:
 
-{% library(book="book-of-enoch-woh", chapter=10, verse=2, interlinear=true) %}
+{% <library book="book-of-enoch-woh" chapter={10} verse={2} interlinear={true}> %}
 Go to Noah, and say to him in my name: Hide yourself. And reveal to him the end that is coming, for the whole earth will perish, and the water of the flood is about to come upon the whole earth, and it will destroy all that is upon it. And now teach him, that he may escape, and that his seed may endure throughout all the generations of the age.
-{% end %}
+{% </library> %}
 
 The same two notes sound again: *teach him* — the survivor is instructed, not
 just spared — and *that his seed may endure*, the aim being the survival of a
 line. The flood's own purpose, when Enoch states it, is decontamination rather
 than penalty:
 
-{% library(book="book-of-enoch-woh", chapter=10, verse=7, interlinear=true) %}
+{% <library book="book-of-enoch-woh" chapter={10} verse={7} interlinear={true}> %}
 And heal the earth, which the Watchers have corrupted; and proclaim the healing of the earth, that they may heal the plague, and that not all the sons of men may perish through the whole mystery which the Watchers handed down and taught to their sons.
-{% end %}
+{% </library> %}
 
 *Heal the earth, which the Watchers have corrupted.* The flood is paired with a
 suite of remediation orders given to named agents: bind the ringleader and seal
 him in a pit; set the hybrid giants against one another so they destroy each
 other; then "cleanse the earth from all uncleanness" so that "the plant of
 righteousness and truth" can be replanted
-({% libref(book="book-of-enoch-woh", chapter=10, verse=16) %}1 Enoch 10:16{% end %}).
+({% <libref book="book-of-enoch-woh" chapter={10} verse={16}> %}1 Enoch 10:16{% </libref> %}).
 The whole sequence is the logic of a reset: a contamination is introduced from
 above; it propagates beyond control; the contaminated medium is purged; a clean
 seed-stock is preserved through the purge; and the system is restarted from the
 preserved stock. Enoch ends on a promise that the method will not be needed
 again — "I will not again send wrath and plague upon it" — the same note
-Genesis will later strike as a {% wiki(slug="noahic-covenant") %}covenant{% end %}.
+Genesis will later strike as a {% <wiki slug="noahic-covenant"> %}covenant{% </wiki> %}.
 
 ## Hebrew keeps the mechanics and rewrites the theology
 
@@ -339,21 +339,21 @@ test the waters (Gilgamesh sends a dove, a swallow, and a raven; Genesis a
 raven and a dove); the post-flood offering; and — the detail that proves
 literary dependence rather than coincidence — the god *smelling* that offering.
 
-{% library(book="genesis-woh", chapter=8, verse=21, interlinear=true) %}
+{% <library book="genesis-woh" chapter={8} verse={21} interlinear={true}> %}
 YHWH smelled the soothing aroma, and YHWH said in his heart, "I will not again curse the ground because of the human, for the inclination of the heart of the human is evil from his youth; and I will not again strike down every living thing as I have done."
-{% end %}
+{% </library> %}
 
 The Hebrew רֵיחַ הַנִּיחֹחַ (*reaḥ ha-nîḥoaḥ*), "the soothing aroma," is the
-lexical near-cognate{{ footnote(id="10") }} of the Akkadian *erīšu ṭābu*, "the sweet savor," that the
+lexical near-cognate{{ <footnote id="10" /> }} of the Akkadian *erīšu ṭābu*, "the sweet savor," that the
 gods smell in
 Gilgamesh — and the in-house commentary flags this pairing as one of the most
 direct Mesopotamian-Hebrew lexical correspondences in the entire flood
 tradition. The grammar of the smelling is shared; what Hebrew strips out around
 it is the telling part. In Gilgamesh the same moment reads:
 
-{% library(book="gilgamesh-woh", chapter=11, verse=159, interlinear=true) %}
+{% <library book="gilgamesh-woh" chapter={11} verse={159} interlinear={true}> %}
 The gods gathered like flies around the lord-of-the-sacrifice.
-{% end %}
+{% </library> %}
 
 The Mesopotamian gods *crowd the altar like flies* because they have starved
 through the seven days of flood — no humans, no offerings, no fed gods. Genesis
@@ -366,15 +366,15 @@ control. The committee, the binding oath, the loophole-warning that routes
 around the oath, the post-flood quarrel — all the machinery that exists *because
 there are multiple decision-makers* — is compressed into one will. There is no
 Ea-against-Enlil debate in Genesis because there is no Enlil and no Ea, only
-{% wiki(slug="yahweh") %}YHWH{% end %}.
+{% <wiki slug="yahweh"> %}YHWH{% </wiki> %}.
 
 The sharpest Hebrew change, though, is something added rather than removed: the
 *conclusion the survivor's god draws* afterward. Set the stated reason for the
 flood beside the stated reason never to repeat it. Before:
-{% libref(book="genesis-woh", chapter=6, verse=5) %}Genesis 6:5{% end %} — "every
+{% <libref book="genesis-woh" chapter={6} verse={5}> %}Genesis 6:5{% </libref> %} — "every
 inclination of the thoughts of his heart was only evil all day long" — *therefore
-destroy*. After: {% libref(book="genesis-woh", chapter=8, verse=21) %}Genesis
-8:21{% end %} — "the inclination of the heart of the human is evil from his
+destroy*. After: {% <libref book="genesis-woh" chapter={8} verse={21}> %}Genesis
+8:21{% </libref> %} — "the inclination of the heart of the human is evil from his
 youth" — *therefore never destroy this way again*. The identical diagnosis
 produces opposite decisions. The commentary on the verse reads this inversion,
 with the rabbinic tradition, as the theological breakthrough of the whole
@@ -386,9 +386,9 @@ not removed the thing it was aimed at. The Hebrew text reaches that conclusion
 itself, and answers it by retiring the method for good and binding the
 retirement into a covenant:
 
-{% library(book="genesis-woh", chapter=9, verse=11, interlinear=true) %}
+{% <library book="genesis-woh" chapter={9} verse={11} interlinear={true}> %}
 I will establish my covenant with you: never again shall all flesh be cut off by the waters of a flood; never again shall there be a flood to ruin the land.
-{% end %}
+{% </library> %}
 
 A covenant never to use the instrument again reads less like satisfaction with
 a punishment well delivered than like an operator retiring a tool that proved
@@ -397,7 +397,7 @@ Enlil, now spoken by the single Hebrew actor to himself.
 
 ## Why do these features recur across four literatures?
 
-The honest mainstream answer is *diffusion*{{ footnote(id="11") }}, and it is strong. The Sumerian,
+The honest mainstream answer is *diffusion*{{ <footnote id="11" /> }}, and it is strong. The Sumerian,
 Akkadian, and Hebrew texts emerge from a continuous, demonstrably interconnected
 scribal world. Cuneiform flood material circulated for two millennia; a fragment
 of the Gilgamesh flood in Akkadian was found at Megiddo, inside the later
@@ -430,11 +430,11 @@ being copied was already shaped like an operations log.
 ## Reading it through the frame
 
 *Everything from here is interpretation. The close reading above stands on its
-own; what follows is the {% wiki(slug="wheel-of-heaven") %}Wheel of Heaven{% end %}
+own; what follows is the {% <wiki slug="wheel-of-heaven"> %}Wheel of Heaven{% </wiki> %}
 reading of it, and should be weighed as such.*
 
 The frame begins from the corpus's foundational claim: that the
-{% wiki(slug="elohim") %}Elohim{% end %} of Genesis were not an abstract
+{% <wiki slug="elohim"> %}Elohim{% </wiki> %} of Genesis were not an abstract
 absolute but a real, advanced civilization of finite capacity — makers who
 worked with materials, took decisions in council, and could be wrong. Read the
 flood material with that premise and the texts stop reading like theology that
@@ -473,10 +473,10 @@ institution divided against itself:
   replanted.
 
 The canon makes this reading concrete rather than leaving it as inference. In
-{% libref(book="the-book-which-tells-the-truth", chapter=2, verse=58) %}*The Book
-Which Tells the Truth*{% end %}, the flood is the outcome of a political split
+{% <libref book="the-book-which-tells-the-truth" chapter={2} verse={58}> %}*The Book
+Which Tells the Truth*{% </libref> %}, the flood is the outcome of a political split
 inside the maker-civilization. One faction — the home authority on the
-{% wiki(slug="elohim-home-planet") %}"distant planet"{% end %} — resolves to
+{% <wiki slug="elohim-home-planet"> %}"distant planet"{% </wiki> %} — resolves to
 destroy life on Earth, and does it with nuclear weaponry; the deluge is the
 *side-effect* of that strike, the tidal wave thrown up by the blast, not a
 moralized rain. A second faction, the exiles who had bound themselves to
@@ -484,9 +484,9 @@ humanity, learn of the decision in advance and, unable to prevent it, have Noah
 build a craft and preserve "a couple of each species," which the canon immediately glosses
 in modern terms:
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=58) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={58}> %}
 In reality — and your scientific knowledge will soon allow you to understand it — it is enough to have a living cell of each species, male and female, to then reconstitute the whole being.
-{% end %}
+{% </library> %}
 
 The boat becomes a staged craft holding a genetic library; afterward the makers
 "monitor the radioactivity and make it disappear," test the atmosphere by
@@ -494,7 +494,7 @@ releasing animals, and restart agriculture and reproduction — with Noah pledgi
 "a share of all the harvests" to his benefactors for their *subsistence*. Set
 that beside the close reading and the correspondences line up point for point:
 the *seed of all living things* becomes the preserved cell-line; the *three
-decks* of the {% wiki(slug="noahs-ark") %}ark{% end %} become the *three stages* of the craft; the *smelled offering*
+decks* of the {% <wiki slug="noahs-ark"> %}ark{% </wiki> %} become the *three stages* of the craft; the *smelled offering*
 becomes the tribute a restarted population owes the makers who fed on it; and the
 *committee bound by oath* becomes a maker-civilization split into factions, one
 ordering the cull and one preserving the stock. The flying machine is not there
@@ -504,18 +504,18 @@ years of retelling by people who had lost the concepts to describe what they wer
 remembering.
 
 The canon's later account names the parties. In the *New Revelations* of
-{% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=26) %}*Let's
-Welcome the Extraterrestrials*{% end %}, {% wiki(slug="satan") %}Satan{% end %} brings
+{% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={26}> %}*Let's
+Welcome the Extraterrestrials*{% </libref> %}, {% <wiki slug="satan"> %}Satan{% </wiki> %} brings
 evidence of human violence before the Council of the Eternals, and
-{% wiki(slug="yahweh") %}Yahweh{% end %}, its president, decides to destroy the
-life created on Earth. {% wiki(slug="lucifer") %}Lucifer{% end %}'s exiled group
+{% <wiki slug="yahweh"> %}Yahweh{% </wiki> %}, its president, decides to destroy the
+life created on Earth. {% <wiki slug="lucifer"> %}Lucifer{% </wiki> %}'s exiled group
 will not accept the loss of its creation and helps Noah build the craft. Only
 after the event does the Council change course:
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=2, verse=28) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={2} verse={28}> %}
 They then decided never again to destroy humanity, and helped Lucifer's group
 to re-implant the life forms preserved in the "ark".
-{% end %}
+{% </library> %}
 
 The Council's decision was destruction. The reset is what the exiles made of
 it, and what the Council adopted once the destruction was done.
@@ -538,8 +538,8 @@ some. None of this makes the Elohim warlords; the corpus does not describe a
 civilization given to conquest. But sophistication is not the absence of
 disagreement. Opposed convictions, held strongly enough, can end where this essay
 began: in a weapon that cannot aim. Two clarifications follow. The first: this is not the
-{% wiki(slug="ancient-astronaut-hypothesis") %}"ancient astronaut"{% end %} reading of popular fringe writing, a lineage the corpus's
-own apparatus explicitly disavows. It is not the Sitchin reading of the Sumerian {% wiki(slug="anunnaki") %}*Anunnaki*{% end %}{{ footnote(id="12") }},
+{% <wiki slug="ancient-astronaut-hypothesis"> %}"ancient astronaut"{% </wiki> %} reading of popular fringe writing, a lineage the corpus's
+own apparatus explicitly disavows. It is not the Sitchin reading of the Sumerian {% <wiki slug="anunnaki"> %}*Anunnaki*{% </wiki> %}{{ <footnote id="12" /> }},
 and it finds no engineering vocabulary hidden under the
 divine names. The case rests on narrative shape alone — on the Mesopotamian flood
 stories being built as a decision, an execution, and a review. The second: the
@@ -590,7 +590,7 @@ Montgomery tests: there is no rain covering the planet to the mountaintops. It
 describes a strike from the home world whose blast raised a tidal wave that
 destroyed all life on the land surface of the single continent, with
 consequences for the continents themselves that the corpus treats in its entry
-on {% wiki(slug="pangaea") %}Pangaea{% end %}. Mainstream geology does not accept
+on {% <wiki slug="pangaea"> %}Pangaea{% </wiki> %}. Mainstream geology does not accept
 that account either, and the corpus records the disagreement there. What the
 geology does not address is why the literary tradition, across four corpora,
 remembers the event as a decision, a warning given around it, and a preserved
@@ -612,10 +612,10 @@ conclusion: that the instrument had failed and must never be used again. Enoch
 keeps the rationale the others lose, and gives it as decontamination — *heal the
 earth, which the Watchers have corrupted, that his seed may endure.*
 
-{% claim(type="framework", id="woh-claim-0010") %}Through the frame, this is what survives of a real operation by
+{% <claim type="framework" id="woh-claim-0010"> %}Through the frame, this is what survives of a real operation by
 makers of high but finite capacity: one party decided to destroy, another
 preserved a line against that decision, and the body as a whole resolved
-afterwards never to do it again.{% end %} Without the frame, it remains stranger
+afterwards never to do it again.{% </claim> %} Without the frame, it remains stranger
 and more interesting than punishment: four literatures, one stream of
 transmission, remembering the deluge as a deliberation. The flood the
 texts actually preserve was never simply wrath. It was a decision, taken by

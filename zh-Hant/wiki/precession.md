@@ -69,27 +69,29 @@ id = "the-book-which-tells-the-truth"
 note = "沃里隆(雷爾),《揭示真相之書》(1974)——文集年代框架的主要雷爾運動來源,歲差時代即為此框架的錨點。"
 
 [extra.infobox]
-type = "地球自轉軸指向的週期性變化;地球的第三種主要運動"
-period = "完整一個週期約 25,772 年(現代天文測量);占星傳統計算為 25,920 年(12 個 2,160 年的時代)"
-rate = "約每年 50.29 角秒(現代);約每 71.6 年 1°;約每 2,150 年 30°(一個黃道星座)"
-cause = "太陽與月亮對地球赤道隆起施加的引力力矩(日月分量,約佔效應的 96%);行星引力影響的較小貢獻(行星歲差)"
-historical_discovery = "羅得島的希帕克斯(約公元前 190 年–約公元前 120 年),約公元前 129–127 年;依據其星表與亞歷山卓的提莫恰里斯(約公元前 320 年–約公元前 260 年)較早測量的比較"
-modern_mechanical_explanation = "艾薩克·牛頓,《自然哲學的數學原理》(1687),第三卷,命題 XXXIX–XLI"
-related_phenomena = "黃赤交角變化(約 41,000 年週期,米蘭科維奇第二主要週期);軌道離心率變化(約 100,000 年週期,米蘭科維奇第三主要週期);更廣泛的米蘭科維奇長期氣候驅動理論"
-current_north_pole_star = "北極星(勾陳一,α Ursae Minoris),目前距北天極約 0.7° 以內;約於公元 2102 年最接近;其後逐漸遠離"
-next_principal_north_pole_star = "織女星(α Lyrae),約於公元 13,727 年最接近;右樞(α Draconis)約在公元前 2,800 年為主要極星;此序列在 25,772 年的週期中循環"
-zodiacal_division = "十二個各 30° 的相等時代(每個時代約 2,150–2,160 年)構成一個完整的歲差週期"
-framework_significance = "Wheel of Heaven 文集的基礎年代基礎設施;歲差時代提供了文集為耶洛因計畫主要事件與先知記錄定年的時間框架"
-key_external_references = "Santillana, Giorgio de, and Hertha von Dechend. *Hamlet's Mill: An Essay on Myth and the Frame of Time*. Gambit, 1969.——對「前希帕克斯的全球神話系統性地編碼了歲差天文內容」這一論點的奠基性學術探討。"
+rows = [
+    ["type", "地球自轉軸指向的週期性變化;地球的第三種主要運動"],
+    ["period", "完整一個週期約 25,772 年(現代天文測量);占星傳統計算為 25,920 年(12 個 2,160 年的時代)"],
+    ["rate", "約每年 50.29 角秒(現代);約每 71.6 年 1°;約每 2,150 年 30°(一個黃道星座)"],
+    ["cause", "太陽與月亮對地球赤道隆起施加的引力力矩(日月分量,約佔效應的 96%);行星引力影響的較小貢獻(行星歲差)"],
+    ["historical_discovery", "羅得島的希帕克斯(約公元前 190 年–約公元前 120 年),約公元前 129–127 年;依據其星表與亞歷山卓的提莫恰里斯(約公元前 320 年–約公元前 260 年)較早測量的比較"],
+    ["modern_mechanical_explanation", "艾薩克·牛頓,《自然哲學的數學原理》(1687),第三卷,命題 XXXIX–XLI"],
+    ["related_phenomena", "黃赤交角變化(約 41,000 年週期,米蘭科維奇第二主要週期);軌道離心率變化(約 100,000 年週期,米蘭科維奇第三主要週期);更廣泛的米蘭科維奇長期氣候驅動理論"],
+    ["current_north_pole_star", "北極星(勾陳一,α Ursae Minoris),目前距北天極約 0.7° 以內;約於公元 2102 年最接近;其後逐漸遠離"],
+    ["next_principal_north_pole_star", "織女星(α Lyrae),約於公元 13,727 年最接近;右樞(α Draconis)約在公元前 2,800 年為主要極星;此序列在 25,772 年的週期中循環"],
+    ["zodiacal_division", "十二個各 30° 的相等時代(每個時代約 2,150–2,160 年)構成一個完整的歲差週期"],
+    ["framework_significance", "Wheel of Heaven 文集的基礎年代基礎設施;歲差時代提供了文集為耶洛因計畫主要事件與先知記錄定年的時間框架"],
+    ["key_external_references", "Santillana, Giorgio de, and Hertha von Dechend. *Hamlet's Mill: An Essay on Myth and the Frame of Time*. Gambit, 1969.——對「前希帕克斯的全球神話系統性地編碼了歲差天文內容」這一論點的奠基性學術探討。"],
+]
 +++
 
-{{ diagram(name="precession", hero=true, alt="地球傾斜的自轉軸掃出一個圓錐,使北天極在恆星之間描出一個圓,依次經過右樞、北極星與織女星。", caption="軸向歲差。地球的自轉軸相對於黃道法線傾斜 23.4°,每一個**大年**(≈ 25,772 年)掃出一個完整的圓錐。北天極相對於恆星描出一個緩慢的圓——約公元前 2800 年由右樞居於天極,如今是北極星,約公元 13,700 年將是織女星。") }}
+{{ <diagram name="precession" hero={true} alt="地球傾斜的自轉軸掃出一個圓錐,使北天極在恆星之間描出一個圓,依次經過右樞、北極星與織女星。" caption="軸向歲差。地球的自轉軸相對於黃道法線傾斜 23.4°,每一個**大年**(≈ 25,772 年)掃出一個完整的圓錐。北天極相對於恆星描出一個緩慢的圓——約公元前 2800 年由右樞居於天極,如今是北極星,約公元 13,700 年將是織女星。" /> }}
 
-**歲差**——正式稱為**軸向歲差**或**分點歲差**——是地球自轉軸指向的穩定週期性變化,表現為天極相對於恆星的緩慢圓周運動,以及分點沿黃道的相應位移。它是**地球三大主要運動中的第三種**,與繞行星軸的每日自轉(晝夜循環)及繞太陽的每年公轉(年)並列。依現代天文測量,這個週期約 **25,772 年**完成一整圈;依占星傳統的計算則為 **25,920 年**,後者將其乾淨地分為十二個各 2,160 年的歲差**時代**。其速率約為**每年 50.29 角秒**——約每 71.6 年一度弧,或約每 2,150 年一個完整的黃道星座(30°)。{{ cite(id="astronomical-algorithms", text="[1]", title="Meeus, *Astronomical Algorithms* — standard reference for the modern precessional rate and period") }}{{ footnote(id="1") }}
+**歲差**——正式稱為**軸向歲差**或**分點歲差**——是地球自轉軸指向的穩定週期性變化,表現為天極相對於恆星的緩慢圓周運動,以及分點沿黃道的相應位移。它是**地球三大主要運動中的第三種**,與繞行星軸的每日自轉(晝夜循環)及繞太陽的每年公轉(年)並列。依現代天文測量,這個週期約 **25,772 年**完成一整圈;依占星傳統的計算則為 **25,920 年**,後者將其乾淨地分為十二個各 2,160 年的歲差**時代**。其速率約為**每年 50.29 角秒**——約每 71.6 年一度弧,或約每 2,150 年一個完整的黃道星座(30°)。{{ <cite id="astronomical-algorithms" text="[1]" title="Meeus, *Astronomical Algorithms* — standard reference for the modern precessional rate and period" /> }}{{ <footnote id="1" /> }}
 
 這一現象最早由希臘天文學家**羅得島的希帕克斯**(約公元前 190 年–約公元前 120 年)約於公元前 129–127 年以經驗方式辨識出來。他將自己測得的亮星位置與**亞歷山卓的提莫恰里斯**約公元前 283 年的測量相比較,發現在其間約 150 年裡,這些恆星的黃經都相對於分點位移了約 2°。**力學解釋**——歲差是太陽與月亮對地球赤道隆起的引力力矩——則由**艾薩克·牛頓**在《自然哲學的數學原理》(1687)第三卷中給出。
 
-{% wiki(slug="wheel-of-heaven") %}Wheel of Heaven{% end %} 框架將歲差讀為文集詮釋工作的**年代基礎設施**。歲差**時代**為{% wiki(slug="elohim") %}耶洛因{% end %}計畫的主要事件定年:**處女座**(約公元前 13,170–11,010 年)對應〈創世記〉第 1 章的 *yom* 5 階段;**獅子座**(約公元前 11,010–8,850 年)對應 *yom* 6 的人類合成;**巨蟹座**(約公元前 8,850–6,690 年)對應 *yom* 7 的大洪水前時期;**雙子座**(約公元前 6,690–4,530 年)對應 *yom* 8 的大洪水;**金牛座**(約公元前 4,530–2,370 年)對應蘇美、埃及與青銅時代諸文明;**白羊座**(約公元前 2,370–210 年)對應希伯來先知時期;**雙魚座**(約公元前 210 年–公元 1950 年)對應基督教紀元;**水瓶座**(約公元 1950 年起)對應當代的復原。歲差內容在跨文化神話中的保存——由**喬爾喬·德·桑提利亞納與赫塔·馮·德欽德的《哈姆雷特之磨:論神話與時間的框架》**(Gambit,1969){{ cite(id="hamlets-mill", text="[2]", title="Santillana & von Dechend, *Hamlet's Mill* (1969) — the foundational thesis on pre-Hipparchian mythological encoding of precession") }}所闡發——被讀為歲差知識在希帕克斯之前即已經由文集所探討之源典傳統材料傳遞的證據。
+{% <wiki slug="wheel-of-heaven"> %}Wheel of Heaven{% </wiki> %} 框架將歲差讀為文集詮釋工作的**年代基礎設施**。歲差**時代**為{% <wiki slug="elohim"> %}耶洛因{% </wiki> %}計畫的主要事件定年:**處女座**(約公元前 13,170–11,010 年)對應〈創世記〉第 1 章的 *yom* 5 階段;**獅子座**(約公元前 11,010–8,850 年)對應 *yom* 6 的人類合成;**巨蟹座**(約公元前 8,850–6,690 年)對應 *yom* 7 的大洪水前時期;**雙子座**(約公元前 6,690–4,530 年)對應 *yom* 8 的大洪水;**金牛座**(約公元前 4,530–2,370 年)對應蘇美、埃及與青銅時代諸文明;**白羊座**(約公元前 2,370–210 年)對應希伯來先知時期;**雙魚座**(約公元前 210 年–公元 1950 年)對應基督教紀元;**水瓶座**(約公元 1950 年起)對應當代的復原。歲差內容在跨文化神話中的保存——由**喬爾喬·德·桑提利亞納與赫塔·馮·德欽德的《哈姆雷特之磨:論神話與時間的框架》**(Gambit,1969){{ <cite id="hamlets-mill" text="[2]" title="Santillana & von Dechend, *Hamlet's Mill* (1969) — the foundational thesis on pre-Hipparchian mythological encoding of precession" /> }}所闡發——被讀為歲差知識在希帕克斯之前即已經由文集所探討之源典傳統材料傳遞的證據。
 
 ## 天文現象
 
@@ -99,7 +101,7 @@ key_external_references = "Santillana, Giorgio de, and Hertha von Dechend. *Haml
 
 主要成因是太陽與月亮對地球**赤道隆起**施加的**引力力矩**。地球是一個**扁球體**——其赤道直徑(約 12,756 公里)比極直徑(約 12,714 公里)多出約 43 公里,這多出的部分是自轉所造成的——而其自轉軸相對於軌道平面(**黃道**)傾斜約 23.4°,因此作用於隆起部分的拉力與自轉軸成一角度,產生一個朝向黃道垂線的**力矩**。由於受到地球自轉角動量的抵抗,這個力矩並不會使自轉軸重新對齊,而是使其在約 25,772 年間掃過一個圓錐,就像旋轉陀螺的擺動一樣。
 
-**日月分量**(月亮與太陽)約佔此運動的 96%;**行星分量**(主要是木星與金星)貢獻其餘約 4%。兩者之和即**總歲差**,在當前曆元約為每年 50.29 角秒。{{ footnote(id="2") }}
+**日月分量**(月亮與太陽)約佔此運動的 96%;**行星分量**(主要是木星與金星)貢獻其餘約 4%。兩者之和即**總歲差**,在當前曆元約為每年 50.29 角秒。{{ <footnote id="2" /> }}
 
 ### 與相關現象的區別
 
@@ -117,7 +119,7 @@ key_external_references = "Santillana, Giorgio de, and Hertha von Dechend. *Haml
 軸向歲差的主要經驗特徵有:
 
 - **分點的位移**沿黃道進行。春分點——春分時太陽相對於恆星的位置——以歲差速率沿黃道向西移動,在一個週期中走遍全部 360°。
-- **天極位置的改變**。在一個週期中,天極相對於恆星描出半徑約 23.4° 的圓。目前的北極星是**北極星**(勾陳一,α Ursae Minoris,距北天極約 0.7°);南天極附近則沒有亮度相當的星。{{ footnote(id="6") }}
+- **天極位置的改變**。在一個週期中,天極相對於恆星描出半徑約 23.4° 的圓。目前的北極星是**北極星**(勾陳一,α Ursae Minoris,距北天極約 0.7°);南天極附近則沒有亮度相當的星。{{ <footnote id="6" /> }}
 - 恆星與星座在季節標記時的**升起與落下位置的位移**,足以在 1,000–2,000 年間改變季節夜空的面貌。
 - **回歸年與恆星年的差異**。**回歸年**(太陽回到同一個分點或至點)約為 365.2422 日;**恆星年**(太陽回到相對於恆星的同一位置)約為 365.2564 日;每年約 20 分鐘的差異即歲差的累積效應。
 
@@ -125,7 +127,7 @@ key_external_references = "Santillana, Giorgio de, and Hertha von Dechend. *Haml
 
 北天極的緩慢運動,在整個週期中使一連串恆星依次靠近天極:
 
-- **右樞**(α Draconis)——約**公元前 2,800 年**的北極星,最接近時距天極約 0.1° 以內。第四王朝的金字塔建造者(約公元前 2,600–2,500 年)將金字塔通道對準右樞,即當時的極星。{{ footnote(id="4") }}
+- **右樞**(α Draconis)——約**公元前 2,800 年**的北極星,最接近時距天極約 0.1° 以內。第四王朝的金字塔建造者(約公元前 2,600–2,500 年)將金字塔通道對準右樞,即當時的極星。{{ <footnote id="4" /> }}
 - **北極星**(勾陳一,α Ursae Minoris)——目前的極星,約於**公元 2102 年**最接近,約 0.45°。
 - **少衛增八**(γ Cephei)——約**公元 4,000 年**時最接近天極的較亮恆星。
 - **織女星**(α Lyrae)——約**公元 13,727 年**時最接近天極的亮星,約 5°。織女星是天空中最亮的恆星之一(視星等 0.03),它的接近將形成整個週期中最醒目的極星構型。
@@ -141,7 +143,7 @@ key_external_references = "Santillana, Giorgio de, and Hertha von Dechend. *Haml
 
 **吠陀傳統**——大約公元前 1 千紀的 *Jyotisha*(天文學)文本——包含大量天文內容,包括 *yuga* 週期(約 432 萬年的宇宙論週期),但其與歲差的關係確實存在爭議:有些人將較短的 *yuga* 時期(*manvantara* 及更小的劃分)讀為歲差性的,另一些人則讀為純粹的宇宙論數字。學術立場認為,印度對歲差的明確辨識晚於希臘的發現;框架對更早的印度傳遞問題保持開放。
 
-**《哈姆雷特之磨》論點**(桑提利亞納與馮·德欽德,1969){{ cite(id="hamlets-mill", text="[2]", title="Santillana & von Dechend, *Hamlet's Mill* (1969) — pre-Hipparchian mythological encoding of precession") }}對此提出質疑,主張希帕克斯之前的全球神話以象徵形式編碼了歲差內容——下文將有更完整的討論。
+**《哈姆雷特之磨》論點**(桑提利亞納與馮·德欽德,1969){{ <cite id="hamlets-mill" text="[2]" title="Santillana & von Dechend, *Hamlet's Mill* (1969) — pre-Hipparchian mythological encoding of precession" /> }}對此提出質疑,主張希帕克斯之前的全球神話以象徵形式編碼了歲差內容——下文將有更完整的討論。
 
 ### 希帕克斯與這一發現
 
@@ -149,7 +151,7 @@ key_external_references = "Santillana, Giorgio de, and Hertha von Dechend. *Haml
 
 這一發現約在**公元前 129–127 年**,與他的星表(約於公元前 129 年完成,約 850 顆星)相關:他測量亮星相對於分點的黃經,並與約 150 年前**亞歷山卓的提莫恰里斯**(約公元前 320 年–約公元前 260 年)及**阿里斯提洛斯**(活躍於公元前 3 世紀初)的測量相比較。每一個黃經都位移了大致相同的量——**約 2°**——希帕克斯正確地將此讀為分點相對於恆星的運動,而非恆星本身的運動。
 
-他的第一個例子是**角宿一**(α Virginis):提莫恰里斯約於公元前 283 年將其定於秋分點以西 8°,希帕克斯則為 6°。約 150 年間 2° 的位移,給出約**每世紀 1°,即每年 36 角秒**的速率——接近現代的每年 50.29 角秒,希帕克斯將其視為下限。{{ footnote(id="3") }}
+他的第一個例子是**角宿一**(α Virginis):提莫恰里斯約於公元前 283 年將其定於秋分點以西 8°,希帕克斯則為 6°。約 150 年間 2° 的位移,給出約**每世紀 1°,即每年 36 角秒**的速率——接近現代的每年 50.29 角秒,希帕克斯將其視為下限。{{ <footnote id="3" /> }}
 
 他關於歲差的兩部著作——<strong>《論至點與分點的位移》</strong>與<strong>《論年的長度》</strong>——已經失傳,但在托勒密的《天文學大成》中被大量引用。
 
@@ -213,28 +215,28 @@ key_external_references = "Santillana, Giorgio de, and Hertha von Dechend. *Haml
 | **雙魚座時代** | 約公元前 210 年–公元 1950 年 | 約公元 0–2,000 年 |
 | **水瓶座時代** | 約公元 1950 年起 | 約公元 2,000 年起 |
 
-各傳統對時代轉換的定年各不相同,取決於星座邊界的定義(古典占星學中並未標準化)、起始參考點,以及在現代天文速率與占星傳統速率之間的選擇。框架的計算(通用於整個文集)將邊界置於表中的約略年代,並將轉換視為漸進的、誤差約 ±200 年的近似值。{{ footnote(id="5") }} 框架將各時代與耶洛因計畫及先知記錄之事件相對應的認定,見下文。
+各傳統對時代轉換的定年各不相同,取決於星座邊界的定義(古典占星學中並未標準化)、起始參考點,以及在現代天文速率與占星傳統速率之間的選擇。框架的計算(通用於整個文集)將邊界置於表中的約略年代,並將轉換視為漸進的、誤差約 ±200 年的近似值。{{ <footnote id="5" /> }} 框架將各時代與耶洛因計畫及先知記錄之事件相對應的認定,見下文。
 
 ## 在 Wheel of Heaven 框架中
 
 ### 歲差作為年代基礎設施
 
-歲差最基本的用途是作為**年代基礎設施**。{% claim(type="framework", id="woh-claim-0003") %}諸時代提供了一個每週期約 26,000 年的框架——足以容納耶洛因計畫的主要事件(約 13,000 年前、約公元前 11,375 年的人類合成)及其後的歷史——並分為十二個各約 2,150–2,160 年的不同時代{% end %},它與一個可獨立驗證的現象相繫,也與黃道星座在各宗教與文化傳統中的象徵分量相一致。文集將主要事件定年於這些時代:
+歲差最基本的用途是作為**年代基礎設施**。{% <claim type="framework" id="woh-claim-0003"> %}諸時代提供了一個每週期約 26,000 年的框架——足以容納耶洛因計畫的主要事件(約 13,000 年前、約公元前 11,375 年的人類合成)及其後的歷史——並分為十二個各約 2,150–2,160 年的不同時代{% </claim> %},它與一個可獨立驗證的現象相繫,也與黃道星座在各宗教與文化傳統中的象徵分量相一致。文集將主要事件定年於這些時代:
 
 - **處女座**(約公元前 13,170–11,010 年)——〈創世記〉第 1 章的 *yom* 5 階段,人類所依賴之動物生命的合成
 - **獅子座**(約公元前 11,010–8,850 年)——*yom* 6 的人類合成:主要的亞當族合成與伊甸階段
 - **巨蟹座**(約公元前 8,850–6,690 年)——*yom* 7 的大洪水前時期:被逐出伊甸、拿非利人,以及洪水前的文明
 - **雙子座**(約公元前 6,690–4,530 年)——*yom* 8 的大洪水、挪亞之約與天界之戰
 - **金牛座**(約公元前 4,530–2,370 年)——蘇美、埃及與青銅時代諸文明,以及主要的巨石建造
-- **白羊座**(約公元前 2,370–210 年)——希伯來先知時期:從{% wiki(slug="abraham") %}亞伯拉罕{% end %}到摩西、出埃及、西奈山神顯、大衛王朝、先知傳統
+- **白羊座**(約公元前 2,370–210 年)——希伯來先知時期:從{% <wiki slug="abraham"> %}亞伯拉罕{% </wiki> %}到摩西、出埃及、西奈山神顯、大衛王朝、先知傳統
 - **雙魚座**(約公元前 210 年–公元 1950 年)——基督教紀元及後來的宗教發展
-- **水瓶座**(約公元 1950 年起)——被視為<strong>{% wiki(slug="apocalypse") %}啟示{% end %}時代</strong>
+- **水瓶座**(約公元 1950 年起)——被視為<strong>{% <wiki slug="apocalypse"> %}啟示{% </wiki> %}時代</strong>
 
 專門的[處女座時代](../../timeline/age-of-virgo/)、[獅子座時代](../../timeline/age-of-leo/)、[巨蟹座時代](../../timeline/age-of-cancer/)、[雙子座時代](../../timeline/age-of-gemini/)、[金牛座時代](../../timeline/age-of-taurus/)、[白羊座時代](../../timeline/age-of-aries/)、[雙魚座時代](../../timeline/age-of-pisces/)與[水瓶座時代](../../timeline/age-of-aquarius/)條目分別闡述各個時代;本條目則建立它們所依賴的框架。
 
 ### 《哈姆雷特之磨》論點
 
-對歲差與希帕克斯之前神話最完整的學術探討,是**喬爾喬·德·桑提利亞納與赫塔·馮·德欽德的《哈姆雷特之磨:論神話與時間的框架》**(Gambit,1969),{{ cite(id="hamlets-mill", text="[2]", title="Santillana & von Dechend, *Hamlet's Mill* (1969) — full treatment of the precession-in-myth thesis") }}作者為**桑提利亞納**(1902–1974,麻省理工學院科學史教授)與**馮·德欽德**(1915–2001,法蘭克福歌德大學科學史教授)。該書主張:
+對歲差與希帕克斯之前神話最完整的學術探討,是**喬爾喬·德·桑提利亞納與赫塔·馮·德欽德的《哈姆雷特之磨:論神話與時間的框架》**(Gambit,1969),{{ <cite id="hamlets-mill" text="[2]" title="Santillana & von Dechend, *Hamlet's Mill* (1969) — full treatment of the precession-in-myth thesis" /> }}作者為**桑提利亞納**(1902–1974,麻省理工學院科學史教授)與**馮·德欽德**(1915–2001,法蘭克福歌德大學科學史教授)。該書主張:
 
 - 歲差早在希帕克斯之前便已由新石器時代或更早的天文學家發現,可能早至公元前 4,000–6,000 年
 - 這一知識是經由**神話—象徵編碼**,而非直接的天文—文本傳遞,跨越文化與千年流傳下來
@@ -243,11 +245,11 @@ key_external_references = "Santillana, Giorgio de, and Hertha von Dechend. *Haml
 
 其接受情況褒貶不一——在 1970 與 1980 年代的**考古天文學**中頗具影響,但遭到主流古典學者與天文學史家的懷疑,他們質疑:如何在不陷入循環論證的情況下辨識神話中的歲差內容,所提出的新石器時代發現是否有經驗支持,以及跨文化模式是否獨特到需要這一解釋。
 
-框架大體上表示認同。它將源典傳統材料——{% wiki(slug="hebrew-bible") %}希伯來聖經{% end %}、蘇美與埃及的創造傳統、吠陀的 *yuga* 學說、跨文化的神話記錄——讀為保存了來自耶洛因計畫的操作性內容,這一解讀與《哈姆雷特之磨》所主張的「希帕克斯之前的天文學以神話形式留存」相平行。框架將歲差內容讀為耶洛因自身以此週期作為年代參照的證據——與下文比格利諾的解讀相一致——也是其後經由文集所探討之象徵詞彙在人類之間傳遞的證據。
+框架大體上表示認同。它將源典傳統材料——{% <wiki slug="hebrew-bible"> %}希伯來聖經{% </wiki> %}、蘇美與埃及的創造傳統、吠陀的 *yuga* 學說、跨文化的神話記錄——讀為保存了來自耶洛因計畫的操作性內容,這一解讀與《哈姆雷特之磨》所主張的「希帕克斯之前的天文學以神話形式留存」相平行。框架將歲差內容讀為耶洛因自身以此週期作為年代參照的證據——與下文比格利諾的解讀相一致——也是其後經由文集所探討之象徵詞彙在人類之間傳遞的證據。
 
 ### 比格利諾的解讀:歲差作為導航基礎設施
 
-義大利聖經語文學家**毛羅·比格利諾**在其關於希伯來{% wiki(slug="bible") %}聖經{% end %}及{% wiki(slug="anunnaki") %}阿努納奇{% end %}/耶洛因傳統的著作中,發展出一種框架所吸納的歲差解讀。出自比格利諾的 *Il libro che cambierà per sempre le nostre idee sulla Bibbia*(2011,英譯本為 *The Book That Will Forever Change Our Idea About The Bible*){{ cite(id="the-bible-is-not-a-sacred-book", text="[3]", title="Biglino, strict-literal Hebrew Bible series (2010 onward) — precession as Elohim/Anunnaki navigation infrastructure") }}:
+義大利聖經語文學家**毛羅·比格利諾**在其關於希伯來{% <wiki slug="bible"> %}聖經{% </wiki> %}及{% <wiki slug="anunnaki"> %}阿努納奇{% </wiki> %}/耶洛因傳統的著作中,發展出一種框架所吸納的歲差解讀。出自比格利諾的 *Il libro che cambierà per sempre le nostre idee sulla Bibbia*(2011,英譯本為 *The Book That Will Forever Change Our Idea About The Bible*){{ <cite id="the-bible-is-not-a-sacred-book" text="[3]" title="Biglino, strict-literal Hebrew Bible series (2010 onward) — precession as Elohim/Anunnaki navigation infrastructure" /> }}:
 
 > 這個說法指的是一種天象:地軸的擺動或晃動,做出類似緩慢旋轉之陀螺的圓周運動。這種擺動導致諸星座在天球上看似退移。之所以發生,是因為連接春分與秋分的那條假想線,大約每 71 年移動一度。構成整個 360° 天空弧的十二個黃道星座,每一個涵蓋 2,160 年的時期,對應於占星學所稱的「時代」:白羊座時代、金牛座時代,依此類推。因此,360° 的完整週期需要略少於 26,000 年(2160 × 12)。所以,它本來是不可能被觀測與計算出來的。然而,這段被稱為「大年」的漫長時期,卻為世界各地的許多文明所知,例如印度河流域、埃及、中美洲;直到今天,學者們仍在納悶,一個由牧人與農夫組成的游牧民族,如何能夠計算出它的時長!這對阿努納奇「神祇」而言,是否可能有助於計算其母星的軌道時程,並規劃他們必然極為漫長的太空旅行?或許,許多謎團的答案就在於接受這種可能性……
 >
@@ -261,7 +263,7 @@ key_external_references = "Santillana, Giorgio de, and Hertha von Dechend. *Haml
 
 - **〈創世記〉第 1 章的 *yamim* 序列。** 框架對七個 *yamim* 的解讀(見[創世記](../genesis/)與[地球化](../terraforming/)條目)將地球計畫的各階段置於特定的時代:*yom* 1 在摩羯座,*yom* 2 在射手座,*yom* 3 在天蠍座,*yom* 4 在天秤座,*yom* 5 在處女座,*yom* 6 在獅子座,*yom* 7(安息階段)在巨蟹座。依此解讀,〈創世記〉第 1 章保存了一個歲差性的年代結構。
 - **摩西時期(白羊座時代)。** 框架將**公羊**在摩西時期與白羊座時期材料中的突出地位——捆綁以撒時扣在稠密小樹中的公羊(〈創世記〉22:13)、逾越節的羔羊(〈出埃及記〉第 12 章)、西奈山號角的公羊角 *shofar*,以及會幕的獻祭制度——讀為保存了白羊座時代。
-- **基督教時期(雙魚座時代)。** 基督教自最早時期即使用**魚**(希臘文 *ichthys*,「耶穌基督,神之子,救主」的首字母縮寫),福音書敘事中的魚的情節(五餅二魚的增多、呼召漁夫使徒、〈約翰福音〉第 21 章復活後的海邊早餐),以及更廣泛的魚類詞彙,都被讀為保存了雙魚座時代。{{ cite(id="the-gospels-in-the-stars", text="[4]", title="Seiss, *The Gospel in the Stars* — 19th-century treatment of the zodiacal-Christian symbolic correspondence") }}{{ cite(id="mazzaroth-rolleston", text="[5]", title="Rolleston, *Mazzaroth* — the principal Victorian source for the Hebrew/zodiacal interpretive tradition") }}{{ cite(id="mazzaroth-dot-com", text="[6]", title="*Mazzaroth* online compendium — contemporary aggregation of the zodiacal-biblical interpretive tradition") }}
+- **基督教時期(雙魚座時代)。** 基督教自最早時期即使用**魚**(希臘文 *ichthys*,「耶穌基督,神之子,救主」的首字母縮寫),福音書敘事中的魚的情節(五餅二魚的增多、呼召漁夫使徒、〈約翰福音〉第 21 章復活後的海邊早餐),以及更廣泛的魚類詞彙,都被讀為保存了雙魚座時代。{{ <cite id="the-gospels-in-the-stars" text="[4]" title="Seiss, *The Gospel in the Stars* — 19th-century treatment of the zodiacal-Christian symbolic correspondence" /> }}{{ <cite id="mazzaroth-rolleston" text="[5]" title="Rolleston, *Mazzaroth* — the principal Victorian source for the Hebrew/zodiacal interpretive tradition" /> }}{{ <cite id="mazzaroth-dot-com" text="[6]" title="*Mazzaroth* online compendium — contemporary aggregation of the zodiacal-biblical interpretive tradition" /> }}
 - **當代的轉換(雙魚座到水瓶座)。** 框架將對「水瓶座時代」的文化認知——於 1960 年代流行,並有更古老的占星傳統前身——讀為保存了對當前轉換的歲差認定。
 
 [神話素與神話母題清單](../list-of-mythemes-and-mythological-motifs/)條目闡述了這一內容在各傳統中的跨文化保存。
@@ -274,7 +276,7 @@ key_external_references = "Santillana, Giorgio de, and Hertha von Dechend. *Haml
 - **速率**——現代天文速率(每年 50.29 角秒)與占星傳統速率(每個時代 2,160 年)之間的差別,使時代的時長相差約 5–10%
 - **星座邊界**——IAU 標準化的邊界(1930 年定義)與古典占星學的邊界不同,有些地方差異很大
 
-框架採用 2,160 年的數字與表中的邊界,{{ cite(id="the-book-which-tells-the-truth", text="[7]", title="Vorilhon (Raël), *The Book Which Tells the Truth* — primary Raëlian source for the corpus's chronological framework") }}將其視為近似值(±200 年),並將詮釋的重心放在各時代特有的事件上,而非確切的日期。
+框架採用 2,160 年的數字與表中的邊界,{{ <cite id="the-book-which-tells-the-truth" text="[7]" title="Vorilhon (Raël), *The Book Which Tells the Truth* — primary Raëlian source for the corpus's chronological framework" /> }}將其視為近似值(±200 年),並將詮釋的重心放在各時代特有的事件上,而非確切的日期。
 
 ## 文集中的關聯
 
@@ -304,7 +306,7 @@ key_external_references = "Santillana, Giorgio de, and Hertha von Dechend. *Haml
 - **耶洛因對歲差的使用。** 將歲差解讀為耶洛因的導航或年代校準輔助(依比格利諾)仍屬開放;文集並不認定單一用途。
 - **時代轉換的精確定年。** 現行計算給出的是約略邊界,有 ±200 年的不確定性。這些邊界是約定,而非有待更精確測量的天文事件。
 - **與吠陀 *yuga* 週期的關係。** 吠陀的 *yuga* 週期(*manvantara*;*Kali Yuga* / *Dwapara Yuga* / *Treta Yuga* / *Satya Yuga* 的序列;432 萬年的 *Mahayuga*)遠長於歲差週期。較短的細分是否保存了歲差內容,以及兩個框架如何相互關聯,仍屬開放。
-- **當代進入水瓶座時代的轉換。** 框架依正典對水瓶座時代的定年(以 1946 年為錨點),將雙魚座到水瓶座的邊界定於公元 1950 年。其他傳統則將其定於約公元 1900 年至 2700 年之間的不同時點(依 IAU 星座界限的恆星邊界約落在公元 2597 年);框架將這條邊界視為一種約定,而非一條明確的天文界線,如{% wiki(slug="great-year") %}大年{% end %}條目所討論。
+- **當代進入水瓶座時代的轉換。** 框架依正典對水瓶座時代的定年(以 1946 年為錨點),將雙魚座到水瓶座的邊界定於公元 1950 年。其他傳統則將其定於約公元 1900 年至 2700 年之間的不同時點(依 IAU 星座界限的恆星邊界約落在公元 2597 年);框架將這條邊界視為一種約定,而非一條明確的天文界線,如{% <wiki slug="great-year"> %}大年{% </wiki> %}條目所討論。
 
 ## 另見
 

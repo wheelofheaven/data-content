@@ -30,14 +30,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "古代と前近代の文化の天文学的知識、実践、信仰を研究する学際的な科学分野。コーパスの年代学的枠組みに最も直接関わる経験的な学問"
-disciplinary_emergence = "サー・ノーマン・ロッキャー(*The Dawn of Astronomy*、1894年)。アレクサンダー・トム(1950年代–1970年代)。ジェラルド・ホーキンズ(*Stonehenge Decoded*、1965年)。1960年代–1970年代を通じて独立した学問分野として確立"
-principal_methodological_framework = "Green vs. brown archaeoastronomy distinction (Ruggles); statistical-quantitative analysis (green) vs. intensive cultural-ethnographic engagement (brown)"
-principal_research_methods = "セオドライトで配列の方位角を測定する現地調査。古代の天空の天文学的再構成。民族誌的・民族史的研究。配列の母集団の統計的分析。古代の天体条件の計算機シミュレーション。考古学と天文学を統合した分析"
-principal_documented_phenomena = "太陽の配列(至点、分点、四季の中間日)。月の配列(18.6年周期のメジャー・ルナー・スタンドスティル)。恒星の配列(シリウスのヒライアカル・ライジング、オリオン、プレアデスほか)。惑星の配列(主に金星)。歳差運動の内容(程度については議論がある)。暦法的・数学的内容。より広い宇宙論的・宗教的内容"
-principal_corpus_engagement = "コーパスの年代学的枠組みの経験的基盤としての主流の考古天文学。重要な方法論的立場としての、*Hamlet's Mill* の歳差運動の符号化仮説。創造者との接触を通じて教えられた、ヒッパルコス以前の歳差運動の認識を、コーパス独自の主張とする"
-distinguished_from = "占星術(天と地の照応の伝統)。天文学史(主に文字記録を通じた天文学的知識の研究)。疑似考古天文学(主流の考古天文学がその方法を批判する代替的伝統)"
-status_in_framework = "コーパスの年代学的枠組みに最も関わる経験的な学問。*Hamlet's Mill* の仮説を推論による基盤として採る。厳密な考古天文学を推測的な代替的伝統から区別しつつ、両者を公正に読む"
+rows = [
+    ["type", "古代と前近代の文化の天文学的知識、実践、信仰を研究する学際的な科学分野。コーパスの年代学的枠組みに最も直接関わる経験的な学問"],
+    ["disciplinary_emergence", "サー・ノーマン・ロッキャー(*The Dawn of Astronomy*、1894年)。アレクサンダー・トム(1950年代–1970年代)。ジェラルド・ホーキンズ(*Stonehenge Decoded*、1965年)。1960年代–1970年代を通じて独立した学問分野として確立"],
+    ["principal_methodological_framework", "Green vs. brown archaeoastronomy distinction (Ruggles); statistical-quantitative analysis (green) vs. intensive cultural-ethnographic engagement (brown)"],
+    ["principal_research_methods", "セオドライトで配列の方位角を測定する現地調査。古代の天空の天文学的再構成。民族誌的・民族史的研究。配列の母集団の統計的分析。古代の天体条件の計算機シミュレーション。考古学と天文学を統合した分析"],
+    ["principal_documented_phenomena", "太陽の配列(至点、分点、四季の中間日)。月の配列(18.6年周期のメジャー・ルナー・スタンドスティル)。恒星の配列(シリウスのヒライアカル・ライジング、オリオン、プレアデスほか)。惑星の配列(主に金星)。歳差運動の内容(程度については議論がある)。暦法的・数学的内容。より広い宇宙論的・宗教的内容"],
+    ["principal_corpus_engagement", "コーパスの年代学的枠組みの経験的基盤としての主流の考古天文学。重要な方法論的立場としての、*Hamlet's Mill* の歳差運動の符号化仮説。創造者との接触を通じて教えられた、ヒッパルコス以前の歳差運動の認識を、コーパス独自の主張とする"],
+    ["distinguished_from", "占星術(天と地の照応の伝統)。天文学史(主に文字記録を通じた天文学的知識の研究)。疑似考古天文学(主流の考古天文学がその方法を批判する代替的伝統)"],
+    ["status_in_framework", "コーパスの年代学的枠組みに最も関わる経験的な学問。*Hamlet's Mill* の仮説を推論による基盤として採る。厳密な考古天文学を推測的な代替的伝統から区別しつつ、両者を公正に読む"],
+]
 +++
 
 **Archaeoastronomy** is the interdisciplinary study of how ancient and
@@ -181,10 +183,10 @@ correctly dated. What the corpus adds is a reading of the *pattern*: the
 recurrence of the same astronomical content across cultures that had no ordinary
 contact, and above all the traces of precessional awareness that the
 [Hamlet's Mill](/wiki/hamlets-mill/) thesis (Giorgio de Santillana and Hertha von
-Dechend, 1969) finds encoded in the world's mythology. {% claim(type="inferred", id="woh-claim-0014") %}The corpus adopts that
+Dechend, 1969) finds encoded in the world's mythology. {% <claim type="inferred" id="woh-claim-0014"> %}The corpus adopts that
 precessional-encoding thesis as interpretive infrastructure — honestly, as an
 inferred reading rather than an established fact, with the mainstream verdict
-that it remains unproven kept in plain view.{% end %}
+that it remains unproven kept in plain view.{% </claim> %}
 
 Where the corpus parts from the mainstream is on a single empirical claim: that
 explicit awareness of precession existed well before Hipparchus. On the

@@ -89,28 +89,28 @@ science we do not yet have, because we have been standing too close, and
 have been, ourselves, the tissue under the microscope?
 
 The Raëlian canon states the premise without hedging. In the second
-message, laying out how {% wiki(slug="elohim") %}the Elohim{% end %} can foresee the future of a
-civilization they cannot control, {% wiki(slug="yahweh") %}Yahweh{% end %} asks {% wiki(slug="rael") %}Raël{% end %} to hold a single
+message, laying out how {% <wiki slug="elohim"> %}the Elohim{% </wiki> %} can foresee the future of a
+civilization they cannot control, {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %} asks {% <wiki slug="rael"> %}Raël{% </wiki> %} to hold a single
 picture in mind:
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=2, verse=101) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={2} verse={101}> %}
 It is exactly the same thing for humanity, considering each human to be
 like a cell of the great being in gestation, that is, Humanity.
-{% end %}
+{% </library> %}
 
 A being in gestation — and not as a figure of speech: a single organism,
 still forming, of which you and I and everyone who has ever lived are
-the constituent cells.{{ footnote(id="1") }}
+the constituent cells.{{ <footnote id="1" /> }}
 The claim is startling enough on its own. What makes it the seed of a
 discipline rather than a devotional image is the sentence Yahweh places
 right beside it: that *because* humanity is such an organism, its future
 can be predicted the way an embryologist predicts a foetus's.
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=2, verse=99) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={2} verse={99}> %}
 This is why, although we cannot predict the future of individuals, we can
 predict, however, what should normally happen to a living organism during
 the gestation period or to a Humanity in the course of its development.
-{% end %}
+{% </library> %}
 
 Those two sentences together describe a science. Its object
 is humanity-as-organism. Its method is developmental prediction — the same
@@ -123,17 +123,17 @@ fail to be born.
 
 The Wheel of Heaven project has a name for the parts of that picture. The
 comparison of humanities across worlds it calls
-{% wiki(slug="cosmic-competition") %}Cosmic Competition{% end %}; the
-failure mode it calls {% wiki(slug="samsara") %}Saṃsāra{% end %}; the
-successful outcome it calls the {% wiki(slug="golden-age") %}Golden
-Age{% end %}. What it does not yet have is a name for the *science itself*
+{% <wiki slug="cosmic-competition"> %}Cosmic Competition{% </wiki> %}; the
+failure mode it calls {% <wiki slug="samsara"> %}Saṃsāra{% </wiki> %}; the
+successful outcome it calls the {% <wiki slug="golden-age"> %}Golden
+Age{% </wiki> %}. What it does not yet have is a name for the *science itself*
 — the discipline that would study the organism as an organism. This
 Explainer proposes one, and argues that half the discipline already
 exists, scattered across a century of work under other headings.
 
 ## A discipline that does not yet exist
 
-Call it **civilizational morphology**{{ footnote(id="2") }} — the study of
+Call it **civilizational morphology**{{ <footnote id="2" /> }} — the study of
 the form, growth, and transformation of humanity as a single developing
 planetary body.
 
@@ -164,12 +164,12 @@ the sum and trajectory of all of them.
 Other names would serve, and each catches something the others miss. The
 plainest is **civilizational biology** — the label a reader raised on
 *sociobiology* and *astrobiology* reaches for first. Another is
-**{% wiki(slug="macrobiology") %}macrobiology{% end %}**, and its symmetry is exact enough to be worth pausing on:
-{% claim(type="speculative", id="woh-claim-0025") %}microbiology studies the cell and the units of its scale, so a
+**{% <wiki slug="macrobiology"> %}macrobiology{% </wiki> %}**, and its symmetry is exact enough to be worth pausing on:
+{% <claim type="speculative" id="woh-claim-0025"> %}microbiology studies the cell and the units of its scale, so a
 macrobiology would study the systems *composed of* biological units the way
 a cell is composed of microbiological ones — humanity standing to the human
 as the human stands to the cell, one more rung on the same ladder the
-previous Explainer climbed up and down without end.{% end %} The older and more
+previous Explainer climbed up and down without end.{% </claim> %} The older and more
 precise word, though, is **morphology**, the study of *form*, and it is
 the one to keep in front. A morphology claims only to read the shape of
 the whole; a *biology* asserts that the whole is itself alive. The second
@@ -232,7 +232,7 @@ are three — and the canon quietly supplies the strongest of them.
 The first road around the wall is the one Diamond actually walked: find
 the places where history, by accident, ran something close to a
 controlled experiment on its own. He calls them **natural experiments of
-history**,{{ footnote(id="3") }} and his opening case is the cleanest in
+history**,{{ <footnote id="3" /> }} and his opening case is the cleanest in
 the literature.
 
 Around 1000 CE a population of Polynesian farmers settled New Zealand and
@@ -369,11 +369,11 @@ Geoffrey West spent his career measuring how living things scale — how an
 animal's heartbeat, lifespan, and energy use change with its size — and
 found, across the whole tree of life, the astonishing regularity that
 "The Infinite in Both Directions" has already made central to this
-project: the {% wiki(slug="mass-effect") %}quarter-power laws{% end %} that
+project: the {% <wiki slug="mass-effect"> %}quarter-power laws{% </wiki> %} that
 make a mouse and a whale run the same billion-heartbeat life at different
 speeds. Biological organisms scale **sublinearly**: double an animal's
-mass and it needs less than double the energy, because a {% wiki(slug="fractal-cosmology") %}fractal supply
-network{% end %} gets more efficient at scale. Sublinear scaling has a consequence
+mass and it needs less than double the energy, because a {% <wiki slug="fractal-cosmology"> %}fractal supply
+network{% </wiki> %} gets more efficient at scale. Sublinear scaling has a consequence
 West states flatly — it produces "bounded growth and a finite life span."
 The animal grows fast when young, slows, stops, and dies.
 
@@ -385,7 +385,7 @@ whose "social metabolic rate" outpaces its own maintenance costs and so
 grows without the built-in ceiling that kills animals. This sounds like
 good news and is in fact the discipline's sharpest warning. Superlinear
 growth, run through the same equations, produces a **finite-time
-singularity**{{ footnote(id="4") }}: the mathematics races to infinity in a
+singularity**{{ <footnote id="4" /> }}: the mathematics races to infinity in a
 finite time, which is impossible, so the system must either collapse or
 reset itself with a fundamental innovation. And to keep resetting, "the
 time between successive innovations has to get shorter and shorter … we
@@ -408,7 +408,7 @@ organism whose metabolism has entered the phase where it either transforms
 utterly or tears itself apart.
 
 And the organism grew a nervous system to match. The concept for it is
-old — the **noosphere**,{{ footnote(id="5") }} the
+old — the **noosphere**,{{ <footnote id="5" /> }} the
 "thinking layer" of the Earth that Vladimir Vernadsky and Pierre Teilhard
 de Chardin proposed in the 1920s and 30s: the idea that once a species
 becomes able to reshape its whole planet and to knit its minds together
@@ -426,8 +426,8 @@ solutions. Whatever one makes of the metaphysics, the empirical core is
 now literally visible from orbit: a planet that eight decades ago had no
 integrated nervous system now has one, carrying the signals of eight
 billion cells across itself at the speed of light. The canon named the
-threshold precisely — the {% wiki(slug="apocalypse") %}Age of the
-Apocalypse{% end %}, the age of *revelation*, dated to 1945, defined by the
+threshold precisely — the {% <wiki slug="apocalypse"> %}Age of the
+Apocalypse{% </wiki> %}, the age of *revelation*, dated to 1945, defined by the
 moment humanity could both destroy itself with the atom and speak across
 the oceans and see with electronic eyes. Read morphologically, that is the
 description of an organism whose nervous system has just switched on, in
@@ -464,8 +464,8 @@ specimen, and the discipline will have to walk it.
 
 The second road we cannot walk, but someone else can — and this is the
 canon's quiet, radical contribution. A civilization that is not inside the
-specimen at all: one that stands outside, having {% wiki(slug="life-engineering") %}created human life{% end %} on {% wiki(slug="cosmic-pluralism") %}many
-worlds{% end %}, deliberately, as an experiment, and watched each one run to its
+specimen at all: one that stands outside, having {% <wiki slug="life-engineering"> %}created human life{% </wiki> %} on {% <wiki slug="cosmic-pluralism"> %}many
+worlds{% </wiki> %}, deliberately, as an experiment, and watched each one run to its
 outcome. Such a civilization would possess
 exactly the dataset embryology has and history lacks: *many instances of
 the same process, observed to completion, from the outside*. It would have
@@ -475,18 +475,18 @@ moment it will either mature or destroy itself, and here is the
 distribution of which*. That is not speculation piled on the canon; it is
 what the canon explicitly claims the Elohim can do, and why:
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=2, verse=98) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={2} verse={98}> %}
 In the same way, we who are used to creating life on an infinity of
 planets, know what happens to a Humanity which has reached your level of
 technology, without having reached an equivalent level of wisdom.
-{% end %}
+{% </library> %}
 
 Read that as a claim about *method* and it is precisely the resolution of
 the sample-of-one problem. The Elohim are civilizational morphologists who
 have the one thing the discipline needs and can never obtain for itself: a
 population of specimens. A
-{% wiki(slug="cosmic-competition") %}disinterested life-engineering
-civilization{% end %} — creating not out of appetite or conquest but as a
+{% <wiki slug="cosmic-competition"> %}disinterested life-engineering
+civilization{% </wiki> %} — creating not out of appetite or conquest but as a
 matter of course, "on an infinity of planets" — would accumulate, across
 cosmic time, the comparative embryology of humanities. It would know the
 shape because it had seen the shape, many times, from above the horizon
@@ -515,11 +515,11 @@ flinch at that place. It names it, and makes it the center of the whole
 picture.
 
 The name it uses is borrowed from the East. In the second message, Yahweh
-rereads the Buddhist doctrine of {% wiki(slug="samsara") %}saṃsāra{% end %}
+rereads the Buddhist doctrine of {% <wiki slug="samsara"> %}saṃsāra{% </wiki> %}
 — the wheel of death and rebirth — not as a fact about individual souls
 but as a fact about *humanities*:
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=24) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={24}> %}
 In fact, it is a very good description which applies not to the individual
 but to humanity entire which must resist the demons which can make it fall
 back into the cycle each time it is in a position to choose; these demons
@@ -529,19 +529,19 @@ civilizations where science is at the service of men … It is the choice
 between paradise, which a pacific use of science permits, and the hell of a
 return to the primitive stage, where man undergoes nature instead of
 dominating it to profit from it.
-{% end %}
+{% </library> %}
 
 This is the failure mode stated as cosmology. A humanity that reaches the
 threshold of real power — the power to leave its planet, and equally the
 power to end itself — faces a fork. Master its aggression, and it matures
 into the Golden Age, the "golden age of interplanetary civilization"
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=23) %}ETTMTTP 2:23{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={23}> %}ETTMTTP 2:23{% </libref> %}).
 Fail, and it self-destructs, and the survivors — if any — begin again from
 the primitive stage, "a new slow progression from the state of primitive
 towards that of an evolved people, in a hostile world, with all that this
 entails of sufferings." The wheel turns; the organism miscarries; another
 humanity, on this world or another, starts the gestation over. This is
-what the {% wiki(slug="swastika") %}swastika{% end %} at the center of the
+what the {% <wiki slug="swastika"> %}swastika{% </wiki> %} at the center of the
 Elohim's emblem means, on Yahweh's own gloss — not a political obscenity
 but the oldest human sign for the cycle, "the svastika or gammadion cross
 which one finds in numerous ancient writings and which signifies the
@@ -550,13 +550,13 @@ cycle."
 And the selection is not gentle. Yahweh states it as a law operating "on
 the cosmic scale":
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=25) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={25}> %}
 This is, in a way, a natural selection, on the cosmic scale, of the species
 capable of escaping their planet. Only those who perfectly master their
 aggressiveness can attain this stage. The others self-destruct as soon as
 their scientific and technological level permits them to invent weapons
 powerful enough for that.
-{% end %}
+{% </library> %}
 
 A morphologist reading mainstream science will recognize this immediately,
 because mainstream science has its own name for it: the **Great Filter**,
@@ -571,12 +571,12 @@ the canon differs is in refusing to make the filter a wall of pure chance.
 It makes it a *test of maturity* — and, crucially, it makes it winnable,
 though barely:
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=2, verse=96) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={2} verse={96}> %}
 There is, unfortunately, but one chance in one hundred that your Humanity
 will not self-destroy, and every Raelian must act as if Mankind would be
 wise enough to understand and grab this tiny chance of escaping the final
 cataclysm, so as to enter the Golden Age.
-{% end %}
+{% </library> %}
 
 One in a hundred — a brutal number, and deliberately so. Its logic cuts
 against every fatalism above. Spengler said the death was fixed by
@@ -594,7 +594,7 @@ power — and that this, and only this, is what "escaping the cycle" means.
 The idea that competing humanities are being run in parallel and evaluated
 against a single standard of maturity — Earth one specimen among several,
 "several humanities in competition" for the inheritance of the
-{% wiki(slug="cosmic-chain") %}cosmic chain{% end %} — is the canon's way of
+{% <wiki slug="cosmic-chain"> %}cosmic chain{% </wiki> %} — is the canon's way of
 saying that the embryology has a pass mark, and that not every embryo
 reaches it.
 
@@ -627,7 +627,7 @@ only doing its job. This is not a hypothetical slippage. It is the exact
 move by which twentieth-century totalitarianisms justified the spending of
 persons for the "health" of the race or the state — the organism metaphor
 weaponized, the individual reduced to tissue. Statisticians have a colder
-name for the same error, the **ecological fallacy**{{ footnote(id="6") }}:
+name for the same error, the **ecological fallacy**{{ <footnote id="6" /> }}:
 inferring the individual from the aggregate, treating a property of the
 whole as a property of each part. Build a science on "each human is a cell"
 and you have written the ecological fallacy into its foundations and handed
@@ -643,8 +643,8 @@ without concluding that the body may eat its cells; a civilizational
 morphology can describe the species-organism while insisting, as the canon
 in fact insists, that its purpose is served by the flourishing of the
 cells, not their expenditure. Raël, answering a reader, is emphatic on exactly this point:
-{% wiki(slug="infinity") %}the Infinite{% end %} is "infinitely" indifferent to our decisions
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=1, verse=44) %}LWTE 1:44{% end %}),
+{% <wiki slug="infinity"> %}the Infinite{% </wiki> %} is "infinitely" indifferent to our decisions
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={44}> %}LWTE 1:44{% </libref> %}),
 which means no cosmic body is owed our sacrifice; and the individual's life
 "has only the importance that we give it," a value assigned from within,
 not extracted from above. The organism this project describes matures *by*

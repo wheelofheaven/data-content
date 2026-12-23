@@ -95,19 +95,21 @@ id = "escaping-from-eden"
 note = "Wallis's first Eden Series volume — the Anglophone extension of the Biglino-adjacent approach."
 
 [extra.infobox]
-type = "Translator and author; principal contemporary voice of the strict-literal Hebrew reading of the Bible"
-full_name = "Mauro Biglino"
-born = "1950, Turin, Italy"
-nationality = "Italian"
-prior_career = "Professional translator of the Hebrew Masoretic Text for Edizioni San Paolo (Catholic publisher): seventeen books of the Hebrew Bible published in the interlinear Vulgata Ebraico-Interlineare series"
-turning_point = "The publication of his own books from 2010 onward, after which the San Paolo relationship ended and the independent career began"
-principal_works = "*Il libro che cambierà per sempre le nostre idee sulla Bibbia* (2010); *Il dio alieno della Bibbia* (2011); *Non c'è creazione nella Bibbia* (2012); *La Bibbia non parla di Dio* (2015); *La Bibbia non è un libro sacro*; *The Naked Bible* (with Giorgio Cattaneo, English 2022); *Gods of the Bible* (English)"
-method = "The Biglino Method (treated in its own entry): work from the Hebrew text; set aside two millennia of theological interpretation; read the words in their concrete sense — 'facciamo finta che,' let us pretend that the Bible is simply telling the truth"
-signature_readings = "elohim as a plural of concrete individuals; kavod as a heavy object that flies; ruach as something moving through the air; the tetragrammaton as a proper name of unknown meaning, to be left untranslated; bara as separation rather than creation — 'there is no creation in the Bible'"
-media = "Books, lectures, seminars on Hebrew Bible reading, and a substantial YouTube and online presence; joint appearances with Paul Wallis on The 5th Kind TV"
-relation_to_corpus = "Fellow-traveler whose method the corpus adopts as necessary but insufficient; unlike Sendy and Wallis he demonstrably knows the Raëlian material (Raël's texts appear in his bibliographies) while himself remaining a self-declared agnostic"
-distinguished_from = "Jean Sendy (who articulated the same Schliemann-style program in 1969, apparently unknown to Biglino); Paul Wallis (who popularizes and extends the approach in English rather than duplicating the translation career); Zecharia Sitchin and Erich von Däniken (artifact- and cuneiform-led popularization without Biglino's direct Hebrew engagement)"
-status_in_framework = "Registered beside Paul Wallis as one of the two most consequential living voices of neo-euhemerism; eponym of the Biglino Method; his translation-desk credential is the corpus's standing example of what close engagement with the Hebrew text produces"
+rows = [
+    ["type", "Translator and author; principal contemporary voice of the strict-literal Hebrew reading of the Bible"],
+    ["full_name", "Mauro Biglino"],
+    ["born", "1950, Turin, Italy"],
+    ["nationality", "Italian"],
+    ["prior_career", "Professional translator of the Hebrew Masoretic Text for Edizioni San Paolo (Catholic publisher): seventeen books of the Hebrew Bible published in the interlinear Vulgata Ebraico-Interlineare series"],
+    ["turning_point", "The publication of his own books from 2010 onward, after which the San Paolo relationship ended and the independent career began"],
+    ["principal_works", "*Il libro che cambierà per sempre le nostre idee sulla Bibbia* (2010); *Il dio alieno della Bibbia* (2011); *Non c'è creazione nella Bibbia* (2012); *La Bibbia non parla di Dio* (2015); *La Bibbia non è un libro sacro*; *The Naked Bible* (with Giorgio Cattaneo, English 2022); *Gods of the Bible* (English)"],
+    ["method", "The Biglino Method (treated in its own entry): work from the Hebrew text; set aside two millennia of theological interpretation; read the words in their concrete sense — 'facciamo finta che,' let us pretend that the Bible is simply telling the truth"],
+    ["signature_readings", "elohim as a plural of concrete individuals; kavod as a heavy object that flies; ruach as something moving through the air; the tetragrammaton as a proper name of unknown meaning, to be left untranslated; bara as separation rather than creation — 'there is no creation in the Bible'"],
+    ["media", "Books, lectures, seminars on Hebrew Bible reading, and a substantial YouTube and online presence; joint appearances with Paul Wallis on The 5th Kind TV"],
+    ["relation_to_corpus", "Fellow-traveler whose method the corpus adopts as necessary but insufficient; unlike Sendy and Wallis he demonstrably knows the Raëlian material (Raël's texts appear in his bibliographies) while himself remaining a self-declared agnostic"],
+    ["distinguished_from", "Jean Sendy (who articulated the same Schliemann-style program in 1969, apparently unknown to Biglino); Paul Wallis (who popularizes and extends the approach in English rather than duplicating the translation career); Zecharia Sitchin and Erich von Däniken (artifact- and cuneiform-led popularization without Biglino's direct Hebrew engagement)"],
+    ["status_in_framework", "Registered beside Paul Wallis as one of the two most consequential living voices of neo-euhemerism; eponym of the Biglino Method; his translation-desk credential is the corpus's standing example of what close engagement with the Hebrew text produces"],
+]
 +++
 
 **Mauro Biglino** (born 1950 in Turin) is an Italian translator and
@@ -116,7 +118,7 @@ two millennia of theological interpretation — has made him the most
 widely read figure of the contemporary reinterpretive tradition in
 continental Europe. His authority rests on an unusual credential: before
 he wrote a single book of his own, Biglino spent years translating the
-Hebrew {% wiki(slug="masoretic-text") %}Masoretic Text{% end %} into Italian for **Edizioni San Paolo**, the
+Hebrew {% <wiki slug="masoretic-text"> %}Masoretic Text{% </wiki> %} into Italian for **Edizioni San Paolo**, the
 Catholic publishing house, which published seventeen books of the Hebrew
 Bible in his renderings within its interlinear *Vulgata
 Ebraico-Interlineare* series. The method that emerged from that
@@ -212,11 +214,11 @@ and the consolidated *Gods of the Bible*.
 
 The method is treated at full length in the
 [Biglino Method](../biglino-method/) entry; here it needs one
-paragraph. {% claim(type="framework", id="woh-claim-0064") %}Biglino's three commitments are to work from the original
+paragraph. {% <claim type="framework" id="woh-claim-0064"> %}Biglino's three commitments are to work from the original
 Hebrew text; to set aside the accumulated interpretation of the
 Jewish, Christian, and Islamic exegetical traditions; and to read the
 words literally, in their concrete sense, unless the text itself
-signals otherwise.{% end %} The wager is packaged in his signature formula,
+signals otherwise.{% </claim> %} The wager is packaged in his signature formula,
 *facciamo finta che* — "let us pretend that" the Bible is simply
 telling the truth — a deliberately provisional framing: Biglino does
 not assert that the Bible is true, he proposes reading it as if it
@@ -224,9 +226,9 @@ were and observing what coherent account results. The methodological
 precedent is Schliemann's literal reading of Homer, which located
 Troy; the same Schliemann-to-Bible program was articulated by Jean
 Sendy in 1969, four decades before Biglino's independent formulation,
-and {% claim(type="inferred", id="woh-claim-0042") %}the corpus reads the Sendy-Biglino convergence — two translators,
+and {% <claim type="inferred" id="woh-claim-0042"> %}the corpus reads the Sendy-Biglino convergence — two translators,
 two languages, two decades apart, same commitments, same principal
-observations — as itself evidential.{% end %} Where honesty about a term's
+observations — as itself evidential.{% </claim> %} Where honesty about a term's
 meaning is impossible, Biglino's rule is to leave it untranslated:
 "It's a question of integrity, since we do not know exactly what they
 mean."

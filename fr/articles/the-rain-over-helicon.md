@@ -86,7 +86,7 @@ récits. La chronologie fournit une direction ; l'archéologie fournit des
 occasions de contact. Aucune de ces pièces n'est également certaine, et peu
 d'entre elles révèlent le voyageur précis qui transporta un récit. Prises
 ensemble, elles rendent la Grèce archaïque visible à l'intérieur d'un monde
-méditerranéen oriental interconnecté.{{ footnote(id="1") }}
+méditerranéen oriental interconnecté.{{ <footnote id="1" /> }}
 
 Cette méthode impose aussi une discipline à Wheel of Heaven. Le déplacement
 documenté des récits doit être établi avant que ne commence toute lecture plus
@@ -172,7 +172,7 @@ Hésiode réorganise le récit autour du conseil de Gaïa, de la justice de Zeus
 de l'ordre stable de l'Olympe. Le poème grec n'est pas une tablette hittite
 abîmée. C'est une théogonie grecque bâtie avec des matériaux hérités et reçus.
 À la fin du chapitre, West nomme le résultat « une accumulation véritablement
-extraordinaire de matériaux orientaux ».{{ footnote(id="2") }}
+extraordinaire de matériaux orientaux ».{{ <footnote id="2" /> }}
 
 C'est là l'appui le plus solide de tout le débat : la dépendance avec
 transformation. Un argument utile sur l'influence proche-orientale devrait
@@ -262,7 +262,7 @@ errances, qui vit les cités et connut l'esprit de bien des peuples, souffrit
 sur la mer et lutta pour le retour. Le *Gilgamesh* babylonien standard s'ouvre
 sur un homme dont le savoir vient d'avoir tout vu, d'avoir découvert ce qui
 était caché et d'avoir rapporté un renseignement d'avant le
-Déluge.{{ footnote(id="3") }} Les deux ouvertures présentent des héros définis
+Déluge.{{ <footnote id="3" /> }} Les deux ouvertures présentent des héros définis
 par le voyage, la souffrance, le savoir et le retour depuis une frontière que
 les gens ordinaires ne franchissent pas.
 
@@ -378,19 +378,19 @@ Tout ce qui précède relève de la strate directe de cet article : philologie
 comparée, histoire littéraire et transmission humaine plausible, avec un degré
 de confiance gradué à l'intérieur de chacune. Ce qui suit change de catégorie
 probatoire. Son statut est `speculative` et `framework` : endossé par Wheel of
-Heaven et par aucune discipline dominante.{{ footnote(id="4") }}
+Heaven et par aucune discipline dominante.{{ <footnote id="4" /> }}
 
 L'ancrage canonique est concis. Dans
-{% libref(book="the-book-which-tells-the-truth", chapter=5, verse=54) %}LLQDV 5:54{% end %},
+{% <libref book="the-book-which-tells-the-truth" chapter={5} verse={54}> %}LLQDV 5:54{% </libref> %},
 la Grèce figure parmi les pays où les créateurs — les
-{% wiki(slug="elohim") %}Élohim{% end %} — avaient des bases, avec cette
+{% <wiki slug="elohim"> %}Élohim{% </wiki> %} — avaient des bases, avec cette
 mention ajoutée que sa Mythologie contient aussi de grands témoignages.
 L'affirmation 0004 développe un contenu possible de cet énoncé : la succession
 du ciel, les guerres divines, l'assemblée, les unions divino-humaines et le
 transfert puni du savoir y sont lus comme la mémoire transformée du
-{% wiki(slug="theomachy") %}conflit Conseil-Serpentine{% end %}. {% claim(type="framework", id="woh-claim-0007") %}L'affirmation
+{% <wiki slug="theomachy"> %}conflit Conseil-Serpentine{% </wiki> %}. {% <claim type="framework" id="woh-claim-0007"> %}L'affirmation
 0007 place la Grèce à l'intérieur de la sphère d'activité plus vaste dont le
-canon situe le centre de gravité au Proche-Orient.{% end %}
+canon situe le centre de gravité au Proche-Orient.{% </claim> %}
 
 West modifie les conditions dans lesquelles cette lecture peut se faire. Un
 parallèle grec ne peut être traité comme un second témoin indépendant lorsque
@@ -418,11 +418,11 @@ La distinction produit trois contraintes :
   récits se déplacèrent par des gens ; le cadre n'avance aucune prétention
   rivale sur leur voyage.
 
-{% claim(type="speculative", id="woh-claim-0004") %}Selon la lecture de Wheel of Heaven, le meilleur candidat à la mémoire
+{% <claim type="speculative" id="woh-claim-0004"> %}Selon la lecture de Wheel of Heaven, le meilleur candidat à la mémoire
 conservée est l'architecture, non le costume : une assemblée gouvernante
 divisée par la politique à suivre, un conflit entre factions divines, une
 succession d'ordres régnants, une intervention dans le développement humain, et
-un châtiment pour divulgation non autorisée.{% end %} Même là, la transmission
+un châtiment pour divulgation non autorisée.{% </claim> %} Même là, la transmission
 littéraire et la projection sociale demeurent des alternatives suffisantes. Le
 cadre n'a pas encore produit de particularité textuelle qu'elles ne puissent
 expliquer.
@@ -477,8 +477,8 @@ que ses parallèles les plus célèbres et plus prudent que son slogan. Hésiode
 Kumarbi fournissent un cas de dépendance articulée. Les traditions de combat
 montrent une famille mobile dont les différences restent lisibles. Les procédés
 et la diction poétiques révèlent un contact à l'intérieur du métier.
-{% claim(type="direct", id="woh-claim-0005") %}L'*Odyssée* et *Gilgamesh* laissent voir une relation narrative forte sans
-confondre leurs héros.{% end %} L'archéologie et l'histoire sociale fournissent
+{% <claim type="direct" id="woh-claim-0005"> %}L'*Odyssée* et *Gilgamesh* laissent voir une relation narrative forte sans
+confondre leurs héros.{% </claim> %} L'archéologie et l'histoire sociale fournissent
 plusieurs corridors, tout en nous refusant l'itinéraire de chaque récit.
 
 Le résultat n'est ni un miracle autonome nommé Grèce, ni un copiste passif
@@ -497,6 +497,6 @@ temps qu'il fait demeure la question.
 
 - [*Le monde derrière l'Odyssée*](/articles/the-world-behind-the-odyssey/) — le premier article : la composition orale, la mémoire de l'âge du bronze et le monde divin qu'Homère tient pour acquis.
 - [*La face orientale d'Homère*](/articles/the-east-face-of-homer/) — le second article : le corridor oriental, les limites de l'emprunt littéraire et les deux engagements grecs du canon.
-- L'entrée {% wiki(slug="theomachy") %}Théomachie{% end %} compare la famille du combat divin à travers les traditions.
+- L'entrée {% <wiki slug="theomachy"> %}Théomachie{% </wiki> %} compare la famille du combat divin à travers les traditions.
 - La [Théogonie](/library/theogony-woh/) et la [tablette du déluge de Gilgamesh](/library/gilgamesh-woh/) sont disponibles dans les traductions propres du corpus.
 - Le jeu de données [Références croisées de la Théomachie](/datasets/theomachy-crossrefs/) expose la strate comparative passage par passage.

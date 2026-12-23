@@ -25,29 +25,31 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "서사적 사건. 평지의 도시들에서 조직된 인간 복수 운동에 맞선 황소자리 시대 후기의 평의회 타격"
-chronology = "황소자리 시대 후기(아브라함 연대기로 통상 기원전 약 2,000–1,800년). 바벨 개입으로부터 대략 2,500–3,000년 후, 아브라함 생전"
-location = "평지의 도시들 — 소돔(סְדֹם), 고모라(עֲמֹרָה), 그리고 아드마, 스보임, 소알 — 남부 레반트의 요르단 계곡 하류. 주요 장소는 현대의 사해 분지에 해당합니다"
-participants_council_side = "원격 관측으로 상황을 감시한 본국의 영원자 평의회, 위협을 확인하기 위해 파견된 평의회 정찰병 두 명(창세기 19:1의 '두 천사'), 타격을 수행한 평의회 인원"
-participants_human_side = "소돔과 고모라의 주민 — 긴 고요 동안 지식을 다시 모은, 바벨 이후 흩어진 과학 엘리트의 후손. 롯과 그 직계 가족(아브라함의 조카로, 운동에 속하지 않았으며 보존할 가치가 있다고 판단됨)"
-abraham_role = "증인이자 중재자. 마므레의 대화(창세기 18장)는 의인 수의 문턱을 둘러싼 그의 협상을 보존합니다. 문턱이 충족되지 않자 타격이 승인되었고, 그의 조카 롯은 그 전에 구출되었습니다"
-purpose_of_the_rebellion = "조직된 복수: 바벨과 소돔 사이의 긴 고요 동안 구해 내고 다시 축적한 과학 지식을 바탕으로, 평의회의 봉쇄 정책을 힘으로 뒤집으려 한 인간 주도의 계획"
-council_intervention = "(1) 개인 장비(원전의 '휴대용 원자 무기')를 갖춘 정찰병 두 명의 정찰, (2) 보존할 가치가 있는 소수(롯과 그 가족)의 구출, (3) 평지의 도시들에 대한 표적 원자 타격, (4) 사해 분지의 지질학적 변형"
-physical_signature = "사해 분지: 해수면 아래 약 430미터에 있는 초고염 말단호로, 바닷물보다 약 열 배 짜고 일반 수생 생물이 살 수 없습니다. 염화마그네슘 우세, 비정상적인 중금속 농도, 주변의 불모의 염전"
-operational_consequence = "교육받은 계층의 상실로 에덴 계통이 '매우 원시적인 상태'로 전락함. 바벨 이후의 회복기에서 소돔 이후의 퇴행기로의 전환. 뱀 상징이 긍정에서 부정으로 뒤집혀, 이후 악마/루시퍼/뱀의 혼동을 낳음"
-distinguished_from = "바벨 개입(진압된 반역이 아니라 흩어진, 앞선 평화 제안), 대홍수(훨씬 이전의 행성 규모 타격), 더 넓은 테오마키 서사(소돔은 그 안의 황소자리 시대 후기 국면), 통상적인 '소돔의 죄' 해석(이 체계는 성적 일탈이 아니라 정치적·군사적 반역으로 읽습니다)"
-status_in_source_material = "기록됨. 주요 야훼 구절은 *The Book Which Tells the Truth*의 'Sodom and Gomorrah' 절에 나옵니다"
-principal_text = "*The Book Which Tells the Truth*(1974), 'Sodom and Gomorrah' 절(주요 야훼 구절). *timeline.epub*, 황소자리 시대 장, VI절('The Two Scouts, the Strike, and the Dead Sea')과 VII절('The Forgetting and the Transformation of the Serpent')"
+rows = [
+    ["type", "서사적 사건. 평지의 도시들에서 조직된 인간 복수 운동에 맞선 황소자리 시대 후기의 평의회 타격"],
+    ["chronology", "황소자리 시대 후기(아브라함 연대기로 통상 기원전 약 2,000–1,800년). 바벨 개입으로부터 대략 2,500–3,000년 후, 아브라함 생전"],
+    ["location", "평지의 도시들 — 소돔(סְדֹם), 고모라(עֲמֹרָה), 그리고 아드마, 스보임, 소알 — 남부 레반트의 요르단 계곡 하류. 주요 장소는 현대의 사해 분지에 해당합니다"],
+    ["participants_council_side", "원격 관측으로 상황을 감시한 본국의 영원자 평의회, 위협을 확인하기 위해 파견된 평의회 정찰병 두 명(창세기 19:1의 '두 천사'), 타격을 수행한 평의회 인원"],
+    ["participants_human_side", "소돔과 고모라의 주민 — 긴 고요 동안 지식을 다시 모은, 바벨 이후 흩어진 과학 엘리트의 후손. 롯과 그 직계 가족(아브라함의 조카로, 운동에 속하지 않았으며 보존할 가치가 있다고 판단됨)"],
+    ["abraham_role", "증인이자 중재자. 마므레의 대화(창세기 18장)는 의인 수의 문턱을 둘러싼 그의 협상을 보존합니다. 문턱이 충족되지 않자 타격이 승인되었고, 그의 조카 롯은 그 전에 구출되었습니다"],
+    ["purpose_of_the_rebellion", "조직된 복수: 바벨과 소돔 사이의 긴 고요 동안 구해 내고 다시 축적한 과학 지식을 바탕으로, 평의회의 봉쇄 정책을 힘으로 뒤집으려 한 인간 주도의 계획"],
+    ["council_intervention", "(1) 개인 장비(원전의 '휴대용 원자 무기')를 갖춘 정찰병 두 명의 정찰, (2) 보존할 가치가 있는 소수(롯과 그 가족)의 구출, (3) 평지의 도시들에 대한 표적 원자 타격, (4) 사해 분지의 지질학적 변형"],
+    ["physical_signature", "사해 분지: 해수면 아래 약 430미터에 있는 초고염 말단호로, 바닷물보다 약 열 배 짜고 일반 수생 생물이 살 수 없습니다. 염화마그네슘 우세, 비정상적인 중금속 농도, 주변의 불모의 염전"],
+    ["operational_consequence", "교육받은 계층의 상실로 에덴 계통이 '매우 원시적인 상태'로 전락함. 바벨 이후의 회복기에서 소돔 이후의 퇴행기로의 전환. 뱀 상징이 긍정에서 부정으로 뒤집혀, 이후 악마/루시퍼/뱀의 혼동을 낳음"],
+    ["distinguished_from", "바벨 개입(진압된 반역이 아니라 흩어진, 앞선 평화 제안), 대홍수(훨씬 이전의 행성 규모 타격), 더 넓은 테오마키 서사(소돔은 그 안의 황소자리 시대 후기 국면), 통상적인 '소돔의 죄' 해석(이 체계는 성적 일탈이 아니라 정치적·군사적 반역으로 읽습니다)"],
+    ["status_in_source_material", "기록됨. 주요 야훼 구절은 *The Book Which Tells the Truth*의 'Sodom and Gomorrah' 절에 나옵니다"],
+    ["principal_text", "*The Book Which Tells the Truth*(1974), 'Sodom and Gomorrah' 절(주요 야훼 구절). *timeline.epub*, 황소자리 시대 장, VI절('The Two Scouts, the Strike, and the Dead Sea')과 VII절('The Forgetting and the Transformation of the Serpent')"],
+]
 +++
 
 **Sodom and Gomorrah** (Hebrew: סְדֹם וַעֲמֹרָה, *Sedom va-Amorah*) is the
 destruction of the Cities of the Plain recorded in [Genesis](../genesis/) 18–19.
-{% claim(type="framework", id="woh-claim-0062") %}In the Wheel of Heaven framework it is read as a targeted strike by the
+{% <claim type="framework" id="woh-claim-0062"> %}In the Wheel of Heaven framework it is read as a targeted strike by the
 home-world [Council of the Eternals](../council-of-the-eternals/) against an
 organized human vengeance movement: the descendants of the [Babel](../babel/)-era
 scientific elite, who had regathered forbidden knowledge at the Cities of the
 Plain and were preparing an expedition against the creators who had earlier tried
-to destroy them.{% end %} Structurally the event echoes the [Great Flood](../great-flood/)
+to destroy them.{% </claim> %} Structurally the event echoes the [Great Flood](../great-flood/)
 but on a tactical scale — a localized strike on a single rebel centre rather than
 a planetary reset — with [Abraham](../abraham/) interceding beforehand and his
 nephew Lot extracted before the blow fell. On this reading the "two angels" of

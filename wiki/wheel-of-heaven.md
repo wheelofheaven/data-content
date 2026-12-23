@@ -92,20 +92,22 @@ id = "the-zohar-pritzker"
 note = "Matt's Pritzker Edition translation of the Zohar (2003-2017) — standard scholarly access point for the corpus's Kabbalah engagement."
 
 [extra.infobox]
-type = "Curated comparative knowledge project; interpretive framework for the integrated reading of revelation, cosmic chronology, ancient memory, sacred history, and modern reinterpretation"
-project_url = "https://www.wheelofheaven.world"
-project_status = "Active; ongoing development across multiple workstreams (wiki, library, blog, narrated introduction)"
-working_hypothesis = "Terrestrial life was produced by the deliberate scientific work of a specific advanced civilization, called in the Hebrew Bible the Elohim, who arrived on Earth approximately 22,000 years ago and conducted across twelve precessional ages a project of planetary preparation, life synthesis, and the eventual creation of humanity in their own image"
-principal_source_families = "Raëlian canonical texts (Claude Vorilhon, 1974 onward); Jean Sendy's pre-Raëlian Tradition framework (1963 onward); the precessional-mythological reconstruction of *Hamlet's Mill* (Santillana and von Dechend, 1969); the Hebrew Bible read with framework-specific hermeneutic; cross-cultural religious-mythological-archaeological evidence"
-principal_temporal_framework = "The precessional cycle (~25,920-year Great Year) divided into twelve precessional ages of approximately 2,160 years each; the corpus period extends from the Capricorn-age opening at -21,810 to the present Aquarian age (1950 corpus boundary, 1946 source-anchored boundary)"
-name_meaning_principal = "The precessional cycle as the 'wheel of heaven' that turns through the twelve zodiacal constellations across the Great Year; the principal organizing temporal-cosmological framework of the corpus"
-name_meaning_secondary = "The wheel-within-a-wheel imagery of Ezekiel's vision (Ezekiel 1:16, אוֹפַן בְּתוֹךְ הָאוֹפָן, *ofan betokh ha-ofan*) and broader Hebrew Bible spacecraft-imagery preserved in pre-scientific vocabulary"
-distinguished_from = "The Raëlian Movement (the corpus draws on Raëlian source material but is not affiliated with the institutional Raëlian Movement and does not require Raëlian commitments of its readers); Sendy's pre-Raëlian Tradition framework (the corpus extends Sendy's work substantially while retaining its principal interpretive moves); the broader 'ancient aliens' popular-television tradition (the corpus holds to a scholarly register and source-material discipline it lacks); mainstream comparative-religion scholarship (the corpus engages mainstream scholarship in earnest but works from distinctive interpretive commitments)"
-governance_documents = "Project Charter; Editorial Style Guide; Chronology Rules; Nomenclature; Source Methodology; Chapter Index; Master Timeline"
-status_in_framework = "Foundational meta-concept; the entry that articulates what the broader project IS, what it draws on, what it claims, and how it operates"
+rows = [
+    ["type", "Curated comparative knowledge project; interpretive framework for the integrated reading of revelation, cosmic chronology, ancient memory, sacred history, and modern reinterpretation"],
+    ["project_url", "https://www.wheelofheaven.world"],
+    ["project_status", "Active; ongoing development across multiple workstreams (wiki, library, blog, narrated introduction)"],
+    ["working_hypothesis", "Terrestrial life was produced by the deliberate scientific work of a specific advanced civilization, called in the Hebrew Bible the Elohim, who arrived on Earth approximately 22,000 years ago and conducted across twelve precessional ages a project of planetary preparation, life synthesis, and the eventual creation of humanity in their own image"],
+    ["principal_source_families", "Raëlian canonical texts (Claude Vorilhon, 1974 onward); Jean Sendy's pre-Raëlian Tradition framework (1963 onward); the precessional-mythological reconstruction of *Hamlet's Mill* (Santillana and von Dechend, 1969); the Hebrew Bible read with framework-specific hermeneutic; cross-cultural religious-mythological-archaeological evidence"],
+    ["principal_temporal_framework", "The precessional cycle (~25,920-year Great Year) divided into twelve precessional ages of approximately 2,160 years each; the corpus period extends from the Capricorn-age opening at -21,810 to the present Aquarian age (1950 corpus boundary, 1946 source-anchored boundary)"],
+    ["name_meaning_principal", "The precessional cycle as the 'wheel of heaven' that turns through the twelve zodiacal constellations across the Great Year; the principal organizing temporal-cosmological framework of the corpus"],
+    ["name_meaning_secondary", "The wheel-within-a-wheel imagery of Ezekiel's vision (Ezekiel 1:16, אוֹפַן בְּתוֹךְ הָאוֹפָן, *ofan betokh ha-ofan*) and broader Hebrew Bible spacecraft-imagery preserved in pre-scientific vocabulary"],
+    ["distinguished_from", "The Raëlian Movement (the corpus draws on Raëlian source material but is not affiliated with the institutional Raëlian Movement and does not require Raëlian commitments of its readers); Sendy's pre-Raëlian Tradition framework (the corpus extends Sendy's work substantially while retaining its principal interpretive moves); the broader 'ancient aliens' popular-television tradition (the corpus holds to a scholarly register and source-material discipline it lacks); mainstream comparative-religion scholarship (the corpus engages mainstream scholarship in earnest but works from distinctive interpretive commitments)"],
+    ["governance_documents", "Project Charter; Editorial Style Guide; Chronology Rules; Nomenclature; Source Methodology; Chapter Index; Master Timeline"],
+    ["status_in_framework", "Foundational meta-concept; the entry that articulates what the broader project IS, what it draws on, what it claims, and how it operates"],
+]
 +++
 
-{{ diagram(name="wheel-of-heaven", hero=true, alt="A twelve-spoke wheel of the precessional ages, each read as a phase of the Elohim project — Leo (humans made), Cancer (Eden), Gemini (the Flood), Taurus (Babel), Aries (the prophets), Pisces (the gospels), and Aquarius, the current age.", caption="The **Wheel of Heaven** proper: the twelve ~2,160-year precessional ages, each read as a phase of the Elohim project. Ages advance clockwise; the equinox now stands at the Pisces → Aquarius cusp.") }}
+{{ <diagram name="wheel-of-heaven" hero={true} alt="A twelve-spoke wheel of the precessional ages, each read as a phase of the Elohim project — Leo (humans made), Cancer (Eden), Gemini (the Flood), Taurus (Babel), Aries (the prophets), Pisces (the gospels), and Aquarius, the current age." caption="The **Wheel of Heaven** proper: the twelve ~2,160-year precessional ages, each read as a phase of the Elohim project. Ages advance clockwise; the equinox now stands at the Pisces → Aquarius cusp." /> }}
 
 **Wheel of Heaven** names two things that belong together but should not be
 confused. The first is a celestial image: the slow turning of the whole sky
@@ -133,9 +135,9 @@ that makes the day and the yearly orbit that makes the year. Earth's axis is
 tilted about 23.4° from the plane of its orbit and is not fixed in space:
 gravitational torque from the Sun and Moon on the planet's equatorial bulge
 makes the axis sweep a slow cone, like a spinning top that has begun to wobble,
-once every roughly 25,772 years on the modern measurement. {% claim(type="framework", id="woh-claim-0003") %}The framework rounds
+once every roughly 25,772 years on the modern measurement. {% <claim type="framework" id="woh-claim-0003"> %}The framework rounds
 this to 25,920 years, which divides cleanly into twelve ages of 2,160 years
-each.{% end %}{{ footnote(id="1") }} As the axis wheels around, the point where the Sun
+each.{% </claim> %}{{ <footnote id="1" /> }} As the axis wheels around, the point where the Sun
 stands at the spring equinox slides westward through the zodiac at about one
 degree every seventy-two years, and the constellation rising behind that equinox
 Sun — the signature of the epoch — changes roughly every 2,160 years. One
@@ -147,7 +149,7 @@ and [Zodiac](../zodiac/) entries.
 
 The picture of the heavens as a turning wheel, or a great mill grinding, is old
 and widely scattered. Giorgio de Santillana and Hertha von Dechend's *Hamlet's
-Mill* (1969){{ cite(id="hamlets-mill", text="[1]", title="de Santillana & von Dechend, *Hamlet's Mill: An Essay on Myth and the Frame of Time* (1969) — the precession-in-myth thesis") }}
+Mill* (1969){{ <cite id="hamlets-mill" text="[1]" title="de Santillana & von Dechend, *Hamlet's Mill: An Essay on Myth and the Frame of Time* (1969) — the precession-in-myth thesis" /> }}
 assembled a wide body of cross-cultural myth — the Norse and Finnish cosmic
 mills (the *Grotti*, the Finnish *Sampo*), the world-tree and world-pillar that
 "break" at cosmic turning points, the recurring sequences of declining ages —
@@ -158,10 +160,10 @@ grinding marks out the ages.
 
 The project's name carries a second, textual echo as well. In Ezekiel's vision
 the prophet describes "a wheel in the middle of a wheel" — אוֹפַן בְּתוֹךְ
-הָאוֹפָן, *ofan betokh ha-ofan* ({% libref(book="ezekiel-woh", chapter=1, verse=16) %}Ezekiel 1:15–16{% end %}).{{ cite(id="ezekiel", text="[2]", title="Ezekiel 1:15–16 — the wheel-within-a-wheel vision") }}
+הָאוֹפָן, *ofan betokh ha-ofan* ({% <libref book="ezekiel-woh" chapter={1} verse={16}> %}Ezekiel 1:15–16{% </libref> %}).{{ <cite id="ezekiel" text="[2]" title="Ezekiel 1:15–16 — the wheel-within-a-wheel vision" /> }}
 That phrase has a long interpretive history in Jewish and Christian tradition,
 most of it reading the *ofanim* as an order of heavenly beings rather than as
-machinery.{{ footnote(id="2") }} The framework reads the passage more literally,
+machinery.{{ <footnote id="2" /> }} The framework reads the passage more literally,
 as one of several biblical descriptions of an Elohim craft rendered in the only
 vocabulary its witness had. This echo is deliberately secondary: the primary
 wheel of heaven is the precessional cycle, not the wheels of the *merkavah*.
@@ -176,14 +178,14 @@ a project that ran for tens of thousands of years, and the precessional ages are
 its slow hand. The Elohim arrived on Earth roughly 22,000 years ago and, across
 the twelve ages of a single [Great Year](../great-year/), surveyed and prepared
 the planet, synthesized life, and at last created humanity in their own
-image.{{ cite(id="the-book-which-tells-the-truth", text="[3]", title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — the foundational contact account") }}
+image.{{ <cite id="the-book-which-tells-the-truth" text="[3]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — the foundational contact account" /> }}
 Each age carried a phase of the work: the human synthesis in the
 [Age of Leo](../../timeline/age-of-leo/), [Eden](../eden/) in Cancer, the
 [Great Flood](../great-flood/) in Gemini, Babel and the patriarchs in Taurus,
 the Hebrew prophets in Aries, the Christian era in Pisces, and the present
-recovery in the [Age of Aquarius](../../timeline/age-of-aquarius/).{{ cite(id="genesis", text="[4]", title="Genesis — read by the corpus as compressed memory of the Elohim project") }}
+recovery in the [Age of Aquarius](../../timeline/age-of-aquarius/).{{ <cite id="genesis" text="[4]" title="Genesis — read by the corpus as compressed memory of the Elohim project" /> }}
 
-{{ diagram(name="world-ages-timeline", alt="A horizontal timeline of the twelve contiguous precessional ages from the Age of Capricorn (~21,810 BCE, project opening) to the Age of Aquarius (from 1,950 CE, the current age), with key events marked under Leo, Cancer, Gemini, Taurus, Aries, and Pisces.", caption="The precessional-age framework as a timeline: twelve contiguous ~2,160-year ages carrying the corpus's narrative from the project's opening in the Age of Capricorn to the current Age of Aquarius.") }}
+{{ <diagram name="world-ages-timeline" alt="A horizontal timeline of the twelve contiguous precessional ages from the Age of Capricorn (~21,810 BCE, project opening) to the Age of Aquarius (from 1,950 CE, the current age), with key events marked under Leo, Cancer, Gemini, Taurus, Aries, and Pisces." caption="The precessional-age framework as a timeline: twelve contiguous ~2,160-year ages carrying the corpus's narrative from the project's opening in the Age of Capricorn to the current Age of Aquarius." /> }}
 
 Because the wheel turns far too slowly to be caught within one lifetime, the
 framework holds that early cultures did not discover precession on their own but
@@ -198,7 +200,7 @@ Pisces — so that each age left a signature its cultures could carry forward lo
 after its meaning was lost. The corpus formalizes this as the
 [Doubled Signature](../doubled-signature/): each age marked by both its own
 constellation and its zodiacal opposite, the redundancy that lets the
-astronomical content survive transmission.{{ cite(id="intelligent-design-message-from-the-designers", text="[5]", title="Vorilhon (Raël), *Intelligent Design: Message from the Designers* — the collected canon") }}
+astronomical content survive transmission.{{ <cite id="intelligent-design-message-from-the-designers" text="[5]" title="Vorilhon (Raël), *Intelligent Design: Message from the Designers* — the collected canon" /> }}
 
 That the whole Elohim project fits inside roughly one Great Year — some 25,000
 years from the human synthesis to the present transition — is, on this reading,
@@ -227,8 +229,8 @@ The reading rests on a few source families. The Raëlian canon — Claude
 Vorilhon's contact accounts, beginning with *The Book Which Tells the Truth*
 (1974) and collected as *Message from the Designers* — supplies the specific
 content of the hypothesis. Jean Sendy's pre-Raëlian books, above all *Ces dieux
-qui firent le ciel et la terre* (1969){{ cite(id="those-gods-who-made-heaven-and-earth", text="[6]", title="Sendy, *Ces dieux qui firent le ciel et la terre* (1969) — Elohim as a physical civilization") }}
-and *L'ère du Verseau* (1970),{{ cite(id="the-coming-of-the-gods", text="[7]", title="Sendy, *L'Ère du Verseau* (1970) — the Aquarian-age framing and the precessional reading of the Bible") }}
+qui firent le ciel et la terre* (1969){{ <cite id="those-gods-who-made-heaven-and-earth" text="[6]" title="Sendy, *Ces dieux qui firent le ciel et la terre* (1969) — Elohim as a physical civilization" /> }}
+and *L'ère du Verseau* (1970),{{ <cite id="the-coming-of-the-gods" text="[7]" title="Sendy, *L'Ère du Verseau* (1970) — the Aquarian-age framing and the precessional reading of the Bible" /> }}
 give the earlier reading of the Elohim as a physical civilization and of the
 Hebrew Bible through a precessional-zodiacal lens. *Hamlet's Mill* anchors the
 precessional-mythology reading. And a wide body of primary religious,
@@ -264,24 +266,24 @@ infrastructure — honestly, as an inferred reading rather than an established
 fact — and attributes the pre-Hipparchean knowledge to teaching by the Elohim.
 
 Several neighboring frameworks share the direction while differing on warrant.
-{% wiki(slug="zecharia-sitchin") %}Zecharia Sitchin{% end %}'s *The 12th Planet* (1976){{ cite(id="the-12th-planet", text="[8]", title="Sitchin, *The 12th Planet* (1976) — the Anunnaki / Nibiru reading") }}
+{% <wiki slug="zecharia-sitchin"> %}Zecharia Sitchin{% </wiki> %}'s *The 12th Planet* (1976){{ <cite id="the-12th-planet" text="[8]" title="Sitchin, *The 12th Planet* (1976) — the Anunnaki / Nibiru reading" /> }}
 reads the Mesopotamian Anunnaki as extraterrestrial engineers of humanity; the
 Wheel of Heaven framework works principally from Hebrew Bible sources and
 differs from Sitchin on interpretation more than on the basic identification.
-Paul Anthony Wallis's *Escaping from Eden* (2020){{ cite(id="escaping-from-eden", text="[9]", title="Wallis, *Escaping from Eden* (2020) — a strict-translational reading of the Elohim") }}
+Paul Anthony Wallis's *Escaping from Eden* (2020){{ <cite id="escaping-from-eden" text="[9]" title="Wallis, *Escaping from Eden* (2020) — a strict-translational reading of the Elohim" /> }}
 and Mauro Biglino's strict-literal Hebrew work reach a similar reading of the
 Elohim from a translational rather than a Raëlian starting point. Against all of
 these stands ordinary source criticism — the Documentary Hypothesis and its
 successors — which the framework does not contest: whether the Pentateuch was
 assembled from several documentary sources is a separate question from what the
-surviving text remembers, and both can be true at once.{{ footnote(id="5") }}
+surviving text remembers, and both can be true at once.{{ <footnote id="5" /> }}
 
 Two proposed anchors for the name deserve a caution. The connection sometimes
 drawn between "wheel of heaven" and Akhenaten's Aten cult has no direct warrant
 in the Amarna record and is not one the corpus treats as
-established.{{ footnote(id="4") }} And the "forty or so" at the table on the planet of the Eternals
+established.{{ <footnote id="4" /> }} And the "forty or so" at the table on the planet of the Eternals
 (ETTMTTP-2:64) is a figure internal to the Raëlian source, not one derived from
-any single tradition's own reckoning.{{ footnote(id="3") }}
+any single tradition's own reckoning.{{ <footnote id="3" /> }}
 
 ## See also
 
@@ -336,7 +338,7 @@ Vorilhon, Claude (Raël). *Let's Welcome the Extra-Terrestrials* (1979); collect
 
 Vorilhon, Claude (Raël). *Message from the Designers*. Tagman Press, 2005. The collected source compilation.
 
-Vorilhon, Claude (Raël). *{% wiki(slug="geniocracy") %}Geniocracy{% end %}*. Various editions.
+Vorilhon, Claude (Raël). *{% <wiki slug="geniocracy"> %}Geniocracy{% </wiki> %}*. Various editions.
 
 Vorilhon, Claude (Raël). *Sensual Meditation*. Various editions.
 

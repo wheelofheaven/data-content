@@ -30,17 +30,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Concept cosmologique cyclique ; le schéma d'essor et de déclin des civilisations que le corpus lit comme la réalité cosmique conservée dans le *saṃsāra* des traditions indiennes"
-sanskrit = "संसार (saṃsāra, « errance, écoulement continu »)"
-principal_source = "*Les Extra-terrestres m'ont emmené sur leur planète* (Vorilhon, 1975), chapitre « La deuxième rencontre », section « Le bouddhisme » ; *Le Message donné par les extra-terrestres* consolidé (2005)"
-core_articulation = "Buddhist saṃsāra-cycle reread collectively-civilizationally: humanity faces cosmic-civilizational choice between escape from cycle (Golden Age, cosmic-civilizational engagement) or fall back into cycle (primitive-state restart, multi-millennial redevelopment in hostile world)"
-cosmic_civilizational_selection = "« Une sélection naturelle, à l'échelon cosmique, des espèces capables d'échapper à leur planète » (ETTMTTP-2:25) ; les espèces qui maîtrisent leur agressivité atteignent les étoiles, celles qui n'y parviennent pas s'autodétruisent au seuil des armes"
-buddhist_devils = "L'agressivité envers ses semblables ; l'agressivité envers la nature"
-buddhist_awakening = "Un Âge d'or de la civilisation dans lequel la science sert le peuple"
-swastika_connection = "Le svastika lu comme le symbole du cycle conservé à travers les traditions (traité dans l'entrée Svastika)"
-distinguished_from = "Le *saṃsāra* eschatologique individuel (la lecture indienne traditionnelle de la transmigration de l'âme) ; l'Âge d'or (la vie que produit une sortie réussie du cycle) ; l'Apocalypse (le seuil précis de l'ère du Verseau, à partir de 1945)"
-parallel_traditions = "Hindu saṃsāra (Vedic, Upanishadic, Vedantic engagement); Jain karma-cycle; Sikh cycle-content; Greek-Stoic eternal recurrence; Nietzschean eternal return; Mayan Long Count cycles; Norse Ragnarök-regeneration; Chinese cyclical traditions; various indigenous cyclical traditions"
-status_in_framework = "Concept cosmologique cyclique fondateur ; le schéma cosmique que rompt une traversée réussie de l'ère du Verseau ; intégré aux cadres de l'Âge d'or, de l'Apocalypse, de la Chaîne cosmique et de la Compétition cosmique"
+rows = [
+    ["type", "Concept cosmologique cyclique ; le schéma d'essor et de déclin des civilisations que le corpus lit comme la réalité cosmique conservée dans le *saṃsāra* des traditions indiennes"],
+    ["sanskrit", "संसार (saṃsāra, « errance, écoulement continu »)"],
+    ["principal_source", "*Les Extra-terrestres m'ont emmené sur leur planète* (Vorilhon, 1975), chapitre « La deuxième rencontre », section « Le bouddhisme » ; *Le Message donné par les extra-terrestres* consolidé (2005)"],
+    ["core_articulation", "Buddhist saṃsāra-cycle reread collectively-civilizationally: humanity faces cosmic-civilizational choice between escape from cycle (Golden Age, cosmic-civilizational engagement) or fall back into cycle (primitive-state restart, multi-millennial redevelopment in hostile world)"],
+    ["cosmic_civilizational_selection", "« Une sélection naturelle, à l'échelon cosmique, des espèces capables d'échapper à leur planète » (ETTMTTP-2:25) ; les espèces qui maîtrisent leur agressivité atteignent les étoiles, celles qui n'y parviennent pas s'autodétruisent au seuil des armes"],
+    ["buddhist_devils", "L'agressivité envers ses semblables ; l'agressivité envers la nature"],
+    ["buddhist_awakening", "Un Âge d'or de la civilisation dans lequel la science sert le peuple"],
+    ["swastika_connection", "Le svastika lu comme le symbole du cycle conservé à travers les traditions (traité dans l'entrée Svastika)"],
+    ["distinguished_from", "Le *saṃsāra* eschatologique individuel (la lecture indienne traditionnelle de la transmigration de l'âme) ; l'Âge d'or (la vie que produit une sortie réussie du cycle) ; l'Apocalypse (le seuil précis de l'ère du Verseau, à partir de 1945)"],
+    ["parallel_traditions", "Hindu saṃsāra (Vedic, Upanishadic, Vedantic engagement); Jain karma-cycle; Sikh cycle-content; Greek-Stoic eternal recurrence; Nietzschean eternal return; Mayan Long Count cycles; Norse Ragnarök-regeneration; Chinese cyclical traditions; various indigenous cyclical traditions"],
+    ["status_in_framework", "Concept cosmologique cyclique fondateur ; le schéma cosmique que rompt une traversée réussie de l'ère du Verseau ; intégré aux cadres de l'Âge d'or, de l'Apocalypse, de la Chaîne cosmique et de la Compétition cosmique"],
+]
 +++
 
 **Saṃsāra** (Sanskrit संसार, "wandering through, flowing on") is the cycle of

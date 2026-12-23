@@ -46,12 +46,14 @@ references = [
 ]
 
 [extra.infobox]
-type = "Ciudad del Hiyaz, en el oeste de Arabia Saudí; ciudad más santa del islam"
-sanctuary = "La Kaaba, dentro de al-Masjid al-Ḥarām (la Mezquita Sagrada); la Piedra Negra engastada en su esquina oriental; el pozo de Zamzam; las colinas de al-Ṣafā y al-Marwa"
-quranic_names = "Makka (Q 48:24); Bakka (Q 3:96); Umm al-Qurā (Q 6:92; 42:7); al-Balad al-Amīn (Q 95:3)"
-religious_role = "Quibla (dirección) de las cinco oraciones diarias; destino del hach, obligatorio una vez en la vida para todo musulmán que pueda realizarlo (Q 3:97), y de la ʿumra"
-in_the_canon = "No se menciona. El canon nombra a Mahoma entre los representantes de las religiones (ETTMTTP-2:64), pero nunca nombra La Meca, la Kaaba, Ismael ni Agar"
-engaged_hypothesis = "La tesis de Dan Gibson de que las primeras mezquitas miraban hacia Petra; recogida con la fuerza de lo especulativo, con el relato de la «geografía sagrada» de David A. King como objeción vigente y la tensión sin resolver"
+rows = [
+    ["type", "Ciudad del Hiyaz, en el oeste de Arabia Saudí; ciudad más santa del islam"],
+    ["sanctuary", "La Kaaba, dentro de al-Masjid al-Ḥarām (la Mezquita Sagrada); la Piedra Negra engastada en su esquina oriental; el pozo de Zamzam; las colinas de al-Ṣafā y al-Marwa"],
+    ["quranic_names", "Makka (Q 48:24); Bakka (Q 3:96); Umm al-Qurā (Q 6:92; 42:7); al-Balad al-Amīn (Q 95:3)"],
+    ["religious_role", "Quibla (dirección) de las cinco oraciones diarias; destino del hach, obligatorio una vez en la vida para todo musulmán que pueda realizarlo (Q 3:97), y de la ʿumra"],
+    ["in_the_canon", "No se menciona. El canon nombra a Mahoma entre los representantes de las religiones (ETTMTTP-2:64), pero nunca nombra La Meca, la Kaaba, Ismael ni Agar"],
+    ["engaged_hypothesis", "La tesis de Dan Gibson de que las primeras mezquitas miraban hacia Petra; recogida con la fuerza de lo especulativo, con el relato de la «geografía sagrada» de David A. King como objeción vigente y la tensión sin resolver"],
+]
 +++
 
 **La Meca** (árabe <span class="arabic">مكة</span> *Makka*; oficialmente *Makka
@@ -250,11 +252,11 @@ intencionada hacia Petra, con errores que crecen con la distancia al objetivo.
 Su análisis se apoya en las mediciones y las premisas de Gibson, de modo que
 respalda el estudio desde dentro; no es una confirmación independiente de él.
 
-{% claim(type="speculative", id="woh-claim-0024") %}Según la lectura
+{% <claim type="speculative" id="woh-claim-0024"> %}Según la lectura
 revisionista, el estudio se inscribe en una convergencia de otros elementos: la
 ausencia de La Meca en la Arabia de Ptolomeo, la Kaaba irregular de cuatro lados
 de las medidas de al-Azraqī y el propio recuerdo de la tradición de un cambio de
-quibla.{% end %} Cada elemento tiene su propio grado, y ninguno es más fuerte
+quibla.{% </claim> %} Cada elemento tiene su propio grado, y ninguno es más fuerte
 que el estudio. El argumento de Ptolomeo es un argumento de silencio. Al-Azraqī
 escribió dos siglos después de los hechos, y la correspondencia que propone
 Gibson entre sus medidas y un altar de Petra se refiere a una estructura sin
@@ -302,14 +304,14 @@ peregrinación, y esta entrada no extrae del canon ninguna lectura de ellos.
 
 El canon sí nombra al profeta del islam, en una escena que examina el
 Explicativo [*Las cuarenta sillas*](/es/articles/the-forty-chairs/).
-{% claim(type="framework", id="woh-claim-0038") %}En la escena de la mesa del
+{% <claim type="framework" id="woh-claim-0038"> %}En la escena de la mesa del
 segundo mensaje, quien habla señala entre los unos cuarenta representantes de
 las religiones a « Mahomet dans les écrits duquel je suis appelé Allah car il
 n'osait pas me nommer par respect » («Mahoma, en cuyos escritos se me llama Alá,
 pues no se atrevió a nombrarme por respeto»; ETTMTTP-2:64): una de las figuras
 contactadas a través de las cuales, según el relato del canon, los Elohim se
 dirigieron a pueblos y épocas concretos en el registro que cada uno podía
-sostener.{% end %} El corpus registra a Mahoma entre esas figuras y no se
+sostener.{% </claim> %} El corpus registra a Mahoma entre esas figuras y no se
 pronuncia sobre el relato que la tradición islámica hace de su vida, que esta
 entrada ofrece más arriba con la voz propia de la tradición.
 
@@ -322,11 +324,11 @@ geografía y no dice nada de una Casa en Arabia, de un hijo en el desierto ni de
 una peregrinación. No es prueba a favor ni en contra de ningún estudio de
 orientación, y ningún estudio es prueba a su favor.
 
-{% claim(type="speculative", id="woh-claim-0024") %}Wheel of Heaven registra la
+{% <claim type="speculative" id="woh-claim-0024"> %}Wheel of Heaven registra la
 lectura de Petra y la tradición del Hiyaz una junto a otra y deja
 deliberadamente en pie la tensión entre ambas: el corpus registra una
 convergencia y una disputa. No concluye que el santuario se trasladara, y no
-descarta la hipótesis.{% end %} Las entradas [Petra](../petra/) y
+descarta la hipótesis.{% </claim> %} Las entradas [Petra](../petra/) y
 [Hanafiyya](../hanafiyya/) examinan la hipótesis; esta entrada y la entrada
 [Mahoma](../muhammad/) cuentan el relato de la tradición; ninguna de las dos
 familias de entradas se reescribe en función de la otra. Los propios textos de

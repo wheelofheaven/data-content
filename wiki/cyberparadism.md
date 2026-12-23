@@ -48,17 +48,19 @@ footnotes = [
 ]
 
 [extra.infobox]
-type = "Contemporary aesthetic-cultural movement; the visual-conceptual counterpart to Paradism, picturing advanced technology and the natural world in harmony"
-relation_to_paradism = "The aesthetic-cultural counterpart of Paradism — the same post-scarcity, fully-automated content the Raëlian doctrine states as political economy, expressed as a visual language and cultural mood and realised in the digital/AI era through computing and robotics"
-formalization = "Personal Aesthetics Wiki entry (origin venue); *Cyberparadism Manifesto* (April–May 2023) at github.com/zarazinsfuss/cyberparadism-manifesto; 2026 website edition with a field guide and gallery at zarazinsfuss.github.io/cyberparadism"
-principal_articulator = "The Cyberparadism Manifesto author (zarazinsfuss); the wider Aesthetics Wiki contributor community"
-core_principles = "The eight Laws — Abundance, Equity, Freedom, Harmony, Preservation, Recognition, Responsibility, Simplicity"
-principal_signs = "Fusion energy; anti-gravity; synthetic life engineering; terraforming; full automation; open-source collaboration"
-aesthetic_lineage = "Cyberprep (of which the wiki files it as a subset); Post-Cyberpunk; Solarpunk; the wider contemporary aesthetic ecosystem"
-distinguished_from = "Cyberpunk (the dystopian foil); Cyberprep (a cousin without the ecological emphasis); Solarpunk (a cousin without the high-technology emphasis); Atompunk (a retrofuturist parallel); Biopunk (related but distinct)"
-framework_relationship = "Read as the contemporary aesthetic in which the framework's own content surfaces in culture: Eden as the first Cyberparadism, the Planet of the Eternals as the cosmic one, the Aquarian-age threshold as the moment of realisation"
-status_in_framework = "A contemporary cultural phenomenon aligned with the Aquarian-age orientation; cultural reception of framework content rather than framework content itself"
-principal_sources = "*Cyberparadism Manifesto* (zarazinsfuss, 2023); the Personal Aesthetics Wiki entry; the 2026 Field Guide; the wider Cyberparadist visual culture"
+rows = [
+    ["type", "Contemporary aesthetic-cultural movement; the visual-conceptual counterpart to Paradism, picturing advanced technology and the natural world in harmony"],
+    ["relation_to_paradism", "The aesthetic-cultural counterpart of Paradism — the same post-scarcity, fully-automated content the Raëlian doctrine states as political economy, expressed as a visual language and cultural mood and realised in the digital/AI era through computing and robotics"],
+    ["formalization", "Personal Aesthetics Wiki entry (origin venue); *Cyberparadism Manifesto* (April–May 2023) at github.com/zarazinsfuss/cyberparadism-manifesto; 2026 website edition with a field guide and gallery at zarazinsfuss.github.io/cyberparadism"],
+    ["principal_articulator", "The Cyberparadism Manifesto author (zarazinsfuss); the wider Aesthetics Wiki contributor community"],
+    ["core_principles", "The eight Laws — Abundance, Equity, Freedom, Harmony, Preservation, Recognition, Responsibility, Simplicity"],
+    ["principal_signs", "Fusion energy; anti-gravity; synthetic life engineering; terraforming; full automation; open-source collaboration"],
+    ["aesthetic_lineage", "Cyberprep (of which the wiki files it as a subset); Post-Cyberpunk; Solarpunk; the wider contemporary aesthetic ecosystem"],
+    ["distinguished_from", "Cyberpunk (the dystopian foil); Cyberprep (a cousin without the ecological emphasis); Solarpunk (a cousin without the high-technology emphasis); Atompunk (a retrofuturist parallel); Biopunk (related but distinct)"],
+    ["framework_relationship", "Read as the contemporary aesthetic in which the framework's own content surfaces in culture: Eden as the first Cyberparadism, the Planet of the Eternals as the cosmic one, the Aquarian-age threshold as the moment of realisation"],
+    ["status_in_framework", "A contemporary cultural phenomenon aligned with the Aquarian-age orientation; cultural reception of framework content rather than framework content itself"],
+    ["principal_sources", "*Cyberparadism Manifesto* (zarazinsfuss, 2023); the Personal Aesthetics Wiki entry; the 2026 Field Guide; the wider Cyberparadist visual culture"],
+]
 
 [[extra.references]]
 id = "cyberparadism-manifesto"
@@ -175,17 +177,17 @@ note = "Vorilhon's contact account of the Planet of the Eternals, read as the ma
 **Cyberparadism** is a contemporary aesthetic-cultural movement that pictures a
 future in which advanced technology and the natural world are held together
 rather than set against one another, turning scarcity into abundance. It was
-first formalised on the Aesthetics Wiki{{ footnote(id="1") }} and then set out
-systematically in the *Cyberparadism Manifesto* (2023){{ cite(id="cyberparadism-manifesto", text="[1]", title="Cyberparadism Manifesto, zarazinsfuss, 2023") }},
+first formalised on the Aesthetics Wiki{{ <footnote id="1" /> }} and then set out
+systematically in the *Cyberparadism Manifesto* (2023){{ <cite id="cyberparadism-manifesto" text="[1]" title="Cyberparadism Manifesto, zarazinsfuss, 2023" /> }},
 which organises the movement around **eight Laws** — Abundance, Equity, Freedom,
 Harmony, Preservation, Recognition, Responsibility, and Simplicity — and **six
 Signs**: fusion energy, anti-gravity, synthetic life engineering, terraforming,
 full automation, and open-source collaboration.
 
 In the Wheel of Heaven framework, Cyberparadism is read as the aesthetic-cultural
-counterpart of {% claim(type="framework", id="woh-claim-0033") %}[Paradism](../paradism/), the Raëlian doctrine of a post-scarcity,
+counterpart of {% <claim type="framework" id="woh-claim-0033"> %}[Paradism](../paradism/), the Raëlian doctrine of a post-scarcity,
 fully automated, moneyless society modelled on the home world of the
-[Elohim](../elohim/){% end %}. Where Paradism states that content as political economy —
+[Elohim](../elohim/){% </claim> %}. Where Paradism states that content as political economy —
 machines perform the necessary work, money falls away, and people are freed to
 think and create — Cyberparadism gives it a face: a visual language and a cultural
 mood rather than a programme. The two run close enough that the corpus treats the
@@ -204,11 +206,11 @@ as an aesthetic of the machine age it depends on.
 
 The Personal Aesthetics Wiki is a community-edited catalogue of internet-native
 aesthetics, and its entry was where Cyberparadism first took
-shape{{ cite(id="aesthetics-wiki-cyberparadism", text="[2]", title="Personal Aesthetics Wiki entry on Cyberparadism — the origin venue") }}.
+shape{{ <cite id="aesthetics-wiki-cyberparadism" text="[2]" title="Personal Aesthetics Wiki entry on Cyberparadism — the origin venue" /> }}.
 The *Cyberparadism Manifesto*, published on GitHub in April and May 2023, extended
 that entry into a systematic statement, and since 2026 the aesthetic's own website
 has carried a lightly copyedited edition of it alongside a field guide and a
-gallery{{ cite(id="cyberparadism-field-guide", text="[27]", title="Cyberparadism: Field Guide, 2026") }}.
+gallery{{ <cite id="cyberparadism-field-guide" text="[27]" title="Cyberparadism: Field Guide, 2026" /> }}.
 The Manifesto opens with an Alan Kay epigraph — *"The best way to predict the future is to
 invent it"* — and is explicit about its register: *"This is not a political or
 economical manifesto. It serves the purpose to declare the aesthetical principles
@@ -230,7 +232,7 @@ Preservation carry the signature demand that technology be integrated with the
 living world rather than imposed on it; Responsibility weighs the ethical cost of
 great technological power; and Simplicity treats minimalism as a design principle
 rather than a style. The Manifesto insists the Laws are *"not hierarchical in
-nature, but rather complementary facets of a whole"*{{ footnote(id="2") }}. The
+nature, but rather complementary facets of a whole"*{{ <footnote id="2" /> }}. The
 six Signs then name the concrete technologies through which the Laws would be
 realised — fusion energy as the "holy grail of clean and abundant energy,"
 anti-gravity for sustainable spaceflight, synthetic life engineering for
@@ -240,29 +242,29 @@ the movement's social principle.
 
 The Manifesto, some six months the older text, added in November 2023 a note on
 its resemblance to Marc Andreessen's *Techno-Optimist Manifesto* (16 October
-2023){{ cite(id="the-techno-optimist-manifesto", text="[3]", title="Andreessen, The Techno-Optimist Manifesto, 2023") }}
+2023){{ <cite id="the-techno-optimist-manifesto" text="[3]" title="Andreessen, The Techno-Optimist Manifesto, 2023" /> }}
 — *"very reminiscent of the Cyberparadism Manifesto. Go check it out."* Both belong
 to an early-2020s turn toward explicit techno-optimism against the preceding
-decade's techno-pessimism{{ footnote(id="3") }}. The 2026 edition keeps the link
+decade's techno-pessimism{{ <footnote id="3" /> }}. The 2026 edition keeps the link
 but draws the line more sharply: Andreessen's is an economic argument about
 markets, energy and growth, whereas Cyberparadism is broader and more visionary —
 an aesthetic and a civilisational image rather than a policy position, with
 nature, equity, the preservation of life and the long horizon of terraforming and
 the space frontier at its centre.
 
-{{ figure(src="wiki/cyberparadism-atrium-garden", alt="A vast sunlit interior atrium with tiered hanging gardens, a central tree and reflecting water, people at leisure — the Cyberparadism interior.", caption="Inside a Cyberparadist structure: a biophilic atrium where the building is habitat for gardens and people alike.") }}
+{{ <figure src="wiki/cyberparadism-atrium-garden" alt="A vast sunlit interior atrium with tiered hanging gardens, a central tree and reflecting water, people at leisure — the Cyberparadism interior." caption="Inside a Cyberparadist structure: a biophilic atrium where the building is habitat for gardens and people alike." /> }}
 
 ## Etymology and naming
 
 The name joins *cyber-* to *paradise*. The prefix descends from the Greek
 κυβερνήτης (*kybernētēs*, "steersman"), and entered modern use through Norbert
-Wiener's *Cybernetics* (1948){{ cite(id="wiener-cybernetics", text="[4]", title="Wiener, Cybernetics, 1948") }};
+Wiener's *Cybernetics* (1948){{ <cite id="wiener-cybernetics" text="[4]" title="Wiener, Cybernetics, 1948" /> }};
 from there it spread across the vocabulary of computing — *cyberspace*, coined in
-William Gibson's *Neuromancer* (1984){{ cite(id="gibson-neuromancer", text="[5]", title="Gibson, Neuromancer, 1984 — the cyberspace coinage") }},
+William Gibson's *Neuromancer* (1984){{ <cite id="gibson-neuromancer" text="[5]" title="Gibson, Neuromancer, 1984 — the cyberspace coinage" /> }},
 then *cyborg*, *cybernetic*, *cyberpunk*. *Paradise* runs the other way, from Old
 Persian *paridaida* ("walled enclosure") through Greek παράδεισος (*paradeisos*),
 the word the Septuagint used to render the garden of [Eden](../eden/) at
-{% libref(book="genesis-woh", chapter=2, verse=8) %}Genesis 2:8{% end %}{{ footnote(id="4") }}.
+{% <libref book="genesis-woh" chapter={2} verse={8}> %}Genesis 2:8{% </libref> %}{{ <footnote id="4" /> }}.
 The compound therefore reads as "cybernetic paradise" — the oldest word for the
 garden fitted to the machine age. The Manifesto records alternative names —
 *Cyber Paradise*, *Cybergenesis*, *Neogenesis* — that stress the spatial,
@@ -271,7 +273,7 @@ originary, and renewal senses in turn.
 ## Aesthetic and lineage
 
 Cyberparadist imagery has a recognisable grammar, which the 2026 field guide sets
-out{{ cite(id="cyberparadism-field-guide", text="[27]", title="Cyberparadism: Field Guide — visual language, shape language, palette") }}.
+out{{ <cite id="cyberparadism-field-guide" text="[27]" title="Cyberparadism: Field Guide — visual language, shape language, palette" /> }}.
 The environment is wild, lush or geologically dramatic and takes most of the
 frame; the built world is a small, bounded enclave inside it — a campus, garden,
 dome, atoll or terrace rather than a city; technology reads as mature and quiet,
@@ -286,30 +288,30 @@ jungle green, turquoise and cyan against silver, platinum, charcoal and white, w
 a single vivid accent, folly, used at most once per scene. Settings range from
 coasts and lagoons through highland valleys and enclosed atria to platforms above
 the clouds and exoplanet frontiers. The look draws on a line of real design
-traditions — Buckminster Fuller's geodesics and "Spaceship Earth"{{ cite(id="fuller-spaceship-earth", text="[6]", title="Fuller, Operating Manual for Spaceship Earth, 1969") }},
-Frei Otto's tensile structures{{ cite(id="otto-hangende-dach", text="[7]", title="Otto, Das Hängende Dach, 1954") }},
-Paolo Soleri's arcologies{{ cite(id="soleri-arcology", text="[8]", title="Soleri, Arcology: The City in the Image of Man, 1969") }},
-and the biomimetic tradition after Janine Benyus{{ cite(id="benyus-biomimicry", text="[9]", title="Benyus, Biomimicry, 1997") }} — and prizes serenity
+traditions — Buckminster Fuller's geodesics and "Spaceship Earth"{{ <cite id="fuller-spaceship-earth" text="[6]" title="Fuller, Operating Manual for Spaceship Earth, 1969" /> }},
+Frei Otto's tensile structures{{ <cite id="otto-hangende-dach" text="[7]" title="Otto, Das Hängende Dach, 1954" /> }},
+Paolo Soleri's arcologies{{ <cite id="soleri-arcology" text="[8]" title="Soleri, Arcology: The City in the Image of Man, 1969" /> }},
+and the biomimetic tradition after Janine Benyus{{ <cite id="benyus-biomimicry" text="[9]" title="Benyus, Biomimicry, 1997" /> }} — and prizes serenity
 and collective purpose over the agitation and scarcity of its dystopian opposite.
 
-That opposite is cyberpunk, the movement's declared foil{{ footnote(id="5") }}:
+That opposite is cyberpunk, the movement's declared foil{{ <footnote id="5" /> }}:
 Cyberparadism keeps the *cyber-* prefix and inverts the content, replacing
 corporate dystopia with an integrated abundance. Between the two sit its nearer
 relatives. **Cyberprep** supplies the clean, optimistic counter-current to
 cyberpunk, and the Personal Aesthetics Wiki files Cyberparadism as a subset of it;
 the difference is the wilderness, which Cyberprep does not require. **Post-Cyberpunk**, in Neal Stephenson's *The Diamond Age*
-(1995){{ cite(id="stephenson-diamond-age", text="[12]", title="Stephenson, The Diamond Age, 1995") }} and its kin, supplies a mature
+(1995){{ <cite id="stephenson-diamond-age" text="[12]" title="Stephenson, The Diamond Age, 1995" /> }} and its kin, supplies a mature
 attention to what advanced technology does to a society without collapsing into
 utopia or dystopia. And **Solarpunk** — the closest cousin, carried by anthologies
-such as *Solarpunk* (2018){{ cite(id="solarpunk-anthology-2018", text="[23]", title="Solarpunk, World Weaver Press, 2018") }},
-*Sunvault* (2017){{ cite(id="sunvault-anthology", text="[24]", title="Sunvault: Stories of Solarpunk and Eco-Speculation, 2017") }}, and
-*Multispecies Cities* (2021){{ cite(id="multispecies-cities-anthology", text="[25]", title="Multispecies Cities: Solarpunk Urban Futures, 2021") }} — supplies the
+such as *Solarpunk* (2018){{ <cite id="solarpunk-anthology-2018" text="[23]" title="Solarpunk, World Weaver Press, 2018" /> }},
+*Sunvault* (2017){{ <cite id="sunvault-anthology" text="[24]" title="Sunvault: Stories of Solarpunk and Eco-Speculation, 2017" /> }}, and
+*Multispecies Cities* (2021){{ <cite id="multispecies-cities-anthology" text="[25]" title="Multispecies Cities: Solarpunk Urban Futures, 2021" /> }} — supplies the
 ecological commitment and the vocabulary of integrated nature and technology.
 Cyberparadism differs from Solarpunk chiefly in scale and technological register:
 where Solarpunk tends local and low-tech, Cyberparadism embraces fusion,
 automation, and a cosmic frontier.
 
-{{ figure(src="wiki/cyberparadism-forest-pods", alt="Spherical and domed dwelling pods among ancient forest canopy linked by curving walkways — a Cyberparadism forest settlement in harmony with the trees.", caption="A forest-embedded settlement: architecture built around the trees rather than through them.") }}
+{{ <figure src="wiki/cyberparadism-forest-pods" alt="Spherical and domed dwelling pods among ancient forest canopy linked by curving walkways — a Cyberparadism forest settlement in harmony with the trees." caption="A forest-embedded settlement: architecture built around the trees rather than through them." /> }}
 
 ## The Wheel of Heaven reading
 
@@ -327,7 +329,7 @@ dwarfs it, is on this reading the shape of that first instance. The
 [Lucifer](../lucifer/) faction, the creators who took humanity's side and were
 condemned to remain among them — built the condition the aesthetic now paints as
 future. The [Planet of the Eternals](../elohim-home-planet/) — the Elohim home
-world as [Raël](../rael/) describes it in his contact account{{ cite(id="les-extra-terrestres-m-ont-emmen-sur-leur-plan-te", text="[26]", title="Vorilhon, Les Extra-Terrestres m'ont emmené sur leur planète, 1975") }} — is
+world as [Raël](../rael/) describes it in his contact account{{ <cite id="les-extra-terrestres-m-ont-emmen-sur-leur-plan-te" text="[26]" title="Vorilhon, Les Extra-Terrestres m'ont emmené sur leur planète, 1975" /> }} — is
 the second: a post-scarcity civilisation of integrated biology and technology,
 great longevity, and cooperative order, the mature form of every Cyberparadist
 principle at planetary scale. The **Aquarian-age threshold** is the third: the
@@ -343,10 +345,10 @@ Cyberparadism is not itself a commandment. It is the aesthetic in which a cultur
 with no knowledge of the canon nonetheless recognises the same destination — which
 the corpus reads as an instance of the [Doubled Signature](../doubled-signature/),
 the pattern by which Aquarian-age culture recovers a memory it cannot
-source{{ footnote(id="6") }}. On that reading the Elohim civilisation is itself
+source{{ <footnote id="6" /> }}. On that reading the Elohim civilisation is itself
 Cyberparadist, and contemporary Cyberparadism its distant cultural echo.
 
-{{ figure(src="wiki/cyberparadism-orbital-habitat", alt="The green interior of a rotating orbital habitat curving overhead, gardens and lakes along its inner surface, a blue planet visible through a vast window — cosmic-civilizational Cyberparadism.", caption="The Planet of the Eternals register: a rotating orbital habitat carrying a whole living landscape into space.") }}
+{{ <figure src="wiki/cyberparadism-orbital-habitat" alt="The green interior of a rotating orbital habitat curving overhead, gardens and lakes along its inner surface, a blue planet visible through a vast window — cosmic-civilizational Cyberparadism." caption="The Planet of the Eternals register: a rotating orbital habitat carrying a whole living landscape into space." /> }}
 
 ## Comparative currents
 
@@ -364,15 +366,15 @@ currents — Andreessen's manifesto, the e/acc movement, the abundance writing o
 Diamandis and Kotler — share the technological confidence while pressing it toward
 growth as such rather than toward ecological integration, which is where
 Cyberparadism parts from them. In fiction the vision is older and often fuller: the
-moneyless *Star Trek* Federation{{ cite(id="star-trek-tng", text="[14]", title="Star Trek: The Next Generation, 1987–1994") }},
-Iain M. Banks's post-scarcity Culture{{ cite(id="banks-culture-series", text="[10]", title="Banks, The Culture series, 1987–2012") }}, and Ursula K. Le
-Guin's cooperative Anarres{{ cite(id="le-guin-dispossessed", text="[11]", title="Le Guin, The Dispossessed, 1974") }} each render a mature version of
-it, as Thomas More's *Utopia* (1516){{ cite(id="mores-utopia", text="[13]", title="More, Utopia, 1516") }} does at the head of the whole tradition.
-Hayao Miyazaki's films — *Nausicaä of the Valley of the Wind*{{ cite(id="miyazaki-nausicaa", text="[15]", title="Miyazaki, Nausicaä of the Valley of the Wind, 1984") }},
-*Castle in the Sky*{{ cite(id="miyazaki-castle-in-the-sky", text="[16]", title="Miyazaki, Castle in the Sky, 1986") }},
-*Princess Mononoke*{{ cite(id="miyazaki-princess-mononoke", text="[17]", title="Miyazaki, Princess Mononoke, 1997") }} — and Pixar's
-*WALL-E*{{ cite(id="wall-e", text="[18]", title="WALL-E, Pixar, 2008") }} and Brad Bird's
-*Tomorrowland*{{ cite(id="tomorrowland-film", text="[19]", title="Tomorrowland, 2015") }} carry the same reconciliation of technology
+moneyless *Star Trek* Federation{{ <cite id="star-trek-tng" text="[14]" title="Star Trek: The Next Generation, 1987–1994" /> }},
+Iain M. Banks's post-scarcity Culture{{ <cite id="banks-culture-series" text="[10]" title="Banks, The Culture series, 1987–2012" /> }}, and Ursula K. Le
+Guin's cooperative Anarres{{ <cite id="le-guin-dispossessed" text="[11]" title="Le Guin, The Dispossessed, 1974" /> }} each render a mature version of
+it, as Thomas More's *Utopia* (1516){{ <cite id="mores-utopia" text="[13]" title="More, Utopia, 1516" /> }} does at the head of the whole tradition.
+Hayao Miyazaki's films — *Nausicaä of the Valley of the Wind*{{ <cite id="miyazaki-nausicaa" text="[15]" title="Miyazaki, Nausicaä of the Valley of the Wind, 1984" /> }},
+*Castle in the Sky*{{ <cite id="miyazaki-castle-in-the-sky" text="[16]" title="Miyazaki, Castle in the Sky, 1986" /> }},
+*Princess Mononoke*{{ <cite id="miyazaki-princess-mononoke" text="[17]" title="Miyazaki, Princess Mononoke, 1997" /> }} — and Pixar's
+*WALL-E*{{ <cite id="wall-e" text="[18]" title="WALL-E, Pixar, 2008" /> }} and Brad Bird's
+*Tomorrowland*{{ <cite id="tomorrowland-film" text="[19]" title="Tomorrowland, 2015" /> }} carry the same reconciliation of technology
 and restored nature into popular film. The framework reads these as convergent
 recognitions of one possibility, arrived at independently; its own distinctive
 claim is not the abundance, which it shares widely, but the account of where the
@@ -391,11 +393,11 @@ it rests on are uneven: fusion, anti-gravity, and universal molecular manufactur
 remain hypotheses rather than achieved technologies, and a picture is not a
 demonstration that they will arrive. As an aesthetic, Cyberparadism is also
 detachable from its own commitments — its surface can be worn without its
-substance. Two films make the point against it. *Elysium* (2013){{ cite(id="elysium-film", text="[21]", title="Elysium, dir. Neill Blomkamp, 2013") }} builds a
+substance. Two films make the point against it. *Elysium* (2013){{ <cite id="elysium-film" text="[21]" title="Elysium, dir. Neill Blomkamp, 2013" /> }} builds a
 luxurious orbital paradise for an enclave while the planet below is left in
 scarcity, a Cyberparadist look laid over a plain violation of the Law of Equity;
-*Jurassic World* (2015){{ cite(id="jurassic-world", text="[20]", title="Jurassic World, dir. Colin Trevorrow, 2015") }} and, in a quieter key,
-*Oblivion* (2013){{ cite(id="oblivion-film", text="[22]", title="Oblivion, dir. Joseph Kosinski, 2013") }} attach the harmonious-technology
+*Jurassic World* (2015){{ <cite id="jurassic-world" text="[20]" title="Jurassic World, dir. Colin Trevorrow, 2015" /> }} and, in a quieter key,
+*Oblivion* (2013){{ <cite id="oblivion-film" text="[22]" title="Oblivion, dir. Joseph Kosinski, 2013" /> }} attach the harmonious-technology
 surface to stories of breakdown and concealment. Read from within the movement,
 these are cautionary cases — evidence that the aesthetic without the Laws produces
 the dystopia it means to answer.

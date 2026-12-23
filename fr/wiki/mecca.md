@@ -46,12 +46,14 @@ references = [
 ]
 
 [extra.infobox]
-type = "Ville du Hedjaz, dans l'ouest de l'Arabie saoudite ; ville la plus sainte de l'islam"
-sanctuary = "La Kaʿba, au sein d'al-Masjid al-Ḥarām (la Mosquée sacrée) ; la Pierre noire enchâssée dans son angle oriental ; le puits de Zamzam ; les collines d'al-Ṣafā et d'al-Marwa"
-quranic_names = "Makka (Q 48:24) ; Bakka (Q 3:96) ; Umm al-Qurā (Q 6:92 ; 42:7) ; al-Balad al-Amīn (Q 95:3)"
-religious_role = "Qibla (direction) des cinq prières quotidiennes ; destination du hajj, obligatoire une fois dans la vie pour tout musulman qui en a la capacité (Q 3:97), et de la ʿumra"
-in_the_canon = "Non mentionnée. Le canon nomme Mahomet parmi les représentants des religions (ETTMTTP-2:64) mais ne nomme jamais La Mecque, la Kaʿba, Ismaël ni Agar"
-engaged_hypothesis = "L'argument de Dan Gibson selon lequel les premières mosquées étaient orientées vers Pétra ; présenté au niveau spéculatif, avec le récit de la « géographie sacrée » de David A. King comme objection de fond et la tension laissée sans résolution"
+rows = [
+    ["type", "Ville du Hedjaz, dans l'ouest de l'Arabie saoudite ; ville la plus sainte de l'islam"],
+    ["sanctuary", "La Kaʿba, au sein d'al-Masjid al-Ḥarām (la Mosquée sacrée) ; la Pierre noire enchâssée dans son angle oriental ; le puits de Zamzam ; les collines d'al-Ṣafā et d'al-Marwa"],
+    ["quranic_names", "Makka (Q 48:24) ; Bakka (Q 3:96) ; Umm al-Qurā (Q 6:92 ; 42:7) ; al-Balad al-Amīn (Q 95:3)"],
+    ["religious_role", "Qibla (direction) des cinq prières quotidiennes ; destination du hajj, obligatoire une fois dans la vie pour tout musulman qui en a la capacité (Q 3:97), et de la ʿumra"],
+    ["in_the_canon", "Non mentionnée. Le canon nomme Mahomet parmi les représentants des religions (ETTMTTP-2:64) mais ne nomme jamais La Mecque, la Kaʿba, Ismaël ni Agar"],
+    ["engaged_hypothesis", "L'argument de Dan Gibson selon lequel les premières mosquées étaient orientées vers Pétra ; présenté au niveau spéculatif, avec le récit de la « géographie sacrée » de David A. King comme objection de fond et la tension laissée sans résolution"],
+]
 +++
 
 **La Mecque** (arabe <span class="arabic">مكة</span> *Makka* ; officiellement
@@ -260,11 +262,11 @@ distance à la cible. Leur analyse repose sur les mesures et les prémisses de
 Gibson, et elle appuie donc l'inventaire de l'intérieur ; elle n'en constitue
 pas une confirmation indépendante.
 
-{% claim(type="speculative", id="woh-claim-0024") %}Selon la lecture
+{% <claim type="speculative" id="woh-claim-0024"> %}Selon la lecture
 révisionniste, l'inventaire s'inscrit dans une convergence d'autres éléments :
 l'absence de La Mecque dans l'Arabie de Ptolémée, la Kaʿba irrégulière à
 quatre côtés des mesures d'al-Azraqī, et la mémoire propre de la tradition
-d'un changement de qibla.{% end %} Chaque élément a son propre degré, et aucun
+d'un changement de qibla.{% </claim> %} Chaque élément a son propre degré, et aucun
 n'est plus fort que l'inventaire. L'argument tiré de Ptolémée est un argument
 du silence. Al-Azraqī écrivit deux siècles après les événements, et la
 correspondance que propose Gibson entre ses mesures et un autel de Pétra
@@ -314,13 +316,13 @@ pèlerinage, et cette entrée n'en tire aucune lecture du canon.
 
 Le canon nomme en revanche le prophète de l'islam, dans une scène qu'examine
 l'Explainer [*Les quarante chaises*](/fr/articles/the-forty-chairs/).
-{% claim(type="framework", id="woh-claim-0038") %}Dans la scène de la table du
+{% <claim type="framework" id="woh-claim-0038"> %}Dans la scène de la table du
 deuxième message, celui qui parle désigne parmi la quarantaine de
 représentants des religions « Mahomet dans les écrits duquel je suis appelé
 Allah car il n'osait pas me nommer par respect » (ETTMTTP-2:64) : l'une des
 figures contactées par lesquelles, selon le récit du canon, les Élohim
 s'adressèrent à des peuples et à des époques particuliers dans le registre que
-chacun pouvait porter.{% end %} Le corpus consigne Mahomet parmi ces figures
+chacun pouvait porter.{% </claim> %} Le corpus consigne Mahomet parmi ces figures
 et ne se prononce pas sur le récit que la tradition islamique fait de sa vie,
 que cette entrée donne plus haut dans la voix propre de la tradition.
 
@@ -333,11 +335,11 @@ géographie et ne dit rien d'une Maison en Arabie, d'un fils dans le désert ou
 d'un pèlerinage. Il n'est une preuve ni pour ni contre aucun inventaire
 d'orientations, et aucun inventaire n'est une preuve en sa faveur.
 
-{% claim(type="speculative", id="woh-claim-0024") %}Wheel of Heaven consigne
+{% <claim type="speculative" id="woh-claim-0024"> %}Wheel of Heaven consigne
 la lecture de Pétra et la tradition du Hedjaz côte à côte et laisse
 délibérément subsister la tension entre elles : le corpus enregistre une
 convergence et un différend. Il ne conclut pas que le sanctuaire s'est
-déplacé, et il n'écarte pas l'hypothèse.{% end %} Les entrées
+déplacé, et il n'écarte pas l'hypothèse.{% </claim> %} Les entrées
 [Pétra](../petra/) et [Hanafiyya](../hanafiyya/) examinent l'hypothèse ; cette
 entrée et l'entrée [Mahomet](../muhammad/) racontent le récit de la
 tradition ; aucune des deux familles d'entrées n'est réécrite en fonction de

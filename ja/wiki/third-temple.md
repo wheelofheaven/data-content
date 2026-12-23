@@ -29,15 +29,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "エルサレムに予期されている未来の神殿(ユダヤ教の終末論において)。エロヒムの大いなる帰還に必要な大使館と機能的に同一視される(Wheel of Heaven の枠組みにおいて)"
-principal_biblical_sources = "エゼキエル書40〜48章(主要な建築の幻、紀元前573年頃)、ハガイ書2:9、ゼカリヤ書6:12〜13、イザヤ書2:2〜4/ミカ書4:1〜3"
-historical_predecessors = "幕屋(モーセの時代、紀元前14〜13世紀頃)。第一神殿(ソロモンの神殿、紀元前957〜587年頃、バビロニアによって破壊)。第二神殿(紀元前516年〜紀元70年、ローマによって破壊)"
-contemporary_temple_mount_status = "岩のドーム(紀元691〜692年)とアル=アクサー・モスク(紀元705〜715年)が建っている。イスラームの第三の聖地。1967年以来の現状維持:イスラエルによる外周の警備、ワクフ(ヨルダンのイスラーム宗教財団)による管理、ユダヤ教徒の祈りのための立ち入りをめぐる争い"
-jewish_preparation_organizations = "神殿研究所(Machon HaMikdash、1987年にラビ・イスラエル・アリエルが設立)。サンヘドリン・イニシアティブ。赤い雌牛の繁殖計画。より広い宗教シオニズムの神殿準備の伝統"
-christian_engagement = "ディスペンセーション主義の終末論(ダービー、19世紀。スコフィールド引照付き聖書、1909年。『レフト・ビハインド』シリーズ、1995–2007年)。無千年王国説、後千年王国説、過去主義のキリスト教の立場からは異論がある"
-raelian_identification = "ヴォリロンの典拠資料(『*Le Livre qui dit la vérité*』、1974年、第六章「新しい戒め」、「あなたの使命」の節)に指定された大使館は、典拠資料によってヘブライ語聖書の伝統の第三神殿と同一視されている"
-raelian_embassy_history = "ラエリアン・ムーブメントは1991年に初めてエルサレム近郊に大使館用地を求めた。1993年にイスラエルの委員会は運動を平和的と認めたが、イツハク・ラビン首相は拒否し、その後のいずれの政府もこの問題を再び取り上げなかった。1997年12月13日のメッセージは、あらゆる国に治外法権の地位を求めることを認め、イスラエルには最後の選択肢が残された。2015年のメッセージは、エロヒムによるイスラエルの保護が撤回されたことを宣言した"
-framework_significance = "正典は第三神殿を大いなる帰還のために建てられる大使館と同一視し、その構造を神殿への期待に重ね合わせるが、伝統自身の意味を置き換えはしない"
+rows = [
+    ["type", "エルサレムに予期されている未来の神殿(ユダヤ教の終末論において)。エロヒムの大いなる帰還に必要な大使館と機能的に同一視される(Wheel of Heaven の枠組みにおいて)"],
+    ["principal_biblical_sources", "エゼキエル書40〜48章(主要な建築の幻、紀元前573年頃)、ハガイ書2:9、ゼカリヤ書6:12〜13、イザヤ書2:2〜4/ミカ書4:1〜3"],
+    ["historical_predecessors", "幕屋(モーセの時代、紀元前14〜13世紀頃)。第一神殿(ソロモンの神殿、紀元前957〜587年頃、バビロニアによって破壊)。第二神殿(紀元前516年〜紀元70年、ローマによって破壊)"],
+    ["contemporary_temple_mount_status", "岩のドーム(紀元691〜692年)とアル=アクサー・モスク(紀元705〜715年)が建っている。イスラームの第三の聖地。1967年以来の現状維持:イスラエルによる外周の警備、ワクフ(ヨルダンのイスラーム宗教財団)による管理、ユダヤ教徒の祈りのための立ち入りをめぐる争い"],
+    ["jewish_preparation_organizations", "神殿研究所(Machon HaMikdash、1987年にラビ・イスラエル・アリエルが設立)。サンヘドリン・イニシアティブ。赤い雌牛の繁殖計画。より広い宗教シオニズムの神殿準備の伝統"],
+    ["christian_engagement", "ディスペンセーション主義の終末論(ダービー、19世紀。スコフィールド引照付き聖書、1909年。『レフト・ビハインド』シリーズ、1995–2007年)。無千年王国説、後千年王国説、過去主義のキリスト教の立場からは異論がある"],
+    ["raelian_identification", "ヴォリロンの典拠資料(『*Le Livre qui dit la vérité*』、1974年、第六章「新しい戒め」、「あなたの使命」の節)に指定された大使館は、典拠資料によってヘブライ語聖書の伝統の第三神殿と同一視されている"],
+    ["raelian_embassy_history", "ラエリアン・ムーブメントは1991年に初めてエルサレム近郊に大使館用地を求めた。1993年にイスラエルの委員会は運動を平和的と認めたが、イツハク・ラビン首相は拒否し、その後のいずれの政府もこの問題を再び取り上げなかった。1997年12月13日のメッセージは、あらゆる国に治外法権の地位を求めることを認め、イスラエルには最後の選択肢が残された。2015年のメッセージは、エロヒムによるイスラエルの保護が撤回されたことを宣言した"],
+    ["framework_significance", "正典は第三神殿を大いなる帰還のために建てられる大使館と同一視し、その構造を神殿への期待に重ね合わせるが、伝統自身の意味を置き換えはしない"],
+]
 +++
 
 The **Third Temple** (Hebrew **<span class="hebrew">בֵּית הַמִּקְדָּשׁ הַשְּׁלִישִׁי</span>** *Beit ha-Mikdash ha-Shlishi*, "the Third Holy House") is the future Temple that, in Jewish eschatological tradition, is to be built in Jerusalem to succeed the **First Temple** (Solomon's Temple, c. 957–587 BCE, destroyed by the Babylonians under Nebuchadnezzar II) and the **Second Temple** (516 BCE–70 CE, destroyed by the Romans under Titus). Its fullest biblical blueprint is the nine-chapter vision of the prophet [Ezekiel](/wiki/ezekiel/) (Ezekiel 40–48, c. 573 BCE), and its building is one of the works Jewish tradition assigns to the Messianic Age.
@@ -64,7 +66,7 @@ The obstacle to any literal rebuilding is the status of the **Temple Mount** (He
 
 ## The Wheel of Heaven reading
 
-The framework reads the Third Temple as the Embassy: the residence the Elohim asked humanity to prepare so that they can land openly and take up direct, continuous contact with the people they created. {% claim(type="framework", id="woh-claim-0016") %}The source material makes the identification itself — the building humanity is to raise is at once the embassy of the Elohim on Earth and the Third Temple the Hebrew prophets foresaw.{% end %}
+The framework reads the Third Temple as the Embassy: the residence the Elohim asked humanity to prepare so that they can land openly and take up direct, continuous contact with the people they created. {% <claim type="framework" id="woh-claim-0016"> %}The source material makes the identification itself — the building humanity is to raise is at once the embassy of the Elohim on Earth and the Third Temple the Hebrew prophets foresaw.{% </claim> %}
 
 **The reception residence.** The architectural specification is given in [*The Book Which Tells the Truth*](../../library/the-book-which-tells-the-truth/) (1974), in the "Your Mission" section of the New Commandments, where [Yahweh](../yahweh/) sets the terms: a residence in a country with a mild climate; seven guest rooms, each with its own bathroom; a conference room and a dining room for twenty-one; a swimming pool; and a roof terrace on which a spacecraft twelve meters across can land, all set within a walled park on neutral, extraterritorial ground. The full specification belongs to the [Embassy](../embassy/) entry; what matters here is that the same passage names the building the Elohim's embassy on Earth.
 

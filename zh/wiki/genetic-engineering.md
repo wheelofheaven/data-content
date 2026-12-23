@@ -27,15 +27,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "有意修改生物体遗传物质，以引入、改变或转移遗传内容的科学学科"
-foundational_period = "1970 年代初——保罗·伯格制成第一个重组 DNA 分子（1972）；斯坦利·科恩与赫伯特·博耶首次成功以重组 DNA 转化细菌（1973）；阿西洛马会议（1975 年 2 月）"
-foundational_figures = "保罗·伯格（斯坦福，重组 DNA，1980 年诺贝尔奖）；斯坦利·科恩（斯坦福）与赫伯特·博耶（加州大学旧金山分校）（科恩—博耶技术，1973）；维尔纳·阿尔伯、丹尼尔·内森斯、汉密尔顿·史密斯（限制性内切酶，1978 年诺贝尔奖）；弗雷德里克·桑格（DNA 测序，1980 年第二次获诺贝尔奖）；凯利·穆利斯（PCR，1993 年诺贝尔奖）；詹妮弗·杜德纳与埃马纽埃尔·沙尔庞捷（CRISPR-Cas9，2020 年诺贝尔奖）"
-foundational_techniques = "限制性内切酶；DNA 连接酶；以质粒为载体；细菌转化；聚合酶链式反应（PCR）；DNA 测序（桑格法及其后的二代测序）；凝胶电泳"
-contemporary_techniques = "CRISPR-Cas9（基因组编辑，2012 年起）；CRISPR-Cas12、CRISPR-Cas13（变体系统）；碱基编辑；先导编辑；TALEN（转录激活因子样效应物核酸酶）；锌指核酸酶；基因驱动；mRNA 技术（在 COVID-19 疫苗研发期间迅速发展）"
-regulatory_framework = "美国国立卫生研究院《重组 DNA 分子研究指南》（NIH Guidelines for Research Involving Recombinant DNA Molecules，1976 年，定期更新）；美国农业部、食品药品监督管理局、环境保护署的监管权限（美国）；更为严格的欧盟框架；《卡塔赫纳生物安全议定书》（2003）；大多数司法管辖区的国别差异；可遗传人类基因组编辑的争议地位"
-major_applications = "医学（1978 年起的重组胰岛素、重组治疗性蛋白、基因治疗、CAR-T 细胞疗法、mRNA 疫苗）；农业（Bt 作物、抗农达作物、黄金大米、更广的转基因产业）；工业（生物塑料、生物燃料、重组酶）；研究（模式生物、基因敲除／敲入研究、细胞重编程）"
-related_disciplines = "合成生物学；合成基因组学；向异演化（pantropy）；生命工程（更广的总括概念）；细胞生物学；分子生物学；生物化学；生物信息学；结构生物学"
-framework_significance = "本框架将其解读为人类重新获得耶洛因用以合成地球生命的工程能力；这一能力的加速被解读为启示时代过渡的标志"
+rows = [
+    ["type", "有意修改生物体遗传物质，以引入、改变或转移遗传内容的科学学科"],
+    ["foundational_period", "1970 年代初——保罗·伯格制成第一个重组 DNA 分子（1972）；斯坦利·科恩与赫伯特·博耶首次成功以重组 DNA 转化细菌（1973）；阿西洛马会议（1975 年 2 月）"],
+    ["foundational_figures", "保罗·伯格（斯坦福，重组 DNA，1980 年诺贝尔奖）；斯坦利·科恩（斯坦福）与赫伯特·博耶（加州大学旧金山分校）（科恩—博耶技术，1973）；维尔纳·阿尔伯、丹尼尔·内森斯、汉密尔顿·史密斯（限制性内切酶，1978 年诺贝尔奖）；弗雷德里克·桑格（DNA 测序，1980 年第二次获诺贝尔奖）；凯利·穆利斯（PCR，1993 年诺贝尔奖）；詹妮弗·杜德纳与埃马纽埃尔·沙尔庞捷（CRISPR-Cas9，2020 年诺贝尔奖）"],
+    ["foundational_techniques", "限制性内切酶；DNA 连接酶；以质粒为载体；细菌转化；聚合酶链式反应（PCR）；DNA 测序（桑格法及其后的二代测序）；凝胶电泳"],
+    ["contemporary_techniques", "CRISPR-Cas9（基因组编辑，2012 年起）；CRISPR-Cas12、CRISPR-Cas13（变体系统）；碱基编辑；先导编辑；TALEN（转录激活因子样效应物核酸酶）；锌指核酸酶；基因驱动；mRNA 技术（在 COVID-19 疫苗研发期间迅速发展）"],
+    ["regulatory_framework", "美国国立卫生研究院《重组 DNA 分子研究指南》（NIH Guidelines for Research Involving Recombinant DNA Molecules，1976 年，定期更新）；美国农业部、食品药品监督管理局、环境保护署的监管权限（美国）；更为严格的欧盟框架；《卡塔赫纳生物安全议定书》（2003）；大多数司法管辖区的国别差异；可遗传人类基因组编辑的争议地位"],
+    ["major_applications", "医学（1978 年起的重组胰岛素、重组治疗性蛋白、基因治疗、CAR-T 细胞疗法、mRNA 疫苗）；农业（Bt 作物、抗农达作物、黄金大米、更广的转基因产业）；工业（生物塑料、生物燃料、重组酶）；研究（模式生物、基因敲除／敲入研究、细胞重编程）"],
+    ["related_disciplines", "合成生物学；合成基因组学；向异演化（pantropy）；生命工程（更广的总括概念）；细胞生物学；分子生物学；生物化学；生物信息学；结构生物学"],
+    ["framework_significance", "本框架将其解读为人类重新获得耶洛因用以合成地球生命的工程能力；这一能力的加速被解读为启示时代过渡的标志"],
+]
 +++
 
 **Genetic engineering** is the deliberate modification of an organism's genetic
@@ -163,9 +165,9 @@ science has independently raised the general possibility of engineered life, eve
 as it rejects the framework's particular account. The broader design question is
 developed in the [Intelligent design](../intelligent-design/) entry.
 
-**Contemporary engineering as recovery.** {% claim(type="inferred", id="woh-claim-0065") %}The framework reads today's genetic
+**Contemporary engineering as recovery.** {% <claim type="inferred" id="woh-claim-0065"> %}The framework reads today's genetic
 engineering as humanity recovering, on its own, the kind of capability the Elohim
-used at the creation.{% end %} The double helix in 1953, recombinant DNA in the early
+used at the creation.{% </claim> %} The double helix in 1953, recombinant DNA in the early
 1970s, and CRISPR in 2012 are read as milestones along that recovery. On the
 corpus's chronology the acceleration belongs to the present transitional period —
 the [Apocalypse](../apocalypse/), coextensive with the

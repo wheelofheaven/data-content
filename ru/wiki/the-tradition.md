@@ -26,24 +26,26 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Основополагающее понятие рамки, восходящее к Сенди: межкультурная совокупность сохранённого знания, передаваемого на протяжении тысячелетий в эзотерических учительских линиях"
-principal_articulator = "Жан Сенди (1910–1978), французский автор, в чьих книгах Традиция излагается как центральный интерпретационный каркас его рамки"
-principal_works = "*Les cahiers de cours de Moïse* (Julliard, 1963); *La Lune, clé de la Bible* (Julliard, 1968); *Les dieux nous sont nés* (Grasset, 1966); *Ces dieux qui firent le ciel et la terre* (Robert Laffont, 1969); *L'ère du Verseau* (Robert Laffont, 1970); *Nous autres, gens du Moyen Âge*"
-core_content = "Совокупность сохранённого знания (космического, астрономического, религиозного, технического), восходящая к контакту с Элохим в ранние послепотопные эпохи и передаваемая в жреческих и учительских цепях во многих культурно-религиозных традициях"
-principal_transmission_lineages = "Египетское жречество; еврейская пророческая и раввинистическая традиция (с Каббалой как её главным эзотерическим течением); греческие философы пифагорейско-платоновской линии; герметическая традиция (Гермес Трисмегист, Corpus Hermeticum); христианские средневековые школы; позднейшие западные эзотерические линии"
-distinguished_from = "Традиция в обычном социологическом смысле (обычаи, которые передаёт культура); перенниалистское «трансцендентное единство религий» (покоящееся на иных установках); популярная «традиция мудрости» нью-эйдж (размывающая конкретное содержание)"
-sendy_central_position = "Самоопределение Сенди как «медиевиста» (*médiéviste*) — на стороне средневековой интеллектуальной традиции, которую «гуманисты» Возрождения и Просвещения отвергали как суеверие, на том основании, что её предвосхищения (трансмутация металлов, летательные машины, полёты на Луну, жизнь на других мирах) с тех пор подтвердила наука XX века, тогда как гуманистические отрицания оказались опровергнуты"
-status_in_framework = "Основополагающее понятие; главный восходящий к Сенди каркас межкультурной интеграции в корпусе"
-principal_corpus_treatment = "*L'ère du Verseau* Сенди (1970), особенно разделы *Le Sceau de Salomon et la Tradition de Platon* и *Les Sources de la Tradition*; *Ces dieux qui firent le ciel et la terre* (1969); *Les cahiers de cours de Moïse* (1963); расширено в корпусе включением раэлианского материала и прецессионной реконструкции *Мельницы Гамлета*"
+rows = [
+    ["type", "Основополагающее понятие рамки, восходящее к Сенди: межкультурная совокупность сохранённого знания, передаваемого на протяжении тысячелетий в эзотерических учительских линиях"],
+    ["principal_articulator", "Жан Сенди (1910–1978), французский автор, в чьих книгах Традиция излагается как центральный интерпретационный каркас его рамки"],
+    ["principal_works", "*Les cahiers de cours de Moïse* (Julliard, 1963); *La Lune, clé de la Bible* (Julliard, 1968); *Les dieux nous sont nés* (Grasset, 1966); *Ces dieux qui firent le ciel et la terre* (Robert Laffont, 1969); *L'ère du Verseau* (Robert Laffont, 1970); *Nous autres, gens du Moyen Âge*"],
+    ["core_content", "Совокупность сохранённого знания (космического, астрономического, религиозного, технического), восходящая к контакту с Элохим в ранние послепотопные эпохи и передаваемая в жреческих и учительских цепях во многих культурно-религиозных традициях"],
+    ["principal_transmission_lineages", "Египетское жречество; еврейская пророческая и раввинистическая традиция (с Каббалой как её главным эзотерическим течением); греческие философы пифагорейско-платоновской линии; герметическая традиция (Гермес Трисмегист, Corpus Hermeticum); христианские средневековые школы; позднейшие западные эзотерические линии"],
+    ["distinguished_from", "Традиция в обычном социологическом смысле (обычаи, которые передаёт культура); перенниалистское «трансцендентное единство религий» (покоящееся на иных установках); популярная «традиция мудрости» нью-эйдж (размывающая конкретное содержание)"],
+    ["sendy_central_position", "Самоопределение Сенди как «медиевиста» (*médiéviste*) — на стороне средневековой интеллектуальной традиции, которую «гуманисты» Возрождения и Просвещения отвергали как суеверие, на том основании, что её предвосхищения (трансмутация металлов, летательные машины, полёты на Луну, жизнь на других мирах) с тех пор подтвердила наука XX века, тогда как гуманистические отрицания оказались опровергнуты"],
+    ["status_in_framework", "Основополагающее понятие; главный восходящий к Сенди каркас межкультурной интеграции в корпусе"],
+    ["principal_corpus_treatment", "*L'ère du Verseau* Сенди (1970), особенно разделы *Le Sceau de Salomon et la Tradition de Platon* и *Les Sources de la Tradition*; *Ces dieux qui firent le ciel et la terre* (1969); *Les cahiers de cours de Moïse* (1963); расширено в корпусе включением раэлианского материала и прецессионной реконструкции *Мельницы Гамлета*"],
+]
 +++
 
 **The Tradition** (French *la Tradition*; Hebrew שַׁלְשֶׁלֶת הַקַּבָּלָה,
 *shalshelet ha-Kabbalah*, "chain of Tradition") is, in the Wheel of Heaven
-framework, {% claim(type="speculative", id="woh-claim-0046") %}the cross-cultural body of preserved knowledge — cosmic,
+framework, {% <claim type="speculative" id="woh-claim-0046"> %}the cross-cultural body of preserved knowledge — cosmic,
 astronomical, religious, and technical — handed down across millennia within a
 set of esoteric teaching lineages and, on the framework's reading, traceable to
 the instruction the [Elohim](../elohim/) gave humanity in the early post-flood
-ages.{% end %} The concept is principally the work of [Jean Sendy](/wiki/jean-sendy/)
+ages.{% </claim> %} The concept is principally the work of [Jean Sendy](/wiki/jean-sendy/)
 (1910–1978), the French author who argued across his books from 1963 to 1972
 that the ancient and medieval traditions of the West — Egyptian priestly, Hebrew
 prophetic, Greek philosophical, Hermetic, Christian-scholastic — preserve

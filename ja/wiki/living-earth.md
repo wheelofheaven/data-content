@@ -26,16 +26,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "基礎となる宇宙論的枠組み。無限・フラクタル宇宙論・質量効果の一群の生物学的な系統"
-basic_premise = "地球とその他のあらゆる惑星は文字どおりの生命体であり、より広い宇宙は組織のあらゆるスケールにおいて生きている"
-core_image = "「地球はすべての惑星と同じく生きている。人類という小さな芽にとって、それに気づくのは難しい。質量の途方もない違いによる時間のずれが、その鼓動を感じ取ることを妨げているからだ」(『地球外生命体は私を彼らの惑星へ連れて行った』のヤハウェ)"
-position_in_framework = "宇宙論の一群の生物学的な系統:無限、フラクタル宇宙論、質量効果が構造として記述するものを、生きている地球は文字どおり生きているものとして読む"
-relationship_to_mass_effect = "質量効果は、私たちがなぜ地球の生命を知覚できないのかを説明する:地球と人間とのあいだの質量と時間の隔たりは、私たちと自分の体の原子とのあいだの隔たりに似ている"
-relationship_to_fractal_cosmology = "フラクタル宇宙論は入れ子状の自己相似構造を提供する ― 宇宙の各スケールには生命体が存在し、その構成要素もまた生命体であり、それが際限なく続く"
-relationship_to_gaia_hypothesis = "ラヴロックのガイア仮説に構造的に近く、ラエルの言明は彼の初期の研究と同時代のものである。しかし生きている地球は文字どおりの生物としての地位(強いガイア)を主張し、それをすべての惑星とあらゆるスケールにまで広げる"
-distinguished_from = "比喩的な「生きている地球」のレトリック(ここでの主張は文字どおりのもの)。弱いガイア(文字どおりの生物ではなく、システムレベルの自己調節)。汎心論(生物学的ではなく、意識を根本とする)。擬人化された大地の女神の宗教(主張は信仰的なものではなく生物学的なもの)"
-status_in_source_material = "*Extra-Terrestrials Took Me to Their Planet*(1975年)の「Neither God nor Soul」の節でヤハウェによって直接述べられている"
-principal_text = "*Extra-Terrestrials Took Me to Their Planet*(1975年)、「Neither God nor Soul」。*The Book Which Tells the Truth*(1974年)、「Mankind: A Disease of the Universe」"
+rows = [
+    ["type", "基礎となる宇宙論的枠組み。無限・フラクタル宇宙論・質量効果の一群の生物学的な系統"],
+    ["basic_premise", "地球とその他のあらゆる惑星は文字どおりの生命体であり、より広い宇宙は組織のあらゆるスケールにおいて生きている"],
+    ["core_image", "「地球はすべての惑星と同じく生きている。人類という小さな芽にとって、それに気づくのは難しい。質量の途方もない違いによる時間のずれが、その鼓動を感じ取ることを妨げているからだ」(『地球外生命体は私を彼らの惑星へ連れて行った』のヤハウェ)"],
+    ["position_in_framework", "宇宙論の一群の生物学的な系統:無限、フラクタル宇宙論、質量効果が構造として記述するものを、生きている地球は文字どおり生きているものとして読む"],
+    ["relationship_to_mass_effect", "質量効果は、私たちがなぜ地球の生命を知覚できないのかを説明する:地球と人間とのあいだの質量と時間の隔たりは、私たちと自分の体の原子とのあいだの隔たりに似ている"],
+    ["relationship_to_fractal_cosmology", "フラクタル宇宙論は入れ子状の自己相似構造を提供する ― 宇宙の各スケールには生命体が存在し、その構成要素もまた生命体であり、それが際限なく続く"],
+    ["relationship_to_gaia_hypothesis", "ラヴロックのガイア仮説に構造的に近く、ラエルの言明は彼の初期の研究と同時代のものである。しかし生きている地球は文字どおりの生物としての地位(強いガイア)を主張し、それをすべての惑星とあらゆるスケールにまで広げる"],
+    ["distinguished_from", "比喩的な「生きている地球」のレトリック(ここでの主張は文字どおりのもの)。弱いガイア(文字どおりの生物ではなく、システムレベルの自己調節)。汎心論(生物学的ではなく、意識を根本とする)。擬人化された大地の女神の宗教(主張は信仰的なものではなく生物学的なもの)"],
+    ["status_in_source_material", "*Extra-Terrestrials Took Me to Their Planet*(1975年)の「Neither God nor Soul」の節でヤハウェによって直接述べられている"],
+    ["principal_text", "*Extra-Terrestrials Took Me to Their Planet*(1975年)、「Neither God nor Soul」。*The Book Which Tells the Truth*(1974年)、「Mankind: A Disease of the Universe」"],
+]
 +++
 
 **Living Earth** is the Wheel of Heaven corpus's name for a claim the Raëlian
@@ -73,8 +75,8 @@ The reason is the [Mass Effect](../mass-effect/): "Time is, in fact, inversely
 proportional to the mass, or rather to the level of the form of life." A being as
 massive as the Earth lives far more slowly than we do — a single "palpitation"
 might span centuries — so its life is invisible to us for the same reason a red
-blood cell cannot register that it belongs to a person. {% claim(type="speculative", id="woh-claim-0025") %}We stand to the Earth as
-the cells of our body stand to us.{% end %} The absence of any perceptible heartbeat is
+blood cell cannot register that it belongs to a person. {% <claim type="speculative" id="woh-claim-0025"> %}We stand to the Earth as
+the cells of our body stand to us.{% </claim> %} The absence of any perceptible heartbeat is
 exactly what the framework predicts, not evidence against it.
 
 The Earth is one case of a general claim. "Everything in the universe is alive,"
@@ -185,7 +187,7 @@ The strong-Gaia version of the idea drew sharp criticism from neo-Darwinian
 biologists, who argued that natural selection acts on competing individuals and
 genes, not on a single planet that has no population to be selected among and no
 lineage of rival variants. Earth-system science kept the regulatory insight and
-dropped the organism. The corpus's {% wiki(slug="macrobiology") %}macrobiology{% end %}
+dropped the organism. The corpus's {% <wiki slug="macrobiology"> %}macrobiology{% </wiki> %}
 entry answers this objection directly, arguing that the canon supplies exactly what
 the critics find missing — a population of created worlds under a «natural
 selection, on the cosmic scale».

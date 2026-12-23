@@ -55,8 +55,8 @@ no tiers. `Canonical` marks only the traditions whose founders the Raëlian cano
 itself names (Moses, Jesus, Buddha, Muhammad, and Raëlism as the canon itself);
 the scale then runs `Highly likely` → `Likely` → `Unlikely` → `Highly unlikely`.
 Mormonism is **not graded**: Raël names Joseph Smith in his own commentary
-(LWTE 3:27), and the corpus gives no verdict on the LDS founding. {% claim(type="inferred", id="woh-claim-0060") %}It is offered transparently as an interpretive
-instrument, not as consensus fact;{% end %} the neutral biographical data in the other
+(LWTE 3:27), and the corpus gives no verdict on the LDS founding. {% <claim type="inferred" id="woh-claim-0060"> %}It is offered transparently as an interpretive
+instrument, not as consensus fact;{% </claim> %} the neutral biographical data in the other
 columns can be used entirely independently of it. The column was named
 `authenticity` until November 2026.
 

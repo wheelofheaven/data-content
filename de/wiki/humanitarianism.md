@@ -26,16 +26,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Raëlianische sozioökonomische Lehre; das zweite der sieben Neuen Gebote, die Jahwe Vorilhon beim Kontakt im Dezember 1973 übermittelte"
-principal_source = "*The Book Which Tells the Truth* (Vorilhon, 1974), Sechstes Kapitel (The New Commandments), Abschnitt mit dem Titel Humanitarianism"
-core_articulation = "Abschaffung des uneingeschränkten Eigentums zugunsten von Pachtverhältnissen über neunundvierzig Jahre; Ende der Erbschaft über das Familienheim hinaus; Chancengleichheit bei der Geburt, verbunden mit leistungsbezogener Belohnung innerhalb eines einzigen Lebens"
-scriptural_anchor = "Levitikus 25,8–23 (das Jubeljahr); der Sabbatzyklus von sieben mal sieben Jahren, der das neunundvierzigste Jahr der Freilassung hervorbringt; *'The land shall not be sold for ever: for the land is mine; for ye are strangers and sojourners with me'* (Levitikus 25,23)"
-position_within_seven_commandments = "Zweites Neues Gebot; die Dimension von Eigentum und Erbschaft, neben Geniokratie (Regierung), Weltregierung (Koordination), Entmilitarisierung (Frieden), Wissenschaft als Religion (religiös-kulturell), Pflege der Telepathie (kognitiv) und den metaphysischen Klarstellungen (lehrmäßig)"
-distinguished_from = "Kapitalismus (erlaubt die auf Erbschaft beruhende Konzentration von Vermögen); Kommunismus (von der Quelle als an fehlendem Anreiz gescheitert gelesen); allgemeiner Humanitarismus (die gewöhnliche Ethik der humanitären Hilfe, unterschieden von der raëlianischen Lehre)"
-parallel_contemporary_articulations = "Steiner-Vallentyne left-libertarian school (Hillel Steiner, Peter Vallentyne); Georgism (Henry George); Freiwirtschaft (Silvio Gesell); property-owning democracy (Rawls, Anderson); inheritance-reform scholarship (Piketty); Universal Basic Income (UBI) movement"
-parallel_cross_cultural_traditions = "Das hebräische Jubeljahr (Levitikus 25); die frühchristliche Gütergemeinschaft (Apostelgeschichte 2, 4); monastisches Gemeineigentum (Benediktiner, Franziskaner); islamische Zakat und Waqf; die buddhistische Sangha; indigene Traditionen des Gemeineigentums; die utopischen Kommunen und der israelische Kibbuz"
-status_in_framework = "Grundlegende raëlianische sozioökonomische Lehre; eines der sieben Neuen Gebote; eine Richtung für das Wassermann-Zeitalter, keine sofortige Reform"
-principal_corpus_treatment = "*The Book Which Tells the Truth* (Vorilhon, 1974), Sechstes Kapitel – die maßgebliche Formulierung; spätere Einordnung in den weiteren Rahmen der Neuen Gebote"
+rows = [
+    ["type", "Raëlianische sozioökonomische Lehre; das zweite der sieben Neuen Gebote, die Jahwe Vorilhon beim Kontakt im Dezember 1973 übermittelte"],
+    ["principal_source", "*The Book Which Tells the Truth* (Vorilhon, 1974), Sechstes Kapitel (The New Commandments), Abschnitt mit dem Titel Humanitarianism"],
+    ["core_articulation", "Abschaffung des uneingeschränkten Eigentums zugunsten von Pachtverhältnissen über neunundvierzig Jahre; Ende der Erbschaft über das Familienheim hinaus; Chancengleichheit bei der Geburt, verbunden mit leistungsbezogener Belohnung innerhalb eines einzigen Lebens"],
+    ["scriptural_anchor", "Levitikus 25,8–23 (das Jubeljahr); der Sabbatzyklus von sieben mal sieben Jahren, der das neunundvierzigste Jahr der Freilassung hervorbringt; *'The land shall not be sold for ever: for the land is mine; for ye are strangers and sojourners with me'* (Levitikus 25,23)"],
+    ["position_within_seven_commandments", "Zweites Neues Gebot; die Dimension von Eigentum und Erbschaft, neben Geniokratie (Regierung), Weltregierung (Koordination), Entmilitarisierung (Frieden), Wissenschaft als Religion (religiös-kulturell), Pflege der Telepathie (kognitiv) und den metaphysischen Klarstellungen (lehrmäßig)"],
+    ["distinguished_from", "Kapitalismus (erlaubt die auf Erbschaft beruhende Konzentration von Vermögen); Kommunismus (von der Quelle als an fehlendem Anreiz gescheitert gelesen); allgemeiner Humanitarismus (die gewöhnliche Ethik der humanitären Hilfe, unterschieden von der raëlianischen Lehre)"],
+    ["parallel_contemporary_articulations", "Steiner-Vallentyne left-libertarian school (Hillel Steiner, Peter Vallentyne); Georgism (Henry George); Freiwirtschaft (Silvio Gesell); property-owning democracy (Rawls, Anderson); inheritance-reform scholarship (Piketty); Universal Basic Income (UBI) movement"],
+    ["parallel_cross_cultural_traditions", "Das hebräische Jubeljahr (Levitikus 25); die frühchristliche Gütergemeinschaft (Apostelgeschichte 2, 4); monastisches Gemeineigentum (Benediktiner, Franziskaner); islamische Zakat und Waqf; die buddhistische Sangha; indigene Traditionen des Gemeineigentums; die utopischen Kommunen und der israelische Kibbuz"],
+    ["status_in_framework", "Grundlegende raëlianische sozioökonomische Lehre; eines der sieben Neuen Gebote; eine Richtung für das Wassermann-Zeitalter, keine sofortige Reform"],
+    ["principal_corpus_treatment", "*The Book Which Tells the Truth* (Vorilhon, 1974), Sechstes Kapitel – die maßgebliche Formulierung; spätere Einordnung in den weiteren Rahmen der Neuen Gebote"],
+]
 +++
 
 **Humanitarianism** is, in the Wheel of Heaven framework, the Raëlian doctrine
@@ -44,10 +46,10 @@ of property and inheritance — the second of the seven
 [Claude Vorilhon (Raël)](../rael/) during the December 1973 contact at the
 Puy-de-Lassolas crater and that Vorilhon recorded in
 [*The Book Which Tells the Truth*](../../library/the-book-which-tells-the-truth/)
-(1974). {% claim(type="framework", id="woh-claim-0049") %}Its proposal is stark: outright ownership is abolished in favour of
+(1974). {% <claim type="framework" id="woh-claim-0049"> %}Its proposal is stark: outright ownership is abolished in favour of
 forty-nine-year rental tenures, inheritance ends at the family home, and every
 person begins adult life on roughly equal financial footing, free thereafter to
-be rewarded for their own work rather than their parents'.{% end %} The forty-nine-year
+be rewarded for their own work rather than their parents'.{% </claim> %} The forty-nine-year
 term is not arbitrary — it is drawn directly from the Jubilee of Leviticus 25,
 whose cycle of seven sevens the source names as scriptural precedent.
 

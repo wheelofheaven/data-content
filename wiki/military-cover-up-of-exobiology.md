@@ -26,16 +26,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "The contested question of whether governments have concealed UAP investigation and alleged contact; sharpened by the 2017–2024 disclosure wave"
-documented_governmental_programs = "Project Sign (1947–1949); Project Grudge (1949–1952); Robertson Panel (1953); Project Blue Book (1952–1969); Condon Report (1968); AAWSAP (2008–2010); AATIP (2007–2012); UAP Task Force (2020–2022); AARO (2022–present)"
-principal_2017_2024_disclosure_events = "NYT AATIP story (Dec 16, 2017); Pentagon release of the FLIR1, Gimbal, and GoFast Navy videos (Apr 27, 2020); ODNI Preliminary Assessment (Jun 25, 2021); congressional hearing with David Grusch (Jul 26, 2023); NASA UAP Independent Study Team report (Sep 14, 2023); follow-up hearings (Nov 13, 2024)"
-principal_whistleblowers = "David Grusch (2023 sworn congressional testimony); Bob Lazar (S-4 reverse-engineering claims, 1989–present); Robert Salas (1967 Malmstrom case); Steven Greer (Disclosure Project); Luis Elizondo (former AATIP director)"
-principal_historical_scholarship = "Richard Dolan, UFOs and the National Security State (2000, 2009); Leslie Kean, UFOs: Generals, Pilots, and Government Officials Go on the Record (2010); Luis Elizondo, Imminent (2024)"
-contested_document_tradition = "The Majestic 12 (MJ-12) documents, judged fabricated by the FBI in 1988; the later leaked-document tradition (Project Aquarius, SOM 1-01)"
-principal_nuclear_facility_cases = "1967 Malmstrom AFB Minuteman shutdown (Robert Salas); Robert Hastings's UFOs and Nukes documentation of roughly 150 cases; the 2010 National Press Club briefing"
-corpus_position = "Documented secrecy was real across 1947–2017; the 2017–2024 disclosure has moved the question into policy; the canon's resolution is open diplomatic recognition through the Embassy, not a leak"
-distinguished_from = "General government secrecy (broader category); unfounded conspiracy theory (a different evidential register); the broader Ufology field; Astrobiology"
-status_in_framework = "A contested empirical subject read through the canon; documented history and unverified allegation kept apart"
+rows = [
+    ["type", "The contested question of whether governments have concealed UAP investigation and alleged contact; sharpened by the 2017–2024 disclosure wave"],
+    ["documented_governmental_programs", "Project Sign (1947–1949); Project Grudge (1949–1952); Robertson Panel (1953); Project Blue Book (1952–1969); Condon Report (1968); AAWSAP (2008–2010); AATIP (2007–2012); UAP Task Force (2020–2022); AARO (2022–present)"],
+    ["principal_2017_2024_disclosure_events", "NYT AATIP story (Dec 16, 2017); Pentagon release of the FLIR1, Gimbal, and GoFast Navy videos (Apr 27, 2020); ODNI Preliminary Assessment (Jun 25, 2021); congressional hearing with David Grusch (Jul 26, 2023); NASA UAP Independent Study Team report (Sep 14, 2023); follow-up hearings (Nov 13, 2024)"],
+    ["principal_whistleblowers", "David Grusch (2023 sworn congressional testimony); Bob Lazar (S-4 reverse-engineering claims, 1989–present); Robert Salas (1967 Malmstrom case); Steven Greer (Disclosure Project); Luis Elizondo (former AATIP director)"],
+    ["principal_historical_scholarship", "Richard Dolan, UFOs and the National Security State (2000, 2009); Leslie Kean, UFOs: Generals, Pilots, and Government Officials Go on the Record (2010); Luis Elizondo, Imminent (2024)"],
+    ["contested_document_tradition", "The Majestic 12 (MJ-12) documents, judged fabricated by the FBI in 1988; the later leaked-document tradition (Project Aquarius, SOM 1-01)"],
+    ["principal_nuclear_facility_cases", "1967 Malmstrom AFB Minuteman shutdown (Robert Salas); Robert Hastings's UFOs and Nukes documentation of roughly 150 cases; the 2010 National Press Club briefing"],
+    ["corpus_position", "Documented secrecy was real across 1947–2017; the 2017–2024 disclosure has moved the question into policy; the canon's resolution is open diplomatic recognition through the Embassy, not a leak"],
+    ["distinguished_from", "General government secrecy (broader category); unfounded conspiracy theory (a different evidential register); the broader Ufology field; Astrobiology"],
+    ["status_in_framework", "A contested empirical subject read through the canon; documented history and unverified allegation kept apart"],
+]
 +++
 
 **The military cover-up of exobiology** — increasingly called the
@@ -60,11 +62,11 @@ hearings and Pentagon press releases without settling the larger allegation
 either way.
 
 The Wheel of Heaven framework reads the question against its own account of
-contact. {% claim(type="inferred", id="woh-claim-0057") %}On the canon the [Elohim](../elohim/) are a real, advanced human
+contact. {% <claim type="inferred" id="woh-claim-0057"> %}On the canon the [Elohim](../elohim/) are a real, advanced human
 civilization, and contact on their terms is meant to be open, official, and
 mutually recognized — the [Embassy](../embassy/) of
 *[Message from the Designers](../message-from-the-designers/)*, not a leaked
-video.{% end %} A terrestrial cover-up, if it is real, is therefore a human institution
+video.{% </claim> %} A terrestrial cover-up, if it is real, is therefore a human institution
 withholding what the canon holds humanity is entitled to know.
 
 ## A note on terminology

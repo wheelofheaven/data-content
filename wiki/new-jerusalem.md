@@ -25,14 +25,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Aquarian-age structure built to receive the Elohim's formal return; the seat of open Elohim-human contact"
-three_term_identification = "New Jerusalem (Christian-apocalyptic name); Third Temple (Jewish-historical name); Embassy (operational name) — three names for one building"
-principal_source = "*Extra-Terrestrials Took Me to Their Planet* (Vorilhon, 1975), 'To the People of Israel'; *Let Us Welcome the Extra-Terrestrials* (1979); *Message from the Designers* (2005)"
-biblical_prefigurations = "Ezekiel 47:1-2 (water from the temple threshold); Acts 15:16 (rebuild the tabernacle of David); Revelation 21:1-3 (the descending New Jerusalem)"
-original_location_preference = "Israel, near Jerusalem — the site of the original Eden operation"
-relocation_authorization = "December 13, 1997 message from Yahweh — authorization to seek extraterritorial status from any nation after Israel's refusals; Israel keeps a 'last chance' option"
-distinguished_from = "The Embassy (operational specifications, own entry); the Third Temple (Jewish-historical succession, own entry); the historic First and Second Temples"
-status_in_framework = "Foundational Aquarian-age structure; the operational center from which the age's transformation is to radiate"
+rows = [
+    ["type", "Aquarian-age structure built to receive the Elohim's formal return; the seat of open Elohim-human contact"],
+    ["three_term_identification", "New Jerusalem (Christian-apocalyptic name); Third Temple (Jewish-historical name); Embassy (operational name) — three names for one building"],
+    ["principal_source", "*Extra-Terrestrials Took Me to Their Planet* (Vorilhon, 1975), 'To the People of Israel'; *Let Us Welcome the Extra-Terrestrials* (1979); *Message from the Designers* (2005)"],
+    ["biblical_prefigurations", "Ezekiel 47:1-2 (water from the temple threshold); Acts 15:16 (rebuild the tabernacle of David); Revelation 21:1-3 (the descending New Jerusalem)"],
+    ["original_location_preference", "Israel, near Jerusalem — the site of the original Eden operation"],
+    ["relocation_authorization", "December 13, 1997 message from Yahweh — authorization to seek extraterritorial status from any nation after Israel's refusals; Israel keeps a 'last chance' option"],
+    ["distinguished_from", "The Embassy (operational specifications, own entry); the Third Temple (Jewish-historical succession, own entry); the historic First and Second Temples"],
+    ["status_in_framework", "Foundational Aquarian-age structure; the operational center from which the age's transformation is to radiate"],
+]
 +++
 
 **New Jerusalem** is, in the Wheel of Heaven framework, one of three names — alongside
@@ -208,10 +210,10 @@ accept the identification of a Raëlian Embassy with Ezekiel's Third Temple, whi
 to belong to the messianic age rather than to a diplomatic residence in an unnamed
 country.
 
-The corpus does not dispute that these are the consensus positions. {% claim(type="framework", id="woh-claim-0016") %}It presents the
+The corpus does not dispute that these are the consensus positions. {% <claim type="framework" id="woh-claim-0016"> %}It presents the
 immanent, physical reading — the descending city as the Embassy, the Elohim's return as
 the event Revelation 21 preserves — as the framework's own: a claim explicit in the
-Raëlian canon and foreign to the scholarship.{% end %} The two readings are left standing beside
+Raëlian canon and foreign to the scholarship.{% </claim> %} The two readings are left standing beside
 each other. The corpus's reading does not require dismissing the mainstream symbolic or
 eschatological interpretation; it adds a reading the mainstream does not make, and is
 honest that the addition rests on the canon rather than on academic agreement.

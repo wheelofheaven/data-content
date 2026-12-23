@@ -26,16 +26,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Grundlegender kosmologischer Rahmen; der biologische Strang des Clusters aus Unendlichkeit, Fraktaler Kosmologie und Massenwirkung"
-basic_premise = "Die Erde und jeder andere Planet ist ein buchstäblich lebendiges Wesen, und der weitere Kosmos ist auf jeder Organisationsebene lebendig"
-core_image = "‚Die Erde ist lebendig wie alle Planeten, und für das kleine Gewächs, das die Menschheit ist, ist dies schwer zu bemerken, wegen der Zeitverschiebung, die vom enormen Unterschied der Masse herrührt und euch daran hindert, ihr Pulsieren wahrzunehmen‘ (Jahwe in *Außerirdische brachten mich auf ihren Planeten*)"
-position_in_framework = "Der biologische Strang des kosmologischen Clusters: Was Unendlichkeit, Fraktale Kosmologie und Massenwirkung strukturell beschreiben, liest die Lebende Erde als buchstäblich lebendig"
-relationship_to_mass_effect = "Die Massenwirkung erklärt, warum wir das Leben der Erde nicht wahrnehmen können: Der Abstand in Masse und Zeit zwischen der Erde und den Menschen gleicht dem Abstand zwischen uns und den Atomen unseres eigenen Körpers"
-relationship_to_fractal_cosmology = "Die Fraktale Kosmologie liefert die verschachtelte, selbstähnliche Struktur – jede Ebene des Kosmos enthält lebende Wesen, deren eigene Bestandteile lebende Wesen sind, ohne Ende"
-relationship_to_gaia_hypothesis = "Strukturell nahe an Lovelocks Gaia-Hypothese, und die raëlianische Aussage ist zeitgleich mit seinen frühen Arbeiten; doch die Lebende Erde behauptet einen buchstäblichen Organismus-Status (starke Gaia-These) und dehnt ihn auf alle Planeten und jede Ebene aus"
-distinguished_from = "Metaphorische Rhetorik einer „lebendigen Erde“ (die Behauptung hier ist buchstäblich); schwache Gaia-These (Selbstregulierung auf Systemebene, kein buchstäblicher Organismus); Panpsychismus (Bewusstsein als grundlegend, nicht biologisch); anthropomorphe Erdgöttinnen-Religion (die Behauptung ist biologisch, nicht devotional)"
-status_in_source_material = "Von Jahwe direkt ausgesprochen im Abschnitt 'Neither God nor Soul' von *Extra-Terrestrials Took Me to Their Planet* (1975)"
-principal_text = "*Außerirdische brachten mich auf ihren Planeten* (1975), ‚Weder Gott noch Seele‘; *Das Buch, das die Wahrheit sagt* (1974), ‚Die Menschheit: eine Krankheit des Universums‘"
+rows = [
+    ["type", "Grundlegender kosmologischer Rahmen; der biologische Strang des Clusters aus Unendlichkeit, Fraktaler Kosmologie und Massenwirkung"],
+    ["basic_premise", "Die Erde und jeder andere Planet ist ein buchstäblich lebendiges Wesen, und der weitere Kosmos ist auf jeder Organisationsebene lebendig"],
+    ["core_image", "‚Die Erde ist lebendig wie alle Planeten, und für das kleine Gewächs, das die Menschheit ist, ist dies schwer zu bemerken, wegen der Zeitverschiebung, die vom enormen Unterschied der Masse herrührt und euch daran hindert, ihr Pulsieren wahrzunehmen‘ (Jahwe in *Außerirdische brachten mich auf ihren Planeten*)"],
+    ["position_in_framework", "Der biologische Strang des kosmologischen Clusters: Was Unendlichkeit, Fraktale Kosmologie und Massenwirkung strukturell beschreiben, liest die Lebende Erde als buchstäblich lebendig"],
+    ["relationship_to_mass_effect", "Die Massenwirkung erklärt, warum wir das Leben der Erde nicht wahrnehmen können: Der Abstand in Masse und Zeit zwischen der Erde und den Menschen gleicht dem Abstand zwischen uns und den Atomen unseres eigenen Körpers"],
+    ["relationship_to_fractal_cosmology", "Die Fraktale Kosmologie liefert die verschachtelte, selbstähnliche Struktur – jede Ebene des Kosmos enthält lebende Wesen, deren eigene Bestandteile lebende Wesen sind, ohne Ende"],
+    ["relationship_to_gaia_hypothesis", "Strukturell nahe an Lovelocks Gaia-Hypothese, und die raëlianische Aussage ist zeitgleich mit seinen frühen Arbeiten; doch die Lebende Erde behauptet einen buchstäblichen Organismus-Status (starke Gaia-These) und dehnt ihn auf alle Planeten und jede Ebene aus"],
+    ["distinguished_from", "Metaphorische Rhetorik einer „lebendigen Erde“ (die Behauptung hier ist buchstäblich); schwache Gaia-These (Selbstregulierung auf Systemebene, kein buchstäblicher Organismus); Panpsychismus (Bewusstsein als grundlegend, nicht biologisch); anthropomorphe Erdgöttinnen-Religion (die Behauptung ist biologisch, nicht devotional)"],
+    ["status_in_source_material", "Von Jahwe direkt ausgesprochen im Abschnitt 'Neither God nor Soul' von *Extra-Terrestrials Took Me to Their Planet* (1975)"],
+    ["principal_text", "*Außerirdische brachten mich auf ihren Planeten* (1975), ‚Weder Gott noch Seele‘; *Das Buch, das die Wahrheit sagt* (1974), ‚Die Menschheit: eine Krankheit des Universums‘"],
+]
 +++
 
 **Living Earth** is the Wheel of Heaven corpus's name for a claim the Raëlian
@@ -73,8 +75,8 @@ The reason is the [Mass Effect](../mass-effect/): "Time is, in fact, inversely
 proportional to the mass, or rather to the level of the form of life." A being as
 massive as the Earth lives far more slowly than we do — a single "palpitation"
 might span centuries — so its life is invisible to us for the same reason a red
-blood cell cannot register that it belongs to a person. {% claim(type="speculative", id="woh-claim-0025") %}We stand to the Earth as
-the cells of our body stand to us.{% end %} The absence of any perceptible heartbeat is
+blood cell cannot register that it belongs to a person. {% <claim type="speculative" id="woh-claim-0025"> %}We stand to the Earth as
+the cells of our body stand to us.{% </claim> %} The absence of any perceptible heartbeat is
 exactly what the framework predicts, not evidence against it.
 
 The Earth is one case of a general claim. "Everything in the universe is alive,"
@@ -185,7 +187,7 @@ The strong-Gaia version of the idea drew sharp criticism from neo-Darwinian
 biologists, who argued that natural selection acts on competing individuals and
 genes, not on a single planet that has no population to be selected among and no
 lineage of rival variants. Earth-system science kept the regulatory insight and
-dropped the organism. The corpus's {% wiki(slug="macrobiology") %}macrobiology{% end %}
+dropped the organism. The corpus's {% <wiki slug="macrobiology"> %}macrobiology{% </wiki> %}
 entry answers this objection directly, arguing that the canon supplies exactly what
 the critics find missing — a population of created worlds under a «natural
 selection, on the cosmic scale».

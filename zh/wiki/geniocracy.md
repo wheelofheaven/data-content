@@ -25,16 +25,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "雷尔派的政治学说；1973 年 12 月接触期间传达给沃里隆的七条新诫命中的第一条"
-principal_source = "《揭示真相之书》（沃里隆，1974），第六章（新诫命）中题为「天才政治」的一节；*Géniocratie*（沃里隆，1977），专门的系统阐述"
-core_articulation = "一种「选择性民主」，按测得的智力衡量政治资格——投票权保留给至少高出人口平均水平 10% 的人，担任公职则须至少高出 50%"
-position_within_seven_commandments = "第一条新诫命；治理的维度，与人道主义、世界政府、非军事化、科学即宗教、心灵感应的培养以及形而上的澄清并列"
-principal_argument_structure = "普选制民主对每一票同等看待，不论投票者理解议题的能力如何；多数决常常压倒专家知识（哥白尼的例子）；身体细胞的隐喻主张政治判断应属于有能力作出判断的人；心理测量提供资格标准"
-distinguished_from = "普选制民主（所有选票同等权重）；贵族制（世袭权威）；财阀制（基于财富的权威）；君主制（单一的世袭统治者）；神权制（宗教权威）；技术官僚制（专门的技术专长，而非一般智力）；精英制（已证明的成就，而非测得的智力）"
-parallel_contemporary_articulations = "Plato's philosopher-kings (*Republic*); Confucian meritocratic civil-service tradition; twentieth-century technocracy movement (Howard Scott); Bertrand Russell's scientific-oligarchy engagement; epistocracy tradition (Jason Brennan, David Estlund); John Stuart Mill's plural-voting proposal; Robert Heinlein's political articulations; Singapore meritocratic-governance experiment"
-mainstream_critical_engagement = "测量效度（斯蒂芬·杰·古尔德，*The Mismeasure of Man*）；历史上与优生学的关联（高尔顿及二十世纪的记录）；民主—平等主义的反对意见（哈贝马斯、罗尔斯、沃尔泽）；实际推行及被俘获的风险"
-status_in_framework = "基础性的雷尔派治理学说；七条新诫命中的第一条；是水瓶座时代的方向性指引，而非即刻的改革"
-principal_corpus_treatment = "《揭示真相之书》（沃里隆，1974），第六章——主要表述；*Géniocratie*（沃里隆，1977）——专门的系统阐述；后来在更广的新诫命框架中被置于语境之中"
+rows = [
+    ["type", "雷尔派的政治学说；1973 年 12 月接触期间传达给沃里隆的七条新诫命中的第一条"],
+    ["principal_source", "《揭示真相之书》（沃里隆，1974），第六章（新诫命）中题为「天才政治」的一节；*Géniocratie*（沃里隆，1977），专门的系统阐述"],
+    ["core_articulation", "一种「选择性民主」，按测得的智力衡量政治资格——投票权保留给至少高出人口平均水平 10% 的人，担任公职则须至少高出 50%"],
+    ["position_within_seven_commandments", "第一条新诫命；治理的维度，与人道主义、世界政府、非军事化、科学即宗教、心灵感应的培养以及形而上的澄清并列"],
+    ["principal_argument_structure", "普选制民主对每一票同等看待，不论投票者理解议题的能力如何；多数决常常压倒专家知识（哥白尼的例子）；身体细胞的隐喻主张政治判断应属于有能力作出判断的人；心理测量提供资格标准"],
+    ["distinguished_from", "普选制民主（所有选票同等权重）；贵族制（世袭权威）；财阀制（基于财富的权威）；君主制（单一的世袭统治者）；神权制（宗教权威）；技术官僚制（专门的技术专长，而非一般智力）；精英制（已证明的成就，而非测得的智力）"],
+    ["parallel_contemporary_articulations", "Plato's philosopher-kings (*Republic*); Confucian meritocratic civil-service tradition; twentieth-century technocracy movement (Howard Scott); Bertrand Russell's scientific-oligarchy engagement; epistocracy tradition (Jason Brennan, David Estlund); John Stuart Mill's plural-voting proposal; Robert Heinlein's political articulations; Singapore meritocratic-governance experiment"],
+    ["mainstream_critical_engagement", "测量效度（斯蒂芬·杰·古尔德，*The Mismeasure of Man*）；历史上与优生学的关联（高尔顿及二十世纪的记录）；民主—平等主义的反对意见（哈贝马斯、罗尔斯、沃尔泽）；实际推行及被俘获的风险"],
+    ["status_in_framework", "基础性的雷尔派治理学说；七条新诫命中的第一条；是水瓶座时代的方向性指引，而非即刻的改革"],
+    ["principal_corpus_treatment", "《揭示真相之书》（沃里隆，1974），第六章——主要表述；*Géniocratie*（沃里隆，1977）——专门的系统阐述；后来在更广的新诫命框架中被置于语境之中"],
+]
 +++
 
 **Geniocracy** (from Latin *genius*, "innate ability, natural talent," and
@@ -44,10 +46,10 @@ the first of the seven [New Commandments](../new-commandments/) that
 [Yahweh](../yahweh/) delivered to [Raël](../rael/) (Claude Vorilhon) during the
 December 1973 contact and that Vorilhon recorded in
 [*The Book Which Tells the Truth*](../../library/the-book-which-tells-the-truth/)
-(1974). {% claim(type="framework", id="woh-claim-0032") %}The doctrine proposes what its source calls a "selective democracy": the
+(1974). {% <claim type="framework" id="woh-claim-0032"> %}The doctrine proposes what its source calls a "selective democracy": the
 right to vote reserved for those whose measured intelligence is at least ten
 percent above the population average, and eligibility for public office reserved
-for those at least fifty percent above it.{% end %} Vorilhon set the doctrine out at
+for those at least fifty percent above it.{% </claim> %} Vorilhon set the doctrine out at
 length in a dedicated 1977 book, *Géniocratie* (English: *Geniocracy: Government
 of the People, for the People, by the Geniuses*), and founded the **Movement for
 Worldwide Geniocracy** the same year.

@@ -25,14 +25,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Инженерная дисциплина, применяемая к живым системам"
-parent_field = "Инженерия жизни"
-sister_fields = "Генная инженерия; синтетическая геномика; ксенобиология"
-distinguishing_feature = "Практика инженерной дисциплины (стандартизация, модульность, абстракция, циклы «проектирование–сборка–испытание»), применяемая к биологическим системам"
-foundational_milestones = "Репрессилятор (Еловиц и Лейблер, 2000); генетический переключатель (Гарднер, Кантор и Коллинз, 2000); первый синтез вирусного генома (Виммер, 2002); стандарт BioBricks и Реестр стандартных биологических частей (Найт, 2003); iGEM (2004); полусинтетический артемизинин (Кислинг с коллегами, с 2005 года); JCVI-syn1.0 (2010)"
-key_techniques = "Проектирование генетических схем; инженерия метаболических путей; белковая инженерия (рациональный дизайн и направленная эволюция); бесклеточные реакционные системы; построение схем на основе CRISPR"
-current_status = "Активная научная дисциплина; коммерческое применение в фармацевтике, пищевой промышленности, материалах и промышленной химии; отрасль с оборотом в несколько миллиардов долларов"
-framework_significance = "Дисциплина, чей инженерный словарь и методы наиболее непосредственно соответствуют операционному описанию работы Элохим в раэлианских исходных текстах"
+rows = [
+    ["type", "Инженерная дисциплина, применяемая к живым системам"],
+    ["parent_field", "Инженерия жизни"],
+    ["sister_fields", "Генная инженерия; синтетическая геномика; ксенобиология"],
+    ["distinguishing_feature", "Практика инженерной дисциплины (стандартизация, модульность, абстракция, циклы «проектирование–сборка–испытание»), применяемая к биологическим системам"],
+    ["foundational_milestones", "Репрессилятор (Еловиц и Лейблер, 2000); генетический переключатель (Гарднер, Кантор и Коллинз, 2000); первый синтез вирусного генома (Виммер, 2002); стандарт BioBricks и Реестр стандартных биологических частей (Найт, 2003); iGEM (2004); полусинтетический артемизинин (Кислинг с коллегами, с 2005 года); JCVI-syn1.0 (2010)"],
+    ["key_techniques", "Проектирование генетических схем; инженерия метаболических путей; белковая инженерия (рациональный дизайн и направленная эволюция); бесклеточные реакционные системы; построение схем на основе CRISPR"],
+    ["current_status", "Активная научная дисциплина; коммерческое применение в фармацевтике, пищевой промышленности, материалах и промышленной химии; отрасль с оборотом в несколько миллиардов долларов"],
+    ["framework_significance", "Дисциплина, чей инженерный словарь и методы наиболее непосредственно соответствуют операционному описанию работы Элохим в раэлианских исходных текстах"],
+]
 +++
 
 **Synthetic biology** is the engineering-discipline branch of contemporary [life engineering](../life-engineering/). It applies engineering methods — standardisation, modularity, abstraction, characterisation, and design–build–test cycles — to the construction of biological systems with predetermined properties. The field is distinguished from older [genetic engineering](../genetic-engineering/), which it overlaps and extends, by its programmatic commitment to genuine engineering-discipline practice rather than the case-by-case empirical approach that characterised most pre-2000 biological-modification work; and from [synthetic genomics](../synthetic-genomics/), which it overlaps and includes, by its concern with sub-systems and components in addition to complete genomes.
@@ -285,7 +287,7 @@ The corpus's reading of synthetic biology sits within a broader landscape of how
 
 The mainstream scientific reading of synthetic biology treats the field as a contemporary engineering discipline with substantial scientific and commercial potential but without metaphysical or theological implications. The field is interpreted within the standard scientific worldview: living systems are products of evolution, the engineering of living systems is a contemporary human capability with practical implications, and the broader questions of meaning are not within the field's scope. This is the reading adopted by essentially all of the scientific literature on the field and is the framework against which any alternative reading must be measured.
 
-The corpus's reading does not contest the mainstream scientific reading's accuracy at the level of empirical facts; the field is what the mainstream literature describes it as. What the corpus's reading contests is the interpretive frame within which those facts are placed. {% claim(type="inferred", id="woh-claim-0065") %}The corpus reads the contemporary emergence of synthetic biology as the present-day local instance of a capability the source material attributes to a non-terrestrial civilisation in deep antiquity{% end %}; the mainstream scientific reading treats the contemporary emergence as the autonomous achievement of contemporary human science. The two readings are not necessarily contradictory at the level of empirical fact but are substantially different at the level of interpretive significance.
+The corpus's reading does not contest the mainstream scientific reading's accuracy at the level of empirical facts; the field is what the mainstream literature describes it as. What the corpus's reading contests is the interpretive frame within which those facts are placed. {% <claim type="inferred" id="woh-claim-0065"> %}The corpus reads the contemporary emergence of synthetic biology as the present-day local instance of a capability the source material attributes to a non-terrestrial civilisation in deep antiquity{% </claim> %}; the mainstream scientific reading treats the contemporary emergence as the autonomous achievement of contemporary human science. The two readings are not necessarily contradictory at the level of empirical fact but are substantially different at the level of interpretive significance.
 
 ### The transhumanist and futurist readings
 

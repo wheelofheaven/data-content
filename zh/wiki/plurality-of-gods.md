@@ -25,15 +25,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "基础性诠释概念；文集的立场是：希伯来圣经与更广的神话传统描述的是多位神圣存在，而非一位至高神"
-basic_premise = "希伯来圣经与更广的宗教—神话记录描述的是许多神圣存在，而非一位至高的神；本框架将这种多元性解读为对真实存在的复数创造者（耶洛因）的保存记忆"
-principal_evidence = "*Elohim* 在形式上是复数；复数动词（*na'aseh adam*，「我们要造人」，创世记 1:26）；复数所有格（*be-tzalmenu*，「照着我们的形像」）；复数自称（*ke-achad mimenu*，「与我们相似」，创世记 3:22）；*benei ha-Elohim*（「耶洛因之子」，创世记 6、约伯记 1-2、诗篇 82）；以及列王纪上 22、约伯记 1-2、以赛亚书 6 与诗篇 82 中的神圣议会场景"
-the_first_mistake = "耶和华在雷尔派源材料中的表述：「它把指称创造者们的词“耶洛因”换成了单数的“神”，而实际上耶洛因在希伯来文中是 Eloha 的复数。教会就这样把创造者们变成了一位单一的、不可理解的神。」"
-relationship_to_cosmic_chain = "这种多元性既是描述性的，也是动态的：通过宇宙之链，人类被解读为自身未来也将成为创造者——「被创造者将成为创造者，如同创造者们曾被创造」——因此这一解读不仅说明有多少神圣存在，也说明人类可能成为什么"
-mormon_lds_alignment = "与摩门教（后期圣徒）神学在结构上高度趋同——约瑟·斯密的金·福列特讲道（1844）、罗伦佐·斯诺的对句（「人现在怎样，神曾经也是那样；神现在怎样，人可能成为那样」）、复数耶洛因与升华的教义——是这一解读在主流宗教中最接近的平行"
-distinguished_from = "传统的基督教与犹太教一神论；传统的多神论；宇宙多元论（有居民世界的多元性，是另一概念）；单一主神论（一位至高神凌驾于其他神之上）；形态论神格唯一论（一位神以多种形态显现）；泛神论"
-status_in_source_material = "记载充分；关键的耶和华段落分布于各部雷尔派源著作中，文集的纪年材料中有详细的希伯来语释经"
-principal_text = "《来自设计者的信息》（关于教会把 *Elohim* 译为单数的「第一个错误」段落）；《揭示真相之书》（1974，对创世记第 1 章的阐述）；文集纪年各章（摩羯座至双鱼座）的详细希伯来语释经；让·桑迪的著作作为补充材料"
+rows = [
+    ["type", "基础性诠释概念；文集的立场是：希伯来圣经与更广的神话传统描述的是多位神圣存在，而非一位至高神"],
+    ["basic_premise", "希伯来圣经与更广的宗教—神话记录描述的是许多神圣存在，而非一位至高的神；本框架将这种多元性解读为对真实存在的复数创造者（耶洛因）的保存记忆"],
+    ["principal_evidence", "*Elohim* 在形式上是复数；复数动词（*na'aseh adam*，「我们要造人」，创世记 1:26）；复数所有格（*be-tzalmenu*，「照着我们的形像」）；复数自称（*ke-achad mimenu*，「与我们相似」，创世记 3:22）；*benei ha-Elohim*（「耶洛因之子」，创世记 6、约伯记 1-2、诗篇 82）；以及列王纪上 22、约伯记 1-2、以赛亚书 6 与诗篇 82 中的神圣议会场景"],
+    ["the_first_mistake", "耶和华在雷尔派源材料中的表述：「它把指称创造者们的词“耶洛因”换成了单数的“神”，而实际上耶洛因在希伯来文中是 Eloha 的复数。教会就这样把创造者们变成了一位单一的、不可理解的神。」"],
+    ["relationship_to_cosmic_chain", "这种多元性既是描述性的，也是动态的：通过宇宙之链，人类被解读为自身未来也将成为创造者——「被创造者将成为创造者，如同创造者们曾被创造」——因此这一解读不仅说明有多少神圣存在，也说明人类可能成为什么"],
+    ["mormon_lds_alignment", "与摩门教（后期圣徒）神学在结构上高度趋同——约瑟·斯密的金·福列特讲道（1844）、罗伦佐·斯诺的对句（「人现在怎样，神曾经也是那样；神现在怎样，人可能成为那样」）、复数耶洛因与升华的教义——是这一解读在主流宗教中最接近的平行"],
+    ["distinguished_from", "传统的基督教与犹太教一神论；传统的多神论；宇宙多元论（有居民世界的多元性，是另一概念）；单一主神论（一位至高神凌驾于其他神之上）；形态论神格唯一论（一位神以多种形态显现）；泛神论"],
+    ["status_in_source_material", "记载充分；关键的耶和华段落分布于各部雷尔派源著作中，文集的纪年材料中有详细的希伯来语释经"],
+    ["principal_text", "《来自设计者的信息》（关于教会把 *Elohim* 译为单数的「第一个错误」段落）；《揭示真相之书》（1974，对创世记第 1 章的阐述）；文集纪年各章（摩羯座至双鱼座）的详细希伯来语释经；让·桑迪的著作作为补充材料"],
+]
 +++
 
 **Plurality of Gods** is the Wheel of Heaven reading that the
@@ -42,19 +44,19 @@ and mythological traditions — describes *many* divine beings rather than one
 supreme deity. The reading rests on a philological fact the standard English
 translation hides: the word rendered "God" through most of
 [Genesis](../genesis/) is *Elohim* (Hebrew אֱלֹהִים), and *Elohim* is
-plural in form — the plural of the singular *Eloah*. {% claim(type="framework", id="woh-claim-0009") %}Wheel of Heaven takes
+plural in form — the plural of the singular *Eloah*. {% <claim type="framework" id="woh-claim-0009"> %}Wheel of Heaven takes
 that plural at face value: the beings the text names *Elohim* are the actual,
 embodied [Elohim](../elohim/), a physical creator civilization, not one
-incomprehensible abstraction.{% end %}
+incomprehensible abstraction.{% </claim> %}
 
 Read this way, the plurality is not a residue to be explained away but the
 plainest datum in the text. The framework's specific contribution is to say what
 the plural refers to: not a pantheon of imagined gods, and not a poetic flourish
 of majesty, but the memory of the real makers — the plural teams that carried out
-the creation project the Genesis account compresses. {% claim(type="speculative", id="woh-claim-0011") %}The later Christian and
+the creation project the Genesis account compresses. {% <claim type="speculative" id="woh-claim-0011"> %}The later Christian and
 Jewish habit of collapsing *Elohim* into a singular "God" is, on this reading,
 the point at which the record of a plurality of creators hardened into the
-doctrine of one supreme being.{% end %}
+doctrine of one supreme being.{% </claim> %}
 
 ## A plural name
 
@@ -133,7 +135,7 @@ Yahweh's own articulation:
 > term God, whereas in fact Elohim in Hebrew is the plural of Eloha. In this way,
 > the Church transformed the creators into a single incomprehensible God."
 
-The mechanism was gradual and cumulative. The {% wiki(slug="septuagint") %}Septuagint{% end %} rendered *Elohim* with
+The mechanism was gradual and cumulative. The {% <wiki slug="septuagint"> %}Septuagint{% </wiki> %} rendered *Elohim* with
 the Greek *Theos*, the Vulgate with the Latin *Deus*, and the vernacular Bibles
 that followed with "God," "Dieu," "Gott," "Dios." Each step was defensible on its
 own terms; together they effaced a company of named, embodied makers into one
@@ -175,7 +177,7 @@ distributed patterns in the history of religion, and the framework reads its
 recurrence as meaningful without flattening the traditions into one another.
 
 The Mesopotamian record is the closest neighbour: the high triad of Anu, Enlil,
-and Ea presides over the broader assembly of the {% wiki(slug="anunnaki") %}Anunnaki{% end %}, and the councils of
+and Ea presides over the broader assembly of the {% <wiki slug="anunnaki"> %}Anunnaki{% </wiki> %}, and the councils of
 the *Enuma Elish* and *Atrahasis* deliberate over creation and flood much as the
 Hebrew council deliberates over Ahab or Sodom. Egypt orders its gods into the
 Heliopolitan Ennead and the Hermopolitan Ogdoad; Greece into the Olympian twelve,

@@ -25,22 +25,24 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Socio-economic concept; principal New Commandments program-component articulating post-scarcity post-money society through advanced automation"
-principal_source = "*Extra-Terrestrials Took Me to Their Planet* (Vorilhon, 1975), Material 'Welcoming the Extra-Terrestrials', Unterabschnitt 'Society and Government'; zusammengeführt in *Message from the Designers* (2005), Abschnitt 'Paradise on Earth'; weitere Behandlung im Korpus im Timeline-Kapitel zum Zeitalter des Wassermanns und im Material zum Goldenen Zeitalter"
-core_corpus_articulation = "Eine Gesellschaft jenseits von Knappheit, vollständig automatisiert und ohne Geld, nach dem Bild des Heimatplaneten der Elohim; fortgeschrittene Automatisierung und KI-Systeme ersetzen menschliche Handarbeit; die Menschen sind frei für Erfüllung, Schöpfung und geistige Erkundung"
-principal_mechanism = "Advanced automation (biological robots, AI systems, robotic infrastructure) performing all menial labor; abundance-distribution replacing scarcity-allocation; post-money society eliminating monetary exchange"
-post_capitalism_post_communism_framing = "Paradismus als dritter Weg; Kapitalismus abgelehnt (versklavt an das Geld, nützt wenigen); Kommunismus abgelehnt (stellt Gleichheit über Freiheit); Paradismus bewahrt Freiheit und Verschiedenheit und beseitigt zugleich materielle Knappheit"
-transitional_vs_realized = "Der Übergangsparadismus bewahrt unterschiedliche Belohnung für unterschiedliche Beiträge; der voll verwirklichte Paradismus (vollautomatisierte Zukunft) schafft das Geld ganz ab"
-new_commandments_integration = "Zentraler Programmbestandteil des Zeitalters des Wassermanns, verbunden mit Geniokratie, Humanitarismus, Cyberparadismus, Weltregierung, Entmilitarisierung, Wissenschaft als Religion, Telepathischer Schulung und Metaphysischen Klarstellungen"
-organizational_engagement = "Paradism organization (paradism.org) operates as spin-off political-organizational engagement parallel to Movement for Worldwide Geniocracy"
-contemporary_parallels = "Ökonomie jenseits der Knappheit (Frase, Reich); Fully Automated Luxury Communism (Bastani); bedingungsloses Grundeinkommen; Transhumanismus (Bostrom, Kurzweil); Diskurs über die technologische Singularität; utopisch-sozialistische Tradition (Morris, Bellamy); die geldlose Gesellschaft der Föderation in Star Trek"
-status_in_framework = "Principal Aquarian-age program-component; operational form of Golden Age post-scarcity content; substantive third-way alternative to twentieth-century dominant economic systems"
+rows = [
+    ["type", "Socio-economic concept; principal New Commandments program-component articulating post-scarcity post-money society through advanced automation"],
+    ["principal_source", "*Extra-Terrestrials Took Me to Their Planet* (Vorilhon, 1975), Material 'Welcoming the Extra-Terrestrials', Unterabschnitt 'Society and Government'; zusammengeführt in *Message from the Designers* (2005), Abschnitt 'Paradise on Earth'; weitere Behandlung im Korpus im Timeline-Kapitel zum Zeitalter des Wassermanns und im Material zum Goldenen Zeitalter"],
+    ["core_corpus_articulation", "Eine Gesellschaft jenseits von Knappheit, vollständig automatisiert und ohne Geld, nach dem Bild des Heimatplaneten der Elohim; fortgeschrittene Automatisierung und KI-Systeme ersetzen menschliche Handarbeit; die Menschen sind frei für Erfüllung, Schöpfung und geistige Erkundung"],
+    ["principal_mechanism", "Advanced automation (biological robots, AI systems, robotic infrastructure) performing all menial labor; abundance-distribution replacing scarcity-allocation; post-money society eliminating monetary exchange"],
+    ["post_capitalism_post_communism_framing", "Paradismus als dritter Weg; Kapitalismus abgelehnt (versklavt an das Geld, nützt wenigen); Kommunismus abgelehnt (stellt Gleichheit über Freiheit); Paradismus bewahrt Freiheit und Verschiedenheit und beseitigt zugleich materielle Knappheit"],
+    ["transitional_vs_realized", "Der Übergangsparadismus bewahrt unterschiedliche Belohnung für unterschiedliche Beiträge; der voll verwirklichte Paradismus (vollautomatisierte Zukunft) schafft das Geld ganz ab"],
+    ["new_commandments_integration", "Zentraler Programmbestandteil des Zeitalters des Wassermanns, verbunden mit Geniokratie, Humanitarismus, Cyberparadismus, Weltregierung, Entmilitarisierung, Wissenschaft als Religion, Telepathischer Schulung und Metaphysischen Klarstellungen"],
+    ["organizational_engagement", "Paradism organization (paradism.org) operates as spin-off political-organizational engagement parallel to Movement for Worldwide Geniocracy"],
+    ["contemporary_parallels", "Ökonomie jenseits der Knappheit (Frase, Reich); Fully Automated Luxury Communism (Bastani); bedingungsloses Grundeinkommen; Transhumanismus (Bostrom, Kurzweil); Diskurs über die technologische Singularität; utopisch-sozialistische Tradition (Morris, Bellamy); die geldlose Gesellschaft der Föderation in Star Trek"],
+    ["status_in_framework", "Principal Aquarian-age program-component; operational form of Golden Age post-scarcity content; substantive third-way alternative to twentieth-century dominant economic systems"],
+]
 +++
 
-{% claim(type="framework", id="woh-claim-0033") %}**Paradism** is the Raëlian doctrine of a post-scarcity, fully automated, moneyless
+{% <claim type="framework" id="woh-claim-0033"> %}**Paradism** is the Raëlian doctrine of a post-scarcity, fully automated, moneyless
 society — a civilisation in which machines perform all necessary work, material
 scarcity is abolished, and people are freed from wage-labour to think, create, and
-fulfil themselves.{% end %} In the Wheel of Heaven framework it is read as the socio-economic
+fulfil themselves.{% </claim> %} In the Wheel of Heaven framework it is read as the socio-economic
 shape of the [Golden Age](../golden-age/): the form Aquarian-age society takes once
 automation is carried through to its conclusion, modelled on the world of the
 [Elohim](../elohim/), whose home planet the canon describes as already organised

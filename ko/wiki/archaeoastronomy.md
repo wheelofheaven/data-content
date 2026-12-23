@@ -30,14 +30,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "고대 및 전근대 문화의 천문 지식, 관행, 믿음을 연구하는 학제 간 과학 분야. 코퍼스의 연대기 틀과 가장 직접적으로 관련된 경험적 학문"
-disciplinary_emergence = "노먼 로키어 경(*The Dawn of Astronomy*, 1894), 알렉산더 톰(1950–1970년대), 제럴드 호킨스(*Stonehenge Decoded*, 1965). 1960–1970년대를 거치며 독립된 학문으로 정착"
-principal_methodological_framework = "Green vs. brown archaeoastronomy distinction (Ruggles); statistical-quantitative analysis (green) vs. intensive cultural-ethnographic engagement (brown)"
-principal_research_methods = "경위의로 정렬 방위각을 측정하는 현장 조사, 고대 하늘의 천문학적 재구성, 민족지 및 민족사 연구, 정렬 집단의 통계 분석, 고대 천체 조건의 전산 시뮬레이션, 고고학·천문학 통합 분석"
-principal_documented_phenomena = "태양 정렬(동지·하지, 춘분·추분, 계절 중간일); 달 정렬(18.6년 주기의 달 정지점); 항성 정렬(시리우스의 태양 근접 출현, 오리온, 플레이아데스 등); 행성 정렬(주로 금성); 세차 내용(정도에 대해서는 논쟁 중); 역법-수학적 내용; 더 넓은 우주론적·종교적 내용"
-principal_corpus_engagement = "코퍼스 연대기 틀의 경험적 토대로서의 주류 고고천문학. 하중을 지탱하는 방법론적 원칙으로서 *Hamlet's Mill*의 세차 부호화 가설. 창조자와의 접촉을 통해 전수된 히파르코스 이전의 세차 인식이 코퍼스의 고유한 주장입니다"
-distinguished_from = "점성술(천상과 지상의 대응 전통), 천문학사(주로 문헌 기록을 통한 천문 지식 연구), 사이비 고고천문학(주류 고고천문학이 그 방법을 비판하는 대안 전통)"
-status_in_framework = "코퍼스 연대기 틀과 가장 관련 깊은 경험적 학문. *Hamlet's Mill* 가설을 추론된 기반으로 채택하며, 엄밀한 고고천문학과 사변적 대안 전통을 구별하되 양쪽을 공정하게 읽습니다"
+rows = [
+    ["type", "고대 및 전근대 문화의 천문 지식, 관행, 믿음을 연구하는 학제 간 과학 분야. 코퍼스의 연대기 틀과 가장 직접적으로 관련된 경험적 학문"],
+    ["disciplinary_emergence", "노먼 로키어 경(*The Dawn of Astronomy*, 1894), 알렉산더 톰(1950–1970년대), 제럴드 호킨스(*Stonehenge Decoded*, 1965). 1960–1970년대를 거치며 독립된 학문으로 정착"],
+    ["principal_methodological_framework", "Green vs. brown archaeoastronomy distinction (Ruggles); statistical-quantitative analysis (green) vs. intensive cultural-ethnographic engagement (brown)"],
+    ["principal_research_methods", "경위의로 정렬 방위각을 측정하는 현장 조사, 고대 하늘의 천문학적 재구성, 민족지 및 민족사 연구, 정렬 집단의 통계 분석, 고대 천체 조건의 전산 시뮬레이션, 고고학·천문학 통합 분석"],
+    ["principal_documented_phenomena", "태양 정렬(동지·하지, 춘분·추분, 계절 중간일); 달 정렬(18.6년 주기의 달 정지점); 항성 정렬(시리우스의 태양 근접 출현, 오리온, 플레이아데스 등); 행성 정렬(주로 금성); 세차 내용(정도에 대해서는 논쟁 중); 역법-수학적 내용; 더 넓은 우주론적·종교적 내용"],
+    ["principal_corpus_engagement", "코퍼스 연대기 틀의 경험적 토대로서의 주류 고고천문학. 하중을 지탱하는 방법론적 원칙으로서 *Hamlet's Mill*의 세차 부호화 가설. 창조자와의 접촉을 통해 전수된 히파르코스 이전의 세차 인식이 코퍼스의 고유한 주장입니다"],
+    ["distinguished_from", "점성술(천상과 지상의 대응 전통), 천문학사(주로 문헌 기록을 통한 천문 지식 연구), 사이비 고고천문학(주류 고고천문학이 그 방법을 비판하는 대안 전통)"],
+    ["status_in_framework", "코퍼스 연대기 틀과 가장 관련 깊은 경험적 학문. *Hamlet's Mill* 가설을 추론된 기반으로 채택하며, 엄밀한 고고천문학과 사변적 대안 전통을 구별하되 양쪽을 공정하게 읽습니다"],
+]
 +++
 
 **Archaeoastronomy** is the interdisciplinary study of how ancient and
@@ -181,10 +183,10 @@ correctly dated. What the corpus adds is a reading of the *pattern*: the
 recurrence of the same astronomical content across cultures that had no ordinary
 contact, and above all the traces of precessional awareness that the
 [Hamlet's Mill](/wiki/hamlets-mill/) thesis (Giorgio de Santillana and Hertha von
-Dechend, 1969) finds encoded in the world's mythology. {% claim(type="inferred", id="woh-claim-0014") %}The corpus adopts that
+Dechend, 1969) finds encoded in the world's mythology. {% <claim type="inferred" id="woh-claim-0014"> %}The corpus adopts that
 precessional-encoding thesis as interpretive infrastructure — honestly, as an
 inferred reading rather than an established fact, with the mainstream verdict
-that it remains unproven kept in plain view.{% end %}
+that it remains unproven kept in plain view.{% </claim> %}
 
 Where the corpus parts from the mainstream is on a single empirical claim: that
 explicit awareness of precession existed well before Hipparchus. On the

@@ -27,18 +27,20 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Acontecimiento político-religioso posdiluviano; fundación de la alianza entre la facción exiliada de Lucifer entre los creadores y los humanos supervivientes encabezados por Noé"
-hebrew_term = "בְּרִית (brit, «pacto, alianza, acuerdo»)"
-biblical_location = "Genesis 8:20-9:17 (the principal narrative); subsequent references in Isaiah 24:5, Isaiah 54:9, Jeremiah 33:20-26, Hosea 6:7"
-biblical_dating = "Cancer-Gemini boundary aftermath in corpus chronology (immediately following c. 6,690 BCE flood event); mainstream biblical chronology generally treats Genesis 9 as Priestly (P) source composition c. 6th century BCE"
-principal_source = "*El libro que dice la verdad* (Vorilhon, 1974), capítulo «La verdad»; consolidado en *Mensaje de los Diseñadores* (2005); tratamiento principal en el corpus en el capítulo de la Era de Géminis"
-core_corpus_articulation = "Acuerdo privado entre la facción exiliada de Lucifer entre los creadores y los humanos supervivientes encabezados por Noé; fundación de la Alianza, distinta del Consejo del planeta de origen, cuya no participación queda de manifiesto por su posterior sorpresa ante Babel"
-covenant_parties = "Los creadores exiliados (la facción de Lucifer, parte principal); Noé y su familia (los supervivientes del linaje del Edén, parte subordinada)"
-covenant_terms = "Creadores exiliados: no participar en ninguna futura destrucción de la humanidad; reconocer la legitimidad del progreso científico humano. Humanos: gratitud, reconstrucción productiva, reconocimiento ritual mediante ofrendas"
-covenant_sign = "El arco iris (hebreo קֶשֶׁת keshet, con el doble sentido de arco iris y arco como arma); el arco usado contra la tierra, ahora colgado en la nube como señal de un arma depuesta"
-seven_noahide_laws = "Formulación rabínica judía posterior (Talmud, Sanedrín 56a-60a): prohibición de la idolatría, la blasfemia, el asesinato, la inmoralidad sexual, el robo y comer carne de un animal vivo; más la obligación positiva de establecer tribunales de justicia"
-distinguished_from = "El Consejo del planeta de origen (que no es parte de la alianza); las alianzas bíblicas posteriores (abrahámica, mosaica, davídica, nueva: elaboraciones sucesivas); la teología de la alianza del cristianismo dominante (que trata la alianza como un pacto con una única parte divina y no como un acuerdo privado entre creadores y humanos)"
-status_in_framework = "Acontecimiento posdiluviano fundacional; la alianza originaria que inaugura la secuencia que estructura toda la actividad posterior de la alianza"
+rows = [
+    ["type", "Acontecimiento político-religioso posdiluviano; fundación de la alianza entre la facción exiliada de Lucifer entre los creadores y los humanos supervivientes encabezados por Noé"],
+    ["hebrew_term", "בְּרִית (brit, «pacto, alianza, acuerdo»)"],
+    ["biblical_location", "Genesis 8:20-9:17 (the principal narrative); subsequent references in Isaiah 24:5, Isaiah 54:9, Jeremiah 33:20-26, Hosea 6:7"],
+    ["biblical_dating", "Cancer-Gemini boundary aftermath in corpus chronology (immediately following c. 6,690 BCE flood event); mainstream biblical chronology generally treats Genesis 9 as Priestly (P) source composition c. 6th century BCE"],
+    ["principal_source", "*El libro que dice la verdad* (Vorilhon, 1974), capítulo «La verdad»; consolidado en *Mensaje de los Diseñadores* (2005); tratamiento principal en el corpus en el capítulo de la Era de Géminis"],
+    ["core_corpus_articulation", "Acuerdo privado entre la facción exiliada de Lucifer entre los creadores y los humanos supervivientes encabezados por Noé; fundación de la Alianza, distinta del Consejo del planeta de origen, cuya no participación queda de manifiesto por su posterior sorpresa ante Babel"],
+    ["covenant_parties", "Los creadores exiliados (la facción de Lucifer, parte principal); Noé y su familia (los supervivientes del linaje del Edén, parte subordinada)"],
+    ["covenant_terms", "Creadores exiliados: no participar en ninguna futura destrucción de la humanidad; reconocer la legitimidad del progreso científico humano. Humanos: gratitud, reconstrucción productiva, reconocimiento ritual mediante ofrendas"],
+    ["covenant_sign", "El arco iris (hebreo קֶשֶׁת keshet, con el doble sentido de arco iris y arco como arma); el arco usado contra la tierra, ahora colgado en la nube como señal de un arma depuesta"],
+    ["seven_noahide_laws", "Formulación rabínica judía posterior (Talmud, Sanedrín 56a-60a): prohibición de la idolatría, la blasfemia, el asesinato, la inmoralidad sexual, el robo y comer carne de un animal vivo; más la obligación positiva de establecer tribunales de justicia"],
+    ["distinguished_from", "El Consejo del planeta de origen (que no es parte de la alianza); las alianzas bíblicas posteriores (abrahámica, mosaica, davídica, nueva: elaboraciones sucesivas); la teología de la alianza del cristianismo dominante (que trata la alianza como un pacto con una única parte divina y no como un acuerdo privado entre creadores y humanos)"],
+    ["status_in_framework", "Acontecimiento posdiluviano fundacional; la alianza originaria que inaugura la secuencia que estructura toda la actividad posterior de la alianza"],
+]
 +++
 
 **The Noahic Covenant** is the post-flood agreement recorded in Genesis
@@ -111,9 +113,9 @@ Council together. The creators who preserved Noah were the exiled Lucifer
 faction — the dissenting minority who had carried out the [Eden](../eden/)
 disclosure and been exiled for it, the same faction the serpent of Genesis 3
 stands for. They are not to be confused with [Satan](../satan/), who led the
-home-world abolitionists arguing that the human experiment should be ended; {% claim(type="framework", id="woh-claim-0010") %}the
+home-world abolitionists arguing that the human experiment should be ended; {% <claim type="framework" id="woh-claim-0010"> %}the
 flood was the abolitionist program carried out, and the ark was mounted against
-it.{% end %} Noah's family were the operational partners in that rescue, and the
+it.{% </claim> %} Noah's family were the operational partners in that rescue, and the
 covenant records their joint position now that the waters had gone down.
 
 The home-world Council is conspicuously absent from the scene. The text reports
@@ -125,9 +127,9 @@ the Council learns by observation, centuries on. The covenant, in short, is
 local — struck on the ground between the exiled creators and the survivors, not
 ratified from the home world.
 
-**The founding of the Alliance.** {% claim(type="speculative", id="woh-claim-0045") %}This is the moment [the Alliance](../the-alliance/)
+**The founding of the Alliance.** {% <claim type="speculative" id="woh-claim-0045"> %}This is the moment [the Alliance](../the-alliance/)
 comes into being: a cross-civilizational partnership with the exiled creators as
-senior partner and Noah's line as junior partner.{% end %} Its terms are mutual. The
+senior partner and Noah's line as junior partner.{% </claim> %} Its terms are mutual. The
 creators commit to take no part in any future destruction of humanity — a
 commitment that means something precisely because they have just refused to do
 so — and they acknowledge the legitimacy of human scientific progress,

@@ -27,23 +27,25 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "סמלי־מושגי; הכינוי העיקרי בבראשית ב–ג לארכיוני הידע המדעי שנמנעו מבני האדם הסינתטיים הראשונים"
-hebrew_term = "עֵץ הַדַּעַת טוֹב וָרָע (etz ha-daat tov va-ra)"
-biblical_location = "בראשית ב:9, ב:16–17, ג:1–7, ג:11, ג:17, ג:22"
-biblical_dating = "סוף עידן האריה / תחילת עידן הסרטן בכרונולוגיה של הקורפוס (תקופת הפעילות של מעבדת עדן, בערך 9,000–8,850 לפנה״ס); הצבה בגן בסוף האריה, גילוי וגירוש בתחילת הסרטן"
-principal_source = "*הספר המגלה את האמת* (וורילון, 1974), הפרק 'האמת', הקטע 'בראשית'; מקובץ ב־*מסר מהמתכננים* (2005); מפותח עוד בחומר ציר הזמן על עידן האריה ועידן הסרטן"
-core_corpus_articulation = "גוף הידע המדעי שבידי ציוויליזציית היוצרים, האלוהים, שנמנע מבני האדם הסינתטיים הראשונים בפקודת המועצה כדי שלא יהיו שווים ליוצרים; האיסור הוא פוליטי (הגנה על ציוויליזציית היוצרים) ולא מוסרי (הימנעות מחטא)"
-paired_concept = "עץ החיים (עֵץ הַחַיִּים) — טכנולוגיית אריכות הימים הביולוגית של האלוהים; האיסור המקביל, הנדון בערך הנפרד על עץ החיים"
-serpent_identification = "סיעת לוציפר — מיעוט של מדעני אלוהה מצוות ישראל בהנהגת אלוהה בשם לוציפר ('נושא האור'); המילה העברית נחש משמשת באופן קיבוצי לסיעה המבצעת את הגילוי"
-merism_content = "בעברית 'טוב ורע' הוא מריזם מקראי קלאסי המציין את כלל הידע המוסרי; לאחר הגילוי בני האדם הופכים לסוכנים מוסריים המסוגלים לשיפוט עצמאי"
-disclosure_consequences = "גלות סיעת לוציפר לכדור הארץ (ה'נחש שנתקלל ללכת על גחונו'); גירוש אדם וחוה מגן המעבדה; משמר הכרובים ולהט החרב החוסם את הגישה לעץ החיים (קריאת הקורפוס: חיילים עם נשק פירוק אטומי); מסלול ההתפתחות המדעית שבא אחר כך"
-distinguished_from = "הקריאה הנוצרית המקובלת של 'החטא הקדמון' (האיסור כמוסרי, האכילה כנפילה); עץ החיים (טכנולוגיית אריכות ימים ביולוגית מקבילה); הקריאה הגנוסטית של הנחש החיובי (חולקת מאפיינים מבניים אך דוחה את האל־היוצר באופן גורף יותר)"
-status_in_framework = "תוכן יסוד סמלי־מושגי; הניסוח העיקרי של המסגרת לאי־הסימטריה הראשונית בידע בין היוצרים לנבראים, ולמעשה ההתנגדות הראשון לה"
+rows = [
+    ["type", "סמלי־מושגי; הכינוי העיקרי בבראשית ב–ג לארכיוני הידע המדעי שנמנעו מבני האדם הסינתטיים הראשונים"],
+    ["hebrew_term", "עֵץ הַדַּעַת טוֹב וָרָע (etz ha-daat tov va-ra)"],
+    ["biblical_location", "בראשית ב:9, ב:16–17, ג:1–7, ג:11, ג:17, ג:22"],
+    ["biblical_dating", "סוף עידן האריה / תחילת עידן הסרטן בכרונולוגיה של הקורפוס (תקופת הפעילות של מעבדת עדן, בערך 9,000–8,850 לפנה״ס); הצבה בגן בסוף האריה, גילוי וגירוש בתחילת הסרטן"],
+    ["principal_source", "*הספר המגלה את האמת* (וורילון, 1974), הפרק 'האמת', הקטע 'בראשית'; מקובץ ב־*מסר מהמתכננים* (2005); מפותח עוד בחומר ציר הזמן על עידן האריה ועידן הסרטן"],
+    ["core_corpus_articulation", "גוף הידע המדעי שבידי ציוויליזציית היוצרים, האלוהים, שנמנע מבני האדם הסינתטיים הראשונים בפקודת המועצה כדי שלא יהיו שווים ליוצרים; האיסור הוא פוליטי (הגנה על ציוויליזציית היוצרים) ולא מוסרי (הימנעות מחטא)"],
+    ["paired_concept", "עץ החיים (עֵץ הַחַיִּים) — טכנולוגיית אריכות הימים הביולוגית של האלוהים; האיסור המקביל, הנדון בערך הנפרד על עץ החיים"],
+    ["serpent_identification", "סיעת לוציפר — מיעוט של מדעני אלוהה מצוות ישראל בהנהגת אלוהה בשם לוציפר ('נושא האור'); המילה העברית נחש משמשת באופן קיבוצי לסיעה המבצעת את הגילוי"],
+    ["merism_content", "בעברית 'טוב ורע' הוא מריזם מקראי קלאסי המציין את כלל הידע המוסרי; לאחר הגילוי בני האדם הופכים לסוכנים מוסריים המסוגלים לשיפוט עצמאי"],
+    ["disclosure_consequences", "גלות סיעת לוציפר לכדור הארץ (ה'נחש שנתקלל ללכת על גחונו'); גירוש אדם וחוה מגן המעבדה; משמר הכרובים ולהט החרב החוסם את הגישה לעץ החיים (קריאת הקורפוס: חיילים עם נשק פירוק אטומי); מסלול ההתפתחות המדעית שבא אחר כך"],
+    ["distinguished_from", "הקריאה הנוצרית המקובלת של 'החטא הקדמון' (האיסור כמוסרי, האכילה כנפילה); עץ החיים (טכנולוגיית אריכות ימים ביולוגית מקבילה); הקריאה הגנוסטית של הנחש החיובי (חולקת מאפיינים מבניים אך דוחה את האל־היוצר באופן גורף יותר)"],
+    ["status_in_framework", "תוכן יסוד סמלי־מושגי; הניסוח העיקרי של המסגרת לאי־הסימטריה הראשונית בידע בין היוצרים לנבראים, ולמעשה ההתנגדות הראשון לה"],
+]
 +++
 
 The **Tree of the Knowledge of Good and Evil** (Hebrew עֵץ הַדַּעַת טוֹב וָרָע,
 *etz ha-daat tov va-ra*) is one of the two named trees at the centre of the
-garden in {% wiki(slug="genesis") %}Genesis{% end %} 2–3, and the object of the
+garden in {% <wiki slug="genesis"> %}Genesis{% </wiki> %} 2–3, and the object of the
 single prohibition laid on the first humans: they may eat freely of every tree
 but this one. In the Wheel of Heaven framework the tree is read not as a
 botanical species but as the body of scientific knowledge held by the
@@ -67,9 +69,9 @@ later rabbinic and Christian interpreters worried over.
 
 The prohibition follows at Genesis 2:16–17:
 
-{% library(book="genesis-woh", chapter=2, verse=17) %}
+{% <library book="genesis-woh" chapter={2} verse={17}> %}
 but from the tree of knowing good and bad — you shall not eat from it. For on the day you eat from it, you shall surely die."
-{% end %}
+{% </library> %}
 
 The Hebrew doubles its verbs for emphasis: *akhol tokhel*, "you may freely eat,"
 of every other tree, but *mot tamut*, "you shall surely die," from this one. The
@@ -133,10 +135,10 @@ The framework takes the Genesis account as a compressed but accurate
 record of operational events at the [Eden](../eden/) installation, and
 reads its details concretely rather than allegorically.
 
-**The garden as laboratory, the tree as archive.** {% claim(type="framework", id="woh-claim-0018") %}Eden, on the corpus's
+**The garden as laboratory, the tree as archive.** {% <claim type="framework" id="woh-claim-0018"> %}Eden, on the corpus's
 reading, is the enclosed laboratory and habitation site of the Israel team of
 Elohim creators, where the first human lineage was synthesised, instructed, and
-observed.{% end %} The tree of knowledge is the body of scientific knowledge that team
+observed.{% </claim> %} The tree of knowledge is the body of scientific knowledge that team
 possessed — held, Vorilhon's account allows, in "books, data systems, direct
 neural records, some combination." The humans were given free use of the
 garden's general education; they were denied the scientific knowledge that would

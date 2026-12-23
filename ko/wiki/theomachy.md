@@ -30,22 +30,24 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "여러 시대에 걸친 서사적 사건; 엘로힘 본향 세계 평의회와 지구의 추방된 창조자-인간 동맹 사이의 정치·군사적 갈등"
-beginning = "게자리 시대 후기(코퍼스의 압축된 연대표로 기원전 약 9,300-9,200년); 에덴에서 루시퍼가 아담과 하와에게 금지된 지식을 밝힘; 정치적 단죄와 지구로의 추방"
-open_military_phase = "쌍둥이자리 시대 후기(기원전 약 6,690년 이후); 여러 전역에서 뱀 분파에 대한 평의회의 군사 행동(궤도 전투, 지표 교전, 어쩌면 태양계의 다른 곳에서도)"
-resolution = "황소자리 시대 초기; 협상에 의한 타결과 본래 추방자들의 사면; 인간 동반자들과의 동맹 언약은 지속됨"
-participants_council_side = "야훼(평의회 의장), 사탄(본향 세계 폐지론 분파의 지도자), 본향 세계에서 온 여러 평의회 군사력"
-participants_serpentine_side = "루시퍼(추방된 창조자 분파의 지도자), 본래 추방된 엘로하 과학자들, 본향 세계 반대 전통의 이후 여러 추종자, 인간 동맹 동반자들(대홍수 이후 단계에 전면 참여)"
-casualty_scope = "상당함; 원전은 이 갈등을 범위, 기간, 파괴의 강도 면에서 상당한 것으로 기록하며, 대홍수 이전 문명의 파괴와 대홍수 이후 단계의 상당한 군사적 교전이 있었음"
-geographical_scope = "여러 전역: 뱀 분파의 시설이 있던 지구 지표에서의 교전; 평의회 우주선과 뱀 분파 방어 체계 사이의 궤도 전투; 어쩌면 태양계의 다른 장소에서의 교전"
-political_settlement = "본래의 추방자들만 사면됨; 더 넓은 루시퍼 분파 운동에 대한 일반 사면은 아님; 혼혈 네피림 계보와 대홍수 이후 인간 집단은 사면의 당사자가 아님; 인간 동반자들과의 언약 동맹은 파기되지 않음"
-cultural_afterlife = "문화 횡단적 테오마키 패턴으로서 전 세계 사실상 모든 주요 신화 전통에 보존됨; 히브리어 성경에서는 주로 *리브야탄*/*나하쉬*/*탄닌* 어휘를 통해 보존됨"
-distinguished_from = "에덴 추방(더 넓은 갈등을 촉발한 게자리 후기의 특정 사건); 대홍수(더 넓은 갈등 안에서 작동하는 쌍둥이자리 시대의 특정 파괴 사건); 바벨탑 개입(대홍수 이후 인간의 기술 프로젝트에 대한 평의회의 특정 개입); 소돔과 고모라 타격(작전적 성격이 다른, 연대상 더 나중인 황소자리 시대의 사건); 더 넓은 문화 횡단적 테오마키 패턴(코퍼스는 이를 이 단일한 역사적 사건의 문화적 기억으로 읽음)"
-status_in_source_material = "상당히 문서화됨; 주요 원전 구절이 갈등의 구체적인 서사 흐름과 문화 횡단적 테오마키 패턴과의 동일시를 모두 확립함"
-principal_text = "*진실을 말하는 책*(1974), '에덴', '대홍수', '바벨' 및 더 넓은 서사 장들; *timeline.epub* 게자리 시대 장(에덴에서의 밝힘); *timeline.epub* 쌍둥이자리 시대 장(X–XII절, 공개 군사 단계, 문화 횡단적 테오마키 수렴, 정치적 타결을 상당히 다룸); *timeline.epub* 황소자리 시대 장(사면)"
+rows = [
+    ["type", "여러 시대에 걸친 서사적 사건; 엘로힘 본향 세계 평의회와 지구의 추방된 창조자-인간 동맹 사이의 정치·군사적 갈등"],
+    ["beginning", "게자리 시대 후기(코퍼스의 압축된 연대표로 기원전 약 9,300-9,200년); 에덴에서 루시퍼가 아담과 하와에게 금지된 지식을 밝힘; 정치적 단죄와 지구로의 추방"],
+    ["open_military_phase", "쌍둥이자리 시대 후기(기원전 약 6,690년 이후); 여러 전역에서 뱀 분파에 대한 평의회의 군사 행동(궤도 전투, 지표 교전, 어쩌면 태양계의 다른 곳에서도)"],
+    ["resolution", "황소자리 시대 초기; 협상에 의한 타결과 본래 추방자들의 사면; 인간 동반자들과의 동맹 언약은 지속됨"],
+    ["participants_council_side", "야훼(평의회 의장), 사탄(본향 세계 폐지론 분파의 지도자), 본향 세계에서 온 여러 평의회 군사력"],
+    ["participants_serpentine_side", "루시퍼(추방된 창조자 분파의 지도자), 본래 추방된 엘로하 과학자들, 본향 세계 반대 전통의 이후 여러 추종자, 인간 동맹 동반자들(대홍수 이후 단계에 전면 참여)"],
+    ["casualty_scope", "상당함; 원전은 이 갈등을 범위, 기간, 파괴의 강도 면에서 상당한 것으로 기록하며, 대홍수 이전 문명의 파괴와 대홍수 이후 단계의 상당한 군사적 교전이 있었음"],
+    ["geographical_scope", "여러 전역: 뱀 분파의 시설이 있던 지구 지표에서의 교전; 평의회 우주선과 뱀 분파 방어 체계 사이의 궤도 전투; 어쩌면 태양계의 다른 장소에서의 교전"],
+    ["political_settlement", "본래의 추방자들만 사면됨; 더 넓은 루시퍼 분파 운동에 대한 일반 사면은 아님; 혼혈 네피림 계보와 대홍수 이후 인간 집단은 사면의 당사자가 아님; 인간 동반자들과의 언약 동맹은 파기되지 않음"],
+    ["cultural_afterlife", "문화 횡단적 테오마키 패턴으로서 전 세계 사실상 모든 주요 신화 전통에 보존됨; 히브리어 성경에서는 주로 *리브야탄*/*나하쉬*/*탄닌* 어휘를 통해 보존됨"],
+    ["distinguished_from", "에덴 추방(더 넓은 갈등을 촉발한 게자리 후기의 특정 사건); 대홍수(더 넓은 갈등 안에서 작동하는 쌍둥이자리 시대의 특정 파괴 사건); 바벨탑 개입(대홍수 이후 인간의 기술 프로젝트에 대한 평의회의 특정 개입); 소돔과 고모라 타격(작전적 성격이 다른, 연대상 더 나중인 황소자리 시대의 사건); 더 넓은 문화 횡단적 테오마키 패턴(코퍼스는 이를 이 단일한 역사적 사건의 문화적 기억으로 읽음)"],
+    ["status_in_source_material", "상당히 문서화됨; 주요 원전 구절이 갈등의 구체적인 서사 흐름과 문화 횡단적 테오마키 패턴과의 동일시를 모두 확립함"],
+    ["principal_text", "*진실을 말하는 책*(1974), '에덴', '대홍수', '바벨' 및 더 넓은 서사 장들; *timeline.epub* 게자리 시대 장(에덴에서의 밝힘); *timeline.epub* 쌍둥이자리 시대 장(X–XII절, 공개 군사 단계, 문화 횡단적 테오마키 수렴, 정치적 타결을 상당히 다룸); *timeline.epub* 황소자리 시대 장(사면)"],
+]
 +++
 
-{% claim(type="framework", id="woh-claim-0008") %}The **Theomachy** is the multi-age narrative event of the political-military conflict between the Elohim home-world Council and the exiled-creator-and-human alliance on Earth.{% end %} The conflict begins with **Lucifer's disclosure of forbidden knowledge to Adam and Eve** in Eden during the late Age of Cancer (c. 9,300-9,200 BCE on the corpus's compressed timeline), develops through the antediluvian period and the events leading to the Great Flood, reaches **open military expression** in the late Age of Gemini (c. 6,690 BCE forward) with substantial military engagement across multiple theaters, and resolves through the **negotiated settlement and pardon of the original exiles** in the early Age of Taurus. The conflict's principal participants are: on the Council side, Yahweh (Council president, moderate), Satan (home-world abolitionist faction leader), and various Council military forces from the home world; on the Serpentine side, Lucifer (the exiled-creator faction leader), the original exiled Eloha scientists, various subsequent adherents from the home-world dissenting tradition, and the human alliance partners with full participation in the post-flood phases.
+{% <claim type="framework" id="woh-claim-0008"> %}The **Theomachy** is the multi-age narrative event of the political-military conflict between the Elohim home-world Council and the exiled-creator-and-human alliance on Earth.{% </claim> %} The conflict begins with **Lucifer's disclosure of forbidden knowledge to Adam and Eve** in Eden during the late Age of Cancer (c. 9,300-9,200 BCE on the corpus's compressed timeline), develops through the antediluvian period and the events leading to the Great Flood, reaches **open military expression** in the late Age of Gemini (c. 6,690 BCE forward) with substantial military engagement across multiple theaters, and resolves through the **negotiated settlement and pardon of the original exiles** in the early Age of Taurus. The conflict's principal participants are: on the Council side, Yahweh (Council president, moderate), Satan (home-world abolitionist faction leader), and various Council military forces from the home world; on the Serpentine side, Lucifer (the exiled-creator faction leader), the original exiled Eloha scientists, various subsequent adherents from the home-world dissenting tradition, and the human alliance partners with full participation in the post-flood phases.
 
 The Wheel of Heaven framework's distinctive analytical contribution is registering this single historical event as the **underlying referent for the cross-cultural mythological pattern** that mainstream scholarship calls **Theomachy** — the battle of the gods. The pattern is preserved in virtually every major mythological tradition worldwide: the Greek Titanomachy and Gigantomachy, the Norse Aesir-Vanir war, the Hindu deva-asura conflicts, the Egyptian Horus-Set conflict, the Mesopotamian Marduk-Tiamat narrative, the Mesoamerican Quetzalcoatl-Tezcatlipoca opposition, the Slavic Perun-Veles conflict, and various other cultural-traditional articulations across virtually every continent and major cultural region. The framework's specific reading: the cross-cultural distribution of the Theomachy motif is not the result of cultural diffusion across continents that were, for most of human history, isolated from one another by the post-flood ocean barriers. It is the result of common memory — preserved by each lineage, in its own terms, from a period before those lineages were geographically separated, when the conflict was a contemporary reality that all of humanity could observe.
 
@@ -144,9 +146,9 @@ Mainstream comparative mythology has produced substantial work on Indo-European 
 
 Various alternative-history scholarly traditions have engaged substantially with Theomachy material as evidence of forgotten historical content.
 
-**Zecharia Sitchin's broader engagement**. {% wiki(slug="zecharia-sitchin") %}**Zecharia Sitchin**{% end %} (1920-2010) produced substantial alternative-history work engaging Mesopotamian and Hebrew material as evidence of extra-terrestrial-civilization presence in human prehistory. Sitchin's specific framework (the "Anunnaki" reading of Mesopotamian texts) is broadly compatible with the corpus's framework at the structural level, while differing in specific details.
+**Zecharia Sitchin's broader engagement**. {% <wiki slug="zecharia-sitchin"> %}**Zecharia Sitchin**{% </wiki> %} (1920-2010) produced substantial alternative-history work engaging Mesopotamian and Hebrew material as evidence of extra-terrestrial-civilization presence in human prehistory. Sitchin's specific framework (the "Anunnaki" reading of Mesopotamian texts) is broadly compatible with the corpus's framework at the structural level, while differing in specific details.
 
-**Erich von Däniken's broader work**. {% wiki(slug="erich-von-daniken") %}**Erich von Däniken**{% end %}'s broader alternative-history scholarship (*Chariots of the Gods?*, 1968, and various subsequent works) engaged substantial cross-cultural mythological material as evidence of extra-terrestrial-civilization presence, with substantial popular-cultural reach despite limited mainstream scholarly acceptance.
+**Erich von Däniken's broader work**. {% <wiki slug="erich-von-daniken"> %}**Erich von Däniken**{% </wiki> %}'s broader alternative-history scholarship (*Chariots of the Gods?*, 1968, and various subsequent works) engaged substantial cross-cultural mythological material as evidence of extra-terrestrial-civilization presence, with substantial popular-cultural reach despite limited mainstream scholarly acceptance.
 
 **The broader alternative-history landscape**. Various other alternative-history scholars (Graham Hancock, Robert Bauval, various others) have engaged substantial cross-cultural mythological material as evidence of forgotten historical content, with various specific framings and varying degrees of mainstream scholarly engagement.
 
@@ -474,9 +476,9 @@ The Wheel of Heaven corpus's Theomachy treatment is positioned within this schol
 
 The cross-cultural distribution of Theomachy traditions across virtually every major mythological tradition is one of the framework's principal comparative-observational findings. The pattern is global, with substantial structural correspondences appearing consistently across geographically and chronologically separated traditions.
 
-{% info(title="Explore the data") %}
+{% <info title="Explore the data"> %}
 The combat-myth parallels surveyed below are cross-referenced in the [Theomachy Cross-References](/datasets/theomachy-crossrefs/) dataset — eight traditions compared by champion, adversary, chaos-form, weapon, and outcome, as downloadable CC0 CSV and JSON.
-{% end %}
+{% </info> %}
 
 ### Greek Titanomachy and Gigantomachy
 

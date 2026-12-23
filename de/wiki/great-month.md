@@ -23,14 +23,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Chronologische Maßeinheit; ein Zwölftel des präzessionalen Großen Jahres"
-duration_modern = "Etwa 2147,6 Jahre (25.771,5 Jahre ÷ 12, auf Grundlage der modernen astronomischen Präzessionsrate von ~50,29 Bogensekunden/Jahr)"
-duration_traditional = "Genau 2160 Jahre (25.920 Jahre ÷ 12, auf Grundlage des Großen Jahres der astrologischen Tradition)"
-component_units = "1 Großer Monat = 30° ekliptikaler Präzession; 12 Große Monate = 1 Großes Jahr (vollständiger Präzessionszyklus); 30 Große Tage = 1 Großer Monat (wobei 1 Großer Tag = 72 Jahre ≈ ein Menschenleben)"
-zodiacal_correspondence = "Jeder Große Monat entspricht dem Zeitraum, in dem der Frühlingspunkt in einem der zwölf Tierkreiszeichen liegt; das gegenwärtige Zeitalter befindet sich im Übergang zwischen Fischen und Wassermann"
-mathematical_properties = "Die traditionelle Zahl 25.920 zerfällt in 2⁶ × 3⁴ × 5 = 64 × 405 = 60 × 432 = 360 × 72; die Zahl des Großen Monats, 2160, zerfällt in 2⁴ × 3³ × 5; beide Zahlen besitzen ausgeprägte Teilbarkeitseigenschaften, die ihre Bedeutung in kulturübergreifenden kosmologischen Traditionen erklären"
-cross_cultural_preservation = "Die Zahlenstruktur 25.920 / 2160 / 432 erscheint in der hinduistischen *Yuga*-Arithmetik (Kali Yuga = 432.000 Jahre = 1/3 des präzessionalen Großen Jahres, in Bogensekunden gemessen), in der babylonischen sexagesimalen Zahlenlehre, im Magnus Annus der platonischen Tradition und in anderen kulturübergreifenden kosmologischen Systemen"
-framework_significance = "Zentrale chronologische Einheit des Korpus; die präzessionalen Großen Monate bilden den strukturierten zeitlichen Rahmen, in dem das Projekt der Elohim und die umfassendere prophetische Überlieferung datiert werden"
+rows = [
+    ["type", "Chronologische Maßeinheit; ein Zwölftel des präzessionalen Großen Jahres"],
+    ["duration_modern", "Etwa 2147,6 Jahre (25.771,5 Jahre ÷ 12, auf Grundlage der modernen astronomischen Präzessionsrate von ~50,29 Bogensekunden/Jahr)"],
+    ["duration_traditional", "Genau 2160 Jahre (25.920 Jahre ÷ 12, auf Grundlage des Großen Jahres der astrologischen Tradition)"],
+    ["component_units", "1 Großer Monat = 30° ekliptikaler Präzession; 12 Große Monate = 1 Großes Jahr (vollständiger Präzessionszyklus); 30 Große Tage = 1 Großer Monat (wobei 1 Großer Tag = 72 Jahre ≈ ein Menschenleben)"],
+    ["zodiacal_correspondence", "Jeder Große Monat entspricht dem Zeitraum, in dem der Frühlingspunkt in einem der zwölf Tierkreiszeichen liegt; das gegenwärtige Zeitalter befindet sich im Übergang zwischen Fischen und Wassermann"],
+    ["mathematical_properties", "Die traditionelle Zahl 25.920 zerfällt in 2⁶ × 3⁴ × 5 = 64 × 405 = 60 × 432 = 360 × 72; die Zahl des Großen Monats, 2160, zerfällt in 2⁴ × 3³ × 5; beide Zahlen besitzen ausgeprägte Teilbarkeitseigenschaften, die ihre Bedeutung in kulturübergreifenden kosmologischen Traditionen erklären"],
+    ["cross_cultural_preservation", "Die Zahlenstruktur 25.920 / 2160 / 432 erscheint in der hinduistischen *Yuga*-Arithmetik (Kali Yuga = 432.000 Jahre = 1/3 des präzessionalen Großen Jahres, in Bogensekunden gemessen), in der babylonischen sexagesimalen Zahlenlehre, im Magnus Annus der platonischen Tradition und in anderen kulturübergreifenden kosmologischen Systemen"],
+    ["framework_significance", "Zentrale chronologische Einheit des Korpus; die präzessionalen Großen Monate bilden den strukturierten zeitlichen Rahmen, in dem das Projekt der Elohim und die umfassendere prophetische Überlieferung datiert werden"],
+]
 +++
 
 The **Great Month** is the unit of chronological measurement corresponding to **one-twelfth of the precessional Great Year** — the period required for the vernal equinox point to traverse 30° (one zodiacal sign) along the ecliptic at the precessional rate. The unit is also known as the **Astrological Age**, the **Precessional Month**, or the **World Age**, and constitutes the principal chronological building block on which the Wheel of Heaven corpus's broader temporal framework depends.
@@ -91,7 +93,7 @@ $$
 2,160 = 2^4 \times 3^3 \times 5 = 30 \times 72 = 12 \times 180 = 6 \times 360 = 60 \times 36
 $$
 
-{% claim(type="framework", id="woh-claim-0003") %}The corpus's broader work uses the traditional 25,920 / 2,160 figures as the primary reckoning while acknowledging the modern astronomical 25,771.5 / 2,147.6 figures as the contemporary empirical measurement.{% end %} The choice between the two does not substantially affect the corpus's chronological framework — the difference of approximately 12 years per Great Month is well within the inherent uncertainty of the Age-boundary definitions.
+{% <claim type="framework" id="woh-claim-0003"> %}The corpus's broader work uses the traditional 25,920 / 2,160 figures as the primary reckoning while acknowledging the modern astronomical 25,771.5 / 2,147.6 figures as the contemporary empirical measurement.{% </claim> %} The choice between the two does not substantially affect the corpus's chronological framework — the difference of approximately 12 years per Great Month is well within the inherent uncertainty of the Age-boundary definitions.
 
 ### The Great Day
 

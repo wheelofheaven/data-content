@@ -27,15 +27,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "刻意修改生物體遺傳物質，以引入、改變或轉移遺傳內容的科學學科"
-foundational_period = "1970 年代初——保羅·伯格的第一個重組 DNA 分子（1972）；史丹利·柯恩與赫伯特·博耶首次以重組 DNA 成功轉形細菌（1973）；阿西洛馬會議（1975 年 2 月）"
-foundational_figures = "保羅·伯格（史丹佛，重組 DNA，1980 年諾貝爾獎）；史丹利·柯恩（史丹佛）與赫伯特·博耶（UCSF）（柯恩—博耶技術，1973）；沃納·亞伯、丹尼爾·那森斯、漢彌爾頓·史密斯（限制酶，1978 年諾貝爾獎）；弗雷德里克·桑格（DNA 定序，1980 年第二座諾貝爾獎）；凱利·穆利斯（PCR，1993 年諾貝爾獎）；珍妮佛·道納與艾曼紐·夏彭蒂耶（CRISPR-Cas9，2020 年諾貝爾獎）"
-foundational_techniques = "限制酶；DNA 連接酶；以質體為載體；細菌轉形；聚合酶連鎖反應（PCR）；DNA 定序（桑格法，其後的次世代定序）；凝膠電泳"
-contemporary_techniques = "CRISPR-Cas9（基因組編輯，2012 年起）；CRISPR-Cas12、CRISPR-Cas13（變體系統）；鹼基編輯；先導編輯；TALENs（類轉錄活化因子效應物核酸酶）；鋅指核酸酶；基因驅動；mRNA 技術（在 COVID-19 疫苗應對期間迅速發展）"
-regulatory_framework = "NIH《重組 DNA 分子研究準則》（1976 年，定期更新）；美國農業部、食品藥物管理局、環境保護署的監管權限（美國）；限制更嚴格的歐盟框架；《卡塔赫納生物安全議定書》（2003）；大多數司法管轄區的各國差異；可遺傳人類基因組編輯的爭議地位"
-major_applications = "醫療（1978 年起的重組胰島素、重組治療性蛋白、基因治療、CAR-T 細胞療法、mRNA 疫苗）；農業（Bt 作物、抗嘉磷塞作物、黃金米、更廣的基改產業）；工業（生物塑膠、生質燃料、重組酵素）；研究（模式生物、基因剔除／嵌入研究、細胞重編程）"
-related_disciplines = "合成生物學；合成基因組學；向異演化（pantropy）；生命工程（更廣的總括概念）；細胞生物學；分子生物學；生物化學；生物資訊學；結構生物學"
-framework_significance = "本框架將其解讀為人類重新取得耶洛因用以合成地球生命的工程能力；此能力的加速被解讀為啟示時代轉變的標誌"
+rows = [
+    ["type", "刻意修改生物體遺傳物質，以引入、改變或轉移遺傳內容的科學學科"],
+    ["foundational_period", "1970 年代初——保羅·伯格的第一個重組 DNA 分子（1972）；史丹利·柯恩與赫伯特·博耶首次以重組 DNA 成功轉形細菌（1973）；阿西洛馬會議（1975 年 2 月）"],
+    ["foundational_figures", "保羅·伯格（史丹佛，重組 DNA，1980 年諾貝爾獎）；史丹利·柯恩（史丹佛）與赫伯特·博耶（UCSF）（柯恩—博耶技術，1973）；沃納·亞伯、丹尼爾·那森斯、漢彌爾頓·史密斯（限制酶，1978 年諾貝爾獎）；弗雷德里克·桑格（DNA 定序，1980 年第二座諾貝爾獎）；凱利·穆利斯（PCR，1993 年諾貝爾獎）；珍妮佛·道納與艾曼紐·夏彭蒂耶（CRISPR-Cas9，2020 年諾貝爾獎）"],
+    ["foundational_techniques", "限制酶；DNA 連接酶；以質體為載體；細菌轉形；聚合酶連鎖反應（PCR）；DNA 定序（桑格法，其後的次世代定序）；凝膠電泳"],
+    ["contemporary_techniques", "CRISPR-Cas9（基因組編輯，2012 年起）；CRISPR-Cas12、CRISPR-Cas13（變體系統）；鹼基編輯；先導編輯；TALENs（類轉錄活化因子效應物核酸酶）；鋅指核酸酶；基因驅動；mRNA 技術（在 COVID-19 疫苗應對期間迅速發展）"],
+    ["regulatory_framework", "NIH《重組 DNA 分子研究準則》（1976 年，定期更新）；美國農業部、食品藥物管理局、環境保護署的監管權限（美國）；限制更嚴格的歐盟框架；《卡塔赫納生物安全議定書》（2003）；大多數司法管轄區的各國差異；可遺傳人類基因組編輯的爭議地位"],
+    ["major_applications", "醫療（1978 年起的重組胰島素、重組治療性蛋白、基因治療、CAR-T 細胞療法、mRNA 疫苗）；農業（Bt 作物、抗嘉磷塞作物、黃金米、更廣的基改產業）；工業（生物塑膠、生質燃料、重組酵素）；研究（模式生物、基因剔除／嵌入研究、細胞重編程）"],
+    ["related_disciplines", "合成生物學；合成基因組學；向異演化（pantropy）；生命工程（更廣的總括概念）；細胞生物學；分子生物學；生物化學；生物資訊學；結構生物學"],
+    ["framework_significance", "本框架將其解讀為人類重新取得耶洛因用以合成地球生命的工程能力；此能力的加速被解讀為啟示時代轉變的標誌"],
+]
 +++
 
 **Genetic engineering** is the deliberate modification of an organism's genetic
@@ -163,9 +165,9 @@ science has independently raised the general possibility of engineered life, eve
 as it rejects the framework's particular account. The broader design question is
 developed in the [Intelligent design](../intelligent-design/) entry.
 
-**Contemporary engineering as recovery.** {% claim(type="inferred", id="woh-claim-0065") %}The framework reads today's genetic
+**Contemporary engineering as recovery.** {% <claim type="inferred" id="woh-claim-0065"> %}The framework reads today's genetic
 engineering as humanity recovering, on its own, the kind of capability the Elohim
-used at the creation.{% end %} The double helix in 1953, recombinant DNA in the early
+used at the creation.{% </claim> %} The double helix in 1953, recombinant DNA in the early
 1970s, and CRISPR in 2012 are read as milestones along that recovery. On the
 corpus's chronology the acceleration belongs to the present transitional period —
 the [Apocalypse](../apocalypse/), coextensive with the

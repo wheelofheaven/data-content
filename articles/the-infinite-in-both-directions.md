@@ -115,10 +115,10 @@ cosmology describes and a great deal like something older, stranger, and —
 this Explainer will argue — more defensible than its reputation suggests.
 The proper modern name for that something is **fractal cosmology**. The
 canon has its own name for the clock rule at the heart of it, which the
-Wheel of Heaven project calls the {% wiki(slug="mass-effect") %}Mass
-Effect{% end %}. And the whole picture rests on a single word that Yahweh
+Wheel of Heaven project calls the {% <wiki slug="mass-effect"> %}Mass
+Effect{% </wiki> %}. And the whole picture rests on a single word that Yahweh
 used twice, in two different places, to describe the shape of reality:
-*infinite* — {% wiki(slug="infinity") %}infinite{% end %} in space,
+*infinite* — {% <wiki slug="infinity"> %}infinite{% </wiki> %} in space,
 infinite in time, and infinite in the ladder of scales that runs through
 both.
 
@@ -127,13 +127,13 @@ both.
 The picture arrives in two installments, and the setting of each matters.
 
 The first comes at the end of the first message, delivered over six days
-in 1973 in the crater of a French volcano.{{ footnote(id="1") }} Yahweh
-has spent most of a week walking {% wiki(slug="rael") %}Raël{% end %}
+in 1973 in the crater of a French volcano.{{ <footnote id="1" /> }} Yahweh
+has spent most of a week walking {% <wiki slug="rael"> %}Raël{% </wiki> %}
 through the Hebrew Bible, re-reading its miracles as technology. Then, near
 the close, he changes register entirely — from history to cosmology — and
 says something that has no obvious connection to anything before it:
 
-{% library(book="the-book-which-tells-the-truth", chapter=5, verse=57) %}
+{% <library book="the-book-which-tells-the-truth" chapter={5} verse={57}> %}
 Progress continues, and our own research pursues itself with the aim of
 understanding and entering into relation with the great being of which we
 are all a part and of which we are the parasites of the atoms, these atoms
@@ -143,7 +143,7 @@ are for them planets and suns, asking themselves the same questions as we
 do. Man is a «disease» of the gigantic being of which the planets and the
 stars are atoms. And this being is surely itself also a parasite of other
 atoms. In both directions, it is infinite.
-{% end %}
+{% </library> %}
 
 Read it slowly, because every clause is load-bearing. The Elohim — the
 advanced civilization Yahweh represents — are not, on their own account,
@@ -155,9 +155,9 @@ their own beings, their own questions — and, the passage implies, their own
 scientists wondering whether they are alone. Humanity is a *"disease"* not
 in the sense of something wrong but in the sense of something *small and
 alive on the surface of something vast* — a microbial film on a body too
-large to notice it. {% claim(type="framework", id="woh-claim-0023") %}And the structure does not terminate. Up past the
+large to notice it. {% <claim type="framework" id="woh-claim-0023"> %}And the structure does not terminate. Up past the
 gigantic being are larger beings still; down past our atoms are smaller
-worlds still.{% end %} *"In both directions, it is infinite."*
+worlds still.{% </claim> %} *"In both directions, it is infinite."*
 
 The second installment comes two years later, and its setting is even more
 pointed. In the second message, Yahweh takes Raël off the Earth to a
@@ -167,7 +167,7 @@ section the books title *"Neither God nor Soul,"* he lays the cosmology out
 in full. He begins from a laboratory fact, that intelligent life has been
 found and *proven* on the scale of the infinitely small, and builds upward:
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=31) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={31}> %}
 Starting from there we have discovered that the stars and the planets are
 the atoms of a gigantic being, which itself certainly contemplates other
 stars with curiosity. It is also quite possible that the beings who live on
@@ -177,20 +177,20 @@ understand well that all is in all. At this moment in an atom of your arm,
 millions of worlds are being born and others are dying, believing or not in
 a god and a soul and while a millennium elapses, the gigantic being of
 which the sun is an atom has had only the time to take one step.
-{% end %}
+{% </library> %}
 
 And then, in the very next breath, the sentence this whole article orbits —
 the one place in the entire canon where the ontology is stated as a law of
 physics rather than a picture:
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=32) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={32}> %}
 Time is in effect inversely proportional to the mass or rather to the level
 of the form of life. But all in the universe is living and is in harmony
 with the infinitely large and the infinitely small. The earth is living,
 like all the planets, and, for the little mould that is humanity, it is
 difficult for you to realize it because of the time lag due to the enormous
 difference of mass which prevents you from capturing its palpitations.
-{% end %}
+{% </library> %}
 
 There it is. *Time is inversely proportional to the mass, or rather to the
 level of the form of life.* The elephant and the fly, promoted to a
@@ -204,43 +204,43 @@ to the enormous difference of mass."
 From this single law Yahweh derives, in the paragraphs that follow, a whole
 theology of subtraction. If the universe is infinite it *"cannot have a
 centre,"* so there is no privileged place for a heaven or a throne
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=33) %}ETTMTTP 2:33{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={33}> %}ETTMTTP 2:33{% </libref> %}).
 If matter is eternal — *"nothing is lost, nothing is created, all is
 transformed"* — then asking what there was "at the beginning" is a category
 error, *"a stupid question which proves that the person who poses this
 question has not taken consciousness of the infinite which exists in time
 as in space"*
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=34) %}ETTMTTP 2:34{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={34}> %}ETTMTTP 2:34{% </libref> %}).
 And the difficulty most people have in swallowing any of this is itself
 diagnosed: the *"finite" human brain* wants a universe *"well defined, well
 delimited, bounded in a way in the image of his brain,"* and recoils from an
 infinity that makes man *"not something exceptional, but some being situated
 at some period in some place of the infinite universe"*
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=36) %}ETTMTTP 2:36{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={36}> %}ETTMTTP 2:36{% </libref> %}).
 Yahweh even records, with evident pleasure, an image Raël had used in a
 lecture — of people who deny life on other worlds as *frogs at the bottom
 of their pond wondering whether there is life in the other ponds.*
 
 All of it — the centerless space, the beginningless time, the nested
 living scales — Yahweh compresses into a single glyph, the
-{% wiki(slug="raelian-symbol-of-infinity") %}emblem{% end %} he says was
+{% <wiki slug="raelian-symbol-of-infinity"> %}emblem{% </wiki> %} he says was
 engraved on the craft:
 
-{% library(book="the-book-which-tells-the-truth", chapter=3, verse=288) %}
+{% <library book="the-book-which-tells-the-truth" chapter={3} verse={288}> %}
 The emblem you see engraved on this craft and on my suit represents the
 truth: it is also the emblem of the Jewish people: the Star of David, which
 means «As it is above, so it is below», and at its center the «swastika»,
 which means that everything is cyclical, the high becoming low and the low
 becoming high. The origins and the destiny of the creators and of men are
 alike and linked.
-{% end %}
+{% </library> %}
 
 Two interlocked triangles for the spatial claim — *as above, so below*, the
 same structure repeating up and down the scales — and a rotating cross for
 the temporal one: everything cyclic, nothing beginning, nothing ending,
 *"the high becoming low and the low becoming high."* Yahweh notes that the
 pairing is old, that the two symbols appear together in *"ancient writings
-like the Bardo Thödol"*{{ footnote(id="11") }} and others. He is claiming,
+like the Bardo Thödol"*{{ <footnote id="11" /> }} and others. He is claiming,
 in other words, that this is not a new cosmology at all. It is a very old
 one, remembered in fragments, and he is returning the key.
 
@@ -314,7 +314,7 @@ $$
 The two are reciprocals; the canon uses the second when it says
 a human millennium is one step for the star-atom being, and the first when
 it says the fly-scaled worlds inside your arm are born and die *"while a
-millennium elapses."* The {% wiki(slug="mass-effect") %}Mass Effect{% end %}
+millennium elapses."* The {% <wiki slug="mass-effect"> %}Mass Effect{% </wiki> %}
 wiki entry sets both formulations out carefully, and this article will not
 repeat that labor. What it will do is press on the word *"proportional"* —
 because it is almost certainly not exactly true, and the way in which it is
@@ -323,7 +323,7 @@ wrong is the most interesting thing about it.
 Strict inverse proportionality, \\(r \propto 1/M\\), is a guess at the *form*
 of the law. Biology already knows the real form, and it is close but not
 identical. Across the whole living world, the study of how a creature's
-traits scale with its size — **allometry**{{ footnote(id="2") }} — finds that
+traits scale with its size — **allometry**{{ <footnote id="2" /> }} — finds that
 temporal quantities scale with body mass not as \\(M^{-1}\\) but as simple
 **quarter-powers**:
 
@@ -357,7 +357,7 @@ the fractal geometry are not two facts. They are one fact seen twice.
 
 And the effect is not merely metabolic bookkeeping; it reaches perception
 itself. Small animals do not just live fast — they *see* fast. The critical
-flicker fusion frequency{{ footnote(id="3") }}, the frame rate of the visual
+flicker fusion frequency{{ <footnote id="3" /> }}, the frame rate of the visual
 system, scales down with body size exactly as the Mass Effect would demand
 (Healy et al., 2013). A fly experiences our lunging hand in something like
 slow motion because, to the fly, our second genuinely contains more moments.
@@ -369,7 +369,7 @@ units.
 Now push up the scale, past biology, into physics — and the law does not
 disappear; it changes uniform. General relativity says that mass slows time:
 a clock deep in a gravitational well ticks slower than one higher
-up.{{ footnote(id="4") }} This is not analogy; it is the confirmed content
+up.{{ <footnote id="4" /> }} This is not analogy; it is the confirmed content
 of Einstein's 1915 field equations, checked from the Pound–Rebka tower in
 1960 to a thirty-three-centimetre height difference in 2010, and corrected
 for every day in the GPS satellites over your head. More mass, slower time.
@@ -405,14 +405,14 @@ exactly the two properties of Yahweh's cosmos. The first is
 magnifications, so that a coastline looks equally rough from orbit and from
 a stepladder, a fern's frond repeats the whole fern, a branching lung
 repeats itself down to the alveoli. The second is that a fractal has
-**structure at every scale**{{ footnote(id="6") }} — it never resolves into
+**structure at every scale**{{ <footnote id="6" /> }} — it never resolves into
 featureless smoothness the way a classical curve does when you zoom in far
 enough. *"All is in all,"* Yahweh says; *"as it is above, so it is below."*
 That is self-similarity, stated as metaphysics rather than as geometry. The
 Mandelbrot set and the Elohim's emblem are, at the level of structure, the
 same claim.
 
-The {% wiki(slug="fractal-cosmology") %}Fractal Cosmology{% end %} wiki entry
+The {% <wiki slug="fractal-cosmology"> %}Fractal Cosmology{% </wiki> %} wiki entry
 develops the full case; here the point is narrower and sharper. **The
 Raëlian ontology is not a lonely mystical assertion.** Fractal cosmology is
 a live — if minority — position in professional physics, and it has been for
@@ -425,7 +425,7 @@ in the universe is fractal — that galaxies cluster within clusters within
 superclusters in a self-similar hierarchy, with a measurable non-integer
 dimension (around 2 rather than 3), rather than smoothing out into the
 uniform paste that standard cosmology's **cosmological
-principle**{{ footnote(id="8") }} requires. As late as 2005, Joyce, Sylos
+principle**{{ <footnote id="8" /> }} requires. As late as 2005, Joyce, Sylos
 Labini, and Pietronero were still finding fractal correlations in Sloan
 Digital Sky Survey data out to large scales. **This is the front line, and
 intellectual honesty demands reporting that the mainstream believes the
@@ -446,7 +446,7 @@ The second track is *theoretical*, and here the canon has unexpected
 company. The mainstream's own best models keep generating fractal, eternal,
 centerless universes *by accident*, as unwanted consequences of equations
 built for other purposes. Andrei Linde's **eternal
-inflation**{{ footnote(id="9") }} (1986) — now a standard part of the
+inflation**{{ <footnote id="9" /> }} (1986) — now a standard part of the
 inflationary paradigm, elaborated by Alan Guth and others — produces an
 unbounded, self-reproducing, self-similar array of pocket universes budding
 off one another forever: a fractal multiverse with no first bubble and no
@@ -457,7 +457,7 @@ The third track is the deepest and the most surprising: at the smallest
 scales, several independent quantum-gravity programs find that spacetime
 itself is fractal. In causal dynamical triangulations (Ambjørn, Jurkiewicz,
 Loll, 2005) the effective **dimension of spacetime runs with
-scale**{{ footnote(id="7") }}, falling from four at everyday distances toward
+scale**{{ <footnote id="7" /> }}, falling from four at everyday distances toward
 two at the Planck scale. Asymptotic-safety gravity (Lauscher and Reuter)
 finds the same dimensional reduction by a different route. And in 2025
 Torsten Asselmeyer-Maluga's *The Wild Fractal Nature of Spacetime* derives it
@@ -481,7 +481,7 @@ that it is *inhabited*.
 
 There is a reason this cluster of ideas — scaling, self-similarity, the
 limits of prediction — surfaced in the culture exactly when it did, and the
-Wheel of Heaven {% wiki(slug="cosmic-chain") %}timeline{% end %} has already
+Wheel of Heaven {% <wiki slug="cosmic-chain"> %}timeline{% </wiki> %} has already
 named the place it surfaced: *Jurassic Park*. The timeline invokes
 Crichton's novel for its ethics — scientists who *"were so preoccupied with
 whether they could that they didn't stop to think if they should."* But the
@@ -539,7 +539,7 @@ our scale might be the shadow of an ordinary process at another. The canon
 already contains the seed of this. In the first message Yahweh mentions that
 the Elohim communicate with *"waves that your technique cannot perceive... 
 seven times faster than radioelectric waves"*
-({% libref(book="the-book-which-tells-the-truth", chapter=5, verse=57) %}TBWTT 5:57{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={57}> %}TBWTT 5:57{% </libref> %})
 — waves outside our instruments not because they are magical but because our
 detectors are tuned to our scale. Extend the thought. Suppose the faint,
 almost undetectable ripples we call gravitational waves are not a phenomenon
@@ -557,7 +557,7 @@ mainstream has spent fifty years and enormous ingenuity trying to unify the
 forces at a single scale. The fractal ontology suggests the reason unification
 has stalled: the forces were never all at one scale to begin with.
 
-**Second: why the night sky is black.** Olbers's paradox{{ footnote(id="5") }}
+**Second: why the night sky is black.** Olbers's paradox{{ <footnote id="5" /> }}
 is a genuine and underappreciated problem — in an infinite, eternal, roughly
 uniform universe of stars, every sightline should end on a star and the sky
 should blaze. Standard cosmology resolves it with finite age and redshift:
@@ -584,7 +584,7 @@ to matter."* The redshift that the standard model reads as universal
 expansion from a hot origin need not mean that at all. In a fractal cosmos
 with the Mass Effect running, our entire observable universe is a *"particle
 of an atom of a molecule"* in the body of a vastly larger, vastly slower
-being ({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=194) %}ETTMTTP 3:194{% end %}).
+being ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={194}> %}ETTMTTP 3:194{% </libref> %}).
 What we clock, over the whole span of human astronomy, as billions of years
 of cosmic expansion could be a single slow event at *that* scale — one phase
 of a breath, a dilation of the higher being's lungs, or a contraction read
@@ -679,18 +679,18 @@ brain* recoils from — the frog refusing to believe in the other ponds.
 But the second thing is a liberation, and the canon builds a practice around
 it. The same demotion that makes us cosmically small frees us from the
 crushing weight of cosmic significance, and returns meaning to the scales
-where we actually live. Yahweh gives Raël the {% wiki(slug="four-levels") %}Four
-Levels{% end %} to hold at once — *"in relation to the infinite; in relation
+where we actually live. Yahweh gives Raël the {% <wiki slug="four-levels"> %}Four
+Levels{% </wiki> %} to hold at once — *"in relation to the infinite; in relation
 to the Elohim our fathers, our creators; then in relation to human society;
 finally in relation to the individual"*
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=5) %}ETTMTTP 3:5{% end %})
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={5}> %}ETTMTTP 3:5{% </libref> %})
 — and a meditation that runs the whole ladder deliberately: outward until the
 city is a point, the continent a point, the galaxy a point, our universe a
 particle in some larger being's arm; then inward through the body, the cells,
 the molecules, the atoms *"that turn like suns around the center of a
 galaxy,"* down to the particles *"on which live beings who wonder whether
 there is life on the other planets"*
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=195) %}ETTMTTP 3:195{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={195}> %}ETTMTTP 3:195{% </libref> %}).
 The exercise is the ontology turned into a spiritual instrument. To sit at
 the exact middle of the infinite ladder and feel it extend without end in
 both directions is, in the canon's phrase, to become *"a part of the infinite,
@@ -704,7 +704,7 @@ entire world to the beings in their atoms and a passing mould to the being in
 whose atoms they live; a creator and a creation; slow to the fly and fast to
 the star. The old traditions kept circling this — Pascal's man suspended
 between the two infinities, *"a nothing in regard to the infinite, an all in
-regard to nothing"*; the Hermetic *as above, so below*{{ footnote(id="10") }};
+regard to nothing"*; the Hermetic *as above, so below*{{ <footnote id="10" /> }};
 Giordano Bruno burned in 1600 partly for an infinite universe of innumerable
 worlds; Kant's honest confession that reason can prove the world both bounded
 and unbounded and cannot choose. The canon's claim is that these were not

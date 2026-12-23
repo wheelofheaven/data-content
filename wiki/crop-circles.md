@@ -103,15 +103,17 @@ id = "avebury-biography-of-a-landscape"
 note = "Pollard and Reynolds's scholarly synthesis of the Avebury landscape archaeology."
 
 [extra.infobox]
-type = "Large patterns made by flattening standing crops into geometric or figurative designs; a phenomenon that spans documented human-made land art and a contested minority claim of non-human origin"
-phenomenon_emergence = "Late 1970s in southern England (Hampshire and Wiltshire); heaviest concentration in Wiltshire, around Avebury, Stonehenge, Silbury Hill, and Alton Barnes; later occurrence worldwide"
-principal_methodological_transformation = "The 9 September 1991 Today confession by Doug Bower and Dave Chorley, who demonstrated hand-construction with ropes, planks, and sighting caps"
-principal_organized_groups = "Circlemakers (John Lundberg, Rod Dickinson, Wil Russell, Rob Irving); the earlier Team Satan collective; a wider international circle-making scene"
-principal_mainstream_consensus = "Formations are overwhelmingly human-made land art; construction methods are documented; the geographic concentration tracks organized circle-making"
-substantive_residual_questions = "A minority of formations reported with physical anomalies (node bending, magnetite, electromagnetic effects), studied by the BLT Research Team (John Burke, William Levengood, Nancy Talbott) and Eltjo Haselhoff; methodologically contested"
-principal_corpus_engagement = "The Message from the Designers foreword notes one formation resembling the Raëlian embassy model; the wider phenomenon is engaged descriptively, not as a channel of alliance communication"
-distinguished_from = "Natural crop lodging (wind, rain, animals); UFO-landing ground-trace cases (a separate category, treated under Ufology); the 1678 Mowing Devil pamphlet (a cutting, not a flattening, and disputed as any precedent)"
-status_in_framework = "A methodologically complex phenomenon engaged with epistemic care; documented human authorship and the handful of unresolved anomalies kept apart, with no strong alien-signal claim"
+rows = [
+    ["type", "Large patterns made by flattening standing crops into geometric or figurative designs; a phenomenon that spans documented human-made land art and a contested minority claim of non-human origin"],
+    ["phenomenon_emergence", "Late 1970s in southern England (Hampshire and Wiltshire); heaviest concentration in Wiltshire, around Avebury, Stonehenge, Silbury Hill, and Alton Barnes; later occurrence worldwide"],
+    ["principal_methodological_transformation", "The 9 September 1991 Today confession by Doug Bower and Dave Chorley, who demonstrated hand-construction with ropes, planks, and sighting caps"],
+    ["principal_organized_groups", "Circlemakers (John Lundberg, Rod Dickinson, Wil Russell, Rob Irving); the earlier Team Satan collective; a wider international circle-making scene"],
+    ["principal_mainstream_consensus", "Formations are overwhelmingly human-made land art; construction methods are documented; the geographic concentration tracks organized circle-making"],
+    ["substantive_residual_questions", "A minority of formations reported with physical anomalies (node bending, magnetite, electromagnetic effects), studied by the BLT Research Team (John Burke, William Levengood, Nancy Talbott) and Eltjo Haselhoff; methodologically contested"],
+    ["principal_corpus_engagement", "The Message from the Designers foreword notes one formation resembling the Raëlian embassy model; the wider phenomenon is engaged descriptively, not as a channel of alliance communication"],
+    ["distinguished_from", "Natural crop lodging (wind, rain, animals); UFO-landing ground-trace cases (a separate category, treated under Ufology); the 1678 Mowing Devil pamphlet (a cutting, not a flattening, and disputed as any precedent)"],
+    ["status_in_framework", "A methodologically complex phenomenon engaged with epistemic care; documented human authorship and the handful of unresolved anomalies kept apart, with no strong alien-signal claim"],
+]
 +++
 
 **Crop circles**, or **crop formations**, are large patterns made by flattening
@@ -125,11 +127,11 @@ were later reported across Europe, North America, Australia, and Japan.
 The turning point came on **9 September 1991**, when two Englishmen,
 **Doug Bower** (1924–2020) and **Dave Chorley** (1922–1996), confessed in the
 *Today* newspaper that they had made the early formations by hand from 1978
-onward.{{ cite(id="round-in-circles-schnabel", text="[1]", title="Schnabel, *Round in Circles* (1993) — journalistic history of the field across the Bower-Chorley confession") }}
+onward.{{ <cite id="round-in-circles-schnabel" text="[1]" title="Schnabel, *Round in Circles* (1993) — journalistic history of the field across the Bower-Chorley confession" /> }}
 They demonstrated their method — a plank swung on a rope to press the crop
 flat, with alignment sighted through a hole in a baseball cap — and built a
 formation for journalists in about 45 minutes; a crop-circle researcher who
-examined it, not knowing its origin, pronounced it genuine.{{ footnote(id="1") }}
+examined it, not knowing its origin, pronounced it genuine.{{ <footnote id="1" /> }}
 
 The mainstream position has been clear ever since, and it is well established:
 crop circles are human-made. Most are the work of a small community of artists
@@ -151,7 +153,7 @@ and, soon after, across the downland of Wiltshire. Reports climbed through the
 its end — and the designs grew with them, from plain circles to elaborate
 pictograms with rings, spurs, and satellite features. The first book-length
 treatment, Pat Delgado and Colin Andrews's *Circular Evidence*
-(1989),{{ cite(id="circular-evidence", text="[2]", title="Delgado & Andrews, *Circular Evidence* (1989) — the principal crop-circle study before the confession") }}
+(1989),{{ <cite id="circular-evidence" text="[2]" title="Delgado & Andrews, *Circular Evidence* (1989) — the principal crop-circle study before the confession" /> }}
 took the rising tally as an open mystery. A subculture grew up around it — the
 "cerealogists," after Ceres, the Roman goddess of grain — complete with field
 researchers, newsletters, dowsers, and the physicist Terence Meaden's
@@ -166,7 +168,7 @@ kept going for fifteen years, making perhaps two hundred formations. Their
 tools were plain — a four-foot plank, a loop of rope, and a cap with a sighting
 wire — and their demonstration was decisive, since the circle they built for
 the press was authenticated as genuine by a leading researcher before the trick
-was revealed.{{ footnote(id="1") }}
+was revealed.{{ <footnote id="1" /> }}
 
 The confession did not end circle-making; it professionalized it. Through the
 1990s an organized art scene came into the open, led by **Circlemakers** — John
@@ -175,7 +177,7 @@ earlier collective provocatively named **Team Satan** (a self-chosen joke,
 unrelated to the canon's [Satan](../satan/)). Circlemakers set out their craft
 in Rob Irving and John Lundberg's *The Field Guide: The Art, History and
 Philosophy of Crop Circle Making*
-(2006),{{ cite(id="the-field-guide-crop-circle-making", text="[3]", title="Irving & Lundberg, *The Field Guide: The Art, History and Philosophy of Crop Circle Making* (2006)") }}
+(2006),{{ <cite id="the-field-guide-crop-circle-making" text="[3]" title="Irving & Lundberg, *The Field Guide: The Art, History and Philosophy of Crop Circle Making* (2006)" /> }}
 made commissioned formations for advertisers (Microsoft, Mitsubishi, Pepsi,
 Nike, Greenpeace, the BBC) and for films including M. Night Shyamalan's *Signs*
 (2002), and demonstrated their methods for journalists and documentary crews.
@@ -184,7 +186,7 @@ beside Stonehenge in July 1996, its rapid midday appearance the subject of a
 lasting timing dispute; the 409-circle **Milk Hill** spiral of August 2001,
 some 240 metres across and the largest ever recorded; and later
 three-dimensional and mathematically encoded
-designs.{{ cite(id="pringle-crop-circles", text="[4]", title="Pringle, *Crop Circles: The Greatest Mystery of Modern Times* (1999)") }}
+designs.{{ <cite id="pringle-crop-circles" text="[4]" title="Pringle, *Crop Circles: The Greatest Mystery of Modern Times* (1999)" /> }}
 That trajectory — rising complexity tracked step for step by a documented and
 improving craft — is the core of the hoax evidence. The thing that was once
 supposed to be beyond human skill turned out to be exactly what human artists
@@ -193,7 +195,7 @@ were making.
 The geography reinforces the point. The concentration in Wiltshire coincides
 with one of Europe's densest prehistoric ritual landscapes — Stonehenge, the
 Avebury henge, Silbury Hill, the West Kennet Long
-Barrow{{ cite(id="prehistoric-avebury", text="[5]", title="Burl, *Prehistoric Avebury* (1979; revised 2002)") }}{{ cite(id="avebury-biography-of-a-landscape", text="[6]", title="Pollard & Reynolds, *Avebury: The Biography of a Landscape* (2002)") }} —
+Barrow{{ <cite id="prehistoric-avebury" text="[5]" title="Burl, *Prehistoric Avebury* (1979; revised 2002)" /> }}{{ <cite id="avebury-biography-of-a-landscape" text="[6]" title="Pollard & Reynolds, *Avebury: The Biography of a Landscape* (2002)" /> }} —
 and with a long-standing alternative-spiritual community drawn to it. On the
 mainstream reading, the formations cluster there because the circle-makers do,
 their choice of setting itself shaped by the landscape's cultural pull rather
@@ -209,17 +211,17 @@ John Burke, William Levengood, and Nancy Talbott) and the Dutch physicist
 changes hard to explain by flattening alone — stem nodes elongated as if by
 brief, intense heat, iron-rich "magnetite" spherules in the soil, and altered
 seed growth. Levengood published the claim in *Physiologia Plantarum* in
-1994,{{ cite(id="levengood-physiologia-plantarum-1994", text="[7]", title="Levengood, 'Anatomical Anomalies in Crop Formation Plants' (Physiologia Plantarum, 1994)") }}
+1994,{{ <cite id="levengood-physiologia-plantarum-1994" text="[7]" title="Levengood, 'Anatomical Anomalies in Crop Formation Plants' (Physiologia Plantarum, 1994)" /> }}
 Haselhoff set it out for a general reader in *The Deepening Complexity of Crop
 Circles*
-(2001){{ cite(id="the-deepening-complexity-crop-circles", text="[8]", title="Haselhoff, *The Deepening Complexity of Crop Circles* (2001)") }}
+(2001){{ <cite id="the-deepening-complexity-crop-circles" text="[8]" title="Haselhoff, *The Deepening Complexity of Crop Circles* (2001)" /> }}
 and extended it in the same journal that
-year.{{ cite(id="haselhoff-physiologia-plantarum-2001", text="[9]", title="Haselhoff, Physiologia Plantarum (2001) — peer-reviewed extension of the node-bending analysis") }}
+year.{{ <cite id="haselhoff-physiologia-plantarum-2001" text="[9]" title="Haselhoff, Physiologia Plantarum (2001) — peer-reviewed extension of the node-bending analysis" /> }}
 The corpus reports this work but does not lean on it: most of the program's
 output sits outside peer review, and its methods — how formations are selected,
 how samples are controlled — are seriously contested. It raises questions it
 has not answered; it has not shown that any formation is beyond human
-making.{{ footnote(id="4") }}
+making.{{ <footnote id="4" /> }}
 
 Beyond the anomaly research lies the **alternative-ufological** reading, which
 treats certain formations as deliberate messages. Its two set pieces both
@@ -231,12 +233,12 @@ marking three inhabited planets rather than one. The **Crabwood "alien face"**
 (August 2002) paired a portrait with a disc encoding an ASCII text, decoded by
 Paul Vigay as a warning: *"Beware the bearers of FALSE gifts & their BROKEN
 PROMISES... There is GOOD out there. We Oppose DECEPTION. Conduit
-CLOSING."*{{ cite(id="glimpses-of-other-realities", text="[10]", title="Howe, *Glimpses of Other Realities* (1993-1998) — alternative-ufological engagement with crop-circle cases") }}
+CLOSING."*{{ <cite id="glimpses-of-other-realities" text="[10]" title="Howe, *Glimpses of Other Realities* (1993-1998) — alternative-ufological engagement with crop-circle cases" /> }}
 These are striking objects, and no circle-making group has claimed them; but
 neither has been verified as non-human by any method mainstream science
 accepts, and both belong to the same tradition of unattributed formations that
 skilled makers have shown themselves able to
-produce.{{ cite(id="crop-circles-signs-of-contact", text="[11]", title="Andrews & Spignesi, *Crop Circles: Signs of Contact* (2003)") }}{{ footnote(id="5") }}
+produce.{{ <cite id="crop-circles-signs-of-contact" text="[11]" title="Andrews & Spignesi, *Crop Circles: Signs of Contact* (2003)" /> }}{{ <footnote id="5" /> }}
 
 The Wheel of Heaven framework parts company here with the popular "crop circles
 are alien signals" claim, and does so deliberately. On the canon, real contact
@@ -256,15 +258,15 @@ The canon's one direct engagement with the subject is correspondingly modest.
 The foreword to *Message from the Designers* records that "not long after we
 built a small scale model of the embassy... a crop circle appeared in England
 which bore an astonishing resemblance to
-it,"{{ cite(id="the-book-which-tells-the-truth", text="[12]", title="Vorilhon (Raël), *Message from the Designers* foreword — the embassy-resemblance crop circle") }}
+it,"{{ <cite id="the-book-which-tells-the-truth" text="[12]" title="Vorilhon (Raël), *Message from the Designers* foreword — the embassy-resemblance crop circle" /> }}
 and the book's acknowledgments thank Colin Andrews for a 1990 aerial photograph
 taken at Cheesefoot Head. The corpus treats that single resemblance as
-meaningful within its own frame without generalizing from it. {% claim(type="inferred", id="woh-claim-0057") %}Alliance
+meaningful within its own frame without generalizing from it. {% <claim type="inferred" id="woh-claim-0057"> %}Alliance
 communication, on this reading, runs through the contact narrative — the
 13 December 1973 encounter at Puy-de-Lassolas and the 7 October 1975 transport
 to the [home world](../elohim-home-planet/) — and through prophetic
-transmission, not through formations in fields.{% end %} Raëlian interest in crop
-circles since the 1990s is cultural interest, not doctrine.{{ footnote(id="6") }}
+transmission, not through formations in fields.{% </claim> %} Raëlian interest in crop
+circles since the 1990s is cultural interest, not doctrine.{{ <footnote id="6" /> }}
 This whole reading is offered as interpretation, and labelled as such.
 
 ## The mainstream and skeptical view
@@ -279,21 +281,21 @@ now, in the mainstream view, explained — a living folk-art with a thirty-year
 documented history. Investigators such as Joe Nickell have argued the skeptical
 case in detail, pressing the anomaly research on its sampling and controls and
 finding no formation that requires a non-human
-maker.{{ cite(id="real-life-x-files-nickell", text="[13]", title="Nickell, *Real-Life X-Files* (2001) — systematic skeptical investigation, crop circles included") }}{{ cite(id="nickell-levengood-skeptical-inquirer-1996", text="[14]", title="Nickell, 'Levengood's Crop-Circle Plant Research' (Skeptical Inquirer, 1996)") }}
+maker.{{ <cite id="real-life-x-files-nickell" text="[13]" title="Nickell, *Real-Life X-Files* (2001) — systematic skeptical investigation, crop circles included" /> }}{{ <cite id="nickell-levengood-skeptical-inquirer-1996" text="[14]" title="Nickell, 'Levengood's Crop-Circle Plant Research' (Skeptical Inquirer, 1996)" /> }}
 
 Two once-serious alternatives have fallen away. Terence Meaden's
 **plasma-vortex hypothesis** — that spinning columns of ionized air could
 flatten crops into rings — was published in peer-reviewed meteorology and taken
 seriously in the
-1980s,{{ cite(id="the-circles-effect-meaden", text="[15]", title="Meaden, *The Circles Effect and Its Mysteries* (1989) — the plasma-vortex hypothesis") }}
+1980s,{{ <cite id="the-circles-effect-meaden" text="[15]" title="Meaden, *The Circles Effect and Its Mysteries* (1989) — the plasma-vortex hypothesis" /> }}
 but it could not survive the formations' growing geometric complexity or the
 Bower-Chorley confession, and Meaden himself came to accept that most are
-human-made.{{ footnote(id="2") }} The recurring appeal to a **1678 pamphlet**,
+human-made.{{ <footnote id="2" /> }} The recurring appeal to a **1678 pamphlet**,
 "The Mowing-Devil," as a pre-modern crop circle is weaker still: the pamphlet
 describes a devil *mowing* — cutting — a field overnight, not flattening it,
 and belongs to a 17th-century broadsheet tradition of moral-allegorical prodigy
 tales rather than to any record of real
-circles.{{ cite(id="providence-in-early-modern-england", text="[16]", title="Walsham, *Providence in Early Modern England* (1999)") }}{{ cite(id="miracles-and-the-pulp-press", text="[17]", title="Friedman, *Miracles and the Pulp Press during the English Revolution* (1993)") }}{{ footnote(id="3") }}
+circles.{{ <cite id="providence-in-early-modern-england" text="[16]" title="Walsham, *Providence in Early Modern England* (1999)" /> }}{{ <cite id="miracles-and-the-pulp-press" text="[17]" title="Friedman, *Miracles and the Pulp Press during the English Revolution* (1993)" /> }}{{ <footnote id="3" /> }}
 The 1966 **Tully "saucer nests"** in Queensland, sometimes cited as an
 antecedent, are a UFO-landing ground-trace case — a separate category treated
 under [Ufology](../ufology/) — rather than a crop formation.

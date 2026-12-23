@@ -44,7 +44,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes (a, b, c, …) keyed by 1-based index to
-# the {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# the {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "Le surnom moderne — forgé par l'assyriologue Thorkild Jacobsen — de la composition sumérienne fragmentaire du déluge cataloguée sous la cote ETCSL 1.7.4. C'est le plus ancien récit de déluge conservé, bien qu'environ un tiers seulement de son texte soit préservé." },
@@ -74,7 +74,7 @@ cela, à voix haute, dans la bouche de l'un des dieux qui l'ont planifié. Une
 fois les eaux retirées, une fois la barque du survivant échouée et son offrande
 fumante, l'assemblée des dieux se met à se quereller, et le plus sage d'entre
 eux se retourne contre le dieu qui a ordonné le
-{% wiki(slug="great-flood") %}déluge{% end %} : tu aurais dû employer un lion. Un loup. Une famine. Une peste. N'importe quoi
+{% <wiki slug="great-flood"> %}déluge{% </wiki> %} : tu aurais dû employer un lion. Un loup. Une famine. Une peste. N'importe quoi
 qui prenne les uns et laisse les autres. *Fais peser la faute sur le fautif.* Il
 dit, après coup, que le déluge avait été le mauvais instrument — et le texte
 consigne la plainte sans broncher.
@@ -92,15 +92,15 @@ même manière. Les récits mésopotamiens opposent au décret un dieu sauveur. 
 récits hébreu et hénochien mettent le décret et le sauvetage dans une même main.
 Je lirai les textes d'assez près pour montrer quel trait chacun porte, pèserai
 l'explication courante de leur récurrence, puis exposerai ce que le cadre de
-{% wiki(slug="wheel-of-heaven") %}Wheel of Heaven{% end %} en fait. Là où la lecture passe de ce que disent les mots à ce qu'ils pourraient
+{% <wiki slug="wheel-of-heaven"> %}Wheel of Heaven{% </wiki> %} en fait. Là où la lecture passe de ce que disent les mots à ce qu'ils pourraient
 signifier, je marque la frontière.
 
 ## Le décret est pris en conseil, non dans la colère
 
 Le témoin le plus fragmentaire se trouve montrer le squelette le plus
 clairement. La composition sumérienne que les chercheurs modernes appellent la
-{% libref(book="flood-story-woh") %}*Légende du déluge*{% end %} (la « Genèse
-d'Eridu », ETCSL c.1.7.4){{ footnote(id="1") }} ne survit que dans des lacunes{{ footnote(id="2") }} — environ cent
+{% <libref book="flood-story-woh"> %}*Légende du déluge*{% </libref> %} (la « Genèse
+d'Eridu », ETCSL c.1.7.4){{ <footnote id="1" /> }} ne survit que dans des lacunes{{ <footnote id="2" /> }} — environ cent
 quarante lignes perdues sur sa tablette — mais là où elle est lisible, elle est
 procédurale jusqu'à la sécheresse. La royauté « descend du ciel » ; cinq cités
 sont fondées et *attribuées par mesure jaugée*, chacune confiée à un
@@ -109,30 +109,30 @@ décidé, et le texte recourt au vocabulaire d'un verdict plutôt que de la col�
 
 La ligne diagnostique est l'avertissement du survivant (segment C, ligne 24) :
 
-{% library(book="flood-story-woh", chapter=1, verse=24, interlinear=true) %}
+{% <library book="flood-story-woh" chapter={1} verse={24} interlinear={true}> %}
 C'est un verdict conclu ; la parole de l'assemblée ne peut être révoquée.
-{% end %}
+{% </library> %}
 
 Le sumérien est ici un vocabulaire de prétoire : 𒁲𒌀𒆷 (*di-til-la*), une *affaire
-de justice close* ; *puḫrum*{{ footnote(id="3") }}, l'*assemblée* ; *šu gi₄-gi₄ nu-ĝal₂*, « il n'y a pas de
+de justice close* ; *puḫrum*{{ <footnote id="3" /> }}, l'*assemblée* ; *šu gi₄-gi₄ nu-ĝal₂*, « il n'y a pas de
 retour de la main » — pas de révocation. La décision de submerger l'humanité a
 la forme grammaticale d'une décision ratifiée passée hors de portée de l'appel.
 La ligne compagne (C:23) énonce le contenu de la décision comme un *destin
 décrété* — le sumérien *nam tar*, « trancher un destin » — sur « la semence du
 genre humain ». Et la ligne qui suit (C:26) cadre la conséquence en termes
 administratifs : « Sa royauté, son mandat, a été arraché. » L'ordre politique
-antédiluvien{{ footnote(id="4") }}, institué *par mesure jaugée* quelques segments plus tôt, est
+antédiluvien{{ <footnote id="4" /> }}, institué *par mesure jaugée* quelques segments plus tôt, est
 formellement liquidé.
 
 La tradition babylonienne rend le conseil explicite. Dans le
-{% library(book="gilgamesh-woh", chapter=11, verse=14, verse_end=19, interlinear=true) %}
+{% <library book="gilgamesh-woh" chapter={11} verse={14} verse_end={19} interlinear={true}> %}
 quand les cœurs des grands dieux furent émus à déchaîner un déluge.
 Leur père Anu les lia par serment,
 leur conseiller — le guerrier Enlil,
 leur porteur de trône Ninurta,
 leur inspecteur des canaux Ennugi —
 le prince Ea était avec eux, lié par le même serment.
-{% end %}
+{% </library> %}
 
 Les dieux sont introduits par leurs charges — conseiller, porteur de trône,
 inspecteur des canaux — à la manière dont on consignerait au procès-verbal les
@@ -186,7 +186,7 @@ instructions babyloniennes se lisent comme un cahier des charges d'ingénierie :
 > que sa largeur et sa longueur soient égales.
 > Comme l'apsû, rends sa toiture complète. »
 
-La narration d'Utnapishtim{{ footnote(id="5") }} qui suit est l'un des passages les plus
+La narration d'Utnapishtim{{ <footnote id="5" /> }} qui suit est l'un des passages les plus
 concrètement techniques de la littérature antique, le tout en unités de mesure
 akkadiennes : une coque d'un *ikû* de surface, des parois de dix *nindan* de
 haut, six ponts divisant l'intérieur en sept, neuf compartiments internes, du
@@ -195,20 +195,20 @@ une fiche de construction.
 
 L'hébreu conserve le cahier des charges et ne change presque rien de structurel :
 
-{% library(book="genesis-woh", chapter=6, verse=14, verse_end=15, interlinear=true) %}
+{% <library book="genesis-woh" chapter={6} verse={14} verse_end={15} interlinear={true}> %}
 Fais-toi une arche de bois de gopher. Fais l'arche avec des compartiments, et enduis-la de poix au-dedans et au-dehors. Voici comment tu la feras : la longueur de l'arche trois cents coudées, sa largeur cinquante coudées, et sa hauteur trente coudées.
-{% end %}
+{% </library> %}
 
 Même coque enduite, même précision dimensionnelle, même intérieur ponté et
-compartimenté (« ponts inférieur, deuxième et troisième », {% libref(book="genesis-woh", chapter=6, verse=16) %}Genèse 6:16{% end %}). Et la même cargaison définitoire, énoncée deux fois et avec le
+compartimenté (« ponts inférieur, deuxième et troisième », {% <libref book="genesis-woh" chapter={6} verse={16}> %}Genèse 6:16{% </libref> %}). Et la même cargaison définitoire, énoncée deux fois et avec le
 but rattaché : les oiseaux sont amenés à bord sept par sept, dans la plus ancienne des deux
 sources hébraïques du déluge, explicitement
-{% library(book="genesis-woh", chapter=7, verse=3, interlinear=true) %}
+{% <library book="genesis-woh" chapter={7} verse={3} interlinear={true}> %}
 pour conserver une semence en vie sur la face de toute la terre.
-{% end %}
+{% </library> %}
 
 Cette expression — l'hébreu לְחַיּוֹת זֶרַע (*l-ḥayyot zeraʿ*), « conserver une
-semence en vie » — se lit comme un calque{{ footnote(id="6") }} de l'akkadien *zēr napšāti*. À travers les trois traditions, la vertu du
+semence en vie » — se lit comme un calque{{ <footnote id="6" /> }} de l'akkadien *zēr napšāti*. À travers les trois traditions, la vertu du
 survivant n'est que la moitié de la raison de son choix ; l'autre moitié est
 qu'il peut être équipé pour transporter un cheptel reproducteur préservé à
 travers la brèche qu'ouvre le déluge. Sa barque est moins un refuge qu'un
@@ -223,7 +223,7 @@ que quelqu'un a survécu, et entre dans une rage à l'idée que quiconque ait
 survécu. Ea lui répond, et il ne plaide pas l'innocence du survivant. Il s'en
 prend à la politique :
 
-{% library(book="gilgamesh-woh", chapter=11, verse=179, verse_end=187, interlinear=true) %}
+{% <library book="gilgamesh-woh" chapter={11} verse={179} verse_end={187} interlinear={true}> %}
 « Toi, sage des dieux, guerrier —
 comment, oh comment, sans prendre conseil, as-tu déchaîné un déluge ?!
 Fais peser la faute sur le fautif ;
@@ -233,19 +233,19 @@ Au lieu de déchaîner un déluge, qu'un lion se lève et diminue le peuple !
 Au lieu de déchaîner un déluge, qu'un loup se lève et diminue le peuple !
 Au lieu de déchaîner un déluge, qu'une famine s'installe et ravage le pays !
 Au lieu de déchaîner un déluge, qu'Erra se lève et ravage le pays ! »
-{% end %}
+{% </library> %}
 
 Suivons l'argument réel. *Fais peser la faute sur le fautif* — l'akkadien *bēl
 ḫīṭīti emid ḫīṭa-šu* — est, comme le note le commentaire interne, l'une des plus
 anciennes formulations d'une justice *proportionnée, individualisée* dans la
 littérature proche-orientale — le principe même qu'Ézéchiel énoncera plus tard :
 « l'âme qui pèche, c'est elle qui mourra »
-({% libref(book="ezekiel", chapter=18, verse=20) %}Ézéchiel 18:20{% end %}).
+({% <libref book="ezekiel" chapter={18} verse={20}> %}Ézéchiel 18:20{% </libref> %}).
 Ea concède que l'humanité était coupable ; sa querelle porte sur l'instrument.
 Un déluge punit collectivement là où l'offense appelait une sélection, et il
 nomme les outils sélectifs l'un après l'autre — lion, loup, famine, peste —
 chacun capable d'éclaircir une population sans l'effacer. Le commentaire sur la
-tradition de l'Atraḫasīs{{ footnote(id="7") }} rend le point plus net encore. Dans l'épopée plus ancienne, les dieux
+tradition de l'Atraḫasīs{{ <footnote id="7" /> }} rend le point plus net encore. Dans l'épopée plus ancienne, les dieux
 répondent à la population croissante d'abord par la peste, puis par la
 sécheresse et la famine, et ce n'est que lorsque celles-ci échouent que le
 conseil escalade jusqu'au déluge total. Deux des quatre solutions de rechange
@@ -253,17 +253,17 @@ d'Ea, la famine et la peste, sont des mesures que cette épopée avait déjà
 montrées à l'œuvre. Ea rappelle à Enlil qu'une panoplie graduée existait et
 qu'il a passé outre pour saisir l'instrument contondant.
 
-C'est le langage d'un retour d'expérience, non d'une théodicée{{ footnote(id="8") }}. Les
+C'est le langage d'un retour d'expérience, non d'une théodicée{{ <footnote id="8" /> }}. Les
 participants débattent de la question de savoir *si l'opération a été menée
 correctement*. Et le reste de la scène babylonienne confirme que le déluge a
 dépassé ce que ses propres planificateurs avaient prévu. Le déluge effraie les
 dieux qui l'ont appelé :
 
-{% library(book="gilgamesh-woh", chapter=11, verse=111, verse_end=113, interlinear=true) %}
+{% <library book="gilgamesh-woh" chapter={11} verse={111} verse_end={113} interlinear={true}> %}
 Les dieux eux-mêmes eurent peur du déluge ;
 ils reculèrent, ils s'enfuirent vers le ciel d'Anu.
 Les dieux se tapirent comme des chiens, blottis contre le mur extérieur.
-{% end %}
+{% </library> %}
 
 La déesse Ishtar — qui avait parlé *en faveur* du déluge à l'assemblée —
 s'effondre et renie son propre vote : « Comment ai-je pu proférer le mal dans
@@ -281,27 +281,27 @@ mésopotamiens sont avares de motif — l'*Atraḫasīs* babylonien invoque la
 surpopulation et le *bruit* ; le sumérien est trop brisé pour en être sûr. La
 tradition hébraïque fournit un motif mais l'énonce abstraitement : la terre
 était « remplie de violence ». C'est la tradition
-{% wiki(slug="elohim") %}hénochienne{% end %} — le {% wiki(slug="book-of-enoch") %}*Livre des Veilleurs*{% end %}{{ footnote(id="9") }},
+{% <wiki slug="elohim"> %}hénochienne{% </wiki> %} — le {% <wiki slug="book-of-enoch"> %}*Livre des Veilleurs*{% </wiki> %}{{ <footnote id="9" /> }},
 1 Hénoch 6–11 — qui conserve le récit le plus mécaniquement précis de *ce qui a
 mal tourné*, et qui se lit moins comme un conte moral que comme un rapport
 d'incident.
 
 Le déclencheur est le même événement que la Genèse nomme en trois versets
 cryptiques avant de l'abandonner : un groupe des
-{% wiki(slug="elohim") %}fils des Élohim{% end %} prend des femmes humaines.
+{% <wiki slug="elohim"> %}fils des Élohim{% </wiki> %} prend des femmes humaines.
 Hénoch les nomme — deux cents d'entre eux, avec un registre de leurs chefs — et
 date et localise la descente :
 
-{% library(book="book-of-enoch-woh", chapter=6, verse=6, interlinear=true) %}
+{% <library book="book-of-enoch-woh" chapter={6} verse={6} interlinear={true}> %}
 Et ils étaient en tout deux cents, qui descendirent aux jours de Yared sur le sommet du mont Hermon.
-{% end %}
+{% </library> %}
 
 Ce qui suit n'est pas seulement la convoitise. Les Veilleurs enseignent, et le
 programme se lit comme un transfert non autorisé de technologie :
 
-{% library(book="book-of-enoch-woh", chapter=8, verse=1, interlinear=true) %}
+{% <library book="book-of-enoch-woh" chapter={8} verse={1} interlinear={true}> %}
 Et Asaël enseigna aux hommes à fabriquer des épées et des couteaux et des boucliers et des cuirasses ; et il leur montra les métaux de la terre et leur travail, et les bracelets et les ornements, et l'usage de l'antimoine, et l'embellissement des paupières, et toutes sortes de pierres précieuses, et toutes les teintures — et le monde fut changé.
-{% end %}
+{% </library> %}
 
 La métallurgie, l'armurerie, l'extraction minière, les cosmétiques, et puis — au
 verset suivant — la sorcellerie, la coupe des racines, et les divinations de la
@@ -311,39 +311,39 @@ téléversent un palier de savoir que la population n'était pas censée déteni
 hybride, les géants, qui consomment le labeur du peuple puis le peuple lui-même,
 jusqu'à ce que la planète elle-même dépose une plainte :
 « la terre porta plainte contre les sans-loi »
-({% libref(book="book-of-enoch-woh", chapter=7, verse=6) %}1 Hénoch 7:6{% end %}).
+({% <libref book="book-of-enoch-woh" chapter={7} verse={6}> %}1 Hénoch 7:6{% </libref> %}).
 
 Le déluge arrive alors, et Hénoch le cadre avec un vocabulaire qu'aucun autre
 témoin ne rend aussi explicite. C'est une *remédiation*. La commission donnée à
-{% wiki(slug="noah") %}Noé{% end %} et la commission de nettoyer sont données dans
+{% <wiki slug="noah"> %}Noé{% </wiki> %} et la commission de nettoyer sont données dans
 le même souffle :
 
-{% library(book="book-of-enoch-woh", chapter=10, verse=2, interlinear=true) %}
+{% <library book="book-of-enoch-woh" chapter={10} verse={2} interlinear={true}> %}
 Va vers Noé, et dis-lui en mon nom : Cache-toi. Et révèle-lui la fin qui vient, car toute la terre périra, et l'eau du déluge va venir sur toute la terre, et elle détruira tout ce qui est sur elle. Et maintenant enseigne-le, afin qu'il échappe, et que sa semence subsiste à travers toutes les générations de l'âge.
-{% end %}
+{% </library> %}
 
 Les deux mêmes notes résonnent de nouveau : *enseigne-le* — le survivant est
 instruit, non simplement épargné — et *que sa semence subsiste*, le but étant la
 survie d'une lignée. Le propre dessein du déluge, quand Hénoch l'énonce, est la
 décontamination plutôt que la peine :
 
-{% library(book="book-of-enoch-woh", chapter=10, verse=7, interlinear=true) %}
+{% <library book="book-of-enoch-woh" chapter={10} verse={7} interlinear={true}> %}
 Et guéris la terre, que les Veilleurs ont corrompue ; et proclame la guérison de la terre, afin qu'ils guérissent le fléau, et que tous les fils des hommes ne périssent pas par tout le mystère que les Veilleurs ont transmis et enseigné à leurs fils.
-{% end %}
+{% </library> %}
 
 *Guéris la terre, que les Veilleurs ont corrompue.* Le déluge est apparié à une
 série d'ordres de remédiation donnés à des agents nommés : lier le meneur et le
 sceller dans une fosse ; dresser les géants hybrides les uns contre les autres
 afin qu'ils s'entre-détruisent ; puis « purifier la terre de toute souillure »
 afin que « la plante de justice et de vérité » puisse être replantée
-({% libref(book="book-of-enoch-woh", chapter=10, verse=16) %}1 Hénoch 10:16{% end %}).
+({% <libref book="book-of-enoch-woh" chapter={10} verse={16}> %}1 Hénoch 10:16{% </libref> %}).
 Toute la séquence est la logique d'une réinitialisation : une contamination est
 introduite d'en haut ; elle se propage hors de contrôle ; le milieu contaminé
 est purgé ; un cheptel-semence propre est préservé à travers la purge ; et le
 système est redémarré à partir du cheptel préservé. Hénoch se conclut sur une
 promesse que la méthode ne sera plus nécessaire — « je n'enverrai plus sur elle
 de colère et de fléau » — la note même que la Genèse frappera plus tard comme
-une {% wiki(slug="noahic-covenant") %}alliance{% end %}.
+une {% <wiki slug="noahic-covenant"> %}alliance{% </wiki> %}.
 
 ## L'hébreu conserve la mécanique et réécrit la théologie
 
@@ -360,21 +360,21 @@ un corbeau ; la Genèse un corbeau et une colombe) ; l'offrande d'après-déluge
 et — le détail qui prouve la dépendance littéraire plutôt que la coïncidence —
 le dieu *humant* cette offrande.
 
-{% library(book="genesis-woh", chapter=8, verse=21, interlinear=true) %}
+{% <library book="genesis-woh" chapter={8} verse={21} interlinear={true}> %}
 YHWH huma l'agréable odeur, et YHWH dit en son cœur : « Je ne maudirai plus le sol à cause de l'homme, car l'inclination du cœur de l'homme est mauvaise dès sa jeunesse ; et je ne frapperai plus tout être vivant comme je l'ai fait. »
-{% end %}
+{% </library> %}
 
 L'hébreu רֵיחַ הַנִּיחֹחַ (*reaḥ ha-nîḥoaḥ*), « l'agréable odeur », est le
-quasi-cognat{{ footnote(id="10") }} lexical de l'akkadien *erīšu ṭābu*, « la douce senteur », que les
+quasi-cognat{{ <footnote id="10" /> }} lexical de l'akkadien *erīšu ṭābu*, « la douce senteur », que les
 dieux hument dans Gilgamesh — et le commentaire interne signale ce couple comme
 l'une des correspondances lexicales mésopotamo-hébraïques les plus directes de
 toute la tradition du déluge. La grammaire de l'action de humer est partagée ;
 ce que l'hébreu retranche autour d'elle est la part révélatrice. Dans Gilgamesh,
 le même moment se lit :
 
-{% library(book="gilgamesh-woh", chapter=11, verse=159, interlinear=true) %}
+{% <library book="gilgamesh-woh" chapter={11} verse={159} interlinear={true}> %}
 Les dieux s'attroupèrent comme des mouches autour du maître du sacrifice.
-{% end %}
+{% </library> %}
 
 Les dieux mésopotamiens *se pressent autour de l'autel comme des mouches* parce
 qu'ils ont jeûné durant les sept jours du déluge — pas d'humains, pas
@@ -388,16 +388,16 @@ de contrôle. Le comité, le serment liant, l'avertissement-échappatoire qui
 contourne le serment, la querelle d'après-déluge — toute la machinerie qui
 existe *parce qu'il y a plusieurs décideurs* — est comprimée en une seule
 volonté. Il n'y a pas de débat Ea-contre-Enlil dans la Genèse parce qu'il n'y a
-pas d'Enlil ni d'Ea, seulement {% wiki(slug="yahweh") %}YHWH{% end %}.
+pas d'Enlil ni d'Ea, seulement {% <wiki slug="yahweh"> %}YHWH{% </wiki> %}.
 
 Le changement hébraïque le plus tranchant, cependant, est quelque chose
 d'ajouté plutôt que de retranché : la *conclusion que le dieu du survivant tire*
 ensuite. Mettons la raison déclarée du déluge à côté de la raison déclarée de ne
 jamais le répéter. Avant :
-{% libref(book="genesis-woh", chapter=6, verse=5) %}Genèse 6:5{% end %} — « toute
+{% <libref book="genesis-woh" chapter={6} verse={5}> %}Genèse 6:5{% </libref> %} — « toute
 l'inclination des pensées de son cœur n'était que mal à longueur de journée » —
-*donc détruire*. Après : {% libref(book="genesis-woh", chapter=8, verse=21) %}Genèse
-8:21{% end %} — « l'inclination du cœur de l'homme est mauvaise dès sa
+*donc détruire*. Après : {% <libref book="genesis-woh" chapter={8} verse={21}> %}Genèse
+8:21{% </libref> %} — « l'inclination du cœur de l'homme est mauvaise dès sa
 jeunesse » — *donc ne plus jamais détruire de cette manière*. Le diagnostic
 identique produit des décisions opposées. Le commentaire sur le verset lit cette
 inversion, avec la tradition rabbinique, comme la percée théologique de tout le
@@ -409,9 +409,9 @@ déluge, dans cette lecture, n'a pas fonctionné ; il n'avait pas retiré la cho
 qu'il visait. Le texte hébraïque atteint cette conclusion lui-même, et y répond
 en retirant la méthode pour de bon et en scellant ce retrait dans une alliance :
 
-{% library(book="genesis-woh", chapter=9, verse=11, interlinear=true) %}
+{% <library book="genesis-woh" chapter={9} verse={11} interlinear={true}> %}
 J'établirai mon alliance avec vous : plus jamais toute chair ne sera retranchée par les eaux d'un déluge ; plus jamais il n'y aura de déluge pour ravager la terre.
-{% end %}
+{% </library> %}
 
 Une alliance de ne plus jamais employer l'instrument se lit moins comme la
 satisfaction d'un châtiment bien administré que comme un opérateur retirant un
@@ -421,7 +421,7 @@ unique à lui-même.
 
 ## Pourquoi ces traits reviennent-ils à travers quatre littératures ?
 
-L'honnête réponse courante est la *diffusion*{{ footnote(id="11") }}, et elle est solide. Les textes
+L'honnête réponse courante est la *diffusion*{{ <footnote id="11" /> }}, et elle est solide. Les textes
 sumérien, akkadien et hébraïque émergent d'un monde scribal continu et
 démontrablement interconnecté. Le matériau cunéiforme du déluge a circulé durant
 deux millénaires ; un fragment du déluge de Gilgamesh en akkadien a été trouvé à
@@ -459,11 +459,11 @@ dit pas pourquoi la chose copiée avait déjà la forme d'un journal d'opératio
 
 *Tout ce qui suit est interprétation. La lecture serrée ci-dessus tient
 d'elle-même ; ce qui suit en est la lecture par la
-{% wiki(slug="wheel-of-heaven") %}Wheel of Heaven{% end %}, et doit être pesé comme
+{% <wiki slug="wheel-of-heaven"> %}Wheel of Heaven{% </wiki> %}, et doit être pesé comme
 tel.*
 
 Le cadre part de la prétention fondatrice du corpus : que les
-{% wiki(slug="elohim") %}Élohim{% end %} de la Genèse n'étaient pas un absolu
+{% <wiki slug="elohim"> %}Élohim{% </wiki> %} de la Genèse n'étaient pas un absolu
 abstrait mais une civilisation réelle, avancée, de capacité finie — des
 fabricants qui travaillaient avec des matériaux, prenaient des décisions en
 conseil, et pouvaient se tromper. Lisez le matériau du déluge avec cette
@@ -506,10 +506,10 @@ divisée contre elle-même :
 
 Le canon rend cette lecture concrète plutôt que de la laisser à l'état
 d'inférence. Dans
-{% libref(book="the-book-which-tells-the-truth", chapter=2, verse=58) %}*Le Livre
-qui dit la vérité*{% end %}, le déluge est l'aboutissement d'une scission
+{% <libref book="the-book-which-tells-the-truth" chapter={2} verse={58}> %}*Le Livre
+qui dit la vérité*{% </libref> %}, le déluge est l'aboutissement d'une scission
 politique au sein de la civilisation des fabricants. Une faction — l'autorité de
-tutelle sur la {% wiki(slug="elohim-home-planet") %}« planète lointaine »{% end %} —
+tutelle sur la {% <wiki slug="elohim-home-planet"> %}« planète lointaine »{% </wiki> %} —
 se résout à détruire la vie sur Terre, et le fait au moyen d'un armement
 nucléaire ; le déluge est l'*effet secondaire* de cette frappe, le raz-de-marée
 soulevé par l'explosion, et non une pluie moralisée. Une seconde faction, les
@@ -518,9 +518,9 @@ incapable de l'empêcher, fait construire un vaisseau à Noé et lui fait prése
 « un couple de chaque espèce »,
 ce que le canon glose aussitôt en termes modernes :
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=58) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={58}> %}
 En réalité — et vos connaissances scientifiques vous permettront bientôt de le comprendre — il suffit d'avoir une cellule vivante de chaque espèce, mâle et femelle, pour reconstituer ensuite l'être tout entier.
-{% end %}
+{% </library> %}
 
 La barque devient un vaisseau à étages renfermant une bibliothèque génétique ;
 ensuite les fabricants « surveillent la radioactivité et la font disparaître »,
@@ -529,7 +529,7 @@ reproduction — Noé promettant « une part de toutes les récoltes » à ses
 bienfaiteurs pour leur *subsistance*. Mettez cela à côté de la lecture serrée et
 les correspondances s'alignent point par point : la *semence de tous les êtres
 vivants* devient la lignée cellulaire préservée ; les *trois ponts* de
-l'{% wiki(slug="noahs-ark") %}arche{% end %} deviennent les *trois étages* du
+l'{% <wiki slug="noahs-ark"> %}arche{% </wiki> %} deviennent les *trois étages* du
 vaisseau ; l'*offrande humée* devient le tribut qu'une population redémarrée doit
 aux fabricants qui s'en nourrissaient ; et le *comité lié par serment* devient
 une civilisation de fabricants scindée en factions, l'une ordonnant l'abattage
@@ -540,19 +540,19 @@ journal après des milliers d'années de transmission par des gens qui avaient
 perdu les concepts pour décrire ce dont ils se souvenaient.
 
 Le récit ultérieur du canon nomme les parties. Dans les *Nouvelles Révélations*
-d'{% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=26) %}*Accueillir
-les extra-terrestres*{% end %}, {% wiki(slug="satan") %}Satan{% end %} apporte
+d'{% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={26}> %}*Accueillir
+les extra-terrestres*{% </libref> %}, {% <wiki slug="satan"> %}Satan{% </wiki> %} apporte
 devant le Conseil des Éternels les preuves de la violence humaine, et
-{% wiki(slug="yahweh") %}Yahvé{% end %}, son président, décide de détruire la vie
-créée sur la Terre. Le groupe exilé de {% wiki(slug="lucifer") %}Lucifer{% end %}
+{% <wiki slug="yahweh"> %}Yahvé{% </wiki> %}, son président, décide de détruire la vie
+créée sur la Terre. Le groupe exilé de {% <wiki slug="lucifer"> %}Lucifer{% </wiki> %}
 n'accepte pas la perte de sa création et aide Noé à construire le vaisseau. Ce
 n'est qu'après l'événement que le Conseil change de cap :
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=2, verse=28) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={2} verse={28}> %}
 Ils décident alors que plus jamais ils n'essaieront de détruire l'humanité, et
 aident l'équipe de Lucifer à réimplanter sur Terre les formes de vie qui ont été
 préservées dans « l'arche ».
-{% end %}
+{% </library> %}
 
 La décision du Conseil était la destruction. La réinitialisation est ce que les
 exilés en ont fait, et ce que le Conseil a adopté une fois la destruction
@@ -578,9 +578,9 @@ des seigneurs de guerre ; le corpus ne décrit pas une civilisation portée à l
 conquête. Mais la sophistication n'est pas l'absence de désaccord. Des
 convictions opposées, tenues avec assez de force, peuvent finir là où cet essai a
 commencé : dans une arme qui ne peut viser. Deux précisions s'imposent. La première : ce n'est pas la lecture
-des « {% wiki(slug="ancient-astronaut-hypothesis") %}anciens astronautes{% end %} »
+des « {% <wiki slug="ancient-astronaut-hypothesis"> %}anciens astronautes{% </wiki> %} »
 de la littérature marginale populaire, une lignée que l'appareil même du corpus
-désavoue explicitement. Ce n'est pas la lecture que fait Sitchin des {% wiki(slug="anunnaki") %}*Anunnaki*{% end %}{{ footnote(id="12") }} sumériens,
+désavoue explicitement. Ce n'est pas la lecture que fait Sitchin des {% <wiki slug="anunnaki"> %}*Anunnaki*{% </wiki> %}{{ <footnote id="12" /> }} sumériens,
 et elle ne trouve aucun vocabulaire d'ingénierie caché
 sous les noms divins. Le dossier repose sur la seule forme narrative
 — sur le fait que les récits mésopotamiens du déluge sont bâtis comme une
@@ -635,7 +635,7 @@ l'épreuve : il n'y a pas de pluie couvrant la planète jusqu'aux sommets. Il
 décrit une frappe venue du monde d'origine, dont l'explosion a soulevé un
 raz-de-marée qui a détruit toute vie sur la surface émergée du continent unique,
 avec des conséquences pour les continents eux-mêmes que le corpus traite dans
-son entrée sur la {% wiki(slug="pangaea") %}Pangée{% end %}. La géologie courante
+son entrée sur la {% <wiki slug="pangaea"> %}Pangée{% </wiki> %}. La géologie courante
 n'accepte pas non plus ce récit, et le corpus y consigne le désaccord. Ce que la
 géologie n'aborde pas, c'est pourquoi la tradition littéraire, à travers quatre
 corpus, se souvient de l'événement comme d'une décision, d'un avertissement
@@ -658,10 +658,10 @@ identique de la nature humaine la conclusion opposée : que l'instrument avait
 autres perdent, et la donne comme décontamination — *guéris la terre, que les
 Veilleurs ont corrompue, afin que sa semence subsiste.*
 
-{% claim(type="framework", id="woh-claim-0010") %}À travers le cadre, voici ce qui survit d'une opération réelle menée
+{% <claim type="framework" id="woh-claim-0010"> %}À travers le cadre, voici ce qui survit d'une opération réelle menée
 par des fabricants de capacité haute mais finie : une partie a décidé de
 détruire, une autre a préservé une lignée contre cette décision, et le corps
-tout entier a résolu ensuite de ne plus jamais le faire.{% end %}
+tout entier a résolu ensuite de ne plus jamais le faire.{% </claim> %}
 Sans le cadre, cela demeure plus étrange et plus intéressant qu'un châtiment :
 quatre littératures, un seul courant de transmission, se souvenant du déluge
 comme d'une délibération. Le déluge que les textes préservent

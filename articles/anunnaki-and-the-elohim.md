@@ -40,9 +40,9 @@ references = [
 ]
 +++
 
-Two names sit behind the same recurring question. The Hebrew Bible calls its makers {% wiki(slug="elohim") %}Elohim{% end %} — plural in form, usually translated *God*. The cuneiform traditions of Sumer and Babylonia remember the {% wiki(slug="anunnaki") %}**Anunnaki**{% end %} among the great gods whose councils frame the creation of humanity and the decision to send the Flood. Are they the same beings under two vocabularies?
+Two names sit behind the same recurring question. The Hebrew Bible calls its makers {% <wiki slug="elohim"> %}Elohim{% </wiki> %} — plural in form, usually translated *God*. The cuneiform traditions of Sumer and Babylonia remember the {% <wiki slug="anunnaki"> %}**Anunnaki**{% </wiki> %} among the great gods whose councils frame the creation of humanity and the decision to send the Flood. Are they the same beings under two vocabularies?
 
-{% claim(type="framework", id="woh-claim-0002") %}Wheel of Heaven's answer is **yes**: the Anunnaki and the Elohim are the same creator-civilization, remembered in Sumerian and Hebrew traditions.{% end %} That answer is more radical than the mainstream reading, because it treats both corpora as {% wiki(slug="neo-euhemerism") %}memories of physically embodied creators{% end %} rather than metaphors for transcendence. It does not, however, make canonical the reconstruction proposed by Zecharia Sitchin, the popular {% wiki(slug="ancient-astronaut-hypothesis") %}ancient-astronaut{% end %} author. The identity of the beings and the interpretation of the surviving records are separate questions. The first is explicit in the corpus's frame; the second still requires philology, comparison, and restraint.
+{% <claim type="framework" id="woh-claim-0002"> %}Wheel of Heaven's answer is **yes**: the Anunnaki and the Elohim are the same creator-civilization, remembered in Sumerian and Hebrew traditions.{% </claim> %} That answer is more radical than the mainstream reading, because it treats both corpora as {% <wiki slug="neo-euhemerism"> %}memories of physically embodied creators{% </wiki> %} rather than metaphors for transcendence. It does not, however, make canonical the reconstruction proposed by Zecharia Sitchin, the popular {% <wiki slug="ancient-astronaut-hypothesis"> %}ancient-astronaut{% </wiki> %} author. The identity of the beings and the interpretation of the surviving records are separate questions. The first is explicit in the corpus's frame; the second still requires philology, comparison, and restraint.
 
 ## The two records at a glance
 
@@ -50,12 +50,12 @@ Two names sit behind the same recurring question. The Hebrew Bible calls its mak
 |---|---|---|
 | **Source corpus** | Hebrew Bible (from c. 10th–5th c. BCE) | Sumerian and Akkadian texts (attested from the mid-3rd millennium BCE) |
 | **The word** | Plural of *Eloah*; "powerful ones," "those from the sky" | Sumerian *a-nun-na(-k)*, "offspring of the prince" (the sky-god An) |
-| **Number** | A collective; a {% wiki(slug="council-of-the-eternals") %}Council{% end %} of ~700 on the corpus's reading | Conventionally the great gods; later texts count them in the hundreds |
-| **Made humanity** | In {% wiki(slug="eden") %}Eden{% end %}, "in our image," by design | From clay and a slain god's blood, "to bear the labor of the gods" |
-| **Sent a flood** | {% wiki(slug="great-flood") %}Yes — a council decision{% end %} | Yes — a council decision, survivor warned by Enki |
+| **Number** | A collective; a {% <wiki slug="council-of-the-eternals"> %}Council{% </wiki> %} of ~700 on the corpus's reading | Conventionally the great gods; later texts count them in the hundreds |
+| **Made humanity** | In {% <wiki slug="eden"> %}Eden{% </wiki> %}, "in our image," by design | From clay and a slain god's blood, "to bear the labor of the gods" |
+| **Sent a flood** | {% <wiki slug="great-flood"> %}Yes — a council decision{% </wiki> %} | Yes — a council decision, survivor warned by Enki |
 | **On the corpus's reading** | The extraterrestrial creator-civilization, read directly | The same creator-civilization in the Mesopotamian record |
 
-The rows line up more closely than a casual reader expects, and the reason is historical rather than coincidental: {% wiki(slug="genesis") %}the Genesis primeval history{% end %} and the Sumerian primeval history draw on an overlapping stock of Near Eastern material. Mainstream scholarship has recognized the {% wiki(slug="great-flood") %}Flood{% end %} parallel since the British Assyriologist George Smith read the eleventh tablet of {% libref(book="epic-of-gilgamesh") %}Gilgamesh{% end %} to a stunned Society of Biblical Archaeology in 1872. The interesting question is what the parallel *is a parallel to*.
+The rows line up more closely than a casual reader expects, and the reason is historical rather than coincidental: {% <wiki slug="genesis"> %}the Genesis primeval history{% </wiki> %} and the Sumerian primeval history draw on an overlapping stock of Near Eastern material. Mainstream scholarship has recognized the {% <wiki slug="great-flood"> %}Flood{% </wiki> %} parallel since the British Assyriologist George Smith read the eleventh tablet of {% <libref book="epic-of-gilgamesh"> %}Gilgamesh{% </libref> %} to a stunned Society of Biblical Archaeology in 1872. The interesting question is what the parallel *is a parallel to*.
 
 ## What the words actually mean
 
@@ -63,13 +63,13 @@ The philology matters, because most of the popular case rests on a mistranslatio
 
 > "Let us make man in our image, after our likeness."
 >
-> — {% libref(book="genesis-woh", chapter=1, verse=26) %}Genesis 1:26{% end %}
+> — {% <libref book="genesis-woh" chapter={1} verse={26}> %}Genesis 1:26{% </libref> %}
 
-The plural self-address — *naʿăśeh ʾādām beṣalmēnû kidmûtēnû*, "let **us** make humankind in **our** image, according to **our** likeness" — is more significant to the site's {% wiki(slug="plurality-of-gods") %}plurality reading{% end %} than the noun ending by itself. Standard philology establishes the grammatical possibilities; it does not decide whether the speakers are transcendent, symbolic, or physical. "Those from the sky" and "Powerful Ones" are the corpus's interpretive renderings of the beings behind the word, not interchangeable dictionary etymologies.
+The plural self-address — *naʿăśeh ʾādām beṣalmēnû kidmûtēnû*, "let **us** make humankind in **our** image, according to **our** likeness" — is more significant to the site's {% <wiki slug="plurality-of-gods"> %}plurality reading{% </wiki> %} than the noun ending by itself. Standard philology establishes the grammatical possibilities; it does not decide whether the speakers are transcendent, symbolic, or physical. "Those from the sky" and "Powerful Ones" are the corpus's interpretive renderings of the beings behind the word, not interchangeable dictionary etymologies.
 
 *Anunnaki* is where care is most needed. The Sumerian forms are conventionally normalized *Anuna* or *Anunna*; Akkadian texts write *Anunnakū*, *Anunnaku*, and the familiar *Anunnaki*. The divine determinative placed before the name in cuneiform marks the word as divine but was not pronounced. In standard Assyriology the name derives from *a-nun-na*, understood as something close to "offspring of the prince" or "those of princely seed" — often construed as the descendants of **An**, the sky-god. It is a statement of divine rank and lineage. Standard lexical analysis does not parse the final syllable of Akkadian *Anunnaki* as a free-standing Sumerian *ki*, "earth," and the name contains no verb meaning "came." The popular "those who from heaven to earth came" is therefore a modern interpretive gloss, not a translation the source language can bear. The corpus's identification of the Anunnaki with the Elohim does not depend on it.
 
-The Mesopotamian record is also internally layered in a way the slogans flatten. The Anunnaki are not a stable roster. In older material they are the senior gods, while a second collective, the **Igigi** — Akkadian *Igīgū*, of uncertain etymology — performs the labor. In {% libref(book="atrahasis") %}Atra-ḫasīs{% end %} it is the Igigi who revolt against digging the rivers, and humanity is created precisely to take over that toil. By the time of {% libref(book="enuma-elish") %}Enūma eliš{% end %} the Anunnaki are divided by the hundreds between heaven and the underworld, and in still later texts they drift toward a chthonic association. The terms overlap in some compositions and oppose one another in others; neither names a roster that remained fixed for two thousand years. Thorkild Jacobsen, a Danish Assyriologist and historian of Mesopotamian religion, tracks this drift across periods. Any honest comparison has to compare against a moving target, not a fixed pantheon.
+The Mesopotamian record is also internally layered in a way the slogans flatten. The Anunnaki are not a stable roster. In older material they are the senior gods, while a second collective, the **Igigi** — Akkadian *Igīgū*, of uncertain etymology — performs the labor. In {% <libref book="atrahasis"> %}Atra-ḫasīs{% </libref> %} it is the Igigi who revolt against digging the rivers, and humanity is created precisely to take over that toil. By the time of {% <libref book="enuma-elish"> %}Enūma eliš{% </libref> %} the Anunnaki are divided by the hundreds between heaven and the underworld, and in still later texts they drift toward a chthonic association. The terms overlap in some compositions and oppose one another in others; neither names a roster that remained fixed for two thousand years. Thorkild Jacobsen, a Danish Assyriologist and historian of Mesopotamian religion, tracks this drift across periods. Any honest comparison has to compare against a moving target, not a fixed pantheon.
 
 ## The labor of the gods
 
@@ -82,9 +82,9 @@ Where the Mesopotamian material converges most sharply with the corpus is not in
 
 The Akkadian *lullû* is the primeval human to be formed; *dullu* is the imposed labor or corvée, and the poem repeatedly pictures it as a yoke or toil-basket. The lower gods strike; the wise god **Enki**, called **Ea** in Akkadian, proposes a solution; the mother goddess mixes clay with the flesh and blood of a slaughtered god; and human beings are manufactured, in numbers, to carry the labor the gods no longer wish to carry. *Enūma eliš* gives the same account in a Babylonian key — Marduk decrees, and Ea fashions humanity from the blood of Qingu so "that the gods may be at ease." The tablets describe a procedure, with a purpose, a method, and a workforce — closer to an industrial account than to a hymn.
 
-That is the same structural claim the corpus reads out of Genesis: humanity as a made thing, fashioned by a plurality of powerful makers for reasons of their own. The convergence can be read at first hand in the Library edition of [Atrahasis](../../library/atrahasis-woh/), and the Flood convergence in [the Flood was a reset, not a punishment](../the-flood-was-a-reset-not-a-punishment/). Enki's role is the sharpest single point of contact. He is the crafty, humanity-favoring god who, against the council's decision, warns his human client of the coming Flood — the exact narrative function the corpus assigns to the dissenting {% wiki(slug="lucifer") %}Lucifer faction{% end %} among the Elohim, and to the {% wiki(slug="serpent") %}Serpent{% end %} in Eden. The Sumerologist Samuel Noah Kramer's studies of the Enki myths lay out a god who is on humanity's side against his own council. The corpus reads that recurring figure — the maker who breaks ranks to protect the made — as one of the load-bearing convergences between the traditions, not a stray resemblance.
+That is the same structural claim the corpus reads out of Genesis: humanity as a made thing, fashioned by a plurality of powerful makers for reasons of their own. The convergence can be read at first hand in the Library edition of [Atrahasis](../../library/atrahasis-woh/), and the Flood convergence in [the Flood was a reset, not a punishment](../the-flood-was-a-reset-not-a-punishment/). Enki's role is the sharpest single point of contact. He is the crafty, humanity-favoring god who, against the council's decision, warns his human client of the coming Flood — the exact narrative function the corpus assigns to the dissenting {% <wiki slug="lucifer"> %}Lucifer faction{% </wiki> %} among the Elohim, and to the {% <wiki slug="serpent"> %}Serpent{% </wiki> %} in Eden. The Sumerologist Samuel Noah Kramer's studies of the Enki myths lay out a god who is on humanity's side against his own council. The corpus reads that recurring figure — the maker who breaks ranks to protect the made — as one of the load-bearing convergences between the traditions, not a stray resemblance.
 
-{% wiki(slug="comparative-mythology") %}Related myths{% end %} preserve the pattern without sharing the names. The Greek culture-bringer Prometheus steals fire and the technical arts for humanity against Zeus's will; the Indian flood hero Manu is warned before a world-destroying deluge; the Sumerian Ziusudra and Akkadian Atra-ḫasīs and Utnapištim survive Mesopotamian versions of that catastrophe. These are useful comparisons of narrative function — the divine dissenter, the warning, the preserved human line — but resemblance alone does not make Prometheus, Manu, Enki, and Lucifer one individual. The corpus's Enki–Lucifer connection is a canonical reading; the wider parallels describe a recurring mythic type.
+{% <wiki slug="comparative-mythology"> %}Related myths{% </wiki> %} preserve the pattern without sharing the names. The Greek culture-bringer Prometheus steals fire and the technical arts for humanity against Zeus's will; the Indian flood hero Manu is warned before a world-destroying deluge; the Sumerian Ziusudra and Akkadian Atra-ḫasīs and Utnapištim survive Mesopotamian versions of that catastrophe. These are useful comparisons of narrative function — the divine dissenter, the warning, the preserved human line — but resemblance alone does not make Prometheus, Manu, Enki, and Lucifer one individual. The corpus's Enki–Lucifer connection is a canonical reading; the wider parallels describe a recurring mythic type.
 
 ## The Sitchin detour
 
@@ -96,7 +96,7 @@ So the corpus shares Sitchin's identity claim at the collective level — the bi
 
 ## Identity without Sitchin's machinery
 
-At the level of the corpus's canonical frame, the verdict is direct: **the Anunnaki are the Elohim**, the same creator-civilization remembered under a Mesopotamian name. The alternative name registered by the {% wiki(slug="elohim") %}Elohim entry{% end %} is not merely a typological resemblance. It identifies the underlying beings while allowing the two traditions to preserve different names, emphases, and narrative layers.
+At the level of the corpus's canonical frame, the verdict is direct: **the Anunnaki are the Elohim**, the same creator-civilization remembered under a Mesopotamian name. The alternative name registered by the {% <wiki slug="elohim"> %}Elohim entry{% </wiki> %} is not merely a typological resemblance. It identifies the underlying beings while allowing the two traditions to preserve different names, emphases, and narrative layers.
 
 At the level of historical comparison, the argument remains measured. The cuneiform and Hebrew records do not use the same vocabulary, and the tablets alone do not establish Sitchin's reconstructions or identify every deity with a named Eloha. What they provide is a structural series — plural makers, the fashioning of humanity, labor assigned to the made, conflict within the council, a council-decreed Flood, and a dissenter who preserves a human line. Wheel of Heaven reads that series as the Mesopotamian memory of the Elohim. The identity is canonical; the philological and comparative steps remain auditable.
 
@@ -119,15 +119,15 @@ There is no such body in the solar system. In Akkadian, *nibiru* names a crossin
 
 ## Further reading
 
-- The {% wiki(slug="elohim") %}Elohim{% end %} and
-  {% wiki(slug="plurality-of-gods") %}Plurality of Gods{% end %} entries,
+- The {% <wiki slug="elohim"> %}Elohim{% </wiki> %} and
+  {% <wiki slug="plurality-of-gods"> %}Plurality of Gods{% </wiki> %} entries,
   for the reading of the biblical makers this comparison sets against the
   Sumerian record.
 - The Library edition of [Atrahasis](../../library/atrahasis-woh/), for
   the creation-for-labor motif in the primary text itself.
 - [The Flood was a reset, not a punishment](../the-flood-was-a-reset-not-a-punishment/),
-  for the {% wiki(slug="great-flood") %}Flood{% end %} convergence between
+  for the {% <wiki slug="great-flood"> %}Flood{% </wiki> %} convergence between
   the two traditions.
-- The {% wiki(slug="sumerian-king-list") %}Sumerian King List{% end %} and
-  {% wiki(slug="theomachy") %}Theomachy{% end %} entries, for the
+- The {% <wiki slug="sumerian-king-list"> %}Sumerian King List{% </wiki> %} and
+  {% <wiki slug="theomachy"> %}Theomachy{% </wiki> %} entries, for the
   antediluvian frame and the conflict among the makers.

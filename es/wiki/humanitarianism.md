@@ -26,16 +26,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Doctrina socioeconómica raeliana; el segundo de los siete Nuevos Mandamientos que Yahvé transmitió a Vorilhon durante el contacto de diciembre de 1973"
-principal_source = "*El libro que dice la verdad* (Vorilhon, 1974), capítulo sexto (Los nuevos mandamientos), sección titulada «Humanitarismo»"
-core_articulation = "Abolición de la propiedad plena en favor de arrendamientos de cuarenta y nueve años; fin de la herencia más allá de la vivienda familiar; igualdad de oportunidades al nacer combinada con una recompensa basada en el mérito a lo largo de una sola vida"
-scriptural_anchor = "Levítico 25:8-23 (el Jubileo); el ciclo sabático de siete veces siete que produce el año cuadragésimo noveno de liberación; *«The land shall not be sold for ever: for the land is mine; for ye are strangers and sojourners with me»* (Levítico 25:23)"
-position_within_seven_commandments = "Segundo Nuevo Mandamiento; la dimensión de la propiedad y la herencia, junto a la Geniocracia (gobierno), el Gobierno Mundial (coordinación), la Desmilitarización (paz), la Ciencia como Religión (religiosa-cultural), el Cultivo Telepático (cognitiva) y las Aclaraciones Metafísicas (doctrinal)"
-distinguished_from = "El capitalismo (permite la concentración de la riqueza basada en la herencia); el comunismo (que la fuente considera fracasado por falta de incentivos); el humanitarismo corriente (la ética genérica de la ayuda humanitaria, distinta de la doctrina raeliana del Humanitarismo con mayúscula)"
-parallel_contemporary_articulations = "Steiner-Vallentyne left-libertarian school (Hillel Steiner, Peter Vallentyne); Georgism (Henry George); Freiwirtschaft (Silvio Gesell); property-owning democracy (Rawls, Anderson); inheritance-reform scholarship (Piketty); Universal Basic Income (UBI) movement"
-parallel_cross_cultural_traditions = "El Jubileo hebreo (Levítico 25); la comunidad de bienes del cristianismo primitivo (Hechos 2, 4); la propiedad común monástica (benedictina, franciscana); el zakat y el waqf islámicos; la sangha budista; las tradiciones indígenas de propiedad común; las comunas utópicas y el kibutz israelí"
-status_in_framework = "Doctrina socioeconómica raeliana fundacional; uno de los siete Nuevos Mandamientos; una orientación para la Era de Acuario y no una reforma inmediata"
-principal_corpus_treatment = "*El libro que dice la verdad* (Vorilhon, 1974), capítulo sexto: la formulación principal; contextualización posterior dentro del marco más amplio de los Nuevos Mandamientos"
+rows = [
+    ["type", "Doctrina socioeconómica raeliana; el segundo de los siete Nuevos Mandamientos que Yahvé transmitió a Vorilhon durante el contacto de diciembre de 1973"],
+    ["principal_source", "*El libro que dice la verdad* (Vorilhon, 1974), capítulo sexto (Los nuevos mandamientos), sección titulada «Humanitarismo»"],
+    ["core_articulation", "Abolición de la propiedad plena en favor de arrendamientos de cuarenta y nueve años; fin de la herencia más allá de la vivienda familiar; igualdad de oportunidades al nacer combinada con una recompensa basada en el mérito a lo largo de una sola vida"],
+    ["scriptural_anchor", "Levítico 25:8-23 (el Jubileo); el ciclo sabático de siete veces siete que produce el año cuadragésimo noveno de liberación; *«The land shall not be sold for ever: for the land is mine; for ye are strangers and sojourners with me»* (Levítico 25:23)"],
+    ["position_within_seven_commandments", "Segundo Nuevo Mandamiento; la dimensión de la propiedad y la herencia, junto a la Geniocracia (gobierno), el Gobierno Mundial (coordinación), la Desmilitarización (paz), la Ciencia como Religión (religiosa-cultural), el Cultivo Telepático (cognitiva) y las Aclaraciones Metafísicas (doctrinal)"],
+    ["distinguished_from", "El capitalismo (permite la concentración de la riqueza basada en la herencia); el comunismo (que la fuente considera fracasado por falta de incentivos); el humanitarismo corriente (la ética genérica de la ayuda humanitaria, distinta de la doctrina raeliana del Humanitarismo con mayúscula)"],
+    ["parallel_contemporary_articulations", "Steiner-Vallentyne left-libertarian school (Hillel Steiner, Peter Vallentyne); Georgism (Henry George); Freiwirtschaft (Silvio Gesell); property-owning democracy (Rawls, Anderson); inheritance-reform scholarship (Piketty); Universal Basic Income (UBI) movement"],
+    ["parallel_cross_cultural_traditions", "El Jubileo hebreo (Levítico 25); la comunidad de bienes del cristianismo primitivo (Hechos 2, 4); la propiedad común monástica (benedictina, franciscana); el zakat y el waqf islámicos; la sangha budista; las tradiciones indígenas de propiedad común; las comunas utópicas y el kibutz israelí"],
+    ["status_in_framework", "Doctrina socioeconómica raeliana fundacional; uno de los siete Nuevos Mandamientos; una orientación para la Era de Acuario y no una reforma inmediata"],
+    ["principal_corpus_treatment", "*El libro que dice la verdad* (Vorilhon, 1974), capítulo sexto: la formulación principal; contextualización posterior dentro del marco más amplio de los Nuevos Mandamientos"],
+]
 +++
 
 **Humanitarianism** is, in the Wheel of Heaven framework, the Raëlian doctrine
@@ -44,10 +46,10 @@ of property and inheritance — the second of the seven
 [Claude Vorilhon (Raël)](../rael/) during the December 1973 contact at the
 Puy-de-Lassolas crater and that Vorilhon recorded in
 [*The Book Which Tells the Truth*](../../library/the-book-which-tells-the-truth/)
-(1974). {% claim(type="framework", id="woh-claim-0049") %}Its proposal is stark: outright ownership is abolished in favour of
+(1974). {% <claim type="framework" id="woh-claim-0049"> %}Its proposal is stark: outright ownership is abolished in favour of
 forty-nine-year rental tenures, inheritance ends at the family home, and every
 person begins adult life on roughly equal financial footing, free thereafter to
-be rewarded for their own work rather than their parents'.{% end %} The forty-nine-year
+be rewarded for their own work rather than their parents'.{% </claim> %} The forty-nine-year
 term is not arbitrary — it is drawn directly from the Jubilee of Leviticus 25,
 whose cycle of seven sevens the source names as scriptural precedent.
 

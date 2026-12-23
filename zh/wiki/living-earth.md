@@ -26,16 +26,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "基础性宇宙论框架；无限—分形宇宙学—质量效应群组中的生物学一脉"
-basic_premise = "地球以及其他每一颗行星都是字面意义上的活的存在，更广的宇宙在每一个组织尺度上都是活的"
-core_image = "「地球和所有行星一样是活的，而对于人类这一微小的生长物来说，由于质量的巨大差异造成的时间滞后，很难察觉这一点，这使你们无法感知它的搏动」（耶和华，见《外星人带我去他们的行星》）"
-position_in_framework = "宇宙论群组中的生物学一脉：无限、分形宇宙学与质量效应在结构上所描述的，活的地球将其解读为字面意义上的活物"
-relationship_to_mass_effect = "质量效应解释了我们为何无法感知地球的生命：地球与人类之间在质量与时间上的差距，就如同我们与自己身体中的原子之间的差距"
-relationship_to_fractal_cosmology = "分形宇宙学提供了嵌套的自相似结构——宇宙的每一个尺度都容纳着活的存在，而其自身的组成部分又是活的存在，无穷无尽"
-relationship_to_gaia_hypothesis = "在结构上接近洛夫洛克的盖亚假说，且雷尔派的表述与其早期著作同时期；但活的地球主张的是字面意义上的有机体地位（强盖亚），并将其扩展到所有行星和每一个尺度"
-distinguished_from = "比喻性的「活的地球」修辞（此处的主张是字面意义上的）；弱盖亚（系统层面的自我调节，而非字面意义上的有机体）；泛心论（以意识为基础，而非生物性的）；拟人化的大地女神宗教（这一主张是生物学的，而非崇拜性的）"
-status_in_source_material = "由耶和华在《外星人带我去他们的行星》（1975）的 「既无神，亦无魂」一节中直接陈述"
-principal_text = "《外星人带我去他们的行星》（1975），「既无神，亦无魂」；《揭示真相之书》（1974），「人类：宇宙之病」"
+rows = [
+    ["type", "基础性宇宙论框架；无限—分形宇宙学—质量效应群组中的生物学一脉"],
+    ["basic_premise", "地球以及其他每一颗行星都是字面意义上的活的存在，更广的宇宙在每一个组织尺度上都是活的"],
+    ["core_image", "「地球和所有行星一样是活的，而对于人类这一微小的生长物来说，由于质量的巨大差异造成的时间滞后，很难察觉这一点，这使你们无法感知它的搏动」（耶和华，见《外星人带我去他们的行星》）"],
+    ["position_in_framework", "宇宙论群组中的生物学一脉：无限、分形宇宙学与质量效应在结构上所描述的，活的地球将其解读为字面意义上的活物"],
+    ["relationship_to_mass_effect", "质量效应解释了我们为何无法感知地球的生命：地球与人类之间在质量与时间上的差距，就如同我们与自己身体中的原子之间的差距"],
+    ["relationship_to_fractal_cosmology", "分形宇宙学提供了嵌套的自相似结构——宇宙的每一个尺度都容纳着活的存在，而其自身的组成部分又是活的存在，无穷无尽"],
+    ["relationship_to_gaia_hypothesis", "在结构上接近洛夫洛克的盖亚假说，且雷尔派的表述与其早期著作同时期；但活的地球主张的是字面意义上的有机体地位（强盖亚），并将其扩展到所有行星和每一个尺度"],
+    ["distinguished_from", "比喻性的「活的地球」修辞（此处的主张是字面意义上的）；弱盖亚（系统层面的自我调节，而非字面意义上的有机体）；泛心论（以意识为基础，而非生物性的）；拟人化的大地女神宗教（这一主张是生物学的，而非崇拜性的）"],
+    ["status_in_source_material", "由耶和华在《外星人带我去他们的行星》（1975）的 「既无神，亦无魂」一节中直接陈述"],
+    ["principal_text", "《外星人带我去他们的行星》（1975），「既无神，亦无魂」；《揭示真相之书》（1974），「人类：宇宙之病」"],
+]
 +++
 
 **Living Earth** is the Wheel of Heaven corpus's name for a claim the Raëlian
@@ -73,8 +75,8 @@ The reason is the [Mass Effect](../mass-effect/): "Time is, in fact, inversely
 proportional to the mass, or rather to the level of the form of life." A being as
 massive as the Earth lives far more slowly than we do — a single "palpitation"
 might span centuries — so its life is invisible to us for the same reason a red
-blood cell cannot register that it belongs to a person. {% claim(type="speculative", id="woh-claim-0025") %}We stand to the Earth as
-the cells of our body stand to us.{% end %} The absence of any perceptible heartbeat is
+blood cell cannot register that it belongs to a person. {% <claim type="speculative" id="woh-claim-0025"> %}We stand to the Earth as
+the cells of our body stand to us.{% </claim> %} The absence of any perceptible heartbeat is
 exactly what the framework predicts, not evidence against it.
 
 The Earth is one case of a general claim. "Everything in the universe is alive,"
@@ -185,7 +187,7 @@ The strong-Gaia version of the idea drew sharp criticism from neo-Darwinian
 biologists, who argued that natural selection acts on competing individuals and
 genes, not on a single planet that has no population to be selected among and no
 lineage of rival variants. Earth-system science kept the regulatory insight and
-dropped the organism. The corpus's {% wiki(slug="macrobiology") %}macrobiology{% end %}
+dropped the organism. The corpus's {% <wiki slug="macrobiology"> %}macrobiology{% </wiki> %}
 entry answers this objection directly, arguing that the canon supplies exactly what
 the critics find missing — a population of created worlds under a «natural
 selection, on the cosmic scale».

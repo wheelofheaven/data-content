@@ -15,7 +15,7 @@ cta_label = "Die Zeitleiste öffnen"
 
 ## Eine Hypothese, genau gelesen
 
-Wheel of Heaven ist eine einzige, durchgehaltene Lesart der Schöpfungstraditionen der antiken Welt, zusammengehalten von einer Arbeitshypothese: {% claim(type="framework", id="woh-claim-0001") %}dass die Wesen, die die hebräische Bibel [*Elohim*](/de/wiki/elohim/) nennt — ein der Form nach pluralisches Substantiv, das die Übersetzung lange zum singularen „Gott" verflacht hat —, eine kleine, technologisch fortgeschrittene menschliche Zivilisation von anderswo waren, die zur Erde kam, sie vorbereitete, das Leben hier gestaltete und ein Zeugnis dieser Arbeit in den religiösen Texten hinterließ.{% end %}
+Wheel of Heaven ist eine einzige, durchgehaltene Lesart der Schöpfungstraditionen der antiken Welt, zusammengehalten von einer Arbeitshypothese: {% <claim type="framework" id="woh-claim-0001"> %}dass die Wesen, die die hebräische Bibel [*Elohim*](/de/wiki/elohim/) nennt — ein der Form nach pluralisches Substantiv, das die Übersetzung lange zum singularen „Gott" verflacht hat —, eine kleine, technologisch fortgeschrittene menschliche Zivilisation von anderswo waren, die zur Erde kam, sie vorbereitete, das Leben hier gestaltete und ein Zeugnis dieser Arbeit in den religiösen Texten hinterließ.{% </claim> %}
 
 Dieser Satz ist alles, worum das Projekt einen Leser bittet, es in Betracht zu ziehen. Alles Übrige — die zwölf Zeitalter, die vergleichende Mythologie, die philologischen Einzelheiten, die [präzessionale](/de/wiki/precession/) Chronologie — ist die Ausarbeitung dieser einen Hypothese an den überlieferten Belegen. Die Methode ist die Disziplin, die diese Ausarbeitung redlich hält: wie die Lesart gerahmt ist, woraus sie liest und wie sie den Unterschied markiert zwischen dem, was eine Quelle sagt, und dem, was das Projekt daraus folgert.
 
@@ -51,10 +51,10 @@ Die Voraussetzungen des Rahmens, also die als *Rahmen* gekennzeichneten Aussagen
 
 Das konkreteste Instrument der Methode ist das Etikett an der einzelnen Aussage. Zentrale Aussagen sind im Text unterstrichen, mit einem kleinen Punkt, der eine Notiz öffnet, und jede ist als eine von vier Arten gekennzeichnet:
 
-- {{ claim_badge(type="direct") }} — die Aussage ist in einer Primärquelle ausdrücklich und im etablierten Verständnis unstrittig: eine textliche Tatsache, eine astronomische Tatsache, eine schlichte Beschreibung der eigenen Methode des Projekts.
-- {{ claim_badge(type="framework") }} — die Aussage ist eine grundlegende Voraussetzung der Wheel-of-Heaven-Lesart, ausdrücklich im raëlianischen Kanon, aber von der etablierten Wissenschaft nicht anerkannt. Die Elohim-Hypothese selbst gehört hierher.
-- {{ claim_badge(type="inferred") }} — die Aussage ist eine vernünftige Lesart einer Quelle, nicht wörtlich formuliert, aber mit ihr vereinbar.
-- {{ claim_badge(type="speculative") }} — die Aussage ist eine interpretative Synthese, die über das hinausgeht, was irgendeine einzelne Quelle aussagt.
+- {{ <claim_badge type="direct" /> }} — die Aussage ist in einer Primärquelle ausdrücklich und im etablierten Verständnis unstrittig: eine textliche Tatsache, eine astronomische Tatsache, eine schlichte Beschreibung der eigenen Methode des Projekts.
+- {{ <claim_badge type="framework" /> }} — die Aussage ist eine grundlegende Voraussetzung der Wheel-of-Heaven-Lesart, ausdrücklich im raëlianischen Kanon, aber von der etablierten Wissenschaft nicht anerkannt. Die Elohim-Hypothese selbst gehört hierher.
+- {{ <claim_badge type="inferred" /> }} — die Aussage ist eine vernünftige Lesart einer Quelle, nicht wörtlich formuliert, aber mit ihr vereinbar.
+- {{ <claim_badge type="speculative" /> }} — die Aussage ist eine interpretative Synthese, die über das hinausgeht, was irgendeine einzelne Quelle aussagt.
 
 Ein Etikett gehört zu einer Aussage, nicht zur Seite. Lange Seiten enthalten Aussagen verschiedener Art; deshalb wird jede dort gekennzeichnet, wo sie auftritt, und der Text schreibt sie je nach Fall der Quelle, der Forschung oder der Lesart von Wheel of Heaven zu. Nicht jeder Satz trägt ein Etikett, nur diejenigen, auf denen die Argumentation ruht.
 

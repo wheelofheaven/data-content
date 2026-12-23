@@ -28,16 +28,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Unidad analítica técnica del método antropológico-estructural de Claude Lévi-Strauss para el estudio del mito; también término popular más amplio para los motivos mitológicos interculturales recurrentes"
-coined_by = "Claude Lévi-Strauss (1908-2009), antropólogo estructuralista francés"
-principal_articulation = "Lévi-Strauss, «The Structural Study of Myth» (*Journal of American Folklore*, 1955), incorporado a *Antropología estructural* (1958); desarrollado a lo largo de *Mitológicas* (4 vols., 1964-1971)"
-linguistic_analogy = "Mitema : mito :: fonema : lengua; el mitema es la unidad relacional, no el contenido aislado"
-principal_methodology = "Análisis entre variantes: reunir múltiples variantes de un mito en distintos contextos culturales, identificar los elementos relacionales recurrentes (mitemas) y disponerlos en columnas para revelar las relaciones estructurales subyacentes (por lo general oposiciones binarias y sus mediaciones)"
-canonical_example = "El mito de Edipo, analizado en «The Structural Study of Myth» en cuatro columnas: (1) relaciones de parentesco sobrevaloradas; (2) relaciones de parentesco infravaloradas; (3) negación del origen autóctono del hombre; (4) persistencia del origen autóctono del hombre"
-broader_popular_usage = "Cualquier elemento narrativo recurrente (motivo, tipo de personaje, patrón narrativo) que aparece en múltiples culturas; en este uso, prácticamente intercambiable con «motivo mitológico»"
-corpus_position = "Trabaja tanto con el sentido estrictamente levistraussiano como con el sentido popular más amplio; el compromiso metodológico del corpus es con el reconocimiento de patrones interculturales y no con una escuela metodológica concreta; el concepto de mitema es una herramienta entre varias dentro del trabajo más amplio de Mitología comparada"
-distinguished_from = "El motivo (el concepto de catalogación más amplio de Stith Thompson); el tipo de cuento (el concepto de tipo narrativo de Aarne-Thompson-Uther); el arquetipo (el concepto junguiano de patrón psicológico); la función narrativa (el concepto narrativo-estructural de Propp); el narrema (el concepto narratológico paralelo de Eugene Dorfman)"
-status_in_framework = "Término técnico metodológico dentro del trabajo más amplio de Mitología comparada; con referencia cruzada a la entrada [Mitología comparada](../comparative-mythology/) para el trabajo disciplinar más amplio"
+rows = [
+    ["type", "Unidad analítica técnica del método antropológico-estructural de Claude Lévi-Strauss para el estudio del mito; también término popular más amplio para los motivos mitológicos interculturales recurrentes"],
+    ["coined_by", "Claude Lévi-Strauss (1908-2009), antropólogo estructuralista francés"],
+    ["principal_articulation", "Lévi-Strauss, «The Structural Study of Myth» (*Journal of American Folklore*, 1955), incorporado a *Antropología estructural* (1958); desarrollado a lo largo de *Mitológicas* (4 vols., 1964-1971)"],
+    ["linguistic_analogy", "Mitema : mito :: fonema : lengua; el mitema es la unidad relacional, no el contenido aislado"],
+    ["principal_methodology", "Análisis entre variantes: reunir múltiples variantes de un mito en distintos contextos culturales, identificar los elementos relacionales recurrentes (mitemas) y disponerlos en columnas para revelar las relaciones estructurales subyacentes (por lo general oposiciones binarias y sus mediaciones)"],
+    ["canonical_example", "El mito de Edipo, analizado en «The Structural Study of Myth» en cuatro columnas: (1) relaciones de parentesco sobrevaloradas; (2) relaciones de parentesco infravaloradas; (3) negación del origen autóctono del hombre; (4) persistencia del origen autóctono del hombre"],
+    ["broader_popular_usage", "Cualquier elemento narrativo recurrente (motivo, tipo de personaje, patrón narrativo) que aparece en múltiples culturas; en este uso, prácticamente intercambiable con «motivo mitológico»"],
+    ["corpus_position", "Trabaja tanto con el sentido estrictamente levistraussiano como con el sentido popular más amplio; el compromiso metodológico del corpus es con el reconocimiento de patrones interculturales y no con una escuela metodológica concreta; el concepto de mitema es una herramienta entre varias dentro del trabajo más amplio de Mitología comparada"],
+    ["distinguished_from", "El motivo (el concepto de catalogación más amplio de Stith Thompson); el tipo de cuento (el concepto de tipo narrativo de Aarne-Thompson-Uther); el arquetipo (el concepto junguiano de patrón psicológico); la función narrativa (el concepto narrativo-estructural de Propp); el narrema (el concepto narratológico paralelo de Eugene Dorfman)"],
+    ["status_in_framework", "Término técnico metodológico dentro del trabajo más amplio de Mitología comparada; con referencia cruzada a la entrada [Mitología comparada](../comparative-mythology/) para el trabajo disciplinar más amplio"],
+]
 +++
 
 **Mytheme** is, in its strict technical sense, the principal analytical unit of **Claude Lévi-Strauss**'s structural-anthropological method for the study of myth. Lévi-Strauss articulated the concept principally in "The Structural Study of Myth" (*Journal of American Folklore*, 1955; subsequently incorporated as chapter eleven of *Structural Anthropology*, 1958) and developed it across the four-volume *Mythologiques* (1964-1971).

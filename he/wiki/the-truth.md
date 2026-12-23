@@ -26,14 +26,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "פרק היסוד של *הספר המגלה את האמת* (1974); שמה של המסגרת למציאות ההיסטורית המשוחזרת שנשמרה בצורה מיסטית במסורות הדתיות"
-principal_source_anchor = "*Le Livre qui dit la vérité* (*הספר המגלה את האמת*, 1974), הפרק 'האמת' — טקסט המקור המייסד של וורילון"
-framework_definition = "המציאות ההיסטורית שבבסיס — האלוהים, עבודתם על כדור הארץ לאורך העידנים הפרצסיוניים ורגעי המגע שהמסורות הדתיות מתעדות — שנשמרה אך הוצגה באופן מיסטי, וניתנת לשחזור באמצעות קריאה אטימולוגית ורציונלית של טקסטי המקור"
-methodological_framework = "האטימולוגיה של וורילון כ'מדע האמת' (שחזור המשמעות המקורית של אוצר המילים הדתי); ארבעת התנאים של ז'אן סנדי לקריאת התנ״ך (להכיר את התנ״ך; להכיר את האפשרויות והמגבלות של טיסה בחלל; לשלוט בביולוגיה / פרהיסטוריה / היסטוריה / אבולוציה עדכניות; לסרב ל'הסבר באמצעות הבלתי מוסבר')"
-distinguished_from = "תאוריות פילוסופיות של האמת (התאמה, קוהרנטיות, פרגמטיסטית, דפלציונית), המנתחות מהי אמת; כאן 'האמת' מציינת תוכן היסטורי מסוים, לא קטגוריה אפיסטמולוגית. נבדלת גם ממסגורים פופולריים של 'תנועת האמת', ומהתגלות חדשה — המסגרת ממקמת את עצמה כשיקום."
-self_positioning = "שיקום ולא התגלות חדשה — הרכבה מחדש של מה שהמסורות שימרו, ולא קבלת תוכן חדש"
-status_in_framework = "יסודי; ליבת טקסט המקור של הראליזם ותיאור הקורפוס של מה שהוא משחזר"
-principal_corpus_treatment = "*Le Livre qui dit la vérité* (וורילון, 1974); *Ces dieux qui firent le ciel et la terre* (1969) ו־*L'ère du Verseau* (1970) של ז'אן סנדי, לעניין השיטה"
+rows = [
+    ["type", "פרק היסוד של *הספר המגלה את האמת* (1974); שמה של המסגרת למציאות ההיסטורית המשוחזרת שנשמרה בצורה מיסטית במסורות הדתיות"],
+    ["principal_source_anchor", "*Le Livre qui dit la vérité* (*הספר המגלה את האמת*, 1974), הפרק 'האמת' — טקסט המקור המייסד של וורילון"],
+    ["framework_definition", "המציאות ההיסטורית שבבסיס — האלוהים, עבודתם על כדור הארץ לאורך העידנים הפרצסיוניים ורגעי המגע שהמסורות הדתיות מתעדות — שנשמרה אך הוצגה באופן מיסטי, וניתנת לשחזור באמצעות קריאה אטימולוגית ורציונלית של טקסטי המקור"],
+    ["methodological_framework", "האטימולוגיה של וורילון כ'מדע האמת' (שחזור המשמעות המקורית של אוצר המילים הדתי); ארבעת התנאים של ז'אן סנדי לקריאת התנ״ך (להכיר את התנ״ך; להכיר את האפשרויות והמגבלות של טיסה בחלל; לשלוט בביולוגיה / פרהיסטוריה / היסטוריה / אבולוציה עדכניות; לסרב ל'הסבר באמצעות הבלתי מוסבר')"],
+    ["distinguished_from", "תאוריות פילוסופיות של האמת (התאמה, קוהרנטיות, פרגמטיסטית, דפלציונית), המנתחות מהי אמת; כאן 'האמת' מציינת תוכן היסטורי מסוים, לא קטגוריה אפיסטמולוגית. נבדלת גם ממסגורים פופולריים של 'תנועת האמת', ומהתגלות חדשה — המסגרת ממקמת את עצמה כשיקום."],
+    ["self_positioning", "שיקום ולא התגלות חדשה — הרכבה מחדש של מה שהמסורות שימרו, ולא קבלת תוכן חדש"],
+    ["status_in_framework", "יסודי; ליבת טקסט המקור של הראליזם ותיאור הקורפוס של מה שהוא משחזר"],
+    ["principal_corpus_treatment", "*Le Livre qui dit la vérité* (וורילון, 1974); *Ces dieux qui firent le ciel et la terre* (1969) ו־*L'ère du Verseau* (1970) של ז'אן סנדי, לעניין השיטה"],
+]
 +++
 
 **The Truth** (French *la Vérité*; Hebrew אֱמֶת, *emet*) is the opening chapter
@@ -73,9 +75,9 @@ without turning it back into myth.
 Its through-line is that the Bible is a human record of contact, garbled by the
 limits of the people who preserved it. The plural noun *Elohim*, conventionally
 rendered "God," is read as a genuine plural — a group, "those who came from the
-sky" — rather than a single deity. {% claim(type="framework", id="woh-claim-0039") %}The Genesis creation days become a compressed
+sky" — rather than a single deity. {% <claim type="framework" id="woh-claim-0039"> %}The Genesis creation days become a compressed
 account of deliberate biological work: a team synthesising plants, animals, and
-finally humanity "in their own image," in laboratories, on a young Earth.{% end %} Adam
+finally humanity "in their own image," in laboratories, on a young Earth.{% </claim> %} Adam
 and Eve are the first successful human results. The tree of knowledge is the
 scientific understanding the creators debated sharing; the Serpent is the faction
 that shared it. The expulsion from the garden is the creators withdrawing the new

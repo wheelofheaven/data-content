@@ -116,10 +116,10 @@ l'âge du bronze ; et à quoi ressemblent les entrées les plus tenaces de
 l'index lorsqu'on les lit ensemble, comme un ensemble. La recherche
 dominante dispose d'explications sérieuses de la récurrence, et elles
 recevront ici tout leur poids. Le cadre de
-{% wiki(slug="wheel-of-heaven") %}Wheel of
-Heaven{% end %} ajoute ensuite une lecture supplémentaire — que la
+{% <wiki slug="wheel-of-heaven"> %}Wheel of
+Heaven{% </wiki> %} ajoute ensuite une lecture supplémentaire — que la
 régularité se comporte comme l'archive endommagée d'un contact avec les
-{% wiki(slug="elohim") %}Élohim{% end %} — et cette lecture sera
+{% <wiki slug="elohim"> %}Élohim{% </wiki> %} — et cette lecture sera
 argumentée plutôt que présupposée, ses limites énoncées clairement.
 
 ## Le plus petit élément qui persiste
@@ -144,7 +144,7 @@ Sa réponse fut la classification. Travaillant d'abord comme réviseur du
 registre des contes types du folkloriste finlandais Antti Aarne —
 l'ancêtre de ce que l'on cite aujourd'hui comme l'index
 Aarne–Thompson–Uther —, Thompson conclut que les intrigues entières
-étaient une unité trop grossière.{{ footnote(id="1") }}
+étaient une unité trop grossière.{{ <footnote id="1" /> }}
 Les contes se dissolvent et se recombinent ; ce qui persiste est plus
 petit. Il appela l'unité persistante un *motif* et la définit avec une
 simplicité qu'on n'a jamais améliorée : « le plus petit élément d'un
@@ -203,7 +203,7 @@ l'œuvre du créateur » (A60). Le déluge (A1010) porte l'une des plus
 longues listes d'attestations de tout l'index, couvrant, dans les
 propres références de Thompson, l'Irlande, la Grèce, l'Égypte, la
 Perse, l'Inde, la Chine, la Corée, la Sibérie, la Polynésie, Hawaï, les
-Eskimos, les Mayas et une douzaine de peuples sud-américains.{{ footnote(id="2") }}
+Eskimos, les Mayas et une douzaine de peuples sud-américains.{{ <footnote id="2" /> }}
 L'homme est fait d'argile en A1241. Les dieux enseignent aux hommes
 tout ce qu'ils savent en A1404. Et en A580 se tient l'entrée qui
 devrait faire marquer un temps d'arrêt à tout lecteur de ce projet :
@@ -230,7 +230,7 @@ des temps ». Son argument scandalisa la corporation. Disséminés dans les
 Psaumes, Job et les prophètes, observait Gunkel, se trouvent des
 fragments poétiques dans lesquels Yahvé combat un monstre marin —
 appelé Léviathan dans certains passages,
-{% wiki(slug="leviathan") %}Rahab{% end %} dans d'autres, « le dragon »
+{% <wiki slug="leviathan"> %}Rahab{% </wiki> %} dans d'autres, « le dragon »
 ou simplement « la Mer » dans d'autres encore — et ces fragments ne sont
 pas de la décoration. Ce sont les débris d'un mythe de combat complet,
 plus ancien qu'Israël, dans lequel un dieu instaure le monde ordonné en
@@ -270,15 +270,15 @@ et démontra deux choses. La première est que Gunkel avait raison sur
 l'héritage et tort sur le prêteur : l'imagerie est cananéenne, non
 babylonienne. Le texte probant est un sarcasme adressé à Baal dans le
 cycle de Baal, où la Mort rappelle au dieu de l'orage sa plus grande
-victoire :{{ footnote(id="3") }}
+victoire :{{ <footnote id="3" /> }}
 
-{% library(book="baal-cycle-woh", chapter=5, verse=1) %}
+{% <library book="baal-cycle-woh" chapter={5} verse={1}> %}
 Parce que tu as frappé Léviathan, le serpent fuyard, (et) anéanti le
 serpent tortueux, le tyran aux sept têtes, les cieux s'échaufferont
 (et) brilleront.
-{% end %}
+{% </library> %}
 
-Placez à côté l'oracle d'{% libref(book="isaiah", chapter=27, verse=1) %}Isaïe 27:1{% end %},
+Placez à côté l'oracle d'{% <libref book="isaiah" chapter={27} verse={1}> %}Isaïe 27:1{% </libref> %},
 composé une bonne partie d'un millénaire après l'incendie d'Ougarit :
 
 > En ce jour-là, le Seigneur frappera de son épée dure, grande et
@@ -292,15 +292,15 @@ tortueux » — à travers environ mille ans et un changement de langue, de
 religion et d'empire. Day poussa la philologie plus loin : le mot
 hébreu rendu par « tortueux », *ʿăqallātōn*, n'apparaît nulle part
 ailleurs dans toute la Bible hébraïque, et son cognat exact occupe la
-position correspondante dans la ligne ougaritique.{{ footnote(id="4") }} Une formule poétique avait
+position correspondante dans la ligne ougaritique.{{ <footnote id="4" /> }} Une formule poétique avait
 été transmise intacte, syllabe par syllabe, à travers des siècles où
 aucun scribe n'aurait pu en connaître l'origine. Les sept têtes ont
 voyagé elles aussi : la déesse Anat se vante d'avoir frappé « le
-serpent tortueux, le tyran aux sept têtes », et le {% libref(book="psalms", chapter=74, verse=14) %}Psaume 74{% end %}
+serpent tortueux, le tyran aux sept têtes », et le {% <libref book="psalms" chapter={74} verse={14}> %}Psaume 74{% </libref> %}
 se souvient encore du pluriel — « tu as écrasé les *têtes* du
 Léviathan » —, tandis que le dragon d'Apocalypse 12, à l'autre bout du
 corpus biblique, refait surface avec ses sept têtes toujours en place.
-En {% libref(book="job", chapter=26, verse=13) %}Job 26:13{% end %},
+En {% <libref book="job" chapter={26} verse={13}> %}Job 26:13{% </libref> %},
 la vieille formule passe en un éclair dans une doxologie : « sa main
 transperce le serpent fuyard ».
 
@@ -334,7 +334,7 @@ lecture de Batto, construit à partir de la tradition babylonienne plus
 ancienne d'*Atrahasis* — une première humanité qui est un prototype
 expérimental plutôt qu'une conception achevée, un empiétement sur les
 prérogatives divines, un créateur qui doit décider quoi faire de la
-créature.{{ footnote(id="5") }}
+créature.{{ <footnote id="5" /> }}
 L'auteur sacerdotal de Genèse 1, composant au milieu des ruines de
 l'exil babylonien, répondit à l'*Enuma Elish* sur son propre terrain —
 un récit de création dans lequel l'abîme (hébreu *təhôm*, cousin
@@ -406,20 +406,20 @@ est la projection : le ciel imaginé comme une cour royale parce que les
 cours étaient le gouvernement que les gens connaissaient. La lecture du
 cadre, énoncée dans la voix directe du canon lui-même : la pluralité
 est le souvenir d'une administration. Le canon raëlien nomme
-l'instance — {% libref(book="the-book-which-tells-the-truth", chapter=7, verse=56) %}Yahvé préside le Conseil des Éternels{% end %} —
+l'instance — {% <libref book="the-book-which-tells-the-truth" chapter={7} verse={56}> %}Yahvé préside le Conseil des Éternels{% </libref> %} —
 et le projet lit les scènes de conseil du Psaume 82, d'Ougarit et de
 Nippur comme la même institution vue à travers des mémoires nationales
 différentes : une pluralité organisée, avec rang, décret, dissidence et
-{% wiki(slug="council-of-the-eternals") %}procès-verbaux tenus{% end %}.
+{% <wiki slug="council-of-the-eternals"> %}procès-verbaux tenus{% </wiki> %}.
 
 **Les dieux divisés.** À l'intérieur du conseil, les traditions se
 souviennent de factions. Le modèle ancien le plus net est le couple
 mésopotamien
-{% wiki(slug="plurality-of-gods") %}Enki et Enlil{% end %} : Enki,
+{% <wiki slug="plurality-of-gods"> %}Enki et Enlil{% </wiki> %} : Enki,
 l'artisan de l'humanité, gardien des *me* — les arts de la civilisation
 — et protecteur récidiviste de la créature qu'il a faite ; Enlil,
 l'exécutif qui décrète la peste, la famine et finalement le déluge
-lorsque le bruit des hommes devient insupportable.{{ footnote(id="6") }} Le même plan de table
+lorsque le bruit des hommes devient insupportable.{{ <footnote id="6" /> }} Le même plan de table
 revient sous d'autres noms : Prométhée contre Zeus, le donneur de feu
 contre l'exécutif céleste ; le serpent d'Éden contre les Élohim qui
 interdisent l'arbre ; les Veilleurs de 1 Hénoch contre le ciel qui les
@@ -432,7 +432,7 @@ cadre le lit comme de la politique : le canon décrit une équipe de
 créateurs divisée précisément le long de cette ligne de fracture, une
 faction des propres scientifiques des Élohim qui prit le parti de sa
 création et fut exilée pour cela —
-{% libref(book="the-book-which-tells-the-truth", chapter=2, verse=28) %}le serpent d'Éden, dans le récit du canon, désigne cette faction{% end %} —
+{% <libref book="the-book-which-tells-the-truth" chapter={2} verse={28}> %}le serpent d'Éden, dans le récit du canon, désigne cette faction{% </libref> %} —
 et selon cette lecture la récurrence de la scène de l'instructeur
 contre l'exécutif est un seul conflit remémoré depuis de nombreux
 points de vue. L'assertion comparative reste prudente : Prométhée n'est
@@ -440,8 +440,8 @@ pas Enki, et les propres règles éditoriales de ce projet interdisent
 l'équation. L'assertion porte sur une homologie fonctionnelle — la même
 *fonction* qui revient — et c'est la fonction qui demande à être
 expliquée. Le terme du projet pour l'ensemble du groupe est
-{% wiki(slug="theomachy") %}Théomachie{% end %}, et l'entrée
-{% wiki(slug="serpentine-rebellion") %}Rébellion serpentine{% end %}
+{% <wiki slug="theomachy"> %}Théomachie{% </wiki> %}, et l'entrée
+{% <wiki slug="serpentine-rebellion"> %}Rébellion serpentine{% </wiki> %}
 porte le détail interne du canon.
 
 **Le Déluge et le survivant averti.** A1010 — « Déluge. Inondation du
@@ -453,11 +453,11 @@ sont préservés*, plus A1006.1, *nouvelle race issue d'un seul couple
 après la calamité mondiale*. Assemblés, ces cinq numéros forment une
 intrigue : un jugement décrété d'en haut, une lignée avertie, un
 vaisseau de préservation, un monde repeuplé. L'intrigue court
-d'{% libref(book="atrahasis", chapter=3, verse=1) %}Atrahasis{% end %}
+d'{% <libref book="atrahasis" chapter={3} verse={1}> %}Atrahasis{% </libref> %}
 et de Ziusudra dans la
-{% libref(book="eridu-genesis", chapter=1, verse=1) %}Genèse d'Éridou{% end %}
+{% <libref book="eridu-genesis" chapter={1} verse={1}> %}Genèse d'Éridou{% </libref> %}
 à Uta-napishti dans la
-{% libref(book="epic-of-gilgamesh", chapter=11, verse=1) %}onzième tablette de Gilgamesh{% end %},
+{% <libref book="epic-of-gilgamesh" chapter={11} verse={1}> %}onzième tablette de Gilgamesh{% </libref> %},
 puis à Noé, Deucalion et Manu. Deux traits des plus anciennes versions
 méritent plus d'attention qu'on ne leur en accorde d'ordinaire. La
 décision de noyer le monde est une décision de *conseil* — emportée en
@@ -472,11 +472,11 @@ doit faire faire les deux au même Dieu, et les coutures se voient —
 c'est le sujet de l'Explicatif compagnon de ce projet,
 [Le Déluge fut une réinitialisation, non un châtiment](/fr/articles/the-flood-was-a-reset-not-a-punishment/),
 et du propre récit du Déluge du canon en
-{% libref(book="the-book-which-tells-the-truth", chapter=2, verse=58) %}TBWTT 2:58{% end %}.
+{% <libref book="the-book-which-tells-the-truth" chapter={2} verse={58}> %}TBWTT 2:58{% </libref> %}.
 La lecture du cadre suit directement le canon : une réinitialisation
 civilisationnelle maîtrisée, ordonnée par le conseil, subvertie de
 l'intérieur par la faction qui avait créé l'humanité — avec
-{% wiki(slug="noahs-ark") %}l'arche{% end %} remémorée comme l'enceinte
+{% <wiki slug="noahs-ark"> %}l'arche{% </wiki> %} remémorée comme l'enceinte
 de préservation d'A1005.2, « seuls les meilleurs types préservés ».
 
 **Le serpent qui donne la connaissance.** Thompson classe la scène
@@ -501,8 +501,8 @@ s'était réservé — la connaissance, la guérison, la civilisation — et
 qui en subit les conséquences. Cette fonction, selon le récit du
 canon, était réelle et tenue par la faction exilée des créateurs ; les
 entrées
-{% wiki(slug="serpent") %}Serpent{% end %} et
-{% wiki(slug="tree-of-the-knowledge-of-good-and-evil") %}Arbre de la connaissance{% end %}
+{% <wiki slug="serpent"> %}Serpent{% </wiki> %} et
+{% <wiki slug="tree-of-the-knowledge-of-good-and-evil"> %}Arbre de la connaissance{% </wiki> %}
 portent la lecture en entier.
 
 **La guerre au ciel.** A162, *conflits des dieux* ; A162.1, *combat
@@ -517,7 +517,7 @@ politique figée en liturgie : le panthéon des vaincus devenant les
 démons du vainqueur. La lecture du cadre est de nouveau celle du canon,
 énoncée directement : le conflit entre les Élohim et leurs factions
 fait partie du souvenir transmis —
-{% wiki(slug="elohimian-space-wars") %}l'entrée du projet sur les guerres{% end %}
+{% <wiki slug="elohimian-space-wars"> %}l'entrée du projet sur les guerres{% </wiki> %}
 rassemble le matériau — et la persistance de la scène de la guerre au
 ciel dans des traditions sans lien est lue comme les expositions
 multiples d'une même photographie. La prudence comparative vaut ici
@@ -541,7 +541,7 @@ couvre le ciel avec une moitié d'elle. La lecture du cadre, et sa
 relation avec le motif du serpent instructeur juste au-dessus, est
 développée dans l'Explicatif du projet consacré à Paul Wallis,
 [L'archidiacre et le dragon](/fr/articles/the-archdeacon-and-the-dragon/),
-et dans l'entrée {% wiki(slug="dragons") %}Dragons{% end %} ; en bref,
+et dans l'entrée {% <wiki slug="dragons"> %}Dragons{% </wiki> %} ; en bref,
 le groupe du combat contre le dragon est lu comme la version des
 vainqueurs de la même histoire de factions que le groupe du serpent
 préserve de l'autre côté — le monstre du chaos comme le souvenir
@@ -559,7 +559,7 @@ une gêne visible ; 1 Hénoch lui donne un récit complet — deux cents
 Veilleurs, un serment prêté sur le mont Hermon, une progéniture de
 géants et un catalogue de ce que les Veilleurs enseignèrent à leurs
 épouses :
-{% libref(book="book-of-enoch", chapter=8, verse=1) %}la métallurgie, les armes, les fards, les enchantements, l'astrologie{% end %}
+{% <libref book="book-of-enoch" chapter={8} verse={1}> %}la métallurgie, les armes, les fards, les enchantements, l'astrologie{% </libref> %}
 — arts interdits et unions interdites dans un seul paquet. La Grèce
 peuple son âge héroïque presque entièrement de sang-mêlé : Héraclès,
 Persée, Achille, et Gilgamesh avant eux tous, dieu aux deux tiers
@@ -570,11 +570,11 @@ expliquait les hommes exceptionnels et l'on fondait les dynasties — et
 cette lecture a clairement raison quant à la manière dont le motif a
 été *utilisé*. La lecture du cadre porte sur l'endroit où il a
 *commencé* : un canon dont les créateurs sont des
-{% wiki(slug="life-engineering") %}ingénieurs généticiens{% end %} de
+{% <wiki slug="life-engineering"> %}ingénieurs généticiens{% </wiki> %} de
 chair et de sang fait d'une descendance franchissant la frontière une
 possibilité biologique réelle plutôt qu'une métaphore, et le projet lit
 les traditions d'hybrides
-{% wiki(slug="antediluvian") %}antédiluviens{% end %}
+{% <wiki slug="antediluvian"> %}antédiluviens{% </wiki> %}
 comme des souvenirs déformés de cette possibilité. La mise en garde
 honnête, due au lecteur et imposée par les règles éditoriales de ce
 projet : rien dans le dossier comparatif n'*exige* la lecture
@@ -596,7 +596,7 @@ l'histoire de sa nation en grec, rapporte qu'au cours de la première
 année un être appelé Oannès surgit de la mer Érythrée et « donna aux
 hommes la connaissance des lettres, des sciences et des arts de toute
 sorte » — et ajoute, dans l'abrégé qui subsiste, que depuis lors rien
-de plus n'a été découvert.{{ footnote(id="7") }} Derrière
+de plus n'a été découvert.{{ <footnote id="7" /> }} Derrière
 Oannès se tiennent les sept Apkallu, les sages antédiluviens de la
 tradition mésopotamienne, dont Amar Annus a retracé philologiquement la
 transformation en Veilleurs du judaïsme hénochique — une épreuve du
@@ -616,7 +616,7 @@ d'émissaires dont les traditions se souviennent sous de nombreux noms.
 De tous les groupes, celui-ci correspond le plus exactement au canon —
 jusqu'à A580, le *retour attendu au moment voulu*, qui est le motif
 sous lequel Thompson aurait classé le
-{% wiki(slug="great-return") %}Grand Retour{% end %} lui-même.
+{% <wiki slug="great-return"> %}Grand Retour{% </wiki> %} lui-même.
 
 Huit scènes ; une seule troupe de répertoire. Un conseil au-dessus de
 l'humanité. Une faction au sein du conseil. Une réinitialisation, et un
@@ -659,7 +659,7 @@ une véritable formule poétique proto-indo-européenne — *le héros TUE le
 serpent*, la même racine verbale resurgissant dans le védique *áhann
 áhim* et ses cognats iraniens et grecs —, faisant des combats contre le
 dragon d'Indra et de ses cousins un authentique héritage de famille,
-plus ancien que tout texte conservé.{{ footnote(id="8") }}
+plus ancien que tout texte conservé.{{ <footnote id="8" /> }}
 *The Origins of the World's Mythologies* de Michael Witzel pousse la
 logique à son maximum : une trame « laurasienne » — création,
 générations divines, combat contre le dragon, déluge, héros
@@ -683,7 +683,7 @@ version sobre, comme un biais de transmission — les concepts
 « minimalement contre-intuitifs » de Pascal Boyer, des formes de récit
 que la mémoire humaine retient et redit de préférence, de sorte que le
 folklore évolue vers elles aussi sûrement que les papillons de nuit
-vers le camouflage.{{ footnote(id="9") }} Cette famille
+vers le camouflage.{{ <footnote id="9" /> }} Cette famille
 d'explications a presque certainement raison sur la *forme* : pourquoi
 les dieux ont figure humaine, pourquoi les monstres sont des composés
 animaux, pourquoi les morts reviennent partout dans les récits. Sa
@@ -776,16 +776,16 @@ projet exigent qu'elle soit énoncée clairement et étiquetée
 honnêtement. Le canon raëlien — la source de niveau 0 de ce projet —
 décrit, comme une histoire remémorée : une civilisation scientifique
 plurielle, les Élohim, organisée sous
-{% libref(book="the-book-which-tells-the-truth", chapter=7, verse=56) %}un président et un conseil{% end %} ;
+{% <libref book="the-book-which-tells-the-truth" chapter={7} verse={56}> %}un président et un conseil{% </libref> %} ;
 un conflit interne sur le statut de la création humaine, avec une
 faction de créateurs exilée sur Terre et remémorée comme
-{% libref(book="the-book-which-tells-the-truth", chapter=2, verse=28) %}le serpent{% end %} ;
+{% <libref book="the-book-which-tells-the-truth" chapter={2} verse={28}> %}le serpent{% </libref> %} ;
 une réinitialisation planétaire décrétée, à laquelle on survécut grâce
 à une aide de l'intérieur —
-{% libref(book="the-book-which-tells-the-truth", chapter=2, verse=58) %}le Déluge{% end %} ;
+{% <libref book="the-book-which-tells-the-truth" chapter={2} verse={58}> %}le Déluge{% </libref> %} ;
 des naissances hybrides ; des transferts progressifs de connaissance
 par des émissaires choisis ; des guerres entre les factions ; et un
-{% wiki(slug="great-return") %}retour{% end %} promis. Placez cet
+{% <wiki slug="great-return"> %}retour{% </wiki> %} promis. Placez cet
 inventaire à côté des huit scènes, et la correspondance est terme à
 terme — conseil, faction, réinitialisation avec survivant averti,
 serpent instructeur, guerre au ciel, perdant diabolisé, lignée croisée,
@@ -883,8 +883,8 @@ rattache les lectures du corpus aux codes de Thompson — chaque entrée
 portant le numéro du motif, les principales attestations
 transculturelles et la lecture du cadre, avec les alternatives
 dominantes consignées à côté ; les entrées
-{% wiki(slug="mytheme") %}Mythème{% end %} et
-{% wiki(slug="comparative-mythology") %}Mythologie comparée{% end %}
+{% <wiki slug="mytheme"> %}Mythème{% </wiki> %} et
+{% <wiki slug="comparative-mythology"> %}Mythologie comparée{% </wiki> %}
 contiennent l'appareil méthodologique. La conception du catalogue tient
 pour acquis un développement que Thompson n'aurait pu imaginer :
 l'indexation des motifs devient computationnelle. Étiquetage de

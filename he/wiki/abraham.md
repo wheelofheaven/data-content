@@ -29,19 +29,21 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "דמות מקראית; אב שושלת עדן שנבחן במבחן הנאמנות של המועצה שאחרי סדום; אב מייסד של שלוש הדתות האברהמיות ושל הבהאיות"
-hebrew_name = "אַבְרָהָם (Avraham, 'אב המון גויים'); במקור אַבְרָם (Avram, 'אב רם')"
-arabic_name = "إبراهيم (Ibrāhīm)"
-biblical_dating = "גבול השור–הטלה בכרונולוגיה של הקורפוס (סוף עידן השור, בסביבות 2,000–1,900 לפנה״ס בכרונולוגיה המסורתית המקובלת); בראשית מציין את אברהם כבן 75 בקריאת 'לך לך' (בראשית יב:4), כבן 100 בהולדת יצחק (בראשית כא:5) וכבן 175 במותו (בראשית כה:7)"
-principal_biblical_location = "בראשית יא:26–כה:18; אזכורים מאוחרים בשמות ג:6–15, יהושע כד:2–3, ישעיהו מא:8, נא:2, תהילים קה:6–9, מתי א:1–2, לוקס ג:34, אל הרומים ד, אל הגלטים ג, אל העברים יא:8–19, איגרת יעקב ב:21–23"
-principal_source = "*הספר המגלה את האמת* (וורילון, 1974), הפרק 'האמת', הקטע 'עקדת אברהם'; *מסר מהמתכננים* המקובץ (2005); *timeline.epub* — עיסוק נרחב בקורפוס, בעיקר בפרק עידן השור, סעיפים VIII ו־IX"
-core_corpus_articulation = "דמות הגיוס והאימות של המועצה שאחרי סדום; נאמנות שנבחנה, שסביבה התארגנה מחדש אוכלוסיית שושלת עדן המדולדלת; אב מייסד של תוכנית השיקום של עידן הטלה"
-covenant_role = "ברית אברהם (בראשית טו, יז): הבטחה גיאוגרפית (מהנילוס עד הפרת); הבטחת צאצאים (רבים ככוכבים וכחול); ברית מילה (*brit milah*) כמוסד ברית של סימן גופני"
-loyalty_test = "העקדה (בראשית כב) — מבחן נאמנות רשמי של המועצה שערך קצין מבקר; המילה העברית *נִסָּה* מסגרת את האפיזודה מהפסוק הפותח; *כי עתה ידעתי* מאשר את מסגרת החקירה האמפירית"
-key_figures = "שרה (אשתו, אם יצחק); הגר (השפחה המצרית, אם ישמעאל); יצחק (בן קו הברית משרה); ישמעאל (בן השושלת הערבית מהגר); קטורה (אשתו השלישית אחרי שרה; אם שישה בנים נוספים, ובהם מדין); לוט (בן אחיו, ניצול סדום)"
-three_faiths_status = "אב מייסד ליהדות (דרך יצחק), לנצרות (דרך יצחק בשושלת ישוע), לאסלאם (דרך ישמעאל, בתור אִבְּרָאהִים, החניף המונותאיסט הקדמון) ולבהאיות (דרך שושלת קטורה עד בהאאאללה)"
-distinguished_from = "הקריאה המקובלת של יחיד נאמן ייחודי; קריאות חלופיות של האסטרונאוטים הקדמונים (סיטשין, ביליינו); קריאת ביקורת המקורות של השערת התעודות במחקר המקרא המקובל; העיסוק ההיסטורי־ביקורתי המינימליסטי (ואן סטרס) הרואה בסיפורי האבות חיבור ספרותי מאוחר"
-status_in_framework = "דמות מעבר יסודית בין השור לטלה; אב מייסד שנבחן; מייסד תוכנית השיקום העיקרי אחרי חורבן סדום; מכונן מבני של ההסדר המדיני־דתי של שושלת עדן בעידן הטלה"
+rows = [
+    ["type", "דמות מקראית; אב שושלת עדן שנבחן במבחן הנאמנות של המועצה שאחרי סדום; אב מייסד של שלוש הדתות האברהמיות ושל הבהאיות"],
+    ["hebrew_name", "אַבְרָהָם (Avraham, 'אב המון גויים'); במקור אַבְרָם (Avram, 'אב רם')"],
+    ["arabic_name", "إبراهيم (Ibrāhīm)"],
+    ["biblical_dating", "גבול השור–הטלה בכרונולוגיה של הקורפוס (סוף עידן השור, בסביבות 2,000–1,900 לפנה״ס בכרונולוגיה המסורתית המקובלת); בראשית מציין את אברהם כבן 75 בקריאת 'לך לך' (בראשית יב:4), כבן 100 בהולדת יצחק (בראשית כא:5) וכבן 175 במותו (בראשית כה:7)"],
+    ["principal_biblical_location", "בראשית יא:26–כה:18; אזכורים מאוחרים בשמות ג:6–15, יהושע כד:2–3, ישעיהו מא:8, נא:2, תהילים קה:6–9, מתי א:1–2, לוקס ג:34, אל הרומים ד, אל הגלטים ג, אל העברים יא:8–19, איגרת יעקב ב:21–23"],
+    ["principal_source", "*הספר המגלה את האמת* (וורילון, 1974), הפרק 'האמת', הקטע 'עקדת אברהם'; *מסר מהמתכננים* המקובץ (2005); *timeline.epub* — עיסוק נרחב בקורפוס, בעיקר בפרק עידן השור, סעיפים VIII ו־IX"],
+    ["core_corpus_articulation", "דמות הגיוס והאימות של המועצה שאחרי סדום; נאמנות שנבחנה, שסביבה התארגנה מחדש אוכלוסיית שושלת עדן המדולדלת; אב מייסד של תוכנית השיקום של עידן הטלה"],
+    ["covenant_role", "ברית אברהם (בראשית טו, יז): הבטחה גיאוגרפית (מהנילוס עד הפרת); הבטחת צאצאים (רבים ככוכבים וכחול); ברית מילה (*brit milah*) כמוסד ברית של סימן גופני"],
+    ["loyalty_test", "העקדה (בראשית כב) — מבחן נאמנות רשמי של המועצה שערך קצין מבקר; המילה העברית *נִסָּה* מסגרת את האפיזודה מהפסוק הפותח; *כי עתה ידעתי* מאשר את מסגרת החקירה האמפירית"],
+    ["key_figures", "שרה (אשתו, אם יצחק); הגר (השפחה המצרית, אם ישמעאל); יצחק (בן קו הברית משרה); ישמעאל (בן השושלת הערבית מהגר); קטורה (אשתו השלישית אחרי שרה; אם שישה בנים נוספים, ובהם מדין); לוט (בן אחיו, ניצול סדום)"],
+    ["three_faiths_status", "אב מייסד ליהדות (דרך יצחק), לנצרות (דרך יצחק בשושלת ישוע), לאסלאם (דרך ישמעאל, בתור אִבְּרָאהִים, החניף המונותאיסט הקדמון) ולבהאיות (דרך שושלת קטורה עד בהאאאללה)"],
+    ["distinguished_from", "הקריאה המקובלת של יחיד נאמן ייחודי; קריאות חלופיות של האסטרונאוטים הקדמונים (סיטשין, ביליינו); קריאת ביקורת המקורות של השערת התעודות במחקר המקרא המקובל; העיסוק ההיסטורי־ביקורתי המינימליסטי (ואן סטרס) הרואה בסיפורי האבות חיבור ספרותי מאוחר"],
+    ["status_in_framework", "דמות מעבר יסודית בין השור לטלה; אב מייסד שנבחן; מייסד תוכנית השיקום העיקרי אחרי חורבן סדום; מכונן מבני של ההסדר המדיני־דתי של שושלת עדן בעידן הטלה"],
+]
 +++
 
 **Abraham** (Hebrew אַבְרָהָם, *Avraham*; Arabic إبراهيم, *Ibrāhīm*) is the founding
@@ -102,16 +104,16 @@ operation mounted after a period of collapse, and reads its details
 operationally.
 
 **Abraham as recruitment.** The *lekh lekha* call is read as a recruitment: after
-{% claim(type="framework", id="woh-claim-0062") %}the destruction of the rebel centre at Sodom, a verified-loyal figure was needed
-around whom the surviving Eden lineage could be reorganised.{% end %} The promise of "a
+{% <claim type="framework" id="woh-claim-0062"> %}the destruction of the rebel centre at Sodom, a verified-loyal figure was needed
+around whom the surviving Eden lineage could be reorganised.{% </claim> %} The promise of "a
 great nation" is read as the charter of that reorganisation rather than as a
 reward for private piety. On this reading Abraham is chosen for reliability, not
 for uniqueness of faith.
 
-**The covenant as a political program.** {% claim(type="speculative", id="woh-claim-0045") %}The land-and-descendants covenant is
+**The covenant as a political program.** {% <claim type="speculative" id="woh-claim-0045"> %}The land-and-descendants covenant is
 read as the founding instrument of the [Alliance](../the-alliance/) — a durable
 arrangement, in the line of the earlier [Noahic covenant](../noahic-covenant/),
-by which a human lineage is cultivated over generations.{% end %} The circumcision sign of
+by which a human lineage is cultivated over generations.{% </claim> %} The circumcision sign of
 Genesis 17 is read as the covenant's marker of membership.
 
 **The Mamre visitation.** The three visitors of Genesis 18, who eat, are addressed

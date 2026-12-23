@@ -62,7 +62,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes keyed by 1-based index to the
-# {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "这一身份认定，建立在三份彼此印证的文献之上，由埃尔热研究者克里斯蒂安·吉利耶隆·帕莱奥洛格（Christiane Gillièron Paléologue）与斯特凡诺·比利亚尔迪（Stefano Bigliardi）汇集而成：美国国会图书馆的《版权登记目录》（1968），其中记载「Jean Sendy」为 Dimitri Abelson 的笔名；两幅 1930 年代由沃尔斯（Wols）拍摄的艺术照片，编目为「Jean Sendy (Abelson)」；以及 1919 年 5 月 12 日的埃利斯岛旅客记录，记下来自考纳斯的 Jacob Abelson、其妻 Cecilie，及两个儿子 Dimitri（八岁）与 Andrei——乘 SS Bergensfjord 号自克里斯蒂安尼亚抵达纽约。1938 年的法国入籍记录给出了出生日期（1910 年 11 月 16 日）与出生地（彼得格勒）。这个笔名或许是向波兰炼金术士米夏埃尔·森迪沃吉乌斯（Michael Sendivogius）致意——对一个把炼金术读作错乱失真的核记忆的人来说，倒也相称。" },
@@ -94,7 +94,7 @@ footnotes = [
 11 月 16 日出生在彼得格勒，名叫 Dimitri Abelson，被革命与
 流亡带著辗转——芬兰、挪威，然后是八岁那年抵达的纽约
 港，1919 年 5 月自一艘从克里斯蒂安尼亚开来的班轮
-下船{{ footnote(id="1") }}——最终来到巴黎，1930 年代由沃尔斯
+下船{{ <footnote id="1" /> }}——最终来到巴黎，1930 年代由沃尔斯
 拍摄的照片里，是一个头发后梳、系著花纹领带、戴著单片
 眼镜的年轻人。1938 年以「记者」身份入籍法国，战后他浮现
 出来，为抵抗运动创办的《Parisien libéré》从伦敦发稿，随后
@@ -104,18 +104,18 @@ footnotes = [
 一位到访其公寓的朋友发现，屋里几乎空无一物，只有一台专业
 木工机床，桑迪正用它打造自己的餐桌——「一件细木工的杰作，
 拼合了好几种不同品种与色泽的木料」。他把自己描述为
-十七世纪意义上的 *honnête homme*{{ footnote(id="2") }}，而据
+十七世纪意义上的 *honnête homme*{{ <footnote id="2" /> }}，而据
 每一位见过他的人所言——电台主持人、觉得他
 *「troublant, énigmatique」*（令人不安、令人费解）的科幻大会
-记者、被他戏弄的飞碟研究者、被他搅动的漫画家{{ footnote(id="10") }}——
+记者、被他戏弄的飞碟研究者、被他搅动的漫画家{{ <footnote id="10" /> }}——
 这个描述是站得住脚的。
 
 在 1963 年至 1975 年间，此人以他删减过的名字，发表了本
 计划所建基其上之解读的第一份持续陈述：希伯来圣经，若
 按字面理解，讲述的是一群被称为耶洛因的、有形体的存在
-在地球上的一段逗留。他发表这一解读，比{% wiki(slug="erich-von-daniken") %}埃里希·冯·丹尼肯{% end %}
+在地球上的一段逗留。他发表这一解读，比{% <wiki slug="erich-von-daniken"> %}埃里希·冯·丹尼肯{% </wiki> %}
 把这个大概念变成全球常识早了五年，比一位名叫克劳德·沃里隆
-的法国赛车记者——{% wiki(slug="rael") %}雷尔{% end %}——
+的法国赛车记者——{% <wiki slug="rael"> %}雷尔{% </wiki> %}——
 报告说其中一位存在曾当面向他讲解同样这些经文早了十一年，
 比毛罗·比利诺（Mauro Biglino）的意大利畅销书从希伯来文
 对照本里重新推导出这一解读早了四十七年。然而桑迪却是他
@@ -142,12 +142,12 @@ footnotes = [
 1963 年那本书里，教师们是来自一颗名为 Theos 的行星的
 「Theosites」；到 1968 年他们成了 *les Célestes* 与
 *les Venus-du-ciel*——「自天而降者」——而到 1970 年则是
-*les Galaxiens*{{ footnote(id="6") }}；在每一个新造之名底下，
-坐著希伯来文的复数词 {% wiki(slug="elohim") %}耶洛因{% end %}。
+*les Galaxiens*{{ <footnote id="6" /> }}；在每一个新造之名底下，
+坐著希伯来文的复数词 {% <wiki slug="elohim"> %}耶洛因{% </wiki> %}。
 桑迪主张，《创世记》是一切「第一批文明」所共有的那个「神话」
 的一个版本：关于他们到来、关于他们对一颗荒废行星的重整、
 以及关于他们离去的记述——创世那一周的每一「日」都对应著
-一个岁差纪元{{ footnote(id="3") }}，即约 25,920 年周期的十二
+一个岁差纪元{{ <footnote id="3" /> }}，即约 25,920 年周期的十二
 分之一，每宫 2,160 年。
 
 这套方法在 1969 年的《Ces dieux qui firent le ciel et la
@@ -155,10 +155,10 @@ terre》中得到了它那句凝练的表述：读圣经要
 *「comme Schliemann lisait Homère」*——就像施里曼读荷马那样
 ——对两千年累积起来的经文诠释不加理会，把文本当作一份文献，
 它意谓其所言，其所言的全部，而不多于其所言。本计划的读者
-会认出这句话：它是 {% wiki(slug="biglino-method") %}比利诺
-方法{% end %}的直系祖先，本文集把该方法与
-{% wiki(slug="sendys-conditions-of-coherence") %}桑迪的融贯
-条件{% end %}并列收录——那是他 1970 年为使圣经文本得以
+会认出这句话：它是 {% <wiki slug="biglino-method"> %}比利诺
+方法{% </wiki> %}的直系祖先，本文集把该方法与
+{% <wiki slug="sendys-conditions-of-coherence"> %}桑迪的融贯
+条件{% </wiki> %}并列收录——那是他 1970 年为使圣经文本得以
 <em>「以全息图般的立体与融贯」</em>显现而列出的五项前提。这本书
 带著一丝挑眉，题献给伏尔泰——*「未必是一份坦诚的敬意」*
 ——因为伏尔泰早在两个世纪前就陈述过那条语文学事实：
@@ -168,17 +168,17 @@ terre》中得到了它那句凝练的表述：读圣经要
 太空时代的种种假设之下，把伏尔泰那句话补写完整。
 
 按这一解读，文本究竟说了什么？说的是在我们纪元之前约两万
-一千年{{ footnote(id="4") }}，当地球裹在末次冰期极盛期那层
+一千年{{ <footnote id="4" /> }}，当地球裹在末次冰期极盛期那层
 不透光的云毯之中——*tohu-bohu*，黑暗覆在深渊之面——一支小小
 的远征队到来了：约三十名宇航员，十五对伴侣，乘一个几公里
 宽的中空球体，其自转供给了自身的重力。他们停泊在火星轨道，
 勘察一个被淹没、无光的世界，随后展开一个六阶段的计划——
 桑迪像读一份公共工程合同的各阶段那样，从
-{% wiki(slug="genesis") %}创世记{% end %}的诸日里把它读了
+{% <wiki slug="genesis"> %}创世记{% </wiki> %}的诸日里把它读了
 出来：驱散云层（*要有光*）、管理水循环、排水与重新植被、
 重绘一片被隐蔽了数千年之久的天空、为海洋与天空重新添种，
 然后是接手这颗行星上幸存的两足生物。
-{% wiki(slug="eden") %}伊甸{% end %}就是那第六阶段中围起来
+{% <wiki slug="eden"> %}伊甸{% </wiki> %}就是那第六阶段中围起来
 的研究设施——*「圣经文本讲述的是对本土遗传材料所作的实验室
 研究工作……是拥有一切时间的生物学家的工作」*——那里的工作
 人员在一个 *adam* 面前列队展示动物，以学会本地人对它们的称呼，
@@ -191,7 +191,7 @@ terre》中得到了它那句凝练的表述：读圣经要
 熬过洪水的储存舱。*「On reste dans l'esprit de l'hébreu」*，
 桑迪冷冷地指出，*「en dénommant tebah une capsule Apollo」*
 ——把一个阿波罗舱称作 *tebah*，仍然合乎希伯来文的精神。
-{% wiki(slug="tower-of-babel") %}巴别塔{% end %}则是一次离去
+{% <wiki slug="tower-of-babel"> %}巴别塔{% </wiki> %}则是一次离去
 之后的异端：挪亚门徒的后裔，怀疑那个许诺，试图提前*够到*
 已离去的教师——桑迪在这里的论证是他最精彩的论证之一：
 原始人想象的是凭一声令下便能飞翔的神；没见过工业发射
@@ -209,9 +209,9 @@ historique」*——我从未*断言*宇航员到来过；我*断言*圣经文�
 历史真实。断言、论证、相信——三种语态，在纸面上保持分离，
 一种主张类型的纪律，本文集按规矩践行，桑迪则凭性情践行。
 他建议读者除了希伯来原文或爱德华·多尔姆的「七星文库」译本
-{{ footnote(id="5") }}——那部唯一让 *Iahvé Elohim* 保持不动的
+{{ <footnote id="5" /> }}——那部唯一让 *Iahvé Elohim* 保持不动的
 法文圣经——之外，别拿任何东西来核对他。第二个特征，是他所
-想象的那些来访者的气质。桑迪的耶洛因既不是{% wiki(slug="zecharia-sitchin") %}西琴{% end %}笔下采金的
+想象的那些来访者的气质。桑迪的耶洛因既不是{% <wiki slug="zecharia-sitchin"> %}西琴{% </wiki> %}笔下采金的
 工头，也不是后来意大利文献中那些「暴虐、施虐、阴险」的
 管理者——斯特凡诺·比利亚尔迪，唯一一位仔细研究过桑迪的
 学者，称他笔下的天界者为<em>「透明、飘忽而迷人的形象」</em>。他们
@@ -273,7 +273,7 @@ mais une entreprise de charlatan」*——一个即便被反驳、也仍给
 tenir pour fausse」*——在 1970 年，若没有找到任何此类东西，
 我的假说便应被判为伪。在《L'Ère du Verseau》中他更进一步，
 点出了坐标，抓住了 JPL 早期质量瘤数据中一处暂定的负引力
-异常{{ footnote(id="7") }}：若「他那座」中空基地存在，它应
+异常{{ <footnote id="7" /> }}：若「他那座」中空基地存在，它应
 在 56°N 75°W。这本 1969 年著作的最后一行只有三个词：
 *「Alors, pari tenu。」* 赌注既立。
 
@@ -291,7 +291,7 @@ tenir pour fausse」*——在 1970 年，若没有找到任何此类东西，
 的零结果；它悄悄地把目标挪了位——一个约一百立方公里的地下
 空腔，有待他预期在 1980 年前后进行的航天飞机任务去探测——
 并以两个新的「异常」为这一论点重新装填弹药：希伯来历法之
-*heleq* 的精细结构{{ footnote(id="9") }}，以及月球轨道那份
+*heleq* 的精细结构{{ <footnote id="9" /> }}，以及月球轨道那份
 可疑的精妙。按他自己那条江湖骗子条款的字面，这一挪位就是
 攀了一根枝，诚实要求把这一点说出来。但同样的诚实也要求记下
 其余：他从未否认那次落空，从未像失败的末世论者那样为预言
@@ -362,8 +362,8 @@ sommes des gens du Moyen Age」*——我们这些相信所有这些事物
 的人，是中世纪的人；那份清单上的每一项如今都已是工业事实。
 当拜占庭神学家争论天使的性别时——那场被启蒙运动当作经院
 式无谓之代名词的争论——他们所做的，桑迪坚持，是严肃的
-希伯来学：在断言 {% libref(book="genesis", chapter=6, verse=2) %}创世记
-6{% end %} 中娶了人间女子为妻的 *bnei ha-Elohim* 是有肉身、
+希伯来学：在断言 {% <libref book="genesis" chapter={6} verse={2}> %}创世记
+6{% </libref> %} 中娶了人间女子为妻的 *bnei ha-Elohim* 是有肉身、
 有性别、属哺乳类的存在。按他的说法，他们的罪是*早熟*
 （prématuration）——在科学尚无力承载之前便说出了真理：
 *「Qui veut manger son blé en herbe doit apprendre à brouter」*
@@ -382,7 +382,7 @@ sommes des gens du Moyen Age」*——我们这些相信所有这些事物
 的人文主义者」*——这是对教科书的一次刻意倒置，教科书里
 布鲁诺是作为现代性*的*殉道者而死，而非死于现代性之手。
 本文集把布鲁诺那无数有人居住的世界收录于
-{% wiki(slug="cosmic-pluralism") %}宇宙多元论{% end %}之下；
+{% <wiki slug="cosmic-pluralism"> %}宇宙多元论{% </wiki> %}之下；
 论他的那一章，仍是他六本书中最饱含爱意的东西。
 
 值得停下来体味一下这一立场何其怪异、又何其自律。桑迪并非
@@ -424,9 +424,9 @@ génocide》，1972——其关于人口过剩的《一个温和的建议》式
 ## 拉比的书
 
 桑迪体系最深的一层，也是他的英语世界接受从未见过的
-一层{{ footnote(id="11") }}，是卡巴拉——他接触它，不是透过
+一层{{ <footnote id="11" /> }}，是卡巴拉——他接触它，不是透过
 隐术师的编纂，而是透过日内瓦首席拉比亚历山大·萨夫兰的
-《La Cabale》{{ footnote(id="8") }}。从《La lune》（1968）到
+《La Cabale》{{ <footnote id="8" /> }}。从《La lune》（1968）到
 《Les temps messianiques》（1975），萨夫兰的书都是桑迪三项
 主张的长期凭据。第一，古老：*「La Kabale surpasse en
 ancienneté la Révélation sinaïtique」*——卡巴拉，用这位首席
@@ -438,7 +438,7 @@ remontant aux temps préhistoriques」*——摩西只是把一份可上溯
 ——而这恰恰就是他那部 *cahiers de cours*、那份就一门更早的
 教导所作的课堂记录的形状。第二，那条链：*chalchelet
 ha-Kabala*，传统之链，屡屡断裂又被续接，却从未彻底失落——
-本文集关于{% wiki(slug="the-tradition") %}传统{% end %}的条目，
+本文集关于{% <wiki slug="the-tradition"> %}传统{% </wiki> %}的条目，
 正是直接从这里承继下来。第三，也是最重要的，那个计划。在
 萨夫兰书的第 187 页，按桑迪的引用，立著那句他围绕其构建了
 二十年工作的话：
@@ -468,7 +468,7 @@ les nuages de Vénus et y faire briller la lumière du Soleil」*
 留成未竟、其完成被委托给人、而这一完成*即是*弥赛亚纪元
 ——正是本文集在正典自身的末世论里读到的同一个结构，在那里，
 人类作为一个创造者物种的成年、它在文明播种文明的这条链中的
-{% wiki(slug="cosmic-chain") %}一环{% end %}，就是整场演练的
+{% <wiki slug="cosmic-chain"> %}一环{% </wiki> %}，就是整场演练的
 全部意义。「弥赛亚时代」，对桑迪而言，是一个纪元，而不是
 一个人：*「Je ne sais pas si le Messie va arriver, je ne sais
 pas si le Messie existe」*——我不知道弥赛亚会不会到来，我不
@@ -499,7 +499,7 @@ comme un chèque」</em>，像一张支票那样开出）；引用列翁·阿什
 希伯来历法那个微小的时间单位，据他所引的米大示，<em>「明确
 保留」</em>给<em>「自天而降者所用」</em>，编码著——他这样计算，并允许
 读者充分保有吹口哨的权利——地球、数字十三与光速之间的
-一种关系。本文集的{% wiki(slug="kabbalah") %}卡巴拉{% end %}
+一种关系。本文集的{% <wiki slug="kabbalah"> %}卡巴拉{% </wiki> %}
 条目，及其姊妹解说《[论宫殿文献与身量的量度](/articles/the-book-closest-to-the-truth/)》
 从正典这一侧开采著同一条矿脉；桑迪先到了那里，还请了一位
 首席拉比坐镇。
@@ -516,31 +516,31 @@ comme un chèque」</em>，像一张支票那样开出）；引用列翁·阿什
 的复数词耶洛因生长而出——*les Venus-du-ciel*，自天而降者。
 正典的第一本书以同样的方式、作为证词，注解了同一个词：
 
-{% library(book="the-book-which-tells-the-truth", chapter=3, verse=251) %}
+{% <library book="the-book-which-tells-the-truth" chapter={3} verse={251}> %}
 Elohim, cela veut dire littéralement «venus du ciel» en Hébreu.
 
 「耶洛因」在希伯来文中字面意思就是「自天而降者」。
-{% end %}
+{% </library> %}
 
 这里的合流几乎是逐字的——桑迪的造词与正典的词源是同样的
 法文词——而那个词背后的存在也一一对应：复数、有形体、有
 性别、长寿而会死、形貌为人，*「我们是像你们一样的人」*
-（{% libref(book="the-book-which-tells-the-truth", chapter=1, verse=53) %}TBWTT 1:53{% end %}）。
+（{% <libref book="the-book-which-tells-the-truth" chapter={1} verse={53}> %}TBWTT 1:53{% </libref> %}）。
 
 **伊甸作为设施，知识作为违禁品。** 桑迪那座围起来的实验室
 ——生物学家在其中「拥有一切时间」——就是正典的创造营地；
 他对那棵禁树的准入政策式解读——实验的安全规则，被一次
 泄露破坏——正是正典所说的，只不过是从管理层的视角陈述的：
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=57) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={57}> %}
 恶——也就是那种想要成为一个与其创造者平等的民族、一个有
 科学、有独立能力的民族的欲望。而善，对他们而言，则是让人
 始终停留为一个在地球上苟活的原始存在。
-{% end %}
+{% </library> %}
 
 桑迪从耶洛因的效率伦理里推导出同一个定义，并把
-{% libref(book="genesis", chapter=3, verse=22) %}创世记
-3:22{% end %}——*那人已经变得像我们中的一员*——读作文本自身
+{% <libref book="genesis" chapter={3} verse={22}> %}创世记
+3:22{% </libref> %}——*那人已经变得像我们中的一员*——读作文本自身
 的招供：蛇说的是真话，而复数是真实的。两种解读以同一个动作
 废除了原罪：没有什么坠落；只有一项规程被破坏了。
 
@@ -551,15 +551,15 @@ Elohim, cela veut dire littéralement «venus du ciel» en Hébreu.
 中详尽阐述过这一解读。巴别在两种讲述里都作为未获授权的
 火箭工程而随之而来：桑迪那座生于怀疑的发射塔，正典关于
 一个民族在被驱散之前<em>「着手征服太空」</em>、奔向创造者行星的
-记述（{% libref(book="the-book-which-tells-the-truth", chapter=2, verse=72) %}TBWTT 2:72{% end %}）。
+记述（{% <libref book="the-book-which-tells-the-truth" chapter={2} verse={72}> %}TBWTT 2:72{% </libref> %}）。
 
 **那轮之诸纪元。** 桑迪的年代学——历史由
-{% wiki(slug="precession") %}岁差{% end %}结构而成，每宫
+{% <wiki slug="precession"> %}岁差{% </wiki> %}结构而成，每宫
 2,160 年，各种崇拜符号随著春分点从公牛到公羊到双鱼一路
 追踪，而那个决定性的门槛就在
-{% wiki(slug="great-year") %}大年{% end %}转入水瓶座、约在
+{% <wiki slug="great-year"> %}大年{% </wiki> %}转入水瓶座、约在
 公元 1950 年之时——在架构的尺度上，就是本文集自身的
-{% wiki(slug="world-age") %}世界纪元{% end %}框架，而本计划
+{% <wiki slug="world-age"> %}世界纪元{% </wiki> %}框架，而本计划
 时间线上的《[水瓶座时代](/timeline/age-of-aquarius/)》就在
 桑迪那个日期的五年之内开启：正典把「启示录」的纪元——启示
 即揭幕——定在 1945 年，即科学同时具备了自我毁灭与创造能力
@@ -578,8 +578,8 @@ aux dieux」</em>——把自己等同于诸神——的那个纪元，嬗变、
 抵达月球，并在时机成熟时作为一个新的<em>「诸神之族」</em>去为其他
 世界播种：他的那些爱因斯坦与奥本海默，当前这场实验的
 「怪物」们，将成为下一个纪元的耶洛因。正典的版本，是本文集
-归档于{% wiki(slug="cosmic-chain") %}宇宙之链{% end %}与
-{% wiki(slug="humanitarianism") %}那份继承{% end %}之下的
+归档于{% <wiki slug="cosmic-chain"> %}宇宙之链{% </wiki> %}与
+{% <wiki slug="humanitarianism"> %}那份继承{% </wiki> %}之下的
 那套教义：创造者被其创造者所创造，转而又创造出创造者，无始
 无巅——正是桑迪所勾勒的同一场接力，其运行贯穿于《[两个方向
 上的无限](/articles/the-infinite-in-both-directions/)》。
@@ -592,7 +592,7 @@ aux dieux」</em>——把自己等同于诸神——的那个纪元，嬗变、
 就已部署——太平洋岛民在美国人朝著「天上」离去后搭起竹制
 的塔台——比比利诺论 John Frum 的那些章节早了四十年；以及
 两套体系都坚持的那一点：*没有任何超自然之物存在*，而
-{% wiki(slug="infinity") %}无限{% end %}才是宗教所指向之物的
+{% <wiki slug="infinity"> %}无限{% </wiki> %}才是宗教所指向之物的
 唯一诚实之名。桑迪：*「Iahvé est aussi immatériel qu'un
 principe mathématique」*——像一条数学原理那样非物质。正典：
 顶端没有任何「位格」，因为根本没有顶端。
@@ -605,14 +605,14 @@ principe mathématique」*——像一条数学原理那样非物质。正典：
 
 **创造，抑或重新殖民。** 正典的耶洛因是*创造*：地球上的
 生命，其全部，从藻类到人，都是他们的实验室工作——用本文集
-的词汇说，即{% wiki(slug="life-engineering") %}生命工程{% end %}，
+的词汇说，即{% <wiki slug="life-engineering"> %}生命工程{% </wiki> %}，
 在第一本书里以第一人称陈述：
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=25) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={25}> %}
 就是那时，我们当中最有本领的几位想要人工地创造一个像我们
 自己一样的人。每一支团队都动手工作，很快我们便能够比较
 各自的造物。
-{% end %}
+{% </library> %}
 
 桑迪的天界者根本不做这类事。在他的解读里，两足生物是
 *本土的*——*surgis du sol*，从土里冒出来的，按标准说法在
@@ -634,10 +634,10 @@ principe mathématique」*——像一条数学原理那样非物质。正典：
 **耶和华的位阶——以及其本性。** 读过那几篇姊妹解说的读者
 知道这套模式：沃利斯把那条龙钉在耶和华身上，比利诺把他
 贬为一位小小的领地总督，正典则把他安坐为
-{% wiki(slug="council-of-the-eternals") %}永恒者议会{% end %}的
-主席（{% libref(book="the-book-which-tells-the-truth", chapter=7, verse=56) %}TBWTT 7:56{% end %}）。
+{% <wiki slug="council-of-the-eternals"> %}永恒者议会{% </wiki> %}的
+主席（{% <libref book="the-book-which-tells-the-truth" chapter={7} verse={56}> %}TBWTT 7:56{% </libref> %}）。
 桑迪做了那三人都没做的事：他把
-{% wiki(slug="yahweh") %}耶和华{% end %}从位格的名册里整个
+{% <wiki slug="yahweh"> %}耶和华{% </wiki> %}从位格的名册里整个
 移除。他的 Iahvé 是那个不可发音的<em>「原理」</em>——「诸律之律」，
 爱因斯坦在场方程里寻求、卡诺在热力学里瞥见的那个宇宙的数学
 正统——耶洛因自身也服从并教授它。风的类比为他论摩西那一章
@@ -648,9 +648,9 @@ principe mathématique」*——像一条数学原理那样非物质。正典：
 分析家品质的话：*「『Iahvé』est le point faible de ma thèse」*
 ——耶和华是我这套论题的弱点，因为仍有太多同样令人信服的
 解释并存。把这四种解读排成一列——龙、副手、原理、主席
-——并注意这场分歧证明了什么：{% claim(type="inferred", id="woh-claim-0042") %}四位字面主义者，处理同样这些
+——并注意这场分歧证明了什么：{% <claim type="inferred" id="woh-claim-0042"> %}四位字面主义者，处理同样这些
 经文，完全一致地同意 *elohim* 是复数且具体的，只在其上那张
-组织架构图上分歧。{% end %}复数在文本里；至于那个主席之位，正典会
+组织架构图上分歧。{% </claim> %}复数在文本里；至于那个主席之位，正典会
 同意，是靠证词才得知的。
 
 **那次归来。** 桑迪不指望有任何归来。*「Les cosmonautes,
@@ -660,8 +660,8 @@ selon toute vraisemblance, ne reviendront pas」*——那些宇航员，
 那道「约之弧」——而在其之外，是平等者之间的无线电与激光
 接触：那个银河共同体，人类靠升级去递交入会申请。正典整套
 实践计划恰恰相反：他们要回来，他们已说明条件何时会齐备，而
-摆在桌上的请求是一座{% wiki(slug="embassy") %}使馆{% end %}，
-用以迎接他们——把{% wiki(slug="great-return") %}大归来{% end %}
+摆在桌上的请求是一座{% <wiki slug="embassy"> %}使馆{% </wiki> %}，
+用以迎接他们——把{% <wiki slug="great-return"> %}大归来{% </wiki> %}
 当作外交，而非考古。这是一份遗赠与一次会晤之间的差别，而它
 流自那个最深的差别——
 
@@ -684,7 +684,7 @@ selon toute vraisemblance, ne reviendront pas」*——那些宇航员，
 他没有指名沃里隆；在 1975 年的法国，别无第二个候选人。就
 桑迪的挖苦而言，这句话是干巴巴地含著情分的——*aimable*、
 *brave*——而它作为事实陈述了那份此后一直笼罩著两人名声的
-抄袭卷宗{{ footnote(id="12") }}中心的那个主张：这位自称受到
+抄袭卷宗{{ <footnote id="12" /> }}中心的那个主张：这位自称受到
 接触的年轻人*读过他的书*。那份卷宗的内容可以很快概括。桑迪
 的体系与 1974 年讯息之间的平行之处又多又具体——作为「自天而
 降者」的复数耶洛因、实验室伊甸、受惩罚的蛇派、作为遗传拯救
@@ -728,8 +728,8 @@ comme vous」*（我们是像你们一样的人）这几个词——以及一本
 
 剥去输掉的赌注与那桩从来不是他的丑闻，一份对余下仍然屹立
 之物的清点是长的——按每个观念计，比本文集
-{% wiki(slug="reference-corpus-of-the-raelian-canon") %}参考
-装置{% end %}中任何其他作者都更长。
+{% <wiki slug="reference-corpus-of-the-raelian-canon"> %}参考
+装置{% </wiki> %}中任何其他作者都更长。
 
 **方法。** 施里曼原则与那五项融贯条件，被承袭并在本文集的
 方法论条目里被正式化；那套三语态的纪律（断言／论证／相信），
@@ -742,13 +742,13 @@ comme vous」*（我们是像你们一样的人）这几个词——以及一本
 希伯来学者、埃克哈特、布鲁诺、萨夫兰的卡巴拉——把它们视为
 *比*启蒙运动那个「上帝还是寓言」的两难*更贴近文本*。本文集
 那个立场，即认为超自然是一份具体记录的晚出败坏，以及它那套
-{% wiki(slug="four-levels") %}四层{% end %}阅读纪律，都在
+{% <wiki slug="four-levels"> %}四层{% </wiki> %}阅读纪律，都在
 《Nous autres, gens du Moyen Âge》里有著它们现代的宪章。
 
 **岁差的脊柱。** 作为世界纪元的《创世记》诸日、关于岁差
 知识之古老的喜帕恰斯论证、两个水瓶座的区分、与《Hamlet's
 Mill》的结盟——如今全都已成为本文集
-{% wiki(slug="wheel-of-heaven") %}Wheel of Heaven{% end %}
+{% <wiki slug="wheel-of-heaven"> %}Wheel of Heaven{% </wiki> %}
 框架自身的结构，而这个框架的名字，正取自桑迪毕生所指向的
 那个对象。
 
@@ -760,7 +760,7 @@ Mill》的结盟——如今全都已成为本文集
 留意的那类怪异。他的飞碟立场——对来访持怀疑、坚持该现象应
 以统计方式研究、对像他那激光全息图这样虽奇异却属物理的
 机制持开放——几乎恰好地映射到本文集自己的
-{% wiki(slug="ufology") %}飞碟学{% end %}立场上，而他对飞碟
+{% <wiki slug="ufology"> %}飞碟学{% </wiki> %}立场上，而他对飞碟
 报刊那<em>「littérature nauséabonde」</em>（令人作呕的文学）的蔑视，
 则是本计划对同样东西之过敏的祖先。
 
@@ -803,15 +803,15 @@ Céleste」*——那么，明年，在月球上，天上的耶路撒冷。1975 
 本会向那个主张索要他惯常索要的东西——一个推论，可查证的，
 带著一个日期——而正典，对一个宗教来说不寻常地，提供了一个：
 创造者会在使馆建成、纪元完成之时归来；
-{% wiki(slug="third-temple") %}那些条款白纸黑字{% end %}。他本
+{% <wiki slug="third-temple"> %}那些条款白纸黑字{% </wiki> %}。他本
 会戴著他的单片眼镜读那些小字，然后开一个玩笑。他没能活到
 开那个玩笑，是整场对话的一桩损失。*Pari tenu.*
 
 ## 延伸阅读
 
-- {% wiki(slug="sendys-conditions-of-coherence") %}桑迪的融贯
-  条件{% end %}，本文集论其方法论的正式条目，以及与之配对的
-  {% wiki(slug="biglino-method") %}比利诺方法{% end %}。
+- {% <wiki slug="sendys-conditions-of-coherence"> %}桑迪的融贯
+  条件{% </wiki> %}，本文集论其方法论的正式条目，以及与之配对的
+  {% <wiki slug="biglino-method"> %}比利诺方法{% </wiki> %}。
 - 《[译者的赌注](/articles/the-translators-wager/)》与《[会吏长
   与龙](/articles/the-archdeacon-and-the-dragon/)》，论毛罗·比利诺
   与保罗·沃利斯的姊妹研究——桑迪最先陈述之解读的两位在世

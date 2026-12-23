@@ -44,18 +44,20 @@ id = "the-gospels-in-the-stars"
 note = "Joseph A. Seiss's *The Gospel in the Stars* (1882) — extends Rolleston's Gospel-in-the-Stars reading."
 
 [extra.infobox]
-type = "The band of constellations along the ecliptic; the observational framework underlying the precessional World Ages"
-definition = "The band of sky extending approximately 8° on either side of the ecliptic, divided into twelve constellational regions named after small figures (animal, human, and inanimate) traversed by the sun, moon, and planets in their apparent celestial motion"
-the_twelve_signs = "Aries (the Ram), Taurus (the Bull), Gemini (the Twins), Cancer (the Crab), Leo (the Lion), Virgo (the Virgin), Libra (the Scales), Scorpio (the Scorpion), Sagittarius (the Archer), Capricorn (the Sea-Goat), Aquarius (the Water-Bearer), Pisces (the Fishes)"
-six_paired_oppositions = "Aries↔Libra, Taurus↔Scorpio, Gemini↔Sagittarius, Cancer↔Capricorn, Leo↔Aquarius, Virgo↔Pisces — six axes producing the doubled-signature principle"
-ecliptic_basis = "The ecliptic — the apparent annual path of the sun against the stellar background, produced by Earth's orbital motion around the sun, inclined approximately 23.44° to the celestial equator"
-constellational_basis = "The twelve constellations occupy varying angular extents along the ecliptic (modern IAU boundaries; idealized 30°-per-sign in classical astrological usage); the constellations are not equal in size — Virgo is the largest, Cancer the smallest"
-mechanism_of_precessional_relevance = "The vernal equinox precesses backward (westward) through the zodiac at approximately one constellation per 2,160 years, producing the precessional age sequence (Capricorn → Sagittarius → Scorpio → ... → Pisces → Aquarius → back to Capricorn)"
-framework_reading = "The zodiac as the Elohim's engineering tool — the long-duration calendar devised for their project on Earth, its names and paired-opposition structure functional features rather than mystical conventions"
-zodiacal_names_origin = "On the corpus's reading, the Elohim's own shorthand for the twelve ecliptic segments, inherited by human civilizations through post-flood cultural transmission and modified while the twelvefold structure was preserved"
-distinguished_from = "Mainstream astrology's tropical zodiac (signs tied to seasonal positions rather than actual constellations, decoupled from precession); the cross-cultural zodiac-equivalents (the Chinese twelve-animal cycle, the Indian nakshatra system, Mesoamerican calendrical traditions) that carry parallel content in their own framings; and the wider astronomical constellation set (the 88 IAU constellations, of which the twelve zodiacal ones are a subset)"
-status_in_framework = "Foundational; the zodiac is the observational-symbolic complement to the World Age chronology, the two together forming the corpus's cosmic-chronological architecture"
-principal_corpus_treatment = "*timeline.epub*, particularly the Libra chapter's 'The Zodiacal Framework as Engineering Tool'; Jean Sendy, *L'ère du Verseau* (1970), on Moses's use of zodiacal symbolism (the *religion zodiacale*)"
+rows = [
+    ["type", "The band of constellations along the ecliptic; the observational framework underlying the precessional World Ages"],
+    ["definition", "The band of sky extending approximately 8° on either side of the ecliptic, divided into twelve constellational regions named after small figures (animal, human, and inanimate) traversed by the sun, moon, and planets in their apparent celestial motion"],
+    ["the_twelve_signs", "Aries (the Ram), Taurus (the Bull), Gemini (the Twins), Cancer (the Crab), Leo (the Lion), Virgo (the Virgin), Libra (the Scales), Scorpio (the Scorpion), Sagittarius (the Archer), Capricorn (the Sea-Goat), Aquarius (the Water-Bearer), Pisces (the Fishes)"],
+    ["six_paired_oppositions", "Aries↔Libra, Taurus↔Scorpio, Gemini↔Sagittarius, Cancer↔Capricorn, Leo↔Aquarius, Virgo↔Pisces — six axes producing the doubled-signature principle"],
+    ["ecliptic_basis", "The ecliptic — the apparent annual path of the sun against the stellar background, produced by Earth's orbital motion around the sun, inclined approximately 23.44° to the celestial equator"],
+    ["constellational_basis", "The twelve constellations occupy varying angular extents along the ecliptic (modern IAU boundaries; idealized 30°-per-sign in classical astrological usage); the constellations are not equal in size — Virgo is the largest, Cancer the smallest"],
+    ["mechanism_of_precessional_relevance", "The vernal equinox precesses backward (westward) through the zodiac at approximately one constellation per 2,160 years, producing the precessional age sequence (Capricorn → Sagittarius → Scorpio → ... → Pisces → Aquarius → back to Capricorn)"],
+    ["framework_reading", "The zodiac as the Elohim's engineering tool — the long-duration calendar devised for their project on Earth, its names and paired-opposition structure functional features rather than mystical conventions"],
+    ["zodiacal_names_origin", "On the corpus's reading, the Elohim's own shorthand for the twelve ecliptic segments, inherited by human civilizations through post-flood cultural transmission and modified while the twelvefold structure was preserved"],
+    ["distinguished_from", "Mainstream astrology's tropical zodiac (signs tied to seasonal positions rather than actual constellations, decoupled from precession); the cross-cultural zodiac-equivalents (the Chinese twelve-animal cycle, the Indian nakshatra system, Mesoamerican calendrical traditions) that carry parallel content in their own framings; and the wider astronomical constellation set (the 88 IAU constellations, of which the twelve zodiacal ones are a subset)"],
+    ["status_in_framework", "Foundational; the zodiac is the observational-symbolic complement to the World Age chronology, the two together forming the corpus's cosmic-chronological architecture"],
+    ["principal_corpus_treatment", "*timeline.epub*, particularly the Libra chapter's 'The Zodiacal Framework as Engineering Tool'; Jean Sendy, *L'ère du Verseau* (1970), on Moses's use of zodiacal symbolism (the *religion zodiacale*)"],
+]
 +++
 
 The **Zodiac** (Greek: ζῳδιακὸς κύκλος, *zōidiakos kyklos*, "circle of small
@@ -73,10 +75,10 @@ astronomy through Greek systematisation into modern astronomy and astrology
 alike.
 
 The zodiac matters to the Wheel of Heaven framework as the constellational
-backbone of its chronology. {% claim(type="framework", id="woh-claim-0003") %}The twelve signs name the twelve **precessional
+backbone of its chronology. {% <claim type="framework" id="woh-claim-0003"> %}The twelve signs name the twelve **precessional
 ages** — the roughly 2,160-year intervals through which the
 [precession of the equinoxes](../precession/) carries the spring equinox point
-backward around the [Great Year](../great-year/) of about 25,920 years.{% end %} On the
+backward around the [Great Year](../great-year/) of about 25,920 years.{% </claim> %} On the
 framework's reading the zodiac is not a mystical inheritance but an engineering
 instrument: the long-duration calendar the [Elohim](../elohim/) used to organise
 their project on Earth, its names and structure inherited — and mythologised —
@@ -197,18 +199,18 @@ The reading has a scholarly lineage. Its cross-cultural half rests on *Hamlet's
 Mill* (Giorgio de Santillana and Hertha von Dechend, 1969), the study of
 precession encoded in world mythology that the corpus adopts as interpretive
 infrastructure — honestly, as an inferred reading rather than settled
-fact.{{ cite(id="hamlets-mill", text="[1]", title="de Santillana & von Dechend, *Hamlet's Mill* (1969) — precessional content encoded in cross-cultural myth") }}
+fact.{{ <cite id="hamlets-mill" text="[1]" title="de Santillana & von Dechend, *Hamlet's Mill* (1969) — precessional content encoded in cross-cultural myth" /> }}
 Its biblical half draws on **Jean Sendy**, whose *L'ère du Verseau* (1970) reads
 Moses as working through a *religion zodiacale*: aware that the equinox had moved
 from Taurus into Aries, he cast the Golden Calf as a "calf, son of the Bull" —
 the old bull-cult surviving illegitimately into the age of the
-ram.{{ cite(id="the-coming-of-the-gods", text="[2]", title="Sendy, *L'Ère du Verseau* (1970) — Moses and the religion zodiacale; the precessional reading of biblical symbolism") }}
+ram.{{ <cite id="the-coming-of-the-gods" text="[2]" title="Sendy, *L'Ère du Verseau* (1970) — Moses and the religion zodiacale; the precessional reading of biblical symbolism" /> }}
 Sendy carries the same logic into the next age: Christianity as a *religion
 zodiacale* of Pisces, with the fish as its emblem and the Virgin as the paired
 opposite sign. The nineteenth-century "Gospel in the Stars" writers — Frances
 Rolleston, Joseph Seiss, Ethelbert Bullinger — pressed a related case that the
 constellations encode a Hebrew salvation
-narrative;{{ cite(id="mazzaroth-rolleston", text="[3]", title="Rolleston, *Mazzaroth; or, The Constellations* (1862)") }}{{ cite(id="the-gospels-in-the-stars", text="[4]", title="Seiss, *The Gospel in the Stars* (1882)") }}
+narrative;{{ <cite id="mazzaroth-rolleston" text="[3]" title="Rolleston, *Mazzaroth; or, The Constellations* (1862)" /> }}{{ <cite id="the-gospels-in-the-stars" text="[4]" title="Seiss, *The Gospel in the Stars* (1882)" /> }}
 the framework takes their evidence of an old zodiacal-encoding awareness
 seriously without endorsing the Christian reading they built on it. David
 Ulansey's account of the Mithraic *tauroctony* as a star-map of the

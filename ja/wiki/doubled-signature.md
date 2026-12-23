@@ -27,19 +27,21 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "歳差運動の時代の象徴体系を読むための解釈学的原則"
-basic_observation = "各歳差運動の時代は、その天文学的な署名を、現在の黄道十二宮の星座と、黄道軸上でその反対側にある星座の両方にわたって、図像的・宗教的な形で刻み込む"
-mechanism = "冗長な二重の援用によって、天文学的な同一性が数世紀にわたる文化的伝達を生き延びる"
-zodiacal_opposition_axes = "牡羊座・天秤座、牡牛座・蠍座、双子座・射手座、蟹座・山羊座、獅子座・水瓶座、乙女座・魚座"
-worked_cases = "魚座・乙女座(キリスト教)、牡羊座・天秤座(モーセの時代)、牡牛座・蠍座(アブラハムによる再建)、水瓶座・獅子座(現在の時代)"
-principal_antecedent = "ジョルジョ・デ・サンティラーナ、ヘルタ・フォン・デッヒェント『*Hamlet's Mill: An Essay Investigating the Origins of Human Knowledge and its Transmission Through Myth*』(ボストン:ガンビット社、1969年)"
-distinguished_from = "とりわけ歳差運動の時代の枠組み(コーパスのより広い年代学を構造化する)。宇宙的競争の枠組み(複数の人類にかかわる)。歳差運動そのもの(根底にある天文現象)"
-status_in_source_material = "ラエリアンの典拠資料には見られない。『ハムレットの臼』から引き出され、コーパスの十二の時代の枠組み全体に体系的に適用される、コーパス内部の解釈原則"
-principal_text = "『ハムレットの臼』(サンティラーナ、フォン・デッヒェント、1969年)。この原則を適用する Wheel of Heaven コーパスの諸章"
-principal_framework_source = "ジョルジョ・デ・サンティラーナ、ヘルタ・フォン・デッヒェント『ハムレットの臼』(1969年)。ジャン・サンディ『*L'ère du Verseau*』(1970年)"
+rows = [
+    ["type", "歳差運動の時代の象徴体系を読むための解釈学的原則"],
+    ["basic_observation", "各歳差運動の時代は、その天文学的な署名を、現在の黄道十二宮の星座と、黄道軸上でその反対側にある星座の両方にわたって、図像的・宗教的な形で刻み込む"],
+    ["mechanism", "冗長な二重の援用によって、天文学的な同一性が数世紀にわたる文化的伝達を生き延びる"],
+    ["zodiacal_opposition_axes", "牡羊座・天秤座、牡牛座・蠍座、双子座・射手座、蟹座・山羊座、獅子座・水瓶座、乙女座・魚座"],
+    ["worked_cases", "魚座・乙女座(キリスト教)、牡羊座・天秤座(モーセの時代)、牡牛座・蠍座(アブラハムによる再建)、水瓶座・獅子座(現在の時代)"],
+    ["principal_antecedent", "ジョルジョ・デ・サンティラーナ、ヘルタ・フォン・デッヒェント『*Hamlet's Mill: An Essay Investigating the Origins of Human Knowledge and its Transmission Through Myth*』(ボストン:ガンビット社、1969年)"],
+    ["distinguished_from", "とりわけ歳差運動の時代の枠組み(コーパスのより広い年代学を構造化する)。宇宙的競争の枠組み(複数の人類にかかわる)。歳差運動そのもの(根底にある天文現象)"],
+    ["status_in_source_material", "ラエリアンの典拠資料には見られない。『ハムレットの臼』から引き出され、コーパスの十二の時代の枠組み全体に体系的に適用される、コーパス内部の解釈原則"],
+    ["principal_text", "『ハムレットの臼』(サンティラーナ、フォン・デッヒェント、1969年)。この原則を適用する Wheel of Heaven コーパスの諸章"],
+    ["principal_framework_source", "ジョルジョ・デ・サンティラーナ、ヘルタ・フォン・デッヒェント『ハムレットの臼』(1969年)。ジャン・サンディ『*L'ère du Verseau*』(1970年)"],
+]
 +++
 
-The **Doubled Signature** is a hermeneutic principle, drawn from Giorgio de Santillana and Hertha von Dechend's *Hamlet's Mill: An Essay Investigating the Origins of Human Knowledge and its Transmission Through Myth* (1969) and applied systematically by the Wheel of Heaven corpus, by which {% claim(type="speculative", id="woh-claim-0044") %}each precessional age encodes its astronomical signature in iconographic and religious form across two zodiacal signs: the current sign, which marks the constellation against which the vernal equinox rises, and its opposite across the zodiacal axis, which appears at the autumnal equinox and supplies the iconographic counterweight.{% end %} Encoding the signature in *two* symbolic complexes rather than one is the principle's operative feature: the redundancy lets the astronomical identity survive centuries of transmission during which the original meaning is lost, the first observers are forgotten, and later theological elaboration obscures the astronomical content.
+The **Doubled Signature** is a hermeneutic principle, drawn from Giorgio de Santillana and Hertha von Dechend's *Hamlet's Mill: An Essay Investigating the Origins of Human Knowledge and its Transmission Through Myth* (1969) and applied systematically by the Wheel of Heaven corpus, by which {% <claim type="speculative" id="woh-claim-0044"> %}each precessional age encodes its astronomical signature in iconographic and religious form across two zodiacal signs: the current sign, which marks the constellation against which the vernal equinox rises, and its opposite across the zodiacal axis, which appears at the autumnal equinox and supplies the iconographic counterweight.{% </claim> %} Encoding the signature in *two* symbolic complexes rather than one is the principle's operative feature: the redundancy lets the astronomical identity survive centuries of transmission during which the original meaning is lost, the first observers are forgotten, and later theological elaboration obscures the astronomical content.
 
 The corpus applies the principle across the twelve precessional ages of its chronology, developing four cases in detail. The **Pisces-Virgo signature** of the Christian era (fish-and-virgin) preserves the Piscean identity through the *ichthys*-bearing Christ paired with the Virgin Mary, whose virginity has been defended with exceptional theological insistence for two millennia — the mechanism, on this reading, by which the Virgo half was transmitted. The **Aries-Libra signature** of the Mosaic period (ram-and-balance) pairs the age's ram-iconography — Moses's horns, the shofar, the Passover lamb, the substitutionary ram of Isaac, the Egyptian Khnum, the Greek golden fleece — with the scales-of-justice imagery of the Mosaic legal-ethical tradition. The **Taurus-Scorpio signature** of the Abrahamic reconstruction (bull-and-scorpion) pairs the bull-cults of the age (Mesopotamian, Cretan, Egyptian, Indian) with the scorpion-iconography at the margins of the same traditions. The **Aquarius-Leo signature** of the present Aquarian age (water-bearer-and-lion) is being laid down now: water-imagery saturates information-age metaphor and Christian baptismal practice, while lion-imagery emerges through the Christian Lion-of-Judah motif, resurgent political-sovereignty imagery, and solar-illumination metaphor.
 

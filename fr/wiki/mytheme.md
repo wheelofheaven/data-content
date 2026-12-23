@@ -28,16 +28,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Unité analytique technique de la méthode structurale de Claude Lévi-Strauss pour l'étude du mythe ; aussi terme populaire plus large désignant les motifs mythologiques transculturels récurrents"
-coined_by = "Claude Lévi-Strauss (1908-2009), anthropologue structuraliste français"
-principal_articulation = "Lévi-Strauss, « La structure des mythes » (*Journal of American Folklore*, 1955), repris dans *Anthropologie structurale* (1958) ; développé dans les *Mythologiques* (4 vol., 1964-1971)"
-linguistic_analogy = "Mythème : mythe :: phonème : langue ; le mythème est l'unité relationnelle, non le contenu isolé"
-principal_methodology = "Analyse comparée des variantes : recueillir plusieurs variantes d'un mythe dans différents contextes culturels, identifier les éléments relationnels récurrents (mythèmes) et les disposer en colonnes pour faire apparaître les relations structurales sous-jacentes (généralement des oppositions binaires et leurs médiations)"
-canonical_example = "Le mythe d'Œdipe analysé dans « La structure des mythes » en quatre colonnes : (1) rapports de parenté surestimés ; (2) rapports de parenté sous-estimés ; (3) négation de l'autochtonie de l'homme ; (4) persistance de l'autochtonie de l'homme"
-broader_popular_usage = "Tout élément narratif récurrent — motif, type de personnage, schéma narratif — présent dans plusieurs cultures ; dans cet usage, largement interchangeable avec « motif mythologique »"
-corpus_position = "Mobilise à la fois le sens lévi-straussien strict et le sens populaire plus large ; l'engagement méthodologique du corpus porte sur la reconnaissance de schémas transculturels plutôt que sur une école méthodologique unique ; le concept de mythème est un outil parmi d'autres dans l'engagement plus large de la Mythologie comparée"
-distinguished_from = "Le motif (le concept de catalogage plus large de Stith Thompson) ; le conte-type (le concept de type narratif d'Aarne-Thompson-Uther) ; l'archétype (le concept jungien de schéma psychologique) ; la fonction narrative (le concept narratologique structural de Propp) ; le narrème (le concept narratologique parallèle d'Eugene Dorfman)"
-status_in_framework = "Terme technique méthodologique au sein de l'engagement plus large de la Mythologie comparée ; renvoi à l'entrée [Mythologie comparée](../comparative-mythology/) pour l'engagement disciplinaire plus large"
+rows = [
+    ["type", "Unité analytique technique de la méthode structurale de Claude Lévi-Strauss pour l'étude du mythe ; aussi terme populaire plus large désignant les motifs mythologiques transculturels récurrents"],
+    ["coined_by", "Claude Lévi-Strauss (1908-2009), anthropologue structuraliste français"],
+    ["principal_articulation", "Lévi-Strauss, « La structure des mythes » (*Journal of American Folklore*, 1955), repris dans *Anthropologie structurale* (1958) ; développé dans les *Mythologiques* (4 vol., 1964-1971)"],
+    ["linguistic_analogy", "Mythème : mythe :: phonème : langue ; le mythème est l'unité relationnelle, non le contenu isolé"],
+    ["principal_methodology", "Analyse comparée des variantes : recueillir plusieurs variantes d'un mythe dans différents contextes culturels, identifier les éléments relationnels récurrents (mythèmes) et les disposer en colonnes pour faire apparaître les relations structurales sous-jacentes (généralement des oppositions binaires et leurs médiations)"],
+    ["canonical_example", "Le mythe d'Œdipe analysé dans « La structure des mythes » en quatre colonnes : (1) rapports de parenté surestimés ; (2) rapports de parenté sous-estimés ; (3) négation de l'autochtonie de l'homme ; (4) persistance de l'autochtonie de l'homme"],
+    ["broader_popular_usage", "Tout élément narratif récurrent — motif, type de personnage, schéma narratif — présent dans plusieurs cultures ; dans cet usage, largement interchangeable avec « motif mythologique »"],
+    ["corpus_position", "Mobilise à la fois le sens lévi-straussien strict et le sens populaire plus large ; l'engagement méthodologique du corpus porte sur la reconnaissance de schémas transculturels plutôt que sur une école méthodologique unique ; le concept de mythème est un outil parmi d'autres dans l'engagement plus large de la Mythologie comparée"],
+    ["distinguished_from", "Le motif (le concept de catalogage plus large de Stith Thompson) ; le conte-type (le concept de type narratif d'Aarne-Thompson-Uther) ; l'archétype (le concept jungien de schéma psychologique) ; la fonction narrative (le concept narratologique structural de Propp) ; le narrème (le concept narratologique parallèle d'Eugene Dorfman)"],
+    ["status_in_framework", "Terme technique méthodologique au sein de l'engagement plus large de la Mythologie comparée ; renvoi à l'entrée [Mythologie comparée](../comparative-mythology/) pour l'engagement disciplinaire plus large"],
+]
 +++
 
 **Mytheme** is, in its strict technical sense, the principal analytical unit of **Claude Lévi-Strauss**'s structural-anthropological method for the study of myth. Lévi-Strauss articulated the concept principally in "The Structural Study of Myth" (*Journal of American Folklore*, 1955; subsequently incorporated as chapter eleven of *Structural Anthropology*, 1958) and developed it across the four-volume *Mythologiques* (1964-1971).

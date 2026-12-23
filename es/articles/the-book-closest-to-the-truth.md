@@ -92,7 +92,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes keyed by 1-based index to the
-# {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "Una unidad persa premétrica de distancia de marcha, aproximadamente el terreno cubierto en una hora —unos 5,5 a 6 kilómetros—. Heródoto la calcula en treinta estadios. Entró en el hebreo rabínico como el *parsah* (פַּרְסָה, plural פַּרְסָאוֹת *parsa'ot*, del persa *farsang*) y siguió siendo la unidad estándar de larga distancia del Talmud de Babilonia." },
@@ -114,7 +114,7 @@ footnotes = [
 En algún momento de los últimos siglos de la Antigüedad —la fecha exacta es
 una de las cosas de las que trata este Explicativo—, un escritor hebreo
 consignó la altura de Dios. Lo hizo en unidades. La cifra la entrega un ángel,
-jurada como una declaración jurada, y tasada en *parasangas*{{ footnote(id="1") }},
+jurada como una declaración jurada, y tasada en *parasangas*{{ <footnote id="1" /> }},
 la legua persa que los pies de un viajero conocían como una hora de camino:
 desde el asiento de la gloria hacia arriba, 118 miríadas; desde el asiento de
 la gloria hacia abajo, 118 miríadas; la altura entera, 236 miríadas de miles.
@@ -126,12 +126,12 @@ plenitud del mundo entero—.
 
 Diecinueve siglos o así más tarde, en diciembre de 1973, un periodista francés
 de automovilismo de veintisiete años llamado Claude Vorilhon —
-{% wiki(slug="rael") %}Raël{% end %}— relató que un ser llamado
-{% wiki(slug="yahweh") %}Yahvé{% end %} pasó seis días explicándole la Biblia
+{% <wiki slug="rael"> %}Raël{% </wiki> %}— relató que un ser llamado
+{% <wiki slug="yahweh"> %}Yahvé{% </wiki> %} pasó seis días explicándole la Biblia
 hebrea dentro de un cráter volcánico en la Auvernia. En el libro que publicó al
 año siguiente, el ser se detiene en una tradición por encima de todas las demás:
 
-{% library(book="the-book-which-tells-the-truth", chapter=5, verse=51) %}
+{% <library book="the-book-which-tells-the-truth" chapter={5} verse={51}> %}
 Rastros de la verdad no los hay solo en la Biblia y los Evangelios; se
 encuentran testimonios en prácticamente todas las religiones. La Cábala es, en
 particular, uno de los libros más ricos en testimonios, pero no te habría
@@ -141,24 +141,24 @@ descripción, en el Cantar de los Cantares (V), del planeta de los creadores,
 así como de la distancia que lo separa de la Tierra. Allí se dice que la
 «altura del creador» es de 236,000 «parasangas» y que la «altura de sus
 talones» es de 30 millones de «parasangas».
-{% end %}
+{% </library> %}
 
 Tres párrafos más adelante llega el superlativo rotundo que da título a este
 Explicativo: *«La Cábala es el libro más cercano a la verdad»*
-({% libref(book="the-book-which-tells-the-truth", chapter=5, verse=54) %}TBWTT 5:54{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={54}> %}TBWTT 5:54{% </libref> %}).
 
 La mayoría de las afirmaciones del canon raeliano son lecturas —un laboratorio
-detrás del {% wiki(slug="genesis") %}Génesis{% end %}, un reinicio detrás del
-{% wiki(slug="great-flood") %}diluvio{% end %}—. Esta es una cita. Nombra un
+detrás del {% <wiki slug="genesis"> %}Génesis{% </wiki> %}, un reinicio detrás del
+{% <wiki slug="great-flood"> %}diluvio{% </wiki> %}—. Esta es una cita. Nombra un
 corpus, un capítulo, dos números y una unidad, y cada elemento puede
 comprobarse. Hacer la comprobación con honestidad ocupa toda la extensión de
 este artículo, porque el rastro atraviesa el texto más extraño de la mística
 judía, una disputa erudita a tres bandas sobre su antigüedad, un milenio de
 bochorno teológico por su contenido y —al final del todo— un barato libro de
 bolsillo francés con un revelador error de traducción. Vale la pena declarar el
-destino por adelantado: {% claim(type="inferred", id="woh-claim-0021") %}**el pasaje que Yahvé cita existe.** Se llama el
+destino por adelantado: {% <claim type="inferred" id="woh-claim-0021"> %}**el pasaje que Yahvé cita existe.** Se llama el
 *Shi'ur Qomah* (hebreo שִׁעוּר קוֹמָה, *šiʿur qômāh*, «la Medida de la
-Estatura»){% end %}, y el proyecto de Wheel of Heaven lo ha traducido íntegro:
+Estatura»){% </claim> %}, y el proyecto de Wheel of Heaven lo ha traducido íntegro:
 [*Shi'ur Qomah* — Traducción de Wheel of Heaven](/library/shiur-qomah-woh/).
 Lo que los números *significan* es exactamente el punto en que la corriente
 dominante y el canon se separan, y este artículo marcará esa línea cuando llegue
@@ -167,7 +167,7 @@ a ella.
 ## Qué es la Cábala —y qué no es
 
 El propio fraseo del canon contiene un enigma, y empieza con la palabra. La
-{% wiki(slug="kabbalah") %}Cábala{% end %} no es un libro. El hebreo
+{% <wiki slug="kabbalah"> %}Cábala{% </wiki> %} no es un libro. El hebreo
 קַבָּלָה (*qabbalah*) significa «recepción», «lo que se recibe», de la raíz
 ק־ב־ל (*q-b-l*), «recibir» —un verbo ordinario y corriente de la lengua (una
 *kabbalah* es un recibo de compra en el Israel moderno; *kabbalat Shabbat* es la
@@ -180,7 +180,7 @@ la Torá en el Sinaí y la transmitió a Josué, Josué a los Ancianos, los Anci
 a los Profetas, y los Profetas a los Hombres de la Gran Asamblea»* (Pirkei Avot
 1:1). La autodescripción de la tradición —שַׁלְשֶׁלֶת הַקַּבָּלָה,
 *shalshelet ha-Kabbalah*, «la cadena de la Tradición»— se remonta a través de
-{% wiki(slug="moses") %}Moisés{% end %} y sigue más atrás. Alexandre Safran
+{% <wiki slug="moses"> %}Moisés{% </wiki> %} y sigue más atrás. Alexandre Safran
 (1910–2006), que fue gran rabino de Rumanía durante los años de la guerra y
 luego gran rabino de Ginebra durante medio siglo, resumió la afirmación
 tradicional en una frase: *«La Cábala excede, en antigüedad, a la Revelación del
@@ -189,7 +189,7 @@ la historia de Israel.»* El judaísmo rabínico institucionalizó tanto la caut
 como el contenido. Los primeros rabinos reconocían dos currículos esotéricos
 —מַעֲשֵׂה בְּרֵאשִׁית (*ma'aseh bereshit*), «la obra de la creación», los
 secretos tras el primer capítulo del Génesis, y מַעֲשֵׂה מֶרְכָּבָה
-(*ma'aseh merkavah*), «la obra del carro»,{{ footnote(id="3") }} los secretos
+(*ma'aseh merkavah*), «la obra del carro»,{{ <footnote id="3" /> }} los secretos
 tras la visión del trono de Ezequiel— y la Mishná prohíbe exponer el segundo
 incluso ante un único discípulo, a menos que sea sabio y entienda por su propia
 cuenta (Ḥaguigá 2:1).
@@ -210,7 +210,7 @@ de 1280 —presentado como las enseñanzas de un sabio del siglo II, aunque la
 erudición moderna lo atribuye principalmente a Moisés de León— y articula el
 sistema maduro: la incognoscible Divinidad infinita, אֵין סוֹף (*Ein Sof*, «Sin
 Fin»), desplegándose hacia el mundo a través de diez *sefirot* dispuestas como
-el {% wiki(slug="tree-of-life") %}Árbol de la Vida{% end %}. El círculo de Isaac
+el {% <wiki slug="tree-of-life"> %}Árbol de la Vida{% </wiki> %}. El círculo de Isaac
 Luria en Safed reconstruyó el sistema una vez más en el siglo XVI en torno a la
 catástrofe cósmica y la reparación. Esta es la biblioteca que la palabra
 «Cábala» nombra normalmente —y nada de ello es la fuente de la cita de Yahvé—.
@@ -226,7 +226,7 @@ palabra que la mayoría de los lectores no habrán encontrado—.
 Entre aproximadamente los siglos III y VIII d. C. —la disputa sobre la datación
 tiene su propia sección más abajo—, místicos judíos anónimos produjeron un
 cuerpo de escritos que la erudición llama la **literatura Hekhalot**, de
-הֵיכָלוֹת (*hekhalot*), «palacios» o «salas».{{ footnote(id="2") }} Estos textos
+הֵיכָלוֹת (*hekhalot*), «palacios» o «salas».{{ <footnote id="2" /> }} Estos textos
 describen la ascensión del iniciado a través de siete palacios celestiales
 concéntricos, cada uno con guardianes angélicos armados, hasta la sala del trono
 de Dios —la מֶרְכָּבָה (*merkavah*), el trono-carro con ruedas que el profeta
@@ -242,7 +242,7 @@ que esta cultura apreciaba por encima de cualquier otro: el conocimiento total,
 permanente e inolvidable de la Torá. Las obras principales llevan nombres como
 *Hekhalot Rabbati* («Los Palacios Mayores»), *Hekhalot Zutarti* («Los Palacios
 Menores»), *Merkavah Rabbah* («El Gran Carro») y *3 Enoc* —y todas ellas están
-escritas en nombre de los grandes rabinos del siglo II{{ footnote(id="4") }}
+escritas en nombre de los grandes rabinos del siglo II{{ <footnote id="4" /> }}
 Ismael y Akiva, que sirven a la tradición como sus dos viajeros autorizados:
 Akiva, en la famosa leyenda del Talmud, el único de cuatro sabios que entró en
 el *pardés* —el huerto, el paraíso— y salió entero.
@@ -274,14 +274,14 @@ la edición de Ámsterdam de 1701—.
 
 El *Shi'ur Qomah* se anuncia a sí mismo como testimonio —una deposición,
 angélicamente notariada—. El rabino Ismael relata el juramento del ángel
-Metatron{{ footnote(id="8") }}:
+Metatron{{ <footnote id="8" /> }}:
 
-{% library(book="shiur-qomah-woh", chapter=1, verse=2, interlinear=true) %}
+{% <library book="shiur-qomah-woh" chapter={1} verse={2} interlinear={true}> %}
 El R. Yishmael dijo: Metatron, el Gran Príncipe del Testimonio, me dijo: Doy fe
 con este testimonio por YHWH, el Elohim de Israel, el Dios viviente y perdurable,
 exaltado y grande, encumbrado y ensalzado, que nos rescata y nos redime y me
 libra de toda cosa mala.
-{% end %}
+{% </library> %}
 
 El nombre del texto declara su cometido. שִׁעוּר (*shiʿur*) es «medida»,
 «cantidad», «monto» —la misma palabra que un israelí moderno usa para una
@@ -291,30 +291,30 @@ la planta de un edificio— y en el arameo del período puede significar simplem
 oírlo, la medida del cuerpo. La pregunta que el texto responde está planteada
 dentro de él, en la propia voz del rabino Ismael:
 
-{% library(book="shiur-qomah-woh", chapter=1, verse=9, interlinear=true) %}
+{% <library book="shiur-qomah-woh" chapter={1} verse={9} interlinear={true}> %}
 El R. Yishmael dice: cuán grande es la medida de la estatura del Santo, bendito
 sea, que está oculto a todas las criaturas.
-{% end %}
+{% </library> %}
 
 Y la respuesta llega bajo juramento:
 
-{% library(book="shiur-qomah-woh", chapter=1, verse=3, interlinear=true) %}
+{% <library book="shiur-qomah-woh" chapter={1} verse={3} interlinear={true}> %}
 Desde el asiento de su gloria hacia arriba, 118 miríadas, y desde el asiento de
 su gloria hacia abajo, 118 miríadas. Su altura es de 236 miríadas de miles de
 parasangas.
-{% end %}
+{% </library> %}
 
 La simetría —118 arriba, 118 abajo— es deliberada, y también lo es el modismo, y
 seguir ambos requiere dos hechos sobre cómo maneja los números el hebreo.
 Primero: el hebreo de esta literatura no escribe numerales. Las cantidades se
 deletrean en palabras, apiladas a partir de bloques nombrados —el
 אֶלֶף (*elef*), mil, y el רִבּוֹא (*ribbo*), la miríada de diez
-mil—.{{ footnote(id="5") }} «Su altura es de 236 miríadas de miles de parasangas»
+mil—.{{ <footnote id="5" /> }} «Su altura es de 236 miríadas de miles de parasangas»
 —רוּמֵיהּ מָאתַיִם וּשְׁלֹשִׁים וְשִׁשָּׁה רִבְבוֹת אֲלָפִים פַּרְסָאוֹת— se
 desglosa, por tanto, como 236 × 10,000 × 1,000: dos mil trescientos sesenta
 millones de parasangas. Segundo: cada letra hebrea funciona también como número
 (א = 1, ב = 2, y así hasta ת = 400), lo que significa que cada palabra hebrea es
-también una suma —el arte interpretativo llamado gematría—.{{ footnote(id="7") }}
+también una suma —el arte interpretativo llamado gematría—.{{ <footnote id="7" /> }}
 De ahí procede el 236. El Salmo 147:5 alaba a Dios como
 גָּדוֹל אֲדוֹנֵינוּ וְרַב כֹּחַ (*gadol adoneinu ve-rav koaḥ*), «Grande es
 nuestro Señor y de mucho poder» —y las letras de *ve-rav koaḥ* suman
@@ -326,12 +326,12 @@ pantorrillas, muslos, lomos, cuello, cráneo, barba, ojos, hombros, brazos, dedo
 de las manos, dedos de los pies —cada uno con una dimensión, y cada uno con un
 nombre impronunciable—. Las plantas vienen primero:
 
-{% library(book="shiur-qomah-woh", chapter=1, verse=10, interlinear=true) %}
+{% <library book="shiur-qomah-woh" chapter={1} verse={10} interlinear={true}> %}
 Las plantas de sus pies llenan el mundo entero, como está dicho: «Así dijo YHWH:
 los cielos son mi trono y la tierra es el estrado de mis pies.»
-{% end %}
+{% </library> %}
 
-En la recensión del *Sefer Raziel*{{ footnote(id="6") }} —la impresa, la que se
+En la recensión del *Sefer Raziel*{{ <footnote id="6" /> }} —la impresa, la que se
 puede procurar—, la altura de esas plantas es
 שְׁלֹשׁ רִבְבוֹת אֲלָפִים פַּרְסָאוֹת (*shalosh rivevot alafim parsa'ot*): tres
 miríadas de miles, treinta millones de parasangas. Y en la recensión del Sefer
@@ -343,7 +343,7 @@ edición crítica—, la misma línea reza: «La altura de Sus plantas es de
 Yahvé, asentada en los manuscritos. La primera cifra es más extraña y más
 interesante. El texto crítico dice 236 miríadas de miles —2360 millones—. Yahvé
 dice 236,000. Pero la tradición misma ya arrastra la forma truncada: el polemista
-caraíta{{ footnote(id="11") }} al-Qirqisānī, del siglo X, citando el texto para
+caraíta{{ <footnote id="11" /> }} al-Qirqisānī, del siglo X, citando el texto para
 burlarse de él, informa de que «Su altura, desde la planta de Su pie hasta Su
 estatura entera, comprende 236,000 parasangas». Los copistas y los testigos
 hostiles llevaban mil años dejando caer las miríadas antes de que nadie en la
@@ -360,33 +360,33 @@ accidente de homonimia o bien la callada broma de un escriba, que las *parsot* d
 sus pies miden tantas *parsa'ot*—. Y el texto se totaliza a sí mismo, en una suma
 que abandona la precisión por completo:
 
-{% library(book="shiur-qomah-woh", chapter=1, verse=39, interlinear=true) %}
+{% <library book="shiur-qomah-woh" chapter={1} verse={39} interlinear={true}> %}
 Resulta que la medida entera completa es de una gran-cantidad-de-miríadas de
 miríadas de miles de parasangas de altura, y de mil mil miríadas de parasangas de
 anchura.
-{% end %}
+{% </library> %}
 
 Otras dos características del texto importan para todo lo que sigue. La primera es
 su tabla de conversión. Alguien —el texto lo escenifica como Metatron
 adelantándose a la aritmética del rabino Ismael— define la unidad:
 
-{% library(book="shiur-qomah-woh", chapter=1, verse=31, interlinear=true) %}
+{% <library book="shiur-qomah-woh" chapter={1} verse={31} interlinear={true}> %}
 Declara el cómputo de las parasangas —cuán grandes son—. Cada una de las
 parasangas es tres millas; cada una de las millas es 10,000 codos; cada codo es
 ⟨…⟩ palmos según su palmo; y su palmo es la plenitud del mundo entero completo.
-{% end %}
+{% </library> %}
 
 Estas son parasangas divinas. Cada una está construida a partir de palmos, y cada
 palmo es del ancho de un universo. La segunda característica es la promesa
 adjunta a saber todo esto —las líneas más citadas del texto en toda la tradición
 posterior, y, en su superficie, las más extrañas—:
 
-{% library(book="shiur-qomah-woh", chapter=1, verse=41, interlinear=true) %}
+{% <library book="shiur-qomah-woh" chapter={1} verse={41} interlinear={true}> %}
 El R. Yishmael dijo: yo y el R. Akiva somos garantes en este asunto —que todo el
 que conozca esta medida de nuestro Creador y la alabanza del Santo, bendito sea,
 tiene asegurado que es un hijo del mundo venidero, con tal solo de que la recite
 como Mishná todos y cada uno de los días.
-{% end %}
+{% </library> %}
 
 Dos sabios saliendo fiadores, en el sentido jurídico técnico, por la salvación de
 todo aquel que *recite las medidas a diario*. Sea lo que sea este texto por lo
@@ -400,12 +400,12 @@ es un libro bíblico, ocho capítulos de poesía amorosa, y ninguna parasanga
 aparece en ninguna parte de él—. Su capítulo quinto contiene la alabanza de la
 novia al cuerpo de su amado:
 
-{% library(book="song-of-solomon", chapter=5, verse=10, verse_end=15) %}
+{% <library book="song-of-solomon" chapter={5} verse={10} verse_end={15}> %}
 Mi amado es blanco y rubio, señalado entre diez mil. Su cabeza como oro
 finísimo... Sus manos como anillos de oro engastados de jacintos; su cuerpo como
 claro marfil cubierto de zafiros. Sus piernas, como columnas de mármol fundadas
 sobre basas de oro fino.
-{% end %}
+{% </library> %}
 
 El vínculo corre más hondo de lo que una mirada muestra. La tradición del siglo
 II leyó al amado del Cantar como Dios mismo, visto por todo Israel en el Mar Rojo
@@ -465,7 +465,7 @@ llevó las tradiciones paralelas aún más atrás, hasta los dos primeros siglos
 Cohen, en 1983, desmanteló la datación temprana pieza por pieza —el paralelo de
 Marcos se disuelve al inspeccionarlo, el informe de Orígenes es de segunda mano—
 y reconstruyó el argumento a favor de una composición en Babilonia en el siglo VI
-o VII, en los inicios de la era de los geonim{{ footnote(id="9") }}: lo bastante
+o VII, en los inicios de la era de los geonim{{ <footnote id="9" /> }}: lo bastante
 tardía como para citar el Talmud ya concluido, lo bastante temprana como para que
 Eleazar ha-Kallir, el gran poeta litúrgico de la Palestina bizantina, aluda ya al
 texto y a su versículo del salmo. Peter Schäfer (n. 1943) —el historiador del
@@ -506,10 +506,10 @@ sobre la garantía de Éxodo 23:21, «porque mi nombre está en él»— es llam
 יהוה הַקָּטָן, «el YHWH menor». Nuestro texto conoce a esta figura íntimamente y
 la maneja con precisión:
 
-{% library(book="shiur-qomah-woh", chapter=1, verse=56, interlinear=true) %}
+{% <library book="shiur-qomah-woh" chapter={1} verse={56} interlinear={true}> %}
 Y este joven —su estatura llena el mundo, y el Santo, bendito sea, lo llama
 «joven»—. Y este joven es Metatron, Príncipe de la Presencia.
-{% end %}
+{% </library> %}
 
 Un siervo cuya estatura llena el mundo, al servicio de un Amo cuyo *palmo* es el
 mundo: el *Shi'ur Qomah* mantiene los dos cuerpos rigurosamente distintos. El
@@ -545,11 +545,11 @@ el estridente antropomorfismo se transforma súbita y paradójicamente en su
 contrario: lo espiritual». El texto mismo lo dice en su centro. Habiendo tasado la
 barba en una miríada y media de parasangas, se detiene en seco ante el rostro:
 
-{% library(book="shiur-qomah-woh", chapter=1, verse=19, interlinear=true) %}
+{% <library book="shiur-qomah-woh" chapter={1} verse={19} interlinear={true}> %}
 Su barba, una miríada y 1,500 parasangas. Su nombre es HADRAQMASYA. Y la
 apariencia del rostro y la apariencia de las mejillas es como la forma de un
 aliento y con la figura de un alma; ninguna criatura es capaz de reconocerla.
-{% end %}
+{% </library> %}
 
 También debe oírse la disidencia: David Halperin, cuyo *The Faces of the Chariot*
 (1988) sigue siendo el relato más completo de cómo creció la tradición de la
@@ -562,7 +562,7 @@ concebirse en categorías humanas: él, "por así decirlo", es como un ser human
 sin embargo está oculto... Dios es trascendente e inmanente, a la vez oculto y
 revelado». Lo que el místico se lleva en realidad son los *nombres*: «el
 "sinsentido" es el mensaje: todo consiste en nombres». En esta lectura, el
-*Shi'ur Qomah* es teología apofática{{ footnote(id="10") }} conducida por
+*Shi'ur Qomah* es teología apofática{{ <footnote id="10" /> }} conducida por
 sobredosis —liturgia y teurgia, en la frase resumida de Cohen, una recitación
 diaria cuya recompensa garantizan los dos tannaim—.
 
@@ -602,25 +602,25 @@ distorsionado de dos distancias reales, conservado por una tradición que recita
 fielmente lo que había dejado de comprender —y él suministra la clave que faltaba,
 la unidad—:
 
-{% library(book="the-book-which-tells-the-truth", chapter=5, verse=52) %}
+{% <library book="the-book-which-tells-the-truth" chapter={5} verse={52}> %}
 La parasanga, que, como el parsec, es una unidad de medida, equivale a la
 distancia que recorre la luz en un segundo, es decir, unos 300,000 kilómetros.
 Nuestro planeta está a 30 millones de parasangas, es decir, a unos nueve billones
 de kilómetros, o un poco menos de un año luz.
-{% end %}
+{% </library> %}
 
 La aritmética es comprobable. Treinta millones de segundos-luz son 8,99 × 10¹²
 kilómetros —0,95 años luz, «un poco menos de un año luz», exactamente como dice el
 libro—; para dar escala, la astronomía dominante sitúa la estrella conocida más
 cercana, Próxima Centauri, a 4,25 años luz. La segunda cifra se despacha en el
 mismo aliento: las 236,000 parasangas son la distancia desde el
-{% wiki(slug="elohim-home-planet") %}planeta de los creadores{% end %} hasta su
+{% <wiki slug="elohim-home-planet"> %}planeta de los creadores{% </wiki> %} hasta su
 propio sol —70.800 millones de kilómetros, dice el canon, lo que equivale a 473
 unidades astronómicas, un planeta que orbita unas dieciséis veces más lejos que
 Neptuno, en torno a «una gran estrella» cuya mayor luminosidad haría habitable
 semejante órbita—. Y el lenguaje anatómico recibe una regla de descodificación
 propia: la «altura de los talones» es *«la distancia a la que sus talones reposan
-sobre un planeta»* ({% libref(book="the-book-which-tells-the-truth", chapter=5, verse=53) %}TBWTT 5:53{% end %})
+sobre un planeta»* ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={53}> %}TBWTT 5:53{% </libref> %})
 —el cuerpo del Creador se yergue, por así decir, con los pies en la Tierra y su
 asiento de gloria en casa, y las medidas de los miembros son estaciones de una
 ruta—. Donde la tradición mística veía un cuerpo demasiado vasto para figurárselo,
@@ -659,7 +659,7 @@ cadena de custodia de la tradición —una enseñanza más antigua que el Sinaí
 recibida antes que compuesta, entregada a Adán por un ángel según el mismísimo
 libro que llevó el fragmento a la imprenta— rima con el relato del canon acerca de
 lo que realmente fue: información transmitida desde
-{% wiki(slug="elohim") %}otro lugar{% end %}, custodiada por gentes que sabían que
+{% <wiki slug="elohim"> %}otro lugar{% </wiki> %}, custodiada por gentes que sabían que
 era importante mucho después de haber olvidado por qué.
 
 ## ¿Qué podía saber Claude Vorilhon en 1973?
@@ -700,7 +700,7 @@ pudieron obtenerse para esta auditoría y siguen siendo un asunto abierto.)
 **Y luego está Sérouya.** Henri Sérouya, un filósofo nacido en Jerusalén que pasó
 su carrera parisina escribiendo sobre mística y había publicado un volumen erudito
 sobre la Cábala con Grasset en 1947, destiló su tema en *La Kabbale*, el n.º 1105
-de la serie Que sais-je?{{ footnote(id="12") }} —impreso continuamente desde 1957,
+de la serie Que sais-je?{{ <footnote id="12" /> }} —impreso continuamente desde 1957,
 revisado en 1967, disponible en cualquier librería de estación de ferrocarril
 francesa por unos pocos francos—. En él comprime la página de Scholem en un solo
 párrafo. En él, las dimensiones hiperbólicas del cuerpo del Creador «ont leur
@@ -724,7 +724,7 @@ propio de este Explicativo, ofrecido con su prueba.
 Lo que la auditoría *no* encontró importa igual de mucho. Ninguna fuente anterior
 a 1973 —ni Scholem, ni Sérouya, ni las enciclopedias, ni la literatura
 paleoastronáutica— equipara la parasanga con un segundo-luz. La parasanga
-histórica es seis kilómetros de camino persa; el parsec{{ footnote(id="13") }} es
+histórica es seis kilómetros de camino persa; el parsec{{ <footnote id="13" /> }} es
 una acuñación no relacionada de 1913; el salto a «la distancia que recorre la luz
 en un segundo», que convierte un texto devocional en dos distancias astronómicas
 coherentes, aparece por primera vez en el propio *El libro que dice la verdad*. La
@@ -734,7 +734,7 @@ talones incluido, con un floreo numerológico original encima. La lectura intern
 al canon también está disponible, y el propio canon la suministra: Yahvé le dice a
 Vorilhon que fue elegido en parte porque vivía en «un país donde las nuevas ideas
 son bien recibidas»
-({% libref(book="the-book-which-tells-the-truth", chapter=1, verse=46) %}TBWTT 1:46{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={46}> %}TBWTT 1:46{% </libref> %})
 —un mensajero encuentra sus fuentes allí donde su cultura las guarda, y un ser que
 explica un texto hebreo esotérico a un francés en 1973 bien podría citarlo en la
 única forma en que el mundo del francés lo había transmitido, truncaciones,

@@ -26,15 +26,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "宇宙における生命の起源、進化、分布、未来を研究する科学分野。Wheel of Heaven の枠組みが意図的パンスペルミアの観点から読む主流の学問分野"
-discipline_founding = "*Exobiology*(地球外生物学)は1960年にジョシュア・レダーバーグが造語した。NASAの地球外生物学プログラムは1959–1960年に設立された。*astrobiology*(宇宙生物学)は1990年代に一般に使われるようになり、NASA宇宙生物学研究所の設立(1998年)によって正式なものとなった"
-principal_methodological_constraint = "サンディの単一データ点の問題(1970年):生物学には地球の生命という一つの例しかないため、そこから引き出される一般法則は、第二の事例が見つかるか与えられるまで暫定的なものにとどまる"
-principal_research_methods = "観測天文学と大気分光法。惑星の条件と前生物的化学の実験室でのシミュレーション。現地での測定(火星探査車、エウロパ・クリッパー)。理論的モデル化。隕石の分析。極限環境生物学"
-principal_contemporary_programs = "系外惑星の検出(ケプラー、TESS、JWST)。火星探査(キュリオシティ、パーサヴィアランス)。エウロパ・クリッパー(2024年打ち上げ)。SETI(アレン・テレスコープ・アレイ、ブレークスルー・リッスン)。生命の起源の研究(RNAワールド、熱水噴出孔、代謝先行説)"
-principal_pre_modern_history = "ギリシアの原子論者(アナクサゴラス、デモクリトス、エピクロス、ルクレティウス)。中世イスラームの思想(キンディー、ビールーニー)。ルネサンスの世界の複数性の伝統(ニコラウス・クザーヌス、ブルーノ、ケプラー)。近世の著述家(フォントネル、ホイヘンス)。19世紀のフラマリオン"
-corpus_position = "主流の宇宙生物学に正当な科学として取り組む。この枠組みは地球の生命をエロヒムによって設計された作品 ― 意図的パンスペルミア(クリックとオーゲル、1973年)の具体的な一形態 ― として読むが、この読解が科学的な基準で独立に検証されていないことは認める"
-distinguished_from = "SETI(テクノシグネチャーの探索。宇宙生物学の一部)。UFO/UAP研究(別の証拠の領域)。古代宇宙飛行士仮説(現代ではなく歴史上の証拠)。異種生物学(地球型でない生化学の設計)"
-status_in_framework = "コーパスの創造の主張に最も直接的に関わる現代の科学的学問。この枠組みが意図的パンスペルミアの読解を位置づける分野"
+rows = [
+    ["type", "宇宙における生命の起源、進化、分布、未来を研究する科学分野。Wheel of Heaven の枠組みが意図的パンスペルミアの観点から読む主流の学問分野"],
+    ["discipline_founding", "*Exobiology*(地球外生物学)は1960年にジョシュア・レダーバーグが造語した。NASAの地球外生物学プログラムは1959–1960年に設立された。*astrobiology*(宇宙生物学)は1990年代に一般に使われるようになり、NASA宇宙生物学研究所の設立(1998年)によって正式なものとなった"],
+    ["principal_methodological_constraint", "サンディの単一データ点の問題(1970年):生物学には地球の生命という一つの例しかないため、そこから引き出される一般法則は、第二の事例が見つかるか与えられるまで暫定的なものにとどまる"],
+    ["principal_research_methods", "観測天文学と大気分光法。惑星の条件と前生物的化学の実験室でのシミュレーション。現地での測定(火星探査車、エウロパ・クリッパー)。理論的モデル化。隕石の分析。極限環境生物学"],
+    ["principal_contemporary_programs", "系外惑星の検出(ケプラー、TESS、JWST)。火星探査(キュリオシティ、パーサヴィアランス)。エウロパ・クリッパー(2024年打ち上げ)。SETI(アレン・テレスコープ・アレイ、ブレークスルー・リッスン)。生命の起源の研究(RNAワールド、熱水噴出孔、代謝先行説)"],
+    ["principal_pre_modern_history", "ギリシアの原子論者(アナクサゴラス、デモクリトス、エピクロス、ルクレティウス)。中世イスラームの思想(キンディー、ビールーニー)。ルネサンスの世界の複数性の伝統(ニコラウス・クザーヌス、ブルーノ、ケプラー)。近世の著述家(フォントネル、ホイヘンス)。19世紀のフラマリオン"],
+    ["corpus_position", "主流の宇宙生物学に正当な科学として取り組む。この枠組みは地球の生命をエロヒムによって設計された作品 ― 意図的パンスペルミア(クリックとオーゲル、1973年)の具体的な一形態 ― として読むが、この読解が科学的な基準で独立に検証されていないことは認める"],
+    ["distinguished_from", "SETI(テクノシグネチャーの探索。宇宙生物学の一部)。UFO/UAP研究(別の証拠の領域)。古代宇宙飛行士仮説(現代ではなく歴史上の証拠)。異種生物学(地球型でない生化学の設計)"],
+    ["status_in_framework", "コーパスの創造の主張に最も直接的に関わる現代の科学的学問。この枠組みが意図的パンスペルミアの読解を位置づける分野"],
+]
 +++
 
 **Astrobiology** is the scientific study of life in the universe — its origin,
@@ -160,8 +162,8 @@ mainstream astrobiology and the Wheel of Heaven reading reach for the same words
 
 ## The Wheel of Heaven reading
 
-{% claim(type="inferred", id="woh-claim-0067") %}The framework's account of terrestrial life is, in scientific vocabulary, a
-specific and detailed version of directed panspermia.{% end %}
+{% <claim type="inferred" id="woh-claim-0067"> %}The framework's account of terrestrial life is, in scientific vocabulary, a
+specific and detailed version of directed panspermia.{% </claim> %}
 
 On the reading developed from the [Raëlian](../raelism/) source material, life on
 Earth did not arise from unguided chemistry. It was **designed and synthesised**

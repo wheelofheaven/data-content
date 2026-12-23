@@ -26,17 +26,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Philosophische und wissenschaftliche Lehre, dass die funktionale Komplexität biologischer Systeme am besten durch intelligentes Design erklärt wird"
-two_senses = "Weiter Sinn: jede Lehre vom Design durch Intelligenz, mit Vorläufern bis zur aristotelischen Teleologie und zur mittelalterlichen Scholastik. Enger Sinn: die konkrete amerikanische intellektuelle Bewegung ab ca. 1991, verbunden mit dem Discovery Institute."
-foundational_modern_text = "Phillip E. Johnson, *Darwin on Trial* (Regnery Gateway, 1991)"
-key_movement_figures = "Phillip E. Johnson (1940–2019); Michael Behe (geb. 1952); William Dembski (geb. 1960); Stephen C. Meyer (geb. 1958); Jonathan Wells (geb. 1942); Paul Nelson; Jay Richards; Douglas Axe"
-principal_organisations = "Discovery Institute (Seattle, gegründet 1991); Center for Science and Culture (gegründet 1996, ursprünglich Center for the Renewal of Science and Culture)"
-foundational_arguments = "Nichtreduzierbare Komplexität (Behe 1996); spezifizierte Komplexität / der Design-Schluss (Dembski 1998); die Feinabstimmung der physikalischen Konstanten; der Ursprung biologischer Information; die Schwierigkeiten der Abiogenese"
-historical_antecedents = "Aristotelische Teleologie; die mittelalterliche Scholastik (der fünfte Weg des Thomas von Aquin); William Paleys *Natural Theology* (1802); die umfassendere Tradition der natürlichen Theologie des 19. Jahrhunderts"
-foundational_critique = "David Hume, *Dialogues Concerning Natural Religion* (1779); Charles Darwin, *On the Origin of Species* (1859); die umfassendere Tradition der Evolutionsbiologie des Mainstreams"
-landmark_court_case = "Kitzmiller v. Dover Area School District (M.D. Pa. 2005), Richter John E. Jones III; 139-seitiges Urteil, wonach ID keine Wissenschaft ist und seine Lehre an öffentlichen Schulen gegen die Establishment-Klausel verstößt"
-relevant_scientific_alternative = "Francis Crick und Leslie E. Orgel, „Directed Panspermia“, *Icarus* 19 (1973): 341–346; Crick, *Life Itself* (1981) — der Vorschlag, dass das Leben auf der Erde von einer außerirdischen Intelligenz bewusst ausgesät worden sein könnte; das nächste Gegenstück der Mainstream-Wissenschaft zur Position des Rahmens"
-framework_position = "Die Kernaussage des ID (biologische Systeme werden am besten durch intelligentes Design erklärt) wird umgedeutet: Die irdische biologische Komplexität, insbesondere der Mensch, ist das Produkt bewusster Gestaltung durch die Elohim, eine nichtirdische biologische Zivilisation. Die Position des Korpus steht der Hypothese der gelenkten Panspermie von Crick und Orgel näher als der heutigen ID-Bewegung; sie teilt mit dem ID die zentrale Design-Aussage, unterscheidet sich aber in der Identität des Designers, im Verhältnis zur Evolutionsbiologie und im politisch-religiösen Kontext."
+rows = [
+    ["type", "Philosophische und wissenschaftliche Lehre, dass die funktionale Komplexität biologischer Systeme am besten durch intelligentes Design erklärt wird"],
+    ["two_senses", "Weiter Sinn: jede Lehre vom Design durch Intelligenz, mit Vorläufern bis zur aristotelischen Teleologie und zur mittelalterlichen Scholastik. Enger Sinn: die konkrete amerikanische intellektuelle Bewegung ab ca. 1991, verbunden mit dem Discovery Institute."],
+    ["foundational_modern_text", "Phillip E. Johnson, *Darwin on Trial* (Regnery Gateway, 1991)"],
+    ["key_movement_figures", "Phillip E. Johnson (1940–2019); Michael Behe (geb. 1952); William Dembski (geb. 1960); Stephen C. Meyer (geb. 1958); Jonathan Wells (geb. 1942); Paul Nelson; Jay Richards; Douglas Axe"],
+    ["principal_organisations", "Discovery Institute (Seattle, gegründet 1991); Center for Science and Culture (gegründet 1996, ursprünglich Center for the Renewal of Science and Culture)"],
+    ["foundational_arguments", "Nichtreduzierbare Komplexität (Behe 1996); spezifizierte Komplexität / der Design-Schluss (Dembski 1998); die Feinabstimmung der physikalischen Konstanten; der Ursprung biologischer Information; die Schwierigkeiten der Abiogenese"],
+    ["historical_antecedents", "Aristotelische Teleologie; die mittelalterliche Scholastik (der fünfte Weg des Thomas von Aquin); William Paleys *Natural Theology* (1802); die umfassendere Tradition der natürlichen Theologie des 19. Jahrhunderts"],
+    ["foundational_critique", "David Hume, *Dialogues Concerning Natural Religion* (1779); Charles Darwin, *On the Origin of Species* (1859); die umfassendere Tradition der Evolutionsbiologie des Mainstreams"],
+    ["landmark_court_case", "Kitzmiller v. Dover Area School District (M.D. Pa. 2005), Richter John E. Jones III; 139-seitiges Urteil, wonach ID keine Wissenschaft ist und seine Lehre an öffentlichen Schulen gegen die Establishment-Klausel verstößt"],
+    ["relevant_scientific_alternative", "Francis Crick und Leslie E. Orgel, „Directed Panspermia“, *Icarus* 19 (1973): 341–346; Crick, *Life Itself* (1981) — der Vorschlag, dass das Leben auf der Erde von einer außerirdischen Intelligenz bewusst ausgesät worden sein könnte; das nächste Gegenstück der Mainstream-Wissenschaft zur Position des Rahmens"],
+    ["framework_position", "Die Kernaussage des ID (biologische Systeme werden am besten durch intelligentes Design erklärt) wird umgedeutet: Die irdische biologische Komplexität, insbesondere der Mensch, ist das Produkt bewusster Gestaltung durch die Elohim, eine nichtirdische biologische Zivilisation. Die Position des Korpus steht der Hypothese der gelenkten Panspermie von Crick und Orgel näher als der heutigen ID-Bewegung; sie teilt mit dem ID die zentrale Design-Aussage, unterscheidet sich aber in der Identität des Designers, im Verhältnis zur Evolutionsbiologie und im politisch-religiösen Kontext."],
+]
 +++
 
 **Intelligent Design** (ID) is, in the broad sense, the claim that the functional
@@ -152,10 +154,10 @@ of intelligence rather than of undirected chemistry — and then parts from the 
 movement on almost everything else.
 
 On the reading developed from the [Raëlian](../raelism/) source material, life on
-Earth did not assemble itself from unguided chemistry. {% claim(type="framework", id="woh-claim-0001") %}It was **designed and
+Earth did not assemble itself from unguided chemistry. {% <claim type="framework" id="woh-claim-0001"> %}It was **designed and
 synthesized** by the [Elohim](../elohim/), an advanced civilization from a world
 outside the solar system, who built terrestrial plants, animals, and finally
-humanity in laboratories and released them into a prepared biosphere.{% end %} The
+humanity in laboratories and released them into a prepared biosphere.{% </claim> %} The
 [Genesis](../genesis/) creation account is read as a compressed record of that
 work — the "days" as ordered phases of engineering, the making of humanity "in
 our image" as the deliberate modeling of a species on its makers — and

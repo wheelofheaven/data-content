@@ -26,16 +26,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "研究不明飞行物（UFO）与不明空中现象（UAP）报告，以及地球上是否存在非人类技术存在这一问题的跨学科领域；主要在主流科学之外进行"
-disciplinary_origin = "肯尼斯·阿诺德的目击事件，1947 年 6 月 24 日（华盛顿州雷尼尔山）；罗斯威尔回收事件，1947 年 7 月；美国空军的“信号计划”（1947–1949）、“怨恨计划”（1949–1952）与“蓝皮书计划”（1952–1969）"
-principal_figures = "J. 艾伦·海尼克（近距离接触分类；*The UFO Experience*，1972）；雅克·瓦莱（*Passport to Magonia*，1969；跨文化民俗框架）；唐纳德·基霍（早期普及者）；爱德华·鲁佩尔特（蓝皮书计划主持人；创造了「UFO」一词）；约翰·马克（哈佛精神病学家；绑架研究）"
-principal_us_government_programs = "信号计划（1947–1949）；怨恨计划（1949–1952）；蓝皮书计划（1952–1969）；AATIP（2007–2012）；UAP 特别工作组（2020）；全域异常解析办公室（AARO，2022）"
-modern_uap_era = "2017 年 12 月《纽约时报》关于 AATIP 的报道；2020 年 4 月五角大楼发布 FLIR1、Gimbal 与 GoFast 视频；2021 年 6 月国家情报总监办公室评估报告；2023 年 7 月有大卫·格鲁什作证的国会听证会；2023 年 9 月 NASA UAP 报告；2024 年 11 月后续听证会"
-principal_civilian_organizations = "NICAP；APRO；CUFOS（1973 年由海尼克创立）；MUFON"
-principal_skeptics = "唐纳德·孟泽尔；菲利普·克拉斯；卡尔·萨根；怀疑论调查委员会（CSICOP / CSI）"
-corpus_position = "把飞碟学视为 1973 年雷尔接触事件的更广背景，将其作为众多接触者报告之一加以讨论；本框架依据的是正典对接触的记述，而非飞碟学的开放问题"
-distinguished_from = "天体生物学（研究地外生命的主流科学）；SETI（搜寻技术信号）；远古外星人假说（历史上的过往接触）；外星政治学（政策分支领域）"
-status_in_framework = "本框架的奠基接触案例所处的当代领域；文献记录与外星解释分开对待"
+rows = [
+    ["type", "研究不明飞行物（UFO）与不明空中现象（UAP）报告，以及地球上是否存在非人类技术存在这一问题的跨学科领域；主要在主流科学之外进行"],
+    ["disciplinary_origin", "肯尼斯·阿诺德的目击事件，1947 年 6 月 24 日（华盛顿州雷尼尔山）；罗斯威尔回收事件，1947 年 7 月；美国空军的“信号计划”（1947–1949）、“怨恨计划”（1949–1952）与“蓝皮书计划”（1952–1969）"],
+    ["principal_figures", "J. 艾伦·海尼克（近距离接触分类；*The UFO Experience*，1972）；雅克·瓦莱（*Passport to Magonia*，1969；跨文化民俗框架）；唐纳德·基霍（早期普及者）；爱德华·鲁佩尔特（蓝皮书计划主持人；创造了「UFO」一词）；约翰·马克（哈佛精神病学家；绑架研究）"],
+    ["principal_us_government_programs", "信号计划（1947–1949）；怨恨计划（1949–1952）；蓝皮书计划（1952–1969）；AATIP（2007–2012）；UAP 特别工作组（2020）；全域异常解析办公室（AARO，2022）"],
+    ["modern_uap_era", "2017 年 12 月《纽约时报》关于 AATIP 的报道；2020 年 4 月五角大楼发布 FLIR1、Gimbal 与 GoFast 视频；2021 年 6 月国家情报总监办公室评估报告；2023 年 7 月有大卫·格鲁什作证的国会听证会；2023 年 9 月 NASA UAP 报告；2024 年 11 月后续听证会"],
+    ["principal_civilian_organizations", "NICAP；APRO；CUFOS（1973 年由海尼克创立）；MUFON"],
+    ["principal_skeptics", "唐纳德·孟泽尔；菲利普·克拉斯；卡尔·萨根；怀疑论调查委员会（CSICOP / CSI）"],
+    ["corpus_position", "把飞碟学视为 1973 年雷尔接触事件的更广背景，将其作为众多接触者报告之一加以讨论；本框架依据的是正典对接触的记述，而非飞碟学的开放问题"],
+    ["distinguished_from", "天体生物学（研究地外生命的主流科学）；SETI（搜寻技术信号）；远古外星人假说（历史上的过往接触）；外星政治学（政策分支领域）"],
+    ["status_in_framework", "本框架的奠基接触案例所处的当代领域；文献记录与外星解释分开对待"],
+]
 +++
 
 **Ufology** is the study of reports of **unidentified flying objects (UFOs)**
@@ -56,9 +58,9 @@ The Wheel of Heaven framework reads ufology as the broader context for its own
 founding case. Raëlism arose from a reported 1973 contact experienced by the
 French journalist Claude Vorilhon — later [Raël](../rael/) — and the
 [Elohim](../elohim/) of the canon are an advanced human civilization, not an
-unknown "alien" species. {% claim(type="inferred", id="woh-claim-0057") %}Read that way, ufology is the field within which that
+unknown "alien" species. {% <claim type="inferred" id="woh-claim-0057"> %}Read that way, ufology is the field within which that
 contact report sits: the framework engages the wider UFO/UAP record with
-interest, as consistent with its own account, without resting on it.{% end %}
+interest, as consistent with its own account, without resting on it.{% </claim> %}
 
 ## The field and its name
 

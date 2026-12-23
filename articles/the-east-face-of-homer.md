@@ -80,13 +80,13 @@ by side. The Greek poem begins with a man defined by distance and knowledge:
 > as he ventured his life and his comrades' safe return. (*Odyssey* 1.1–5)
 
 The Babylonian epic — in its Standard version, compiled centuries before
-Homer{{ footnote(id="1") }} — begins with another such man:
+Homer{{ <footnote id="1" /> }} — begins with another such man:
 
 > [Of him who] saw everything let [me te]ll the land,
 > [of him who] knew [the entire]ly [let me tea]ch his whole story. …
 > [He was compl]eted in wisdom, he who kn[ew] the entirety;
 > he saw the [se]cret, and opened up what was concealed;
-> he brought back intelligence from before the Flood.{{ footnote(id="2") }}
+> he brought back intelligence from before the Flood.{{ <footnote id="2" /> }}
 
 A far-traveller who saw the cities and minds of many; a far-traveller who
 saw everything, opened what was concealed, and carried knowledge back from
@@ -157,8 +157,8 @@ to take it in the dark.
 The inference runs: if Homer borrowed from Gilgamesh, then Greece is
 downstream of Mesopotamia; and if the fountainhead of Western literature is
 downstream, then the Near East is the origin of civilisation itself — the
-biblical theatre, the land of {% wiki(slug="tower-of-babel") %}Babel{% end %}
-and {% wiki(slug="sodom-and-gomorrah") %}the cities of the plain{% end %},
+biblical theatre, the land of {% <wiki slug="tower-of-babel"> %}Babel{% </wiki> %}
+and {% <wiki slug="sodom-and-gomorrah"> %}the cities of the plain{% </wiki> %},
 holds seniority over the classical world.
 
 Half of that conclusion is true, and none of it follows from the borrowing.
@@ -171,8 +171,8 @@ than two thousand years before any Greek literature was written down. Archaeolog
 stratum, and no one contests it.
 
 The literary borrowing, though, proves something smaller and more precise:
-contact, and prestige. {% claim(type="direct", id="woh-claim-0005") %}Archaic Greeks absorbed material from cultures they
-recognised as older, richer, and more learned than their own.{% end %} Borrowing
+contact, and prestige. {% <claim type="direct" id="woh-claim-0005"> %}Archaic Greeks absorbed material from cultures they
+recognised as older, richer, and more learned than their own.{% </claim> %} Borrowing
 shows the direction of cultural gravity in the eighth century; it does not
 by itself show where civilisation began, any more than medieval Europe's
 absorption of Arabic science makes Baghdad the origin of Europe. Sliding
@@ -193,23 +193,23 @@ was a young province of an old world, and its poets knew it.
 
 Everything to this point is mainstream scholarship, stated with its own
 confidence levels. What follows is the corpus's reading, and its epistemic
-status is `framework`: explicit in the {% wiki(slug="raelism") %}Raëlian{% end %}
+status is `framework`: explicit in the {% <wiki slug="raelism"> %}Raëlian{% </wiki> %}
 canon, developed by the corpus, and endorsed by no mainstream
-discipline.{{ footnote(id="3") }}
+discipline.{{ <footnote id="3" /> }}
 
 The canon's account of Greece has two anchors, set centuries apart, and the
 distance between them is the argument.
 
 The first anchor is familiar from the companion piece.
-{% libref(book="the-book-which-tells-the-truth", chapter=5, verse=54) %}TBWTT 5:54{% end %}
+{% <libref book="the-book-which-tells-the-truth" chapter={5} verse={54}> %}TBWTT 5:54{% </libref> %}
 lists the regions where the creators — the
-{% wiki(slug="elohim") %}Elohim{% end %} — maintained bases, and Greece is
+{% <wiki slug="elohim"> %}Elohim{% </wiki> %} — maintained bases, and Greece is
 named alongside the Andes and the Himalayas, with a characterisation
 attached: a land "where Mythology also contains great testimonies." On the
 canon's account, Greek myth is testimony in the same sense the biblical
 corpus is testimony: a human record, transformed by transmission, of the
 same creators and the same events. The
-{% wiki(slug="theomachy") %}Theomachy{% end %} entry and the companion
+{% <wiki slug="theomachy"> %}Theomachy{% </wiki> %} entry and the companion
 article develop what those testimonies are read as remembering; the point
 here is *when* this layer must refer to. Whatever the Greek tradition
 testifies about was already embedded in it when Hesiod systematised the
@@ -220,29 +220,29 @@ The second anchor is nothing like the first. In its reading of the book of
 Daniel, the canon reports a discrete, dated, and frankly political
 intervention:
 
-{% library(book="the-book-which-tells-the-truth", chapter=3, verse=214) %}
+{% <library book="the-book-which-tells-the-truth" chapter={3} verse={214}> %}
 If the Jewish people was dominated by the Persians and by the Greeks, it is because the creators, to punish it for its lack of faith, placed men of theirs, «angels», among these peoples, in order to have them accomplish technical progress explaining the great moments of their civilizations.
-{% end %}
+{% </library> %}
 
 The passage goes on to name the head of the Persian delegation: Michael,
 whom Daniel describes exactly where the canon points —
 
-{% library(book="daniel", chapter=10, verse=13) %}
+{% <library book="daniel" chapter={10} verse={13}> %}
 But the prince of the kingdom of Persia withstood me twenty-one days; but, behold, Michael, one of the chief princes, came to help me because I remained there with the kings of Persia.
-{% end %}
+{% </library> %}
 
 — and Daniel 10:20 announces the "prince of Greece" as next, which is where
-the canon's Greek emissaries stand.{{ footnote(id="4") }} Providence is
+the canon's Greek emissaries stand.{{ <footnote id="4" /> }} Providence is
 inverted: the empires that crushed Israel were rivals the creators had
 *equipped*, as punishment. The emissaries are technology transfer with a
 delegation head and a grievance.
 
 Now set the two anchors on a timeline, because the chronology does real
 work. Persian domination of Judea begins in 539 BCE; the Greek kingdoms
-take over after Alexander, in the fourth century. {% claim(type="framework", id="woh-claim-0006") %}The Homeric and Hesiodic
+take over after Alexander, in the fourth century. {% <claim type="framework" id="woh-claim-0006"> %}The Homeric and Hesiodic
 poems crystallised in the eighth and seventh centuries — roughly two
 hundred years before the first emissary in this account could have set
-foot among the Greeks.{% end %} The conclusion is one the corpus binds itself to:
+foot among the Greeks.{% </claim> %} The conclusion is one the corpus binds itself to:
 **the emissaries explain nothing in Homer.** Whoever taught Greece in the
 classical era, the *Odyssey* and the *Theogony* were already old when the
 lesson began. The documented archaic transmission — the poets, the traders,
@@ -257,11 +257,11 @@ Kept distinct, the two anchors support something larger than either: a
 continuity. Greece appears in the canon at the deep layer — a base region
 whose mythology preserves testimonies — and appears again in the classical
 layer, receiving emissaries during the era of the empires. Engagement at
-two moments, centuries apart, different in kind each time. {% claim(type="framework", id="woh-claim-0007") %}The corpus reads
+two moments, centuries apart, different in kind each time. {% <claim type="framework" id="woh-claim-0007"> %}The corpus reads
 this as the minimum outline of a continuous fact: **Greece lay within the
 Elohimian sphere throughout** — the same field of activity whose centre of
 gravity the biblical corpus records in the Near East, from Babel to the
-prophets.{% end %}
+prophets.{% </claim> %}
 
 Read this way, the mainstream picture and the canonical picture snap into
 registration. Scholarship finds Greece culturally embedded in the Near
@@ -356,7 +356,7 @@ east, and down.
 
 - [*The World Behind the Odyssey*](/articles/the-world-behind-the-odyssey/) — the first half of this pair: the oral tradition, the Bronze Age memories, and the theomachy readings this article builds on.
 - [*The Rain Over Helicon*](/articles/the-rain-over-helicon/) — the method audit behind both: how M. L. West grades a comparative case across Hesiod, Homer, poetic craft, and the contact routes, and where documented transmission stops and the framework reading begins.
-- The {% wiki(slug="theomachy") %}Theomachy{% end %} entry develops the battle-of-the-gods pattern across eight traditions.
+- The {% <wiki slug="theomachy"> %}Theomachy{% </wiki> %} entry develops the battle-of-the-gods pattern across eight traditions.
 - [*Anunnaki and the Elohim*](/articles/anunnaki-and-the-elohim/) performs the deep-layer exercise for Mesopotamia itself.
 - The [Gilgamesh flood tablet](/library/gilgamesh-woh/) and the [Theogony](/library/theogony-woh/) are available in the corpus's own translations.
 - The [Theomachy Cross-References](/datasets/theomachy-crossrefs/) dataset tabulates the combat-myth family this pair of articles traverses.

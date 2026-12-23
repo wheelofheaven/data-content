@@ -28,16 +28,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "克洛德·列维-斯特劳斯研究神话的结构人类学方法中的技术性分析单位；也是对反复出现的跨文化神话母题更广泛的通俗称呼"
-coined_by = "克洛德·列维-斯特劳斯（1908–2009），法国结构人类学家"
-principal_articulation = "列维-斯特劳斯，〈神话的结构研究〉（*Journal of American Folklore*，1955），收入《结构人类学》（1958）；在《神话学》（4 卷，1964–1971）中得到发展"
-linguistic_analogy = "神话素 : 神话 :: 音位 : 语言；神话素是关系单位，而非孤立的内容"
-principal_methodology = "跨异文分析：收集一则神话在不同文化环境中的多个异文，识别其中反复出现的关系要素（神话素），并将其分栏排列，以揭示其下的结构关系（通常是二元对立及其调和）"
-canonical_example = "〈神话的结构研究〉中以四栏分析俄狄浦斯神话：(1) 被高估的亲属关系；(2) 被低估的亲属关系；(3) 对人类土生起源的否定；(4) 人类土生起源的延续"
-broader_popular_usage = "任何在多种文化中出现的反复叙事要素——母题、人物类型、叙事模式；在这一用法中与「神话母题」基本可以互换"
-corpus_position = "兼顾严格的列维-斯特劳斯意义与更广的通俗意义；文集的方法论立场在于跨文化模式识别，而非任何单一方法学派；神话素概念是更广的比较神话学研究中的诸多工具之一"
-distinguished_from = "母题（斯蒂斯·汤普森更广的编目概念）；故事类型（阿尔奈—汤普森—乌瑟的叙事类型概念）；原型（荣格的心理模式概念）；叙事功能（普罗普的叙事结构概念）；叙事素（narreme，Eugene Dorfman 的平行叙事学概念）"
-status_in_framework = "更广的比较神话学研究中的方法论技术术语；更广的学科研究参见[比较神话学](../comparative-mythology/)条目"
+rows = [
+    ["type", "克洛德·列维-斯特劳斯研究神话的结构人类学方法中的技术性分析单位；也是对反复出现的跨文化神话母题更广泛的通俗称呼"],
+    ["coined_by", "克洛德·列维-斯特劳斯（1908–2009），法国结构人类学家"],
+    ["principal_articulation", "列维-斯特劳斯，〈神话的结构研究〉（*Journal of American Folklore*，1955），收入《结构人类学》（1958）；在《神话学》（4 卷，1964–1971）中得到发展"],
+    ["linguistic_analogy", "神话素 : 神话 :: 音位 : 语言；神话素是关系单位，而非孤立的内容"],
+    ["principal_methodology", "跨异文分析：收集一则神话在不同文化环境中的多个异文，识别其中反复出现的关系要素（神话素），并将其分栏排列，以揭示其下的结构关系（通常是二元对立及其调和）"],
+    ["canonical_example", "〈神话的结构研究〉中以四栏分析俄狄浦斯神话：(1) 被高估的亲属关系；(2) 被低估的亲属关系；(3) 对人类土生起源的否定；(4) 人类土生起源的延续"],
+    ["broader_popular_usage", "任何在多种文化中出现的反复叙事要素——母题、人物类型、叙事模式；在这一用法中与「神话母题」基本可以互换"],
+    ["corpus_position", "兼顾严格的列维-斯特劳斯意义与更广的通俗意义；文集的方法论立场在于跨文化模式识别，而非任何单一方法学派；神话素概念是更广的比较神话学研究中的诸多工具之一"],
+    ["distinguished_from", "母题（斯蒂斯·汤普森更广的编目概念）；故事类型（阿尔奈—汤普森—乌瑟的叙事类型概念）；原型（荣格的心理模式概念）；叙事功能（普罗普的叙事结构概念）；叙事素（narreme，Eugene Dorfman 的平行叙事学概念）"],
+    ["status_in_framework", "更广的比较神话学研究中的方法论技术术语；更广的学科研究参见[比较神话学](../comparative-mythology/)条目"],
+]
 +++
 
 **Mytheme** is, in its strict technical sense, the principal analytical unit of **Claude Lévi-Strauss**'s structural-anthropological method for the study of myth. Lévi-Strauss articulated the concept principally in "The Structural Study of Myth" (*Journal of American Folklore*, 1955; subsequently incorporated as chapter eleven of *Structural Anthropology*, 1958) and developed it across the four-volume *Mythologiques* (1964-1971).

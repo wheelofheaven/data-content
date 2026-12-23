@@ -25,15 +25,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Concepto raeliano que engloba las siete principales directrices político-religioso-culturales que Yahvé transmitió a Vorilhon durante el contacto de diciembre de 1973"
-principal_source = "*El libro que dice la verdad* (Vorilhon, 1974), capítulo sexto; *Los extraterrestres me llevaron a su planeta* (Vorilhon, 1975), sección «Las claves»; *Acojamos a los extraterrestres* (Vorilhon, 1979); consolidado en *Mensaje de los Diseñadores* (2005)"
-the_seven_commandments = "(1) Geniocracia: gobierno político; (2) Humanitarismo: propiedad y herencia; (3) Gobierno mundial: coordinación política; (4) Desmilitarización: paz; (5) La ciencia como religión: religión y cultura; (6) Cultivo telepático: desarrollo cognitivo; (7) Aclaraciones metafísicas: doctrina y cosmología"
-source_textual_structure = "Capítulo VI original de 1974: cuatro secciones (Geniocracia, Humanitarismo, Gobierno Mundial, Vuestra misión), en las que «Vuestra misión» expone la tarea institucional raeliana aparte de los mandamientos estructurales; la enumeración en siete es una consolidación posterior fiel al corpus en sentido amplio"
-mosaic_decalogue_parallel = "Emparejados con el Decálogo mosaico de la Era de Aries (Éxodo 20:1-17; Deuteronomio 5:6-21) como su formulación sucesora en la Era de Acuario; ambos transmitidos por Yahvé; el cambio va de la prohibición ético-individual («no harás») a la construcción colectiva de la civilización («desarrollaréis»)"
-distinguished_from = "El Decálogo mosaico (la formulación emparejada de la Era de Aries); la Misión raeliana (la tarea institucional expuesta aparte en la sección «Vuestra misión» de 1974); la Embajada (la exigencia concreta de un edificio); el Apocalipsis (el momento umbral); la Edad de Oro (la forma de vida que debe producir su plena aplicación)"
-parallel_traditions = "El Decálogo mosaico; el Código de Santidad y el Código Deuteronómico; el Sermón de la Montaña; los cinco pilares del islam; el Noble Óctuple Sendero y los cinco preceptos budistas; los purusharthas hindúes; las cinco relaciones confucianas; la *República* y las *Leyes* de Platón; la tradición utópica (Moro, Bacon, Campanella); los programas ilustrados, socialistas y democráticos; la Declaración Universal de Derechos Humanos (1948); los Objetivos de Desarrollo Sostenible de la ONU (2015)"
-status_in_framework = "Concepto fundacional que engloba los siete elementos del programa de la Era de Acuario; pieza de carga de la arquitectura escatológica y cosmológica del corpus"
-contingent_implementation = "Not immediate institutional change but directional orientation across centuries; long-term socio-political-cultural reorganization implementing the program at planetary civilizational scale"
+rows = [
+    ["type", "Concepto raeliano que engloba las siete principales directrices político-religioso-culturales que Yahvé transmitió a Vorilhon durante el contacto de diciembre de 1973"],
+    ["principal_source", "*El libro que dice la verdad* (Vorilhon, 1974), capítulo sexto; *Los extraterrestres me llevaron a su planeta* (Vorilhon, 1975), sección «Las claves»; *Acojamos a los extraterrestres* (Vorilhon, 1979); consolidado en *Mensaje de los Diseñadores* (2005)"],
+    ["the_seven_commandments", "(1) Geniocracia: gobierno político; (2) Humanitarismo: propiedad y herencia; (3) Gobierno mundial: coordinación política; (4) Desmilitarización: paz; (5) La ciencia como religión: religión y cultura; (6) Cultivo telepático: desarrollo cognitivo; (7) Aclaraciones metafísicas: doctrina y cosmología"],
+    ["source_textual_structure", "Capítulo VI original de 1974: cuatro secciones (Geniocracia, Humanitarismo, Gobierno Mundial, Vuestra misión), en las que «Vuestra misión» expone la tarea institucional raeliana aparte de los mandamientos estructurales; la enumeración en siete es una consolidación posterior fiel al corpus en sentido amplio"],
+    ["mosaic_decalogue_parallel", "Emparejados con el Decálogo mosaico de la Era de Aries (Éxodo 20:1-17; Deuteronomio 5:6-21) como su formulación sucesora en la Era de Acuario; ambos transmitidos por Yahvé; el cambio va de la prohibición ético-individual («no harás») a la construcción colectiva de la civilización («desarrollaréis»)"],
+    ["distinguished_from", "El Decálogo mosaico (la formulación emparejada de la Era de Aries); la Misión raeliana (la tarea institucional expuesta aparte en la sección «Vuestra misión» de 1974); la Embajada (la exigencia concreta de un edificio); el Apocalipsis (el momento umbral); la Edad de Oro (la forma de vida que debe producir su plena aplicación)"],
+    ["parallel_traditions", "El Decálogo mosaico; el Código de Santidad y el Código Deuteronómico; el Sermón de la Montaña; los cinco pilares del islam; el Noble Óctuple Sendero y los cinco preceptos budistas; los purusharthas hindúes; las cinco relaciones confucianas; la *República* y las *Leyes* de Platón; la tradición utópica (Moro, Bacon, Campanella); los programas ilustrados, socialistas y democráticos; la Declaración Universal de Derechos Humanos (1948); los Objetivos de Desarrollo Sostenible de la ONU (2015)"],
+    ["status_in_framework", "Concepto fundacional que engloba los siete elementos del programa de la Era de Acuario; pieza de carga de la arquitectura escatológica y cosmológica del corpus"],
+    ["contingent_implementation", "Not immediate institutional change but directional orientation across centuries; long-term socio-political-cultural reorganization implementing the program at planetary civilizational scale"],
+]
 +++
 
 **The New Commandments** are, in the Wheel of Heaven framework, the seven
@@ -60,10 +62,10 @@ proposals. Each names a dimension of the same Aquarian-age reorganization, and
 each has, or will have, its own dedicated entry; the summaries below give only
 enough to place them.
 
-**1. [Geniocracy](../geniocracy/) — governance.** {% claim(type="framework", id="woh-claim-0032") %}A "selective democracy" that
+**1. [Geniocracy](../geniocracy/) — governance.** {% <claim type="framework" id="woh-claim-0032"> %}A "selective democracy" that
 ties political eligibility to measured intelligence: voting for those at least
 ten percent above the population average, eligibility for office for those at
-least fifty percent above.{% end %} The source argues the case through the
+least fifty percent above.{% </claim> %} The source argues the case through the
 cells-of-the-body metaphor — the foot does not vote on what the hand should
 lift — and through the example of Copernicus, condemned by a majority that
 lacked the knowledge to judge him.
@@ -191,9 +193,9 @@ socio-political-cultural core of a larger Aquarian-age plan that also includes
 the Mission and [Embassy](../embassy/) (the institutional task
 set apart in 1974), the [Apocalypse](../apocalypse/) as the threshold the age
 must navigate, and the [Golden Age](../golden-age/) as the form of life that
-full implementation is meant to produce. {% claim(type="framework", id="woh-claim-0033") %}The related doctrines of
+full implementation is meant to produce. {% <claim type="framework" id="woh-claim-0033"> %}The related doctrines of
 [Paradism](../paradism/) and [Cyberparadism](../cyberparadism/) work out the
-post-scarcity, post-money end-state toward which Humanitarianism points.{% end %}
+post-scarcity, post-money end-state toward which Humanitarianism points.{% </claim> %}
 
 ## Comparative and critical perspectives
 

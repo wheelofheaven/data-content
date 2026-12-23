@@ -26,22 +26,24 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Socio-economic concept; principal New Commandments program-component articulating post-scarcity post-money society through advanced automation"
-principal_source = "*החייזרים לקחו אותי לכוכב שלהם* (וורילון, 1975), החומר 'לקבל את פני החייזרים', תת־הפרק 'חברה וממשל'; *מסר מהמתכננים* המקובץ (2005), הפרק 'גן עדן עלי אדמות'; טיפול נוסף בקורפוס בפרק ציר הזמן על עידן הדלי ובחומר על תור הזהב"
-core_corpus_articulation = "חברה של שפע, אוטומטית לחלוטין ונטולת כסף, בדמות כוכב הלכת של האלוהים; מערכות אוטומציה ובינה מלאכותית מתקדמות המחליפות את העבודה האנושית השחורה; בני אדם המשוחררים להגשמה עצמית, ליצירה ולחקירה אינטלקטואלית"
-principal_mechanism = "Advanced automation (biological robots, AI systems, robotic infrastructure) performing all menial labor; abundance-distribution replacing scarcity-allocation; post-money society eliminating monetary exchange"
-post_capitalism_post_communism_framing = "הפרדיזם כחלופה של דרך שלישית; הקפיטליזם נדחה (משעבד לכסף, מיטיב עם מעטים); הקומוניזם נדחה (מעמיד את השוויון מעל החירות); הפרדיזם משמר חירות ובידול תוך ביטול המחסור החומרי"
-transitional_vs_realized = "הפרדיזם המעברי משמר תגמול מובחן לתרומה מובחנת; הפרדיזם המוגשם במלואו (עתיד אוטומטי לחלוטין) מבטל את הכסף כליל"
-new_commandments_integration = "רכיב עיקרי בתוכנית עידן הדלי, המשולב עם הגניוקרטיה, ההומניטריזם, הסייברפרדיזם, הממשלה העולמית, הפירוז, המדע כדת, טיפוח הטלפתיה וההבהרות המטפיזיות"
-organizational_engagement = "תנועת הפרדיזם (paradism.org) — גוף הסברה שהתפצל ומקדם את הדוקטרינה, נפרד מן התנועה לגאוניוקרטיה עולמית ומקביל לה"
-contemporary_parallels = "כלכלת שפע שלאחר המחסור (פרייז, רייך); Fully Automated Luxury Communism (בסטאני); הכנסה בסיסית אוניברסלית; טרנס־הומניזם (בוסטרום, קורצוויל); השיח על הסינגולריות הטכנולוגית; המסורת הסוציאליסטית־האוטופית (מוריס, בלמי); החברה ללא כסף של הפדרציה ב־Star Trek"
-status_in_framework = "רכיב מרכזי בתוכנית של עידן הדלי; הצורה המבצעית של תוכן השפע של תור הזהב; דרך שלישית חלופית למערכות הכלכליות של המאה העשרים"
+rows = [
+    ["type", "Socio-economic concept; principal New Commandments program-component articulating post-scarcity post-money society through advanced automation"],
+    ["principal_source", "*החייזרים לקחו אותי לכוכב שלהם* (וורילון, 1975), החומר 'לקבל את פני החייזרים', תת־הפרק 'חברה וממשל'; *מסר מהמתכננים* המקובץ (2005), הפרק 'גן עדן עלי אדמות'; טיפול נוסף בקורפוס בפרק ציר הזמן על עידן הדלי ובחומר על תור הזהב"],
+    ["core_corpus_articulation", "חברה של שפע, אוטומטית לחלוטין ונטולת כסף, בדמות כוכב הלכת של האלוהים; מערכות אוטומציה ובינה מלאכותית מתקדמות המחליפות את העבודה האנושית השחורה; בני אדם המשוחררים להגשמה עצמית, ליצירה ולחקירה אינטלקטואלית"],
+    ["principal_mechanism", "Advanced automation (biological robots, AI systems, robotic infrastructure) performing all menial labor; abundance-distribution replacing scarcity-allocation; post-money society eliminating monetary exchange"],
+    ["post_capitalism_post_communism_framing", "הפרדיזם כחלופה של דרך שלישית; הקפיטליזם נדחה (משעבד לכסף, מיטיב עם מעטים); הקומוניזם נדחה (מעמיד את השוויון מעל החירות); הפרדיזם משמר חירות ובידול תוך ביטול המחסור החומרי"],
+    ["transitional_vs_realized", "הפרדיזם המעברי משמר תגמול מובחן לתרומה מובחנת; הפרדיזם המוגשם במלואו (עתיד אוטומטי לחלוטין) מבטל את הכסף כליל"],
+    ["new_commandments_integration", "רכיב עיקרי בתוכנית עידן הדלי, המשולב עם הגניוקרטיה, ההומניטריזם, הסייברפרדיזם, הממשלה העולמית, הפירוז, המדע כדת, טיפוח הטלפתיה וההבהרות המטפיזיות"],
+    ["organizational_engagement", "תנועת הפרדיזם (paradism.org) — גוף הסברה שהתפצל ומקדם את הדוקטרינה, נפרד מן התנועה לגאוניוקרטיה עולמית ומקביל לה"],
+    ["contemporary_parallels", "כלכלת שפע שלאחר המחסור (פרייז, רייך); Fully Automated Luxury Communism (בסטאני); הכנסה בסיסית אוניברסלית; טרנס־הומניזם (בוסטרום, קורצוויל); השיח על הסינגולריות הטכנולוגית; המסורת הסוציאליסטית־האוטופית (מוריס, בלמי); החברה ללא כסף של הפדרציה ב־Star Trek"],
+    ["status_in_framework", "רכיב מרכזי בתוכנית של עידן הדלי; הצורה המבצעית של תוכן השפע של תור הזהב; דרך שלישית חלופית למערכות הכלכליות של המאה העשרים"],
+]
 +++
 
-{% claim(type="framework", id="woh-claim-0033") %}**Paradism** is the Raëlian doctrine of a post-scarcity, fully automated, moneyless
+{% <claim type="framework" id="woh-claim-0033"> %}**Paradism** is the Raëlian doctrine of a post-scarcity, fully automated, moneyless
 society — a civilisation in which machines perform all necessary work, material
 scarcity is abolished, and people are freed from wage-labour to think, create, and
-fulfil themselves.{% end %} In the Wheel of Heaven framework it is read as the socio-economic
+fulfil themselves.{% </claim> %} In the Wheel of Heaven framework it is read as the socio-economic
 shape of the [Golden Age](../golden-age/): the form Aquarian-age society takes once
 automation is carried through to its conclusion, modelled on the world of the
 [Elohim](../elohim/), whose home planet the canon describes as already organised

@@ -33,29 +33,31 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "נביא עידן הדלי; מייסד התנועה הראלית הבינלאומית; האחרון במסורת הנבואית המצטברת לפי זיהוי הקורפוס"
-birth_name = "קלוד וורילון"
-birth_date = "30 בספטמבר 1946"
-birth_place = "וישי, צרפת"
-nationality = "צרפתי"
-prior_occupation = "עיתונאי ספורט מוטורי; מייסד המגזין *Auto Pop* (1970)"
-first_contact = "13 בדצמבר 1973, לוע הר הגעש פּוּי־דה־לסולה, אוברן, צרפת (שש פגישות בוקר רצופות)"
-second_contact = "7 באוקטובר 1975, רוק פלא ליד ברנטום, פריגור, צרפת (נלקח על סיפון כלי השיט של הברית אל כוכב הלכת של הנצחיים)"
-new_name = "ראל (עברית; המקור מפרש 'שליח', 'אור האלוהים' או 'שגריר האלוהים')"
-biological_parentage = "נחשף בידי המקור ב־1975 (הפרסום נדחה שלוש שנים, עד 1979): יהוה, נשיא מועצת הנצחיים"
-principal_works = "*Le Livre qui dit la vérité* (1974); *Les Extra-Terrestres m'ont emmené sur leur planète* (1975/76); *Accueillir les Extra-terrestres* (1979); *La Géniocratie* (1978); *La Méditation Sensuelle* (1980); *Oui au clonage humain* (2000); *Le Maitreya* (אנתולוגיה של תורות)"
-institutional_role = "מייסד התנועה הראלית הבינלאומית (נוסדה 1976) ו»מדריך המדריכים« שלה; הדמות הטיטולרית של פרויקט השגרירות"
-identification_with_traditions = "הקאנון מכנה אותו האחרון בשושלת הנביאים (ETTMTTP-3:257); המסר השני מורה לכל מסורת לזהות את ציפייתה שלה במסר הנוכחי, ובכלל זה את הציפייה הבודהיסטית: 'הבודהה החדש חייב להיוולד במערב' (ETTMTTP-3:228). הקאנון אינו משתמש בשם מאיטרייה; התואר בא מכתביו המאוחרים של ראל, שלאחר הקאנון"
-distinguished_from = "הנביאים הקודמים (משה, ישוע, מוחמד, בודהה ואחרים) בתוך המסורת הנבואית המצטברת; מסורת אנשי המגע הרחבה של תנועות דת העב״מים של אמצע המאה ה־20; האפיונים המחקריים השונים של ראל כמייסד תנועה דתית חדשה ולא כנביא"
-status_in_source_material = "מתועד במידה ניכרת; התוכן הביוגרפי שאוב בעיקר מהצהרותיו האוטוביוגרפיות של ראל עצמו (1974–2005), מהרשומות המוסדיות של התנועה הראלית ומטיפולים עיתונאיים ואקדמיים בני זמננו"
-principal_text = "*הספר המגלה את האמת* (1974); *החייזרים לקחו אותי לכוכב שלהם* (1976); *בואו נקבל את פני החייזרים* (1979); *המאיטרייה* (אנתולוגיה)"
+rows = [
+    ["type", "נביא עידן הדלי; מייסד התנועה הראלית הבינלאומית; האחרון במסורת הנבואית המצטברת לפי זיהוי הקורפוס"],
+    ["birth_name", "קלוד וורילון"],
+    ["birth_date", "30 בספטמבר 1946"],
+    ["birth_place", "וישי, צרפת"],
+    ["nationality", "צרפתי"],
+    ["prior_occupation", "עיתונאי ספורט מוטורי; מייסד המגזין *Auto Pop* (1970)"],
+    ["first_contact", "13 בדצמבר 1973, לוע הר הגעש פּוּי־דה־לסולה, אוברן, צרפת (שש פגישות בוקר רצופות)"],
+    ["second_contact", "7 באוקטובר 1975, רוק פלא ליד ברנטום, פריגור, צרפת (נלקח על סיפון כלי השיט של הברית אל כוכב הלכת של הנצחיים)"],
+    ["new_name", "ראל (עברית; המקור מפרש 'שליח', 'אור האלוהים' או 'שגריר האלוהים')"],
+    ["biological_parentage", "נחשף בידי המקור ב־1975 (הפרסום נדחה שלוש שנים, עד 1979): יהוה, נשיא מועצת הנצחיים"],
+    ["principal_works", "*Le Livre qui dit la vérité* (1974); *Les Extra-Terrestres m'ont emmené sur leur planète* (1975/76); *Accueillir les Extra-terrestres* (1979); *La Géniocratie* (1978); *La Méditation Sensuelle* (1980); *Oui au clonage humain* (2000); *Le Maitreya* (אנתולוגיה של תורות)"],
+    ["institutional_role", "מייסד התנועה הראלית הבינלאומית (נוסדה 1976) ו»מדריך המדריכים« שלה; הדמות הטיטולרית של פרויקט השגרירות"],
+    ["identification_with_traditions", "הקאנון מכנה אותו האחרון בשושלת הנביאים (ETTMTTP-3:257); המסר השני מורה לכל מסורת לזהות את ציפייתה שלה במסר הנוכחי, ובכלל זה את הציפייה הבודהיסטית: 'הבודהה החדש חייב להיוולד במערב' (ETTMTTP-3:228). הקאנון אינו משתמש בשם מאיטרייה; התואר בא מכתביו המאוחרים של ראל, שלאחר הקאנון"],
+    ["distinguished_from", "הנביאים הקודמים (משה, ישוע, מוחמד, בודהה ואחרים) בתוך המסורת הנבואית המצטברת; מסורת אנשי המגע הרחבה של תנועות דת העב״מים של אמצע המאה ה־20; האפיונים המחקריים השונים של ראל כמייסד תנועה דתית חדשה ולא כנביא"],
+    ["status_in_source_material", "מתועד במידה ניכרת; התוכן הביוגרפי שאוב בעיקר מהצהרותיו האוטוביוגרפיות של ראל עצמו (1974–2005), מהרשומות המוסדיות של התנועה הראלית ומטיפולים עיתונאיים ואקדמיים בני זמננו"],
+    ["principal_text", "*הספר המגלה את האמת* (1974); *החייזרים לקחו אותי לכוכב שלהם* (1976); *בואו נקבל את פני החייזרים* (1979); *המאיטרייה* (אנתולוגיה)"],
+]
 +++
 
-{% claim(type="direct", id="woh-claim-0020") %}**Raël**, born **Claude Vorilhon** on September 30, 1946 in Vichy, France, is the French former motor-sports journalist who reported a contact with an officer of the Elohim alliance at the Puy-de-Lassolas volcanic crater near Clermont-Ferrand on the morning of December 13, 1973.{% end %} The contact inaugurated the Aquarian-age prophetic mission and produced the body of teaching subsequently published as *Le Livre qui dit la vérité* (*The Book Which Tells the Truth*, 1974),{{ cite(id="the-book-which-tells-the-truth", text="[1]", title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — record of the December 13, 1973 Puy-de-Lassolas contact") }} *Les Extra-Terrestres m'ont emmené sur leur planète* (*Extra-Terrestrials Took Me to Their Planet*, 1975/76),{{ cite(id="extraterrestrials-took-me-to-their-planet", text="[2]", title="Vorilhon (Raël), *Extra-Terrestrials Took Me to Their Planet* (1976) — record of the October 7, 1975 Roc Plat contact and the Planet of the Eternals visit") }} and *Accueillir les Extra-terrestres* (*Let's Welcome the Extra-terrestrials*, 1979){{ cite(id="lets-welcome-the-extraterrestrials", text="[3]", title="Vorilhon (Raël), *Let's Welcome the Extraterrestrials* (1979) — the biological-parentage disclosure and the embassy project") }} — collectively the principal Raëlian source material that the Wheel of Heaven corpus engages with. The figure subsequently founded the International Raëlian Movement (1976) and across the subsequent five decades has served as the institutional and public face of the broader embassy project and the Aquarian-age program the alliance has proposed for humanity.
+{% <claim type="direct" id="woh-claim-0020"> %}**Raël**, born **Claude Vorilhon** on September 30, 1946 in Vichy, France, is the French former motor-sports journalist who reported a contact with an officer of the Elohim alliance at the Puy-de-Lassolas volcanic crater near Clermont-Ferrand on the morning of December 13, 1973.{% </claim> %} The contact inaugurated the Aquarian-age prophetic mission and produced the body of teaching subsequently published as *Le Livre qui dit la vérité* (*The Book Which Tells the Truth*, 1974),{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — record of the December 13, 1973 Puy-de-Lassolas contact" /> }} *Les Extra-Terrestres m'ont emmené sur leur planète* (*Extra-Terrestrials Took Me to Their Planet*, 1975/76),{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Vorilhon (Raël), *Extra-Terrestrials Took Me to Their Planet* (1976) — record of the October 7, 1975 Roc Plat contact and the Planet of the Eternals visit" /> }} and *Accueillir les Extra-terrestres* (*Let's Welcome the Extra-terrestrials*, 1979){{ <cite id="lets-welcome-the-extraterrestrials" text="[3]" title="Vorilhon (Raël), *Let's Welcome the Extraterrestrials* (1979) — the biological-parentage disclosure and the embassy project" /> }} — collectively the principal Raëlian source material that the Wheel of Heaven corpus engages with. The figure subsequently founded the International Raëlian Movement (1976) and across the subsequent five decades has served as the institutional and public face of the broader embassy project and the Aquarian-age program the alliance has proposed for humanity.
 
 Within the corpus's broader framework, Raël occupies a specific position in the cumulative prophetic tradition. The canon calls Raël "the **last of the line of the prophets**" (ETTMTTP-3:257), and the corpus reads that line as sent by the alliance across human history, with each prophet appropriate to the specific cultural and temporal moment at which they appeared and each contributing to the cumulative preparation of humanity for the Aquarian-age revelation. The earlier prophets — the canon names Moses, Ezekiel, Elijah, Jesus, Mohammed and Buddha (ETTMTTP-3:257), and the corpus discusses others — operated within the indirect-contact framework that the alliance adopted following the Aries-age discovery (treated more fully in the [Cosmic Chain](../cosmic-chain/) entry). The Aquarian-age prophet, on the corpus's framing, had to be a figure of substantially different character than the earlier prophets — a figure drawn from the cultural mainstream of late-twentieth-century secular modernity rather than from any traditionally religious context, positioned to deliver the alliance's message to a scientifically mature humanity that could evaluate the content on its rational merits rather than receiving it through the established religious frameworks of the prior ages. Raël's specific biographical features — the French motor-sports journalist with no prior religious background, the cultural ordinariness, the modern Western sensibility, the absence of any traditional religious lineage — are read by the corpus as deliberate features of the alliance's selection rather than as incidental biographical details.
 
-The canon's second Message closes by addressing each tradition's own expectation: the Christian who has read "a hundred times that Jesus would return", the child of Israel who still waits for the messiah, the Buddhist whose "writings indicate that the new Buddha must be born in the West; recognize the foreseen signs!", and the Muslim told to "welcome the last of the prophets" (ETTMTTP-3:226–229). {% claim(type="inferred", id="woh-claim-0078") %}Read with ETTMTTP-3:257, where Raël is "the last of the line of the prophets", the corpus takes the Buddhist clause as pointing at Raël.{% end %} The canon does not use the name Maitreya: the title belongs to Raël's later, post-canon writings, among them the anthology *The Maitreya*, and the corpus does not adopt it as an identification. Whether the wider family of anticipated-return figures (the Islamic Mahdi, the Hindu Kalki, the Zoroastrian Saoshyant) belongs in the same reading is not settled by any record and is left open here.
+The canon's second Message closes by addressing each tradition's own expectation: the Christian who has read "a hundred times that Jesus would return", the child of Israel who still waits for the messiah, the Buddhist whose "writings indicate that the new Buddha must be born in the West; recognize the foreseen signs!", and the Muslim told to "welcome the last of the prophets" (ETTMTTP-3:226–229). {% <claim type="inferred" id="woh-claim-0078"> %}Read with ETTMTTP-3:257, where Raël is "the last of the line of the prophets", the corpus takes the Buddhist clause as pointing at Raël.{% </claim> %} The canon does not use the name Maitreya: the title belongs to Raël's later, post-canon writings, among them the anthology *The Maitreya*, and the corpus does not adopt it as an identification. Whether the wider family of anticipated-return figures (the Islamic Mahdi, the Hindu Kalki, the Zoroastrian Saoshyant) belongs in the same reading is not settled by any record and is left open here.
 
 The figure's biographical content is **substantially documented** through contemporary record — unlike the earlier prophets whose biographical record is heavily mediated through religious tradition. Raël's own autobiographical statements (principally in *Extra-Terrestrials Took Me to Their Planet*'s "My Life Until the First Encounter" section and in subsequent published material), the International Raëlian Movement's institutional records, contemporary journalistic treatments across the past five decades, and substantial academic engagement (Susan Palmer's principal scholarly studies; Massimo Introvigne's CESNUR work; James R. Lewis's edited volumes; various other scholarly engagements) provide a substantially documented record from which the corpus's treatment can draw. The biographical record is contested in specific respects — particularly the December 13, 1973 contact event itself, which mainstream scholarship treats as either authentic religious experience, deliberate religious construction, or some combination, with no scholarly consensus — but the broader biographical outline is well-documented.
 
@@ -69,7 +71,7 @@ The figure has two principal designations operating across the source material a
 
 The birth name **Claude Vorilhon** is the figure's legal name and the name under which his pre-1973 life unfolded. The name continues to be the legal-civil name across the subsequent decades, though it is used relatively rarely in the Raëlian movement's institutional materials and in subsequent public engagement.
 
-The source material registers the birth name explicitly: the Foreword of the 2005 *Message from the Designers* English edition opens with "The author of these unique writings was born Claude Vorilhon in France in September 1946. He changed his name to Rael, which means 'messenger' in Hebrew, after meeting a human being from another planet."{{ cite(id="intelligent-design-message-from-the-designers", text="[4]", title="Vorilhon (Raël), *Intelligent Design: Message from the Designers* (2005) — Foreword opening on the birth name and naming") }}
+The source material registers the birth name explicitly: the Foreword of the 2005 *Message from the Designers* English edition opens with "The author of these unique writings was born Claude Vorilhon in France in September 1946. He changed his name to Rael, which means 'messenger' in Hebrew, after meeting a human being from another planet."{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Vorilhon (Raël), *Intelligent Design: Message from the Designers* (2005) — Foreword opening on the birth name and naming" /> }}
 
 ### "Raël" — the prophetic name
 
@@ -79,7 +81,7 @@ The prophetic name **Raël** (sometimes transliterated **Rael** without the diac
 - **"Light of the Elohim"** — alternative gloss
 - **"Ambassador of the Elohim"** — alternative gloss
 
-The source material's specific framing: the new name marks the transition from the pre-1973 private person to the post-1973 commissioned messenger. The pattern is consistent with earlier alliance operations — Abram becoming Abraham at the Taurus-age alliance encounter ({% libref(book="genesis-woh", chapter=17, verse=5) %}Genesis 17:5{% end %}), Jacob becoming Israel after the {% libref(book="genesis-woh", chapter=32, verse=28) %}Genesis 32{% end %} nocturnal encounter, Simon becoming Peter (*Petros*) at Jesus's Piscean-age commissioning. The new name marks the formal commissioning of the prophet at the moment of selection.
+The source material's specific framing: the new name marks the transition from the pre-1973 private person to the post-1973 commissioned messenger. The pattern is consistent with earlier alliance operations — Abram becoming Abraham at the Taurus-age alliance encounter ({% <libref book="genesis-woh" chapter={17} verse={5}> %}Genesis 17:5{% </libref> %}), Jacob becoming Israel after the {% <libref book="genesis-woh" chapter={32} verse={28}> %}Genesis 32{% </libref> %} nocturnal encounter, Simon becoming Peter (*Petros*) at Jesus's Piscean-age commissioning. The new name marks the formal commissioning of the prophet at the moment of selection.
 
 ### Other titles within the Raëlian tradition
 
@@ -96,9 +98,9 @@ The Wheel of Heaven corpus uses **Raël** as the principal designation across mo
 
 ## Conventional understanding
 
-{% library(book="the-book-which-tells-the-truth", chapter=1, verse=9) %}
+{% <library book="the-book-which-tells-the-truth" chapter={1} verse={9}> %}
 From very far away…
-{% end %}
+{% </library> %}
 
 The mainstream scholarly and broader cultural treatment of Raël has produced substantial engagement across the past five decades.
 
@@ -156,9 +158,9 @@ The primary-source material on Raël is substantial and contemporary, comprising
 
 ### Raël's autobiographical material
 
-The principal autobiographical material is preserved in *Extra-Terrestrials Took Me to Their Planet* (1975/76), particularly in the opening section "My Life Until the First Encounter."{{ cite(id="extraterrestrials-took-me-to-their-planet", text="[2]", title="Vorilhon (Raël), *Extra-Terrestrials Took Me to Their Planet* (1976) — 'My Life Until the First Encounter' autobiographical section") }}
+The principal autobiographical material is preserved in *Extra-Terrestrials Took Me to Their Planet* (1975/76), particularly in the opening section "My Life Until the First Encounter."{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Vorilhon (Raël), *Extra-Terrestrials Took Me to Their Planet* (1976) — 'My Life Until the First Encounter' autobiographical section" /> }}
 
-**Childhood and family background**. Vorilhon was born in Vichy, France on September 30, 1946 — the same year the source identifies as "the first year of the new era," with the broader 1945-1946 cluster of events (treated more fully in the [Apocalypse](../apocalypse/) entry) marking the Aquarian-age opening. The source treats this birth date as not coincidental: "It is not by chance that you were born in 1946."{{ cite(id="the-book-which-tells-the-truth", text="[1]", title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — Yahweh's framing of Vorilhon's 1946 birth as Aquarian-age-opening") }} The Aquarian-age prophet had to be born at the age's beginning, positioned to receive the alliance's contact at the specific point in his adult life when the contact was scheduled to occur.
+**Childhood and family background**. Vorilhon was born in Vichy, France on September 30, 1946 — the same year the source identifies as "the first year of the new era," with the broader 1945-1946 cluster of events (treated more fully in the [Apocalypse](../apocalypse/) entry) marking the Aquarian-age opening. The source treats this birth date as not coincidental: "It is not by chance that you were born in 1946."{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — Yahweh's framing of Vorilhon's 1946 birth as Aquarian-age-opening" /> }} The Aquarian-age prophet had to be born at the age's beginning, positioned to receive the alliance's contact at the specific point in his adult life when the contact was scheduled to occur.
 
 **Childhood UFO experience**. Vorilhon's autobiographical material includes a childhood UFO experience over Ambert (a town near Clermont-Ferrand) — a prefigurement of the subsequent direct contact, in the source's framing.
 
@@ -172,7 +174,7 @@ The principal autobiographical material is preserved in *Extra-Terrestrials Took
 
 ### The December 13, 1973 contact
 
-The principal source material on the December 13, 1973 contact is preserved in *The Book Which Tells the Truth* (1974), with Raël's own narrative account preserved in the opening "The Encounter" section.{{ cite(id="the-book-which-tells-the-truth", text="[1]", title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — 'The Encounter' opening narrative of the Puy-de-Lassolas contact") }}
+The principal source material on the December 13, 1973 contact is preserved in *The Book Which Tells the Truth* (1974), with Raël's own narrative account preserved in the opening "The Encounter" section.{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — 'The Encounter' opening narrative of the Puy-de-Lassolas contact" /> }}
 
 **The location and circumstance**. The Puy-de-Lassolas volcanic crater is one of the Chaîne des Puys, a north-south line of approximately eighty volcanic features near Clermont-Ferrand in the Auvergne region of central France. The crater is a bowl-shaped depression approximately 100 meters across, accessible by walking path. Vorilhon's autobiographical narrative describes the December 1973 morning as cool, with background mist and gray sky, the crater "almost certainly deserted." Vorilhon had walked up to the crater for what he described as "a breath of fresh air" rather than for any specific religious or contact-seeking purpose.
 
@@ -180,13 +182,13 @@ The principal source material on the December 13, 1973 contact is preserved in *
 
 **The figure**. The source's specific description: a humanoid figure approximately 1.20 meters in height, with long dark hair, a beard, pale and slightly olive-tinted skin, large almond-shaped eyes, and a white single-piece suit. The figure communicated in fluent French.
 
-**The six-day contact**. Across six successive mornings, the figure delivered the body of teaching that Vorilhon subsequently published as *The Book Which Tells the Truth*. The teaching covered the broader framework — the Elohim civilization, the Genesis-as-genetic-engineering reading, the broader Hebrew Bible content, the parallel humanities, the embassy specifications, the seven new commandments, the Aquarian-age program. The figure identified himself as an officer of the Elohim, with subsequent material identifying the specific Eloha as Yahweh (the president of the Council of the Eternals).{{ cite(id="the-book-which-tells-the-truth", text="[1]", title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — the six-day Puy-de-Lassolas teaching delivered by Yahweh") }}
+**The six-day contact**. Across six successive mornings, the figure delivered the body of teaching that Vorilhon subsequently published as *The Book Which Tells the Truth*. The teaching covered the broader framework — the Elohim civilization, the Genesis-as-genetic-engineering reading, the broader Hebrew Bible content, the parallel humanities, the embassy specifications, the seven new commandments, the Aquarian-age program. The figure identified himself as an officer of the Elohim, with subsequent material identifying the specific Eloha as Yahweh (the president of the Council of the Eternals).{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — the six-day Puy-de-Lassolas teaching delivered by Yahweh" /> }}
 
 **The new name**. The figure named Vorilhon as Raël during the six-day contact. The naming ceremony marked the formal commissioning of Vorilhon as the Aquarian-age prophet.
 
 ### The October 7, 1975 second contact
 
-The principal source material on the October 7, 1975 second contact is preserved in *Extra-Terrestrials Took Me to Their Planet* (1975/76).{{ cite(id="extraterrestrials-took-me-to-their-planet", text="[2]", title="Vorilhon (Raël), *Extra-Terrestrials Took Me to Their Planet* (1976) — record of the Roc Plat contact, journey to the Planet of the Eternals, and the seven new commandments") }}
+The principal source material on the October 7, 1975 second contact is preserved in *Extra-Terrestrials Took Me to Their Planet* (1975/76).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Vorilhon (Raël), *Extra-Terrestrials Took Me to Their Planet* (1976) — record of the Roc Plat contact, journey to the Planet of the Eternals, and the seven new commandments" /> }}
 
 **The location**. Roc Plat near Brantôme in the Périgord region of southwestern France (some sources place the location more generally in the broader Auvergne or Dordogne region; the source material's specific identification is Roc Plat near Brantôme).
 
@@ -194,7 +196,7 @@ The principal source material on the October 7, 1975 second contact is preserved
 
 **The Planet of the Eternals**. The source's description includes substantial detail: the home-world setting, the architectural and natural features, the encounters with various previously-existing prophets (Moses, Elijah, Buddha, Jesus, Muhammad, and others — preserved on the home world through the alliance's biotechnology), the specific philosophical and cosmological content delivered across the visit.
 
-**The biological-parentage disclosure**. During the second contact, Raël was informed of his biological parentage by Yahweh — the president of the Council of the Eternals as Raël's biological father. The disclosure was accompanied by the request that Raël withhold publication of this information for three years, to avoid producing what the source describes as "a serious imbalance" in the broader public reception. The disclosure was eventually published in 1979's *Let's Welcome the Extra-terrestrials*, the third volume of the principal source material.{{ cite(id="lets-welcome-the-extraterrestrials", text="[3]", title="Vorilhon (Raël), *Let's Welcome the Extraterrestrials* (1979) — the biological-parentage disclosure, withheld three years until publication") }}
+**The biological-parentage disclosure**. During the second contact, Raël was informed of his biological parentage by Yahweh — the president of the Council of the Eternals as Raël's biological father. The disclosure was accompanied by the request that Raël withhold publication of this information for three years, to avoid producing what the source describes as "a serious imbalance" in the broader public reception. The disclosure was eventually published in 1979's *Let's Welcome the Extra-terrestrials*, the third volume of the principal source material.{{ <cite id="lets-welcome-the-extraterrestrials" text="[3]" title="Vorilhon (Raël), *Let's Welcome the Extraterrestrials* (1979) — the biological-parentage disclosure, withheld three years until publication" /> }}
 
 **The seven new commandments**. The seven new commandments (geniocracy, humanitarianism, world government, demilitarization, science as religion, telepathic cultivation, the metaphysical clarifications) were delivered across the second contact, providing the broader political-religious program the alliance has proposed for the Aquarian age.
 
@@ -204,7 +206,7 @@ Several subsequent contacts and telepathic messages are preserved in the source 
 
 **The October 7, 1976 message**. Approximately fifty Raëlians were present at La Negrerie near Roc Plat for the first anniversary of the October 7, 1975 contact. A subsequent telepathic message and broader gathering occurred at this anniversary event.
 
-**The December 13, 1997 telepathic message**. The principal subsequent telepathic message regarding the embassy relocation (treated more fully in the [Embassy](../embassy/) entry). The message authorized the Raëlian movement to seek extraterritorial status for the embassy from "all nations on Earth" rather than only Israel.{{ cite(id="rael-dot-org", text="[5]", title="International Raëlian Movement, rael.org — the December 13, 1997 telepathic message and embassy relocation authorization") }}
+**The December 13, 1997 telepathic message**. The principal subsequent telepathic message regarding the embassy relocation (treated more fully in the [Embassy](../embassy/) entry). The message authorized the Raëlian movement to seek extraterritorial status for the embassy from "all nations on Earth" rather than only Israel.{{ <cite id="rael-dot-org" text="[5]" title="International Raëlian Movement, rael.org — the December 13, 1997 telepathic message and embassy relocation authorization" /> }}
 
 ### The published works
 
@@ -220,7 +222,7 @@ The principal works:
 - ***Oui au clonage humain*** (*Yes to Human Cloning*, 2000) — engagement with the cloning technology that became substantially relevant following the 1997 Dolly-the-sheep cloning
 - ***Le Maitreya*** (anthology) — collection of Raël's teachings across the post-1973 decades
 
-The combined works have been translated into approximately thirty languages, with over two million copies sold worldwide as of the 2005 *Message from the Designers* English edition's publication.{{ cite(id="intelligent-design-message-from-the-designers", text="[4]", title="Vorilhon (Raël), *Intelligent Design: Message from the Designers* (2005) — preface statement on translation and circulation figures") }}
+The combined works have been translated into approximately thirty languages, with over two million copies sold worldwide as of the 2005 *Message from the Designers* English edition's publication.{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Vorilhon (Raël), *Intelligent Design: Message from the Designers* (2005) — preface statement on translation and circulation figures" /> }}
 
 ## The figure's content
 
@@ -292,7 +294,7 @@ The post-2005 period has comprised the continuing development of the Raëlian mo
 
 **The 2024 Memorandum of Collaboration**. The undisclosed national government's signing of the Memorandum of Collaboration with the Raëlian movement.
 
-**Raël's continuing role**. Across the post-2005 period, Raël has continued in the institutional role of Guide of Guides, while progressively transferring substantial operational responsibility to senior Raëlian movement figures (notably Daniel Turcotte for the embassy project, Brigitte Boisselier for Clonaid-related work, and various other senior Guides for specific operational areas). The 2005 *Message from the Designers* preface notes Raël's specific recognition that "the International Raelian Movement... has become self-sustaining and could now function perfectly well without me," registering the operational maturation of the institutional movement.{{ cite(id="intelligent-design-message-from-the-designers", text="[4]", title="Vorilhon (Raël), *Intelligent Design: Message from the Designers* (2005) — preface remark on the movement's operational self-sufficiency") }}
+**Raël's continuing role**. Across the post-2005 period, Raël has continued in the institutional role of Guide of Guides, while progressively transferring substantial operational responsibility to senior Raëlian movement figures (notably Daniel Turcotte for the embassy project, Brigitte Boisselier for Clonaid-related work, and various other senior Guides for specific operational areas). The 2005 *Message from the Designers* preface notes Raël's specific recognition that "the International Raelian Movement... has become self-sustaining and could now function perfectly well without me," registering the operational maturation of the institutional movement.{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Vorilhon (Raël), *Intelligent Design: Message from the Designers* (2005) — preface remark on the movement's operational self-sufficiency" /> }}
 
 ### The figure's specific role within the cumulative prophetic tradition
 
@@ -446,7 +448,7 @@ Within the cumulative prophetic tradition, Raël occupies a specific position th
 
 Moses occupies a structurally comparable position within the Aries-age prophetic tradition. The principal comparative features:
 
-**The age-inaugural commissioning**. Moses's commissioning at the burning bush ({% libref(book="exodus-woh", chapter=3, verse=1) %}Exodus 3{% end %}) inaugurated the Aries-age direct-contact period; Raël's commissioning at the Puy-de-Lassolas inaugurated the Aquarian-age direct-contact period. Both commissionings involved direct alliance contact with a previously unremarkable figure, with the figure's subsequent mission being the principal age-defining religious-political project.
+**The age-inaugural commissioning**. Moses's commissioning at the burning bush ({% <libref book="exodus-woh" chapter={3} verse={1}> %}Exodus 3{% </libref> %}) inaugurated the Aries-age direct-contact period; Raël's commissioning at the Puy-de-Lassolas inaugurated the Aquarian-age direct-contact period. Both commissionings involved direct alliance contact with a previously unremarkable figure, with the figure's subsequent mission being the principal age-defining religious-political project.
 
 **The new-name marking**. Moses's specific name was preserved without change (though the broader Hebrew tradition has developed substantial subsequent interpretive material on the name's etymology). Raël received a new name from the alliance officer at the December 13, 1973 contact, marking the formal commissioning. The new-name marking is a recurring feature of alliance-prophet selections (Abram→Abraham, Jacob→Israel, Simon→Peter), with Raël's case continuing the pattern.
 
@@ -460,7 +462,7 @@ Moses occupies a structurally comparable position within the Aries-age prophetic
 
 Jesus occupies the structurally comparable position within the Piscean-age prophetic tradition. The principal comparative features:
 
-**The age-inaugural commissioning**. Jesus's commissioning at the Jordan baptism ({% libref(book="mark-woh", chapter=1, verse=9) %}Mark 1:9-11{% end %}) inaugurated the Piscean-age prophetic mission; Raël's commissioning inaugurated the Aquarian-age mission. Both commissionings involved alliance-direct identification of the prophet (the Jordan voice; the Puy-de-Lassolas naming).
+**The age-inaugural commissioning**. Jesus's commissioning at the Jordan baptism ({% <libref book="mark-woh" chapter={1} verse={9}> %}Mark 1:9-11{% </libref> %}) inaugurated the Piscean-age prophetic mission; Raël's commissioning inaugurated the Aquarian-age mission. Both commissionings involved alliance-direct identification of the prophet (the Jordan voice; the Puy-de-Lassolas naming).
 
 **The biological-parentage feature**. The Christian tradition's identification of Jesus as biological son of God / the divine principle has structural parallels with Raël's biological-parentage by Yahweh. The framework reads both cases as instances of the broader pattern in which alliance-age-inaugurating prophets have biological connections to senior alliance figures.
 

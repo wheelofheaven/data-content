@@ -62,7 +62,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes keyed by 1-based index to the
-# {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "這一身分認定，建立在三份彼此吻合的文獻之上，它們由丁丁研究學者 Christiane Gillièron Paléologue 與 Stefano Bigliardi 匯集而成：美國國會圖書館的《版權登記目錄》（1968），其中記載「Jean Sendy」為 Dimitri Abelson 的筆名；兩幀 1930 年代 Wols 的藝術攝影，編目為「Jean Sendy (Abelson)」；以及 1919 年 5 月 12 日的埃利斯島旅客記錄，載明來自考納斯的 Jacob Abelson、其妻 Cecilie，以及兩子 Dimitri（八歲）與 Andrei 搭乘來自克里斯蒂安尼亞的 SS Bergensfjord 號抵達紐約。1938 年的法國入籍記錄給出了他的生日（1910 年 11 月 16 日）與出生地（彼得格勒）。這個筆名或許暗指波蘭煉金術士米凱爾·森迪沃吉烏斯——對於一個把煉金術讀作被弄亂的核記憶的人而言，倒也貼切。" },
@@ -93,7 +93,7 @@ footnotes = [
 那個人，1910 年 11 月 16 日生於彼得格勒，名叫 Dimitri Abelson，
 在革命與流亡中被輾轉帶走——芬蘭、挪威，然後在八歲那年、
 1919 年 5 月搭一艘來自克里斯蒂安尼亞的班輪，抵達紐約
-港{{ footnote(id="1") }}——最後到了巴黎；1930 年代 Wols 的
+港{{ <footnote id="1" /> }}——最後到了巴黎；1930 年代 Wols 的
 照片裡，是一個頭髮往後梳、繫著花紋領帶、戴著單片眼鏡的年輕
 人。1938 年以「記者」身分入籍法國，戰後他浮現於為抵抗運動所
 辦的《被解放的巴黎人報》（*Parisien libéré*），從倫敦發稿，
@@ -103,18 +103,18 @@ footnotes = [
 是《畢業生》的字幕譯者。一位造訪過他公寓的朋友，發現屋裡幾
 乎空無一物，只有一台專業的木工機器，桑迪正用它打造自己的餐
 桌——「一件細木工的傑作，融合了好幾種不同的木材與色澤」。他
-自稱是十七世紀意義上的 *honnête homme*（誠實之人）{{ footnote(id="2") }}，
+自稱是十七世紀意義上的 *honnête homme*（誠實之人）{{ <footnote id="2" /> }}，
 而依所有見過他的人的證言——那些電台主持人、那些覺得他
 *「troublant, énigmatique」*（令人不安、莫測高深）的科幻大會
 記者、那些被他挑刺的飛碟研究者、那位被他攪動不安的漫畫
-家{{ footnote(id="10") }}——這個形容站得住腳。
+家{{ <footnote id="10" /> }}——這個形容站得住腳。
 
 在 1963 至 1975 年間，這個人以他化約後的名字，發表了本計畫賴
 以立足的那套解讀的第一次持續而完整的陳述：希伯來聖經，若按
 字面讀來，講述的是一群被稱為耶洛因的、有形存在在地球上的一
-段停留。他發表這一解讀，比{% wiki(slug="erich-von-daniken") %}埃里希·馮·丹尼肯{% end %}把這個大概念變
+段停留。他發表這一解讀，比{% <wiki slug="erich-von-daniken"> %}埃里希·馮·丹尼肯{% </wiki> %}把這個大概念變
 成全球通俗常識早了五年，比一個名叫克勞德·沃里隆的法國賽車
-記者——{% wiki(slug="rael") %}雷爾{% end %}——報稱其中一位存
+記者——{% <wiki slug="rael"> %}雷爾{% </wiki> %}——報稱其中一位存
 在曾當面向他解釋同樣那些段落早了十一年，比毛羅·比格利諾的
 義大利暢銷書從逐行對照的希伯來文重新推導出這套解讀早了
 四十七年。然而桑迪，卻是他所開啟的這一脈絡中今日最少人讀的
@@ -140,12 +140,12 @@ Moïse*）中已基本完整地登場——「摩西的課程筆記」——由 
 字附了上去。在 1963 年的書裡，那些教師是來自一顆名為 Theos
 的行星的「Theosites」；到 1968 年，他們成了 *les Célestes*
 與 *les Venus-du-ciel*——「從天而降者」——到 1970 年則成了
-*les Galaxiens*{{ footnote(id="6") }}；而在每一種造詞之下，坐著
-的都是那個希伯來語複數 {% wiki(slug="elohim") %}耶洛因{% end %}。
+*les Galaxiens*{{ <footnote id="6" /> }}；而在每一種造詞之下，坐著
+的都是那個希伯來語複數 {% <wiki slug="elohim"> %}耶洛因{% </wiki> %}。
 桑迪論證道，《創世記》是所有原初文明共享的那則「神話」的一個
 版本：關於他們抵達、關於他們重整一顆殘破行星、關於他們離去
 的記述——其中創造之週的每一「日」，對應於一個歲差
-紀元{{ footnote(id="3") }}，即約 25,920 年週期的十二分之一，每
+紀元{{ <footnote id="3" /> }}，即約 25,920 年週期的十二分之一，每
 個星座 2,160 年。
 
 這套方法在 1969 年、於《那些造了天地的神》（*Ces dieux qui
@@ -153,10 +153,10 @@ firent le ciel et la terre*）中，得到了它斬釘截鐵的表述：讀聖
 經要<em>「comme Schliemann lisait Homère」</em>——像施里曼讀荷馬那
 樣——完全不理會兩千年累積下來的釋經，把文本當作一份文件來
 讀，它說什麼便意味什麼，說了的全部都算數，多說的一概不算。
-本計畫的讀者會認出這句話：它是{% wiki(slug="biglino-method") %}比
-格利諾方法{% end %}的直接祖先，該方法在語料庫中與
-{% wiki(slug="sendys-conditions-of-coherence") %}桑迪的自洽條
-件{% end %}並列編目——那是他在 1970 年所列的五項前提，聖經
+本計畫的讀者會認出這句話：它是{% <wiki slug="biglino-method"> %}比
+格利諾方法{% </wiki> %}的直接祖先，該方法在語料庫中與
+{% <wiki slug="sendys-conditions-of-coherence"> %}桑迪的自洽條
+件{% </wiki> %}並列編目——那是他在 1970 年所列的五項前提，聖經
 文本唯有滿足它們，才會呈現出<em>「如全息圖般的立體感與自洽
 性」</em>。這本書題獻給伏爾泰，帶著一絲挑眉——*「未必是一份坦率
 的致敬」*——因為伏爾泰早在兩個世紀前便已陳明那條語文學上的
@@ -166,16 +166,16 @@ firent le ciel et la terre*）中，得到了它斬釘截鐵的表述：讀聖
 爾泰這句話補完。
 
 按這種讀法，文本說了什麼？說的是，在我們紀元之前約兩萬一千
-年{{ footnote(id="4") }}，當地球被末次冰川極盛期那不透光的雲毯
+年{{ <footnote id="4" /> }}，當地球被末次冰川極盛期那不透光的雲毯
 所裹——空虛混沌（*tohu-bohu*），黑暗籠罩深淵的面上——一支小
 小的遠征隊抵達了：約三十名宇航員，十五對伴侶，乘坐一個直徑
 數公里、以自轉供給重力的中空球體。他們泊入火星軌道，勘察一
 個被水淹沒、不見天日的世界，然後展開一項六階段的計畫，桑迪
-把它從{% wiki(slug="genesis") %}創世記{% end %}的各日裡讀出
+把它從{% <wiki slug="genesis"> %}創世記{% </wiki> %}的各日裡讀出
 來，像讀一份公共工程合約的各個階段：驅散雲層（*要有光*）、
 管理水循環、排水與重新植被、重繪一片湮沒了數千年的天空、為
 海洋與天空重新補充生物，然後著手處理這顆行星倖存的兩足類。
-{% wiki(slug="eden") %}伊甸{% end %}便是那第六階段那座圍起
+{% <wiki slug="eden"> %}伊甸{% </wiki> %}便是那第六階段那座圍起
 的研究設施——*「聖經文本記述的是對本土遺傳材料的實驗室研究
 工作……是那些擁有全世界時間的生物學家的工作」*——在那裡，員
 工把動物列隊帶到一個 *adam* 面前，以學會本地人給牠們起的名
@@ -188,7 +188,7 @@ firent le ciel et la terre*）中，得到了它斬釘截鐵的表述：讀聖
 著「生命種子」撐過洪水的貯存艙。<em>「On reste dans l'esprit de
 l'hébreu，」</em>桑迪冷冷地寫道，*「en dénommant tebah une capsule
 Apollo」*——把一個阿波羅太空艙稱作 tebah，仍然合乎希伯來文的
-精神。{% wiki(slug="tower-of-babel") %}巴別塔{% end %}則是一
+精神。{% <wiki slug="tower-of-babel"> %}巴別塔{% </wiki> %}則是一
 場離去之後的異端：挪亞那些受啟蒙者的後裔，對那個承諾生了疑
 心，企圖過早地*抵達*那些離去的教師——而桑迪在此的論證，是他
 最精彩的論證之一：原始人想像的神憑意念便能飛行；不曾見過工
@@ -206,9 +206,9 @@ vérité historique」*——我從未斷言宇航員曾經抵達；我斷言聖
 史真實。斷言、論證、相信——三種語域，在紙面上保持分離，這是
 本語料庫按規則實踐、桑迪憑性情實踐的一種主張分類的紀律。他
 建議讀者除了希伯來文或愛德華·多爾姆的七星文庫譯
-本{{ footnote(id="5") }}之外，別去核對他，那是唯一一部保留
+本{{ <footnote id="5" /> }}之外，別去核對他，那是唯一一部保留
 *Iahvé Elohim* 不動的法文聖經。第二個特徵，是他所想像的來訪
-者的那份氣質。桑迪的耶洛因，既非{% wiki(slug="zecharia-sitchin") %}西琴{% end %}那些採金的工頭，也非後
+者的那份氣質。桑迪的耶洛因，既非{% <wiki slug="zecharia-sitchin"> %}西琴{% </wiki> %}那些採金的工頭，也非後
 來義大利文獻中那些「暴虐、辱慢、陰森」的管理者——史蒂法諾·
 比格利諾，唯一深入研究過桑迪的學者，稱他的天界者是<em>「透明、
 難以捉摸、令人著迷的形影」</em>。他們成雙成對地生活，什麼都回收
@@ -271,7 +271,7 @@ pas une hypothèse mais une entreprise de charlatan」*——一個即
 pour fausse」*——到 1970 年，倘若沒有找到任何這類東西，我的假
 說便當作虛妄。在《水瓶座時代》中，他更進一步，指名了座標，
 抓住了噴射推進實驗室早期質量瘤數據中一處暫定的負重力
-異常{{ footnote(id="7") }}：倘若「他那座」中空基地存在，它應
+異常{{ <footnote id="7" /> }}：倘若「他那座」中空基地存在，它應
 當位於 56°N 75°W。1969 年那本書的最後一句，只有三個字：
 <em>「Alors, pari tenu。」</em>賭注下定。
 
@@ -287,7 +287,7 @@ pour fausse」*——到 1970 年，倘若沒有找到任何這類東西，我�
 西，而記錄應當被準確地陳明。1975 年那本書並未直接討論阿波羅
 的零結果；它悄悄地把目標移了位——一處約一百立方公里的地下空
 腔，有待他預期於 1980 年前後執行的太空梭任務去探測——並以兩
-個新的「異常」重新武裝了論證，即希伯來曆 *heleq*{{ footnote(id="9") }}
+個新的「異常」重新武裝了論證，即希伯來曆 *heleq*{{ <footnote id="9" /> }}
 的精細結構，以及月球軌道那可疑的優雅。按他自己那條江湖騙子
 條款的字面，這一移位就是攀抓了一根枝條，而誠實要求把這一點
 說出來。但同樣的誠實也要求記下其餘：他從未否認那次落空，從
@@ -355,8 +355,8 @@ choses，」</em>他寫道，*「nous sommes des gens du Moyen Age」*——
 我們，相信這一切的人，是中世紀之人；而如今那份清單上的每一
 項，都成了工業事實。當拜占庭神學家爭辯天使的性別時——那場被
 啟蒙運動當作經院徒勞代名詞的爭辯——桑迪堅稱，他們是在做嚴肅
-的希伯來學：主張那些在{% libref(book="genesis", chapter=6, verse=2) %}創世記
-6{% end %}中娶人之女為妻的 *bnei ha-Elohim*，是肉身的、有性
+的希伯來學：主張那些在{% <libref book="genesis" chapter={6} verse={2}> %}創世記
+6{% </libref> %}中娶人之女為妻的 *bnei ha-Elohim*，是肉身的、有性
 別的、哺乳的存在。依他之見，他們的罪是*過早成熟*——在科學能
 夠承載之前便說出了真理：*「Qui veut manger son blé en herbe
 doit apprendre à brouter」*——想在麥子還是青草時就吃掉它的
@@ -373,7 +373,7 @@ doit apprendre à brouter」*——想在麥子還是青草時就吃掉它的
 被燒死，*「因為這些中世紀的觀念……觸怒了文藝復興的人文主義
 者」*——這是對教科書的刻意顛倒，在教科書裡布魯諾之死是*為了*
 現代性的殉道，而非死於現代性之手。本語料庫在
-{% wiki(slug="cosmic-pluralism") %}宇宙多元論{% end %}下記述
+{% <wiki slug="cosmic-pluralism"> %}宇宙多元論{% </wiki> %}下記述
 了布魯諾那無數個有人居住的世界；而桑迪論他的那一章，至今仍
 是他六本書中最深情的一篇。
 
@@ -415,9 +415,9 @@ génocide*，1972）——其關於人口過剩的「謙卑的提議」式反諷
 ## 拉比之書
 
 桑迪系統最深的一層，也是他的英語世界接受從未見到的那一
-層{{ footnote(id="11") }}，是卡巴拉——所接觸的並非透過玄祕論者
+層{{ <footnote id="11" /> }}，是卡巴拉——所接觸的並非透過玄祕論者
 的匯編，而是透過日內瓦首席拉比亞歷山大·薩夫蘭的
-《卡巴拉》（*La Cabale*）{{ footnote(id="8") }}。從《月球》
+《卡巴拉》（*La Cabale*）{{ <footnote id="8" /> }}。從《月球》
 （1968）到《彌賽亞時代》（1975），薩夫蘭的書都是桑迪三項主張
 的常駐憑據。第一，古老性：*「La Kabale surpasse en ancienneté
 la Révélation sinaïtique」*——卡巴拉，用這位首席拉比自己的
@@ -429,7 +429,7 @@ aux temps préhistoriques」*——摩西只不過是把一份可上溯至史前
 他那部*課程筆記*（cahiers de cours）的形狀，是對一套更早的教
 導所記下的課堂筆記。第二，那條鏈：*chalchelet ha-Kabala*，即
 傳統之鏈，一再斷裂又被接續，卻從未真正失落——語料庫中關於
-{% wiki(slug="the-tradition") %}傳統{% end %}的詞條，正是由此
+{% <wiki slug="the-tradition"> %}傳統{% </wiki> %}的詞條，正是由此
 直接衍生。第三，也是最重要的，那項計畫。在薩夫蘭書中第 187
 頁，依桑迪的引述，立著他圍繞其構建了二十年工作的那句話：
 
@@ -457,7 +457,7 @@ faire briller la lumière du Soleil」*——而卡爾·薩根有一個十分
 構——創造被刻意留作未竟，其完成被委託給人，而那完成*即是*彌
 賽亞時代——正是語料庫在正典自身的末世論中所讀出的同一結構，
 其中人類作為一個創造者物種的成年、其在文明播種文明的鏈條中
-的{% wiki(slug="cosmic-chain") %}那一環{% end %}，才是這整項
+的{% <wiki slug="cosmic-chain"> %}那一環{% </wiki> %}，才是這整項
 演練的全部要點。對桑迪而言，「彌賽亞時代」是一個紀元，而非一
 個人：*「Je ne sais pas si le Messie va arriver, je ne sais
 pas si le Messie existe」*——他所知道的是，那些預言所指向的、
@@ -486,8 +486,8 @@ la Genèse」*（人將懂得完成《創世記》歸諸……耶洛因的那些
 的 *heleq* 論證：那希伯來曆的微觀時間單位，依他所引的米大
 示，*「明文保留」*，*「以供從天而降者使用」*，其中編碼著——他
 如此計算，並完全承認讀者有權吹起口哨——地球、數字十三與光速
-之間的一種關係。語料庫的{% wiki(slug="kabbalah") %}卡巴
-拉{% end %}詞條，以及它那篇論[宮殿文獻與身量之量度](/articles/the-book-closest-to-the-truth/)的姊妹解說，正是從
+之間的一種關係。語料庫的{% <wiki slug="kabbalah"> %}卡巴
+拉{% </wiki> %}詞條，以及它那篇論[宮殿文獻與身量之量度](/articles/the-book-closest-to-the-truth/)的姊妹解說，正是從
 正典一側開採著同一條礦脈；而桑迪先抵達那裡，還有一位首席拉
 比坐在主席位上。
 
@@ -503,31 +503,31 @@ la Genèse」*（人將懂得完成《創世記》歸諸……耶洛因的那些
 複數耶洛因生長出來——*les Venus-du-ciel*，從天而降者。正典的
 第一本書以同樣的方式訓解同一個詞，作為見證：
 
-{% library(book="the-book-which-tells-the-truth", chapter=3, verse=251) %}
+{% <library book="the-book-which-tells-the-truth" chapter={3} verse={251}> %}
 Elohim, cela veut dire littéralement «venus du ciel» en Hébreu.
 
 Elohim 在希伯來文裡字面意思就是「從天而降者」。
-{% end %}
+{% </library> %}
 
 此處的匯合近乎逐字——桑迪的造詞與正典的詞源是同樣的法文詞
 語——而那個詞背後的存在也一一吻合：複數、有形、有性別、長壽
 而會死、人形，*「我們是像你們一樣的人」*
-（{% libref(book="the-book-which-tells-the-truth", chapter=1, verse=53) %}TBWTT 1:53{% end %}）。
+（{% <libref book="the-book-which-tells-the-truth" chapter={1} verse={53}> %}TBWTT 1:53{% </libref> %}）。
 
 <strong>伊甸作為設施，知識作為違禁品。</strong>桑迪那座生物學家「擁有全
 世界時間」的圍牆實驗室，就是正典的創造營區；他對那棵禁樹的
 准入政策式讀法——實驗的安全規則，因一次洩漏而被破壞——就是正
 典的讀法，只不過是從管理層的視角陳述的：
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=57) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={57}> %}
 惡——也就是說，那種想成為一個與其創造者平等的、有科學能力而
 獨立的民族的欲望。而對他們而言，善，就是人應當停留為一個在
 地球上苟且蔓生的原始生物。
-{% end %}
+{% </library> %}
 
 桑迪從耶洛因的效率倫理中推導出同一個定義，並把
-{% libref(book="genesis", chapter=3, verse=22) %}創世記
-3:22{% end %}——*那人已經變得像我們中的一員了*——讀作文本自身
+{% <libref book="genesis" chapter={3} verse={22}> %}創世記
+3:22{% </libref> %}——*那人已經變得像我們中的一員了*——讀作文本自身
 的招認，承認那條蛇說了真話，承認那個複數是真的。兩種讀法在
 同一個動作中廢除了原罪：無人墮落；只是一條規程被破壞了。
 
@@ -538,14 +538,14 @@ Elohim 在希伯來文裡字面意思就是「從天而降者」。
 陳述的那套解讀。巴別在兩種講述中都作為未經授權的火箭飛行接
 踵而至：桑迪那座由疑心而生的發射塔，正典那則關於一個民族在
 被驅散之前<em>「著手征服太空」</em>、朝向創造者的行星進發的記述
-（{% libref(book="the-book-which-tells-the-truth", chapter=2, verse=72) %}TBWTT 2:72{% end %}）。
+（{% <libref book="the-book-which-tells-the-truth" chapter={2} verse={72}> %}TBWTT 2:72{% </libref> %}）。
 
 <strong>那座輪盤的各個紀元。</strong>桑迪的年代學——歷史由
-{% wiki(slug="precession") %}歲差{% end %}所構築，每個星座
+{% <wiki slug="precession"> %}歲差{% </wiki> %}所構築，每個星座
 2,160 年，那些崇拜符號隨春分點從公牛到公羊再到雙魚而遷移，決
-定性的門檻則在{% wiki(slug="great-year") %}大年{% end %}於約
+定性的門檻則在{% <wiki slug="great-year"> %}大年{% </wiki> %}於約
 1950 年轉入水瓶座之處——在架構的尺度上，就是語料庫自己的
-{% wiki(slug="world-age") %}世界紀元{% end %}框架，而本計畫時
+{% <wiki slug="world-age"> %}世界紀元{% </wiki> %}框架，而本計畫時
 間線中的[水瓶座時代](/timeline/age-of-aquarius/)開啟於桑迪那
 個日期的五年之內：正典把啟示錄的紀元——啟示即揭幕——定在 1945
 年，即科學獲得自我毀滅與創造這兩種能力的那一年，而桑迪則以
@@ -563,8 +563,8 @@ aux dieux」</em>、與眾神齊平的那個時代——嬗變、飛行、抵達
 並在適當時候，作為一個新的<em>「眾神種族」</em>去為其他世界播種：他
 的愛因斯坦們與奧本海默們，當前這場實驗的那些「怪物」，即將成
 為下一個時代的耶洛因。正典的版本，是本語料庫歸入
-{% wiki(slug="cosmic-chain") %}宇宙之鏈{% end %}與
-{% wiki(slug="humanitarianism") %}那份繼承{% end %}之下的那條
+{% <wiki slug="cosmic-chain"> %}宇宙之鏈{% </wiki> %}與
+{% <wiki slug="humanitarianism"> %}那份繼承{% </wiki> %}之下的那條
 教義：被其創造者所創造的創造者，又反過來創造創造者，無起源
 亦無巔峰——正是桑迪所勾勒的同一場接力，貫穿於[雙向的無限](/articles/the-infinite-in-both-directions/)之中。
 
@@ -575,7 +575,7 @@ aux dieux」</em>、與眾神齊平的那個時代——嬗變、飛行、抵達
 宗教的那種貨物崇拜類比，桑迪早在 1968 年便已布署——太平洋島
 民在美國人朝著「諸天」離去之後，用竹子搭建控制塔——比比格利
 諾那些論約翰·弗魯姆的章節早了四十年；以及兩套系統都堅持，*超
-自然之物並不存在*，而{% wiki(slug="infinity") %}無限{% end %}
+自然之物並不存在*，而{% <wiki slug="infinity"> %}無限{% </wiki> %}
 才是宗教所指向之物唯一誠實的名字。桑迪：*「Iahvé est aussi
 immatériel qu'un principe mathématique」*——像一個數學原理一樣
 非物質。正典：頂端沒有位格，因為根本沒有頂端。
@@ -588,14 +588,14 @@ immatériel qu'un principe mathématique」*——像一個數學原理一樣
 
 <strong>創造相對於重新殖民。</strong>正典的耶洛因是*創造*：地球上的生
 命，全部，都是他們的實驗室工作，從藻類到人——用語料庫的詞彙
-說，即{% wiki(slug="life-engineering") %}生命工程{% end %}，並
+說，即{% <wiki slug="life-engineering"> %}生命工程{% </wiki> %}，並
 在第一本書中以第一人稱陳明：
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=25) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={25}> %}
 就在那時，我們當中最有本領的人，想要人工地創造一個像我們一
 樣的人。每個小組都動起手來，很快我們便能比較各自的創造物
 了。
-{% end %}
+{% </library> %}
 
 桑迪的天界者做的完全不是這回事。在他的解讀裡，那些兩足類是
 *本土的*——*surgis du sol*，從土裡冒出來，按標準說法是在地球
@@ -615,10 +615,10 @@ immatériel qu'un principe mathématique」*——像一個數學原理一樣
 
 <strong>耶和華的位階——以及本質。</strong>讀過姊妹解說的讀者知道那個套
 路：華理士把那條龍釘在耶和華身上，比格利諾把他貶為一個次要
-的領地總督，正典則讓他就座為{% wiki(slug="council-of-the-eternals") %}永恆者議會{% end %}的主席
-（{% libref(book="the-book-which-tells-the-truth", chapter=7, verse=56) %}TBWTT 7:56{% end %}）。
-桑迪做了那三人都未做的事：他把{% wiki(slug="yahweh") %}耶和
-華{% end %}整個地從位格名冊上移除。他的 Iahvé 是那個不可發音
+的領地總督，正典則讓他就座為{% <wiki slug="council-of-the-eternals"> %}永恆者議會{% </wiki> %}的主席
+（{% <libref book="the-book-which-tells-the-truth" chapter={7} verse={56}> %}TBWTT 7:56{% </libref> %}）。
+桑迪做了那三人都未做的事：他把{% <wiki slug="yahweh"> %}耶和
+華{% </wiki> %}整個地從位格名冊上移除。他的 Iahvé 是那個不可發音
 的<em>「原理」</em>——「諸律之律」，愛因斯坦在場方程中所尋、卡諾在熱
 力學中所瞥見的那套宇宙的數學正統——耶洛因自身也遵從並傳授
 它。那個關於風的類比，為他論摩西的一章作結：雅威是風；耶洛
@@ -628,9 +628,9 @@ immatériel qu'un principe mathématique」*——像一個數學原理一樣
 上警旗，用一句顯示他作為分析者品質的話：*「'Iahvé' est le
 point faible de ma thèse」*——耶和華是我論題的弱點，因為有太
 多同樣令人信服的解釋依然並存。把這四種讀法並排列出——龍、副
-手、原理、主席——並留意這場分歧證明了什麼：{% claim(type="inferred", id="woh-claim-0042") %}四位字面主義者，
+手、原理、主席——並留意這場分歧證明了什麼：{% <claim type="inferred" id="woh-claim-0042"> %}四位字面主義者，
 處理同樣的經文，完全一致地認定 *elohim* 是複數而具體，只在其
-上的組織圖表上分歧。{% end %}那個複數在文本裡；而那個主席之位，正典
+上的組織圖表上分歧。{% </claim> %}那個複數在文本裡；而那個主席之位，正典
 也會同意，是靠見證才得知的。
 
 <strong>那次歸來。</strong>桑迪不期待有任何歸來。*「Les cosmonautes,
@@ -641,8 +641,8 @@ selon toute vraisemblance, ne reviendront pas」*——那些宇航
 觸：那個銀河共同體，人類藉由升級來遞交其成員資格的申請。正
 典的整套實務計畫則恰恰相反：他們正要回來，他們已說明條件何
 時將準備妥當，而擺在桌上的請求，是一座迎接他們的
-{% wiki(slug="embassy") %}使館{% end %}——把
-{% wiki(slug="great-return") %}偉大歸來{% end %}當作外交，而
+{% <wiki slug="embassy"> %}使館{% </wiki> %}——把
+{% <wiki slug="great-return"> %}偉大歸來{% </wiki> %}當作外交，而
 非考古。這是一份遺贈與一場約會之間的差別，而它流自那個最深
 的差別——
 
@@ -664,7 +664,7 @@ selon toute vraisemblance, ne reviendront pas」*——那些宇航
 
 他沒有指名沃里隆；在 1975 年的法國，別無其他人選存在。這句話
 以桑迪的辱罵而論算是乾巴巴地帶著親切——*aimable*、*brave*——
-而它把剽竊卷宗{{ footnote(id="12") }}核心那個此後一直籠罩著兩
+而它把剽竊卷宗{{ <footnote id="12" /> }}核心那個此後一直籠罩著兩
 人聲譽的主張，當作事實陳述了出來：那位年輕的接觸者*讀過他的
 書*。這份卷宗的內容可以很快概述。桑迪的系統與 1974 年訊息之
 間的平行之處既多且具體——複數的耶洛因作為「從天而降者」、實
@@ -709,8 +709,8 @@ sommes des hommes comme vous」</em>（我們是像你們一樣的人）這幾
 
 剝去輸掉的賭注、剝去那樁從不屬於他的醜聞，一份對仍然屹立之
 物的清點是長的——按每個觀念計，比語料庫
-{% wiki(slug="reference-corpus-of-the-raelian-canon") %}參考裝
-置{% end %}中任何其他作者都要長。
+{% <wiki slug="reference-corpus-of-the-raelian-canon"> %}參考裝
+置{% </wiki> %}中任何其他作者都要長。
 
 <strong>方法。</strong>施里曼原則與五項自洽條件，被承繼並在語料庫的方法
 論詞條中形式化了；那套三語域的紀律（斷言／論證／相信），預示
@@ -723,13 +723,13 @@ sommes des hommes comme vous」</em>（我們是像你們一樣的人）這幾
 者、艾克哈特、布魯諾、薩夫蘭的卡巴拉——把它們當作比啟蒙運動
 那個「上帝抑或寓言」的兩難*更貼近文本*。語料庫的立場——超自
 然是一份具體記錄的後起訛變——及其
-{% wiki(slug="four-levels") %}四層次{% end %}讀法紀律，其現代
+{% <wiki slug="four-levels"> %}四層次{% </wiki> %}讀法紀律，其現代
 的憲章便在《我們這些中世紀之人》裡。
 
 **歲差的脊柱。**《創世記》的各日作為世界紀元、關於歲差知識
 古老性的喜帕恰斯論證、兩個水瓶座的區分、與《哈姆雷特之磨》
 的結盟——如今全都結構性地存在於語料庫的
-{% wiki(slug="wheel-of-heaven") %}Wheel of Heaven{% end %}框架
+{% <wiki slug="wheel-of-heaven"> %}Wheel of Heaven{% </wiki> %}框架
 本身之中，而這一框架的名字，正取自桑迪窮其一生所指向的那個
 對象。
 
@@ -740,7 +740,7 @@ sommes des hommes comme vous」</em>（我們是像你們一樣的人）這幾
 解釋；每一個都是那種他的方法本就為之而生、去加以留意的怪
 異。他的飛碟立場——對來訪持懷疑、堅持該現象應被統計地研究、
 對他那雷射全息圖之類奇異但有形的機制持開放——幾乎恰好對應於
-語料庫自己的{% wiki(slug="ufology") %}飛碟學{% end %}立場，而
+語料庫自己的{% <wiki slug="ufology"> %}飛碟學{% </wiki> %}立場，而
 他對飛碟報刊那種<em>「littérature nauséabonde」</em>（令人作嘔的文
 獻）的鄙夷，是本計畫對同一事物過敏的祖先。
 
@@ -782,15 +782,15 @@ vivant, j'y compte bien」*——在我有生之年，我對此深信不疑。�
 一座在月球上的檔案館；是東道主，而非發掘者。桑迪本會向那個
 主張要求他一貫要求的東西——一個推論，可核查的，附有一個日期
 ——而正典，罕見於一個宗教地，提供了一個：創造者將在使館建成
-且紀元完成之時歸來；{% wiki(slug="third-temple") %}條款白紙黑
-字{% end %}。他本會戴著單片眼鏡讀那些細則，然後開個玩笑。他
+且紀元完成之時歸來；{% <wiki slug="third-temple"> %}條款白紙黑
+字{% </wiki> %}。他本會戴著單片眼鏡讀那些細則，然後開個玩笑。他
 未能活到開這個玩笑，是整場對話的一個損失。*Pari tenu。*
 
 ## 延伸閱讀
 
-- {% wiki(slug="sendys-conditions-of-coherence") %}桑迪的自洽
-  條件{% end %}，語料庫論其方法論的正式詞條，以及與之配對的
-  {% wiki(slug="biglino-method") %}比格利諾方法{% end %}。
+- {% <wiki slug="sendys-conditions-of-coherence"> %}桑迪的自洽
+  條件{% </wiki> %}，語料庫論其方法論的正式詞條，以及與之配對的
+  {% <wiki slug="biglino-method"> %}比格利諾方法{% </wiki> %}。
 - [譯者的賭注](/articles/the-translators-wager/)與[會吏長與那條
   龍](/articles/the-archdeacon-and-the-dragon/)，論毛羅·比格利
   諾與保羅·華理士的姊妹研究——桑迪最先陳述的那套解讀在世的兩位

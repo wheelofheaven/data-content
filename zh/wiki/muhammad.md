@@ -26,19 +26,21 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "阿拉伯先知，后来成为伊斯兰教的宗教共同体的创立者"
-arabic = "<span class=\"arabic\">مُحَمَّد ٱبْن عَبْد ٱللَّٰه</span> *Muḥammad ibn ʿAbd Allāh*"
-name_meaning = "*Muḥammad*——「受赞颂者」或「被赞美的人」，源自阿拉伯语词根 *ḥ-m-d*「赞美」"
-birth = "约公元 570 年生于麦加（传统所称的「象年」）"
-death = "公元 632 年 6 月 8 日（伊斯兰历 11 年 3 月 12 日）卒于麦地那，享年约 62 岁"
-lineage = "古莱什部落的哈希姆家族；父亲阿卜杜拉·本·阿卜杜勒·穆塔利卜（在穆罕默德出生前去世）；母亲阿米娜·宾特·瓦哈卜（约公元 576 年去世）；由祖父阿卜杜勒·穆塔利卜抚养至约 578 年，此后由伯父阿布·塔利卜抚养"
-first_revelation = "约公元 610 年于麦加附近光明山（Jabal al-Nūr）上的希拉山洞（Ghār Ḥirāʾ），时年约 40 岁；血块章（Q 96:1–5），以天使吉卜利勒（加百列）传达的命令 *Iqraʾ*（「你要宣读」）开始"
-hijra = "公元 622 年——从麦加迁往叶斯里卜（后称麦地那），由此确立伊斯兰历（伊斯兰历元年 = 以希吉拉开始的那一年）"
-key_meccan_episodes = "希拉山洞的初次启示；赫底彻成为第一位信徒；追随者早期受迫害；夜行与登霄（Isrāʾ wa-l-Miʿrāj）；忧伤之年（公元 619 年——赫底彻与阿布·塔利卜去世）"
-key_medinan_episodes = "麦地那宪章；白德尔战役（624）；伍侯德战役（625）；壕沟战役（627）；侯代比亚和约（628）；征服麦加（630）；辞朝（632）"
-revelation_text = "《古兰经》（<span class=\"arabic\">القرآن</span> *al-Qurʾān*），114 章，历时 22 年传达（约公元 610–632 年）；约公元 650 年在第三任哈里发奥斯曼·本·阿凡治下确定文本"
-hadith_tradition = "所传述的穆罕默德的言语、行为与默许，经由传述者链（*isnād*）传承，于公元 9 世纪汇编为权威集——逊尼派传统中的 *Ṣaḥīḥ al-Bukhārī*、*Ṣaḥīḥ Muslim* 及四部圣训集；什叶派传统中的 *al-Kāfī* 及其他汇编"
-framework_significance = "正典在耶和华的餐桌旁点名的使者之一（ETTMTTP-2:64），属于约四十位代表之列，正典未给出这些代表的名单或顺序；希拉山洞的启示事件保存了双鱼座时代晚期耶洛因接触的作业性内容；夜行与登霄保存了一次飞行器接引事件的作业性内容，可与以诺和以利亚被接走相比"
+rows = [
+    ["type", "阿拉伯先知，后来成为伊斯兰教的宗教共同体的创立者"],
+    ["arabic", "<span class=\"arabic\">مُحَمَّد ٱبْن عَبْد ٱللَّٰه</span> *Muḥammad ibn ʿAbd Allāh*"],
+    ["name_meaning", "*Muḥammad*——「受赞颂者」或「被赞美的人」，源自阿拉伯语词根 *ḥ-m-d*「赞美」"],
+    ["birth", "约公元 570 年生于麦加（传统所称的「象年」）"],
+    ["death", "公元 632 年 6 月 8 日（伊斯兰历 11 年 3 月 12 日）卒于麦地那，享年约 62 岁"],
+    ["lineage", "古莱什部落的哈希姆家族；父亲阿卜杜拉·本·阿卜杜勒·穆塔利卜（在穆罕默德出生前去世）；母亲阿米娜·宾特·瓦哈卜（约公元 576 年去世）；由祖父阿卜杜勒·穆塔利卜抚养至约 578 年，此后由伯父阿布·塔利卜抚养"],
+    ["first_revelation", "约公元 610 年于麦加附近光明山（Jabal al-Nūr）上的希拉山洞（Ghār Ḥirāʾ），时年约 40 岁；血块章（Q 96:1–5），以天使吉卜利勒（加百列）传达的命令 *Iqraʾ*（「你要宣读」）开始"],
+    ["hijra", "公元 622 年——从麦加迁往叶斯里卜（后称麦地那），由此确立伊斯兰历（伊斯兰历元年 = 以希吉拉开始的那一年）"],
+    ["key_meccan_episodes", "希拉山洞的初次启示；赫底彻成为第一位信徒；追随者早期受迫害；夜行与登霄（Isrāʾ wa-l-Miʿrāj）；忧伤之年（公元 619 年——赫底彻与阿布·塔利卜去世）"],
+    ["key_medinan_episodes", "麦地那宪章；白德尔战役（624）；伍侯德战役（625）；壕沟战役（627）；侯代比亚和约（628）；征服麦加（630）；辞朝（632）"],
+    ["revelation_text", "《古兰经》（<span class=\"arabic\">القرآن</span> *al-Qurʾān*），114 章，历时 22 年传达（约公元 610–632 年）；约公元 650 年在第三任哈里发奥斯曼·本·阿凡治下确定文本"],
+    ["hadith_tradition", "所传述的穆罕默德的言语、行为与默许，经由传述者链（*isnād*）传承，于公元 9 世纪汇编为权威集——逊尼派传统中的 *Ṣaḥīḥ al-Bukhārī*、*Ṣaḥīḥ Muslim* 及四部圣训集；什叶派传统中的 *al-Kāfī* 及其他汇编"],
+    ["framework_significance", "正典在耶和华的餐桌旁点名的使者之一（ETTMTTP-2:64），属于约四十位代表之列，正典未给出这些代表的名单或顺序；希拉山洞的启示事件保存了双鱼座时代晚期耶洛因接触的作业性内容；夜行与登霄保存了一次飞行器接引事件的作业性内容，可与以诺和以利亚被接走相比"],
+]
 +++
 
 **Muhammad ibn Abdullah** (Arabic <span class="arabic">مُحَمَّد ٱبْن عَبْد ٱللَّٰه</span>, *Muḥammad ibn ʿAbd Allāh*; c. 570 – 8 June 632 CE) was the Arabian prophet who founded the religious community that became **Islam**, the reciter of the **Qur'an** over a 22-year period of revelation (c. 610–632 CE), and the political leader who unified the Arabian Peninsula under the *ummah* polity during the last decade of his life. He is recognised by approximately one quarter of the contemporary human population — roughly 1.9 billion Muslims worldwide — as the final messenger (*khātam al-anbiyāʾ*, the "Seal of the Prophets") of the prophetic lineage that includes Ibrahim (Abraham), Musa (Moses), Dawud (David), Isa (Jesus), and the broader sequence of figures named in the Qur'an and the Hadith literature. Islam, the religious community he founded, is the second-largest religious tradition in the contemporary world after Christianity and is the principal religious affiliation of approximately fifty contemporary nation-states.
@@ -162,7 +164,7 @@ The framework's reading of Muhammad is developed within the canon's account of t
 
 ### Muhammad among the representatives at the table
 
-{% claim(type="framework", id="woh-claim-0038") %}In the canon, the prophets were operational interlocutors between the Elohim and specific peoples and eras, each delivering the message in the register his era and culture could carry.{% end %} The canon seats some forty representatives of the religions created after the Elohim's contacts at Yahweh's table (ETTMTTP-2:64) and gives no roster of the forty and no order among them. It calls Raël himself "the last of the line of the prophets" (ETTMTTP-3:257), a claim that both parallels and diverges from the Islamic identification of Muhammad as the *khātam al-anbiyāʾ*.
+{% <claim type="framework" id="woh-claim-0038"> %}In the canon, the prophets were operational interlocutors between the Elohim and specific peoples and eras, each delivering the message in the register his era and culture could carry.{% </claim> %} The canon seats some forty representatives of the religions created after the Elohim's contacts at Yahweh's table (ETTMTTP-2:64) and gives no roster of the forty and no order among them. It calls Raël himself "the last of the line of the prophets" (ETTMTTP-3:257), a claim that both parallels and diverges from the Islamic identification of Muhammad as the *khātam al-anbiyāʾ*.
 
 The framework's adopted reading does not propose a list of the forty; the corpus's [List of prophets and religions](../list-of-prophets-and-religions/) catalogues candidates across the major traditions. Of the pre-Muhammad figures below, the canon names Moses, Elijah, Ezekiel, the Buddha and Jesus (ETTMTTP-2:64, 3:257); Enoch, Noah, Abraham and Zoroaster are the corpus's candidates, not canon-named prophets. The pre-Muhammad figures the corpus discusses include: **Enoch** (antediluvian period), **Noah** (deluge period), **Abraham** (early second-millennium BCE, Age of Aries beginning), **Moses** (13th century BCE, Age of Aries middle period), **Elijah** (9th century BCE, Age of Aries late period — treated in the dedicated [Elijah](../elijah/) entry), **Ezekiel** (6th century BCE, Age of Aries-Pisces transition), **Zoroaster** (date contested, possibly mid-second millennium BCE or 6th century BCE), **the Buddha** (5th century BCE, early Age of Pisces), **Jesus** (1st century CE, early Age of Pisces) — treated in the dedicated [Jesus](../jesus/) entry — and **Muhammad** (7th century CE, mid Age of Pisces).
 

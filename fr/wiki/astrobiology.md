@@ -26,15 +26,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Champ scientifique étudiant l'origine, l'évolution, la distribution et l'avenir de la vie dans l'univers ; la discipline dominante que le cadre de Wheel of Heaven lit à travers le prisme de la panspermie dirigée"
-discipline_founding = "Le terme *exobiologie* a été forgé par Joshua Lederberg en 1960 ; le programme d'exobiologie de la NASA a été créé en 1959–1960 ; le terme *astrobiologie* s'est généralisé dans les années 1990 et a été consacré par la fondation du NASA Astrobiology Institute (1998)"
-principal_methodological_constraint = "Le problème de la donnée unique chez Sendy (1970) : la biologie ne dispose que de la vie terrestre comme unique exemple, si bien que toute loi générale qui en est tirée reste provisoire jusqu'à ce qu'un second cas soit trouvé ou fourni"
-principal_research_methods = "Astronomie d'observation et spectroscopie atmosphérique ; simulation en laboratoire des conditions planétaires et de la chimie prébiotique ; mesure in situ (rovers martiens, Europa Clipper) ; modélisation théorique ; analyse des météorites ; biologie des extrêmophiles"
-principal_contemporary_programs = "Exoplanet detection (Kepler, TESS, JWST); Mars missions (Curiosity, Perseverance); Europa Clipper (launched 2024); SETI (Allen Telescope Array, Breakthrough Listen); origin-of-life research (RNA World, alkaline hydrothermal vents, metabolism-first hypotheses)"
-principal_pre_modern_history = "Les atomistes grecs (Anaxagore, Démocrite, Épicure, Lucrèce) ; la pensée islamique médiévale (al-Kindi, al-Biruni) ; la tradition renaissante de la pluralité des mondes (Nicolas de Cues, Bruno, Kepler) ; les auteurs du début de l'époque moderne (Fontenelle, Huygens) ; Flammarion au XIXe siècle"
-corpus_position = "L'astrobiologie dominante est abordée comme une science légitime ; le cadre lit la vie terrestre comme l'œuvre conçue des Élohim — une version concrète de la panspermie dirigée (Crick et Orgel, 1973) —, tout en reconnaissant que cette lecture n'est pas vérifiée de manière indépendante selon les standards scientifiques"
-distinguished_from = "Le SETI (la recherche de technosignatures ; une composante de l'astrobiologie) ; les études sur les OVNI/PAN (un registre de preuves distinct) ; la théorie des anciens astronautes (preuves historiques plutôt que contemporaines) ; la xénobiologie (la conception de biochimies non terrestres)"
-status_in_framework = "La discipline scientifique contemporaine qui aborde le plus directement la thèse de la création du corpus ; le champ au sein duquel le cadre situe sa lecture en termes de panspermie dirigée"
+rows = [
+    ["type", "Champ scientifique étudiant l'origine, l'évolution, la distribution et l'avenir de la vie dans l'univers ; la discipline dominante que le cadre de Wheel of Heaven lit à travers le prisme de la panspermie dirigée"],
+    ["discipline_founding", "Le terme *exobiologie* a été forgé par Joshua Lederberg en 1960 ; le programme d'exobiologie de la NASA a été créé en 1959–1960 ; le terme *astrobiologie* s'est généralisé dans les années 1990 et a été consacré par la fondation du NASA Astrobiology Institute (1998)"],
+    ["principal_methodological_constraint", "Le problème de la donnée unique chez Sendy (1970) : la biologie ne dispose que de la vie terrestre comme unique exemple, si bien que toute loi générale qui en est tirée reste provisoire jusqu'à ce qu'un second cas soit trouvé ou fourni"],
+    ["principal_research_methods", "Astronomie d'observation et spectroscopie atmosphérique ; simulation en laboratoire des conditions planétaires et de la chimie prébiotique ; mesure in situ (rovers martiens, Europa Clipper) ; modélisation théorique ; analyse des météorites ; biologie des extrêmophiles"],
+    ["principal_contemporary_programs", "Exoplanet detection (Kepler, TESS, JWST); Mars missions (Curiosity, Perseverance); Europa Clipper (launched 2024); SETI (Allen Telescope Array, Breakthrough Listen); origin-of-life research (RNA World, alkaline hydrothermal vents, metabolism-first hypotheses)"],
+    ["principal_pre_modern_history", "Les atomistes grecs (Anaxagore, Démocrite, Épicure, Lucrèce) ; la pensée islamique médiévale (al-Kindi, al-Biruni) ; la tradition renaissante de la pluralité des mondes (Nicolas de Cues, Bruno, Kepler) ; les auteurs du début de l'époque moderne (Fontenelle, Huygens) ; Flammarion au XIXe siècle"],
+    ["corpus_position", "L'astrobiologie dominante est abordée comme une science légitime ; le cadre lit la vie terrestre comme l'œuvre conçue des Élohim — une version concrète de la panspermie dirigée (Crick et Orgel, 1973) —, tout en reconnaissant que cette lecture n'est pas vérifiée de manière indépendante selon les standards scientifiques"],
+    ["distinguished_from", "Le SETI (la recherche de technosignatures ; une composante de l'astrobiologie) ; les études sur les OVNI/PAN (un registre de preuves distinct) ; la théorie des anciens astronautes (preuves historiques plutôt que contemporaines) ; la xénobiologie (la conception de biochimies non terrestres)"],
+    ["status_in_framework", "La discipline scientifique contemporaine qui aborde le plus directement la thèse de la création du corpus ; le champ au sein duquel le cadre situe sa lecture en termes de panspermie dirigée"],
+]
 +++
 
 **Astrobiology** is the scientific study of life in the universe — its origin,
@@ -160,8 +162,8 @@ mainstream astrobiology and the Wheel of Heaven reading reach for the same words
 
 ## The Wheel of Heaven reading
 
-{% claim(type="inferred", id="woh-claim-0067") %}The framework's account of terrestrial life is, in scientific vocabulary, a
-specific and detailed version of directed panspermia.{% end %}
+{% <claim type="inferred" id="woh-claim-0067"> %}The framework's account of terrestrial life is, in scientific vocabulary, a
+specific and detailed version of directed panspermia.{% </claim> %}
 
 On the reading developed from the [Raëlian](../raelism/) source material, life on
 Earth did not arise from unguided chemistry. It was **designed and synthesised**

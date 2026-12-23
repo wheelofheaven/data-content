@@ -97,20 +97,20 @@ Earth as Buddha; a little further along, Muhammad. And then the
 sentence on which the whole architecture of this corpus's comparative
 work turns:
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=64) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={64}> %}
 At his right is found Moses, at his left Elijah, at the left of Jesus
 is seated the one whom, on Earth, one remembers under the name of
 Buddha. A little further you can see Mohammed in whose writings I am
 called Allah for he did not dare to name me out of respect. The forty
 men and women present at this meal are all beings representative of the
 religions created following our contacts on the Earth.
-{% end %}
+{% </library> %}
 
 Five guests are named. The other thirty-five are a number. And even the
 number is softer than the English suggests: the French original says
 *la quarantaine d'hommes et de femmes* — the forty-*or-so* — a
 roundness the published translation quietly hardened into a
-count.{{ footnote(id="1") }} The canon never returns to the table with
+count.{{ <footnote id="1" /> }} The canon never returns to the table with
 a list. It never says who sat between Buddha and Muhammad, or whether
 the woman across from Elijah founded a religion still practiced or one
 extinct for three thousand years, or how many chairs held
@@ -127,13 +127,13 @@ sect: the saved traditions enumerated, the door shut, nothing left to
 investigate. This canon does neither. It asserts that the class of
 authentic contact-traditions is real, plural, and *bounded* — forty-ish
 chairs, no more — and then leaves the seating chart almost entirely
-blank. {% claim(type="inferred", id="woh-claim-0054") %}The blank is an assignment. Somebody has to work out, tradition
+blank. {% <claim type="inferred" id="woh-claim-0054"> %}The blank is an assignment. Somebody has to work out, tradition
 by tradition, with reasons stated in public, who was plausibly at that
-table.{% end %} And the canon raises the stakes of the assignment in its own
+table.{% </claim> %} And the canon raises the stakes of the assignment in its own
 voice, because two years earlier it had already warned that the age
 would be crowded with claimants:
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=179) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={179}> %}
 It is said that when the times have come there will be many false
 prophets: you have only to look around you to perceive that the times
 have arrived. False prophets the makers of horoscopes, the newspapers
@@ -148,18 +148,18 @@ comes from the sky and who try to understand the universe, to whom one
 can address oneself as to adults. Look around you and you will see the
 crowd of fanatical and obscurantist religious sects, which attract the
 permeable young people, thirsty for truth.
-{% end %}
+{% </library> %}
 
 Forty-or-so authentic lines; a crowd of false ones; and a messenger
 described, in the canon's most quoted self-limitation, as
-{% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=85) %}"the last prophet, but the first one to address Mankind asking them to understand and not to believe"{% end %}.
+{% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={85}> %}"the last prophet, but the first one to address Mankind asking them to understand and not to believe"{% </libref> %}.
 A tradition with that epistemology written into its founding documents
 does not get to assign chairs by feel. It owes its readers an
 instrument.
 
 The corpus has, in fact, been building one. The wiki's
-{% wiki(slug="list-of-prophets-and-religions") %}catalogue of prophets
-and religions{% end %} classifies the world's principal traditions on a
+{% <wiki slug="list-of-prophets-and-religions"> %}catalogue of prophets
+and religions{% </wiki> %} classifies the world's principal traditions on a
 five-tier scale — canonical, highly likely, likely, unlikely, highly
 unlikely — and states five criteria by which the assignments are made.
 The scale is the corpus's own device, a heuristic for organising
@@ -202,7 +202,7 @@ twenty-seven-book New Testament appear as an exact, closed enumeration
 list of its authentic records. The rabbis ran a slower, quieter version
 of the same process; the once-standard tale that a council at Yavneh
 closed the Hebrew canon around 90 CE turns out to be a nineteenth-century
-scholarly legend,{{ footnote(id="4") }} but the underlying
+scholarly legend,{{ <footnote id="4" /> }} but the underlying
 activity — books weighed, disputed, admitted, excluded, over
 generations — is not legend at all.
 
@@ -216,7 +216,7 @@ transmitters; a companion discipline, *ʿilm al-rijāl*, "the science of
 men," compiled critical biographies of the transmitters themselves —
 their memories, their honesty, whether the dates of their lives
 actually permitted the meetings the chain asserted; and every report
-was filed on a graded scale from sound to fabricated.{{ footnote(id="3") }}
+was filed on a graded scale from sound to fabricated.{{ <footnote id="3" /> }}
 The medieval collectors rejected, by their own accounting, the
 overwhelming majority of everything they examined. One can dispute any
 particular verdict; one cannot dispute the achievement of the form. A
@@ -267,12 +267,12 @@ zero and Hume's maxim shreds every report; the framework sets it
 substantially higher and the maxim starts doing discriminating work
 *between* reports. Same engine, different fuel — and the honest move,
 which the instrument makes, is to say so on the label rather than
-smuggle the prior in the axioms.{{ footnote(id="8") }}
+smuggle the prior in the axioms.{{ <footnote id="8" /> }}
 
 The second is the twentieth century's most sustained exercise in
 grading sacred testimony: the quest for the historical Jesus, which
 codified its toolkit as the "criteria of authenticity" — embarrassment,
-discontinuity, multiple attestation, coherence.{{ footnote(id="2") }}
+discontinuity, multiple attestation, coherence.{{ <footnote id="2" /> }}
 The criteria are directly ancestral to two of the corpus's tests, and
 so is their obituary. A 2012 collection edited by Chris Keith and
 Anthony Le Donne assembled the field's own verdict that the criteria
@@ -310,7 +310,7 @@ The fourth contribution is a frame rather than a tool: Aviezer Tucker's
 account of historiography as Bayesian inference — competing hypotheses
 evaluated by how well each predicts the surviving evidence, with priors
 stated rather than hidden. The corpus adopts the logic and refuses the
-arithmetic, for reasons the footnote states plainly.{{ footnote(id="8") }}
+arithmetic, for reasons the footnote states plainly.{{ <footnote id="8" /> }}
 What the frame contributes is the instrument's overall shape: the
 question is never "is this tradition provable?" but always "which
 hypothesis — authentic contact, or the null — better predicts the
@@ -368,8 +368,8 @@ council, the flood and the warned survivor, the serpent who gives
 knowledge, the war in heaven, civilization received as a gift — and
 that the framework reads as the damaged-archive residue of the same
 events. The corpus maintains its own
-{% wiki(slug="list-of-mythemes-and-mythological-motifs") %}catalogue of
-mythemes and motifs{% end %} for exactly this work, keyed to the
+{% <wiki slug="list-of-mythemes-and-mythological-motifs"> %}catalogue of
+mythemes and motifs{% </wiki> %} for exactly this work, keyed to the
 discipline's great instrument, Stith Thompson's *Motif-Index*; a
 handful of motifs, present together and load-bearing, are among the
 most telling authenticity markers an ancient tradition can carry.
@@ -379,7 +379,7 @@ event leave marks in records the tradition does not control? Hostile
 witnesses are worth double: Tacitus on the Christians, the colonial
 police file on the Cao Đài petition of 1926, the Quaker missionary's
 journal at Cornplanter's town in the June of Handsome Lake's
-vision.{{ footnote(id="9") }} A tradition whose founding exists only in
+vision.{{ <footnote id="9" /> }} A tradition whose founding exists only in
 its own retrospective literature can still be authentic; it simply
 cannot *score* here, and for remote antiquity the test relaxes into
 archaeology by necessity. The failure mode is circular attestation —
@@ -399,7 +399,7 @@ profile: a founder-composition preserved, but through a transmission so
 long and so damaged that the surrounding Avesta is rubble — which is
 precisely why the catalogue holds Zoroastrianism at highly-likely while
 suspecting its founding was as real as any. Test 4 is where the
-corpus's own {% wiki(slug="reference-corpus-of-the-raelian-canon") %}reference-text program{% end %}
+corpus's own {% <wiki slug="reference-corpus-of-the-raelian-canon"> %}reference-text program{% </wiki> %}
 and translation apparatus live: a project that grades other traditions'
 custody chains is obliged to fix and audit its own, and the obligation
 runs even when the audit cuts against the canon — as it did when the
@@ -426,9 +426,9 @@ less well, and the balance shifts.
 
 **Test 6 — The diachronic test.** The canon's own contribution, from
 the false-prophet passage quoted above, and the only test that is
-explicitly temporal. The {% wiki(slug="prophet") %}prophets{% end %}
+explicitly temporal. The {% <wiki slug="prophet"> %}prophets{% </wiki> %}
 spoke in religious vocabulary because their audiences could process no
-other; the {% wiki(slug="apocalypse") %}Apocalypse{% end %} — the age
+other; the {% <wiki slug="apocalypse"> %}Apocalypse{% </wiki> %} — the age
 of revelation, counted from 1945 — is defined precisely by the arrival
 of an audience that can finally be addressed in the vocabulary of
 science. A claimed revelation *after* that threshold that retreats
@@ -444,7 +444,7 @@ canon's insistence on "understand and not believe" reads as it does.
 likely, unlikely, highly unlikely — and the tiers are ordinal on
 purpose. The corpus does not assign numerical scores, for the reason
 the footnote on Bayes states: in historical argument, numbers this soft
-do not add precision, they impersonate it.{{ footnote(id="8") }} The
+do not add precision, they impersonate it.{{ <footnote id="8" /> }} The
 scale is the corpus's device, not the canon's. The canon names some
 messengers and gives no tiers; the tiers are a heuristic for organising
 comparison — where the corpus reads closely, and what it sets beside
@@ -456,7 +456,7 @@ stand there because the dictated message names their founding figures —
 Moses, Elijah, Jesus, Buddha, and Mohammed at the meal (ETTMTTP
 2:62–64); Moses, Ezekiel, Elijah, Jesus, Mohammed, and Buddha as the
 predecessors of
-{% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=257) %}"the last of the line of the prophets"{% end %}
+{% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={257}> %}"the last of the line of the prophets"{% </libref> %}
 — and Raëlism stands there as the canon itself. The instrument neither
 elects members to that tier nor audits them into it. Its jurisdiction
 is the open tiers, which is exactly the jurisdiction Athanasius's
@@ -519,13 +519,13 @@ canon's own diagnosis of the process is harsher than Weber's and
 targets its own family of traditions first — the churches that buried
 the messages under the monuments:
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=248) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={248}> %}
 Leave these Churches which are only monuments raised by primitives,
 temples where they could adore things without value, pieces of wood and
 pieces of metal. The Elohim do not need a temple in each city to feel
 loved, it suffices them that men try to communicate telepathically with
 them, rediscovering thus the original meaning of prayer.
-{% end %}
+{% </library> %}
 
 *The original meaning* — the phrase concedes the stratigraphy. A
 tradition can hold a canonical tier while its mature institution is, on
@@ -548,7 +548,7 @@ and on an independent line of evidence, Fred Donner's reconstruction of
 the earliest community found an ecumenical "Believers" movement —
 monotheist, pietist, apocalyptic, admitting Jews and Christians as
 believers alongside the Prophet's Arabs — that only hardened into a
-bounded confession generations later.{{ footnote(id="12") }} Two
+bounded confession generations later.{{ <footnote id="12" /> }} Two
 unrelated methods, one result: the founding stratum of Islam differs
 measurably from the institution that curates its memory, and the
 difference is in exactly the direction the decay model predicts — a
@@ -578,7 +578,7 @@ and whose ethical register is the Meccan suras' care for the orphan and
 the traveler. Gibson's parallel is the right one: the earliest
 Christians were followers of "the Way" before Antioch coined
 "Christian," and on his reading Hanafiyya stood to "Islam" the same
-way — the corpus's {% wiki(slug="hanafiyya") %}Hanafiyya{% end %} entry
+way — the corpus's {% <wiki slug="hanafiyya"> %}Hanafiyya{% </wiki> %} entry
 carries the full file.
 
 What the institution then did to that stratum is the decay model with
@@ -590,7 +590,7 @@ and the connective narrative through which the world knows the
 founding — the biography, the conquest story, the geography of the
 origins — was composed and fixed by that empire's scholars roughly a
 century and a half to two centuries after the events, the sīra itself
-surviving only in a still later redaction.{{ footnote(id="14") }} The
+surviving only in a still later redaction.{{ <footnote id="14" /> }} The
 hard evidence contemporary with the founding — the orientations in the
 foundations, the coins and inscriptions, the Qur'an's own vocabulary of
 believers and *ḥunafāʾ* — keeps disagreeing with that late narrative,
@@ -616,12 +616,12 @@ are strikingly pre-legal — a posture, an orientation of the person. The
 canon's version makes love, precisely, the admission criterion for the
 species:
 
-{% library(book="the-book-which-tells-the-truth", chapter=4, verse=53) %}
+{% <library book="the-book-which-tells-the-truth" chapter={4} verse={53}> %}
 The peoples that do not manage to prove their intelligence will be
 destroyed. Now men have almost proven that they are worthy of being
 admitted by their creators as their equals; they lack… only a little
 love. Love among themselves and above all toward their creators.
-{% end %}
+{% </library> %}
 
 **Infinity, in time and space.** The founding strata open onto
 enormousness: the Hebrew *olam*, the deep "forever" older than the
@@ -651,22 +651,22 @@ messenger; the Gospel Jesus returns the compliment "good master" with
 the relation: the creators themselves, it reports, "could not bear to
 see their creatures… on their hands and knees adoring them as if they
 were idols" (LWTE 2:22), and the founding book's condition for the
-{% wiki(slug="great-return") %}return{% end %} specifies the posture
-exactly — {% libref(book="the-book-which-tells-the-truth", chapter=6, verse=25) %}"without religious mysticism, as responsible men but respecting their creators"{% end %}.
+{% <wiki slug="great-return"> %}return{% </wiki> %} specifies the posture
+exactly — {% <libref book="the-book-which-tells-the-truth" chapter={6} verse={25}> %}"without religious mysticism, as responsible men but respecting their creators"{% </libref> %}.
 The third book compresses the whole trajectory into a sentence:
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=3, verse=30) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={3} verse={30}> %}
 Until recently, Humanity was worshipping the creators who had created
 each man with the ability to understand the creators, so now Man must
 understand the creators, so as to be able to love them even more.
-{% end %}
+{% </library> %}
 
 **The refusal of the vacant idol.** The commandment against images is
 the watermark feature institutional religion has misread longest,
 because the misreading flatters the institution. Read as a ban on
 *other gods*, it becomes a charter for confessional monopoly — an odd
 reading of a scripture whose own word for the divine party,
-{% wiki(slug="elohim") %}Elohim{% end %}, is plural in form. Read
+{% <wiki slug="elohim"> %}Elohim{% </wiki> %}, is plural in form. Read
 in the founding stratum's own terms, the target is vacancy: the made
 thing mistaken for the makers, representation eclipsing referent. The
 canon's definition is exact — after the fall of the old centers, men
@@ -678,13 +678,13 @@ maintain. The Hebrew Bible's most instructive case is the bronze
 serpent: a genuine artifact of the Mosaic contact, raised as a healing
 standard in the wilderness — and centuries later, when the artifact
 itself had become an incense-receiving cult object, a reforming king
-{% libref(book="2-kings", chapter=18, verse=4) %}"brake in pieces the brazen serpent that Moses had made… and he called it Nehushtan"{% end %}
-— smashed it, and demoted its name to "the bronze thing."{{ footnote(id="13") }}
+{% <libref book="2-kings" chapter={18} verse={4}> %}"brake in pieces the brazen serpent that Moses had made… and he called it Nehushtan"{% </libref> %}
+— smashed it, and demoted its name to "the bronze thing."{{ <footnote id="13" /> }}
 The founding layer would rather destroy its own relic than let the
 relic eat the reference. The same reflex marks early Buddhism, which
 for centuries declined to portray its founder at all — the empty
 throne, the footprints, the wheel, the riderless horse standing where
-the man is *not*{{ footnote(id="11") }} — and early Islam, whose
+the man is *not*{{ <footnote id="11" /> }} — and early Islam, whose
 aniconism began as the same discipline before hardening into the
 institution's décor policy. And the *ḥunafāʾ* met above — the seekers
 who judged that the stone their people circled "could neither hear,
@@ -698,7 +698,7 @@ people reporting rather than speculating, that the heavens are
 inhabited and administered: the *bene elohim* of the Hebrew text, the
 Qur'an's God of *the worlds* in its opening line, the "worlds without
 number" of the Mormon deposit —
-{% libref(book="book-of-moses", chapter=1, verse=33) %}"And worlds without number have I created"{% end %}
+{% <libref book="book-of-moses" chapter={1} verse={33}> %}"And worlds without number have I created"{% </libref> %}
 — the thousandfold and millionfold world-systems of early Buddhist
 cosmology, each with its own earths and heavens, through which the
 dharma is said to hold everywhere. Institutions, whose jurisdiction
@@ -749,7 +749,7 @@ cross arrive in 1953–54, in step with the incorporation of the first
 churches — a sequence the movement's own archives document and Hugh
 Urban's history reconstructs, down to the 1953 correspondence in which
 Hubbard weighs what he calls "the religion angle" as a matter of
-positioning and receipts.{{ footnote(id="5") }} A founding that
+positioning and receipts.{{ <footnote id="5" /> }} A founding that
 back-fills its revelation is the mirror image of what Test 1 looks for:
 here the narrative does not grow from an event, the event grows from
 the organization's needs, seventeen years late.
@@ -757,7 +757,7 @@ the organization's needs, seventeen years late.
 *Test 2 — payload.* The cosmological deposit, when it comes, is the
 confidential OT III narrative of 1967: Xenu, the Galactic
 Confederacy, the volcanoes, the hydrogen bombs, the thetans packaged
-with implants, the craft that resemble DC-8s.{{ footnote(id="6") }}
+with implants, the craft that resemble DC-8s.{{ <footnote id="6" /> }}
 Run the payload question against it: what does this deposit contain
 that its author's milieu could not supply? The answer is nothing,
 because the milieu in question is Hubbard's own bibliography. He had
@@ -874,7 +874,7 @@ Raëlian books would describe in 1973. The corpus records the
 resemblance as resemblance only — not dependence, not identity of
 referents, and not evidence that the LDS founding was a contact; the
 comparison is set out in the
-{% wiki(slug="joseph-smith") %}Joseph Smith{% end %} entry. What matters
+{% <wiki slug="joseph-smith"> %}Joseph Smith{% </wiki> %} entry. What matters
 here is the *shape* of the scoring — content the founder's milieu strains to
 supply, in the slot where the tradition itself carries its greatest
 weight.
@@ -883,7 +883,7 @@ Test 3 splits the pair just as cleanly. Around Smith's plates stand
 eleven signed witnesses in the book's own front matter — men who
 handled something, whose statements were contemporaneous, several of
 whom later broke with Smith in bitterness and had every worldly reason
-to recant, and did not.{{ footnote(id="7") }} The witness file is
+to recant, and did not.{{ <footnote id="7" /> }} The witness file is
 complicated — visionary sight, financial entanglement, a shared
 treasure-culture — and the instrument weighs the complications; Richard
 Bushman's biography, which the corpus leans on precisely because it is
@@ -898,7 +898,7 @@ relaxes comfortably. And on Test 6 the
 two are not even in the same era's jurisdiction: Smith spoke before
 1945, in the religious vocabulary his audience could process — the
 register the canon assigns to the
-{% wiki(slug="prophet") %}prophets{% end %} before the Apocalypse;
+{% <wiki slug="prophet"> %}prophets{% </wiki> %} before the Apocalypse;
 Hubbard spoke after, and chose the sealed room.
 
 Jan Shipps spent a career arguing that Mormonism must be studied as a
@@ -922,7 +922,7 @@ on the instrument. The founding book's fifth chapter, in the same
 breath that names religions alluding to the creators, awards its single highest
 compliment to something that is not a prophet-founded religion at all:
 
-{% library(book="the-book-which-tells-the-truth", chapter=5, verse=54) %}
+{% <library book="the-book-which-tells-the-truth" chapter={5} verse={54}> %}
 The Kabbalah is the book closest to the truth, but almost all the
 religious books allude to us more or less clearly, especially in the
 countries where the creators had bases: in the cordillera of the Andes,
@@ -930,9 +930,9 @@ in the Himalayas, in Greece where Mythology also contains great
 testimonies, the Buddhist religion, the Islamic, the Mormons — it would
 take pages to cite all the religions and sects that testify in a more
 or less obscure way to our work.
-{% end %}
+{% </library> %}
 
-The {% wiki(slug="kabbalah") %}Kabbalah{% end %} has no founding
+The {% <wiki slug="kabbalah"> %}Kabbalah{% </wiki> %} has no founding
 contact. It has no Sinai, no crater, no dated visitation; it is a
 transmission lineage — centuries of anonymous and semi-anonymous
 custodians compiling, glossing, and encrypting older material. The
@@ -984,7 +984,7 @@ review, emphatically not as settled positions of the catalogue.
 The last living Gnostic community — Aramaic-speaking, practicing
 repeated baptism in living water, revering John the Baptist and
 rejecting Jesus, carrying in the Ginza Rabba a cosmology of light-worlds
-and descending messenger beings{{ footnote(id="10") }} — appears
+and descending messenger beings{{ <footnote id="10" /> }} — appears
 nowhere in the corpus's current catalogue. Run the tests loosely:
 custody is strong for so old a minority (a continuous priestly
 scribal line); payload is suggestive in exactly the framework's
@@ -1009,7 +1009,7 @@ was resident in the town that June, recorded the collapse, the
 revival, and the reported content in his journal within days, and the
 delegation's papers preserve it — hostile-neutral eyewitness
 proximity that almost nothing else in the catalogue's modern wing can
-match.{{ footnote(id="9") }} Payload is thin in the framework's
+match.{{ <footnote id="9" /> }} Payload is thin in the framework's
 registers — the message is ethical and social rather than
 cosmological — and the null (a near-death crisis vision in a culture
 rich in vision practice) is fully available. But the instrument was
@@ -1037,9 +1037,9 @@ catalogue's upper tiers maintain a *named, scheduled* future figure —
 Buddhism's Maitreya, Vaishnava Hinduism's Kalki — and the canon's
 second book closes by addressing the Buddhist expectation in its own
 words, without naming a figure:
-{% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=228) %}"your writings indicate that the new Buddha must be born in the West; recognize the foreseen signs!"{% end %}
+{% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={228}> %}"your writings indicate that the new Buddha must be born in the West; recognize the foreseen signs!"{% </libref> %}
 A prophetology with forty-or-so chairs and a
-{% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=257) %}"last of the line of the prophets"{% end %}
+{% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={257}> %}"last of the line of the prophets"{% </libref> %}
 has a structural interest in expectation-figures: they are the chairs
 the traditions themselves left visibly empty, the reservation cards on
 the table. The instrument can say nothing about a figure who has not
@@ -1131,7 +1131,7 @@ should be printed.
 
 Return, last, to the table. Five names, thirty-five silhouettes, and a
 number that in the original language is an approximation — *la
-quarantaine*, the forty-or-so.{{ footnote(id="1") }} It would have
+quarantaine*, the forty-or-so.{{ <footnote id="1" /> }} It would have
 cost the canon nothing to print a list; revelations have enumerated
 far duller things. It printed a *quantity* and a *criterion* — beings
 "representative of the religions created following our contacts on the
@@ -1161,17 +1161,17 @@ labelled as its own.
 
 ## Further reading
 
-- The {% wiki(slug="list-of-prophets-and-religions") %}list of prophets
-  and religions{% end %}, the reference catalogue whose five-tier comparative
+- The {% <wiki slug="list-of-prophets-and-religions"> %}list of prophets
+  and religions{% </wiki> %}, the reference catalogue whose five-tier comparative
   scale and criteria this article formalizes — including the full tables this
   article deliberately does not duplicate.
-- The {% wiki(slug="prophet") %}prophet{% end %} and
-  {% wiki(slug="forerunners") %}forerunners{% end %} entries, for the
+- The {% <wiki slug="prophet"> %}prophet{% </wiki> %} and
+  {% <wiki slug="forerunners"> %}forerunners{% </wiki> %} entries, for the
   framework's prophetology and the reconstruction of the named forty.
-- The {% wiki(slug="apocalypse") %}Apocalypse{% end %} entry, for the
+- The {% <wiki slug="apocalypse"> %}Apocalypse{% </wiki> %} entry, for the
   false-prophet category and the 1945 threshold behind Test 6.
-- The {% wiki(slug="religion") %}religion{% end %} and
-  {% wiki(slug="kabbalah") %}Kabbalah{% end %} entries, for the
+- The {% <wiki slug="religion"> %}religion{% </wiki> %} and
+  {% <wiki slug="kabbalah"> %}Kabbalah{% </wiki> %} entries, for the
   *religare* frame and the paradigm case of custodial legitimacy.
 - [*The Religion of Religions*](/articles/the-religion-of-religions/),
   for the classification of the canon's own movement by the same
@@ -1184,7 +1184,7 @@ labelled as its own.
   Mecca*](/articles/the-first-mosques-faced-petra-not-mecca/), for the
   full qibla file behind the watermark section's type case of a
   founding stratum recovered by measurement — and the
-  {% wiki(slug="hanafiyya") %}Hanafiyya{% end %} entry, for the
+  {% <wiki slug="hanafiyya"> %}Hanafiyya{% </wiki> %} entry, for the
   stratum's own name for itself and the restorationist reading of
   Islamic origins.
 - [*Extraterrestrials Took Me to Their

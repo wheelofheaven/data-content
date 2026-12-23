@@ -26,31 +26,33 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Corpus synthesis concept — the integrated science-and-technology stack the canon describes the Elohim as using to create life on Earth and on other worlds"
-canonical_basis = "The Book Which Tells the Truth, chapter 2 (the creation account), with the recreation technology detailed in chapters 3 and 7"
-program_phases = "Planetary survey and solar analysis → terraforming → laboratory life engineering → ecological balancing → ongoing logistics, preservation, and remediation"
-component_entries = "Terraforming, Life Engineering, Genetic Engineering, Synthetic Biology; the survey, ecology, and recreation layers are treated here"
-longevity_technology = "Recreation from the cellular plan — the corpus's operative term; the canon reports body lifespans of 750–1,200 years and serial re-embodiment of preserved individuals"
-provenance_in_canon = "Inherited, not invented once: the Elohim were themselves created by prior designers, and the canon states humanity is re-acquiring the same stack"
-corpus_position = "Framework synthesis under woh-claim-0039 (Genesis 1 as compressed creation report), woh-claim-0030 (the created creators), and woh-claim-0065 (the life-engineering convergence)"
-distinguished_from = "Creationism and the American Intelligent Design movement (a deity, no tools); astrobiology and origin-of-life science (natural processes, no designer)"
-status_in_framework = "Canon-explicit description of method, labelled framework: mainstream science recognizes the component disciplines but not their attributed use"
+rows = [
+    ["type", "Corpus synthesis concept — the integrated science-and-technology stack the canon describes the Elohim as using to create life on Earth and on other worlds"],
+    ["canonical_basis", "The Book Which Tells the Truth, chapter 2 (the creation account), with the recreation technology detailed in chapters 3 and 7"],
+    ["program_phases", "Planetary survey and solar analysis → terraforming → laboratory life engineering → ecological balancing → ongoing logistics, preservation, and remediation"],
+    ["component_entries", "Terraforming, Life Engineering, Genetic Engineering, Synthetic Biology; the survey, ecology, and recreation layers are treated here"],
+    ["longevity_technology", "Recreation from the cellular plan — the corpus's operative term; the canon reports body lifespans of 750–1,200 years and serial re-embodiment of preserved individuals"],
+    ["provenance_in_canon", "Inherited, not invented once: the Elohim were themselves created by prior designers, and the canon states humanity is re-acquiring the same stack"],
+    ["corpus_position", "Framework synthesis under woh-claim-0039 (Genesis 1 as compressed creation report), woh-claim-0030 (the created creators), and woh-claim-0065 (the life-engineering convergence)"],
+    ["distinguished_from", "Creationism and the American Intelligent Design movement (a deity, no tools); astrobiology and origin-of-life science (natural processes, no designer)"],
+    ["status_in_framework", "Canon-explicit description of method, labelled framework: mainstream science recognizes the component disciplines but not their attributed use"],
+]
 +++
 
 The **Genesis Toolbox** is the corpus's collective name for the integrated
 stack of sciences and technologies that, per the Raëlian canon, the
-{% wiki(slug="elohim") %}Elohim{% end %} needed — and used — to make Genesis
+{% <wiki slug="elohim"> %}Elohim{% </wiki> %} needed — and used — to make Genesis
 happen: to select a planet, prepare it, create its living world from
 laboratory chemistry, balance that world into a functioning whole, and
-maintain the result across millennia. {% claim(type="framework", id="woh-claim-0039") %}The canon's creation account describes
+maintain the result across millennia. {% <claim type="framework" id="woh-claim-0039"> %}The canon's creation account describes
 each capability in operational terms, and the corpus reads the account, under
 its own claim discipline, as a compressed engineering report rather than a
-cosmogony.{% end %} This entry assembles the full stack in mission order. The
+cosmogony.{% </claim> %} This entry assembles the full stack in mission order. The
 component technologies that mainstream science already practises have their
-own entries — {% wiki(slug="terraforming") %}terraforming{% end %},
-{% wiki(slug="life-engineering") %}life engineering{% end %},
-{% wiki(slug="genetic-engineering") %}genetic engineering{% end %},
-{% wiki(slug="synthetic-biology") %}synthetic biology{% end %} — and this
+own entries — {% <wiki slug="terraforming"> %}terraforming{% </wiki> %},
+{% <wiki slug="life-engineering"> %}life engineering{% </wiki> %},
+{% <wiki slug="genetic-engineering"> %}genetic engineering{% </wiki> %},
+{% <wiki slug="synthetic-biology"> %}synthetic biology{% </wiki> %} — and this
 entry treats in full the layers no other entry covers: the planetary survey,
 the designed ecology, the mission logistics, and the recreation technology.
 
@@ -90,18 +92,18 @@ The canon's account opens on the Elohim's home world, at a stage it
 explicitly compares to present-day humanity: "men had reached a technical and
 scientific level comparable to the one you will soon attain," and began "to
 create primitive and embryonic forms of life, living cells in test tubes"
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=2) %}TBWTT 2:2{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={2}> %}TBWTT 2:2{% </libref> %}).
 Public opposition to the work on their own planet pushed the program
 off-world: the scientists "sought the planet that seemed to them most
 suitable for carrying out their projects"
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=5) %}TBWTT 2:5{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={5}> %}TBWTT 2:5{% </libref> %}).
 Earth was a site selection.
 
 The corpus marks the structural point its created-creators record carries: on the
-canon's account there is no first inventor of this toolbox. {% claim(type="framework", id="woh-claim-0030") %}The Elohim
+canon's account there is no first inventor of this toolbox. {% <claim type="framework" id="woh-claim-0030"> %}The Elohim
 discovered that they, too, were the product of designers from elsewhere, who
 were created in turn — an unbounded chain in which the stack described below
-is always inherited and always eventually handed on.{% end %} The framework deploys
+is always inherited and always eventually handed on.{% </claim> %} The framework deploys
 that chain as its answer to the who-designed-the-designer objection: the
 regress is not a refutation but the canon's own cosmological structure.
 
@@ -114,36 +116,36 @@ nowhere else covered in this wiki.
 - **Orbital reconnaissance.** "They carried out reconnaissance trips, and
   what you might call artificial satellites were placed around the Earth in
   order to study its makeup and its atmosphere"
-  ({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=7) %}TBWTT 2:7{% end %}).
+  ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={7}> %}TBWTT 2:7{% </libref> %}).
   The Earth of the survey is entirely water-covered and mist-shrouded.
 
 - **Solar-emission analysis.** "It was important, in order to create life on
   Earth, to know whether the sun was not sending harmful rays to its surface,
   which was studied. It turned out that the sun warmed the Earth correctly
   without sending it harmful rays"
-  ({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=8) %}TBWTT 2:8{% end %}).
+  ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={8}> %}TBWTT 2:8{% </libref> %}).
   The canon reads Genesis's "the light was good" as the recorded conclusion
   of a radiation-safety study.
 
 - **Atmospheric and radiation profiling at altitude.** The teams studied
   cosmic radiation above the cloud layer before descending between "the
   waters above" (the clouds) and "the waters below" (the world ocean)
-  ({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=12) %}TBWTT 2:12{% end %})
+  ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={12}> %}TBWTT 2:12{% </libref> %})
   — the account's reading of the firmament.
 
 - **Astronomical calibration.** By observing the stars and the sun the teams
   measured the length of the Earth's days, months, and years, "which would
   help them regulate their lives on this new planet"
-  ({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=18) %}TBWTT 2:18{% end %})
+  ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={18}> %}TBWTT 2:18{% </libref> %})
   — the canon's operational reading of the fourth "day," in which the lights
   in the firmament serve "for signs, and for seasons."
 
 The survey phase is also where the account defines its own timescale: each
 creation "day" is a precessional period, "about two thousand Earth years"
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=10) %}TBWTT 2:10{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={10}> %}TBWTT 2:10{% </libref> %}).
 The corpus carries this staged reading — days as working periods, the works
 as project stages, the vocabulary as observational — as its record on
-{% wiki(slug="genesis") %}Genesis{% end %} 1 as a compressed creation report.
+{% <wiki slug="genesis"> %}Genesis{% </wiki> %} 1 as a compressed creation report.
 
 ## Phase two: terraforming
 
@@ -152,11 +154,11 @@ world ocean "not very deep and roughly equal everywhere"; the teams then, "by
 means of fairly powerful explosions that did something like the work of
 bulldozers," raised the seabed to gather the landmass into **a single
 continent**
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=14) %}TBWTT 2:14{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={14}> %}TBWTT 2:14{% </libref> %})
 — the canon's reading of "let the waters be gathered together unto one place,
 and let the dry land appear." The corpus notes, without weighting it, the
 resonance with the geological single-supercontinent concept; the
-{% wiki(slug="terraforming") %}terraforming{% end %} entry carries the
+{% <wiki slug="terraforming"> %}terraforming{% </wiki> %} entry carries the
 mainstream discipline — from Jack Williamson's coinage through the Mars
 literature — and the comparison in full.
 
@@ -164,15 +166,15 @@ literature — and the comparison in full.
 
 The central capability. "In this magnificent and gigantic laboratory, they
 created plant cells from nothing other than chemical products"
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=16) %}TBWTT 2:16{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={16}> %}TBWTT 2:16{% </libref> %})
 — chemical synthesis of life, with the account stressing that "all their
 efforts focused on reproduction": the organisms had to be self-perpetuating,
 designed once and then autonomous. The sequence runs plants → aquatic animals
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=20) %}TBWTT 2:20{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={20}> %}TBWTT 2:20{% </libref> %})
 → birds
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=22) %}TBWTT 2:22{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={22}> %}TBWTT 2:22{% </libref> %})
 → land animals
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=24) %}TBWTT 2:24{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={24}> %}TBWTT 2:24{% </libref> %})
 → the human synthesis, "in our image" — Genesis 1's order, read as a work
 plan.
 
@@ -181,18 +183,18 @@ toolbox as much as the chemistry does. The work was done by **distributed
 teams** — the account places separate creation teams across the single
 continent, crediting the team based in the region of present-day Israel as
 "one of the most brilliant"
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=28) %}TBWTT 2:28{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={28}> %}TBWTT 2:28{% </libref> %}).
 And it was **competitive and aesthetic**: the teams "organized competitions
 to designate the team of scientists that had created the most beautiful or
 the most interesting animal"
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=21) %}TBWTT 2:21{% end %}),
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={21}> %}TBWTT 2:21{% </libref> %}),
 with the birds credited to "pressure from the artists"
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=22) %}TBWTT 2:22{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={22}> %}TBWTT 2:22{% </libref> %}).
 On the canon's account, the biosphere's exuberance is not an engineering
 inefficiency; it is signed work. The modern disciplines that correspond to
-this phase — {% wiki(slug="genetic-engineering") %}genetic engineering{% end %},
-{% wiki(slug="synthetic-biology") %}synthetic biology{% end %}, and the
-umbrella field of {% wiki(slug="life-engineering") %}life engineering{% end %}
+this phase — {% <wiki slug="genetic-engineering"> %}genetic engineering{% </wiki> %},
+{% <wiki slug="synthetic-biology"> %}synthetic biology{% </wiki> %}, and the
+umbrella field of {% <wiki slug="life-engineering"> %}life engineering{% </wiki> %}
 — have their own entries.
 
 ## The systems layer: designed ecology
@@ -201,10 +203,10 @@ The account never treats organisms as isolated products. The aquatic phase
 comes with its food web specified: "so that all these little creatures would
 be balanced and would not die out, they created algae for the small fish to
 feed on, large fish to eat the smaller ones"
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=20) %}TBWTT 2:20{% end %});
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={20}> %}TBWTT 2:20{% </libref> %});
 the land phase likewise — herbivores for the vegetation, "then carnivores to
 balance the population of herbivores"
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=24) %}TBWTT 2:24{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={24}> %}TBWTT 2:24{% </libref> %}).
 Ecology, in the toolbox, is not an emergent afterthought but a design
 discipline in its own right: population balancing, trophic structure, and
 extinction-avoidance are stated engineering objectives.
@@ -218,7 +220,7 @@ the canon adds is intent: the same structures, specified in advance.
 
 An off-world creation program implies a mission infrastructure the account
 mentions mostly in passing: reconnaissance flights and orbital platforms
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=7) %}TBWTT 2:7{% end %}),
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={7}> %}TBWTT 2:7{% </libref> %}),
 interplanetary transport of teams and equipment, and continuous monitoring of
 the created world from the home planet. The canon is thin here by design —
 the account is a creation report, not a fleet manifest — and the corpus
@@ -229,13 +231,13 @@ the canon reads as a near-termination of the program and its recovery. The
 species archive survives in orbit — "a rocket that was to orbit the Earth
 during the cataclysm, containing a couple of each species that was to be
 preserved"
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=58) %}TBWTT 2:58{% end %}),
-the canon's reading of {% wiki(slug="noahs-ark") %}Noah's ark{% end %} as a
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={58}> %}TBWTT 2:58{% </libref> %}),
+the canon's reading of {% <wiki slug="noahs-ark"> %}Noah's ark{% </wiki> %} as a
 genetic-preservation operation. Recovery then includes **planetary
 remediation**: "after monitoring the radioactivity and making it disappear
 scientifically," the creators run atmosphere-tolerance tests with released
 animals before permitting resettlement
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=64) %}TBWTT 2:64{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={64}> %}TBWTT 2:64{% </libref> %}).
 Decontamination, biosample-based repopulation, and staged environmental
 verification are toolbox capabilities in active use — the same stack that
 created the biosphere, applied to restoring it.
@@ -248,43 +250,43 @@ cellular sample, the "cellular plan." The account introduces the rationale
 early: human progress is slow because "men's lives are very short, and there
 is a scientific means of prolonging them for a very long time" — a scientist
 accumulates real mastery just as age removes him
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=43) %}TBWTT 2:43{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={43}> %}TBWTT 2:43{% </libref> %}).
 On the Elohim's world, bodies live "between seven hundred fifty and one
 thousand two hundred years," and the personality is carried across bodies:
 all citizens "have the removal of cells done at a certain age and hope that
 they will be chosen to be reborn after their death"
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=30) %}TBWTT 7:30{% end %}–{% libref(book="the-book-which-tells-the-truth", chapter=7, verse=31) %}31{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={30}> %}TBWTT 7:30{% </libref> %}–{% <libref book="the-book-which-tells-the-truth" chapter={7} verse={31}> %}31{% </libref> %}).
 The technology's showcase is the president of the
-{% wiki(slug="council-of-the-eternals") %}Council of Eternals{% end %} — Yahweh —
+{% <wiki slug="council-of-the-eternals"> %}Council of Eternals{% </wiki> %} — Yahweh —
 "twenty-five thousand years old… I have inhabited 25 bodies up to this day"
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=56) %}TBWTT 7:56{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={56}> %}TBWTT 7:56{% </libref> %}).
 
 The same capability extends across the toolbox's other layers: the canon
 states that vanished species "will be able to live again when you know how to
 recreate them"
-({% libref(book="the-book-which-tells-the-truth", chapter=3, verse=283) %}TBWTT 3:283{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={283}> %}TBWTT 3:283{% </libref> %})
 — de-extinction as a routine application — and grounds the canon's "Last
 Judgment" in the selective recreation of the dead
-({% libref(book="the-book-which-tells-the-truth", chapter=3, verse=219) %}TBWTT 3:219{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={219}> %}TBWTT 3:219{% </libref> %}).
 Recreation is thus the toolbox's continuity mechanism twice over: it carries
 the creators across the program's millennial timescales, and it makes every
 creation, in principle, recoverable. The corpus's comparative work reads the
 Indian rebirth traditions against this record; the term "eternal life" is
 reserved in the wiki for the theological traditions (see
-{% wiki(slug="tree-of-life") %}Tree of Life{% end %}), and the technological
+{% <wiki slug="tree-of-life"> %}Tree of Life{% </wiki> %}), and the technological
 concept is always *recreation*.
 
 ## The toolbox returned: humanity's convergence
 
 The canon predicts its own repetition. The first humans' education ends with
 the recognition "that they too could become creators"
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=37) %}TBWTT 2:37{% end %}),
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={37}> %}TBWTT 2:37{% </libref> %}),
 and the account's opening frames the Elohim's own past as humanity's near
-future. {% claim(type="inferred", id="woh-claim-0065") %}The corpus tracks this as the life-engineering convergence — its most
+future. {% <claim type="inferred" id="woh-claim-0065"> %}The corpus tracks this as the life-engineering convergence — its most
 concrete predicted trajectory: recombinant DNA in the 1970s, the chemically
 synthesized bacterial genome in 2010, the minimal synthetic cell in 2016, and
 the design–build–test epistemology of synthetic biology arriving "within one
-long lifetime of the canon's dictation."{% end %} The corpus's newsroom carries the
+long lifetime of the canon's dictation."{% </claim> %} The corpus's newsroom carries the
 running record — most recently the
 [synthetic cell that eats and divides](/news/synthetic-cell-eats-and-divides/)
 — and the convergence record states its own limit plainly: what present-day
@@ -300,7 +302,7 @@ formula the corpus reads under the compressed-report record corresponds to a
 toolbox operation: "the light was good" to the solar survey, the divided
 waters to the atmospheric profiling, the gathered seas to the terraforming,
 the ordered kinds to the engineering sequence, "in our image" to the human
-synthesis. The {% wiki(slug="intelligent-design") %}intelligent design{% end %}
+synthesis. The {% <wiki slug="intelligent-design"> %}intelligent design{% </wiki> %}
 debate, on this reading, has always argued about the wrong designer: the
 framework's designers are natural beings with equipment, budgets, teams, and
 deadlines — and a designer with a toolbox is an empirical claim about
@@ -332,7 +334,7 @@ mechanism's existence, not its sufficiency.
 
 **The canon's own anti-evolution stance is contested ground.** The account
 grants the fossil sequence while denying undirected descent
-({% libref(book="the-book-which-tells-the-truth", chapter=5, verse=62) %}TBWTT 5:62{% end %});
+({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={62}> %}TBWTT 5:62{% </libref> %});
 mainstream biology holds the opposite, on evidence it considers decisive. The
 corpus presents both voices and does not arbitrate.
 
@@ -343,18 +345,18 @@ reading are interpretive work — transparent, sourced, and revisable.
 
 ## See also
 
-- {% wiki(slug="terraforming") %}Terraforming{% end %}
-- {% wiki(slug="life-engineering") %}Life Engineering{% end %}
-- {% wiki(slug="genetic-engineering") %}Genetic Engineering{% end %}
-- {% wiki(slug="synthetic-biology") %}Synthetic Biology{% end %}
-- {% wiki(slug="genesis") %}Genesis{% end %}
-- {% wiki(slug="intelligent-design") %}Intelligent Design{% end %}
-- {% wiki(slug="elohim") %}Elohim{% end %}
-- {% wiki(slug="council-of-the-eternals") %}Council of Eternals{% end %}
-- {% wiki(slug="eden") %}Eden{% end %}
-- {% wiki(slug="great-flood") %}Great Flood{% end %}
-- {% wiki(slug="noahs-ark") %}Noah's Ark{% end %}
-- {% wiki(slug="astrobiology") %}Astrobiology{% end %}
+- {% <wiki slug="terraforming"> %}Terraforming{% </wiki> %}
+- {% <wiki slug="life-engineering"> %}Life Engineering{% </wiki> %}
+- {% <wiki slug="genetic-engineering"> %}Genetic Engineering{% </wiki> %}
+- {% <wiki slug="synthetic-biology"> %}Synthetic Biology{% </wiki> %}
+- {% <wiki slug="genesis"> %}Genesis{% </wiki> %}
+- {% <wiki slug="intelligent-design"> %}Intelligent Design{% </wiki> %}
+- {% <wiki slug="elohim"> %}Elohim{% </wiki> %}
+- {% <wiki slug="council-of-the-eternals"> %}Council of Eternals{% </wiki> %}
+- {% <wiki slug="eden"> %}Eden{% </wiki> %}
+- {% <wiki slug="great-flood"> %}Great Flood{% </wiki> %}
+- {% <wiki slug="noahs-ark"> %}Noah's Ark{% </wiki> %}
+- {% <wiki slug="astrobiology"> %}Astrobiology{% </wiki> %}
 
 ## References
 

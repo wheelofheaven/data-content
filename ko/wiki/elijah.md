@@ -29,18 +29,20 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "히브리 예언자"
-hebrew = "<span class=\"hebrew\">אֵלִיָּהוּ</span> *Eliyyahu*"
-period = "기원전 9세기 중엽, 이스라엘 왕 아합의 통치기(기원전 약 874–853년)"
-precessional_age = "양자리 시대(코퍼스의 계산은 모세와 히브리 예언자 시대를 기원전 약 2065년부터 기원전 95년까지의 양자리 시대 안에 둠)"
-homeland = "길르앗의 디셉(요단강 동쪽, 므낫세 반 지파의 영역)"
-principal_biblical_sources = "열왕기상 17–19장, 21장; 열왕기하 1–2장"
-key_episodes = "아합에 대한 가뭄 예언; 그릿 시냇가; 사르밧 과부(그 아들을 살림); 바알의 예언자들과의 갈멜산 대결; 호렙의 신현(\"세미한 소리\"); 나봇의 포도원; 오십부장들과 그들의 오십 명의 멸망; 불병거를 타고 옮겨짐; 엘리사에게 겉옷을 넘겨줌"
-ascension = "열왕기하 2:11 — 불병거와 불말들이 그를 엘리사와 갈라놓은 가운데 회오리바람을 타고 하늘로 올라감"
-return_prophecy = "말라기 4:5 — \"보라 여호와의 크고 두려운 날이 이르기 전에 내가 선지자 엘리야를 너희에게 보내리니\""
-new_testament_identification = "마태복음 11:14, 17:10–13 — 세례 요한이 \"오리라 한 엘리야\"로 지목됨; 마태복음 17:1–8 — 변모 때 엘리야가 모세와 함께 나타남"
-later_tradition = "유월절 세데르의 엘리야의 잔; 모든 *브리트 밀라*에 놓이는 엘리야의 의자; 이슬람 전통에서 알히드르와 동일시됨; 가톨릭 가르멜회는 그 기원을 갈멜산의 예언자들에게서 찾음"
-framework_significance = "엘리야 서사에 기록된 여러 차례의 작전상 접촉 사건으로, 불병거를 타고 옮겨진 일(에스겔 1장 다음으로 히브리어 성경에서 가장 명시적인 비행체 기사), 호렙의 신현, 갈멜산의 개입, 호렙에서 천사가 먹인 일화가 포함됨"
+rows = [
+    ["type", "히브리 예언자"],
+    ["hebrew", "<span class=\"hebrew\">אֵלִיָּהוּ</span> *Eliyyahu*"],
+    ["period", "기원전 9세기 중엽, 이스라엘 왕 아합의 통치기(기원전 약 874–853년)"],
+    ["precessional_age", "양자리 시대(코퍼스의 계산은 모세와 히브리 예언자 시대를 기원전 약 2065년부터 기원전 95년까지의 양자리 시대 안에 둠)"],
+    ["homeland", "길르앗의 디셉(요단강 동쪽, 므낫세 반 지파의 영역)"],
+    ["principal_biblical_sources", "열왕기상 17–19장, 21장; 열왕기하 1–2장"],
+    ["key_episodes", "아합에 대한 가뭄 예언; 그릿 시냇가; 사르밧 과부(그 아들을 살림); 바알의 예언자들과의 갈멜산 대결; 호렙의 신현(\"세미한 소리\"); 나봇의 포도원; 오십부장들과 그들의 오십 명의 멸망; 불병거를 타고 옮겨짐; 엘리사에게 겉옷을 넘겨줌"],
+    ["ascension", "열왕기하 2:11 — 불병거와 불말들이 그를 엘리사와 갈라놓은 가운데 회오리바람을 타고 하늘로 올라감"],
+    ["return_prophecy", "말라기 4:5 — \"보라 여호와의 크고 두려운 날이 이르기 전에 내가 선지자 엘리야를 너희에게 보내리니\""],
+    ["new_testament_identification", "마태복음 11:14, 17:10–13 — 세례 요한이 \"오리라 한 엘리야\"로 지목됨; 마태복음 17:1–8 — 변모 때 엘리야가 모세와 함께 나타남"],
+    ["later_tradition", "유월절 세데르의 엘리야의 잔; 모든 *브리트 밀라*에 놓이는 엘리야의 의자; 이슬람 전통에서 알히드르와 동일시됨; 가톨릭 가르멜회는 그 기원을 갈멜산의 예언자들에게서 찾음"],
+    ["framework_significance", "엘리야 서사에 기록된 여러 차례의 작전상 접촉 사건으로, 불병거를 타고 옮겨진 일(에스겔 1장 다음으로 히브리어 성경에서 가장 명시적인 비행체 기사), 호렙의 신현, 갈멜산의 개입, 호렙에서 천사가 먹인 일화가 포함됨"],
+]
 +++
 
 **Elijah** (Hebrew <span class="hebrew">אֵלִיָּהוּ</span>, *Eliyyahu*, conventionally Latinised as *Elias*; Arabic *Ilyās*) is one of the most theologically significant prophets of the Hebrew Bible. Active in the northern Kingdom of Israel during the reign of **King Ahab** (c. 874–853 BCE) and his son Ahaziah (c. 853–852 BCE), Elijah is depicted in 1 Kings 17–19 and 21 and in 2 Kings 1–2 as the principal prophetic opponent of Ahab's Tyrian queen **Jezebel** and her promotion of the Baal cult in northern Israel. He is best known for the **Mount Carmel contest** against the prophets of Baal (1 Kings 18), the **Horeb theophany** of the "still small voice" (1 Kings 19), and his **translation into the heavens in a chariot of fire** (2 Kings 2:11) — the latter making Elijah, alongside Enoch (Genesis 5:24), one of only two figures in the Hebrew Bible whom the canonical text describes as having been taken up without experiencing death. Elijah is also the figure whose prophesied return (Malachi 4:5) became central to subsequent Jewish messianic expectation and whom the New Testament Gospels identify with John the Baptist (Matthew 11:14, 17:10–13).
@@ -128,7 +130,7 @@ In **Carmelite Catholic tradition**, the religious order founded on Mount Carmel
 
 ## In the Wheel of Heaven framework
 
-{% claim(type="framework", id="woh-claim-0038") %}The framework reads the Elijah narrative as preserving multiple operational contact events with the Elohim.{% end %} The principal Vorilhon source-material discussion of Elijah occurs in chapter 3 of *Le Livre qui dit la vérité* ("Watching Over the Chosen People"), with the chapter titled "Elijah The Messenger" — the framework-relevant identification of Elijah as a *mal'akh*-type messenger figure, parallel to the operational reading of the *mal'akh* / *angelos* / "angel" vocabulary developed elsewhere in the corpus.
+{% <claim type="framework" id="woh-claim-0038"> %}The framework reads the Elijah narrative as preserving multiple operational contact events with the Elohim.{% </claim> %} The principal Vorilhon source-material discussion of Elijah occurs in chapter 3 of *Le Livre qui dit la vérité* ("Watching Over the Chosen People"), with the chapter titled "Elijah The Messenger" — the framework-relevant identification of Elijah as a *mal'akh*-type messenger figure, parallel to the operational reading of the *mal'akh* / *angelos* / "angel" vocabulary developed elsewhere in the corpus.
 
 ### The Vorilhon source-material passages
 

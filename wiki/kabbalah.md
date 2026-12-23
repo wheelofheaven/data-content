@@ -28,17 +28,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "The principal Jewish mystical and esoteric tradition; the main living Western esoteric tradition with a continuous textual and pedagogical line"
-literal_meaning = "Hebrew קַבָּלָה (*Qabbalah*), 'reception' or 'received tradition,' from the root קבל (*q-b-l*, 'to receive'); the tradition names itself by its mode of transmission — teaching handed down a chain rather than reasoned out anew"
-principal_textual_corpus = "*Sefer Yetzirah* (Book of Formation, late antique); *Sefer ha-Bahir* (late 12th c.); *Zohar* (Book of Splendor, late 13th c., attributed to Shimon bar Yochai, written by Moses de León); the Lurianic corpus (16th c., via Hayyim Vital); the Hasidic corpus (18th c. onward)"
-core_cosmological_structure = "*Ein Sof* (the infinite, unmanifest source) emanating ten *sefirot* across four worlds (*Atziluth*, *Beriah*, *Yetzirah*, *Asiyah*); the *sefirot* arranged in the *Etz Chaim* (Tree of Life) on three pillars joined by twenty-two paths"
-the_ten_sefirot = "Keter (Crown), Chokhmah (Wisdom), Binah (Understanding), Chesed (Mercy), Gevurah (Severity), Tiferet (Beauty), Netzach (Eternity), Hod (Splendor), Yesod (Foundation), Malkhut (Kingdom)"
-historical_phases = "Foundational (late antiquity, Sefer Yetzirah); medieval emergence (12th–13th c., Provence and Spain, Bahir and Zohar); Lurianic synthesis (16th c., Safed); Hasidic development (18th c. onward, Eastern Europe); modern academic and renewal phases"
-framework_position = "The most positive assessment the corpus gives any religious tradition: the Kabbalah as 'the closest book to the truth,' its sefirot cosmology read as a preserved memory of the structured plurality of the Elohim"
-chain_of_tradition_claim = "*Shalshelet ha-Kabbalah* ('the chain of tradition') — a teaching received from Moses through Joshua, the Elders, the Prophets, and the Great Assembly; Kabbalists press its antiquity back beyond Sinai to prehistoric origins"
-distinguished_from = "Mainstream rabbinic Judaism (which holds the sefirot within strict monotheism); Christian Kabbalah / Cabala (Renaissance Christian appropriation); Hermetic Qabalah (modern Western-esoteric appropriation); the wider Jewish mystical tradition (which includes non-Kabbalistic streams)"
-status_in_source_material = "Documented; the 'At the Roots of All Religions' passage of *The Book Which Tells the Truth* is the principal source; later corpus material extends the reading of the *sefirot* and the *Shi'ur Qomah* parasang figures"
-principal_text_for_framework_engagement = "*The Book Which Tells the Truth* (1974), 'At the Roots of All Religions'; the *Shi'ur Qomah* and its Elohim-home-planet reading (see the Explainer 'The Book Closest to the Truth'); Jean Sendy, drawing on Alexandre Safran's *La Cabale* (1960)"
+rows = [
+    ["type", "The principal Jewish mystical and esoteric tradition; the main living Western esoteric tradition with a continuous textual and pedagogical line"],
+    ["literal_meaning", "Hebrew קַבָּלָה (*Qabbalah*), 'reception' or 'received tradition,' from the root קבל (*q-b-l*, 'to receive'); the tradition names itself by its mode of transmission — teaching handed down a chain rather than reasoned out anew"],
+    ["principal_textual_corpus", "*Sefer Yetzirah* (Book of Formation, late antique); *Sefer ha-Bahir* (late 12th c.); *Zohar* (Book of Splendor, late 13th c., attributed to Shimon bar Yochai, written by Moses de León); the Lurianic corpus (16th c., via Hayyim Vital); the Hasidic corpus (18th c. onward)"],
+    ["core_cosmological_structure", "*Ein Sof* (the infinite, unmanifest source) emanating ten *sefirot* across four worlds (*Atziluth*, *Beriah*, *Yetzirah*, *Asiyah*); the *sefirot* arranged in the *Etz Chaim* (Tree of Life) on three pillars joined by twenty-two paths"],
+    ["the_ten_sefirot", "Keter (Crown), Chokhmah (Wisdom), Binah (Understanding), Chesed (Mercy), Gevurah (Severity), Tiferet (Beauty), Netzach (Eternity), Hod (Splendor), Yesod (Foundation), Malkhut (Kingdom)"],
+    ["historical_phases", "Foundational (late antiquity, Sefer Yetzirah); medieval emergence (12th–13th c., Provence and Spain, Bahir and Zohar); Lurianic synthesis (16th c., Safed); Hasidic development (18th c. onward, Eastern Europe); modern academic and renewal phases"],
+    ["framework_position", "The most positive assessment the corpus gives any religious tradition: the Kabbalah as 'the closest book to the truth,' its sefirot cosmology read as a preserved memory of the structured plurality of the Elohim"],
+    ["chain_of_tradition_claim", "*Shalshelet ha-Kabbalah* ('the chain of tradition') — a teaching received from Moses through Joshua, the Elders, the Prophets, and the Great Assembly; Kabbalists press its antiquity back beyond Sinai to prehistoric origins"],
+    ["distinguished_from", "Mainstream rabbinic Judaism (which holds the sefirot within strict monotheism); Christian Kabbalah / Cabala (Renaissance Christian appropriation); Hermetic Qabalah (modern Western-esoteric appropriation); the wider Jewish mystical tradition (which includes non-Kabbalistic streams)"],
+    ["status_in_source_material", "Documented; the 'At the Roots of All Religions' passage of *The Book Which Tells the Truth* is the principal source; later corpus material extends the reading of the *sefirot* and the *Shi'ur Qomah* parasang figures"],
+    ["principal_text_for_framework_engagement", "*The Book Which Tells the Truth* (1974), 'At the Roots of All Religions'; the *Shi'ur Qomah* and its Elohim-home-planet reading (see the Explainer 'The Book Closest to the Truth'); Jean Sendy, drawing on Alexandre Safran's *La Cabale* (1960)"],
+]
 +++
 
 **Kabbalah** (Hebrew: קַבָּלָה, *Qabbalah*, "received tradition") is the
@@ -196,10 +198,10 @@ source's praise into a specific claim — that the Kabbalah is "the closest book
 the truth" — and it can be traced to a particular text. In the same passage
 Yahweh cites two figures, the "height of the creator" at 236,000 *parasangs* and
 the "height of his heels" at 30 million, attributing them to "the Song of Songs
-(V)." {% claim(type="inferred", id="woh-claim-0021") %}Those numbers come not from the Zohar or the *sefirot* material at all, but
+(V)." {% <claim type="inferred" id="woh-claim-0021"> %}Those numbers come not from the Zohar or the *sefirot* material at all, but
 from the *Shi'ur Qomah* ("the Measure of the Stature"), a text of the
 pre-Kabbalistic *Hekhalot* literature in which the angel Metatron dictates the
-dimensions of the divine body.{% end %} The figure 236 is generated by *gematria* from
+dimensions of the divine body.{% </claim> %} The figure 236 is generated by *gematria* from
 Psalm 147:5, and the text was carried into print inside the *Sefer Raziel
 ha-Mal'akh* (Amsterdam, 1701) — which is why an esoteric Hebrew corpus could be
 described as a "book" one might obtain a copy of. On the framework's reading the

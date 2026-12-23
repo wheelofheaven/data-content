@@ -27,25 +27,27 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "מושג סמלי־מספרי; ה־666 של ההתגלות יג 18 נקרא כמספר הדורות האנושיים מן הבריאה ועד סף השגת הנשק הגרעיני"
-value = "666 (Indo-Arabic numeral); χξϛ (Greek isopsephic representation: chi 600 + xi 60 + stigma 6); שש מאות ששים ושש (Hebrew transliteration)"
-principal_source = "ההתגלות יג 18 (טקסט המקור); *בואו נקבל את פני החייזרים* (וורילון, 1979) ו־*מסר מהמתכננים* (2005) — הפרשנות העיקרית בקורפוס; *timeline.epub* — העידון של 'בני האדם המוגמרים'"
-core_articulation = "666 = מספר הדורות האנושיים מן הבריאה המקורית במעבדת עדן ועד סף השגת הנשק הגרעיני ב־1945; הקנון (LWTE-2:208–209) ממקם את בני האדם הראשונים 'לפני כ־13,000 שנה' ומחשב 666 × 20 = 13,320 שנה; התאריך 11,375 לפנה״ס (1945 − 13,320) ומיקומו בקרבת הגבול בין הבתולה לאריה הם החשבון של הקורפוס עצמו, לא של הקנון"
-mathematical_features = "מספר משולש (T₃₆ = 666); סכום ריבועי שבעת הראשוניים הראשונים (2² + 3² + 5² + 7² + 11² + 13² + 17² = 666); מספר הרשד (מתחלק בסכום ספרותיו)"
-precessional_calculation = "13,320 שנה ÷ 2,160 שנה לחודש גדול = 6.166 חודשים גדולים; קרוב לחצי שנה גדולה (12,960 שנה, שישה חודשים גדולים בדיוק), עם עודף של 360 שנה; מסלול מן הבריאה ועד האפוקליפסה לאורך כמחצית המחזור הפרצסיוני"
-distinguished_from = "הקריאה הגימטרית המקובלת 'נרון קיסר' (אירנאוס והמסורת המחקרית שאחריו); הגרסה הטקסטואלית 616 (פפירוס 115); קריאות מתקופת הרפורמציה של האפיפיורות כחיה; זיהויים עם דמויות פוליטיות עכשוויות; קריאות קונספירטיביות של 'אות החיה'"
-parallel_traditions = "Hebrew gematria tradition; Greek isopsephy tradition; Sanskrit-Indian numerical-symbolic traditions; Chinese numerical-symbolic traditions; Mesoamerican calendrical-numerical traditions; various indigenous numerical-symbolic traditions"
-status_in_framework = "עוגן יסוד כרונולוגי־מתמטי לתאריך הבריאה של הקורפוס, 11,375 לפנה״ס, ולכרונולוגיה הפרצסיונית שלו"
-principal_corpus_treatment = "*בואו נקבל את פני החייזרים* (וורילון, 1979), הקטע 'האפוקליפסה של האסון הגרעיני הסופי'; *מסר מהמתכננים* (2005); *timeline.epub* — העידון של 'בני האדם המוגמרים'"
+rows = [
+    ["type", "מושג סמלי־מספרי; ה־666 של ההתגלות יג 18 נקרא כמספר הדורות האנושיים מן הבריאה ועד סף השגת הנשק הגרעיני"],
+    ["value", "666 (Indo-Arabic numeral); χξϛ (Greek isopsephic representation: chi 600 + xi 60 + stigma 6); שש מאות ששים ושש (Hebrew transliteration)"],
+    ["principal_source", "ההתגלות יג 18 (טקסט המקור); *בואו נקבל את פני החייזרים* (וורילון, 1979) ו־*מסר מהמתכננים* (2005) — הפרשנות העיקרית בקורפוס; *timeline.epub* — העידון של 'בני האדם המוגמרים'"],
+    ["core_articulation", "666 = מספר הדורות האנושיים מן הבריאה המקורית במעבדת עדן ועד סף השגת הנשק הגרעיני ב־1945; הקנון (LWTE-2:208–209) ממקם את בני האדם הראשונים 'לפני כ־13,000 שנה' ומחשב 666 × 20 = 13,320 שנה; התאריך 11,375 לפנה״ס (1945 − 13,320) ומיקומו בקרבת הגבול בין הבתולה לאריה הם החשבון של הקורפוס עצמו, לא של הקנון"],
+    ["mathematical_features", "מספר משולש (T₃₆ = 666); סכום ריבועי שבעת הראשוניים הראשונים (2² + 3² + 5² + 7² + 11² + 13² + 17² = 666); מספר הרשד (מתחלק בסכום ספרותיו)"],
+    ["precessional_calculation", "13,320 שנה ÷ 2,160 שנה לחודש גדול = 6.166 חודשים גדולים; קרוב לחצי שנה גדולה (12,960 שנה, שישה חודשים גדולים בדיוק), עם עודף של 360 שנה; מסלול מן הבריאה ועד האפוקליפסה לאורך כמחצית המחזור הפרצסיוני"],
+    ["distinguished_from", "הקריאה הגימטרית המקובלת 'נרון קיסר' (אירנאוס והמסורת המחקרית שאחריו); הגרסה הטקסטואלית 616 (פפירוס 115); קריאות מתקופת הרפורמציה של האפיפיורות כחיה; זיהויים עם דמויות פוליטיות עכשוויות; קריאות קונספירטיביות של 'אות החיה'"],
+    ["parallel_traditions", "Hebrew gematria tradition; Greek isopsephy tradition; Sanskrit-Indian numerical-symbolic traditions; Chinese numerical-symbolic traditions; Mesoamerican calendrical-numerical traditions; various indigenous numerical-symbolic traditions"],
+    ["status_in_framework", "עוגן יסוד כרונולוגי־מתמטי לתאריך הבריאה של הקורפוס, 11,375 לפנה״ס, ולכרונולוגיה הפרצסיונית שלו"],
+    ["principal_corpus_treatment", "*בואו נקבל את פני החייזרים* (וורילון, 1979), הקטע 'האפוקליפסה של האסון הגרעיני הסופי'; *מסר מהמתכננים* (2005); *timeline.epub* — העידון של 'בני האדם המוגמרים'"],
+]
 +++
 
 **The Number of Man** is the value **666** — written in the Greek of Revelation
 13:18 as χξϛ — that the seer calls "the number of the beast." In the Wheel of
 Heaven framework, following Claude Vorilhon (Raël)'s reading in *Let Us Welcome
-the Extra-Terrestrials* (1979), {% claim(type="framework", id="woh-claim-0050") %}it is taken not as a cipher hiding a name but as
+the Extra-Terrestrials* (1979), {% <claim type="framework" id="woh-claim-0050"> %}it is taken not as a cipher hiding a name but as
 a literal count: the number of human generations that will have lived on Earth
 between the creation of the first finalized humans in the [Elohim](../elohim/)'s
-laboratories and the moment humanity first turned nuclear energy to destruction.{% end %}
+laboratories and the moment humanity first turned nuclear energy to destruction.{% </claim> %}
 At roughly twenty years to a generation, 666 generations span some 13,320 years,
 and counting back from the atomic threshold of 1945 — the corpus's arithmetic,
 not the canon's — places that first creation near the Virgo–Leo precessional

@@ -25,15 +25,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "詮釋傳統／方法論類別，主張地外存在影響了史前與古代人類的發展"
-principal_period = "現代表述：1950 年代至今；更廣的先驅可追溯至 19 世紀晚期的神祕學傳統及更早的思辨性探討"
-core_proposition = "地外存在曾在史前或古代造訪地球，並影響了人類的文化、宗教與技術發展"
-candidate_evidence = "反常的古代紀念建築；跨文化的「自天降臨者」神話母題；前現代的精深天文知識；涉及天界接觸的宗教文本內容；全球各神話之間的結構相似性"
-principal_proponents = "艾力赫·馮·丹尼肯（普及者）；撒迦利亞·西琴（蘇美—阿努納奇框架）；讓·桑迪（對本文集影響最大的人物）；毛羅·比利諾（當代文本與語文學研究）；保羅·安東尼·華利斯；羅伯特·坦普爾；羅伯特·夏魯；大衛·哈切爾·奇爾德里斯；喬治·楚卡洛斯；勞埃德·派伊；以及其他人"
-mainstream_status = "被主流考古學、宗教史及懷疑論學界斥為偽科學；主要的學術懷疑論回應見於費德、科拉維托等人"
-corpus_positioning = "Wheel of Heaven 框架在此一更廣的傳統之內運作，但在方法上有所分歧：以沃里隆源典文本為根據，而非思辨性詮釋；桑迪—沃里隆綜合；整合《哈姆雷特之磨》的歲差框架；有紀律的認識論多元方法"
-distinguished_from = "主流考古學與宗教史（將人類文化發展視為自主的）；狹義的 UFO 接觸者傳統（著重當代接觸而非古代）；科幻（明確屬於虛構）；各種神祕學與祕傳傳統（在不同的理論框架中運作）"
-status_in_framework = "語料所處的更廣泛詮釋傳統；語料是此家族中具自覺的一員，在方法與實質上與之有所不同；是在當代思想版圖中定位本框架的關鍵類別"
+rows = [
+    ["type", "詮釋傳統／方法論類別，主張地外存在影響了史前與古代人類的發展"],
+    ["principal_period", "現代表述：1950 年代至今；更廣的先驅可追溯至 19 世紀晚期的神祕學傳統及更早的思辨性探討"],
+    ["core_proposition", "地外存在曾在史前或古代造訪地球，並影響了人類的文化、宗教與技術發展"],
+    ["candidate_evidence", "反常的古代紀念建築；跨文化的「自天降臨者」神話母題；前現代的精深天文知識；涉及天界接觸的宗教文本內容；全球各神話之間的結構相似性"],
+    ["principal_proponents", "艾力赫·馮·丹尼肯（普及者）；撒迦利亞·西琴（蘇美—阿努納奇框架）；讓·桑迪（對本文集影響最大的人物）；毛羅·比利諾（當代文本與語文學研究）；保羅·安東尼·華利斯；羅伯特·坦普爾；羅伯特·夏魯；大衛·哈切爾·奇爾德里斯；喬治·楚卡洛斯；勞埃德·派伊；以及其他人"],
+    ["mainstream_status", "被主流考古學、宗教史及懷疑論學界斥為偽科學；主要的學術懷疑論回應見於費德、科拉維托等人"],
+    ["corpus_positioning", "Wheel of Heaven 框架在此一更廣的傳統之內運作，但在方法上有所分歧：以沃里隆源典文本為根據，而非思辨性詮釋；桑迪—沃里隆綜合；整合《哈姆雷特之磨》的歲差框架；有紀律的認識論多元方法"],
+    ["distinguished_from", "主流考古學與宗教史（將人類文化發展視為自主的）；狹義的 UFO 接觸者傳統（著重當代接觸而非古代）；科幻（明確屬於虛構）；各種神祕學與祕傳傳統（在不同的理論框架中運作）"],
+    ["status_in_framework", "語料所處的更廣泛詮釋傳統；語料是此家族中具自覺的一員，在方法與實質上與之有所不同；是在當代思想版圖中定位本框架的關鍵類別"],
+]
 +++
 
 **The ancient astronaut hypothesis** — also called the paleocontact hypothesis,
@@ -51,8 +53,8 @@ But where much of the field proceeds by speculative interpretation of ancient
 evidence, the corpus grounds its reading in the [Raëlian](../raelism/) canon — the
 contact account [Claude Vorilhon (Raël)](../rael/) reported in 1973 — and in the
 earlier, more disciplined work of [讓·桑迪](/wiki/jean-sendy/); and it is careful
-to distinguish its own position from the better-known reconstructions of {% wiki(slug="erich-von-daniken") %}Erich von
-Däniken{% end %} and {% wiki(slug="zecharia-sitchin") %}Zecharia Sitchin{% end %}. It should be said plainly at the outset that the
+to distinguish its own position from the better-known reconstructions of {% <wiki slug="erich-von-daniken"> %}Erich von
+Däniken{% </wiki> %} and {% <wiki slug="zecharia-sitchin"> %}Zecharia Sitchin{% </wiki> %}. It should be said plainly at the outset that the
 field as a whole is rejected by mainstream archaeology and the academic study of
 religion, which regard it as pseudoscience. The corpus shares many of those
 disciplines' specific objections while parting company on the underlying question
@@ -112,7 +114,7 @@ both matter disproportionately to Wheel of Heaven, for reasons given below.
 **Sitchin and the elaboration of the system.** Zecharia Sitchin's *The 12th
 Planet* (1976) and the twelve-volume *Earth Chronicles* that followed gave the
 field its most detailed single reconstruction: a planet "Nibiru" on a 3,600-year
-orbit, and the Sumerian {% wiki(slug="anunnaki") %}Anunnaki{% end %} as its inhabitants, who — on Sitchin's reading —
+orbit, and the Sumerian {% <wiki slug="anunnaki"> %}Anunnaki{% </wiki> %} as its inhabitants, who — on Sitchin's reading —
 engineered humanity as a labour force to mine gold. In the same year Robert
 Temple's *The Sirius Mystery* argued that the Dogon of Mali preserved knowledge of
 the companion star Sirius B that they could not have obtained unaided.
@@ -226,8 +228,8 @@ Heaven reading, the differences are worth stating directly. In the corpus:
 - the primary text is the Hebrew Bible, with the Sumerian material read as a
   parallel witness, where Sitchin gives the Sumerian sources priority.
 
-{% claim(type="framework", id="woh-claim-0001") %}On one point the corpus does stand with the field generally: it holds, as a canon
-claim, that the Sumerian Anunnaki and the biblical Elohim name the same creators.{% end %}
+{% <claim type="framework" id="woh-claim-0001"> %}On one point the corpus does stand with the field generally: it holds, as a canon
+claim, that the Sumerian Anunnaki and the biblical Elohim name the same creators.{% </claim> %}
 What it rejects is Sitchin's particular reconstruction of who those creators were
 and why they came. The disagreement is over interpretation, not over identity.
 

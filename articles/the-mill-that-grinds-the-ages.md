@@ -78,7 +78,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes keyed by 1-based index to the
-# {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "Precession in brief: the Earth spins like a top whose axis is tilted, and the gravitational pull of the Sun and Moon on its equatorial bulge makes that axis trace a slow cone — one full circuit in approximately 25,772 years at the modern rate of 50.29 arcseconds per year (roughly 1° per 71.6 years). The consequence at the horizon is that the constellation hosting the spring-equinox sunrise drifts slowly backward through the zodiac. The traditional round figures — 72 years per degree, 2,160 per sign, 25,920 for the whole cycle — overstate the modern value by about 0.6%, a rounding that buys clean arithmetic (2⁶ × 3⁴ × 5). The corpus's own entries on precession, the Great Year, and the world age carry the full technical apparatus." },
@@ -119,8 +119,8 @@ Two historians of science spent the 1960s pulling on that thread —
 Giorgio de Santillana of MIT and Hertha von Dechend of Frankfurt, both
 of them professionally suspicious of pretty coincidences and both, by
 the end, convinced they had found something older than
-literature.{{ footnote(id="4") }} The book they published in 1969,
-*{% wiki(slug="hamlets-mill") %}Hamlet's Mill{% end %}: An Essay Investigating the Origins of Human Knowledge
+literature.{{ <footnote id="4" /> }} The book they published in 1969,
+*{% <wiki slug="hamlets-mill"> %}Hamlet's Mill{% </wiki> %}: An Essay Investigating the Origins of Human Knowledge
 and Its Transmission Through Myth*, is the interpretive instrument
 this Explainer takes up: the argument that the world's great myths are
 the ruins of a technical language, that the machine the stories keep
@@ -128,11 +128,11 @@ describing is the sky itself, and that the knowledge the stories were
 built to carry — through the mouths of bards, nurses, and sorcerers who
 no longer understood a word of what they were preserving — was the
 slowest and most majestic fact accessible to naked-eye astronomy: the
-{% wiki(slug="precession") %}precession of the equinoxes{% end %}, the
+{% <wiki slug="precession"> %}precession of the equinoxes{% </wiki> %}, the
 wheel that turns once in twenty-six thousand years and divides history
-into {% wiki(slug="world-age") %}world ages{% end %}. This project has
-already told the story of the man who read Genesis by that wheel — {% wiki(slug="jean-sendy") %}Jean
-Sendy{% end %}, in [The Man Who Bet the Bible on the
+into {% <wiki slug="world-age"> %}world ages{% </wiki> %}. This project has
+already told the story of the man who read Genesis by that wheel — {% <wiki slug="jean-sendy"> %}Jean
+Sendy{% </wiki> %}, in [The Man Who Bet the Bible on the
 Moon](/articles/the-man-who-bet-the-bible-on-the-moon/) — and the
 corpus operates the ages as its working calendar across the entire
 [timeline](/timeline/). What follows is the case for the wheel itself:
@@ -150,7 +150,7 @@ The Earth spins like a top, and like a top it wobbles. Its axis traces
 a slow cone against the stars, one full circuit in roughly 25,772
 years by modern measurement — 25,920 in the rounded reckoning the
 tradition prefers, because 25,920 divides beautifully and 25,772 does
-not.{{ footnote(id="1") }} The visible consequence is a creeping
+not.{{ <footnote id="1" /> }} The visible consequence is a creeping
 displacement of the whole celestial frame. The pole star is a
 temporary appointment: Thuban held the office when the pyramids were
 built, Polaris holds it now, Vega will hold it in twelve thousand
@@ -158,17 +158,17 @@ years. And the constellation that hosts the sunrise on the spring
 equinox — the most watchable, datable event in the archaic sky — drifts
 backward through the zodiac at about one degree every 72 years, one
 whole constellation every 2,160. In the age of the early Sumerian
-cities the equinox sun rose in Taurus. In the age of {% wiki(slug="moses") %}Moses{% end %} it rose in
+cities the equinox sun rose in Taurus. In the age of {% <wiki slug="moses"> %}Moses{% </wiki> %} it rose in
 Aries. At the birth of Christianity it slipped into Pisces, where it
 technically still stands; the boundary of Aquarius lies a few
 centuries ahead on the sidereal reckoning, or a few decades behind us
 on the reckonings this corpus and its sources
-prefer.{{ footnote(id="2") }}
+prefer.{{ <footnote id="2" /> }}
 
 The discovery of this motion is conventionally credited to Hipparchus
 of Rhodes, around 128 BCE, comparing his own measurements of the star
 Spica against those made by Timocharis a hundred and fifty years
-earlier and finding that the whole sky had slid.{{ footnote(id="3") }}
+earlier and finding that the whole sky had slid.{{ <footnote id="3" /> }}
 The scale of the thing deserves a moment's respect. A man who watched
 the heavens every clear night of a fifty-year working life would see
 the equinox point move about two-thirds of one degree — a bit more
@@ -234,7 +234,7 @@ the iron rivets burst, the shaft tree shivered, the bin shot down, the
 massy mill-stone rent in twain* — and where the water pours through
 the hole in the sunken millstone there is a whirlpool in the sea to
 this day, and that is why the sea is salt. In Finland the same story
-wears different clothes: the smith Ilmarinen forges the *{% wiki(slug="sampo") %}Sampo{% end %}* with
+wears different clothes: the smith Ilmarinen forges the *{% <wiki slug="sampo"> %}Sampo{% </wiki> %}* with
 its many-colored cover — the word, the philologists eventually
 noticed, descends from Sanskrit *skambha*, the world-pillar — and it
 grinds out flour and salt and money until it is stolen, fought over at
@@ -302,7 +302,7 @@ return is the myth of the age-cycle itself: the Once and Future King
 is the Golden Age configuration of the sky, gone under the horizon of
 time, due back when the wheel completes. Readers of this corpus will
 recognize the shape of that promise; the canon's version of a
-departure and a scheduled {% wiki(slug="great-return") %}return{% end %}
+departure and a scheduled {% <wiki slug="great-return"> %}return{% </wiki> %}
 is discussed at the end of this article, and the resonance is one the
 project reads as inheritance rather than accident.
 
@@ -382,20 +382,20 @@ enough to walk the stretch where the evidence clusters, in the order
 the precession actually runs — backward through the zodiac.
 
 **Leo (roughly 10,800–8600 BCE).** The oldest claimed marker is the
-largest: the {% wiki(slug="great-sphinx") %}Great Sphinx{% end %}, a lion facing due east, watching the
+largest: the {% <wiki slug="great-sphinx"> %}Great Sphinx{% </wiki> %}, a lion facing due east, watching the
 equinox sunrise. In the epoch of its conventional attribution — the
 reign of Khafre, deep in the Age of Taurus — a leonine equinoctial
 marker answers to nothing in the sky; project the sky back to the
 eleventh millennium BCE and the Sphinx watches the sun rise against
-the stars of Leo, "his own celestial counterpart," in {% wiki(slug="graham-hancock") %}Hancock{% end %}'s
+the stars of Leo, "his own celestial counterpart," in {% <wiki slug="graham-hancock"> %}Hancock{% </wiki> %}'s
 phrase. Hancock's later refinement locks the claim to a harder
 boundary: "even with a little boundary juggling... the Age of Leo
 pretty much perfectly encloses the Younger Dryas (10,800 BC to 9600
 BC)" — the abrupt, still-debated relapse into glacial cold that
 brackets the world's flood memories on his reading, and whose end,
-9600 BCE, is both the excavators' foundation date for {% wiki(slug="gobekli-tepe") %}Göbekli Tepe{% end %} and
+9600 BCE, is both the excavators' foundation date for {% <wiki slug="gobekli-tepe"> %}Göbekli Tepe{% </wiki> %} and
 the date Plato's priest gives Solon for the sinking of
-Atlantis.{{ footnote(id="15") }} Bauval's {% wiki(slug="orion-correlation") %}Orion correlation{% end %} supplies
+Atlantis.{{ <footnote id="15" /> }} Bauval's {% <wiki slug="orion-correlation"> %}Orion correlation{% </wiki> %} supplies
 the second hand of what Hancock calls the Giza clock: the Belt stars
 at their precessional minimum, mirrored by the three pyramids, at
 circa 10,450 BCE. Mainstream Egyptology rejects every element of this
@@ -410,7 +410,7 @@ equinoctial colure ran along the Milky Way — the shining road visibly
 connected the crossroads of heaven, "the way up and the way down where
 men and gods could meet in that Golden Age." When precession pulled
 the equinox out of Gemini, the gate closed; the road and the crossing
-parted company. {% wiki(slug="jane-sellers") %}Jane Sellers{% end %}, the Egyptologist-outsider who applied
+parted company. {% <wiki slug="jane-sellers"> %}Jane Sellers{% </wiki> %}, the Egyptologist-outsider who applied
 the *Hamlet's Mill* method to Egypt in the one book mainstream
 reviewers half-forgave, dates the trauma precisely: at the latitude of
 southern Egypt, the stars of Orion — Osiris — ceased to rise on the
@@ -428,22 +428,22 @@ opposite sign) as its zodiacal registration.
 almost embarrassingly literal. The civilizations of the fourth and
 third millennia worshipped bulls with a unanimity that startled the
 first Egyptologists: Apis and Mnevis in Egypt, the Bull of Heaven in
-Uruk, the bull-leaping and bull-horned shrines of Crete. {% wiki(slug="john-anthony-west") %}John Anthony
-West{% end %}, carrying Schwaller de Lubicz's argument, put the strong claim on
+Uruk, the bull-leaping and bull-horned shrines of Crete. {% <wiki slug="john-anthony-west"> %}John Anthony
+West{% </wiki> %}, carrying Schwaller de Lubicz's argument, put the strong claim on
 record: "from the earliest dynasties, the precession through the
 zodiac was what guided the course of Egyptian artistic and
 architectural policy" — dual symbols and twin capitals under Gemini,
 the bull of Mentu dominating Old Kingdom iconography under Taurus.
 Sendy adds the counterpart detail this corpus's
-{% wiki(slug="doubled-signature") %}doubled-signature principle{% end %} formalizes: while Pharaoh worshipped the
+{% <wiki slug="doubled-signature"> %}doubled-signature principle{% </wiki> %} formalizes: while Pharaoh worshipped the
 Bull, the queen wore the scorpion — the diametrically opposite sign —
-on her headdress.{{ footnote(id="16") }} And at the age's far end
+on her headdress.{{ <footnote id="16" /> }} And at the age's far end
 stands the strangest witness: the Roman cult of Mithras, whose central
 icon shows a god killing a bull surrounded by a scorpion, a dog, a
 snake, a raven — a frieze of exactly the constellations that lay on
 the celestial equator when the equinox was in Taurus. David Ulansey's
 reconstruction, from inside the academy and with no debt to
-Santillana, reads the {% wiki(slug="tauroctony") %}tauroctony{% end %} as a star map and the bull's death as
+Santillana, reads the {% <wiki slug="tauroctony"> %}tauroctony{% </wiki> %} as a star map and the bull's death as
 the death of an age: the image of "that cosmic force which had, in
 ancient times, destroyed the power of the bull by moving the entire
 cosmic structure," a god so powerful he could shift the frame of the
@@ -472,12 +472,12 @@ he had understood the mechanism of precession... the historical data
 and scientific reasoning show that this mechanism, known to Moses, was
 no longer known to Pharaoh's priests." For Sendy, the Exodus is,
 among other things, a dispute over who still holds the operating
-manual of the {% wiki(slug="zodiac") %}zodiac{% end %} — see the [Age
+manual of the {% <wiki slug="zodiac"> %}zodiac{% </wiki> %} — see the [Age
 of Aries](/timeline/age-of-aries/) for the corpus's own treatment.
 
 **Pisces (roughly 1–2000 CE).** The Magi are astrologers; the gospel
 says so without embarrassment. They come because they have seen a
-star; {% wiki(slug="carl-jung") %}Jung{% end %} — whose *Aion* is a book-length meditation on this age —
+star; {% <wiki slug="carl-jung"> %}Jung{% </wiki> %} — whose *Aion* is a book-length meditation on this age —
 notes the famous triple conjunction of Jupiter and Saturn *in Pisces*
 in 7 BCE, and states the correspondence with a directness that
 unsettled his own editors: "to the extent that Christ was regarded as
@@ -496,7 +496,7 @@ millennium of triumphant faith, the enantiodromia at the year 1000,
 the Reformation at the meridian of the second fish, and the
 "Luciferian development of science and technology" as the second
 fish's tail runs out. Whether that is history or pattern-projection is
-a fair question, and Jung himself kept asking it;{{ footnote(id="13") }}
+a fair question, and Jung himself kept asking it;{{ <footnote id="13" /> }}
 what he would not surrender was the correspondence: "The course of our
 religious history as well as an essential part of our psychic
 development could have been predicted more or less accurately, both as
@@ -505,17 +505,17 @@ the constellation of Pisces."
 
 **Aquarius (now).** Every author in this article sets the boundary
 differently, and the honest footnote is that the boundary is a
-convention.{{ footnote(id="2") }} Sendy derives 1950 from the sign
+convention.{{ <footnote id="2" /> }} Sendy derives 1950 from the sign
 reckoning and argues the point *against* Santillana's later date; the
 astronomical constellation waits until roughly 2600; Jung computes
 1997 or 2154 depending on the starting star; Campion dates the *belief*
 itself, as a mass phenomenon, to about 1890. The canon is the one
 voice in the set that names its year as revelation rather than
 computation, and it does so twice — once in the reading of
-{% libref(book="zephaniah", chapter=1, verse=10) %}Zephaniah's Gate of
-the Fishes{% end %}:
+{% <libref book="zephaniah" chapter={1} verse={10}> %}Zephaniah's Gate of
+the Fishes{% </libref> %}:
 
-{% library(book="the-book-which-tells-the-truth", chapter=5, verse=7) %}
+{% <library book="the-book-which-tells-the-truth" chapter={5} verse={7}> %}
 La Porte des Poissons c'est le passage dans l'ère nouvelle du Verseau.
 [...] Et si vous êtes né en 1946 ce n'est pas par hasard.
 
@@ -523,11 +523,11 @@ The Gate of the Fishes is the passage into the new era of Aquarius.
 The moment when the sun rises over the Earth, on the day of the spring
 equinox, "in" Aquarius. [...] And if you were born in 1946, it is not
 by chance.
-{% end %}
+{% </library> %}
 
 — and once in the instruction to restart the calendar:
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=172) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={172}> %}
 Tu dateras tes écrits en comptant l'an 1946 comme l'an un après Raël
 [...] ou l'an 31 de l'ère du Verseau, ou l'an 31 de l'âge de
 l'apocalypse, ou l'an 31 de l'âge d'or.
@@ -535,7 +535,7 @@ l'apocalypse, ou l'an 31 de l'âge d'or.
 You will date your writings counting the year 1946 as year one after
 Raël [...] or year 31 of the era of Aquarius, or year 31 of the age of
 Apocalypse, or year 31 of the golden age.
-{% end %}
+{% </library> %}
 
 The corpus's [Age of Aquarius](/timeline/age-of-aquarius/) chapter
 anchors on 1945 — the year science crossed the threshold of
@@ -549,12 +549,12 @@ The ages are the dial; the numbers are the gear-teeth, and they are
 the part of the case that travels best, because numbers survive
 translation the way images do not. The set is small and specific: 72,
 the years per precessional degree; 2,160, the years per sign; 4,320,
-two signs; 25,920, the {% wiki(slug="great-year") %}Great Year{% end %}; 108 and 10,800, the halves and
-hundredfolds; 432,000, the grand multiple.{{ footnote(id="6") }}
+two signs; 25,920, the {% <wiki slug="great-year"> %}Great Year{% </wiki> %}; 108 and 10,800, the halves and
+hundredfolds; 432,000, the grand multiple.{{ <footnote id="6" /> }}
 
 They surface where no one was looking for them. Berossus, the priest
-of Marduk who opened an astrology school on Kos, assigns the {% wiki(slug="sumerian-king-list") %}kings of
-Sumer before the Flood{% end %} a combined reign of 432,000 years. The Rigveda,
+of Marduk who opened an astrology school on Kos, assigns the {% <wiki slug="sumerian-king-list"> %}kings of
+Sumer before the Flood{% </wiki> %} a combined reign of 432,000 years. The Rigveda,
 composed a continent away, runs to 10,800 stanzas of 40 syllables:
 432,000 syllables. The Kali Yuga lasts 432,000 years; Heraclitus's
 aiōn, per Censorinus, 10,800. In the *Grímnismál*, Valhalla has 540
@@ -568,7 +568,7 @@ of a city, as *Hamlet's Mill* reads it, "a colossal model set up with
 true Hindu fantasy" for the alternating grind of the ages. And in
 Plutarch's telling of the murder of Osiris — the god Sellers had
 already watched die on the equinoctial horizon — the conspirators who
-seal the god in his chest number exactly 72.{{ footnote(id="7") }}
+seal the god in his chest number exactly 72.{{ <footnote id="7" /> }}
 
 Jane Sellers, who spent decades on precisely this arithmetic, states
 the reading with the confidence of someone who knows what she is
@@ -630,7 +630,7 @@ catastrophe. The site's excavators have answered that reading in
 print, bluntly, and their rebuttal is quoted in the footnote rather
 than paraphrased into something softer, because the exchange is the
 whole methodological argument of this article compressed into one
-journal volume.{{ footnote(id="11") }}
+journal volume.{{ <footnote id="11" /> }}
 
 The corpus keeps a measured distance here. Hancock's chronological
 arithmetic — Leo enclosing the Younger Dryas, the Giza clock's two
@@ -691,8 +691,8 @@ conclusion writes itself: remove what he calls the humanist postulate
 from *Hamlet's Mill* — the assumption that the knowledge *must* be a
 human discovery because there was no one else to discover it — and the
 book becomes the documentary record of a curriculum. The
-{% wiki(slug="elohim") %}Elohim{% end %} taught the wheel; the
-{% wiki(slug="the-tradition") %}Tradition{% end %} carried it, in
+{% <wiki slug="elohim"> %}Elohim{% </wiki> %} taught the wheel; the
+{% <wiki slug="the-tradition"> %}Tradition{% </wiki> %} carried it, in
 myth for the nations and letter-for-letter in the Hebrew line; and
 the assignment of the Golden Age to Aquarius was a scheduled
 appointment, kept. His supporting exhibit is the rule of opposed
@@ -700,11 +700,11 @@ signs walked through above — the ram with the balance, the bull with
 the scorpion, the fishes with the Virgin, Noah's twins with the bow —
 which he reads as the initiates' countersignature, the proof one
 holds "the esoteric knowledge of the Zodiac (that is, of precession)"
-and has not lost the thread.{{ footnote(id="16") }} Whoever displays
+and has not lost the thread.{{ <footnote id="16" /> }} Whoever displays
 both signs is telling the reader: I know where the sun rises, and I
 know where it is going. The corpus files Sendy's larger system, his
-{% wiki(slug="sendys-conditions-of-coherence") %}conditions of
-coherence{% end %}, and his eventual falsification under its own
+{% <wiki slug="sendys-conditions-of-coherence"> %}conditions of
+coherence{% </wiki> %}, and his eventual falsification under its own
 entries; what stands here is his specific contribution to the
 question of this article — the observation that the transmission
 thesis and the discovery thesis are separable, and that *Hamlet's
@@ -722,16 +722,16 @@ one verse the interrogation turns to the wheel:
 > thou guide Arcturus with his sons? Knowest thou the ordinances of
 > heaven?
 >
-> — {% libref(book="job", chapter=38, verse=32) %}Job 38:31–33{% end %} (KJV)
+> — {% <libref book="job" chapter={38} verse={32}> %}Job 38:31–33{% </libref> %} (KJV)
 
-*{% wiki(slug="mazzaroth") %}Mazzaroth{% end %}* is a hapax legomenon; the word occurs exactly once in the
+*{% <wiki slug="mazzaroth"> %}Mazzaroth{% </wiki> %}* is a hapax legomenon; the word occurs exactly once in the
 Bible, and by the time the ancient translators reached it, the meaning
 was already lost — the Septuagint simply transliterates, the Vulgate
 guesses at Venus, and the King James gives up gracefully, carrying the
 Hebrew untranslated with a marginal note: *the twelve
-signs*.{{ footnote(id="8") }} The philology beneath it, though, is
+signs*.{{ <footnote id="8" /> }} The philology beneath it, though, is
 firm and telling. Its near-twin *mazzalot* appears at
-{% libref(book="2-kings", chapter=23, verse=5) %}2 Kings 23:5{% end %},
+{% <libref book="2-kings" chapter={23} verse={5}> %}2 Kings 23:5{% </libref> %},
 in the inventory of Josiah's purge — the king suppresses the priests
 who burned incense "to the sun, and to the moon, and to the mazzalot,
 and to all the host of heaven" — and both words descend, by the
@@ -751,7 +751,7 @@ rich, says one authority, and there is *mazal* for Israel; *ein mazal
 le-Yisrael*, answers another — there is no constellation for Israel —
 and the redactors side, carefully, with the exemption rather than the
 denial: the wheel is real, and the covenant overrides
-it.{{ footnote(id="10") }} *Sefer Yetzirah*, the oldest work of
+it.{{ <footnote id="10" /> }} *Sefer Yetzirah*, the oldest work of
 Hebrew esoteric cosmology, assigns the twelve simple letters of the
 alphabet to "the twelve constellations in the universe, twelve months
 in the year, twelve organs in the body" — the wheel stamped into
@@ -760,7 +760,7 @@ Galilee the ambivalence becomes a picture: at Hammat Tiberias,
 Sepphoris, Beth Alpha and Na'aran, congregations that read Josiah's
 purge aloud every year laid the full zodiac wheel in mosaic in their
 synagogues, the sun blazing at the hub, Aries to Pisces labeled in
-square Hebrew letters.{{ footnote(id="9") }} Sendy's claim that the
+square Hebrew letters.{{ <footnote id="9" /> }} Sendy's claim that the
 Judeo-Christian line "never lost the thread" of the zodiacal
 tradition is a framework-adjacent reading, and this corpus flags it
 as such; the mosaics, the letters, and the blessing are simply
@@ -801,7 +801,7 @@ the oldest and most widely distributed symbols human hands have made:
 across Eurasia from at least the Neolithic, on Greek geometric
 pottery and Roman mosaics, on Buddhist temple thresholds from Ladakh
 to Kyoto, in Navajo sand painting, possibly — the reading is contested
-— on a mammoth-ivory bird from Ice Age Ukraine.{{ footnote(id="12") }}
+— on a mammoth-ivory bird from Ice Age Ukraine.{{ <footnote id="12" /> }}
 Across that whole distribution it means, with remarkable consistency,
 two things at once: good luck, and rotation. A wheel turning; the sun
 on its round; the year on its round; well-being *as* the turning. The
@@ -818,7 +818,7 @@ Puy-de-Lassolas in 1973 — the interlocked triangles with the swastika
 at the center — is glossed in an editorial note to the first book in exactly the register
 this article has been reconstructing from the outside:
 
-{% library(book="the-book-which-tells-the-truth", chapter=3, verse=305) %}
+{% <library book="the-book-which-tells-the-truth" chapter={3} verse={305}> %}
 Ce symbole signifie que ce qui est en haut est comme ce qui est en bas
 et que tout est cyclique. L'étoile de David représente l'infini dans
 l'espace [...] et la swastika représente l'infini dans le temps. Il
@@ -828,12 +828,12 @@ This symbol signifies that what is above is like what is below, and
 that everything is cyclic. The Star of David represents infinity in
 space [...] and the swastika represents infinity in time. It is
 certainly the most ancient symbol that has appeared on our planet.
-{% end %}
+{% </library> %}
 
 The second book extends the gloss to the moral scale of the ages — the
 cycle as the standing choice every scientific civilization faces:
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=24) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={24}> %}
 C'est pour cela que dans notre emblème figure le svastika [...] que
 l'on retrouve dans de nombreux écrits anciens et qui signifie le
 cycle. C'est le choix entre le paradis, qu'une utilisation pacifique
@@ -843,20 +843,20 @@ That is why our emblem carries the swastika [...] which is found in
 numerous ancient writings, and which signifies the cycle. It is the
 choice between the paradise that a peaceful use of science makes
 possible, and the hell of a return to the primitive stage.
-{% end %}
+{% </library> %}
 
 On the canon's account, then, the oldest symbol on the planet is old
 because it is not native: it is the
-{% wiki(slug="elohim") %}Elohim's{% end %} own sign, the emblem of
+{% <wiki slug="elohim"> %}Elohim's{% </wiki> %} own sign, the emblem of
 the civilization that ran
 the project the ages calendar was built to schedule, and its worldwide
 association with good fortune is the residue of its worldwide
 association with the teachers. That is a framework claim, explicit in
 the source texts and not endorsed by any mainstream discipline, and
 the corpus states it as such — the full treatment lives under
-{% wiki(slug="swastika") %}swastika{% end %} and the
-{% wiki(slug="raelian-symbol-of-infinity") %}Symbol of
-Infinity{% end %}, including the 1990 Western modification and the
+{% <wiki slug="swastika"> %}swastika{% </wiki> %} and the
+{% <wiki slug="raelian-symbol-of-infinity"> %}Symbol of
+Infinity{% </wiki> %}, including the 1990 Western modification and the
 post-1945 wound that made it necessary. But notice what the claim
 does to the material of this article. *Mazel tov*: may your star's
 station be good. *Svasti*: it is well — said with a turning wheel.
@@ -891,7 +891,7 @@ its author files *Hamlet's Mill* in a footnote as "a recent attempt to
 revive something like the Pan-Babylonian theory" — a school of
 astral-mythological diffusionism that collapsed before the First
 World War and whose ghost still haunts every astronomical reading of
-myth.{{ footnote(id="5") }} Bradley Schaefer's precessional dating of
+myth.{{ <footnote id="5" /> }} Bradley Schaefer's precessional dating of
 the Farnese Atlas globe, for what it settles, places the Greek
 constellation tradition with Hipparchus's own catalogue rather than
 in deep antiquity.
@@ -907,13 +907,13 @@ scheme as a way of periodizing *history* is "the astronomical basis
 for the twentieth-century 'New Age' belief," a construction he dates,
 as a mass belief, to "around 1890," with Newton's precessional
 chronology as its unacknowledged ancestor and Blavatsky's Theosophy
-as its institutional womb.{{ footnote(id="14") }} On the numbers, his
+as its institutional womb.{{ <footnote id="14" /> }} On the numbers, his
 verdict is the one every honest use of the 72-complex must quote: the
 circumstantial evidence for archaic knowledge of precession "is no
 more substantial than the coincidence" of favored round numbers, and
 "it would be foolish to construct a theory on such scant evidence."
 Even Jane Sellers's sympathetic reviewer at the Griffith Observatory,
-E. C. Krupp, drew the line that keeps {% wiki(slug="archaeoastronomy") %}archaeoastronomy{% end %} honest:
+E. C. Krupp, drew the line that keeps {% <wiki slug="archaeoastronomy"> %}archaeoastronomy{% </wiki> %} honest:
 "whether the Egyptians were fully aware of precession is one thing;
 that they responded to its effect is another."
 
@@ -952,15 +952,15 @@ The Wheel of Heaven takes its name from this machine, and its reading
 of the controversy can now be stated in three sentences, each with
 its epistemic label attached. That the precession of the equinoxes
 structures a cycle of ~25,920 years, divisible into twelve ages, is
-astronomy — *direct*. {% claim(type="inferred", id="woh-claim-0014") %}That the world's myths, fairy tales, sacred
+astronomy — *direct*. {% <claim type="inferred" id="woh-claim-0014"> %}That the world's myths, fairy tales, sacred
 architectures and blessing-formulas preserve the numbers, images and
 age-transitions of that cycle in a form designed to survive the
 death of understanding — the *Hamlet's Mill* thesis — is a reading
 this corpus finds cumulatively persuasive and mainstream scholarship
 does not: *inferred*, and argued rather than assumed everywhere it
-appears.{% end %} And that the knowledge was neither miracle nor lost human
+appears.{% </claim> %} And that the knowledge was neither miracle nor lost human
 science but curriculum — taught by the
-{% wiki(slug="elohim") %}Elohim{% end %} at the beginning of the
+{% <wiki slug="elohim"> %}Elohim{% </wiki> %} at the beginning of the
 project, scheduled to be understood again in the age of the
 water-bearer, when, in the promise Sendy built his life's work
 around, man would repeat the acts related at the beginning of Genesis
@@ -972,7 +972,7 @@ On that third reading, the pieces of this article assemble without
 force. The mill is the sky, and its owner — the deposed king of the
 Golden Age, asleep, due back — is the memory of the teachers'
 departure and the appointment of their
-{% wiki(slug="great-return") %}return{% end %}. The doubled signatures
+{% <wiki slug="great-return"> %}return{% </wiki> %}. The doubled signatures
 of the ages are the countersign of those who kept the operating
 manual. The Mazzaroth brought forth *in his season* is the wheel
 running on schedule, exactly as the voice from the whirlwind implies
@@ -991,5 +991,5 @@ combination to the lock. What was ground out as gold, and then as
 salt, and then as sand, is being ground out, in the age now opening,
 as comprehension: the mill was never broken, only misread, and it
 has come round at last to the start of its cycle, where the
-{% wiki(slug="golden-age") %}golden age{% end %} was always
+{% <wiki slug="golden-age"> %}golden age{% </wiki> %} was always
 scheduled to begin again.

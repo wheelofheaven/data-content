@@ -25,17 +25,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Religious-iconographic symbol; hexagram comprising two intertwined equilateral triangles forming a six-pointed star; substantial cross-cultural distribution across multiple religious-traditional contexts"
-basic_form = "Dos triángulos equiláteros entrelazados, uno con el vértice hacia arriba y otro hacia abajo, que forman una estrella de seis puntas (hexagrama); seis puntas exteriores alrededor de un hexágono central"
-hebrew_designation = "*Magen David* (מָגֵן דָּוִד, «Escudo de David»), el nombre judío habitual en los períodos medieval y moderno"
-oldest_known_usage = "El hexagrama tiene un uso intercultural en las tradiciones mesopotámica, mediterránea y del sur de Asia muy anterior a cualquier asociación judía; su identificación específica como símbolo judío es moderna (desde el siglo XVII)"
-principal_traditional_meanings = "Correspondencia cósmica («como es arriba, es abajo», hermetismo); unión de los principios masculino y femenino (Shatkona hindú); unión de los opuestos y de los cuatro elementos (hermetismo alquímico); sello protector (Sello de Salomón); identidad judía (moderna); la alianza entre los creadores y la humanidad (Sendy); la dimensión espacial del infinito (marco raeliano)"
-principal_cross_cultural_traditions = "Hindú (Shatkona); hermético-alquímica (la figura de los cuatro elementos); el Sello de Salomón (uso mágico-protector en contextos judíos, cristianos e islámicos medievales); el uso del hexagrama en Mesopotamia y el Mediterráneo; el uso judío y sionista moderno; el marco raeliano"
-position_in_raelian_framework = "Componente exterior del Símbolo raeliano del Infinito (el emblema compuesto con una esvástica o una espiral galáctica en el centro); representa la dimensión espacial del infinito mediante el «como es arriba, es abajo»; en la lectura de Sendy, el sello de la alianza entre los creadores (triángulo hacia arriba) y la humanidad (triángulo hacia abajo)"
-modern_jewish_symbol_status = "El principal símbolo judío desde aproximadamente finales del siglo XIX; adoptado por el movimiento sionista en el Primer Congreso Sionista (1897); impuesto como distintivo amarillo de identificación bajo el régimen nazi; incorporado a la bandera de Israel (1948)"
-distinguished_from = "La esvástica (el otro componente del Símbolo raeliano del Infinito); el propio Símbolo raeliano del Infinito (entrada propia); el pentagrama y otras formas estelares; la bandera de Israel como uso nacional-político concreto"
-status_in_source_material = "Documentado; los pasajes de Yahvé dan al símbolo su significado de «como es arriba, es abajo», y Sendy añade la lectura de la alianza"
-principal_text = "*El libro que dice la verdad* (1974), «Velando por el pueblo elegido»; *Los extraterrestres me llevaron a su planeta* (1975), «Ni Dios ni alma»; Jean Sendy, *L'ère du Verseau* (1970)"
+rows = [
+    ["type", "Religious-iconographic symbol; hexagram comprising two intertwined equilateral triangles forming a six-pointed star; substantial cross-cultural distribution across multiple religious-traditional contexts"],
+    ["basic_form", "Dos triángulos equiláteros entrelazados, uno con el vértice hacia arriba y otro hacia abajo, que forman una estrella de seis puntas (hexagrama); seis puntas exteriores alrededor de un hexágono central"],
+    ["hebrew_designation", "*Magen David* (מָגֵן דָּוִד, «Escudo de David»), el nombre judío habitual en los períodos medieval y moderno"],
+    ["oldest_known_usage", "El hexagrama tiene un uso intercultural en las tradiciones mesopotámica, mediterránea y del sur de Asia muy anterior a cualquier asociación judía; su identificación específica como símbolo judío es moderna (desde el siglo XVII)"],
+    ["principal_traditional_meanings", "Correspondencia cósmica («como es arriba, es abajo», hermetismo); unión de los principios masculino y femenino (Shatkona hindú); unión de los opuestos y de los cuatro elementos (hermetismo alquímico); sello protector (Sello de Salomón); identidad judía (moderna); la alianza entre los creadores y la humanidad (Sendy); la dimensión espacial del infinito (marco raeliano)"],
+    ["principal_cross_cultural_traditions", "Hindú (Shatkona); hermético-alquímica (la figura de los cuatro elementos); el Sello de Salomón (uso mágico-protector en contextos judíos, cristianos e islámicos medievales); el uso del hexagrama en Mesopotamia y el Mediterráneo; el uso judío y sionista moderno; el marco raeliano"],
+    ["position_in_raelian_framework", "Componente exterior del Símbolo raeliano del Infinito (el emblema compuesto con una esvástica o una espiral galáctica en el centro); representa la dimensión espacial del infinito mediante el «como es arriba, es abajo»; en la lectura de Sendy, el sello de la alianza entre los creadores (triángulo hacia arriba) y la humanidad (triángulo hacia abajo)"],
+    ["modern_jewish_symbol_status", "El principal símbolo judío desde aproximadamente finales del siglo XIX; adoptado por el movimiento sionista en el Primer Congreso Sionista (1897); impuesto como distintivo amarillo de identificación bajo el régimen nazi; incorporado a la bandera de Israel (1948)"],
+    ["distinguished_from", "La esvástica (el otro componente del Símbolo raeliano del Infinito); el propio Símbolo raeliano del Infinito (entrada propia); el pentagrama y otras formas estelares; la bandera de Israel como uso nacional-político concreto"],
+    ["status_in_source_material", "Documentado; los pasajes de Yahvé dan al símbolo su significado de «como es arriba, es abajo», y Sendy añade la lectura de la alianza"],
+    ["principal_text", "*El libro que dice la verdad* (1974), «Velando por el pueblo elegido»; *Los extraterrestres me llevaron a su planeta* (1975), «Ni Dios ni alma»; Jean Sendy, *L'ère du Verseau* (1970)"],
+]
 +++
 
 **The Star of David** (Hebrew מָגֵן דָּוִד, *Magen David*, "Shield of David") is a
@@ -44,12 +46,12 @@ six-pointed star formed by two interlocked equilateral triangles — a
 on the flag of Israel, but that identification is comparatively recent: the
 figure became the principal Jewish symbol only in the early-modern and modern
 periods, and the hexagram itself is far older and appears across many unrelated
-traditions. {% claim(type="framework", id="woh-claim-0043") %}In the Wheel of Heaven framework the Star of David is the outer
+traditions. {% <claim type="framework" id="woh-claim-0043"> %}In the Wheel of Heaven framework the Star of David is the outer
 component of the [Raëlian Symbol of Infinity](../raelian-symbol-of-infinity/),
 where the two interlocked triangles carry the meaning [Yahweh](../yahweh/)
 assigns them — "as above, so below," the correspondence of the very large and the
 very small that the [Infinity](../infinity/) framework calls its spatial
-dimension.{% end %} To that reading [Jean Sendy](/wiki/jean-sendy/) adds a second: that the
+dimension.{% </claim> %} To that reading [Jean Sendy](/wiki/jean-sendy/) adds a second: that the
 same figure, the seal of Solomon, marks the alliance between the creators and
 their human creation, the upward triangle standing for "the heavens" and the
 downward for "men."

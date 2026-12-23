@@ -24,14 +24,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Body of geometric forms, ratios, and proportions given religious, cosmological, or metaphysical significance across cultures; covers both the documented cross-cultural use of geometric ratios in sacred architecture and the interpretive tradition treating those forms as carrying inherent meaning"
-principal_geometric_forms = "Golden ratio (φ ≈ 1.618); Platonic solids; vesica piscis; Flower of Life; Tree of Life / Sephirot diagram; Sri Yantra; mandala; squared circle; π and √2 / √3 relations; harmonic ratios"
-historical_roots = "Pythagoras (c. 570-495 BCE); Plato (c. 428-348 BCE; *Timaeus*); Vitruvius (c. 80-15 BCE; *De Architectura*); Hermetic tradition; Euclid; medieval scholastic and cathedral-builder traditions; Renaissance revival (Pacioli, Leonardo)"
-modern_revival = "Theosophy (Blavatsky); Anthroposophy (Steiner); Schwaller de Lubicz (Egyptian-symbolic); Robert Lawlor; Keith Critchlow; John Michell; Drunvalo Melchizedek; Leonora Leet; Randall Carlson"
-corpus_position = "Accepts the documented cross-cultural use of geometric ratios in sacred architecture and the religious-symbolic use of specific forms; engages the esoteric Sacred Geometry tradition descriptively without adopting its strongest metaphysical-causal claims; reads specific alliance-transmitted geometric content through the Vorilhon and Sendy sources"
-principal_corpus_engagement = "Raëlian Symbol of Infinity (Star of David + swastika); Tabernacle and Ark of the Covenant proportional specifications; Sendy's analysis of Plato's *Timaeus* 35b numerical-geometric content; cross-cultural geometric-symbolic content read as part of the taught tradition"
-distinguished_from = "Pure mathematics (geometric content without religious commitment); architecture (structural and aesthetic use); decorative geometric art (ornament without a religious framework); the strongest 'consciousness-affecting geometry' claims (engaged descriptively, not adopted)"
-status_in_framework = "Engaged at multiple registers; the documented cross-cultural pattern is treated as real; the alliance-transmission reading is offered as one hedged explanatory framework alongside common-cognition and diffusion, not as established fact"
+rows = [
+    ["type", "Body of geometric forms, ratios, and proportions given religious, cosmological, or metaphysical significance across cultures; covers both the documented cross-cultural use of geometric ratios in sacred architecture and the interpretive tradition treating those forms as carrying inherent meaning"],
+    ["principal_geometric_forms", "Golden ratio (φ ≈ 1.618); Platonic solids; vesica piscis; Flower of Life; Tree of Life / Sephirot diagram; Sri Yantra; mandala; squared circle; π and √2 / √3 relations; harmonic ratios"],
+    ["historical_roots", "Pythagoras (c. 570-495 BCE); Plato (c. 428-348 BCE; *Timaeus*); Vitruvius (c. 80-15 BCE; *De Architectura*); Hermetic tradition; Euclid; medieval scholastic and cathedral-builder traditions; Renaissance revival (Pacioli, Leonardo)"],
+    ["modern_revival", "Theosophy (Blavatsky); Anthroposophy (Steiner); Schwaller de Lubicz (Egyptian-symbolic); Robert Lawlor; Keith Critchlow; John Michell; Drunvalo Melchizedek; Leonora Leet; Randall Carlson"],
+    ["corpus_position", "Accepts the documented cross-cultural use of geometric ratios in sacred architecture and the religious-symbolic use of specific forms; engages the esoteric Sacred Geometry tradition descriptively without adopting its strongest metaphysical-causal claims; reads specific alliance-transmitted geometric content through the Vorilhon and Sendy sources"],
+    ["principal_corpus_engagement", "Raëlian Symbol of Infinity (Star of David + swastika); Tabernacle and Ark of the Covenant proportional specifications; Sendy's analysis of Plato's *Timaeus* 35b numerical-geometric content; cross-cultural geometric-symbolic content read as part of the taught tradition"],
+    ["distinguished_from", "Pure mathematics (geometric content without religious commitment); architecture (structural and aesthetic use); decorative geometric art (ornament without a religious framework); the strongest 'consciousness-affecting geometry' claims (engaged descriptively, not adopted)"],
+    ["status_in_framework", "Engaged at multiple registers; the documented cross-cultural pattern is treated as real; the alliance-transmission reading is offered as one hedged explanatory framework alongside common-cognition and diffusion, not as established fact"],
+]
 +++
 
 **Sacred Geometry** is the body of geometric forms, ratios, and proportions to
@@ -50,9 +52,9 @@ each should be handled. That specific ratios recur in sacred buildings and
 diagrams is well supported by architectural history and mathematical analysis.
 That those forms possess intrinsic metaphysical power, or encode a hidden
 universal wisdom, is a far stronger claim with far weaker support. The
-[Wheel of Heaven](../wheel-of-heaven/) {% claim(type="inferred", id="woh-claim-0058") %}framework accepts the documented pattern,
+[Wheel of Heaven](../wheel-of-heaven/) {% <claim type="inferred" id="woh-claim-0058"> %}framework accepts the documented pattern,
 engages the esoteric tradition as an adjacent body of scholarship, and reserves
-judgement on the strongest metaphysical claims{% end %} — while adding one reading of its
+judgement on the strongest metaphysical claims{% </claim> %} — while adding one reading of its
 own, offered as a working hypothesis rather than as fact: that part of the shared
 geometric knowledge was taught to early cultures rather than discovered
 independently.

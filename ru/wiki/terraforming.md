@@ -26,13 +26,15 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Дисциплина планетарной инженерии, направленная на то, чтобы сделать другие миры пригодными для земной жизни"
-adjacent_fields = "Астробиология; планетология; ксенобиология; синтетическая биология; геоинженерия; климатология"
-term_coined = "Джек Уильямсон, *Collision Orbit*, 1942 (научно-фантастический контекст); Карл Саган, *Science*, 1961 (научный контекст)"
-principal_targets = "Марс (изучен больше всего); Венера (более умозрительно); Луна, Меркурий, спутники Юпитера и Сатурна (обсуждаются по-разному); свободно плавающие поселения и миры-оболочки (альтернативные концепции паратерраформирования)"
-foundational_milestones = "Появление термина (Уильямсон, 1942); первое научное предложение (Саган, терраформирование Венеры с помощью водорослей, 1961); первое предложение по терраформированию Марса (Саган, испарение полярных шапок, 1971); основополагающие научные работы (Маккей, с 1982; Фогг, *Terraforming*, 1995); анализ запасов CO2 (Якоски и Эдвардс, 2018); паратерраформирование с помощью кремнезёмного аэрогеля (Вордсворт и др., 2019)"
-current_status = "Активная область исследований; терраформирование не предпринималось ни в каком масштабе; полномасштабное терраформирование Марса признано неосуществимым при нынешних технологиях; локальные концепции паратерраформирования активно изучаются"
-framework_significance = "Операции планетарной инженерии первых четырёх эпох Бытия 1 — разделение атмосферы, установление круговорота воды, континентальные работы, астрономическая калибровка — рамка читает как терраформирование Земли Элохим на подготовительной фазе земного проекта, до биологического синтеза"
+rows = [
+    ["type", "Дисциплина планетарной инженерии, направленная на то, чтобы сделать другие миры пригодными для земной жизни"],
+    ["adjacent_fields", "Астробиология; планетология; ксенобиология; синтетическая биология; геоинженерия; климатология"],
+    ["term_coined", "Джек Уильямсон, *Collision Orbit*, 1942 (научно-фантастический контекст); Карл Саган, *Science*, 1961 (научный контекст)"],
+    ["principal_targets", "Марс (изучен больше всего); Венера (более умозрительно); Луна, Меркурий, спутники Юпитера и Сатурна (обсуждаются по-разному); свободно плавающие поселения и миры-оболочки (альтернативные концепции паратерраформирования)"],
+    ["foundational_milestones", "Появление термина (Уильямсон, 1942); первое научное предложение (Саган, терраформирование Венеры с помощью водорослей, 1961); первое предложение по терраформированию Марса (Саган, испарение полярных шапок, 1971); основополагающие научные работы (Маккей, с 1982; Фогг, *Terraforming*, 1995); анализ запасов CO2 (Якоски и Эдвардс, 2018); паратерраформирование с помощью кремнезёмного аэрогеля (Вордсворт и др., 2019)"],
+    ["current_status", "Активная область исследований; терраформирование не предпринималось ни в каком масштабе; полномасштабное терраформирование Марса признано неосуществимым при нынешних технологиях; локальные концепции паратерраформирования активно изучаются"],
+    ["framework_significance", "Операции планетарной инженерии первых четырёх эпох Бытия 1 — разделение атмосферы, установление круговорота воды, континентальные работы, астрономическая калибровка — рамка читает как терраформирование Земли Элохим на подготовительной фазе земного проекта, до биологического синтеза"],
+]
 +++
 
 **Terraforming** is the deliberate large-scale modification of a planet, moon, or other celestial body to make its environmental conditions habitable for terrestrial life — most often with reference to making the body habitable for unmodified humans, but increasingly with reference to making it habitable for any class of Earth-derived organisms. The term is constructed from the Latin *terra* (earth) and the English verb *to form*, meaning literally *to make Earth-like*. It is the planetary-scale counterpart of the climate-engineering and geoengineering proposals that have been developed for the management of Earth's own climate, and it draws on the same atmospheric, geological, and ecological sciences applied at the much larger scale of complete planetary transformation.
@@ -240,7 +242,7 @@ The framework reading of the first four *yamim* as terraforming operations carri
 
 The convergence reading that the [life engineering](../life-engineering/) entry develops for the biological side of the source material's account is partially applicable to the terraforming side, but with substantial differences in current state.
 
-{% claim(type="inferred", id="woh-claim-0065") %}On the biological side, the convergence is strong: contemporary terrestrial life engineering is developing capabilities that match, at the lower bound of scale, the capabilities the source material attributes to the Elohim.{% end %} The convergence at the level of methodology and the convergence at the level of scale (treated in the synthetic-biology and synthetic-genomics entries respectively) together constitute the framework's principal evidence for the convergence reading.
+{% <claim type="inferred" id="woh-claim-0065"> %}On the biological side, the convergence is strong: contemporary terrestrial life engineering is developing capabilities that match, at the lower bound of scale, the capabilities the source material attributes to the Elohim.{% </claim> %} The convergence at the level of methodology and the convergence at the level of scale (treated in the synthetic-biology and synthetic-genomics entries respectively) together constitute the framework's principal evidence for the convergence reading.
 
 On the terraforming side, the convergence is more limited. Contemporary terrestrial terraforming science has not yet developed the capability to terraform a planet, even in principle. The science has, however, developed the conceptual framework within which terraforming would be understood — the categories of operations (atmospheric engineering, hydrospheric engineering, continental engineering, astronomical calibration), the timescales, the energy requirements, the limits. The contemporary terrestrial discipline is, in this sense, the *theoretical* counterpart of the operational capability the source material attributes to the Elohim. The gap between theoretical understanding and operational capability is substantial, but the theoretical framework is established.
 

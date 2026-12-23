@@ -30,14 +30,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Campo científico interdisciplinario que estudia los conocimientos, las prácticas y las creencias astronómicas de las culturas antiguas y premodernas; la disciplina empírica más directamente relevante para el marco cronológico del corpus"
-disciplinary_emergence = "Sir Norman Lockyer (*The Dawn of Astronomy*, 1894); Alexander Thom (décadas de 1950 a 1970); Gerald Hawkins (*Stonehenge Decoded*, 1965); consolidación como disciplina diferenciada en las décadas de 1960 y 1970"
-principal_methodological_framework = "Green vs. brown archaeoastronomy distinction (Ruggles); statistical-quantitative analysis (green) vs. intensive cultural-ethnographic engagement (brown)"
-principal_research_methods = "Prospecciones de campo con mediciones de azimuts de alineación mediante teodolito; reconstrucción astronómica de los cielos antiguos; trabajo etnográfico y etnohistórico; análisis estadístico de conjuntos de alineaciones; simulación computacional de las condiciones celestes antiguas; análisis arqueológico-astronómico integrado"
-principal_documented_phenomena = "Alineaciones solares (solsticios, equinoccios, días intermedios entre ambos); alineaciones lunares (ciclo de parada lunar de 18,6 años); alineaciones estelares (orto helíaco de Sirio, Orión, Pléyades y otras); alineaciones planetarias (sobre todo Venus); contenido precesional (en grado discutido); contenido calendárico-matemático; contenido cosmológico-religioso más amplio"
-principal_corpus_engagement = "Mainstream archaeoastronomy as substantive empirical foundation for corpus chronological framework; *Hamlet's Mill* precessional-encoding hypothesis as principal load-bearing methodological commitment; substantial cross-cultural pre-Hipparchean precessional awareness as corpus claim"
-distinguished_from = "La astrología (la tradición de la correspondencia entre lo celeste y lo terrestre); la historia de la astronomía (el estudio del conocimiento astronómico principalmente a través de fuentes escritas); la pseudoarqueoastronomía (la tradición alternativa cuyo método critica la arqueoastronomía dominante)"
-status_in_framework = "La disciplina empírica más relevante para el marco cronológico del corpus; adopta la hipótesis de *El molino de Hamlet* como infraestructura inferida; distingue la arqueoastronomía rigurosa de la tradición alternativa especulativa, leyendo ambas con ecuanimidad"
+rows = [
+    ["type", "Campo científico interdisciplinario que estudia los conocimientos, las prácticas y las creencias astronómicas de las culturas antiguas y premodernas; la disciplina empírica más directamente relevante para el marco cronológico del corpus"],
+    ["disciplinary_emergence", "Sir Norman Lockyer (*The Dawn of Astronomy*, 1894); Alexander Thom (décadas de 1950 a 1970); Gerald Hawkins (*Stonehenge Decoded*, 1965); consolidación como disciplina diferenciada en las décadas de 1960 y 1970"],
+    ["principal_methodological_framework", "Green vs. brown archaeoastronomy distinction (Ruggles); statistical-quantitative analysis (green) vs. intensive cultural-ethnographic engagement (brown)"],
+    ["principal_research_methods", "Prospecciones de campo con mediciones de azimuts de alineación mediante teodolito; reconstrucción astronómica de los cielos antiguos; trabajo etnográfico y etnohistórico; análisis estadístico de conjuntos de alineaciones; simulación computacional de las condiciones celestes antiguas; análisis arqueológico-astronómico integrado"],
+    ["principal_documented_phenomena", "Alineaciones solares (solsticios, equinoccios, días intermedios entre ambos); alineaciones lunares (ciclo de parada lunar de 18,6 años); alineaciones estelares (orto helíaco de Sirio, Orión, Pléyades y otras); alineaciones planetarias (sobre todo Venus); contenido precesional (en grado discutido); contenido calendárico-matemático; contenido cosmológico-religioso más amplio"],
+    ["principal_corpus_engagement", "Mainstream archaeoastronomy as substantive empirical foundation for corpus chronological framework; *Hamlet's Mill* precessional-encoding hypothesis as principal load-bearing methodological commitment; substantial cross-cultural pre-Hipparchean precessional awareness as corpus claim"],
+    ["distinguished_from", "La astrología (la tradición de la correspondencia entre lo celeste y lo terrestre); la historia de la astronomía (el estudio del conocimiento astronómico principalmente a través de fuentes escritas); la pseudoarqueoastronomía (la tradición alternativa cuyo método critica la arqueoastronomía dominante)"],
+    ["status_in_framework", "La disciplina empírica más relevante para el marco cronológico del corpus; adopta la hipótesis de *El molino de Hamlet* como infraestructura inferida; distingue la arqueoastronomía rigurosa de la tradición alternativa especulativa, leyendo ambas con ecuanimidad"],
+]
 +++
 
 **Archaeoastronomy** is the interdisciplinary study of how ancient and
@@ -181,10 +183,10 @@ correctly dated. What the corpus adds is a reading of the *pattern*: the
 recurrence of the same astronomical content across cultures that had no ordinary
 contact, and above all the traces of precessional awareness that the
 [Hamlet's Mill](/wiki/hamlets-mill/) thesis (Giorgio de Santillana and Hertha von
-Dechend, 1969) finds encoded in the world's mythology. {% claim(type="inferred", id="woh-claim-0014") %}The corpus adopts that
+Dechend, 1969) finds encoded in the world's mythology. {% <claim type="inferred" id="woh-claim-0014"> %}The corpus adopts that
 precessional-encoding thesis as interpretive infrastructure — honestly, as an
 inferred reading rather than an established fact, with the mainstream verdict
-that it remains unproven kept in plain view.{% end %}
+that it remains unproven kept in plain view.{% </claim> %}
 
 Where the corpus parts from the mainstream is on a single empirical claim: that
 explicit awareness of precession existed well before Hipparchus. On the

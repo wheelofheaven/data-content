@@ -30,15 +30,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "בית המקדש העתידי הצפוי בירושלים (באסכטולוגיה היהודית); מזוהה תפקודית עם השגרירות הנדרשת לשיבה הגדולה של האלוהים (במסגרת Wheel of Heaven)"
-principal_biblical_sources = "יחזקאל מ–מח (החזון האדריכלי העיקרי, בסביבות 573 לפנה״ס); חגי ב:9; זכריה ו:12–13; ישעיהו ב:2–4 / מיכה ד:1–3"
-historical_predecessors = "המשכן (התקופה המוסאית, בסביבות המאות ה־14–13 לפנה״ס); בית המקדש הראשון (מקדש שלמה, בסביבות 957–587 לפנה״ס, נחרב בידי הבבלים); בית המקדש השני (516 לפנה״ס – 70 לספירה, נחרב בידי הרומאים)"
-contemporary_temple_mount_status = "תפוס בידי כיפת הסלע (691–692 לספירה) ומסגד אל־אקצא (705–715 לספירה); המקום השלישי בקדושתו באסלאם; הסטטוס קוו מאז 1967: אבטחה ישראלית בהיקף, ניהול בידי הווקף (הנאמנות הדתית האסלאמית הירדנית), גישה שנויה במחלוקת לתפילת יהודים"
-jewish_preparation_organizations = "מכון המקדש (נוסד ב־1987 על ידי הרב ישראל אריאל); יוזמת הסנהדרין; תוכניות גידול פרה אדומה; מסורת ההכנה למקדש הרחבה של הציונות הדתית"
-christian_engagement = "אסכטולוגיה דיספנסציונליסטית (דארבי, המאה ה־19; תנ״ך העיון של סקופילד, 1909; סדרת Left Behind,‏ 1995–2007); שנויה במחלוקת בעמדות נוצריות אמילניאליות, פוסט־מילניאליות ופרטריסטיות"
-raelian_identification = "השגרירות המפורטת בחומר המקור של וורילון (*Le Livre qui dit la vérité*, 1974, הפרק השישי »המצוות החדשות«, הסעיף »שליחותכם«) מזוהה בחומר המקור עם בית המקדש השלישי של המסורת המקראית העברית"
-raelian_embassy_history = "התנועה הראליאנית ביקשה לראשונה קרקע לשגרירות בקרבת ירושלים ב־1991; ועדה ישראלית מצאה ב־1993 כי התנועה שוחרת שלום, אך ראש הממשלה יצחק רבין סירב ואף ממשלה מאוחרת יותר לא פתחה את השאלה מחדש; המסר מ־13 בדצמבר 1997 התיר לבקש מעמד אקס־טריטוריאלי מכל אומה, כשלישראל נשמרת אפשרות אחרונה; מסר משנת 2015 הכריז על הסרת הגנת האלוהים מישראל"
-framework_significance = "הקנון מזהה את בית המקדש השלישי עם השגרירות שנבנית לקראת השיבה הגדולה, וממפה את מבנהּ על ציפיית המקדש בלי להחליף את משמעותה של המסורת עצמה"
+rows = [
+    ["type", "בית המקדש העתידי הצפוי בירושלים (באסכטולוגיה היהודית); מזוהה תפקודית עם השגרירות הנדרשת לשיבה הגדולה של האלוהים (במסגרת Wheel of Heaven)"],
+    ["principal_biblical_sources", "יחזקאל מ–מח (החזון האדריכלי העיקרי, בסביבות 573 לפנה״ס); חגי ב:9; זכריה ו:12–13; ישעיהו ב:2–4 / מיכה ד:1–3"],
+    ["historical_predecessors", "המשכן (התקופה המוסאית, בסביבות המאות ה־14–13 לפנה״ס); בית המקדש הראשון (מקדש שלמה, בסביבות 957–587 לפנה״ס, נחרב בידי הבבלים); בית המקדש השני (516 לפנה״ס – 70 לספירה, נחרב בידי הרומאים)"],
+    ["contemporary_temple_mount_status", "תפוס בידי כיפת הסלע (691–692 לספירה) ומסגד אל־אקצא (705–715 לספירה); המקום השלישי בקדושתו באסלאם; הסטטוס קוו מאז 1967: אבטחה ישראלית בהיקף, ניהול בידי הווקף (הנאמנות הדתית האסלאמית הירדנית), גישה שנויה במחלוקת לתפילת יהודים"],
+    ["jewish_preparation_organizations", "מכון המקדש (נוסד ב־1987 על ידי הרב ישראל אריאל); יוזמת הסנהדרין; תוכניות גידול פרה אדומה; מסורת ההכנה למקדש הרחבה של הציונות הדתית"],
+    ["christian_engagement", "אסכטולוגיה דיספנסציונליסטית (דארבי, המאה ה־19; תנ״ך העיון של סקופילד, 1909; סדרת Left Behind,‏ 1995–2007); שנויה במחלוקת בעמדות נוצריות אמילניאליות, פוסט־מילניאליות ופרטריסטיות"],
+    ["raelian_identification", "השגרירות המפורטת בחומר המקור של וורילון (*Le Livre qui dit la vérité*, 1974, הפרק השישי »המצוות החדשות«, הסעיף »שליחותכם«) מזוהה בחומר המקור עם בית המקדש השלישי של המסורת המקראית העברית"],
+    ["raelian_embassy_history", "התנועה הראליאנית ביקשה לראשונה קרקע לשגרירות בקרבת ירושלים ב־1991; ועדה ישראלית מצאה ב־1993 כי התנועה שוחרת שלום, אך ראש הממשלה יצחק רבין סירב ואף ממשלה מאוחרת יותר לא פתחה את השאלה מחדש; המסר מ־13 בדצמבר 1997 התיר לבקש מעמד אקס־טריטוריאלי מכל אומה, כשלישראל נשמרת אפשרות אחרונה; מסר משנת 2015 הכריז על הסרת הגנת האלוהים מישראל"],
+    ["framework_significance", "הקנון מזהה את בית המקדש השלישי עם השגרירות שנבנית לקראת השיבה הגדולה, וממפה את מבנהּ על ציפיית המקדש בלי להחליף את משמעותה של המסורת עצמה"],
+]
 +++
 
 The **Third Temple** (Hebrew **<span class="hebrew">בֵּית הַמִּקְדָּשׁ הַשְּׁלִישִׁי</span>** *Beit ha-Mikdash ha-Shlishi*, "the Third Holy House") is the future Temple that, in Jewish eschatological tradition, is to be built in Jerusalem to succeed the **First Temple** (Solomon's Temple, c. 957–587 BCE, destroyed by the Babylonians under Nebuchadnezzar II) and the **Second Temple** (516 BCE–70 CE, destroyed by the Romans under Titus). Its fullest biblical blueprint is the nine-chapter vision of the prophet [Ezekiel](/wiki/ezekiel/) (Ezekiel 40–48, c. 573 BCE), and its building is one of the works Jewish tradition assigns to the Messianic Age.
@@ -65,7 +67,7 @@ The obstacle to any literal rebuilding is the status of the **Temple Mount** (He
 
 ## The Wheel of Heaven reading
 
-The framework reads the Third Temple as the Embassy: the residence the Elohim asked humanity to prepare so that they can land openly and take up direct, continuous contact with the people they created. {% claim(type="framework", id="woh-claim-0016") %}The source material makes the identification itself — the building humanity is to raise is at once the embassy of the Elohim on Earth and the Third Temple the Hebrew prophets foresaw.{% end %}
+The framework reads the Third Temple as the Embassy: the residence the Elohim asked humanity to prepare so that they can land openly and take up direct, continuous contact with the people they created. {% <claim type="framework" id="woh-claim-0016"> %}The source material makes the identification itself — the building humanity is to raise is at once the embassy of the Elohim on Earth and the Third Temple the Hebrew prophets foresaw.{% </claim> %}
 
 **The reception residence.** The architectural specification is given in [*The Book Which Tells the Truth*](../../library/the-book-which-tells-the-truth/) (1974), in the "Your Mission" section of the New Commandments, where [Yahweh](../yahweh/) sets the terms: a residence in a country with a mild climate; seven guest rooms, each with its own bathroom; a conference room and a dining room for twenty-one; a swimming pool; and a roof terrace on which a spacecraft twelve meters across can land, all set within a walled park on neutral, extraterritorial ground. The full specification belongs to the [Embassy](../embassy/) entry; what matters here is that the same passage names the building the Elohim's embassy on Earth.
 

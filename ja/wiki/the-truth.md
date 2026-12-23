@@ -25,14 +25,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "*The Book Which Tells the Truth*(1974年)の基礎となる章。諸宗教の伝統を通じて神秘化された形で保存されてきた、回復された歴史的現実を指すこの枠組みの名称"
-principal_source_anchor = "*Le Livre qui dit la vérité*(*The Book Which Tells the Truth*、1974年)、「The Truth」の章 ― ヴォリロンの基礎となる原典"
-framework_definition = "根底にある歴史的現実 ― エロヒム、歳差運動の諸時代を通じた地球での彼らの営み、そして諸宗教の伝統が記録する接触の瞬間 ― は、保存されながらも神秘化されており、原典テキストの語源的・合理的な読解によって回復できる"
-methodological_framework = "「真理の科学」としてのヴォリロンの語源学(宗教的語彙の本来の意味を回復する)。ヘブライ語聖書を読むためのジャン・サンディの四つの条件(聖書を知ること。宇宙飛行の可能性と限界を知ること。現在の生物学・先史学・歴史学・進化論を身につけていること。「不可解なものによる説明」を拒むこと)"
-distinguished_from = "真理とは何かを分析する哲学的な真理論(対応説、整合説、プラグマティズム、デフレ説)。ここでの「真理」は認識論的な範疇ではなく、特定の歴史的内容を指す。また、大衆的な「真実運動」の枠組みとも、新たな啓示とも異なる ― この枠組みは自らを回復として位置づける。"
-self_positioning = "新たな啓示ではなく回復 ― 新しい内容を受け取るのではなく、諸伝統が保存してきたものを組み立て直す"
-status_in_framework = "基礎的。ラエル運動の原典テキストの中核であり、コーパスが何を回復するのかについての記述"
-principal_corpus_treatment = "*Le Livre qui dit la vérité*(ヴォリロン、1974年)。方法については、ジャン・サンディの *Ces dieux qui firent le ciel et la terre*(1969年)と *L'ère du Verseau*(1970年)"
+rows = [
+    ["type", "*The Book Which Tells the Truth*(1974年)の基礎となる章。諸宗教の伝統を通じて神秘化された形で保存されてきた、回復された歴史的現実を指すこの枠組みの名称"],
+    ["principal_source_anchor", "*Le Livre qui dit la vérité*(*The Book Which Tells the Truth*、1974年)、「The Truth」の章 ― ヴォリロンの基礎となる原典"],
+    ["framework_definition", "根底にある歴史的現実 ― エロヒム、歳差運動の諸時代を通じた地球での彼らの営み、そして諸宗教の伝統が記録する接触の瞬間 ― は、保存されながらも神秘化されており、原典テキストの語源的・合理的な読解によって回復できる"],
+    ["methodological_framework", "「真理の科学」としてのヴォリロンの語源学(宗教的語彙の本来の意味を回復する)。ヘブライ語聖書を読むためのジャン・サンディの四つの条件(聖書を知ること。宇宙飛行の可能性と限界を知ること。現在の生物学・先史学・歴史学・進化論を身につけていること。「不可解なものによる説明」を拒むこと)"],
+    ["distinguished_from", "真理とは何かを分析する哲学的な真理論(対応説、整合説、プラグマティズム、デフレ説)。ここでの「真理」は認識論的な範疇ではなく、特定の歴史的内容を指す。また、大衆的な「真実運動」の枠組みとも、新たな啓示とも異なる ― この枠組みは自らを回復として位置づける。"],
+    ["self_positioning", "新たな啓示ではなく回復 ― 新しい内容を受け取るのではなく、諸伝統が保存してきたものを組み立て直す"],
+    ["status_in_framework", "基礎的。ラエル運動の原典テキストの中核であり、コーパスが何を回復するのかについての記述"],
+    ["principal_corpus_treatment", "*Le Livre qui dit la vérité*(ヴォリロン、1974年)。方法については、ジャン・サンディの *Ces dieux qui firent le ciel et la terre*(1969年)と *L'ère du Verseau*(1970年)"],
+]
 +++
 
 **The Truth** (French *la Vérité*; Hebrew אֱמֶת, *emet*) is the opening chapter
@@ -72,9 +74,9 @@ without turning it back into myth.
 Its through-line is that the Bible is a human record of contact, garbled by the
 limits of the people who preserved it. The plural noun *Elohim*, conventionally
 rendered "God," is read as a genuine plural — a group, "those who came from the
-sky" — rather than a single deity. {% claim(type="framework", id="woh-claim-0039") %}The Genesis creation days become a compressed
+sky" — rather than a single deity. {% <claim type="framework" id="woh-claim-0039"> %}The Genesis creation days become a compressed
 account of deliberate biological work: a team synthesising plants, animals, and
-finally humanity "in their own image," in laboratories, on a young Earth.{% end %} Adam
+finally humanity "in their own image," in laboratories, on a young Earth.{% </claim> %} Adam
 and Eve are the first successful human results. The tree of knowledge is the
 scientific understanding the creators debated sharing; the Serpent is the faction
 that shared it. The expulsion from the garden is the creators withdrawing the new

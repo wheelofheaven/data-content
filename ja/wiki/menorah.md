@@ -25,20 +25,22 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "幕屋と神殿の七枝の金の燭台"
-hebrew = "<span class=\"hebrew\">מְנוֹרָה</span> *menorah*(字義は「燭台」、語根 *nūr*「光を放つ」から)"
-first_attested = "出エジプト記25:31〜40(モーセへの仕様の指示。コーパスの算定では牡羊座の時代後期)"
-biblical_specifications = "打ち出しの純金の一体物。中央の軸と六本の枝(両側から三本ずつ)。アーモンドの花の形をした七つの油皿。精巧な花の装飾。燭台とその付属品に金一タラントン"
-biblical_passages = "出エジプト記25:31〜40(仕様)、出エジプト記37:17〜24(ベツァルエルによる製作)、民数記8:1〜4(点灯の手順)、ゼカリヤ書4:1〜14(七つのともしびを持つ燭台の幻)、列王記上7:49(ソロモンの十の燭台)"
-mainstream_significance = "幕屋と神殿の主要な調度。継続して用いられてきた最古のユダヤ教の宗教的象徴の一つ。1949年以来イスラエル国の国章"
-framework_significance = "中央の通信施設で結ばれたエロヒムの七つの基地についての実務上の記憶(七枝の意匠が本来指していたもの)"
-related_objects = "[契約の箱](/wiki/ark-of-the-covenant/)。幕屋。エルサレムの神殿。*hanukkiah*(九枝のハヌカの燭台、別個の物)"
-arch_of_titus = "現存するローマ時代の描写(紀元81年頃)。紀元70年のエルサレム破壊の後、凱旋行列で運ばれる実際の第二神殿のメノーラーを示している"
+rows = [
+    ["type", "幕屋と神殿の七枝の金の燭台"],
+    ["hebrew", "<span class=\"hebrew\">מְנוֹרָה</span> *menorah*(字義は「燭台」、語根 *nūr*「光を放つ」から)"],
+    ["first_attested", "出エジプト記25:31〜40(モーセへの仕様の指示。コーパスの算定では牡羊座の時代後期)"],
+    ["biblical_specifications", "打ち出しの純金の一体物。中央の軸と六本の枝(両側から三本ずつ)。アーモンドの花の形をした七つの油皿。精巧な花の装飾。燭台とその付属品に金一タラントン"],
+    ["biblical_passages", "出エジプト記25:31〜40(仕様)、出エジプト記37:17〜24(ベツァルエルによる製作)、民数記8:1〜4(点灯の手順)、ゼカリヤ書4:1〜14(七つのともしびを持つ燭台の幻)、列王記上7:49(ソロモンの十の燭台)"],
+    ["mainstream_significance", "幕屋と神殿の主要な調度。継続して用いられてきた最古のユダヤ教の宗教的象徴の一つ。1949年以来イスラエル国の国章"],
+    ["framework_significance", "中央の通信施設で結ばれたエロヒムの七つの基地についての実務上の記憶(七枝の意匠が本来指していたもの)"],
+    ["related_objects", "[契約の箱](/wiki/ark-of-the-covenant/)。幕屋。エルサレムの神殿。*hanukkiah*(九枝のハヌカの燭台、別個の物)"],
+    ["arch_of_titus", "現存するローマ時代の描写(紀元81年頃)。紀元70年のエルサレム破壊の後、凱旋行列で運ばれる実際の第二神殿のメノーラーを示している"],
+]
 +++
 
 The **Menorah** (Hebrew <span class="hebrew">מְנוֹרָה</span>, *menorah*, "lampstand") is the seven-branched golden lampstand specified in the Hebrew Bible (Exodus 25:31–40) as a principal furnishing of the Tabernacle constructed during the Israelite wilderness period and subsequently of the First and Second Temples of Jerusalem. It is among the oldest continuously preserved religious symbols in any tradition: the design has been in continuous Jewish religious use for approximately 3,200 years from the Mosaic period (conventionally dated to the 13th century BCE) to the present, and the seven-branched configuration has served as a principal emblem of Jewish identity across the destruction of the First Temple in 586 BCE, the destruction of the Second Temple in 70 CE, the long diaspora period, and the establishment of the State of Israel in 1948. The Menorah has served as the official emblem of the State of Israel since 1949.
 
-{% claim(type="framework", id="woh-claim-0069") %}In the Wheel of Heaven framework, the Menorah's specific seven-branched configuration is read as preserving the operational memory of **seven Elohim bases** on Earth.{% end %} The canon gives no founding period for them and identifies no site; it says only that the creators had bases on high mountains and at the bottom of the seas, the mountain bases being progressively abandoned for undersea ones (TBWTT-3:271), and that the bases "were seven in number" (TBWTT-3:292). They were connected to one another and to an orbital craft through a central communications installation that the Raëlian source material describes as the original referent of the seven-branched design. The framework's adopted reading is developed from a specific passage in *Le Livre qui dit la vérité* (Vorilhon, 1974) in which Yahweh identifies the seven-branched candlestick's symbolism as "the origin... lost" through the centuries — the original seven-lighted-switch communications installation gradually mythologised into the iconic ritual lampstand of the Jewish religious tradition.
+{% <claim type="framework" id="woh-claim-0069"> %}In the Wheel of Heaven framework, the Menorah's specific seven-branched configuration is read as preserving the operational memory of **seven Elohim bases** on Earth.{% </claim> %} The canon gives no founding period for them and identifies no site; it says only that the creators had bases on high mountains and at the bottom of the seas, the mountain bases being progressively abandoned for undersea ones (TBWTT-3:271), and that the bases "were seven in number" (TBWTT-3:292). They were connected to one another and to an orbital craft through a central communications installation that the Raëlian source material describes as the original referent of the seven-branched design. The framework's adopted reading is developed from a specific passage in *Le Livre qui dit la vérité* (Vorilhon, 1974) in which Yahweh identifies the seven-branched candlestick's symbolism as "the origin... lost" through the centuries — the original seven-lighted-switch communications installation gradually mythologised into the iconic ritual lampstand of the Jewish religious tradition.
 
 The framework's reading is classified as **framework**: the Vorilhon source material states the basic claim explicitly (seven bases, central installation with seven indicator lights, this is the origin of the seven-branched candlestick), and mainstream scholarship does not endorse it. The deeper interpretive work — connecting the Menorah's specific design details to the broader operational pattern, identifying the connection to Zechariah 4:10 and other biblical passages, integrating the reading with the broader corpus's account of the Elohim's terrestrial operations — is developed from the source material's brief account rather than directly stated in it. The classification preserves the corpus's discipline of distinguishing what the source material explicitly says from what the framework's interpretive synthesis infers.
 

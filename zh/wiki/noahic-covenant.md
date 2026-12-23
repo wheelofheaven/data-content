@@ -27,18 +27,20 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "洪水后的政治—宗教事件；流亡的路西法创造者派系与挪亚率领的幸存人类之间结成联盟"
-hebrew_term = "בְּרִית（brit，「约、联盟、协定」）"
-biblical_location = "创世记 8:20-9:17（主要叙事）；后续提及见以赛亚书 24:5、以赛亚书 54:9、耶利米书 33:20-26、何西阿书 6:7"
-biblical_dating = "Cancer-Gemini boundary aftermath in corpus chronology (immediately following c. 6,690 BCE flood event); mainstream biblical chronology generally treats Genesis 9 as Priestly (P) source composition c. 6th century BCE"
-principal_source = "《揭示真相之书》（沃里隆，1974），「真实」一章；汇编于 《来自设计者的信息》（2005）；文集的主要论述见双子座时代一章"
-core_corpus_articulation = "流亡的路西法创造者派系与挪亚率领的幸存人类之间的私下约定；联盟由此创立，有别于故乡世界的议会——议会后来对巴别之事的意外表明它并未参与"
-covenant_parties = "流亡的创造者（路西法派系，资深一方）；挪亚及其家人（伊甸血统的幸存者，资浅一方）"
-covenant_terms = "流亡的创造者：不参与未来任何毁灭人类的行动；承认人类科学进步的正当性。人类：感恩、积极重建、以献祭进行仪式性的承认"
-covenant_sign = "虹（希伯来语 קֶשֶׁת keshet，兼有「彩虹」与「作为武器的弓」双重含义）；曾用来对付大地的弓如今挂在云中，作为放下武器的记号"
-seven_noahide_laws = "后来犹太拉比的表述（《塔木德·公会篇》56a-60a）：禁止偶像崇拜、亵渎、谋杀、性不道德、偷窃、食用活体动物的肉；另加设立法庭的积极要求"
-distinguished_from = "故乡世界的议会（并非立约一方）；圣经中后续的诸约（亚伯拉罕之约、摩西之约、大卫之约、新约——相继的展开）；主流基督教的圣约神学（将此约视为与唯一神圣一方的约定，而非创造者与人类之间的私下约定）"
-status_in_framework = "洪水后的基础性事件；开启此后所有联盟活动之序列的原初之约"
+rows = [
+    ["type", "洪水后的政治—宗教事件；流亡的路西法创造者派系与挪亚率领的幸存人类之间结成联盟"],
+    ["hebrew_term", "בְּרִית（brit，「约、联盟、协定」）"],
+    ["biblical_location", "创世记 8:20-9:17（主要叙事）；后续提及见以赛亚书 24:5、以赛亚书 54:9、耶利米书 33:20-26、何西阿书 6:7"],
+    ["biblical_dating", "Cancer-Gemini boundary aftermath in corpus chronology (immediately following c. 6,690 BCE flood event); mainstream biblical chronology generally treats Genesis 9 as Priestly (P) source composition c. 6th century BCE"],
+    ["principal_source", "《揭示真相之书》（沃里隆，1974），「真实」一章；汇编于 《来自设计者的信息》（2005）；文集的主要论述见双子座时代一章"],
+    ["core_corpus_articulation", "流亡的路西法创造者派系与挪亚率领的幸存人类之间的私下约定；联盟由此创立，有别于故乡世界的议会——议会后来对巴别之事的意外表明它并未参与"],
+    ["covenant_parties", "流亡的创造者（路西法派系，资深一方）；挪亚及其家人（伊甸血统的幸存者，资浅一方）"],
+    ["covenant_terms", "流亡的创造者：不参与未来任何毁灭人类的行动；承认人类科学进步的正当性。人类：感恩、积极重建、以献祭进行仪式性的承认"],
+    ["covenant_sign", "虹（希伯来语 קֶשֶׁת keshet，兼有「彩虹」与「作为武器的弓」双重含义）；曾用来对付大地的弓如今挂在云中，作为放下武器的记号"],
+    ["seven_noahide_laws", "后来犹太拉比的表述（《塔木德·公会篇》56a-60a）：禁止偶像崇拜、亵渎、谋杀、性不道德、偷窃、食用活体动物的肉；另加设立法庭的积极要求"],
+    ["distinguished_from", "故乡世界的议会（并非立约一方）；圣经中后续的诸约（亚伯拉罕之约、摩西之约、大卫之约、新约——相继的展开）；主流基督教的圣约神学（将此约视为与唯一神圣一方的约定，而非创造者与人类之间的私下约定）"],
+    ["status_in_framework", "洪水后的基础性事件；开启此后所有联盟活动之序列的原初之约"],
+]
 +++
 
 **The Noahic Covenant** is the post-flood agreement recorded in Genesis
@@ -111,9 +113,9 @@ Council together. The creators who preserved Noah were the exiled Lucifer
 faction — the dissenting minority who had carried out the [Eden](../eden/)
 disclosure and been exiled for it, the same faction the serpent of Genesis 3
 stands for. They are not to be confused with [Satan](../satan/), who led the
-home-world abolitionists arguing that the human experiment should be ended; {% claim(type="framework", id="woh-claim-0010") %}the
+home-world abolitionists arguing that the human experiment should be ended; {% <claim type="framework" id="woh-claim-0010"> %}the
 flood was the abolitionist program carried out, and the ark was mounted against
-it.{% end %} Noah's family were the operational partners in that rescue, and the
+it.{% </claim> %} Noah's family were the operational partners in that rescue, and the
 covenant records their joint position now that the waters had gone down.
 
 The home-world Council is conspicuously absent from the scene. The text reports
@@ -125,9 +127,9 @@ the Council learns by observation, centuries on. The covenant, in short, is
 local — struck on the ground between the exiled creators and the survivors, not
 ratified from the home world.
 
-**The founding of the Alliance.** {% claim(type="speculative", id="woh-claim-0045") %}This is the moment [the Alliance](../the-alliance/)
+**The founding of the Alliance.** {% <claim type="speculative" id="woh-claim-0045"> %}This is the moment [the Alliance](../the-alliance/)
 comes into being: a cross-civilizational partnership with the exiled creators as
-senior partner and Noah's line as junior partner.{% end %} Its terms are mutual. The
+senior partner and Noah's line as junior partner.{% </claim> %} Its terms are mutual. The
 creators commit to take no part in any future destruction of humanity — a
 commitment that means something precisely because they have just refused to do
 so — and they acknowledge the legitimacy of human scientific progress,

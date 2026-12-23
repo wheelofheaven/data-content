@@ -26,14 +26,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "מבנה של עידן הדלי שנבנה כדי לקבל את שובם הרשמי של האלוהים; מושב המגע הגלוי בין האלוהים לבני האדם"
-three_term_identification = "ירושלים החדשה (השם הנוצרי־אפוקליפטי); בית המקדש השלישי (השם היהודי־היסטורי); השגרירות (השם המבצעי) — שלושה שמות למבנה אחד"
-principal_source = "*החייזרים לקחו אותי לכוכב שלהם* (וורילון, 1975), 'אל עם ישראל'; *בואו נקבל את פני החייזרים* (1979); *מסר מהמתכננים* (2005)"
-biblical_prefigurations = "יחזקאל מז 1–2 (מים היוצאים מתחת למפתן הבית); מעשי השליחים טו 16 (בניית סוכת דוד מחדש); ההתגלות כא 1–3 (ירושלים החדשה היורדת)"
-original_location_preference = "ישראל, בקרבת ירושלים — אתר מבצע עדן המקורי"
-relocation_authorization = "מסר מיהוה מ־13 בדצמבר 1997 — היתר לבקש מעמד אקס־טריטוריאלי מכל אומה לאחר סירובי ישראל; לישראל נשמרת אפשרות 'הזדמנות אחרונה'"
-distinguished_from = "השגרירות (מפרט מבצעי, ערך נפרד); בית המקדש השלישי (רצף יהודי־היסטורי, ערך נפרד); בית המקדש הראשון והשני ההיסטוריים"
-status_in_framework = "מבנה יסוד של עידן הדלי; המרכז המבצעי שממנו אמורה התמורה של העידן להקרין החוצה"
+rows = [
+    ["type", "מבנה של עידן הדלי שנבנה כדי לקבל את שובם הרשמי של האלוהים; מושב המגע הגלוי בין האלוהים לבני האדם"],
+    ["three_term_identification", "ירושלים החדשה (השם הנוצרי־אפוקליפטי); בית המקדש השלישי (השם היהודי־היסטורי); השגרירות (השם המבצעי) — שלושה שמות למבנה אחד"],
+    ["principal_source", "*החייזרים לקחו אותי לכוכב שלהם* (וורילון, 1975), 'אל עם ישראל'; *בואו נקבל את פני החייזרים* (1979); *מסר מהמתכננים* (2005)"],
+    ["biblical_prefigurations", "יחזקאל מז 1–2 (מים היוצאים מתחת למפתן הבית); מעשי השליחים טו 16 (בניית סוכת דוד מחדש); ההתגלות כא 1–3 (ירושלים החדשה היורדת)"],
+    ["original_location_preference", "ישראל, בקרבת ירושלים — אתר מבצע עדן המקורי"],
+    ["relocation_authorization", "מסר מיהוה מ־13 בדצמבר 1997 — היתר לבקש מעמד אקס־טריטוריאלי מכל אומה לאחר סירובי ישראל; לישראל נשמרת אפשרות 'הזדמנות אחרונה'"],
+    ["distinguished_from", "השגרירות (מפרט מבצעי, ערך נפרד); בית המקדש השלישי (רצף יהודי־היסטורי, ערך נפרד); בית המקדש הראשון והשני ההיסטוריים"],
+    ["status_in_framework", "מבנה יסוד של עידן הדלי; המרכז המבצעי שממנו אמורה התמורה של העידן להקרין החוצה"],
+]
 +++
 
 **New Jerusalem** is, in the Wheel of Heaven framework, one of three names — alongside
@@ -209,10 +211,10 @@ accept the identification of a Raëlian Embassy with Ezekiel's Third Temple, whi
 to belong to the messianic age rather than to a diplomatic residence in an unnamed
 country.
 
-The corpus does not dispute that these are the consensus positions. {% claim(type="framework", id="woh-claim-0016") %}It presents the
+The corpus does not dispute that these are the consensus positions. {% <claim type="framework" id="woh-claim-0016"> %}It presents the
 immanent, physical reading — the descending city as the Embassy, the Elohim's return as
 the event Revelation 21 preserves — as the framework's own: a claim explicit in the
-Raëlian canon and foreign to the scholarship.{% end %} The two readings are left standing beside
+Raëlian canon and foreign to the scholarship.{% </claim> %} The two readings are left standing beside
 each other. The corpus's reading does not require dismissing the mainstream symbolic or
 eschatological interpretation; it adds a reading the mainstream does not make, and is
 honest that the addition rests on the canon rather than on academic agreement.

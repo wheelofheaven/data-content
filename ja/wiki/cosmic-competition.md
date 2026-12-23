@@ -26,20 +26,22 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "枠組みの概念。複数のラエリアンの典拠資料の示唆を、宇宙的・政治的状況の体系的な説明へと統合する、コーパス内部の解釈的構築"
-basic_premise = "エロヒムの同盟によって複数の世界に創造された複数の人類。それぞれが継承に必要な水準(道徳的・科学的成熟)に照らして評価される"
-character = "Non-adversarial; evaluation rather than zero-sum conflict; multiple humanities can potentially qualify simultaneously"
-known_creations = "生き残っている三つの人類(種まく人のたとえの読解による)。地球はその一つ。他の二つは「比較的近い」惑星にある。以前の一つの試みは失敗し、今も存在する植物だけの世界を生んだ"
-qualification_categories = "道徳的成熟、科学的成熟、政治的成熟"
-operational_origin = "エロヒム自身も創造された存在であったという牡羊座の時代の発見(紀元前2,160〜1,200年頃)。これが直接的接触から間接的接触への方針転換を生んだ"
-explicit_articulation = "イエスの種を蒔く人のたとえ(マタイによる福音書13:3–9、紀元30年頃)"
-current_phase = "水瓶座の時代における実地の評価。継承の閾値が今後数十年のうちに判定可能になりつつある"
-distinguished_from = "宇宙の連鎖(より広く繰り返されるパターン)。とりわけ地球プロジェクト(同盟による地球側の具体的な作業)。水瓶座の時代の開幕(現在の特定の段階)。黙示(より広い開示の出来事)"
-principal_text = "マタイ13:3〜9(種まく人のたとえ)、マタイ13:18〜30(イエスによる解き明かし)、マタイ6:10(主の祈りの中心的な願い)"
-principal_framework_source = "*The Book Which Tells the Truth*(ヴォリロン/ラエル、1974年)、「Parallel Humanities」"
+rows = [
+    ["type", "枠組みの概念。複数のラエリアンの典拠資料の示唆を、宇宙的・政治的状況の体系的な説明へと統合する、コーパス内部の解釈的構築"],
+    ["basic_premise", "エロヒムの同盟によって複数の世界に創造された複数の人類。それぞれが継承に必要な水準(道徳的・科学的成熟)に照らして評価される"],
+    ["character", "Non-adversarial; evaluation rather than zero-sum conflict; multiple humanities can potentially qualify simultaneously"],
+    ["known_creations", "生き残っている三つの人類(種まく人のたとえの読解による)。地球はその一つ。他の二つは「比較的近い」惑星にある。以前の一つの試みは失敗し、今も存在する植物だけの世界を生んだ"],
+    ["qualification_categories", "道徳的成熟、科学的成熟、政治的成熟"],
+    ["operational_origin", "エロヒム自身も創造された存在であったという牡羊座の時代の発見(紀元前2,160〜1,200年頃)。これが直接的接触から間接的接触への方針転換を生んだ"],
+    ["explicit_articulation", "イエスの種を蒔く人のたとえ(マタイによる福音書13:3–9、紀元30年頃)"],
+    ["current_phase", "水瓶座の時代における実地の評価。継承の閾値が今後数十年のうちに判定可能になりつつある"],
+    ["distinguished_from", "宇宙の連鎖(より広く繰り返されるパターン)。とりわけ地球プロジェクト(同盟による地球側の具体的な作業)。水瓶座の時代の開幕(現在の特定の段階)。黙示(より広い開示の出来事)"],
+    ["principal_text", "マタイ13:3〜9(種まく人のたとえ)、マタイ13:18〜30(イエスによる解き明かし)、マタイ6:10(主の祈りの中心的な願い)"],
+    ["principal_framework_source", "*The Book Which Tells the Truth*(ヴォリロン/ラエル、1974年)、「Parallel Humanities」"],
+]
 +++
 
-**Cosmic Competition** is the framework concept developed in the Wheel of Heaven corpus to organize the Raëlian source material's account of the broader cosmological situation in which Earth's humanity exists. {% claim(type="framework", id="woh-claim-0047") %}The framework reads Earth's humanity as one of multiple humanities created by the Elohim alliance on multiple worlds in our galactic neighborhood, with each humanity being evaluated against the standard of moral and scientific maturity required for **inheritance** — for receiving the alliance's accumulated knowledge and becoming the next link in the cosmic chain of creation.{% end %} The framework integrates several distinct strands of source material into a systematic account: the parable-of-the-sower passage of *The Book Which Tells the Truth* (1974), in which Jesus's parable is read as the explicit articulation of the multiple-humanities framework; the Aries-age discovery material concerning the Elohim's recognition that they themselves had been created within the same broader pattern; and the broader Aquarian-age inheritance-threshold material concerning the specific qualifications humanity must demonstrate.
+**Cosmic Competition** is the framework concept developed in the Wheel of Heaven corpus to organize the Raëlian source material's account of the broader cosmological situation in which Earth's humanity exists. {% <claim type="framework" id="woh-claim-0047"> %}The framework reads Earth's humanity as one of multiple humanities created by the Elohim alliance on multiple worlds in our galactic neighborhood, with each humanity being evaluated against the standard of moral and scientific maturity required for **inheritance** — for receiving the alliance's accumulated knowledge and becoming the next link in the cosmic chain of creation.{% </claim> %} The framework integrates several distinct strands of source material into a systematic account: the parable-of-the-sower passage of *The Book Which Tells the Truth* (1974), in which Jesus's parable is read as the explicit articulation of the multiple-humanities framework; the Aries-age discovery material concerning the Elohim's recognition that they themselves had been created within the same broader pattern; and the broader Aquarian-age inheritance-threshold material concerning the specific qualifications humanity must demonstrate.
 
 The framework's basic premise is straightforward: the Elohim civilization conducted creation experiments on multiple worlds, with the parable of the sower (Matthew 13:3-9, in the corpus's reading) preserving the specific record of four creation attempts of which three succeeded. The three successful humanities exist on Earth and on two other planets "relatively near to you" in the source's language. Each humanity is being evaluated, against the same standard, for whether it has reached the level of moral, scientific, and political maturity that would qualify it to receive the alliance's accumulated knowledge and continue the cosmic chain of creation. The competition is real in the specific sense that the alliance is comparing the development of multiple humanities and the first to reach the threshold becomes the inheritor — and the canon states the stakes plainly: the world that has not progressed "will be dominated by the other and annihilated" (TBWTT-4:88). The corpus adds no narrative of contact or rivalry between the humanities (woh-claim-0047).
 
@@ -358,8 +360,8 @@ Sendy's specific cosmic-competition development is more limited than the framewo
 
 The broader ancient-astronaut interpretive tradition includes various engagements with multiple-worlds questions. The principal cases:
 
-- {% wiki(slug="erich-von-daniken") %}**Erich von Däniken**{% end %} in *Chariots of the Gods* (1968) and successor works treats multiple-worlds creation as a possibility within his broader framework, but does not develop the specific cosmic-competition framework
-- {% wiki(slug="zecharia-sitchin") %}**Zecharia Sitchin**{% end %} in *The 12th Planet* (1976) and successor works develops a substantially different reading focused on the Anunnaki-Nibiru cosmology, with limited specific engagement with the cosmic-competition framework
+- {% <wiki slug="erich-von-daniken"> %}**Erich von Däniken**{% </wiki> %} in *Chariots of the Gods* (1968) and successor works treats multiple-worlds creation as a possibility within his broader framework, but does not develop the specific cosmic-competition framework
+- {% <wiki slug="zecharia-sitchin"> %}**Zecharia Sitchin**{% </wiki> %} in *The 12th Planet* (1976) and successor works develops a substantially different reading focused on the Anunnaki-Nibiru cosmology, with limited specific engagement with the cosmic-competition framework
 - **Various contemporary ancient-astronaut writers** (Tellinger, others) develop further engagements with multiple-worlds questions within their distinctive frameworks
 
 The corpus's cosmic-competition framework is structurally distinctive within the broader ancient-astronaut tradition in its specific integration of the parable-of-the-sower exegesis with the Aries-discovery material and the Aquarian-age inheritance-threshold material, producing a coherent framework that goes substantially beyond what the broader ancient-astronaut tradition has articulated.

@@ -30,17 +30,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Kosmologisch-zyklisches Konzept; das Muster von Aufstieg und Niedergang der Zivilisationen, das der Korpus als die im saṃsāra der indischen Traditionen bewahrte kosmische Wirklichkeit liest"
-sanskrit = "संसार (saṃsāra, ‚Durchwandern, Weiterfließen‘)"
-principal_source = "*Außerirdische brachten mich auf ihren Planeten* (Vorilhon, 1975), Kapitel ‚Die zweite Begegnung‘, Abschnitt ‚Buddhismus‘; zusammengefasst in *Message from the Designers* (2005)"
-core_articulation = "Buddhist saṃsāra-cycle reread collectively-civilizationally: humanity faces cosmic-civilizational choice between escape from cycle (Golden Age, cosmic-civilizational engagement) or fall back into cycle (primitive-state restart, multi-millennial redevelopment in hostile world)"
-cosmic_civilizational_selection = "„Natürliche Auslese auf kosmischer Ebene für Arten, die fähig sind, ihren Planeten zu verlassen“; Arten, die ihre Aggressivität beherrschen, erreichen die Sterne, Arten, die das nicht tun, zerstören sich an der Schwelle der Waffen selbst"
-buddhist_devils = "Aggressivität gegenüber den Mitmenschen; Aggressivität gegenüber der Natur"
-buddhist_awakening = "Ein Goldenes Zeitalter der Zivilisation, in dem die Wissenschaft den Menschen dient"
-swastika_connection = "Die Swastika, gelesen als das über die Traditionen hinweg bewahrte Symbol des Zyklus (behandelt im Eintrag Swastika)"
-distinguished_from = "Das individuell-eschatologische saṃsāra (die traditionelle indische Lesart der Seelenwanderung); das Goldene Zeitalter (das Leben, das ein gelungenes Entrinnen aus dem Zyklus hervorbringt); die Apokalypse (die konkrete Wassermann-Schwelle ab 1945)"
-parallel_traditions = "Hindu saṃsāra (Vedic, Upanishadic, Vedantic engagement); Jain karma-cycle; Sikh cycle-content; Greek-Stoic eternal recurrence; Nietzschean eternal return; Mayan Long Count cycles; Norse Ragnarök-regeneration; Chinese cyclical traditions; various indigenous cyclical traditions"
-status_in_framework = "Grundlegendes kosmologisch-zyklisches Konzept; das kosmische Muster, das ein gelungener Weg durch das Wassermann-Zeitalter durchbricht; verknüpft mit den Rahmen von Goldenem Zeitalter, Apokalypse, Kosmischer Kette und Kosmischem Wettbewerb"
+rows = [
+    ["type", "Kosmologisch-zyklisches Konzept; das Muster von Aufstieg und Niedergang der Zivilisationen, das der Korpus als die im saṃsāra der indischen Traditionen bewahrte kosmische Wirklichkeit liest"],
+    ["sanskrit", "संसार (saṃsāra, ‚Durchwandern, Weiterfließen‘)"],
+    ["principal_source", "*Außerirdische brachten mich auf ihren Planeten* (Vorilhon, 1975), Kapitel ‚Die zweite Begegnung‘, Abschnitt ‚Buddhismus‘; zusammengefasst in *Message from the Designers* (2005)"],
+    ["core_articulation", "Buddhist saṃsāra-cycle reread collectively-civilizationally: humanity faces cosmic-civilizational choice between escape from cycle (Golden Age, cosmic-civilizational engagement) or fall back into cycle (primitive-state restart, multi-millennial redevelopment in hostile world)"],
+    ["cosmic_civilizational_selection", "„Natürliche Auslese auf kosmischer Ebene für Arten, die fähig sind, ihren Planeten zu verlassen“; Arten, die ihre Aggressivität beherrschen, erreichen die Sterne, Arten, die das nicht tun, zerstören sich an der Schwelle der Waffen selbst"],
+    ["buddhist_devils", "Aggressivität gegenüber den Mitmenschen; Aggressivität gegenüber der Natur"],
+    ["buddhist_awakening", "Ein Goldenes Zeitalter der Zivilisation, in dem die Wissenschaft den Menschen dient"],
+    ["swastika_connection", "Die Swastika, gelesen als das über die Traditionen hinweg bewahrte Symbol des Zyklus (behandelt im Eintrag Swastika)"],
+    ["distinguished_from", "Das individuell-eschatologische saṃsāra (die traditionelle indische Lesart der Seelenwanderung); das Goldene Zeitalter (das Leben, das ein gelungenes Entrinnen aus dem Zyklus hervorbringt); die Apokalypse (die konkrete Wassermann-Schwelle ab 1945)"],
+    ["parallel_traditions", "Hindu saṃsāra (Vedic, Upanishadic, Vedantic engagement); Jain karma-cycle; Sikh cycle-content; Greek-Stoic eternal recurrence; Nietzschean eternal return; Mayan Long Count cycles; Norse Ragnarök-regeneration; Chinese cyclical traditions; various indigenous cyclical traditions"],
+    ["status_in_framework", "Grundlegendes kosmologisch-zyklisches Konzept; das kosmische Muster, das ein gelungener Weg durch das Wassermann-Zeitalter durchbricht; verknüpft mit den Rahmen von Goldenem Zeitalter, Apokalypse, Kosmischer Kette und Kosmischem Wettbewerb"],
+]
 +++
 
 **Saṃsāra** (Sanskrit संसार, "wandering through, flowing on") is the cycle of

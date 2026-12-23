@@ -65,31 +65,33 @@ id = "fingerprints-of-the-gods"
 note = "Hancock's principal articulation of the precessional-age idea within the 'lost civilization' tradition; a popular vehicle for the claim of pre-Hipparchian precessional awareness."
 
 [extra.infobox]
-type = "The precessional age — one-twelfth of the Great Year; the ~2,160-year unit the corpus uses as the backbone of its chronology"
-duration = "Approximately 2,160 years per age (one-twelfth of the ~25,920-year Great Year cycle)"
-mechanism = "Produced by the precession of Earth's axis — the slow conical wobble of the rotational axis caused principally by gravitational torque on Earth's equatorial bulge from the sun and moon, completing one full cycle every ~25,920 years at a rate of ~50 arcseconds per year"
-zodiacal_basis = "The twelve constellations of the zodiac, against which the vernal equinox sun rises in succession across the precessional cycle; the equinox moves backward (westward) through the zodiac at one sign per ~2,160 years"
-precessional_direction = "Backward through the zodiac (Capricorn → Sagittarius → Scorpio → Libra → Virgo → Leo → Cancer → Gemini → Taurus → Aries → Pisces → Aquarius → back to Capricorn)"
-great_year_total = "12 ages × 2,160 years = 25,920 years (the complete precessional cycle, also called the Platonic Year, Great Year, or *annus magnus*)"
-current_age = "Age of Aquarius (1950 CE corpus boundary; 1946 CE source-anchored opening) running to ~4110 CE"
-corpus_operational_period = "From the Capricorn-age opening at ~21,810 BCE to the present Age of Aquarius — roughly 22,000 years across twelve precessional ages, about one full Great Year of the Elohim's creation project"
-foundational_scholarship = "Giorgio de Santillana and Hertha von Dechend, *Hamlet's Mill: An Essay on Myth and the Frame of Time* (Gambit, 1969) — the principal scholarly anchor for the corpus's precessional framework"
-distinguished_from = "Mainstream astrology's tropical zodiac (signs tied to the seasons rather than the actual constellations, decoupled from precession); the New Age 'Aquarian Age' (dated by various conventions); and the loose popular 'astrological age', which often confuses the tropical and precessional frameworks"
-status_in_framework = "Foundational; the World Age is the corpus's principal chronological unit, with each of the twelve ages (Capricorn through Aquarius) treated in its own entry"
-principal_corpus_treatment = "*timeline.epub*, especially the Preamble's introduction to the precessional framework, the Libra chapter's account of the zodiac as engineering tool (Section VI), the Pisces chapter on the doubled signature, and the Aquarius chapter on the Great Year's completion; *Message from the Designers* on the Aquarian opening; Jean Sendy, *L'ère du Verseau* (1970)"
+rows = [
+    ["type", "The precessional age — one-twelfth of the Great Year; the ~2,160-year unit the corpus uses as the backbone of its chronology"],
+    ["duration", "Approximately 2,160 years per age (one-twelfth of the ~25,920-year Great Year cycle)"],
+    ["mechanism", "Produced by the precession of Earth's axis — the slow conical wobble of the rotational axis caused principally by gravitational torque on Earth's equatorial bulge from the sun and moon, completing one full cycle every ~25,920 years at a rate of ~50 arcseconds per year"],
+    ["zodiacal_basis", "The twelve constellations of the zodiac, against which the vernal equinox sun rises in succession across the precessional cycle; the equinox moves backward (westward) through the zodiac at one sign per ~2,160 years"],
+    ["precessional_direction", "Backward through the zodiac (Capricorn → Sagittarius → Scorpio → Libra → Virgo → Leo → Cancer → Gemini → Taurus → Aries → Pisces → Aquarius → back to Capricorn)"],
+    ["great_year_total", "12 ages × 2,160 years = 25,920 years (the complete precessional cycle, also called the Platonic Year, Great Year, or *annus magnus*)"],
+    ["current_age", "Age of Aquarius (1950 CE corpus boundary; 1946 CE source-anchored opening) running to ~4110 CE"],
+    ["corpus_operational_period", "From the Capricorn-age opening at ~21,810 BCE to the present Age of Aquarius — roughly 22,000 years across twelve precessional ages, about one full Great Year of the Elohim's creation project"],
+    ["foundational_scholarship", "Giorgio de Santillana and Hertha von Dechend, *Hamlet's Mill: An Essay on Myth and the Frame of Time* (Gambit, 1969) — the principal scholarly anchor for the corpus's precessional framework"],
+    ["distinguished_from", "Mainstream astrology's tropical zodiac (signs tied to the seasons rather than the actual constellations, decoupled from precession); the New Age 'Aquarian Age' (dated by various conventions); and the loose popular 'astrological age', which often confuses the tropical and precessional frameworks"],
+    ["status_in_framework", "Foundational; the World Age is the corpus's principal chronological unit, with each of the twelve ages (Capricorn through Aquarius) treated in its own entry"],
+    ["principal_corpus_treatment", "*timeline.epub*, especially the Preamble's introduction to the precessional framework, the Libra chapter's account of the zodiac as engineering tool (Section VI), the Pisces chapter on the doubled signature, and the Aquarius chapter on the Great Year's completion; *Message from the Designers* on the Aquarian opening; Jean Sendy, *L'ère du Verseau* (1970)"],
+]
 +++
 
 A **World Age** — also called a **Precessional Age**, **Astrological Age**,
-**Zodiacal Age**, or **{% wiki(slug="great-month") %}Great Month{% end %}** — is
+**Zodiacal Age**, or **{% <wiki slug="great-month"> %}Great Month{% </wiki> %}** — is
 one of twelve intervals of roughly 2,160 years that together make up the **Great
 Year**, the roughly 25,920-year cycle produced by the
 [precession of the equinoxes](../precession/) as it carries the spring-equinox
-point backward through the twelve constellations of the zodiac. {% claim(type="framework", id="woh-claim-0003") %}In the Wheel of
+point backward through the twelve constellations of the zodiac. {% <claim type="framework" id="woh-claim-0003"> %}In the Wheel of
 Heaven framework the twelve World Ages are the chronological backbone of the
 whole corpus: each age names a phase of the [Elohim](../elohim/) project on
 Earth, and the sequence from the Age of Capricorn to the present Age of Aquarius
 traces one full turn of the sky against which every major event of that project
-is dated.{% end %}
+is dated.{% </claim> %}
 
 The astronomy of the cycle is treated in the [Precession](../precession/) entry,
 the constellational framework in the [Zodiac](../zodiac/), and the full turn in
@@ -150,7 +152,7 @@ them. As the Libra chapter of *timeline.epub* puts it, "None of it was
 mythological for the Elohim... For the project itself, the zodiac was an
 engineering instrument." The mythology came later, when human cultures received
 fragments of the framework and wove them into their sacred
-traditions.{{ cite(id="intelligent-design-message-from-the-designers", text="[4]", title="Vorilhon (Raël), *Intelligent Design: Message from the Designers* — the collected Raëlian source material") }}
+traditions.{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Vorilhon (Raël), *Intelligent Design: Message from the Designers* — the collected Raëlian source material" /> }}
 
 **Twelve ages, twelve phases.** On this reading the twelve ages are the twelve
 chapters of the project, and the corpus's own twelve main chapters walk through
@@ -177,12 +179,12 @@ message across the world.
 | [Pisces](../../timeline/age-of-pisces/) | ~210 BCE – 1950 CE | Christianity, Islam; universal distribution |
 | [Aquarius](../../timeline/age-of-aquarius/) | 1950 – ~4110 CE | The present age: revelation and inheritance |
 
-{% info(title="Explore the data") %}
+{% <info title="Explore the data"> %}
 The corpus's twelve World Ages are published as the
 [Precessional World Ages](/datasets/world-ages/) dataset: zodiac, symbol, start
 and end year, and Genesis-day mapping for all twelve, as downloadable CC0 CSV and
 JSON.
-{% end %}
+{% </info> %}
 
 **The doubled signature.** Each age, on the framework's reading, leaves its mark
 in doubled form — pointing both to its own sign and to the opposite sign 180°
@@ -197,7 +199,7 @@ account rather than a claim any single source states, lives in the
 **Taught, not discovered.** The framework's cross-cultural reading rests on
 Giorgio de Santillana and Hertha von Dechend's *Hamlet's Mill* (1969), which
 argues that ancient cultures across the world tracked precession and encoded it
-in myth.{{ cite(id="hamlets-mill", text="[1]", title="de Santillana & von Dechend, *Hamlet's Mill: An Essay on Myth and the Frame of Time* (Gambit, 1969)") }}
+in myth.{{ <cite id="hamlets-mill" text="[1]" title="de Santillana & von Dechend, *Hamlet's Mill: An Essay on Myth and the Frame of Time* (Gambit, 1969)" /> }}
 The corpus adopts that thesis openly, as an inferred reading rather than settled
 fact, and adds one canon claim of its own about how the knowledge arrived.
 Precession is far too slow to notice within a single lifetime, so whoever
@@ -212,7 +214,7 @@ internal to the canon; the corpus does not present it as mainstream science.
 **The current age and the second Great Year.** The present World Age is the **Age
 of Aquarius**. The corpus dates its opening to 1950 CE as a round boundary, with
 the source-anchored alternative of 1946 — the year of Vorilhon's birth — marking
-the operational threshold.{{ cite(id="the-book-which-tells-the-truth", text="[2]", title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — the Aquarian-opening identification and the 1946 anchor") }}
+the operational threshold.{{ <cite id="the-book-which-tells-the-truth" text="[2]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — the Aquarian-opening identification and the 1946 anchor" /> }}
 The age runs to about 4110 CE, when the equinox returns to Capricorn and a second
 Great Year begins. The corpus reads that turn as the closure of the first Great
 Year, the cycle across which the Elohim's creation project has unfolded, and the
@@ -221,14 +223,14 @@ carrying the work outward to other worlds. The corpus reads the
 prophets within this architecture, each mission set in the age appropriate to
 it; the canon itself seats some forty representatives of the religions created
 after the Elohim's contacts at Yahweh's table, without a list or an order, and
-calls Raël "the last of the line of the prophets".{{ cite(id="extraterrestrials-took-me-to-their-planet", text="[3]", title="Vorilhon (Raël), *Extraterrestrials Took Me to Their Planet* (1976) — the table scene (2:64) and the last of the line of the prophets (3:257)") }}
+calls Raël "the last of the line of the prophets".{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[3]" title="Vorilhon (Raël), *Extraterrestrials Took Me to Their Planet* (1976) — the table scene (2:64) and the last of the line of the prophets (3:257)" /> }}
 The larger nested-scales cosmology this belongs to is treated in the
 [Cosmic Chain](../cosmic-chain/) entry.
 
 **Sendy's parallel reading.** Jean Sendy, in *L'ère du Verseau* (1970), develops
 a complementary account of the Aquarian opening as the moment of a major
 civilizational turn, read through the same precessional lens the corpus
-uses.{{ cite(id="the-coming-of-the-gods", text="[5]", title="Sendy, *L'ère du Verseau* (1970), translated as *The Coming of the Gods* — the principal Sendy treatment of the Aquarian age") }}
+uses.{{ <cite id="the-coming-of-the-gods" text="[5]" title="Sendy, *L'ère du Verseau* (1970), translated as *The Coming of the Gods* — the principal Sendy treatment of the Aquarian age" /> }}
 Sendy's 1946 boundary and the corpus's smoother 1950 boundary do not displace
 each other; the first records the source's specific dating, the second the
 corpus's round-numbered chronology.
@@ -242,7 +244,7 @@ between them.
 The most elaborate parallel is the Hindu **yuga** system. Its four ages — *Krita*,
 *Treta*, *Dvapara*, and the present *Kali* — run in a 4:3:2:1 ratio to a total
 *mahayuga* of 4,320,000 years, with the *Kali Yuga* alone reckoned at 432,000
-years, far longer than a 2,160-year precessional age.{{ cite(id="bhagavad-gita", text="[7]", title="*Bhagavad Gita* — the principal Hindu text for the *yuga* cycle") }}
+years, far longer than a 2,160-year precessional age.{{ <cite id="bhagavad-gita" text="[7]" title="*Bhagavad Gita* — the principal Hindu text for the *yuga* cycle" /> }}
 A minority tradition, following Sri Yukteswar's *The Holy Science* (1894), reads
 the original *yuga* cycle as a shorter, precession-scaled one later inflated by
 elaboration, and points to a 24,000-year figure close to the Great Year; that
@@ -250,13 +252,13 @@ reading is contested in mainstream Hindu-studies scholarship, which treats the
 large Puranic numbers as the standard reckoning. Hesiod's five **ages of man** —
 golden, silver, bronze, heroic, iron — give Greece a comparable pattern of
 decline, though one with no precessional anchoring: Hesiod predates Hipparchus by
-some five centuries.{{ cite(id="theogony-and-works-and-days", text="[6]", title="Hesiod, *Works and Days* (lines 109–201) — the five ages of man") }}
+some five centuries.{{ <cite id="theogony-and-works-and-days" text="[6]" title="Hesiod, *Works and Days* (lines 109–201) — the five ages of man" /> }}
 The Mesoamerican **Long Count** turns on a Great Cycle of thirteen *bak'tuns*,
 about 5,125 years, close to one-fifth of the Great Year — a numerical resemblance
-some writers read as precessional encoding and others as coincidence.{{ cite(id="popol-vuh", text="[9]", title="*Popol Vuh* — the Mayan creation narrative behind the Long Count") }}
+some writers read as precessional encoding and others as coincidence.{{ <cite id="popol-vuh" text="[9]" title="*Popol Vuh* — the Mayan creation narrative behind the Long Count" /> }}
 The Zoroastrian tradition frames world history as a 12,000-year cycle of four
 3,000-year periods ending in the *Frashokereti*, the renovation of the
-world.{{ cite(id="avesta", text="[8]", title="*Avesta* — the Zoroastrian 12,000-year world-history cycle") }}
+world.{{ <cite id="avesta" text="[8]" title="*Avesta* — the Zoroastrian 12,000-year world-history cycle" /> }}
 
 The modern "Age of Aquarius" is a fourth kind of parallel. It reached wide
 audiences through the 1967 musical *Hair* and the Theosophical and New Age writing
@@ -296,7 +298,7 @@ takes these objections seriously and does not lean on the weakest links in the
 alternative-history literature; where writers such as Graham Hancock and Robert
 Bauval press deep-time precessional claims, the framework notes the shared
 interest in ancient sky-knowledge while grounding its own account in the Raëlian
-canon rather than in a lost human civilization.{{ cite(id="fingerprints-of-the-gods", text="[10]", title="Hancock, *Fingerprints of the Gods* (1995) — the precessional-age idea in the 'lost civilization' tradition") }}
+canon rather than in a lost human civilization.{{ <cite id="fingerprints-of-the-gods" text="[10]" title="Hancock, *Fingerprints of the Gods* (1995) — the precessional-age idea in the 'lost civilization' tradition" /> }}
 
 The "astrological age" idea draws its own criticism, much of it deserved: popular
 treatments routinely confuse the tropical and sidereal frameworks, and the

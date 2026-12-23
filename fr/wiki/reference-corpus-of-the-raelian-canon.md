@@ -124,11 +124,11 @@ Cet article catalogue *ce que le canon lui-même nomme et engage*, et non le cor
 
 1. **Référence directe.** Un texte, une figure ou une tradition que le canon nomme explicitement, dont il cite des extraits, ou auquel il attribue un chapitre-et-verset numéroté.
 2. **Référence indirecte.** Un texte, une figure, une tradition, une langue ou un motif que le canon engage sans citation formelle — par paraphrase, lecture étymologique, mention dans des listes, ou allusion à un contenu caractéristique.
-3. **Contexte importé par le lecteur.** Matériau qu'un lecteur ou commentateur peut apporter au canon depuis l'extérieur (Sendy, Sitchin, Biglino, la littérature des anciens astronautes en général). Cette troisième catégorie est **hors du champ** de cet article{{ footnote(id="6") }}. Elle est cataloguée ailleurs dans la taxonomie des sources du projet.
+3. **Contexte importé par le lecteur.** Matériau qu'un lecteur ou commentateur peut apporter au canon depuis l'extérieur (Sendy, Sitchin, Biglino, la littérature des anciens astronautes en général). Cette troisième catégorie est **hors du champ** de cet article{{ <footnote id="6" /> }}. Elle est cataloguée ailleurs dans la taxonomie des sources du projet.
 
 La coupure entre (1) et (2) n'est pas toujours nette. Lorsque le canon nomme une tradition mais ne cite aucun texte spécifique — par exemple « la mythologie grecque » ou « les mormons » — l'entrée se range au second niveau. Lorsque le canon cite mot pour mot ou fournit un chapitre-et-verset, elle se range au premier niveau.
 
-Le texte de base de ce catalogue est l'édition omnibus anglophone de 2005 *Intelligent Design — Message From the Designers*{{ cite(id="intelligent-design-message-from-the-designers", text="[1]", title="L'omnibus anglais de 2005 réunissant les trois livres canoniques") }}{{ footnote(id="1") }}, qui réunit les trois livres canoniques. Lorsque les éditions françaises originales diffèrent de la traduction anglaise dans leur traitement des citations bibliques, le canon lui-même note la divergence : les volumes français s'appuient principalement sur la traduction de la Bible d'**Édouard Dhorme**{{ cite(id="dhorme-bible", text="[2]", title="Dhorme (1956-1959) ; la traduction française de la Bible consultée par Raël") }}{{ footnote(id="2") }}, tandis que l'omnibus anglais utilise la **Restored Name King James Version** (RNKJV){{ cite(id="rnkjv", text="[3]", title="Restored Name King James Version ; restaure Élohim et Yahvé dans le texte") }} pour la plupart des citations, avec un usage occasionnel de la **New King James Version**, de l'**American Standard Version**, de la **Webster Bible**, de la **Hebrew Names Version** et de la **Darby Translation**. Ces choix éditoriaux sont eux-mêmes des références directes à des traditions textuelles spécifiques et sont catalogués ci-dessous.
+Le texte de base de ce catalogue est l'édition omnibus anglophone de 2005 *Intelligent Design — Message From the Designers*{{ <cite id="intelligent-design-message-from-the-designers" text="[1]" title="L'omnibus anglais de 2005 réunissant les trois livres canoniques" /> }}{{ <footnote id="1" /> }}, qui réunit les trois livres canoniques. Lorsque les éditions françaises originales diffèrent de la traduction anglaise dans leur traitement des citations bibliques, le canon lui-même note la divergence : les volumes français s'appuient principalement sur la traduction de la Bible d'**Édouard Dhorme**{{ <cite id="dhorme-bible" text="[2]" title="Dhorme (1956-1959) ; la traduction française de la Bible consultée par Raël" /> }}{{ <footnote id="2" /> }}, tandis que l'omnibus anglais utilise la **Restored Name King James Version** (RNKJV){{ <cite id="rnkjv" text="[3]" title="Restored Name King James Version ; restaure Élohim et Yahvé dans le texte" /> }} pour la plupart des citations, avec un usage occasionnel de la **New King James Version**, de l'**American Standard Version**, de la **Webster Bible**, de la **Hebrew Names Version** et de la **Darby Translation**. Ces choix éditoriaux sont eux-mêmes des références directes à des traditions textuelles spécifiques et sont catalogués ci-dessous.
 
 ---
 
@@ -140,37 +140,37 @@ Il s'agit des textes, figures et traditions que le canon nomme explicitement, do
 
 Le corpus de référence le plus vaste et le plus précisément cité du canon est la Bible hébraïque. Livres cités, avec leurs lieux caractéristiques :
 
-- **Genèse** — citée largement à travers les chapitres 1–11, 19, 22, 28, 35. L'ouverture du *Livre qui dit la vérité* est une relecture chapitre par chapitre de l'histoire primordiale (création, Jardin, Déluge, Tour de Babel, Sodome et Gomorrhe, Ligature d'Isaac, échelle de Jacob). {% libref(book="genesis-woh") %}Traduction{% end %} (le livre entier).
-- **Exode** — cité aux chapitres 3, 13, 14, 16, 17, 19, 20 (le buisson ardent, la colonne de nuée et de feu, l'ouverture de la mer, la manne, le bâton de Moïse, le Sinaï). {% libref(book="exodus-woh") %}Traduction{% end %}.
-- **Lévitique** — chapitres 17 et 25 (le sang comme vie ; le jubilé). {% libref(book="leviticus-woh") %}Traduction{% end %}.
-- **Nombres** — chapitres 11, 18, 21, 33 (la manne, les parts des prêtres, le serpent d'airain, les étapes du désert). {% libref(book="numbers-woh") %}Traduction{% end %}.
-- **Deutéronome** — chapitre 4 (la voix sortant du feu à l'Horeb). {% libref(book="deuteronomy-woh") %}Traduction{% end %}.
-- **Josué** — la chute de Jéricho (chapitre 6), lue comme un épisode d'arme sonique. {% libref(book="joshua-woh") %}Traduction{% end %}.
-- **Juges** — les récits de Samson, lus de façon télépathique plutôt que comme force surhumaine. {% libref(book="judges-woh") %}Traduction{% end %}.
-- **1 Samuel** — chapitres 3, 5, 6, 17 (l'appel de Samuel, l'arche chez les Philistins, David et Goliath). {% libref(book="1-samuel-woh") %}Traduction{% end %}.
-- **2 Samuel** — chapitre 6 (Uzza et l'arche). {% libref(book="2-samuel-woh") %}Traduction{% end %}.
-- **1 Rois / 2 Rois** — le char de feu d'Élie et son ascension (2 Rois 2), lus comme une ascension en vaisseau spatial. {% libref(book="1-kings-woh") %}1 Rois{% end %} et {% libref(book="2-kings-woh") %}2 Rois{% end %}.
-- **Job** — cité à partir des discours des chapitres 37–38, avec une note de bas de page spécifique signalant une divergence entre la traduction française de Dhorme et la RNKJV anglaise. {% libref(book="job-woh") %}Traduction{% end %}.
-- **Psaumes** — cités au passage. {% libref(book="psalms-woh") %}Traduction{% end %}.
-- **Proverbes** — chapitres 8 et 10. {% libref(book="proverbs-woh") %}Traduction{% end %}.
-- **Ecclésiaste** — chapitre 3. {% libref(book="ecclesiastes-woh") %}Traduction{% end %}.
-- **Isaïe** — cité dans le chapitre *La Fin du Monde*. {% libref(book="isaiah-woh") %}Traduction{% end %}.
-- **Jérémie** — chapitre 10. {% libref(book="jeremiah-woh") %}Traduction{% end %}.
-- **Ézéchiel** — le chapitre 1 est traité comme la description-tableau complète d'un atterrissage des Élohim ; le chapitre 37 (la vallée des ossements desséchés) est interprété dans *Les Extra-terrestres m'ont emmené sur leur planète* comme la description de la machine de création biologique. {% libref(book="ezekiel-woh") %}Traduction{% end %}.
-- **Daniel** — référencé dans le contexte apocalyptique. {% libref(book="daniel-woh") %}Traduction{% end %} (le livre entier).
-- **Amos** 4, **Jonas** 2, **Michée** 5, **Sophonie** 1, **Zacharie** 4, 5, 9 — {% libref(book="amos-woh") %}Amos{% end %}, {% libref(book="jonah-woh") %}Jonas{% end %}, {% libref(book="micah-woh") %}Michée{% end %}, {% libref(book="zephaniah-woh") %}Sophonie{% end %} et {% libref(book="zechariah-woh") %}Zacharie{% end %}.
-- **Sagesse de Salomon** et **Tobie** (deutérocanoniques) — Sagesse 6 et 13, Tobie 12. {% libref(book="wisdom-of-solomon-woh") %}Sagesse de Salomon{% end %} et {% libref(book="tobit-woh") %}Tobie{% end %}, traduits du grec de la Septante.
+- **Genèse** — citée largement à travers les chapitres 1–11, 19, 22, 28, 35. L'ouverture du *Livre qui dit la vérité* est une relecture chapitre par chapitre de l'histoire primordiale (création, Jardin, Déluge, Tour de Babel, Sodome et Gomorrhe, Ligature d'Isaac, échelle de Jacob). {% <libref book="genesis-woh"> %}Traduction{% </libref> %} (le livre entier).
+- **Exode** — cité aux chapitres 3, 13, 14, 16, 17, 19, 20 (le buisson ardent, la colonne de nuée et de feu, l'ouverture de la mer, la manne, le bâton de Moïse, le Sinaï). {% <libref book="exodus-woh"> %}Traduction{% </libref> %}.
+- **Lévitique** — chapitres 17 et 25 (le sang comme vie ; le jubilé). {% <libref book="leviticus-woh"> %}Traduction{% </libref> %}.
+- **Nombres** — chapitres 11, 18, 21, 33 (la manne, les parts des prêtres, le serpent d'airain, les étapes du désert). {% <libref book="numbers-woh"> %}Traduction{% </libref> %}.
+- **Deutéronome** — chapitre 4 (la voix sortant du feu à l'Horeb). {% <libref book="deuteronomy-woh"> %}Traduction{% </libref> %}.
+- **Josué** — la chute de Jéricho (chapitre 6), lue comme un épisode d'arme sonique. {% <libref book="joshua-woh"> %}Traduction{% </libref> %}.
+- **Juges** — les récits de Samson, lus de façon télépathique plutôt que comme force surhumaine. {% <libref book="judges-woh"> %}Traduction{% </libref> %}.
+- **1 Samuel** — chapitres 3, 5, 6, 17 (l'appel de Samuel, l'arche chez les Philistins, David et Goliath). {% <libref book="1-samuel-woh"> %}Traduction{% </libref> %}.
+- **2 Samuel** — chapitre 6 (Uzza et l'arche). {% <libref book="2-samuel-woh"> %}Traduction{% </libref> %}.
+- **1 Rois / 2 Rois** — le char de feu d'Élie et son ascension (2 Rois 2), lus comme une ascension en vaisseau spatial. {% <libref book="1-kings-woh"> %}1 Rois{% </libref> %} et {% <libref book="2-kings-woh"> %}2 Rois{% </libref> %}.
+- **Job** — cité à partir des discours des chapitres 37–38, avec une note de bas de page spécifique signalant une divergence entre la traduction française de Dhorme et la RNKJV anglaise. {% <libref book="job-woh"> %}Traduction{% </libref> %}.
+- **Psaumes** — cités au passage. {% <libref book="psalms-woh"> %}Traduction{% </libref> %}.
+- **Proverbes** — chapitres 8 et 10. {% <libref book="proverbs-woh"> %}Traduction{% </libref> %}.
+- **Ecclésiaste** — chapitre 3. {% <libref book="ecclesiastes-woh"> %}Traduction{% </libref> %}.
+- **Isaïe** — cité dans le chapitre *La Fin du Monde*. {% <libref book="isaiah-woh"> %}Traduction{% </libref> %}.
+- **Jérémie** — chapitre 10. {% <libref book="jeremiah-woh"> %}Traduction{% </libref> %}.
+- **Ézéchiel** — le chapitre 1 est traité comme la description-tableau complète d'un atterrissage des Élohim ; le chapitre 37 (la vallée des ossements desséchés) est interprété dans *Les Extra-terrestres m'ont emmené sur leur planète* comme la description de la machine de création biologique. {% <libref book="ezekiel-woh"> %}Traduction{% </libref> %}.
+- **Daniel** — référencé dans le contexte apocalyptique. {% <libref book="daniel-woh"> %}Traduction{% </libref> %} (le livre entier).
+- **Amos** 4, **Jonas** 2, **Michée** 5, **Sophonie** 1, **Zacharie** 4, 5, 9 — {% <libref book="amos-woh"> %}Amos{% </libref> %}, {% <libref book="jonah-woh"> %}Jonas{% </libref> %}, {% <libref book="micah-woh"> %}Michée{% </libref> %}, {% <libref book="zephaniah-woh"> %}Sophonie{% </libref> %} et {% <libref book="zechariah-woh"> %}Zacharie{% </libref> %}.
+- **Sagesse de Salomon** et **Tobie** (deutérocanoniques) — Sagesse 6 et 13, Tobie 12. {% <libref book="wisdom-of-solomon-woh"> %}Sagesse de Salomon{% </libref> %} et {% <libref book="tobit-woh"> %}Tobie{% </libref> %}, traduits du grec de la Septante.
 
 Le Pentateuque et les livres prophétiques sont les sites de citation les plus denses. Le Cantique des Cantiques (appelé par le canon le *Cantique des Cantiques*) est nommé dans une lecture cosmologique spécifique concernant la « hauteur du créateur » mesurée en *parasanges*.
 
 ### Nouveau Testament / Écritures chrétiennes
 
-- **Évangile de Matthieu** — largement cité dans *Le Rôle du Christ*. Citations des chapitres 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 13, 14, 17, 19, 25, 26, 28. La Parabole du Semeur (Matthieu 13) reçoit une lecture spécifique comme description d'une vie ensemencée sur plusieurs mondes. {% libref(book="matthew-woh") %}Traduction{% end %}.
-- **Évangile de Marc** — cité au chapitre 16 (l'Ascension et le passage « ils prendront des serpents »). {% libref(book="mark-woh") %}Traduction{% end %}.
-- **Évangile de Luc** — cité au chapitre 21 (la parabole du figuier). {% libref(book="luke-woh") %}Traduction{% end %}.
-- **Actes des Apôtres** — cités aux chapitres 2 (Pentecôte), 12 (libération de Pierre de prison), 15, 17. {% libref(book="acts-woh") %}Traduction{% end %}.
-- **1 Thessaloniciens** — chapitre 5 (« le jour du Seigneur viendra comme un voleur dans la nuit »), dans *Accueillir les extra-terrestres*. {% libref(book="1-thessalonians-woh") %}Traduction{% end %}.
-- **Apocalypse / Révélation de Jean** — traitée longuement dans *Les Nouvelles Révélations*. Le canon lit les chapitres 1, 4, 6 et suivants comme une dictée donnée à Jean au moyen de ce qui est décrit comme un appareil d'affichage visuel. {% libref(book="revelation-woh") %}Traduction{% end %}.
+- **Évangile de Matthieu** — largement cité dans *Le Rôle du Christ*. Citations des chapitres 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 13, 14, 17, 19, 25, 26, 28. La Parabole du Semeur (Matthieu 13) reçoit une lecture spécifique comme description d'une vie ensemencée sur plusieurs mondes. {% <libref book="matthew-woh"> %}Traduction{% </libref> %}.
+- **Évangile de Marc** — cité au chapitre 16 (l'Ascension et le passage « ils prendront des serpents »). {% <libref book="mark-woh"> %}Traduction{% </libref> %}.
+- **Évangile de Luc** — cité au chapitre 21 (la parabole du figuier). {% <libref book="luke-woh"> %}Traduction{% </libref> %}.
+- **Actes des Apôtres** — cités aux chapitres 2 (Pentecôte), 12 (libération de Pierre de prison), 15, 17. {% <libref book="acts-woh"> %}Traduction{% </libref> %}.
+- **1 Thessaloniciens** — chapitre 5 (« le jour du Seigneur viendra comme un voleur dans la nuit »), dans *Accueillir les extra-terrestres*. {% <libref book="1-thessalonians-woh"> %}Traduction{% </libref> %}.
+- **Apocalypse / Révélation de Jean** — traitée longuement dans *Les Nouvelles Révélations*. Le canon lit les chapitres 1, 4, 6 et suivants comme une dictée donnée à Jean au moyen de ce qui est décrit comme un appareil d'affichage visuel. {% <libref book="revelation-woh"> %}Traduction{% </libref> %}.
 
 ### Traductions bibliques spécifiques comme références
 
@@ -183,7 +183,7 @@ Le canon engage non seulement le texte biblique mais des traductions spécifique
 
 ### Autres textes nommés
 
-- **La Kabbale** — nommée dans *La Fin du Monde*, chapitre *À la Racine de Toutes les Religions*, comme « le livre le plus proche de la vérité ». Le canon lui attribue un passage cosmologique spécifique concernant la « hauteur du créateur » et la distance entre la Terre et la planète d'origine des Élohim, mesurée en *parasanges*. (La référence à un passage du *Cantique des Cantiques* au sein de la Kabbale renvoie ici à la tradition du *Shi'ur Qomah* de spéculation ésotérique sur le corps de Dieu{{ cite(id="shiur-qomah", text="[4]", title="Shi'ur Qomah ; la tradition mystique juive ancienne du corps de Dieu") }}{{ footnote(id="4") }}.)
+- **La Kabbale** — nommée dans *La Fin du Monde*, chapitre *À la Racine de Toutes les Religions*, comme « le livre le plus proche de la vérité ». Le canon lui attribue un passage cosmologique spécifique concernant la « hauteur du créateur » et la distance entre la Terre et la planète d'origine des Élohim, mesurée en *parasanges*. (La référence à un passage du *Cantique des Cantiques* au sein de la Kabbale renvoie ici à la tradition du *Shi'ur Qomah* de spéculation ésotérique sur le corps de Dieu{{ <cite id="shiur-qomah" text="[4]" title="Shi'ur Qomah ; la tradition mystique juive ancienne du corps de Dieu" /> }}{{ <footnote id="4" /> }}.)
 - **Le Coran** — cité avec précision chapitre-et-verset dans *Les Extra-terrestres m'ont emmené sur leur planète*. Les citations directes incluent la **Sourate 21:1–5**, la **Sourate 54:1** et la **Sourate 56:15–24**.
 - **Le Livre d'Hénoch** — nommé dans le commentaire *Oui... je suis raëlien* comme l'un des textes les plus proches de la vérité du canon.
 
@@ -191,11 +191,11 @@ Le canon engage non seulement le texte biblique mais des traductions spécifique
 
 Le canon nomme un répertoire de figures religieuses historiques et traditionnelles et les identifie comme messagers (« prophètes ») envoyés par les Élohim. La liste récurrente :
 
-- **{% wiki(slug="moses") %}Moïse{% end %}**
-- **{% wiki(slug="elijah") %}Élie{% end %}** (translittéré *EliYah* dans certaines citations)
-- **{% wiki(slug="jesus") %}Jésus{% end %}**
+- **{% <wiki slug="moses"> %}Moïse{% </wiki> %}**
+- **{% <wiki slug="elijah"> %}Élie{% </wiki> %}** (translittéré *EliYah* dans certaines citations)
+- **{% <wiki slug="jesus"> %}Jésus{% </wiki> %}**
 - **Bouddha** — qui reçoit une brève esquisse biographique dans *Les Extra-terrestres m'ont emmené sur leur planète*, chapitre *Bouddhisme*.
-- **{% wiki(slug="muhammad") %}Mahomet{% end %}** — dans les écrits duquel le chef des Élohim aurait été appelé *Allah* « par respect ».
+- **{% <wiki slug="muhammad"> %}Mahomet{% </wiki> %}** — dans les écrits duquel le chef des Élohim aurait été appelé *Allah* « par respect ».
 - **Joseph Smith** — nommé aux côtés des quatre précédents dans *Une Religion Athée*.
 
 Parmi les figures supplémentaires nommées dans les citations bibliques et recevant une interprétation pertinente pour Wheel of Heaven figurent Adam, Ève, Seth, Énos, Hénoch, Noé, Lot, Abraham, Isaac, Jacob, Joseph, Samson, Ézéchiel, Jean (le voyant de Patmos), Pierre et Joseph (époux de Marie). Ce ne sont pas en soi des traditions-sources, mais des personnages dont le canon relit les récits bibliques.
@@ -227,11 +227,11 @@ Dans le chapitre *À la Racine de Toutes les Religions* (et la section de commen
 - **Chronique d'Akakor** — nommée dans la même liste, aux côtés du Popol Vuh, comme témoignage latino-américain.
 - **Épopée de Gilgamesh**, identifiée comme « sumérienne-babylonienne » — nommée dans la même liste.
 
-La liste *Oui... je suis raëlien* est un commentaire d'un disciple plutôt qu'une déclaration de Raël, mais elle apparaît dans l'omnibus canonique et articule la même lecture que le canon établit dans *À la Racine de Toutes les Religions*{{ footnote(id="3") }}.
+La liste *Oui... je suis raëlien* est un commentaire d'un disciple plutôt qu'une déclaration de Raël, mais elle apparaît dans l'omnibus canonique et articule la même lecture que le canon établit dans *À la Racine de Toutes les Religions*{{ <footnote id="3" /> }}.
 
 ### Langues engagées philologiquement
 
-Le canon mène des lectures étymologiques soutenues, traitant les histoires des mots comme des témoignages à part entière{{ footnote(id="5") }}. Les langues explicitement mobilisées comprennent :
+Le canon mène des lectures étymologiques soutenues, traitant les histoires des mots comme des témoignages à part entière{{ <footnote id="5" /> }}. Les langues explicitement mobilisées comprennent :
 
 - **Hébreu** — surtout le pluriel *Élohim*, lu comme « ceux qui sont venus du ciel » ; *Yahvé* ; la terminologie édénique.
 - **Araméen** — la racine de *Messie* / *meschika* est lue comme « oint par le Seigneur ».

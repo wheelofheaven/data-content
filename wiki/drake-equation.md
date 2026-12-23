@@ -25,17 +25,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Probabilistic formula expressing the number of detectable communicative extraterrestrial civilizations in the Milky Way as the product of seven factors"
-formulated_by = "Frank Drake (1930-2022); November 1, 1961 at the National Radio Astronomy Observatory, Green Bank, West Virginia, for the first SETI conference (the 'Order of the Dolphin' meeting)"
-equation = "N = R* × fp × ne × fl × fi × fc × L"
-parameters = "R* (rate of star formation); fp (fraction of stars with planets); ne (number of habitable planets per planet-bearing star); fl (fraction of habitable planets developing life); fi (fraction with intelligence); fc (fraction with detectable communication); L (lifetime of communicative civilizations)"
-principal_purpose = "An agenda organizing the questions a SETI program must engage; 'a way of quantifying our ignorance' (Drake) — not primarily a tool for calculation"
-parameter_constraint_status = "The astronomical terms (R*, fp, ne) are well constrained since the 1995 exoplanet revolution; the biological and civilizational terms (fl, fi, fc, L) remain contested"
-principal_reformulations = "Sara Seager's biosignature equation (2013); the Frank-Sullivan archaeological reformulation (2016); the Sandberg-Drexler-Ord uncertainty analysis (2018)"
-principal_framing_question = "The Fermi paradox (1950): if the equation's optimistic values imply a galaxy full of civilizations, why do we observe none?"
-corpus_position = "The framework treats the equation as sound science but reads the Fermi paradox it generates as already resolved — contact with the Elohim, reported in the Raelian source, establishes N as greater than one rather than leaving it to estimation"
-distinguished_from = "The broader SETI program (the equation is one part of it); the Fermi paradox (the question the equation's optimistic values raise); the Seager equation (biosignature-focused, 2013); the Frank-Sullivan archaeological equation (past rather than present civilizations, 2016)"
-status_in_framework = "A contemporary scientific formulation engaged within the framework's broader astrobiology reading; the framework locates its resolution of the Fermi paradox in the reported Elohim contact"
+rows = [
+    ["type", "Probabilistic formula expressing the number of detectable communicative extraterrestrial civilizations in the Milky Way as the product of seven factors"],
+    ["formulated_by", "Frank Drake (1930-2022); November 1, 1961 at the National Radio Astronomy Observatory, Green Bank, West Virginia, for the first SETI conference (the 'Order of the Dolphin' meeting)"],
+    ["equation", "N = R* × fp × ne × fl × fi × fc × L"],
+    ["parameters", "R* (rate of star formation); fp (fraction of stars with planets); ne (number of habitable planets per planet-bearing star); fl (fraction of habitable planets developing life); fi (fraction with intelligence); fc (fraction with detectable communication); L (lifetime of communicative civilizations)"],
+    ["principal_purpose", "An agenda organizing the questions a SETI program must engage; 'a way of quantifying our ignorance' (Drake) — not primarily a tool for calculation"],
+    ["parameter_constraint_status", "The astronomical terms (R*, fp, ne) are well constrained since the 1995 exoplanet revolution; the biological and civilizational terms (fl, fi, fc, L) remain contested"],
+    ["principal_reformulations", "Sara Seager's biosignature equation (2013); the Frank-Sullivan archaeological reformulation (2016); the Sandberg-Drexler-Ord uncertainty analysis (2018)"],
+    ["principal_framing_question", "The Fermi paradox (1950): if the equation's optimistic values imply a galaxy full of civilizations, why do we observe none?"],
+    ["corpus_position", "The framework treats the equation as sound science but reads the Fermi paradox it generates as already resolved — contact with the Elohim, reported in the Raelian source, establishes N as greater than one rather than leaving it to estimation"],
+    ["distinguished_from", "The broader SETI program (the equation is one part of it); the Fermi paradox (the question the equation's optimistic values raise); the Seager equation (biosignature-focused, 2013); the Frank-Sullivan archaeological equation (past rather than present civilizations, 2016)"],
+    ["status_in_framework", "A contemporary scientific formulation engaged within the framework's broader astrobiology reading; the framework locates its resolution of the Fermi paradox in the reported Elohim contact"],
+]
 +++
 
 **The Drake equation** is a formula for estimating the number of communicative
@@ -177,10 +179,10 @@ remained on Earth in continuing relationship with humanity — stayed close to t
 human population and the home world supervised from a distance. On this reading
 the galaxy is not empty; it is discreet.
 
-The equation keeps its value even so. {% claim(type="inferred", id="woh-claim-0067") %}Its four unconstrained terms —
+The equation keeps its value even so. {% <claim type="inferred" id="woh-claim-0067"> %}Its four unconstrained terms —
 f<sub>l</sub>, f<sub>i</sub>, f<sub>c</sub>, and L — describe the *general*
 galactic population, and about that broader census the framework claims no
-special knowledge.{% end %} The Elohim are one known civilization, not a survey of the
+special knowledge.{% </claim> %} The Elohim are one known civilization, not a survey of the
 Milky Way (the corpus reading of the wider field of civilizations is developed in
 [Cosmic Competition](../cosmic-competition/)). The framework resolves Earth's own
 case without pretending to have solved the equation for everyone else's.

@@ -33,18 +33,20 @@ references = [
 ]
 
 [extra.infobox]
-language = "Koine Greek"
-date = "3rd–2nd c. BCE (Torah first, c. 3rd c. BCE; the remainder by roughly the 2nd c. BCE)"
-origin = "Alexandria, Ptolemaic Egypt"
-source_text = "The Hebrew (and, for some books, no longer extant) scriptures, in a form often earlier than the received Masoretic Text"
-contents = "The Torah, Prophets, and Writings, plus books not in the later Jewish canon (the 'deuterocanon' / Apocrypha); book order and some contents differ from the Hebrew canon"
-textual_significance = "The earliest large-scale translation of the Hebrew scriptures; a text-critical witness predating the Masoretic vocalization by roughly a millennium, sometimes preserving an older Hebrew reading"
-distinguished_from = "The Masoretic Text (the received Hebrew); the later Jewish Greek revisions of Aquila, Symmachus, and Theodotion; the Latin Vulgate"
+rows = [
+    ["language", "Koine Greek"],
+    ["date", "3rd–2nd c. BCE (Torah first, c. 3rd c. BCE; the remainder by roughly the 2nd c. BCE)"],
+    ["origin", "Alexandria, Ptolemaic Egypt"],
+    ["source_text", "The Hebrew (and, for some books, no longer extant) scriptures, in a form often earlier than the received Masoretic Text"],
+    ["contents", "The Torah, Prophets, and Writings, plus books not in the later Jewish canon (the 'deuterocanon' / Apocrypha); book order and some contents differ from the Hebrew canon"],
+    ["textual_significance", "The earliest large-scale translation of the Hebrew scriptures; a text-critical witness predating the Masoretic vocalization by roughly a millennium, sometimes preserving an older Hebrew reading"],
+    ["distinguished_from", "The Masoretic Text (the received Hebrew); the later Jewish Greek revisions of Aquila, Symmachus, and Theodotion; the Latin Vulgate"],
+]
 +++
 
 The **Septuagint** (from Latin *septuaginta*, "seventy"; conventionally
 abbreviated **LXX**) is the ancient Koine Greek translation of the
-{% wiki(slug="hebrew-bible") %}Hebrew scriptures{% end %}, produced in
+{% <wiki slug="hebrew-bible"> %}Hebrew scriptures{% </wiki> %}, produced in
 Alexandria across the third and second centuries BCE. The Torah — the five
 books of Moses — was rendered first, by tradition in the reign of Ptolemy II
 Philadelphus (285–246 BCE); the Prophets and the Writings followed over the
@@ -166,7 +168,7 @@ Yahweh himself among that number, receiving Israel as his assigned share.
 
 This is one of the load-bearing passages of the divine-council scholarship, and
 the corpus reads it directly through the
-{% wiki(slug="plurality-of-gods") %}Plurality of Gods{% end %} entry: the verse
+{% <wiki slug="plurality-of-gods"> %}Plurality of Gods{% </wiki> %} entry: the verse
 preserves, in its oldest attested form, a plural heavenly assembly presided over
 by the Most High, of which Yahweh is one member with one national portion. The
 convergence of three independent witnesses — a Greek translation from Alexandria,
@@ -178,7 +180,7 @@ The full audit of the evidence sits in
 ## What the Greek did with *elohim*
 
 Deuteronomy 32:8 is one instance of a wider pattern in how the Septuagint
-handled the Hebrew word {% wiki(slug="plurality-of-gods") %}*elohim*{% end %}.
+handled the Hebrew word {% <wiki slug="plurality-of-gods"> %}*elohim*{% </wiki> %}.
 Where the term names Israel's God, the Greek renders it with the singular
 *Theos* — the rendering the corpus reads as the first step in the long
 translation lineage that would collapse a plurality of named makers into "a
@@ -215,7 +217,7 @@ creator civilization is developed, and labelled as framework, elsewhere in the
 corpus.
 
 The Septuagint stands, in this sense, as the mirror image of a translation like
-the {% wiki(slug="dhorme-bible-translation") %}Dhorme Bible{% end %}, which
+the {% <wiki slug="dhorme-bible-translation"> %}Dhorme Bible{% </wiki> %}, which
 consciously preserved *Élohim* and *Iahvé* where standard versions substituted
 theological titles. The Septuagint is where some of that substitution began —
 *Theos* for the plural, *Kyrios* for the name — and also, at Deuteronomy 32:8,

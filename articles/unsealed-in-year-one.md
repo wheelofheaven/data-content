@@ -58,7 +58,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes keyed by 1-based index to the
-# {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "The Raëlian calendar counts years 'after Hiroshima' (a.H.), with the New Year on each August 6. The observable mapping — 6 August 2003 opened year 58, 6 August 2024 opened year 79, February 2026 falls in year 80 — means year N begins on August 6 of Gregorian 1945+N, so the year that began on 6 August 1946 is year 1. The corpus's own Apocalypse entry keeps both clocks: 1946 as the operational opening on the source material's reckoning, and approximately 1950 as the precessional boundary on the corpus's astronomical chronology, treating the offset as a feature of the dating rather than a problem with it." },
@@ -73,7 +73,7 @@ footnotes = [
 +++
 
 Sometime in the winter that joined 1946 to 1947 — the accounts never
-settled on a month{{ footnote(id="2") }} — a young shepherd of the
+settled on a month{{ <footnote id="2" /> }} — a young shepherd of the
 Ta'amireh Bedouin named Muhammed edh-Dhib, "the wolf," tossed a stone
 into a hole in the cliffs above the northwest shore of the Dead Sea and
 heard something break. The jars he found held the first of what became,
@@ -92,23 +92,23 @@ addressed to a century its authors could not have known.
 This project keeps a second calendar, and on it the date of the find
 reads differently. The Raëlian source material counts years from 1946 —
 "year one after Raël"
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=172) %}ETTMTTP 3:172{% end %}),
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={172}> %}ETTMTTP 3:172{% </libref> %}),
 the year after the atomic flash over Hiroshima — and its foundational text heads its fifth
 chapter with the era's founding formula — *"1946, year 1 of the new
 era"*
-({% libref(book="the-book-which-tells-the-truth", chapter=5, verse=1) %}TBWTT 5:1{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={1}> %}TBWTT 5:1{% </libref> %}).
 The being who dictated that text explained the choice of messenger in
 the same breath:
 
-{% library(book="the-book-which-tells-the-truth", chapter=1, verse=47) %}
+{% <library book="the-book-which-tells-the-truth" chapter={1} verse={47}> %}
 Lastly, we decided to choose someone after the first atomic explosion,
 which took place in 1945, and you were born in 1946. We have been
 watching you since your birth—and even before. That is why we have
 chosen you.
-{% end %}
+{% </library> %}
 
-On the era's own arithmetic{{ footnote(id="1") }}, year one opened on
-August 6, 1946; Claude Vorilhon — {% wiki(slug="rael") %}Raël{% end %} —
+On the era's own arithmetic{{ <footnote id="1" /> }}, year one opened on
+August 6, 1946; Claude Vorilhon — {% <wiki slug="rael"> %}Raël{% </wiki> %} —
 was born eight weeks into it, on September 30, 1946. And somewhere in
 the months either side of that autumn, a shepherd's stone cracked a jar,
 and books sealed since the year 68 began coming back into the light. The
@@ -131,29 +131,29 @@ Begin with the frame the canon itself supplies, because it happens to be
 a quotation. When the foundational text works through the book of
 Daniel, it reproduces the angel's closing instruction to the prophet:
 
-{% library(book="the-book-which-tells-the-truth", chapter=3, verse=222) %}
+{% <library book="the-book-which-tells-the-truth" chapter={3} verse={222}> %}
 «But thou, O Daniel, shut up the words, and seal the book, even to the
 time of the end: many shall run to and fro, and knowledge shall be
 increased.» (Daniel, XII-4)
-{% end %}
+{% </library> %}
 
 And the gloss that follows is the canon's entire theory of revelation in
 one sentence: *"These words can in fact be understood only when man has
 reached a sufficient level of scientific knowledge — that is, now"*
-({% libref(book="the-book-which-tells-the-truth", chapter=3, verse=223) %}TBWTT 3:223{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={223}> %}TBWTT 3:223{% </libref> %}).
 Among the signs it lists for "now": *"When the people of Israel recovers
 its country after the long dispersion. The state of Israel was created
 some decades ago, at the same time as the scientific explosion of the
 men of Earth"*
-({% libref(book="the-book-which-tells-the-truth", chapter=3, verse=225) %}TBWTT 3:225{% end %}).
-The {% wiki(slug="apocalypse") %}Apocalypse{% end %}, in the corpus's
+({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={225}> %}TBWTT 3:225{% </libref> %}).
+The {% <wiki slug="apocalypse"> %}Apocalypse{% </wiki> %}, in the corpus's
 usage, is not a catastrophe; it is the Greek *apokalypsis*, the
 unveiling — a period, not an event, in which sealed things are scheduled
 to open.
 
 Now set beside that the self-understanding of the people who owned the
 jars. The Qumran community read scripture through a genre of its own
-invention, the pesher{{ footnote(id="3") }}, and the Habakkuk
+invention, the pesher{{ <footnote id="3" /> }}, and the Habakkuk
 commentary — one of the three scrolls in edh-Dhib's first armful —
 states the hermeneutic outright:
 
@@ -170,15 +170,15 @@ generation. The community believed itself to be that generation; it was
 wrong by nineteen centuries, or — the reading this article exists to
 entertain — its library was addressed, like all its prophets, to a
 final generation it could not know. Either way, the physical fact is
-strange enough to state plainly. {% claim(type="speculative", id="woh-claim-0026") %}A community obsessed with the
+strange enough to state plainly. {% <claim type="speculative" id="woh-claim-0026"> %}A community obsessed with the
 scheduled unsealing of books sealed its own books in jars; the jars
 outlasted the community, its temple, its empire, and its language's
 vowels; and they opened in the first year of an era whose founding text
 quotes, as its charter, the verse about the book sealed until the time
-of the end.{% end %} Daniel again, eight verses later, as the canon quotes him:
+of the end.{% </claim> %} Daniel again, eight verses later, as the canon quotes him:
 *"Go thy way, Daniel: for the words are closed up and sealed till the
 time of the end"*
-({% libref(book="the-book-which-tells-the-truth", chapter=3, verse=226) %}TBWTT 3:226{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={226}> %}TBWTT 3:226{% </libref> %}).
 
 The scrolls did not come back alone, and the companion article documents
 the year-one cluster in full — the bomb, ENIAC, the saucers over Mount
@@ -186,10 +186,10 @@ Rainier, the transistor, and the state of Israel voted into being the
 same week Sukenik carried the War Scroll home from Bethlehem. The canon
 reads that window as an era of unveiling opening in 1945–46, keyed to
 Zephaniah's *"noise of a cry from the fish gate"*
-({% libref(book="zephaniah", chapter=1, verse=10) %}Zephaniah 1:10{% end %})
+({% <libref book="zephaniah" chapter={1} verse={10}> %}Zephaniah 1:10{% </libref> %})
 — *"the passage into the new era of Aquarius… And if you were born in
 1946, it is not by chance"*
-({% libref(book="the-book-which-tells-the-truth", chapter=5, verse=7) %}TBWTT 5:7{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={7}> %}TBWTT 5:7{% </libref> %}).
 A skeptic will answer that history is dense and pattern-hungry readers
 always find constellations, and this page concedes it — its frontmatter
 says `speculative`, not `inferred`. But the wager here is narrower than
@@ -213,7 +213,7 @@ rankings themselves a datum — roughly thirty-six copies of Psalms,
 thirty of Deuteronomy, twenty-one of Isaiah. The centerpiece, from
 edh-Dhib's first three, is the Great Isaiah Scroll: 7.34 meters of
 leather, fifty-four columns, all sixty-six chapters, copied around 125
-BCE{{ footnote(id="8") }} — a complete biblical book a millennium older
+BCE{{ <footnote id="8" /> }} — a complete biblical book a millennium older
 than the codices behind every modern Bible, differing from them in more
 than 2,600 particulars and yet, in substance, the same book. Both
 halves of that sentence mattered. The sameness demolished the
@@ -241,12 +241,12 @@ The caves settled that quarrel empirically. Before the canon there was
 a library — plural texts, plural editions, "a collection of
 authoritative books" not yet "an authoritative collection of books" —
 and the fixing came later, by human committee, exactly as the corpus's
-{% wiki(slug="plurality-of-gods") %}account of the great edit{% end %}
+{% <wiki slug="plurality-of-gods"> %}account of the great edit{% </wiki> %}
 requires. The scrolls even caught the editors in the act. At
-{% libref(book="deuteronomy", chapter=32, verse=8) %}Deuteronomy
-32:8{% end %}, the {% wiki(slug="masoretic-text") %}Masoretic{% end %} text says the Most High divided the nations
+{% <libref book="deuteronomy" chapter={32} verse={8}> %}Deuteronomy
+32:8{% </libref> %}, the {% <wiki slug="masoretic-text"> %}Masoretic{% </wiki> %} text says the Most High divided the nations
 "according to the number of the sons of Israel"; the Cave 4 fragment
-4QDeutj reads *"sons of elohim"*{{ footnote(id="5") }} — the reading
+4QDeutj reads *"sons of elohim"*{{ <footnote id="5" /> }} — the reading
 mainstream scholarship judges original, its replacement an
 "anti-polytheistic alteration" in Tov's phrase. The verse on which the
 divine-council literature, Paul Wallis, Mauro Biglino, and this corpus
@@ -261,13 +261,13 @@ The deeper revelation was not the biblical texts but their shelf-mates,
 because the library kept books the later canons threw away — and kept
 them in bulk.
 
-The {% wiki(slug="book-of-enoch") %}Book of Enoch{% end %}, quoted as scripture in the New Testament's letter of
+The {% <wiki slug="book-of-enoch"> %}Book of Enoch{% </wiki> %}, quoted as scripture in the New Testament's letter of
 Jude and then expelled from every Bible but Ethiopia's, survived at
 Qumran in eleven Aramaic manuscripts (4Q201–212) — more copies than most
 biblical books. The oldest fragments of its Astronomical Book date to
 the early second century BCE, pushing the composition earlier still; in
 them the angel Uriel teaches Enoch the 364-day solar
-calendar{{ footnote(id="4") }} that the whole community lived by.
+calendar{{ <footnote id="4" /> }} that the whole community lived by.
 [Jubilees](/library/book-of-jubilees/), the retelling of Genesis as a
 chronology of forty-nine-year cycles, survived in at least fourteen and
 perhaps sixteen copies — better represented than every biblical book
@@ -276,7 +276,7 @@ Document cites it by title as an authority. The community, Lim notes,
 treated Enoch, Jubilees, and its own rules "likewise as authoritative";
 there was no line where scripture stopped. The corpus of this project,
 which has translated and shelved [Enoch](/library/book-of-enoch/) and
-Jubilees in its own {% wiki(slug="reference-corpus-of-the-raelian-canon") %}library{% end %}
+Jubilees in its own {% <wiki slug="reference-corpus-of-the-raelian-canon"> %}library{% </wiki> %}
 precisely because the tradition's memory is wider than its canon, takes
 the point as vindication of method: the books the councils cut were not
 marginal curiosities. At the tradition's oldest accessible stratum,
@@ -284,16 +284,16 @@ they were the core curriculum.
 
 And what books they are. The Enochic literature is the Hebrew
 tradition's own expansion of
-{% libref(book="genesis", chapter=6, verse=1) %}Genesis 6:1–4{% end %} —
+{% <libref book="genesis" chapter={6} verse={1}> %}Genesis 6:1–4{% </libref> %} —
 the sons of the Elohim who took human wives, the giants who followed,
 the Watchers who taught forbidden arts and were punished for it — the
 seed-text of everything this corpus treats under the
-{% wiki(slug="serpent") %}Serpent{% end %} and the
-{% wiki(slug="adamites") %}Adamite{% end %} narratives, and of the
+{% <wiki slug="serpent"> %}Serpent{% </wiki> %} and the
+{% <wiki slug="adamites"> %}Adamite{% </wiki> %} narratives, and of the
 canon's own statement that the creators *"could mate with the daughters
 of the men they had created in their image and have exceptional children
 by them"*
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=55) %}TBWTT 2:55{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={55}> %}TBWTT 2:55{% </libref> %}).
 Qumran held a further Enochic work the canons lost so thoroughly that
 only Mani's heretics remembered it: the Book of Giants, in about ten
 manuscripts, in which the giant sons of the Watchers — Ohyah, Hahyah,
@@ -317,19 +317,19 @@ child is his. Set aside every interpretive frame and the scene still
 testifies to this: Jews of the Second Temple period found it entirely
 thinkable that a human child might be fathered by the beings from the
 sky, and wrote domestic drama about the possibility. The corpus reads
-{% wiki(slug="noah") %}Noah{% end %} within exactly that world.
+{% <wiki slug="noah"> %}Noah{% </wiki> %} within exactly that world.
 
 ## The scheduled liberation
 
 If one theme organizes the sectarian scrolls, it is time — measured,
 periodized, counted-down time — and here the library's concerns and this
 project's concerns run so parallel that the section can almost write
-itself. The corpus is named for the {% wiki(slug="wheel-of-heaven") %}wheel
-of heaven{% end %}; its chronology runs on
-{% wiki(slug="world-age") %}world ages{% end %} cut from the
-{% wiki(slug="great-year") %}precessional cycle{% end %}; its
-{% wiki(slug="great-return") %}eschatology is a scheduled return{% end %}.
-The Qumran community's chronology ran on jubilees{{ footnote(id="7") }}
+itself. The corpus is named for the {% <wiki slug="wheel-of-heaven"> %}wheel
+of heaven{% </wiki> %}; its chronology runs on
+{% <wiki slug="world-age"> %}world ages{% </wiki> %} cut from the
+{% <wiki slug="great-year"> %}precessional cycle{% </wiki> %}; its
+{% <wiki slug="great-return"> %}eschatology is a scheduled return{% </wiki> %}.
+The Qumran community's chronology ran on jubilees{{ <footnote id="7" /> }}
 cut from a calendar of perfect weeks, and its eschatology was a
 scheduled liberation.
 
@@ -366,18 +366,18 @@ executor:
 >
 > — 11QMelchizedek, applying Psalm 82:1 to Melchizedek (trans. Vermes)
 
-The *elohim* of {% libref(book="psalms", chapter=82, verse=1) %}Psalm
-82{% end %}{{ footnote(id="6") }}, in this pre-Christian Jewish text, is
+The *elohim* of {% <libref book="psalms" chapter={82} verse={1}> %}Psalm
+82{% </libref> %}{{ <footnote id="6" /> }}, in this pre-Christian Jewish text, is
 Melchizedek — a heavenly being who is not Yahweh, who presides in the
 council of the gods, who will "carry out the vengeance of God's
 judgements" against Belial and his spirits, and whose "year of favor"
 (the phrase is lifted from
-{% libref(book="isaiah", chapter=61, verse=2) %}Isaiah 61{% end %}, with
+{% <libref book="isaiah" chapter={61} verse={2}> %}Isaiah 61{% </libref> %}, with
 Melchizedek standing where the text had Yahweh) falls at the end of the
 tenth jubilee, when "atonement shall be made for all the sons of light."
 The corpus's readers will need no help with this. A plurality of
 elohim; named individuals within it holding offices and jurisdictions; a
-{% wiki(slug="council-of-the-eternals") %}council{% end %} that judges; a
+{% <wiki slug="council-of-the-eternals"> %}council{% </wiki> %} that judges; a
 liberation that arrives not when men deserve it but when the count
 completes — the scroll is the divine-council world of the framework,
 written by Hebrew hands a century before Christianity, and it was lying
@@ -386,15 +386,15 @@ Sacrifice — the angelic liturgy in ten copies, where the worshiping
 hosts are called *elohim* and *elim*, "godlike ones," and the cycle
 climaxes before the *merkavah*, the chariot-throne of Ezekiel — the
 liturgy scholarship treats as the seedbed of the later
-{% wiki(slug="hekhalot-literature") %}merkavah mysticism{% end %} the
+{% <wiki slug="hekhalot-literature"> %}merkavah mysticism{% </wiki> %} the
 corpus reads operationally. And in seven manuscripts across five caves
 lay the Aramaic New Jerusalem, in which an angel with a seven-cubit
 measuring reed walks a seer through a city of colossal, exactly
 enumerated dimensions — twelve gates named for the tribes, block after
 uniform block — the direct ancestor of Revelation's measured city and
 the textual family behind this corpus's
-{% wiki(slug="new-jerusalem") %}New Jerusalem{% end %} and
-{% wiki(slug="embassy") %}embassy{% end %} entries: the future arriving
+{% <wiki slug="new-jerusalem"> %}New Jerusalem{% </wiki> %} and
+{% <wiki slug="embassy"> %}embassy{% </wiki> %} entries: the future arriving
 as architecture, specified to the cubit, waiting for its ground.
 
 Mark the divergence too, as this project's discipline requires. The
@@ -430,7 +430,7 @@ understaffing, and the human reluctance to share; the texts, once freed,
 contained nothing any church needed to hide. The scandal was one of
 slowness, not suppression — worth remembering whenever this corpus
 weighs claims of
-{% wiki(slug="military-cover-up-of-exobiology") %}concealment{% end %}
+{% <wiki slug="military-cover-up-of-exobiology"> %}concealment{% </wiki> %}
 elsewhere.
 
 And the unsealing, once begun, did not stop. The entire corpus is now
@@ -440,7 +440,7 @@ forgeries, a caution from the opposite direction; new Greek fragments of
 Zechariah and Nahum came out of the Cave of Horror in 2021, the first in
 sixty years; and in 2025 a Groningen team trained an AI model to redate
 the manuscripts — its builders named it, aptly,
-Enoch{{ footnote(id="8") }} — and began nudging some of the scrolls back
+Enoch{{ <footnote id="8" /> }} — and began nudging some of the scrolls back
 toward their authors' own lifetimes. Books sealed against the time of
 the end keep opening, on a schedule no editor controls.
 
@@ -497,8 +497,8 @@ station opposite, because the war of light and darkness is not
 finished. The corpus holds that the count the covenanters kept is
 still running — on a wheel older than their calendar — and that what
 they awaited under the name of the tenth jubilee is what it awaits
-under the name of the {% wiki(slug="great-return") %}Return{% end %}.
-On that reading, the {% wiki(slug="dead-sea-scrolls") %}Dead Sea Scrolls{% end %} are not merely the era's first
+under the name of the {% <wiki slug="great-return"> %}Return{% </wiki> %}.
+On that reading, the {% <wiki slug="dead-sea-scrolls"> %}Dead Sea Scrolls{% </wiki> %} are not merely the era's first
 great archaeological event. They are year one's first delivery: the
 tradition's sealed mail, postmarked at the fall of the Temple,
 addressed to the time of the end, and opened — early in the morning,
@@ -510,7 +510,7 @@ by a boy with a stone — right on time.
   One](/articles/the-scrolls-that-woke-in-year-one/), the companion
   Explainer — what *happened* to the jars: the discovery, the forty-year
   publication scandal, and the year-one synchronicity in full.
-- The {% wiki(slug="apocalypse") %}Apocalypse{% end %} entry, for the
+- The {% <wiki slug="apocalypse"> %}Apocalypse{% </wiki> %} entry, for the
   full framework treatment of 1945–46 as the opening of the era of
   unveiling, and the [Age of Aquarius](/timeline/age-of-aquarius/)
   chapter of the Timeline for the year-one cluster in its precessional
@@ -518,9 +518,9 @@ by a boy with a stone — right on time.
 - The corpus's [Book of Enoch](/library/book-of-enoch/) and
   [Jubilees](/library/book-of-jubilees/) translations, for the two
   lost books the caves restored to the tradition's core.
-- The {% wiki(slug="plurality-of-gods") %}plurality of gods{% end %}
-  and {% wiki(slug="council-of-the-eternals") %}Council of the
-  Eternals{% end %} entries, for the framework's reading of the
+- The {% <wiki slug="plurality-of-gods"> %}plurality of gods{% </wiki> %}
+  and {% <wiki slug="council-of-the-eternals"> %}Council of the
+  Eternals{% </wiki> %} entries, for the framework's reading of the
   divine-council texts that 4QDeutj and 11QMelchizedek carry in
   ancient form.
 - [The First Mosques Faced Petra, Not

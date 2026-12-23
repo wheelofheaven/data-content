@@ -30,15 +30,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Pueblo caravanero del antiguo norte de Arabia; constructores de Petra; transmisores de la escritura del arameo al árabe"
-homeland = "Sur del Levante y noroeste de Arabia; capital en Petra (Raqmū); centros secundarios en Hegra (Madāʾin Ṣāliḥ), Bosra y otros lugares"
-flourished = "c. siglo IV a. e. c. – 106 e. c. (reino independiente); apogeo bajo Aretas IV (9 a. e. c. – 40 e. c.); anexionado por Roma como Provincia Arabia en el 106 e. c."
-spoken_language = "Una forma temprana del árabe (su «lengua materna»)"
-written_language = "Arameo cursivo (la escritura nabatea) y, más tarde, griego"
-script_legacy = "La escritura aramea nabatea es el antecesor directo del alfabeto árabe moderno: corriente principal, incontrovertido"
-linguistic_argument = "Durie (siguiendo a al-Jallad): el árabe coránico desciende del árabe nabateo —el artículo al-, el rasm y la escritura apuntan todos al antiguo reino nabateo"
-framework_reading = "El medio humano de la hipótesis de Petra y la restauración de la Hanafiyya; un pueblo árabe que escribía en arameo, lo que sitúa las raíces lingüísticas del islam en el entorno arameo-abrahámico"
-distinguished_from = "Los beduinos del Hiyaz (cuyo dialecto los filólogos medievales buscaron erróneamente como fuente del Corán); los «árabes» genéricos; los pueblos posteriores de escritura árabe"
+rows = [
+    ["type", "Pueblo caravanero del antiguo norte de Arabia; constructores de Petra; transmisores de la escritura del arameo al árabe"],
+    ["homeland", "Sur del Levante y noroeste de Arabia; capital en Petra (Raqmū); centros secundarios en Hegra (Madāʾin Ṣāliḥ), Bosra y otros lugares"],
+    ["flourished", "c. siglo IV a. e. c. – 106 e. c. (reino independiente); apogeo bajo Aretas IV (9 a. e. c. – 40 e. c.); anexionado por Roma como Provincia Arabia en el 106 e. c."],
+    ["spoken_language", "Una forma temprana del árabe (su «lengua materna»)"],
+    ["written_language", "Arameo cursivo (la escritura nabatea) y, más tarde, griego"],
+    ["script_legacy", "La escritura aramea nabatea es el antecesor directo del alfabeto árabe moderno: corriente principal, incontrovertido"],
+    ["linguistic_argument", "Durie (siguiendo a al-Jallad): el árabe coránico desciende del árabe nabateo —el artículo al-, el rasm y la escritura apuntan todos al antiguo reino nabateo"],
+    ["framework_reading", "El medio humano de la hipótesis de Petra y la restauración de la Hanafiyya; un pueblo árabe que escribía en arameo, lo que sitúa las raíces lingüísticas del islam en el entorno arameo-abrahámico"],
+    ["distinguished_from", "Los beduinos del Hiyaz (cuyo dialecto los filólogos medievales buscaron erróneamente como fuente del Corán); los «árabes» genéricos; los pueblos posteriores de escritura árabe"],
+]
 +++
 
 **Los nabateos** (arameo nabateo <span class="arabic">נבטו</span> *Nabaṭu*; griego <span class="arabic">Ναβαταῖοι</span> *Nabataîoi*; árabe <span class="arabic">ٱلْأَنْبَاط</span> *al-Anbāṭ*) fueron un antiguo pueblo del norte de Arabia que construyó un próspero reino de comercio caravanero por el sur del Levante y el noroeste de Arabia, con su capital excavada en la roca en [Petra](../petra/). En el marco Wheel of Heaven se los aborda principalmente como el **medio humano y lingüístico** a través del cual discurren la hipótesis de Petra y la restauración de la [Hanafiyya](../hanafiyya/): un pueblo arabófono cuya lengua *escrita* era el arameo, y cuya escritura aramea cursiva se convirtió en el alfabeto en el que finalmente se escribió el Corán. Ese último hecho —la escritura nabatea como antecesora de la escritura árabe— pertenece a la corriente principal y es incontrovertido. Las conclusiones que algunos construyen sobre él acerca de los orígenes del islam no lo son, y la entrada mantiene ambas cosas separadas.
@@ -71,7 +73,7 @@ El argumento aborda dos problemas de larga data en la búsqueda del dialecto ori
 
 La resolución de Durie, sobre los datos de al-Jallad, es que ambos problemas se disuelven si el árabe coránico desciende del **árabe nabateo** en lugar de un dialecto beduino hiyazí. Los nabateos hablaban árabe pero escribían en arameo, de modo que su *árabe* dejó pocas inscripciones bajo su propio nombre; sin embargo, allí donde el artículo *al-* sí aparece en el registro preislámico, una parte significativa de esas inscripciones está en escritura nabatea, y el *rasm* nabateo (esqueleto consonántico) concuerda frecuente y convincentemente con el Corán. En palabras de al-Jallad, la escritura aramea de los nabateos «proyecta una clara sombra árabe».
 
-El propio Durie señala una tensión genuina que el corpus no debería disimular: el Corán 14:4 afirma que todo mensajero fue enviado «en la lengua de su pueblo», y si la lengua del Corán es nabatea en su carácter, resulta, por admisión del propio Durie, «difícil ver cómo esto pudo haber sido La Meca» en el Hiyaz, cuyo dialecto difería. La primera solución que Durie propone —que la extensa red comercial nabatea difundió hacia el sur un árabe como lengua franca— finalmente la pone en duda. Es precisamente esta tensión sin resolver la que Gibson resuelve reubicando la ciudad santa del Corán al norte, en [Petra](../petra/) —haciendo que el argumento lingüístico y el argumento arqueológico (de la quibla) se sostengan mutuamente. {% claim(type="speculative", id="woh-claim-0024") %}El corpus señala que se trata de una *convergencia de dos argumentos disputados*, lo que refuerza la hipótesis sin zanjarla.{% end %}
+El propio Durie señala una tensión genuina que el corpus no debería disimular: el Corán 14:4 afirma que todo mensajero fue enviado «en la lengua de su pueblo», y si la lengua del Corán es nabatea en su carácter, resulta, por admisión del propio Durie, «difícil ver cómo esto pudo haber sido La Meca» en el Hiyaz, cuyo dialecto difería. La primera solución que Durie propone —que la extensa red comercial nabatea difundió hacia el sur un árabe como lengua franca— finalmente la pone en duda. Es precisamente esta tensión sin resolver la que Gibson resuelve reubicando la ciudad santa del Corán al norte, en [Petra](../petra/) —haciendo que el argumento lingüístico y el argumento arqueológico (de la quibla) se sostengan mutuamente. {% <claim type="speculative" id="woh-claim-0024"> %}El corpus señala que se trata de una *convergencia de dos argumentos disputados*, lo que refuerza la hipótesis sin zanjarla.{% </claim> %}
 
 ### Luxenberg y la lectura siro-aramea
 

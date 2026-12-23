@@ -29,18 +29,20 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Figura bíblica; principal socio humano de la facción exiliada de Lucifer en la operación de preservación del arca"
-hebrew_name = "נֹחַ (Noaḥ, «descanso, consuelo»)"
-biblical_dating = "Era de Géminis en la cronología del corpus (c. 6.690 a. e. c.); las cronologías tradicionales del Génesis sitúan el diluvio entre c. 2300 y c. 3000 a. e. c. en los marcos de Ussher y de la Septuaginta"
-principal_source = "*El libro que dice la verdad* (Vorilhon, 1974), sección «El diluvio»; consolidado en *Mensaje de los Diseñadores* (2005)"
-mesopotamian_counterparts = "Ziusudra (sumerio), Atra-ḫasīs y Utnapishtim (acadio): la figura del superviviente del diluvio que reelabora el relato del Génesis"
-ark_reading = "*Tevah* hebreo (un cofre sellado, no un barco); leída como una nave blindada «elevada por encima de la tierra» (Génesis 7:17) cuya carga eran muestras genéticas y no parejas físicas de animales"
-post_flood_covenant = "Leída como un acuerdo privado entre los creadores exiliados presentes en la Tierra y la familia de Noé (Génesis 9), distinto del Consejo del planeta de origen, cuya sorpresa ante Babel muestra su separación"
-distinguished_from = "La lectura dominante del remanente justo; la lectura de crítica de fuentes de la hipótesis documentaria; la lectura creacionista de la Tierra joven de un diluvio global literal"
+rows = [
+    ["type", "Figura bíblica; principal socio humano de la facción exiliada de Lucifer en la operación de preservación del arca"],
+    ["hebrew_name", "נֹחַ (Noaḥ, «descanso, consuelo»)"],
+    ["biblical_dating", "Era de Géminis en la cronología del corpus (c. 6.690 a. e. c.); las cronologías tradicionales del Génesis sitúan el diluvio entre c. 2300 y c. 3000 a. e. c. en los marcos de Ussher y de la Septuaginta"],
+    ["principal_source", "*El libro que dice la verdad* (Vorilhon, 1974), sección «El diluvio»; consolidado en *Mensaje de los Diseñadores* (2005)"],
+    ["mesopotamian_counterparts", "Ziusudra (sumerio), Atra-ḫasīs y Utnapishtim (acadio): la figura del superviviente del diluvio que reelabora el relato del Génesis"],
+    ["ark_reading", "*Tevah* hebreo (un cofre sellado, no un barco); leída como una nave blindada «elevada por encima de la tierra» (Génesis 7:17) cuya carga eran muestras genéticas y no parejas físicas de animales"],
+    ["post_flood_covenant", "Leída como un acuerdo privado entre los creadores exiliados presentes en la Tierra y la familia de Noé (Génesis 9), distinto del Consejo del planeta de origen, cuya sorpresa ante Babel muestra su separación"],
+    ["distinguished_from", "La lectura dominante del remanente justo; la lectura de crítica de fuentes de la hipótesis documentaria; la lectura creacionista de la Tierra joven de un diluvio global literal"],
+]
 +++
 
 **Noah** (Hebrew נֹחַ, *Noaḥ*, "rest" or "comfort") is the flood-survivor
-patriarch of {% wiki(slug="genesis") %}Genesis{% end %} 5–9: the man instructed
+patriarch of {% <wiki slug="genesis"> %}Genesis{% </wiki> %} 5–9: the man instructed
 to build an ark, preserve a remnant of life through a world-destroying
 cataclysm, and repopulate the earth afterward. In the Wheel of Heaven framework
 he is read as an Eden-lineage human — the on-the-ground partner of the exiled
@@ -105,11 +107,11 @@ The framework takes the Genesis account as a compressed, partly misremembered
 record of a real event and reads its details operationally, following the
 articulation in *The Book Which Tells the Truth*.
 
-**The flood as a Council-ordered strike.** {% claim(type="framework", id="woh-claim-0010") %}On the canon's reading the cataclysm
+**The flood as a Council-ordered strike.** {% <claim type="framework" id="woh-claim-0010"> %}On the canon's reading the cataclysm
 was not weather but a deliberate military action: the home-world
 [Council of the Eternals](../council-of-the-eternals/) resolved to destroy the
 antediluvian [Eden](../eden/) civilisation that had grown up on Earth under the
-continuing tutelage of the exiled creators.{% end %} The Genesis 7:11 imagery — the
+continuing tutelage of the exiled creators.{% </claim> %} The Genesis 7:11 imagery — the
 "fountains of the great deep" broken up, the "windows of heaven" opened — is read
 as the mechanical signature of high-energy weapons rather than as
 meteorological metaphor, and the 150-day interval (Genesis 7:24) as the interval

@@ -28,16 +28,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "신화 연구를 위한 클로드 레비스트로스의 구조인류학적 방법의 기술적 분석 단위; 문화 횡단적으로 되풀이되는 신화 모티프를 가리키는 더 넓은 대중적 용어이기도 함"
-coined_by = "클로드 레비스트로스(1908-2009), 프랑스의 구조인류학자"
-principal_articulation = "레비스트로스, 'The Structural Study of Myth'(*Journal of American Folklore*, 1955), *구조인류학*(1958)에 수록; *신화학*(전 4권, 1964-1971)에 걸쳐 발전됨"
-linguistic_analogy = "신화소 : 신화 :: 음소 : 언어; 신화소는 고립된 내용이 아니라 관계적 단위임"
-principal_methodology = "이본 횡단 분석: 여러 문화적 환경에서 한 신화의 여러 이본을 모으고, 되풀이되는 관계적 요소(신화소)를 찾아내어, 근저의 구조적 관계(대개 이항 대립과 그 매개)를 드러내도록 열로 배열함"
-canonical_example = "'The Structural Study of Myth'에서 네 열로 분석한 오이디푸스 신화: (1) 과대평가된 친족 관계; (2) 과소평가된 친족 관계; (3) 인간의 토착적 기원의 부정; (4) 인간의 토착적 기원의 지속"
-broader_popular_usage = "여러 문화에 나타나는 모든 반복적 서사 요소 — 모티프, 인물 유형, 서사 패턴; 이 용법에서는 '신화 모티프'와 사실상 바꿔 쓸 수 있음"
-corpus_position = "엄밀한 레비스트로스적 의미와 더 넓은 대중적 의미를 모두 다룸; 코퍼스의 방법론적 원칙은 단일한 방법론 학파가 아니라 문화 횡단적 패턴 인식에 있음; 신화소 개념은 더 넓은 비교신화학 작업 안의 여러 도구 가운데 하나"
-distinguished_from = "모티프(스티스 톰프슨의 더 넓은 목록화 개념); 설화 유형(아르네-톰프슨-우터의 서사 유형 개념); 원형(융의 심리적 패턴 개념); 서사 기능(프로프의 서사 구조 개념); 서사소(유진 도프먼의 평행적 서사학 개념)"
-status_in_framework = "더 넓은 비교신화학 작업 안의 방법론적 기술 용어; 더 넓은 학문적 논의는 [비교신화학](../comparative-mythology/) 항목과 교차 참조"
+rows = [
+    ["type", "신화 연구를 위한 클로드 레비스트로스의 구조인류학적 방법의 기술적 분석 단위; 문화 횡단적으로 되풀이되는 신화 모티프를 가리키는 더 넓은 대중적 용어이기도 함"],
+    ["coined_by", "클로드 레비스트로스(1908-2009), 프랑스의 구조인류학자"],
+    ["principal_articulation", "레비스트로스, 'The Structural Study of Myth'(*Journal of American Folklore*, 1955), *구조인류학*(1958)에 수록; *신화학*(전 4권, 1964-1971)에 걸쳐 발전됨"],
+    ["linguistic_analogy", "신화소 : 신화 :: 음소 : 언어; 신화소는 고립된 내용이 아니라 관계적 단위임"],
+    ["principal_methodology", "이본 횡단 분석: 여러 문화적 환경에서 한 신화의 여러 이본을 모으고, 되풀이되는 관계적 요소(신화소)를 찾아내어, 근저의 구조적 관계(대개 이항 대립과 그 매개)를 드러내도록 열로 배열함"],
+    ["canonical_example", "'The Structural Study of Myth'에서 네 열로 분석한 오이디푸스 신화: (1) 과대평가된 친족 관계; (2) 과소평가된 친족 관계; (3) 인간의 토착적 기원의 부정; (4) 인간의 토착적 기원의 지속"],
+    ["broader_popular_usage", "여러 문화에 나타나는 모든 반복적 서사 요소 — 모티프, 인물 유형, 서사 패턴; 이 용법에서는 '신화 모티프'와 사실상 바꿔 쓸 수 있음"],
+    ["corpus_position", "엄밀한 레비스트로스적 의미와 더 넓은 대중적 의미를 모두 다룸; 코퍼스의 방법론적 원칙은 단일한 방법론 학파가 아니라 문화 횡단적 패턴 인식에 있음; 신화소 개념은 더 넓은 비교신화학 작업 안의 여러 도구 가운데 하나"],
+    ["distinguished_from", "모티프(스티스 톰프슨의 더 넓은 목록화 개념); 설화 유형(아르네-톰프슨-우터의 서사 유형 개념); 원형(융의 심리적 패턴 개념); 서사 기능(프로프의 서사 구조 개념); 서사소(유진 도프먼의 평행적 서사학 개념)"],
+    ["status_in_framework", "더 넓은 비교신화학 작업 안의 방법론적 기술 용어; 더 넓은 학문적 논의는 [비교신화학](../comparative-mythology/) 항목과 교차 참조"],
+]
 +++
 
 **Mytheme** is, in its strict technical sense, the principal analytical unit of **Claude Lévi-Strauss**'s structural-anthropological method for the study of myth. Lévi-Strauss articulated the concept principally in "The Structural Study of Myth" (*Journal of American Folklore*, 1955; subsequently incorporated as chapter eleven of *Structural Anthropology*, 1958) and developed it across the four-volume *Mythologiques* (1964-1971).

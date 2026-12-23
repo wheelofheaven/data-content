@@ -26,25 +26,27 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "數字象徵概念；啟示錄 13:18 的 666 被解讀為從創造到取得核能門檻之間的人類世代數"
-value = "666 (Indo-Arabic numeral); χξϛ (Greek isopsephic representation: chi 600 + xi 60 + stigma 6); שש מאות ששים ושש (Hebrew transliteration)"
-principal_source = "啟示錄 13:18（來源文本）；《歡迎外星人》（沃里隆，1979）與《來自設計者的訊息》（2005）——語料的主要詮釋；*timeline.epub*——「完成之人類」的補充修訂"
-core_articulation = "666 = 從最初伊甸實驗室的創造到 1945 年取得核能門檻之間的人類世代數；正典（LWTE-2:208–209）將最初的人類置於「約 13,000 年前」，並計算 666 × 20 = 13,320 年；西元前 11,375 年這一日期（1945 − 13,320）及其接近處女座—獅子座交界的定位，是語料自己的計算，而非正典的"
-mathematical_features = "三角形數（T₃₆ = 666）；前七個質數的平方和（2² + 3² + 5² + 7² + 11² + 13² + 17² = 666）；哈沙德數（可被其各位數字之和整除）"
-precessional_calculation = "13,320 年 ÷ 每個大月 2,160 年 = 6.166 個大月；接近半個大年（12,960 年，恰為六個大月），多出 360 年；從創造到啟示的軌跡橫跨約半個歲差週期"
-distinguished_from = "主流的尼祿·凱撒字母數值讀法（愛任紐及其後的學術傳統）；616 異文（第 115 號蒲草紙）；宗教改革時期以教宗為獸的讀法；當代政治人物的對號入座；陰謀論式的獸印讀法"
-parallel_traditions = "Hebrew gematria tradition; Greek isopsephy tradition; Sanskrit-Indian numerical-symbolic traditions; Chinese numerical-symbolic traditions; Mesoamerican calendrical-numerical traditions; various indigenous numerical-symbolic traditions"
-status_in_framework = "語料西元前 11,375 年創造日期及其歲差年表的基礎年代—數學錨點"
-principal_corpus_treatment = "《歡迎外星人》（沃里隆，1979），〈最終核浩劫的啟示〉一節；《來自設計者的訊息》（2005）；*timeline.epub*——「完成之人類」的補充修訂"
+rows = [
+    ["type", "數字象徵概念；啟示錄 13:18 的 666 被解讀為從創造到取得核能門檻之間的人類世代數"],
+    ["value", "666 (Indo-Arabic numeral); χξϛ (Greek isopsephic representation: chi 600 + xi 60 + stigma 6); שש מאות ששים ושש (Hebrew transliteration)"],
+    ["principal_source", "啟示錄 13:18（來源文本）；《歡迎外星人》（沃里隆，1979）與《來自設計者的訊息》（2005）——語料的主要詮釋；*timeline.epub*——「完成之人類」的補充修訂"],
+    ["core_articulation", "666 = 從最初伊甸實驗室的創造到 1945 年取得核能門檻之間的人類世代數；正典（LWTE-2:208–209）將最初的人類置於「約 13,000 年前」，並計算 666 × 20 = 13,320 年；西元前 11,375 年這一日期（1945 − 13,320）及其接近處女座—獅子座交界的定位，是語料自己的計算，而非正典的"],
+    ["mathematical_features", "三角形數（T₃₆ = 666）；前七個質數的平方和（2² + 3² + 5² + 7² + 11² + 13² + 17² = 666）；哈沙德數（可被其各位數字之和整除）"],
+    ["precessional_calculation", "13,320 年 ÷ 每個大月 2,160 年 = 6.166 個大月；接近半個大年（12,960 年，恰為六個大月），多出 360 年；從創造到啟示的軌跡橫跨約半個歲差週期"],
+    ["distinguished_from", "主流的尼祿·凱撒字母數值讀法（愛任紐及其後的學術傳統）；616 異文（第 115 號蒲草紙）；宗教改革時期以教宗為獸的讀法；當代政治人物的對號入座；陰謀論式的獸印讀法"],
+    ["parallel_traditions", "Hebrew gematria tradition; Greek isopsephy tradition; Sanskrit-Indian numerical-symbolic traditions; Chinese numerical-symbolic traditions; Mesoamerican calendrical-numerical traditions; various indigenous numerical-symbolic traditions"],
+    ["status_in_framework", "語料西元前 11,375 年創造日期及其歲差年表的基礎年代—數學錨點"],
+    ["principal_corpus_treatment", "《歡迎外星人》（沃里隆，1979），〈最終核浩劫的啟示〉一節；《來自設計者的訊息》（2005）；*timeline.epub*——「完成之人類」的補充修訂"],
+]
 +++
 
 **The Number of Man** is the value **666** — written in the Greek of Revelation
 13:18 as χξϛ — that the seer calls "the number of the beast." In the Wheel of
 Heaven framework, following Claude Vorilhon (Raël)'s reading in *Let Us Welcome
-the Extra-Terrestrials* (1979), {% claim(type="framework", id="woh-claim-0050") %}it is taken not as a cipher hiding a name but as
+the Extra-Terrestrials* (1979), {% <claim type="framework" id="woh-claim-0050"> %}it is taken not as a cipher hiding a name but as
 a literal count: the number of human generations that will have lived on Earth
 between the creation of the first finalized humans in the [Elohim](../elohim/)'s
-laboratories and the moment humanity first turned nuclear energy to destruction.{% end %}
+laboratories and the moment humanity first turned nuclear energy to destruction.{% </claim> %}
 At roughly twenty years to a generation, 666 generations span some 13,320 years,
 and counting back from the atomic threshold of 1945 — the corpus's arithmetic,
 not the canon's — places that first creation near the Virgo–Leo precessional

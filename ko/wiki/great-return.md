@@ -29,26 +29,28 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "엘로힘의 지구 공식 도착으로 기대되는 사건; 틀의 정점을 이루는 종말론적 사건"
-designation_origin = "*Intelligent Design: Messages from the Designers*에 보존된 1997년 12월 13일의 \"엘로힘의 메시지\"에서 특정하게 명명됨"
-preconditions = "(1) 도착을 바라는 인류의 진정한 소망; (2) 고도의 지식을 책임 있게 받을 수 있는 통합과 지혜의 증명; (3) 중립 지역에 대사관(\"제3 성전\") 건설; (4) 인간 군대로부터의 안전 보장"
-knowledge_transfer = "약 25,000년 분량의 과학 지식으로, 현재 인류의 기술 역량과 엘로힘의 역량 사이의 격차에 해당함"
-embassy_location = "처음에는 이스라엘(가급적 예루살렘 지역)에 제안되었으나, 약 1990년부터 2015년 사이에 일곱 차례의 공식 토지 요청이 이스라엘 당국에 의해 거부되었습니다. 2015년 8월 6일, 보릴롱을 통해 전해진 메시지는 이스라엘에 대한 엘로힘의 보호가 철회되었다고 선언했으며, 이후의 제안에는 팔레스타인 자치정부 지역과 다른 장소들이 포함되었습니다"
-comparative_eschatology = "코퍼스는 유사성의 차원에서 유대교의 마시아흐, 그리스도교의 파루시아, 이슬람의 마흐디와 이사의 재림, 불교의 미륵, 힌두교의 칼키, 조로아스터교의 사오시안트, 도교의 이홍(李弘), 그리고 더 넓은 문화 간 종말론적 구세주 패턴과 비교합니다"
-chronological_placement = "이 체계는 대귀환을 물병자리 시대에 두며, 현대(21세기 초)를 과도기로 봅니다. 시기는 고정된 날짜가 아니라 전제 조건에 달린 것으로 다룹니다"
-primary_sources = "보릴롱, *Le Livre qui dit la vérité*(1974); *Les extra-terrestres m'ont emmené sur leur planète*(1976); 메시지 모음, 특히 1997년 12월 13일의 메시지; 더 넓은 라엘리안 운동의 출판 기록"
-framework_significance = "코퍼스 체계의 정점이 되는 사건. 지구에서의 엘로힘 프로젝트가 지향하는 순간이자 황금시대의 개막"
+rows = [
+    ["type", "엘로힘의 지구 공식 도착으로 기대되는 사건; 틀의 정점을 이루는 종말론적 사건"],
+    ["designation_origin", "*Intelligent Design: Messages from the Designers*에 보존된 1997년 12월 13일의 \"엘로힘의 메시지\"에서 특정하게 명명됨"],
+    ["preconditions", "(1) 도착을 바라는 인류의 진정한 소망; (2) 고도의 지식을 책임 있게 받을 수 있는 통합과 지혜의 증명; (3) 중립 지역에 대사관(\"제3 성전\") 건설; (4) 인간 군대로부터의 안전 보장"],
+    ["knowledge_transfer", "약 25,000년 분량의 과학 지식으로, 현재 인류의 기술 역량과 엘로힘의 역량 사이의 격차에 해당함"],
+    ["embassy_location", "처음에는 이스라엘(가급적 예루살렘 지역)에 제안되었으나, 약 1990년부터 2015년 사이에 일곱 차례의 공식 토지 요청이 이스라엘 당국에 의해 거부되었습니다. 2015년 8월 6일, 보릴롱을 통해 전해진 메시지는 이스라엘에 대한 엘로힘의 보호가 철회되었다고 선언했으며, 이후의 제안에는 팔레스타인 자치정부 지역과 다른 장소들이 포함되었습니다"],
+    ["comparative_eschatology", "코퍼스는 유사성의 차원에서 유대교의 마시아흐, 그리스도교의 파루시아, 이슬람의 마흐디와 이사의 재림, 불교의 미륵, 힌두교의 칼키, 조로아스터교의 사오시안트, 도교의 이홍(李弘), 그리고 더 넓은 문화 간 종말론적 구세주 패턴과 비교합니다"],
+    ["chronological_placement", "이 체계는 대귀환을 물병자리 시대에 두며, 현대(21세기 초)를 과도기로 봅니다. 시기는 고정된 날짜가 아니라 전제 조건에 달린 것으로 다룹니다"],
+    ["primary_sources", "보릴롱, *Le Livre qui dit la vérité*(1974); *Les extra-terrestres m'ont emmené sur leur planète*(1976); 메시지 모음, 특히 1997년 12월 13일의 메시지; 더 넓은 라엘리안 운동의 출판 기록"],
+    ["framework_significance", "코퍼스 체계의 정점이 되는 사건. 지구에서의 엘로힘 프로젝트가 지향하는 순간이자 황금시대의 개막"],
+]
 +++
 
 **The Great Return** is the Wheel of Heaven framework's name for the anticipated
 official arrival of the [Elohim](../elohim/) on Earth — the event the Raëlian
 source material is oriented toward, and the moment the corpus reads its
-comparative work as pointing to. {% claim(type="framework", id="woh-claim-0015") %}In the source material the return is not
+comparative work as pointing to. {% <claim type="framework" id="woh-claim-0015"> %}In the source material the return is not
 unconditional. Humanity must want it; must show enough unification and wisdom to
 receive advanced knowledge without misusing it; must build the
 [Embassy](../embassy/) — also called the [Third Temple](../third-temple/) — on
 neutral ground in a country with a mild climate; and must guarantee that the
-Elohim's craft will not be met by military force.{% end %} When those conditions are met,
+Elohim's craft will not be met by military force.{% </claim> %} When those conditions are met,
 the source material promises a transfer of roughly 25,000 years of scientific
 knowledge from the Elohim to the humanity they created.
 

@@ -26,14 +26,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "דיסציפלינה הנדסית המוחלת על מערכות חיות"
-parent_field = "הנדסת חיים"
-sister_fields = "הנדסה גנטית; גנומיקה סינתטית; קסנוביולוגיה"
-distinguishing_feature = "פרקטיקה של דיסציפלינה הנדסית (תקנון, מודולריות, הפשטה, מחזורי תכנון–בנייה–בדיקה) המוחלת על מערכות ביולוגיות"
-foundational_milestones = "הרפרסילטור (אלוביץ ולייבלר, 2000); המתג הגנטי הדו־מצבי (גרדנר, קנטור וקולינס, 2000); הסינתזה הראשונה של גנום נגיפי (וימר, 2002); תקן BioBricks ומאגר החלקים הביולוגיים התקניים (נייט, 2003); iGEM (2004); ארטמיסינין חצי־סינתטי (קיסלינג ועמיתיו, 2005 ואילך); JCVI-syn1.0 (2010)"
-key_techniques = "תכנון מעגלים גנטיים; הנדסת מסלולים מטבוליים; הנדסת חלבונים (תכנון רציונלי ואבולוציה מכוונת); מערכות תגובה נטולות תאים; בניית מעגלים מבוססת CRISPR"
-current_status = "דיסציפלינה מדעית פעילה; יישום מסחרי בתרופות, במזון, בחומרים ובכימיקלים תעשייתיים; ענף תעשייה של מיליארדי דולרים"
-framework_significance = "הדיסציפלינה שאוצר המילים והשיטות ההנדסיים שלה תואמים באופן הישיר ביותר את התיאור המבצעי של עבודת האלוהים בחומר המקור הראלי"
+rows = [
+    ["type", "דיסציפלינה הנדסית המוחלת על מערכות חיות"],
+    ["parent_field", "הנדסת חיים"],
+    ["sister_fields", "הנדסה גנטית; גנומיקה סינתטית; קסנוביולוגיה"],
+    ["distinguishing_feature", "פרקטיקה של דיסציפלינה הנדסית (תקנון, מודולריות, הפשטה, מחזורי תכנון–בנייה–בדיקה) המוחלת על מערכות ביולוגיות"],
+    ["foundational_milestones", "הרפרסילטור (אלוביץ ולייבלר, 2000); המתג הגנטי הדו־מצבי (גרדנר, קנטור וקולינס, 2000); הסינתזה הראשונה של גנום נגיפי (וימר, 2002); תקן BioBricks ומאגר החלקים הביולוגיים התקניים (נייט, 2003); iGEM (2004); ארטמיסינין חצי־סינתטי (קיסלינג ועמיתיו, 2005 ואילך); JCVI-syn1.0 (2010)"],
+    ["key_techniques", "תכנון מעגלים גנטיים; הנדסת מסלולים מטבוליים; הנדסת חלבונים (תכנון רציונלי ואבולוציה מכוונת); מערכות תגובה נטולות תאים; בניית מעגלים מבוססת CRISPR"],
+    ["current_status", "דיסציפלינה מדעית פעילה; יישום מסחרי בתרופות, במזון, בחומרים ובכימיקלים תעשייתיים; ענף תעשייה של מיליארדי דולרים"],
+    ["framework_significance", "הדיסציפלינה שאוצר המילים והשיטות ההנדסיים שלה תואמים באופן הישיר ביותר את התיאור המבצעי של עבודת האלוהים בחומר המקור הראלי"],
+]
 +++
 
 **Synthetic biology** is the engineering-discipline branch of contemporary [life engineering](../life-engineering/). It applies engineering methods — standardisation, modularity, abstraction, characterisation, and design–build–test cycles — to the construction of biological systems with predetermined properties. The field is distinguished from older [genetic engineering](../genetic-engineering/), which it overlaps and extends, by its programmatic commitment to genuine engineering-discipline practice rather than the case-by-case empirical approach that characterised most pre-2000 biological-modification work; and from [synthetic genomics](../synthetic-genomics/), which it overlaps and includes, by its concern with sub-systems and components in addition to complete genomes.
@@ -286,7 +288,7 @@ The corpus's reading of synthetic biology sits within a broader landscape of how
 
 The mainstream scientific reading of synthetic biology treats the field as a contemporary engineering discipline with substantial scientific and commercial potential but without metaphysical or theological implications. The field is interpreted within the standard scientific worldview: living systems are products of evolution, the engineering of living systems is a contemporary human capability with practical implications, and the broader questions of meaning are not within the field's scope. This is the reading adopted by essentially all of the scientific literature on the field and is the framework against which any alternative reading must be measured.
 
-The corpus's reading does not contest the mainstream scientific reading's accuracy at the level of empirical facts; the field is what the mainstream literature describes it as. What the corpus's reading contests is the interpretive frame within which those facts are placed. {% claim(type="inferred", id="woh-claim-0065") %}The corpus reads the contemporary emergence of synthetic biology as the present-day local instance of a capability the source material attributes to a non-terrestrial civilisation in deep antiquity{% end %}; the mainstream scientific reading treats the contemporary emergence as the autonomous achievement of contemporary human science. The two readings are not necessarily contradictory at the level of empirical fact but are substantially different at the level of interpretive significance.
+The corpus's reading does not contest the mainstream scientific reading's accuracy at the level of empirical facts; the field is what the mainstream literature describes it as. What the corpus's reading contests is the interpretive frame within which those facts are placed. {% <claim type="inferred" id="woh-claim-0065"> %}The corpus reads the contemporary emergence of synthetic biology as the present-day local instance of a capability the source material attributes to a non-terrestrial civilisation in deep antiquity{% </claim> %}; the mainstream scientific reading treats the contemporary emergence as the autonomous achievement of contemporary human science. The two readings are not necessarily contradictory at the level of empirical fact but are substantially different at the level of interpretive significance.
 
 ### The transhumanist and futurist readings
 

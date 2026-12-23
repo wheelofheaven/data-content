@@ -25,15 +25,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "生物(とりわけ人間)を、そのままでは生存に適さない環境で生き延びられるよう改変する、思弁から工学へと移りつつある実践"
-coined_by = "ジェイムズ・ブリッシュ(1921〜1975年)、アメリカのSF作家。1952〜1957年に発表され『*The Seedling Stars*』(ノーム・プレス、1957年)にまとめられた作品群で"
-etymology = "ギリシア語 *pan*(「すべて」)+ *tropē*(「転回、変化」)。字義は「すべてを転じる」または「どこにでも適合するように変わること」"
-contrast_concept = "[テラフォーミング](../terraforming/)――環境を生物に適合するよう改変すること。同じ時期に造語された(ジャック・ウィリアムソン、*Astounding* 1942年)"
-contemporary_research = "ワイル・コーネル医科大学のクリストファー・メイソンによる、クマムシのDNAで改変したヒト細胞の研究(2016年以降)。深宇宙の放射線耐性のための「意志による進化」をめぐる、NASAと関係するより広い文献。*Acta Astronautica*、*Astrobiology*、*Oncotarget*、*Frontiers in Physiology* その他の宇宙医学誌における現代の議論"
-principal_target_environments = "火星(低重力、希薄なCO₂大気、高放射線)。深宇宙の航行(銀河宇宙線、微小重力)。月(より低い重力、大気なし、月の塵の危険)。エウロパ、エンケラドゥスその他の海洋天体(地下の水環境)。より広い太陽系外惑星の状況"
-principal_modification_targets = "放射線耐性(クマムシのDsupタンパク質、メラニン経路、DNA修復の強化)。低重力下での骨密度の維持。筋肉の維持。心血管系の適応。温度耐性(極限環境生物に由来する不凍タンパク質、好熱性酵素)。大気耐性(代替の酸素運搬体、CO₂耐性)"
-framework_position = "この枠組みは人類そのものを、エロヒムによるパントロピー的工学作業の産物として読む――人間はエロヒムの生物学的な姿に似せて造られつつ、地球の特定の条件に適応させられた。創世記1:26〜27はこのパントロピー的起源についての実際的内容を保存している。合成生物学、合成ゲノミクス、生命工学に関するコーパスのより広い作業が、この実際的読解の技術的文脈を提供する"
-relationship_to_terraforming = "パントロピーとテラフォーミングは地球外居住への二つの主要なアプローチである:パントロピーは生物を改変し、テラフォーミングは環境を改変する。この枠組みは地球プロジェクトが両方を含んでいたと読む――第三日(ヨーム)の大陸工学はテラフォーミング作業、第五〜六日(ヤミーム)の生物学的合成はパントロピー作業である"
+rows = [
+    ["type", "生物(とりわけ人間)を、そのままでは生存に適さない環境で生き延びられるよう改変する、思弁から工学へと移りつつある実践"],
+    ["coined_by", "ジェイムズ・ブリッシュ(1921〜1975年)、アメリカのSF作家。1952〜1957年に発表され『*The Seedling Stars*』(ノーム・プレス、1957年)にまとめられた作品群で"],
+    ["etymology", "ギリシア語 *pan*(「すべて」)+ *tropē*(「転回、変化」)。字義は「すべてを転じる」または「どこにでも適合するように変わること」"],
+    ["contrast_concept", "[テラフォーミング](../terraforming/)――環境を生物に適合するよう改変すること。同じ時期に造語された(ジャック・ウィリアムソン、*Astounding* 1942年)"],
+    ["contemporary_research", "ワイル・コーネル医科大学のクリストファー・メイソンによる、クマムシのDNAで改変したヒト細胞の研究(2016年以降)。深宇宙の放射線耐性のための「意志による進化」をめぐる、NASAと関係するより広い文献。*Acta Astronautica*、*Astrobiology*、*Oncotarget*、*Frontiers in Physiology* その他の宇宙医学誌における現代の議論"],
+    ["principal_target_environments", "火星(低重力、希薄なCO₂大気、高放射線)。深宇宙の航行(銀河宇宙線、微小重力)。月(より低い重力、大気なし、月の塵の危険)。エウロパ、エンケラドゥスその他の海洋天体(地下の水環境)。より広い太陽系外惑星の状況"],
+    ["principal_modification_targets", "放射線耐性(クマムシのDsupタンパク質、メラニン経路、DNA修復の強化)。低重力下での骨密度の維持。筋肉の維持。心血管系の適応。温度耐性(極限環境生物に由来する不凍タンパク質、好熱性酵素)。大気耐性(代替の酸素運搬体、CO₂耐性)"],
+    ["framework_position", "この枠組みは人類そのものを、エロヒムによるパントロピー的工学作業の産物として読む――人間はエロヒムの生物学的な姿に似せて造られつつ、地球の特定の条件に適応させられた。創世記1:26〜27はこのパントロピー的起源についての実際的内容を保存している。合成生物学、合成ゲノミクス、生命工学に関するコーパスのより広い作業が、この実際的読解の技術的文脈を提供する"],
+    ["relationship_to_terraforming", "パントロピーとテラフォーミングは地球外居住への二つの主要なアプローチである:パントロピーは生物を改変し、テラフォーミングは環境を改変する。この枠組みは地球プロジェクトが両方を含んでいたと読む――第三日(ヨーム)の大陸工学はテラフォーミング作業、第五〜六日(ヤミーム)の生物学的合成はパントロピー作業である"],
+]
 +++
 
 **Pantropy** is the hypothetical practice of modifying organisms — particularly humans — through **genetic engineering** or other biotechnological intervention so that they can survive and reproduce in environments otherwise inhospitable to them. The concept stands in deliberate contrast and complementarity to **terraforming**: where terraforming modifies environments to fit organisms (raising atmospheric oxygen on Mars, melting Martian polar caps, introducing photosynthetic life), pantropy modifies organisms to fit environments (engineering Mars-tolerant humans rather than Earth-tolerant Mars). The term combines the Greek roots **πᾶν** (*pan*, "all") and **τροπή** (*tropē*, "turning, changing"), giving the literal sense of "turning everything" or "transformation to fit anywhere" — a name capturing the radical breadth of biological modification the concept proposes.
@@ -216,11 +218,11 @@ The framework's adopted position on this question is open; the corpus treats the
 The framework reads the contemporary scientific development of pantropy as a real engineering practice as humanity's gradual recovery of the technology that produced humanity itself. The pattern is consistent with the broader corpus reading of contemporary scientific development as a recapitulation of the engineering programmes that the Elohim conducted on Earth approximately 25,000 years ago:
 
 - **Synthetic biology** (treated in the dedicated [Synthetic Biology](../synthetic-biology/) entry) — the engineering of biological systems with novel functions, recapitulating the broader engineering capabilities the Elohim possessed
-- **{% wiki(slug="synthetic-genomics") %}Synthetic genomics{% end %}** (treated in the dedicated [Synthetic Genomics](../synthetic-genomics/) entry) — the construction of complete genomes from synthesised oligonucleotides, recapitulating the genome-construction capabilities required for organism synthesis
+- **{% <wiki slug="synthetic-genomics"> %}Synthetic genomics{% </wiki> %}** (treated in the dedicated [Synthetic Genomics](../synthetic-genomics/) entry) — the construction of complete genomes from synthesised oligonucleotides, recapitulating the genome-construction capabilities required for organism synthesis
 - **CRISPR-Cas9 and broader gene editing** — the targeted modification of specific genome locations, recapitulating the targeted-modification capabilities required for adaptive engineering
 - **Pantropy** — the integrated application of the above capabilities to specific environmental-adaptation problems, recapitulating the Elohim's Earth project
 
-The framework's adopted position is that the contemporary recovery is at a substantially earlier stage than the Elohim's full capabilities — the Elohim had 25,000-year-advanced technology relative to the contemporary terrestrial baseline — but that {% claim(type="inferred", id="woh-claim-0065") %}the trajectory of recovery is consistent with the broader corpus reading of the **Age of Apocalypse** (the Raëlian designation for the post-1945 period, treated in the dedicated [Age of Apocalypse](../apocalypse/) entry) as the period in which humanity recovers the foundational technologies that enable the eventual reception of the Elohim's return.{% end %}
+The framework's adopted position is that the contemporary recovery is at a substantially earlier stage than the Elohim's full capabilities — the Elohim had 25,000-year-advanced technology relative to the contemporary terrestrial baseline — but that {% <claim type="inferred" id="woh-claim-0065"> %}the trajectory of recovery is consistent with the broader corpus reading of the **Age of Apocalypse** (the Raëlian designation for the post-1945 period, treated in the dedicated [Age of Apocalypse](../apocalypse/) entry) as the period in which humanity recovers the foundational technologies that enable the eventual reception of the Elohim's return.{% </claim> %}
 
 ### Pantropy and the ethical question
 

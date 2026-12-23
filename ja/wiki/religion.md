@@ -28,15 +28,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "基礎概念。人類とその創造者であるエロヒムとのあいだで育まれる絆としての、この枠組みによる宗教の定義"
-etymology = "ラテン語 *religio*(「宗教的義務、細心の遵守、神聖さ」)。最も有力には *religare*(「結ぶ、縛る、つなぐ」)に由来する。キケロは *De Natura Deorum* において、*relegere*(「読み返す、注意深く考える」)からの対立する語源を提示した。この枠組みは *religare* の語源に拠って立つ"
-framework_definition = "人類とエロヒム ― 意図的な科学的営みによって地上の生命を生み出した文明 ― とのあいだで育まれる絆。儀礼、教え、テキストの保存、聖なる建築の方位づけを通じて世代を超えて維持される"
-distinguished_from = "学術的な宗教学の定義(タイラー、デュルケーム、エリアーデ、ギアツ、スマート、アサド ― 文化的・象徴的・経験的な枠組み)。マルクス/レーニンの「民衆の阿片」批判。新無神論の認知的誤謬という枠組み。永遠の哲学(ペレニアリズム)の超越的統一という枠組み。超自然的有神論の神的啓示という枠組み"
-principal_source_articulation = "ヴォリロン:「ラテン語の religio に由来する Religion(宗教)は『結びつけるもの』あるいは『絆』を意味し、それは創造者たちをその被造物と結びつけるものである」(『地球外生命体を歓迎しよう』、1979年)。サンディ:'l'étymologie définit parfaitement l'objet initial des religions : maintenir le lien entre les cieux et la Terre'(*L'ère du Verseau*、1970年)"
-raelian_movement_self_positioning = "「無神論の宗教」― *religare* の意味での宗教(創造者と被造物とのあいだで育まれる絆)でありながら、超自然的な神性を否定する点で無神論である。エロヒムは神々ではなく生物学的な存在だからである"
-cross_cultural_pattern = "主要な文明全体にわたって、つながりを保つ制度として機能する祭司・建築・儀礼の複合体:メソポタミア、エジプト、ヴェーダ、ギリシア・ローマ、中国、メソアメリカ、そしてシャーマニズムの諸伝統"
-status_in_framework = "基礎概念。宗教とは何かについてのこの枠組みの定義であり、コーパス全体における啓示、預言、聖典、儀礼、聖なる建築の扱いを支える"
-principal_corpus_treatment = "*Let Us Welcome the Extra-Terrestrials*(ヴォリロン、1979年)― 主要な原典での定式化。*L'ère du Verseau*(サンディ、1970年)、とくに *La Religion* の節 ― ラエル以前の定式化。*timeline.epub* ― コーパスにおける後の展開。ノアの洪水前の共同体を最初の宗教共同体とする"
+rows = [
+    ["type", "基礎概念。人類とその創造者であるエロヒムとのあいだで育まれる絆としての、この枠組みによる宗教の定義"],
+    ["etymology", "ラテン語 *religio*(「宗教的義務、細心の遵守、神聖さ」)。最も有力には *religare*(「結ぶ、縛る、つなぐ」)に由来する。キケロは *De Natura Deorum* において、*relegere*(「読み返す、注意深く考える」)からの対立する語源を提示した。この枠組みは *religare* の語源に拠って立つ"],
+    ["framework_definition", "人類とエロヒム ― 意図的な科学的営みによって地上の生命を生み出した文明 ― とのあいだで育まれる絆。儀礼、教え、テキストの保存、聖なる建築の方位づけを通じて世代を超えて維持される"],
+    ["distinguished_from", "学術的な宗教学の定義(タイラー、デュルケーム、エリアーデ、ギアツ、スマート、アサド ― 文化的・象徴的・経験的な枠組み)。マルクス/レーニンの「民衆の阿片」批判。新無神論の認知的誤謬という枠組み。永遠の哲学(ペレニアリズム)の超越的統一という枠組み。超自然的有神論の神的啓示という枠組み"],
+    ["principal_source_articulation", "ヴォリロン:「ラテン語の religio に由来する Religion(宗教)は『結びつけるもの』あるいは『絆』を意味し、それは創造者たちをその被造物と結びつけるものである」(『地球外生命体を歓迎しよう』、1979年)。サンディ:'l'étymologie définit parfaitement l'objet initial des religions : maintenir le lien entre les cieux et la Terre'(*L'ère du Verseau*、1970年)"],
+    ["raelian_movement_self_positioning", "「無神論の宗教」― *religare* の意味での宗教(創造者と被造物とのあいだで育まれる絆)でありながら、超自然的な神性を否定する点で無神論である。エロヒムは神々ではなく生物学的な存在だからである"],
+    ["cross_cultural_pattern", "主要な文明全体にわたって、つながりを保つ制度として機能する祭司・建築・儀礼の複合体:メソポタミア、エジプト、ヴェーダ、ギリシア・ローマ、中国、メソアメリカ、そしてシャーマニズムの諸伝統"],
+    ["status_in_framework", "基礎概念。宗教とは何かについてのこの枠組みの定義であり、コーパス全体における啓示、預言、聖典、儀礼、聖なる建築の扱いを支える"],
+    ["principal_corpus_treatment", "*Let Us Welcome the Extra-Terrestrials*(ヴォリロン、1979年)― 主要な原典での定式化。*L'ère du Verseau*(サンディ、1970年)、とくに *La Religion* の節 ― ラエル以前の定式化。*timeline.epub* ― コーパスにおける後の展開。ノアの洪水前の共同体を最初の宗教共同体とする"],
+]
 +++
 
 **Religion** (Latin *religio*, most plausibly from *religare*, "to bind, to tie,
@@ -129,11 +131,11 @@ the traditions are *about*. The academic definitions describe how religion
 operates; the framework's claim concerns what, on its reading, religion originally
 cultivated a link to.
 
-**Religion as an "atheist religion."** {% claim(type="direct", id="woh-claim-0027") %}The clearest modern statement of the
+**Religion as an "atheist religion."** {% <claim type="direct" id="woh-claim-0027"> %}The clearest modern statement of the
 framework's position is the [Raëlian](../raelism/) self-description as an "atheist
 religion" — religion in the *religare* sense of a cultivated bond between creators
 and created, atheist in the sense of denying any supernatural divinity, since the
-Elohim are biological beings rather than gods{% end %}:
+Elohim are biological beings rather than gods{% </claim> %}:
 
 > *"the Raelian Movement is a religion; it ties the creators of Humanity with
 > their creation, even if it is in fact an atheist religion, in the sense that it

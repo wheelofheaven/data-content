@@ -25,17 +25,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Erzählereignis nach der Sintflut; ein Raumfahrtprojekt von Menschen und verbannten Schöpfern, gelesen als Versuch der Versöhnung, und das Eingreifen des Rates auf dem Heimatplaneten, das es beendete"
-chronology = "Spätes Zeitalter der Zwillinge (ca. 6.690 v. Chr. und danach in der Chronologie des Korpus); nach der Sintflut und dem Noahbund; vor der langen Ruhe des Stier-Zeitalters, die dem Schlag gegen Sodom und Gomorra vorausging"
-location = "Das Land Schinar (biblisch) – das antike Sumer in der Schwemmebene des unteren Tigris und Euphrat; der Hauptschauplatz entspricht dem Gebiet von Babylon-Babel im südlichen Mesopotamien"
-participants = "Die Menschen der Eden-Linie nach der Sintflut (das „Volk Israel“ der Quelle, die Population, die durch die Verbindungen der Söhne der Elohim mit den Töchtern der Menschen zum jüdischen Volk wurde); die verbannte Luzifer-Fraktion der Schöpfer; der Rat der Ewigen auf dem Heimatplaneten (die eingreifende Partei)"
-purpose_of_the_tower = "Ein Friedensangebot: der Versuch der Allianz, die Sache der menschlichen Schöpfung vor dem Rat zu vertreten, indem sie eine Delegation von Menschen zum Heimatplaneten schickte, um zu zeigen, dass sie intelligent, friedlich und dankbar waren – und um eine Begnadigung zu erwirken"
-technological_character = "Ein interstellar taugliches Raumschiff (die „immense rocket“ der Quelle); nach der Lesart des Korpus ein Fahrzeug der zweiten Generation nach früheren interplanetaren Fahrzeugen, wobei der Turm entweder das Fahrzeug selbst oder seine Startanlage war"
-council_intervention = "(1) Zerstreuung der wissenschaftlichen Elite über die Kontinente nach der Sintflut; (2) Zerstörung der Forschungsmaterialien und Instrumente; (3) Zersplitterung der einen Sprache in gegenseitig unverständliche Sprachen; (4) Beendigung des Raumfahrtprogramms"
-consequence = "Die verbannte Luzifer-Fraktion wendet sich vom friedlichen Dissens zur offenen Rebellion; eine lange Ruhe über den größten Teil des Stier-Zeitalters vor der Rebellion von Sodom"
-distinguished_from = "Die Sintflut (der frühere Schlag im Zeitalter der Zwillinge); der Schlag gegen Sodom und Gomorra (der spätere im Zeitalter des Stiers – ein militärischer Schlag gegen eine Rebellion, keine Zerstreuung gegen eine Versöhnung); die umfassendere Theomachie (von der Babel eine Phase ist); und die herkömmliche Lesart von Babel als Auflehnung (der Rahmen liest es als Friedensangebot)"
-status_in_source_material = "Gut belegt; die Jahwe-Passage im Abschnitt 'The Tower of Babel' von *The Book Which Tells the Truth* formuliert den Kerngehalt des Rahmens direkt"
-principal_text = "*The Book Which Tells the Truth* (1974), Abschnitt 'The Tower of Babel' (die maßgebliche Jahwe-Passage); weiterentwickelt im Material des Korpus zum Zeitalter der Zwillinge mit hebräischer Exegese, der Enmerkar-Parallele und dem weiteren Kontext des Erzählbogens"
+rows = [
+    ["type", "Erzählereignis nach der Sintflut; ein Raumfahrtprojekt von Menschen und verbannten Schöpfern, gelesen als Versuch der Versöhnung, und das Eingreifen des Rates auf dem Heimatplaneten, das es beendete"],
+    ["chronology", "Spätes Zeitalter der Zwillinge (ca. 6.690 v. Chr. und danach in der Chronologie des Korpus); nach der Sintflut und dem Noahbund; vor der langen Ruhe des Stier-Zeitalters, die dem Schlag gegen Sodom und Gomorra vorausging"],
+    ["location", "Das Land Schinar (biblisch) – das antike Sumer in der Schwemmebene des unteren Tigris und Euphrat; der Hauptschauplatz entspricht dem Gebiet von Babylon-Babel im südlichen Mesopotamien"],
+    ["participants", "Die Menschen der Eden-Linie nach der Sintflut (das „Volk Israel“ der Quelle, die Population, die durch die Verbindungen der Söhne der Elohim mit den Töchtern der Menschen zum jüdischen Volk wurde); die verbannte Luzifer-Fraktion der Schöpfer; der Rat der Ewigen auf dem Heimatplaneten (die eingreifende Partei)"],
+    ["purpose_of_the_tower", "Ein Friedensangebot: der Versuch der Allianz, die Sache der menschlichen Schöpfung vor dem Rat zu vertreten, indem sie eine Delegation von Menschen zum Heimatplaneten schickte, um zu zeigen, dass sie intelligent, friedlich und dankbar waren – und um eine Begnadigung zu erwirken"],
+    ["technological_character", "Ein interstellar taugliches Raumschiff (die „immense rocket“ der Quelle); nach der Lesart des Korpus ein Fahrzeug der zweiten Generation nach früheren interplanetaren Fahrzeugen, wobei der Turm entweder das Fahrzeug selbst oder seine Startanlage war"],
+    ["council_intervention", "(1) Zerstreuung der wissenschaftlichen Elite über die Kontinente nach der Sintflut; (2) Zerstörung der Forschungsmaterialien und Instrumente; (3) Zersplitterung der einen Sprache in gegenseitig unverständliche Sprachen; (4) Beendigung des Raumfahrtprogramms"],
+    ["consequence", "Die verbannte Luzifer-Fraktion wendet sich vom friedlichen Dissens zur offenen Rebellion; eine lange Ruhe über den größten Teil des Stier-Zeitalters vor der Rebellion von Sodom"],
+    ["distinguished_from", "Die Sintflut (der frühere Schlag im Zeitalter der Zwillinge); der Schlag gegen Sodom und Gomorra (der spätere im Zeitalter des Stiers – ein militärischer Schlag gegen eine Rebellion, keine Zerstreuung gegen eine Versöhnung); die umfassendere Theomachie (von der Babel eine Phase ist); und die herkömmliche Lesart von Babel als Auflehnung (der Rahmen liest es als Friedensangebot)"],
+    ["status_in_source_material", "Gut belegt; die Jahwe-Passage im Abschnitt 'The Tower of Babel' von *The Book Which Tells the Truth* formuliert den Kerngehalt des Rahmens direkt"],
+    ["principal_text", "*The Book Which Tells the Truth* (1974), Abschnitt 'The Tower of Babel' (die maßgebliche Jahwe-Passage); weiterentwickelt im Material des Korpus zum Zeitalter der Zwillinge mit hebräischer Exegese, der Enmerkar-Parallele und dem weiteren Kontext des Erzählbogens"],
+]
 +++
 
 **Babel** (Hebrew: בָּבֶל, *Bavel*) is the Tower of Babel episode of
@@ -82,9 +84,9 @@ component of the event. The corpus uses **Babel** for the whole episode and
 
 ## The Genesis 11 narrative
 
-{% library(book="genesis-woh", chapter=11, verse=1) %}
+{% <library book="genesis-woh" chapter={11} verse={1}> %}
 The whole land was of one lip and one set of words.
-{% end %}
+{% </library> %}
 
 The account is compact — nine verses closing the primeval history before the
 story narrows to Abraham. Its beats:
@@ -140,10 +142,10 @@ in his commentary, says that population became the Jewish people (LWTE-1:17–18
 
 **A peace offering, not defiance.** This is the framework's sharpest departure
 from the received reading. In Christian and Jewish tradition the Tower is
-hubris — humanity storming heaven, justly punished. {% claim(type="framework", id="woh-claim-0017") %}The canon reverses the
+hubris — humanity storming heaven, justly punished. {% <claim type="framework" id="woh-claim-0017"> %}The canon reverses the
 motive: the exiled creators wanted their people to fly to the home world "to
 obtain their pardon," to argue in person that the human creation was intelligent,
-peaceful and grateful and deserved to be allowed to live.{% end %} The rocket was a
+peaceful and grateful and deserved to be allowed to live.{% </claim> %} The rocket was a
 diplomatic mission, an attempt at reconciliation with the very Council that had
 ordered the Flood.
 

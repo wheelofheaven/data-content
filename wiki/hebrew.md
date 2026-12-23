@@ -26,20 +26,22 @@ see_also = [
 ]
 
 [extra.infobox]
-hebrew_name = "עִבְרִית"
-transliteration = "ʿivrit"
-language_family = "Semitic > Northwest Semitic > Canaanite"
-sister_languages = "Phoenician, Moabite, Ammonite (closest); Aramaic, Arabic, Akkadian, Ugaritic (broader Semitic)"
-earliest_attestation = "Paleo-Hebrew inscriptions, c. 10th century BCE (Gezer calendar; Tel Zayit abecedary)"
-biblical_period = "c. 10th–6th century BCE"
-mishnaic_period = "c. 1st–4th century CE"
-medieval_period = "c. 5th–18th century CE (literary and liturgical use)"
-modern_revival = "late 19th–early 20th century CE"
-script = "Originally Paleo-Hebrew (Phoenician-derived); later 'square script' (Aramaic-derived) from c. 5th century BCE onward"
-speakers = "Approximately 9 million (modern Israel and diaspora); historical usage as liturgical and scholarly language across global Jewish communities"
-date_type = "Historical attestation; framework reading places original transmission in the Age of Leo, c. 11,375 BCE"
-principal_text = "The Hebrew Bible (Tanakh)"
-principal_framework_source = "*The Book Which Tells the Truth* (Vorilhon/Raël, 1974)"
+rows = [
+    ["hebrew_name", "עִבְרִית"],
+    ["transliteration", "ʿivrit"],
+    ["language_family", "Semitic > Northwest Semitic > Canaanite"],
+    ["sister_languages", "Phoenician, Moabite, Ammonite (closest); Aramaic, Arabic, Akkadian, Ugaritic (broader Semitic)"],
+    ["earliest_attestation", "Paleo-Hebrew inscriptions, c. 10th century BCE (Gezer calendar; Tel Zayit abecedary)"],
+    ["biblical_period", "c. 10th–6th century BCE"],
+    ["mishnaic_period", "c. 1st–4th century CE"],
+    ["medieval_period", "c. 5th–18th century CE (literary and liturgical use)"],
+    ["modern_revival", "late 19th–early 20th century CE"],
+    ["script", "Originally Paleo-Hebrew (Phoenician-derived); later 'square script' (Aramaic-derived) from c. 5th century BCE onward"],
+    ["speakers", "Approximately 9 million (modern Israel and diaspora); historical usage as liturgical and scholarly language across global Jewish communities"],
+    ["date_type", "Historical attestation; framework reading places original transmission in the Age of Leo, c. 11,375 BCE"],
+    ["principal_text", "The Hebrew Bible (Tanakh)"],
+    ["principal_framework_source", "*The Book Which Tells the Truth* (Vorilhon/Raël, 1974)"],
+]
 +++
 
 **Hebrew** (<span class="hebrew">עִבְרִית</span>, *ʿivrit*) is a Semitic language, originally the spoken and scriptural language of the ancient Israelites, the principal language of the Hebrew Bible, and — after a period of approximately two millennia in which it survived primarily as a liturgical and scholarly language — the official language of the modern State of Israel. It belongs to the Canaanite branch of the Northwest Semitic subfamily and is closely related to Phoenician, Moabite, and Ammonite, with broader cognate relationships across the Semitic family to Aramaic, Arabic, Akkadian, Ugaritic, and the South Semitic languages. Within Jewish tradition, Hebrew is also called *Lashon ha-Kodesh* (<span class="hebrew">לְשׁוֹן הַקֹּדֶשׁ</span>, "the holy tongue"), reflecting its status as the language of scripture and liturgy across the long centuries of diaspora Jewish life.
@@ -143,7 +145,7 @@ Paleo-Hebrew preserved its use in some specialized contexts even after the broad
 
 The **Aramaic-derived square script** (*ketav ashuri* or *ketav meruba'* in Hebrew, "Assyrian script" or "square script") gradually replaced Paleo-Hebrew for Hebrew writing across the 5th through 3rd centuries BCE. The transition reflects the broader cultural and linguistic situation of the post-exilic period: Aramaic was the lingua franca of the Persian Empire, the Aramaic alphabet was the standard administrative script across the Near East, and the Jewish scribal tradition adopted the script for Hebrew writing alongside its existing use for Aramaic.
 
-The square script is the form of Hebrew writing that has been preserved across all subsequent periods. The Dead Sea Scrolls (3rd century BCE through 1st century CE) preserve square-script Hebrew with various paleographic developments; the {% wiki(slug="masoretic-text") %}Masoretic Text{% end %} tradition (5th–10th centuries CE) preserves the classical form of square-script Hebrew that has been the basis of all subsequent printed and manuscript Hebrew. The Aleppo Codex (c. 920 CE) and Leningrad Codex (1008 CE) are the foundational manuscript witnesses to the Tiberian Masoretic vocalization tradition.
+The square script is the form of Hebrew writing that has been preserved across all subsequent periods. The Dead Sea Scrolls (3rd century BCE through 1st century CE) preserve square-script Hebrew with various paleographic developments; the {% <wiki slug="masoretic-text"> %}Masoretic Text{% </wiki> %} tradition (5th–10th centuries CE) preserves the classical form of square-script Hebrew that has been the basis of all subsequent printed and manuscript Hebrew. The Aleppo Codex (c. 920 CE) and Leningrad Codex (1008 CE) are the foundational manuscript witnesses to the Tiberian Masoretic vocalization tradition.
 
 ### The vocalization systems
 
@@ -268,7 +270,7 @@ The Erech / Uruk and Akkad / *URI.KI* correspondences in Genesis 10:10 (*"The be
 
 ### *Mazzal*: the star's station
 
-One celestial term traveled further into everyday speech than any other. The Hebrew Bible carries two near-twin words for the stars in their courses: **Mazzaroth** (<span class="hebrew">מַזָּרוֹת</span>) at {% libref(book="job", chapter=38, verse=32) %}Job 38:32{% end %}, a *hapax legomenon* whose meaning was already lost by the time of the ancient translators (the Septuagint transliterates, the Vulgate guesses at the morning star, the King James leaves it untranslated with "the twelve signs" in the margin), and its counterpart **mazzalot** (<span class="hebrew">מַזָּלוֹת</span>) at {% libref(book="2-kings", chapter=23, verse=5) %}2 Kings 23:5{% end %}, where King Josiah purges the priests who burned incense "to the sun, and to the moon, and to the mazzalot, and to all the host of heaven." The standard etymology (Klein) derives both from Akkadian *manzaltu* / *mazaltu*, "the station, the standing-place of a star," from *nazāzu*, "to stand" — the word for where a star stands in its circuit.
+One celestial term traveled further into everyday speech than any other. The Hebrew Bible carries two near-twin words for the stars in their courses: **Mazzaroth** (<span class="hebrew">מַזָּרוֹת</span>) at {% <libref book="job" chapter={38} verse={32}> %}Job 38:32{% </libref> %}, a *hapax legomenon* whose meaning was already lost by the time of the ancient translators (the Septuagint transliterates, the Vulgate guesses at the morning star, the King James leaves it untranslated with "the twelve signs" in the margin), and its counterpart **mazzalot** (<span class="hebrew">מַזָּלוֹת</span>) at {% <libref book="2-kings" chapter={23} verse={5}> %}2 Kings 23:5{% </libref> %}, where King Josiah purges the priests who burned incense "to the sun, and to the moon, and to the mazzalot, and to all the host of heaven." The standard etymology (Klein) derives both from Akkadian *manzaltu* / *mazaltu*, "the station, the standing-place of a star," from *nazāzu*, "to stand" — the word for where a star stands in its circuit.
 
 The singular, *mazzal* (<span class="hebrew">מַזָּל</span>), carried that astral sense down the centuries into the meaning of one's portion, one's fortune, one's luck — the star one stands under. Rabbinic Hebrew made it proverbial, and the most casual blessing in the Jewish world preserves the fossil intact: ***mazel tov***, literally "a good constellation" — may the star you stand under stand well. The corpus reads the word as a small confirmation of the zodiacal thread the Hebrew line carried; see the [Zodiac](../zodiac/) entry for the *Mazzaroth* and the [Hebrew Bible](../hebrew-bible/) entry for the verses in their setting.
 
@@ -432,7 +434,7 @@ The pattern is not universal — many cultural traditions do not develop this ki
 - [Eden](../eden/)
 - [Babel](../babel/)
 - [Yahweh](../yahweh/)
-- {% wiki(slug="anunnaki") %}Anunnaki{% end %}
+- {% <wiki slug="anunnaki"> %}Anunnaki{% </wiki> %}
 - [Sumerian King List](../sumerian-king-list/)
 - [Plurality of Gods](../plurality-of-gods/)
 - [Antediluvian](../antediluvian/)

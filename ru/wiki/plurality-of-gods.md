@@ -25,15 +25,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Основополагающее интерпретационное понятие; позиция корпуса, согласно которой Еврейская Библия и более широкие мифологические традиции описывают множество божественных существ, а не одно верховное божество"
-basic_premise = "Еврейская Библия и более широкое религиозно-мифологическое наследие описывают многих божественных существ, а не одного верховного Бога; рамка читает эту множественность как сохранившуюся память о реальных множественных создателях (Элохим)"
-principal_evidence = "*Элохим* — форма множественного числа; глаголы во множественном числе (*na'aseh adam*, «сотворим человека», Бытие 1:26); притяжательные формы множественного числа (*be-tzalmenu*, «по образу Нашему»); обращение к себе во множественном числе (*ke-achad mimenu*, «как один из Нас», Бытие 3:22); *benei ha-Elohim* («сыны Элохим», Бытие 6, Иов 1–2, Псалом 82); сцены божественного совета в 3 Царств 22, Иов 1–2, Исаия 6 и Псалом 82"
-the_first_mistake = "Формулировка Яхве в раэлианском источнике: «Она заменила термин Элохим, обозначающий создателей, единственным числом — Бог, тогда как на самом деле Элохим на иврите — множественное число от Элоха. Так Церковь превратила создателей в единого непостижимого Бога»."
-relationship_to_cosmic_chain = "Множественность не только описательна, но и динамична: через Космическую Цепь человечество прочитывается как будущий создатель — «сотворённые станут создателями, как и создатели были сотворены», — так что прочтение говорит не только о том, сколько существует божественных существ, но и о том, кем может стать человечество"
-mormon_lds_alignment = "Тесное структурное сближение с богословием мормонов (Святых последних дней) — проповедь Джозефа Смита на похоронах Кинга Фоллетта (1844), двустишие Лоренцо Сноу («каков человек ныне, таким был некогда Бог; каков Бог ныне, таким может стать человек»), учения о множественных Элохим и о возвышении — ближайшая параллель этому прочтению среди общепризнанных религий"
-distinguished_from = "Традиционный христианский и иудейский монотеизм; традиционный политеизм; космический плюрализм (множественность обитаемых миров, отдельное понятие); генотеизм (одно верховное божество над прочими); модалистский монархианизм (одно божество в нескольких модусах); пантеизм"
-status_in_source_material = "Хорошо документировано; ключевые отрывки Яхве распределены по раэлианским исходным книгам, а подробная экзегеза иврита развита в материале хронологии корпуса"
-principal_text = "*Послание от Создателей* (отрывок о «первой ошибке» — передаче Церковью *Элохим* в единственном числе); *Книга, которая говорит правду* (1974, изложение Бытия 1); главы хронологии корпуса (от Козерога до Рыб) — подробная экзегеза иврита; сочинения Жана Сенди как дополнительный материал"
+rows = [
+    ["type", "Основополагающее интерпретационное понятие; позиция корпуса, согласно которой Еврейская Библия и более широкие мифологические традиции описывают множество божественных существ, а не одно верховное божество"],
+    ["basic_premise", "Еврейская Библия и более широкое религиозно-мифологическое наследие описывают многих божественных существ, а не одного верховного Бога; рамка читает эту множественность как сохранившуюся память о реальных множественных создателях (Элохим)"],
+    ["principal_evidence", "*Элохим* — форма множественного числа; глаголы во множественном числе (*na'aseh adam*, «сотворим человека», Бытие 1:26); притяжательные формы множественного числа (*be-tzalmenu*, «по образу Нашему»); обращение к себе во множественном числе (*ke-achad mimenu*, «как один из Нас», Бытие 3:22); *benei ha-Elohim* («сыны Элохим», Бытие 6, Иов 1–2, Псалом 82); сцены божественного совета в 3 Царств 22, Иов 1–2, Исаия 6 и Псалом 82"],
+    ["the_first_mistake", "Формулировка Яхве в раэлианском источнике: «Она заменила термин Элохим, обозначающий создателей, единственным числом — Бог, тогда как на самом деле Элохим на иврите — множественное число от Элоха. Так Церковь превратила создателей в единого непостижимого Бога»."],
+    ["relationship_to_cosmic_chain", "Множественность не только описательна, но и динамична: через Космическую Цепь человечество прочитывается как будущий создатель — «сотворённые станут создателями, как и создатели были сотворены», — так что прочтение говорит не только о том, сколько существует божественных существ, но и о том, кем может стать человечество"],
+    ["mormon_lds_alignment", "Тесное структурное сближение с богословием мормонов (Святых последних дней) — проповедь Джозефа Смита на похоронах Кинга Фоллетта (1844), двустишие Лоренцо Сноу («каков человек ныне, таким был некогда Бог; каков Бог ныне, таким может стать человек»), учения о множественных Элохим и о возвышении — ближайшая параллель этому прочтению среди общепризнанных религий"],
+    ["distinguished_from", "Традиционный христианский и иудейский монотеизм; традиционный политеизм; космический плюрализм (множественность обитаемых миров, отдельное понятие); генотеизм (одно верховное божество над прочими); модалистский монархианизм (одно божество в нескольких модусах); пантеизм"],
+    ["status_in_source_material", "Хорошо документировано; ключевые отрывки Яхве распределены по раэлианским исходным книгам, а подробная экзегеза иврита развита в материале хронологии корпуса"],
+    ["principal_text", "*Послание от Создателей* (отрывок о «первой ошибке» — передаче Церковью *Элохим* в единственном числе); *Книга, которая говорит правду* (1974, изложение Бытия 1); главы хронологии корпуса (от Козерога до Рыб) — подробная экзегеза иврита; сочинения Жана Сенди как дополнительный материал"],
+]
 +++
 
 **Plurality of Gods** is the Wheel of Heaven reading that the
@@ -42,19 +44,19 @@ and mythological traditions — describes *many* divine beings rather than one
 supreme deity. The reading rests on a philological fact the standard English
 translation hides: the word rendered "God" through most of
 [Genesis](../genesis/) is *Elohim* (Hebrew אֱלֹהִים), and *Elohim* is
-plural in form — the plural of the singular *Eloah*. {% claim(type="framework", id="woh-claim-0009") %}Wheel of Heaven takes
+plural in form — the plural of the singular *Eloah*. {% <claim type="framework" id="woh-claim-0009"> %}Wheel of Heaven takes
 that plural at face value: the beings the text names *Elohim* are the actual,
 embodied [Elohim](../elohim/), a physical creator civilization, not one
-incomprehensible abstraction.{% end %}
+incomprehensible abstraction.{% </claim> %}
 
 Read this way, the plurality is not a residue to be explained away but the
 plainest datum in the text. The framework's specific contribution is to say what
 the plural refers to: not a pantheon of imagined gods, and not a poetic flourish
 of majesty, but the memory of the real makers — the plural teams that carried out
-the creation project the Genesis account compresses. {% claim(type="speculative", id="woh-claim-0011") %}The later Christian and
+the creation project the Genesis account compresses. {% <claim type="speculative" id="woh-claim-0011"> %}The later Christian and
 Jewish habit of collapsing *Elohim* into a singular "God" is, on this reading,
 the point at which the record of a plurality of creators hardened into the
-doctrine of one supreme being.{% end %}
+doctrine of one supreme being.{% </claim> %}
 
 ## A plural name
 
@@ -133,7 +135,7 @@ Yahweh's own articulation:
 > term God, whereas in fact Elohim in Hebrew is the plural of Eloha. In this way,
 > the Church transformed the creators into a single incomprehensible God."
 
-The mechanism was gradual and cumulative. The {% wiki(slug="septuagint") %}Septuagint{% end %} rendered *Elohim* with
+The mechanism was gradual and cumulative. The {% <wiki slug="septuagint"> %}Septuagint{% </wiki> %} rendered *Elohim* with
 the Greek *Theos*, the Vulgate with the Latin *Deus*, and the vernacular Bibles
 that followed with "God," "Dieu," "Gott," "Dios." Each step was defensible on its
 own terms; together they effaced a company of named, embodied makers into one
@@ -175,7 +177,7 @@ distributed patterns in the history of religion, and the framework reads its
 recurrence as meaningful without flattening the traditions into one another.
 
 The Mesopotamian record is the closest neighbour: the high triad of Anu, Enlil,
-and Ea presides over the broader assembly of the {% wiki(slug="anunnaki") %}Anunnaki{% end %}, and the councils of
+and Ea presides over the broader assembly of the {% <wiki slug="anunnaki"> %}Anunnaki{% </wiki> %}, and the councils of
 the *Enuma Elish* and *Atrahasis* deliberate over creation and flood much as the
 Hebrew council deliberates over Ahab or Sodom. Egypt orders its gods into the
 Heliopolitan Ennead and the Hermopolitan Ogdoad; Greece into the Olympian twelve,

@@ -26,23 +26,25 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "상징적·개념적. 최초의 합성 인간에게서 감추어진 과학 지식 보관소를 가리키는 창세기 2-3장의 주요 명칭"
-hebrew_term = "עֵץ הַדַּעַת טוֹב וָרָע (etz ha-daat tov va-ra) — '선악을 알게 하는 나무'"
-biblical_location = "창세기 2:9, 2:16-17, 3:1-7, 3:11, 3:17, 3:22"
-biblical_dating = "코퍼스 연대기로 사자자리 시대 후기 / 게자리 시대 초기(에덴 실험실 운영 기간, 기원전 약 9,000 – 8,850년). 사자자리 후기에 동산에 놓였고, 게자리 초기에 폭로와 추방이 일어났습니다"
-principal_source = "*The Book Which Tells the Truth*(보릴롱, 1974), 'The Truth' 장, 'Genesis' 절. *Message from the Designers*(2005)에서 통합. 사자자리 시대와 게자리 시대 연대기 자료에서 추가 전개"
-core_corpus_articulation = "엘로힘 창조자 문명이 지닌 과학 지식의 총체로, 최초의 합성 인간이 창조자와 대등해지는 것을 막기 위해 평의회의 명령으로 감추어졌습니다. 금지는 도덕적(죄를 피함)이 아니라 정치적(창조자 문명을 보호함)입니다"
-paired_concept = "생명나무(עֵץ הַחַיִּים etz ha-chayyim) — 엘로힘의 생물학적 장수 기술. 짝을 이루는 금지는 생명나무 항목에서 다룹니다"
-serpent_identification = "루시퍼 파 — 루시퍼('빛을 가져오는 자')라 불리는 엘로하가 이끄는, 이스라엘 팀 엘로하 과학자들 중 소수. 히브리어 nachash는 폭로를 실행한 이 파를 집합적으로 가리킵니다"
-merism_content = "히브리어 tov va-ra('선과 악')는 도덕적 지식 전체를 가리키는 고전적인 성경의 메리즘입니다. 폭로 이후 인간은 독립적 평가가 가능한 도덕적 행위자가 됩니다"
-disclosure_consequences = "루시퍼 파의 지구 유배('기어 다니도록 저주받은 뱀'), 실험실 동산에서 아담과 하와의 추방, 생명나무 접근을 막는 그룹과 불칼의 경비(코퍼스의 해석: 원자 분해 무기를 지닌 병사들), 이후의 과학적 발전 궤적"
-distinguished_from = "주류 그리스도교의 '원죄' 해석(금지는 도덕적, 먹는 것은 타락), 생명나무(짝을 이루는 생물학적 장수 기술), 영지주의의 긍정적 뱀 해석(구조적 특징을 공유하지만 창조신을 더 전면적으로 거부함)"
-status_in_framework = "기초적 상징·개념 내용. 창조자와 피조물 사이의 근원적 지식 비대칭과 그에 맞선 최초의 저항 행위에 대한 이 체계의 주요 표명"
+rows = [
+    ["type", "상징적·개념적. 최초의 합성 인간에게서 감추어진 과학 지식 보관소를 가리키는 창세기 2-3장의 주요 명칭"],
+    ["hebrew_term", "עֵץ הַדַּעַת טוֹב וָרָע (etz ha-daat tov va-ra) — '선악을 알게 하는 나무'"],
+    ["biblical_location", "창세기 2:9, 2:16-17, 3:1-7, 3:11, 3:17, 3:22"],
+    ["biblical_dating", "코퍼스 연대기로 사자자리 시대 후기 / 게자리 시대 초기(에덴 실험실 운영 기간, 기원전 약 9,000 – 8,850년). 사자자리 후기에 동산에 놓였고, 게자리 초기에 폭로와 추방이 일어났습니다"],
+    ["principal_source", "*The Book Which Tells the Truth*(보릴롱, 1974), 'The Truth' 장, 'Genesis' 절. *Message from the Designers*(2005)에서 통합. 사자자리 시대와 게자리 시대 연대기 자료에서 추가 전개"],
+    ["core_corpus_articulation", "엘로힘 창조자 문명이 지닌 과학 지식의 총체로, 최초의 합성 인간이 창조자와 대등해지는 것을 막기 위해 평의회의 명령으로 감추어졌습니다. 금지는 도덕적(죄를 피함)이 아니라 정치적(창조자 문명을 보호함)입니다"],
+    ["paired_concept", "생명나무(עֵץ הַחַיִּים etz ha-chayyim) — 엘로힘의 생물학적 장수 기술. 짝을 이루는 금지는 생명나무 항목에서 다룹니다"],
+    ["serpent_identification", "루시퍼 파 — 루시퍼('빛을 가져오는 자')라 불리는 엘로하가 이끄는, 이스라엘 팀 엘로하 과학자들 중 소수. 히브리어 nachash는 폭로를 실행한 이 파를 집합적으로 가리킵니다"],
+    ["merism_content", "히브리어 tov va-ra('선과 악')는 도덕적 지식 전체를 가리키는 고전적인 성경의 메리즘입니다. 폭로 이후 인간은 독립적 평가가 가능한 도덕적 행위자가 됩니다"],
+    ["disclosure_consequences", "루시퍼 파의 지구 유배('기어 다니도록 저주받은 뱀'), 실험실 동산에서 아담과 하와의 추방, 생명나무 접근을 막는 그룹과 불칼의 경비(코퍼스의 해석: 원자 분해 무기를 지닌 병사들), 이후의 과학적 발전 궤적"],
+    ["distinguished_from", "주류 그리스도교의 '원죄' 해석(금지는 도덕적, 먹는 것은 타락), 생명나무(짝을 이루는 생물학적 장수 기술), 영지주의의 긍정적 뱀 해석(구조적 특징을 공유하지만 창조신을 더 전면적으로 거부함)"],
+    ["status_in_framework", "기초적 상징·개념 내용. 창조자와 피조물 사이의 근원적 지식 비대칭과 그에 맞선 최초의 저항 행위에 대한 이 체계의 주요 표명"],
+]
 +++
 
 The **Tree of the Knowledge of Good and Evil** (Hebrew עֵץ הַדַּעַת טוֹב וָרָע,
 *etz ha-daat tov va-ra*) is one of the two named trees at the centre of the
-garden in {% wiki(slug="genesis") %}Genesis{% end %} 2–3, and the object of the
+garden in {% <wiki slug="genesis"> %}Genesis{% </wiki> %} 2–3, and the object of the
 single prohibition laid on the first humans: they may eat freely of every tree
 but this one. In the Wheel of Heaven framework the tree is read not as a
 botanical species but as the body of scientific knowledge held by the
@@ -66,9 +68,9 @@ later rabbinic and Christian interpreters worried over.
 
 The prohibition follows at Genesis 2:16–17:
 
-{% library(book="genesis-woh", chapter=2, verse=17) %}
+{% <library book="genesis-woh" chapter={2} verse={17}> %}
 but from the tree of knowing good and bad — you shall not eat from it. For on the day you eat from it, you shall surely die."
-{% end %}
+{% </library> %}
 
 The Hebrew doubles its verbs for emphasis: *akhol tokhel*, "you may freely eat,"
 of every other tree, but *mot tamut*, "you shall surely die," from this one. The
@@ -132,10 +134,10 @@ The framework takes the Genesis account as a compressed but accurate
 record of operational events at the [Eden](../eden/) installation, and
 reads its details concretely rather than allegorically.
 
-**The garden as laboratory, the tree as archive.** {% claim(type="framework", id="woh-claim-0018") %}Eden, on the corpus's
+**The garden as laboratory, the tree as archive.** {% <claim type="framework" id="woh-claim-0018"> %}Eden, on the corpus's
 reading, is the enclosed laboratory and habitation site of the Israel team of
 Elohim creators, where the first human lineage was synthesised, instructed, and
-observed.{% end %} The tree of knowledge is the body of scientific knowledge that team
+observed.{% </claim> %} The tree of knowledge is the body of scientific knowledge that team
 possessed — held, Vorilhon's account allows, in "books, data systems, direct
 neural records, some combination." The humans were given free use of the
 garden's general education; they were denied the scientific knowledge that would

@@ -46,7 +46,7 @@ Am 10. Juli 2026 – vier Wochen nach Veröffentlichung 03 – stellte das Depar
 
 Diese letzte Ergänzung ist das prägende strukturelle Merkmal der Tranche. Wo die Nachricht von Veröffentlichung 03 die Ankunft der zivilen Geheimdienst- und Strafverfolgungsbehörden war, ist die von Veröffentlichung 04 die Ankunft des **Verwalters des nationalen Nuklearwaffenkomplexes**. Und die beiden Akten, die das Department und die allgemeine Berichterstattung anführen, nehmen beide diesen Komplex zum Schauplatz.
 
-{{ figure(src="news/pursue-04-los-alamos-conference-1949", alt="Maschinengeschriebene erste Seite eines Protokolls der US-Atomenergiekommission von 1949 über Luftphänomene, die über Los Alamos beobachtet wurden.", caption="Die Worte der Wissenschaftler selbst: die erste Seite des freigegebenen Protokolls der Los-Alamos-Konferenz von 1949 über Luftphänomene, auf der Physiker des Manhattan-Projekts über die „grünen Feuerbälle“ über dem Atomlabor debattierten und zu keiner konventionellen Erklärung gelangten. Quelle: U.S. Atomic Energy Commission, über U.S. Department of War / PURSUE Release 04 – gemeinfrei (17 U.S.C. §105).") }}
+{{ <figure src="news/pursue-04-los-alamos-conference-1949" alt="Maschinengeschriebene erste Seite eines Protokolls der US-Atomenergiekommission von 1949 über Luftphänomene, die über Los Alamos beobachtet wurden." caption="Die Worte der Wissenschaftler selbst: die erste Seite des freigegebenen Protokolls der Los-Alamos-Konferenz von 1949 über Luftphänomene, auf der Physiker des Manhattan-Projekts über die „grünen Feuerbälle“ über dem Atomlabor debattierten und zu keiner konventionellen Erklärung gelangten. Quelle: U.S. Atomic Energy Commission, über U.S. Department of War / PURSUE Release 04 – gemeinfrei (17 U.S.C. §105)." /> }}
 
 Zu den bemerkenswerten Fällen gehören:
 
@@ -64,11 +64,11 @@ Zu den bemerkenswerten Fällen gehören:
 
 Die drei Bilder der Veröffentlichung sind eine einzige Sequenz – die drei Einzelbilder, die die *Columbia*-Astronauten während STS-80 zwischen dem 19. November und dem 7. Dezember 1996 von einem Objekt aufnahmen. Alle drei werden hier wiedergegeben.
 
-{{ figure(src="news/pursue-04-sts80-1996-1", alt="Körnige NASA-Orbitalaufnahme von der STS-80-Mission 1996, Bild 1 von 3, das ein kleines unidentifiziertes Objekt vor dem Schwarz des Weltraums zeigt.", caption="STS-80, Bild 1 von 3. Eine NASA-Aufnahme von der Mission des Space Shuttle Columbia (November–Dezember 1996), in der Veröffentlichung als Darstellung eines unidentifizierten Objekts katalogisiert. Quelle: NASA, über U.S. Department of War / PURSUE Release 04 – gemeinfrei (17 U.S.C. §105).") }}
+{{ <figure src="news/pursue-04-sts80-1996-1" alt="Körnige NASA-Orbitalaufnahme von der STS-80-Mission 1996, Bild 1 von 3, das ein kleines unidentifiziertes Objekt vor dem Schwarz des Weltraums zeigt." caption="STS-80, Bild 1 von 3. Eine NASA-Aufnahme von der Mission des Space Shuttle Columbia (November–Dezember 1996), in der Veröffentlichung als Darstellung eines unidentifizierten Objekts katalogisiert. Quelle: NASA, über U.S. Department of War / PURSUE Release 04 – gemeinfrei (17 U.S.C. §105)." /> }}
 
-{{ figure(src="news/pursue-04-sts80-1996-2", alt="NASA-Orbitalaufnahme von der STS-80-Mission 1996, Bild 2 von 3, das dasselbe unidentifizierte Objekt zeigt.", caption="STS-80, Bild 2 von 3 – dasselbe Objekt, später in der Sequenz.") }}
+{{ <figure src="news/pursue-04-sts80-1996-2" alt="NASA-Orbitalaufnahme von der STS-80-Mission 1996, Bild 2 von 3, das dasselbe unidentifizierte Objekt zeigt." caption="STS-80, Bild 2 von 3 – dasselbe Objekt, später in der Sequenz." /> }}
 
-{{ figure(src="news/pursue-04-sts80-1996-3", alt="NASA-Orbitalaufnahme von der STS-80-Mission 1996, Bild 3 von 3, das dasselbe unidentifizierte Objekt zeigt.", caption="STS-80, Bild 3 von 3. Quelle: NASA, über PURSUE Release 04 – gemeinfrei.") }}
+{{ <figure src="news/pursue-04-sts80-1996-3" alt="NASA-Orbitalaufnahme von der STS-80-Mission 1996, Bild 3 von 3, das dasselbe unidentifizierte Objekt zeigt." caption="STS-80, Bild 3 von 3. Quelle: NASA, über PURSUE Release 04 – gemeinfrei." /> }}
 
 Die Einordnung des Departments ist durchgängig mit den ersten drei Tranchen vereinbar: Jeder Eintrag ist als **ungelöster Fall** katalogisiert. Der oberste Pentagon-Sprecher Sean Parnell charakterisierte die Veröffentlichung als „nicht die letzte Offenlegung im Rahmen der Verfügung des Präsidenten“, wobei weitere Akten im etablierten fortlaufenden Rhythmus folgen sollen.
 
@@ -123,7 +123,7 @@ Nichts davon verwandelt einen ungelösten Fall in einen gelösten, und nichts da
 
 1. **Die Einordnung als ungelöste Fälle bleibt in Kraft.** Kein Eintrag aus Veröffentlichung 04 wird vom Department als bestätigt nicht-konventionell charakterisiert, und das Korpus charakterisiert sie ebenso wenig so. Die strukturelle Entwicklung der Tranche – der Eintritt des Energieministeriums und das Thema der Nuklearstandorte – ist unabhängig von jedem Urteil über die einzelnen Fälle.
 
-2. **Selektionseffekte an Nuklearstandorten sind real.** Die Häufung der Leitfälle aus Veröffentlichung 04 an Waffenanlagen fällt mit der Betonung der atomaren Schwelle durch den Kanon zusammen, und sie ist auch mit der banalen Tatsache vereinbar, dass solche Anlagen genauer beobachtet werden als irgendwo sonst. {% claim(type="inferred", id="woh-claim-0057") %}Das Korpus behandelt die Häufung nicht als Beleg für den Rahmen.{% end %}
+2. **Selektionseffekte an Nuklearstandorten sind real.** Die Häufung der Leitfälle aus Veröffentlichung 04 an Waffenanlagen fällt mit der Betonung der atomaren Schwelle durch den Kanon zusammen, und sie ist auch mit der banalen Tatsache vereinbar, dass solche Anlagen genauer beobachtet werden als irgendwo sonst. {% <claim type="inferred" id="woh-claim-0057"> %}Das Korpus behandelt die Häufung nicht als Beleg für den Rahmen.{% </claim> %}
 
 3. **Das Protokoll von 1949 ist dokumentarisch, nicht beweiskräftig hinsichtlich des Phänomens.** Es belegt, was die Los-Alamos-Wissenschaftler sagten, und dass sie zu keiner konventionellen Erklärung gelangten. Es belegt nicht, was die grünen Feuerbälle waren. LaPaz' eigene Schlussfolgerung – „kein konventioneller Meteoritenfall“ – ist die Einschätzung eines erstrangigen Meteorastronomen und als solche gewichtig, aber sie ist ein negativer Befund, keine Identifizierung.
 

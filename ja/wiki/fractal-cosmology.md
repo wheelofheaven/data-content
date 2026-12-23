@@ -27,19 +27,21 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "仮説的な宇宙論の枠組み。無限の階層のスケールにわたる宇宙の空間的自己相似構造を言い表す概念"
-basic_premise = "宇宙はスケールにわたって自己相似性を示し、同じ基本的な組織のパターンが、調べるあらゆるスケールで繰り返し現れる。両方向に際限なく続き、底にも頂にも行き着かない"
-core_image = "地球は巨大な存在の手の原子の原子の一粒子にすぎず、その存在は、さらに巨大な存在の手や腹や足を構成する星空を眺めており、その存在もまたある空の下にいる、等々、無限に"
-domain = "宇宙の組織のあらゆるスケール。亜原子スケール(典拠の主張では、われわれの原子の原子の上に知的生命が存在する)から人間のスケールを経て、惑星、恒星、銀河、銀河間のスケールとその先まで"
-mathematical_status = "数学的フラクタルの語彙(マンデルブロ、1975年以降)と構造的に整合する。コーパス内ではまだ正式に数学化されていない。主な定式化は典拠資料の箇所とコーパスによる解釈的展開を通じて行われる"
-relationship_to_mainstream_cosmology = "主流のビッグバン宇宙論が採る、一様性と等方性を前提とする標準的な宇宙原理の枠組みとは異なる。現代宇宙論の論争のうち、異論のあるフラクタル宇宙論の側に位置する(ピエトロネーロ、コールマン=ピエトロネーロ、バリシェフ)。この枠組みの読解では、ビッグバンはせいぜい私たちの観測可能な領域の始まりであって、存在そのものの始まりではない"
-relationship_to_mass_effect = "姉妹的な枠組み。フラクタル宇宙論は宇宙論的自己相似性の空間的次元を扱い、マス・エフェクトは時間的次元を扱う。両者ともより広い無限の枠組みの中で働く"
-distinguished_from = "主流のビッグバン宇宙論(大きなスケールでフラクタルな自己相似性ではなく一様性と等方性を想定する)。マス・エフェクトの枠組み単独(空間的ではなく時間的次元)。より広い無限の枠組み(フラクタル宇宙論をその特定の一次元として含む)。主流のさまざまな多元宇宙論(この枠組みが言い表す開かれた階層的自己相似構造ではなく、特定の多宇宙構造を想定する)"
-status_in_source_material = "明示的。ラエルの原典資料は複数の箇所で無限の階層構造を明確に述べており、コーパスが *fractal cosmology* を専門用語として用いることは、後に発展した数学的語彙との一致を示している"
-principal_text = "『地球外生命体は私を彼らの惑星へ連れて行った』(ヴォリロン/ラエル、1975年)、無限の階層に関するさまざまな箇所。『地球外生命体を歓迎しよう』(1979年)、「創造者たちの創造者を創造したのは誰か?」とさまざまなFAQの箇所。*timeline.epub* における Wheel of Heaven コーパスの終章での扱い"
+rows = [
+    ["type", "仮説的な宇宙論の枠組み。無限の階層のスケールにわたる宇宙の空間的自己相似構造を言い表す概念"],
+    ["basic_premise", "宇宙はスケールにわたって自己相似性を示し、同じ基本的な組織のパターンが、調べるあらゆるスケールで繰り返し現れる。両方向に際限なく続き、底にも頂にも行き着かない"],
+    ["core_image", "地球は巨大な存在の手の原子の原子の一粒子にすぎず、その存在は、さらに巨大な存在の手や腹や足を構成する星空を眺めており、その存在もまたある空の下にいる、等々、無限に"],
+    ["domain", "宇宙の組織のあらゆるスケール。亜原子スケール(典拠の主張では、われわれの原子の原子の上に知的生命が存在する)から人間のスケールを経て、惑星、恒星、銀河、銀河間のスケールとその先まで"],
+    ["mathematical_status", "数学的フラクタルの語彙(マンデルブロ、1975年以降)と構造的に整合する。コーパス内ではまだ正式に数学化されていない。主な定式化は典拠資料の箇所とコーパスによる解釈的展開を通じて行われる"],
+    ["relationship_to_mainstream_cosmology", "主流のビッグバン宇宙論が採る、一様性と等方性を前提とする標準的な宇宙原理の枠組みとは異なる。現代宇宙論の論争のうち、異論のあるフラクタル宇宙論の側に位置する(ピエトロネーロ、コールマン=ピエトロネーロ、バリシェフ)。この枠組みの読解では、ビッグバンはせいぜい私たちの観測可能な領域の始まりであって、存在そのものの始まりではない"],
+    ["relationship_to_mass_effect", "姉妹的な枠組み。フラクタル宇宙論は宇宙論的自己相似性の空間的次元を扱い、マス・エフェクトは時間的次元を扱う。両者ともより広い無限の枠組みの中で働く"],
+    ["distinguished_from", "主流のビッグバン宇宙論(大きなスケールでフラクタルな自己相似性ではなく一様性と等方性を想定する)。マス・エフェクトの枠組み単独(空間的ではなく時間的次元)。より広い無限の枠組み(フラクタル宇宙論をその特定の一次元として含む)。主流のさまざまな多元宇宙論(この枠組みが言い表す開かれた階層的自己相似構造ではなく、特定の多宇宙構造を想定する)"],
+    ["status_in_source_material", "明示的。ラエルの原典資料は複数の箇所で無限の階層構造を明確に述べており、コーパスが *fractal cosmology* を専門用語として用いることは、後に発展した数学的語彙との一致を示している"],
+    ["principal_text", "『地球外生命体は私を彼らの惑星へ連れて行った』(ヴォリロン/ラエル、1975年)、無限の階層に関するさまざまな箇所。『地球外生命体を歓迎しよう』(1979年)、「創造者たちの創造者を創造したのは誰か?」とさまざまなFAQの箇所。*timeline.epub* における Wheel of Heaven コーパスの終章での扱い"],
+]
 +++
 
-**Fractal Cosmology** is the Wheel of Heaven corpus's name for the spatially self-similar structure of the cosmos across an infinite hierarchy of scales. The framework holds that **the cosmos exhibits self-similarity across scales, with the same fundamental patterns of organization recurring at every scale of examination, indefinitely in both directions without finding any bottom or any top**. Its source warrant is the Yahweh-delivered passages in *Extra-Terrestrials Took Me to Their Planet* (1975) and the later Raëlian material; the corpus adopts *fractal cosmology* as a technical designation because the structure aligns with the fractal vocabulary Benoît Mandelbrot was developing in the same period the material was delivered. It is the **spatial dimension** of the broader Infinity framework, with the **{% wiki(slug="mass-effect") %}Mass Effect{% end %}** framework as the corresponding **temporal dimension**.
+**Fractal Cosmology** is the Wheel of Heaven corpus's name for the spatially self-similar structure of the cosmos across an infinite hierarchy of scales. The framework holds that **the cosmos exhibits self-similarity across scales, with the same fundamental patterns of organization recurring at every scale of examination, indefinitely in both directions without finding any bottom or any top**. Its source warrant is the Yahweh-delivered passages in *Extra-Terrestrials Took Me to Their Planet* (1975) and the later Raëlian material; the corpus adopts *fractal cosmology* as a technical designation because the structure aligns with the fractal vocabulary Benoît Mandelbrot was developing in the same period the material was delivered. It is the **spatial dimension** of the broader Infinity framework, with the **{% <wiki slug="mass-effect"> %}Mass Effect{% </wiki> %}** framework as the corresponding **temporal dimension**.
 
 The framework's central image is the source's formulation: *"The Earth is but a particle of the atom of the atoms of the hand of a gigantic being, who contemplates a starlit sky which composes the hand, the stomach or the foot of a being even more gigantic, who finds himself under a sky, etc., etc., ad infinitum."* The observable universe — the galaxies of the night sky, the cosmic microwave background at its furthest reach — is, on this reading, a fragment of a single atom in the body of a vastly larger being we cannot perceive, who is in turn one figure in a still vaster world of countless such beings. The pattern runs the other way too: the atoms of our own bodies contain beings whose worlds we cannot perceive, all the way down without bottom. The corpus takes this not as poetic metaphor but as cosmological description — the same patterns of organization (gravitational structure, particle and energy interactions, the emergence of life and consciousness in suitable environments) recurring at scales that differ by staggering factors.
 
@@ -156,7 +158,7 @@ The framework's central image appears in the "Who Created the Creator of the Cre
 
 > *"Once we have attained sufficient open-mindedness, we can understand that in space the Earth is but a particle of the atom of the atoms of the hand of a gigantic being, who contemplates a starlit sky which composes the hand, the stomach or the foot of a being even more gigantic, who finds himself under a sky, etc., etc., ad infinitum. The same process applies for the infinitely small. On the atom of the atoms of our hands, there exist intelligent beings for whom these particles are planets and stars, and these beings are composed of atoms of which the particles are the stars and the planets on which there are intelligent beings, etc., etc., also to infinity."*
 
-The image is symmetric. {% claim(type="framework", id="woh-claim-0023") %}Downward, the atoms of our hands contain intelligent beings whose atoms contain still smaller beings, indefinitely. Upward, Earth is a particle of an atom of an atom of a gigantic being who is one figure in a vastly larger world, indefinitely.{% end %} There is no privileged scale and no asymmetry between the directions, and the source's "etc., etc., ad infinitum" and "etc., etc., also to infinity" register the recursion as open-ended rather than fixed at any number of levels.
+The image is symmetric. {% <claim type="framework" id="woh-claim-0023"> %}Downward, the atoms of our hands contain intelligent beings whose atoms contain still smaller beings, indefinitely. Upward, Earth is a particle of an atom of an atom of a gigantic being who is one figure in a vastly larger world, indefinitely.{% </claim> %} There is no privileged scale and no asymmetry between the directions, and the source's "etc., etc., ad infinitum" and "etc., etc., also to infinity" register the recursion as open-ended rather than fixed at any number of levels.
 
 ### The mini-world thought experiment
 

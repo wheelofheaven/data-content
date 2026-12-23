@@ -29,15 +29,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "一種詮釋方法，將神話中的神祇與神聖存在解讀為對真實歷史人物的扭曲文化記憶——在其現代形式中，是被誤認為神祇的先進文明"
-classical_origin = "埃烏赫梅羅斯主義，由墨西拿的埃烏赫梅羅斯（約西元前 340–260 年）在 *Hiera Anagraphē*（《神聖銘文》）中提出；將希臘諸神解讀為後世傳統將之提升至神聖地位的歷史上的君王與恩人"
-neo_euhemeristic_extension = "認定諸神背後的歷史人物並非人類君王，而是一個技術先進的文明，其能力——飛行、醫術、冶金、武器——在前科學時代的觀察者看來是超自然的"
-framework_relationship = "Wheel of Heaven 框架以新埃烏赫梅羅斯主義的方式解讀神話，但以歲差天文學（雙重署名原理、十二時代架構）、持續聯盟框架（耶洛因是持續存在的實體，而不僅是一段記憶）以及沃里隆與桑迪的特定來源文本擴展了此方法"
-principal_contemporary_articulators = "Jean Sendy（1963–1972）；Erich von Däniken（*Chariots of the Gods?*，1968）；Zecharia Sitchin（*The 12th Planet*，1976）；Claude Vorilhon（雷爾）（1974 年起）；Mauro Biglino；Paul Anthony Wallis（*Escaping from Eden*，2020）；Robert Charroux"
-distinguished_from = "古典埃烏赫梅羅斯主義（神是被神化的人）；遠古外星人假說（一種內容主張，而非解讀方法）；主流比較宗教學（神話作為文化—象徵現象）；超自然有神論的讀法（神是真實的超自然存在）"
-mainstream_scholarly_status = "此術語本身在學術界幾乎不通行；學界將此現代立場視為「遠古外星人」或「古代接觸」假說加以探討，並斥為偽科學。古典埃烏赫梅羅斯主義則是宗教史中研究充分的類別"
-status_in_framework = "基礎方法；將本框架置於「以神話為歷史」這一悠久解讀史之中的詮釋類別，並支撐其跨傳統的比較"
-principal_corpus_treatment = "Jean Sendy 的著作（1963–1972）通篇以新埃烏赫梅羅斯主義的方式解讀希伯來聖經；沃里隆的接觸記述提供本框架的主要來源文本；語料將兩者與歲差天文學及持續聯盟框架相整合"
+rows = [
+    ["type", "一種詮釋方法，將神話中的神祇與神聖存在解讀為對真實歷史人物的扭曲文化記憶——在其現代形式中，是被誤認為神祇的先進文明"],
+    ["classical_origin", "埃烏赫梅羅斯主義，由墨西拿的埃烏赫梅羅斯（約西元前 340–260 年）在 *Hiera Anagraphē*（《神聖銘文》）中提出；將希臘諸神解讀為後世傳統將之提升至神聖地位的歷史上的君王與恩人"],
+    ["neo_euhemeristic_extension", "認定諸神背後的歷史人物並非人類君王，而是一個技術先進的文明，其能力——飛行、醫術、冶金、武器——在前科學時代的觀察者看來是超自然的"],
+    ["framework_relationship", "Wheel of Heaven 框架以新埃烏赫梅羅斯主義的方式解讀神話，但以歲差天文學（雙重署名原理、十二時代架構）、持續聯盟框架（耶洛因是持續存在的實體，而不僅是一段記憶）以及沃里隆與桑迪的特定來源文本擴展了此方法"],
+    ["principal_contemporary_articulators", "Jean Sendy（1963–1972）；Erich von Däniken（*Chariots of the Gods?*，1968）；Zecharia Sitchin（*The 12th Planet*，1976）；Claude Vorilhon（雷爾）（1974 年起）；Mauro Biglino；Paul Anthony Wallis（*Escaping from Eden*，2020）；Robert Charroux"],
+    ["distinguished_from", "古典埃烏赫梅羅斯主義（神是被神化的人）；遠古外星人假說（一種內容主張，而非解讀方法）；主流比較宗教學（神話作為文化—象徵現象）；超自然有神論的讀法（神是真實的超自然存在）"],
+    ["mainstream_scholarly_status", "此術語本身在學術界幾乎不通行；學界將此現代立場視為「遠古外星人」或「古代接觸」假說加以探討，並斥為偽科學。古典埃烏赫梅羅斯主義則是宗教史中研究充分的類別"],
+    ["status_in_framework", "基礎方法；將本框架置於「以神話為歷史」這一悠久解讀史之中的詮釋類別，並支撐其跨傳統的比較"],
+    ["principal_corpus_treatment", "Jean Sendy 的著作（1963–1972）通篇以新埃烏赫梅羅斯主義的方式解讀希伯來聖經；沃里隆的接觸記述提供本框架的主要來源文本；語料將兩者與歲差天文學及持續聯盟框架相整合"],
+]
 +++
 
 **Neo-Euhemerism** is the interpretive method that reads the gods and divine
@@ -49,9 +51,9 @@ updates **Euhemerism**, the ancient Greek approach named for
 kings elevated to divine status after their deaths. The classical method treated
 the historical figures behind the gods as exceptional humans; the neo-
 extension replaces "exceptional humans" with "advanced visitors" and keeps
-everything else. {% claim(type="framework", id="woh-claim-0064") %}In the [Wheel of Heaven](../wheel-of-heaven/) framework it is
+everything else. {% <claim type="framework" id="woh-claim-0064"> %}In the [Wheel of Heaven](../wheel-of-heaven/) framework it is
 the working method behind reading the [Elohim](../elohim/) as the historical
-civilization that the world's scriptures remember as gods.{% end %}
+civilization that the world's scriptures remember as gods.{% </claim> %}
 
 ## Euhemerus and the classical method
 
@@ -107,10 +109,10 @@ describe.
 
 The reading became a recognisable position in the mid-twentieth century, though
 its practitioners rarely used the word "euhemerism." **讓·桑迪** read the
-Hebrew Bible this way from 1963 onward; {% wiki(slug="erich-von-daniken") %}**Erich von Däniken**{% end %}'s *Chariots of the
-Gods?* (1968) carried a similar thesis to a mass audience; {% wiki(slug="zecharia-sitchin") %}**Zecharia Sitchin**{% end %}'s
+Hebrew Bible this way from 1963 onward; {% <wiki slug="erich-von-daniken"> %}**Erich von Däniken**{% </wiki> %}'s *Chariots of the
+Gods?* (1968) carried a similar thesis to a mass audience; {% <wiki slug="zecharia-sitchin"> %}**Zecharia Sitchin**{% </wiki> %}'s
 *The 12th Planet* (1976) and the *Earth Chronicles* built the most detailed
-single system, identifying the Sumerian {% wiki(slug="anunnaki") %}Anunnaki{% end %} with visitors from a putative
+single system, identifying the Sumerian {% <wiki slug="anunnaki"> %}Anunnaki{% </wiki> %} with visitors from a putative
 planet Nibiru; **Robert Charroux** developed a French popular version; and
 **Mauro Biglino** and **Paul Anthony Wallis** carried the reading into close work
 on the biblical text. Most of this literature is filed by scholarship under the

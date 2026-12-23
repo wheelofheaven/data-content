@@ -62,7 +62,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes keyed by 1-based index to the
-# {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "L'identification repose sur trois documents convergents rassemblés par la spécialiste d'Hergé Christiane Gillièron Paléologue et par Stefano Bigliardi : le Library of Congress Catalog of Copyright Entries (1968), qui enregistre « Jean Sendy » comme pseudonyme de Dimitri Abelson ; deux photographies artistiques des années 1930 par Wols cataloguées « Jean Sendy (Abelson) » ; et les registres de passagers d'Ellis Island du 12 mai 1919, qui débarquent à New York Jacob Abelson de Kaunas, son épouse Cecilie et leurs fils Dimitri (âgé de 8 ans) et Andreï, arrivés du SS Bergensfjord depuis Kristiania. Le registre de naturalisation française de 1938 donne la date de naissance (16 novembre 1910) et le lieu de naissance (Petrograd). Le pseudonyme fait peut-être un clin d'œil à l'alchimiste polonais Michael Sendivogius — ce qui convient à un homme qui lisait l'alchimie comme une mémoire nucléaire déformée." },
@@ -91,7 +91,7 @@ Le nom sur la pierre, Jean Sendy, était lui-même une réduction. L'homme
 sous elle naquit Dimitri Abelson à Petrograd le 16 novembre 1910,
 porté à travers la révolution et l'exil — Finlande, Norvège, puis le
 port de New York à l'âge de huit ans, débarqué d'un paquebot venu de
-Kristiania en mai 1919{{ footnote(id="1") }} — et enfin jusqu'à Paris,
+Kristiania en mai 1919{{ <footnote id="1" /> }} — et enfin jusqu'à Paris,
 où les photographies des années 1930 par Wols montrent un jeune homme
 aux cheveux gominés, à la cravate à motifs et au monocle. Naturalisé
 français en 1938 comme « journaliste », il refait surface après la
@@ -106,20 +106,20 @@ d'une machine à travailler le bois professionnelle sur laquelle Sendy
 construisait sa propre table de salle à manger — « un chef-d'œuvre
 d'ébénisterie, incorporant plusieurs essences et teintes de bois
 différentes ». Il se décrivait comme un *honnête homme* au sens du
-XVIIe siècle{{ footnote(id="2") }}, et de l'avis de tous ceux qui le
+XVIIe siècle{{ <footnote id="2" /> }}, et de l'avis de tous ceux qui le
 rencontrèrent — les animateurs de radio, les chroniqueurs des congrès
 de science-fiction qui le trouvèrent *« troublant, énigmatique »*, les
 ufologues qu'il asticotait, le dessinateur qu'il
-troubla{{ footnote(id="10") }} — la description tenait.
+troubla{{ <footnote id="10" /> }} — la description tenait.
 
 Entre 1963 et 1975 cet homme publia, sous son nom réduit, le premier
 énoncé soutenu de la lecture sur laquelle ce projet est bâti : que la
 Bible hébraïque, prise au pied de la lettre, relate le séjour sur Terre
 d'une pluralité d'êtres physiques appelés les Élohim. Il le publia cinq
-ans avant qu'{% wiki(slug="erich-von-daniken") %}Erich von Däniken{% end %} ne fasse de l'idée générale un lieu
+ans avant qu'{% <wiki slug="erich-von-daniken"> %}Erich von Däniken{% </wiki> %} ne fasse de l'idée générale un lieu
 commun mondial, onze ans avant qu'un journaliste français de sport
 automobile nommé Claude Vorilhon —
-{% wiki(slug="rael") %}Raël{% end %} — ne rapporte que l'un de ces êtres
+{% <wiki slug="rael"> %}Raël{% </wiki> %} — ne rapporte que l'un de ces êtres
 lui avait expliqué les mêmes passages en personne, et quarante-sept ans
 avant que les best-sellers italiens de Mauro Biglino ne redérivent la
 lecture à partir de l'hébreu interlinéaire. Et pourtant Sendy est
@@ -149,13 +149,13 @@ dictée divine mais un *cahier* — les notes de cours d'un enseignement
 antérieur à Moïse, qui le récupéra, le codifia et y attacha son nom.
 Dans le livre de 1963 les enseignants sont des « Théosites » d'une
 planète Théos ; en 1968 ils sont *les Célestes* et *les Venus-du-ciel*,
-et en 1970 *les Galaxiens*{{ footnote(id="6") }} ; sous chaque forgeage
-de mot siège le pluriel hébreu {% wiki(slug="elohim") %}Élohim{% end %}.
+et en 1970 *les Galaxiens*{{ <footnote id="6" /> }} ; sous chaque forgeage
+de mot siège le pluriel hébreu {% <wiki slug="elohim"> %}Élohim{% </wiki> %}.
 La Genèse, soutenait Sendy, est une version du Mythe que partagent
 toutes les Premières Civilisations : le récit de leur arrivée, de leur
 réorganisation d'une planète ruinée, et de leur départ — chaque « jour »
 de la semaine de la création correspondant à une époque
-précessionnelle{{ footnote(id="3") }}, un douzième du cycle de
+précessionnelle{{ <footnote id="3" /> }}, un douzième du cycle de
 ~25 920 ans, 2 160 ans par signe.
 
 La méthode reçut sa formulation lapidaire en 1969, dans *Ces dieux qui
@@ -164,10 +164,10 @@ Homère »* — sans accorder aucune attention à deux millénaires d'exégèse
 accumulée, en prenant le texte comme un document qui veut dire ce qu'il
 dit, tout ce qu'il dit, et rien de plus que ce qu'il dit. Les lecteurs
 de ce projet reconnaîtront la phrase : elle est l'ancêtre direct de la
-{% wiki(slug="biglino-method") %}méthode Biglino{% end %}, cataloguée
+{% <wiki slug="biglino-method"> %}méthode Biglino{% </wiki> %}, cataloguée
 dans le corpus aux côtés des
-{% wiki(slug="sendys-conditions-of-coherence") %}conditions de cohérence
-de Sendy{% end %} — les cinq prérequis qu'il énuméra en 1970 pour que le
+{% <wiki slug="sendys-conditions-of-coherence"> %}conditions de cohérence
+de Sendy{% </wiki> %} — les cinq prérequis qu'il énuméra en 1970 pour que le
 texte biblique apparaisse *« avec le relief et la cohérence d'un
 hologramme »*. Le livre est dédié, un sourcil levé, à Voltaire — *« ce
 qui n'est pas forcément un hommage candide »* — parce que Voltaire avait
@@ -179,19 +179,19 @@ Toute la carrière de Sendy fut l'achèvement de la phrase de Voltaire
 sous les hypothèses de l'ère spatiale.
 
 Que dit le texte, sur cette lecture ? Qu'environ vingt et un millénaires
-avant notre ère{{ footnote(id="4") }}, la Terre enveloppée du manteau de
+avant notre ère{{ <footnote id="4" /> }}, la Terre enveloppée du manteau de
 nuages opaques du dernier maximum glaciaire — *tohu-bohu*, ténèbres sur
 la face de l'abîme — une petite expédition arriva : une trentaine de
 cosmonautes, quinze couples, dans une sphère creuse de quelques
 kilomètres de diamètre dont la rotation fournissait la gravité. Ils se
 mirent en orbite martienne, arpentèrent un monde noyé et sans lumière,
 et entamèrent un programme en six phases que Sendy lit sur les jours de
-la {% wiki(slug="genesis") %}Genèse{% end %} comme les phases d'un
+la {% <wiki slug="genesis"> %}Genèse{% </wiki> %} comme les phases d'un
 contrat de travaux publics : dispersion de la couverture nuageuse
 (*que la lumière soit*), gestion du cycle de l'eau, drainage et
 revégétalisation, la recartographie d'un ciel invisible depuis des
 millénaires, le repeuplement des mers et des cieux, et enfin la prise en
-main des bipèdes survivants de la planète. {% wiki(slug="eden") %}Éden{% end %}
+main des bipèdes survivants de la planète. {% <wiki slug="eden"> %}Éden{% </wiki> %}
 est l'installation de recherche close de cette sixième phase — *« le
 texte biblique relate le travail de recherche en laboratoire sur le
 matériel génétique indigène… le travail de biologistes qui ont tout leur
@@ -207,7 +207,7 @@ mot utilisé pour le berceau du nourrisson Moïse, et jamais un navire —
 est la capsule de stockage de « germes de vie » qui le traverse. *« On
 reste dans l'esprit de l'hébreu »*, note Sendy avec ironie, *« en
 dénommant tebah une capsule Apollo »*. La
-{% wiki(slug="tower-of-babel") %}tour de Babel{% end %} est une hérésie
+{% <wiki slug="tower-of-babel"> %}tour de Babel{% </wiki> %} est une hérésie
 d'après le départ : des descendants des initiés de Noé, doutant de la
 promesse, tentent de *rejoindre* prématurément les enseignants partis —
 et l'argument de Sendy ici est l'un de ses plus fins : les primitifs
@@ -227,10 +227,10 @@ Affirmé, argumenté, cru — trois registres, tenus séparés sur la page,
 une discipline de type de revendication que ce corpus pratique par règle
 et que Sendy pratiquait par tempérament. Il recommandait aux lecteurs de
 le vérifier contre rien d'autre que l'hébreu ou la traduction de la
-Pléiade d'Édouard Dhorme{{ footnote(id="5") }}, la seule Bible française
+Pléiade d'Édouard Dhorme{{ <footnote id="5" /> }}, la seule Bible française
 qui laisse *Iahvé Elohim* debout. Le second trait est la saveur des
 visiteurs imaginés. Les Élohim de Sendy ne sont ni les surveillants
-chercheurs d'or de {% wiki(slug="zecharia-sitchin") %}Sitchin{% end %} ni les gestionnaires « violents, abusifs et
+chercheurs d'or de {% <wiki slug="zecharia-sitchin"> %}Sitchin{% </wiki> %} ni les gestionnaires « violents, abusifs et
 sinistres » de la littérature italienne plus tardive — Stefano
 Bigliardi, le seul universitaire à avoir étudié Sendy de près, appelle
 ses Célestes *« des figures diaphanes, insaisissables et fascinantes »*.
@@ -290,7 +290,7 @@ l'année suivant le premier alunissage habité — *« En 1970, si rien de
 tel n'est retrouvé, mon hypothèse sera à tenir pour fausse »*. Dans
 *L'Ère du Verseau* il alla plus loin encore et nomma des coordonnées,
 saisissant une anomalie gravitationnelle négative provisoire dans les
-premières données de mascons du JPL{{ footnote(id="7") }} : si « sa »
+premières données de mascons du JPL{{ <footnote id="7" /> }} : si « sa »
 base creuse existait, elle devait se trouver à 56°N 75°O. La dernière
 ligne du livre de 1969 fait trois mots : *« Alors, pari tenu. »*
 
@@ -311,7 +311,7 @@ exactitude. Le livre de 1975 ne discute pas directement du résultat nul
 d'Apollo ; il relocalise discrètement la cible — une cavité souterraine
 de quelque cent kilomètres cubes, à sonder par des missions de la
 navette spatiale qu'il attendait vers 1980 — et réarme le cas avec deux
-nouvelles « anomalies », la structure fine du *heleq*{{ footnote(id="9") }}
+nouvelles « anomalies », la structure fine du *heleq*{{ <footnote id="9" /> }}
 du calendrier hébraïque et l'élégance suspecte de l'orbite lunaire. À la
 lettre de sa propre clause du charlatan, la relocalisation est une
 branche à laquelle on se raccroche, et l'honnêteté exige de le dire.
@@ -393,7 +393,7 @@ théologiens byzantins débattaient du sexe des anges — le débat que les
 Lumières firent proverbe de futilité scolastique — ils faisaient,
 insiste Sendy, de sérieuses études hébraïques : affirmant que les *bnei
 ha-Elohim* qui prennent femmes parmi les filles des hommes dans la
-{% libref(book="genesis", chapter=6, verse=2) %}Genèse 6{% end %} sont
+{% <libref book="genesis" chapter={6} verse={2}> %}Genèse 6{% </libref> %} sont
 des êtres charnels, sexués, mammifères. Leur péché, selon lui, fut la
 *prématuration* — énoncer la vérité avant que la science ne pût la
 porter : *« Qui veut manger son blé en herbe doit apprendre à
@@ -415,7 +415,7 @@ sur nos semblables qui sont dans les cieux »* et fut brûlé en 1600
 Renaissance »* — une inversion délibérée du manuel, dans lequel Bruno
 meurt martyr *de* la modernité plutôt que de sa main. Le corpus documente
 les mondes habités innombrables de Bruno sous
-{% wiki(slug="cosmic-pluralism") %}le pluralisme cosmique{% end %} ; le
+{% <wiki slug="cosmic-pluralism"> %}le pluralisme cosmique{% </wiki> %} ; le
 chapitre que Sendy lui consacre reste la chose la plus aimante de ses six
 livres.
 
@@ -462,10 +462,10 @@ le sectarisme d'époque sans faire semblant qu'il n'est pas sur la page.
 ## Le livre du rabbin
 
 La couche la plus profonde du système de Sendy, et celle que sa
-réception anglophone ne vit jamais{{ footnote(id="11") }}, est la
+réception anglophone ne vit jamais{{ <footnote id="11" /> }}, est la
 Kabbale — abordée non à travers des compilations occultistes mais à
 travers *La Cabale* d'Alexandre Safran, Grand Rabbin de
-Genève{{ footnote(id="8") }}. De *La lune* (1968) aux *Temps
+Genève{{ <footnote id="8" /> }}. De *La lune* (1968) aux *Temps
 messianiques* (1975), le livre de Safran est le garant permanent de
 Sendy pour trois affirmations. D'abord, l'antiquité : *« La Kabale
 surpasse en ancienneté la Révélation sinaïtique »* — la Kabbale, dans
@@ -477,8 +477,8 @@ ancien que son codificateur — ce qui est précisément la forme de ses
 *cahiers de cours*, des notes prises sur un enseignement antérieur.
 Ensuite, la chaîne : la *chalchelet ha-Kabala*, la chaîne de la
 Tradition, rompue et ressoudée à maintes reprises mais jamais tout à
-fait perdue — l'entrée du corpus sur {% wiki(slug="the-tradition") %}la
-Tradition{% end %} descend directement de là. Enfin, et par-dessus tout,
+fait perdue — l'entrée du corpus sur {% <wiki slug="the-tradition"> %}la
+Tradition{% </wiki> %} descend directement de là. Enfin, et par-dessus tout,
 le programme. À la page 187 du livre de Safran, dans la citation de
 Sendy, se tient la phrase autour de laquelle il bâtit deux décennies de
 travail :
@@ -506,7 +506,7 @@ création laissée délibérément inachevée, son achèvement délégué à
 l'homme, l'achèvement *étant* l'âge messianique — est la même structure
 que le corpus lit dans l'eschatologie propre du canon, où la venue à
 maturité de l'humanité comme espèce créatrice, son
-{% wiki(slug="cosmic-chain") %}maillon de la chaîne{% end %} des
+{% <wiki slug="cosmic-chain"> %}maillon de la chaîne{% </wiki> %} des
 civilisations semant des civilisations, est tout l'enjeu de l'exercice.
 « Les temps messianiques », pour Sendy, sont une époque et non une
 personne : *« Je ne sais pas si le Messie va arriver, je ne sais pas si le
@@ -540,7 +540,7 @@ microscopique du calendrier hébraïque, *« expressément réservée »*, selon
 le midrash qu'il cite, *« à l'usage des Venus-du-ciel »*, encodant — il
 calcule, et accorde au lecteur tout droit de siffler — une relation entre
 la Terre, le nombre treize et la vitesse de la lumière. L'entrée
-{% wiki(slug="kabbalah") %}Kabbale{% end %} du corpus et son Explicatif
+{% <wiki slug="kabbalah"> %}Kabbale{% </wiki> %} du corpus et son Explicatif
 frère sur [la littérature des palais et la Mesure de la
 Stature](/articles/the-book-closest-to-the-truth/) travaillent la même
 veine depuis le côté du canon ; Sendy y arriva le premier, avec un Grand
@@ -560,16 +560,16 @@ sente le poids cumulativement.
 Élohim pluriels rendus concrets — *les Venus-du-ciel*. Le premier livre
 du canon glose le même mot de la même façon, comme un témoignage :
 
-{% library(book="the-book-which-tells-the-truth", chapter=3, verse=251) %}
+{% <library book="the-book-which-tells-the-truth" chapter={3} verse={251}> %}
 Elohim, cela veut dire littéralement «venus du ciel» en Hébreu.
-{% end %}
+{% </library> %}
 
 La convergence ici est presque verbale — le forgeage de Sendy et
 l'étymologie du canon sont les mêmes mots français — et les êtres
 derrière le mot correspondent point par point : pluriels, physiques,
 sexués, longévifs et mortels, humains de forme, *« Nous sommes des
 hommes comme vous »*
-({% libref(book="the-book-which-tells-the-truth", chapter=1, verse=53) %}LLQDV 1:53{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={53}> %}LLQDV 1:53{% </libref> %}).
 
 **L'Éden comme installation, le savoir comme contrebande.** Le
 laboratoire clos de Sendy où les biologistes « ont tout leur temps » est
@@ -577,15 +577,15 @@ l'enceinte de création du canon ; sa lecture de l'arbre défendu comme
 politique d'accès — la règle de sécurité de l'expérience, brisée par une
 fuite — est celle du canon, énoncée du point de vue de la direction :
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=57) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={57}> %}
 Le mal, c'est-à-dire le désir de devenir un peuple égal à ses créateurs,
 un peuple scientifique et indépendant. Le bien pour eux était que l'homme
 demeure un être primitif végétant sur la Terre.
-{% end %}
+{% </library> %}
 
 Sendy dérive la même définition de l'éthique d'efficacité des Élohim et
-lit la {% libref(book="genesis", chapter=3, verse=22) %}Genèse
-3:22{% end %} — *l'homme est devenu comme l'un de nous* — comme l'aveu
+lit la {% <libref book="genesis" chapter={3} verse={22}> %}Genèse
+3:22{% </libref> %} — *l'homme est devenu comme l'un de nous* — comme l'aveu
 même du texte que le serpent a dit la vérité et que le pluriel est réel.
 Les deux lectures abolissent le péché originel du même mouvement : rien
 ne tombe ; un protocole est enfreint.
@@ -601,15 +601,15 @@ suit dans les deux récits comme une roquetterie non autorisée : la tour
 de lancement née du doute chez Sendy, le récit du canon d'un peuple qui
 *« entreprit bientôt de se lancer dans la conquête de l'espace »* vers la planète des créateurs
 avant d'être dispersé
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=72) %}LLQDV 2:72{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={72}> %}LLQDV 2:72{% </libref> %}).
 
 **Les âges de la roue.** La chronologie de Sendy — l'histoire structurée
-par la {% wiki(slug="precession") %}précession des
-équinoxes{% end %}, 2 160 ans par signe, les symboles cultuels suivant
+par la {% <wiki slug="precession"> %}précession des
+équinoxes{% </wiki> %}, 2 160 ans par signe, les symboles cultuels suivant
 le point vernal du taureau au bélier aux poissons, le seuil décisif au
-tournant de la {% wiki(slug="great-year") %}Grande Année{% end %} dans le
+tournant de la {% <wiki slug="great-year"> %}Grande Année{% </wiki> %} dans le
 Verseau vers 1950 — est, à l'échelle architecturale, le cadre des
-{% wiki(slug="world-age") %}âges du monde{% end %} propre au corpus, et
+{% <wiki slug="world-age"> %}âges du monde{% </wiki> %} propre au corpus, et
 l'[Ère du Verseau](/timeline/age-of-aquarius/) de la chronologie de ce
 projet s'ouvre à moins de cinq ans de la date de Sendy : le canon fixe
 l'ère de l'Apocalypse — l'apocalypse comme dévoilement — à 1945, l'année
@@ -632,8 +632,8 @@ aux dieux »* — transmutant, volant, atteignant la Lune, et en temps
 voulu semant d'autres mondes comme une nouvelle *« race de dieux »* : ses
 Einstein et ses Oppenheimer, les « monstres » de l'expérience actuelle,
 devenant les Élohim de l'âge suivant. La version du canon est la doctrine
-que ce corpus classe sous {% wiki(slug="cosmic-chain") %}la chaîne
-cosmique{% end %} et {% wiki(slug="humanitarianism") %}l'héritage{% end %} :
+que ce corpus classe sous {% <wiki slug="cosmic-chain"> %}la chaîne
+cosmique{% </wiki> %} et {% <wiki slug="humanitarianism"> %}l'héritage{% </wiki> %} :
 des créateurs créés par leurs créateurs, créant à leur tour des
 créateurs, sans origine ni sommet — le même relais que Sendy esquissa,
 parcouru dans [l'infini dans les deux
@@ -649,7 +649,7 @@ des insulaires du Pacifique bâtissant des tours de contrôle en bambou
 après le départ des Américains « vers les cieux » — quatre décennies
 avant les chapitres John Frum de Biglino ; l'insistance, dans les deux
 systèmes, que *rien de surnaturel n'existe* et que
-{% wiki(slug="infinity") %}l'infini{% end %} est le seul nom honnête pour
+{% <wiki slug="infinity"> %}l'infini{% </wiki> %} est le seul nom honnête pour
 ce vers quoi la religion faisait signe. Sendy : *« Iahvé est aussi
 immatériel qu'un principe mathématique »*. Le canon : aucune Personne au
 sommet, parce qu'il n'y a pas de sommet.
@@ -664,15 +664,15 @@ deux projets.
 
 **Création versus recolonisation.** Les Élohim du canon *créent* : la vie
 sur Terre, toute entière, est leur travail de laboratoire, de l'algue à
-l'homme — {% wiki(slug="life-engineering") %}l'ingénierie du
-vivant{% end %} dans le vocabulaire du corpus, énoncée à la première
+l'homme — {% <wiki slug="life-engineering"> %}l'ingénierie du
+vivant{% </wiki> %} dans le vocabulaire du corpus, énoncée à la première
 personne dans le premier livre :
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=25) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={25}> %}
 C'est alors que les plus habiles d'entre nous voulurent créer un homme
 comme nous artificiellement. Chaque équipe se mit au travail, nous pûmes
 comparer bientôt nos créations.
-{% end %}
+{% </library> %}
 
 Les Célestes de Sendy ne font rien de tel. Dans sa lecture les bipèdes
 sont *indigènes* — *surgis du sol*, évolués sur Terre selon le récit
@@ -697,11 +697,11 @@ le leur un récit de manufacture.
 **Le rang — et la nature — de Yahvé.** Les lecteurs des Explicatifs
 frères connaissent le motif : Wallis épingle le dragon sur Yahvé, Biglino
 le rétrograde en gouverneur territorial mineur, le canon l'installe comme
-président du {% wiki(slug="council-of-the-eternals") %}Conseil des
-Éternels{% end %}
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=56) %}LLQDV 7:56{% end %}).
+président du {% <wiki slug="council-of-the-eternals"> %}Conseil des
+Éternels{% </wiki> %}
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={56}> %}LLQDV 7:56{% </libref> %}).
 Sendy fait ce qu'aucun des trois ne fait : il retire
-{% wiki(slug="yahweh") %}Yahvé{% end %} du rôle des personnes tout court.
+{% <wiki slug="yahweh"> %}Yahvé{% </wiki> %} du rôle des personnes tout court.
 Son Iahvé est le *Principe* imprononçable — la « Loi des lois »,
 l'orthodoxie mathématique de l'univers qu'Einstein cherchait dans les
 équations de champ et que Carnot entrevit en thermodynamique — auquel les
@@ -714,9 +714,9 @@ puis signale toute la zone, dans une phrase qui montre sa qualité
 d'analyste : *« "Iahvé" est le point faible de ma thèse »*, parce que trop
 d'explications également convaincantes demeurent. Mettez les quatre
 lectures en rang — dragon, lieutenant, principe, président — et notez ce
-que le désaccord prouve : {% claim(type="inferred", id="woh-claim-0042") %}quatre littéralistes, travaillant les mêmes
+que le désaccord prouve : {% <claim type="inferred" id="woh-claim-0042"> %}quatre littéralistes, travaillant les mêmes
 versets, s'accordent complètement pour dire qu'*elohim* est pluriel et
-concret, et ne divergent que sur l'organigramme au-dessus.{% end %} Le pluriel est
+concret, et ne divergent que sur l'organigramme au-dessus.{% </claim> %} Le pluriel est
 dans le texte ; la présidence, le canon en conviendrait, il a fallu un
 témoignage pour l'apprendre.
 
@@ -728,8 +728,8 @@ radio-et-laser entre égaux : la communauté galactique dont l'humanité
 dépose la demande d'adhésion en montant en niveau. Tout le programme
 pratique du canon est l'inverse : ils reviennent, ils ont dit quand les
 conditions seront prêtes, et la demande sur la table est une
-{% wiki(slug="embassy") %}ambassade{% end %} pour les recevoir — le
-{% wiki(slug="great-return") %}Grand Retour{% end %} comme diplomatie
+{% <wiki slug="embassy"> %}ambassade{% </wiki> %} pour les recevoir — le
+{% <wiki slug="great-return"> %}Grand Retour{% </wiki> %} comme diplomatie
 plutôt que comme archéologie. C'est la différence entre un legs et un
 rendez-vous, et elle découle de la différence la plus profonde de toutes —
 
@@ -749,7 +749,7 @@ en laissa une phrase, dans un passage sur l'affaire Betty et Barney Hill :
 Il ne nomme pas Vorilhon ; dans la France de 1975 aucun autre candidat
 n'existe. La phrase est aussi sèchement affectueuse que le sont les
 insultes de Sendy — *aimable*, *brave* — et elle énonce, comme un fait,
-l'affirmation au centre du dossier de plagiat{{ footnote(id="12") }} qui
+l'affirmation au centre du dossier de plagiat{{ <footnote id="12" /> }} qui
 ombrage les réputations des deux hommes depuis : que le jeune contacté
 avait *lu ses livres*. Le contenu du dossier se résume vite. Les
 parallèles entre le système de Sendy et le message de 1974 sont nombreux
@@ -803,8 +803,8 @@ fois.
 
 Ôtez le pari perdu et le scandale qui ne fut jamais le sien, et
 l'inventaire de ce qui reste debout est long — plus long, par idée, que
-pour tout autre auteur de l'{% wiki(slug="reference-corpus-of-the-raelian-canon") %}appareil
-de référence{% end %} du corpus.
+pour tout autre auteur de l'{% <wiki slug="reference-corpus-of-the-raelian-canon"> %}appareil
+de référence{% </wiki> %} du corpus.
 
 **La méthode.** Le principe de Schliemann et les cinq conditions de
 cohérence, hérités et formalisés dans les entrées de méthodologie du
@@ -820,14 +820,14 @@ pré-Renaissance — hébraïsants byzantins, Eckhart, Bruno, la Kabbale de
 Safran — comme *plus proche du texte* que le dilemme Dieu-ou-fable des
 Lumières. La position du corpus selon laquelle le surnaturel est une
 corruption tardive d'un dossier concret, et sa discipline de lecture à
-{% wiki(slug="four-levels") %}quatre niveaux{% end %}, ont leur charte
+{% <wiki slug="four-levels"> %}quatre niveaux{% </wiki> %}, ont leur charte
 moderne dans *Nous autres, gens du Moyen Âge*.
 
 **L'épine dorsale précessionnelle.** Les jours de la Genèse comme âges du
 monde, l'argument d'Hipparque pour l'antiquité du savoir précessionnel, la
 distinction des deux Verseaux, l'alliance avec *Le Moulin d'Hamlet* — tout
 cela désormais structurel dans le cadre
-{% wiki(slug="wheel-of-heaven") %}Wheel of Heaven{% end %} lui-même, qui
+{% <wiki slug="wheel-of-heaven"> %}Wheel of Heaven{% </wiki> %} lui-même, qui
 tire son nom même de l'objet que Sendy passa sa vie à désigner.
 
 **Des points de donnée gardés en fiducie.** Une poignée d'observations
@@ -841,7 +841,7 @@ fut bâtie pour remarquer. Sa position sur les OVNI — sceptique quant à la
 visite, insistant pour que le phénomène soit étudié statistiquement,
 ouverte aux mécanismes exotiques-mais-physiques comme ses hologrammes
 laser — se superpose presque exactement à la posture
-{% wiki(slug="ufology") %}ufologique{% end %} propre au corpus, et son
+{% <wiki slug="ufology"> %}ufologique{% </wiki> %} propre au corpus, et son
 mépris pour la *« littérature nauséabonde »* de la presse des soucoupes
 est l'ancêtre de l'allergie de ce projet à la même.
 
@@ -887,17 +887,17 @@ sur la Lune, des hôtes plutôt que des fouilleurs. Sendy aurait exigé la
 chose habituelle de cette affirmation — une conséquence, vérifiable, avec
 une date — et le canon, chose inhabituelle pour une religion, en offre
 une : les créateurs reviennent quand l'ambassade est bâtie et l'âge
-s'achève ; les {% wiki(slug="third-temple") %}termes sont par
-écrit{% end %}. Il en aurait lu les petits caractères avec son monocle et
+s'achève ; les {% <wiki slug="third-temple"> %}termes sont par
+écrit{% </wiki> %}. Il en aurait lu les petits caractères avec son monocle et
 en aurait fait une plaisanterie. C'est une perte pour toute la
 conversation qu'il n'ait pas vécu pour la faire. *Pari tenu.*
 
 ## Pour aller plus loin
 
-- {% wiki(slug="sendys-conditions-of-coherence") %}Les conditions de
-  cohérence de Sendy{% end %}, l'entrée formelle du corpus sur sa
-  méthodologie, et la {% wiki(slug="biglino-method") %}méthode
-  Biglino{% end %} avec laquelle elle s'apparie.
+- {% <wiki slug="sendys-conditions-of-coherence"> %}Les conditions de
+  cohérence de Sendy{% </wiki> %}, l'entrée formelle du corpus sur sa
+  méthodologie, et la {% <wiki slug="biglino-method"> %}méthode
+  Biglino{% </wiki> %} avec laquelle elle s'apparie.
 - [Le pari du traducteur](/articles/the-translators-wager/) et
   [L'archidiacre et le dragon](/articles/the-archdeacon-and-the-dragon/),
   les études sœurs de Mauro Biglino et Paul Wallis — les deux héritiers

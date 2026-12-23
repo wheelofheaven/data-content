@@ -31,19 +31,21 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Extrasolar planet; political and civilizational center of the Elohim, the civilization the framework reads as having engineered terrestrial life"
-principal_source = "Claude Vorilhon, *Message from the Designers* (Tagman Press, 2005), consolidating *Le Livre qui dit la vérité* (1974), *Les Extra-Terrestres m'ont emmené sur leur planète* (1975), and *Accueillir les Extra-Terrestres* (1979)"
-location_from_home_star = "236,000 parasangs (~70.8 billion km, ~474 AU); the home star is described as much larger than the Sun"
-location_from_earth = "30,000,000 parasangs (~9 trillion km, roughly one light-year) — a figure that conflicts with known stellar distances, which the source addresses by deliberate obfuscation and a variable-lightspeed cosmology"
-parasang_unit = "A unit the source redefines as the distance light travels in one second (~300,000 km); the word is borrowed from an ancient Persian measure of road distance"
-environment = "Mild temperature; lush vegetation and exotic flora; azure seas; a landscape the source describes as paradisal"
-civilization = "~7 billion inhabitants; seven provinces; an official language close to ancient Hebrew"
-council_of_eternals = "~700 Elohim members plus ~8,400 resurrected humans, presided by Yahweh (the first individual cloned and memory-transferred, ~25,000 years ago)"
-economy = "Post-scarcity; atomic energy; biological robots performing manual labor; intellectual and creative work as the main human pursuit"
-travel_technology = "Atom-based propulsion at seven times lightspeed; the journey to Earth took about two months at the time of contact (1973–75), and far less by 1975"
-relationship_to_planet_of_eternals = "The source allows two readings: the home planet IS the Planet of the Eternals (single-planet), or the Planet of the Eternals is a second, smaller world in the same system (two-planet). The framework treats both as compatible with the source."
-distinguished_from = "The intergalactic ship stationed near Earth (nine crew: seven provincial representatives plus two vessel officers); the Elohim's Earth-based installations (Andean, Himalayan, Greek, and others); the Mormon Kolob, which the corpus does not identify with the Elohim's star"
-status_in_framework = "The principal extraterrestrial location in the framework: the seat of the Council of the Eternals and the home of the resurrected prophets, and the political center of the civilization that runs the Earth project"
+rows = [
+    ["type", "Extrasolar planet; political and civilizational center of the Elohim, the civilization the framework reads as having engineered terrestrial life"],
+    ["principal_source", "Claude Vorilhon, *Message from the Designers* (Tagman Press, 2005), consolidating *Le Livre qui dit la vérité* (1974), *Les Extra-Terrestres m'ont emmené sur leur planète* (1975), and *Accueillir les Extra-Terrestres* (1979)"],
+    ["location_from_home_star", "236,000 parasangs (~70.8 billion km, ~474 AU); the home star is described as much larger than the Sun"],
+    ["location_from_earth", "30,000,000 parasangs (~9 trillion km, roughly one light-year) — a figure that conflicts with known stellar distances, which the source addresses by deliberate obfuscation and a variable-lightspeed cosmology"],
+    ["parasang_unit", "A unit the source redefines as the distance light travels in one second (~300,000 km); the word is borrowed from an ancient Persian measure of road distance"],
+    ["environment", "Mild temperature; lush vegetation and exotic flora; azure seas; a landscape the source describes as paradisal"],
+    ["civilization", "~7 billion inhabitants; seven provinces; an official language close to ancient Hebrew"],
+    ["council_of_eternals", "~700 Elohim members plus ~8,400 resurrected humans, presided by Yahweh (the first individual cloned and memory-transferred, ~25,000 years ago)"],
+    ["economy", "Post-scarcity; atomic energy; biological robots performing manual labor; intellectual and creative work as the main human pursuit"],
+    ["travel_technology", "Atom-based propulsion at seven times lightspeed; the journey to Earth took about two months at the time of contact (1973–75), and far less by 1975"],
+    ["relationship_to_planet_of_eternals", "The source allows two readings: the home planet IS the Planet of the Eternals (single-planet), or the Planet of the Eternals is a second, smaller world in the same system (two-planet). The framework treats both as compatible with the source."],
+    ["distinguished_from", "The intergalactic ship stationed near Earth (nine crew: seven provincial representatives plus two vessel officers); the Elohim's Earth-based installations (Andean, Himalayan, Greek, and others); the Mormon Kolob, which the corpus does not identify with the Elohim's star"],
+    ["status_in_framework", "The principal extraterrestrial location in the framework: the seat of the Council of the Eternals and the home of the resurrected prophets, and the political center of the civilization that runs the Earth project"],
+]
 +++
 
 **The Elohim Home Planet** is, in the Wheel of Heaven framework, the extrasolar
@@ -54,9 +56,9 @@ civilization. It is described across the three Raëlian source books consolidate
 as *Message from the Designers*: a world roughly one light-year from Earth, mild
 and lush and ringed by azure seas, home to some seven billion people whose
 official language is close to ancient Hebrew, and organized as a post-scarcity
-civilization far in advance of Earth's. {% claim(type="framework", id="woh-claim-0001") %}The corpus reads it as the political and
+civilization far in advance of Earth's. {% <claim type="framework" id="woh-claim-0001"> %}The corpus reads it as the political and
 civilizational center of the makers who, on its account, engineered terrestrial
-life{% end %} — the place the [Yahweh](../yahweh/)-led Council directs the long Earth
+life{% </claim> %} — the place the [Yahweh](../yahweh/)-led Council directs the long Earth
 project from, and the home the resurrected prophets are said to inhabit. (This
 entry also covers what the source calls the *Planet of the Eternals*, treated
 below as a reading of the same material.)

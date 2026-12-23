@@ -25,15 +25,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Raëlianischer Oberbegriff; die sieben wichtigsten politisch-religiös-kulturellen Weisungen, die Jahwe Vorilhon beim Kontakt im Dezember 1973 übermittelte"
-principal_source = "*Das Buch, das die Wahrheit sagt* (Vorilhon, 1974), sechstes Kapitel; *Außerirdische brachten mich auf ihren Planeten* (Vorilhon, 1975), Abschnitt ‚Die Schlüssel‘; *Empfangen wir die Außerirdischen* (Vorilhon, 1979); zusammengeführt in *Botschaft der Designer* (2005)"
-the_seven_commandments = "(1) Geniokratie — politische Regierung; (2) Humanitarismus — Eigentum und Erbe; (3) Weltregierung — politische Koordination; (4) Entmilitarisierung — Frieden; (5) Wissenschaft als Religion — religiös-kulturell; (6) Telepathische Schulung — kognitive Entwicklung; (7) Metaphysische Klarstellungen — lehrmäßig-kosmologisch"
-source_textual_structure = "Ursprüngliches Kapitel VI von 1974: vier Abschnitte (Geniocracy, Humanitarianism, World Government, Your Mission), wobei Your Mission die institutionelle Aufgabe der Raëlianer getrennt von den strukturellen Geboten darlegt; die Aufzählung von sieben Geboten ist eine spätere Zusammenführung, die dem weiteren Korpus treu bleibt"
-mosaic_decalogue_parallel = "Gepaart mit dem mosaischen Dekalog des Widder-Zeitalters (Exodus 20,1–17; Deuteronomium 5,6–21) als dessen Nachfolgeformulierung für das Wassermann-Zeitalter; beide von Jahwe übermittelt; die Verschiebung führt vom individuell-ethischen Verbot („du sollst nicht“) zum kollektiv-zivilisatorischen Aufbau („ihr sollt entwickeln“)"
-distinguished_from = "Der mosaische Dekalog (die gepaarte Formulierung des Widder-Zeitalters); die raëlianische Mission (die im Abschnitt 'Your Mission' von 1974 gesondert dargelegte institutionelle Aufgabe); die Botschaft (die konkrete Bauvorgabe); die Apokalypse (der Schwellenmoment); das Goldene Zeitalter (die Lebensform, die eine vollständige Umsetzung hervorbringen soll)"
-parallel_traditions = "Der mosaische Dekalog; das Heiligkeitsgesetz und das deuteronomische Gesetz; die Bergpredigt; die Fünf Säulen des Islam; der buddhistische Edle Achtfache Pfad und die Fünf Silas; die hinduistischen Purusharthas; die konfuzianischen Fünf Beziehungen; Platons *Politeia* und *Nomoi*; die utopische Tradition (More, Bacon, Campanella); aufklärerische, sozialistische und demokratische Programme; die Allgemeine Erklärung der Menschenrechte (1948); die UN-Ziele für nachhaltige Entwicklung (2015)"
-status_in_framework = "Grundlegender Oberbegriff, der die sieben Programmelemente des Wassermann-Zeitalters zusammenfasst; tragend für die eschatologische und kosmologische Architektur des Korpus"
-contingent_implementation = "Not immediate institutional change but directional orientation across centuries; long-term socio-political-cultural reorganization implementing the program at planetary civilizational scale"
+rows = [
+    ["type", "Raëlianischer Oberbegriff; die sieben wichtigsten politisch-religiös-kulturellen Weisungen, die Jahwe Vorilhon beim Kontakt im Dezember 1973 übermittelte"],
+    ["principal_source", "*Das Buch, das die Wahrheit sagt* (Vorilhon, 1974), sechstes Kapitel; *Außerirdische brachten mich auf ihren Planeten* (Vorilhon, 1975), Abschnitt ‚Die Schlüssel‘; *Empfangen wir die Außerirdischen* (Vorilhon, 1979); zusammengeführt in *Botschaft der Designer* (2005)"],
+    ["the_seven_commandments", "(1) Geniokratie — politische Regierung; (2) Humanitarismus — Eigentum und Erbe; (3) Weltregierung — politische Koordination; (4) Entmilitarisierung — Frieden; (5) Wissenschaft als Religion — religiös-kulturell; (6) Telepathische Schulung — kognitive Entwicklung; (7) Metaphysische Klarstellungen — lehrmäßig-kosmologisch"],
+    ["source_textual_structure", "Ursprüngliches Kapitel VI von 1974: vier Abschnitte (Geniocracy, Humanitarianism, World Government, Your Mission), wobei Your Mission die institutionelle Aufgabe der Raëlianer getrennt von den strukturellen Geboten darlegt; die Aufzählung von sieben Geboten ist eine spätere Zusammenführung, die dem weiteren Korpus treu bleibt"],
+    ["mosaic_decalogue_parallel", "Gepaart mit dem mosaischen Dekalog des Widder-Zeitalters (Exodus 20,1–17; Deuteronomium 5,6–21) als dessen Nachfolgeformulierung für das Wassermann-Zeitalter; beide von Jahwe übermittelt; die Verschiebung führt vom individuell-ethischen Verbot („du sollst nicht“) zum kollektiv-zivilisatorischen Aufbau („ihr sollt entwickeln“)"],
+    ["distinguished_from", "Der mosaische Dekalog (die gepaarte Formulierung des Widder-Zeitalters); die raëlianische Mission (die im Abschnitt 'Your Mission' von 1974 gesondert dargelegte institutionelle Aufgabe); die Botschaft (die konkrete Bauvorgabe); die Apokalypse (der Schwellenmoment); das Goldene Zeitalter (die Lebensform, die eine vollständige Umsetzung hervorbringen soll)"],
+    ["parallel_traditions", "Der mosaische Dekalog; das Heiligkeitsgesetz und das deuteronomische Gesetz; die Bergpredigt; die Fünf Säulen des Islam; der buddhistische Edle Achtfache Pfad und die Fünf Silas; die hinduistischen Purusharthas; die konfuzianischen Fünf Beziehungen; Platons *Politeia* und *Nomoi*; die utopische Tradition (More, Bacon, Campanella); aufklärerische, sozialistische und demokratische Programme; die Allgemeine Erklärung der Menschenrechte (1948); die UN-Ziele für nachhaltige Entwicklung (2015)"],
+    ["status_in_framework", "Grundlegender Oberbegriff, der die sieben Programmelemente des Wassermann-Zeitalters zusammenfasst; tragend für die eschatologische und kosmologische Architektur des Korpus"],
+    ["contingent_implementation", "Not immediate institutional change but directional orientation across centuries; long-term socio-political-cultural reorganization implementing the program at planetary civilizational scale"],
+]
 +++
 
 **The New Commandments** are, in the Wheel of Heaven framework, the seven
@@ -60,10 +62,10 @@ proposals. Each names a dimension of the same Aquarian-age reorganization, and
 each has, or will have, its own dedicated entry; the summaries below give only
 enough to place them.
 
-**1. [Geniocracy](../geniocracy/) — governance.** {% claim(type="framework", id="woh-claim-0032") %}A "selective democracy" that
+**1. [Geniocracy](../geniocracy/) — governance.** {% <claim type="framework" id="woh-claim-0032"> %}A "selective democracy" that
 ties political eligibility to measured intelligence: voting for those at least
 ten percent above the population average, eligibility for office for those at
-least fifty percent above.{% end %} The source argues the case through the
+least fifty percent above.{% </claim> %} The source argues the case through the
 cells-of-the-body metaphor — the foot does not vote on what the hand should
 lift — and through the example of Copernicus, condemned by a majority that
 lacked the knowledge to judge him.
@@ -191,9 +193,9 @@ socio-political-cultural core of a larger Aquarian-age plan that also includes
 the Mission and [Embassy](../embassy/) (the institutional task
 set apart in 1974), the [Apocalypse](../apocalypse/) as the threshold the age
 must navigate, and the [Golden Age](../golden-age/) as the form of life that
-full implementation is meant to produce. {% claim(type="framework", id="woh-claim-0033") %}The related doctrines of
+full implementation is meant to produce. {% <claim type="framework" id="woh-claim-0033"> %}The related doctrines of
 [Paradism](../paradism/) and [Cyberparadism](../cyberparadism/) work out the
-post-scarcity, post-money end-state toward which Humanitarianism points.{% end %}
+post-scarcity, post-money end-state toward which Humanitarianism points.{% </claim> %}
 
 ## Comparative and critical perspectives
 

@@ -87,7 +87,7 @@ ihren Vorrat an Geschichten. Die Chronologie liefert eine Richtung; die
 Archäologie liefert Gelegenheiten des Kontakts. Keines dieser Stücke ist gleich
 sicher, und nur wenige geben den genauen Reisenden zu erkennen, der eine
 Erzählung trug. Zusammengenommen machen sie das archaische Griechenland
-innerhalb einer vernetzten östlichen Mittelmeerwelt sichtbar.{{ footnote(id="1") }}
+innerhalb einer vernetzten östlichen Mittelmeerwelt sichtbar.{{ <footnote id="1" /> }}
 
 Diese Methode setzt auch Wheel of Heaven eine Disziplin. Die belegte Wanderung
 der Geschichten muss dargelegt sein, bevor irgendeine tiefere Lesart dieser
@@ -174,7 +174,7 @@ Nachleben im Kult. Hesiod ordnet die Geschichte um Gaias Rat, die Gerechtigkeit
 des Zeus und die feste Ordnung des Olymp neu. Das griechische Gedicht ist keine
 beschädigte hethitische Tafel. Es ist eine griechische Theogonie, errichtet aus
 ererbtem und empfangenem Stoff. Am Ende des Kapitels nennt West das Ergebnis
-„eine wahrhaft außerordentliche Anhäufung orientalischen Materials“.{{ footnote(id="2") }}
+„eine wahrhaft außerordentliche Anhäufung orientalischen Materials“.{{ <footnote id="2" /> }}
 
 Das ist der festeste Stand in der ganzen Debatte: Abhängigkeit mit Umformung.
 Ein brauchbares Argument über altorientalischen Einfluss sollte dort beginnen
@@ -265,7 +265,7 @@ bittet die Muse, von einem weitgereisten Mann zu singen, der die Städte sah und
 den Sinn vieler Menschen kennenlernte, auf dem Meer litt und um die Heimkehr
 rang. Das *Gilgamesch-Epos* in seiner babylonischen Standardfassung beginnt mit
 einem Mann, dessen Wissen daher rührt, dass er alles sah, das Verborgene
-aufdeckte und Kunde aus der Zeit vor der Flut zurückbrachte.{{ footnote(id="3") }}
+aufdeckte und Kunde aus der Zeit vor der Flut zurückbrachte.{{ <footnote id="3" /> }}
 Die beiden Anfänge führen Helden ein, die durch Reise, Leid, Wissen und Rückkehr
 von einer Grenze bestimmt sind, die gewöhnliche Menschen nicht überschreiten.
 
@@ -382,19 +382,19 @@ Alles bisher Gesagte gehört zur direkten Schicht dieses Artikels: vergleichende
 Philologie, Literaturgeschichte und plausible menschliche Übertragung, jeweils
 mit abgestufter Zuversicht. Was folgt, wechselt die Belegkategorie. Es ist
 `speculative` und `framework`, von Wheel of Heaven vertreten und von keiner
-etablierten Disziplin gestützt.{{ footnote(id="4") }}
+etablierten Disziplin gestützt.{{ <footnote id="4" /> }}
 
 Der kanonische Anker ist knapp. In
-{% libref(book="the-book-which-tells-the-truth", chapter=5, verse=54) %}TBWTT 5:54{% end %}
+{% <libref book="the-book-which-tells-the-truth" chapter={5} verse={54}> %}TBWTT 5:54{% </libref> %}
 erscheint Griechenland unter den Regionen, in denen die
-{% wiki(slug="elohim") %}Elohim{% end %} Stützpunkte unterhielten, mit der
+{% <wiki slug="elohim"> %}Elohim{% </wiki> %} Stützpunkte unterhielten, mit der
 angefügten Aussage, seine Mythologie enthalte Zeugnisse. Behauptung 0004
 entfaltet einen möglichen Inhalt dieser Aussage: Die Thronfolge im Himmel, die
 Götterkriege, die Versammlung, die Verbindungen von Göttern und Menschen und die
 bestrafte Weitergabe des Wissens werden als verwandelte Erinnerung an den
-{% wiki(slug="theomachy") %}Rat-Serpentinen-Konflikt{% end %} gelesen.
-{% claim(type="framework", id="woh-claim-0007") %}Behauptung 0007 stellt Griechenland in die weitere Sphäre des Wirkens, deren
-Schwerpunkt der Kanon im Alten Orient verortet.{% end %}
+{% <wiki slug="theomachy"> %}Rat-Serpentinen-Konflikt{% </wiki> %} gelesen.
+{% <claim type="framework" id="woh-claim-0007"> %}Behauptung 0007 stellt Griechenland in die weitere Sphäre des Wirkens, deren
+Schwerpunkt der Kanon im Alten Orient verortet.{% </claim> %}
 
 West verändert die Bedingungen, unter denen diese Lesart möglich ist. Eine
 griechische Parallele kann nicht als unabhängiger zweiter Zeuge behandelt
@@ -424,11 +424,11 @@ Aus der Unterscheidung ergeben sich drei Einschränkungen:
   Geschichten bewegten sich durch Menschen; der Rahmen erhebt keinen
   konkurrierenden Anspruch über ihre Reise.
 
-{% claim(type="speculative", id="woh-claim-0004") %}In der Lesart von Wheel of Heaven ist der stärkste Anwärter auf bewahrte
+{% <claim type="speculative" id="woh-claim-0004"> %}In der Lesart von Wheel of Heaven ist der stärkste Anwärter auf bewahrte
 Erinnerung die Architektur, nicht das Kostüm: eine regierende Versammlung, in
 ihrer Politik gespalten, der Konflikt zwischen göttlichen Fraktionen, eine
 Abfolge herrschender Ordnungen, der Eingriff in die menschliche Entwicklung und
-die Strafe für unbefugte Enthüllung.{% end %} Selbst dort bleiben die literarische
+die Strafe für unbefugte Enthüllung.{% </claim> %} Selbst dort bleiben die literarische
 Übertragung und die gesellschaftliche Projektion hinreichende Alternativen. Der
 Rahmen hat noch keine textliche Einzelheit hervorgebracht, die sie nicht
 erklären könnten.
@@ -483,9 +483,9 @@ seine berühmtesten Parallelen und sorgfältiger als sein Schlagwort. Hesiod und
 Kumarbi liefern einen gegliederten Fall von Abhängigkeit. Die
 Kampfüberlieferungen zeigen eine bewegliche Familie, deren Unterschiede lesbar
 bleiben. Dichterisches Verfahren und Diktion offenbaren den Kontakt im Innern
-des Handwerks. {% claim(type="direct", id="woh-claim-0005") %}Die *Odyssee* und das *Gilgamesch-Epos* geben eine starke
+des Handwerks. {% <claim type="direct" id="woh-claim-0005"> %}Die *Odyssee* und das *Gilgamesch-Epos* geben eine starke
 erzählerische Beziehung zu erkennen, ohne ihre Helden ineinanderfallen zu
-lassen.{% end %} Archäologie und Sozialgeschichte liefern mehrere Korridore und
+lassen.{% </claim> %} Archäologie und Sozialgeschichte liefern mehrere Korridore und
 verweigern uns doch die Reiseroute jeder einzelnen Erzählung.
 
 Das Ergebnis ist weder ein autonomes Wunder namens Griechenland noch ein
@@ -504,6 +504,6 @@ belegt. Was unter dem Wetter liegt, bleibt die Frage.
 
 - [*Die Welt hinter der Odyssee*](/articles/the-world-behind-the-odyssey/) — der erste Artikel: die mündliche Komposition, die Erinnerung der Bronzezeit und die göttliche Welt, die Homer voraussetzt.
 - [*Die Ostseite Homers*](/articles/the-east-face-of-homer/) — der zweite Artikel: der östliche Korridor, die Grenzen der literarischen Entlehnung und die beiden Momente des kanonischen Wirkens in Griechenland.
-- Der Eintrag {% wiki(slug="theomachy") %}Theomachie{% end %} vergleicht die Familie des Götterkampfs über die Überlieferungen hinweg.
+- Der Eintrag {% <wiki slug="theomachy"> %}Theomachie{% </wiki> %} vergleicht die Familie des Götterkampfs über die Überlieferungen hinweg.
 - Die [Theogonie](/library/theogony-woh/) und die [Gilgamesch-Fluttafel](/library/gilgamesh-woh/) liegen in den eigenen Übersetzungen des Korpus vor.
 - Der Datensatz [Theomachie-Querverweise](/datasets/theomachy-crossrefs/) legt die Vergleichsebene Stelle für Stelle offen.

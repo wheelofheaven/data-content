@@ -25,15 +25,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "雷尔派的总括性概念；耶和华在 1973 年 12 月接触期间传达给沃里隆的七条主要的政治—宗教—文化指令"
-principal_source = "《揭示真相之书》（沃里隆，1974），第六章；《外星人带我去他们的行星》（沃里隆，1975），「钥匙」一节；《让我们欢迎外星人》（沃里隆，1979）；汇编于 《来自设计者的信息》（2005）"
-the_seven_commandments = "(1) 天才政治——政治治理；(2) 人道主义——财产与继承；(3) 世界政府——政治协调；(4) 非军事化——和平；(5) 以科学为宗教——宗教文化；(6) 心灵感应修习——认知发展；(7) 形而上学澄清——教义与宇宙论"
-source_textual_structure = "1974 年原版第六章：四节（Geniocracy、Humanitarianism、World Government、Your Mission），其中 Your Mission 一节在各项结构性诫命之外另行规定了雷尔派的机构任务；七条的列举是后来忠于更广文集的汇整"
-mosaic_decalogue_parallel = "与白羊座时代的摩西十诫（出埃及记 20:1-17；申命记 5:6-21）成对，作为水瓶座时代的后继表述；两者皆由耶和华传达；转变在于从个人伦理的禁令（「不可」）转向集体文明的建设（「你们要发展」）"
-distinguished_from = "摩西十诫（白羊座时代的成对表述）；雷尔派使命（1974 年 'Your Mission' 一节中另行规定的机构任务）；大使馆（具体的建筑要求）；启示（门槛时刻）；黄金时代（全面实施所欲带来的生活形态）"
-parallel_traditions = "摩西十诫；圣洁法典与申命法典；登山宝训；伊斯兰教的五功；佛教的八正道与五戒；印度教的人生四目标；儒家的五伦；柏拉图的 *Republic* 与 *Laws*；乌托邦传统（莫尔、培根、康帕内拉）；启蒙、社会主义与民主的各种纲领；《世界人权宣言》（1948）；联合国可持续发展目标（2015）"
-status_in_framework = "汇集水瓶座时代七项纲领要素的基础性总括概念；对文集的末世论与宇宙论架构具有承重作用"
-contingent_implementation = "并非即刻的制度变革，而是历经数个世纪逐步迈向的方向；行星尺度上长期的社会—政治—文化重组"
+rows = [
+    ["type", "雷尔派的总括性概念；耶和华在 1973 年 12 月接触期间传达给沃里隆的七条主要的政治—宗教—文化指令"],
+    ["principal_source", "《揭示真相之书》（沃里隆，1974），第六章；《外星人带我去他们的行星》（沃里隆，1975），「钥匙」一节；《让我们欢迎外星人》（沃里隆，1979）；汇编于 《来自设计者的信息》（2005）"],
+    ["the_seven_commandments", "(1) 天才政治——政治治理；(2) 人道主义——财产与继承；(3) 世界政府——政治协调；(4) 非军事化——和平；(5) 以科学为宗教——宗教文化；(6) 心灵感应修习——认知发展；(7) 形而上学澄清——教义与宇宙论"],
+    ["source_textual_structure", "1974 年原版第六章：四节（Geniocracy、Humanitarianism、World Government、Your Mission），其中 Your Mission 一节在各项结构性诫命之外另行规定了雷尔派的机构任务；七条的列举是后来忠于更广文集的汇整"],
+    ["mosaic_decalogue_parallel", "与白羊座时代的摩西十诫（出埃及记 20:1-17；申命记 5:6-21）成对，作为水瓶座时代的后继表述；两者皆由耶和华传达；转变在于从个人伦理的禁令（「不可」）转向集体文明的建设（「你们要发展」）"],
+    ["distinguished_from", "摩西十诫（白羊座时代的成对表述）；雷尔派使命（1974 年 'Your Mission' 一节中另行规定的机构任务）；大使馆（具体的建筑要求）；启示（门槛时刻）；黄金时代（全面实施所欲带来的生活形态）"],
+    ["parallel_traditions", "摩西十诫；圣洁法典与申命法典；登山宝训；伊斯兰教的五功；佛教的八正道与五戒；印度教的人生四目标；儒家的五伦；柏拉图的 *Republic* 与 *Laws*；乌托邦传统（莫尔、培根、康帕内拉）；启蒙、社会主义与民主的各种纲领；《世界人权宣言》（1948）；联合国可持续发展目标（2015）"],
+    ["status_in_framework", "汇集水瓶座时代七项纲领要素的基础性总括概念；对文集的末世论与宇宙论架构具有承重作用"],
+    ["contingent_implementation", "并非即刻的制度变革，而是历经数个世纪逐步迈向的方向；行星尺度上长期的社会—政治—文化重组"],
+]
 +++
 
 **The New Commandments** are, in the Wheel of Heaven framework, the seven
@@ -60,10 +62,10 @@ proposals. Each names a dimension of the same Aquarian-age reorganization, and
 each has, or will have, its own dedicated entry; the summaries below give only
 enough to place them.
 
-**1. [Geniocracy](../geniocracy/) — governance.** {% claim(type="framework", id="woh-claim-0032") %}A "selective democracy" that
+**1. [Geniocracy](../geniocracy/) — governance.** {% <claim type="framework" id="woh-claim-0032"> %}A "selective democracy" that
 ties political eligibility to measured intelligence: voting for those at least
 ten percent above the population average, eligibility for office for those at
-least fifty percent above.{% end %} The source argues the case through the
+least fifty percent above.{% </claim> %} The source argues the case through the
 cells-of-the-body metaphor — the foot does not vote on what the hand should
 lift — and through the example of Copernicus, condemned by a majority that
 lacked the knowledge to judge him.
@@ -191,9 +193,9 @@ socio-political-cultural core of a larger Aquarian-age plan that also includes
 the Mission and [Embassy](../embassy/) (the institutional task
 set apart in 1974), the [Apocalypse](../apocalypse/) as the threshold the age
 must navigate, and the [Golden Age](../golden-age/) as the form of life that
-full implementation is meant to produce. {% claim(type="framework", id="woh-claim-0033") %}The related doctrines of
+full implementation is meant to produce. {% <claim type="framework" id="woh-claim-0033"> %}The related doctrines of
 [Paradism](../paradism/) and [Cyberparadism](../cyberparadism/) work out the
-post-scarcity, post-money end-state toward which Humanitarianism points.{% end %}
+post-scarcity, post-money end-state toward which Humanitarianism points.{% </claim> %}
 
 ## Comparative and critical perspectives
 

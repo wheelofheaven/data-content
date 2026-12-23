@@ -25,17 +25,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Religious symbol; a hexagram of two interlocked equilateral triangles forming a six-pointed star, with a wide cross-cultural distribution"
-basic_form = "Two interlocked equilateral triangles, one pointing up and one pointing down, forming a six-pointed star (hexagram); six outer points around a central hexagon"
-hebrew_designation = "*Magen David* (מָגֵן דָּוִד, 'Shield of David'), the standard Jewish name across the medieval and modern periods"
-oldest_known_usage = "The hexagram has cross-cultural use across Mesopotamian, Mediterranean, and South Asian traditions long predating any Jewish association; the specific Jewish-symbol identification is modern (seventeenth century onward)"
-principal_traditional_meanings = "Cosmic correspondence ('as above, so below', Hermetic); union of male and female principles (Hindu Shatkona); union of opposites and the four elements (Hermetic-alchemical); protective seal (Solomon's Seal); Jewish identity (modern); the alliance between creators and humanity (Sendy); the spatial dimension of infinity (Raëlian framework)"
-principal_cross_cultural_traditions = "Hindu (Shatkona); Hermetic-alchemical (the four-elements figure); Solomon's Seal (magical-protective use in medieval Jewish, Christian, and Islamic contexts); Mesopotamian and Mediterranean hexagram usage; modern Jewish and Zionist usage; Raëlian framework"
-position_in_raelian_framework = "Outer component of the Raëlian Symbol of Infinity (the composite emblem with a central swastika or galaxy-spiral); represents the spatial dimension of infinity through 'as above, so below'; in Sendy's reading, the seal of the alliance between the creators (upward triangle) and humanity (downward triangle)"
-modern_jewish_symbol_status = "The principal Jewish symbol since roughly the late nineteenth century; adopted by the Zionist movement at the First Zionist Congress (1897); imposed as the yellow identifying badge under the Nazi regime; placed on the flag of Israel (1948)"
-distinguished_from = "The swastika (the other component of the Raëlian Symbol of Infinity); the Raëlian Symbol of Infinity itself (separate entry); the pentagram and other star forms; the flag of Israel as a specific national-political use"
-status_in_source_material = "Documented; Yahweh's passages give the symbol its 'as above, so below' meaning, and Sendy adds the alliance-covenant reading"
-principal_text = "*The Book Which Tells the Truth* (1974), 'Watching Over the Chosen People'; *Extra-Terrestrials Took Me to Their Planet* (1975), 'Neither God nor Soul'; Jean Sendy, *L'ère du Verseau* (1970)"
+rows = [
+    ["type", "Religious symbol; a hexagram of two interlocked equilateral triangles forming a six-pointed star, with a wide cross-cultural distribution"],
+    ["basic_form", "Two interlocked equilateral triangles, one pointing up and one pointing down, forming a six-pointed star (hexagram); six outer points around a central hexagon"],
+    ["hebrew_designation", "*Magen David* (מָגֵן דָּוִד, 'Shield of David'), the standard Jewish name across the medieval and modern periods"],
+    ["oldest_known_usage", "The hexagram has cross-cultural use across Mesopotamian, Mediterranean, and South Asian traditions long predating any Jewish association; the specific Jewish-symbol identification is modern (seventeenth century onward)"],
+    ["principal_traditional_meanings", "Cosmic correspondence ('as above, so below', Hermetic); union of male and female principles (Hindu Shatkona); union of opposites and the four elements (Hermetic-alchemical); protective seal (Solomon's Seal); Jewish identity (modern); the alliance between creators and humanity (Sendy); the spatial dimension of infinity (Raëlian framework)"],
+    ["principal_cross_cultural_traditions", "Hindu (Shatkona); Hermetic-alchemical (the four-elements figure); Solomon's Seal (magical-protective use in medieval Jewish, Christian, and Islamic contexts); Mesopotamian and Mediterranean hexagram usage; modern Jewish and Zionist usage; Raëlian framework"],
+    ["position_in_raelian_framework", "Outer component of the Raëlian Symbol of Infinity (the composite emblem with a central swastika or galaxy-spiral); represents the spatial dimension of infinity through 'as above, so below'; in Sendy's reading, the seal of the alliance between the creators (upward triangle) and humanity (downward triangle)"],
+    ["modern_jewish_symbol_status", "The principal Jewish symbol since roughly the late nineteenth century; adopted by the Zionist movement at the First Zionist Congress (1897); imposed as the yellow identifying badge under the Nazi regime; placed on the flag of Israel (1948)"],
+    ["distinguished_from", "The swastika (the other component of the Raëlian Symbol of Infinity); the Raëlian Symbol of Infinity itself (separate entry); the pentagram and other star forms; the flag of Israel as a specific national-political use"],
+    ["status_in_source_material", "Documented; Yahweh's passages give the symbol its 'as above, so below' meaning, and Sendy adds the alliance-covenant reading"],
+    ["principal_text", "*The Book Which Tells the Truth* (1974), 'Watching Over the Chosen People'; *Extra-Terrestrials Took Me to Their Planet* (1975), 'Neither God nor Soul'; Jean Sendy, *L'ère du Verseau* (1970)"],
+]
 +++
 
 **The Star of David** (Hebrew מָגֵן דָּוִד, *Magen David*, "Shield of David") is a
@@ -44,12 +46,12 @@ six-pointed star formed by two interlocked equilateral triangles — a
 on the flag of Israel, but that identification is comparatively recent: the
 figure became the principal Jewish symbol only in the early-modern and modern
 periods, and the hexagram itself is far older and appears across many unrelated
-traditions. {% claim(type="framework", id="woh-claim-0043") %}In the Wheel of Heaven framework the Star of David is the outer
+traditions. {% <claim type="framework" id="woh-claim-0043"> %}In the Wheel of Heaven framework the Star of David is the outer
 component of the [Raëlian Symbol of Infinity](../raelian-symbol-of-infinity/),
 where the two interlocked triangles carry the meaning [Yahweh](../yahweh/)
 assigns them — "as above, so below," the correspondence of the very large and the
 very small that the [Infinity](../infinity/) framework calls its spatial
-dimension.{% end %} To that reading [Jean Sendy](../jean-sendy/) adds a second: that the
+dimension.{% </claim> %} To that reading [Jean Sendy](../jean-sendy/) adds a second: that the
 same figure, the seal of Solomon, marks the alliance between the creators and
 their human creation, the upward triangle standing for "the heavens" and the
 downward for "men."

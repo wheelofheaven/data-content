@@ -26,17 +26,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "אירוע סיפורי שלאחר המבול; מיזם חלל משותף לבני אדם ולסיעת היוצרים הגולה, הנקרא כניסיון פיוס, והתערבות מועצת כוכב הבית שסיימה אותו"
-chronology = "סוף עידן התאומים (בערך 6,690 לפנה״ס ואילך בכרונולוגיה של הקורפוס); אחרי המבול הגדול וברית נח; לפני השקט הארוך של עידן השור שקדם למכה על סדום ועמורה"
-location = "ארץ שנער (המקראית) — שומר העתיקה, במישור הסחף של הפרת והחידקל התחתונים; האתר העיקרי תואם את אזור בבל שבדרום מסופוטמיה"
-participants = "בני האדם משושלת עדן שלאחר המבול ('עם ישראל' של המקור, האוכלוסייה שבאמצעות זיווגי בני האלוהים עם בנות האדם הפכה לעם היהודי); סיעת לוציפר הגולה של היוצרים; מועצת הנצחיים של כוכב הבית (הצד המתערב)"
-purpose_of_the_tower = "מנחת שלום: ניסיון הברית לטעון לטובת הבריאה האנושית בפני המועצה על ידי שליחת משלחת של בני אדם לכוכב הבית כדי להראות שהם נבונים, שוחרי שלום ואסירי תודה — ולזכות בחנינה"
-technological_character = "חללית בעלת יכולת בין־כוכבית ('הרקטה העצומה' של המקור); לפי קריאת הקורפוס, כלי מדור שני שבא אחרי כלים בין־פלנטריים מוקדמים יותר, כשהמגדל הוא הכלי עצמו או מתקן השיגור שלו"
-council_intervention = "(1) פיזור העילית המדעית על פני היבשות שלאחר המבול; (2) השמדת חומרי המחקר והמכשירים; (3) פיצול השפה האחת ללשונות שאינן מובנות זו לזו; (4) סיום תוכנית החלל"
-consequence = "סיעת לוציפר הגולה עוברת מהתנגדות שוחרת שלום למרד גלוי; שקט ארוך לאורך רוב עידן השור לפני המרד בסדום"
-distinguished_from = "המבול הגדול (המכה המוקדמת יותר של עידן התאומים); המכה על סדום ועמורה (המאוחרת יותר, של עידן השור — מכה צבאית נגד מרד, לא פיזור נגד פיוס); התאומכיה הרחבה (שבבל היא שלב אחד בה); והקריאה המקובלת של בבל כהתרסה (המסגרת קוראת אותה כמנחת שלום)"
-status_in_source_material = "מתועד היטב; קטע יהוה בפרק 'מגדל בבל' ב־*הספר המגלה את האמת* מציג את תוכן הליבה של המסגרת במפורש"
-principal_text = "*הספר המגלה את האמת* (1974), הפרק 'מגדל בבל' (קטע יהוה העיקרי); מפותח בחומר הקורפוס על עידן התאומים עם פרשנות עברית, ההקבלה לאנמרכר והקשר הקשת הסיפורית הרחבה"
+rows = [
+    ["type", "אירוע סיפורי שלאחר המבול; מיזם חלל משותף לבני אדם ולסיעת היוצרים הגולה, הנקרא כניסיון פיוס, והתערבות מועצת כוכב הבית שסיימה אותו"],
+    ["chronology", "סוף עידן התאומים (בערך 6,690 לפנה״ס ואילך בכרונולוגיה של הקורפוס); אחרי המבול הגדול וברית נח; לפני השקט הארוך של עידן השור שקדם למכה על סדום ועמורה"],
+    ["location", "ארץ שנער (המקראית) — שומר העתיקה, במישור הסחף של הפרת והחידקל התחתונים; האתר העיקרי תואם את אזור בבל שבדרום מסופוטמיה"],
+    ["participants", "בני האדם משושלת עדן שלאחר המבול ('עם ישראל' של המקור, האוכלוסייה שבאמצעות זיווגי בני האלוהים עם בנות האדם הפכה לעם היהודי); סיעת לוציפר הגולה של היוצרים; מועצת הנצחיים של כוכב הבית (הצד המתערב)"],
+    ["purpose_of_the_tower", "מנחת שלום: ניסיון הברית לטעון לטובת הבריאה האנושית בפני המועצה על ידי שליחת משלחת של בני אדם לכוכב הבית כדי להראות שהם נבונים, שוחרי שלום ואסירי תודה — ולזכות בחנינה"],
+    ["technological_character", "חללית בעלת יכולת בין־כוכבית ('הרקטה העצומה' של המקור); לפי קריאת הקורפוס, כלי מדור שני שבא אחרי כלים בין־פלנטריים מוקדמים יותר, כשהמגדל הוא הכלי עצמו או מתקן השיגור שלו"],
+    ["council_intervention", "(1) פיזור העילית המדעית על פני היבשות שלאחר המבול; (2) השמדת חומרי המחקר והמכשירים; (3) פיצול השפה האחת ללשונות שאינן מובנות זו לזו; (4) סיום תוכנית החלל"],
+    ["consequence", "סיעת לוציפר הגולה עוברת מהתנגדות שוחרת שלום למרד גלוי; שקט ארוך לאורך רוב עידן השור לפני המרד בסדום"],
+    ["distinguished_from", "המבול הגדול (המכה המוקדמת יותר של עידן התאומים); המכה על סדום ועמורה (המאוחרת יותר, של עידן השור — מכה צבאית נגד מרד, לא פיזור נגד פיוס); התאומכיה הרחבה (שבבל היא שלב אחד בה); והקריאה המקובלת של בבל כהתרסה (המסגרת קוראת אותה כמנחת שלום)"],
+    ["status_in_source_material", "מתועד היטב; קטע יהוה בפרק 'מגדל בבל' ב־*הספר המגלה את האמת* מציג את תוכן הליבה של המסגרת במפורש"],
+    ["principal_text", "*הספר המגלה את האמת* (1974), הפרק 'מגדל בבל' (קטע יהוה העיקרי); מפותח בחומר הקורפוס על עידן התאומים עם פרשנות עברית, ההקבלה לאנמרכר והקשר הקשת הסיפורית הרחבה"],
+]
 +++
 
 **Babel** (Hebrew: בָּבֶל, *Bavel*) is the Tower of Babel episode of
@@ -83,9 +85,9 @@ component of the event. The corpus uses **Babel** for the whole episode and
 
 ## The Genesis 11 narrative
 
-{% library(book="genesis-woh", chapter=11, verse=1) %}
+{% <library book="genesis-woh" chapter={11} verse={1}> %}
 The whole land was of one lip and one set of words.
-{% end %}
+{% </library> %}
 
 The account is compact — nine verses closing the primeval history before the
 story narrows to Abraham. Its beats:
@@ -141,10 +143,10 @@ in his commentary, says that population became the Jewish people (LWTE-1:17–18
 
 **A peace offering, not defiance.** This is the framework's sharpest departure
 from the received reading. In Christian and Jewish tradition the Tower is
-hubris — humanity storming heaven, justly punished. {% claim(type="framework", id="woh-claim-0017") %}The canon reverses the
+hubris — humanity storming heaven, justly punished. {% <claim type="framework" id="woh-claim-0017"> %}The canon reverses the
 motive: the exiled creators wanted their people to fly to the home world "to
 obtain their pardon," to argue in person that the human creation was intelligent,
-peaceful and grateful and deserved to be allowed to live.{% end %} The rocket was a
+peaceful and grateful and deserved to be allowed to live.{% </claim> %} The rocket was a
 diplomatic mission, an attempt at reconciliation with the very Council that had
 ordered the Flood.
 

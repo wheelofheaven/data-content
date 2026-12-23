@@ -115,10 +115,10 @@ in die Tafeln einer bronzezeitlichen Hafenstadt verfolgte; und wie die
 hartnäckigsten Einträge des Index aussehen, wenn man sie zusammen liest, als
 Satz. Die etablierte Forschung hat ernsthafte Erklärungen für die
 Wiederkehr, und sie erhalten hier ihr volles Gewicht. Der
-{% wiki(slug="wheel-of-heaven") %}Wheel of
-Heaven{% end %}-Rahmen fügt dann eine weitere Lesart hinzu — dass sich das
+{% <wiki slug="wheel-of-heaven"> %}Wheel of
+Heaven{% </wiki> %}-Rahmen fügt dann eine weitere Lesart hinzu — dass sich das
 Muster wie ein beschädigtes Archiv des Kontakts mit den
-{% wiki(slug="elohim") %}Elohim{% end %} verhält —, und diese Lesart wird
+{% <wiki slug="elohim"> %}Elohim{% </wiki> %} verhält —, und diese Lesart wird
 begründet statt vorausgesetzt, mit klar benannten Grenzen.
 
 ## Das kleinste Element, das sich hält
@@ -143,7 +143,7 @@ Seine Antwort war Klassifikation. Zunächst als Bearbeiter des
 Erzähltypenverzeichnisses des finnischen Folkloristen Antti Aarne tätig —
 des Vorläufers dessen, was heute als Aarne–Thompson–Uther-Index zitiert
 wird —, kam Thompson zu dem Schluss, dass ganze Handlungsverläufe eine zu
-grobe Einheit waren.{{ footnote(id="1") }}
+grobe Einheit waren.{{ <footnote id="1" /> }}
 Erzählungen lösen sich auf und fügen sich neu zusammen; was sich hält, ist
 kleiner. Er nannte die beständige Einheit ein *Motiv* und definierte sie mit
 einer Schlichtheit, die nie übertroffen wurde: „das kleinste Element in
@@ -202,7 +202,7 @@ verderben“ (A60). Die Sintflut (A1010) trägt eine der längsten Belegslisten
 des ganzen Index und umspannt, in Thompsons eigenen Angaben, Irland,
 Griechenland, Ägypten, Persien, Indien, China, Korea, Sibirien, Polynesien,
 Hawaii, die Eskimo, die Maya und ein Dutzend südamerikanischer
-Völker.{{ footnote(id="2") }}
+Völker.{{ <footnote id="2" /> }}
 Der Mensch wird bei A1241 aus Lehm gemacht. Die Götter lehren die Menschen
 bei A1404 alles, was sie wissen. Und bei A580 steht der Eintrag, der jeden
 Leser dieses Projekts einen Moment innehalten lassen sollte: *„Erwartete
@@ -228,7 +228,7 @@ und Endzeit*. Sein Argument empörte die Zunft. Über die Psalmen, Hiob und
 die Propheten verstreut, so beobachtete Gunkel, finden sich poetische
 Bruchstücke, in denen Jahwe gegen ein Meeresungeheuer kämpft — in manchen
 Stellen Leviathan genannt,
-{% wiki(slug="leviathan") %}Rahab{% end %} in anderen, „der Drache“ oder
+{% <wiki slug="leviathan"> %}Rahab{% </wiki> %} in anderen, „der Drache“ oder
 schlicht „das Meer“ in wieder anderen —, und diese Bruchstücke sind keine
 Verzierung. Sie sind die Trümmer eines vollständigen Kampfmythos, älter als
 Israel, in dem ein Gott die geordnete Welt begründet, indem er die
@@ -266,15 +266,15 @@ alttestamentliche Anspielung am ugaritischen Korpus durch und wies zweierlei
 nach. Erstens, dass Gunkel mit dem Erbe recht hatte und mit dem Verleiher
 unrecht: Die Bildsprache ist kanaanäisch, nicht babylonisch. Der Belegtext
 ist eine an Baal gerichtete Spottrede im Baal-Zyklus, in der der Tod den
-Sturmgott an seinen größten Sieg erinnert:{{ footnote(id="3") }}
+Sturmgott an seinen größten Sieg erinnert:{{ <footnote id="3" /> }}
 
-{% library(book="baal-cycle-woh", chapter=5, verse=1) %}
+{% <library book="baal-cycle-woh" chapter={5} verse={1}> %}
 Weil du Leviathan schlugst, die flüchtige Schlange, (und) der gewundenen
 Schlange ein Ende machtest, dem Tyrannen mit sieben Köpfen, werden die
 Himmel heiß werden (und) glühen.
-{% end %}
+{% </library> %}
 
-Daneben stelle man das Orakel von {% libref(book="isaiah", chapter=27, verse=1) %}Jesaja 27,1{% end %},
+Daneben stelle man das Orakel von {% <libref book="isaiah" chapter={27} verse={1}> %}Jesaja 27,1{% </libref> %},
 verfasst den größeren Teil eines Jahrtausends, nachdem Ugarit gebrannt
 hatte:
 
@@ -289,16 +289,16 @@ Schlange“ — über rund tausend Jahre und einen Wechsel von Sprache, Religion
 und Reich hinweg. Day trieb die Philologie weiter: Das mit „gewunden“
 wiedergegebene hebräische Wort, *ʿăqallātōn*, kommt nirgends sonst in der
 gesamten Hebräischen Bibel vor, und sein genaues Kognat steht an der
-entsprechenden Stelle der ugaritischen Zeile.{{ footnote(id="4") }} Eine
+entsprechenden Stelle der ugaritischen Zeile.{{ <footnote id="4" /> }} Eine
 poetische Formel war unversehrt überliefert worden, Silbe für Silbe, durch
 Jahrhunderte, in denen kein Schreiber ihren Ursprung hätte kennen können.
 Auch die sieben Köpfe reisten mit: Die Göttin Anat rühmt sich, „die
 gewundene Schlange, den Tyrannen mit den sieben Köpfen“ geschlagen zu
-haben, und {% libref(book="psalms", chapter=74, verse=14) %}Psalm 74{% end %}
+haben, und {% <libref book="psalms" chapter={74} verse={14}> %}Psalm 74{% </libref> %}
 erinnert sich noch an den Plural — „du hast die *Köpfe* Leviathans
 zerschlagen“ —, während der Drache von Offenbarung 12, am äußersten Ende des
 biblischen Korpus, noch immer mit sieben Köpfen auftaucht. In
-{% libref(book="job", chapter=26, verse=13) %}Hiob 26,13{% end %} huscht die
+{% <libref book="job" chapter={26} verse={13}> %}Hiob 26,13{% </libref> %} huscht die
 alte Formel in einer Doxologie vorüber: „seine Hand durchbohrte die
 flüchtige Schlange“.
 
@@ -329,7 +329,7 @@ Die Gartengeschichte des Jahwisten in Genesis 2–3 ist nach Battos Lesart aus
 der älteren babylonischen *Atrahasis*-Überlieferung gebaut — eine erste
 Menschheit, die eher ein experimenteller Prototyp als ein fertiger Entwurf
 ist, ein Übergriff auf göttliche Vorrechte, ein Schöpfer, der entscheiden
-muss, was mit dem Geschöpf geschehen soll.{{ footnote(id="5") }}
+muss, was mit dem Geschöpf geschehen soll.{{ <footnote id="5" /> }}
 Der priesterschriftliche Verfasser von Genesis 1, der inmitten der Trümmer
 des babylonischen Exils schrieb, antwortete dem *Enuma Elish* auf dessen
 eigenem Feld — mit einem Schöpfungsbericht, in dem die Tiefe (hebräisch
@@ -399,19 +399,19 @@ Erklärung ist Projektion: der Himmel vorgestellt als Königshof, weil Höfe
 die Regierung waren, die die Menschen kannten. Die Lesart des Rahmens, in
 der direkten Stimme des Kanons selbst: Die Vielheit ist erinnerte
 Verwaltung. Der raëlianische Kanon benennt die Körperschaft —
-{% libref(book="the-book-which-tells-the-truth", chapter=7, verse=56) %}Jahwe führt den Vorsitz im Rat der Ewigen{% end %} —,
+{% <libref book="the-book-which-tells-the-truth" chapter={7} verse={56}> %}Jahwe führt den Vorsitz im Rat der Ewigen{% </libref> %} —,
 und das Projekt liest die Ratsszenen von Psalm 82, Ugarit und Nippur als
 dieselbe Institution, gesehen durch verschiedene nationale Erinnerungen:
 organisierte Vielheit, mit Rang, Erlass, Widerspruch und
-{% wiki(slug="council-of-the-eternals") %}geführtem Protokoll{% end %}.
+{% <wiki slug="council-of-the-eternals"> %}geführtem Protokoll{% </wiki> %}.
 
 **Die entzweiten Götter.** Innerhalb des Rates erinnern die Überlieferungen
 an Fraktionen. Das klarste antike Muster ist das mesopotamische Paar
-{% wiki(slug="plurality-of-gods") %}Enki und Enlil{% end %}: Enki, der
+{% <wiki slug="plurality-of-gods"> %}Enki und Enlil{% </wiki> %}: Enki, der
 Handwerker der Menschheit, Hüter der *me* — der Künste der Zivilisation —
 und wiederholter Beschützer des Geschöpfs, das er gemacht hat; Enlil, der
 Vollstrecker, der Seuche, Hungersnot und schließlich die Flut verhängt, als
-der Lärm der Menschheit unerträglich wird.{{ footnote(id="6") }} Dieselbe
+der Lärm der Menschheit unerträglich wird.{{ <footnote id="6" /> }} Dieselbe
 Sitzordnung kehrt unter anderen Namen wieder: Prometheus gegen Zeus,
 Feuerbringer gegen Himmelsvollstrecker; die Schlange von Eden gegen die
 Elohim, die den Baum verbieten; die Wächter von 1 Henoch gegen den Himmel,
@@ -423,15 +423,15 @@ erklären, warum eine gemachte Welt sich danebenbenimmt. Der Rahmen liest sie
 als Politik: Der Kanon beschreibt ein Schöpferteam, das genau entlang dieser
 Naht gespalten war, eine Fraktion der eigenen Wissenschaftler der Elohim,
 die sich auf die Seite ihrer Schöpfung stellte und dafür verbannt wurde —
-{% libref(book="the-book-which-tells-the-truth", chapter=2, verse=28) %}die Schlange von Eden bezeichnet im Bericht des Kanons diese Fraktion{% end %} —,
+{% <libref book="the-book-which-tells-the-truth" chapter={2} verse={28}> %}die Schlange von Eden bezeichnet im Bericht des Kanons diese Fraktion{% </libref> %} —,
 und nach dieser Lesart ist die Wiederkehr der Szene Lehrer-gegen-Vollstrecker
 ein einziger Konflikt, aus vielen Blickwinkeln erinnert. Die vergleichende
 Behauptung bleibt vorsichtig: Prometheus ist nicht Enki, und die
 redaktionellen Regeln dieses Projekts verbieten die Gleichsetzung. Die
 Behauptung ist funktionale Homologie — dasselbe *Amt* kehrt wieder —, und
 das Amt ist es, was der Erklärung bedarf. Der Begriff des Projekts für den
-ganzen Komplex ist {% wiki(slug="theomachy") %}Theomachie{% end %}, und der
-Eintrag {% wiki(slug="serpentine-rebellion") %}Schlangenrebellion{% end %}
+ganzen Komplex ist {% <wiki slug="theomachy"> %}Theomachie{% </wiki> %}, und der
+Eintrag {% <wiki slug="serpentine-rebellion"> %}Schlangenrebellion{% </wiki> %}
 enthält die inneren Einzelheiten des Kanons.
 
 **Die Flut und der gewarnte Überlebende.** A1010 — „Sintflut. Überschwemmung
@@ -443,11 +443,11 @@ die besten Arten von Tieren und Menschen bewahrt werden*, dazu A1006.1,
 Zusammengesetzt ergeben diese fünf Nummern eine Handlung: ein von oben
 verhängtes Urteil, eine gewarnte Linie, ein bewahrendes Gefäß, eine neu
 bevölkerte Welt. Die Handlung reicht von
-{% libref(book="atrahasis", chapter=3, verse=1) %}Atrahasis{% end %}
+{% <libref book="atrahasis" chapter={3} verse={1}> %}Atrahasis{% </libref> %}
 und Ziusudra in der
-{% libref(book="eridu-genesis", chapter=1, verse=1) %}Eridu-Genesis{% end %}
+{% <libref book="eridu-genesis" chapter={1} verse={1}> %}Eridu-Genesis{% </libref> %}
 über Uta-napischti auf der
-{% libref(book="epic-of-gilgamesh", chapter=11, verse=1) %}elften Tafel des Gilgamesch-Epos{% end %}
+{% <libref book="epic-of-gilgamesh" chapter={11} verse={1}> %}elften Tafel des Gilgamesch-Epos{% </libref> %}
 bis zu Noah, Deukalion und Manu. Zwei Merkmale der ältesten Fassungen
 verdienen mehr Aufmerksamkeit, als sie gewöhnlich erhalten. Der Beschluss,
 die Welt zu fluten, ist ein *Rats*beschluss — in der Versammlung gefasst,
@@ -462,11 +462,11 @@ Gott beides tun lassen, und die Nähte sind sichtbar — das ist das Thema des
 begleitenden Explainers dieses Projekts,
 [Die Flut war ein Reset, keine Strafe](/de/articles/the-flood-was-a-reset-not-a-punishment/),
 und des eigenen Flutberichts des Kanons in
-{% libref(book="the-book-which-tells-the-truth", chapter=2, verse=58) %}TBWTT 2:58{% end %}.
+{% <libref book="the-book-which-tells-the-truth" chapter={2} verse={58}> %}TBWTT 2:58{% </libref> %}.
 Die Lesart des Rahmens folgt unmittelbar dem Kanon: ein gesteuerter
 zivilisatorischer Neustart, vom Rat angeordnet, von innen unterlaufen durch
 die Fraktion, die die Menschheit erschaffen hatte — wobei
-{% wiki(slug="noahs-ark") %}die Arche{% end %} als die bewahrende Einfriedung
+{% <wiki slug="noahs-ark"> %}die Arche{% </wiki> %} als die bewahrende Einfriedung
 von A1005.2 erinnert wird, „nur die besten Arten bewahrt“.
 
 **Die Schlange, die Wissen schenkt.** Thompson legt die Szene von Eden unter
@@ -490,8 +490,8 @@ diejenige, die den Menschen etwas überträgt, das die herrschende göttliche
 Ordnung sich vorbehalten hatte — Wissen, Heilung, Zivilisation —, und die
 Folgen trägt. Dieses Amt war nach dem Bericht des Kanons real und wurde von
 der verbannten Schöpferfraktion ausgeübt; die Einträge
-{% wiki(slug="serpent") %}Schlange{% end %} und
-{% wiki(slug="tree-of-the-knowledge-of-good-and-evil") %}Baum der Erkenntnis{% end %}
+{% <wiki slug="serpent"> %}Schlange{% </wiki> %} und
+{% <wiki slug="tree-of-the-knowledge-of-good-and-evil"> %}Baum der Erkenntnis{% </wiki> %}
 führen die Lesart vollständig aus.
 
 **Der Krieg im Himmel.** A162, *Konflikte der Götter*; A162.1, *Kampf der
@@ -505,7 +505,7 @@ Liturgie erstarrte Politik: Das Pantheon der Besiegten wird zu den Dämonen
 der Sieger. Die Lesart des Rahmens ist wiederum die des Kanons, direkt
 ausgesprochen: Konflikt unter den Elohim und ihren Fraktionen gehört zum
 erinnerten Befund —
-{% wiki(slug="elohimian-space-wars") %}der Eintrag des Projekts über die Kriege{% end %}
+{% <wiki slug="elohimian-space-wars"> %}der Eintrag des Projekts über die Kriege{% </wiki> %}
 trägt das Material zusammen —, und das Fortbestehen der Szene vom Krieg im
 Himmel über unverbundene Überlieferungen hinweg wird als Mehrfachbelichtung
 derselben Fotografie gelesen. Die vergleichende Vorsicht gilt hier mit
@@ -528,7 +528,7 @@ und deckt den Himmel mit ihrer einen Hälfte. Die Lesart des Rahmens und ihre
 Beziehung zum gerade behandelten Motiv der Schlange als Lehrerin werden im
 Explainer des Projekts über Paul Wallis entwickelt,
 [Der Erzdiakon und der Drache](/de/articles/the-archdeacon-and-the-dragon/),
-sowie im Eintrag {% wiki(slug="dragons") %}Drachen{% end %}; die Kurzform
+sowie im Eintrag {% <wiki slug="dragons"> %}Drachen{% </wiki> %}; die Kurzform
 lautet, dass der Drachenkampf-Komplex als die Version der Sieger derselben
 Fraktionsgeschichte gelesen wird, die der Schlangen-Komplex von der anderen
 Seite bewahrt — das Chaosungeheuer als dämonisierte Erinnerung an die
@@ -545,7 +545,7 @@ verliebte Götter und Göttinnen*. Die Genesis gibt der Szene vier Verse und
 sichtbares Unbehagen; 1 Henoch gibt ihr eine vollständige Erzählung —
 zweihundert Wächter, ein auf dem Berg Hermon geschworener Eid, riesenhafte
 Nachkommen und ein Katalog dessen, was die Wächter ihre Frauen lehrten:
-{% libref(book="book-of-enoch", chapter=8, verse=1) %}Metallurgie, Waffen, Schminkkunst, Beschwörungen, Sterndeutung{% end %}
+{% <libref book="book-of-enoch" chapter={8} verse={1}> %}Metallurgie, Waffen, Schminkkunst, Beschwörungen, Sterndeutung{% </libref> %}
 — verbotene Künste und verbotene Verbindungen in einem einzigen Paket.
 Griechenland besetzt sein Heroenzeitalter fast vollständig mit
 Mischgeborenen: Herakles, Perseus, Achilleus und vor ihnen allen Gilgamesch,
@@ -556,10 +556,10 @@ außergewöhnliche Männer erklärt und Dynastien beurkundet wurden — und dies
 Lesart hat offenkundig recht damit, wie das Motiv *gebraucht* wurde. Die
 Lesart des Rahmens betrifft, wo es *begann*: Ein Kanon, dessen Schöpfer
 leibhaftige
-{% wiki(slug="life-engineering") %}Gentechniker{% end %} sind, macht
+{% <wiki slug="life-engineering"> %}Gentechniker{% </wiki> %} sind, macht
 grenzüberschreitende Nachkommen zu einer realen biologischen Möglichkeit
 statt zu einer Metapher, und das Projekt liest die
-{% wiki(slug="antediluvian") %}vorsintflutlichen{% end %} Hybrid-Überlieferungen
+{% <wiki slug="antediluvian"> %}vorsintflutlichen{% </wiki> %} Hybrid-Überlieferungen
 als verzerrte Aufzeichnungen davon. Die ehrliche Einschränkung, die dem
 Leser geschuldet ist und von den redaktionellen Regeln dieses Projekts
 durchgesetzt wird: Nichts im vergleichenden Befund *erfordert* die
@@ -581,7 +581,7 @@ Volkes auf Griechisch schrieb, berichtet, dass im ersten Jahr ein Wesen
 namens Oannes aus dem Erythräischen Meer stieg und „den Menschen die
 Kenntnis der Schrift und der Wissenschaften und der Künste jeder Art gab“ —
 und fügt im erhaltenen Auszug hinzu, dass seit jener Zeit nichts Weiteres
-entdeckt worden sei.{{ footnote(id="7") }} Hinter Oannes stehen die sieben
+entdeckt worden sei.{{ <footnote id="7" /> }} Hinter Oannes stehen die sieben
 Apkallu, die vorsintflutlichen Weisen der mesopotamischen Überlieferung,
 deren Verwandlung in die Wächter des henochischen Judentums Amar Annus
 philologisch nachgezeichnet hat — eine weitere Drachenprobe, an einem
@@ -600,7 +600,7 @@ und schrittweise, durch Gesandte, an die sich die Überlieferungen unter
 vielen Namen erinnern. Von allen Komplexen entspricht dieser dem Kanon am
 genauesten — bis hin zu A580, der *erwarteten Wiederkehr zur rechten Zeit*,
 dem Motiv, unter dem Thompson die
-{% wiki(slug="great-return") %}Große Rückkehr{% end %} selbst abgelegt hätte.
+{% <wiki slug="great-return"> %}Große Rückkehr{% </wiki> %} selbst abgelegt hätte.
 
 Acht Szenen; ein Ensemble. Ein Rat über der Menschheit. Eine Fraktion
 innerhalb des Rates. Ein Neustart und ein gewarnter Überlebender. Ein
@@ -641,7 +641,7 @@ Calvert Watkins rekonstruierte eine tatsächliche urindogermanische
 poetische Formel — *Held ERSCHLÄGT Schlange*, mit derselben Verbalwurzel im
 vedischen *áhann áhim* und seinen iranischen und griechischen Kognaten —
 und machte damit die Drachentötungen Indras und seiner Verwandten zu einem
-echten Familienerbe, älter als jeder erhaltene Text.{{ footnote(id="8") }}
+echten Familienerbe, älter als jeder erhaltene Text.{{ <footnote id="8" /> }}
 Michael Witzels *The Origins of the World's Mythologies* treibt die Logik
 auf die Spitze: ein „laurasischer“ Erzählstrang — Schöpfung, göttliche
 Generationen, Drachenkampf, Flut, Kulturheroen, endgültige Zerstörung —,
@@ -663,7 +663,7 @@ wiederholt; die moderne kognitive Religionswissenschaft, in der nüchternen
 Fassung, als Übertragungsverzerrung — Pascal Boyers „minimal
 kontraintuitive“ Konzepte, Erzählformen, die das menschliche Gedächtnis
 bevorzugt behält und weitererzählt, sodass die Folklore sich so sicher auf
-sie zubewegt wie Nachtfalter auf Tarnfärbung.{{ footnote(id="9") }} Diese
+sie zubewegt wie Nachtfalter auf Tarnfärbung.{{ <footnote id="9" /> }} Diese
 Familie von Erklärungen hat mit ziemlicher Sicherheit recht, was die *Form*
 betrifft: warum Götter menschengestaltig sind, warum Ungeheuer
 Tiermischwesen sind, warum die Toten überall in Geschichten wiederkehren.
@@ -751,16 +751,16 @@ verlangen, dass sie klar ausgesprochen und ehrlich gekennzeichnet wird. Der
 raëlianische Kanon — die Tier-0-Quelle dieses Projekts — beschreibt als
 erinnerte Geschichte: eine plurale wissenschaftliche Zivilisation, die
 Elohim, organisiert unter
-{% libref(book="the-book-which-tells-the-truth", chapter=7, verse=56) %}einem Präsidenten und einem Rat{% end %};
+{% <libref book="the-book-which-tells-the-truth" chapter={7} verse={56}> %}einem Präsidenten und einem Rat{% </libref> %};
 einen inneren Konflikt über den Status der menschlichen Schöpfung, bei dem
 eine Schöpferfraktion auf die Erde verbannt und als
-{% libref(book="the-book-which-tells-the-truth", chapter=2, verse=28) %}die Schlange{% end %}
+{% <libref book="the-book-which-tells-the-truth" chapter={2} verse={28}> %}die Schlange{% </libref> %}
 erinnert wurde; einen verhängten planetaren Neustart, durch Hilfe von innen
 überlebt —
-{% libref(book="the-book-which-tells-the-truth", chapter=2, verse=58) %}die Flut{% end %};
+{% <libref book="the-book-which-tells-the-truth" chapter={2} verse={58}> %}die Flut{% </libref> %};
 hybride Geburten; schrittweise Wissensübertragungen durch erwählte
 Gesandte; Kriege unter den Fraktionen; und eine verheißene
-{% wiki(slug="great-return") %}Rückkehr{% end %}. Stellt man dieses
+{% <wiki slug="great-return"> %}Rückkehr{% </wiki> %}. Stellt man dieses
 Inventar neben die acht Szenen, so ist die Zuordnung eins zu eins — Rat,
 Fraktion, Neustart mit gewarntem Überlebenden, Schlange als Lehrerin,
 Krieg im Himmel, dämonisierter Verlierer, gekreuzte Abstammung, empfangene
@@ -854,8 +854,8 @@ Maßstab. Die
 verknüpft die Lesarten des Korpus mit Thompsons Codes — jeder Eintrag
 trägt die Motivnummer, die wichtigsten kulturübergreifenden Belege und die
 Lesart des Rahmens, mit den etablierten Alternativen daneben verzeichnet;
-die Einträge {% wiki(slug="mytheme") %}Mythem{% end %} und
-{% wiki(slug="comparative-mythology") %}Vergleichende Mythologie{% end %}
+die Einträge {% <wiki slug="mytheme"> %}Mythem{% </wiki> %} und
+{% <wiki slug="comparative-mythology"> %}Vergleichende Mythologie{% </wiki> %}
 enthalten den methodischen Apparat. Die Anlage des Katalogs setzt eine
 Entwicklung voraus, die Thompson sich nicht hätte vorstellen können: Die
 Motivindexierung wird rechnergestützt. Korpus-Tagging, Motivdetektoren,

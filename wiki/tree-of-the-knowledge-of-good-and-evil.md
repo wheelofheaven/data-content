@@ -27,23 +27,25 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Symbolic-conceptual; principal Genesis 2-3 designation for scientific knowledge archives withheld from the first synthetic humans"
-hebrew_term = "עֵץ הַדַּעַת טוֹב וָרָע (etz ha-daat tov va-ra) — 'tree of the knowledge of good and evil'"
-biblical_location = "Genesis 2:9, 2:16-17, 3:1-7, 3:11, 3:17, 3:22"
-biblical_dating = "Late Age of Leo / early Age of Cancer in corpus chronology (the Eden-laboratory operational period, c. 9,000 – 8,850 BCE); placement in the garden in late Leo, disclosure-and-expulsion in early Cancer"
-principal_source = "*The Book Which Tells the Truth* (Vorilhon, 1974), 'The Truth' chapter, 'Genesis' section; consolidated in *Message from the Designers* (2005); developed further in the timeline material for the Age of Leo and Age of Cancer"
-core_corpus_articulation = "The body of scientific knowledge possessed by the Elohim creator civilisation, withheld from the first synthetic humans by Council order to prevent them becoming the creators' equals; the prohibition is political (protect the creator civilisation) rather than moral (avoid sin)"
-paired_concept = "Tree of Life (עֵץ הַחַיִּים etz ha-chayyim) — the Elohim's biological-longevity technology; the paired prohibition treated in the dedicated Tree of Life entry"
-serpent_identification = "Lucifer faction — a minority of Israel-team Eloha scientists led by an Eloha called Lucifer ('light-bringer'); the Hebrew nachash used collectively for the faction that performs the disclosure"
-merism_content = "Hebrew tov va-ra ('good and evil') is a classic biblical merism naming the entirety of moral knowledge; after the disclosure the humans become moral agents capable of independent evaluation"
-disclosure_consequences = "Lucifer-faction exile to Earth (the 'serpent cursed to crawl'); Adam and Eve's expulsion from the laboratory-garden; the Cherubim-and-flaming-sword guard barring Tree-of-Life access (corpus reading: soldiers with atomic disintegration weapons); the subsequent scientific-developmental trajectory"
-distinguished_from = "The mainstream Christian 'original sin' reading (prohibition as moral, eating as fall); the Tree of Life (paired biological-longevity technology); the gnostic positive-serpent reading (shares structural features but rejects the creator-god more wholesale)"
-status_in_framework = "Foundational symbolic-conceptual content; the framework's principal articulation of the originary knowledge-asymmetry between creators and created, and of the first act of resistance against it"
+rows = [
+    ["type", "Symbolic-conceptual; principal Genesis 2-3 designation for scientific knowledge archives withheld from the first synthetic humans"],
+    ["hebrew_term", "עֵץ הַדַּעַת טוֹב וָרָע (etz ha-daat tov va-ra) — 'tree of the knowledge of good and evil'"],
+    ["biblical_location", "Genesis 2:9, 2:16-17, 3:1-7, 3:11, 3:17, 3:22"],
+    ["biblical_dating", "Late Age of Leo / early Age of Cancer in corpus chronology (the Eden-laboratory operational period, c. 9,000 – 8,850 BCE); placement in the garden in late Leo, disclosure-and-expulsion in early Cancer"],
+    ["principal_source", "*The Book Which Tells the Truth* (Vorilhon, 1974), 'The Truth' chapter, 'Genesis' section; consolidated in *Message from the Designers* (2005); developed further in the timeline material for the Age of Leo and Age of Cancer"],
+    ["core_corpus_articulation", "The body of scientific knowledge possessed by the Elohim creator civilisation, withheld from the first synthetic humans by Council order to prevent them becoming the creators' equals; the prohibition is political (protect the creator civilisation) rather than moral (avoid sin)"],
+    ["paired_concept", "Tree of Life (עֵץ הַחַיִּים etz ha-chayyim) — the Elohim's biological-longevity technology; the paired prohibition treated in the dedicated Tree of Life entry"],
+    ["serpent_identification", "Lucifer faction — a minority of Israel-team Eloha scientists led by an Eloha called Lucifer ('light-bringer'); the Hebrew nachash used collectively for the faction that performs the disclosure"],
+    ["merism_content", "Hebrew tov va-ra ('good and evil') is a classic biblical merism naming the entirety of moral knowledge; after the disclosure the humans become moral agents capable of independent evaluation"],
+    ["disclosure_consequences", "Lucifer-faction exile to Earth (the 'serpent cursed to crawl'); Adam and Eve's expulsion from the laboratory-garden; the Cherubim-and-flaming-sword guard barring Tree-of-Life access (corpus reading: soldiers with atomic disintegration weapons); the subsequent scientific-developmental trajectory"],
+    ["distinguished_from", "The mainstream Christian 'original sin' reading (prohibition as moral, eating as fall); the Tree of Life (paired biological-longevity technology); the gnostic positive-serpent reading (shares structural features but rejects the creator-god more wholesale)"],
+    ["status_in_framework", "Foundational symbolic-conceptual content; the framework's principal articulation of the originary knowledge-asymmetry between creators and created, and of the first act of resistance against it"],
+]
 +++
 
 The **Tree of the Knowledge of Good and Evil** (Hebrew עֵץ הַדַּעַת טוֹב וָרָע,
 *etz ha-daat tov va-ra*) is one of the two named trees at the centre of the
-garden in {% wiki(slug="genesis") %}Genesis{% end %} 2–3, and the object of the
+garden in {% <wiki slug="genesis"> %}Genesis{% </wiki> %} 2–3, and the object of the
 single prohibition laid on the first humans: they may eat freely of every tree
 but this one. In the Wheel of Heaven framework the tree is read not as a
 botanical species but as the body of scientific knowledge held by the
@@ -67,9 +69,9 @@ later rabbinic and Christian interpreters worried over.
 
 The prohibition follows at Genesis 2:16–17:
 
-{% library(book="genesis-woh", chapter=2, verse=17) %}
+{% <library book="genesis-woh" chapter={2} verse={17}> %}
 but from the tree of knowing good and bad — you shall not eat from it. For on the day you eat from it, you shall surely die."
-{% end %}
+{% </library> %}
 
 The Hebrew doubles its verbs for emphasis: *akhol tokhel*, "you may freely eat,"
 of every other tree, but *mot tamut*, "you shall surely die," from this one. The
@@ -133,10 +135,10 @@ The framework takes the Genesis account as a compressed but accurate
 record of operational events at the [Eden](../eden/) installation, and
 reads its details concretely rather than allegorically.
 
-**The garden as laboratory, the tree as archive.** {% claim(type="framework", id="woh-claim-0018") %}Eden, on the corpus's
+**The garden as laboratory, the tree as archive.** {% <claim type="framework" id="woh-claim-0018"> %}Eden, on the corpus's
 reading, is the enclosed laboratory and habitation site of the Israel team of
 Elohim creators, where the first human lineage was synthesised, instructed, and
-observed.{% end %} The tree of knowledge is the body of scientific knowledge that team
+observed.{% </claim> %} The tree of knowledge is the body of scientific knowledge that team
 possessed — held, Vorilhon's account allows, in "books, data systems, direct
 neural records, some combination." The humans were given free use of the
 garden's general education; they were denied the scientific knowledge that would

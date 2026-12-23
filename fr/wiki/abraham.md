@@ -28,19 +28,21 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Figure biblique ; patriarche de la lignée d'Éden vérifié par l'épreuve de loyauté du Conseil après Sodome ; patriarche fondateur des trois religions abrahamiques ainsi que de la foi bahá'íe"
-hebrew_name = "אַבְרָהָם (Avraham, « père d'une multitude ») ; à l'origine אַבְרָם (Avram, « père exalté »)"
-arabic_name = "إبراهيم (Ibrāhīm)"
-biblical_dating = "Frontière Taureau-Bélier dans la chronologie du corpus (fin de l'Ère du Taureau, v. 2000-1900 AEC dans la chronologie traditionnelle courante) ; la Genèse donne à Abraham 75 ans lors de l'appel du lekh lekha (Gn 12:4), 100 ans à la naissance d'Isaac (Gn 21:5) et 175 ans à sa mort (Gn 25:7)"
-principal_biblical_location = "Genèse 11:26-25:18 ; mentions ultérieures en Exode 3:6-15, Josué 24:2-3, Isaïe 41:8, 51:2, Psaumes 105:6-9, Matthieu 1:1-2, Luc 3:34, Romains 4, Galates 3, Hébreux 11:8-19, Jacques 2:21-23"
-principal_source = "*Le Livre qui dit la vérité* (Vorilhon, 1974), chapitre « La vérité », section « Le sacrifice d'Abraham » ; *Le Message donné par les extra-terrestres* (2005), version consolidée ; *timeline.epub* — traitement étendu dans le corpus, principalement au chapitre sur l'ère du Taureau, sections VIII et IX"
-core_corpus_articulation = "Figure de recrutement et de vérification du Conseil après Sodome ; loyauté éprouvée autour de laquelle la population réduite de la lignée d'Éden se réorganisa ; patriarche fondateur du programme de reconstruction de l'Ère du Bélier"
-covenant_role = "Alliance abrahamique (Genèse 15, 17) : promesse territoriale (du Nil à l'Euphrate) ; promesse de descendance (nombreuse comme les étoiles et le sable) ; circoncision (*brit milah*) comme institution d'alliance par marque physique"
-loyalty_test = "Akedah / Sacrifice d'Isaac (Genèse 22) — épreuve formelle de loyauté du Conseil menée par un officier en visite ; l'hébreu *nissah* (« éprouva ») cadre l'épisode dès le premier verset ; *ki atah yadati* (« car maintenant je sais ») confirme la lecture en termes d'enquête empirique"
-key_figures = "Sara (épouse, mère d'Isaac) ; Agar (servante égyptienne, mère d'Ismaël) ; Isaac (fils de la lignée d'alliance par Sara) ; Ismaël (fils de la lignée arabe par Agar) ; Ketura (troisième épouse après Sara ; mère de six autres fils dont Madian) ; Lot (neveu, survivant de Sodome)"
-three_faiths_status = "Patriarche fondateur du judaïsme (par Isaac), du christianisme (par Isaac, via la généalogie de Jésus), de l'islam (par Ismaël, sous le nom d'Ibrahim, Hanif monothéiste primordial) et de la foi bahá'íe (par la lignée de Ketura jusqu'à Bahá'u'lláh)"
-distinguished_from = "Lecture courante de l'individu à la foi unique ; lectures alternatives des anciens astronautes (Sitchin, Biglino) ; lecture source-critique de l'hypothèse documentaire dans l'exégèse biblique courante ; approche historico-critique minimaliste (Van Seters) traitant les récits patriarcaux comme une composition littéraire tardive"
-status_in_framework = "Figure fondatrice de la transition Taureau-Bélier ; patriarche fondateur éprouvé ; principal fondateur du programme de reconstruction après la destruction de Sodome ; initiateur structurel de l'organisation politico-religieuse de la lignée d'Éden à l'Ère du Bélier"
+rows = [
+    ["type", "Figure biblique ; patriarche de la lignée d'Éden vérifié par l'épreuve de loyauté du Conseil après Sodome ; patriarche fondateur des trois religions abrahamiques ainsi que de la foi bahá'íe"],
+    ["hebrew_name", "אַבְרָהָם (Avraham, « père d'une multitude ») ; à l'origine אַבְרָם (Avram, « père exalté »)"],
+    ["arabic_name", "إبراهيم (Ibrāhīm)"],
+    ["biblical_dating", "Frontière Taureau-Bélier dans la chronologie du corpus (fin de l'Ère du Taureau, v. 2000-1900 AEC dans la chronologie traditionnelle courante) ; la Genèse donne à Abraham 75 ans lors de l'appel du lekh lekha (Gn 12:4), 100 ans à la naissance d'Isaac (Gn 21:5) et 175 ans à sa mort (Gn 25:7)"],
+    ["principal_biblical_location", "Genèse 11:26-25:18 ; mentions ultérieures en Exode 3:6-15, Josué 24:2-3, Isaïe 41:8, 51:2, Psaumes 105:6-9, Matthieu 1:1-2, Luc 3:34, Romains 4, Galates 3, Hébreux 11:8-19, Jacques 2:21-23"],
+    ["principal_source", "*Le Livre qui dit la vérité* (Vorilhon, 1974), chapitre « La vérité », section « Le sacrifice d'Abraham » ; *Le Message donné par les extra-terrestres* (2005), version consolidée ; *timeline.epub* — traitement étendu dans le corpus, principalement au chapitre sur l'ère du Taureau, sections VIII et IX"],
+    ["core_corpus_articulation", "Figure de recrutement et de vérification du Conseil après Sodome ; loyauté éprouvée autour de laquelle la population réduite de la lignée d'Éden se réorganisa ; patriarche fondateur du programme de reconstruction de l'Ère du Bélier"],
+    ["covenant_role", "Alliance abrahamique (Genèse 15, 17) : promesse territoriale (du Nil à l'Euphrate) ; promesse de descendance (nombreuse comme les étoiles et le sable) ; circoncision (*brit milah*) comme institution d'alliance par marque physique"],
+    ["loyalty_test", "Akedah / Sacrifice d'Isaac (Genèse 22) — épreuve formelle de loyauté du Conseil menée par un officier en visite ; l'hébreu *nissah* (« éprouva ») cadre l'épisode dès le premier verset ; *ki atah yadati* (« car maintenant je sais ») confirme la lecture en termes d'enquête empirique"],
+    ["key_figures", "Sara (épouse, mère d'Isaac) ; Agar (servante égyptienne, mère d'Ismaël) ; Isaac (fils de la lignée d'alliance par Sara) ; Ismaël (fils de la lignée arabe par Agar) ; Ketura (troisième épouse après Sara ; mère de six autres fils dont Madian) ; Lot (neveu, survivant de Sodome)"],
+    ["three_faiths_status", "Patriarche fondateur du judaïsme (par Isaac), du christianisme (par Isaac, via la généalogie de Jésus), de l'islam (par Ismaël, sous le nom d'Ibrahim, Hanif monothéiste primordial) et de la foi bahá'íe (par la lignée de Ketura jusqu'à Bahá'u'lláh)"],
+    ["distinguished_from", "Lecture courante de l'individu à la foi unique ; lectures alternatives des anciens astronautes (Sitchin, Biglino) ; lecture source-critique de l'hypothèse documentaire dans l'exégèse biblique courante ; approche historico-critique minimaliste (Van Seters) traitant les récits patriarcaux comme une composition littéraire tardive"],
+    ["status_in_framework", "Figure fondatrice de la transition Taureau-Bélier ; patriarche fondateur éprouvé ; principal fondateur du programme de reconstruction après la destruction de Sodome ; initiateur structurel de l'organisation politico-religieuse de la lignée d'Éden à l'Ère du Bélier"],
+]
 +++
 
 **Abraham** (Hebrew אַבְרָהָם, *Avraham*; Arabic إبراهيم, *Ibrāhīm*) is the founding
@@ -101,16 +103,16 @@ operation mounted after a period of collapse, and reads its details
 operationally.
 
 **Abraham as recruitment.** The *lekh lekha* call is read as a recruitment: after
-{% claim(type="framework", id="woh-claim-0062") %}the destruction of the rebel centre at Sodom, a verified-loyal figure was needed
-around whom the surviving Eden lineage could be reorganised.{% end %} The promise of "a
+{% <claim type="framework" id="woh-claim-0062"> %}the destruction of the rebel centre at Sodom, a verified-loyal figure was needed
+around whom the surviving Eden lineage could be reorganised.{% </claim> %} The promise of "a
 great nation" is read as the charter of that reorganisation rather than as a
 reward for private piety. On this reading Abraham is chosen for reliability, not
 for uniqueness of faith.
 
-**The covenant as a political program.** {% claim(type="speculative", id="woh-claim-0045") %}The land-and-descendants covenant is
+**The covenant as a political program.** {% <claim type="speculative" id="woh-claim-0045"> %}The land-and-descendants covenant is
 read as the founding instrument of the [Alliance](../the-alliance/) — a durable
 arrangement, in the line of the earlier [Noahic covenant](../noahic-covenant/),
-by which a human lineage is cultivated over generations.{% end %} The circumcision sign of
+by which a human lineage is cultivated over generations.{% </claim> %} The circumcision sign of
 Genesis 17 is read as the covenant's marker of membership.
 
 **The Mamre visitation.** The three visitors of Genesis 18, who eat, are addressed

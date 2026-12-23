@@ -29,15 +29,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Deutungsmethode, die die Götter und göttlichen Wesen des Mythos als verzerrte kulturelle Erinnerung an reale historische Gestalten liest – in ihrer modernen Form an eine fortgeschrittene Zivilisation, die für Götter gehalten wurde"
-classical_origin = "Euhemerismus, formuliert von Euhemeros von Messene (ca. 340–260 v. Chr.) in der *Hiera Anagraphē* (*Heilige Inschrift*); las die griechischen Götter als historische Könige und Wohltäter, die die spätere Überlieferung in den göttlichen Rang erhob"
-neo_euhemeristic_extension = "Identifiziert die historischen Gestalten hinter den Göttern nicht als menschliche Könige, sondern als technisch fortgeschrittene Zivilisation, deren Fähigkeiten – Flug, Medizin, Metallurgie, Waffen – vorwissenschaftlichen Beobachtern übernatürlich erschienen"
-framework_relationship = "Der Wheel of Heaven-Rahmen liest den Mythos neo-euhemeristisch, erweitert die Methode aber um präzessionale Astronomie (das Prinzip der Doppelten Signatur, die Architektur der zwölf Zeitalter), den Rahmen der fortbestehenden Allianz (die Elohim als fortdauernde Wirklichkeit, nicht nur als Erinnerung) und die konkreten Quelltexte von Vorilhon und Sendy"
-principal_contemporary_articulators = "Erich von Däniken (*Chariots of the Gods?*, 1968); Zecharia Sitchin (*The 12th Planet*, 1976, and the broader Earth Chronicles); Mauro Biglino (the strict-translational Hebrew engagement); Paul Anthony Wallis (*Escaping from Eden*, 2020); Robert Charroux; the broader ancient astronaut hypothesis tradition; the substantial Raëlian Movement engagement"
-distinguished_from = "Klassischer Euhemerismus (Götter als vergöttlichte Menschen); die Prä-Astronautik-Hypothese (eine inhaltliche Behauptung, keine Lesemethode); die etablierte vergleichende Religionswissenschaft (Mythos als kulturell-symbolisches Phänomen); übernatürlich-theistische Lesarten (Götter als reale übernatürliche Wesen)"
-mainstream_scholarly_status = "Der Begriff selbst ist akademisch kaum gebräuchlich; die Forschung behandelt die moderne Position als „Prä-Astronautik“- oder „Paläokontakt“-Hypothese und verwirft sie als Pseudowissenschaft. Der klassische Euhemerismus ist eine gut erforschte Kategorie der Religionsgeschichte"
-status_in_framework = "Grundlegende Methode; die Deutungskategorie, die den Rahmen in die längere Geschichte des Lesens von Mythos als Geschichte einordnet und seine traditionsübergreifenden Vergleiche stützt"
-principal_corpus_treatment = "Jean Sendys Werk (1963–1972) liest die Hebräische Bibel durchgehend neo-euhemeristisch; Vorilhons Kontaktberichte liefern den primären Quelltext des Rahmens; der Korpus verbindet beide mit präzessionaler Astronomie und dem Rahmen der fortbestehenden Allianz"
+rows = [
+    ["type", "Deutungsmethode, die die Götter und göttlichen Wesen des Mythos als verzerrte kulturelle Erinnerung an reale historische Gestalten liest – in ihrer modernen Form an eine fortgeschrittene Zivilisation, die für Götter gehalten wurde"],
+    ["classical_origin", "Euhemerismus, formuliert von Euhemeros von Messene (ca. 340–260 v. Chr.) in der *Hiera Anagraphē* (*Heilige Inschrift*); las die griechischen Götter als historische Könige und Wohltäter, die die spätere Überlieferung in den göttlichen Rang erhob"],
+    ["neo_euhemeristic_extension", "Identifiziert die historischen Gestalten hinter den Göttern nicht als menschliche Könige, sondern als technisch fortgeschrittene Zivilisation, deren Fähigkeiten – Flug, Medizin, Metallurgie, Waffen – vorwissenschaftlichen Beobachtern übernatürlich erschienen"],
+    ["framework_relationship", "Der Wheel of Heaven-Rahmen liest den Mythos neo-euhemeristisch, erweitert die Methode aber um präzessionale Astronomie (das Prinzip der Doppelten Signatur, die Architektur der zwölf Zeitalter), den Rahmen der fortbestehenden Allianz (die Elohim als fortdauernde Wirklichkeit, nicht nur als Erinnerung) und die konkreten Quelltexte von Vorilhon und Sendy"],
+    ["principal_contemporary_articulators", "Erich von Däniken (*Chariots of the Gods?*, 1968); Zecharia Sitchin (*The 12th Planet*, 1976, and the broader Earth Chronicles); Mauro Biglino (the strict-translational Hebrew engagement); Paul Anthony Wallis (*Escaping from Eden*, 2020); Robert Charroux; the broader ancient astronaut hypothesis tradition; the substantial Raëlian Movement engagement"],
+    ["distinguished_from", "Klassischer Euhemerismus (Götter als vergöttlichte Menschen); die Prä-Astronautik-Hypothese (eine inhaltliche Behauptung, keine Lesemethode); die etablierte vergleichende Religionswissenschaft (Mythos als kulturell-symbolisches Phänomen); übernatürlich-theistische Lesarten (Götter als reale übernatürliche Wesen)"],
+    ["mainstream_scholarly_status", "Der Begriff selbst ist akademisch kaum gebräuchlich; die Forschung behandelt die moderne Position als „Prä-Astronautik“- oder „Paläokontakt“-Hypothese und verwirft sie als Pseudowissenschaft. Der klassische Euhemerismus ist eine gut erforschte Kategorie der Religionsgeschichte"],
+    ["status_in_framework", "Grundlegende Methode; die Deutungskategorie, die den Rahmen in die längere Geschichte des Lesens von Mythos als Geschichte einordnet und seine traditionsübergreifenden Vergleiche stützt"],
+    ["principal_corpus_treatment", "Jean Sendys Werk (1963–1972) liest die Hebräische Bibel durchgehend neo-euhemeristisch; Vorilhons Kontaktberichte liefern den primären Quelltext des Rahmens; der Korpus verbindet beide mit präzessionaler Astronomie und dem Rahmen der fortbestehenden Allianz"],
+]
 +++
 
 **Neo-Euhemerism** is the interpretive method that reads the gods and divine
@@ -49,9 +51,9 @@ updates **Euhemerism**, the ancient Greek approach named for
 kings elevated to divine status after their deaths. The classical method treated
 the historical figures behind the gods as exceptional humans; the neo-
 extension replaces "exceptional humans" with "advanced visitors" and keeps
-everything else. {% claim(type="framework", id="woh-claim-0064") %}In the [Wheel of Heaven](../wheel-of-heaven/) framework it is
+everything else. {% <claim type="framework" id="woh-claim-0064"> %}In the [Wheel of Heaven](../wheel-of-heaven/) framework it is
 the working method behind reading the [Elohim](../elohim/) as the historical
-civilization that the world's scriptures remember as gods.{% end %}
+civilization that the world's scriptures remember as gods.{% </claim> %}
 
 ## Euhemerus and the classical method
 
@@ -107,10 +109,10 @@ describe.
 
 The reading became a recognisable position in the mid-twentieth century, though
 its practitioners rarely used the word "euhemerism." **Jean Sendy** read the
-Hebrew Bible this way from 1963 onward; {% wiki(slug="erich-von-daniken") %}**Erich von Däniken**{% end %}'s *Chariots of the
-Gods?* (1968) carried a similar thesis to a mass audience; {% wiki(slug="zecharia-sitchin") %}**Zecharia Sitchin**{% end %}'s
+Hebrew Bible this way from 1963 onward; {% <wiki slug="erich-von-daniken"> %}**Erich von Däniken**{% </wiki> %}'s *Chariots of the
+Gods?* (1968) carried a similar thesis to a mass audience; {% <wiki slug="zecharia-sitchin"> %}**Zecharia Sitchin**{% </wiki> %}'s
 *The 12th Planet* (1976) and the *Earth Chronicles* built the most detailed
-single system, identifying the Sumerian {% wiki(slug="anunnaki") %}Anunnaki{% end %} with visitors from a putative
+single system, identifying the Sumerian {% <wiki slug="anunnaki"> %}Anunnaki{% </wiki> %} with visitors from a putative
 planet Nibiru; **Robert Charroux** developed a French popular version; and
 **Mauro Biglino** and **Paul Anthony Wallis** carried the reading into close work
 on the biblical text. Most of this literature is filed by scholarship under the

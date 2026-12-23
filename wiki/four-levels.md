@@ -24,22 +24,24 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Ethical-practical framework; the practical correlate of the Infinity–Fractal-Cosmology–Living-Earth cosmology"
-basic_premise = "In every situation, things must be weighed against four levels — the Infinite, the Elohim, human society, and the individual self — held together, with love as the constant"
-the_four_levels = "Level 1: the Infinite (cosmic perspective); Level 2: the Elohim (the creators); Level 3: human society (the collective); Level 4: the individual self (personal meaning)"
-operational_character = "Multi-perspectival, not hierarchical — all four levels held at once, with love as the integrating constant"
-hierarchical_asymmetry = "The levels are not equally weighted: 'the most important level is that relating to infinity, for it is in relation to this level that all things must be judged.' The Infinite orients the other three rather than overriding them"
-tension_resolution_function = "Each level checks a failure the others invite: Level 1 checks inflated self-importance; Level 2 checks nihilism; Level 3 checks solipsism; Level 4 checks collective tyranny"
-position_in_framework = "The ethical-practical side of the cosmological cluster (Infinity, Fractal Cosmology, Mass Effect, Living Earth) — the rule that turns that cosmology into guidance for living"
-distinguished_from = "Hierarchical value-ladders (higher values override lower); the Hindu purusharthas (four aims of life, not four evaluative angles); the Stoic circles of concern (expanding scope, not multi-level judgement); effective-altruism calculus; Lovecraftian cosmicism (the cosmic scale read as despair)"
-status_in_source_material = "Stated directly by Yahweh in the 'Humanity' section of 'The Keys' in *Extra-Terrestrials Took Me to Their Planet* (1975), with a level-by-level restatement in the *Message from the Designers* FAQ"
-principal_text = "*Extra-Terrestrials Took Me to Their Planet* (1975), 'The Keys' chapter, 'Humanity' section; the 'What is the Purpose of Life?' passage in *Message from the Designers*"
+rows = [
+    ["type", "Ethical-practical framework; the practical correlate of the Infinity–Fractal-Cosmology–Living-Earth cosmology"],
+    ["basic_premise", "In every situation, things must be weighed against four levels — the Infinite, the Elohim, human society, and the individual self — held together, with love as the constant"],
+    ["the_four_levels", "Level 1: the Infinite (cosmic perspective); Level 2: the Elohim (the creators); Level 3: human society (the collective); Level 4: the individual self (personal meaning)"],
+    ["operational_character", "Multi-perspectival, not hierarchical — all four levels held at once, with love as the integrating constant"],
+    ["hierarchical_asymmetry", "The levels are not equally weighted: 'the most important level is that relating to infinity, for it is in relation to this level that all things must be judged.' The Infinite orients the other three rather than overriding them"],
+    ["tension_resolution_function", "Each level checks a failure the others invite: Level 1 checks inflated self-importance; Level 2 checks nihilism; Level 3 checks solipsism; Level 4 checks collective tyranny"],
+    ["position_in_framework", "The ethical-practical side of the cosmological cluster (Infinity, Fractal Cosmology, Mass Effect, Living Earth) — the rule that turns that cosmology into guidance for living"],
+    ["distinguished_from", "Hierarchical value-ladders (higher values override lower); the Hindu purusharthas (four aims of life, not four evaluative angles); the Stoic circles of concern (expanding scope, not multi-level judgement); effective-altruism calculus; Lovecraftian cosmicism (the cosmic scale read as despair)"],
+    ["status_in_source_material", "Stated directly by Yahweh in the 'Humanity' section of 'The Keys' in *Extra-Terrestrials Took Me to Their Planet* (1975), with a level-by-level restatement in the *Message from the Designers* FAQ"],
+    ["principal_text", "*Extra-Terrestrials Took Me to Their Planet* (1975), 'The Keys' chapter, 'Humanity' section; the 'What is the Purpose of Life?' passage in *Message from the Designers*"],
+]
 +++
 
-{% claim(type="framework", id="woh-claim-0041") %}**Four Levels** is the name the Wheel of Heaven corpus gives to a rule stated by
+{% <claim type="framework" id="woh-claim-0041"> %}**Four Levels** is the name the Wheel of Heaven corpus gives to a rule stated by
 [Yahweh](../yahweh/) in the Raëlian source texts: that any situation should be
 weighed against four frames of reference at once — infinity, the
-[Elohim](../elohim/) who created us, human society, and the individual self.{% end %} The
+[Elohim](../elohim/) who created us, human society, and the individual self.{% </claim> %} The
 rule first appears in the "Humanity" section of "The Keys," in
 *Extra-Terrestrials Took Me to Their Planet* (1975):
 

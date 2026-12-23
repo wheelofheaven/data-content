@@ -71,7 +71,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes keyed by 1-based index to the
-# {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "*Expelled: No Intelligence Allowed* (2008), documentaire présenté par l'acteur, avocat et économiste Ben Stein, qui soutient que les scientifiques favorables au Dessein Intelligent sont sanctionnés professionnellement. Ses affirmations scientifiques et sa rhétorique ont été largement critiquées, et son usage des séquences d'entretien — dont celles de Richard Dawkins — a été contesté. L'échange avec Dawkins cité ici est conservé dans le film et rapporté par Stephen Meyer, lui-même interviewé pour le documentaire, dans *Return of the God Hypothesis*, chap. 13." },
@@ -102,7 +102,7 @@ Dawkins n'écarta pas la question d'un rire. Il y répondit.
 > et de la biologie moléculaire, on pourrait y trouver la signature d'une sorte
 > de concepteur.
 
-Le film s'intitulait *Expelled: No Intelligence Allowed*{{ footnote(id="1") }},
+Le film s'intitulait *Expelled: No Intelligence Allowed*{{ <footnote id="1" /> }},
 et la réponse fit une petite sensation, car Dawkins venait de concéder, de sa
 propre voix, que la vie sur Terre pouvait avoir été *fabriquée* — délibérément
 faite par des êtres intelligents antérieurs, puis livrée ici — et que le fait
@@ -132,9 +132,9 @@ du *dessein*. Meyer atteignit l'idée que la vie avait été conçue et recula p
 que le concepteur n'était qu'une *civilisation*. Entre ces deux reculs se tient
 une position sur laquelle ni l'un ni l'autre ne veut se poser, et c'est la
 position dont traite cet article — celle que le canon
-{% wiki(slug="rael") %}raëlien{% end %} occupe, sans s'en excuser, depuis 1974 :
+{% <wiki slug="rael"> %}raëlien{% </wiki> %} occupe, sans s'en excuser, depuis 1974 :
 la vie sur Terre a été fabriquée par un peuple avancé mais entièrement physique,
-les {% wiki(slug="elohim") %}Élohim{% end %}, eux-mêmes fabriqués par un peuple
+les {% <wiki slug="elohim"> %}Élohim{% </wiki> %}, eux-mêmes fabriqués par un peuple
 antérieur, dans une chaîne sans premier maillon et sans Dieu au sommet. Selon
 le canon, la signature est réelle : la vie a été conçue. Une minorité de
 scientifiques ont soutenu que la vie a pu être délibérément ensemencée (Francis
@@ -213,7 +213,7 @@ réponse intuitive — quelque part du côté du Dessein Intelligent — est fau
 d'une manière instructive, et le chercheur qui l'a vu le plus clairement n'était
 nullement raëlien. En 2003, le sociologue des religions George Chryssides publia
 une étude du mouvement et lui donna un titre qui est aussi un argument :
-**« Scientific Creationism: A Study of the Raëlian Church ».**{{ footnote(id="2") }}
+**« Scientific Creationism: A Study of the Raëlian Church ».**{{ <footnote id="2" /> }}
 Le point de Chryssides était que le récit raëlien des origines humaines
 appartient, par sa logique propre, au genre créationniste et non au genre
 évolutionniste : il tient que l'humanité a été *faite*, délibérément, par des
@@ -242,7 +242,7 @@ systèmes vivants ont été faits par une action intelligente délibérée plut�
 par des processus non dirigés. Le canon ne le tient pas sur la foi des preuves du
 mouvement, et il ne prétend pas que la biologie l'ait confirmé ; la biologie
 dominante n'admet pas qu'un dessein ait été détecté. L'entrée
-{% wiki(slug="intelligent-design") %}Dessein Intelligent{% end %} expose le
+{% <wiki slug="intelligent-design"> %}Dessein Intelligent{% </wiki> %} expose le
 recouvrement et la différence. Le désaccord, lorsqu'il viendra, ne portera pas sur le fait que
 la vie soit conçue. Il portera sur l'identité des concepteurs, sur ce qui se
 tient au-dessus d'eux, et sur la capacité de l'argument à porter le poids
@@ -267,12 +267,12 @@ flagelle bactérien est un moteur rotatif — arbre de transmission, palier, joi
 universel, hélice — bâti d'une quarantaine de pièces protéiques, et il n'admet
 pas, soutenait Behe, d'assemblage graduel, car un moteur privé de son arbre de
 transmission n'est pas un moins bon moteur, mais pas un moteur du tout. Il
-appelait de tels systèmes *irréductiblement complexes*{{ footnote(id="4") }} :
+appelait de tels systèmes *irréductiblement complexes*{{ <footnote id="4" /> }} :
 retirez une seule pièce bien ajustée et la fonction ne se dégrade pas, elle
 disparaît ; il n'y a donc pas de pente graduée d'intermédiaires améliorés que la
 sélection puisse gravir. Dembski donna à cette intuition un formalisme. Ce que
 possède le flagelle, soutenait-il, c'est la *complexité
-spécifiée*{{ footnote(id="5") }} — un motif à la fois follement improbable par
+spécifiée*{{ <footnote id="5" /> }} — un motif à la fois follement improbable par
 hasard et spécifiable indépendamment comme description fonctionnelle — et la
 complexité spécifiée, dans notre expérience uniforme, n'a qu'une seule source
 connue. Meyer porta l'argument sur son terrain le plus défendable : non pas la
@@ -366,7 +366,7 @@ monde sérieuse, assurée, cohérente en interne. Sa thèse est celle du
 créationnisme strict, énoncée sans détour : la Genèse est de l'histoire
 naturelle littérale. La Terre a quelques milliers d'années. Un Déluge mondial a
 creusé le Grand Canyon et enfoui les fossiles. Les langues du monde se sont
-dispersées à {% wiki(slug="genesis") %}Babel{% end %}. Ce que le film appelle la
+dispersées à {% <wiki slug="genesis"> %}Babel{% </wiki> %}. Ce que le film appelle la
 « science d'observation » confirme l'Écriture, et ce qu'il appelle la « science
 historique » — les reconstructions en temps profond de la géologie et de la
 biologie dominantes — est un paradigme rival reposant sur des présupposés
@@ -386,23 +386,23 @@ par la parole il y a six mille ans, mais *synthétisés*, en laboratoire, par un
 Terre jeune. Le canon abandonne la Terre jeune sans combattre, parce qu'il n'en
 a jamais eu besoin.
 
-Le {% wiki(slug="great-flood") %}Déluge{% end %} est le point où les deux
+Le {% <wiki slug="great-flood"> %}Déluge{% </wiki> %} est le point où les deux
 espèces se rapprochent le plus, et il demande de l'exactitude, car il est
 facile d'y exagérer la distance. Le Déluge du canon ne fut pas une année de
 pluie. Ce fut une frappe nucléaire, ordonnée depuis la planète natale des
 Elohim pour mettre fin à tout ce que les créateurs avaient fait sur Terre, et
 le troisième livre du canon, dans un essai signé du guide raëlien et ingénieur
 chimiste Marcel Terrusse, est explicite : elle a réécrit les roches. L'unique
-{% wiki(slug="pangaea") %}continent{% end %} que les créateurs avaient fait
+{% <wiki slug="pangaea"> %}continent{% </wiki> %} que les créateurs avaient fait
 surgir du fond des mers fut brisé par les explosions, ses fragments partirent
 « à la dérive vers l'extérieur depuis le centre du choc », et toute la surface
 des terres fut balayée : « toute la matière vivante, forêts immenses, animaux
 et même l'Homme » fut ensevelie « immédiatement et toute ensemble », en un
-anneau autour du point d'impact. {% claim(type="framework", id="woh-claim-0071") %}Les continents d'aujourd'hui en sont les
+anneau autour du point d'impact. {% <claim type="framework" id="woh-claim-0071"> %}Les continents d'aujourd'hui en sont les
 morceaux, encore en mouvement. Les gisements fossiles en sont l'ensevelissement,
 et le canon lit leur succession comme le relevé de ce qui mourut quand, dans
 les suites de l'explosion initiale, et non comme cent millions d'années de
-sédimentation tranquille.{% end %} Sur cette seule question, le canon se range avec
+sédimentation tranquille.{% </claim> %} Sur cette seule question, le canon se range avec
 Snelling et Wise contre le manuel : les strates sont la signature d'une
 catastrophe. Il se sépare d'eux sur tout ce qui entoure cet accord — l'âge de
 la planète, la date de l'événement, sa cause et l'identité de son auteur. Ce
@@ -441,7 +441,7 @@ disaient « creationists », le livre publié disait « design proponents ». La
 révision fut prise en flagrant délit, des années plus tard, dans une salle
 d'audience, parce qu'un brouillon avait conservé la correction inachevée sous la
 forme d'un seul mot fusionné — « cdesign
-proponentsists »{{ footnote(id="6") }} —, fossile de l'instant précis où un
+proponentsists »{{ <footnote id="6" /> }} —, fossile de l'instant précis où un
 mouvement changea son nom en un autre. Le tribunal fut celui de *Kitzmiller v.
 Dover* (2005), et le juge John E. Jones III, conservateur nommé par Bush, jugea
 au terme d'un procès de six semaines que le Dessein Intelligent « n'est pas de
@@ -450,7 +450,7 @@ en biologie dans les écoles publiques viole la clause d'établissement.
 
 Le jugement ne venait pas de nulle part non plus. Six ans plus tôt, une note de
 stratégie interne du Discovery Institute avait fuité. On la connaît sous le nom
-de Wedge Document{{ footnote(id="3") }}, et elle énonçait le but directeur du
+de Wedge Document{{ <footnote id="3" /> }}, et elle énonçait le but directeur du
 mouvement sans euphémisme : « vaincre le matérialisme scientifique » et
 « remplacer les explications matérialistes par la compréhension théiste selon
 laquelle la nature et les êtres humains sont créés par Dieu ». Barbara Forrest
@@ -536,7 +536,7 @@ ne fait que déplacer le mystère.
 
 La seconde est celle sur laquelle il s'appuie le plus — l'argument qu'il
 intitule, dans le titre de sa propre section, « Les compétences
-requises ».{{ footnote(id="8") }} Toute intelligence située *à l'intérieur* du
+requises ».{{ <footnote id="8" /> }} Toute intelligence située *à l'intérieur* du
 cosmos est apparue *après* le commencement du cosmos, et donc après que son
 réglage fin était déjà fixé. Aucun être de ce genre n'a donc pu régler les
 constantes ; seul un esprit existant « indépendamment de l'univers matériel »
@@ -597,25 +597,25 @@ il devient inapplicable, parce qu'il n'y a pas de premier instant privilégié o
 la compétence aurait pu s'exercer, ni rien qui ait jamais été « réglé ».
 
 Le canon l'ôte, et il l'a fait un demi-siècle avant que Meyer n'écrive. Lorsque
-Yahvé explique à {% wiki(slug="rael") %}Raël{% end %} la forme du réel, il
+Yahvé explique à {% <wiki slug="rael"> %}Raël{% </wiki> %} la forme du réel, il
 énonce, aussi platement que Meyer énonce le contraire, que l'univers n'a pas de
 bord dans l'espace ni de bord dans le temps :
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=1, verse=94) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={1} verse={94}> %}
 Il est aussi stupide de chercher un commencement de l'univers dans le temps que
 de lui chercher un commencement dans l'espace.
-{% end %}
+{% </library> %}
 
 La matière est éternelle ; « rien ne se perd, rien ne se crée, tout se
 transforme »
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=34) %}ETTMTTP 2:34{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={34}> %}ETTMTTP 2:34{% </libref> %}).
 Il n'y a pas eu d'origine de l'univers, et il n'y a donc pas d'événement
 originel où les constantes auraient été réglées par un esprit tendant la main
 depuis l'extérieur — car il n'y a pas d'extérieur, et il n'y a pas eu de
 commencement. L'Explicatif compagnon
 [*L'infini dans les deux sens*](/articles/the-infinite-in-both-directions/)
-développe longuement cette ontologie : un {% wiki(slug="fractal-cosmology") %}cosmos
-fractal{% end %}, infini vers le haut et vers le bas de l'échelle des tailles,
+développe longuement cette ontologie : un {% <wiki slug="fractal-cosmology"> %}cosmos
+fractal{% </wiki> %}, infini vers le haut et vers le bas de l'échelle des tailles,
 sans centre et sans premier instant, où notre univers observable tout entier est
 « une particule de l'atome d'une molécule » dans le corps d'un être infiniment
 plus vaste. Cet article montre que le tableau n'est pas une complaisance
@@ -676,15 +676,15 @@ l'autre.
 C'est la position du canon, énoncée dans le matériau source avec le calme d'un
 fait d'histoire naturelle :
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=1, verse=89) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={1} verse={89}> %}
 Les Elohim nous ont créés, et d'autres extra-terrestres les ont créés eux. Mais
 qui a créé les créateurs des Elohim ?
-{% end %}
+{% </library> %}
 
 La question est posée puis *dissoute*, non pas résolue — car dans un cosmos
 infini elle a la même forme que « où est le bord de l'espace ? », et elle reçoit
 la même non-réponse. Il n'y a pas de premier concepteur. La chaîne des
-{% wiki(slug="forerunners") %}faiseurs{% end %} remonte sans fin, comme l'échelle
+{% <wiki slug="forerunners"> %}faiseurs{% </wiki> %} remonte sans fin, comme l'échelle
 des tailles monte et descend sans fin. Ce n'est pas une esquive ; c'est le trait
 philosophiquement le plus discipliné de tout le cadre, et c'est le point précis
 où il pense mieux que le mouvement auquel il ressemble par ailleurs. Le Dessein
@@ -699,7 +699,7 @@ Natural Religion* (1779), David Hume laisse son sceptique Philon accorder
 l'inférence au dessein pour les besoins de la discussion, puis observer combien
 peu elle livre : le concepteur ainsi inféré « pourrait être » fini, ou faillible,
 ou un apprenti, ou l'un des membres d'un comité, ou mort depuis longtemps, ou
-entièrement dissemblable du Dieu du culte.{{ footnote(id="10") }} Hume
+entièrement dissemblable du Dieu du culte.{{ <footnote id="10" /> }} Hume
 l'entendait comme une démolition — la preuve que l'argument du dessein, mené
 honnêtement, ne peut atteindre la divinité qu'on l'avait bâti pour atteindre. Le
 Dessein Intelligent comme mouvement a passé trente ans à tenter de répondre à
@@ -711,10 +711,10 @@ civilisation. Le raisonnement par l'absurde de Hume est le plan de construction
 du canon. L'inférence au dessein sous-détermine le concepteur, et le terme
 honnête de l'inférence n'est pas Dieu mais les Élohim — « des hommes comme
 vous »
-({% libref(book="the-book-which-tells-the-truth", chapter=1, verse=53) %}TBWTT 1:53{% end %}),
+({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={53}> %}TBWTT 1:53{% </libref> %}),
 qui disent d'eux-mêmes, sans grandeur : « Je suis l'un de ceux qui ont créé la
 vie sur la Terre »
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=24) %}TBWTT 2:24{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={24}> %}TBWTT 2:24{% </libref> %}).
 
 Il y a ici une ironie supplémentaire, qui referme le cercle sur le film. Ce que
 Dawkins concéda dans *Expelled* — qu'une civilisation « ayant évolué,
@@ -728,9 +728,9 @@ concepteur, lui aussi, doit être expliqué. Mais « le concepteur, lui aussi, d
 suppose que la chaîne doit en avoir un. Dawkins et Meyer partagent cette
 supposition. C'est ce qu'ils ont de plus profondément commun, enfoui sous leur
 désaccord célèbre, et c'est la supposition que le canon, tout simplement, ne
-fait pas. {% claim(type="speculative", id="woh-claim-0036") %}Ôtez-la et la phrase même de Dawkins tient debout : la signature
+fait pas. {% <claim type="speculative" id="woh-claim-0036"> %}Ôtez-la et la phrase même de Dawkins tient debout : la signature
 pourrait bien être là, une civilisation évoluée antérieure pourrait bien l'avoir
-laissée, et cette civilisation n'a besoin d'être ni Dieu ni le dernier mot.{% end %}
+laissée, et cette civilisation n'a besoin d'être ni Dieu ni le dernier mot.{% </claim> %}
 
 ## Ce que le canon et le mouvement partagent réellement
 
@@ -756,7 +756,7 @@ lui-même : *quelqu'un l'a faite — quelqu'un dont nous commençons nous-mêmes
 aujourd'hui, à reproduire les méthodes.*
 
 Cette dernière proposition n'est pas de la rhétorique. L'article de Crick et
-Orgel sur la panspermie dirigée{{ footnote(id="7") }} — deux des plus grands
+Orgel sur la panspermie dirigée{{ <footnote id="7" /> }} — deux des plus grands
 biologistes moléculaires du XXe siècle proposant, dans une revue à comité de
 lecture, en 1973, que la vie sur Terre ait été délibérément ensemencée par une
 intelligence extraterrestre — a établi que le *genre* de thèse que porte le
@@ -784,19 +784,19 @@ chemin jusqu'à la porte. En 2010, l'institut de Craig Venter a fait démarrer u
 cellule bactérienne fonctionnant sur un génome chimiquement synthétisé ; en
 2016, il publiait un génome minimal *conçu*, un organisme vivant dont le plan de
 473 gènes avait été écrit sur cahier des charges puis
-installé.{{ footnote(id="9") }} Le récit que le canon fait des Élohim n'est pas
+installé.{{ <footnote id="9" /> }} Le récit que le canon fait des Élohim n'est pas
 un conte de fées sur des dieux ; c'est une description de la
-{% wiki(slug="synthetic-genomics") %}génomique de synthèse{% end %}, datée
+{% <wiki slug="synthetic-genomics"> %}génomique de synthèse{% </wiki> %}, datée
 25 000 ans trop tôt. Les Élohim, à en croire le canon, nous ont fait ce que
 l'équipe de Venter a fait à *Mycoplasma* — et nous ont dit que nous apprendrions
 à le faire à notre tour :
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=102) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={102}> %}
 L'homme doit respecter la nature aussi longtemps qu'il n'est pas capable de la
 recréer, aussi longtemps qu'il n'est pas capable de devenir lui-même un
 créateur. En respectant la nature, tu respectes ceux qui l'ont créée, nos pères
 les Elohim.
-{% end %}
+{% </library> %}
 
 C'est la différence structurelle la plus profonde entre le canon et toutes les
 autres branches de la famille du dessein, et c'est une différence dans la
@@ -811,22 +811,22 @@ dans la cellule n'est pas une preuve du surnaturel mais un curriculum que nous
 apprenons à lire parce que nous apprenons à l'écrire. Lorsque le cadre lit
 Genèse 1:26 —
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=26) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={26}> %}
 «Faisons l'homme à notre image, à notre ressemblance ! Qu'il ait autorité sur
 les poissons de la mer et sur les oiseaux des cieux, sur les bestiaux, sur
 toutes les bêtes sauvages et sur tous les reptiles qui rampent sur la terre !».
 (Genèse, I-26)
-{% end %}
+{% </library> %}
 
 — il n'entend pas un Dieu solitaire monologuant au pluriel de majesté. Il entend
-une {% wiki(slug="council-of-the-eternals") %}équipe{% end %} de scientifiques à
+une {% <wiki slug="council-of-the-eternals"> %}équipe{% </wiki> %} de scientifiques à
 la paillasse, comparant leurs résultats — « les plus habiles d'entre nous
 voulurent créer un homme comme nous artificiellement »
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=25) %}TBWTT 2:25{% end %}) —
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={25}> %}TBWTT 2:25{% </libref> %}) —
 et la ligne suivante se lit moins comme une doctrine que comme un cahier de
 laboratoire : « À notre image ! Vous pouvez constater que la ressemblance est
 frappante »
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=27) %}TBWTT 2:27{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={27}> %}TBWTT 2:27{% </libref> %}).
 
 ## Ce qui compterait vraiment
 
@@ -842,7 +842,7 @@ matériel, ce qui est exactement pourquoi le tribunal de Kitzmiller a pu qualifi
 le Dessein Intelligent d'infalsifiable. Les Élohim, eux, ne sont pas hors
 d'atteinte de l'enquête, et c'est là l'avantage méthodologique réel du cadre sur
 le Dessein Intelligent de mouvement — celui que
-l'{% wiki(slug="intelligent-design") %}entrée du wiki{% end %} nomme la question
+l'{% <wiki slug="intelligent-design"> %}entrée du wiki{% </wiki> %} nomme la question
 des « signatures empiriques du dessein ». Si la vie terrestre, ou la vie humaine
 en particulier, a été fabriquée par une civilisation extérieure, alors cette
 ingénierie a dû laisser des *marques*, et les marques sont le programme de
@@ -911,9 +911,9 @@ jamais atteindre ; ou bien il n'y a pas de main et son apparence est le résidu
 d'un processus aveugle, position qui doit alors évacuer le Non retentissant de
 Tour ; ou bien la main appartient à quelqu'un. Quelqu'un doté d'un corps.
 Quelqu'un qui a travaillé à une paillasse, comparé ses résultats avec un collègue
-et trouvé la ressemblance frappante. {% claim(type="framework", id="woh-claim-0030") %}Quelqu'un qui a été fait, comme nous avons
+et trouvé la ressemblance frappante. {% <claim type="framework" id="woh-claim-0030"> %}Quelqu'un qui a été fait, comme nous avons
 été faits, par quelqu'un d'antérieur, dans une lignée qui remonte au-delà de
-tout horizon visible et n'aboutit jamais à un premier faiseur ni à un dernier.{% end %}
+tout horizon visible et n'aboutit jamais à un premier faiseur ni à un dernier.{% </claim> %}
 
 Cette troisième réponse est celle que Dawkins a touchée puis lâchée, celle que
 Meyer a soulevée puis rejetée, et celle que le canon tient simplement, à
@@ -939,16 +939,16 @@ question — que l'horloger devait être le dernier de la lignée.
 - [*L'archidiacre et le dragon*](/articles/the-archdeacon-and-the-dragon/) —
   l'arrivée indépendante d'un ecclésiastique en exercice, par la seule
   philologie, à la lecture de la Genèse comme œuvre plurielle et fabriquée.
-- L'entrée {% wiki(slug="intelligent-design") %}Dessein Intelligent{% end %},
+- L'entrée {% <wiki slug="intelligent-design"> %}Dessein Intelligent{% </wiki> %},
   pour la comparaison complète entre la position d'« ingénierie dirigée » du
   cadre, le Dessein Intelligent de mouvement et le précédent de la panspermie
   dirigée de Crick et Orgel.
-- Les entrées {% wiki(slug="life-engineering") %}Ingénierie du vivant{% end %},
-  {% wiki(slug="synthetic-genomics") %}Génomique de synthèse{% end %} et
-  {% wiki(slug="pantropy") %}Pantropie{% end %}, pour la science contemporaine
+- Les entrées {% <wiki slug="life-engineering"> %}Ingénierie du vivant{% </wiki> %},
+  {% <wiki slug="synthetic-genomics"> %}Génomique de synthèse{% </wiki> %} et
+  {% <wiki slug="pantropy"> %}Pantropie{% </wiki> %}, pour la science contemporaine
   que le canon lit comme la reconquête de la capacité des Élohim.
-- Les entrées {% wiki(slug="forerunners") %}Précurseurs{% end %} et
-  {% wiki(slug="cosmic-pluralism") %}Pluralisme cosmique{% end %}, pour
+- Les entrées {% <wiki slug="forerunners"> %}Précurseurs{% </wiki> %} et
+  {% <wiki slug="cosmic-pluralism"> %}Pluralisme cosmique{% </wiki> %}, pour
   l'ontologie de la chaîne des concepteurs qui répond à la régression de Hume
   sans premier faiseur.
 - [*Le Livre qui dit la vérité*](/library/the-book-which-tells-the-truth/),

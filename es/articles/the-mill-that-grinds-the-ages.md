@@ -82,7 +82,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes keyed by 1-based index to the
-# {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "La precesión en breve: la Tierra gira como una peonza cuyo eje está inclinado, y la atracción gravitatoria del Sol y de la Luna sobre su abultamiento ecuatorial hace que ese eje describa un cono lento —una vuelta completa en unos 25 772 años al ritmo moderno de 50,29 segundos de arco por año (aproximadamente 1° cada 71,6 años)—. La consecuencia en el horizonte es que la constelación que alberga la salida del Sol en el equinoccio de primavera se desplaza lentamente hacia atrás por el zodíaco. Las cifras redondas tradicionales —72 años por grado, 2160 por signo, 25 920 para el ciclo entero— sobrestiman el valor moderno en un 0,6 % aproximadamente, un redondeo que compra una aritmética limpia (2⁶ × 3⁴ × 5). Las propias entradas del corpus sobre la precesión, el Gran Año y las eras del mundo llevan el aparato técnico completo." },
@@ -124,8 +124,8 @@ Dos historiadores de la ciencia pasaron los años sesenta tirando de ese
 hilo —Giorgio de Santillana, del MIT, y Hertha von Dechend, de Fráncfort,
 ambos profesionalmente recelosos de las coincidencias bonitas y ambos, al
 final, convencidos de haber hallado algo más antiguo que la
-literatura—.{{ footnote(id="4") }} El libro que publicaron en 1969,
-*{% wiki(slug="hamlets-mill") %}Hamlet's Mill{% end %}: An Essay Investigating the Origins of Human Knowledge and
+literatura—.{{ <footnote id="4" /> }} El libro que publicaron en 1969,
+*{% <wiki slug="hamlets-mill"> %}Hamlet's Mill{% </wiki> %}: An Essay Investigating the Origins of Human Knowledge and
 Its Transmission Through Myth*, es el instrumento interpretativo que este
 Explicativo toma en sus manos: el argumento de que los grandes mitos del
 mundo son las ruinas de un lenguaje técnico, de que la máquina que los
@@ -133,11 +133,11 @@ relatos no dejan de describir es el cielo mismo, y de que el conocimiento
 que los relatos fueron construidos para transportar —por boca de bardos,
 nodrizas y hechiceros que ya no entendían una palabra de lo que
 preservaban— era el hecho más lento y majestuoso al alcance de la
-astronomía a simple vista: la {% wiki(slug="precession") %}precesión de
-los equinoccios{% end %}, la rueda que gira una vez cada veintiséis mil
-años y divide la historia en {% wiki(slug="world-age") %}eras del
-mundo{% end %}. Este proyecto ya ha contado la historia del hombre que
-leyó el Génesis por esa rueda —{% wiki(slug="jean-sendy") %}Jean Sendy{% end %}, en [El hombre que apostó la
+astronomía a simple vista: la {% <wiki slug="precession"> %}precesión de
+los equinoccios{% </wiki> %}, la rueda que gira una vez cada veintiséis mil
+años y divide la historia en {% <wiki slug="world-age"> %}eras del
+mundo{% </wiki> %}. Este proyecto ya ha contado la historia del hombre que
+leyó el Génesis por esa rueda —{% <wiki slug="jean-sendy"> %}Jean Sendy{% </wiki> %}, en [El hombre que apostó la
 Biblia a la Luna](/articles/the-man-who-bet-the-bible-on-the-moon/)— y el
 corpus opera las eras como su calendario de trabajo a lo largo de toda la
 [línea temporal](/timeline/). Lo que sigue es el alegato de la rueda
@@ -155,7 +155,7 @@ La Tierra gira como una peonza, y como una peonza se bambolea. Su eje
 describe un cono lento contra las estrellas, una vuelta completa en unos
 25 772 años según la medición moderna —25 920 en el cómputo redondeado que
 la tradición prefiere, porque 25 920 se divide con hermosura y 25 772
-no—.{{ footnote(id="1") }} La consecuencia visible es un corrimiento
+no—.{{ <footnote id="1" /> }} La consecuencia visible es un corrimiento
 paulatino de todo el marco celeste. La estrella polar es un cargo
 temporal: Thuban ocupaba el puesto cuando se construyeron las pirámides,
 Polaris lo ocupa ahora, Vega lo ocupará dentro de doce mil años. Y la
@@ -163,16 +163,16 @@ constelación que alberga la salida del Sol en el equinoccio de primavera
 —el suceso más observable y datable del cielo arcaico— se desplaza hacia
 atrás por el zodíaco a razón de un grado cada 72 años, una constelación
 entera cada 2160. En la era de las primeras ciudades sumerias, el sol del
-equinoccio salía en Tauro. En la era de {% wiki(slug="moses") %}Moisés{% end %} salía en Aries. En el
+equinoccio salía en Tauro. En la era de {% <wiki slug="moses"> %}Moisés{% </wiki> %} salía en Aries. En el
 nacimiento del cristianismo se deslizó hacia Piscis, donde técnicamente
 todavía se encuentra; la frontera de Acuario queda unos siglos por delante
 según el cómputo sidéreo, o unas décadas a nuestra espalda según los
-cómputos que este corpus y sus fuentes prefieren.{{ footnote(id="2") }}
+cómputos que este corpus y sus fuentes prefieren.{{ <footnote id="2" /> }}
 
 El descubrimiento de este movimiento se atribuye convencionalmente a
 Hiparco de Rodas, hacia el 128 a. C., comparando sus propias mediciones de
 la estrella Spica con las hechas por Timocaris ciento cincuenta años antes
-y hallando que todo el cielo se había deslizado.{{ footnote(id="3") }} La
+y hallando que todo el cielo se había deslizado.{{ <footnote id="3" /> }} La
 escala del asunto merece un instante de respeto. Un hombre que observara
 los cielos cada noche despejada de una vida laboral de cincuenta años
 vería moverse el punto del equinoccio unos dos tercios de un grado —algo
@@ -238,7 +238,7 @@ del eje se astilló, la caja se precipitó, la maciza muela se partió en
 dos* —y allí donde el agua se cuela por el agujero de la muela hundida hay
 un remolino en el mar hasta el día de hoy, y por eso el mar es salado. En
 Finlandia el mismo relato viste otras ropas: el herrero Ilmarinen forja el
-*{% wiki(slug="sampo") %}Sampo{% end %}* con su tapa multicolor —la palabra, notaron con el tiempo los
+*{% <wiki slug="sampo"> %}Sampo{% </wiki> %}* con su tapa multicolor —la palabra, notaron con el tiempo los
 filólogos, desciende del sánscrito *skambha*, el pilar-del-mundo— y muele
 harina y sal y dinero hasta que es robado, disputado en el mar y hecho
 añicos; los fragmentos que llegan a la orilla vuelven fértil a Finlandia,
@@ -304,7 +304,7 @@ son el mito del propio ciclo de las eras: el Rey de Antaño y del Futuro es
 la configuración de Edad de Oro del cielo, ida bajo el horizonte del
 tiempo, con vuelta prevista cuando la rueda se complete. Los lectores de
 este corpus reconocerán la forma de esa promesa; la versión del canon de
-una partida y un {% wiki(slug="great-return") %}retorno{% end %}
+una partida y un {% <wiki slug="great-return"> %}retorno{% </wiki> %}
 programado se trata al final de este artículo, y la resonancia es una que
 el proyecto lee como herencia y no como accidente.
 
@@ -387,21 +387,21 @@ evidencia se agrupa, en el orden en que la precesión corre realmente:
 hacia atrás por el zodíaco.
 
 **Leo (aproximadamente 10 800–8600 a. C.).** El marcador más antiguo
-reclamado es el mayor: la {% wiki(slug="great-sphinx") %}Gran Esfinge{% end %}, un león mirando de frente al este,
+reclamado es el mayor: la {% <wiki slug="great-sphinx"> %}Gran Esfinge{% </wiki> %}, un león mirando de frente al este,
 observando la salida del sol equinoccial. En la época de su atribución
 convencional —el reinado de Kefrén, en plena Era de Tauro— un marcador
 equinoccial leonino no responde a nada en el cielo; proyecta el cielo
 hacia atrás hasta el undécimo milenio a. C. y la Esfinge observa al sol
 salir contra las estrellas de Leo, «su propio homólogo celeste», en la
-frase de {% wiki(slug="graham-hancock") %}Hancock{% end %}. El refinamiento posterior de Hancock ancla la afirmación
+frase de {% <wiki slug="graham-hancock"> %}Hancock{% </wiki> %}. El refinamiento posterior de Hancock ancla la afirmación
 a una frontera más dura: «incluso con un poco de malabarismo de
 fronteras... la Era de Leo encierra prácticamente a la perfección el Dryas
 Reciente (10 800 a. C. a 9600 a. C.)» —la brusca recaída, aún debatida, en
 el frío glacial que enmarca los recuerdos de diluvio del mundo según su
 lectura, y cuyo final, 9600 a. C., es a la vez la fecha de fundación que
-los excavadores dan a {% wiki(slug="gobekli-tepe") %}Göbekli Tepe{% end %} y la fecha que el sacerdote de Platón
-da a Solón para el hundimiento de la Atlántida.{{ footnote(id="15") }} La
-{% wiki(slug="orion-correlation") %}correlación de Orión{% end %} de Bauval aporta la segunda manecilla de lo que
+los excavadores dan a {% <wiki slug="gobekli-tepe"> %}Göbekli Tepe{% </wiki> %} y la fecha que el sacerdote de Platón
+da a Solón para el hundimiento de la Atlántida.{{ <footnote id="15" /> }} La
+{% <wiki slug="orion-correlation"> %}correlación de Orión{% </wiki> %} de Bauval aporta la segunda manecilla de lo que
 Hancock llama el reloj de Giza: las estrellas del Cinturón en su mínimo
 precesional, reflejadas por las tres pirámides, hacia el 10 450 a. C. La
 egiptología dominante rechaza todos los elementos de este párrafo salvo la
@@ -417,7 +417,7 @@ equinoccial corría a lo largo de la Vía Láctea —el camino luminoso conectab
 visiblemente los cruces del cielo, «el camino de subida y el camino de
 bajada donde hombres y dioses podían encontrarse en aquella Edad de Oro»—.
 Cuando la precesión sacó al equinoccio de Géminis, la puerta se cerró; el
-camino y el cruce se separaron. {% wiki(slug="jane-sellers") %}Jane Sellers{% end %}, la egiptóloga forastera que
+camino y el cruce se separaron. {% <wiki slug="jane-sellers"> %}Jane Sellers{% </wiki> %}, la egiptóloga forastera que
 aplicó el método de *Hamlet's Mill* a Egipto en el único libro que los
 reseñadores dominantes medio perdonaron, data el trauma con precisión: a
 la latitud del sur de Egipto, las estrellas de Orión —Osiris— dejaron de
@@ -435,22 +435,22 @@ los cielos —Sagitario, el signo opuesto—) como su registro zodiacal.
 vuelve casi vergonzosamente literal. Las civilizaciones del cuarto y
 tercer milenio adoraron toros con una unanimidad que sobresaltó a los
 primeros egiptólogos: Apis y Mnevis en Egipto, el Toro del Cielo en Uruk,
-los saltos de toro y los santuarios de cuernos de toro de Creta. {% wiki(slug="john-anthony-west") %}John
-Anthony West{% end %}, prolongando el argumento de Schwaller de Lubicz, dejó
+los saltos de toro y los santuarios de cuernos de toro de Creta. {% <wiki slug="john-anthony-west"> %}John
+Anthony West{% </wiki> %}, prolongando el argumento de Schwaller de Lubicz, dejó
 constancia de la afirmación fuerte: «desde las primeras dinastías, la
 precesión a través del zodíaco fue lo que guio el curso de la política
 artística y arquitectónica egipcia» —símbolos duales y capitales gemelas
 bajo Géminis, el toro de Mentu dominando la iconografía del Reino Antiguo
 bajo Tauro—. Sendy añade el detalle contrapartida que formaliza el
-{% wiki(slug="doubled-signature") %}principio de la signatura doble{% end %} de este corpus: mientras el Faraón adoraba
+{% <wiki slug="doubled-signature"> %}principio de la signatura doble{% </wiki> %} de este corpus: mientras el Faraón adoraba
 al Toro, la reina llevaba el escorpión —el signo diametralmente opuesto—
-en el tocado.{{ footnote(id="16") }} Y en el extremo lejano de la era se
+en el tocado.{{ <footnote id="16" /> }} Y en el extremo lejano de la era se
 alza el testigo más extraño: el culto romano de Mitra, cuyo icono central
 muestra a un dios matando a un toro rodeado de un escorpión, un perro, una
 serpiente, un cuervo —un friso de exactamente las constelaciones que se
 hallaban sobre el ecuador celeste cuando el equinoccio estaba en Tauro—.
 La reconstrucción de David Ulansey, desde dentro de la academia y sin
-deuda alguna con Santillana, lee la {% wiki(slug="tauroctony") %}tauroctonía{% end %} como un mapa estelar y la
+deuda alguna con Santillana, lee la {% <wiki slug="tauroctony"> %}tauroctonía{% </wiki> %} como un mapa estelar y la
 muerte del toro como la muerte de una era: la imagen de «aquella fuerza
 cósmica que, en tiempos antiguos, había destruido el poder del toro
 moviendo toda la estructura cósmica», un dios tan poderoso que podía
@@ -481,11 +481,11 @@ que había entendido el mecanismo de la precesión... los datos históricos y
 el razonamiento científico muestran que este mecanismo, conocido por
 Moisés, ya no lo conocían los sacerdotes del Faraón». Para Sendy, el Éxodo
 es, entre otras cosas, una disputa sobre quién sigue teniendo el manual de
-operaciones del {% wiki(slug="zodiac") %}zodíaco{% end %} —véase la [Era de
+operaciones del {% <wiki slug="zodiac"> %}zodíaco{% </wiki> %} —véase la [Era de
 Aries](/timeline/age-of-aries/) para el propio tratamiento del corpus—.
 
 **Piscis (aproximadamente 1–2000 d. C.).** Los Magos son astrólogos; el
-evangelio lo dice sin apuro. Vienen porque han visto una estrella; {% wiki(slug="carl-jung") %}Jung{% end %}
+evangelio lo dice sin apuro. Vienen porque han visto una estrella; {% <wiki slug="carl-jung"> %}Jung{% </wiki> %}
 —cuyo *Aion* es una meditación de la extensión de un libro sobre esta
 era— observa la famosa triple conjunción de Júpiter y Saturno *en Piscis*
 en el 7 a. C., y enuncia la correspondencia con una franqueza que inquietó
@@ -505,7 +505,7 @@ pez, la enantiodromia en el año 1000, la Reforma en el meridiano del
 segundo pez, y el «desarrollo luciferino de la ciencia y la técnica»
 mientras se agota la cola del segundo pez. Que eso sea historia o
 proyección de patrones es una pregunta justa, y el propio Jung no dejó de
-hacérsela;{{ footnote(id="13") }} lo que no cedería era la correspondencia:
+hacérsela;{{ <footnote id="13" /> }} lo que no cedería era la correspondencia:
 «El curso de nuestra historia religiosa, así como una parte esencial de
 nuestro desarrollo psíquico, podría haberse predicho con mayor o menor
 exactitud, tanto en tiempo como en contenido, a partir de la precesión de
@@ -513,27 +513,27 @@ los equinoccios a través de la constelación de Piscis.»
 
 **Acuario (ahora).** Cada autor de este artículo fija la frontera de
 manera distinta, y la nota honrada es que la frontera es una
-convención.{{ footnote(id="2") }} Sendy deriva 1950 del cómputo de signos
+convención.{{ <footnote id="2" /> }} Sendy deriva 1950 del cómputo de signos
 y argumenta el punto *contra* la fecha posterior de Santillana; la
 constelación astronómica espera hasta hacia el 2600; Jung calcula 1997 o
 2154 según la estrella de partida; Campion data la *creencia* misma, como
 fenómeno de masas, en torno a 1890. El canon es la única voz del conjunto
 que nombra su año como revelación y no como cómputo, y lo hace dos veces:
-una en la lectura de {% libref(book="zephaniah", chapter=1, verse=10) %}la
-Puerta de los Peces de Sofonías{% end %}:
+una en la lectura de {% <libref book="zephaniah" chapter={1} verse={10}> %}la
+Puerta de los Peces de Sofonías{% </libref> %}:
 
-{% library(book="the-book-which-tells-the-truth", chapter=5, verse=7) %}
+{% <library book="the-book-which-tells-the-truth" chapter={5} verse={7}> %}
 La Porte des Poissons c'est le passage dans l'ère nouvelle du Verseau.
 [...] Et si vous êtes né en 1946 ce n'est pas par hasard.
 
 La Puerta de los Peces es el paso a la nueva era de Acuario. El momento en
 que el sol sale sobre la Tierra, el día del equinoccio de primavera, «en»
 Acuario. [...] Y si naciste en 1946, no es por azar.
-{% end %}
+{% </library> %}
 
 —y otra en la instrucción de reiniciar el calendario:
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=172) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={172}> %}
 Tu dateras tes écrits en comptant l'an 1946 comme l'an un après Raël
 [...] ou l'an 31 de l'ère du Verseau, ou l'an 31 de l'âge de
 l'apocalypse, ou l'an 31 de l'âge d'or.
@@ -541,7 +541,7 @@ l'apocalypse, ou l'an 31 de l'âge d'or.
 Datarás tus escritos contando el año 1946 como el año uno después de Raël
 [...] o el año 31 de la era de Acuario, o el año 31 de la era del
 Apocalipsis, o el año 31 de la edad de oro.
-{% end %}
+{% </library> %}
 
 El capítulo de la [Era de Acuario](/timeline/age-of-aquarius/) del corpus
 se ancla en 1945 —el año en que la ciencia cruzó el umbral de la
@@ -555,12 +555,12 @@ Las eras son la esfera; los números son los dientes del engranaje, y son
 la parte del caso que mejor viaja, porque los números sobreviven a la
 traducción como no lo hacen las imágenes. El conjunto es pequeño y
 específico: 72, los años por grado precesional; 2160, los años por signo;
-4320, dos signos; 25 920, el {% wiki(slug="great-year") %}Gran Año{% end %}; 108 y 10 800, las mitades y los
-centuplos; 432 000, el gran múltiplo.{{ footnote(id="6") }}
+4320, dos signos; 25 920, el {% <wiki slug="great-year"> %}Gran Año{% </wiki> %}; 108 y 10 800, las mitades y los
+centuplos; 432 000, el gran múltiplo.{{ <footnote id="6" /> }}
 
 Afloran donde nadie los buscaba. Beroso, el sacerdote de Marduk que abrió
-una escuela de astrología en Cos, asigna a los {% wiki(slug="sumerian-king-list") %}reyes de Sumer anteriores
-al Diluvio{% end %} un reinado combinado de 432 000 años. El Rigveda, compuesto a
+una escuela de astrología en Cos, asigna a los {% <wiki slug="sumerian-king-list"> %}reyes de Sumer anteriores
+al Diluvio{% </wiki> %} un reinado combinado de 432 000 años. El Rigveda, compuesto a
 un continente de distancia, se extiende a 10 800 estrofas de 40 sílabas:
 432 000 sílabas. El Kali Yuga dura 432 000 años; el aiōn de Heráclito,
 según Censorino, 10 800. En el *Grímnismál*, el Valhalla tiene 540
@@ -574,7 +574,7 @@ de una ciudad, tal como la lee *Hamlet's Mill*, «un modelo colosal montado
 con verdadera fantasía hindú» para el molido alternante de las eras—. Y en
 el relato de Plutarco del asesinato de Osiris —el dios que Sellers ya
 había visto morir en el horizonte equinoccial— los conspiradores que
-sellan al dios en su cofre son exactamente 72.{{ footnote(id="7") }}
+sellan al dios en su cofre son exactamente 72.{{ <footnote id="7" /> }}
 
 Jane Sellers, que pasó décadas en precisamente esta aritmética, enuncia la
 lectura con la confianza de quien sabe lo que afirma: «Estoy convencida de
@@ -634,7 +634,7 @@ sello de fecha zodiacal para la catástrofe misma. Los excavadores del
 yacimiento han respondido a esa lectura por escrito, sin rodeos, y su
 refutación se cita en la nota al pie en vez de parafrasearse en algo más
 suave, porque el intercambio es todo el argumento metodológico de este
-artículo comprimido en un solo volumen de revista.{{ footnote(id="11") }}
+artículo comprimido en un solo volumen de revista.{{ <footnote id="11" /> }}
 
 El corpus mantiene aquí una distancia mesurada. La aritmética cronológica
 de Hancock —Leo encerrando el Dryas Reciente, las dos manecillas del reloj
@@ -695,8 +695,8 @@ escribe sola: retira lo que él llama el postulado humanista de *Hamlet's
 Mill* —el supuesto de que el conocimiento *debe* ser un descubrimiento
 humano porque no había nadie más que lo descubriera— y el libro se
 convierte en el registro documental de un plan de estudios. Los
-{% wiki(slug="elohim") %}Elohim{% end %} enseñaron la rueda; la
-{% wiki(slug="the-tradition") %}Tradición{% end %} la transportó, en mito
+{% <wiki slug="elohim"> %}Elohim{% </wiki> %} enseñaron la rueda; la
+{% <wiki slug="the-tradition"> %}Tradición{% </wiki> %} la transportó, en mito
 para las naciones y letra por letra en el linaje hebreo; y la asignación
 de la Edad de Oro a Acuario fue una cita programada, cumplida. Su
 exhibición de apoyo es la regla de los signos opuestos recorrida más
@@ -704,11 +704,11 @@ arriba —el carnero con la balanza, el toro con el escorpión, los peces con
 la Virgen, los gemelos de Noé con el arco— que él lee como la
 contrafirma de los iniciados, la prueba de que uno posee «el conocimiento
 esotérico del Zodíaco (es decir, de la precesión)» y no ha perdido el
-hilo.{{ footnote(id="16") }} Quienquiera que exhiba ambos signos le está
+hilo.{{ <footnote id="16" /> }} Quienquiera que exhiba ambos signos le está
 diciendo al lector: sé dónde sale el sol, y sé adónde va. El corpus archiva
 el sistema mayor de Sendy, sus
-{% wiki(slug="sendys-conditions-of-coherence") %}condiciones de
-coherencia{% end %} y su falsación final bajo sus propias entradas; lo que
+{% <wiki slug="sendys-conditions-of-coherence"> %}condiciones de
+coherencia{% </wiki> %} y su falsación final bajo sus propias entradas; lo que
 queda aquí es su contribución específica a la pregunta de este artículo:
 la observación de que la tesis de la transmisión y la tesis del
 descubrimiento son separables, y de que *Hamlet's Mill* prueba la primera
@@ -725,16 +725,16 @@ un versículo el interrogatorio se vuelve hacia la rueda:
 > ligaduras de Orión? ¿Sacarás tú a Mazzaroth en su estación, o guiarás a
 > la Osa con sus hijos? ¿Conoces tú las ordenanzas de los cielos?
 >
-> — {% libref(book="job", chapter=38, verse=32) %}Job 38:31–33{% end %} (RV)
+> — {% <libref book="job" chapter={38} verse={32}> %}Job 38:31–33{% </libref> %} (RV)
 
-*{% wiki(slug="mazzaroth") %}Mazzaroth{% end %}* es un hapax legomenon; la palabra aparece exactamente una vez
+*{% <wiki slug="mazzaroth"> %}Mazzaroth{% </wiki> %}* es un hapax legomenon; la palabra aparece exactamente una vez
 en la Biblia, y para cuando los traductores antiguos llegaron a ella, el
 significado ya estaba perdido —la Septuaginta simplemente translitera, la
 Vulgata conjetura Venus, y la King James se rinde con elegancia,
 manteniendo el hebreo sin traducir con una nota marginal: *los doce
-signos*—.{{ footnote(id="8") }} La filología subyacente, sin embargo, es
+signos*—.{{ <footnote id="8" /> }} La filología subyacente, sin embargo, es
 firme y elocuente. Su casi gemela *mazzalot* aparece en
-{% libref(book="2-kings", chapter=23, verse=5) %}2 Reyes 23:5{% end %}, en
+{% <libref book="2-kings" chapter={23} verse={5}> %}2 Reyes 23:5{% </libref> %}, en
 el inventario de la purga de Josías —el rey suprime a los sacerdotes que
 quemaban incienso «al sol, y a la luna, y a los mazzalot, y a todo el
 ejército de los cielos»— y ambas palabras descienden, por la etimología
@@ -754,7 +754,7 @@ rastreando. El Talmud escenifica el debate en Shabbat 156: *mazal* hace
 sabio y hace rico, dice una autoridad, y hay *mazal* para Israel; *ein
 mazal le-Yisrael*, responde otra —no hay constelación para Israel— y los
 redactores se decantan, con cuidado, por la exención antes que por la
-negación: la rueda es real, y el pacto la anula.{{ footnote(id="10") }} El
+negación: la rueda es real, y el pacto la anula.{{ <footnote id="10" /> }} El
 *Sefer Yetzirah*, la obra más antigua de la cosmología esotérica hebrea,
 asigna las doce letras simples del alfabeto a «las doce constelaciones en
 el universo, doce meses en el año, doce órganos en el cuerpo» —la rueda
@@ -763,7 +763,7 @@ Galilea tardoantigua la ambivalencia se convierte en imagen: en Hammat
 Tiberíades, Séforis, Beth Alfa y Na'aran, congregaciones que leían en voz
 alta la purga de Josías cada año pusieron la rueda zodiacal completa en
 mosaico en sus sinagogas, el sol ardiendo en el eje, Aries hasta Piscis
-rotulados en letras hebreas cuadradas.{{ footnote(id="9") }} La afirmación
+rotulados en letras hebreas cuadradas.{{ <footnote id="9" /> }} La afirmación
 de Sendy de que el linaje judeocristiano «nunca perdió el hilo» de la
 tradición zodiacal es una lectura próxima al marco, y este corpus la señala
 como tal; los mosaicos, las letras y la bendición son sencillamente
@@ -805,7 +805,7 @@ desde al menos el Neolítico, en la cerámica geométrica griega y los
 mosaicos romanos, en los umbrales de los templos budistas desde Ladakh
 hasta Kioto, en la pintura de arena navajo, posiblemente —la lectura es
 discutida— en un pájaro de marfil de mamut de la Ucrania de la Edad de
-Hielo.{{ footnote(id="12") }} Por toda esa distribución significa, con
+Hielo.{{ <footnote id="12" /> }} Por toda esa distribución significa, con
 notable coherencia, dos cosas a la vez: buena suerte, y rotación. Una rueda
 girando; el sol en su ronda; el año en su ronda; el bienestar *como* el
 girar. Los mitógrafos del siglo XIX vieron la conexión sin el marco —la
@@ -820,7 +820,7 @@ comparada. El emblema que Raël vio en la nave en Puy-de-Lassolas en 1973
 en una nota editorial del primer libro exactamente en el registro que este artículo ha venido
 reconstruyendo desde fuera:
 
-{% library(book="the-book-which-tells-the-truth", chapter=3, verse=305) %}
+{% <library book="the-book-which-tells-the-truth" chapter={3} verse={305}> %}
 Ce symbole signifie que ce qui est en haut est comme ce qui est en bas
 et que tout est cyclique. L'étoile de David représente l'infini dans
 l'espace [...] et la swastika représente l'infini dans le temps. Il
@@ -830,12 +830,12 @@ Este símbolo significa que lo que está arriba es como lo que está abajo, y
 que todo es cíclico. La Estrella de David representa el infinito en el
 espacio [...] y la esvástica representa el infinito en el tiempo. Es sin
 duda el símbolo más antiguo que ha aparecido en nuestro planeta.
-{% end %}
+{% </library> %}
 
 El segundo libro extiende la glosa a la escala moral de las eras —el ciclo
 como la elección permanente que afronta toda civilización científica—:
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=24) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={24}> %}
 C'est pour cela que dans notre emblème figure le svastika [...] que
 l'on retrouve dans de nombreux écrits anciens et qui signifie le
 cycle. C'est le choix entre le paradis, qu'une utilisation pacifique
@@ -845,19 +845,19 @@ Por eso nuestro emblema lleva la esvástica [...] que se encuentra en
 numerosos escritos antiguos, y que significa el ciclo. Es la elección
 entre el paraíso que hace posible un uso pacífico de la ciencia, y el
 infierno de un retorno al estadio primitivo.
-{% end %}
+{% </library> %}
 
 Según el relato del canon, entonces, el símbolo más antiguo del planeta es
 antiguo porque no es nativo: es el signo propio de los
-{% wiki(slug="elohim") %}Elohim{% end %}, el emblema de la civilización que
+{% <wiki slug="elohim"> %}Elohim{% </wiki> %}, el emblema de la civilización que
 llevó el proyecto que el calendario de las eras fue construido para
 programar, y su asociación mundial con la buena fortuna es el residuo de su
 asociación mundial con los maestros. Esa es una afirmación marco, explícita
 en los textos fuente y no respaldada por ninguna disciplina dominante, y el
 corpus la enuncia como tal —el tratamiento completo vive bajo
-{% wiki(slug="swastika") %}esvástica{% end %} y el
-{% wiki(slug="raelian-symbol-of-infinity") %}Símbolo del
-Infinito{% end %}, incluyendo la modificación occidental de 1990 y la
+{% <wiki slug="swastika"> %}esvástica{% </wiki> %} y el
+{% <wiki slug="raelian-symbol-of-infinity"> %}Símbolo del
+Infinito{% </wiki> %}, incluyendo la modificación occidental de 1990 y la
 herida posterior a 1945 que la hizo necesaria—. Pero fíjate en lo que la
 afirmación hace con el material de este artículo. *Mazel tov*: que la
 estación de tu estrella sea buena. *Svasti*: está bien —dicho con una rueda
@@ -892,7 +892,7 @@ precesional de la religión antigua, el libro de Mitra de Ulansey,
 en una nota al pie como «un intento reciente de revivir algo parecido a la
 teoría panbabilónica» —una escuela de difusionismo astral-mitológico que se
 hundió antes de la Primera Guerra Mundial y cuyo fantasma aún ronda toda
-lectura astronómica del mito—.{{ footnote(id="5") }} La datación precesional
+lectura astronómica del mito—.{{ <footnote id="5" /> }} La datación precesional
 de Bradley Schaefer del globo del Atlas Farnesio, por lo que zanja, sitúa
 la tradición constelacional griega con el propio catálogo de Hiparco antes
 que en la profunda antigüedad.
@@ -908,14 +908,14 @@ de las eras del zodíaco como manera de periodizar la *historia* es «la base
 astronómica de la creencia "Nueva Era" del siglo XX», una construcción que
 él data, como creencia de masas, «en torno a 1890», con la cronología
 precesional de Newton como su antepasado no reconocido y la Teosofía de
-Blavatsky como su matriz institucional.{{ footnote(id="14") }} Sobre los
+Blavatsky como su matriz institucional.{{ <footnote id="14" /> }} Sobre los
 números, su veredicto es el que todo uso honrado del complejo del 72 debe
 citar: la evidencia circunstancial del conocimiento arcaico de la precesión
 «no es más sustancial que la coincidencia» de números redondos favorecidos,
 y «sería insensato construir una teoría sobre evidencia tan escasa».
 Incluso el simpatizante reseñador de Jane Sellers en el Observatorio
 Griffith, E. C. Krupp, trazó la línea que mantiene honrada a la
-{% wiki(slug="archaeoastronomy") %}arqueoastronomía{% end %}: «que los egipcios fueran plenamente conscientes de la
+{% <wiki slug="archaeoastronomy"> %}arqueoastronomía{% </wiki> %}: «que los egipcios fueran plenamente conscientes de la
 precesión es una cosa; que respondieran a su efecto es otra».
 
 Tres cosas sobreviven a este bombardeo, e importa decir con precisión
@@ -953,15 +953,15 @@ Wheel of Heaven toma su nombre de esta máquina, y su lectura de la
 controversia puede enunciarse ahora en tres frases, cada una con su
 etiqueta epistémica adjunta. Que la precesión de los equinoccios estructura
 un ciclo de ~25 920 años, divisible en doce eras, es astronomía —*directa*—.
-{% claim(type="inferred", id="woh-claim-0014") %}Que los mitos, los cuentos de hadas, las arquitecturas sagradas y las
+{% <claim type="inferred" id="woh-claim-0014"> %}Que los mitos, los cuentos de hadas, las arquitecturas sagradas y las
 fórmulas de bendición del mundo preservan los números, las imágenes y las
 transiciones de eras de ese ciclo en una forma diseñada para sobrevivir a
 la muerte de la comprensión —la tesis de *Hamlet's Mill*— es una lectura
 que este corpus encuentra acumulativamente persuasiva y la erudición
 dominante no: *inferida*, y argumentada en vez de asumida dondequiera que
-aparece.{% end %} Y que el conocimiento no fue ni milagro ni ciencia humana perdida
+aparece.{% </claim> %} Y que el conocimiento no fue ni milagro ni ciencia humana perdida
 sino plan de estudios —enseñado por los
-{% wiki(slug="elohim") %}Elohim{% end %} al comienzo del proyecto,
+{% <wiki slug="elohim"> %}Elohim{% </wiki> %} al comienzo del proyecto,
 programado para ser entendido de nuevo en la era del aguador, cuando, en la
 promesa en torno a la cual Sendy construyó la obra de su vida, el hombre
 repetiría los actos relatados al comienzo del Génesis— es la afirmación del
@@ -972,7 +972,7 @@ sigue.
 En esa tercera lectura, las piezas de este artículo se ensamblan sin
 forzarlas. El molino es el cielo, y su dueño —el rey depuesto de la Edad de
 Oro, dormido, con vuelta prevista— es la memoria de la partida de los
-maestros y la cita de su {% wiki(slug="great-return") %}retorno{% end %}.
+maestros y la cita de su {% <wiki slug="great-return"> %}retorno{% </wiki> %}.
 Las signaturas dobles de las eras son la contrafirma de quienes conservaron
 el manual de operaciones. El Mazzaroth sacado *en su estación* es la rueda
 corriendo en su fecha, exactamente como la voz del torbellino da a entender
@@ -990,7 +990,7 @@ haber estado custodiando, todo este tiempo, la combinación de la
 cerradura. Lo que se molió como oro, y luego como sal, y luego como arena,
 se está moliendo, en la era que ahora se abre, como comprensión: el molino
 nunca estuvo roto, solo mal leído, y ha vuelto por fin al inicio de su
-ciclo, donde la {% wiki(slug="golden-age") %}edad de oro{% end %} siempre
+ciclo, donde la {% <wiki slug="golden-age"> %}edad de oro{% </wiki> %} siempre
 estuvo programada para volver a empezar.
 
 

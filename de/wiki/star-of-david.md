@@ -25,17 +25,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Religious-iconographic symbol; hexagram comprising two intertwined equilateral triangles forming a six-pointed star; substantial cross-cultural distribution across multiple religious-traditional contexts"
-basic_form = "Zwei ineinander verschränkte gleichseitige Dreiecke, eines nach oben und eines nach unten weisend, die einen sechszackigen Stern (Hexagramm) bilden; sechs äußere Spitzen um ein zentrales Sechseck"
-hebrew_designation = "*Magen David* (מָגֵן דָּוִד, „Schild Davids“), die gängige jüdische Bezeichnung im Mittelalter und in der Neuzeit"
-oldest_known_usage = "Das Hexagramm ist kulturübergreifend in mesopotamischen, mediterranen und südasiatischen Traditionen in Gebrauch, lange vor jeder jüdischen Zuordnung; die konkrete Identifizierung als jüdisches Symbol ist neuzeitlich (ab dem 17. Jahrhundert)"
-principal_traditional_meanings = "Kosmische Entsprechung („wie oben, so unten“, hermetisch); Vereinigung des männlichen und des weiblichen Prinzips (hinduistisches Shatkona); Vereinigung der Gegensätze und der vier Elemente (hermetisch-alchemistisch); Schutzsiegel (Siegel Salomos); jüdische Identität (neuzeitlich); die Allianz zwischen Schöpfern und Menschheit (Sendy); die räumliche Dimension der Unendlichkeit (raëlianischer Rahmen)"
-principal_cross_cultural_traditions = "Hinduistisch (Shatkona); hermetisch-alchemistisch (die Figur der vier Elemente); Siegel Salomos (magisch-schützender Gebrauch in mittelalterlichen jüdischen, christlichen und islamischen Kontexten); Gebrauch des Hexagramms in Mesopotamien und im Mittelmeerraum; neuzeitlicher jüdischer und zionistischer Gebrauch; raëlianischer Rahmen"
-position_in_raelian_framework = "Äußerer Bestandteil des Raëlianischen Unendlichkeits-Symbols (des zusammengesetzten Emblems mit zentraler Swastika oder Galaxienspirale); stellt über „wie oben, so unten“ die räumliche Dimension der Unendlichkeit dar; in Sendys Lesart das Siegel der Allianz zwischen den Schöpfern (nach oben weisendes Dreieck) und der Menschheit (nach unten weisendes Dreieck)"
-modern_jewish_symbol_status = "Das wichtigste jüdische Symbol seit etwa dem späten 19. Jahrhundert; von der zionistischen Bewegung auf dem Ersten Zionistenkongress (1897) übernommen; unter dem NS-Regime als gelbes Kennzeichen aufgezwungen; auf die Flagge Israels gesetzt (1948)"
-distinguished_from = "Die Swastika (der andere Bestandteil des Raëlianischen Unendlichkeits-Symbols); das Raëlianische Unendlichkeits-Symbol selbst (eigener Eintrag); das Pentagramm und andere Sternformen; die Flagge Israels als konkreter national-politischer Gebrauch"
-status_in_source_material = "Belegt; Jahwes Passagen geben dem Symbol seine Bedeutung „wie oben, so unten“, und Sendy fügt die Lesart als Bund der Allianz hinzu"
-principal_text = "*Das Buch, das die Wahrheit sagt* (1974), ‚Die Wacht über das auserwählte Volk‘; *Außerirdische brachten mich auf ihren Planeten* (1975), ‚Weder Gott noch Seele‘; Jean Sendy, *L'ère du Verseau* (1970)"
+rows = [
+    ["type", "Religious-iconographic symbol; hexagram comprising two intertwined equilateral triangles forming a six-pointed star; substantial cross-cultural distribution across multiple religious-traditional contexts"],
+    ["basic_form", "Zwei ineinander verschränkte gleichseitige Dreiecke, eines nach oben und eines nach unten weisend, die einen sechszackigen Stern (Hexagramm) bilden; sechs äußere Spitzen um ein zentrales Sechseck"],
+    ["hebrew_designation", "*Magen David* (מָגֵן דָּוִד, „Schild Davids“), die gängige jüdische Bezeichnung im Mittelalter und in der Neuzeit"],
+    ["oldest_known_usage", "Das Hexagramm ist kulturübergreifend in mesopotamischen, mediterranen und südasiatischen Traditionen in Gebrauch, lange vor jeder jüdischen Zuordnung; die konkrete Identifizierung als jüdisches Symbol ist neuzeitlich (ab dem 17. Jahrhundert)"],
+    ["principal_traditional_meanings", "Kosmische Entsprechung („wie oben, so unten“, hermetisch); Vereinigung des männlichen und des weiblichen Prinzips (hinduistisches Shatkona); Vereinigung der Gegensätze und der vier Elemente (hermetisch-alchemistisch); Schutzsiegel (Siegel Salomos); jüdische Identität (neuzeitlich); die Allianz zwischen Schöpfern und Menschheit (Sendy); die räumliche Dimension der Unendlichkeit (raëlianischer Rahmen)"],
+    ["principal_cross_cultural_traditions", "Hinduistisch (Shatkona); hermetisch-alchemistisch (die Figur der vier Elemente); Siegel Salomos (magisch-schützender Gebrauch in mittelalterlichen jüdischen, christlichen und islamischen Kontexten); Gebrauch des Hexagramms in Mesopotamien und im Mittelmeerraum; neuzeitlicher jüdischer und zionistischer Gebrauch; raëlianischer Rahmen"],
+    ["position_in_raelian_framework", "Äußerer Bestandteil des Raëlianischen Unendlichkeits-Symbols (des zusammengesetzten Emblems mit zentraler Swastika oder Galaxienspirale); stellt über „wie oben, so unten“ die räumliche Dimension der Unendlichkeit dar; in Sendys Lesart das Siegel der Allianz zwischen den Schöpfern (nach oben weisendes Dreieck) und der Menschheit (nach unten weisendes Dreieck)"],
+    ["modern_jewish_symbol_status", "Das wichtigste jüdische Symbol seit etwa dem späten 19. Jahrhundert; von der zionistischen Bewegung auf dem Ersten Zionistenkongress (1897) übernommen; unter dem NS-Regime als gelbes Kennzeichen aufgezwungen; auf die Flagge Israels gesetzt (1948)"],
+    ["distinguished_from", "Die Swastika (der andere Bestandteil des Raëlianischen Unendlichkeits-Symbols); das Raëlianische Unendlichkeits-Symbol selbst (eigener Eintrag); das Pentagramm und andere Sternformen; die Flagge Israels als konkreter national-politischer Gebrauch"],
+    ["status_in_source_material", "Belegt; Jahwes Passagen geben dem Symbol seine Bedeutung „wie oben, so unten“, und Sendy fügt die Lesart als Bund der Allianz hinzu"],
+    ["principal_text", "*Das Buch, das die Wahrheit sagt* (1974), ‚Die Wacht über das auserwählte Volk‘; *Außerirdische brachten mich auf ihren Planeten* (1975), ‚Weder Gott noch Seele‘; Jean Sendy, *L'ère du Verseau* (1970)"],
+]
 +++
 
 **The Star of David** (Hebrew מָגֵן דָּוִד, *Magen David*, "Shield of David") is a
@@ -44,12 +46,12 @@ six-pointed star formed by two interlocked equilateral triangles — a
 on the flag of Israel, but that identification is comparatively recent: the
 figure became the principal Jewish symbol only in the early-modern and modern
 periods, and the hexagram itself is far older and appears across many unrelated
-traditions. {% claim(type="framework", id="woh-claim-0043") %}In the Wheel of Heaven framework the Star of David is the outer
+traditions. {% <claim type="framework" id="woh-claim-0043"> %}In the Wheel of Heaven framework the Star of David is the outer
 component of the [Raëlian Symbol of Infinity](../raelian-symbol-of-infinity/),
 where the two interlocked triangles carry the meaning [Yahweh](../yahweh/)
 assigns them — "as above, so below," the correspondence of the very large and the
 very small that the [Infinity](../infinity/) framework calls its spatial
-dimension.{% end %} To that reading [Jean Sendy](/wiki/jean-sendy/) adds a second: that the
+dimension.{% </claim> %} To that reading [Jean Sendy](/wiki/jean-sendy/) adds a second: that the
 same figure, the seal of Solomon, marks the alliance between the creators and
 their human creation, the upward triangle standing for "the heavens" and the
 downward for "men."

@@ -97,20 +97,22 @@ id = "the-zohar-pritzker"
 note = "Traduction du Zohar par Matt dans l'édition Pritzker (2003-2017) — point d'accès savant de référence pour le dialogue du corpus avec la Kabbale."
 
 [extra.infobox]
-type = "Projet de connaissances comparées curaté ; cadre interprétatif pour la lecture intégrée de la révélation, de la chronologie cosmique, de la mémoire antique, de l'histoire sacrée et de la réinterprétation moderne"
-project_url = "https://www.wheelofheaven.world"
-project_status = "Actif ; développement en cours sur plusieurs chantiers (wiki, bibliothèque, blog, introduction narrée)"
-working_hypothesis = "La vie terrestre a été produite par le travail scientifique délibéré d'une civilisation avancée précise, appelée dans la Bible hébraïque les Élohim, arrivée sur Terre il y a environ 22 000 ans et qui a mené, au fil de douze ères précessionnelles, un projet de préparation planétaire, de synthèse de la vie et, finalement, de création de l'humanité à son image"
-principal_source_families = "Textes canoniques raëliens (Claude Vorilhon, à partir de 1974) ; cadre pré-raëlien de la Tradition de Jean Sendy (à partir de 1963) ; reconstitution précessionnelle-mythologique du *Moulin d'Hamlet* (Santillana et von Dechend, 1969) ; la Bible hébraïque lue selon une herméneutique propre au cadre ; témoignages religieux, mythologiques et archéologiques interculturels"
-principal_temporal_framework = "Le cycle précessionnel (Grande Année de ~25 920 ans) divisé en douze ères précessionnelles d'environ 2 160 ans chacune ; la période du corpus s'étend de l'ouverture de l'ère du Capricorne en -21 810 jusqu'à l'actuelle ère du Verseau (limite du corpus 1950, limite ancrée dans la source 1946)"
-name_meaning_principal = "Le cycle précessionnel comme « roue du ciel » qui tourne à travers les douze constellations zodiacales au cours de la Grande Année ; le cadre temporel et cosmologique organisateur principal du corpus"
-name_meaning_secondary = "L'image de la roue dans la roue de la vision d'Ézéchiel (Ézéchiel 1:16, אוֹפַן בְּתוֹךְ הָאוֹפָן, *ofan betokh ha-ofan*) et, plus largement, l'imagerie d'engins spatiaux de la Bible hébraïque conservée dans un vocabulaire préscientifique"
-distinguished_from = "Le Mouvement raëlien (le corpus s'appuie sur le matériau source raëlien mais n'est pas affilié au Mouvement raëlien institutionnel et n'exige de ses lecteurs aucun engagement raëlien) ; le cadre pré-raëlien de la Tradition de Sendy (le corpus prolonge largement l'œuvre de Sendy tout en conservant ses principaux gestes interprétatifs) ; la tradition télévisuelle populaire des « anciens extraterrestres » (le corpus s'en tient à un registre savant et à une discipline des sources qui lui font défaut) ; l'étude comparée des religions dominante (le corpus dialogue sérieusement avec elle, mais à partir d'engagements interprétatifs propres)"
-governance_documents = "Charte du projet ; Guide de style éditorial ; Règles de chronologie ; Nomenclature ; Méthodologie des sources ; Index des chapitres ; Chronologie maîtresse"
-status_in_framework = "Méta-concept fondateur ; l'entrée qui expose ce qu'EST le projet plus large, ce sur quoi il s'appuie, ce qu'il affirme et comment il fonctionne"
+rows = [
+    ["type", "Projet de connaissances comparées curaté ; cadre interprétatif pour la lecture intégrée de la révélation, de la chronologie cosmique, de la mémoire antique, de l'histoire sacrée et de la réinterprétation moderne"],
+    ["project_url", "https://www.wheelofheaven.world"],
+    ["project_status", "Actif ; développement en cours sur plusieurs chantiers (wiki, bibliothèque, blog, introduction narrée)"],
+    ["working_hypothesis", "La vie terrestre a été produite par le travail scientifique délibéré d'une civilisation avancée précise, appelée dans la Bible hébraïque les Élohim, arrivée sur Terre il y a environ 22 000 ans et qui a mené, au fil de douze ères précessionnelles, un projet de préparation planétaire, de synthèse de la vie et, finalement, de création de l'humanité à son image"],
+    ["principal_source_families", "Textes canoniques raëliens (Claude Vorilhon, à partir de 1974) ; cadre pré-raëlien de la Tradition de Jean Sendy (à partir de 1963) ; reconstitution précessionnelle-mythologique du *Moulin d'Hamlet* (Santillana et von Dechend, 1969) ; la Bible hébraïque lue selon une herméneutique propre au cadre ; témoignages religieux, mythologiques et archéologiques interculturels"],
+    ["principal_temporal_framework", "Le cycle précessionnel (Grande Année de ~25 920 ans) divisé en douze ères précessionnelles d'environ 2 160 ans chacune ; la période du corpus s'étend de l'ouverture de l'ère du Capricorne en -21 810 jusqu'à l'actuelle ère du Verseau (limite du corpus 1950, limite ancrée dans la source 1946)"],
+    ["name_meaning_principal", "Le cycle précessionnel comme « roue du ciel » qui tourne à travers les douze constellations zodiacales au cours de la Grande Année ; le cadre temporel et cosmologique organisateur principal du corpus"],
+    ["name_meaning_secondary", "L'image de la roue dans la roue de la vision d'Ézéchiel (Ézéchiel 1:16, אוֹפַן בְּתוֹךְ הָאוֹפָן, *ofan betokh ha-ofan*) et, plus largement, l'imagerie d'engins spatiaux de la Bible hébraïque conservée dans un vocabulaire préscientifique"],
+    ["distinguished_from", "Le Mouvement raëlien (le corpus s'appuie sur le matériau source raëlien mais n'est pas affilié au Mouvement raëlien institutionnel et n'exige de ses lecteurs aucun engagement raëlien) ; le cadre pré-raëlien de la Tradition de Sendy (le corpus prolonge largement l'œuvre de Sendy tout en conservant ses principaux gestes interprétatifs) ; la tradition télévisuelle populaire des « anciens extraterrestres » (le corpus s'en tient à un registre savant et à une discipline des sources qui lui font défaut) ; l'étude comparée des religions dominante (le corpus dialogue sérieusement avec elle, mais à partir d'engagements interprétatifs propres)"],
+    ["governance_documents", "Charte du projet ; Guide de style éditorial ; Règles de chronologie ; Nomenclature ; Méthodologie des sources ; Index des chapitres ; Chronologie maîtresse"],
+    ["status_in_framework", "Méta-concept fondateur ; l'entrée qui expose ce qu'EST le projet plus large, ce sur quoi il s'appuie, ce qu'il affirme et comment il fonctionne"],
+]
 +++
 
-{{ diagram(name="wheel-of-heaven", hero=true, alt="Une roue à douze rayons des ères précessionnelles, chacune lue comme une phase du projet des Élohim — le Lion (création des humains), le Cancer (l'Éden), les Gémeaux (le Déluge), le Taureau (Babel), le Bélier (les prophètes), les Poissons (les évangiles) et le Verseau, l'ère actuelle.", caption="La **Wheel of Heaven** proprement dite : les douze ères précessionnelles d'environ 2 160 ans, chacune lue comme une phase du projet des Élohim. Les ères avancent dans le sens des aiguilles d'une montre ; l'équinoxe se tient aujourd'hui à la cuspide Poissons → Verseau.") }}
+{{ <diagram name="wheel-of-heaven" hero={true} alt="Une roue à douze rayons des ères précessionnelles, chacune lue comme une phase du projet des Élohim — le Lion (création des humains), le Cancer (l'Éden), les Gémeaux (le Déluge), le Taureau (Babel), le Bélier (les prophètes), les Poissons (les évangiles) et le Verseau, l'ère actuelle." caption="La **Wheel of Heaven** proprement dite : les douze ères précessionnelles d'environ 2 160 ans, chacune lue comme une phase du projet des Élohim. Les ères avancent dans le sens des aiguilles d'une montre ; l'équinoxe se tient aujourd'hui à la cuspide Poissons → Verseau." /> }}
 
 **Wheel of Heaven** désigne deux choses qui vont ensemble mais qu'il ne faut pas
 confondre. La première est une image céleste : la lente rotation de tout le ciel
@@ -140,9 +142,9 @@ de la Terre est incliné d'environ 23,4° par rapport au plan de son orbite et n
 pas fixe dans l'espace : le couple gravitationnel exercé par le Soleil et la Lune
 sur le renflement équatorial de la planète fait décrire à l'axe un cône lent,
 comme une toupie qui commence à vaciller, une fois tous les 25 772 ans environ
-selon la mesure moderne. {% claim(type="framework", id="woh-claim-0003") %}Le cadre arrondit
+selon la mesure moderne. {% <claim type="framework" id="woh-claim-0003"> %}Le cadre arrondit
 ce chiffre à 25 920 ans, qui se divise exactement en douze ères de 2 160 ans
-chacune.{% end %}{{ footnote(id="1") }} À mesure que l'axe tourne, le point où se tient le
+chacune.{% </claim> %}{{ <footnote id="1" /> }} À mesure que l'axe tourne, le point où se tient le
 Soleil à l'équinoxe de printemps glisse vers l'ouest à travers le zodiaque, à
 raison d'environ un degré tous les soixante-douze ans, et la constellation qui se
 lève derrière ce Soleil équinoxial — la signature de l'époque — change environ
@@ -155,7 +157,7 @@ dans les entrées [Précession](../precession/), [Grande Année](../great-year/)
 
 L'image des cieux comme une roue qui tourne, ou comme un grand moulin qui broie,
 est ancienne et très répandue. *Le Moulin d'Hamlet* (1969) de Giorgio de
-Santillana et Hertha von Dechend{{ cite(id="hamlets-mill", text="[1]", title="de Santillana & von Dechend, *Le Moulin d'Hamlet : essai sur le mythe et l'armature du temps* (1969) — la thèse de la précession dans le mythe") }}
+Santillana et Hertha von Dechend{{ <cite id="hamlets-mill" text="[1]" title="de Santillana & von Dechend, *Le Moulin d'Hamlet : essai sur le mythe et l'armature du temps* (1969) — la thèse de la précession dans le mythe" /> }}
 a rassemblé un vaste ensemble de mythes interculturels — les moulins cosmiques
 nordiques et finnois (le *Grotti*, le *Sampo* finnois), l'arbre du monde et le
 pilier du monde qui « se brisent » aux tournants cosmiques, les séquences
@@ -167,10 +169,10 @@ directrice : le ciel comme un moulin ou une roue dont le lent broyage scande les
 
 Le nom du projet porte aussi un second écho, textuel celui-là. Dans la vision
 d'Ézéchiel, le prophète décrit « une roue au milieu d'une roue » — אוֹפַן בְּתוֹךְ
-הָאוֹפָן, *ofan betokh ha-ofan* ({% libref(book="ezekiel-woh", chapter=1, verse=16) %}Ézéchiel 1:15-16{% end %}).{{ cite(id="ezekiel", text="[2]", title="Ézéchiel 1:15-16 — la vision de la roue dans la roue") }}
+הָאוֹפָן, *ofan betokh ha-ofan* ({% <libref book="ezekiel-woh" chapter={1} verse={16}> %}Ézéchiel 1:15-16{% </libref> %}).{{ <cite id="ezekiel" text="[2]" title="Ézéchiel 1:15-16 — la vision de la roue dans la roue" /> }}
 Cette expression possède une longue histoire interprétative dans les traditions
 juive et chrétienne, qui lisent le plus souvent les *ofanim* comme un ordre
-d'êtres célestes plutôt que comme une machinerie.{{ footnote(id="2") }} Le cadre lit
+d'êtres célestes plutôt que comme une machinerie.{{ <footnote id="2" /> }} Le cadre lit
 le passage plus littéralement, comme l'une des nombreuses descriptions bibliques
 d'un engin des Élohim rendue dans le seul vocabulaire dont disposait son témoin.
 Cet écho est délibérément secondaire : la roue du ciel première est le cycle
@@ -187,14 +189,14 @@ de milliers d'années, et les ères précessionnelles en sont la lente aiguille.
 Élohim sont arrivés sur Terre il y a environ 22 000 ans et, au fil des douze ères
 d'une seule [Grande Année](../great-year/), ont étudié et préparé la planète,
 synthétisé la vie et, enfin, créé l'humanité à leur
-image.{{ cite(id="the-book-which-tells-the-truth", text="[3]", title="Vorilhon (Raël), *Le Livre qui dit la vérité* (1974) — le récit de contact fondateur") }}
+image.{{ <cite id="the-book-which-tells-the-truth" text="[3]" title="Vorilhon (Raël), *Le Livre qui dit la vérité* (1974) — le récit de contact fondateur" /> }}
 Chaque ère a porté une phase de l'œuvre : la synthèse humaine dans
 l'[Ère du Lion](../../timeline/age-of-leo/), l'[Éden](../eden/) dans le Cancer, le
 [Grand Déluge](../great-flood/) dans les Gémeaux, Babel et les patriarches dans
 le Taureau, les prophètes hébreux dans le Bélier, l'ère chrétienne dans les
-Poissons, et le recouvrement actuel dans l'[Ère du Verseau](../../timeline/age-of-aquarius/).{{ cite(id="genesis", text="[4]", title="Genèse — lue par le corpus comme la mémoire condensée du projet des Élohim") }}
+Poissons, et le recouvrement actuel dans l'[Ère du Verseau](../../timeline/age-of-aquarius/).{{ <cite id="genesis" text="[4]" title="Genèse — lue par le corpus comme la mémoire condensée du projet des Élohim" /> }}
 
-{{ diagram(name="world-ages-timeline", alt="Une frise chronologique horizontale des douze ères précessionnelles contiguës, de l'Ère du Capricorne (~21 810 avant notre ère, ouverture du projet) à l'Ère du Verseau (à partir de 1 950 de notre ère, l'ère actuelle), avec les événements clés indiqués sous le Lion, le Cancer, les Gémeaux, le Taureau, le Bélier et les Poissons.", caption="Le cadre des ères précessionnelles sous forme de frise : douze ères contiguës d'environ 2 160 ans portant le récit du corpus, de l'ouverture du projet dans l'Ère du Capricorne jusqu'à l'actuelle Ère du Verseau.") }}
+{{ <diagram name="world-ages-timeline" alt="Une frise chronologique horizontale des douze ères précessionnelles contiguës, de l'Ère du Capricorne (~21 810 avant notre ère, ouverture du projet) à l'Ère du Verseau (à partir de 1 950 de notre ère, l'ère actuelle), avec les événements clés indiqués sous le Lion, le Cancer, les Gémeaux, le Taureau, le Bélier et les Poissons." caption="Le cadre des ères précessionnelles sous forme de frise : douze ères contiguës d'environ 2 160 ans portant le récit du corpus, de l'ouverture du projet dans l'Ère du Capricorne jusqu'à l'actuelle Ère du Verseau." /> }}
 
 Parce que la roue tourne bien trop lentement pour être saisie au cours d'une seule
 vie, le cadre soutient que les premières cultures n'ont pas découvert la
@@ -211,7 +213,7 @@ signature que ses cultures pouvaient transmettre longtemps après que son sens s
 fut perdu. Le corpus formalise cela sous le nom de
 [Signature redoublée](../doubled-signature/) : chaque ère est marquée à la fois
 par sa propre constellation et par son opposée zodiacale, une redondance qui
-permet au contenu astronomique de survivre à la transmission.{{ cite(id="intelligent-design-message-from-the-designers", text="[5]", title="Vorilhon (Raël), *Le Message donné par les extra-terrestres* — le canon rassemblé") }}
+permet au contenu astronomique de survivre à la transmission.{{ <cite id="intelligent-design-message-from-the-designers" text="[5]" title="Vorilhon (Raël), *Le Message donné par les extra-terrestres* — le canon rassemblé" /> }}
 
 Que l'ensemble du projet des Élohim tienne dans à peu près une Grande Année —
 quelque 25 000 ans de la synthèse humaine à la transition actuelle — est, selon
@@ -242,8 +244,8 @@ La lecture repose sur quelques familles de sources. Le canon raëlien — les r�
 de contact de Claude Vorilhon, à commencer par *Le Livre qui dit la vérité*
 (1974), rassemblés dans *Le Message donné par les extra-terrestres* — fournit le contenu spécifique
 de l'hypothèse. Les livres pré-raëliens de Jean Sendy, avant tout *Ces dieux
-qui firent le ciel et la terre* (1969){{ cite(id="those-gods-who-made-heaven-and-earth", text="[6]", title="Sendy, *Ces dieux qui firent le ciel et la terre* (1969) — les Élohim comme civilisation physique") }}
-et *L'ère du Verseau* (1970),{{ cite(id="the-coming-of-the-gods", text="[7]", title="Sendy, *L'Ère du Verseau* (1970) — le cadrage de l'ère du Verseau et la lecture précessionnelle de la Bible") }}
+qui firent le ciel et la terre* (1969){{ <cite id="those-gods-who-made-heaven-and-earth" text="[6]" title="Sendy, *Ces dieux qui firent le ciel et la terre* (1969) — les Élohim comme civilisation physique" /> }}
+et *L'ère du Verseau* (1970),{{ <cite id="the-coming-of-the-gods" text="[7]" title="Sendy, *L'Ère du Verseau* (1970) — le cadrage de l'ère du Verseau et la lecture précessionnelle de la Bible" /> }}
 offrent la lecture antérieure des Élohim comme civilisation physique et de la
 Bible hébraïque à travers une grille précessionnelle et zodiacale. *Le Moulin
 d'Hamlet* ancre la lecture précessionnelle de la mythologie. Enfin, un vaste
@@ -284,26 +286,26 @@ toute honnêteté, comme une lecture inférée et non comme un fait établi — 
 attribue le savoir préhipparquien à l'enseignement des Élohim.
 
 Plusieurs cadres voisins partagent cette orientation tout en différant sur ce qui
-la fonde. *La Douzième Planète* (1976) de {% wiki(slug="zecharia-sitchin") %}Zecharia Sitchin{% end %}{{ cite(id="the-12th-planet", text="[8]", title="Sitchin, *La Douzième Planète* (1976) — la lecture Anunnaki / Nibiru") }}
+la fonde. *La Douzième Planète* (1976) de {% <wiki slug="zecharia-sitchin"> %}Zecharia Sitchin{% </wiki> %}{{ <cite id="the-12th-planet" text="[8]" title="Sitchin, *La Douzième Planète* (1976) — la lecture Anunnaki / Nibiru" /> }}
 lit les Anunnaki mésopotamiens comme des ingénieurs extraterrestres de
 l'humanité ; le cadre Wheel of Heaven travaille principalement à partir des
 sources de la Bible hébraïque et diffère de Sitchin sur l'interprétation plus que
 sur l'identification de base. *Escaping from Eden* (2020) de Paul Anthony
-Wallis{{ cite(id="escaping-from-eden", text="[9]", title="Wallis, *Escaping from Eden* (2020) — une lecture strictement traductionnelle des Élohim") }}
+Wallis{{ <cite id="escaping-from-eden" text="[9]" title="Wallis, *Escaping from Eden* (2020) — une lecture strictement traductionnelle des Élohim" /> }}
 et le travail strictement littéral de Mauro Biglino sur l'hébreu aboutissent à
 une lecture semblable des Élohim à partir d'un point de départ traductionnel et
 non raëlien. Face à tous ces travaux se tient la critique des sources ordinaire —
 l'Hypothèse documentaire et ses héritières — que le cadre ne conteste pas : savoir
 si le Pentateuque a été assemblé à partir de plusieurs sources documentaires est
 une question distincte de ce dont le texte conservé se souvient, et les deux
-peuvent être vrais à la fois.{{ footnote(id="5") }}
+peuvent être vrais à la fois.{{ <footnote id="5" /> }}
 
 Deux ancrages proposés pour le nom appellent la prudence. Le lien parfois établi
 entre la « roue du ciel » et le culte d'Aton d'Akhenaton n'a aucun fondement
 direct dans les archives amarniennes, et le corpus ne le tient pas pour
-établi.{{ footnote(id="4") }} Et la « quarantaine » de convives à la table de la planète des Éternels
+établi.{{ <footnote id="4" /> }} Et la « quarantaine » de convives à la table de la planète des Éternels
 (ETTMTTP-2:64) est un chiffre interne à la source raëlienne, et non un nombre
-tiré du décompte propre à une tradition particulière.{{ footnote(id="3") }}
+tiré du décompte propre à une tradition particulière.{{ <footnote id="3" /> }}
 
 ## Voir aussi
 
@@ -358,7 +360,7 @@ Vorilhon, Claude (Raël). *Accueillir les extra-terrestres* (1979) ; rassemblé 
 
 Vorilhon, Claude (Raël). *Le Message donné par les extra-terrestres*. Tagman Press, 2005. La compilation des sources rassemblées.
 
-Vorilhon, Claude (Raël). *{% wiki(slug="geniocracy") %}Géniocratie{% end %}*. Diverses éditions.
+Vorilhon, Claude (Raël). *{% <wiki slug="geniocracy"> %}Géniocratie{% </wiki> %}*. Diverses éditions.
 
 Vorilhon, Claude (Raël). *La Méditation sensuelle*. Diverses éditions.
 

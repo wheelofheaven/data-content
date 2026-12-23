@@ -26,15 +26,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Wissenschaftliches Feld, das Ursprung, Entwicklung, Verbreitung und Zukunft des Lebens im Universum untersucht; die etablierte Disziplin, die der Wheel of Heaven-Rahmen durch die Linse der gelenkten Panspermie liest"
-discipline_founding = "*Exobiologie* 1960 von Joshua Lederberg geprägt; NASA-Exobiologieprogramm 1959–1960 eingerichtet; *Astrobiologie* kam in den 1990er-Jahren allgemein in Gebrauch, formalisiert durch die Gründung des NASA Astrobiology Institute (1998)"
-principal_methodological_constraint = "Sendys Problem des einzigen Datenpunkts (1970): Die Biologie hat nur das irdische Leben als einziges Beispiel, sodass alle daraus gezogenen allgemeinen Gesetze vorläufig bleiben, bis ein zweiter Fall gefunden oder geliefert wird"
-principal_research_methods = "Beobachtende Astronomie und atmosphärische Spektroskopie; Laborsimulation planetarer Bedingungen und präbiotischer Chemie; Messung vor Ort (Mars-Rover, Europa Clipper); theoretische Modellierung; Meteoritenanalyse; Biologie der Extremophilen"
-principal_contemporary_programs = "Exoplanet detection (Kepler, TESS, JWST); Mars missions (Curiosity, Perseverance); Europa Clipper (launched 2024); SETI (Allen Telescope Array, Breakthrough Listen); origin-of-life research (RNA World, alkaline hydrothermal vents, metabolism-first hypotheses)"
-principal_pre_modern_history = "Griechische Atomisten (Anaxagoras, Demokrit, Epikur, Lukrez); mittelalterliches islamisches Denken (al-Kindi, al-Biruni); die Renaissance-Tradition der Vielheit der Welten (Nikolaus von Kues, Bruno, Kepler); Autoren der frühen Neuzeit (Fontenelle, Huygens); Flammarion im 19. Jahrhundert"
-corpus_position = "Die etablierte Astrobiologie wird als legitime Wissenschaft behandelt; der Rahmen liest das irdische Leben als planvolles Werk der Elohim – eine konkrete Fassung der gelenkten Panspermie (Crick und Orgel, 1973) –, räumt aber ein, dass diese Lesart nicht unabhängig nach wissenschaftlichen Maßstäben überprüft ist"
-distinguished_from = "SETI (die Suche nach Technosignaturen; ein Teil der Astrobiologie); UFO-/UAP-Forschung (eine eigene Beweisebene); die Prä-Astronautik-Hypothese (historische statt gegenwärtiger Belege); Xenobiologie (Entwurf nicht erdähnlicher Biochemie)"
-status_in_framework = "Die zeitgenössische wissenschaftliche Disziplin, die sich am unmittelbarsten mit der Schöpfungsbehauptung des Korpus befasst; das Feld, in dem der Rahmen seine Lesart der gelenkten Panspermie verortet"
+rows = [
+    ["type", "Wissenschaftliches Feld, das Ursprung, Entwicklung, Verbreitung und Zukunft des Lebens im Universum untersucht; die etablierte Disziplin, die der Wheel of Heaven-Rahmen durch die Linse der gelenkten Panspermie liest"],
+    ["discipline_founding", "*Exobiologie* 1960 von Joshua Lederberg geprägt; NASA-Exobiologieprogramm 1959–1960 eingerichtet; *Astrobiologie* kam in den 1990er-Jahren allgemein in Gebrauch, formalisiert durch die Gründung des NASA Astrobiology Institute (1998)"],
+    ["principal_methodological_constraint", "Sendys Problem des einzigen Datenpunkts (1970): Die Biologie hat nur das irdische Leben als einziges Beispiel, sodass alle daraus gezogenen allgemeinen Gesetze vorläufig bleiben, bis ein zweiter Fall gefunden oder geliefert wird"],
+    ["principal_research_methods", "Beobachtende Astronomie und atmosphärische Spektroskopie; Laborsimulation planetarer Bedingungen und präbiotischer Chemie; Messung vor Ort (Mars-Rover, Europa Clipper); theoretische Modellierung; Meteoritenanalyse; Biologie der Extremophilen"],
+    ["principal_contemporary_programs", "Exoplanet detection (Kepler, TESS, JWST); Mars missions (Curiosity, Perseverance); Europa Clipper (launched 2024); SETI (Allen Telescope Array, Breakthrough Listen); origin-of-life research (RNA World, alkaline hydrothermal vents, metabolism-first hypotheses)"],
+    ["principal_pre_modern_history", "Griechische Atomisten (Anaxagoras, Demokrit, Epikur, Lukrez); mittelalterliches islamisches Denken (al-Kindi, al-Biruni); die Renaissance-Tradition der Vielheit der Welten (Nikolaus von Kues, Bruno, Kepler); Autoren der frühen Neuzeit (Fontenelle, Huygens); Flammarion im 19. Jahrhundert"],
+    ["corpus_position", "Die etablierte Astrobiologie wird als legitime Wissenschaft behandelt; der Rahmen liest das irdische Leben als planvolles Werk der Elohim – eine konkrete Fassung der gelenkten Panspermie (Crick und Orgel, 1973) –, räumt aber ein, dass diese Lesart nicht unabhängig nach wissenschaftlichen Maßstäben überprüft ist"],
+    ["distinguished_from", "SETI (die Suche nach Technosignaturen; ein Teil der Astrobiologie); UFO-/UAP-Forschung (eine eigene Beweisebene); die Prä-Astronautik-Hypothese (historische statt gegenwärtiger Belege); Xenobiologie (Entwurf nicht erdähnlicher Biochemie)"],
+    ["status_in_framework", "Die zeitgenössische wissenschaftliche Disziplin, die sich am unmittelbarsten mit der Schöpfungsbehauptung des Korpus befasst; das Feld, in dem der Rahmen seine Lesart der gelenkten Panspermie verortet"],
+]
 +++
 
 **Astrobiology** is the scientific study of life in the universe — its origin,
@@ -160,8 +162,8 @@ mainstream astrobiology and the Wheel of Heaven reading reach for the same words
 
 ## The Wheel of Heaven reading
 
-{% claim(type="inferred", id="woh-claim-0067") %}The framework's account of terrestrial life is, in scientific vocabulary, a
-specific and detailed version of directed panspermia.{% end %}
+{% <claim type="inferred" id="woh-claim-0067"> %}The framework's account of terrestrial life is, in scientific vocabulary, a
+specific and detailed version of directed panspermia.{% </claim> %}
 
 On the reading developed from the [Raëlian](../raelism/) source material, life on
 Earth did not arise from unguided chemistry. It was **designed and synthesised**

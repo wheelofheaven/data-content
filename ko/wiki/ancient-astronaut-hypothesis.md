@@ -25,15 +25,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "선사 및 고대 인류의 발달에 외계의 영향이 있었다고 제안하는 해석 전통 / 방법론적 범주"
-principal_period = "현대적 정식화: 1950년대~현재; 더 넓은 선행 형태는 19세기 후반의 오컬트 전통과 그 이전의 사변적 논의"
-core_proposition = "외계 존재들이 선사 시대 또는 고대에 지구를 방문하여 인류의 문화적·종교적·기술적 발달에 영향을 미쳤다"
-candidate_evidence = "변칙적인 고대 기념물; 하늘에서 내려온 존재들에 관한 문화 횡단적 신화 모티프; 고도의 전근대 천문 지식; 천상의 만남을 담은 종교 문헌의 내용; 전 세계 신화들에 걸친 구조적 유사성"
-principal_proponents = "에리히 폰 데니켄(대중화한 인물); 제카리아 시친(수메르-아눈나키 틀); 장 상디(코퍼스에 영향을 준 주요 인물); 마우로 비글리노(현대의 문헌학적 접근); 폴 앤서니 월리스; 로버트 템플; 로베르 샤루; 데이비드 해처 칠드리스; 조르조 추칼로스; 로이드 파이; 그 밖의 인물들"
-mainstream_status = "주류 고고학, 종교사, 회의주의 학계에서 사이비과학으로 배척됨; 주요 학술적·회의적 검토는 페더, 콜라비토 등"
-corpus_positioning = "Wheel of Heaven 틀은 더 넓은 전통 안에서 작동하면서도 방법론적으로 갈라짐: 사변적 해석이 아니라 보릴롱 원전 텍스트에 근거함; 상디-보릴롱 종합; *햄릿의 맷돌*의 세차 틀 통합; 절제된 인식론적 다원주의 방법론"
-distinguished_from = "주류 고고학과 종교사(인류의 문화 발달을 자율적인 것으로 다룸); 좁은 의미의 UFO 접촉자 전통(고대가 아니라 현대의 접촉에 초점을 둠); 과학소설(명시적으로 허구임); 다양한 오컬트·밀교 전통(다른 이론적 틀 안에서 작동함)"
-status_in_framework = "코퍼스가 활동하는 더 넓은 해석 전통. 코퍼스는 이 계열의 자각적 구성원이면서 방법과 내용에서 그와 다르며, 현대 지적 지형 속에서 이 체계의 위치를 정하는 핵심 범주입니다"
+rows = [
+    ["type", "선사 및 고대 인류의 발달에 외계의 영향이 있었다고 제안하는 해석 전통 / 방법론적 범주"],
+    ["principal_period", "현대적 정식화: 1950년대~현재; 더 넓은 선행 형태는 19세기 후반의 오컬트 전통과 그 이전의 사변적 논의"],
+    ["core_proposition", "외계 존재들이 선사 시대 또는 고대에 지구를 방문하여 인류의 문화적·종교적·기술적 발달에 영향을 미쳤다"],
+    ["candidate_evidence", "변칙적인 고대 기념물; 하늘에서 내려온 존재들에 관한 문화 횡단적 신화 모티프; 고도의 전근대 천문 지식; 천상의 만남을 담은 종교 문헌의 내용; 전 세계 신화들에 걸친 구조적 유사성"],
+    ["principal_proponents", "에리히 폰 데니켄(대중화한 인물); 제카리아 시친(수메르-아눈나키 틀); 장 상디(코퍼스에 영향을 준 주요 인물); 마우로 비글리노(현대의 문헌학적 접근); 폴 앤서니 월리스; 로버트 템플; 로베르 샤루; 데이비드 해처 칠드리스; 조르조 추칼로스; 로이드 파이; 그 밖의 인물들"],
+    ["mainstream_status", "주류 고고학, 종교사, 회의주의 학계에서 사이비과학으로 배척됨; 주요 학술적·회의적 검토는 페더, 콜라비토 등"],
+    ["corpus_positioning", "Wheel of Heaven 틀은 더 넓은 전통 안에서 작동하면서도 방법론적으로 갈라짐: 사변적 해석이 아니라 보릴롱 원전 텍스트에 근거함; 상디-보릴롱 종합; *햄릿의 맷돌*의 세차 틀 통합; 절제된 인식론적 다원주의 방법론"],
+    ["distinguished_from", "주류 고고학과 종교사(인류의 문화 발달을 자율적인 것으로 다룸); 좁은 의미의 UFO 접촉자 전통(고대가 아니라 현대의 접촉에 초점을 둠); 과학소설(명시적으로 허구임); 다양한 오컬트·밀교 전통(다른 이론적 틀 안에서 작동함)"],
+    ["status_in_framework", "코퍼스가 활동하는 더 넓은 해석 전통. 코퍼스는 이 계열의 자각적 구성원이면서 방법과 내용에서 그와 다르며, 현대 지적 지형 속에서 이 체계의 위치를 정하는 핵심 범주입니다"],
+]
 +++
 
 **The ancient astronaut hypothesis** — also called the paleocontact hypothesis,
@@ -51,8 +53,8 @@ But where much of the field proceeds by speculative interpretation of ancient
 evidence, the corpus grounds its reading in the [Raëlian](../raelism/) canon — the
 contact account [Claude Vorilhon (Raël)](../rael/) reported in 1973 — and in the
 earlier, more disciplined work of [Jean Sendy](/wiki/jean-sendy/); and it is careful
-to distinguish its own position from the better-known reconstructions of {% wiki(slug="erich-von-daniken") %}Erich von
-Däniken{% end %} and {% wiki(slug="zecharia-sitchin") %}Zecharia Sitchin{% end %}. It should be said plainly at the outset that the
+to distinguish its own position from the better-known reconstructions of {% <wiki slug="erich-von-daniken"> %}Erich von
+Däniken{% </wiki> %} and {% <wiki slug="zecharia-sitchin"> %}Zecharia Sitchin{% </wiki> %}. It should be said plainly at the outset that the
 field as a whole is rejected by mainstream archaeology and the academic study of
 religion, which regard it as pseudoscience. The corpus shares many of those
 disciplines' specific objections while parting company on the underlying question
@@ -112,7 +114,7 @@ both matter disproportionately to Wheel of Heaven, for reasons given below.
 **Sitchin and the elaboration of the system.** Zecharia Sitchin's *The 12th
 Planet* (1976) and the twelve-volume *Earth Chronicles* that followed gave the
 field its most detailed single reconstruction: a planet "Nibiru" on a 3,600-year
-orbit, and the Sumerian {% wiki(slug="anunnaki") %}Anunnaki{% end %} as its inhabitants, who — on Sitchin's reading —
+orbit, and the Sumerian {% <wiki slug="anunnaki"> %}Anunnaki{% </wiki> %} as its inhabitants, who — on Sitchin's reading —
 engineered humanity as a labour force to mine gold. In the same year Robert
 Temple's *The Sirius Mystery* argued that the Dogon of Mali preserved knowledge of
 the companion star Sirius B that they could not have obtained unaided.
@@ -226,8 +228,8 @@ Heaven reading, the differences are worth stating directly. In the corpus:
 - the primary text is the Hebrew Bible, with the Sumerian material read as a
   parallel witness, where Sitchin gives the Sumerian sources priority.
 
-{% claim(type="framework", id="woh-claim-0001") %}On one point the corpus does stand with the field generally: it holds, as a canon
-claim, that the Sumerian Anunnaki and the biblical Elohim name the same creators.{% end %}
+{% <claim type="framework" id="woh-claim-0001"> %}On one point the corpus does stand with the field generally: it holds, as a canon
+claim, that the Sumerian Anunnaki and the biblical Elohim name the same creators.{% </claim> %}
 What it rejects is Sitchin's particular reconstruction of who those creators were
 and why they came. The disagreement is over interpretation, not over identity.
 

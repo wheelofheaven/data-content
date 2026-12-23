@@ -93,27 +93,27 @@ tenemos, porque hemos estado demasiado cerca y hemos sido, nosotros mismos,
 el tejido bajo el microscopio—?
 
 El canon raeliano enuncia la premisa sin reservas. En el segundo mensaje, al
-exponer cómo pueden {% wiki(slug="elohim") %}los Elohim{% end %} prever el futuro de una civilización que no
-pueden controlar, {% wiki(slug="yahweh") %}Yahvé{% end %} pide a {% wiki(slug="rael") %}Raël{% end %} que retenga en la mente una sola imagen:
+exponer cómo pueden {% <wiki slug="elohim"> %}los Elohim{% </wiki> %} prever el futuro de una civilización que no
+pueden controlar, {% <wiki slug="yahweh"> %}Yahvé{% </wiki> %} pide a {% <wiki slug="rael"> %}Raël{% </wiki> %} que retenga en la mente una sola imagen:
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=2, verse=101) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={2} verse={101}> %}
 Es exactamente lo mismo para la humanidad, considerando a cada ser humano como
 una célula del gran ser en gestación, es decir, la Humanidad.
-{% end %}
+{% </library> %}
 
 Un ser en gestación —y no como una manera de hablar: un solo organismo, aún
 en formación, del que tú y yo y cuantos han vivido somos las células
-constituyentes—.{{ footnote(id="1") }}
+constituyentes—.{{ <footnote id="1" /> }}
 La afirmación ya es asombrosa de por sí. Lo que la convierte en la semilla de
 una disciplina, y no en una imagen devocional, es la frase que Yahvé coloca
 justo a su lado: que *porque* la humanidad es semejante organismo, su futuro
 puede predecirse del mismo modo que un embriólogo predice el de un feto.
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=2, verse=99) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={2} verse={99}> %}
 Por eso, aunque no podamos predecir el futuro de los individuos, sí podemos
 predecir, en cambio, lo que normalmente debería sucederle a un organismo vivo
 durante el período de gestación o a una Humanidad en el curso de su desarrollo.
-{% end %}
+{% </library> %}
 
 Esas dos frases, juntas, describen una ciencia. Su objeto es la
 humanidad-como-organismo. Su método es la predicción del desarrollo —la misma
@@ -125,9 +125,9 @@ a diferencia de un feto, este organismo puede no llegar a nacer.
 
 El proyecto Wheel of Heaven tiene un nombre para las partes de esa imagen. A
 la comparación de humanidades a través de los mundos la llama
-{% wiki(slug="cosmic-competition") %}Competencia cósmica{% end %}; al modo de
-fracaso lo llama {% wiki(slug="samsara") %}Saṃsāra{% end %}; al desenlace
-exitoso lo llama la {% wiki(slug="golden-age") %}Edad de Oro{% end %}. Lo que
+{% <wiki slug="cosmic-competition"> %}Competencia cósmica{% </wiki> %}; al modo de
+fracaso lo llama {% <wiki slug="samsara"> %}Saṃsāra{% </wiki> %}; al desenlace
+exitoso lo llama la {% <wiki slug="golden-age"> %}Edad de Oro{% </wiki> %}. Lo que
 aún no tiene es un nombre para la *ciencia misma* —la disciplina que estudiaría
 el organismo como organismo—. Este Explicativo propone uno, y sostiene que la
 mitad de la disciplina ya existe, dispersa a lo largo de un siglo de trabajo
@@ -135,7 +135,7 @@ bajo otros títulos.
 
 ## Una disciplina que aún no existe
 
-Llámala **morfología civilizatoria**{{ footnote(id="2") }} —el estudio de la
+Llámala **morfología civilizatoria**{{ <footnote id="2" /> }} —el estudio de la
 forma, el crecimiento y la transformación de la humanidad como un solo cuerpo
 planetario en desarrollo—.
 
@@ -165,13 +165,13 @@ la suma y la trayectoria de todas ellas.
 Otros nombres servirían, y cada uno capta algo que los demás pasan por alto. El
 más llano es **biología civilizatoria** —la etiqueta a la que echa mano primero
 un lector criado en la *sociobiología* y la *astrobiología*—. Otro es
-**{% wiki(slug="macrobiology") %}macrobiología{% end %}**, y su simetría es lo bastante exacta como para detenerse en
-ella: {% claim(type="speculative", id="woh-claim-0025") %}la microbiología estudia la célula y las unidades de su escala, de modo
+**{% <wiki slug="macrobiology"> %}macrobiología{% </wiki> %}**, y su simetría es lo bastante exacta como para detenerse en
+ella: {% <claim type="speculative" id="woh-claim-0025"> %}la microbiología estudia la célula y las unidades de su escala, de modo
 que una macrobiología estudiaría los sistemas *compuestos de* unidades
 biológicas del mismo modo que una célula se compone de unidades microbiológicas
 —la humanidad respecto del ser humano como el ser humano respecto de la célula,
 un peldaño más en la misma escalera que el Explicativo anterior subió y bajó
-sin fin{% end %}—. La palabra más antigua y más precisa, sin embargo, es **morfología**,
+sin fin{% </claim> %}—. La palabra más antigua y más precisa, sin embargo, es **morfología**,
 el estudio de la *forma*, y es la que conviene mantener al frente. Una
 morfología solo pretende leer la forma del todo; una *biología* afirma que el
 todo está él mismo vivo. La segunda es la afirmación más fuerte, y una
@@ -235,7 +235,7 @@ uno. Hay tres —y el canon, calladamente, suministra la más fuerte de ellas—
 El primer camino para sortear el muro es el que Diamond recorrió de hecho:
 hallar los lugares donde la historia, por accidente, ejecutó por su cuenta algo
 cercano a un experimento controlado. Los llama **experimentos naturales de la
-historia**,{{ footnote(id="3") }} y su caso inicial es el más limpio de la
+historia**,{{ <footnote id="3" /> }} y su caso inicial es el más limpio de la
 literatura.
 
 Hacia el año 1000 d. C. una población de agricultores polinesios se asentó en
@@ -372,11 +372,11 @@ Geoffrey West dedicó su carrera a medir cómo escalan los seres vivos —cómo
 cambian el latido, la esperanza de vida y el gasto de energía de un animal con
 su tamaño— y halló, a lo largo de todo el árbol de la vida, la asombrosa
 regularidad que «El infinito en ambos sentidos» ya ha hecho central en este
-proyecto: las {% wiki(slug="mass-effect") %}leyes de potencias de un
-cuarto{% end %} que hacen que un ratón y una ballena recorran la misma vida de
+proyecto: las {% <wiki slug="mass-effect"> %}leyes de potencias de un
+cuarto{% </wiki> %} que hacen que un ratón y una ballena recorran la misma vida de
 mil millones de latidos a velocidades distintas. Los organismos biológicos
 escalan **sublinealmente**: duplica la masa de un animal y necesitará menos del
-doble de energía, porque una {% wiki(slug="fractal-cosmology") %}red de suministro fractal{% end %} se vuelve más eficiente a
+doble de energía, porque una {% <wiki slug="fractal-cosmology"> %}red de suministro fractal{% </wiki> %} se vuelve más eficiente a
 mayor escala. El escalamiento sublineal tiene una consecuencia que West enuncia
 sin rodeos: produce «un crecimiento acotado y una duración de vida finita». El
 animal crece rápido de joven, se ralentiza, se detiene y muere.
@@ -389,7 +389,7 @@ clase distinta de cosa, una cuya «tasa metabólica social» sobrepasa sus propi
 costes de mantenimiento y por eso crece sin el techo incorporado que mata a los
 animales. Esto suena a buena noticia y es en realidad la advertencia más aguda
 de la disciplina. El crecimiento superlineal, pasado por las mismas ecuaciones,
-produce una **singularidad en tiempo finito**{{ footnote(id="4") }}: la
+produce una **singularidad en tiempo finito**{{ <footnote id="4" /> }}: la
 matemática corre hacia el infinito en un tiempo finito, lo cual es imposible, de
 modo que el sistema debe o bien colapsar o bien reiniciarse con una innovación
 fundamental. Y para seguir reiniciándose, «el tiempo entre innovaciones
@@ -412,7 +412,7 @@ cuyo metabolismo ha entrado en la fase en que o bien se transforma por completo 
 bien se despedaza a sí mismo.
 
 Y el organismo desarrolló un sistema nervioso a juego. El concepto es antiguo
-—la **noosfera**,{{ footnote(id="5") }} la «capa pensante» de la Tierra que
+—la **noosfera**,{{ <footnote id="5" /> }} la «capa pensante» de la Tierra que
 Vladimir Vernadsky y Pierre Teilhard de Chardin propusieron en las décadas de
 1920 y 1930—: la idea de que, una vez que una especie se vuelve capaz de
 remodelar su planeta entero y de entretejer sus mentes en una sola red de
@@ -431,7 +431,7 @@ empírico es ahora literalmente visible desde la órbita: un planeta que hace oc
 décadas no tenía ningún sistema nervioso integrado tiene ahora uno, que
 transporta las señales de ocho mil millones de células a través de sí mismo a la
 velocidad de la luz. El canon nombró el umbral con precisión —la
-{% wiki(slug="apocalypse") %}Era del Apocalipsis{% end %}, la era de la
+{% <wiki slug="apocalypse"> %}Era del Apocalipsis{% </wiki> %}, la era de la
 *revelación*, fechada en 1945, definida por el momento en que la humanidad pudo
 tanto destruirse a sí misma con el átomo como hablar a través de los océanos y
 ver con ojos electrónicos—. Leído morfológicamente, esa es la descripción de un
@@ -469,8 +469,8 @@ abre desde *dentro* del espécimen, y la disciplina tendrá que recorrerlo.
 
 El segundo camino no podemos recorrerlo, pero otro sí puede —y esta es la
 callada, radical contribución del canon—. Una civilización que no está en
-absoluto dentro del espécimen: una que se sitúa fuera, tras haber {% wiki(slug="life-engineering") %}creado vida
-humana{% end %} en {% wiki(slug="cosmic-pluralism") %}muchos mundos{% end %}, deliberadamente, como experimento, y haber observado a
+absoluto dentro del espécimen: una que se sitúa fuera, tras haber {% <wiki slug="life-engineering"> %}creado vida
+humana{% </wiki> %} en {% <wiki slug="cosmic-pluralism"> %}muchos mundos{% </wiki> %}, deliberadamente, como experimento, y haber observado a
 cada uno llegar hasta su desenlace. Semejante civilización poseería exactamente
 el conjunto de datos que la embriología tiene y a la historia le falta: *muchas
 instancias del mismo proceso, observadas hasta su término, desde fuera*. Tendría
@@ -480,18 +480,18 @@ y en ese momento o bien madurará o bien se destruirá, y he aquí la distribuci
 de cuál de las dos*. Eso no es especulación amontonada sobre el canon; es lo que
 el canon afirma explícitamente que los Elohim pueden hacer, y por qué:
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=2, verse=98) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={2} verse={98}> %}
 Del mismo modo, nosotros, que estamos acostumbrados a crear vida en una infinidad
 de planetas, sabemos lo que le sucede a una Humanidad que ha alcanzado su nivel
 de tecnología sin haber alcanzado un nivel equivalente de sabiduría.
-{% end %}
+{% </library> %}
 
 Léelo como una afirmación sobre el *método* y es precisamente la resolución del
 problema de la muestra de uno. Los Elohim son morfólogos civilizatorios que
 tienen lo único que la disciplina necesita y que jamás puede obtener por sí
 misma: una población de especímenes. Una
-{% wiki(slug="cosmic-competition") %}civilización desinteresada dedicada a la
-ingeniería de la vida{% end %} —que crea no por apetito ni por conquista, sino
+{% <wiki slug="cosmic-competition"> %}civilización desinteresada dedicada a la
+ingeniería de la vida{% </wiki> %} —que crea no por apetito ni por conquista, sino
 como cosa natural, «en una infinidad de planetas»— acumularía, a lo largo del
 tiempo cósmico, la embriología comparada de las humanidades. Conocería la forma
 porque había visto la forma, muchas veces, desde por encima del horizonte que
@@ -519,11 +519,11 @@ sobrevivir. El canon no se estremece en ese lugar. Lo nombra, y lo convierte en
 el centro de toda la imagen.
 
 El nombre que usa está tomado de Oriente. En el segundo mensaje, Yahvé relee la
-doctrina budista del {% wiki(slug="samsara") %}saṃsāra{% end %} —la rueda de la
+doctrina budista del {% <wiki slug="samsara"> %}saṃsāra{% </wiki> %} —la rueda de la
 muerte y el renacimiento— no como un hecho sobre las almas individuales, sino
 como un hecho sobre las *humanidades*:
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=24) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={24}> %}
 En realidad, es una descripción muy buena que se aplica no al individuo, sino a
 la humanidad entera, que debe resistir a los demonios que pueden hacerla recaer
 en el ciclo cada vez que está en posición de elegir; estos demonios son la
@@ -533,20 +533,20 @@ civilizaciones donde la ciencia está al servicio de los hombres … Es la elecc
 entre el paraíso, que un uso pacífico de la ciencia permite, y el infierno de un
 retorno al estadio primitivo, donde el hombre padece la naturaleza en lugar de
 dominarla para sacar provecho de ella.
-{% end %}
+{% </library> %}
 
 Este es el modo de fracaso enunciado como cosmología. Una humanidad que alcanza
 el umbral del poder real —el poder de abandonar su planeta y, por igual, el
 poder de acabar consigo misma— se enfrenta a una bifurcación. Domina su
 agresividad, y madura hacia la Edad de Oro, la «edad de oro de la civilización
 interplanetaria»
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=23) %}ETTMTTP 2:23{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={23}> %}ETTMTTP 2:23{% </libref> %}).
 Fracasa, y se autodestruye, y los supervivientes —si los hay— vuelven a empezar
 desde el estadio primitivo, «una nueva y lenta progresión desde el estado de
 primitivo hacia el de un pueblo evolucionado, en un mundo hostil, con todo lo que
 ello conlleva de sufrimientos». La rueda gira; el organismo se malogra; otra
 humanidad, en este mundo o en otro, vuelve a empezar la gestación. Esto es lo que
-significa la {% wiki(slug="swastika") %}esvástica{% end %} en el centro del
+significa la {% <wiki slug="swastika"> %}esvástica{% </wiki> %} en el centro del
 emblema de los Elohim, según la propia glosa de Yahvé —no una obscenidad
 política, sino el más antiguo signo humano del ciclo, «la esvástica o cruz gamada
 que se encuentra en numerosos escritos antiguos y que significa el ciclo»—.
@@ -554,13 +554,13 @@ que se encuentra en numerosos escritos antiguos y que significa el ciclo»—.
 Y la selección no es amable. Yahvé la enuncia como una ley que opera «a escala
 cósmica»:
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=25) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={25}> %}
 Esto es, en cierto modo, una selección natural, a escala cósmica, de las especies
 capaces de escapar de su planeta. Solo quienes dominan perfectamente su
 agresividad pueden alcanzar este estadio. Los demás se autodestruyen tan pronto
 como su nivel científico y tecnológico les permite inventar armas lo bastante
 poderosas para ello.
-{% end %}
+{% </library> %}
 
 Un morfólogo que lea la ciencia dominante reconocerá esto de inmediato, porque
 la ciencia dominante tiene su propio nombre para ello: el **Gran Filtro**, la
@@ -575,12 +575,12 @@ silencio del cielo. En lo que el canon difiere es en negarse a hacer del filtro
 un muro de puro azar. Lo hace una *prueba de madurez* —y, crucialmente, lo hace
 superable, aunque por muy poco—:
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=2, verse=96) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={2} verse={96}> %}
 No hay, por desgracia, más que una probabilidad entre cien de que su Humanidad no
 se autodestruya, y todo raeliano debe actuar como si la Humanidad fuera a ser lo
 bastante sabia para comprender y aferrar esta minúscula probabilidad de escapar
 del cataclismo final, a fin de entrar en la Edad de Oro.
-{% end %}
+{% </library> %}
 
 Una entre cien —un número brutal, y deliberadamente así—. Su lógica corta contra
 todo fatalismo de los anteriores. Spengler dijo que la muerte estaba fijada por
@@ -598,7 +598,7 @@ acabar con el mundo— y que esto, y solo esto, es lo que significa «escapar de
 ciclo». La idea de que humanidades en competencia se ejecutan en paralelo y son
 evaluadas frente a un único criterio de madurez —la Tierra un espécimen entre
 varios, «varias humanidades en competencia» por la herencia de la
-{% wiki(slug="cosmic-chain") %}cadena cósmica{% end %}— es la manera que tiene el
+{% <wiki slug="cosmic-chain"> %}cadena cósmica{% </wiki> %}— es la manera que tiene el
 canon de decir que la embriología tiene una nota de aprobado, y que no todo
 embrión la alcanza.
 
@@ -633,7 +633,7 @@ Es el movimiento exacto por el cual los totalitarismos del siglo XX justificaron
 el gasto de personas para la «salud» de la raza o del Estado —la metáfora del
 organismo convertida en arma, el individuo reducido a tejido—. Los estadísticos
 tienen un nombre más frío para el mismo error, la **falacia
-ecológica**{{ footnote(id="6") }}: inferir el individuo a partir del agregado,
+ecológica**{{ <footnote id="6" /> }}: inferir el individuo a partir del agregado,
 tratar una propiedad del todo como una propiedad de cada parte. Construye una
 ciencia sobre «cada ser humano es una célula» y habrás escrito la falacia
 ecológica en sus cimientos y entregado un aval metafísico a toda tiranía que
@@ -648,9 +648,9 @@ afirmación alguna sobre lo que pueda hacérsele a una parte. La biología descr
 un cuerpo sin concluir que el cuerpo pueda comerse sus células; una morfología
 civilizatoria puede describir el organismo-especie a la vez que insiste, como de
 hecho insiste el canon, en que su propósito se sirve del florecimiento de las
-células, no de su gasto. Raël, respondiendo a un lector, es enfático justo en este punto: {% wiki(slug="infinity") %}el Infinito{% end %} es
+células, no de su gasto. Raël, respondiendo a un lector, es enfático justo en este punto: {% <wiki slug="infinity"> %}el Infinito{% </wiki> %} es
 «infinitamente» indiferente a nuestras decisiones
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=1, verse=44) %}LWTE 1:44{% end %}),
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={44}> %}LWTE 1:44{% </libref> %}),
 lo que significa que a ningún cuerpo cósmico se le debe nuestro sacrificio; y la
 vida del individuo «solo tiene la importancia que le damos», un valor asignado
 desde dentro, no extraído desde arriba. El organismo que este proyecto describe

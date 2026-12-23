@@ -27,14 +27,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "巨石考古遺址的參考目錄"
-scope = "前陶器新石器時代至前哥倫布時代；主要聚焦於與本框架高度相關的遺址"
-criteria_for_inclusion = "大量使用大型石塊（巨石）；先進建造技術的證據；有記載的考古天文對準；文化上的顯著地位；或對本文集詮釋工作而言與本框架相關"
-date_ranges_represented = "從約公元前 9600 年（哥貝克力石陣與前陶器新石器時代建築群）至約公元 1600 年（前哥倫布時代晚期的安地斯與中美洲）"
-catalogue_columns = "遺址名稱；地點；傳統定年；建築特徵；適用時的考古天文學；本框架的解讀"
-mainstream_archaeology_position = "這些遺址是人類文明運用與其時代相稱、有記載之建造技術的產物；本框架關於極古年代或地外協助的解讀不為主流考古學所認可"
-framework_position = "逐一登錄各遺址，依各項論點自身的等級，並完整呈現主流考古學的記述；沒有任何遺址、排列或重新定年可作為本框架的證據"
-caveat = "覆蓋是選擇性的而非窮盡的；定年與建築特徵的主張在有主流考古共識時依循之，有爭議或另類的主張皆明確標示"
+rows = [
+    ["type", "巨石考古遺址的參考目錄"],
+    ["scope", "前陶器新石器時代至前哥倫布時代；主要聚焦於與本框架高度相關的遺址"],
+    ["criteria_for_inclusion", "大量使用大型石塊（巨石）；先進建造技術的證據；有記載的考古天文對準；文化上的顯著地位；或對本文集詮釋工作而言與本框架相關"],
+    ["date_ranges_represented", "從約公元前 9600 年（哥貝克力石陣與前陶器新石器時代建築群）至約公元 1600 年（前哥倫布時代晚期的安地斯與中美洲）"],
+    ["catalogue_columns", "遺址名稱；地點；傳統定年；建築特徵；適用時的考古天文學；本框架的解讀"],
+    ["mainstream_archaeology_position", "這些遺址是人類文明運用與其時代相稱、有記載之建造技術的產物；本框架關於極古年代或地外協助的解讀不為主流考古學所認可"],
+    ["framework_position", "逐一登錄各遺址，依各項論點自身的等級，並完整呈現主流考古學的記述；沒有任何遺址、排列或重新定年可作為本框架的證據"],
+    ["caveat", "覆蓋是選擇性的而非窮盡的；定年與建築特徵的主張在有主流考古共識時依循之，有爭議或另類的主張皆明確標示"],
+]
 +++
 
 This entry catalogues megalithic sites of the ancient world — large stone structures whose construction features, dating, or astronomical alignments make them objects of substantial archaeological interest and, in many cases, objects of the Wheel of Heaven framework's interpretive engagement. *Megalith* derives from the Greek *megas* "great" + *lithos* "stone," and is used in archaeology to designate any structure incorporating large stone blocks as principal construction elements. The conventional archaeological literature treats the megalithic phenomenon as a feature of the Neolithic and Bronze Age periods (c. 9600 BCE through c. 1500 BCE in different regional contexts), with later megalithic traditions (Andean, Mesoamerican, sub-Saharan African) extending in some cases into the second millennium CE. The catalogue's scope encompasses this full range.
@@ -43,7 +45,7 @@ The corpus's interest in the catalogue is bifocal. At the level of mainstream ar
 
 The catalogue is paired with the [Ancient builders](../ancient-builders/) entry, which addresses the specific question of who built the various sites, and with the broader [Archaeoastronomy](../archaeoastronomy/) entry which addresses the systematic astronomical-alignment features of the relevant sites. The present catalogue addresses the sites themselves; the dedicated entries on each site develop the specific interpretive work at site-level depth where that work exists in the corpus.
 
-The reading on which the framework's interest depends is contested. Mainstream archaeology does not accept the framework's broader interpretive synthesis — does not accept that the megalithic record preserves operational evidence of non-terrestrial assistance, does not accept the extreme-antiquity dating claims of several sites in the alternative-archaeology tradition, and does not generally accept the broader ancient-astronaut interpretive frame. The catalogue handles this disagreement transparently. {% claim(type="inferred", id="woh-claim-0058") %}The conventional dating and the conventional archaeological account of each site are presented as the empirical baseline; the framework's adopted reading is registered separately.{% end %} Where the corpus's reading aligns with mainstream archaeology and merely contributes a different interpretive layer, no archaeological divergence is involved. Where the corpus adopts a non-mainstream dating or construction-feature claim, the divergence is explicitly flagged so that readers can assess the framework's contribution against the scholarly consensus.
+The reading on which the framework's interest depends is contested. Mainstream archaeology does not accept the framework's broader interpretive synthesis — does not accept that the megalithic record preserves operational evidence of non-terrestrial assistance, does not accept the extreme-antiquity dating claims of several sites in the alternative-archaeology tradition, and does not generally accept the broader ancient-astronaut interpretive frame. The catalogue handles this disagreement transparently. {% <claim type="inferred" id="woh-claim-0058"> %}The conventional dating and the conventional archaeological account of each site are presented as the empirical baseline; the framework's adopted reading is registered separately.{% </claim> %} Where the corpus's reading aligns with mainstream archaeology and merely contributes a different interpretive layer, no archaeological divergence is involved. Where the corpus adopts a non-mainstream dating or construction-feature claim, the divergence is explicitly flagged so that readers can assess the framework's contribution against the scholarly consensus.
 
 ## Methodology
 

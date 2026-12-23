@@ -27,17 +27,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "סמל דתי; מן העתיקים הידועים, בעל תפוצה בין־תרבותית ברוב המסורות הדתיות הגדולות"
-basic_form = "צלב בעל ארבע זרועות הכפופות בזווית ישרה, בדרך כלל מסובבות ב־90 מעלות בין זרוע לזרוע; הכיוונים העיקריים הם פונה ימינה (עם כיוון השעון, ה־*svastika* במובן הצר) ופונה שמאלה (נגד כיוון השעון, *sauvastika*)"
-sanskrit_etymology = "*Svastika* (सुस्तिक) מן *sv-* (טוב, היטב) ו־*asti* (להיות) בתוספת הסיומת *-ka*; המשמעות העיקרית 'רווחה', 'מזל טוב', 'סימן טוב'"
-oldest_known_usage = "בסביבות 10,000 לפנה״ס; תרבות מזין (אוקראינה), צמיד מגולף משנהב ממותה"
-principal_traditional_meanings = "מזל טוב, הצלחה, רווחה (הינדואיזם); זמן קוסמי מחזורי (בודהיזם, ג'ייניזם); נצח, אינסוף בזמן והבחירה בין קדמה לנסיגה (המסגרת הראליאנית)"
-principal_cross_cultural_traditions = "הינדית (svastika), בודהיסטית (Buddhapada, manji 卍), ג'ייניסטית (ashtamangala), אירופית פליאוליתית ונאוליתית (מזין, קוקוטני–טריפוליה, וינצ'ה), אירופית של תקופות הברונזה והברזל (קדרות גיאומטרית יוונית, אטרוסקית, רומית, קלטית־גרמאנית־סלאבית־בלטית), מסופוטמית, ים־תיכונית עתיקה, אינדיאנית (נאוואחו, הופי), ומסורות ילידיות שונות"
-position_in_raelian_framework = "רכיב מרכזי בסמל האינסוף הראליאני המקורי (1973–היום, עדיין בשימוש בסניפים הראליאניים באסיה); הוחלף בספירלה גלקטית בסניפים המערביים (1990); מייצג את הממד הזמני של האינסוף דרך העיקרון המחזורי־נצחי"
-post_1945_situation = "הניכוס הנאצי (1920–1945) יצר סיבוכים תרבותיים־פוליטיים באירופה ובצפון אמריקה שלאחר השואה; ההגבלות החוקיות משתנות בין תחומי שיפוט (סעיף 86 ל־StGB הגרמני אוסר שימוש נאצי ספציפי; במדינות אירופיות אחרות יש חוקים דומים); מאמצי השבה שלאחר 1945 בקהילות התפוצה ההינדיות והבודהיסטיות פועלים להבחין בין השימוש הדתי שקדם לנאצים לבין הניכוס הנאצי"
-distinguished_from = "מגן דוד (הרכיב האחר של הסמל, ערך נפרד); סמל האינסוף הראליאני כסמל מורכב (ערך נפרד); ה־*Hakenkreuz* הנאצי (הצורה הנטויה בכיוון השעון שאומצה כסמל ה־NSDAP ב־1920); הקטגוריה הרחבה של צלב השמש (הכוללת צורות של צלב עם זרועות שאינן צלב קרס)"
-status_in_source_material = "מתועד היטב; הקטעים שמסר יהוה קובעים הן את משמעות הסמל במסגרת הראליאנית והן את זיהויו עם השימוש המסורתי הבין־תרבותי"
-principal_text = "*הספר המגלה את האמת* (1974), התוכן 'שמירה על העם הנבחר' (הקטע העיקרי של יהוה על הסמל); *החייזרים לקחו אותי לכוכב שלהם* (1975), הסעיף 'בודהיזם' / 'שדים' (הסווסטיקה כמחזור); *החייזרים לקחו אותי לכוכב שלהם* (1975), הסעיף 'לא אל ולא נשמה' (ההפניה לבארדו תודול)"
+rows = [
+    ["type", "סמל דתי; מן העתיקים הידועים, בעל תפוצה בין־תרבותית ברוב המסורות הדתיות הגדולות"],
+    ["basic_form", "צלב בעל ארבע זרועות הכפופות בזווית ישרה, בדרך כלל מסובבות ב־90 מעלות בין זרוע לזרוע; הכיוונים העיקריים הם פונה ימינה (עם כיוון השעון, ה־*svastika* במובן הצר) ופונה שמאלה (נגד כיוון השעון, *sauvastika*)"],
+    ["sanskrit_etymology", "*Svastika* (सुस्तिक) מן *sv-* (טוב, היטב) ו־*asti* (להיות) בתוספת הסיומת *-ka*; המשמעות העיקרית 'רווחה', 'מזל טוב', 'סימן טוב'"],
+    ["oldest_known_usage", "בסביבות 10,000 לפנה״ס; תרבות מזין (אוקראינה), צמיד מגולף משנהב ממותה"],
+    ["principal_traditional_meanings", "מזל טוב, הצלחה, רווחה (הינדואיזם); זמן קוסמי מחזורי (בודהיזם, ג'ייניזם); נצח, אינסוף בזמן והבחירה בין קדמה לנסיגה (המסגרת הראליאנית)"],
+    ["principal_cross_cultural_traditions", "הינדית (svastika), בודהיסטית (Buddhapada, manji 卍), ג'ייניסטית (ashtamangala), אירופית פליאוליתית ונאוליתית (מזין, קוקוטני–טריפוליה, וינצ'ה), אירופית של תקופות הברונזה והברזל (קדרות גיאומטרית יוונית, אטרוסקית, רומית, קלטית־גרמאנית־סלאבית־בלטית), מסופוטמית, ים־תיכונית עתיקה, אינדיאנית (נאוואחו, הופי), ומסורות ילידיות שונות"],
+    ["position_in_raelian_framework", "רכיב מרכזי בסמל האינסוף הראליאני המקורי (1973–היום, עדיין בשימוש בסניפים הראליאניים באסיה); הוחלף בספירלה גלקטית בסניפים המערביים (1990); מייצג את הממד הזמני של האינסוף דרך העיקרון המחזורי־נצחי"],
+    ["post_1945_situation", "הניכוס הנאצי (1920–1945) יצר סיבוכים תרבותיים־פוליטיים באירופה ובצפון אמריקה שלאחר השואה; ההגבלות החוקיות משתנות בין תחומי שיפוט (סעיף 86 ל־StGB הגרמני אוסר שימוש נאצי ספציפי; במדינות אירופיות אחרות יש חוקים דומים); מאמצי השבה שלאחר 1945 בקהילות התפוצה ההינדיות והבודהיסטיות פועלים להבחין בין השימוש הדתי שקדם לנאצים לבין הניכוס הנאצי"],
+    ["distinguished_from", "מגן דוד (הרכיב האחר של הסמל, ערך נפרד); סמל האינסוף הראליאני כסמל מורכב (ערך נפרד); ה־*Hakenkreuz* הנאצי (הצורה הנטויה בכיוון השעון שאומצה כסמל ה־NSDAP ב־1920); הקטגוריה הרחבה של צלב השמש (הכוללת צורות של צלב עם זרועות שאינן צלב קרס)"],
+    ["status_in_source_material", "מתועד היטב; הקטעים שמסר יהוה קובעים הן את משמעות הסמל במסגרת הראליאנית והן את זיהויו עם השימוש המסורתי הבין־תרבותי"],
+    ["principal_text", "*הספר המגלה את האמת* (1974), התוכן 'שמירה על העם הנבחר' (הקטע העיקרי של יהוה על הסמל); *החייזרים לקחו אותי לכוכב שלהם* (1975), הסעיף 'בודהיזם' / 'שדים' (הסווסטיקה כמחזור); *החייזרים לקחו אותי לכוכב שלהם* (1975), הסעיף 'לא אל ולא נשמה' (ההפניה לבארדו תודול)"],
+]
 +++
 
 The **swastika** is one of the oldest religious symbols, with archaeological evidence extending back at least 12,000 years to Paleolithic Europe. It is a **cross with four arms bent at right angles**, typically rotated 90 degrees between successive arms, in a right-facing (clockwise, *svastika* proper in Hindu tradition) or left-facing (counter-clockwise, *sauvastika*) orientation. Its cross-cultural reach spans most major traditions: it is a principal auspicious symbol in Hindu tradition (Sanskrit *svastika*, "well-being" or "good fortune"); appears in nearly all Buddhist temples, notably on the Buddhapada (Buddha's footprint) and in the Chinese 卍 (*manji*) form; is one of the eight auspicious symbols (*ashtamangala*) in Jain tradition; and had pre-Nazi use across European, Mesopotamian, Mediterranean, Native American, and other traditions. Its meaning varies by tradition but consistently carries auspicious, protective, and cosmic-cyclic content.
@@ -145,7 +147,7 @@ The passage acknowledges the Sanskrit "well-being" etymology, names the swastika
 
 ### Related framework material
 
-The swastika threads through several entries: the composite [Raëlian Symbol of Infinity](../raelian-symbol-of-infinity/); the {% wiki(slug="mass-effect") %}Mass Effect{% end %} time-scaling it partly represents; the [Cosmic Chain](../cosmic-chain/) recursive-creation cycle it figures; and the [Infinity](../infinity/) framework whose temporal dimension it encodes.
+The swastika threads through several entries: the composite [Raëlian Symbol of Infinity](../raelian-symbol-of-infinity/); the {% <wiki slug="mass-effect"> %}Mass Effect{% </wiki> %} time-scaling it partly represents; the [Cosmic Chain](../cosmic-chain/) recursive-creation cycle it figures; and the [Infinity](../infinity/) framework whose temporal dimension it encodes.
 
 ## The concept's content
 
@@ -161,7 +163,7 @@ The swastika threads through several entries: the composite [Raëlian Symbol of 
 
 ### Semantic content and operational status
 
-{% claim(type="framework", id="woh-claim-0043") %}Within the framework the swastika carries the cyclic-eternal principle (*"everything is cyclic, the top becoming the bottom, and the bottom in turn becoming the top"*), representing infinity's temporal dimension against the Star of David's spatial one{% end %}; the "cycle" as the recurring choice between civilizational progress and regression; and, via the Sanskrit etymology the corpus explicitly accepts, "well-being." As the element Yahweh delivered at the December 13, 1973 contact, it is alliance-attributed rather than a movement creation. The original form remains in operational use in Asian Raëlian branches (Japan, South Korea, Taiwan, and others); the 1990 galaxy-spiral replaces it in the West while preserving the same cyclic-temporal meaning.
+{% <claim type="framework" id="woh-claim-0043"> %}Within the framework the swastika carries the cyclic-eternal principle (*"everything is cyclic, the top becoming the bottom, and the bottom in turn becoming the top"*), representing infinity's temporal dimension against the Star of David's spatial one{% </claim> %}; the "cycle" as the recurring choice between civilizational progress and regression; and, via the Sanskrit etymology the corpus explicitly accepts, "well-being." As the element Yahweh delivered at the December 13, 1973 contact, it is alliance-attributed rather than a movement creation. The original form remains in operational use in Asian Raëlian branches (Japan, South Korea, Taiwan, and others); the 1990 galaxy-spiral replaces it in the West while preserving the same cyclic-temporal meaning.
 
 ## Application across the corpus
 

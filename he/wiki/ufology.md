@@ -27,16 +27,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "תחום בין־תחומי החוקר דיווחים על עצמים מעופפים בלתי מזוהים (עב״מים) ועל תופעות אוויריות בלתי מזוהות (UAP), ואת שאלת נוכחותה של טכנולוגיה לא אנושית על כדור הארץ; נעשה ברובו מחוץ למדע המקובל"
-disciplinary_origin = "התצפית של קנת׳ ארנולד, 24 ביוני 1947 (הר ריינייר, וושינגטון); האיסוף ברוזוול, יולי 1947; פרויקט Sign של חיל האוויר האמריקאי (1947–1949), פרויקט Grudge (1949–1952) ופרויקט Blue Book (1952–1969)"
-principal_figures = "ג׳. אלן הייניק (סיווג המפגשים הקרובים; *The UFO Experience*, 1972); ז׳אק ואלה (*Passport to Magonia*, 1969; מסגרת הפולקלור הבין־תרבותית); דונלד קיהו (הפופולריזציה המוקדמת); אדוארד רופלט (מנהל Blue Book; טבע את המונח 'UFO'); ג׳ון מאק (פסיכיאטר מהרווארד; מחקר החטיפות)"
-principal_us_government_programs = "פרויקט Sign (1947–1949); פרויקט Grudge (1949–1952); פרויקט Blue Book (1952–1969); AATIP (2007–2012); כוח המשימה ל־UAP (2020); המשרד לפתרון אנומליות בכל התחומים (AARO, 2022)"
-modern_uap_era = "כתבת הניו יורק טיימס על AATIP בדצמבר 2017; פרסום סרטוני FLIR1, Gimbal ו־GoFast על ידי הפנטגון באפריל 2020; הערכת ה־ODNI ביוני 2021; שימוע בקונגרס עם דייוויד גרוש ביולי 2023; דוח נאס״א על UAP בספטמבר 2023; שימועי המשך בנובמבר 2024"
-principal_civilian_organizations = "NICAP;‏ APRO;‏ CUFOS (נוסד ב־1973 על ידי הייניק); MUFON"
-principal_skeptics = "דונלד מנזל; פיליפ קלאס; קרל סייגן; הוועדה לחקירה סקפטית (CSICOP / CSI)"
-corpus_position = "קורא את האופולוגיה כהקשר הרחב למגע של ראל ב־1973, שנדון כדיווח מגע אחד מני רבים; המסגרת פועלת מתוך תיאור המגע של הקנון ולא מתוך השאלה הפתוחה של האופולוגיה"
-distinguished_from = "אסטרוביולוגיה (המדע המקובל של חיים מחוץ לכדור הארץ); SETI (החיפוש אחר אותות טכנולוגיים); השערת האסטרונאוטים הקדומים (מגע היסטורי בעבר); אקסופוליטיקה (תת־התחום המדיניותי)"
-status_in_framework = "התחום העכשווי שבתוכו נמצא מקרה המגע המייסד של המסגרת; התיעוד והפרשנות החוץ־ארצית מוחזקים בנפרד"
+rows = [
+    ["type", "תחום בין־תחומי החוקר דיווחים על עצמים מעופפים בלתי מזוהים (עב״מים) ועל תופעות אוויריות בלתי מזוהות (UAP), ואת שאלת נוכחותה של טכנולוגיה לא אנושית על כדור הארץ; נעשה ברובו מחוץ למדע המקובל"],
+    ["disciplinary_origin", "התצפית של קנת׳ ארנולד, 24 ביוני 1947 (הר ריינייר, וושינגטון); האיסוף ברוזוול, יולי 1947; פרויקט Sign של חיל האוויר האמריקאי (1947–1949), פרויקט Grudge (1949–1952) ופרויקט Blue Book (1952–1969)"],
+    ["principal_figures", "ג׳. אלן הייניק (סיווג המפגשים הקרובים; *The UFO Experience*, 1972); ז׳אק ואלה (*Passport to Magonia*, 1969; מסגרת הפולקלור הבין־תרבותית); דונלד קיהו (הפופולריזציה המוקדמת); אדוארד רופלט (מנהל Blue Book; טבע את המונח 'UFO'); ג׳ון מאק (פסיכיאטר מהרווארד; מחקר החטיפות)"],
+    ["principal_us_government_programs", "פרויקט Sign (1947–1949); פרויקט Grudge (1949–1952); פרויקט Blue Book (1952–1969); AATIP (2007–2012); כוח המשימה ל־UAP (2020); המשרד לפתרון אנומליות בכל התחומים (AARO, 2022)"],
+    ["modern_uap_era", "כתבת הניו יורק טיימס על AATIP בדצמבר 2017; פרסום סרטוני FLIR1, Gimbal ו־GoFast על ידי הפנטגון באפריל 2020; הערכת ה־ODNI ביוני 2021; שימוע בקונגרס עם דייוויד גרוש ביולי 2023; דוח נאס״א על UAP בספטמבר 2023; שימועי המשך בנובמבר 2024"],
+    ["principal_civilian_organizations", "NICAP;‏ APRO;‏ CUFOS (נוסד ב־1973 על ידי הייניק); MUFON"],
+    ["principal_skeptics", "דונלד מנזל; פיליפ קלאס; קרל סייגן; הוועדה לחקירה סקפטית (CSICOP / CSI)"],
+    ["corpus_position", "קורא את האופולוגיה כהקשר הרחב למגע של ראל ב־1973, שנדון כדיווח מגע אחד מני רבים; המסגרת פועלת מתוך תיאור המגע של הקנון ולא מתוך השאלה הפתוחה של האופולוגיה"],
+    ["distinguished_from", "אסטרוביולוגיה (המדע המקובל של חיים מחוץ לכדור הארץ); SETI (החיפוש אחר אותות טכנולוגיים); השערת האסטרונאוטים הקדומים (מגע היסטורי בעבר); אקסופוליטיקה (תת־התחום המדיניותי)"],
+    ["status_in_framework", "התחום העכשווי שבתוכו נמצא מקרה המגע המייסד של המסגרת; התיעוד והפרשנות החוץ־ארצית מוחזקים בנפרד"],
+]
 +++
 
 **Ufology** is the study of reports of **unidentified flying objects (UFOs)**
@@ -57,9 +59,9 @@ The Wheel of Heaven framework reads ufology as the broader context for its own
 founding case. Raëlism arose from a reported 1973 contact experienced by the
 French journalist Claude Vorilhon — later [Raël](../rael/) — and the
 [Elohim](../elohim/) of the canon are an advanced human civilization, not an
-unknown "alien" species. {% claim(type="inferred", id="woh-claim-0057") %}Read that way, ufology is the field within which that
+unknown "alien" species. {% <claim type="inferred" id="woh-claim-0057"> %}Read that way, ufology is the field within which that
 contact report sits: the framework engages the wider UFO/UAP record with
-interest, as consistent with its own account, without resting on it.{% end %}
+interest, as consistent with its own account, without resting on it.{% </claim> %}
 
 ## The field and its name
 

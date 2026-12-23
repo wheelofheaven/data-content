@@ -25,15 +25,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "基礎的な解釈概念。ヘブライ語聖書とより広い神話の伝統は、唯一の至高神ではなく複数の神的存在を描いている、というコーパスの立場"
-basic_premise = "ヘブライ語聖書とより広い宗教的・神話的記録は、唯一の至高の神ではなく多くの神的存在を描いている。この枠組みは、この複数性を、実在した複数の創造者たち(エロヒム)の保存された記憶として読む"
-principal_evidence = "*Elohim* は形の上で複数形である。複数形の動詞(*na'aseh adam*、「われわれは人を造ろう」、創世記1:26)。複数形の所有表現(*be-tzalmenu*、「われわれのかたちに」)。複数形の自称(*ke-achad mimenu*、「われわれのひとりのように」、創世記3:22)。*benei ha-Elohim*(「エロヒムの子ら」、創世記6章、ヨブ記1–2章、詩編82編)。そして列王記上22章、ヨブ記1–2章、イザヤ書6章、詩編82編の神的会議の場面"
-the_first_mistake = "ラエルの原典におけるヤハウェの言葉:「それは、創造者たちを指す語エロヒムを、単数形の語である神に置き換えた。実際にはエロヒムはヘブライ語でエロハの複数形であるにもかかわらず。こうして教会は、創造者たちを単一の不可解な神へと変えてしまった。」"
-relationship_to_cosmic_chain = "この複数性は記述的であるだけでなく動的でもある:宇宙の連鎖を通じて、人類はそれ自体が未来の創造者として読まれる ― 「創造された者たちは、創造者たちが創造されたのと同じように、創造者となる」 ― したがってこの読解は、神的存在がいくつ存在するかだけでなく、人類が何になりうるかをも名指す"
-mormon_lds_alignment = "モルモン教(末日聖徒)の神学との緊密な構造的収斂 ― ジョセフ・スミスのキング・フォレット説教(1844年)、ロレンゾ・スノーの対句('as man now is, God once was; as God now is, man may be')、複数のエロヒムと昇栄の教義 ― この読解に最も近い主流宗教上の並行例"
-distinguished_from = "従来のキリスト教とユダヤ教の一神教。従来の多神教。宇宙的多元論(居住世界の複数性、別個の概念)。単一神教(他の神々の上に立つ一柱の至高神)。様態論的モナルキア主義(複数の様態をとる一柱の神)。汎神論"
-status_in_source_material = "十分に記録されている。鍵となるヤハウェの箇所はラエルの原典書籍全体に分布しており、詳細なヘブライ語の釈義はコーパスの年表の資料で展開されている"
-principal_text = "*Message from the Designers*(*Elohim* を教会が単数形で表したことについての「最初の誤り」の一節)。*The Book Which Tells the Truth*(1974年、創世記1章の定式化)。詳細なヘブライ語の釈義についてはコーパスの年表の章(山羊座から魚座まで)。補完的な資料としてジャン・サンディの著作"
+rows = [
+    ["type", "基礎的な解釈概念。ヘブライ語聖書とより広い神話の伝統は、唯一の至高神ではなく複数の神的存在を描いている、というコーパスの立場"],
+    ["basic_premise", "ヘブライ語聖書とより広い宗教的・神話的記録は、唯一の至高の神ではなく多くの神的存在を描いている。この枠組みは、この複数性を、実在した複数の創造者たち(エロヒム)の保存された記憶として読む"],
+    ["principal_evidence", "*Elohim* は形の上で複数形である。複数形の動詞(*na'aseh adam*、「われわれは人を造ろう」、創世記1:26)。複数形の所有表現(*be-tzalmenu*、「われわれのかたちに」)。複数形の自称(*ke-achad mimenu*、「われわれのひとりのように」、創世記3:22)。*benei ha-Elohim*(「エロヒムの子ら」、創世記6章、ヨブ記1–2章、詩編82編)。そして列王記上22章、ヨブ記1–2章、イザヤ書6章、詩編82編の神的会議の場面"],
+    ["the_first_mistake", "ラエルの原典におけるヤハウェの言葉:「それは、創造者たちを指す語エロヒムを、単数形の語である神に置き換えた。実際にはエロヒムはヘブライ語でエロハの複数形であるにもかかわらず。こうして教会は、創造者たちを単一の不可解な神へと変えてしまった。」"],
+    ["relationship_to_cosmic_chain", "この複数性は記述的であるだけでなく動的でもある:宇宙の連鎖を通じて、人類はそれ自体が未来の創造者として読まれる ― 「創造された者たちは、創造者たちが創造されたのと同じように、創造者となる」 ― したがってこの読解は、神的存在がいくつ存在するかだけでなく、人類が何になりうるかをも名指す"],
+    ["mormon_lds_alignment", "モルモン教(末日聖徒)の神学との緊密な構造的収斂 ― ジョセフ・スミスのキング・フォレット説教(1844年)、ロレンゾ・スノーの対句('as man now is, God once was; as God now is, man may be')、複数のエロヒムと昇栄の教義 ― この読解に最も近い主流宗教上の並行例"],
+    ["distinguished_from", "従来のキリスト教とユダヤ教の一神教。従来の多神教。宇宙的多元論(居住世界の複数性、別個の概念)。単一神教(他の神々の上に立つ一柱の至高神)。様態論的モナルキア主義(複数の様態をとる一柱の神)。汎神論"],
+    ["status_in_source_material", "十分に記録されている。鍵となるヤハウェの箇所はラエルの原典書籍全体に分布しており、詳細なヘブライ語の釈義はコーパスの年表の資料で展開されている"],
+    ["principal_text", "*Message from the Designers*(*Elohim* を教会が単数形で表したことについての「最初の誤り」の一節)。*The Book Which Tells the Truth*(1974年、創世記1章の定式化)。詳細なヘブライ語の釈義についてはコーパスの年表の章(山羊座から魚座まで)。補完的な資料としてジャン・サンディの著作"],
+]
 +++
 
 **Plurality of Gods** is the Wheel of Heaven reading that the
@@ -42,19 +44,19 @@ and mythological traditions — describes *many* divine beings rather than one
 supreme deity. The reading rests on a philological fact the standard English
 translation hides: the word rendered "God" through most of
 [Genesis](../genesis/) is *Elohim* (Hebrew אֱלֹהִים), and *Elohim* is
-plural in form — the plural of the singular *Eloah*. {% claim(type="framework", id="woh-claim-0009") %}Wheel of Heaven takes
+plural in form — the plural of the singular *Eloah*. {% <claim type="framework" id="woh-claim-0009"> %}Wheel of Heaven takes
 that plural at face value: the beings the text names *Elohim* are the actual,
 embodied [Elohim](../elohim/), a physical creator civilization, not one
-incomprehensible abstraction.{% end %}
+incomprehensible abstraction.{% </claim> %}
 
 Read this way, the plurality is not a residue to be explained away but the
 plainest datum in the text. The framework's specific contribution is to say what
 the plural refers to: not a pantheon of imagined gods, and not a poetic flourish
 of majesty, but the memory of the real makers — the plural teams that carried out
-the creation project the Genesis account compresses. {% claim(type="speculative", id="woh-claim-0011") %}The later Christian and
+the creation project the Genesis account compresses. {% <claim type="speculative" id="woh-claim-0011"> %}The later Christian and
 Jewish habit of collapsing *Elohim* into a singular "God" is, on this reading,
 the point at which the record of a plurality of creators hardened into the
-doctrine of one supreme being.{% end %}
+doctrine of one supreme being.{% </claim> %}
 
 ## A plural name
 
@@ -133,7 +135,7 @@ Yahweh's own articulation:
 > term God, whereas in fact Elohim in Hebrew is the plural of Eloha. In this way,
 > the Church transformed the creators into a single incomprehensible God."
 
-The mechanism was gradual and cumulative. The {% wiki(slug="septuagint") %}Septuagint{% end %} rendered *Elohim* with
+The mechanism was gradual and cumulative. The {% <wiki slug="septuagint"> %}Septuagint{% </wiki> %} rendered *Elohim* with
 the Greek *Theos*, the Vulgate with the Latin *Deus*, and the vernacular Bibles
 that followed with "God," "Dieu," "Gott," "Dios." Each step was defensible on its
 own terms; together they effaced a company of named, embodied makers into one
@@ -175,7 +177,7 @@ distributed patterns in the history of religion, and the framework reads its
 recurrence as meaningful without flattening the traditions into one another.
 
 The Mesopotamian record is the closest neighbour: the high triad of Anu, Enlil,
-and Ea presides over the broader assembly of the {% wiki(slug="anunnaki") %}Anunnaki{% end %}, and the councils of
+and Ea presides over the broader assembly of the {% <wiki slug="anunnaki"> %}Anunnaki{% </wiki> %}, and the councils of
 the *Enuma Elish* and *Atrahasis* deliberate over creation and flood much as the
 Hebrew council deliberates over Ahab or Sodom. Egypt orders its gods into the
 Heliopolitan Ennead and the Hermopolitan Ogdoad; Greece into the Olympian twelve,

@@ -25,29 +25,31 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Événement narratif ; la frappe du Conseil, à la fin de l'ère du Taureau, contre un mouvement humain organisé de vengeance dans les villes de la Plaine"
-chronology = "Fin de l'ère du Taureau (située par convention vers 2 000–1 800 av. J.-C. dans la chronologie abrahamique) ; environ 2 500 à 3 000 ans après l'intervention de Babel ; du vivant d'Abraham"
-location = "Les villes de la Plaine — Sodome (סְדֹם), Gomorrhe (עֲמֹרָה) et les villes supplémentaires d'Adma, Tseboïm et Tsoar — dans la basse vallée du Jourdain, au sud du Levant ; le site principal correspond au bassin actuel de la mer Morte"
-participants_council_side = "Le Conseil des Éternels du monde d'origine, qui surveillait la situation par observation à distance ; deux éclaireurs du Conseil (les « deux anges » de Genèse 19:1) envoyés pour vérifier la menace ; le personnel du Conseil qui exécuta la frappe"
-participants_human_side = "La population de Sodome et Gomorrhe — descendants de l'élite scientifique dispersée après Babel, qui avaient rassemblé de nouveau des connaissances durant le long calme ; Lot et sa famille immédiate (le neveu d'Abraham, jugé étranger au mouvement et digne d'être préservé)"
-abraham_role = "Témoin et intercesseur ; la conversation de Mamré (Genèse 18) conserve sa négociation sur le seuil de justes requis ; ce seuil ne pouvant être atteint, la frappe fut autorisée, et son neveu Lot fut extrait au préalable"
-purpose_of_the_rebellion = "Une vengeance organisée : un plan mené par des humains pour renverser par la force la politique d'endiguement du Conseil, en s'appuyant sur des connaissances scientifiques sauvées et accumulées de nouveau durant le long calme entre Babel et Sodome"
-council_intervention = "(1) reconnaissance par deux éclaireurs munis d'un équipement personnel (l'« arme atomique de poche » de la source) ; (2) extraction de la petite population digne d'être préservée (Lot et sa famille) ; (3) une frappe atomique ciblée sur les villes de la Plaine ; (4) la transformation géologique du bassin de la mer Morte"
-physical_signature = "Le bassin de la mer Morte : un lac terminal hypersalin situé à environ 430 mètres sous le niveau de la mer, environ dix fois plus salé que l'eau de mer, impropre à la vie aquatique normale ; prédominance du chlorure de magnésium ; concentrations anormales de métaux lourds ; étendues de sel stériles alentour"
-operational_consequence = "La réduction de la lignée d'Éden à « un état très primitif » par la perte de sa classe instruite ; le passage de la phase de redressement d'après Babel à la rechute d'après Sodome ; l'inversion du symbolisme du Serpent, de positif en négatif, qui alimenta l'assimilation ultérieure du Diable, de Lucifer et du Serpent"
-distinguished_from = "L'intervention de Babel (une ouverture de paix antérieure, dispersée, et non une rébellion réprimée) ; le Déluge (une frappe bien antérieure, à l'échelle planétaire) ; le récit plus large de la Théomachie (dont Sodome est une phase de la fin de l'ère du Taureau) ; la lecture conventionnelle du « péché de Sodome » (le cadre y lit une rébellion politico-militaire, et non une déviance sexuelle)"
-status_in_source_material = "Documenté ; le principal passage de Yahvé figure dans la section « Sodome et Gomorrhe » du *Livre qui dit la vérité*"
-principal_text = "*Le Livre qui dit la vérité* (1974), section « Sodome et Gomorrhe » (le principal passage de Yahvé) ; *timeline.epub*, chapitre sur l'ère du Taureau, sections VI (« Les deux éclaireurs, la frappe et la mer Morte ») et VII (« L'oubli et la transformation du Serpent »)"
+rows = [
+    ["type", "Événement narratif ; la frappe du Conseil, à la fin de l'ère du Taureau, contre un mouvement humain organisé de vengeance dans les villes de la Plaine"],
+    ["chronology", "Fin de l'ère du Taureau (située par convention vers 2 000–1 800 av. J.-C. dans la chronologie abrahamique) ; environ 2 500 à 3 000 ans après l'intervention de Babel ; du vivant d'Abraham"],
+    ["location", "Les villes de la Plaine — Sodome (סְדֹם), Gomorrhe (עֲמֹרָה) et les villes supplémentaires d'Adma, Tseboïm et Tsoar — dans la basse vallée du Jourdain, au sud du Levant ; le site principal correspond au bassin actuel de la mer Morte"],
+    ["participants_council_side", "Le Conseil des Éternels du monde d'origine, qui surveillait la situation par observation à distance ; deux éclaireurs du Conseil (les « deux anges » de Genèse 19:1) envoyés pour vérifier la menace ; le personnel du Conseil qui exécuta la frappe"],
+    ["participants_human_side", "La population de Sodome et Gomorrhe — descendants de l'élite scientifique dispersée après Babel, qui avaient rassemblé de nouveau des connaissances durant le long calme ; Lot et sa famille immédiate (le neveu d'Abraham, jugé étranger au mouvement et digne d'être préservé)"],
+    ["abraham_role", "Témoin et intercesseur ; la conversation de Mamré (Genèse 18) conserve sa négociation sur le seuil de justes requis ; ce seuil ne pouvant être atteint, la frappe fut autorisée, et son neveu Lot fut extrait au préalable"],
+    ["purpose_of_the_rebellion", "Une vengeance organisée : un plan mené par des humains pour renverser par la force la politique d'endiguement du Conseil, en s'appuyant sur des connaissances scientifiques sauvées et accumulées de nouveau durant le long calme entre Babel et Sodome"],
+    ["council_intervention", "(1) reconnaissance par deux éclaireurs munis d'un équipement personnel (l'« arme atomique de poche » de la source) ; (2) extraction de la petite population digne d'être préservée (Lot et sa famille) ; (3) une frappe atomique ciblée sur les villes de la Plaine ; (4) la transformation géologique du bassin de la mer Morte"],
+    ["physical_signature", "Le bassin de la mer Morte : un lac terminal hypersalin situé à environ 430 mètres sous le niveau de la mer, environ dix fois plus salé que l'eau de mer, impropre à la vie aquatique normale ; prédominance du chlorure de magnésium ; concentrations anormales de métaux lourds ; étendues de sel stériles alentour"],
+    ["operational_consequence", "La réduction de la lignée d'Éden à « un état très primitif » par la perte de sa classe instruite ; le passage de la phase de redressement d'après Babel à la rechute d'après Sodome ; l'inversion du symbolisme du Serpent, de positif en négatif, qui alimenta l'assimilation ultérieure du Diable, de Lucifer et du Serpent"],
+    ["distinguished_from", "L'intervention de Babel (une ouverture de paix antérieure, dispersée, et non une rébellion réprimée) ; le Déluge (une frappe bien antérieure, à l'échelle planétaire) ; le récit plus large de la Théomachie (dont Sodome est une phase de la fin de l'ère du Taureau) ; la lecture conventionnelle du « péché de Sodome » (le cadre y lit une rébellion politico-militaire, et non une déviance sexuelle)"],
+    ["status_in_source_material", "Documenté ; le principal passage de Yahvé figure dans la section « Sodome et Gomorrhe » du *Livre qui dit la vérité*"],
+    ["principal_text", "*Le Livre qui dit la vérité* (1974), section « Sodome et Gomorrhe » (le principal passage de Yahvé) ; *timeline.epub*, chapitre sur l'ère du Taureau, sections VI (« Les deux éclaireurs, la frappe et la mer Morte ») et VII (« L'oubli et la transformation du Serpent »)"],
+]
 +++
 
 **Sodom and Gomorrah** (Hebrew: סְדֹם וַעֲמֹרָה, *Sedom va-Amorah*) is the
 destruction of the Cities of the Plain recorded in [Genesis](../genesis/) 18–19.
-{% claim(type="framework", id="woh-claim-0062") %}In the Wheel of Heaven framework it is read as a targeted strike by the
+{% <claim type="framework" id="woh-claim-0062"> %}In the Wheel of Heaven framework it is read as a targeted strike by the
 home-world [Council of the Eternals](../council-of-the-eternals/) against an
 organized human vengeance movement: the descendants of the [Babel](../babel/)-era
 scientific elite, who had regathered forbidden knowledge at the Cities of the
 Plain and were preparing an expedition against the creators who had earlier tried
-to destroy them.{% end %} Structurally the event echoes the [Great Flood](../great-flood/)
+to destroy them.{% </claim> %} Structurally the event echoes the [Great Flood](../great-flood/)
 but on a tactical scale — a localized strike on a single rebel centre rather than
 a planetary reset — with [Abraham](../abraham/) interceding beforehand and his
 nephew Lot extracted before the blow fell. On this reading the "two angels" of

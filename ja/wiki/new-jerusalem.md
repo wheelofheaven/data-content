@@ -25,14 +25,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "エロヒムの正式な帰還を迎えるために建てられる水瓶座の時代の建造物。エロヒムと人類の公然たる接触の拠点"
-three_term_identification = "新エルサレム(キリスト教黙示文学での名称)。第三神殿(ユダヤ史上の名称)。大使館(実務上の名称)― 一つの建物を指す三つの名称"
-principal_source = "*Extra-Terrestrials Took Me to Their Planet*(ヴォリロン、1975年)、「To the People of Israel」。*Let Us Welcome the Extra-Terrestrials*(1979年)。*Message from the Designers*(2005年)"
-biblical_prefigurations = "エゼキエル書47:1-2(神殿の敷居から流れ出る水)。使徒言行録15:16(ダビデの幕屋を建て直す)。ヨハネの黙示録21:1-3(降りてくる新エルサレム)"
-original_location_preference = "イスラエル、エルサレムの近く ― 原初のエデン計画が行われた場所"
-relocation_authorization = "1997年12月13日のヤハウェからのメッセージ ― イスラエルの拒否を受けて、あらゆる国に治外法権の地位を求めることを認めた。イスラエルには「最後の機会」としての選択肢が残される"
-distinguished_from = "大使館(実務上の仕様、別項目)。第三神殿(ユダヤ史上の継承、別項目)。歴史上の第一神殿と第二神殿"
-status_in_framework = "水瓶座の時代の基礎となる建造物。この時代の変革がそこから放射されるべき実務上の中心"
+rows = [
+    ["type", "エロヒムの正式な帰還を迎えるために建てられる水瓶座の時代の建造物。エロヒムと人類の公然たる接触の拠点"],
+    ["three_term_identification", "新エルサレム(キリスト教黙示文学での名称)。第三神殿(ユダヤ史上の名称)。大使館(実務上の名称)― 一つの建物を指す三つの名称"],
+    ["principal_source", "*Extra-Terrestrials Took Me to Their Planet*(ヴォリロン、1975年)、「To the People of Israel」。*Let Us Welcome the Extra-Terrestrials*(1979年)。*Message from the Designers*(2005年)"],
+    ["biblical_prefigurations", "エゼキエル書47:1-2(神殿の敷居から流れ出る水)。使徒言行録15:16(ダビデの幕屋を建て直す)。ヨハネの黙示録21:1-3(降りてくる新エルサレム)"],
+    ["original_location_preference", "イスラエル、エルサレムの近く ― 原初のエデン計画が行われた場所"],
+    ["relocation_authorization", "1997年12月13日のヤハウェからのメッセージ ― イスラエルの拒否を受けて、あらゆる国に治外法権の地位を求めることを認めた。イスラエルには「最後の機会」としての選択肢が残される"],
+    ["distinguished_from", "大使館(実務上の仕様、別項目)。第三神殿(ユダヤ史上の継承、別項目)。歴史上の第一神殿と第二神殿"],
+    ["status_in_framework", "水瓶座の時代の基礎となる建造物。この時代の変革がそこから放射されるべき実務上の中心"],
+]
 +++
 
 **New Jerusalem** is, in the Wheel of Heaven framework, one of three names — alongside
@@ -208,10 +210,10 @@ accept the identification of a Raëlian Embassy with Ezekiel's Third Temple, whi
 to belong to the messianic age rather than to a diplomatic residence in an unnamed
 country.
 
-The corpus does not dispute that these are the consensus positions. {% claim(type="framework", id="woh-claim-0016") %}It presents the
+The corpus does not dispute that these are the consensus positions. {% <claim type="framework" id="woh-claim-0016"> %}It presents the
 immanent, physical reading — the descending city as the Embassy, the Elohim's return as
 the event Revelation 21 preserves — as the framework's own: a claim explicit in the
-Raëlian canon and foreign to the scholarship.{% end %} The two readings are left standing beside
+Raëlian canon and foreign to the scholarship.{% </claim> %} The two readings are left standing beside
 each other. The corpus's reading does not require dismissing the mainstream symbolic or
 eschatological interpretation; it adds a reading the mainstream does not make, and is
 honest that the addition rests on the canon rather than on academic agreement.

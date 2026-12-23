@@ -25,15 +25,17 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Интерпретативная традиция / методологическая категория, предполагающая инопланетное влияние на доисторическое и древнее развитие человечества"
-principal_period = "Современная формулировка: с 1950-х годов по настоящее время; более широкие предшественники — оккультная традиция конца XIX века и более ранние спекулятивные построения"
-core_proposition = "Внеземные существа посещали Землю в доисторическом или древнем прошлом и повлияли на культурное, религиозное и технологическое развитие человечества"
-candidate_evidence = "Аномальные древние памятники; межкультурные мифологические мотивы существ, спускающихся с неба; развитые досовременные астрономические знания; религиозные тексты о небесных встречах; структурное сходство мифологий по всему миру"
-principal_proponents = "Эрих фон Дэникен (популяризатор); Захария Ситчин (шумерско-ануннакская рамка); Жан Сенди (главная фигура влияния на корпус); Мауро Бильино (современная текстуально-филологическая работа); Пол Энтони Уоллис; Роберт Темпл; Робер Шарру; Дэвид Хэтчер Чилдресс; Джорджо Цукалос; Ллойд Пай; другие"
-mainstream_status = "Отвергается как псевдонаука общепринятой археологией, историей религий и скептической наукой; главная академически-скептическая полемика — у Федера, Колавито и других"
-corpus_positioning = "Рамка Wheel of Heaven действует внутри более широкой традиции, методологически расходясь с ней: опора на исходные тексты Ворильона вместо спекулятивного толкования; синтез Сенди и Ворильона; интеграция прецессионной рамки «Мельницы Гамлета»; дисциплинированная методология эпистемического плюрализма"
-distinguished_from = "Общепринятая археология и история религий (рассматривающие культурное развитие человечества как автономное); традиция контактёров НЛО в узком смысле (сосредоточенная на современном, а не древнем контакте); научная фантастика (откровенно вымышленная); различные оккультные и эзотерические традиции (действующие в иных теоретических рамках)"
-status_in_framework = "Более широкая интерпретационная традиция, в которой работает корпус; корпус — осознающий себя член этого семейства, отличающийся от него методом и содержанием; ключевая категория для определения места рамки в современном интеллектуальном ландшафте"
+rows = [
+    ["type", "Интерпретативная традиция / методологическая категория, предполагающая инопланетное влияние на доисторическое и древнее развитие человечества"],
+    ["principal_period", "Современная формулировка: с 1950-х годов по настоящее время; более широкие предшественники — оккультная традиция конца XIX века и более ранние спекулятивные построения"],
+    ["core_proposition", "Внеземные существа посещали Землю в доисторическом или древнем прошлом и повлияли на культурное, религиозное и технологическое развитие человечества"],
+    ["candidate_evidence", "Аномальные древние памятники; межкультурные мифологические мотивы существ, спускающихся с неба; развитые досовременные астрономические знания; религиозные тексты о небесных встречах; структурное сходство мифологий по всему миру"],
+    ["principal_proponents", "Эрих фон Дэникен (популяризатор); Захария Ситчин (шумерско-ануннакская рамка); Жан Сенди (главная фигура влияния на корпус); Мауро Бильино (современная текстуально-филологическая работа); Пол Энтони Уоллис; Роберт Темпл; Робер Шарру; Дэвид Хэтчер Чилдресс; Джорджо Цукалос; Ллойд Пай; другие"],
+    ["mainstream_status", "Отвергается как псевдонаука общепринятой археологией, историей религий и скептической наукой; главная академически-скептическая полемика — у Федера, Колавито и других"],
+    ["corpus_positioning", "Рамка Wheel of Heaven действует внутри более широкой традиции, методологически расходясь с ней: опора на исходные тексты Ворильона вместо спекулятивного толкования; синтез Сенди и Ворильона; интеграция прецессионной рамки «Мельницы Гамлета»; дисциплинированная методология эпистемического плюрализма"],
+    ["distinguished_from", "Общепринятая археология и история религий (рассматривающие культурное развитие человечества как автономное); традиция контактёров НЛО в узком смысле (сосредоточенная на современном, а не древнем контакте); научная фантастика (откровенно вымышленная); различные оккультные и эзотерические традиции (действующие в иных теоретических рамках)"],
+    ["status_in_framework", "Более широкая интерпретационная традиция, в которой работает корпус; корпус — осознающий себя член этого семейства, отличающийся от него методом и содержанием; ключевая категория для определения места рамки в современном интеллектуальном ландшафте"],
+]
 +++
 
 **The ancient astronaut hypothesis** — also called the paleocontact hypothesis,
@@ -51,8 +53,8 @@ But where much of the field proceeds by speculative interpretation of ancient
 evidence, the corpus grounds its reading in the [Raëlian](../raelism/) canon — the
 contact account [Claude Vorilhon (Raël)](../rael/) reported in 1973 — and in the
 earlier, more disciplined work of [Jean Sendy](/wiki/jean-sendy/); and it is careful
-to distinguish its own position from the better-known reconstructions of {% wiki(slug="erich-von-daniken") %}Erich von
-Däniken{% end %} and {% wiki(slug="zecharia-sitchin") %}Zecharia Sitchin{% end %}. It should be said plainly at the outset that the
+to distinguish its own position from the better-known reconstructions of {% <wiki slug="erich-von-daniken"> %}Erich von
+Däniken{% </wiki> %} and {% <wiki slug="zecharia-sitchin"> %}Zecharia Sitchin{% </wiki> %}. It should be said plainly at the outset that the
 field as a whole is rejected by mainstream archaeology and the academic study of
 religion, which regard it as pseudoscience. The corpus shares many of those
 disciplines' specific objections while parting company on the underlying question
@@ -112,7 +114,7 @@ both matter disproportionately to Wheel of Heaven, for reasons given below.
 **Sitchin and the elaboration of the system.** Zecharia Sitchin's *The 12th
 Planet* (1976) and the twelve-volume *Earth Chronicles* that followed gave the
 field its most detailed single reconstruction: a planet "Nibiru" on a 3,600-year
-orbit, and the Sumerian {% wiki(slug="anunnaki") %}Anunnaki{% end %} as its inhabitants, who — on Sitchin's reading —
+orbit, and the Sumerian {% <wiki slug="anunnaki"> %}Anunnaki{% </wiki> %} as its inhabitants, who — on Sitchin's reading —
 engineered humanity as a labour force to mine gold. In the same year Robert
 Temple's *The Sirius Mystery* argued that the Dogon of Mali preserved knowledge of
 the companion star Sirius B that they could not have obtained unaided.
@@ -226,8 +228,8 @@ Heaven reading, the differences are worth stating directly. In the corpus:
 - the primary text is the Hebrew Bible, with the Sumerian material read as a
   parallel witness, where Sitchin gives the Sumerian sources priority.
 
-{% claim(type="framework", id="woh-claim-0001") %}On one point the corpus does stand with the field generally: it holds, as a canon
-claim, that the Sumerian Anunnaki and the biblical Elohim name the same creators.{% end %}
+{% <claim type="framework" id="woh-claim-0001"> %}On one point the corpus does stand with the field generally: it holds, as a canon
+claim, that the Sumerian Anunnaki and the biblical Elohim name the same creators.{% </claim> %}
 What it rejects is Sitchin's particular reconstruction of who those creators were
 and why they came. The disagreement is over interpretation, not over identity.
 

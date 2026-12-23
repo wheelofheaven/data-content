@@ -23,14 +23,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "年代計量單位；歲差大年的十二分之一"
-duration_modern = "約 2,147.6 年（25,771.5 年 ÷ 12，依據現代天文學每年約 50.29 角秒的歲差速率）"
-duration_traditional = "恰好 2,160 年（25,920 年 ÷ 12，依據占星傳統的大年）"
-component_units = "1 大月 = 黃道歲差 30°；12 大月 = 1 大年（完整的歲差週期）；30 大日 = 1 大月（其中 1 大日 = 72 年 ≈ 人的一生）"
-zodiacal_correspondence = "每一個大月對應春分點位於十二黃道星座之一內的時期；當前的時代正處於雙魚座與水瓶座之間的過渡期"
-mathematical_properties = "傳統數字 25,920 可分解為 2⁶ × 3⁴ × 5 = 64 × 405 = 60 × 432 = 360 × 72；大月數字 2,160 可分解為 2⁴ × 3³ × 5；兩個數字都具有可觀的整除性質，這說明了它們何以在跨文化宇宙論傳統中如此顯著"
-cross_cultural_preservation = "25,920／2,160／432 的數字結構出現在印度教的 *yuga* 算術中（迦利時代 = 432,000 年 = 以角秒計量之歲差大年的 1/3）、巴比倫的六十進制數字學、柏拉圖傳統的 Magnus Annus，以及其他跨文化宇宙論體系中"
-framework_significance = "本文集的主要年代單位；歲差大月提供了有結構的時間框架，耶洛因計畫與更廣的先知紀錄皆在其中定年"
+rows = [
+    ["type", "年代計量單位；歲差大年的十二分之一"],
+    ["duration_modern", "約 2,147.6 年（25,771.5 年 ÷ 12，依據現代天文學每年約 50.29 角秒的歲差速率）"],
+    ["duration_traditional", "恰好 2,160 年（25,920 年 ÷ 12，依據占星傳統的大年）"],
+    ["component_units", "1 大月 = 黃道歲差 30°；12 大月 = 1 大年（完整的歲差週期）；30 大日 = 1 大月（其中 1 大日 = 72 年 ≈ 人的一生）"],
+    ["zodiacal_correspondence", "每一個大月對應春分點位於十二黃道星座之一內的時期；當前的時代正處於雙魚座與水瓶座之間的過渡期"],
+    ["mathematical_properties", "傳統數字 25,920 可分解為 2⁶ × 3⁴ × 5 = 64 × 405 = 60 × 432 = 360 × 72；大月數字 2,160 可分解為 2⁴ × 3³ × 5；兩個數字都具有可觀的整除性質，這說明了它們何以在跨文化宇宙論傳統中如此顯著"],
+    ["cross_cultural_preservation", "25,920／2,160／432 的數字結構出現在印度教的 *yuga* 算術中（迦利時代 = 432,000 年 = 以角秒計量之歲差大年的 1/3）、巴比倫的六十進制數字學、柏拉圖傳統的 Magnus Annus，以及其他跨文化宇宙論體系中"],
+    ["framework_significance", "本文集的主要年代單位；歲差大月提供了有結構的時間框架，耶洛因計畫與更廣的先知紀錄皆在其中定年"],
+]
 +++
 
 The **Great Month** is the unit of chronological measurement corresponding to **one-twelfth of the precessional Great Year** — the period required for the vernal equinox point to traverse 30° (one zodiacal sign) along the ecliptic at the precessional rate. The unit is also known as the **Astrological Age**, the **Precessional Month**, or the **World Age**, and constitutes the principal chronological building block on which the Wheel of Heaven corpus's broader temporal framework depends.
@@ -91,7 +93,7 @@ $$
 2,160 = 2^4 \times 3^3 \times 5 = 30 \times 72 = 12 \times 180 = 6 \times 360 = 60 \times 36
 $$
 
-{% claim(type="framework", id="woh-claim-0003") %}The corpus's broader work uses the traditional 25,920 / 2,160 figures as the primary reckoning while acknowledging the modern astronomical 25,771.5 / 2,147.6 figures as the contemporary empirical measurement.{% end %} The choice between the two does not substantially affect the corpus's chronological framework — the difference of approximately 12 years per Great Month is well within the inherent uncertainty of the Age-boundary definitions.
+{% <claim type="framework" id="woh-claim-0003"> %}The corpus's broader work uses the traditional 25,920 / 2,160 figures as the primary reckoning while acknowledging the modern astronomical 25,771.5 / 2,147.6 figures as the contemporary empirical measurement.{% </claim> %} The choice between the two does not substantially affect the corpus's chronological framework — the difference of approximately 12 years per Great Month is well within the inherent uncertainty of the Age-boundary definitions.
 
 ### The Great Day
 

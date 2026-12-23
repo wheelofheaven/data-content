@@ -29,18 +29,20 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Prophète hébreu"
-hebrew = "<span class=\"hebrew\">אֵלִיָּהוּ</span> *Eliyyahu*"
-period = "Milieu du IXe siècle AEC, sous le règne du roi Achab d'Israël (v. 874–853 AEC)"
-precessional_age = "Ère du Bélier (le comput du corpus place la période mosaïque et la période prophétique hébraïque dans l'Ère du Bélier, v. 2065 AEC à 95 AEC)"
-homeland = "Tishbé en Galaad (à l'est du Jourdain, sur le territoire de la demi-tribu de Manassé)"
-principal_biblical_sources = "1 Rois 17–19, 21 ; 2 Rois 1–2"
-key_episodes = "La prophétie de la sécheresse contre Achab ; le torrent de Kerith ; la veuve de Sarepta (résurrection de son fils) ; le défi du mont Carmel contre les prophètes de Baal ; la théophanie de l'Horeb (« murmure doux et léger ») ; la vigne de Naboth ; la destruction des chefs de cinquante et de leurs hommes ; l'enlèvement dans le char de feu ; la transmission du manteau à Élisée"
-ascension = "2 Rois 2:11 — enlevé au ciel dans un tourbillon, un char de feu et des chevaux de feu le séparant d'Élisée"
-return_prophecy = "Malachie 4:5 — « Je vous enverrai Élie, le prophète, avant que vienne le jour de YHWH, grand et redoutable »"
-new_testament_identification = "Matthieu 11:14, 17:10–13 — Jean le Baptiste identifié comme « l'Élie qui doit venir » ; Matthieu 17:1–8 — Élie apparaît avec Moïse lors de la Transfiguration"
-later_tradition = "La coupe d'Élie au séder de Pessah ; le siège d'Élie à chaque brit milah ; identifié à al-Khidr dans la tradition islamique ; l'ordre catholique des Carmes fait remonter son origine aux prophètes du mont Carmel"
-framework_significance = "Plusieurs événements de contact opérationnel documentés dans les récits d'Élie, notamment l'enlèvement dans le char de feu (le récit d'engin aérien le plus explicite de la Bible hébraïque après Ézéchiel 1), la théophanie de l'Horeb, l'intervention du mont Carmel et l'épisode de l'ange qui nourrit Élie en route vers l'Horeb"
+rows = [
+    ["type", "Prophète hébreu"],
+    ["hebrew", "<span class=\"hebrew\">אֵלִיָּהוּ</span> *Eliyyahu*"],
+    ["period", "Milieu du IXe siècle AEC, sous le règne du roi Achab d'Israël (v. 874–853 AEC)"],
+    ["precessional_age", "Ère du Bélier (le comput du corpus place la période mosaïque et la période prophétique hébraïque dans l'Ère du Bélier, v. 2065 AEC à 95 AEC)"],
+    ["homeland", "Tishbé en Galaad (à l'est du Jourdain, sur le territoire de la demi-tribu de Manassé)"],
+    ["principal_biblical_sources", "1 Rois 17–19, 21 ; 2 Rois 1–2"],
+    ["key_episodes", "La prophétie de la sécheresse contre Achab ; le torrent de Kerith ; la veuve de Sarepta (résurrection de son fils) ; le défi du mont Carmel contre les prophètes de Baal ; la théophanie de l'Horeb (« murmure doux et léger ») ; la vigne de Naboth ; la destruction des chefs de cinquante et de leurs hommes ; l'enlèvement dans le char de feu ; la transmission du manteau à Élisée"],
+    ["ascension", "2 Rois 2:11 — enlevé au ciel dans un tourbillon, un char de feu et des chevaux de feu le séparant d'Élisée"],
+    ["return_prophecy", "Malachie 4:5 — « Je vous enverrai Élie, le prophète, avant que vienne le jour de YHWH, grand et redoutable »"],
+    ["new_testament_identification", "Matthieu 11:14, 17:10–13 — Jean le Baptiste identifié comme « l'Élie qui doit venir » ; Matthieu 17:1–8 — Élie apparaît avec Moïse lors de la Transfiguration"],
+    ["later_tradition", "La coupe d'Élie au séder de Pessah ; le siège d'Élie à chaque brit milah ; identifié à al-Khidr dans la tradition islamique ; l'ordre catholique des Carmes fait remonter son origine aux prophètes du mont Carmel"],
+    ["framework_significance", "Plusieurs événements de contact opérationnel documentés dans les récits d'Élie, notamment l'enlèvement dans le char de feu (le récit d'engin aérien le plus explicite de la Bible hébraïque après Ézéchiel 1), la théophanie de l'Horeb, l'intervention du mont Carmel et l'épisode de l'ange qui nourrit Élie en route vers l'Horeb"],
+]
 +++
 
 **Elijah** (Hebrew <span class="hebrew">אֵלִיָּהוּ</span>, *Eliyyahu*, conventionally Latinised as *Elias*; Arabic *Ilyās*) is one of the most theologically significant prophets of the Hebrew Bible. Active in the northern Kingdom of Israel during the reign of **King Ahab** (c. 874–853 BCE) and his son Ahaziah (c. 853–852 BCE), Elijah is depicted in 1 Kings 17–19 and 21 and in 2 Kings 1–2 as the principal prophetic opponent of Ahab's Tyrian queen **Jezebel** and her promotion of the Baal cult in northern Israel. He is best known for the **Mount Carmel contest** against the prophets of Baal (1 Kings 18), the **Horeb theophany** of the "still small voice" (1 Kings 19), and his **translation into the heavens in a chariot of fire** (2 Kings 2:11) — the latter making Elijah, alongside Enoch (Genesis 5:24), one of only two figures in the Hebrew Bible whom the canonical text describes as having been taken up without experiencing death. Elijah is also the figure whose prophesied return (Malachi 4:5) became central to subsequent Jewish messianic expectation and whom the New Testament Gospels identify with John the Baptist (Matthew 11:14, 17:10–13).
@@ -128,7 +130,7 @@ In **Carmelite Catholic tradition**, the religious order founded on Mount Carmel
 
 ## In the Wheel of Heaven framework
 
-{% claim(type="framework", id="woh-claim-0038") %}The framework reads the Elijah narrative as preserving multiple operational contact events with the Elohim.{% end %} The principal Vorilhon source-material discussion of Elijah occurs in chapter 3 of *Le Livre qui dit la vérité* ("Watching Over the Chosen People"), with the chapter titled "Elijah The Messenger" — the framework-relevant identification of Elijah as a *mal'akh*-type messenger figure, parallel to the operational reading of the *mal'akh* / *angelos* / "angel" vocabulary developed elsewhere in the corpus.
+{% <claim type="framework" id="woh-claim-0038"> %}The framework reads the Elijah narrative as preserving multiple operational contact events with the Elohim.{% </claim> %} The principal Vorilhon source-material discussion of Elijah occurs in chapter 3 of *Le Livre qui dit la vérité* ("Watching Over the Chosen People"), with the chapter titled "Elijah The Messenger" — the framework-relevant identification of Elijah as a *mal'akh*-type messenger figure, parallel to the operational reading of the *mal'akh* / *angelos* / "angel" vocabulary developed elsewhere in the corpus.
 
 ### The Vorilhon source-material passages
 

@@ -27,14 +27,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "更广的先知框架中的一个功能类别；其使命在于为随后一位更核心人物铺路的先知与异象者"
-principal_source = "沿袭自圣经用法，而非雷尔派正典中的名称；文集通过具体人物（施洗约翰、巴孛、以利亚、十九世纪巴比教与巴哈伊的材料）以及纪年材料中关于双鱼座时代晚期为水瓶座时代接触所作准备的内容来讨论这一类别"
-biblical_grounding = "玛拉基书 3:1（「我要差遣我的使者在我前面预备道路」）；以赛亚书 40:3（「有人声喊着说：在旷野预备耶和华的路」）；玛拉基书 4:5-6（以利亚在耶和华的日子之前归来）；马可福音 1:2-3、马太福音 3:1-3、路加福音 3:1-6、约翰福音 1:6-8 与 1:19-28（施洗约翰作为耶稣的先驱）"
-core_corpus_articulation = "预备性而非开创性的先知；他们培育文化条件，使随后开创时代的使命得以被接受，正如施洗约翰为一世纪的犹太地预备迎接耶稣"
-principal_forerunners = "施洗约翰（耶稣的先驱）；巴孛（自称巴哈欧拉的先驱）；以利亚（希伯来圣经的先驱传统）"
-aquarian_age_preparation_focus = "文集解读为 1973 年 12 月所报告之接触的准备的十九、二十世纪铺垫：十九世纪的宗教创始人，作为比较材料来解读；神智学与神秘主义的复兴（布拉瓦茨基及其后继者）；二十世纪中叶的 UFO 接触者传统（亚当斯基、范塔塞尔、门格尔、弗赖）；以及科幻小说、太空竞赛与 1960 年代反主流文化所构成的更广背景"
-distinguished_from = "开创时代的先知（摩西、耶稣、雷尔）；耶洛因之前的创造者文明（见「宇宙之链」条目）；后期圣徒对前世存在中人物的「先驱」用法"
-status_in_framework = "先知制度中的一个预备性子类别；文集在各时代过渡中解读出的反复出现的模式，主要分量落在双鱼座时代晚期为水瓶座时代所作的准备上。这一类别是本项目的综合；雷尔派正典并不使用该术语。"
+rows = [
+    ["type", "更广的先知框架中的一个功能类别；其使命在于为随后一位更核心人物铺路的先知与异象者"],
+    ["principal_source", "沿袭自圣经用法，而非雷尔派正典中的名称；文集通过具体人物（施洗约翰、巴孛、以利亚、十九世纪巴比教与巴哈伊的材料）以及纪年材料中关于双鱼座时代晚期为水瓶座时代接触所作准备的内容来讨论这一类别"],
+    ["biblical_grounding", "玛拉基书 3:1（「我要差遣我的使者在我前面预备道路」）；以赛亚书 40:3（「有人声喊着说：在旷野预备耶和华的路」）；玛拉基书 4:5-6（以利亚在耶和华的日子之前归来）；马可福音 1:2-3、马太福音 3:1-3、路加福音 3:1-6、约翰福音 1:6-8 与 1:19-28（施洗约翰作为耶稣的先驱）"],
+    ["core_corpus_articulation", "预备性而非开创性的先知；他们培育文化条件，使随后开创时代的使命得以被接受，正如施洗约翰为一世纪的犹太地预备迎接耶稣"],
+    ["principal_forerunners", "施洗约翰（耶稣的先驱）；巴孛（自称巴哈欧拉的先驱）；以利亚（希伯来圣经的先驱传统）"],
+    ["aquarian_age_preparation_focus", "文集解读为 1973 年 12 月所报告之接触的准备的十九、二十世纪铺垫：十九世纪的宗教创始人，作为比较材料来解读；神智学与神秘主义的复兴（布拉瓦茨基及其后继者）；二十世纪中叶的 UFO 接触者传统（亚当斯基、范塔塞尔、门格尔、弗赖）；以及科幻小说、太空竞赛与 1960 年代反主流文化所构成的更广背景"],
+    ["distinguished_from", "开创时代的先知（摩西、耶稣、雷尔）；耶洛因之前的创造者文明（见「宇宙之链」条目）；后期圣徒对前世存在中人物的「先驱」用法"],
+    ["status_in_framework", "先知制度中的一个预备性子类别；文集在各时代过渡中解读出的反复出现的模式，主要分量落在双鱼座时代晚期为水瓶座时代所作的准备上。这一类别是本项目的综合；雷尔派正典并不使用该术语。"],
+]
 +++
 
 **Forerunners** are, in the Wheel of Heaven framework, the functional class of
@@ -46,10 +48,10 @@ pattern the framework draws from him runs in both directions: backward, through
 the Hebrew prophets who cultivated messianic expectation across the Aries age,
 and forward, through the nineteenth- and twentieth-century figures whose cultural
 groundwork the corpus reads as preparation for the Aquarian-age contact of 1973.
-{% claim(type="speculative", id="woh-claim-0052") %}Within the roughly forty-figure [prophet](../prophet/) lineage the framework
+{% <claim type="speculative" id="woh-claim-0052"> %}Within the roughly forty-figure [prophet](../prophet/) lineage the framework
 tracks, Forerunners are the preparatory sub-class — not the inaugurators of an
 age ([Moses](../moses/), [Jesus](../jesus/), [Raël](../rael/)) but the ones who
-make an inauguration receivable.{% end %}
+make an inauguration receivable.{% </claim> %}
 
 "Forerunner" is inherited vocabulary, not a term of the Raëlian canon. The source
 material does not use it; the corpus adopts it from the biblical-theological

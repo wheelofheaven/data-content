@@ -25,22 +25,24 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Cadre éthico-pratique ; le corrélat pratique de la cosmologie Infini–Cosmologie fractale–Terre vivante"
-basic_premise = "Dans toute situation, les choses doivent être pesées selon quatre niveaux — l'Infini, les Élohim, la société humaine et l'individu — tenus ensemble, avec l'amour comme constante"
-the_four_levels = "Niveau 1 : l'Infini (perspective cosmique) ; Niveau 2 : les Élohim (les créateurs) ; Niveau 3 : la société humaine (le collectif) ; Niveau 4 : l'individu (le sens personnel)"
-operational_character = "Multiperspectif, non hiérarchique — les quatre niveaux sont tenus simultanément, l'amour étant la constante qui les intègre"
-hierarchical_asymmetry = "Les niveaux n'ont pas le même poids : « Le plan le plus important est celui par rapport à l'infini, c'est par rapport à ce plan qu'il faut juger toutes choses » (ETTMTTP-3:6). L'Infini oriente les trois autres sans les supplanter"
-tension_resolution_function = "Each level addresses specific failure-modes the other levels can produce when isolated: Level 1 prevents anxious self-importance; Level 2 prevents nihilism; Level 3 prevents solipsism; Level 4 prevents collective-tyranny"
-position_in_framework = "Le versant éthico-pratique du groupe cosmologique (Infini, Cosmologie fractale, Effet de masse, Terre vivante) — la règle qui transforme cette cosmologie en orientation pour la vie"
-distinguished_from = "Les échelles de valeurs hiérarchiques (les valeurs supérieures l'emportent sur les inférieures) ; les *purushartha* hindous (quatre buts de la vie, et non quatre angles d'évaluation) ; les cercles de préoccupation stoïciens (élargissement de la portée, et non jugement à plusieurs niveaux) ; le calcul de l'altruisme efficace ; le cosmicisme lovecraftien (l'échelle cosmique lue comme désespoir)"
-status_in_source_material = "Énoncé directement par Yahvé dans la section « L'humanité » des « Clés », dans *Les extra-terrestres m'ont emmené sur leur planète* (1975), avec une reformulation niveau par niveau dans la FAQ du *Message donné par les extra-terrestres*"
-principal_text = "*Les extra-terrestres m'ont emmené sur leur planète* (1975), chapitre « Les clés », section « L'humanité » ; le passage « Quel est le but de la vie ? » dans *Le Message donné par les extra-terrestres*"
+rows = [
+    ["type", "Cadre éthico-pratique ; le corrélat pratique de la cosmologie Infini–Cosmologie fractale–Terre vivante"],
+    ["basic_premise", "Dans toute situation, les choses doivent être pesées selon quatre niveaux — l'Infini, les Élohim, la société humaine et l'individu — tenus ensemble, avec l'amour comme constante"],
+    ["the_four_levels", "Niveau 1 : l'Infini (perspective cosmique) ; Niveau 2 : les Élohim (les créateurs) ; Niveau 3 : la société humaine (le collectif) ; Niveau 4 : l'individu (le sens personnel)"],
+    ["operational_character", "Multiperspectif, non hiérarchique — les quatre niveaux sont tenus simultanément, l'amour étant la constante qui les intègre"],
+    ["hierarchical_asymmetry", "Les niveaux n'ont pas le même poids : « Le plan le plus important est celui par rapport à l'infini, c'est par rapport à ce plan qu'il faut juger toutes choses » (ETTMTTP-3:6). L'Infini oriente les trois autres sans les supplanter"],
+    ["tension_resolution_function", "Each level addresses specific failure-modes the other levels can produce when isolated: Level 1 prevents anxious self-importance; Level 2 prevents nihilism; Level 3 prevents solipsism; Level 4 prevents collective-tyranny"],
+    ["position_in_framework", "Le versant éthico-pratique du groupe cosmologique (Infini, Cosmologie fractale, Effet de masse, Terre vivante) — la règle qui transforme cette cosmologie en orientation pour la vie"],
+    ["distinguished_from", "Les échelles de valeurs hiérarchiques (les valeurs supérieures l'emportent sur les inférieures) ; les *purushartha* hindous (quatre buts de la vie, et non quatre angles d'évaluation) ; les cercles de préoccupation stoïciens (élargissement de la portée, et non jugement à plusieurs niveaux) ; le calcul de l'altruisme efficace ; le cosmicisme lovecraftien (l'échelle cosmique lue comme désespoir)"],
+    ["status_in_source_material", "Énoncé directement par Yahvé dans la section « L'humanité » des « Clés », dans *Les extra-terrestres m'ont emmené sur leur planète* (1975), avec une reformulation niveau par niveau dans la FAQ du *Message donné par les extra-terrestres*"],
+    ["principal_text", "*Les extra-terrestres m'ont emmené sur leur planète* (1975), chapitre « Les clés », section « L'humanité » ; le passage « Quel est le but de la vie ? » dans *Le Message donné par les extra-terrestres*"],
+]
 +++
 
-{% claim(type="framework", id="woh-claim-0041") %}**Four Levels** is the name the Wheel of Heaven corpus gives to a rule stated by
+{% <claim type="framework" id="woh-claim-0041"> %}**Four Levels** is the name the Wheel of Heaven corpus gives to a rule stated by
 [Yahweh](../yahweh/) in the Raëlian source texts: that any situation should be
 weighed against four frames of reference at once — infinity, the
-[Elohim](../elohim/) who created us, human society, and the individual self.{% end %} The
+[Elohim](../elohim/) who created us, human society, and the individual self.{% </claim> %} The
 rule first appears in the "Humanity" section of "The Keys," in
 *Extra-Terrestrials Took Me to Their Planet* (1975):
 

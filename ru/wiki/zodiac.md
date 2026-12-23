@@ -28,18 +28,20 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Полоса созвездий вдоль эклиптики; наблюдательная основа прецессионных Эпох мира"
-definition = "Полоса неба шириной примерно 8° по обе стороны от эклиптики, разделённая на двенадцать областей-созвездий, названных по небольшим фигурам (животным, людям и предметам), через которые проходят Солнце, Луна и планеты в своём видимом небесном движении"
-the_twelve_signs = "Овен (баран), Телец (бык), Близнецы, Рак, Лев, Дева, Весы, Скорпион, Стрелец (лучник), Козерог (морской козёл), Водолей (водонос), Рыбы"
-six_paired_oppositions = "Овен↔Весы, Телец↔Скорпион, Близнецы↔Стрелец, Рак↔Козерог, Лев↔Водолей, Дева↔Рыбы — шесть осей, порождающих принцип удвоенной подписи"
-ecliptic_basis = "Эклиптика — видимый годовой путь Солнца на фоне звёзд, обусловленный орбитальным движением Земли вокруг Солнца и наклонённый примерно на 23,44° к небесному экватору"
-constellational_basis = "Двенадцать созвездий занимают вдоль эклиптики разную угловую протяжённость (современные границы МАС; идеализированные 30° на знак в классической астрологии); созвездия не равны по величине — Дева самое большое, Рак самое маленькое"
-mechanism_of_precessional_relevance = "Точка весеннего равноденствия прецессирует назад (на запад) по зодиаку со скоростью примерно одно созвездие за 2160 лет, порождая последовательность прецессионных эпох (Козерог → Стрелец → Скорпион → ... → Рыбы → Водолей → снова Козерог)"
-framework_reading = "Зодиак как инженерный инструмент Элохим — долговременный календарь, созданный для их проекта на Земле; его названия и структура парных противостояний — функциональные черты, а не мистические условности"
-zodiacal_names_origin = "В прочтении корпуса — собственное краткое обозначение Элохим для двенадцати сегментов эклиптики, унаследованное человеческими цивилизациями через послепотопную культурную передачу и видоизменённое при сохранении двенадцатичастной структуры"
-distinguished_from = "Тропический зодиак общепринятой астрологии (знаки привязаны к сезонным положениям, а не к реальным созвездиям, и не связаны с прецессией); межкультурные аналоги зодиака (китайский двенадцатилетний цикл животных, индийская система накшатр, мезоамериканские календарные традиции), несущие параллельное содержание в собственных рамках; более широкий набор астрономических созвездий (88 созвездий МАС, подмножеством которых являются двенадцать зодиакальных)"
-status_in_framework = "Основополагающее; зодиак — наблюдательно-символическое дополнение хронологии Эпох мира, вместе они образуют космохронологическую архитектуру корпуса"
-principal_corpus_treatment = "*timeline.epub*, в особенности раздел «Зодиакальная рамка как инженерный инструмент» в главе о Весах; Жан Сенди, *L'ère du Verseau* (1970), об использовании Моисеем зодиакальной символики (*religion zodiacale*)"
+rows = [
+    ["type", "Полоса созвездий вдоль эклиптики; наблюдательная основа прецессионных Эпох мира"],
+    ["definition", "Полоса неба шириной примерно 8° по обе стороны от эклиптики, разделённая на двенадцать областей-созвездий, названных по небольшим фигурам (животным, людям и предметам), через которые проходят Солнце, Луна и планеты в своём видимом небесном движении"],
+    ["the_twelve_signs", "Овен (баран), Телец (бык), Близнецы, Рак, Лев, Дева, Весы, Скорпион, Стрелец (лучник), Козерог (морской козёл), Водолей (водонос), Рыбы"],
+    ["six_paired_oppositions", "Овен↔Весы, Телец↔Скорпион, Близнецы↔Стрелец, Рак↔Козерог, Лев↔Водолей, Дева↔Рыбы — шесть осей, порождающих принцип удвоенной подписи"],
+    ["ecliptic_basis", "Эклиптика — видимый годовой путь Солнца на фоне звёзд, обусловленный орбитальным движением Земли вокруг Солнца и наклонённый примерно на 23,44° к небесному экватору"],
+    ["constellational_basis", "Двенадцать созвездий занимают вдоль эклиптики разную угловую протяжённость (современные границы МАС; идеализированные 30° на знак в классической астрологии); созвездия не равны по величине — Дева самое большое, Рак самое маленькое"],
+    ["mechanism_of_precessional_relevance", "Точка весеннего равноденствия прецессирует назад (на запад) по зодиаку со скоростью примерно одно созвездие за 2160 лет, порождая последовательность прецессионных эпох (Козерог → Стрелец → Скорпион → ... → Рыбы → Водолей → снова Козерог)"],
+    ["framework_reading", "Зодиак как инженерный инструмент Элохим — долговременный календарь, созданный для их проекта на Земле; его названия и структура парных противостояний — функциональные черты, а не мистические условности"],
+    ["zodiacal_names_origin", "В прочтении корпуса — собственное краткое обозначение Элохим для двенадцати сегментов эклиптики, унаследованное человеческими цивилизациями через послепотопную культурную передачу и видоизменённое при сохранении двенадцатичастной структуры"],
+    ["distinguished_from", "Тропический зодиак общепринятой астрологии (знаки привязаны к сезонным положениям, а не к реальным созвездиям, и не связаны с прецессией); межкультурные аналоги зодиака (китайский двенадцатилетний цикл животных, индийская система накшатр, мезоамериканские календарные традиции), несущие параллельное содержание в собственных рамках; более широкий набор астрономических созвездий (88 созвездий МАС, подмножеством которых являются двенадцать зодиакальных)"],
+    ["status_in_framework", "Основополагающее; зодиак — наблюдательно-символическое дополнение хронологии Эпох мира, вместе они образуют космохронологическую архитектуру корпуса"],
+    ["principal_corpus_treatment", "*timeline.epub*, в особенности раздел «Зодиакальная рамка как инженерный инструмент» в главе о Весах; Жан Сенди, *L'ère du Verseau* (1970), об использовании Моисеем зодиакальной символики (*religion zodiacale*)"],
+]
 +++
 
 The **Zodiac** (Greek: ζῳδιακὸς κύκλος, *zōidiakos kyklos*, "circle of small
@@ -57,10 +59,10 @@ astronomy through Greek systematisation into modern astronomy and astrology
 alike.
 
 The zodiac matters to the Wheel of Heaven framework as the constellational
-backbone of its chronology. {% claim(type="framework", id="woh-claim-0003") %}The twelve signs name the twelve **precessional
+backbone of its chronology. {% <claim type="framework" id="woh-claim-0003"> %}The twelve signs name the twelve **precessional
 ages** — the roughly 2,160-year intervals through which the
 [precession of the equinoxes](../precession/) carries the spring equinox point
-backward around the [Great Year](../great-year/) of about 25,920 years.{% end %} On the
+backward around the [Great Year](../great-year/) of about 25,920 years.{% </claim> %} On the
 framework's reading the zodiac is not a mystical inheritance but an engineering
 instrument: the long-duration calendar the [Elohim](../elohim/) used to organise
 their project on Earth, its names and structure inherited — and mythologised —
@@ -181,18 +183,18 @@ The reading has a scholarly lineage. Its cross-cultural half rests on *Hamlet's
 Mill* (Giorgio de Santillana and Hertha von Dechend, 1969), the study of
 precession encoded in world mythology that the corpus adopts as interpretive
 infrastructure — honestly, as an inferred reading rather than settled
-fact.{{ cite(id="hamlets-mill", text="[1]", title="de Santillana & von Dechend, *Hamlet's Mill* (1969) — precessional content encoded in cross-cultural myth") }}
+fact.{{ <cite id="hamlets-mill" text="[1]" title="de Santillana & von Dechend, *Hamlet's Mill* (1969) — precessional content encoded in cross-cultural myth" /> }}
 Its biblical half draws on **Jean Sendy**, whose *L'ère du Verseau* (1970) reads
 Moses as working through a *religion zodiacale*: aware that the equinox had moved
 from Taurus into Aries, he cast the Golden Calf as a "calf, son of the Bull" —
 the old bull-cult surviving illegitimately into the age of the
-ram.{{ cite(id="the-coming-of-the-gods", text="[2]", title="Sendy, *L'Ère du Verseau* (1970) — Moses and the religion zodiacale; the precessional reading of biblical symbolism") }}
+ram.{{ <cite id="the-coming-of-the-gods" text="[2]" title="Sendy, *L'Ère du Verseau* (1970) — Moses and the religion zodiacale; the precessional reading of biblical symbolism" /> }}
 Sendy carries the same logic into the next age: Christianity as a *religion
 zodiacale* of Pisces, with the fish as its emblem and the Virgin as the paired
 opposite sign. The nineteenth-century "Gospel in the Stars" writers — Frances
 Rolleston, Joseph Seiss, Ethelbert Bullinger — pressed a related case that the
 constellations encode a Hebrew salvation
-narrative;{{ cite(id="mazzaroth-rolleston", text="[3]", title="Rolleston, *Mazzaroth; or, The Constellations* (1862)") }}{{ cite(id="the-gospels-in-the-stars", text="[4]", title="Seiss, *The Gospel in the Stars* (1882)") }}
+narrative;{{ <cite id="mazzaroth-rolleston" text="[3]" title="Rolleston, *Mazzaroth; or, The Constellations* (1862)" /> }}{{ <cite id="the-gospels-in-the-stars" text="[4]" title="Seiss, *The Gospel in the Stars* (1882)" /> }}
 the framework takes their evidence of an old zodiacal-encoding awareness
 seriously without endorsing the Christian reading they built on it. David
 Ulansey's account of the Mithraic *tauroctony* as a star-map of the

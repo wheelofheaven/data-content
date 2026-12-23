@@ -26,24 +26,26 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Concept fondateur du cadre, issu de Sendy : l'ensemble interculturel de connaissances préservées, transmis au fil des millénaires au sein de lignées d'enseignement ésotérique"
-principal_articulator = "Jean Sendy (1910–1978), l'auteur français dont les livres font de la Tradition l'échafaudage interprétatif central de son cadre"
-principal_works = "*Les cahiers de cours de Moïse* (Julliard, 1963); *La Lune, clé de la Bible* (Julliard, 1968); *Les dieux nous sont nés* (Grasset, 1966); *Ces dieux qui firent le ciel et la terre* (Robert Laffont, 1969); *L'ère du Verseau* (Robert Laffont, 1970); *Nous autres, gens du Moyen Âge*"
-core_content = "Ensemble de connaissances préservées (cosmiques, astronomiques, religieuses, techniques) remontant au contact avec les Élohim dans les premières ères postdiluviennes, transmis au sein de chaînes sacerdotales et pédagogiques à travers de nombreuses traditions culturelles et religieuses"
-principal_transmission_lineages = "Le sacerdoce égyptien ; la tradition prophétique et rabbinique hébraïque (dont la Kabbale est le principal courant ésotérique) ; les philosophes grecs pythagoriciens et platoniciens ; la tradition hermétique (Hermès Trismégiste, le *Corpus Hermeticum*) ; les écoles chrétiennes médiévales ; et les lignées ésotériques occidentales ultérieures"
-distinguished_from = "La tradition au sens sociologique ordinaire (les coutumes qu'une culture transmet) ; l'« unité transcendante des religions » des pérennialistes (qui repose sur d'autres engagements) ; et la « tradition de sagesse » populaire du New Age (qui dilue le contenu spécifique)"
-sendy_central_position = "L'auto-identification de Sendy comme « médiéviste » — prenant le parti de la tradition intellectuelle médiévale que les « humanistes » de la Renaissance et des Lumières rejetaient comme superstition, au motif que ses anticipations (transmutation des métaux, machines volantes, voyage sur la Lune, vie sur d'autres mondes) ont depuis été confirmées par la science du XXe siècle, tandis que les rejets humanistes ont été démentis"
-status_in_framework = "Concept fondateur ; le principal échafaudage, issu de Sendy, de l'intégration interculturelle opérée par le corpus"
-principal_corpus_treatment = "Sendy's *L'ère du Verseau* (1970), particularly the *Le Sceau de Salomon et la Tradition de Platon* and *Les Sources de la Tradition* sections; *Ces dieux qui firent le ciel et la terre* (1969); *Les cahiers de cours de Moïse* (1963); subsequent corpus development integrating Sendy's framework with Raëlian source material and *Hamlet's Mill* precessional reconstruction"
+rows = [
+    ["type", "Concept fondateur du cadre, issu de Sendy : l'ensemble interculturel de connaissances préservées, transmis au fil des millénaires au sein de lignées d'enseignement ésotérique"],
+    ["principal_articulator", "Jean Sendy (1910–1978), l'auteur français dont les livres font de la Tradition l'échafaudage interprétatif central de son cadre"],
+    ["principal_works", "*Les cahiers de cours de Moïse* (Julliard, 1963); *La Lune, clé de la Bible* (Julliard, 1968); *Les dieux nous sont nés* (Grasset, 1966); *Ces dieux qui firent le ciel et la terre* (Robert Laffont, 1969); *L'ère du Verseau* (Robert Laffont, 1970); *Nous autres, gens du Moyen Âge*"],
+    ["core_content", "Ensemble de connaissances préservées (cosmiques, astronomiques, religieuses, techniques) remontant au contact avec les Élohim dans les premières ères postdiluviennes, transmis au sein de chaînes sacerdotales et pédagogiques à travers de nombreuses traditions culturelles et religieuses"],
+    ["principal_transmission_lineages", "Le sacerdoce égyptien ; la tradition prophétique et rabbinique hébraïque (dont la Kabbale est le principal courant ésotérique) ; les philosophes grecs pythagoriciens et platoniciens ; la tradition hermétique (Hermès Trismégiste, le *Corpus Hermeticum*) ; les écoles chrétiennes médiévales ; et les lignées ésotériques occidentales ultérieures"],
+    ["distinguished_from", "La tradition au sens sociologique ordinaire (les coutumes qu'une culture transmet) ; l'« unité transcendante des religions » des pérennialistes (qui repose sur d'autres engagements) ; et la « tradition de sagesse » populaire du New Age (qui dilue le contenu spécifique)"],
+    ["sendy_central_position", "L'auto-identification de Sendy comme « médiéviste » — prenant le parti de la tradition intellectuelle médiévale que les « humanistes » de la Renaissance et des Lumières rejetaient comme superstition, au motif que ses anticipations (transmutation des métaux, machines volantes, voyage sur la Lune, vie sur d'autres mondes) ont depuis été confirmées par la science du XXe siècle, tandis que les rejets humanistes ont été démentis"],
+    ["status_in_framework", "Concept fondateur ; le principal échafaudage, issu de Sendy, de l'intégration interculturelle opérée par le corpus"],
+    ["principal_corpus_treatment", "Sendy's *L'ère du Verseau* (1970), particularly the *Le Sceau de Salomon et la Tradition de Platon* and *Les Sources de la Tradition* sections; *Ces dieux qui firent le ciel et la terre* (1969); *Les cahiers de cours de Moïse* (1963); subsequent corpus development integrating Sendy's framework with Raëlian source material and *Hamlet's Mill* precessional reconstruction"],
+]
 +++
 
 **The Tradition** (French *la Tradition*; Hebrew שַׁלְשֶׁלֶת הַקַּבָּלָה,
 *shalshelet ha-Kabbalah*, "chain of Tradition") is, in the Wheel of Heaven
-framework, {% claim(type="speculative", id="woh-claim-0046") %}the cross-cultural body of preserved knowledge — cosmic,
+framework, {% <claim type="speculative" id="woh-claim-0046"> %}the cross-cultural body of preserved knowledge — cosmic,
 astronomical, religious, and technical — handed down across millennia within a
 set of esoteric teaching lineages and, on the framework's reading, traceable to
 the instruction the [Elohim](../elohim/) gave humanity in the early post-flood
-ages.{% end %} The concept is principally the work of [Jean Sendy](/wiki/jean-sendy/)
+ages.{% </claim> %} The concept is principally the work of [Jean Sendy](/wiki/jean-sendy/)
 (1910–1978), the French author who argued across his books from 1963 to 1972
 that the ancient and medieval traditions of the West — Egyptian priestly, Hebrew
 prophetic, Greek philosophical, Hermetic, Christian-scholastic — preserve

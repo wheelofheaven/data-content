@@ -25,29 +25,31 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "叙事事件；金牛座时代晚期议会对平原诸城中一个有组织的人类复仇运动的打击"
-chronology = "金牛座时代晚期（按亚伯拉罕纪年通常定于约公元前 2,000–1,800 年）；巴别干预之后约 2,500–3,000 年；在亚伯拉罕在世期间"
-location = "平原诸城——所多玛（סְדֹם）、蛾摩拉（עֲמֹרָה）以及押玛、洗扁、琐珥等城——位于黎凡特南部的约旦河谷下游；主要地点对应现代的死海盆地"
-participants_council_side = "故乡世界的永恒者议会，以远程观察监视局势；派去核实威胁的两名议会侦察者（创世记 19:1 中的「两个天使」）；执行打击的议会人员"
-participants_human_side = "所多玛与蛾摩拉的居民——巴别之后被分散的科学精英的后代，他们在漫长的沉寂期间重新聚集了知识；罗得及其直系家人（亚伯拉罕的侄子，被判定不属于该运动、值得保全）"
-abraham_role = "见证者与代求者；幔利的对话（创世记 18）保存了他就义人人数门槛所作的协商；当这一门槛无法达到时，打击获得授权，他的侄子罗得事先被撤离"
-purpose_of_the_rebellion = "有组织的复仇：一个由人类主导的计划，企图以武力推翻议会的遏制政策，所依凭的是在巴别与所多玛之间漫长沉寂期间抢救并重新积累起来的科学知识"
-council_intervention = "（1）由配备个人装备（源材料中的「袖珍原子武器」）的两名侦察者进行侦察；（2）撤离值得保全的少数人（罗得及其家人）；（3）对平原诸城进行定点原子打击；（4）死海盆地的地质改变"
-physical_signature = "死海盆地：一个低于海平面约 430 米的高盐度终端湖，盐度约为海水的十倍，一般水生生物无法存活；以氯化镁为主；重金属浓度异常；周围是不毛的盐滩"
-operational_consequence = "伊甸血统因失去其受教育阶层而沦为「非常原始的状态」；从巴别之后的恢复阶段转入所多玛之后的倒退；蛇的象征由正面转为负面，为后来魔鬼／路西法／蛇的混同埋下伏笔"
-distinguished_from = "巴别干预（较早时被驱散的和平提议，而非被镇压的反叛）；大洪水（早得多的、行星规模的打击）；更广的神战叙事（所多玛是其中金牛座时代晚期的一个阶段）；传统的「所多玛之罪」解读（本框架解读为政治—军事反叛，而非性的偏差）"
-status_in_source_material = "有据可查；主要的耶和华段落见于《揭示真相之书》的 「所多玛与蛾摩拉」一节"
-principal_text = "《揭示真相之书》（1974），「所多玛与蛾摩拉」一节（主要的耶和华段落）；*timeline.epub*，金牛座时代一章，第 VI 节（'The Two Scouts, the Strike, and the Dead Sea'）与第 VII 节（'The Forgetting and the Transformation of the Serpent'）"
+rows = [
+    ["type", "叙事事件；金牛座时代晚期议会对平原诸城中一个有组织的人类复仇运动的打击"],
+    ["chronology", "金牛座时代晚期（按亚伯拉罕纪年通常定于约公元前 2,000–1,800 年）；巴别干预之后约 2,500–3,000 年；在亚伯拉罕在世期间"],
+    ["location", "平原诸城——所多玛（סְדֹם）、蛾摩拉（עֲמֹרָה）以及押玛、洗扁、琐珥等城——位于黎凡特南部的约旦河谷下游；主要地点对应现代的死海盆地"],
+    ["participants_council_side", "故乡世界的永恒者议会，以远程观察监视局势；派去核实威胁的两名议会侦察者（创世记 19:1 中的「两个天使」）；执行打击的议会人员"],
+    ["participants_human_side", "所多玛与蛾摩拉的居民——巴别之后被分散的科学精英的后代，他们在漫长的沉寂期间重新聚集了知识；罗得及其直系家人（亚伯拉罕的侄子，被判定不属于该运动、值得保全）"],
+    ["abraham_role", "见证者与代求者；幔利的对话（创世记 18）保存了他就义人人数门槛所作的协商；当这一门槛无法达到时，打击获得授权，他的侄子罗得事先被撤离"],
+    ["purpose_of_the_rebellion", "有组织的复仇：一个由人类主导的计划，企图以武力推翻议会的遏制政策，所依凭的是在巴别与所多玛之间漫长沉寂期间抢救并重新积累起来的科学知识"],
+    ["council_intervention", "（1）由配备个人装备（源材料中的「袖珍原子武器」）的两名侦察者进行侦察；（2）撤离值得保全的少数人（罗得及其家人）；（3）对平原诸城进行定点原子打击；（4）死海盆地的地质改变"],
+    ["physical_signature", "死海盆地：一个低于海平面约 430 米的高盐度终端湖，盐度约为海水的十倍，一般水生生物无法存活；以氯化镁为主；重金属浓度异常；周围是不毛的盐滩"],
+    ["operational_consequence", "伊甸血统因失去其受教育阶层而沦为「非常原始的状态」；从巴别之后的恢复阶段转入所多玛之后的倒退；蛇的象征由正面转为负面，为后来魔鬼／路西法／蛇的混同埋下伏笔"],
+    ["distinguished_from", "巴别干预（较早时被驱散的和平提议，而非被镇压的反叛）；大洪水（早得多的、行星规模的打击）；更广的神战叙事（所多玛是其中金牛座时代晚期的一个阶段）；传统的「所多玛之罪」解读（本框架解读为政治—军事反叛，而非性的偏差）"],
+    ["status_in_source_material", "有据可查；主要的耶和华段落见于《揭示真相之书》的 「所多玛与蛾摩拉」一节"],
+    ["principal_text", "《揭示真相之书》（1974），「所多玛与蛾摩拉」一节（主要的耶和华段落）；*timeline.epub*，金牛座时代一章，第 VI 节（'The Two Scouts, the Strike, and the Dead Sea'）与第 VII 节（'The Forgetting and the Transformation of the Serpent'）"],
+]
 +++
 
 **Sodom and Gomorrah** (Hebrew: סְדֹם וַעֲמֹרָה, *Sedom va-Amorah*) is the
 destruction of the Cities of the Plain recorded in [Genesis](../genesis/) 18–19.
-{% claim(type="framework", id="woh-claim-0062") %}In the Wheel of Heaven framework it is read as a targeted strike by the
+{% <claim type="framework" id="woh-claim-0062"> %}In the Wheel of Heaven framework it is read as a targeted strike by the
 home-world [Council of the Eternals](../council-of-the-eternals/) against an
 organized human vengeance movement: the descendants of the [Babel](../babel/)-era
 scientific elite, who had regathered forbidden knowledge at the Cities of the
 Plain and were preparing an expedition against the creators who had earlier tried
-to destroy them.{% end %} Structurally the event echoes the [Great Flood](../great-flood/)
+to destroy them.{% </claim> %} Structurally the event echoes the [Great Flood](../great-flood/)
 but on a tactical scale — a localized strike on a single rebel centre rather than
 a planetary reset — with [Abraham](../abraham/) interceding beforehand and his
 nephew Lot extracted before the blow fell. On this reading the "two angels" of

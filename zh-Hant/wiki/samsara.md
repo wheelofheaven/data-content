@@ -30,17 +30,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "宇宙論—循環性概念；語料將文明興衰的模式解讀為印度傳統中 saṃsāra 所保存的宇宙實相"
-sanskrit = "संसार（saṃsāra，「流轉、流動不息」）"
-principal_source = "*外星人帶我到他們的行星*（沃里隆，1975），〈第二次相遇〉一章，〈佛教〉一節；彙編本 *來自設計者的訊息*（2005）"
-core_articulation = "以集體角度重新解讀佛教的 saṃsāra：人類面臨一項宇宙性的抉擇，是脫離循環（科學為人民服務的黃金時代），還是重新落入循環（回到原始狀態重新開始，在敵對的世界中歷經數千年重新發展）"
-cosmic_civilizational_selection = "「在宇宙層次上對能夠離開其行星之物種的天擇」；能駕馭自身攻擊性的物種抵達星辰，不能駕馭者則在武器門檻上自我毀滅"
-buddhist_devils = "對同胞的攻擊性；對自然的攻擊性"
-buddhist_awakening = "一個科學為人民服務的文明黃金時代"
-swastika_connection = "卐字被解讀為跨傳統保存下來的循環符號（見卐字條目）"
-distinguished_from = "個人末世論意義上的 saṃsāra（傳統印度的靈魂輪迴讀法）；黃金時代（成功脫離循環所帶來的生活）；啟示（1945 年起特定的水瓶座門檻）"
-parallel_traditions = "Hindu saṃsāra (Vedic, Upanishadic, Vedantic engagement); Jain karma-cycle; Sikh cycle-content; Greek-Stoic eternal recurrence; Nietzschean eternal return; Mayan Long Count cycles; Norse Ragnarök-regeneration; Chinese cyclical traditions; various indigenous cyclical traditions"
-status_in_framework = "基礎的宇宙論—循環性概念；成功度過水瓶座時代即可打破的宇宙模式；與黃金時代、啟示、宇宙鏈與宇宙競爭框架相整合"
+rows = [
+    ["type", "宇宙論—循環性概念；語料將文明興衰的模式解讀為印度傳統中 saṃsāra 所保存的宇宙實相"],
+    ["sanskrit", "संसार（saṃsāra，「流轉、流動不息」）"],
+    ["principal_source", "*外星人帶我到他們的行星*（沃里隆，1975），〈第二次相遇〉一章，〈佛教〉一節；彙編本 *來自設計者的訊息*（2005）"],
+    ["core_articulation", "以集體角度重新解讀佛教的 saṃsāra：人類面臨一項宇宙性的抉擇，是脫離循環（科學為人民服務的黃金時代），還是重新落入循環（回到原始狀態重新開始，在敵對的世界中歷經數千年重新發展）"],
+    ["cosmic_civilizational_selection", "「在宇宙層次上對能夠離開其行星之物種的天擇」；能駕馭自身攻擊性的物種抵達星辰，不能駕馭者則在武器門檻上自我毀滅"],
+    ["buddhist_devils", "對同胞的攻擊性；對自然的攻擊性"],
+    ["buddhist_awakening", "一個科學為人民服務的文明黃金時代"],
+    ["swastika_connection", "卐字被解讀為跨傳統保存下來的循環符號（見卐字條目）"],
+    ["distinguished_from", "個人末世論意義上的 saṃsāra（傳統印度的靈魂輪迴讀法）；黃金時代（成功脫離循環所帶來的生活）；啟示（1945 年起特定的水瓶座門檻）"],
+    ["parallel_traditions", "Hindu saṃsāra (Vedic, Upanishadic, Vedantic engagement); Jain karma-cycle; Sikh cycle-content; Greek-Stoic eternal recurrence; Nietzschean eternal return; Mayan Long Count cycles; Norse Ragnarök-regeneration; Chinese cyclical traditions; various indigenous cyclical traditions"],
+    ["status_in_framework", "基礎的宇宙論—循環性概念；成功度過水瓶座時代即可打破的宇宙模式；與黃金時代、啟示、宇宙鏈與宇宙競爭框架相整合"],
+]
 +++
 
 **Saṃsāra** (Sanskrit संसार, "wandering through, flowing on") is the cycle of

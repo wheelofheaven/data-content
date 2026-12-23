@@ -25,13 +25,15 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "살아 있는 체계에 적용되는 공학 분야"
-principal_sub_disciplines = "유전공학; 합성생물학; 합성 유전체학; 제노생물학"
-adjacent_fields = "생물정보학; 시스템생물학; 대사공학; 단백질공학; 유도 진화; 무세포 생물학; 생물 컴퓨팅; 조직공학"
-key_capability = "DNA를 읽고, 쓰고, 편집함; 유전적·분자적 수준에서 생물과 생물학적 하위 체계를 설계함"
-foundational_milestones = "최초의 재조합 DNA(버그, 보이어, 코언 — 1972–73); 최초의 상업용 재조합 의약품(휴뮬린, 1982); 최초의 완전한 유전체 서열(1995); 합성 유전체를 지닌 최초의 세포(JCVI-syn1.0, 2010); 최초의 최소 합성 세포(JCVI-syn3.0, 2016); CRISPR–Cas9(다우드나와 샤르팡티에, 2012); 최초의 CRISPR 유전자 치료제 승인(카스게비, 2023)"
-current_status = "활발하고 빠르게 발전하는 과학·산업 분야; 역량이 10년마다 몇 자릿수씩 확대되고 있음"
-framework_significance = "원전 자료가 엘로힘 문명에 귀속시키는 역량의 현대 지구적 발전; 틀에서는 물병자리 시대에 원전이 예견한 것과 관찰된 인류의 발전 사이의 가장 구체적인 수렴"
+rows = [
+    ["type", "살아 있는 체계에 적용되는 공학 분야"],
+    ["principal_sub_disciplines", "유전공학; 합성생물학; 합성 유전체학; 제노생물학"],
+    ["adjacent_fields", "생물정보학; 시스템생물학; 대사공학; 단백질공학; 유도 진화; 무세포 생물학; 생물 컴퓨팅; 조직공학"],
+    ["key_capability", "DNA를 읽고, 쓰고, 편집함; 유전적·분자적 수준에서 생물과 생물학적 하위 체계를 설계함"],
+    ["foundational_milestones", "최초의 재조합 DNA(버그, 보이어, 코언 — 1972–73); 최초의 상업용 재조합 의약품(휴뮬린, 1982); 최초의 완전한 유전체 서열(1995); 합성 유전체를 지닌 최초의 세포(JCVI-syn1.0, 2010); 최초의 최소 합성 세포(JCVI-syn3.0, 2016); CRISPR–Cas9(다우드나와 샤르팡티에, 2012); 최초의 CRISPR 유전자 치료제 승인(카스게비, 2023)"],
+    ["current_status", "활발하고 빠르게 발전하는 과학·산업 분야; 역량이 10년마다 몇 자릿수씩 확대되고 있음"],
+    ["framework_significance", "원전 자료가 엘로힘 문명에 귀속시키는 역량의 현대 지구적 발전; 틀에서는 물병자리 시대에 원전이 예견한 것과 관찰된 인류의 발전 사이의 가장 구체적인 수렴"],
+]
 +++
 
 **Life engineering** is the application of scientific and engineering methods to the deliberate design and construction of living organisms or biological systems with novel functions, characteristics, or capabilities. It is a contemporary scientific and industrial field, in active development since the early 1970s and expanding rapidly across the 2010s and 2020s. The term is used as an umbrella for several closely related disciplines — most prominently *genetic engineering*, *synthetic biology*, *synthetic genomics*, and *xenobiology* — that share the common project of treating living matter as something that can be designed at the molecular level rather than only observed and described.
@@ -169,7 +171,7 @@ The dedicated treatment lives in the [Synthetic biology](../synthetic-biology/) 
 
 ### Synthetic genomics
 
-{% wiki(slug="synthetic-genomics") %}Synthetic genomics{% end %} is the construction of complete genomes from chemically synthesised DNA — the most ambitious wing of life engineering and the one most directly comparable to the source material's account of the Elohim's work. Where genetic engineering modifies existing genomes and synthetic biology designs sub-systems within existing organisms, synthetic genomics constructs the genome itself, from the ground up, from designed sequence.
+{% <wiki slug="synthetic-genomics"> %}Synthetic genomics{% </wiki> %} is the construction of complete genomes from chemically synthesised DNA — the most ambitious wing of life engineering and the one most directly comparable to the source material's account of the Elohim's work. Where genetic engineering modifies existing genomes and synthetic biology designs sub-systems within existing organisms, synthetic genomics constructs the genome itself, from the ground up, from designed sequence.
 
 The field's principal achievements have been the products of the J. Craig Venter Institute and its collaborators across the 2000s and 2010s.
 
@@ -266,7 +268,7 @@ The field is in motion and several major scientific, ethical, and philosophical 
 
 ## In the Wheel of Heaven framework
 
-{% claim(type="inferred", id="woh-claim-0065") %}The contemporary development of life engineering is, on the Wheel of Heaven reading, the framework's most concrete predicted convergence with the source material — the one most amenable to verification on a near-term human timeline and the one most directly recoverable from the source's own statements about what humanity would learn to do.{% end %}
+{% <claim type="inferred" id="woh-claim-0065"> %}The contemporary development of life engineering is, on the Wheel of Heaven reading, the framework's most concrete predicted convergence with the source material — the one most amenable to verification on a near-term human timeline and the one most directly recoverable from the source's own statements about what humanity would learn to do.{% </claim> %}
 
 ### The source material's account
 
@@ -330,7 +332,7 @@ The framework's interest in the life-engineering convergence sits within a broad
 
 The broader ancient-astronaut interpretive tradition has, since von Däniken's *Chariots of the Gods?* (1968), attended to the question of whether the biological diversity of Earth could plausibly be a product of natural evolution alone or whether some form of intelligent design — by visiting non-terrestrial intelligences — is required. The corpus's reading is positioned within this broader tradition but is more specific in its claims and more disciplined in its sourcing. Where the broader ancient-astronaut literature has often treated biological design as a general hypothesis without specific developmental commitments, the corpus's reading treats it as a specific historical claim — the Earth project of c. 21,810 BCE through the present — supported by the convergence between contemporary human capability and the source material's account.
 
-The Sitchin tradition, in particular, has treated {% wiki(slug="anunnaki") %}the Anunnaki{% end %} of the Sumerian sources as the genetic engineers of humanity through the modification of an existing hominid stock — a position that differs from the framework's reading in several respects. The framework treats the synthesis of all terrestrial life as the Elohim's work rather than only the modification of pre-existing hominids; the framework reads the temporal placement of human creation in the Age of Leo (c. 11,375 BCE) rather than in the much earlier period Sitchin assigns; and the framework's reading is grounded in the Raëlian source material as primary text rather than in the Sumerian sources read through Sitchin's particular interpretive lens.
+The Sitchin tradition, in particular, has treated {% <wiki slug="anunnaki"> %}the Anunnaki{% </wiki> %} of the Sumerian sources as the genetic engineers of humanity through the modification of an existing hominid stock — a position that differs from the framework's reading in several respects. The framework treats the synthesis of all terrestrial life as the Elohim's work rather than only the modification of pre-existing hominids; the framework reads the temporal placement of human creation in the Age of Leo (c. 11,375 BCE) rather than in the much earlier period Sitchin assigns; and the framework's reading is grounded in the Raëlian source material as primary text rather than in the Sumerian sources read through Sitchin's particular interpretive lens.
 
 ### Intelligent-design positions in mainstream discourse
 

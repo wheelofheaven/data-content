@@ -26,16 +26,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "틀의 독법을 곁들인 문화 횡단적 신화 모티프 참고 목록"
-classification_instrument = "스티스 톰프슨, *Motif-Index of Folk-Literature*(1955), A부(신화적 모티프)"
-scope = "문화 횡단적 증언이 상당한 우주 기원·신들의 기원·인간 기원·문화 영웅 모티프"
-catalogue_columns = "모티프 이름; 모티프 색인 코드; 주요 문화 횡단적 증언; 틀의 독법"
-framework_method = "신화적 패턴을 엘로힘의 작업에 관한 원전 자료의 설명과 부합하는 작전적 용어로 옮김"
-working_hypothesis = "특정 모티프들의 넓은 문화 횡단적 분포는 우연이나 독립적 창작이 아니라 공유된 역사적 지시 대상(인류 집단들에 걸친 엘로힘의 접촉 패턴)을 반영함"
-caveat = "틀과 관련된 내용이 분명한 모티프일수록 수록 범위가 가장 완전함; 목록은 A부 안에서도 모티프 색인을 망라하지 않음"
+rows = [
+    ["type", "틀의 독법을 곁들인 문화 횡단적 신화 모티프 참고 목록"],
+    ["classification_instrument", "스티스 톰프슨, *Motif-Index of Folk-Literature*(1955), A부(신화적 모티프)"],
+    ["scope", "문화 횡단적 증언이 상당한 우주 기원·신들의 기원·인간 기원·문화 영웅 모티프"],
+    ["catalogue_columns", "모티프 이름; 모티프 색인 코드; 주요 문화 횡단적 증언; 틀의 독법"],
+    ["framework_method", "신화적 패턴을 엘로힘의 작업에 관한 원전 자료의 설명과 부합하는 작전적 용어로 옮김"],
+    ["working_hypothesis", "특정 모티프들의 넓은 문화 횡단적 분포는 우연이나 독립적 창작이 아니라 공유된 역사적 지시 대상(인류 집단들에 걸친 엘로힘의 접촉 패턴)을 반영함"],
+    ["caveat", "틀과 관련된 내용이 분명한 모티프일수록 수록 범위가 가장 완전함; 목록은 A부 안에서도 모티프 색인을 망라하지 않음"],
+]
 +++
 
-This entry catalogues the principal cross-cultural mythological motifs the Wheel of Heaven framework reads as preserving, in mythologised form, historical content from the Elohim's interaction with human populations across the Earth project. {% claim(type="speculative", id="woh-claim-0056") %}The catalogue uses **Stith Thompson's *Motif-Index of Folk-Literature*** (1955) as its principal academic classification instrument and supplies, for each motif, a brief inventory of cross-cultural attestations and the framework's adopted reading of what the motif preserves.{% end %}
+This entry catalogues the principal cross-cultural mythological motifs the Wheel of Heaven framework reads as preserving, in mythologised form, historical content from the Elohim's interaction with human populations across the Earth project. {% <claim type="speculative" id="woh-claim-0056"> %}The catalogue uses **Stith Thompson's *Motif-Index of Folk-Literature*** (1955) as its principal academic classification instrument and supplies, for each motif, a brief inventory of cross-cultural attestations and the framework's adopted reading of what the motif preserves.{% </claim> %}
 
 The corpus's interpretive method here is the same one applied at chapter scale to the Genesis material and to the broader source-text catalogue: mythological patterns are translated into operational terms consistent with the source material's account of the Elohim's work, on the working hypothesis that the wide cross-cultural distribution of certain motifs reflects shared historical reference — the Elohim's contact pattern across human populations distributed across the post-creation millennia — rather than coincidence or independent invention. The framework reads the convergence between cross-cultural mythological patterns and the source material's specific account as one of the structural features supporting the broader framework reading; the present entry presents that convergence at catalogue scale.
 
@@ -104,7 +106,7 @@ The catalogue below covers the principal cross-cultural mythological motifs of f
 | Motif | Code | Principal attestations | Framework reading |
 |---|---|---|---|
 | **Plural creators** | A1.2 | Sumerian (Enki and Enlil); Egyptian (Ogdoad and Ennead); Hebrew (*Elohim*, plural in form); Polynesian (Te Atua and Tane); various Native American (twin creators) | The formal and theological plurality of the creators corresponds to the Elohim as a civilisation of many scientists working as a collective on the Earth project, rather than to any single supreme being |
-| **Creator from above / Creator descends from sky** | A21 | Vedic (Indra and the Devas descending); Hebrew (*Elohim* moving over the waters); Sumerian ({% wiki(slug="anunnaki") %}Anunnaki{% end %}, popularly but wrongly glossed "those who from heaven to earth came"); Greek (Olympians descending to earth); Andean (Viracocha descending); Native American (sky-people contact narratives) | Direct preservation of the Elohim's arrival on Earth at the start of the Earth project; the "above" of the motif is the originating planet rather than a metaphysical heaven |
+| **Creator from above / Creator descends from sky** | A21 | Vedic (Indra and the Devas descending); Hebrew (*Elohim* moving over the waters); Sumerian ({% <wiki slug="anunnaki"> %}Anunnaki{% </wiki> %}, popularly but wrongly glossed "those who from heaven to earth came"); Greek (Olympians descending to earth); Andean (Viracocha descending); Native American (sky-people contact narratives) | Direct preservation of the Elohim's arrival on Earth at the start of the Earth project; the "above" of the motif is the originating planet rather than a metaphysical heaven |
 | **Creator goes to sky / Departure of the creator** | A81 | California Native American; various traditions of the gods departing after the work is done; Mesopotamian (the gods returning to their own realm); Genesis 1:31–2:3 (the seventh-day rest) | The Elohim's withdrawal from active intervention at the close of the project's initial phase; the source material describes the Elohim as having departed Earth while maintaining periodic surveillance |
 | **Creation from chaos** | A605 | Babylonian (*Enuma Elish*, Tiamat as the chaotic waters); Egyptian (Nun as primordial waters); Greek (Chaos as primal); Hebrew (*tohu wa-bohu* of Genesis 1:2); Polynesian (Te Kore as the void); Chinese (Hundun) | The Earth as the Elohim found it before the terraforming phase — uninhabitable, unorganised, requiring substantial preparatory work; the chaos motif preserves the planet's pre-project condition rather than indicating absence of physical substrate |
 | **Cosmic egg** | A641 | Vedic (*Hiranyagarbha*); Egyptian (the egg laid by the celestial bird); Chinese (Pangu emerging from cosmic egg); Greek (Orphic cosmic egg); Polynesian (Te Tumu as primordial egg) | Less directly framework-relevant; the cosmic-egg motif may preserve the spherical-vessel imagery of arrival rather than a cosmogonic claim about the universe |

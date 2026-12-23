@@ -62,7 +62,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes keyed by 1-based index to the
-# {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "雷爾曆法以「廣島之後」（a.H.）計年，每年的新年在 8 月 6 日。可觀測到的對應關係——2003 年 8 月 6 日開啟了第 58 年，2024 年 8 月 6 日開啟了第 79 年，2026 年 2 月落在第 80 年之內——意味著第 N 年開始於公曆 1945+N 年的 8 月 6 日，因此始於 1946 年 8 月 6 日的那一年即為元年。語料集自己的「啟示」條目同時保留兩座時鐘：以源材料的計數而言以 1946 年為運作上的開端，以語料集的天文年代學而言則以約 1950 年為歲差邊界，並把這一偏移當作定年方式的一項特徵，而非其中的問題。" },
@@ -77,7 +77,7 @@ footnotes = [
 +++
 
 在把 1946 年連向 1947 年的那個冬天裡的某個時候——各種說法從未在某個月份
-上取得一致{{ footnote(id="2") }}——一名塔阿米雷（Ta'amireh）貝都因的年輕
+上取得一致{{ <footnote id="2" /> }}——一名塔阿米雷（Ta'amireh）貝都因的年輕
 牧羊人，名叫穆罕默德·埃德-迪卜（Muhammed edh-Dhib），即「那頭狼」，把一
 塊石子扔進了死海西北岸之上峭壁裡的一個洞口，聽見有什麼東西碎了。他所找到
 的那些陶罐，盛著日後橫跨十一座洞穴、約達九百至一千件抄本之數的第一批：有
@@ -91,20 +91,20 @@ footnotes = [
 
 本項目另守著第二座曆法，而在其上，這一發現的日期讀來便有所不同。雷爾運動
 的源材料自 1946 年起算年份——「雷爾之後的元年」
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=172) %}ETTMTTP 3:172{% end %})，
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={172}> %}ETTMTTP 3:172{% </libref> %})，
 即廣島上空那道原子閃光之後的那一年——而其奠基性文本以這個紀元的創立公
 式作為其第五章的標題——*「1946，新紀元元年」*
-({% libref(book="the-book-which-tells-the-truth", chapter=5, verse=1) %}TBWTT 5:1{% end %})。
+({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={1}> %}TBWTT 5:1{% </libref> %})。
 那位口授該文本的存有，也在同一口氣中解釋了對使者的揀選：
 
-{% library(book="the-book-which-tells-the-truth", chapter=1, verse=47) %}
+{% <library book="the-book-which-tells-the-truth" chapter={1} verse={47}> %}
 最後，我們決定在 1945 年發生的第一次原子爆炸之後選擇一個人，而你出生於
 1946 年。自你出生以來——甚至在此之前——我們一直在注視著你。這就是為什麼
 我們揀選了你。
-{% end %}
+{% </library> %}
 
-按這個紀元自己的算術{{ footnote(id="1") }}，元年開始於 1946 年 8 月 6 日；
-克勞德·沃里隆（Claude Vorilhon）——即 {% wiki(slug="rael") %}雷爾{% end %}——
+按這個紀元自己的算術{{ <footnote id="1" /> }}，元年開始於 1946 年 8 月 6 日；
+克勞德·沃里隆（Claude Vorilhon）——即 {% <wiki slug="rael"> %}雷爾{% </wiki> %}——
 在其開始八週之後、即 1946 年 9 月 30 日出生。而在那個秋天前後那幾個月裡的
 某處，一名牧羊人的石子擊裂了一隻陶罐，而自公元 68 年以來便封緘著的那些書
 卷開始重返光明之中。那篇姊妹文章掂量的是那次歸來的*時機*——那個由炸彈、飛
@@ -122,24 +122,24 @@ footnotes = [
 先從典籍自身所提供的那個框架開始，因為它恰好是一段引文。當那部奠基性文本
 逐一梳理但以理書時，它複製了天使給先知的那句收束指示：
 
-{% library(book="the-book-which-tells-the-truth", chapter=3, verse=222) %}
+{% <library book="the-book-which-tells-the-truth" chapter={3} verse={222}> %}
 «但以理啊，你要隱藏這話，封閉這書，直到末時。必有多人來往奔跑，知識就必
 增長。»（但以理書，XII-4）
-{% end %}
+{% </library> %}
 
 而隨後那句注解，就是典籍關於啟示的整套理論濃縮成一句話：*「這些話語事實
 上唯有當人達到了足夠的科學知識水準時方能被理解——也就是說，現在」*
-({% libref(book="the-book-which-tells-the-truth", chapter=3, verse=223) %}TBWTT 3:223{% end %})。
+({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={223}> %}TBWTT 3:223{% </libref> %})。
 在它為「現在」所列出的種種徵兆之中：*「當以色列的百姓在漫長的離散之後重
 獲其國土之時。以色列國是在數十年前建立的，恰與地球之人的科學大爆發同
 時」*
-({% libref(book="the-book-which-tells-the-truth", chapter=3, verse=225) %}TBWTT 3:225{% end %})。
-在語料集的用法裡，{% wiki(slug="apocalypse") %}啟示{% end %}並非一場災難；
+({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={225}> %}TBWTT 3:225{% </libref> %})。
+在語料集的用法裡，{% <wiki slug="apocalypse"> %}啟示{% </wiki> %}並非一場災難；
 它是希臘文的 *apokalypsis*，即揭幕——是一段時期，而非一樁事件，其間被封緘
 之物按時程被安排開啟。
 
 現在，把擁有那些陶罐之人的自我理解擺在旁邊。昆蘭社群透過一種自己所發明的
-文類——pesher{{ footnote(id="3") }}——來研讀聖經，而那篇哈巴谷註釋——埃德-迪
+文類——pesher{{ <footnote id="3" /> }}——來研讀聖經，而那篇哈巴谷註釋——埃德-迪
 卜第一次抱回的那三卷書之一——把這套詮釋學和盤托出：
 
 > 神吩咐哈巴谷把那將要臨到當前世代的事寫下來，但那將要到來的時代，他卻沒
@@ -151,21 +151,21 @@ footnotes = [
 依這套理論，眾先知是給那末後的世代寫下了封緘的信件。那個社群相信自己就是
 那個世代；它錯了十九個世紀，或者——這正是本文之所以存在、以求嚴肅對待的
 那一解讀——它的圖書館，一如它所有的先知，乃是寄給一個它無從知曉的末後世
-代。無論是哪一種，那個物理的事實本身就已足夠奇異，值得直白道出。{% claim(type="speculative", id="woh-claim-0026") %}一個沉迷
+代。無論是哪一種，那個物理的事實本身就已足夠奇異，值得直白道出。{% <claim type="speculative" id="woh-claim-0026"> %}一個沉迷
 於書卷之按時開啟的社群，把它自己的書卷封進了陶罐；那些陶罐比那社群、比它
 的聖殿、比它的帝國、比它那語言的元音都存續得更久；而它們在一個紀元的頭一
 年裡開啟了——這紀元的奠基性文本，正是引那節關於書卷封緘直到末時的經文，
-作為它的憲章。{% end %}但以理，在八節經文之後，一如典籍所引：*「但以理啊，你只管
+作為它的憲章。{% </claim> %}但以理，在八節經文之後，一如典籍所引：*「但以理啊，你只管
 去，因為這些話已經隱藏封閉，直到末時」*
-({% libref(book="the-book-which-tells-the-truth", chapter=3, verse=226) %}TBWTT 3:226{% end %})。
+({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={226}> %}TBWTT 3:226{% </libref> %})。
 
 那些書卷並非孤身歸來，而那篇姊妹文章完整地記錄了那個元年的叢集——那炸彈、
 ENIAC、雷尼爾山（Mount Rainier）上空的飛碟、電晶體，以及在蘇克尼克從伯利
 恆把戰爭書卷帶回家的同一週被表決立國的以色列國。典籍把那道窗口讀作一個開
 始於 1945–46 年的揭幕紀元，扣合於西番雅的<em>「有哀號的聲音從魚門發出」</em>
-({% libref(book="zephaniah", chapter=1, verse=10) %}西番雅書 1:10{% end %})
+({% <libref book="zephaniah" chapter={1} verse={10}> %}西番雅書 1:10{% </libref> %})
 ——*「進入水瓶座新紀元的通道……而如果你出生於 1946 年，那並非出於偶然」*
-({% libref(book="the-book-which-tells-the-truth", chapter=5, verse=7) %}TBWTT 5:7{% end %})。
+({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={7}> %}TBWTT 5:7{% </libref> %})。
 懷疑論者會回應說歷史是稠密的，而饑求模式的讀者總能找出各種星座，本頁對此
 供認不諱——它的前置資料寫的是 `speculative`（臆測性），而非 `inferred`
 （推論性）。但此處的賭注比姊妹篇的更為狹窄，而它所倚仗的不是時機，而是文
@@ -184,7 +184,7 @@ ENIAC、雷尼爾山（Mount Rainier）上空的飛碟、電晶體，以及在�
 外，希伯來聖經的每一卷書——而各卷受歡迎的排名本身就是一項資料——約三十六
 份《詩篇》抄本、三十份《申命記》、二十一份《以賽亞書》。那件核心珍品，出
 自埃德-迪卜最初的三卷，就是大以賽亞書卷：7.34 公尺的皮革，五十四欄，全部
-六十六章，抄寫於約公元前 125 年{{ footnote(id="8") }}——一整卷聖經之書，比
+六十六章，抄寫於約公元前 125 年{{ <footnote id="8" /> }}——一整卷聖經之書，比
 每一部現代聖經背後的抄本古老整整一千年，與它們在兩千六百餘處細節上有所歧
 異，而在實質上卻是同一部書。那句話的兩半都要緊。那份相同，摧毀了「中世紀
 文本乃是晚近偽造」的疑慮；那兩千六百處歧異，則摧毀了「曾經存在過某一部固
@@ -204,11 +204,11 @@ Ulrich），這批語料的首席聖經編者，認可詹姆斯·范德坎（Jam
 下傳，以它為準，一切異文讀法與被排除的書卷都是雜訊。那些洞穴以經驗方式了
 結了那樁爭執。在正典之前有一座圖書館——多元的文本、多元的版本，是「一批
 有權威的書」而尚未是「一部有權威的書卷合集」——而那定型是後來才發生的，
-出於人的委員會之手，恰恰一如語料集關於{% wiki(slug="plurality-of-gods") %}那
-場大編修的說法{% end %}所要求的。書卷甚至當場逮住了那些編者。在
-{% libref(book="deuteronomy", chapter=32, verse=8) %}申命記
-32:8{% end %}，{% wiki(slug="masoretic-text") %}馬所拉{% end %}文本說至高者「按以色列人的數目」分定列國；第 4 號洞穴
-的殘片 4QDeutj 作<em>「神的兒子們」</em>{{ footnote(id="5") }}——主流學界判定為原
+出於人的委員會之手，恰恰一如語料集關於{% <wiki slug="plurality-of-gods"> %}那
+場大編修的說法{% </wiki> %}所要求的。書卷甚至當場逮住了那些編者。在
+{% <libref book="deuteronomy" chapter={32} verse={8}> %}申命記
+32:8{% </libref> %}，{% <wiki slug="masoretic-text"> %}馬所拉{% </wiki> %}文本說至高者「按以色列人的數目」分定列國；第 4 號洞穴
+的殘片 4QDeutj 作<em>「神的兒子們」</em>{{ <footnote id="5" /> }}——主流學界判定為原
 文的那一讀法，而其替換則是托夫措辭下的一次「反多神論的改動」。那節眾多神
 聖議會文獻、保羅·沃利斯（Paul Wallis）、毛羅·比廖諾（Mauro Biglino）以及
 這套語料所一同倚仗的經文——列國在耶洛因的兒子們之間的分配——並不是一項重
@@ -220,31 +220,31 @@ Ulrich），這批語料的首席聖經編者，認可詹姆斯·范德坎（Jam
 更深的那一層啟示，不在於那些聖經文本，而在於它們的架上鄰伴，因為那座圖書
 館保存著後世諸正典所扔棄的書卷——而且是成批地保存。
 
-《{% wiki(slug="book-of-enoch") %}以諾書{% end %}》——它在新約《猶大書》中被當作經文引用，此後卻被逐出除埃塞俄比
+《{% <wiki slug="book-of-enoch"> %}以諾書{% </wiki> %}》——它在新約《猶大書》中被當作經文引用，此後卻被逐出除埃塞俄比
 亞以外的每一部聖經——在昆蘭以十一份亞蘭文抄本（4Q201–212）倖存下來，比多
 數聖經之書的抄本還要多。其《天文書》最古老的殘片定年於公元前二世紀初，把
 成書的時間推得更早；在其中，天使烏列（Uriel）向以諾教授了整個社群賴以生
-活的那部 364 天太陽曆{{ footnote(id="4") }}。
+活的那部 364 天太陽曆{{ <footnote id="4" /> }}。
 [《禧年書》](/library/book-of-jubilees/)——把《創世記》復述為一部四十九年
 週期之年代學的作品——以至少十四份、或許十六份抄本倖存，比《詩篇》《申命
 記》《以賽亞書》與《創世記》之外的每一卷聖經之書都得到更好的呈現——而《大
 馬士革文獻》按書名把它引為權威。林指出，這個社群「同樣把」以諾、禧年以及
 它自己的種種規則「當作權威」；並不存在某條使經文就此止步的界線。本項目的
-語料集——它已在自己的{% wiki(slug="reference-corpus-of-the-raelian-canon") %}圖
-書館{% end %}中翻譯並上架了[《以諾書》](/library/book-of-enoch/)與《禧年
+語料集——它已在自己的{% <wiki slug="reference-corpus-of-the-raelian-canon"> %}圖
+書館{% </wiki> %}中翻譯並上架了[《以諾書》](/library/book-of-enoch/)與《禧年
 書》，恰恰是因為傳統的記憶比它的正典更為寬廣——把這一點當作方法的印證：那
 些議會所刪去的書卷並非邊緣的珍玩。在傳統可企及的最古老地層上，它們正是那
 核心的必修課程。
 
 而那是何等的書卷。以諾文學是希伯來傳統自己對
-{% libref(book="genesis", chapter=6, verse=1) %}創世記 6:1–4{% end %} 的擴
+{% <libref book="genesis" chapter={6} verse={1}> %}創世記 6:1–4{% </libref> %} 的擴
 寫——那些娶了人間女子的耶洛因的兒子們、隨之而來的巨人、那些教授被禁之術並
 為此受罰的守望者——它是本語料集在
-{% wiki(slug="serpent") %}蛇{% end %}與
-{% wiki(slug="adamites") %}亞當之裔{% end %}種種敘事之下所處理的一切的種子
+{% <wiki slug="serpent"> %}蛇{% </wiki> %}與
+{% <wiki slug="adamites"> %}亞當之裔{% </wiki> %}種種敘事之下所處理的一切的種子
 文本，也是典籍自己那一陳述的種子文本，即那些創造者<em>「能與他們按自己形像所
 造之人的女兒交合，並藉她們生下非凡的兒女」</em>
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=55) %}TBWTT 2:55{% end %})。
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={55}> %}TBWTT 2:55{% </libref> %})。
 昆蘭還藏有一部進一步的以諾作品，正典把它失落得如此徹底，以至於唯有摩尼的
 異端徒眾還記得它：那部《巨人書》，約十份抄本，其中守望者的巨人兒子們——歐
 海亞（Ohyah）、哈海亞（Hahyah）、馬哈瓦（Mahaway）——夢見了將臨的洪水，並
@@ -264,19 +264,19 @@ Ulrich），這批語料的首席聖經編者，認可詹姆斯·范德坎（Jam
 一切詮釋框架，那場景仍見證了這一點：第二聖殿時期的猶太人，覺得一個人類孩
 子可能由來自天上的存有所生，是完全可以想像之事，並就這一可能性寫下了家庭
 戲劇。語料集正是在那樣的一個世界之中讀
-{% wiki(slug="noah") %}挪亞{% end %}。
+{% <wiki slug="noah"> %}挪亞{% </wiki> %}。
 
 ## 被排定時程的解放
 
 若有一個主題把那些教派書卷組織了起來，那便是時間——被度量的、被劃分為週期
 的、被倒數計時的時間——而在此，那座圖書館的關切與本項目的關切平行得如此貼
 近，以至於這一節幾乎可以自己寫出自己。這套語料以
-{% wiki(slug="wheel-of-heaven") %}天之輪{% end %}命名；它的年代學運行於自
-{% wiki(slug="great-year") %}歲差週期{% end %}切分出的
-{% wiki(slug="world-age") %}世界紀元{% end %}之上；它的
-{% wiki(slug="great-return") %}末世論則是一場被排定時程的回歸{% end %}。昆
+{% <wiki slug="wheel-of-heaven"> %}天之輪{% </wiki> %}命名；它的年代學運行於自
+{% <wiki slug="great-year"> %}歲差週期{% </wiki> %}切分出的
+{% <wiki slug="world-age"> %}世界紀元{% </wiki> %}之上；它的
+{% <wiki slug="great-return"> %}末世論則是一場被排定時程的回歸{% </wiki> %}。昆
 蘭社群的年代學運行於自一部完美之週的曆法切分出的禧年
-{{ footnote(id="7") }}之上，而它的末世論是一場被排定時程的解放。
+{{ <footnote id="7" /> }}之上，而它的末世論是一場被排定時程的解放。
 
 先說曆法。與聖殿的陰曆年相對，這個社群守著以諾與禧年那部 364 天的太陽曆
 ——五十二個整週，每一個節期永遠落在它固定的星期幾之上。像 4QOtot 這樣的曆
@@ -302,27 +302,27 @@ Ulrich），這批語料的首席聖經編者，認可詹姆斯·范德坎（Jam
 >
 > —— 11QMelchizedek，把詩篇 82:1 應用於麥基洗德（Vermes 譯）
 
-在這篇前基督教時代的猶太文本中，{% libref(book="psalms", chapter=82, verse=1) %}詩
-篇 82 篇{% end %}{{ footnote(id="6") }}的那個 *elohim*，就是麥基洗德——一位
+在這篇前基督教時代的猶太文本中，{% <libref book="psalms" chapter={82} verse={1}> %}詩
+篇 82 篇{% </libref> %}{{ <footnote id="6" /> }}的那個 *elohim*，就是麥基洗德——一位
 天上的存有，他不是耶和華，他在諸神的議會中主持，他將「執行神審判的報應」
 去對付彼列（Belial）與他的諸靈，而他那「蒙悅納之年」（這一措辭取自
-{% libref(book="isaiah", chapter=61, verse=2) %}以賽亞書 61 章{% end %}，麥
+{% <libref book="isaiah" chapter={61} verse={2}> %}以賽亞書 61 章{% </libref> %}，麥
 基洗德站在了文本原本安置耶和華之處）落在第十個禧年的末尾，其時「必為一切
 光明之子成就贖罪」。語料集的讀者對此無須任何幫助。一個複數的耶洛因；其中
 持有職分與轄權的具名個體；一個施行審判的
-{% wiki(slug="council-of-the-eternals") %}議會{% end %}；一場並非在人配得之時、
+{% <wiki slug="council-of-the-eternals"> %}議會{% </wiki> %}；一場並非在人配得之時、
 而是在那計數完滿之時方才到來的解放——這卷書卷就是那框架的神聖議會世界，由
 希伯來人之手寫於基督教之前一個世紀，而它自始至終就躺在一隻陶罐裡。圍繞著
 它的，是《安息日獻祭之歌》——那部十份抄本的天使禮儀，其中那些敬拜的天軍
 被稱作 *elohim* 與 *elim*，「有如神者」，而那循環在 *merkavah*、即以西結
 的戰車寶座之前達至高潮——學界把這部禮儀視為後來那
-{% wiki(slug="hekhalot-literature") %}戰車神秘主義{% end %}的溫床，而語料集
+{% <wiki slug="hekhalot-literature"> %}戰車神秘主義{% </wiki> %}的溫床，而語料集
 則以運作的方式來讀它。而在橫跨五座洞穴的七份抄本之中，躺著那部亞蘭文的新
 耶路撒冷，其中一位天使手持一根七肘的量竿，領著一名先見者走過一座尺寸巨
 大、被精確枚舉的城——十二道城門以各支派命名，一個又一個整齊劃一的街區——它
 是啟示錄那座被丈量之城的直系祖先，也是這套語料
-{% wiki(slug="new-jerusalem") %}新耶路撒冷{% end %}與
-{% wiki(slug="embassy") %}大使館{% end %}條目背後的那個文本家族：未來作為
+{% <wiki slug="new-jerusalem"> %}新耶路撒冷{% </wiki> %}與
+{% <wiki slug="embassy"> %}大使館{% </wiki> %}條目背後的那個文本家族：未來作為
 建築而到來，被規定到肘為單位，等候著它的地基。
 
 也要標出那分歧之處，正如本項目的紀律所要求的。那個社群的時程運行於禧年之
@@ -349,7 +349,7 @@ Ulrich），這批語料的首席聖經編者，認可詹姆斯·范德坎（Jam
 也沒有教義審查官，只有機構的虛榮、人手的不足，以及人不願分享的那份心性；
 那些文本一旦被釋出，其中並無任何一座教會需要隱藏之物。那樁醜聞是遲緩之
 罪，而非壓制之罪——每當這套語料在別處掂量種種
-{% wiki(slug="military-cover-up-of-exobiology") %}掩蓋{% end %}的主張時，這
+{% <wiki slug="military-cover-up-of-exobiology"> %}掩蓋{% </wiki> %}的主張時，這
 一點都值得記取。
 
 而那開啟，一旦開始，便沒有停止。整批語料如今都已用多光譜光線拍攝下來，並
@@ -357,7 +357,7 @@ Ulrich），這批語料的首席聖經編者，認可詹姆斯·范德坎（Jam
 造，這是一記來自相反方向的告誡；撒迦利亞書與那鴻書的新希臘文殘片於 2021
 年出自「恐怖之洞」（Cave of Horror），是六十年來的頭一批；而在 2025 年，
 一支格羅寧根團隊訓練了一個人工智慧模型去為那些抄本重新定年——它的建造者恰
-如其分地把它命名為以諾（Enoch）{{ footnote(id="8") }}——並開始把某些書卷向
+如其分地把它命名為以諾（Enoch）{{ <footnote id="8" /> }}——並開始把某些書卷向
 其作者自己的在世年代推近。為著末時而封緘的書卷不斷開啟，依循著一份沒有哪
 位編者能控制的時程。
 
@@ -398,8 +398,8 @@ Ulrich），這批語料的首席聖經編者，認可詹姆斯·范德坎（Jam
 了；那語言復活了；那圓頂在最古老的以賽亞之上升起，而那堵黑牆對面守著它的
 崗位，因為那光明與黑暗的戰爭尚未完結。語料集主張，那立約者所守的計數仍在
 運行——在一個比他們的曆法更古老的輪子上——而他們以第十個禧年之名所等候
-的，正是它以{% wiki(slug="great-return") %}回歸{% end %}之名所等候的。以那
-一解讀而論，{% wiki(slug="dead-sea-scrolls") %}死海古卷{% end %}不僅僅是這個紀元的第一樁偉大考古事件。它們是元年的第
+的，正是它以{% <wiki slug="great-return"> %}回歸{% </wiki> %}之名所等候的。以那
+一解讀而論，{% <wiki slug="dead-sea-scrolls"> %}死海古卷{% </wiki> %}不僅僅是這個紀元的第一樁偉大考古事件。它們是元年的第
 一份交付：那傳統封緘的信件，郵戳蓋於聖殿傾覆之時，收件人是末時，而它被開
 啟了——在清晨，由一個手握石子的男孩——恰好準時。
 
@@ -408,15 +408,15 @@ Ulrich），這批語料的首席聖經編者，認可詹姆斯·范德坎（Jam
 - 姊妹篇詳解[《在元年甦醒的書卷》](/articles/the-scrolls-that-woke-in-year-one/)
   ——那些陶罐*遭遇*了什麼：發現的經過、那樁長達四十年的出版醜聞，以及那個
   元年共時性的完整面貌。
-- {% wiki(slug="apocalypse") %}啟示{% end %}條目，可資完整參看 1945–46 年
+- {% <wiki slug="apocalypse"> %}啟示{% </wiki> %}條目，可資完整參看 1945–46 年
   作為那揭幕紀元之開端的框架處理，以及時間軸的
   [水瓶座時代](/timeline/age-of-aquarius/)一章，可資參看那元年叢集在其歲差
   背景中的樣貌。
 - 語料集的[《以諾書》](/library/book-of-enoch/)與
   [《禧年書》](/library/book-of-jubilees/)譯本，可資參看那些洞穴為傳統的核
   心所復原的兩部失落之書。
-- {% wiki(slug="plurality-of-gods") %}眾神的複數性{% end %}與
-  {% wiki(slug="council-of-the-eternals") %}永恆者議會{% end %}條目，可資參看
+- {% <wiki slug="plurality-of-gods"> %}眾神的複數性{% </wiki> %}與
+  {% <wiki slug="council-of-the-eternals"> %}永恆者議會{% </wiki> %}條目，可資參看
   4QDeutj 與 11QMelchizedek 以古代形式所承載的那些神聖議會文本的框架解讀。
 - [《最早的清真寺朝向佩特拉，而非麥加》](/articles/the-first-mosques-faced-petra-not-mecca/)，
   可資參看同一份沙漠檔案的另一端——死海裂谷在其南岸所保存的那些納巴泰朝

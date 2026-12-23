@@ -43,12 +43,14 @@ references = [
 ]
 
 [extra.infobox]
-type = "Branch of synthetic biology; in an older sense, the biology of hypothetical extraterrestrial life"
-etymology = "Greek *xénos* ('stranger, foreign') + *biología*; in its current sense popularised by Markus Schmidt (2010)"
-principal_programmes = "Xeno-nucleic acids (XNAs); unnatural base pairs and expanded genetic alphabets; non-canonical amino acids and recoded genetic codes; synthetic auxotrophy for biocontainment"
-landmarks = "Marlière's manifesto (2009); Schmidt's biosafety programme (2010); heritable and evolvable XNAs (Pinheiro et al., 2012); a semi-synthetic organism with a six-letter genetic alphabet (Malyshev et al., 2014); synthetic auxotrophs (Mandell et al., 2015); eight-letter hachimoji DNA (Hoshika et al., 2019)"
-in_the_canon = "The canon describes created life as synthesized from terrestrial chemical components, in its creators' image and interfertile with them. It describes no non-standard biochemistry, for Earth's life, for the Elohim, or for other worlds"
-distinguished_from = "Astrobiology/exobiology (the study of life beyond Earth); synthetic genomics (genome design within standard biochemistry); pantropy (adapting organisms to other environments, whatever their chemistry)"
+rows = [
+    ["type", "Branch of synthetic biology; in an older sense, the biology of hypothetical extraterrestrial life"],
+    ["etymology", "Greek *xénos* ('stranger, foreign') + *biología*; in its current sense popularised by Markus Schmidt (2010)"],
+    ["principal_programmes", "Xeno-nucleic acids (XNAs); unnatural base pairs and expanded genetic alphabets; non-canonical amino acids and recoded genetic codes; synthetic auxotrophy for biocontainment"],
+    ["landmarks", "Marlière's manifesto (2009); Schmidt's biosafety programme (2010); heritable and evolvable XNAs (Pinheiro et al., 2012); a semi-synthetic organism with a six-letter genetic alphabet (Malyshev et al., 2014); synthetic auxotrophs (Mandell et al., 2015); eight-letter hachimoji DNA (Hoshika et al., 2019)"],
+    ["in_the_canon", "The canon describes created life as synthesized from terrestrial chemical components, in its creators' image and interfertile with them. It describes no non-standard biochemistry, for Earth's life, for the Elohim, or for other worlds"],
+    ["distinguished_from", "Astrobiology/exobiology (the study of life beyond Earth); synthetic genomics (genome design within standard biochemistry); pantropy (adapting organisms to other environments, whatever their chemistry)"],
+]
 +++
 
 **Xenobiology** is the branch of [synthetic biology](../synthetic-biology/) that
@@ -158,11 +160,11 @@ reports: the dictated messages of *The Book Which Tells the Truth* (1974) and
 *Let's Welcome the Extra-terrestrials* (1979). Quotations below are from the
 French base text.
 
-{% claim(type="direct", id="woh-claim-0074") %}The canon describes the life the
+{% <claim type="direct" id="woh-claim-0074"> %}The canon describes the life the
 Elohim made on Earth as synthesized from chemistry: plant cells created « à
 partir de rien d'autre que des produits chimiques » ("from nothing other than
 chemical products," TBWTT-2:16), after earlier work on their home world on
-« cellules vivantes en éprouvettes » ("living cells in test tubes," TBWTT-2:2).{% end %}
+« cellules vivantes en éprouvettes » ("living cells in test tubes," TBWTT-2:2).{% </claim> %}
 Raël's commentary reads Genesis 2:7, where God forms the man from the dust of the
 ground with the Hebrew potter's verb *yāṣar*, in the same terms: the creator
 « a pris un peu des composants chimiques que l'on trouve dans la terre et ils
@@ -183,7 +185,7 @@ divergence. The Elohim's atmosphere and Earth's are each unbreathable for the
 other (TBWTT-1:61; 3:42), and the speaker breathes « un air différent du vôtre »
 ("an air different from yours," TBWTT-7:4).
 
-{% claim(type="direct", id="woh-claim-0074") %}One passage states a forward plan
+{% <claim type="direct" id="woh-claim-0074"> %}One passage states a forward plan
 that is the canon's own version of [pantropy](../pantropy/): when a planet ceases
 to be habitable, a civilization must either move or undertake « la création
 d'une forme de vie humanoïde adaptée à un autre monde … Si le milieu ne peut
@@ -191,7 +193,7 @@ s'adapter aux hommes, il faut créer un homme adapté au milieu » ("the creatio
 a humanoid form of life adapted to another world … If the environment cannot
 adapt to men, one must create a man adapted to the environment," TBWTT-4:61),
 for example « une autre race d'hommes vivant dans une atmosphère totalement
-différente ».{% end %} The difference the passage names is physiological, an
+différente ».{% </claim> %} The difference the passage names is physiological, an
 atmosphere. Nothing in it concerns genetic chemistry.
 
 On heredity the messages stay at the level of a plan: the cell carries « le plan
@@ -199,11 +201,11 @@ physique et intellectuel de l'être » (ETTMTTP-2:30), and the body forms accord
 to the plan defined at conception by « les gènes du mâle et de la femelle »
 (ETTMTTP-2:33).
 
-{% claim(type="direct", id="woh-claim-0074") %}The canon nowhere describes
+{% <claim type="direct" id="woh-claim-0074"> %}The canon nowhere describes
 non-standard biochemistry, alternative genetic chemistries, or the molecular
 makeup of the Elohim or of life on other worlds. The dictated messages use no
 vocabulary of DNA, nucleotides, or amino acids; their only genetic term is the
-« gènes » of ETTMTTP-2:33, which names no chemistry.{% end %} The absence is an
+« gènes » of ETTMTTP-2:33, which names no chemistry.{% </claim> %} The absence is an
 omission: it neither affirms nor denies a universal biochemistry.
 
 ### Raël's alphabet gloss
@@ -231,13 +233,13 @@ code of mainstream biology; its atom-for-letter analogy does not.
 
 ## In the Wheel of Heaven reading
 
-{% claim(type="inferred", id="woh-claim-0065") %}The corpus reads humanity's
+{% <claim type="inferred" id="woh-claim-0065"> %}The corpus reads humanity's
 acquisition of life-engineering capability (genetic engineering, synthetic
 biology, synthetic genomics) as the framework's most concrete predicted
 convergence: the canon describes the creation in engineering terms and charges
 its creations to do the same work in time, « créer ailleurs d'autres humanités,
 scientifiquement » ("to create other humanities elsewhere, scientifically,"
-ETTMTTP-3:23).{% end %} The registered landmark of that trajectory is the 2010
+ETTMTTP-3:23).{% </claim> %} The registered landmark of that trajectory is the 2010
 bacterial cell controlled by a chemically synthesized genome. Xenobiology is not
 one of the disciplines the reading names, and the convergence yields the
 availability of a mechanism and nothing more. That life can now be engineered,
@@ -252,16 +254,16 @@ life. The canon's own engineered humanoids of TBWTT-4:61 are adapted to a
 different atmosphere; the passage leaves their chemistry unstated, and the
 corpus assigns them none.
 
-{% claim(type="framework", id="woh-claim-0047") %}Per the canon, Earth's humanity
-is one of several humanities the Elohim created on several worlds.{% end %} The
+{% <claim type="framework" id="woh-claim-0047"> %}Per the canon, Earth's humanity
+is one of several humanities the Elohim created on several worlds.{% </claim> %} The
 canon gives the biology of those humanities no content beyond their likeness to
 their creators, and the corpus does not supply one: whether they share Earth's
 biochemistry is a question the sources leave open.
 
-{% claim(type="inferred", id="woh-claim-0067") %}In science's own taxonomy the
+{% <claim type="inferred" id="woh-claim-0067"> %}In science's own taxonomy the
 Elohim hypothesis is an instance of directed panspermia, the possibility Francis
 Crick and Leslie Orgel described in 1973, of life on Earth deliberately sown by
-an advanced civilization.{% end %} The category supplies a place for the
+an advanced civilization.{% </claim> %} The category supplies a place for the
 hypothesis among scientific possibilities; it is no evidence for it, and neither
 astrobiology nor xenobiology is enlisted for the framework.
 

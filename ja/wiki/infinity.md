@@ -25,19 +25,21 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "宇宙が空間的、時間的、階層的な次元にわたって無限に広がることを定式化する、基礎となる宇宙論的枠組み"
-basic_premise = "宇宙は互いに補強し合う三つの次元に沿って無限である:空間的広がり(境界も果ても中心もない)、時間的広がり(始まりも終わりもない)、階層的スケール(最小のスケールも最大のスケールもない)"
-core_image = "物質には始まりも終わりもない。なぜなら「何も失われず、何も創られず、すべては変化する」からである(『地球外生命体は私を彼らの惑星へ連れて行った』のヤハウェ)"
-domain = "あらゆるスケール、あらゆる時間、あらゆる場所にわたるすべての宇宙論的構造"
-mathematical_status = "主流のカントール的な超限数学(集合論の内部で無限の順序を扱う)とは異なる。この枠組みの無限は集合論的なものではなく物理的・宇宙論的なものであり、数学的な無限はその中の一つの定式化である"
-relationship_to_mainstream_cosmology = "ビッグバン宇宙論(約138億年の有限の年齢、宇宙の地平線によって定まる有限の観測可能な広がり、宇宙原理による大きなスケールでの一様性と等方性)とは異なる。この枠組みは、宇宙を年齢において無限、広がりにおいて無限であり、一様・等方ではなくフラクタル的・階層的・自己相似的なものとみなす"
-relationship_to_other_framework_entries = "Foundational; Fractal Cosmology operates as spatial dimension within Infinity; Mass Effect operates as temporal dimension; Cosmic Chain operates as causal-cosmic-civilizational dimension; Four Levels operates as ethical-practical correlate"
-distinguished_from = "ビッグバン宇宙論(有限の年齢と有限の観測可能な広がり)。数学的な無限のみ(基礎となる枠組みではなく、一つの定式化)。超自然的な神の枠組み(「神」を無限と混同する)。主流の多宇宙論の提案(開かれた無限の階層ではなく、複数の宇宙からなる構造)"
-status_in_source_material = "ラエルの原典資料は複数の箇所でこの枠組みを明示的に定式化している。相互に補強し合う三つの次元というコーパスの定式化は、原典が直接述べる範囲を超えている"
-principal_text = "『真実を告げる書』(ヴォリロン/ラエル、1974年)。『地球外生命体は私を彼らの惑星へ連れて行った』(1975年)、「神も魂もない」。『地球外生命体を歓迎しよう』(1979年)、「創造者たちの創造者を創造したのは誰か?」とさまざまなFAQの箇所。Wheel of Heaven コーパスの終章第II節"
+rows = [
+    ["type", "宇宙が空間的、時間的、階層的な次元にわたって無限に広がることを定式化する、基礎となる宇宙論的枠組み"],
+    ["basic_premise", "宇宙は互いに補強し合う三つの次元に沿って無限である:空間的広がり(境界も果ても中心もない)、時間的広がり(始まりも終わりもない)、階層的スケール(最小のスケールも最大のスケールもない)"],
+    ["core_image", "物質には始まりも終わりもない。なぜなら「何も失われず、何も創られず、すべては変化する」からである(『地球外生命体は私を彼らの惑星へ連れて行った』のヤハウェ)"],
+    ["domain", "あらゆるスケール、あらゆる時間、あらゆる場所にわたるすべての宇宙論的構造"],
+    ["mathematical_status", "主流のカントール的な超限数学(集合論の内部で無限の順序を扱う)とは異なる。この枠組みの無限は集合論的なものではなく物理的・宇宙論的なものであり、数学的な無限はその中の一つの定式化である"],
+    ["relationship_to_mainstream_cosmology", "ビッグバン宇宙論(約138億年の有限の年齢、宇宙の地平線によって定まる有限の観測可能な広がり、宇宙原理による大きなスケールでの一様性と等方性)とは異なる。この枠組みは、宇宙を年齢において無限、広がりにおいて無限であり、一様・等方ではなくフラクタル的・階層的・自己相似的なものとみなす"],
+    ["relationship_to_other_framework_entries", "Foundational; Fractal Cosmology operates as spatial dimension within Infinity; Mass Effect operates as temporal dimension; Cosmic Chain operates as causal-cosmic-civilizational dimension; Four Levels operates as ethical-practical correlate"],
+    ["distinguished_from", "ビッグバン宇宙論(有限の年齢と有限の観測可能な広がり)。数学的な無限のみ(基礎となる枠組みではなく、一つの定式化)。超自然的な神の枠組み(「神」を無限と混同する)。主流の多宇宙論の提案(開かれた無限の階層ではなく、複数の宇宙からなる構造)"],
+    ["status_in_source_material", "ラエルの原典資料は複数の箇所でこの枠組みを明示的に定式化している。相互に補強し合う三つの次元というコーパスの定式化は、原典が直接述べる範囲を超えている"],
+    ["principal_text", "『真実を告げる書』(ヴォリロン/ラエル、1974年)。『地球外生命体は私を彼らの惑星へ連れて行った』(1975年)、「神も魂もない」。『地球外生命体を歓迎しよう』(1979年)、「創造者たちの創造者を創造したのは誰か?」とさまざまなFAQの箇所。Wheel of Heaven コーパスの終章第II節"],
+]
 +++
 
-**Infinity** is the foundational cosmological framework of the Wheel of Heaven corpus. It holds that **the cosmos is infinite along three mutually reinforcing dimensions**: infinite in **spatial extent** (no boundary, no edge, no center), infinite in **temporal extent** (no beginning, no end), and infinite in **hierarchical scale** (no smallest scale, no largest scale). Its source warrant is the Yahweh-delivered passages in *The Book Which Tells the Truth* (1974) and *Extra-Terrestrials Took Me to Their Planet* (1975), developed through the Outro Section II of *timeline.epub*. Within it, **Fractal Cosmology** is the spatial dimension, the **{% wiki(slug="mass-effect") %}Mass Effect{% end %}** the temporal-scaling dimension, the **Cosmic Chain** the causal-cosmic-civilizational dimension, and the **Four Levels** the ethical-practical correlate.
+**Infinity** is the foundational cosmological framework of the Wheel of Heaven corpus. It holds that **the cosmos is infinite along three mutually reinforcing dimensions**: infinite in **spatial extent** (no boundary, no edge, no center), infinite in **temporal extent** (no beginning, no end), and infinite in **hierarchical scale** (no smallest scale, no largest scale). Its source warrant is the Yahweh-delivered passages in *The Book Which Tells the Truth* (1974) and *Extra-Terrestrials Took Me to Their Planet* (1975), developed through the Outro Section II of *timeline.epub*. Within it, **Fractal Cosmology** is the spatial dimension, the **{% <wiki slug="mass-effect"> %}Mass Effect{% </wiki> %}** the temporal-scaling dimension, the **Cosmic Chain** the causal-cosmic-civilizational dimension, and the **Four Levels** the ethical-practical correlate.
 
 The framework is structurally distinct from mainstream Big Bang cosmology, which holds the universe **finite in age** (about 13.8 billion years), **finite in observable extent** (the cosmic horizon), and **homogeneous-and-isotropic** at large scales (the cosmological principle). Infinity rejects each: the cosmos is infinite in age (the Big Bang being at most the start of our observable region, not of being itself), infinite in extent (the cosmic horizon bounding our observation, not being itself), and **fractal-hierarchical-self-similar** rather than homogeneous, each scale revealing further structure rather than smoothing into uniformity. It is therefore not a refinement of mainstream cosmology but a structurally different position.
 
@@ -269,7 +271,7 @@ The cosmos extends indefinitely in time. There is **no beginning** — any era p
 
 #### 3. Hierarchical infinity
 
-The cosmos extends indefinitely in scale. {% claim(type="framework", id="woh-claim-0023") %}There is **no smallest scale**: the atoms of our bodies contain, on the source's claim, intelligent beings whose worlds we cannot perceive, whose atoms contain smaller beings still, without termination.{% end %} There is **no largest scale**: the Earth is a particle of an atom of an atom of the hand of a gigantic being, itself one figure in a vastly larger world containing yet more gigantic beings, without termination. The same process runs upward and downward — no privileged scale, no asymmetry — symmetric across the infinite hierarchy, framing both the Fractal Cosmology framework's spatial-self-similar content and the Mass Effect framework's time-scaling content.
+The cosmos extends indefinitely in scale. {% <claim type="framework" id="woh-claim-0023"> %}There is **no smallest scale**: the atoms of our bodies contain, on the source's claim, intelligent beings whose worlds we cannot perceive, whose atoms contain smaller beings still, without termination.{% </claim> %} There is **no largest scale**: the Earth is a particle of an atom of an atom of the hand of a gigantic being, itself one figure in a vastly larger world containing yet more gigantic beings, without termination. The same process runs upward and downward — no privileged scale, no asymmetry — symmetric across the infinite hierarchy, framing both the Fractal Cosmology framework's spatial-self-similar content and the Mass Effect framework's time-scaling content.
 
 ### The integration of the three dimensions
 

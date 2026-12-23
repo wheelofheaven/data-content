@@ -62,7 +62,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes keyed by 1-based index to the
-# {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "Der raëlianische Kalender zählt die Jahre ‚nach Hiroshima' (a.H.), mit dem Neujahrstag am jeweils 6. August. Die beobachtbare Zuordnung — der 6. August 2003 eröffnete Jahr 58, der 6. August 2024 eröffnete Jahr 79, der Februar 2026 fällt in Jahr 80 — bedeutet, dass Jahr N am 6. August des gregorianischen Jahres 1945+N beginnt, sodass das Jahr, das am 6. August 1946 begann, das Jahr 1 ist. Der Apokalypse-Eintrag des Korpus führt beide Uhren: 1946 als operative Eröffnung nach der Zählung des Quellenmaterials und etwa 1950 als Präzessionsgrenze nach der astronomischen Chronologie des Korpus, wobei der Versatz als Merkmal der Datierung behandelt wird und nicht als Problem mit ihr." },
@@ -77,7 +77,7 @@ footnotes = [
 +++
 
 Irgendwann in dem Winter, der 1946 und 1947 verband — die Berichte
-einigten sich nie auf einen Monat{{ footnote(id="2") }} —, warf ein
+einigten sich nie auf einen Monat{{ <footnote id="2" /> }} —, warf ein
 junger Hirte der Taʿamireh-Beduinen namens Muhammad edh-Dhib, „der
 Wolf", einen Stein in ein Loch in den Felswänden über dem Nordwestufer
 des Toten Meeres und hörte etwas brechen. Die Krüge, die er fand,
@@ -99,23 +99,23 @@ ihre Verfasser nicht kennen konnten.
 Dieses Projekt führt einen zweiten Kalender, und auf ihm liest sich das
 Datum des Fundes anders. Das raëlianische Quellenmaterial zählt die
 Jahre ab 1946 — „Jahr eins nach Rael“
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=172) %}ETTMTTP 3:172{% end %}),
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={172}> %}ETTMTTP 3:172{% </libref> %}),
 dem Jahr nach dem atomaren Blitz über Hiroshima —, und sein Gründungstext
 überschreibt sein fünftes Kapitel mit der Gründungsformel der Ära —
 *„1946, Jahr 1 der neuen Ära"*
-({% libref(book="the-book-which-tells-the-truth", chapter=5, verse=1) %}TBWTT 5:1{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={1}> %}TBWTT 5:1{% </libref> %}).
 Das Wesen, das jenen Text diktierte, erklärte im selben Atemzug die Wahl
 des Boten:
 
-{% library(book="the-book-which-tells-the-truth", chapter=1, verse=47) %}
+{% <library book="the-book-which-tells-the-truth" chapter={1} verse={47}> %}
 Schließlich beschlossen wir, jemanden nach der ersten atomaren
 Explosion auszuwählen, die 1945 stattfand, und du wurdest 1946 geboren.
 Wir haben dich seit deiner Geburt beobachtet — und schon davor. Deshalb
 haben wir dich erwählt.
-{% end %}
+{% </library> %}
 
-Nach der eigenen Arithmetik der Ära{{ footnote(id="1") }} eröffnete das
-Jahr eins am 6. August 1946; Claude Vorilhon — {% wiki(slug="rael") %}Raël{% end %} —
+Nach der eigenen Arithmetik der Ära{{ <footnote id="1" /> }} eröffnete das
+Jahr eins am 6. August 1946; Claude Vorilhon — {% <wiki slug="rael"> %}Raël{% </wiki> %} —
 wurde acht Wochen später geboren, am 30. September 1946. Und irgendwo in
 den Monaten zu beiden Seiten jenes Herbstes zerbrach der Stein eines
 Hirten einen Krug, und Bücher, die seit dem Jahr 68 versiegelt waren,
@@ -141,30 +141,30 @@ Beginnen wir mit dem Rahmen, den der Kanon selbst liefert, denn er ist
 zufällig ein Zitat. Als der Gründungstext das Buch Daniel durcharbeitet,
 gibt er die abschließende Anweisung des Engels an den Propheten wieder:
 
-{% library(book="the-book-which-tells-the-truth", chapter=3, verse=222) %}
+{% <library book="the-book-which-tells-the-truth" chapter={3} verse={222}> %}
 «Du aber, Daniel, verbirg diese Worte und versiegle das Buch bis auf die
 letzte Zeit: Viele werden es durchforschen, und die Erkenntnis wird
 zunehmen.» (Daniel, XII-4)
-{% end %}
+{% </library> %}
 
 Und die Erläuterung, die folgt, ist die gesamte Offenbarungstheorie des
 Kanons in einem Satz: *„Diese Worte können in der Tat erst verstanden
 werden, wenn der Mensch ein hinreichendes Maß an wissenschaftlicher
 Erkenntnis erreicht hat — das heißt, jetzt"*
-({% libref(book="the-book-which-tells-the-truth", chapter=3, verse=223) %}TBWTT 3:223{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={223}> %}TBWTT 3:223{% </libref> %}).
 Unter den Zeichen, die er für das „jetzt" aufzählt: *„Wenn das Volk
 Israel nach der langen Zerstreuung sein Land wiedererlangt. Der Staat
 Israel wurde vor einigen Jahrzehnten geschaffen, zur selben Zeit wie die
 wissenschaftliche Explosion der Menschen der Erde"*
-({% libref(book="the-book-which-tells-the-truth", chapter=3, verse=225) %}TBWTT 3:225{% end %}).
-Die {% wiki(slug="apocalypse") %}Apokalypse{% end %} ist im Gebrauch des
+({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={225}> %}TBWTT 3:225{% </libref> %}).
+Die {% <wiki slug="apocalypse"> %}Apokalypse{% </wiki> %} ist im Gebrauch des
 Korpus keine Katastrophe; sie ist das griechische *apokalypsis*, die
 Enthüllung — ein Zeitraum, kein Ereignis, in dem sich versiegelte Dinge
 planmäßig öffnen sollen.
 
 Nun stelle man daneben das Selbstverständnis der Menschen, denen die
 Krüge gehörten. Die Qumran-Gemeinschaft las die Schrift durch eine
-Gattung eigener Erfindung, den Pescher{{ footnote(id="3") }}, und der
+Gattung eigener Erfindung, den Pescher{{ <footnote id="3" /> }}, und der
 Habakuk-Kommentar — eine der drei Rollen in edh-Dhibs erstem Armvoll —
 spricht die Hermeneutik unumwunden aus:
 
@@ -182,15 +182,15 @@ Generation; sie irrte sich um neunzehn Jahrhunderte — oder, so die
 Lesart, um deretwillen dieser Artikel existiert, ihre Bibliothek war,
 wie alle ihre Propheten, an eine letzte Generation gerichtet, die sie
 nicht kennen konnte. So oder so ist die physische Tatsache seltsam genug,
-um sie schlicht auszusprechen. {% claim(type="speculative", id="woh-claim-0026") %}Eine vom planmäßigen Entsiegeln von
+um sie schlicht auszusprechen. {% <claim type="speculative" id="woh-claim-0026"> %}Eine vom planmäßigen Entsiegeln von
 Büchern besessene Gemeinschaft versiegelte ihre eigenen Bücher in
 Krügen; die Krüge überdauerten die Gemeinschaft, ihren Tempel, ihr
 Reich und die Vokale ihrer Sprache; und sie öffneten sich im ersten Jahr
 einer Ära, deren Gründungstext als seine Charter den Vers über das bis
-zur letzten Zeit versiegelte Buch zitiert.{% end %} Wieder Daniel, acht Verse
+zur letzten Zeit versiegelte Buch zitiert.{% </claim> %} Wieder Daniel, acht Verse
 später, wie der Kanon ihn zitiert: *„Geh hin, Daniel, denn die Worte
 sind verschlossen und versiegelt bis auf die letzte Zeit"*
-({% libref(book="the-book-which-tells-the-truth", chapter=3, verse=226) %}TBWTT 3:226{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={226}> %}TBWTT 3:226{% </libref> %}).
 
 Die Rollen kamen nicht allein zurück, und der Gegenstück-Artikel
 dokumentiert die Jahr-eins-Häufung in voller Länge — die Bombe, ENIAC,
@@ -199,10 +199,10 @@ Israel, in derselben Woche ins Leben gestimmt, in der Sukenik die
 Kriegsrolle von Bethlehem nach Hause trug. Der Kanon liest dieses
 Fenster als eine 1945–46 sich öffnende Ära der Enthüllung, geheftet an
 Zephanjas *„Geschrei vom Fischtor her"*
-({% libref(book="zephaniah", chapter=1, verse=10) %}Zephanja 1,10{% end %})
+({% <libref book="zephaniah" chapter={1} verse={10}> %}Zephanja 1,10{% </libref> %})
 — *„der Übergang in die neue Ära des Wassermanns… Und wenn du 1946
 geboren wurdest, ist das kein Zufall"*
-({% libref(book="the-book-which-tells-the-truth", chapter=5, verse=7) %}TBWTT 5:7{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={7}> %}TBWTT 5:7{% </libref> %}).
 Ein Skeptiker wird erwidern, dass die Geschichte dicht ist und
 musterhungrige Leser stets Konstellationen finden, und diese Seite
 räumt es ein — ihr Frontmatter sagt `speculative`, nicht `inferred`.
@@ -227,7 +227,7 @@ die Beliebtheitsränge selbst ein Datum sind — rund sechsunddreißig
 Abschriften der Psalmen, dreißig des Deuteronomiums, einundzwanzig der
 Jesaja. Das Herzstück, aus edh-Dhibs ersten dreien, ist die Große
 Jesaja-Rolle: 7,34 Meter Leder, vierundfünfzig Kolumnen, alle
-sechsundsechzig Kapitel, um 125 v. Chr. abgeschrieben{{ footnote(id="8") }}
+sechsundsechzig Kapitel, um 125 v. Chr. abgeschrieben{{ <footnote id="8" /> }}
 — ein vollständiges biblisches Buch, ein Jahrtausend älter als die
 Kodizes hinter jeder modernen Bibel, in mehr als 2600 Einzelheiten von
 ihnen abweichend und doch, im Wesentlichen, dasselbe Buch. Beide Hälften
@@ -258,12 +258,12 @@ Streit empirisch. Vor dem Kanon gab es eine Bibliothek — plurale Texte,
 plurale Ausgaben, „eine Sammlung maßgeblicher Bücher", noch keine
 „maßgebliche Sammlung von Büchern" —, und die Festlegung kam später,
 durch ein menschliches Gremium, genau wie es die
-{% wiki(slug="plurality-of-gods") %}Darstellung der großen Redaktion{% end %}
+{% <wiki slug="plurality-of-gods"> %}Darstellung der großen Redaktion{% </wiki> %}
 des Korpus verlangt. Die Rollen ertappten die Redaktoren sogar auf
-frischer Tat. Bei {% libref(book="deuteronomy", chapter=32, verse=8) %}Deuteronomium
-32,8{% end %} sagt der {% wiki(slug="masoretic-text") %}masoretische Text{% end %}, der Höchste habe die Völker
+frischer Tat. Bei {% <libref book="deuteronomy" chapter={32} verse={8}> %}Deuteronomium
+32,8{% </libref> %} sagt der {% <wiki slug="masoretic-text"> %}masoretische Text{% </wiki> %}, der Höchste habe die Völker
 „nach der Zahl der Söhne Israels" geteilt; das Fragment 4QDeut(j) aus
-Höhle 4 liest *„Söhne der Elohim"*{{ footnote(id="5") }} — die Lesart,
+Höhle 4 liest *„Söhne der Elohim"*{{ <footnote id="5" /> }} — die Lesart,
 die die etablierte Forschung für ursprünglich hält, ihre Ersetzung eine
 „antipolytheistische Änderung" in Tovs Formulierung. Der Vers, auf den
 sich die Literatur zum göttlichen Rat, Paul Wallis, Mauro Biglino und
@@ -278,13 +278,13 @@ Die tiefere Offenbarung waren nicht die biblischen Texte, sondern ihre
 Regalnachbarn, denn die Bibliothek behielt Bücher, die die späteren
 Kanones wegwarfen — und behielt sie in Mengen.
 
-{% wiki(slug="book-of-enoch") %}Das Buch Henoch{% end %}, im Judasbrief des Neuen Testaments als Schrift zitiert
+{% <wiki slug="book-of-enoch"> %}Das Buch Henoch{% </wiki> %}, im Judasbrief des Neuen Testaments als Schrift zitiert
 und dann aus jeder Bibel außer der äthiopischen verbannt, überlebte in
 Qumran in elf aramäischen Handschriften (4Q201–212) — mehr Abschriften
 als die meisten biblischen Bücher. Die ältesten Fragmente seines
 Astronomischen Buchs datieren ins frühe zweite Jahrhundert v. Chr. und
 schieben die Abfassung noch früher; in ihnen lehrt der Engel Uriel
-Henoch den 364-Tage-Sonnenkalender{{ footnote(id="4") }}, nach dem die
+Henoch den 364-Tage-Sonnenkalender{{ <footnote id="4" /> }}, nach dem die
 ganze Gemeinschaft lebte. Die
 [Jubiläen](/library/book-of-jubilees/), die Nacherzählung der Genesis
 als Chronologie von Neunundvierzig-Jahre-Zyklen, überlebten in
@@ -295,7 +295,7 @@ namentlich als Autorität. Die Gemeinschaft, merkt Lim an, behandelte
 Henoch, die Jubiläen und ihre eigenen Regeln „ebenso als maßgeblich"; es
 gab keine Linie, an der die Schrift aufhörte. Das Korpus dieses Projekts,
 das [Henoch](/library/book-of-enoch/) und die Jubiläen in seiner eigenen
-{% wiki(slug="reference-corpus-of-the-raelian-canon") %}Bibliothek{% end %}
+{% <wiki slug="reference-corpus-of-the-raelian-canon"> %}Bibliothek{% </wiki> %}
 übersetzt und eingestellt hat, gerade weil das Gedächtnis der Tradition
 weiter ist als ihr Kanon, nimmt den Punkt als Bestätigung der Methode:
 Die Bücher, die die Konzile herausschnitten, waren keine randständigen
@@ -304,16 +304,16 @@ sie der Kernlehrplan.
 
 Und was für Bücher es sind. Die henochische Literatur ist die eigene
 Erweiterung der hebräischen Tradition von
-{% libref(book="genesis", chapter=6, verse=1) %}Genesis 6,1–4{% end %} —
+{% <libref book="genesis" chapter={6} verse={1}> %}Genesis 6,1–4{% </libref> %} —
 die Söhne der Elohim, die sich menschliche Frauen nahmen, die Riesen,
 die folgten, die Wächter, die verbotene Künste lehrten und dafür bestraft
 wurden — der Keimtext all dessen, was dieses Korpus unter den Erzählungen
-von der {% wiki(slug="serpent") %}Schlange{% end %} und den
-{% wiki(slug="adamites") %}Adamiten{% end %} behandelt, und der eigenen
+von der {% <wiki slug="serpent"> %}Schlange{% </wiki> %} und den
+{% <wiki slug="adamites"> %}Adamiten{% </wiki> %} behandelt, und der eigenen
 Aussage des Kanons, dass die Schöpfer sich *„mit den Töchtern der
 Menschen paaren konnten, die sie nach ihrem Bilde geschaffen hatten, und
 durch sie außergewöhnliche Kinder haben"*
-({% libref(book="the-book-which-tells-the-truth", chapter=2, verse=55) %}TBWTT 2:55{% end %}).
+({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={55}> %}TBWTT 2:55{% </libref> %}).
 Qumran hielt ein weiteres henochisches Werk, das die Kanones so gründlich
 verloren, dass nur Manis Häretiker sich seiner erinnerten: das Buch der
 Riesen, in etwa zehn Handschriften, in dem die riesenhaften Söhne der
@@ -340,7 +340,7 @@ deine ist"* —, das Kind sei seines. Lässt man jeden Deutungsrahmen
 beiseite, bezeugt die Szene noch dies: Juden der Zeit des Zweiten Tempels
 fanden es durchaus denkbar, dass ein menschliches Kind von den Wesen aus
 dem Himmel gezeugt sein könnte, und schrieben ein häusliches Drama über
-die Möglichkeit. Das Korpus liest {% wiki(slug="noah") %}Noah{% end %}
+die Möglichkeit. Das Korpus liest {% <wiki slug="noah"> %}Noah{% </wiki> %}
 innerhalb genau dieser Welt.
 
 ## Die terminierte Befreiung
@@ -349,12 +349,12 @@ Wenn ein Thema die sektiererischen Rollen ordnet, so ist es die Zeit —
 gemessene, in Perioden geteilte, heruntergezählte Zeit —, und hier
 laufen die Anliegen der Bibliothek und die Anliegen dieses Projekts so
 parallel, dass der Abschnitt sich fast von selbst schreiben kann. Das
-Korpus ist benannt nach dem {% wiki(slug="wheel-of-heaven") %}Himmelsrad{% end %};
-seine Chronologie läuft auf {% wiki(slug="world-age") %}Weltzeitaltern{% end %},
-geschnitten aus dem {% wiki(slug="great-year") %}Präzessionszyklus{% end %};
-seine {% wiki(slug="great-return") %}Eschatologie ist eine terminierte
-Rückkehr{% end %}. Die Chronologie der Qumran-Gemeinschaft lief auf
-Jubiläen{{ footnote(id="7") }}, geschnitten aus einem Kalender vollkommener
+Korpus ist benannt nach dem {% <wiki slug="wheel-of-heaven"> %}Himmelsrad{% </wiki> %};
+seine Chronologie läuft auf {% <wiki slug="world-age"> %}Weltzeitaltern{% </wiki> %},
+geschnitten aus dem {% <wiki slug="great-year"> %}Präzessionszyklus{% </wiki> %};
+seine {% <wiki slug="great-return"> %}Eschatologie ist eine terminierte
+Rückkehr{% </wiki> %}. Die Chronologie der Qumran-Gemeinschaft lief auf
+Jubiläen{{ <footnote id="7" /> }}, geschnitten aus einem Kalender vollkommener
 Wochen, und ihre Eschatologie war eine terminierte Befreiung.
 
 Zuerst der Kalender. Gegen das Mondjahr des Tempels hielt die
@@ -391,18 +391,18 @@ namentlichen Vollstrecker zugewiesen ist:
 >
 > — 11QMelchizedek, das Psalm 82,1 auf Melchisedek anwendet (Übers. Vermes)
 
-Die *elohim* aus {% libref(book="psalms", chapter=82, verse=1) %}Psalm
-82{% end %}{{ footnote(id="6") }} ist in diesem vorchristlichen jüdischen
+Die *elohim* aus {% <libref book="psalms" chapter={82} verse={1}> %}Psalm
+82{% </libref> %}{{ <footnote id="6" /> }} ist in diesem vorchristlichen jüdischen
 Text Melchisedek — ein himmlisches Wesen, das nicht Yahweh ist, das im
 Rat der Götter den Vorsitz führt, das „die Rache der Gerichte Gottes"
 gegen Belial und seine Geister „vollziehen" wird und dessen „Jahr der
 Gnade" (die Wendung ist
-{% libref(book="isaiah", chapter=61, verse=2) %}Jesaja 61{% end %}
+{% <libref book="isaiah" chapter={61} verse={2}> %}Jesaja 61{% </libref> %}
 entnommen, mit Melchisedek dort, wo der Text Yahweh hatte) auf das Ende
 des zehnten Jubiläums fällt, wenn „Sühne für alle Söhne des Lichts
 geschaffen werden soll". Die Leser des Korpus werden hierbei keine Hilfe
 brauchen. Eine Vielheit von elohim; namentliche Einzelne darin, die Ämter
-und Zuständigkeiten innehaben; ein {% wiki(slug="council-of-the-eternals") %}Rat{% end %},
+und Zuständigkeiten innehaben; ein {% <wiki slug="council-of-the-eternals"> %}Rat{% </wiki> %},
 der richtet; eine Befreiung, die nicht ankommt, wenn die Menschen sie
 verdienen, sondern wenn die Zählung sich vollendet — die Rolle ist die
 Welt des göttlichen Rats des Rahmens, von hebräischen Händen ein
@@ -412,7 +412,7 @@ Engelsliturgie in zehn Abschriften, in der die anbetenden Heerscharen
 *elohim* und *elim*, „göttergleiche Wesen", genannt werden und der Zyklus
 vor der *merkava* gipfelt, dem Wagenthron Ezechiels — die Liturgie, die
 die Forschung als Nährboden der späteren
-{% wiki(slug="hekhalot-literature") %}Merkava-Mystik{% end %} behandelt,
+{% <wiki slug="hekhalot-literature"> %}Merkava-Mystik{% </wiki> %} behandelt,
 die das Korpus operativ liest. Und in sieben Handschriften über fünf
 Höhlen hinweg lag das aramäische Neue Jerusalem, in dem ein Engel mit
 einem sieben Ellen langen Messrohr einen Seher durch eine Stadt von
@@ -420,8 +420,8 @@ kolossalen, genau aufgezählten Ausmaßen führt — zwölf nach den Stämmen
 benannte Tore, gleichförmiger Block um Block — der unmittelbare Vorfahr
 der ausgemessenen Stadt der Offenbarung und der textlichen Familie hinter
 den Einträgen dieses Korpus zum
-{% wiki(slug="new-jerusalem") %}Neuen Jerusalem{% end %} und zur
-{% wiki(slug="embassy") %}Botschaft{% end %}: die Zukunft, die als
+{% <wiki slug="new-jerusalem"> %}Neuen Jerusalem{% </wiki> %} und zur
+{% <wiki slug="embassy"> %}Botschaft{% </wiki> %}: die Zukunft, die als
 Architektur ankommt, ellengenau bemessen, die auf ihren Grund wartet.
 
 Man vermerke auch die Divergenz, wie es die Disziplin dieses Projekts
@@ -461,7 +461,7 @@ und die menschliche Abneigung zu teilen; die Texte, einmal befreit,
 enthielten nichts, was irgendeine Kirche zu verbergen brauchte. Der
 Skandal war einer der Langsamkeit, nicht der Unterdrückung — der
 Erinnerung wert, wann immer dieses Korpus andernorts Behauptungen von
-{% wiki(slug="military-cover-up-of-exobiology") %}Verheimlichung{% end %}
+{% <wiki slug="military-cover-up-of-exobiology"> %}Verheimlichung{% </wiki> %}
 wägt.
 
 Und das Entsiegeln hörte, einmal begonnen, nicht auf. Das gesamte Korpus
@@ -472,7 +472,7 @@ neue griechische Fragmente von Sacharja und Nahum kamen 2021 aus der
 Höhle des Grauens, die ersten seit sechzig Jahren; und 2025 trainierte
 ein Groninger Team ein KI-Modell, um die Handschriften neu zu datieren —
 seine Erbauer nannten es, treffend,
-Enoch{{ footnote(id="8") }} —, und begann einige der Rollen näher an die
+Enoch{{ <footnote id="8" /> }} —, und begann einige der Rollen näher an die
 Lebenszeiten ihrer eigenen Verfasser heranzuschieben. Bücher, die gegen
 die letzte Zeit versiegelt wurden, öffnen sich weiter, nach einem
 Zeitplan, den kein Redaktor beherrscht.
@@ -537,8 +537,8 @@ Finsternis ist nicht zu Ende. Das Korpus hält daran fest, dass die
 Zählung, die die Bündler führten, noch läuft — auf einem Rad, das älter
 ist als ihr Kalender —, und dass das, was sie unter dem Namen des zehnten
 Jubiläums erwarteten, das ist, was es unter dem Namen der
-{% wiki(slug="great-return") %}Rückkehr{% end %} erwartet. Nach dieser
-Lesart sind die {% wiki(slug="dead-sea-scrolls") %}Schriftrollen vom Toten Meer{% end %} nicht bloß das erste große
+{% <wiki slug="great-return"> %}Rückkehr{% </wiki> %} erwartet. Nach dieser
+Lesart sind die {% <wiki slug="dead-sea-scrolls"> %}Schriftrollen vom Toten Meer{% </wiki> %} nicht bloß das erste große
 archäologische Ereignis der Ära. Sie sind die erste Lieferung des Jahres
 eins: die versiegelte Post der Tradition, gestempelt beim Fall des
 Tempels, adressiert an die letzte Zeit, und geöffnet — früh am Morgen,
@@ -551,7 +551,7 @@ von einem Jungen mit einem Stein — genau zur rechten Zeit.
   Gegenstück-Explainer — was mit den Krügen *geschah*: die Entdeckung,
   der vierzigjährige Publikationsskandal und die Jahr-eins-Synchronizität
   in voller Länge.
-- Der Eintrag {% wiki(slug="apocalypse") %}Apokalypse{% end %}, für die
+- Der Eintrag {% <wiki slug="apocalypse"> %}Apokalypse{% </wiki> %}, für die
   vollständige Rahmenbehandlung von 1945–46 als Eröffnung der Ära der
   Enthüllung, und das Kapitel [Zeitalter des
   Wassermanns](/timeline/age-of-aquarius/) der Timeline für die
@@ -560,8 +560,8 @@ von einem Jungen mit einem Stein — genau zur rechten Zeit.
   [Jubiläen](/library/book-of-jubilees/) des Korpus, für die beiden
   verlorenen Bücher, die die Höhlen dem Kern der Tradition
   wiedergaben.
-- Die Einträge {% wiki(slug="plurality-of-gods") %}Götter-Vielheit{% end %}
-  und {% wiki(slug="council-of-the-eternals") %}Rat der Ewigen{% end %}, für
+- Die Einträge {% <wiki slug="plurality-of-gods"> %}Götter-Vielheit{% </wiki> %}
+  und {% <wiki slug="council-of-the-eternals"> %}Rat der Ewigen{% </wiki> %}, für
   die Lesart des Rahmens von den Texten zum göttlichen Rat, die 4QDeut(j)
   und 11QMelchizedek in antiker Gestalt tragen.
 - [Die ersten Moscheen waren nach Petra ausgerichtet, nicht nach

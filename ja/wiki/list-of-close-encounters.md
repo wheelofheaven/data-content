@@ -26,16 +26,18 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "前近代に報告された近接遭遇と空中現象の参考目録"
-scope = "紀元前1460年頃から紀元1499年まで(前近代、コロンブスの接触以前、科学革命以前の時代)"
-principal_source = "ジャック・ヴァレとクリス・オーベック『*Wonders in the Sky: Unexplained Aerial Objects from Antiquity to Modern Times*』(ターチャー/ペンギン、2009年)"
-classification_instrument = "J・アレン・ハイネックの近接遭遇分類(CE1〜CE5、1972年とその後の追加)。意図的な新エウヘメリズム的解釈の手法として前近代の記述に適用"
-geographic_coverage = "地中海沿岸、西ヨーロッパ、東地中海、東アジア(とりわけ中国と日本)、近東。南北アメリカ(1492年以前)とサハラ以南アフリカは記録がまばら"
-total_entries = "約3,000年の期間にわたる約130件の報告された遭遇"
-catalogue_columns = "遭遇、年、場所、記述(報告された内容と、該当する場合はこの枠組みの読解を合わせたもの)、判定可能な場合はハイネック分類"
-companion_catalogues = "[神話素および神話的モチーフのリスト](../list-of-mythemes-and-mythological-motifs/)、[巨石遺跡のリスト](../list-of-megalithic-sites/)"
-framework_position = "目録化された遭遇は、エデン以後の時代を通じて地球に実際に存在したエロヒムおよび関連する存在の、記録された歴史的証拠を保存している。文化横断的な現象学的連続性は、民間伝承上の偶然や並行的創作ではなく、単一の現象の証拠として読まれる"
-caveat = "典拠の信頼性は項目によって大きく異なる。多くの遭遇は後代の単一の年代記や、報告と潤色の境界が不明瞭な文学的文脈にしか残っていない。目録は報告を伝えられたとおりに示し、この枠組みの読解は別に示す"
+rows = [
+    ["type", "前近代に報告された近接遭遇と空中現象の参考目録"],
+    ["scope", "紀元前1460年頃から紀元1499年まで(前近代、コロンブスの接触以前、科学革命以前の時代)"],
+    ["principal_source", "ジャック・ヴァレとクリス・オーベック『*Wonders in the Sky: Unexplained Aerial Objects from Antiquity to Modern Times*』(ターチャー/ペンギン、2009年)"],
+    ["classification_instrument", "J・アレン・ハイネックの近接遭遇分類(CE1〜CE5、1972年とその後の追加)。意図的な新エウヘメリズム的解釈の手法として前近代の記述に適用"],
+    ["geographic_coverage", "地中海沿岸、西ヨーロッパ、東地中海、東アジア(とりわけ中国と日本)、近東。南北アメリカ(1492年以前)とサハラ以南アフリカは記録がまばら"],
+    ["total_entries", "約3,000年の期間にわたる約130件の報告された遭遇"],
+    ["catalogue_columns", "遭遇、年、場所、記述(報告された内容と、該当する場合はこの枠組みの読解を合わせたもの)、判定可能な場合はハイネック分類"],
+    ["companion_catalogues", "[神話素および神話的モチーフのリスト](../list-of-mythemes-and-mythological-motifs/)、[巨石遺跡のリスト](../list-of-megalithic-sites/)"],
+    ["framework_position", "目録化された遭遇は、エデン以後の時代を通じて地球に実際に存在したエロヒムおよび関連する存在の、記録された歴史的証拠を保存している。文化横断的な現象学的連続性は、民間伝承上の偶然や並行的創作ではなく、単一の現象の証拠として読まれる"],
+    ["caveat", "典拠の信頼性は項目によって大きく異なる。多くの遭遇は後代の単一の年代記や、報告と潤色の境界が不明瞭な文学的文脈にしか残っていない。目録は報告を伝えられたとおりに示し、この枠組みの読解は別に示す"],
+]
 +++
 
 This entry catalogues reported close encounters with aerial phenomena and their occupants across the pre-modern period, from approximately 1460 BCE through 1499 CE. The catalogue follows the cataloguing work of **Jacques Vallée and Chris Aubeck** in *Wonders in the Sky: Unexplained Aerial Objects from Antiquity to Modern Times* (Tarcher/Penguin, 2009), the principal contemporary scholarly compilation of pre-modern reports, which examines approximately 500 pre-1880 incidents drawn from chronicles, religious texts, military histories, monastic annals, and other documentary sources.

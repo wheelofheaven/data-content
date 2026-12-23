@@ -30,14 +30,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "研究古代与前现代文化之天文知识、实践与信仰的跨学科科学领域；与文集纪年框架最直接相关的实证学科"
-disciplinary_emergence = "诺曼·洛克耶爵士（*The Dawn of Astronomy*，1894）；亚历山大·汤姆（1950 年代至 1970 年代）；杰拉尔德·霍金斯（*Stonehenge Decoded*，1965）；经 1960 年代至 1970 年代整合为独立学科"
-principal_methodological_framework = "Green vs. brown archaeoastronomy distinction (Ruggles); statistical-quantitative analysis (green) vs. intensive cultural-ethnographic engagement (brown)"
-principal_research_methods = "用经纬仪测量对准方位角的实地勘测；古代天空的天文重建；民族志与民族史研究；对准样本的统计分析；古代天象条件的计算机模拟；考古—天文的综合分析"
-principal_documented_phenomena = "太阳对准（至点、分点、季中日）；月亮对准（18.6 年的月静止周期）；恒星对准（天狼星偕日升、猎户座、昴星团等）；行星对准（主要是金星）；岁差内容（程度有争议）；历法—数学内容；更广的宇宙论—宗教内容"
-principal_corpus_engagement = "主流考古天文学作为文集纪年框架的实证基础；*Hamlet's Mill*（《哈姆雷特的磨坊》）的岁差编码假说作为承重性的方法论立场；喜帕恰斯之前、经由与创造者接触而传授的岁差知识，是文集独特的主张"
-distinguished_from = "占星学（天地对应的传统）；天文学史（主要通过书面记录研究天文知识）；伪考古天文学（其方法受到主流考古天文学批评的另类传统）"
-status_in_framework = "与文集纪年框架最相关的实证学科；将 *Hamlet's Mill*（《哈姆雷特的磨坊》）假说作为推论性的基础设施加以采纳；区分严谨的考古天文学与思辨性的另类传统，同时公允地解读两者"
+rows = [
+    ["type", "研究古代与前现代文化之天文知识、实践与信仰的跨学科科学领域；与文集纪年框架最直接相关的实证学科"],
+    ["disciplinary_emergence", "诺曼·洛克耶爵士（*The Dawn of Astronomy*，1894）；亚历山大·汤姆（1950 年代至 1970 年代）；杰拉尔德·霍金斯（*Stonehenge Decoded*，1965）；经 1960 年代至 1970 年代整合为独立学科"],
+    ["principal_methodological_framework", "Green vs. brown archaeoastronomy distinction (Ruggles); statistical-quantitative analysis (green) vs. intensive cultural-ethnographic engagement (brown)"],
+    ["principal_research_methods", "用经纬仪测量对准方位角的实地勘测；古代天空的天文重建；民族志与民族史研究；对准样本的统计分析；古代天象条件的计算机模拟；考古—天文的综合分析"],
+    ["principal_documented_phenomena", "太阳对准（至点、分点、季中日）；月亮对准（18.6 年的月静止周期）；恒星对准（天狼星偕日升、猎户座、昴星团等）；行星对准（主要是金星）；岁差内容（程度有争议）；历法—数学内容；更广的宇宙论—宗教内容"],
+    ["principal_corpus_engagement", "主流考古天文学作为文集纪年框架的实证基础；*Hamlet's Mill*（《哈姆雷特的磨坊》）的岁差编码假说作为承重性的方法论立场；喜帕恰斯之前、经由与创造者接触而传授的岁差知识，是文集独特的主张"],
+    ["distinguished_from", "占星学（天地对应的传统）；天文学史（主要通过书面记录研究天文知识）；伪考古天文学（其方法受到主流考古天文学批评的另类传统）"],
+    ["status_in_framework", "与文集纪年框架最相关的实证学科；将 *Hamlet's Mill*（《哈姆雷特的磨坊》）假说作为推论性的基础设施加以采纳；区分严谨的考古天文学与思辨性的另类传统，同时公允地解读两者"],
+]
 +++
 
 **Archaeoastronomy** is the interdisciplinary study of how ancient and
@@ -181,10 +183,10 @@ correctly dated. What the corpus adds is a reading of the *pattern*: the
 recurrence of the same astronomical content across cultures that had no ordinary
 contact, and above all the traces of precessional awareness that the
 [Hamlet's Mill](/wiki/hamlets-mill/) thesis (Giorgio de Santillana and Hertha von
-Dechend, 1969) finds encoded in the world's mythology. {% claim(type="inferred", id="woh-claim-0014") %}The corpus adopts that
+Dechend, 1969) finds encoded in the world's mythology. {% <claim type="inferred" id="woh-claim-0014"> %}The corpus adopts that
 precessional-encoding thesis as interpretive infrastructure — honestly, as an
 inferred reading rather than an established fact, with the mainstream verdict
-that it remains unproven kept in plain view.{% end %}
+that it remains unproven kept in plain view.{% </claim> %}
 
 Where the corpus parts from the mainstream is on a single empirical claim: that
 explicit awareness of precession existed well before Hipparchus. On the

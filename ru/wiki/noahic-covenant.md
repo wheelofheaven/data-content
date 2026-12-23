@@ -27,18 +27,20 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Послепотопное политико-религиозное событие; основание альянса между изгнанной фракцией создателей во главе с Люцифером и уцелевшими людьми во главе с Ноем"
-hebrew_term = "בְּרִית (brit, «завет, союз, соглашение»)"
-biblical_location = "Бытие 8:20–9:17 (основное повествование); последующие упоминания — Исаия 24:5, Исаия 54:9, Иеремия 33:20–26, Осия 6:7"
-biblical_dating = "Cancer-Gemini boundary aftermath in corpus chronology (immediately following c. 6,690 BCE flood event); mainstream biblical chronology generally treats Genesis 9 as Priestly (P) source composition c. 6th century BCE"
-principal_source = "*Книга, которая говорит правду* (Ворильон, 1974), глава «Истина»; сведено в *Послании от Создателей* (2005); основная трактовка в корпусе — в главе об Эпохе Близнецов"
-core_corpus_articulation = "Частное соглашение между изгнанной фракцией создателей во главе с Люцифером и уцелевшими людьми во главе с Ноем; основание Альянса, отличного от Совета родного мира, неучастие которого видно по его позднейшему удивлению при Вавилоне"
-covenant_parties = "Изгнанные создатели (фракция Люцифера, старшая сторона); Ной и его семья (уцелевшие эдемской линии, младшая сторона)"
-covenant_terms = "Изгнанные создатели: неучастие в любом будущем уничтожении человечества; признание законности научного прогресса людей. Люди: благодарность, созидательное восстановление, ритуальное признание через приношения"
-covenant_sign = "Радуга (иврит קֶשֶׁת keshet, двойное значение: радуга и лук как оружие); лук, обращённый против земли, теперь повешен в облаке как знак сложенного оружия"
-seven_noahide_laws = "Позднейшая иудейская раввинистическая формулировка (Талмуд, Санхедрин 56a–60a): запреты идолопоклонства, богохульства, убийства, сексуальной распущенности, воровства и поедания плоти живого животного; а также положительное требование учреждать суды"
-distinguished_from = "Совет родного мира (не участник завета); последующие библейские заветы (с Авраамом, Моисеем, Давидом, Новый — последовательные развития); общепринятое христианское богословие завета (которое понимает завет как договор с единственной божественной стороной, а не как частное соглашение создателей и людей)"
-status_in_framework = "Основополагающее послепотопное событие; изначальный завет, положивший начало последовательности, которая структурирует всю дальнейшую деятельность альянса"
+rows = [
+    ["type", "Послепотопное политико-религиозное событие; основание альянса между изгнанной фракцией создателей во главе с Люцифером и уцелевшими людьми во главе с Ноем"],
+    ["hebrew_term", "בְּרִית (brit, «завет, союз, соглашение»)"],
+    ["biblical_location", "Бытие 8:20–9:17 (основное повествование); последующие упоминания — Исаия 24:5, Исаия 54:9, Иеремия 33:20–26, Осия 6:7"],
+    ["biblical_dating", "Cancer-Gemini boundary aftermath in corpus chronology (immediately following c. 6,690 BCE flood event); mainstream biblical chronology generally treats Genesis 9 as Priestly (P) source composition c. 6th century BCE"],
+    ["principal_source", "*Книга, которая говорит правду* (Ворильон, 1974), глава «Истина»; сведено в *Послании от Создателей* (2005); основная трактовка в корпусе — в главе об Эпохе Близнецов"],
+    ["core_corpus_articulation", "Частное соглашение между изгнанной фракцией создателей во главе с Люцифером и уцелевшими людьми во главе с Ноем; основание Альянса, отличного от Совета родного мира, неучастие которого видно по его позднейшему удивлению при Вавилоне"],
+    ["covenant_parties", "Изгнанные создатели (фракция Люцифера, старшая сторона); Ной и его семья (уцелевшие эдемской линии, младшая сторона)"],
+    ["covenant_terms", "Изгнанные создатели: неучастие в любом будущем уничтожении человечества; признание законности научного прогресса людей. Люди: благодарность, созидательное восстановление, ритуальное признание через приношения"],
+    ["covenant_sign", "Радуга (иврит קֶשֶׁת keshet, двойное значение: радуга и лук как оружие); лук, обращённый против земли, теперь повешен в облаке как знак сложенного оружия"],
+    ["seven_noahide_laws", "Позднейшая иудейская раввинистическая формулировка (Талмуд, Санхедрин 56a–60a): запреты идолопоклонства, богохульства, убийства, сексуальной распущенности, воровства и поедания плоти живого животного; а также положительное требование учреждать суды"],
+    ["distinguished_from", "Совет родного мира (не участник завета); последующие библейские заветы (с Авраамом, Моисеем, Давидом, Новый — последовательные развития); общепринятое христианское богословие завета (которое понимает завет как договор с единственной божественной стороной, а не как частное соглашение создателей и людей)"],
+    ["status_in_framework", "Основополагающее послепотопное событие; изначальный завет, положивший начало последовательности, которая структурирует всю дальнейшую деятельность альянса"],
+]
 +++
 
 **The Noahic Covenant** is the post-flood agreement recorded in Genesis
@@ -111,9 +113,9 @@ Council together. The creators who preserved Noah were the exiled Lucifer
 faction — the dissenting minority who had carried out the [Eden](../eden/)
 disclosure and been exiled for it, the same faction the serpent of Genesis 3
 stands for. They are not to be confused with [Satan](../satan/), who led the
-home-world abolitionists arguing that the human experiment should be ended; {% claim(type="framework", id="woh-claim-0010") %}the
+home-world abolitionists arguing that the human experiment should be ended; {% <claim type="framework" id="woh-claim-0010"> %}the
 flood was the abolitionist program carried out, and the ark was mounted against
-it.{% end %} Noah's family were the operational partners in that rescue, and the
+it.{% </claim> %} Noah's family were the operational partners in that rescue, and the
 covenant records their joint position now that the waters had gone down.
 
 The home-world Council is conspicuously absent from the scene. The text reports
@@ -125,9 +127,9 @@ the Council learns by observation, centuries on. The covenant, in short, is
 local — struck on the ground between the exiled creators and the survivors, not
 ratified from the home world.
 
-**The founding of the Alliance.** {% claim(type="speculative", id="woh-claim-0045") %}This is the moment [the Alliance](../the-alliance/)
+**The founding of the Alliance.** {% <claim type="speculative" id="woh-claim-0045"> %}This is the moment [the Alliance](../the-alliance/)
 comes into being: a cross-civilizational partnership with the exiled creators as
-senior partner and Noah's line as junior partner.{% end %} Its terms are mutual. The
+senior partner and Noah's line as junior partner.{% </claim> %} Its terms are mutual. The
 creators commit to take no part in any future destruction of humanity — a
 commitment that means something precisely because they have just refused to do
 so — and they acknowledge the legitimacy of human scientific progress,

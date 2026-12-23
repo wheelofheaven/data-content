@@ -26,19 +26,21 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "アラビアの預言者。のちにイスラームとなる宗教共同体の創始者"
-arabic = "<span class=\"arabic\">مُحَمَّد ٱبْن عَبْد ٱللَّٰه</span> *Muḥammad ibn ʿAbd Allāh*"
-name_meaning = "*Muḥammad*――「称えられる者」または「称賛される者」。アラビア語の語根 *ḥ-m-d*「称える」から"
-birth = "紀元570年頃、メッカで(伝統的な「象の年」)"
-death = "紀元632年6月8日(ヒジュラ暦11年ラビーウ・アル=アウワル月12日)、メディナで、約62歳"
-lineage = "クライシュ族のハーシム家。父はアブドゥッラー・イブン・アブドゥルムッタリブ(ムハンマドの誕生前に死去)、母はアーミナ・ビント・ワフブ(紀元576年頃に死去)。578年頃まで父方の祖父アブドゥルムッタリブに、その後は父方のおじアブー・ターリブに育てられた"
-first_revelation = "紀元610年頃、メッカ近郊のヌール山(ジャバル・アン=ヌール)にあるヒラー洞窟(ガール・ヒラー)で、約40歳。天使ジブリール(ガブリエル)によって伝えられた命令 *Iqraʾ*(「誦め」)で始まる凝血章(クルアーン96:1〜5)"
-hijra = "紀元622年――メッカからヤスリブ(のちのメディナ)への移住。イスラーム暦を確立した(ヒジュラ暦1年=ヒジュラで始まる年)"
-key_meccan_episodes = "ヒラーでの最初の啓示。最初の改宗者ハディージャ。信奉者への初期の迫害。イスラーとミウラージュ(夜の旅と昇天)。悲しみの年(紀元619年――ハディージャとアブー・ターリブの死)"
-key_medinan_episodes = "メディナ憲章。バドルの戦い(624年)。ウフドの戦い(625年)。塹壕の戦い(627年)。フダイビヤの和約(628年)。メッカ征服(630年)。別離の巡礼(632年)"
-revelation_text = "クルアーン(<span class=\"arabic\">القرآن</span> *al-Qurʾān*)、114章。22年間(紀元610〜632年頃)にわたって伝えられ、紀元650年頃に第三代カリフ、ウスマーン・イブン・アッファーンのもとで本文が正典化された"
-hadith_tradition = "ムハンマドの伝えられた言葉、行い、黙認。伝承者の鎖(*isnād*)を通じて伝えられ、紀元9世紀に正典的な集成にまとめられた――スンナ派では *Ṣaḥīḥ al-Bukhārī*、*Ṣaḥīḥ Muslim* と四つのスナン集、シーア派では *al-Kāfī* ほかの集成"
-framework_significance = "正典がヤハウェの食卓で名を挙げる使者の一人(ETTMTTP-2:64)。正典は約四十人の代表者について一覧も順序も示していない。ヒラー洞窟の啓示の出来事は、魚座の時代後期におけるエロヒムとの接触についての実際的内容を保存している。イスラーとミウラージュは、エノクやエリヤの移送に匹敵する、飛行体による移送の出来事についての実際的内容を保存している"
+rows = [
+    ["type", "アラビアの預言者。のちにイスラームとなる宗教共同体の創始者"],
+    ["arabic", "<span class=\"arabic\">مُحَمَّد ٱبْن عَبْد ٱللَّٰه</span> *Muḥammad ibn ʿAbd Allāh*"],
+    ["name_meaning", "*Muḥammad*――「称えられる者」または「称賛される者」。アラビア語の語根 *ḥ-m-d*「称える」から"],
+    ["birth", "紀元570年頃、メッカで(伝統的な「象の年」)"],
+    ["death", "紀元632年6月8日(ヒジュラ暦11年ラビーウ・アル=アウワル月12日)、メディナで、約62歳"],
+    ["lineage", "クライシュ族のハーシム家。父はアブドゥッラー・イブン・アブドゥルムッタリブ(ムハンマドの誕生前に死去)、母はアーミナ・ビント・ワフブ(紀元576年頃に死去)。578年頃まで父方の祖父アブドゥルムッタリブに、その後は父方のおじアブー・ターリブに育てられた"],
+    ["first_revelation", "紀元610年頃、メッカ近郊のヌール山(ジャバル・アン=ヌール)にあるヒラー洞窟(ガール・ヒラー)で、約40歳。天使ジブリール(ガブリエル)によって伝えられた命令 *Iqraʾ*(「誦め」)で始まる凝血章(クルアーン96:1〜5)"],
+    ["hijra", "紀元622年――メッカからヤスリブ(のちのメディナ)への移住。イスラーム暦を確立した(ヒジュラ暦1年=ヒジュラで始まる年)"],
+    ["key_meccan_episodes", "ヒラーでの最初の啓示。最初の改宗者ハディージャ。信奉者への初期の迫害。イスラーとミウラージュ(夜の旅と昇天)。悲しみの年(紀元619年――ハディージャとアブー・ターリブの死)"],
+    ["key_medinan_episodes", "メディナ憲章。バドルの戦い(624年)。ウフドの戦い(625年)。塹壕の戦い(627年)。フダイビヤの和約(628年)。メッカ征服(630年)。別離の巡礼(632年)"],
+    ["revelation_text", "クルアーン(<span class=\"arabic\">القرآن</span> *al-Qurʾān*)、114章。22年間(紀元610〜632年頃)にわたって伝えられ、紀元650年頃に第三代カリフ、ウスマーン・イブン・アッファーンのもとで本文が正典化された"],
+    ["hadith_tradition", "ムハンマドの伝えられた言葉、行い、黙認。伝承者の鎖(*isnād*)を通じて伝えられ、紀元9世紀に正典的な集成にまとめられた――スンナ派では *Ṣaḥīḥ al-Bukhārī*、*Ṣaḥīḥ Muslim* と四つのスナン集、シーア派では *al-Kāfī* ほかの集成"],
+    ["framework_significance", "正典がヤハウェの食卓で名を挙げる使者の一人(ETTMTTP-2:64)。正典は約四十人の代表者について一覧も順序も示していない。ヒラー洞窟の啓示の出来事は、魚座の時代後期におけるエロヒムとの接触についての実際的内容を保存している。イスラーとミウラージュは、エノクやエリヤの移送に匹敵する、飛行体による移送の出来事についての実際的内容を保存している"],
+]
 +++
 
 **Muhammad ibn Abdullah** (Arabic <span class="arabic">مُحَمَّد ٱبْن عَبْد ٱللَّٰه</span>, *Muḥammad ibn ʿAbd Allāh*; c. 570 – 8 June 632 CE) was the Arabian prophet who founded the religious community that became **Islam**, the reciter of the **Qur'an** over a 22-year period of revelation (c. 610–632 CE), and the political leader who unified the Arabian Peninsula under the *ummah* polity during the last decade of his life. He is recognised by approximately one quarter of the contemporary human population — roughly 1.9 billion Muslims worldwide — as the final messenger (*khātam al-anbiyāʾ*, the "Seal of the Prophets") of the prophetic lineage that includes Ibrahim (Abraham), Musa (Moses), Dawud (David), Isa (Jesus), and the broader sequence of figures named in the Qur'an and the Hadith literature. Islam, the religious community he founded, is the second-largest religious tradition in the contemporary world after Christianity and is the principal religious affiliation of approximately fifty contemporary nation-states.
@@ -162,7 +164,7 @@ The framework's reading of Muhammad is developed within the canon's account of t
 
 ### Muhammad among the representatives at the table
 
-{% claim(type="framework", id="woh-claim-0038") %}In the canon, the prophets were operational interlocutors between the Elohim and specific peoples and eras, each delivering the message in the register his era and culture could carry.{% end %} The canon seats some forty representatives of the religions created after the Elohim's contacts at Yahweh's table (ETTMTTP-2:64) and gives no roster of the forty and no order among them. It calls Raël himself "the last of the line of the prophets" (ETTMTTP-3:257), a claim that both parallels and diverges from the Islamic identification of Muhammad as the *khātam al-anbiyāʾ*.
+{% <claim type="framework" id="woh-claim-0038"> %}In the canon, the prophets were operational interlocutors between the Elohim and specific peoples and eras, each delivering the message in the register his era and culture could carry.{% </claim> %} The canon seats some forty representatives of the religions created after the Elohim's contacts at Yahweh's table (ETTMTTP-2:64) and gives no roster of the forty and no order among them. It calls Raël himself "the last of the line of the prophets" (ETTMTTP-3:257), a claim that both parallels and diverges from the Islamic identification of Muhammad as the *khātam al-anbiyāʾ*.
 
 The framework's adopted reading does not propose a list of the forty; the corpus's [List of prophets and religions](../list-of-prophets-and-religions/) catalogues candidates across the major traditions. Of the pre-Muhammad figures below, the canon names Moses, Elijah, Ezekiel, the Buddha and Jesus (ETTMTTP-2:64, 3:257); Enoch, Noah, Abraham and Zoroaster are the corpus's candidates, not canon-named prophets. The pre-Muhammad figures the corpus discusses include: **Enoch** (antediluvian period), **Noah** (deluge period), **Abraham** (early second-millennium BCE, Age of Aries beginning), **Moses** (13th century BCE, Age of Aries middle period), **Elijah** (9th century BCE, Age of Aries late period — treated in the dedicated [Elijah](../elijah/) entry), **Ezekiel** (6th century BCE, Age of Aries-Pisces transition), **Zoroaster** (date contested, possibly mid-second millennium BCE or 6th century BCE), **the Buddha** (5th century BCE, early Age of Pisces), **Jesus** (1st century CE, early Age of Pisces) — treated in the dedicated [Jesus](../jesus/) entry — and **Muhammad** (7th century CE, mid Age of Pisces).
 

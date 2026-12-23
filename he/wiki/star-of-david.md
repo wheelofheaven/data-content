@@ -26,17 +26,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Religious-iconographic symbol; hexagram comprising two intertwined equilateral triangles forming a six-pointed star; substantial cross-cultural distribution across multiple religious-traditional contexts"
-basic_form = "שני משולשים שווי צלעות שלובים, אחד מצביע מעלה ואחד מטה, היוצרים כוכב בן שש קצוות (הקסגרם); שש קצוות חיצוניות סביב משושה מרכזי"
-hebrew_designation = "*מגן דוד* (מָגֵן דָּוִד), השם היהודי המקובל בימי הביניים ובעת החדשה"
-oldest_known_usage = "להקסגרם שימוש בין־תרבותי במסורות מסופוטמיות, ים־תיכוניות ודרום־אסייתיות שקדם בהרבה לכל קשר יהודי; זיהויו הספציפי כסמל יהודי הוא מודרני (מן המאה השבע־עשרה ואילך)"
-principal_traditional_meanings = "התאמה קוסמית ('כמו למעלה כך למטה', הרמטי); איחוד העקרונות הזכרי והנקבי (השטקונה ההינדית); איחוד הניגודים וארבעת היסודות (הרמטי־אלכימי); חותם מגן (חותם שלמה); זהות יהודית (מודרני); הברית בין היוצרים לאנושות (סנדי); הממד המרחבי של האינסוף (המסגרת הראליאנית)"
-principal_cross_cultural_traditions = "הינדואיזם (שטקונה); הרמטי־אלכימי (צורת ארבעת היסודות); חותם שלמה (שימוש מאגי־מגן בהקשרים יהודיים, נוצריים ואסלאמיים בימי הביניים); שימוש בהקסגרם במסופוטמיה ובאגן הים התיכון; שימוש יהודי וציוני מודרני; המסגרת הראליאנית"
-position_in_raelian_framework = "הרכיב החיצוני של סמל האינסוף הראליאני (הסמל המורכב שבמרכזו צלב קרס או ספירלה גלקטית); מייצג את הממד המרחבי של האינסוף דרך 'כמו למעלה כך למטה'; בקריאתו של סנדי, חותם הברית בין היוצרים (המשולש הפונה מעלה) לאנושות (המשולש הפונה מטה)"
-modern_jewish_symbol_status = "הסמל היהודי העיקרי מאז בערך סוף המאה התשע־עשרה; אומץ על ידי התנועה הציונית בקונגרס הציוני הראשון (1897); נכפה כטלאי הזיהוי הצהוב תחת המשטר הנאצי; הוצב על דגל ישראל (1948)"
-distinguished_from = "צלב הקרס (הרכיב האחר של סמל האינסוף הראליאני); סמל האינסוף הראליאני עצמו (ערך נפרד); הפנטגרם וצורות כוכב אחרות; דגל ישראל כשימוש לאומי־פוליטי ספציפי"
-status_in_source_material = "מתועד; קטעי יהוה מעניקים לסמל את משמעות 'כמו למעלה כך למטה', וסנדי מוסיף את קריאת הברית"
-principal_text = "*הספר המגלה את האמת* (1974), 'השגחה על העם הנבחר'; *החייזרים לקחו אותי לכוכב שלהם* (1975), 'לא אל ולא נשמה'; ז'אן סנדי, *L'ère du Verseau* (1970)"
+rows = [
+    ["type", "Religious-iconographic symbol; hexagram comprising two intertwined equilateral triangles forming a six-pointed star; substantial cross-cultural distribution across multiple religious-traditional contexts"],
+    ["basic_form", "שני משולשים שווי צלעות שלובים, אחד מצביע מעלה ואחד מטה, היוצרים כוכב בן שש קצוות (הקסגרם); שש קצוות חיצוניות סביב משושה מרכזי"],
+    ["hebrew_designation", "*מגן דוד* (מָגֵן דָּוִד), השם היהודי המקובל בימי הביניים ובעת החדשה"],
+    ["oldest_known_usage", "להקסגרם שימוש בין־תרבותי במסורות מסופוטמיות, ים־תיכוניות ודרום־אסייתיות שקדם בהרבה לכל קשר יהודי; זיהויו הספציפי כסמל יהודי הוא מודרני (מן המאה השבע־עשרה ואילך)"],
+    ["principal_traditional_meanings", "התאמה קוסמית ('כמו למעלה כך למטה', הרמטי); איחוד העקרונות הזכרי והנקבי (השטקונה ההינדית); איחוד הניגודים וארבעת היסודות (הרמטי־אלכימי); חותם מגן (חותם שלמה); זהות יהודית (מודרני); הברית בין היוצרים לאנושות (סנדי); הממד המרחבי של האינסוף (המסגרת הראליאנית)"],
+    ["principal_cross_cultural_traditions", "הינדואיזם (שטקונה); הרמטי־אלכימי (צורת ארבעת היסודות); חותם שלמה (שימוש מאגי־מגן בהקשרים יהודיים, נוצריים ואסלאמיים בימי הביניים); שימוש בהקסגרם במסופוטמיה ובאגן הים התיכון; שימוש יהודי וציוני מודרני; המסגרת הראליאנית"],
+    ["position_in_raelian_framework", "הרכיב החיצוני של סמל האינסוף הראליאני (הסמל המורכב שבמרכזו צלב קרס או ספירלה גלקטית); מייצג את הממד המרחבי של האינסוף דרך 'כמו למעלה כך למטה'; בקריאתו של סנדי, חותם הברית בין היוצרים (המשולש הפונה מעלה) לאנושות (המשולש הפונה מטה)"],
+    ["modern_jewish_symbol_status", "הסמל היהודי העיקרי מאז בערך סוף המאה התשע־עשרה; אומץ על ידי התנועה הציונית בקונגרס הציוני הראשון (1897); נכפה כטלאי הזיהוי הצהוב תחת המשטר הנאצי; הוצב על דגל ישראל (1948)"],
+    ["distinguished_from", "צלב הקרס (הרכיב האחר של סמל האינסוף הראליאני); סמל האינסוף הראליאני עצמו (ערך נפרד); הפנטגרם וצורות כוכב אחרות; דגל ישראל כשימוש לאומי־פוליטי ספציפי"],
+    ["status_in_source_material", "מתועד; קטעי יהוה מעניקים לסמל את משמעות 'כמו למעלה כך למטה', וסנדי מוסיף את קריאת הברית"],
+    ["principal_text", "*הספר המגלה את האמת* (1974), 'השגחה על העם הנבחר'; *החייזרים לקחו אותי לכוכב שלהם* (1975), 'לא אל ולא נשמה'; ז'אן סנדי, *L'ère du Verseau* (1970)"],
+]
 +++
 
 **The Star of David** (Hebrew מָגֵן דָּוִד, *Magen David*, "Shield of David") is a
@@ -45,12 +47,12 @@ six-pointed star formed by two interlocked equilateral triangles — a
 on the flag of Israel, but that identification is comparatively recent: the
 figure became the principal Jewish symbol only in the early-modern and modern
 periods, and the hexagram itself is far older and appears across many unrelated
-traditions. {% claim(type="framework", id="woh-claim-0043") %}In the Wheel of Heaven framework the Star of David is the outer
+traditions. {% <claim type="framework" id="woh-claim-0043"> %}In the Wheel of Heaven framework the Star of David is the outer
 component of the [Raëlian Symbol of Infinity](../raelian-symbol-of-infinity/),
 where the two interlocked triangles carry the meaning [Yahweh](../yahweh/)
 assigns them — "as above, so below," the correspondence of the very large and the
 very small that the [Infinity](../infinity/) framework calls its spatial
-dimension.{% end %} To that reading [Jean Sendy](/wiki/jean-sendy/) adds a second: that the
+dimension.{% </claim> %} To that reading [Jean Sendy](/wiki/jean-sendy/) adds a second: that the
 same figure, the seal of Solomon, marks the alliance between the creators and
 their human creation, the upward triangle standing for "the heavens" and the
 downward for "men."

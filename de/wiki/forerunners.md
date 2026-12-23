@@ -27,14 +27,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Functional category within broader Prophet framework; figures whose missions prepare way for subsequent alliance-contact missions"
-principal_source = "Aus dem biblischen Sprachgebrauch übernommen, nicht im raëlianischen Kanon benannt; der Korpus behandelt die Kategorie über bestimmte Gestalten (Johannes der Täufer, der Bab, Elia, das Babi- und Bahá'í-Material des 19. Jahrhunderts) und über das Timeline-Material zur spätpiscäischen Vorbereitung auf den Kontakt des Wassermann-Zeitalters"
-biblical_grounding = "Maleachi 3,1 („Siehe, ich sende meinen Boten, der vor mir her den Weg bereiten soll“); Jesaja 40,3 („Eine Stimme ruft in der Wüste: Bereitet den Weg Jahwes“); Maleachi 3,23–24 (Elias Wiederkehr vor dem Tag Jahwes); Markus 1,2–3, Matthäus 3,1–3, Lukas 3,1–6, Johannes 1,6–8 und 1,19–28 (Johannes der Täufer als Vorläufer Jesu)"
-core_corpus_articulation = "Vorbereitende, nicht eröffnende Propheten; sie schaffen die kulturellen Bedingungen, unter denen eine spätere, ein Zeitalter eröffnende Mission aufgenommen werden kann, so wie Johannes der Täufer das Judäa des ersten Jahrhunderts auf Jesus vorbereitete"
-principal_forerunners = "Johannes der Täufer (Vorläufer Jesu); der Bab (selbsternannter Vorläufer Bahá'u'lláhs); Elia (Vorläufertradition der Hebräischen Bibel)"
-aquarian_age_preparation_focus = "Die Vorarbeit des 19. und 20. Jahrhunderts, die der Korpus als Vorbereitung auf den berichteten Kontakt im Dezember 1973 liest: die religiösen Gründer des 19. Jahrhunderts, gelesen als Vergleichsmaterial; die theosophische und esoterische Wiederbelebung (Blavatsky und ihre Nachfolger); die Kontaktler-Tradition der Jahrhundertmitte (Adamski, Van Tassel, Menger, Fry); und das weitere Umfeld aus Science-Fiction, Wettlauf ins All und Gegenkultur der 1960er-Jahre"
-distinguished_from = "Ein Zeitalter eröffnende Propheten (Mose, Jesus, Raël); die Schöpferzivilisation vor den Elohim (behandelt im Eintrag Kosmische Kette); der Gebrauch von „Vorläufer“ bei den Heiligen der Letzten Tage für Gestalten der vorirdischen Existenz"
-status_in_framework = "Functional sub-category within Prophet framework; recurring structural pattern across alliance-cultivation history; principal Aquarian-age content concerns nineteenth-and-twentieth-century preparation"
+rows = [
+    ["type", "Functional category within broader Prophet framework; figures whose missions prepare way for subsequent alliance-contact missions"],
+    ["principal_source", "Aus dem biblischen Sprachgebrauch übernommen, nicht im raëlianischen Kanon benannt; der Korpus behandelt die Kategorie über bestimmte Gestalten (Johannes der Täufer, der Bab, Elia, das Babi- und Bahá'í-Material des 19. Jahrhunderts) und über das Timeline-Material zur spätpiscäischen Vorbereitung auf den Kontakt des Wassermann-Zeitalters"],
+    ["biblical_grounding", "Maleachi 3,1 („Siehe, ich sende meinen Boten, der vor mir her den Weg bereiten soll“); Jesaja 40,3 („Eine Stimme ruft in der Wüste: Bereitet den Weg Jahwes“); Maleachi 3,23–24 (Elias Wiederkehr vor dem Tag Jahwes); Markus 1,2–3, Matthäus 3,1–3, Lukas 3,1–6, Johannes 1,6–8 und 1,19–28 (Johannes der Täufer als Vorläufer Jesu)"],
+    ["core_corpus_articulation", "Vorbereitende, nicht eröffnende Propheten; sie schaffen die kulturellen Bedingungen, unter denen eine spätere, ein Zeitalter eröffnende Mission aufgenommen werden kann, so wie Johannes der Täufer das Judäa des ersten Jahrhunderts auf Jesus vorbereitete"],
+    ["principal_forerunners", "Johannes der Täufer (Vorläufer Jesu); der Bab (selbsternannter Vorläufer Bahá'u'lláhs); Elia (Vorläufertradition der Hebräischen Bibel)"],
+    ["aquarian_age_preparation_focus", "Die Vorarbeit des 19. und 20. Jahrhunderts, die der Korpus als Vorbereitung auf den berichteten Kontakt im Dezember 1973 liest: die religiösen Gründer des 19. Jahrhunderts, gelesen als Vergleichsmaterial; die theosophische und esoterische Wiederbelebung (Blavatsky und ihre Nachfolger); die Kontaktler-Tradition der Jahrhundertmitte (Adamski, Van Tassel, Menger, Fry); und das weitere Umfeld aus Science-Fiction, Wettlauf ins All und Gegenkultur der 1960er-Jahre"],
+    ["distinguished_from", "Ein Zeitalter eröffnende Propheten (Mose, Jesus, Raël); die Schöpferzivilisation vor den Elohim (behandelt im Eintrag Kosmische Kette); der Gebrauch von „Vorläufer“ bei den Heiligen der Letzten Tage für Gestalten der vorirdischen Existenz"],
+    ["status_in_framework", "Functional sub-category within Prophet framework; recurring structural pattern across alliance-cultivation history; principal Aquarian-age content concerns nineteenth-and-twentieth-century preparation"],
+]
 +++
 
 **Forerunners** are, in the Wheel of Heaven framework, the functional class of
@@ -46,10 +48,10 @@ pattern the framework draws from him runs in both directions: backward, through
 the Hebrew prophets who cultivated messianic expectation across the Aries age,
 and forward, through the nineteenth- and twentieth-century figures whose cultural
 groundwork the corpus reads as preparation for the Aquarian-age contact of 1973.
-{% claim(type="speculative", id="woh-claim-0052") %}Within the roughly forty-figure [prophet](../prophet/) lineage the framework
+{% <claim type="speculative" id="woh-claim-0052"> %}Within the roughly forty-figure [prophet](../prophet/) lineage the framework
 tracks, Forerunners are the preparatory sub-class — not the inaugurators of an
 age ([Moses](../moses/), [Jesus](../jesus/), [Raël](../rael/)) but the ones who
-make an inauguration receivable.{% end %}
+make an inauguration receivable.{% </claim> %}
 
 "Forerunner" is inherited vocabulary, not a term of the Raëlian canon. The source
 material does not use it; the corpus adopts it from the biblical-theological

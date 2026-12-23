@@ -30,17 +30,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "우주론적·순환적 개념. 코퍼스가 인도 전통의 saṃsāra에 보존된 우주적 실재로 읽는 문명의 흥망 패턴"
-sanskrit = "संसार (saṃsāra, '두루 떠돎, 흘러감')"
-principal_source = "*외계인들이 나를 그들의 행성으로 데려갔다*(보릴롱, 1975), '두 번째 만남' 장, '불교' 절; 통합판 *Message from the Designers*(2005)"
-core_articulation = "불교의 saṃsāra를 집단적으로 다시 읽음: 인류는 순환을 벗어나는 것(과학이 민중을 위해 봉사하는 황금시대)과 순환으로 다시 떨어지는 것(원시 상태로의 재시작, 적대적인 세계에서 수천 년에 걸친 재발전) 사이의 우주적 선택에 직면해 있습니다"
-cosmic_civilizational_selection = "'자신의 행성을 떠날 수 있는 종을 가려내는 우주적 차원의 자연 선택'. 자신의 공격성을 다스리는 종은 별에 도달하고, 그렇지 못한 종은 무기의 문턱에서 자멸합니다"
-buddhist_devils = "동료 인간에 대한 공격성; 자연에 대한 공격성"
-buddhist_awakening = "과학이 민중을 위해 봉사하는 문명의 황금시대"
-swastika_connection = "만자를 여러 전통에 걸쳐 보존된 순환의 상징으로 읽음(만자 항목에서 다룸)"
-distinguished_from = "개인적·종말론적 saṃsāra(전통적인 인도의 영혼 윤회 해석), 황금시대(순환에서 성공적으로 벗어날 때 이루어지는 삶), 묵시록(1945년 이후의 특정한 물병자리 시대 문턱)"
-parallel_traditions = "Hindu saṃsāra (Vedic, Upanishadic, Vedantic engagement); Jain karma-cycle; Sikh cycle-content; Greek-Stoic eternal recurrence; Nietzschean eternal return; Mayan Long Count cycles; Norse Ragnarök-regeneration; Chinese cyclical traditions; various indigenous cyclical traditions"
-status_in_framework = "기초적 우주론적·순환적 개념. 물병자리 시대를 성공적으로 헤쳐 나갈 때 깨지는 우주적 패턴이며, 황금시대, 묵시록, 우주의 사슬, 우주적 경쟁의 틀과 통합됩니다"
+rows = [
+    ["type", "우주론적·순환적 개념. 코퍼스가 인도 전통의 saṃsāra에 보존된 우주적 실재로 읽는 문명의 흥망 패턴"],
+    ["sanskrit", "संसार (saṃsāra, '두루 떠돎, 흘러감')"],
+    ["principal_source", "*외계인들이 나를 그들의 행성으로 데려갔다*(보릴롱, 1975), '두 번째 만남' 장, '불교' 절; 통합판 *Message from the Designers*(2005)"],
+    ["core_articulation", "불교의 saṃsāra를 집단적으로 다시 읽음: 인류는 순환을 벗어나는 것(과학이 민중을 위해 봉사하는 황금시대)과 순환으로 다시 떨어지는 것(원시 상태로의 재시작, 적대적인 세계에서 수천 년에 걸친 재발전) 사이의 우주적 선택에 직면해 있습니다"],
+    ["cosmic_civilizational_selection", "'자신의 행성을 떠날 수 있는 종을 가려내는 우주적 차원의 자연 선택'. 자신의 공격성을 다스리는 종은 별에 도달하고, 그렇지 못한 종은 무기의 문턱에서 자멸합니다"],
+    ["buddhist_devils", "동료 인간에 대한 공격성; 자연에 대한 공격성"],
+    ["buddhist_awakening", "과학이 민중을 위해 봉사하는 문명의 황금시대"],
+    ["swastika_connection", "만자를 여러 전통에 걸쳐 보존된 순환의 상징으로 읽음(만자 항목에서 다룸)"],
+    ["distinguished_from", "개인적·종말론적 saṃsāra(전통적인 인도의 영혼 윤회 해석), 황금시대(순환에서 성공적으로 벗어날 때 이루어지는 삶), 묵시록(1945년 이후의 특정한 물병자리 시대 문턱)"],
+    ["parallel_traditions", "Hindu saṃsāra (Vedic, Upanishadic, Vedantic engagement); Jain karma-cycle; Sikh cycle-content; Greek-Stoic eternal recurrence; Nietzschean eternal return; Mayan Long Count cycles; Norse Ragnarök-regeneration; Chinese cyclical traditions; various indigenous cyclical traditions"],
+    ["status_in_framework", "기초적 우주론적·순환적 개념. 물병자리 시대를 성공적으로 헤쳐 나갈 때 깨지는 우주적 패턴이며, 황금시대, 묵시록, 우주의 사슬, 우주적 경쟁의 틀과 통합됩니다"],
+]
 +++
 
 **Saṃsāra** (Sanskrit संसार, "wandering through, flowing on") is the cycle of

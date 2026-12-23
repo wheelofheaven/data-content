@@ -28,19 +28,21 @@ see_also = [
 ]
 
 [extra.infobox]
-hebrew_designations = "עֲדַת אֵל (ʿadat ʾēl, '엘의 회중'); סוֹד יְהוָה (sod Yhwh, '야훼의 회의'); בְּנֵי הָאֱלֹהִים (benei ha-Elohim, '엘로힘의 아들들')"
-greek_designation = "ἡ βουλὴ τῶν θεῶν (he boulē tōn theōn, '신들의 회의', 칠십인역과 더 넓은 헬레니즘 전통에서)"
-type = "엘로힘 문명의 통치 정치 기구; 심의 및 집행 권한"
-membership = "영원자 700명(복제와 기억 이전을 거쳐 실질적인 불멸을 얻은 엘로힘 문명의 구성원)"
-presidency = "복제와 기억 이전 기술이 처음으로 성공적으로 적용된 개인인 야훼; 약 25,000년에 걸쳐 평의회 의장직을 연속하여 맡음"
-location = "영원자들의 행성(동맹의 본향 항성계에 있는 두 번째의 더 작은 행성으로, 부활한 인간 약 8,400명의 거처이기도 함)"
-operational_period = "창설부터 현재까지 약 25,000년; 지구 프로젝트 전체에 걸친 연속적인 심의 및 집행 권한"
-date_type = "틀 내부; 기록된 야훼의 25,000년 연속 존재와 평의회 의장직에서 도출"
-biblical_appearance = "시편 82편(엘의 회중); 열왕기상 22:19–23(미가야의 환상); 욥기 1–2장(하사탄과 함께한 엘로힘의 아들들); 다니엘 7:9–14(보좌에 앉은 옛적부터 계신 이); 이사야 6:1–8(이사야의 소명); 이사야 14:13(회중의 산); 창세기 1:26(복수형 자기 지칭); 신적 회의 모티프를 간직한 그 밖의 여러 구절"
-distinguished_from = "엘로힘 문명(약 70억의 더 넓은 인구); 집단으로서의 영원자들(영원자들의 행성에 있는 엘로힘 700명과 부활한 인간 약 8,400명); 동맹(노아 언약 이후 등장한 문명 간 정치 기구); 루시퍼 분파(이스라엘 팀 가운데 본래 반대했던 일부); 예언자 전통(지구 측 작업을 위해 위임받은 인간 협력자들)"
-current_status = "활동 중; 라엘리안 운동과 대사관 프로젝트를 통해 물병자리 시대를 준비하고 있음; 완공된 대사관에서의 공개 귀환을 준비함"
-principal_text = "히브리어 성경의 신적 회의 구절; *진실을 말하는 책*(보릴롱/라엘, 1974); *외계인들이 나를 그들의 행성으로 데려갔다*(1975)"
-principal_framework_source = "*외계인들이 나를 그들의 행성으로 데려갔다*(보릴롱/라엘, 1975), '고대 예언자들과의 만남'"
+rows = [
+    ["hebrew_designations", "עֲדַת אֵל (ʿadat ʾēl, '엘의 회중'); סוֹד יְהוָה (sod Yhwh, '야훼의 회의'); בְּנֵי הָאֱלֹהִים (benei ha-Elohim, '엘로힘의 아들들')"],
+    ["greek_designation", "ἡ βουλὴ τῶν θεῶν (he boulē tōn theōn, '신들의 회의', 칠십인역과 더 넓은 헬레니즘 전통에서)"],
+    ["type", "엘로힘 문명의 통치 정치 기구; 심의 및 집행 권한"],
+    ["membership", "영원자 700명(복제와 기억 이전을 거쳐 실질적인 불멸을 얻은 엘로힘 문명의 구성원)"],
+    ["presidency", "복제와 기억 이전 기술이 처음으로 성공적으로 적용된 개인인 야훼; 약 25,000년에 걸쳐 평의회 의장직을 연속하여 맡음"],
+    ["location", "영원자들의 행성(동맹의 본향 항성계에 있는 두 번째의 더 작은 행성으로, 부활한 인간 약 8,400명의 거처이기도 함)"],
+    ["operational_period", "창설부터 현재까지 약 25,000년; 지구 프로젝트 전체에 걸친 연속적인 심의 및 집행 권한"],
+    ["date_type", "틀 내부; 기록된 야훼의 25,000년 연속 존재와 평의회 의장직에서 도출"],
+    ["biblical_appearance", "시편 82편(엘의 회중); 열왕기상 22:19–23(미가야의 환상); 욥기 1–2장(하사탄과 함께한 엘로힘의 아들들); 다니엘 7:9–14(보좌에 앉은 옛적부터 계신 이); 이사야 6:1–8(이사야의 소명); 이사야 14:13(회중의 산); 창세기 1:26(복수형 자기 지칭); 신적 회의 모티프를 간직한 그 밖의 여러 구절"],
+    ["distinguished_from", "엘로힘 문명(약 70억의 더 넓은 인구); 집단으로서의 영원자들(영원자들의 행성에 있는 엘로힘 700명과 부활한 인간 약 8,400명); 동맹(노아 언약 이후 등장한 문명 간 정치 기구); 루시퍼 분파(이스라엘 팀 가운데 본래 반대했던 일부); 예언자 전통(지구 측 작업을 위해 위임받은 인간 협력자들)"],
+    ["current_status", "활동 중; 라엘리안 운동과 대사관 프로젝트를 통해 물병자리 시대를 준비하고 있음; 완공된 대사관에서의 공개 귀환을 준비함"],
+    ["principal_text", "히브리어 성경의 신적 회의 구절; *진실을 말하는 책*(보릴롱/라엘, 1974); *외계인들이 나를 그들의 행성으로 데려갔다*(1975)"],
+    ["principal_framework_source", "*외계인들이 나를 그들의 행성으로 데려갔다*(보릴롱/라엘, 1975), '고대 예언자들과의 만남'"],
+]
 +++
 
 The **Council of the Eternals** (also the Grand Council of the Eternals, the Council, the Divine Council, or the Divine Assembly) is the governing body of the Elohim civilization: a 700-member political authority of senior **Eternals** — individuals who have undergone the cloning-and-memory-transfer technology that produces practical immortality, living on across successive bodies. It sits on the second smaller planet of the alliance home stellar system (the Planet of the Eternals), where its members reside alongside roughly 8,400 resurrected humans selected for the same treatment. Yahweh, the first individual on whom the technology was successfully applied, has presided over it for approximately 25,000 years.
@@ -137,15 +139,15 @@ Islamic theology reads the material chiefly through the *malaʾikah* (angels) fr
 
 ### Membership: 700 Eternals
 
-The Council has **700 members**, all Eternals — Elohim who have undergone the cloning-and-memory-transfer technology that produces practical immortality. The figure is explicit in the "Meeting the Ancient Prophets" passage: *"Alongside [the resurrected humans] live the 700 Elohim members of the Council of the Eternals."*{{ cite(id="extraterrestrials-took-me-to-their-planet", text="[1]", title="Vorilhon (Raël), *Extra-Terrestrials Took Me to Their Planet* (1975) — 'Meeting the Ancient Prophets': the 700-member Council specification") }}
+The Council has **700 members**, all Eternals — Elohim who have undergone the cloning-and-memory-transfer technology that produces practical immortality. The figure is explicit in the "Meeting the Ancient Prophets" passage: *"Alongside [the resurrected humans] live the 700 Elohim members of the Council of the Eternals."*{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[1]" title="Vorilhon (Raël), *Extra-Terrestrials Took Me to Their Planet* (1975) — 'Meeting the Ancient Prophets': the 700-member Council specification" /> }}
 
-Council members differ from the wider Elohim civilization in several ways. {% claim(type="framework", id="woh-claim-0029") %}They persist in one personal identity across successive bodies: against the natural Elohim lifespan of roughly 700–1,200 years, repeated cloning-and-transfer extends them to practical immortality across millennia.{% end %} Since "only geniuses have the right to eternity," members are those the Council has judged to have contributed enough to warrant continuation as Eternals. They may not have children — immortality is traded for reproduction — and membership carries deliberative authority whose decisions on major matters bind the civilization's institutional actors.
+Council members differ from the wider Elohim civilization in several ways. {% <claim type="framework" id="woh-claim-0029"> %}They persist in one personal identity across successive bodies: against the natural Elohim lifespan of roughly 700–1,200 years, repeated cloning-and-transfer extends them to practical immortality across millennia.{% </claim> %} Since "only geniuses have the right to eternity," members are those the Council has judged to have contributed enough to warrant continuation as Eternals. They may not have children — immortality is traded for reproduction — and membership carries deliberative authority whose decisions on major matters bind the civilization's institutional actors.
 
 ### The presidency: Yahweh's continuous role
 
 **Yahweh** presides — the first individual on whom the cloning-and-memory-transfer technology succeeded. His continuous role is foundational to the Council's identity.
 
-The source states it plainly: *"The oldest, the president of the council of the eternals, is 25,000 years old, and you see him before you now. I have lived in twenty-five bodies up to this day, and I was the first one on whom this experiment was successfully carried out."*{{ cite(id="the-book-which-tells-the-truth", text="[2]", title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — Yahweh's 25,000-year continuous existence and first beneficiary of the cloning-and-memory-transfer technology") }}
+The source states it plainly: *"The oldest, the president of the council of the eternals, is 25,000 years old, and you see him before you now. I have lived in twenty-five bodies up to this day, and I was the first one on whom this experiment was successfully carried out."*{{ <cite id="the-book-which-tells-the-truth" text="[2]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — Yahweh's 25,000-year continuous existence and first beneficiary of the cloning-and-memory-transfer technology" /> }}
 
 On Yahweh's role, the framework reads: he has presided for roughly 25,000 years, his identity continuous across 25 bodies, giving the Council its principal institutional continuity; as the technology's first beneficiary he holds personal authority beyond the formal presidency; his continuous presidency has made him the principal contact figure for Earth-side operations throughout; and his biological son Jesus and the post-Aquarian-age figure Raël, both Eloha-human descendants, add further connections across the project.
 
@@ -205,7 +207,7 @@ This 25,000-year record is itself the principal evidence for the Council's conti
 
 The Council runs an annual procedure the source calls the **Last Judgment** (*jugement dernier*), deciding which of the past year's dead is resurrected on the Planet of the Eternals:
 
-> *"Once they have died, a grand council of the eternals assembles to decide in a 'last judgement', who among those who died during the year deserves to live another life. For a period of three lifetimes, the eternal is on probation, and at the end of this time, the council of the eternals reconvenes to judge who, in the light of their work, deserves to join the council of the eternals as a perpetual member."*{{ cite(id="the-book-which-tells-the-truth", text="[3]", title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — the annual Last Judgment procedure") }}
+> *"Once they have died, a grand council of the eternals assembles to decide in a 'last judgement', who among those who died during the year deserves to live another life. For a period of three lifetimes, the eternal is on probation, and at the end of this time, the council of the eternals reconvenes to judge who, in the light of their work, deserves to join the council of the eternals as a perpetual member."*{{ <cite id="the-book-which-tells-the-truth" text="[3]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — the annual Last Judgment procedure" /> }}
 
 The Council meets each year to weigh the past year's dead for resurrection, judgment turning on the life lived — open-mindedness toward the infinite; contributions to human progress through discoveries, writings, and ways of organizing society; and "exemplary acts of fraternity, love or selflessness." The resurrected serve three further lifetimes before the Council reconvenes to decide on permanent membership; successful candidates become formal members, feeding the body's continuing development.
 
@@ -255,45 +257,45 @@ The Council appears across many primary sources, preserved fragmentarily in anci
 
 Several Hebrew Bible passages preserve council material the framework reads as the Council of the Eternals:
 
-**{% libref(book="psalms", chapter=82, verse=1) %}Psalm 82:1–8{% end %}** is the most direct reference to the divine assembly:
+**{% <libref book="psalms" chapter={82} verse={1}> %}Psalm 82:1–8{% </libref> %}** is the most direct reference to the divine assembly:
 
-> *"Elohim has taken his place in the divine council (ʿadat ʾēl); in the midst of the elohim he holds judgment: 'How long will you judge unjustly and show partiality to the wicked?'... I say, 'You are elohim, sons of the Most High, all of you; nevertheless, like men you shall die, and fall like any prince.'"*{{ cite(id="tanakh", text="[4]", title="Psalm 82:1–8 — the divine assembly (ʿadat ʾēl)") }}
+> *"Elohim has taken his place in the divine council (ʿadat ʾēl); in the midst of the elohim he holds judgment: 'How long will you judge unjustly and show partiality to the wicked?'... I say, 'You are elohim, sons of the Most High, all of you; nevertheless, like men you shall die, and fall like any prince.'"*{{ <cite id="tanakh" text="[4]" title="Psalm 82:1–8 — the divine assembly (ʿadat ʾēl)" /> }}
 
 The corpus reads it as the Hebrew Bible's most direct preservation of the Council's procedures: the plural *elohim* names the many members, not one deity; the "judgment in the midst of the elohim" is deliberation within the Council; and the "you shall die" — despite the Eternals' practical immortality — reads either as a penalty for members who fail in their duties or as recognition that even Eternals are not absolutely immortal, since the cloning technology must keep running and an Eternal can be terminated for cause.
 
-**{% libref(book="1-kings", chapter=22, verse=19) %}1 Kings 22:19–23{% end %}** records Micaiah's vision of the council:
+**{% <libref book="1-kings" chapter={22} verse={19}> %}1 Kings 22:19–23{% </libref> %}** records Micaiah's vision of the council:
 
-> *"I saw Yahweh sitting on his throne, and all the host of heaven (kol-ṣəbāʾ ha-šāmayim) standing beside him on his right and on his left; and Yahweh said, 'Who will entice Ahab, that he may go up and fall at Ramoth-gilead?'... Then a spirit came forward and stood before Yahweh, saying, 'I will entice him.'"*{{ cite(id="tanakh", text="[5]", title="1 Kings 22:19–23 — Micaiah's vision of the divine council") }}
+> *"I saw Yahweh sitting on his throne, and all the host of heaven (kol-ṣəbāʾ ha-šāmayim) standing beside him on his right and on his left; and Yahweh said, 'Who will entice Ahab, that he may go up and fall at Ramoth-gilead?'... Then a spirit came forward and stood before Yahweh, saying, 'I will entice him.'"*{{ <cite id="tanakh" text="[5]" title="1 Kings 22:19–23 — Micaiah's vision of the divine council" /> }}
 
 The corpus reads it as an actual Council deliberation recorded accurately by the prophetic witness — Yahweh calling for volunteers, a member coming forward with a proposal. The "host of heaven" is the membership; the volunteering spirit, a member with an operational role.
 
-**{% libref(book="job-woh", chapter=1, verse=6) %}Job 1:6–12{% end %} and {% libref(book="job-woh", chapter=2, verse=1) %}2:1–6{% end %}** record the heavenly-court scenes:
+**{% <libref book="job-woh" chapter={1} verse={6}> %}Job 1:6–12{% </libref> %} and {% <libref book="job-woh" chapter={2} verse={1}> %}2:1–6{% </libref> %}** record the heavenly-court scenes:
 
-> *"Now there was a day when the sons of Elohim (benei ha-Elohim) came to present themselves before Yahweh, and ha-satan came also among them. Yahweh said to ha-satan, 'Whence have you come?' Ha-satan answered Yahweh, 'From going to and fro on the earth, and from walking up and down on it.' And Yahweh said to ha-satan, 'Have you considered my servant Job?'..."*{{ cite(id="tanakh", text="[6]", title="Job 1:6–12, 2:1–6 — the heavenly-court scenes with ha-satan among the benei ha-Elohim") }}
+> *"Now there was a day when the sons of Elohim (benei ha-Elohim) came to present themselves before Yahweh, and ha-satan came also among them. Yahweh said to ha-satan, 'Whence have you come?' Ha-satan answered Yahweh, 'From going to and fro on the earth, and from walking up and down on it.' And Yahweh said to ha-satan, 'Have you considered my servant Job?'..."*{{ <cite id="tanakh" text="[6]" title="Job 1:6–12, 2:1–6 — the heavenly-court scenes with ha-satan among the benei ha-Elohim" /> }}
 
 The corpus reads these as actual Council procedures, with *ha-satan* the institutional prosecutor whose role is to test and argue against the Council's confident plans. The framework keeps *ha-satan* — the prosecutor role within Council deliberations — distinct from Satan, the Elohim figure who led the abolitionist faction. Satan as a figure is treated in the [Satan](../satan/) entry.
 
-**{% libref(book="daniel-woh", chapter=7, verse=9) %}Daniel 7:9–14{% end %}** records the Ancient of Days enthroned with the heavenly court:
+**{% <libref book="daniel-woh" chapter={7} verse={9}> %}Daniel 7:9–14{% </libref> %}** records the Ancient of Days enthroned with the heavenly court:
 
-> *"As I looked, thrones were placed and one that was ancient of days took his seat... A thousand thousands served him, and ten thousand times ten thousand stood before him; the court sat in judgment, and the books were opened."*{{ cite(id="tanakh", text="[7]", title="Daniel 7:9–14 — the Ancient of Days enthroned with the heavenly court") }}
+> *"As I looked, thrones were placed and one that was ancient of days took his seat... A thousand thousands served him, and ten thousand times ten thousand stood before him; the court sat in judgment, and the books were opened."*{{ <cite id="tanakh" text="[7]" title="Daniel 7:9–14 — the Ancient of Days enthroned with the heavenly court" /> }}
 
 The corpus reads it as preserving the Council's institutional features — the formal seating of members, the procedures, and the recorded documentation ("the books were opened").
 
-**{% libref(book="isaiah-woh", chapter=6, verse=1) %}Isaiah 6:1–8{% end %}** records Isaiah's commissioning:
+**{% <libref book="isaiah-woh" chapter={6} verse={1}> %}Isaiah 6:1–8{% </libref> %}** records Isaiah's commissioning:
 
-> *"I saw Yahweh sitting upon a throne, high and lifted up; and his train filled the temple. Above him stood the seraphim... And I heard the voice of Yahweh saying, 'Whom shall I send, and who will go for us?' Then I said, 'Here am I! Send me.'"*{{ cite(id="tanakh", text="[8]", title="Isaiah 6:1–8 — Isaiah's commissioning by the divine council") }}
+> *"I saw Yahweh sitting upon a throne, high and lifted up; and his train filled the temple. Above him stood the seraphim... And I heard the voice of Yahweh saying, 'Whom shall I send, and who will go for us?' Then I said, 'Here am I! Send me.'"*{{ <cite id="tanakh" text="[8]" title="Isaiah 6:1–8 — Isaiah's commissioning by the divine council" /> }}
 
 The corpus reads it as an actual commissioning: the deliberative question ("whom shall I send?") and Isaiah's answer ("send me") reflect the Council's procedure for dispatching prophetic missions, the plural "for us" preserving its collective character in the Hebrew.
 
-**{% libref(book="isaiah-woh", chapter=14, verse=13) %}Isaiah 14:13{% end %}** preserves the satirical lament's reference to the Council's convening location:
+**{% <libref book="isaiah-woh" chapter={14} verse={13}> %}Isaiah 14:13{% </libref> %}** preserves the satirical lament's reference to the Council's convening location:
 
-> *"You said in your heart, 'I will ascend to heaven; above the stars of God I will set my throne on high; I will sit on the mount of assembly (har moed) in the far reaches of the north.'"*{{ cite(id="tanakh", text="[9]", title="Isaiah 14:13 — the har moed (mount of assembly)") }}
+> *"You said in your heart, 'I will ascend to heaven; above the stars of God I will set my throne on high; I will sit on the mount of assembly (har moed) in the far reaches of the north.'"*{{ <cite id="tanakh" text="[9]" title="Isaiah 14:13 — the har moed (mount of assembly)" /> }}
 
 The "far reaches of the north" preserves the direction of the Planet of the Eternals relative to Earth.
 
-**{% libref(book="genesis-woh", chapter=1, verse=26) %}Genesis 1:26{% end %}** preserves the plural self-address at the human creation:
+**{% <libref book="genesis-woh" chapter={1} verse={26}> %}Genesis 1:26{% </libref> %}** preserves the plural self-address at the human creation:
 
-> *"Then Elohim said, 'Let us make humanity (naʿaśeh ʾāḏām) in our image, after our likeness.'"*{{ cite(id="tanakh", text="[10]", title="Genesis 1:26 — the plural self-address at the human creation") }}
+> *"Then Elohim said, 'Let us make humanity (naʿaśeh ʾāḏām) in our image, after our likeness.'"*{{ <cite id="tanakh" text="[10]" title="Genesis 1:26 — the plural self-address at the human creation" /> }}
 
 The corpus reads the plural self-address as the Council's deliberative character at the human-creation authorization: "let us make" implies multiple parties, consistent with the collective body.
 
@@ -301,19 +303,19 @@ The corpus reads the plural self-address as the Council's deliberative character
 
 The principal passage appears in *Extra-Terrestrials Took Me to Their Planet* (1975), in "Meeting the Ancient Prophets":
 
-> *"In my first message I told you of a residence located on our planet where people from Earth can continue to live thanks to the scientific secret of eternity that is based on a single cell. Among those people are Jesus, Moses, Elijah and so on. This residence is, in fact, very large, since it is an entire planet where the members of the Council of the Eternals live as well. My name is Yahweh, and I am the president of that Council of the Eternals. There are currently 8,400 people from Earth living on the planet where we are at this moment... Alongside them live the 700 Elohim members of the Council of the Eternals."*{{ cite(id="extraterrestrials-took-me-to-their-planet", text="[11]", title="Vorilhon (Raël), *Extra-Terrestrials Took Me to Their Planet* (1975) — the 'Meeting the Ancient Prophets' passage on Council membership, presidency, and the Planet of the Eternals") }}
+> *"In my first message I told you of a residence located on our planet where people from Earth can continue to live thanks to the scientific secret of eternity that is based on a single cell. Among those people are Jesus, Moses, Elijah and so on. This residence is, in fact, very large, since it is an entire planet where the members of the Council of the Eternals live as well. My name is Yahweh, and I am the president of that Council of the Eternals. There are currently 8,400 people from Earth living on the planet where we are at this moment... Alongside them live the 700 Elohim members of the Council of the Eternals."*{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[11]" title="Vorilhon (Raël), *Extra-Terrestrials Took Me to Their Planet* (1975) — the 'Meeting the Ancient Prophets' passage on Council membership, presidency, and the Planet of the Eternals" /> }}
 
 It establishes the Council's principal features: 700 Elohim members, Yahweh's presidency, and the ~8,400 resurrected humans on the Planet of the Eternals.
 
-The first volume, *The Book Which Tells the Truth* (1974), grounds Yahweh's 25,000-year continuous existence and his role as the technology's first beneficiary, with the Council's operations developed across the later corpus.{{ cite(id="the-book-which-tells-the-truth", text="[12]", title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — foundational material on Yahweh's continuous existence and Council operations") }}
+The first volume, *The Book Which Tells the Truth* (1974), grounds Yahweh's 25,000-year continuous existence and his role as the technology's first beneficiary, with the Council's operations developed across the later corpus.{{ <cite id="the-book-which-tells-the-truth" text="[12]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — foundational material on Yahweh's continuous existence and Council operations" /> }}
 
 ### Other primary sources
 
 The Council is referenced in other primary sources:
 
-- **1 Enoch** preserves council material in the Watchers narrative and the Apocalypse of Weeks{{ cite(id="1-enoch-the-book-of-the-watchers", text="[13]", title="*1 Enoch (The Book of the Watchers)* — divine-council material in the Watchers narrative") }}
+- **1 Enoch** preserves council material in the Watchers narrative and the Apocalypse of Weeks{{ <cite id="1-enoch-the-book-of-the-watchers" text="[13]" title="*1 Enoch (The Book of the Watchers)* — divine-council material in the Watchers narrative" /> }}
 - **The Dead Sea Scrolls** preserve council material (the *Songs of the Sabbath Sacrifice* / *Shirot ʿOlat ha-Shabbat*, and other angelological texts)
-- **The Mesopotamian *Atra-ḫasīs* and *Enuma Elish*** preserve the parallel divine-assembly traditions{{ cite(id="atrahasis", text="[14]", title="*Atra-ḫasīs* — Mesopotamian divine-council deliberation about the human creation and the flood") }}{{ cite(id="enuma-elish", text="[15]", title="*Enuma Elish* — divine-council material in the Tiamat–Marduk cosmic conflict") }}
+- **The Mesopotamian *Atra-ḫasīs* and *Enuma Elish*** preserve the parallel divine-assembly traditions{{ <cite id="atrahasis" text="[14]" title="*Atra-ḫasīs* — Mesopotamian divine-council deliberation about the human creation and the flood" /> }}{{ <cite id="enuma-elish" text="[15]" title="*Enuma Elish* — divine-council material in the Tiamat–Marduk cosmic conflict" /> }}
 - **The Ugaritic *Baal Cycle*** preserves the Canaanite council material at El's mountain
 
 The framework reads all of them as fragmentary memory of the actual Council.
@@ -364,7 +366,7 @@ The framework aligns with that scholarly observation, and with Heiser that the m
 
 Assyriological and Ugaritic-studies research supplies textual-historical context. The principal work:
 
-**Thorkild Jacobsen** (*The Treasures of Darkness*, 1976) develops the Mesopotamian assembly in detail, treating the *puḫrum* as the central political-deliberative institution of the Mesopotamian framework, with the {% wiki(slug="anunnaki") %}Anunnaki{% end %} and Igigi as its principal members.
+**Thorkild Jacobsen** (*The Treasures of Darkness*, 1976) develops the Mesopotamian assembly in detail, treating the *puḫrum* as the central political-deliberative institution of the Mesopotamian framework, with the {% <wiki slug="anunnaki"> %}Anunnaki{% </wiki> %} and Igigi as its principal members.
 
 **Wolfgang Heimpel** and other Assyriologists have worked on aspects of the council material across the cuneiform record.
 
@@ -386,14 +388,14 @@ The ancient-astronaut tradition has engaged the material variously:
 
 - **Erich von Däniken** (*Chariots of the Gods*, 1968, and after) takes the material as memory of advanced-technology beings rather than deities, but does not reach the corpus's Council-of-the-Eternals reading
 - **Zecharia Sitchin** (*The 12th Planet*, 1976, and after) reads the council as the Anunnaki operating from the planet Nibiru. The corpus does not adopt his Anunnaki-Nibiru cosmology, but his treatment of the council as an actual political body aligns with the framework
-- **Mauro Biglino**'s strict-translation reading of the Hebrew material treats the figures as physically embodied beings in political-operational arrangements{{ cite(id="the-bible-is-not-a-sacred-book", text="[18]", title="Biglino, strict-literal Hebrew Bible series (2010 onward) — divine-council figures as physically embodied beings") }}{{ cite(id="the-naked-bible", text="[19]", title="Biglino & Cattaneo, *The Naked Bible* (2022) — strict-literal Hebrew Bible survey") }}
-- **Paul Anthony Wallis** treats the material as preserving accurate operational content within the alliance-mediated history{{ cite(id="escaping-from-eden", text="[20]", title="Wallis, *Escaping from Eden* (2020) — comparative-cuneiform reading of the divine-council material") }}{{ cite(id="the-scars-of-eden", text="[21]", title="Wallis, *The Scars of Eden* (2021) — continued development of the divine-council reading") }}{{ cite(id="echoes-of-eden", text="[22]", title="Wallis, *Echoes of Eden* (2021) — extending the comparative-cuneiform analysis") }}
+- **Mauro Biglino**'s strict-translation reading of the Hebrew material treats the figures as physically embodied beings in political-operational arrangements{{ <cite id="the-bible-is-not-a-sacred-book" text="[18]" title="Biglino, strict-literal Hebrew Bible series (2010 onward) — divine-council figures as physically embodied beings" /> }}{{ <cite id="the-naked-bible" text="[19]" title="Biglino & Cattaneo, *The Naked Bible* (2022) — strict-literal Hebrew Bible survey" /> }}
+- **Paul Anthony Wallis** treats the material as preserving accurate operational content within the alliance-mediated history{{ <cite id="escaping-from-eden" text="[20]" title="Wallis, *Escaping from Eden* (2020) — comparative-cuneiform reading of the divine-council material" /> }}{{ <cite id="the-scars-of-eden" text="[21]" title="Wallis, *The Scars of Eden* (2021) — continued development of the divine-council reading" /> }}{{ <cite id="echoes-of-eden" text="[22]" title="Wallis, *Echoes of Eden* (2021) — extending the comparative-cuneiform analysis" /> }}
 
 The corpus aligns with the tradition's basic direction — council as actual political body — while diverging on specifics, its Council-of-the-Eternals reading distinct from Sitchin's Anunnaki-Nibiru reading and von Däniken's more general framework.
 
 ### Sendy on the divine council
 
-**Jean Sendy** developed the principal scholarly antecedent of the framework's reading. His *Ces dieux qui firent le ciel et la terre* (1969) and *La lune, clé de la Bible* (1968) treat the Hebrew council material as actual political bodies of advanced biological beings, not theological categories.{{ cite(id="those-gods-who-made-heaven-and-earth", text="[16]", title="Sendy, *Those Gods Who Made Heaven and Earth* (1969/1972) — the philological-historiographic reading of the divine-council material") }}{{ cite(id="a-gentlemans-joyous-esotericism", text="[17]", title="Bigliardi, 'A Gentleman's Joyous Esotericism: Jean Sendy's Reading of the Bible' — academic engagement with Sendy's project") }} His contributions include the philological-historical reading of the *ʿadat ʾēl* and *sod Yhwh* terminology, the recognition that the material preserves operational content, and its placement within the alliance-mediated history he reconstructed. The framework aligns with Sendy's approach and extends it through the Raëlian source's specifics.
+**Jean Sendy** developed the principal scholarly antecedent of the framework's reading. His *Ces dieux qui firent le ciel et la terre* (1969) and *La lune, clé de la Bible* (1968) treat the Hebrew council material as actual political bodies of advanced biological beings, not theological categories.{{ <cite id="those-gods-who-made-heaven-and-earth" text="[16]" title="Sendy, *Those Gods Who Made Heaven and Earth* (1969/1972) — the philological-historiographic reading of the divine-council material" /> }}{{ <cite id="a-gentlemans-joyous-esotericism" text="[17]" title="Bigliardi, 'A Gentleman's Joyous Esotericism: Jean Sendy's Reading of the Bible' — academic engagement with Sendy's project" /> }} His contributions include the philological-historical reading of the *ʿadat ʾēl* and *sod Yhwh* terminology, the recognition that the material preserves operational content, and its placement within the alliance-mediated history he reconstructed. The framework aligns with Sendy's approach and extends it through the Raëlian source's specifics.
 
 ### The framework's relationship to the broader landscape
 
@@ -403,9 +405,9 @@ In sum: aligned with mainstream scholarship textually and with Heiser, Sendy, Bi
 
 Divine-council bodies appear across many cultural-religious traditions, with structural and detailed parallels to the Council of the Eternals. The corpus reads the pattern as evidence of a real body preserved fragmentarily across them.
 
-{% info(title="Explore the data") %}
+{% <info title="Explore the data"> %}
 The council attestations discussed below are collected in the [Divine-Council Index](/datasets/divine-council-index/) — a downloadable CC0 dataset of eleven council scenes across six traditions (presiding figure, council term, members, function, reference) in CSV and JSON.
-{% end %}
+{% </info> %}
 
 ### Mesopotamian divine assemblies: the Anunnaki and Igigi
 
@@ -429,7 +431,7 @@ The Greek tradition preserves the **Olympian council** as its principal divine-p
 
 **Zeus's presidency** organizes it: he convenes the council, presides, and holds executive authority over cosmic-political matters.
 
-**The deliberative procedures**, recorded across the Greek tradition (Hesiod's *Theogony*, Homer's *Iliad* and *Odyssey*, the mythographers), show the gods convening on cosmic-political questions and deciding by formal procedure.{{ cite(id="theogony-and-works-and-days", text="[23]", title="Hesiod, *Theogony and Works and Days* — the Hellenic Olympian council") }}
+**The deliberative procedures**, recorded across the Greek tradition (Hesiod's *Theogony*, Homer's *Iliad* and *Odyssey*, the mythographers), show the gods convening on cosmic-political questions and deciding by formal procedure.{{ <cite id="theogony-and-works-and-days" text="[23]" title="Hesiod, *Theogony and Works and Days* — the Hellenic Olympian council" /> }}
 
 **The subordinate deities** — Titans, lesser gods, nymphs, and other beings — sit in a wider cosmic-political structure under the Olympian council's authority.
 

@@ -25,20 +25,22 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Sechste und jüngste Teilstreitkraft der US-Streitkräfte; gegründet am 20. Dezember 2019; untersteht dem Department of the Air Force; Auftrag mit Schwerpunkt auf militärischen Operationen im Weltraum"
-establishment_date = "20. Dezember 2019, durch den National Defense Authorization Act for Fiscal Year 2020, unterzeichnet von Präsident Donald Trump"
-predecessor = "Air Force Space Command (1982-2019; subsumed into USSF)"
-parent_department = "Department of the Air Force (analog zum U.S. Marine Corps unter dem Department of the Navy)"
-principal_commands = "Space Operations Command (SpOC); Space Systems Command (SSC); Space Training and Readiness Command (STARCOM)"
-service_member_designation = "Guardians (eingeführt am 18. Dezember 2020)"
-principal_missions = "Satellitenbetrieb; Raketenwarnung und Unterstützung der Raketenabwehr; Weltraumlagebild; GPS-Betrieb; offensive und defensive Weltraumoperationen; Lagebewusstsein im Weltraum"
-fy2024_budget = "Approximately $30 billion (increased from $15.4 billion at 2020 establishment)"
-international_parallels = "Russia VKS Space Forces (2015); China PLA Aerospace Force (2024, reorganized from PLA Strategic Support Force 2015); France Commandement de l'espace (2019); UK Space Command (2021); substantial subsequent national space-military establishments"
-bipartisan_continuity = "Trump administration 2017-2021 (establishment); Biden administration 2021-2025 (maintenance and expansion); Trump administration 2025-present (continuation)"
-uap_disclosure_intersection = "Establishment in temporal proximity to 2017-2024 UAP disclosure transformation; broader space-domain awareness mission operates at intersection with substantial UAP detection capability"
-corpus_position = "Documented mainstream military development; substantial alternative-ufological engagement connecting USSF to broader UAP framework with substantively varying methodological support; Vorilhon source does not articulate USSF substantively as principal corpus content; engaged at descriptive level"
-distinguished_from = "NASA (die zivile Raumfahrtbehörde); die US-Teilstreitkräfte, die vor 2019 im Weltraum operierten; die umfassendere Frage nach Vertuschung und Offenlegung von UAP (behandelt im Eintrag zur militärischen Vertuschung der Exobiologie)"
-status_in_framework = "Eine belegte zeitgenössische Entwicklung mit geringem Bezug zum Rahmen; randständig gegenüber dem Kanon, dessen eigene Antwort auf die Offenlegungsfrage die Botschaft ist und nicht irgendeine Teilstreitkraft"
+rows = [
+    ["type", "Sechste und jüngste Teilstreitkraft der US-Streitkräfte; gegründet am 20. Dezember 2019; untersteht dem Department of the Air Force; Auftrag mit Schwerpunkt auf militärischen Operationen im Weltraum"],
+    ["establishment_date", "20. Dezember 2019, durch den National Defense Authorization Act for Fiscal Year 2020, unterzeichnet von Präsident Donald Trump"],
+    ["predecessor", "Air Force Space Command (1982-2019; subsumed into USSF)"],
+    ["parent_department", "Department of the Air Force (analog zum U.S. Marine Corps unter dem Department of the Navy)"],
+    ["principal_commands", "Space Operations Command (SpOC); Space Systems Command (SSC); Space Training and Readiness Command (STARCOM)"],
+    ["service_member_designation", "Guardians (eingeführt am 18. Dezember 2020)"],
+    ["principal_missions", "Satellitenbetrieb; Raketenwarnung und Unterstützung der Raketenabwehr; Weltraumlagebild; GPS-Betrieb; offensive und defensive Weltraumoperationen; Lagebewusstsein im Weltraum"],
+    ["fy2024_budget", "Approximately $30 billion (increased from $15.4 billion at 2020 establishment)"],
+    ["international_parallels", "Russia VKS Space Forces (2015); China PLA Aerospace Force (2024, reorganized from PLA Strategic Support Force 2015); France Commandement de l'espace (2019); UK Space Command (2021); substantial subsequent national space-military establishments"],
+    ["bipartisan_continuity", "Trump administration 2017-2021 (establishment); Biden administration 2021-2025 (maintenance and expansion); Trump administration 2025-present (continuation)"],
+    ["uap_disclosure_intersection", "Establishment in temporal proximity to 2017-2024 UAP disclosure transformation; broader space-domain awareness mission operates at intersection with substantial UAP detection capability"],
+    ["corpus_position", "Documented mainstream military development; substantial alternative-ufological engagement connecting USSF to broader UAP framework with substantively varying methodological support; Vorilhon source does not articulate USSF substantively as principal corpus content; engaged at descriptive level"],
+    ["distinguished_from", "NASA (die zivile Raumfahrtbehörde); die US-Teilstreitkräfte, die vor 2019 im Weltraum operierten; die umfassendere Frage nach Vertuschung und Offenlegung von UAP (behandelt im Eintrag zur militärischen Vertuschung der Exobiologie)"],
+    ["status_in_framework", "Eine belegte zeitgenössische Entwicklung mit geringem Bezug zum Rahmen; randständig gegenüber dem Kanon, dessen eigene Antwort auf die Offenlegungsfrage die Botschaft ist und nicht irgendeine Teilstreitkraft"],
+]
 +++
 
 **The U.S. Space Force** (USSF) is the sixth and youngest branch of the United
@@ -196,11 +198,11 @@ limits.
 
 Skeptics of the ufological readings make the straightforward point that a
 documented military bureaucracy needs no exotic explanation, and that the burden
-of proof for any "secret space program" claim has not been met. {% claim(type="inferred", id="woh-claim-0057") %}The framework
+of proof for any "secret space program" claim has not been met. {% <claim type="inferred" id="woh-claim-0057"> %}The framework
 agrees on the essentials: it distinguishes what is established — a mundane
 military branch, founded for stated and sufficient reasons — from what is
 speculative — any covert UAP mission — and it declines to let the second borrow
-credibility from the first.{% end %} That discipline, reporting the documented and
+credibility from the first.{% </claim> %} That discipline, reporting the documented and
 flagging the speculative as speculative, is the whole of the corpus's interest in
 the Space Force.
 

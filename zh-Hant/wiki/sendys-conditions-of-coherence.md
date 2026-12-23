@@ -26,13 +26,15 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "在古代宇航員詮釋傳統中，規定對希伯來聖經作一致之字面閱讀之前提條件的方法論框架"
-developer = "讓·桑迪（1910–1978），法國作家，著有 *Les cahiers de cours de Moïse*（1963）、*Ces dieux qui firent le ciel et la terre*（1969）、*L'Ère du Verseau*（1970）及其他古代宇航員與另類歷史傳統的作品"
-principal_source = "*L'Ère du Verseau*（Robert Laffont，1970），第 18 章，以「Pour que le texte biblique apparaisse avec le relief et la cohérence d'un hologramme...」開頭的一節"
-the_five_conditions = "（1）熟悉聖經；（2）在當代物理學框架內熟悉太空航行學；（3）對生物學、史前史、歷史與演化有基本但清晰且新近的知識；（4）拒絕以不可解釋者來解釋（拒斥超自然）；（5）接受一個人類理性可以理解的宇宙"
-relationship_to_biglino_method = "成對互補的方法論：桑迪規定讀者必須滿足的前提條件；比利諾規定三步驟的操作程序（熟悉原文；擱置傳統詮釋；按字面閱讀）。桑迪提供讀者必須具備的；比利諾提供讀者必須去做的。"
-distinguished_from = "主流歷史批判法（有其自身的前提條件——語文學能力、文類意識、古代近東比較研究）；信仰立場的神學釋經（預設信仰與承襲的神學框架）；布特曼的去神話化計畫（移除神話內容，而非將其重讀為具體記述）；純粹的現代經驗主義自然主義（桑迪的立場是中世紀式理性主義，而非人文主義經驗論）"
-status_in_framework = "本文集在沃里隆之前最主要的方法論遺產；與比利諾方法相配、共同闡明本文集當代主要詮釋學的系統性前提框架；與《哈姆雷特之磨》歲差整合、沃里隆源典文本優先及有紀律的認識論多元並列，為本文集更廣方法論的組成部分之一"
+rows = [
+    ["type", "在古代宇航員詮釋傳統中，規定對希伯來聖經作一致之字面閱讀之前提條件的方法論框架"],
+    ["developer", "讓·桑迪（1910–1978），法國作家，著有 *Les cahiers de cours de Moïse*（1963）、*Ces dieux qui firent le ciel et la terre*（1969）、*L'Ère du Verseau*（1970）及其他古代宇航員與另類歷史傳統的作品"],
+    ["principal_source", "*L'Ère du Verseau*（Robert Laffont，1970），第 18 章，以「Pour que le texte biblique apparaisse avec le relief et la cohérence d'un hologramme...」開頭的一節"],
+    ["the_five_conditions", "（1）熟悉聖經；（2）在當代物理學框架內熟悉太空航行學；（3）對生物學、史前史、歷史與演化有基本但清晰且新近的知識；（4）拒絕以不可解釋者來解釋（拒斥超自然）；（5）接受一個人類理性可以理解的宇宙"],
+    ["relationship_to_biglino_method", "成對互補的方法論：桑迪規定讀者必須滿足的前提條件；比利諾規定三步驟的操作程序（熟悉原文；擱置傳統詮釋；按字面閱讀）。桑迪提供讀者必須具備的；比利諾提供讀者必須去做的。"],
+    ["distinguished_from", "主流歷史批判法（有其自身的前提條件——語文學能力、文類意識、古代近東比較研究）；信仰立場的神學釋經（預設信仰與承襲的神學框架）；布特曼的去神話化計畫（移除神話內容，而非將其重讀為具體記述）；純粹的現代經驗主義自然主義（桑迪的立場是中世紀式理性主義，而非人文主義經驗論）"],
+    ["status_in_framework", "本文集在沃里隆之前最主要的方法論遺產；與比利諾方法相配、共同闡明本文集當代主要詮釋學的系統性前提框架；與《哈姆雷特之磨》歲差整合、沃里隆源典文本優先及有紀律的認識論多元並列，為本文集更廣方法論的組成部分之一"],
+]
 +++
 
 **Sendy's Conditions of Coherence** is the methodological framework articulated by **讓·桑迪** (1910–1978) in *L'Ère du Verseau* (Robert Laffont, 1970, chapter 18) specifying the five preconditions a reader must satisfy for the Hebrew Bible to appear, in his phrase, *"with the relief and coherence of a hologram."* Sendy's full formulation:
@@ -53,9 +55,9 @@ The five conditions are:
 
 The framework operates as the systematic methodological complement to Sendy's earlier articulation of the Schliemann-Homer literal-reading principle in *Ces dieux qui firent le ciel et la terre* (1969). The Schliemann-Homer parallel specifies the reading method: read the Hebrew Bible as Schliemann read Homer, taking the text in its concrete sense rather than as theological allegory. The Conditions of Coherence specify the equipment the reader must bring to make the method work: without the five preconditions, the Schliemann-style literal reading will not produce a coherent account, because the reader will lack the conceptual resources to recognize what the concrete sense actually refers to.
 
-The Wheel of Heaven framework engages the Conditions of Coherence as one of the corpus's principal methodological inheritances. {% claim(type="framework", id="woh-claim-0064") %}The corpus pairs Sendy's five preconditions with **Mauro Biglino**'s three-step operative method (treated in the [Biglino Method](../biglino-method/) entry) to articulate its complete contemporary hermeneutic: Sendy supplies what the reader must have; Biglino supplies what the reader must do.{% end %}
+The Wheel of Heaven framework engages the Conditions of Coherence as one of the corpus's principal methodological inheritances. {% <claim type="framework" id="woh-claim-0064"> %}The corpus pairs Sendy's five preconditions with **Mauro Biglino**'s three-step operative method (treated in the [Biglino Method](../biglino-method/) entry) to articulate its complete contemporary hermeneutic: Sendy supplies what the reader must have; Biglino supplies what the reader must do.{% </claim> %}
 
-The framework's most philosophically loaded condition is the fourth — the rejection of the supernatural — which Sendy formulates not as modern empiricist naturalism but as a return to what he calls the **"medieval postulate"** of rationalism. On Sendy's account, {% wiki(slug="the-tradition") %}the Tradition{% end %} is reliable transmitted knowledge from physical galactic visitors; what is wrong is the post-Plotinian Christian reinterpretation that introduced supernatural categories where the original texts had concrete physical referents. The fourth condition is methodologically operative for reading the Hebrew Bible, but it should not be confused with metaphysical naturalism in the doctrinal sense. The corpus accepts Sendy's medievalist-rationalist positioning and extends it.
+The framework's most philosophically loaded condition is the fourth — the rejection of the supernatural — which Sendy formulates not as modern empiricist naturalism but as a return to what he calls the **"medieval postulate"** of rationalism. On Sendy's account, {% <wiki slug="the-tradition"> %}the Tradition{% </wiki> %} is reliable transmitted knowledge from physical galactic visitors; what is wrong is the post-Plotinian Christian reinterpretation that introduced supernatural categories where the original texts had concrete physical referents. The fourth condition is methodologically operative for reading the Hebrew Bible, but it should not be confused with metaphysical naturalism in the doctrinal sense. The corpus accepts Sendy's medievalist-rationalist positioning and extends it.
 
 ## Source and context
 

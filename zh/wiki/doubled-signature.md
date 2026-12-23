@@ -27,19 +27,21 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "解读岁差时代象征的诠释学原则"
-basic_observation = "每个岁差时代都以图像与宗教形式记录其天文印记，同时体现在当时的黄道星座以及黄道轴上与之相对的星座中"
-mechanism = "冗余的双重呼应确保天文身份在跨越数个世纪的文化传承中得以保存"
-zodiacal_opposition_axes = "白羊座—天秤座；金牛座—天蝎座；双子座—射手座；巨蟹座—摩羯座；狮子座—水瓶座；处女座—双鱼座"
-worked_cases = "双鱼座—处女座（基督教）；白羊座—天秤座（摩西时期）；金牛座—天蝎座（亚伯拉罕重建）；水瓶座—狮子座（当前时代）"
-principal_antecedent = "乔治·德·桑蒂利亚纳与赫塔·冯·德申，*Hamlet's Mill: An Essay Investigating the Origins of Human Knowledge and its Transmission Through Myth*（Boston: Gambit，1969）"
-distinguished_from = "具体的岁差时代框架（构建文集更广的年表）；宇宙竞争框架（涉及多个人类）；岁差现象本身（其下的天文现象）"
-status_in_source_material = "雷尔派原始材料中并无此说；系文集内部的诠释原则，取自《哈姆雷特的磨坊》，并系统地应用于文集的十二时代框架"
-principal_text = "《哈姆雷特的磨坊》（桑蒂利亚纳与冯·德申，1969）；应用这一原则的 Wheel of Heaven 文集各章"
-principal_framework_source = "乔治·德·桑蒂利亚纳与赫塔·冯·德申，*Hamlet's Mill*（1969）；让·桑迪，*L'ère du Verseau*（1970）"
+rows = [
+    ["type", "解读岁差时代象征的诠释学原则"],
+    ["basic_observation", "每个岁差时代都以图像与宗教形式记录其天文印记，同时体现在当时的黄道星座以及黄道轴上与之相对的星座中"],
+    ["mechanism", "冗余的双重呼应确保天文身份在跨越数个世纪的文化传承中得以保存"],
+    ["zodiacal_opposition_axes", "白羊座—天秤座；金牛座—天蝎座；双子座—射手座；巨蟹座—摩羯座；狮子座—水瓶座；处女座—双鱼座"],
+    ["worked_cases", "双鱼座—处女座（基督教）；白羊座—天秤座（摩西时期）；金牛座—天蝎座（亚伯拉罕重建）；水瓶座—狮子座（当前时代）"],
+    ["principal_antecedent", "乔治·德·桑蒂利亚纳与赫塔·冯·德申，*Hamlet's Mill: An Essay Investigating the Origins of Human Knowledge and its Transmission Through Myth*（Boston: Gambit，1969）"],
+    ["distinguished_from", "具体的岁差时代框架（构建文集更广的年表）；宇宙竞争框架（涉及多个人类）；岁差现象本身（其下的天文现象）"],
+    ["status_in_source_material", "雷尔派原始材料中并无此说；系文集内部的诠释原则，取自《哈姆雷特的磨坊》，并系统地应用于文集的十二时代框架"],
+    ["principal_text", "《哈姆雷特的磨坊》（桑蒂利亚纳与冯·德申，1969）；应用这一原则的 Wheel of Heaven 文集各章"],
+    ["principal_framework_source", "乔治·德·桑蒂利亚纳与赫塔·冯·德申，*Hamlet's Mill*（1969）；让·桑迪，*L'ère du Verseau*（1970）"],
+]
 +++
 
-The **Doubled Signature** is a hermeneutic principle, drawn from Giorgio de Santillana and Hertha von Dechend's *Hamlet's Mill: An Essay Investigating the Origins of Human Knowledge and its Transmission Through Myth* (1969) and applied systematically by the Wheel of Heaven corpus, by which {% claim(type="speculative", id="woh-claim-0044") %}each precessional age encodes its astronomical signature in iconographic and religious form across two zodiacal signs: the current sign, which marks the constellation against which the vernal equinox rises, and its opposite across the zodiacal axis, which appears at the autumnal equinox and supplies the iconographic counterweight.{% end %} Encoding the signature in *two* symbolic complexes rather than one is the principle's operative feature: the redundancy lets the astronomical identity survive centuries of transmission during which the original meaning is lost, the first observers are forgotten, and later theological elaboration obscures the astronomical content.
+The **Doubled Signature** is a hermeneutic principle, drawn from Giorgio de Santillana and Hertha von Dechend's *Hamlet's Mill: An Essay Investigating the Origins of Human Knowledge and its Transmission Through Myth* (1969) and applied systematically by the Wheel of Heaven corpus, by which {% <claim type="speculative" id="woh-claim-0044"> %}each precessional age encodes its astronomical signature in iconographic and religious form across two zodiacal signs: the current sign, which marks the constellation against which the vernal equinox rises, and its opposite across the zodiacal axis, which appears at the autumnal equinox and supplies the iconographic counterweight.{% </claim> %} Encoding the signature in *two* symbolic complexes rather than one is the principle's operative feature: the redundancy lets the astronomical identity survive centuries of transmission during which the original meaning is lost, the first observers are forgotten, and later theological elaboration obscures the astronomical content.
 
 The corpus applies the principle across the twelve precessional ages of its chronology, developing four cases in detail. The **Pisces-Virgo signature** of the Christian era (fish-and-virgin) preserves the Piscean identity through the *ichthys*-bearing Christ paired with the Virgin Mary, whose virginity has been defended with exceptional theological insistence for two millennia — the mechanism, on this reading, by which the Virgo half was transmitted. The **Aries-Libra signature** of the Mosaic period (ram-and-balance) pairs the age's ram-iconography — Moses's horns, the shofar, the Passover lamb, the substitutionary ram of Isaac, the Egyptian Khnum, the Greek golden fleece — with the scales-of-justice imagery of the Mosaic legal-ethical tradition. The **Taurus-Scorpio signature** of the Abrahamic reconstruction (bull-and-scorpion) pairs the bull-cults of the age (Mesopotamian, Cretan, Egyptian, Indian) with the scorpion-iconography at the margins of the same traditions. The **Aquarius-Leo signature** of the present Aquarian age (water-bearer-and-lion) is being laid down now: water-imagery saturates information-age metaphor and Christian baptismal practice, while lion-imagery emerges through the Christian Lion-of-Judah motif, resurgent political-sovereignty imagery, and solar-illumination metaphor.
 

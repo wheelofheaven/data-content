@@ -653,7 +653,7 @@ These are the representations used for the observations. Several are adapted exc
 
 ## How the comparison was made
 
-{% claim(type="inferred", id="woh-claim-0060") %}Each row registers a textual account against named sources. Related accounts do not become independent evidence because they occupy separate rows, and the number of rows is not an argument for a shared event.{% end %}
+{% <claim type="inferred" id="woh-claim-0060"> %}Each row registers a textual account against named sources. Related accounts do not become independent evidence because they occupy separate rows, and the number of rows is not an argument for a shared event.{% </claim> %}
 
 The sample was curated around comparable narrative features. It does not
 estimate how common those features are among all flood traditions. This
@@ -685,7 +685,7 @@ An unrecorded relationship does not establish independence.
 
 ## How Wheel of Heaven reads it
 
-{% claim(type="framework", id="woh-claim-0010") %}Within the Raëlian canon, the Flood is a deliberate reset of the antediluvian project, with genetic stock preserved aboard a craft and the human remnant re-established afterwards.{% end %}
+{% <claim type="framework" id="woh-claim-0010"> %}Within the Raëlian canon, the Flood is a deliberate reset of the antediluvian project, with genetic stock preserved aboard a craft and the human remnant re-established afterwards.{% </claim> %}
 
 The comparative question is how far the accounts support a shared decision
 procedure: assembly, oath, dissent, warning and preservation. The table lets

@@ -127,16 +127,18 @@ id = "the-book-which-tells-the-truth"
 note = "Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — primary Raëlian source for the chronological framework the corpus integrates with the book's thesis; the 'gate of the fishes' passage and the dating of the era of Aquarius."
 
 [extra.infobox]
-type = "Comparative-mythological study arguing that world mythology encodes pre-literate astronomical knowledge, above all the precession of the equinoxes"
-authors = "Giorgio de Santillana (1902–1974), professor of the history and philosophy of science, MIT, author of *The Crime of Galileo*; Hertha von Dechend (1915–2001), historian of science, J. W. Goethe-Universität Frankfurt, former assistant to the ethnologist Leo Frobenius"
-first_published = "Gambit, Boston, 1969; kept in print by David R. Godine from 1977"
-subtitle = "Originally *An Essay Investigating the Origins of Human Knowledge and Its Transmission Through Myth*; later printings carry the shorter *An Essay on Myth and the Frame of Time*"
-central_thesis = "The great myths are the ruins of a technical language: precession was discovered, measured, and encoded in narrative long before Hipparchus, and transmitted by tellers who no longer understood what they were preserving"
-title_figure = "The cosmic mill — Amlodhi's quern (behind Saxo's Amleth and Shakespeare's Hamlet), the Grotte of the Prose Edda, the Sampo of the Kalevala — decoded as the turning sky, whose wrecking marks the end of a world-age"
-canonical_numbers = "72 years per precessional degree; 2,160 per sign; 25,920 for the Great Year; 432,000 in Berossus, the Rigveda, the Kali Yuga, and Grímnismál's Valhalla count"
-method = "Cross-cultural comparative reading of mythological, philological, and iconographic material; associative rather than linear argument, with thirty-nine appendices and a mid-book 'Intermezzo: A Guide for the Perplexed'"
-reception = "Largely hostile in the academic mainstream (Payne-Gaposchkin, Leach, Puhvel, Ellis Davidson); sympathetically noticed by Philip Morrison; continuously in print and foundational for the archaeoastronomical revival (Sellers, Bauval, Hancock) and for Sendy's precessional reading"
-status_in_framework = "Adopted as the corpus's principal interpretive infrastructure for the precessional Ages; integrated with the World Ages chronology; extended by the corpus-internal Doubled Signature principle, registered explicitly as the corpus's own move beyond what the authors claimed"
+rows = [
+    ["type", "Comparative-mythological study arguing that world mythology encodes pre-literate astronomical knowledge, above all the precession of the equinoxes"],
+    ["authors", "Giorgio de Santillana (1902–1974), professor of the history and philosophy of science, MIT, author of *The Crime of Galileo*; Hertha von Dechend (1915–2001), historian of science, J. W. Goethe-Universität Frankfurt, former assistant to the ethnologist Leo Frobenius"],
+    ["first_published", "Gambit, Boston, 1969; kept in print by David R. Godine from 1977"],
+    ["subtitle", "Originally *An Essay Investigating the Origins of Human Knowledge and Its Transmission Through Myth*; later printings carry the shorter *An Essay on Myth and the Frame of Time*"],
+    ["central_thesis", "The great myths are the ruins of a technical language: precession was discovered, measured, and encoded in narrative long before Hipparchus, and transmitted by tellers who no longer understood what they were preserving"],
+    ["title_figure", "The cosmic mill — Amlodhi's quern (behind Saxo's Amleth and Shakespeare's Hamlet), the Grotte of the Prose Edda, the Sampo of the Kalevala — decoded as the turning sky, whose wrecking marks the end of a world-age"],
+    ["canonical_numbers", "72 years per precessional degree; 2,160 per sign; 25,920 for the Great Year; 432,000 in Berossus, the Rigveda, the Kali Yuga, and Grímnismál's Valhalla count"],
+    ["method", "Cross-cultural comparative reading of mythological, philological, and iconographic material; associative rather than linear argument, with thirty-nine appendices and a mid-book 'Intermezzo: A Guide for the Perplexed'"],
+    ["reception", "Largely hostile in the academic mainstream (Payne-Gaposchkin, Leach, Puhvel, Ellis Davidson); sympathetically noticed by Philip Morrison; continuously in print and foundational for the archaeoastronomical revival (Sellers, Bauval, Hancock) and for Sendy's precessional reading"],
+    ["status_in_framework", "Adopted as the corpus's principal interpretive infrastructure for the precessional Ages; integrated with the World Ages chronology; extended by the corpus-internal Doubled Signature principle, registered explicitly as the corpus's own move beyond what the authors claimed"],
+]
 +++
 
 ***Hamlet's Mill*** is a 1969 comparative-mythological study by **Giorgio de Santillana**, professor of the history and philosophy of science at MIT, and **Hertha von Dechend**, historian of science at the J. W. Goethe-Universität Frankfurt. Published by Gambit of Boston under the subtitle *An Essay Investigating the Origins of Human Knowledge and Its Transmission Through Myth* — later printings carry the shorter *An Essay on Myth and the Frame of Time* — the book argues that the world's great myths are the ruins of a technical language: that a body of precise astronomical knowledge, above all knowledge of the [precession of the equinoxes](../precession/), was discovered and measured long before writing, encoded in stories built to survive transmission, and carried across millennia on the lips of tellers who no longer understood what they were saying.
@@ -329,7 +331,7 @@ The corpus's relationship to *Hamlet's Mill* has three registers, and it keeps t
 
 ### Adoption: the precessional-encoding thesis
 
-{% claim(type="inferred", id="woh-claim-0014") %}The corpus adopts the book's core thesis — that world mythology preserves pre-Hipparchian astronomical knowledge, above all knowledge of precession, in encoded narrative form — as a working interpretive instrument.{% end %} The adoption is registered honestly: the thesis is contested, the mainstream verdicts of Payne-Gaposchkin and Campion stand unretracted, and the corpus treats the encoding claim as an inferred reading rather than an established fact.
+{% <claim type="inferred" id="woh-claim-0014"> %}The corpus adopts the book's core thesis — that world mythology preserves pre-Hipparchian astronomical knowledge, above all knowledge of precession, in encoded narrative form — as a working interpretive instrument.{% </claim> %} The adoption is registered honestly: the thesis is contested, the mainstream verdicts of Payne-Gaposchkin and Campion stand unretracted, and the corpus treats the encoding claim as an inferred reading rather than an established fact.
 
 What the corpus takes from the book is principally the force of its detection problem. Whoever demonstrably knew precession, at any date, was either running a multi-century observational program — or had been told. The Raëlian source material supplies the corpus's answer to that disjunction: within the canon, the astronomical knowledge preserved in the traditions was taught, transmitted through the contact events the corpus's broader framework describes, rather than derived independently. That answer is the canon's, not the book's; de Santillana and von Dechend proposed a lost archaic science of impressive but human pedigree, and said nothing of the Elohim.
 

@@ -24,14 +24,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Ensemble de formes, de rapports et de proportions géométriques auxquels diverses cultures ont attribué une signification religieuse, cosmologique ou métaphysique ; couvre à la fois l'usage interculturel documenté de rapports géométriques dans l'architecture sacrée et la tradition interprétative qui attribue à ces formes une signification intrinsèque"
-principal_geometric_forms = "Nombre d'or (φ ≈ 1,618) ; solides de Platon ; vesica piscis ; Fleur de vie ; Arbre de vie / diagramme des Sephirot ; Sri Yantra ; mandala ; quadrature du cercle ; relations de π et de √2 / √3 ; rapports harmoniques"
-historical_roots = "Pythagore (v. 570-495 AEC) ; Platon (v. 428-348 AEC ; *Timée*) ; Vitruve (v. 80-15 AEC ; *De Architectura*) ; tradition hermétique ; Euclide ; traditions scolastiques médiévales et des bâtisseurs de cathédrales ; renouveau de la Renaissance (Pacioli, Léonard de Vinci)"
-modern_revival = "Théosophie (Blavatsky) ; anthroposophie (Steiner) ; Schwaller de Lubicz (symbolisme égyptien) ; Robert Lawlor ; Keith Critchlow ; John Michell ; Drunvalo Melchizedek ; Leonora Leet ; Randall Carlson"
-corpus_position = "Accepte l'usage interculturel documenté de rapports géométriques dans l'architecture sacrée et l'usage symbolique religieux de formes précises ; aborde la tradition ésotérique de la géométrie sacrée de manière descriptive, sans adopter ses thèses métaphysico-causales les plus fortes ; lit certains contenus géométriques précis, transmis par l'alliance, à travers les sources de Vorilhon et de Sendy"
-principal_corpus_engagement = "Le symbole raëlien de l'infini (étoile de David + svastika) ; les spécifications de proportions du Tabernacle et de l'Arche d'alliance ; l'analyse par Sendy du contenu numérique et géométrique du *Timée* de Platon (35b) ; les contenus géométrico-symboliques interculturels lus comme éléments de la tradition enseignée"
-distinguished_from = "Les mathématiques pures (contenu géométrique sans engagement religieux) ; l'architecture (usage structurel et esthétique) ; l'art géométrique décoratif (ornement sans cadre religieux) ; les thèses les plus fortes d'une « géométrie agissant sur la conscience » (abordées de manière descriptive, non adoptées)"
-status_in_framework = "Abordée à plusieurs niveaux ; le schéma interculturel documenté est tenu pour réel ; la lecture par la transmission de l'alliance est proposée comme un cadre explicatif prudent parmi d'autres, aux côtés de la cognition commune et de la diffusion, et non comme un fait établi"
+rows = [
+    ["type", "Ensemble de formes, de rapports et de proportions géométriques auxquels diverses cultures ont attribué une signification religieuse, cosmologique ou métaphysique ; couvre à la fois l'usage interculturel documenté de rapports géométriques dans l'architecture sacrée et la tradition interprétative qui attribue à ces formes une signification intrinsèque"],
+    ["principal_geometric_forms", "Nombre d'or (φ ≈ 1,618) ; solides de Platon ; vesica piscis ; Fleur de vie ; Arbre de vie / diagramme des Sephirot ; Sri Yantra ; mandala ; quadrature du cercle ; relations de π et de √2 / √3 ; rapports harmoniques"],
+    ["historical_roots", "Pythagore (v. 570-495 AEC) ; Platon (v. 428-348 AEC ; *Timée*) ; Vitruve (v. 80-15 AEC ; *De Architectura*) ; tradition hermétique ; Euclide ; traditions scolastiques médiévales et des bâtisseurs de cathédrales ; renouveau de la Renaissance (Pacioli, Léonard de Vinci)"],
+    ["modern_revival", "Théosophie (Blavatsky) ; anthroposophie (Steiner) ; Schwaller de Lubicz (symbolisme égyptien) ; Robert Lawlor ; Keith Critchlow ; John Michell ; Drunvalo Melchizedek ; Leonora Leet ; Randall Carlson"],
+    ["corpus_position", "Accepte l'usage interculturel documenté de rapports géométriques dans l'architecture sacrée et l'usage symbolique religieux de formes précises ; aborde la tradition ésotérique de la géométrie sacrée de manière descriptive, sans adopter ses thèses métaphysico-causales les plus fortes ; lit certains contenus géométriques précis, transmis par l'alliance, à travers les sources de Vorilhon et de Sendy"],
+    ["principal_corpus_engagement", "Le symbole raëlien de l'infini (étoile de David + svastika) ; les spécifications de proportions du Tabernacle et de l'Arche d'alliance ; l'analyse par Sendy du contenu numérique et géométrique du *Timée* de Platon (35b) ; les contenus géométrico-symboliques interculturels lus comme éléments de la tradition enseignée"],
+    ["distinguished_from", "Les mathématiques pures (contenu géométrique sans engagement religieux) ; l'architecture (usage structurel et esthétique) ; l'art géométrique décoratif (ornement sans cadre religieux) ; les thèses les plus fortes d'une « géométrie agissant sur la conscience » (abordées de manière descriptive, non adoptées)"],
+    ["status_in_framework", "Abordée à plusieurs niveaux ; le schéma interculturel documenté est tenu pour réel ; la lecture par la transmission de l'alliance est proposée comme un cadre explicatif prudent parmi d'autres, aux côtés de la cognition commune et de la diffusion, et non comme un fait établi"],
+]
 +++
 
 **Sacred Geometry** is the body of geometric forms, ratios, and proportions to
@@ -50,9 +52,9 @@ each should be handled. That specific ratios recur in sacred buildings and
 diagrams is well supported by architectural history and mathematical analysis.
 That those forms possess intrinsic metaphysical power, or encode a hidden
 universal wisdom, is a far stronger claim with far weaker support. The
-[Wheel of Heaven](../wheel-of-heaven/) {% claim(type="inferred", id="woh-claim-0058") %}framework accepts the documented pattern,
+[Wheel of Heaven](../wheel-of-heaven/) {% <claim type="inferred" id="woh-claim-0058"> %}framework accepts the documented pattern,
 engages the esoteric tradition as an adjacent body of scholarship, and reserves
-judgement on the strongest metaphysical claims{% end %} — while adding one reading of its
+judgement on the strongest metaphysical claims{% </claim> %} — while adding one reading of its
 own, offered as a working hypothesis rather than as fact: that part of the shared
 geometric knowledge was taught to early cultures rather than discovered
 independently.

@@ -25,17 +25,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "天の川銀河において検出可能な、交信する地球外文明の数を七つの因子の積として表す確率論的な式"
-formulated_by = "フランク・ドレイク(1930–2022年)。1961年11月1日、ウェストバージニア州グリーンバンクの国立電波天文台で、最初のSETI会議(「イルカ団」の会合)のために"
-equation = "N = R* \u00d7 fp \u00d7 ne \u00d7 fl \u00d7 fi \u00d7 fc \u00d7 L"
-parameters = "R*(星の形成率)、fp(惑星を持つ恒星の割合)、ne(惑星を持つ恒星あたりの居住可能な惑星の数)、fl(生命が発生する居住可能惑星の割合)、fi(知性を持つに至る割合)、fc(検出可能な通信を行う割合)、L(通信を行う文明の存続期間)"
-principal_purpose = "SETI計画が取り組むべき問いを整理する議題。'a way of quantifying our ignorance'(ドレイク)― 主として計算の道具ではない"
-parameter_constraint_status = "天文学的な項(R*、fp、ne)は1995年の系外惑星革命以降よく制約されている。生物学的・文明的な項(fl、fi、fc、L)は依然として議論が分かれている"
-principal_reformulations = "サラ・シーガーのバイオシグネチャー方程式(2013年)。フランクとサリバンによる考古学的な再定式化(2016年)。サンドバーグ、ドレクスラー、オードによる不確実性の分析(2018年)"
-principal_framing_question = "フェルミのパラドックス(1950年):方程式の楽観的な値が文明で満ちた銀河を意味するなら、なぜ私たちは一つも観測しないのか?"
-corpus_position = "この枠組みは方程式を健全な科学として扱うが、それが生むフェルミのパラドックスはすでに解決済みとして読む ― ラエルの原典で報告されたエロヒムとの接触は、Nを推定に委ねるのではなく、Nが1より大きいことを確立する"
-distinguished_from = "より広いSETI計画(方程式はその一部)。フェルミのパラドックス(方程式の楽観的な値が提起する問い)。シーガー方程式(バイオシグネチャーに焦点を当てたもの、2013年)。フランクとサリバンの考古学的方程式(現在ではなく過去の文明、2016年)"
-status_in_framework = "Substantive contemporary scientific formulation engaged within corpus framework's broader astrobiology engagement; principal resolution to Fermi Paradox articulated through alliance-contact framework"
+rows = [
+    ["type", "天の川銀河において検出可能な、交信する地球外文明の数を七つの因子の積として表す確率論的な式"],
+    ["formulated_by", "フランク・ドレイク(1930–2022年)。1961年11月1日、ウェストバージニア州グリーンバンクの国立電波天文台で、最初のSETI会議(「イルカ団」の会合)のために"],
+    ["equation", "N = R* \u00d7 fp \u00d7 ne \u00d7 fl \u00d7 fi \u00d7 fc \u00d7 L"],
+    ["parameters", "R*(星の形成率)、fp(惑星を持つ恒星の割合)、ne(惑星を持つ恒星あたりの居住可能な惑星の数)、fl(生命が発生する居住可能惑星の割合)、fi(知性を持つに至る割合)、fc(検出可能な通信を行う割合)、L(通信を行う文明の存続期間)"],
+    ["principal_purpose", "SETI計画が取り組むべき問いを整理する議題。'a way of quantifying our ignorance'(ドレイク)― 主として計算の道具ではない"],
+    ["parameter_constraint_status", "天文学的な項(R*、fp、ne)は1995年の系外惑星革命以降よく制約されている。生物学的・文明的な項(fl、fi、fc、L)は依然として議論が分かれている"],
+    ["principal_reformulations", "サラ・シーガーのバイオシグネチャー方程式(2013年)。フランクとサリバンによる考古学的な再定式化(2016年)。サンドバーグ、ドレクスラー、オードによる不確実性の分析(2018年)"],
+    ["principal_framing_question", "フェルミのパラドックス(1950年):方程式の楽観的な値が文明で満ちた銀河を意味するなら、なぜ私たちは一つも観測しないのか?"],
+    ["corpus_position", "この枠組みは方程式を健全な科学として扱うが、それが生むフェルミのパラドックスはすでに解決済みとして読む ― ラエルの原典で報告されたエロヒムとの接触は、Nを推定に委ねるのではなく、Nが1より大きいことを確立する"],
+    ["distinguished_from", "より広いSETI計画(方程式はその一部)。フェルミのパラドックス(方程式の楽観的な値が提起する問い)。シーガー方程式(バイオシグネチャーに焦点を当てたもの、2013年)。フランクとサリバンの考古学的方程式(現在ではなく過去の文明、2016年)"],
+    ["status_in_framework", "Substantive contemporary scientific formulation engaged within corpus framework's broader astrobiology engagement; principal resolution to Fermi Paradox articulated through alliance-contact framework"],
+]
 +++
 
 **The Drake equation** is a formula for estimating the number of communicative
@@ -177,10 +179,10 @@ remained on Earth in continuing relationship with humanity — stayed close to t
 human population and the home world supervised from a distance. On this reading
 the galaxy is not empty; it is discreet.
 
-The equation keeps its value even so. {% claim(type="inferred", id="woh-claim-0067") %}Its four unconstrained terms —
+The equation keeps its value even so. {% <claim type="inferred" id="woh-claim-0067"> %}Its four unconstrained terms —
 f<sub>l</sub>, f<sub>i</sub>, f<sub>c</sub>, and L — describe the *general*
 galactic population, and about that broader census the framework claims no
-special knowledge.{% end %} The Elohim are one known civilization, not a survey of the
+special knowledge.{% </claim> %} The Elohim are one known civilization, not a survey of the
 Milky Way (the corpus reading of the wider field of civilizations is developed in
 [Cosmic Competition](../cosmic-competition/)). The framework resolves Earth's own
 case without pretending to have solved the equation for everyone else's.

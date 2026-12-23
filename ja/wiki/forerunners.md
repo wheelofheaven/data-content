@@ -27,14 +27,16 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "より広い預言者の枠組みの中の機能的な範疇。その使命が、後に続くより中心的な人物のために道を備える預言者や幻視者たち"
-principal_source = "ラエルの正典で名指されているのではなく、聖書の用法から受け継いだもの。コーパスはこの範疇に、特定の人物(洗礼者ヨハネ、バーブ、エリヤ、19世紀のバーブ教とバハイ教の資料)と、水瓶座の時代の接触に向けた魚座の時代後期の準備についての年表の資料を通じて取り組む"
-biblical_grounding = "マラキ書3:1(「見よ、わたしはわが使者を遣わす。彼はわたしの前に道を備える」)。イザヤ書40:3(「呼ばわる者の声がする。荒野にヤハウェの道を備えよ」)。マラキ書4:5–6(ヤハウェの日の前のエリヤの帰還)。マルコによる福音書1:2–3、マタイによる福音書3:1–3、ルカによる福音書3:1–6、ヨハネによる福音書1:6–8および1:19–28(イエスの先駆者としての洗礼者ヨハネ)"
-core_corpus_articulation = "時代を開く預言者ではなく、準備をする預言者。洗礼者ヨハネが1世紀のユダヤをイエスのために備えたように、後に続く時代を開く使命が受け入れられる文化的条件を育てる"
-principal_forerunners = "洗礼者ヨハネ(イエスの先駆者)。バーブ(自らバハオラの先駆者と称した)。エリヤ(ヘブライ語聖書の先駆者の伝統)"
-aquarian_age_preparation_focus = "コーパスが1973年12月に報告された接触への準備として読む、19世紀と20世紀の下地:比較の資料として読まれる19世紀の宗教的創始者たち。神智学と秘教の復興(ブラヴァツキーとその後継者たち)。20世紀半ばのUFOコンタクティーの伝統(アダムスキー、ヴァン・タッセル、メンジャー、フライ)。そしてSF、宇宙開発競争、1960年代のカウンターカルチャーからなるより広い母体"
-distinguished_from = "時代を開く預言者(モーセ、イエス、ラエル)。エロヒム以前の創造者文明(宇宙の連鎖の項目で扱う)。末日聖徒イエス・キリスト教会における、前世の存在の人物を指す「先駆者」の用法"
-status_in_framework = "預言者という制度の中の、準備的な下位範疇。コーパスが時代の移行を通じて読み取る繰り返されるパターンであり、主な比重は水瓶座の時代に向けた魚座の時代後期の準備にある。この範疇はプロジェクトによる総合であり、ラエルの正典はこの用語を用いない。"
+rows = [
+    ["type", "より広い預言者の枠組みの中の機能的な範疇。その使命が、後に続くより中心的な人物のために道を備える預言者や幻視者たち"],
+    ["principal_source", "ラエルの正典で名指されているのではなく、聖書の用法から受け継いだもの。コーパスはこの範疇に、特定の人物(洗礼者ヨハネ、バーブ、エリヤ、19世紀のバーブ教とバハイ教の資料)と、水瓶座の時代の接触に向けた魚座の時代後期の準備についての年表の資料を通じて取り組む"],
+    ["biblical_grounding", "マラキ書3:1(「見よ、わたしはわが使者を遣わす。彼はわたしの前に道を備える」)。イザヤ書40:3(「呼ばわる者の声がする。荒野にヤハウェの道を備えよ」)。マラキ書4:5–6(ヤハウェの日の前のエリヤの帰還)。マルコによる福音書1:2–3、マタイによる福音書3:1–3、ルカによる福音書3:1–6、ヨハネによる福音書1:6–8および1:19–28(イエスの先駆者としての洗礼者ヨハネ)"],
+    ["core_corpus_articulation", "時代を開く預言者ではなく、準備をする預言者。洗礼者ヨハネが1世紀のユダヤをイエスのために備えたように、後に続く時代を開く使命が受け入れられる文化的条件を育てる"],
+    ["principal_forerunners", "洗礼者ヨハネ(イエスの先駆者)。バーブ(自らバハオラの先駆者と称した)。エリヤ(ヘブライ語聖書の先駆者の伝統)"],
+    ["aquarian_age_preparation_focus", "コーパスが1973年12月に報告された接触への準備として読む、19世紀と20世紀の下地:比較の資料として読まれる19世紀の宗教的創始者たち。神智学と秘教の復興(ブラヴァツキーとその後継者たち)。20世紀半ばのUFOコンタクティーの伝統(アダムスキー、ヴァン・タッセル、メンジャー、フライ)。そしてSF、宇宙開発競争、1960年代のカウンターカルチャーからなるより広い母体"],
+    ["distinguished_from", "時代を開く預言者(モーセ、イエス、ラエル)。エロヒム以前の創造者文明(宇宙の連鎖の項目で扱う)。末日聖徒イエス・キリスト教会における、前世の存在の人物を指す「先駆者」の用法"],
+    ["status_in_framework", "預言者という制度の中の、準備的な下位範疇。コーパスが時代の移行を通じて読み取る繰り返されるパターンであり、主な比重は水瓶座の時代に向けた魚座の時代後期の準備にある。この範疇はプロジェクトによる総合であり、ラエルの正典はこの用語を用いない。"],
+]
 +++
 
 **Forerunners** are, in the Wheel of Heaven framework, the functional class of
@@ -46,10 +48,10 @@ pattern the framework draws from him runs in both directions: backward, through
 the Hebrew prophets who cultivated messianic expectation across the Aries age,
 and forward, through the nineteenth- and twentieth-century figures whose cultural
 groundwork the corpus reads as preparation for the Aquarian-age contact of 1973.
-{% claim(type="speculative", id="woh-claim-0052") %}Within the roughly forty-figure [prophet](../prophet/) lineage the framework
+{% <claim type="speculative" id="woh-claim-0052"> %}Within the roughly forty-figure [prophet](../prophet/) lineage the framework
 tracks, Forerunners are the preparatory sub-class — not the inaugurators of an
 age ([Moses](../moses/), [Jesus](../jesus/), [Raël](../rael/)) but the ones who
-make an inauguration receivable.{% end %}
+make an inauguration receivable.{% </claim> %}
 
 "Forerunner" is inherited vocabulary, not a term of the Raëlian canon. The source
 material does not use it; the corpus adopts it from the biblical-theological

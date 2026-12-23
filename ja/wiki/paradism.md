@@ -25,22 +25,24 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "Socio-economic concept; principal New Commandments program-component articulating post-scarcity post-money society through advanced automation"
-principal_source = "*Extra-Terrestrials Took Me to Their Planet*(ヴォリロン、1975年)、「Welcoming the Extra-Terrestrials」の資料、「Society and Government」の小節。統合版 *Message from the Designers*(2005年)、「Paradise on Earth」の節。コーパスにおけるさらなる扱いは水瓶座の時代の年表の章と黄金時代の資料にある"
-core_corpus_articulation = "エロヒムの母惑星をかたどった、欠乏後・完全自動化・貨幣後の社会。高度な自動化とAIシステムが人間の単純労働を代替する。人間は自己実現、創造、知的探究へと解放される"
-principal_mechanism = "Advanced automation (biological robots, AI systems, robotic infrastructure) performing all menial labor; abundance-distribution replacing scarcity-allocation; post-money society eliminating monetary exchange"
-post_capitalism_post_communism_framing = "第三の道としてのパラディズム。資本主義は退けられる(金銭に隷属させ、少数を利する)。共産主義は退けられる(平等を自由の上に置く)。パラディズムは物質的欠乏をなくしつつ自由と差異を保つ"
-transitional_vs_realized = "過渡期のパラディズムは、異なる貢献に対する異なる報酬を保つ。完全に実現したパラディズム(完全に自動化された未来)は金銭を完全になくす"
-new_commandments_integration = "ジェニオクラシー、ヒューマニタリアニズム、サイバーパラディズム、世界政府、非武装化、宗教としての科学、テレパシーの涵養、形而上学的な明確化と統合された、水瓶座の時代の主要な計画要素"
-organizational_engagement = "パラディズム運動(paradism.org)― この教義を推進する派生的な提唱団体。世界ジニオクラシー運動とは別個で、並行して活動する"
-contemporary_parallels = "ポスト欠乏経済学(フレイズ、ライシュ)。完全自動化された豪奢な共産主義(バスターニ)。ユニバーサル・ベーシックインカム。トランスヒューマニズム(ボストロム、カーツワイル)。技術的特異点の言説。ユートピア社会主義の伝統(モリス、ベラミー)。『スタートレック』の惑星連邦の貨幣なき社会"
-status_in_framework = "水瓶座の時代の計画の主要な構成要素。黄金時代の欠乏後という内容の実務上の形態。20世紀の経済体制に対する第三の道"
+rows = [
+    ["type", "Socio-economic concept; principal New Commandments program-component articulating post-scarcity post-money society through advanced automation"],
+    ["principal_source", "*Extra-Terrestrials Took Me to Their Planet*(ヴォリロン、1975年)、「Welcoming the Extra-Terrestrials」の資料、「Society and Government」の小節。統合版 *Message from the Designers*(2005年)、「Paradise on Earth」の節。コーパスにおけるさらなる扱いは水瓶座の時代の年表の章と黄金時代の資料にある"],
+    ["core_corpus_articulation", "エロヒムの母惑星をかたどった、欠乏後・完全自動化・貨幣後の社会。高度な自動化とAIシステムが人間の単純労働を代替する。人間は自己実現、創造、知的探究へと解放される"],
+    ["principal_mechanism", "Advanced automation (biological robots, AI systems, robotic infrastructure) performing all menial labor; abundance-distribution replacing scarcity-allocation; post-money society eliminating monetary exchange"],
+    ["post_capitalism_post_communism_framing", "第三の道としてのパラディズム。資本主義は退けられる(金銭に隷属させ、少数を利する)。共産主義は退けられる(平等を自由の上に置く)。パラディズムは物質的欠乏をなくしつつ自由と差異を保つ"],
+    ["transitional_vs_realized", "過渡期のパラディズムは、異なる貢献に対する異なる報酬を保つ。完全に実現したパラディズム(完全に自動化された未来)は金銭を完全になくす"],
+    ["new_commandments_integration", "ジェニオクラシー、ヒューマニタリアニズム、サイバーパラディズム、世界政府、非武装化、宗教としての科学、テレパシーの涵養、形而上学的な明確化と統合された、水瓶座の時代の主要な計画要素"],
+    ["organizational_engagement", "パラディズム運動(paradism.org)― この教義を推進する派生的な提唱団体。世界ジニオクラシー運動とは別個で、並行して活動する"],
+    ["contemporary_parallels", "ポスト欠乏経済学(フレイズ、ライシュ)。完全自動化された豪奢な共産主義(バスターニ)。ユニバーサル・ベーシックインカム。トランスヒューマニズム(ボストロム、カーツワイル)。技術的特異点の言説。ユートピア社会主義の伝統(モリス、ベラミー)。『スタートレック』の惑星連邦の貨幣なき社会"],
+    ["status_in_framework", "水瓶座の時代の計画の主要な構成要素。黄金時代の欠乏後という内容の実務上の形態。20世紀の経済体制に対する第三の道"],
+]
 +++
 
-{% claim(type="framework", id="woh-claim-0033") %}**Paradism** is the Raëlian doctrine of a post-scarcity, fully automated, moneyless
+{% <claim type="framework" id="woh-claim-0033"> %}**Paradism** is the Raëlian doctrine of a post-scarcity, fully automated, moneyless
 society — a civilisation in which machines perform all necessary work, material
 scarcity is abolished, and people are freed from wage-labour to think, create, and
-fulfil themselves.{% end %} In the Wheel of Heaven framework it is read as the socio-economic
+fulfil themselves.{% </claim> %} In the Wheel of Heaven framework it is read as the socio-economic
 shape of the [Golden Age](../golden-age/): the form Aquarian-age society takes once
 automation is carried through to its conclusion, modelled on the world of the
 [Elohim](../elohim/), whose home planet the canon describes as already organised

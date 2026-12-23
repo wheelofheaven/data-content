@@ -30,17 +30,19 @@ see_also = [
 ]
 
 [extra.infobox]
-type = "宇宙論的・循環的な概念。コーパスが、インドの諸伝統の saṃsāra(輪廻)に保存された宇宙的現実として読む、文明の興隆と衰退のパターン"
-sanskrit = "संसार(saṃsāra、「さまよい巡ること、流れ続けること」)"
-principal_source = "『地球外生命体は私を彼らの惑星へ連れて行った』(ヴォリロン、1975年)、「第二の会見」の章、「仏教」の節。統合版『設計者からのメッセージ』(2005年)"
-core_articulation = "仏教の saṃsāra を集団的に読み直したもの:人類は、循環からの脱出(人々に奉仕する科学の黄金時代)と、循環への逆戻り(原始状態からの再出発、敵対的な世界で数千年をかけて再発展する)とのあいだの宇宙的な選択に直面している"
-cosmic_civilizational_selection = "「自らの惑星を離れることのできる種のための、宇宙的な水準での自然選択」。自らの攻撃性を制御した種は星々に到達し、そうでない種は兵器の閾値で自滅する"
-buddhist_devils = "同胞である人間への攻撃性。自然への攻撃性"
-buddhist_awakening = "科学が人々に奉仕する文明の黄金時代"
-swastika_connection = "諸伝統を通じて保存された循環のシンボルとして読まれる卍(卍の項目で扱う)"
-distinguished_from = "個人の終末論としての saṃsāra(伝統的なインドの魂の転生という読解)。黄金時代(循環からの脱出に成功して生まれる生)。黙示(1945年以降の水瓶座の時代の特定の閾値)"
-parallel_traditions = "Hindu saṃsāra (Vedic, Upanishadic, Vedantic engagement); Jain karma-cycle; Sikh cycle-content; Greek-Stoic eternal recurrence; Nietzschean eternal return; Mayan Long Count cycles; Norse Ragnarök-regeneration; Chinese cyclical traditions; various indigenous cyclical traditions"
-status_in_framework = "宇宙論的・循環的な基礎概念。水瓶座の時代を首尾よく乗り切ることで断ち切られる宇宙的パターン。黄金時代、黙示、宇宙の連鎖、宇宙的競争の枠組みと統合されている"
+rows = [
+    ["type", "宇宙論的・循環的な概念。コーパスが、インドの諸伝統の saṃsāra(輪廻)に保存された宇宙的現実として読む、文明の興隆と衰退のパターン"],
+    ["sanskrit", "संसार(saṃsāra、「さまよい巡ること、流れ続けること」)"],
+    ["principal_source", "『地球外生命体は私を彼らの惑星へ連れて行った』(ヴォリロン、1975年)、「第二の会見」の章、「仏教」の節。統合版『設計者からのメッセージ』(2005年)"],
+    ["core_articulation", "仏教の saṃsāra を集団的に読み直したもの:人類は、循環からの脱出(人々に奉仕する科学の黄金時代)と、循環への逆戻り(原始状態からの再出発、敵対的な世界で数千年をかけて再発展する)とのあいだの宇宙的な選択に直面している"],
+    ["cosmic_civilizational_selection", "「自らの惑星を離れることのできる種のための、宇宙的な水準での自然選択」。自らの攻撃性を制御した種は星々に到達し、そうでない種は兵器の閾値で自滅する"],
+    ["buddhist_devils", "同胞である人間への攻撃性。自然への攻撃性"],
+    ["buddhist_awakening", "科学が人々に奉仕する文明の黄金時代"],
+    ["swastika_connection", "諸伝統を通じて保存された循環のシンボルとして読まれる卍(卍の項目で扱う)"],
+    ["distinguished_from", "個人の終末論としての saṃsāra(伝統的なインドの魂の転生という読解)。黄金時代(循環からの脱出に成功して生まれる生)。黙示(1945年以降の水瓶座の時代の特定の閾値)"],
+    ["parallel_traditions", "Hindu saṃsāra (Vedic, Upanishadic, Vedantic engagement); Jain karma-cycle; Sikh cycle-content; Greek-Stoic eternal recurrence; Nietzschean eternal return; Mayan Long Count cycles; Norse Ragnarök-regeneration; Chinese cyclical traditions; various indigenous cyclical traditions"],
+    ["status_in_framework", "宇宙論的・循環的な基礎概念。水瓶座の時代を首尾よく乗り切ることで断ち切られる宇宙的パターン。黄金時代、黙示、宇宙の連鎖、宇宙的競争の枠組みと統合されている"],
+]
 +++
 
 **Saṃsāra** (Sanskrit संसार, "wandering through, flowing on") is the cycle of

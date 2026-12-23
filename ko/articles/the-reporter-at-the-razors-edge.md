@@ -61,7 +61,7 @@ references = [
 ]
 
 # Explanatory footnotes — lettered notes keyed by 1-based index to the
-# {{ footnote(id="N") }} markers in the prose. Distinct from the numbered
+# {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
     { content = "그리스어 *apokalypsis*는 *apo-*(떼어 냄)와 *kalyptein*(덮다)에서 왔습니다. 곧 덮인 것을 걷어 냄, 베일을 벗김입니다. 불, 폐허, 종말이라는 파국적 의미는 나중에 덧붙은 것으로, 요한의 환상의 제목이 아니라 그 내용을 통해 이 낱말에 달라붙었습니다. 이 말뭉치의 해당 항목은 문자적 의미의 회복을 핵심적인 것으로 다룹니다. 묵시의 시대는 마침내 모든 것이 이해될 수 있는 시대입니다." },
@@ -101,12 +101,12 @@ Vanish*(2019), 생체 인식 전쟁을 다룬 *First Platoon*(2021), 그리고 �
 무기, 무기 주위에서 자라난 비밀주의, 그리고 그 둘에 소진된 사람들입니다.
 
 이 프로젝트는 그 서가를 남다른 주의를 기울여 읽으며, 그 이유는 처음부터 밝혀 둘
-만합니다. 라엘 정경 — 1973년 {% wiki(slug="rael") %}라엘{% end %}이 받은 말뭉치이자
+만합니다. 라엘 정경 — 1973년 {% <wiki slug="rael"> %}라엘{% </wiki> %}이 받은 말뭉치이자
 Wheel of Heaven이 하는 모든 일의 토대 — 은 인류 역사의 결정적 시기를 Jacobsen의
 서가가 기록하는 바로 그 해로부터 셉니다. 정경은 히로시마 폭발과 함께 열린 시대를
-{% wiki(slug="apocalypse") %}묵시{% end %}의 시대라 부르며, 그 시대에 관해 두 가지를
+{% <wiki slug="apocalypse"> %}묵시{% </wiki> %}의 시대라 부르며, 그 시대에 관해 두 가지를
 주장합니다. 하나는 *묵시*가 계시, 곧 숨겨진 모든 것이 마침내 이해될 수 있는 시대를
-뜻한다는 것{{ footnote(id="1") }}이고, 다른 하나는 같은 시대가 단 하나의 최종적인
+뜻한다는 것{{ <footnote id="1" /> }}이고, 다른 하나는 같은 시대가 단 하나의 최종적인
 물음을 던진다는 것입니다. 자기 파괴의 수단을 막 손에 넣은 종이 그 파괴를 촉발할
 공격성을 다스릴 수 있는가 하는 물음입니다. Jacobsen은 정경을 다룬 적이 없습니다.
 그녀의 책이나 인터뷰 어디에도 그녀가 정경에 대해 들어 본 적이 있음을 시사하는
@@ -146,21 +146,21 @@ Jacobsen의 *Area 51*에는 호라티우스의 제사(題詞)가 붙어 있습�
 
 정경에는 이 노동을 가리키는 이름이 있습니다. *묵시*를 *베일 벗김*으로 읽는 정경의
 독해는 명시적으로 제시됩니다. "묵시록, 곧 문자 그대로 계시의 시대가 …… 도래했"으며
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=178) %}ETTMTTP 3:178{% end %}),
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={178}> %}ETTMTTP 3:178{% </libref> %}),
 그것은 "모든 것이 이해될 수 있는 시대"입니다
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=3, verse=257) %}ETTMTTP 3:257{% end %})
-— 그리고 그 시대에는 정확한 시작 날짜가 주어집니다{{ footnote(id="2") }}.
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={257}> %}ETTMTTP 3:257{% </libref> %})
+— 그리고 그 시대에는 정확한 시작 날짜가 주어집니다{{ <footnote id="2" /> }}.
 엘로힘은 자신들이 마지막 메신저를 *폭탄 때문에* 선택했다고 진술합니다.
 
-{% library(book="the-book-which-tells-the-truth", chapter=1, verse=47) %}
+{% <library book="the-book-which-tells-the-truth" chapter={1} verse={47}> %}
 끝으로, 우리는 1945년에 일어난 최초의 원자 폭발 이후에 누군가를 선택하기로
 결정했고, 당신은 1946년에 태어났습니다. 우리는 당신이 태어났을 때부터, 아니 그
 전부터 당신을 지켜보아 왔습니다.
-{% end %}
+{% </library> %}
 
 그러므로 이 틀 안에서 히로시마 상공의 폭발은 두 과정을 동시에 열었습니다. 카운트다운과
 공개입니다. 숨겨진 모든 것이 빛으로 나오기 시작할 터였습니다. 단수형 "하느님" 아래의
-{% wiki(slug="elohim") %}엘로힘{% end %}의 복수성, 옛 문헌들의 실제 작전적 내용, 그리고
+{% <wiki slug="elohim"> %}엘로힘{% </wiki> %}의 복수성, 옛 문헌들의 실제 작전적 내용, 그리고
 좀 더 세속적으로는, 창조자들 자신의 상징적 무기를 막 손에 넣은 국가들의 기록 보관소가
 그것입니다. Jacobsen이라면 모든 세부에서 이를 다르게 표현할 것입니다. 그러나 그녀의
 서가는 무기 국가의 베일 벗기기가 증언 대신 소환장으로 수행될 때 어떤 모습인지를
@@ -209,13 +209,13 @@ Henri Sack이 1947년 이 프로그램에 항의하며 던진 것입니다. "우
 정경의 여섯 번째 장은 페이퍼클립 거래가 제도화한 바로 그 병리에 대한 진단으로
 시작합니다. 덜 지혜로운 자들이 천재를 파괴에 이용하는 일입니다.
 
-{% library(book="the-book-which-tells-the-truth", chapter=6, verse=3) %}
+{% <library book="the-book-which-tells-the-truth" chapter={6} verse={3}> %}
 바퀴를, 화약을, 폭발 기관을, 혹은 원자를 발견하더라도, 천재는 늘 자기보다 지성이
 못한 사람들의 권력에 그 발명의 혜택을 누리게 했고, 흔히 평화로운 발명이 살인적
 목적에 쓰였습니다. 이것은 바뀌어야 합니다!
-{% end %}
+{% </library> %}
 
-제안된 처방인 {% wiki(slug="geniocracy") %}천재정치{% end %}는 이 글의 뒷부분에서
+제안된 처방인 {% <wiki slug="geniocracy"> %}천재정치{% </wiki> %}는 이 글의 뒷부분에서
 다룹니다. 여기서 다룰 것은 지휘 계통 안에서의 개인적 책임에 대한 정경의 취급입니다.
 그것은 Jacobsen의 중심 물음 — 업적은 범죄를 상쇄하는가? — 과 수렴하면서도, 어떤
 탈나치화 위원회보다 더 엄중하게 그 물음에 답하기 때문입니다. 라엘은 세 번째 책의 한
@@ -223,13 +223,13 @@ Henri Sack이 1947년 이 프로그램에 항의하며 던진 것입니다. "우
 명령이라는 변명을 거부한 뒤, 그 거부를 앞으로, 곧 현재의 미사일 요원들에게까지
 확장합니다. 이 대목은 구술된 본문이 아니라 그 자신의 견해입니다.
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=3, verse=57) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={3} verse={57}> %}
 히로시마에 폭탄을 떨어뜨린 사람은 그저 명령을 따랐을 뿐입니다. 모든 강대국에는
 선의로, 그리고 거리낌 없는 양심으로, 자신들이 그저 “받은 명령을 수행함으로써 의무를
 다하고” 있을 뿐이라는 것을 알면서 핵미사일을 발사할 준비가 된 사람들이 있습니다.
 그들은 자기 행동에 책임이 있습니다! …… 도시에 폭탄을 떨어뜨리는 사람은 그 결정을
 내린 사람보다 더 책임이 있습니다.
-{% end %}
+{% </library> %}
 
 Jacobsen은 *Operation Paperclip*을 Ambros가 관리했던 아우슈비츠 부나 공장의 생존자
 Gerhard Maschkowski의 거실에서 끝맺습니다. 그녀는 무엇이 남는지를 묻습니다. "그는
@@ -279,9 +279,9 @@ CIA가 무언가를 은폐하고 있다고 확신하게 되기까지는 오래 �
 이 프로젝트에게 이 기록은 두 방향을 동시에 가릅니다. 김빠지게 읽으면, *Area 51*은 전후
 비행접시 신화의 얼마나 많은 부분이 지구의 하드웨어에 제도적 침묵이 더해진 것이었는지에
 대해 지금 출간된 것 가운데 가장 잘 문서화된 서술이며, 이 말뭉치 자체의
-{% wiki(slug="ufology") %}UFO학{% end %} 항목도 이미 그런 경고를 담고 있습니다. 반대로
+{% <wiki slug="ufology"> %}UFO학{% </wiki> %} 항목도 이미 그런 경고를 담고 있습니다. 반대로
 읽으면, 이 책은 국가 자신의 기록 보관소로부터 이 말뭉치의
-{% wiki(slug="military-cover-up-of-exobiology") %}군사적 은폐{% end %}
+{% <wiki slug="military-cover-up-of-exobiology"> %}군사적 은폐{% </wiki> %}
 항목의 전제를 확립합니다. 곧 이 영역에서 공식적 부인은 증거로서 아무런 무게도 없다는
 것입니다. 부인하는 자들이 50년 동안 바로 이 주제에 관해 정책에 따라, 입증 가능하게
 거짓말을 해 왔기 때문입니다. 2017–2024년의 공개 주기 — 해군 영상, 국가정보장실(ODNI)
@@ -312,14 +312,14 @@ Mengele의 작품이라는 말을 들었습니다. 그 기체는 미국에 착�
 명의 익명 출처에 기대고 있으며, 그 출처는 두 단계 깊이의 전언 — 그의 상사가 한 "정부
 상관"이 했다고 말한 것 — 을 전하고 있습니다. 그 이야기는 Mengele가 1940년대 후반에
 스탈린을 위해 일했어야 한다고 요구하는데, Mengele의 전후 행적은 어떤 도망자의 것보다도
-잘 문서화된 축에 듭니다{{ footnote(id="8") }}. 바이에른, 아르헨티나, 파라과이, 브라질,
+잘 문서화된 축에 듭니다{{ <footnote id="8" /> }}. 바이에른, 아르헨티나, 파라과이, 브라질,
 1979년 베르치오가에서의 익사, 유해 발굴, DNA 일치입니다. Jacobsen은 이를 압니다.
 그녀는 이 책을 위해 Mengele의 주요 전기 작가인 Gerald Posner를 인터뷰했으며, 그녀
 자신의 미주는 그 장의 본문이 내놓지 않는 양보를 담고 있습니다. "정예 EG&G 엔지니어들이
 도덕적으로 비난받아 마땅한 프로그램에 참여하도록 강요하기 위한 수단으로 거짓 정보를
 받았을 가능성을 배제할 수 없다." 주석 장치 속에 묻힌 그 문장이 거의 틀림없이 이 일의
 진실입니다. 1951년에 누군가가 한 이야기를 들었고, 그 이야기는 말한 자에게 쓸모가
-있었으며, 잔해에 대한 주류의 설명{{ footnote(id="9") }}은 그것을 필요로 하지 않습니다.
+있었으며, 잔해에 대한 주류의 설명{{ <footnote id="9" /> }}은 그것을 필요로 하지 않습니다.
 추락의 역사로서 그 장은 살아남지 못합니다.
 
 살아남는 것은 [이 시리즈의 앞선 글](/articles/the-archdeacon-and-the-dragon/)에서 Paul
@@ -352,11 +352,11 @@ Wallis의 아케크 어원을 검증했을 때 살아남은 것과 같은 것입
 시나리오는 다음과 같이 전개됩니다. 북한이 경고도 없이, 그리고 끝내 밝혀지지 않는 이유로
 펜타곤을 향해 대륙간 미사일 한 발을 발사합니다. "청천벽력(Bolt out of the Blue)", 곧
 체계의 계획가들 자신이 가장 두려워하는 공격입니다. 미국의 위성들은 몇 초 안에 발사를
-포착합니다. 경보 즉시 발사{{ footnote(id="3") }}라는 상시 정책 아래 — 전 국방장관 William
+포착합니다. 경보 즉시 발사{{ <footnote id="3" /> }}라는 상시 정책 아래 — 전 국방장관 William
 Perry는 그 논리를 실명으로 그녀에게 밝힙니다. "핵 공격 경보를 받는 순간, 우리는 발사를
 준비한다. 이것이 정책이다. 우리는 기다리지 않는다." — 미사일이 아직 상승하는 동안 보복의
 기계 장치가 움직이기 시작합니다. 단독 발사 권한을 지니고 누구의 허락도 구하지 않는
-대통령{{ footnote(id="4") }}에게는 곁에 들려 다니는 블랙북에서 타격안을 고를 시간이
+대통령{{ <footnote id="4" /> }}에게는 곁에 들려 다니는 블랙북에서 타격안을 고를 시간이
 대략 6분 주어집니다. Jacobsen은 여기서 Ronald Reagan이 회고록에 남긴 문장을 끌어옵니다.
 "레이더 화면 위의 한 점에 어떻게 대응할지 결정하고 아마겟돈을 풀어놓을지 말지 결정하는
 데 6분이라니! 그런 때에 누가 이성을 발휘할 수 있겠는가?" 요격 미사일은 실패합니다.
@@ -366,14 +366,14 @@ Perry는 그 논리를 실명으로 그녀에게 밝힙니다. "핵 공격 경�
 캘리포니아의 한 원자로를 망가뜨립니다. 그리고 시나리오는 그 경첩에서 방향을 틉니다.
 북한으로 향하는 82발의 탄두로 이루어진 미국의 반격은 러시아 상공을 지나야 합니다.
 지구의 기하학이 다른 길을 허락하지 않기 때문입니다. 러시아의 조기경보 위성들 — 1983년
-Petrov 오경보{{ footnote(id="10") }}를 일으킨 바로 그 위성군 — 이 그 발사를 잘못
+Petrov 오경보{{ <footnote id="10" /> }}를 일으킨 바로 그 위성군 — 이 그 발사를 잘못
 읽습니다. 미국의 설명을 믿지 않는 시베리아 벙커 속의 한 대통령이 자신의 무기고를
 비웁니다. 72분째에 대략 천 발의 탄두가 미국에 떨어지기 시작합니다. "작은 핵전쟁 같은
 것은 없다"는 이 책이 강조하기 위해 존재하는 워싱턴의 경구이며, 그녀가 첫 페이지들에서
 인용하는 전략사령부 사령관의 따름정리가 그와 짝을 이룹니다. "세계는 앞으로 두어 시간
 안에 끝날 수 있다."
 
-제5부는 그을음을 따라갑니다. 현대 핵겨울 문헌{{ footnote(id="6") }} 위에 세워진 이 부분은
+제5부는 그을음을 따라갑니다. 현대 핵겨울 문헌{{ <footnote id="6" /> }} 위에 세워진 이 부분은
 — Toon과 Robock은 이름이 밝혀진 인터뷰 대상자입니다 — 두 자릿수로 떨어지는 기온, 북반구
 전역에서 무너지는 농업, 그리고 그녀의 문장으로 "태양의 따뜻한 빛이 이제 살인적인
 자외선이 되는" 지경까지 얇아지는 오존층, 그리고 2년 안에 기근으로 죽는 것으로 추산되는
@@ -386,18 +386,18 @@ Petrov 오경보{{ footnote(id="10") }}를 일으킨 바로 그 위성군 — �
 시험지를 대략적으로 출제해 두었다는 사실입니다. 정경의 텍스트들은 억지 교리를 이름으로
 지목하여 공격합니다. 1975년의 메시지는 "『억지』의 구실로 원자 무기 축적의 지지자인 같은
 자들"을 경계하라고 경고합니다
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=39) %}ETTMTTP 2:39{% end %})
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={39}> %}ETTMTTP 2:39{% </libref> %})
 — 그리고 Jacobsen의 책 전체는 그녀가 첫 장들에 심어 둔 물음에 대한 공학적 답입니다.
 "억지는 세계가 핵전쟁을 결코 겪지 않도록 지켜 준다. 그러나 억지가 실패하면 어떻게
 되는가?" 정경의 첫 권은 "원자 폭탄"이라는 제목의 장에서 그 위험에 관한 라엘의 직접적인
 질문에 야훼가 답하게 합니다.
 
-{% library(book="the-book-which-tells-the-truth", chapter=7, verse=6) %}
+{% <library book="the-book-which-tells-the-truth" chapter={7} verse={6}> %}
 예, 큰 위험입니다. 그러나 그것은, 필요한 경우, 만일 사람들이 더 슬기로워지지 않으면 이
 문명을 부수는 데 우리가 많은 일을 하지 않아도 되게 할 것입니다. 어쩌면 그들은 스스로
 부서질 것입니다. …… 만일 사람들이 더 이상 이 위험에 노출되기를 원치 않으면, 군인에게서
 원자 무기를 거두면 족합니다.
-{% end %}
+{% </library> %}
 
 그 마지막 문장은 하나의 정책입니다. 1973년에 그것은 스스로 접촉자라 주장하는 사람의
 입장이었습니다. 2010년대와 2020년대에 이르러, 무기를 일촉즉발 경계 태세에서 해제하고,
@@ -409,26 +409,26 @@ Petrov 오경보{{ footnote(id="10") }}를 일으킨 바로 그 위성군 — �
 
 두 번째 수렴이 있습니다. 더 기이하고 더 구체적인 수렴이며, 이 글이 *Nuclear War: A
 Scenario*를 비교종교학적 의미의 텍스트로 다루는 이유가 바로 그것입니다. 세 번째 책은
-{% libref(book="revelation", chapter=6, verse=12) %}요한계시록{% end %}을 해독하는,
+{% <libref book="revelation" chapter={6} verse={12}> %}요한계시록{% </libref> %}을 해독하는,
 야훼에게 귀속된 긴 메시지를 싣고 있습니다. 이 틀 안에서 요한계시록은 묵시의 시대를
 기다리는 사건들을 요한에게 "여러분의 텔레비전과 비슷한 영상 장치를 통해" 보여 준 환상입니다.
 이 프로젝트는 두 번째 책의 열쇠들과 마찬가지로 그것을 라엘을 통해 말하는 야훼로 읽습니다.
 그 해독은 구절마다 하나의 핵전쟁 시나리오입니다. 여섯째 봉인은 이러합니다.
 
-{% library(book="lets-welcome-the-extraterrestrials", chapter=2, verse=153) %}
+{% <library book="lets-welcome-the-extraterrestrials" chapter={2} verse={153}> %}
 여섯째 봉인은 인류에게 마지막 위험, 가장 큰 위험, 인류를 완전히 파괴할 수 있는 위험,
 곧 원자 전쟁을 나타냅니다. '큰 지진'은 폭발 그 자체이고, '검은 해'는 버섯구름에 의해
 하늘이 어두워지는 것이며, 낙진은…… 달을 어둡게 할 것입니다. '하늘이 두루마리가 말리듯
 떠나갔다'는 것은 폭발에서 나오는 뜨거운 공기의 급작스러운 분출에 구름이 갑자기 쫓겨날
 때입니다. 산의 바위 틈에 숨는 사람들은 핵 대피소로 달려가는 사람들입니다.
-{% end %}
+{% </library> %}
 
 같은 텍스트는 이어서 일곱째 봉인이 "최종적 대격변, 곧 지구 위의 모든 생명의 파괴로 끝나는
 세계적 원자 전쟁을 나타낸다"고 말합니다
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=160) %}LWTE 2:160{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={160}> %}LWTE 2:160{% </libref> %}).
 9장의 메뚜기들은 "원자 폭탄을 실은" 항공기로 읽히며, 그 전갈의 독침은 낙진 지대의 방사선
 중독으로 읽힙니다
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=184) %}LWTE 2:184{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={184}> %}LWTE 2:184{% </libref> %}).
 그 해석학을 어떻게 평가하든 — 그리고 이 프로젝트는 주류 학계가 지지하지 않는다는 바로 그
 이유로 정경의 토대적 주장들에 `framework`라는 표지를 붙입니다 — 문학적 사실 그 자체만으로도
 눈길을 끕니다. 말뭉치와 기자는 같은 책을 썼습니다. 하나는 1979년에 원자 전쟁의 일거수일투족을
@@ -448,29 +448,29 @@ Scenario*를 비교종교학적 의미의 텍스트로 다루는 이유가 바�
 1975년 엘로힘은 첫 번째 메시지에 대한 정정을 내놓았습니다. 그들은 파괴하는 쪽으로도,
 다수를 구하는 쪽으로도 개입하지 않을 것입니다.
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=23) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={23}> %}
 인류는 이제 그 역사의 전환점에 도달하고 있으며, 그 미래는 이제 오직 그 자신에게만 달려
 있습니다. 만일 인류가 자신에 대해서와 자신이 처한 환경에 대해서의 공격성을 다스릴 줄
 안다면, 인류는 보편적 행복과 개화 속에서 행성 간 문명의 황금시대에 도달할 것입니다.
 반면 만일 폭력에 굴복한다면, 인류는 직접적으로든 간접적으로든 스스로 자신을 멸할
 것입니다.
-{% end %}
+{% </library> %}
 
 그리고 같은 메시지는 그 시험을 하나의 법칙으로 일반화합니다. 그 표현이 학계 문헌에 들어오기
 약 20년 전에 진술된, 거대 필터의 정경판입니다.
 
-{% library(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=25) %}
+{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={25}> %}
 이것은 어떤 의미에서, 자기 행성에서 벗어날 수 있는 종의, 우주적 규모에서의 자연 도태이다.
 자기 공격성을 완벽하게 다스리는 자만이 이 단계에 도달할 수 있다. 다른 자들은 그들의
 과학적·기술적 수준이 그렇게 하기에 충분히 강력한 무기를 발명하게 하자마자 자멸한다.
 그래서 우리는 우리와 접촉하기 위해 다른 데서 오는 존재를 결코 두려워하지 않는다. 수천
 번의 접촉이 우주에서의 이 절대적 규칙을 확증해 왔다. 즉, 자기 행성계에서 벗어날 수 있는
 존재는 항상 평화적이다.
-{% end %}
+{% </library> %}
 
 세 번째 책의 야훼 메시지는 확률까지 수치로 제시합니다. "여러분의 인류가 자멸하지 않을
 가능성은 백분의 일"
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=96) %}LWTE 2:96{% end %})
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={96}> %}LWTE 2:96{% </libref> %})
 — 그리고 독자들에게 그 가능성이 살아 있는 것처럼 행동하라고 지시합니다. Jacobsen은 확률을
 제시하기를 사양합니다. 그녀의 출처들이 그녀 대신 제시합니다. Perry는 훈련용 테이프 하나가
 NORAD의 컴퓨터들로 하여금 소련 미사일이 날아오고 있다고 믿게 만든 1979년의 그 밤을
@@ -485,7 +485,7 @@ NORAD의 컴퓨터들로 하여금 소련 미사일이 날아오고 있다고 �
 수행하며, Jacobsen에게 이 프로젝트의 비교 파일 속 자리를 얻어 주는 것이 바로 그 기동입니다.
 그을음이 가라앉은 뒤 그녀는 2만 4천 년 — 정주 문명의 나이의 두 배 — 을 건너뛰어, 누가
 땅을 팔지 묻습니다. 그녀의 안내자는 1994년 10월에 괴베클리 테페에 무엇이 묻혀 있는지를
-알아본 두 고고학자 중 한 사람인 Michael Morsch입니다{{ footnote(id="7") }}. 교과서가
+알아본 두 고고학자 중 한 사람인 Michael Morsch입니다{{ <footnote id="7" /> }}. 교과서가
 수렵채집인이라 부른 사람들이 세웠고, 의도적으로 매몰되었으며, 1만 2천 년 동안 침묵을 지켜 온
 기념비적 복합 유적입니다. 그 매몰된 유적은 그녀에게 우리를 가리키는 형상이 됩니다. 미래의
 인간들이 있다면, 그들은 Schmidt와 Morsch가 조각된 기둥들 위에 섰던 것과 똑같이 우리
@@ -506,16 +506,16 @@ NORAD의 컴퓨터들로 하여금 소련 미사일이 날아오고 있다고 �
 대홍수에 대한 정경의 서술을 그 결말 옆에 놓아 보십시오. Jacobsen의 에필로그는 하나의
 경고입니다. 이런 일이 일어날 수 있으며, 일어난다면 우리가 누구였는지에 대한 기록은 신화로
 부패할 것이라는 경고입니다. 정경의 입장은 그 한 형태가 *이미 일어났다*는 것입니다. 창세기의
-{% wiki(slug="great-flood") %}대홍수{% end %}는 지나치게 위험하다고 판정된 피조물을 향해
+{% <wiki slug="great-flood"> %}대홍수{% </wiki> %}는 지나치게 위험하다고 판정된 피조물을 향해
 엘로힘의 본국 행성에서 명령된 타격이었고, Jacobsen의 시나리오가 소모하는 것과 같은 부류의
 무기로 실행되었으며, 반대하는 한 분파가 모든 종의 종자를 궤도에 보존했기 때문에 비로소
 살아남을 수 있었다는 것입니다.
 
-{% library(book="the-book-which-tells-the-truth", chapter=2, verse=58) %}
+{% <library book="the-book-which-tells-the-truth" chapter={2} verse={58}> %}
 그리하여 그들은 자기네 먼 행성에서, 핵미사일을 보내 지구 위의 모든 생명을 없애기로
 결정했습니다. 그러나 그 일을 미리 알게 된 추방자들은, 큰 변동이 일어나는 동안 지구 둘레를
 돌, 보존해야 할 각 종의 한 쌍을 담은 로켓을 만들라고 노아에게 청해 두었습니다.
-{% end %}
+{% </library> %}
 
 이 시리즈의 짝을 이루는 글 [*대홍수는 처벌이 아니라
 재설정이었다*](/articles/the-flood-was-a-reset-not-a-punishment/)는 메소포타미아 홍수
@@ -528,25 +528,25 @@ NORAD의 컴퓨터들로 하여금 소련 미사일이 날아오고 있다고 �
 손에 쥘 수 있는 유일한 틀 아래 분류된 정확한 기록입니다. 그녀의 요점은 깊은 시간이 해석을
 굴복시킨다는 것입니다. 백여 개의 위키 항목에 걸친 이 말뭉치의 요점은 그것을 거꾸로 돌린
 같은 것입니다. 세계의 홍수 신화, 하늘 사람들의 전승,
-{% wiki(slug="babel") %}흩어진 건설자 이야기{% end %}는 바로 그런 목록 항목들 — 잘못된 틀
+{% <wiki slug="babel"> %}흩어진 건설자 이야기{% </wiki> %}는 바로 그런 목록 항목들 — 잘못된 틀
 아래 분류되어 재서술을 기다리는 정확한 기록들 — 일지도 모릅니다.
 
 이 절에는 한 대목이 더 들어가야 합니다. 그것이 시험과 출제자들 사이의 고리를 닫기
 때문입니다. 자신들의 종교에 대해 질문을 받자, 정경의 엘로힘은 자신들을 같은 시험의
 생존자로, 그리고 그 시험에 실패한 스승들의 고아로 묘사합니다.
 
-{% library(book="the-book-which-tells-the-truth", chapter=7, verse=25) %}
+{% <library book="the-book-which-tells-the-truth" chapter={7} verse={25}> %}
 우리의 유일한 종교는 인간의 천재입니다. 우리는 그것만을 믿고, 우리는 특히, 우리가 결코
 다시 보지 못했고 그 세계를 다시 찾을 수 없었던, 우리 자신의 창조자들의 추억을 사랑합니다.
 그들은 사라졌음에 틀림없습니다. 그들은, 그들의 모든 지를 담은 거대한 기체를 우리 행성
 둘레의 궤도에 두는 조심을 했고, 그것은 그들의 세계가 부서졌을 때 자동으로 우리 행성에
 내려앉았습니다. 그들 덕분에 우리는 횃불을 이어받았습니다. 이 횃불을, 우리는 지구가
 이어받는 것을 보고 싶습니다.
-{% end %}
+{% </library> %}
 
 텍스트는 같은 절차가 "우리의 세계가 멸절될 경우" 우리를 위해 마련되어 있다고 덧붙입니다
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=27) %}TBWTT 7:27{% end %}).
-이 틀 안에서, 이 프로젝트의 {% wiki(slug="cosmic-chain") %}우주론{% end %}이 묘사하는
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={27}> %}TBWTT 7:27{% </libref> %}).
+이 틀 안에서, 이 프로젝트의 {% <wiki slug="cosmic-chain"> %}우주론{% </wiki> %}이 묘사하는
 창조자와 피조물의 사슬에는 Jacobsen의 책이 시간을 재는 바로 그 사건이 마디마다 찍혀
 있습니다. 스스로의 손으로 끝나며 지식의 방주와 침묵을 남기는 세계들입니다. 그녀의
 에필로그는 그 장부에 들어갈 우리의 항목을 상상합니다. 정경은 그 장부에 이미 항목들이
@@ -572,10 +572,10 @@ NORAD의 컴퓨터들로 하여금 소련 미사일이 날아오고 있다고 �
 것입니다. 정경은 이에 동의하지 않으며, 그 불일치는 핵심적입니다. 정경의 텍스트들은 원자를
 도덕적으로 중립적인 것으로 다룹니다. 엘로힘은 그것으로 자기 문명에 동력을 공급하며, 그것은
 "부드럽게 적용되면" 쓸모가 있습니다
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=6) %}TBWTT 7:6{% end %})
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={6}> %}TBWTT 7:6{% </libref> %})
 — 그리고 정경은 위험을 한 단계 위, 곧 그것을 쥔 종의 공격성에 둡니다. 야훼 메시지의
 해독에 따르면 요한계시록의 "짐승"은 "단지 살인적 수단을 위한 핵에너지의 사용"입니다
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=205) %}LWTE 2:205{% end %})
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={205}> %}LWTE 2:205{% </libref> %})
 — 에너지가 아니라 사용입니다. 이 구분에는 결과가 따릅니다. 공격성은 그대로 둔 채 탄두를
 폐기한 세계는, 정경의 관점에서, 다른 수단으로 시험에 낙제할 것입니다. 시험은 수험자에
 관한 것이기 때문입니다. Jacobsen 자신의 보도는 정경의 원인 서열에 조용한 뒷받침을 제공합니다.
@@ -587,17 +587,17 @@ NORAD의 컴퓨터들로 하여금 소련 미사일이 날아오고 있다고 �
 그 비판은 그 나름으로는 타당하지만 이 책의 직분을 오해한 것입니다. Jacobsen은 진단자입니다.
 그녀는 엑스선 사진이 끝나는 곳에서 끝납니다. 정경은 그 동조자들조차 당혹스러워할 정도로
 처방적입니다. 원자 무기를 군의 관리에서 거두어들이는 것
-({% libref(book="the-book-which-tells-the-truth", chapter=7, verse=6) %}TBWTT 7:6{% end %}),
+({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={6}> %}TBWTT 7:6{% </libref> %}),
 그리고 Jacobsen의 책 한가운데 있는 장면에 대한 정경의 제도적 답인
-{% wiki(slug="geniocracy") %}천재정치{% end %}가 그것입니다. 세 번째 책은 더 나아갑니다. 그
+{% <wiki slug="geniocracy"> %}천재정치{% </wiki> %}가 그것입니다. 세 번째 책은 더 나아갑니다. 그
 야훼 메시지는 전 지구적 완전 군축을 시험의 명시적인 합격 조건으로 삼으며
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=205) %}LWTE 2:205{% end %}),
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={205}> %}LWTE 2:205{% </libref> %}),
 라엘은 자신의 에세이에서 발사 계통의 모든 손에 개인적이고 위임할 수 없는 책임을 요구하고,
 열쇠를 쥔 자들이 자기 몫에 대해 책임을 지게 된다는 것을 알도록 그들의 이름을 공개하자고
 제안합니다
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=3, verse=70) %}LWTE 3:70–71{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={3} verse={70}> %}LWTE 3:70–71{% </libref> %}).
 그녀의 시나리오는 지금껏 설계된 최악의 인지 조건 아래에서 조언받지 못한 한 사람의 정신이 보내는
-6분에 달려 있습니다{{ footnote(id="5") }}. 정경의 여섯 번째 장은 사실상, 선거에서 이기는 누구에게나
+6분에 달려 있습니다{{ <footnote id="5" /> }}. 정경의 여섯 번째 장은 사실상, 선거에서 이기는 누구에게나
 아마겟돈을 맡기는 문명은 잘못된 필터로 결정권자를 고른 것이라고 제안합니다. 독자가 그 처방을
 지지할 필요는 없지만, Jacobsen의 보도가 정경의 바로 그 용어로 병을 진술한다는 것은 알아챌 수
 있습니다.
@@ -605,17 +605,17 @@ NORAD의 컴퓨터들로 하여금 소련 미사일이 날아오고 있다고 �
 **희망.** 가장 깊은 차이는 구조적입니다. Jacobsen의 책은 비극의 형태를 띱니다. 기계는 일단
 작동하면 끝까지 달리고, 그녀의 생존자들은 신화와 재를 물려받습니다. 정경의 묵시의 시대는
 갈림길이며, 그 두 번째 갈래는 자세히 묘사됩니다.
-{% wiki(slug="golden-age") %}황금시대{% end %},
-{% wiki(slug="great-return") %}창조자들의 귀환{% end %}, 그리고 그들을 맞이하기 위해 지어진
-{% wiki(slug="embassy") %}대사관{% end %}이 그것입니다. 그리고 실패의 갈래를 위한 구원론도
+{% <wiki slug="golden-age"> %}황금시대{% </wiki> %},
+{% <wiki slug="great-return"> %}창조자들의 귀환{% </wiki> %}, 그리고 그들을 맞이하기 위해 지어진
+{% <wiki slug="embassy"> %}대사관{% </wiki> %}이 그것입니다. 그리고 실패의 갈래를 위한 구원론도
 있습니다. 한때 노아를 구했던 분파가 마지막 메신저를 "따르는 사람들"을 구하고 황폐해진 지구를
 다시 사람으로 채울 준비가 되어 있다는 것입니다
-({% libref(book="extraterrestrials-took-me-to-their-planet", chapter=2, verse=23) %}ETTMTTP 2:23{% end %}).
+({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={23}> %}ETTMTTP 2:23{% </libref> %}).
 세 번째 책의 야훼 메시지에서 그 내기에는 이름 붙은 적수까지 있습니다.
-{% wiki(slug="council-of-the-eternals") %}영원자 평의회{% end %}의
-{% wiki(slug="satan") %}사탄{% end %} 분파로, 그들은 합성된 종은 구제할 수 없을 만큼 폭력적이라고
+{% <wiki slug="council-of-the-eternals"> %}영원자 평의회{% </wiki> %}의
+{% <wiki slug="satan"> %}사탄{% </wiki> %} 분파로, 그들은 합성된 종은 구제할 수 없을 만큼 폭력적이라고
 보며 인류의 최종 시험을 "사탄이 자신이 옳았음을 증명할 마지막 기회"로 여깁니다
-({% libref(book="lets-welcome-the-extraterrestrials", chapter=2, verse=205) %}LWTE 2:205{% end %}).
+({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={205}> %}LWTE 2:205{% </libref> %}).
 그 독해에 따르면, Jacobsen의 장들에 나오는 모든 발사 장교는 이 종보다 오래된 한 내기에서 한쪽을
 위한 자신도 모르는 증인입니다. 그녀는 그 문장을 받아들이지 않을 것입니다. 그럼에도 그녀의 책은
 그 내기의 어느 쪽이든 지금껏 건네받은 가장 완전한 변론서입니다.
@@ -656,19 +656,19 @@ NORAD의 컴퓨터들로 하여금 소련 미사일이 날아오고 있다고 �
 
 ## 더 읽을거리
 
-- {% wiki(slug="apocalypse") %}묵시{% end %},
-  {% wiki(slug="golden-age") %}황금시대{% end %},
-  {% wiki(slug="great-return") %}위대한 귀환{% end %} 항목: Jacobsen의 서가가 기록하는 시대와,
+- {% <wiki slug="apocalypse"> %}묵시{% </wiki> %},
+  {% <wiki slug="golden-age"> %}황금시대{% </wiki> %},
+  {% <wiki slug="great-return"> %}위대한 귀환{% </wiki> %} 항목: Jacobsen의 서가가 기록하는 시대와,
   정경이 그 시대가 끝난다고 주장하는 갈림길에 관하여.
-- {% wiki(slug="great-flood") %}대홍수{% end %} 항목과
+- {% <wiki slug="great-flood"> %}대홍수{% </wiki> %} 항목과
   [*대홍수는 처벌이 아니라
   재설정이었다*](/articles/the-flood-was-a-reset-not-a-punishment/): 이 글이 Jacobsen의
   에필로그의 선례로 읽는 사건에 관하여.
-- {% wiki(slug="military-cover-up-of-exobiology") %}군사적
-  은폐{% end %} 항목과 {% wiki(slug="ufology") %}UFO학{% end %}
+- {% <wiki slug="military-cover-up-of-exobiology"> %}군사적
+  은폐{% </wiki> %} 항목과 {% <wiki slug="ufology"> %}UFO학{% </wiki> %}
   항목: *Area 51*이 기록하는 메커니즘을 둘러싼 공개 기록에 관하여.
-- {% wiki(slug="geniocracy") %}천재정치{% end %} 항목과
-  {% wiki(slug="new-commandments") %}새 계명{% end %} 항목: 6분의 문제에 대한 정경의
+- {% <wiki slug="geniocracy"> %}천재정치{% </wiki> %} 항목과
+  {% <wiki slug="new-commandments"> %}새 계명{% </wiki> %} 항목: 6분의 문제에 대한 정경의
   제도적 답에 관하여.
 - [*진실을 말하는 책*](/library/the-book-which-tells-the-truth/) 2장과 7장: 본문 전체에서
   인용된 정경 대목들에 관하여. 그리고
