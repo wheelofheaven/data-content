@@ -7,8 +7,8 @@ draft = false
 
 [extra]
 translation_status = "ai_reviewed"
-translation_updated = "2026-11-10"
-source_updated = "2026-11-10"
+translation_updated = "2026-11-29"
+source_updated = "2026-11-29"
 translation_stale = false
 translation_sync = 100
 card_summary = "Неназванные гости за столом Яхве и эвристическая шкала для сравнения традиций, которые может включать этот рассказ."

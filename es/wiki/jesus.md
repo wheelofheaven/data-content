@@ -5,15 +5,15 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+translation_status = "metadata_only"
+translation_updated = "2026-12-19"
+source_updated = "2026-12-19"
+translation_stale = false
+translation_sync = 100
 image = "https://assets.wheelofheaven.world/images/wiki/jesus-portrait-v1.webp"
 image_avif = "https://assets.wheelofheaven.world/images/wiki/jesus-portrait-v1.avif"
 image_alt = "Retrato interpretativo de Jesús."
 image_caption = "Ilustración generada con IA."
-translation_status = "metadata_only"
-translation_updated = "2026-11-12"
-source_updated = "2026-11-10"
-translation_stale = false
-translation_sync = 100
 category = "Biblical Figures"
 editorial_pass = "2026-05"
 entry_type = "figure"

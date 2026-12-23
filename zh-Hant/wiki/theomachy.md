@@ -6,7 +6,7 @@ toc = true
 
 [extra]
 translation_status = "metadata_only"
-translation_updated = "2026-11-12"
+translation_updated = "2026-12-20"
 source_updated = "2026-11-12"
 translation_stale = false
 translation_sync = 100

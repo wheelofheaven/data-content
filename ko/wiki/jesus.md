@@ -5,15 +5,15 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+translation_status = "metadata_only"
+translation_updated = "2026-12-19"
+source_updated = "2026-12-19"
+translation_stale = false
+translation_sync = 100
 image = "https://assets.wheelofheaven.world/images/wiki/jesus-portrait-v1.webp"
 image_avif = "https://assets.wheelofheaven.world/images/wiki/jesus-portrait-v1.avif"
 image_alt = "예수을 그린 해석적 초상화."
 image_caption = "AI로 생성한 삽화."
-translation_status = "metadata_only"
-translation_updated = "2026-11-12"
-source_updated = "2026-11-10"
-translation_stale = false
-translation_sync = 100
 category = "Biblical Figures"
 editorial_pass = "2026-05"
 entry_type = "figure"

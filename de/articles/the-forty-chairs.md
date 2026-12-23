@@ -7,8 +7,8 @@ draft = false
 
 [extra]
 translation_status = "ai_reviewed"
-translation_updated = "2026-11-11"
-source_updated = "2026-11-10"
+translation_updated = "2026-11-29"
+source_updated = "2026-11-29"
 translation_stale = false
 translation_sync = 100
 card_summary = "Die ungenannten Gäste an Jahwes Tisch und eine heuristische Skala, mit der sich die Traditionen vergleichen lassen, die der Bericht einschließen könnte."

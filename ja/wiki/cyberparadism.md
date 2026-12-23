@@ -8,8 +8,8 @@ toc = true
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-11-11"
-source_updated = "2026-11-08"
-translation_stale = false
+source_updated = "2026-11-25"
+translation_stale = true
 translation_sync = 100
 category = "Culture & Aesthetics"
 editorial_pass = "2026-07"

@@ -7,8 +7,8 @@ draft = false
 
 [extra]
 translation_status = "ai_reviewed"
-translation_updated = "2026-11-12"
-source_updated = "2026-11-10"
+translation_updated = "2026-11-29"
+source_updated = "2026-11-29"
 translation_stale = false
 translation_sync = 100
 card_summary = "야훼의 식탁에 앉은 이름 없는 손님들, 그리고 그 기록이 포함할 수 있는 전통들을 비교하기 위한 발견법적 척도."

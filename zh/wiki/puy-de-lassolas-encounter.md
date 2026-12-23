@@ -7,7 +7,7 @@ toc = true
 
 [extra]
 translation_status = "ai_reviewed"
-translation_updated = "2026-12-16"
+translation_updated = "2026-12-20"
 source_updated = "2026-12-16"
 translation_stale = false
 translation_sync = 100
