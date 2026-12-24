@@ -369,7 +369,7 @@ The {% <wiki slug="great-flood"> %}Flood{% </wiki> %} is where the two species
 come nearest, and the point deserves exactness, because it is easy to
 overstate the distance. The canon's Flood was not a year of rain. It was a
 nuclear strike, ordered from the Elohim's home planet to end everything the
-creators had made on Earth, and the canon's third book, in a signed essay by
+creators had made on Earth, and Raël's third book, in a signed essay by
 the Raëlian guide and chemical engineer Marcel Terrusse, is explicit that it
 rewrote the rocks. The single {% <wiki slug="pangaea"> %}continent{% </wiki> %} the creators
 had raised from the seabed was broken by the blasts, its fragments sent

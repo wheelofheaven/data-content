@@ -39,7 +39,7 @@ rows = [
     ["buddhist_devils", "同胞である人間への攻撃性。自然への攻撃性"],
     ["buddhist_awakening", "科学が人々に奉仕する文明の黄金時代"],
     ["swastika_connection", "諸伝統を通じて保存された循環のシンボルとして読まれる卍(卍の項目で扱う)"],
-    ["distinguished_from", "個人の終末論としての saṃsāra(伝統的なインドの魂の転生という読解)。黄金時代(循環からの脱出に成功して生まれる生)。黙示(1945年以降の水瓶座の時代の特定の閾値)"],
+    ["distinguished_from", "個人の終末論としての saṃsāra(伝統的なインドの魂の転生という読解)。黄金時代(循環からの脱出に成功して生まれる生)。黙示(1945年の原子爆発とともに越えられた、水瓶座の時代の特定の閾値)"],
     ["parallel_traditions", "Hindu saṃsāra (Vedic, Upanishadic, Vedantic engagement); Jain karma-cycle; Sikh cycle-content; Greek-Stoic eternal recurrence; Nietzschean eternal return; Mayan Long Count cycles; Norse Ragnarök-regeneration; Chinese cyclical traditions; various indigenous cyclical traditions"],
     ["status_in_framework", "宇宙論的・循環的な基礎概念。水瓶座の時代を首尾よく乗り切ることで断ち切られる宇宙的パターン。黄金時代、黙示、宇宙の連鎖、宇宙的競争の枠組みと統合されている"],
 ]

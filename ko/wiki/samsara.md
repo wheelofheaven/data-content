@@ -39,7 +39,7 @@ rows = [
     ["buddhist_devils", "동료 인간에 대한 공격성; 자연에 대한 공격성"],
     ["buddhist_awakening", "과학이 민중을 위해 봉사하는 문명의 황금시대"],
     ["swastika_connection", "만자를 여러 전통에 걸쳐 보존된 순환의 상징으로 읽음(만자 항목에서 다룸)"],
-    ["distinguished_from", "개인적·종말론적 saṃsāra(전통적인 인도의 영혼 윤회 해석), 황금시대(순환에서 성공적으로 벗어날 때 이루어지는 삶), 묵시록(1945년 이후의 특정한 물병자리 시대 문턱)"],
+    ["distinguished_from", "개인적·종말론적 saṃsāra(전통적인 인도의 영혼 윤회 해석), 황금시대(순환에서 성공적으로 벗어날 때 이루어지는 삶), 묵시록(1945년의 원자폭발과 함께 넘어선, 특정한 물병자리 시대 문턱)"],
     ["parallel_traditions", "Hindu saṃsāra (Vedic, Upanishadic, Vedantic engagement); Jain karma-cycle; Sikh cycle-content; Greek-Stoic eternal recurrence; Nietzschean eternal return; Mayan Long Count cycles; Norse Ragnarök-regeneration; Chinese cyclical traditions; various indigenous cyclical traditions"],
     ["status_in_framework", "기초적 우주론적·순환적 개념. 물병자리 시대를 성공적으로 헤쳐 나갈 때 깨지는 우주적 패턴이며, 황금시대, 묵시록, 우주의 사슬, 우주적 경쟁의 틀과 통합됩니다"],
 ]

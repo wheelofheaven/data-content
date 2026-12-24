@@ -39,7 +39,7 @@ rows = [
     ["buddhist_devils", "L'agressivité envers ses semblables ; l'agressivité envers la nature"],
     ["buddhist_awakening", "Un Âge d'or de la civilisation dans lequel la science sert le peuple"],
     ["swastika_connection", "Le svastika lu comme le symbole du cycle conservé à travers les traditions (traité dans l'entrée Svastika)"],
-    ["distinguished_from", "Le *saṃsāra* eschatologique individuel (la lecture indienne traditionnelle de la transmigration de l'âme) ; l'Âge d'or (la vie que produit une sortie réussie du cycle) ; l'Apocalypse (le seuil précis de l'ère du Verseau, à partir de 1945)"],
+    ["distinguished_from", "Le *saṃsāra* eschatologique individuel (la lecture indienne traditionnelle de la transmigration de l'âme) ; l'Âge d'or (la vie que produit une sortie réussie du cycle) ; l'Apocalypse (le seuil précis de l'ère du Verseau, franchi avec les explosions atomiques de 1945)"],
     ["parallel_traditions", "Hindu saṃsāra (Vedic, Upanishadic, Vedantic engagement); Jain karma-cycle; Sikh cycle-content; Greek-Stoic eternal recurrence; Nietzschean eternal return; Mayan Long Count cycles; Norse Ragnarök-regeneration; Chinese cyclical traditions; various indigenous cyclical traditions"],
     ["status_in_framework", "Concept cosmologique cyclique fondateur ; le schéma cosmique que rompt une traversée réussie de l'ère du Verseau ; intégré aux cadres de l'Âge d'or, de l'Apocalypse, de la Chaîne cosmique et de la Compétition cosmique"],
 ]

@@ -391,7 +391,7 @@ espèces se rapprochent le plus, et il demande de l'exactitude, car il est
 facile d'y exagérer la distance. Le Déluge du canon ne fut pas une année de
 pluie. Ce fut une frappe nucléaire, ordonnée depuis la planète natale des
 Elohim pour mettre fin à tout ce que les créateurs avaient fait sur Terre, et
-le troisième livre du canon, dans un essai signé du guide raëlien et ingénieur
+le troisième livre de Raël, dans un essai signé du guide raëlien et ingénieur
 chimiste Marcel Terrusse, est explicite : elle a réécrit les roches. L'unique
 {% <wiki slug="pangaea"> %}continent{% </wiki> %} que les créateurs avaient fait
 surgir du fond des mers fut brisé par les explosions, ses fragments partirent

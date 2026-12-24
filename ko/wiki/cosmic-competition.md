@@ -209,7 +209,7 @@ The Cosmic Competition framework comprises five interrelated components:
 
 **The canon's stakes**. The canon states the outcome plainly: « Des trois mondes où la vie a été créée, le monde qui aura fait le plus de progrès recevra l'héritage. Celui qui n'aura pas progressé sera dominé par l'autre et anéanti » (TBWTT-4:88). The corpus adds no narrative of contact or rivalry between the humanities (woh-claim-0047).
 
-**The Aquarian-age operational relevance**. The inheritance threshold is becoming determinable across the present decades. The Aquarian age, opening with the atomic threshold of 1945, is the age in which humanity's qualification (or lack thereof) becomes the operational question.
+**The Aquarian-age operational relevance**. The inheritance threshold is becoming determinable across the present decades. The Aquarian age, opening in 1946 after the atomic threshold of 1945, is the age in which humanity's qualification (or lack thereof) becomes the operational question.
 
 ### The three categories of qualification
 
@@ -295,7 +295,7 @@ The relationship is one of one-instance-among-multiple. The Earth project is one
 
 ### The Cosmic Competition vs. the Aquarian-age opening
 
-The Aquarian-age opening is the specific present phase of the alliance's operations — the period from 1945 onward in which the alliance is preparing for the open return at the embassy. The Cosmic Competition is the broader cosmic-political framework within which the Aquarian-age developments unfold.
+The Aquarian-age opening is the specific present phase of the alliance's operations — the period from 1946 onward in which the alliance is preparing for the open return at the embassy. The Cosmic Competition is the broader cosmic-political framework within which the Aquarian-age developments unfold.
 
 The relationship is one of broader-context-and-specific-phase. The Cosmic Competition is the broader cosmic-political situation; the Aquarian-age opening is the specific present moment in which Earth's humanity is being evaluated for inheritance qualification within the broader framework.
 

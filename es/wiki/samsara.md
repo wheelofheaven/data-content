@@ -39,7 +39,7 @@ rows = [
     ["buddhist_devils", "La agresividad hacia los semejantes; la agresividad hacia la naturaleza"],
     ["buddhist_awakening", "Una Edad de Oro de la civilización en la que la ciencia está al servicio de los pueblos"],
     ["swastika_connection", "La esvástica leída como el símbolo del ciclo conservado en distintas tradiciones (tratada en la entrada Esvástica)"],
-    ["distinguished_from", "El saṃsāra escatológico individual (la lectura tradicional india de la transmigración del alma); la Edad de Oro (la vida que produce una salida exitosa del ciclo); el Apocalipsis (el umbral concreto de la Era de Acuario a partir de 1945)"],
+    ["distinguished_from", "El saṃsāra escatológico individual (la lectura tradicional india de la transmigración del alma); la Edad de Oro (la vida que produce una salida exitosa del ciclo); el Apocalipsis (el umbral concreto de la Era de Acuario, cruzado con las explosiones atómicas de 1945)"],
     ["parallel_traditions", "Hindu saṃsāra (Vedic, Upanishadic, Vedantic engagement); Jain karma-cycle; Sikh cycle-content; Greek-Stoic eternal recurrence; Nietzschean eternal return; Mayan Long Count cycles; Norse Ragnarök-regeneration; Chinese cyclical traditions; various indigenous cyclical traditions"],
     ["status_in_framework", "Concepto cosmológico-cíclico fundacional; el patrón cósmico que rompe una travesía exitosa de la Era de Acuario; integrado con los marcos de la Edad de Oro, el Apocalipsis, la Cadena cósmica y la Competencia cósmica"],
 ]

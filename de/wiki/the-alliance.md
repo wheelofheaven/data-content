@@ -31,7 +31,7 @@ rows = [
     ["subsequent_expansion", "Erweitert um die Zivilisation der Elohim nach der Begnadigung der verbannten Schöpfer im Zeitalter des Stiers, ca. 4.000–3.800 v. Chr."],
     ["distinguished_from", "Die Zivilisation der Elohim (~7 Milliarden auf dem Heimatplaneten); der Rat der Ewigen (das herrschende Gremium des Heimatplaneten); die Luzifer-Fraktion (die abweichende Teilgruppe der Schöpfer); die prophetische Tradition (ein Kontaktmechanismus, den die Allianz genutzt hat)"],
     ["operational_modes", "Direkter Kontakt (von vor der Flut bis zum frühen Widder); indirekter Kontakt durch Propheten (vom mittleren Widder bis zu den späten Fischen); Vorbereitung der offenen Rückkehr (Zeitalter des Wassermanns)"],
-    ["current_status", "Aktiv; wirkt in der Vorbereitungsphase des Zeitalters des Wassermanns nach 1945; bereitet die offene Rückkehr bei der Botschaft vor"],
+    ["current_status", "Aktiv; wirkt seit 1946 in der Vorbereitungsphase des Zeitalters des Wassermanns; bereitet die offene Rückkehr bei der Botschaft vor"],
     ["principal_text", "Genesis 9,8–17 (der Noahbund); späteres Bundesmaterial der Hebräischen Bibel (Abrahams-, Mose-, Davidsbund); die Erzählung der Hebräischen Bibel von einer durch die Allianz vermittelten Geschichte"],
     ["principal_framework_source", "*Das Buch, das die Wahrheit sagt* (Vorilhon/Raël, 1974); ausführlich weiterentwickelt im gesamten Wheel of Heaven-Korpus"],
 ]
@@ -41,7 +41,7 @@ rows = [
 
 {% <claim type="speculative" id="woh-claim-0045"> %}The Alliance came into being at the post-Flood Noahic covenant, when the exiled Lucifer-faction creators and the surviving humans who had built the ark formalized their joint position against the home-world Council that had ordered the destruction of both.{% </claim> %} Genesis 9:8–17 records the terms — the creators' commitment never to join another destruction of humanity, the humans' commitment to gratitude and recognition through ritual offerings, the rainbow as the covenant's visible sign. The framework reads the passage as the operational record of the Alliance's founding: a private arrangement between two parties who had just acted together against the Council's orders, not the cosmic-theological event the conventional reading imagines.
 
-Its subsequent history is one of expansion and transformation. The Taurus-age pardon of the exiled Lucifer-faction creators reintegrated them with the Elohim civilization, extending the Alliance to include the home-world Council and the Eloha population that had previously been adversarial. The Aries-age discovery that the Elohim themselves had been created shifted how the Alliance operated, direct contact giving way to indirect contact through the prophetic tradition. The Piscean-age missions extended its engagement to multiple cultural traditions through Jesus, Muhammad, and the pluriform prophetic strategy. The Aquarian age — opening with the atomic threshold of 1945 and the messages Raël received in 1973–1975 — is the age in which the Alliance prepares for its open return at the embassy.
+Its subsequent history is one of expansion and transformation. The Taurus-age pardon of the exiled Lucifer-faction creators reintegrated them with the Elohim civilization, extending the Alliance to include the home-world Council and the Eloha population that had previously been adversarial. The Aries-age discovery that the Elohim themselves had been created shifted how the Alliance operated, direct contact giving way to indirect contact through the prophetic tradition. The Piscean-age missions extended its engagement to multiple cultural traditions through Jesus, Muhammad, and the pluriform prophetic strategy. The Aquarian age — opening in 1946, after the atomic threshold of 1945, and marked by the messages Raël received in 1973–1975 — is the age in which the Alliance prepares for its open return at the embassy.
 
 The reading is contested. Mainstream historical-critical scholarship treats the covenant material as theological-literary construction rather than the record of a political entity, reading the Noahic covenant as a Priestly-source development of older covenant traditions. Christian theology reads the biblical covenants within salvation history rather than as political arrangements between Elohim and human parties. Within the ancient-astronaut and reinterpretive traditions various readings exist, among which the corpus's Alliance-as-formal-political-body framing is distinctive: it treats the source material's gestures toward an alliance structure — which the Raëlian texts never develop systematically — as the framework for the whole operational history, and makes the Alliance the load-bearing political category organizing the corpus's reading of every subsequent age.
 
@@ -157,7 +157,7 @@ The Alliance is **cross-civilizational** in a strict sense: not an internal body
 
 The Alliance's structure has been transformed repeatedly:
 
-**Phase I — Foundation (post-Flood Gemini, c. 6,690 BCE)**. Founded at the Noahic altar between the exiled Lucifer-faction creators (senior partner, ~70 surviving Eloha exiles) and Noah's family (junior partner, 8 surviving Eden-lineage humans), both acting in defiance of the Council that had ordered their destruction.
+**Phase I — Foundation (post-Flood Gemini, c. 6,690 BCE)**. Founded at the Noahic altar between the exiled Lucifer-faction creators (senior partner, ~70 surviving Eloha exiles) and Noah's family (junior partner, the surviving Eden-lineage humans), both acting in defiance of the Council that had ordered their destruction.
 
 **Phase II — Open conflict (late Gemini, c. 6,500–4,800 BCE)**. Open conflict with the Council through the Tower of Babel and the war in heaven; the Alliance's scope grows under the exiled creators' teaching even as the Council moves to scatter (Babel) and then destroy (the war in heaven).
 
@@ -173,7 +173,7 @@ The Alliance's structure has been transformed repeatedly:
 
 **Phase VIII — Piscean-age silence (mid-to-late Pisces, c. 700–1945 CE)**. Direct interventions grow rare as the alliance lets humanity develop on its own. Of later figures, only Joseph Smith is named, in Raël's own commentary, among the prophets the movement recognises (LWTE 3:27); the corpus registers other modern movements, such as the Bábí and Bahá'í faiths, in their own terms.
 
-**Phase IX — Aquarian-age opening (1946–present)**. The 1945 atomic threshold opens the age; the alliance resumes more direct contact through Raël (the 1973–1975 contacts) and prepares the embassy for the open return.
+**Phase IX — Aquarian-age opening (1946–present)**. The atomic threshold of 1945 precedes the opening of the age in 1946; the alliance resumes more direct contact through Raël (the 1973–1975 contacts) and prepares the embassy for the open return.
 
 **Phase X — Aquarian-age open return (forthcoming)**. The open return at the embassy will bring the largest transformation since the Taurus-age pardon, moving the Alliance from indirect operation to formal open relations centered on the embassy.
 

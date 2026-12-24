@@ -26,17 +26,17 @@ see_also = [
 
 footnotes = [
     { content = "The Cosmic Chain as a systematic framework is corpus construction beyond the source material. The Raëlian source gives the basic premise in a single direct statement — \"The Elohim were created by people from another planet, who had been created by other people coming from another planet, and so on to Infinity\" — and rejects the \"first creator\" question, but does not develop the systematic framework (the integration with the Cosmic Competition, the Lord's Prayer reading, the seven-stage cycle, the projected forward trajectory) that the corpus articulates. The corpus is explicit that this is interpretive development, not direct source content." },
-    { content = "The \"no first creator\" position rejects the presupposition of the conventional Western theological question (\"who created the first creator?\") as not matching the structure of reality — the corpus uses the analogy \"what is north of the North Pole?\". The position diverges from the principal Western monotheistic traditions (which posit an uncreated *causa prima*) while overlapping with Eastern beginningless-cycle cosmologies (the Buddhist beginningless saṃsāra, the Jain beginningless-and-endless time-cycles, the Hindu yuga and kalpa cycles, the Stoic eternal recurrence). The corpus does not claim the framework is proven; it registers it as a distinctive cosmological position consistent with the source's explicit framing." },
-    { content = "The dates the corpus assigns to the Aries-age discovery (c. 2,160–1,200 BCE) are framework-internal, derived from the precessional-age chronology. The precessional ages are real astronomical phenomena; the boundary years are framework conventions. The source does not specify what evidence convinced the Elohim of their own created status — only the consequence (the policy shift from direct to indirect contact)." },
+    { content = "The \"no first creator\" position rejects the presupposition of the conventional Western theological question (\"who created the first creator?\") as not matching the structure of reality — the corpus uses the analogy \"what is north of the North Pole?\". The position diverges from the principal Western monotheistic traditions (which posit an uncreated *causa prima*) while overlapping with Eastern beginningless-cycle cosmologies (the Buddhist beginningless saṃsāra, the Jain beginningless-and-endless time-cycles, the Hindu yuga and kalpa cycles) and, in the West, with the Stoic eternal recurrence. The corpus does not claim the framework is proven; it registers it as a distinctive cosmological position consistent with the source's explicit framing." },
+    { content = "The dates the corpus assigns to the Aries-age discovery (c. 2,160–1,200 BCE) are framework-internal, derived from the precessional-age chronology. The precessional ages are real astronomical phenomena; the boundary years are framework conventions. The range covers the part of the Age of Aries (c. 2,370 – 210 BCE) in which the corpus places the discovery. The source says only that it came \"in the light of our creation and of its evolution\" (TBWTT-5:58) and describes no particular piece of evidence." },
     { content = "The framework's reading of the Lord's Prayer's \"thy will be done in earth, as it is in heaven\" (Matthew 6:10) as a compressed statement of the cyclical structure — heaven being the creator civilization that has already passed through Earth's developmental stages, earth being the civilization currently traversing them — goes beyond the standard Christian interpretation (a petition for divine sovereignty on earth). The corpus registers this distinction honestly: the cosmic-chain reading is the source's explicit framing, not a claim about the original authorial intent of the Gospel text." },
-    { content = "The framework's position on \"God\" is twofold. If \"God\" means the infinite cosmos itself, then God exists — but is impersonal, does not intervene, is not a recipient of prayer, and is \"infinitely indifferent\" to events at any particular scale. If \"God\" means a personal creator who cares about humanity, then such beings exist — the Elohim, our specific creators — but they are not God in the traditional theological sense: they are advanced beings of our own kind, themselves created, themselves operating within the larger infinite cosmos. Neither sense yields the omnipotent uncreated personal deity of conventional Western monotheism." },
+    { content = "The framework's position on \"God\" is twofold. If \"God\" means the infinite cosmos itself, then God exists — but is impersonal, does not intervene, is not a recipient of prayer, and is \"infinitely indifferent\" (LWTE-1:44) to events at any particular scale. If \"God\" means a personal creator who cares about humanity, then such beings exist — the Elohim, our specific creators — but they are not God in the traditional theological sense: they are advanced beings of our own kind, themselves created, themselves operating within the larger infinite cosmos. Neither sense yields the omnipotent uncreated personal deity of conventional Western monotheism." },
     { content = "The corpus reads the cross-cultural recurrence of beginningless-cycle and successive-world cosmologies (Stoic *ekpyrosis*, Hindu yuga/kalpa, Buddhist kalpa, Jain time-cycles, Mesoamerican world-ages, and the contemporary scientific cyclic and multiverse cosmologies of Steinhardt-Turok, Penrose, Linde, and Vilenkin) as a striking convergence on the chain's recursive structure. The corpus does not claim these traditions are direct memories of the Cosmic Chain; it registers the convergence as consistent with the framework while acknowledging that cyclic cosmology can arise independently from the observation of natural cycles." },
 ]
 
 [[extra.references]]
-id = "extraterrestrials-took-me-to-their-planet"
-locator = "'Neither God nor Soul'"
-note = "Vorilhon's second work (1975) — the principal source-material statement of the chain ('and so on to Infinity'), the rejection of the 'first creator' question, and the Lord's Prayer reading."
+id = "lets-welcome-the-extraterrestrials"
+locator = "chapter 1, 'Neither God nor Soul' and 'Who Created the Creator of the Creators?' (LWTE-1:61–94)"
+note = "Vorilhon's third work (1979) — the principal source-material statement of the chain ('and so on to Infinity', LWTE-1:93) and the rejection of the 'first creator' question."
 
 [[extra.references]]
 id = "the-book-which-tells-the-truth"
@@ -131,6 +131,26 @@ id = "carrasco-religions-mesoamerica"
 note = "Carrasco on the Mesoamerican successive-world-ages cosmology."
 
 [[extra.references]]
+id = "bhagavad-gita"
+note = "The cosmic-cycle framework of Hindu tradition: days and nights of Brahma, dissolution and renewal."
+
+[[extra.references]]
+id = "doniger-hindu-myths"
+note = "Doniger's anthology of Hindu creation and cycle myths."
+
+[[extra.references]]
+id = "tedlock-popol-vuh"
+note = "Tedlock's translation of the Maya Popol Vuh with its successive creations."
+
+[[extra.references]]
+id = "poetic-edda"
+note = "Völuspá on Ragnarök and the renewal of the world."
+
+[[extra.references]]
+id = "lindow-norse-mythology"
+note = "Lindow's reference work, for Ragnarök and the renewed world."
+
+[[extra.references]]
 id = "hannah-greek-roman-calendars"
 note = "Hannah on classical cyclic-time concepts including the Great Year."
 
@@ -149,7 +169,7 @@ rows = [
     ["distinguished_from", "The Cosmic Competition framework (the specific evaluation phase); the precessional ages framework (Earth's specific chronological position); the Earth project specifically (the alliance's specific work on Earth); the broader infinite cosmos (the larger cosmological structure within which the chain operates)"],
     ["status_in_source_material", "Partial; the Raëlian source explicitly states the basic premise ('the Elohim were created by people from another planet, who had been created by other people coming from another planet, and so on to Infinity') but does not develop the systematic Cosmic Chain framework that the corpus articulates"],
     ["principal_text", "Matthew 6:10 (the Lord's Prayer); various Raëlian source-material passages on the chain of creators and the rejection of the 'first creator' question"],
-    ["principal_framework_source", "*Extra-Terrestrials Took Me to Their Planet* (Vorilhon/Raël, 1975), 'Neither God nor Soul'; *The Book Which Tells the Truth* (1974), various passages"],
+    ["principal_framework_source", "*Let's Welcome the Extra-Terrestrials* (Vorilhon/Raël, 1979), chapter 1; *The Book Which Tells the Truth* (1974), various passages"],
 ]
 +++
 
@@ -159,7 +179,7 @@ The framework integrates several strands of source material. The Raëlian source
 
 The Cosmic Chain is the broadest cosmological framework in the corpus's apparatus. It is wider than the Cosmic Competition (the evaluation phase in which a creator civilization assesses its created humanities for inheritance qualification), the precessional-ages framework (Earth's chronological position within the chain), and the Earth project (the alliance's work on Earth) — each of these operates within it as one aspect of a larger pattern. Its distinctive features are its infinity in both temporal directions, its cyclical-recursive structure (each cycle repeats the same shape of created-developing-creating), its theological implications (the rejection of the "first creator" question, the reframing of "God," the position on humanity's cosmic role), and its integration with the wider Wheel of Heaven framework — the Cosmic Competition, the Doubled Signature, the Aquarian-age developments, and the Embassy all operating within it.
 
-The reading is interpretive construction.{{ <footnote id="1" /> }} The Raëlian source provides the basic premise directly{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[1]" title="Vorilhon (Raël), *Extra-Terrestrials Took Me to Their Planet* (1975), 'Neither God nor Soul' — 'and so on to Infinity'" /> }} but does not develop the systematic framework the corpus articulates — the integration with the Cosmic Competition, the Lord's Prayer reading, the engagement with the chain's epistemological and theological implications, and the projection of Earth's future trajectory. On the wider questions the framework touches, mainstream thought has its own long development: cosmic infinity from Bruno's *De l'infinito universo et mondi* (1584){{ <cite id="bruno-infinite-universe" text="[2]" title="Bruno, *On the Infinite Universe and Worlds* (1584)" /> }} through contemporary multiverse cosmology; theological engagement with creation and divine eternality, against which the chain's "no first creator" position diverges from Western traditions but aligns with Eastern beginningless-cycle frameworks; and the panspermia tradition, in which Crick and Orgel's directed-panspermia hypothesis (1973){{ <cite id="crick-orgel-directed-panspermia" text="[3]" title="Crick & Orgel, 'Directed Panspermia' (Icarus, 1973)" /> }} overlaps with the chain's directed-creation premise. The corpus's reading is distinctive in its recursive-cyclical articulation and its integration with the Wheel of Heaven framework's operational history.
+The reading is interpretive construction.{{ <footnote id="1" /> }} The Raëlian source provides the basic premise directly{{ <cite id="lets-welcome-the-extraterrestrials" text="[1]" title="Vorilhon (Raël), *Let's Welcome the Extra-Terrestrials* (1979), 'Who Created the Creator of the Creators?' — 'and so on to Infinity'" /> }} but does not develop the systematic framework the corpus articulates — the integration with the Cosmic Competition, the Lord's Prayer reading, the engagement with the chain's epistemological and theological implications, and the projection of Earth's future trajectory. On the wider questions the framework touches, mainstream thought has its own long development: cosmic infinity from Bruno's *De l'infinito universo et mondi* (1584){{ <cite id="bruno-infinite-universe" text="[2]" title="Bruno, *On the Infinite Universe and Worlds* (1584)" /> }} through contemporary multiverse cosmology; theological engagement with creation and divine eternality, against which the chain's "no first creator" position diverges from Western traditions but aligns with Eastern beginningless-cycle frameworks; and the panspermia tradition, in which Crick and Orgel's directed-panspermia hypothesis (1973){{ <cite id="crick-orgel-directed-panspermia" text="[3]" title="Crick & Orgel, 'Directed Panspermia' (Icarus, 1973)" /> }} overlaps with the chain's directed-creation premise. The corpus's reading is distinctive in its recursive-cyclical articulation and its integration with the Wheel of Heaven framework's operational history.
 
 ## Etymology and naming
 
@@ -229,7 +249,7 @@ The framework's primary-source material is a set of Raëlian passages on the cha
 
 ### The fundamental source-material statement
 
-The Raëlian source's principal statement appears in *Extra-Terrestrials Took Me to Their Planet* (1975), in "Neither God nor Soul":
+The Raëlian source's principal statement appears in *Let's Welcome the Extra-Terrestrials* (1979), under the heading "Who Created the Creator of the Creators?" (LWTE-1:93):
 
 > *"The Elohim were created by people from another planet, who had been created by other people coming from another planet, and so on to Infinity."*
 
@@ -314,7 +334,7 @@ The framework integrates the source strands into a coherent account.
 
 ### The integration with Aries-discovery
 
-The chain's operational origin is the Aries-age discovery (c. 2,160–1,200 BCE), when the Elohim recognized that they had themselves been created.{{ <footnote id="3" /> }} The source does not specify what evidence established this — only the consequence: the Elohim's self-understanding shifted, changing their policy toward the humanities they had created.
+The chain's operational origin is the Aries-age discovery (c. 2,160–1,200 BCE), when the Elohim recognized that they had themselves been created.{{ <footnote id="3" /> }} The source says that they discovered their origins "in the light of our creation and of its evolution" (TBWTT-5:58){{ <cite id="the-book-which-tells-the-truth" text="[6]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974), ch. 5 — how the Elohim discovered their own origins" /> }} and gives no further detail. The consequence was that the Elohim's self-understanding shifted, changing their policy toward the humanities they had created.
 
 The discovery produced several operational changes:
 
@@ -358,7 +378,7 @@ The chain operates within an infinite cosmos:
 - **Infinity in time** — no beginning, no end; cycles across cosmic time without origin or termination
 - **Infinite hierarchy of scales** — civilizations at every scale from infinitely small to infinitely large, each scale largely unaware of the others
 
-**On "God."** If "God" means the infinite cosmos itself, then God exists — but is impersonal, does not intervene, receives no prayer, and is "infinitely indifferent" to events at any scale. If "God" means a personal creator who cares about humanity, then such beings exist — the Elohim, our creators — but they are not God in the traditional sense: advanced beings of our own kind, themselves created, themselves within the infinite cosmos.{{ <footnote id="5" /> }}
+**On "God."** If "God" means the infinite cosmos itself, then God exists — but is impersonal, does not intervene, receives no prayer, and is "infinitely indifferent" (LWTE-1:44) to events at any scale. If "God" means a personal creator who cares about humanity, then such beings exist — the Elohim, our creators — but they are not God in the traditional sense: advanced beings of our own kind, themselves created, themselves within the infinite cosmos.{{ <footnote id="5" /> }}
 
 The chain is one feature of the infinite cosmos, not the cosmos itself: the infinite cosmos contains the chain, along with other features the framework does not develop, rather than being identical with it.
 
@@ -412,7 +432,7 @@ The framework's modern reinterpretive landscape has several strands.
 
 ### Mainstream cosmology infinite-universe questions
 
-Bruno's *De l'infinito universo et mondi* (1584) argued for an infinite universe of infinite inhabited worlds and cost him his life in 1600; he is the principal early-modern antecedent of the contemporary discussion. Kant, in the *Critique of Pure Reason* (1781), placed the finite-or-infinite question among the antinomies, arguing it cannot be settled by pure reason alone since both answers generate contradictions.{{ <cite id="kant-critique-pure-reason" text="[10]" title="Kant, *Critique of Pure Reason* (1781) — the antinomies on cosmic infinity" /> }} Contemporary multiverse cosmology (Linde, Vilenkin, Tegmark) develops the question scientifically — through eternal-inflation models (our universe one region of a larger multiverse), string-theory-landscape models (physical constants varying across regions), and many-worlds quantum mechanics. Tegmark's mathematical-universe hypothesis (*Our Mathematical Universe*, 2014) holds that all mathematically consistent universes are physically real.{{ <cite id="tegmark-mathematical-universe" text="[11]" title="Tegmark, *Our Mathematical Universe* (2014)" /> }}{{ <cite id="vilenkin-many-worlds-in-one" text="[12]" title="Vilenkin, *Many Worlds in One* (2006)" /> }}{{ <cite id="linde-inflation-quantum-cosmology" text="[13]" title="Linde, *Inflation and Quantum Cosmology* (1990)" /> }} The chain does not contradict observational cosmology while extending beyond it into civilizational-recursive content.
+Bruno's *De l'infinito universo et mondi* (1584) argued for an infinite universe of infinite inhabited worlds, among the doctrines that contributed to his execution in 1600; he is the principal early-modern antecedent of the contemporary discussion. Kant, in the *Critique of Pure Reason* (1781), placed the finite-or-infinite question among the antinomies, arguing it cannot be settled by pure reason alone since both answers generate contradictions.{{ <cite id="kant-critique-pure-reason" text="[10]" title="Kant, *Critique of Pure Reason* (1781) — the antinomies on cosmic infinity" /> }} Contemporary multiverse cosmology (Linde, Vilenkin, Tegmark) develops the question scientifically — through eternal-inflation models (our universe one region of a larger multiverse), string-theory-landscape models (physical constants varying across regions), and many-worlds quantum mechanics. Tegmark's mathematical-universe hypothesis (*Our Mathematical Universe*, 2014) holds that all mathematically consistent universes are physically real.{{ <cite id="tegmark-mathematical-universe" text="[11]" title="Tegmark, *Our Mathematical Universe* (2014)" /> }}{{ <cite id="vilenkin-many-worlds-in-one" text="[12]" title="Vilenkin, *Many Worlds in One* (2006)" /> }}{{ <cite id="linde-inflation-quantum-cosmology" text="[13]" title="Linde, *Inflation and Quantum Cosmology* (1990)" /> }} The chain does not contradict observational cosmology while extending beyond it into civilizational-recursive content.
 
 ### The steady-state vs. Big Bang debate
 

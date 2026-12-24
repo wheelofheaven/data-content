@@ -39,7 +39,7 @@ rows = [
     ["buddhist_devils", "Aggressiveness toward fellow humans; aggressiveness toward nature"],
     ["buddhist_awakening", "A Golden Age of civilization in which science serves the people"],
     ["swastika_connection", "The swastika read as the cycle-symbol preserved across traditions (treated in the Swastika entry)"],
-    ["distinguished_from", "Individual-eschatological saṃsāra (the traditional Indian soul-transmigration reading); the Golden Age (the life successful cycle-escape produces); the Apocalypse (the specific 1945-onward Aquarian threshold)"],
+    ["distinguished_from", "Individual-eschatological saṃsāra (the traditional Indian soul-transmigration reading); the Golden Age (the life successful cycle-escape produces); the Apocalypse (the specific Aquarian threshold, crossed with the atomic explosions of 1945)"],
     ["parallel_traditions", "Hindu saṃsāra; Jain karma-cycle; Sikh cycle-content; Greek-Stoic eternal recurrence; Nietzschean eternal return; Mayan Long Count cycles; Norse Ragnarök regeneration; Chinese dynastic cycle; various indigenous cyclical traditions"],
     ["status_in_framework", "Foundational cosmological-cyclical concept; the cosmic pattern that successful Aquarian-age navigation breaks; integrated with the Golden Age, Apocalypse, Cosmic Chain, and Cosmic Competition frameworks"],
 ]

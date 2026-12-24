@@ -252,7 +252,7 @@ The Pisces-Virgo signature frames the [Jesus](../jesus/) entry, and with it the 
 
 ### The Apocalypse entry
 
-The principle frames the [Apocalypse](../apocalypse/) entry's treatment of the Pisces-to-Aquarius transition — the "fish gate" of Zephaniah 1:10, the Aquarian-age opening of 1945-1946, and the projected open return.
+The principle frames the [Apocalypse](../apocalypse/) entry's treatment of the Pisces-to-Aquarius transition — the "fish gate" of Zephaniah 1:10, the Aquarian-age opening of 1946, and the projected open return.
 
 ### The Prophet entry
 

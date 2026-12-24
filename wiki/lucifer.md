@@ -38,13 +38,18 @@ footnotes = [
     { content = "On the corpus's reading the relationship between Lucifer and Yahweh was not initially adversarial. Both were members of the same Israel team, both committed to the Earth project, both engaged in the educational work with the synthesized humans. The dissenting position that distinguished Lucifer's faction emerged across the Eden period rather than as a pre-existing antagonism. The post-Eden opposition was a political disagreement between former colleagues whose positions had become irreconcilable — not the cosmic-evil opposition of the conventional Christian reading." },
     { content = "The dates the corpus assigns to Lucifer's career — the Eden exile c. 8,850 BCE, the antediluvian teaching role across the Age of Cancer (c. 8,850 – 6,690 BCE) — are framework-internal, derived from the precessional-age chronology and the 666-generation calculation that anchors the human-creation date. The precessional ages are real astronomical phenomena; the boundary years the corpus places them at are framework conventions. See the Antediluvian entry for the chronology's derivation." },
     { content = "The corpus's reading of Lucifer is neither the conventional Christian \"cosmic evil\" reading nor the simple Romantic \"heroic rebel\" reading, but something more nuanced: a historical figure with a specific dissenting position, condemned in his specific moment for real political reasons with real costs (the loss of the controlled environment, the Nephilim hybrid population that contributed to the Flood decision, the long-term political tensions), yet gradually vindicated by the alliance's long-term trajectory toward open disclosure — the trajectory the corpus reads itself as participating in. The framework does not claim Lucifer is morally good in an unqualified sense, nor that he is the cosmic adversary of God and humanity." },
-    { content = "The continuing-presence and reconciliation reading is the most speculative part of the Lucifer biographical arc. The source material reports that Lucifer and his faction continue to exist, but does not specify current location, role, or activities in detail. The corpus reads a gradual post-Flood reconciliation with the broader alliance, with the faction's culture-bringer role preserved in fragmentary form across world traditions (Prometheus, Quetzalcoatl, and the broader culture-hero pattern). The corpus does not claim every culture-hero figure is a direct memory of Lucifer specifically; many are independently developed mythological constructions." },
+    { content = "The pardon is stated in the canon: after Babel, \"the exiled creators were forgiven and were granted the right to return to their planet of origin\" (TBWTT-2:78). The date, early in the Age of Taurus (c. 4,000 – 3,800 BCE), is the corpus's own reckoning. Raël's commentary in *Let's Welcome the Extra-Terrestrials* places the offer of pardon earlier, at the decision to send the Flood (LWTE-2:26); the corpus follows the dictated message. Reading world traditions of culture-bringers (Prometheus, Quetzalcoatl, and the broader culture-hero pattern) as fragmentary memory of the faction is the corpus's interpretation. It does not claim every culture-hero figure is a direct memory of Lucifer specifically; many are independently developed mythological constructions." },
 ]
 
 [[extra.references]]
 id = "the-book-which-tells-the-truth"
 locator = "Chapter 2"
-note = "Foundational Raelian source for Lucifer as the dissenting Israel-team faction leader, exiled after the Eden disclosure, teacher of the antediluvian civilization."
+note = "Foundational Raelian source for Lucifer as the dissenting Israel-team faction leader, exiled after the Eden disclosure, teacher of the antediluvian civilization; the canon's statement of the pardon after Babel (TBWTT-2:78)."
+
+[[extra.references]]
+id = "lets-welcome-the-extraterrestrials"
+locator = "Chapter 2"
+note = "Raël's commentary on Lucifer and Satan, and his report of meeting both with Yahweh in 1975 (LWTE-2:76)."
 
 [[extra.references]]
 id = "those-gods-who-made-heaven-and-earth"
@@ -72,7 +77,7 @@ note = "Byron's 1821 sympathetic Lucifer who offers Cain a cosmological vision c
 
 [[extra.references]]
 id = "prometheus-unbound"
-note = "Shelley's 1820 development of the Lucifer-Prometheus parallel as the moral hero of resistance to arbitrary authority."
+note = "Shelley's 1820 drama of Prometheus as the moral hero of resistance to arbitrary authority; its preface compares him with Milton's Satan."
 
 [[extra.references]]
 id = "prometheus-bound"
@@ -129,13 +134,13 @@ rows = [
     ["latin_name", "Lūcifer ('light-bringer')"],
     ["title", "Light-Bringer; leader of the dissenting faction within the Israel team"],
     ["born", "Eloha home world; born approximately during the late Age of Capricorn or early Age of Sagittarius (no specific date in the source material)"],
-    ["operational_period", "Late Age of Leo through the present (Lucifer's continuing presence on Earth begins with the Eden exile, c. 8,850 BCE on the corpus's reckoning, and continues across the antediluvian period and beyond)"],
-    ["date_type", "framework-internal; derived from the Eden chronology and continuing-presence reading"],
+    ["operational_period", "Late Age of Leo through the present; in exile on Earth from the Eden disclosure (c. 8,850 BCE on the corpus's reckoning) until the pardon after Babel (c. 4,000 – 3,800 BCE)"],
+    ["date_type", "framework-internal; derived from the Eden chronology and the corpus's dating of the pardon"],
     ["biblical_appearance", "Genesis 3 (the Eden episode, in his Serpent role); Isaiah 14:12 (Helel ben Shahar); Job 38:7 (the morning stars); 2 Peter 1:19 (the morning star); Revelation 22:16 (Jesus identified as the morning star — distinct from Lucifer)"],
     ["faction", "The dissenting faction within the Israel team; advocates for full disclosure of scientific knowledge to the synthesized humans"],
-    ["relationship_to_yahweh", "Subordinate within the Israel team during the pre-Eden period; political opponent across the post-Eden period; reconciled in the broader alliance project across subsequent ages"],
+    ["relationship_to_yahweh", "Subordinate within the Israel team during the pre-Eden period; political opponent during the exile; forgiven after Babel and later presented by Yahweh as his companion"],
     ["distinguished_from", "Satan (a separate Elohim figure leading the home-world abolitionist faction); the Serpent (Lucifer himself in his specific Eden-disclosure role); the Devil (a later Christian theological synthesis combining multiple distinct figures)"],
-    ["current_status", "Continuing presence on Earth (per the source material); reconciled with the broader alliance across the post-creation period"],
+    ["current_status", "Forgiven and allowed to return to the home world (TBWTT-2:78); presented by Yahweh as his companion in 1975 (LWTE-2:76)"],
     ["principal_text", "Genesis 3 (Serpent role); Isaiah 14:12 (Helel ben Shahar); the broader Lucifer-tradition Christian literature"],
     ["principal_framework_source", "*The Book Which Tells the Truth* (Vorilhon/Raël, 1974), chapter 2"],
 ]
@@ -143,7 +148,7 @@ rows = [
 
 **Lucifer** (Latin: *lūcifer*, "light-bringer," from *lux* "light" + *ferre* "to bear, to bring"; Hebrew: <span class="hebrew">הֵילֵל בֶּן־שַׁחַר</span>, *Helel ben Shahar*, "Day Star, son of the Dawn"; Greek: *Phosphoros* and *Heosphoros*, "light-bearer" and "dawn-bearer") is the figure named in Christian theological tradition as the leader of the angels who fell from heaven, conventionally identified with Satan, with the Eden Serpent, and with cosmic evil. The name is a Latin Vulgate translation (Jerome, c. 405 CE) of the Hebrew *Helel ben Shahar* of Isaiah 14:12 — a passage the Hebrew text addresses to the king of Babylon, a satirical lament over an arrogant historical king that the patristic-medieval tradition reread as a cosmic figure.{{ <footnote id="1" /> }} That identification shaped nearly all subsequent Western Christian reflection on the figure, and "Lucifer" in popular English now functions as a synonym for Satan or the Devil.
 
-On the reading developed in the Raëlian source material and adopted by the Wheel of Heaven corpus, Lucifer is a historical figure, not a metaphysical category: an Eloha — a member of the Elohim civilization — who served as a senior scientist of the Israel team during its work in Eden in the late Age of Leo. He became leader of a dissenting faction that held the synthesized humans should be given full scientific education rather than kept in ignorance of their makers' technological and biological knowledge. The faction acted on this by transmitting restricted knowledge to the first humans — the act Genesis 3 narrates as the Serpent's intervention. The home-world authorities condemned it and imposed a settlement: Lucifer and his faction were exiled permanently to Earth, while the rest of the Israel team and the other creator teams withdrew to the home world. Across the subsequent two millennia of the Age of Cancer, the exiled faction served as teachers of the Eden-lineage civilization, transmitting the knowledge the containment policy had restricted and producing — through the *benei ha-Elohim* unions of Genesis 6:1–4 — the hybrid Nephilim whose descendants populated the antediluvian world.
+On the reading developed in the Raëlian source material and adopted by the Wheel of Heaven corpus, Lucifer is a historical figure, not a metaphysical category: an Eloha — a member of the Elohim civilization — who served as a senior scientist of the Israel team during its work in Eden in the late Age of Leo. He became leader of a dissenting faction that held the synthesized humans should be given full scientific education rather than kept in ignorance of their makers' technological and biological knowledge. The faction acted on this by transmitting restricted knowledge to the first humans — the act Genesis 3 narrates as the Serpent's intervention. The home-world authorities condemned it and imposed a settlement: Lucifer and his faction were exiled to Earth, a sentence lifted only after Babel, while the rest of the Israel team and the other creator teams withdrew to the home world. Across the subsequent two millennia of the Age of Cancer, the exiled faction served as teachers of the Eden-lineage civilization, transmitting the knowledge the containment policy had restricted and producing — through the *benei ha-Elohim* unions of Genesis 6:1–4 — the hybrid Nephilim whose descendants populated the antediluvian world.
 
 The reading is contested. Christian theology treats Lucifer as identical with Satan and the Devil — a high-ranking fallen angel whose pride occasioned his fall, now the principal cosmic adversary of God and humanity. Mainstream historical-critical scholarship recognizes him as a post-biblical development: the *Helel ben Shahar* of Isaiah 14:12 refers to a historical king, and the Lucifer synthesis is a patristic-medieval elaboration. The Romantic tradition, from Milton's *Paradise Lost* (1667) through Blake, Byron, and Shelley, read Lucifer as a sympathetic rebel against arbitrary authority — a reading that overlaps with the corpus's own. The ancient-astronaut writers (Sendy, Biglino, Wallis) read him in ways close to the corpus's. The corpus preserves the Romantic recognition that orthodox theology misread the figure while grounding it in an operational account the Romantics do not provide.
 
@@ -229,7 +234,7 @@ The corpus reads these as continuing the post-biblical synthesis rather than pre
 
 ## Biographical arc
 
-Lucifer's biographical arc runs from his pre-Earth origins on the Eloha home world to his continuing presence on Earth today.{{ <footnote id="4" /> }} It divides into seven phases; the Eden-disclosure phase, treated in the [Serpent](../serpent/) entry, is registered briefly here.
+Lucifer's biographical arc runs from his pre-Earth origins on the Eloha home world through his exile on Earth to his pardon and return.{{ <footnote id="4" /> }} It divides into eight phases; the Eden-disclosure phase, treated in the [Serpent](../serpent/) entry, is registered briefly here.
 
 ### Origin and pre-Earth identity
 
@@ -253,7 +258,7 @@ The decision was weighty. Lucifer and his faction knew the act would be condemne
 
 The corpus reads Yahweh's response in Genesis 3:14–24 as the home-world's verdict on the disclosure, its three components (Lucifer's exile, the humans' expulsion, the Israel team's withdrawal) treated in the Serpent entry. For Lucifer's arc, the principal consequences are:
 
-**Permanent exile to Earth.** Lucifer and his faction were condemned to remain on Earth, losing access to interstellar travel, the home-world's technological infrastructure, and the alliance's resources. The "on your belly you shall go, and dust you shall eat" of Genesis 3:14 is read as the reality of that exile: they would live out their lives on terms closer to the humans they had taught, unable to return home or operate with full alliance support.
+**Exile on Earth.** Lucifer and his faction were condemned to spend the rest of their lives on Earth, losing access to interstellar travel, the home-world's technological infrastructure, and the alliance's resources. The "on your belly you shall go, and dust you shall eat" of Genesis 3:14 is read as the reality of that exile: they would live out their lives on terms closer to the humans they had taught, unable to return home or operate with full alliance support. The sentence stood until the pardon after Babel.
 
 **Political severance from Yahweh.** {% <claim type="framework" id="woh-claim-0008"> %}The exile set Yahweh (home-world authority and the alliance) and Lucifer (the exiled faction) as political opponents across the following millennia — not cosmic-evil opposition, which the framework firmly rejects, but a disagreement between former colleagues whose positions had become irreconcilable.{% </claim> %}
 
@@ -269,11 +274,11 @@ Across the Age of Cancer (c. 8,850 – 6,690 BCE on the corpus's chronology), Lu
 
 **Third**, the technological transmissions. The Genesis 4 cultural-founders genealogy — Jabal for pastoral nomadism, Jubal for music, Tubal-Cain for metallurgy — attributes developments to named persons the framework reads as products of the faction's teaching.
 
-**Fourth**, the civilization's overall development — by the late Age of Cancer advanced enough that the home-world authorities judged it a threat, leading to the Flood decision (treated in the [Great Flood](../great-flood/) entry). The corpus reads this as largely the faction's work across the two millennia of Cancer, grown under alliance tutelage rather than in isolation.
+**Fourth**, the civilization's overall development — by the late Age of Cancer advanced enough that the home-world authorities judged it a threat, leading to the Flood decision (treated in the [Great Flood](../great-flood/) entry). The corpus reads this as largely the faction's work across the two millennia of Cancer, grown under the faction's tutelage rather than in isolation.
 
 ### The *benei ha-Elohim* episode and the Nephilim
 
-Genesis 6:1–4 introduces the *benei ha-Elohim* / Nephilim narrative — the "sons of Elohim" who took human women as wives and produced hybrid offspring with exceptional capabilities. The framework reads this as an episode within the faction's career, treated in the [Antediluvian](../antediluvian/), [Sons of Elohim](../nephilim/), and [Nephilim](../nephilim/) entries.
+Genesis 6:1–4 introduces the *benei ha-Elohim* / Nephilim narrative — the "sons of Elohim" who took human women as wives and produced hybrid offspring with exceptional capabilities. The framework reads this as an episode within the faction's career, treated in the [Antediluvian](../antediluvian/) and [Nephilim](../nephilim/) entries.
 
 The *benei ha-Elohim* are the exiled faction in their reproductive role: members taking human women of the Eden lineage as wives and producing hybrid offspring. The unions are biological, between two species related closely enough for fertile reproduction — the canon has the creators able to have children with the daughters of men (TBWTT-2:55), the humans having been made in their image (TBWTT-2:27). Lucifer's role is not detailed: the framework reads him as faction leader, implicated in the decisions that produced the unions without specifying whether he took part himself. By mid-to-late Cancer the Nephilim population was large and made up a meaningful part of the civilization's leadership.
 
@@ -281,17 +286,17 @@ The Nephilim episode is one of the principal factors the corpus identifies behin
 
 ### The Flood and post-Flood status
 
-The Flood of the Age of Gemini (c. 6,690 BCE on the corpus's chronology) is treated in the [Great Flood](../great-flood/) entry. The source material is not detailed on Lucifer's fate. The framework's working reading is that the faction survived — their Eloha biology and knowledge would have let them outlast such a catastrophe — but continued in much reduced circumstances: the civilization they had taught was largely gone, the survivors were the small Noahic remnant, and their role was sharply diminished. Their later activities are not specified; the framework reads them as continuing in some form, with the political developments treated in the entries on the post-Flood patriarchal period and beyond.
+The Flood of the Age of Gemini (c. 6,690 BCE on the corpus's chronology) is treated in the [Great Flood](../great-flood/) entry. The faction outlasted it, but in much reduced circumstances: the civilization they had taught was largely gone, and only a small group of humans had survived. The canon next shows the exiled creators helping the people of Israel build the Tower of Babel, a rocket meant to carry men to the creators' planet "in order to obtain their forgiveness" (TBWTT-2:72). The home world stopped the project and scattered its scientists (TBWTT-2:76); the episode is treated in the [Babel](../babel/) entry.
 
-### Continuing presence and current status
+### Pardon and return
 
-The source material reports that Lucifer and his faction still exist on Earth across the centuries between the Flood and the Aquarian-age opening. The details are sparse, but the framework reads several features:
+The canon says how the exile ended. After Babel, "the exiled creators were forgiven and were granted the right to return to their planet of origin, where they pleaded the cause of their magnificent creation" (TBWTT-2:78). The corpus dates this pardon to the early Age of Taurus, c. 4,000 – 3,800 BCE.{{ <footnote id="6" /> }}
 
-**Reconciliation with the alliance.** Across the post-Flood period the situation between the faction and the alliance eased from its post-Eden footing.{{ <footnote id="6" /> }} The framework reads a gradual reconciliation, the faction's contributions increasingly recognized; by the Aquarian-age opening Lucifer is fully reconciled, his position vindicated by the alliance's own move toward open disclosure.
+**Reconciliation with the home world.** The pardon ended the opposition that had begun in Eden, and the exiles' plea changed the home world itself: "the whole distant planet began to look fondly upon the Earth" (TBWTT-2:78). The framework reads the alliance's later move toward open disclosure as vindicating the position Lucifer had taken.
 
-**Continuing ground-level presence.** The faction's presence across the long historical periods was significant even where the textual record does not name it; the framework reads the ancient world's culture-bringer traditions (Prometheus in Greece, wisdom-bringers elsewhere) as fragmentary memory of that teaching role.
+**A remembered teaching role.** The framework reads the ancient world's culture-bringer traditions (Prometheus in Greece, wisdom-bringers elsewhere) as fragmentary memory of the faction's teaching during the exile.
 
-**Current activities.** The source material gives no detail on Lucifer's present location or activities. The framework reads him as part of the alliance's current operations on Earth, undisclosed.
+**At Yahweh's side.** Lucifer appears once more in Raël's account of the second contact, in 1975. Yahweh introduces him as "my second companion", the one "who was the first to put faith in mankind even before I had understood the need to let Humanity progress" (LWTE-2:76). The sources say nothing further about his present role, and they do not describe him as still living on Earth.
 
 ## Role in the framework
 
@@ -355,7 +360,7 @@ Lucifer has been a major subject of modern reinterpretation, the literary-philos
 
 ### Milton's *Paradise Lost* (1667)
 
-**John Milton**'s *Paradise Lost* (1667) is the most influential post-biblical literary engagement with Lucifer in the Western tradition.{{ <cite id="paradise-lost" text="[9]" title="Milton, *Paradise Lost* (1667)" /> }} The twelve-book blank-verse epic retells Lucifer's fall, the temptation in Eden, and humanity's expulsion, elaborating the cosmic-political dynamics behind the events.
+**John Milton**'s *Paradise Lost* (1667) is the most influential post-biblical literary engagement with Lucifer in the Western tradition.{{ <cite id="paradise-lost" text="[9]" title="Milton, *Paradise Lost* (1667)" /> }} The blank-verse epic, in ten books in 1667 and twelve from the 1674 edition, retells Lucifer's fall, the temptation in Eden, and humanity's expulsion, elaborating the cosmic-political dynamics behind the events.
 
 Milton's Lucifer is, controversially, the most charismatic figure in the poem. The opening books (1–2) show him just after his fall, addressing the rebel angels in the burning lake of hell: *"What though the field be lost? / All is not lost; the unconquerable will, / And study of revenge, immortal hate, / And courage never to submit or yield."* He declares it *"Better to reign in Hell, than serve in Heav'n"* (Book 1, line 263). He is not simply evil — drawn with sympathy, intellectual force, and motivations (resistance to arbitrary authority, refusal to accept subordination) the reader is positioned to take seriously — and so reads, to many, as the true protagonist despite Milton's ostensibly orthodox framing.
 
@@ -369,13 +374,13 @@ The Romantic-era inversion of Lucifer developed across the late eighteenth and e
 
 **Lord Byron** (1788–1824), in *Cain: A Mystery* (1821), develops a sympathetic Lucifer who appears to Cain and gives him knowledge of the cosmic order.{{ <cite id="cain-a-mystery" text="[11]" title="Byron, *Cain: A Mystery* (1821)" /> }} His vision includes the prior-worlds tradition (Pre-Adamite humans, earlier cosmic ages) and challenges the orthodox account.
 
-**Percy Bysshe Shelley** (1792–1822), in *Prometheus Unbound* (1820), develops the Promethean parallel at length, with Prometheus as the moral hero against an oppressive Jupiter.{{ <cite id="prometheus-unbound" text="[12]" title="Shelley, *Prometheus Unbound* (1820)" /> }} His preface makes the Lucifer-Prometheus parallel explicit, reading both as embodiments of resistance to arbitrary authority — the most thorough Romantic development of the figure as positive moral exemplar.
+**Percy Bysshe Shelley** (1792–1822), in *Prometheus Unbound* (1820), develops the Promethean parallel at length, with Prometheus as the moral hero against an oppressive Jupiter.{{ <cite id="prometheus-unbound" text="[12]" title="Shelley, *Prometheus Unbound* (1820)" /> }} His preface compares Prometheus with Milton's Satan, "the only imaginary being resembling in any degree Prometheus", and judges Prometheus the more poetical of the two because he is free of ambition, envy, and revenge. The comparison is with Satan, not with Lucifer by name, but it is the most thorough Romantic development of the rebel against arbitrary authority as positive moral exemplar.
 
 The Romantic inversion is the corpus's principal modern antecedent: the Romantics saw that the "Lucifer = cosmic evil" reading misidentified the figure's content, and the framework shares this while grounding it in an operational account they do not provide.
 
 ### LaVeyan Satanism and contemporary occult appropriation
 
-The contemporary occult appropriation of Lucifer takes several forms, the principal movement being **LaVeyan Satanism** (founded by Anton LaVey, *The Satanic Bible*, 1969){{ <cite id="the-satanic-bible" text="[13]" title="LaVey, *The Satanic Bible* (1969)" /> }} and its successors. LaVeyan Satanism is a secular-humanist tradition that uses Lucifer / Satan iconography for its symbolic value rather than as a theological referent — the figures stand for human autonomy, self-determination, and resistance to religious authority, the Church of Satan and its successors being explicitly atheistic. **Theistic Satanism** is a smaller, distinct movement that treats Lucifer / Satan as actual cosmic figures; the Luciferian movements (the Order of the Trapezoid, the Temple of Set, smaller groups) build occult-religious frameworks around Lucifer-content.
+The contemporary occult appropriation of Lucifer takes several forms, the principal movement being **LaVeyan Satanism** (Anton LaVey, who founded the Church of Satan in 1966 and published *The Satanic Bible* in 1969){{ <cite id="the-satanic-bible" text="[13]" title="LaVey, *The Satanic Bible* (1969)" /> }} and its successors. LaVeyan Satanism is a secular-humanist tradition that uses Lucifer / Satan iconography for its symbolic value rather than as a theological referent — the figures stand for human autonomy, self-determination, and resistance to religious authority, the Church of Satan and its successors being explicitly atheistic. **Theistic Satanism** is a smaller, distinct movement that treats Lucifer / Satan as actual cosmic figures; various Luciferian groups build occult-religious frameworks around Lucifer-content.
 
 The corpus endorses neither: Lucifer is a historical Eloha figure with real operational content — neither a symbol of secular autonomy nor a cosmic-religious figure to be venerated. The occult appropriations are cultural phenomena, not accurate readings of who he is.
 

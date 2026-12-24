@@ -40,7 +40,7 @@ rows = [
     ["buddhist_devils", "תוקפנות כלפי בני אדם אחרים; תוקפנות כלפי הטבע"],
     ["buddhist_awakening", "תור זהב של ציוויליזציה שבה המדע משרת את העם"],
     ["swastika_connection", "צלב הקרס נקרא כסמל המחזור שנשמר במסורות השונות (נדון בערך צלב הקרס)"],
-    ["distinguished_from", "סמסרה אסכטולוגית־אישית (הקריאה ההודית המסורתית של גלגול נשמות); תור הזהב (החיים שמניבה יציאה מוצלחת מן המחזור); האפוקליפסה (סף הדלי המסוים מ־1945 ואילך)"],
+    ["distinguished_from", "סמסרה אסכטולוגית־אישית (הקריאה ההודית המסורתית של גלגול נשמות); תור הזהב (החיים שמניבה יציאה מוצלחת מן המחזור); האפוקליפסה (סף הדלי המסוים, שנחצה בפיצוצים האטומיים של 1945)"],
     ["parallel_traditions", "Hindu saṃsāra (Vedic, Upanishadic, Vedantic engagement); Jain karma-cycle; Sikh cycle-content; Greek-Stoic eternal recurrence; Nietzschean eternal return; Mayan Long Count cycles; Norse Ragnarök-regeneration; Chinese cyclical traditions; various indigenous cyclical traditions"],
     ["status_in_framework", "מושג יסוד קוסמולוגי־מחזורי; הדפוס הקוסמי שניווט מוצלח בעידן הדלי שובר; משולב במסגרות של תור הזהב, האפוקליפסה, השרשרת הקוסמית והתחרות הקוסמית"],
 ]

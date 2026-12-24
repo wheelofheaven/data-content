@@ -396,8 +396,8 @@ Bei der {% <wiki slug="great-flood"> %}Sintflut{% </wiki> %} kommen sich die bei
 Arten am nächsten, und der Punkt verlangt Genauigkeit, weil sich die Distanz
 hier leicht übertreiben lässt. Die Sintflut des Kanons war kein Jahr Regen. Sie
 war ein Atomschlag, vom Heimatplaneten der Elohim angeordnet, um alles zu
-beenden, was die Schöpfer auf der Erde gemacht hatten, und das dritte Buch
-des Kanons sagt, in einem signierten Essay des raëlianischen Guides und
+beenden, was die Schöpfer auf der Erde gemacht hatten, und Raëls drittes
+Buch sagt, in einem signierten Essay des raëlianischen Guides und
 Chemieingenieurs Marcel Terrusse, ausdrücklich, dass sie das Gestein neu
 schrieb. Der einzige
 {% <wiki slug="pangaea"> %}Kontinent{% </wiki> %}, den die Schöpfer vom Meeresgrund

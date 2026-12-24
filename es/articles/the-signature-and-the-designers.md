@@ -387,7 +387,7 @@ El {% <wiki slug="great-flood"> %}Diluvio{% </wiki> %} es donde las dos especies
 más se acercan, y el punto exige exactitud, porque aquí es fácil exagerar la
 distancia. El Diluvio del canon no fue un año de lluvia. Fue un ataque nuclear,
 ordenado desde el planeta natal de los Elohim para acabar con todo lo que los
-creadores habían hecho en la Tierra, y el tercer libro del canon, en un ensayo
+creadores habían hecho en la Tierra, y el tercer libro de Raël, en un ensayo
 firmado por el guía raeliano e ingeniero químico Marcel Terrusse, es explícito
 en que reescribió las rocas. El único {% <wiki slug="pangaea"> %}continente{% </wiki> %} que los
 creadores habían levantado del fondo marino fue quebrado por las explosiones,

@@ -39,7 +39,7 @@ rows = [
     ["buddhist_devils", "Aggressivität gegenüber den Mitmenschen; Aggressivität gegenüber der Natur"],
     ["buddhist_awakening", "Ein Goldenes Zeitalter der Zivilisation, in dem die Wissenschaft den Menschen dient"],
     ["swastika_connection", "Die Swastika, gelesen als das über die Traditionen hinweg bewahrte Symbol des Zyklus (behandelt im Eintrag Swastika)"],
-    ["distinguished_from", "Das individuell-eschatologische saṃsāra (die traditionelle indische Lesart der Seelenwanderung); das Goldene Zeitalter (das Leben, das ein gelungenes Entrinnen aus dem Zyklus hervorbringt); die Apokalypse (die konkrete Wassermann-Schwelle ab 1945)"],
+    ["distinguished_from", "Das individuell-eschatologische saṃsāra (die traditionelle indische Lesart der Seelenwanderung); das Goldene Zeitalter (das Leben, das ein gelungenes Entrinnen aus dem Zyklus hervorbringt); die Apokalypse (die konkrete Wassermann-Schwelle, überschritten mit den Atomexplosionen von 1945)"],
     ["parallel_traditions", "Hindu saṃsāra (Vedic, Upanishadic, Vedantic engagement); Jain karma-cycle; Sikh cycle-content; Greek-Stoic eternal recurrence; Nietzschean eternal return; Mayan Long Count cycles; Norse Ragnarök-regeneration; Chinese cyclical traditions; various indigenous cyclical traditions"],
     ["status_in_framework", "Grundlegendes kosmologisch-zyklisches Konzept; das kosmische Muster, das ein gelungener Weg durch das Wassermann-Zeitalter durchbricht; verknüpft mit den Rahmen von Goldenem Zeitalter, Apokalypse, Kosmischer Kette und Kosmischem Wettbewerb"],
 ]

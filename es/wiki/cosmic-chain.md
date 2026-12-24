@@ -31,17 +31,17 @@ see_also = [
 
 footnotes = [
     { content = "La cadena cósmica como marco sistemático es una construcción del corpus que va más allá del material de fuente. La fuente raeliana proporciona la premisa básica en una sola afirmación directa — «Los Elohim fueron creados por gente de otro planeta, que había sido creada por otra gente venida de otro planeta, y así sucesivamente hasta el Infinito» — y rechaza la pregunta del «primer creador», pero no desarrolla el marco sistemático (la integración con la competencia cósmica, la lectura del Padrenuestro, el ciclo de siete etapas, la trayectoria proyectada hacia adelante) que el corpus articula. El corpus es explícito en que esto es desarrollo interpretativo, no contenido directo de la fuente." },
-    { content = "La posición del «ningún primer creador» rechaza la presuposición de la pregunta teológica occidental convencional («¿quién creó al primer creador?») por no corresponder a la estructura de la realidad subyacente — el corpus emplea la analogía «¿qué hay al norte del Polo Norte?». La posición diverge de las principales tradiciones monoteístas occidentales (que postulan una *causa prima* increada), mientras que se solapa con las cosmologías orientales de ciclos sin comienzo (el saṃsāra budista sin comienzo, los ciclos temporales jainistas sin principio ni fin, los ciclos hindúes de yuga y kalpa, la recurrencia eterna estoica). El corpus no afirma que el marco esté probado; lo registra como una posición cosmológica distintiva, coherente con el encuadre explícito de la fuente." },
-    { content = "Las fechas que el corpus asigna al descubrimiento de la era de Aries (h. 2160–1200 a. e. c.) son internas al marco, derivadas de la cronología de las eras precesionales. Las eras precesionales son fenómenos astronómicos reales; los años límite son convenciones del marco. La fuente no especifica qué evidencia convenció a los Elohim de su propia condición de creados — solo la consecuencia (el giro de política del contacto directo al indirecto)." },
+    { content = "La posición del «ningún primer creador» rechaza la presuposición de la pregunta teológica occidental convencional («¿quién creó al primer creador?») por no corresponder a la estructura de la realidad subyacente — el corpus emplea la analogía «¿qué hay al norte del Polo Norte?». La posición diverge de las principales tradiciones monoteístas occidentales (que postulan una *causa prima* increada), mientras que se solapa con las cosmologías orientales de ciclos sin comienzo (el saṃsāra budista sin comienzo, los ciclos temporales jainistas sin principio ni fin, los ciclos hindúes de yuga y kalpa) y, en Occidente, con la recurrencia eterna estoica. El corpus no afirma que el marco esté probado; lo registra como una posición cosmológica distintiva, coherente con el encuadre explícito de la fuente." },
+    { content = "Las fechas que el corpus asigna al descubrimiento de la era de Aries (h. 2160–1200 a. e. c.) son internas al marco, derivadas de la cronología de las eras precesionales. Las eras precesionales son fenómenos astronómicos reales; los años límite son convenciones del marco. El intervalo abarca la parte de la era de Aries (h. 2370–210 a. e. c.) en la que el corpus sitúa el descubrimiento. La fuente solo dice que se produjo «a la luz de nuestra creación y de su evolución» (TBWTT-5:58) y no describe ninguna prueba concreta." },
     { content = "La lectura que el marco hace de «hágase tu voluntad, así en la tierra como en el cielo» (Mateo 6:10) del Padrenuestro, como enunciado comprimido de la estructura cíclica — siendo el cielo la civilización creadora que ya ha atravesado las etapas de desarrollo de la Tierra, y la tierra la civilización que actualmente las recorre — va más allá de la interpretación cristiana estándar (una petición por la soberanía divina sobre la tierra). El corpus registra esta distinción con honestidad: la lectura de cadena cósmica es el encuadre explícito de la fuente, no una afirmación sobre la intención autoral original del texto evangélico." },
-    { content = "La posición del marco respecto a «Dios» es doble. Si por «Dios» se entiende el cosmos infinito mismo, entonces Dios existe — pero es impersonal, no interviene, no es destinatario de oración y es «infinitamente indiferente» a los acontecimientos en cualquier escala particular. Si por «Dios» se entiende un creador personal que se preocupa por la humanidad, entonces tales seres existen — los Elohim, nuestros creadores específicos — pero no son Dios en el sentido teológico tradicional: son seres avanzados de nuestra propia especie, ellos mismos creados, que operan ellos mismos dentro del cosmos infinito mayor. Ninguno de los dos sentidos da la deidad personal increada y omnipotente del monoteísmo occidental convencional." },
+    { content = "La posición del marco respecto a «Dios» es doble. Si por «Dios» se entiende el cosmos infinito mismo, entonces Dios existe — pero es impersonal, no interviene, no es destinatario de oración y es «infinitamente indiferente» (LWTE-1:44) a los acontecimientos en cualquier escala particular. Si por «Dios» se entiende un creador personal que se preocupa por la humanidad, entonces tales seres existen — los Elohim, nuestros creadores específicos — pero no son Dios en el sentido teológico tradicional: son seres avanzados de nuestra propia especie, ellos mismos creados, que operan ellos mismos dentro del cosmos infinito mayor. Ninguno de los dos sentidos da la deidad personal increada y omnipotente del monoteísmo occidental convencional." },
     { content = "El corpus lee la recurrencia transcultural de cosmologías de ciclos sin comienzo y de mundos sucesivos (la *ekpyrosis* estoica, los yuga/kalpa hindúes, el kalpa budista, los ciclos temporales jainistas, las eras del mundo mesoamericanas y las cosmologías científicas contemporáneas cíclicas y de multiverso de Steinhardt-Turok, Penrose, Linde y Vilenkin) como una convergencia notable sobre la estructura recursiva de la cadena. El corpus no afirma que estas tradiciones sean recuerdos directos de la cadena cósmica; registra la convergencia como coherente con el marco, reconociendo a la vez que la cosmología cíclica puede surgir de modo independiente a partir de la observación de los ciclos naturales." },
 ]
 
 [[extra.references]]
-id = "extraterrestrials-took-me-to-their-planet"
-locator = "«Ni Dios ni alma»"
-note = "Segunda obra de Vorilhon (1975) — la principal afirmación de la cadena en el material de fuente («y así sucesivamente hasta el Infinito»), el rechazo de la pregunta del «primer creador» y la lectura del Padrenuestro."
+id = "lets-welcome-the-extraterrestrials"
+locator = "Capítulo 1, «Ni Dios ni alma» y «¿Quién creó al creador de los creadores?» (LWTE-1:61–94)"
+note = "Tercera obra de Vorilhon (1979) — la principal afirmación de la cadena en el material de fuente («y así sucesivamente hasta el Infinito», LWTE-1:93) y el rechazo de la pregunta del «primer creador»."
 
 [[extra.references]]
 id = "the-book-which-tells-the-truth"
@@ -136,6 +136,26 @@ id = "carrasco-religions-mesoamerica"
 note = "Carrasco sobre la cosmología mesoamericana de las eras del mundo sucesivas."
 
 [[extra.references]]
+id = "bhagavad-gita"
+note = "El marco de los ciclos cósmicos de la tradición hindú: días y noches de Brahma, disolución y renovación."
+
+[[extra.references]]
+id = "doniger-hindu-myths"
+note = "La antología de Doniger de mitos hindúes de la creación y de los ciclos."
+
+[[extra.references]]
+id = "tedlock-popol-vuh"
+note = "La traducción de Tedlock del Popol Vuh maya, con sus creaciones sucesivas."
+
+[[extra.references]]
+id = "poetic-edda"
+note = "La Völuspá sobre el Ragnarök y la renovación del mundo."
+
+[[extra.references]]
+id = "lindow-norse-mythology"
+note = "La obra de consulta de Lindow, para el Ragnarök y el mundo renovado."
+
+[[extra.references]]
 id = "hannah-greek-roman-calendars"
 note = "Hannah sobre los conceptos clásicos del tiempo cíclico, incluido el Gran Año."
 
@@ -154,7 +174,7 @@ rows = [
     ["distinguished_from", "El marco de la competencia cósmica (la fase específica de evaluación); el marco de las eras precesionales (la posición cronológica específica de la Tierra); el proyecto de la Tierra en concreto (la obra específica de la alianza en la Tierra); el cosmos infinito más amplio (la estructura cosmológica mayor dentro de la cual opera la cadena)"],
     ["status_in_source_material", "Parcial; la fuente raeliana enuncia explícitamente la premisa básica («los Elohim fueron creados por gente de otro planeta, que había sido creada por otra gente venida de otro planeta, y así sucesivamente hasta el Infinito»), pero no desarrolla el marco sistemático de la cadena cósmica que el corpus articula"],
     ["principal_text", "Mateo 6:10 (el Padrenuestro); diversos pasajes del material de fuente raeliano sobre la cadena de creadores y el rechazo de la pregunta del «primer creador»"],
-    ["principal_framework_source", "*Los extraterrestres me llevaron a su planeta* (Vorilhon/Raël, 1975), «Ni Dios ni alma»; *El libro que dice la verdad* (1974), diversos pasajes"],
+    ["principal_framework_source", "*Acojamos a los extraterrestres* (Vorilhon/Raël, 1979), capítulo 1; *El libro que dice la verdad* (1974), diversos pasajes"],
 ]
 +++
 
@@ -164,7 +184,7 @@ El marco integra varias hebras del material de fuente. La fuente raeliana propor
 
 La cadena cósmica es el marco cosmológico más amplio de cuantos emplea el corpus. Es más amplio que la competencia cósmica (la fase de evaluación en la que una civilización creadora valora a sus humanidades creadas para la cualificación de herencia), que el marco de las eras precesionales (la posición cronológica de la Tierra dentro de la cadena) y que el proyecto de la Tierra (la obra de la alianza en la Tierra): cada uno de ellos opera dentro de la cadena como un aspecto de un patrón mayor. Sus rasgos distintivos son su infinitud en ambas direcciones temporales; su estructura cíclico-recursiva (cada ciclo repite la misma forma de creación, desarrollo y paso a creador); sus implicaciones teológicas (el rechazo de la pregunta del «primer creador», el reencuadre de «Dios», la posición sobre el papel cósmico de la humanidad); y su integración con el marco más amplio de Wheel of Heaven, puesto que la competencia cósmica, la signatura doble, los desarrollos de la era de Acuario y la embajada operan todos dentro de ella.
 
-La lectura es construcción interpretativa.{{ <footnote id="1" /> }} La fuente raeliana proporciona directamente la premisa básica{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[1]" title="Vorilhon (Raël), *Los extraterrestres me llevaron a su planeta* (1975), «Ni Dios ni alma» — «y así sucesivamente hasta el Infinito»" /> }}, pero no desarrolla el marco sistemático que el corpus articula: la integración con la competencia cósmica, la lectura del Padrenuestro, el examen de las implicaciones epistemológicas y teológicas de la cadena y la proyección de la trayectoria futura de la Tierra. En las cuestiones más amplias que el marco toca, el pensamiento dominante tiene su propio y largo desarrollo: la infinitud cósmica, desde *De l'infinito universo et mondi* (1584) de Bruno{{ <cite id="bruno-infinite-universe" text="[2]" title="Bruno, *Sobre el infinito universo y los mundos* (1584)" /> }} hasta la cosmología contemporánea del multiverso; la reflexión teológica sobre la creación y la eternidad divina, frente a la cual la posición del «ningún primer creador» de la cadena diverge de las tradiciones occidentales, pero concuerda con los marcos orientales de ciclos sin comienzo; y la tradición de la panspermia, en la que la hipótesis de panspermia dirigida de Crick y Orgel (1973){{ <cite id="crick-orgel-directed-panspermia" text="[3]" title="Crick y Orgel, «Directed Panspermia» (Icarus, 1973)" /> }} se solapa con la premisa de creación dirigida de la cadena. Lo distintivo de la lectura del corpus es su articulación recursivo-cíclica y su integración con la historia operativa del marco de Wheel of Heaven.
+La lectura es construcción interpretativa.{{ <footnote id="1" /> }} La fuente raeliana proporciona directamente la premisa básica{{ <cite id="lets-welcome-the-extraterrestrials" text="[1]" title="Vorilhon (Raël), *Acojamos a los extraterrestres* (1979), «¿Quién creó al creador de los creadores?» — «y así sucesivamente hasta el Infinito»" /> }}, pero no desarrolla el marco sistemático que el corpus articula: la integración con la competencia cósmica, la lectura del Padrenuestro, el examen de las implicaciones epistemológicas y teológicas de la cadena y la proyección de la trayectoria futura de la Tierra. En las cuestiones más amplias que el marco toca, el pensamiento dominante tiene su propio y largo desarrollo: la infinitud cósmica, desde *De l'infinito universo et mondi* (1584) de Bruno{{ <cite id="bruno-infinite-universe" text="[2]" title="Bruno, *Sobre el infinito universo y los mundos* (1584)" /> }} hasta la cosmología contemporánea del multiverso; la reflexión teológica sobre la creación y la eternidad divina, frente a la cual la posición del «ningún primer creador» de la cadena diverge de las tradiciones occidentales, pero concuerda con los marcos orientales de ciclos sin comienzo; y la tradición de la panspermia, en la que la hipótesis de panspermia dirigida de Crick y Orgel (1973){{ <cite id="crick-orgel-directed-panspermia" text="[3]" title="Crick y Orgel, «Directed Panspermia» (Icarus, 1973)" /> }} se solapa con la premisa de creación dirigida de la cadena. Lo distintivo de la lectura del corpus es su articulación recursivo-cíclica y su integración con la historia operativa del marco de Wheel of Heaven.
 
 ## Etimología y denominación
 
@@ -234,7 +254,7 @@ El material de fuente primaria del marco es un conjunto de pasajes raelianos sob
 
 ### La afirmación fundamental del material de fuente
 
-La principal afirmación de la fuente raeliana aparece en *Los extraterrestres me llevaron a su planeta* (1975), en «Ni Dios ni alma»:
+La principal afirmación de la fuente raeliana aparece en *Acojamos a los extraterrestres* (1979), bajo el epígrafe «¿Quién creó al creador de los creadores?» (LWTE-1:93):
 
 > *«Los Elohim fueron creados por gente de otro planeta, que había sido creada por otra gente venida de otro planeta, y así sucesivamente hasta el Infinito.»*
 
@@ -319,7 +339,7 @@ El marco integra las hebras de la fuente en un relato coherente.
 
 ### La integración con el descubrimiento de Aries
 
-El origen operativo de la cadena es el descubrimiento de la era de Aries (h. 2160–1200 a. e. c.), cuando los Elohim reconocieron que ellos mismos habían sido creados.{{ <footnote id="3" /> }} La fuente no especifica qué evidencia lo estableció, solo la consecuencia: la autocomprensión de los Elohim se transformó, y con ella su política hacia las humanidades que habían creado.
+El origen operativo de la cadena es el descubrimiento de la era de Aries (h. 2160–1200 a. e. c.), cuando los Elohim reconocieron que ellos mismos habían sido creados.{{ <footnote id="3" /> }} La fuente dice que descubrieron sus orígenes «a la luz de nuestra creación y de su evolución» (TBWTT-5:58){{ <cite id="the-book-which-tells-the-truth" text="[6]" title="Vorilhon (Raël), *El libro que dice la verdad* (1974), cap. 5 — cómo descubrieron los Elohim sus propios orígenes" /> }} y no da más detalles. La consecuencia fue que la autocomprensión de los Elohim se transformó, y con ella su política hacia las humanidades que habían creado.
 
 El descubrimiento produjo varios cambios operativos:
 
@@ -363,7 +383,7 @@ La cadena opera dentro de un cosmos infinito:
 - **Infinitud en el tiempo** — sin comienzo ni fin; con ciclos a lo largo del tiempo cósmico, sin origen ni terminación
 - **Jerarquía infinita de escalas** — civilizaciones en toda escala, desde lo infinitamente pequeño hasta lo infinitamente grande, cada una en gran medida ignorante de las demás
 
-**Sobre «Dios».** Si por «Dios» se entiende el cosmos infinito mismo, entonces Dios existe, pero es impersonal, no interviene, no recibe oración alguna y es «infinitamente indiferente» a los acontecimientos de cualquier escala. Si por «Dios» se entiende un creador personal que se preocupa por la humanidad, entonces tales seres existen — los Elohim, nuestros creadores —, pero no son Dios en el sentido tradicional: son seres avanzados de nuestra propia especie, creados ellos mismos y situados ellos mismos dentro del cosmos infinito.{{ <footnote id="5" /> }}
+**Sobre «Dios».** Si por «Dios» se entiende el cosmos infinito mismo, entonces Dios existe, pero es impersonal, no interviene, no recibe oración alguna y es «infinitamente indiferente» (LWTE-1:44) a los acontecimientos de cualquier escala. Si por «Dios» se entiende un creador personal que se preocupa por la humanidad, entonces tales seres existen — los Elohim, nuestros creadores —, pero no son Dios en el sentido tradicional: son seres avanzados de nuestra propia especie, creados ellos mismos y situados ellos mismos dentro del cosmos infinito.{{ <footnote id="5" /> }}
 
 La cadena es un rasgo del cosmos infinito, no el cosmos mismo: el cosmos infinito contiene la cadena, junto con otros rasgos que el marco no desarrolla, y no es idéntico a ella.
 
@@ -417,7 +437,7 @@ El panorama reinterpretativo moderno del marco comprende varias corrientes.
 
 ### Las cuestiones de la cosmología dominante sobre el universo infinito
 
-*De l'infinito universo et mondi* (1584) de Bruno argumentó a favor de un universo infinito con infinitos mundos habitados y le costó la vida en 1600; Bruno es el principal antecedente de la temprana Edad Moderna de la discusión contemporánea. Kant, en la *Crítica de la razón pura* (1781), situó la pregunta de si el universo es finito o infinito entre las antinomias, y argumentó que la razón pura no puede resolverla por sí sola, puesto que ambas respuestas generan contradicciones.{{ <cite id="kant-critique-pure-reason" text="[10]" title="Kant, *Crítica de la razón pura* (1781) — las antinomias sobre la infinitud cósmica" /> }} La cosmología contemporánea del multiverso (Linde, Vilenkin, Tegmark) desarrolla la cuestión científicamente, mediante modelos de inflación eterna (nuestro universo como una región de un multiverso mayor), modelos del paisaje de la teoría de cuerdas (constantes físicas que varían de una región a otra) y la mecánica cuántica de los muchos mundos. La hipótesis del universo matemático de Tegmark (*Nuestro universo matemático*, 2014) sostiene que todos los universos matemáticamente consistentes son físicamente reales.{{ <cite id="tegmark-mathematical-universe" text="[11]" title="Tegmark, *Nuestro universo matemático* (2014)" /> }}{{ <cite id="vilenkin-many-worlds-in-one" text="[12]" title="Vilenkin, *Muchos mundos en uno* (2006)" /> }}{{ <cite id="linde-inflation-quantum-cosmology" text="[13]" title="Linde, *Inflación y cosmología cuántica* (1990)" /> }} La cadena no contradice la cosmología observacional, a la vez que va más allá de ella con su contenido civilizacional-recursivo.
+*De l'infinito universo et mondi* (1584) de Bruno argumentó a favor de un universo infinito con infinitos mundos habitados, una de las doctrinas que contribuyeron a su ejecución en 1600; Bruno es el principal antecedente de la temprana Edad Moderna de la discusión contemporánea. Kant, en la *Crítica de la razón pura* (1781), situó la pregunta de si el universo es finito o infinito entre las antinomias, y argumentó que la razón pura no puede resolverla por sí sola, puesto que ambas respuestas generan contradicciones.{{ <cite id="kant-critique-pure-reason" text="[10]" title="Kant, *Crítica de la razón pura* (1781) — las antinomias sobre la infinitud cósmica" /> }} La cosmología contemporánea del multiverso (Linde, Vilenkin, Tegmark) desarrolla la cuestión científicamente, mediante modelos de inflación eterna (nuestro universo como una región de un multiverso mayor), modelos del paisaje de la teoría de cuerdas (constantes físicas que varían de una región a otra) y la mecánica cuántica de los muchos mundos. La hipótesis del universo matemático de Tegmark (*Nuestro universo matemático*, 2014) sostiene que todos los universos matemáticamente consistentes son físicamente reales.{{ <cite id="tegmark-mathematical-universe" text="[11]" title="Tegmark, *Nuestro universo matemático* (2014)" /> }}{{ <cite id="vilenkin-many-worlds-in-one" text="[12]" title="Vilenkin, *Muchos mundos en uno* (2006)" /> }}{{ <cite id="linde-inflation-quantum-cosmology" text="[13]" title="Linde, *Inflación y cosmología cuántica* (1990)" /> }} La cadena no contradice la cosmología observacional, a la vez que va más allá de ella con su contenido civilizacional-recursivo.
 
 ### El debate entre el estado estacionario y el Big Bang
 

@@ -135,7 +135,7 @@ rows = [
     ["biblical_appearance", "Genesis 3:1–15 (the Eden episode); echoes in Numbers 21 (the bronze serpent) and Revelation 12:9 ('that ancient serpent'); Isaiah 27:1's Leviathan shares the naḥash vocabulary but is a figure of distinct lineage"],
     ["faction_leader", "Lucifer (so identified in the broader corpus from later patristic-tradition naming)"],
     ["distinguished_from", "Satan (a separate Elohim figure); Lucifer (the same actors in their broader career); Leviathan (a chaos-serpent of distinct mythological lineage); the Devil (a later Christian theological synthesis)"],
-    ["current_status", "The Lucifer faction continues to exist; their broader career extends beyond the Eden episode through the antediluvian period and beyond"],
+    ["current_status", "Forgiven after Babel and allowed to return to the home world (TBWTT-2:78); their broader career runs from the Eden episode through the antediluvian period to that pardon"],
     ["principal_text", "Genesis 3:1–15"],
     ["principal_framework_source", "*The Book Which Tells the Truth* (Vorilhon/Raël, 1974), chapter 2"],
 ]
@@ -243,11 +243,11 @@ The Serpent's specific role in the Genesis 3 narrative — engaging the woman in
 
 Yahweh's response in Genesis 3:14–24 is read by the corpus as the home world's political verdict on the disclosure. The verdict has three components.
 
-First, the Serpent (the dissenting faction) is condemned to remain on Earth in exile — the act narrated as "on your belly you shall go, and dust you shall eat all the days of your life." The corpus reads this as the loss of the faction's access to interstellar travel and to the technological apparatus that had previously distinguished them from the humans. The faction would no longer be able to return to the home world; their lives would be lived out on Earth on terms substantially closer to the humans they had taught.
+First, the Serpent (the dissenting faction) is condemned to remain on Earth in exile — the act narrated as "on your belly you shall go, and dust you shall eat all the days of your life." The corpus reads this as the loss of the faction's access to interstellar travel and to the technological apparatus that had previously distinguished them from the humans. The faction would no longer be able to return to the home world; their lives would be lived out on Earth on terms substantially closer to the humans they had taught. The sentence was lifted only after Babel, when the exiled creators "were forgiven and were granted the right to return to their planet of origin" (TBWTT-2:78).
 
 Second, the woman and the human are expelled from the garden — removed from the controlled environment of the Eden installation and placed in the broader Eden region, required to subsist by their own labor on land that had not been specifically prepared for them. This expulsion is read as the operational consequence of the political settlement: the humans now possessed the prohibited knowledge, and the protective-controlled-environment policy could no longer be maintained.
 
-Third, the rest of the Israel team — the team members who had not joined the dissenting faction — was withdrawn from Earth back to the home world. The post-Eden Earth contained the human population (now with substantial scientific knowledge) and the small permanent Elohim presence of the exiled Lucifer faction (the Serpent in their disclosure role; the Lucifer faction in their broader career), with the rest of the alliance operating from a distance.
+Third, the rest of the Israel team — the team members who had not joined the dissenting faction — was withdrawn from Earth back to the home world. The post-Eden Earth contained the human population (now with substantial scientific knowledge) and the small remaining Elohim presence of the exiled Lucifer faction (the Serpent in their disclosure role; the Lucifer faction in their broader career), with the rest of the alliance operating from a distance.
 
 The "enmity between your seed and her seed" of Genesis 3:15 is read as the long-term political-relational consequence of this settlement: the exiled faction and the lineage descended from the first humans would have a complicated and sometimes oppositional relationship across the subsequent generations. The faction's continuing teaching of the human population through the antediluvian period (treated in the [Antediluvian](../antediluvian/) and [Lucifer](../lucifer/) entries) is the positive side of this relationship; the various conflicts and antagonisms across the period are the negative side.
 

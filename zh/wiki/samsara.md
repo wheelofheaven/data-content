@@ -39,7 +39,7 @@ rows = [
     ["buddhist_devils", "对同胞的攻击性；对自然的攻击性"],
     ["buddhist_awakening", "科学为民众服务的文明黄金时代"],
     ["swastika_connection", "卐字被解读为跨传统保存下来的循环符号（见「卐字」条目）"],
-    ["distinguished_from", "个体末世论意义上的 saṃsāra（传统印度的灵魂轮回解读）；黄金时代（成功脱离循环所带来的生活）；启示（1945 年起特定的水瓶座门槛）"],
+    ["distinguished_from", "个体末世论意义上的 saṃsāra（传统印度的灵魂轮回解读）；黄金时代（成功脱离循环所带来的生活）；启示（特定的水瓶座门槛，随 1945 年的原子爆炸而跨越）"],
     ["parallel_traditions", "Hindu saṃsāra (Vedic, Upanishadic, Vedantic engagement); Jain karma-cycle; Sikh cycle-content; Greek-Stoic eternal recurrence; Nietzschean eternal return; Mayan Long Count cycles; Norse Ragnarök-regeneration; Chinese cyclical traditions; various indigenous cyclical traditions"],
     ["status_in_framework", "基础性的宇宙论—循环概念；成功驾驭水瓶座时代便能打破的宇宙模式；与黄金时代、启示、宇宙之链和宇宙竞争等框架相整合"],
 ]
