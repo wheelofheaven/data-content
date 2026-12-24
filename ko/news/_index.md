@@ -1,6 +1,6 @@
 +++
 title = "뉴스룸"
-description = "Wheel of Heaven 정전(正典)의 관점에서 현재의 사건을 읽는 시간에 닻을 내린 디스패치 — 발견, 발표, 기념일, 그리고 엘로힘 가설의 각도에서 본 문화적 순간들."
+description = "이 탐구와 관련된 현재의 사건을 다루는, 날짜가 명시된 디스패치."
 template = "news-section.html"
 sort_by = "date"
 generate_feeds = true

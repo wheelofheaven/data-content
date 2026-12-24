@@ -1,6 +1,6 @@
 +++
 title = "Sala de prensa"
-description = "Despachos anclados en el tiempo que leen la actualidad a través del corpus de Wheel of Heaven: descubrimientos, anuncios, aniversarios y momentos culturales vistos desde la hipótesis Elohim."
+description = "Despachos fechados sobre acontecimientos actuales que atañen a la investigación."
 template = "news-section.html"
 sort_by = "date"
 generate_feeds = true

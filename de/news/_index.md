@@ -1,6 +1,6 @@
 +++
 title = "Newsroom"
-description = "Zeitlich verankerte Dispatches, die aktuelle Ereignisse durch den Wheel-of-Heaven-Korpus lesen — Entdeckungen, Ankündigungen, Jahrestage und kulturelle Momente aus Sicht der Elohim-Hypothese."
+description = "Datierte Dispatches zu aktuellen Ereignissen, die die Untersuchung berühren."
 template = "news-section.html"
 sort_by = "date"
 generate_feeds = true

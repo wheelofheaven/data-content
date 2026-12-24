@@ -1,6 +1,6 @@
 +++
 title = "ニュースルーム"
-description = "Wheel of Heaven のカノンを通して時事を読む、時間に紐づくディスパッチ——発見、発表、記念、そして文化的な瞬間を、エロヒム仮説の視座から捉えます。"
+description = "本調査に関わる時事を取り上げる、日付入りのディスパッチ。"
 template = "news-section.html"
 sort_by = "date"
 generate_feeds = true

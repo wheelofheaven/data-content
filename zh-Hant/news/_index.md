@@ -1,6 +1,6 @@
 +++
 title = "新聞室"
-description = "以時間為錨的快訊，透過 Wheel of Heaven 經典框架閱讀當下事件——發現、宣告、週年紀念與文化時刻，皆從耶洛因假設的視角觀看。"
+description = "關於與本研究相關的當下事件的快訊，均註明日期。"
 template = "news-section.html"
 sort_by = "date"
 generate_feeds = true

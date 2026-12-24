@@ -1,6 +1,6 @@
 +++
 title = "Salle de presse"
-description = "Dépêches ancrées dans le temps qui lisent l'actualité à travers le corpus de Wheel of Heaven — découvertes, annonces, anniversaires et moments culturels vus depuis l'hypothèse Elohim."
+description = "Dépêches datées sur l'actualité qui concerne l'enquête."
 template = "news-section.html"
 sort_by = "date"
 generate_feeds = true

@@ -1,6 +1,6 @@
 +++
 title = "חדר החדשות"
-description = "דיווחים מעוגנים בזמן הקוראים אירועי השעה דרך הקורפוס של Wheel of Heaven — תגליות, הכרזות, ימי שנה ורגעי תרבות, נראים מתוך השערת האלוהים."
+description = "דיווחים מתוארכים על אירועים אקטואליים הנוגעים לחקירה."
 template = "news-section.html"
 sort_by = "date"
 generate_feeds = true
