@@ -1,6 +1,6 @@
 +++
 title = "다윗의 별"
-description = "다윗의 별(<span class=\"hebrew\">מָגֵן דָּוִד</span>, 마겐 다비드)은 현대 유대교의 상징이 된 육각성이다. Wheel of Heaven 코퍼스는 그것이 반복되는 기하학적 표식으로 기능하는 점과, 이스라엘 민족과의 후대적 연결에 대해 논한다."
+description = "다윗의 별(מָגֵן דָּוִד, 마겐 다비드)은 현대 유대교의 상징이 된 육각성이다. Wheel of Heaven 코퍼스는 그것이 반복되는 기하학적 표식으로 기능하는 점과, 이스라엘 민족과의 후대적 연결에 대해 논한다."
 template = "wiki-page.html"
 toc = true
 

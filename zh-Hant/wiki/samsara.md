@@ -1,6 +1,6 @@
 +++
 title = "輪迴"
-description = "輪迴(梵文:<span class=\"sanskrit\">संसार</span>)在達摩諸傳統中指受業(karma)支配的生死迴圈。Wheel of Heaven 文集將其作為與本文集對歷史的迴圈性閱讀相銜接的亞洲長期記憶語法之一加以討論。"
+description = "輪迴(梵文:संसार)在達摩諸傳統中指受業(karma)支配的生死迴圈。Wheel of Heaven 文集將其作為與本文集對歷史的迴圈性閱讀相銜接的亞洲長期記憶語法之一加以討論。"
 template = "wiki-page.html"
 toc = true
 

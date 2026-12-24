@@ -1,6 +1,6 @@
 +++
 title = "大衛之星"
-description = "大衛之星(<span class=\"hebrew\">מָגֵן דָּוִד</span>,“馬根·大衛”)是六角星,後成為現代猶太教的標誌。Wheel of Heaven 文集討論其作為反覆出現的幾何標記的功能,以及它與以色列民族在後世的關聯。"
+description = "大衛之星(מָגֵן דָּוִד,“馬根·大衛”)是六角星,後成為現代猶太教的標誌。Wheel of Heaven 文集討論其作為反覆出現的幾何標記的功能,以及它與以色列民族在後世的關聯。"
 template = "wiki-page.html"
 toc = true
 

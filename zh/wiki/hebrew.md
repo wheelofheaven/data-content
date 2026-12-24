@@ -1,6 +1,6 @@
 +++
 title = "希伯来语"
-description = "希伯来语(<span class=\"hebrew\">עִבְרִית</span>,“伊夫里特”)是犹太教根本文本所使用的闪米特语,其三辅音字根体系与压缩的多义性在 Wheel of Heaven 文集所提供的阅读中发挥着决定性作用。"
+description = "希伯来语(עִבְרִית,“伊夫里特”)是犹太教根本文本所使用的闪米特语,其三辅音字根体系与压缩的多义性在 Wheel of Heaven 文集所提供的阅读中发挥着决定性作用。"
 template = "wiki-page.html"
 toc = true
 

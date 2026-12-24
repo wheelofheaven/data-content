@@ -1,6 +1,6 @@
 +++
 title = "Svastika"
-description = "La svastika (sanskrit : <span class=\"sanskrit\">स्वस्तिक</span>) est l'un des signes les plus universellement attestés dans les cultures du monde, dont l'instrumentalisation par le nazisme a occulté la longue histoire spirituelle. Le corpus Wheel of Heaven en discute la sémantique originelle et la fonction au sein du symbole raëlien de l'infini."
+description = "La svastika (sanskrit : स्वस्तिक) est l'un des signes les plus universellement attestés dans les cultures du monde, dont l'instrumentalisation par le nazisme a occulté la longue histoire spirituelle. Le corpus Wheel of Heaven en discute la sémantique originelle et la fonction au sein du symbole raëlien de l'infini."
 template = "wiki-page.html"
 toc = true
 

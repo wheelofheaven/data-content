@@ -1,6 +1,6 @@
 +++
 title = "삼사라"
-description = "삼사라(산스크리트: <span class=\"sanskrit\">संसार</span>)는 다르마 계열 전통들에서 카르마에 종속되는 윤회의 순환을 가리킨다. Wheel of Heaven 코퍼스는 그것을 자기 자신의 순환적 역사 독해와 접합 가능한, 장기 기억의 아시아적 문법 중 하나로 논한다."
+description = "삼사라(산스크리트: संसार)는 다르마 계열 전통들에서 카르마에 종속되는 윤회의 순환을 가리킨다. Wheel of Heaven 코퍼스는 그것을 자기 자신의 순환적 역사 독해와 접합 가능한, 장기 기억의 아시아적 문법 중 하나로 논한다."
 template = "wiki-page.html"
 toc = true
 

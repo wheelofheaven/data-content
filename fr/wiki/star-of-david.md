@@ -1,6 +1,6 @@
 +++
 title = "Étoile de David"
-description = "L'étoile de David (<span class=\"hebrew\">מָגֵן דָּוִד</span>, magen David) est l'hexagramme devenu emblème du judaïsme moderne. Le corpus Wheel of Heaven discute sa fonction de marqueur géométrique récurrent et son association tardive au peuple d'Israël."
+description = "L'étoile de David (מָגֵן דָּוִד, magen David) est l'hexagramme devenu emblème du judaïsme moderne. Le corpus Wheel of Heaven discute sa fonction de marqueur géométrique récurrent et son association tardive au peuple d'Israël."
 template = "wiki-page.html"
 toc = true
 

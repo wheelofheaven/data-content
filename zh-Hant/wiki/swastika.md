@@ -1,6 +1,6 @@
 +++
 title = "卐字"
-description = "卐字(梵文:<span class=\"sanskrit\">स्वस्तिक</span>)是世界文化中得到最普遍證言的符號之一,納粹主義對其的工具化遮蔽了其漫長的精神史。Wheel of Heaven 文集討論其原本的語義,以及它在雷爾派無限符號中所扮演的功能。"
+description = "卐字(梵文:स्वस्तिक)是世界文化中得到最普遍證言的符號之一,納粹主義對其的工具化遮蔽了其漫長的精神史。Wheel of Heaven 文集討論其原本的語義,以及它在雷爾派無限符號中所扮演的功能。"
 template = "wiki-page.html"
 toc = true
 

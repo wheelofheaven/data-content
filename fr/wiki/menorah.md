@@ -1,6 +1,6 @@
 +++
 title = "Menorah"
-description = "La menorah (<span class=\"hebrew\">מְנוֹרָה</span>) est le chandelier à sept branches du Temple de Jérusalem, dont la structure articule symbolisme cosmologique et fonction rituelle. Le corpus Wheel of Heaven en discute les couches de lecture technique, astronomique et liturgique."
+description = "La menorah (מְנוֹרָה) est le chandelier à sept branches du Temple de Jérusalem, dont la structure articule symbolisme cosmologique et fonction rituelle. Le corpus Wheel of Heaven en discute les couches de lecture technique, astronomique et liturgique."
 template = "wiki-page.html"
 toc = true
 

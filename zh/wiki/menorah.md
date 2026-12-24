@@ -1,6 +1,6 @@
 +++
 title = "灯台"
-description = "灯台(<span class=\"hebrew\">מְנוֹרָה</span>,“梅诺拉”)是耶路撒冷圣殿七枝烛台,其结构将宇宙学象征与仪式功能相结合。Wheel of Heaven 文集讨论其技术、天文学与礼仪层面的阅读层次。"
+description = "灯台(מְנוֹרָה,“梅诺拉”)是耶路撒冷圣殿七枝烛台,其结构将宇宙学象征与仪式功能相结合。Wheel of Heaven 文集讨论其技术、天文学与礼仪层面的阅读层次。"
 template = "wiki-page.html"
 toc = true
 

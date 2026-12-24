@@ -1,6 +1,6 @@
 +++
 title = "Samsara"
-description = "Le samsara (sanskrit : <span class=\"sanskrit\">संसार</span>) est, dans les traditions dharmiques, le cycle des renaissances soumis au karma. Le corpus Wheel of Heaven le discute comme l'une des grammaires asiatiques de mémoire à longue durée articulables à sa propre lecture cyclique de l'histoire."
+description = "Le samsara (sanskrit : संसार) est, dans les traditions dharmiques, le cycle des renaissances soumis au karma. Le corpus Wheel of Heaven le discute comme l'une des grammaires asiatiques de mémoire à longue durée articulables à sa propre lecture cyclique de l'histoire."
 template = "wiki-page.html"
 toc = true
 

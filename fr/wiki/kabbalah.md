@@ -1,6 +1,6 @@
 +++
 title = "Kabbale"
-description = "La kabbale (<span class=\"hebrew\">קַבָּלָה</span>) est la tradition mystique juive développée à partir du Moyen Âge autour de la lecture ésotérique de la Torah. Le corpus Wheel of Heaven en discute les apports et les limites comme l'un des canaux historiques de conservation d'une lecture non littérale du texte hébraïque."
+description = "La kabbale (קַבָּלָה) est la tradition mystique juive développée à partir du Moyen Âge autour de la lecture ésotérique de la Torah. Le corpus Wheel of Heaven en discute les apports et les limites comme l'un des canaux historiques de conservation d'une lecture non littérale du texte hébraïque."
 template = "wiki-page.html"
 toc = true
 

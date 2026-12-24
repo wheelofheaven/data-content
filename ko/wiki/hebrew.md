@@ -1,6 +1,6 @@
 +++
 title = "히브리어"
-description = "히브리어(<span class=\"hebrew\">עִבְרִית</span>, 이브리트)는 유대교의 근본 텍스트의 언어인 셈어계 언어로, 그 삼자음 체계와 압축된 다의성은 Wheel of Heaven이 제시하는 독해에서 결정적인 역할을 한다."
+description = "히브리어(עִבְרִית, 이브리트)는 유대교의 근본 텍스트의 언어인 셈어계 언어로, 그 삼자음 체계와 압축된 다의성은 Wheel of Heaven이 제시하는 독해에서 결정적인 역할을 한다."
 template = "wiki-page.html"
 toc = true
 

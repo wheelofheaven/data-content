@@ -1,6 +1,6 @@
 +++
 title = "メノラー"
-description = "メノラー(<span class=\"hebrew\">מְנוֹרָה</span>)は、エルサレム神殿の七枝の燭台であり、その構造は宇宙論的象徴と祭儀的機能を結びつける。Wheel of Heaven は、その技術的・天文学的・典礼的な読解層を論じる。"
+description = "メノラー(מְנוֹרָה)は、エルサレム神殿の七枝の燭台であり、その構造は宇宙論的象徴と祭儀的機能を結びつける。Wheel of Heaven は、その技術的・天文学的・典礼的な読解層を論じる。"
 template = "wiki-page.html"
 toc = true
 

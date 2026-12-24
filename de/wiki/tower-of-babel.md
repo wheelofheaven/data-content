@@ -1,6 +1,6 @@
 +++
 title = "Turm zu Babel"
-description = "Turm zu Babel (hebräisch <span class=\"hebrew\">מִגְדַּל בָּבֶל</span> *Migdal Bavel*) — das post-sintflutliche kollaborative Raumfahrzeug-Projekt, das in Genesis 11 erzählt wird. Der Korpuseintrag behandelt es unter Babel."
+description = "Turm zu Babel (hebräisch מִגְדַּל בָּבֶל *Migdal Bavel*) — das post-sintflutliche kollaborative Raumfahrzeug-Projekt, das in Genesis 11 erzählt wird. Der Korpuseintrag behandelt es unter Babel."
 template = "wiki-page.html"
 toc = true
 

@@ -1,6 +1,6 @@
 +++
 title = "Hébreu"
-description = "L'hébreu (<span class=\"hebrew\">עִבְרִית</span>, ivrit) est la langue sémitique des textes fondateurs du judaïsme, dont le système triconsonantique et la polysémie compactée jouent un rôle décisif dans la lecture proposée par le corpus Wheel of Heaven."
+description = "L'hébreu (עִבְרִית, ivrit) est la langue sémitique des textes fondateurs du judaïsme, dont le système triconsonantique et la polysémie compactée jouent un rôle décisif dans la lecture proposée par le corpus Wheel of Heaven."
 template = "wiki-page.html"
 toc = true
 

@@ -1,6 +1,6 @@
 +++
 title = "卡巴拉"
-description = "卡巴拉(<span class=\"hebrew\">קַבָּלָה</span>)是自中世紀以來發展起來的猶太神秘主義傳統,以對《妥拉》的秘傳式閱讀為核心。Wheel of Heaven 文集將其作為歷史上對希伯來文本進行非字面閱讀的儲存通道之一,討論其貢獻與侷限。"
+description = "卡巴拉(קַבָּלָה)是自中世紀以來發展起來的猶太神秘主義傳統,以對《妥拉》的秘傳式閱讀為核心。Wheel of Heaven 文集將其作為歷史上對希伯來文本進行非字面閱讀的儲存通道之一,討論其貢獻與侷限。"
 template = "wiki-page.html"
 toc = true
 

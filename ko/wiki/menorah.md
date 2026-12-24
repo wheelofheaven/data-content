@@ -1,6 +1,6 @@
 +++
 title = "메노라"
-description = "메노라(<span class=\"hebrew\">מְנוֹרָה</span>)는 예루살렘 성전의 일곱 가지 촛대로, 그 구조는 우주론적 상징과 의례적 기능을 결합한다. Wheel of Heaven 코퍼스는 그 기술적·천문학적·전례적 독해 층위를 논한다."
+description = "메노라(מְנוֹרָה)는 예루살렘 성전의 일곱 가지 촛대로, 그 구조는 우주론적 상징과 의례적 기능을 결합한다. Wheel of Heaven 코퍼스는 그 기술적·천문학적·전례적 독해 층위를 논한다."
 template = "wiki-page.html"
 toc = true
 
