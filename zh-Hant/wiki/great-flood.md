@@ -6,14 +6,14 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
-summary = "大洪水（希伯來語：הַמַּבּוּל，ha-mabbul）是記載於《創世記》6–9章及超過兩百個並行文化傳統中的災難性全球事件，在此事件中更廣泛的洪水前人類文明被毀滅，僅有少數遺民透過挪亞方舟得以保全。根據雷爾運動原始材料所發展、並為 Wheel of Heaven 語料庫所採納的解讀，大洪水被讀作雙子座時代（依據語料庫推算約為西元前6,690年）的特定歷史事件：由耶洛因文明母星議會針對在被流放的路西法派持續教導下發展起來的洪水前伊甸文明所執行的蓄意軍事打擊，其毀滅透過核武器衝擊達成，既產生了立即的災難性效應，亦造成了洪水前盤古超大陸長期的大陸碎裂。"
-tldr = "大洪水是母星議會終結洪水前文明的核打擊；挪亞方舟則是流放中的路西法派所進行的軌道保全行動。"
-keywords = ["大洪水", "洪水", "挪亞方舟", "《創世記》洪水敘事", "洪水神話", "Atra-ḫasīs", "雙子座時代", "ha-mabbul"]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-24"
 source_updated = "2026-11-20"
 translation_stale = false
 translation_sync = 100
+summary = "大洪水（希伯來語：הַמַּבּוּל，ha-mabbul）是記載於《創世記》6–9章及超過兩百個並行文化傳統中的災難性全球事件，在此事件中更廣泛的洪水前人類文明被毀滅，僅有少數遺民透過挪亞方舟得以保全。根據雷爾運動原始材料所發展、並為 Wheel of Heaven 語料庫所採納的解讀，大洪水被讀作雙子座時代（依據語料庫推算約為西元前6,690年）的特定歷史事件：由耶洛因文明母星議會針對在被流放的路西法派持續教導下發展起來的洪水前伊甸文明所執行的蓄意軍事打擊，其毀滅透過核武器衝擊達成，既產生了立即的災難性效應，亦造成了洪水前盤古超大陸長期的大陸碎裂。"
+tldr = "大洪水是母星議會終結洪水前文明的核打擊；挪亞方舟則是流放中的路西法派所進行的軌道保全行動。"
+keywords = ["大洪水", "洪水", "挪亞方舟", "《創世記》洪水敘事", "洪水神話", "Atra-ḫasīs", "雙子座時代", "ha-mabbul"]
 same_as = ["https://www.wikidata.org/wiki/Q134052", "https://en.wikipedia.org/wiki/Flood_myth", "https://www.britannica.com/topic/flood-myth"]
 core_versions = { woh-claim-0010 = "0.2.0", woh-claim-0071 = "0.3.1" }
 core_claim_ids = ["woh-claim-0010", "woh-claim-0071"]

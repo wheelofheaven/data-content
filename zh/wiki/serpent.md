@@ -6,13 +6,13 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
-summary = "蛇(希伯来语:נָחָשׁ,naḥash)是《创世记》第 3 章中怂恿最初的人类吃下分别善恶树果子、随后受咒诅并被放逐的形象。按雷尔派源材料中所发展、并为 Wheel of Heaven 文集所采纳的解读,蛇并非象征,而是一个具体的历史指涉:即以色列耶洛因创造者团队内部的一个派系 — 由后被命名为路西法的人物所领导 — 他们不认同母星对人类教育的限制,并向人类提供了被扣留的科学知识。"
-tldr = "《创世记》第 3 章的蛇被读作由路西法领导的耶洛因科学家派系:他们向最初的人类披露了被扣留的知识,并因此被流放于地球。"
 translation_status = "ai_reviewed"
-translation_updated = "2026-12-21"
+translation_updated = "2026-12-24"
 source_updated = "2026-11-08"
 translation_stale = false
 translation_sync = 100
+summary = "蛇(希伯来语:נָחָשׁ,naḥash)是《创世记》第 3 章中怂恿最初的人类吃下分别善恶树果子、随后受咒诅并被放逐的形象。按雷尔派源材料中所发展、并为 Wheel of Heaven 文集所采纳的解读,蛇并非象征,而是一个具体的历史指涉:即以色列耶洛因创造者团队内部的一个派系 — 由后被命名为路西法的人物所领导 — 他们不认同母星对人类教育的限制,并向人类提供了被扣留的科学知识。"
+tldr = "《创世记》第 3 章的蛇被读作由路西法领导的耶洛因科学家派系:他们向最初的人类披露了被扣留的知识,并因此被流放于地球。"
 same_as = ["https://www.wikidata.org/wiki/Q721221", "https://en.wikipedia.org/wiki/Serpent_symbolism"]
 core_versions = { woh-claim-0022 = "0.1.0" }
 core_claim_ids = ["woh-claim-0022"]

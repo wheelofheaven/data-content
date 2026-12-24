@@ -8,7 +8,7 @@ draft = false
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-24"
-source_updated = "2026-11-29"
+source_updated = "2026-12-24"
 translation_stale = false
 translation_sync = 100
 card_summary = "ラエリアン・ムーブメントを無神論の「諸宗教の宗教」と呼ぶカノンの記述を、五十年におよぶ学問と並べて考察します。"

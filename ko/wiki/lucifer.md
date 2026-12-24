@@ -6,12 +6,12 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
-seo_description = "샛별이자 에덴의 뱀인 루시퍼: 성서 및 기독교 전통과, 이와 구별되는 라엘 자료의 해석을 함께 살펴봅니다."
 translation_status = "ai_reviewed"
-translation_updated = "2026-12-21"
+translation_updated = "2026-12-24"
 source_updated = "2026-11-11"
 translation_stale = false
-translation_sync = 99
+translation_sync = 100
+seo_description = "샛별이자 에덴의 뱀인 루시퍼: 성서 및 기독교 전통과, 이와 구별되는 라엘 자료의 해석을 함께 살펴봅니다."
 same_as = ["https://www.wikidata.org/wiki/Q185498", "https://en.wikipedia.org/wiki/Lucifer", "https://www.britannica.com/topic/Lucifer-classical-mythology"]
 core_versions = { woh-claim-0008 = "0.1.0", woh-claim-0013 = "0.1.0" }
 core_claim_ids = ["woh-claim-0008", "woh-claim-0013"]

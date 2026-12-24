@@ -6,14 +6,14 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+translation_status = "ai_reviewed"
+translation_updated = "2026-12-24"
+source_updated = "2026-11-08"
+translation_stale = false
+translation_sync = 100
 summary = "生命之樹(希伯來語:עֵץ הַחַיִּים,ʿēṣ ha-ḥayyîm)是於《創世記》2:9 中引入的形象,為伊甸園中兩棵指名之樹之一,與分別善惡的知識之樹並立。生命之樹於《創世記》敘事中作為延壽之源出現,於伊甸揭露之後,經由基路伯與火焰之劍而被禁止人類取用。在雷爾派源典所發展、Wheel of Heaven 文集所採行之閱讀中,生命之樹被讀為一項具體的歷史性生物技術:即耶洛因文明為延長自然壽命所開發之細胞延展技術,於大洪水之前時期以有限方式授予特定伊甸譜系族長領導(產生亞當 930 歲、瑪土撒拉 969 歲、挪亞 950 歲之記載壽命),而於母星上以其成熟形態作為產生永恆者議會實際不朽性的複製—記憶轉移技術而運作。"
 tldr = "在 Wheel of Heaven 框架中,《創世記》之生命之樹為耶洛因之長壽生物技術 —— 曾短暫授予大洪水之前的族長,今日則作為永恆者以複製與記憶轉移達成之不朽而運作。"
 keywords = ["生命之樹", "ʿēṣ ha-ḥayyîm", "《創世記》2:9", "伊甸", "長壽生物技術", "族長壽命", "永恆者議會", "卡巴拉"]
-translation_status = "ai_reviewed"
-translation_updated = "2026-12-21"
-source_updated = "2026-11-08"
-translation_stale = false
-translation_sync = 99
 same_as = ["https://www.wikidata.org/wiki/Q4746911", "https://en.wikipedia.org/wiki/Tree_of_life_%28biblical%29"]
 core_versions = { woh-claim-0018 = "0.1.0" }
 core_claim_ids = ["woh-claim-0018"]

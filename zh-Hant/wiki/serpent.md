@@ -6,14 +6,14 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
-summary = "蛇(希伯來語:נָחָשׁ,naḥash)是《創世記》第 3 章中慫恿首批人類食用分別善惡樹之果、其後遭詛咒並被放逐的形象。在雷爾派源典所發展、Wheel of Heaven 文集所採行的閱讀中,蛇並非象徵,而是一個具體的歷史指涉物:耶洛因造物者以色列隊伍內部的一個派系 —— 由後被命名為路西法的形象所領導 —— 此派系不認同母星對人類教育之限制,並向人類提供了被扣留之科學知識的取得管道。"
-tldr = "《創世記》第 3 章之蛇,被讀為由路西法領導的耶洛因科學家派系:他們向首批人類揭露了被扣留的知識,並因此被放逐於地球。"
-keywords = ["伊甸之蛇", "nahash", "《創世記》第 3 章", "路西法派系", "耶洛因", "俄斐特派", "智慧之蛇", "撒但"]
 translation_status = "ai_reviewed"
-translation_updated = "2026-12-20"
+translation_updated = "2026-12-24"
 source_updated = "2026-11-08"
 translation_stale = false
 translation_sync = 100
+summary = "蛇(希伯來語:נָחָשׁ,naḥash)是《創世記》第 3 章中慫恿首批人類食用分別善惡樹之果、其後遭詛咒並被放逐的形象。在雷爾派源典所發展、Wheel of Heaven 文集所採行的閱讀中,蛇並非象徵,而是一個具體的歷史指涉物:耶洛因造物者以色列隊伍內部的一個派系 —— 由後被命名為路西法的形象所領導 —— 此派系不認同母星對人類教育之限制,並向人類提供了被扣留之科學知識的取得管道。"
+tldr = "《創世記》第 3 章之蛇,被讀為由路西法領導的耶洛因科學家派系:他們向首批人類揭露了被扣留的知識,並因此被放逐於地球。"
+keywords = ["伊甸之蛇", "nahash", "《創世記》第 3 章", "路西法派系", "耶洛因", "俄斐特派", "智慧之蛇", "撒但"]
 same_as = ["https://www.wikidata.org/wiki/Q721221", "https://en.wikipedia.org/wiki/Serpent_symbolism"]
 core_versions = { woh-claim-0022 = "0.1.0" }
 core_claim_ids = ["woh-claim-0022"]
