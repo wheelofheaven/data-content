@@ -8,7 +8,7 @@ toc = true
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-24"
-source_updated = "2026-11-20"
+source_updated = "2026-12-24"
 translation_stale = false
 translation_sync = 100
 same_as = ["https://www.wikidata.org/wiki/Q134052", "https://en.wikipedia.org/wiki/Flood_myth", "https://www.britannica.com/topic/flood-myth"]

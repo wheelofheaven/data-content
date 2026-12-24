@@ -8,7 +8,7 @@ toc = true
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-24"
-source_updated = "2026-11-20"
+source_updated = "2026-12-24"
 translation_stale = false
 translation_sync = 100
 summary = "大洪水(希伯来语:הַמַּבּוּל,ha-mabbul)是记载于《创世记》6—9章并在两百多个平行文化传统中得到证言的灾难性全球事件,其中更广义的洪水前人类文明被毁灭,只有少量遗民通过挪亚方舟得以保存。按照雷尔派源材料所发展、并被 Wheel of Heaven 文集所采纳的读法,大洪水被读作双子座时代(按文集纪年约公元前 6,690 年)的一次具体历史事件:一次由耶洛因文明母星议会针对洪水前伊甸文明所发动的有意军事打击,该洪水前文明在被流放的路西法派的持续教导下发展而来;其毁灭以核武器撞击实现,既产生了即时的灾难性效应,也带来了洪水前盘古超大陆较长期的大陆分裂。"

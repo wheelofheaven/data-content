@@ -8,7 +8,7 @@ toc = true
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-24"
-source_updated = "2026-11-08"
+source_updated = "2026-12-24"
 translation_stale = false
 translation_sync = 100
 summary = "뱀(히브리어: נָחָשׁ, naḥash)은 창세기 3장에서 최초의 인간들에게 선악을 알게 하는 나무에서 따 먹도록 권유하고 이후 저주받아 추방되는 인물입니다. 라엘 자료에서 발전하여 Wheel of Heaven 코퍼스가 채택한 독해에 따르면, 뱀은 상징이 아니라 특정한 역사적 지시체로 읽힙니다. 즉 엘로힘 창조자들의 이스라엘 팀 내의 한 분파 — 후일 루시퍼라 명명되는 인물이 이끄는 — 로서, 인간의 교육에 대한 모행성의 제한에 동의하지 않았으며 보류되어 있던 과학적 지식에 대한 접근을 인간들에게 제공한 분파입니다."

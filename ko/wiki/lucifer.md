@@ -8,7 +8,7 @@ toc = true
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-24"
-source_updated = "2026-11-11"
+source_updated = "2026-12-24"
 translation_stale = false
 translation_sync = 100
 seo_description = "샛별이자 에덴의 뱀인 루시퍼: 성서 및 기독교 전통과, 이와 구별되는 라엘 자료의 해석을 함께 살펴봅니다."

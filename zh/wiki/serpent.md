@@ -8,7 +8,7 @@ toc = true
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-24"
-source_updated = "2026-11-08"
+source_updated = "2026-12-24"
 translation_stale = false
 translation_sync = 100
 summary = "蛇(希伯来语:נָחָשׁ,naḥash)是《创世记》第 3 章中怂恿最初的人类吃下分别善恶树果子、随后受咒诅并被放逐的形象。按雷尔派源材料中所发展、并为 Wheel of Heaven 文集所采纳的解读,蛇并非象征,而是一个具体的历史指涉:即以色列耶洛因创造者团队内部的一个派系 — 由后被命名为路西法的人物所领导 — 他们不认同母星对人类教育的限制,并向人类提供了被扣留的科学知识。"
