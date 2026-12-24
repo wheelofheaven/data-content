@@ -20,7 +20,7 @@ article_type = "explainer"
 category = "Comparative"
 author = "Zara Zinsfuss"
 author_slug = "zara-zinsfuss"
-summary = "Der Raëlismus ist von vier Regierungen unter vier unvereinbaren Rubriken abgelegt worden — als Gefahr für die Öffentlichkeit, als Nicht-Religion, als steuerbefreite Religion und als religiöse Körperschaft. Die Forschung hat es kaum besser gemacht und Etiketten aufeinandergetürmt, von denen jedes nur eine Oberfläche erfasst: UFO-Religion, atheistische Religion, wissenschaftlicher Kreationismus, postmoderne Religion der Wissenschaft, biblische Religion, fundamentalistischer abrahamitischer Apokalyptizismus. Dieser Explainer liest die Primärquellen genau — die beiden Begegnungserzählungen von 1973 und 1975, die Vaterschaftsoffenbarung von 1979, das politische Manifest von 1977, die Klon-Schrift von 2001, die antisektiererische Streitschrift von 1992 — und prüft jedes Etikett am Text. Er argumentiert, dass die Etiketten sich triangulieren: nach ihrer Bildsprache ist der Raëlismus eine Untertassenreligion, nach ihrer Metaphysik ein Atheismus, nach ihrem epistemischen Stil ein Szientismus und nach Inhalt, Abstammung und Eschatologie ein junger Zweig der abrahamitischen Familie, deren Gründungsschrift formal ein Bibelkommentar ist und deren zentrales Bauvorhaben der Dritte Tempel ist. Er stellt die Bewegung sodann neben die drei großen universalistischen Religionen, die ihr unmittelbar vorausgehen — den Bahá'í-Glauben (1863), Oomoto (1892) und Cao Đài (1926) — und findet, anhand der projekteigenen Übersetzungen ihrer Gründungstexte, eine gemeinsame Struktur von solcher Genauigkeit, dass die vier sich lesen wie ein einziges wiederkehrendes Ereignis in vier technologischen Idiomen: ein einsamer Bote, ein Anspruch, alle vorherige Offenbarung zu vereinen, eine aufgezählte Prophetenlinie, eine Universalsprache, ein heiliges Zentrum, das auf eine Rückkehr wartet, Verfolgung durch den Heimatstaat und — zweimal — ein beanspruchter Maitreya. Die Unterschiede — ein theistischer Gott, ein besitzergreifender Kami, ein Jadekaiser aus dem Séance-Zimmer und gar kein Gott — bleiben gewahrt, denn sie sind die Daten."
+summary = "Der Raëlismus ist von vier Regierungen unter vier unvereinbaren Rubriken abgelegt worden — als Gefahr für die Öffentlichkeit, als Nicht-Religion, als steuerbefreite Religion und als religiöse Körperschaft. Die Forschung hat es kaum besser gemacht und Etiketten aufeinandergetürmt, von denen jedes nur eine Oberfläche erfasst: UFO-Religion, atheistische Religion, wissenschaftlicher Kreationismus, postmoderne Religion der Wissenschaft, biblische Religion, fundamentalistischer abrahamitischer Apokalyptizismus. Dieser Explainer liest die Primärquellen genau — die beiden Begegnungserzählungen von 1973 und 1975, die Vaterschaftsoffenbarung von 1979, das politische Manifest von 1977, die Klon-Schrift von 2001, die antisektiererische Streitschrift von 1992 — und prüft jedes Etikett am Text. Er argumentiert, dass die Etiketten sich triangulieren: nach ihrer Bildsprache ist der Raëlismus eine Untertassenreligion, nach ihrer Metaphysik ein Atheismus, nach ihrem epistemischen Stil ein Szientismus und nach Inhalt, Abstammung und Eschatologie ein junger Zweig der abrahamitischen Familie, deren Gründungsschrift formal ein Bibelkommentar ist und deren zentrales Bauvorhaben der Dritte Tempel ist. Er stellt die Bewegung sodann neben die drei großen universalistischen Religionen, die ihr unmittelbar vorausgehen — den Bahá'í-Glauben (1863), Oomoto (1892) und Cao Đài (1926) — und findet, anhand der projekteigenen Übersetzungen ihrer Gründungstexte, eine bis ins Einzelne gehende gemeinsame Struktur, die für sich genommen noch keine gemeinsame Ursache belegt: ein einsamer Bote, ein Anspruch, alle vorherige Offenbarung zu vereinen, eine aufgezählte Prophetenlinie, eine Universalsprache, ein heiliges Zentrum, das auf eine Rückkehr wartet, Verfolgung durch den Heimatstaat und — zweimal — ein beanspruchter Maitreya. Die Unterschiede — ein theistischer Gott, ein besitzergreifender Kami, ein Jadekaiser aus dem Séance-Zimmer und gar kein Gott — bleiben gewahrt, denn sie sind die Daten."
 keywords = ["Raëlismus", "Claude Vorilhon", "Raël", "UFO-Religion", "atheistische Religion", "neue religiöse Bewegung", "Bahá'í-Glaube", "Oomoto", "Caodaismus", "Cao Đài", "progressive Offenbarung", "Religion der Religionen", "Maitreya", "Clonaid", "Susan Palmer", "George Chryssides", "Taxonomie der Religion"]
 references = [
     # — The canon under examination —
@@ -330,7 +330,7 @@ Dieser Absatz liefert die Textgrundlage für die spätere Prophetologie der
 Bewegung. Die Wendung „der Letzte von vierzig Propheten“ entwickelt diesen
 Satz weiter, obwohl der Kanon die Vierzig nie aufzählt.{{ <footnote id="11" /> }}
 Was der Satz aufzählt, ist eine Sitzordnung: {% <wiki slug="moses"> %}Mose{% </wiki> %} zur Rechten, {% <wiki slug="elijah"> %}Elija{% </wiki> %}
-neben ihm, Buddha zur Linken Jesu, {% <wiki slug="muhammad"> %}Mohammed{% </wiki> %} „etwas weiter“ und
+zur Linken, Buddha zur Linken Jesu, {% <wiki slug="muhammad"> %}Mohammed{% </wiki> %} „etwas weiter“ und
 Jahwe als Vorsitzender, als Bezugspunkt hinter dem Wort *Allah*. Die Anordnung
 stellt jüdische, christliche, buddhistische und islamische Gestalten in eine
 einzige beanspruchte Linie. Der
@@ -677,7 +677,7 @@ nach seiner Abstammung statt nach seiner Größe.
 analphabetische Witwe in der japanischen Stadt Ayabe, wurde von einem Kami
 ergriffen und begann — durch automatisches Schreiben, das sie selbst nicht
 lesen konnte — die Orakel hervorzubringen, die dieses Projekt als *Oomoto
-Shin'yu* übersetzt. Die Eröffnungszeile kündigt in acht Worten ein neues
+Shin'yu* übersetzt. Die Eröffnungszeile kündigt in einem einzigen Satz ein neues
 Zeitalter an:
 
 {% <library book="oomoto-shinyu-woh" chapter={1} verse={1}> %}
@@ -936,7 +936,7 @@ Erde unser wissenschaftliches Erbe geben.
 - Die Einträge {% <wiki slug="raelism"> %}Raëlismus{% </wiki> %} und
   {% <wiki slug="rael"> %}Raël{% </wiki> %}, für die institutionelle Geschichte der
   Bewegung und die Biografie des Gründers in Nachschlageform.
-- Der {% <wiki slug="list-of-prophets-and-religions"> %}Liste der Propheten und
+- Die {% <wiki slug="list-of-prophets-and-religions"> %}Liste der Propheten und
   Religionen{% </wiki> %}, für den gestuften Katalog des Korpus hinter dem
   vergleichenden Abschnitt dieses Artikels.
 - Der Eintrag {% <wiki slug="religion"> %}Religion{% </wiki> %}, für die

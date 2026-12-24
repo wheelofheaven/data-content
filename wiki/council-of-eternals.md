@@ -258,7 +258,7 @@ The principal decisions:
 
 **The Piscean-age universal mission (c. 0–700 CE).** The Council authorized the intervention through Jesus, a pluriform missionary strategy to carry the Aries-age Hebrew content to the rest of humanity through many cultural channels.
 
-**The Aquarian-age open return (1945–present).** The Council authorized renewed contact through Raël, with the embassy preparation and the planned open return as its current work.
+**The Aquarian-age open return (1946–present).** The Council authorized renewed contact through Raël, with the embassy preparation and the planned open return as its current work.
 
 This 25,000-year record is itself the principal evidence for the Council's continuous existence — decisions cohering as one body adjusting policy on accumulated experience.
 
@@ -304,7 +304,7 @@ The Taurus-age pardon transformed the Council's position. It received the exiled
 
 The Aries-age discovery that the Elohim themselves had been created transformed the Council's understanding of its own work. It shifted from direct to indirect contact, built the prophetic-mediation infrastructure, and authorized the missions of the figures the canon names (Moses, Elijah, Ezekiel, Buddha, Jesus, Muhammad; ETTMTTP-2:64, 3:257) and, on the corpus's reading, the wider Axial Age coordination and later periodic interventions, keeping a minimal presence through the Piscean-age silence. For roughly 4,000 years its mode was prophetic mediation from the home world, sharply different from direct contact.
 
-### Aquarian-age phase (1945–present)
+### Aquarian-age phase (1946–present)
 
 The atomic threshold of 1945 marked the Council's recognition that humanity's technological maturity required renewed direct engagement. It resumed contact through an Aquarian-age inaugural figure, Raël, authorized the 1973 Clermont-Ferrand and 1975 Périgord contacts and the embassy project as the mechanism for the open return, and now oversees the preparation through the Raëlian movement. This is the current phase, the open return its projected next transformation. See the [Apocalypse](../apocalypse/) entry.
 

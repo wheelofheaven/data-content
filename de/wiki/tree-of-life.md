@@ -33,7 +33,7 @@ footnotes = [
     { content = "Der Korpus liest den Baum des Lebens aus der Genesis nicht als botanischen Baum oder theologisches Symbol, sondern als eine konkrete Zellverlängerungs-Biotechnologie mit mehreren operativen Phasen. Dies ist die grundlegende Umdeutung des Rahmens: Die in der etablierten Wissenschaft gemachte Beobachtung, dass das Genesis-Material die breitere altorientalische Tradition des heiligen Baumes widerspiegelt, wird akzeptiert, doch die zugrundeliegende Ontologie wird umgedeutet — all dieses Material wird als Bewahrung fragmentarischer Erinnerung an eine tatsächliche Technologie gelesen, die die Elohim-Zivilisation entwickelte und in begrenzten Gewährungen weitergab. Das Quellenmaterial nennt das Ergebnis (die patriarchalen Lebensspannen, die Eloha-Langlebigkeit von 700–1.200 Jahren, die ewige Klon- und Gedächtnisübertragung), ohne den Mechanismus auszuführen; der Korpus extrapoliert keine konkrete Biologie über das hinaus, was die Quelle aussagt." },
     { content = "Die Daten, die der Korpus den operativen Phasen des Baumes des Lebens zuweist — die ursprüngliche Eden-Installation um ca. 11.375 v. Chr., die nach-edenische patriarchale Gewährung um ca. 8.850–6.690 v. Chr., die nachflutliche Beschränkung ab ca. 6.690 v. Chr. —, sind rahmenintern und aus der präzessionalen Zeitalterchronologie abgeleitet. Die präzessionalen Zeitalter sind reale astronomische Phänomene; die konkreten Grenzjahre sind rahmeninterne Konventionen. Siehe den Eintrag Vorsintflutlich zur Herleitung der Chronologie." },
     { content = "Die patriarchalen Lebensspannen aus Genesis 5 (Adam 930, Set 912, Methusalem 969, Noah 950) werden auf der Darstellung des Korpus wörtlich gelesen als Folge der begrenzten, nicht erblichen Langlebigkeitsgewährung, die die verbannte Luzifer-Fraktion mit dem Rat aushandelte. Das Quellenmaterial ist ausdrücklich darin, dass die Gewährung nicht auf die Kinder der Patriarchen überging — „das Geheimnis des Lebens ging verloren“ —, was der Rahmen als operativen Grund dafür liest, dass die Lebensspannen über die nachflutliche Genealogie von Genesis 11 hinweg stark abnehmen. Die etablierten Lesarten der Lebensspannen als numerologisch oder symbolisch werden zur Kenntnis genommen und nicht übernommen." },
-    { content = "Die auffällige Würdigung der Kabbala als „das der Wahrheit nächste Buch“ jeder religiösen Tradition durch das raëlianische Quellenmaterial rahmt das kritisch-respektvolle Verhältnis des Korpus zum kabbalistischen Baum des Lebens. Der Korpus respektiert die kabbalistische Erkenntnis einer strukturierten Vielheit verwandter Wesen/Prinzipien (gegen einfache monotheistische Einzelheit) sowie das lurianische Vokabular kosmischer Katastrophe und Reparatur (*tikkun*) als Bewahrung fragmentarischer Erinnerung an einen realen kosmisch-politischen Konflikt — während er NICHT den emanationistischen Apparat der Sephirot als operative Form des Baumes des Lebens im Rahmen übernimmt. Der kabbalistische Baum ist ein kosmologisches Diagramm; der Baum des Lebens des Rahmens ist eine Biotechnologie. Sie teilen die Terminologie *ʿēṣ ḥayyim* und verweisen auf substantielle Wirklichkeiten, unterscheiden sich aber im Inhalt." },
+    { content = "Die auffällige Würdigung der Kabbala als „das der Wahrheit nächste Buch“ unter den Büchern aller religiösen Traditionen durch das raëlianische Quellenmaterial rahmt das kritisch-respektvolle Verhältnis des Korpus zum kabbalistischen Baum des Lebens. Der Korpus respektiert die kabbalistische Erkenntnis einer strukturierten Vielheit verwandter Wesen/Prinzipien (gegen einfache monotheistische Einzigkeit) sowie das lurianische Vokabular kosmischer Katastrophe und Reparatur (*tikkun*) als Bewahrung fragmentarischer Erinnerung an einen realen kosmisch-politischen Konflikt — während er NICHT den emanationistischen Apparat der Sephirot als operative Form des Baumes des Lebens im Rahmen übernimmt. Der kabbalistische Baum ist ein kosmologisches Diagramm; der Baum des Lebens des Rahmens ist eine Biotechnologie. Sie teilen die Terminologie *ʿēṣ ḥayyim*, und der Rahmen geht davon aus, dass jeder von beiden einen realen Bezug hat, doch im Inhalt unterscheiden sie sich." },
     { content = "Der Korpus liest die zeitgenössische Forschungsbahn zur Langlebigkeit (die Yamanaka-Faktoren und partielle zelluläre Reprogrammierung, den Rahmen der Hallmarks of Aging, die Telomer- und Senolytika-Forschung, das Klonen und CRISPR) als Entwicklung in Richtungen, die mit den Aussagen des Rahmens zum Baum des Lebens vereinbar sind — ohne zu behaupten, sie bestätige den Rahmen. Die gegenwärtige Forschung hat keine praktische Unsterblichkeit hervorgebracht, und die Zelltransfer-plus-Gedächtnisübertragungs-Technologie bleibt jenseits der heutigen Möglichkeiten. Was die Forschungsbahn zeigt, ist, dass eine radikale Verlängerung der Lebensspanne biologisch nicht unmöglich ist: Eine Zivilisation mit mehreren tausend Jahren anhaltender Forschung könnte plausibel die Technologien entwickelt haben, die der Rahmen den Elohim zuschreibt." },
     { content = "Der Korpus liest das globale Wiederkehren der Bildwelt des heiligen Baumes (Yggdrasil, die ägyptische Sykomore und der *ished*-Baum, der mesopotamische *kishkanu* und *huluppu*, der hinduistische *Ashvattha* und *Kalpavriksha*, der chinesische *Fusang* und *Jianmu*, der mesoamerikanische *Wakah-Chan*) als Beleg für eine genuine zugrundeliegende Wirklichkeit, die in fragmentarischer Form bewahrt wurde. Der Korpus verwirft die kulturelle Diffusion nicht als Teilerklärung — Diffusion hat gewiss stattgefunden —, liest jedoch die Breite und die konkreten strukturellen Parallelen (die Funktion als kosmische Achse, die Langlebigkeitsassoziationen, die göttlichen Begleitfiguren) als mehr, als unabhängige religiöse Entwicklung und Diffusion erklären können. Er behauptet nicht, jede Gestalt des heiligen Baumes sei eine direkte Erinnerung an die Biotechnologie; viele sind unabhängig entwickelte kulturelle Konstruktionen." },
 ]
@@ -49,7 +49,7 @@ note = "Vorilhons zweites Werk (1975) — die Zelltransfer-Technologie, Jahwes 2
 
 [[extra.references]]
 id = "those-gods-who-made-heaven-and-earth"
-note = "Sendys Lesart des Genesis-Baumes des Lebens als tatsächlicher Langlebigkeits-Biotechnologie und der patriarchalen Lebensspannen als substantiell zutreffend — der wichtigste wissenschaftliche Vorläufer."
+note = "Sendys Lesart des Genesis-Baumes des Lebens als tatsächlicher Langlebigkeits-Biotechnologie und der patriarchalen Lebensspannen als zutreffende Aufzeichnungen — der wichtigste wissenschaftliche Vorläufer."
 
 [[extra.references]]
 id = "the-naked-bible"
@@ -200,8 +200,6 @@ Die Lesart ist umstritten. Innerhalb der christlich-theologischen Tradition wird
 
 ## Etymologie und Benennung
 
-Die zentralen Begriffe für den Baum des Lebens in den Sprachen und Traditionen, in denen die Gestalt bewahrt wurde, verdienen je eine eigene Behandlung.
-
 ### Hebräisch *ʿēṣ ha-ḥayyîm*
 
 Das hebräische *ʿēṣ ha-ḥayyîm* (<span class="hebrew">עֵץ הַחַיִּים</span>) ist die spezifische Bezeichnung der Hebräischen Bibel für den Baum des Lebens. Die Konstruktion vereint:
@@ -210,7 +208,7 @@ Das hebräische *ʿēṣ ha-ḥayyîm* (<span class="hebrew">עֵץ הַחַיִ
 - **ha-** (<span class="hebrew">הַ</span>) — der bestimmte Artikel, der den „den“ spezifischen Baum kennzeichnet
 - **ḥayyîm** (<span class="hebrew">חַיִּים</span>) — „Leben“ oder „Leben“ (Plural), eine Pluralform (der sogenannte *intensive Plural* der hebräischen Grammatik), die die Fülle oder Vollheit des Lebens statt gewöhnlicher pluralischer Vielfalt ausdrückt. Die Form leitet sich von der Wurzel *ḥ-y-h* „leben“ ab.
 
-Die vollständige Konstruktion *ʿēṣ ha-ḥayyîm* bewahrt den wörtlichen Sinn von „der Baum des (der Fülle des) Lebens“ — ein spezifischer Baum, der mit dem Geben oder Verlängern des Lebens verbunden ist. Der intensive Plural *ḥayyîm* der hebräischen Tradition ist selbst substantiell bedeutsam: Die Konstruktion bedeutet nicht einfach „der Baum der biologischen Existenz“, sondern speziell „der Baum des Lebens-in-seiner-Fülle“, mit dem zugrundeliegenden Sinn substantiellen, reichen, verlängerten Lebens statt gewöhnlicher sterblicher Existenz.
+Die vollständige Konstruktion *ʿēṣ ha-ḥayyîm* bewahrt den wörtlichen Sinn von „der Baum des (der Fülle des) Lebens“ — ein spezifischer Baum, der mit dem Geben oder Verlängern des Lebens verbunden ist. Der intensive Plural *ḥayyîm* prägt den Sinn der gesamten Konstruktion: „der Baum des Lebens-in-seiner-Fülle“, mit der Konnotation reichen, verlängerten Lebens statt gewöhnlicher sterblicher Existenz.
 
 Die Hebräische Bibel verwendet die Konstruktion *ʿēṣ ha-ḥayyîm* ausschließlich für den Eden-Baum (Genesis 2,9, 3,22, 3,24) und für die bildlichen Weisheits-Verwendungen (Sprüche 3,18, 11,30, 13,12, 15,4). Die bildlichen Verwendungen in den Sprüchen wenden die Konstruktion auf Weisheit, Gerechtigkeit, erfüllte Sehnsucht und sanfte Rede an — wobei der zugrundeliegende Sinn bewahrt wird, dass das *ʿēṣ ha-ḥayyîm* die Quelle substantiellen, lebensverlängernden Nutzens ist.
 
@@ -253,8 +251,6 @@ Die traditionsübergreifende Konvergenz auf substantielle Bildwelten des heilige
 JHWH-Elohim ließ aus dem Erdboden jeden Baum aufsprießen, lieblich anzusehen und gut zur Speise — und mitten im Garten den Baum des Lebens und den Baum der Erkenntnis von Gut und Böse.
 {% </library> %}
 
-Das Material zum Baum des Lebens war Gegenstand umfangreicher konventionell-wissenschaftlicher und theologischer Behandlung über mehrere Traditionen hinweg.
-
 ### Die etablierte historisch-kritische Bibelwissenschaft
 
 Die etablierte historisch-kritische Bibelwissenschaft behandelt das Material des Genesis-Baumes des Lebens als auf die breitere altorientalische Tradition des heiligen Baumes zurückgreifend. Die zentralen Positionen:
@@ -274,7 +270,7 @@ Die etablierte historisch-kritische Bibelwissenschaft behandelt das Material des
 Zu den wichtigsten jüngeren Werken der etablierten Wissenschaft zum heiligen Baum gehören:
 
 - **Mariana Giovino**s *The Assyrian Sacred Tree: A History of Interpretations* (2007) — umfassende Behandlung der ikonographischen Tradition des assyrischen heiligen Baumes und ihrer wissenschaftlichen Rezeption{{ <cite id="giovino-assyrian-sacred-tree" text="[1]" title="Giovino, *The Assyrian Sacred Tree: A History of Interpretations* (2007)" /> }}
-- **Simo Parpola**s „The Assyrian Tree of Life“ (1993) und verwandte Arbeiten — substantielle Auseinandersetzung mit dem Material des assyrischen heiligen Baumes, einschließlich des umstrittenen Vorschlags, dass die ikonographische Tradition ein strukturiertes kosmologisch-philosophisches System bewahrt{{ <cite id="parpola-assyrian-tree-of-life" text="[2]" title="Parpola, „The Assyrian Tree of Life“ (Journal of Near Eastern Studies, 1993)" /> }}
+- **Simo Parpola**s „The Assyrian Tree of Life“ (1993) und verwandte Arbeiten — der umstrittene Vorschlag, dass die assyrische ikonographische Tradition ein strukturiertes kosmologisch-philosophisches System bewahrt{{ <cite id="parpola-assyrian-tree-of-life" text="[2]" title="Parpola, „The Assyrian Tree of Life“ (Journal of Near Eastern Studies, 1993)" /> }}
 - **Howard N. Wallace**s *The Eden Narrative* (1985) — substantielle Behandlung des Materials von Genesis 2–3 in seinem altorientalischen Kontext{{ <cite id="wallace-eden-narrative" text="[3]" title="Wallace, *The Eden Narrative* (1985)" /> }}
 - **Terje Stordalen**s *Echoes of Eden: Genesis 2–3 and Symbolism of the Eden Garden in Biblical Hebrew Literature* (2000) — umfassende wissenschaftliche Behandlung der literarischen und theologischen Rezeption des Eden-Materials in der Hebräischen Bibel{{ <cite id="stordalen-echoes-of-eden" text="[4]" title="Stordalen, *Echoes of Eden* (2000)" /> }}
 
@@ -344,7 +340,7 @@ Genesis 5 bewahrt die patriarchale Genealogie mit konkret verzeichneten Lebensal
 - Lamech: 777 Jahre (Genesis 5,31)
 - Noah: 950 Jahre (Genesis 9,29)
 
-Der Rahmen liest diese konkret verzeichneten Lebensalter als substantiell zutreffend für die tatsächlichen Lebensspannen der genannten Individuen.{{ <footnote id="3" /> }} Die Genealogie von Genesis 5 ist daher der zentrale primärquellenbasierte Beleg für die operative Präsenz des Baumes des Lebens in der vorsintflutlichen Periode — sie bewahrt das biographische Protokoll von Wesen, die die Langlebigkeitsbehandlung in begrenztem Maße erhielten.
+Der Rahmen liest diese verzeichneten Lebensalter als die tatsächlichen Lebensspannen der genannten Individuen.{{ <footnote id="3" /> }} Die Genealogie von Genesis 5 ist daher der zentrale primärquellenbasierte Beleg für die operative Präsenz des Baumes des Lebens in der vorsintflutlichen Periode — sie bewahrt die biographische Aufzeichnung über Wesen, die die Langlebigkeitsbehandlung in begrenztem Maße erhielten.
 
 ### Die bildlichen Verweise der Weisheitstradition
 
@@ -355,7 +351,7 @@ Die Weisheitsliteratur der Hebräischen Bibel enthält mehrere bildliche Verwend
 - **Sprüche 13,12**: *„Die Hoffnung, die sich verzögert, ängstet das Herz; wenn aber kommt, was man begehrt, das ist ein Baum des Lebens.“*
 - **Sprüche 15,4**: *„Eine sanfte Zunge ist ein Baum des Lebens; aber eine falsche zerbricht den Geist.“*
 
-Diese bildlichen Verwendungen wenden die Konstruktion vom Baum des Lebens auf bestimmte positive Eigenschaften an (Weisheit, Gerechtigkeit, erfüllte Hoffnung, sanfte Rede), mit dem zugrundeliegenden Sinn, dass diese Eigenschaften den substantiellen lebensverlängernden Nutzen bieten, den der Baum des Lebens speziell bezeichnet. Der Rahmen liest diese bildlichen Verwendungen als Bewahrung kultureller Erinnerung an den Baum des Lebens als substantiell wohltuende Wirklichkeit, wobei die bildliche Anwendung der Weisheitstradition die breitere kulturelle Anerkennung der positiven Assoziationen des Motivs vom Baum des Lebens widerspiegelt.
+Diese bildlichen Verwendungen wenden die Konstruktion vom Baum des Lebens auf Weisheit, Gerechtigkeit, erfüllte Hoffnung und sanfte Rede an — jede davon dargestellt als Quelle des lebensverlängernden Nutzens, den der Baum bezeichnet. Der Rahmen liest sie als Bewahrung kultureller Erinnerung an den Baum des Lebens als realen und erstrebenswerten Nutzen, vertraut genug, um der Weisheitstradition als feststehendes Bild zu dienen.
 
 ### Hesekiel 47,12 — die Bäume am Strom des Lebens
 
@@ -477,11 +473,7 @@ Die spezifischen politischen Erwägungen des Rates:
 - **Die nachflutliche Beschränkung** spiegelt die spezifische Antwort des Rates auf die bedrohliche Entwicklung der vorsintflutlichen Zivilisation wider — nachdem die Flut die breitere Bevölkerung vernichtet hatte, die verschiedene Vorteile von den verbannten Schöpfern erhalten hatte, beschränkte der Rat in der Folge die Langlebigkeitsgewährungs-Politik strenger.
 - **Die gegenwärtige Vorbereitung im Wassermann-Zeitalter** spiegelt die schließliche Erkenntnis des Rates wider, dass die Menschheit hinreichende Reife entwickelt hat, um Zugang zu substantieller Allianztechnologie zu rechtfertigen, wobei die offene Rückkehr an der Botschaft die formelle Ausweitung der Langlebigkeitstechnologie auf die Menschheit einläuten soll.
 
-Der Baum des Lebens ist daher in Weisen politisch bedeutsam, die über seinen biologisch-technischen Charakter hinausgehen — die Verteilung der Technologie war über die breitere Geschichte des Rahmens hinweg eine fortdauernde politische Frage, wobei die verschiedenen operativen Entscheidungen den breiteren politisch-historischen Kontext widerspiegeln.
-
 ## Anwendung im gesamten Korpus
-
-Die Rolle des Baumes des Lebens im breiteren Korpus erstreckt sich über mehrere unterschiedliche Bereiche.
 
 ### Die patriarchalen Lebensspannen
 
@@ -489,7 +481,7 @@ Die patriarchale Genealogie von Genesis 5 ist der zentrale Beleg des Rahmens fü
 
 Die Lesart der Lebensspannen durch den Rahmen:
 
-- Die überlieferten Zahlen sind substantiell zutreffend für die tatsächlichen Lebensspannen der genannten Individuen
+- Die überlieferten Zahlen sind die tatsächlichen Lebensspannen der genannten Individuen
 - Die Lebensspannen spiegeln die operative Wirklichkeit der begrenzten Langlebigkeitsgewährung wider
 - Die Asymmetrie zwischen den patriarchalen Lebensspannen und den normalen Lebensspannen der breiteren menschlichen Bevölkerung spiegelt den begrenzten und selektiven Charakter der Gewährung wider
 - Die fortschreitende Reduktion der Lebensspannen über die nachflutlichen Generationen hinweg spiegelt die Beschränkungspolitik des Rates wider
@@ -516,14 +508,12 @@ Die zeitgenössische Forschungsbahn zur Langlebigkeit (Yamanaka-Faktoren, partie
 
 ## Abgrenzung von benachbarten Konzepten
 
-Der Baum des Lebens muss sorgfältig von mehreren benachbarten Konzepten abgegrenzt werden, um Verwechslung zu vermeiden.
-
 ### Der Baum des Lebens vs. der Baum der Erkenntnis von Gut und Böse
 
 Die beiden Eden-Bäume sind gepaart, aber funktional verschieden:
 
 - **Der Baum des Lebens** ist die lebensspannenverlängernde Biotechnologie, mit der operativen Funktion, die biologische Existenz zu verlängern
-- **Der Baum der Erkenntnis von Gut und Böse** ist das beschränkte wissenschaftliche Wissensarchiv, mit der operativen Funktion, substantielles wissenschaftliches und technologisches Wissen bereitzustellen
+- **Der Baum der Erkenntnis von Gut und Böse** ist das beschränkte wissenschaftliche Wissensarchiv, mit der operativen Funktion, wissenschaftliches und technologisches Wissen bereitzustellen
 
 Die Bäume sind in der Genesis-Erzählung gepaart, weil sie die beiden zentralen Ressourcen der Eden-Installation mit beschränktem Zugang sind, beide dem ursprünglichen Verbot unterworfen. Das Enthüllungsereignis in Eden (behandelt im Eintrag [Schlange](../serpent/)) betraf speziell den Zugang zum Baum der Erkenntnis, nicht zum Baum des Lebens — das Verbot des Baumes des Lebens nach der Enthüllung (Genesis 3,22–24) war die spezifische Antwort des Rates, um Menschen daran zu hindern, zusätzlich zu dem soeben erworbenen Wissen auch Langlebigkeit zu erwerben.
 
@@ -553,8 +543,6 @@ Der Baum des Lebens ist eine spezifische Technologie, keine Kategorie von Wesen.
 
 ## Moderne Neudeutungen
 
-Das Material zum Baum des Lebens war Gegenstand umfangreicher moderner neudeutender Auseinandersetzung über mehrere Traditionen hinweg. Die zentralen Stränge verdienen Behandlung.
-
 ### Die kabbalistische Sephirot-Tradition
 
 Der kabbalistische Baum des Lebens (*ʿEṣ Ḥayyim* im Hebräischen, mit derselben Konstruktion wie der Genesis-Baum des Lebens) ist das zentrale kosmologische Diagramm der mittelalterlichen und frühneuzeitlichen kabbalistischen Tradition. Die zentralen Merkmale:
@@ -578,14 +566,14 @@ Der kabbalistische Baum des Lebens (*ʿEṣ Ḥayyim* im Hebräischen, mit derse
 
 **Die zentralen Texte.** Das *Sefer Yetzirah* („Buch der Formung“, verfasst irgendwann zwischen dem 3. und 6. Jahrhundert n. Chr.) liefert grundlegendes Material;{{ <cite id="sefer-yetzirah" text="[8]" title="*Sefer Yetzirah* (Übers. Kaplan, 1997) — der grundlegende Sephirot-Rahmen" /> }} das *Bahir* (12. Jahrhundert) entwickelt den frühmittelalterlichen kabbalistischen Rahmen; der *Sohar* (in seiner bewahrten Form um das späte 13. Jahrhundert verfasst) liefert den zentralen klassischen kabbalistischen Text;{{ <cite id="zohar-pritzker" text="[9]" title="Der Sohar, Pritzker-Ausgabe (Matt et al., 2003–2017)" /> }} die verschiedenen lurianischen Werke (durch Hayyim Vital und andere Schüler bewahrt) entwickeln die lurianische Synthese.{{ <cite id="major-trends-jewish-mysticism" text="[10]" title="Scholem, *Major Trends in Jewish Mysticism* (1941)" /> }}{{ <cite id="idel-kabbalah-new-perspectives" text="[11]" title="Idel, *Kabbalah: New Perspectives* (1988)" /> }}{{ <cite id="matt-essential-kabbalah" text="[12]" title="Matt, *The Essential Kabbalah* (1996)" /> }}
 
-Das Verhältnis des Rahmens zum kabbalistischen Baum des Lebens ist kritisch-respektvoll. Das raëlianische Quellenmaterial identifiziert die Kabbala als *„das der Wahrheit nächste Buch“* jeder religiösen Tradition — eine auffällige Würdigung, die substantielle Anerkennung der Bewahrung zutreffenden Gehalts durch die kabbalistische Tradition verzeichnet.{{ <footnote id="4" /> }} Der Rahmen respektiert speziell:
+Das Verhältnis des Rahmens zum kabbalistischen Baum des Lebens ist kritisch-respektvoll. Das raëlianische Quellenmaterial identifiziert die Kabbala als *„das der Wahrheit nächste Buch“* unter allen religiösen Traditionen.{{ <footnote id="4" /> }} Der Rahmen respektiert speziell:
 
-- Die Erkenntnis der kabbalistischen Tradition, dass die zugrundeliegende Wirklichkeit eine strukturierte Vielheit verwandter Wesen/Prinzipien statt einer einfachen monotheistischen Einzelheit umfasst
+- Die Erkenntnis der kabbalistischen Tradition, dass die zugrundeliegende Wirklichkeit eine strukturierte Vielheit verwandter Wesen/Prinzipien statt einer einfachen monotheistischen Einzigkeit umfasst
 - Das kabbalistische Vokabular der *Sephirot* als Bewahrung fragmentarischer Erinnerung an die breitere kosmisch-politisch-strukturelle Wirklichkeit
 - Die lurianischen Konzepte kosmischer Katastrophe und Reparatur (*tikkun olam*) als Bewahrung fragmentarischer Erinnerung an die tatsächlichen politisch-historischen Konflikte, die der Rahmen des Korpus liest
-- Die Bewahrung substantiellen Gehalts durch die kabbalistische Tradition trotz ihrer esoterischen Überlieferung
+- Die Bewahrung dieses Materials durch die Tradition über Jahrhunderte esoterischer Überlieferung hinweg
 
-Der Rahmen übernimmt den kabbalistischen Baum des Lebens nicht als operative Form des Baumes des Lebens im Rahmen. Der kabbalistische Baum ist hauptsächlich ein kosmologisch-emanationistisches Diagramm; der Baum des Lebens des Rahmens ist hauptsächlich eine Biotechnologie. Die beiden sind verwandt (beide verwenden dieselbe zugrundeliegende Terminologie *ʿēṣ ḥayyim* und beide verweisen auf substantielle kosmisch-historische Wirklichkeiten), aber in ihrem konkreten Gehalt und operativen Charakter verschieden.
+Der Rahmen übernimmt den kabbalistischen Baum des Lebens nicht als operative Form des Baumes des Lebens im Rahmen. Der kabbalistische Baum ist hauptsächlich ein kosmologisch-emanationistisches Diagramm; der Baum des Lebens des Rahmens ist hauptsächlich eine Biotechnologie. Die beiden sind verwandt — sie teilen die Terminologie *ʿēṣ ḥayyim*, und der Rahmen geht davon aus, dass sich jeder von ihnen auf eine reale kosmisch-historische Wirklichkeit bezieht —, aber in Gehalt und operativem Charakter verschieden.
 
 ### Christlich-theologische Traditionen von Unsterblichkeit und Auferstehung
 
@@ -631,14 +619,12 @@ Andere Labore (Juan Carlos Izpisua Belmonte am Salk Institute, Vittorio Sebastia
 
 Der Korpus liest die zeitgenössische Langlebigkeitsforschung als Entwicklung in Richtungen, die mit der Lesart des Rahmens vom Baum des Lebens vereinbar sind. Die zeitgenössische Forschung bestätigt den Rahmen nicht direkt — die gegenwärtige Forschung hat keine praktische Unsterblichkeit hervorgebracht, und die Zelltransfer-plus-Gedächtnisübertragungs-Technologie im Besonderen bleibt jenseits der heutigen wissenschaftlichen Möglichkeiten. Doch die Stoßrichtung der Forschung zeigt, dass die spezifischen Aussagen des Rahmens über Biotechnologie biologisch nicht unmöglich sind. Eine fortgeschrittenere Zivilisation mit mehreren tausend Jahren anhaltender Forschung könnte plausibel die Technologien entwickelt haben, die der Rahmen den Elohim zuschreibt.
 
-Die ausführliche Behandlung der zeitgenössischen Forschungsbahn im Zusammenhang mit der Lesart des breiteren Rahmens lebt im breiteren Kapitelmaterial des Wheel-of-Heaven-Korpus.
-
 ### Sendy über den Baum des Lebens
 
 **Jean Sendy** entwickelte den wichtigsten wissenschaftlichen Vorläufer der Lesart des Rahmens vom Baum des Lebens. Sendys *Ces dieux qui firent le ciel et la terre* (1969) und verwandte Werke behandeln den Genesis-Baum des Lebens als Verweis auf tatsächliche lebensspannenverlängernde Biotechnologie statt als theologisches Symbol oder mythologisches Motiv.{{ <cite id="those-gods-who-made-heaven-and-earth" text="[18]" title="Sendy, *Ces dieux qui firent le ciel et la terre* (1969)" /> }} Zu Sendys spezifischen Beiträgen gehören:
 
-- Die philologisch-historische Lesart des hebräischen *ʿēṣ ha-ḥayyîm* als Bewahrung substantiellen operativen Gehalts
-- Die Erkenntnis, dass die patriarchalen Lebensspannen aus Genesis 5 als substantiell zutreffend statt als symbolisch gelesen werden sollten
+- Die philologisch-historische Lesart des hebräischen *ʿēṣ ha-ḥayyîm* als Bewahrung operativen Gehalts
+- Die Lesart der patriarchalen Lebensspannen aus Genesis 5 als tatsächliche Lebensalter statt als symbolische Zahlen
 - Die breitere Behandlung des Eden-Materials als Bewahrung zutreffenden politisch-historischen Gehalts statt als religiöse Mythologie
 - Die Integration des Materials zum Baum des Lebens mit der breiteren, von der Allianz vermittelten Geschichte, die Sendy rekonstruierte
 
@@ -651,7 +637,7 @@ Die Lesart des Rahmens vom Baum des Lebens ist strukturell auf Sendys Ansatz aus
 - Das hebräische *ʿēṣ ha-ḥayyîm*, gelesen als Verweis auf eine konkrete Biotechnologie statt als theologisches Symbol
 - Die patriarchalen Lebensspannen, wörtlich gelesen als die tatsächlichen Lebensspannen, die die genannten Individuen erreichten
 - Die verschiedenen Verweise der Hebräischen Bibel auf den Baum des Lebens (die Verwendungen der Weisheitsliteratur, die Hesekiel-Vision, das breitere Material), gelesen als Bewahrung operativen Gehalts
-- Die breitere Integration mit Biglinos streng-translationaler Lesart der Hebräischen Bibel als Bewahrung substantiellen operativen Gehalts
+- Die Integration des Materials zum Baum des Lebens in seine breitere streng-translationale Lesart der Hebräischen Bibel
 
 Die Lesart des Rahmens ist auf methodischer Ebene weitgehend auf Biglinos Lesart ausgerichtet, mit substantieller Überschneidung bei spezifischen lexikalisch-philologischen Lesarten.
 
@@ -659,13 +645,9 @@ Die Lesart des Rahmens ist auf methodischer Ebene weitgehend auf Biglinos Lesart
 
 **Paul Anthony Wallis**' Auseinandersetzung mit dem Material zum Baum des Lebens in seinem breiteren Korpus entwickelt eine substantielle Behandlung der zugrundeliegenden Biotechnologie und ihrer operativen Geschichte.{{ <cite id="wallis-eden-conspiracy" text="[20]" title="Wallis, *The Eden Conspiracy* (2024)" /> }} Zu Wallis' spezifischen Beiträgen gehören die strukturelle Lesart der spezifischen Infrastruktur der Eden-Installation (einschließlich des Baumes des Lebens als zentraler Komponente), die sorgfältige Behandlung der nach-edenischen patriarchalen Gewährungen als historisch-operative Ereignisse sowie die vergleichende Auseinandersetzung mit parallelen antiken Verweisen auf Biotechnologie.
 
-### Das Verhältnis des Rahmens zum breiteren Feld
-
-Die Lesart des Korpus vom Baum des Lebens ist innerhalb dieses Feldes wie folgt positioniert: ausgerichtet auf Sendys, Biglinos und Wallis' Lesarten als die wichtigsten wissenschaftlichen Vorläufer; respektvoll gegenüber der zugrundeliegenden Intuition der kabbalistischen Tradition, dass der Baum des Lebens auf eine substantielle kosmische Wirklichkeit verweist, während er den spezifischen emanationistischen Sephirot-Apparat nicht unterstützt; respektvoll gegenüber den verschiedenen Auseinandersetzungen der christlich-theologischen Tradition, während er die typologisch-symbolischen Lesarten nicht übernimmt; ausgerichtet auf die zeitgenössische Langlebigkeitsforschung, indem er festhält, dass die spezifischen biologischen Aussagen des Rahmens im Bereich biologisch erreichbarer Technologie liegen; strukturell verschieden von der etablierten historisch-kritischen Bibelwissenschaft auf der Ebene der zugrundeliegenden Ontologie; und die Entwicklung der spezifischen korpusinternen Lesart (die fünf operativen Phasen, die ewige Technologie, die Parallelen zur zeitgenössischen Forschungsbahn) als der eigenständige Beitrag des Rahmens zum breiteren neudeutenden Feld.
-
 ## Vergleichende Beobachtungen
 
-Die Bildwelt des heiligen Baumes erscheint über eine außerordentlich weite Bandbreite kulturell-religiöser Traditionen weltweit. Der Korpus liest dieses kulturübergreifende Muster als Beleg für breitere operative Wirklichkeiten, die in fragmentarischer Form über die verschiedenen Traditionen hinweg bewahrt wurden.{{ <footnote id="6" /> }} Die zentralen kulturübergreifenden Fälle verdienen Behandlung.
+Die Bildwelt des heiligen Baumes erscheint über eine außerordentlich weite Bandbreite kulturell-religiöser Traditionen weltweit. Der Korpus liest dieses kulturübergreifende Muster als Beleg für breitere operative Wirklichkeiten, die in fragmentarischer Form über die verschiedenen Traditionen hinweg bewahrt wurden.{{ <footnote id="6" /> }}
 
 ### Das nordische Yggdrasil
 

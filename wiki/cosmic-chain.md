@@ -340,7 +340,7 @@ So read, the prayer is less a petition for divine intervention than a program: h
 
 The framework's account of Earth's future gives the chain's forward extension its content:
 
-**The Aquarian-age inheritance evaluation** (1945–present). Earth's humanity is being evaluated against the moral, scientific, and political maturity required to receive the alliance's knowledge and continue the chain; the detailed treatment is in the [Cosmic Competition](../cosmic-competition/) entry.
+**The Aquarian-age inheritance evaluation** (1946–present). Earth's humanity is being evaluated against the moral, scientific, and political maturity required to receive the alliance's knowledge and continue the chain; the detailed treatment is in the [Cosmic Competition](../cosmic-competition/) entry.
 
 **The inheritance event** (projected, following the Aquarian-age preparation). The accumulated knowledge of the alliance is transmitted to humanity at the embassy, after the alliance's open return, providing the basis for Earth's transition from created to creator civilization; the detailed treatment is in the [Embassy](../embassy/) entry.
 

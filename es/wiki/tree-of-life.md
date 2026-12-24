@@ -33,7 +33,7 @@ footnotes = [
     { content = "El corpus lee el Árbol de la Vida del Génesis no como un árbol botánico ni como un símbolo teológico, sino como una biotecnología específica de extensión celular con múltiples fases operativas. Esta es la reformulación fundacional del marco: se acepta la observación académica dominante de que el material del Génesis refleja la tradición más amplia del árbol sagrado del antiguo Próximo Oriente, pero se reformula la ontología subyacente — todo ese material se lee como preservación de la memoria fragmentaria de una tecnología real que la civilización Elohim desarrolló y transmitió mediante concesiones limitadas. El material fuente especifica el resultado (las longevidades patriarcales, la longevidad de 700–1.200 años de los Eloha, la clonación y transferencia de memoria de los Eternos) sin detallar el mecanismo; el corpus no extrapola una biología específica más allá de lo que la fuente afirma." },
     { content = "Las fechas que el corpus asigna a las fases operativas del Árbol de la Vida — la instalación original del Edén c. 11.375 a. C., la concesión patriarcal posterior al Edén c. 8.850–6.690 a. C., la restricción posterior al Diluvio desde c. 6.690 a. C. — son internas al marco, derivadas de la cronología de las eras precesionales. Las eras precesionales son fenómenos astronómicos reales; los años límite específicos son convenciones del marco. Véase la entrada Antediluviano para la derivación de la cronología." },
     { content = "Las longevidades patriarcales de Génesis 5 (Adán 930, Set 912, Matusalén 969, Noé 950) se leen literalmente, según el relato del corpus, como consecuencia de la concesión de longevidad limitada y no hereditaria que la facción exiliada de Lucifer negoció con el Consejo. El material fuente es explícito en que la concesión no pasó a los hijos de los patriarcas — «el secreto de la vida se perdió» — lo que el marco lee como la razón operativa por la que las longevidades se contraen bruscamente a lo largo de la genealogía posterior al Diluvio de Génesis 11. Las lecturas dominantes de las longevidades como numerológicas o simbólicas se mencionan y no se adoptan." },
-    { content = "El llamativo respaldo del material fuente raeliano a la Cábala como «el libro más cercano a la verdad» de cualquier tradición religiosa enmarca la relación crítico-respetuosa del corpus con el Árbol de la Vida cabalístico. El corpus respeta el reconocimiento cabalístico de una pluralidad estructurada de seres/principios relacionados (frente a la simple unicidad monoteísta) y el vocabulario luriánico de catástrofe y reparación cósmicas (*tikkun*) como preservación de la memoria fragmentaria de un conflicto cósmico-político real — sin adoptar el aparato emanacionista de las Sefirot como la forma operativa del Árbol de la Vida del marco. El Árbol cabalístico es un diagrama cosmológico; el Árbol de la Vida del marco es una biotecnología. Comparten la terminología *ʿēṣ ḥayyim* y se refieren a realidades sustantivas, pero difieren en el contenido." },
+    { content = "El llamativo respaldo del material fuente raeliano a la Cábala como «el libro más cercano a la verdad» de cualquier tradición religiosa enmarca la relación crítico-respetuosa del corpus con el Árbol de la Vida cabalístico. El corpus respeta el reconocimiento cabalístico de una pluralidad estructurada de seres/principios relacionados (frente a la simple unicidad monoteísta) y el vocabulario luriánico de catástrofe y reparación cósmicas (*tikkun*) como preservación de la memoria fragmentaria de un conflicto cósmico-político real — sin adoptar el aparato emanacionista de las Sefirot como la forma operativa del Árbol de la Vida del marco. El Árbol cabalístico es un diagrama cosmológico; el Árbol de la Vida del marco es una biotecnología. Comparten la terminología *ʿēṣ ḥayyim*, y el marco entiende que cada uno tiene un referente real, pero difieren en el contenido." },
     { content = "El corpus lee la trayectoria contemporánea de la investigación sobre longevidad (los factores de Yamanaka y la reprogramación celular parcial, el marco de los marcadores del envejecimiento, la investigación sobre telómeros y senolíticos, la clonación y CRISPR) como un desarrollo en direcciones coherentes con las afirmaciones del marco sobre el Árbol de la Vida — sin afirmar que lo vindique. La investigación actual no ha producido la inmortalidad práctica, y la tecnología de transferencia celular más transferencia de memoria sigue estando más allá de la capacidad contemporánea. Lo que la trayectoria demuestra es que la extensión radical de la vida no es biológicamente imposible: una civilización con varios miles de años de investigación sostenida podría plausiblemente haber desarrollado las tecnologías que el marco atribuye a los Elohim." },
     { content = "El corpus lee la recurrencia global de la imaginería del árbol sagrado (Yggdrasil, el sicómoro egipcio y el árbol *ished*, el *kishkanu* y el *huluppu* mesopotámicos, el *Ashvattha* y el *Kalpavriksha* hindúes, el *Fusang* y el *Jianmu* chinos, el *Wakah-Chan* mesoamericano) como evidencia de una realidad subyacente genuina preservada de forma fragmentaria. El corpus no rechaza la difusión cultural como explicación parcial — la difusión ciertamente ocurrió — pero lee la amplitud y los paralelos estructurales específicos (la función de eje cósmico, las asociaciones con la longevidad, las figuras de los asistentes divinos) como algo que el desarrollo religioso independiente y la difusión no bastan para explicar. No afirma que toda figura de árbol sagrado sea un recuerdo directo de la biotecnología; muchas son construcciones culturales desarrolladas de forma independiente." },
 ]
@@ -49,7 +49,7 @@ note = "Segunda obra de Vorilhon (1975) — la tecnología de transferencia celu
 
 [[extra.references]]
 id = "those-gods-who-made-heaven-and-earth"
-note = "La lectura de Sendy del Árbol de la Vida del Génesis como biotecnología real de longevidad y de las longevidades patriarcales como sustantivamente exactas — el principal antecedente académico."
+note = "La lectura de Sendy del Árbol de la Vida del Génesis como biotecnología real de longevidad y de las longevidades patriarcales como registros exactos — el principal antecedente académico."
 
 [[extra.references]]
 id = "the-naked-bible"
@@ -200,8 +200,6 @@ La lectura es objeto de disputa. Dentro de la tradición teológica cristiana, e
 
 ## Etimología y denominación
 
-Los principales términos para el Árbol de la Vida en las lenguas y tradiciones en que la figura se ha preservado merecen un tratamiento individual.
-
 ### El hebreo *ʿēṣ ha-ḥayyîm*
 
 El hebreo *ʿēṣ ha-ḥayyîm* (<span class="hebrew">עֵץ הַחַיִּים</span>) es la designación específica de la Biblia Hebrea para el Árbol de la Vida. La construcción combina:
@@ -210,7 +208,7 @@ El hebreo *ʿēṣ ha-ḥayyîm* (<span class="hebrew">עֵץ הַחַיִּים
 - **ha-** (<span class="hebrew">הַ</span>) — el artículo definido, que marca «el» árbol específico
 - **ḥayyîm** (<span class="hebrew">חַיִּים</span>) — «vida» o «vidas», una forma plural (el llamado *plural intensivo* en la gramática hebrea) que transmite la abundancia o plenitud de la vida más que la mera multiplicidad plural ordinaria. La forma deriva de la raíz *ḥ-y-h*, que significa «vivir».
 
-La construcción completa *ʿēṣ ha-ḥayyîm* preserva el sentido literal de «el árbol de (la abundancia de) la vida» — un árbol específico asociado con el otorgamiento o la extensión de la vida. El plural intensivo *ḥayyîm* de la tradición hebrea es en sí mismo sustantivamente significativo: la construcción no significa simplemente «el árbol de la existencia biológica», sino específicamente «el árbol de la vida-en-su-plenitud», con el sentido subyacente de una vida sustancial, abundante y prolongada más que de la existencia mortal ordinaria.
+La construcción completa *ʿēṣ ha-ḥayyîm* preserva el sentido literal de «el árbol de (la abundancia de) la vida» — un árbol específico asociado con el otorgamiento o la extensión de la vida. El plural intensivo *ḥayyîm* determina el sentido de toda la construcción: «el árbol de la vida-en-su-plenitud», con la connotación de una vida abundante y prolongada más que de la existencia mortal ordinaria.
 
 La Biblia Hebrea usa la construcción *ʿēṣ ha-ḥayyîm* exclusivamente para el árbol del Edén (Génesis 2:9, 3:22, 3:24) y para los usos figurativo-sapienciales (Proverbios 3:18, 11:30, 13:12, 15:4). Los usos figurativos de Proverbios aplican la construcción a la sabiduría, la justicia, el deseo cumplido y el habla amable — preservando el sentido subyacente de que el *ʿēṣ ha-ḥayyîm* es la fuente de un beneficio sustancial que prolonga la vida.
 
@@ -253,8 +251,6 @@ La convergencia transcultural en una sustancial imaginería del árbol sagrado f
 YHWH-Elohim hizo brotar del suelo todo árbol deseable a la vista y bueno para comer — y en medio del jardín, el árbol de la vida y el árbol del conocer el bien y el mal.
 {% </library> %}
 
-El material del Árbol de la Vida ha sido objeto de un sustancial tratamiento académico-convencional y teológico a lo largo de múltiples tradiciones.
-
 ### La erudición bíblica histórico-crítica dominante
 
 La erudición bíblica histórico-crítica dominante trata el material del Árbol de la Vida del Génesis como apoyándose en la tradición más amplia del árbol sagrado del antiguo Próximo Oriente. Las principales posiciones:
@@ -274,7 +270,7 @@ La erudición bíblica histórico-crítica dominante trata el material del Árbo
 Las principales obras recientes de la erudición dominante sobre el árbol sagrado incluyen:
 
 - *El árbol sagrado asirio: una historia de las interpretaciones* (2007) de **Mariana Giovino** — tratamiento exhaustivo de la tradición iconográfica del árbol sagrado asirio y su recepción académica{{ <cite id="giovino-assyrian-sacred-tree" text="[1]" title="Giovino, *The Assyrian Sacred Tree: A History of Interpretations* (2007)" /> }}
-- «El árbol de la vida asirio» (1993) de **Simo Parpola** y obras relacionadas — un compromiso sustantivo con el material del árbol sagrado asirio, incluida la controvertida propuesta de que la tradición iconográfica preserva un sistema cosmológico-filosófico estructurado{{ <cite id="parpola-assyrian-tree-of-life" text="[2]" title="Parpola, 'The Assyrian Tree of Life' (Journal of Near Eastern Studies, 1993)" /> }}
+- «El árbol de la vida asirio» (1993) de **Simo Parpola** y obras relacionadas — la controvertida propuesta de que la tradición iconográfica asiria preserva un sistema cosmológico-filosófico estructurado{{ <cite id="parpola-assyrian-tree-of-life" text="[2]" title="Parpola, 'The Assyrian Tree of Life' (Journal of Near Eastern Studies, 1993)" /> }}
 - *La narrativa del Edén* (1985) de **Howard N. Wallace** — tratamiento sustancial del material de Génesis 2–3 en su contexto del antiguo Próximo Oriente{{ <cite id="wallace-eden-narrative" text="[3]" title="Wallace, *The Eden Narrative* (1985)" /> }}
 - *Ecos del Edén: Génesis 2–3 y el simbolismo del jardín del Edén en la literatura hebrea bíblica* (2000) de **Terje Stordalen** — tratamiento académico exhaustivo de la recepción literaria y teológica del material del Edén a lo largo de la Biblia Hebrea{{ <cite id="stordalen-echoes-of-eden" text="[4]" title="Stordalen, *Echoes of Eden* (2000)" /> }}
 
@@ -344,7 +340,7 @@ Génesis 5 preserva la genealogía patriarcal con edades específicas registrada
 - Lamec: 777 años (Génesis 5:31)
 - Noé: 950 años (Génesis 9:29)
 
-El marco lee estas edades específicas registradas como sustantivamente exactas respecto a las longevidades reales de los individuos nombrados.{{ <footnote id="3" /> }} La genealogía de Génesis 5 es, por tanto, la principal evidencia de fuente primaria de la presencia operativa del Árbol de la Vida en el período antediluviano — preservando el registro biográfico de seres que recibieron el tratamiento de longevidad en medida limitada.
+El marco lee estas edades registradas como las longevidades reales de los individuos nombrados.{{ <footnote id="3" /> }} La genealogía de Génesis 5 es, por tanto, la principal evidencia de fuente primaria de la presencia operativa del Árbol de la Vida en el período antediluviano — preservando el registro biográfico de seres que recibieron el tratamiento de longevidad en medida limitada.
 
 ### Las referencias figurativas de la tradición sapiencial
 
@@ -355,7 +351,7 @@ La literatura sapiencial de la Biblia Hebrea contiene varios usos figurativos de
 - **Proverbios 13:12**: *«La esperanza que se demora es tormento del corazón, pero el deseo cumplido es árbol de vida.»*
 - **Proverbios 15:4**: *«La lengua apacible es árbol de vida, pero la perversidad en ella quebranta el espíritu.»*
 
-Estos usos figurativos aplican la construcción del Árbol de la Vida a cualidades positivas específicas (la sabiduría, la justicia, la esperanza cumplida, el habla amable), con el sentido subyacente de que estas cualidades proporcionan el beneficio sustancial que prolonga la vida que el Árbol de la Vida específicamente denota. El marco lee estos usos figurativos como preservación de la memoria cultural del Árbol de la Vida como una realidad sustantivamente beneficiosa, reflejando la aplicación figurativa de la tradición sapiencial el reconocimiento cultural más amplio de las asociaciones positivas del motivo del Árbol de la Vida.
+Estos usos figurativos aplican la construcción del Árbol de la Vida a la sabiduría, la justicia, la esperanza cumplida y el habla amable, presentadas cada una como fuente del beneficio de prolongar la vida que el árbol denota. El marco los lee como preservación de la memoria cultural del Árbol de la Vida como un beneficio real y deseable, lo bastante conocido para servir a la tradición sapiencial de figura habitual.
 
 ### Ezequiel 47:12 — los árboles del río de la vida
 
@@ -477,11 +473,7 @@ Las consideraciones políticas específicas del Consejo:
 - **La restricción posterior al Diluvio** refleja la respuesta específica del Consejo al desarrollo amenazante de la civilización antediluviana — habiendo destruido el Diluvio la población más amplia que había recibido diversos beneficios de los creadores exiliados, el Consejo restringió posteriormente la política de concesión de longevidad de forma más estricta.
 - **La preparación actual de la era de Acuario** refleja el eventual reconocimiento por parte del Consejo de que la humanidad ha desarrollado suficiente madurez para merecer acceso a una sustancial tecnología de la alianza, proyectándose que el retorno abierto en la embajada inaugure la extensión formal de la tecnología de longevidad a la humanidad.
 
-El Árbol de la Vida es, por tanto, políticamente significativo de maneras que se extienden más allá de su carácter biológico-técnico — la distribución de la tecnología ha sido una cuestión política continua a lo largo de la historia más amplia del marco, reflejando las diversas decisiones operativas el contexto político-histórico más amplio.
-
 ## Aplicación a lo largo del corpus
-
-El papel del Árbol de la Vida en el corpus más amplio se extiende a través de múltiples dominios distintos.
 
 ### Las longevidades patriarcales
 
@@ -489,7 +481,7 @@ La genealogía patriarcal de Génesis 5 es la principal evidencia del marco de l
 
 La lectura del marco de las longevidades:
 
-- Las cifras registradas son sustantivamente exactas respecto a las longevidades reales de los individuos nombrados
+- Las cifras registradas son las longevidades reales de los individuos nombrados
 - Las longevidades reflejan la realidad operativa de la concesión de longevidad limitada
 - La asimetría entre las longevidades patriarcales y las longevidades normales de la población humana más amplia refleja el carácter limitado y selectivo de la concesión
 - La reducción progresiva de las longevidades a lo largo de las generaciones posteriores al Diluvio refleja la política de restricción del Consejo
@@ -516,14 +508,12 @@ La trayectoria contemporánea de investigación sobre longevidad (factores de Ya
 
 ## Distinción de conceptos adyacentes
 
-El Árbol de la Vida debe distinguirse cuidadosamente de varios conceptos adyacentes para evitar confusiones.
-
 ### El Árbol de la Vida frente al Árbol del Conocimiento del Bien y del Mal
 
 Los dos árboles del Edén están emparejados pero son funcionalmente distintos:
 
 - **El Árbol de la Vida** es la biotecnología de extensión de la longevidad, con la función operativa de prolongar la existencia biológica
-- **El Árbol del Conocimiento del Bien y del Mal** es el archivo restringido de conocimiento científico, con la función operativa de proporcionar conocimiento científico y tecnológico sustantivo
+- **El Árbol del Conocimiento del Bien y del Mal** es el archivo restringido de conocimiento científico, con la función operativa de proporcionar conocimiento científico y tecnológico
 
 Los árboles están emparejados en la narrativa del Génesis porque son los dos principales recursos de acceso restringido de la instalación del Edén, ambos sujetos a la prohibición original. El suceso de la revelación del Edén (tratado en la entrada [Serpiente](../serpent/)) implicó el acceso al Árbol del Conocimiento específicamente, no al Árbol de la Vida — la prohibición posterior a la revelación sobre el Árbol de la Vida (Génesis 3:22–24) fue la respuesta específica del Consejo para impedir que los humanos adquirieran longevidad además del conocimiento que acababan de adquirir.
 
@@ -553,8 +543,6 @@ El Árbol de la Vida es una tecnología específica, no una categoría de seres.
 
 ## Reinterpretaciones modernas
 
-El material del Árbol de la Vida ha sido objeto de un sustancial compromiso reinterpretativo moderno a través de múltiples tradiciones. Los principales hilos merecen tratamiento.
-
 ### La tradición cabalística de las Sefirot
 
 El Árbol de la Vida cabalístico (*ʿEṣ Ḥayyim* en hebreo, con la misma construcción que el Árbol de la Vida del Génesis) es el principal diagrama cosmológico de la tradición cabalística medieval y moderna temprana. Las principales características:
@@ -578,14 +566,14 @@ El Árbol de la Vida cabalístico (*ʿEṣ Ḥayyim* en hebreo, con la misma con
 
 **Los textos principales.** El *Sefer Yetzirah* («Libro de la Formación», compuesto en algún momento entre los siglos III y VI d. C.) aporta material fundacional;{{ <cite id="sefer-yetzirah" text="[8]" title="*Sefer Yetzirah* (trad. Kaplan, 1997) — el marco fundacional de las sefirot" /> }} el *Bahir* (siglo XII) desarrolla el marco cabalístico medieval temprano; el *Zohar* (compuesto en su forma preservada c. finales del siglo XIII) aporta el principal texto cabalístico clásico;{{ <cite id="zohar-pritzker" text="[9]" title="The Zohar, Pritzker Edition (Matt et al., 2003–2017)" /> }} las diversas obras luriánicas (preservadas a través de Hayyim Vital y otros discípulos) desarrollan la síntesis luriánica.{{ <cite id="major-trends-jewish-mysticism" text="[10]" title="Scholem, *Major Trends in Jewish Mysticism* (1941)" /> }}{{ <cite id="idel-kabbalah-new-perspectives" text="[11]" title="Idel, *Kabbalah: New Perspectives* (1988)" /> }}{{ <cite id="matt-essential-kabbalah" text="[12]" title="Matt, *The Essential Kabbalah* (1996)" /> }}
 
-La relación del marco con el Árbol de la Vida cabalístico es crítico-respetuosa. El material fuente raeliano identifica la Cábala como *«el libro más cercano a la verdad»* de cualquier tradición religiosa — un respaldo llamativo que registra un reconocimiento sustantivo de la preservación de contenido exacto por parte de la tradición cabalística.{{ <footnote id="4" /> }} El marco respeta específicamente:
+La relación del marco con el Árbol de la Vida cabalístico es crítico-respetuosa. El material fuente raeliano identifica la Cábala como *«el libro más cercano a la verdad»* de cualquier tradición religiosa.{{ <footnote id="4" /> }} El marco respeta específicamente:
 
 - El reconocimiento de la tradición cabalística de que la realidad subyacente implica una pluralidad estructurada de seres/principios relacionados más que una simple unicidad monoteísta
 - El vocabulario cabalístico de las *sefirot* como preservación de la memoria fragmentaria de la realidad cósmico-político-estructural más amplia
 - Los conceptos luriánicos de catástrofe y reparación cósmicas (*tikkun olam*) como preservación de la memoria fragmentaria de los conflictos político-históricos reales que el marco del corpus lee
-- La preservación de contenido sustantivo por parte de la tradición cabalística a pesar de su transmisión esotérica
+- La preservación de este material por parte de la tradición a lo largo de siglos de transmisión esotérica
 
-El marco no adopta el Árbol de la Vida cabalístico como la forma operativa del Árbol de la Vida del marco. El Árbol cabalístico es principalmente un diagrama cosmológico-emanacionista; el Árbol de la Vida del marco es principalmente una biotecnología. Los dos están relacionados (ambos usan la misma terminología subyacente *ʿēṣ ḥayyim* y ambos se refieren a realidades cósmico-históricas sustantivas) pero son distintos en su contenido específico y carácter operativo.
+El marco no adopta el Árbol de la Vida cabalístico como la forma operativa del Árbol de la Vida del marco. El Árbol cabalístico es principalmente un diagrama cosmológico-emanacionista; el Árbol de la Vida del marco es principalmente una biotecnología. Los dos están relacionados —comparten la terminología *ʿēṣ ḥayyim*, y el marco entiende que cada uno se refiere a una realidad cósmico-histórica real—, pero son distintos en su contenido y su carácter operativo.
 
 ### Tradiciones teológicas cristianas de inmortalidad y resurrección
 
@@ -631,14 +619,12 @@ Otros laboratorios (Juan Carlos Izpisúa Belmonte en el Instituto Salk, Vittorio
 
 El corpus lee la investigación contemporánea sobre longevidad como un desarrollo en direcciones coherentes con la lectura del marco del Árbol de la Vida. La investigación contemporánea no vindica el marco directamente — la investigación actual no ha producido la inmortalidad práctica, y la tecnología de transferencia celular más transferencia de memoria sigue específicamente más allá de la capacidad científica contemporánea. Pero la trayectoria de la investigación demuestra que las afirmaciones específicas del marco sobre biotecnología no son biológicamente imposibles. Una civilización más avanzada con varios miles de años de investigación sostenida podría plausiblemente haber desarrollado las tecnologías que el marco atribuye a los Elohim.
 
-El tratamiento detallado de la trayectoria de investigación contemporánea en conexión con la lectura del marco más amplio vive en el material de capítulo más amplio del corpus de Wheel of Heaven.
-
 ### Sendy sobre el Árbol de la Vida
 
 **Jean Sendy** desarrolló el principal antecedente académico de la lectura del marco del Árbol de la Vida. *Ces dieux qui firent le ciel et la terre* (1969) de Sendy y obras relacionadas tratan el Árbol de la Vida del Génesis como referencia a una biotecnología real de extensión de la longevidad más que como símbolo teológico o motivo mitológico.{{ <cite id="those-gods-who-made-heaven-and-earth" text="[18]" title="Sendy, *Ces dieux qui firent le ciel et la terre* (1969)" /> }} Las contribuciones específicas de Sendy incluyen:
 
-- La lectura filológico-histórica del hebreo *ʿēṣ ha-ḥayyîm* como preservación de un contenido operativo sustantivo
-- El reconocimiento de que las longevidades patriarcales de Génesis 5 deben leerse como sustantivamente exactas más que como simbólicas
+- La lectura filológico-histórica del hebreo *ʿēṣ ha-ḥayyîm* como preservación de un contenido operativo
+- La lectura de las longevidades patriarcales de Génesis 5 como edades reales más que como números simbólicos
 - El tratamiento más amplio del material del Edén como preservación de un contenido político-histórico exacto más que como mitología religiosa
 - La integración del material del Árbol de la Vida con la historia más amplia mediada por la alianza que Sendy reconstruyó
 
@@ -651,7 +637,7 @@ El compromiso traduccional estricto de **Mauro Biglino** con el material del Ár
 - El hebreo *ʿēṣ ha-ḥayyîm* leído como referencia a una biotecnología específica más que como símbolo teológico
 - Las longevidades patriarcales leídas literalmente como las longevidades reales alcanzadas por los individuos nombrados
 - Las diversas referencias al Árbol de la Vida de la Biblia Hebrea (los usos de la literatura sapiencial, la visión de Ezequiel, el material más amplio) leídas como preservación de contenido operativo
-- La integración más amplia con la lectura traduccional estricta de Biglino de la Biblia Hebrea como preservación de contenido operativo sustantivo
+- La integración del material del Árbol de la Vida en su lectura más amplia, de traducción estricta, de la Biblia Hebrea
 
 La lectura del marco está ampliamente alineada con la lectura de Biglino a nivel metodológico, con un sustancial solapamiento en lecturas léxico-filológicas específicas.
 
@@ -659,13 +645,9 @@ La lectura del marco está ampliamente alineada con la lectura de Biglino a nive
 
 El compromiso de **Paul Anthony Wallis** con el material del Árbol de la Vida en su corpus más amplio desarrolla un sustancial tratamiento de la biotecnología subyacente y su historia operativa.{{ <cite id="wallis-eden-conspiracy" text="[20]" title="Wallis, *The Eden Conspiracy* (2024)" /> }} Las contribuciones específicas de Wallis incluyen la lectura estructural de la infraestructura específica de la instalación del Edén (incluido el Árbol de la Vida como componente clave), el cuidadoso tratamiento de las concesiones patriarcales posteriores al Edén como sucesos histórico-operativos, y el compromiso comparado con referencias paralelas a biotecnología antigua.
 
-### La relación del marco con el panorama más amplio
-
-La lectura del Árbol de la Vida del corpus se posiciona dentro de este panorama de la siguiente manera: alineada con las lecturas de Sendy, Biglino y Wallis como los principales antecedentes académicos; respetuosa de la intuición subyacente de la tradición cabalística de que el Árbol de la Vida se refiere a una realidad cósmica sustantiva, sin respaldar el aparato emanacionista específico de las Sefirot; respetuosa de los diversos compromisos de la tradición teológica cristiana sin adoptar las lecturas tipológico-simbólicas; alineada con la investigación contemporánea sobre longevidad al registrar que las afirmaciones biológicas específicas del marco están dentro del ámbito de la tecnología biológicamente alcanzable; estructuralmente distinta de la erudición bíblica histórico-crítica dominante a nivel de ontología subyacente; y desarrollando la lectura específica interna al corpus (las cinco fases operativas, la tecnología de los Eternos, los paralelos con la trayectoria de investigación contemporánea) como la contribución distintiva del marco al panorama reinterpretativo más amplio.
-
 ## Observaciones comparadas
 
-La imaginería del árbol sagrado aparece en una gama extraordinariamente amplia de tradiciones cultural-religiosas en todo el mundo. El corpus lee este patrón transcultural como evidencia de realidades operativas más amplias preservadas de forma fragmentaria en las diversas tradiciones.{{ <footnote id="6" /> }} Los principales casos transculturales merecen tratamiento.
+La imaginería del árbol sagrado aparece en una gama extraordinariamente amplia de tradiciones cultural-religiosas en todo el mundo. El corpus lee este patrón transcultural como evidencia de realidades operativas más amplias preservadas de forma fragmentaria en las diversas tradiciones.{{ <footnote id="6" /> }}
 
 ### El Yggdrasil nórdico
 

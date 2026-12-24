@@ -173,7 +173,7 @@ The Alliance's structure has been transformed repeatedly:
 
 **Phase VIII — Piscean-age silence (mid-to-late Pisces, c. 700–1945 CE)**. Direct interventions grow rare as the alliance lets humanity develop on its own. Of later figures, only Joseph Smith is named, in Raël's own commentary, among the prophets the movement recognises (LWTE 3:27); the corpus registers other modern movements, such as the Bábí and Bahá'í faiths, in their own terms.
 
-**Phase IX — Aquarian-age opening (1945–present)**. The 1945 atomic threshold opens the age; the alliance resumes more direct contact through Raël (the 1973–1975 contacts) and prepares the embassy for the open return.
+**Phase IX — Aquarian-age opening (1946–present)**. The 1945 atomic threshold opens the age; the alliance resumes more direct contact through Raël (the 1973–1975 contacts) and prepares the embassy for the open return.
 
 **Phase X — Aquarian-age open return (forthcoming)**. The open return at the embassy will bring the largest transformation since the Taurus-age pardon, moving the Alliance from indirect operation to formal open relations centered on the embassy.
 

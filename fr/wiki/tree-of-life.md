@@ -32,8 +32,8 @@ see_also = [
 footnotes = [
     { content = "Le corpus lit l'Arbre de Vie de la Genèse non comme un arbre botanique ou un symbole théologique, mais comme une biotechnologie précise d'extension cellulaire aux multiples phases opérationnelles. Tel est le recadrage fondateur du cadre : l'observation de l'érudition courante selon laquelle le matériau de la Genèse reflète la tradition plus large du proche-orient antique de l'arbre sacré est acceptée, mais l'ontologie sous-jacente est recadrée — tout ce matériau est lu comme préservant la mémoire fragmentaire d'une technologie réelle que la civilisation Élohim a développée et transmise par concessions limitées. Le matériau source précise le résultat (les longévités patriarcales, la longévité de 700 à 1 200 ans des Éloha, le clonage-transfert-de-mémoire des Éternels) sans détailler le mécanisme ; le corpus n'extrapole pas une biologie précise au-delà de ce qu'énonce la source." },
     { content = "Les dates que le corpus assigne aux phases opérationnelles de l'Arbre de Vie — l'installation originelle d'Éden vers 11 375 AEC, la concession patriarcale post-Éden vers 8 850–6 690 AEC, la restriction post-Déluge à partir de vers 6 690 AEC — sont internes au cadre, dérivées de la chronologie des ères précessionnelles. Les ères précessionnelles sont des phénomènes astronomiques réels ; les années-frontières précises sont des conventions de cadre. Voir l'entrée Antédiluvien pour la dérivation de la chronologie." },
-    { content = "Les longévités patriarcales de Genèse 5 (Adam 930, Seth 912, Mathusalem 969, Noé 950) sont lues littéralement selon le corpus comme la conséquence de la concession de longévité limitée et non héréditaire que la faction Lucifer exilée négocia avec le Conseil. Le matériau source est explicite sur le fait que la concession ne se transmit pas aux enfants des patriarches — « le secret de la vie fut perdu » — ce que le cadre lit comme la raison opérationnelle de la contraction brutale des longévités à travers la généalogie post-Déluge de Genèse 11. Les lectures courantes des longévités comme numérologiques ou symboliques sont notées et non adoptées." },
-    { content = "L'approbation frappante par le matériau source raëlien de la Kabbale comme « le livre le plus proche de la vérité » de toute tradition religieuse encadre la relation critique-respectueuse du corpus à l'Arbre de Vie kabbalistique. Le corpus respecte la reconnaissance kabbalistique d'une pluralité structurée d'êtres/principes apparentés (contre la simple unicité monothéiste) et le vocabulaire lurianique de catastrophe et de réparation cosmiques (*tikkun*) comme préservant la mémoire fragmentaire d'un conflit cosmico-politique réel — tout en N'ADOPTANT PAS l'appareil émanationniste des Sefirot comme forme opérationnelle de l'Arbre de Vie du cadre. L'Arbre kabbalistique est un diagramme cosmologique ; l'Arbre de Vie du cadre est une biotechnologie. Ils partagent la terminologie *ʿēṣ ḥayyim* et renvoient à des réalités substantielles, mais diffèrent par leur contenu." },
+    { content = "Les longévités patriarcales de Genèse 5 (Adam 930, Seth 912, Mathusalem 969, Noé 950) sont lues littéralement selon le corpus comme la conséquence de la concession de longévité limitée et non héréditaire que la faction Lucifer exilée négocia avec le Conseil. Le matériau source est explicite sur le fait que la concession ne se transmit pas aux enfants des patriarches — « le secret fut perdu » — ce que le cadre lit comme la raison opérationnelle de la contraction brutale des longévités à travers la généalogie post-Déluge de Genèse 11. Les lectures courantes des longévités comme numérologiques ou symboliques sont notées et non adoptées." },
+    { content = "L'approbation frappante par le matériau source raëlien de la Kabbale comme « le livre le plus proche de la vérité » de toute tradition religieuse encadre la relation critique-respectueuse du corpus à l'Arbre de Vie kabbalistique. Le corpus respecte la reconnaissance kabbalistique d'une pluralité structurée d'êtres/principes apparentés (contre la simple unicité monothéiste) et le vocabulaire lurianique de catastrophe et de réparation cosmiques (*tikkun*) comme préservant la mémoire fragmentaire d'un conflit cosmico-politique réel — tout en N'ADOPTANT PAS l'appareil émanationniste des Sefirot comme forme opérationnelle de l'Arbre de Vie du cadre. L'Arbre kabbalistique est un diagramme cosmologique ; l'Arbre de Vie du cadre est une biotechnologie. Ils partagent la terminologie *ʿēṣ ḥayyim*, et le cadre considère que chacun a un référent réel, mais ils diffèrent par leur contenu." },
     { content = "Le corpus lit la trajectoire contemporaine de la recherche sur la longévité (les facteurs de Yamanaka et la reprogrammation cellulaire partielle, le cadre des marqueurs du vieillissement, la recherche sur les télomères et les sénolytiques, le clonage et CRISPR) comme se développant dans des directions compatibles avec les affirmations du cadre sur l'Arbre de Vie — sans prétendre qu'elle valide le cadre. La recherche actuelle n'a pas produit l'immortalité pratique, et la technologie de transfert cellulaire associée au transfert de mémoire reste hors de portée des capacités contemporaines. Ce que la trajectoire démontre, c'est que l'extension radicale de la durée de vie n'est pas biologiquement impossible : une civilisation dotée de plusieurs millénaires de recherche soutenue aurait plausiblement pu développer les technologies que le cadre attribue aux Élohim." },
     { content = "Le corpus lit la récurrence mondiale de l'imagerie de l'arbre sacré (Yggdrasil, le sycomore égyptien et l'arbre *ished*, les *kishkanu* et *huluppu* mésopotamiens, l'*Ashvattha* et le *Kalpavriksha* hindous, le *Fusang* et le *Jianmu* chinois, le *Wakah-Chan* mésoaméricain) comme preuve d'une réalité sous-jacente authentique préservée sous forme fragmentaire. Le corpus ne rejette pas la diffusion culturelle comme explication partielle — la diffusion a certainement eu lieu — mais lit l'ampleur et les parallèles structurels précis (la fonction d'axe cosmique, les associations de longévité, les figures de serviteurs divins) comme dépassant ce que le développement religieux indépendant et la diffusion peuvent expliquer. Il ne prétend pas que chaque figure d'arbre sacré soit une mémoire directe de la biotechnologie ; nombre d'entre elles sont des constructions culturelles développées de façon indépendante." },
 ]
@@ -49,7 +49,7 @@ note = "Deuxième ouvrage de Vorilhon (1975) — la technologie de transfert cel
 
 [[extra.references]]
 id = "those-gods-who-made-heaven-and-earth"
-note = "La lecture par Sendy de l'Arbre de Vie de la Genèse comme biotechnologie réelle de longévité et des longévités patriarcales comme substantiellement exactes — le principal antécédent savant."
+note = "La lecture par Sendy de l'Arbre de Vie de la Genèse comme biotechnologie réelle de longévité et des longévités patriarcales comme des données exactes — le principal antécédent savant."
 
 [[extra.references]]
 id = "the-naked-bible"
@@ -200,8 +200,6 @@ Cette lecture est contestée. Au sein de la tradition théologique chrétienne, 
 
 ## Étymologie et dénomination
 
-Les principaux termes désignant l'Arbre de Vie à travers les langues et traditions dans lesquelles la figure a été préservée méritent un traitement individuel.
-
 ### L'hébreu *ʿēṣ ha-ḥayyîm*
 
 L'hébreu *ʿēṣ ha-ḥayyîm* (<span class="hebrew">עֵץ הַחַיִּים</span>) est la désignation spécifique de l'Arbre de Vie dans la Bible hébraïque. La construction combine :
@@ -210,7 +208,7 @@ L'hébreu *ʿēṣ ha-ḥayyîm* (<span class="hebrew">עֵץ הַחַיִּים
 - **ha-** (<span class="hebrew">הַ</span>) — l'article défini, marquant « l' » arbre spécifique
 - **ḥayyîm** (<span class="hebrew">חַיִּים</span>) — « vie » ou « vies », une forme plurielle (le soi-disant *pluriel intensif* en grammaire hébraïque) qui exprime l'abondance ou la plénitude de la vie plutôt qu'une simple multiplicité plurielle. La forme dérive de la racine *ḥ-y-h* signifiant « vivre ».
 
-La construction complète *ʿēṣ ha-ḥayyîm* préserve le sens littéral d'« arbre de la (l'abondance de) vie » — un arbre spécifique associé au don ou à l'extension de la vie. Le pluriel intensif *ḥayyîm* de la tradition hébraïque est lui-même substantiellement significatif : la construction ne signifie pas simplement « l'arbre de l'existence biologique » mais spécifiquement « l'arbre de la vie en sa plénitude », avec le sens sous-jacent d'une vie substantielle, abondante et prolongée plutôt que d'une existence mortelle ordinaire.
+La construction complète *ʿēṣ ha-ḥayyîm* préserve le sens littéral d'« arbre de la (l'abondance de) vie » — un arbre spécifique associé au don ou à l'extension de la vie. Le pluriel intensif *ḥayyîm* donne son sens à toute la construction : « l'arbre de la vie en sa plénitude », avec la connotation d'une vie abondante et prolongée plutôt que d'une existence mortelle ordinaire.
 
 La Bible hébraïque emploie la construction *ʿēṣ ha-ḥayyîm* exclusivement pour l'arbre d'Éden (Genèse 2:9, 3:22, 3:24) et pour les usages figurés de sagesse (Proverbes 3:18, 11:30, 13:12, 15:4). Les usages figurés des Proverbes appliquent la construction à la sagesse, à la justice, au désir comblé et à la parole douce — préservant le sens sous-jacent selon lequel l'*ʿēṣ ha-ḥayyîm* est la source d'un bienfait substantiel qui prolonge la vie.
 
@@ -253,8 +251,6 @@ La convergence inter-traditionnelle sur une imagerie substantielle d'arbre sacr�
 YHWH-Elohim fit germer du sol tout arbre désirable à la vue et bon à manger — et au milieu du jardin, l'arbre de vie et l'arbre de la connaissance du bien et du mal.
 {% </library> %}
 
-Le matériau de l'Arbre de Vie a fait l'objet d'un traitement conventionnel-savant et théologique substantiel à travers de multiples traditions.
-
 ### L'érudition biblique historico-critique courante
 
 L'érudition biblique historico-critique courante traite le matériau de l'Arbre de Vie de la Genèse comme puisant dans la tradition plus large du proche-orient antique de l'arbre sacré. Les principales positions :
@@ -274,7 +270,7 @@ L'érudition biblique historico-critique courante traite le matériau de l'Arbre
 Les principaux travaux récents de l'érudition courante sur l'arbre sacré incluent :
 
 - *The Assyrian Sacred Tree: A History of Interpretations* (2007) de **Mariana Giovino** — traitement exhaustif de la tradition iconographique de l'arbre sacré assyrien et de sa réception savante{{ <cite id="giovino-assyrian-sacred-tree" text="[1]" title="Giovino, *The Assyrian Sacred Tree: A History of Interpretations* (2007)" /> }}
-- « The Assyrian Tree of Life » (1993) de **Simo Parpola** et les travaux apparentés — engagement substantiel avec le matériau de l'arbre sacré assyrien, dont la proposition controversée selon laquelle la tradition iconographique préserve un système cosmologique-philosophique structuré{{ <cite id="parpola-assyrian-tree-of-life" text="[2]" title="Parpola, « The Assyrian Tree of Life » (Journal of Near Eastern Studies, 1993)" /> }}
+- « The Assyrian Tree of Life » (1993) de **Simo Parpola** et les travaux apparentés — la proposition controversée selon laquelle la tradition iconographique assyrienne préserve un système cosmologique-philosophique structuré{{ <cite id="parpola-assyrian-tree-of-life" text="[2]" title="Parpola, « The Assyrian Tree of Life » (Journal of Near Eastern Studies, 1993)" /> }}
 - *The Eden Narrative* (1985) de **Howard N. Wallace** — traitement substantiel du matériau de Genèse 2–3 dans son contexte proche-oriental{{ <cite id="wallace-eden-narrative" text="[3]" title="Wallace, *The Eden Narrative* (1985)" /> }}
 - *Echoes of Eden: Genesis 2–3 and Symbolism of the Eden Garden in Biblical Hebrew Literature* (2000) de **Terje Stordalen** — traitement savant exhaustif de la réception littéraire et théologique du matériau d'Éden à travers la Bible hébraïque{{ <cite id="stordalen-echoes-of-eden" text="[4]" title="Stordalen, *Echoes of Eden* (2000)" /> }}
 
@@ -344,7 +340,7 @@ Genèse 5 préserve la généalogie patriarcale avec des âges spécifiques cons
 - Lamek : 777 ans (Genèse 5:31)
 - Noé : 950 ans (Genèse 9:29)
 
-Le cadre lit ces âges spécifiques consignés comme substantiellement exacts par rapport aux longévités réelles des individus nommés.{{ <footnote id="3" /> }} La généalogie de Genèse 5 est par conséquent la principale preuve de source primaire de la présence opérationnelle de l'Arbre de Vie durant la période antédiluvienne — préservant le registre biographique d'êtres qui reçurent le traitement de longévité dans une mesure limitée.
+Le cadre lit ces âges consignés comme les longévités réelles des individus nommés.{{ <footnote id="3" /> }} La généalogie de Genèse 5 est par conséquent la principale preuve de source primaire de la présence opérationnelle de l'Arbre de Vie durant la période antédiluvienne — préservant le registre biographique d'êtres qui reçurent le traitement de longévité dans une mesure limitée.
 
 ### Les références figurées de la tradition de sagesse
 
@@ -355,7 +351,7 @@ La littérature de sagesse de la Bible hébraïque contient plusieurs usages fig
 - **Proverbes 13:12** : *« L'espérance différée rend le cœur malade, mais le désir comblé est un arbre de vie. »*
 - **Proverbes 15:4** : *« Une langue douce est un arbre de vie, mais sa perversité brise l'esprit. »*
 
-Ces usages figurés appliquent la construction de l'Arbre de Vie à des qualités positives spécifiques (la sagesse, la justice, l'espérance comblée, la parole douce), avec le sens sous-jacent que ces qualités procurent le bienfait substantiel qui prolonge la vie que l'Arbre de Vie dénote spécifiquement. Le cadre lit ces usages figurés comme préservant la mémoire culturelle de l'Arbre de Vie comme réalité substantiellement bénéfique, l'application figurée de la tradition de sagesse reflétant la reconnaissance culturelle plus large des associations positives du motif de l'Arbre de Vie.
+Ces usages figurés appliquent la construction de l'Arbre de Vie à la sagesse, à la justice, à l'espérance comblée et à la parole douce — chacune présentée comme une source du bienfait que désigne l'arbre, celui de prolonger la vie. Le cadre les lit comme préservant la mémoire culturelle de l'Arbre de Vie comme bienfait réel et désirable, assez familier pour servir de figure courante à la tradition de sagesse.
 
 ### Ézéchiel 47:12 — les arbres du fleuve de vie
 
@@ -385,31 +381,31 @@ Le cadre lit ces passages comme préservant la mémoire prophétique-visionnaire
 
 ### Le matériau source raëlien
 
-Les principaux passages du matériau source raëlien sur l'Arbre de Vie apparaissent dans *Le Livre qui dit la vérité* (1974), chapitre 2 (« Vérité »),{{ <cite id="the-book-which-tells-the-truth" text="[6]" title="Vorilhon (Raël), *Le Livre qui dit la vérité* (1974), ch. 2 — la concession de longévité patriarcale" /> }} avec un matériau complémentaire substantiel dans *Les Extra-terrestres m'ont emmené sur leur planète* (1975).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[7]" title="Vorilhon (Raël), *Les Extra-terrestres m'ont emmené sur leur planète* (1975) — la technologie de transfert cellulaire et les 25 corps de Yahvé" /> }}
+Les principaux passages du matériau source raëlien sur l'Arbre de Vie apparaissent dans *Le Livre qui dit la vérité* (1974), chapitre 2 (« La Vérité »),{{ <cite id="the-book-which-tells-the-truth" text="[6]" title="Vorilhon (Raël), *Le Livre qui dit la vérité* (1974), ch. 2 — la concession de longévité patriarcale" /> }} avec un matériau complémentaire substantiel dans *Les Extra-terrestres m'ont emmené sur leur planète* (1975).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[7]" title="Vorilhon (Raël), *Les Extra-terrestres m'ont emmené sur leur planète* (1975) — la technologie de transfert cellulaire et les 25 corps de Yahvé" /> }}
 
 Le principal contenu du matériau source sur l'Arbre de Vie :
 
 **La concession patriarcale post-Éden** (d'après le récit de Yahvé dans *Le Livre qui dit la vérité*, chapitre 2) :
 
-> *« Les créateurs en exil, qui demeuraient sous surveillance militaire, incitèrent les êtres humains à leur apporter de la nourriture afin de montrer à leurs propres supérieurs que les nouveaux êtres créés étaient bons, et qu'ils ne se retourneraient jamais contre leurs créateurs. Ainsi parvinrent-ils à obtenir la permission, pour les dirigeants de ces premiers êtres humains, de bénéficier de l'"arbre de vie", et cela explique pourquoi ils vécurent si longtemps : Adam vécut 930 ans, Seth 912 ans et Énos 905 ans, et ainsi de suite. »*
+> *« Les créateurs exilés, qui restaient sous surveillance militaire, poussèrent les hommes à leur amener de la nourriture afin de montrer à leurs supérieurs que les êtres qu'ils avaient créés étaient bons et ne se retourneraient jamais contre leurs pères. Ils obtinrent ainsi qu'on fasse bénéficier les chefs de ces premiers hommes de « l'arbre de vie », ce qui explique que ceux-ci vécurent si longtemps : Adam neuf cent trente ans, Seth neuf cent douze ans, Énosh neuf cent cinq ans, etc. »*
 
 **Le caractère non héréditaire de la concession** (d'après le même passage) :
 
-> *« La longévité n'est pas héréditaire et, au grand soulagement des autorités de la planète lointaine, les enfants des nouveaux êtres humains ne bénéficièrent pas automatiquement de l'"arbre de vie". Ainsi le secret de la vie fut perdu, et le progrès de l'humanité fut ralenti. »*
+> *« La longévité n'est pas héréditaire et les enfants des hommes ne bénéficiaient pas automatiquement de « l'arbre de vie », au grand soulagement des autorités de la planète lointaine. Ainsi le secret fut perdu et les progrès des hommes ralentis. »*
 
 **La longévité Éloha standard** (d'après le même chapitre) :
 
-> *« Pour nous, le problème est très différent. Nous ne sommes pas éternels, mais nous pouvons vivre dix fois plus longtemps que vous, grâce à un petit ajustement chirurgical qui est en effet l'"arbre de vie" biblique. »*
+> *« Pour nous, effectivement le problème est différent. Nous ne sommes pas éternels. Nous pouvons vivre grâce à une petite intervention chirurgicale, « l'arbre de vie » biblique, dix fois plus longtemps que vous. »*
 
 **La technologie de transfert cellulaire et l'existence continue de Yahvé** (d'après *Les Extra-terrestres m'ont emmené sur leur planète*, « La rencontre avec les anciens prophètes ») :
 
-> *« Le plus âgé, le président du conseil des éternels, a 25 000 ans, et vous le voyez devant vous maintenant. J'ai vécu dans vingt-cinq corps jusqu'à ce jour, et j'ai été le premier sur qui cette expérience fut menée avec succès. »*
+> *« Le plus âgé, le président du conseil des Éternels a vingt-cinq mille ans et vous l'avez devant vous. J'ai habité 25 corps jusqu'à ce jour et je suis le premier sur qui cette expérience ait été réalisée [...]. »*
 
 **Le mécanisme de transfert cellulaire** (d'après *Les Extra-terrestres m'ont emmené sur leur planète* (1975), le récit de la Planète des Éternels) :
 
-> *« Le corps est constitué d'éléments neufs ayant le potentiel d'un nouveau millénaire de vie — et ainsi de suite éternellement. Mais afin de limiter la croissance de la population, seuls les génies ont droit à l'éternité. Tout le monde, sur notre planète, fait prélever un échantillon de cellule à un certain âge, dans l'espoir d'être choisi pour une re-création après sa mort. »*
+> *« Mais le corps est constitué d'éléments neufs qui ont devant eux mille de vos années à vivre. Et ainsi de suite éternellement. Seulement, afin de limiter l'accroissement de la population, seuls les génies ont droit à cette éternité. Tous les hommes de notre planète se font faire le prélèvement des cellules à un certain âge et espèrent qu'ils seront choisis pour renaître après leur mort. »*
 
-Le contenu technique spécifique du matériau source raëlien établit ainsi l'Arbre de Vie comme une trajectoire développementale de biotechnologies plutôt que comme un mécanisme fixe unique : la longévité Éloha de base (« petit ajustement chirurgical » prolongeant la durée de vie à environ 700–1 200 ans par corps) et la technologie plus avancée de clonage et de transfert de mémoire des Éternels (immortalité pratique à travers des corps successifs avec préservation de la continuité personnelle).
+Le contenu technique spécifique du matériau source raëlien établit ainsi l'Arbre de Vie comme une trajectoire développementale de biotechnologies plutôt que comme un mécanisme fixe unique : la longévité Éloha de base (« petite intervention chirurgicale » prolongeant la durée de vie à environ 700–1 200 ans par corps) et la technologie plus avancée de clonage et de transfert de mémoire des Éternels (immortalité pratique à travers des corps successifs avec préservation de la continuité personnelle).
 
 ### Autres sources primaires
 
@@ -429,7 +425,7 @@ La lecture spécifique du cadre de l'Arbre de Vie intègre les diverses phases o
 
 ### Le principe opérationnel de base
 
-L'Arbre de Vie est, selon la lecture du cadre, une biotechnologie d'extension cellulaire qui opère en agissant sur les principaux mécanismes biologiques du vieillissement. Le contenu technique spécifique que précise le matériau source est limité (la source décrit « un petit ajustement chirurgical » sans détailler son mécanisme spécifique), mais la lecture plus large du cadre est que la technologie opère par quelque combinaison de :
+L'Arbre de Vie est, selon la lecture du cadre, une biotechnologie d'extension cellulaire qui opère en agissant sur les principaux mécanismes biologiques du vieillissement. Le contenu technique spécifique que précise le matériau source est limité (la source décrit « une petite intervention chirurgicale » sans détailler son mécanisme spécifique), mais la lecture plus large du cadre est que la technologie opère par quelque combinaison de :
 
 - **Rajeunissement au niveau cellulaire** : agir sur les dommages cellulaires progressifs et les changements épigénétiques qui produisent le vieillissement biologique
 - **Intervention au niveau génétique** : modifier les mécanismes génétiques qui limitent la durée de vie naturelle
@@ -448,7 +444,7 @@ Le cadre lit l'Arbre de Vie comme ayant cinq phases opérationnelles distinctes 
 
 **Phase III : Phase restreinte post-Déluge (à partir de vers 6 690 AEC)**. Le traitement de longévité devenant progressivement rare à travers les générations post-Déluge. La généalogie post-Déluge de Genèse 11 préserve des longévités décroissantes (Sem à 600 ans, Arpakshad à 438, la réduction progressive à travers les générations suivantes), le cadre lisant cela comme la réalité opérationnelle de la restriction progressive par le Conseil de la politique de concession de longévité après le Déluge. La spécification de Genèse 6:3 (« ses jours seront de cent vingt ans ») est lue comme la restriction formelle par le Conseil de la durée de vie humaine à des limites naturelles, la mise en œuvre effective prenant des siècles pour se manifester pleinement dans la population humaine.
 
-**Phase IV : Longévité Éloha de base (continue, présente)**. La durée de vie naturelle-mais-étendue standard de la civilisation Élohim, de 700 à 1 200 ans par corps, obtenue par « un petit ajustement chirurgical » appliqué universellement au sein de la civilisation. C'est la forme opérationnelle standard de la technologie de l'Arbre de Vie sur le monde d'origine, procurant une extension substantielle de la durée de vie sans produire l'immortalité pratique des Éternels.
+**Phase IV : Longévité Éloha de base (continue, présente)**. La durée de vie naturelle-mais-étendue standard de la civilisation Élohim, de 700 à 1 200 ans par corps, obtenue par « une petite intervention chirurgicale » appliquée universellement au sein de la civilisation. C'est la forme opérationnelle standard de la technologie de l'Arbre de Vie sur le monde d'origine, procurant une extension substantielle de la durée de vie sans produire l'immortalité pratique des Éternels.
 
 **Phase V : Clonage et transfert de mémoire des Éternels (continue, présente)**. La forme opérationnelle la plus avancée, produisant l'immortalité pratique à travers des corps successifs avec préservation de l'identité personnelle. La technologie opère par :
 
@@ -477,11 +473,7 @@ Les considérations de politique spécifiques du Conseil :
 - **La restriction post-Déluge** reflète la réponse spécifique du Conseil au développement menaçant de la civilisation antédiluvienne — le Déluge ayant détruit la population plus large qui avait reçu divers bienfaits des créateurs exilés, le Conseil restreignit ensuite plus strictement la politique de concession de longévité.
 - **La préparation actuelle de l'ère du Verseau** reflète la reconnaissance éventuelle par le Conseil que l'humanité a atteint une maturité suffisante pour justifier l'accès à une technologie substantielle de l'alliance, le retour ouvert à l'ambassade étant projeté pour inaugurer l'extension formelle de la technologie de longévité à l'humanité.
 
-L'Arbre de Vie est par conséquent politiquement significatif de manières qui dépassent son caractère biologique-technique — la distribution de la technologie a été une question politique continue à travers l'histoire plus large du cadre, les diverses décisions opérationnelles reflétant le contexte politique-historique plus large.
-
 ## Application à travers le corpus
-
-Le rôle de l'Arbre de Vie dans le corpus plus large s'étend à travers de multiples domaines distincts.
 
 ### Les longévités patriarcales
 
@@ -489,7 +481,7 @@ La généalogie patriarcale de Genèse 5 est la principale preuve du cadre de la
 
 La lecture du cadre des longévités :
 
-- Les chiffres consignés sont substantiellement exacts par rapport aux longévités réelles des individus nommés
+- Les chiffres consignés sont les longévités réelles des individus nommés
 - Les longévités reflètent la réalité opérationnelle de la concession de longévité limitée
 - L'asymétrie entre les longévités patriarcales et les longévités normales de la population humaine plus large reflète le caractère limité et sélectif de la concession
 - La réduction progressive des longévités à travers les générations post-Déluge reflète la politique de restriction du Conseil
@@ -516,14 +508,12 @@ La trajectoire contemporaine de la recherche sur la longévité (facteurs de Yam
 
 ## Distinction des concepts voisins
 
-L'Arbre de Vie doit être soigneusement distingué de plusieurs concepts voisins afin d'éviter toute confusion.
-
 ### L'Arbre de Vie vs. l'Arbre de la Connaissance du Bien et du Mal
 
 Les deux arbres d'Éden sont appariés mais fonctionnellement distincts :
 
 - **L'Arbre de Vie** est la biotechnologie d'extension de la longévité, avec la fonction opérationnelle de prolonger l'existence biologique
-- **L'Arbre de la Connaissance du Bien et du Mal** est l'archive de connaissance scientifique restreinte, avec la fonction opérationnelle de fournir une connaissance scientifique et technologique substantielle
+- **L'Arbre de la Connaissance du Bien et du Mal** est l'archive de connaissance scientifique restreinte, avec la fonction opérationnelle de fournir une connaissance scientifique et technologique
 
 Les arbres sont appariés dans le récit de la Genèse parce qu'ils sont les deux principales ressources à accès restreint de l'installation d'Éden, toutes deux soumises à l'interdiction originelle. L'événement de la divulgation d'Éden (traité dans l'entrée [Serpent](../serpent/)) impliqua l'accès à l'Arbre de la Connaissance spécifiquement, et non à l'Arbre de Vie — l'interdiction post-divulgation de l'Arbre de Vie (Genèse 3:22–24) fut la réponse spécifique du Conseil pour empêcher les humains d'acquérir la longévité en plus de la connaissance qu'ils venaient d'acquérir.
 
@@ -540,7 +530,7 @@ Les deux technologies sont technologiquement apparentées mais opérationnelleme
 
 ### L'Arbre de Vie vs. la longévité Éloha de base
 
-Le traitement de longévité Éloha de base (le « petit ajustement chirurgical » produisant des longévités de 700 à 1 200 ans) et la technologie avancée des Éternels (produisant l'immortalité pratique) sont tous deux des formes de l'Arbre de Vie mais opèrent à différents niveaux de sophistication :
+Le traitement de longévité Éloha de base (la « petite intervention chirurgicale » produisant des longévités de 700 à 1 200 ans) et la technologie avancée des Éternels (produisant l'immortalité pratique) sont tous deux des formes de l'Arbre de Vie mais opèrent à différents niveaux de sophistication :
 
 - Le traitement Éloha de base est appliqué universellement au sein de la civilisation Élohim, procurant une extension substantielle mais bornée de la durée de vie
 - La technologie des Éternels est restreinte à certains individus (les membres du Conseil et les humains ressuscités), procurant l'immortalité pratique à travers des corps successifs
@@ -552,8 +542,6 @@ Le traitement de base peut se comprendre comme la fondation sur laquelle se cons
 L'Arbre de Vie est une technologie spécifique, non une catégorie d'êtres. Divers passages de la Bible hébraïque référencent des catégories d'êtres à la vie étendue ou immortelle (les *qedoshim* « saints », diverses figures angéliques, les *benei ha-Elohim*) — ceux-ci renvoient aux membres de la civilisation Élohim plutôt qu'à l'Arbre de Vie spécifiquement. L'Arbre de Vie est la technologie qui produit les longévités étendues ; les catégories d'êtres sont ceux qui bénéficient de la technologie.
 
 ## Réinterprétations modernes
-
-Le matériau de l'Arbre de Vie a fait l'objet d'un engagement réinterprétatif moderne substantiel à travers de multiples traditions. Les principaux courants méritent un traitement.
 
 ### La tradition kabbalistique des Sefirot
 
@@ -578,14 +566,14 @@ L'Arbre de Vie kabbalistique (*ʿEṣ Ḥayyim* en hébreu, avec la même constr
 
 **Les principaux textes.** Le *Sefer Yetzirah* (« Livre de la Formation », composé quelque part entre le IIIe et le VIe siècle EC) fournit le matériau fondateur ;{{ <cite id="sefer-yetzirah" text="[8]" title="*Sefer Yetzirah* (trad. Kaplan, 1997) — le cadre fondateur des sefirot" /> }} le *Bahir* (XIIe siècle) développe le cadre kabbalistique médiéval précoce ; le *Zohar* (composé sous sa forme préservée vers la fin du XIIIe siècle) fournit le principal texte classique de la Kabbale ;{{ <cite id="zohar-pritzker" text="[9]" title="Le Zohar, édition Pritzker (Matt et al., 2003–2017)" /> }} les divers ouvrages lurianiques (préservés par Hayyim Vital et d'autres disciples) développent la synthèse lurianique.{{ <cite id="major-trends-jewish-mysticism" text="[10]" title="Scholem, *Major Trends in Jewish Mysticism* (1941)" /> }}{{ <cite id="idel-kabbalah-new-perspectives" text="[11]" title="Idel, *Kabbalah: New Perspectives* (1988)" /> }}{{ <cite id="matt-essential-kabbalah" text="[12]" title="Matt, *The Essential Kabbalah* (1996)" /> }}
 
-La relation du cadre à l'Arbre de Vie kabbalistique est critique-respectueuse. Le matériau source raëlien identifie la Kabbale comme *« le livre le plus proche de la vérité »* de toute tradition religieuse — une approbation frappante qui enregistre une reconnaissance substantielle de la préservation par la tradition kabbalistique d'un contenu exact.{{ <footnote id="4" /> }} Le cadre respecte spécifiquement :
+La relation du cadre à l'Arbre de Vie kabbalistique est critique-respectueuse. Le matériau source raëlien identifie la Kabbale comme *« le livre le plus proche de la vérité »* de toute tradition religieuse.{{ <footnote id="4" /> }} Le cadre respecte spécifiquement :
 
 - La reconnaissance par la tradition kabbalistique que la réalité sous-jacente implique une pluralité structurée d'êtres/principes apparentés plutôt qu'une simple unicité monothéiste
 - Le vocabulaire kabbalistique des *sefirot* comme préservant la mémoire fragmentaire de la réalité cosmico-politico-structurelle plus large
 - Les concepts lurianiques de catastrophe et de réparation cosmiques (*tikkun olam*) comme préservant la mémoire fragmentaire des conflits politiques-historiques réels que lit le cadre du corpus
-- La préservation par la tradition kabbalistique d'un contenu substantiel malgré sa transmission ésotérique
+- La préservation de ce matériau par la tradition à travers des siècles de transmission ésotérique
 
-Le cadre n'adopte pas l'Arbre de Vie kabbalistique comme forme opérationnelle de son propre Arbre de Vie. L'Arbre kabbalistique est principalement un diagramme cosmologique-émanationniste ; l'Arbre de Vie du cadre est principalement une biotechnologie. Les deux sont apparentés (tous deux emploient la même terminologie sous-jacente *ʿēṣ ḥayyim* et renvoient à des réalités cosmico-historiques substantielles) mais distincts par leur contenu et leur caractère opérationnel spécifiques.
+Le cadre n'adopte pas l'Arbre de Vie kabbalistique comme forme opérationnelle de son propre Arbre de Vie. L'Arbre kabbalistique est principalement un diagramme cosmologique-émanationniste ; l'Arbre de Vie du cadre est principalement une biotechnologie. Les deux sont apparentés — ils partagent la terminologie *ʿēṣ ḥayyim*, et le cadre considère que chacun renvoie à une réalité cosmico-historique — mais distincts par leur contenu et leur caractère opérationnel.
 
 ### Les traditions théologiques chrétiennes de l'immortalité et de la résurrection
 
@@ -631,14 +619,12 @@ D'autres laboratoires (Juan Carlos Izpisua Belmonte au Salk Institute, Vittorio 
 
 Le corpus lit la recherche contemporaine sur la longévité comme se développant dans des directions compatibles avec la lecture du cadre de l'Arbre de Vie. La recherche contemporaine ne valide pas directement le cadre — la recherche actuelle n'a pas produit l'immortalité pratique, et la technologie de transfert cellulaire associée au transfert de mémoire reste spécifiquement hors de portée des capacités scientifiques contemporaines. Mais la trajectoire de la recherche démontre que les affirmations spécifiques du cadre sur la biotechnologie ne sont pas biologiquement impossibles. Une civilisation plus avancée dotée de plusieurs millénaires de recherche soutenue aurait plausiblement pu développer les technologies que le cadre attribue aux Élohim.
 
-Le traitement détaillé de la trajectoire de recherche contemporaine en lien avec la lecture du cadre plus large réside dans le matériau de chapitre plus large du corpus Wheel of Heaven.
-
 ### Sendy sur l'Arbre de Vie
 
 **Jean Sendy** développa le principal antécédent savant de la lecture du cadre de l'Arbre de Vie. *Ces dieux qui firent le ciel et la terre* (1969) de Sendy et les travaux apparentés traitent l'Arbre de Vie de la Genèse comme renvoyant à une biotechnologie réelle d'extension de la longévité plutôt qu'à un symbole théologique ou un motif mythologique.{{ <cite id="those-gods-who-made-heaven-and-earth" text="[18]" title="Sendy, *Ces dieux qui firent le ciel et la terre* (1969)" /> }} Les contributions spécifiques de Sendy incluent :
 
-- La lecture philologique-historique de l'hébreu *ʿēṣ ha-ḥayyîm* comme préservant un contenu opérationnel substantiel
-- La reconnaissance que les longévités patriarcales de Genèse 5 devraient être lues comme substantiellement exactes plutôt que comme symboliques
+- La lecture philologique-historique de l'hébreu *ʿēṣ ha-ḥayyîm* comme préservant un contenu opérationnel
+- La lecture des longévités patriarcales de Genèse 5 comme des âges réels plutôt que comme des nombres symboliques
 - Le traitement plus large du matériau d'Éden comme préservant un contenu politique-historique exact plutôt que comme mythologie religieuse
 - L'intégration du matériau de l'Arbre de Vie avec l'histoire plus large médiée par l'alliance que Sendy reconstruisit
 
@@ -651,7 +637,7 @@ L'engagement strictement traductionnel de **Mauro Biglino** avec le matériau de
 - L'hébreu *ʿēṣ ha-ḥayyîm* lu comme renvoyant à une biotechnologie spécifique plutôt qu'à un symbole théologique
 - Les longévités patriarcales lues littéralement comme les longévités réelles atteintes par les individus nommés
 - Les diverses références de la Bible hébraïque à l'Arbre de Vie (les usages de la littérature de sagesse, la vision d'Ézéchiel, le matériau plus large) lues comme préservant un contenu opérationnel
-- L'intégration plus large avec la lecture strictement traductionnelle par Biglino de la Bible hébraïque comme préservant un contenu opérationnel substantiel
+- L'intégration du matériau de l'Arbre de Vie à sa lecture strictement traductionnelle, plus large, de la Bible hébraïque
 
 La lecture du cadre est largement alignée sur celle de Biglino au niveau méthodologique, avec un recouvrement substantiel sur des lectures lexicales-philologiques spécifiques.
 
@@ -659,13 +645,9 @@ La lecture du cadre est largement alignée sur celle de Biglino au niveau métho
 
 L'engagement de **Paul Anthony Wallis** avec le matériau de l'Arbre de Vie dans son corpus plus large développe un traitement substantiel de la biotechnologie sous-jacente et de son histoire opérationnelle.{{ <cite id="wallis-eden-conspiracy" text="[20]" title="Wallis, *The Eden Conspiracy* (2024)" /> }} Les contributions spécifiques de Wallis incluent la lecture structurelle de l'infrastructure spécifique de l'installation d'Éden (dont l'Arbre de Vie comme composante clé), le traitement soigneux des concessions patriarcales post-Éden comme événements historiques-opérationnels, et l'engagement comparatif avec des références parallèles à une biotechnologie antique.
 
-### La relation du cadre au paysage plus large
-
-La lecture du corpus de l'Arbre de Vie se positionne au sein de ce paysage comme suit : alignée sur les lectures de Sendy, Biglino et Wallis comme principaux antécédents savants ; respectueuse de l'intuition sous-jacente de la tradition kabbalistique selon laquelle l'Arbre de Vie renvoie à une réalité cosmique substantielle, tout en n'entérinant pas l'appareil émanationniste spécifique des Sefirot ; respectueuse des divers engagements de la tradition théologique chrétienne tout en n'adoptant pas les lectures typologiques-symboliques ; alignée sur la recherche contemporaine sur la longévité en ce qu'elle enregistre que les affirmations biologiques spécifiques du cadre relèvent du domaine d'une technologie biologiquement réalisable ; structurellement distincte de l'érudition biblique historico-critique courante au niveau de l'ontologie sous-jacente ; et développant la lecture spécifique interne au corpus (les cinq phases opérationnelles, la technologie des Éternels, les parallèles avec la trajectoire de recherche contemporaine) comme la contribution distinctive du cadre au paysage réinterprétatif plus large.
-
 ## Observations comparatives
 
-L'imagerie de l'arbre sacré apparaît à travers une gamme extraordinairement large de traditions culturelles-religieuses dans le monde. Le corpus lit ce schéma interculturel comme preuve de réalités opérationnelles plus larges préservées sous forme fragmentaire à travers les diverses traditions.{{ <footnote id="6" /> }} Les principaux cas interculturels méritent un traitement.
+L'imagerie de l'arbre sacré apparaît à travers une gamme extraordinairement large de traditions culturelles-religieuses dans le monde. Le corpus lit ce schéma interculturel comme preuve de réalités opérationnelles plus larges préservées sous forme fragmentaire à travers les diverses traditions.{{ <footnote id="6" /> }}
 
 ### L'Yggdrasil nordique
 

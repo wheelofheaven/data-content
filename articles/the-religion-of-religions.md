@@ -15,7 +15,7 @@ article_type = "explainer"
 category = "Comparative"
 author = "Zara Zinsfuss"
 author_slug = "zara-zinsfuss"
-summary = "Raëlism has been filed, by four governments, under four incompatible headings — a danger to the public, a non-religion, a tax-exempt religion, and a religious corporation. Scholars have done little better, stacking labels that each catch one surface: UFO religion, atheistic religion, scientific creationism, postmodern religion of science, biblical religion, fundamentalist Abrahamic apocalypticism. This Explainer reads the primary sources closely — the two encounter narratives of 1973 and 1975, the 1979 paternity revelation, the political manifesto of 1977, the cloning tract of 2001, the anticult polemic of 1992 — and audits every label against the text. It argues that the labels triangulate: by imagery Raëlism is a saucer religion, by metaphysics an atheism, by epistemic style a scientism, and by content, lineage, and eschatology a young branch of the Abrahamic family, whose founding scripture is formally a Bible commentary and whose central building project is the Third Temple. It then sets the movement beside the three great universalist religions that immediately precede it — the Bahá'í Faith (1863), Oomoto (1892), and Cao Đài (1926) — and finds, through the project's own translations of their founding texts, a shared structure so specific that the four read as one recurring event in four technological idioms: a lone messenger, a claim to unify all prior revelation, an enumerated prophet-lineage, a universal language, a sacred center awaiting a return, persecution by the home state, and, twice over, a claimed Maitreya. The differences — a theist God, a possessing kami, a séance-room Jade Emperor, and no god at all — are preserved, because they are the data."
+summary = "Raëlism has been filed, by four governments, under four incompatible headings — a danger to the public, a non-religion, a tax-exempt religion, and a religious corporation. Scholars have done little better, stacking labels that each catch one surface: UFO religion, atheistic religion, scientific creationism, postmodern religion of science, biblical religion, fundamentalist Abrahamic apocalypticism. This Explainer reads the primary sources closely — the two encounter narratives of 1973 and 1975, the 1979 paternity revelation, the political manifesto of 1977, the cloning tract of 2001, the anticult polemic of 1992 — and audits every label against the text. It argues that the labels triangulate: by imagery Raëlism is a saucer religion, by metaphysics an atheism, by epistemic style a scientism, and by content, lineage, and eschatology a young branch of the Abrahamic family, whose founding scripture is formally a Bible commentary and whose central building project is the Third Temple. It then sets the movement beside the three great universalist religions that immediately precede it — the Bahá'í Faith (1863), Oomoto (1892), and Cao Đài (1926) — and finds, through the project's own translations of their founding texts, a detailed shared structure, which by itself does not establish a common cause: a lone messenger, a claim to unify all prior revelation, an enumerated prophet-lineage, a universal language, a sacred center awaiting a return, persecution by the home state, and, twice over, a claimed Maitreya. The differences — a theist God, a possessing kami, a séance-room Jade Emperor, and no god at all — are preserved, because they are the data."
 keywords = ["Raëlism", "Claude Vorilhon", "Raël", "UFO religion", "atheistic religion", "new religious movement", "Bahá'í Faith", "Oomoto", "Caodaism", "Cao Đài", "progressive revelation", "religion of religions", "Maitreya", "Clonaid", "Susan Palmer", "George Chryssides", "taxonomy of religion"]
 references = [
     # — The canon under examination —
@@ -314,7 +314,7 @@ This paragraph provides the textual basis for the movement's later
 prophetology. The phrase "the last of forty prophets" develops this
 sentence, although the canon never enumerates the forty.{{ <footnote id="11" /> }}
 What the sentence does enumerate is a seating order: {% <wiki slug="moses"> %}Moses{% </wiki> %} at the right
-hand, {% <wiki slug="elijah"> %}Elijah{% </wiki> %} beside him, Buddha to the left of Jesus, {% <wiki slug="muhammad"> %}Muhammad{% </wiki> %} "a little
+hand, {% <wiki slug="elijah"> %}Elijah{% </wiki> %} at the left, Buddha to the left of Jesus, {% <wiki slug="muhammad"> %}Muhammad{% </wiki> %} "a little
 further," and Yahweh presiding as the referent behind the word *Allah*.
 The arrangement places Jewish, Christian, Buddhist, and Islamic figures
 within one claimed lineage. The host of the meal is the figure the Hebrew
@@ -441,8 +441,8 @@ discussed in the corpus's {% <wiki slug="religion"> %}religion entry{% </wiki> %
 {% <library book="lets-welcome-the-extraterrestrials" chapter={3} verse={25}> %}
 Thus it becomes clear that the Raelian Movement is a religion; it ties the
 creators of Humanity with their creation, even if it is in fact an atheist
-religion, in the sense that it does not believe in the existence of a God
-- atheist from the Greek atheos which means "denying the existence of any
+religion, in the sense that it does not believe in the existence of a God -
+atheist from the Greek atheos which means "denying the existence of any
 form of divinity".
 {% </library> %}
 
@@ -643,7 +643,7 @@ lineage rather than its size.
 widow in the Japanese town of Ayabe, was seized by a kami and began
 producing — through automatic writing she herself could not read — the
 oracles this project translates as the *Oomoto Shin'yu*. The opening
-line announces a new age in eight words:
+line announces a new age in a single sentence:
 
 {% <library book="oomoto-shinyu-woh" chapter={1} verse={1}> %}
 Throughout the three-thousand worlds, all together, the plum blossom
