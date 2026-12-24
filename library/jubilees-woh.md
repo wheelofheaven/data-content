@@ -1,7 +1,7 @@
 +++
 title = "Jubilees (Ship A: Primeval + Patriarchal Frame)"
 slug = "jubilees-woh"
-description = "Jubilees 1–12 translated verse by verse from the Hebrew, Greek and Ge'ez witnesses: creation, the Watchers, the Flood, the 364-day calendar and Abraham's youth."
+description = "Jubilees 1–12 in a provisional English version: creation, the Watchers, the Flood, the 364-day calendar and Abraham's youth. A new translation is in preparation."
 template = "library-book.html"
 date = 2026-06-06
 
@@ -14,10 +14,12 @@ claim_type = "direct"
 source_family = "abrahamic"
 editorial_pass = "2026-06"
 subtitle = "The primeval and patriarchal frame, from Moses on Sinai to Abraham (chapters 1–12)"
-edition = "Reconstructed verse by verse from the surviving witnesses: the Hebrew Dead Sea Scrolls fragments (4Q216 and others) where they survive, Greek quotations in the Church Fathers (chiefly Epiphanius), and the complete Ge'ez (Ethiopic) text, after VanderKam 1989 and Charles 1902. Each verse records which witness it follows. The English translation and notes are released CC0."
+edition = "A provisional English version of June 2026. It was made together with original-language lines that have since been withdrawn, because they did not come from a manuscript or edition. The English and notes are released CC0."
 coverage = "Chapters 1–12 translated (373 verses). Chapters 13–50 are not translated."
-review_status = "Provisional. A check on 26 November 2026 found that the Ge'ez shown in the interlinear does not reproduce VanderKam's critical edition, which it cites. VanderKam's Ge'ez has now been obtained for all 50 chapters, and a spot check shows the English of chapters 1–12 followed the reconstruction rather than the edition, so these chapters will be re-translated from VanderKam."
+review_status = "Provisional: do not quote as the text of Jubilees. The Hebrew, Greek and Ge'ez lines shown here until 24 December 2026 have been removed. They were reconstructions made by a language model: only 3 of 373 verses closely matched the edition they cited. The English was made together with them and can differ from the real text. We are translating the book again from a 15th-century Ge'ez manuscript (British Library EAP286/1/1/409), checked against the edition of R. H. Charles (1895)."
 editorial_history = '''
+**Withdrawal, 24 December 2026.** The original-language lines, their transliteration and the witness named for each verse were removed from this page, the API and the datasets. Of 373 verses, 3 closely matched the transcription of VanderKam 1989 used for the check. 54 verses showed a complete Hebrew line and 3 a Greek one, although only fragments or quotations survive. The sign-off of June 2026, recorded below, no longer stands.
+
 **Review record.** All 12 chapter files carry `status: stable` (v1.0.0) with a named human reviewer, dated 2026-06-06; `_meta.json` records `verificationStatus: human-signed-off-2026-06-06`. Sign-off package: `ship-a-signoff-package.md`. Per-chapter `verificationStatus` notes pending verification against Milik–VanderKam DJD XIII, VanderKam 1989, García Martínez DJD XXIII, Dean 1935 (Epiphanius) and the original codicology.
 
 **Production.** Produced as **Ship A: Primeval + Patriarchal Frame (Jubilees 1–12)**. Hebrew DSS coverage of Ship A is sparse: only chs 1–2 (4Q216 substantial), 2:26–27 (4Q218) and sparse 11Q12 fragments at chs 4, 5:1 and probably 8 have Hebrew witnesses; chs 3 and 6–12 are Ge'ez-primary, with Greek secondary at chs 8–9 (Greek-primary at 8:12, 8:22, 8:25). The translation was drafted by Claude Opus 4.7 and edited through the Wheel of Heaven Translation Program pipeline (Translator → Editor → Reviewer). 12 new central glossary entries (all `claim_type=direct`) + 10 existing-entry extensions + 7 per-translation overlay entries; central glossary v2.67.0 → **v2.68.0**; per-translation overlay v1.0.0 → **v1.1.0**. All 373 verses reviewer-approved; zero lens-leakage flags; zero speculative-claim entries.
