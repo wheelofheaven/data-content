@@ -167,12 +167,10 @@ que usted se acuerde de todo lo que va a oír»
 La promesa se cumple al final de la narración —«quedé sorprendido de darme
 cuenta de que escribía todo eso de un tirón sin ninguna vacilación»— y luego
 el libro escenifica sobre la página su propio tránsito a un tercer modo de
-recepción. La frase que introduce el capítulo de mandamientos llamado Las
-Claves se interrumpe a media oración: «Escribía pero no me sentía el autor de
-lo que aparecía en el papel. Los Elohim comenzaban a…»
+recepción. El párrafo que introduce el capítulo de mandamientos llamado Las Claves lo describe: «Escribía pero no me sentía el autor de
+lo que aparecía en el papel. Los Elohim comenzaban a hablar por mi boca o, más bien, a escribir por mi mano»
 ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={132}> %}ETTMTTP 2:132{% </libref> %}).
-El instrumento receptor interrumpe su propia descripción de la recepción. Se
-piense lo que se piense de ello, es una pieza deliberada de composición: las
+El instrumento receptor describe su propia recepción mientras ocurre. Se piense lo que se piense de ello, el cambio de modo se declara abiertamente: las
 notas de 1973 dieron paso a la memoria implantada de 1975, que da paso, en el
 mismo volumen, a la escritura automática.
 

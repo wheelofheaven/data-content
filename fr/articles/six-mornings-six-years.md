@@ -173,13 +173,10 @@ ce que vous allez entendre »
 La promesse est honorée à la fin du récit — « je fus surpris de
 m'apercevoir que j'écrivais tout cela d'un trait sans aucune hésitation » —
 puis le livre opère sur la page sa propre transition vers un troisième mode
-de réception. La phrase qui introduit le chapitre de commandements intitulé
-Les Clés s'interrompt en pleine proposition : « J'écrivais mais je ne me
-sentais pas l'auteur de ce qui apparaissait sur le papier. Les Élohim
-commençaient à… »
+de réception. Le paragraphe qui introduit le chapitre de commandements intitulé Les Clés la décrit : « J'écrivais mais je ne me
+sentais pas l'auteur de ce qui apparaissait sur le papier. Les Elohim commençaient à parler par ma bouche ou plutôt à écrire par ma main »
 ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={132}> %}ETTMTTP 2:132{% </libref> %}).
-L'instrument récepteur interrompt sa propre description de la réception.
-Quoi qu'on en pense, c'est un geste de composition délibéré : les notes de
+L'instrument récepteur décrit sa propre réception pendant qu'elle a lieu. Quoi qu'on en pense, le changement de mode est énoncé ouvertement : les notes de
 1973 ont cédé à la mémoire implantée de 1975, qui cède, dans le même
 volume, à l'écriture automatique.
 

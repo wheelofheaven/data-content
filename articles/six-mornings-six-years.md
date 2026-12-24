@@ -167,13 +167,11 @@ you are going to hear"
 The claim is redeemed at the end of the narrative — "I was surprised to
 notice that I was writing all this in one stroke without any
 hesitation" — and then the book performs its own transition into a
-third mode of reception on the page. The sentence that introduces the
-chapter of commandments called The Keys breaks off mid-clause: "I wrote
+third mode of reception on the page. The paragraph that introduces the chapter of commandments called The Keys describes it: "I wrote
 but I did not feel myself the author of what appeared on the paper. The
-Elohim were beginning to…"
+Elohim were beginning to speak through my mouth, or rather to write through my hand"
 ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={132}> %}ETTMTTP 2:132{% </libref> %}).
-The receiving instrument interrupts its own description of reception.
-Whatever one makes of that, it is a deliberate piece of composition: the
+The receiving instrument describes its own reception as it happens. Whatever one makes of that, the change of mode is stated openly: the
 notes of 1973 gave way to the implanted memory of 1975, which gives way,
 in the same volume, to automatic writing.
 

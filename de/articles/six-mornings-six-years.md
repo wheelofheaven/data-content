@@ -180,14 +180,10 @@ wirst“
 Der Anspruch wird am Ende der Erzählung eingelöst — „Ich bemerkte
 überrascht, dass ich all dies in einem Zug und ohne jedes Zögern
 niederschrieb“ —, und dann vollzieht das Buch auf der Seite selbst den
-Übergang in einen dritten Modus des Empfangens. Der Satz, der das
-Gebotskapitel mit dem Namen „Die Schlüssel“ einleitet, bricht mitten im
-Satzglied ab: „Ich schrieb, aber ich fühlte mich nicht als Urheber
-dessen, was auf dem Papier erschien. Die Elohim begannen …“
+Übergang in einen dritten Modus des Empfangens. Der Absatz, der das Gebotskapitel mit dem Namen „Die Schlüssel“ einleitet, beschreibt ihn: „Ich schrieb, aber ich fühlte mich nicht als Urheber
+dessen, was auf dem Papier erschien. Die Elohim begannen, durch meinen Mund zu sprechen oder vielmehr durch meine Hand zu schreiben“
 ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={132}> %}ETTMTTP 2:132{% </libref> %}).
-Das empfangende Instrument unterbricht seine eigene Beschreibung des
-Empfangens. Was immer man davon hält, es ist ein bewusstes
-Kompositionsstück: Die Notizen von 1973 wichen dem eingepflanzten
+Das empfangende Instrument beschreibt sein eigenes Empfangen, während es geschieht. Was immer man davon hält, der Wechsel des Modus wird offen ausgesprochen: Die Notizen von 1973 wichen dem eingepflanzten
 Gedächtnis von 1975, das im selben Band dem automatischen Schreiben
 weicht.
 
