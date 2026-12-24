@@ -28,14 +28,14 @@ see_also = [
 [extra.infobox]
 rows = [
     ["type", "אירוע סיפורי; המכה של המועצה בסוף עידן השור נגד תנועת נקמה אנושית מאורגנת בערי הכיכר"],
-    ["chronology", "סוף עידן השור (ממוקם במקובל בערך 2,000–1,800 לפנה״ס בכרונולוגיה של האבות); כ־2,500–3,000 שנה אחרי ההתערבות בבבל; בימי חייו של אברהם"],
+    ["chronology", "סוף עידן השור, לפני 2,370 לפנה״ס, לפי חשבון הקורפוס; כ־2,400 שנה אחרי ההתערבות בבבל (הכרונולוגיה המקובלת ממקמת את אברהם מאוחר יותר, בסביבות 2,000–1,800 לפנה״ס, כלומר בראשית עידן הטלה); בימי חייו של אברהם"],
     ["location", "ערי הכיכר — סדום (סְדֹם), עמורה (עֲמֹרָה) והערים הנוספות אדמה, צביים וצוער — בעמק הירדן התחתון שבדרום הלבנט; האתר העיקרי תואם את אגן ים המלח של ימינו"],
     ["participants_council_side", "מועצת הנצחיים של כוכב הבית, שעקבה אחר המצב בתצפית מרחוק; שני סיירים של המועצה ('שני המלאכים' של בראשית יט 1) שנשלחו לאמת את האיום; אנשי המועצה שביצעו את המכה"],
-    ["participants_human_side", "אוכלוסיית סדום ועמורה — צאצאי העילית המדעית שפוזרה אחרי בבל ושאספה מחדש ידע בתקופת השקט הארוכה; לוט ומשפחתו הקרובה (אחיינו של אברהם, שנמצא כי אינו חלק מן התנועה וראוי לשימור)"],
-    ["abraham_role", "עד ומליץ יושר; השיחה בממרא (בראשית יח) משמרת את המשא ומתן שלו על סף מספר הצדיקים; כאשר לא ניתן היה לעמוד בסף אושרה המכה, ואחיינו לוט חולץ קודם לכן"],
+    ["participants_human_side", "אוכלוסיית סדום ועמורה — צאצאי העילית המדעית שפוזרה אחרי בבל ושאספה מחדש ידע בתקופת השקט הארוכה; לוט ומשפחתו הקרובה (אחיינו של אברהם, מן התושבים שוחרי השלום שהוזהרו לעזוב)"],
+    ["abraham_role", "עד ומליץ יושר; השיחה בממרא (בראשית יח) משמרת את המשא ומתן שלו על סף מספר הצדיקים; כאשר לא ניתן היה לעמוד בסף אושרה המכה, לאחר שהתושבים שוחרי השלום, ובהם אחיינו לוט, הוזהרו לעזוב"],
     ["purpose_of_the_rebellion", "נקמה מאורגנת: תוכנית בהנהגה אנושית להפוך בכוח את מדיניות הבלימה של המועצה, בהסתמך על ידע מדעי שניצל ונצבר מחדש בתקופת השקט הארוכה בין בבל לסדום"],
-    ["council_intervention", "(1) סיור של שני סיירים המצוידים בחומרה אישית ('הנשק האטומי הכיסי' של המקור); (2) חילוץ האוכלוסייה הקטנה הראויה לשימור (לוט ומשפחתו); (3) מכה אטומית ממוקדת על ערי הכיכר; (4) השינוי הגאולוגי של אגן ים המלח"],
-    ["physical_signature", "אגן ים המלח: אגם סופי היפר־מלוח כ־430 מטר מתחת לפני הים, מלוח פי עשרה בערך ממי הים, מת לחיים ימיים רגילים; דומיננטיות של מגנזיום כלורי; ריכוזים חריגים של מתכות כבדות; מישורי מלח עקרים מסביב"],
+    ["council_intervention", "(1) סיור של שני סיירים המצוידים בחומרה אישית ('הנשק האטומי הכיסי' של המקור); (2) אזהרה לתושבים שוחרי השלום לעזוב את העיר; (3) מכה אטומית ממוקדת על ערי הכיכר"],
+    ["physical_signature", "הקריאה רואה באגן ים המלח את עקבותיה של המכה, כהתאמה ולעולם לא כראיה; המקור אינו מזכיר את הימה, שאגנה טקטוני ושמליחותה באה מאידוי"],
     ["operational_consequence", "הידרדרות שושלת עדן ל'מצב פרימיטיבי מאוד' עקב אובדן המעמד המשכיל שלה; המעבר משלב ההתאוששות שאחרי בבל אל הנסיגה שאחרי סדום; היפוך סמליות הנחש מחיובית לשלילית, שהזין את הזיהוי המאוחר של השטן, לוציפר והנחש זה עם זה"],
     ["distinguished_from", "ההתערבות בבבל (יוזמת שלום מוקדמת יותר שפוזרה, לא מרד שדוכא); המבול הגדול (מכה מוקדמת בהרבה בקנה מידה פלנטרי); סיפור התאומכיה הרחב (שבתוכו סדום היא שלב אחד של סוף עידן השור); הקריאה המקובלת של 'חטא סדום' (המסגרת קוראת מרד פוליטי־צבאי, לא סטייה מינית)"],
     ["status_in_source_material", "מתועד; קטע יהוה העיקרי מופיע בקטע 'סדום ועמורה' ב־*הספר המגלה את האמת*"],
@@ -52,10 +52,9 @@ scientific elite, who had regathered forbidden knowledge at the Cities of the
 Plain and were preparing an expedition against the creators who had earlier tried
 to destroy them.{% </claim> %} Structurally the event echoes the [Great Flood](../great-flood/)
 but on a tactical scale — a localized strike on a single rebel centre rather than
-a planetary reset — with [Abraham](../abraham/) interceding beforehand and his
-nephew Lot extracted before the blow fell. On this reading the "two angels" of
-Genesis 19 are Council scouts, the "brimstone and fire" an atomic detonation, and
-the modern Dead Sea basin the crater it left.
+a planetary reset — with [Abraham](../abraham/) interceding beforehand and
+the peaceful inhabitants, his nephew Lot among them, warned to leave before the blow fell. On this reading the "two angels" of
+Genesis 19 are Council scouts, and the "brimstone and fire" an atomic detonation.
 
 ## Etymology and naming
 
@@ -152,22 +151,18 @@ of exactly the kind personnel at twentieth-century nuclear tests would later be
 given: observing the flash at close range would destroy the retina. The earlier
 Mamre bargain sets the protocol — the strike would be withheld if a threshold of
 uninvolved people could be found — and the scouts' verification established that
-it could not; the cities were committed to the rebellion, and Lot's family alone
-was extracted before the blow.
+it could not. The source adds that the spies "warned the men who were peaceful to
+leave this city" (TBWTT 2:83): the warning went to all the peaceful inhabitants, of
+whom Genesis names only Lot's family.
 
-**The Dead Sea signature.** The framework reads the modern Dead Sea basin as the
-crater the strike left. Genesis 13:10 remembers the plain, before the
-destruction, as "well watered everywhere, even as the garden of Yahweh, like the
-land of Egypt" — fertile ground that supported fortified cities and cannot be
-reconciled with the sterile basin that exists now. That basin, on this reading,
-is what the weapon produced: its depth (about 430 metres below sea level) a sudden
-displacement rather than slow subsidence; its hypersalinity, its unusual
-magnesium-chloride dominance, its anomalous heavy metals, and its surrounding
-sterile salt flats the redeposited signature of an atomic-scale detonation at
-ground level roughly five thousand years ago. The reading does not deny the
-Jordan Rift Valley, a genuine tectonic feature produced by the separation of the
-Arabian and African plates; it holds that the Sodom event did not create the rift
-but carved the basin within it.
+**The Dead Sea.** Tradition places the cities by the Dead Sea, and Genesis 13:10
+remembers the plain before the destruction as "well watered everywhere". The
+source itself says only that "the bomb fell on Sodom and Gomorrah" (TBWTT 2:85)
+and does not mention the lake. The basin is not a crater: it is a tectonic
+depression along the boundary of the Arabian and African plates, far older than
+the event, and its salt is what evaporation leaves in a lake without an outlet.
+The framework places the strike in this landscape and takes the basin as its
+trace, as consonance and never as evidence.
 
 **The relapse and the Serpent.** The strike's cost, in the source's own terms,
 was the loss of the Eden lineage's educated class: *"because of the destruction of
@@ -259,10 +254,7 @@ minority position in the field.
 **Dead Sea geology.** Mainstream geology attributes the basin to the Jordan Rift
 Valley and dates the modern hypersaline lake's emergence from the larger, fresher
 late-Pleistocene Lake Lisan to gradual climatic and tectonic change (Frumkin;
-Niemi and colleagues). The framework accepts the rift setting but reads the
-basin's sharper anomalies as the imprint of a single catastrophic event
-superimposed on it — a reading it presents as an alternative to, not a refutation
-of, the standard account.
+Niemi and colleagues). The framework accepts this account.
 
 **Alternative-history readings.** Zecharia Sitchin (*The Wars of Gods and Men*,
 1985) read Sodom as a nuclear event within his Anunnaki reconstruction; Paul

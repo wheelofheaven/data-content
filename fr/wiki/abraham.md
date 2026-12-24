@@ -32,13 +32,13 @@ rows = [
     ["type", "Figure biblique ; patriarche de la lignée d'Éden vérifié par l'épreuve de loyauté du Conseil après Sodome ; patriarche fondateur des trois religions abrahamiques ainsi que de la foi bahá'íe"],
     ["hebrew_name", "אַבְרָהָם (Avraham, « père d'une multitude ») ; à l'origine אַבְרָם (Avram, « père exalté »)"],
     ["arabic_name", "إبراهيم (Ibrāhīm)"],
-    ["biblical_dating", "Frontière Taureau-Bélier dans la chronologie du corpus (fin de l'Ère du Taureau, v. 2000-1900 AEC dans la chronologie traditionnelle courante) ; la Genèse donne à Abraham 75 ans lors de l'appel du lekh lekha (Gn 12:4), 100 ans à la naissance d'Isaac (Gn 21:5) et 175 ans à sa mort (Gn 25:7)"],
+    ["biblical_dating", "Fin de l'Ère du Taureau selon le calcul du corpus, avant 2370 AEC ; v. 2000-1800 AEC dans la chronologie conventionnelle, ce qui tomberait au début du Bélier ; la Genèse donne à Abraham 75 ans lors de l'appel du lekh lekha (Gn 12:4), 100 ans à la naissance d'Isaac (Gn 21:5) et 175 ans à sa mort (Gn 25:7)"],
     ["principal_biblical_location", "Genèse 11:26-25:18 ; mentions ultérieures en Exode 3:6-15, Josué 24:2-3, Isaïe 41:8, 51:2, Psaumes 105:6-9, Matthieu 1:1-2, Luc 3:34, Romains 4, Galates 3, Hébreux 11:8-19, Jacques 2:21-23"],
     ["principal_source", "*Le Livre qui dit la vérité* (Vorilhon, 1974), chapitre « La vérité », section « Le sacrifice d'Abraham » ; *Le Message donné par les extra-terrestres* (2005), version consolidée ; *timeline.epub* — traitement étendu dans le corpus, principalement au chapitre sur l'ère du Taureau, sections VIII et IX"],
     ["core_corpus_articulation", "Figure de recrutement et de vérification du Conseil après Sodome ; loyauté éprouvée autour de laquelle la population réduite de la lignée d'Éden se réorganisa ; patriarche fondateur du programme de reconstruction de l'Ère du Bélier"],
     ["covenant_role", "Alliance abrahamique (Genèse 15, 17) : promesse territoriale (du Nil à l'Euphrate) ; promesse de descendance (nombreuse comme les étoiles et le sable) ; circoncision (*brit milah*) comme institution d'alliance par marque physique"],
     ["loyalty_test", "Akedah / Sacrifice d'Isaac (Genèse 22) — épreuve formelle de loyauté du Conseil menée par un officier en visite ; l'hébreu *nissah* (« éprouva ») cadre l'épisode dès le premier verset ; *ki atah yadati* (« car maintenant je sais ») confirme la lecture en termes d'enquête empirique"],
-    ["key_figures", "Sara (épouse, mère d'Isaac) ; Agar (servante égyptienne, mère d'Ismaël) ; Isaac (fils de la lignée d'alliance par Sara) ; Ismaël (fils de la lignée arabe par Agar) ; Ketura (troisième épouse après Sara ; mère de six autres fils dont Madian) ; Lot (neveu, survivant de Sodome)"],
+    ["key_figures", "Sara (épouse, mère d'Isaac) ; Agar (servante égyptienne, mère d'Ismaël) ; Isaac (fils de la lignée d'alliance par Sara) ; Ismaël (fils de la lignée arabe par Agar) ; Ketura (épousée après la mort de Sara ; mère de six autres fils dont Madian) ; Lot (neveu, survivant de Sodome)"],
     ["three_faiths_status", "Patriarche fondateur du judaïsme (par Isaac), du christianisme (par Isaac, via la généalogie de Jésus), de l'islam (par Ismaël, sous le nom d'Ibrahim, Hanif monothéiste primordial) et de la foi bahá'íe (par la lignée de Ketura jusqu'à Bahá'u'lláh)"],
     ["distinguished_from", "Lecture courante de l'individu à la foi unique ; lectures alternatives des anciens astronautes (Sitchin, Biglino) ; lecture source-critique de l'hypothèse documentaire dans l'exégèse biblique courante ; approche historico-critique minimaliste (Van Seters) traitant les récits patriarcaux comme une composition littéraire tardive"],
     ["status_in_framework", "Figure fondatrice de la transition Taureau-Bélier ; patriarche fondateur éprouvé ; principal fondateur du programme de reconstruction après la destruction de Sodome ; initiateur structurel de l'organisation politico-religieuse de la lignée d'Éden à l'Ère du Bélier"],
@@ -223,7 +223,6 @@ scholarship rather than in place of it.
 - [Message from the Designers](/wiki/message-from-the-designers/)
 - [Mauro Biglino](/wiki/mauro-biglino/)
 - [Monotheism Is the Wrong Question](/articles/monotheism-is-the-wrong-question/)
-
 
 ## References
 

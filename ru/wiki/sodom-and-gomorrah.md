@@ -27,14 +27,14 @@ see_also = [
 [extra.infobox]
 rows = [
     ["type", "Повествовательное событие; удар Совета в конце Эпохи Тельца по организованному движению человеческой мести в городах равнины"],
-    ["chronology", "Поздняя Эпоха Тельца (по авраамической хронологии традиционно ок. 2000–1800 гг. до н. э.); примерно через 2500–3000 лет после вмешательства при Вавилоне; при жизни Авраама"],
+    ["chronology", "Поздняя Эпоха Тельца, до 2370 г. до н. э. по расчёту корпуса; примерно через 2400 лет после вмешательства при Вавилоне (общепринятая хронология помещает Авраама позже, ок. 2000–1800 гг. до н. э., что пришлось бы на раннего Овна); при жизни Авраама"],
     ["location", "Города равнины — Содом (סְדֹם), Гоморра (עֲמֹרָה) и ещё Адма, Цевоим и Цоар — в нижней части долины Иордана на юге Леванта; главное место соответствует современной впадине Мёртвого моря"],
     ["participants_council_side", "Совет Вечных родного мира, следивший за ситуацией путём дистанционного наблюдения; два разведчика Совета («два Ангела» из Бытия 19:1), посланные проверить угрозу; персонал Совета, нанёсший удар"],
-    ["participants_human_side", "Население Содома и Гоморры — потомки рассеянной после Вавилона научной элиты, вновь собравшие знания во время долгого затишья; Лот и его ближайшая семья (племянник Авраама, признанный непричастным к движению и достойным спасения)"],
-    ["abraham_role", "Свидетель и заступник; разговор в Мамре (Бытие 18) сохраняет его торг о пороговом числе праведников; когда порог не был достигнут, удар был санкционирован, а его племянник Лот заранее выведен"],
+    ["participants_human_side", "Население Содома и Гоморры — потомки рассеянной после Вавилона научной элиты, вновь собравшие знания во время долгого затишья; Лот и его ближайшая семья (племянник Авраама, один из мирных жителей, которых предупредили, чтобы они ушли)"],
+    ["abraham_role", "Свидетель и заступник; разговор в Мамре (Бытие 18) сохраняет его торг о пороговом числе праведников; когда порог не был достигнут, удар был санкционирован, после того как мирных жителей, в том числе его племянника Лота, предупредили, чтобы они ушли"],
     ["purpose_of_the_rebellion", "Организованная месть: план во главе с людьми силой отменить политику сдерживания Совета, опираясь на научные знания, спасённые и вновь накопленные во время долгого затишья между Вавилоном и Содомом"],
-    ["council_intervention", "(1) разведка двумя разведчиками с личным снаряжением («карманное атомное оружие» источника); (2) вывод немногих достойных спасения (Лот и его семья); (3) направленный атомный удар по городам равнины; (4) геологическое преобразование впадины Мёртвого моря"],
-    ["physical_signature", "Впадина Мёртвого моря: гиперсолёное бессточное озеро примерно на 430 метров ниже уровня моря, примерно в десять раз солонее морской воды, лишённое обычной водной жизни; преобладание хлорида магния; аномальные концентрации тяжёлых металлов; окружающие бесплодные солончаки"],
+    ["council_intervention", "(1) разведка двумя разведчиками с личным снаряжением («карманное атомное оружие» источника); (2) предупреждение мирным жителям покинуть город; (3) направленный атомный удар по городам равнины"],
+    ["physical_signature", "Это прочтение принимает впадину Мёртвого моря за след удара — как созвучие и никогда как доказательство; источник не упоминает озера, чья впадина имеет тектоническое происхождение, а солёность возникает от испарения"],
     ["operational_consequence", "Низведение эдемской линии до «весьма первобытного состояния» вследствие утраты её образованного слоя; переход от послевавилонской фазы восстановления к послесодомскому откату; переворот символики Змея с положительной на отрицательную, питавший позднейшее смешение Дьявола, Люцифера и Змея"],
     ["distinguished_from", "Вмешательство при Вавилоне (более раннее мирное предложение, ответом на которое стало рассеяние, а не подавленный мятеж); Великий потоп (гораздо более ранний удар планетарного масштаба); Теомахия в целом (в которой Содом — одна из фаз конца Эпохи Тельца); традиционное прочтение «греха Содома» (рамка видит здесь политико-военный мятеж, а не сексуальное отклонение)"],
     ["status_in_source_material", "Документировано; главный отрывок Яхве находится в разделе «Содом и Гоморра» *Книги, которая говорит правду*"],
@@ -51,10 +51,9 @@ scientific elite, who had regathered forbidden knowledge at the Cities of the
 Plain and were preparing an expedition against the creators who had earlier tried
 to destroy them.{% </claim> %} Structurally the event echoes the [Great Flood](../great-flood/)
 but on a tactical scale — a localized strike on a single rebel centre rather than
-a planetary reset — with [Abraham](../abraham/) interceding beforehand and his
-nephew Lot extracted before the blow fell. On this reading the "two angels" of
-Genesis 19 are Council scouts, the "brimstone and fire" an atomic detonation, and
-the modern Dead Sea basin the crater it left.
+a planetary reset — with [Abraham](../abraham/) interceding beforehand and
+the peaceful inhabitants, his nephew Lot among them, warned to leave before the blow fell. On this reading the "two angels" of
+Genesis 19 are Council scouts, and the "brimstone and fire" an atomic detonation.
 
 ## Etymology and naming
 
@@ -151,22 +150,18 @@ of exactly the kind personnel at twentieth-century nuclear tests would later be
 given: observing the flash at close range would destroy the retina. The earlier
 Mamre bargain sets the protocol — the strike would be withheld if a threshold of
 uninvolved people could be found — and the scouts' verification established that
-it could not; the cities were committed to the rebellion, and Lot's family alone
-was extracted before the blow.
+it could not. The source adds that the spies "warned the men who were peaceful to
+leave this city" (TBWTT 2:83): the warning went to all the peaceful inhabitants, of
+whom Genesis names only Lot's family.
 
-**The Dead Sea signature.** The framework reads the modern Dead Sea basin as the
-crater the strike left. Genesis 13:10 remembers the plain, before the
-destruction, as "well watered everywhere, even as the garden of Yahweh, like the
-land of Egypt" — fertile ground that supported fortified cities and cannot be
-reconciled with the sterile basin that exists now. That basin, on this reading,
-is what the weapon produced: its depth (about 430 metres below sea level) a sudden
-displacement rather than slow subsidence; its hypersalinity, its unusual
-magnesium-chloride dominance, its anomalous heavy metals, and its surrounding
-sterile salt flats the redeposited signature of an atomic-scale detonation at
-ground level roughly five thousand years ago. The reading does not deny the
-Jordan Rift Valley, a genuine tectonic feature produced by the separation of the
-Arabian and African plates; it holds that the Sodom event did not create the rift
-but carved the basin within it.
+**The Dead Sea.** Tradition places the cities by the Dead Sea, and Genesis 13:10
+remembers the plain before the destruction as "well watered everywhere". The
+source itself says only that "the bomb fell on Sodom and Gomorrah" (TBWTT 2:85)
+and does not mention the lake. The basin is not a crater: it is a tectonic
+depression along the boundary of the Arabian and African plates, far older than
+the event, and its salt is what evaporation leaves in a lake without an outlet.
+The framework places the strike in this landscape and takes the basin as its
+trace, as consonance and never as evidence.
 
 **The relapse and the Serpent.** The strike's cost, in the source's own terms,
 was the loss of the Eden lineage's educated class: *"because of the destruction of
@@ -258,10 +253,7 @@ minority position in the field.
 **Dead Sea geology.** Mainstream geology attributes the basin to the Jordan Rift
 Valley and dates the modern hypersaline lake's emergence from the larger, fresher
 late-Pleistocene Lake Lisan to gradual climatic and tectonic change (Frumkin;
-Niemi and colleagues). The framework accepts the rift setting but reads the
-basin's sharper anomalies as the imprint of a single catastrophic event
-superimposed on it — a reading it presents as an alternative to, not a refutation
-of, the standard account.
+Niemi and colleagues). The framework accepts this account.
 
 **Alternative-history readings.** Zecharia Sitchin (*The Wars of Gods and Men*,
 1985) read Sodom as a nuclear event within his Anunnaki reconstruction; Paul

@@ -27,14 +27,14 @@ see_also = [
 [extra.infobox]
 rows = [
     ["type", "Événement narratif ; la frappe du Conseil, à la fin de l'ère du Taureau, contre un mouvement humain organisé de vengeance dans les villes de la Plaine"],
-    ["chronology", "Fin de l'ère du Taureau (située par convention vers 2 000–1 800 av. J.-C. dans la chronologie abrahamique) ; environ 2 500 à 3 000 ans après l'intervention de Babel ; du vivant d'Abraham"],
+    ["chronology", "Fin de l'ère du Taureau, avant 2 370 av. J.-C., selon le calcul du corpus ; environ 2 400 ans après l'intervention de Babel (la chronologie conventionnelle place Abraham plus tard, vers 2 000–1 800 av. J.-C., ce qui tomberait au début du Bélier) ; du vivant d'Abraham"],
     ["location", "Les villes de la Plaine — Sodome (סְדֹם), Gomorrhe (עֲמֹרָה) et les villes supplémentaires d'Adma, Tseboïm et Tsoar — dans la basse vallée du Jourdain, au sud du Levant ; le site principal correspond au bassin actuel de la mer Morte"],
     ["participants_council_side", "Le Conseil des Éternels du monde d'origine, qui surveillait la situation par observation à distance ; deux éclaireurs du Conseil (les « deux anges » de Genèse 19:1) envoyés pour vérifier la menace ; le personnel du Conseil qui exécuta la frappe"],
-    ["participants_human_side", "La population de Sodome et Gomorrhe — descendants de l'élite scientifique dispersée après Babel, qui avaient rassemblé de nouveau des connaissances durant le long calme ; Lot et sa famille immédiate (le neveu d'Abraham, jugé étranger au mouvement et digne d'être préservé)"],
-    ["abraham_role", "Témoin et intercesseur ; la conversation de Mamré (Genèse 18) conserve sa négociation sur le seuil de justes requis ; ce seuil ne pouvant être atteint, la frappe fut autorisée, et son neveu Lot fut extrait au préalable"],
+    ["participants_human_side", "La population de Sodome et Gomorrhe — descendants de l'élite scientifique dispersée après Babel, qui avaient rassemblé de nouveau des connaissances durant le long calme ; Lot et sa famille immédiate (le neveu d'Abraham, parmi les habitants paisibles avertis de partir)"],
+    ["abraham_role", "Témoin et intercesseur ; la conversation de Mamré (Genèse 18) conserve sa négociation sur le seuil de justes requis ; ce seuil ne pouvant être atteint, la frappe fut autorisée, après que les habitants paisibles, dont son neveu Lot, eurent été avertis de partir"],
     ["purpose_of_the_rebellion", "Une vengeance organisée : un plan mené par des humains pour renverser par la force la politique d'endiguement du Conseil, en s'appuyant sur des connaissances scientifiques sauvées et accumulées de nouveau durant le long calme entre Babel et Sodome"],
-    ["council_intervention", "(1) reconnaissance par deux éclaireurs munis d'un équipement personnel (l'« arme atomique de poche » de la source) ; (2) extraction de la petite population digne d'être préservée (Lot et sa famille) ; (3) une frappe atomique ciblée sur les villes de la Plaine ; (4) la transformation géologique du bassin de la mer Morte"],
-    ["physical_signature", "Le bassin de la mer Morte : un lac terminal hypersalin situé à environ 430 mètres sous le niveau de la mer, environ dix fois plus salé que l'eau de mer, impropre à la vie aquatique normale ; prédominance du chlorure de magnésium ; concentrations anormales de métaux lourds ; étendues de sel stériles alentour"],
+    ["council_intervention", "(1) reconnaissance par deux éclaireurs munis d'un équipement personnel (l'« arme atomique de poche » de la source) ; (2) un avertissement aux habitants paisibles de quitter la ville ; (3) une frappe atomique ciblée sur les villes de la Plaine"],
+    ["physical_signature", "La lecture tient le bassin de la mer Morte pour la trace de la frappe, comme une consonance et jamais comme une preuve ; la source ne mentionne pas le lac, dont le bassin est tectonique et dont la salinité vient de l'évaporation"],
     ["operational_consequence", "La réduction de la lignée d'Éden à « un état très primitif » par la perte de sa classe instruite ; le passage de la phase de redressement d'après Babel à la rechute d'après Sodome ; l'inversion du symbolisme du Serpent, de positif en négatif, qui alimenta l'assimilation ultérieure du Diable, de Lucifer et du Serpent"],
     ["distinguished_from", "L'intervention de Babel (une ouverture de paix antérieure, dispersée, et non une rébellion réprimée) ; le Déluge (une frappe bien antérieure, à l'échelle planétaire) ; le récit plus large de la Théomachie (dont Sodome est une phase de la fin de l'ère du Taureau) ; la lecture conventionnelle du « péché de Sodome » (le cadre y lit une rébellion politico-militaire, et non une déviance sexuelle)"],
     ["status_in_source_material", "Documenté ; le principal passage de Yahvé figure dans la section « Sodome et Gomorrhe » du *Livre qui dit la vérité*"],
@@ -51,10 +51,9 @@ scientific elite, who had regathered forbidden knowledge at the Cities of the
 Plain and were preparing an expedition against the creators who had earlier tried
 to destroy them.{% </claim> %} Structurally the event echoes the [Great Flood](../great-flood/)
 but on a tactical scale — a localized strike on a single rebel centre rather than
-a planetary reset — with [Abraham](../abraham/) interceding beforehand and his
-nephew Lot extracted before the blow fell. On this reading the "two angels" of
-Genesis 19 are Council scouts, the "brimstone and fire" an atomic detonation, and
-the modern Dead Sea basin the crater it left.
+a planetary reset — with [Abraham](../abraham/) interceding beforehand and
+the peaceful inhabitants, his nephew Lot among them, warned to leave before the blow fell. On this reading the "two angels" of
+Genesis 19 are Council scouts, and the "brimstone and fire" an atomic detonation.
 
 ## Etymology and naming
 
@@ -151,22 +150,18 @@ of exactly the kind personnel at twentieth-century nuclear tests would later be
 given: observing the flash at close range would destroy the retina. The earlier
 Mamre bargain sets the protocol — the strike would be withheld if a threshold of
 uninvolved people could be found — and the scouts' verification established that
-it could not; the cities were committed to the rebellion, and Lot's family alone
-was extracted before the blow.
+it could not. The source adds that the spies "warned the men who were peaceful to
+leave this city" (TBWTT 2:83): the warning went to all the peaceful inhabitants, of
+whom Genesis names only Lot's family.
 
-**The Dead Sea signature.** The framework reads the modern Dead Sea basin as the
-crater the strike left. Genesis 13:10 remembers the plain, before the
-destruction, as "well watered everywhere, even as the garden of Yahweh, like the
-land of Egypt" — fertile ground that supported fortified cities and cannot be
-reconciled with the sterile basin that exists now. That basin, on this reading,
-is what the weapon produced: its depth (about 430 metres below sea level) a sudden
-displacement rather than slow subsidence; its hypersalinity, its unusual
-magnesium-chloride dominance, its anomalous heavy metals, and its surrounding
-sterile salt flats the redeposited signature of an atomic-scale detonation at
-ground level roughly five thousand years ago. The reading does not deny the
-Jordan Rift Valley, a genuine tectonic feature produced by the separation of the
-Arabian and African plates; it holds that the Sodom event did not create the rift
-but carved the basin within it.
+**The Dead Sea.** Tradition places the cities by the Dead Sea, and Genesis 13:10
+remembers the plain before the destruction as "well watered everywhere". The
+source itself says only that "the bomb fell on Sodom and Gomorrah" (TBWTT 2:85)
+and does not mention the lake. The basin is not a crater: it is a tectonic
+depression along the boundary of the Arabian and African plates, far older than
+the event, and its salt is what evaporation leaves in a lake without an outlet.
+The framework places the strike in this landscape and takes the basin as its
+trace, as consonance and never as evidence.
 
 **The relapse and the Serpent.** The strike's cost, in the source's own terms,
 was the loss of the Eden lineage's educated class: *"because of the destruction of
@@ -258,10 +253,7 @@ minority position in the field.
 **Dead Sea geology.** Mainstream geology attributes the basin to the Jordan Rift
 Valley and dates the modern hypersaline lake's emergence from the larger, fresher
 late-Pleistocene Lake Lisan to gradual climatic and tectonic change (Frumkin;
-Niemi and colleagues). The framework accepts the rift setting but reads the
-basin's sharper anomalies as the imprint of a single catastrophic event
-superimposed on it — a reading it presents as an alternative to, not a refutation
-of, the standard account.
+Niemi and colleagues). The framework accepts this account.
 
 **Alternative-history readings.** Zecharia Sitchin (*The Wars of Gods and Men*,
 1985) read Sodom as a nuclear event within his Anunnaki reconstruction; Paul

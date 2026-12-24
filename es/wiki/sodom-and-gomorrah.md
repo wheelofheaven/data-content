@@ -1,6 +1,6 @@
 +++
 title = "Sodoma y Gomorra"
-description = "Sodoma y Gomorra (hebreo <span class=\"hebrew\">סְדוֹם וַעֲמוֹרָה</span> *Sedom we-ʿAmōrāh*) son las ciudades de la cuenca meridional del Jordán destruidas, según la narrativa bíblica (Génesis 18–19), por intervención directa Elohim-yahvista, cuya destrucción mediante \"azufre y fuego del cielo\" sobrevivieron Lot y su familia, mientras la mujer de Lot, al mirar atrás, se transformó en columna de sal. La narrativa está estrechamente ligada al ciclo de Abraham (la negociación entre Abraham y Yahvé sobre el número mínimo de justos en Génesis 18:23–33) y conserva un episodio operativo sustancial de intervención de la Alianza. El marco Wheel of Heaven lee la destrucción de Sodoma y Gomorra como intervención operativa de la Alianza en la era de Aries media (aproximadamente s. XIX a. e. c.) — efecto sustancialmente destructivo, posiblemente nuclear o energéticamente sustancial, de los vehículos Elohim, cuya configuración operativa se conserva en la narrativa bíblica con marcadores tecnológicos sustanciales (descripción de azufre y fuego, implicación de destello luminoso atómico en la transformación en columna de sal, formación de cráter geográficamente específica en la cuenca meridional del Mar Muerto)."
+description = "Sodoma y Gomorra (hebreo <span class=\"hebrew\">סְדוֹם וַעֲמוֹרָה</span> *Sedom we-ʿAmōrāh*) son las ciudades de la cuenca meridional del Jordán destruidas, según la narrativa bíblica (Génesis 18–19), por intervención directa Elohim-yahvista, cuya destrucción mediante \"azufre y fuego del cielo\" sobrevivieron Lot y su familia, mientras la mujer de Lot, al mirar atrás, se transformó en columna de sal. La narrativa está estrechamente ligada al ciclo de Abraham (la negociación entre Abraham y Yahvé sobre el número mínimo de justos en Génesis 18:23–33) y conserva un episodio operativo sustancial de intervención de la Alianza. El marco Wheel of Heaven lee la destrucción de Sodoma y Gomorra como un ataque dirigido del Consejo, a finales de la Era de Tauro, contra un movimiento humano organizado de venganza; los habitantes pacíficos, entre ellos la familia de Lot, fueron advertidos de que se marcharan antes del golpe. El «azufre y fuego» se lee como una detonación atómica, y la cuenca del mar Muerto, cuya geología tiene su propia explicación, como el paisaje en el que el ataque dejó su huella en la memoria."
 template = "wiki-page.html"
 toc = true
 
@@ -27,14 +27,14 @@ see_also = [
 [extra.infobox]
 rows = [
     ["type", "Acontecimiento narrativo; el ataque del Consejo, a finales de la Era de Tauro, contra un movimiento humano organizado de venganza en las Ciudades de la Llanura"],
-    ["chronology", "Final de la Era de Tauro (situado convencionalmente hacia 2.000–1.800 a. e. c. según la cronología abrahámica); unos 2.500–3.000 años después de la intervención de Babel; durante la vida de Abraham"],
+    ["chronology", "Final de la Era de Tauro, antes de 2370 a. e. c., según el cómputo del corpus; unos 2.400 años después de la intervención de Babel (la cronología convencional sitúa a Abraham más tarde, hacia 2000–1800 a. e. c., lo que caería a comienzos de Aries); durante la vida de Abraham"],
     ["location", "Las Ciudades de la Llanura —Sodoma (סְדֹם), Gomorra (עֲמֹרָה) y las ciudades adicionales de Admá, Zeboim y Zoar—, en el valle bajo del Jordán, en el sur del Levante; el emplazamiento principal corresponde a la actual cuenca del mar Muerto"],
     ["participants_council_side", "El Consejo de los Eternos del planeta de origen, que vigilaba la situación mediante observación a distancia; dos exploradores del Consejo (los «dos ángeles» de Génesis 19:1) enviados para verificar la amenaza; el personal del Consejo que llevó a cabo el ataque"],
-    ["participants_human_side", "La población de Sodoma y Gomorra: descendientes de la élite científica dispersada tras Babel que habían vuelto a reunir conocimientos durante la larga calma; Lot y su familia inmediata (el sobrino de Abraham, juzgado ajeno al movimiento y digno de ser preservado)"],
-    ["abraham_role", "Testigo e intercesor; la conversación de Mamré (Génesis 18) conserva su negociación sobre el umbral de justos; cuando no pudo alcanzarse ese umbral se autorizó el ataque, y su sobrino Lot fue evacuado de antemano"],
+    ["participants_human_side", "La población de Sodoma y Gomorra: descendientes de la élite científica dispersada tras Babel que habían vuelto a reunir conocimientos durante la larga calma; Lot y su familia inmediata (el sobrino de Abraham, entre los habitantes pacíficos advertidos de que se marcharan)"],
+    ["abraham_role", "Testigo e intercesor; la conversación de Mamré (Génesis 18) conserva su negociación sobre el umbral de justos; cuando no pudo alcanzarse ese umbral se autorizó el ataque, después de que los habitantes pacíficos, entre ellos su sobrino Lot, hubieran sido advertidos de que se marcharan"],
     ["purpose_of_the_rebellion", "Venganza organizada: un plan dirigido por humanos para revertir por la fuerza la política de contención del Consejo, a partir de conocimientos científicos rescatados y reacumulados durante la larga calma entre Babel y Sodoma"],
-    ["council_intervention", "(1) reconocimiento por dos exploradores provistos de equipo personal (el «arma atómica de bolsillo» de la fuente); (2) evacuación de la pequeña población digna de ser preservada (Lot y su familia); (3) un ataque atómico dirigido contra las Ciudades de la Llanura; (4) la transformación geológica de la cuenca del mar Muerto"],
-    ["physical_signature", "La cuenca del mar Muerto: un lago terminal hipersalino a unos 430 metros bajo el nivel del mar, unas diez veces más salado que el agua de mar, sin vida acuática normal; predominio del cloruro de magnesio; concentraciones anómalas de metales pesados; salinas estériles en los alrededores"],
+    ["council_intervention", "(1) reconocimiento por dos exploradores provistos de equipo personal (el «arma atómica de bolsillo» de la fuente); (2) una advertencia a los habitantes pacíficos para que abandonaran la ciudad; (3) un ataque atómico dirigido contra las Ciudades de la Llanura"],
+    ["physical_signature", "La lectura toma la cuenca del mar Muerto como la huella del ataque, como consonancia y nunca como prueba; la fuente no menciona el lago, cuya cuenca es tectónica y cuya salinidad procede de la evaporación"],
     ["operational_consequence", "La reducción del linaje del Edén a «un estado muy primitivo» por la pérdida de su clase instruida; el paso de la fase de recuperación posterior a Babel a la recaída posterior a Sodoma; la inversión del simbolismo de la Serpiente de positivo a negativo, que alimentó la posterior confusión entre Diablo, Lucifer y Serpiente"],
     ["distinguished_from", "La intervención de Babel (una propuesta de paz anterior dispersada, no una rebelión sofocada); el Gran Diluvio (un ataque muy anterior, a escala planetaria); el relato más amplio de la Teomaquia (dentro del cual Sodoma es una fase de finales de la Era de Tauro); la lectura convencional del «pecado de Sodoma» (el marco lee una rebelión político-militar, no una desviación sexual)"],
     ["status_in_source_material", "Documentado; el pasaje principal de Yahvé figura en la sección «Sodoma y Gomorra» de *El libro que dice la verdad*"],
@@ -51,10 +51,9 @@ scientific elite, who had regathered forbidden knowledge at the Cities of the
 Plain and were preparing an expedition against the creators who had earlier tried
 to destroy them.{% </claim> %} Structurally the event echoes the [Great Flood](../great-flood/)
 but on a tactical scale — a localized strike on a single rebel centre rather than
-a planetary reset — with [Abraham](../abraham/) interceding beforehand and his
-nephew Lot extracted before the blow fell. On this reading the "two angels" of
-Genesis 19 are Council scouts, the "brimstone and fire" an atomic detonation, and
-the modern Dead Sea basin the crater it left.
+a planetary reset — with [Abraham](../abraham/) interceding beforehand and
+the peaceful inhabitants, his nephew Lot among them, warned to leave before the blow fell. On this reading the "two angels" of
+Genesis 19 are Council scouts, and the "brimstone and fire" an atomic detonation.
 
 ## Etymology and naming
 
@@ -151,22 +150,18 @@ of exactly the kind personnel at twentieth-century nuclear tests would later be
 given: observing the flash at close range would destroy the retina. The earlier
 Mamre bargain sets the protocol — the strike would be withheld if a threshold of
 uninvolved people could be found — and the scouts' verification established that
-it could not; the cities were committed to the rebellion, and Lot's family alone
-was extracted before the blow.
+it could not. The source adds that the spies "warned the men who were peaceful to
+leave this city" (TBWTT 2:83): the warning went to all the peaceful inhabitants, of
+whom Genesis names only Lot's family.
 
-**The Dead Sea signature.** The framework reads the modern Dead Sea basin as the
-crater the strike left. Genesis 13:10 remembers the plain, before the
-destruction, as "well watered everywhere, even as the garden of Yahweh, like the
-land of Egypt" — fertile ground that supported fortified cities and cannot be
-reconciled with the sterile basin that exists now. That basin, on this reading,
-is what the weapon produced: its depth (about 430 metres below sea level) a sudden
-displacement rather than slow subsidence; its hypersalinity, its unusual
-magnesium-chloride dominance, its anomalous heavy metals, and its surrounding
-sterile salt flats the redeposited signature of an atomic-scale detonation at
-ground level roughly five thousand years ago. The reading does not deny the
-Jordan Rift Valley, a genuine tectonic feature produced by the separation of the
-Arabian and African plates; it holds that the Sodom event did not create the rift
-but carved the basin within it.
+**The Dead Sea.** Tradition places the cities by the Dead Sea, and Genesis 13:10
+remembers the plain before the destruction as "well watered everywhere". The
+source itself says only that "the bomb fell on Sodom and Gomorrah" (TBWTT 2:85)
+and does not mention the lake. The basin is not a crater: it is a tectonic
+depression along the boundary of the Arabian and African plates, far older than
+the event, and its salt is what evaporation leaves in a lake without an outlet.
+The framework places the strike in this landscape and takes the basin as its
+trace, as consonance and never as evidence.
 
 **The relapse and the Serpent.** The strike's cost, in the source's own terms,
 was the loss of the Eden lineage's educated class: *"because of the destruction of
@@ -258,10 +253,7 @@ minority position in the field.
 **Dead Sea geology.** Mainstream geology attributes the basin to the Jordan Rift
 Valley and dates the modern hypersaline lake's emergence from the larger, fresher
 late-Pleistocene Lake Lisan to gradual climatic and tectonic change (Frumkin;
-Niemi and colleagues). The framework accepts the rift setting but reads the
-basin's sharper anomalies as the imprint of a single catastrophic event
-superimposed on it — a reading it presents as an alternative to, not a refutation
-of, the standard account.
+Niemi and colleagues). The framework accepts this account.
 
 **Alternative-history readings.** Zecharia Sitchin (*The Wars of Gods and Men*,
 1985) read Sodom as a nuclear event within his Anunnaki reconstruction; Paul

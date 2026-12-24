@@ -125,7 +125,8 @@ ordinary waterproofing, and its being "lifted up above the earth" (Genesis 7:17)
 is taken more literally than the tradition allows. The Hebrew there — *vatarom
 me-al ha-aretz* — uses the directional compound *me-al*, "up from over," which
 Raël's account presses: the ark was raised *above* the earth, not floated *on*
-the water. The three decks become the interior levels of a craft, and the single
+the water. The source takes the three decks as the stages of a "three-stage rocket"
+(TBWTT 2:62), and the single
 sealed door and small window the fittings of a closed hull.
 
 **The 150 days as a fallout-decay orbit.** The interval for which "the waters
@@ -169,10 +170,10 @@ destruction and would have had no reason to preserve it. Noah, in turn, is read
 not as a uniquely righteous man saved for his virtue but as the human
 coordinator of the effort — the New Testament epithet "preacher of
 righteousness" (2 Peter 2:5) read as pointing to an actual task, the warning of
-a population that a strike was coming. An ark on the scale the flood account
-describes could not have been built in secret; the framework reads it as an open
-act of preservation carried out under the Council's eye, a calculated move whose
-stakes were the survival of the entire human creation and which the later
+a population that a strike was coming. The source says that the exiles
+had been forewarned and that the task was "colossal" but "completed in time"
+(TBWTT 2:58); it does not say whether the Council knew of the work. The framework
+reads the building of the ark as an act of preservation, which the later
 [Noahic covenant](../noahic-covenant/) would formalise into a standing
 arrangement between the exiled creators and the people they had saved.
 

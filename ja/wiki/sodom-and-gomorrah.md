@@ -27,14 +27,14 @@ see_also = [
 [extra.infobox]
 rows = [
     ["type", "物語上の出来事。牡牛座の時代後期に、低地の町々で組織された人間の復讐運動に対して評議会が行った攻撃"],
-    ["chronology", "牡牛座の時代の後期(アブラハムの年代学では慣例的に紀元前2,000–1,800年頃に置かれる)。バベルへの介入からおよそ2,500–3,000年後。アブラハムの生涯のあいだ"],
+    ["chronology", "コーパスの算定では牡牛座の時代の後期、紀元前2,370年以前。バベルへの介入からおよそ2,400年後(慣例的な年代学はアブラハムをより後の紀元前2,000–1,800年頃に置き、これは牡羊座の時代の初期にあたる)。アブラハムの生涯のあいだ"],
     ["location", "低地の町々 ― ソドム(סְדֹם)、ゴモラ(עֲמֹרָה)、さらにアドマ、ツェボイム、ツォアルの町々 ― レバント南部のヨルダン渓谷下流。主要な場所は現在の死海盆地に相当する"],
     ["participants_council_side", "遠隔観測によって状況を監視していた母星の永遠者の評議会。脅威を確かめるために送られた評議会の二人の斥候(創世記19:1の「二人の御使い」)。攻撃を実行した評議会の要員"],
-    ["participants_human_side", "ソドムとゴモラの住民 ― バベル後に離散した科学エリートの子孫であり、長い静穏のあいだに知識を再び集めていた。ロトとその近親者(アブラハムの甥。運動の一員ではなく、保存する価値があると判断された)"],
-    ["abraham_role", "証人であり執り成し手。マムレでの対話(創世記18章)は、正しい人々の数の閾値をめぐる彼の交渉を保存している。閾値が満たされなかったとき攻撃が承認され、彼の甥ロトは事前に救出された"],
+    ["participants_human_side", "ソドムとゴモラの住民 ― バベル後に離散した科学エリートの子孫であり、長い静穏のあいだに知識を再び集めていた。ロトとその近親者(アブラハムの甥。立ち去るよう警告された平和的な住民の一人)"],
+    ["abraham_role", "証人であり執り成し手。マムレでの対話(創世記18章)は、正しい人々の数の閾値をめぐる彼の交渉を保存している。閾値が満たされなかったとき攻撃が承認されたが、それは甥ロトを含む平和的な住民が立ち去るよう警告された後のことであった"],
     ["purpose_of_the_rebellion", "組織された復讐:バベルとソドムのあいだの長い静穏のあいだに救い出され再び蓄積された科学知識を用いて、評議会の封じ込め政策を力ずくで覆そうとした、人間主導の計画"],
-    ["council_intervention", "(1)個人用の装備(原典の言う「携帯用原子兵器」)をもつ二人の斥候による偵察。(2)保存する価値のある少数の人々(ロトとその家族)の救出。(3)低地の町々への標的を定めた原子攻撃。(4)死海盆地の地質学的な変容"],
-    ["physical_signature", "死海盆地:海面下約430メートルにある高塩分の末端湖で、海水のおよそ10倍の塩分を含み、通常の水生生物は棲めない。塩化マグネシウムが優勢。異常な重金属の濃度。周囲の不毛な塩原"],
+    ["council_intervention", "(1)個人用の装備(原典の言う「携帯用原子兵器」)をもつ二人の斥候による偵察。(2)平和的な住民に対する、町を立ち去るようにとの警告。(3)低地の町々への標的を定めた原子攻撃"],
+    ["physical_signature", "この読解は死海盆地を攻撃の痕跡とみなすが、それは符合としてであり、決して証拠としてではない。原典はこの湖に言及しておらず、その盆地は地殻変動によるもので、塩分は蒸発に由来する"],
     ["operational_consequence", "教育を受けた階層を失ったことによる、エデン系統の 「きわめて原始的な状態」への後退。バベル後の回復期からソドム後の逆戻りへの移行。蛇の象徴の肯定的なものから否定的なものへの反転。これが後の悪魔/ルシファー/蛇の混同を育んだ"],
     ["distinguished_from", "バベルへの介入(反逆の鎮圧ではなく、より早い和平の申し出の離散)。大洪水(はるかに早い、惑星規模の攻撃)。より広いテオマキアの物語(ソドムはその牡牛座の時代後期の一局面)。従来の「ソドムの罪」の読解(この枠組みは性的逸脱ではなく政治的・軍事的な反逆として読む)"],
     ["status_in_source_material", "記録されている。ヤハウェの主要な一節は *The Book Which Tells the Truth* の「Sodom and Gomorrah」の節にある"],
@@ -51,10 +51,9 @@ scientific elite, who had regathered forbidden knowledge at the Cities of the
 Plain and were preparing an expedition against the creators who had earlier tried
 to destroy them.{% </claim> %} Structurally the event echoes the [Great Flood](../great-flood/)
 but on a tactical scale — a localized strike on a single rebel centre rather than
-a planetary reset — with [Abraham](../abraham/) interceding beforehand and his
-nephew Lot extracted before the blow fell. On this reading the "two angels" of
-Genesis 19 are Council scouts, the "brimstone and fire" an atomic detonation, and
-the modern Dead Sea basin the crater it left.
+a planetary reset — with [Abraham](../abraham/) interceding beforehand and
+the peaceful inhabitants, his nephew Lot among them, warned to leave before the blow fell. On this reading the "two angels" of
+Genesis 19 are Council scouts, and the "brimstone and fire" an atomic detonation.
 
 ## Etymology and naming
 
@@ -151,22 +150,18 @@ of exactly the kind personnel at twentieth-century nuclear tests would later be
 given: observing the flash at close range would destroy the retina. The earlier
 Mamre bargain sets the protocol — the strike would be withheld if a threshold of
 uninvolved people could be found — and the scouts' verification established that
-it could not; the cities were committed to the rebellion, and Lot's family alone
-was extracted before the blow.
+it could not. The source adds that the spies "warned the men who were peaceful to
+leave this city" (TBWTT 2:83): the warning went to all the peaceful inhabitants, of
+whom Genesis names only Lot's family.
 
-**The Dead Sea signature.** The framework reads the modern Dead Sea basin as the
-crater the strike left. Genesis 13:10 remembers the plain, before the
-destruction, as "well watered everywhere, even as the garden of Yahweh, like the
-land of Egypt" — fertile ground that supported fortified cities and cannot be
-reconciled with the sterile basin that exists now. That basin, on this reading,
-is what the weapon produced: its depth (about 430 metres below sea level) a sudden
-displacement rather than slow subsidence; its hypersalinity, its unusual
-magnesium-chloride dominance, its anomalous heavy metals, and its surrounding
-sterile salt flats the redeposited signature of an atomic-scale detonation at
-ground level roughly five thousand years ago. The reading does not deny the
-Jordan Rift Valley, a genuine tectonic feature produced by the separation of the
-Arabian and African plates; it holds that the Sodom event did not create the rift
-but carved the basin within it.
+**The Dead Sea.** Tradition places the cities by the Dead Sea, and Genesis 13:10
+remembers the plain before the destruction as "well watered everywhere". The
+source itself says only that "the bomb fell on Sodom and Gomorrah" (TBWTT 2:85)
+and does not mention the lake. The basin is not a crater: it is a tectonic
+depression along the boundary of the Arabian and African plates, far older than
+the event, and its salt is what evaporation leaves in a lake without an outlet.
+The framework places the strike in this landscape and takes the basin as its
+trace, as consonance and never as evidence.
 
 **The relapse and the Serpent.** The strike's cost, in the source's own terms,
 was the loss of the Eden lineage's educated class: *"because of the destruction of
@@ -258,10 +253,7 @@ minority position in the field.
 **Dead Sea geology.** Mainstream geology attributes the basin to the Jordan Rift
 Valley and dates the modern hypersaline lake's emergence from the larger, fresher
 late-Pleistocene Lake Lisan to gradual climatic and tectonic change (Frumkin;
-Niemi and colleagues). The framework accepts the rift setting but reads the
-basin's sharper anomalies as the imprint of a single catastrophic event
-superimposed on it — a reading it presents as an alternative to, not a refutation
-of, the standard account.
+Niemi and colleagues). The framework accepts this account.
 
 **Alternative-history readings.** Zecharia Sitchin (*The Wars of Gods and Men*,
 1985) read Sodom as a nuclear event within his Anunnaki reconstruction; Paul

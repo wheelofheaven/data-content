@@ -1,7 +1,7 @@
 +++
 title = "Sodom and Gomorrah"
 slug = "sodom-and-gomorrah"
-description = "Sodom and Gomorrah (Hebrew: סְדֹם וַעֲמֹרָה, *Sedom va-Amorah*) is the destruction of the Cities of the Plain recorded in Genesis 18–19. In the Wheel of Heaven framework it is read as a targeted strike by the home-world Council of the Elohim against an organized human vengeance movement — the descendants of the post-Babel scientific elite, who had regathered forbidden knowledge at the Cities of the Plain and were preparing an expedition against the creators who had earlier tried to destroy humanity. Structurally the event echoes the Great Flood but on a tactical scale: a localized strike on a single rebel centre rather than a planetary reset, with Abraham interceding beforehand (Genesis 18) and Lot's family extracted before the blow fell (Genesis 19). The framework reads the 'two angels' as Council scouts, the 'brimstone and fire' as an atomic detonation, and the modern Dead Sea basin as the crater it left. Drawing on Vorilhon's *The Book Which Tells the Truth* (1974), the entry distinguishes Sodom (a human-led rebellion suppressed by force) from the earlier Babel (a peace overture dispersed), and reads the event as the trigger that turned the Serpent symbolism of the Lucifer faction from a positive emblem into a negative one."
+description = "Sodom and Gomorrah (Hebrew: סְדֹם וַעֲמֹרָה, *Sedom va-Amorah*) is the destruction of the Cities of the Plain recorded in Genesis 18–19. In the Wheel of Heaven framework it is read as a targeted strike by the home-world Council of the Elohim against an organized human vengeance movement — the descendants of the post-Babel scientific elite, who had regathered forbidden knowledge at the Cities of the Plain and were preparing an expedition against the creators who had earlier tried to destroy humanity. Structurally the event echoes the Great Flood but on a tactical scale: a localized strike on a single rebel centre rather than a planetary reset, with Abraham interceding beforehand (Genesis 18) and the peaceful inhabitants, Lot's family among them, warned to leave before the blow fell (Genesis 19). The framework reads the 'two angels' as Council scouts, the 'brimstone and fire' as an atomic detonation, and the Dead Sea basin, whose geology has its own explanation, as the landscape in which the strike left its trace in memory. Drawing on Vorilhon's *The Book Which Tells the Truth* (1974), the entry distinguishes Sodom (a human-led rebellion suppressed by force) from the earlier Babel (a peace overture dispersed), and reads the event as the trigger that turned the Serpent symbolism of the Lucifer faction from a positive emblem into a negative one."
 template = "wiki-page.html"
 toc = true
 
@@ -27,14 +27,14 @@ see_also = [
 [extra.infobox]
 rows = [
     ["type", "Narrative event; the late-Taurus Council strike against an organized human vengeance movement at the Cities of the Plain"],
-    ["chronology", "Late Age of Taurus (conventionally placed c. 2,000–1,800 BCE on Abrahamic chronology); roughly 2,500–3,000 years after the Babel intervention; during Abraham's lifetime"],
+    ["chronology", "Late Age of Taurus, before 2,370 BCE, on the corpus's reckoning; roughly 2,400 years after the Babel intervention (conventional chronology places Abraham later, c. 2,000–1,800 BCE, which would fall in early Aries); during Abraham's lifetime"],
     ["location", "The Cities of the Plain — Sodom (סְדֹם), Gomorrah (עֲמֹרָה), and the additional cities Admah, Zeboiim, and Zoar — in the lower Jordan Valley of the southern Levant; the principal site corresponds to the modern Dead Sea basin"],
     ["participants_council_side", "The home-world Council of the Eternals, monitoring the situation by remote observation; two Council scouts (the 'two angels' of Genesis 19:1) sent to verify the threat; the Council personnel who carried out the strike"],
-    ["participants_human_side", "The Sodom and Gomorrah population — descendants of the post-Babel scattered scientific elite who had regathered knowledge during the long quiet; Lot and his immediate family (Abraham's nephew, judged not part of the movement and worth preserving)"],
-    ["abraham_role", "Witness and intercessor; the Mamre conversation (Genesis 18) preserves his negotiation over the threshold of righteous people; when the threshold could not be met the strike was authorized, and his nephew Lot was extracted beforehand"],
+    ["participants_human_side", "The Sodom and Gomorrah population — descendants of the post-Babel scattered scientific elite who had regathered knowledge during the long quiet; Lot and his immediate family (Abraham's nephew, among the peaceful inhabitants warned to leave)"],
+    ["abraham_role", "Witness and intercessor; the Mamre conversation (Genesis 18) preserves his negotiation over the threshold of righteous people; when the threshold could not be met the strike was authorized, after the peaceful inhabitants, his nephew Lot among them, had been warned to leave"],
     ["purpose_of_the_rebellion", "Organized vengeance: a human-led plan to reverse the Council's containment policy by force, drawing on scientific knowledge salvaged and reaccumulated during the long quiet between Babel and Sodom"],
-    ["council_intervention", "(1) reconnaissance by two scouts equipped with personal hardware (the source's 'pocket atomic weapon'); (2) extraction of the small population worth preserving (Lot and his family); (3) a targeted atomic strike on the Cities of the Plain; (4) the geological transformation of the Dead Sea basin"],
-    ["physical_signature", "The Dead Sea basin: a hypersaline terminal lake about 430 metres below sea level, roughly ten times saltier than seawater, dead to normal aquatic life; magnesium-chloride dominance; anomalous heavy-metal concentrations; surrounding sterile salt flats"],
+    ["council_intervention", "(1) reconnaissance by two scouts equipped with personal hardware (the source's 'pocket atomic weapon'); (2) a warning to the peaceful inhabitants to leave the city; (3) a targeted atomic strike on the Cities of the Plain"],
+    ["physical_signature", "The reading takes the Dead Sea basin as the strike's trace, as consonance and never as evidence; the source does not mention the lake, whose basin is tectonic and whose salinity comes from evaporation"],
     ["operational_consequence", "The reduction of the Eden lineage to 'a very primitive state' through the loss of its educated class; the shift from the post-Babel recovery phase to the post-Sodom relapse; the reversal of the Serpent symbolism from positive to negative, feeding the later Devil/Lucifer/Serpent conflation"],
     ["distinguished_from", "The Babel intervention (an earlier peace overture dispersed, not a rebellion suppressed); the Great Flood (a far earlier, planetary-scale strike); the broader Theomachy narrative (within which Sodom is one late-Taurus phase); the conventional 'sin of Sodom' reading (the framework reads political-military rebellion, not sexual deviance)"],
     ["status_in_source_material", "Documented; the principal Yahweh passage appears in the 'Sodom and Gomorrah' section of *The Book Which Tells the Truth*"],
@@ -51,10 +51,9 @@ scientific elite, who had regathered forbidden knowledge at the Cities of the
 Plain and were preparing an expedition against the creators who had earlier tried
 to destroy them.{% </claim> %} Structurally the event echoes the [Great Flood](../great-flood/)
 but on a tactical scale — a localized strike on a single rebel centre rather than
-a planetary reset — with [Abraham](../abraham/) interceding beforehand and his
-nephew Lot extracted before the blow fell. On this reading the "two angels" of
-Genesis 19 are Council scouts, the "brimstone and fire" an atomic detonation, and
-the modern Dead Sea basin the crater it left.
+a planetary reset — with [Abraham](../abraham/) interceding beforehand and
+the peaceful inhabitants, his nephew Lot among them, warned to leave before the blow fell. On this reading the "two angels" of
+Genesis 19 are Council scouts, and the "brimstone and fire" an atomic detonation.
 
 ## Etymology and naming
 
@@ -151,22 +150,18 @@ of exactly the kind personnel at twentieth-century nuclear tests would later be
 given: observing the flash at close range would destroy the retina. The earlier
 Mamre bargain sets the protocol — the strike would be withheld if a threshold of
 uninvolved people could be found — and the scouts' verification established that
-it could not; the cities were committed to the rebellion, and Lot's family alone
-was extracted before the blow.
+it could not. The source adds that the spies "warned the men who were peaceful to
+leave this city" (TBWTT 2:83): the warning went to all the peaceful inhabitants, of
+whom Genesis names only Lot's family.
 
-**The Dead Sea signature.** The framework reads the modern Dead Sea basin as the
-crater the strike left. Genesis 13:10 remembers the plain, before the
-destruction, as "well watered everywhere, even as the garden of Yahweh, like the
-land of Egypt" — fertile ground that supported fortified cities and cannot be
-reconciled with the sterile basin that exists now. That basin, on this reading,
-is what the weapon produced: its depth (about 430 metres below sea level) a sudden
-displacement rather than slow subsidence; its hypersalinity, its unusual
-magnesium-chloride dominance, its anomalous heavy metals, and its surrounding
-sterile salt flats the redeposited signature of an atomic-scale detonation at
-ground level roughly five thousand years ago. The reading does not deny the
-Jordan Rift Valley, a genuine tectonic feature produced by the separation of the
-Arabian and African plates; it holds that the Sodom event did not create the rift
-but carved the basin within it.
+**The Dead Sea.** Tradition places the cities by the Dead Sea, and Genesis 13:10
+remembers the plain before the destruction as "well watered everywhere". The
+source itself says only that "the bomb fell on Sodom and Gomorrah" (TBWTT 2:85)
+and does not mention the lake. The basin is not a crater: it is a tectonic
+depression along the boundary of the Arabian and African plates, far older than
+the event, and its salt is what evaporation leaves in a lake without an outlet.
+The framework places the strike in this landscape and takes the basin as its
+trace, as consonance and never as evidence.
 
 **The relapse and the Serpent.** The strike's cost, in the source's own terms,
 was the loss of the Eden lineage's educated class: *"because of the destruction of
@@ -258,10 +253,7 @@ minority position in the field.
 **Dead Sea geology.** Mainstream geology attributes the basin to the Jordan Rift
 Valley and dates the modern hypersaline lake's emergence from the larger, fresher
 late-Pleistocene Lake Lisan to gradual climatic and tectonic change (Frumkin;
-Niemi and colleagues). The framework accepts the rift setting but reads the
-basin's sharper anomalies as the imprint of a single catastrophic event
-superimposed on it — a reading it presents as an alternative to, not a refutation
-of, the standard account.
+Niemi and colleagues). The framework accepts this account.
 
 **Alternative-history readings.** Zecharia Sitchin (*The Wars of Gods and Men*,
 1985) read Sodom as a nuclear event within his Anunnaki reconstruction; Paul

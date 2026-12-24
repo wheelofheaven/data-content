@@ -27,14 +27,14 @@ see_also = [
 [extra.infobox]
 rows = [
     ["type", "叙事事件；金牛座时代晚期议会对平原诸城中一个有组织的人类复仇运动的打击"],
-    ["chronology", "金牛座时代晚期（按亚伯拉罕纪年通常定于约公元前 2,000–1,800 年）；巴别干预之后约 2,500–3,000 年；在亚伯拉罕在世期间"],
+    ["chronology", "按文集的推算为金牛座时代晚期，早于公元前 2,370 年；巴别干预之后约 2,400 年（通行年表将亚伯拉罕定得较晚，约公元前 2,000–1,800 年，那将落在白羊座时代早期）；在亚伯拉罕在世期间"],
     ["location", "平原诸城——所多玛（סְדֹם）、蛾摩拉（עֲמֹרָה）以及押玛、洗扁、琐珥等城——位于黎凡特南部的约旦河谷下游；主要地点对应现代的死海盆地"],
     ["participants_council_side", "故乡世界的永恒者议会，以远程观察监视局势；派去核实威胁的两名议会侦察者（创世记 19:1 中的「两个天使」）；执行打击的议会人员"],
-    ["participants_human_side", "所多玛与蛾摩拉的居民——巴别之后被分散的科学精英的后代，他们在漫长的沉寂期间重新聚集了知识；罗得及其直系家人（亚伯拉罕的侄子，被判定不属于该运动、值得保全）"],
-    ["abraham_role", "见证者与代求者；幔利的对话（创世记 18）保存了他就义人人数门槛所作的协商；当这一门槛无法达到时，打击获得授权，他的侄子罗得事先被撤离"],
+    ["participants_human_side", "所多玛与蛾摩拉的居民——巴别之后被分散的科学精英的后代，他们在漫长的沉寂期间重新聚集了知识；罗得及其直系家人（亚伯拉罕的侄子，属于被警告离开的和平居民）"],
+    ["abraham_role", "见证者与代求者；幔利的对话（创世记 18）保存了他就义人人数门槛所作的协商；当这一门槛无法达到时，在包括他的侄子罗得在内的和平居民被警告离开之后，打击获得授权"],
     ["purpose_of_the_rebellion", "有组织的复仇：一个由人类主导的计划，企图以武力推翻议会的遏制政策，所依凭的是在巴别与所多玛之间漫长沉寂期间抢救并重新积累起来的科学知识"],
-    ["council_intervention", "（1）由配备个人装备（源材料中的「袖珍原子武器」）的两名侦察者进行侦察；（2）撤离值得保全的少数人（罗得及其家人）；（3）对平原诸城进行定点原子打击；（4）死海盆地的地质改变"],
-    ["physical_signature", "死海盆地：一个低于海平面约 430 米的高盐度终端湖，盐度约为海水的十倍，一般水生生物无法存活；以氯化镁为主；重金属浓度异常；周围是不毛的盐滩"],
+    ["council_intervention", "（1）由配备个人装备（源材料中的「袖珍原子武器」）的两名侦察者进行侦察；（2）警告和平居民离开该城；（3）对平原诸城进行定点原子打击"],
+    ["physical_signature", "这一解读将死海盆地视为打击留下的痕迹，仅作为相合之处，绝不作为证据；源材料并未提及这个湖，其盆地由构造作用形成，其盐度来自蒸发"],
     ["operational_consequence", "伊甸血统因失去其受教育阶层而沦为「非常原始的状态」；从巴别之后的恢复阶段转入所多玛之后的倒退；蛇的象征由正面转为负面，为后来魔鬼／路西法／蛇的混同埋下伏笔"],
     ["distinguished_from", "巴别干预（较早时被驱散的和平提议，而非被镇压的反叛）；大洪水（早得多的、行星规模的打击）；更广的神战叙事（所多玛是其中金牛座时代晚期的一个阶段）；传统的「所多玛之罪」解读（本框架解读为政治—军事反叛，而非性的偏差）"],
     ["status_in_source_material", "有据可查；主要的耶和华段落见于《揭示真相之书》的 「所多玛与蛾摩拉」一节"],
@@ -51,10 +51,9 @@ scientific elite, who had regathered forbidden knowledge at the Cities of the
 Plain and were preparing an expedition against the creators who had earlier tried
 to destroy them.{% </claim> %} Structurally the event echoes the [Great Flood](../great-flood/)
 but on a tactical scale — a localized strike on a single rebel centre rather than
-a planetary reset — with [Abraham](../abraham/) interceding beforehand and his
-nephew Lot extracted before the blow fell. On this reading the "two angels" of
-Genesis 19 are Council scouts, the "brimstone and fire" an atomic detonation, and
-the modern Dead Sea basin the crater it left.
+a planetary reset — with [Abraham](../abraham/) interceding beforehand and
+the peaceful inhabitants, his nephew Lot among them, warned to leave before the blow fell. On this reading the "two angels" of
+Genesis 19 are Council scouts, and the "brimstone and fire" an atomic detonation.
 
 ## Etymology and naming
 
@@ -151,22 +150,18 @@ of exactly the kind personnel at twentieth-century nuclear tests would later be
 given: observing the flash at close range would destroy the retina. The earlier
 Mamre bargain sets the protocol — the strike would be withheld if a threshold of
 uninvolved people could be found — and the scouts' verification established that
-it could not; the cities were committed to the rebellion, and Lot's family alone
-was extracted before the blow.
+it could not. The source adds that the spies "warned the men who were peaceful to
+leave this city" (TBWTT 2:83): the warning went to all the peaceful inhabitants, of
+whom Genesis names only Lot's family.
 
-**The Dead Sea signature.** The framework reads the modern Dead Sea basin as the
-crater the strike left. Genesis 13:10 remembers the plain, before the
-destruction, as "well watered everywhere, even as the garden of Yahweh, like the
-land of Egypt" — fertile ground that supported fortified cities and cannot be
-reconciled with the sterile basin that exists now. That basin, on this reading,
-is what the weapon produced: its depth (about 430 metres below sea level) a sudden
-displacement rather than slow subsidence; its hypersalinity, its unusual
-magnesium-chloride dominance, its anomalous heavy metals, and its surrounding
-sterile salt flats the redeposited signature of an atomic-scale detonation at
-ground level roughly five thousand years ago. The reading does not deny the
-Jordan Rift Valley, a genuine tectonic feature produced by the separation of the
-Arabian and African plates; it holds that the Sodom event did not create the rift
-but carved the basin within it.
+**The Dead Sea.** Tradition places the cities by the Dead Sea, and Genesis 13:10
+remembers the plain before the destruction as "well watered everywhere". The
+source itself says only that "the bomb fell on Sodom and Gomorrah" (TBWTT 2:85)
+and does not mention the lake. The basin is not a crater: it is a tectonic
+depression along the boundary of the Arabian and African plates, far older than
+the event, and its salt is what evaporation leaves in a lake without an outlet.
+The framework places the strike in this landscape and takes the basin as its
+trace, as consonance and never as evidence.
 
 **The relapse and the Serpent.** The strike's cost, in the source's own terms,
 was the loss of the Eden lineage's educated class: *"because of the destruction of
@@ -258,10 +253,7 @@ minority position in the field.
 **Dead Sea geology.** Mainstream geology attributes the basin to the Jordan Rift
 Valley and dates the modern hypersaline lake's emergence from the larger, fresher
 late-Pleistocene Lake Lisan to gradual climatic and tectonic change (Frumkin;
-Niemi and colleagues). The framework accepts the rift setting but reads the
-basin's sharper anomalies as the imprint of a single catastrophic event
-superimposed on it — a reading it presents as an alternative to, not a refutation
-of, the standard account.
+Niemi and colleagues). The framework accepts this account.
 
 **Alternative-history readings.** Zecharia Sitchin (*The Wars of Gods and Men*,
 1985) read Sodom as a nuclear event within his Anunnaki reconstruction; Paul
