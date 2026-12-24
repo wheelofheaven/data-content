@@ -1,6 +1,6 @@
 +++
 title = "Newsroom"
-description = "Zeitlich verankerte Dispatches, die aktuelle Ereignisse durch den Wheel-of-Heaven-Korpus lesen — Entdeckungen, Ankündigungen, Jahrestage und kulturelle Momente aus Sicht der Elohim-Hypothese."
+description = "Datierte Dispatches zu aktuellen Ereignissen, die die Untersuchung berühren."
 template = "news-section.html"
 sort_by = "date"
 generate_feeds = true
@@ -13,7 +13,7 @@ editorial_pass = "2026-05"
 
 # Newsroom
 
-Im Newsroom lesen wir **aktuelle Ereignisse** durch den Korpus. Jeder Eintrag — ein *Dispatch* — verankert sich an etwas Geschehenem: einer Entdeckung, einer Ankündigung, einem Jahrestag, einem kulturellen Moment. Der Blickwinkel ist das, was der Korpus daraus macht.
+Im Newsroom betrachten wir **aktuelle Ereignisse**, die die Untersuchung berühren. Jeder Eintrag — ein *Dispatch* — verankert sich an etwas Geschehenem: einer Entdeckung, einer Ankündigung, einem Jahrestag, einem kulturellen Moment. Der Blickwinkel ist die Forschungsfrage, die das Ereignis berührt.
 
 ## Dispatches versus Explainers
 

@@ -9,7 +9,7 @@ editorial_pass = "2026-05"
 summary = "Diez minutos, cinco pasos: qué propone el proyecto y quién lo propone, cómo distinguir una fuente de una interpretación, un versículo del Génesis leído de cerca, la objeción más sólida a esa lectura y adónde ir después."
 cta_title = "Sigue leyendo"
 cta_text = "La cronología recorre toda la historia era por era, desde la llegada en Capricornio hasta el presente."
-cta_url = "/timeline/"
+cta_url = "/es/timeline/"
 cta_label = "Abrir la cronología"
 +++
 

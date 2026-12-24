@@ -1,6 +1,6 @@
 +++
 title = "Salle de presse"
-description = "Dépêches ancrées dans le temps qui lisent l'actualité à travers le corpus de Wheel of Heaven — découvertes, annonces, anniversaires et moments culturels vus depuis l'hypothèse Elohim."
+description = "Dépêches datées sur l'actualité qui concerne l'enquête."
 template = "news-section.html"
 sort_by = "date"
 generate_feeds = true
@@ -13,7 +13,7 @@ editorial_pass = "2026-05"
 
 # Salle de presse
 
-La salle de presse est l'endroit où nous lisons **l'actualité** à travers le corpus. Chaque entrée — une *Dépêche* — s'ancre à un fait : une découverte, une annonce, un anniversaire, un moment culturel. L'angle, c'est ce que le corpus en fait.
+La salle de presse est l'endroit où nous examinons **l'actualité** qui concerne l'enquête. Chaque entrée — une *Dépêche* — s'ancre à un fait : une découverte, une annonce, un anniversaire, un moment culturel. L'angle, c'est la question de recherche que l'événement touche.
 
 ## Dépêches vs Explainers
 

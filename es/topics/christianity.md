@@ -1,6 +1,6 @@
 +++
 title = "Cristianismo"
-description = "El Nuevo Testamento y la tradición cristiana, leídos a través del relato del canon sobre Jesús como mensajero."
+description = "El Nuevo Testamento y la tradición cristiana, leídos junto al relato de los Mensajes sobre Jesús como mensajero."
 template = "topic-page.html"
 weight = 28
 

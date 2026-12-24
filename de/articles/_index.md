@@ -25,7 +25,7 @@ Achten Sie auf das Label „Explainer", um diese vertiefenden Artikel zu erkenne
 
 ## Sie suchen aktuelle Ereignisse?
 
-Wenn Sie wegen eines Kommentars zu einem aktuellen Geschehen hier sind – einer Entdeckung, einer Ankündigung, einem kulturellen Moment –, schauen Sie stattdessen in den **[Newsroom](/news/)**. Dispatches sind kurz, datiert und lesen Ereignisse durch den Kanon. Ein Explainer lässt sich nicht auf einen Dispatch reduzieren; ein Dispatch sät bisweilen einen künftigen Explainer.
+Wenn Sie wegen eines Kommentars zu einem aktuellen Geschehen hier sind – einer Entdeckung, einer Ankündigung, einem kulturellen Moment –, schauen Sie stattdessen in den **[Newsroom](/news/)**. Dispatches sind kurz, datiert und lesen Ereignisse im Licht der Forschungsfragen des Projekts. Ein Explainer lässt sich nicht auf einen Dispatch reduzieren; ein Dispatch sät bisweilen einen künftigen Explainer.
 
 ## Artikel durchstöbern
 

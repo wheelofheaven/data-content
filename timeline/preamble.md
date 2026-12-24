@@ -1,6 +1,6 @@
 +++
 title = "Preamble"
-description = "A framing overture: the story of creators, a contested council, and engineered life recurs across independent ancient traditions — read here through the Raëlian source as interpretive lens."
+description = "A framing overture: the story of creators, a contested council and engineered life recurs across ancient traditions. This chapter reads it with the Raëlian account as a working lens, held experimentally and tested against the alternatives."
 weight = 200
 template = "timeline-page.html"
 aliases = ["/intro/preamble/"]

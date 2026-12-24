@@ -9,7 +9,7 @@ editorial_pass = "2026-12"
 summary = "Investigación independiente sobre vida diseñada, una civilización progenitora de aspecto humano y nuestro posible futuro, con fuentes y métodos abiertos."
 cta_title = "Empieza a leer el corpus"
 cta_text = "Un método vale solo tanto como la lectura que produce. Los doce capítulos principales recorren el arco completo, edad por edad."
-cta_url = "/timeline/"
+cta_url = "/es/timeline/"
 cta_label = "Abrir la cronología"
 +++
 

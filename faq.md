@@ -81,7 +81,7 @@ If after honest engagement the framework doesn't earn the reader's continued att
 slug = "difference-from-raelism"
 question = "How is this different from Raëlism?"
 answer = """
-Wheel of Heaven takes the Raëlian source material — primarily *The Book Which Tells the Truth* (Claude Vorilhon, 1974) and the subsequent volumes — as its primary interpretive lens. In that sense the project is downstream of Raëlism.
+Wheel of Heaven investigates a hypothesis that Raëlism states most fully: that a human-like parent civilization engineered life on Earth. The Raëlian source material — primarily *The Book Which Tells the Truth* (Claude Vorilhon, 1974) and the subsequent volumes — is a major source and a source of hypotheses, and the project reads it closely. It does not decide the project's conclusions, and the methods, texts and data are meant to remain usable if it proves unreliable.
 
 But the project is not a Raëlian movement publication. The corpus extends substantially beyond standard Raëlian self-presentation: the precessional framework, the integration with cross-cultural mythology, the technical readings of specific biblical passages, the political-structural reconstruction of the alliance, the engagement with contemporary genomics and astrobiology — none of these are features of standard Raëlian institutional materials. The project is not endorsed by the Raëlian movement, and may never be. Where the corpus departs from standard Raëlian articulation, it does so with explicit reasons.
 

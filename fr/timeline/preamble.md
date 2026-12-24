@@ -1,6 +1,6 @@
 +++
 title = "Préambule"
-description = "Le Préambule introduit un récit spéculatif d'une civilisation extraterrestre avancée, les Élohim, qui se lancent dans l'expérimentation génétique et l'exploration interstellaire. En établissant un parallèle avec la série « Jurassic Park », il explore les événements hypothétiques menant à l'arrivée des Élohim sur Terre, sur fond d'Ère du Capricorne, il y a 21 810 ans. Ce récit mêle des éléments de science-fiction et de mythologie, en interrogeant les thèmes de l'orgueil scientifique et des conséquences du génie génétique."
+description = "Une ouverture : le récit de créateurs, d'un conseil divisé et d'une vie conçue revient dans des traditions anciennes. Ce chapitre le lit avec le récit raëlien comme lentille de travail, tenue à titre d'essai et confrontée aux alternatives."
 weight = 200
 template = "timeline-page.html"
 

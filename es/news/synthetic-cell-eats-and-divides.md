@@ -14,7 +14,7 @@ event_date = 2026-07-01
 event_type = "announcement"
 claim_type = "inferred"
 editorial_pass = "2026-05"
-summary = "El 1 de julio de 2026, un equipo de la University of Minnesota anunció SpudCell — una célula sintética ensamblada por completo a partir de componentes no vivos que crece, copia su genoma y se divide a lo largo de varias generaciones. Es una prueba de concepto, no un organismo autosuficiente: no puede fabricar sus propias proteínas y debe ser alimentada. Leída a través del canon, se sitúa precisamente en el umbral que Yahvé describe en El libro que dice la verdad, donde la propia civilización de los Elohim comenzó creando «células vivas en probetas» a un nivel científico «comparable al que ustedes alcanzarán pronto»."
+summary = "El 1 de julio de 2026, un equipo de la University of Minnesota anunció SpudCell — una célula sintética ensamblada por completo a partir de componentes no vivos que crece, copia su genoma y se divide a lo largo de varias generaciones. Es una prueba de concepto, no un organismo autosuficiente: no puede fabricar sus propias proteínas y debe ser alimentada. Se sitúa cerca del umbral que Yahvé describe en El libro que dice la verdad, donde la propia civilización de los Elohim comenzó creando «células vivas en probetas» a un nivel científico «comparable al que ustedes alcanzarán pronto». El paralelo ilustra la viabilidad; no puede mostrar quién diseñó la vida terrestre."
 canon_links = [
     { title = "El libro que dice la verdad", path = "/library/the-book-which-tells-the-truth/" },
     { title = "Planeta natal de los Elohim", path = "/wiki/elohim-home-planet/" },
@@ -67,10 +67,10 @@ decisivo precisamente por lo mucho que queda por hacer.
 
 Leída a través del marco Wheel of Heaven, lo interesante no es que se haya
 construido una célula, sino *en qué punto del arco* se sitúa esa construcción. En
-[El libro que dice la verdad](/library/the-book-which-tells-the-truth/),
-[Yahvé](/wiki/yahweh/) abre el relato de la creación describiendo cómo comenzó la
-propia civilización de los [Elohim](/wiki/elohim/) — en
-[su lejano planeta](/wiki/elohim-home-planet/), a un nivel científico que, según
+[El libro que dice la verdad](/es/library/the-book-which-tells-the-truth/),
+[Yahvé](/es/wiki/yahweh/) abre el relato de la creación describiendo cómo comenzó la
+propia civilización de los [Elohim](/es/wiki/elohim/) — en
+[su lejano planeta](/es/wiki/elohim-home-planet/), a un nivel científico que, según
 dice, es «comparable al que ustedes alcanzarán pronto»:
 
 > Empezaron a crear formas primitivas y embrionarias de vida, células vivas en
@@ -78,7 +78,7 @@ dice, es «comparable al que ustedes alcanzarán pronto»:
 > llegaron a crear pequeños animales extraños...
 
 El canon sitúa todo el programa de
-[creación dirigida](/wiki/intelligent-design/) — el que, en la lectura raeliana,
+[creación dirigida](/es/wiki/intelligent-design/) — el que, en la lectura raeliana,
 acaba llegando a la Tierra — exactamente en esta línea de salida: células vivas
 sintéticas ensambladas in vitro, recibidas con entusiasmo público, refinadas paso
 a paso. SpudCell es, en el sentido más literal que el texto permite, una célula

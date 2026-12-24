@@ -25,7 +25,7 @@ Look for the "Explainer" label to identify these deep-dive articles.
 
 ## Looking for current events?
 
-If you came here for commentary on something that just happened — a discovery, an announcement, a cultural moment — see the **[Newsroom](/news/)** instead. Dispatches are short, dated, and read events through the canon. An Explainer never reduces to a Dispatch; a Dispatch sometimes seeds a future Explainer.
+If you came here for commentary on something that just happened — a discovery, an announcement, a cultural moment — see the **[Newsroom](/news/)** instead. Dispatches are short, dated, and read events against the project's research questions. An Explainer never reduces to a Dispatch; a Dispatch sometimes seeds a future Explainer.
 
 ## Browse Articles
 
