@@ -4,7 +4,14 @@ draft = true
 render = false
 +++
 
-# Wheel of Heaven Content
+<p align="center">
+  <a href="https://www.wheelofheaven.world">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/wheelofheaven/.github/raw/main/profile/assets/data-content-dark.png">
+      <img alt="Wheel of Heaven content: wiki, timeline and articles, in ten languages" src="https://github.com/wheelofheaven/.github/raw/main/profile/assets/data-content-light.png" width="100%">
+    </picture>
+  </a>
+</p>
 
 Source content for the Wheel of Heaven knowledge base. This repository contains all wiki entries, timeline pages, articles, and multilingual translations.
 
@@ -21,9 +28,6 @@ data-content/
 ├── _index.md                 # Homepage content
 ├── wiki/                     # Encyclopedia entries
 ├── timeline/                 # World Ages and historical periods
-├── resources/                # External resources catalog
-├── essentials/               # Quick reference guides
-├── explainers/               # In-depth articles
 ├── articles/                 # Blog posts
 ├── library/                  # Library section pages
 ├── de/                       # German translations
@@ -33,7 +37,8 @@ data-content/
 ├── ko/                       # Korean translations
 ├── ru/                       # Russian translations
 ├── zh/                       # Simplified Chinese
-└── zh-Hant/                  # Traditional Chinese
+├── zh-Hant/                  # Traditional Chinese
+└── he/                       # Hebrew
 ```
 
 ## Content Format
@@ -66,14 +71,15 @@ Content body in Markdown...
 | ru | Русский |
 | zh | 简体中文 |
 | zh-Hant | 繁體中文 |
+| he | עברית |
 
 ## Usage
 
 This repository is used as a Git submodule:
 
 ```bash
-# In www.wheelofheaven.io (the main website repo)
-git submodule add git@github.com:wheelofheaven/data-content.git content
+# In www.wheelofheaven.world (the main website repo)
+git submodule add https://github.com/wheelofheaven/data-content.git content
 
 # Update to latest
 git submodule update --remote content
