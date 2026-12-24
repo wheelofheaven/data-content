@@ -1,6 +1,6 @@
 +++
 title = "La Rueda Sigue Girando"
-description = "El capítulo de cierre — síntesis del ciclo de doce eras, la fuente raeliana como lente interpretativa, sincretismo de las religiones del mundo, la cosmología fractal del infinito, los cuatro niveles morales, humildad epistémica y esperanza sin garantías."
+description = "El capítulo de cierre — síntesis del ciclo de doce eras, la fuente raeliana como lente de trabajo de la serie y sus límites, sincretismo de las religiones del mundo, la cosmología fractal del infinito, los cuatro niveles morales, humildad epistémica y esperanza sin garantías."
 template = "timeline-page.html"
 toc = true
 weight = 270

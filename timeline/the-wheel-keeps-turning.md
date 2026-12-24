@@ -1,6 +1,6 @@
 +++
 title = "The Wheel Keeps Turning"
-description = "The closing synthesis: the twelve-age cycle as one turn of an infinite fractal cosmology, the Raëlian source as interpretive lens, the four moral levels, and hope held without guarantees."
+description = "The closing synthesis: the twelve-age cycle as one turn of an infinite fractal cosmology, the Raëlian account as the series' working lens and its limits, the four moral levels, and hope held without guarantees."
 template = "timeline-page.html"
 toc = true
 weight = 270

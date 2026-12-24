@@ -81,7 +81,7 @@ Si, après un engagement honnête, le cadre ne mérite pas votre attention conti
 slug = "difference-from-raelism"
 question = "En quoi est-ce différent du raëlisme ?"
 answer = """
-Wheel of Heaven prend le matériau-source raëlien — principalement *Le Livre qui dit la vérité* (Claude Vorilhon, 1974) et les volumes ultérieurs — comme sa lentille interprétative primaire. En ce sens, le projet est en aval du raëlisme.
+Wheel of Heaven étudie une hypothèse que le Raëlisme formule le plus complètement : qu'une civilisation mère d'apparence humaine a conçu la vie sur Terre. Le matériau-source raëlien — principalement *Le Livre qui dit la vérité* (Claude Vorilhon, 1974) et les volumes ultérieurs — est une source majeure et une source d'hypothèses, et le projet le lit de près. Il ne décide pas des conclusions du projet ; les méthodes, les textes et les données doivent rester utilisables s'il se révélait peu fiable.
 
 Mais le projet n'est pas une publication du mouvement raëlien. Le corpus s'étend substantiellement au-delà de la présentation institutionnelle standard du raëlisme : le cadre précessionnel, l'intégration avec la mythologie comparée, les lectures techniques de passages bibliques spécifiques, la reconstruction politico-structurelle de l'alliance, l'engagement avec la génomique et l'astrobiologie contemporaines — aucune de ces choses ne fait partie du matériau institutionnel raëlien standard. Le projet n'est pas endossé par le mouvement raëlien, et pourrait ne jamais l'être. Là où le corpus s'écarte de l'articulation raëlienne standard, il le fait avec des raisons explicites.
 

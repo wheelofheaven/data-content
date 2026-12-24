@@ -9,7 +9,7 @@ editorial_pass = "2026-05"
 summary = "十分钟，五个步骤：项目提出了什么、由谁提出，如何区分源头与诠释，细读《创世记》中的一节经文，针对这一阅读最有力的反驳，以及接下来去哪里。"
 cta_title = "继续阅读"
 cta_text = "时间线逐个时代地讲述整个故事，从摩羯座时代的到来一直到当下。"
-cta_url = "/timeline/"
+cta_url = "/zh/timeline/"
 cta_label = "打开时间线"
 +++
 

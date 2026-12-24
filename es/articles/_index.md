@@ -25,7 +25,7 @@ Busca la etiqueta « Explicativo » para identificar estos artículos de fondo.
 
 ## ¿Buscas actualidad?
 
-Si has venido aquí en busca de comentario sobre algo que acaba de suceder — un descubrimiento, un anuncio, un momento cultural — consulta la **[Sala de redacción](/news/)** en su lugar. Los despachos son breves, fechados y leen los acontecimientos a través del canon. Un Explicativo nunca se reduce a un Despacho; un Despacho a veces siembra un futuro Explicativo.
+Si has venido aquí en busca de comentario sobre algo que acaba de suceder — un descubrimiento, un anuncio, un momento cultural — consulta la **[Sala de redacción](/news/)** en su lugar. Los despachos son breves, fechados y leen los acontecimientos a la luz de las preguntas de investigación del proyecto. Un Explicativo nunca se reduce a un Despacho; un Despacho a veces siembra un futuro Explicativo.
 
 ## Explorar los artículos
 

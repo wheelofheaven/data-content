@@ -9,7 +9,7 @@ editorial_pass = "2026-12"
 summary = "Unabhängige Forschung zu gestaltetem Leben, einer menschenähnlichen Ursprungszivilisation und unserer möglichen Zukunft, mit offenen Quellen und Methoden."
 cta_title = "Beginnen Sie, den Korpus zu lesen"
 cta_text = "Eine Methode ist nur so viel wert wie die Lesart, die sie hervorbringt. Die zwölf Hauptkapitel durchschreiten den gesamten Bogen, Zeitalter für Zeitalter."
-cta_url = "/timeline/"
+cta_url = "/de/timeline/"
 cta_label = "Die Zeitleiste öffnen"
 +++
 

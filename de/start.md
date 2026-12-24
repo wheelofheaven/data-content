@@ -9,7 +9,7 @@ editorial_pass = "2026-05"
 summary = "Zehn Minuten, fünf Schritte: was das Projekt vorschlägt und wer es vorschlägt, wie sich eine Quelle von einer Deutung unterscheiden lässt, ein Vers der Genesis genau gelesen, der stärkste Einwand gegen diese Lesart und wie es weitergeht."
 cta_title = "Weiterlesen"
 cta_text = "Die Zeitleiste erzählt die ganze Geschichte Zeitalter für Zeitalter, von der Ankunft im Steinbock bis zur Gegenwart."
-cta_url = "/timeline/"
+cta_url = "/de/timeline/"
 cta_label = "Die Zeitleiste öffnen"
 +++
 

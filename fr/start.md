@@ -9,7 +9,7 @@ editorial_pass = "2026-05"
 summary = "Dix minutes, cinq étapes : ce que le projet propose et qui le propose, comment distinguer une source d'une interprétation, un verset de la Genèse lu de près, l'objection la plus forte à cette lecture, et où aller ensuite."
 cta_title = "Poursuivre la lecture"
 cta_text = "La chronologie parcourt toute l'histoire, âge par âge, de l'arrivée au Capricorne jusqu'au présent."
-cta_url = "/timeline/"
+cta_url = "/fr/timeline/"
 cta_label = "Ouvrir la chronologie"
 +++
 

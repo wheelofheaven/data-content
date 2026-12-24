@@ -9,7 +9,7 @@ editorial_pass = "2026-12"
 summary = "Une recherche indépendante sur la vie conçue, une civilisation mère semblable à l'humanité et nos futurs possibles, avec des sources et méthodes ouvertes."
 cta_title = "Commencer à lire le corpus"
 cta_text = "Une méthode ne vaut que la lecture qu'elle produit. Les douze chapitres principaux parcourent l'arc complet, âge par âge."
-cta_url = "/timeline/"
+cta_url = "/fr/timeline/"
 cta_label = "Ouvrir la chronologie"
 +++
 
