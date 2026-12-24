@@ -290,7 +290,7 @@ The Elohim's relationship to Earth's humanity is the corpus's principal subject.
 
 - **The creation phase** (Capricorn through Leo, c. 21,810 – 8,850 BCE): direct laboratory work, with humanity not yet existing as the relationship's counterparty.
 - **The Eden phase** (the Age of Leo, c. 11,010 – 8,850 BCE): direct teacher-student relationship between the Israel team and the first humans.
-- **The post-Eden mediated phase** (Cancer through early Aries, c. 10,000 – 1,500 BCE): continuing teaching by the exiled Lucifer faction; periodic alliance visitation through Yahweh and other officers; the Antediluvian crisis and the Flood reset.
+- **The post-Eden mediated phase** (Cancer through early Aries, c. 8,850 – 1,500 BCE): continuing teaching by the exiled Lucifer faction; periodic alliance visitation through Yahweh and other officers; the Antediluvian crisis and the Flood reset.
 - **The patriarchal and Mosaic phase** (mid Taurus through Aries, c. 2,000 – 600 BCE): formal covenantal relationships established with selected human lineages (Abraham, the Hebrew people); sustained direct intervention through Moses and the wilderness operations.
 - **The discovery-driven withdrawal phase** (late Aries through middle Pisces, c. 600 BCE – 1500 CE): policy shift to indirect contact; prophetic missions delivering content in religious vocabulary; supervision from operational distance.
 - **The autonomous-development phase** (middle Pisces through 1946, c. 1500 – 1946 CE): essentially no direct contact; humanity permitted to develop scientific capacities on its own; the alliance observing without intervening.

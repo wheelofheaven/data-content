@@ -293,7 +293,7 @@ La relación de los Elohim con la humanidad de la Tierra es el tema principal de
 
 - **La fase de creación** (de Capricornio a Leo, c. 21.810 – 8.850 a. C.): trabajo de laboratorio directo, con la humanidad sin existir todavía como contraparte de la relación.
 - **La fase del Edén** (la Era de Leo, c. 11.010 – 8.850 a. C.): relación directa de maestro-discípulo entre el equipo de Israel y los primeros humanos.
-- **La fase post-Edén mediada** (Cáncer hasta Aries temprano, c. 10.000 – 1.500 a. C.): enseñanza continuada por la facción exiliada de Lucifer; visitas periódicas de la alianza a través de Yahvé y otros oficiales; la crisis antediluviana y el reinicio del Diluvio.
+- **La fase post-Edén mediada** (Cáncer hasta Aries temprano, c. 8.850 – 1.500 a. C.): enseñanza continuada por la facción exiliada de Lucifer; visitas periódicas de la alianza a través de Yahvé y otros oficiales; la crisis antediluviana y el reinicio del Diluvio.
 - **La fase patriarcal y mosaica** (Tauro medio hasta Aries, c. 2.000 – 600 a. C.): se establecen relaciones formales de pacto con linajes humanos seleccionados (Abraham, el pueblo hebreo); intervención directa sostenida a través de Moisés y las operaciones del desierto.
 - **La fase de retirada motivada por el descubrimiento** (Aries tardío hasta Piscis medio, c. 600 a. C. – 1500 d. C.): cambio de política hacia el contacto indirecto; misiones proféticas que entregan contenido en vocabulario religioso; supervisión desde una distancia operativa.
 - **La fase de desarrollo autónomo** (Piscis medio hasta 1946, c. 1500 – 1946 d. C.): esencialmente sin contacto directo; se permite a la humanidad desarrollar capacidades científicas por sí sola; la alianza observa sin intervenir.

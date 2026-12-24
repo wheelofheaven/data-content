@@ -296,7 +296,7 @@ The canon says how the exile ended. After Babel, "the exiled creators were forgi
 
 **A remembered teaching role.** The framework reads the ancient world's culture-bringer traditions (Prometheus in Greece, wisdom-bringers elsewhere) as fragmentary memory of the faction's teaching during the exile.
 
-**At Yahweh's side.** Lucifer appears once more in Raël's account of the second contact, in 1975. Yahweh introduces him as "my second companion", the one "who was the first to put faith in mankind even before I had understood the need to let Humanity progress" (LWTE-2:76). The sources say nothing further about his present role, and they do not describe him as still living on Earth.
+**At Yahweh's side.** Lucifer appears once more in Raël's account of the second contact, in 1975. Yahweh introduces him as "my second companion", the one "who was the first to put faith in mankind even before I had understood the need to let Humanity progress" (LWTE-2:76). The French original is more specific: Yahweh had not yet understood "que nous ne devions pas intervenir", that is, "that we must not intervene". The sources say nothing further about his present role, and they do not describe him as still living on Earth.
 
 ## Role in the framework
 
