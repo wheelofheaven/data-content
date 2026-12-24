@@ -6,10 +6,10 @@ toc = true
 
 [extra]
 translation_status = "ai_reviewed"
-translation_updated = "2026-12-23"
-source_updated = "2026-12-23"
+translation_updated = "2026-12-24"
+source_updated = "2026-12-24"
 translation_stale = false
-translation_sync = 97
+translation_sync = 98
 claim_type = "inferred"
 core_versions = { woh-claim-0003 = "0.2.0", woh-claim-0059 = "0.1.0" }
 core_claim_ids = ["woh-claim-0003", "woh-claim-0059"]

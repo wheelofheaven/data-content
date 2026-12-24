@@ -7,7 +7,7 @@ toc = true
 [extra]
 translation_status = "metadata_only"
 translation_updated = "2026-12-24"
-source_updated = "2026-12-19"
+source_updated = "2026-12-24"
 translation_stale = false
 translation_sync = 100
 image = "https://assets.wheelofheaven.world/images/wiki/moses-portrait-v1.webp"
