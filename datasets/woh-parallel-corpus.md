@@ -5,7 +5,7 @@ template = "dataset-page.html"
 
 [extra]
 dataset_name = "Wheel of Heaven Parallel Corpus"
-dataset_version = "1.24"
+dataset_version = "1.25"
 license = "CC-BY-SA-4.0"
 license_url = "https://creativecommons.org/licenses/by-sa/4.0/"
 updated = "2026-12-24"
@@ -23,12 +23,12 @@ downloads = [
     { label = "Kaggle", url = "https://www.kaggle.com/datasets/zarazinsfuss/woh-parallel-corpus", format = "application/jsonl", note = "The same files as a single Kaggle download." },
 ]
 
-citation_text = "Zinsfuss, Zara. Wheel of Heaven Parallel Corpus, version 1.24. Wheel of Heaven, 2026. CC BY-SA 4.0. https://www.wheelofheaven.world/datasets/woh-parallel-corpus/"
+citation_text = "Zinsfuss, Zara. Wheel of Heaven Parallel Corpus, version 1.25. Wheel of Heaven, 2026. CC BY-SA 4.0. https://www.wheelofheaven.world/datasets/woh-parallel-corpus/"
 citation_bibtex = '''@misc{woh-parallel-corpus,
   title  = {Wheel of Heaven Parallel Corpus},
   author = {Zinsfuss, Zara},
   year   = {2026},
-  note   = {Version 1.24; CC BY-SA 4.0, per-row source licences},
+  note   = {Version 1.25; CC BY-SA 4.0, per-row source licences},
   url    = {https://www.wheelofheaven.world/datasets/woh-parallel-corpus/}
 }'''
 +++
@@ -36,8 +36,8 @@ citation_bibtex = '''@misc{woh-parallel-corpus,
 Every book of the Wheel of Heaven Translation Program in one dataset: the
 source text in its own script, a transliteration, and the new English
 translation, aligned verse by verse. It covers the Hebrew Bible books the
-program has translated, the Greek New Testament books, 1 Enoch from its
-Aramaic, Greek and Geʿez witnesses, Jubilees 1–12 from a 15th-century Geʿez manuscript, the Gospel of Thomas in
+program has translated, the Greek New Testament books, 1 Enoch 1–36 and 72–82
+from a Greek codex and a 15th-century Geʿez manuscript, Jubilees 1–12 from a 15th-century Geʿez manuscript, the Gospel of Thomas in
 Coptic, the Vendidad in Avestan, the Theogony, Tobit and the Wisdom of Solomon
 in Greek, and the Mesopotamian and Ugaritic texts (Atrahasis, Adapa,
 Gilgamesh XI, the Baal Cycle, the Sumerian poems and the King List). Since
@@ -81,6 +81,8 @@ Version 1.23 adds the Hittite tale of the Sun-god, the Cow and the
 Fisherman (Provisional) and corrects one line of the Song of Ullikummi.
 Version 1.24 replaces Jubilees 1–12 with a new transcription and translation
 from the manuscript EAP286/1/1/409 (Provisional).
+Version 1.25 replaces 1 Enoch 1–36 and 72–82 with a new transcription and
+translation from the Codex Panopolitanus and Gunda Gunde 151 (Provisional).
 
 ## What each row holds
 
