@@ -275,23 +275,25 @@ human wives. Enoch names them — two hundred of them, with a roster of their
 chiefs — and dates and locates the descent:
 
 {% <library book="book-of-enoch-woh" chapter={6} verse={6} interlinear={true}> %}
-And they were in all two hundred, who descended in the days of Jared upon the summit of Mount Hermon.
+And these who came down in the days of Jared onto the summit of Mount Hermonieim were two hundred, and they called the mountain Hermom, because on it they swore and bound one another with a curse.
 {% </library> %}
 
 What follows is not only lust. The Watchers teach, and the curriculum reads
 like an unauthorized transfer of technology:
 
 {% <library book="book-of-enoch-woh" chapter={8} verse={1} interlinear={true}> %}
-And Asael taught men to make swords and knives and shields and breastplates; and he showed them the metals of the earth and the working of them, and bracelets and ornaments, and the use of antimony, and the beautifying of the eyelids, and all kinds of costly stones, and all the dyes — and the world was changed.
+Azael taught human beings to make swords and weapons and shields and breastplates, teachings of angels, and he showed them the great things and how they are made, and bracelets and ornaments and eye paint and eyelid cosmetics and all kinds of choice stones, and dyes.
 {% </library> %}
 
-Metallurgy, weaponsmithing, mining, cosmetics, and then — in the next verse —
-sorcery, root-cutting, and the divinations of lightning, stars, comets, sun,
-and moon. The Watchers download a tier of knowledge the population was not
-meant to have, and *the world was changed*. The consequence escalates through
+Weaponsmithing, jewelry, cosmetics, dyes; metallurgy too, since another Greek
+copy reads "the metals of the earth" where this one has "the great things".
+Two verses later come incantations, root-cutting, astrology, the reading of
+signs, and the observation of the stars and the moon. The Watchers download a
+tier of knowledge the population was not meant to have, and people "were ruined
+in all their ways" ({% <libref book="book-of-enoch-woh" chapter={8} verse={2}> %}1 Enoch 8:2{% </libref> %}). The consequence escalates through
 their hybrid offspring, the giants, who consume the people's labor and then the
 people themselves, until the planet itself files a grievance:
-"the earth brought a complaint against the lawless ones"
+"the earth brought a complaint against the lawless"
 ({% <libref book="book-of-enoch-woh" chapter={7} verse={6}> %}1 Enoch 7:6{% </libref> %}).
 
 Now the flood arrives, and Enoch frames it with a vocabulary no other witness
@@ -299,29 +301,30 @@ makes so explicit. It is *remediation*. The commission to {% <wiki slug="noah"> 
 commission to clean up are given in the same breath:
 
 {% <library book="book-of-enoch-woh" chapter={10} verse={2} interlinear={true}> %}
-Go to Noah, and say to him in my name: Hide yourself. And reveal to him the end that is coming, for the whole earth will perish, and the water of the flood is about to come upon the whole earth, and it will destroy all that is upon it. And now teach him, that he may escape, and that his seed may endure throughout all the generations of the age.
+Say to him in my name: Hide yourself; and reveal to him that an end is coming, for the whole earth is perishing, and a flood is about to come upon the whole earth and will destroy everything that is in it. And teach him how he may escape, and his offspring will remain for all the generations of eternity.
 {% </library> %}
 
 The same two notes sound again: *teach him* — the survivor is instructed, not
-just spared — and *that his seed may endure*, the aim being the survival of a
+just spared — and *his offspring will remain*, the aim being the survival of a
 line. The flood's own purpose, when Enoch states it, is decontamination rather
 than penalty:
 
 {% <library book="book-of-enoch-woh" chapter={10} verse={7} interlinear={true}> %}
-And heal the earth, which the Watchers have corrupted; and proclaim the healing of the earth, that they may heal the plague, and that not all the sons of men may perish through the whole mystery which the Watchers handed down and taught to their sons.
+And the earth, which the angels ruined, will be healed; and announce the healing of the earth, so that they may heal the wound, so that not all the sons of men perish through the whole mystery with which the Watchers struck and which they showed to their sons,
 {% </library> %}
 
-*Heal the earth, which the Watchers have corrupted.* The flood is paired with a
+*The earth, which the angels ruined, will be healed.* The flood is paired with a
 suite of remediation orders given to named agents: bind the ringleader and seal
 him in a pit; set the hybrid giants against one another so they destroy each
-other; then "cleanse the earth from all uncleanness" so that "the plant of
-righteousness and truth" can be replanted
-({% <libref book="book-of-enoch-woh" chapter={10} verse={16}> %}1 Enoch 10:16{% </libref> %}).
+other; then let "the plant of righteousness and truth" appear and "cleanse the
+earth from all uncleanness"
+({% <libref book="book-of-enoch-woh" chapter={10} verse={16}> %}1 Enoch 10:16, 20{% </libref> %}).
 The whole sequence is the logic of a reset: a contamination is introduced from
 above; it propagates beyond control; the contaminated medium is purged; a clean
 seed-stock is preserved through the purge; and the system is restarted from the
 preserved stock. Enoch ends on a promise that the method will not be needed
-again — "I will not again send wrath and plague upon it" — the same note
+again: the earth will be cleansed of "wrath and scourge", which God "will never
+again send" (10:22) — the same note
 Genesis will later strike as a {% <wiki slug="noahic-covenant"> %}covenant{% </wiki> %}.
 
 ## Hebrew keeps the mechanics and rewrites the theology
@@ -466,7 +469,7 @@ institution divided against itself:
 - **The gods who cower and the goddess who recants** are agents who lost control
   of a tool of greater force than they intended — the candid admission, later
   scrubbed from the Hebrew, that the operation overran its plan.
-- **Enoch's "heal the earth, which the Watchers have corrupted"** states the
+- **Enoch's "the earth, which the angels ruined, will be healed"** states the
   *why* in the plainest terms the tradition retains: a contamination introduced
   from above — the unauthorized transfer of metallurgy, weapons, and the rest —
   propagated past control, and the flood is the purge that lets a clean line be
@@ -609,8 +612,8 @@ alternatives out loud. The Hebrew tradition takes in the whole machinery and
 works carefully on the theology around it, cutting the committee and the divine
 hunger, and drawing from an identical diagnosis of human nature the opposite
 conclusion: that the instrument had failed and must never be used again. Enoch
-keeps the rationale the others lose, and gives it as decontamination — *heal the
-earth, which the Watchers have corrupted, that his seed may endure.*
+keeps the rationale the others lose, and gives it as decontamination — *the earth,
+which the angels ruined, will be healed, and his offspring will remain.*
 
 {% <claim type="framework" id="woh-claim-0010"> %}Through the frame, this is what survives of a real operation by
 makers of high but finite capacity: one party decided to destroy, another
