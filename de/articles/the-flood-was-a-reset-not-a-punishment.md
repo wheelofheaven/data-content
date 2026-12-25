@@ -296,20 +296,23 @@ menschliche Frauen. Henoch benennt sie — zweihundert von ihnen, mit einer List
 ihrer Anführer — und datiert und verortet den Abstieg:
 
 {% <library book="book-of-enoch-woh" chapter={6} verse={6} interlinear={true}> %}
-Und sie waren insgesamt zweihundert, die in den Tagen Jareds auf den Gipfel des Berges Hermon herabstiegen.
+Und diese, die in den Tagen Jareds auf den Gipfel des Berges Hermonieim herabkamen, waren zweihundert, und sie nannten den Berg Hermom, weil sie auf ihm schworen und einander mit einem Fluch banden.
 {% </library> %}
 
 Was folgt, ist nicht nur Begierde. Die Wächter lehren, und der Lehrplan liest
 sich wie ein unbefugter Technologietransfer:
 
 {% <library book="book-of-enoch-woh" chapter={8} verse={1} interlinear={true}> %}
-Und Asael lehrte die Menschen, Schwerter und Messer und Schilde und Brustpanzer zu machen; und er zeigte ihnen die Metalle der Erde und ihre Bearbeitung, und Armreife und Schmuck, und den Gebrauch von Antimon und die Verschönerung der Augenlider, und allerlei kostbare Steine, und alle Farbstoffe — und die Welt wurde verändert.
+Azael lehrte die Menschen, Schwerter und Waffen und Schilde und Brustpanzer zu machen, Lehren von Engeln, und er zeigte ihnen die großen Dinge und wie sie gemacht werden, und Armreife und Schmuck und Augenschminke und Lidkosmetik und allerlei erlesene Steine, und Farbstoffe.
 {% </library> %}
 
-Metallurgie, Waffenschmiedekunst, Bergbau, Kosmetik, und dann — im nächsten Vers
-— Zauberei, Wurzelschneiden und die Wahrsagungen aus Blitz, Sternen, Kometen,
-Sonne und Mond. Die Wächter laden eine Stufe von Wissen herunter, die die
-Bevölkerung nicht haben sollte, und *die Welt wurde verändert*. Die Folge
+Waffenschmiedekunst, Schmuck, Kosmetik, Farbstoffe; auch Metallurgie, denn eine
+andere griechische Abschrift liest „die Metalle der Erde", wo diese „die großen
+Dinge" hat. Zwei Verse später folgen Beschwörungen, Wurzelschneiden, Astrologie,
+die Deutung von Zeichen und die Beobachtung der Sterne und des Mondes. Die
+Wächter laden eine Stufe von Wissen herunter, die die Bevölkerung nicht haben
+sollte, und die Menschen „wurden auf allen ihren Wegen zugrunde gerichtet"
+({% <libref book="book-of-enoch-woh" chapter={8} verse={2}> %}1 Henoch 8:2{% </libref> %}). Die Folge
 eskaliert durch ihre hybriden Nachkommen, die Riesen, die die Arbeit des Volkes
 verzehren und dann das Volk selbst, bis schließlich der Planet selbst Beschwerde
 einlegt: „die Erde brachte eine Klage gegen die Gesetzlosen vor"
@@ -321,31 +324,32 @@ anderer Zeuge so ausdrücklich macht. Sie ist *Sanierung*. Der Auftrag an
 Atemzug gegeben:
 
 {% <library book="book-of-enoch-woh" chapter={10} verse={2} interlinear={true}> %}
-Geh zu Noah und sage ihm in meinem Namen: Verbirg dich. Und offenbare ihm das Ende, das kommt, denn die ganze Erde wird untergehen, und das Wasser der Flut ist im Begriff, über die ganze Erde zu kommen, und es wird alles vernichten, was auf ihr ist. Und nun lehre ihn, damit er entkomme und damit seine Saat durch alle Generationen des Zeitalters bestehe.
+Sage ihm in meinem Namen: Verbirg dich; und offenbare ihm, dass ein Ende kommt, denn die ganze Erde geht unter, und eine Flut ist im Begriff, über die ganze Erde zu kommen, und wird alles vernichten, was in ihr ist. Und lehre ihn, wie er entkommen kann, und seine Nachkommenschaft wird bleiben für alle Generationen der Ewigkeit.
 {% </library> %}
 
 Dieselben zwei Töne klingen wieder an: *lehre ihn* — der Überlebende wird
-unterwiesen, nicht nur verschont — und *damit seine Saat bestehe*, wobei das Ziel
-das Überleben einer Linie ist. Der eigentliche Zweck der Flut ist, wenn Henoch
+unterwiesen, nicht nur verschont — und *seine Nachkommenschaft wird bleiben*, wobei
+das Ziel das Überleben einer Linie ist. Der eigentliche Zweck der Flut ist, wenn Henoch
 ihn nennt, Dekontamination statt Strafe:
 
 {% <library book="book-of-enoch-woh" chapter={10} verse={7} interlinear={true}> %}
-Und heile die Erde, die die Wächter verderbt haben; und verkünde die Heilung der Erde, damit sie die Plage heilen und damit nicht alle Menschensöhne durch das ganze Geheimnis zugrunde gehen, das die Wächter überliefert und ihre Söhne gelehrt haben.
+Und die Erde, die die Engel zugrunde gerichtet haben, wird geheilt werden; und verkünde die Heilung der Erde, damit sie die Wunde heilen, damit nicht alle Menschensöhne umkommen durch das ganze Geheimnis, mit dem die Wächter geschlagen haben und das sie ihren Söhnen gezeigt haben,
 {% </library> %}
 
-*Heile die Erde, die die Wächter verderbt haben.* Die Flut ist gepaart mit einer
-Reihe von Sanierungsanordnungen an namentlich genannte Agenten: Binde den
+*Die Erde, die die Engel zugrunde gerichtet haben, wird geheilt werden.* Die Flut
+ist gepaart mit einer Reihe von Sanierungsanordnungen an namentlich genannte Agenten: Binde den
 Rädelsführer und versiegle ihn in einer Grube; hetze die hybriden Riesen
-gegeneinander, sodass sie einander vernichten; dann „reinige die Erde von aller
-Unreinheit", damit „die Pflanze der Gerechtigkeit und Wahrheit" neu gepflanzt
-werden kann
-({% <libref book="book-of-enoch-woh" chapter={10} verse={16}> %}1 Henoch 10:16{% </libref> %}).
+gegeneinander, sodass sie einander vernichten; dann lass „die Pflanze der
+Gerechtigkeit und Wahrheit" erscheinen und „reinige die Erde von aller
+Unreinheit"
+({% <libref book="book-of-enoch-woh" chapter={10} verse={16}> %}1 Henoch 10:16, 20{% </libref> %}).
 Die gesamte Abfolge ist die Logik eines Resets: Eine Kontamination wird von oben
 eingeführt; sie breitet sich außer Kontrolle aus; das kontaminierte Medium wird
 ausgemerzt; ein reiner Saatbestand wird durch die Ausmerzung hindurch bewahrt;
 und das System wird vom bewahrten Bestand aus neu gestartet. Henoch endet mit
-einem Versprechen, dass die Methode nicht erneut gebraucht werde — „ich werde
-nicht wieder Zorn und Plage über sie senden" — derselbe Ton, den die Genesis
+einem Versprechen, dass die Methode nicht erneut gebraucht werde: Die
+Erde wird gereinigt werden von „Zorn und Geißel", die Gott „nie wieder senden
+wird" (10:22) — derselbe Ton, den die Genesis
 später als {% <wiki slug="noahic-covenant"> %}Bund{% </wiki> %} anschlagen wird.
 
 ## Das Hebräische bewahrt die Mechanik und schreibt die Theologie um
@@ -502,7 +506,8 @@ dieses Bild einer gegen sich selbst gespaltenen Institution:
   Kontrolle über ein Werkzeug von größerer Wucht verloren, als sie beabsichtigt
   hatten — das freimütige Eingeständnis, später aus dem Hebräischen getilgt, dass
   die Operation ihren Plan überrannte.
-- **Henochs „heile die Erde, die die Wächter verderbt haben"** nennt das *Warum*
+- **Henochs „die Erde, die die Engel zugrunde gerichtet haben, wird geheilt
+  werden"** nennt das *Warum*
   in den schlichtesten Worten, die die Tradition bewahrt: Eine von oben
   eingeführte Kontamination — der unbefugte Transfer von Metallurgie, Waffen und
   dem Rest — breitete sich außer Kontrolle aus, und die Flut ist die Ausmerzung,
@@ -663,8 +668,9 @@ auf und arbeitet sorgfältig an der Theologie um sie herum, schneidet das Gremiu
 und den göttlichen Hunger heraus und zieht aus einer identischen Diagnose der
 menschlichen Natur die entgegengesetzte Schlussfolgerung: dass das Instrument
 versagt hatte und nie wieder gebraucht werden darf. Henoch bewahrt die Begründung,
-die die anderen verlieren, und gibt sie als Dekontamination — *heile die Erde, die
-die Wächter verderbt haben, damit seine Saat bestehe.*
+die die anderen verlieren, und gibt sie als Dekontamination — *die Erde, die
+die Engel zugrunde gerichtet haben, wird geheilt werden, und seine
+Nachkommenschaft wird bleiben.*
 
 {% <claim type="framework" id="woh-claim-0010"> %}Durch den Rahmen ist dies, was von einer realen Operation durch
 Macher von hoher, aber endlicher Kapazität übrigbleibt: Eine Partei beschloss

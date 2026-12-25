@@ -286,20 +286,23 @@ esposas humanas. Enoc los nombra —doscientos de ellos, con un registro de sus
 jefes— y data y localiza el descenso:
 
 {% <library book="book-of-enoch-woh" chapter={6} verse={6} interlinear={true}> %}
-Y eran en total doscientos, que descendieron en los días de Jared sobre la cumbre del monte Hermón.
+Y estos que bajaron en los días de Jared a la cumbre del monte Hermonieim eran doscientos, y llamaron al monte Hermom, porque sobre él juraron y se ataron unos a otros con una maldición.
 {% </library> %}
 
 Lo que sigue no es solo lujuria. Los Vigilantes enseñan, y el currículo se lee
 como una transferencia no autorizada de tecnología:
 
 {% <library book="book-of-enoch-woh" chapter={8} verse={1} interlinear={true}> %}
-Y Asael enseñó a los hombres a fabricar espadas y cuchillos y escudos y corazas; y les mostró los metales de la tierra y su elaboración, y los brazaletes y los ornamentos, y el uso del antimonio, y el embellecimiento de los párpados, y toda clase de piedras preciosas, y todos los tintes; y el mundo cambió.
+Azael enseñó a los seres humanos a fabricar espadas y armas y escudos y corazas, enseñanzas de ángeles, y les mostró las grandes cosas y cómo se hacen, y brazaletes y ornamentos y pintura de ojos y cosméticos para los párpados y toda clase de piedras escogidas, y tintes.
 {% </library> %}
 
-Metalurgia, fabricación de armas, minería, cosméticos y luego —en el versículo
-siguiente— hechicería, corte de raíces, y las adivinaciones del relámpago, las
-estrellas, los cometas, el sol y la luna. Los Vigilantes descargan un nivel de
-conocimiento que la población no estaba destinada a poseer, y *el mundo cambió*.
+Fabricación de armas, joyería, cosméticos, tintes; también metalurgia, pues otra
+copia griega lee «los metales de la tierra» donde esta tiene «las grandes cosas».
+Dos versículos después vienen los encantamientos, el corte de raíces, la
+astrología, la lectura de los signos y la observación de las estrellas y la luna.
+Los Vigilantes descargan un nivel de conocimiento que la población no estaba
+destinada a poseer, y los hombres «fueron arruinados en todos sus caminos»
+({% <libref book="book-of-enoch-woh" chapter={8} verse={2}> %}1 Enoc 8:2{% </libref> %}).
 La consecuencia escala a través de su descendencia híbrida, los gigantes, que
 consumen la labor del pueblo y luego al pueblo mismo, hasta que el planeta mismo
 presenta una querella: «la tierra interpuso una querella contra los inicuos»
@@ -310,29 +313,30 @@ testigo explicita tanto. Es *remediación*. La comisión a {% <wiki slug="noah">
 comisión de limpiar se dan en el mismo aliento:
 
 {% <library book="book-of-enoch-woh" chapter={10} verse={2} interlinear={true}> %}
-Ve a Noé, y dile en mi nombre: Ocúltate. Y revélale el fin que se aproxima, pues toda la tierra perecerá, y el agua del diluvio está a punto de venir sobre toda la tierra, y destruirá todo lo que hay sobre ella. Y ahora enséñale, para que escape, y para que su simiente perdure por todas las generaciones del mundo.
+Dile en mi nombre: Ocúltate; y revélale que viene un fin, pues toda la tierra está pereciendo, y un diluvio está a punto de venir sobre toda la tierra y destruirá todo lo que hay en ella. Y enséñale cómo puede escapar, y su descendencia permanecerá por todas las generaciones de la eternidad.
 {% </library> %}
 
 Las mismas dos notas suenan de nuevo: *enséñale* —el superviviente es instruido,
-no solo perdonado— y *para que su simiente perdure*, siendo el fin la supervivencia
+no solo perdonado— y *su descendencia permanecerá*, siendo el fin la supervivencia
 de una línea. El propósito mismo del diluvio, cuando Enoc lo enuncia, es la
 descontaminación antes que la pena:
 
 {% <library book="book-of-enoch-woh" chapter={10} verse={7} interlinear={true}> %}
-Y sana la tierra, que los Vigilantes han corrompido; y proclama la sanación de la tierra, para que sanen la plaga, y para que no todos los hijos de los hombres perezcan a causa de todo el misterio que los Vigilantes transmitieron y enseñaron a sus hijos.
+Y la tierra, que los ángeles arruinaron, será sanada; y anuncia la sanación de la tierra, para que sanen la herida, para que no todos los hijos de los hombres perezcan por todo el misterio con que los Vigilantes hirieron y que mostraron a sus hijos,
 {% </library> %}
 
-*Sana la tierra, que los Vigilantes han corrompido.* El diluvio se empareja con
+*La tierra, que los ángeles arruinaron, será sanada.* El diluvio se empareja con
 una serie de órdenes de remediación dadas a agentes nombrados: atar al cabecilla
 y sellarlo en un foso; enfrentar entre sí a los gigantes híbridos para que se
-destruyan mutuamente; luego «limpia la tierra de toda inmundicia» para que «la
-planta de la justicia y la verdad» pueda ser replantada
-({% <libref book="book-of-enoch-woh" chapter={10} verse={16}> %}1 Enoc 10:16{% </libref> %}).
+destruyan mutuamente; luego dejar que aparezca «la planta de la
+justicia y la verdad» y «limpiar la tierra de toda inmundicia»
+({% <libref book="book-of-enoch-woh" chapter={10} verse={16}> %}1 Enoc 10:16, 20{% </libref> %}).
 Toda la secuencia es la lógica de un reinicio: una contaminación se introduce desde
 arriba; se propaga más allá de todo control; el medio contaminado es purgado; se
 preserva una reserva-semilla limpia a través de la purga; y el sistema se reinicia
 a partir de la reserva preservada. Enoc termina con una promesa de que el método no
-hará falta de nuevo —«no enviaré de nuevo ira ni plaga sobre ella»—, la misma nota
+hará falta de nuevo: la tierra será limpiada de «ira y azote», que Dios «nunca más
+enviará» (10:22), la misma nota
 que el Génesis golpeará más tarde como un {% <wiki slug="noahic-covenant"> %}pacto{% </wiki> %}.
 
 ## El hebreo conserva la mecánica y reescribe la teología
@@ -478,7 +482,7 @@ a la superficie encaja con esa imagen de una institución dividida contra sí mi
 - **Los dioses que se acobardan y la diosa que se retracta** son agentes que
   perdieron el control de una herramienta de mayor fuerza de la que pretendían: la
   admisión franca, después borrada del hebreo, de que la operación desbordó su plan.
-- El **«sana la tierra, que los Vigilantes han corrompido» de Enoc** enuncia el
+- El **«la tierra, que los ángeles arruinaron, será sanada» de Enoc** enuncia el
   *porqué* en los términos más llanos que la tradición conserva: una contaminación
   introducida desde arriba —la transferencia no autorizada de la metalurgia, las
   armas y lo demás— se propagó fuera de control, y el diluvio es la purga que
@@ -625,8 +629,8 @@ asimila toda la maquinaria y trabaja con cuidado la teología en torno a ella,
 cortando el comité y el hambre divina, y extrayendo de un diagnóstico idéntico de la
 naturaleza humana la conclusión opuesta: que el instrumento había fracasado y nunca
 debe volver a usarse. Enoc conserva la razón que los demás pierden, y la da como
-descontaminación: *sana la tierra, que los Vigilantes han corrompido, para que su
-simiente perdure.*
+descontaminación: *la tierra, que los ángeles arruinaron, será sanada, y su
+descendencia permanecerá.*
 
 {% <claim type="framework" id="woh-claim-0010"> %}A través del marco, esto es lo que sobrevive de una operación real
 llevada a cabo por artífices de capacidad alta pero finita: una parte decidió

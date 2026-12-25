@@ -293,21 +293,23 @@ Hénoch les nomme — deux cents d'entre eux, avec un registre de leurs chefs �
 date et localise la descente :
 
 {% <library book="book-of-enoch-woh" chapter={6} verse={6} interlinear={true}> %}
-Et ils étaient en tout deux cents, qui descendirent aux jours de Yared sur le sommet du mont Hermon.
+Et ceux-ci, qui descendirent aux jours de Yared sur le sommet du mont Hermonieim, étaient deux cents, et ils appelèrent la montagne Hermom, parce que sur elle ils jurèrent et se lièrent les uns les autres par une malédiction.
 {% </library> %}
 
 Ce qui suit n'est pas seulement la convoitise. Les Veilleurs enseignent, et le
 programme se lit comme un transfert non autorisé de technologie :
 
 {% <library book="book-of-enoch-woh" chapter={8} verse={1} interlinear={true}> %}
-Et Asaël enseigna aux hommes à fabriquer des épées et des couteaux et des boucliers et des cuirasses ; et il leur montra les métaux de la terre et leur travail, et les bracelets et les ornements, et l'usage de l'antimoine, et l'embellissement des paupières, et toutes sortes de pierres précieuses, et toutes les teintures — et le monde fut changé.
+Azaël enseigna aux êtres humains à fabriquer des épées et des armes et des boucliers et des cuirasses, enseignements d'anges, et il leur montra les grandes choses et comment elles sont faites, et les bracelets et les ornements et le fard pour les yeux et les cosmétiques pour les paupières et toutes sortes de pierres de choix, et les teintures.
 {% </library> %}
 
-La métallurgie, l'armurerie, l'extraction minière, les cosmétiques, et puis — au
-verset suivant — la sorcellerie, la coupe des racines, et les divinations de la
-foudre, des étoiles, des comètes, du soleil et de la lune. Les Veilleurs
-téléversent un palier de savoir que la population n'était pas censée détenir, et
-*le monde fut changé*. La conséquence s'amplifie à travers leur progéniture
+L'armurerie, la joaillerie, les cosmétiques, les teintures ; la métallurgie
+aussi, puisqu'une autre copie grecque porte « les métaux de la terre » là où
+celle-ci a « les grandes choses ». Deux versets plus loin viennent les
+incantations, la coupe des racines, l'astrologie, la lecture des signes, et
+l'observation des étoiles et de la lune. Les Veilleurs téléversent un palier de
+savoir que la population n'était pas censée détenir, et les gens « furent ruinés
+dans toutes leurs voies » ({% <libref book="book-of-enoch-woh" chapter={8} verse={2}> %}1 Hénoch 8:2{% </libref> %}). La conséquence s'amplifie à travers leur progéniture
 hybride, les géants, qui consomment le labeur du peuple puis le peuple lui-même,
 jusqu'à ce que la planète elle-même dépose une plainte :
 « la terre porta plainte contre les sans-loi »
@@ -319,30 +321,30 @@ témoin ne rend aussi explicite. C'est une *remédiation*. La commission donnée
 le même souffle :
 
 {% <library book="book-of-enoch-woh" chapter={10} verse={2} interlinear={true}> %}
-Va vers Noé, et dis-lui en mon nom : Cache-toi. Et révèle-lui la fin qui vient, car toute la terre périra, et l'eau du déluge va venir sur toute la terre, et elle détruira tout ce qui est sur elle. Et maintenant enseigne-le, afin qu'il échappe, et que sa semence subsiste à travers toutes les générations de l'âge.
+Dis-lui en mon nom : Cache-toi ; et révèle-lui qu'une fin vient, car toute la terre périt, et un déluge va venir sur toute la terre et détruira tout ce qui est en elle. Et enseigne-lui comment il peut échapper, et sa descendance demeurera pour toutes les générations de l'éternité.
 {% </library> %}
 
-Les deux mêmes notes résonnent de nouveau : *enseigne-le* — le survivant est
-instruit, non simplement épargné — et *que sa semence subsiste*, le but étant la
+Les deux mêmes notes résonnent de nouveau : *enseigne-lui* — le survivant est
+instruit, non simplement épargné — et *sa descendance demeurera*, le but étant la
 survie d'une lignée. Le propre dessein du déluge, quand Hénoch l'énonce, est la
 décontamination plutôt que la peine :
 
 {% <library book="book-of-enoch-woh" chapter={10} verse={7} interlinear={true}> %}
-Et guéris la terre, que les Veilleurs ont corrompue ; et proclame la guérison de la terre, afin qu'ils guérissent le fléau, et que tous les fils des hommes ne périssent pas par tout le mystère que les Veilleurs ont transmis et enseigné à leurs fils.
+Et la terre, que les anges ont ruinée, sera guérie ; et annonce la guérison de la terre, afin qu'ils guérissent la plaie, afin que les fils des hommes ne périssent pas tous par le mystère tout entier dont les Veilleurs ont frappé et qu'ils ont montré à leurs fils,
 {% </library> %}
 
-*Guéris la terre, que les Veilleurs ont corrompue.* Le déluge est apparié à une
+*La terre, que les anges ont ruinée, sera guérie.* Le déluge est apparié à une
 série d'ordres de remédiation donnés à des agents nommés : lier le meneur et le
 sceller dans une fosse ; dresser les géants hybrides les uns contre les autres
-afin qu'ils s'entre-détruisent ; puis « purifier la terre de toute souillure »
-afin que « la plante de justice et de vérité » puisse être replantée
-({% <libref book="book-of-enoch-woh" chapter={10} verse={16}> %}1 Hénoch 10:16{% </libref> %}).
+afin qu'ils s'entre-détruisent ; puis laisser apparaître « la plante de
+justice et de vérité » et « purifier la terre de toute souillure »
+({% <libref book="book-of-enoch-woh" chapter={10} verse={16}> %}1 Hénoch 10:16, 20{% </libref> %}).
 Toute la séquence est la logique d'une réinitialisation : une contamination est
 introduite d'en haut ; elle se propage hors de contrôle ; le milieu contaminé
 est purgé ; un cheptel-semence propre est préservé à travers la purge ; et le
 système est redémarré à partir du cheptel préservé. Hénoch se conclut sur une
-promesse que la méthode ne sera plus nécessaire — « je n'enverrai plus sur elle
-de colère et de fléau » — la note même que la Genèse frappera plus tard comme
+promesse que la méthode ne sera plus nécessaire : la terre sera purifiée
+de « colère et fléau », que Dieu « n'enverra plus jamais » (10:22) — la note même que la Genèse frappera plus tard comme
 une {% <wiki slug="noahic-covenant"> %}alliance{% </wiki> %}.
 
 ## L'hébreu conserve la mécanique et réécrit la théologie
@@ -498,7 +500,7 @@ divisée contre elle-même :
   ont perdu le contrôle d'un outil d'une force supérieure à celle qu'ils
   voulaient — l'aveu candide, plus tard expurgé de l'hébreu, que l'opération a
   débordé son plan.
-- **Le « guéris la terre, que les Veilleurs ont corrompue » d'Hénoch** énonce le
+- **Le « la terre, que les anges ont ruinée, sera guérie » d'Hénoch** énonce le
   *pourquoi* dans les termes les plus simples que la tradition conserve : une
   contamination introduite d'en haut — le transfert non autorisé de la
   métallurgie, des armes et du reste — propagée hors de contrôle, et le déluge
@@ -655,8 +657,8 @@ hébraïque absorbe toute la machinerie et travaille soigneusement la théologie
 l'entoure, retranchant le comité et la faim divine, et tirant d'un diagnostic
 identique de la nature humaine la conclusion opposée : que l'instrument avait
 échoué et ne devait plus jamais être employé. Hénoch conserve la raison que les
-autres perdent, et la donne comme décontamination — *guéris la terre, que les
-Veilleurs ont corrompue, afin que sa semence subsiste.*
+autres perdent, et la donne comme décontamination — *la terre, que les
+anges ont ruinée, sera guérie, et sa descendance demeurera.*
 
 {% <claim type="framework" id="woh-claim-0010"> %}À travers le cadre, voici ce qui survit d'une opération réelle menée
 par des fabricants de capacité haute mais finie : une partie a décidé de
