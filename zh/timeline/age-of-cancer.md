@@ -6,8 +6,8 @@ toc = true
 
 [extra]
 translation_status = "ai_reviewed"
-translation_updated = "2026-12-25"
-source_updated = "2026-12-25"
+translation_updated = "2026-12-26"
+source_updated = "2026-12-26"
 translation_stale = false
 translation_sync = 100
 claim_type = "inferred"
