@@ -1,0 +1,1103 @@
++++
+title = "Bibliography of the Timeline"
+description = "The works behind the Wheel of Heaven Timeline in full: the Raëlian books, ancient and sacred texts, the modern works cited in the notes, and further reading."
+template = "info-page.html"
+weight = 100
+
+[extra]
+claim_type = "direct"
+editorial_pass = "2026-12"
+keywords = ["bibliography", "timeline", "sources", "further reading"]
++++
+
+The books of Raël are cited in the chapters of the [Timeline](/timeline/) themselves, by initials with chapter and paragraph, and the Bible by book, chapter and verse. The notes at the end of each chapter give the sources of everything else: the quotations, the findings, the figures and the dates. There a work is cited by its author and a short title, and this page has it in full. Ancient authors are cited by the divisions of their works, so that any edition will serve.
+
+Where a chapter says "by my calculation," the place of the spring equinox among the stars was computed with the precession model of Vondrák, Capitaine and Wallace, which is built to hold for two hundred thousand years on either side of the present, and with the catalog positions and proper motions of the stars. A date reached in this way is only as exact as the question allows. The equinox moves one degree in about seventy-two years, and a constellation has no edge.
+
+
+## The Raëlian Books
+
+The three books cited by initials throughout, in the order of their first publication. The numbers in the text refer to the chapters and paragraphs of the English edition in the Wheel of Heaven library, reproduced there with permission.
+
+- Raël [Claude Vorilhon]. *Le Livre qui dit la vérité*. 1974. In English: [*The Book Which Tells the Truth*](/library/the-book-which-tells-the-truth/). Cited as TBWTT.
+- Raël [Claude Vorilhon]. *Les Extra-terrestres m’ont emmené sur leur planète*. 1975. In English: [*Extraterrestrials Took Me to Their Planet*](/library/extraterrestrials-took-me-to-their-planet/). Cited as ETTMTTP.
+- Raël [Claude Vorilhon]. *Accueillir les extra-terrestres*. 1979. In English: [*Let’s Welcome the Extraterrestrials*](/library/lets-welcome-the-extraterrestrials/). Cited as LWTE. Its second chapter gives the account of Satan and Lucifer. Chapters 1 and 3 are Raël’s own commentary, and chapter 4 is an essay by Marcel Terrusse.
+- Raël [Claude Vorilhon]. *Intelligent Design: Message from the Designers*. Nova Distribution, 2005. The collected English edition.
+
+## Ancient and Sacred Texts
+
+Where a text has been translated for the [Wheel of Heaven library](/library/), the entry ends with a link to it, and this Timeline quotes from that translation unless another version is named. For readers who want the original or a second opinion, a standard edition or translation is given as well.
+
+- ʿAbdu’l-Bahá. *Lawḥ-i-Aflákíyyih* (Tablet of the Universe). Arabic, late nineteenth century. In the library: [Tablet of the Universe](/library/tablet-of-the-universe-woh/).
+- *Abercius, Epitaph of*. Greek, before 216 CE. Text and translation: J. B. Lightfoot, *The Apostolic Fathers*, part 2, vol. 1. 2nd ed. London: Macmillan, 1889.
+- Abū Maʿshar. *The Great Introduction to Astrology*. Arabic, about 848 CE. Edition and translation: Keiji Yamamoto and Charles Burnett. 2 vols. Leiden: Brill, 2019.
+- *Adapa and the South Wind*. Akkadian, fourteenth to seventh century BCE. Edition: Shlomo Izre’el, *Adapa and the South Wind: Language Has the Power of Life and Death*. Winona Lake, IN: Eisenbrauns, 2001. In the library: [Adapa and the South Wind](/library/adapa-woh/).
+- Aeschylus. *Prometheus Bound*. Greek, fifth century BCE. Edition: Alan H. Sommerstein. Loeb Classical Library. Cambridge, MA: Harvard University Press, 2008.
+- *Aggañña Sutta* (Dīgha Nikāya 27). Pali, last centuries BCE. Edition: J. Estlin Carpenter, *The Dīgha Nikāya*, vol. 3. London: Pali Text Society, 1911. In the library: [The Aggañña Sutta](/library/agganna-sutta-woh/).
+- *Ani, Papyrus of*. Egyptian Book of the Dead, thirteenth century BCE. Translation: E. A. Wallis Budge, *The Papyrus of Ani*. 3 vols. London: Medici Society; New York: G. P. Putnam’s Sons, 1913.
+- Apollodorus. *The Library*. Greek. Translation: James George Frazer. 2 vols. Cambridge, MA: Harvard University Press; London: William Heinemann, 1921.
+- Aratus. *Phaenomena*. Greek, third century BCE. Translations: A. W. Mair and G. R. Mair, in *Callimachus, Lycophron, Aratus*, Loeb Classical Library 129 (London: William Heinemann, 1921); Douglas Kidd (Cambridge: Cambridge University Press, 1997).
+- *Aristeas, Letter of*. Greek, second century BCE. Translation: R. J. H. Shutt, in *The Old Testament Pseudepigrapha*, edited by James H. Charlesworth, vol. 2. Garden City, NY: Doubleday, 1985.
+- Aristotle. *Physics*. Greek, fourth century BCE. Translation: R. P. Hardie and R. K. Gaye.
+- Ashoka. *Rock Edicts*. Prakrit, third century BCE. Edition: E. Hultzsch, *Inscriptions of Asoka*. Corpus Inscriptionum Indicarum 1. Oxford: Clarendon Press, 1925.
+- Aśvaghoṣa. *Buddhacarita*. Sanskrit, first or second century CE. Translation: E. B. Cowell, *The Buddha-karita of Asvaghosha*, in *Buddhist Mahâyâna Texts*, part 1. Sacred Books of the East 49. Oxford: Clarendon Press, 1894.
+- *Atrahasis*. Babylonian, seventeenth century BCE. Edition: W. G. Lambert and A. R. Millard, *Atra-ḫasīs: The Babylonian Story of the Flood*. Oxford: Clarendon Press, 1969. In the library: [Atra-ḫasīs (The Babylonian Flood Epic)](/library/atrahasis-woh/).
+- Augustine of Hippo. *Confessiones* (Confessions). Latin, about 400 CE. Translation: J. G. Pilkington, in *Nicene and Post-Nicene Fathers*, first series, vol. 1. Buffalo: Christian Literature Publishing, 1887.
+- Augustine of Hippo. *De civitate Dei* (The City of God). Early fifth century CE. Translations: Marcus Dods (Edinburgh: T. & T. Clark, 1871); Henry Bettenson (London: Penguin, 1972).
+- Augustine of Hippo. *In Johannis evangelium tractatus* (Tractates on the Gospel of John), tractate 122. Latin, early fifth century CE. Translation: John Gibb and James Innes, in *Nicene and Post-Nicene Fathers*, first series, vol. 7. New York: Christian Literature Company, 1888.
+- *Avataṃsaka Sutra*. Chinese versions of the early fifth and late seventh centuries CE. Translation: Thomas Cleary, *The Flower Ornament Scripture*. Boston: Shambhala, 1993.
+- *The Baal Cycle*. Ugaritic, thirteenth century BCE. Edition: Mark S. Smith and Wayne T. Pitard, *The Ugaritic Baal Cycle*. 2 vols. Leiden: Brill, 1994–2009. In the library: [The Baal Cycle](/library/baal-cycle-woh/).
+- Bahá’u’lláh. *The Hidden Words*. Arabic and Persian, 1858. In the library: [The Hidden Words](/library/hidden-words-woh/).
+- Bahá’u’lláh. *Gleanings from the Writings of Bahá’u’lláh*. Bahá’í Reference Library, bahai.org.
+- Basil of Caesarea. *Hexaemeron*. Greek, fourth century CE. Translation: Blomfield Jackson, in *Nicene and Post-Nicene Fathers*, second series, vol. 8. New York: Christian Literature Company, 1895.
+- Berossus. *Babyloniaca*. Third century BCE; preserved in fragments. Translation: Gerald P. Verbrugghe and John M. Wickersham, *Berossos and Manetho, Introduced and Translated*. Ann Arbor: University of Michigan Press, 1996. In the library: [Berossus, Babyloniaca (fragments)](/library/berossus-woh/).
+- *Bhagavad Gita*. Sanskrit, last centuries BCE. Translation: Eknath Easwaran. 2nd ed. Tomales, CA: Nilgiri Press, 2007.
+- *Bible, Hebrew*. Quoted from [the Wheel of Heaven translation](/library/) where one exists. Edition: *Biblia Hebraica Stuttgartensia*. Edited by K. Elliger and W. Rudolph. Stuttgart: Deutsche Bibelgesellschaft, 1977.
+- *Bible, Greek* (Septuagint). Third to first century BCE. Edition: Alfred Rahlfs and Robert Hanhart, *Septuaginta*. Stuttgart: Deutsche Bibelgesellschaft, 2006.
+- *Bible, New Testament*. Greek, first and early second century CE. Edition: Nestle-Aland, *Novum Testamentum Graece*. 28th ed. Stuttgart: Deutsche Bibelgesellschaft, 2012.
+- *Bible, Latin* (Vulgate). Fourth to fifth century CE. Edition: Robert Weber and Roger Gryson, *Biblia Sacra iuxta vulgatam versionem*. 5th ed. Stuttgart: Deutsche Bibelgesellschaft, 2007.
+- *Bible, French*. *La Bible: Ancien Testament*. Edited by Édouard Dhorme. 2 vols. Bibliothèque de la Pléiade. Paris: Gallimard, 1956–1959. The version the messages quote.
+- *Bible, English*. *The Holy Bible: American Standard Version*. New York: Thomas Nelson & Sons, 1901. Quoted, and where needed marked ASV, for chapters that the Wheel of Heaven library has not yet translated.
+- *The Book of Mormon*. Palmyra, NY: E. B. Grandin, 1830.
+- Cassius Dio. *Roman History*. Greek, early third century CE. Translation: Earnest Cary. 9 vols. Loeb Classical Library. Cambridge, MA: Harvard University Press, 1914–1927.
+- Choe Je-u. *Donggyeong Daejeon* (The Great Scripture of Eastern Learning). Classical Chinese, 1860s. In the library: [Donggyeong Daejeon (The Great Scripture of Eastern Learning)](/library/donggyeong-daejeon-woh/).
+- Cicero. *De natura deorum* (On the Nature of the Gods). Latin, first century BCE. Edition: Otto Plasberg. Leipzig: Teubner, 1917.
+- Clement of Alexandria. *Paedagogus* (The Instructor). Greek, about 200 CE. Translation: William Wilson, in *Ante-Nicene Fathers*, vol. 2. Buffalo: Christian Literature Publishing Company, 1885.
+- *Codex Chimalpopoca* (*Annals of Cuauhtitlan* and *Legend of the Suns*). Nahuatl, sixteenth century. Translation: John Bierhorst, *History and Mythology of the Aztecs*. Tucson: University of Arizona Press, 1992.
+- Constantine. *Oration to the Assembly of the Saints*. Greek, early fourth century CE. Translation revised by Ernest Cushing Richardson, in *Nicene and Post-Nicene Fathers*, second series, vol. 1. New York: Christian Literature Company, 1890.
+- *The Contendings of Horus and Seth*. Egyptian, twelfth century BCE. Translation: Miriam Lichtheim, *Ancient Egyptian Literature*, vol. 2. Berkeley: University of California Press, 1976.
+- *Cyrus Cylinder*. Babylonian, 539 BCE or soon after. Edition: Irving Finkel, ed., *The Cyrus Cylinder: The King of Persia’s Proclamation from Ancient Babylon*. London: I. B. Tauris, 2013.
+- *Dead Sea Scrolls*. Hebrew, Aramaic and Greek, third century BCE to first century CE. Edition: Florentino García Martínez and Eibert J. C. Tigchelaar, *The Dead Sea Scrolls Study Edition*. 2 vols. Leiden: Brill, 1997–1998.
+- Deguchi Nao. *Ōmoto Shin’yu* (Divine Revelations). Japanese, begun 1892. In the library: [Oomoto Shin'yu (Divine Revelations)](/library/oomoto-shinyu-woh/).
+- Diodorus Siculus. *Library of History*. Greek, first century BCE. Translation: C. H. Oldfather and others. 12 vols. Loeb Classical Library. Cambridge, MA: Harvard University Press, 1933–1967.
+- *The Doctrine and Covenants of the Church of Jesus Christ of Latter-day Saints*. Section 130, from instructions of 1843.
+- *Enki and Ninhursag* and *Enki and Ninmah*. Sumerian, early second millennium BCE. Translation of the first: Thorkild Jacobsen, *The Harps That Once: Sumerian Poetry in Translation*. New Haven: Yale University Press, 1987. In the library: [Enki and Ninhursag](/library/enki-and-ninhursag-woh/), [Enki and Ninmah](/library/enki-and-ninmah-woh/).
+- *Enmerkar and the Lord of Aratta*. Sumerian, early second millennium BCE. Translation: Herman Vanstiphout, *Epics of Sumerian Kings: The Matter of Aratta*. Atlanta: Society of Biblical Literature, 2003.
+- *Enoch, First Book of*. Aramaic, Greek and Ethiopic, third century BCE to first century CE. Commentary: George W. E. Nickelsburg and James C. VanderKam, *1 Enoch*. 2 vols. Hermeneia. Minneapolis: Fortress Press, 2001–2012. In the library: [1 Enoch (Ethiopic Enoch)](/library/book-of-enoch-woh/).
+- *Enuma Elish*. Babylonian, late second millennium BCE. Edition: W. G. Lambert, *Babylonian Creation Myths*. Winona Lake, IN: Eisenbrauns, 2013. In the library: [Enūma eliš (The Babylonian Epic of Creation)](/library/enuma-elish-woh/).
+- *Esna, Hymns of the Temple of*. Egyptian, first to third century CE. Translation: David Klotz, *The Temple of Esna: An Evolving Translation*, Esna III, online edition, bookdown.org/shemanefer/Esna3.
+- *The Flood Story* (Eridu Genesis). Sumerian, seventeenth century BCE. Edition by Miguel Civil in Lambert and Millard, *Atra-ḫasīs*; see *Atrahasis*. In the library: [The Flood Story](/library/flood-story-woh/).
+- *Genesis Rabbah*. Hebrew and Aramaic, about the fifth century CE. Translation: H. Freedman, in *Midrash Rabbah*. London: Soncino Press, 1939.
+- *Gilgamesh, Epic of*. Babylonian, second and first millennium BCE. Edition: A. R. George, *The Babylonian Gilgamesh Epic*. 2 vols. Oxford: Oxford University Press, 2003. In the library: [The Epic of Gilgamesh](/library/gilgamesh-woh/).
+- *Hammurabi, Laws of*. Akkadian, about 1750 BCE. Stele, Paris, Musée du Louvre. Translation: Martha T. Roth, *Law Collections from Mesopotamia and Asia Minor*. 2nd ed. Atlanta: Scholars Press, 1997. The volume also holds the laws of Ur-Namma.
+- *Heavenly Cow, Book of the*. Egyptian, fourteenth century BCE or earlier. Edition: Erik Hornung, *Der ägyptische Mythos von der Himmelskuh: Eine Ätiologie des Unvollkommenen*. Orbis Biblicus et Orientalis 46. Freiburg: Universitätsverlag, 1982. In the library: [Book of the Heavenly Cow](/library/book-of-the-heavenly-cow-woh/).
+- Herodotus. *Histories*. Greek, fifth century BCE. Translation: A. D. Godley. 4 vols. Loeb Classical Library. Cambridge, MA: Harvard University Press, 1920–1925.
+- Hesiod. *Theogony* and *Works and Days*. Greek, about 700 BCE. Edition: Glenn W. Most. Loeb Classical Library. Cambridge, MA: Harvard University Press, 2006. In the library: [Theogony](/library/theogony-woh/), [Works and Days](/library/works-and-days-woh/).
+- Hipparchus. *Commentary on the Phaenomena of Aratus and Eudoxus*. Greek, second century BCE. Edition: Karl Manitius. Leipzig: Teubner, 1894.
+- Hippolytus. *Refutation of All Heresies*. Greek, third century CE. Translation: J. H. MacMahon, in *Ante-Nicene Fathers*, vol. 5. Buffalo: Christian Literature Publishing, 1886.
+- *Hittite myths*: *Illuyanka* and the *Song of Emergence*. Second millennium BCE. Translation: Harry A. Hoffner Jr., *Hittite Myths*. 2nd ed. Atlanta: Scholars Press, 1998. In the library: [Illuyanka](/library/illuyanka-woh/), [Song of Emergence](/library/song-of-emergence-woh/).
+- *Huainanzi*. Chinese, second century BCE. Translation: John S. Major, Sarah A. Queen, Andrew Seth Meyer, and Harold D. Roth, *The Huainanzi: A Guide to the Theory and Practice of Government in Early Han China*. New York: Columbia University Press, 2010.
+- Hyginus. *De astronomia*. Latin, perhaps second century CE. Translation: Mary Grant, *The Myths of Hyginus*. Lawrence: University of Kansas Press, 1960.
+- Ibn Ezra, Abraham. *Commentary on the Pentateuch*. Hebrew, twelfth century. Translation: H. Norman Strickman and Arthur M. Silver, *Ibn Ezra’s Commentary on the Pentateuch*. Menorah Publishing, 1988–2004.
+- Ibn Isḥāq. *Sīrat Rasūl Allāh*. Arabic, eighth century CE, in the recension of Ibn Hishām. Translation: A. Guillaume, *The Life of Muhammad*. London: Oxford University Press, 1955.
+- Ibn Khallikān. *Wafayāt al-aʿyān*. Arabic, thirteenth century. Translation: William Mac Guckin de Slane, *Ibn Khallikan’s Biographical Dictionary*. 4 vols. Paris: Oriental Translation Fund of Great Britain and Ireland, 1842–1871.
+- *Inanna and Enki*. Sumerian, early second millennium BCE. Edition: Gertrud Farber-Flügge, *Der Mythos „Inanna und Enki“ unter besonderer Berücksichtigung der Liste der me*. Studia Pohl 10. Rome: Biblical Institute Press, 1973.
+- Irenaeus of Lyon. *Against Heresies*. Greek, about 180 CE; complete only in Latin. Translation: Alexander Roberts and William Rambaut, in *The Ante-Nicene Fathers*, vol. 1. Buffalo: Christian Literature Publishing, 1885.
+- Jerome. *Letters*. Latin, late fourth and early fifth century CE. Translation: W. H. Fremantle, G. Lewis, and W. G. Martley, in *Nicene and Post-Nicene Fathers*, second series, vol. 6. New York: Christian Literature Company, 1893.
+- John Chrysostom. *Homilies on the Gospel of Matthew*, homily 6. Greek, about 390 CE. Translation: George Prevost, in *Nicene and Post-Nicene Fathers*, first series, vol. 10. New York: Christian Literature Company, 1888.
+- Josephus, Flavius. *Jewish Antiquities*. Greek, about 94 CE. Translations: William Whiston (London, 1737); H. St. J. Thackeray, Ralph Marcus and Louis H. Feldman, 9 vols., Loeb Classical Library (Cambridge, MA: Harvard University Press, 1930–1965).
+- Josephus, Flavius. *Against Apion*. Greek, about 95 CE. Translation: William Whiston (London, 1737).
+- *Jubilees, Book of*. Hebrew, second century BCE; complete only in Ethiopic. Edition: James C. VanderKam, *The Book of Jubilees*. 2 vols. Louvain: Peeters, 1989. In the library: [Jubilees](/library/jubilees-woh/).
+- Justin Martyr. *Dialogue with Trypho*. Greek, about 160 CE. Translation: Thomas B. Falls, revised by Thomas P. Halton. Washington, DC: Catholic University of America Press, 2003.
+- *Kalevala*. Compiled by Elias Lönnrot from Finnish and Karelian oral poetry, 1835; enlarged 1849. Translation: Keith Bosley. Oxford: Oxford University Press, 1989.
+- *Kojiki* (Records of Ancient Matters). Japanese, 712. Translation: Donald L. Philippi. Princeton: Princeton University Press; Tokyo: University of Tokyo Press, 1969.
+- *The Kumulipo: A Hawaiian Creation Chant*. Translated and edited by Martha Warren Beckwith. Chicago: University of Chicago Press, 1951.
+- Lactantius. *Divine Institutes*. Latin, early fourth century CE. Translation: William Fletcher, in *The Ante-Nicene Fathers*, vol. 7 (Buffalo: Christian Literature Publishing, 1886).
+- *Laws of Manu* (Manusmriti). Sanskrit, in its present form by the second century CE. Translation: Georg Bühler. Sacred Books of the East 25. Oxford: Clarendon Press, 1886.
+- Maimonides, Moses. *The Guide of the Perplexed*. Arabic, about 1190. Translation: Shlomo Pines. 2 vols. Chicago: University of Chicago Press, 1963.
+- Maimonides, Moses. *Mishneh Torah*, Laws of Kings and Their Wars, chapters 11–12. Hebrew, about 1180. Translation: Abraham M. Hershman, *The Code of Maimonides, Book Fourteen: The Book of Judges*. New Haven: Yale University Press, 1949.
+- *Majjhima Nikāya*. Pali. Discourse 63 in translation: Henry Clarke Warren, *Buddhism in Translations*. Harvard Oriental Series 3. Cambridge, MA: Harvard University, 1896.
+- *Merneptah, Victory Stele of*. Egyptian, about 1208 BCE. Cairo, Egyptian Museum. Translation: John A. Wilson, in James B. Pritchard, ed., *Ancient Near Eastern Texts Relating to the Old Testament*. 3rd ed. Princeton: Princeton University Press, 1969, 376–378.
+- *MUL.APIN*. Akkadian, about 1000 BCE. Edition: Hermann Hunger and David Pingree, *MUL.APIN: An Astronomical Compendium in Cuneiform*. Archiv für Orientforschung, Beiheft 24. Horn: Berger, 1989.
+- Nahmanides (Moses ben Nahman). *Commentary on the Torah*. Hebrew, thirteenth century. Translation: Charles B. Chavel. New York: Shilo, 1971–1976.
+- Nakayama Miki. *Ofudesaki* (The Tip of the Writing Brush). Japanese, 1869–1882. In the library: [Ofudesaki (The Tip of the Writing Brush)](/library/ofudesaki-woh/).
+- *Nicene Creed*. Greek, 325; revised at Constantinople, 381. Translation: Percival, *Seven Ecumenical Councils*, 3. Text: Norman P. Tanner, ed., *Decrees of the Ecumenical Councils*. 2 vols. London: Sheed & Ward, 1990.
+- Origen. *Contra Celsum*. Greek, about 248 CE. Translations: Frederick Crombie, in *The Ante-Nicene Fathers*, vol. 4 (Buffalo: Christian Literature Publishing, 1885); Henry Chadwick (Cambridge: Cambridge University Press, 1953).
+- Origen. *De principiis* (*On First Principles*). Greek, third century CE; preserved chiefly in the Latin of Rufinus. Translation: Frederick Crombie, in *The Ante-Nicene Fathers*, vol. 4, edited by Alexander Roberts and James Donaldson. Buffalo: Christian Literature Publishing, 1885.
+- Ovid. *Metamorphoses*. Latin, early first century CE. Translation: Brookes More. Boston: Cornhill Publishing, 1922.
+- Pausanias. *Description of Greece*. Greek, second century CE. Translation: W. H. S. Jones and H. A. Ormerod. Vol. 1. Loeb Classical Library. Cambridge, MA: Harvard University Press, 1918.
+- *The Pearl of Great Price*. Liverpool: F. D. Richards, 1851. Contains the Book of Moses, the Book of Abraham and Joseph Smith—History.
+- Plato. *The Dialogues of Plato*. Translation: Benjamin Jowett. 3rd ed. 5 vols. Oxford: Clarendon Press, 1892.
+- Plato. *Phaedrus*. Greek, fourth century BCE. Translation: Alexander Nehamas and Paul Woodruff. Indianapolis: Hackett, 1995.
+- Plato. *Timaeus* and *Critias*. Greek, fourth century BCE. Translation: Donald J. Zeyl and Diskin Clay, in *Complete Works*, edited by John M. Cooper. Indianapolis: Hackett, 1997.
+- Pliny the Younger. *Letters*, book 10. Latin, about 112 CE. Translation: Betty Radice. 2 vols. Loeb Classical Library. Cambridge, MA: Harvard University Press, 1969.
+- Pliny the Elder. *Natural History*. Latin, first century CE. Translation: John Bostock and H. T. Riley. London: Taylor and Francis, 1855.
+- Plutarch. *Marcellus*. In *Lives*, vol. 5. Greek, early second century CE. Translation: Bernadotte Perrin. Loeb Classical Library. Cambridge, MA: Harvard University Press, 1917.
+- *The Poetic Edda*. Old Norse, thirteenth-century manuscript of older poems, among them *Völuspá*. Translation: Carolyne Larrington. Oxford: Oxford University Press, 1996.
+- *Popol Vuh*. K’iche’ Maya, sixteenth century. Translation: Dennis Tedlock. Rev. ed. New York: Simon & Schuster, 1996.
+- Ptolemy. *Almagest*. Greek, second century CE. Translation: G. J. Toomer. London: Duckworth, 1984.
+- Ptolemy. *Geography*. Greek, second century CE. Edition: Alfred Stückelberger and Gerd Graßhoff, *Klaudios Ptolemaios: Handbuch der Geographie*. 2 vols. Basel: Schwabe, 2006.
+- *Pyramid Texts*. Egyptian, twenty-fourth to twenty-second century BCE. Translation: James P. Allen, *The Ancient Egyptian Pyramid Texts*. Atlanta: Society of Biblical Literature, 2005.
+- *Qur’an*. Arabic, seventh century CE. Translation: M. A. S. Abdel Haleem. Oxford: Oxford University Press, 2004. In the library: [Qur'an (early-manuscript selection)](/library/quran-woh/).
+- Rashi (Solomon ben Isaac). *Commentary on the Pentateuch*. Hebrew, eleventh century. Translation: M. Rosenbaum and A. M. Silbermann, *Pentateuch with Rashi’s Commentary*. London: Shapiro, Vallentine, 1929–1934.
+- *Rig Veda*. Sanskrit, second millennium BCE. Translations: Wendy Doniger, *The Rig Veda: An Anthology* (Harmondsworth: Penguin Books, 1981); Stephanie W. Jamison and Joel P. Brereton, *The Rigveda: The Earliest Religious Poetry of India*, 3 vols. (New York: Oxford University Press, 2014). In the library: [Rig Veda: four hymns](/library/rig-veda-selections-woh/).
+- Griffith, Ralph T. H., trans. *The Hymns of the Rigveda*. 2nd ed. 2 vols. Benares: E. J. Lazarus, 1896–1897.
+- *Samaritan Pentateuch*. Hebrew, last centuries BCE. Edition: Abraham Tal and Moshe Florentin, *The Pentateuch: The Samaritan Version and the Masoretic Version*. Tel Aviv: Haim Rubin Tel Aviv University Press, 2010.
+- *Samguk Yusa* (Memorabilia of the Three Kingdoms). Compiled by Iryeon. Classical Chinese, thirteenth century. In the library: [Samguk Yusa (Memorabilia of the Three Kingdoms)](/library/samguk-yusa-woh/).
+- *Śatapatha Brāhmaṇa*. Sanskrit, first half of the first millennium BCE. Translation: Julius Eggeling. 5 vols. Sacred Books of the East. Oxford: Clarendon Press, 1882–1900. In the library: [Śatapatha Brāhmaṇa: Manu and the Flood](/library/shatapatha-flood-woh/).
+- Saxo Grammaticus. *Gesta Danorum* (The History of the Danes). Latin, about 1200. Edition: Karsten Friis-Jensen, translated by Peter Fisher. 2 vols. Oxford: Clarendon Press, 2015.
+- *Sefer Yetzirah* (Book of Formation). Hebrew, first millennium CE. Edition: A. Peter Hayman, *Sefer Yeṣira*. Tübingen: Mohr Siebeck, 2004.
+- Seneca. *Natural Questions*. Latin, first century CE. Translation: Harry M. Hine. Chicago: University of Chicago Press, 2010.
+- *Septuagint*. Greek, third to first century BCE. Translation: Albert Pietersma and Benjamin G. Wright, eds., *A New English Translation of the Septuagint*. Second printing, with corrections. Oxford University Press, 2009. Daniel translated by R. Timothy McLay.
+- Pietersma, Albert, and Benjamin G. Wright, eds. *A New English Translation of the Septuagint*. Second printing, with corrections. Oxford University Press, 2009. Daniel translated by R. Timothy McLay.
+- *Shi’ur Qomah* (The Measure of the Stature). Hebrew and Aramaic, first millennium CE. Edition: Martin Samuel Cohen, *The Shi‘ur Qomah: Texts and Recensions*. Tübingen: Mohr Siebeck, 1985. In the library: [Shi'ur Qomah](/library/shiur-qomah-woh/).
+- Sima Qian. *Shiji* (Records of the Grand Historian), chapter 6. Chinese, about 90 BCE. Translations: Édouard Chavannes, *Les mémoires historiques de Se-ma Ts’ien*, vol. 2 (Paris: Ernest Leroux, 1897); Burton Watson, *Records of the Grand Historian: Qin Dynasty* (New York: Columbia University Press, 1993).
+- Snorri Sturluson. *The Prose Edda* and *Heimskringla*. Old Norse, thirteenth century. Translations: *Edda*, by Anthony Faulkes. London: Everyman, 1987. *Heimskringla*, by Alison Finlay and Anthony Faulkes. 3 vols. London: Viking Society for Northern Research, 2011–2015.
+- Strabo. *Geography*. Greek, early first century CE. Translation: Horace Leonard Jones. 8 vols. Loeb Classical Library. Cambridge, MA: Harvard University Press, 1917–1932.
+- *Sumerian King List*. Early second millennium BCE. Edition: Thorkild Jacobsen, *The Sumerian King List*. Chicago: University of Chicago Press, 1939. In the library: [The Sumerian King List](/library/sumerian-king-list-woh/).
+- Tacitus. *Annals*. Latin, about 116 CE. Translation: Alfred John Church and William Jackson Brodribb. London: Macmillan, 1876.
+- Tacitus. *Histories*. Latin, about 105 CE. Translation: Clifford H. Moore. 2 vols. Loeb Classical Library. Cambridge, MA: Harvard University Press, 1925–1931.
+- *Talmud, Babylonian*. Hebrew and Aramaic, about the sixth century CE. Translations: edited by Isidore Epstein (London: Soncino Press, 1935–1952); Adin Even-Israel Steinsaltz, *Koren Talmud Bavli: The Noé Edition*, 42 vols. (Jerusalem: Koren, 2012–2019).
+- Tatian. *Oratio ad Graecos* (Address to the Greeks). Greek, second century CE. Translation: J. E. Ryland, in *Ante-Nicene Fathers*, vol. 2. Buffalo: Christian Literature Publishing, 1885.
+- Tertullian. *De baptismo* (On Baptism). Latin, about 200 CE. Translation: S. Thelwall, in *Ante-Nicene Fathers*, vol. 3. Buffalo: Christian Literature Publishing, 1885.
+- Tertullian. *De cultu feminarum* (On the Apparel of Women). Latin, about 200 CE. Translation: S. Thelwall, in *Ante-Nicene Fathers*, vol. 4. Buffalo: Christian Literature Publishing, 1885.
+- *Thánh Ngôn Hiệp Tuyển* (Compilation of Divine Messages). Vol. 1. Vietnamese, 1928. In the library: [Compilation of Divine Messages, Volume One](/library/thanh-ngon-hiep-tuyen-woh/).
+- *Thomas, Gospel of*. Coptic, from a second-century Greek original. Translation: Thomas O. Lambdin, in *The Nag Hammadi Library in English*, edited by James M. Robinson. 3rd ed. San Francisco: Harper & Row, 1988. In the library: [The Gospel of Thomas](/library/gospel-of-thomas-woh/).
+- *Tobit, Book of*. Aramaic, third or second century BCE; complete in Greek. Commentary: Joseph A. Fitzmyer, *Tobit*. Berlin: de Gruyter, 2003. In the library: [Tobit](/library/tobit-woh/).
+- *Tosefta*, Sotah 13. Hebrew, about the third century CE. Translation: Jacob Neusner, *The Tosefta: Translated from the Hebrew, with a New Introduction*. 2 vols. Peabody, MA: Hendrickson, 2002.
+- *Udāna*. Pali. Translation: Thanissaro Bhikkhu. Access to Insight, 2012.
+- *Vendidad*. Avestan, first millennium BCE. Translation: James Darmesteter, *The Zend-Avesta*, part 1. Sacred Books of the East 4. Oxford: Clarendon Press, 1880; 2nd ed., 1895.
+- Virgil. *Eclogues*. Latin, about 40 BCE. Edition: R. A. B. Mynors, *P. Vergili Maronis Opera*. Oxford: Clarendon Press, 1969.
+- *Vishnu Purana*. Sanskrit. Translation: H. H. Wilson, *The Vishnu Purana: A System of Hindu Mythology and Tradition*. London: John Murray, 1840.
+- *Wisdom of Solomon*. Greek, first century BCE. Commentary: David Winston, *The Wisdom of Solomon*. Anchor Bible 43. Garden City, NY: Doubleday, 1979. In the library: [Wisdom of Solomon](/library/wisdom-of-solomon-woh/).
+- Xenophanes. Fragments. Greek, sixth to fifth century BCE. Edition: J. H. Lesher, *Xenophanes of Colophon: Fragments*. Toronto: University of Toronto Press, 1992.
+- Xenophon. *Anabasis*. Greek, fourth century BCE. Translation: H. G. Dakyns. Project Gutenberg, 1998.
+- *Zohar*. Aramaic, late thirteenth century. Edition: Daniel C. Matt et al., *The Zohar: Pritzker Edition*. 12 vols. Stanford: Stanford University Press, 2004–2017. In the library: [Zohar](/library/zohar-woh/).
+
+## Modern Works
+
+Everything cited, quoted or argued with, including works whose conclusions this Timeline does not share.
+
+- Acuña, M. H., et al. “Global Distribution of Crustal Magnetization Discovered by the Mars Global Surveyor MAG/ER Experiment.” *Science* 284 (1999): 790–793. [doi:10.1126/science.284.5415.790](https://doi.org/10.1126/science.284.5415.790)
+- Ager, Derek V. *The Nature of the Stratigraphical Record*. 2nd ed. London: Macmillan, 1981.
+- Ager, Derek V. *The New Catastrophism: The Importance of the Rare Event in Geological History*. Cambridge: Cambridge University Press, 1993.
+- Akahane, Hisatada, et al. “Experimental Study on Wood Silicification in the Stream of Hot Spring Water: Estimation of Rapidity and Mechanism of Silicification.” *Journal of the Geological Society of Japan* 105 (1999): 108–115. [doi:10.5575/geosoc.105.108](https://doi.org/10.5575/geosoc.105.108)
+- Albright, W. F. “The Archaeological Results of an Expedition to Moab and the Dead Sea.” *Bulletin of the American Schools of Oriental Research* 14 (1924): 2–12. [doi:10.2307/1355401](https://doi.org/10.2307/1355401)
+- Albright, W. F. “Abram the Hebrew: A New Archaeological Interpretation.” *Bulletin of the American Schools of Oriental Research* 163 (1961): 36–54. [doi:10.2307/1355773](https://doi.org/10.2307/1355773)
+- Allen, Richard Hinckley. *Star Names: Their Lore and Meaning*. Dover, 1963. First published as *Star-Names and Their Meanings* by G. E. Stechert in 1899.
+- Allwood, Abigail C., Malcolm R. Walter, Balz S. Kamber, Craig P. Marshall, and Ian W. Burch. “Stromatolite Reef from the Early Archaean Era of Australia.” *Nature* 441 (2006): 714–718. [doi:10.1038/nature04764](https://doi.org/10.1038/nature04764)
+- Alster, Bendt. “Dilmun, Bahrain, and the Alleged Paradise in Sumerian Myth and Literature.” In *Dilmun: New Studies in the Archaeology and Early History of Bahrain*, edited by Daniel T. Potts, 39–74. Berlin: Dietrich Reimer, 1983.
+- Alvarez, Luis W., Walter Alvarez, Frank Asaro, and Helen V. Michel. “Extraterrestrial Cause for the Cretaceous-Tertiary Extinction.” *Science* 208 (1980): 1095–1108. [doi:10.1126/science.208.4448.1095](https://doi.org/10.1126/science.208.4448.1095)
+- Ambraseys, Nicholas. *Earthquakes in the Mediterranean and Middle East: A Multidisciplinary Study of Seismicity up to 1900*. Cambridge: Cambridge University Press, 2009.
+- Amemiya, Chris T., et al. “The African Coelacanth Genome Provides Insights into Tetrapod Evolution.” *Nature* 496 (2013): 311–316. [doi:10.1038/nature12027](https://doi.org/10.1038/nature12027)
+- An, Bo, et al. “Physical and Biological Regulation of Neuron Regenerative Growth and Network Formation on Recombinant Dragline Silks.” *Biomaterials* 48 (2015): 137–146. [doi:10.1016/j.biomaterials.2015.01.044](https://doi.org/10.1016/j.biomaterials.2015.01.044)
+- Annus, Amar. “On the Origin of Watchers: A Comparative Study of the Antediluvian Wisdom in Mesopotamian and Jewish Traditions.” *Journal for the Study of the Pseudepigrapha* 19, no. 4 (2010): 277–320. [doi:10.1177/0951820710373978](https://doi.org/10.1177/0951820710373978)
+- *The Antarctic Treaty*. Signed at Washington, December 1, 1959.
+- Archi, Alfonso. “Further Concerning Ebla and the Bible.” *Biblical Archaeologist* 44 (1981): 145–154. [doi:10.2307/3209605](https://doi.org/10.2307/3209605)
+- Arienzo, Monica M., et al. “A Method for Continuous ²³⁹Pu Determinations in Arctic and Antarctic Ice Cores.” *Environmental Science & Technology* 50 (2016): 7066–7073. [doi:10.1021/acs.est.6b01108](https://doi.org/10.1021/acs.est.6b01108)
+- Avery, Oswald T., Colin M. MacLeod, and Maclyn McCarty. “Studies on the Chemical Nature of the Substance Inducing Transformation of Pneumococcal Types.” *Journal of Experimental Medicine* 79 (1944): 137–158. [doi:10.1084/jem.79.2.137](https://doi.org/10.1084/jem.79.2.137)
+- Ayala, Francisco J. “Science, Evolution, and Creationism.” *Proceedings of the National Academy of Sciences* 105 (2008): 3–4. [doi:10.1073/pnas.0711608105](https://doi.org/10.1073/pnas.0711608105)
+- Azevedo, Frederico A. C., et al. “Equal Numbers of Neuronal and Nonneuronal Cells Make the Human Brain an Isometrically Scaled-Up Primate Brain.” *Journal of Comparative Neurology* 513 (2009): 532–541. [doi:10.1002/cne.21974](https://doi.org/10.1002/cne.21974)
+- Babcock, R. C., et al. “Synchronous Spawnings of 105 Scleractinian Coral Species on the Great Barrier Reef.” *Marine Biology* 90 (1986): 379–394. [doi:10.1007/BF00428562](https://doi.org/10.1007/BF00428562)
+- Bacon, Francis. *Instauratio magna*. London: John Bill, 1620. Its engraved title page carries Daniel 12:4 in Latin.
+- Bada, Jeffrey L., Xueyun S. Wang, and Henry Hamilton. “Preservation of Key Biomolecules in the Fossil Record: Current Knowledge and Future Challenges.” *Philosophical Transactions of the Royal Society B* 354 (1999): 77–87. [doi:10.1098/rstb.1999.0361](https://doi.org/10.1098/rstb.1999.0361)
+- Baker, Victor R. “The Spokane Flood Debates: Historical Background and Philosophical Perspective.” *Geological Society, London, Special Publications* 301 (2008): 33–50. [doi:10.1144/SP301.3](https://doi.org/10.1144/SP301.3)
+- Baker, Victor R., and Dag Nummedal, eds. *The Channeled Scabland: A Guide to the Geomorphology of the Columbia Basin, Washington*. Washington, DC: National Aeronautics and Space Administration, 1978.
+- Ball, Philip. *How Life Works: A User’s Guide to the New Biology*. Chicago: University of Chicago Press, 2023.
+- Ball, John A. “The Zoo Hypothesis.” *Icarus* 19 (1973): 347–349. [doi:10.1016/0019-1035(73)90111-5](https://doi.org/10.1016/0019-1035(73)90111-5)
+- Barber, D. C., et al. “Forcing of the Cold Event of 8,200 Years Ago by Catastrophic Drainage of Laurentide Lakes.” *Nature* 400 (1999): 344–348. [doi:10.1038/22504](https://doi.org/10.1038/22504)
+- Barbi, Elisabetta, et al. “The Plateau of Human Mortality: Demography of Longevity Pioneers.” *Science* 360 (2018): 1459–1461. [doi:10.1126/science.aat3119](https://doi.org/10.1126/science.aat3119)
+- Barbujani, Guido, Arianna Magagni, Eric Minch, and L. Luca Cavalli-Sforza. “An Apportionment of Human DNA Diversity.” *Proceedings of the National Academy of Sciences* 94 (1997): 4516–4519. [doi:10.1073/pnas.94.9.4516](https://doi.org/10.1073/pnas.94.9.4516)
+- Barger, Laura K., et al. “Learning to Live on a Mars Day: Fatigue Countermeasures during the Phoenix Mars Lander Mission.” *Sleep* 35 (2012): 1423–1435. [doi:10.5665/sleep.2128](https://doi.org/10.5665/sleep.2128)
+- Barr, James. *The Garden of Eden and the Hope of Immortality*. Minneapolis: Fortress Press, 1993.
+- Bartov, Y., Mordechai Stein, Yehouda Enzel, Amotz Agnon, and Ze’ev Reches. “Lake Levels and Sequence Stratigraphy of Lake Lisan, the Late Pleistocene Precursor of the Dead Sea.” *Quaternary Research* 57 (2002): 9–21. [doi:10.1006/qres.2001.2284](https://doi.org/10.1006/qres.2001.2284)
+- Bauval, Robert, and Adrian Gilbert. *The Orion Mystery: Unlocking the Secrets of the Pyramids*. London: Heinemann, 1994.
+- Bayliss, Alex, et al. “Getting to the Bottom of It All: A Bayesian Approach to Dating the Start of Çatalhöyük.” *Journal of World Prehistory* 28 (2015): 1–26. [doi:10.1007/s10963-015-9083-7](https://doi.org/10.1007/s10963-015-9083-7)
+- Bechtel, Lyn M. “Genesis 2.4b–3.24: A Myth about Human Maturation.” *Journal for the Study of the Old Testament* 20, no. 67 (1995): 3–26. [doi:10.1177/030908929502006701](https://doi.org/10.1177/030908929502006701)
+- Becking, Bob, and Marjo C. A. Korpel. “To Create, to Separate or to Construct: An Alternative for a Recent Proposal as to the Interpretation of ברא in Gen 1:1–2:4a.” *Journal of Hebrew Scriptures* 10 (2010): article 3. [doi:10.5508/jhs.2010.v10.a3](https://doi.org/10.5508/jhs.2010.v10.a3)
+- Bédécarrats, Alexis, et al. “RNA from Trained *Aplysia* Can Induce an Epigenetic Engram for Long-Term Sensitization in Untrained *Aplysia*.” *eNeuro* 5, no. 3 (2018): ENEURO.0038-18.2018. [doi:10.1523/ENEURO.0038-18.2018](https://doi.org/10.1523/ENEURO.0038-18.2018)
+- Bekker, Andrey, et al. “Iron Formation: The Sedimentary Product of a Complex Interplay among Mantle, Tectonic, Oceanic, and Biospheric Processes.” *Economic Geology* 105 (2010): 467–508. [doi:10.2113/gsecongeo.105.3.467](https://doi.org/10.2113/gsecongeo.105.3.467)
+- Belcher, Claire M., et al. “Baseline Intrinsic Flammability of Earth’s Ecosystems Estimated from Paleoatmospheric Oxygen over the Past 350 Million Years.” *Proceedings of the National Academy of Sciences* 107 (2010): 22448–22453. [doi:10.1073/pnas.1011974107](https://doi.org/10.1073/pnas.1011974107)
+- Belmonte, Juan Antonio. “On the Orientation of Old Kingdom Egyptian Pyramids.” *Archaeoastronomy* 26, supplement to *Journal for the History of Astronomy* 32 (2001): S1–S20. [doi:10.1177/002182860103202601](https://doi.org/10.1177/002182860103202601)
+- Benirschke, Kurt, Lydia E. Brownhill, and Margaret M. Beath. “Somatic Chromosomes of the Horse, the Donkey and Their Hybrids, the Mule and the Hinny.” *Journal of Reproduction and Fertility* 4 (1962): 319–326. [doi:10.1530/jrf.0.0040319](https://doi.org/10.1530/jrf.0.0040319)
+- Bennett, Matthew R., et al. “Evidence of Humans in North America during the Last Glacial Maximum.” *Science* 373 (2021): 1528–1531. [doi:10.1126/science.abg7586](https://doi.org/10.1126/science.abg7586)
+- Berg, Paul, David Baltimore, Sydney Brenner, Richard O. Roblin III, and Maxine F. Singer. “Summary Statement of the Asilomar Conference on Recombinant DNA Molecules.” *Proceedings of the National Academy of Sciences* 72 (1975): 1981–1984. [doi:10.1073/pnas.72.6.1981](https://doi.org/10.1073/pnas.72.6.1981)
+- Berg, Paul. “Asilomar 1975: DNA Modification Secured.” *Nature* 455 (2008): 290–291. [doi:10.1038/455290a](https://doi.org/10.1038/455290a)
+- Bertazzo, Sergio, et al. “Fibres and Cellular Structures Preserved in 75-Million-Year-Old Dinosaur Specimens.” *Nature Communications* 6 (2015): 7352. [doi:10.1038/ncomms8352](https://doi.org/10.1038/ncomms8352)
+- Birch, Thomas, Thilo Rehren, and Ernst Pernicka. “The Metallic Finds from Çatalhöyük: A Review and Preliminary New Work.” Chap. 17 in *Substantive Technologies at Çatalhöyük: Reports from the 2000–2008 Seasons*, edited by Ian Hodder. London: British Institute at Ankara; Los Angeles: Cotsen Institute of Archaeology, 2013.
+- Birrell, Anne. *Chinese Mythology: An Introduction*. Baltimore: Johns Hopkins University Press, 1993.
+- Bishop, Tom, Alexandra V. Turchyn, and Orit Sivan. “Fire and Brimstone: The Microbially Mediated Formation of Elemental Sulfur Nodules from an Isotope and Major Element Study in the Paleo-Dead Sea.” *PLoS ONE* 8, no. 10 (2013): e75883. [doi:10.1371/journal.pone.0075883](https://doi.org/10.1371/journal.pone.0075883)
+- Blackiston, Douglas, et al. “A Cellular Platform for the Development of Synthetic Living Machines.” *Science Robotics* 6 (2021): eabf1571. [doi:10.1126/scirobotics.abf1571](https://doi.org/10.1126/scirobotics.abf1571)
+- Blumrich, Josef F. *The Spaceships of Ezekiel*. New York: Bantam, 1974. First published as *Da tat sich der Himmel auf*. Düsseldorf: Econ, 1973.
+- Boag, Peter T., and Peter R. Grant. “Intense Natural Selection in a Population of Darwin’s Finches (Geospizinae) in the Galápagos.” *Science* 214 (1981): 82–85. [doi:10.1126/science.214.4516.82](https://doi.org/10.1126/science.214.4516.82)
+- Bodenheimer, F. S. “The Manna of Sinai.” *The Biblical Archaeologist* 10, no. 1 (1947): 2–6. [doi:10.2307/3209227](https://doi.org/10.2307/3209227)
+- Boë, Louis-Jean, et al. “Which Way to the Dawn of Speech? Reanalyzing Half a Century of Debates and Data in Light of Speech Science.” *Science Advances* 5, no. 12 (2019): eaaw3916. [doi:10.1126/sciadv.aaw3916](https://doi.org/10.1126/sciadv.aaw3916)
+- Bogin, Barry. “Evolutionary Hypotheses for Human Childhood.” *American Journal of Physical Anthropology* 104, suppl. 25 (1997): 63–89. [doi:10.1002/(SICI)1096-8644(1997)25+<63::AID-AJPA3>3.0.CO;2-8](https://doi.org/10.1002/(SICI)1096-8644(1997)25+<63::AID-AJPA3>3.0.CO;2-8)
+- Bogue, Scott W., and Jonathan M. G. Glen. “Very Rapid Geomagnetic Field Change Recorded by the Partial Remagnetization of a Lava Flow.” *Geophysical Research Letters* 37, no. 21 (2010). [doi:10.1029/2010GL044286](https://doi.org/10.1029/2010GL044286)
+- Bollongino, Ruth, Joachim Burger, Adam Powell, Marjan Mashkour, Jean-Denis Vigne, and Mark G. Thomas. “Modern Taurine Cattle Descended from Small Number of Near-Eastern Founders.” *Molecular Biology and Evolution* 29, no. 9 (2012): 2101–2104. [doi:10.1093/molbev/mss092](https://doi.org/10.1093/molbev/mss092)
+- Bondevik, Stein, et al. “Contamination of 8.2 ka Cold Climate Records by the Storegga Tsunami in the Nordic Seas.” *Nature Communications* 15 (2024): 2904. [doi:10.1038/s41467-024-47347-9](https://doi.org/10.1038/s41467-024-47347-9)
+- Bondevik, Stein, et al. “Record-Breaking Height for 8000-Year-Old Tsunami in the North Atlantic.” *Eos* 84, no. 31 (2003): 289–293. [doi:10.1029/2003EO310001](https://doi.org/10.1029/2003EO310001)
+- Bookman (Ken-Tor), Revital, Yehouda Enzel, Amotz Agnon, and Mordechai Stein. “Late Holocene Lake Levels of the Dead Sea.” *Geological Society of America Bulletin* 116 (2004): 555–571. [doi:10.1130/B25286.1](https://doi.org/10.1130/B25286.1)
+- Bosch, F., et al. “Observation of Bound-State β⁻ Decay of Fully Ionized ¹⁸⁷Re: ¹⁸⁷Re–¹⁸⁷Os Cosmochronometry.” *Physical Review Letters* 77 (1996): 5190–5193. [doi:10.1103/PhysRevLett.77.5190](https://doi.org/10.1103/PhysRevLett.77.5190)
+- Boslough, Mark, and Andy Bruno. “Misunderstandings about the Tunguska Event, Shock Wave Physics, and Airbursts Have Resulted in Misinterpretations of Evidence at Tall el-Hammam.” *Scientific Reports* 15 (2025): 13869. [doi:10.1038/s41598-025-98362-9](https://doi.org/10.1038/s41598-025-98362-9)
+- Bostrom, Nick. “Are You Living in a Computer Simulation?” *Philosophical Quarterly* 53, no. 211 (2003): 243–255. [doi:10.1111/1467-9213.00309](https://doi.org/10.1111/1467-9213.00309)
+- Bosworth, William, Paolo Montagna, Edwige Pons-Branchu, Najeeb Rasul, and Marco Taviani. “Seismic Hazards Implications of Uplifted Pleistocene Coral Terraces in the Gulf of Aqaba.” *Scientific Reports* 7 (2017): 38. [doi:10.1038/s41598-017-00074-2](https://doi.org/10.1038/s41598-017-00074-2)
+- Breakthrough Initiatives. *Breakthrough Starshot*. Research program announced in 2016. breakthroughinitiatives.org.
+- Breasted, James Henry. “The Earliest Occurrence of the Name of Abram.” *American Journal of Semitic Languages and Literatures* 21, no. 1 (1904): 22–36. [doi:10.1086/369524](https://doi.org/10.1086/369524)
+- Breasted, James Henry. “The Philosophy of a Memphite Priest.” *Zeitschrift für ägyptische Sprache und Altertumskunde* 39 (1901): 39–54.
+- Brehm, Nicolas, et al. “Tree-Rings Reveal Two Strong Solar Proton Events in 7176 and 5259 BCE.” *Nature Communications* 13 (2022): 1196. [doi:10.1038/s41467-022-28804-9](https://doi.org/10.1038/s41467-022-28804-9)
+- Brennan, Jason. *Against Democracy*. Princeton: Princeton University Press, 2016.
+- Bretz, J Harlen. “The Channeled Scablands of the Columbia Plateau.” *Journal of Geology* 31 (1923): 617–649. [doi:10.1086/623053](https://doi.org/10.1086/623053)
+- Briggs, Derek E. G. “The Cambrian Explosion.” *Current Biology* 25, no. 19 (2015): R864–R868. [doi:10.1016/j.cub.2015.04.047](https://doi.org/10.1016/j.cub.2015.04.047)
+- Britton, John P. “Studies in Babylonian Lunar Theory: Part III. The Introduction of the Uniform Zodiac.” *Archive for History of Exact Sciences* 64, no. 6 (2010): 617–663. [doi:10.1007/s00407-010-0064-z](https://doi.org/10.1007/s00407-010-0064-z)
+- Broecker, Wallace S., et al. “Routing of Meltwater from the Laurentide Ice Sheet during the Younger Dryas Cold Episode.” *Nature* 341 (1989): 318–321. [doi:10.1038/341318a0](https://doi.org/10.1038/341318a0)
+- Bronk Ramsey, Christopher, et al. “A Complete Terrestrial Radiocarbon Record for 11.2 to 52.8 kyr B.P.” *Science* 338 (2012): 370–374. [doi:10.1126/science.1226660](https://doi.org/10.1126/science.1226660)
+- Bronk Ramsey, Christopher, et al. “Reanalysis of the Atmospheric Radiocarbon Calibration Record from Lake Suigetsu, Japan.” *Radiocarbon* 62 (2020): 989–999. [doi:10.1017/RDC.2020.18](https://doi.org/10.1017/RDC.2020.18)
+- Brown, Francis, S. R. Driver, and Charles A. Briggs. *A Hebrew and English Lexicon of the Old Testament*. Oxford: Clarendon Press, 1906.
+- Bruins, Hendrik J., and Johannes van der Plicht. “Tell es-Sultan (Jericho): Radiocarbon Results of Short-Lived Cereal and Multiyear Charcoal Samples from the End of the Middle Bronze Age.” *Radiocarbon* 37, no. 2 (1995): 213–220. [doi:10.1017/S0033822200030666](https://doi.org/10.1017/S0033822200030666)
+- Brundrett, Mark C., and Leho Tedersoo. “Evolutionary History of Mycorrhizal Symbioses and Global Host Plant Diversity.” *New Phytologist* 220 (2018): 1108–1115. [doi:10.1111/nph.14976](https://doi.org/10.1111/nph.14976)
+- Bruno, Giordano. *De l’infinito, universo e mondi* (On the Infinite Universe and Worlds). 1584.
+- Brusatte, Stephen L., Jingmai K. O’Connor, and Erich D. Jarvis. “The Origin and Diversification of Birds.” *Current Biology* 25, no. 19 (2015): R888–R898. [doi:10.1016/j.cub.2015.08.003](https://doi.org/10.1016/j.cub.2015.08.003)
+- Brusatte, Steve. *The Rise and Fall of the Dinosaurs: A New History of a Lost World*. New York: William Morrow, 2018.
+- Bryc, Katarzyna, et al. “The Genetic Ancestry of African Americans, Latinos, and European Americans across the United States.” *American Journal of Human Genetics* 96 (2015): 37–53. [doi:10.1016/j.ajhg.2014.11.010](https://doi.org/10.1016/j.ajhg.2014.11.010)
+- Bryson, Steve, et al. “The Occurrence of Rocky Habitable-Zone Planets around Solar-Like Stars from Kepler Data.” *Astronomical Journal* 161 (2021): 36. [doi:10.3847/1538-3881/abc418](https://doi.org/10.3847/1538-3881/abc418)
+- Buckley, Mike, et al. “Comment on ‘Protein Sequences from Mastodon and *Tyrannosaurus rex* Revealed by Mass Spectrometry.’” *Science* 319 (2008): 33. [doi:10.1126/science.1147046](https://doi.org/10.1126/science.1147046)
+- Budge, E. A. Wallis. *The Rise and Progress of Assyriology*. London: Martin Hopkinson, 1925.
+- Budge, E. A. Wallis. *Legends of the Gods: The Egyptian Texts, Edited with Translations*. London: Kegan Paul, Trench, Trübner, 1912.
+- Bulletin of the Atomic Scientists. “2026 Doomsday Clock Statement.” January 27, 2026. thebulletin.org.
+- Bunch, Ted E., et al. “A Tunguska Sized Airburst Destroyed Tall el-Hammam a Middle Bronze Age City in the Jordan Valley near the Dead Sea.” *Scientific Reports* 11 (2021): 18632. Retracted by the journal in April 2025. [doi:10.1038/s41598-021-97778-3](https://doi.org/10.1038/s41598-021-97778-3)
+- Burnet, John. *Early Greek Philosophy*. 3rd ed. London: A. & C. Black, 1920.
+- Butrica, Andrew J. *To See the Unseen: A History of Planetary Radar Astronomy*. NASA SP-4218. Washington, DC: NASA History Office, 1996.
+- Cai, Yupeng, et al. “Mutagenesis of *GmFT2a* and *GmFT5a* Mediated by CRISPR/Cas9 Contributes for Expanding the Regional Adaptability of Soybean.” *Plant Biotechnology Journal* 18 (2020): 298–309. [doi:10.1111/pbi.13199](https://doi.org/10.1111/pbi.13199)
+- Campion, Nicholas. *Astrology and Popular Religion in the Modern West: Prophecy, Cosmology and the New Age Movement*. Farnham: Ashgate, 2012.
+- Campion, Nicholas. *The Book of World Horoscopes*. Bristol: Cinnabar Books, 1999.
+- Campion, Nicholas. *The Great Year: Astrology, Millenarianism and History in the Western Tradition*. London: Arkana, 1994.
+- Cann, Rebecca L., Mark Stoneking, and Allan C. Wilson. “Mitochondrial DNA and Human Evolution.” *Nature* 325 (1987): 31–36. [doi:10.1038/325031a0](https://doi.org/10.1038/325031a0)
+- Capitaine, N., P. T. Wallace, and J. Chapront. “Expressions for IAU 2000 Precession Quantities.” *Astronomy & Astrophysics* 412 (2003): 567–586. [doi:10.1051/0004-6361:20031539](https://doi.org/10.1051/0004-6361:20031539)
+- Carballido, José L., et al. “A New Giant Titanosaur Sheds Light on Body Mass Evolution among Sauropod Dinosaurs.” *Proceedings of the Royal Society B* 284 (2017): 20171219. [doi:10.1098/rspb.2017.1219](https://doi.org/10.1098/rspb.2017.1219)
+- Caspers, H. “Spawning Periodicity and Habitat of the Palolo Worm *Eunice viridis* (Polychaeta: Eunicidae) in the Samoan Islands.” *Marine Biology* 79 (1984): 229–236. [doi:10.1007/BF00393254](https://doi.org/10.1007/BF00393254)
+- Catling, David C., and Kevin J. Zahnle. “The Archean Atmosphere.” *Science Advances* 6, no. 9 (2020): eaax1420. [doi:10.1126/sciadv.aax1420](https://doi.org/10.1126/sciadv.aax1420)
+- Center for AI Safety. “Statement on AI Risk.” May 30, 2023. safe.ai.
+- Charles, R. H. *The Book of Jubilees, or the Little Genesis*. London: Adam and Charles Black, 1902.
+- Charles, R. H., ed. *The Apocrypha and Pseudepigrapha of the Old Testament*. Oxford: Clarendon Press, 1913.
+- Charles, R. H. *A Critical and Exegetical Commentary on the Revelation of St. John*. 2 vols. Edinburgh: T. & T. Clark, 1920.
+- Charrier, Cécile, et al. “Inhibition of *SRGAP2* Function by Its Human-Specific Paralogs Induces Neoteny during Spine Maturation.” *Cell* 149 (2012): 923–935. [doi:10.1016/j.cell.2012.03.034](https://doi.org/10.1016/j.cell.2012.03.034)
+- Chaussy, C., W. Brendel, and E. Schmiedt. “Extracorporeally Induced Destruction of Kidney Stones by Shock Waves.” *The Lancet* 316, no. 8207 (1980): 1265–1268. [doi:10.1016/S0140-6736(80)92335-1](https://doi.org/10.1016/S0140-6736(80)92335-1)
+- Chen, Pei-ji, Zhi-ming Dong, and Shuo-nan Zhen. “An Exceptionally Well-Preserved Theropod Dinosaur from the Yixian Formation of China.” *Nature* 391 (1998): 147–152. [doi:10.1038/34356](https://doi.org/10.1038/34356)
+- Childe, V. Gordon. “The Urban Revolution.” *Town Planning Review* 21, no. 1 (1950): 3–17.
+- Chimpanzee Sequencing and Analysis Consortium. “Initial Sequence of the Chimpanzee Genome and Comparison with the Human Genome.” *Nature* 437 (2005): 69–87. [doi:10.1038/nature04072](https://doi.org/10.1038/nature04072)
+- Chryssides, George D. “Scientific Creationism: A Study of the Raëlian Church.” In *UFO Religions*, edited by Christopher Partridge, 45–61. London: Routledge, 2003.
+- Claiborne, Lily L., et al. “Zircon Reveals Protracted Magma Storage and Recycling beneath Mount St. Helens.” *Geology* 38, no. 11 (2010): 1011–1014. [doi:10.1130/G31285.1](https://doi.org/10.1130/G31285.1)
+- Clapp, Frederick G. “The Site of Sodom and Gomorrah.” *American Journal of Archaeology* 40 (1936): 323–344. [doi:10.2307/498693](https://doi.org/10.2307/498693)
+- Clare, Lee. “Göbekli Tepe, Turkey: A Brief Summary of Research at a New World Heritage Site (2015–2019).” *e-Forschungsberichte des DAI* 2020, no. 2: 81–88. [doi:10.34780/efb.v0i2.1012](https://doi.org/10.34780/efb.v0i2.1012)
+- Clarke, Arthur C. *Profiles of the Future: An Inquiry into the Limits of the Possible*. London: Victor Gollancz, 1962. Rev. ed. New York: Harper & Row, 1973.
+- Clarke, Garry K. C., Andrew B. G. Bush, and John W. M. Bush. “Freshwater Discharge, Sediment Transport, and Modeled Climate Impacts of the Final Drainage of Glacial Lake Agassiz.” *Journal of Climate* 22 (2009): 2161–2180. [doi:10.1175/2008JCLI2439.1](https://doi.org/10.1175/2008JCLI2439.1)
+- Coe, Robert S., Nicholas A. Jarboe, Maxime Le Goff, and Nikolai Petersen. “Demise of the Rapid-Field-Change Hypothesis at Steens Mountain: The Crucial Role of Continuous Thermal Demagnetization.” *Earth and Planetary Science Letters* 400 (2014): 302–312. [doi:10.1016/j.epsl.2014.05.036](https://doi.org/10.1016/j.epsl.2014.05.036)
+- Cohen, Joel E., and David Tilman. “Biosphere 2 and Biodiversity: The Lessons So Far.” *Science* 274 (1996): 1150–1151. [doi:10.1126/science.274.5290.1150](https://doi.org/10.1126/science.274.5290.1150)
+- Cohen, Stanley N., Annie C. Y. Chang, Herbert W. Boyer, and Robert B. Helling. “Construction of Biologically Functional Bacterial Plasmids In Vitro.” *Proceedings of the National Academy of Sciences* 70 (1973): 3240–3244. [doi:10.1073/pnas.70.11.3240](https://doi.org/10.1073/pnas.70.11.3240)
+- Collins, John J. *The Dead Sea Scrolls: A Biography*. Lives of Great Religious Books. Princeton: Princeton University Press, 2013.
+- Conway Morris, Simon, and Jean-Bernard Caron. “*Pikaia gracilens* Walcott, a Stem-Group Chordate from the Middle Cambrian of British Columbia.” *Biological Reviews* 87 (2012): 480–512. [doi:10.1111/j.1469-185X.2012.00220.x](https://doi.org/10.1111/j.1469-185X.2012.00220.x)
+- Cooper, Helene, Ralph Blumenthal, and Leslie Kean. “Glowing Auras and ‘Black Money’: The Pentagon’s Mysterious U.F.O. Program.” *New York Times*, December 16, 2017.
+- Cousins, Trevor, and Arun Durvasula. “Insufficient Evidence for a Severe Bottleneck in Humans during the Early to Middle Pleistocene Transition.” *Molecular Biology and Evolution* 42, no. 2 (2025): msaf041. [doi:10.1093/molbev/msaf041](https://doi.org/10.1093/molbev/msaf041)
+- Crichton, Michael. *Jurassic Park*. New York: Knopf, 1990.
+- Crick, Francis. *Life Itself: Its Origin and Nature*. New York: Simon & Schuster, 1981.
+- Crick, F. H. C., and L. E. Orgel. “Directed Panspermia.” *Icarus* 19 (1973): 341–346. [doi:10.1016/0019-1035(73)90110-3](https://doi.org/10.1016/0019-1035(73)90110-3)
+- Crone, Patricia, and Michael Cook. *Hagarism: The Making of the Islamic World*. Cambridge: Cambridge University Press, 1977.
+- Cummings, Ray. *The Girl in the Golden Atom*. New York: Harper, 1923.
+- Cuvier, Georges. *Essay on the Theory of the Earth*. Translated by Robert Kerr, with mineralogical notes by Robert Jameson. Edinburgh: William Blackwood, 1813.
+- Cyranoski, David. “What CRISPR-Baby Prison Sentences Mean for Research.” *Nature* 577 (2020): 154–155. [doi:10.1038/d41586-020-00001-y](https://doi.org/10.1038/d41586-020-00001-y)
+- Dahm, Ralf. “Friedrich Miescher and the Discovery of DNA.” *Developmental Biology* 278, no. 2 (2005): 274–288. [doi:10.1016/j.ydbio.2004.11.028](https://doi.org/10.1016/j.ydbio.2004.11.028)
+- Dalley, Stephanie. *Myths from Mesopotamia: Creation, the Flood, Gilgamesh, and Others*. Oxford: Oxford University Press, 1989.
+- Dalrymple, G. Brent. “The Age of the Earth in the Twentieth Century: A Problem (Mostly) Solved.” *Geological Society, London, Special Publications* 190 (2001): 205–221. [doi:10.1144/GSL.SP.2001.190.01.14](https://doi.org/10.1144/GSL.SP.2001.190.01.14)
+- Dalrymple, G. Brent. “⁴⁰Ar/³⁶Ar Analyses of Historic Lava Flows.” *Earth and Planetary Science Letters* 6, no. 1 (1969): 47–55. [doi:10.1016/0012-821X(69)90160-5](https://doi.org/10.1016/0012-821X(69)90160-5)
+- Dalrymple, G. Brent. “How Old Is the Earth? A Reply to ‘Scientific’ Creationism.” In *Evolutionists Confront Creationists*, edited by Frank Awbrey and William M. Thwaites, 66–131. Proceedings of the 63rd Annual Meeting of the Pacific Division, American Association for the Advancement of Science, vol. 1, part 3. San Francisco, 1984.
+- Dalrymple, G. Brent. “Radiometric Dating Does Work!” *Reports of the National Center for Science Education* 20, no. 3 (2000): 14–19.
+- Damour, Thibault, and Freeman Dyson. “The Oklo Bound on the Time Variation of the Fine-Structure Constant Revisited.” *Nuclear Physics B* 480 (1996): 37–54. [doi:10.1016/S0550-3213(96)00467-1](https://doi.org/10.1016/S0550-3213(96)00467-1)
+- Däniken, Erich von. *Erinnerungen an die Zukunft*. Düsseldorf: Econ, 1968. In English: *Chariots of the Gods?* London: Souvenir Press, 1969.
+- Darwin, Charles. *The Autobiography of Charles Darwin, 1809–1882*. Edited by Nora Barlow. London: Collins, 1958.
+- Darwin, Charles. *The Descent of Man, and Selection in Relation to Sex*. 2 vols. London: John Murray, 1871.
+- Darwin, Charles. *The Formation of Vegetable Mould, through the Action of Worms, with Observations on Their Habits*. London: John Murray, 1881.
+- Darwin, Charles. *On the Origin of Species by Means of Natural Selection*. London: John Murray, 1859.
+- Davis, George A., Jr. “The So-Called Royal Stars of Persia.” *Popular Astronomy* 53 (1945): 149–159.
+- Day, John. *God’s Conflict with the Dragon and the Sea: Echoes of a Canaanite Myth in the Old Testament*. Cambridge: Cambridge University Press, 1985.
+- Day, Peggy L. *An Adversary in Heaven: śāṭān in the Hebrew Bible*. Atlanta: Scholars Press, 1988.
+- Deng, Yun, Rasmus Nielsen, and Yun S. Song. “A Previously Reported Bottleneck in Human Ancestry 900 kya Is Likely a Statistical Artifact.” *Genetics* 229, no. 1 (2024): iyae192. [doi:10.1093/genetics/iyae192](https://doi.org/10.1093/genetics/iyae192)
+- Dennis, Megan Y., et al. “Evolution of Human-Specific Neural *SRGAP2* Genes by Incomplete Segmental Duplication.” *Cell* 149 (2012): 912–922. [doi:10.1016/j.cell.2012.03.033](https://doi.org/10.1016/j.cell.2012.03.033)
+- DePalma, Robert A., et al. “A Seismically Induced Onshore Surge Deposit at the KPg Boundary, North Dakota.” *Proceedings of the National Academy of Sciences* 116 (2019): 8190–8199. [doi:10.1073/pnas.1817407116](https://doi.org/10.1073/pnas.1817407116)
+- Deutsch, A., et al. “The Impact-Flood Connection: Does It Exist?” *Terra Nova* 6 (1994): 644–650. [doi:10.1111/j.1365-3121.1994.tb00532.x](https://doi.org/10.1111/j.1365-3121.1994.tb00532.x)
+- Diamond, Jared. *Guns, Germs, and Steel: The Fates of Human Societies*. New York: W. W. Norton, 1997.
+- Dietrich, Oliver, et al. “The Role of Cult and Feasting in the Emergence of Neolithic Communities: New Evidence from Göbekli Tepe, South-Eastern Turkey.” *Antiquity* 86 (2012): 674–695. [doi:10.1017/S0003598X00047840](https://doi.org/10.1017/S0003598X00047840)
+- Djokic, Tara, et al. “Earliest Signs of Life on Land Preserved in ca. 3.5 Ga Hot Spring Deposits.” *Nature Communications* 8 (2017): 15263. [doi:10.1038/ncomms15263](https://doi.org/10.1038/ncomms15263)
+- Dodson, Aidan. “Rituals Related to Animal Cults.” In *UCLA Encyclopedia of Egyptology*, edited by Jacco Dieleman and Willeke Wendrich. Los Angeles: University of California, 2009. https://escholarship.org/uc/item/6wk541n0.
+- Donahue, Jack. “Hydrologic and Topographic Change during and after Early Bronze Occupation at Bab edh-Dhra and Numeira.” In *Studies in the History and Archaeology of Jordan* 2, 131–139. Amman: Department of Antiquities, 1985.
+- Dong, Xiao, Brandon Milholland, and Jan Vijg. “Evidence for a Limit to Human Lifespan.” *Nature* 538 (2016): 257–259. [doi:10.1038/nature19793](https://doi.org/10.1038/nature19793)
+- Dorkenwald, Sven, et al. “Neuronal Wiring Diagram of an Adult Brain.” *Nature* 634 (2024): 124–138. [doi:10.1038/s41586-024-07558-y](https://doi.org/10.1038/s41586-024-07558-y)
+- Dostoevsky, Fyodor. *The Brothers Karamazov*. Russian, 1879–1880.
+- Doswald-Beck, Louise. “New Protocol on Blinding Laser Weapons.” *International Review of the Red Cross* 36, no. 312 (1996): 272–299. [doi:10.1017/S0020860400089889](https://doi.org/10.1017/S0020860400089889)
+- Drews, Carl, and Weiqing Han. “Dynamics of Wind Setdown at Suez and the Eastern Nile Delta.” *PLoS ONE* 5, no. 8 (2010): e12481. [doi:10.1371/journal.pone.0012481](https://doi.org/10.1371/journal.pone.0012481)
+- Dupuis, Charles-François. *Origine de tous les cultes, ou Religion universelle*. Paris: H. Agasse, an III [1795].
+- During, Melanie A. D., et al. “The Mesozoic Terminated in Boreal Spring.” *Nature* 603 (2022): 91–94. [doi:10.1038/s41586-022-04446-1](https://doi.org/10.1038/s41586-022-04446-1)
+- Einstein, Albert. Telegram for the Emergency Committee of Atomic Scientists, 23 May 1946. Quoted in “Atomic Education Urged by Einstein.” *New York Times*, 25 May 1946.
+- Einstein, Albert. “Zur Elektrodynamik bewegter Körper.” *Annalen der Physik* 17 (1905): 891–921. In English: “On the Electrodynamics of Moving Bodies,” in *The Principle of Relativity*. London: Methuen, 1923. [doi:10.1002/andp.19053221004](https://doi.org/10.1002/andp.19053221004)
+- Ekeland, Ivar. *Mathematics and the Unexpected*. Chicago: University of Chicago Press, 1988.
+- Elliott, Douglas C., et al. “Process Development for Hydrothermal Liquefaction of Algae Feedstocks in a Continuous-Flow Reactor.” *Algal Research* 2 (2013): 445–454. [doi:10.1016/j.algal.2013.08.005](https://doi.org/10.1016/j.algal.2013.08.005)
+- Enard, Wolfgang, et al. “Molecular Evolution of *FOXP2*, a Gene Involved in Speech and Language.” *Nature* 418 (2002): 869–872. [doi:10.1038/nature01025](https://doi.org/10.1038/nature01025)
+- ENCODE Project Consortium. “An Integrated Encyclopedia of DNA Elements in the Human Genome.” *Nature* 489 (2012): 57–74. [doi:10.1038/nature11247](https://doi.org/10.1038/nature11247)
+- Englund, Robert K. “Accounting in Proto-Cuneiform.” In *The Oxford Handbook of Cuneiform Culture*, edited by Karen Radner and Eleanor Robson, 32–50. Oxford: Oxford University Press, 2011.
+- EPICA Community Members. “Eight Glacial Cycles from an Antarctic Ice Core.” *Nature* 429 (2004): 623–628. [doi:10.1038/nature02599](https://doi.org/10.1038/nature02599)
+- Erwin, Douglas H., et al. “The Cambrian Conundrum: Early Divergence and Later Ecological Success in the Early History of Animals.” *Science* 334 (2011): 1091–1097. [doi:10.1126/science.1206375](https://doi.org/10.1126/science.1206375)
+- Espeland, Marianne, et al. “A Comprehensive and Dated Phylogenomic Analysis of Butterflies.” *Current Biology* 28 (2018): 770–778. [doi:10.1016/j.cub.2018.01.061](https://doi.org/10.1016/j.cub.2018.01.061)
+- Evans, Linda, Fred Hardtke, and Wouter Claes. “The Goat-Fish of El-Hosh: An Unusual Petroglyph Identified.” *Journal of Egyptian Archaeology* 110, nos. 1–2 (2024): 213–221. [doi:10.1177/03075133241288920](https://doi.org/10.1177/03075133241288920)
+- Faulkner, R. O. “The King and the Star-Religion in the Pyramid Texts.” *Journal of Near Eastern Studies* 25, no. 3 (1966): 153–161. [doi:10.1086/371869](https://doi.org/10.1086/371869)
+- Fehilly, C. B., S. M. Willadsen, and Elizabeth M. Tucker. “Interspecific Chimaerism between Sheep and Goat.” *Nature* 307 (1984): 634–636. [doi:10.1038/307634a0](https://doi.org/10.1038/307634a0)
+- Feldman, Michal, et al. “Late Pleistocene Human Genome Suggests a Local Origin for the First Farmers of Central Anatolia.” *Nature Communications* 10 (2019): 1218. [doi:10.1038/s41467-019-09209-7](https://doi.org/10.1038/s41467-019-09209-7)
+- Fenner, F., D. A. Henderson, I. Arita, Z. Ježek, and I. D. Ladnyi. *Smallpox and Its Eradication*. Geneva: World Health Organization, 1988.
+- Feulner, Georg. “The Faint Young Sun Problem.” *Reviews of Geophysics* 50 (2012): RG2006. [doi:10.1029/2011RG000375](https://doi.org/10.1029/2011RG000375)
+- Firestone, R. B., et al. “Evidence for an Extraterrestrial Impact 12,900 Years Ago That Contributed to the Megafaunal Extinctions and the Younger Dryas Cooling.” *Proceedings of the National Academy of Sciences* 104 (2007): 16016–16021. [doi:10.1073/pnas.0706977104](https://doi.org/10.1073/pnas.0706977104)
+- Fischer, Woodward W., James Hemp, and Jena E. Johnson. “Evolution of Oxygenic Photosynthesis.” *Annual Review of Earth and Planetary Sciences* 44 (2016): 647–683. [doi:10.1146/annurev-earth-060313-054810](https://doi.org/10.1146/annurev-earth-060313-054810)
+- Fisher, R. A. *The Genetical Theory of Natural Selection*. Oxford: Clarendon Press, 1930.
+- Fitch, W. Tecumseh. “The Evolution of Speech: A Comparative Review.” *Trends in Cognitive Sciences* 4 (2000): 258–267. [doi:10.1016/S1364-6613(00)01494-7](https://doi.org/10.1016/S1364-6613(00)01494-7)
+- Fitch, W. Tecumseh, and David Reby. “The Descended Larynx Is Not Uniquely Human.” *Proceedings of the Royal Society B* 268 (2001): 1669–1675. [doi:10.1098/rspb.2001.1704](https://doi.org/10.1098/rspb.2001.1704)
+- Flaherty, Robert Pearson. “International Raëlian Movement.” In *Critical Dictionary of Apocalyptic and Millenarian Movements*, edited by James Crossley and Alastair Lockhart. 15 January 2021. www.cdamm.org/articles/international-raelian-movement.
+- Flohr, Pascal, et al. “Evidence of Resilience to Past Climate Change in Southwest Asia: Early Farming Communities and the 9.2 and 8.2 ka Events.” *Quaternary Science Reviews* 136 (2016): 23–39. [doi:10.1016/j.quascirev.2015.06.022](https://doi.org/10.1016/j.quascirev.2015.06.022)
+- Fournier d’Albe, E. E. *Two New Worlds: I. The Infra-World; II. The Supra-World*. London: Longmans, Green, 1907.
+- France. Assemblée nationale. *Les sectes en France*. Report no. 2468 of the commission of inquiry, presented by Jacques Guyard. Paris, 1995.
+- Frangoul, Haydar, et al. “CRISPR-Cas9 Gene Editing for Sickle Cell Disease and β-Thalassemia.” *New England Journal of Medicine* 384 (2021): 252–260. [doi:10.1056/NEJMoa2031054](https://doi.org/10.1056/NEJMoa2031054)
+- Frayne, Douglas R. *Sargonic and Gutian Periods (2334–2113 BC)*. The Royal Inscriptions of Mesopotamia, Early Periods 2. Toronto: University of Toronto Press, 1993.
+- Frazer, James George. *Folk-Lore in the Old Testament: Studies in Comparative Religion, Legend and Law*. 3 vols. London: Macmillan, 1918.
+- Freedman, David Noel. “The Real Story of the Ebla Tablets: Ebla and the Cities of the Plain.” *Biblical Archaeologist* 41 (1978): 143–164. [doi:10.2307/3209440](https://doi.org/10.2307/3209440)
+- Freedman, David Noel, ed. *The Anchor Bible Dictionary*. 6 vols. New York: Doubleday, 1992.
+- French, Jeffrey R., et al. “Precipitation Formation from Orographic Cloud Seeding.” *Proceedings of the National Academy of Sciences* 115, no. 6 (2018): 1168–1173. [doi:10.1073/pnas.1716995115](https://doi.org/10.1073/pnas.1716995115)
+- Friedman, Richard Elliott. *The Disappearance of God: A Divine Mystery*. Boston: Little, Brown, 1995.
+- Friedman, Richard Elliott. *The Exodus: How It Happened and Why It Matters*. New York: HarperOne, 2017.
+- Friedrich, Michael, et al. “The 12,460-Year Hohenheim Oak and Pine Tree-Ring Chronology from Central Europe: A Unique Annual Record for Radiocarbon Calibration and Paleoenvironment Reconstructions.” *Radiocarbon* 46 (2004): 1111–1122. [doi:10.1017/S003382220003304X](https://doi.org/10.1017/S003382220003304X)
+- Friedrich, Katja, et al. “Quantifying Snowfall from Orographic Cloud Seeding.” *Proceedings of the National Academy of Sciences* 117, no. 10 (2020): 5190–5195. [doi:10.1073/pnas.1917204117](https://doi.org/10.1073/pnas.1917204117)
+- Frischmon, Caroline, et al. “Build-a-Cell: Engineering a Synthetic Cell Community.” *Life* 11, no. 11 (2021): 1176. [doi:10.3390/life11111176](https://doi.org/10.3390/life11111176)
+- Fromkin, Victoria, et al. “The Development of Language in Genie: A Case of Language Acquisition beyond the ‘Critical Period.’” *Brain and Language* 1 (1974): 81–107. [doi:10.1016/0093-934X(74)90027-3](https://doi.org/10.1016/0093-934X(74)90027-3)
+- Frothingham, A. L. “Babylonian Origin of Hermes the Snake-God, and of the Caduceus I.” *American Journal of Archaeology* 20 (1916): 175–211. [doi:10.2307/497115](https://doi.org/10.2307/497115)
+- Frumkin, Amos. “Formation and Dating of a Salt Pillar in Mount Sedom Diapir, Israel.” *Geological Society of America Bulletin* 121, nos. 1–2 (2009): 286–293. [doi:10.1130/B26376.1](https://doi.org/10.1130/B26376.1)
+- Frumkin, Amos, and Yoel Elitzur. “Historic Dead Sea Level Fluctuations Calibrated with Geological and Archaeological Evidence.” *Quaternary Research* 57 (2002): 334–342. [doi:10.1006/qres.2002.2330](https://doi.org/10.1006/qres.2002.2330)
+- Fu, Qiaomei, et al. “A Revised Timescale for Human Evolution Based on Ancient Mitochondrial Genomes.” *Current Biology* 23 (2013): 553–559. [doi:10.1016/j.cub.2013.02.044](https://doi.org/10.1016/j.cub.2013.02.044)
+- Galilei, Galileo. *Dialogues Concerning Two New Sciences*. 1638. Translated by Henry Crew and Alfonso de Salvio. New York: Macmillan, 1914.
+- Galili, Ehud, et al. “Comment on ‘Holocene Tsunamis from Mount Etna and the Fate of Israeli Neolithic Communities.’” *Geophysical Research Letters* 35 (2008): L08311. [doi:10.1029/2008GL033445](https://doi.org/10.1029/2008GL033445)
+- Galili, Ehud, et al. “A Submerged 7000-Year-Old Village and Seawall Demonstrate Earliest Known Coastal Defence against Sea-Level Rise.” *PLoS ONE* 14 (2019): e0222560. [doi:10.1371/journal.pone.0222560](https://doi.org/10.1371/journal.pone.0222560)
+- Garfunkel, Zvi. “Internal Structure of the Dead Sea Leaky Transform (Rift) in Relation to Plate Kinematics.” *Tectonophysics* 80 (1981): 81–108. [doi:10.1016/0040-1951(81)90143-8](https://doi.org/10.1016/0040-1951(81)90143-8)
+- Garner, W. W., and H. A. Allard. “Effect of the Relative Length of Day and Night and Other Factors of the Environment on Growth and Reproduction in Plants.” *Journal of Agricultural Research* 18 (1920): 553–606.
+- Garstang, John, and J. B. E. Garstang. *The Story of Jericho*. London: Hodder & Stoughton, 1940.
+- Gauri, K. Lal, John J. Sinai, and Jayanta K. Bandyopadhyay. “Geologic Weathering and Its Implications on the Age of the Sphinx.” *Geoarchaeology* 10, no. 2 (1995): 119–133. [doi:10.1002/gea.3340100203](https://doi.org/10.1002/gea.3340100203)
+- Gebbie, Geoffrey, and Peter Huybers. “The Mean Age of Ocean Waters Inferred from Radiocarbon Observations: Sensitivity to Surface Sources and Accounting for Mixing Histories.” *Journal of Physical Oceanography* 42, no. 2 (2012): 291–305. [doi:10.1175/JPO-D-11-043.1](https://doi.org/10.1175/JPO-D-11-043.1)
+- Gehring, Walter J. “The Master Control Gene for Morphogenesis and Evolution of the Eye.” *Genes to Cells* 1 (1996): 11–15. [doi:10.1046/j.1365-2443.1996.11011.x](https://doi.org/10.1046/j.1365-2443.1996.11011.x)
+- George, Henry. *Moses*. A lecture first given in San Francisco in 1878. New York: Robert Schalkenbach Foundation, n.d.
+- George, Henry, Jr. *The Life of Henry George*. New York: Doubleday, Page, 1904. First published 1900.
+- George, John C., et al. “Age and Growth Estimates of Bowhead Whales (*Balaena mysticetus*) via Aspartic Acid Racemization.” *Canadian Journal of Zoology* 77, no. 4 (1999): 571–580. [doi:10.1139/z99-015](https://doi.org/10.1139/z99-015)
+- Gesenius, Wilhelm. *Gesenius’ Hebrew Grammar*. Edited and enlarged by E. Kautzsch. 2nd English ed., revised by A. E. Cowley. Oxford: Clarendon Press, 1910.
+- Gibbons, Ann. “Calibrating the Mitochondrial Clock.” *Science* 279 (1998): 28–29. [doi:10.1126/science.279.5347.28](https://doi.org/10.1126/science.279.5347.28)
+- Gibson, Dan. *Early Islamic Qiblas*. Vancouver: Independent Scholars Press, 2017.
+- Gibson, Dan. *Qur’ānic Geography*. Saskatoon: Independent Scholars Press, 2011.
+- Gibson, Daniel G., et al. “Creation of a Bacterial Cell Controlled by a Chemically Synthesized Genome.” *Science* 329 (2010): 52–56. [doi:10.1126/science.1190719](https://doi.org/10.1126/science.1190719)
+- Gill, Christopher. *Plato’s Atlantis Story: Text, Translation and Commentary*. Liverpool: Liverpool University Press, 2017.
+- Gilpin, Michael E. “Spiral Chaos in a Predator-Prey Model.” *American Naturalist* 113 (1979): 306–308. [doi:10.1086/283389](https://doi.org/10.1086/283389)
+- Giosan, Liviu, Florin Filip, and Stefan Constantinescu. “Was the Black Sea Catastrophically Flooded in the Early Holocene?” *Quaternary Science Reviews* 28 (2009): 1–6. [doi:10.1016/j.quascirev.2008.10.012](https://doi.org/10.1016/j.quascirev.2008.10.012)
+- Girskis, Kelly M., et al. “Rewiring of Human Neurodevelopmental Gene Regulatory Programs by Human Accelerated Regions.” *Neuron* 109 (2021): 3239–3251. [doi:10.1016/j.neuron.2021.08.005](https://doi.org/10.1016/j.neuron.2021.08.005)
+- Glasstone, Samuel, ed. *The Effects of Nuclear Weapons*. Rev. ed. Washington, DC: United States Atomic Energy Commission, 1962.
+- Glasstone, Samuel, and Philip J. Dolan, eds. *The Effects of Nuclear Weapons*. 3rd ed. Washington, DC: United States Department of Defense and Energy Research and Development Administration, 1977.
+- Gleick, James. *Chaos: Making a New Science*. New York: Viking, 1987.
+- Goldenberg, David M. *The Curse of Ham: Race and Slavery in Early Judaism, Christianity, and Islam*. Princeton, NJ: Princeton University Press, 2003.
+- Gordon, Richard G., and Seth Stein. “Global Tectonics and Space Geodesy.” *Science* 256 (1992): 333–342. [doi:10.1126/science.256.5055.333](https://doi.org/10.1126/science.256.5055.333)
+- Gould, Stephen Jay, and Niles Eldredge. “Punctuated Equilibria: The Tempo and Mode of Evolution Reconsidered.” *Paleobiology* 3 (1977): 115–151. [doi:10.1017/S0094837300005224](https://doi.org/10.1017/S0094837300005224)
+- Gould, Stephen Jay, and Niles Eldredge. “Punctuated Equilibrium Comes of Age.” *Nature* 366 (1993): 223–227. [doi:10.1038/366223a0](https://doi.org/10.1038/366223a0)
+- Gould, Stephen Jay. “The Episodic Nature of Evolutionary Change.” In *The Panda’s Thumb: More Reflections in Natural History*, 179–85. New York: W. W. Norton, 1980. First published as “Evolution’s Erratic Pace,” *Natural History* 86, no. 5 (May 1977): 12–16.
+- Gould, Stephen Jay. “Evolution as Fact and Theory.” In *Hen’s Teeth and Horse’s Toes: Further Reflections in Natural History*, 253–62. New York: W. W. Norton, 1983. First published in *Discover* 2 (May 1981): 34–37.
+- Gould, Stephen Jay. “Is Uniformitarianism Necessary?” *American Journal of Science* 263 (1965): 223–228. [doi:10.2475/ajs.263.3.223](https://doi.org/10.2475/ajs.263.3.223)
+- Graur, Dan, et al. “On the Immortality of Television Sets: ‘Function’ in the Human Genome According to the Evolution-Free Gospel of ENCODE.” *Genome Biology and Evolution* 5 (2013): 578–590. [doi:10.1093/gbe/evt028](https://doi.org/10.1093/gbe/evt028)
+- Graur, Dan. “An Upper Limit on the Functional Fraction of the Human Genome.” *Genome Biology and Evolution* 9 (2017): 1880–1885. [doi:10.1093/gbe/evx121](https://doi.org/10.1093/gbe/evx121)
+- Graven, Heather D. “Impact of Fossil Fuel Emissions on Atmospheric Radiocarbon and Various Applications of Radiocarbon over This Century.” *Proceedings of the National Academy of Sciences* 112 (2015): 9542–9545. [doi:10.1073/pnas.1504467112](https://doi.org/10.1073/pnas.1504467112)
+- Green, Richard E., et al. “A Draft Sequence of the Neandertal Genome.” *Science* 328 (2010): 710–722. [doi:10.1126/science.1188021](https://doi.org/10.1126/science.1188021)
+- Green, Richard E., et al. “Three Crocodilian Genomes Reveal Ancestral Patterns of Evolution among Archosaurs.” *Science* 346 (2014): 1254449. [doi:10.1126/science.1254449](https://doi.org/10.1126/science.1254449)
+- Griaule, Marcel, and Germaine Dieterlen. *Le Renard pâle*. Paris: Institut d’ethnologie, 1965.
+- Griaule, Marcel, and Germaine Dieterlen. “Un système soudanais de Sirius.” *Journal de la Société des Africanistes* 20, no. 2 (1950): 273–294. [doi:10.3406/jafr.1950.2611](https://doi.org/10.3406/jafr.1950.2611)
+- Griffith, Bartley P., et al. “Genetically Modified Porcine-to-Human Cardiac Xenotransplantation.” *New England Journal of Medicine* 387 (2022): 35–44. [doi:10.1056/NEJMoa2201422](https://doi.org/10.1056/NEJMoa2201422)
+- Gros, Claudius. “Developing Ecospheres on Transiently Habitable Planets: The Genesis Project.” *Astrophysics and Space Science* 361, no. 10 (2016): art. 324. [doi:10.1007/s10509-016-2911-0](https://doi.org/10.1007/s10509-016-2911-0)
+- Groves, R. H. “Status of the Interoceanic Canal Study.” In *Symposium on Engineering with Nuclear Explosives, January 14–16, 1970, Las Vegas, Nevada: Proceedings*, vol. 1. CONF-700101. 1970.
+- Guilhou, Nadine. “Myth of the Heavenly Cow.” In *UCLA Encyclopedia of Egyptology*, edited by Jacco Dieleman and Willeke Wendrich. Los Angeles, 2010.
+- Gulick, Sean P. S., et al. “The First Day of the Cenozoic.” *Proceedings of the National Academy of Sciences* 116 (2019): 19342–19351. [doi:10.1073/pnas.1909479116](https://doi.org/10.1073/pnas.1909479116)
+- Gumsley, Ashley P., et al. “Timing and Tempo of the Great Oxidation Event.” *Proceedings of the National Academy of Sciences* 114 (2017): 1811–1816. [doi:10.1073/pnas.1608824114](https://doi.org/10.1073/pnas.1608824114)
+- Gunell, Herbert, et al. “Why an Intrinsic Magnetic Field Does Not Protect a Planet against Atmospheric Escape.” *Astronomy & Astrophysics* 614 (2018): L3. [doi:10.1051/0004-6361/201832934](https://doi.org/10.1051/0004-6361/201832934)
+- Guthrie, Stewart Elliott. *Faces in the Clouds: A New Theory of Religion*. New York: Oxford University Press, 1993. [doi:10.1093/oso/9780195069013.001.0001](https://doi.org/10.1093/oso/9780195069013.001.0001)
+- Guyon, Léa, et al. “Patrilineal Segmentary Systems Provide a Peaceful Explanation for the Post-Neolithic Y-Chromosome Bottleneck.” *Nature Communications* 15 (2024): 3243. [doi:10.1038/s41467-024-47618-5](https://doi.org/10.1038/s41467-024-47618-5)
+- Hachiya, Michihiko. *Hiroshima Diary: The Journal of a Japanese Physician*. Translated and edited by Warner Wells. Chapel Hill: University of North Carolina Press, 1955.
+- Hachlili, Rachel. “The Zodiac in Ancient Jewish Art: Representation and Significance.” *Bulletin of the American Schools of Oriental Research* 228 (1977): 61–77. [doi:10.2307/1356500](https://doi.org/10.2307/1356500)
+- Haeckel, Ernst. *Generelle Morphologie der Organismen*. 2 vols. Berlin: Georg Reimer, 1866.
+- Haigh, Ivan D., Matt Eliot, and Charitha Pattiaratchi. “Global Influences of the 18.61 Year Nodal Cycle and 8.85 Year Cycle of Lunar Perigee on High Tidal Levels.” *Journal of Geophysical Research* 116 (2011): C06025. [doi:10.1029/2010JC006645](https://doi.org/10.1029/2010JC006645)
+- Haines, Gerald K. “CIA’s Role in the Study of UFOs, 1947–90.” *Studies in Intelligence* 1 (1997): 67–84.
+- Hake, Sarah, and Jeffrey Ross-Ibarra. “Genetic, Evolutionary and Plant Breeding Insights from the Domestication of Maize.” *eLife* 4 (2015): e05861. [doi:10.7554/eLife.05861](https://doi.org/10.7554/eLife.05861)
+- Halder, Georg, Patrick Callaerts, and Walter J. Gehring. “Induction of Ectopic Eyes by Targeted Expression of the *eyeless* Gene in *Drosophila*.” *Science* 267 (1995): 1788–1792. [doi:10.1126/science.7892602](https://doi.org/10.1126/science.7892602)
+- Hancock, Graham. *Fingerprints of the Gods*. London: Heinemann, 1995.
+- Hancock, Graham, and Robert Bauval. *Keeper of Genesis: A Quest for the Hidden Legacy of Mankind*. London: Heinemann, 1996. In the United States: *The Message of the Sphinx*.
+- Hancock, Graham. *Magicians of the Gods: The Forgotten Wisdom of Earth’s Lost Civilization*. New York: Thomas Dunne Books, 2015.
+- Hanson, Robin. “The Great Filter: Are We Almost Past It?” 1998. mason.gmu.edu/~rhanson/greatfilter.html.
+- Harland, J. Penrose. “Sodom and Gomorrah: The Location of the Cities of the Plain.” *Biblical Archaeologist* 5 (1942): 17–32. [doi:10.2307/3209226](https://doi.org/10.2307/3209226)
+- Harland, J. Penrose. “Sodom and Gomorrah: The Destruction of the Cities of the Plain.” *Biblical Archaeologist* 6 (1943): 41–54. [doi:10.2307/3209243](https://doi.org/10.2307/3209243)
+- Harnack, Adolf. *The Sayings of Jesus: The Second Source of St. Matthew and St. Luke*. Translated by J. R. Wilkinson. London: Williams & Norgate; New York: G. P. Putnam’s Sons, 1908.
+- Harrell, James A. “The Sphinx Controversy: Another Look at the Geological Evidence.” *KMT* 5, no. 2 (1994): 70–74.
+- Harris, G. M., and A. P. Beardow. “The Destruction of Sodom and Gomorrah: A Geotechnical Perspective.” *Quarterly Journal of Engineering Geology* 28 (1995): 349–362. [doi:10.1144/GSL.QJEGH.1995.028.P4.04](https://doi.org/10.1144/GSL.QJEGH.1995.028.P4.04)
+- Harrison, Peter L., et al. “Mass Spawning in Tropical Reef Corals.” *Science* 223 (1984): 1186–1189. [doi:10.1126/science.223.4641.1186](https://doi.org/10.1126/science.223.4641.1186)
+- Hasel, Gerhard F. “The Polemic Nature of the Genesis Cosmology.” *Evangelical Quarterly* 46, no. 2 (1974): 81–102. [doi:10.1163/27725472-04602004](https://doi.org/10.1163/27725472-04602004)
+- Hasel, Gerhard F. “The Meaning of ‘Let Us’ in Gn 1:26.” *Andrews University Seminary Studies* 13 (1975): 58–66.
+- Hastings, Alan, and Thomas Powell. “Chaos in a Three-Species Food Chain.” *Ecology* 72 (1991): 896–903. [doi:10.2307/1940591](https://doi.org/10.2307/1940591)
+- Havens, Barrington S., comp. *History of Project Cirrus*. Report RL-756. Schenectady, NY: General Electric Research Laboratory, 1952.
+- Hawkes, Lucy A., et al. “The Trans-Himalayan Flights of Bar-Headed Geese (*Anser indicus*).” *Proceedings of the National Academy of Sciences* 108 (2011): 9516–9519. [doi:10.1073/pnas.1017295108](https://doi.org/10.1073/pnas.1017295108)
+- Heath, Thomas. *A History of Greek Mathematics*. 2 vols. Oxford: Clarendon Press, 1921.
+- Heidegger, Martin. *Being and Time*. German, 1927.
+- Heidel, Alexander. *The Babylonian Genesis: The Story of Creation*. 2nd ed. Chicago: University of Chicago Press, 1951.
+- Heilmann, Gerhard. *The Origin of Birds*. London: H. F. & G. Witherby, 1926.
+- Heisenberg, W. “Über den anschaulichen Inhalt der quantentheoretischen Kinematik und Mechanik.” *Zeitschrift für Physik* 43 (1927): 172–198. [doi:10.1007/BF01397280](https://doi.org/10.1007/BF01397280)
+- Heiser, Michael S. “Should אלהים (ʾĔlōhîm) with Plural Predication Be Translated ‘Gods’?” *The Bible Translator* 61, no. 3 (2010): 123–136. [doi:10.1177/026009351006100302](https://doi.org/10.1177/026009351006100302)
+- Held, Moshe. “Philological Notes on the Mari Covenant Rituals.” *Bulletin of the American Schools of Oriental Research* 200 (1970): 32–40. [doi:10.2307/1356176](https://doi.org/10.2307/1356176)
+- Hendel, Ronald S. *The Text of Genesis 1–11: Textual Studies and Critical Edition*. New York: Oxford University Press, 1998.
+- Hensley, W. K., W. A. Bassett, and J. R. Huizenga. “Pressure Dependence of the Radioactive Decay Constant of Beryllium-7.” *Science* 181 (1973): 1164–1165. [doi:10.1126/science.181.4105.1164](https://doi.org/10.1126/science.181.4105.1164)
+- Herrmann, Georgina. “Lapis Lazuli: The Early Phases of Its Trade.” *Iraq* 30, no. 1 (1968): 21–57. [doi:10.2307/4199836](https://doi.org/10.2307/4199836)
+- Hershkovitz, Israel, et al. “Detection and Molecular Characterization of 9000-Year-Old *Mycobacterium tuberculosis* from a Neolithic Settlement in the Eastern Mediterranean.” *PLoS ONE* 3 (2008): e3426. [doi:10.1371/journal.pone.0003426](https://doi.org/10.1371/journal.pone.0003426)
+- Heun, Manfred, et al. “Site of Einkorn Wheat Domestication Identified by DNA Fingerprinting.” *Science* 278 (1997): 1312–1314. [doi:10.1126/science.278.5341.1312](https://doi.org/10.1126/science.278.5341.1312)
+- Higgins, Sabrina. “Divine Mothers: The Influence of Isis on the Virgin Mary in Egyptian Lactans-Iconography.” *Journal of the Canadian Society for Coptic Studies* 3 (2012): 71–90.
+- Hijma, Marc P., et al. “Global Sea-Level Rise in the Early Holocene Revealed from North Sea Peats.” *Nature* 639 (2025): 652–657. [doi:10.1038/s41586-025-08769-7](https://doi.org/10.1038/s41586-025-08769-7)
+- Hildebrand, Alan R., et al. “Chicxulub Crater: A Possible Cretaceous/Tertiary Boundary Impact Crater on the Yucatán Peninsula, Mexico.” *Geology* 19 (1991): 867–871. [doi:10.1130/0091-7613(1991)019<0867:CCAPCT>2.3.CO;2](https://doi.org/10.1130/0091-7613(1991)019<0867:CCAPCT>2.3.CO;2)
+- Hill, Jason, et al. “Similar Patterns of Cortical Expansion during Human Development and Evolution.” *Proceedings of the National Academy of Sciences* 107 (2010): 13135–13140. [doi:10.1073/pnas.1001229107](https://doi.org/10.1073/pnas.1001229107)
+- Ho, Simon Y. W., et al. “Time Dependency of Molecular Rate Estimates and Systematic Overestimation of Recent Divergence Times.” *Molecular Biology and Evolution* 22 (2005): 1561–1568. [doi:10.1093/molbev/msi145](https://doi.org/10.1093/molbev/msi145)
+- Hockey, Thomas, et al., eds. *The Biographical Encyclopedia of Astronomers*. New York: Springer, 2007.
+- Hoffleit, Dorrit, and Wayne H. Warren Jr. *The Bright Star Catalogue*. 5th rev. ed. New Haven: Yale University Observatory, 1991.
+- Hogg, David W., et al. “Cosmic Homogeneity Demonstrated with Luminous Red Galaxies.” *The Astrophysical Journal* 624 (2005): 54–58. [doi:10.1086/429084](https://doi.org/10.1086/429084)
+- Holliday, Vance T., et al. “Comprehensive Refutation of the Younger Dryas Impact Hypothesis (YDIH).” *Earth-Science Reviews* 247 (2023): 104502. [doi:10.1016/j.earscirev.2023.104502](https://doi.org/10.1016/j.earscirev.2023.104502)
+- Holliday, Vance T., et al. “Rebuttal of Sweatman, Powell, and West’s ‘Rejection of Holliday et al.’s Alleged Refutation of the Younger Dryas Impact Hypothesis.’” *Earth-Science Reviews* 258 (2024): 104961. [doi:10.1016/j.earscirev.2024.104961](https://doi.org/10.1016/j.earscirev.2024.104961)
+- Horvath, Steve. “DNA Methylation Age of Human Tissues and Cell Types.” *Genome Biology* 14 (2013): R115. [doi:10.1186/gb-2013-14-10-r115](https://doi.org/10.1186/gb-2013-14-10-r115)
+- Howard, Ward S., et al. “The First Naked-Eye Superflare Detected from Proxima Centauri.” *Astrophysical Journal Letters* 860 (2018): L30. [doi:10.3847/2041-8213/aacaf3](https://doi.org/10.3847/2041-8213/aacaf3)
+- Hoyle, Fred, and N. C. Wickramasinghe. *Lifecloud: The Origin of Life in the Universe*. London: J. M. Dent, 1978.
+- Hu, Renyu, et al. “A Water-Rich Envelope in the Temperate Sub-Neptune K2-18 b Revealed by JWST.” 2025. arXiv:2507.12622. Accepted by *The Astrophysical Journal*.
+- Hu, Wangjie, et al. “Genomic Inference of a Severe Human Bottleneck during the Early to Middle Pleistocene Transition.” *Science* 381 (2023): 979–984. [doi:10.1126/science.abq7487](https://doi.org/10.1126/science.abq7487)
+- Hublin, Jean-Jacques, et al. “New Fossils from Jebel Irhoud, Morocco and the Pan-African Origin of *Homo sapiens*.” *Nature* 546 (2017): 289–292. [doi:10.1038/nature22336](https://doi.org/10.1038/nature22336)
+- Humayun, Mark S., et al. “Interim Results from the International Trial of Second Sight’s Visual Prosthesis.” *Ophthalmology* 119 (2012): 779–788. [doi:10.1016/j.ophtha.2011.09.028](https://doi.org/10.1016/j.ophtha.2011.09.028)
+- Humboldt, Alexander von. “Of Isothermal Lines, and the Distribution of Heat over the Globe.” *Annals of Philosophy* 11 (1818): 177–194. Abridged from the French memoir of 1817.
+- Hume, David. *Philosophical Essays concerning Human Understanding*. London: A. Millar, 1748. Section 10, “Of Miracles.”
+- Hume, David. *An Enquiry concerning Human Understanding*. In *Enquiries concerning the Human Understanding and concerning the Principles of Morals*, reprinted from the posthumous edition of 1777 and edited by L. A. Selby-Bigge. 2nd ed. Oxford: Clarendon Press, 1902.
+- Humphreys, Colin, and Graeme Waddington. “Solar Eclipse of 1207 BC Helps to Date Pharaohs.” *Astronomy & Geophysics* 58, no. 5 (2017): 5.39–5.42. [doi:10.1093/astrogeo/atx178](https://doi.org/10.1093/astrogeo/atx178)
+- Humphreys, Colin J. “The Number of People in the Exodus from Egypt: Decoding Mathematically the Very Large Numbers in Numbers I and XXVI.” *Vetus Testamentum* 48, no. 2 (1998): 196–213.
+- Humphreys, Colin J., and W. G. Waddington. “The Jewish Calendar, a Lunar Eclipse and the Date of Christ’s Crucifixion.” *Tyndale Bulletin* 43, no. 2 (1992): 331–351. [doi:10.53751/001c.30487](https://doi.org/10.53751/001c.30487)
+- Humphreys, Colin J. *The Miracles of Exodus: A Scientist’s Discovery of the Extraordinary Natural Causes of the Biblical Stories*. New York: HarperCollins, 2003.
+- Hunger, Hermann. “The Relation of Babylonian Astronomy to Its Culture and Society.” In *The Role of Astronomy in Society and Culture*, edited by D. Valls-Gabaud and A. Boksenberg, 62–73. Proceedings of the International Astronomical Union Symposium 260. Cambridge: Cambridge University Press, 2011. [doi:10.1017/S1743921311002158](https://doi.org/10.1017/S1743921311002158)
+- Hutchings, Jeffrey A., and Ransom A. Myers. “What Can Be Learned from the Collapse of a Renewable Resource? Atlantic Cod, *Gadus morhua*, of Newfoundland and Labrador.” *Canadian Journal of Fisheries and Aquatic Sciences* 51 (1994): 2126–2146. [doi:10.1139/f94-214](https://doi.org/10.1139/f94-214)
+- Hutchison, Clyde A., III, et al. “Design and Synthesis of a Minimal Bacterial Genome.” *Science* 351 (2016): aad6253. [doi:10.1126/science.aad6253](https://doi.org/10.1126/science.aad6253)
+- Hutton, James. “Theory of the Earth.” *Transactions of the Royal Society of Edinburgh* 1 (1788): 209–304. [doi:10.1017/S0080456800029227](https://doi.org/10.1017/S0080456800029227)
+- Huxley, T. H. “Further Evidence of the Affinity between the Dinosaurian Reptiles and Birds.” *Quarterly Journal of the Geological Society of London* 26 (1870): 12–31. [doi:10.1144/GSL.JGS.1870.026.01-02.08](https://doi.org/10.1144/GSL.JGS.1870.026.01-02.08)
+- Huxley, T. H. “On the Animals Which Are Most Nearly Intermediate between Birds and Reptiles.” *Annals and Magazine of Natural History*, 4th ser., 2 (1868): 66–75. [doi:10.1080/00222936808695748](https://doi.org/10.1080/00222936808695748)
+- Inglesby, Tom. “Horsepox and the Need for a New Norm, More Transparency, and Stronger Oversight for Experiments That Pose Pandemic Risks.” *PLOS Pathogens* 14, no. 10 (2018): e1007129. [doi:10.1371/journal.ppat.1007129](https://doi.org/10.1371/journal.ppat.1007129)
+- Irestedt, Martin, et al. “An Unexpectedly Long History of Sexual Selection in Birds-of-Paradise.” *BMC Evolutionary Biology* 9 (2009): 235. [doi:10.1186/1471-2148-9-235](https://doi.org/10.1186/1471-2148-9-235)
+- Jacobs, David Michael. *The UFO Controversy in America*. Bloomington: Indiana University Press, 1975.
+- Jaret, Steven J., and R. Scott Harris. “No Mineralogic or Geochemical Evidence of Impact at Tall el-Hammam, a Middle Bronze Age City in the Jordan Valley near the Dead Sea.” *Scientific Reports* 12 (2022): 5189. [doi:10.1038/s41598-022-08216-x](https://doi.org/10.1038/s41598-022-08216-x)
+- Jaspers, Karl. *Vom Ursprung und Ziel der Geschichte*. Zurich: Artemis, 1949. In English: *The Origin and Goal of History*. New Haven: Yale University Press, 1953.
+- Jastrow, Marcus. *A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature*. 2 vols. London: Luzac, 1903.
+- Jawdat, Dunia, et al. “HLA-A, -B, -C, -DRB1, -DQB1, and -DPB1 Allele and Haplotype Frequencies of 28,927 Saudi Stem Cell Donors Typed by Next-Generation Sequencing.” *Frontiers in Immunology* 11 (2020): 544768. [doi:10.3389/fimmu.2020.544768](https://doi.org/10.3389/fimmu.2020.544768)
+- Jeffery, Arthur. *The Foreign Vocabulary of the Qur’ān*. Gaekwad’s Oriental Series 79. Baroda: Oriental Institute, 1938.
+- Jinek, Martin, et al. “A Programmable Dual-RNA–Guided DNA Endonuclease in Adaptive Bacterial Immunity.” *Science* 337 (2012): 816–821. [doi:10.1126/science.1225829](https://doi.org/10.1126/science.1225829)
+- Johnson, Welkin E., and John M. Coffin. “Constructing Primate Phylogenies from Ancient Retrovirus Sequences.” *Proceedings of the National Academy of Sciences* 96 (1999): 10254–10260. [doi:10.1073/pnas.96.18.10254](https://doi.org/10.1073/pnas.96.18.10254)
+- Johnson, Matthew P. “Photosynthesis.” *Essays in Biochemistry* 60, no. 3 (2016): 255–273. [doi:10.1042/EBC20160016](https://doi.org/10.1042/EBC20160016)
+- Jones, David E. *An Instinct for Dragons*. New York: Routledge, 2000.
+- Jones, Bernard J. T., Vicent J. Martínez, Enn Saar, and Virginia Trimble. “Scaling Laws in the Distribution of Galaxies.” *Reviews of Modern Physics* 76, no. 4 (2004): 1211–1266. [doi:10.1103/RevModPhys.76.1211](https://doi.org/10.1103/RevModPhys.76.1211)
+- Jones, Eric M. *“Where Is Everybody?” An Account of Fermi’s Question*. Report LA-10311-MS. Los Alamos, NM: Los Alamos National Laboratory, 1985.
+- Jonker, Louis C. “‘Satan Made Me Do It!’ The Development of a Satan Figure as Social-Theological Diagnostic Strategy from the Late Persian Imperial Era to Early Christianity.” *Old Testament Essays* 30, no. 2 (2017). [doi:10.17159/2312-3621/2017/v30n2a10](https://doi.org/10.17159/2312-3621/2017/v30n2a10)
+- Jordan, S. C., J.-L. Le Pennec, L. Gurioli, O. Roche, and P. Boivin. “Highly Explosive Eruption of the Monogenetic 8.6 ka BP La Vache et Lassolas Scoria Cone Complex (Chaîne des Puys, France).” *Journal of Volcanology and Geothermal Research* 313 (2016): 15–28. [doi:10.1016/j.jvolgeores.2015.12.006](https://doi.org/10.1016/j.jvolgeores.2015.12.006)
+- Jouzel, J., et al. “Orbital and Millennial Antarctic Climate Variability over the Past 800,000 Years.” *Science* 317 (2007): 793–796. [doi:10.1126/science.1141038](https://doi.org/10.1126/science.1141038)
+- Jumper, John, et al. “Highly Accurate Protein Structure Prediction with AlphaFold.” *Nature* 596 (2021): 583–589. [doi:10.1038/s41586-021-03819-2](https://doi.org/10.1038/s41586-021-03819-2)
+- Jung, C. G. *Aion: Researches into the Phenomenology of the Self*. Translated by R. F. C. Hull. Collected Works, vol. 9, part 2. New York: Pantheon, 1959.
+- Jung, C. G. *Flying Saucers: A Modern Myth of Things Seen in the Skies*. Translated by R. F. C. Hull. London: Routledge & Kegan Paul, 1959. First published in German in 1958.
+- Jung, C. G. *Man and His Symbols*. Garden City, NY: Doubleday, 1964.
+- Kant, Immanuel. *Der Streit der Fakultäten*. Königsberg: Friedrich Nicolovius, 1798. In English: *The Conflict of the Faculties*. Translated by Mary J. Gregor. New York: Abaris, 1979.
+- Kardashev, N. S. “Transmission of Information by Extraterrestrial Civilizations.” *Soviet Astronomy* 8, no. 2 (1964): 217–221.
+- Karmin, Monika, et al. “A Recent Bottleneck of Y Chromosome Diversity Coincides with a Global Change in Culture.” *Genome Research* 25 (2015): 459–466. [doi:10.1101/gr.186684.114](https://doi.org/10.1101/gr.186684.114)
+- Karul, Necmi. “Buried Buildings at Pre-Pottery Neolithic Karahantepe.” *Türk Arkeoloji ve Etnografya Dergisi* 82 (2021): 21–31.
+- Kasting, James F., Daniel P. Whitmire, and Ray T. Reynolds. “Habitable Zones around Main Sequence Stars.” *Icarus* 101, no. 1 (1993): 108–128. [doi:10.1006/icar.1993.1010](https://doi.org/10.1006/icar.1993.1010)
+- Katz, Daniel Martin, Michael James Bommarito, Shang Gao, and Pablo Arredondo. “GPT-4 Passes the Bar Exam.” *Philosophical Transactions of the Royal Society A* 382 (2024): 20230254. [doi:10.1098/rsta.2023.0254](https://doi.org/10.1098/rsta.2023.0254)
+- Keane, Michael, et al. “Insights into the Evolution of Longevity from the Bowhead Whale Genome.” *Cell Reports* 10, no. 1 (2015): 112–122. [doi:10.1016/j.celrep.2014.12.008](https://doi.org/10.1016/j.celrep.2014.12.008)
+- Kellis, Manolis, et al. “Defining Functional DNA Elements in the Human Genome.” *Proceedings of the National Academy of Sciences* 111 (2014): 6131–6138. [doi:10.1073/pnas.1318948111](https://doi.org/10.1073/pnas.1318948111)
+- Ken-Tor, Revital, Amotz Agnon, Yehouda Enzel, Mordechai Stein, Shmuel Marco, and Jörg F. W. Negendank. “High-Resolution Geological Record of Historic Earthquakes in the Dead Sea Basin.” *Journal of Geophysical Research: Solid Earth* 106, no. B2 (2001): 2221–2234. [doi:10.1029/2000JB900313](https://doi.org/10.1029/2000JB900313)
+- Kenyon, Kathleen M. *Digging Up Jericho*. London: Ernest Benn, 1957.
+- Kepler, Johannes. *De Jesu Christi Servatoris nostri vero anno natalitio*. Frankfurt: Wolfgang Richter, 1606.
+- Khodadad, Christina L. M., et al. “Microbiological and Nutritional Analysis of Lettuce Crops Grown on the International Space Station.” *Frontiers in Plant Science* 11 (2020): 199. [doi:10.3389/fpls.2020.00199](https://doi.org/10.3389/fpls.2020.00199)
+- Kierkegaard, Søren. *Frygt og Bæven*. Copenhagen: C. A. Reitzel, 1843. In English: *Fear and Trembling*. Translated by Howard V. Hong and Edna H. Hong. Princeton: Princeton University Press, 1983.
+- Kim, Hie Lim, et al. “Prehistoric Human Migration between Sundaland and South Asia Was Driven by Sea-Level Rise.” *Communications Biology* 6 (2023): 150. [doi:10.1038/s42003-023-04510-0](https://doi.org/10.1038/s42003-023-04510-0)
+- King, David A. “From Petra Back to Makka: From ‘Pibla’ Back to Qibla.” *Muslim Heritage*, 2017. muslimheritage.com.
+- King, Leonard W. *A History of Babylon from the Foundation of the Monarchy to the Persian Conquest*. London: Chatto and Windus, 1915.
+- King, L. W. *The Seven Tablets of Creation, or The Babylonian and Assyrian Legends Concerning the Creation of the World and of Mankind*. 2 vols. London: Luzac, 1902.
+- Kious, W. Jacquelyne, and Robert I. Tilling. *This Dynamic Earth: The Story of Plate Tectonics*. U.S. Geological Survey General Interest Publication, 1996. [doi:10.3133/7000097](https://doi.org/10.3133/7000097)
+- *Kitzmiller v. Dover Area School District*. 400 F. Supp. 2d 707 (M.D. Pa. 2005).
+- Kjær, Kurt H., et al. “A 2-Million-Year-Old Ecosystem in Greenland Uncovered by Environmental DNA.” *Nature* 612 (2022): 283–291. [doi:10.1038/s41586-022-05453-y](https://doi.org/10.1038/s41586-022-05453-y)
+- Kline, Meredith G. “Divine Kingship and Genesis 6:1–4.” *Westminster Theological Journal* 24, no. 2 (1962): 187–204.
+- Kline, Meredith G. “Space and Time in the Genesis Cosmogony.” *Perspectives on Science and Christian Faith* 48 (1996): 2–15.
+- Koch-Westenholz, Ulla. *Mesopotamian Astrology: An Introduction to Babylonian and Assyrian Celestial Divination*. Copenhagen: Museum Tusculanum Press, 1995.
+- Koehler, Ludwig, and Walter Baumgartner. *The Hebrew and Aramaic Lexicon of the Old Testament*. Translated and edited by M. E. J. Richardson. 5 vols. Leiden: Brill, 1994–2000.
+- Kokkinos, Nikos. “The Location of Tarichaea: North or South of Tiberias?” *Palestine Exploration Quarterly* 142, no. 1 (2010): 7–23. [doi:10.1179/003103209x12483454548167](https://doi.org/10.1179/003103209x12483454548167)
+- Kong, Augustine, et al. “Rate of De Novo Mutations and the Importance of Father’s Age to Disease Risk.” *Nature* 488 (2012): 471–475. [doi:10.1038/nature11396](https://doi.org/10.1038/nature11396)
+- Konopka, Ronald J., and Seymour Benzer. “Clock Mutants of *Drosophila melanogaster*.” *Proceedings of the National Academy of Sciences* 68 (1971): 2112–2116. [doi:10.1073/pnas.68.9.2112](https://doi.org/10.1073/pnas.68.9.2112)
+- Kosuri, Sriram, and George M. Church. “Large-Scale De Novo DNA Synthesis: Technologies and Applications.” *Nature Methods* 11 (2014): 499–507. [doi:10.1038/nmeth.2918](https://doi.org/10.1038/nmeth.2918)
+- Kouwenhoven, W. B., James R. Jude, and G. Guy Knickerbocker. “Closed-Chest Cardiac Massage.” *JAMA* 173, no. 10 (1960): 1064–67. [doi:10.1001/jama.1960.03020280004002](https://doi.org/10.1001/jama.1960.03020280004002)
+- Kramer, Samuel Noah. “The ‘Babel of Tongues’: A Sumerian Version.” *Journal of the American Oriental Society* 88, no. 1 (1968): 108–111. [doi:10.2307/597903](https://doi.org/10.2307/597903)
+- Krause, Johannes, et al. “The Derived *FOXP2* Variant of Modern Humans Was Shared with Neandertals.” *Current Biology* 17 (2007): 1908–1912. [doi:10.1016/j.cub.2007.10.008](https://doi.org/10.1016/j.cub.2007.10.008)
+- Kriegman, Sam, Douglas Blackiston, Michael Levin, and Josh Bongard. “A Scalable Pipeline for Designing Reconfigurable Organisms.” *Proceedings of the National Academy of Sciences* 117 (2020): 1853–1859. [doi:10.1073/pnas.1910837117](https://doi.org/10.1073/pnas.1910837117)
+- Kriegman, Sam, Douglas Blackiston, Michael Levin, and Josh Bongard. “Kinematic Self-Replication in Reconfigurable Organisms.” *Proceedings of the National Academy of Sciences* 118 (2021): e2112672118. [doi:10.1073/pnas.2112672118](https://doi.org/10.1073/pnas.2112672118)
+- Kristan-Tollmann, Edith, and Alexander Tollmann. “The Youngest Big Impact on Earth Deduced from Geological and Historical Evidence.” *Terra Nova* 6 (1994): 209–217. [doi:10.1111/j.1365-3121.1994.tb00656.x](https://doi.org/10.1111/j.1365-3121.1994.tb00656.x)
+- Kristensen, Hans M., and Robert S. Norris. “Global Nuclear Weapons Inventories, 1945–2013.” *Bulletin of the Atomic Scientists* 69, no. 5 (2013): 75–81. [doi:10.1177/0096340213501363](https://doi.org/10.1177/0096340213501363)
+- Kung, Tiffany H., et al. “Performance of ChatGPT on USMLE: Potential for AI-Assisted Medical Education Using Large Language Models.” *PLOS Digital Health* 2, no. 2 (2023): e0000198. [doi:10.1371/journal.pdig.0000198](https://doi.org/10.1371/journal.pdig.0000198)
+- Kunzmann, Michael R., Stephen L. Buchmann, John F. Edwards, Steven C. Thoenes, and Eric H. Erickson. “Africanized Bees in North America.” National Biological Service / US Geological Survey.
+- Kushnir, Yochanan, Mordechai Stein, Michela Biasutti, Yael Kiro, Yonaton Goldsmith, and Steven L. Goldstein. “Paleo Aridity in the Levant Driven by a Strong North Atlantic Latitudinal Surface Temperature Gradient and Present-Day Relevance.” *Proceedings of the National Academy of Sciences* 121, no. 47 (2024): e2407166121. [doi:10.1073/pnas.2407166121](https://doi.org/10.1073/pnas.2407166121)
+- Kutzbach, J. E., and R. G. Gallimore. “Pangaean Climates: Megamonsoons of the Megacontinent.” *Journal of Geophysical Research* 94 (1989): 3341–3357. [doi:10.1029/JD094iD03p03341](https://doi.org/10.1029/JD094iD03p03341)
+- Lai, Cecilia S. L., et al. “A Forkhead-Domain Gene Is Mutated in a Severe Speech and Language Disorder.” *Nature* 413 (2001): 519–523. [doi:10.1038/35097076](https://doi.org/10.1038/35097076)
+- Lam, Joseph. “The Invention and Development of the Alphabet.” In *Visible Language: Inventions of Writing in the Ancient Middle East and Beyond*, edited by Christopher Woods, 189–195. Oriental Institute Museum Publications 32. Chicago: Oriental Institute of the University of Chicago, 2010.
+- Lambeck, Kurt, et al. “Sea Level and Global Ice Volumes from the Last Glacial Maximum to the Holocene.” *Proceedings of the National Academy of Sciences* 111 (2014): 15296–15303. [doi:10.1073/pnas.1411762111](https://doi.org/10.1073/pnas.1411762111)
+- Lambert, André, and Kenneth J. Hsü. “Non-Annual Cycles of Varve-Like Sedimentation in Walensee, Switzerland.” *Sedimentology* 26 (1979): 453–461. [doi:10.1111/j.1365-3091.1979.tb00920.x](https://doi.org/10.1111/j.1365-3091.1979.tb00920.x)
+- Lamoreaux, S. K. “Demonstration of the Casimir Force in the 0.6 to 6 μm Range.” *Physical Review Letters* 78, no. 1 (1997): 5–8. [doi:10.1103/PhysRevLett.78.5](https://doi.org/10.1103/PhysRevLett.78.5)
+- Langer, Max C., Martin D. Ezcurra, Jonathas S. Bittencourt, and Fernando E. Novas. “The Origin and Early Evolution of Dinosaurs.” *Biological Reviews* 85 (2010): 55–110. [doi:10.1111/j.1469-185X.2009.00094.x](https://doi.org/10.1111/j.1469-185X.2009.00094.x)
+- Langner, Ralph. “Stuxnet: Dissecting a Cyberwarfare Weapon.” *IEEE Security & Privacy* 9, no. 3 (2011): 49–51. [doi:10.1109/MSP.2011.67](https://doi.org/10.1109/MSP.2011.67)
+- Larsen, Clark Spencer, et al. “Bioarchaeology of Neolithic Çatalhöyük Reveals Fundamental Transitions in Health, Mobility, and Lifestyle in Early Farmers.” *Proceedings of the National Academy of Sciences* 116, no. 26 (2019): 12615–12623. [doi:10.1073/pnas.1904345116](https://doi.org/10.1073/pnas.1904345116)
+- Laskar, J., and P. Robutel. “The Chaotic Obliquity of the Planets.” *Nature* 361 (1993): 608–612. [doi:10.1038/361608a0](https://doi.org/10.1038/361608a0)
+- Laskar, J., F. Joutel, and P. Robutel. “Stabilization of the Earth’s Obliquity by the Moon.” *Nature* 361 (1993): 615–617. [doi:10.1038/361615a0](https://doi.org/10.1038/361615a0)
+- Laskar, J., A. C. M. Correia, M. Gastineau, F. Joutel, B. Levrard, and P. Robutel. “Long Term Evolution and Chaotic Diffusion of the Insolation Quantities of Mars.” *Icarus* 170, no. 2 (2004): 343–364. [doi:10.1016/j.icarus.2004.04.005](https://doi.org/10.1016/j.icarus.2004.04.005)
+- Laurence, Richard, trans. *The Book of Enoch the Prophet*. Oxford: Parker, 1821.
+- Lazaridis, Iosif, et al. “Ancient Human Genomes Suggest Three Ancestral Populations for Present-Day Europeans.” *Nature* 513 (2014): 409–413. [doi:10.1038/nature13673](https://doi.org/10.1038/nature13673)
+- Le Cour, Paul. *L’Ère du Verseau: L’avènement de Ganimède*. Paris: Atlantis, 1937.
+- Lebel, C., and C. Beaulieu. “Longitudinal Development of Human Brain Wiring Continues from Childhood into Adulthood.” *Journal of Neuroscience* 31 (2011): 10937–10947. [doi:10.1523/JNEUROSCI.5302-10.2011](https://doi.org/10.1523/JNEUROSCI.5302-10.2011)
+- Lehner, Mark. *The Complete Pyramids*. London: Thames and Hudson, 1997.
+- Leibniz, Gottfried Wilhelm. *The Monadology and Other Philosophical Writings*. Translated by Robert Latta. Oxford: Clarendon Press, 1898.
+- Levchenko, Anastasia, Alexander Kanapin, Anastasia Samsonova, and Raul R. Gainetdinov. “Human Accelerated Regions and Other Human-Specific Sequence Variations in the Context of Evolution and Their Relevance for Brain Development.” *Genome Biology and Evolution* 10 (2018): 166–188. [doi:10.1093/gbe/evx240](https://doi.org/10.1093/gbe/evx240)
+- Levenson, Jon D. *The Death and Resurrection of the Beloved Son: The Transformation of Child Sacrifice in Judaism and Christianity*. New Haven: Yale University Press, 1993.
+- Levin, Michael. “Technological Approach to Mind Everywhere: An Experimentally-Grounded Framework for Understanding Diverse Bodies and Minds.” *Frontiers in Systems Neuroscience* 16 (2022): 768201. [doi:10.3389/fnsys.2022.768201](https://doi.org/10.3389/fnsys.2022.768201)
+- Levin, Ingeborg, and Vago Hesshaimer. “Radiocarbon: A Unique Tracer of Global Carbon Cycle Dynamics.” *Radiocarbon* 42 (2000): 69–80. [doi:10.1017/S0033822200053066](https://doi.org/10.1017/S0033822200053066)
+- Levine, Lee I. “Diversity in the Ancient Synagogue of Roman-Byzantine Palestine: Historical Implications.” In *Diversity and Rabbinization: Jewish Texts and Societies between 400 and 1000 CE*, edited by Gavin McDowell, Ron Naiweld, and Daniel Stökl Ben Ezra, 3–32. Cambridge: Open Book Publishers, 2021. [doi:10.11647/OBP.0219.01](https://doi.org/10.11647/OBP.0219.01)
+- Lewontin, R. C. “The Apportionment of Human Diversity.” *Evolutionary Biology* 6 (1972): 381–398. [doi:10.1007/978-1-4684-9063-3_14](https://doi.org/10.1007/978-1-4684-9063-3_14)
+- Li, Quanguo, et al. “Plumage Color Patterns of an Extinct Dinosaur.” *Science* 327 (2010): 1369–1372. [doi:10.1126/science.1186290](https://doi.org/10.1126/science.1186290)
+- Li, Quanguo, et al. “Reconstruction of *Microraptor* and the Evolution of Iridescent Plumage.” *Science* 335 (2012): 1215–1219. [doi:10.1126/science.1213780](https://doi.org/10.1126/science.1213780)
+- Libby, W. F. “Atmospheric Helium Three and Radiocarbon from Cosmic Radiation.” *Physical Review* 69, nos. 11–12 (1946): 671–672. [doi:10.1103/PhysRev.69.671.2](https://doi.org/10.1103/PhysRev.69.671.2)
+- Libby, Willard F. “Radiocarbon Dating.” Nobel Lecture, December 12, 1960. In *Nobel Lectures, Chemistry 1942–1962*, 593–610. Amsterdam: Elsevier, 1964.
+- Lieberman, Philip, and Robert McCarthy. “Tracking the Evolution of Language and Speech: Comparing Vocal Tracts to Identify Speech Capabilities.” *Expedition* 49, no. 2 (2007).
+- Lim, Timothy H. *The Dead Sea Scrolls: A Very Short Introduction*. 2nd ed. Oxford: Oxford University Press, 2017.
+- Lincoln, Tracey A., and Gerald F. Joyce. “Self-Sustained Replication of an RNA Enzyme.” *Science* 323 (2009): 1229–1232. [doi:10.1126/science.1167856](https://doi.org/10.1126/science.1167856)
+- Lindeman, Raymond L. “The Trophic-Dynamic Aspect of Ecology.” *Ecology* 23 (1942): 399–417. [doi:10.2307/1930126](https://doi.org/10.2307/1930126)
+- Lindsey, Hal. *There’s a New World Coming: A Prophetic Odyssey*. Santa Ana, CA: Vision House, 1973.
+- Lorenz, Edward N. “Deterministic Nonperiodic Flow.” *Journal of the Atmospheric Sciences* 20 (1963): 130–141. [doi:10.1175/1520-0469(1963)020<0130:DNF>2.0.CO;2](https://doi.org/10.1175/1520-0469(1963)020<0130:DNF>2.0.CO;2)
+- Lotka, Alfred J. *Elements of Physical Biology*. Baltimore: Williams & Wilkins, 1925.
+- Lu, Yuancheng, et al. “Reprogramming to Recover Youthful Epigenetic Information and Restore Vision.” *Nature* 588 (2020): 124–129. [doi:10.1038/s41586-020-2975-4](https://doi.org/10.1038/s41586-020-2975-4)
+- Lyell, Charles. *Principles of Geology*. 3 vols. London: John Murray, 1830–1833.
+- Lyell, K. M., ed. *Life, Letters and Journals of Sir Charles Lyell, Bart.* 2 vols. London: John Murray, 1881.
+- Lyons, Timothy W., Christopher T. Reinhard, and Noah J. Planavsky. “The Rise of Oxygen in Earth’s Early Ocean and Atmosphere.” *Nature* 506 (2014): 307–315. [doi:10.1038/nature13068](https://doi.org/10.1038/nature13068)
+- MacArthur, Robert H. “Population Ecology of Some Warblers of Northeastern Coniferous Forests.” *Ecology* 39 (1958): 599–619. [doi:10.2307/1931600](https://doi.org/10.2307/1931600)
+- Macdonell, A. A. *Vedic Mythology*. Strassburg: Karl J. Trübner, 1897.
+- MacLarnon, Ann M., and Gwen P. Hewitt. “The Evolution of Human Speech: The Role of Enhanced Breathing Control.” *American Journal of Physical Anthropology* 109 (1999): 341–363. [doi:10.1002/(SICI)1096-8644(199907)109:3<341::AID-AJPA5>3.0.CO;2-2](https://doi.org/10.1002/(SICI)1096-8644(199907)109:3<341::AID-AJPA5>3.0.CO;2-2)
+- Madhusudhan, Nikku, et al. “Carbon-Bearing Molecules in a Possible Hycean Atmosphere.” *Astrophysical Journal Letters* 956 (2023): L13. [doi:10.3847/2041-8213/acf577](https://doi.org/10.3847/2041-8213/acf577)
+- Madhusudhan, Nikku, et al. “New Constraints on DMS and DMDS in the Atmosphere of K2-18 b from JWST MIRI.” *Astrophysical Journal Letters* 983 (2025): L40. [doi:10.3847/2041-8213/adc1c8](https://doi.org/10.3847/2041-8213/adc1c8)
+- Magnússon, B., S. H. Magnússon, E. Ólafsson, and B. D. Sigurdsson. “Plant Colonization, Succession and Ecosystem Development on Surtsey with Reference to Neighbouring Islands.” *Biogeosciences* 11 (2014): 5521–5537. [doi:10.5194/bg-11-5521-2014](https://doi.org/10.5194/bg-11-5521-2014)
+- Maimonides, Moses. *Responsa*, no. 117, on the *Shi’ur Qomah*. Edited by Joshua Blau. 2nd ed. Jerusalem: Rubin Mass, 1986.
+- Mandelbrot, Benoît. *The Fractal Geometry of Nature*. San Francisco: W. H. Freeman, 1982. The word *fractal* first appeared in his *Les Objets fractals: Forme, hasard et dimension*. Paris: Flammarion, 1975.
+- Marciniak, Arkadiusz, et al. “Fragmenting Times: Interpreting a Bayesian Chronology for the Late Neolithic Occupation of Çatalhöyük East, Turkey.” *Antiquity* 89 (2015): 154–176. [doi:10.15184/aqy.2014.33](https://doi.org/10.15184/aqy.2014.33)
+- Mariette, Auguste. *The Monuments of Upper Egypt*. Translated by Alphonse Mariette. Alexandria and Cairo: A. Mourès; London: Trübner, 1877.
+- Marshall, Charles R. “Explaining the Cambrian ‘Explosion’ of Animals.” *Annual Review of Earth and Planetary Sciences* 34 (2006): 355–384. [doi:10.1146/annurev.earth.33.031504.103001](https://doi.org/10.1146/annurev.earth.33.031504.103001)
+- Martinez, Alberto A. “Giordano Bruno and the Heresy of Many Worlds.” *Annals of Science* 73, no. 4 (2016): 345–374. [doi:10.1080/00033790.2016.1193627](https://doi.org/10.1080/00033790.2016.1193627)
+- Marzke, Mary W. “Precision Grips, Hand Morphology, and Tools.” *American Journal of Physical Anthropology* 102 (1997): 91–110. [doi:10.1002/(SICI)1096-8644(199701)102:1<91::AID-AJPA8>3.0.CO;2-G](https://doi.org/10.1002/(SICI)1096-8644(199701)102:1<91::AID-AJPA8>3.0.CO;2-G)
+- Massa, Gioia D., et al. “VEG-01: Veggie Hardware Validation Testing on the International Space Station.” *Open Agriculture* 2 (2017): 33–41. [doi:10.1515/opag-2017-0003](https://doi.org/10.1515/opag-2017-0003)
+- Matero, I. S. O., et al. “The 8.2 ka Cooling Event Caused by Laurentide Ice Saddle Collapse.” *Earth and Planetary Science Letters* 473 (2017): 205–214. [doi:10.1016/j.epsl.2017.06.011](https://doi.org/10.1016/j.epsl.2017.06.011)
+- Matsumoto, Katsumi. “Radiocarbon-Based Circulation Age of the World Oceans.” *Journal of Geophysical Research: Oceans* 112 (2007): C09004. [doi:10.1029/2007JC004095](https://doi.org/10.1029/2007JC004095)
+- Matsuoka, Yoshihiro, et al. “A Single Domestication for Maize Shown by Multilocus Microsatellite Genotyping.” *Proceedings of the National Academy of Sciences* 99, no. 9 (2002): 6080–6084. [doi:10.1073/pnas.052125199](https://doi.org/10.1073/pnas.052125199)
+- Mayor, Adrienne. *The First Fossil Hunters: Paleontology in Greek and Roman Times*. Princeton: Princeton University Press, 2000.
+- Mayor, Michel, and Didier Queloz. “A Jupiter-Mass Companion to a Solar-Type Star.” *Nature* 378 (1995): 355–359. [doi:10.1038/378355a0](https://doi.org/10.1038/378355a0)
+- McGinnis, William, and Robb Krumlauf. “Homeobox Genes and Axial Patterning.” *Cell* 68 (1992): 283–302. [doi:10.1016/0092-8674(92)90471-N](https://doi.org/10.1016/0092-8674(92)90471-N)
+- McKay, Christopher P., Owen B. Toon, and James F. Kasting. “Making Mars Habitable.” *Nature* 352 (1991): 489–496. [doi:10.1038/352489a0](https://doi.org/10.1038/352489a0)
+- Meadows, Donella H., Dennis L. Meadows, Jørgen Randers, and William W. Behrens III. *The Limits to Growth*. New York: Universe Books, 1972.
+- Meeus, Jean. *Astronomical Algorithms*. 2nd ed. Richmond, VA: Willmann-Bell, 1998.
+- Meeus, Jean. *Mathematical Astronomy Morsels*. Richmond, VA: Willmann-Bell, 1997.
+- Meier, John P. *A Marginal Jew: Rethinking the Historical Jesus*. Vol. 1. New York: Doubleday, 1991.
+- Meinecke-Tillmann, Sabine, and B. Meinecke. “Experimental Chimaeras: Removal of Reproductive Barrier between Sheep and Goat.” *Nature* 307 (1984): 637–638. [doi:10.1038/307637a0](https://doi.org/10.1038/307637a0)
+- Mekhaldi, Florian, et al. “Multiradionuclide Evidence for the Solar Origin of the Cosmic-Ray Events of AD 774/5 and 993/4.” *Nature Communications* 6 (2015): 8611. [doi:10.1038/ncomms9611](https://doi.org/10.1038/ncomms9611)
+- Mellinkoff, Ruth. *The Horned Moses in Medieval Art and Thought*. Berkeley: University of California Press, 1970.
+- Meltzer, David J., Vance T. Holliday, Michael D. Cannon, and D. Shane Miller. “Chronological Evidence Fails to Support Claim of an Isochronous Widespread Layer of Cosmic Impact Indicators Dated to 12,800 Years Ago.” *Proceedings of the National Academy of Sciences* 111 (2014): E2162–E2171. [doi:10.1073/pnas.1401150111](https://doi.org/10.1073/pnas.1401150111)
+- Meltzer, Michael. *When Biospheres Collide: A History of NASA’s Planetary Protection Programs*. NASA SP-2011-4234. Washington, DC: NASA, 2011.
+- Mendenhall, George E. “Covenant Forms in Israelite Tradition.” *The Biblical Archaeologist* 17, no. 3 (1954): 50–76. [doi:10.2307/3209151](https://doi.org/10.2307/3209151)
+- Mendez, Fernando L., et al. “An African American Paternal Lineage Adds an Extremely Ancient Root to the Human Y Chromosome Phylogenetic Tree.” *American Journal of Human Genetics* 92 (2013): 454–459. [doi:10.1016/j.ajhg.2013.02.002](https://doi.org/10.1016/j.ajhg.2013.02.002)
+- Mercer, Samuel A. B. *The Pyramid Texts in Translation and Commentary*. 4 vols. New York: Longmans, Green, 1952.
+- Mercier, Raymond P. “Geodesy.” In *The History of Cartography*, vol. 2, book 1, *Cartography in the Traditional Islamic and South Asian Societies*, edited by J. B. Harley and David Woodward, 175–188. Chicago: University of Chicago Press, 1992.
+- Meselson, Matthew, et al. “The Sverdlovsk Anthrax Outbreak of 1979.” *Science* 266 (1994): 1202–1208. [doi:10.1126/science.7973702](https://doi.org/10.1126/science.7973702)
+- Metzger, Bruce M. *The Early Versions of the New Testament: Their Origin, Transmission, and Limitations*. Oxford: Clarendon Press, 1977.
+- Metzger, Bruce M. *A Textual Commentary on the Greek New Testament*. London: United Bible Societies, 1971.
+- Mi, Sha, et al. “Syncytin Is a Captive Retroviral Envelope Protein Involved in Human Placental Morphogenesis.” *Nature* 403 (2000): 785–789. [doi:10.1038/35001608](https://doi.org/10.1038/35001608)
+- Michelson, Albert A., and Edward W. Morley. “On the Relative Motion of the Earth and the Luminiferous Ether.” *American Journal of Science*, 3rd ser., 34, no. 203 (1887): 333–345. [doi:10.2475/ajs.s3-34.203.333](https://doi.org/10.2475/ajs.s3-34.203.333)
+- MICrONS Consortium. “Functional Connectomics Spanning Multiple Areas of Mouse Visual Cortex.” *Nature* 640 (2025): 435–447. [doi:10.1038/s41586-025-08790-w](https://doi.org/10.1038/s41586-025-08790-w)
+- Miège, Clément, et al. “Southeast Greenland High Accumulation Rates Derived from Firn Cores and Ground-Penetrating Radar.” *Annals of Glaciology* 54, no. 63 (2013): 322–332. [doi:10.3189/2013AoG63A358](https://doi.org/10.3189/2013AoG63A358)
+- Milik, J. T., ed. *The Books of Enoch: Aramaic Fragments of Qumrân Cave 4*. Oxford: Clarendon Press, 1976.
+- Mill, John Stuart. *Considerations on Representative Government*. London: Parker, Son, and Bourn, 1861.
+- Millard, A. R. “The Etymology of Eden.” *Vetus Testamentum* 34 (1984): 103–106. [doi:10.1163/156853384X00133](https://doi.org/10.1163/156853384X00133)
+- Miller, Stanley L. “A Production of Amino Acids under Possible Primitive Earth Conditions.” *Science* 117 (1953): 528–529. [doi:10.1126/science.117.3046.528](https://doi.org/10.1126/science.117.3046.528)
+- Mitchell, Melanie, and David C. Krakauer. “The Debate over Understanding in AI’s Large Language Models.” *Proceedings of the National Academy of Sciences* 120, no. 13 (2023): e2215907120. [doi:10.1073/pnas.2215907120](https://doi.org/10.1073/pnas.2215907120)
+- Mittelholz, A., C. L. Johnson, J. M. Feinberg, B. Langlais, and R. J. Phillips. “Timing of the Martian Dynamo: New Constraints for a Core Field 4.5 and 3.7 Ga Ago.” *Science Advances* 6, no. 18 (2020): eaba0513. [doi:10.1126/sciadv.aba0513](https://doi.org/10.1126/sciadv.aba0513)
+- Miyake, Fusa, Kentaro Nagaya, Kimiaki Masuda, and Toshio Nakamura. “A Signature of Cosmic-Ray Increase in AD 774–775 from Tree Rings in Japan.” *Nature* 486 (2012): 240–242. [doi:10.1038/nature11123](https://doi.org/10.1038/nature11123)
+- Monson, John. “The New ‘Ain Dara Temple: Closest Solomonic Parallel.” *Biblical Archaeology Review* 26, no. 3 (May/June 2000).
+- Montgomery, David R. “Soil Erosion and Agricultural Sustainability.” *Proceedings of the National Academy of Sciences* 104 (2007): 13268–13272. [doi:10.1073/pnas.0611508104](https://doi.org/10.1073/pnas.0611508104)
+- Montgomery, James A. *A Critical and Exegetical Commentary on the Book of Daniel*. International Critical Commentary. Edinburgh: T. & T. Clark, 1927.
+- Mora, Camilo, et al. “How Many Species Are There on Earth and in the Ocean?” *PLoS Biology* 9, no. 8 (2011): e1001127. [doi:10.1371/journal.pbio.1001127](https://doi.org/10.1371/journal.pbio.1001127)
+- Moret, Pierre, Priscilla Muriel, Ricardo Jaramillo, and Olivier Dangles. “Humboldt’s *Tableau Physique* Revisited.” *Proceedings of the National Academy of Sciences* 116 (2019): 12889–12894. [doi:10.1073/pnas.1904585116](https://doi.org/10.1073/pnas.1904585116)
+- Morris, Ian D. “Mecca and Macoraba.” *Al-ʿUṣūr al-Wusṭā* 26 (2018): 1–60.
+- Mosshammer, Alden A. *The Easter Computus and the Origins of the Christian Era*. Oxford: Oxford University Press, 2008.
+- Mourtzinis, Spyridon, and Shawn P. Conley. “Delineating Soybean Maturity Groups across the United States.” *Agronomy Journal* 109 (2017): 1397–1403. [doi:10.2134/agronj2016.10.0581](https://doi.org/10.2134/agronj2016.10.0581)
+- Mullins, Daniel Austin, Daniel Hoyer, Christina Collins, et al. “A Systematic Assessment of ‘Axial Age’ Proposals Using Global Comparative Historical Evidence.” *American Sociological Review* 83, no. 3 (2018): 596–626. [doi:10.1177/0003122418772567](https://doi.org/10.1177/0003122418772567)
+- NASA Exoplanet Science Institute. *NASA Exoplanet Archive*. exoplanetarchive.ipac.caltech.edu.
+- NASA. *Habitable Worlds Observatory*. Mission concept. habitableworldsobservatory.org.
+- Nash, David J., T. Jake R. Ciborowski, J. Stewart Ullyott, Mike Parker Pearson, Timothy Darvill, Susan Greaney, Georgios Maniatis, and Katy Whitaker. “Origins of the Sarsen Megaliths at Stonehenge.” *Science Advances* 6, no. 31 (2020): eabc0133. [doi:10.1126/sciadv.abc0133](https://doi.org/10.1126/sciadv.abc0133)
+- National Academies of Sciences, Engineering, and Medicine. *Reflecting Sunlight: Recommendations for Solar Geoengineering Research and Research Governance*. Washington, DC: National Academies Press, 2021. [doi:10.17226/25762](https://doi.org/10.17226/25762)
+- Naylor, E. “Tidal and Diurnal Rhythms of Locomotory Activity in *Carcinus maenas* (L.).” *Journal of Experimental Biology* 35 (1958): 602–610. [doi:10.1242/jeb.35.3.602](https://doi.org/10.1242/jeb.35.3.602)
+- Nehmé, Laïla. “A Glimpse of the Development of the Nabataean Script into Arabic Based on Old and New Epigraphic Material.” In *The Development of Arabic as a Written Language*, edited by M. C. A. Macdonald, 47–88. Supplement to the Proceedings of the Seminar for Arabian Studies 40. Oxford: Archaeopress, 2010.
+- Nehring, Richard. *Giant Oil Fields and World Oil Resources*. R-2284-CIA. Santa Monica, CA: RAND Corporation, 1978.
+- Nesbitt, Sterling J., et al. “The Theropod Furcula.” *Journal of Morphology* 270 (2009): 856–879. [doi:10.1002/jmor.10724](https://doi.org/10.1002/jmor.10724)
+- Neugebauer, O. “The Alleged Babylonian Discovery of the Precession of the Equinoxes.” *Journal of the American Oriental Society* 70, no. 1 (1950): 1–8. [doi:10.2307/595428](https://doi.org/10.2307/595428)
+- Newman, William L. *Geologic Time*. General Interest Publication. Online edition, version 1.2. Reston, VA: U.S. Geological Survey, 1997. [doi:10.3133/7000016](https://doi.org/10.3133/7000016)
+- Newton, Isaac. *Philosophiae naturalis principia mathematica*. London: Royal Society, 1687.
+- Newton, Isaac. *The Chronology of Ancient Kingdoms Amended*. London: J. Tonson, J. Osborn and T. Longman, 1728.
+- Nicholas of Cusa. *De docta ignorantia* (On Learned Ignorance). 1440.
+- Nicolussi, Kurt, et al. “A 9111 Year Long Conifer Tree-Ring Chronology for the European Alps: A Base for Environmental and Climatic Investigations.” *The Holocene* 19 (2009): 909–920. [doi:10.1177/0959683609336565](https://doi.org/10.1177/0959683609336565)
+- Nielsen, Alec A. K., et al. “Genetic Circuit Design Automation.” *Science* 352 (2016): aac7341. [doi:10.1126/science.aac7341](https://doi.org/10.1126/science.aac7341)
+- Nielsen, Julius, et al. “Eye Lens Radiocarbon Reveals Centuries of Longevity in the Greenland Shark (*Somniosus microcephalus*).” *Science* 353 (2016): 702–704. [doi:10.1126/science.aaf1703](https://doi.org/10.1126/science.aaf1703)
+- Nietzsche, Friedrich. *Thus Spoke Zarathustra*. German, 1883–1885.
+- Nietzsche, Friedrich. *The Gay Science* (*Die fröhliche Wissenschaft*). German, 1882. Translation: Thomas Common, *The Joyful Wisdom*, vol. 10 of *The Complete Works of Friedrich Nietzsche*, edited by Oscar Levy (1910).
+- Nishikimi, Morimitsu, et al. “Cloning and Chromosomal Mapping of the Human Nonfunctional Gene for L-Gulono-γ-lactone Oxidase, the Enzyme for L-Ascorbic Acid Biosynthesis Missing in Man.” *Journal of Biological Chemistry* 269 (1994): 13685–13688. [doi:10.1016/S0021-9258(17)36884-9](https://doi.org/10.1016/S0021-9258(17)36884-9)
+- Nissen, Hans J., Peter Damerow, and Robert K. Englund. *Archaic Bookkeeping: Early Writing and Techniques of Economic Administration in the Ancient Near East*. Translated by Paul Larsen. Chicago: University of Chicago Press, 1993.
+- Nissenbaum, Arie. “Dead Sea Asphalts: Historical Aspects.” *AAPG Bulletin* 62 (1978): 837–844. [doi:10.1306/C1EA4E5F-16C9-11D7-8645000102C1865D](https://doi.org/10.1306/C1EA4E5F-16C9-11D7-8645000102C1865D)
+- Nordyke, Milo D. “The Soviet Program for Peaceful Uses of Nuclear Explosions.” *Science & Global Security* 7, no. 1 (1998): 1–117. [doi:10.1080/08929889808426448](https://doi.org/10.1080/08929889808426448)
+- Norell, Mark A., James M. Clark, Luis M. Chiappe, and Demberelyin Dashzeveg. “A Nesting Dinosaur.” *Nature* 378 (1995): 774–776. [doi:10.1038/378774a0](https://doi.org/10.1038/378774a0)
+- Notroff, Jens, et al. “More Than a Vulture: A Response to Sweatman and Tsikritsis.” *Mediterranean Archaeology and Archaeometry* 17, no. 2 (2017): 57–74.
+- Novak, Ben J., et al. “Endangered Przewalski’s Horse, *Equus przewalskii*, Cloned from Historically Cryopreserved Cells.” *Animals* 15, no. 5 (2025): 613. [doi:10.3390/ani15050613](https://doi.org/10.3390/ani15050613)
+- Noyce, Ryan S., Seth Lederman, and David H. Evans. “Construction of an Infectious Horsepox Virus Vaccine from Chemically Synthesized DNA Fragments.” *PLOS ONE* 13, no. 1 (2018): e0188453. [doi:10.1371/journal.pone.0188453](https://doi.org/10.1371/journal.pone.0188453)
+- Nunn, Patrick D., and Nicholas J. Reid. “Aboriginal Memories of Inundation of the Australian Coast Dating from More than 7000 Years Ago.” *Australian Geographer* 47 (2016): 11–47. [doi:10.1080/00049182.2015.1077539](https://doi.org/10.1080/00049182.2015.1077539)
+- Nurk, Sergey, et al. “The Complete Sequence of a Human Genome.” *Science* 376 (2022): 44–53. [doi:10.1126/science.abj6987](https://doi.org/10.1126/science.abj6987)
+- O’Connor, David. “The Narmer Palette: A New Interpretation.” In *Before the Pyramids: The Origins of Egyptian Civilization*, edited by Emily Teeter, 145–152. Oriental Institute Museum Publications 33. Chicago: Oriental Institute of the University of Chicago, 2011.
+- O’Brien, Stephen J., et al. “Genetic Basis for Species Vulnerability in the Cheetah.” *Science* 227 (1985): 1428–1434. [doi:10.1126/science.2983425](https://doi.org/10.1126/science.2983425)
+- O’Connor, Patrick M., and Leon P. A. M. Claessens. “Basic Avian Pulmonary Design and Flow-Through Ventilation in Non-Avian Theropod Dinosaurs.” *Nature* 436 (2005): 253–256. [doi:10.1038/nature03716](https://doi.org/10.1038/nature03716)
+- O’Connor, Jim E., et al. “The Missoula and Bonneville Floods: A Review of Ice-Age Megafloods in the Columbia River Basin.” *Earth-Science Reviews* 208 (2020): 103181. [doi:10.1016/j.earscirev.2020.103181](https://doi.org/10.1016/j.earscirev.2020.103181)
+- Ohno, Susumu. “So Much ‘Junk’ DNA in Our Genome.” *Brookhaven Symposia in Biology* 23 (1972): 366–370.
+- Ohta, Yuriko, and Morimitsu Nishikimi. “Random Nucleotide Substitutions in Primate Nonfunctional Gene for L-Gulono-γ-lactone Oxidase, the Missing Enzyme in L-Ascorbic Acid Biosynthesis.” *Biochimica et Biophysica Acta* 1472 (1999): 408–411. [doi:10.1016/S0304-4165(99)00123-3](https://doi.org/10.1016/S0304-4165(99)00123-3)
+- Olkowicz, Seweryn, et al. “Birds Have Primate-Like Numbers of Neurons in the Forebrain.” *Proceedings of the National Academy of Sciences* 113 (2016): 7255–7260. [doi:10.1073/pnas.1517131113](https://doi.org/10.1073/pnas.1517131113)
+- Olshansky, S. Jay, et al. “Implausibility of Radical Life Extension in Humans in the Twenty-First Century.” *Nature Aging* 4 (2024): 1635–1642. [doi:10.1038/s43587-024-00702-3](https://doi.org/10.1038/s43587-024-00702-3)
+- Oparin, A. I. *Proiskhozhdenie zhizni*. Moscow, 1924. In English: *The Origin of Life*. New York: Macmillan, 1938.
+- Oppenheim, A. Leo. *Ancient Mesopotamia: Portrait of a Dead Civilization*. Chicago: University of Chicago Press, 1964. Revised edition completed by Erica Reiner, 1977.
+- Ord, Toby. *The Precipice: Existential Risk and the Future of Humanity*. London: Bloomsbury, 2020.
+- Ordonez, Nadia, et al. “Worse Comes to Worst: Bananas and Panama Disease—When Plant and Pathogen Clones Meet.” *PLOS Pathogens* 11, no. 11 (2015): e1005197. [doi:10.1371/journal.ppat.1005197](https://doi.org/10.1371/journal.ppat.1005197)
+- Orton, David, et al. “A Tale of Two Tells: Dating the Çatalhöyük West Mound.” *Antiquity* 92, no. 363 (2018): 620–639. [doi:10.15184/aqy.2018.91](https://doi.org/10.15184/aqy.2018.91)
+- Ostrom, John H. *Osteology of Deinonychus antirrhopus, an Unusual Theropod from the Lower Cretaceous of Montana*. Peabody Museum of Natural History Bulletin 30. New Haven: Yale University, 1969.
+- Ostrom, John H. “The Ancestry of Birds.” *Nature* 242 (1973): 136. [doi:10.1038/242136a0](https://doi.org/10.1038/242136a0)
+- *Treaty on Principles Governing the Activities of States in the Exploration and Use of Outer Space, Including the Moon and Other Celestial Bodies*. 1967.
+- Ouyang, Yan, et al. “Resonating Circadian Clocks Enhance Fitness in Cyanobacteria.” *Proceedings of the National Academy of Sciences* 95 (1998): 8660–8664. [doi:10.1073/pnas.95.15.8660](https://doi.org/10.1073/pnas.95.15.8660)
+- Ownbey, Marion. “Natural Hybridization and Amphiploidy in the Genus *Tragopogon*.” *American Journal of Botany* 37 (1950): 487–499. [doi:10.1002/j.1537-2197.1950.tb11033.x](https://doi.org/10.1002/j.1537-2197.1950.tb11033.x)
+- Padian, Kevin, and Luis M. Chiappe. “The Origin and Early Evolution of Birds.” *Biological Reviews* 73 (1998): 1–42. [doi:10.1111/j.1469-185X.1997.tb00024.x](https://doi.org/10.1111/j.1469-185X.1997.tb00024.x)
+- Pagels, Elaine. *The Gnostic Gospels*. New York: Random House, 1979. Reprint, New York: Vintage Books, 1989.
+- Pakkenberg, B., et al. “Aging and the Human Neocortex.” *Experimental Gerontology* 38 (2003): 95–99. [doi:10.1016/S0531-5565(02)00151-1](https://doi.org/10.1016/S0531-5565(02)00151-1)
+- Paleari, Chiara I., et al. “Cosmogenic Radionuclides Reveal an Extreme Solar Particle Storm near a Solar Minimum 9125 Years BP.” *Nature Communications* 13 (2022): 214. [doi:10.1038/s41467-021-27891-4](https://doi.org/10.1038/s41467-021-27891-4)
+- Palmer, Susan J. *Aliens Adored: Raël’s UFO Religion*. New Brunswick, NJ: Rutgers University Press, 2004.
+- Pardee, J. T. “Unusual Currents in Glacial Lake Missoula, Montana.” *Geological Society of America Bulletin* 53 (1942): 1569–1600. [doi:10.1130/GSAB-53-1569](https://doi.org/10.1130/GSAB-53-1569)
+- Pareschi, Maria Teresa, Enzo Boschi, and Massimiliano Favalli. “Holocene Tsunamis from Mount Etna and the Fate of Israeli Neolithic Communities.” *Geophysical Research Letters* 34 (2007): L16317. [doi:10.1029/2007GL030717](https://doi.org/10.1029/2007GL030717)
+- Parker, Julie Faith. “Blaming Eve Alone: Translation, Omission, and Implications of עמה in Genesis 3:6b.” *Journal of Biblical Literature* 132, no. 4 (2013): 729–747. [doi:10.1353/jbl.2013.0050](https://doi.org/10.1353/jbl.2013.0050)
+- Parpola, Asko. “Unicorn Bull and Victory Parade.” In *Walking with the Unicorn: Social Organization and Material Culture in Ancient South Asia. Jonathan Mark Kenoyer Felicitation Volume*, 435–444. Oxford: Archaeopress, 2018. [doi:10.2307/j.ctv19vbgkc.32](https://doi.org/10.2307/j.ctv19vbgkc.32)
+- Parsons, Thomas J., et al. “A High Observed Substitution Rate in the Human Mitochondrial DNA Control Region.” *Nature Genetics* 15 (1997): 363–368. [doi:10.1038/ng0497-363](https://doi.org/10.1038/ng0497-363)
+- Parsons, Barry, and John G. Sclater. “An Analysis of the Variation of Ocean Floor Bathymetry and Heat Flow with Age.” *Journal of Geophysical Research* 82 (1977): 803–827. [doi:10.1029/JB082i005p00803](https://doi.org/10.1029/JB082i005p00803)
+- Pascal, Blaise. *Pensées*. 1670. Translation: W. F. Trotter. London: J. M. Dent, 1931.
+- Pastuzyn, Elissa D., et al. “The Neuronal Gene *Arc* Encodes a Repurposed Retrotransposon Gag Protein That Mediates Intercellular RNA Transfer.” *Cell* 172 (2018): 275–288. [doi:10.1016/j.cell.2017.12.024](https://doi.org/10.1016/j.cell.2017.12.024)
+- Patrick, J. “Midwinter Sunrise at Newgrange.” *Nature* 249 (1974): 517–519. [doi:10.1038/249517a0](https://doi.org/10.1038/249517a0)
+- Paulus, Heinrich Eberhard Gottlob. *Das Leben Jesu als Grundlage einer reinen Geschichte des Urchristentums*. 2 vols. Heidelberg: C. F. Winter, 1828.
+- Pauly, D., and V. Christensen. “Primary Production Required to Sustain Global Fisheries.” *Nature* 374 (1995): 255–257. [doi:10.1038/374255a0](https://doi.org/10.1038/374255a0)
+- Payne-Gaposchkin, Cecilia. “Myth and Science: *Hamlet’s Mill*.” *Journal for the History of Astronomy* 3 (1972): 206–211. [doi:10.1177/002182867200300306](https://doi.org/10.1177/002182867200300306)
+- Percival, Henry R., ed. *The Seven Ecumenical Councils of the Undivided Church*. *Nicene and Post-Nicene Fathers*, second series, vol. 14. Oxford: James Parker; New York: Christian Literature Company, 1900.
+- Peter, J. M., et al. “¹⁴C Ages of Hydrothermal Petroleum and Carbonate in Guaymas Basin, Gulf of California: Implications for Oil Generation, Expulsion, and Migration.” *Geology* 19 (1991): 253–256. [doi:10.1130/0091-7613(1991)019<0253:CAOHPA>2.3.CO;2](https://doi.org/10.1130/0091-7613(1991)019<0253:CAOHPA>2.3.CO;2)
+- Petrie, W. M. Flinders. *Six Temples at Thebes, 1896*. With a chapter by Wilhelm Spiegelberg. London: Bernard Quaritch, 1897.
+- Pettinato, Giovanni. *The Archives of Ebla: An Empire Inscribed in Clay*. Garden City, NY: Doubleday, 1981.
+- Pettinato, Giovanni. “Ebla and the Bible.” *Biblical Archaeologist* 43 (1980): 203–216. [doi:10.2307/3209794](https://doi.org/10.2307/3209794)
+- Planck Collaboration. “Planck 2018 Results: VI. Cosmological Parameters.” *Astronomy & Astrophysics* 641 (2020): A6. [doi:10.1051/0004-6361/201833910](https://doi.org/10.1051/0004-6361/201833910)
+- Platvoet, Jan G. “Nyame ne Aberewa: Towards a History of Akan Notions of ‘God.’” *Ghana Bulletin of Theology*, n.s., 4 (2012): 41–68.
+- Podlutsky, A. J., et al. “A New Field Record for Bat Longevity.” *The Journals of Gerontology: Series A* 60, no. 11 (2005): 1366–1368. [doi:10.1093/gerona/60.11.1366](https://doi.org/10.1093/gerona/60.11.1366)
+- Poliseno, Laura, et al. “A Coding-Independent Function of Gene and Pseudogene mRNAs Regulates Tumour Biology.” *Nature* 465 (2010): 1033–1038. [doi:10.1038/nature09144](https://doi.org/10.1038/nature09144)
+- Pollard, Katherine S., et al. “An RNA Gene Expressed during Cortical Development Evolved Rapidly in Humans.” *Nature* 443 (2006): 167–172. [doi:10.1038/nature05113](https://doi.org/10.1038/nature05113)
+- Pollard, Katherine S., et al. “Forces Shaping the Fastest Evolving Regions in the Human Genome.” *PLoS Genetics* 2, no. 10 (2006): e168. [doi:10.1371/journal.pgen.0020168](https://doi.org/10.1371/journal.pgen.0020168)
+- Popović, Mladen, Maruf A. Dhali, Lambert Schomaker, Johannes van der Plicht, Kaare Lund Rasmussen, Jacopo La Nasa, Ilaria Degano, Maria Perla Colombini, and Eibert Tigchelaar. “Dating Ancient Manuscripts Using Radiocarbon and AI-Based Writing Style Analysis.” *PLOS One* 20, no. 6 (2025): e0323185. [doi:10.1371/journal.pone.0323185](https://doi.org/10.1371/journal.pone.0323185)
+- Powell, Kendall. “How Biologists Are Creating Life-like Cells from Scratch.” *Nature* 563 (2018): 172–175. [doi:10.1038/d41586-018-07289-x](https://doi.org/10.1038/d41586-018-07289-x)
+- Poznik, G. David, et al. “Sequencing Y Chromosomes Resolves Discrepancy in Time to Common Ancestor of Males versus Females.” *Science* 341 (2013): 562–565. [doi:10.1126/science.1237619](https://doi.org/10.1126/science.1237619)
+- Prigogine, Ilya, and Isabelle Stengers. *Order Out of Chaos: Man’s New Dialogue with Nature*. New York: Bantam, 1984.
+- Pritchard, James B., ed. *Ancient Near Eastern Texts Relating to the Old Testament*. 3rd ed. with supplement. Princeton: Princeton University Press, 1969.
+- Prüfer, Kay, et al. “The Complete Genome Sequence of a Neanderthal from the Altai Mountains.” *Nature* 505 (2014): 43–49. [doi:10.1038/nature12886](https://doi.org/10.1038/nature12886)
+- Prüfer, Kay, et al. “The Bonobo Genome Compared with the Chimpanzee and Human Genomes.” *Nature* 486 (2012): 527–531. [doi:10.1038/nature11128](https://doi.org/10.1038/nature11128)
+- Prum, Richard O. *The Evolution of Beauty: How Darwin’s Forgotten Theory of Mate Choice Shapes the Animal World*. New York: Doubleday, 2017.
+- Prum, Richard O. “Aesthetic Evolution by Mate Choice: Darwin’s *Really* Dangerous Idea.” *Philosophical Transactions of the Royal Society B* 367 (2012): 2253–2265. [doi:10.1098/rstb.2011.0285](https://doi.org/10.1098/rstb.2011.0285)
+- Ramanathan, V., et al. “Cloud-Radiative Forcing and Climate: Results from the Earth Radiation Budget Experiment.” *Science* 243 (1989): 57–63. [doi:10.1126/science.243.4887.57](https://doi.org/10.1126/science.243.4887.57)
+- Rands, Chris M., et al. “8.2% of the Human Genome Is Constrained: Variation in Rates of Turnover across Functional Element Classes in the Human Lineage.” *PLoS Genetics* 10 (2014): e1004525. [doi:10.1371/journal.pgen.1004525](https://doi.org/10.1371/journal.pgen.1004525)
+- Rasmussen, S. O., et al. “A New Greenland Ice Core Chronology for the Last Glacial Termination.” *Journal of Geophysical Research: Atmospheres* 111, no. D6 (2006). [doi:10.1029/2005JD006079](https://doi.org/10.1029/2005JD006079)
+- Rast, Walter E., and R. Thomas Schaub. *Bâb edh-Dhrâ‘: Excavations at the Town Site (1975–1981)*. Reports of the Expedition to the Dead Sea Plain, Jordan, vol. 2. Winona Lake, IN: Eisenbrauns, 2003.
+- Rast, Walter E., and R. Thomas Schaub. “Survey of the Southeastern Plain of the Dead Sea, 1973.” *Annual of the Department of Antiquities of Jordan* 19 (1974): 5–53.
+- Rast, Walter E. “Building on Marl: The Case of Bāb adh-Dhrā‘.” In *Studies in the History and Archaeology of Jordan* 5, 123–128. Amman: Department of Antiquities, 1995.
+- Rast, Walter E. “Tracing the Course of EB IV Pastoralism and Sedentism in Transjordan and the Negev.” In *Studies in the History and Archaeology of Jordan* 7, 205–210. Amman: Department of Antiquities, 2001.
+- Rattray, R. Sutherland. *Ashanti Proverbs (The Primitive Ethics of a Savage People)*. Oxford: Clarendon Press, 1916.
+- Raup, David M. “Conflicts between Darwin and Paleontology.” *Field Museum of Natural History Bulletin* 50, no. 1 (January 1979): 22–29.
+- Raup, David M. *The Nemesis Affair: A Story of the Death of Dinosaurs and the Ways of Science*. New York: W. W. Norton, 1986.
+- Rawlins, Dennis, and Keith Pickering. “Astronomical Orientation of the Pyramids.” *Nature* 412 (2001): 699. [doi:10.1038/35089138](https://doi.org/10.1038/35089138)
+- Reade, Julian. *Early Etched Beads and the Indus-Mesopotamia Trade*. British Museum Occasional Paper 2. London: British Museum, 1979.
+- Reader, C. D. “A Geomorphological Study of the Giza Necropolis, with Implications for the Development of the Site.” *Archaeometry* 43 (2001): 149–165. [doi:10.1111/1475-4754.00009](https://doi.org/10.1111/1475-4754.00009)
+- Rees, Martin. *Our Final Century: Will the Human Race Survive the Twenty-First Century?* London: Heinemann, 2003.
+- Regev, Johanna, Pierre de Miroschedji, Raphael Greenberg, Eliot Braun, Zvi Greenhut, and Elisabetta Boaretto. “Chronology of the Early Bronze Age in the Southern Levant: New Analysis for a High Chronology.” *Radiocarbon* 54, nos. 3–4 (2012): 525–566. [doi:10.1017/S003382220004724X](https://doi.org/10.1017/S003382220004724X)
+- Reich, David, et al. “Reconstructing Indian Population History.” *Nature* 461 (2009): 489–494. [doi:10.1038/nature08365](https://doi.org/10.1038/nature08365)
+- Reich, David, et al. “Genetic History of an Archaic Hominin Group from Denisova Cave in Siberia.” *Nature* 468 (2010): 1053–1060. [doi:10.1038/nature09710](https://doi.org/10.1038/nature09710)
+- Reimer, Paula J., et al. “The IntCal20 Northern Hemisphere Radiocarbon Age Calibration Curve (0–55 cal kBP).” *Radiocarbon* 62 (2020): 725–757. [doi:10.1017/RDC.2020.41](https://doi.org/10.1017/RDC.2020.41)
+- Renfrew, Colin, and Bin Liu. “The Emergence of Complex Society in China: The Case of Liangzhu.” *Antiquity* 92, no. 364 (2018): 975–990. [doi:10.15184/aqy.2018.60](https://doi.org/10.15184/aqy.2018.60)
+- Renne, P. R., W. D. Sharp, A. L. Deino, G. Orsi, and L. Civetta. “⁴⁰Ar/³⁹Ar Dating into the Historical Realm: Calibration against Pliny the Younger.” *Science* 277 (1997): 1279–1280. [doi:10.1126/science.277.5330.1279](https://doi.org/10.1126/science.277.5330.1279)
+- Reyburn, William D., and Euan McG. Fry. *A Handbook on Genesis*. UBS Helps for Translators. New York: United Bible Societies, 1997.
+- Richter, Daniel, et al. “The Age of the Hominin Fossils from Jebel Irhoud, Morocco, and the Origins of the Middle Stone Age.” *Nature* 546 (2017): 293–296. [doi:10.1038/nature22335](https://doi.org/10.1038/nature22335)
+- Ridpath, Ian. “Investigating the Sirius 'Mystery.'” *Skeptical Inquirer* 3, no. 1 (Fall 1978): 56–62.
+- Rilling, James K., et al. “The Evolution of the Arcuate Fasciculus Revealed with Comparative DTI.” *Nature Neuroscience* 11 (2008): 426–428. [doi:10.1038/nn2072](https://doi.org/10.1038/nn2072)
+- Rivera, G., and R. Borchert. “Induction of Flowering in Tropical Trees by a 30-min Reduction in Photoperiod: Evidence from Field Observations and Herbarium Specimens.” *Tree Physiology* 21 (2001): 201–212. [doi:10.1093/treephys/21.4.201](https://doi.org/10.1093/treephys/21.4.201)
+- Rizal, Yan, et al. “Last Appearance of *Homo erectus* at Ngandong, Java, 117,000–108,000 Years Ago.” *Nature* 577 (2020): 381–385. [doi:10.1038/s41586-019-1863-2](https://doi.org/10.1038/s41586-019-1863-2)
+- Roberts, Benjamin W., Christopher P. Thornton, and Vincent C. Pigott. “Development of Metallurgy in Eurasia.” *Antiquity* 83 (2009): 1012–1022. [doi:10.1017/S0003598X00099312](https://doi.org/10.1017/S0003598X00099312)
+- Robine, Jean-Marie, et al. “The Real Facts Supporting Jeanne Calment as the Oldest Ever Human.” *The Journals of Gerontology: Series A* 74, suppl. 1 (2019): S13–S20. [doi:10.1093/gerona/glz198](https://doi.org/10.1093/gerona/glz198)
+- Robinson, Kim Stanley. *Red Mars*, *Green Mars*, *Blue Mars*. New York: Bantam Spectra, 1993–1996.
+- Robinson, Arthur H., and Helen M. Wallis. “Humboldt’s Map of Isothermal Lines: A Milestone in Thematic Cartography.” *Cartographic Journal* 4 (1967): 119–123. [doi:10.1179/caj.1967.4.2.119](https://doi.org/10.1179/caj.1967.4.2.119)
+- Robson, Eleanor. “Who Wrote the Babylonian Astronomical Diaries?” In *Keeping Watch in Babylon: The Astronomical Diaries in Context*, edited by Johannes Haubold, John Steele, and Kathryn Stevens, 120–153. Leiden: Brill, 2019. [doi:10.1163/9789004397767_006](https://doi.org/10.1163/9789004397767_006)
+- Rogers, John J. W., and M. Santosh. “Supercontinents in Earth History.” *Gondwana Research* 6 (2003): 357–368. [doi:10.1016/S1342-937X(05)70993-X](https://doi.org/10.1016/S1342-937X(05)70993-X)
+- Rohde, Douglas L. T., Steve Olson, and Joseph T. Chang. “Modelling the Recent Common Ancestry of All Living Humans.” *Nature* 431 (2004): 562–566. [doi:10.1038/nature02842](https://doi.org/10.1038/nature02842)
+- Rollefson, Gary O. “The Aceramic Neolithic of the Southern Levant: The View from ‘Ain Ghazal.” *Paléorient* 15, no. 1 (1989): 135–140. [doi:10.3406/paleo.1989.4491](https://doi.org/10.3406/paleo.1989.4491)
+- Rong, R., et al. “A Fertile Mule and Hinny in China.” *Cytogenetics and Cell Genetics* 47 (1988): 134–139. [doi:10.1159/000132531](https://doi.org/10.1159/000132531)
+- Rose, Jeffrey I. “New Light on Human Prehistory in the Arabo-Persian Gulf Oasis.” *Current Anthropology* 51 (2010): 849–883. [doi:10.1086/657397](https://doi.org/10.1086/657397)
+- Rosenberg, Karen, and Wenda Trevathan. “Birth, Obstetrics and Human Evolution.” *BJOG: An International Journal of Obstetrics and Gynaecology* 109 (2002): 1199–1206. [doi:10.1046/j.1471-0528.2002.00010.x](https://doi.org/10.1046/j.1471-0528.2002.00010.x)
+- Rosenberg, Noah A., et al. “Genetic Structure of Human Populations.” *Science* 298 (2002): 2381–2385. [doi:10.1126/science.1078311](https://doi.org/10.1126/science.1078311)
+- Rothenberg, Beno. *Timna: Valley of the Biblical Copper Mines*. London: Thames and Hudson, 1972.
+- Rothschild, Lynn J., et al. “Building Synthetic Cells—From the Technology Infrastructure to Cellular Entities.” *ACS Synthetic Biology* 13, no. 4 (2024): 974–997. [doi:10.1021/acssynbio.3c00724](https://doi.org/10.1021/acssynbio.3c00724)
+- Ruppelt, Edward J. *The Report on Unidentified Flying Objects*. Garden City, NY: Doubleday, 1956.
+- Rush, Graham, et al. “The Magnitude and Source of Meltwater Forcing of the 8.2 ka Climate Event Constrained by Relative Sea-Level Data from Eastern Scotland.” *Quaternary Science Advances* 12 (2023): 100119. [doi:10.1016/j.qsa.2023.100119](https://doi.org/10.1016/j.qsa.2023.100119)
+- Ryan, William B. F., et al. “An Abrupt Drowning of the Black Sea Shelf.” *Marine Geology* 138 (1997): 119–126. [doi:10.1016/S0025-3227(97)00007-8](https://doi.org/10.1016/S0025-3227(97)00007-8)
+- Ryan, William B. F., Candace O. Major, Gilles Lericolais, and Steven L. Goldstein. “Catastrophic Flooding of the Black Sea.” *Annual Review of Earth and Planetary Sciences* 31 (2003): 525–554. [doi:10.1146/annurev.earth.31.100901.141249](https://doi.org/10.1146/annurev.earth.31.100901.141249)
+- Sachs, A. J., and C. B. F. Walker. “Kepler’s View of the Star of Bethlehem and the Babylonian Almanac for 7/6 B.C.” *Iraq* 46 (1984): 43–55. [doi:10.2307/4200210](https://doi.org/10.2307/4200210)
+- Sachs, Abraham J., and Hermann Hunger. *Astronomical Diaries and Related Texts from Babylonia*. Vols. 1–3. Vienna: Verlag der Österreichischen Akademie der Wissenschaften, 1988–1996.
+- Sagan, Carl. *Broca’s Brain: Reflections on the Romance of Science*. New York: Random House, 1979.
+- Sagan, Carl, and George Mullen. “Earth and Mars: Evolution of Atmospheres and Surface Temperatures.” *Science* 177 (1972): 52–56. [doi:10.1126/science.177.4043.52](https://doi.org/10.1126/science.177.4043.52)
+- Sagan, Carl. *The Dragons of Eden: Speculations on the Evolution of Human Intelligence*. New York: Random House, 1977.
+- Sagan, Carl. *Pale Blue Dot: A Vision of the Human Future in Space*. New York: Random House, 1994.
+- Sagan, Carl. “The Planet Venus.” *Science* 133 (1961): 849–858. [doi:10.1126/science.133.3456.849](https://doi.org/10.1126/science.133.3456.849)
+- Sagnotti, Leonardo, et al. “Extremely Rapid Directional Change during Matuyama-Brunhes Geomagnetic Polarity Reversal.” *Geophysical Journal International* 199 (2014): 1110–1124. [doi:10.1093/gji/ggu287](https://doi.org/10.1093/gji/ggu287)
+- Salawitch, Ross J., et al. *Twenty Questions and Answers About the Ozone Layer: 2022 Update*. Scientific Assessment of Ozone Depletion: 2022. Geneva: World Meteorological Organization, 2023.
+- Salzer, Matthew W., Charlotte L. Pearson, and Christopher H. Baisan. “Dating the Methuselah Walk Bristlecone Pine Floating Chronologies.” *Tree-Ring Research* 75, no. 1 (2019): 61 and following. [doi:10.3959/1536-1098-75.1.61](https://doi.org/10.3959/1536-1098-75.1.61)
+- Sanders, E. P. *The Historical Figure of Jesus*. London: Allen Lane, 1993.
+- Santillana, Giorgio de, and Hertha von Dechend. *Hamlet’s Mill: An Essay on Myth and the Frame of Time*. Boston: Gambit, 1969.
+- Sapir-Hen, Lidar, and Erez Ben-Yosef. “The Introduction of Domestic Camels to the Southern Levant: Evidence from the Aravah Valley.” *Tel Aviv* 40, no. 2 (2013): 277–285. [doi:10.1179/033443513X13753505864089](https://doi.org/10.1179/033443513X13753505864089)
+- Sarich, Vincent M., and Allan C. Wilson. “Immunological Time Scale for Hominid Evolution.” *Science* 158 (1967): 1200–1203. [doi:10.1126/science.158.3805.1200](https://doi.org/10.1126/science.158.3805.1200)
+- Sartre, Jean-Paul. “Existentialism Is a Humanism.” Lecture, Paris, 1945. Translated by Philip Mairet. In *Existentialism from Dostoevsky to Sartre*, edited by Walter Kaufmann. New York: Meridian, 1956.
+- Scally, Aylwyn, and Richard Durbin. “Revising the Human Mutation Rate: Implications for Understanding Human Evolution.” *Nature Reviews Genetics* 13 (2012): 745–753. [doi:10.1038/nrg3295](https://doi.org/10.1038/nrg3295)
+- Schaub, R. Thomas. “Travelers to a Permanent Abode: Burial Practices of the Early Bronze Age I in the Southern Ghawrs of Jordan.” In *Studies in the History and Archaeology of Jordan* 10, 745–756. Amman: Department of Antiquities, 2009.
+- Schmandt-Besserat, Denise. *Before Writing*. Vol. 1, *From Counting to Cuneiform*. Austin: University of Texas Press, 1992.
+- Schmidt, Klaus. “Göbekli Tepe, Southeastern Turkey: A Preliminary Report on the 1995–1999 Excavations.” *Paléorient* 26, no. 1 (2000): 45–54. [doi:10.3406/paleo.2000.4697](https://doi.org/10.3406/paleo.2000.4697)
+- Schmidt, Klaus. *Sie bauten die ersten Tempel: Das rätselhafte Heiligtum der Steinzeitjäger*. Munich: C. H. Beck, 2006.
+- Schnabel, Paul. “Kidenas, Hipparch und die Entdeckung der Präzession.” *Zeitschrift für Assyriologie* 37 (1927): 1–60.
+- Schneider, Stanley S., Gloria DeGrandi-Hoffman, and Deborah R. Smith. “The African Honey Bee: Factors Contributing to a Successful Biological Invasion.” *Annual Review of Entomology* 49 (2004): 351–376. [doi:10.1146/annurev.ento.49.061802.123359](https://doi.org/10.1146/annurev.ento.49.061802.123359)
+- Schoch, Robert M. “Redating the Great Sphinx of Giza.” *KMT* 3, no. 2 (1992): 52–59, 66–70.
+- Schoch, Robert M., with Robert Aquinas McNally. *Voices of the Rocks: A Scientist Looks at Catastrophes and Ancient Civilizations*. New York: Harmony, 1999.
+- Scholem, Gershom. *Major Trends in Jewish Mysticism*. Jerusalem: Schocken, 1941.
+- Scholem, Gershom. *On the Mystical Shape of the Godhead: Basic Concepts in the Kabbalah*. Translated by Joachim Neugroschel. Edited and revised by Jonathan Chipman. New York: Schocken Books, 1991.
+- Scholes, Edwin, and Timothy G. Laman. “Distinctive Courtship Phenotype of the Vogelkop Superb Bird-of-Paradise *Lophorina niedda* Mayr, 1930 Confirms New Species Status.” *PeerJ* 6 (2018): e4621. [doi:10.7717/peerj.4621](https://doi.org/10.7717/peerj.4621)
+- Schopenhauer, Arthur. *The World as Will and Representation*. German, 1818; enlarged 1844.
+- Schröder, K.-P., and Robert Connon Smith. “Distant Future of the Sun and Earth Revisited.” *Monthly Notices of the Royal Astronomical Society* 386 (2008): 155–163. [doi:10.1111/j.1365-2966.2008.13022.x](https://doi.org/10.1111/j.1365-2966.2008.13022.x)
+- Schulte, Peter, et al. “The Chicxulub Asteroid Impact and Mass Extinction at the Cretaceous-Paleogene Boundary.” *Science* 327 (2010): 1214–1218. [doi:10.1126/science.1177265](https://doi.org/10.1126/science.1177265)
+- Schumm, Walter R., and Zvi Goldstein. “A Statistical Assessment of Early Islamic History and the Qibla: Comparing the Theories of David King and Dan Gibson.” *Open Access Journal of Archaeology and Anthropology* 3, no. 1 (2021).
+- Schweitzer, Mary H., Jennifer L. Wittmeyer, John R. Horner, and Jan K. Toporski. “Soft-Tissue Vessels and Cellular Preservation in *Tyrannosaurus rex*.” *Science* 307 (2005): 1952–1955. [doi:10.1126/science.1108397](https://doi.org/10.1126/science.1108397)
+- Schweitzer, Albert. *Von Reimarus zu Wrede: Eine Geschichte der Leben-Jesu-Forschung*. Tübingen: J. C. B. Mohr, 1906. English: *The Quest of the Historical Jesus*. Translated by W. Montgomery. London: A. & C. Black, 1910.
+- Schweitzer, Mary H., et al. “A Role for Iron and Oxygen Chemistry in Preserving Soft Tissues, Cells and Molecules from Deep Time.” *Proceedings of the Royal Society B* 281 (2014): 20132741. [doi:10.1098/rspb.2013.2741](https://doi.org/10.1098/rspb.2013.2741)
+- Schweitzer, Mary H., et al. “Analyses of Soft Tissue from *Tyrannosaurus rex* Suggest the Presence of Protein.” *Science* 316 (2007): 277–280. [doi:10.1126/science.1138709](https://doi.org/10.1126/science.1138709)
+- Schweitzer, Mary H., et al. “Biomolecular Characterization and Protein Sequences of the Campanian Hadrosaur *B. canadensis*.” *Science* 324 (2009): 626–631. [doi:10.1126/science.1165069](https://doi.org/10.1126/science.1165069)
+- *Scientific Reports*. “Retraction Note: A Tunguska Sized Airburst Destroyed Tall el-Hammam a Middle Bronze Age City in the Jordan Valley near the Dead Sea.” 15 (2025): 14291. [doi:10.1038/s41598-025-99265-5](https://doi.org/10.1038/s41598-025-99265-5)
+- Scrimgeour, Morag I., et al. “The WiggleZ Dark Energy Survey: The Transition to Large-Scale Cosmic Homogeneity.” *Monthly Notices of the Royal Astronomical Society* 425 (2012): 116–134. [doi:10.1111/j.1365-2966.2012.21402.x](https://doi.org/10.1111/j.1365-2966.2012.21402.x)
+- Sellers, Jane B. *The Death of Gods in Ancient Egypt*. London: Penguin, 1992.
+- Sendy, Jean. *L’Ère du Verseau: Fin de l’illusion humaniste*. Paris: Robert Laffont, 1970.
+- Sendy, Jean. *La Lune, clé de la Bible*. Paris: Julliard, 1968.
+- Sendy, Jean. *Les Temps messianiques*. Paris: Robert Laffont, 1975.
+- Serre, David, and Svante Pääbo. “Evidence for Gradients of Human Genetic Diversity within and among Continents.” *Genome Research* 14 (2004): 1679–1685. [doi:10.1101/gr.2529604](https://doi.org/10.1101/gr.2529604)
+- Shady Solís, Ruth, Jonathan Haas, and Winifred Creamer. “Dating Caral, a Preceramic Site in the Supe Valley on the Central Coast of Peru.” *Science* 292 (2001): 723–726. [doi:10.1126/science.1059519](https://doi.org/10.1126/science.1059519)
+- Sheckler, Allyson Everingham, and Mary Joan Winn Leith. “The Crucifixion Conundrum and the Santa Sabina Doors.” *Harvard Theological Review* 103, no. 1 (2010): 67–88. [doi:10.1017/S0017816009990319](https://doi.org/10.1017/S0017816009990319)
+- Shields, Aomawa L., Sarah Ballard, and John Asher Johnson. “The Habitability of Planets Orbiting M-Dwarf Stars.” *Physics Reports* 663 (2016): 1–38. [doi:10.1016/j.physrep.2016.10.003](https://doi.org/10.1016/j.physrep.2016.10.003)
+- *Report of the Investigation into the Cause of the 1978 Birmingham Smallpox Occurrence*. HC 668. London: HMSO, 1980.
+- Shtienberg, Gilad, et al. “A Neolithic Mega-Tsunami Event in the Eastern Mediterranean: Prehistoric Settlement Vulnerability along the Carmel Coast, Israel.” *PLoS ONE* 15 (2020): e0243619. [doi:10.1371/journal.pone.0243619](https://doi.org/10.1371/journal.pone.0243619)
+- Sigl, Michael, et al. “Volcanic Stratospheric Sulfur Injections and Aerosol Optical Depth during the Holocene (Past 11 500 Years) from a Bipolar Ice-Core Array.” *Earth System Science Data* 14 (2022): 3167–3196. [doi:10.5194/essd-14-3167-2022](https://doi.org/10.5194/essd-14-3167-2022)
+- Simoneit, Bernd R. T., and Peter F. Lonsdale. “Hydrothermal Petroleum in Mineralized Mounds at the Seabed of Guaymas Basin.” *Nature* 295 (1982): 198–202. [doi:10.1038/295198a0](https://doi.org/10.1038/295198a0)
+- Sivula, Oskari. “The Cosmic Significance of Directed Panspermia: Should Humanity Spread Life to Other Solar Systems?” *Utilitas* 34, no. 2 (2022): 178–194. [doi:10.1017/S095382082100042X](https://doi.org/10.1017/S095382082100042X)
+- Skinner, John. *A Critical and Exegetical Commentary on Genesis*. International Critical Commentary. New York: Charles Scribner’s Sons, 1910.
+- Smith, George. *The Chaldean Account of Genesis*. London: Sampson Low, Marston, Searle, and Rivington, 1876. Cited from the New York printing of the same year.
+- Smith, J. L. B. “A Living Fish of Mesozoic Type.” *Nature* 143 (1939): 455–456. [doi:10.1038/143455a0](https://doi.org/10.1038/143455a0)
+- Smith, Walter H. F., and David T. Sandwell. “Global Sea Floor Topography from Satellite Altimetry and Ship Depth Soundings.” *Science* 277 (1997): 1956–1962. [doi:10.1126/science.277.5334.1956](https://doi.org/10.1126/science.277.5334.1956)
+- Smith, Walter H. F. “Introduction to This Special Issue on Bathymetry from Space.” *Oceanography* 17, no. 1 (2004): 6–7. [doi:10.5670/oceanog.2004.62](https://doi.org/10.5670/oceanog.2004.62)
+- Snider-Pellegrini, Antonio. *La Création et ses mystères dévoilés*. Paris: A. Franck and E. Dentu, 1859.
+- Soyk, Sebastian, et al. “Variation in the Flowering Gene *SELF PRUNING 5G* Promotes Day-Neutrality and Early Yield in Tomato.” *Nature Genetics* 49 (2017): 162–168. [doi:10.1038/ng.3733](https://doi.org/10.1038/ng.3733)
+- Speiser, E. A. *Genesis*. Anchor Bible 1. Garden City, NY: Doubleday, 1964.
+- Spence, Kate. “Ancient Egyptian Chronology and the Astronomical Orientation of Pyramids.” *Nature* 408 (2000): 320–324. [doi:10.1038/35042510](https://doi.org/10.1038/35042510)
+- Sperling, Erik A., et al. “Oxygen, Ecology, and the Cambrian Radiation of Animals.” *Proceedings of the National Academy of Sciences* 110 (2013): 13446–13451. [doi:10.1073/pnas.1312778110](https://doi.org/10.1073/pnas.1312778110)
+- Spielberg, Steven, dir. *Jurassic Park*. Universal Pictures, 1993. Film.
+- Spurk, Marco, et al. “Revisions and Extension of the Hohenheim Oak and Pine Chronologies: New Evidence about the Timing of the Younger Dryas/Preboreal Transition.” *Radiocarbon* 40 (1998): 1107–1116. [doi:10.1017/S0033822200019159](https://doi.org/10.1017/S0033822200019159)
+- Stampfli, G. M., C. Hochard, C. Vérard, C. Wilhem, and J. von Raumer. “The Formation of Pangea.” *Tectonophysics* 593 (2013): 1–19. [doi:10.1016/j.tecto.2013.02.037](https://doi.org/10.1016/j.tecto.2013.02.037)
+- Stanner, W. E. H. “The Dreaming” (1953). In *White Man Got No Dreaming: Essays 1938–1973*, 23–40. Canberra: Australian National University Press, 1979.
+- Starrfelt, Jostein, and Lee Hsiang Liow. “How Many Dinosaur Species Were There? Fossil Bias and True Richness Estimated Using a Poisson Sampling Model.” *Philosophical Transactions of the Royal Society B* 371 (2016): 20150219. [doi:10.1098/rstb.2015.0219](https://doi.org/10.1098/rstb.2015.0219)
+- Stauder, Andréas. “The Earliest Egyptian Writing.” In *Visible Language: Inventions of Writing in the Ancient Middle East and Beyond*, edited by Christopher Woods, 137–147. Oriental Institute Museum Publications 32. Chicago: Oriental Institute of the University of Chicago, 2010.
+- Steele, John. “The Development of the Babylonian Zodiac: Some Preliminary Observations.” *Mediterranean Archaeology and Archaeometry* 18, no. 4 (2018): 97–105. [doi:10.5281/zenodo.1472282](https://doi.org/10.5281/zenodo.1472282)
+- Steptoe, P. C., and R. G. Edwards. “Birth after the Reimplantation of a Human Embryo.” *Lancet* 312, no. 8085 (1978): 366. [doi:10.1016/S0140-6736(78)92957-4](https://doi.org/10.1016/S0140-6736(78)92957-4)
+- Stern, Robert J., and Taras V. Gerya. “The Importance of Continents, Oceans and Plate Tectonics for the Evolution of Complex Life: Implications for Finding Extraterrestrial Civilizations.” *Scientific Reports* 14 (2024): 8552. [doi:10.1038/s41598-024-54700-x](https://doi.org/10.1038/s41598-024-54700-x)
+- Stevenson, Alice. “Material Culture of the Predynastic Period.” In *Before the Pyramids: The Origins of Egyptian Civilization*, edited by Emily Teeter, 65–74. Oriental Institute Museum Publications 33. Chicago: Oriental Institute of the University of Chicago, 2011.
+- Stiles, Joan, and Terry L. Jernigan. “The Basics of Brain Development.” *Neuropsychology Review* 20 (2010): 327–348. [doi:10.1007/s11065-010-9148-4](https://doi.org/10.1007/s11065-010-9148-4)
+- Stokes, Ryan E. “The Devil Made David Do It … or Did He? The Nature, Identity, and Literary Origins of the Satan in 1 Chronicles 21:1.” *Journal of Biblical Literature* 128, no. 1 (2009): 91–106. [doi:10.2307/25610168](https://doi.org/10.2307/25610168)
+- Stolper, D. A., M. L. Bender, G. B. Dreyfus, Y. Yan, and J. A. Higgins. “A Pleistocene Ice Core Record of Atmospheric O₂ Concentrations.” *Science* 353 (2016): 1427–1430. [doi:10.1126/science.aaf5445](https://doi.org/10.1126/science.aaf5445)
+- Stork, Nigel E., James McBroom, Claire Gely, and Andrew J. Hamilton. “New Approaches Narrow Global Species Estimates for Beetles, Insects, and Terrestrial Arthropods.” *Proceedings of the National Academy of Sciences* 112 (2015): 7519–7523. [doi:10.1073/pnas.1502408112](https://doi.org/10.1073/pnas.1502408112)
+- Strauss, David Friedrich. *Das Leben Jesu für das deutsche Volk bearbeitet*. Leipzig: F. A. Brockhaus, 1864.
+- Strauss, David Friedrich. *A New Life of Jesus*. Authorized translation. 2 vols. London: Williams and Norgate, 1865.
+- Streeter, Burnett Hillman. *The Four Gospels: A Study of Origins*. New York: Macmillan, 1925.
+- Stringer, C. B., and P. Andrews. “Genetic and Fossil Evidence for the Origin of Modern Humans.” *Science* 239 (1988): 1263–1268. [doi:10.1126/science.3125610](https://doi.org/10.1126/science.3125610)
+- Strong, James. *The Exhaustive Concordance of the Bible*. New York: Hunt & Eaton, 1890. Includes *A Concise Dictionary of the Words in the Hebrew Bible*.
+- Surovell, Todd A., et al. “An Independent Evaluation of the Younger Dryas Extraterrestrial Impact Hypothesis.” *Proceedings of the National Academy of Sciences* 106 (2009): 18155–18158. [doi:10.1073/pnas.0907857106](https://doi.org/10.1073/pnas.0907857106)
+- Svensson, A., et al. “A 60 000 Year Greenland Stratigraphic Ice Core Chronology.” *Climate of the Past* 4 (2008): 47–57. [doi:10.5194/cp-4-47-2008](https://doi.org/10.5194/cp-4-47-2008)
+- Sweatman, Martin B., and Dimitrios Tsikritsis. “Decoding Göbekli Tepe with Archaeoastronomy: What Does the Fox Say?” *Mediterranean Archaeology and Archaeometry* 17, no. 1 (2017): 233–250.
+- Sweatman, Martin B., James L. Powell, and Allen West. “Rejection of Holliday et al.’s Alleged Refutation of the Younger Dryas Impact Hypothesis.” *Earth-Science Reviews* 258 (2024): 104960. [doi:10.1016/j.earscirev.2024.104960](https://doi.org/10.1016/j.earscirev.2024.104960)
+- Swerdlow, N. M. “On the Cosmical Mysteries of Mithras.” *Classical Philology* 86, no. 1 (1991): 48–63. [doi:10.1086/367232](https://doi.org/10.1086/367232)
+- Taçon, Paul S. C., Meredith Wilson, and Christopher Chippindale. “Birth of the Rainbow Serpent in Arnhem Land Rock Art and Oral History.” *Archaeology in Oceania* 31 (1996): 103–124. [doi:10.1002/j.1834-4453.1996.tb00355.x](https://doi.org/10.1002/j.1834-4453.1996.tb00355.x)
+- Takahashi, Kazutoshi, and Shinya Yamanaka. “Induction of Pluripotent Stem Cells from Mouse Embryonic and Adult Fibroblast Cultures by Defined Factors.” *Cell* 126 (2006): 663–676. [doi:10.1016/j.cell.2006.07.024](https://doi.org/10.1016/j.cell.2006.07.024)
+- Tallet, Pierre. *Les Papyrus de la mer Rouge I: Le « journal de Merer » (Papyrus Jarf A et B)*. Cairo: Institut français d’archéologie orientale, 2017.
+- Tallet, Pierre, and Gregory Marouard. “The Harbor of Khufu on the Red Sea Coast at Wadi al-Jarf, Egypt.” *Near Eastern Archaeology* 77, no. 1 (2014): 4–14. [doi:10.5615/neareastarch.77.1.0004](https://doi.org/10.5615/neareastarch.77.1.0004)
+- Taylor, Richard. *Te Ika a Maui, or New Zealand and Its Inhabitants*. London: Wertheim and Macintosh, 1855.
+- Terrace, H. S., L. A. Petitto, R. J. Sanders, and T. G. Bever. “Can an Ape Create a Sentence?” *Science* 206 (1979): 891–902. [doi:10.1126/science.504995](https://doi.org/10.1126/science.504995)
+- Thomas, Elizabeth R., et al. “The 8.2 ka Event from Greenland Ice Cores.” *Quaternary Science Reviews* 26 (2007): 70–81. [doi:10.1016/j.quascirev.2006.07.017](https://doi.org/10.1016/j.quascirev.2006.07.017)
+- Thompson, Thomas L. *The Historicity of the Patriarchal Narratives: The Quest for the Historical Abraham*. Berlin: Walter de Gruyter, 1974.
+- Thompson, Stith. *Motif-Index of Folk-Literature*. Rev. and enl. ed. 6 vols. Bloomington: Indiana University Press, 1955–1958.
+- Tolsa, Cristian. “Revisiting Berossus’ Astronomical Fragments.” *Greek, Roman, and Byzantine Studies* 66, no. 2 (2026): 375–403.
+- Tomasello, Michael, et al. “Understanding and Sharing Intentions: The Origins of Cultural Cognition.” *Behavioral and Brain Sciences* 28 (2005): 675–691. [doi:10.1017/S0140525X05000129](https://doi.org/10.1017/S0140525X05000129)
+- Trenberth, Kevin E., and Lesley Smith. “The Mass of the Atmosphere: A Constraint on Global Analyses.” *Journal of Climate* 18 (2005): 864–875. [doi:10.1175/JCLI-3299.1](https://doi.org/10.1175/JCLI-3299.1)
+- Troeltsch, Ernst. “Ueber historische und dogmatische Methode in der Theologie.” 1898. In *Gesammelte Schriften*, vol. 2, 729–753. Tübingen: J. C. B. Mohr, 1913.
+- Twiss, Katheryn C., and Nerissa Russell. “Taking the Bull by the Horns: Ideology, Masculinity, and Cattle Horns at Çatalhöyük (Turkey).” *Paléorient* 35, no. 2 (2009): 19–32. [doi:10.3406/paleo.2009.5296](https://doi.org/10.3406/paleo.2009.5296)
+- Ueno, S., and M. Iwasaka. “Parting of Water by Magnetic Fields.” *IEEE Transactions on Magnetics* 30, no. 6 (1994): 4698–4700. [doi:10.1109/20.334193](https://doi.org/10.1109/20.334193)
+- Ueno, S., and M. Iwasaka. “Properties of Diamagnetic Fluid in High Gradient Magnetic Fields.” *Journal of Applied Physics* 75, no. 10 (1994): 7177–7179. [doi:10.1063/1.356686](https://doi.org/10.1063/1.356686)
+- Ulansey, David. *The Origins of the Mithraic Mysteries: Cosmology and Salvation in the Ancient World*. New York: Oxford University Press, 1989.
+- Umena, Yasufumi, Keisuke Kawakami, Jian-Ren Shen, and Nobuo Kamiya. “Crystal Structure of Oxygen-Evolving Photosystem II at a Resolution of 1.9 Å.” *Nature* 473 (2011): 55–60. [doi:10.1038/nature09913](https://doi.org/10.1038/nature09913)
+- United Nations. *Vienna Convention on Diplomatic Relations*. Vienna, April 18, 1961. *Treaty Series* 500, p. 95.
+- United Nations General Assembly. Resolution 1 (I), “Establishment of a Commission to Deal with the Problems Raised by the Discovery of Atomic Energy.” London, January 24, 1946.
+- United States. Department of Defense, All-domain Anomaly Resolution Office. *Report on the Historical Record of U.S. Government Involvement with Unidentified Anomalous Phenomena*. Vol. 1. Washington, DC, 2024.
+- U.S. Food and Drug Administration. “FDA Approves First Gene Therapies to Treat Patients with Sickle Cell Disease.” Press release, December 8, 2023.
+- University of Minnesota. “World’s First Synthetic Cell with a Complete Life Cycle Could Revolutionize Biological Engineering.” News release, July 1, 2026. The work of the laboratories of Kate Adamala and Aaron Engelhart, posted as a preprint.
+- United Nations Scientific Committee on the Effects of Atomic Radiation. *Sources and Effects of Ionizing Radiation: UNSCEAR 2000 Report to the General Assembly*. Vol. 1. New York: United Nations, 2000.
+- U.S. Department of Energy, Nevada Operations Office. *Executive Summary: Plowshare Program*. Las Vegas, 1997.
+- van Beek, Walter E. A. “Dogon Restudied: A Field Evaluation of the Work of Marcel Griaule.” *Current Anthropology* 32 (1991): 139–167. [doi:10.1086/203932](https://doi.org/10.1086/203932)
+- Van Seters, John. *Abraham in History and Tradition*. New Haven: Yale University Press, 1975.
+- Van Till, Howard J. “Special Creationism in Designer Clothing: A Response to *The Creation Hypothesis*.” *Perspectives on Science and Christian Faith* 47 (June 1995): 123–.
+- van Willigen, Samuel, Sylvain Ozainne, Michel Guélat, Anne-Lyse Gentizon Haller, and Marc Haller. “New Evidence for Prehistoric Ploughing in Europe.” *Humanities and Social Sciences Communications* 11 (2024): 372. [doi:10.1057/s41599-024-02837-5](https://doi.org/10.1057/s41599-024-02837-5)
+- van Wolde, Ellen. “Why the Verb ברא Does Not Mean ‘to Create’ in Genesis 1.1–2.4a.” *Journal for the Study of the Old Testament* 34, no. 1 (2009): 3–23. [doi:10.1177/0309089209348155](https://doi.org/10.1177/0309089209348155)
+- Vine, F. J., and D. H. Matthews. “Magnetic Anomalies over Oceanic Ridges.” *Nature* 199 (1963): 947–949. [doi:10.1038/199947a0](https://doi.org/10.1038/199947a0)
+- Volterra, Vito. “Fluctuations in the Abundance of a Species Considered Mathematically.” *Nature* 118 (1926): 558–560. [doi:10.1038/118558a0](https://doi.org/10.1038/118558a0)
+- Vondrák, J., N. Capitaine, and P. Wallace. “New Precession Expressions, Valid for Long Time Intervals.” *Astronomy & Astrophysics* 534 (2011): A22. [doi:10.1051/0004-6361/201117274](https://doi.org/10.1051/0004-6361/201117274)
+- Waitt, Richard B. “About Forty Last-Glacial Lake Missoula Jökulhlaups through Southern Washington.” *Journal of Geology* 88 (1980): 653–679. [doi:10.1086/628553](https://doi.org/10.1086/628553)
+- Walker, Christopher, and Michael Dick. *The Induction of the Cult Image in Ancient Mesopotamia: The Mesopotamian Mīs Pî Ritual*. State Archives of Assyria Literary Texts 1. Helsinki: Neo-Assyrian Text Corpus Project, 2001.
+- Walker, James C. G., P. B. Hays, and J. F. Kasting. “A Negative Feedback Mechanism for the Long-Term Stabilization of Earth’s Surface Temperature.” *Journal of Geophysical Research* 86, no. C10 (1981): 9776–9782. [doi:10.1029/JC086iC10p09776](https://doi.org/10.1029/JC086iC10p09776)
+- Walker, James, et al. “A Great Wave: The Storegga Tsunami and the End of Doggerland?” *Antiquity* 94 (2020): 1409–1425. [doi:10.15184/aqy.2020.49](https://doi.org/10.15184/aqy.2020.49)
+- Watkins, Calvert. *How to Kill a Dragon: Aspects of Indo-European Poetics*. New York: Oxford University Press, 1995.
+- Watson, J. D., and F. H. C. Crick. “Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid.” *Nature* 171 (1953): 737–738. [doi:10.1038/171737a0](https://doi.org/10.1038/171737a0)
+- Watson, Andrew, James E. Lovelock, and Lynn Margulis. “Methanogenesis, Fires and the Regulation of Atmospheric Oxygen.” *BioSystems* 10 (1978): 293–298. [doi:10.1016/0303-2647(78)90012-6](https://doi.org/10.1016/0303-2647(78)90012-6)
+- Watts, Alan. *The Wisdom of Insecurity*. New York: Pantheon, 1951.
+- Weber, M., et al. “Anatomy of the Dead Sea Transform from Lithospheric to Microscopic Scale.” *Reviews of Geophysics* 47, no. 2 (2009). [doi:10.1029/2008RG000264](https://doi.org/10.1029/2008RG000264)
+- Wedel, Mathew J. “Vertebral Pneumaticity, Air Sacs, and the Physiology of Sauropod Dinosaurs.” *Paleobiology* 29 (2003): 243–255. [doi:10.1666/0094-8373(2003)029<0243:VPASAT>2.0.CO;2](https://doi.org/10.1666/0094-8373(2003)029<0243:VPASAT>2.0.CO;2)
+- Wegener, Alfred. *Die Entstehung der Kontinente und Ozeane*. Braunschweig: Vieweg, 1915. In English: *The Origin of Continents and Oceans*. London: Methuen, 1924.
+- Weinberger, R., Z. B. Begin, N. Waldmann, M. Gardosh, G. Baer, A. Frumkin, and S. Wdowinski. “Quaternary Rise of the Sedom Diapir, Dead Sea Basin.” In *New Frontiers in Dead Sea Paleoenvironmental Research*, edited by Y. Enzel, A. Agnon, and M. Stein, 33–51. Geological Society of America Special Paper 401. Boulder, CO: Geological Society of America, 2006. [doi:10.1130/2006.2401(03)](https://doi.org/10.1130/2006.2401(03))
+- Wellhausen, Julius. *Prolegomena to the History of Israel*. Translated by J. Sutherland Black and Allan Menzies, with a preface by W. Robertson Smith. Edinburgh: Adam & Charles Black, 1885.
+- Wenham, Gordon J. *Genesis 1–15*. Word Biblical Commentary 1. Waco, TX: Word Books, 1987.
+- West, M. L. *The East Face of Helicon: West Asiatic Elements in Greek Poetry and Myth*. Oxford: Clarendon Press, 1997.
+- [Whewell, William.] Review of *Principles of Geology*, vol. 2, by Charles Lyell. *Quarterly Review* 47 (March 1832): 103–132.
+- White, J. G., E. Southgate, J. N. Thomson, and S. Brenner. “The Structure of the Nervous System of the Nematode *Caenorhabditis elegans*.” *Philosophical Transactions of the Royal Society B* 314 (1986): 1–340. [doi:10.1098/rstb.1986.0056](https://doi.org/10.1098/rstb.1986.0056)
+- White, Michael J. “Stoic Natural Philosophy (Physics and Cosmology).” In *The Cambridge Companion to the Stoics*, edited by Brad Inwood, 124–152. Cambridge: Cambridge University Press, 2003.
+- Wiggermann, F. A. M. *Mesopotamian Protective Spirits: The Ritual Texts*. Cuneiform Monographs 1. Groningen: Styx, 1992.
+- Wilde, Simon A., et al. “Evidence from Detrital Zircons for the Existence of Continental Crust and Oceans on the Earth 4.4 Gyr Ago.” *Nature* 409 (2001): 175–178. [doi:10.1038/35051550](https://doi.org/10.1038/35051550)
+- Wilkinson, Richard H. *The Complete Gods and Goddesses of Ancient Egypt*. London: Thames & Hudson, 2003.
+- Wilmut, I., et al. “Viable Offspring Derived from Fetal and Adult Mammalian Cells.” *Nature* 385 (1997): 810–813. [doi:10.1038/385810a0](https://doi.org/10.1038/385810a0)
+- Witherspoon, D. J., et al. “Genetic Similarities within and between Human Populations.” *Genetics* 176 (2007): 351–359. [doi:10.1534/genetics.106.067355](https://doi.org/10.1534/genetics.106.067355)
+- Witzel, Michael. “Ymir in India, China—and Beyond.” In *Old Norse Mythology: Comparative Perspectives*, edited by Pernille Hermann, Stephen A. Mitchell, and Jens Peter Schjødt. Cambridge, MA: Milman Parry Collection of Oral Literature, 2017.
+- Wolf, E. T., and O. B. Toon. “The Evolution of Habitable Climates under the Brightening Sun.” *Journal of Geophysical Research: Atmospheres* 120 (2015): 5775–5794. [doi:10.1002/2015JD023302](https://doi.org/10.1002/2015JD023302)
+- Wolszczan, A., and D. A. Frail. “A Planetary System around the Millisecond Pulsar PSR1257+12.” *Nature* 355 (1992): 145–147. [doi:10.1038/355145a0](https://doi.org/10.1038/355145a0)
+- Wood, Troy E., et al. “The Frequency of Polyploid Speciation in Vascular Plants.” *Proceedings of the National Academy of Sciences* 106 (2009): 13875–13879. [doi:10.1073/pnas.0811575106](https://doi.org/10.1073/pnas.0811575106)
+- Woods, Christopher. “The Earliest Mesopotamian Writing.” In *Visible Language: Inventions of Writing in the Ancient Middle East and Beyond*, edited by Christopher Woods, 33–50. Oriental Institute Museum Publications 32. Chicago: Oriental Institute of the University of Chicago, 2010.
+- Woolley, C. Leonard. *Ur Excavations*. Vol. 2, *The Royal Cemetery*. London: British Museum; Philadelphia: University Museum, 1934.
+- Wu Xiaodong. “The Rhinoceros Totem and Pangu Myth: An Exploration of the Archetype of Pangu.” *Oral Tradition* 16, no. 2 (2001): 364–380.
+- Xu, Xing, et al. “Four-Winged Dinosaurs from China.” *Nature* 421 (2003): 335–340. [doi:10.1038/nature01342](https://doi.org/10.1038/nature01342)
+- Yanchilina, Anastasia G., et al. “Compilation of Geophysical, Geochronological, and Geochemical Evidence Indicates a Rapid Mediterranean-Derived Submergence of the Black Sea’s Shelf and Subsequent Substantial Salinification in the Early Holocene.” *Marine Geology* 383 (2017): 14–34. [doi:10.1016/j.margeo.2016.11.001](https://doi.org/10.1016/j.margeo.2016.11.001)
+- Yokoyama, Koichi, Seiji Manabe, and Satoshi Sakai. “History of the International Polar Motion Service/International Latitude Service.” In *Polar Motion: Historical and Scientific Problems*, edited by Steven Dick, Dennis McCarthy, and Brian Luzum, 147–162. ASP Conference Series 208. San Francisco: Astronomical Society of the Pacific, 2000. [doi:10.1017/S0252921100061285](https://doi.org/10.1017/S0252921100061285)
+- Younger, John G. “Bronze Age Representations of Aegean Bull-Leaping.” *American Journal of Archaeology* 80, no. 2 (1976): 125–137. [doi:10.2307/503408](https://doi.org/10.2307/503408)
+- Zeng, Tian Chen, Alan J. Aw, and Marcus W. Feldman. “Cultural Hitchhiking and Competition between Patrilineal Kin Groups Explain the Post-Neolithic Y-Chromosome Bottleneck.” *Nature Communications* 9 (2018): 2077. [doi:10.1038/s41467-018-04375-6](https://doi.org/10.1038/s41467-018-04375-6)
+- Zhang, Fucheng, et al. “Fossilized Melanosomes and the Colour of Cretaceous Dinosaurs and Birds.” *Nature* 463 (2010): 1075–1078. [doi:10.1038/nature08740](https://doi.org/10.1038/nature08740)
+- Zhang, Chunxi, et al. “A Synthetic Mn₄Ca-Cluster Mimicking the Oxygen-Evolving Center of Photosynthesis.” *Science* 348 (2015): 690–693. [doi:10.1126/science.aaa6550](https://doi.org/10.1126/science.aaa6550)
+- Zhang, Qingyuan, et al. “Modelling Cosmic Radiation Events in the Tree-Ring Radiocarbon Record.” *Proceedings of the Royal Society A* 478 (2022): 20220497. [doi:10.1098/rspa.2022.0497](https://doi.org/10.1098/rspa.2022.0497)
+- Zhu, Ting F., and Jack W. Szostak. “Coupled Growth and Division of Model Protocell Membranes.” *Journal of the American Chemical Society* 131 (2009): 5705–5713. [doi:10.1021/ja900919c](https://doi.org/10.1021/ja900919c)
+- Zielhofer, Christoph, et al. “The Decline of the Early Neolithic Population Center of ‘Ain Ghazal and Corresponding Earth-Surface Processes, Jordan Rift Valley.” *Quaternary Research* 78 (2012): 427–441. [doi:10.1016/j.yqres.2012.08.006](https://doi.org/10.1016/j.yqres.2012.08.006)
+- Zimansky, Paul. Review of *Before Writing, Volume I: From Counting to Cuneiform*, by Denise Schmandt-Besserat. *Journal of Field Archaeology* 20, no. 4 (1993): 513–517. [doi:10.2307/530080](https://doi.org/10.2307/530080)
+- Zohar, Motti, and Shmuel Marco. “Re-estimating the Epicenter of the 1927 Jericho Earthquake Using Spatial Distribution of Intensity Data.” *Journal of Applied Geophysics* 82 (2012): 19–29. [doi:10.1016/j.jappgeo.2012.03.004](https://doi.org/10.1016/j.jappgeo.2012.03.004)
+- Zubrin, Robert, with Richard Wagner. *The Case for Mars: The Plan to Settle the Red Planet and Why We Must*. New York: Free Press, 1996.
+
+## Further Reading: The Bible and Its World
+
+Books not cited in the text, chosen for readers who want to go further. Most of them take the scholarly view of these subjects and would reject the reading proposed here. They are listed because they are good.
+
+- Alter, Robert, trans. *The Hebrew Bible: A Translation with Commentary*. 3 vols. New York: W. W. Norton, 2018.
+- Brown, Raymond E. *The Birth of the Messiah: A Commentary on the Infancy Narratives in Matthew and Luke*. Garden City, NY: Doubleday, 1977.
+- Cassuto, Umberto. *A Commentary on the Book of Genesis*. 2 vols. Translated by Israel Abrahams. Jerusalem: Magnes Press, 1961–1964.
+- Charlesworth, James H., ed. *The Old Testament Pseudepigrapha*. 2 vols. Garden City, NY: Doubleday, 1983–1985.
+- Collins, John J. *The Apocalyptic Imagination: An Introduction to Jewish Apocalyptic Literature*. 3rd ed. Grand Rapids, MI: Eerdmans, 2016.
+- Cross, Frank Moore. *Canaanite Myth and Hebrew Epic: Essays in the History of the Religion of Israel*. Cambridge, MA: Harvard University Press, 1973.
+- Dever, William G. *Did God Have a Wife? Archaeology and Folk Religion in Ancient Israel*. Grand Rapids, MI: Eerdmans, 2005.
+- Ehrman, Bart D. *Misquoting Jesus: The Story Behind Who Changed the Bible and Why*. San Francisco: HarperSanFrancisco, 2005.
+- Finkelstein, Israel, and Neil Asher Silberman. *The Bible Unearthed: Archaeology’s New Vision of Ancient Israel and the Origin of Its Sacred Texts*. New York: Free Press, 2001.
+- Fishbane, Michael. *Biblical Interpretation in Ancient Israel*. Oxford: Clarendon Press, 1985.
+- Fox, Everett, trans. *The Five Books of Moses*. New York: Schocken, 1995.
+- Friedman, Richard Elliott. *Who Wrote the Bible?* New York: Summit Books, 1987.
+- Ginzberg, Louis. *The Legends of the Jews*. 7 vols. Philadelphia: Jewish Publication Society, 1909–1938.
+- Gunkel, Hermann. *Schöpfung und Chaos in Urzeit und Endzeit*. Göttingen: Vandenhoeck & Ruprecht, 1895.
+- Heiser, Michael S. *The Unseen Realm: Recovering the Supernatural Worldview of the Bible*. Bellingham, WA: Lexham Press, 2015.
+- Heschel, Abraham J. *The Prophets*. New York: Harper & Row, 1962.
+- Kugel, James L. *How to Read the Bible: A Guide to Scripture, Then and Now*. New York: Free Press, 2007.
+- Levenson, Jon D. *Creation and the Persistence of Evil: The Jewish Drama of Divine Omnipotence*. San Francisco: Harper & Row, 1988.
+- Pagels, Elaine. *The Origin of Satan*. New York: Random House, 1995.
+- Rad, Gerhard von. *Genesis: A Commentary*. Translated by John H. Marks. Philadelphia: Westminster Press, 1961.
+- Reed, Annette Yoshiko. *Fallen Angels and the History of Judaism and Christianity: The Reception of Enochic Literature*. Cambridge: Cambridge University Press, 2005.
+- Römer, Thomas. *The Invention of God*. Translated by Raymond Geuss. Cambridge, MA: Harvard University Press, 2015.
+- Sarna, Nahum M. *Understanding Genesis*. New York: Jewish Theological Seminary of America, 1966.
+- Schniedewind, William M. *How the Bible Became a Book: The Textualization of Ancient Israel*. Cambridge: Cambridge University Press, 2004.
+- Smith, Mark S. *The Early History of God: Yahweh and the Other Deities in Ancient Israel*. San Francisco: Harper & Row, 1990.
+- Smith, Mark S. *The Origins of Biblical Monotheism: Israel’s Polytheistic Background and the Ugaritic Texts*. New York: Oxford University Press, 2001.
+- Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. Minneapolis: Fortress Press, 1992.
+- Vermes, Geza, trans. *The Complete Dead Sea Scrolls in English*. London: Allen Lane, 1997.
+- Walton, John H. *The Lost World of Genesis One: Ancient Cosmology and the Origins Debate*. Downers Grove, IL: IVP Academic, 2009.
+- Westermann, Claus. *Genesis 1–11: A Commentary*. Translated by John J. Scullion. Minneapolis: Augsburg, 1984.
+
+## Further Reading: Myth and the Ancient World
+
+- Armstrong, Karen. *A Short History of Myth*. Edinburgh: Canongate, 2005.
+- Assmann, Jan. *Moses the Egyptian: The Memory of Egypt in Western Monotheism*. Cambridge, MA: Harvard University Press, 1997.
+- Black, Jeremy, and Anthony Green. *Gods, Demons and Symbols of Ancient Mesopotamia: An Illustrated Dictionary*. London: British Museum Press, 1992.
+- Bottéro, Jean. *Religion in Ancient Mesopotamia*. Translated by Teresa Lavender Fagan. Chicago: University of Chicago Press, 2001.
+- Burkert, Walter. *Greek Religion*. Translated by John Raffan. Cambridge, MA: Harvard University Press, 1985.
+- Burkert, Walter. *The Orientalizing Revolution: Near Eastern Influence on Greek Culture in the Early Archaic Age*. Cambridge, MA: Harvard University Press, 1992.
+- Campbell, Joseph. *The Hero with a Thousand Faces*. New York: Pantheon, 1949.
+- Cline, Eric H. *1177 B.C.: The Year Civilization Collapsed*. Princeton, NJ: Princeton University Press, 2014.
+- Cohn, Norman. *Cosmos, Chaos and the World to Come: The Ancient Roots of Apocalyptic Faith*. New Haven, CT: Yale University Press, 1993.
+- Coogan, Michael D., and Mark S. Smith, trans. *Stories from Ancient Canaan*. 2nd ed. Louisville, KY: Westminster John Knox Press, 2012.
+- Dundes, Alan, ed. *The Flood Myth*. Berkeley: University of California Press, 1988.
+- Eliade, Mircea. *The Myth of the Eternal Return*. Translated by Willard R. Trask. New York: Pantheon, 1954.
+- Eliade, Mircea. *The Sacred and the Profane: The Nature of Religion*. New York: Harcourt, Brace, 1959.
+- Finkel, Irving. *The Ark before Noah: Decoding the Story of the Flood*. London: Hodder & Stoughton, 2014.
+- Foster, Benjamin R. *Before the Muses: An Anthology of Akkadian Literature*. 3rd ed. Bethesda, MD: CDL Press, 2005.
+- Frankfort, Henri. *Kingship and the Gods: A Study of Ancient Near Eastern Religion as the Integration of Society and Nature*. Chicago: University of Chicago Press, 1948.
+- Hornung, Erik. *Conceptions of God in Ancient Egypt: The One and the Many*. Translated by John Baines. Ithaca, NY: Cornell University Press, 1982.
+- Jacobsen, Thorkild. *The Treasures of Darkness: A History of Mesopotamian Religion*. New Haven, CT: Yale University Press, 1976.
+- Kirk, G. S. *Myth: Its Meaning and Functions in Ancient and Other Cultures*. Cambridge: Cambridge University Press, 1970.
+- Kramer, Samuel Noah. *History Begins at Sumer*. Garden City, NY: Doubleday, 1959. 3rd rev. ed., Philadelphia: University of Pennsylvania Press, 1981.
+- Kramer, Samuel Noah. *Sumerian Mythology*. Philadelphia: American Philosophical Society, 1944.
+- Leick, Gwendolyn. *Mesopotamia: The Invention of the City*. London: Allen Lane, 2001.
+- León-Portilla, Miguel. *Aztec Thought and Culture: A Study of the Ancient Nahuatl Mind*. Translated by Jack Emory Davis. Norman: University of Oklahoma Press, 1963.
+- Lévi-Strauss, Claude. *The Raw and the Cooked*. Translated by John and Doreen Weightman. New York: Harper & Row, 1969.
+- Lincoln, Bruce. *Theorizing Myth: Narrative, Ideology, and Scholarship*. Chicago: University of Chicago Press, 1999.
+- Lindow, John. *Norse Mythology: A Guide to the Gods, Heroes, Rituals, and Beliefs*. New York: Oxford University Press, 2001.
+- López Austin, Alfredo. *The Human Body and Ideology: Concepts of the Ancient Nahuas*. 2 vols. Salt Lake City: University of Utah Press, 1988.
+- O’Flaherty, Wendy Doniger, trans. *Hindu Myths: A Sourcebook*. Harmondsworth: Penguin, 1975.
+- Vernant, Jean-Pierre. *Myth and Thought among the Greeks*. London: Routledge & Kegan Paul, 1983.
+- Witzel, E. J. Michael. *The Origins of the World’s Mythologies*. New York: Oxford University Press, 2012.
+
+## Further Reading: The Sky and the Ages
+
+- Aveni, Anthony F. *Skywatchers*. Austin: University of Texas Press, 2001.
+- Barton, Tamsyn. *Ancient Astrology*. London: Routledge, 1994.
+- Evans, James. *The History and Practice of Ancient Astronomy*. New York: Oxford University Press, 1998.
+- Hunger, Hermann, and David Pingree. *Astral Sciences in Mesopotamia*. Leiden: Brill, 1999.
+- Kelley, David H., and Eugene F. Milone. *Exploring Ancient Skies: An Encyclopedic Survey of Archaeoastronomy*. New York: Springer, 2005.
+- Krupp, E. C. *Echoes of the Ancient Skies: The Astronomy of Lost Civilizations*. New York: Harper & Row, 1983.
+- Kuhn, Thomas S. *The Copernican Revolution: Planetary Astronomy in the Development of Western Thought*. Cambridge, MA: Harvard University Press, 1957.
+- Magli, Giulio. *Mysteries and Discoveries of Archaeoastronomy: From Giza to Easter Island*. New York: Copernicus, 2009.
+- Neugebauer, O. *The Exact Sciences in Antiquity*. 2nd ed. Providence, RI: Brown University Press, 1957.
+- North, John. *Cosmos: An Illustrated History of Astronomy and Cosmology*. Chicago: University of Chicago Press, 2008.
+- Rochberg, Francesca. *The Heavenly Writing: Divination, Horoscopy, and Astronomy in Mesopotamian Culture*. Cambridge: Cambridge University Press, 2004.
+- Ruggles, Clive. *Ancient Astronomy: An Encyclopedia of Cosmologies and Myth*. Santa Barbara, CA: ABC-CLIO, 2005.
+- Tarnas, Richard. *Cosmos and Psyche: Intimations of a New World View*. New York: Viking, 2006.
+- Trompf, G. W. *The Idea of Historical Recurrence in Western Thought: From Antiquity to the Reformation*. Berkeley: University of California Press, 1979.
+- Waerden, B. L. van der. *Science Awakening II: The Birth of Astronomy*. Leiden: Noordhoff, 1974.
+
+## Further Reading: The Earth and Life
+
+- Alvarez, Walter. *T. rex and the Crater of Doom*. Princeton, NJ: Princeton University Press, 1997.
+- Behe, Michael J. *Darwin’s Black Box: The Biochemical Challenge to Evolution*. New York: Free Press, 1996.
+- Church, George, and Ed Regis. *Regenesis: How Synthetic Biology Will Reinvent Nature and Ourselves*. New York: Basic Books, 2012.
+- Conway Morris, Simon. *Life’s Solution: Inevitable Humans in a Lonely Universe*. Cambridge: Cambridge University Press, 2003.
+- Davies, Paul. *The Eerie Silence: Renewing Our Search for Alien Intelligence*. Boston: Houghton Mifflin Harcourt, 2010.
+- Dawkins, Richard. *The Blind Watchmaker*. Harlow: Longman, 1986.
+- Doudna, Jennifer A., and Samuel H. Sternberg. *A Crack in Creation: Gene Editing and the Unthinkable Power to Control Evolution*. Boston: Houghton Mifflin Harcourt, 2017.
+- Dyson, Freeman. *Origins of Life*. Cambridge: Cambridge University Press, 1985.
+- Gould, Stephen Jay. *Wonderful Life: The Burgess Shale and the Nature of History*. New York: W. W. Norton, 1989.
+- Graeber, David, and David Wengrow. *The Dawn of Everything: A New History of Humanity*. London: Allen Lane, 2021.
+- Hallam, A. *Great Geological Controversies*. Oxford: Oxford University Press, 1983.
+- Hazen, Robert M. *The Story of Earth: The First 4.5 Billion Years, from Stardust to Living Planet*. New York: Viking, 2012.
+- Jacob, François. *The Logic of Life: A History of Heredity*. Translated by Betty E. Spillmann. New York: Pantheon, 1973.
+- Judson, Horace Freeland. *The Eighth Day of Creation: Makers of the Revolution in Biology*. New York: Simon & Schuster, 1979.
+- Kauffman, Stuart. *At Home in the Universe: The Search for Laws of Self-Organization and Complexity*. New York: Oxford University Press, 1995.
+- Knoll, Andrew H. *Life on a Young Planet: The First Three Billion Years of Evolution on Earth*. Princeton, NJ: Princeton University Press, 2003.
+- Kolbert, Elizabeth. *The Sixth Extinction: An Unnatural History*. New York: Henry Holt, 2014.
+- Lane, Nick. *The Vital Question: Why Is Life the Way It Is?* London: Profile Books, 2015.
+- Margulis, Lynn, and Dorion Sagan. *Microcosmos: Four Billion Years of Microbial Evolution*. New York: Summit Books, 1986.
+- Mayr, Ernst. *The Growth of Biological Thought: Diversity, Evolution, and Inheritance*. Cambridge, MA: Belknap Press of Harvard University Press, 1982.
+- Mithen, Steven. *After the Ice: A Global Human History, 20,000–5000 BC*. London: Weidenfeld & Nicolson, 2003.
+- Monod, Jacques. *Le Hasard et la nécessité*. Paris: Seuil, 1970. In English: *Chance and Necessity*. New York: Knopf, 1971.
+- Montgomery, David R. *The Rocks Don’t Lie: A Geologist Investigates Noah’s Flood*. New York: W. W. Norton, 2012.
+- Oreskes, Naomi. *The Rejection of Continental Drift: Theory and Method in American Earth Science*. New York: Oxford University Press, 1999.
+- Pääbo, Svante. *Neanderthal Man: In Search of Lost Genomes*. New York: Basic Books, 2014.
+- Reich, David. *Who We Are and How We Got Here: Ancient DNA and the New Science of the Human Past*. New York: Pantheon, 2018.
+- Rudwick, Martin J. S. *Bursting the Limits of Time: The Reconstruction of Geohistory in the Age of Revolution*. Chicago: University of Chicago Press, 2005.
+- Rutherford, Adam. *Creation: The Origin of Life / The Future of Life*. London: Viking, 2013.
+- Ryan, William, and Walter Pitman. *Noah’s Flood: The New Scientific Discoveries about the Event That Changed History*. New York: Simon & Schuster, 1998.
+- Schrödinger, Erwin. *What Is Life?* Cambridge: Cambridge University Press, 1944.
+- Shapiro, Beth. *How to Clone a Mammoth: The Science of De-Extinction*. Princeton, NJ: Princeton University Press, 2015.
+- Shubin, Neil. *Your Inner Fish: A Journey into the 3.5-Billion-Year History of the Human Body*. New York: Pantheon, 2008.
+- Stringer, Chris. *The Origin of Our Species*. London: Allen Lane, 2011.
+- Ward, Peter D., and Donald Brownlee. *Rare Earth: Why Complex Life Is Uncommon in the Universe*. New York: Copernicus, 2000.
+
+## Further Reading: Science, Machines and the Future
+
+- Bostrom, Nick. *Superintelligence: Paths, Dangers, Strategies*. Oxford: Oxford University Press, 2014.
+- Chalmers, David J. *The Conscious Mind: In Search of a Fundamental Theory*. New York: Oxford University Press, 1996.
+- Christian, Brian. *The Alignment Problem: Machine Learning and Human Values*. New York: W. W. Norton, 2020.
+- Deutsch, David. *The Beginning of Infinity: Explanations That Transform the World*. London: Allen Lane, 2011.
+- Drexler, K. Eric. *Engines of Creation: The Coming Era of Nanotechnology*. Garden City, NY: Anchor Press, 1986.
+- Dyson, Freeman. *Disturbing the Universe*. New York: Harper & Row, 1979.
+- Harari, Yuval Noah. *Homo Deus: A Brief History of Tomorrow*. London: Harvill Secker, 2016.
+- Jonas, Hans. *The Imperative of Responsibility: In Search of an Ethics for the Technological Age*. Chicago: University of Chicago Press, 1984.
+- Kuhn, Thomas S. *The Structure of Scientific Revolutions*. Chicago: University of Chicago Press, 1962.
+- Kurzweil, Ray. *The Singularity Is Near: When Humans Transcend Biology*. New York: Viking, 2005.
+- Popper, Karl. *The Logic of Scientific Discovery*. London: Hutchinson, 1959.
+- Rhodes, Richard. *The Making of the Atomic Bomb*. New York: Simon & Schuster, 1986.
+- Russell, Stuart. *Human Compatible: Artificial Intelligence and the Problem of Control*. New York: Viking, 2019.
+- Schell, Jonathan. *The Fate of the Earth*. New York: Knopf, 1982.
+- Tegmark, Max. *Life 3.0: Being Human in the Age of Artificial Intelligence*. New York: Knopf, 2017.
+- Venter, J. Craig. *Life at the Speed of Light: From the Double Helix to the Dawn of Digital Life*. New York: Viking, 2013.
+- Weinberg, Steven. *The First Three Minutes: A Modern View of the Origin of the Universe*. New York: Basic Books, 1977.
+- Wiener, Norbert. *God and Golem, Inc.: A Comment on Certain Points Where Cybernetics Impinges on Religion*. Cambridge, MA: MIT Press, 1964.
+
+## Further Reading: Religions, Prophets and Visitors
+
+- Allison, Dale C. *Jesus of Nazareth: Millenarian Prophet*. Minneapolis: Fortress Press, 1998.
+- Armstrong, Karen. *The Great Transformation: The Beginning of Our Religious Traditions*. New York: Knopf, 2006.
+- Armstrong, Karen. *A History of God*. London: Heinemann, 1993.
+- Boyce, Mary. *Zoroastrians: Their Religious Beliefs and Practices*. London: Routledge & Kegan Paul, 1979.
+- Brown, Peter. *The World of Late Antiquity*. London: Thames & Hudson, 1971.
+- Bushman, Richard Lyman. *Joseph Smith: Rough Stone Rolling*. New York: Knopf, 2005.
+- Charroux, Robert. *Histoire inconnue des hommes depuis cent mille ans*. Paris: Robert Laffont, 1963.
+- Clark, Jerome. *The UFO Encyclopedia*. 2nd ed. 2 vols. Detroit: Omnigraphics, 1998.
+- Colavito, Jason. *The Cult of Alien Gods: H. P. Lovecraft and Extraterrestrial Pop Culture*. Amherst, NY: Prometheus Books, 2005.
+- Denzler, Brenda. *The Lure of the Edge: Scientific Passions, Religious Beliefs, and the Pursuit of UFOs*. Berkeley: University of California Press, 2001.
+- Donner, Fred M. *Muhammad and the Believers: At the Origins of Islam*. Cambridge, MA: Belknap Press of Harvard University Press, 2010.
+- Downing, Barry H. *The Bible and Flying Saucers*. Philadelphia: J. B. Lippincott, 1968.
+- Drake, W. Raymond. *Gods or Spacemen?* Amherst, WI: Amherst Press, 1964.
+- Feder, Kenneth L. *Frauds, Myths, and Mysteries: Science and Pseudoscience in Archaeology*. Mountain View, CA: Mayfield, 1990.
+- Festinger, Leon, Henry W. Riecken, and Stanley Schachter. *When Prophecy Fails*. Minneapolis: University of Minnesota Press, 1956.
+- Harvey, Peter. *An Introduction to Buddhism: Teachings, History and Practices*. Cambridge: Cambridge University Press, 1990.
+- Hynek, J. Allen. *The UFO Experience: A Scientific Inquiry*. Chicago: Henry Regnery, 1972.
+- James, William. *The Varieties of Religious Experience: A Study in Human Nature*. New York: Longmans, Green, 1902.
+- Lewis, James R., ed. *The Gods Have Landed: New Religions from Other Worlds*. Albany: State University of New York Press, 1995.
+- MacCulloch, Diarmaid. *A History of Christianity: The First Three Thousand Years*. London: Allen Lane, 2009.
+- Partridge, Christopher, ed. *UFO Religions*. London: Routledge, 2003.
+- Pasulka, D. W. *American Cosmic: UFOs, Religion, Technology*. New York: Oxford University Press, 2019.
+- Pauwels, Louis, and Jacques Bergier. *Le Matin des magiciens*. Paris: Gallimard, 1960.
+- Shklovskii, I. S., and Carl Sagan. *Intelligent Life in the Universe*. San Francisco: Holden-Day, 1966.
+- Sitchin, Zecharia. *The 12th Planet*. New York: Stein and Day, 1976.
+- Smith, Peter. *An Introduction to the Baha’i Faith*. Cambridge: Cambridge University Press, 2008.
+- Story, Ronald. *The Space-Gods Revealed: A Close Look at the Theories of Erich von Däniken*. New York: Harper & Row, 1976.
+- Temple, Robert K. G. *The Sirius Mystery*. London: Sidgwick & Jackson, 1976.
+- Vallée, Jacques. *Passport to Magonia: From Folklore to Flying Saucers*. Chicago: Henry Regnery, 1969.
+- Vermes, Geza. *Jesus the Jew: A Historian’s Reading of the Gospels*. London: Collins, 1973.
+- Watt, W. Montgomery. *Muhammad: Prophet and Statesman*. London: Oxford University Press, 1961.
+- White, Christopher G. *Other Worlds: Spirituality and the Search for Invisible Dimensions*. Cambridge, MA: Harvard University Press, 2018.
