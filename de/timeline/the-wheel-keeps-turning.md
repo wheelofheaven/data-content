@@ -8,9 +8,9 @@ weight = 270
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-24"
-source_updated = "2026-12-24"
-translation_stale = false
-translation_sync = 100
+source_updated = "2026-12-27"
+translation_stale = true
+translation_sync = 18
 symbol = "∞"
 color = "lavender"
 genesis_interpretation = "Das Rad des Himmels vollendet seine erste vollständige Umdrehung. Der Zwölf-Zeitalter-Zyklus, nachgezeichnet von den Vermessungen des Steinbocks bis zur Offenbarung des Wassermanns, ist eine Iteration eines Musters, das sich unendlich in beide Richtungen erstreckt — rückwärts durch die Schöpfer des Bündnisses selbst, vorwärts durch die Zivilisationen, die die Menschheit selbst erschaffen wird."

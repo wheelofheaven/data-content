@@ -7,9 +7,9 @@ template = "timeline-page.html"
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-24"
-source_updated = "2026-12-24"
-translation_stale = false
-translation_sync = 100
+source_updated = "2026-12-27"
+translation_stale = true
+translation_sync = 17
 symbol = "🚀"
 color = "silver"
 start_year = "before -21810"

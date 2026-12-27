@@ -7,9 +7,9 @@ toc = true
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-26"
-source_updated = "2026-12-26"
-translation_stale = false
-translation_sync = 100
+source_updated = "2026-12-27"
+translation_stale = true
+translation_sync = 19
 claim_type = "inferred"
 core_versions = { woh-claim-0003 = "0.2.0", woh-claim-0076 = "0.1.2" }
 core_claim_ids = ["woh-claim-0003", "woh-claim-0076"]

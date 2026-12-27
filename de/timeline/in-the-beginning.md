@@ -8,9 +8,9 @@ toc = true
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-24"
-source_updated = "2026-12-24"
-translation_stale = false
-translation_sync = 100
+source_updated = "2026-12-27"
+translation_stale = true
+translation_sync = 21
 symbol = "✦"
 color = "yellow"
 start_year = "-23970"

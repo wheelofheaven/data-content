@@ -8,9 +8,9 @@ weight = 270
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-24"
-source_updated = "2026-12-24"
-translation_stale = false
-translation_sync = 100
+source_updated = "2026-12-27"
+translation_stale = true
+translation_sync = 18
 symbol = "∞"
 color = "lavender"
 genesis_interpretation = "Колесо небес совершает первый полный оборот. Двенадцатиричный цикл эпох, прослеженный от обзоров Козерога до откровения Водолея, есть одна итерация узора, простирающегося бесконечно в обоих направлениях — назад через создателей самого альянса, вперёд через цивилизации, которые сами создаст человечество."
