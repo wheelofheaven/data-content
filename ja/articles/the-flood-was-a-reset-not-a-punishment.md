@@ -208,7 +208,7 @@ ETCSL c.1.7.4）{{ <footnote id="1" /> }}と呼ぶシュメールの作品は、
 に激怒します。エアが彼に答えますが、生存者の無罪を訴えはしません。彼はそ
 の政策に矛先を向けます：
 
-{% <library book="gilgamesh-woh" chapter={11} verse={179} verse_end={187} interlinear={true}> %}
+{% <library book="gilgamesh-woh" chapter={11} verse={183} verse_end={195} interlinear={true}> %}
 「お前、神々の賢者、戦士よ——
 どうして、ああどうして、評議を取らずに洪水をもたらしたのか！
 罪は罪人の上に置け。
@@ -241,7 +241,7 @@ ETCSL c.1.7.4）{{ <footnote id="1" /> }}と呼ぶシュメールの作品は、
 画者たち自身の意図したところを超えてしまったことを裏づけます。大洪水は、
 それを呼び下ろした神々を恐れさせます：
 
-{% <library book="gilgamesh-woh" chapter={11} verse={111} verse_end={113} interlinear={true}> %}
+{% <library book="gilgamesh-woh" chapter={11} verse={114} verse_end={116} interlinear={true}> %}
 神々自身が洪水を恐れた。
 彼らはたじろぎ、アヌの天へと逃げ上った。
 神々は犬のように縮こまり、外壁にうずくまった。
@@ -345,7 +345,7 @@ ETCSL c.1.7.4）{{ <footnote id="1" /> }}と呼ぶシュメールの作品は、
 います。ヘブライ語がその周囲から取り除くものこそ、雄弁な部分です。ギルガ
 メシュでは同じ瞬間がこう読めます：
 
-{% <library book="gilgamesh-woh" chapter={11} verse={159} interlinear={true}> %}
+{% <library book="gilgamesh-woh" chapter={11} verse={163} interlinear={true}> %}
 神々は犠牲をささげる主のまわりに蠅のように群がった。
 {% </library> %}
 

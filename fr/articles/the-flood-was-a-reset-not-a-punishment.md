@@ -223,7 +223,7 @@ que quelqu'un a survécu, et entre dans une rage à l'idée que quiconque ait
 survécu. Ea lui répond, et il ne plaide pas l'innocence du survivant. Il s'en
 prend à la politique :
 
-{% <library book="gilgamesh-woh" chapter={11} verse={179} verse_end={187} interlinear={true}> %}
+{% <library book="gilgamesh-woh" chapter={11} verse={183} verse_end={195} interlinear={true}> %}
 « Toi, sage des dieux, guerrier —
 comment, oh comment, sans prendre conseil, as-tu déchaîné un déluge ?!
 Fais peser la faute sur le fautif ;
@@ -259,7 +259,7 @@ correctement*. Et le reste de la scène babylonienne confirme que le déluge a
 dépassé ce que ses propres planificateurs avaient prévu. Le déluge effraie les
 dieux qui l'ont appelé :
 
-{% <library book="gilgamesh-woh" chapter={11} verse={111} verse_end={113} interlinear={true}> %}
+{% <library book="gilgamesh-woh" chapter={11} verse={114} verse_end={116} interlinear={true}> %}
 Les dieux eux-mêmes eurent peur du déluge ;
 ils reculèrent, ils s'enfuirent vers le ciel d'Anu.
 Les dieux se tapirent comme des chiens, blottis contre le mur extérieur.
@@ -374,7 +374,7 @@ toute la tradition du déluge. La grammaire de l'action de humer est partagée ;
 ce que l'hébreu retranche autour d'elle est la part révélatrice. Dans Gilgamesh,
 le même moment se lit :
 
-{% <library book="gilgamesh-woh" chapter={11} verse={159} interlinear={true}> %}
+{% <library book="gilgamesh-woh" chapter={11} verse={163} interlinear={true}> %}
 Les dieux s'attroupèrent comme des mouches autour du maître du sacrifice.
 {% </library> %}
 

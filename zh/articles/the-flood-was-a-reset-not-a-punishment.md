@@ -134,7 +134,7 @@ footnotes = [
 
 没有哪一段经文比接下来这一段更顽强地抗拒「义人受罚」的解读。洪水退去，乌特纳皮什提姆献上他的祭物，而恩利尔——那位曾在议会中强行推动洪水的神——到来，看见竟有人活了下来，便因任何人活下来而勃然大怒。埃阿回应他，而他并没有以幸存者的无辜为辩。他针对的是政策本身：
 
-{% <library book="gilgamesh-woh" chapter={11} verse={179} verse_end={187} interlinear={true}> %}
+{% <library book="gilgamesh-woh" chapter={11} verse={183} verse_end={195} interlinear={true}> %}
 「你，众神中的智者，战士啊——
 怎么，怎么能不商议，就降下一场洪水？！
 把罪归在罪人身上；
@@ -150,7 +150,7 @@ footnotes = [
 
 这是事后复盘的语言，而非神义论{{ <footnote id="8" /> }}。参与者们在辩论的是*这场行动是否被正确地执行*。而巴比伦场景的其余部分确证了：洪水超出了其策划者自身的意图。这场大洪水把召它降下的众神都吓坏了：
 
-{% <library book="gilgamesh-woh" chapter={11} verse={111} verse_end={113} interlinear={true}> %}
+{% <library book="gilgamesh-woh" chapter={11} verse={114} verse_end={116} interlinear={true}> %}
 众神自己也惧怕这洪水；
 他们退缩，逃往安努的天上。
 众神像狗一样畏缩，紧贴着外墙蜷伏。
@@ -202,7 +202,7 @@ YHWH 闻了那馨香之气，YHWH 心里说：「我必不再因人的缘故咒�
 
 希伯来语 רֵיחַ הַנִּיחֹחַ（*reaḥ ha-nîḥoaḥ*），「馨香之气」，是阿卡德语 *erīšu ṭābu*，即众神在《吉尔伽美什》中所闻到的「甘甜之味」的近同源词{{ <footnote id="10" /> }}——而内部注疏把这一对应标记为整个洪水传统中最直接的美索不达米亚—希伯来词汇对应之一。闻嗅的语法是共享的；希伯来语在其周围剥去的东西才是关键所在。在《吉尔伽美什》中，同一时刻读作：
 
-{% <library book="gilgamesh-woh" chapter={11} verse={159} interlinear={true}> %}
+{% <library book="gilgamesh-woh" chapter={11} verse={163} interlinear={true}> %}
 众神像苍蝇一样聚集在献祭之主的周围。
 {% </library> %}
 

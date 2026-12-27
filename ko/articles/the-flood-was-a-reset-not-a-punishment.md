@@ -210,7 +210,7 @@ ETCSL c.1.7.4){{ <footnote id="1" /> }}라 부르는 수메르 작품은 공백{
 그에게 답하는데, 그는 생존자의 무죄를 호소하지 않습니다. 그는 그 정책을
 공격합니다.
 
-{% <library book="gilgamesh-woh" chapter={11} verse={179} verse_end={187} interlinear={true}> %}
+{% <library book="gilgamesh-woh" chapter={11} verse={183} verse_end={195} interlinear={true}> %}
 "너, 신들의 현자여, 전사여 —
 어찌하여, 도대체 어찌하여, 협의도 없이 홍수를 일으켰단 말이냐?!
 죄를 죄인에게 지우라.
@@ -243,7 +243,7 @@ ETCSL c.1.7.4){{ <footnote id="1" /> }}라 부르는 수메르 작품은 공백{
 그 자신의 계획자들이 의도한 것을 넘어섰음을 확인해 줍니다. 그 대홍수는 그것을
 불러내린 신들을 두렵게 합니다.
 
-{% <library book="gilgamesh-woh" chapter={11} verse={111} verse_end={113} interlinear={true}> %}
+{% <library book="gilgamesh-woh" chapter={11} verse={114} verse_end={116} interlinear={true}> %}
 신들 자신이 홍수를 두려워했다.
 그들은 움츠러들었고, 아누의 하늘로 달아났다.
 신들은 개처럼 웅크렸고, 바깥벽에 몸을 붙이고 쪼그렸다.
@@ -347,7 +347,7 @@ ETCSL c.1.7.4){{ <footnote id="1" /> }}라 부르는 수메르 작품은 공백{
 문법은 공유됩니다. 히브리어가 그 둘레에서 벗겨내는 것이 의미심장한 부분입니다.
 길가메시에서 같은 순간은 이렇게 읽힙니다.
 
-{% <library book="gilgamesh-woh" chapter={11} verse={159} interlinear={true}> %}
+{% <library book="gilgamesh-woh" chapter={11} verse={163} interlinear={true}> %}
 신들이 제물 바치는 주인을 둘러싸고 파리처럼 모여들었다.
 {% </library> %}
 

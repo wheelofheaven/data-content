@@ -211,7 +211,7 @@ Enlil — the god who had pushed the flood through the assembly — arrives, see
 that someone lived, and flies into a rage that anyone did. Ea answers him, and
 he does not plead the survivor's innocence. He goes after the policy:
 
-{% <library book="gilgamesh-woh" chapter={11} verse={179} verse_end={187} interlinear={true}> %}
+{% <library book="gilgamesh-woh" chapter={11} verse={183} verse_end={195} interlinear={true}> %}
 "You, sage of the gods, warrior —
 how, oh how, without taking counsel, did you bring on a flood?!
 Lay the sin upon the sinner;
@@ -245,7 +245,7 @@ are debating *whether the operation was run correctly*. And the rest of the
 Babylonian scene confirms that the flood exceeded what its own planners
 intended. The deluge frightens the gods who called it down:
 
-{% <library book="gilgamesh-woh" chapter={11} verse={111} verse_end={113} interlinear={true}> %}
+{% <library book="gilgamesh-woh" chapter={11} verse={114} verse_end={116} interlinear={true}> %}
 The gods themselves were afraid of the flood;
 they shrank back, they fled up to the heaven of Anu.
 The gods cowered like dogs, crouching against the outer wall.
@@ -354,7 +354,7 @@ direct Mesopotamian-Hebrew lexical correspondences in the entire flood
 tradition. The grammar of the smelling is shared; what Hebrew strips out around
 it is the telling part. In Gilgamesh the same moment reads:
 
-{% <library book="gilgamesh-woh" chapter={11} verse={159} interlinear={true}> %}
+{% <library book="gilgamesh-woh" chapter={11} verse={163} interlinear={true}> %}
 The gods gathered like flies around the lord-of-the-sacrifice.
 {% </library> %}
 

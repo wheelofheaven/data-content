@@ -221,7 +221,7 @@ Enlil —el dios que había empujado el diluvio a través de la asamblea— lleg
 que alguien sobrevivió, y monta en cólera por que alguien lo hiciera. Ea le
 responde, y no alega la inocencia del superviviente. Va contra la política:
 
-{% <library book="gilgamesh-woh" chapter={11} verse={179} verse_end={187} interlinear={true}> %}
+{% <library book="gilgamesh-woh" chapter={11} verse={183} verse_end={195} interlinear={true}> %}
 «Tú, sabio de los dioses, guerrero,
 ¿cómo, ay cómo, sin tomar consejo, desataste un diluvio?
 Pon el pecado sobre el pecador;
@@ -256,7 +256,7 @@ participantes debaten *si la operación se ejecutó correctamente*. Y el resto d
 escena babilónica confirma que el diluvio excedió lo que sus propios planificadores
 pretendían. El diluvio aterroriza a los dioses que lo invocaron:
 
-{% <library book="gilgamesh-woh" chapter={11} verse={111} verse_end={113} interlinear={true}> %}
+{% <library book="gilgamesh-woh" chapter={11} verse={114} verse_end={116} interlinear={true}> %}
 Los dioses mismos temieron el diluvio;
 retrocedieron, huyeron hacia el cielo de Anu.
 Los dioses se acobardaron como perros, agazapados contra el muro exterior.
@@ -366,7 +366,7 @@ correspondencias léxicas mesopotámico-hebreas más directas de toda la tradici
 diluvio. La gramática del olfato es compartida; lo que el hebreo despoja a su
 alrededor es la parte reveladora. En Gilgamesh el mismo momento se lee:
 
-{% <library book="gilgamesh-woh" chapter={11} verse={159} interlinear={true}> %}
+{% <library book="gilgamesh-woh" chapter={11} verse={163} interlinear={true}> %}
 Los dioses se agolparon como moscas alrededor del señor-del-sacrificio.
 {% </library> %}
 

@@ -227,7 +227,7 @@ hatte — trifft ein, sieht, dass jemand überlebt hat, und gerät in Wut, dass
 überhaupt jemand überlebte. Ea antwortet ihm, und er plädiert nicht für die
 Unschuld des Überlebenden. Er geht gegen die politische Maßnahme vor:
 
-{% <library book="gilgamesh-woh" chapter={11} verse={179} verse_end={187} interlinear={true}> %}
+{% <library book="gilgamesh-woh" chapter={11} verse={183} verse_end={195} interlinear={true}> %}
 „Du, Weiser der Götter, Krieger —
 wie, oh wie konntest du, ohne Rat zu halten, eine Flut heraufführen?!
 Lege die Sünde auf den Sünder;
@@ -262,7 +262,7 @@ der babylonischen Szene bestätigt, dass die Flut über das hinausging, was ihre
 eigenen Planer beabsichtigten. Die Sintflut ängstigt die Götter, die sie
 herabriefen:
 
-{% <library book="gilgamesh-woh" chapter={11} verse={111} verse_end={113} interlinear={true}> %}
+{% <library book="gilgamesh-woh" chapter={11} verse={114} verse_end={116} interlinear={true}> %}
 Die Götter selbst fürchteten sich vor der Flut;
 sie wichen zurück, sie flohen hinauf zum Himmel des Anu.
 Die Götter kauerten wie Hunde, zusammengeduckt an der Außenmauer.
@@ -380,7 +380,7 @@ Entsprechungen in der gesamten Fluttradition. Die Grammatik des Riechens ist
 geteilt; was das Hebräische darum herum herausstreicht, ist der aufschlussreiche
 Teil. In Gilgamesch liest sich derselbe Moment:
 
-{% <library book="gilgamesh-woh" chapter={11} verse={159} interlinear={true}> %}
+{% <library book="gilgamesh-woh" chapter={11} verse={163} interlinear={true}> %}
 Die Götter sammelten sich wie Fliegen um den Herrn des Opfers.
 {% </library> %}
 

@@ -226,7 +226,7 @@ footnotes = [
 отвечает ему и не ссылается на невиновность выжившего. Он идёт на саму
 политику:
 
-{% <library book="gilgamesh-woh" chapter={11} verse={179} verse_end={187} interlinear={true}> %}
+{% <library book="gilgamesh-woh" chapter={11} verse={183} verse_end={195} interlinear={true}> %}
 «Ты, мудрец богов, воитель, —
 как же, о как, не взяв совета, навёл ты потоп?!
 Возложи грех на грешника;
@@ -261,7 +261,7 @@ footnotes = [
 вавилонской сцены подтверждает, что потоп превзошёл то, что замышляли его
 собственные устроители. Потоп страшит самих богов, что призвали его вниз:
 
-{% <library book="gilgamesh-woh" chapter={11} verse={111} verse_end={113} interlinear={true}> %}
+{% <library book="gilgamesh-woh" chapter={11} verse={114} verse_end={116} interlinear={true}> %}
 Сами боги устрашились потопа;
 они отпрянули, они бежали вверх, к небу Ану.
 Боги съёжились, как псы, припав к наружной стене.
@@ -372,7 +372,7 @@ footnotes = [
 общая; что еврейский текст вырезает вокруг неё — вот показательная часть. В
 Гильгамеше тот же момент читается:
 
-{% <library book="gilgamesh-woh" chapter={11} verse={159} interlinear={true}> %}
+{% <library book="gilgamesh-woh" chapter={11} verse={163} interlinear={true}> %}
 Боги слетелись, как мухи, вокруг владыки жертвоприношения.
 {% </library> %}
 

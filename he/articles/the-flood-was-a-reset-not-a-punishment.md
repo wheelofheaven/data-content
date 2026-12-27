@@ -214,7 +214,7 @@ ETCSL c.1.7.4){{ <footnote id="1" /> }} שרדה רק בלקונות{{ <footnote
 שמישהו חי, ומתפרץ בזעם על שמישהו בכלל חי. אֵאָה משיב לו, והוא
 אינו מסתמך על חפותו של הניצול. הוא תוקף את המדיניות:
 
-{% <library book="gilgamesh-woh" chapter={11} verse={179} verse_end={187} interlinear={true}> %}
+{% <library book="gilgamesh-woh" chapter={11} verse={183} verse_end={195} interlinear={true}> %}
 "אתה, חכם האלים, לוחם —
 כיצד, הו כיצד, בלי להיוועץ, המטת מבול?!
 הָטֵל את החטא על החוטא;
@@ -248,7 +248,7 @@ ETCSL c.1.7.4){{ <footnote id="1" /> }} שרדה רק בלקונות{{ <footnote
 הסצנה הבבלית מאשרת שהמבול חרג ממה שמתכנניו שלו
 התכוונו. המבול מפחיד את האלים שהמיטו אותו:
 
-{% <library book="gilgamesh-woh" chapter={11} verse={111} verse_end={113} interlinear={true}> %}
+{% <library book="gilgamesh-woh" chapter={11} verse={114} verse_end={116} interlinear={true}> %}
 האלים עצמם פחדו מן המבול;
 הם נרתעו, ברחו אל מעלה אל שמי אַנוּ.
 האלים התכווצו ככלבים, רובצים אל הקיר החיצוני.
@@ -357,7 +357,7 @@ ETCSL c.1.7.4){{ <footnote id="1" /> }} שרדה רק בלקונות{{ <footnote
 המבול. דקדוק ההרחה משותף; מה שהעברית מסירה סביבו
 הוא החלק הסיפֵּר. בגלגמש אותו רגע נקרא:
 
-{% <library book="gilgamesh-woh" chapter={11} verse={159} interlinear={true}> %}
+{% <library book="gilgamesh-woh" chapter={11} verse={163} interlinear={true}> %}
 האלים התקבצו כזבובים סביב אדון־הקורבן.
 {% </library> %}
 
