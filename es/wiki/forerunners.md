@@ -387,5 +387,3 @@ Eliade, Mircea. *Patterns in Comparative Religion*. Sheed & Ward, 1958.
 "UFO contactee." *Wikipedia*. <https://en.wikipedia.org/wiki/UFO_contactee>.
 
 "George Adamski." *Wikipedia*. <https://en.wikipedia.org/wiki/George_Adamski>.
-</content>
-</invoke>

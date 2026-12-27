@@ -2,7 +2,6 @@
 title = "ディスカッション"
 description = "プロジェクトの公共フォーラムは GitHub Discussions にある――質問、異議、代替的な読み、翻訳の調整。"
 template = "info-page.html"
-aliases = ["/ja/forums/"]
 
 [extra]
 claim_type = "direct"

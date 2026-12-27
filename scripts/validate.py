@@ -55,7 +55,7 @@ REQUIRED_FIELDS_TRANSLATION = {
 # Valid templates by section
 VALID_TEMPLATES = {
     "wiki": ["wiki-page.html"],
-    "timeline": ["timeline-section.html", "timeline-page.html"],
+    "timeline": ["timeline-section.html", "timeline-page.html", "timeline-chronology.html"],
     "resources": ["resources-page.html", "resources-section.html"],
     "essentials": ["essentials-page.html", "essentials-section.html"],
     "explainers": ["explainer-page.html"],
@@ -261,7 +261,7 @@ def validate_links(errors: list[ValidationError]) -> int:
             if link_url.startswith(("http://", "https://", "mailto:", "#", "/")):
                 if link_url.startswith("/"):
                     # Check internal absolute links
-                    clean_url = link_url.split("#")[0].lower()
+                    clean_url = re.split(r"[?#]", link_url, maxsplit=1)[0].lower()
                     if not clean_url.endswith("/"):
                         clean_url += "/"
                     if clean_url not in existing_pages and not clean_url.startswith("/images/"):
