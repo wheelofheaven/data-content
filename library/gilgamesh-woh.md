@@ -16,7 +16,7 @@ source_family = "ane"
 editorial_pass = "2026-05"
 edition = "Standard Babylonian Akkadian text reconstructed from George 2003 (the modern critical edition and its line numbering), Thompson 1930 and Smith 1873 (both public domain). The English translation and notes are released CC0."
 coverage = "Tablet XI translated (308 lines). Tablets I–X and XII are not translated."
-review_status = "Reviewed and signed off. Checking against George's critical edition and the Nineveh tablets is still pending."
+review_status = "Provisional. A check in December 2026 against the current scholarly edition found wrong and missing lines, and line numbers that do not match the standard numbering. The text will be redone from the tablets."
 editorial_history = '''
 **Review record.** `tablet-11.json` carries `status: stable` (v1.0.0) with a named human reviewer, dated 2026-06-05, and a full reviewer report. `tablet-11-signoff-package.md` was prepared as "awaiting-human (3 project-stance flags; **no source-textual disputes**)"; the chapter file records the subsequent sign-off. `verificationStatus`: "best-effort reconstruction; verification pending against George 2003 critical edition + original Nineveh codicology (BM K series)".
 
