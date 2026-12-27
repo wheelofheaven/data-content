@@ -149,5 +149,3 @@ rows = [
 "Hanif." *Wikipedia*. <https://en.wikipedia.org/wiki/Hanif>
 
 "Millat Ibrahim." *Wikipedia*. <https://en.wikipedia.org/wiki/Abrahamic_religions>
-</content>
-</invoke>

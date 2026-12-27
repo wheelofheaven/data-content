@@ -71,7 +71,7 @@ literal source and read the passage in context.
 - [Elohim concept hub](/wiki/elohim/)
 - [Hebrew & Biblical tradition hub](/sources/tradition/hebrew/)
 - [Elohim wiki entry](/wiki/elohim/)
-- [Tanakh resource entry](/resources/tanakh/)
+- [Tanakh resource entry](/sources/tanakh/)
 
 ## Reading instructions
 

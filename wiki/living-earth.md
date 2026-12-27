@@ -318,5 +318,3 @@ Bilimoria, Purushottama, ed. *Indian Ethics*. Routledge, 2007.
 "Bhumi." *Encyclopaedia Britannica*. <https://www.britannica.com/topic/Bhumi>
 
 "Gaia (Greek goddess)." *Encyclopaedia Britannica*. <https://www.britannica.com/topic/Gaia-Greek-goddess>
-</content>
-</invoke>

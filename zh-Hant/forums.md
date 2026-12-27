@@ -2,7 +2,6 @@
 title = "討論"
 description = "項目的公開論壇位於 GitHub Discussions——問題、異議、替代性解讀，以及翻譯協調。"
 template = "info-page.html"
-aliases = ["/zh-Hant/forums/"]
 
 [extra]
 claim_type = "direct"

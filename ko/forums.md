@@ -2,7 +2,6 @@
 title = "토론"
 description = "프로젝트의 공공 포럼은 GitHub Discussions에 있습니다 — 질문, 이의, 대안적 독해, 번역 조정."
 template = "info-page.html"
-aliases = ["/ko/forums/"]
 
 [extra]
 claim_type = "direct"

@@ -193,7 +193,7 @@ The Menorah entry surfaces several open questions for the framework's broader in
 - [Raelian Symbol of Infinity](../raelian-symbol-of-infinity/)
 - [Ark of the Covenant](../ark-of-the-covenant/)
 - [Moses](../moses/)
-- [Zechariah](../zechariah/)
+- [Zechariah 4:10](/library/zechariah-woh/#c4p10)
 - [Apocalypse](../apocalypse/)
 - [Yahweh](../yahweh/)
 - [Elohim](../elohim/)

@@ -2,7 +2,6 @@
 title = "Discussions"
 description = "Le forum public du projet est hébergé sur GitHub Discussions — questions, objections, lectures alternatives, et coordination des traductions."
 template = "info-page.html"
-aliases = ["/fr/forums/"]
 
 [extra]
 claim_type = "direct"
