@@ -1,287 +1,361 @@
 +++
 title = "Watchers"
 slug = "watchers"
-description = "The Watchers are the beings of 1 Enoch who descend to Earth before the Flood and father the Nephilim — in the Raëlian canon, the exiled Lucifer-faction Elohim."
+description = "The Watchers are heavenly beings in ancient Jewish texts. In 1 Enoch two hundred of them descend on Mount Hermon, marry women and teach forbidden arts."
 template = "wiki-page.html"
 toc = true
 
 [extra]
-summary = "The Watchers (Aramaic ʿîrin, 'wakeful ones'; Greek egrēgoroi; Slavonic Grigori) are the heavenly beings of the Enochic tradition — most fully narrated in the Book of the Watchers (1 Enoch 1–36) — who descend to Earth in the days before the Flood, bind themselves by oath on Mount Hermon under their leader Shemihazah, take human wives who bear them giant offspring, and transmit to humanity a catalogue of forbidden arts ranging from metallurgy and weapons-making to cosmetics, enchantments, and astrology. The tradition condemns them for both transgressions, and the divine response — the binding of Azazel, the imprisonment of Shemihazah's company, and the decree of the deluge — sets the Enochic frame for the Flood narrative. On the reading developed in the Raëlian source material and adopted by the Wheel of Heaven corpus, the Watchers material is the most detailed surviving national memory of the exiled creator faction of the antediluvian period: the Lucifer-faction Elohim scientists exiled on Earth after the Eden settlement, whose continued teaching of the Eden lineage and whose unions with human women — producing the hybrid Nephilim — are compressed in Genesis 6:1–4 and elaborated at narrative length in 1 Enoch."
-tldr = "The Enochic beings who descended before the Flood — the fathers of the Nephilim, not the Nephilim themselves."
-keywords = ["Watchers", "Grigori", "Book of Enoch", "1 Enoch", "Watchers vs Nephilim", "Shemihazah", "Azazel", "fallen angels"]
 same_as = ["https://www.wikidata.org/wiki/Q2469326", "https://en.wikipedia.org/wiki/Watcher_%28angel%29"]
 category = "Peoples & Groups"
-editorial_pass = "2026-05"
 entry_type = "concept"
 claim_type = "framework"
 core_claim_ids = ["woh-claim-0012"]
 core_versions = { woh-claim-0012 = "0.1.0" }
-alternative_names = ["Grigori", "ʿîrin (עִירִין, 'wakeful ones')", "egrēgoroi (ἐγρήγοροι)", "the sons of God / *benei ha-Elohim* (overlapping usage)", "the fallen angels (in later Christian usage)"]
+editorial_pass = "2026-05"
 timeline = ["leo", "cancer"]
+summary = "The Watchers (Aramaic ʿirin, 'wakeful ones') are heavenly beings in ancient Jewish literature. In the Book of Daniel they announce the decrees of heaven. In the Book of the Watchers, the first part of 1 Enoch, two hundred of them come down on Mount Hermon, take human wives, father giants and teach humanity forbidden knowledge, for which they are bound until the last judgment. The story was widely known in early Judaism and Christianity before most teachers rejected it."
+tldr = "Heavenly beings of ancient Jewish texts who came down, married human women and taught forbidden arts: the fathers of the giants, and distinct from them."
+keywords = ["Watchers", "Grigori", "Book of Enoch", "1 Enoch", "Watchers vs Nephilim", "Shemihazah", "Azazel", "fallen angels", "giants", "flood", "divine council", "Elohim hypothesis"]
+alternative_names = ["ʿirin (Aramaic עִירִין)", "Egrēgoroi (Greek)", "Grigori (Slavonic)"]
 see_also = [
-    { title = "Nephilim", path = "wiki/nephilim", description = "The hybrid offspring of the Watchers' unions with human women — the 'men of renown' of Genesis 6:4." },
-    { title = "Antediluvian", path = "wiki/antediluvian", description = "The pre-Flood period within which the Watchers episode unfolds." },
-    { title = "Adamites", path = "wiki/adamites", description = "The engineered human population whose women the Watchers took as wives on the framework's reading." },
-    { title = "Lucifer", path = "wiki/lucifer", description = "The exiled dissident faction leader whom the framework reads behind the Watchers material." },
-    { title = "Theomachy", path = "wiki/theomachy", description = "The broader Council-versus-exiles conflict within which the Watchers episode operates." },
-    { title = "Great Flood", path = "wiki/great-flood", description = "The catastrophic intervention that the Book of the Watchers narrates as the divine response." },
-    { title = "Noah", path = "wiki/noah", description = "The warned survivor of the flood decree of 1 Enoch 10." },
+    { title = "Book of Enoch", path = "/wiki/book-of-enoch/", description = "The collection whose first part tells their story." },
+    { title = "Nephilim", path = "/wiki/nephilim/", description = "The offspring named in Genesis 6:4." },
+    { title = "Enoch", path = "/wiki/enoch/", description = "The scribe who writes their petition and brings them the refusal." },
+    { title = "Book of Jubilees", path = "/wiki/book-of-jubilees/", description = "The retelling in which they are first sent to teach justice." },
+    { title = "Great Flood", path = "/wiki/great-flood/", description = "The judgment that follows their descent." },
+    { title = "Noah", path = "/wiki/noah/", description = "The survivor who is warned of the flood." },
+    { title = "Lucifer", path = "/wiki/lucifer/", description = "A figure of another story of a fall from heaven, later joined to this one." },
+    { title = "Theomachy", path = "/wiki/theomachy/", description = "Conflict among gods in ancient myth." },
+    { title = "Are the Watchers and the Nephilim the Same?", path = "/articles/watchers-and-the-nephilim/", description = "An article on the difference between the fathers and their offspring." },
 ]
-
-footnotes = [
-    { content = "The Book of the Watchers (1 Enoch 1–36) is conventionally dated to the third century BCE, with its earliest strata possibly reaching back into the late fourth century — making it among the oldest surviving Jewish apocalyptic compositions, older than the book of Daniel in its final form. The Aramaic fragments recovered from Qumran Cave 4 (4QEnᵃ⁻ᵉ), published by J. T. Milik in 1976, established that the work circulated in Aramaic in the Second Temple period and pushed its composition well before the previously assumed dates. The full text survives only in the Geʿez (Ethiopic) version, where 1 Enoch is canonical scripture in the Ethiopian Orthodox Tewahedo tradition." },
-    { content = "Milik went further than the dating: he proposed that Genesis 6:1–4 is itself an abbreviation of the fuller Watchers narrative — that the Enochic tradition is older than the canonical text that appears to anchor it. The proposal has remained a minority position; most scholarship treats the direction of dependence as running from Genesis to 1 Enoch, or treats both as drawing on a shared older tradition. The entry presents the alternatives in the *Relationship to Genesis 6:1–4* section without the corpus adjudicating the literary-historical question, which is independent of the framework's historical reading." },
-    { content = "The angelic reading of the *benei ha-Elohim* was the standard interpretation of Genesis 6:1–4 in the Second Temple period and among the early Christian writers — Justin Martyr, Athenagoras, Irenaeus, and Tertullian all treat the passage as describing angels who fathered children with human women. The alternative Sethite reading (the 'sons of God' as the righteous line of Seth intermarrying with the line of Cain) rises to dominance in the fourth century CE, promoted by Julius Africanus and consolidated by Augustine, in substantial part because the angelic reading had become theologically uncomfortable. The corpus registers the interpretive shift as a datable editorial event in the reception history: the older reading is the plainer one, and it was displaced rather than refuted." },
-    { content = "The framework does not press the identification of individual named Watchers with individual members of the exiled faction. The 1 Enoch name-lists (Shemihazah, Asael/Azazel, Baraqel, Kokabel, and the rest of the twenty chiefs of ten) may preserve genuine personal names, functional titles keyed to each figure's field of instruction (several of the names transparently encode their subject matter — Baraqel 'lightning of El' teaching astrology, Kokabel 'star of El' teaching the constellations, Shamsiel 'sun of El' the signs of the sun), or later literary systematization. The [Adamites](../adamites/) entry states the same restraint: the number, identity, and individual fates of the exiled faction's members are treated as open questions on which the Enochic material may preserve usable detail." },
-    { content = "The corpus's reading of the Watchers and the Apkallu as two national memories of the same historical faction — Mesopotamia preserving the teachers positively, Second Temple Judea negatively — extends Annus's philological demonstration into a historical claim that Annus himself does not make. Annus's argument establishes literary and conceptual dependence: the Enochic authors knew the Mesopotamian sage traditions and inverted them polemically. The corpus's further step, from shared literary material to shared historical referent, is framework-internal and is flagged as such in the *The framework's account* section." },
-    { content = "The Enochic time-markers are literary data, not measurements. 'In the days of Jared' derives from a wordplay (Hebrew/Aramaic *yrd*, 'to descend') that the tradition itself signals, and 'seventy generations' belongs to the same schematic numerics as the Apocalypse of Weeks' periodization of history; both may be structural conventions rather than preserved intervals. The corpus accordingly uses them only for relative sequence — a mid-patriarchal descent, a post-Flood horizon of judgment — and derives no absolute dates from them. Mount Hermon's summit and slopes carry one of the densest concentrations of ancient cult sites in the Levant, from the Baal-Hermon references of Judges and Chronicles through the Iron Age and Greco-Roman temples (including the summit enclosure of Qasr Antar, where an inscription invoking the 'greatest and holiest god' and — on one reading — the oath itself was recovered); the cultic continuity is consistent with a remembered significant site without establishing the Enochic narrative's setting as historical." },
+references = [
+    { id = "1-enoch-the-book-of-the-watchers", locator = "1 Enoch 6–16; 19–20", note = "Quoted from the Wheel of Heaven translation of the Greek Codex Panopolitanus; 6:6 follows the Greek of George Syncellus." },
+    { id = "book-of-enoch", locator = "1 Enoch 16:3; 64; 69; 86–88; 106", note = "R. H. Charles's translation of 1917, used for the later chapters and for the Ge'ez reading of 16:3." },
+    { title = "Daniel 4:13, 17 and 23", url = "/library/daniel-woh/", note = "Quoted from the Wheel of Heaven translation. The verses are numbered 4:10, 14 and 20 in the Aramaic text." },
+    { title = "Jubilees 4:15, 22; 5:1–11; 7:20–25; 8:3; 10:1–11", url = "/library/jubilees-woh/", note = "Quoted from the Wheel of Heaven translation of the Ge'ez." },
+    { id = "genesis", locator = "Genesis 6:1–4", note = "Quoted from the Wheel of Heaven translation of the Hebrew." },
+    { title = "Watchers, Encyclopaedia Judaica", author = "Daniel Boyarin", url = "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/watchers", note = "On the word, its Greek translations and its use in Daniel and at Qumran." },
+    { id = "dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr", locator = "John J. Collins, 'Watchers', pp. 893–895", note = "The standard reference article. Cited through Wright." },
+    { title = "The Origin of Evil Spirits: The Reception of Genesis 6:1–4 in Early Jewish Literature", author = "Archie T. Wright", date = "2015", locator = "chapter 2, pp. 11–28", note = "Read directly. Survey of the terms and of research on the Book of the Watchers." },
+    { title = "Worthless Secrets: Corruption of Cosmological Knowledge in the Enochic Tradition, Scrinium 18", author = "Andrei A. Orlov", date = "2022", locator = "pp. 244–247; 288–289", note = "On the two strands of 1 Enoch 6–11, and on Kvanvig." },
+    { title = "Azazel as the Celestial Scapegoat", author = "Andrei A. Orlov", url = "https://www.marquette.edu/maqom/azazelscapegoat.html", note = "Read in the author's online version. On Asael, Leviticus 16 and 4Q180, with the views of Lester Grabbe and Daniel Stökl." },
+    { title = "The Watchers of Satanail: The Fallen Angels Traditions in 2 (Slavonic) Enoch", author = "Andrei A. Orlov", url = "https://www.marquette.edu/maqom/watch55.html", note = "Read in the author's online version." },
+    { id = "nickelsburg-enoch-1", note = "The standard commentary, 2001. Cited through Wright and Orlov." },
+    { id = "the-books-of-enoch-aramaic-fragments-of-qumr-n-cave-4-the-edition-that-proved-1-", note = "J. T. Milik's edition of the Aramaic fragments, 1976. Cited through Wright." },
+    { id = "on-the-origin-of-watchers-a-comparative-study-of-the-antediluvian-wisdom-in-meso", locator = "pp. 277–320", note = "Read directly. Amar Annus on the Mesopotamian sages." },
+    { title = "The Mesopotamian Background of the Enochic Giants and Evil Spirits, Dead Sea Discoveries 21", author = "Henryk Drawnel", date = "2014", locator = "pp. 14–38", url = "https://orion-bibliography.huji.ac.il/node/66471", note = "Abstract only." },
+    { title = "Fallen Angel, Fallen Priest: The Problem of Family Purity in 1 Enoch 6–16, Hebrew Union College Annual 50", author = "David W. Suter", date = "1979", note = "Cited through Wright." },
+    { title = "Sanctuaries and Villages on Mt Hermon during the Roman Period", author = "Julien Aliquot", date = "2008", url = "https://shs.hal.science/halshs-00306502v1", note = "Cited from extracts, together with general accounts of the inscription." },
+    { title = "Damascus Document 2:17–21, compared with the Testament of Reuben 5", url = "https://intertextual.bible/p/4327", note = "Read in an online English translation." },
+    { title = "Translation of 1Q Genesis Apocryphon", author = "John C. Reeves", url = "https://pages.charlotte.edu/john-reeves/course-materials/rels-2104-hebrew-scripturesold-testament/translation-of-1q-genesis-apocryphon/", locator = "column 2", note = "Read directly." },
+    { title = "The Book of Giants from Qumran: Texts, Translation, and Commentary", author = "Loren T. Stuckenbruck", date = "1997", note = "The standard edition. Cited from summaries." },
+    { title = "Testaments of the Twelve Patriarchs: Reuben 5; Naphtali 3", url = "https://www.newadvent.org/fathers/0801.htm", note = "Read in the Ante-Nicene Fathers translation." },
+    { title = "Jude 6; 2 Peter 2:4; 1 Peter 3:19–20", url = "/library/jude/", note = "American Standard Version." },
+    { title = "Second Apology, chapter 5", author = "Justin Martyr", url = "https://www.newadvent.org/fathers/0127.htm", note = "Read in the Ante-Nicene Fathers translation." },
+    { title = "A Plea for the Christians, chapters 24–25", author = "Athenagoras", url = "https://www.newadvent.org/fathers/0205.htm", note = "Read in the Ante-Nicene Fathers translation." },
+    { title = "The City of God, 15.22–23", author = "Augustine of Hippo", url = "https://www.newadvent.org/fathers/120115.htm", note = "Read in the Nicene and Post-Nicene Fathers translation." },
+    { title = "Reintroducing the Myth of the Fallen Angels into Judaism", author = "Rachel Adelman", date = "2015", url = "https://thetorah.com/reintroducing-the-myth-of-the-fallen-angels", note = "On the return of the story in the Pirqe de-Rabbi Eliezer." },
+    { title = "Watchers, Giants, and Forbidden Lore, 41st Philadelphia Seminar on Christian Origins", author = "Annette Yoshiko Reed", date = "2004", url = "https://ccat.sas.upenn.edu/psco/year41/areed3.shtml", note = "Read directly. On how the story was received and rejected." },
+    { id = "reed-fallen-angels", note = "Reed's full study, 2005. Further reading." },
+    { title = "Midrash of Shemhazai and Azael, from Bereshit Rabbati", author = "translated by John C. Reeves", url = "https://pages.charlotte.edu/john-reeves/course-materials/rels-2104-hebrew-scripturesold-testament/bereshit-rabbati-on-shemhazai-azael/", note = "Read directly. Translated from the edition of Hanokh Albeck, 1940." },
+    { id = "3-enoch-or-the-hebrew-book-of-enoch", locator = "chapters 5 and 28", note = "Hugo Odeberg's translation, 1928. Chapters 5 and 28." },
+    { id = "prometheus-bound", note = "The fullest ancient account of Prometheus as the giver of the arts." },
+    { title = "The Book of Watchers in the Qur'an", author = "Patricia Crone", url = "https://www.ias.edu/sites/default/files/hs/Crone_Book_of_Watchers.pdf", note = "Read in the author's manuscript version. On Qur'an 2:102 and on the rejection of the story by rabbis and Christians." },
+    { title = "Challenging Erich von Däniken on the Bizarre Longevity of Chariots of the Gods, All About History", date = "2017", url = "https://www.historyanswers.co.uk/ancient/challenging-erich-von-daniken-on-the-bizarre-longevity-of-chariots-of-the-gods/", note = "On von Däniken's use of the Book of Enoch." },
+    { id = "the-space-gods-revealed-a-close-look-at-the-theories-of-erich-von-d-niken-the-st", note = "Further reading." },
+    { id = "the-book-which-tells-the-truth", locator = "2:35–39; 2:50–58; 2:78", note = "The first dictated Message, on the exiled creators and the sons of the Elohim." },
 ]
-
-[[extra.references]]
-id = "1-enoch-the-book-of-the-watchers"
-locator = "chapters 6–11"
-note = "The core narrative: the oath on Hermon under Shemihazah, Asael's catalogue of forbidden arts, the giant offspring, the earth's cry, the four archangels' commission, and the flood decree."
-
-[[extra.references]]
-id = "book-of-enoch"
-note = "The project's library text of 1 Enoch (Charles's 1917 translation of the Ethiopic), from which the entry's quotations are drawn."
-
-[[extra.references]]
-id = "nickelsburg-enoch-1"
-note = "The standard critical commentary on the Book of the Watchers — the principal scholarly access point for the two-strand analysis (Shemihazah marriage strand versus Asael instruction strand) and the composition history of 1 Enoch 6–11."
-
-[[extra.references]]
-id = "enoch-and-the-growth-of-an-apocalyptic-tradition-cbqms-16"
-note = "VanderKam's monograph on the growth of the Enochic tradition — the Mesopotamian background of the Enoch figure (the seventh antediluvian king Enmeduranki parallel) and the developmental history of the Watchers material."
-
-[[extra.references]]
-id = "the-books-of-enoch-aramaic-fragments-of-qumr-n-cave-4-the-edition-that-proved-1-"
-note = "Milik's edition of the Qumran Aramaic fragments — the publication that proved 1 Enoch circulated in Aramaic in the Second Temple period and that also advanced the minority thesis that Genesis 6:1–4 abbreviates the Enochic narrative."
-
-[[extra.references]]
-id = "vanderkam-dss-today"
-note = "Standard orientation to the Dead Sea Scrolls corpus — the Qumran context in which the Enochic booklets, the Book of Giants, and the Genesis Apocryphon circulated together."
-
-[[extra.references]]
-id = "on-the-origin-of-watchers-a-comparative-study-of-the-antediluvian-wisdom-in-meso"
-note = "Amar Annus's 2010 study (Journal for the Study of the Pseudepigrapha 19.4) — the philological demonstration that the Watchers tradition inverts the Mesopotamian Apkallu sage traditions."
-
-[[extra.references]]
-id = "dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr"
-locator = "entry: Watchers"
-note = "The standard reference treatment of the term and figure across the biblical and para-biblical material."
-
-[[extra.references]]
-id = "the-book-which-tells-the-truth"
-locator = "Chapter 2"
-note = "The foundational Raëlian source for the framework's reading — the exiled creators under surveillance, their continued teaching, and the unions that produced the exceptional offspring of Genesis 6."
 
 [extra.infobox]
 rows = [
-    ["type", "Group of figures in the Enochic tradition; exiled Elohim faction on the framework's reading"],
-    ["aramaic", "<span class=\"hebrew\">עִירִין</span> *ʿîrin* ('wakeful ones, watchers'); singular <span class=\"hebrew\">עִיר</span> *ʿîr*"],
-    ["greek", "ἐγρήγοροι *egrēgoroi* ('wakeful ones'); Slavonic *Grigori*"],
-    ["principal_text", "Book of the Watchers (1 Enoch 1–36), especially chapters 6–16"],
-    ["biblical_anchor", "Genesis 6:1–4 (*benei ha-Elohim*); Daniel 4:13, 17 (*ʿîr we-qaddîš*, 'a watcher, a holy one')"],
-    ["leaders_in_tradition", "Shemihazah (Semjâzâ) — the oath and the unions; Asael (Azâzêl) — the forbidden instruction"],
-    ["number_in_tradition", "Two hundred, organized under twenty chiefs of ten (1 Enoch 6)"],
-    ["period", "Antediluvian — the Age of Leo through the Age of Cancer on the corpus's reckoning (c. 11,375 – 6,690 BCE)"],
-    ["framework_identification", "The exiled Lucifer-faction creator-scientists of the post-Eden settlement; identification of individual named Watchers left open"],
+    ["type", "Class of heavenly beings in ancient Jewish literature"],
+    ["aramaic", "ʿir, plural ʿirin ('wakeful one')"],
+    ["greek", "egrēgoroi; from it Slavonic Grigori"],
+    ["principal_text", "Book of the Watchers (1 Enoch 1–36), 3rd century BCE"],
+    ["other_early_texts", "Daniel 4; Jubilees; Damascus Document; Genesis Apocryphon; Book of Giants"],
+    ["biblical_anchor", "Genesis 6:1–4 ('sons of God'); Daniel 4:13, 17, 23 ('watcher')"],
+    ["leaders_in_tradition", "Shemihazah and Asael (later Azazel)"],
+    ["number_in_tradition", "Two hundred (1 Enoch 6:6)"],
+    ["place_of_descent", "Mount Hermon"],
 ]
 +++
 
-The **Watchers** (Aramaic <span class="hebrew">עִירִין</span> *ʿîrin*, "wakeful ones"; Greek ἐγρήγοροι *egrēgoroi*; Slavonic *Grigori*) are the heavenly beings of the Enochic tradition who descend to Earth in the days before the {% <wiki slug="great-flood"> %}Flood{% </wiki> %}, take human wives, father giant offspring, and teach humanity a catalogue of arts the tradition regards as forbidden. Their fullest narrative is the {% <wiki slug="book-of-enoch"> %}**Book of the Watchers**{% </wiki> %} (1 Enoch 1–36), the oldest booklet of the composite work known as 1 Enoch,{{ <footnote id="1" /> }} where two hundred Watchers bind themselves by mutual oath on Mount Hermon under their leader **Shemihazah**, and where a second figure, **Asael** (Azazel), heads the transmission of metallurgy, weapons-making, cosmetics, enchantments, and astrology.{{ <cite id="1-enoch-the-book-of-the-watchers" text="[1]" title="1 Enoch (Book of the Watchers), chapters 6–11" /> }} The narrative ends with the earth itself crying out under the violence of the giant offspring, the four archangels carrying the cry upward, and the divine decree that binds the Watchers and brings the deluge.
+The **Watchers** are heavenly beings in ancient Jewish literature.
+They are best known from the *Book of the Watchers*, the first part of the {% <wiki slug="book-of-enoch"> %}Book of Enoch{% </wiki> %}, which is usually dated to the third century BCE.
+In it two hundred of them come down on Mount Hermon, marry human women and father violent giants.
+They also teach humanity arts that were meant to stay in heaven.
+They are condemned, and bound under the earth until the last judgment.
 
-The tradition is anchored in the Hebrew Bible at two points. {% <libref book="genesis-woh" chapter={6} verse={1}> %}Genesis 6:1–4{% </libref> %} supplies the compressed narrative — the *benei ha-Elohim* ("sons of the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}") who take the daughters of men as wives and father the *Nephilim*, "the mighty men that were of old, the men of renown" — without using the term *watcher*. The book of Daniel supplies the term without the narrative: "a watcher, a holy one" (*ʿîr we-qaddîš*) descends from heaven in Nebuchadnezzar's dream (Daniel 4:13), and the decree against the king is issued "by the decree of the watchers" (Daniel 4:17) — the only canonical occurrences of the word in this technical sense. The Enochic literature joins the two: the beings of the Genesis 6 episode are the *ʿîrin*, and their story is told at length.
+The word itself is neutral.
+In the Book of Daniel a “watcher” is a holy being who brings a decree from heaven, and 1 Enoch too speaks of Watchers who stayed faithful.
+The story of those who fell expands a short passage in {% <libref book="genesis-woh" chapter={6} verse={1}> %}Genesis 6:1–4{% </libref> %}, where “the sons of the Elohim” take human wives.
 
-{% <claim type="framework" id="woh-claim-0012"> %}On the reading developed in the Raëlian source material and adopted by the Wheel of Heaven corpus, the Watchers material is the most detailed surviving national memory of the **exiled creator faction**{% </claim> %} of the {% <wiki slug="antediluvian"> %}antediluvian{% </wiki> %} period: the {% <wiki slug="lucifer"> %}Lucifer{% </wiki> %}-faction Elohim scientists, permanently exiled on Earth after the {% <wiki slug="eden"> %}Eden{% </wiki> %} settlement, who continued to teach the Eden lineage across the Age of Cancer and whose unions with human women produced the hybrid [Nephilim](../nephilim/).{{ <cite id="the-book-which-tells-the-truth" text="[2]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974), chapter 2" /> }} What Genesis compresses into four verses, 1 Enoch preserves at narrative length — the group's size, its leadership, its oath, the specific fields of instruction, and the home world's response. The framework's reading of the material, including where the Enochic text's own hostile framing sits relative to the canon's, is developed under *The framework's account* below.
+In early Judaism and Christianity the story was a common explanation of how violence, magic and demons came into the world.
+Rabbinic teachers and, later, the main Christian churches set it aside, but it lived on in Ethiopia, in legend and in mystical literature.
+The Watchers are often confused with the {% <wiki slug="nephilim"> %}Nephilim{% </wiki> %}.
+In the ancient texts the Watchers are the fathers, and the giants or Nephilim their children.
 
-## Etymology and the term
+## Name
 
-The Aramaic <span class="hebrew">עִיר</span> *ʿîr* (plural <span class="hebrew">עִירִין</span> *ʿîrin*) derives from the root *ʿ-w-r*, "to be awake, watchful" — the Watchers are literally "the wakeful ones," beings that do not sleep. The term's only canonical occurrences are in the Aramaic portion of Daniel: the singular *ʿîr we-qaddîš*, "a watcher, a holy one," at Daniel 4:13, and the plural at Daniel 4:17, where the judgment on Nebuchadnezzar is rendered "by the decree of the watchers, and the demand by the word of the holy ones." In Daniel the watchers are heavenly functionaries in good standing — members of a deliberative body whose decrees bind earthly kings; nothing in Daniel connects them to transgression.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[3]" title="Dictionary of Deities and Demons in the Bible, entry: Watchers" /> }}
+The Aramaic word is *ʿir*, plural *ʿirin*.
+It comes from a root that means “to be awake”.
+The medieval commentator Rashi explained that an angel is always awake.
+The Greek translators Aquila and Symmachus chose a word for “wakeful one”, which lies behind the English “watcher”.
+The Septuagint, the oldest Greek version of Daniel, has simply “angel”.{{ <cite id="6" text="[6]" title="Encyclopaedia Judaica, 'Watchers'" /> }}
 
-The Greek translators rendered the term ἐγρήγοροι (*egrēgoroi*, "wakeful ones"), a calque of the Aramaic, and this form passes into the Greek Enochic literature and from there into the Slavonic tradition as **Grigori** — the name under which the Watchers appear in 2 Enoch, where Enoch sees them imprisoned in the fifth heaven. The English *watcher* renders the same semantics. The word's dual usage should be registered: in Daniel and in parts of the Enochic literature, *watcher* is a neutral class term for wakeful heavenly beings, of whom the Hermon two hundred are a specific transgressing subset. Later usage — Jewish, Christian, and modern — tends to collapse the class into the subset, so that "the Watchers" without qualification means the fallen ones. This entry follows that convention while noting it.
+In Greek the Watchers of 1 Enoch are called *egrēgoroi*, “the wakeful”.
+This word passed into Old Church Slavonic as *Grigori*, the name used in *2 Enoch*.{{ <cite id="11" text="[11]" title="Orlov, on the word Grigori" /> }}
 
-The overlapping designation ***benei ha-Elohim*** ("sons of the Elohim," conventionally "sons of God") belongs to {% <libref book="genesis-woh" chapter={6} verse={1}> %}Genesis 6:1–4{% </libref> %} and to the divine-council passages of Job and the Psalms. The Enochic tradition, the Septuagint manuscripts that read "angels of God" at Genesis 6:2, and the Second Temple interpreters generally treat the two designations as coreferential: the *benei ha-Elohim* of Genesis are the *ʿîrin* of Enoch.{{ <footnote id="3" /> }}
+The Watchers have other names in the same texts.
+1 Enoch calls them “angels”, “sons of heaven” and “holy ones”.
+Some Greek manuscripts of Genesis 6:2 have “angels of God” where the Hebrew has “sons of God”, and many ancient readers understood the verse in that way.{{ <cite id="25" text="[25]" title="Augustine, City of God 15.22–23" /> }}
 
-The textual transmission of the tradition follows the languages: the Book of the Watchers was composed in Aramaic (the Qumran fragments), translated into Greek (surviving substantially in the Codex Panopolitanus found at Akhmim in 1886–87, and in the excerpts of the Byzantine chronographer George Syncellus), and from Greek into Geʿez, in which alone the complete 1 Enoch survives. Each stage left its mark on the names — Aramaic *Šemiḥazah* becoming the Ethiopic *Semjâzâ* of Charles's translation, Aramaic *ʿAśaʾel* becoming *Azâzêl* — and the entry uses the scholarly Aramaic forms in prose while quoting the library text's Ethiopic-derived spellings.
+## In the Book of Daniel
 
-## Conventional understanding
+The word occurs three times in the Hebrew Bible, all in the Aramaic part of Daniel.
+King Nebuchadnezzar dreams of a great tree and sees a messenger:
 
-Within mainstream biblical and Second Temple scholarship, the Watchers are a literary and religious phenomenon, not a historical one. The consensus position treats the Book of the Watchers as a third-century BCE Jewish composition that elaborates Genesis 6:1–4 (or a tradition shared with it) using older Near Eastern materials, in order to answer a theological question the canonical text leaves open: where evil came from. On the Enochic answer, evil enters the world from above — through angelic transgression and its hybrid and technological consequences — rather than from below through Adam's disobedience; the two etiologies would compete within Judaism and early Christianity for centuries, and the eventual dominance of the Adamic account is part of why the Watchers material fell out of the Western canon.{{ <cite id="nickelsburg-enoch-1" text="[4]" title="Nickelsburg, *1 Enoch 1* (Hermeneia, 2001)" /> }}
+> “I saw in the visions of my head upon my bed, and behold, a watcher, a holy one, came down from heaven.”
+> ({% <libref book="daniel-woh" chapter={4} verse={13}> %}Daniel 4:13{% </libref> %})
 
-Within that consensus, the live scholarly debates concern composition and function rather than referent: the relative age and independence of the Shemihazah and Asael strands; the direction of dependence between Genesis and Enoch; the weight of the Mesopotamian background; and the narrative's social function — with a substantial line of interpretation, associated with Nickelsburg and David Suter, reading the Watchers' improper unions as a coded polemic against the priestly marriages of the authors' own day, and others reading the forbidden-arts material as a reflection on Hellenistic-era anxieties about foreign knowledge and warfare. On all of these readings the Watchers are made of literature: sources, redaction, and social context account for the tradition without remainder.
+The watcher orders the tree to be cut down, and the sentence is given “by the decree of the watchers” ({% <libref book="daniel-woh" chapter={4} verse={17}> %}4:17{% </libref> %}).
+The verse seems to picture a council in heaven whose decisions bind kings.{{ <cite id="6" text="[6]" title="Encyclopaedia Judaica, 'Watchers'" /> }}
+Nothing in Daniel connects these watchers with a fall.{{ <cite id="3" text="[3]" title="Daniel 4:13, 17 and 23" /> }}
 
-The corpus's reading, developed below, accepts the scholarly account of the tradition's literary history — the strand analysis, the Mesopotamian background, the reception chronology — and dissents at the final step, holding that the literature preserves memory of actual antediluvian events. The dissent is framework-internal: it depends on the Raëlian source material's account of the exiled creator faction, not on anything the Enochic texts could establish alone.
+## The Book of the Watchers
 
-## The Book of the Watchers narrative
+The Book of the Watchers fills chapters 1–36 of 1 Enoch.
+The descent is told in chapters 6–11, and the meeting of the condemned Watchers with {% <wiki slug="enoch"> %}Enoch{% </wiki> %} in chapters 12–16.{{ <cite id="1-enoch-the-book-of-the-watchers" text="[1]" title="1 Enoch 6–16" /> }}
 
-The Book of the Watchers (1 Enoch 1–36) frames its narrative as the visionary testimony of {% <wiki slug="noah"> %}Noah{% </wiki> %}'s great-grandfather {% <wiki slug="enoch"> %}Enoch{% </wiki> %} — the seventh patriarch of the Genesis 5 genealogy, who "walked with Elohim, and he was not, for Elohim took him." Chapters 6–11 carry the core story; chapters 12–16 add Enoch's commission as intermediary between the condemned Watchers and heaven; chapters 17–36 carry his cosmic journeys. The narrative sequence of chapters 6–11 runs as follows.
+### The oath on Mount Hermon
 
-### The descent and the oath on Hermon
+The angels see the daughters of men and want to marry them.
+Their leader, Semeiazas in Greek and Shemihazah in Aramaic, hesitates:
 
-The story opens in the idiom of Genesis 6, then immediately expands it:
+> “I fear that you will not be willing to do this deed, and that I alone will be guilty of a great sin.”
+> ({% <libref book="book-of-enoch-woh" chapter={6} verse={3}> %}1 Enoch 6:3{% </libref> %})
 
-{% <library book="book-of-enoch" chapter={6} verse={1}> %}
-And it came to pass when the children of men had multiplied that in those days were born unto them beautiful and comely daughters. And the angels, the children of the heaven, saw and lusted after them, and said to one another: 'Come, let us choose us wives from among the children of men and beget us children.' And Semjâzâ, who was their leader, said unto them: 'I fear ye will not indeed agree to do this deed, and I alone shall have to pay the penalty of a great sin.' And they all answered him and said: 'Let us all swear an oath, and all bind ourselves by mutual imprecations not to abandon this plan but to do this thing.'
-{% </library> %}
+All of them then swear an oath and bind one another with a curse.
+“And these who came down in the days of Jared onto the summit of Mount Hermonieim were two hundred” ({% <libref book="book-of-enoch-woh" chapter={6} verse={6}> %}6:6{% </libref> %}).
+Nickelsburg finds a play on words in both names.
+*Jared* resembles the Hebrew verb “to go down”, and *Hermon* the word *ḥerem*, a ban or curse.{{ <cite id="8" text="[8]" title="Wright, p. 26, note 65" /> }}
 
-Two hundred Watchers descend "in the days of Jared" onto the summit of **Mount Hermon** — the text derives the mountain's name from the oath (*ḥerem*) sworn there — organized under twenty chiefs of ten, whose names the text lists: Shemihazah at their head, then Arakiel, Rameel, Kokabel, Baraqel, Asael, and the rest.{{ <footnote id="4" /> }} The structural details are unusual for the genre and worth registering as such: a specific number, a specific command hierarchy, a specific location on the borderland of the northern Levant, and a binding mutual oath entered because the leader anticipates individual punishment for a collective act.
+Mount Hermon, on the border of present-day Syria and Lebanon, had sanctuaries in antiquity.
+A Greek inscription found near its summit in 1869, now in the British Museum, mentions the command of a god and the taking of an oath.
+George W. E. Nickelsburg, author of the standard commentary on 1 Enoch,{{ <cite id="nickelsburg-enoch-1" text="[12]" title="Nickelsburg, 1 Enoch 1" /> }} also connected it with the oath of the Watchers.
+The stone is several centuries later than the Book of the Watchers, and its wording is disputed: it may bar from the holy place those who do *not* take the oath.{{ <cite id="17" text="[17]" title="On the inscription: Aliquot 2008" /> }}
 
-### The forbidden arts
+### The leaders
 
-The unions produce offspring, and the instruction begins. Chapter 7 has the Watchers teaching their wives "charms and enchantments, and the cutting of roots" and acquainting them with plants; chapter 8 delivers the fuller catalogue under Asael's leadership — {% <libref book="book-of-enoch" chapter={8} verse={1}> %}metallurgy and weapons-making, ornaments and cosmetics, dyes, enchantments, root-cutting, astrology, and the reading of sun, moon, stars, and clouds{% </libref> %}: swords, knives, shields, and breastplates; the metals of the earth and the art of working them; bracelets, ornaments, the use of antimony and the beautifying of the eyelids; costly stones and colouring tinctures — while Shemihazah teaches enchantments and root-cuttings, Baraqel astrology, Kokabel the constellations, and the remaining chiefs each a named field. "And there arose much godlessness... and they were led astray, and became corrupt in all their ways."
+A list in 6:7 names the leaders of the two hundred, and 8:1–3 says what some of them taught.
+The Greek and Ge'ez manuscripts have garbled many of the names, and the Aramaic fragments from Qumran have helped to restore them.{{ <cite id="the-books-of-enoch-aramaic-fragments-of-qumr-n-cave-4-the-edition-that-proved-1-" text="[13]" title="Milik, The Books of Enoch" /> }}
+In the restored text several names match the subject that the angel teaches.{{ <cite id="27" text="[27]" title="Reed 2004, for the restored text of 8:3" /> }}
+The Greek codex, Codex Panopolitanus, differs in places.
 
-The catalogue's character deserves emphasis, because it is what distinguishes the Enochic account from a generic fall narrative. The transgression is not the descent as such and not rebellion in the abstract; it is **the transmission of specific technique** — military metallurgy, pharmacology, cosmetic chemistry, observational astronomy. The text holds the teachers responsible for what their students did with the teaching: "the whole earth has been corrupted through the works that were taught by Azâzêl: to him ascribe all sin" (1 Enoch 10:8). An ancient text that itemizes a technology transfer and then litigates responsibility for it is a rarity, and the specificity is one of the features the framework's reading turns on.
+| Name | Form in the Greek codex | Teaching in the restored text | Teaching in the Greek codex |
+|---|---|---|---|
+| Shemihazah | Semiazas | Spells and the cutting of roots | The same |
+| Asael | Azael | Weapons, metalwork, ornaments, cosmetics and dyes | Weapons, “the great things”, ornaments, eye paint and dyes |
+| Hermoni | Armaros | The loosening of spells | The same |
+| Baraqel (“lightning of God”) | Barakiel | The signs of lightning | Astrology |
+| Kokabel (“star of God”) | Chochiel | The signs of the stars | The reading of signs |
+| Sahriel (“moon of God”) | Seriel | The signs of the moon | The \[course\] of the moon |
 
-### The giants and the earth's cry
+The spelling varies even within one manuscript, and Charles's translation has forms such as Semjâzâ and Azâzêl.
 
-The offspring of the unions are giants — in the Greek recensions, three thousand ells in height — who consume the produce of human labour, then humans themselves, then the animals, until "the earth laid accusation against the lawless ones" (1 Enoch 7:6). The giants of 1 Enoch are the narrative expansion of the *Nephilim* of Genesis 6:4; the detailed treatment of the hybrid category, its biblical afterlife (the Anakim and Rephaim of the conquest narratives), and the framework's reading of it lives in the dedicated [Nephilim](../nephilim/) entry. What matters for the present entry is the mechanism the text assigns to the crisis: the hybrids' scale of consumption and violence overwhelms the antediluvian world, and the cry of the slain reaches heaven.
+### The forbidden teaching
 
-### The intervention and the flood decree
+The Watchers teach their wives “sorceries and incantations and the cutting of roots” ({% <libref book="book-of-enoch-woh" chapter={7} verse={1}> %}7:1{% </libref> %}).
+Asael's teaching concerns weapons, metalwork and cosmetics ({% <libref book="book-of-enoch-woh" chapter={8} verse={1}> %}8:1{% </libref> %}).
+The complaint against him is that he “revealed the mysteries of eternity that are in heaven” ({% <libref book="book-of-enoch-woh" chapter={9} verse={6}> %}9:6{% </libref> %}).
+At the end God tells the Watchers that they learned mysteries that had not been revealed to them, and that through what they told the women “the females and the men multiply evils on the earth” ({% <libref book="book-of-enoch-woh" chapter={16} verse={3}> %}16:3{% </libref> %}).
+The Ge'ez version says instead that the hidden things had not yet been revealed to them, and that what they knew was a worthless mystery.{{ <cite id="book-of-enoch" text="[2]" title="1 Enoch 16:3, in Charles 1917" /> }}
 
-Chapter 9 has the four archangels — Michael, Uriel, Raphael, and Gabriel — look down from heaven, see "much blood being shed upon the earth," and carry the case upward. Chapters 10–11 deliver the response as a sequence of four commissions:
+### The giants
 
-{% <library book="book-of-enoch" chapter={10} verse={1}> %}
-Then said the Most High, the Holy and Great One spake, and sent Uriel to the son of Lamech, and said to him: 'Go to Noah and tell him in my name "Hide thyself!" and reveal to him the end that is approaching: that the whole earth will be destroyed, and a deluge is about to come upon the whole earth, and will destroy all that is on it. And now instruct him that he may escape and his seed may be preserved for all the generations of the world.' And again the Lord said to Raphael: 'Bind Azâzêl hand and foot, and cast him into the darkness: and make an opening in the desert, which is in Dûdâêl, and cast him therein.'
-{% </library> %}
+The women bear giants, who eat all that people produce and then turn on the people themselves ({% <libref book="book-of-enoch-woh" chapter={7} verse={2}> %}7:2–5{% </libref> %}).
+God explains to Enoch that heavenly spirits had no need of wives, since they do not die:
 
-Uriel warns Noah of the coming deluge; Raphael binds Azazel and casts him into the desert pit of Dudael, to be held in darkness until "the great day of judgment"; Gabriel is sent against the giants, to set them against one another in a war of mutual destruction; and Michael binds Shemihazah and his companions "for seventy generations in the valleys of the earth" until the final judgment. The chapter closes with the earth cleansed and restored to abundance. The Book of the Watchers thereby supplies what Genesis 6:5–8 leaves unstated: a causal account in which the Flood is the direct response to the Watchers episode — the unions, the hybrids, and the taught arts — rather than to unspecified human wickedness.
+> “And you were holy, and living, eternal spirits; in the blood of the women you defiled yourselves, and in the blood of flesh you begot”
+> ({% <libref book="book-of-enoch-woh" chapter={15} verse={4}> %}1 Enoch 15:4{% </libref> %})
 
-### Enoch's commission and the failed petition
+When the giants die, evil spirits come out of their bodies and stay on the earth ({% <libref book="book-of-enoch-woh" chapter={15} verse={9}> %}15:8–12{% </libref> %}).
+This is one of the earliest Jewish accounts of the origin of demons.
+Another passage says that the spirits of the Watchers themselves lead people to sacrifice to demons ({% <libref book="book-of-enoch-woh" chapter={19} verse={1}> %}19:1{% </libref> %}).
 
-Chapters 12–16 add a second movement in which Enoch himself enters the story. The condemned Watchers ask Enoch — "Enoch the scribe of righteousness" — to draw up a petition for forgiveness on their behalf and carry it to heaven. Enoch does so, falls asleep over the petition by the waters of Dan below Hermon, and receives in vision the answer: the petition is refused, and the refusal comes with a pointed inversion of the proper order — "you should intercede for men, and not men for you" (1 Enoch 15:2). The Watchers, being spiritual and deathless, had no need of wives and no business begetting; having done so, they will watch their children destroy one another and will have "no peace." The section also delivers the tradition's demonological etiology: the spirits that leave the giants' dead bodies remain on the earth as evil spirits, afflicting humanity until the consummation — the bridge by which the Watchers narrative became the Second Temple period's standard account of where demons come from.
+### The judgment
 
-### The journeys
+Four archangels carry the cry of the earth to God, and four orders follow ({% <libref book="book-of-enoch-woh" chapter={10} verse={1}> %}chapter 10{% </libref> %}).
+One angel, called Istrael in the Codex Panopolitanus and Uriel in the Greek extracts of George Syncellus, is sent to warn Noah of the flood.
+Raphael binds Azael hand and foot and throws him into a dark pit in the desert.
+Gabriel sets the giants to destroy one another.
+Michael binds Semiazas and his companions “for seventy generations in the valleys of the earth” ({% <libref book="book-of-enoch-woh" chapter={10} verse={12}> %}10:12{% </libref> %}), after they have watched their sons die.
+On the day of judgment they will be led away into fire.
 
-Chapters 17–36 carry Enoch's guided journeys across the cosmos, conducted by the archangels. For the present entry their significance is that the geography of punishment is shown rather than told: Enoch sees the prison of the disobedient stars, the void place where the transgressing Watchers are held "till the time when their guilt is consummated," and the deep pits of the west where the spirits of the dead await judgment. The journeys anchor the Watchers' sentence in the visionary cosmology that the rest of 1 Enoch — and, through it, a substantial part of later Jewish and Christian cosmology of judgment — builds on.
+The Watchers ask Enoch to write a petition for them, “because they themselves can no longer speak, nor lift up their eyes to heaven” ({% <libref book="book-of-enoch-woh" chapter={13} verse={5}> %}13:5{% </libref> %}).
+He brings back a refusal.
+It turns their former office against them:
 
-## Participants and figures
+> “You should have made requests on behalf of human beings, and not human beings on your behalf.”
+> ({% <libref book="book-of-enoch-woh" chapter={15} verse={2}> %}1 Enoch 15:2{% </libref> %})
 
-The tradition's principal figures distribute across several categories, each treated in the sources with a specificity unusual for the genre.
+### The faithful Watchers
 
-**Shemihazah** (Aramaic *Šemiḥazah*; Charles's Ethiopic transliteration *Semjâzâ*; the *Shemyaza* of the [Adamites](../adamites/) entry) is the leader of the two hundred and the principal of the marriage strand: he proposes nothing, fears sole liability, and binds the group by oath before acting. His assigned teaching in 1 Enoch 8:3 is "enchantments and root-cuttings" — pharmacological rather than military. His sentence is binding "for seventy generations in the valleys of the earth."
+Not every Watcher falls.
+In 12:3 it is “the Watchers of the Great Holy One” who call Enoch and send him to the guilty ones.
+The guilty are called “the Watchers of heaven, who left the high heaven” ({% <libref book="book-of-enoch-woh" chapter={12} verse={4}> %}12:4{% </libref> %}).
+Chapter 20 lists the archangels and their duties, and the Ge'ez version calls them “the holy angels who watch”.
+Elsewhere in the book “the Watchers” alone can mean the fallen.
 
-**Asael** (Aramaic *ʿAśaʾel*; Ethiopic *Azâzêl*) is the principal of the instruction strand — metallurgy, weapons, ornaments, cosmetics, dyes — and receives the tradition's heaviest condemnation ("to him ascribe all sin") and its most vivid sentence, bound in the desert pit of Dudael. His name's convergence with the *Azazel* of the Leviticus 16 scapegoat rite is ancient and probably deliberate; whether the Enochic figure derives from the rite, the rite's later interpretation from the figure, or both from an older desert-being tradition remains unresolved in the scholarship.
+## Later parts of 1 Enoch
 
-**The chiefs of ten** — Arakiel, Rameel, Kokabel, Baraqel, Shamsiel, Sariel, and the rest of the twenty — carry the curriculum: each is assigned a named field of instruction in 1 Enoch 8:3, several with names that transparently encode the field.{{ <footnote id="4" /> }}
+The other parts of the collection return to the story.
 
-**The giants** are the hybrid offspring — the tradition's expansion of the *Nephilim*, treated in the dedicated [Nephilim](../nephilim/) entry — destroyed by mutual war at Gabriel's instigation before the Flood, and surviving as disembodied spirits in the tradition's demonology.
+- In the *Animal Apocalypse*, which tells history with animals, the Watchers are stars. First one star falls among the cattle and then many, and they father elephants, camels and donkeys ({% <libref book="book-of-enoch" chapter={86}> %}chapter 86{% </libref> %}).
+- The *Book of Parables* has two lists of names in chapter 69. The second adds new charges. Gadreel showed people the weapons of death and led Eve astray; Penemue taught writing “with ink and paper” ({% <libref book="book-of-enoch" chapter={69}> %}69:6–9{% </libref> %}).
+- In chapter 106 Lamech fears that his son Noah, born with a shining face, is a child of the angels ({% <libref book="book-of-enoch" chapter={106}> %}chapter 106{% </libref> %}).{{ <cite id="book-of-enoch" text="[2]" title="1 Enoch 64; 69; 86–88; 106, in Charles 1917" /> }}
 
-**Enoch** is the human intermediary: the seventh patriarch, resident among the Watchers' judges rather than among the condemned, scribe of the refused petition, and recipient of the cosmological journeys. On the corpus's reading his Genesis 5:24 translation — "he was not, for Elohim took him" — is the Eden lineage's memory of a patriarch taken to the home world, which is why the tradition could plausibly cast him as the figure who moves between the two parties; the substantial Enochic literature (1, 2, and 3 Enoch) elaborates that role across a millennium.
-
-**The four archangels** — Michael, Uriel, Raphael, and Gabriel — are the Council-side operators: observers, messengers of the decree, and executors of the bindings. On the framework's reading they are remembered functionaries of the home-world side of the antediluvian settlement, the counterparts of the exiled faction; their individual identification is not pressed.
-
-## The two strands: Shemihazah and Asael
-
-Critical scholarship on 1 Enoch 6–11 has long distinguished **two originally separable strands** woven into the received narrative, and the distinction has become a fixture of the literature through the commentaries and studies of George Nickelsburg, Paul Hanson, Devorah Dimant, and James VanderKam.{{ <cite id="nickelsburg-enoch-1" text="[4]" title="Nickelsburg, *1 Enoch 1* (Hermeneia, 2001) — the standard critical commentary" /> }}{{ <cite id="enoch-and-the-growth-of-an-apocalyptic-tradition-cbqms-16" text="[5]" title="VanderKam, *Enoch and the Growth of an Apocalyptic Tradition* (CBQMS 16, 1984)" /> }}
-
-The **Shemihazah strand** is the marriage narrative: the two hundred, the oath on Hermon, the unions with human women, the giant offspring, the earth's devastation, and the binding "in the valleys of the earth." Its central transgression is **improper union** — the crossing of the boundary between heavenly and human, and the hybrid progeny that result. On the usual analysis this is the older stratum, and it is the strand that most directly expands Genesis 6:1–4.
-
-The **Asael strand** is the instruction narrative: the catalogue of forbidden arts, the corruption of the earth "through the works that were taught," the singular condemnation ("to him ascribe all sin"), and the binding in Dudael. Its central transgression is **improper revelation** — the transmission of knowledge that heaven had reserved. Scholars have connected the strand's imagery to the Greek Prometheus pattern and, more proximately, to the Mesopotamian sage traditions treated in the next section; within the received text it functions as a second, independent indictment layered onto the first.
-
-The received Book of the Watchers holds the two strands together without fully harmonizing them — Asael appears both as one of Shemihazah's twenty chiefs and as an independent principal with his own punishment — and the doubled indictment gives the tradition its distinctive shape: the Watchers are condemned **both** for what they fathered **and** for what they taught. The two charges are logically independent, and the tradition's own reception history splits along the seam: {% <wiki slug="book-of-jubilees"> %}Jubilees{% </wiki> %} foregrounds the unions, the Epistle of Enoch and later moralists the teaching. The framework's reading, developed below, maps the two strands onto two distinct activities of a single historical group, and therefore treats the scholarly strand-analysis not as an embarrassment to the tradition's unity but as a genuine articulation preserved in the text.
-
-## Relationship to Genesis 6:1–4
-
-The literary relationship between the Enochic narrative and {% <libref book="genesis-woh" chapter={6} verse={1}> %}Genesis 6:1–4{% </libref> %} is a genuinely contested question, and the entry presents the positions without flattening them.
-
-**The majority view: Enochic expansion.** On the standard account, Genesis 6:1–4 is the prior text, and the Book of the Watchers is an early example of what would later be called rewritten Bible — a third-century BCE expansion that supplies names, numbers, motives, and consequences for a terse canonical notice, in the service of the Enochic authors' own concerns (the origin of evil, the etiology of demons, and — on the reading associated with Nickelsburg and David Suter — a veiled polemic against the Jerusalem priesthood's own improper marriages). The four Genesis verses are read as an old mythological fragment that the Genesis redactor retained but deliberately minimized, sandwiching it between the genealogy and the Flood so that it explains little; 1 Enoch de-minimizes it.
-
-**The minority view: compressed allusion.** J. T. Milik, publishing the Qumran Aramaic fragments of Enoch in 1976, argued the reverse: that the Watchers narrative is the older tradition and that Genesis 6:1–4 is a **compressed allusion** to it — four verses that presuppose, and abbreviate for readers who already knew it, a fuller story of descent, oath, instruction, and giant offspring.{{ <cite id="the-books-of-enoch-aramaic-fragments-of-qumr-n-cave-4-the-edition-that-proved-1-" text="[6]" title="Milik, *The Books of Enoch: Aramaic Fragments of Qumrân Cave 4* (1976)" /> }}{{ <footnote id="2" /> }} Milik's specific literary-dependence claim has found few defenders, but a moderated version — that both Genesis and 1 Enoch draw independently on a shared older tradition, so that Genesis compresses a story it did not invent — has substantial scholarly support, and the Genesis text itself gives the moderated version its footing: the *Nephilim* appear in 6:4 with the definite article and without introduction, as things the audience is assumed to know, and the verse's aside "and also after that" reads like a harmonizing gloss on an existing tradition.
-
-The corpus registers the debate without needing to resolve it, because the framework's claim operates at the level of historical referent rather than literary priority: on the corpus's reading both texts preserve — one in compression, one in elaboration — memory of the same antediluvian events, and the question of which written form is older is a question about the transmission history of that memory, not about its content.
-
-## The Mesopotamian background: the Apkallu
-
-The most consequential modern development in Watchers scholarship is the demonstration that the tradition has a substantial **Mesopotamian background** — that the Watchers are, in significant part, a polemical transformation of the **Apkallu**, the seven antediluvian sages of Mesopotamian tradition. The argument has roots in VanderKam's demonstration that the figure of Enoch himself is modelled on the seventh antediluvian king Enmeduranki of Sippar, initiate of the sun-god's divinatory secrets,{{ <cite id="enoch-and-the-growth-of-an-apocalyptic-tradition-cbqms-16" text="[5]" title="VanderKam, *Enoch and the Growth of an Apocalyptic Tradition* (CBQMS 16, 1984)" /> }} and its fullest statement is Amar Annus's 2010 study of the antediluvian wisdom traditions.{{ <cite id="on-the-origin-of-watchers-a-comparative-study-of-the-antediluvian-wisdom-in-meso" text="[7]" title="Annus, 'On the Origin of Watchers' (JSP 19.4, 2010) — the Apkallu ↔ Watchers demonstration" /> }}
-
-The Apkallu, in the Mesopotamian sources — the *bīt mēseri* incantation series, the Uruk sage-and-king lists, and the tradition Berossus transmits in Greek as the fish-man Oannes — are the sages sent before the Flood to transmit the arts of civilization to humanity: writing, crafts, temple-building, medicine, divination. They are culture heroes, and the tradition is affirmative: Mesopotamian scholars and exorcists traced their own professional lineages to the Apkallu, and Berossus records that since Oannes "nothing further has been discovered." But the tradition also carries darker notes that the Enochic authors could work with: several post-diluvian sages are remembered as having angered the gods; the sages are associated with the *ummânū* who married into humanity; and Gilgamesh — two-thirds god, of mixed descent — belongs to the giant-scale heroic aftermath. Annus's demonstration is that the Book of the Watchers takes over this material and **inverts its valence**: the sages who brought civilization become the transgressors who corrupted it; the antediluvian wisdom becomes forbidden knowledge; the civilizing mission becomes the charge sheet. Judea, on this reading, remembered Mesopotamia's culture heroes — and filed them as criminals. The Qumran Book of Giants makes the connection almost explicit by giving one of the giants the name Gilgamesh.
-
-The corpus's own use of this result — including the further, framework-internal step of reading the two traditions as two national memories of the same historical group — is developed in *The framework's account* below and flagged there;{{ <footnote id="5" /> }} the project's article on the Thompson motif index treats the same convergence under motif F531.6.1.1 as one of its cross-cultural test cases.
-
-## Reception
-
-The Watchers tradition had a substantial career after the Book of the Watchers, and its reception history is itself informative: each stage of the transmission chose which of the two strands to foreground, which valence to assign the teaching, and eventually whether the story could be told at all.
+## Other early Jewish texts
 
 ### Jubilees
 
-The book of Jubilees (mid-second century BCE) retells the episode with a notable variant: the Watchers originally descend **on a teaching mission** — "to teach the children of humankind and to do judgment and uprightness upon the earth" (Jubilees 4:15) — and transgress only subsequently, when they take wives. Jubilees thereby preserves what the Book of the Watchers' hostile framing has already overwritten: a memory in which the descent itself was legitimate and pedagogical, and the condemnation attaches to later conduct. Jubilees also supplies the tradition's demonological continuation — the spirits of the dead giants persist as the demons afflicting humanity, operating under the chief Mastema by divine permission — and its chronological framework, dating the descent to the days of Jared in agreement with 1 Enoch 6:6 and integrating the episode into its jubilee-calendar history of the world.
+The {% <wiki slug="book-of-jubilees"> %}Book of Jubilees{% </wiki> %}, of the second century BCE, gives the descent a good beginning.
+The Watchers come down “to teach the children of humankind and to do judgment and uprightness upon the earth” ({% <libref book="jubilees-woh" chapter={4} verse={15}> %}Jubilees 4:15{% </libref> %}).
+Only later do they see the daughters of men and take wives.
+Jubilees makes their fornication the first of three causes of the flood ({% <libref book="jubilees-woh" chapter={7} verse={21}> %}7:20–25{% </libref> %}).
+It also says that a tenth of the demons descended from them were left on earth under a chief called Mastema ({% <libref book="jubilees-woh" chapter={10} verse={8}> %}10:8–9{% </libref> %}).
+A great-grandson of Noah finds an inscription with “the teaching of the Watchers”, about omens in the sun, moon and stars, and goes astray through it ({% <libref book="jubilees-woh" chapter={8} verse={3}> %}8:3{% </libref> %}).{{ <cite id="4" text="[4]" title="Jubilees 4–10" /> }}
 
-### Qumran
+### The Dead Sea Scrolls
 
-At Qumran the Enochic booklets circulated in Aramaic (4QEnᵃ⁻ᵉ), alongside the **Book of Giants** — a further narrative elaboration in which the giants receive names, dreams, and deliberations, and in which one of them is named Gilgamesh, the tradition's most direct acknowledgment of its Mesopotamian sources — and the Genesis Apocryphon, whose opening columns turn on the suspicion that the miraculously radiant infant Noah was fathered by a Watcher: Lamech interrogates his wife, who swears the child is his, and the question is referred up the patriarchal line to Enoch himself, paralleling the birth-of-Noah appendix at 1 Enoch 106.{{ <cite id="vanderkam-dss-today" text="[8]" title="VanderKam, *The Dead Sea Scrolls Today*" /> }} The community's own literature absorbed the episode as a paradigm of sin and judgment: the Damascus Document cites the Watchers as the first exhibit in its catalogue of those who fell through the guilty inclination — "because they walked in the stubbornness of their heart the Watchers of heaven fell" — and the number and condition of the Enoch manuscripts indicate that the Watchers material was among the community's substantially used texts rather than a marginal curiosity.
+The caves at Qumran preserved Aramaic copies of the Book of the Watchers and several works that use the story.
 
-### The New Testament and the fallen-angels tradition
+- The *Damascus Document*, a rule of the movement behind the {% <wiki slug="dead-sea-scrolls"> %}scrolls{% </wiki> %}, names the Watchers first in a list of those who fell because they followed their own stubborn hearts.{{ <cite id="18" text="[18]" title="Damascus Document 2:17–21" /> }}
+- In the *Genesis Apocryphon* Lamech makes his wife Batenosh swear that their child is his and not from “any of the Watchers”.{{ <cite id="19" text="[19]" title="Genesis Apocryphon, column 2" /> }}
+- The *Book of Giants* follows the giants, sons of Shemihazah among them, who have troubling dreams and ask Enoch to explain them. One giant is named Gilgamesh, after the hero of the Mesopotamian epic. In the third century CE Mani, the founder of Manichaeism, adapted the work as one of his scriptures.{{ <cite id="20" text="[20]" title="Stuckenbruck 1997" /> }}
 
-Jude 6 — "the angels which kept not their first estate, but left their own habitation, he hath reserved in everlasting chains under darkness unto the judgment of the great day" — compresses 1 Enoch 10's binding into a single verse, and Jude 14–15 quotes 1 Enoch 1:9 explicitly and by attribution ("Enoch also, the seventh from Adam, prophesied of these"); 2 Peter 2:4 parallels the material with the angels "cast down to Tartarus," importing the Greek mythological vocabulary of the imprisoned Titans into a Jewish-Christian text. 1 Peter 3:19–20's "spirits in prison, which sometime were disobedient... in the days of Noah" is generally read in the same orbit. Through these anchors the Watchers narrative entered Christian angelology as the **fall of the angels**, read as scriptural by Justin, Athenagoras, Irenaeus, and Tertullian — Tertullian defended the Book of Enoch's authority explicitly — before the fourth-century interpretive shift to the Sethite reading displaced the angelic interpretation in the West{{ <footnote id="3" /> }} and 1 Enoch itself fell out of circulation everywhere except the Ethiopian canon. In the later composite figure of the Devil, Watcher material fused with the Eden serpent, Lucifer, and Satan — a synthesis the corpus treats as a theological construction that must be disassembled before the underlying traditions can be read; the {% <wiki slug="lucifer"> %}Lucifer{% </wiki> %} and {% <wiki slug="satan"> %}Satan{% </wiki> %} entries carry that disassembly.
+### Testaments and 2 Enoch
 
-### The Parables' second catalogue
+The *Testaments of the Twelve Patriarchs*, a work known in a Christian form, twice uses the Watchers as a warning.
+The Testament of Reuben puts the blame on the women, who are said to have allured them; the Testament of Naphtali says that the Watchers “changed the order of their nature”.{{ <cite id="21" text="[21]" title="Testaments of Reuben 5 and Naphtali 3" /> }}
 
-Within 1 Enoch itself, the later Book of Parables (1 Enoch 37–71) carries a second, partly divergent Watchers tradition: {% <libref book="book-of-enoch" chapter={69} verse={1}> %}1 Enoch 69{% </libref> %} lists the chiefs again with variant names and expanded charges — **Gadreel**, who "showed the children of men all the blows of death," taught the weapons of war, *and led astray Eve*; **Penemue**, who taught humanity "writing with ink and paper," through which "many sinned from eternity to eternity and until this day"; **Kasdeja**, who taught the striking of the embryo in the womb. The list is significant on two counts. It fuses the Watcher material with the Eden narrative — Gadreel absorbing the serpent's role — anticipating the later composite Devil figure; and it extends the forbidden-arts catalogue to *writing itself*, the tradition's most striking registration of technique-transmission as the core offense. The corpus reads the Parables list as a later, more syncretic layer of the same memory: less reliable in its particulars than the Book of the Watchers, but preserving the tradition's own awareness that the Eden disclosure and the Watchers episode belong to one continuous story — which is precisely the shape of the corpus's account, where the Eden serpent and the antediluvian teachers are the same exiled faction at two stages.
+In *2 Enoch* the patriarch finds the Grigori in the fifth heaven, larger than giants, silent and dejected.
+In the longer version of the book they too have turned away from God, with a prince called Satanail; in the shorter version they mourn for those who did.
+At Enoch's urging they take up the heavenly song again.{{ <cite id="11" text="[11]" title="Orlov, on 2 Enoch 7 and 18" /> }}
 
-### The Ethiopian canon
+## Origins of the story
 
-The one tradition in which the Watchers never fell out of scripture is the Ethiopian: 1 Enoch (*Metsehafe Henok*) is canonical in the Ethiopian Orthodox Tewahedo church, cited in the *Kebra Nagast*, and continuously transmitted in Geʿez from antiquity — which is why the complete text survives at all. European scholarship recovered the book from Ethiopia (James Bruce brought manuscripts to Britain in 1773; Richard Laurence published the first English translation in 1821), and every subsequent edition, Charles's included, rests on the Ethiopic witnesses corrected against the Greek and Aramaic fragments. The corpus registers the Ethiopian preservation as a standing reminder that the boundaries of the "canonical" record are themselves historical artifacts: a text carrying the fullest ancient account of the events of Genesis 6 was continuously scripture in one national church while being lost to the rest of Christendom for a millennium.
+### Relation to Genesis
 
-### The Grigori and the later Jewish tradition
+Genesis 6:1–4 tells of the marriages in four verses, without an oath, any teaching or a word of blame for the sons of God.{{ <cite id="genesis" text="[5]" title="Genesis 6:1–4" /> }}
+The Book of the Watchers is commonly regarded as an expansion of this passage.
+J. T. Milik, who published the Aramaic fragments, argued the opposite: Genesis shortens an older story that 1 Enoch preserves.{{ <cite id="8" text="[8]" title="Wright, pp. 16–17, note 27, on Milik" /> }}
 
-In 2 Enoch (the Slavonic apocalypse), Enoch sees the Grigori — the Watchers under their Greek-derived name — imprisoned and grieving in the fifth heaven, a witness to the tradition's continued elaboration in the Greek and Slavonic milieux. The Book of Giants had a second, independent afterlife as a canonical scripture of **Manichaeism**, carried in translation from Mesopotamia to Central Asia and surviving in fragments in Middle Persian, Sogdian, and Uyghur — a transmission history that returned the giants to the region their source material came from. Rabbinic literature, by contrast, largely suppressed the angelic reading of Genesis 6 after the tannaitic period — Rabbi Shimon bar Yochai is recorded as cursing those who read "sons of God" as anything other than "sons of the judges" — though the suppression was incomplete: the Talmud preserves Azazel's connection to the fallen ones (Yoma 67b), the medieval Midrash of Shemhazai and Azael retells the older story in full — including the detail that Shemhazai repented and suspended himself between heaven and earth, becoming the constellation Orion in some tellings — and the Yom Kippur scapegoat "for Azazel" (Leviticus 16) kept the second leader's name alive inside the canon itself. The corpus registers the rabbinic suppression alongside the Christian fourth-century shift as parallel editorial events: both traditions, at datable moments, moved to close off a reading their own older strata had transmitted.
+### Shemihazah and Asael
 
-## Modern reinterpretations
+Two accounts seem to be woven together in chapters 6–11.
+In one, Shemihazah leads the angels into forbidden marriages.
+In the other, Asael leads humanity astray by his teaching.
+Scholars such as Paul Hanson, Devorah Dimant and Carol Newsom have studied them as separate strands.
+John J. Collins and Annette Yoshiko Reed object that they are known only in their combined form.{{ <cite id="9" text="[9]" title="Orlov, pp. 245–246, with notes 6–9" /> }}
 
-The Watchers material has been a major subject of modern scholarship and modern reinterpretation across several distinct traditions, each with a different relationship to the corpus's reading.
+Asael was later identified with Azazel, the figure in {% <libref book="leviticus" chapter={16}> %}Leviticus 16{% </libref> %} to whom a goat is sent on the Day of Atonement.
+Lester Grabbe pointed to the likeness of the names, the punishment in the desert and the placing of sin on Asael.
+A Qumran text, 4Q180, already speaks of “Azazel” together with the angels who fathered giants.{{ <cite id="10" text="[10]" title="Orlov, Azazel as the Celestial Scapegoat" /> }}
+The Ge'ez version of 1 Enoch does the same, so that older translations have “Azâzêl” where the Aramaic has Asael.
 
-### Critical Enoch scholarship
+### Mesopotamian sages
 
-The modern scholarly recovery of the Watchers tradition runs from R. H. Charles's editions and translations of the Ethiopic text (1893, 1912, 1917 — the last being the translation used in the project's library) through Milik's publication of the Qumran Aramaic fragments (1976),{{ <cite id="the-books-of-enoch-aramaic-fragments-of-qumr-n-cave-4-the-edition-that-proved-1-" text="[6]" title="Milik, *The Books of Enoch* (1976)" /> }} which transformed the field by proving the tradition's Second Temple antiquity, to the current standard apparatus: Nickelsburg's Hermeneia commentary (2001),{{ <cite id="nickelsburg-enoch-1" text="[4]" title="Nickelsburg, *1 Enoch 1* (Hermeneia, 2001)" /> }} the Nickelsburg–VanderKam translation (2012), and VanderKam's developmental study of the tradition.{{ <cite id="enoch-and-the-growth-of-an-apocalyptic-tradition-cbqms-16" text="[5]" title="VanderKam, *Enoch and the Growth of an Apocalyptic Tradition* (1984)" /> }} A further scholarly development bears noting: Gabriele Boccaccini and the Enoch Seminar have argued since the 1990s for **Enochic Judaism** as a distinct Second Temple movement — a priestly-dissident stream for which the Watchers narrative, rather than the Sinai covenant, was the foundational account of evil's origin, and from which the Qumran community and parts of the early Jesus movement variously descend. The thesis is contested in its strong form, but its core observation stands: the Watchers material was not marginal folklore but the organizing myth of a substantial religious current. The corpus registers this with interest, since it implies that a community within Second Temple Judaism ordered its self-understanding around precisely the events the framework treats as historical.
+Mesopotamian tradition knew of the *apkallu*, sages who taught humanity before the flood.
+The Assyriologist Amar Annus holds that the story of the Watchers turns these sages into their opposite: what Babylon honoured as wisdom from the gods, the Jewish author condemned as rebellion.
+He adds that the dark side was not wholly new, since Babylonian ritual texts could also treat the sages as dangerous.{{ <cite id="on-the-origin-of-watchers-a-comparative-study-of-the-antediluvian-wisdom-in-meso" text="[14]" title="Annus, pp. 277–320" /> }}
+Helge Kvanvig compares the two as guardians of the order of the cosmos.{{ <cite id="9" text="[9]" title="Orlov, pp. 288–289, on Kvanvig" /> }}
 
-### The Mesopotamian-background scholarship
+Henryk Drawnel looks to another source for the giants.
+Their violence, he argues, is modelled on the demons of the Babylonian incantation series *Utukkū Lemnūtu*.{{ <cite id="15" text="[15]" title="Drawnel 2014, abstract" /> }}
 
-The line of work running from VanderKam's Enmeduranki demonstration through Helge Kvanvig's *Roots of Apocalyptic* (1988) to Annus's 2010 study{{ <cite id="on-the-origin-of-watchers-a-comparative-study-of-the-antediluvian-wisdom-in-meso" text="[7]" title="Annus, 'On the Origin of Watchers' (JSP 19.4, 2010)" /> }} is treated in *The Mesopotamian background* above. Its significance for the entry's purposes is methodological as much as substantive: it establishes that the Watchers tradition is not a free Jewish invention but a reworking of older Mesopotamian antediluvian-sage material — which relocates the question of the tradition's referent one stage further back, from Second Temple Judea to Bronze Age Mesopotamia, without answering it.
+### Greek parallels
 
-### Ancient-astronaut and alternative readings
+Greek myth offers likenesses to both strands.
+Prometheus gives human beings fire and the arts against the will of Zeus, and is chained for it.{{ <cite id="prometheus-bound" text="[31]" title="Aeschylus, Prometheus Bound" /> }}
+The defeated Titans are bound beneath the earth ({% <libref book="theogony-woh" chapter={1} verse={717}> %}Hesiod, Theogony 717–720{% </libref> %}), and gods father heroes with mortal women.
+Wright notes that the Greek word for “giants” itself recalls the sons of Gaia, the Earth, who fought the gods of Olympus.{{ <cite id="8" text="[8]" title="Wright, p. 22" /> }}
+Ancient readers saw the resemblance: the Greek version of 1 Enoch calls the giants “Titans” ({% <libref book="book-of-enoch-woh" chapter={9} verse={9}> %}9:9{% </libref> %}), and 2 Peter uses a Greek verb formed from *Tartarus*, the prison of the Titans.
 
-The Watchers material has been a staple of the ancient-astronaut literature since the field's beginnings: Erich von Däniken's broader corpus treats the Enochic descent narrative as a memory of extraterrestrial visitation; Zecharia Sitchin folded the Watchers into his Anunnaki reconstruction of the Mesopotamian material, reading the term through the Sumerian and rendering the descent as the arrival of mining expeditions; and the contemporary alliance-mediated readings of {% <wiki slug="paul-wallis"> %}Paul Wallis{% </wiki> %} and others treat the Genesis 6 / 1 Enoch complex as one of the Hebrew Bible's clearest preserved-contact passages. These readings converge with the corpus's framework at the structural level — the Watchers as real, embodied visitors rather than mythological angels; the giants as real hybrid offspring; the forbidden arts as real technology transfer — while diverging in their specific reconstructions, none of which the corpus adopts wholesale. The corpus's own reading derives from the Raëlian source material rather than from this literature, and differs from most of it on a structural point: on the corpus's account the Watchers were not a visiting expedition but an **exiled resident faction** — creators already on Earth, under sentence, whose teaching mission was a continuation of the Eden disclosure rather than a fresh arrival. The mainstream position on all of these readings, the corpus's included, is rejection: critical scholarship treats the Watchers as literature with literary sources, and treats the search for a historical referent as a category error.
+## Interpretation
 
-## Comparative observations
+The story has been read as an answer to the question of where evil comes from.
+It places the beginning in heaven, while the account of {% <wiki slug="adam-and-eve"> %}Adam and Eve{% </wiki> %} places it in human disobedience.
+The two explanations stand side by side in early Jewish writing.
 
-Beyond the Apkallu convergence treated above, the Watchers pattern — beings from above who descend, teach, intermarry, and are punished — recurs across traditions with a consistency the corpus registers as significant, while keeping the comparative claims hedged and the traditions distinct.
+Interpreters have also looked for a situation behind the story.
+Nickelsburg set the story against the wars of the generals who divided the empire of Alexander the Great.
+David Suter saw in the angels a picture of the priests of Jerusalem and their marriages.{{ <cite id="16" text="[16]" title="Suter 1979" /> }}
+Collins stresses that the text names no occasion and could be applied to many.{{ <cite id="8" text="[8]" title="Wright, pp. 25–28" /> }}
 
-The **Greek Prometheus** tradition carries the instruction strand in isolation: a member of the older divine generation transmits fire and the arts to humanity against the will of the ruling god, and is bound for it — fastened to the Caucasus as Azazel is bound in Dudael. Hesiod's giants and the mixed-born heroes of the epic cycle carry the marriage strand: the heroic age is staffed by the offspring of gods and mortal women, and it ends when Zeus resolves to destroy it. The structural distribution — Greece preserving the two strands in separate story-complexes that Judea's tradition holds together — is the kind of fragmentary parallel preservation the corpus's reading of cross-cultural memory predicts, though the mainstream explanation (independent mythological development plus shared Near Eastern inheritance) accounts for the same data without a common referent.
+The {% <wiki slug="ancient-astronaut-hypothesis"> %}ancient astronaut hypothesis{% </wiki> %} reads such stories as memories of visitors from space.
+Its best-known author, {% <wiki slug="erich-von-daniken"> %}Erich von Däniken{% </wiki> %}, used the Book of Enoch as evidence of real contact.{{ <cite id="33" text="[33]" title="All About History, 2017" /> }}
+His method and conclusions have been widely criticised, at length by Ronald Story in 1976.{{ <cite id="the-space-gods-revealed-a-close-look-at-the-theories-of-erich-von-d-niken-the-st" text="[34]" title="Story, The Space-Gods Revealed" /> }}
 
-The **Mesopotamian Igigi** — the junior gods of the *Atra-ḫasīs* Epic whose labour revolt precipitates the creation of humanity, and whose designation some older alternative literature connected directly to the Watchers — supply a partial parallel at the level of divine-hierarchy conflict rather than descent-and-teaching; the corpus does not press the identification, which modern Assyriology does not support philologically.
+## Reception
 
-The **South and East Asian traditions** preserve boundary-crossing unions between celestial beings and human women across the *gandharva* and *apsara* material of the Sanskrit corpus and the immortal-and-mortal union tales of the Chinese tradition; the **Norse** *jötnar* intermarry with the Aesir in both directions. The {% <wiki slug="adamites"> %}Adamites{% </wiki> %} entry registers the same cluster and leaves open whether such traditions preserve independent memory of antediluvian contact, derivative transmission, or unrelated mythological construction — the same restraint applies here.
+### Early Christianity
 
-The pattern's tightest cluster remains the Near Eastern one — Apkallu, Watchers, Prometheus — and within it the teaching motif carries a consistent legal frame: in all three traditions the transmission of technique from the upper to the lower world is treated as an offense against the upper world's ruling authority, punished on the teacher rather than the students. The corpus reads that recurring legal frame as the memory of an actual prohibition — the home world's containment policy — surviving in three national codes; the mainstream reads it as convergent mythological reflection on the ambivalence of technology. The project's article on the Thompson motif index develops the same comparison across the full motif set (A1404, *gods teach people all they know*; F531.6.1.1, the giant offspring of gods and mortal women).
+The New Testament alludes to the fallen angels without calling them Watchers.
+Jude speaks of “angels that kept not their own principality, but left their proper habitation” ({% <libref book="jude" chapter={1} verse={6}> %}Jude 6{% </libref> %}), and 2 Peter of angels committed “to pits of darkness” ({% <libref book="2-peter" chapter={2} verse={4}> %}2 Peter 2:4{% </libref> %}).
+Many interpreters also connect the “spirits in prison” of {% <libref book="1-peter" chapter={3} verse={19}> %}1 Peter 3:19–20{% </libref> %} with them.{{ <cite id="22" text="[22]" title="Jude 6; 2 Peter 2:4; 1 Peter 3:19–20" /> }}
 
-## The framework's account
+Christian writers of the second century accepted the story.
+Justin Martyr says that angels appointed to care for the world transgressed with women, and that their children are the demons.{{ <cite id="23" text="[23]" title="Justin Martyr, Second Apology 5" /> }}
+Athenagoras of Athens tells much the same, and says that the souls of the giants are the demons who wander about the world.{{ <cite id="24" text="[24]" title="Athenagoras, Plea 24–25" /> }}
 
-On the corpus's reading, stated in the direct voice the project's claim discipline assigns to framework-internal material and labelled as such: the Watchers material is the Second Temple Jewish memory of the **exiled creator faction** — the dissident Elohim scientists of the {% <wiki slug="lucifer"> %}Lucifer{% </wiki> %} faction, permanently exiled on Earth under military surveillance after the {% <wiki slug="eden"> %}Eden{% </wiki> %} settlement, who continued to teach the Eden lineage across the {% <wiki slug="antediluvian"> %}antediluvian{% </wiki> %} period and who took human wives whose children were the hybrid [Nephilim](../nephilim/), "the men of renown."{{ <cite id="the-book-which-tells-the-truth" text="[2]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974), chapter 2" /> }} The reading is continuous with the corpus's treatment of the same events in the {% <wiki slug="adamites"> %}Adamites{% </wiki> %}, {% <wiki slug="antediluvian"> %}Antediluvian{% </wiki> %}, and {% <wiki slug="theomachy"> %}Theomachy{% </wiki> %} entries; what the present entry adds is the registration of the Enochic material as the fullest ancient elaboration of that memory.
+From the third century another reading gained ground.
+On this view “the sons of God” in Genesis were the descendants of Seth and “the daughters of men” those of Cain.
+It is first found in Julius Africanus, who was active about 200 CE, and later prevailed in most of the churches.{{ <cite id="32" text="[32]" title="Crone, on Julius Africanus" /> }}
+Augustine defended it in the early fifth century, though he knew that many took the “angels of God” of the Greek Bible literally.{{ <cite id="25" text="[25]" title="Augustine, City of God 15.23" /> }}
+Another story, of an angel cast down for wanting a throne above the clouds, is told in the longer version of *2 Enoch* (chapter 29) and came to be linked with Satan and {% <wiki slug="lucifer"> %}Lucifer{% </wiki> %}.
+In Ethiopia 1 Enoch stayed in the Bible, and the Watchers with it.
 
-**The two strands are two remembered activities.** The scholarly distinction between the Shemihazah marriage strand and the Asael instruction strand maps directly onto the two things the source material says the exiled faction actually did. The instruction strand preserves the faction's continued teaching — the transmission of the sciences and technologies the home world had prohibited, which the corpus's broader account makes the engine of the Eden lineage's compounding advantage. The marriage strand preserves the *benei ha-Elohim* unions and the hybrid offspring whose emergence, on the source's account, was among the principal triggers of the home-world {% <wiki slug="council-of-the-eternals"> %}Council{% </wiki> %}'s alarm. That the received Enochic text carries both charges, imperfectly harmonized, is on this reading exactly what a compiled memory of a group that did both things would look like.
+### Rabbinic and medieval Judaism
 
-**The catalogue is a technology-transfer record.** The specificity of 1 Enoch 8 — named teachers, named fields, metallurgy and weapons, pharmacology and root-cutting, observational astronomy — is read as the fossil of an actual curriculum. The text's own legal theory, that the teachers bear responsibility for the uses of the taught arts ("the whole earth has been corrupted through the works that were taught"), preserves the home world's case against the faction; the "abominable battles" of the antediluvian wars, fought with transmitted technologies, are the same indictment as seen from the corpus's side of the record.
+Rabbinic teachers read “the sons of God” as sons of judges or nobles.
+*Genesis Rabbah* reports that Rabbi Shimon ben Yohai cursed anyone who called them angels.{{ <cite id="32" text="[32]" title="Crone, on Genesis Rabbah 26:5" /> }}
+The older story returned in the early Middle Ages, in the *Pirqe de-Rabbi Eliezer*.{{ <cite id="26" text="[26]" title="Adelman 2015" /> }}{{ <cite id="27" text="[27]" title="Reed 2004, sections III–V" /> }}
 
-**The intervention is the Council's response.** The sequence of 1 Enoch 9–11 — surveillance from above, the case carried upward, the warning to Noah, the binding of the leaders "until the great day of judgment," the destruction of the hybrids, and the flood decree — is read as the Enochic preservation of the Council's decision sequence at the close of the Age of Cancer: the same sequence Genesis 6:5–13 compresses and the corpus's {% <wiki slug="great-flood"> %}Great Flood{% </wiki> %} and {% <wiki slug="theomachy"> %}Theomachy{% </wiki> %} entries treat in full. The binding of the Watchers "in the valleys of the earth" for seventy generations sits naturally alongside the Theomachy entry's account of the faction's confinement and marginalization pending the eventual Taurus-age pardon; 1 Enoch, composed long before that reading, preserves the confinement as an unserved sentence awaiting a future judgment.
+A medieval midrash tells of the two leaders under the names Shemhazai and Azael.
+Shemhazai repents and hangs himself upside down between heaven and earth.
+Azael does not repent, and still tempts people with dyes and ornaments.{{ <cite id="29" text="[29]" title="Midrash of Shemhazai and Azael" /> }}
 
-**The scale and the setting are team-scale details.** The tradition's concrete particulars sit comfortably inside the corpus's account of the exile community and are registered as remembered operational detail rather than mythological convention. Two hundred, organized in twenty units of ten, is the scale of a scientific mission's personnel roster, not of a mythic host; the mutual oath entered because the leader anticipates bearing sole responsibility is the behaviour of a group formalizing shared liability for a policy breach; and Mount Hermon — the highest summit of the Levant, standing over the northern approaches of the territory the corpus identifies as the Eden lineage's homeland, and a site whose long subsequent cultic history the archaeological record confirms{{ <footnote id="6" /> }} — is a plausible remembered location for the faction's operations rather than an arbitrary mythological stage. The corpus holds these details at the level of *consistent with* rather than *established*: the numbers and the site come to us through a third-century BCE literary composition, and the framework claims only that the composition preserves memory, not that it preserves records.
+In *3 Enoch*, a work of Jewish mysticism, *ʿirin* is once more an honourable title.
+Two Watchers and two Holy Ones stand facing the throne of God as the highest of his counsellors.
+The same work says that three angels, Uzza, Azza and Azziel, taught sorcery to early humanity.{{ <cite id="3-enoch-or-the-hebrew-book-of-enoch" text="[30]" title="3 Enoch 5 and 28" /> }}
 
-**The perspective of the text is the Council's.** The Book of the Watchers is written from the vantage of the winning side: the teaching is a crime, the teachers are criminals, and the archangels' commissions are justice. The corpus reads the same events with the valence of the instruction reversed — the faction were humanity's teachers, and the knowledge they transmitted is the reason the Eden lineage's trajectory was what it was — while retaining the source material's own sobriety about the hybrid episode and the wars, which the canon does not romanticize. Jubilees' variant, in which the descent begins as a legitimate teaching mission, is registered as a fragment of the pre-polemical memory surviving inside the hostile tradition. And the Apkallu convergence is read as the same history filed twice: Mesopotamia preserved the antediluvian teachers positively, as the sages from whom civilization was received; Second Temple Judea, writing within the Yahweh-aligned tradition, preserved them negatively, as transgressors. Annus's philological demonstration establishes the literary dependence; the corpus's identification of a common historical referent behind both national memories is a framework-internal extension of it, flagged as such,{{ <footnote id="5" /> }} and belongs to the same family of doubled preservations the corpus treats under the {% <wiki slug="doubled-signature"> %}Doubled Signature{% </wiki> %} principle.
+### Islam
 
-**The chronology aligns without being pressed.** The tradition's own time-markers sit consistently with the corpus's placement of the episode in the {% <wiki slug="antediluvian"> %}antediluvian{% </wiki> %} Age of Cancer: the descent "in the days of Jared" places it midway through the Genesis 5 patriarchal sequence — generations into the post-Eden period, not at its beginning — which matches the corpus's account of a faction already long resident in exile whose unions and teaching accumulated across centuries before the crisis; and the sentence of "seventy generations" binds the Watchers' final judgment to a far horizon beyond the Flood, which the corpus reads alongside the {% <wiki slug="theomachy"> %}Theomachy{% </wiki> %} entry's account of a settlement deferred rather than a conflict concluded.{{ <footnote id="6" /> }} The corpus does not construct dates from the Enochic numbers; it registers the relative chronology as consistent.
+The Qur'an names two angels at Babylon, Harut and Marut, in connection with the teaching of magic ({% <libref book="quran" chapter={2} verse={102}> %}2:102{% </libref> %}).
+They warn everyone whom they teach that they are only a trial.
+Later commentators tell how the two came down as judges, fell in love with a woman, and were hung upside down in a well at Babylon, while she became the planet Venus.
+The historian Patricia Crone regards both the verse and the later story as developments of the Book of the Watchers.
+As the commentators tell it, she adds, the story is about how hard it is to be human, and does not explain the origin of sin.{{ <cite id="32" text="[32]" title="Crone, on Qur'an 2:102" /> }}
 
-**What the framework does not claim.** The corpus does not identify individual named Watchers with individual members of the exiled faction, does not treat the number two hundred as verified rather than remembered, and does not adjudicate the literary priority of Genesis versus Enoch.{{ <footnote id="4" /> }} The mainstream account — that the Watchers are mythological literature, whether Enochic invention, inverted Mesopotamian sage-lore, priestly polemic, or all three, with no historical referent of the kind described here — remains the dominant scholarly position, and the entry's framework reading depends on the corpus's broader account of the Elohim civilization and the Earth project rather than on anything the Enochic texts could establish alone.
+### Modern study
 
-## Distinguishing from adjacent categories
+Manuscripts of 1 Enoch reached Europe from Ethiopia in the eighteenth century, and the first translation, in 1821, made the full story known again.
+The Aramaic fragments, published in full in 1976, showed how old it is.
+Reed's study of 2005 follows its rise, rejection and survival in Judaism and Christianity.{{ <cite id="reed-fallen-angels" text="[28]" title="Reed, Fallen Angels and the History of Judaism and Christianity" /> }}
+The *Dictionary of Deities and Demons in the Bible* has a short survey by Collins.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[7]" title="Collins, 'Watchers'" /> }}
 
-**Watchers vs. *benei ha-Elohim*.** The *benei ha-Elohim* is the Hebrew Bible's own designation, used both for the divine-council members of Job and the Psalms and for the Genesis 6 actors; *Watchers* is the Enochic tradition's term for the latter group. On the framework's reading the Genesis 6 *benei ha-Elohim* and the Enochic Watchers are the same remembered group — the exiled faction — while the divine-council usage reflects the broader Elohim polity treated in the {% <wiki slug="plurality-of-gods"> %}Plurality of Gods{% </wiki> %} and {% <wiki slug="council-of-the-eternals"> %}Council of the Eternals{% </wiki> %} entries.
+## In Wheel of Heaven
 
-**Watchers vs. Nephilim.** The Watchers are the fathers; the [Nephilim](../nephilim/) are the hybrid offspring. The tradition itself keeps the categories distinct — the Watchers are bound, the giants are destroyed — and the corpus follows it: the Nephilim were human by the political categories the corpus develops, and were not parties to the later pardon.
+Wheel of Heaven reads the {% <wiki slug="elohim"> %}Elohim{% </wiki> %} of Genesis, with the Raëlian books, as a human civilization from another world.
+*The Book Which Tells the Truth* does not speak of Watchers.
+It tells of a small group of creators who wanted to give the first humans a scientific education, and who were condemned to live on Earth in exile ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={35}> %}2:35–39{% </libref> %}).
+These exiles took wives from among human women and had “exceptional children” with them ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={51}> %}2:51–55{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[35]" title="The Book Which Tells the Truth 2:35–39; 2:50–58; 2:78" /> }}
+{% <claim type="framework" id="woh-claim-0012"> %}Wheel of Heaven identifies the Watchers of 1 Enoch with these exiled creators, and the giants with their children;{% </claim> %} neither text makes the connection itself, and *The Book Which Tells the Truth* does not mention giants.
+It does not match any named Watcher with a particular person.
 
-**Watchers vs. Lucifer.** *Lucifer* names, in the corpus's usage, the exiled faction's leader and by extension the faction; *Watchers* names the same faction as remembered in the Enochic tradition. The identification is framework-internal. The later Christian fusion of Watchers, Lucifer, the Eden serpent, and Satan into a single Devil figure is a theological synthesis the corpus does not adopt; the component figures are treated in their own entries.
-
-**Watchers vs. the Apkallu.** The Apkallu are the Mesopotamian antediluvian sages; the Watchers are the Enochic tradition's transgressors. Scholarship (Annus) establishes that the second tradition reworks the first; the corpus's framework reading treats both as national memories of the exiled faction, with opposite valences. The two remain distinct traditions with distinct textual histories, and the entry does not merge them: statements about the Apkallu are statements about Mesopotamian literature, statements about the Watchers are statements about Enochic literature, and the common-referent claim is the framework's own.
-
-**Watchers vs. the Grigori of esoteric literature.** The Grigori of 2 Enoch are the same tradition under its Slavonic name; the "Grigori" of modern occult and fictional elaboration are downstream literary constructions that the entry does not treat.
+The accounts differ in how they judge the teachers.
+In 1 Enoch there is “no peace” for the Watchers, and the refusal is final.
+In the Raëlian text the exiles act out of love for their creation, help Noah to survive the flood, and are later forgiven and allowed to return home ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={78}> %}2:78{% </libref> %}).
+Jubilees, where the Watchers are first sent to teach, stands between the two.
