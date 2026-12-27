@@ -12,22 +12,24 @@ Usage:
     python scripts/validate.py --frontmatter      # Only frontmatter
     python scripts/validate.py --links            # Only links
     python scripts/validate.py --coverage         # Only translation coverage
-    python scripts/validate.py --fix              # Auto-fix simple issues
+    Requires Python 3.11 or newer, as in the validation workflow.
 """
 
 import argparse
 import json
 import re
 import sys
+import tomllib
 from collections import defaultdict
 from pathlib import Path
 from typing import Optional
+from urllib.parse import unquote, urljoin, urlsplit
 
 # Content root
 CONTENT_ROOT = Path(__file__).parent.parent
 
 # Supported languages
-LANGUAGES = ["en", "de", "es", "fr", "ja", "ko", "ru", "zh", "zh-Hant"]
+LANGUAGES = ["en", "de", "es", "fr", "he", "ja", "ko", "ru", "zh", "zh-Hant"]
 
 # Sections that should have content
 SECTIONS = ["wiki", "timeline", "resources", "essentials", "explainers"]
@@ -54,7 +56,7 @@ REQUIRED_FIELDS_TRANSLATION = {
 
 # Valid templates by section
 VALID_TEMPLATES = {
-    "wiki": ["wiki-page.html"],
+    "wiki": ["wiki-page.html", "wiki-section.html"],
     "timeline": ["timeline-section.html", "timeline-page.html", "timeline-chronology.html"],
     "resources": ["resources-page.html", "resources-section.html"],
     "essentials": ["essentials-page.html", "essentials-section.html"],
@@ -84,50 +86,9 @@ def parse_frontmatter(content: str) -> tuple[dict, str]:
     if len(parts) < 3:
         return {}, content
 
-    frontmatter_str = parts[1].strip()
-    body = parts[2].strip()
-
-    # Simple TOML parser
-    frontmatter = {}
-    current_section = frontmatter
-
-    for line in frontmatter_str.split("\n"):
-        line = line.strip()
-        if not line or line.startswith("#"):
-            continue
-
-        if line.startswith("[") and line.endswith("]"):
-            section_name = line[1:-1]
-            if section_name not in frontmatter:
-                frontmatter[section_name] = {}
-            current_section = frontmatter[section_name]
-            continue
-
-        if "=" in line:
-            key, value = line.split("=", 1)
-            key = key.strip()
-            value = value.strip()
-
-            # Parse value
-            if value.startswith('"') and value.endswith('"'):
-                value = value[1:-1]
-            elif value.startswith("'") and value.endswith("'"):
-                value = value[1:-1]
-            elif value.startswith("["):
-                try:
-                    value = json.loads(value.replace("'", '"'))
-                except:
-                    pass
-            elif value == "true":
-                value = True
-            elif value == "false":
-                value = False
-            elif value.isdigit():
-                value = int(value)
-
-            current_section[key] = value
-
-    return frontmatter, body
+    # Slugs, explicit paths and aliases (including multiline arrays)
+    # determine the public URLs. Parse the same TOML the site builds.
+    return tomllib.loads(parts[1]), parts[2].strip()
 
 
 def get_section(file_path: Path) -> Optional[str]:
@@ -161,7 +122,11 @@ def validate_frontmatter(errors: list[ValidationError]) -> int:
             continue
 
         content = md_file.read_text(encoding="utf-8")
-        frontmatter, body = parse_frontmatter(content)
+        try:
+            frontmatter, _ = parse_frontmatter(content)
+        except tomllib.TOMLDecodeError as exc:
+            errors.append(ValidationError(md_file, f"Invalid TOML: {exc}"))
+            continue
 
         if not frontmatter:
             if md_file.name != "_index.md":
@@ -218,78 +183,61 @@ def validate_frontmatter(errors: list[ValidationError]) -> int:
     return count
 
 
+def route(path: str) -> str:
+    """Canonical directory address, including the root page."""
+    return "/" + path.strip("/") + "/" if path.strip("/") else "/"
+
+
+def page_route(file: Path, meta: dict) -> str:
+    if meta.get("path"):
+        return route(meta["path"])
+    parts = list(file.relative_to(CONTENT_ROOT).parts)
+    filename = parts.pop()
+    if filename not in {"_index.md", "index.md"}:
+        parts.append(meta.get("slug") or file.stem)
+    return route("/".join(parts))
+
+
 def validate_links(errors: list[ValidationError]) -> int:
-    """Validate internal links in markdown files."""
+    """Resolve Markdown links from published page URLs, as a browser does."""
+    pages = set()
+    links = []
     count = 0
-
-    # Build index of existing pages
-    existing_pages = set()
-    for md_file in CONTENT_ROOT.rglob("*.md"):
-        if md_file.name == "README.md":
+    pattern = re.compile(r'\[[^\]]+\]\(([^)]+)\)')
+    for file in CONTENT_ROOT.rglob("*.md"):
+        if file.name == "README.md":
             continue
-        rel_path = md_file.relative_to(CONTENT_ROOT)
-        # Convert to URL path
-        if md_file.name == "_index.md":
-            url_path = "/" + str(rel_path.parent) + "/"
-        else:
-            url_path = "/" + str(rel_path.with_suffix("")) + "/"
-        url_path = url_path.replace("\\", "/")
-        existing_pages.add(url_path.lower())
-
-    # Also add section roots
-    for section in SECTIONS:
-        existing_pages.add(f"/{section}/")
-        for lang in LANGUAGES[1:]:
-            existing_pages.add(f"/{lang}/{section}/")
-
-    # Check links in each file
-    link_pattern = re.compile(r'\[([^\]]+)\]\(([^)]+)\)')
-    wiki_link_pattern = re.compile(r'\[\[([^\]|]+)(?:\|[^\]]+)?\]\]')
-
-    for md_file in CONTENT_ROOT.rglob("*.md"):
-        if md_file.name == "README.md":
+        try:
+            meta, body = parse_frontmatter(file.read_text(encoding="utf-8"))
+        except tomllib.TOMLDecodeError as exc:
+            if not any(error.file == file for error in errors):
+                errors.append(ValidationError(file, f"Invalid TOML: {exc}"))
             continue
-
-        content = md_file.read_text(encoding="utf-8")
-        _, body = parse_frontmatter(content)
-
-        # Check markdown links
-        for match in link_pattern.finditer(body):
-            link_text, link_url = match.groups()
-
-            # Skip external links, anchors, and special protocols
-            if link_url.startswith(("http://", "https://", "mailto:", "#", "/")):
-                if link_url.startswith("/"):
-                    # Check internal absolute links
-                    clean_url = re.split(r"[?#]", link_url, maxsplit=1)[0].lower()
-                    if not clean_url.endswith("/"):
-                        clean_url += "/"
-                    if clean_url not in existing_pages and not clean_url.startswith("/images/"):
-                        errors.append(ValidationError(
-                            md_file, f"Broken internal link: {link_url}", "warning"
-                        ))
-                continue
-
-            # Relative links
-            if link_url.startswith("../") or not link_url.startswith("/"):
-                # Resolve relative path
-                try:
-                    target = (md_file.parent / link_url).resolve()
-                    target_rel = target.relative_to(CONTENT_ROOT.resolve())
-                    url_path = "/" + str(target_rel).replace("\\", "/")
-                    if not url_path.endswith("/"):
-                        url_path += "/"
-                    if url_path.lower() not in existing_pages:
-                        errors.append(ValidationError(
-                            md_file, f"Broken relative link: {link_url}", "warning"
-                        ))
-                except (ValueError, OSError):
-                    errors.append(ValidationError(
-                        md_file, f"Invalid relative link: {link_url}", "warning"
-                    ))
-
+        if meta.get("draft") or meta.get("render") is False:
+            continue
+        base = page_route(file, meta)
+        pages.add(base)
+        pages.update(route(alias) for alias in meta.get("aliases", []))
         count += 1
+        for match in pattern.finditer(body):
+            href = match.group(1).strip()
+            if href.startswith(("#", "//", "/images/")):
+                continue
+            try:
+                url = urlsplit(urljoin(base, href))
+            except ValueError:
+                errors.append(ValidationError(file, f"Invalid link: {href}", "warning"))
+                continue
+            if not url.scheme and not url.netloc:
+                links.append((file, href, route(unquote(url.path))))
 
+    for file, href, target in links:
+        # The site's /ref/* rewrite opens a passage through the one
+        # lookup page. The reader checks the manuscript address itself.
+        if re.fullmatch(r"/ref/[^/]+/", target):
+            target = "/ref/"
+        if target not in pages:
+            errors.append(ValidationError(file, f"Broken internal link: {href} ({target})", "warning"))
     return count
 
 
