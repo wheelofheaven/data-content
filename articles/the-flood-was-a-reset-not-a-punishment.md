@@ -70,7 +70,7 @@ mouth of one of the gods who planned it. After the waters recede, after the
 survivor's boat grounds and his offering smokes, the assembly of the gods falls
 to quarrelling, and the wisest among them turns on the god who ordered the
 {% <wiki slug="great-flood"> %}deluge{% </wiki> %}: you should have used a lion. A wolf. A famine. A plague. Anything that
-takes some and leaves the rest. *Lay the sin upon the sinner.* He is saying,
+takes some and leaves the rest. *Lay his fault on the one at fault.* He is saying,
 after the fact, that the flood had been the wrong instrument — and the text
 records the complaint without flinching.
 
@@ -121,12 +121,12 @@ formally wound down.
 
 The Babylonian tradition makes the council explicit. In
 {% <library book="gilgamesh-woh" chapter={11} verse={14} verse_end={19} interlinear={true}> %}
-when the great gods' hearts were moved to bring on a flood.
-Their father Anu bound them by oath,
-their counsellor — the warrior Enlil,
-their throne-bearer Ninurta,
-their canal-inspector Ennugi —
-Prince Ea was with them, bound by the same oath.
+The hearts of the great gods [moved them to bring on the Flood]:
+[…] [their father] Anu,
+[their counsellor, the warrior] Enlil,
+[their throne-bearer] Ninurta,
+[their canal inspector] Ennugi.
+Ninshiku-Ea [was under oath with them],
 {% </library> %}
 
 The gods are introduced by their offices — counsellor, throne-bearer,
@@ -147,16 +147,15 @@ each one a specification. The man is not merely pulled from the water; he is
 told, in detail, how to build the thing that will carry him through it.
 
 In Gilgamesh, the god Ea is bound by the assembly's oath and cannot warn the man
-to his face. So he speaks past the oath, addressing the wall of the man's reed
-hut while the man stands listening:
+to his face. So he speaks past the oath, addressing the wall of the man's reed fence while the man stands listening:
 
-> "Reed-hut, reed-hut! Wall, wall!
-> Reed-hut, hearken! Wall, pay heed!
-> Man of Shuruppak, son of Ubar-Tutu!
-> Demolish your house — build a boat!
-> Abandon possessions — seek out life!
-> Cast off acquisitions — keep your life alive!
-> Bring aboard the seed of all living things into the boat."
+> "Reed fence, reed fence! Wall, wall!
+> Reed fence, listen! Wall, [take heed]!
+> [Man] of Shuruppak, son of Ubar-[Tutu],
+> [tear down] the house, build a boat!
+> Let go [of wealth, seek life].
+> Spurn goods (?) and [keep] life [alive].
+> [Bring] the seed of every living thing up into the [boat]."
 
 The "talking through the wall" device is more than a storyteller's flourish.
 The in-house commentary on the parallel Sumerian line (C:19) identifies it as
@@ -167,15 +166,14 @@ ruling he could not block. The warning never countermands the flood. It works
 in parallel with it.
 
 The cargo is specified with the same care, and the care is about continuity
-rather than affection: the Akkadian *zēr napšāti kalāma*, "the seed of all
-living things" — the reproductive minimum needed to rebuild the whole, not a
+rather than affection: the Akkadian *zēr napšāti kalāma*, "the seed of every living thing" — the reproductive minimum needed to rebuild the whole, not a
 sentimental pair of favourite animals. From there the Babylonian instructions read like an
 engineering brief:
 
-> "The boat that you will build —
-> let her dimensions be measured precisely;
-> let her breadth and her length be equal.
-> Like the apsû, make her under-roof complete."
+> "The boat that you yourself will build,
+> [let] its dimensions be measured out;
+> [let] its width and its length be equal.
+> Roof it over like (?) the Apsû."
 
 Utnapishtim{{ <footnote id="5" /> }}'s narration that follows is one of the most concretely technical
 passages in ancient literature, all of it in Akkadian units of measure: a hull
@@ -212,19 +210,18 @@ that someone lived, and flies into a rage that anyone did. Ea answers him, and
 he does not plead the survivor's innocence. He goes after the policy:
 
 {% <library book="gilgamesh-woh" chapter={11} verse={183} verse_end={195} interlinear={true}> %}
-"You, sage of the gods, warrior —
-how, oh how, without taking counsel, did you bring on a flood?!
-Lay the sin upon the sinner;
-lay the trespass upon the trespasser.
-Relent — that he be not cut off; pull back — that he be not unsettled!
-Instead of bringing on a flood, let a lion arise and diminish the people!
-Instead of bringing on a flood, let a wolf arise and diminish the people!
-Instead of bringing on a flood, let famine be set up and lay waste the land!
-Instead of bringing on a flood, let Erra arise and lay waste the land!"
+"You, sage of the gods, warrior,
+how could you, without taking counsel, bring on the Flood?
+Lay his fault on the one at fault,
+lay [his] offence on the offender.
+Ease off, so that it is not severed; pull tight, so that it does not […]!
+Instead of your bringing on the Flood, let a lion rise up and [lessen] the people.
+Instead of your bringing on the Flood, let a wolf rise up and [lessen] the people.
+Instead of your bringing on the Flood, let a famine arise and […] the land.
+Instead of your bringing on the Flood, let Erra rise up and slaughter (?) the people."
 {% </library> %}
 
-Follow the actual argument. *Lay the sin upon the sinner* — the Akkadian *bēl
-ḫīṭīti emid ḫīṭa-šu* — is, as the in-house commentary notes, one of the earliest
+Follow the actual argument. *Lay his fault on the one at fault* — the Akkadian *bēl ḫīṭi emid ḫīṭāšu* — is, as the in-house commentary notes, one of the earliest
 articulations of *proportionate, individualized* justice in Near Eastern
 literature — the same principle Ezekiel would later put as "the soul that sins,
 it shall die"
@@ -246,14 +243,13 @@ Babylonian scene confirms that the flood exceeded what its own planners
 intended. The deluge frightens the gods who called it down:
 
 {% <library book="gilgamesh-woh" chapter={11} verse={114} verse_end={116} interlinear={true}> %}
-The gods themselves were afraid of the flood;
-they shrank back, they fled up to the heaven of Anu.
-The gods cowered like dogs, crouching against the outer wall.
+The gods took fright at the Flood;
+they drew back, they went up to the sky of Anu.
+Like dogs the gods lay huddled, crouching out of doors.
 {% </library> %}
 
 The goddess Ishtar — who had spoken *for* the flood in assembly — breaks down
-and recants her own vote: "How could I have spoken evil in the assembly of the
-gods — calling for a battle to destroy my own people!" Agents carrying out a
+and recants her own vote: "How could I speak evil before the gods, and call for battle to destroy my people?" Agents carrying out a
 righteous sentence do not behave this way. These are people who authorized a
 method, watched it overrun their control, and recoiled from what they had set
 loose. In the Babylonian telling the flood is a policy its own makers regretted
@@ -347,7 +343,7 @@ YHWH smelled the soothing aroma, and YHWH said in his heart, "I will not again c
 {% </library> %}
 
 The Hebrew רֵיחַ הַנִּיחֹחַ (*reaḥ ha-nîḥoaḥ*), "the soothing aroma," is the
-lexical near-cognate{{ <footnote id="10" /> }} of the Akkadian *erīšu ṭābu*, "the sweet savor," that the
+lexical near-cognate{{ <footnote id="10" /> }} of the Akkadian *erīšu ṭābu*, "the sweet scent," that the
 gods smell in
 Gilgamesh — and the in-house commentary flags this pairing as one of the most
 direct Mesopotamian-Hebrew lexical correspondences in the entire flood
@@ -355,14 +351,14 @@ tradition. The grammar of the smelling is shared; what Hebrew strips out around
 it is the telling part. In Gilgamesh the same moment reads:
 
 {% <library book="gilgamesh-woh" chapter={11} verse={163} interlinear={true}> %}
-The gods gathered like flies around the lord-of-the-sacrifice.
+The gods gathered like flies around the lord of the sacrifice.
 {% </library> %}
 
 The Mesopotamian gods *crowd the altar like flies* because they have starved
 through the seven days of flood — no humans, no offerings, no fed gods. Genesis
 keeps the smell and removes the hunger. The Hebrew deity is *moved* by the
 aroma but does not *need* it; the divine-hunger motif and the fly-image are
-deleted. The same surgery is performed on the gods who *cowered like dogs*:
+deleted. The same surgery is performed on the gods who *lay huddled like dogs*:
 Genesis has no scene of the deity terrified of his own flood, because the Hebrew
 tradition has reduced the assembly to a single agent who is never out of
 control. The committee, the binding oath, the loophole-warning that routes
@@ -458,7 +454,7 @@ institution divided against itself:
   participant would foreground and a later monotheizing redactor would find
   embarrassing and delete.
 - The **survivor's specification** — coated hull, fixed dimensions, decks and
-  compartments, and a cargo defined as *the seed of all living things* — is a
+  compartments, and a cargo defined as *the seed of every living thing* — is a
   preservation protocol, not an act of sentiment. The point of the operation is
   continuity of the stock through the discontinuity.
 - **Ea's proportionality speech** is the operators' own record that a flood was
@@ -496,7 +492,7 @@ The boat becomes a staged craft holding a genetic library; afterward the makers
 releasing animals, and restart agriculture and reproduction — with Noah pledging
 "a share of all the harvests" to his benefactors for their *subsistence*. Set
 that beside the close reading and the correspondences line up point for point:
-the *seed of all living things* becomes the preserved cell-line; the *three
+the *seed of every living thing* becomes the preserved cell-line; the *three
 decks* of the {% <wiki slug="noahs-ark"> %}ark{% </wiki> %} become the *three stages* of the craft; the *smelled offering*
 becomes the tribute a restarted population owes the makers who fed on it; and the
 *committee bound by oath* becomes a maker-civilization split into factions, one
@@ -567,7 +563,7 @@ should be held at the confidence its evidence allows — which is why it carries
 the label *inferred* rather than *direct*.
 
 A second objection: the "proportionality" reading of Ea's speech is
-anachronistic; *bēl ḫīṭīti emid ḫīṭa-šu* is about ritual blame-assignment, not
+anachronistic; *bēl ḫīṭi emid ḫīṭāšu* is about ritual blame-assignment, not
 a policy critique of collective punishment. There is real force here, and the
 scholarship on Ezekiel 18 debates exactly how far the individual-responsibility
 principle extends. But even on the most conservative construal, Ea is plainly

@@ -7,8 +7,8 @@ draft = false
 
 [extra]
 translation_status = "ai_reviewed"
-translation_updated = "2026-12-25"
-source_updated = "2026-12-25"
+translation_updated = "2026-12-27"
+source_updated = "2026-12-27"
 translation_stale = false
 translation_sync = 100
 core_versions = { woh-claim-0010 = "0.2.0" }
@@ -75,7 +75,7 @@ aguas se retiran, después de que la barca del superviviente encalla y su
 ofrenda humea, la asamblea de los dioses cae en disputa, y el más sabio de
 ellos se vuelve contra el dios que ordenó el
 {% <wiki slug="great-flood"> %}diluvio{% </wiki> %}: deberías haber usado un león. Un lobo. Una hambruna. Una peste. Cualquier cosa que
-se lleve a algunos y deje al resto. *Pon el pecado sobre el pecador.* Está
+se lleve a algunos y deje al resto. *Pon su culpa sobre el culpable.* Está
 diciendo, después del hecho, que el diluvio había sido el instrumento
 equivocado, y el texto registra la queja sin pestañear.
 
@@ -128,12 +128,12 @@ formalmente liquidado.
 
 La tradición babilónica explicita el consejo. En
 {% <library book="gilgamesh-woh" chapter={11} verse={14} verse_end={19} interlinear={true}> %}
-cuando los corazones de los grandes dioses se movieron a desatar un diluvio.
-Su padre Anu los obligó por juramento,
-su consejero —el guerrero Enlil—,
-su portador del trono, Ninurta,
-su inspector de canales, Ennugi—
-el príncipe Ea estaba con ellos, ligado por el mismo juramento.
+Los corazones de los grandes dioses [los movieron a desatar el Diluvio]:
+[…] [su padre] Anu,
+[su consejero, el guerrero] Enlil,
+[su portador del trono] Ninurta,
+[su inspector de canales] Ennugi.
+Ninshiku-Ea [estaba bajo juramento con ellos],
 {% </library> %}
 
 Los dioses son presentados por sus cargos —consejero, portador del trono,
@@ -156,15 +156,15 @@ se le dice, en detalle, cómo construir aquello que lo llevará a través de ell
 
 En Gilgamesh, el dios Ea está ligado por el juramento de la asamblea y no puede
 advertir al hombre a la cara. Así que habla rodeando el juramento, dirigiéndose
-al muro de la choza de cañas del hombre mientras este escucha de pie:
+al muro de la cerca de cañas del hombre mientras este escucha de pie:
 
-> «¡Choza de cañas, choza de cañas! ¡Muro, muro!
-> ¡Choza de cañas, escucha! ¡Muro, atiende!
-> ¡Hombre de Shuruppak, hijo de Ubar-Tutu!
-> ¡Derriba tu casa, construye una barca!
-> ¡Abandona las posesiones, busca la vida!
-> ¡Desecha las adquisiciones, mantén viva tu vida!
-> Lleva a bordo la semilla de todo lo viviente dentro de la barca.»
+> «¡Cerca de cañas, cerca de cañas! ¡Muro, muro!
+> ¡Cerca de cañas, escucha! ¡Muro, [presta atención]!
+> [Hombre] de Shuruppak, hijo de Ubar-[Tutu],
+> ¡[derriba] la casa, construye una barca!
+> Suelta [la riqueza, busca la vida].
+> Desdeña los bienes (?) y [conserva] la vida.
+> [Sube] a la [barca] la semilla de todo lo viviente.»
 
 El recurso de «hablar a través del muro» es más que un floreo del narrador. El
 comentario de la casa sobre la línea sumeria paralela (C:19) lo identifica como
@@ -180,10 +180,10 @@ semilla de todo lo viviente»: el mínimo reproductivo necesario para reconstrui
 el todo, no una sentimental pareja de animales favoritos. A partir de ahí las
 instrucciones babilónicas se leen como un pliego de ingeniería:
 
-> «La barca que vas a construir,
-> que sus dimensiones se midan con precisión;
-> que su anchura y su longitud sean iguales.
-> Como el apsû, haz completo su techo inferior.»
+> «La barca que tú mismo vas a construir,
+> [que] sus dimensiones estén medidas;
+> [que] su anchura y su longitud sean iguales.
+> Téchala como (?) el Apsû.»
 
 La narración de Utnapishtim{{ <footnote id="5" /> }} que sigue es uno de los pasajes técnicamente
 más concretos de toda la literatura antigua, todo él en unidades de medida
@@ -223,18 +223,17 @@ responde, y no alega la inocencia del superviviente. Va contra la política:
 
 {% <library book="gilgamesh-woh" chapter={11} verse={183} verse_end={195} interlinear={true}> %}
 «Tú, sabio de los dioses, guerrero,
-¿cómo, ay cómo, sin tomar consejo, desataste un diluvio?
-Pon el pecado sobre el pecador;
-pon la transgresión sobre el transgresor.
-Cede —que no sea exterminado—; recula —que no sea desquiciado—.
-En lugar de desatar un diluvio, ¡que se alce un león y mengüe al pueblo!
-En lugar de desatar un diluvio, ¡que se alce un lobo y mengüe al pueblo!
-En lugar de desatar un diluvio, ¡que se instaure la hambruna y asole la tierra!
-En lugar de desatar un diluvio, ¡que se alce Erra y asole la tierra!»
+¿cómo pudiste, sin tomar consejo, desatar el Diluvio?
+Pon su culpa sobre el culpable,
+pon [su] ofensa sobre el ofensor.
+¡Afloja, para que no se corte; tensa, para que no […]!
+En lugar de que desataras el Diluvio, que se alzara un león y [mermara] a la gente.
+En lugar de que desataras el Diluvio, que se alzara un lobo y [mermara] a la gente.
+En lugar de que desataras el Diluvio, que surgiera una hambruna y […] la tierra.
+En lugar de que desataras el Diluvio, que se alzara Erra y masacrara (?) a la gente.»
 {% </library> %}
 
-Sigamos el argumento real. *Pon el pecado sobre el pecador* —el acadio *bēl
-ḫīṭīti emid ḫīṭa-šu*— es, como señala el comentario de la casa, una de las
+Sigamos el argumento real. *Pon su culpa sobre el culpable* —el acadio *bēl ḫīṭi emid ḫīṭāšu*— es, como señala el comentario de la casa, una de las
 primeras articulaciones de una justicia *proporcionada e individualizada* en la
 literatura del Próximo Oriente, el mismo principio que Ezequiel formularía más
 tarde como «el alma que peca, esa morirá»
@@ -257,15 +256,13 @@ escena babilónica confirma que el diluvio excedió lo que sus propios planifica
 pretendían. El diluvio aterroriza a los dioses que lo invocaron:
 
 {% <library book="gilgamesh-woh" chapter={11} verse={114} verse_end={116} interlinear={true}> %}
-Los dioses mismos temieron el diluvio;
-retrocedieron, huyeron hacia el cielo de Anu.
-Los dioses se acobardaron como perros, agazapados contra el muro exterior.
+Los dioses se asustaron ante el Diluvio;
+retrocedieron, subieron al cielo de Anu.
+Como perros yacían los dioses acurrucados, agazapados a la intemperie.
 {% </library> %}
 
 La diosa Ishtar —que había hablado *a favor* del diluvio en la asamblea— se
-desmorona y se retracta de su propio voto: «¿Cómo pude hablar maldad en la
-asamblea de los dioses, clamando por una batalla para destruir a mi propio
-pueblo?». Unos agentes que ejecutan una sentencia justa no se comportan así. Son
+desmorona y se retracta de su propio voto: «¿Cómo pude proferir el mal ante los dioses y llamar a la batalla para destruir a mi gente?». Unos agentes que ejecutan una sentencia justa no se comportan así. Son
 personas que autorizaron un método, lo vieron desbordar su control, y retrocedieron
 horrorizadas ante lo que habían desatado. En el relato babilónico, el diluvio es
 una política que sus propios artífices lamentaron mientras aún estaba en marcha.
@@ -360,14 +357,14 @@ YHWH olió el aroma grato, y YHWH dijo en su corazón: «No volveré a maldecir 
 {% </library> %}
 
 El hebreo רֵיחַ הַנִּיחֹחַ (*reaḥ ha-nîḥoaḥ*), «el aroma grato», es el casi-cognado{{ <footnote id="10" /> }}
-léxico del acadio *erīšu ṭābu*, «el dulce sabor», que los dioses huelen en
+léxico del acadio *erīšu ṭābu*, «el dulce aroma», que los dioses huelen en
 Gilgamesh, y el comentario de la casa señala este emparejamiento como una de las
 correspondencias léxicas mesopotámico-hebreas más directas de toda la tradición del
 diluvio. La gramática del olfato es compartida; lo que el hebreo despoja a su
 alrededor es la parte reveladora. En Gilgamesh el mismo momento se lee:
 
 {% <library book="gilgamesh-woh" chapter={11} verse={163} interlinear={true}> %}
-Los dioses se agolparon como moscas alrededor del señor-del-sacrificio.
+Los dioses se reunieron como moscas alrededor del señor del sacrificio.
 {% </library> %}
 
 Los dioses mesopotámicos *se agolpan ante el altar como moscas* porque han pasado
@@ -375,7 +372,7 @@ hambre durante los siete días de diluvio: sin humanos, sin ofrendas, sin dioses
 alimentados. El Génesis conserva el olor y elimina el hambre. La deidad hebrea es
 *conmovida* por el aroma pero no lo *necesita*; el motivo del hambre divina y la
 imagen de las moscas quedan suprimidos. La misma cirugía se practica sobre los
-dioses que *se acobardaron como perros*: el Génesis no tiene escena alguna de una
+dioses que *yacían acurrucados como perros*: el Génesis no tiene escena alguna de una
 deidad aterrorizada por su propio diluvio, porque la tradición hebrea ha reducido
 la asamblea a un único agente que nunca pierde el control. El comité, el juramento
 vinculante, la advertencia-resquicio que sortea el juramento, la disputa posterior
@@ -584,7 +581,7 @@ lectura debe sostenerse con la confianza que su evidencia permite —razón por 
 lleva la etiqueta *inferido* antes que *directo*.
 
 Una segunda objeción: la lectura «de proporcionalidad» del discurso de Ea es
-anacrónica; *bēl ḫīṭīti emid ḫīṭa-šu* trata de la asignación ritual de culpa, no de
+anacrónica; *bēl ḫīṭi emid ḫīṭāšu* trata de la asignación ritual de culpa, no de
 una crítica política del castigo colectivo. Hay verdadera fuerza aquí, y la
 erudición sobre Ezequiel 18 debate exactamente hasta dónde se extiende el principio
 de responsabilidad individual. Pero incluso en la interpretación más conservadora,

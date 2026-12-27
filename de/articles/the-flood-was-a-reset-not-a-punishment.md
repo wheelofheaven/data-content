@@ -7,8 +7,8 @@ draft = false
 
 [extra]
 translation_status = "ai_reviewed"
-translation_updated = "2026-12-25"
-source_updated = "2026-12-25"
+translation_updated = "2026-12-27"
+source_updated = "2026-12-27"
 translation_stale = false
 translation_sync = 100
 core_versions = { woh-claim-0010 = "0.2.0" }
@@ -75,8 +75,7 @@ Munde eines der Götter, die sie geplant haben. Nachdem die Wasser zurückgewich
 sind, nachdem das Boot des Überlebenden auf Grund läuft und sein Opfer raucht,
 gerät die Versammlung der Götter in Streit, und der Weiseste unter ihnen wendet
 sich gegen den Gott, der die {% <wiki slug="great-flood"> %}Sintflut{% </wiki> %} angeordnet hat: Du hättest einen Löwen nehmen sollen. Einen Wolf. Eine
-Hungersnot. Eine Seuche. Irgendetwas, das einige nimmt und den Rest lässt. *Lege
-die Sünde auf den Sünder.* Er sagt, im Nachhinein, dass die Flut das falsche
+Hungersnot. Eine Seuche. Irgendetwas, das einige nimmt und den Rest lässt. *Lege dem Schuldigen seine Schuld auf.* Er sagt, im Nachhinein, dass die Flut das falsche
 Instrument gewesen sei — und der Text hält die Klage fest, ohne zu zucken.
 
 Dieser Explainer verfolgt diese Klage durch die Texte zurück. Das Argument ist
@@ -131,12 +130,12 @@ wird förmlich abgewickelt.
 
 Die babylonische Tradition macht den Rat ausdrücklich. In
 {% <library book="gilgamesh-woh" chapter={11} verse={14} verse_end={19} interlinear={true}> %}
-als die Herzen der großen Götter sich regten, eine Flut heraufzuführen.
-Ihr Vater Anu band sie durch Eid,
-ihr Ratgeber — der Krieger Enlil,
-ihr Thronträger Ninurta,
-ihr Kanalinspektor Ennugi —
-Fürst Ea war mit ihnen, durch denselben Eid gebunden.
+Die Herzen der großen Götter [bewogen sie, die Flut heraufzuführen]:
+[…] [ihr Vater] Anu,
+[ihr Ratgeber, der Krieger] Enlil,
+[ihr Thronträger] Ninurta,
+[ihr Kanalinspektor] Ennugi.
+Ninschiku-Ea [stand mit ihnen unter Eid],
 {% </library> %}
 
 Die Götter werden durch ihre Ämter eingeführt — Ratgeber, Thronträger,
@@ -161,15 +160,15 @@ soll, das ihn hindurchtragen wird.
 
 In Gilgamesch ist der Gott Ea durch den Eid der Versammlung gebunden und kann
 den Mann nicht ins Gesicht warnen. Also spricht er am Eid vorbei und wendet sich
-an die Wand der Schilfhütte des Mannes, während dieser lauschend dabeisteht:
+an die Wand des Schilfzauns des Mannes, während dieser lauschend dabeisteht:
 
-> „Schilfhütte, Schilfhütte! Wand, Wand!
-> Schilfhütte, höre! Wand, gib acht!
-> Mann von Schuruppak, Sohn des Ubar-Tutu!
-> Reiße dein Haus nieder — baue ein Boot!
-> Verlass deinen Besitz — suche das Leben!
-> Wirf deine Errungenschaften fort — halte dein Leben am Leben!
-> Bringe die Saat aller lebenden Wesen an Bord des Bootes."
+> „Schilfzaun, Schilfzaun! Wand, Wand!
+> Schilfzaun, höre! Wand, [gib acht]!
+> [Mann] von Schuruppak, Sohn des Ubar-[Tutu],
+> [reiße] das Haus [nieder], baue ein Boot!
+> Lass [den Reichtum] los, [suche das Leben].
+> Verschmähe die Güter (?) und [erhalte] das Leben.
+> [Bringe] die Saat aller lebenden Wesen hinauf in das [Boot]."
 
 Der Kunstgriff des „Sprechens durch die Wand" ist mehr als die Ausschmückung
 eines Erzählers. Der hauseigene Kommentar zur parallelen sumerischen Zeile (C:19)
@@ -186,10 +185,10 @@ aller lebenden Wesen" — das reproduktive Minimum, das nötig ist, um das Ganze
 wiederaufzubauen, nicht ein sentimentales Paar Lieblingstiere. Von da an lesen
 sich die babylonischen Anweisungen wie ein technisches Lastenheft:
 
-> „Das Boot, das du bauen wirst —
-> seine Maße seien genau bemessen;
-> seine Breite und seine Länge seien gleich.
-> Wie den apsû mache sein Überdach vollständig."
+> „Das Boot, das du selbst bauen wirst,
+> seine Maße [sollen] abgemessen sein;
+> seine Breite und seine Länge [sollen] gleich sein.
+> Überdache es wie (?) den Apsû."
 
 Die Erzählung Utnapischtims{{ <footnote id="5" /> }}, die folgt, ist eine der konkretesten technischen
 Passagen der antiken Literatur, alles in akkadischen Maßeinheiten: ein Rumpf von
@@ -228,19 +227,19 @@ hatte — trifft ein, sieht, dass jemand überlebt hat, und gerät in Wut, dass
 Unschuld des Überlebenden. Er geht gegen die politische Maßnahme vor:
 
 {% <library book="gilgamesh-woh" chapter={11} verse={183} verse_end={195} interlinear={true}> %}
-„Du, Weiser der Götter, Krieger —
-wie, oh wie konntest du, ohne Rat zu halten, eine Flut heraufführen?!
-Lege die Sünde auf den Sünder;
-lege das Vergehen auf den Übeltäter.
-Lass nach — dass er nicht abgeschnitten werde; zieh zurück — dass er nicht erschüttert werde!
-Statt eine Flut heraufzuführen, lass einen Löwen aufstehen und das Volk vermindern!
-Statt eine Flut heraufzuführen, lass einen Wolf aufstehen und das Volk vermindern!
-Statt eine Flut heraufzuführen, lass eine Hungersnot eingesetzt werden und das Land verheeren!
-Statt eine Flut heraufzuführen, lass Erra aufstehen und das Land verheeren!"
+„Du, Weiser der Götter, Krieger,
+wie konntest du, ohne Rat zu halten, die Flut heraufführen?
+Lege dem Schuldigen seine Schuld auf,
+lege dem Übeltäter [sein] Vergehen auf.
+Lass nach, damit es nicht reißt; zieh an, damit es nicht […]!
+Statt dass du die Flut heraufführst, soll ein Löwe aufstehen und die Menschen [vermindern].
+Statt dass du die Flut heraufführst, soll ein Wolf aufstehen und die Menschen [vermindern].
+Statt dass du die Flut heraufführst, soll eine Hungersnot entstehen und das Land […].
+Statt dass du die Flut heraufführst, soll Erra aufstehen und die Menschen niedermetzeln (?)."
 {% </library> %}
 
-Folgen Sie dem eigentlichen Argument. *Lege die Sünde auf den Sünder* — das
-akkadische *bēl ḫīṭīti emid ḫīṭa-šu* — ist, wie der hauseigene Kommentar
+Folgen Sie dem eigentlichen Argument. *Lege dem Schuldigen seine Schuld auf* — das
+akkadische *bēl ḫīṭi emid ḫīṭāšu* — ist, wie der hauseigene Kommentar
 anmerkt, eine der frühesten Artikulationen *verhältnismäßiger, individualisierter*
 Gerechtigkeit in der nahöstlichen Literatur — dasselbe Prinzip, das Ezechiel
 später als „die Seele, die sündigt, sie soll sterben" fassen würde
@@ -263,15 +262,13 @@ eigenen Planer beabsichtigten. Die Sintflut ängstigt die Götter, die sie
 herabriefen:
 
 {% <library book="gilgamesh-woh" chapter={11} verse={114} verse_end={116} interlinear={true}> %}
-Die Götter selbst fürchteten sich vor der Flut;
-sie wichen zurück, sie flohen hinauf zum Himmel des Anu.
-Die Götter kauerten wie Hunde, zusammengeduckt an der Außenmauer.
+Die Götter erschraken vor der Flut;
+sie wichen zurück, sie stiegen hinauf zum Himmel des Anu.
+Wie Hunde lagen die Götter zusammengekauert, geduckt im Freien.
 {% </library> %}
 
 Die Göttin Ischtar — die in der Versammlung *für* die Flut gesprochen hatte —
-bricht zusammen und widerruft ihre eigene Stimme: „Wie konnte ich Böses sprechen
-in der Versammlung der Götter — eine Schlacht herbeirufen, um mein eigenes Volk
-zu vernichten!" Agenten, die ein gerechtes Urteil vollstrecken, verhalten sich
+bricht zusammen und widerruft ihre eigene Stimme: „Wie konnte ich vor den Göttern Böses sprechen und zur Schlacht rufen, um meine Menschen zu vernichten?" Agenten, die ein gerechtes Urteil vollstrecken, verhalten sich
 nicht so. Dies sind Menschen, die eine Methode autorisierten, zusahen, wie sie
 ihre Kontrolle überrannte, und vor dem zurückschreckten, was sie losgelassen
 hatten. In der babylonischen Erzählweise ist die Flut eine politische Maßnahme, die
@@ -389,7 +386,7 @@ durch die sieben Tage der Flut gehungert haben — keine Menschen, keine Opfer,
 keine gespeisten Götter. Die Genesis bewahrt den Geruch und entfernt den Hunger.
 Die hebräische Gottheit ist von dem Duft *gerührt*, aber sie *braucht* ihn nicht;
 das Motiv des göttlichen Hungers und das Fliegenbild sind getilgt. Dieselbe
-Operation wird an den Göttern vollzogen, die *wie Hunde kauerten*: Die Genesis
+Operation wird an den Göttern vollzogen, die *wie Hunde zusammengekauert dalagen*: Die Genesis
 hat keine Szene der vor ihrer eigenen Flut erschrockenen Gottheit, weil die
 hebräische Tradition die Versammlung auf einen einzigen Akteur reduziert hat, der
 nie außer Kontrolle gerät. Das Gremium, der bindende Eid, die Schlupfloch-Warnung,
@@ -618,7 +615,7 @@ Lesart sollte auf dem Vertrauensniveau gehalten werden, das ihre Belege erlauben
 — weshalb sie das Etikett *inferred* (erschlossen) trägt statt *direct* (direkt).
 
 Ein zweiter Einwand: Die „Verhältnismäßigkeits"-Lesart von Eas Rede ist
-anachronistisch; *bēl ḫīṭīti emid ḫīṭa-šu* handelt von ritueller Schuldzuweisung,
+anachronistisch; *bēl ḫīṭi emid ḫīṭāšu* handelt von ritueller Schuldzuweisung,
 nicht von einer politischen Kritik kollektiver Bestrafung. Hier steckt echte
 Kraft, und die Forschung zu Ezechiel 18 debattiert genau, wie weit das Prinzip
 der individuellen Verantwortung reicht. Aber selbst nach der konservativsten

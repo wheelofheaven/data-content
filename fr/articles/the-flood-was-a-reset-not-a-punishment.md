@@ -7,8 +7,8 @@ draft = false
 
 [extra]
 translation_status = "ai_reviewed"
-translation_updated = "2026-12-25"
-source_updated = "2026-12-25"
+translation_updated = "2026-12-27"
+source_updated = "2026-12-27"
 translation_stale = false
 translation_sync = 100
 core_versions = { woh-claim-0010 = "0.2.0" }
@@ -75,7 +75,7 @@ fois les eaux retirées, une fois la barque du survivant échouée et son offran
 fumante, l'assemblée des dieux se met à se quereller, et le plus sage d'entre
 eux se retourne contre le dieu qui a ordonné le
 {% <wiki slug="great-flood"> %}déluge{% </wiki> %} : tu aurais dû employer un lion. Un loup. Une famine. Une peste. N'importe quoi
-qui prenne les uns et laisse les autres. *Fais peser la faute sur le fautif.* Il
+qui prenne les uns et laisse les autres. *Fais peser sa faute sur le fautif.* Il
 dit, après coup, que le déluge avait été le mauvais instrument — et le texte
 consigne la plainte sans broncher.
 
@@ -126,12 +126,12 @@ formellement liquidé.
 
 La tradition babylonienne rend le conseil explicite. Dans le
 {% <library book="gilgamesh-woh" chapter={11} verse={14} verse_end={19} interlinear={true}> %}
-quand les cœurs des grands dieux furent émus à déchaîner un déluge.
-Leur père Anu les lia par serment,
-leur conseiller — le guerrier Enlil,
-leur porteur de trône Ninurta,
-leur inspecteur des canaux Ennugi —
-le prince Ea était avec eux, lié par le même serment.
+Le cœur des grands dieux [les poussa à déchaîner le Déluge] :
+[…] [leur père] Anu,
+[leur conseiller, le guerrier] Enlil,
+[leur porteur de trône] Ninurta,
+[leur inspecteur des canaux] Ennugi.
+Ninshiku-Ea [était lié par serment avec eux],
 {% </library> %}
 
 Les dieux sont introduits par leurs charges — conseiller, porteur de trône,
@@ -155,16 +155,16 @@ l'eau ; on lui dit, en détail, comment construire l'engin qui l'y fera passer.
 
 Dans Gilgamesh, le dieu Ea est lié par le serment de l'assemblée et ne peut
 avertir l'homme en face. Aussi parle-t-il par-dessus le serment, s'adressant à
-la paroi de la hutte de roseaux de l'homme tandis que celui-ci se tient à
+la paroi de la clôture de roseaux de l'homme tandis que celui-ci se tient à
 l'écoute :
 
-> « Hutte de roseaux, hutte de roseaux ! Paroi, paroi !
-> Hutte de roseaux, écoute ! Paroi, prête attention !
-> Homme de Shuruppak, fils d'Ubar-Tutu !
-> Démolis ta maison — construis une barque !
-> Abandonne tes biens — cherche la vie !
-> Rejette tes acquisitions — garde ta vie en vie !
-> Embarque à bord la semence de tous les êtres vivants. »
+> « Clôture de roseaux, clôture de roseaux ! Paroi, paroi !
+> Clôture de roseaux, écoute ! Paroi, [prête attention] !
+> [Homme] de Shuruppak, fils d'Ubar-[Tutu],
+> [démolis] la maison, construis une barque !
+> Laisse là [la richesse, cherche la vie].
+> Dédaigne les biens (?) et [garde] la vie [sauve].
+> [Fais monter] dans la [barque] la semence de tous les êtres vivants. »
 
 Le procédé du « parler à travers la paroi » est davantage qu'une fioriture de
 conteur. Le commentaire interne sur la ligne sumérienne parallèle (C:19)
@@ -181,10 +181,10 @@ tous les êtres vivants » — le minimum reproductif nécessaire pour reconstru
 le tout, et non un couple sentimental d'animaux favoris. À partir de là, les
 instructions babyloniennes se lisent comme un cahier des charges d'ingénierie :
 
-> « La barque que tu construiras —
-> que ses dimensions soient mesurées avec précision ;
-> que sa largeur et sa longueur soient égales.
-> Comme l'apsû, rends sa toiture complète. »
+> « La barque que toi-même tu construiras,
+> [que] ses dimensions soient mesurées ;
+> [que] sa largeur et sa longueur soient égales.
+> Couvre-la d'un toit comme (?) l'Apsû. »
 
 La narration d'Utnapishtim{{ <footnote id="5" /> }} qui suit est l'un des passages les plus
 concrètement techniques de la littérature antique, le tout en unités de mesure
@@ -224,19 +224,18 @@ survécu. Ea lui répond, et il ne plaide pas l'innocence du survivant. Il s'en
 prend à la politique :
 
 {% <library book="gilgamesh-woh" chapter={11} verse={183} verse_end={195} interlinear={true}> %}
-« Toi, sage des dieux, guerrier —
-comment, oh comment, sans prendre conseil, as-tu déchaîné un déluge ?!
-Fais peser la faute sur le fautif ;
-fais peser la transgression sur le transgresseur.
-Cède — qu'il ne soit pas retranché ; retiens-toi — qu'il ne soit pas ébranlé !
-Au lieu de déchaîner un déluge, qu'un lion se lève et diminue le peuple !
-Au lieu de déchaîner un déluge, qu'un loup se lève et diminue le peuple !
-Au lieu de déchaîner un déluge, qu'une famine s'installe et ravage le pays !
-Au lieu de déchaîner un déluge, qu'Erra se lève et ravage le pays ! »
+« Toi, sage des dieux, guerrier,
+comment as-tu pu, sans prendre conseil, déchaîner le Déluge ?
+Fais peser sa faute sur le fautif,
+fais peser [son] offense sur l'offenseur.
+Relâche, pour que cela ne rompe pas ; tends, pour que cela ne […] pas !
+Au lieu que tu déchaînes le Déluge, qu'un lion se lève et [réduise] la population.
+Au lieu que tu déchaînes le Déluge, qu'un loup se lève et [réduise] la population.
+Au lieu que tu déchaînes le Déluge, qu'une famine survienne et […] le pays.
+Au lieu que tu déchaînes le Déluge, qu'Erra se lève et massacre (?) les gens. »
 {% </library> %}
 
-Suivons l'argument réel. *Fais peser la faute sur le fautif* — l'akkadien *bēl
-ḫīṭīti emid ḫīṭa-šu* — est, comme le note le commentaire interne, l'une des plus
+Suivons l'argument réel. *Fais peser sa faute sur le fautif* — l'akkadien *bēl ḫīṭi emid ḫīṭāšu* — est, comme le note le commentaire interne, l'une des plus
 anciennes formulations d'une justice *proportionnée, individualisée* dans la
 littérature proche-orientale — le principe même qu'Ézéchiel énoncera plus tard :
 « l'âme qui pèche, c'est elle qui mourra »
@@ -260,15 +259,13 @@ dépassé ce que ses propres planificateurs avaient prévu. Le déluge effraie l
 dieux qui l'ont appelé :
 
 {% <library book="gilgamesh-woh" chapter={11} verse={114} verse_end={116} interlinear={true}> %}
-Les dieux eux-mêmes eurent peur du déluge ;
-ils reculèrent, ils s'enfuirent vers le ciel d'Anu.
-Les dieux se tapirent comme des chiens, blottis contre le mur extérieur.
+Les dieux prirent peur devant le Déluge ;
+ils reculèrent, ils montèrent au ciel d'Anu.
+Comme des chiens, les dieux gisaient blottis, tapis au-dehors.
 {% </library> %}
 
 La déesse Ishtar — qui avait parlé *en faveur* du déluge à l'assemblée —
-s'effondre et renie son propre vote : « Comment ai-je pu proférer le mal dans
-l'assemblée des dieux — réclamant une bataille pour détruire mon propre
-peuple ! » Des agents exécutant une sentence juste ne se comportent pas ainsi.
+s'effondre et renie son propre vote : « Comment ai-je pu proférer le mal devant les dieux et appeler au combat pour détruire mon peuple ? » Des agents exécutant une sentence juste ne se comportent pas ainsi.
 Ce sont des gens qui ont autorisé une méthode, l'ont vue échapper à leur
 contrôle, et ont reculé devant ce qu'ils avaient déchaîné. Dans le récit
 babylonien, le déluge est une politique que ses propres auteurs regrettaient alors
@@ -375,7 +372,7 @@ ce que l'hébreu retranche autour d'elle est la part révélatrice. Dans Gilgame
 le même moment se lit :
 
 {% <library book="gilgamesh-woh" chapter={11} verse={163} interlinear={true}> %}
-Les dieux s'attroupèrent comme des mouches autour du maître du sacrifice.
+Les dieux se rassemblèrent comme des mouches autour du maître du sacrifice.
 {% </library> %}
 
 Les dieux mésopotamiens *se pressent autour de l'autel comme des mouches* parce
@@ -383,7 +380,7 @@ qu'ils ont jeûné durant les sept jours du déluge — pas d'humains, pas
 d'offrandes, pas de dieux nourris. La Genèse conserve l'odeur et retire la faim.
 La divinité hébraïque est *touchée* par l'arôme mais n'en a pas *besoin* ; le
 motif de la faim divine et l'image des mouches sont supprimés. La même chirurgie
-est pratiquée sur les dieux qui *se tapissaient comme des chiens* : la Genèse n'a
+est pratiquée sur les dieux qui *gisaient blottis comme des chiens* : la Genèse n'a
 aucune scène où la divinité serait terrifiée par son propre déluge, parce que la
 tradition hébraïque a réduit l'assemblée à un agent unique qui n'est jamais hors
 de contrôle. Le comité, le serment liant, l'avertissement-échappatoire qui
@@ -609,7 +606,7 @@ tenue au degré de confiance que ses preuves autorisent — c'est pourquoi elle
 porte l'étiquette *inféré* plutôt que *direct*.
 
 Une deuxième objection : la lecture « proportionnelle » du discours d'Ea est
-anachronique ; *bēl ḫīṭīti emid ḫīṭa-šu* porte sur l'attribution rituelle du
+anachronique ; *bēl ḫīṭi emid ḫīṭāšu* porte sur l'attribution rituelle du
 blâme, non sur une critique politique du châtiment collectif. Il y a là une force
 réelle, et l'érudition sur Ézéchiel 18 débat précisément de l'étendue du principe
 de responsabilité individuelle. Mais même dans l'interprétation la plus
