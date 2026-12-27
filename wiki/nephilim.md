@@ -185,7 +185,7 @@ A third tradition, rooted in the rabbinic period, takes the *benei ha-Elohim* as
 
 | Reading | *benei ha-Elohim* | Nephilim | Principal carriers | Chief strength | Chief difficulty |
 |---|---|---|---|---|---|
-| Angelic | Heavenly beings | Hybrid offspring of angels and women | LXX, 1 Enoch, Jubilees, Qumran, Philo, Josephus, Jude / 2 Peter, ante-Nicene fathers | Matches the phrase's usage everywhere else in the Hebrew Bible | Requires heavenly beings capable of biological fatherhood |
+| Angelic | Heavenly beings | Hybrid offspring of angels and women | LXX, 1 Enoch, {% <wiki slug="book-of-jubilees"> %}Jubilees{% </wiki> %}, Qumran, Philo, Josephus, Jude / 2 Peter, ante-Nicene fathers | Matches the phrase's usage everywhere else in the Hebrew Bible | Requires heavenly beings capable of biological fatherhood |
 | Sethite | The line of Seth | Issue of Sethite–Cainite intermarriage | Julius Africanus, Augustine, medieval and Reformation Christendom | Fits the junction of the Genesis 4–5 genealogies | Reads *ha-adam* in two senses; Seth/Cain supplied from outside the text |
 | Dynastic | Kings, judges, nobles | Warrior-kings of the heroic age | Targum Onqelos, rabbinic tradition, Kline | Matches ancient Near Eastern royal "son of god" idiom | The Hebrew Bible's own usage of the phrase points at the divine assembly |
 

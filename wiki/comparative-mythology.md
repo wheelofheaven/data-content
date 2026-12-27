@@ -160,7 +160,7 @@ shares:
   Mesoamerican suns — preserve the precessional structure of the Elohim's work,
   which the corpus organizes as its twelve [World Age](../world-age/) framework.
 - **The theomachy, or war among the gods** — the Titanomachy, the deva–asura
-  wars, the Hittite Kumarbi cycle — preserves political conflict inside the
+  wars, the Hittite {% <wiki slug="kumarbi-cycle"> %}Kumarbi cycle{% </wiki> %} — preserves political conflict inside the
   Elohim. Here the canon keeps two figures firmly apart: [Lucifer](../lucifer/),
   the exiled faction (the [Serpent](../serpent/) of the Eden disclosure) who
   wanted humanity told the truth and empowered, and [Satan](../satan/), leader of

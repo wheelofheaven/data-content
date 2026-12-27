@@ -50,7 +50,7 @@ rows = [
 
 The **Book of Enoch** — cited by scholars as **1 Enoch** to distinguish it from
 the later 2 and 3 Enoch — is a composite Second Temple Jewish apocalyptic work
-attributed to the antediluvian patriarch **Enoch**, the seventh figure of the
+attributed to the antediluvian patriarch {% <wiki slug="enoch"> %}Enoch{% </wiki> %}, the seventh figure of the
 Genesis 5 genealogy, of whom the text says "he was not, for Elohim took him."
 It is less a single book than a small library: five once-independent booklets
 bound under one patriarch's name, composed in Aramaic and Hebrew between roughly

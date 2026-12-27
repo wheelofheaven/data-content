@@ -110,7 +110,7 @@ The text of the ascension is brief and operationally explicit:
 
 The Hebrew terms are operationally specific: *rekhev ʾesh* ("chariot of fire") and *susei ʾesh* ("horses of fire"), with the verb of separation (*wayyafrīdu*, "and they parted them") and the verb of ascent (*wayyaʿal Eliyyahu ba-sʿarah ha-shamayim*, "and Elijah went up by a whirlwind to the heavens"). Elisha receives the falling mantle of Elijah and uses it to part the Jordan in turn, demonstrating that the requested double portion has been transferred.
 
-The translation in the chariot of fire is, alongside the Enoch translation in Genesis 5:24, one of only two narratives in the Hebrew Bible in which a human figure is described as being taken up into the heavens without experiencing death. The narrative is theologically foundational for the subsequent Jewish and Christian apocalyptic traditions and is operationally one of the most specific aerial-craft accounts in the Hebrew Bible.
+The translation in the chariot of fire is, alongside the {% <wiki slug="enoch"> %}Enoch{% </wiki> %} translation in Genesis 5:24, one of only two narratives in the Hebrew Bible in which a human figure is described as being taken up into the heavens without experiencing death. The narrative is theologically foundational for the subsequent Jewish and Christian apocalyptic traditions and is operationally one of the most specific aerial-craft accounts in the Hebrew Bible.
 
 ### The return prophecy and post-biblical tradition
 

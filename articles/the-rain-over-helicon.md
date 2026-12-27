@@ -67,7 +67,7 @@ Bronze Age strata beneath Homer. [*The East Face of
 Homer*](/articles/the-east-face-of-homer/) followed one trench toward
 Mesopotamia and asked what literary borrowing can prove. The present article
 audits the instrument used in both excavations. West's case is often reduced
-to two arresting comparisons — Hesiod with the Hurrian *Song of Kumarbi*,
+to two arresting comparisons — Hesiod with the Hurrian {% <wiki slug="kumarbi-cycle"> %}*Song of Kumarbi*{% </wiki> %},
 Homer with *Gilgamesh* — or to a slogan in which Greece simply copied the
 East. Neither reduction does justice to the book.
 

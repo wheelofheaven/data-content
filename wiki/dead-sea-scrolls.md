@@ -100,7 +100,7 @@ the Community Rule (1QS), the War Scroll (1QM), the Thanksgiving Hymns, and the
 *pesharim*, commentaries that read old prophecy as coded dispatches about the
 commentator's own last generation. Third, the **para-biblical literature** —
 retellings, expansions, and apocalypses that stand outside the later canon:
-Jubilees, the Genesis Apocryphon, the Aramaic Enoch literature, and the *Book of
+{% <wiki slug="book-of-jubilees"> %}Jubilees{% </wiki> %}, the Genesis Apocryphon, the Aramaic Enoch literature, and the *Book of
 Giants*.
 
 A point the caves settled is that the scriptural canon was not yet closed. Books
