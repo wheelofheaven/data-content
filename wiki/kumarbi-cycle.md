@@ -255,7 +255,7 @@ The Sun-god sees the pillar in the sea and brings the news.
 He is so troubled that he refuses chair, food and cup.
 The Storm-god, his brother Tashmishu and Ishtar climb Mount Hazzi, on the coast south of the Orontes, and look.
 
-> “[And](?) the Storm-god sat down on the ground, and for him tears flow [forth] like canals.”
+> “\[And\](?) the Storm-god sat down on the ground, and for him tears flow [forth] like canals.”
 > ({% <libref book="song-of-ullikummi-woh" chapter={2}> %}Ullikummi II i 29–30{% </libref> %})
 
 Ishtar takes her instruments to the shore and sings.
@@ -283,7 +283,7 @@ Ea tells Upelluri that he does not know what is growing on him, and the giant re
 Ea turns the giant's shoulder, sees the stone, and finds the remedy.
 He calls the oldest gods to open the sealed storehouses of the forefathers:
 
-> “And the former stone-saws let them put [forth], with which heaven and earth they cut apart. [And](?) Ullikummi, the basalt(?), under (his) feet [we saw](?) off.”
+> “And the former stone-saws let them put [forth], with which heaven and earth they cut apart. \[And\](?) Ullikummi, the basalt(?), under (his) feet \[we saw\](?) off.”
 > ({% <libref book="song-of-ullikummi-woh" chapter={3}> %}Ullikummi III iii 52–54{% </libref> %})
 
 The gods take heart, and the Storm-god fights again.
