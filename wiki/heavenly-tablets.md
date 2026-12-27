@@ -25,9 +25,9 @@ see_also = [
     { title = "Apocalypse", path = "/wiki/apocalypse/", description = "The kind of writing in which heavenly books are opened." },
 ]
 references = [
-    { id = "book-of-jubilees", locator = "Jubilees 1:29; 3:10, 31; 4:5, 32; 5:13–14; 6:17–35", note = "Quoted from the project's own translation of a 15th-century Ge'ez manuscript. Provisional." },
-    { id = "charles-apocrypha-pseudepigrapha", locator = "vol. 2, Jubilees 15–50", note = "R. H. Charles's translation of 1913, for the chapters the project has not translated." },
-    { id = "1-enoch-the-book-of-the-watchers-book-of-parables-astronomical-book", locator = "1 Enoch 81:1–2", note = "The project's own translation of the Ge'ez manuscript Gunda Gunde 151." },
+    { id = "book-of-jubilees", locator = "Jubilees 1:29; 3:10, 31; 4:5, 32; 5:13–14; 6:17–35", note = "Quoted from the Wheel of Heaven translation of a 15th-century Ge'ez manuscript. Provisional." },
+    { id = "charles-apocrypha-pseudepigrapha", locator = "vol. 2, Jubilees 15–50", note = "R. H. Charles's translation of 1913, for the remaining chapters." },
+    { id = "1-enoch-the-book-of-the-watchers-book-of-parables-astronomical-book", locator = "1 Enoch 81:1–2", note = "Wheel of Heaven translation of the Ge'ez manuscript Gunda Gunde 151." },
     { id = "book-of-enoch", locator = "1 Enoch 47:3; 93:2; 103:2; 106:19", note = "R. H. Charles's translation of 1917." },
     { title = "Heavenly Tablets and the Book of Life, Journal of the Ancient Near Eastern Society 5", author = "Shalom M. Paul", date = "1973", locator = "pp. 345–353", note = "Read directly. The basic collection of Mesopotamian, biblical and later Jewish evidence." },
     { title = "From a Movement of Dissent to a Distinct Form of Judaism: The Heavenly Tablets in Jubilees as the Foundation of a Competing Halakah, in Enoch and the Mosaic Torah", author = "Gabriele Boccaccini", date = "2009", locator = "pp. 193–210", note = "Read directly in the Hungarian translation of 2015 (Studia Biblica Athanasiana 16, pp. 77–94)." },
@@ -37,11 +37,11 @@ references = [
     { title = "The Qumran Jubilees Manuscripts as Evidence for the Literary Growth of the Book, Revue de Qumrân 26/104", author = "Eibert Tigchelaar", date = "2014", note = "Read directly, in the author's version." },
     { id = "on-the-origin-of-watchers-a-comparative-study-of-the-antediluvian-wisdom-in-meso", locator = "pp. 277–320", note = "Read directly. Compares the Tablet of Destinies with the heavenly tablets." },
     { title = "The Enoch-Metatron Tradition (Texts and Studies in Ancient Judaism 107), chapter 2", author = "Andrei A. Orlov", date = "2005", note = "Read directly." },
-    { id = "enuma-elish", locator = "Tablets I 157; IV 121–122", note = "The project's own translation." },
-    { title = "Exodus 25:40; 32:32; Psalm 69:28; 139:16; Daniel 7:10; 10:21; Revelation 20:12", url = "/library/exodus/", note = "Daniel, Psalm 139 and Exodus 25 from the project's own translations; the other passages from the American Standard Version." },
-    { title = "Qur'an 85:21–22", url = "/library/quran/", note = "Arabic text; plain rendering for this entry." },
-    { title = "Extraterrestrials Took Me to Their Planet", author = "Raël", url = "/library/extraterrestrials-took-me-to-their-planet/", locator = "2:98–99; 2:106–108; 2:113; 3:69", note = "The dictated Messages on the computers that record human lives." },
-    { title = "Let's Welcome the Extraterrestrials", author = "Raël", url = "/library/lets-welcome-the-extraterrestrials/", locator = "1:34", note = "Raël's own commentary." },
+    { id = "enuma-elish", locator = "Tablets I 157; IV 121–122", note = "Wheel of Heaven translation." },
+    { title = "Exodus 25:40; 32:32; Psalm 69:28; 139:16; Daniel 7:10; 10:21; Revelation 20:12", url = "/library/exodus/", note = "Daniel, Psalm 139 and Exodus 25 from the Wheel of Heaven translations; the other passages from the American Standard Version." },
+    { title = "Qur'an 85:21–22", url = "/library/quran/", note = "Arabic text; plain rendering." },
+    { title = "Extraterrestrials Took Me to Their Planet", author = "Raël", url = "/library/extraterrestrials-took-me-to-their-planet/", locator = "2:98–99; 2:106–108; 3:69", note = "The dictated Messages on the computers that record human lives." },
+    { title = "Let's Welcome the Extraterrestrials", author = "Raël", url = "/library/lets-welcome-the-extraterrestrials/", locator = "2:154", note = "Chapter 2, words attributed to the Elohim." },
 ]
 
 [extra.infobox]
@@ -53,39 +53,29 @@ rows = [
     ["older_parallels", "Mesopotamian tablet of destinies (*ṭuppi šīmāti*), tablet of life, tablets of good and bad deeds"],
     ["biblical_relatives", "The book of the living; the book of remembrance; 'the writing of truth' (Daniel 10:21)"],
     ["later_relatives", "Book of Life; the three books of the Jewish New Year; the preserved tablet of the Qur'an"],
-    ["in_the_raelian_books", "The tablets are unnamed; the Messages describe computers that record each human life"],
 ]
 +++
 
-The **heavenly tablets** are writings kept in heaven.
-They appear in Jewish books of the last centuries BCE, above all in the {% <wiki slug="book-of-jubilees"> %}Book of Jubilees{% </wiki> %} and in {% <wiki slug="book-of-enoch"> %}1 Enoch{% </wiki> %}.
-Angels write on them and read from them, and a few chosen humans are allowed to read them or hear them read: {% <wiki slug="enoch"> %}Enoch{% </wiki> %}, Jacob and {% <wiki slug="moses"> %}Moses{% </wiki> %}.
+The **heavenly tablets** are records kept in heaven in Jewish literature of the Second Temple period, above all in the {% <wiki slug="book-of-jubilees"> %}Book of Jubilees{% </wiki> %} and {% <wiki slug="book-of-enoch"> %}1 Enoch{% </wiki> %}.
+They contain laws, a calendar, the course of history and the deeds of human beings.
+Angels write and read them, and a few chosen humans, among them {% <wiki slug="enoch"> %}Enoch{% </wiki> %}, Jacob and {% <wiki slug="moses"> %}Moses{% </wiki> %}, are allowed to learn what they say.
 
-Four kinds of writing stand on them.
-There are laws, which were valid in heaven before they were given on earth.
-There is a calendar.
-There is the history of the world, including the part that has not yet happened.
-And there is an account of persons, who are entered as friends of God or as enemies, with their deeds.
+The idea has older parallels in Mesopotamia, where gods held a Tablet of Destinies and kings prayed to have a long life written down for them, and in the heavenly books of the Hebrew Bible.
+Related ideas appear later in the Jewish New Year, in the Book of Life of the New Testament and in the “preserved tablet” of the Qur'an.
+Scholars have studied the tablets mainly for what they show about the authority of Jubilees beside the Torah.
 
-The idea is much older than these books.
-Mesopotamian gods held a tablet of destinies, and Babylonian kings prayed to have a long life written down for them.
-It also lived on: in the Jewish New Year, when the coming year is said to be written; in the Book of Life of the Christian Apocalypse; and in the “preserved tablet” of the Qur'an.
+## Terminology
 
-This entry collects the passages, sets them beside their older and younger relatives, and describes how scholars explain them.
-
-## Name and terms
-
-The Ge'ez phrase in Jubilees and 1 Enoch is *ṣellāta samāy*, “tablets of heaven”, in Ge'ez, the classical language of Ethiopia.
-*Ṣellē* is also the word for the stone tablets of Moses, so a reader of the Ethiopic Bible hears the two together: tablets above, tablets below.
+In Ge'ez, the classical language of Ethiopia, the phrase in Jubilees and 1 Enoch is *ṣellāta samāy*, “tablets of heaven”.
+*Ṣellē* is also the word for the stone tablets of Moses, so the two are linked in Ethiopic.
 The books were composed in Hebrew (Jubilees) and Aramaic (1 Enoch).
 The Hebrew word for a writing tablet, *luaḥ*, plural *luḥot*, is likewise the word used for the tablets of the Ten Commandments.
 
 A **tablet** in the ancient Near East is above all a legal and administrative object.
 Contracts, debts, treaties and court decisions were written on tablets, in clay in Mesopotamia and on wood or stone elsewhere.
-What stands on a tablet is settled.
-The phrase carries that sense: a thing written on the heavenly tablets is decided and on file.
+The phrase therefore suggests something fixed and officially recorded.
 
-Several neighbouring terms need to be kept apart:
+Several related terms are distinguished:
 
 | Term | What it records |
 |---|---|
@@ -95,11 +85,11 @@ Several neighbouring terms need to be kept apart:
 | Tablet of Destinies (Mesopotamia) | The decrees that hold the world in order; whoever has it rules |
 | Tablets of the law | The commandments given to Moses, on stone |
 
-## The tablets in Jubilees
+## In Jubilees
 
-Jubilees refers to the tablets more often than any other ancient book, some two dozen times.{{ <cite id="book-of-jubilees" text="[1]" title="Jubilees 3–6, the project's translation" /> }}
+Jubilees refers to the tablets more often than any other ancient book, some two dozen times (see the list below).{{ <cite id="charles-apocrypha-pseudepigrapha" text="[2]" title="Jubilees 15–50" /> }}
 Its whole contents are presented as a reading from them.
-In the first chapter the angel of the presence takes “the tablets of the division of the years: from creation, for the law and for the testimony” ({% <libref book="jubilees-woh" chapter={1} verse={29}> %}Jubilees 1:29{% </libref> %}) and dictates to Moses.
+In the first chapter the angel of the presence takes “the tablets of the division of the years: from creation, for the law and for the testimony” ({% <libref book="jubilees-woh" chapter={1} verse={29}> %}Jubilees 1:29{% </libref> %}) and dictates to Moses.{{ <cite id="book-of-jubilees" text="[1]" title="Jubilees 1:29" /> }}
 
 ### Laws
 
@@ -123,7 +113,7 @@ After the death of Cain, crushed by the stones of his own house:
 These laws were kept by people who lived long before Sinai.
 The author wants to show that the commandments belong to the order of creation, that angels observe some of them too, and that Moses received what had always been in force.
 
-### A calendar
+### Calendar
 
 The four quarters of the year are inscribed as well:
 
@@ -134,18 +124,18 @@ The angel adds where his own knowledge comes from: “and not from my own heart;
 
 ### Judgment
 
-One passage makes the tablets a book of justice for all creatures:
+One passage extends the tablets to the judgment of all creatures:
 
 > “And the judgment of them all was ordained and written on the heavenly tablets, and there is no injustice.”
 > ({% <libref book="jubilees-woh" chapter={5} verse={13}> %}Jubilees 5:13{% </libref> %})
 
-Mercy is written there as well.
+The passage also speaks of mercy.
 If the children of Israel turn back, God “will forgive them their transgressions”, and he shows mercy “once a year” to all who turn from their error ({% <libref book="jubilees-woh" chapter={5} verse={17}> %}5:17–18{% </libref> %}).
 This is the Day of Atonement.
 
 ### Persons
 
-In the later chapters names are entered.
+Individuals are also recorded.
 Abraham bears the loss of Sarah patiently, and “was recorded on the heavenly tablets as the friend of” God ({% <libref book="book-of-jubilees" chapter={19}> %}Jubilees 19:9{% </libref> %}).{{ <cite id="charles-apocrypha-pseudepigrapha" text="[2]" title="Jubilees 19:9" /> }}
 Levi is recorded there as a friend and a righteous man ({% <libref book="book-of-jubilees" chapter={30}> %}30:20{% </libref> %}).
 For those who break the covenant the entry changes:
@@ -153,7 +143,7 @@ For those who break the covenant the entry changes:
 > “… they will be recorded on the heavenly tablets as adversaries, and they will be destroyed out of the book of life …”
 > ({% <libref book="book-of-jubilees" chapter={30}> %}Jubilees 30:22{% </libref> %}, Charles)
 
-Here the tablets and the book of life appear side by side in one sentence, as two registers of the same office.
+Here the tablets and the book of life appear side by side.
 
 ### The future
 
@@ -166,12 +156,12 @@ Jacob is afraid that he will forget it.
 The angel promises to bring it back to his mind, and Jacob wakes and writes everything down.
 The text says “seven tablets” brought down from heaven; whether these are the heavenly tablets themselves or copies is left open.
 
-### A list of the passages
+### List of passages
 
 | Jubilees | What is on the tablets |
 |---|---|
 | 3:10 | Purification after childbirth |
-| 3:31 | Covering the body (the project's manuscript has only “the tablets”) |
+| 3:31 | Covering the body (one manuscript has only “the tablets”) |
 | 4:5; 4:32 | Curse on the violent; death of the murderer by his own means |
 | 5:13–18 | Judgment of all creatures; yearly mercy for Israel |
 | 6:17; 6:29–35 | Feast of Weeks; the quarters and days of the year |
@@ -192,7 +182,7 @@ The text says “seven tablets” brought down from heaven; whether these are th
 
 Two more passages speak of books in heaven without the word “tablet”: the adulterer's sin is recorded in “the eternal books” (39:6), and whoever plots against his brother is struck from the book of life (36:10).
 
-## The tablets in 1 Enoch
+## In 1 Enoch
 
 In 1 Enoch the tablets contain history and human deeds, with little law.
 Near the end of the Astronomical Book, in a chapter that many scholars regard as a later addition, the angel, presumably Uriel, says:
@@ -200,7 +190,7 @@ Near the end of the Astronomical Book, in a chapter that many scholars regard as
 > “Look, Enoch, at this tablet of heaven, and read what is written on them, and know everything, each one. And I looked at the tablet of heaven, and read all that is written, and knew everything. And I read the book: all the works of human beings, and all the children of men, those of flesh, who are on the earth, until the generation of eternity.”
 > ({% <libref book="book-of-enoch-woh" chapter={81} verse={1}> %}1 Enoch 81:1–2{% </libref> %})
 
-The manuscript moves between singular and plural, “this tablet” and “them”, in every copy that the project compared.{{ <cite id="1-enoch-the-book-of-the-watchers-book-of-parables-astronomical-book" text="[3]" title="1 Enoch 81:1, with the note" /> }}
+The text moves between the singular “this tablet” and the plural “them” in every manuscript compared for the translation.{{ <cite id="1-enoch-the-book-of-the-watchers-book-of-parables-astronomical-book" text="[3]" title="1 Enoch 81:1, with the note" /> }}
 
 Three passages in the later chapters use the tablets as a source of authority:
 
@@ -213,10 +203,10 @@ The *Book of Parables* has the judgment scene in which “the books of the livin
 The emphasis differs between the two books.
 In Jubilees law predominates; in 1 Enoch, history and reward.
 
-At Qumran other writings share the idea.
+The idea also appears in other texts from Qumran.
 The *Ages of Creation* (4Q180) says that the order of the ages is engraved on tablets, which Paul takes to be the heavenly ones, and the *Thanksgiving Hymns* speak of all things being engraved before God with a “stylus of remembrance”.{{ <cite id="5" text="[5]" title="Paul, 'Heavenly Tablets', on the Qumran evidence" /> }}
 
-## Older relatives: Mesopotamia
+## Mesopotamian parallels
 
 ### The Tablet of Destinies
 
@@ -230,14 +220,12 @@ When Marduk has defeated them:
 In the myth of Anzu a monstrous bird steals the tablet from Enlil, and the order of the world stops until a god wins it back.
 
 The Estonian Assyriologist Amar Annus, following Daphna Arbel, a scholar of early Jewish mysticism, compares this tablet with the heavenly tablets and with the curtain of heaven in *3 Enoch*, on which the divine secrets are written.{{ <cite id="on-the-origin-of-watchers-a-comparative-study-of-the-antediluvian-wisdom-in-meso" text="[11]" title="Annus, 'On the Origin of Watchers', citing Arbel 2006" /> }}
-The likeness lies in the content, the fixed order of the world in writing.
-The difference lies in the use.
-The Mesopotamian tablet is an instrument of rule that can be stolen.
-The Jewish tablets are read out and never change hands; nobody becomes king by holding them.
+Both contain the fixed order of the world in writing.
+The Mesopotamian tablet, however, is an instrument of rule that can be stolen, while the Jewish tablets are read out and never change hands.
 
 ### Tablets of life and of deeds
 
-A closer relative was described in 1973 by the biblical scholar Shalom M. Paul.{{ <cite id="5" text="[5]" title="Paul, 'Heavenly Tablets', pp. 345–346" /> }}
+A closer parallel was described in 1973 by the biblical scholar Shalom M. Paul.{{ <cite id="5" text="[5]" title="Paul, 'Heavenly Tablets', pp. 345–346" /> }}
 Already in Sumerian hymns a deity holds a “tablet of life”.
 In the first millennium BCE Nabu, the divine scribe, keeps the records.
 Kings asked him for a favourable entry.
@@ -248,9 +236,9 @@ Ritual texts also mention a “tablet of his misdeeds” and a “tablet of his 
 Paul concludes that the Bible and later Judaism inherited a common Near Eastern idea.
 In a note he calls Enoch the “latter-day counterpart of Nabu, the heavenly scribe”.{{ <cite id="5" text="[5]" title="Paul, p. 349, note 28" /> }}
 
-## Relatives in the Hebrew Bible
+## In the Hebrew Bible
 
-The phrase “heavenly tablets” does not occur in the Hebrew Bible, but a register in heaven does.
+The phrase “heavenly tablets” does not occur in the Hebrew Bible, which does mention heavenly books and registers:
 
 - Moses, asking pardon for the golden calf: “blot me, I pray thee, out of thy book which thou hast written” ({% <libref book="exodus" chapter={32} verse={32}> %}Exodus 32:32{% </libref> %}).
 - A psalm against enemies: “Let them be blotted out of the book of life” ({% <libref book="psalms" chapter={69} verse={28}> %}Psalm 69:28{% </libref> %}).
@@ -263,134 +251,58 @@ The phrase “heavenly tablets” does not occur in the Hebrew Bible, but a regi
 Exodus adds the idea of a heavenly original.
 Moses is to build the {% <wiki slug="tabernacle"> %}Tabernacle{% </wiki> %} after a pattern: “see, and make them after their pattern, which you are being shown on the mountain” ({% <libref book="exodus-woh" chapter={25} verse={40}> %}Exodus 25:40{% </libref> %}).
 Jubilees applies to the law what Exodus says of the sanctuary.
-Both have a model above and a copy below.
 
-## How scholars explain the tablets
+## Scholarly interpretation
 
-**More than a heavenly Torah.**
 Florentino García Martínez, a Spanish specialist in the Dead Sea Scrolls, made the fundamental study of the tablets in Jubilees.
 He showed that they do several jobs.
 In some passages they are the original of the Torah, in others a register of good and evil or a book of destiny.
 Most often they supply new rules, or new forms of old rules, that the Torah of Moses does not contain.
 In that function they resemble the Oral Torah of the rabbis, the body of interpretation said to have been given at Sinai beside the written text.{{ <cite id="7" text="[7]" title="García Martínez 1997, in Boccaccini" /> }}
 
-**The limits of that comparison.**
 Martha Himmelfarb, Hindy Najman and Gabriele Boccaccini accept his survey and stress a difference.
 The Oral Torah upholds the unique rank of the Torah of Moses.
 The tablets make it one copy among several.{{ <cite id="6" text="[6]" title="Boccaccini 2009, section 1" /> }}
 
-**A strategy of authority.**
 Najman points out that the tablets were handed to Enoch, Noah and the patriarchs long before Sinai.
 The appeal to them therefore uses the authority of Moses and lowers it at the same time: he is one of several heroes charged with copying.{{ <cite id="8" text="[8]" title="Najman 1999, in Boccaccini" /> }}
 
-**The foundation of a movement.**
-Boccaccini draws the historical consequence.
+Boccaccini places the idea in the history of Jewish movements.
 If the Torah is one copy of a larger heavenly text, a group with access to that text can correct its opponents without rejecting Moses.
 The tablets gave a dissenting priestly circle a law of its own.{{ <cite id="6" text="[6]" title="Boccaccini 2009" /> }}
 
-**A later layer.**
-James Kugel separates twenty-nine passages, many of them about the tablets, and ascribes them to a second writer who believed that all laws and events had been written down long before.{{ <cite id="9" text="[9]" title="Kugel 2009, from the published abstract" /> }}
+James Kugel separates twenty-nine passages, many of them about the tablets, and ascribes them to a second writer who believed that all laws and events had been written down long before.{{ <cite id="9" text="[9]" title="Kugel 2009" /> }}
 Tigchelaar, who examined the copies from Qumran, finds signs of gradual rewriting and none that single out one interpolator.
 Two endings that seem to be missing in Qumran copies, those of 1:29 and of chapter 23 (verse 32), both stand in passages about the tablets.{{ <cite id="10" text="[10]" title="Tigchelaar, section 6" /> }}
 
-**A symbol of the scribe.**
 In the Enoch books, Andrei Orlov points out, the tablet ties together three of the hero's roles: he knows secrets, he writes, and he mediates between heaven and earth.{{ <cite id="12" text="[12]" title="Orlov, ch. 2" /> }}
 
-## Later history
+## Later traditions
 
-**The New Year in Judaism.**
+### Judaism
+
 A saying in the Babylonian Talmud (Rosh Hashanah 16b) has three books opened on New Year's Day: one for the wholly righteous, one for the wholly wicked, one for those in between.
 The first two groups are inscribed at once, for life or for death; the third is suspended until the Day of Atonement.
 The prayers of these days still ask to be written in the book of life.
 Paul compares the Babylonian New Year, when the gods met to fix the destinies of the year.{{ <cite id="5" text="[5]" title="Paul, pp. 350–351" /> }}
 
-**Christianity.**
-In the Apocalypse of John the dead stand before the throne: “and books were opened: and another book was opened, which is [the book] of life: and the dead were judged out of the things which were written in the books, according to their works” ({% <libref book="revelation" chapter={20} verse={12}> %}Revelation 20:12{% </libref> %}).
-The two kinds of record, names and deeds, are both present.
+### Christianity
 
-**Islam.**
+In the Apocalypse of John the dead stand before the throne: “and books were opened: and another book was opened, which is [the book] of life: and the dead were judged out of the things which were written in the books, according to their works” ({% <libref book="revelation" chapter={20} verse={12}> %}Revelation 20:12{% </libref> %}).
+
+### Islam
+
 The Qur'an calls itself a glorious recitation “in a preserved tablet” ({% <libref book="quran" chapter={85} verse={22}> %}Qur'an 85:21–22{% </libref> %}), using the word *lawḥ*, the Arabic relative of Hebrew *luaḥ*.
 Later theology described this tablet as the text on which everything that will happen was written before creation.{{ <cite id="15" text="[15]" title="Qur'an 85:21–22" /> }}
 It also knows angels who write down each person's deeds.
 
-## In the Wheel of Heaven reading
+## In Wheel of Heaven
 
-### What the Raëlian books say
+The Raëlian books do not mention the heavenly tablets.
+They do describe a record of every human life, kept by computers of the Elohim: a “mark is attributed to each one in function of his actions during his life” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={98}> %}*Extraterrestrials Took Me to Their Planet* 2:98{% </libref> %}), and the assessment decides who is recreated after death ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={99}> %}2:99{% </libref> %}).{{ <cite id="16" text="[16]" title="Extraterrestrials Took Me to Their Planet 2:98–99; 3:69" /> }}
+A later book speaks of “our huge computer, which follows all people from conception to death” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={154}> %}*Let's Welcome the Extraterrestrials* 2:154{% </libref> %}).{{ <cite id="17" text="[17]" title="Let's Welcome the Extraterrestrials 2:154" /> }}
+This resembles the register of deeds in Jubilees and 1 Enoch.
+It has no counterpart to the laws, the calendar or the fixed history on the tablets.
+The likeness may also come from the older scriptures, which the Raëlian books quote on the subject of judgment ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={106}> %}2:106–108{% </libref> %}).
 
-The heavenly tablets are not named in the Raëlian books.
-The dictated Messages do describe, in their own terms, a record of every human life.
-In the second Message the guide tells Raël:
-
-> “All men, we observe them. Immense computers ensure a permanent surveillance of all the men living on the Earth. A mark is attributed to each one in function of his actions during his life, according to whether he has walked towards love and truth, or towards hate and obscurantism.”
-> ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={98}> %}*Extraterrestrials Took Me to Their Planet* 2:98{% </libref> %})
-
-A later passage speaks of a computer for each person,
-
-> “… which notes and will make the assessment of his actions at the end of his life …”
-> ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={69}> %}*Extraterrestrials Took Me to Their Planet* 3:69{% </libref> %})
-
-and of information “that will serve for the judgment”.
-The assessment has three outcomes ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={99}> %}2:99{% </libref> %}).
-Those who walked in the good direction are entitled to eternity on the planet of the Eternals.
-Those who “did nothing positive are not recreated”.
-Those who were particularly negative are recreated from a preserved cell, to be judged and punished.{{ <cite id="16" text="[16]" title="Extraterrestrials Took Me to Their Planet 2:98–99; 2:113; 3:69" /> }}
-Raël repeats the point in his own commentary in the third book.{{ <cite id="17" text="[17]" title="Let's Welcome the Extraterrestrials 1:34" /> }}
-
-{% <claim type="framework" id="woh-claim-0029"> %}Wheel of Heaven reads the biblical language of resurrection and judgment as memory, or anticipation, of scientific recreation from preserved cells{% </claim> %}.
-
-### Two records of a life
-
-The accepted reading covers resurrection and judgment.
-It does not yet mention the tablets.
-The passages nevertheless invite comparison, and the comparison can be stated exactly.
-
-| | The tablets and books | The Messages |
-|---|---|---|
-| Who is recorded | Every person, “until the generation of eternity” (1 Enoch 81:2) | Every person living on Earth |
-| Who keeps the record | Angels; Enoch in Eden | The Elohim, through computers |
-| What is recorded | Deeds, good and bad | Actions during life, given a mark for love and truth or for hate and obscurantism |
-| When it is used | The day of judgment | The assessment at the end of life |
-| What follows | Life, or being “destroyed out of the book of life” | Eternal life; no recreation; or recreation for judgment and punishment |
-| Other contents | Laws, calendar, future events | None of these |
-
-The common part is the account of deeds and its use in a judgment.
-The last row marks the limit.
-A computer that observes lives has nothing to say about the law of tithes or the date of the Feast of Weeks, and these make up most of the tablets in Jubilees.
-A record of what people *have* done is also a different thing from a book in which the future is already written.
-
-If the comparison holds, it holds for one of the four kinds of writing, the register of persons.
-Whether Wheel of Heaven should adopt it as a reading of its own is an open question, listed below.
-
-### Where the readings part
-
-A historian assumes that people picture heaven after the institutions they know.
-Kings kept archives, temples kept accounts, courts opened files; so the gods were given scribes and tablets.
-On this premise the tablets are the bureaucracy of the ancient Near East, written on the sky.
-
-Wheel of Heaven assumes that some of these pictures go back to beings who did possess knowledge and means of recording beyond those of their human contemporaries.
-On this premise a scribe who tried to describe a vast stored record would have had one word for it, a tablet.
-The first premise needs nothing beyond known institutions.
-The second rests on the Messages.
-
-## Alternatives and critical views
-
-- **Office practice projected upward.** The Mesopotamian evidence shows the image growing with the scribal state. The prayers to Nabu ask for the same things that petitioners asked of a royal secretary.
-- **A device of argument.** In Jubilees the tablets appear exactly where the author's rule departs from the Torah or from common practice. This suits a writer in a dispute.
-- **Hindsight in the comparison with computers.** Each age compares heaven with its best technology for storing information. The Message of 1975 speaks of computers as Jubilees speaks of tablets. On this view the comparison shows how people imagine complete knowledge.
-- **Dependence.** The Messages know the older scriptures. The passage on the computers is followed by a quotation from the Qur'an on the day when people must render account ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={106}> %}2:106–108{% </libref> %}), and the first Message comments on the judgment in Daniel 12 ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={217}> %}3:217–220{% </libref> %}). A critic can explain the likeness by the influence of those scriptures on the later text.
-- **Fate and freedom.** If everything is written beforehand, judgment by deeds seems unjust. Ancient authors felt the difficulty; the rabbis answered that all is foreseen and freedom is given (Mishnah, Avot 3). The Messages have no such problem, since their record follows the acts.
-
-## Open questions
-
-1. **Should Wheel of Heaven read the register of deeds as an ancient picture of the record described in the Messages?** The present claim on scientific immortality covers judgment and resurrection, but does not name the tablets. A decision and a claim record would be needed.
-2. Did the authors of Jubilees think of one set of tablets or of several?
-3. How did the image pass from Babylonian prayers to Jewish scribes? The exile in Babylon is the usual answer; a direct textual link has not been found.
-4. Were the tablet passages in the first edition of Jubilees?
-
-## How this entry was made
-
-The passages from Jubilees 1–12, 1 Enoch 81, Enūma eliš, Daniel, Exodus 25 and Psalm 139 were quoted from the project's own translations and checked against them.
-For Jubilees 13–50 and the later chapters of 1 Enoch the entry uses Charles.
-Paul, Annus, Orlov and Tigchelaar were read directly, Boccaccini in a Hungarian translation.
-García Martínez, Himmelfarb and Najman are cited through Boccaccini, and Arbel through Annus.
-Kugel's article is known to us from its abstract.
+{% <claim type="framework" id="woh-claim-0029"> %}More generally, Wheel of Heaven reads the biblical language of resurrection and judgment as memory, or anticipation, of scientific recreation from preserved cells{% </claim> %}.
