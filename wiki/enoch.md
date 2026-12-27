@@ -148,7 +148,7 @@ The {% <wiki slug="sumerian-king-list"> %}Sumerian King List{% </wiki> %} calls 
 > ({% <libref book="sumerian-king-list-woh" chapter={1}> %}Sumerian King List, lines 26–27{% </libref> %}; Zimbir is the Sumerian name of Sippar)
 
 He is the seventh king in this version of the list.{{ <cite id="9" text="[9]" title="Sumerian King List, lines 1–29" /> }}
-Berossus, a Babylonian priest who wrote a history in Greek in the early third century BCE, has him under Greek forms of the same name, Euedorachos or Edoranchus, again seventh of ten, but as a king from Pantibiblon and without a link to Sippar.{{ <cite id="10" text="[10]" title="Berossus, the Armenian king list" /> }}
+{% <wiki slug="berossus"> %}Berossus{% </wiki> %}, a Babylonian priest who wrote a history in Greek in the early third century BCE, has him under Greek forms of the same name, Euedorachos or Edoranchus, again seventh of ten, but as a king from Pantibiblon and without a link to Sippar.{{ <cite id="10" text="[10]" title="Berossus, the Armenian king list" /> }}
 
 A separate Akkadian text gives this king a story.
 It was edited by the British Assyriologist W. G. Lambert, who called him Enmeduranki.{{ <cite id="8" text="[8]" title="Lambert, JCS 21 (1967), pp. 126–138" /> }}

@@ -233,7 +233,7 @@ The caves at Qumran preserved Aramaic copies of the Book of the Watchers and sev
 
 - The *Damascus Document*, a rule of the movement behind the {% <wiki slug="dead-sea-scrolls"> %}scrolls{% </wiki> %}, names the Watchers first in a list of those who fell because they followed their own stubborn hearts.{{ <cite id="18" text="[18]" title="Damascus Document 2:17–21" /> }}
 - In the *Genesis Apocryphon* Lamech makes his wife Batenosh swear that their child is his and not from “any of the Watchers”.{{ <cite id="19" text="[19]" title="Genesis Apocryphon, column 2" /> }}
-- The *Book of Giants* follows the giants, sons of Shemihazah among them, who have troubling dreams and ask Enoch to explain them. One giant is named Gilgamesh, after the hero of the Mesopotamian epic. In the third century CE Mani, the founder of Manichaeism, adapted the work as one of his scriptures.{{ <cite id="20" text="[20]" title="Stuckenbruck 1997" /> }}
+- The *Book of Giants* follows the giants, sons of Shemihazah among them, who have troubling dreams and ask Enoch to explain them. One giant is named Gilgamesh, after the hero of the {% <wiki slug="epic-of-gilgamesh"> %}Mesopotamian epic{% </wiki> %}. In the third century CE Mani, the founder of Manichaeism, adapted the work as one of his scriptures.{{ <cite id="20" text="[20]" title="Stuckenbruck 1997" /> }}
 
 ### Testaments and 2 Enoch
 

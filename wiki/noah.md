@@ -68,7 +68,7 @@ in the Septuagint and New Testament, Latin *Noe*, and Arabic نوح (*Nūḥ*), 
 appears in the Quran as a prophet and warner (notably Surah 71, named for him).
 Behind the Hebrew figure stands an older Mesopotamian flood-survivor whom the
 Genesis writers reworked: the Sumerian **Ziusudra**, and the Akkadian
-**Atra-ḫasīs** and **Utnapishtim** of the *Gilgamesh* epic. The parallels — a
+**{% <wiki slug="atrahasis"> %}Atra-ḫasīs{% </wiki> %}** and **Utnapishtim** of the *{% <wiki slug="epic-of-gilgamesh"> %}Gilgamesh{% </wiki> %}* epic. The parallels — a
 warned survivor, a great vessel, the release of birds to test the waters, a
 sacrifice on emergence — are close enough that the literary relationship is not
 seriously disputed in mainstream scholarship; the framework reads that shared

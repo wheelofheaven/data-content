@@ -539,7 +539,7 @@ The Egyptian tradition preserves the Theomachy in the long-running conflict betw
 
 ### Mesopotamian Marduk-Tiamat conflict
 
-The Babylonian *Enuma Elish*, composed in the late second millennium BCE but drawing on substantially older Sumerian materials, describes the creation of the cosmos as the product of a war between Marduk, the young storm god, and Tiamat, the primordial dragon-goddess of the salt sea.
+The Babylonian *{% <wiki slug="enuma-elish"> %}Enuma Elish{% </wiki> %}*, composed in the late second millennium BCE but drawing on substantially older Sumerian materials, describes the creation of the cosmos as the product of a war between Marduk, the young storm god, and Tiamat, the primordial dragon-goddess of the salt sea.
 
 **The narrative arc**. Marduk slays Tiamat and forms the cosmos from her body. The Tiamat figure — a serpent-like sea creature, defeated by the younger generation of gods — bears an unmistakable resemblance to the Hebrew Leviathan, and the structural parallel between the two narratives reflects, scholars now generally agree, a common Near Eastern source from which both Mesopotamian and Hebrew traditions derived.
 
