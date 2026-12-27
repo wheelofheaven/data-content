@@ -7,8 +7,8 @@ draft = false
 
 [extra]
 translation_status = "ai_reviewed"
-translation_updated = "2026-11-12"
-source_updated = "2026-11-12"
+translation_updated = "2026-12-28"
+source_updated = "2026-12-28"
 translation_stale = false
 translation_sync = 100
 card_summary = "Escenas recurrentes del índice de motivos de Stith Thompson, examinadas a través del marco interpretativo del canon raeliano."
@@ -456,9 +456,9 @@ hasta Noé, Deucalión y Manu. Dos rasgos de las versiones más antiguas
 merecen más atención de la que suelen recibir. La decisión de inundar
 el mundo es una decisión del *consejo*, aprobada en la asamblea pese a
 la disidencia. Y al superviviente no lo salva el consejo, sino el
-disidente: Enki, obligado por juramento al secreto, se dirige a la pared
-de una choza de cañas para que el hombre que duerme detrás la oiga
-—«¡Choza de cañas, choza de cañas! ¡Pared, pared!»—, la escapatoria
+disidente: Enki, obligado por juramento al secreto, se dirige al
+muro de una cerca de cañas para que el hombre que duerme detrás la oiga
+—«¡Cerca de cañas, cerca de cañas! ¡Muro, muro!»—, la escapatoria
 mediante la cual el adversario del diluvio cumple su juramento y
 quebranta el decreto. El dios que salva y el dios que destruye son
 dioses distintos. El Génesis, al comprimir el relato en el monoteísmo,

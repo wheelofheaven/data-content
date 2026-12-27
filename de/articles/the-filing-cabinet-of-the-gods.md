@@ -7,8 +7,8 @@ draft = false
 
 [extra]
 translation_status = "ai_reviewed"
-translation_updated = "2026-11-12"
-source_updated = "2026-11-12"
+translation_updated = "2026-12-28"
+source_updated = "2026-12-28"
 translation_stale = false
 translation_sync = 100
 card_summary = "Wiederkehrende Szenen in Stith Thompsons Motivindex, untersucht im Deutungsrahmen des raëlianischen Kanons."
@@ -453,8 +453,8 @@ verdienen mehr Aufmerksamkeit, als sie gewöhnlich erhalten. Der Beschluss,
 die Welt zu fluten, ist ein *Rats*beschluss — in der Versammlung gefasst,
 gegen Widerspruch. Und der Überlebende wird nicht vom Rat gerettet, sondern
 vom Widersprechenden: Enki, zur Verschwiegenheit verpflichtet, wendet sich
-an die Wand einer Schilfhütte, damit der Mann, der dahinter schläft, ihn
-belauscht — „Schilfhütte, Schilfhütte! Wand, Wand!“ —, das Schlupfloch,
+an die Wand eines Schilfzauns, damit der Mann, der dahinter schläft, ihn
+belauscht — „Schilfzaun, Schilfzaun! Wand, Wand!“ —, das Schlupfloch,
 durch das der Gegner der Flut seinen Eid hält und den Erlass bricht. Der
 rettende Gott und der vernichtende Gott sind verschiedene Götter. Die
 Genesis, die die Erzählung in den Monotheismus presst, muss einen einzigen

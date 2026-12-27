@@ -427,8 +427,8 @@ to Noah, Deucalion, and Manu. Two features of the oldest versions
 deserve more attention than they usually get. The decision to flood
 the world is a *council* decision — carried in the assembly, over
 dissent. And the survivor is saved not by the council but by the
-dissenter: Enki, sworn to secrecy, addresses the wall of a reed hut so
-that the man sleeping behind it will overhear — "Reed hut, reed hut!
+dissenter: Enki, sworn to secrecy, addresses the wall of a reed fence so
+that the man sleeping behind it will overhear — "Reed fence, reed fence!
 Wall, wall!" — the loophole by which the flood's opponent keeps his
 oath and breaks the decree. The saving god and the destroying god are
 different gods. Genesis, compressing the tale into monotheism, must

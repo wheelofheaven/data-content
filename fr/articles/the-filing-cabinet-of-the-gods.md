@@ -7,8 +7,8 @@ draft = false
 
 [extra]
 translation_status = "ai_reviewed"
-translation_updated = "2026-11-12"
-source_updated = "2026-11-12"
+translation_updated = "2026-12-28"
+source_updated = "2026-12-28"
 translation_stale = false
 translation_sync = 100
 card_summary = "Les scènes récurrentes de l’index des motifs de Stith Thompson, examinées à travers le cadre interprétatif du canon raëlien."
@@ -463,8 +463,8 @@ méritent plus d'attention qu'on ne leur en accorde d'ordinaire. La
 décision de noyer le monde est une décision de *conseil* — emportée en
 assemblée, malgré une dissidence. Et le survivant est sauvé non par le
 conseil, mais par le dissident : Enki, tenu au secret, s'adresse à la
-paroi d'une hutte de roseaux afin que l'homme qui dort derrière
-l'entende — « Hutte de roseaux, hutte de roseaux ! Mur, mur ! » —, la
+paroi d'une clôture de roseaux afin que l'homme qui dort derrière
+l'entende — « Clôture de roseaux, clôture de roseaux ! Paroi, paroi ! » —, la
 faille par laquelle l'adversaire du déluge tient son serment tout en
 brisant le décret. Le dieu qui sauve et le dieu qui détruit sont des
 dieux différents. La Genèse, comprimant le récit dans le monothéisme,
