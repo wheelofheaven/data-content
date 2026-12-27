@@ -8,6 +8,7 @@ aliases = ["/intro/preamble/"]
 [extra]
 editorial_pass = "2026-12"
 numbered_notes = true
+keywords = ["Elohim", "comparative mythology", "Great Year", "precession of the equinoxes", "Hamlet's Mill"]
 see_also = [
     { title = "The Rain Over Helicon", path = "/articles/the-rain-over-helicon/" },
     { title = "The Filing Cabinet of the Gods", path = "/articles/the-filing-cabinet-of-the-gods/" },

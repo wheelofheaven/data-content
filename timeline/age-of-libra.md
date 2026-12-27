@@ -8,6 +8,7 @@ aliases = ["/intro/age-of-libra/", "/wiki/age-of-libra/"]
 [extra]
 editorial_pass = "2026-12"
 numbered_notes = true
+keywords = ["Elohim", "Great Year", "precession of the equinoxes", "zodiac", "astronomy", "Hipparchus"]
 see_also = [
     { title = "The Mill That Grinds the Ages", path = "/articles/the-mill-that-grinds-the-ages/" },
 ]

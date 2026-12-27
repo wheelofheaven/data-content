@@ -8,6 +8,7 @@ aliases = ["/intro/age-of-gemini/", "/wiki/age-of-gemini/"]
 [extra]
 editorial_pass = "2026-12"
 numbered_notes = true
+keywords = ["Great Year", "Noah", "Great Flood", "catastrophism", "Pangaea", "Tower of Babel"]
 see_also = [
     { title = "The Rain Over Helicon", path = "/articles/the-rain-over-helicon/" },
     { title = "Are the Anunnaki the Elohim?", path = "/articles/anunnaki-and-the-elohim/" },

@@ -8,6 +8,7 @@ aliases = ["/intro/age-of-aries/", "/wiki/age-of-aries/"]
 [extra]
 editorial_pass = "2026-12"
 numbered_notes = true
+keywords = ["Great Year", "Moses", "Exodus", "Sinai", "prophets", "Ezekiel"]
 see_also = [
     { title = "The Jubilee and the Machine", path = "/articles/the-jubilee-and-the-machine/" },
     { title = "Monotheism Is the Wrong Question", path = "/articles/monotheism-is-the-wrong-question/" },

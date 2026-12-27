@@ -8,6 +8,7 @@ aliases = ["/intro/age-of-capricorn/", "/wiki/age-of-capricorn/"]
 [extra]
 editorial_pass = "2026-12"
 numbered_notes = true
+keywords = ["Elohim", "creation", "Great Year", "astrobiology", "exoplanet"]
 see_also = [
     { title = "The Mill That Grinds the Ages", path = "/articles/the-mill-that-grinds-the-ages/" },
     { title = "Sendy and the Raëlian Messages", path = "/articles/sendy-and-the-raelian-messages/" },

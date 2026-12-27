@@ -8,6 +8,7 @@ aliases = ["/intro/age-of-taurus/", "/wiki/age-of-taurus/"]
 [extra]
 editorial_pass = "2026-12"
 numbered_notes = true
+keywords = ["Great Year", "Sodom and Gomorrah", "Abraham", "pyramids"]
 see_also = [
     { title = "Are the Anunnaki the Elohim?", path = "/articles/anunnaki-and-the-elohim/" },
     { title = "Monotheism Is the Wrong Question", path = "/articles/monotheism-is-the-wrong-question/" },

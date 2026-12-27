@@ -8,6 +8,7 @@ aliases = ["/intro/age-of-pisces/", "/wiki/age-of-pisces/"]
 [extra]
 editorial_pass = "2026-12"
 numbered_notes = true
+keywords = ["Great Year", "Jesus", "Gospels", "Qur'an", "Petra", "prophets"]
 see_also = [
     { title = "The Mill That Grinds the Ages", path = "/articles/the-mill-that-grinds-the-ages/" },
     { title = "Monotheism Is the Wrong Question", path = "/articles/monotheism-is-the-wrong-question/" },

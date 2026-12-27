@@ -8,6 +8,7 @@ aliases = ["/intro/age-of-cancer/", "/wiki/age-of-cancer/"]
 [extra]
 editorial_pass = "2026-12"
 numbered_notes = true
+keywords = ["Great Year", "Garden of Eden", "serpent", "Lucifer", "Nephilim", "sons of God"]
 see_also = [
     { title = "Are Lucifer and Satan the Same?", path = "/articles/lucifer-and-satan/" },
     { title = "Are the Watchers and the Nephilim the Same?", path = "/articles/watchers-and-the-nephilim/" },

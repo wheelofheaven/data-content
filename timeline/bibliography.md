@@ -7,7 +7,7 @@ weight = 100
 [extra]
 claim_type = "direct"
 editorial_pass = "2026-12"
-keywords = ["bibliography", "timeline", "sources", "further reading"]
+keywords = ["bibliography", "timeline", "sources", "further reading", "Great Year", "comparative religion"]
 +++
 
 The books of Raël are cited in the chapters of the [Timeline](/timeline/) themselves, by initials with chapter and paragraph, and the Bible by book, chapter and verse. The notes at the end of each chapter give the sources of everything else: the quotations, the findings, the figures and the dates. There a work is cited by its author and a short title, and this page has it in full. Ancient authors are cited by the divisions of their works, so that any edition will serve.

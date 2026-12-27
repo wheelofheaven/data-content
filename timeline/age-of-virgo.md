@@ -8,6 +8,7 @@ aliases = ["/intro/age-of-virgo/", "/wiki/age-of-virgo/"]
 [extra]
 editorial_pass = "2026-12"
 numbered_notes = true
+keywords = ["Elohim", "creation", "Great Year", "tanninim", "dinosaurs", "birds"]
 see_also = [
     { title = "The Dragon Curve", path = "/articles/the-dragon-curve/" },
     { title = "The Filing Cabinet of the Gods", path = "/articles/the-filing-cabinet-of-the-gods/" },

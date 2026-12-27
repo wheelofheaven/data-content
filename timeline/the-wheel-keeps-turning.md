@@ -8,6 +8,7 @@ weight = 270
 [extra]
 editorial_pass = "2026-12"
 numbered_notes = true
+keywords = ["Great Year", "precession of the equinoxes", "infinity", "four levels", "catastrophism"]
 see_also = [
     { title = "The Infinite in Both Directions", path = "/articles/the-infinite-in-both-directions/" },
     { title = "Monotheism Is the Wrong Question", path = "/articles/monotheism-is-the-wrong-question/" },

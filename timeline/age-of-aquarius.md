@@ -8,6 +8,7 @@ aliases = ["/intro/age-of-aquarius/", "/wiki/age-of-aquarius/"]
 [extra]
 editorial_pass = "2026-12"
 numbered_notes = true
+keywords = ["Great Year", "Raël", "embassy", "new commandments", "apocalypse", "geniocracy"]
 see_also = [
     { title = "Sendy and the Raëlian Messages", path = "/articles/sendy-and-the-raelian-messages/" },
     { title = "The Mill That Grinds the Ages", path = "/articles/the-mill-that-grinds-the-ages/" },

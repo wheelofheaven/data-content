@@ -8,6 +8,7 @@ aliases = ["/intro/age-of-sagittarius/", "/wiki/age-of-sagittarius/"]
 [extra]
 editorial_pass = "2026-12"
 numbered_notes = true
+keywords = ["Elohim", "creation", "Great Year", "terraforming", "Pangaea"]
 see_also = [
     { title = "The Filing Cabinet of the Gods", path = "/articles/the-filing-cabinet-of-the-gods/" },
     { title = "Six Mornings, Six Years", path = "/articles/six-mornings-six-years/" },

@@ -8,6 +8,7 @@ aliases = ["/intro/age-of-scorpio/", "/wiki/age-of-scorpio/"]
 [extra]
 editorial_pass = "2026-12"
 numbered_notes = true
+keywords = ["Elohim", "creation", "Great Year", "origin of life", "synthetic biology"]
 see_also = [
     { title = "The Signature and the Designers", path = "/articles/the-signature-and-the-designers/" },
 ]

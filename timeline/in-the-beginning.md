@@ -8,6 +8,7 @@ toc = true
 [extra]
 editorial_pass = "2026-12"
 numbered_notes = true
+keywords = ["Elohim", "home planet", "synthetic biology"]
 see_also = [
     { title = "The Signature and the Designers", path = "/articles/the-signature-and-the-designers/" },
     { title = "Six Mornings, Six Years", path = "/articles/six-mornings-six-years/" },

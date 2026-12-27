@@ -8,6 +8,7 @@ aliases = ["/intro/age-of-leo/", "/wiki/age-of-leo/"]
 [extra]
 editorial_pass = "2026-12"
 numbered_notes = true
+keywords = ["Elohim", "creation", "Great Year", "Adam and Eve", "Garden of Eden", "genetic engineering"]
 see_also = [
     { title = "Are Lucifer and Satan the Same?", path = "/articles/lucifer-and-satan/" },
     { title = "The Mill That Grinds the Ages", path = "/articles/the-mill-that-grinds-the-ages/" },
