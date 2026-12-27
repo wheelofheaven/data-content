@@ -191,7 +191,7 @@ It is usually treated as an appendix to the epic.{{ <cite id="1" text="[1]" titl
 ### The account in Tablet XI
 
 The great gods decide to send a flood.
-The god Ea has sworn to keep the plan secret, but he speaks to the wall of a reed hut, and Uta-napishti hears him.
+The god Ea has sworn to keep the plan secret, but he speaks to a reed fence, and Uta-napishti hears him.
 He is to pull down his house, build a boat, give up his wealth to save his life, and take the seed of every living creature on board.
 He tells the people of his city that Enlil hates him and that he must leave.
 

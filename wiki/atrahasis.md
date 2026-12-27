@@ -126,7 +126,7 @@ Enki objects, but has to swear too.{{ <cite id="5" text="[5]" title="Woods, pp. 
 
 ### Tablet III: the Flood
 
-Enki may not reveal the plan, so he speaks to the wall of a reed hut while Atra-ḫasīs listens.
+Enki may not reveal the plan, so he speaks to a wall of reeds while Atra-ḫasīs listens.
 He is to leave his house (in other translations, to pull it down), build a boat, and save life in place of possessions.
 Atra-ḫasīs tells the elders of his city that his god and Enlil have quarrelled and that he must leave.
 He loads the boat and gives a feast for his people, but cannot sit still, for “his heart was broken” and he vomits gall.
