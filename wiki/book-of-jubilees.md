@@ -4,7 +4,6 @@ slug = "book-of-jubilees"
 description = "The Book of Jubilees retells Genesis as an angel's dictation to Moses on Sinai: its text, manuscripts, 364-day calendar, Watchers, laws and later history."
 template = "wiki-page.html"
 toc = true
-draft = true
 
 [extra]
 same_as = ["https://www.wikidata.org/wiki/Q843946", "https://en.wikipedia.org/wiki/Book_of_Jubilees", "https://www.britannica.com/topic/Book-of-Jubilees", "https://viaf.org/viaf/176601643"]
@@ -16,7 +15,7 @@ core_versions = { woh-claim-0012 = "0.1.0" }
 editorial_pass = "2026-05"
 timeline = ["multi-age"]
 summary = "The Book of Jubilees is a Jewish work of the second century BCE, written in Hebrew and preserved whole only in Ge'ez. An angel dictates to Moses on Sinai the history of the world from creation to the Exodus, divided into weeks of seven years and jubilees of forty-nine, with a year of 364 days. It enlarges Genesis with the Watchers, Enoch the scribe, the demon chief Mastema and laws written on heavenly tablets."
-alternative_names = ["Jubilees", "Mashafa Kufale (Ge'ez, 'Book of Division')", "the Little Genesis (Greek *Leptē Genesis*)", "Sefer ha-Yovelim (ספר היובלים, modern Hebrew)"]
+alternative_names = ["Jubilees", "Mashafa Kufale (Ge'ez)", "Little Genesis", "Leptē Genesis (Greek)", "ספר היובלים (Hebrew)"]
 see_also = [
     { title = "Heavenly Tablets", path = "/wiki/heavenly-tablets/", description = "The writing in heaven to which Jubilees traces its laws." },
     { title = "Enoch", path = "/wiki/enoch/", description = "In Jubilees the first human to learn writing." },

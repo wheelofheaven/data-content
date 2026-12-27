@@ -4,7 +4,6 @@ slug = "enoch"
 description = "Enoch is the seventh patriarch of Genesis, whom God took. His story grew into 1 Enoch, Jubilees and the figures of Metatron and Idris: sources and reception."
 template = "wiki-page.html"
 toc = true
-draft = true
 
 [extra]
 same_as = ["https://en.wikipedia.org/wiki/Enoch"]

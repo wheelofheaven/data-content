@@ -4,7 +4,6 @@ slug = "kumarbi-cycle"
 description = "The Kumarbi Cycle is a group of Hurrian songs in Hittite about kingship in heaven: Emergence, Silver, Hedammu and Ullikummi, with their Greek parallels."
 template = "wiki-page.html"
 toc = true
-draft = true
 
 [extra]
 same_as = ["https://en.wikipedia.org/wiki/Kumarbi"]
@@ -16,7 +15,7 @@ core_versions = { woh-claim-0005 = "0.2.0", woh-claim-0004 = "0.2.0" }
 editorial_pass = "2026-05"
 timeline = ["multi-age"]
 summary = "The Kumarbi Cycle is the modern name for a group of songs of Hurrian origin, preserved in Hittite on clay tablets from Hattusa of the 14th and 13th centuries BCE. They tell how kingship in heaven passed from Alalu to Anu to Kumarbi, and how Kumarbi raised one rival after another against his successor, the Storm-god: the boy Silver, the serpent Hedammu and the stone Ullikummi. They are the closest known relatives of Hesiod's Theogony."
-alternative_names = ["Kumarbi myths", "Song of Emergence, also Kingship in Heaven or Song of Kumarbi (CTH 344)", "Cycle of Teshub (a proposed alternative)"]
+alternative_names = ["Kumarbi myths", "Kingship in Heaven", "Song of Kumarbi", "Cycle of Teshub"]
 see_also = [
     { title = "Theomachy", path = "/wiki/theomachy/", description = "War among the gods as a theme across traditions." },
     { title = "Chaoskampf", path = "/wiki/chaoskampf/", description = "The storm god's fight with a monster of the sea." },

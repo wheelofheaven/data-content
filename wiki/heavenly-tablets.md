@@ -4,7 +4,6 @@ slug = "heavenly-tablets"
 description = "The heavenly tablets are records kept in heaven in Jubilees and 1 Enoch: laws, a calendar, history to come and human deeds. Texts, parallels and readings."
 template = "wiki-page.html"
 toc = true
-draft = true
 
 [extra]
 category = "Concepts"
