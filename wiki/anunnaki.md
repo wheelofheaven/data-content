@@ -22,7 +22,6 @@ see_also = [
     { title = "Atra-ḫasīs", path = "/wiki/atrahasis/", description = "The Babylonian poem of the laboring gods, the making of humans and the Flood." },
     { title = "Enūma eliš", path = "/wiki/enuma-elish/", description = "The Babylonian poem in which Marduk divides the Anunnaki." },
     { title = "Epic of Gilgamesh", path = "/wiki/epic-of-gilgamesh/", description = "The poem in which the Anunnaki light up the storm of the Flood." },
-    { title = "Kumarbi Cycle", path = "/wiki/kumarbi-cycle/", description = "Hurrian songs on the former gods and the struggle for kingship in heaven." },
     { title = "Zecharia Sitchin", path = "/wiki/zecharia-sitchin/", description = "The author who made the Anunnaki visitors from another planet." },
     { title = "Council of the Eternals", path = "/wiki/council-of-the-eternals/", description = "The governing body of the Elohim in the Raëlian books." },
     { title = "Age of Gemini", path = "/timeline/age-of-gemini/", description = "The timeline chapter that ends with the Flood." },
