@@ -186,7 +186,7 @@ In 2 Baruch the scribe of Jeremiah is told that “the days come and the books s
 
 ### Related writings
 
-The War Scroll from Qumran (about 100 BCE) is not an apocalypse in form, but it shares the outlook.
+The War Scroll from Qumran (first century BCE) is not an apocalypse in form, but it shares the outlook.
 It sets out the last battle, in which the Sons of Light, with God and the angels on their side, defeat the Sons of Darkness.{{ <cite id="30" text="[30]" title="The War Scroll, Center for Online Judaic Studies" /> }}{{ <cite id="1" text="[1]" title="Beyerle, in Reimagining Apocalypticism, pp. 120–121" /> }}
 The *Sibylline Oracles* are twelve books of Greek verse in the name of the Sibyl, a prophetess of the pagan world.
 The oldest parts were written by Egyptian Jews between about 165 BCE and 135 CE, and foretell wars, disasters and the ruin of hostile nations, above all Rome.{{ <cite id="1" text="[1]" title="DiTommaso, in Reimagining Apocalypticism, p. 102" /> }}
