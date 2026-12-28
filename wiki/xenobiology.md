@@ -1,321 +1,174 @@
 +++
 title = "Xenobiology"
 slug = "xenobiology"
-description = "Xenobiology builds life on non-standard chemistry: XNAs, expanded genetic alphabets, synthetic amino acids. The Raëlian canon describes no such chemistry."
+description = "Xenobiology is the biology of life elsewhere and, since about 2009, the making of organisms with an unnatural chemistry: XNA, new DNA letters, mirror life."
 template = "wiki-page.html"
 toc = true
 
 [extra]
-editorial_pass = "2026-05"
-claim_type = "direct"
-core_claim_ids = ["woh-claim-0074", "woh-claim-0065", "woh-claim-0047", "woh-claim-0067"]
-core_versions = { woh-claim-0074 = "0.1.1", woh-claim-0065 = "0.1.0", woh-claim-0047 = "0.1.0", woh-claim-0067 = "0.1.0" }
 category = "Science & Technology"
 entry_type = "concept"
-summary = "Xenobiology is the branch of synthetic biology that builds organisms and biological systems on chemistry outside the standard set used by terrestrial life: synthetic genetic polymers (XNAs), expanded genetic alphabets, and organisms dependent on non-standard amino acids. Much of the field is motivated by biosafety, the idea of a 'genetic firewall' between engineered and natural life. An older sense of the word names the biology of hypothetical extraterrestrial life. The Raëlian canon describes the life the Elohim made as synthesized from terrestrial chemical components and interfertile with its makers, and nowhere describes non-standard biochemistry."
-alternative_names = ["xeno-biology", "synthetic xenobiology", "xénobiologie (French)", "Xenobiologie (German)"]
-timeline = ["age-of-aquarius"]
+claim_type = "direct"
+core_claim_ids = ["woh-claim-0074"]
+core_versions = { woh-claim-0074 = "0.1.1" }
+editorial_pass = "2026-12"
+summary = "Xenobiology has two meanings. In the older one, known from science fiction since 1954, it is the biology of life on other worlds. Since about 2009 it has been a branch of synthetic biology that builds living systems with a chemistry not found in nature: artificial relatives of DNA, extra genetic letters and altered genetic codes. One aim is safety, by keeping artificial life unable to mix with natural life. Mirror life, a related idea, has been the subject of warnings since 2024."
+alternative_names = ["Xénobiologie (French)", "Xenobiologie (German)"]
+timeline = ["aquarius"]
 see_also = [
-    { title = "Life Engineering", path = "wiki/life-engineering", description = "The umbrella entry: genetic engineering, synthetic biology, synthetic genomics, and xenobiology, with the field's research programmes." },
-    { title = "Synthetic Biology", path = "wiki/synthetic-biology", description = "The parent discipline whose design-build-test approach xenobiology extends to the chemistry of life." },
-    { title = "Synthetic Genomics", path = "wiki/synthetic-genomics", description = "Whole-genome design and synthesis, the sister field that works within standard biochemistry." },
-    { title = "Astrobiology", path = "wiki/astrobiology", description = "The science of life in the universe, which absorbed the older 'biology of alien life' sense of xenobiology." },
-    { title = "Pantropy", path = "wiki/pantropy", description = "Adapting life to other worlds, which the canon contemplates for engineered humanoids (TBWTT-4:61)." },
-    { title = "Terraforming", path = "wiki/terraforming", description = "Adapting worlds to life, the converse of pantropy." },
-    { title = "Cosmic Competition", path = "wiki/cosmic-competition", description = "The canon's humanities on other worlds, about whose biochemistry it is silent." },
-    { title = "Cosmic Chain", path = "wiki/cosmic-chain", description = "The sequence of created and creating civilizations within which the canon places Earth's humanity." },
+    { title = "Astrobiology", path = "/wiki/astrobiology/", description = "The science of life in the universe, which took over the older sense of the word." },
+    { title = "Genesis Toolbox", path = "/wiki/genesis-toolbox/", description = "What laboratories can do today towards making life." },
+    { title = "Genetic Engineering", path = "/wiki/genetic-engineering/", description = "Changing the genes of living things within their natural chemistry." },
+    { title = "Synthetic Biology", path = "/wiki/synthetic-biology/", description = "The wider field of designing biological systems." },
+    { title = "Synthetic Genomics", path = "/wiki/synthetic-genomics/", description = "The design and synthesis of whole genomes." },
+    { title = "Life Engineering", path = "/wiki/life-engineering/", description = "A general name for the deliberate making of living things." },
+    { title = "Pantropy", path = "/wiki/pantropy/", description = "Adapting living beings to other worlds." },
 ]
 references = [
-    { id = "the-book-which-tells-the-truth", locator = "TBWTT-1:61; 2:2; 2:16; 2:27; 2:55; 3:42; 3:279; 4:49; 4:61; 7:4; 7:23 (French base text)" },
-    { id = "extraterrestrials-took-me-to-their-planet", locator = "ETTMTTP-2:30; 2:33; 3:23 (French base text)" },
-    { id = "lets-welcome-the-extraterrestrials", locator = "LWTE-1:148–149 (Raël's commentary: chemical components and the molecular 'alphabet')" },
-    { id = "genesis", locator = "Genesis 2:7 (the man formed from the dust of the ground), as read in LWTE-1:148" },
-    { title = "The farther, the safer: a manifesto for securely navigating synthetic species away from the old living world", author = "Philippe Marlière", date = "2009", url = "https://doi.org/10.1007/s11693-009-9040-9" },
-    { title = "Xenobiology: A new form of life as the ultimate biosafety tool", author = "Markus Schmidt", date = "2010", url = "https://doi.org/10.1002/bies.200900147" },
-    { title = "Synthetic genetic polymers capable of heredity and evolution", author = "Vitor B. Pinheiro et al.", date = "2012", url = "https://doi.org/10.1126/science.1217622" },
-    { title = "A semi-synthetic organism with an expanded genetic alphabet", author = "Denis A. Malyshev et al.", date = "2014", url = "https://doi.org/10.1038/nature13314" },
-    { title = "Biocontainment of genetically modified organisms by synthetic protein design", author = "Daniel J. Mandell et al.", date = "2015", url = "https://doi.org/10.1038/nature14121" },
-    { title = "Hachimoji DNA and RNA: A genetic system with eight building blocks", author = "Shuichi Hoshika et al.", date = "2019", url = "https://doi.org/10.1126/science.aat0971" },
-    { title = "Is there a common chemical model for life in the universe?", author = "Steven A. Benner, Alonso Ricardo, Matthew A. Carrigan", date = "2004", url = "https://doi.org/10.1016/j.cbpa.2004.10.003" },
-    { id = "creation-of-a-bacterial-cell-controlled-by-a-chemically-synthesized-genome", locator = "the 2010 synthesized-genome cell, the registered landmark of design-build-test biology" },
-    { id = "crick-orgel-directed-panspermia", locator = "Icarus 19 (1973): deliberate seeding of life by an advanced civilization" },
-    { id = "crick-life-itself", locator = "Crick's fuller statement of directed panspermia and his own assessment of its speculative standing" },
+    { title = "Xenobiology, Historical Dictionary of Science Fiction", author = "Jesse Sheidlower (editor)", url = "https://sfdictionary.com/view/385/xenobiology", note = "Read directly. Gives dated quotations from 1954 on." },
+    { title = "Opinion on Synthetic Biology II: Risk Assessment Methodologies and Safety Aspects", author = "Scientific Committees of the European Commission (SCENIHR, SCHER, SCCS)", date = "May 2015", url = "https://ec.europa.eu/health/scientific_committees/emerging/docs/scenihr_o_048.pdf", note = "Read directly in part." },
+    { id = "the-farther-the-safer-a-manifesto-for-securely-navigating-synthetic-species-away", locator = "Systems and Synthetic Biology 3, pp. 77–84", note = "Not opened; cited for its title, and through the European opinion of 2015." },
+    { id = "xenobiology-a-new-form-of-life-as-the-ultimate-biosafety-tool", locator = "BioEssays 32, pp. 322–331", note = "Known from the publisher's abstract." },
+    { id = "synthetic-genetic-polymers-capable-of-heredity-and-evolution", locator = "Science 336, pp. 341–344", note = "Known from the publisher's summary." },
+    { id = "a-semi-synthetic-organism-with-an-expanded-genetic-alphabet", locator = "Nature 509, pp. 385–388", note = "Not opened; described through the Christian Science Monitor." },
+    { title = "Scientists Add Two New Letters to DNA's 'Alphabet', The Christian Science Monitor", author = "Sudeshna Chowdhury", date = "May 8, 2014", url = "https://www.csmonitor.com/Science/2014/0508/Scientists-add-two-new-letters-to-DNA-s-alphabet", note = "Read directly." },
+    { title = "A Semi-Synthetic Organism That Stores and Retrieves Increased Genetic Information, Nature 551", author = "Yorke Zhang and others", date = "2017", locator = "pp. 644–647", url = "https://doi.org/10.1038/nature24659", note = "Not opened; described through Antonio Regalado's report in MIT Technology Review, November 29, 2017." },
+    { id = "hachimoji-dna-and-rna-a-genetic-system-with-eight-building-blocks", locator = "Science 363, pp. 884–887", note = "Known from the publisher's summary." },
+    { title = "NASA-Funded Research Creates DNA-like Molecule to Aid Search for Alien Life", author = "NASA", date = "February 21, 2019", url = "https://www.nasa.gov/news-release/nasa-funded-research-creates-dna-like-molecule-to-aid-search-for-alien-life/", note = "Read directly." },
+    { id = "biocontainment-of-genetically-modified-organisms-by-synthetic-protein-design", locator = "Nature 518, pp. 55–60", note = "Read directly in part, in the authors' version." },
+    { title = "Recoded Organisms Engineered to Depend on Synthetic Amino Acids, Nature 518", author = "Alexis J. Rovner and others", date = "2015", locator = "pp. 89–93", url = "https://isaacslab.yale.edu/sites/default/files/rovner_nature15_0.pdf", note = "Read directly in part." },
+    { title = "Total Synthesis of Escherichia coli with a Recoded Genome, Nature 569", author = "Julius Fredens and others", date = "2019", locator = "pp. 514–518", url = "https://doi.org/10.1038/s41586-019-1192-5", note = "Not opened; described through the news of Trinity College, Cambridge, May 21, 2019." },
+    { title = "Escherichia coli with a 57-Codon Genetic Code, Science 390", author = "Wesley E. Robertson and others", date = "2025", url = "https://doi.org/10.1126/science.ady4368", note = "Known from the publisher's abstract." },
+    { title = "Confronting Risks of Mirror Life, Science 386", author = "Katarzyna P. Adamala and 37 others", date = "December 2024", locator = "pp. 1351–1353", url = "https://doi.org/10.1126/science.ads9158", note = "Not opened; quoted through the World Health Organization." },
+    { title = "Questions and Answers on Mirror Biology and Mirror Life", author = "World Health Organization", date = "February 5, 2026", url = "https://www.who.int/docs/default-source/research-for-health/q-a-on-mirror-biology-and-mirror-life.pdf", note = "Read directly." },
+    { title = "Danger in the Mirror, The Biologist", author = "Tom Ireland", date = "February 20, 2026", url = "https://biologist.rsb.org.uk/danger_in_the_mirror", note = "Read directly. Magazine of the Royal Society of Biology." },
+    { title = "Mirror Life", author = "Government Office for Science, United Kingdom", date = "July 16, 2025", url = "https://www.gov.uk/government/publications/mirror-life/mirror-life", note = "Read directly. Notes of a meeting of January 22, 2025." },
+    { title = "Mirror Life: Inside the Discussion", author = "Institut Pasteur", date = "July 22, 2025", url = "https://www.pasteur.fr/en/research-journal/news/mirror-life-inside-discussion", note = "Read directly. On the Paris conference of June 12 and 13, 2025." },
+    { title = "Mirror Biology Dialogues Fund", author = "Mirror Biology Dialogues Fund", url = "https://www.mbdialogues.org/", note = "Read directly, December 2026, with its list of events. The Fund works to prevent mirror life." },
+    { id = "is-there-a-common-chemical-model-for-life-in-the-universe", locator = "Current Opinion in Chemical Biology 8, pp. 672–689", note = "Not opened; cited for its question." },
+    { title = "Chemical Evolution of a Bacterium's Genome, Angewandte Chemie International Edition 50", author = "Philippe Marlière, Rupert Mutzel and others", date = "2011", locator = "pp. 7109–7114", url = "https://doi.org/10.1002/anie.201100535", note = "Not opened; described through the European opinion of 2015." },
+    { title = "Pause Work on 'Mirror Life', Recommends Panel of International Experts, Chemistry World", author = "Julia Robinson", date = "December 18, 2024", url = "https://www.chemistryworld.com/news/pause-work-on-mirror-life-recommends-panel-of-international-experts/4020715.article", note = "Read directly." },
+    { title = "Prevention Beats Nonproliferation: Addressing the Risks of Mirror Life, Carnegie Endowment for International Peace", author = "Mariano-Florentino Cuéllar, Corey Hinderstein and David Relman", date = "October 3, 2025", url = "https://carnegieendowment.org/posts/2025/10/mirror-life-bacteria-risks-prevention", note = "Read directly." },
+    { id = "the-book-which-tells-the-truth", locator = "2:2; 2:16; 2:22; 2:27; 2:55; 4:61", note = "The dictated Messages." },
+    { title = "Manchester Workshop Advances Technical Understanding of Mirror Organism Precursor Technologies", author = "University of Manchester", date = "October 27, 2025", url = "https://www.manchester.ac.uk/about/news/manchester-workshop-advances-technical-understanding-of-mirror-organism-precursor-technologies/", note = "Read directly. On the workshop of September 15 to 17, 2025." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Branch of synthetic biology; in an older sense, the biology of hypothetical extraterrestrial life"],
-    ["etymology", "Greek *xénos* ('stranger, foreign') + *biología*; in its current sense popularised by Markus Schmidt (2010)"],
-    ["principal_programmes", "Xeno-nucleic acids (XNAs); unnatural base pairs and expanded genetic alphabets; non-canonical amino acids and recoded genetic codes; synthetic auxotrophy for biocontainment"],
-    ["landmarks", "Marlière's manifesto (2009); Schmidt's biosafety programme (2010); heritable and evolvable XNAs (Pinheiro et al., 2012); a semi-synthetic organism with a six-letter genetic alphabet (Malyshev et al., 2014); synthetic auxotrophs (Mandell et al., 2015); eight-letter hachimoji DNA (Hoshika et al., 2019)"],
-    ["in_the_canon", "The canon describes created life as synthesized from terrestrial chemical components, in its creators' image and interfertile with them. It describes no non-standard biochemistry, for Earth's life, for the Elohim, or for other worlds"],
-    ["distinguished_from", "Astrobiology/exobiology (the study of life beyond Earth); synthetic genomics (genome design within standard biochemistry); pantropy (adapting organisms to other environments, whatever their chemistry)"],
+    ["type", "Branch of synthetic biology; older sense, the biology of life elsewhere"],
+    ["word", "Greek *xénos*, “stranger”, and *biology*"],
+    ["first_known_use", "1954, in science fiction (Robert A. Heinlein)"],
+    ["modern_sense", "Markus Schmidt, 2010, after Philippe Marlière, 2009"],
+    ["main_methods", "XNA; extra genetic letters; unnatural amino acids; recoded genomes"],
+    ["related_idea", "Mirror life"],
 ]
 +++
 
-**Xenobiology** is the branch of [synthetic biology](../synthetic-biology/) that
-builds organisms and biological systems on chemistry outside the standard set
-used by terrestrial life: genetic polymers other than DNA and RNA, genetic
-alphabets with more than four letters, and proteins that depend on amino acids
-outside the twenty standard ones. Much of the field is motivated by biosafety,
-the aim of a "genetic firewall" that would keep engineered organisms unable to
-exchange genes with, or survive among, natural ones.
+**Xenobiology** has two meanings.
+In the older one it is the biology of life on other worlds, a sense at home in science fiction and now mostly replaced in science by {% <wiki slug="astrobiology"> %}astrobiology{% </wiki> %}.
+Since about 2009 it has also been the name of a branch of {% <wiki slug="synthetic-biology"> %}synthetic biology{% </wiki> %} that builds living systems with a chemistry not found in nature.
 
-The word has an older and looser second sense, the biology of hypothetical
-extraterrestrial life, which overlaps with *exobiology* and is now largely
-absorbed by [astrobiology](../astrobiology/). This entry treats the synthetic
-sense as primary. The Raëlian canon bears on xenobiology chiefly through what it
-does not say. It describes the life the Elohim made on Earth as synthesized from
-terrestrial chemical components and nowhere describes a non-standard
-biochemistry. It also describes that life as able to bear children with its
-makers, a property xenobiology's organisms are designed to lack (see
-[life engineering](../life-engineering/)).
+All known cells keep their genes in DNA, write them with the same four letters and build their proteins mainly from the same twenty amino acids.
+Xenobiologists change these parts one at a time.
+They want to learn why life uses these building blocks and no others, to make useful substances, and to create organisms that cannot exchange genes with natural ones.{{ <cite id="2" text="[2]" title="European Scientific Committees 2015" /> }}
+None of the results described below is an organism with a wholly different chemistry.
 
-## Etymology and the two senses
+## The word
 
-The word joins Greek *xénos*, "stranger" or "foreign," to *biology*. Its older
-use belongs to the mid-twentieth-century vocabulary for the possible biology of
-other worlds. The geneticist Joshua Lederberg proposed *exobiology* for that
-study in 1960, and *xenobiology* has been used informally in the same sense. In
-that sense the word asks what alien organisms might be made of and how they
-might work.
+The Greek *xénos* means “stranger” or “foreign”.
+The earliest use recorded by the *Historical Dictionary of Science Fiction* is in a story by the American writer Robert A. Heinlein, printed in a magazine in May 1954, where a character says: “I have never taken any interest in xenobiology.”
+Poul Anderson used the word in 1957, and it has been common in the genre since.{{ <cite id="1" text="[1]" title="Historical Dictionary of Science Fiction" /> }}
 
-The current scientific sense was fixed around 2009–2010. The French synthetic
-biologist Philippe Marlière published in 2009 a manifesto, "The farther, the
-safer," arguing that synthetic organisms should be moved chemically away from
-"the old living world," so that their distance from natural biochemistry would
-itself serve as a safeguard. The Austrian biosafety researcher Markus Schmidt, in
-a 2010 paper in *BioEssays* titled "Xenobiology: A new form of life as the
-ultimate biosafety tool," popularised the name in this sense and gave the field its
-guiding image, the genetic firewall. On this programme an organism whose genetic material
-uses a chemistry that natural cells cannot read, copy, or supply would be
-contained by its own biochemistry.
+The modern sense was prepared by the French biologist Philippe Marlière, who in 2009 published “The farther, the safer: a manifesto for securely navigating synthetic species away from the old living world”.
+The title gives the argument: the less artificial species share with natural ones, the safer they are.{{ <cite id="the-farther-the-safer-a-manifesto-for-securely-navigating-synthetic-species-away" text="[3]" title="Marlière, The Farther, the Safer" /> }}{{ <cite id="2" text="[2]" title="European Scientific Committees 2015" /> }}
+In 2010 the biosafety researcher Markus Schmidt used *xenobiology* as the name of the program.{{ <cite id="xenobiology-a-new-form-of-life-as-the-ultimate-biosafety-tool" text="[4]" title="Schmidt, Xenobiology" /> }}
+In 2015 the scientific committees of the European Commission defined it as the design of biological systems “with non-canonical biochemistries and/or alternative genetic codes”.{{ <cite id="2" text="[2]" title="European Scientific Committees 2015" /> }}
 
-The two senses meet at one question: which features of terrestrial biochemistry
-are required of any life, and which belong only to the lineage that happens to
-have evolved on Earth. Laboratory xenobiology approaches that question from the
-synthetic side, by building alternatives and testing whether they work.
+## Methods and results
 
-## The synthetic-biology field
+### Other molecules of heredity
 
-The field's research programmes fall into a few families. The
-[Life Engineering](../life-engineering/) entry describes them alongside the
-other engineering disciplines; this section gives the landmark results.
+DNA is a chain of sugars and phosphates that carries four bases, the letters A, T, G and C.
+*Xeno nucleic acids*, or XNA, have a different sugar or another unit in its place.
+In 2012 a team led by Vitor Pinheiro and Philipp Holliger in Cambridge, England, made enzymes that copy DNA into several kinds of XNA and back again.
+Molecules of this kind could therefore be selected and improved over generations, as in evolution.{{ <cite id="synthetic-genetic-polymers-capable-of-heredity-and-evolution" text="[5]" title="Pinheiro and others 2012" /> }}
 
-**Synthetic genetic polymers.** In 2012 Vitor Pinheiro, Philipp Holliger, and
-colleagues at the MRC Laboratory of Molecular Biology in Cambridge reported in
-*Science* that several **xeno-nucleic acids** (XNAs), information-carrying
-polymers built on backbones other than the ribose or deoxyribose of RNA and DNA,
-could store genetic information and be copied and evolved under laboratory
-selection, using engineered polymerases that write XNA from DNA templates and
-read it back. The result showed that heredity and evolution are not tied to the
-two natural nucleic acids.
+### More letters
 
-**Expanded genetic alphabets.** In 2014 Denis Malyshev, Floyd Romesberg, and
-colleagues at the Scripps Research Institute reported in *Nature* a
-**semi-synthetic organism**: a strain of *Escherichia coli* that maintained and
-replicated an unnatural base pair, d5SICS–dNaM, alongside the natural A–T and
-G–C pairs, giving its DNA a six-letter alphabet. In 2019 Shuichi Hoshika, Steven
-Benner, and colleagues at the Foundation for Applied Molecular Evolution in
-Florida reported **hachimoji** ("eight letters") DNA and RNA, a genetic system in
-which four synthetic nucleotides join the four natural ones. The hachimoji
-system was demonstrated in the test tube rather than in living cells; it formed
-regular double helices and could be transcribed into RNA.
+Bacteria can also be led to accept a foreign base by breeding.
+In 2011 Marlière and his colleagues reported a strain whose DNA uses the artificial base 5-chlorouracil in the place of T.{{ <cite id="22" text="[22]" title="Marlière, Mutzel and others 2011" /> }}{{ <cite id="2" text="[2]" title="European Scientific Committees 2015" /> }}
 
-**Synthetic auxotrophy.** In 2015 Daniel Mandell, George Church, and colleagues at
-Harvard Medical School reported in *Nature* strains of *E. coli* with a recoded
-genetic code whose essential proteins had been redesigned to require a synthetic
-amino acid that does not occur in nature. Deprived of it, the bacteria could not survive.
-This is the genetic-firewall idea in working form: containment by dependence on
-a chemistry only the laboratory can supply.
+In 2014 the chemist Floyd Romesberg and his colleagues at the Scripps Research Institute in California reported a bacterium with six genetic letters.
+Cells of *Escherichia coli* copied an artificial pair of bases along with the natural ones.
+They could not make the new letters themselves, and took them from their surroundings by means of a transport protein borrowed from an alga.{{ <cite id="a-semi-synthetic-organism-with-an-expanded-genetic-alphabet" text="[6]" title="Malyshev and others 2014" /> }}{{ <cite id="7" text="[7]" title="Christian Science Monitor 2014" /> }}
+In 2017 the same group reported that such cells could also read the added letters, and use them to put an unnatural amino acid into a protein.{{ <cite id="8" text="[8]" title="Zhang and others 2017" /> }}
 
-The common result of these programmes is that parts of the standard chemistry of
-terrestrial life (four nucleotide bases, two nucleic acids, twenty standard amino
-acids, a near-universal genetic code) can be replaced or extended: in the test
-tube for whole genetic systems, and in living cells for individual components.
-No complete alternative chemistry has been shown to sustain an organism.
-For mainstream biology this bears on the history of life and on the design of
-safer engineered organisms. It carries no implication about how terrestrial
-life came to have the chemistry it has, and the corpus draws none (see
-"Discipline of the reading" below).
+In 2019 a team led by the American chemist Steven Benner presented *hachimoji* DNA, from the Japanese for “eight letters”.
+It has four natural and four artificial bases, forms a double helix and can be copied into RNA.{{ <cite id="hachimoji-dna-and-rna-a-genetic-system-with-eight-building-blocks" text="[9]" title="Hoshika and others 2019" /> }}
+It works in the test tube, and NASA, which paid for the work, stressed that it is “not a new life form”.{{ <cite id="10" text="[10]" title="NASA, Hachimoji DNA" /> }}
 
-## The extraterrestrial sense
+### Altered genetic codes
 
-In its second sense xenobiology is the biology of life elsewhere, whatever that
-life may be made of. Scientific discussion of the question now takes place
-within astrobiology. The chemist Steven A. Benner and colleagues, in a 2004
-review titled "Is there a common chemical model for life in the universe?",
-surveyed which features of terrestrial biochemistry might be general to any life
-and which might differ. Benner later led the hachimoji work, which
-illustrates how the two senses of the word have converged in practice:
-synthetic alternatives built in the laboratory serve as test cases for what
-alien biochemistry could be. The [Astrobiology](../astrobiology/) entry covers
-this science and the corpus's relation to it.
+Cells read their genes in words of three letters, called *codons*.
+There are 64 of them for only twenty amino acids and the signal to stop, so some can be spared.
+In 2019 a group led by Jason Chin in Cambridge replaced the whole genome of *Escherichia coli* with a synthetic one that uses only 61 codons.{{ <cite id="13" text="[13]" title="Fredens and others 2019" /> }}
+In 2025 the same group reported a strain that lives with only 57.{{ <cite id="14" text="[14]" title="Robertson and others 2025" /> }}
+The codons set free can be given a new meaning, for example an amino acid that nature does not use.
 
-## In the primary sources
+In 2015 two American teams, those of George Church at Harvard and Farren Isaacs at Yale, turned an older recoded strain into a safety device.
+Reported in 2013, it had a natural genome from which one of the three stop signals had been edited out.
+They altered these bacteria so that they need an artificial amino acid to live, and die without it.{{ <cite id="biocontainment-of-genetically-modified-organisms-by-synthetic-protein-design" text="[11]" title="Mandell and others 2015" /> }}{{ <cite id="12" text="[12]" title="Rovner and others 2015" /> }}
 
-The canon's statements on the material of created life are few, and they are
-reports: the dictated messages of *The Book Which Tells the Truth* (1974) and
-*Extra-Terrestrials Took Me to Their Planet* (1975), and Raël's own commentary in
-*Let's Welcome the Extra-terrestrials* (1979). Quotations below are from the
-French base text.
+## The genetic firewall
 
-{% <claim type="direct" id="woh-claim-0074"> %}The canon describes the life the
-Elohim made on Earth as synthesized from chemistry: plant cells created « à
-partir de rien d'autre que des produits chimiques » ("from nothing other than
-chemical products," TBWTT-2:16), after earlier work on their home world on
-« cellules vivantes en éprouvettes » ("living cells in test tubes," TBWTT-2:2).{% </claim> %}
-Raël's commentary reads Genesis 2:7, where God forms the man from the dust of the
-ground with the Hebrew potter's verb *yāṣar*, in the same terms: the creator
-« a pris un peu des composants chimiques que l'on trouve dans la terre et ils
-les a combinés scientifiquement » ("took a little of the chemical components
-found in the earth and combined them scientifically," LWTE-1:148).
+Ordinary bacteria exchange genes, and an engineered gene may pass to wild relatives.
+Schmidt proposed that organisms with XNA would be “invisible” to natural ones: neither side could read the other's genes.
+He called this barrier a *genetic firewall* and “the ultimate biosafety tool”.{{ <cite id="xenobiology-a-new-form-of-life-as-the-ultimate-biosafety-tool" text="[4]" title="Schmidt, Xenobiology" /> }}
 
-The messages report likeness and compatibility. Humanity was made « à notre
-image », and « la ressemblance est frappante » ("the resemblance is striking,"
-TBWTT-2:27); the creators could « s'accoupler avec les filles des hommes » and
-have « des enfants exceptionnels » with them (TBWTT-2:55). The same likeness
-extends to other worlds: « les hommes créent d'autres hommes, semblables à
-eux-mêmes, sur d'autres mondes » ("men create other men, similar to themselves,
-on other worlds," TBWTT-3:279). On two other planets there are beings
-« semblables aux hommes et créés par les mêmes créateurs » (TBWTT-4:49), and
-the universe holds « une infinité de mondes habités par des êtres de type
-humanoïde » (TBWTT-7:23). The messages also report
-divergence. The Elohim's atmosphere and Earth's are each unbreathable for the
-other (TBWTT-1:61; 3:42), and the speaker breathes « un air différent du vôtre »
-("an air different from yours," TBWTT-7:4).
+The European committees were more cautious.
+They found that the safety devices then in use were “not yet sufficiently reliable”, that a firewall might do better, and that “no single technology solves all biosafety risks”.
+They also noted that organisms whose chemistry was changed by breeding, like the chlorouracil strain, might not count as genetically modified under European law.{{ <cite id="2" text="[2]" title="European Scientific Committees 2015" /> }}
+A firewall stops the exchange of genes.
+It does not by itself stop an organism from growing and spreading, which is the fear in the case of mirror life.
 
-{% <claim type="direct" id="woh-claim-0074"> %}One passage states a forward plan
-that is the canon's own version of [pantropy](../pantropy/): when a planet ceases
-to be habitable, a civilization must either move or undertake « la création
-d'une forme de vie humanoïde adaptée à un autre monde … Si le milieu ne peut
-s'adapter aux hommes, il faut créer un homme adapté au milieu » ("the creation of
-a humanoid form of life adapted to another world … If the environment cannot
-adapt to men, one must create a man adapted to the environment," TBWTT-4:61),
-for example « une autre race d'hommes vivant dans une atmosphère totalement
-différente ».{% </claim> %} The difference the passage names is physiological, an
-atmosphere. Nothing in it concerns genetic chemistry.
+## Mirror life
 
-On heredity the messages stay at the level of a plan: the cell carries « le plan
-physique et intellectuel de l'être » (ETTMTTP-2:30), and the body forms according
-to the plan defined at conception by « les gènes du mâle et de la femelle »
-(ETTMTTP-2:33).
+Many molecules of life exist in two forms, like a left and a right hand, and organisms use only one of them.
+A mirror organism would be built entirely from the opposite forms.
+Its chemistry would be ordinary in every other way.
+A paper in *Science* had pointed out in 1992 that such a being would be immune to attack by normal life.{{ <cite id="17" text="[17]" title="The Biologist 2026" /> }}
 
-{% <claim type="direct" id="woh-claim-0074"> %}The canon nowhere describes
-non-standard biochemistry, alternative genetic chemistries, or the molecular
-makeup of the Elohim or of life on other worlds. The dictated messages use no
-vocabulary of DNA, nucleotides, or amino acids; their only genetic term is the
-« gènes » of ETTMTTP-2:33, which names no chemistry.{% </claim> %} The absence is an
-omission: it neither affirms nor denies a universal biochemistry.
+In December 2024 a group of 38 scientists, with the synthetic biologist Kate Adamala as first author, warned in *Science* that mirror bacteria might cause fatal infections in people, animals and plants.{{ <cite id="23" text="[23]" title="Chemistry World 2024" /> }}
+Immune systems and the natural enemies of bacteria might not recognize them.
+Unless strong evidence showed otherwise, they wrote, mirror organisms, “even those with engineered biocontainment measures, should not be created”.{{ <cite id="15" text="[15]" title="Adamala and others 2024" /> }}{{ <cite id="16" text="[16]" title="WHO 2026" /> }}
+Some of the authors had themselves worked toward mirror life, and an American agency had supported a project for mirror cells in 2019.{{ <cite id="17" text="[17]" title="The Biologist 2026" /> }}
+In 2025 the German Central Committee on Biological Safety examined their analysis and supported its main findings.{{ <cite id="24" text="[24]" title="Carnegie Endowment 2025" /> }}
 
-### Raël's alphabet gloss
+A conference at the Institut Pasteur in Paris in June 2025 concluded that mirror organisms should not be made,{{ <cite id="19" text="[19]" title="Institut Pasteur 2025" /> }} and the bioethics committee of UNESCO recommended a worldwide moratorium as a precaution.{{ <cite id="20" text="[20]" title="Mirror Biology Dialogues Fund" /> }}
+A workshop near Manchester in September 2025 examined where the limits of research should lie and reached no firm conclusions.{{ <cite id="26" text="[26]" title="University of Manchester 2025" /> }}
+A further conference, on the risks and on forms of governance, opened in Singapore on September 28, 2026.{{ <cite id="20" text="[20]" title="Mirror Biology Dialogues Fund, Events" /> }}
+Several American funders declared that they would not pay for such work, but no general moratorium was in force in February 2026.{{ <cite id="17" text="[17]" title="The Biologist 2026" /> }}
+The World Health Organization puts mirror life at least a decade away,{{ <cite id="16" text="[16]" title="WHO 2026" /> }} and experts consulted by the British government spoke of decades.
+They asked for a clear line between mirror organisms and single mirror molecules, which are studied as medicines.{{ <cite id="18" text="[18]" title="UK Government Office for Science 2025" /> }}
 
-In his 1979 commentary, in his own voice and not as dictated message, Raël adds
-a gloss on the unity of terrestrial life. Every living being on Earth, he writes,
-was made by the Elohim « à partir d'une "brique" de base, une structure
-moléculaire composée d'atomes judicieusement assemblés » ("from a basic 'brick,'
-a molecular structure composed of judiciously assembled atoms"): « une sorte
-d'alphabet dont chaque lettre serait un atome, et qui composerait le code
-génétique de chaque espèce vivante … les lettres de l'alphabet seraient toujours
-les mêmes » ("a sort of alphabet, each letter of which would be an atom, making
-up the genetic code of each living species … the letters of the alphabet would
-always be the same"). Species then reproduce « le code génétique du premier
-exemplaire de leur espèce qui a été fabriqué par les Elohim » (LWTE-1:149). The
-English rendering in the project digitization omits the final clause, « qui a
-été fabriqué par les Elohim » ("which was made by the Elohim"), which attributes
-the first exemplar of each species to the creators.
+## Life elsewhere
 
-The gloss is Raël's illustration, and its chemistry is loose. In biochemistry
-the letters of the genetic code are nucleotide bases, each a molecule of many
-atoms. The gloss's point, that all terrestrial life shares one set of building
-blocks arranged in different orders, corresponds to the near-universal genetic
-code of mainstream biology; its atom-for-letter analogy does not.
+The two meanings of the word meet in one question: must all life share the chemistry of life on Earth?
+Benner and two colleagues asked it in 2004 in the title of a review, “Is there a common chemical model for life in the universe?”{{ <cite id="is-there-a-common-chemical-model-for-life-in-the-universe" text="[21]" title="Benner, Ricardo and Carrigan 2004" /> }}
+NASA supported the hachimoji work for the same reason, as a hint of what instruments on other worlds should be able to detect.{{ <cite id="10" text="[10]" title="NASA, Hachimoji DNA" /> }}
+The laboratory results show that parts of the familiar chemistry can be exchanged.
+They do not show what life elsewhere is like, since none is known.
 
-## In the Wheel of Heaven reading
+## In Wheel of Heaven
 
-{% <claim type="inferred" id="woh-claim-0065"> %}The corpus reads humanity's
-acquisition of life-engineering capability (genetic engineering, synthetic
-biology, synthetic genomics) as the framework's most concrete predicted
-convergence: the canon describes the creation in engineering terms and charges
-its creations to do the same work in time, « créer ailleurs d'autres humanités,
-scientifiquement » ("to create other humanities elsewhere, scientifically,"
-ETTMTTP-3:23).{% </claim> %} The registered landmark of that trajectory is the 2010
-bacterial cell controlled by a chemically synthesized genome. Xenobiology is not
-one of the disciplines the reading names, and the convergence yields the
-availability of a mechanism and nothing more. That life can now be engineered,
-in standard or non-standard chemistry, is no evidence that life on Earth was
-engineered, and the scientists who do the work are enlisted for nothing.
+The account of creation in the Raëlian books begins with a dispute over safety.
+Scientists on the planet of the {% <wiki slug="elohim"> %}Elohim{% </wiki> %} made “living cells in test tubes” and then “small, strange animals”.
+One escaped and claimed victims, the work was forbidden, and the scientists chose the Earth to continue it ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={2}> %}*The Book Which Tells the Truth* 2:2{% </libref> %}).
+The dinosaurs later “proved that those who had not wanted them to carry out their experiments on their planet had been right” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={22}> %}2:22{% </libref> %}).
 
-Set beside the canon's account, the contrast is in the reported features. The
-canon's created life is made from the chemistry of the planet it lives on, in
-the image of its makers and able to bear children with them. Xenobiology's
-organisms are made deliberately strange, so that they cannot mix with natural
-life. The canon's own engineered humanoids of TBWTT-4:61 are adapted to a
-different atmosphere; the passage leaves their chemistry unstated, and the
-corpus assigns them none.
+{% <claim type="direct" id="woh-claim-0074"> %}Here, the messages say, they made plant cells “from nothing other than chemicals” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={16}> %}2:16{% </libref> %}) and human beings in their own image ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={27}> %}2:27{% </libref> %}), with whom they could have children ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={55}> %}2:55{% </libref> %}); a different genetic chemistry is not mentioned.{% </claim> %}
+They also foresee people made for “a totally different atmosphere” ({% <libref book="the-book-which-tells-the-truth" chapter={4} verse={61}> %}4:61{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[25]" title="The Book Which Tells the Truth 2:2–4:61" /> }}
 
-{% <claim type="framework" id="woh-claim-0047"> %}Per the canon, Earth's humanity
-is one of several humanities the Elohim created on several worlds.{% </claim> %} The
-canon gives the biology of those humanities no content beyond their likeness to
-their creators, and the corpus does not supply one: whether they share Earth's
-biochemistry is a question the sources leave open.
-
-{% <claim type="inferred" id="woh-claim-0067"> %}In science's own taxonomy the
-Elohim hypothesis is an instance of directed panspermia, the possibility Francis
-Crick and Leslie Orgel described in 1973, of life on Earth deliberately sown by
-an advanced civilization.{% </claim> %} The category supplies a place for the
-hypothesis among scientific possibilities; it is no evidence for it, and neither
-astrobiology nor xenobiology is enlisted for the framework.
-
-### Discipline of the reading
-
-This entry draws no design argument from biochemistry. The shared chemistry of
-terrestrial life is not read as a design signature, and the contingency of that
-chemistry, which xenobiology's working alternatives make visible, is not read as
-a mark that separates designed life from evolved life. The corpus's position in
-the design-inference debate, including its statement that no biological
-evidence currently discriminates the two, is set out in the
-[Intelligent Design](../intelligent-design/) entry and the Explainer
-[*The Signature and the Designers*](/articles/the-signature-and-the-designers/).
-
-## Alternatives and critical views
-
-Several objections bear on the canon layer and on the corpus's reading of it.
-
-- **Silence is not denial.** A text addressed in 1973 to a lay reader had no
-  occasion to specify molecular chemistry. Reading the absence of non-standard
-  biochemistry as a positive report of standard biochemistry over-reads an
-  omission.
-- **"In our image" is morphological.** Likeness to the creators, and the
-  similarity of other humanities to theirs, may report bodily form and moral
-  standing rather than molecular identity. Only the interfertility report
-  (TBWTT-2:55) bears on genetic compatibility, and it concerns the Elohim and
-  Earth's humanity alone.
-- **The gloss belongs to its era.** Raël's 1979 alphabet restates the
-  popular-science picture of a universal genetic code current in the 1970s,
-  loosely (atoms for nucleotides). It reports the commentator's science
-  education, not content from the messages.
-- **The convergence as era projection.** The canon's engineering vocabulary may
-  reflect its authorship in the decade recombinant DNA arrived, so that the
-  "predicted convergence" is the era's ambient biotechnological ambition read
-  back as foresight.
-- **Feasibility is cheap.** Once a technology can imitate a mythic act, every
-  such myth becomes "feasible." The availability of a mechanism selects the
-  framework no more than it selects any other creation story.
-- **Category comfort.** Directed panspermia is itself marginal. Crick, in *Life
-  Itself* (1981), set the idea out at length while acknowledging its speculative
-  standing, and situating the hypothesis within it borrows respectability from a
-  slot science keeps as a curiosity.
-
-## Distinguished from adjacent concepts
-
-- **Astrobiology and exobiology** study life beyond Earth, whatever its chemistry.
-  Laboratory xenobiology builds alternative chemistries on Earth.
-- **[Synthetic genomics](../synthetic-genomics/)** designs and synthesizes whole
-  genomes, so far within the standard four-letter chemistry.
-- **[Pantropy](../pantropy/)** adapts organisms to environments other than their
-  native one. It is defined by the environment, not by the chemistry, and the
-  canon's version (TBWTT-4:61) specifies an atmosphere only.
-- **[Terraforming](../terraforming/)** adapts a planet to existing life, the
-  converse of pantropy. TBWTT-4:61 names relocation to another planet as the
-  alternative to adapted humanoids.
+Wheel of Heaven holds that all life on Earth was designed in this way.
+It reads the first story as the problem that xenobiologists face today, solved by distance: a firewall keeps new life apart by its chemistry, and the Elohim made theirs on another world.
+On this reading the chemistry that xenobiologists call natural was itself once designed.
