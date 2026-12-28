@@ -138,7 +138,7 @@ Zoroastrian cosmology is a single history with an end.
 For three thousand years the creation existed only in spirit.
 For another three thousand the first man and the first ox lived undisturbed.
 Then the evil spirit broke in: for three thousand years good and evil are mixed, and for the last three thousand the evil spirit is disabled, until the resurrection.
-The text sets each thousand years under a sign of the zodiac: “it was six thousand years when the millennium reign came to Libra, the adversary rushed in”.{{ <cite id="8" text="[8]" title="Bundahishn 1.8–22; 34.1–9, trans. West" /> }}
+The text names the signs of the zodiac that rule its thousand-year periods: “it was six thousand years when the millennium reign came to Libra, the adversary rushed in”.{{ <cite id="8" text="[8]" title="Bundahishn 1.8–22; 34.1–9, trans. West" /> }}
 This is an ancient link between ages and signs, but the signs follow in their yearly order and the unit is a round thousand years, so precession is not involved.
 
 Its periods of three thousand years are much older than the book.
