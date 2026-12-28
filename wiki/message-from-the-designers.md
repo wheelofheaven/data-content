@@ -1,7 +1,7 @@
 +++
 title = "Message from the Designers"
 slug = "message-from-the-designers"
-description = "Message from the Designers (in full Intelligent Design: Message from the Designers, Nova Distribution, 2005) is the consolidated English-language edition of the three foundational books of the Raëlian canon — Le Livre qui dit la vérité (The Book Which Tells the Truth, 1974), recording the December 13, 1973 encounters at the Puy de Lassolas volcanic crater near Clermont-Ferrand; Les Extra-Terrestres m'ont emmené sur leur planète (Extra-Terrestrials Took Me to Their Planet, 1975), recording the October 7, 1975 second encounter at Roc Plat and the visit to the Planet of the Eternals; and Accueillir les Extra-terrestres (Let's Welcome the Extra-terrestrials, 1979), publishing the previously withheld biological-parentage disclosure alongside the New Revelations material — together with subsequent additions. The volume is the Wheel of Heaven corpus's standard citation text for the Raëlian source material: the corpus's Tier 0 references resolve to this consolidated edition, and the house citation convention names it explicitly ('Claude Vorilhon's Message from the Designers, consolidating Le Livre qui dit la vérité, 1974; Les Extra-Terrestres m'ont emmené sur leur planète, 1975; and Accueillir les Extra-Terrestres, 1979'). Where the French originals quote the Bible chiefly through the Édouard Dhorme translation, the English omnibus uses principally the Restored Name King James Version, which restores Elohim and Yahweh to the biblical text — an editorial choice the corpus treats as interpretively significant. This entry covers the volume itself — its component books, publication history, structure, and citation conventions; the catalogue of texts and traditions the canon engages is treated separately in the Reference corpus of the Raëlian canon entry."
+description = "Message from the Designers (2005) collects Raël's three books of 1974, 1975 and 1979 in English: first editions, translations, contents, voices and reception."
 template = "wiki-page.html"
 toc = true
 
@@ -9,249 +9,205 @@ toc = true
 core_claim_ids = ["woh-claim-0001"]
 core_versions = { woh-claim-0001 = "1.0.0" }
 category = "Raëlism"
-editorial_pass = "2026-05"
 entry_type = "text"
 claim_type = "direct"
-alternative_names = ["Intelligent Design: Message from the Designers", "Intelligent Design (2005 omnibus)", "the Messages", "the consolidated edition", "the 2005 English omnibus", "Le Livre qui dit la vérité (component)", "Les Extra-Terrestres m'ont emmené sur leur planète (component)", "Accueillir les Extra-terrestres (component)"]
-timeline = ["age-of-aquarius"]
-
+editorial_pass = "2026-12"
+timeline = ["aquarius"]
+summary = "Intelligent Design: Message from the Designers (2005) is the collected English edition of the three books by Raël on which the Raëlian movement rests. The books first appeared in French in 1974, 1975 and 1979 and have been issued since under many titles. They combine speeches that Raël presents as dictated by a visitor from another planet with his own narrative, essays and answers, and with testimonies by followers."
+alternative_names = ["Intelligent Design: Message from the Designers", "The Raëlian Messages", "The Final Message", "The True Face of God", "Le Message donné par les extra-terrestres (French)"]
 see_also = [
-    { title = "Reference corpus of the Raëlian canon", path = "/wiki/reference-corpus-of-the-raelian-canon/", description = "The catalogue of texts and traditions the three canonical books quote or allude to — the companion entry to this one." },
-    { title = "Raël", path = "/wiki/rael/", description = "Claude Vorilhon, author of the three component books and of the consolidated edition's framing material." },
-    { title = "Raëlism", path = "/wiki/raelism/", description = "The movement constituted by the books this volume consolidates." },
-    { title = "Elohim", path = "/wiki/elohim/", description = "The civilization whose message the volume's title names; the 'Designers' of the English title." },
-    { title = "Yahweh", path = "/wiki/yahweh/", description = "President of the Council of the Eternals and the principal speaker across the first two component books." },
-    { title = "Dhorme Bible translation", path = "/wiki/dhorme-bible-translation/", description = "The French Bible the first book's exegesis was conducted through; the omnibus substitutes the RNKJV." },
-    { title = "Genesis", path = "/wiki/genesis/", description = "The biblical book whose chapter-by-chapter re-reading forms the exegetical core of the first component book." },
-    { title = "New Commandments", path = "/wiki/new-commandments/", description = "The Aquarian-age program delivered across the contacts and recorded in the component books." },
-    { title = "Embassy", path = "/wiki/embassy/", description = "The project the canon specifies — requested in the first book and developed across the third." },
-    { title = "The Truth", path = "/wiki/the-truth/", description = "The corpus term for the message content the volume's first component book is named after." },
-    { title = "Apocalypse", path = "/wiki/apocalypse/", description = "The unveiling-age framing within which the volume's publication history sits." },
-    { title = "Council of the Eternals", path = "/wiki/council-of-the-eternals/", description = "The Elohim governing body described at length in the second component book's planet visit." },
+    { title = "Reference corpus of the Raëlian canon", path = "/wiki/reference-corpus-of-the-raelian-canon/", description = "How the three books are divided and who speaks in them, with the scriptures they quote." },
+    { title = "Raël", path = "/wiki/rael/", description = "The author, born Claude Vorilhon in 1946." },
+    { title = "Raëlism", path = "/wiki/raelism/", description = "The religious movement founded on the books." },
+    { title = "Puy-de-Lassolas Encounter", path = "/wiki/puy-de-lassolas-encounter/", description = "The meetings of December 1973 that the first book reports." },
+    { title = "Dhorme Bible Translation", path = "/wiki/dhorme-bible-translation/", description = "The French Bible quoted in the French editions." },
+    { title = "Jean Sendy", path = "/wiki/jean-sendy/", description = "The French author whose readings of Genesis preceded the first book." },
+    { title = "Intelligent Design", path = "/wiki/intelligent-design/", description = "The argument for design in nature from which the 2005 edition took its title." },
+    { title = "Sendy and the Raëlian Messages", path = "/articles/sendy-and-the-raelian-messages/", description = "A comparison of the first book with Sendy's earlier books, passage by passage." },
 ]
-
-footnotes = [
-    { content = "On terminology: the consolidated edition's full trade title is *Intelligent Design: Message from the Designers*; corpus prose shortens it to *Message from the Designers*, and the Raëlian movement's own usage refers to the component books collectively as 'the Messages.' The corpus reserves *Intelligent Design* alone for the general design-argument topic (treated in the dedicated Intelligent design entry) to avoid collision between the volume title and the concept." },
-    { content = "The component books' imprint dating is not perfectly uniform across the corpus's own records. The corpus's source register carries *The Book Which Tells the Truth* under 1973 (the year of the reported contact), while the narrative treatments consistently date publication to early 1974; the second book is dated 1975 in the house citation convention, 1975/76 in the biographical treatments, and 1976 in the source register; and one corpus surface summarizes the second encounter under a July 31, 1975 date where the principal treatments use October 7, 1975. The house convention — 1974, 1975, 1979 — follows the description-level citation formula." },
-    { content = "The consolidated edition is cited across the corpus under the Nova Distribution imprint (2005); the bibliography of the Raëlism entry also records a 2005 *Message from the Designers* issue under Tagman Press. Since corpus references resolve by title, year, and source id rather than by imprint, the variation is bibliographic only." },
-    { content = "Where the French and English editions differ in their biblical quotations, the canon itself notes the divergence in its editorial apparatus: the French volumes rely chiefly on Édouard Dhorme's translation, while the English omnibus uses the Restored Name King James Version for most quotations, with occasional use of the New King James Version, the American Standard Version, the Webster Bible, the Hebrew Names Version, and the Darby Translation. The Reference corpus entry treats these translation choices as direct references to specific text-traditions in their own right." },
+references = [
+    { id = "the-book-which-tells-the-truth", locator = "1:3; 1:44; 1:63; 2:3; 2:5; 4:1–115; 5:1–63; 6:1–29; 7:28–36", note = "Quoted from the English text in the Wheel of Heaven library, translated from the French combined edition (© 1998). The printing of 1974 has not been compared." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "1:63–70; 2:22–23; 2:50; 2:114–132; 3:172; 3:259", note = "Quoted from the English text in the Wheel of Heaven library, translated from the French combined edition (© 1998)." },
+    { id = "lets-welcome-the-extraterrestrials", locator = "2:1–22; 2:85–95; 2:231; 3:1–53", note = "Quoted from the movement's own English translation, as printed in the edition of 2005." },
+    { id = "intelligent-design-message-from-the-designers", locator = "Copyright page; contents; pp. xi–xxiii (foreword by Anthony Grey); pp. 103–104; p. 150; pp. 227–355; pp. 356–372; pp. 375–380", note = "Read directly in the English edition of 2005." },
+    { title = "Catalogue général, records for the works of Raël (Claude Vorilhon)", author = "Bibliothèque nationale de France", locator = "ark:/12148/cb345667890 (1974); cb34554447j (1975); cb34595270k (English, 1976); cb34687686h (1979)", url = "http://catalogue.bnf.fr/ark:/12148/cb345667890", note = "Read directly. Source for the titles, imprints and page counts of the first editions." },
+    { title = "Le Message donné par les Extra-Terrestres", author = "Raël", date = "1998", locator = "Avertissement; pp. 7–9; pp. 91–92; pp. 137–138; pp. 207–227", note = "The French combined edition of the first two books, © La Fondation Raëlienne 1998. Read in a digital copy of a printing under the title used from 2000." },
+    { title = "Accueillir les extra-terrestres: ils ont créé l'humanité en laboratoire", author = "Raël", date = "2001", locator = "Avertissement; pp. 9–18; chapters 1–4", note = "The French edition of the third book by Nova Distribution, Geneva. Read directly." },
+    { id = "aliens-adored", locator = "pp. 26–28, 31, 94, 100, 218–219", note = "Read directly. The main academic monograph on the movement." },
+    { id = "is-god-a-space-alien-the-cosmology-of-the-ra-lian-church", locator = "Culture and Cosmos 4/1 (2000), pp. 36–53, at pp. 39, 44–47, 51–52", note = "Read directly in the journal's open-access PDF." },
+    { title = "International Raelian Movement, World Religions and Spirituality Project", author = "Susan J. Palmer", date = "2012", url = "https://wrldrels.org/2016/10/08/international-raelian-movement/", note = "Read directly." },
+    { title = "International Raëlian Movement, in Critical Dictionary of Apocalyptic and Millenarian Movements", author = "Robert Pearson Flaherty", date = "2021", url = "https://www.cdamm.org/articles/international-raelian-movement", note = "Read directly." },
+    { id = "extraterrestrial-exegesis-the-ra-lian-movement-as-a-biblical-religion-nova-relig", locator = "Nova Religio 14/2 (2010), pp. 14–33", note = "Known from its published abstract and from Flaherty." },
+    { id = "new-religious-movements-and-science-rael-s-progressive-patronizing-parasitism", locator = "Zygon 50/1 (2015), pp. 64–83", note = "Known from its published abstract." },
+    { title = "The Final Message (OL485518M) and The True Face of God (OL21115306M), catalog records", author = "Open Library", locator = "Records drawn from the Library of Congress and Laurentian University catalogs", url = "https://openlibrary.org/books/OL485518M", note = "Read directly. Source for the imprints of the two editions of 1998." },
+    { id = "dhorme-bible", note = "The French Bible quoted in the French editions, as the editor's notes of 2005 state." },
+    { id = "rnkjv", note = "The main English Bible of the 2005 edition." },
+    { id = "les-temps-messianiques-ouverture-sur-le-cosmos-the-last-book-the-four-converging", locator = "chapter 17", note = "Jean Sendy's last book, 1975. Read directly in the French digital reissue; the English wording of the quoted remark is a new translation." },
 ]
-
-[[extra.references]]
-id = "intelligent-design-message-from-the-designers"
-locator = "Foreword; preface; consolidated edition (2005)"
-note = "The volume this entry covers: the 2005 consolidated English edition of the three foundational Raëlian books plus subsequent additions; the corpus's standard citation text."
-
-[[extra.references]]
-id = "the-book-which-tells-the-truth"
-locator = "Chapter 1 (The Encounter); the Genesis 1-11 exegesis"
-note = "Vorilhon (Raël, 1974); first component book, recording the December 13, 1973 Puy de Lassolas contact and the six-day teaching."
-
-[[extra.references]]
-id = "extraterrestrials-took-me-to-their-planet"
-locator = "My Life Until the First Encounter; the Roc Plat second contact; the Planet of the Eternals"
-note = "Vorilhon (Raël, 1975/76); second component book, recording the October 7, 1975 contact, the planet visit, and the rules given to Raël's followers."
-
-[[extra.references]]
-id = "lets-welcome-the-extraterrestrials"
-locator = "The New Revelations; An Atheist Religion; the Yes... I am Raelian commentary"
-note = "Vorilhon (Raël, 1979); third component book, publishing the biological-parentage disclosure withheld three years."
-
-[[extra.references]]
-id = "rnkjv"
-note = "Restored Name King James Version; the principal English Bible used across the 2005 omnibus, restoring Elohim and Yahweh to the quoted text."
-
-[[extra.references]]
-id = "dhorme-bible"
-note = "Édouard Dhorme's French Bible translation (1956-1959), the version Vorilhon reports having had with him during the 1973 contact and the quotation base of the French originals."
-
-[[extra.references]]
-id = "rael-dot-org"
-note = "Official International Raëlian Movement website; contemporary distribution point for the consolidated edition."
 
 [extra.infobox]
 rows = [
-    ["type", "Consolidated English edition of the three foundational Raëlian books; the Wheel of Heaven corpus's standard citation text (Tier 0)"],
-    ["full_title", "Intelligent Design: Message from the Designers"],
-    ["author", "Claude Vorilhon (Raël)"],
-    ["publisher", "Nova Distribution, 2005"],
-    ["component_books", "*Le Livre qui dit la vérité* (1974); *Les Extra-Terrestres m'ont emmené sur leur planète* (1975/76); *Accueillir les Extra-terrestres* (1979) — French originals published by Éditions du Message"],
-    ["additional_material", "Foreword and preface; post-1979 additions including the follower commentary preserved in the third book's testimonial section"],
-    ["bible_translations", "Principally the Restored Name King James Version (RNKJV); occasionally the New King James Version, American Standard Version, Webster Bible, Hebrew Names Version, and Darby Translation. French originals: chiefly the Dhorme translation"],
-    ["circulation", "Combined source material translated into approximately thirty languages, with over two million copies sold worldwide as of the 2005 publication"],
-    ["corpus_role", "Principal contemporary English-language access point to the Raëlian source material; target of the corpus's house citation convention and of the intelligent-design-message-from-the-designers source record"],
-    ["reading_editions", "Corpus reading editions per component book in the library: The Book Which Tells the Truth (7 chapters), Extraterrestrials Took Me to Their Planet (3 chapters), Let's Welcome the Extraterrestrials (4 chapters), each with numbered paragraphs"],
+    ["type", "Collected edition of three books, the founding texts of Raëlism"],
+    ["author", "Raël (Claude Vorilhon, born 1946)"],
+    ["original_language", "French"],
+    ["first_editions", "1974, 1975 and 1979"],
+    ["first_english_translation", "1976, first two books"],
+    ["collected_edition", "*Intelligent Design: Message from the Designers*, Nova Distribution, 2005"],
+    ["rights", "All rights reserved, © The Raelian Foundation"],
 ]
 +++
 
-***Message from the Designers*** — in full ***Intelligent Design: Message from the Designers*** (Nova Distribution, 2005) — is the consolidated English-language edition of the three foundational books of the Raëlian canon: *Le Livre qui dit la vérité* (*The Book Which Tells the Truth*, 1974),{{ <cite id="the-book-which-tells-the-truth" text="[2]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974)" /> }} *Les Extra-Terrestres m'ont emmené sur leur planète* (*Extra-Terrestrials Took Me to Their Planet*, 1975),{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[3]" title="Vorilhon (Raël), *Extra-Terrestrials Took Me to Their Planet* (1975/76)" /> }} and *Accueillir les Extra-terrestres* (*Let's Welcome the Extra-terrestrials*, 1979),{{ <cite id="lets-welcome-the-extraterrestrials" text="[4]" title="Vorilhon (Raël), *Let's Welcome the Extra-terrestrials* (1979)" /> }} together with subsequent additions.{{ <cite id="intelligent-design-message-from-the-designers" text="[1]" title="Vorilhon (Raël), *Intelligent Design: Message from the Designers* (2005) — the consolidated edition" /> }} The three books record the two contact events at the origin of {% <wiki slug="raelism"> %}Raëlism{% </wiki> %} — the December 13, 1973 encounters at the Puy de Lassolas volcanic crater near Clermont-Ferrand and the October 7, 1975 second encounter at Roc Plat — and the body of teaching {% <wiki slug="rael"> %}Raël{% </wiki> %} (Claude Vorilhon) reports having received across them.{{ <footnote id="1" /> }}
+**Message from the Designers**, in full *Intelligent Design: Message from the Designers* (2005), is the collected English edition of the three books by {% <wiki slug="rael"> %}Raël{% </wiki> %} (Claude Vorilhon, born 1946) on which the {% <wiki slug="raelism"> %}Raëlian movement{% </wiki> %} rests.
+The books first appeared in French in 1974, 1975 and 1979.
+They report meetings with a visitor from another planet and set down what Raël says the visitor dictated to him.{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, copyright page and contents" /> }}{{ <cite id="5" text="[5]" title="Bibliothèque nationale de France, catalogue records" /> }}
 
-Within the Wheel of Heaven corpus, the volume functions as the **standard citation text** for the Raëlian source material. The Messages are one major source among those the corpus examines, and an object of source criticism in their own right; they do not decide what the other sources mean. When the corpus quotes them, it quotes this specific edition: it is the principal contemporary English-language access point to the source material, the text base for the corpus's exegetical entries, and the target of the house citation convention by which other entries name the compiled canon. When a corpus entry cites "Claude Vorilhon's *Message from the Designers* (consolidating *Le Livre qui dit la vérité*, 1974; *Les Extra-Terrestres m'ont emmené sur leur planète*, 1975; and *Accueillir les Extra-Terrestres*, 1979)," this volume — and this entry — is what the convention points at.
+The books teach that human scientists from another world, the {% <wiki slug="elohim"> %}Elohim{% </wiki> %} of the Hebrew Bible, made life on Earth, that the prophets were their messengers, and that they wish to be received in an {% <wiki slug="embassy"> %}embassy{% </wiki> %}.
+Much of the first book is a commentary on the Bible in the visitor's voice.
+The other two add a second dictated message, Raël's life story, rules of conduct, essays, answers to journalists and testimonies by followers.
 
-This entry covers the volume itself: its three component books, its publication history and editions, its structure, and the conventions by which the corpus cites it. The companion entry, the {% <wiki slug="reference-corpus-of-the-raelian-canon"> %}Reference corpus of the Raëlian canon{% </wiki> %}, covers the other direction — the texts, traditions, and figures the canonical books themselves quote or allude to. The two entries divide the labor deliberately: this one describes the citation text; that one maps its intertextual field.
+Raël is the only witness to the dictation, and no outside evidence for it is known.
+Scholars of new religions study the books as the founding texts of a UFO religion, meaning a religion whose teaching rests on visits from other worlds.{{ <cite id="is-god-a-space-alien-the-cosmology-of-the-ra-lian-church" text="[9]" title="Chryssides, Is God a Space Alien?, pp. 39, 52" /> }}{{ <cite id="11" text="[11]" title="Flaherty, International Raëlian Movement" /> }}
 
-## The title
+## Title
 
-The 2005 edition's title has two parts, and the corpus uses them differently.
+The word “message” has gone with the books from the start.
+The press that issued the first in 1974 was called Édition du Message.
+The subtitle of the second, in 1975, was *le 2e message qu'ils m'ont donné* (“the second message they gave me”), and its visitor announces “a second message which will complete the one I dictated to you in December 1973” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={22}> %}*Extraterrestrials* 2:22{% </libref> %}).{{ <cite id="5" text="[5]" title="BnF, records cb345667890 and cb34554447j" /> }}
+Raëlians speak of the whole teaching as “the Message”.{{ <cite id="10" text="[10]" title="Palmer, International Raelian Movement" /> }}
 
-**"Intelligent Design"** places the volume, at the trade-title level, within the design-argument register — the claim that terrestrial life is the product of deliberate design. The corpus reserves the bare phrase for the general design-argument topic, treated in the dedicated {% <wiki slug="intelligent-design"> %}Intelligent design{% </wiki> %} entry, which also handles the volume's deliberate distinction from the religious intelligent-design movement: the canon's designers are the Elohim, an advanced civilization operating through {% <wiki slug="genetic-engineering"> %}genetic engineering{% </wiki> %}, not a supernatural creator.
+The words *Intelligent Design* were added in 2005, during the American dispute over teaching {% <wiki slug="intelligent-design"> %}intelligent design{% </wiki> %} in schools.
+In the foreword the journalist Anthony Grey, Raël's English-language publisher, explains the choice by an article of 2004 in which Stephen C. Meyer of the Discovery Institute argued for design in biology.{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, pp. xvi, xix–xx" /> }}
+Raël's postscript separates his teaching from that movement.
+He calls it “atheist Intelligent Design” and charges American religious conservatives with using the theory as “camouflage” to bring religion back into schools.{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, pp. 366–367" /> }}
 
-**"Message from the Designers"** is the operative title in corpus usage — the phrase names what the component books present themselves as: not treatises arguing a position but the record of a message delivered by its senders, through a designated messenger, at a designated moment. It is also the form the corpus's citation convention and this entry's own title use.
+## Publication history
 
-Within the Raëlian movement's own usage, the component books are referred to collectively as **"the Messages."** The corpus registers the devotional short form among the volume's alternative names but uses the bibliographic title in citation contexts.{{ <footnote id="1" /> }}
+### The French books
 
-## The volume's role in the corpus
+In the first book the visitor tells Vorilhon: “You will write down everything I tell you and have the book containing these writings published” ({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={44}> %}*The Book Which Tells the Truth* 1:44{% </libref> %}).
+Vorilhon writes that he sent the manuscript to a publisher in Paris, refused to add his life story to it, got it back only with difficulty, and then published it himself ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={1} verse={64}> %}*Extraterrestrials* 1:64–70{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet 1:64–70" /> }}
 
-The Wheel of Heaven source program places the Raëlian books at **Tier 0** — the project's foundational canon, through which all other tiers (ancient primary sources, scholarship, scientific context, comparative traditions, critical material) are read in dialogue. The consolidated 2005 edition is the operational form that canon takes in the corpus's citation apparatus, for three reasons.
+*Le Livre qui dit la vérité* (*The Book Which Tells the Truth*) was issued in 1974 at Clermont-Ferrand by the Édition du Message, in 160 pages, with the subtitle *j'ai rencontré un extra terrestre* (“I met an extraterrestrial”).{{ <cite id="5" text="[5]" title="BnF, record cb345667890" /> }}
+Raël's narrative says that it came off the presses “in the autumn of 1974”, his postscript of 2005 that he published it “in early 1974”.{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet 1:70" /> }}{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, p. 364" /> }}
 
-**It is the principal contemporary access point.** The combined source material has been translated into approximately thirty languages, with over two million copies sold worldwide as of the 2005 publication;{{ <cite id="intelligent-design-message-from-the-designers" text="[1]" title="*Message from the Designers* (2005) — preface statement on translation and circulation figures" /> }} the consolidated English edition gathered the three foundational books into the single volume through which most contemporary English-language readers meet them, distributed today through the International Raëlian Movement's official channels.{{ <cite id="rael-dot-org" text="[7]" title="rael.org — contemporary distribution point for the consolidated edition" /> }}
+*Les Extra-terrestres m'ont emmené sur leur planète* (*Extraterrestrials Took Me to Their Planet*) followed in 1975 from the same press, now at Brantôme in the Dordogne.
+The library catalog and the French combined edition give 1975; the postscript of 2005 and a profile by the sociologist Susan J. Palmer (2012) give 1976.{{ <cite id="5" text="[5]" title="BnF, record cb34554447j" /> }}{{ <cite id="6" text="[6]" title="Le Message donné par les Extra-Terrestres, Avertissement" /> }}{{ <cite id="10" text="[10]" title="Palmer, International Raelian Movement" /> }}
 
-**Its translation choices matter interpretively.** Where the French originals quote the Bible chiefly through the {% <wiki slug="dhorme-bible-translation"> %}Édouard Dhorme translation{% </wiki> %}{{ <cite id="dhorme-bible" text="[6]" title="Dhorme (1956-1959) — the French Bible Vorilhon consulted during the 1973 contact" /> }} — the version Vorilhon reports having had with him during the 1973 contact — the English omnibus uses principally the **Restored Name King James Version** (RNKJV),{{ <cite id="rnkjv" text="[5]" title="Restored Name King James Version — restores Elohim and Yahweh to the quoted text" /> }} which restores *Elohim* and *Yahweh* to the biblical quotations in place of "God" and "the Lord," with occasional use of the New King James Version, the American Standard Version, the Webster Bible, the Hebrew Names Version, and the Darby Translation. The canon itself notes the divergence in its editorial apparatus, and the corpus treats these translation choices as interpretive positions in their own right.{{ <footnote id="4" /> }}
+*Accueillir les extra-terrestres* (*Let's Welcome the Extraterrestrials*) was published in 1979 by the Fondation raëlienne at Vaduz in Liechtenstein.{{ <cite id="5" text="[5]" title="BnF, record cb34687686h" /> }}
+It opens its second chapter by saying that the Elohim had asked Raël to keep its revelations secret for three years ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={1}> %}*Let's Welcome* 2:1–2{% </libref> %}).
 
-**It stabilizes the citation target.** The three component books exist in multiple French printings, multiple earlier translations, and the corpus's own reading editions; the 2005 consolidation gives the corpus a single stable volume to resolve references against. The corpus's source record for the volume carries the id `intelligent-design-message-from-the-designers`, with the three component books carrying their own records (`the-book-which-tells-the-truth`, `extraterrestrials-took-me-to-their-planet`, `lets-welcome-the-extraterrestrials`) for locators internal to a single book.
+### Translations and collected editions
 
-## The three component books
+| Year | Title | Contents | Publisher |
+|---|---|---|---|
+| 1976 | *The Book Which Tells the Truth; Beings from Outer Space Took Me to Their Planet* | Books 1 and 2, English | Édition du Message, Brantôme |
+| 1978 | *Space Aliens Took Me to Their Planet* | Books 1 and 2, English | Édition du Message; Palmer gives Liechtenstein as the place, Chryssides Canada |
+| 1986 | *The Message Given to Me by Extra-Terrestrials* | Books 1 and 2, English | AOM Corporation, Tokyo |
+| 1986, 1987 or 1989 | *Let's Welcome Our Fathers from Space* | Book 3, English | AOM Corporation, Tokyo; the sources differ on the year |
+| 1998 | *The Final Message* | Books 1 and 2, English | Tagman Press, London and New York |
+| 1998 or 1999 | *The True Face of God*; in 2001 *The Message Given by Extra-Terrestrials* | Books 1 and 2, English | International Raëlian Movement, Geneva (1998); the edition of 2005 says United States, 1999 |
+| 1998 | *Les Messages que m'ont donné les Extra-Terrestres*; in 1999 *Le Vrai Visage de Dieu*; in 2000 *Le Message donné par les Extra-Terrestres* | Books 1 and 2, French | Fondation raëlienne |
+| 2005 | *Intelligent Design: Message from the Designers* | Books 1, 2 and 3, English | Nova Distribution |
 
-The consolidated edition preserves the three books in sequence, each keeping its own internal structure. The corpus maintains a readable edition of each in the library, with the original French text alongside the published English translation and every paragraph numbered for citation.
+The table combines the French library catalog, the notices printed in the French editions and in the English edition of 2005, and the bibliographies of Palmer, Chryssides and Flaherty.{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, copyright page" /> }}{{ <cite id="5" text="[5]" title="BnF, record cb34595270k" /> }}{{ <cite id="7" text="[7]" title="Accueillir les extra-terrestres (2001), Avertissement" /> }}{{ <cite id="aliens-adored" text="[8]" title="Palmer, Aliens Adored, pp. 218–219" /> }}{{ <cite id="is-god-a-space-alien-the-cosmology-of-the-ra-lian-church" text="[9]" title="Chryssides, Is God a Space Alien?, p. 44" /> }}{{ <cite id="11" text="[11]" title="Flaherty, International Raëlian Movement" /> }}{{ <cite id="14" text="[14]" title="Open Library records" /> }}
 
-| Component book | French original | Year | Reading edition | Abbreviation |
-|---|---|---|---|---|
-| [*The Book Which Tells the Truth*](/library/the-book-which-tells-the-truth/) | *Le Livre qui dit la vérité* | 1974 | 7 chapters | TBWTT |
-| [*Extraterrestrials Took Me to Their Planet*](/library/extraterrestrials-took-me-to-their-planet/) | *Les Extra-Terrestres m'ont emmené sur leur planète* | 1975 | 3 chapters | ETTMTTP |
-| [*Let's Welcome the Extraterrestrials*](/library/lets-welcome-the-extraterrestrials/) | *Accueillir les Extra-terrestres* | 1979 | 4 chapters | LWTE |
+The volume of 2005 was the first to join all three books.
+Most of its text revises older translations by Marcus Wenner.{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, pp. xiii, 375" /> }}
+Raël wrote in it that his books had been translated into “nearly thirty languages” by volunteers and had sold more than two million copies; the figures are his own.
+The French national library holds an Esperanto version of all three, made at Rennes in 1983.{{ <cite id="5" text="[5]" title="BnF, records cb348557176, cb34855718j and cb34853236m" /> }}{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, pp. 364–365" /> }}
+The movement offers the volume as a free download, but the text is not in the public domain: the edition is copyright of the Raelian Foundation, with all rights reserved.{{ <cite id="11" text="[11]" title="Flaherty, International Raëlian Movement" /> }}{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, copyright page" /> }}
 
-### The Book Which Tells the Truth (1974)
+## Contents
 
-{% <library book="the-book-which-tells-the-truth" chapter={1} verse={9}> %}
-From very far away…
-{% </library> %}
+### *The Book Which Tells the Truth* (1974)
 
-[*The Book Which Tells the Truth*](/library/the-book-which-tells-the-truth/) (*Le Livre qui dit la vérité*) is the foundational book of the canon, recording the December 13, 1973 first contact. In the account, Vorilhon — then a 27-year-old motor-sports journalist living in Clermont-Ferrand — walked into the Puy de Lassolas volcanic crater on a misty December morning and watched a small craft, approximately seven meters in diameter, descend silently to about two meters above the ground. The humanoid figure who emerged, approximately 1.20 meters tall with long dark hair and a beard, communicated in fluent French, and over six successive mornings delivered the teaching the book records. The figure identified himself as an officer of the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}, with subsequent material identifying him as {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %}, president of the {% <wiki slug="council-of-the-eternals"> %}Council of the Eternals{% </wiki> %}. During the contact the figure gave Vorilhon the name Raël.
+The first book has seven chapters and is set on six mornings of December 1973.
 
-The body of the book is a re-reading of the Hebrew Bible conducted through the Dhorme translation Vorilhon had brought with him. The opening chapters work through the primaeval history of {% <wiki slug="genesis"> %}Genesis{% </wiki> %} chapter by chapter — creation as planetary-scale genetic engineering, the Garden of {% <wiki slug="eden"> %}Eden{% </wiki> %} as the creation site, the {% <wiki slug="great-flood"> %}Flood{% </wiki> %} and {% <wiki slug="noahs-ark"> %}Noah's ark{% </wiki> %} read as a genetic-preservation operation, the {% <wiki slug="tower-of-babel"> %}Tower of Babel{% </wiki> %} and the scattering of the creators' offspring ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={72}> %}TBWTT 2:72{% </libref> %}), {% <wiki slug="sodom-and-gomorrah"> %}Sodom and Gomorrah{% </wiki> %} — before continuing through Exodus, the fall of Jericho, the Samson narratives, Elijah's ascent, and Ezekiel's vision. The New Testament material centers on the Gospel of Matthew and the role of {% <wiki slug="jesus"> %}Jesus{% </wiki> %} within the cumulative prophetic tradition.
+1. *The Encounter*: Vorilhon meets a small bearded man beside a craft in the crater of the {% <wiki slug="puy-de-lassolas-encounter"> %}Puy de Lassolas{% </wiki> %} and is told to come back with a Bible.
+2. *The Truth*: the visitor explains Genesis 1–22 as the work of scientists, from the creation to the Flood, Babel, Sodom and the sacrifice of Abraham.
+3. *Watching Over the Chosen People*: the longest chapter, on Moses, Jericho, Samson, the Temple, Elijah, Ezekiel and the later prophets.
+4. *The Role of Christ*: the Gospels, with the miracles explained by technology.
+5. *The End of the World*: 1946 as the first year of a new era, the churches, the State of Israel, and traces of the Elohim in other religions.
+6. *The New Commandments*: {% <wiki slug="geniocracy"> %}geniocracy{% </wiki> %} (government by the most intelligent), common ownership with leases of forty-nine years, a world government, and the request for an embassy.
+7. *The Elohim*: questions and answers about the visitors' world, and Raël's closing appeal to the reader.{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth, chapters 1–7" /> }}
 
-Beyond the exegesis, the book reports the forward-looking content of the teaching: the end-of-the-world and root-of-all-religions material, the Aquarian-age program, and the request that humanity build an {% <wiki slug="embassy"> %}embassy{% </wiki> %} to receive the Elohim officially. The book's title supplied the corpus term {% <wiki slug="the-truth"> %}the Truth{% </wiki> %} for the message content itself. The corpus's reading edition divides the book into 7 chapters.
+The visitor chooses among the scriptures: “Only the parts of the Bible I am going to translate for you are important”, and the rest is “merely poetic chatter” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={3}> %}2:3{% </libref> %}).
 
-### Extra-Terrestrials Took Me to Their Planet (1975)
+### *Extraterrestrials Took Me to Their Planet* (1975)
 
-{% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={50}> %}
-My name is Yahweh and I am the president of the council of the eternals.
-{% </library> %}
+The second book has three chapters.
+The first tells Raël's life up to 1973 and his first public talks.
+The second reports a new meeting on October 7, 1975, a journey to the visitors' planet, and a second dictated message, in which the speaker names himself {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %} ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={50}> %}2:50{% </libref> %}) and gives new commandments and an address to the people of Israel.
+The third, “The Keys”, is a rule of life on education, sexuality, meditation, justice and death.{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet, chapters 1–3" /> }}
 
-[*Extraterrestrials Took Me to Their Planet*](/library/extraterrestrials-took-me-to-their-planet/) (*Les Extra-Terrestres m'ont emmené sur leur planète*) records the second contact, dated in the corpus's principal treatment to October 7, 1975, at Roc Plat near Brantôme in the Périgord. In the account, Raël was taken aboard a craft and transported to the Elohim's home world — the **Planet of the Eternals** in Raëlian terminology, treated at length in the {% <wiki slug="elohim-home-planet"> %}Elohim Home Planet{% </wiki> %} entry. The book reports the world in detail: the Council of the Eternals presided over by Yahweh — {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={50}> %}"My name is Yahweh and I am the president of the council of the eternals"{% </libref> %} — the post-scarcity civilization of biological robots and atomic-based energy, and the earlier prophets (Moses, Elijah, Buddha, Jesus, Muhammad, among others) preserved on the home world through the Elohim's cloning-and-memory-transfer biotechnology.
+### *Let's Welcome the Extraterrestrials* (1979)
 
-The book carries the canon's practical instructions: the rules Yahweh gives during the second contact for those who follow Raël (chapter 2, paragraphs 115–120) and the chapter "The Keys" (chapter 3), which takes up geniocracy again. The {% <wiki slug="new-commandments"> %}new commandments{% </wiki> %} proper — {% <wiki slug="geniocracy"> %}geniocracy{% </wiki> %}, {% <wiki slug="humanitarianism"> %}humanitarianism{% </wiki> %}, world government — belong to the first book (TBWTT chapter 6). It also carries some of the canon's most-cited comparative material: a passage on Buddhism (2:24), the direct Qur'an citations (Suras 21, 54, and 56), and the reading of Ezekiel 37's valley of dry bones as a description of the biological-creation machinery.
+The third book has four chapters.
+The first gives Raël's answers to the questions journalists asked most often.
+The second, “The New Revelations”, distinguishes Satan from Lucifer as leaders of opposed groups among the Elohim, reports that Yahweh is Raël's father, and closes with a message from Yahweh that puts the chance of humanity destroying itself at 99 percent ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={231}> %}2:231{% </libref> %}).
+The third, “An Atheist Religion”, holds two essays, one on the words angel, messiah and church and one on personal responsibility.
+The fourth collects seven texts signed by six Raëlians, two of them by the chemical engineer Marcel Terrusse.{{ <cite id="lets-welcome-the-extraterrestrials" text="[3]" title="Let's Welcome the Extraterrestrials, chapters 1–4" /> }}{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, pp. 227–355" /> }}
 
-The opening section, "My Life Until the First Encounter," is the principal autobiographical source on Vorilhon's pre-1973 life — the 1946 Vichy birth the source frames as deliberately placed at the Aquarian-age opening, his grandmother's 1947 sighting of a craft over Ambert, the motor-sports journalism career and the founding of his own motor-sport magazine. The corpus's reading edition divides the book into 3 chapters.
+### Later additions
 
-### Let's Welcome the Extra-terrestrials (1979)
+The edition of 2005 ends with an addendum.
+It holds a report of lights seen by about fifty Raëlians on October 7, 1976, two short messages attributed to Yahweh or the Elohim and dated March 14, 1978 and December 13, 1997, a change to the rules on the movement's leadership, and a text by Raël on the United Nations.
+The message of 1997 opens the request for an embassy to every country.{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, pp. 356–363" /> }}
 
-{% <library book="lets-welcome-the-extraterrestrials" chapter={1} verse={70}> %}
-There is no "God", but there are the Elohim… there is no autonomous soul flying from the body after death, but there is the genetic code which allows access to eternal life.
-{% </library> %}
+## Speakers
 
-[*Let's Welcome the Extraterrestrials*](/library/lets-welcome-the-extraterrestrials/) (*Accueillir les Extra-terrestres*) is the third book, published in 1979. Its headline content is the **biological-parentage disclosure**: during the 1975 contact Raël was informed that Yahweh was his biological father, with the request that publication be withheld for three years to avoid what the source describes as a serious imbalance in public reception. The 1979 book published the disclosure on schedule.
-
-The book is structured differently from its predecessors — less a contact narrative than a consolidation. It opens with a wide-ranging question-and-answer section addressing the most common questions raised after the first two messages; continues with **The New Revelations**, including the canon's extended reading of the Revelation of John as a dictation delivered through a visual-display apparatus (the {% <wiki slug="apocalypse"> %}Apocalypse{% </wiki> %} read as unveiling rather than destruction); frames Raëlism explicitly as an **atheist religion** — {% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={70}> %}"There is no 'God', but there are the Elohim"{% </libref> %} — and closes with commentaries and testimonials from early Raëlians. The book also develops the embassy project that has organized the movement's activity since.
-
-The testimonial section includes the follower commentary *Yes... I am Raelian*, whose enumeration of surviving "traces" (the Kojiki, the Popol Vuh, the Epic of Gilgamesh, the Mahābhārata, the Chronicle of Akakor) has been canonized by preservation across editions; its status as a follower's synthesis rather than Raël's own voice is discussed in the {% <wiki slug="reference-corpus-of-the-raelian-canon"> %}Reference corpus{% </wiki> %} entry. The corpus's reading edition divides the book into 4 chapters.
-
-## Publication history and editions
-
-The publication history the corpus works from:
-
-- **1974** — *Le Livre qui dit la vérité* published in French by Éditions du Message, within months of the reported December 1973 contact. Publication was followed the same year by Raël's first public talks and the founding of MADECH, the predecessor organization of the International Raëlian Movement.
-- **1975/76** — *Les Extra-Terrestres m'ont emmené sur leur planète* published by Éditions du Message. The corpus's principal treatments date the book's composition to 1975 and register the 1975/76 spread in its imprint dating (see *Dating and edition notes* below).{{ <footnote id="2" /> }}
-- **1979** — *Accueillir les Extra-terrestres* published by Éditions du Message, completing the foundational trilogy.
-- **1974-2005** — the books circulate in successive French printings and in translation, reaching approximately thirty languages and over two million copies sold by 2005.
-- **2005** — the consolidated English edition, *Intelligent Design: Message from the Designers*, published by Nova Distribution, gathering the three books plus subsequent additions into the movement's principal contemporary access point.{{ <cite id="intelligent-design-message-from-the-designers" text="[1]" title="*Message from the Designers* (2005) — the consolidation" /> }} The corpus bibliography also records a 2005 *Message from the Designers* issue under the Tagman Press imprint; the corpus cites the volume by title and year rather than by imprint.{{ <footnote id="3" /> }}
-
-### Adjacent Vorilhon works outside the volume
-
-The consolidated edition collects the foundational trilogy; it does not collect the rest of the Vorilhon bibliography. The corpus distinguishes the volume from the adjacent works, which carry their own citation identities:
-
-- ***La Géniocratie*** (*Geniocracy*, 1978) — the elaboration of the first new commandment into a political manifesto.
-- ***La Méditation Sensuelle*** (*Sensual Meditation*, 1980) — the meditation practices the source attributes to the Elohim.
-- ***Oui au clonage humain*** (*Yes to Human Cloning*, 2000) — the engagement with cloning technology following the 1997 Dolly announcement.
-- ***Le Maitreya*** (anthology) — a post-canon collection of Raël's teachings, in which Raël takes the title Maitreya.
-
-Claims sourced to these works are cited against them directly, not against *Message from the Designers*; the volume's citation scope is the trilogy plus its own framing and supplementary material.
-
-### Material beyond the trilogy
-
-The consolidated edition is not a bare reprint. It carries framing and supplementary material around the three books:
-
-- **The foreword and preface** frame the trilogy retrospectively — the foreword opens on the author's birth name and renaming ("The author of these unique writings was born Claude Vorilhon in France in September 1946. He changed his name to Rael, which means 'messenger' in Hebrew, after meeting a human being from another planet."), and the preface registers the movement's institutional maturation, including Raël's remark that the International Raëlian Movement "has become self-sustaining and could now function perfectly well without me."{{ <cite id="intelligent-design-message-from-the-designers" text="[1]" title="*Message from the Designers* (2005) — foreword and preface framing" /> }}
-- **The 1997 addendum**, in which Buddhism is discussed as "the religion closest to the Truth" — one of the post-1979 additions the omnibus preserves alongside the trilogy.
-- **The follower commentary**, most notably the *Yes... I am Raelian* section preserved within the third book's testimonial material, whose enumeration of surviving traces has been canonized by preservation across editions.
-- **The editorial notes on translation**, flagging passages where the Dhorme-based French quotations and the RNKJV-based English quotations diverge, and recording the supplementary English translations drawn on.{{ <footnote id="4" /> }}
-
-The edition's biblical quotations are re-based from the Dhorme French onto the RNKJV and its supplementary English translations. The re-basing is the omnibus's most consequential editorial intervention: several of the canon's exegetical moves are sensitive to which rendering a reader has in front of them, and the corpus's own philological entries flag the divergences where they matter.
-
-## Citation conventions across the corpus
-
-The corpus cites the volume at three levels of resolution.
-
-**The description-level convention.** Entry descriptions and summary prose cite the compiled canon by the consolidated title with the components enumerated: "Claude Vorilhon's *Message from the Designers* (consolidating *Le Livre qui dit la vérité*, 1974; *Les Extra-Terrestres m'ont emmené sur leur planète*, 1975; and *Accueillir les Extra-Terrestres*, 1979)." The convention names the citation text and its components in one move, and links on the consolidated title resolve here.
-
-**The source-record level.** Reference frontmatter across the wiki, articles, and timeline resolves against stable ids in the corpus's source register: `intelligent-design-message-from-the-designers` for the consolidated volume, and `the-book-which-tells-the-truth`, `extraterrestrials-took-me-to-their-planet`, and `lets-welcome-the-extraterrestrials` for the component books. The consolidated id is the conventional choice when a claim spans the trilogy or engages the omnibus's own editorial apparatus; the component ids are the conventional choice when a locator points inside a single book.
-
-**The chapter-and-paragraph level.** The corpus's library reading editions number every paragraph, giving the canon a stable chapter:paragraph citation grammar analogous to biblical chapter-and-verse. In running prose the books are abbreviated **TBWTT**, **ETTMTTP**, and **LWTE** — so the Babel episode is cited as {% <libref book="the-book-which-tells-the-truth" chapter={2} verse={72}> %}TBWTT 2:72{% </libref> %}, Yahweh's self-identification as {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={50}> %}ETTMTTP 2:50{% </libref> %}, and the atheist-religion formula as {% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={70}> %}LWTE 1:70{% </libref> %} — each reference deep-linking into the corresponding library edition. This is the citation form the corpus's close-reading work (the articles and the exegetical wiki entries) uses for canon-internal quotation.
-
-## Reception and scholarly treatment
-
-Outside the corpus's framework, the books are treated principally as the founding scriptures of a contemporary new religious movement. The main lines of engagement:
-
-**New-religious-movement scholarship** provides the most sustained treatment. Susan J. Palmer's *Aliens Adored: Raël's UFO Religion* (Rutgers University Press, 2004) is the principal book-length scholarly study of the movement the books founded, drawing on extensive ethnographic fieldwork; Massimo Introvigne and CESNUR, James R. Lewis (*The Gods Have Landed: New Religions from Other Worlds*, SUNY Press, 1995), and George D. Chryssides have produced further substantial engagement. The general scholarly position treats Raël as a sincere religious figure rather than a deliberate fraud — registering the consistent five-decade pattern of behavior organized around the books' program — while not endorsing the books' claims about the 1973 and 1975 contact events, on which no scholarly consensus exists.
-
-**UFO-religion studies** (Christopher Partridge's *UFO Religions*, Routledge, 2003; Diana G. Tumminia's *Alien Worlds*, Syracuse University Press, 2007; Mikael Rothstein) situate the books within the broader mid-century contactee tradition — Adamski, Klarer, Meier — while noting what distinguishes them within it: the systematic textual corpus, the elaborated exegetical program, and the durable institutional movement the books produced, features most contactee literature lacks.
-
-**Journalistic treatment** across the French and international press has been generally skeptical-critical, focused less on the books' content than on the movement's controversies (the 2002 Clonaid announcement, the original symbol, the French anti-cult classifications). The corpus's position, developed in the {% <wiki slug="rael"> %}Raël{% </wiki> %} entry, is that mainstream scholarship has engaged the *movement* and its institutional development substantially, but the *content* of the books — the specific Genesis exegesis, the cosmological teaching, the precessional framing — only thinly; the corpus's exegetical entries work at that content level.
-
-The corpus registers the gap honestly: the books' account of their own origin is a canon-internal claim, not a scholarly consensus position. This entry's `claim_type` is nonetheless *direct*, because the entry describes the published volume — its components, dates, editions, and conventions — rather than asserting the truth of what the volume reports.
-
-## Application across the corpus
-
-The volume is the citation target for the corpus's Tier 0 references (Tier 0 names the Raëlian source family; it is not a ranking of authority). A non-exhaustive map of where its content surfaces:
-
-### The Raël and Raëlism entries
-
-The biographical record ({% <wiki slug="rael"> %}Raël{% </wiki> %}) and the institutional-doctrinal record ({% <wiki slug="raelism"> %}Raëlism{% </wiki> %}) are both built principally on the volume's content — the contact narratives, the autobiographical "My Life Until the First Encounter" section, and the movement's self-descriptions across the three books and the 2005 framing material.
-
-### The Reference corpus entry
-
-The {% <wiki slug="reference-corpus-of-the-raelian-canon"> %}Reference corpus of the Raëlian canon{% </wiki> %} uses the 2005 omnibus explicitly as its text base — the catalogue of what the canon quotes and alludes to is compiled against this edition, with the Dhorme/RNKJV divergence handled as part of the catalogue itself.
-
-### The Elohim entries
-
-The {% <wiki slug="elohim"> %}Elohim{% </wiki> %}, {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %}, {% <wiki slug="elohim-home-planet"> %}Elohim Home Planet{% </wiki> %}, and {% <wiki slug="council-of-the-eternals"> %}Council of the Eternals{% </wiki> %} entries draw their specifications — the home-world description, the Council's composition, the parasang distances — from the second component book's planet-visit account as consolidated in the volume.
-
-### The cosmological and ethical entries
-
-The volume is the primary source for the {% <wiki slug="fractal-cosmology"> %}fractal cosmology{% </wiki> %} (the infinite-in-both-directions teaching of the second book) and for the {% <wiki slug="four-levels"> %}four-level moral framework{% </wiki> %}, both cited against the consolidated edition in the corpus's source register.{{ <cite id="intelligent-design-message-from-the-designers" text="[1]" title="*Message from the Designers* (2005) — primary source for the fractal cosmology and the four-level framework" /> }}
-
-### The exegetical entries and articles
-
-The corpus's Genesis-and-Hebrew-Bible entries ({% <wiki slug="genesis"> %}Genesis{% </wiki> %}, {% <wiki slug="great-flood"> %}Great Flood{% </wiki> %}, {% <wiki slug="tower-of-babel"> %}Tower of Babel{% </wiki> %}, and the broader exegetical set) and the close-reading articles cite the canon at chapter:paragraph resolution through the TBWTT / ETTMTTP / LWTE grammar described above, resolving into the component books' library reading editions.
-
-### The program entries
-
-The {% <wiki slug="new-commandments"> %}New Commandments{% </wiki> %}, {% <wiki slug="geniocracy"> %}geniocracy{% </wiki> %}, {% <wiki slug="embassy"> %}Embassy{% </wiki> %}, and {% <wiki slug="apocalypse"> %}Apocalypse{% </wiki> %} entries draw the Aquarian-age program content from across the trilogy — the first book's embassy request, the second book's commandments, the third book's project development.
-
-## Relationship to the Reference corpus entry
-
-This entry and the {% <wiki slug="reference-corpus-of-the-raelian-canon"> %}Reference corpus of the Raëlian canon{% </wiki> %} entry are deliberately complementary. This entry treats the canon as a *published object*: the consolidated volume, its component books, its editions, and the conventions by which the corpus cites it. The Reference corpus entry treats the canon as a *reading subject*: the texts, translations, figures, and traditions the three books themselves quote, paraphrase, or gesture toward — the Hebrew Bible loci, the Qur'an citations, the Kabbalah passage, the trace lists. Questions about what the canon *says about other texts* belong there; questions about *which text the corpus is reading when it cites the canon* belong here.
-
-The division matters for citation hygiene. The canon claims revelation, not derivation: the books present prior religious literature as imperfect records of earlier Elohim contact rather than as their own sources. Keeping the volume-entry and the intertextual-catalogue separate lets the corpus describe the published object precisely without importing that interpretive question into every bibliographic reference.
-
-## Dating and edition notes
-
-A few edition-level tensions in the corpus's own records are worth registering.
-
-**The second book's dating.** The corpus's principal treatments date the second contact to October 7, 1975 and the second book's publication to 1975/76 — the composition following immediately on the contact, with imprint dating spanning the year boundary. The corpus's source register carries the book under a 1976 publish date, and one corpus surface summarizes the second encounter under a July 31, 1975 date. The house citation convention uses 1975 for the component book, following the description-level convention quoted above.
-
-**The first book's imprint year.** The corpus's source register carries *The Book Which Tells the Truth* under a 1973 date — the year of the reported contact — while the corpus's narrative treatments consistently date publication to early 1974. The house convention uses 1974.
-
-**Imprint variation on the 2005 edition.** The consolidated edition is cited across the corpus under Nova Distribution, with the Tagman Press issue also recorded in the bibliography of the {% <wiki slug="raelism"> %}Raëlism{% </wiki> %} entry. Since the corpus cites the volume by title, year, and source id rather than by imprint, the variation has no effect on reference resolution.
-
-None of these affects the citation grammar: the source ids and the chapter:paragraph grammar are stable regardless of which printing a reader holds.
+Several voices speak in the three books.
+Raël presents the visitor's speeches as dictation, noted down on the spot in 1973 and in 1975 fixed in his memory by “a technical means” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={22}> %}*Extraterrestrials* 2:22{% </libref> %}).
+The narrative around them is his own, and so are the answers and essays of 1979.
+“The Keys” stands between the two.
+It is a text by Raël, but he presents it too as dictated, saying that the Elohim began “to write through my hand” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={132}> %}2:132{% </libref> %}).
+The testimonies of 1979 carry the names of their authors.
+The {% <wiki slug="reference-corpus-of-the-raelian-canon"> %}division of the books by speaker{% </wiki> %} has its own entry.
+
+## Differences between editions
+
+Raël states that the texts are “reproduced unchanged”.{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, p. 364" /> }}
+Palmer reports that he once had a whole printing of the first book burned because of one small error.{{ <cite id="aliens-adored" text="[8]" title="Palmer, Aliens Adored, p. 100" /> }}
+Several differences are visible all the same.
+
+- **Bible text.** The French editions quote the {% <wiki slug="dhorme-bible-translation"> %}translation edited by Édouard Dhorme{% </wiki> %} (1956–1959), the Bible which Raël, by an editor's note, had with him in 1973. The English edition of 2005 mostly uses the *Restored Name King James Version*, a revision that prints the Hebrew names Elohim and Yahweh, and lists the places where the French says something else.{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, pp. 378–379" /> }}{{ <cite id="dhorme-bible" text="[15]" title="Dhorme Bible" /> }}{{ <cite id="rnkjv" text="[16]" title="Restored Name King James Version" /> }}
+- **Name of the movement.** The visitor prescribes the name MADECH in the English of 2005 and “the Raëlian Movement” in the French combined edition, © 1998 ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={29}> %}*The Book Which Tells the Truth* 6:29{% </libref> %}).{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, p. 104" /> }}{{ <cite id="6" text="[6]" title="Le Message donné par les Extra-Terrestres, p. 92" /> }}
+- **A corrected threat.** The first book (1974) says that the Elohim will destroy human civilization if it stays aggressive and becomes dangerous to other worlds ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={25}> %}6:25{% </libref> %}). The second (1975) corrects this: the visitor tells Raël that he “transcribed badly”, and that “we will not intervene” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={23}> %}*Extraterrestrials* 2:23{% </libref> %}). Palmer wrote in 2004 that the passage was removed from later printings, but the French combined edition (© 1998) and the English edition of 2005 both print the threat and its correction.{{ <cite id="aliens-adored" text="[8]" title="Palmer, Aliens Adored, p. 94" /> }}{{ <cite id="6" text="[6]" title="Le Message donné par les Extra-Terrestres, pp. 91–92, 137–138" /> }}{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, pp. 103, 150" /> }}
+- **Place of the later texts.** The third book in its French edition of 2001 prints the report of 1976 and the message of 1978 before the first chapter; the edition of 2005 moves them to the end.{{ <cite id="7" text="[7]" title="Accueillir les extra-terrestres (2001), pp. 15–18" /> }}
+
+## Reception
+
+The first book led to interviews on French radio and television, “tongue-in-cheek in tone”, which made Raël known and helped to sell it.
+Palmer, whose *Aliens Adored* (2004) is the main study of the movement, adds that followers call it “the Book”, and that ideas of ancient visitors from space were already “in the air” in France.{{ <cite id="aliens-adored" text="[8]" title="Palmer, Aliens Adored, pp. 28, 31" /> }}
+She sees a change of role from book to book: in 1974 Raël is a person entrusted with a message, in the second book a traveler to the creators' planet, and in 1979 the son of their leader.{{ <cite id="10" text="[10]" title="Palmer, International Raelian Movement" /> }}
+
+Palmer observes that Raëlians hold the first book to be literally true and compares them in this to fundamentalists.{{ <cite id="aliens-adored" text="[8]" title="Palmer, Aliens Adored, p. 100" /> }}
+Other scholars treat the books mainly as biblical interpretation.
+The British scholar of religion George D. Chryssides noted in 2000 that studies of the movement overlooked its “strongly Bible-based theology”, and compared the first encounter with the call of a biblical prophet such as Isaiah.{{ <cite id="is-god-a-space-alien-the-cosmology-of-the-ra-lian-church" text="[9]" title="Chryssides, Is God a Space Alien?, pp. 39, 52" /> }}
+Eugene V. Gallagher, a historian of religion, wrote in 2010 of “extraterrestrial exegesis” and called Raëlism a biblical religion.{{ <cite id="extraterrestrial-exegesis-the-ra-lian-movement-as-a-biblical-religion-nova-relig" text="[12]" title="Gallagher, Extraterrestrial Exegesis, abstract" /> }}
+
+The question most often asked about the books is where their content comes from.
+Raël's answer is the dictation, and the first book has the visitor say that no proof will be given to skeptics ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={26}> %}*The Book Which Tells the Truth* 6:26{% </libref> %}).
+Critics answer that it comes from earlier French books, above all those of {% <wiki slug="jean-sendy"> %}Jean Sendy{% </wiki> %}, who had read the Elohim of Genesis as astronauts since the 1960s.
+Sendy himself mocked in 1975 a young lecturer who, “having read my books”, had taken over the name Elohim for his extraterrestrials; he does not say whom he means.{{ <cite id="les-temps-messianiques-ouverture-sur-le-cosmos-the-last-book-the-four-converging" text="[17]" title="Sendy, Les Temps messianiques, chapter 17" /> }}
+Palmer calls Sendy's *La Lune, clé de la Bible* (1968) “perhaps the seminal influence”.
+In her summary Sendy makes Genesis the story of “a colonization of Earth by astronauts”, whereas in Raël's book the visitors create life itself.{{ <cite id="aliens-adored" text="[8]" title="Palmer, Aliens Adored, p. 28" /> }}
+
+The books' claims to history and science are not accepted by specialists.
+Biblical scholars generally take the plural form *Elohim*, where it stands with singular verbs, as a name for one God.{{ <cite id="11" text="[11]" title="Flaherty, International Raëlian Movement" /> }}
+Biologists explain the diversity of life by evolution, which the first book calls a myth.
+Stefano Bigliardi, a scholar of the relations between science and religion, judged in 2015 that Raël, “while seemingly talking about science, is actually constructing a science-fictional and even pseudoscientific narrative”.{{ <cite id="new-religious-movements-and-science-rael-s-progressive-patronizing-parasitism" text="[13]" title="Bigliardi, New Religious Movements and Science, abstract" /> }}
+
+## In Wheel of Heaven
+
+The three books are the texts from which Wheel of Heaven starts, and it does not give all their parts equal weight.
+It calls “the Messages” only the words attributed to the Elohim: those of the first book, those of the second chapter of the second, and those reported in the second chapter of the third.
+Everything else is read as the view of Raël or of the followers who signed it, and so is “The Keys”.
+
+From the Messages the site takes its main hypothesis: {% <claim type="framework" id="woh-claim-0001"> %}the Elohim were an advanced civilization from another world, and they designed life on Earth, humanity included{% </claim> %} ({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={53}> %}*The Book Which Tells the Truth* 1:53{% </libref> %}; {% <libref book="the-book-which-tells-the-truth" chapter={2} verse={5}> %}2:5{% </libref> %}).
+Whether it happened is a question that the site examines with evidence from outside the books.
+The site's timeline follows the first book's commentary on the Bible from age to age.
+
+The library reproduces the first two books, and the second and third chapters of the third, with permission.
+Its English of the first two is a new translation from the French, separate from the movement's own.
+The site is independent of the International Raëlian Movement.
