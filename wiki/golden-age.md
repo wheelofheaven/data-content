@@ -1,469 +1,262 @@
 +++
 title = "Golden Age"
 slug = "golden-age"
-description = "The Golden Age is, in the Wheel of Heaven framework, the form of life that becomes available to humanity if it navigates the Aquarian-age threshold successfully: a future condition of material abundance through nanotechnology and automation, greatly extended longevity, the social transformation of the New Commandments, the cultivation of latent faculties such as telepathy, a spirituality fitted to a scientifically mature age, and humanity's maturation into a creating civilization able to seed life on other worlds. Raël articulates it in *Message from the Designers*, reading Buddhist enlightenment as a figure for 'a golden age of civilization in which science serves the people.' The framework reads Hesiod's lost Golden Age and the Hindu yuga cycle as memories of the same pattern, inverted: the age it awaits lies ahead, not behind."
+description = "The golden age is the happy first age of mankind in Greek and Roman myth, told by Hesiod and Ovid, and the name for a time of peace and plenty still to come."
 template = "wiki-page.html"
 toc = true
 
 [extra]
 same_as = ["https://www.wikidata.org/wiki/Q238526", "https://en.wikipedia.org/wiki/Golden_Age"]
 category = "Cosmic Chronology"
-editorial_pass = "2026-07"
 entry_type = "concept"
-claim_type = "framework"
-core_claim_ids = ["woh-claim-0015", "woh-claim-0033"]
-core_versions = { woh-claim-0015 = "0.1.0", woh-claim-0033 = "0.1.0" }
-alternative_names = ["the awaited Golden Age", "the Golden Age of civilization", "the earthly paradise", "the Golden Age of interplanetary civilization"]
-timeline = ["age-of-aquarius", "post-aquarius"]
+claim_type = "direct"
+core_claim_ids = ["woh-claim-0031", "woh-claim-0033"]
+core_versions = { woh-claim-0031 = "0.1.0", woh-claim-0033 = "0.1.0" }
+editorial_pass = "2026-12"
+timeline = ["aquarius"]
+summary = "The golden age is the first and happiest age of mankind in Greek and Roman myth, when people lived without toil, war or law and the earth fed them of its own accord. Hesiod told of a golden race about 700 BCE, and Virgil announced its return about 40 BCE. India, Iran and other cultures have related stories, and modern writers from the early nineteenth century on have placed the golden age in the future."
+alternative_names = ["Golden race", "Age of Kronos", "Age of Saturn", "Aurea aetas"]
 see_also = [
-    { title = "Macrobiology", path = "wiki/macrobiology", description = "The completed major transition in individuality — humanity carried to a coherent global organism, read biologically." },
-    { title = "Apocalypse", path = "wiki/apocalypse", description = "The threshold-revelation moment that may inaugurate the Golden Age or its catastrophic alternative." },
-    { title = "Eden", path = "wiki/eden", description = "The originary lab read as the historical Golden Age the future realization recovers." },
-    { title = "Cosmic Chain", path = "wiki/cosmic-chain", description = "The succession framework within which Golden Age maturation operates as one stage." },
-    { title = "Paradism", path = "wiki/paradism", description = "The post-scarcity social program whose implementation characterizes the Golden Age." },
-    { title = "Geniocracy", path = "wiki/geniocracy", description = "The governance model articulated alongside the Golden Age in the source material." },
-    { title = "Embassy", path = "wiki/embassy", description = "The project whose completion conditions humanity's successful Aquarian-age navigation." },
-    { title = "Hamlet's Mill", path = "wiki/hamlets-mill", description = "The deposed 'Lord of the Golden Age' — Saturn, the giver of measures — whose wrecked mill grinds out the ages." },
-    { title = "The Mill That Grinds the Ages", path = "articles/the-mill-that-grinds-the-ages", description = "The Golden Age as the reign of the deposed sleeping king, due back when the precessional wheel completes." },
-    { title = "The Shape of Humanity", path = "articles/the-shape-of-humanity", description = "The Explainer framing the Golden Age as the successful maturation of humanity-as-organism past the one-in-a-hundred threshold." },
-    { title = "The Jubilee and the Machine", path = "articles/the-jubilee-and-the-machine", description = "The post-scarcity program read beside a century and a half of land, money and automation reformers." }
+    { title = "World Age", path = "/wiki/world-age/", description = "The schemes of ages of which the golden age is often the first." },
+    { title = "Eden", path = "/wiki/eden/", description = "The garden of the first human couple in Genesis." },
+    { title = "Apocalypse", path = "/wiki/apocalypse/", description = "The Jewish and Christian writings that place the happy age at the end of history." },
+    { title = "Hamlet's Mill", path = "/wiki/hamlets-mill/", description = "The 1969 book that explains the golden age by the position of the equinoxes." },
+    { title = "Paradism", path = "/wiki/paradism/", description = "The Raëlian proposal of a society without money or compulsory work." },
+    { title = "Great Return", path = "/wiki/great-return/", description = "The arrival of the Elohim on Earth that Raëlians expect." },
+    { title = "Age of Aquarius", path = "/timeline/age-of-aquarius/", description = "The timeline chapter on the present age, with a section on the golden age." },
+    { title = "The Jubilee and the Machine", path = "/articles/the-jubilee-and-the-machine/", description = "An article on plans to abolish debt, wages and money." },
 ]
-
-[[extra.references]]
-id = "extraterrestrials-took-me-to-their-planet"
-note = "Vorilhon's *Extra-Terrestrials Took Me to Their Planet* (1975) — principal source-textual location of the Buddhism section's 'golden age of civilization' articulation, the soteriological dual-path passage, the Society and Government / Geniocracy articulation, and the 'golden age of interplanetary civilization' framing."
-
-[[extra.references]]
-id = "intelligent-design-message-from-the-designers"
-note = "*Message from the Designers* — the consolidated English-language edition collecting the principal Vorilhon source material in which the Golden Age content is articulated."
-
-[[extra.references]]
-id = "the-book-which-tells-the-truth"
-note = "Vorilhon's *Le Livre qui dit la vérité* / *The Book Which Tells the Truth* (1974), the foundational Raëlian source preceding the *Extra-Terrestrials* volume in which the Golden Age content is principally articulated."
-
-[[extra.references]]
-id = "lets-welcome-the-extraterrestrials"
-note = "Vorilhon's *Accueillir les Extra-Terrestres* / *Let's Welcome the Extraterrestrials* (1979), addressing the embassy project and the Aquarian-age transition framework within which Golden Age realization is positioned."
-
-[[extra.references]]
-id = "theogony-and-works-and-days"
-locator = "Works and Days, lines 109–201"
-note = "Hesiod's principal articulation of the five descending ages of humanity (χρύσεον γένος / Golden race) — the originary Western articulation of 'Golden Age' terminology."
-
-[[extra.references]]
-id = "isaiah"
-locator = "Isaiah 35:5–6"
-note = "Hebrew Bible messianic-restoration passage ('the eyes of the blind shall be opened, and the ears of the deaf shall be unstopped') echoed in Vorilhon's Buddhism-section Golden Age articulation."
-
-[[extra.references]]
-id = "bhagavad-gita"
-note = "Principal Hindu textual engagement with the yuga cycle (Satya / Treta / Dvapara / Kali) — the closest cross-cultural structural parallel to the corpus Golden Age framework."
-
-[[extra.references]]
-id = "revelation"
-locator = "Revelation 20"
-note = "Principal New Testament textual basis for the Christian Millennialist thousand-year-reign eschatological framework engaged in the comparative section."
-
-[[extra.references]]
-id = "prose-edda"
-note = "Snorri Sturluson's *Prose Edda* (c. 1220 CE) — principal Norse source articulating Ragnarök and the post-Ragnarök regeneration of the world by Líf and Lífþrasir."
-
-[[extra.references]]
-id = "avesta"
-note = "Principal Zoroastrian textual corpus, the source basis for the Frashokereti renewal framework engaged in the comparative section."
-
-[[extra.references]]
-id = "the-qur-an"
-note = "Principal Islamic textual source standing behind the Mahdi (al-Mahdī) eschatological tradition engaged in the comparative section."
-
-[[extra.references]]
-id = "the-techno-optimist-manifesto"
-note = "Marc Andreessen, *The Techno-Optimist Manifesto* (October 2023) — principal contemporary articulation of the techno-optimistic engagement aligned with Golden Age content."
-
-[[extra.references]]
-id = "cyberparadism-manifesto"
-note = "Contemporary aesthetic-cultural articulation aligned with Golden Age content — the cultural production in which an Aquarian-age recognition of the Golden Age surfaces without explicit framework engagement."
+references = [
+    { id = "theogony-and-works-and-days", locator = "Works and Days 109–201", note = "Quoted from the Wheel of Heaven translation." },
+    { title = "Primitivism and Related Ideas in Antiquity, with supplementary essays by W. F. Albright and P.-E. Dumont", author = "Arthur O. Lovejoy and George Boas", date = "1935", locator = "pp. 7–16, 27–41, 57–69, 85–96, 157–158, 222–242, 433–436", url = "https://archive.org/details/lovejoy-boas-primitivism-and-related-ideas-in-antiquity-compress", note = "Read directly in the scanned text. Prints the Greek, Latin and Sanskrit passages with translations." },
+    { title = "Cratylus, translated by Benjamin Jowett", author = "Plato", date = "4th century BCE", locator = "397e–398b", url = "https://www.gutenberg.org/ebooks/1616", note = "Read directly." },
+    { title = "Phaenomena, translated by A. W. and G. R. Mair", author = "Aratus", date = "3rd century BCE", locator = "96–136", url = "https://www.theoi.com/Text/AratusPhaenomena.html", note = "Read directly in the public-domain Loeb translation." },
+    { title = "Eclogues, translated by H. R. Fairclough", author = "Virgil", date = "c. 40 BCE", locator = "4.4–45", url = "https://www.theoi.com/Text/VirgilEclogues.html", note = "Read directly in the public-domain Loeb translation." },
+    { title = "Aeneid, book 6, translated by H. R. Fairclough", author = "Virgil", date = "19 BCE", locator = "6.791–794", url = "https://www.theoi.com/Text/VirgilAeneid6.html", note = "Read directly in the public-domain Loeb translation, with the Latin text." },
+    { id = "metamorphoses", locator = "1.89–150", note = "Brookes More's translation of 1922." },
+    { title = "“The golden age is proclaimed”? The Carmen Saeculare and the renascence of the golden race, Classical Quarterly 46", author = "Duncan Barker", date = "1996", locator = "pp. 434–446", url = "https://doi.org/10.1093/cq/46.2.434", note = "Known from the publisher's extract." },
+    { title = "Who Invented the Golden Age?, Classical Quarterly 2", author = "H. C. Baldry", date = "1952", locator = "pp. 83–92", url = "https://doi.org/10.1017/S0009838800007667", note = "Known from the publisher's extract." },
+    { title = "The Laws of Manu, translated by Georg Bühler (Sacred Books of the East 25)", author = "Anonymous", date = "1886", locator = "I 68–86", url = "https://archive.org/details/lawsofmanu00manuuoft", note = "Read directly in the scanned text." },
+    { title = "Aggañña Sutta (Dīgha Nikāya 27)", author = "Anonymous", url = "/library/agganna-sutta-woh/", locator = "1:10–18", note = "Quoted from the Wheel of Heaven translation." },
+    { id = "avesta", locator = "Vendidad 2; Yasna 9.4–5; 32.8", note = "The Vendidad in the Wheel of Heaven translation; the Yasna in L. H. Mills's translation, revised in places by Joseph H. Peterson, at avesta.org." },
+    { title = "Zoroastrianism, in Encyclopedia of Religion", author = "Jamsheed K. Choksy", date = "2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/zoroastrianism", note = "Read directly, for the dates of the Avesta." },
+    { title = "Enki and Ninhursag", author = "Anonymous", url = "/library/enki-and-ninhursag-woh/", locator = "lines 1–25", note = "Quoted from the Wheel of Heaven translation." },
+    { id = "daniel", locator = "Daniel 2:31–45", note = "Quoted from the Wheel of Heaven translation." },
+    { id = "isaiah", locator = "Isaiah 11:6–9", note = "Quoted from the Wheel of Heaven translation." },
+    { title = "Chuang Tzŭ: Mystic, Moralist, and Social Reformer", author = "Zhuangzi, translated by Herbert A. Giles", date = "1889", locator = "ch. 9–10", url = "https://www.gutenberg.org/ebooks/59709", note = "Read directly." },
+    { id = "prose-edda", locator = "Gylfaginning 14", note = "Read directly in Rasmus B. Anderson's translation, The Younger Edda, at Project Gutenberg." },
+    { title = "Divine Institutes, book 7, translated by William Fletcher", author = "Lactantius", date = "early 4th century CE", locator = "7.2, 7.24", url = "https://www.newadvent.org/fathers/07017.htm", note = "Read directly." },
+    { title = "De Orbe Novo: The Eight Decades, translated by F. A. MacNutt", author = "Peter Martyr d'Anghiera", date = "1912", locator = "First Decade, books 2 and 3", url = "https://www.gutenberg.org/ebooks/12425", note = "Read directly. The Latin First Decade was printed in 1511." },
+    { title = "Don Quixote, translated by John Ormsby", author = "Miguel de Cervantes", date = "1605", locator = "part I, ch. 11", url = "https://www.gutenberg.org/ebooks/996", note = "Read directly." },
+    { title = "De la réorganisation de la société européenne", author = "Henri de Saint-Simon and Augustin Thierry", date = "1814", locator = "pp. 111–112", url = "https://archive.org/details/bnf-bpt6k10497526", note = "Read directly in the French." },
+    { title = "Sobre las posibles referencias egipcias del Mito de las Edades de Hesíodo, Cuadernos de Filología Clásica: Estudios griegos e indoeuropeos 30", author = "Roque Lazcano Vázquez", date = "2020", locator = "pp. 65–94", url = "https://doi.org/10.5209/CFCG.68476", note = "Read in the open-access version. Reports the views of West, Baldry, Koenen, Vernant and Ballabriga." },
+    { title = "Playing with Traditions, in Gods and Mortals in Early Greek and Near Eastern Mythology", author = "André Lardinois", date = "2021", locator = "pp. 109–125", url = "https://www.cambridge.org/core/books/gods-and-mortals-in-early-greek-and-near-eastern-mythology/playing-with-traditions/D54D8B1D2EFE5DE5E6F1C81193492A1D", note = "Known from its published summary." },
+    { title = "Hesiod's Myth of the Five (or Three or Four) Races, Proceedings of the Cambridge Philological Society 43", author = "Glenn W. Most", date = "1998", locator = "pp. 104–127", url = "https://doi.org/10.1017/S0068673500002169", note = "Known from the publisher's extract." },
+    { id = "hamlets-mill", locator = "pp. 59, 62–63, 146", note = "Read directly in the Internet Archive scan of the 1969 edition." },
+    { id = "myth-and-science-hamlet-s-mill-journal-for-the-history-of-astronomy-3-pp-206-211", locator = "p. 211", note = "Read directly." },
+    { id = "the-book-which-tells-the-truth", locator = "2:28; 5:4", note = "Dictated passages on the earthly paradise and the golden age." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "2:23–24; 2:37–38", note = "Dictated passages on the choice before humanity and on work." },
+    { id = "lets-welcome-the-extraterrestrials", locator = "2:96", note = "Yahweh's message on the chance of survival." },
+    { title = "Zhuangzi, in Stanford Encyclopedia of Philosophy", author = "Chad Hansen", url = "https://plato.stanford.edu/entries/zhuangzi/", note = "Read directly, for the growth of the collection." },
+]
 
 [extra.infobox]
 rows = [
-    ["type", "Eschatological-cosmological concept; the form of life that becomes available to humanity if it navigates the Aquarian-age threshold successfully"],
-    ["principal_corpus_articulation", "Vorilhon's Buddhism section in *Message from the Designers* (the Buddhist-enlightenment metaphor); the soteriological dual-path passage; the seven-characteristics articulation in the corpus timeline material"],
-    ["seven_principal_characteristics", "(1) Elimination of material scarcity through nanotechnology and automation; (2) Greatly extended longevity through biological rejuvenation and computational continuation; (3) Transformation of social and political life through the New Commandments; (4) Computational continuation as an option for individual identity; (5) Cultivated cognitive capacities including telepathy; (6) A new spirituality fitted to a scientifically mature age; (7) Maturation into creating-civilization status"],
-    ["contingent_realization", "Contingent on humanity's collective navigation of the Aquarian-age threshold; not automatic, but dependent on the cumulative effect of individual choices across the wider population"],
-    ["distinguished_from", "The Age of Aquarius (the broader astronomical period within which the Golden Age may emerge); Apocalypse (the threshold-revelation moment); Cyberparadism (the contemporary aesthetic articulation); Cosmic Chain (the broader succession framework); Eden (the originary historical Golden Age)"],
-    ["relationship_to_eden", "Eden as the originary historical Golden Age — the laboratory in which the first humans lived in harmony with their makers; the Aquarian-age Golden Age as the recovery and extension of that condition at planetary civilizational scale"],
-    ["parallel_cross_cultural_traditions", "Greek/Roman ages of man (Hesiod, Ovid); Hindu Satya/Treta/Dvapara/Kali yuga cycle; Mesoamerican Long Count; Buddhist Maitreya; Norse Ragnarök and its regeneration; Persian Zoroastrian Frashokereti; Chinese cycle traditions; various indigenous renewal prophecies"],
-    ["contemporary_articulations", "Kurzweil's Singularity; the e/acc movement; the abundance-economy tradition (Diamandis, Kotler); the broader 'Great Awakening' cultural moment"],
-    ["status_in_framework", "Foundational eschatological-cosmological concept; the content of a successful Aquarian-age navigation; the Cosmic Chain inheritance threshold"],
+    ["type", "Mythical age of peace and plenty"],
+    ["first_account", "Hesiod, *Works and Days* 109–126, about 700 BCE"],
+    ["greek_ruler", "Kronos"],
+    ["roman_ruler", "Saturn"],
+    ["main_roman_accounts", "Virgil, *Eclogue* 4; Ovid, *Metamorphoses* 1.89–112"],
+    ["related_ideas", "Krita Yuga (India), reign of Yima (Iran), Eden (Genesis)"],
+    ["later_meaning", "The best period of a people, an art or a literature"],
 ]
 +++
 
-**The Golden Age** is, in the Wheel of Heaven framework, the form of life that
-becomes available to humanity if it navigates the
-[Age of Aquarius](../../timeline/age-of-aquarius/) threshold successfully. Where the
-classical and Hindu traditions place a golden age in the deep past — a lost
-condition of harmony from which the world has declined — the framework reads
-that memory forward: the age it names lies ahead, as the outcome of a test
-humanity is now taking. Its content is concrete rather than utopian-vague. The
-corpus describes it through seven characteristics: the elimination of material
-scarcity through nanotechnology and automation; greatly extended longevity
-through biological rejuvenation; the social and political transformation of the
-[New Commandments](../new-commandments/); the option of computational
-continuation for individual identity; the cultivation of latent faculties,
-telepathy chief among them; a spirituality fitted to a scientifically mature
-age; and the maturation of humanity into a creating civilization able to carry
-the alliance's work to other worlds.
-
-The term is stated directly by [Raël](../rael/) in
-*Message from the Designers*.{{ <cite id="intelligent-design-message-from-the-designers" text="[1]" title="*Message from the Designers* — the consolidated English-language Raëlian source in which the Golden Age content is articulated." /> }}
-Its clearest single statement comes in the "Buddhism" section of
-*Extra-Terrestrials Took Me to Their Planet* (1975), where Buddhist
-enlightenment is read not as an individual escape from rebirth but as a figure
-for a collective one — humanity's release from a cycle of self-destruction into
-*"a golden age of civilization in which science serves the people, thus
-producing an earthly paradise, where the blind can see and the deaf can hear by
-scientific means."*{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Vorilhon, *Extra-Terrestrials Took Me to Their Planet* (1975) — the Buddhism section, the soteriological dual-path passage, and the 'golden age of interplanetary civilization' framing." /> }}
-The "devils" that must be resisted are named plainly as aggression toward other
-people and toward nature; the "state of bliss" is a scientific-civilizational
-arrangement, not a metaphysical state. The closing phrase recasts the messianic
-promise of {% <libref book="isaiah" chapter={35} verse={5}> %}Isaiah 35:5–6{% </libref> %}
-as a technological rather than a miraculous restoration.{{ <cite id="isaiah" text="[4]" title="Isaiah 35:5–6 — the messianic-restoration passage echoed in the Buddhism-section Golden Age articulation." /> }}
-
-The Golden Age is kept distinct from the concepts nearest to it. The
-[Age of Aquarius](../../timeline/age-of-aquarius/) is the broader astronomical period
-(roughly 1946 to 4106 CE on the corpus chronology) within which the Golden Age
-may emerge, but the age is the period of the test, not the guaranteed reward.
-[Apocalypse](../apocalypse/) — in its Greek sense of *unveiling* — is the
-threshold moment of open contact that may inaugurate the Golden Age or its
-catastrophic alternative. [Cyberparadism](../cyberparadism/) is the contemporary
-aesthetic in which a recognition of the Golden Age surfaces in culture. The
-[Cosmic Chain](../cosmic-chain/) is the wider succession within which the Golden
-Age is one stage. And [Eden](../eden/) is the originary historical Golden Age
-that the future one recovers.
-
-## The mythic Golden Age
-
-The phrase itself is Greek. Hesiod's *Works and Days* (c. 700 BCE) opens the
-Western tradition with five descending races of humanity — golden
-(χρύσεον γένος, *chryseon genos*), silver, bronze, heroic, and iron — the first
-living "as gods," without toil or sorrow, and each successive race falling
-further from that condition.{{ <cite id="theogony-and-works-and-days" text="[3]" title="Hesiod, *Works and Days*, lines 109–201 — the five descending races of humanity." /> }}
-The gold is symbolic rather than literal: gold ranked highest in the classical
-scale of value, so a "golden" age named the highest quality of life, not an
-abundance of the metal. Strictly, Hesiod counted *races* (γένος, *genos*), not
-chronological ages; the shift to a temporal "Golden Age" belongs to later
-reception, above all Ovid's *Metamorphoses* (c. 8 CE), which compressed the
-scheme to four ages and fixed the chronological reading the modern phrase
-inherits.
-
-Two features of the Hesiodic pattern matter for the framework. First, it is
-oriented to the past: the Golden Age is lost, and history is a decline away from
-it. Second, that shape recurs across the world's traditions with striking
-consistency — a first, best age, a fall, and, in many versions, a promised
-return. The Hindu yuga cycle, the Norse regeneration after Ragnarök, the
-Zoroastrian renewal, and a wide family of indigenous prophecies all carry some
-version of it. The framework treats this near-universality not as coincidence
-but as a datum to be explained.
-
-## The Wheel of Heaven reading
-
-The framework's central move is to invert the Hesiodic orientation without
-discarding it. It reads the past Golden Age as literal history rather than
-symbol: [Eden](../eden/) was the laboratory in which the first humans lived in
-harmony with their makers, taught and provided for by the creators who had
-synthesized them — the historical Golden Age the older myths
-remember.{{ <cite id="the-book-which-tells-the-truth" text="[11]" title="Vorilhon, *The Book Which Tells the Truth* (1974) — the foundational Raëlian source preceding the *Extra-Terrestrials* volume." /> }}
-The pro-human [Lucifer](../lucifer/) faction, exiled to Earth for disclosing
-that origin to humanity, remained among them; the memory of a lost age of ease
-under the "gods" is, on this reading, the memory of that laboratory. The Golden
-Age the corpus awaits is not a return to that garden but its recovery and
-extension at planetary scale — the same condition, rebuilt by a mature humanity
-rather than administered by its creators. In that sense the framework's temporal
-shape is cyclical, closer to the Hindu yuga pattern than to Hesiod's straight
-decline: a past golden condition, a long intervening development, and a golden
-condition regained.
-
-The seven characteristics describe that regained condition concretely. {% <claim type="framework" id="woh-claim-0033"> %}Material
-scarcity is dissolved by molecular manufacturing and full automation —
-*"nanotechnology will make agriculture and heavy industry redundant,"* in the
-source's phrase — so that the economic problem shifts from producing enough to
-distributing abundance{% </claim> %}; this dimension is the subject of the
-[Paradism](../paradism/) entry. Longevity is extended through biological
-rejuvenation, with computational continuation offered as a further option for
-personal identity. The [New Commandments](../new-commandments/) —
-[Geniocracy](../geniocracy/), Humanitarianism, World Government, Demilitarization,
-Science as Religion, telepathic cultivation, and the metaphysical clarifications —
-furnish the institutions within which the rest develops; Raël ties the political
-prerequisite directly to the outcome, writing that *"only via geniocracy can
-humanity move fully into the golden age."* Telepathy and the other latent
-faculties are cultivated as ordinary human capacities. A spirituality fitted to
-a scientific age replaces supernatural religion without discarding awe or
-ethical seriousness. And humanity, having reached these conditions on Earth,
-matures into a creating civilization in its own right — the point at which the
-[Cosmic Chain](../cosmic-chain/) turns and Earth's humanity becomes a maker of
-new humanities.
-
-The Golden Age is contingent, not fated. {% <claim type="framework" id="woh-claim-0015"> %}Its realization depends on humanity's
-collective handling of the Aquarian-age threshold — the management of nuclear
-and other self-destructive capacities, the implementation of the New
-Commandments, and the preparation for open contact at the
-[Embassy](../embassy/).{% </claim> %}{{ <cite id="lets-welcome-the-extraterrestrials" text="[12]" title="Vorilhon, *Let's Welcome the Extraterrestrials* (1979) — the embassy project and the Aquarian transition." /> }}
-Raël frames the alternatives as a single choice with two outcomes: *"Either you
-will know the Golden Age on Earth because of your efforts which have contributed
-to world peace and the awakening of Mankind, or Humanity will destroy itself and
-you will know the Golden Age amongst the great prophets who are already on the
-planet of the Eternals."* The first path is the terrestrial Golden Age reached
-collectively; the second is the cosmic Golden Age, in which individuals whose
-lives contributed to the positive trajectory are continued on the
-[Planet of the Eternals](../elohim-home-planet/). The structure cuts against
-fatalism in both directions: the terrestrial outcome cannot be assumed, and the
-cosmic one is not a consolation that makes individual effort pointless. The
-corpus puts the terrestrial odds at roughly one in a hundred — long, but
-improved, it argues, precisely by people acting as though the good outcome is
-worth working for. If aggression is mastered, the same passage promises,
-humanity *"will reach a golden age of interplanetary civilization, in which
-universal happiness and fulfillment will be realized."*
-
-The framework also reads the classical Golden Age through its owner. In Greek
-and Latin myth the first and best age is the reign of Kronos — Saturn to the
-Romans, whose *Saturnia regna* Virgil invokes as the age due to return. Read
-through *Hamlet's Mill* (Santillana and von Dechend, 1969), this deposed ruler
-recurs across traditions — Kronos, Saturn, the Indian Yama, the Persian Jamshyd,
-the Sumerian Enki — everywhere the Lord of the Golden Age and the *giver of
-measures*, the king who set the world's order, was dethroned, and now sleeps at
-the edge of the world "until his time shall come to awaken again." On the
-corpus's reading, the figure of a founder who established order, departed, and is
-scheduled to return on the clock of the turning heaven is the shape the canon
-gives the Elohim's own departure and their [Great Return](../great-return/) —
-the arrival that opens the operational Golden Age. The past age remembered as
-the sleeping king's reign and the future age awaited at the close of the cycle
-are two ends of a single [precessional](../precession/) arc; the
-[swastika](../swastika/) at the center of the canon's emblem, glossed as
-"infinity in time," is its sign. This is a framework reading — explicit in the
-canon and not shared by mainstream scholarship — and the corpus marks it as
-such. The fuller treatment lives in the [Hamlet's Mill](../hamlets-mill/) entry.
-
-## Comparative traditions
-
-The framework treats the world's golden-age and renewal traditions as parallels
-to be read carefully, not flattened into identity.
-
-The **Hindu yuga cycle** is the closest structural parallel. Its four ages —
-Satya (or Kṛta), Treta, Dvapara, and Kali — descend from a first age of perfect
-*dharma* to the present age of conflict, then begin again, the whole *mahā-yuga*
-running some 4,320,000 years in the standard
-reckoning.{{ <cite id="bhagavad-gita" text="[5]" title="*Bhagavad Gita* — principal Hindu textual engagement with the yuga cycle." /> }}
-Like the corpus framework, it pairs a lost golden condition with an eventual
-return and runs cyclically rather than as a one-way decline; unlike it, the yuga
-durations are vast and astronomical, and the mechanism is cosmic law rather than
-a civilizational project. Mainstream Indology (Doniger, Flood) reads the cycle
-as a cosmological framework in its own terms, and the comparison is offered as a
-convergence of shape, not a sameness of content.
-
-The **Buddhist Maitreya** tradition anticipates a future Buddha who restores the
-Dharma after its decline — a future-oriented parallel, though its content is
-religious rather than civilizational; the Raëlian movement's own registration of
-Raël in a Maitreya-like role is a claim internal to that tradition. The
-**Mahdi** traditions of Sunni and Shia Islam await a rightly-guided restorer
-(in Twelver Shi'ism, the occulted Twelfth
-Imam);{{ <cite id="the-qur-an" text="[8]" title="*The Qur'an* — the textual source standing behind the Mahdi eschatological tradition." /> }}
-the **Christian millennial** traditions read a thousand-year reign from
-{% <libref book="revelation" chapter={20}> %}Revelation 20{% </libref> %}, placed
-variously before, after, or allegorically within
-history.{{ <cite id="revelation" text="[9]" title="Revelation 20 — the New Testament basis for the Christian millennial thousand-year reign." /> }}
-These are future-eschatological parallels within distinct religious framings,
-and the differences — a personal savior, a supernatural consummation — are real
-and preserved.
-
-Other traditions carry the renewal without a single mediator. The Norse
-**Ragnarök** ends one world-order and regenerates another, repeopled by Líf and
-Lífþrasir;{{ <cite id="prose-edda" text="[6]" title="Snorri Sturluson, *Prose Edda* (c. 1220 CE) — Ragnarök and the regeneration of the world by Líf and Lífþrasir." /> }}
-the Zoroastrian **Frashokereti** renovates the world when Ahura Mazda finally
-overcomes Angra Mainyu;{{ <cite id="avesta" text="[7]" title="*Avesta* — the Zoroastrian source basis for the Frashokereti renewal." /> }}
-the Chinese dynastic and Daoist cycles trace rise, decline, and return at
-civilizational and cosmic scale; and a wide range of indigenous prophecies — the
-Hopi succession of worlds toward a coming fifth, among others — carry
-cleansing-and-renewal patterns of their own. The framework reads these as
-convergent memories of one underlying pattern; where that reading goes beyond
-what any single tradition states, it is `speculative`, and labelled so.
-
-The pattern surfaces in the present, too. Contemporary techno-optimism —
-Kurzweil's Singularity, the e/acc movement, the abundance-economy writing of
-Diamandis and Kotler, Andreessen's
-*Techno-Optimist Manifesto*{{ <cite id="the-techno-optimist-manifesto" text="[10]" title="Marc Andreessen, *The Techno-Optimist Manifesto* (October 2023) — contemporary techno-optimism aligned with Golden Age content." /> }} —
-describes a near-future of post-scarcity plenty that aligns closely with Golden
-Age content, usually without any framework commitment. The corpus registers such
-movements as a family resemblance — context, not equivalence — and
-[Cyberparadism](../cyberparadism/) as its explicit
-aesthetic.{{ <cite id="cyberparadism-manifesto" text="[13]" title="*Cyberparadism Manifesto* — the contemporary aesthetic articulation aligned with Golden Age content." /> }}
-
-## Critical perspectives
-
-The near-universality of golden-age myth has a standard scholarly explanation
-that the framework does not dispute. Comparative religion generally accounts for
-the pattern through a shared human cognitive substrate (the appeal of a
-lost-and-regained paradise), cultural diffusion, and independent elaboration in
-response to common experience — the same aspirational shape arrived at many
-times over. On that account the recurrence is a fact about human minds and
-histories, not evidence of a remembered event.
-
-The framework's reading is an addition to that explanation, not a replacement
-of it. It proposes that the tightest cluster of parallels also preserves the
-memory of a real condition — Eden as a historical Golden Age, the Planet of the
-Eternals as a cosmic one — refracted through many later retellings. This is
-interpretive synthesis that goes beyond what any single source states, and the
-corpus marks it `speculative` rather than presenting it as established. The
-framework's own canon claims — the Elohim, the Embassy, the Aquarian
-inheritance — are `framework` claims: explicit in the Raëlian source material,
-and not endorsed by mainstream scholarship, which is where the entry places them
-plainly.
-
-## See also
-
-- [Wheel of Heaven](../wheel-of-heaven/)
-- [Age of Aquarius](../../timeline/age-of-aquarius/)
-- [Apocalypse](../apocalypse/)
-- [Cosmic Chain](../cosmic-chain/)
-- [Cosmic Competition](../cosmic-competition/)
-- [Cyberparadism](../cyberparadism/)
-- [Eden](../eden/)
-- [Planet of the Eternals](../elohim-home-planet/)
-- [Embassy](../embassy/)
-- [New Commandments](../new-commandments/)
-- [Geniocracy](../geniocracy/)
-- [Paradism](../paradism/)
-- [Yahweh](../yahweh/)
-- [Elohim](../elohim/)
-- [Lucifer](../lucifer/)
-- [Raël](../rael/)
-- [Raëlism](../raelism/)
-- [Message from the Designers](../message-from-the-designers/)
-- [Hamlet's Mill](../hamlets-mill/)
-- [Doubled Signature](../doubled-signature/)
-- [World Age](../world-age/)
+The **golden age** is the first and happiest age of mankind in Greek and Roman myth.
+People then lived without toil, war or law, and the earth fed them of its own accord.
+The oldest account is in the *Works and Days* of the Greek poet Hesiod, about 700 BCE, and the best known is in the *Metamorphoses* of the Roman poet Ovid, about 8 CE.
 
-## References
+In Hesiod the happy age is past, and he tells of no return.
+The Roman poet Virgil, about 40 BCE, announced that it was coming back, and since then the name has been used in two directions, for a lost beginning and for a hoped-for future.
+Stories of a better first age are also told in India, Iran and China, and the garden of {% <wiki slug="eden"> %}Eden{% </wiki> %} in Genesis has often been compared with it.
 
-### Principal Raëlian source
+In modern usage a golden age is also the best period of a nation, an art or a literature.
+Scholars treat the mythical golden age as a work of imagination and disagree about the origin of the Greek version.
 
-Vorilhon, Claude (Raël). *Le Livre qui dit la vérité*. 1974.
+## Name
 
-Vorilhon, Claude (Raël). *Les Extra-Terrestres m'ont emmené sur leur planète*. 1975. The principal source location of the Buddhism section and the soteriological dual-path passage.
+Hesiod does not speak of a golden age.
+His word is *genos*, “race” or “stock”: the gods make a golden race of men, then one of silver, one of bronze, one of heroes and one of iron.
+The more famous phrase grew out of his “golden race”.{{ <cite id="2" text="[2]" title="Lovejoy and Boas, pp. 27–28" /> }}
+Roman poets turned the race into a time.
+Virgil's *Aeneid* has *aurea saecula*, “golden ages”, and Ovid begins his account with *aurea prima sata est aetas*, “first was the Golden Age”.{{ <cite id="6" text="[6]" title="Aeneid 6.792" /> }}{{ <cite id="metamorphoses" text="[7]" title="Metamorphoses 1.89" /> }}
 
-Vorilhon, Claude (Raël). *Accueillir les Extra-Terrestres*. 1979.
+Greek writers also called it the age or life under Kronos, the father of Zeus, because Hesiod's golden men lived when Kronos was king.
+The Romans identified Kronos with their god Saturn, and the “reign of Saturn” became a second name for the golden age.{{ <cite id="2" text="[2]" title="Lovejoy and Boas, pp. 28, 57" /> }}
 
-Vorilhon, Claude (Raël). *Message from the Designers*. Tagman Press, 2005. The consolidated English-language edition.
+The gold was understood early as a figure of speech.
+In Plato's *Cratylus*, of the fourth century BCE, Socrates says that Hesiod means “not men literally made of gold, but good and noble”.{{ <cite id="3" text="[3]" title="Cratylus 398a" /> }}
 
-Vorilhon, Claude (Raël). *Yes to Human Cloning*. Raëlian Foundation, 2001. A later articulation of the post-scarcity and eternal-life dimensions of the Golden Age.
+## Greek accounts
 
-### Hesiodic and classical sources
+### Hesiod
 
-Hesiod. *Works and Days*. Trans. Stephanie Nelson, in *God and the Land: The Metaphysics of Farming in Hesiod and Vergil*. Oxford University Press, 1998.
+Hesiod tells the story to his brother Perses, in a poem about justice and farm work.
 
-Hesiod. *Theogony and Works and Days*. Trans. M. L. West. Oxford University Press, 1988.
+> “First of all, a golden race of mortal men
+> the immortals made, who have their homes on Olympos.
+> These were in the time of Kronos, when he was king in heaven;
+> and like gods they lived, having a spirit free from care,
+> apart from and without toils and misery”
+> ({% <libref book="works-and-days-woh" chapter={1} verse={109}> %}*Works and Days* 109–113{% </libref> %})
 
-Ovid. *Metamorphoses*. Trans. A. D. Melville. Oxford University Press, 1986.
+They do not grow old, and they die “as if overcome by sleep”.
+The ploughland bears its fruit “of itself, abundant and unstinted” (116–118).
+After death they become good spirits, “guardians of mortal men” and “givers of wealth” (122–126).{{ <cite id="theogony-and-works-and-days" text="[1]" title="Works and Days 109–126" /> }}
 
-Vergil. *Eclogues, Georgics, Aeneid 1-6*. Trans. H. Rushton Fairclough, rev. G. P. Goold. Loeb Classical Library, Harvard University Press, 1999.
+Hesiod gives no reason for the end of the golden race.
+The earth covers it, and the gods make a second race, “far worse”, which Zeus removes because it will not honor the gods.
+The fall is not even, since the fourth race, the heroes, is “more just and better” than the bronze one before it ({% <libref book="works-and-days-woh" chapter={1} verse={158}> %}158–159{% </libref> %}).
+Some of the heroes live on in the islands of the blessed, in a comfort much like that of the golden race.
+Hesiod places himself in the fifth race, of iron, and wishes that he “had either died before or been born afterwards” ({% <libref book="works-and-days-woh" chapter={1} verse={175}> %}175{% </libref> %}).
+Nothing in the poem describes a better time to come, though the word “afterwards” seems to allow for one.{{ <cite id="theogony-and-works-and-days" text="[1]" title="Works and Days 127–201" /> }}
 
-Boethius. *The Consolation of Philosophy*. Trans. P. G. Walsh. Oxford University Press, 1999.
+### After Hesiod
 
-### Hindu yuga-cycle scholarship
+Later Greeks used the story freely.
+Athenian comic poets of the fifth century BCE made it a land of plenty where dinner serves itself.{{ <cite id="2" text="[2]" title="Lovejoy and Boas, pp. 38–41" /> }}
+In Plato's *Statesman*, of the fourth century BCE, the age of Kronos is a time when a god steers the world and tends human beings as a shepherd tends a flock.
+There is no property, no government and no war.
+Asked whether people were happier then, the speaker says that it depends on whether they used their leisure for philosophy, and leaves the question open.{{ <cite id="2" text="[2]" title="Lovejoy and Boas, pp. 157–158" /> }}
 
-*The Bhagavad Gita*. Trans. Barbara Stoler Miller. Bantam, 1986.
+Aratus, in his poem on the constellations of the early third century BCE, tells how Justice lived among the golden race, withdrew to the hills in the age of silver and flew to heaven when the men of bronze forged swords.
+She is the constellation Virgo.{{ <cite id="4" text="[4]" title="Phaenomena 96–136" /> }}
 
-*The Mahabharata*. Trans. J. A. B. van Buitenen, et al. University of Chicago Press, 1973-2014.
+Dicaearchus, a pupil of Aristotle in the late fourth century BCE, explained the legend as a memory of real conditions.
+The first people had few needs, he argued, and so had leisure, health and peace; herding and property brought war.{{ <cite id="2" text="[2]" title="Lovejoy and Boas, pp. 93–96" /> }}
+The Roman poet Lucretius, in the first century BCE, gave a harsher picture: early life was hard and dangerous, and the arts that eased it were learned step by step.{{ <cite id="2" text="[2]" title="Lovejoy and Boas, pp. 222–242" /> }}
 
-*The Bhagavata Purana*. Trans. Edwin F. Bryant. Penguin Classics, 2003.
+## Roman accounts
 
-Doniger, Wendy. *The Hindus: An Alternative History*. Penguin Press, 2009.
+### Virgil and Augustus
 
-Flood, Gavin. *An Introduction to Hinduism*. Cambridge University Press, 1996.
+Virgil's fourth *Eclogue* turned the golden age into a prophecy.
+Addressing the consul Pollio, about 40 BCE, it greets the birth of a child.
 
-González-Reimann, Luis. *The Mahābhārata and the Yugas: India's Great Epic Poem and the Hindu System of World Ages*. Peter Lang, 2002.
+> “Now the Virgin returns, the reign of Saturn returns; now a new generation descends from heaven on high.”
+> (*Eclogues* 4.6–7)
 
-### Buddhist Maitreya tradition
+Under this child “the iron brood shall at last cease and a golden race spring up throughout the world”.
+As he grows, the untilled earth gives flowers and grain, cattle no longer fear lions, and in the end ships and ploughs are given up.{{ <cite id="5" text="[5]" title="Eclogues 4.4–45" /> }}
+Who the child was has never been settled.
+Later poets made it a convention to greet an heir or a new ruler with the promise of a new age of gold.{{ <cite id="2" text="[2]" title="Lovejoy and Boas, p. 85" /> }}
 
-*The Maitreya-vyakarana*. Various translations and editions.
+In the *Aeneid* Virgil gave that role to the emperor Augustus, “who will again establish a golden age in Latium amid fields once ruled by Saturn”.{{ <cite id="6" text="[6]" title="Aeneid 6.791–794" /> }}
+The return of the golden age is therefore often called a theme of Augustan propaganda.
+The classicist Duncan Barker objects that the official hymn of 17 BCE, Horace's *Carmen Saeculare*, does not proclaim it and may question the idea.{{ <cite id="8" text="[8]" title="Barker, publisher's extract" /> }}
 
-Sponberg, Alan, and Helen Hardacre, eds. *Maitreya, the Future Buddha*. Cambridge University Press, 1988.
+### Ovid
 
-### Mahdi traditions
+Ovid's version, with four ages and no heroes, became the standard one in Europe.
+He describes the golden age mainly by what it lacked: laws, judges, ships, city walls, swords and ploughs.
+Spring was eternal, and “rivers flowed milk and nectar”.
+The later ages bring seasons, houses, farming, weapons and mining, and in the last of them Astraea, the goddess of justice, leaves the earth.{{ <cite id="metamorphoses" text="[7]" title="Metamorphoses 1.89–150" /> }}
 
-Sachedina, Abdulaziz Abdulhussein. *Islamic Messianism: The Idea of the Mahdi in Twelver Shi'ism*. SUNY Press, 1981.
+The Roman midwinter feast of the Saturnalia was explained as a yearly return to Saturn's reign.
+The Greek satirist Lucian, in the second century CE, has the god say that slave and free are equal during the feast because in his time there were no slaves.{{ <cite id="2" text="[2]" title="Lovejoy and Boas, pp. 65–69" /> }}
 
-Cook, David. *Studies in Muslim Apocalyptic*. Darwin Press, 2002.
+## Parallels in other traditions
 
-### Christian Millennialism
+### India
 
-Augustine. *The City of God*. Trans. Henry Bettenson. Penguin Classics, 1972.
+In the Indian scheme of four {% <wiki slug="world-age"> %}world ages{% </wiki> %}, or *yugas*, the first is the Krita or Satya Yuga.
+The *Mahābhārata*, a Sanskrit epic that grew between about the fourth century BCE and the fourth century CE, says that in it “righteousness is constant”, the fruit of the earth is obtained “by mere wish”, and there is no buying or selling, disease or hatred.{{ <cite id="2" text="[2]" title="Mahābhārata 3.149, translated by P.-E. Dumont, in Lovejoy and Boas, p. 434" /> }}
+Righteousness then shrinks by a quarter in each age.
+Unlike Hesiod's races, the ages have fixed lengths, and the series starts again, so that the first age always comes back.{{ <cite id="10" text="[10]" title="Laws of Manu I 68–86" /> }}
 
-Cohn, Norman. *The Pursuit of the Millennium: Revolutionary Millenarians and Mystical Anarchists of the Middle Ages*. Secker & Warburg, 1957; revised editions through 1970.
+The Buddhist *Aggañña Sutta* begins with luminous beings who feed on rapture and later on rice that ripens “untilled” ({% <libref book="agganna-sutta-woh" chapter={1} verse={16}> %}1:16{% </libref> %}).
+They lose this ease through greed and hoarding, and the text goes on to explain property, kingship and the social classes.{{ <cite id="11" text="[11]" title="Aggañña Sutta 1:10–24" /> }}
 
-McGinn, Bernard. *Visions of the End: Apocalyptic Traditions in the Middle Ages*. Columbia University Press, 1979.
+### Iran
 
-Bull, Malcolm, ed. *Apocalypse Theory and the Ends of the World*. Blackwell, 1995.
+In the *Avesta*, the Zoroastrian scripture, the ideal reign is that of the king Yima.
+“Under my rule there shall be neither cold wind nor hot, neither disease nor death,” he promises the god Ahura Mazda ({% <libref book="vendidad-woh" chapter={2} verse={5}> %}Vendidad 2:5{% </libref> %}).
+A hymn says that in his time “there was neither age nor death, nor envy demon-made”.{{ <cite id="avesta" text="[12]" title="Yasna 9.5" /> }}
+Yima's story ends differently from Hesiod's.
+Warned of deadly winters, he builds an enclosure in which the best of living things survive ({% <libref book="vendidad-woh" chapter={2} verse={22}> %}2:22–41{% </libref> %}), and another hymn counts him among the sinners.{{ <cite id="avesta" text="[12]" title="Yasna 32.8" /> }}
+These texts were composed orally in the first millennium BCE or earlier and written down only from the fourth century CE.{{ <cite id="13" text="[13]" title="Choksy, Zoroastrianism" /> }}
 
-### Mesoamerican Long Count
+### The Near East and the Bible
 
-Coe, Michael D. *The Maya*. Thames & Hudson, 8th ed., 2011.
+The Sumerian poem *Enki and Ninhursag*, of the early second millennium BCE, describes the land of Dilmun, where “the wolf was not snatching lambs” and no one says “I am an old woman” ({% <libref book="enki-and-ninhursag-woh" chapter={1} verse={14}> %}lines 14–22{% </libref> %}).{{ <cite id="14" text="[14]" title="Enki and Ninhursag 1–25" /> }}
+How far Dilmun is a paradise is disputed, as the article on {% <wiki slug="eden"> %}Eden{% </wiki> %} explains.
+In Genesis, a book of disputed date, the first couple live in a garden, eat freely from its trees and lose it by breaking a command; toil begins with the curse on the ground ({% <libref book="genesis-woh" chapter={3} verse={17}> %}Genesis 3:17–19{% </libref> %}).
+Eden is a place with two inhabitants, where Hesiod has a whole race and an age, and its loss has a stated cause.
 
-Stuart, David. *The Order of Days: Unlocking the Secrets of the Ancient Maya*. Three Rivers Press, 2011.
+The Book of Daniel, in its present form of about 164 BCE, has a statue with a head of gold, a chest of silver, a belly of bronze and legs of iron.
+The metals are the same as Hesiod's, but the golden head is the empire of Nebuchadnezzar and no paradise ({% <libref book="daniel-woh" chapter={2} verse={38}> %}Daniel 2:38{% </libref> %}).
+The happy state comes at the end, as a kingdom that “shall never be destroyed” ({% <libref book="daniel-woh" chapter={2} verse={44}> %}2:44{% </libref> %}).{{ <cite id="daniel" text="[15]" title="Daniel 2:31–45" /> }}
+The Book of Isaiah, whose oldest parts go back to the eighth century BCE, also looks forward, to a time when “the wolf shall dwell with the lamb” ({% <libref book="isaiah-woh" chapter={11} verse={6}> %}11:6{% </libref> %}).{{ <cite id="isaiah" text="[16]" title="Isaiah 11:6–9" /> }}
 
-Aveni, Anthony. *The End of Time: The Maya Mystery of 2012*. University Press of Colorado, 2009.
+### China and Scandinavia
 
-### Norse Ragnarök
+The Chinese *Zhuangzi*, a Daoist collection named after a thinker of the fourth century BCE and enlarged by others after him, praises an early time when people lived among the animals, knotted cords instead of writing and were content with their food.
+The spoilers here are the sages, who brought in ceremony and moral rules.{{ <cite id="17" text="[17]" title="Chuang Tzŭ, ch. 9–10" /> }}{{ <cite id="31" text="[31]" title="Hansen, Zhuangzi" /> }}
+The Icelandic scholar Snorri Sturluson, about 1220 CE, writes of a “golden age” of the gods themselves, when all their household goods were of gold, “until it was lost by the coming of those women from Jotunheim”, the land of the giants.{{ <cite id="prose-edda" text="[18]" title="Gylfaginning 14" /> }}
 
-*The Poetic Edda*. Trans. Carolyne Larrington. Oxford University Press, 1996.
+## Later history
 
-Sturluson, Snorri. *The Prose Edda*. Trans. Jesse L. Byock. Penguin Classics, 2005.
+Christian writers joined the pagan image to their own hope.
+Lactantius, in the early fourth century CE, wrote that the coming reign of God would be a “golden age, as the poets call it”, and that the poets had mistaken prophecies of the future for reports of the past.{{ <cite id="19" text="[19]" title="Divine Institutes 7.2, 7.24" /> }}
 
-Lindow, John. *Norse Mythology: A Guide to the Gods, Heroes, Rituals, and Beliefs*. Oxford University Press, 2001.
+Europeans also looked for the golden age overseas.
+The Italian historian Peter Martyr, who reported the voyages of Columbus from the Spanish court, wrote that the islanders of Hispaniola lived “in a golden age, without laws, without lying judges, without books”, and added that they fought wars all the same.{{ <cite id="20" text="[20]" title="De Orbe Novo, First Decade" /> }}
+In Cervantes's *Don Quixote* (1605) the knight, given a handful of acorns, praises the time when people “knew not the two words ‘*mine*’ and ‘*thine*’”.{{ <cite id="21" text="[21]" title="Don Quixote I 11" /> }}
 
-### Persian Zoroastrian Frashokereti
+Later reformers moved the golden age forward.
+The French social thinkers Henri de Saint-Simon and Augustin Thierry closed their plan for a united Europe (1814) by saying that the poets had put it in the wrong place: “The golden age of the human race is not behind us, it is ahead; it is in the perfection of the social order.”{{ <cite id="22" text="[22]" title="De la réorganisation de la société européenne, pp. 111–112 (translated from the French)" /> }}
 
-Boyce, Mary. *A History of Zoroastrianism*. 3 vols. Brill, 1975-1991.
+In everyday speech the phrase now means any outstanding period, such as a golden age of literature.{{ <cite id="9" text="[9]" title="Baldry, publisher's extract" /> }}
 
-Boyce, Mary. *Zoroastrians: Their Religious Beliefs and Practices*. Routledge, 2001.
+## Interpretation
 
-### Chinese cycle traditions
+### Origin of the Greek myth
 
-Lao Tzu. *Tao Te Ching*. Trans. D. C. Lau. Penguin Classics, 1963.
+The British classicist M. L. West held that the scheme of metals came to Greece from the Near East.
+He admitted that Hesiod is “centuries earlier than the oriental sources that tell of metals or of four ages”, but found the scheme “quite alien to the general Greek view of the past” and supposed a lost common source, probably in Mesopotamia.{{ <cite id="23" text="[23]" title="Lazcano Vázquez, pp. 72–73, quoting West" /> }}
+The classicist André Lardinois also concludes that Near Eastern inspiration is likely, and stresses that Hesiod fitted the material to Greek stories of gods and heroes.{{ <cite id="24" text="[24]" title="Lardinois, published summary" /> }}
+Others hold that Hesiod invented most of the story himself, and Roque Lazcano Vázquez has proposed Egyptian models instead.{{ <cite id="23" text="[23]" title="Lazcano Vázquez, pp. 65, 67, 69" /> }}
 
-Zhuangzi. *Zhuangzi: The Complete Writings*. Trans. Brook Ziporyn. Hackett, 2020.
+The French historian Jean-Pierre Vernant (1960) read the myth as a structure: three pairs of races stand for kingship, war and production.
+The classicist Alain Ballabriga, among others, has criticized this approach.{{ <cite id="23" text="[23]" title="Lazcano Vázquez, p. 68, note 10" /> }}
+The classicist Glenn W. Most finds Hesiod's version at odds with the simple story of decline that readers expect, because the heroes interrupt it.{{ <cite id="25" text="[25]" title="Most, publisher's extract" /> }}
 
-Watson, Burton. *The Tso Chuan: Selections from China's Oldest Narrative History*. Columbia University Press, 1989.
+### Meaning
 
-### Indigenous traditions
+The classicist H. C. Baldry described the golden age as one of many pictures of “an imaginary existence different from the hardships of real life”, always set outside normal experience: far away, after death, in the distant past or in the future.{{ <cite id="9" text="[9]" title="Baldry, publisher's extract" /> }}
 
-Waters, Frank. *Book of the Hopi*. Viking Press, 1963.
+The historians of ideas Arthur O. Lovejoy and George Boas (1935) made it a leading example of primitivism, the belief that the earliest condition of mankind was the best.
+They separated a “soft” kind, in which nature gives everything without work, from a “hard” kind that admires a poor and strict life.
+In most versions the golden age is the soft kind.
+They also observed that the story began as a tale about a different breed of men and was “soon converted” into an ideal to be held up to the present.{{ <cite id="2" text="[2]" title="Lovejoy and Boas, pp. 10–11, 16, 36" /> }}
 
-Berndt, Ronald M., and Catherine H. Berndt. *The Speaking Land: Myth and Story in Aboriginal Australia*. Penguin, 1989.
+The historians of science Giorgio de Santillana and Hertha von Dechend gave an astronomical explanation in {% <wiki slug="hamlets-mill"> %}*Hamlet's Mill*{% </wiki> %} (1969).
+The golden age was for them the time, about 5000 BCE, when the equinoxes stood in Gemini and Sagittarius, where the Milky Way crosses the path of the Sun, so that “men and gods could meet”.{{ <cite id="hamlets-mill" text="[26]" title="Hamlet's Mill, pp. 59, 62–63" /> }}
+Reviewers did not accept the book's case.
+The astronomer Cecilia Payne-Gaposchkin wrote: “They may be right, but I do not consider that their demonstration amounts to proof.”{{ <cite id="myth-and-science-hamlet-s-mill-journal-for-the-history-of-astronomy-3-pp-206-211" text="[27]" title="Payne-Gaposchkin, Myth and Science, p. 211" /> }}
 
-Deloria, Vine, Jr. *God Is Red: A Native View of Religion*. Fulcrum, 30th anniversary ed., 2003.
+## In Wheel of Heaven
 
-### Contemporary techno-utopian engagement
+The Raëlian books use the old name for an age of science.
+The first tells the people of Earth, “You have reached the golden age”, since they fly and send their voices around the world by radio ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={4}> %}*The Book Which Tells the Truth* 5:4{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[28]" title="The Book Which Tells the Truth 5:4" /> }}
+In the second it is conditional.
+{% <claim type="framework" id="woh-claim-0031"> %}Humanity must choose between destroying itself and entering “the golden age of interplanetary civilization”{% </claim> %} ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={23}> %}*Extraterrestrials Took Me to Their Planet* 2:23{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[29]" title="Extraterrestrials Took Me to Their Planet 2:23" /> }}
+The third gives it one chance in a hundred ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={96}> %}*Let's Welcome the Extraterrestrials* 2:96{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[30]" title="Let's Welcome the Extraterrestrials 2:96" /> }}
 
-Kurzweil, Ray. *The Singularity Is Near: When Humans Transcend Biology*. Viking, 2005.
+{% <claim type="framework" id="woh-claim-0033"> %}The Messages propose a “terrestrial paradise” in which machines do the work and no one labors for a wage, as on the planet of the Elohim{% </claim> %} ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={37}> %}2:37–38{% </libref> %}).
+The Raëlian movement later called this {% <wiki slug="paradism"> %}Paradism{% </wiki> %}.
 
-Kurzweil, Ray. *The Singularity Is Nearer: When We Merge with AI*. Viking, 2024.
-
-Diamandis, Peter, and Steven Kotler. *Abundance: The Future Is Better Than You Think*. Free Press, 2012.
-
-Diamandis, Peter, and Steven Kotler. *Bold: How to Go Big, Create Wealth and Impact the World*. Simon & Schuster, 2015.
-
-Andreessen, Marc. *The Techno-Optimist Manifesto*. Andreessen Horowitz, October 16, 2023.
-
-### Web resources
-
-"Golden Age." *Wikipedia*. <https://en.wikipedia.org/wiki/Golden_Age>.
-
-"Golden Age (metaphor)." *Wikipedia*. <https://en.wikipedia.org/wiki/Golden_Age_(metaphor)>.
-
-"Yuga." *Wikipedia*. <https://en.wikipedia.org/wiki/Yuga>.
-
-"Maitreya." *Wikipedia*. <https://en.wikipedia.org/wiki/Maitreya>.
-
-"Frashokereti." *Wikipedia*. <https://en.wikipedia.org/wiki/Frashokereti>.
-
-"Ragnarök." *Wikipedia*. <https://en.wikipedia.org/wiki/Ragnarök>.
+Hesiod's race received its ease from the gods and could not win it back.
+In the Messages the ease comes from machines, and the outcome depends on human conduct.
+Of the past, the first book says that the garden in Israel was “what you call the earthly paradise” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={28}> %}2:28{% </libref> %}).
+Wheel of Heaven reads Hesiod's golden race as one of several memories of the world before the {% <wiki slug="great-flood"> %}Flood{% </wiki> %}.
