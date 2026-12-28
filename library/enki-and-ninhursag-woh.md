@@ -13,13 +13,13 @@ translation_status = "partial"
 claim_type = "direct"
 source_family = "ane"
 editorial_pass = "2026-05"
-edition = "Sumerian composite transliteration of the Electronic Text Corpus of Sumerian Literature (ETCSL 1.1.1). The English translation and notes are released CC0."
+edition = "Translated from the composite Sumerian text of the Electronic Text Corpus of Sumerian Literature (ETCSL 1.1.1). The English translation, notes and glossary are released CC0. The Sumerian text is copyright of the ETCSL authors and is not reproduced here; it can be read on the [ETCSL website](https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=c.1.1.1)."
 coverage = "The whole composition translated: 256 lines, with the small gaps in the tablets (about 25 lines in all) marked."
 review_status = "Reviewed and signed off."
 editorial_history = '''
 **Review record.** `chapter-1.json` carries `status: stable` (v1.0.0) with a named human reviewer, dated 2026-06-02, and a full reviewer report. `chapter-1-signoff-package.md`: "reviewer-approved (clean approve sweep; sign-off is formality)".
 
-**Production.** The English translation was drafted by Claude Opus 4.7 and edited through the Wheel of Heaven Translation Program pipeline (Translator → Editor → Reviewer), rendered from the ETCSL composite transliteration (ETCSL 1.1.1, CC0 base) under a documented WoH lens. Methodology: [Source-Text Translation](https://docs.wheelofheaven.world/contributing/content/source-text-translation/).
+**Production.** The English translation was drafted by Claude Opus 4.7 and edited through the Wheel of Heaven Translation Program pipeline (Translator → Editor → Reviewer), rendered from the ETCSL composite transliteration (ETCSL 1.1.1) under a documented WoH lens. Methodology: [Source-Text Translation](https://docs.wheelofheaven.world/contributing/content/source-text-translation/).
 
 **Earlier page text.** Before this edit, the page stated that the chapter was "currently in editor review pending human sign-off"; the chapter file had since been signed off.
 '''

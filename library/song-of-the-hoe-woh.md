@@ -14,7 +14,7 @@ translation_status = "complete"
 claim_type = "direct"
 source_family = "ane"
 editorial_pass = "2026-05"
-edition = "Sumerian composite transliteration of the Electronic Text Corpus of Sumerian Literature (ETCSL 5.5.4), reproduced under ETCSL's academic-use terms with acknowledgment to the ETCSL project, Faculty of Oriental Studies, University of Oxford. The English translation, notes and glossary are released CC0."
+edition = "Translated from the composite Sumerian text of the Electronic Text Corpus of Sumerian Literature (ETCSL 5.5.4). The English translation, notes and glossary are released CC0. The Sumerian text is copyright of the ETCSL authors and is not reproduced here; it can be read on the [ETCSL website](https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=c.5.5.4)."
 coverage = "The whole composition translated: 110 lines, including line 18A."
 review_status = "Reviewed and signed off."
 editorial_history = '''
