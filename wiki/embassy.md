@@ -226,7 +226,7 @@ Raël's own statement is that “finance is not the chief obstacle to the comple
 
 *The Book Which Tells the Truth* asks for a residence on ground recognized as neutral ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={21}> %}6:21–22{% </libref> %}), and the message of 1975 asks Israel for a site near Jerusalem ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={122}> %}*Extraterrestrials* 2:122{% </libref> %}).
 {% <claim type="framework" id="woh-claim-0015"> %}The Messages make the open arrival depend on conditions, among them that humanity want it, that its warlike forces no longer threaten and that the embassy stand, and they give no date{% </claim> %} ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={25}> %}6:25{% </libref> %}).
-Wheel of Heaven gives none either, and it does not count any government's answer as evidence for or against the request.
+Wheel of Heaven gives none either, and takes no government's answer as the last word on the request.
 
 {% <claim type="framework" id="woh-claim-0016"> %}Wheel of Heaven reads the embassy as the Third Temple, the latest of the residences that the first book begins with the tent of meeting and Solomon's Temple{% </claim> %}.
 The words “third temple” are Raël's own and are not in the dictated text, which speaks of “the new Jerusalem”.
