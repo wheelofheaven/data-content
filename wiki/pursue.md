@@ -1,356 +1,264 @@
 +++
 title = "PURSUE"
 slug = "pursue"
-description = "PURSUE — the Presidential Unsealing and Reporting System for UAP Encounters — is the United States government's program, launched in 2026, for declassifying and publicly releasing unresolved records on unidentified anomalous phenomena (UAP) at the Department of War's war.gov/UFO portal. Ordered by a presidential directive of February 19, 2026 and operating atop a statutory disclosure channel Congress created in 2022, it has published nine tranches of documents, images, videos, and audio on a rolling cadence since May 8, 2026, from a widening roster of agencies. The Wheel of Heaven corpus registers it as context, not as a sign — holding, under its own reception posture, that no released file is evidence for the framework and no debunked case is evidence against it."
+description = "PURSUE is a United States program that has published declassified files on unidentified anomalous phenomena (UAP) since May 2026: origin, contents, criticism."
 template = "wiki-page.html"
 toc = true
 
 [extra]
-editorial_pass = "2026-08"
+category = "Ufology"
+entry_type = "concept"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0057"]
 core_versions = { woh-claim-0057 = "0.1.0" }
-category = "Ufology"
-entry_type = "concept"
-alternative_names = ["Presidential Unsealing and Reporting System for UAP Encounters", "PURSUE Task Force", "war.gov/UFO (the release portal)", "the UAP files releases"]
-timeline = ["age-of-aquarius"]
+editorial_pass = "2026-12"
+summary = "PURSUE, the Presidential Unsealing and Reporting System for UAP Encounters, is a United States program that publishes federal files on unidentified anomalous phenomena. President Donald Trump directed the release in February 2026, and nine batches with 602 files appeared between May 8 and December 11, 2026. The Department of War describes the cases as unresolved and leaves their assessment to the public."
+alternative_names = ["Presidential Unsealing and Reporting System for UAP Encounters", "UAP files", "UFO files"]
+timeline = ["aquarius"]
 see_also = [
-    { title = "Ufology", path = "wiki/ufology", description = "The field within which the UAP-records question sits; PURSUE is its 2026 institutional development." },
-    { title = "Military cover-up of exobiology", path = "wiki/military-cover-up-of-exobiology", description = "The contested secrecy claim PURSUE's public-by-default archive bears on from the official side." },
-    { title = "Embassy", path = "wiki/embassy", description = "The canon's model of what official contact would actually look like — the standard against which PURSUE is not that event." },
-    { title = "US Space Force", path = "wiki/us-space-force", description = "The other recent U.S. institutional development the corpus reads under the same reception posture." },
-    { title = "Elohim", path = "wiki/elohim", description = "The framework's identification of who was historically here — resting on the canon's reports, not on any PURSUE file." },
+    { title = "Ufology", path = "/wiki/ufology/", description = "The study of UFO reports since 1947 and the official inquiries into them." },
+    { title = "Military Cover-up of Exobiology", path = "/wiki/military-cover-up-of-exobiology/", description = "The claim that governments conceal evidence of visitors." },
+    { title = "US Space Force", path = "/wiki/us-space-force/", description = "The branch of the United States armed forces founded in 2019." },
+    { title = "List of Close Encounters", path = "/wiki/list-of-close-encounters/", description = "Older reports collected by ufologists." },
+    { title = "Embassy", path = "/wiki/embassy/", description = "The residence for an official meeting that the Raëlian Messages ask for." },
+    { title = "Age of Aquarius", path = "/timeline/age-of-aquarius/", description = "The timeline chapter that discusses the modern reports." },
+    { title = "PURSUE Release 01", path = "/news/pursue-release-01-uap-files/", description = "News report on the first batch, May 8, 2026." },
+    { title = "PURSUE Release 09", path = "/news/pursue-release-09-washington-1952-and-the-atlantic-objects/", description = "News report on the ninth batch, December 11, 2026." },
+]
+references = [
+    { title = "What Does the Ninth PURSUE Release Reveal About Declassified UAP Encounters?, New Space Economy", date = "December 11, 2026", url = "https://newspaceeconomy.ca/2026/12/11/what-does-the-ninth-pursue-release-reveal-about-declassified-uap-encounters/", note = "Read directly. Reports the totals and filters shown on the portal; written in a series with a specialist site, the UAP News Center." },
+    { title = "UFO Transparency or Political Distraction? Critics Doubt Trump's Disclosure, Al Jazeera", author = "Umar Farooq", date = "December 24, 2026", url = "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure", note = "Read directly." },
+    { title = "Pentagon Publishes First Batch of Declassified UFO Files under New Program, Stars and Stripes", author = "Phillip Walter Wellman", date = "May 8, 2026", url = "https://www.stripes.com/theaters/us/2026-05-08/pentagon-ufo-files-release-21612115.html", note = "Read directly. The portal itself refuses automated requests and is cited through the press." },
+    { title = "Hegseth Doubles-Down on Trump's UAP Disclosure Promise as AARO's Caseload Exceeds 2,000, DefenseScoop", author = "Brandi Vincent", date = "February 25, 2026", url = "https://defensescoop.com/2026/02/25/hegseth-ufo-disclosure-trump-aaro-uap-caseload/", note = "Read directly." },
+    { title = "Trump Says He Doesn't Know if Aliens Are Real but Directs Government to Release Files on UFOs, More, PBS News", author = "Associated Press", date = "February 20, 2026", url = "https://www.pbs.org/newshour/science/trump-says-he-doesnt-know-if-aliens-are-real-but-directs-government-to-release-files-on-ufos-more", note = "Read directly, on the PBS site." },
+    { title = "Unidentified Anomalous Phenomena: hearings of July 26, 2023, and November 13, 2024", author = "Committee on Oversight, U.S. House of Representatives", url = "https://oversight.house.gov/hearing/unidentified-anomalous-phenomena-implications-on-national-security-public-safety-and-government-transparency/", note = "The committee's pages with the lists of witnesses, read directly." },
+    { title = "What Did the 2026 UAP and UFO Stories Reveal?, New Space Economy", date = "December 25, 2026", url = "https://newspaceeconomy.ca/2026/12/25/what-did-the-2026-uap-and-ufo-stories-reveal/", note = "Read directly in part. A dated list of the year's reports; also the source for the hearing of September 9, 2025." },
+    { title = "Is the Truth Really Out There? Studying UAP Sightings, CBS News", author = "Luke Burbank", date = "November 1, 2026", url = "https://www.cbsnews.com/news/is-the-truth-really-out-there-studying-uap-sightings/", note = "Read directly." },
+    { title = "50 U.S.C. § 3373, Establishment of All-domain Anomaly Resolution Office", author = "United States Code", url = "https://www.law.cornell.edu/uscode/text/50/3373", note = "Read directly, in the edition of the Legal Information Institute, Cornell University." },
+    { title = "No Evidence of Extraterrestrial Technology, Report Finds, Roll Call", date = "March 8, 2024", url = "https://rollcall.com/2024/03/08/no-evidence-of-extraterrestrial-technology-report-finds/", note = "Read directly. Summarizes the historical report of the All-domain Anomaly Resolution Office, which was not opened." },
+    { title = "50 U.S.C. § 3373b, Unidentified anomalous phenomena reporting procedures", author = "United States Code", url = "https://www.law.cornell.edu/uscode/text/50/3373b", note = "Read directly, in the edition of the Legal Information Institute, Cornell University." },
+    { title = "New U.S. Defense Bill Drafts Omit the UAP Disclosure Act, New Space Economy", date = "December 11, 2026", url = "https://newspaceeconomy.ca/2026/12/11/uap-disclosure-act-omitted-fy-2027-defense-bill-drafts/", note = "Read directly. Also gives the history of the proposal since 2023; written in a series with an advocacy site, the UAP News Center." },
+    { title = "UFO Disclosure Act Suffers Fourth Consecutive Setback, Liberation Times", date = "December 9, 2026", url = "https://www.liberationtimes.com/home/ufo-disclosure-act-suffers-fourth-consecutive-setback", note = "Read directly. A specialist news site that favors disclosure." },
+    { title = "National Defense Authorization Act for Fiscal Year 2024, title XVIII, subtitle C, sections 1841–1843, in the notes to 44 U.S.C. § 2107", author = "United States Congress", date = "December 22, 2023", url = "https://www.law.cornell.edu/uscode/text/44/2107", note = "Read directly, in the edition of the Legal Information Institute, Cornell University." },
+    { title = "Transparency Proponents Meet Trump's UAP Disclosure Tease with Hope, and Caution, DefenseScoop", author = "Brandi Vincent", date = "February 20, 2026", url = "https://defensescoop.com/2026/02/20/trump-ufo-uap-government-files-disclosure/", note = "Read directly. Quotes the president's post." },
+    { title = "Pentagon Releases More UFO Files: “Speechless after These Observations”, CBS News", author = "Stefan Becket", date = "May 22, 2026", url = "https://www.cbsnews.com/news/ufo-files-pentagon-videos-documents/", note = "Read directly." },
+    { title = "‘Data Alone Is Not Disclosure’: UAP Research Community Reacts to Trump's First PURSUE File Drop, DefenseScoop", author = "Brandi Vincent", date = "May 14, 2026", url = "https://defensescoop.com/2026/05/14/uap-trump-first-pursue-ufo-file-drop/", note = "Read directly." },
+    { title = "New Science Advisory Council Forms to Help US Government ‘Resolve the UAP Mystery’, DefenseScoop", author = "Brandi Vincent", date = "June 17, 2026", url = "https://defensescoop.com/2026/06/17/new-science-advisory-council-forms-to-help-us-government-resolve-the-uap-mystery/", note = "Read directly." },
+    { title = "Statement on President Trump's UAP NDA Directive", author = "Office of Representative Eric Burlison", date = "July 29, 2026", url = "https://burlison.house.gov/media/press-releases/rep-eric-burlison-releases-statement-president-trumps-uap-nda-directive", note = "Read directly." },
+    { title = "Rep. Burlison Releases Administration Memorandum on President Trump's UAP NDA Directive", author = "Office of Representative Eric Burlison", date = "August 1, 2026", url = "https://burlison.house.gov/media/press-releases/rep-burlison-releases-administration-memorandum-president-trumps-uap-nda", note = "The announcement was read directly; the memorandum itself was not opened." },
+    { title = "Pentagon Offers New ‘Targeted Legal Relief’ for UAP Whistleblowers Supporting Trump's PURSUE Work, DefenseScoop", author = "Brandi Vincent", date = "September 14, 2026", url = "https://defensescoop.com/2026/09/14/pentagon-legal-relief-uap-whistleblowers-trump-project/", note = "Read directly." },
+    { title = "Pentagon Opens New Pathway for Government Insiders to Disclose UAP Information, The Debrief", author = "Chrissy Newton", date = "September 16, 2026", url = "https://thedebrief.org/uap/pentagon-opens-new-pathway-for-government-insiders-to-disclose-uap-information", note = "Read directly." },
+    { title = "The UFO Files: What Did We Learn from the Pentagon's 1st Big Release?, Space.com", author = "Leonard David", date = "May 19, 2026", url = "https://www.space.com/space-exploration/search-for-life/the-ufo-files-what-did-we-learn-from-the-pentagons-1st-big-release", note = "Read directly." },
+    { title = "UFO Files Released: Defense Department Publishes Trove of Records, NPR", author = "Bill Chappell", date = "May 8, 2026", url = "https://www.npr.org/2026/05/08/g-s1-121186/ufo-files-released-defense-department", note = "Read directly." },
+    { title = "UFO Files: Pentagon Releases Second Batch of New Files, NewsNation", author = "Steph Whiteside", date = "May 22, 2026", url = "https://www.newsnationnow.com/space/ufo/pentagon-second-batch-ufo-files-declassification/", note = "Read directly." },
+    { title = "Pentagon Releases 3rd Batch of UFO Files, Detailing Mysterious Orb Sightings, CBS News", author = "Stefan Becket and Eleanor Watson", date = "June 12, 2026", url = "https://www.cbsnews.com/news/ufo-files-pentagon-3rd-release-documents-videos/", note = "Read directly." },
+    { title = "Pentagon Releases New Batch of UFO Files: “Unlike Anything I Had Seen”, CBS News", author = "Stefan Becket", date = "July 10, 2026", url = "https://www.cbsnews.com/news/ufo-files-4th-release-pentagon/", note = "Read directly." },
+    { title = "Pentagon Releases New Batch of UFO Files: “Did You See That?”, CBS News", author = "Stefan Becket", date = "August 7, 2026", url = "https://www.cbsnews.com/news/ufo-files-pentagon-5th-release-documents-videos/", note = "Read directly." },
+    { title = "Pentagon Releases More UFO Files, Including Documents on Secretive Military Program, CBS News", author = "Stefan Becket", date = "September 18, 2026", url = "https://www.cbsnews.com/news/ufo-files-uap-pentagon-6th-release/", note = "Read directly." },
+    { title = "New UFO Files Include Details of Strange Triangular Craft: “Absolute Acoustic Silence”, CBS News", author = "Stefan Becket", date = "October 23, 2026", url = "https://www.cbsnews.com/news/ufo-files-pentagon-triangular-craft/", note = "Read directly." },
+    { title = "New UFO Files Released Show Bizarre Drawings of Alleged Aliens, Newsweek", author = "Anna Skinner", date = "October 23, 2026", url = "https://www.newsweek.com/new-ufo-files-released-show-bizarre-drawings-of-alleged-aliens-12611389", note = "Read directly." },
+    { title = "Department of War Announces Eighth PURSUE UAP Records Release, New Space Economy", date = "December 4, 2026", url = "https://newspaceeconomy.ca/2026/12/04/eighth-pursue-uap-records-release-november-2026/", note = "Read directly. Gives the breakdown by agency from an independent index of the files." },
+    { title = "New UFO Files Show Pentagon Contractor Planned Underground Vault for “Exotic Material”, CBS News", author = "Stefan Becket", date = "November 20, 2026", url = "https://www.cbsnews.com/news/ufo-files-pentagon-contractor/", note = "Read directly." },
+    { title = "New UFO Files Include Report on Mysterious “Smoke-Like Object”, CBS News", author = "Stefan Becket", date = "December 11, 2026", url = "https://www.cbsnews.com/news/ufo-files-9th-release-pentagon/", note = "Read directly." },
+    { title = "US Government Declassifies Dozens of Additional UFO Files, Live Science", author = "Brandon Specktor", date = "May 8, 2026, updated May 22, 2026", url = "https://www.livescience.com/space/extraterrestrial-life/us-government-declassifies-nearly-200-uap-files-including-strange-sightings-from-apollo-astronauts", note = "Read directly. Quotes the portal and NASA's page on UAP." },
+    { title = "What Have We Learned About UAPs in 2026?, New Space Economy", date = "December 25, 2026", url = "https://newspaceeconomy.ca/2026/12/25/what-have-we-learned-about-uaps-in-2026/", note = "Read directly. Reports the press conference of 1952 from the released transcript." },
+    { title = "These Apollo ‘UFO’ Images Have Been Public for Decades. So Why Are People Talking About Them Now?, Space.com", author = "Mike Wall", date = "May 18, 2026", url = "https://www.space.com/space-exploration/search-for-life/these-apollo-ufo-images-have-been-public-for-decades", note = "Read directly." },
+    { title = "Pentagon Investigating Mysterious UAP Event Reported by the Navy near Virginia's Coast, DefenseScoop", author = "Brandi Vincent", date = "July 21, 2026", url = "https://defensescoop.com/2026/07/21/pentagon-investigating-ufo-uap-event-near-virginia-coast/", note = "Read directly. Summarizes the office's report for fiscal year 2025, which was not opened." },
+    { title = "We Finally See the Mysterious Object Shot Down by F-16s over Lake Huron, The War Zone", author = "Joseph Trevithick", date = "May 22, 2026", url = "https://www.twz.com/air/we-finally-see-the-mysterious-object-shot-down-by-f-16s-over-lake-huron", note = "Read directly." },
+    { title = "The Pentagon Just Released Its Third Batch of UAP Files. What Have We Learned from the PURSUE Releases So Far?, The Debrief", author = "Micah Hanks", date = "June 14, 2026", url = "https://thedebrief.org/defense/the-pentagon-just-released-its-third-batch-of-uap-files-what-have-we-learned-from-the-pursue-releases-so-far", note = "Read directly." },
+    { title = "5th Batch of Pentagon UAP Files: Orbs and Triangles, EarthSky", author = "Paul Scott Anderson", date = "August 11, 2026", url = "https://earthsky.org/human-world/pentagon-uap-files-batch-5-ufos-orbs-triangles/", note = "Read directly." },
+    { title = "6th Batch of Pentagon UAP Files: Air Force Talk and More, EarthSky", author = "Paul Scott Anderson", date = "September 20, 2026", url = "https://earthsky.org/human-world/6th-batch-of-pentagon-uap-files-ufos-pursue/", note = "Read directly." },
+    { title = "Former Pentagon UFO Chief Disputes FBI Black Triangle Sighting, Says Reports Lack Evidence, Fox News", author = "Greg Wehner", date = "November 1, 2026", url = "https://www.foxnews.com/us/former-pentagon-ufo-chief-disputes-fbi-black-triangle-sighting-says-reports-lack-evidence", note = "Read directly." },
+    { title = "Pentagon Begins Releasing New Files on UFOs and Says People Can ‘Make Up Their Own Minds’, PBS News", author = "Associated Press", date = "May 8, 2026", url = "https://www.pbs.org/newshour/science/pentagon-begins-releasing-new-files-on-ufos-and-says-people-can-make-up-their-own-minds", note = "Read directly, on the PBS site." },
+    { title = "Pentagon Releases Trove of New UFO Files, but Skeptics Aren't Impressed, Scientific American", author = "Adam Kovac", date = "May 8, 2026", url = "https://www.scientificamerican.com/article/pentagon-releases-trove-of-new-ufo-files-but-skeptics-arent-impressed/", note = "Read directly." },
+    { title = "Scientists Just Analyzed More Than 100 UAP Videos Released by the Pentagon's ‘PURSUE’ Program, The Debrief", author = "Micah Hanks", date = "August 20, 2026", url = "https://thedebrief.org/defense/scientists-just-analyzed-more-than-100-uap-videos-released-by-the-pentagons-pursue-program-this-is-what-they-learned", note = "Read directly. Reports the preprint “Limits on Velocity Recovery from the PURSUE Sensor Videos” by Jacob Haqq-Misra and Ravi Kopparapu, with their comments; the preprint was not opened." },
+    { title = "White House UFO Council Will Be Led by Harvard Professor Known for Controversial Alien Theories, CBS Boston", date = "July 1, 2026", url = "https://www.cbsnews.com/boston/news/avi-loeb-harvard-ufo-council-aliens/", note = "Read directly." },
+    { id = "the-book-which-tells-the-truth", locator = "1:42; 1:44; 6:21; 7:21", note = "First published in French in 1974; dictated passages, quoted from the English text in the library and compared with the French." },
+    { title = "Pentagon UAP Files Part 9: 1952 Flying Saucer Wave and More, EarthSky", author = "Paul Scott Anderson", date = "December 16, 2026", url = "https://earthsky.org/human-world/pentagon-uap-files-part-9-washington-dc-1952/", note = "Read directly." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "United States government declassification and public-release program for unresolved records on unidentified anomalous phenomena (UAP)"],
-    ["official_name", "Presidential Unsealing and Reporting System for UAP Encounters (PURSUE)"],
-    ["ordered_by", "Presidential directive of February 19, 2026 (no numbered executive order has been published)"],
-    ["statutory_context", "50 U.S.C. § 3373b — the authorized-disclosure channel and anti-reprisal protections enacted in the FY2023 National Defense Authorization Act (December 2022)"],
-    ["administering_body", "U.S. Department of War, with support from the Office of the Director of National Intelligence (ODNI)"],
-    ["launched", "First tranche published May 8, 2026 at war.gov/UFO; legal analysis dates the task force's stand-up to May 1, 2026"],
-    ["releases_to_date", "Nine (May 8, May 22, June 12, July 10, August 7, September 18, October 23, November 20, December 11, 2026); further releases announced as in work"],
-    ["database", "Searchable portal database of 602 files across the nine releases (as captured December 12, 2026), filterable by agency, release, incident date, location, and file type"],
-    ["contributing_agencies", "Department of War, NASA, CIA, FBI, Department of Energy, Department of State, Executive Office of the President, and — from the sixth release — a local law-enforcement agency in Colorado, and — from the ninth — the Federal Aviation Administration and the National Archives and Records Administration; ODNI in a coordinating role"],
-    ["corpus_position", "Registered as context for reading the canon (Age of Aquarius §IX), not as a sign of the return; registered without enlistment — no released file counts for the framework, no debunking counts against it"],
-    ["distinguished_from", "AARO (the Pentagon's standing analysis office, which adjudicates cases; PURSUE releases records), FOIA-era piecemeal declassification, and the congressional-hearing track of 2023–2024"],
-    ["status_in_framework", "Documented government program, carried at documentary strength; explicitly not the official, verified disclosure event the framework's reception posture names as its single exception"],
+    ["type", "Program for declassifying and publishing government files"],
+    ["country", "United States"],
+    ["directed_by", "President Donald Trump, February 19, 2026"],
+    ["run_by", "Department of War (Defense), with the Office of the Director of National Intelligence"],
+    ["first_release", "May 8, 2026"],
+    ["files_published", "602 in nine batches (December 11, 2026)"],
+    ["website", "war.gov/ufo"],
+    ["status", "Continuing; a tenth batch was in preparation in December 2026"],
 ]
 +++
 
-**PURSUE** — the **Presidential Unsealing and Reporting System for UAP
-Encounters** — is the United States government's program for finding,
-declassifying, and publicly releasing unresolved records on **unidentified
-anomalous phenomena (UAP)**. Ordered by a presidential directive in February
-2026 and administered by the Department of War with support from the Office of
-the Director of National Intelligence, it publishes tranches of documents,
-images, videos, and audio recordings at a single public portal, war.gov/UFO,
-on a rolling cadence — nine releases between May 8 and December 11, 2026,
-with further releases announced as actively in work. The Department describes the
-undertaking as requiring "coordination between dozens of agencies and the
-review of tens of millions of records, many existing only on paper."
+**PURSUE**, the Presidential Unsealing and Reporting System for UAP Encounters, is a program of the United States government that finds, declassifies and publishes federal records on unidentified anomalous phenomena (UAP), the official term for unidentified flying objects (UFOs) and similar reports.
+President Donald Trump directed the release on February 19, 2026, and the first files went online on May 8.
+The Department of War, as the administration calls the Department of Defense, runs the program with the support of the Office of the Director of National Intelligence (ODNI).{{ <cite id="1" text="[1]" title="New Space Economy, December 11, 2026" /> }}
 
-Two things distinguish PURSUE from every prior U.S. government engagement with
-the subject. It is **public by default** — records go to an open website with
-no security clearance and no Freedom of Information Act request required — and
-it is **government-wide**, drawing not only on military and intelligence
-holdings but, by its fifth release, on the files of the Department of Energy,
-the State Department, and the Executive Office of the President itself — and,
-by its sixth, on a local police department's own footage. Every
-item is catalogued as an *unresolved case*: the program publishes what the
-government could not identify, and it publishes its negatives too.
+As of December 2026 it has published nine batches, 602 files in all.
+They range from Air Force papers of the 1940s to infrared videos and witness interviews of 2026.
+The department describes the cases as unresolved and says that it gives no assessment of them.
 
-The Wheel of Heaven framework tracks PURSUE closely — the corpus files a
-[dispatch](/news/pursue-release-06-warp-drives-and-the-tremonton-film/) on
-each release — but under a deliberate discipline: registration without
-enlistment. {% <claim type="inferred" id="woh-claim-0057"> %}No file PURSUE releases is evidence for the framework, and no case
-it debunks is evidence against it. The framework's account of contact rests on
-the canon's own [reports](../rael/), not on any craft in any sky.{% </claim> %}
+Some members of Congress and groups that campaign for disclosure have welcomed the program.
+Scientists and skeptical analysts object that the videos lack the measurements needed to tell what was seen.
+On December 24, 2026, Al Jazeera wrote that the program had yet to produce “any meaningful evidence of government knowledge of extraterrestrial life”.{{ <cite id="2" text="[2]" title="Al Jazeera, December 24, 2026" /> }}
 
-## The name and the mandate
+## Name
 
-The program's full name styles it as *presidential* — an unsealing carried out
-under the direct authority of the president rather than as an agency
-initiative. Its published mandate is to "expeditiously find, review, identify,
-declassify and publicly release unresolved UAP-related records and historical
-documents in the federal government's possession," with new material posted
-"on a rolling basis as files are reviewed and declassified." Secretary of War
-Pete Hegseth characterized the department as "in lockstep with President Trump
-to bring unprecedented transparency regarding our government's understanding
-of Unidentified Anomalous Phenomena."
+The department introduced the name with the first batch and posts the files at war.gov/ufo.
+UAP covers objects and events in the air, at sea and on land.{{ <cite id="3" text="[3]" title="Stars and Stripes, May 8, 2026" /> }}
+“Department of War” is a title given by executive order in 2025; a formal change of name needs an act of Congress.{{ <cite id="4" text="[4]" title="DefenseScoop, February 25, 2026" /> }}
 
-The mandate's key word is *unresolved*. PURSUE does not publish the
-government's identified cases (the aircraft, balloons, and sensor artifacts
-that make up the bulk of any UAP dataset), and it does not adjudicate the
-cases it publishes. It is an archive-opening program, not an analysis program
-— analysis remains with the All-domain Anomaly Resolution Office (AARO), the
-Pentagon's standing UAP office, to which the PURSUE portal itself directs
-readers for the wider historical record.
+## Background
 
-## Origin: the statute before the directive
+### Official inquiries
 
-PURSUE's founding instrument on the public record is a **presidential
-directive of February 19, 2026**, in which President Donald Trump ordered
-federal agencies to identify, review, and declassify their UAP-related
-holdings. Early press coverage widely described the program as created by an
-executive order; no numbered executive order has been published, and the
-Department of War's own materials speak only of the president's directive.
-The Department stood the program up within weeks — legal analysis dates the
-task force to May 1, 2026 — and published the first tranche at war.gov/UFO on
-May 8.
+The Air Force collected 12,618 reports between 1947 and 1969 and left 701 of them unidentified.{{ <cite id="1" text="[1]" title="New Space Economy, December 11, 2026" /> }}
+The later history of the subject is told under {% <wiki slug="ufology"> %}ufology{% </wiki> %}.
+Congress returned to it after Navy videos became public in 2017, and House committees held open hearings in May 2022, July 2023, November 2024 and September 2025.{{ <cite id="5" text="[5]" title="Associated Press, February 20, 2026" /> }}{{ <cite id="6" text="[6]" title="House Oversight Committee" /> }}{{ <cite id="7" text="[7]" title="New Space Economy, December 25, 2026" /> }}
+At the second of these the former Air Force intelligence officer David Grusch said he had been told of recovered UFOs.{{ <cite id="8" text="[8]" title="CBS News, November 1, 2026" /> }}
 
-The directive did not arrive on empty ground. Congress had already built the
-legal machinery in the FY2023 National Defense Authorization Act, enacted in
-December 2022, which created a statutory channel — codified at **50 U.S.C.
-§ 3373b** — for current and former government personnel to make authorized
-disclosures of UAP-related information notwithstanding any nondisclosure
-agreement, and prohibited reprisal against those who use it. PURSUE is, in
-structural terms, an executive push through a door Congress had opened four
-years earlier.
+The All-domain Anomaly Resolution Office (AARO), set up in the Department of Defense in 2022, investigates reports from the armed forces and other agencies.{{ <cite id="9" text="[9]" title="50 U.S.C. § 3373" /> }}{{ <cite id="5" text="[5]" title="Associated Press, February 20, 2026" /> }}
+Its historical report of March 2024 found no evidence of any confirmed sighting of extraterrestrial technology, and none that the government or private companies possess such technology.{{ <cite id="10" text="[10]" title="Roll Call, March 8, 2024" /> }}
 
-The two layers joined on **July 31, 2026**, when the Office of the Director of
-National Intelligence issued preliminary implementing guidance (ES
-2026-00818): agencies were directed to designate PURSUE representatives within
-thirty days, to establish processes for their workforces to disclose UAP
-information, and to inform employees that nondisclosure agreements purporting
-to prevent such disclosures are "no longer in force." The guidance's
-application to government *contractors* — the population at the center of the
-2023 congressional testimony about alleged retrieval programs — was left to
-follow-on guidance. On **September 14, 2026**, the Department of War answered
-for its own agreements with a "targeted legal waiver": current and former
-service members, civilian personnel, *and contractors* holding UAP-related
-national defense information may disclose it to designated PURSUE
-representatives, and the waiver supersedes the civil and administrative
-enforcement provisions of the nondisclosure and special-access-program
-agreements they signed, strictly for those communications. It declassifies
-nothing and authorizes no public disclosure. The intelligence community's
-contractor question remains with ODNI's follow-on guidance, and it stays the
-program's most closely watched open edge.
+### Laws on disclosure
 
-## How the program operates
+Two laws preceded the program.
+The defense act for fiscal year 2023, enacted on December 23, 2022, ordered a secure channel through which people can report UAP events, and government programs that deal with them, to AARO.
+Such a report breaks no nondisclosure agreement, and reprisals for it are forbidden.{{ <cite id="11" text="[11]" title="50 U.S.C. § 3373b" /> }}
 
-The portal at war.gov/UFO presents a searchable database — filterable by
-agency, release, incident date, incident location, and file type — that stood
-at **602 files across the nine releases** as of December 12, 2026. Files carry
-structured identifiers by contributing agency and type (`DOW-UAP-D101`,
-`FBI-UAP-D024`, `EOP-UAP-D001`), and tranches have arrived on an
-approximately monthly rhythm: two, three, and four-week intervals settling at
-four weeks, then stretching to six between the fifth and sixth releases and five before the seventh, returning to four before the eighth, and shortening to three before the ninth. Public interest has been considerable; the Pentagon's chief
-spokesman put portal traffic at over 1.7 billion hits within the program's
-first five weeks.
+In July 2023 Senators Chuck Schumer and Mike Rounds proposed the UAP Disclosure Act, modeled on the law that opened the files on the assassination of President John F. Kennedy.
+It provided for an independent review board and for the power to acquire certain material held in private hands.
+The Senate passed it, but the final law kept only the part on records.{{ <cite id="12" text="[12]" title="New Space Economy, December 11, 2026" /> }}{{ <cite id="13" text="[13]" title="Liberation Times, December 9, 2026" /> }}
+Sections 1841 to 1843 of the defense act for fiscal year 2024 (December 22, 2023) created a UAP Records Collection at the National Archives and told every agency to review its holdings within 300 days.
+Each record must be released in full 25 years after it was made, unless the president certifies that this would do identifiable harm.{{ <cite id="14" text="[14]" title="NDAA 2024, sections 1841–1843" /> }}
 
-The releases mix sensor material (gun-camera and infrared footage, radar-scope
-recordings), witness reporting (FBI interview records, with digital renderings
-the Bureau produces to illustrate testimony — illustrations, the corpus's
-dispatches note, not photographs), and archival holdings reaching back to a
-1947 intelligence review of the Scandinavian "ghost rockets" and, from the
-sixth release, the contract record and reference library of the Defense
-Intelligence Agency's 2008–2012 Advanced Aerospace Weapon System Applications
-Program, published with the Department's own annotations declining to endorse
-its more exotic papers; the seventh added the contractor's own side of
-that program — its plans, monthly reports, and field investigations — and a
-1962–1964 White House file on recovering objects that fall from space; the eighth
-published the government's side of the same program — Senator Harry Reid's 2009
-request for a restricted special access program and the Defense Intelligence
-Agency's refusal — together with the CIA's own 1952 file on flying saucers; the ninth added the
-Air Force's record of the same summer's Washington sightings, with the complete
-audio of its July 1952 press conference, and the first files from the Federal
-Aviation Administration and the National Archives. Notably, the
-program releases **negative findings** alongside its unknowns: its fifth
-tranche included a 1963 case — a Brazilian radio report of a crashed sphere,
-inquired after at the White House's space council — that the released State
-Department cables themselves resolve as a press fabrication. An archive that
-publishes its own debunkings is behaving like an archive rather than a press
-office, and the corpus registers that in the program's favor.
+Attempts to restore the board failed in 2024 and 2025.
+The House adopted a version in July 2026 as an amendment by Representative Eric Burlison of Missouri, but the texts of the defense bill released on December 8, 2026, leave it out.{{ <cite id="12" text="[12]" title="New Space Economy, December 11, 2026" /> }}
 
-One practical asymmetry is worth recording: the portal is open to human
-readers but closed to machines — its content-delivery configuration blocks
-automated retrieval outright, so mirrors, archives, and researchers work from
-secondary captures rather than the live site.
+## Directive and organization
 
-## Releases to date
+In February 2026 a remark by former president Barack Obama that aliens were real made news, and he explained that he had seen no evidence of contact.{{ <cite id="5" text="[5]" title="Associated Press, February 20, 2026" /> }}
+On February 19 Trump wrote on his Truth Social site that he would direct the secretary of defense, Pete Hegseth, and other agencies to “begin the process of identifying and releasing Government files related to alien and extraterrestrial life, unidentified aerial phenomena (UAP), and unidentified flying objects (UFOs)”.{{ <cite id="15" text="[15]" title="DefenseScoop, February 20, 2026" /> }}
+CBS News and others speak of an executive order, as did Hegseth himself that month.{{ <cite id="16" text="[16]" title="CBS News, May 22, 2026" /> }}{{ <cite id="4" text="[4]" title="DefenseScoop, February 25, 2026" /> }}
+The reports of the time describe only a post, and on February 25 DefenseScoop still called such an order “possibly forthcoming”.{{ <cite id="4" text="[4]" title="DefenseScoop, February 25, 2026" /> }}
 
-Release-by-release detail — file counts, headline cases, and the corpus's
-reading of each tranche — lives in the Newsroom dispatch series. The stable
-spine:
+PURSUE publishes, and AARO investigates.
+AARO also coordinates the declassification of the department's own files and prepares all files for posting; cases that it resolves later are to appear on its own site.{{ <cite id="17" text="[17]" title="DefenseScoop, May 14, 2026" /> }}
+An interagency UAP Governance Board, formed by ODNI, the Federal Bureau of Investigation (FBI) and the Department of Defense, first met on June 16, 2026.
+Its Science Advisory Council is led by the Harvard astrophysicist Avi Loeb.{{ <cite id="18" text="[18]" title="DefenseScoop, June 17, 2026" /> }}
 
-| Release | Date (2026) | Contributing agencies, as announced | Dispatch |
-|---|---|---|---|
-| 01 | May 8 | Department of War holdings | [PURSUE Release 01](/news/pursue-release-01-uap-files/) |
-| 02 | May 22 | Department of War holdings | [PURSUE Release 02](/news/pursue-release-02-spheres-and-transmedium/) |
-| 03 | June 12 | + CIA, FBI, NASA — the first named civilian-agency contributors | [PURSUE Release 03](/news/pursue-release-03-multi-agency-and-international/) |
-| 04 | July 10 | + Department of Energy | [PURSUE Release 04](/news/pursue-release-04-the-nuclear-nexus/) |
-| 05 | August 7 | + Department of State, Executive Office of the President | [PURSUE Release 05](/news/pursue-release-05-triangles-and-the-white-house-file/) |
-| 06 | September 18 | + a local law-enforcement agency (Colorado) — the first non-federal contributor | [PURSUE Release 06](/news/pursue-release-06-warp-drives-and-the-tremonton-film/) |
-| 07 | October 23 | No new contributor; the first file under a generic "U.S. Government" prefix, a multi-agency presidential-library folder | [PURSUE Release 07](/news/pursue-release-07-a-black-triangle-and-the-utah-ranch/) |
-| 08 | November 20 | No new contributor; Department of War and CIA files | [PURSUE Release 08](/news/pursue-release-08-the-cias-1952-file-and-reids-request/) |
-| 09 | December 11 | + Federal Aviation Administration, National Archives and Records Administration | [PURSUE Release 09](/news/pursue-release-09-washington-1952-and-the-atlantic-objects/) |
+By late July 2026 Trump had also directed that nondisclosure agreements be waived for people with information on UAP.{{ <cite id="19" text="[19]" title="Burlison, July 29, 2026" /> }}
+Burlison published the administration's preliminary guidance on August 1.{{ <cite id="20" text="[20]" title="Burlison, August 1, 2026" /> }}
+On September 14 the department issued a waiver for its present and former service members, civilian employees and contractors.{{ <cite id="21" text="[21]" title="DefenseScoop, September 14, 2026" /> }}
+It covers only what they tell representatives of PURSUE, and it declassifies nothing.{{ <cite id="22" text="[22]" title="The Debrief, September 16, 2026" /> }}
+People who work for the intelligence agencies are not covered by it.{{ <cite id="42" text="[42]" title="EarthSky, September 20, 2026" /> }}
 
-The portal's database assigns some individual files across these boundaries
-differently than the announcements did (NASA-attributed documents appear under
-Release 01, for instance), so the table records the roster *as announced*
-rather than as later indexed.
+## Releases
 
-## Institutional precedents
+The batches have followed one another at intervals of two to six weeks.
 
-PURSUE is the latest instrument in a documented seventy-year sequence, and is
-best understood against it.
+| No. | Date (2026) | Files | Contributors named | Best-known items |
+|---|---|---|---|---|
+| 1 | [May 8](/news/pursue-release-01-uap-files/) | 162: documents, photographs, videos{{ <cite id="3" text="[3]" title="Stars and Stripes, May 8, 2026" /> }} | Defense, FBI, NASA, State{{ <cite id="23" text="[23]" title="Space.com, May 19, 2026" /> }} | Top-secret Air Force report of November 1948; objects seen by Senator Richard Russell from a train in the Soviet Union, 1955; Apollo photographs{{ <cite id="24" text="[24]" title="NPR, May 8, 2026" /> }} |
+| 2 | [May 22](/news/pursue-release-02-spheres-and-transmedium/) | 64: 51 videos, 7 audio, 6 PDF | Defense, Energy, NASA, CIA{{ <cite id="25" text="[25]" title="NewsNation, May 22, 2026" /> }} | Object shot down over Lake Huron, 2023; intelligence officer's account of orange orbs, 2025{{ <cite id="16" text="[16]" title="CBS News, May 22, 2026" /> }} |
+| 3 | [June 12](/news/pursue-release-03-multi-agency-and-international/) | 72: 53 documents, 10 images, 6 videos, 3 audio | Defense, CIA, FBI, NASA | Object over Harare airport, Zimbabwe, 2008; “potato” near Colorado Springs, 2022; papers of the CIA's scientific panel of 1953{{ <cite id="26" text="[26]" title="CBS News, June 12, 2026" /> }} |
+| 4 | [July 10](/news/pursue-release-04-the-nuclear-nexus/) | 40: 19 videos, 14 documents, 4 audio, 3 images | Defense, NASA, CIA, FBI, Energy | Intrusion at the Pantex nuclear weapons plant, 2015; reports by military aviators, 2019 and 2020; transcript of a Los Alamos conference on green fireballs, 1949{{ <cite id="27" text="[27]" title="CBS News, July 10, 2026" /> }} |
+| 5 | [August 7](/news/pursue-release-05-triangles-and-the-white-house-file/) | 41: documents, images, videos | Defense, FBI, CIA, State, Executive Office of the President | About 25 sightings by one aircrew over the Gulf of Oman, 2021; dark triangle over Bagram, Afghanistan, 2002{{ <cite id="28" text="[28]" title="CBS News, August 7, 2026" /> }} |
+| 6 | [September 18](/news/pursue-release-06-warp-drives-and-the-tremonton-film/) | 71: 55 PDF, 15 videos, 1 audio | Defense (67), Colorado police (4) | Papers of a Defense Intelligence Agency program of 2008–2012 on warp drives and wormholes; talk by Edward Ruppelt, 1952{{ <cite id="29" text="[29]" title="CBS News, September 18, 2026" /> }} |
+| 7 | [October 23](/news/pursue-release-07-a-black-triangle-and-the-utah-ranch/) | 28 PDF | Defense, FBI | Black triangle reported by federal agents, June 2026;{{ <cite id="30" text="[30]" title="CBS News, October 23, 2026" /> }} creatures reported at a Utah ranch, 2010{{ <cite id="31" text="[31]" title="Newsweek, October 23, 2026" /> }} |
+| 8 | [November 20](/news/pursue-release-08-the-cias-1952-file-and-reids-request/) | 43: 40 documents, 3 videos | Defense (37), CIA (6){{ <cite id="32" text="[32]" title="New Space Economy, December 4, 2026" /> }} | Contractor's plan for an underground vault, 2009; sighting by the Lockheed engineer Clarence “Kelly” Johnson, 1953{{ <cite id="33" text="[33]" title="CBS News, November 20, 2026" /> }} |
+| 9 | [December 11](/news/pursue-release-09-washington-1952-and-the-atlantic-objects/) | 81: 78 PDF, 3 audio | Defense (67), Federal Aviation Administration (12), National Archives (2){{ <cite id="1" text="[1]" title="New Space Economy, December 11, 2026" /> }} | 58 files on the Washington sightings of 1952; memorandum of 2026 on a “smoke-like object”{{ <cite id="34" text="[34]" title="CBS News, December 11, 2026" /> }} |
 
-The U.S. Air Force ran three successive investigations — **Project Sign**
-(1948), **Project Grudge** (1949), and **Project Blue Book** (1952–1969) —
-that together examined 12,618 sightings and left 701 formally unidentified.
-Blue Book was closed on the recommendation of the University of Colorado's
-**Condon Report** (1968), whose conclusion that further study offered no
-scientific payoff set the government's public posture for nearly five
-decades. What followed was the FOIA era: declassification by adversarial
-request, piecemeal and slow.
+The figures reported on the days of release add up to 602, the number shown on the portal after December 11.
+Counts taken in between differ slightly: Space.com counted 158 files in the first batch on May 19, Live Science gave 60 for the second, and EarthSky 72 for the sixth.{{ <cite id="23" text="[23]" title="Space.com, May 19, 2026" /> }}{{ <cite id="35" text="[35]" title="Live Science, May 22, 2026" /> }}{{ <cite id="42" text="[42]" title="EarthSky, September 20, 2026" /> }}
+A file is a document or recording and may not stand for a separate sighting; one press conference of 1952 accounts for four.{{ <cite id="36" text="[36]" title="New Space Economy, December 25, 2026" /> }}
+In its December announcement the department said that a tenth batch was in preparation.{{ <cite id="1" text="[1]" title="New Space Economy, December 11, 2026" /> }}
 
-The modern sequence began when the *New York Times* revealed the **Advanced
-Aerospace Threat Identification Program** (AATIP, 2007–2012) in December
-2017. The Navy's UAP Task Force followed in 2020, ODNI's preliminary
-assessment (144 military reports, most unresolved) in 2021, and the
-establishment of **AARO** in 2022. In July 2023, congressional testimony —
-most prominently from former intelligence officer David Grusch — alleged
-undisclosed craft-retrieval and reverse-engineering programs; AARO's 2024
-*Historical Record Report* answered that it had found "no verifiable
-evidence" any U.S. government program has ever possessed extraterrestrial
-technology. That report is the government's own skeptical instrument, and the
-corpus carries it at documentary strength.
+## Contents
 
-Against that lineage, PURSUE's novelty is structural rather than substantive:
-publication by default instead of by request; a rolling cadence instead of
-episodic releases; a single consolidated portal instead of scattered reading
-rooms; and a contributing roster that reaches beyond the defense and
-intelligence establishment into the diplomatic service and the presidency's
-own records. What it has *not* done, nine tranches in, is release anything
-touching the deeper claims of the 2023 testimony.
+### Kinds of record
 
-## The Wheel of Heaven reading
+The historical papers come from the Air Force, the CIA, the FBI and other agencies.
+One large group, 58 files, concerns the radar and visual sightings in and around Washington, D.C., in the summer of 1952.
+It includes recordings of the press conference of July 29, 1952, at which Major General John Samford, the Air Force director of intelligence, favored natural causes and acknowledged that the Air Force could not explain all of its reports.{{ <cite id="36" text="[36]" title="New Space Economy, December 25, 2026" /> }}
 
-The [Age of Aquarius](/timeline/age-of-aquarius/) chapter's ninth section
-lists the changing official handling of the UAP question among the changes
-that make up the context of the present, and treats them as context, not
-signs. The corpus's dispatches register each of the nine releases that way;
-none is read as a step toward the return, which the canon keeps conditional
-and undated.
+Among the modern records are short videos from military sensors, reports by aircrews, and FBI interviews with drawings made from the witnesses' descriptions.{{ <cite id="28" text="[28]" title="CBS News, August 7, 2026" /> }}
+Much of the older material was already public.
+The Apollo photographs had been available for decades, and the astrophysicist Grant Tremblay pointed to film defects as a likely cause of the marks in them.{{ <cite id="37" text="[37]" title="Space.com, May 18, 2026" /> }}
+All 37 technical papers in the sixth batch had been released before with more passages withheld.{{ <cite id="29" text="[29]" title="CBS News, September 18, 2026" /> }}
 
-The framework's interest is specific. On the canon's account, contact — when
-and if it comes — will be **official, governmental, and conditional**: a
-diplomatic event, for which the source material's standing request is the
-construction of an [embassy](../embassy/). A disclosure infrastructure whose
-contributing roster now includes the State Department and the Executive
-Office of the President is therefore legible to the framework in a way a
-sensor-video release alone would not be: the institutions through which any
-official contact would run are, at minimum, now on the record as handling
-the question.
+### Official position
 
-The registration stops there. Under the corpus's reception posture, PURSUE's
-unresolved cases confirm nothing for the framework, and its debunked cases
-refute nothing in it — the framework's provenance rests on the canon's
-reports, not on the archive. The posture names a single exception it does not
-firewall: an **official, verified disclosure event**. PURSUE is not that
-event. It is an archive opening on a schedule, and the corpus tracks it as
-exactly that.
+The portal states: “The materials archived here are unresolved cases, meaning the government is unable to make a definitive determination on the nature of the observed phenomena”.
+It names “a lack of sufficient data” among the reasons.{{ <cite id="35" text="[35]" title="Live Science, May 22, 2026" /> }}
+A department official said in May: “We are not providing any comment or assessment on the files overall or on any specific file, so that the American people can make up their own minds regarding the files”.{{ <cite id="17" text="[17]" title="DefenseScoop, May 14, 2026" /> }}
 
-## Limits and criticism
+AARO reported in July 2026 that of the 319 reports it received between June 2024 and May 2025 it had resolved 114, as balloons, birds, satellites, aircraft and the like.
+None of the cases it has resolved pointed to “advanced foreign adversarial capabilities or breakthrough technologies”.{{ <cite id="38" text="[38]" title="DefenseScoop, July 21, 2026" /> }}
+NASA, which contributed files, says on its website that no data support the idea that UAP are evidence of alien technologies.{{ <cite id="35" text="[35]" title="Live Science, May 22, 2026" /> }}
 
-**Unresolved is not non-human.** The archive selects for the cases the
-government failed to identify — a category that grows with sensor coverage
-and observation density. Nothing in the unresolved framing implies a
-non-conventional explanation, and the Department itself characterizes no
-released case as confirmed non-conventional.
+### Recovered craft
 
-**The deeper claims remain untouched.** Nine tranches contain no government
-record of the craft retrieval and reverse engineering alleged in the 2023
-testimony. The seventh does publish a contractor's 2008–2009 plans to acquire
-recovered hardware and biological samples, with the second-hand testimony it
-attached to them, and the eighth publishes its ten-month report and the
-Defense Intelligence Agency's finding that nothing delivered justified extra
-secrecy; nothing in either release shows that any such material was
-obtained. The ninth adds only a 2006 private email, preserved in the George W.
-Bush presidential records, relaying a third-hand story of a recovered body. Two readings are available — that such material does not exist to
-be released (AARO's stated finding), or that it exists outside this program's
-reach (the whistleblower position, resting significantly on the still-open
-contractor question in the ODNI guidance). The corpus holds both open and
-enlists neither.
+None of the press reports cited here describes a file that documents the recovered craft of which Grusch spoke in 2023.
+The eighth batch contains a report of July 2009 by Bigelow Aerospace Advanced Space Studies, a contractor of the Defense Intelligence Agency, with a plan for an underground vault to hold “exotic material or tissue” that the company hoped to obtain.
+There is no public record that the vault was built, and an official of the agency found the company's reports of “limited value”.{{ <cite id="33" text="[33]" title="CBS News, November 20, 2026" /> }}
+The ninth batch contains a private email of March 2006, kept in the George W. Bush Presidential Library, that passes on a retired federal employee's story of a body recovered from a “flying saucer” near Minot, North Dakota, in the 1960s.{{ <cite id="49" text="[49]" title="EarthSky, December 16, 2026" /> }}
 
-**Much of the material is not new.** Substantial portions of the releases
-were previously known through FOIA productions, Blue Book files, and the
-historical literature, and most of the sixth release's DIA reference papers
-had reached the public through FOIA productions; what PURSUE adds is official
-consolidation, indexing, and provenance. Critics read the program as transparency theater — recycled
-material under presidential branding; supporters answer that indexed,
-citable, official publication is precisely what the FOIA era never produced.
+### Proposed explanations
 
-**The record-keeping is loose at the edges.** The Department published no
-file-count breakdown for its fifth release, press tallies and the portal's
-own index disagree on dates, and announcement-versus-index attribution of
-files differs across tranches. The corpus's dispatches attribute counts
-rather than assert them.
+Officials or independent analysts have proposed ordinary explanations for a number of the items.
 
-**Durability is the real test.** A program five months old, carrying one
-president's name, proves little by cadence alone. The program's own
-load-bearing question — tracked across the dispatch series — is whether the
-release cadence survives on a multi-year horizon, across administrations and
-news cycles. That question is open, and its answer will be a fact about the
-program, not a sign for the framework.
+- “Fireflies” reported by Mercury astronauts (batch 2): frozen condensation from the spacecraft, according to NASA.{{ <cite id="16" text="[16]" title="CBS News, May 22, 2026" /> }}
+- Lake Huron, February 12, 2023 (batch 2): the film shows what appears to be a balloon, wrote *The War Zone*; a Canadian military report had already suggested a weather balloon.{{ <cite id="39" text="[39]" title="The War Zone, May 22, 2026" /> }}
+- An infrared video requested by lawmakers at Eglin Air Force Base, Florida (batch 2): a commercial lighting balloon, according to AARO's earlier finding.{{ <cite id="25" text="[25]" title="NewsNation, May 22, 2026" /> }}
+- Paired red lights filmed in the Northeast (batch 3): they look like sky lanterns, wrote Micah Hanks of *The Debrief*.{{ <cite id="26" text="[26]" title="CBS News, June 12, 2026" /> }}{{ <cite id="40" text="[40]" title="The Debrief, June 14, 2026" /> }}
+- Metal sphere with a dead occupant, Bahia, Brazil, 1963 (batch 5): an American consulate found the report unsubstantiated.{{ <cite id="41" text="[41]" title="EarthSky, August 11, 2026" /> }}
+- Film from Tremonton, Utah, July 2, 1952 (batch 6): the Air Force study suggested sea birds, a Navy laboratory had ruled birds out, and the film is still debated.{{ <cite id="41" text="[41]" title="EarthSky, August 11, 2026" /> }}{{ <cite id="42" text="[42]" title="EarthSky, September 20, 2026" /> }}
+- Utah ranch, 2010 (batch 7): three hair samples came from a dog and one from a raccoon.{{ <cite id="31" text="[31]" title="Newsweek, October 23, 2026" /> }}
+- Kelly Johnson's sighting, 1953 (batch 8): the Air Force record lists a lens-shaped cloud.{{ <cite id="33" text="[33]" title="CBS News, November 20, 2026" /> }}
+- Light filmed over the Middle East, 2023 (batch 8): a bird, says the skeptical investigator Mick West, because it flickers at the rate of a wingbeat.{{ <cite id="2" text="[2]" title="Al Jazeera, December 24, 2026" /> }}
 
-## See also
+The physicist Sean Kirkpatrick, first director of AARO, said in November 2026 that his office had already resolved many of the cases now published as unresolved, and that the department's leaders had told AARO to remove the explanations.
+He gave no date or names.
+The department repeated that it was not assessing the files.{{ <cite id="43" text="[43]" title="Fox News, November 1, 2026" /> }}
 
-- [Ufology](../ufology/)
-- [Military cover-up of exobiology](../military-cover-up-of-exobiology/)
-- [Embassy](../embassy/)
-- [US Space Force](../us-space-force/)
-- [Elohim](../elohim/)
-- [Raël](../rael/)
-- [Raëlism](../raelism/)
-- [Age of Aquarius](/timeline/age-of-aquarius/)
+### Open cases
 
-## References
+AARO could not resolve the report of an AC-130J gunship crew who reported about 25 instances of “cold orbs” over the Gulf of Oman in September 2021.{{ <cite id="28" text="[28]" title="CBS News, August 7, 2026" /> }}
+For the object near Colorado Springs an agency consulted by the department suggested, with “low confidence”, sunlight reflected from snow onto low clouds, and the case stays open.{{ <cite id="26" text="[26]" title="CBS News, June 12, 2026" /> }}
+Eight radar detections of 2023 would imply a speed of about 1,650 miles per hour (2,700 km/h) if they came from one object, which the data cannot establish.{{ <cite id="33" text="[33]" title="CBS News, November 20, 2026" /> }}
+AARO wants further investigation of the black triangle of June 2026 and of the smoke-like object that two federal employees described in interviews of 2026; the files list that sighting under July 18, 2005.{{ <cite id="30" text="[30]" title="CBS News, October 23, 2026" /> }}{{ <cite id="34" text="[34]" title="CBS News, December 11, 2026" /> }}{{ <cite id="49" text="[49]" title="EarthSky, December 16, 2026" /> }}
+Kirkpatrick objected that without photographs or other evidence it is hard to say what, if anything, the witnesses of the triangle saw.{{ <cite id="43" text="[43]" title="Fox News, November 1, 2026" /> }}
 
-### Principal Raëlian source
+## Reception and criticism
 
-Vorilhon, Claude (Raël). *Intelligent Design: Message from the Designers*. Nova Distribution, 2005.
+**Congress.** Representative Tim Burchett thanked Trump in May for “keeping his word”.
+Representative Anna Paulina Luna, who had demanded 46 videos in March, said that they would follow, and videos requested by lawmakers formed most of the second batch.{{ <cite id="44" text="[44]" title="Associated Press, May 8, 2026" /> }}{{ <cite id="16" text="[16]" title="CBS News, May 22, 2026" /> }}
 
-### Primary government materials
+**Advocates of disclosure.** The Disclosure Foundation called the first batch a “meaningful step towards transparency”.{{ <cite id="45" text="[45]" title="Scientific American, May 8, 2026" /> }}
+Its chairman Christopher Mellon, a former deputy assistant secretary of defense, added that “data alone is not disclosure” and that the government “is releasing evidence without releasing analysis”.{{ <cite id="17" text="[17]" title="DefenseScoop, May 14, 2026" /> }}
+Ryan Graves, a former Navy pilot who testified in 2023, said in November: “What's being released is not satisfactory to me”.{{ <cite id="8" text="[8]" title="CBS News, November 1, 2026" /> }}
+The retired rear admiral Tim Gallaudet thought at first that some of the videos showed “truly anomalous phenomena”, but added that without technical data nobody could conclude so.{{ <cite id="17" text="[17]" title="DefenseScoop, May 14, 2026" /> }}
 
-U.S. Department of War. *Presidential Unsealing and Reporting System for UAP Encounters (PURSUE)* — release portal and database. war.gov/UFO, May–October 2026.
+**Scientists.** Jacob Haqq-Misra of the institute Blue Marble Space and Ravi Kopparapu of NASA, writing in his own name, examined 112 of the videos in a preprint of August 2026.
+Both sit on the Science Advisory Council.
+They found that the distance to the object, without which its speed cannot be calculated, is missing or redacted, so that the videos alone neither settle the cases nor prove unusual speeds.{{ <cite id="46" text="[46]" title="The Debrief, August 20, 2026" /> }}
+The choice of Loeb, who has argued that some interstellar objects may be artificial, drew criticism from the astrophysicist Steve Desch of Arizona State University, who said that “we're not going to get any closer to answering these questions with him in charge”.
+Loeb says that he starts from the assumption that the objects are of human make.{{ <cite id="47" text="[47]" title="CBS Boston, July 1, 2026" /> }}
 
-U.S. Department of War. "Department of War Releases Unidentified Anomalous Phenomena Files in Historic Transparency Effort." Press release, May 8, 2026.
+**Skeptics.** Kirkpatrick said in May that files “without any analysis or context” would “only serve to fuel more speculation, conspiracy and armchair pseudoscience”.{{ <cite id="45" text="[45]" title="Scientific American, May 8, 2026" /> }}
+In December he said that the administration was using the subject as a “distraction”.{{ <cite id="2" text="[2]" title="Al Jazeera, December 24, 2026" /> }}
+West's verdict on the first batch was “More dots, more parallax”, parallax being the apparent motion that a moving camera causes.{{ <cite id="45" text="[45]" title="Scientific American, May 8, 2026" /> }}
+After the second he wrote: “Maybe it's time to consider that this might be the best they have”.{{ <cite id="40" text="[40]" title="The Debrief, June 14, 2026" /> }}
 
-U.S. Department of War. "Department of War Publishes Fifth Release of Unidentified Anomalous Phenomena Files on WAR.GOV/UFO." Press release, August 7, 2026.
+**Historians.** Greg Eghigian of Pennsylvania State University, who studies the history of UFO reports, sees older waves of interest behind the present one but says that “we haven't seen anything quite like this”: an administration that makes disclosure its mission, and open hearings with witnesses who make remarkable claims.{{ <cite id="2" text="[2]" title="Al Jazeera, December 24, 2026" /> }}
 
-U.S. Department of War. "Department of War Issues Legal Waiver to Authorize Unidentified Anomalous Phenomena (UAP) Disclosures to PURSUE." Press release, September 14, 2026.
+## In Wheel of Heaven
 
-U.S. Department of War. "Department of War Publishes Sixth Release of Unidentified Anomalous Phenomena Files on WAR.GOV/UFO." Press release, September 18, 2026.
+In *The Book Which Tells the Truth* (1974) the visitor remarks that Raël must regret having no camera with which to prove their meeting.
+People's reactions, he says, will decide “whether we can show ourselves to them freely and officially” ({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={42}> %}1:42{% </libref> %}, {% <libref book="the-book-which-tells-the-truth" chapter={1} verse={44}> %}1:44{% </libref> %}).
+His people would come to a residence built for them, the {% <wiki slug="embassy"> %}embassy{% </wiki> %}, under a sky free of “military surveillance, direct or carried out by radar”, and would ask for “the official representatives of the most important countries of humanity” ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={21}> %}6:21{% </libref> %}, {% <libref book="the-book-which-tells-the-truth" chapter={7} verse={21}> %}7:21{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[48]" title="The Book Which Tells the Truth" /> }}
 
-U.S. Department of War. "Department of War Publishes Seventh Release of Unidentified Anomalous Phenomena Files on WAR.GOV/UFO." Press release, October 23, 2026.
-
-*50 U.S.C. § 3373b* — authorized UAP disclosures and prohibition on reprisals, enacted in the James M. Inhofe National Defense Authorization Act for Fiscal Year 2023, December 2022.
-
-Office of the Director of National Intelligence. Preliminary guidance ES 2026-00818 on UAP disclosure and nondisclosure-agreement waivers, July 31, 2026.
-
-All-domain Anomaly Resolution Office. *Report on the Historical Record of U.S. Government Involvement with Unidentified Anomalous Phenomena, Volume I*. Department of Defense, March 2024.
-
-Condon, Edward U., ed. *Scientific Study of Unidentified Flying Objects*. University of Colorado / Bantam, 1969.
-
-U.S. Air Force. Project Blue Book case files, 1947–1969. National Archives and Records Administration, Record Group 341.
-
-### Journalism and legal analysis
-
-Cooper, Helene, Ralph Blumenthal, and Leslie Kean. "Glowing Auras and 'Black Money': The Pentagon's Mysterious U.F.O. Program." *The New York Times*, December 16, 2017.
-
-"Pentagon releases new batch of UFO files: 'Did you see that?'" *CBS News*, August 7, 2026.
-
-Becket, Stefan. "Pentagon releases more UFO files, including documents on secretive military program." *CBS News*, September 18, 2026.
-
-Vincent, Brandi. "Pentagon offers new 'targeted legal relief' for UAP whistleblowers supporting Trump's PURSUE work." *DefenseScoop*, September 14, 2026.
-
-DLA Piper. "Office of the Director of National Intelligence issues preliminary guidance on disclosure of unidentified anomalous phenomena." Client alert, August 2026.
-
-### Historical scholarship
-
-Swords, Michael, and Robert Powell. *UFOs and Government: A Historical Inquiry*. Anomalist Books, 2012.
-
-Ruppelt, Edward J. *The Report on Unidentified Flying Objects*. Doubleday, 1956.
+{% <claim type="inferred" id="woh-claim-0057"> %}Wheel of Heaven keeps the two kinds of opening apart: the contact announced in the Messages is official and conditional, and the released files are recorded beside it as documents of a government's own inquiry.{% </claim> %}
+The timeline sets the releases in the [Age of Aquarius](/timeline/age-of-aquarius/).
+On its reading of the books a remainder of cases should persist, and in 2026 the department is still publishing files as unresolved; the official reading expects better data to explain most of them.
