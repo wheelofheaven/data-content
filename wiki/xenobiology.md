@@ -22,7 +22,7 @@ see_also = [
     { title = "Synthetic Biology", path = "/wiki/synthetic-biology/", description = "The wider field of designing biological systems." },
     { title = "Synthetic Genomics", path = "/wiki/synthetic-genomics/", description = "The design and synthesis of whole genomes." },
     { title = "Life Engineering", path = "/wiki/life-engineering/", description = "A general name for the deliberate making of living things." },
-    { title = "Pantropy", path = "/wiki/pantropy/", description = "Adapting living beings to other worlds." },
+    { title = "Pantropy", path = "/wiki/pantropy/", description = "The idea of adapting humans to other worlds by changing their biology." },
 ]
 references = [
     { title = "Xenobiology, Historical Dictionary of Science Fiction", author = "Jesse Sheidlower (editor)", url = "https://sfdictionary.com/view/385/xenobiology", note = "Read directly. Gives dated quotations from 1954 on." },
