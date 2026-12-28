@@ -81,7 +81,7 @@ From the second book on, “embassy” is the usual word.
 
 ## In the Raëlian books
 
-Only parts of the three books are presented as dictation by the Elohim: the speeches of the first book and those in the second chapter of each of the others.
+Only parts of the three books are presented as dictation by the Elohim: the speeches of the first book, those in the second chapter of each of the others, and “The Keys”, the third chapter of the second book.
 The rest, apart from signed essays by other members in the third book, is Raël's narration and commentary and is cited as his; numbers without a title refer to the first book.{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth" /> }}{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet, chapter 2" /> }}{{ <cite id="lets-welcome-the-extraterrestrials" text="[3]" title="Let's Welcome the Extraterrestrials, chapter 2" /> }}
 
 ### Request and conditions

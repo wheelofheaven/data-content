@@ -81,6 +81,7 @@ references = [
     { title = "Babylonian Talmud, Megillah 14a", url = "https://hadran.org.il/daf/megillah-14/", note = "Read directly in the translation of the William Davidson edition." },
     { title = "Prophets, in Encyclopedia of Islam and the Muslim World", author = "Brannon M. Wheeler", date = "2004", url = "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/prophets", note = "Read directly in the online reprint." },
     { title = "Rev. Sun Myung Moon, Founder of Unification Church, Dies, NPR", author = "Krishnadev Calamur", date = "September 2, 2012", url = "https://www.npr.org/sections/thetwo-way/2012/09/02/160470954/rev-sun-myung-moon-founder-of-unification-church-dies", note = "Read directly. Used for the date of his death." },
+    { id = "intelligent-design-message-from-the-designers", locator = "p. 360 (message of December 13, 1997)", note = "Read directly in the English edition of 2005, which prints the text in its addendum as a message of the Elohim." },
 ]
 
 [extra.infobox]
@@ -228,22 +229,23 @@ It reads Zarathushtra as a Persian witness to contact with the Elohim, and place
 ### Comparison with the Raëlian account
 
 Wheel of Heaven compares 48 traditions with contact as the Messages describe it.
-{% <claim type="inferred" id="woh-claim-0054"> %}A grade says how closely the story of a tradition's beginning resembles that account: whether it tells of a meeting with beings from the sky, whether its teaching touches the same subjects, how well founder and event are attested, how well the texts are preserved, and whether another explanation serves as well{% </claim> %}.
+{% <claim type="inferred" id="woh-claim-0054"> %}A grade says how closely the story of a tradition's beginning resembles that account{% </claim> %}.
+The questions are whether it tells of a meeting with beings from the sky, whether its teaching touches the same subjects, how well founder and event are attested, how well the texts are preserved, and whether another explanation serves as well.
 The scale is the site's own.
-It does not measure the truth or the worth of a religion, and the Messages contain no such ranking.
+It does not measure the truth or the worth of a religion, and it is not taken from the Messages, though they do judge single religions: that of 1997 calls Buddhism “the religion that is closest to the Truth”.{{ <cite id="intelligent-design-message-from-the-designers" text="[52]" title="Intelligent Design, p. 360" /> }}
 “Canonical” is no grade in this sense: it only records that the Messages themselves name the founder.
 
 | Grade | Meaning | Traditions |
 |---|---|---|
 | Canonical | The Messages name the founder as a messenger, or, for Raëlism, are its founding text | Judaism, Buddhism, Christianity, Islam, Raëlism |
-| Highly likely | The site finds in the founding stories specific features of contact as the Messages describe it, in texts full enough for a close comparison | Sumerian, Akkadian-Babylonian, Canaanite and Egyptian religion; Vedic religion, Hinduism, Jainism; Zoroastrianism, Manichaeism, the Sabians of Harran; Tenrikyō, the Bahá'í Faith, Oomoto, Caodaism |
+| Highly likely | The site finds specific features of contact as the Messages describe it, in the founding story or, where there is no founder, in the myths, and the texts allow a close comparison | Sumerian, Akkadian-Babylonian, Canaanite and Egyptian religion; Vedic religion, Hinduism, Jainism; Zoroastrianism, Manichaeism, the Sabians of Harran; Tenrikyō, the Bahá'í Faith, Oomoto, Caodaism |
 | Likely | The story fits in part, but the record is less specific, the founder is unknown, or the tradition has mixed with its neighbors | Hittite, Greco-Roman, Norse, Celtic, Slavic and reconstructed Indo-European religion; the Eleusinian Mysteries, Orphism, Mithraism, Hermeticism, Gnosticism; Daoism, Confucianism, Shintō, Sikhism; Maya, Aztec and Inca religion; the traditional religions of Africa, Native America and Polynesia |
 | Unlikely | The story lacks such contact, or its human sources are documented | Theosophy, Anthroposophy, Wicca, Eckankar, the New Age movement (varies by branch) |
 | Highly unlikely | The story is best explained without contact | Thelema, Scientology |
 | Not graded | Raël names Joseph Smith in his own commentary ({% <libref book="lets-welcome-the-extraterrestrials" chapter={3} verse={27}> %}third book 3:27{% </libref> %}), not in a dictated passage | Mormonism |
 
 The full table, with periods, founders and contents, is the [data set of prophets and religions](/datasets/prophets-and-religions/).
-The article [The Forty Chairs](/articles/the-forty-chairs/) explains the tests.
+The article [The Forty Chairs](/articles/the-forty-chairs/) explains these tests and adds one for revelations claimed since 1945.
 
 The religions themselves name other sources: one God, a deity of their own, or a human being's awakening.
 For Muslims the line of prophets ends with Muhammad.

@@ -15,13 +15,13 @@ article_type = "explainer"
 category = "Comparative"
 author = "Zara Zinsfuss"
 author_slug = "zara-zinsfuss"
-summary = "The companion to 'The Scrolls That Woke in Year One': that Explainer tells what happened to the jars — the discovery, the forty-year publication scandal — while this one reads what was inside them. Between November 1946 and February 1947, as year one of the era that the Raëlian canon counts from 1946 came to its end, a shepherd's stone cracked a jar above the Dead Sea and began releasing the library of a community organized around the conviction that sealed books open on schedule. Its foundational text quotes that community's own charter verse — Daniel's 'seal the book until the time of the end' — and reads the atomic age as the moment the seal breaks. This Explainer weighs the cargo through that frame: the books the later canon lost, kept at Qumran in bulk — Enoch in eleven Aramaic copies, Jubilees, a Book of Giants in which Gilgamesh walks among the Nephilim, the Genesis Apocryphon's drama of a child fathered by the Watchers; a 364-day calendar and a jubilee countdown that schedules the liberation of the world; and 11QMelchizedek, which names a heavenly elohim its executor. The wager is declared openly: the manuscripts and dates are established history, the canon's claims are framework, and the reading that binds them — that what these books say is addressed to the era that unsealed them — is this article's own labeled speculation."
+summary = "The companion to 'The Scrolls That Woke in Year One': that Explainer tells what happened to the jars — the discovery, the forty-year publication scandal — while this one reads what was inside them. Between November 1946 and February 1947, as year one of the era that the Raëlian canon counts from 1946 came to its end, a shepherd's stone cracked a jar above the Dead Sea and began releasing the library of a community organized around the conviction that sealed books open on schedule. Its foundational text quotes that community's own charter verse — Daniel's 'seal the book until the time of the end' — and reads the present age of science as the moment the seal breaks. This Explainer weighs the cargo through that frame: the books the later canon lost, kept at Qumran in bulk — Enoch in eleven Aramaic copies, Jubilees, a Book of Giants in which Gilgamesh walks among the Nephilim, the Genesis Apocryphon's drama of a child fathered by the Watchers; a 364-day calendar and a jubilee countdown that schedules the liberation of the world; and 11QMelchizedek, which names a heavenly elohim its executor. The wager is declared openly: the manuscripts and dates are established history, the canon's claims are framework, and the reading that binds them — that what these books say is addressed to the era that unsealed them — is this article's own labeled speculation."
 keywords = ["Dead Sea Scrolls", "Qumran", "1947", "1946", "year one", "Raëlian calendar", "Age of Apocalypse", "Daniel 12", "sealed book", "1 Enoch", "Jubilees", "Book of Giants", "11QMelchizedek", "Melchizedek", "Psalm 82", "4QDeutj", "divine council", "364-day calendar", "jubilee", "Genesis Apocryphon", "New Jerusalem", "Great Isaiah Scroll"]
 references = [
     # — The canon under comparison —
     { id = "the-book-which-tells-the-truth", locator = "Chapter 1, ¶47 (the messenger chosen after the 1945 explosion, born 1946); Chapter 2, ¶55 (the creators and the daughters of men); Chapter 3 (¶¶221–227: the Daniel 12 'sealed book' passages and their unsealing 'now'; ¶225: the recreation of Israel as sign); Chapter 5 (¶1: '1946, year 1 of the new era'; ¶¶3–8: the Fish Gate and the end of the world of the Church)" },
     { id = "extraterrestrials-took-me-to-their-planet", locator = "Chapter 3, ¶172 (1946 as year one)" },
-    { id = "intelligent-design-message-from-the-designers", locator = "the consolidated English edition of the three messages" },
+    { id = "intelligent-design-message-from-the-designers", locator = "the consolidated English edition of the three books" },
 
     # — Primary Qumran texts and translations —
     { id = "vermes-dead-sea-scrolls", locator = "the standard English translations quoted throughout: 1QS 3–4 (the Two Spirits), 1QpHab 7, CD 1, 11QMelchizedek, the Genesis Apocryphon, the Songs of the Sabbath Sacrifice, the New Jerusalem text" },
@@ -62,7 +62,7 @@ references = [
 # {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
-    { content = "The second book gives the rule: 'You shall date your writings counting the year 1946 as year one after Raël, the last of the prophets' (ETTMTTP 3:172). Year one is thus the calendar year 1946, 1947 is year 2, and 2026 is year 81. The movement's own calendar counts years 'after Hiroshima' (a.H.) and changes the year on August 6 (6 August 2024 opened its year 79), so that its number runs behind this count until each August. The corpus's chronology opens the Age of Aquarius in the same year, 1946." },
+    { content = "The second book gives the rule: 'You shall date your writings counting the year 1946 as year one after Raël, the last of the prophets' (ETTMTTP 3:172). Year one is thus the calendar year 1946, 1947 is year 2, and 2026 is year 81. The movement's own calendar counts years 'after Hiroshima' (a.H.) and changes the year on August 6. The corpus's chronology opens the Age of Aquarius in the same year, 1946." },
     { content = "The exact date of the Cave 1 find is genuinely uncertain. The standard scholarly window is November 1946 to February 1947, reconstructed by John Trever from interviews with the Bedouin; Muhammed edh-Dhib's own account was taken down secondhand and published by William Brownlee in 1957, and Trever conceded that the retellings 'seemed irreconcilable at several points.' What is fixed is the sale trail: the scrolls reach the Bethlehem dealers by March 1947 and Mar Samuel buys his four in July 1947." },
     { content = "A pesher (plural pesharim, 'interpretation') is the Qumran genre that quotes a biblical prophecy verse by verse and then declares 'its interpretation concerns…' some figure or event of the commentator's own days — on the stated theory that the prophets wrote for the final generation without knowing it. About twenty-five pesharim survive. The genre is the community's own claim that sealed meanings open on schedule." },
     { content = "The 364-day calendar of Enoch's Astronomical Book, Jubilees, and the Qumran texts divides cleanly by seven: exactly fifty-two weeks, so every festival falls on the same weekday forever and never collides with a Sabbath. The Jerusalem temple ran on a 354-day lunar year. Because 364 is also short of the true solar year, the system needed intercalation the surviving texts never fully explain; texts like 4Q319 ('Otot,' signs) synchronize it with the six-year rotation of priestly courses and the 49-year jubilee across a 294-year grand cycle." },
@@ -174,8 +174,8 @@ final generation it could not know. Either way, the physical fact is
 strange enough to state plainly. {% <claim type="speculative" id="woh-claim-0026"> %}A community obsessed with the
 scheduled unsealing of books sealed its own books in jars; the jars
 outlasted the community, its temple, its empire, and its language's
-vowels; and they opened as the first year closed of an era whose founding text
-quotes, as its charter, the verse about the book sealed until the time
+vowels; and they opened at the close of the first year of an era whose founding
+text quotes the verse about the book sealed until the time
 of the end.{% </claim> %} Daniel again, five verses later, as the canon quotes him:
 *"Go, Daniel, for these words are secret and sealed until the times of
 the end"*
@@ -471,15 +471,14 @@ labeled accordingly, here as everywhere in this corpus.
 
 The speculative layer is this article's own, and it can now be stated
 in full: that the timing of the unsealing belongs with its contents.
-Daniel's angel, in the verse the canon quotes as its charter, gave two
+Daniel's angel, in the verse the canon quotes, gave two
 signs for the time when the sealed words would open — in the old
 English wording *many shall run to and fro, and knowledge shall be
-increased* — a sentence that reads,
-from year eighty-one, like a summary of the constellation of 1947: the
+increased* (the canon's version has "search here and there") — a
+sentence that reads, from year eighty-one, like a summary of the constellation of 1947: the
 running to and fro of a species suddenly supersonic, transistorized,
 and airborne over Mount Rainier; the increase of knowledge in a
-Philadelphia machine room and a Bell Labs basement and a Bethlehem
-cobbler's shop where three scrolls lay in a bag. The community of the
+Bell Labs basement and a Bethlehem cobbler's shop where three scrolls lay in a bag. The community of the
 jars believed that prophecies unseal on schedule, for the generation
 that can finally read them. The corpus believes the same, and adds
 that the generation in question is the one born under the cloud — the
@@ -491,8 +490,8 @@ can choose with clear eyes.
 But it will close inside its own frame, as its siblings do. The men of
 Qumran counted jubilees toward a liberation executed by an elohim of
 the council; they hid their library from the legions and went into the
-dark still counting. Nineteen centuries later, as the first year closed of
-an era that began after a pillar of fire, a shepherd heard their pottery
+dark still counting. Nineteen centuries later, at the close of the first
+year of an era that began after a pillar of fire, a shepherd heard their pottery
 break. The books came up; the state came back; the language revived;
 the dome rose over the oldest Isaiah while the black wall kept its
 station opposite, because the war of light and darkness is not

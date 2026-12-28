@@ -21,7 +21,7 @@ references = [
     # — The canon supplying the calendar —
     { id = "the-book-which-tells-the-truth", locator = "Chapter 1, ¶47 (chosen 'after the first atomic explosion, which took place in 1945'); Chapter 5, ¶1 ('1946, year 1 of the new era') and ¶7 (the Fish Gate, Aquarius, 'if you were born in 1946, it is not by chance'); Chapter 7, ¶¶5–6 (the atomic bombs as the age's danger)" },
     { id = "extraterrestrials-took-me-to-their-planet", locator = "Chapter 3, ¶172 (1946 as year one); the second message; the Age of Apocalypse as the age of revelation-through-science" },
-    { id = "intelligent-design-message-from-the-designers", locator = "the consolidated English edition of the three messages" },
+    { id = "intelligent-design-message-from-the-designers", locator = "the consolidated English edition of the three books" },
 
     # — The scrolls themselves —
     { id = "vermes-dead-sea-scrolls", locator = "the Community Rule (1QS, incl. the Instruction on the Two Spirits); the War Scroll (1QM); the Habakkuk Pesher; 11QMelchizedek; the Vermes translations quoted throughout" },

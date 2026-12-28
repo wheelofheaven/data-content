@@ -130,7 +130,7 @@ It is often said that all religions tell the same truth in different words. That
 
 The Hebrew Bible has stood at the center, for two reasons. It is a long and continuous record that claims, again and again, to report the words and deeds of particular visitors. And the messages are for the most part a commentary on it. The text has its faults. Its authors did not always understand what they described, later editors laid their own theology over it, and councils decided what to keep.
 
-The silence of the messages about other peoples is no judgment on them. "All the races that people the Earth were created by the Elohim and must be respected equally" ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={159}> %}ETTMTTP 3:159{% </libref> %}).
+Where the messages are silent about other peoples, the silence is no judgment on them. "All the races that people the Earth were created by the Elohim and must be respected equally" ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={159}> %}ETTMTTP 3:159{% </libref> %}).
 
 Around that center I have placed other witnesses. The religion of Zoroaster and the philosophy of the Greeks appeared in the later centuries of Aries, and I have read them as parallel efforts, each carrying something the Hebrew tradition did not. India, China and the civilizations of the Americas keep memories of teachers from the sky, more or less directly expressed. I read Krishna and the Bhagavad Gita in this light, though the messages do not name him.
 

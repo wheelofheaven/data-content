@@ -206,7 +206,7 @@ He saw further that it is close in wording to the Sumerian {% <wiki slug="sumeri
 
 The Ur III copy, unknown to Jacobsen, confirmed his view.
 Its opening reads, in the translation of the Assyriologists Walther Sallaberger and Ingo Schrakamp, “When kingship descended from heaven, (the city of) Kish was king.”{{ <cite id="4" text="[4]" title="Sallaberger and Schrakamp 2015, p. 13" /> }}
-Its first king, Gushur, reigns 2,160 years.{{ <cite id="4" text="[4]" title="Sallaberger and Schrakamp 2015, p. 13" /> }}
+Its first king, Ĝušur (Gushur), reigns 2,160 years.{{ <cite id="4" text="[4]" title="Sallaberger and Schrakamp 2015, p. 13" /> }}
 The Weld-Blundell prism gives him 1,200 ({% <libref book="sumerian-king-list-woh" chapter={1} verse={45}> %}1:45{% </libref> %}).
 The descent of kingship from heaven is thus older in the list than the Flood.
 Y. S. Chen, who studied the Flood in Sumerian literature, concludes that the kings before it entered the list in the Old Babylonian period.{{ <cite id="7" text="[7]" title="Annus 2024, citing Chen 2012" /> }}

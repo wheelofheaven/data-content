@@ -148,7 +148,7 @@ A reviewer for the National Space Society, which promotes settlement, missed a s
 
 *The Book Which Tells the Truth* (1974) states the idea without the word.
 Planets “have a life and one day are no longer habitable”, it says.
-A people that wants to outlast its own must be able to undertake “either a move to another planet, or the creation of a humanoid form of life adapted to another world”.
+A people that wants to outlast its planet must be able to undertake “either a move to another planet, or the creation of a humanoid form of life adapted to another world”.
 “If the environment cannot adapt to men, one must create a man adapted to the environment” ({% <libref book="the-book-which-tells-the-truth" chapter={4} verse={61}> %}4:61{% </libref> %}).
 The new people then inherits the knowledge of the old.{{ <cite id="the-book-which-tells-the-truth" text="[15]" title="The Book Which Tells the Truth 4:61" /> }}
 

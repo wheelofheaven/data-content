@@ -21,7 +21,7 @@ references = [
     # — The canon under comparison —
     { id = "the-book-which-tells-the-truth", locator = "Chapter 1, ¶53 ('We are men like you'); Chapter 2 (¶¶25–27: the artificial creation and the striking resemblance; ¶30: the scientific books; ¶¶35–39: the serpent faction; ¶55: the sons of the creators and the daughters of men; ¶57: good and evil defined; ¶58: the Flood decision); Chapter 3 (¶33: the 'glory' as flying craft; ¶184: recreation from a particle; ¶251: 'Elohim… those come from the sky'); Chapter 6, ¶27 (the conserved remains); Chapter 7 (¶¶30–31: the secret of eternity; ¶56: the president of the Council)" },
     { id = "extraterrestrials-took-me-to-their-planet", locator = "the second message; the account of scientific rebirth and the eternals' polity" },
-    { id = "intelligent-design-message-from-the-designers", locator = "the consolidated English edition of the three messages" },
+    { id = "intelligent-design-message-from-the-designers", locator = "the consolidated English edition of the three books" },
 
     # — The Biglino corpus (2010–2023) —
     { id = "biglino-il-libro", locator = "the foundational statement: tselem, tsela, kevod, the malakhim, Psalm 82; Sitchin declared 'the primary source' for the Sumerian frame; Raël's texts listed in the bibliography without comment" },

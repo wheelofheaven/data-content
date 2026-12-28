@@ -41,6 +41,7 @@ references = [
     { title = "International Raëlian Movement, in Critical Dictionary of Apocalyptic and Millenarian Movements", author = "Robert Pearson Flaherty", date = "2021", url = "https://www.cdamm.org/articles/international-raelian-movement", note = "Read directly." },
     { id = "aliens-adored", locator = "p. 81", note = "Read directly. The main academic monograph on the movement." },
     { title = "Exoplanets; Can We Find Life?", author = "NASA", url = "https://science.nasa.gov/exoplanets/can-we-find-life/", note = "Read directly in December 2026, with the overview page of the same site." },
+    { id = "intelligent-design-message-from-the-designers", locator = "p. 357 (message of March 14, 1978)", note = "Read directly in the English edition of 2005, which prints the text in its addendum as a message of the Elohim." },
 ]
 
 [extra.infobox]
@@ -127,7 +128,10 @@ The correction does not mention the sentence about the three worlds.{{ <cite id=
 In the third book (1979) Raël retells the parable of the sower in his account of further revelations.
 He keeps the two other planets, as the meaning of “three harvests”, and leaves out the competition ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={17}> %}*Let's Welcome the Extraterrestrials* 2:17{% </libref> %}).
 In the dictated part of that book the Elohim say that they “are used to creating life on an infinity of planets” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={98}> %}2:98{% </libref> %}), which goes far beyond three.
-There humanity becomes worthy of the inheritance by “total disarmament”, and no rival is named ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={205}> %}2:205{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[3]" title="Let's Welcome the Extraterrestrials 2:8–17; 2:98; 2:205" /> }}
+There humanity becomes worthy of the inheritance by “total disarmament”, and no rival is named ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={205}> %}2:205{% </libref> %}).
+
+A Message dated March 14, 1978, printed in the one-volume edition of 2005, says it is “not impossible” that people whom the Elohim “have also created scientifically in another part of the universe” will soon make contact with the Earth.{{ <cite id="intelligent-design-message-from-the-designers" text="[16]" title="Intelligent Design, p. 357" /> }}
+It calls them “your brothers from space” and mentions no contest.{{ <cite id="lets-welcome-the-extraterrestrials" text="[3]" title="Let's Welcome the Extraterrestrials 2:8–17; 2:98; 2:205" /> }}
 
 ## The parables in the Gospels
 

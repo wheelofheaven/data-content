@@ -16,7 +16,7 @@ claim_type = "direct"
 core_claim_ids = ["woh-claim-0019"]
 core_versions = { woh-claim-0019 = "0.1.0" }
 editorial_pass = "2026-12"
-timeline = ["leo", "cancer", "gemini"]
+timeline = ["leo", "cancer", "gemini", "taurus"]
 alternative_names = ["Adamians", "Benei adam (Hebrew)", "Bani Adam (Arabic)"]
 see_also = [
     { title = "Adam and Eve", path = "/wiki/adam-and-eve/", description = "The first human couple of Genesis." },
@@ -196,7 +196,7 @@ It is a name for no one now living.
 *The Book Which Tells the Truth* (1974) says that each human race was made by a different team of the {% <wiki slug="elohim"> %}Elohim{% </wiki> %} ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={25}> %}2:25{% </libref> %}), one of which worked at {% <wiki slug="eden"> %}Eden{% </wiki> %}, in the country now called Israel ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={28}> %}2:28{% </libref> %}).
 Wheel of Heaven, which [supposes seven teams](/timeline/age-of-leo/#v-the-factional-teams-and-the-seven-races), therefore reads Adam as the beginning of one people among several, where tradition makes him the father of all.
 {% <claim type="framework" id="woh-claim-0019"> %}It reads the generations from Adam to Noah as the memory of a growing human civilization in contact with the exiled creators{% </claim> %}.
-These exiles are the group that the book identifies with the serpent of Genesis ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={33}> %}2:33–39{% </libref> %}), and they had children with the daughters of this people ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={51}> %}2:51–55{% </libref> %}).
+These exiles are the group that the book identifies with the serpent of Genesis ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={33}> %}2:33–39{% </libref> %}), and they had children with “the daughters of men”, whom the site takes for daughters of this people ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={51}> %}2:51–55{% </libref> %}).
 
 In the book a couple of each race survives the Flood ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={62}> %}2:62{% </libref> %}).
 It then calls the builders of the {% <wiki slug="babel"> %}Tower of Babel{% </wiki> %} “the people of Israel”, a later name for a people of this early time ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={72}> %}2:72{% </libref> %}).
@@ -204,9 +204,11 @@ The exiles help them, the most learned are scattered, and some of these prepare 
 Wheel of Heaven takes them for the people of Eden, whose tradition had outlasted the Flood.{{ <cite id="the-book-which-tells-the-truth" text="[30]" title="The Book Which Tells the Truth 2:25–78" /> }}
 
 The site places the first humans at the threshold of the Age of Leo (11,010 to 8,850 BCE), on Yahweh's words that they “were created some 13,000 years ago” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={208}> %}*Let's Welcome the Extraterrestrials* 2:208{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[31]" title="Let's Welcome the Extraterrestrials 2:208" /> }}
-Science finds a single origin in Africa, about 300,000 years ago, and no support for separate beginnings.{{ <cite id="29" text="[29]" title="Smithsonian, Homo sapiens" /> }}
+Science finds a single origin in Africa, about 300,000 years ago,{{ <cite id="29" text="[29]" title="Smithsonian, Homo sapiens" /> }} and no biological division of humankind into separate kinds.{{ <cite id="6" text="[6]" title="American Society of Human Genetics 2018" /> }}
 
-This reading shares with the theory of people before Adam the idea of more than one beginning, and it rejects what racists made of that theory.
+This reading shares two ideas with the theory of people before Adam: more than one beginning, and Adam as the father of one people only.
+It rejects what racists made of them.
 Wheel of Heaven reads every people as made in the image of the Elohim in full, none above another.
-The book calls the man made at Eden “the most intelligent” (2:28) and says the same of the people of Israel (2:43; 2:72), which the site takes as the makers' verdict on their own work.
+The book calls the man made at Eden “the most intelligent” (2:28) and says the same of the people of Israel (2:72), whom a jury of the creators judged the most successful and whose “number of geniuses” it praises (2:43).
+The site reports this as the makers' verdict on their own work and draws no ranking of peoples from it, past or present (see {% <wiki slug="hebrews"> %}Hebrews{% </wiki> %}).
 The second book has Yahweh say that “all fear of the foreigner is the proof of a primitive level of civilization” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={42}> %}*Extraterrestrials Took Me to Their Planet* 2:42{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[32]" title="Extraterrestrials Took Me to Their Planet 2:42" /> }}

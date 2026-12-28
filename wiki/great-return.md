@@ -103,6 +103,7 @@ An earlier appearance is ruled out: a man who landed and called himself the Chri
 
 Raël's own commentary goes further.
 It says that the Elohim will come “in the company of the great prophets, Moses, Jesus, Buddha, Mohammed and others as the scriptures have announced” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={3} verse={82}> %}*Let's Welcome* 3:82{% </libref> %}), and that most believers would then join his movement while “a great number of narrow minded fanatics” would call the visitors usurpers ({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={76}> %}*Let's Welcome* 1:76{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[3]" title="Let's Welcome the Extraterrestrials 1:75–82; 3:82" /> }}
+
 “The Keys”, the rule of life in the second book, *Extraterrestrials Took Me to Their Planet* (1975), is presented by Raël as dictated through him ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={132}> %}*Extraterrestrials* 2:132{% </libref> %}).
 It urges Christians, Jews, Buddhists and Muslims in turn to recognize what their own writings foretold ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={226}> %}*Extraterrestrials* 3:226–229{% </libref> %}) and asks its reader “to prepare the coming of our creators” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={260}> %}*Extraterrestrials* 3:260{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet 2:132; 3:226–229; 3:260" /> }}
 
@@ -162,7 +163,7 @@ The Raëlian expectation concerns a whole people from another planet, who bring 
 
 ## In Wheel of Heaven
 
-{% <claim type="framework" id="woh-claim-0015"> %}In the Messages, the dictated parts of the Raëlian books, the open arrival of the Elohim is conditional: humanity must want it, its warlike forces must no longer threaten, and the embassy must stand; no date is given{% </claim> %} ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={19}> %}6:19–25{% </libref> %}).
+{% <claim type="framework" id="woh-claim-0015"> %}In the Messages, the words the Raëlian texts attribute to the Elohim, the open arrival of the Elohim is conditional: humanity must want it, its warlike forces must no longer threaten, and the embassy must stand; no date is given{% </claim> %} ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={19}> %}6:19–25{% </libref> %}).
 Wheel of Heaven gives no date either.
 The message of 1997 calls the return “near” and names no year; the years in circulation come from later Raëlian statements.
 

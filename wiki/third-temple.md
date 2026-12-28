@@ -59,7 +59,7 @@ references = [
     { title = "Major Events Preceding the Second Coming of Christ", author = "John F. Walvoord", url = "https://walvoord.com/article/166", note = "Read directly. Undated online chapter by a leading dispensationalist." },
     { id = "the-book-which-tells-the-truth", locator = "3:36, 3:102–103, 3:187–201, 6:21–25", note = "First published in French in 1974." },
     { id = "extraterrestrials-took-me-to-their-planet", locator = "2:122–125", note = "First published in French in 1975. Presented as dictated by Yahweh." },
-    { id = "intelligent-design-message-from-the-designers", locator = "pp. 368–369", note = "Raël's own postscript to the English edition of 2005." },
+    { id = "intelligent-design-message-from-the-designers", locator = "p. 359 (message of December 13, 1997); pp. 368–369", note = "Pages 368–369 are Raël's own postscript to the English edition of 2005." },
     { title = "Raëlians, in Encyclopedia of Religion, 2nd edition", author = "Susan J. Palmer", date = "2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/raelians", note = "Read in the online reprint at Encyclopedia.com." },
     { title = "Ezekiel, Encyclopaedia Judaica", author = "Moshe Greenberg", date = "1971; 2nd edition 2007", url = "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ezekiel", note = "Read directly for the temple vision." },
     { title = "Palestine Facts: Timeline 1963–1988", author = "PASSIA (Palestinian Academic Society for the Study of International Affairs)", url = "https://web.archive.org/web/20080929033140/http://www.passia.org/palestine_facts/chronology/19631988.htm", note = "Read directly, for the date of the fire of 1969." },
@@ -228,6 +228,7 @@ None of Raël's three books uses the words “third temple”.
 
 On the place, the first book names no country and asks for neutral ground in “a pleasant country with a mild climate” ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={21}> %}6:21–22{% </libref> %}).
 The message of 1975 asks Israel for land “situated near Jerusalem”, or else expects a neighboring country to give it ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={122}> %}*Extraterrestrials* 2:122–125{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[28]" title="Extraterrestrials Took Me to Their Planet 2:122–125" /> }}
+The message of 1997 opens the request to “all nations on Earth”.{{ <cite id="intelligent-design-message-from-the-designers" text="[29]" title="Intelligent Design, p. 359" /> }}
 No passage names the Temple Mount.
 The reading makes no claim to the Temple Mount (al-Haram al-Sharif) or to any other holy place.
 For Jews the Temple is a sacred matter, a house for the worship of God, and that hope keeps its own meaning.

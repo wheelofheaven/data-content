@@ -21,7 +21,7 @@ references = [
     # — The canon under comparison —
     { id = "the-book-which-tells-the-truth", locator = "Chapter 1, ¶53 ('We are men like you'); Chapter 2 (¶¶25–27: the laboratory creation and the striking resemblance; ¶57: good and evil defined; ¶72: Babel, the interrupted conquest of space; ¶58: the Flood decision); Chapter 3 (¶33: the 'glory' as flying craft; ¶251: 'Elohim… venus du ciel'); Chapter 7 (¶56: the president of the Council of the Eternals)" },
     { id = "extraterrestrials-took-me-to-their-planet", locator = "the second message; the embassy request and the account of the eternals' polity" },
-    { id = "intelligent-design-message-from-the-designers", locator = "the consolidated English edition of the three messages" },
+    { id = "intelligent-design-message-from-the-designers", locator = "the consolidated English edition of the three books" },
 
     # — The Sendy corpus (1963–1975) —
     { id = "sendy-cahiers-moise", locator = "the 1963 foundation: Moses as custodian of the Tradition, the Theosites of planet Theos, the Genesis days as precessional epochs, the traces awaiting discovery in the solar system" },

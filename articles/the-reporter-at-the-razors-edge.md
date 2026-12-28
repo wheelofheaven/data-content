@@ -22,7 +22,7 @@ references = [
     { id = "the-book-which-tells-the-truth", locator = "Chapter 1, ¶47 (the choice of a messenger after the first atomic explosion); Chapter 2, ¶¶55–62 (the Flood as nuclear strike and the orbital ark), ¶¶80–87 (Sodom); Chapter 5, ¶4 (the Aquarius threshold), ¶65; Chapter 6, ¶¶3–6 (geniocracy), ¶25; Chapter 7, ¶¶1–6 ('The atomic bombs'), ¶¶25–27 (the disappeared creators and the inheritance protocol), ¶39" },
     { id = "extraterrestrials-took-me-to-their-planet", locator = "Chapter 2, ¶7 (the August 6 anniversary), ¶¶23–25 (the non-intervention rectification and the cosmic filter), ¶39 (against 'dissuasion'); Chapter 3, ¶172 (the calendar of the new era), ¶178 and ¶257 (apocalypse as the age of revelation), ¶233" },
     { id = "lets-welcome-the-extraterrestrials", locator = "Raël's commentary (not dictated text): Chapter 3, ¶¶56–81 (the responsibility of those who obey orders). The narrated encounter and the Yahweh message, given through Raël: Chapter 2, ¶28 (the never-again vote), ¶59 (Satan's proposal), ¶96 (one chance in a hundred), ¶¶153–219 (the Revelation decode), ¶¶205–209 (the final test; the 666th generation)" },
-    { id = "intelligent-design-message-from-the-designers", locator = "the consolidated English edition of the three messages" },
+    { id = "intelligent-design-message-from-the-designers", locator = "the consolidated English edition of the three books" },
 
     # — The Jacobsen corpus —
     { title = "Nuclear War: A Scenario", author = "Annie Jacobsen", date = "2024" },

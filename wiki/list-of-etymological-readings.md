@@ -74,7 +74,7 @@ Most of the words are {% <wiki slug="hebrew"> %}Hebrew{% </wiki> %}; a few are S
 
 The readings come from five sources.
 {% <wiki slug="jean-sendy"> %}Jean Sendy{% </wiki> %} (1910–1978) was a French translator and writer.
-{% <wiki slug="rael"> %}Raël{% </wiki> %} (born 1946) founded {% <wiki slug="raelism"> %}Raëlism{% </wiki> %} and published the Messages that he reports receiving from a visitor in 1973 and 1975.
+{% <wiki slug="rael"> %}Raël{% </wiki> %} (born 1946) founded {% <wiki slug="raelism"> %}Raëlism{% </wiki> %} and published the Messages that he reports receiving from 1973 onward.
 {% <wiki slug="zecharia-sitchin"> %}Zecharia Sitchin{% </wiki> %} (1920–2010) was an American author who read Mesopotamian texts as accounts of space travel.
 {% <wiki slug="mauro-biglino"> %}Mauro Biglino{% </wiki> %} (born 1950) is an Italian writer and former translator of Biblical Hebrew.
 {% <wiki slug="paul-wallis"> %}Paul Wallis{% </wiki> %} is an author who, by his own account, served as an Anglican archdeacon in Australia.{{ <cite id="wallis-eden-conspiracy" text="[1]" title="Wallis, The Eden Conspiracy, chapter 1" /> }}

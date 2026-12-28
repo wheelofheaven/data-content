@@ -21,7 +21,7 @@ keywords = ["Stith Thompson", "Motif-Index of Folk-Literature", "mytheme", "comp
 references = [
     # — The canon under comparison —
     { id = "the-book-which-tells-the-truth", locator = "Chapter 2 (¶¶28–39: the exiled scientist-creators and the serpent; ¶58: the Flood; ¶72: Babel); Chapter 3 (¶251: 'Elohim… those come from the sky'); Chapter 7 (¶56: Yahweh president of the Council of the Eternals)" },
-    { id = "intelligent-design-message-from-the-designers", locator = "the consolidated English edition of the three messages" },
+    { id = "intelligent-design-message-from-the-designers", locator = "the consolidated English edition of the three books" },
 
     # — The instrument and its makers —
     { title = "Motif-Index of Folk-Literature: A Classification of Narrative Elements in Folktales, Ballads, Myths, Fables, Mediaeval Romances, Exempla, Fabliaux, Jest-Books and Local Legends (6 vols., revised and enlarged edition — the A-numbers cited throughout this article)", author = "Stith Thompson", date = "1955–1958" },

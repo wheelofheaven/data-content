@@ -21,7 +21,7 @@ references = [
     # — The canon under comparison —
     { id = "the-book-which-tells-the-truth", locator = "Chapter 1, ¶53 ('We are men like you'); Chapter 2, 'The Truth' (¶22: the dragons/dinosaurs; ¶¶28–39: Eden, the scientific books, the serpent faction and its exile; ¶58: the Flood; ¶78: the pardon); Chapter 3 (¶¶248–254: Satan and Job; ¶251: 'Elohim… those come from the sky'; ¶¶271–272: the undersea bases and Isaiah 27:1); Chapter 7, ¶56 (Yahweh president of the Council of the Eternals)" },
     { id = "extraterrestrials-took-me-to-their-planet", locator = "the second message; Satan's Council role and the post-Flood transformation of contact" },
-    { id = "intelligent-design-message-from-the-designers", locator = "the consolidated English edition of the three messages" },
+    { id = "intelligent-design-message-from-the-designers", locator = "the consolidated English edition of the three books" },
 
     # — The Wallis corpus (the Eden Series, 2020–2025) —
     { id = "escaping-from-eden", locator = "the anomalies-as-portals method; elohim as 'Powerful Ones'; the kruvim argument; Genesis 22 ('opposite teams'); Joshua 24 as 'the smoking gun'; the Babel and Flood retellings" },

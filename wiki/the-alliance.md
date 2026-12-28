@@ -47,6 +47,7 @@ references = [
     { id = "sendy-ces-dieux", locator = "chapter 33", note = "Read in the French digital edition, which has no page numbers; quotations translated here." },
     { id = "sendy-ere-du-verseau", locator = "chapters 16, 17 and 22", note = "Read in the French digital edition, which has no page numbers; quotations translated here." },
     { id = "aliens-adored", locator = "p. 83", note = "Read directly for this passage." },
+    { id = "intelligent-design-message-from-the-designers", locator = "p. 359 (message of December 13, 1997)", note = "Read directly in the English edition of 2005, which prints the text in its addendum as a message of the Elohim." },
 ]
 
 [extra.infobox]
@@ -104,8 +105,9 @@ One is Raël's account of further revelations, published in 1979 ({% <libref boo
 The other is “The Keys”, a text in the book of 1975 that Raël presents as dictated, where they “swore never again to try to suppress us” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={219}> %}*Extraterrestrials Took Me to Their Planet* 3:219{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet 3:219" /> }}
 
 None of the three books calls this an alliance or a covenant, in French or in English.
+The Message dated December 13, 1997 does use the word, of Israel: “The link we have with the people of Israel is about to be severed, and the new Alliance is coming to an end”.{{ <cite id="intelligent-design-message-from-the-designers" text="[22]" title="Intelligent Design, p. 359" /> }}
 The Canadian sociologist Susan J. Palmer, author of the standard study of the movement, does use the word: the Raëlians sought Israel's help for their {% <wiki slug="embassy"> %}embassy{% </wiki> %}, Palmer writes, because “the ancient Israelites had a special covenant with our creators”.{{ <cite id="aliens-adored" text="[21]" title="Palmer, Aliens Adored, p. 83" /> }}
-The Message of 1975 comes nearest to such a bond where it says that the Jews “are our direct descendants on the Earth” and that “a particular destiny is reserved for them” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={104}> %}2:104{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet 2:104" /> }}
+In the three books the Message of 1975 comes nearest to such a bond where it says that the Jews “are our direct descendants on the Earth” and that “a particular destiny is reserved for them” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={104}> %}2:104{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet 2:104" /> }}
 
 ## Covenants in the Bible
 
@@ -165,7 +167,7 @@ He expected its sign, the bow, to be found on the Moon, and wrote that if it wer
 
 Wheel of Heaven uses the name for one relationship that runs through many episodes.
 {% <claim type="speculative" id="woh-claim-0045"> %}It was formed after the Flood between the exiled creators and the people they had saved, outlasted the exiles' pardon, and stands behind the later dealings of the Elohim with humankind{% </claim> %}.
-The books narrate these episodes separately; the single bond and its name are the site's reading.
+The books narrate these episodes separately; the single bond that runs through all of them is the site's reading.
 
 The timeline places the promise at the opening of the Age of Gemini, about 6,690 BCE, and infers that the exiles gave it.
 With their pardon in the Age of Taurus the bond had “a world behind it”.

@@ -22,7 +22,7 @@ references = [
     { id = "the-book-which-tells-the-truth", locator = "Chapter 5, ¶59 (the doubt about abundance), ¶65 (the political and humanitarian baggage); Chapter 6, ¶¶2–17 (the New Commandments: geniocracy ¶¶3–6, Humanitarianism ¶¶7–14, world government ¶¶15–17); Chapter 7, ¶13 (population), ¶¶38–51 (the Elohim's moneyless civilization, the cube cities, the seven hundred eternals)" },
     { id = "extraterrestrials-took-me-to-their-planet", locator = "Chapter 2, ¶¶23–24 (geniocracy and the golden age), ¶¶37–39 (the terrestrial paradise through automation), ¶¶51–60 (the planet of the eternals), ¶¶53–54 (the biological robots); Chapter 3, ¶¶79–100 (geniocracy, Humanitarianism, work, the biological robot), ¶¶160–163 (world government, world language, world currency)" },
     { id = "lets-welcome-the-extraterrestrials", locator = "Chapter 1, ¶24 (the research center; robots eliminating work and consequently money); Chapter 2, ¶¶60–76 (the temptation and Satan's condition), ¶96 (one chance in a hundred); Chapter 4, ¶¶89–90 (the program summarized)" },
-    { id = "intelligent-design-message-from-the-designers", locator = "the consolidated English edition of the three messages" },
+    { id = "intelligent-design-message-from-the-designers", locator = "the consolidated English edition of the three books" },
     { id = "la-g-niocratie-english-geniocracy-government-of-the-people-for-the-people-by-the", locator = "the 1977 book-length development of the first New Commandment" },
 
     # — The scriptural anchor —
@@ -268,9 +268,9 @@ third book puts the question in the same terms. There Yahweh says that
 "will not be convinced that something good can be expected of men until
 they are united, and money and all weapons are destroyed"
 ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={76}> %}LWTE 2:76{% </libref> %}).
-Whether that chapter counts as dictated Message is not yet settled in
-this project; if it does, the abolition of money sits beside disarmament
-as one of the two proofs the species owes.
+Words that this chapter reports as spoken by Yahweh count as Message, so
+the abolition of money sits beside disarmament as one of the two proofs
+the species owes.
 
 So the doctrine has two axes. The first is the **Jubilee axis**: tenure
 in place of ownership, equality at birth, merit rewarded within a life,

@@ -50,8 +50,9 @@ translation.
 ## How the readings are made
 
 The canon decides which words change. Only the dictated Messages count:
-*The Book Which Tells the Truth* and the paragraphs Yahweh speaks in the
-second chapter of *Extra-Terrestrials Took Me to Their Planet*. Raël's own
+*The Book Which Tells the Truth*, the paragraphs Yahweh speaks in the
+second chapter of *Extra-Terrestrials Took Me to Their Planet*, and that
+book's third chapter, "The Keys". Raël's own
 commentary in his later books is cited as his opinion and never decodes a
 word by itself.
 
