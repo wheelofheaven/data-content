@@ -1,636 +1,304 @@
 +++
 title = "Raël"
 slug = "rael"
-description = "Raël (Claude Vorilhon, born September 30, 1946, Vichy, France) is the French former motor-sports journalist who, on the morning of December 13, 1973, reported a contact with an officer of the civilization the Hebrew Bible calls the Elohim at the Puy-de-Lassolas volcanic crater near Clermont-Ferrand. The contact inaugurated the Aquarian-age prophetic mission and produced the body of teaching subsequently published as *The Book Which Tells the Truth* (1974), *Extra-Terrestrials Took Me to Their Planet* (1976), and *Let's Welcome the Extra-terrestrials* (1979) — collectively the Raëlian source material. Raël functions within the corpus's framework as the last of the line of the prophets (ETTMTTP-3:257), the specific Aquarian-age figure whose mission is to deliver the accurate account of human origins to a scientifically mature humanity, and the founder of the International Raëlian Movement (founded 1976), which serves as the institutional vehicle for the embassy project and the broader Aquarian-age preparation."
+description = "Raël (Claude Vorilhon, born 1946) is a French author and founder of the Raëlian movement, who reports meeting visitors from another world in 1973 and 1975."
 template = "wiki-page.html"
 toc = true
 
 [extra]
-seo_description = "Raël (Claude Vorilhon): his reported 1973 encounter, published teachings, and role in the Raëlian movement and the Wheel of Heaven framework."
 same_as = ["https://www.wikidata.org/wiki/Q1190688", "https://en.wikipedia.org/wiki/Ra%C3%ABl", "https://viaf.org/viaf/85463355"]
 category = "Raëlism"
-editorial_pass = "2026-05"
 entry_type = "figure"
-claim_type = "framework"
+claim_type = "direct"
 core_claim_ids = ["woh-claim-0020", "woh-claim-0078"]
 core_versions = { woh-claim-0020 = "0.1.0", woh-claim-0078 = "0.1.1" }
-alternative_names = ["Claude Vorilhon", "Rael", "Raël Maitreya", "the Maitreya from the West", "Guide of Guides", "the last of the prophets"]
+editorial_pass = "2026-12"
 timeline = ["aquarius"]
+summary = "Raël is the name used by Claude Vorilhon, a French former singer and motor-sport journalist born in 1946. He reports two meetings with visitors from another planet, in December 1973 and October 1975, published three books about them, and founded the Raëlian movement, which he still leads. Scholars study him as the founder of a new religion, and he is the only witness to the meetings."
+alternative_names = ["Claude Vorilhon", "Rael", "Claude Celler"]
 see_also = [
-    { title = "Sendy and the Raëlian Messages", path = "articles/sendy-and-the-raelian-messages", description = "How the first Message compares with Jean Sendy's books: shared Genesis readings, chronology of composition, and the commentary beyond Genesis that Sendy does not contain." },
-    { title = "Raëlism", path = "wiki/raelism", description = "The movement Vorilhon founded in 1976 as the vehicle for the embassy project." },
-    { title = "Prophet", path = "wiki/prophet", description = "The category in which the canon places him as the last of the line of the prophets." },
-    { title = "Elohim", path = "wiki/elohim", description = "The civilization whose officer he reported meeting on December 13, 1973." },
-    { title = "Yahweh", path = "wiki/yahweh", description = "The Elohim president who delivered the teaching across the six-day contact." },
-    { title = "Embassy", path = "wiki/embassy", description = "The installation project his mission and movement are directed toward building." },
-    { title = "Apocalypse", path = "wiki/apocalypse", description = "The Aquarian revelation age his contact is held to inaugurate." },
-    { title = "Six Mornings, Six Years", path = "articles/six-mornings-six-years", description = "His three books read as one serial dictation, and the disclosure system that runs them." },
+    { title = "Raëlism", path = "/wiki/raelism/", description = "The movement he founded and leads." },
+    { title = "Puy-de-Lassolas Encounter", path = "/wiki/puy-de-lassolas-encounter/", description = "The six meetings he reports for December 1973." },
+    { title = "Embassy", path = "/wiki/embassy/", description = "The building the Raëlian books ask for, and the movement's main project." },
+    { title = "Geniocracy", path = "/wiki/geniocracy/", description = "The form of government proposed in his 1977 book." },
+    { title = "Jean Sendy", path = "/wiki/jean-sendy/", description = "The French author whose readings of Genesis preceded the first Raëlian book." },
+    { title = "Prophet", path = "/wiki/prophet/", description = "The role the Raëlian books assign to him and to the founders of earlier religions." },
+    { title = "Sendy and the Raëlian Messages", path = "/articles/sendy-and-the-raelian-messages/", description = "A comparison of the first Raëlian book with Sendy's earlier books." },
+    { title = "Age of Aquarius", path = "/timeline/age-of-aquarius/", description = "The timeline chapter for the period in which his life falls." }
 ]
 portrait_id = "rael"
 image = "https://assets.wheelofheaven.world/images/wiki/rael-claude-vorilhon-v3.webp"
 image_avif = "https://assets.wheelofheaven.world/images/wiki/rael-claude-vorilhon-v3.avif"
-image_alt = "AI-generated editorial portrait of Rael as a 1970s Claude Vorilhon-style contactee with long hair and lightly tinted glasses."
-image_caption = "Interpretive portrait for the Rael wiki entry and library speaker metadata."
-
-[[extra.references]]
-id = "the-book-which-tells-the-truth"
-locator = "Chapter 1 (The Encounter); six-day Puy-de-Lassolas teaching"
-note = "Vorilhon's first Raëlian volume (1974), recording the December 13, 1973 first contact and the inaugural body of teaching."
-
-[[extra.references]]
-id = "extraterrestrials-took-me-to-their-planet"
-locator = "My Life Until the First Encounter; Roc Plat second contact"
-note = "Vorilhon's second Raëlian volume (1976), recording the October 7, 1975 contact, the visit to the Planet of the Eternals, the seven new commandments, and the principal pre-1973 autobiographical material."
-
-[[extra.references]]
-id = "lets-welcome-the-extraterrestrials"
-note = "Vorilhon's third Raëlian volume (1979), publishing the biological-parentage disclosure withheld three years."
-
-[[extra.references]]
-id = "intelligent-design-message-from-the-designers"
-locator = "Foreword; preface; consolidated edition (2005)"
-note = "English-language consolidated edition of the principal three Raëlian volumes plus extensive additional material; principal contemporary English-language access point."
-
-[[extra.references]]
-id = "rael-dot-org"
-note = "Official International Raëlian Movement website; institutional record of post-1979 telepathic messages, including the December 13, 1997 embassy-relocation authorization."
+image_alt = "AI-generated illustration of Raël (Claude Vorilhon) as a young man in the 1970s, with long hair and lightly tinted glasses."
+image_caption = "Illustrative portrait of Raël in the 1970s. The image is AI-generated and is not a photograph."
+references = [
+    { id = "the-book-which-tells-the-truth", locator = "1:1–6, 1:44–47, 2:5, 5:66, 6:26, 7:76", note = "First Raëlian book (French original 1974). Read directly in the library's English text and cited by chapter and paragraph." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "Chapter 1 (his life story); 2:1–10, 2:43–50, 2:114–121, 2:131; 3:172, 3:226–229, 3:257", note = "Second Raëlian book (French original 1975). Read directly in the library's English text and cited by chapter and paragraph." },
+    { id = "lets-welcome-the-extraterrestrials", locator = "2:1–2, 2:85–93", note = "Third Raëlian book (French original 1979). Read directly in the library's English text and cited by chapter and paragraph." },
+    { id = "aliens-adored", locator = "pp. 1, 15, 17–20, 23, 26–29, 31–56, 61, 65–66, 71–76, 86, 180–181, 187–189", note = "The standard academic study, based on fieldwork begun in 1987 and an interview with Raël in 1994. Read directly." },
+    { title = "Raëlians", author = "Susan J. Palmer", date = "2005", locator = "Entry in the Encyclopedia of Religion, second edition (Macmillan Reference USA)", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/raelians", note = "Read in the online reproduction at Encyclopedia.com." },
+    { title = "International Raelian Movement", author = "Susan J. Palmer", date = "2012", locator = "World Religions and Spirituality Project, group profile posted 20 February 2012", url = "https://wrldrels.org/2016/10/08/international-raelian-movement/", note = "Read directly. The profile contains some slips in dates, so it is used here only where Palmer's book is silent." },
+    { title = "International Raëlian Movement", author = "Robert Pearson Flaherty", date = "2021", locator = "Critical Dictionary of Apocalyptic and Millenarian Movements, 15 January 2021", url = "https://www.cdamm.org/articles/international-raelian-movement", note = "Read directly. Source here for the labels of George D. Chryssides, Eugene V. Gallagher and Paul Brian Thomas, whose own studies were not opened." },
+    { title = "Claude Celler, Le miel et la cannelle (EP, Disc'AZ EP 1096, May 1967)", author = "Encyclopédisque", date = "accessed December 2026", locator = "Record no. 3694", url = "https://www.encyclopedisque.fr/disque/3694.html", note = "Read directly. A discography of French records, used only for the label, date and track list of this record." },
+    { id = "les-sectes-en-france-rapport-fait-au-nom-de-la-commission-d-enqu-te-sur-les-sect", locator = "Lists of movements by number of followers; section on \"ufological\" movements", note = "Read directly in the online text of the Assemblée nationale." },
+    { id = "mouvement-ra-lien-suisse-v-switzerland-application-no-16354-06-grand-chamber-the", locator = "Grand Chamber judgment of 13 July 2012, §§ 11–21, 36–37, 71–72 and operative part", note = "Read directly in the Court's HUDOC database." },
+    { id = "les-temps-messianiques-ouverture-sur-le-cosmos-the-last-book-the-four-converging", locator = "Chapter 17", note = "Read directly in the digital reissue of the 1975 edition. The English wording of the quoted remark is a new translation." },
+    { id = "new-religious-movements-and-science-rael-s-progressive-patronizing-parasitism-zy", locator = "Zygon 50/1 (2015), pp. 64–83", note = "Known from its published abstract." },
+    { title = "He Claimed He Was Visited by Aliens and Could Clone Babies. Why Do Thousands Believe Him?", author = "Clémence Michallon", date = "7 February 2024", locator = "The Independent (London)", url = "https://ca.news.yahoo.com/claimed-visited-aliens-could-clone-165332156.html", note = "Read in the syndicated copy at Yahoo News." },
+    { title = "Clonaid's Deadline Passes With No Proof of Human Clone", author = "PBS NewsHour", date = "7 January 2003", locator = "News report", url = "https://www.pbs.org/newshour/science/science-jan-june03-clone_01-07", note = "Read directly." },
+    { id = "digha-nikaya-26-sujato", locator = "DN 26, sections 23–25", note = "Read directly at SuttaCentral." }
+]
 
 [extra.infobox]
 rows = [
-    ["type", "Aquarian-age prophet; founder of the International Raëlian Movement; corpus-identified last of the cumulative prophetic tradition"],
-    ["birth_name", "Claude Vorilhon"],
-    ["birth_date", "September 30, 1946"],
-    ["birth_place", "Vichy, France"],
-    ["nationality", "French"],
-    ["prior_occupation", "Motor-sports journalist; founder of *Auto Pop* magazine (1970)"],
-    ["first_contact", "December 13, 1973, Puy-de-Lassolas volcanic crater, Auvergne, France (six successive morning meetings)"],
-    ["second_contact", "October 7, 1975, Roc Plat near Brantôme, Périgord, France (taken aboard alliance craft to the Planet of the Eternals)"],
-    ["new_name", "Raël (Hebrew, glossed by source as 'messenger', 'light of the Elohim', or 'ambassador of the Elohim')"],
-    ["biological_parentage", "Disclosed by source 1975 (publication withheld three years until 1979): Yahweh, president of the Council of the Eternals"],
-    ["principal_works", "*Le Livre qui dit la vérité* (1974); *Les Extra-Terrestres m'ont emmené sur leur planète* (1975/76); *Accueillir les Extra-terrestres* (1979); *La Géniocratie* (1978); *La Méditation Sensuelle* (1980); *Oui au clonage humain* (2000); *Le Maitreya* (anthology of teachings)"],
-    ["institutional_role", "Founder and Guide of Guides of the International Raëlian Movement (founded 1976); titular figure of the embassy project"],
-    ["identification_with_traditions", "Called by the canon the last of the line of the prophets (ETTMTTP-3:257); the second Message tells each tradition to recognize its own expectation in the present message, including the Buddhist one: 'the new Buddha must be born in the West' (ETTMTTP-3:228). The canon does not use the name Maitreya; the title comes from Raël's later, post-canon writings"],
-    ["distinguished_from", "The earlier prophets (Moses, Jesus, Muhammad, Buddha and others) within the cumulative prophetic tradition; the broader contactee tradition of mid-20th century UFO-religion movements; the various scholarly characterizations of Raël as new-religious-movement founder rather than as prophet"],
-    ["status_in_source_material", "Substantially documented; biographical content principally drawn from Raël's own autobiographical statements (1974-2005), the Raëlian movement's institutional records, and contemporary journalistic and academic treatments"],
-    ["principal_text", "*The Book Which Tells the Truth* (1974); *Extra-Terrestrials Took Me to Their Planet* (1976); *Let's Welcome the Extra-terrestrials* (1979); *The Maitreya* (anthology)"],
+    ["type", "Author; founder and leader of the Raëlian movement"],
+    ["born", "Claude Vorilhon, 30 September 1946, Vichy, France (his own account)"],
+    ["earlier_work", "Singer (as Claude Celler); motor-sport journalist and racing driver"],
+    ["reported_encounters", "13–18 December 1973, Puy de Lassolas; 7 October 1975, Roc Plat"],
+    ["main_books", "*Le Livre qui dit la vérité* (1974) and two sequels (1975, 1979)"],
+    ["movement", "MADECH (1974); Raëlian Movement (1975–1976)"],
+    ["residence", "France until the early 1990s; Quebec; later Japan"],
+    ["main_study", "Susan J. Palmer, *Aliens Adored* (2004)"]
 ]
 +++
 
-{% <claim type="direct" id="woh-claim-0020"> %}**Raël**, born **Claude Vorilhon** on September 30, 1946 in Vichy, France, is the French former motor-sports journalist who reported a contact with an officer of the Elohim alliance at the Puy-de-Lassolas volcanic crater near Clermont-Ferrand on the morning of December 13, 1973.{% </claim> %} The contact inaugurated the Aquarian-age prophetic mission and produced the body of teaching subsequently published as *Le Livre qui dit la vérité* (*The Book Which Tells the Truth*, 1974),{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — record of the December 13, 1973 Puy-de-Lassolas contact" /> }} *Les Extra-Terrestres m'ont emmené sur leur planète* (*Extra-Terrestrials Took Me to Their Planet*, 1975/76),{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Vorilhon (Raël), *Extra-Terrestrials Took Me to Their Planet* (1976) — record of the October 7, 1975 Roc Plat contact and the Planet of the Eternals visit" /> }} and *Accueillir les Extra-terrestres* (*Let's Welcome the Extra-terrestrials*, 1979){{ <cite id="lets-welcome-the-extraterrestrials" text="[3]" title="Vorilhon (Raël), *Let's Welcome the Extraterrestrials* (1979) — the biological-parentage disclosure and the embassy project" /> }} — collectively the principal Raëlian source material that the Wheel of Heaven corpus engages with. The figure subsequently founded the International Raëlian Movement (1976) and across the subsequent five decades has served as the institutional and public face of the broader embassy project and the Aquarian-age program the alliance has proposed for humanity.
+**Raël** (born Claude Vorilhon, 30 September 1946) is a French author and religious leader, the founder of the {% <wiki slug="raelism"> %}Raëlian movement{% </wiki> %}.
+A former singer and motor-sport journalist, he reports that on 13 December 1973 a visitor from another planet met him in a volcanic crater near Clermont-Ferrand and, over six mornings, dictated to him an account of the origin of life on Earth.
+He published it in 1974 as *Le Livre qui dit la vérité* (*The Book Which Tells the Truth*), added two further books in 1975 and 1979, and has led the movement that formed around them ever since.{{ <cite id="aliens-adored" text="[4]" title="Palmer, Aliens Adored, pp. 31–39" /> }}{{ <cite id="7" text="[7]" title="Flaherty, International Raëlian Movement" /> }}
 
-Within the corpus's broader framework, Raël occupies a specific position in the cumulative prophetic tradition. The canon calls Raël "the **last of the line of the prophets**" (ETTMTTP-3:257), and the corpus reads that line as sent by the alliance across human history, with each prophet appropriate to the specific cultural and temporal moment at which they appeared and each contributing to the cumulative preparation of humanity for the Aquarian-age revelation. The earlier prophets — the canon names Moses, Ezekiel, Elijah, Jesus, Mohammed and Buddha (ETTMTTP-3:257), and the corpus discusses others — operated within the indirect-contact framework that the alliance adopted following the Aries-age discovery (treated more fully in the [Cosmic Chain](../cosmic-chain/) entry). The Aquarian-age prophet, on the corpus's framing, had to be a figure of substantially different character than the earlier prophets — a figure drawn from the cultural mainstream of late-twentieth-century secular modernity rather than from any traditionally religious context, positioned to deliver the alliance's message to a scientifically mature humanity that could evaluate the content on its rational merits rather than receiving it through the established religious frameworks of the prior ages. Raël's specific biographical features — the French motor-sports journalist with no prior religious background, the cultural ordinariness, the modern Western sensibility, the absence of any traditional religious lineage — are read by the corpus as deliberate features of the alliance's selection rather than as incidental biographical details.
+In the books the visitors are the {% <wiki slug="elohim"> %}Elohim{% </wiki> %} of the Hebrew Bible, a word the first book renders as “those who came from the sky” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={5}> %}*The Book Which Tells the Truth* 2:5{% </libref> %}).
+They are presented as a human people with an advanced science who created life on Earth, sent the founders of the great religions as their messengers, and ask for an {% <wiki slug="embassy"> %}embassy{% </wiki> %} in which to meet humanity openly.
+Raël is the only witness to the meetings, and the first book says in the visitor's voice that no material proof will be supplied ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={26}> %}6:26{% </libref> %}).
 
-The canon's second Message closes by addressing each tradition's own expectation: the Christian who has read "a hundred times that Jesus would return", the child of Israel who still waits for the messiah, the Buddhist whose "writings indicate that the new Buddha must be born in the West; recognize the foreseen signs!", and the Muslim told to "welcome the last of the prophets" (ETTMTTP-3:226–229). {% <claim type="inferred" id="woh-claim-0078"> %}Read with ETTMTTP-3:257, where Raël is "the last of the line of the prophets", the corpus takes the Buddhist clause as pointing at Raël.{% </claim> %} The canon does not use the name Maitreya: the title belongs to Raël's later, post-canon writings, among them the anthology *The Maitreya*, and the corpus does not adopt it as an identification. Whether the wider family of anticipated-return figures (the Islamic Mahdi, the Hindu Kalki, the Zoroastrian Saoshyant) belongs in the same reading is not settled by any record and is left open here.
+Scholars of new religions have studied him since the late 1980s.
+The Canadian sociologist Susan J. Palmer, who began observing the movement in 1987 and wrote the standard study, *Aliens Adored* (2004), calls it “the world’s largest and best-known UFO religion.”{{ <cite id="5" text="[5]" title="Palmer, Raëlians, Encyclopedia of Religion" /> }}
+A French parliamentary commission listed the movement among the *sectes* in 1995, and it became widely known through the announcement in December 2002, by a company he had founded, that a cloned child had been born, a claim for which no evidence was produced.{{ <cite id="les-sectes-en-france-rapport-fait-au-nom-de-la-commission-d-enqu-te-sur-les-sect" text="[9]" title="Assemblée nationale, report no. 2468 (1995)" /> }}{{ <cite id="5" text="[5]" title="Palmer, Raëlians, Encyclopedia of Religion" /> }}
+He has lived outside France since the early 1990s, first in Quebec and later in Japan.{{ <cite id="aliens-adored" text="[4]" title="Palmer, Aliens Adored, pp. 40, 71" /> }}{{ <cite id="13" text="[13]" title="Michallon, The Independent, 7 February 2024" /> }}
 
-The figure's biographical content is **substantially documented** through contemporary record — unlike the earlier prophets whose biographical record is heavily mediated through religious tradition. Raël's own autobiographical statements (principally in *Extra-Terrestrials Took Me to Their Planet*'s "My Life Until the First Encounter" section and in subsequent published material), the International Raëlian Movement's institutional records, contemporary journalistic treatments across the past five decades, and substantial academic engagement (Susan Palmer's principal scholarly studies; Massimo Introvigne's CESNUR work; James R. Lewis's edited volumes; various other scholarly engagements) provide a substantially documented record from which the corpus's treatment can draw. The biographical record is contested in specific respects — particularly the December 13, 1973 contact event itself, which mainstream scholarship treats as either authentic religious experience, deliberate religious construction, or some combination, with no scholarly consensus — but the broader biographical outline is well-documented.
+## Name
 
-The reading is interpretive. Within mainstream scholarship, Raël is treated principally as the founder of a contemporary new-religious-movement (the **Raëlian Movement** or **Raëlism**), with substantial scholarly engagement focusing on the movement's specific doctrinal and organizational features, its historical development, its relationship to broader UFO-religion traditions, and its various controversies. Within mainstream theological tradition, Raël is broadly not engaged with directly — the figure does not occupy a recognized position within established Jewish, Christian, Islamic, Buddhist, or other religious frameworks, and the various religious traditions have either ignored Raël or treated him as a problematic figure outside legitimate prophetic tradition. Within the corpus's framework, Raël occupies the specific position the source material establishes — the last of the cumulative prophetic tradition, the Aquarian-age prophet selected for the specific cultural-temporal moment, the founder of the institutional movement that serves as the vehicle for the broader Aquarian-age preparation. The corpus registers the gap between the source-material framing and mainstream-scholarly treatment honestly, treating Raël's prophetic status as a corpus-internal claim rather than as a scholarly consensus position.
+“Raël” is the name he says the visitor gave him in 1973.
+The first book has the visitor announce it:
 
-## Etymology and naming
+> “You, Claude Vorilhon, you will spread the truth under your present name, which you will progressively replace with the name that you bear for us, «RAËL». Which means literally «light of God», and if one makes a more precise translation, «light of the Elohim», or more exactly «he who brings the light of the Elohim», or «Ambassador of the Elohim», for you will indeed be our ambassador on the Earth, and we will officially land only in your embassy. RAËL can be translated more simply as «messenger».”
+> ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={66}> %}*The Book Which Tells the Truth* 5:66{% </libref> %})
 
-The figure has two principal designations operating across the source material and the corpus's broader treatment.
+The passage presents the name as a title of office.
+It glosses the name several ways, ending with the plain word “messenger,” and it binds the bearer to the embassy he is to build.
+It offers no Hebrew derivation; Palmer reports the explanation that the name comes from “Is-rael” and means “bearer of Light.”{{ <cite id="aliens-adored" text="[4]" title="Palmer, Aliens Adored, p. 31" /> }}
 
-### "Claude Vorilhon" — the birth name
+Before 1973 he had already used a stage name, Claude Celler.
+The second book adds the title “Guide of guides” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={114}> %}*Extraterrestrials Took Me to Their Planet* 2:114{% </libref> %}), which the movement uses for its leader.
+Palmer lists later titles, among them “the Last and Fastest Prophet” and “His Holiness,” and records that in 2003 he published a volume of extracts from his teachings under a Buddhist title, the name of the Buddha who is expected to come, and presented himself under it.{{ <cite id="aliens-adored" text="[4]" title="Palmer, Aliens Adored, pp. 39, 50, 52" /> }}{{ <cite id="6" text="[6]" title="Palmer, International Raelian Movement (2012)" /> }}
 
-The birth name **Claude Vorilhon** is the figure's legal name and the name under which his pre-1973 life unfolded. The name continues to be the legal-civil name across the subsequent decades, though it is used relatively rarely in the Raëlian movement's institutional materials and in subsequent public engagement.
+## Early life
 
-The source material registers the birth name explicitly: the Foreword of the 2005 *Message from the Designers* English edition opens with "The author of these unique writings was born Claude Vorilhon in France in September 1946. He changed his name to Rael, which means 'messenger' in Hebrew, after meeting a human being from another planet."{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Vorilhon (Raël), *Intelligent Design: Message from the Designers* (2005) — Foreword opening on the birth name and naming" /> }}
+The main source for his first twenty-seven years is his own account, the opening chapter of his second book, written in 1975.{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet, chapter 1" /> }}
+Palmer adds material from her interview with him in December 1994 and from a 2003 press report built on conversations with his relatives.{{ <cite id="aliens-adored" text="[4]" title="Palmer, Aliens Adored, pp. 32–34" /> }}
 
-### "Raël" — the prophetic name
+He was born on 30 September 1946 to an unmarried mother.
+“My birth was concealed as well as possible, not in a cave, but in a clinic at Vichy,” he writes ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={1} verse={7}> %}*Extraterrestrials Took Me to Their Planet* 1:7{% </libref> %}).
+Palmer places the clinic at Ambert, the small town in the Auvergne where he grew up in the house of his maternal grandmother and an aunt.
+He describes himself as “born of an unknown father.”
+He adds that the man “was, it seems, a Jewish refugee,” and an aunt quoted in the press report describes a Jew who had fled Alsace during the war and afterwards went back to his own family.{{ <cite id="aliens-adored" text="[4]" title="Palmer, Aliens Adored, p. 32" /> }}
 
-The prophetic name **Raël** (sometimes transliterated **Rael** without the diacritical mark) was given to Vorilhon by the alliance officer at the December 13, 1973 contact. The source material provides several distinct etymological glosses:
+By his own account he was sent to boarding schools from the age of nine, the first of them the Catholic school of Notre-Dame-de-France at Le Puy-en-Velay, although he had not been baptized ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={1} verse={19}> %}1:19{% </libref> %}, 1:21).
+He dates his ambition to the same year: “Since the age of nine, I have had only one passion: motor racing” ({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={1}> %}*The Book Which Tells the Truth* 1:1{% </libref> %}).
+At fifteen, he writes, he left school with a guitar and hitchhiked to Paris ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={1} verse={33}> %}second book, 1:33{% </libref> %}).
 
-- **"Messenger"** — the simplest gloss, drawing on the Hebrew רעאל (sometimes treated as related to the Hebrew root suggesting messenger-or-shepherd functions)
-- **"Light of the Elohim"** — alternative gloss
-- **"Ambassador of the Elohim"** — alternative gloss
+## Singer and journalist
 
-The source material's specific framing: the new name marks the transition from the pre-1973 private person to the post-1973 commissioned messenger. The pattern is consistent with earlier alliance operations — Abram becoming Abraham at the Taurus-age alliance encounter ({% <libref book="genesis-woh" chapter={17} verse={5}> %}Genesis 17:5{% </libref> %}), Jacob becoming Israel after the {% <libref book="genesis-woh" chapter={32} verse={28}> %}Genesis 32{% </libref> %} nocturnal encounter, Simon becoming Peter (*Petros*) at Jesus's Piscean-age commissioning. The new name marks the formal commissioning of the prophet at the moment of selection.
+In Paris he sang in the streets and in cabarets for three years.
+He took a stage name: “I performed then under the pseudonym of Claude Celler, which I had chosen in homage to the skier and automobile champion Tony Sailer” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={1} verse={38}> %}*Extraterrestrials Took Me to Their Planet* 1:38{% </libref> %}).
+He says he signed a three-year contract with a record company directed by Lucien Morisse, the head of the radio station Europe n° 1, and that his second record did well thanks to a song called “Le miel et la cannelle” (1:40).
+A discography of French records lists a four-song record of that title, credited to Claude Celler, on the Disc'AZ label in May 1967.{{ <cite id="8" text="[8]" title="Encyclopédisque, record no. 3694" /> }}
+He writes that he was chosen for the Rose d'Or (Golden Rose) song contest at Antibes and then withdrawn by Morisse without explanation, and he attributes the setback to “those who guided me” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={1} verse={47}> %}1:47{% </libref> %}).
+The phrase shows how the life story is told: written two years after the first encounter, it reads his earlier years as a preparation.
+Palmer dates the end of the singing career to Morisse's suicide in September 1970.{{ <cite id="aliens-adored" text="[4]" title="Palmer, Aliens Adored, pp. 33–34" /> }}
 
-### Other titles within the Raëlian tradition
+After a spell as a sales representative for the record company and a serious car accident, he married a nurse and moved to Clermont-Ferrand, where he founded a small publishing house and a motor-sport magazine (1:49–59).
+The magazine was *Auto Pop*, which Palmer dates from 1971 to 1974.{{ <cite id="6" text="[6]" title="Palmer, International Raelian Movement (2012)" /> }}
+It gave him cars to test and races to enter, and by late 1973, he writes, “a dozen trophies now adorn my apartment” (*The Book Which Tells the Truth* 1:1).
+On 30 November 1973 the French prime minister, Pierre Messmer, announced speed limits and the suspension of motor races and rallies.
+Palmer notes that the measure cut off the funding of both the magazine and his test driving, and that the encounter he reports came less than a month later.{{ <cite id="aliens-adored" text="[4]" title="Palmer, Aliens Adored, pp. 31, 34" /> }}
 
-Several other titles operate within the Raëlian institutional framework:
+## The reported encounters
 
-- **"Guide of Guides"** (*Guide des Guides*) — Raël's principal institutional title within the Raëlian movement, signifying his position as the senior figure within the broader hierarchy of Guides (the Raëlian movement's ordained leadership)
-- **"The Maitreya"** or **"the Maitreya from the West"** — a title from Raël's later, post-canon writings; the canon itself says only that "the new Buddha must be born in the West" (ETTMTTP-3:228)
-- **"The last of the prophets"** — the source's specific framing of Raël's position within the cumulative prophetic tradition
-- **"Our Beloved Prophet"** — devotional designation used within the Raëlian movement
+### December 1973
 
-### Corpus-internal usage
+The first book opens with his narration of the morning of 13 December 1973.
+He had driven into the volcanoes above Clermont-Ferrand and walked into the crater of the Puy de Lassolas when, he writes, a silent craft about seven meters across came down through the mist and a small bearded man in a green suit stepped out (*The Book Which Tells the Truth* 1:2–6).{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth, chapter 1" /> }}
+The two are said to have met at the same place on six consecutive mornings, for about an hour each time, while the visitor explained the Bible as a record of his own people's work and Vorilhon took notes ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={1} verse={63}> %}*Extraterrestrials Took Me to Their Planet* 1:63{% </libref> %}).
+The meetings are described in a separate article, the {% <wiki slug="puy-de-lassolas-encounter"> %}Puy-de-Lassolas encounter{% </wiki> %}.
 
-The Wheel of Heaven corpus uses **Raël** as the principal designation across most contexts, with **Claude Vorilhon** used principally for biographical-historical references to the pre-1973 period and **Vorilhon/Raël** as the explicit dual designation in contexts where the distinction is operationally relevant. The corpus avoids the various devotional designations (the Maitreya, our Beloved Prophet) in favor of the operationally neutral *Raël*.
+The visitor commissions a book and explains why this man was chosen:
 
-## Conventional understanding
+> “With a Jewish father and a Catholic mother, you happen to be the ideal link between two peoples very important in the history of the world. Moreover, your occupation does not predispose you in any way to revelations that are, for the most part, unbelievable, which will make your words more credible.”
+> ({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={46}> %}*The Book Which Tells the Truth* 1:46{% </libref> %})
 
-{% <library book="the-book-which-tells-the-truth" chapter={1} verse={9}> %}
-From very far away…
-{% </library> %}
+> “Lastly, we decided to choose someone after the first atomic explosion, which took place in 1945, and you were born in 1946.”
+> ({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={47}> %}*The Book Which Tells the Truth* 1:47{% </libref> %})
 
-The mainstream scholarly and broader cultural treatment of Raël has produced substantial engagement across the past five decades.
+The answer turns his lack of scientific or literary standing into a qualification, and it joins his year of birth to the atomic bomb.
+The visitor also says that his people will give no help “that could serve as proof to the skeptics” (6:26), so the account rests by design on one man's word.
+Raël's own closing statement is brief: “One cannot dream six days in a row nor invent all that” ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={76}> %}7:76{% </libref> %}).
 
-### Mainstream new-religious-movement scholarship
+He says he sent the manuscript to a Paris publishing house directed by Marcel Jullian, appeared on Jacques Chancel's television program *Le Grand Échiquier*, and recovered the manuscript only with the help of the couturier Courrèges (*Extraterrestrials Took Me to Their Planet* 1:64–68).
+His wife left her job as a nurse to publish the book, and “in the autumn of 1974 the book came off the presses” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={1} verse={70}> %}1:70{% </libref> %}).
+Appearances on Philippe Bouvard's *Samedi soir* were followed by lectures at the Salle Pleyel in Paris, the first of which Palmer dates to September 1974.
+Palmer describes the broadcasts as “tongue-in-cheek in tone” and adds that they made him a famous contactee and sold the book.
+She also reports his former wife's statement to a journalist that she knew nothing of the encounters until the book appeared.{{ <cite id="aliens-adored" text="[4]" title="Palmer, Aliens Adored, pp. 31, 36–37" /> }}
 
-Mainstream new-religious-movement (NRM) scholarship has produced the most substantial sustained scholarly engagement with Raël and the Raëlian movement. The principal figures:
+### October 1975
 
-**Susan J. Palmer** is the principal long-term scholarly observer of the Raëlian movement. Palmer's *Aliens Adored: Raël's UFO Religion* (Rutgers University Press, 2004) is the principal book-length scholarly treatment, drawing on extensive ethnographic fieldwork including direct observation of Raëlian seminars, interviews with Raël and senior movement figures, and substantial documentary research. Palmer's broader subsequent work has continued to engage the Raëlian movement across the post-2004 period.
+By his account he resigned in June 1975 as president of MADECH, the association formed around the first book (see below), and moved to a farmhouse in the Périgord (*Extraterrestrials Took Me to Their Planet* 2:1–8).
+On the night of 7 October 1975, he writes, the same craft and the same visitor met him at a clearing called the Roc Plat, and he was taken to a base and then to another planet, from which he was returned to the Roc Plat about a day later ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={9}> %}2:9{% </libref> %}–10, 2:43–45, 2:131).
+There the visitor names himself: “My name is Yahweh and I am the president of the council of the eternals” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={50}> %}2:50{% </libref> %}; see {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %} and {% <wiki slug="council-of-eternals"> %}Council of the Eternals{% </wiki> %}).
+The chapter lays down rules for followers, among them a yearly gift of at least a hundredth of their income and the naming of each leader by his predecessor (2:115–120).
+It also states his standing in the visitor's voice:
 
-**Massimo Introvigne** and the **Center for Studies on New Religions (CESNUR)** have produced substantial scholarly engagement with the Raëlian movement, including various conference papers, journal articles, and Introvigne's own broader work on new-religious-movements. Introvigne's general approach is sympathetic-scholarly — engaging seriously with the movement's claims while maintaining scholarly objectivity.
+> “You, Raël, you are our ambassador on Earth and the people who believe you must give you the means to accomplish your mission; you are the last of the prophets before the Judgement, you are the prophet of the religion of religions, the demystifier and the shepherd of shepherds. You are the one whose coming the ancient prophets, our representatives, announced in all the religions.”
+> ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={121}> %}*Extraterrestrials Took Me to Their Planet* 2:121{% </libref> %})
 
-**James R. Lewis** has edited several substantial collections on UFO religions including *The Gods Have Landed: New Religions from Other Worlds* (SUNY Press, 1995) and various subsequent volumes that include substantial engagement with the Raëlian movement.
+With this passage the contactee of the first book becomes the head of a religion.
+The earlier {% <wiki slug="prophet"> %}prophets{% </wiki> %} are called representatives of the same senders, and he is placed at the end of their line.
+The closing chapter of the book, “The Keys,” which Raël says the Elohim wrote “through my hand” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={132}> %}2:132{% </libref> %}), goes further and tells followers to date their writings from his birth year: “You shall date your writings counting the year 1946 as year one after Raël, the last of the prophets” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={172}> %}3:172{% </libref> %}).
 
-**George D. Chryssides** has produced scholarly engagement with the Raëlian movement within his broader work on new-religious-movements and contemporary religious diversity.
+### The 1979 account of his birth
 
-The mainstream NRM scholarship generally treats Raël as a sincere religious figure rather than as a deliberate fraud — recognizing Raël as someone who has consistently and across five decades operated according to the framework he established in the 1973-1974 source material — while not endorsing the framework's specific historical claims about the December 13, 1973 contact event.
+The third book, *Accueillir les extra-terrestres* (1979), contains what he presents as things told to him during the journey of 1975 and held back for three years ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={1}> %}*Let's Welcome the Extraterrestrials* 2:1{% </libref> %}–2, 2:90).{{ <cite id="lets-welcome-the-extraterrestrials" text="[3]" title="Let's Welcome the Extraterrestrials 2:85–93" /> }}
+He reports Yahweh as saying:
 
-### Academic UFO-religion studies
+> “Your real father is also the father of Jesus, and that makes you brothers. You are presently looking at your father. Your foster-father was like Joseph, he was to take care of you and your mother until such time as you could provide for yourself.”
+> ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={87}> %}*Let's Welcome the Extraterrestrials* 2:87{% </libref> %})
 
-The broader academic UFO-religion studies field has produced substantial engagement with the Raëlian movement.
+In the same passage he reports being told that his mother was taken aboard a craft and inseminated, and that the Jewish man of the earlier books was a foster father (2:85–86).
+The account revises the first book, which had spoken of “a Jewish father and a Catholic mother.”
+Palmer reads the sequence as a rise in his claims: in her words the first book “established him as a prophet” and the third “established him as a messiah.”{{ <cite id="aliens-adored" text="[4]" title="Palmer, Aliens Adored, pp. 39, 47" /> }}
+Raël follows the disclosure at once with a caution to his readers: “It is not the messenger who is important, but the message itself” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={91}> %}2:91{% </libref> %}).
 
-**Christopher Partridge** in his various works on contemporary spirituality and UFO religions has produced substantial engagement with the Raëlian movement, including the *UFO Religions* edited volume (Routledge, 2003).
+## Writings
 
-**Diana G. Tumminia** has produced substantial scholarly work on UFO religions, including *Alien Worlds: Social and Religious Dimensions of Extraterrestrial Contact* (Syracuse University Press, 2007), which engages substantially with the Raëlian movement.
+Three of his books report the encounters; the others set out his own programs and polemics.{{ <cite id="5" text="[5]" title="Palmer, Raëlians, bibliography" /> }}{{ <cite id="6" text="[6]" title="Palmer, International Raelian Movement (2012), references" /> }}
 
-**Mikael Rothstein** has produced substantial engagement with the Raëlian movement within his broader work on contemporary religion in Scandinavia.
+| Year | French title | English title | Contents |
+|---|---|---|---|
+| 1974 | *Le Livre qui dit la vérité* | *The Book Which Tells the Truth* | The meetings of 1973; the Bible read as a record of the Elohim |
+| 1975 | *Les Extra-terrestres m'ont emmené sur leur planète* | *Extraterrestrials Took Me to Their Planet* | His life story; the journey of 1975; “The Keys” |
+| 1977 | *La Géniocratie* | *Geniocracy* | Government by those who score highest on tests of intelligence |
+| 1979 | *Accueillir les extra-terrestres* | *Let's Welcome the Extraterrestrials* | Answers to questions; further revelations; essays |
+| 1980 | *La Méditation sensuelle* | *Sensual Meditation* | A program of meditation and awakening of the senses |
+| 1992 | *Le Racisme religieux financé par le gouvernement socialiste* | (Religious racism financed by the socialist government) | A polemic against French state funding of anti-cult associations |
+| 2001 | *Oui au clonage humain* | *Yes to Human Cloning* | Cloning as a step toward an indefinitely extended life |
 
-**Various conference and journal engagements** across the *Nova Religio* journal, the various CESNUR conferences, and broader academic religious-studies venues have produced substantial scholarly material on the Raëlian movement.
+An English volume of the first two books was published in 1986 as *The Message Given to Me by Extraterrestrials*, and all three were issued in a new translation in 2005 as *Intelligent Design: Message from the Designers*.{{ <cite id="7" text="[7]" title="Flaherty, International Raëlian Movement" /> }}
+The 1977 book describes the political system he says he saw on the visitors' planet, {% <wiki slug="geniocracy"> %}geniocracy{% </wiki> %}.{{ <cite id="aliens-adored" text="[4]" title="Palmer, Aliens Adored, pp. 75, 86, 181" /> }}
 
-### Psychological-anthropological studies of contact experiences
+## The movement
 
-The broader psychological-anthropological literature on contact experiences engages with phenomenologically similar material across multiple cultural frameworks.
+In 1974 he founded MADECH (*Mouvement pour l'accueil des Elohim créateurs de l'humanité*), an association whose 170 members first met at the crater on 13 December 1974.
+In 1975 he dismissed its officers and rewrote its aims as two: to spread the message and to raise funds for the embassy.
+Palmer dates the Raëlian Movement proper to February 1976; Flaherty and the French parliamentary report give 1975.{{ <cite id="aliens-adored" text="[4]" title="Palmer, Aliens Adored, pp. 37–39" /> }}{{ <cite id="7" text="[7]" title="Flaherty, International Raëlian Movement" /> }}{{ <cite id="les-sectes-en-france-rapport-fait-au-nom-de-la-commission-d-enqu-te-sur-les-sect" text="[9]" title="Assemblée nationale, report no. 2468 (1995)" /> }}
 
-**John E. Mack**'s *Abduction: Human Encounters with Aliens* (Charles Scribner's Sons, 1994) and *Passport to the Cosmos: Human Transformation and Alien Encounters* (Crown, 1999) provided substantial Harvard-based academic engagement with contact-experience material, treating reported experiences as phenomenologically real without committing to specific ontological claims about their nature.
+He heads a ranked body of guides as Guide of Guides, an office that, Palmer reports, the bishop guides have the power to renew every seven years.{{ <cite id="5" text="[5]" title="Palmer, Raëlians, Encyclopedia of Religion" /> }}
+A political movement for geniocracy was launched in 1977 and 1978; after police, as Palmer reports, searched his house and questioned several guides, he told his followers to give it up.
+In 1992 the movement bought land at Valcourt in Quebec for its summer seminars, where a museum called UFOland was open from 1997 to 2001.{{ <cite id="aliens-adored" text="[4]" title="Palmer, Aliens Adored, pp. 61, 65–66, 86" /> }}
+Its emblem, a star of David with a swastika at its center, was altered in the early 1990s for Europe and North America and restored in 2007 (see {% <wiki slug="raelian-symbol-of-infinity"> %}Raëlian symbol of infinity{% </wiki> %}).{{ <cite id="7" text="[7]" title="Flaherty, International Raëlian Movement" /> }}
 
-**Various subsequent psychological and anthropological treatments** have produced substantial engagement with contact-experience material, with various approaches ranging from skeptical-pathologizing (treating contact experiences as psychiatric phenomena) through neutral-phenomenological (treating them as experiences whose ontological status is undecided) to sympathetic-engaged (treating them as authentic encounters with non-human intelligence).
+Figures for membership differ widely.
+The movement has claimed about 60,000 members; Palmer repeats its figures with the warning that she cannot verify them, and a 2002 estimate in *Le Monde*, cited by a later press report, was 5,000.{{ <cite id="aliens-adored" text="[4]" title="Palmer, Aliens Adored, p. 32 and note 1" /> }}{{ <cite id="13" text="[13]" title="Michallon, The Independent, 7 February 2024" /> }}
 
-### Journalistic and biographical treatments
+## Later life
 
-Substantial journalistic engagement with Raël has produced extensive contemporary documentary record.
+Palmer records a year's retreat from the movement in 1984 and the end of his first marriage in 1985.
+In October 1992 he appeared on Christophe Dechavanne's French television program *Ciel mon mardi*, where a former member accused the movement of breaking up his family.
+Palmer names that broadcast as the main reason he made Quebec his home.
+Writing in 2004, she says that he had stayed away from France since 1993 because of a dispute over tax on his book sales and the French campaign against *sectes*.{{ <cite id="aliens-adored" text="[4]" title="Palmer, Aliens Adored, pp. 40, 42, 53–54, 71–72" /> }}{{ <cite id="6" text="[6]" title="Palmer, International Raelian Movement (2012)" /> }}
 
-**Mainstream journalistic treatments** across the 1970s-2020s period have produced substantial coverage in *Le Monde*, *Le Figaro*, *The Guardian*, *The New York Times*, various French-language press, and broader international media. The journalistic treatments have generally been skeptical-critical, focusing on movement controversies (the 2002 Clonaid claims, the original swastika symbol, sexually-themed practices) and on broader questions about the movement's institutional development.
+In 1994 he went back to motor racing, supported mainly, Palmer reports, by gifts from a few wealthy followers in Japan and Europe.
+His team called him “the world's fastest prophet,” and he announced his retirement from racing in November 2001.{{ <cite id="aliens-adored" text="[4]" title="Palmer, Aliens Adored, pp. 40–41" /> }}
 
-**Sympathetic biographical treatments** have been principally produced through Raëlian-movement institutional channels and through individual sympathizers, with less mainstream-scholarly impact.
+In March 1997, a month after the cloning of the sheep Dolly was made public, he announced a company offering human cloning under the name Clonaid.
+On 28 March 2001 he testified at a hearing of the United States Congress on human cloning.{{ <cite id="aliens-adored" text="[4]" title="Palmer, Aliens Adored, pp. 180–181" /> }}
+By his own later statement he had ended his formal involvement in the company in 2000.{{ <cite id="7" text="[7]" title="Flaherty, International Raëlian Movement" /> }}
+At the end of December 2002 Brigitte Boisselier, a chemist, a Raëlian bishop and by then the head of Clonaid, announced in Florida the birth of a cloned girl she called Eve.
+The promised DNA test did not take place, and the journalist who was to oversee it withdrew, saying that he could not rule out “an elaborate hoax intended to bring publicity to the Raelian movement.”{{ <cite id="14" text="[14]" title="PBS NewsHour, 7 January 2003" /> }}
+Raël told the *Washington Post* in January 2003: “I know absolutely nothing. I just learned, like everybody else, when she announced the birth of the child.”{{ <cite id="aliens-adored" text="[4]" title="Palmer, Aliens Adored, pp. 187–189" /> }}
 
-**Critical biographical treatments** have included various ex-Raëlian accounts and broader anti-cult organizational engagement, particularly through the French anti-cult organizations (UNADFI, MIVILUDES) that have at various points classified the Raëlian movement as a problematic religious group.
+He later settled in Japan.
+A four-part Netflix documentary series of 2024, *Raël: The Alien Prophet*, includes interviews with him and with present and former members.{{ <cite id="13" text="[13]" title="Michallon, The Independent, 7 February 2024" /> }}
 
-### The relationship to the corpus's framework
+## Background
 
-The corpus's framework treats the substantial mainstream scholarly engagement with Raël as the specific contemporary academic context within which the figure operates, while engaging the source-material content directly rather than mediating it through the various scholarly approaches. The corpus's specific position is that mainstream scholarship has produced substantial engagement with the *movement* and its *institutional development*, but has produced limited engagement with the *content* of the source-material teaching at the operational level — the framework's specific treatment of Genesis 1, the cosmic-political reconstruction, the precessional-age framework, the broader cosmological content. The corpus's distinctive contribution is engagement with this content rather than with the broader movement's institutional development.
+Vorilhon's story belongs to a recognizable kind.
+Palmer places him among the “contactees,” people who since the early 1950s have reported friendly meetings with the crews of flying saucers.
+The model is George Adamski, a Polish-born Californian whose books set the pattern: a solitary walk in a wild place, a gentle visitor who warns against nuclear weapons, an invitation aboard, a promise of return, and then a book and a lecture tour.
+In many ways, she writes, Raël's account follows that pattern.{{ <cite id="aliens-adored" text="[4]" title="Palmer, Aliens Adored, pp. 17–20" /> }}
 
-## In primary sources
+The differences are as marked.
+Adamski had a background in occult philosophy, and Palmer finds the same strain in the other leading contactee prophets.
+Raël rejects mysticism and the occult, and Palmer names his two sources as “the Bible and science.”
+Adamski left no lasting organization, while Raël built an international one.{{ <cite id="aliens-adored" text="[4]" title="Palmer, Aliens Adored, pp. 20, 23" /> }}
 
-The primary-source material on Raël is substantial and contemporary, comprising Raël's own autobiographical writings, the source-material teaching delivered at the contacts, the Raëlian movement's institutional records, and various subsequent published materials.
+The French setting matters too.
+France saw waves of reported sightings in the years before 1973, and books that explained the Bible by visits from space were in vogue.
+Palmer singles out {% <wiki slug="jean-sendy"> %}Jean Sendy{% </wiki> %}, whose *La Lune, clé de la Bible* (1968) read the Elohim of Genesis as astronauts, as “perhaps the seminal influence.”{{ <cite id="aliens-adored" text="[4]" title="Palmer, Aliens Adored, pp. 26–28" /> }}
+Other scholars stress the biblical side.
+The British scholar of new religions George D. Chryssides has described the teaching as a “scientific creationism,” and the historians of religion Eugene V. Gallagher and Paul Brian Thomas call Raëlism fundamentally a biblical religion.{{ <cite id="7" text="[7]" title="Flaherty, International Raëlian Movement" /> }}
 
-### Raël's autobiographical material
+## Reception
 
-The principal autobiographical material is preserved in *Extra-Terrestrials Took Me to Their Planet* (1975/76), particularly in the opening section "My Life Until the First Encounter."{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Vorilhon (Raël), *Extra-Terrestrials Took Me to Their Planet* (1976) — 'My Life Until the First Encounter' autobiographical section" /> }}
+### Scholarship
 
-**Childhood and family background**. Vorilhon was born in Vichy, France on September 30, 1946 — the same year the source identifies as "the first year of the new era," with the broader 1945-1946 cluster of events (treated more fully in the [Apocalypse](../apocalypse/) entry) marking the Aquarian-age opening. The source treats this birth date as not coincidental: "It is not by chance that you were born in 1946."{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — Yahweh's framing of Vorilhon's 1946 birth as Aquarian-age-opening" /> }} The Aquarian-age prophet had to be born at the age's beginning, positioned to receive the alliance's contact at the specific point in his adult life when the contact was scheduled to occur.
+Palmer's work is the fullest account of the man.
+She attended the movement's meetings over fifteen years, interviewed guides, members and former members, and describes him as a gifted performer whose appearances are carefully staged.
+She also records that criticism of him is not tolerated inside the movement and that dissenters are removed from office or expelled.
+Her summary is: “my impression is that he believes in what he says, he is not prone to violence, and he is not crazy.”{{ <cite id="aliens-adored" text="[4]" title="Palmer, Aliens Adored, pp. 46, 49, 51" /> }}
 
-**Childhood UFO experience**. Vorilhon's autobiographical material includes a childhood UFO experience over Ambert (a town near Clermont-Ferrand) — a prefigurement of the subsequent direct contact, in the source's framing.
+Robert Pearson Flaherty, writing for a scholarly dictionary of millenarian movements, calls the movement “perhaps the world’s most successful extraterrestrial (ET) religion.”{{ <cite id="7" text="[7]" title="Flaherty, International Raëlian Movement" /> }}
+Stefano Bigliardi, who studies the relations between religion and science, is sharper: he argues that Raël, while seeming to talk about science, builds “a science-fictional and even pseudoscientific narrative.”{{ <cite id="new-religious-movements-and-science-rael-s-progressive-patronizing-parasitism-zy" text="[12]" title="Bigliardi, Zygon 50/1 (2015), abstract" /> }}
 
-**The "Pope of the Druids" episode**. Vorilhon's autobiographical material includes an early-life encounter with a figure subsequently identified as having Druid-tradition associations, with the source framing the episode as part of the broader preparation for the prophetic mission.
+### Governments and courts
 
-**Early literary and poetic interests**. Vorilhon's pre-1973 autobiographical material includes substantial literary and poetic interest, with various early writings preserved in the autobiographical sections.
+The French National Assembly's commission of inquiry on *sectes* (1995) placed the *Mouvement raëlien français* among movements with 2,000 to 10,000 followers and singled out geniocracy as a troubling idea.{{ <cite id="les-sectes-en-france-rapport-fait-au-nom-de-la-commission-d-enqu-te-sur-les-sect" text="[9]" title="Assemblée nationale, report no. 2468 (1995)" /> }}
+The movement was recognized as a religion in the United States in 1998 and refused that status in Canada.{{ <cite id="5" text="[5]" title="Palmer, Raëlians, Encyclopedia of Religion" /> }}
+In 2012 the European Court of Human Rights ruled, by nine votes to eight, that Switzerland had not violated freedom of expression when the city of Neuchâtel refused the Swiss branch a poster campaign in 2001.
+The Swiss courts had relied on the movement's promotion of human cloning, on geniocracy, and on the possibility that its literature might lead some members to abuse children; the association contested all three grounds.{{ <cite id="mouvement-ra-lien-suisse-v-switzerland-application-no-16354-06-grand-chamber-the" text="[10]" title="Mouvement raëlien suisse v. Switzerland, §§ 71–72" /> }}
 
-**Motor-sports journalism career**. The principal pre-1973 career was as a motor-sports journalist. Vorilhon founded the specialist motor-sports magazine **Auto Pop** in 1970, drawing on his lifelong interest in motor racing (with childhood aspirations of becoming a racing driver in the tradition of Juan Manuel Fangio). The magazine provided Vorilhon's professional life across the 1970-1973 period, with various race-track involvement and approximately ten racing trophies preserved as personal mementos. The autobiographical material treats the motor-sports period as the specific cultural-professional context within which Vorilhon's pre-1973 life unfolded.
+### Press and critics
 
-**Family situation**. At the time of the December 13, 1973 contact, Vorilhon was 27 years old, living in Clermont-Ferrand with his wife and children, and pursuing his motor-sports journalism career.
+French television treated him with irony from the start: on his own telling, Bouvard dressed an assistant as a “Martian” for the interview of 1974 (*Extraterrestrials Took Me to Their Planet* 1:72).
+The cloning announcement of 2002 brought weeks of worldwide coverage, most of it hostile.
+Anti-cult associations and some journalists have compared him to leaders of violent sects, a comparison Palmer rejects.{{ <cite id="aliens-adored" text="[4]" title="Palmer, Aliens Adored, pp. 49, 188" /> }}
+The press has also reported claims that the movement allows or encourages the sexualization of young people, which he has denied.{{ <cite id="13" text="[13]" title="Michallon, The Independent, 7 February 2024" /> }}
 
-### The December 13, 1973 contact
+## Interpretation
 
-The principal source material on the December 13, 1973 contact is preserved in *The Book Which Tells the Truth* (1974), with Raël's own narrative account preserved in the opening "The Encounter" section.{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — 'The Encounter' opening narrative of the Puy-de-Lassolas contact" /> }}
+The central question is what happened in December 1973.
 
-**The location and circumstance**. The Puy-de-Lassolas volcanic crater is one of the Chaîne des Puys, a north-south line of approximately eighty volcanic features near Clermont-Ferrand in the Auvergne region of central France. The crater is a bowl-shaped depression approximately 100 meters across, accessible by walking path. Vorilhon's autobiographical narrative describes the December 1973 morning as cool, with background mist and gray sky, the crater "almost certainly deserted." Vorilhon had walked up to the crater for what he described as "a breath of fresh air" rather than for any specific religious or contact-seeking purpose.
+Raël's own position is that the meetings took place as written.
+The first book has the visitor say that no proof will be given to skeptics ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={26}> %}*The Book Which Tells the Truth* 6:26{% </libref> %}).
 
-**The craft**. The source's specific description: a small flying saucer, approximately 7 meters in diameter and 2.5 meters in height, flat underneath and cone-shaped, with a bright red flashing light on its underside and a bright intermittent white light on top. The craft descended silently to approximately 2 meters above the ground.
+The skeptical position is that the story was composed.
+The case for it draws on points that Palmer records: the timing, weeks after the ban on motor racing had cut off the funding of his magazine; his years as a performer under an assumed name, which a journalist took as a sign of play-acting and Palmer does not; his former wife's statement that she knew nothing of the encounters until the book came out; and the books then on sale in France.{{ <cite id="aliens-adored" text="[4]" title="Palmer, Aliens Adored, pp. 28, 34–36" /> }}
+Sendy made the last point himself in 1975, writing of “the amiable humbug of the good young man who, having read my books, decided to call ‘the Elohim’ those extraterrestrials to whom he attributes the platitudes he reels off in lectures.”
+Sendy gives no name; the description fits Vorilhon, who had been lecturing since 1974.{{ <cite id="les-temps-messianiques-ouverture-sur-le-cosmos-the-last-book-the-four-converging" text="[11]" title="Sendy, Les Temps messianiques, chapter 17" /> }}
 
-**The figure**. The source's specific description: a humanoid figure approximately 1.20 meters in height, with long dark hair, a beard, pale and slightly olive-tinted skin, large almond-shaped eyes, and a white single-piece suit. The figure communicated in fluent French.
+Palmer sets out several possibilities, among them a genuine meeting, “a calculated hoax” written to exploit the interest in flying saucers, and a spontaneous experience later clothed in the language of space travel, and declines to choose: “We will probably never know what ‘really happened.’”
+Her own analysis turns to the career that followed.
+Drawing on the sociologist Lorne Dawson's account of how charismatic authority is kept up, she describes a leader who renews his standing by new revelations and new roles: prophet in 1974, messianic son in 1979, pioneer of science in the cloning years and humanitarian teacher afterward.{{ <cite id="aliens-adored" text="[4]" title="Palmer, Aliens Adored, pp. 15, 50–52" /> }}
 
-**The six-day contact**. Across six successive mornings, the figure delivered the body of teaching that Vorilhon subsequently published as *The Book Which Tells the Truth*. The teaching covered the broader framework — the Elohim civilization, the Genesis-as-genetic-engineering reading, the broader Hebrew Bible content, the parallel humanities, the embassy specifications, the seven new commandments, the Aquarian-age program. The figure identified himself as an officer of the Elohim, with subsequent material identifying the specific Eloha as Yahweh (the president of the Council of the Eternals).{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — the six-day Puy-de-Lassolas teaching delivered by Yahweh" /> }}
+Three things remain uncertain: the experience itself, the true size of the movement, and what, if anything, lay behind the cloning announcement.
 
-**The new name**. The figure named Vorilhon as Raël during the six-day contact. The naming ceremony marked the formal commissioning of Vorilhon as the Aquarian-age prophet.
+## In Wheel of Heaven
 
-### The October 7, 1975 second contact
+Wheel of Heaven takes from Raël the three Raëlian books and treats only the dictated Messages in them, the words attributed to the Elohim, as its primary text.
+{% <claim type="direct" id="woh-claim-0020"> %}That Raël reported two encounters, in 1973 and 1975, and published those reports is documented fact, and the site builds on them as reports.{% </claim> %}
+That they took place is the site's hypothesis.
+His life story, his essays and all he has said since 1979 are read as his own views, and so is “The Keys,” which he presents as dictated too.
 
-The principal source material on the October 7, 1975 second contact is preserved in *Extra-Terrestrials Took Me to Their Planet* (1975/76).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Vorilhon (Raël), *Extra-Terrestrials Took Me to Their Planet* (1976) — record of the Roc Plat contact, journey to the Planet of the Eternals, and the seven new commandments" /> }}
-
-**The location**. Roc Plat near Brantôme in the Périgord region of southwestern France (some sources place the location more generally in the broader Auvergne or Dordogne region; the source material's specific identification is Roc Plat near Brantôme).
-
-**The journey to the Planet of the Eternals**. Raël's account describes being taken aboard a substantially larger craft than the December 1973 vessel, and transported to the alliance's home world (the **Planet of the Eternals** in Raëlian terminology). The journey's specific physics is not detailed in the source material — Raël describes being transported "in a specific manner" without spacesuit or special apparatus, with the journey being substantially shorter than the light-travel time the conventional physics would imply.
-
-**The Planet of the Eternals**. The source's description includes substantial detail: the home-world setting, the architectural and natural features, the encounters with various previously-existing prophets (Moses, Elijah, Buddha, Jesus, Muhammad, and others — preserved on the home world through the alliance's biotechnology), the specific philosophical and cosmological content delivered across the visit.
-
-**The biological-parentage disclosure**. During the second contact, Raël was informed of his biological parentage by Yahweh — the president of the Council of the Eternals as Raël's biological father. The disclosure was accompanied by the request that Raël withhold publication of this information for three years, to avoid producing what the source describes as "a serious imbalance" in the broader public reception. The disclosure was eventually published in 1979's *Let's Welcome the Extra-terrestrials*, the third volume of the principal source material.{{ <cite id="lets-welcome-the-extraterrestrials" text="[3]" title="Vorilhon (Raël), *Let's Welcome the Extraterrestrials* (1979) — the biological-parentage disclosure, withheld three years until publication" /> }}
-
-**The seven new commandments**. The seven new commandments (geniocracy, humanitarianism, world government, demilitarization, science as religion, telepathic cultivation, the metaphysical clarifications) were delivered across the second contact, providing the broader political-religious program the alliance has proposed for the Aquarian age.
-
-### Subsequent contacts and messages
-
-Several subsequent contacts and telepathic messages are preserved in the source material.
-
-**The October 7, 1976 message**. Approximately fifty Raëlians were present at La Negrerie near Roc Plat for the first anniversary of the October 7, 1975 contact. A subsequent telepathic message and broader gathering occurred at this anniversary event.
-
-**The December 13, 1997 telepathic message**. The principal subsequent telepathic message regarding the embassy relocation (treated more fully in the [Embassy](../embassy/) entry). The message authorized the Raëlian movement to seek extraterritorial status for the embassy from "all nations on Earth" rather than only Israel.{{ <cite id="rael-dot-org" text="[5]" title="International Raëlian Movement, rael.org — the December 13, 1997 telepathic message and embassy relocation authorization" /> }}
-
-### The published works
-
-Raël's published works across the 1974-2005 period (with subsequent works through the present) constitute the principal documentary record of the Aquarian-age prophetic mission.
-
-The principal works:
-
-- ***Le Livre qui dit la vérité*** (*The Book Which Tells the Truth*, 1974) — the first volume, recording the December 13, 1973 contact and the principal teaching delivered across the six-day contact
-- ***Les Extra-Terrestres m'ont emmené sur leur planète*** (*Extra-Terrestrials Took Me to Their Planet*, 1975/76) — the second volume, recording the October 7, 1975 contact and the visit to the Planet of the Eternals
-- ***Accueillir les Extra-terrestres*** (*Let's Welcome the Extra-terrestrials*, 1979) — the third volume, including the previously-withheld biological-parentage disclosure and substantial subsequent material
-- ***La Géniocratie*** (*Geniocracy*, 1978) — substantial elaboration of the geniocracy commandment
-- ***La Méditation Sensuelle*** (*Sensual Meditation*, 1980) — meditation practices designed by the Elohim for awakening the senses
-- ***Oui au clonage humain*** (*Yes to Human Cloning*, 2000) — engagement with the cloning technology that became substantially relevant following the 1997 Dolly-the-sheep cloning
-- ***Le Maitreya*** (anthology) — collection of Raël's teachings across the post-1973 decades
-
-The combined works have been translated into approximately thirty languages, with over two million copies sold worldwide as of the 2005 *Message from the Designers* English edition's publication.{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Vorilhon (Raël), *Intelligent Design: Message from the Designers* (2005) — preface statement on translation and circulation figures" /> }}
-
-## The figure's content
-
-### Pre-prophetic life (1946-1973)
-
-The pre-prophetic life is documented principally through Raël's autobiographical material.
-
-**Childhood and adolescence (1946-1962)**. Vorilhon was born in Vichy, France on September 30, 1946. The source material's specific framing places the birth date at the opening of the Aquarian age — 1946 being identified by the source as "the first year of the new era." The childhood and adolescent period was, by Vorilhon's own account, ordinary in most respects, with substantial early literary and poetic interests, the childhood UFO experience over Ambert, the early encounter with the figure subsequently identified as the "Pope of the Druids," and various other prefiguring episodes.
-
-**Early career (1962-1970)**. Vorilhon's pre-1970 career was variable, with various professional engagements before the establishment of the motor-sports journalism focus. The autobiographical material registers various early professional pursuits without substantial emphasis.
-
-**Motor-sports journalism (1970-1973)**. Vorilhon founded *Auto Pop* magazine in 1970, with the specialist motor-sports focus reflecting his lifelong interest in motor racing. The 1970-1973 period was the principal pre-prophetic professional period, with various race-track involvement (approximately ten racing trophies preserved) and the establishment of Vorilhon's professional identity as a motor-sports journalist.
-
-**Family life**. Vorilhon married and had children during the pre-prophetic period, with the family residence in Clermont-Ferrand serving as the broader life context within which the December 13, 1973 contact occurred.
-
-### The 1973-1975 inaugural contact period
-
-The two-year period between the December 13, 1973 first contact and the October 7, 1975 second contact comprised the principal inaugural period of the Aquarian-age prophetic mission.
-
-**The principal events of 1974**. *The Book Which Tells the Truth* was published in early 1974, providing the first publicly available record of the December 13, 1973 contact. The publication produced substantial initial reception within the broader French intellectual-cultural context, with various journalistic and broader public engagement.
-
-**The first public talks**. Raël began public lecturing in 1974, with the first public talks providing the operational basis for the subsequent institutional development.
-
-**The MADECH founding (1974)**. The first organizational body, **MADECH** (*Mouvement pour l'Accueil des Élohim Créateurs de l'Humanité* — "Movement for Welcoming the Elohim, Creators of Humanity"), was founded in 1974 to provide institutional vehicle for the broader teaching dissemination. MADECH was the predecessor organization to the subsequent International Raëlian Movement.
-
-**The 1975 second contact**. The October 7, 1975 second contact at Roc Plat provided the substantial elaboration of the inaugural teaching, the visit to the Planet of the Eternals, the biological-parentage disclosure, and the seven new commandments.
-
-### The 1976-1990 institutional development period
-
-The period 1976-1990 comprised the principal institutional development of the Raëlian movement.
-
-**The 1976 founding of the International Raëlian Movement**. The International Raëlian Movement (IRM) was founded in 1976 as the successor and broader-scope organization following MADECH. The IRM became the principal institutional vehicle for the broader Raëlian project.
-
-**The 1976 publication of *Extra-Terrestrials Took Me to Their Planet***. The second volume of the principal source material was published in 1976, providing the documentary record of the October 7, 1975 contact and the broader subsequent material.
-
-**The 1978 publication of *Geniocracy***. The substantial elaboration of the first new commandment was published in 1978.
-
-**The 1979 publication of *Let's Welcome the Extra-terrestrials***. The third volume of the principal source material was published in 1979, including the previously-withheld biological-parentage disclosure.
-
-**The 1980s expansion**. The Raëlian movement expanded substantially across the 1980s, with the publication of *Sensual Meditation* (1980), the establishment of national branches across multiple countries, and the broader institutional development.
-
-**The 1990 symbol modification**. In 1990, as a sign of special feelings toward the people of Israel and out of respect for victims of the Nazi swastika, the Elohim agreed to Raël's suggestion to modify the original Raëlian Symbol of Infinity in Western branches. The central swastika (which means "well-being" in Sanskrit and represents infinity in time) was replaced with a galaxy-shaped swirl. The original symbol remained in use in Asia, where the swastika appears in Buddhist temples without the Western political-historical associations.
-
-### The 1991-2005 embassy-engagement period
-
-The period 1991-2005 comprised the principal embassy-engagement period, with the Israeli negotiations and broader diplomatic engagement (treated more fully in the [Embassy](../embassy/) entry).
-
-**The 1991-1997 Israeli engagement**. The principal Israeli requests across the 1991-1997 period (treated under the Embassy entry).
-
-**The 1997 publication of *Yes to Human Cloning*** (in original French; English edition 2000). Raël's engagement with the cloning question following the 1997 Dolly-the-sheep cloning announcement.
-
-**The 1997 Clonaid initiation**. Raël initiated the Clonaid project to bring attention to the human cloning question. The project was subsequently transferred to independent scientific leadership under Brigitte Boisselier.
-
-**The December 13, 1997 message**. The telepathic message authorizing the embassy relocation (treated under the Embassy entry).
-
-**The 2002 Clonaid claim**. On December 27, 2002, Brigitte Boisselier (Clonaid president, Raëlian Bishop) announced at a press conference in Hollywood, Florida, that Clonaid had assisted the birth of the first cloned human baby, nicknamed "Eve." The claim has not been independently scientifically verified across the subsequent two decades, and substantial scientific and journalistic skepticism has been registered. Clonaid subsequently announced additional cloned births that have similarly not been independently verified. The 2002 announcement produced substantial international media attention and substantially elevated the broader public profile of the Raëlian movement.
-
-**The 2005 *Message from the Designers* publication**. The English-language consolidated edition of the principal three source-material volumes was published in 2005, providing the principal contemporary English-language access point to the Raëlian source material.
-
-### The post-2005 period
-
-The post-2005 period has comprised the continuing development of the Raëlian movement and the broader embassy project.
-
-**The continuing institutional development**. The International Raëlian Movement has continued to develop across the post-2005 period, with continuing institutional expansion in multiple countries, continuing seminars and educational events, and continuing broader public engagement.
-
-**The 2015 UN Optional Protocol Concerning Embassies for Extraterrestrials**. The submission of the formal diplomatic framework to the United Nations.
-
-**The 2021 establishment of the Alliance for Extraterrestrial Diplomatic Contact**. The international non-profit organization of politicians, diplomats, and government officials.
-
-**The 2024 Memorandum of Collaboration**. The undisclosed national government's signing of the Memorandum of Collaboration with the Raëlian movement.
-
-**Raël's continuing role**. Across the post-2005 period, Raël has continued in the institutional role of Guide of Guides, while progressively transferring substantial operational responsibility to senior Raëlian movement figures (notably Daniel Turcotte for the embassy project, Brigitte Boisselier for Clonaid-related work, and various other senior Guides for specific operational areas). The 2005 *Message from the Designers* preface notes Raël's specific recognition that "the International Raelian Movement... has become self-sustaining and could now function perfectly well without me," registering the operational maturation of the institutional movement.{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Vorilhon (Raël), *Intelligent Design: Message from the Designers* (2005) — preface remark on the movement's operational self-sufficiency" /> }}
-
-### The figure's specific role within the cumulative prophetic tradition
-
-The canon calls Raël "the **last of the line of the prophets**" (ETTMTTP-3:257). The specific position involves several distinctive features:
-
-**The Aquarian-age commissioning**. Raël's commissioning is the specific Aquarian-age commissioning, with the prophet selected for the specific cultural-temporal moment of late-twentieth-century scientific maturity.
-
-**The cumulative tradition's culmination**. Raël's mission is the culminating prophetic mission of the cumulative tradition spanning the previous ages — the various Hebrew prophets, the Buddhist tradition's principal figures, the Hellenistic and broader pre-Christian figures, Jesus, Muhammad, and the various other principal prophetic figures across world religions. The cumulative tradition prepared humanity across the previous ages for the specific Aquarian-age revelation that Raël's mission delivers.
-
-**The direct-articulation distinctiveness**. Unlike the earlier prophets, who delivered their teaching in forms substantially mediated by their cultural-religious contexts, Raël's teaching is delivered in substantially direct form — without the mythological-symbolic apparatus of the earlier traditions, without the priestly-institutional mediation of subsequent religious tradition, accessible to a scientifically mature humanity that can evaluate the content on its rational merits.
-
-**The specific cultural ordinariness**. Raël's pre-prophetic biographical features (the French motor-sports journalist with no prior religious background) are read by the corpus as deliberate features of the alliance's selection. The Aquarian-age prophet had to be drawn from cultural ordinariness rather than from established religious tradition, to ensure the message would not be received through the inherited religious frameworks of the prior ages.
-
-**The biological-parentage feature**. Raël's biological parentage by Yahweh is the specific feature distinguishing his prophetic position from earlier prophets — though earlier prophets in various cultural traditions have also been identified with semi-divine parentage (Jesus's tradition, various Hellenistic hero-traditions, various other parallel cases). The framework registers the biological-parentage feature without making it the principal content of the prophetic identification.
-
-### The institutional founder role
-
-Raël's institutional role as founder of the International Raëlian Movement is operationally distinctive. The principal features:
-
-**The Guide of Guides position**. Raël functions as the senior figure within the broader hierarchy of Raëlian Guides, with substantial operational and pastoral responsibilities across the institutional movement.
-
-**The institutional vehicle for the embassy project**. The Raëlian movement serves as the principal institutional vehicle for the embassy project, with the International Raëlian Movement, the Alliance for Extraterrestrial Diplomatic Contact, and various subsidiary organizations providing the operational infrastructure.
-
-**The cultural-public face**. Raël has served across the past five decades as the principal cultural-public face of the broader Raëlian framework, with substantial public engagement, lecturing, and interview activity providing the broader public visibility of the movement.
-
-**The continuing personal practice**. Raël continues across the present period to engage in the personal practices of the Raëlian movement (sensual meditation, the broader devotional practices, continuing engagement with the source material) as the senior practitioner and example for the broader movement.
-
-## Application across the corpus
-
-The Raël figure operates as a load-bearing entity across multiple corpus entries.
-
-### The Apocalypse entry
-
-Raël is the specific Aquarian-age prophet whose mission inaugurates the broader Apocalypse (the unveiling phase). The detailed treatment of the Apocalypse lives in the [Apocalypse](../apocalypse/) entry; the Raël entry's specific contribution is establishing the figure's specific operational role within the broader unveiling phase.
-
-### The Embassy entry
-
-Raël is the specific institutional founder responsible for the embassy project. The detailed treatment of the embassy lives in the [Embassy](../embassy/) entry; the Raël entry's specific contribution is establishing the figure's specific role as the institutional founder.
-
-### The Cosmic Competition entry
-
-Raël is the messenger through whom the canon's account of the parallel humanities (TBWTT-4:41ff) reached Earth's humanity. The detailed treatment of the Cosmic Competition lives in the [Cosmic Competition](../cosmic-competition/) entry; the Raël entry's specific contribution is establishing the figure's specific operational role.
-
-### The Cosmic Chain entry
-
-Raël is the specific Aquarian-age prophet whose mission delivers the Cosmic Chain framework to humanity. The detailed treatment lives in the [Cosmic Chain](../cosmic-chain/) entry.
-
-### The Prophet entry
-
-Raël is the principal contemporary instance of the broader prophetic-figure category. The detailed treatment of the prophetic-figure category lives in the [Prophet](../prophet/) entry; the Raël entry's specific contribution is establishing the figure's specific position as the last of the cumulative prophetic tradition.
-
-### The Age of Aquarius entry
-
-Raël is the principal prophetic figure of the Aquarian age. The detailed treatment of the Age of Aquarius lives in the [Age of Aquarius](../../timeline/age-of-aquarius/) entry; the Raël entry's specific contribution is establishing the figure's specific role within the age's broader operational developments.
-
-### The Raëlism entry
-
-Raël is the founder of the Raëlian religious-philosophical movement. The detailed treatment of Raëlism as movement and doctrine lives in the [Raëlism](../raelism/) entry; the Raël entry's specific contribution is establishing the figure as the institutional founder while leaving the broader doctrinal-institutional content to the dedicated entry.
-
-## Distinguishing from adjacent figures
-
-### Raël vs. the earlier prophets
-
-The earlier prophets (the canon names Moses, Ezekiel, Elijah, Jesus, Mohammed and Buddha; the corpus discusses others) operated within the indirect-contact framework that the alliance adopted following the Aries-age discovery. Raël operates within the broader Aquarian-age direct-contact framework — a substantially different operational context.
-
-The relationship is one of **cumulative-tradition-and-culmination**. The earlier prophets prepared humanity across the previous ages for the specific Aquarian-age revelation that Raël's mission delivers; Raël's mission is the cumulative tradition's culmination rather than a parallel addition to it.
-
-### Raël vs. the broader UFO contactee tradition
-
-The mid-20th century UFO contactee tradition (Adamski, Klarer, Meier, Andreasson, and various others) preceded Raël's mission and provides one specific cultural-religious context within which the December 13, 1973 contact occurred. The broader contactee tradition has substantial differences from the Raëlian framework — most contactees produced substantially less elaborated teaching, most did not establish substantial institutional movements, most did not produce the systematic textual corpus that Raël has produced.
-
-The relationship is one of **broader-cultural-context-and-distinctive-figure**. The contactee tradition provides the broader cultural-religious context within which the Raëlian mission operates; Raël is structurally distinctive within this broader context through the systematic teaching, the institutional development, and the specific framework's elaborated content.
-
-### Raël vs. mainstream new-religious-movement founders
-
-The various other new-religious-movement founders of the post-1960 period (L. Ron Hubbard, Sun Myung Moon, various others) operated in the same broader cultural-religious moment as Raël. The various NRM founders have substantial common features (institutional founding, doctrinal articulation, controversial reception) and substantial differences (specific doctrinal content, institutional development patterns, controversies).
-
-The relationship is one of **shared-cultural-moment-and-distinctive-content**. The various NRM founders share the broader cultural-religious moment of late-twentieth-century religious innovation; Raël is structurally distinctive through the specific extraterrestrial-contact framework, the systematic textual corpus, and the broader Aquarian-age framework.
-
-### Raël vs. the institutional Raëlian movement
-
-Raël as figure and the broader Raëlian movement as institutional entity are operationally distinct. Raël is the founder and continuing senior figure; the broader movement is the institutional vehicle that Raël founded and continues to lead but that has developed substantial operational infrastructure beyond Raël's personal involvement.
-
-The relationship is one of **founder-and-institutional-development**. The detailed treatment of the broader institutional movement lives in the [Raëlism](../raelism/) entry; the Raël entry treats the figure specifically.
-
-## Modern reinterpretations
-
-### Mainstream new-religious-movement scholarship
-
-The principal mainstream scholarly engagement with Raël has been within new-religious-movement (NRM) studies.
-
-**Susan J. Palmer**'s *Aliens Adored: Raël's UFO Religion* (Rutgers University Press, 2004) is the principal book-length scholarly treatment. Palmer's approach is sympathetic-ethnographic, drawing on extensive direct fieldwork including substantial interview material with Raël and senior Raëlian movement figures. The book treats Raël as a sincere religious figure while remaining scholarly-objective regarding the framework's specific historical claims. Palmer's broader subsequent work has continued to engage the Raëlian movement across the post-2004 period.
-
-**Massimo Introvigne** and the **Center for Studies on New Religions (CESNUR)** have produced substantial scholarly engagement with Raël across various conference papers, journal articles, and broader CESNUR institutional output. Introvigne's general approach is sympathetic-scholarly, treating Raël seriously as a religious figure while maintaining scholarly objectivity.
-
-**James R. Lewis** has edited several substantial collections engaging with the Raëlian movement, including *The Gods Have Landed: New Religions from Other Worlds* (SUNY Press, 1995) and various subsequent volumes.
-
-**George D. Chryssides** has produced scholarly engagement with the Raëlian movement within his broader work on new-religious-movements.
-
-The mainstream NRM scholarship's general position is to treat Raël as a sincere religious figure rather than as a deliberate fraud — recognizing the consistent five-decade pattern of behavior that suggests authentic religious commitment rather than deliberate construction — while not endorsing the framework's specific historical claims about the December 13, 1973 contact event.
-
-### Academic UFO-religion studies
-
-The broader academic UFO-religion studies field has produced substantial engagement with Raël.
-
-**Christopher Partridge**'s edited volume *UFO Religions* (Routledge, 2003) and his broader work on contemporary spirituality have produced substantial engagement with the Raëlian movement.
-
-**Diana G. Tumminia**'s *Alien Worlds: Social and Religious Dimensions of Extraterrestrial Contact* (Syracuse University Press, 2007) provides substantial sociological engagement with the broader UFO-religion phenomenon, including substantial Raëlian content.
-
-**Mikael Rothstein** has produced substantial engagement with the Raëlian movement within his broader work on contemporary religion in Scandinavia.
-
-**Robert S. Ellwood** and **Catherine Wessinger** have produced substantial engagement with UFO religions within their broader work on alternative-religious-movements.
-
-The academic UFO-religion studies generally treat Raël as one figure within a broader contemporary religious phenomenon, with the specific Raëlian framework being one specific articulation of the broader UFO-religion category.
-
-### Psychological-anthropological studies of contact experiences
-
-The broader psychological-anthropological literature on contact experiences provides relevant context for Raël's specific December 13, 1973 contact event.
-
-**John E. Mack**'s *Abduction: Human Encounters with Aliens* (Charles Scribner's Sons, 1994) and *Passport to the Cosmos: Human Transformation and Alien Encounters* (Crown, 1999) provided substantial Harvard-based academic engagement with contact-experience material. Mack's general approach was phenomenological-respectful — treating reported contact experiences as phenomenologically real without committing to specific ontological claims about their nature.
-
-**Various subsequent psychological and anthropological treatments** have engaged contact-experience material across multiple methodological frameworks. The principal current frameworks include skeptical-pathologizing (treating contact experiences as psychiatric phenomena like sleep paralysis, hypnopompic hallucinations, or dissociative states), neutral-phenomenological (treating contact experiences as subjective experiences whose ontological status is undecided), and sympathetic-engaged (treating contact experiences as authentic encounters with non-human intelligence).
-
-The various frameworks produce substantially different readings of Raël's specific December 13, 1973 contact event — from skeptical readings that treat the event as some specific psychological phenomenon, through neutral readings that suspend ontological judgment, to sympathetic readings that treat the event as authentic. The corpus's framework adopts the broader sympathetic reading while engaging seriously with the alternative interpretive frameworks.
-
-### Journalistic and biographical treatments
-
-Substantial journalistic engagement with Raël has produced extensive contemporary documentary record.
-
-**Mainstream French-language journalism** across *Le Monde*, *Le Figaro*, *Libération*, and various other French publications has produced substantial coverage across the 1970s-2020s period. The general orientation has been skeptical-critical, with substantial engagement with movement controversies (the 2002 Clonaid claims, the original swastika symbol, sexually-themed practices) and broader skepticism regarding the framework's historical claims.
-
-**Mainstream English-language journalism** across *The Guardian*, *The New York Times*, *The Washington Post*, *The Times* (UK), and various other publications has produced similar substantial engagement with similar general orientation.
-
-**Specialist religious-studies journalism** through publications like *Religion News Service* and various academic-adjacent venues has produced more nuanced engagement, drawing on the broader NRM scholarship's framework rather than principally on the journalistic skeptical-critical orientation.
-
-**Anti-cult organizational engagement** through the French anti-cult organizations (UNADFI, MIVILUDES) and various international anti-cult organizations has produced substantial critical-hostile material across the past several decades. The French government's engagement with the Raëlian movement has been substantially complicated by the anti-cult organizational pressure.
-
-**Sympathetic biographical treatments** have been principally produced through Raëlian-movement institutional channels and through individual sympathizers, with less mainstream-scholarly impact.
-
-**Critical biographical treatments** have included various ex-Raëlian accounts (with various levels of credibility and various specific complaints) and broader anti-cult organizational engagement.
-
-### The corpus's specific position
-
-The Wheel of Heaven corpus's position on the modern reinterpretive landscape is one of selective engagement. The corpus engages substantially with mainstream NRM scholarship for the broader institutional context, with the academic UFO-religion studies for the broader cultural context, with the psychological-anthropological literature for the broader contact-experience context, and with the journalistic-biographical material for the documentary record. The corpus's distinctive contribution is engagement with the source-material content directly rather than with the broader mediating frameworks of the various scholarly approaches — engaging with what Yahweh told Raël across the December 1973 and October 1975 contacts, what the embassy specifications imply for the Aquarian-age operational arrangements, what the broader cosmic-competition and cosmic-chain frameworks require for understanding the Aquarian-age developments. The mainstream scholarship has produced substantial engagement with the *movement* and *figure* but limited engagement with the *content* of the source-material teaching at the operational level the corpus's framework develops.
-
-## Comparative observations
-
-Within the cumulative prophetic tradition, Raël occupies a specific position that warrants comparative engagement with the principal earlier prophets and with various contemporaneous figures.
-
-### Moses (Aries-age comparable prophet)
-
-Moses occupies a structurally comparable position within the Aries-age prophetic tradition. The principal comparative features:
-
-**The age-inaugural commissioning**. Moses's commissioning at the burning bush ({% <libref book="exodus-woh" chapter={3} verse={1}> %}Exodus 3{% </libref> %}) inaugurated the Aries-age direct-contact period; Raël's commissioning at the Puy-de-Lassolas inaugurated the Aquarian-age direct-contact period. Both commissionings involved direct alliance contact with a previously unremarkable figure, with the figure's subsequent mission being the principal age-defining religious-political project.
-
-**The new-name marking**. Moses's specific name was preserved without change (though the broader Hebrew tradition has developed substantial subsequent interpretive material on the name's etymology). Raël received a new name from the alliance officer at the December 13, 1973 contact, marking the formal commissioning. The new-name marking is a recurring feature of alliance-prophet selections (Abram→Abraham, Jacob→Israel, Simon→Peter), with Raël's case continuing the pattern.
-
-**The detailed-teaching dictation**. Moses received the Mosaic Law at Sinai across an extended period of direct contact; Raël received the source-material teaching across the six-day Puy-de-Lassolas contact and the subsequent Roc Plat second contact. Both prophetic missions involved substantial detailed-teaching dictation that subsequently became foundational textual material.
-
-**The institutional-founding role**. Moses founded the broader Israelite religious-political tradition; Raël founded the International Raëlian Movement. Both founding roles involved substantial subsequent institutional development.
-
-**The specific differences**. Moses operated within the direct-contact framework that preceded the Aries-age discovery; Raël operates within the Aquarian-age direct-contact framework that follows the discovery. Moses's mission was substantially mediated by the cultural-religious context of the late Bronze Age Hebrew tradition; Raël's mission is substantially mediated by the cultural-secular context of late-twentieth-century scientific modernity.
-
-### Jesus (Piscean-age comparable prophet)
-
-Jesus occupies the structurally comparable position within the Piscean-age prophetic tradition. The principal comparative features:
-
-**The age-inaugural commissioning**. Jesus's commissioning at the Jordan baptism ({% <libref book="mark-woh" chapter={1} verse={9}> %}Mark 1:9-11{% </libref> %}) inaugurated the Piscean-age prophetic mission; Raël's commissioning inaugurated the Aquarian-age mission. Both commissionings involved alliance-direct identification of the prophet (the Jordan voice; the Puy-de-Lassolas naming).
-
-**The biological-parentage feature**. The Christian tradition's identification of Jesus as biological son of God / the divine principle has structural parallels with Raël's biological-parentage by Yahweh. The framework reads both cases as instances of the broader pattern in which alliance-age-inaugurating prophets have biological connections to senior alliance figures.
-
-**The cumulative-tradition's culminating teacher**. Jesus operated as the principal Piscean-age teacher whose teaching produced the cumulative subsequent religious tradition; Raël operates as the cumulative tradition's culminating teacher whose teaching delivers the Aquarian-age framework.
-
-**The detailed-textual-corpus production**. Jesus's teaching produced the substantial subsequent New Testament corpus through the apostolic transmission; Raël's teaching has produced the substantial Raëlian source-material corpus through Raël's direct authorship across the past five decades.
-
-**The specific differences**. Jesus's teaching was preserved through the substantially mediated apostolic transmission and subsequent ecclesiastical development; Raël's teaching is preserved through Raël's direct authorship and the substantially less-mediated subsequent transmission. Jesus's mission was substantially mediated by the cultural-religious context of first-century Hellenistic Judaism; Raël's mission is substantially mediated by the cultural-secular context of late-twentieth-century scientific modernity.
-
-### Muhammad
-
-Muhammad occupies a specific position within the broader prophetic tradition that warrants comparative engagement.
-
-**The age-late commissioning**. Muhammad's commissioning at Mount Hira (c. 610 CE) occurred within the Piscean age but at a distinctive cultural-political moment — the broader Arabian peninsula's specific cultural-religious situation provided the operational context for Muhammad's specific mission. Raël's commissioning occurred at the Aquarian-age opening.
-
-**The detailed-textual-corpus production**. Muhammad's teaching produced the Qur'anic corpus through substantially direct transmission (the Qur'an being substantially preserved as direct transmission of the angelic revelations). Raël's teaching has produced the Raëlian source-material corpus through similarly direct authorship.
-
-**The institutional-founding role**. Muhammad founded the Islamic religious-political tradition; Raël founded the International Raëlian Movement.
-
-### Joseph Smith (Latter-day Saints comparable)
-
-Joseph Smith (1805-1844) occupies a specific position within the broader prophetic-founder tradition that warrants comparative engagement.
-
-**The 19th-century age-late setting**. Smith's reported angelic visitations of the 1820s and the subsequent Book of Mormon translation work occurred within the Piscean age's closing centuries — a cultural-religious moment broadly preparatory for the Aquarian-age opening. Raël's commissioning occurred at the Aquarian-age opening.
-
-**The detailed-textual-corpus production**. Smith's mission produced the Book of Mormon and the broader LDS canonical scripture; Raël's mission has produced the Raëlian source-material corpus.
-
-**The institutional-founding role**. Smith founded the Church of Jesus Christ of Latter-day Saints and the broader Mormon religious tradition; Raël founded the International Raëlian Movement.
-
-**The new-religious-movement scholarly category**. Both Smith and Raël occupy the new-religious-movement scholarly category — figures who founded religious traditions outside the principal mainstream traditions of their respective historical moments.
-
-### Modern channeling/contactee figures
-
-The broader 20th-century channeling/contactee tradition provides the immediate cultural-religious context within which Raël's mission operates. The principal figures:
-
-**George Adamski** (1891-1965) is the principal early UFO-contactee figure, with reported contacts beginning in 1952 and substantial subsequent literary output (*Flying Saucers Have Landed*, 1953; *Inside the Space Ships*, 1955; others). Adamski's specific framework involved alleged contacts with Venusian, Martian, and Saturnian figures, with substantial subsequent debunking but continuing influence on the broader contactee tradition.
-
-**Elizabeth Klarer** (1910-1994) was a South African contactee with reported contacts beginning in 1956 and substantial subsequent autobiographical material (*Beyond the Light Barrier*, 1980).
-
-**Billy Meier** (Eduard Albert Meier, b. 1937) is a Swiss contactee with reported contacts beginning in 1975 (close in time to Raël's principal contacts). Meier's specific framework involves alleged contacts with Pleiadian and broader extraterrestrial figures, with substantial subsequent literary output and continuing controversy.
-
-**Betty Andreasson** (b. 1937) is a US contactee whose reported abduction experience beginning 1967 became the principal subject of Raymond E. Fowler's investigative work (*The Andreasson Affair*, 1979; subsequent volumes), producing substantial subsequent engagement.
-
-**Various other contactees** have produced substantial parallel material across the post-1947 period, with the broader contactee tradition providing the immediate cultural-religious context for Raël's specific mission.
-
-The framework reads the broader contactee tradition as the immediate cultural-religious context within which Raël's mission operates, with Raël being structurally distinctive within this broader context through the systematic teaching, the institutional development, the specific framework's elaborated content, and the broader connection to the cumulative prophetic tradition that the corpus identifies. The various contactees produced substantially less elaborated teaching, did not establish substantial institutional movements with comparable scope, and did not produce the systematic textual corpus that Raël has produced.
-
-### The convergence
-
-The corpus's working position on the comparative-prophetic question is that Raël's specific position within the cumulative prophetic tradition has substantial structural parallels to the earlier age-inaugural prophets (Moses, Jesus) while being distinctively shaped by the specific Aquarian-age operational requirements (direct-articulation rather than mythologically-mediated teaching, cultural-mainstream rather than traditionally-religious figure, institutional-founding within secular rather than religious-traditional context). The broader UFO-contactee tradition provides the immediate cultural-religious context within which Raël's mission operates, with Raël being distinctively positioned within this context through the systematic content and institutional development.
-
-The mainstream scholarly explanation — which generally treats Raël as one figure within a broader new-religious-movement and UFO-religion phenomenon, with the various phenomena explained through standard religious-studies methodologies — captures substantial features of the broader institutional and cultural context but does not engage the specific operational content of the source-material teaching at the level the corpus's framework develops. The framework's specific reading is that Raël's mission is structurally consistent with the broader cumulative prophetic tradition. The December 13, 1973 contact is carried as a report: the report and its publication history are documented fact, and the framework builds on it as a report; whether the encounter occurred is the question the [Elohim](../elohim/) hypothesis and its evidence discipline address, not something the movement's later history can settle.
-
-## See also
-
-- [Raëlism](../raelism/)
-- [Yahweh](../yahweh/)
-- [Elohim](../elohim/)
-- [The Alliance](../the-alliance/)
-- [Council of the Eternals](../council-of-the-eternals/)
-- [Embassy](../embassy/)
-- [Apocalypse](../apocalypse/)
-- [Cosmic Competition](../cosmic-competition/)
-- [Cosmic Chain](../cosmic-chain/)
-- [Doubled Signature](../doubled-signature/)
-- [Prophet](../prophet/)
-- [Jesus](../jesus/)
-- [Moses](../moses/)
-- [Muhammad](../muhammad/)
-- [Age of Aquarius](../../timeline/age-of-aquarius/)
-- [Age of Pisces](../../timeline/age-of-pisces/)
-- [Jean Sendy](../jean-sendy/)
-- [Mauro Biglino](../mauro-biglino/)
-- [Paul Anthony Wallis](../paul-wallis/)
-
-## References
-
-Vorilhon, Claude (Raël). *Le Livre qui dit la vérité*. Éditions du Message, 1974. English: *The Book Which Tells the Truth* (collected in *Message from the Designers*).
-
-Vorilhon, Claude (Raël). *Les Extra-Terrestres m'ont emmené sur leur planète*. Éditions du Message, 1975/76. English: *Extra-Terrestrials Took Me to Their Planet*.
-
-Vorilhon, Claude (Raël). *Accueillir les Extra-terrestres*. Éditions du Message, 1979. English: *Let's Welcome the Extra-terrestrials*.
-
-Vorilhon, Claude (Raël). *La Géniocratie*. Éditions du Message, 1978. English: *Geniocracy: Government of the People, for the People, by the Geniuses*.
-
-Vorilhon, Claude (Raël). *La Méditation Sensuelle*. Éditions du Message, 1980. English: *Sensual Meditation*.
-
-Vorilhon, Claude (Raël). *Oui au clonage humain*. Éditions du Message, 2000. English: *Yes to Human Cloning: Eternal Life Thanks to Science*.
-
-Vorilhon, Claude (Raël). *Le Maitreya*. Éditions du Message. English: *The Maitreya*.
-
-Vorilhon, Claude (Raël). *Message from the Designers*. Tagman Press, 2005. English-language consolidated edition of the principal three source-material volumes plus extensive additional material.
-
-International Raëlian Movement. Various official communications, magazines (*Apocalypse*), e-newsletters (*Contact*), and institutional materials across the 1976-present period.
-
-Palmer, Susan J. *Aliens Adored: Raël's UFO Religion*. Rutgers University Press, 2004.
-
-Palmer, Susan J. Various subsequent journal articles and book chapters on the Raëlian movement, 2004-present.
-
-Introvigne, Massimo. Various scholarly engagements with the Raëlian movement through CESNUR (Center for Studies on New Religions), 1990s-present.
-
-Lewis, James R., ed. *The Gods Have Landed: New Religions from Other Worlds*. SUNY Press, 1995.
-
-Lewis, James R., ed. *Encyclopedic Sourcebook of UFO Religions*. Prometheus Books, 2003.
-
-Partridge, Christopher, ed. *UFO Religions*. Routledge, 2003.
-
-Partridge, Christopher. *The Re-Enchantment of the West*. 2 vols. T&T Clark, 2004-2005.
-
-Tumminia, Diana G. *Alien Worlds: Social and Religious Dimensions of Extraterrestrial Contact*. Syracuse University Press, 2007.
-
-Chryssides, George D. "Unrecognized Charisma? A Study and Comparison of Four Charismatic Leaders: Charles Taze Russell, Joseph Smith, L. Ron Hubbard and Swami Prabhupada." Paper, CESNUR, 2003.
-
-Rothstein, Mikael. "Hagiography and Text in the Raëlian Movement." In *UFO Religions*, ed. Christopher Partridge. Routledge, 2003.
-
-Mack, John E. *Abduction: Human Encounters with Aliens*. Charles Scribner's Sons, 1994.
-
-Mack, John E. *Passport to the Cosmos: Human Transformation and Alien Encounters*. Crown, 1999.
-
-Adamski, George. *Flying Saucers Have Landed*. British Book Centre, 1953.
-
-Adamski, George. *Inside the Space Ships*. Abelard-Schuman, 1955.
-
-Klarer, Elizabeth. *Beyond the Light Barrier*. Howard Timmins, 1980.
-
-Meier, Eduard Albert. *Contact Notes*. Various volumes, FIGU.
-
-Fowler, Raymond E. *The Andreasson Affair*. Prentice-Hall, 1979.
-
-Curran, Douglas. *In Advance of the Landing: Folk Concepts of Outer Space*. Abbeville Press, 1985.
-
-Sendy, Jean. *Ces dieux qui firent le ciel et la terre*. Robert Laffont, 1969.
-
-Sendy, Jean. *L'ère du Verseau*. Robert Laffont, 1970.
-
-Biglino, Mauro, and Giorgio Cattaneo. *The Naked Bible: The Truth About the Most Famous Book in History*. Uno, 2022.
-
-Wallis, Paul Anthony. *The Eden Conspiracy*. 6th Books, 2024.
-
-International Raëlian Movement. <https://www.rael.org>
-
-Embassy for the Elohim. <https://elohimembassy.org>
-
-Clonaid. <https://www.clonaid.com>
-
-"Raëlism." *Encyclopaedia Britannica*. <https://www.britannica.com/topic/Raelism>
-
-"Raël." *Wikipedia*. <https://en.wikipedia.org/wiki/Ra%C3%ABl>
+The Messages call him “the last of the prophets before the Judgement” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={121}> %}*Extraterrestrials Took Me to Their Planet* 2:121{% </libref> %}) and tie his choice to his birth in 1946 ({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={47}> %}*The Book Which Tells the Truth* 1:47{% </libref> %}), the year from which the site dates the Age of Aquarius.
+“The Keys” tells the Buddhist that his writings “indicate that the new Buddha must be born in the West” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={228}> %}3:228{% </libref> %}).
+{% <claim type="inferred" id="woh-claim-0078"> %}The site takes that clause, read with the paragraphs around it and with 3:257, as pointing at Raël.{% </claim> %}
+The Pāli discourse on the next Buddha sets his coming in the age when Varanasi is renamed Ketumatī, and says nothing of the West.{{ <cite id="digha-nikaya-26-sujato" text="[15]" title="Dīgha Nikāya 26, sections 23–25" /> }}
+His Buddhist title belongs to his later career.
