@@ -1,7 +1,7 @@
 +++
 title = "Chronology"
 slug = "chronology"
-description = "Chronology — the corpus's cosmic timeline of twelve precessional ages making up the Great Year. The full entry lives at World Age."
+description = "The Wheel of Heaven chronology divides time into twelve world ages of 2,160 years each, set by the precession of the equinoxes. See the entry World Age."
 template = "wiki-page.html"
 toc = true
 
@@ -11,5 +11,5 @@ category = "Cosmic Chronology"
 claim_type = "inferred"
 core_claim_ids = ["woh-claim-0003"]
 core_versions = { woh-claim-0003 = "0.2.0" }
-editorial_pass = "2026-05"
+editorial_pass = "2026-12"
 +++

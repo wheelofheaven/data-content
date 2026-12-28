@@ -1,7 +1,7 @@
 +++
 title = "Elohimian War"
 slug = "elohimian-space-wars"
-description = "Elohimian space wars — the post-flood armed conflict between Yahweh's faction and the exiled creators. The corpus entry consolidates this under Theomachy."
+description = "The Elohimian War is a name for the conflict among the Elohim in the Raëlian books, set beside the wars of gods in other traditions. See the entry Theomachy."
 template = "wiki-page.html"
 toc = true
 
@@ -13,5 +13,5 @@ timeline = ["gemini"]
 claim_type = "inferred"
 core_claim_ids = ["woh-claim-0008"]
 core_versions = { woh-claim-0008 = "0.1.0" }
-editorial_pass = "2026-05"
+editorial_pass = "2026-12"
 +++

@@ -1,7 +1,7 @@
 +++
 title = "Cosmic evolution"
 slug = "cosmic-evolution"
-description = "Cosmic evolution — the iterative-creation framing where advanced civilizations seed life across the universe. The full entry is at Cosmic Chain."
+description = "Cosmic evolution is a name for the idea that life passes from world to world, as created people become creators in their turn. See the entry Cosmic Chain."
 template = "wiki-page.html"
 toc = true
 
@@ -9,5 +9,5 @@ toc = true
 redirect_to = { title = "Cosmic Chain", path = "/wiki/cosmic-chain/" }
 category = "Science & Technology"
 claim_type = "direct"
-editorial_pass = "2026-05"
+editorial_pass = "2026-12"
 +++

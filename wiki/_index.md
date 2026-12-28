@@ -1,17 +1,17 @@
 +++
 title = "Encyclopedia"
-description = "Terms, figures, places, and concepts at the heart of the Wheel of Heaven hypothesis — brief definitions with sourcing and links to related material."
+description = "An encyclopedia of the texts, figures, places, ideas and discoveries behind the Wheel of Heaven timeline, with quotations, sources and links to the library."
 template = "wiki-section.html"
 sort_by = "title"
 generate_feeds = true
 
 [extra]
 claim_type = "direct"
-editorial_pass = "2026-05"
+editorial_pass = "2026-12"
 +++
 
 # Encyclopedia
 
-Brief, sourced entries for the terms, figures, places, and concepts that recur across the Wheel of Heaven corpus — Elohim, Yahweh, the Council, the precessional ages, the source texts the project reads from, and the comparative material the canon is read alongside.
+Articles on the texts, figures, places, ideas and discoveries that the Wheel of Heaven [timeline](/timeline/) draws on: the Bible and its versions, the myths of Mesopotamia, Greece and India, the history of astronomy, the life sciences, the Raëlian books, and the authors who have read ancient texts as history.
 
-Each entry carries a small badge labeling its main claim as **direct** (explicit in a primary source), **inferred** (reasonable reading of a source), or **speculative** (interpretive synthesis beyond what any single source states). Use the search and category filters to find what you need, or follow internal links from the timeline and library entries.
+Each article introduces its subject to a general reader and gives its sources. A section near the end, "In Wheel of Heaven", says what the Raëlian books tell about the subject and how the site reads it. Some statements carry a label, **direct**, **framework**, **inferred** or **speculative**, which shows what they rest on; the [method page](/method/) explains the four labels.

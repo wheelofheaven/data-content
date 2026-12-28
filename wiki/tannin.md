@@ -1,7 +1,7 @@
 +++
 title = "Tannin"
 slug = "tannin"
-description = "Tannin (תַּנִּין) — the Hebrew Bible's word for the serpent-dragon-monster class, named in Genesis 1:21. The corpus treats it under Dragons."
+description = "Tannin (Hebrew תַּנִּין) is the Hebrew Bible's word for a great sea creature, a serpent or a dragon, first used in Genesis 1:21. See the entry Dragons."
 template = "wiki-page.html"
 toc = true
 
@@ -13,5 +13,5 @@ timeline = ["virgo", "gemini"]
 claim_type = "inferred"
 core_claim_ids = ["woh-claim-0022"]
 core_versions = { woh-claim-0022 = "0.1.0" }
-editorial_pass = "2026-05"
+editorial_pass = "2026-12"
 +++

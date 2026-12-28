@@ -1,7 +1,7 @@
 +++
 title = "Confusion of tongues"
 slug = "confusion-of-tongues"
-description = "Confusion of tongues — the post-flood dispersion-of-languages event narrated in Genesis 11. In the corpus the full entry consolidates this under Babel."
+description = "The confusion of tongues is the event in Genesis 11 in which the one language of humankind becomes many and its speakers are scattered. See the entry Babel."
 template = "wiki-page.html"
 toc = true
 
@@ -14,5 +14,5 @@ timeline = ["gemini"]
 claim_type = "inferred"
 core_claim_ids = ["woh-claim-0017"]
 core_versions = { woh-claim-0017 = "0.1.0" }
-editorial_pass = "2026-05"
+editorial_pass = "2026-12"
 +++

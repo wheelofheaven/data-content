@@ -1,7 +1,7 @@
 +++
 title = "Adamite struggle"
 slug = "adamite-struggle"
-description = "Adamite struggle — the Adamite community's journey to autonomy under the Serpent faction's influence. The corpus entry treats this under Antediluvian."
+description = "The Adamites are the first human beings and their descendants. Their history between the garden of Eden and the Flood is covered in the entry Antediluvian."
 template = "wiki-page.html"
 toc = true
 
@@ -12,5 +12,5 @@ timeline = ["cancer", "gemini", "taurus"]
 claim_type = "inferred"
 core_claim_ids = ["woh-claim-0019"]
 core_versions = { woh-claim-0019 = "0.1.0" }
-editorial_pass = "2026-05"
+editorial_pass = "2026-12"
 +++

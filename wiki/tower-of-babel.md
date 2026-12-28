@@ -1,7 +1,7 @@
 +++
 title = "Tower of Babel"
 slug = "tower-of-babel"
-description = "Tower of Babel (Hebrew Mīgdal Bāḇel) — the post-flood collaborative spacecraft project narrated in Genesis 11. The corpus entry treats it under Babel."
+description = "The Tower of Babel is the tower in Genesis 11 that people of one language begin, with its top in the sky, before they are scattered. See the entry Babel."
 template = "wiki-page.html"
 toc = true
 
@@ -14,5 +14,5 @@ timeline = ["gemini"]
 claim_type = "inferred"
 core_claim_ids = ["woh-claim-0017"]
 core_versions = { woh-claim-0017 = "0.1.0" }
-editorial_pass = "2026-05"
+editorial_pass = "2026-12"
 +++
