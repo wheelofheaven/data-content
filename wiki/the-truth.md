@@ -6,7 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
-keywords = ["The Truth", "*La Vérité* (French)", "Elohim", "Raël"]
+keywords = ["The Truth", "La Vérité (French)", "Elohim", "Raël"]
 category = "Theology & Traditions"
 entry_type = "concept"
 claim_type = "direct"

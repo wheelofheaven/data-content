@@ -6,7 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
-keywords = ["Religion", "*Religio* (Latin)", "comparative religion", "religious studies", "etymology"]
+keywords = ["Religion", "Religio (Latin)", "comparative religion", "religious studies", "etymology"]
 same_as = ["https://www.wikidata.org/wiki/Q9174", "https://en.wikipedia.org/wiki/Religion", "https://www.britannica.com/topic/religion", "https://plato.stanford.edu/entries/concept-religion/"]
 category = "Theology & Traditions"
 entry_type = "concept"
