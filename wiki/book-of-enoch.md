@@ -12,7 +12,7 @@ entry_type = "text"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0012"]
 core_versions = { woh-claim-0012 = "0.1.0" }
-editorial_pass = "2026-05"
+editorial_pass = "2026-12"
 timeline = ["multi-age"]
 summary = "The Book of Enoch, or 1 Enoch, is a collection of five Jewish works written in the name of the patriarch Enoch between about the third century BCE and the first century CE. It tells of the Watchers who came down to human women, of Enoch's journeys through heaven and earth, of a year of 364 days, and of the coming judgment. Aramaic fragments were found at Qumran and parts survive in Greek, but the whole is preserved only in Ge'ez, in Ethiopia, where it is Scripture."
 alternative_names = ["1 Enoch", "Ethiopic Enoch", "Maṣḥafa Hēnok (Ge'ez)"]

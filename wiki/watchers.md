@@ -12,7 +12,7 @@ entry_type = "concept"
 claim_type = "framework"
 core_claim_ids = ["woh-claim-0012"]
 core_versions = { woh-claim-0012 = "0.1.0" }
-editorial_pass = "2026-05"
+editorial_pass = "2026-12"
 timeline = ["leo", "cancer"]
 summary = "The Watchers (Aramaic ʿirin, 'wakeful ones') are heavenly beings in ancient Jewish literature. In the Book of Daniel they announce the decrees of heaven. In the Book of the Watchers, the first part of 1 Enoch, two hundred of them come down on Mount Hermon, take human wives, father giants and teach humanity forbidden knowledge, for which they are bound until the last judgment. The story was widely known in early Judaism and Christianity before most teachers rejected it."
 tldr = "Heavenly beings of ancient Jewish texts who came down, married human women and taught forbidden arts: the fathers of the giants, and distinct from them."

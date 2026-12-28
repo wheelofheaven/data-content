@@ -12,7 +12,7 @@ entry_type = "text"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0005", "woh-claim-0004"]
 core_versions = { woh-claim-0005 = "0.2.0", woh-claim-0004 = "0.2.0" }
-editorial_pass = "2026-05"
+editorial_pass = "2026-12"
 timeline = ["multi-age"]
 summary = "The Kumarbi Cycle is the modern name for a group of songs of Hurrian origin, preserved in Hittite on clay tablets from Hattusa of the 14th and 13th centuries BCE. They tell how kingship in heaven passed from Alalu to Anu to Kumarbi, and how Kumarbi raised one rival after another against his successor, the Storm-god: the boy Silver, the serpent Hedammu and the stone Ullikummi. They are the closest known relatives of Hesiod's Theogony."
 alternative_names = ["Kumarbi myths", "Kingship in Heaven", "Song of Kumarbi", "Cycle of Teshub"]

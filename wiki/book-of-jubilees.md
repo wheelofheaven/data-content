@@ -12,7 +12,7 @@ entry_type = "text"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0012"]
 core_versions = { woh-claim-0012 = "0.1.0" }
-editorial_pass = "2026-05"
+editorial_pass = "2026-12"
 timeline = ["multi-age"]
 summary = "The Book of Jubilees is a Jewish work of the second century BCE, written in Hebrew and preserved whole only in Ge'ez. An angel dictates to Moses on Sinai the history of the world from creation to the Exodus, divided into weeks of seven years and jubilees of forty-nine, with a year of 364 days. It enlarges Genesis with the Watchers, Enoch the scribe, the demon chief Mastema and laws written on heavenly tablets."
 alternative_names = ["Jubilees", "Mashafa Kufale (Ge'ez)", "Little Genesis", "Leptē Genesis (Greek)", "ספר היובלים (Hebrew)"]

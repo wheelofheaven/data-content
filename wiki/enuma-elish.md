@@ -12,7 +12,7 @@ entry_type = "text"
 claim_type = "framework"
 core_claim_ids = ["woh-claim-0002"]
 core_versions = { woh-claim-0002 = "0.1.0" }
-editorial_pass = "2026-05"
+editorial_pass = "2026-12"
 summary = "Enūma eliš is a Babylonian poem in seven tablets, probably composed in the late second millennium BCE. It tells how the god Marduk defeated Tiamat, the sea, made heaven and earth from her body, had humankind created to work for the gods, and was made their king. It was recited to Marduk at the New Year festival in Babylon. Since its rediscovery in the nineteenth century it has been compared with the creation story in Genesis 1."
 tldr = "The Babylonian poem of how Marduk defeated the sea, made the world and became king of the gods."
 keywords = ["Enuma Elish", "Enūma eliš", "Marduk", "Tiamat", "Apsu", "Qingu", "Babylonian creation epic", "Babylon", "Anunnaki", "creation"]

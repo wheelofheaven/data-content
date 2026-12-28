@@ -11,7 +11,7 @@ entry_type = "concept"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0029"]
 core_versions = { woh-claim-0029 = "0.1.0" }
-editorial_pass = "2026-05"
+editorial_pass = "2026-12"
 timeline = ["multi-age"]
 summary = "The heavenly tablets are a written record in heaven, best known from the Book of Jubilees and 1 Enoch. They hold laws older than Moses, a calendar, the course of history and an account of what each person does. The idea has a long Near Eastern background in the Mesopotamian tablet of destinies and tablets of life and deeds, and a long afterlife in the Jewish New Year, the Book of Life in Revelation and the preserved tablet of the Qur'an."
 alternative_names = ["Tablets of heaven", "Sellata samay (Ge'ez)", "Luhot ha-shamayim (Hebrew)"]

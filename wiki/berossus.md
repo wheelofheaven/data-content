@@ -12,7 +12,7 @@ entry_type = "text"
 claim_type = "framework"
 core_claim_ids = ["woh-claim-0010"]
 core_versions = { woh-claim-0010 = "0.2.0" }
-editorial_pass = "2026-05"
+editorial_pass = "2026-12"
 summary = "Berossus was a priest of Bel in Babylon who wrote a history of his country in Greek in the early third century BCE. The work, called the Babyloniaca, is lost. Excerpts in later writers preserve its account of Oannes, the being from the sea who taught humankind the arts, of the creation, of ten kings before the flood and of the flood itself. For almost two thousand years these excerpts were the best source for what the Babylonians had believed."
 tldr = "The Babylonian priest whose lost Greek history kept the story of Oannes, the ten kings and the flood alive until cuneiform could be read again."
 keywords = ["Berossus", "Berossos", "Babyloniaca", "Oannes", "Xisouthros", "apkallu", "flood", "Babylon", "antediluvian kings"]
