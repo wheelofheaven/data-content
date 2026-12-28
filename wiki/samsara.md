@@ -1,431 +1,243 @@
 +++
 title = "Saṃsāra"
 slug = "samsara"
-description = "Saṃsāra (Sanskrit संसार, 'wandering through, flowing on') is the cycle of birth, death, and rebirth shared, in differing forms, across the Hindu, Buddhist, Jain, and Sikh traditions. In the Wheel of Heaven framework it is reread collectively: in Vorilhon's *Extra-Terrestrials Took Me to Their Planet* (1975), Yahweh takes the Buddhist account of saṃsāra as a description not of the individual soul but of humanity as a whole — a civilization rising to scientific maturity and then either escaping the cycle into a Golden Age of science in the people's service or falling back into it, restarting from a primitive state. The source calls this 'natural selection at the cosmic level for species capable of leaving their planet,' and the corpus reads the Great Flood as a paradigmatic instance of the restart."
+description = "Saṃsāra is the cycle of birth, death and rebirth taught in Hinduism, Buddhism, Jainism and Sikhism, driven by karma and ended only by release or liberation."
 template = "wiki-page.html"
 toc = true
 
 [extra]
 same_as = ["https://www.wikidata.org/wiki/Q173324", "https://en.wikipedia.org/wiki/Sa%E1%B9%83s%C4%81ra", "https://www.britannica.com/topic/samsara"]
 category = "Cosmic Chronology"
-editorial_pass = "2026-07"
 entry_type = "concept"
-claim_type = "framework"
+claim_type = "direct"
 core_claim_ids = ["woh-claim-0048"]
 core_versions = { woh-claim-0048 = "0.2.0" }
-alternative_names = ["Saṃsāra (Sanskrit संसार, Pali saṃsāra)", "the Wheel of Life (Bhavacakra)", "the cycle of birth, death, and rebirth", "the cycle of reincarnation", "cyclic existence", "the cycle (Vorilhon source designation)"]
-timeline = ["multi-age"]
+editorial_pass = "2026-12"
+timeline = ["aries"]
+summary = "Saṃsāra is the cycle of birth, death and rebirth in the religions of India. Hindus, Buddhists, Jains and Sikhs agree that deeds, or karma, shape the next life and that release from the cycle is possible, but they disagree about what is reborn and how release is won. The oldest clear accounts are in the early Upanishads, and scholars disagree about where the idea began."
+alternative_names = ["संसार", "Cycle of rebirth", "Transmigration", "Reincarnation"]
 see_also = [
-    { title = "Macrobiology", path = "wiki/macrobiology", description = "The biology of humanity-as-organism, for which saṃsāra is the failure mode — the transition that miscarries before it completes." },
-    { title = "Swastika", path = "wiki/swastika", description = "The cycle-symbol the corpus reads as preserving the saṃsāra pattern." },
-    { title = "Golden Age", path = "wiki/golden-age", description = "The corpus rereading of Buddhist awakening as escape from the civilizational cycle." },
-    { title = "Cosmic Competition", path = "wiki/cosmic-competition", description = "The cosmic-level selection that sorts species escaping versus falling back into the cycle." },
-    { title = "Apocalypse", path = "wiki/apocalypse", description = "The Aquarian-age threshold at which humanity faces the cycle-escape choice." },
-    { title = "Cosmic Chain", path = "wiki/cosmic-chain", description = "The nested creation lineage within which the civilizational cycle recurs." },
-    { title = "Four Levels", path = "wiki/four-levels", description = "The scale hierarchy across which the cyclical pattern is read to operate." },
-    { title = "Great Flood", path = "wiki/great-flood", description = "The Age of Gemini cataclysm the corpus reads as a paradigmatic cycle-restart — an advanced civilization thrown back to a primitive state." },
-    { title = "Lucifer", path = "wiki/lucifer", description = "The exiled, pro-human creator faction whose ark operation preserved a remnant through the flood restart." },
-    { title = "The Mill That Grinds the Ages", path = "articles/the-mill-that-grinds-the-ages", description = "The precessional wheel behind the cycle — the mill that grinds the ages, and the swastika the canon reads as its sign." },
-    { title = "The Shape of Humanity", path = "articles/the-shape-of-humanity", description = "The Explainer reading the civilizational cycle as the failure mode of a planetary organism that can miscarry before it is born." },
+    { title = "Buddha", path = "/wiki/buddha/", description = "Siddhārtha Gautama, who taught a way out of the round of rebirth." },
+    { title = "World Age", path = "/wiki/world-age/", description = "The long periods, among them the Indian yugas and kalpas, into which traditions divide time." },
+    { title = "Kabbalah", path = "/wiki/kabbalah/", description = "The Jewish mystical tradition that teaches gilgul, the transmigration of souls." },
+    { title = "Swastika", path = "/wiki/swastika/", description = "An ancient sign used in Buddhism, Hinduism and Jainism." },
+    { title = "Golden Age", path = "/wiki/golden-age/", description = "The happy first age of myth, and the name for a better time to come." },
+    { title = "Macrobiology", path = "/wiki/macrobiology/", description = "The idea of humanity as a single developing organism." },
+    { title = "The Shape of Humanity", path = "/articles/the-shape-of-humanity/", description = "An article on humanity as one organism, with a section on saṃsāra." },
+]
+references = [
+    { title = "The Hymns of the Rigveda, Book 10", author = "Ralph T. H. Griffith (trans.)", date = "1896", url = "/library/rig-veda-book-10/", locator = "hymn 16", note = "Public-domain translation, read in the library." },
+    { title = "The Thirteen Principal Upanishads", author = "Robert Ernest Hume (trans.)", date = "1921", locator = "pp. 140–141, 232–234, 351–352", url = "https://archive.org/details/thirteenprincipa028442mbp", note = "Read directly in the scanned text." },
+    { title = "Saṃsāra, in Encyclopedia of Religion", author = "Brian K. Smith", date = "1987", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/samsara", note = "Read directly in the online reprint." },
+    { title = "Upaniṣads, in Internet Encyclopedia of Philosophy", author = "Brian Black", url = "https://iep.utm.edu/upanisad/", note = "Read directly, for the dates, which follow Patrick Olivelle." },
+    { title = "A Sanskrit-English Dictionary", author = "Monier Monier-Williams", date = "1899", locator = "p. 1119, saṃsāra", url = "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=saMsAra&input=slp1&output=iast", note = "Read directly in the Cologne digital edition." },
+    { title = "Karma and Rebirth in Hinduism", author = "Swami Medhananda", date = "2025", url = "https://www.cambridge.org/core/product/93C67F86CB4CA592A37E8BBD96F18018/core-reader", note = "Read in the open-access version. The author defends the doctrine against its critics. Tull, Krishan, Kaufman, Stevenson and Edwards are cited through it." },
+    { title = "The Bhagavadgîtâ, with the Sanatsugâtîya and the Anugîtâ (Sacred Books of the East 8)", author = "Kâshinâth Trimbak Telang (trans.)", date = "1882", locator = "2.22", url = "https://archive.org/details/bhagavadgtwi00tela", note = "Read directly in the scanned text." },
+    { title = "Linked Discourses (Saṃyutta Nikāya)", author = "Bhikkhu Sujato (trans.)", date = "2018", locator = "SN 15.3; 56.11", url = "https://suttacentral.net/sn15.3/en/sujato", note = "Read directly." },
+    { title = "Middle Discourses (Majjhima Nikāya)", author = "Bhikkhu Sujato (trans.)", date = "2018", locator = "MN 38", url = "https://suttacentral.net/mn38/en/sujato", note = "Read directly." },
+    { title = "The Questions of King Milinda, part 1 (Sacred Books of the East 35)", author = "T. W. Rhys Davids (trans.)", date = "1890", locator = "pp. 64, 111", url = "https://archive.org/details/questionsofkingm01davi", note = "Read directly in the scanned text." },
+    { title = "What's in a Symbol? Bhavacakra, in Tricycle", author = "Jeff Watt", date = "2022", url = "https://tricycle.org/magazine/bhavacakra-wheel-of-life/", note = "Read directly." },
+    { title = "Nirvāṇa, in Encyclopedia of Religion", author = "Thomas P. Kasulis", date = "1987", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/nirvana", note = "Read directly in the online reprint." },
+    { title = "Tibetan Book of the Dead, in Macmillan Encyclopedia of Death and Dying", date = "2003", url = "https://www.encyclopedia.com/social-sciences/encyclopedias-almanacs-transcripts-and-maps/tibetan-book-dead", note = "Read directly in the online reprint." },
+    { title = "Jainism, in Encyclopedia of Religion", author = "Paul Dundas", date = "2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/jainism", note = "Read directly in the online reprint." },
+    { title = "Gaina Sûtras, part 2 (Sacred Books of the East 45)", author = "Hermann Jacobi (trans.)", date = "1895", locator = "Uttarâdhyayana 3.1–7; 23.73", url = "https://archive.org/details/gainastras02jaco", note = "Read directly in the scanned text." },
+    { title = "The Sikh Religion, volumes 1 and 3", author = "Max Arthur Macauliffe", date = "1909", locator = "vol. 1, pp. 197–198; vol. 3, pp. 64, 131–132", url = "https://archive.org/details/in.ernet.dli.2015.214766", note = "Read directly in the scanned text." },
+    { title = "Pythagoras, in Stanford Encyclopedia of Philosophy", author = "Carl Huffman", locator = "section 4.1", url = "https://plato.stanford.edu/entries/pythagoras/", note = "Read directly." },
+    { title = "Transmigration, in Encyclopedia of Religion", author = "R. J. Zwi Werblowsky and Jan N. Bremmer", date = "2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/transmigration", note = "Read directly in the online reprint." },
+    { title = "Imagining Karma: Ethical Transformation in Amerindian, Buddhist, and Greek Rebirth", author = "Gananath Obeyesekere", date = "2002", url = "https://www.ucpress.edu/books/imagining-karma/paper", note = "Known from the publisher's summary and from N. J. Allen's review for H-Buddhism, October 2003." },
+    { title = "The Ṛgveda, ‘small scale’ societies and rebirth eschatology", author = "Joanna Jurewicz", url = "https://ocbs.org/the-rigveda-small-scale-societies-and-rebirth-eschatology/", note = "Read directly at the Oxford Centre for Buddhist Studies." },
+    { title = "Review of Johannes Bronkhorst, Greater Magadha: Studies in the Culture of Early India (2007), H-Buddhism", author = "Alexander Wynne", date = "2011", url = "https://www.h-net.org/reviews/showrev.php?id=31537", note = "Read directly. Bronkhorst's book is cited through this review and through Medhananda." },
+    { title = "Rebirth in Early Buddhism and Current Research", author = "Bhikkhu Anālayo", date = "2018", locator = "pp. 57–59", url = "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/rebirthearlybuddhism.pdf", note = "Read in the open-access version. Batchelor and Edwards are cited through it." },
+    { title = "Buddha, in Stanford Encyclopedia of Philosophy", author = "Mark Siderits", locator = "section 4", url = "https://plato.stanford.edu/entries/buddha/", note = "Read directly." },
+    { title = "Religion in India: Tolerance and Segregation, chapter on religious beliefs", author = "Pew Research Center", date = "2021", url = "https://www.pewresearch.org/religion/2021/06/29/religious-beliefs-2/", note = "Read directly." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "2:24–25; 2:30; 2:99; 3:214", note = "Chapter 2 is dictated. Raël presents chapter 3, “The Keys”, as dictated too." },
+    { title = "Numbered Discourses (Aṅguttara Nikāya)", author = "Bhikkhu Sujato (trans.)", date = "2018", locator = "AN 6.63", url = "https://suttacentral.net/an6.63/en/sujato", note = "Read directly." },
+    { title = "Karma, the Doctrine of, in The Encyclopaedia of Sikhism", author = "K. R. Srinivasa Iyengar", url = "https://eos.learnpunjabi.org/KARMA%20THE%20DOCTRINE%20OF.html", note = "Read directly in the online edition of Punjabi University, Patiala." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Cosmological-cyclical concept; the pattern of civilizational rise and fall the corpus reads as the cosmic reality preserved in the Indian traditions' saṃsāra"],
-    ["sanskrit", "संसार (saṃsāra, 'wandering through, flowing on')"],
-    ["principal_source", "*Extra-Terrestrials Took Me to Their Planet* (Vorilhon, 1975), 'The Second Encounter' chapter, 'Buddhism' section; consolidated *Message from the Designers* (2005)"],
-    ["core_articulation", "Buddhist saṃsāra reread collectively: humanity faces a cosmic choice between escaping the cycle (a Golden Age of science in the people's service) and falling back into it (a primitive-state restart, redeveloping over millennia in a hostile world)"],
-    ["cosmic_civilizational_selection", "'Natural selection at the cosmic level for species capable of leaving their planet'; species that master their aggressiveness reach the stars, species that do not self-destruct at the weapons threshold"],
-    ["buddhist_devils", "Aggressiveness toward fellow humans; aggressiveness toward nature"],
-    ["buddhist_awakening", "A Golden Age of civilization in which science serves the people"],
-    ["swastika_connection", "The swastika read as the cycle-symbol preserved across traditions (treated in the Swastika entry)"],
-    ["distinguished_from", "Individual-eschatological saṃsāra (the traditional Indian soul-transmigration reading); the Golden Age (the life successful cycle-escape produces); the Apocalypse (the specific Aquarian threshold, crossed with the atomic explosions of 1945)"],
-    ["parallel_traditions", "Hindu saṃsāra; Jain karma-cycle; Sikh cycle-content; Greek-Stoic eternal recurrence; Nietzschean eternal return; Mayan Long Count cycles; Norse Ragnarök regeneration; Chinese dynastic cycle; various indigenous cyclical traditions"],
-    ["status_in_framework", "Foundational cosmological-cyclical concept; the cosmic pattern that successful Aquarian-age navigation breaks; integrated with the Golden Age, Apocalypse, Cosmic Chain, and Cosmic Competition frameworks"],
+    ["type", "Religious doctrine of rebirth"],
+    ["sanskrit", "संसार, “wandering through”"],
+    ["traditions", "Hinduism, Buddhism, Jainism, Sikhism"],
+    ["driven_by", "Karma, the effect of deeds"],
+    ["ended_by", "Moksha or nirvana (release)"],
+    ["early_sources", "*Bṛhadāraṇyaka* and *Chāndogya Upaniṣad*, about 700–500 BCE"],
+    ["related_beliefs", "Greek metempsychosis, kabbalistic *gilgul*"],
 ]
 +++
 
-**Saṃsāra** (Sanskrit संसार, "wandering through, flowing on") is the cycle of
-birth, death, and rebirth in which — across the Hindu, Buddhist, Jain, and Sikh
-traditions — sentient beings remain bound until they win release through some
-form of liberation. The traditions differ over what cycles, what drives the
-cycling, and how release is won, but they share the underlying picture of
-existence as a wheel that turns until it is broken. In the Wheel of Heaven
-framework, Saṃsāra names something the corpus reads beneath that picture: the
-cyclical rise and fall of civilizations. The canon re-reads the Buddhist account
-of the cycle at the scale of humanity as a whole — humanity rising to scientific
-maturity and then either escaping the cycle into a [Golden Age](../golden-age/)
-or falling back into it, restarting from a primitive state. The mapping is the
-canon's; it does not claim that the Indian traditions themselves held it.
-
-The reading is set out by [Yahweh](../yahweh/) in Claude Vorilhon's
-*Extra-Terrestrials Took Me to Their Planet* (1975), where the Buddhist account
-of saṃsāra is reread not as the fate of a single soul but as the developmental
-choice facing humanity as a whole. This is the entry's central claim, and it is
-a claim internal to the Raëlian canon rather than one mainstream scholarship
-endorses.
-
-## Etymology and naming
-
-The Sanskrit *saṃsāra* joins the verbal root √sṛ ("to flow, to run, to go") to
-the prefix *saṃ-* ("together, completely"), yielding "wandering through, flowing
-on, circling." The sense is of continuous movement through successive states
-rather than a sequence of discrete events — the cycle as an ongoing flow, not a
-chain of separate births. The Pali *saṃsāra* carries the same meaning in the
-early Buddhist texts, and the term passes with minor variation across the Indian
-languages: Sanskrit संसार in Hindu, Buddhist, and Jain usage, Punjabi ਸੰਸਾਰ
-(*saṃsār*) in Sikh usage, and Tibetan འཁོར་བ (*'khor ba*, "cycling") in Tibetan
-Buddhism. English scholarship writes it *saṃsāra* with diacritics or *samsara*
-without; the corpus keeps the diacritical form for the framework concept.
-
-## Saṃsāra in the Indian traditions
-
-Saṃsāra emerges in the Vedic period (c. 1500–500 BCE) and is systematized in the
-Upanishads (from c. 800 BCE), where it is bound to *karma* — the principle that
-action carries moral consequence forward into future lives — and to *mokṣa*,
-release from the cycle. Each tradition then develops the shared picture in its
-own terms, and the differences are not incidental.
-
-In **Hinduism**, the cycling self is the *ātman*, and liberation (*mokṣa*) is
-variously understood: the Advaita Vedanta of Śaṅkara reads it as the realization
-that ātman and the absolute *brahman* are one, while the Viśiṣṭādvaita of
-Rāmānuja and the Dvaita of Madhva preserve a real relation between the soul and
-God. Across these schools the cycle is escaped through knowledge, devotion, or
-disciplined action.
-
-In **Buddhism**, there is no permanent self to transmigrate; what continues is a
-causal stream, and liberation is *nirvāṇa* (Pali *nibbāna*), the extinguishing
-of the craving that fuels rebirth. The tradition's fullest map of the cycle is
-the **Bhavacakra**, the "wheel of becoming," an iconographic wheel usually shown
-gripped by Yama, the lord of death. Its hub holds the three poisons — ignorance,
-attachment, and aversion, drawn as a pig, a cock, and a snake — that drive the
-cycling; its outer rim sets out the twelve *nidānas* of dependent origination,
-the causal chain running from ignorance through craving and becoming to birth,
-aging, and death; and its middle band shows the six realms into which beings are
-reborn (gods, demigods, humans, animals, hungry ghosts, and hell-beings), with
-the human realm alone offering the opportunity for awakening.
-
-In **Jainism**, karma is understood with unusual literalness — as a subtle
-material substance that accumulates on the soul (*jīva*) and weighs it down.
-Liberation comes through the systematic shedding of that burden by ascetic
-discipline and non-violence, the path taught by Mahavira (c. 599–527 BCE). In
-**Sikhism**, founded by Guru Nanak (1469–1539 CE), the cycle is escaped not by
-withdrawal but by *nām simraṇ*, remembrance of the divine name, and ethical life
-within the world; the *Guru Granth Sahib* frames release (*mukti*) in a
-monotheistic register absent from the older traditions. The traditions converge
-on the wheel and diverge sharply on what turns it and how it stops — a divergence
-worth preserving rather than flattening.
-
-## The Wheel of Heaven reading
-
-The corpus's reading of Saṃsāra is stated in the "Buddhism" section of "The
-Second Encounter," the chapter recording Vorilhon's 1975 follow-up contact,
-eighteen months after the original December 1973 encounter. [Yahweh](../yahweh/)
-takes the Buddhist account as an accurate description that has been applied to
-the wrong scale:
-
-> *"Buddhism explains that at the time of death, the soul of the dead person
-> must be vigilant enough to escape numerous devils, otherwise it will be
-> reincarnated and fall back into the cycle... In fact, this is a very good
-> description, which applies not to the individual but to humanity as a whole. It
-> must resist those devils, which can make it fall back into the cycle each time
-> it is in a position to choose. Those 'devils' are aggressiveness directed
-> against our fellow human beings or against nature, and the 'state of bliss
-> through awakening' is a golden age of civilization in which science serves the
-> people..."*
-
-The reread makes three moves. The "devils" a soul must escape become the two
-forms of aggressiveness — toward fellow humans and toward nature — that a
-civilization must master. The "awakening" that liberates the soul becomes the
-[Golden Age](../golden-age/) in which science is turned to the people's benefit.
-And the fall "back into the cycle of reincarnation" becomes civilizational
-collapse: a species that fails to master its aggressiveness "must start all over
-again from a primitive state and advance progressively towards a more evolved
-society in a hostile world, with all the suffering which that entails."
-
-Vorilhon's source extends this into a selection principle operating across the
-cosmos:
-
-> *"In a way, this is natural selection at the cosmic level for species that are
-> capable of leaving their planet. Only those who perfectly control their
-> aggressiveness can reach this stage. The others self-destruct as soon as their
-> scientific and technological levels permit them to invent weapons powerful
-> enough to do so."*
-
-On the canon's reading the cycle is not metaphor but mechanism. Every developing
-species reaches a threshold at which its science yields both the power to leave
-its solar system and the power to destroy itself — the "progress-destruction
-cycle." Species that have mastered their aggressiveness pass the threshold and
-reach the stars; those that have not annihilate themselves and, where anything
-survives, begin the long climb again from the beginning. This is why, the source
-states, civilizations capable of interstellar travel are invariably peaceful:
-sustained violence and starflight cannot coexist for long in the same species.
-
-For humanity today the threshold is dated to 1945. The acquisition of nuclear
-weapons places the present [Age of Aquarius](../../timeline/age-of-aquarius/) at the
-selection point the corpus calls the [Apocalypse](../apocalypse/) — not an
-ending but a moment of decision, its outcome contingent on how humanity navigates
-it rather than predetermined. The 1975 contact frames this within a correction
-Yahweh issues at the same meeting: an earlier passage implying that the creators
-might intervene to destroy humanity is withdrawn — *"we will not intervene... its
-future depends only on itself."* The selection is something humanity undergoes on
-its own; the [Elohim](../elohim/) do not impose the result.
-
-The corpus reads the swastika, in the pre-Nazi sense the Raëlian symbol
-preserves, as the ancient sign of exactly this cycle — *"the choice between
-paradise, which the peaceful use of science makes possible, and the hell of
-returning to the primitive stage."* The full treatment lives in the
-[Swastika](../swastika/) entry.
-
-### The Flood as a paradigmatic restart
-
-The clearest instance of the cycle within the corpus's own history of Earth is
-the [Great Flood](../great-flood/). On the canon's reading the antediluvian
-[Eden](../eden/) civilization reached an advanced technological state, and the
-home-world [Council of the Eternals](../council-of-the-eternals/) judged that it had
-passed the point the original settlement could sustain and ordered its
-destruction. A remnant was preserved not by the faction that pressed for
-humanity's end but by the exiled [Lucifer](../lucifer/) faction — the creators
-who had sided with their creation, whom the canon identifies with the Serpent of
-Eden — who mounted the ark operation that carried a small human crew and the
-genetic material of the biosphere through the catastrophe. It was
-[Satan](../satan/), leading the separate abolitionist faction, who had argued for
-terminating the human experiment outright. The Flood is thus the cycle in
-miniature: an advanced civilization thrown back to a primitive starting point,
-its survivors left to redevelop across millennia in a devastated world —
-precisely the "fall back into the cycle" the Buddhist passage describes, enacted
-once in the deep past and held up as the pattern humanity is now positioned to
-break.
-
-### Position within the framework
-
-Within the wider corpus, Saṃsāra names the failure mode against which the other
-cosmic concepts are defined. The [Golden Age](../golden-age/) is the life that
-successful escape produces; the [Cosmic Chain](../cosmic-chain/) is the succession
-of created-and-creating civilizations that a species enters if it escapes; the
-[Cosmic Competition](../cosmic-competition/) is the specific evaluation — across
-several humanities facing the Aquarian threshold at once — that decides who
-qualifies. In the language of the [Four Levels](../four-levels/), the reread
-relocates saṃsāra from the individual to the collective level: it is humanity as
-a whole, not the single soul, that cycles. The corpus does not thereby dismiss the
-traditional individual reading, which stays the traditions' own; the canon's
-re-reading is a separate statement, not a claim about what the traditions meant.
-
-## Comparative and critical perspectives
-
-The corpus's reading sits alongside a large body of scholarship on saṃsāra rather
-than in place of it, and the differences between the traditions it draws on
-should not be flattened.
-
-Mainstream Buddhist studies (Rupert Gethin, Richard Gombrich, Walpola Rahula,
-Bhikkhu Bodhi) read saṃsāra at the individual and doctrinal level the traditions
-themselves foreground, and Mahayana scholarship (Paul Williams, Donald Lopez)
-adds the bodhisattva's deliberate remaining-within the cycle to help all beings
-toward release. Hindu scholarship (Patrick Olivelle on the Upanishads, Wendy
-Doniger on the broader tradition) traces the concept from its Vedic roots through
-the Vedantic schools; Jain scholarship (Padmanabh Jaini, Paul Dundas) preserves
-the distinctive materialist account of karma; Sikh scholarship (W. H. McLeod)
-marks the monotheistic reframing. A secular-Buddhist strand (Stephen Batchelor)
-reads saṃsāra naturalistically, as a psychological and existential pattern rather
-than literal multi-life rebirth — a reinterpretive move parallel in form, though
-not in content, to the corpus's own.
-
-The comparative-religion tradition places saṃsāra within a wider human tendency
-toward cyclical cosmology. Mircea Eliade's *The Myth of the Eternal Return*
-treats cyclical, "sacred" time as a recurring religious structure, and the
-pattern recurs across cultures: in the Greek-Stoic *ekpyrosis* and *palingenesia*
-(Heraclitus, Chrysippus), in Nietzsche's eternal return, in the Mayan Long
-Count's succession of world-ages, in the Norse Ragnarök and the regenerated earth
-that follows it, in the Chinese dynastic cycle and its Mandate of Heaven, and in
-indigenous frameworks such as the Hopi succession of worlds. Mainstream
-scholarship explains this distribution through a common human experience of
-natural cycles, cultural diffusion, and independent invention — and is right to
-caution against reading a single event behind every version.
-
-The framework's comparative claim is narrower, and is offered as interpretation.
-It reads the convergence of these cyclical cosmologies as consistent with the
-memory of a real cosmic-civilizational pattern — species rising, meeting the
-weapons threshold, and passing or failing — transmitted through many cultural
-refractions. That claim is `speculative` where it goes beyond what any single
-source states, and the corpus does not require it in order to make the narrower
-point: that the closest and most detailed of these traditions, the Indian
-saṃsāra, lends itself unusually well to the collective reading Vorilhon's source
-draws from it. The cognitive, diffusionist, and independent-invention
-explanations are not rejected; the framework adds to them the possibility that
-something real is being remembered.
-
-## See also
-
-- [Wheel of Heaven](../wheel-of-heaven/)
-- [Golden Age](../golden-age/)
-- [Apocalypse](../apocalypse/)
-- [Great Flood](../great-flood/)
-- [Lucifer](../lucifer/)
-- [Satan](../satan/)
-- [Eden](../eden/)
-- [Council of the Eternals](../council-of-the-eternals/)
-- [Cosmic Chain](../cosmic-chain/)
-- [Cosmic Competition](../cosmic-competition/)
-- [Doubled Signature](../doubled-signature/)
-- [Four Levels](../four-levels/)
-- [Swastika](../swastika/)
-- [Raëlian Symbol of Infinity](../raelian-symbol-of-infinity/)
-- [New Commandments](../new-commandments/)
-- [Age of Aquarius](../../timeline/age-of-aquarius/)
-- [World Age](../world-age/)
-- [Yahweh](../yahweh/)
-- [Elohim](../elohim/)
-- [Raël](../rael/)
-- [Raëlism](../raelism/)
-- [Message from the Designers](../message-from-the-designers/)
-- [Mass Effect](../mass-effect/)
-- [Living Earth](../living-earth/)
-- [Number of Man](../number-of-man/)
+**Saṃsāra** is the cycle of birth, death and rebirth in the religions of India.
+Hindus, Buddhists, Jains and Sikhs teach that living beings are born again and again, that their deeds, or karma, shape each new life, and that the cycle can be brought to an end.
+The oldest clear accounts are in the early Upanishads, Sanskrit texts of about 700 to 500 BCE.
 
-## References
+The four religions differ on the main points.
+Most Hindu schools and the Jains hold that an eternal soul passes from body to body, while the Buddha denied that anything permanent does so.
+Release comes through knowledge, devotion, ascetic discipline or the grace of God, according to the tradition.
 
-### Principal Raëlian source
+Belief in rebirth is not confined to India.
+Pythagoras taught it in Greek Italy in the sixth century BCE, and it is known from West Africa, North America and medieval Judaism.
+Where the Indian doctrine began, inside or outside the religion of the Vedas, is disputed.
+
+## Name
+
+The Sanskrit noun *saṃsāra* comes from the verb *saṃsṛ*, “to flow together” and “to go about, wander or walk or roam through”.
+Monier-Williams's dictionary of 1899 explains the noun as “going or wandering through” and “passing through a succession of states”.{{ <cite id="5" text="[5]" title="Monier-Williams, p. 1119" /> }}
+The word stands in the *Kaṭha Upaniṣad*, usually dated between 300 and 100 BCE.
+Whoever lacks understanding “Reaches not the goal, / But goes on to transmigration (samsara)”, and whoever has it reaches the goal “From which he is born no more”.{{ <cite id="2" text="[2]" title="Kaṭha Upaniṣad 3.7–8, Hume, p. 352" /> }}{{ <cite id="4" text="[4]" title="Black, on the dates" /> }}
+
+English writers also use “transmigration”, “reincarnation” and the Greek word “metempsychosis”, and for the Indian religions especially “rebirth”.{{ <cite id="18" text="[18]" title="Werblowsky and Bremmer, Transmigration" /> }}
+
+## Early texts
+
+The *Rigveda*, the oldest Indian text, of about 1200 BCE, does not teach a cycle of rebirth.{{ <cite id="4" text="[4]" title="Black, on the date" /> }}{{ <cite id="18" text="[18]" title="Werblowsky and Bremmer, Transmigration" /> }}
+Its funeral hymn asks the fire god Agni to send the dead man to the Fathers, his ancestors, and then says: “Wearing new life let him increase his offspring: let him rejoin a body” ({% <libref book="rig-veda-book-10" chapter={16} verse={11}> %}Rigveda 10.16.5{% </libref> %}).{{ <cite id="1" text="[1]" title="Rigveda 10.16, trans. Griffith" /> }}
+Later Vedic texts fear a “redeath” (*punar mṛtyu*) in the other world, and some scholars see this as a forerunner of return to earth.{{ <cite id="3" text="[3]" title="Smith, Saṃsāra" /> }}
+
+Two Upanishads give the first full accounts.
+The *Chāndogya* and the *Bṛhadāraṇyaka* describe two roads for the dead.
+One leads through the flame of the pyre to the gods and to Brahman, the ultimate reality, with no return.
+The other leads through its smoke to the Fathers and the moon, and back to earth as rain, plant, food and seed.{{ <cite id="2" text="[2]" title="Chāndogya 5.10.1–6, Hume, pp. 232–233" /> }}
+The *Chāndogya* then ties the new birth to conduct:
+
+> “those who are of pleasant conduct here—the prospect is, indeed, that they will enter a pleasant womb, either the womb of a Brahman, or the womb of a Kshatriya, or the womb of a Vaiśya.
+> But those who are of stinking conduct here—the prospect is, indeed, that they will enter a stinking womb, either the womb of a dog, or the womb of a swine, or the womb of an outcast”{{ <cite id="2" text="[2]" title="Chāndogya 5.10.7, Hume, p. 233" /> }}
+
+The verse ranks births by social class as well as by species, so that rank becomes the result of earlier conduct.
+
+In the *Bṛhadāraṇyaka* the sage Yājñavalkya compares the soul to a caterpillar that reaches the end of one blade of grass and draws itself over to the next.
+“The doer of good becomes good. The doer of evil becomes evil.”
+Desire leads a person back to this world, and one who is free of desire goes to Brahman.{{ <cite id="2" text="[2]" title="Bṛhadāraṇyaka 4.4.3–6, Hume, pp. 140–141" /> }}
+
+## In the Indian religions
 
-Vorilhon, Claude (Raël). *Le Livre qui dit la vérité*. 1974.
+### Hinduism
+
+Hindu tradition distinguishes the universal self (*ātman*) from the individual self (*jīva*), which carries the traces of its deeds in a “subtle body” from one life to the next.{{ <cite id="3" text="[3]" title="Smith, Saṃsāra" /> }}
+The *Bhagavad Gita*, a part of the epic *Mahābhārata* (about the fourth century BCE to the fourth century CE), gives the best-known image: “As a man, casting off old clothes, puts on others and new ones, so the embodied (self) casting off old bodies, goes to others and new ones.”{{ <cite id="7" text="[7]" title="Bhagavad Gita 2.22, trans. Telang" /> }}
 
-Vorilhon, Claude (Raël). *Les Extra-Terrestres m'ont emmené sur leur planète*. 1975. The principal source articulation in "The Second Encounter" chapter, "Buddhism" section.
+Heaven and hell belong to the cycle, since a stay in either comes to an end.{{ <cite id="18" text="[18]" title="Werblowsky and Bremmer, Transmigration" /> }}
+The goal in most schools is *moksha*, release from the cycle, which requires that all karma, good and bad, be exhausted.
+The schools disagree about the rest.
+For the Advaita Vedānta of Śaṅkara, about the eighth century CE, only undivided consciousness is finally real, and rebirth ends when this is known.
+The devotional schools worship a personal God who can lighten a person's karma.
+Madhva, in the thirteenth century, taught that some souls will never be released.{{ <cite id="6" text="[6]" title="Medhananda, sections 1 and 2" /> }}
+
+### Buddhism
+
+In the early Buddhist discourses, written down in Pali in the first century BCE, the cycle has no known beginning.
+“No first point is found of sentient beings roaming and transmigrating, shrouded by ignorance and fettered by craving.”
+The tears each being has shed on the way are more than “the water in the four oceans”.{{ <cite id="8" text="[8]" title="Linked Discourses 15.3" /> }}
+Craving “leads to future lives”, and its end is *nirvana*.{{ <cite id="8" text="[8]" title="Linked Discourses 56.11" /> }}
+The karma that shapes the next life lies in the will: “It is intention that I call deeds”.{{ <cite id="26" text="[26]" title="Numbered Discourses 6.63" /> }}
 
-Vorilhon, Claude (Raël). *Accueillir les Extra-Terrestres*. 1979.
+The {% <wiki slug="buddha"> %}Buddha{% </wiki> %} rejected a permanent self.
+When the monk Sāti claims that “this very same consciousness” passes from life to life, the Buddha rebukes him and teaches that consciousness arises only from conditions.{{ <cite id="9" text="[9]" title="Middle Discourses 38" /> }}
+Later Buddhists had to explain how there can be rebirth when nothing is carried over.
+In the *Questions of King Milinda*, a Pali work older than the fourth century CE, the monk Nāgasena speaks of one lamp lit from another: “Just so, great king, is rebirth without transmigration.”{{ <cite id="10" text="[10]" title="Milinda, trans. Rhys Davids, p. 111" /> }}
+The schools also disagreed about the time between two lives.
+Some taught an intermediate being that seeks its next parents, and the Theravāda school denied it.{{ <cite id="3" text="[3]" title="Smith, Saṃsāra" /> }}
+The Tibetan *Bardo Thodol*, known in English as the *Tibetan Book of the Dead*, describes this state for the dying: a formless light appears at death, and a mind caught in desire or fear falls back toward a new birth.
+Tradition ascribes it to Padmasambhava, in the eighth century, and says that Karma Lingpa found it in the fourteenth.{{ <cite id="13" text="[13]" title="Tibetan Book of the Dead" /> }}
 
-Vorilhon, Claude (Raël). *Message from the Designers*. Tagman Press, 2005. The consolidated English-language edition.
-
-### Buddhist scholarly engagement
-
-Bhikkhu Bodhi, ed. *In the Buddha's Words: An Anthology of Discourses from the Pāli Canon*. Wisdom Publications, 2005.
-
-Bhikkhu Bodhi, trans. *The Numerical Discourses of the Buddha: A Translation of the Aṅguttara Nikāya*. Wisdom Publications, 2012.
-
-Rahula, Walpola. *What the Buddha Taught*. Grove Press, 1959; revised 1974.
-
-Gethin, Rupert. *The Foundations of Buddhism*. Oxford University Press, 1998.
-
-Gombrich, Richard. *Theravada Buddhism: A Social History from Ancient Benares to Modern Colombo*. Routledge, 1988; revised 2006.
-
-Lopez, Donald S. *The Story of Buddhism: A Concise Guide to Its History and Teachings*. HarperSanFrancisco, 2001.
-
-Williams, Paul. *Mahayana Buddhism: The Doctrinal Foundations*. Routledge, 1989; 2nd ed. 2009.
-
-Thurman, Robert. *Inner Revolution: Life, Liberty, and the Pursuit of Real Happiness*. Riverhead, 1998.
-
-Kapstein, Matthew T. *The Tibetans*. Blackwell, 2006.
-
-### Hindu philosophical scholarly engagement
-
-Olivelle, Patrick, trans. *The Early Upaniṣads: Annotated Text and Translation*. Oxford University Press, 1998.
-
-Olivelle, Patrick, trans. *Upaniṣads*. Oxford University Press (Oxford World's Classics), 1996.
-
-Doniger, Wendy. *The Hindus: An Alternative History*. Penguin Press, 2009.
-
-Smith, Frederick M. *The Self Possessed: Deity and Spirit Possession in South Asian Literature and Civilization*. Columbia University Press, 2006.
-
-Flood, Gavin. *An Introduction to Hinduism*. Cambridge University Press, 1996.
-
-### Jain karma-cycle scholarship
-
-Jaini, Padmanabh S. *The Jaina Path of Purification*. University of California Press, 1979.
-
-Dundas, Paul. *The Jains*. Routledge, 1992; 2nd ed. 2002.
-
-Wiley, Kristi L. *Historical Dictionary of Jainism*. Scarecrow Press, 2004.
-
-### Sikh engagement
-
-McLeod, W. H. *Sikhism*. Penguin, 1997.
-
-Mann, Gurinder Singh. *Sikhism*. Prentice Hall, 2004.
-
-Singh, Pashaura, and Louis E. Fenech, eds. *The Oxford Handbook of Sikh Studies*. Oxford University Press, 2014.
-
-### Comparative-religion scholarly engagement
-
-Eliade, Mircea. *The Myth of the Eternal Return: Cosmos and History*. Pantheon, 1954. (Originally *Le Mythe de l'éternel retour*, 1949.)
-
-Eliade, Mircea. *The Sacred and the Profane: The Nature of Religion*. Harcourt, 1959.
-
-Eliade, Mircea. *Patterns in Comparative Religion*. Sheed & Ward, 1958.
-
-Eliade, Mircea. *A History of Religious Ideas*. 3 vols. University of Chicago Press, 1976-1985.
-
-Smith, Huston. *The World's Religions*. HarperSanFrancisco, revised ed., 1991.
-
-### Contemporary Western Buddhist engagement
-
-Batchelor, Stephen. *Buddhism Without Beliefs: A Contemporary Guide to Awakening*. Riverhead, 1997.
-
-Batchelor, Stephen. *Confession of a Buddhist Atheist*. Spiegel & Grau, 2010.
-
-Batchelor, Stephen. *After Buddhism: Rethinking the Dharma for a Secular Age*. Yale University Press, 2015.
-
-Kornfield, Jack. *A Path with Heart*. Bantam, 1993.
-
-Goldstein, Joseph. *One Dharma: The Emerging Western Buddhism*. HarperSanFrancisco, 2002.
-
-### Tibetan Buddhist Bhavacakra scholarship
-
-Beer, Robert. *The Encyclopedia of Tibetan Symbols and Motifs*. Shambhala, 1999.
-
-Beer, Robert. *The Handbook of Tibetan Buddhist Symbols*. Shambhala, 2003.
-
-### Greek-Stoic eternal recurrence
-
-Heraclitus. *Fragments*. Various translations and editions.
-
-Long, A. A., and D. N. Sedley. *The Hellenistic Philosophers*. 2 vols. Cambridge University Press, 1987.
-
-Sedley, David. *Creationism and Its Critics in Antiquity*. University of California Press, 2007.
-
-### Nietzschean eternal return
-
-Nietzsche, Friedrich. *Die fröhliche Wissenschaft*. 1882, 1887. Trans. Walter Kaufmann. *The Gay Science*. Vintage, 1974.
-
-Nietzsche, Friedrich. *Also sprach Zarathustra*. 1883-1885. Trans. Walter Kaufmann. *Thus Spoke Zarathustra*. Penguin, 1978.
-
-Magnus, Bernd. *Nietzsche's Existential Imperative*. Indiana University Press, 1978.
-
-Kaufmann, Walter. *Nietzsche: Philosopher, Psychologist, Antichrist*. Princeton University Press, 4th ed., 1974.
-
-### Mayan calendrical cycles
-
-Aveni, Anthony F. *Skywatchers: A Revised and Updated Version of Skywatchers of Ancient Mexico*. University of Texas Press, 2001.
-
-Aveni, Anthony F. *The End of Time: The Maya Mystery of 2012*. University Press of Colorado, 2009.
-
-Coe, Michael D. *The Maya*. Thames & Hudson, 9th ed., 2015.
-
-### Norse Ragnarök
-
-*The Poetic Edda*. Trans. Carolyne Larrington. Oxford University Press, 2nd ed., 2014.
-
-*The Prose Edda*. Trans. Anthony Faulkes. Everyman, 1987.
-
-Lindow, John. *Norse Mythology: A Guide to the Gods, Heroes, Rituals, and Beliefs*. Oxford University Press, 2001.
-
-### Chinese cyclical traditions
-
-Mote, Frederick W. *Imperial China 900-1800*. Harvard University Press, 1999.
-
-Wilhelm, Richard, trans. *The I Ching, or, Book of Changes*. Princeton University Press, 1950; 3rd ed. 1967.
-
-### Indigenous cyclical traditions
-
-Waters, Frank. *Book of the Hopi*. Penguin, 1963.
-
-Mails, Thomas E. *The Hopi Survival Kit*. Penguin Compass, 1997.
-
-### Web resources
-
-"Saṃsāra (Buddhism)." *Wikipedia*. <https://en.wikipedia.org/wiki/Sa%E1%B9%83s%C4%81ra_(Buddhism)>.
-
-"Saṃsāra." *Wikipedia*. <https://en.wikipedia.org/wiki/Sa%E1%B9%83s%C4%81ra>.
-
-"Bhavacakra." *Wikipedia*. <https://en.wikipedia.org/wiki/Bhavacakra>.
-
-"Eternal return." *Wikipedia*. <https://en.wikipedia.org/wiki/Eternal_return>.
-
-"Twelve Nidānas." *Wikipedia*. <https://en.wikipedia.org/wiki/Twelve_Nid%C4%81nas>.
+Buddhist art shows saṃsāra as the wheel of life (*bhavacakra*), held in the grip of a demon who stands for impermanence.
+Its fields are the realms of gods, humans, animals, ghosts and hell beings, often with the *asuras* or demigods as a sixth.
+Around the rim run the twelve links of dependent arising, the chain of conditions that leads from ignorance to old age and death.
+The oldest surviving example is a painting of the fourth or fifth century CE at Ajanta in western India.{{ <cite id="11" text="[11]" title="Watt, Bhavacakra" /> }}
+In the Mahāyāna branch of Buddhism the ideal figure is the *bodhisattva*, who puts the release of others before personal release.
+The Mahāyāna philosopher Nāgārjuna, about 150 to 250 CE, argued that saṃsāra and nirvana depend on each other as ideas, so that neither is absolute.{{ <cite id="12" text="[12]" title="Kasulis, Nirvāṇa" /> }}
+
+### Jainism
+
+Jains hold that the world is full of eternal souls (*jīvas*), embodied in humans and animals, in plants, and even in earth, water, air and fire.
+Karma is a fine material substance, “not dissimilar to dust”, which every act draws to the soul and which weighs it down.
+Nonviolence and ascetic practice stop the inflow and wear away what is already bound.
+A freed soul rises to the roof of the universe and stays there, conscious and separate from the others.
+There is no creator God, and some souls can never be freed, so that the world of rebirth will never be empty.{{ <cite id="14" text="[14]" title="Dundas, Jainism" /> }}
+
+The *Uttarādhyayana Sūtra*, part of the canon of the Śvetāmbara Jains, which reached its present form in the fifth century CE, says that beings go “sometimes to the hells” and sometimes become “worms and moths” in accordance with their actions.
+It calls the body a boat and life the sailor, “and the Circle of Births is the ocean which is crossed by the great sages”.{{ <cite id="15" text="[15]" title="Uttarâdhyayana 3.3–4; 23.73, trans. Jacobi" /> }}
+
+### Sikhism
+
+Sikhism, founded by Guru Nanak in the Punjab about 1500, joins karma and rebirth to faith in one God.
+A line of Nanak's *Japji*, the opening prayer of the Sikh scripture, reads in one version: “By our former acts we acquire this human vesture, and by God's favour reach the gate of salvation.”
+Good deeds bring the human body, and release is a gift.{{ <cite id="16" text="[16]" title="Macauliffe, vol. 1, p. 198" /> }}
+Guru Arjan, who compiled the scripture in 1604, asks the listener, “In how many births wert thou a worm or a moth!”, and counts “eighty-four lakhs of existences”, or 8.4 million.
+Human birth is the chance to meet God.{{ <cite id="16" text="[16]" title="Macauliffe, vol. 3, pp. 64, 131–132" /> }}
+
+The Gurus accepted karma “not as an immutable law but as a system of Nature”, subject to divine order (*hukam*) and divine grace (*nadar*).
+Past deeds do not decide the caste or status into which a person is born, since all are born equal.
+A person who overcomes the ego through selfless action and receives grace can be liberated while still living.{{ <cite id="27" text="[27]" title="Srinivasa Iyengar, Karma, the Doctrine of" /> }}
+
+## Rebirth outside India
+
+The nearest ancient parallel is Greek.
+The poet Xenophanes, a contemporary, mocked Pythagoras for stopping a man who was beating a puppy because he knew a friend's soul by its yelp.
+Herodotus, in the fifth century BCE, says that some Greeks took the belief from Egypt, but no Egyptian evidence supports him.
+Empedocles in the same century and Plato in the fourth gave fuller accounts.{{ <cite id="17" text="[17]" title="Huffman, section 4.1" /> }}
+In Plato's *Phaedo* the wicked are reborn as animals and philosophers go to the gods.{{ <cite id="18" text="[18]" title="Werblowsky and Bremmer, Transmigration" /> }}
+Jan Bremmer, a historian of religion, judges that explanations of how such beliefs spread between peoples “can only be speculative”.{{ <cite id="18" text="[18]" title="Werblowsky and Bremmer, Transmigration" /> }}
+
+Many small societies expect a dead grandparent to return in a newborn child of the family.
+Such beliefs are recorded in West Africa and among North American peoples, often without any idea of reward or punishment.{{ <cite id="18" text="[18]" title="Werblowsky and Bremmer, Transmigration" /> }}{{ <cite id="20" text="[20]" title="Jurewicz, introduction" /> }}
+In Judaism the transmigration of souls, *gilgul*, appears in the book *Bahir* about 1200 CE and became a central teaching of {% <wiki slug="kabbalah"> %}Kabbalah{% </wiki> %}.
+The Druze of the Near East and the medieval Cathars of southern France also taught rebirth.
+Mainstream Judaism, Christianity and Islam rejected it.
+Modern Western belief in reincarnation goes back largely to the Theosophical Society, founded in 1875, which gave it a new sense of steady spiritual progress.{{ <cite id="18" text="[18]" title="Werblowsky and Bremmer, Transmigration" /> }}
+
+## Origin of the idea
+
+Scholars have looked for the source of the Indian doctrine in three directions.
+
+The first is the Vedic religion itself.
+Herman Tull (1989) and Yuvraj Krishan derived karma and rebirth from Vedic ideas about the effect of sacrifice.{{ <cite id="6" text="[6]" title="Medhananda, section 1" /> }}
+The Indologist Joanna Jurewicz goes further back and reads the funeral hymn of the *Rigveda* as a prayer that the dead man return to his own family.
+She notes that other translators take it as a prayer to send him to his ancestors.{{ <cite id="20" text="[20]" title="Jurewicz, on Rigveda 10.16.5" /> }}
+
+The second is a separate culture in the east.
+The Indologist Johannes Bronkhorst argued in *Greater Magadha* (2007) that karma, rebirth and release belonged to the eastern Ganges plain, the home of the Buddhists, the Jains and the Ājīvikas, and that the Upanishads borrowed them “in a Vedic garb”.
+He dates these Upanishads later than most scholars do.
+Alexander Wynne, a scholar of early Buddhism, accepts the distinct culture but finds an origin within the Brahmanical tradition more likely, because the oldest Upanishads already state the ideas.{{ <cite id="21" text="[21]" title="Wynne, review of Greater Magadha" /> }}
+
+One passage of the *Bṛhadāraṇyaka* is read in both ways.
+Asked what remains of a man after death, the sage Yājñavalkya takes his questioner aside, because the matter is not for public talk, and the two speak of karma: “one becomes good by good action, bad by bad action”.{{ <cite id="2" text="[2]" title="Bṛhadāraṇyaka 3.2.13, trans. Hume" /> }}
+Bronkhorst takes the secrecy as a sign of borrowing; Wynne answers that it may only show that the teaching was new.{{ <cite id="21" text="[21]" title="Wynne, review of Greater Magadha" /> }}
+
+The third is comparative.
+The anthropologist Gananath Obeyesekere, in *Imagining Karma* (2002), set India beside West Africa, Melanesia, North America and Greece.
+In his view rebirth was a widespread belief, and the decisive step in India was to make it moral, which he calls “ethicization”: conduct first decides one's lot in the other world, and then also the next birth.{{ <cite id="19" text="[19]" title="Obeyesekere, Imagining Karma" /> }}
+
+## Criticism and modern views
+
+Within India the materialists, or Cārvākas, were the one school that rejected karma and rebirth.{{ <cite id="3" text="[3]" title="Smith, Saṃsāra" /> }}
+Modern critics raise a moral objection.
+The philosopher Whitley Kaufman argues that if all suffering is deserved, the doctrine turns blaming the victim into a principle.
+Its defenders, among them the philosopher Swami Medhananda, answer that the duty to help remains.{{ <cite id="6" text="[6]" title="Medhananda, on the objections of Kaufman" /> }}
+
+Some modern Buddhists set rebirth aside.
+The writer Stephen Batchelor finds that it requires a dualism of mind and body, which he calls “incoherent”.
+The scholar-monk Bhikkhu Anālayo replies that the early texts describe mind and body as conditioning each other, and that the claim that the Buddha did not teach rebirth is hard to reconcile with them.{{ <cite id="22" text="[22]" title="Anālayo, pp. 58–59" /> }}
+The philosopher Mark Siderits also judges the evidence that the Buddha accepted rebirth to be “quite strong”.{{ <cite id="23" text="[23]" title="Siderits, section 4" /> }}
+
+The psychiatrist Ian Stevenson collected, from the 1960s on, reports of children who seemed to remember earlier lives.
+He thought rebirth a reasonable explanation of the best cases but not a proven one.
+The philosopher Paul Edwards found “big holes” in some of them, and the evidence remains contested.{{ <cite id="6" text="[6]" title="Medhananda, sections 3.2 and 4.1" /> }}
+
+In a survey of India published in 2021, 40 percent of Hindus, 23 percent of Jains and 18 percent of both Buddhists and Sikhs said that they believed in reincarnation.
+Belief in karma was much more common, at 77 percent of Hindus and 75 percent of Jains.{{ <cite id="24" text="[24]" title="Pew Research Center, 2021" /> }}
+
+## In Wheel of Heaven
+
+{% <claim type="framework" id="woh-claim-0048"> %}The second Raëlian Message takes up the Buddhist account of the dying soul that must escape the “demons” or fall back into the cycle, and applies it “not to the individual but to humanity entire”{% </claim> %} ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={24}> %}*Extraterrestrials Took Me to Their Planet* 2:24{% </libref> %}).
+The demons are aggressiveness against other people and against nature.
+Awakening is “the {% <wiki slug="golden-age"> %}golden age{% </wiki> %} of civilizations where science is at the service of men”, and the fall is a return to “the state of primitive”.
+The {% <wiki slug="swastika"> %}swastika{% </wiki> %} in the emblem of the Elohim signifies this cycle.
+Species that master their aggressiveness escape it, and the others destroy themselves ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={25}> %}2:25{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[25]" title="Extraterrestrials Took Me to Their Planet 2:24–25" /> }}
+
+This reading is the Message's own, and the Indian religions speak of the rebirth of individuals.
+
+For the individual the same Message says that there is “obviously no soul”, but that a dead person can be re-created from a cell ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={30}> %}2:30{% </libref> %}).
+“The Keys”, which Raël presents as dictated, calls this “scientific reincarnation” and grants it for a “clearly positive” life ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={214}> %}3:214{% </libref> %}).
+In the first Message a council on the planet of the Elohim judges each year which of its dead “deserve to live another life” ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={31}> %}*The Book Which Tells the Truth* 7:31{% </libref> %}).
+None of these passages connects re-creation with Buddhism.
