@@ -1,479 +1,315 @@
 +++
 title = "Tree of the Knowledge of Good and Evil"
 slug = "tree-of-the-knowledge-of-good-and-evil"
-description = "The Tree of the Knowledge of Good and Evil (Hebrew עֵץ הַדַּעַת טוֹב וָרָע, *etz ha-daat tov va-ra*) is one of the two named trees at the centre of the Genesis 2–3 garden and the object of the single prohibition given to the first humans. In the Wheel of Heaven framework it is read not as a botanical tree but as the body of scientific knowledge held by the Elohim creator civilisation — stored in whatever archives the creators used — and deliberately withheld from the first synthetic humans by order of the home-world Council. Drawing on Vorilhon's *The Book Which Tells the Truth* (1974), the framework reads the Genesis 2:16–17 prohibition as political rather than moral: a containment policy meant to keep the creation from becoming the creators' equal. The Genesis 3 disclosure — the serpent's counsel, the eating, the opened eyes, the expulsion — is read as the historical act of the Lucifer faction, the dissenting creators who broke that policy and gave their creation access to what it had been denied."
+description = "The tree of the knowledge of good and evil is the forbidden tree of Eden in Genesis 2–3: the text, what its knowledge means, its fruit, parallels and reception."
 template = "wiki-page.html"
 aliases = ["/wiki/tree-of-knowledge/"]
 toc = true
 
 [extra]
 same_as = ["https://www.wikidata.org/wiki/Q639789", "https://en.wikipedia.org/wiki/Tree_of_the_knowledge_of_good_and_evil", "https://www.britannica.com/topic/tree-of-knowledge"]
-editorial_pass = "2026-07"
-claim_type = "framework"
+editorial_pass = "2026-12"
+claim_type = "direct"
 core_claim_ids = ["woh-claim-0018"]
 core_versions = { woh-claim-0018 = "0.1.0" }
 category = "Symbolism & Motifs"
 entry_type = "concept"
-alternative_names = ["Tree of the Knowledge of Good and Evil", "Tree of Knowledge", "עֵץ הַדַּעַת טוֹב וָרָע (Hebrew etz ha-daat tov va-ra)", "the forbidden tree", "the tree in the midst of the garden", "the second tree (alongside Tree of Life)"]
-timeline = ["age-of-leo", "age-of-cancer"]
+summary = "The tree of the knowledge of good and evil is the one tree in the garden of Eden from which, in Genesis 2 and 3, the first humans may not eat. They eat, their eyes are opened, and they are sent out of the garden. What the knowledge is, and whether the warning of death came true, has been debated since antiquity."
+alternative_names = ["Tree of Knowledge", "עֵץ הַדַּעַת טוֹב וָרָע", "ʿetz ha-daʿat tov va-raʿ", "Forbidden tree"]
+timeline = ["leo", "cancer"]
 see_also = [
-    { title = "Tree of Life", path = "wiki/tree-of-life", description = "The paired tree encoding the longevity technology withheld alongside scientific knowledge." },
-    { title = "Serpent", path = "wiki/serpent", description = "The Genesis 3 figure read as the Lucifer faction in its disclosure role." },
-    { title = "Lucifer", path = "wiki/lucifer", description = "The dissenting-faction leader whose creators disclosed the withheld knowledge to the first humans." },
-    { title = "Eden", path = "wiki/eden", description = "The laboratory-garden where the tree stood and the disclosure occurred." },
-    { title = "Elohim", path = "wiki/elohim", description = "The creator civilisation whose scientific knowledge the tree encodes." },
-    { title = "Theomachy", path = "wiki/theomachy", description = "The creator-faction conflict the disclosure act inaugurates." },
-    { title = "Great Flood", path = "wiki/great-flood", description = "The later cataclysm the post-disclosure developmental trajectory reaches." },
+    { title = "Tree of Life", path = "/wiki/tree-of-life/", description = "The second named tree of the garden, whose fruit would give life without end." },
+    { title = "Eden", path = "/wiki/eden/", description = "The region of the garden in which the tree stood." },
+    { title = "Adam and Eve", path = "/wiki/adam-and-eve/", description = "The first man and woman of Genesis, who ate from the tree." },
+    { title = "Serpent", path = "/wiki/serpent/", description = "The animal that speaks to the woman about the tree." },
+    { title = "Genesis", path = "/wiki/genesis/", description = "The biblical book that tells the story." },
+    { title = "Lucifer", path = "/wiki/lucifer/", description = "The name of the light-bringer, and its later interpretations." },
+    { title = "Sendy and the Raëlian Messages", path = "/articles/sendy-and-the-raelian-messages/", description = "A comparison of two modern readings of the forbidden fruit as books." },
+    { title = "Age of Cancer", path = "/timeline/age-of-cancer/", description = "The timeline chapter in which Wheel of Heaven places the eating from the tree." },
+]
+references = [
+    { id = "genesis", locator = "2:9, 2:15–17; 3:1–24; 4:1; 5:5", note = "Quoted from the Wheel of Heaven translation of the Hebrew." },
+    { id = "skinner-genesis-icc", locator = "pp. liv, 52–53, 58, 88, 94–97", note = "Read directly, in a scan. The classic critical commentary in English. Budde and Gunkel are cited through it." },
+    { title = "Hebrew and You: The Tree of the Knowing Good and Evil (Gen 2:9), Zondervan Academic", author = "Lee M. Fields", date = "2016", url = "https://zondervanacademic.com/blog/hebrew-and-you-with-lee-m-fields-the-tree-of-the-knowing-good-and-evil-gen-29", note = "Read directly. A short note on the grammar." },
+    { title = "“For in the Day that You Eat of It, You Shall Surely Die”: The Early Reception History of the Death Warning in Genesis 2:17, doctoral thesis, University of Edinburgh", author = "Chris W. Lee", date = "2018", locator = "pp. 29–47, 57, 64–65, 74–75", url = "https://era.ed.ac.uk/bitstreams/aa930c7d-2915-44f9-89f2-7ac2a1b41a9a/download", note = "Chapter 2 read directly. Barr, Clark, Moberly, Day, Westermann, von Rad, Engnell and Cassuto are cited through it." },
+    { title = "The Eden Narrative: A Literary and Religio-Historical Study of Genesis 2–3", author = "Tryggve N. D. Mettinger", date = "2007", url = "https://lup.lub.lu.se/record/923684", note = "Not opened. The thesis is known from the publisher's description; the link is the record of Lund University." },
+    { title = "Becoming Homo Erectus: Adam and Eve in the Garden of Eden, TheTorah.com", author = "Karel van der Toorn", date = "2025", url = "https://www.thetorah.com/article/becoming-homo-erectus-adam-and-eves-in-the-garden-of-eden", note = "Read directly. Source of the quotations from the Epic of Gilgamesh." },
+    { title = "Five Ancient Near Eastern Myths Behind the Bible's Three Creation Accounts, TheTorah.com", author = "Shawna Dolansky", date = "2026", url = "https://www.thetorah.com/article/five-ancient-near-eastern-myths-behind-the-bibles-three-creation-accounts", note = "Read directly." },
+    { title = "Knowing Good and Evil: Values and Presentation in Genesis 2–4, doctoral thesis, University of St Andrews", author = "Jonathan Harvey Walton", date = "2023", locator = "pp. 144–151", url = "https://doi.org/10.17630/sta/491", note = "The section on the knowledge of good and evil read directly. Source of the quotation from the myth of Adapa, in the translation of Shlomo Izre'el." },
+    { title = "“Adam and Eve” cylinder seal, British Museum", url = "https://artsandculture.google.com/asset/adam-and-eve-cylinder-seal/JgFYWzVXpBoYoQ?hl=en", note = "The museum's description, read directly on Google Arts & Culture." },
+    { title = "Theogony", author = "Hesiod", url = "/library/theogony-woh/", locator = "lines 561–593", note = "Read in the Wheel of Heaven translation of the Greek." },
+    { title = "Works and Days, translated by Hugh G. Evelyn-White", author = "Hesiod", locator = "lines 42–105", url = "https://www.theoi.com/Text/HesiodWorksDays.html", note = "Read directly." },
+    { title = "Popol Vuh: Sacred Book of the Quiché Maya People", author = "Allen J. Christenson (trans.)", date = "2007", locator = "lines 4948–5130", url = "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf", note = "Read directly in the electronic edition." },
+    { title = "Aggañña Sutta (Dīgha Nikāya 27)", url = "/library/agganna-sutta-woh/", locator = "1:11–16", note = "Read in the Wheel of Heaven translation of the Pali." },
+    { id = "1-enoch-the-book-of-the-watchers-book-of-parables-astronomical-book", locator = "1 Enoch 32:3–6", note = "Quoted from the Wheel of Heaven translation of the Greek Codex Panopolitanus." },
+    { id = "book-of-jubilees", locator = "3:15–19; 4:29–30", note = "Quoted from the Wheel of Heaven translation of the Ge'ez. Provisional." },
+    { title = "Babylonian Talmud, Soncino translation", locator = "Berakhot 40a; Sanhedrin 70a–b", url = "https://halakhah.com/berakoth/berakoth_40.html", note = "Both passages read directly." },
+    { title = "How the Forbidden Fruit Became an Apple, TheTorah.com", author = "Azzan Yadin-Israel", date = "2022", url = "https://www.thetorah.com/article/how-the-forbidden-fruit-became-an-apple", note = "Read directly. Genesis Rabbah 15:7 is cited through it." },
+    { title = "The Guide for the Perplexed, translated by M. Friedländer", author = "Moses Maimonides", date = "1904", locator = "part 1, chapter 2", url = "https://www.gutenberg.org/ebooks/73584", note = "Read directly. Written in Arabic about 1190." },
+    { title = "Four Jewish Visions of the Garden of Eden, Religions 14, no. 2, article 221", author = "Warren Zev Harvey", date = "2023", url = "https://www.mdpi.com/2077-1444/14/2/221", note = "Read directly. Nahmanides, Ibn Ezra and Kimhi are cited through it." },
+    { title = "To Autolycus, translated by Marcus Dods", author = "Theophilus of Antioch", locator = "2.24–27", url = "https://www.newadvent.org/fathers/02042.htm", note = "Read directly. Written about 180 CE." },
+    { id = "city-of-god", locator = "13.21; 14.12–15", note = "Read directly in the translation of Marcus Dods." },
+    { id = "book-of-moses", locator = "3:17; 5:11", note = "Read in the library." },
+    { title = "Against Heresies", author = "Irenaeus of Lyon", locator = "1.30.7; 3.23.5; 4.38.1", url = "https://www.newadvent.org/fathers/0103130.htm", note = "Read directly, in the Ante-Nicene Fathers translation. Written about 180 CE. The other two chapters are at /fathers/0103323.htm and /fathers/0103438.htm." },
+    { id = "nag-hammadi-library", locator = "Testimony of Truth; Hypostasis of the Archons; Apocryphon of John; Gospel of Philip", note = "Read directly in a digital copy. Its introduction dates the books to about 350–400 CE." },
+    { id = "the-qur-an", locator = "2:35–37; 7:19–22; 20:120–122", note = "Sura 2 read in the Wheel of Heaven translation, suras 7 and 20 in the Arabic text of the library." },
+    { title = "Tafsir, on sura 2:35–36", author = "Ibn Kathir", locator = "abridged English edition", url = "https://quran.com/2:35/tafsirs/en-tafisr-ibn-kathir", note = "Read directly. The author lived in the fourteenth century." },
+    { title = "Speculation, Method, and Self-Knowledge in Conjectural Beginning of Human History, Kantian Review 31", author = "Carlos Schoof", date = "2026", locator = "pp. 93–113", url = "https://doi.org/10.1017/S1369415426101307", note = "Read in the open-access version. Kant's essay of 1786 is cited through it." },
+    { title = "Adam and Eve in the Garden of Eden: An Etiology for the Human Condition, TheTorah.com", author = "Robert S. Kawashima", date = "2022", url = "https://www.thetorah.com/article/adam-and-eve-in-the-garden-of-eden-an-etiology-for-the-human-condition", note = "Read directly." },
+    { id = "wellhausen-prolegomena", locator = "chapter 8", note = "Read directly in the English translation of 1885." },
+    { title = "The Secret of the Garden of Eden: Knowledge or Immortality, TheTorah.com", author = "Joseph Ryan Kelly", date = "2022", url = "https://www.thetorah.com/article/the-secret-of-the-garden-of-eden-knowledge-or-immortality", note = "Read directly." },
+    { id = "sendy-ces-dieux", locator = "chapter 29", note = "Quoted through the comparison of Sendy's books with the Raëlian Messages listed under See also." },
+    { id = "the-book-which-tells-the-truth", locator = "2:28–42; 2:55–58", note = "The first Raëlian book, on Genesis 2, 3 and 6." },
+    { id = "lets-welcome-the-extraterrestrials", locator = "2:22–24; 2:208", note = "Raël's account of further revelations (2:22–24) and Yahweh's message (2:208)." },
+    { title = "Kabbalah, in Encyclopaedia Judaica, 2nd edition", author = "Gershom Scholem", date = "2007", url = "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/kabbalah", note = "Read directly. The Zohar is cited through it." },
+    { title = "The Transformation of Hamartiology in Early Christianity: On Augustine's Interpretation of Romans 5:12, Religions 15 (1), 100", author = "Zi Wang", date = "2024", url = "https://www.mdpi.com/2077-1444/15/1/100", note = "Read directly. Julian of Eclanum is cited through it." },
+    { title = "Original Sin, Questions and Answers", author = "Orthodox Church in America", url = "https://www.oca.org/questions/teaching/original-sin", note = "Read directly." },
+    { id = "pagels-adam-eve-serpent", note = "Not opened. Cited through the review in Kirkus Reviews." },
+    { title = "Review of Adam, Eve, and the Serpent, Kirkus Reviews", date = "1988", url = "https://www.kirkusreviews.com/book-reviews/elaine-pagels-3/adam-eve-and-the-serpent/", note = "Read directly. The review is unsigned." },
+    { title = "Veritatis splendor, encyclical letter", author = "John Paul II", date = "1993", locator = "section 35", url = "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html", note = "Read directly in the English version of the Holy See." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Symbolic-conceptual; principal Genesis 2-3 designation for scientific knowledge archives withheld from the first synthetic humans"],
-    ["hebrew_term", "עֵץ הַדַּעַת טוֹב וָרָע (etz ha-daat tov va-ra) — 'tree of the knowledge of good and evil'"],
-    ["biblical_location", "Genesis 2:9, 2:16-17, 3:1-7, 3:11, 3:17, 3:22"],
-    ["biblical_dating", "Late Age of Leo / early Age of Cancer in corpus chronology (the Eden-laboratory operational period, c. 9,000 – 8,850 BCE); placement in the garden in late Leo, disclosure-and-expulsion in early Cancer"],
-    ["principal_source", "*The Book Which Tells the Truth* (Vorilhon, 1974), 'The Truth' chapter, 'Genesis' section; consolidated in *Message from the Designers* (2005); developed further in the timeline material for the Age of Leo and Age of Cancer"],
-    ["core_corpus_articulation", "The body of scientific knowledge possessed by the Elohim creator civilisation, withheld from the first synthetic humans by Council order to prevent them becoming the creators' equals; the prohibition is political (protect the creator civilisation) rather than moral (avoid sin)"],
-    ["paired_concept", "Tree of Life (עֵץ הַחַיִּים etz ha-chayyim) — the Elohim's biological-longevity technology; the paired prohibition treated in the dedicated Tree of Life entry"],
-    ["serpent_identification", "Lucifer faction — a minority of Israel-team Eloha scientists led by an Eloha called Lucifer ('light-bringer'); the Hebrew nachash used collectively for the faction that performs the disclosure"],
-    ["merism_content", "Hebrew tov va-ra ('good and evil') is a classic biblical merism naming the entirety of moral knowledge; after the disclosure the humans become moral agents capable of independent evaluation"],
-    ["disclosure_consequences", "Lucifer-faction exile to Earth (the 'serpent cursed to crawl'); Adam and Eve's expulsion from the laboratory-garden; the Cherubim-and-flaming-sword guard barring Tree-of-Life access (corpus reading: soldiers with atomic disintegration weapons); the subsequent scientific-developmental trajectory"],
-    ["distinguished_from", "The mainstream Christian 'original sin' reading (prohibition as moral, eating as fall); the Tree of Life (paired biological-longevity technology); the gnostic positive-serpent reading (shares structural features but rejects the creator-god more wholesale)"],
-    ["status_in_framework", "Foundational symbolic-conceptual content; the framework's principal articulation of the originary knowledge-asymmetry between creators and created, and of the first act of resistance against it"],
+    ["type", "Tree in the garden of Eden"],
+    ["hebrew", "ʿetz ha-daʿat tov va-raʿ, “tree of knowing good and bad”"],
+    ["main_text", "Genesis 2:9, 2:16–17, 3:1–24"],
+    ["command", "Not to eat from it, on pain of death"],
+    ["effect", "Eyes opened; “like one of us, knowing good and bad” (3:22)"],
+    ["fruit", "Not named; later grape, fig, wheat, citron or apple"],
+    ["parallels", "Enkidu in Gilgamesh; Adapa; Prometheus and Pandora; Popol Vuh"],
 ]
 +++
 
-The **Tree of the Knowledge of Good and Evil** (Hebrew עֵץ הַדַּעַת טוֹב וָרָע,
-*etz ha-daat tov va-ra*) is one of the two named trees at the centre of the
-garden in {% <wiki slug="genesis"> %}Genesis{% </wiki> %} 2–3, and the object of the
-single prohibition laid on the first humans: they may eat freely of every tree
-but this one. In the Wheel of Heaven framework the tree is read not as a
-botanical species but as the body of scientific knowledge held by the
-[Elohim](../elohim/) creator civilisation — stored in whatever archives the
-creators used — and deliberately withheld from the first synthetic humans by
-order of the home-world Council. On this reading the prohibition is political,
-not moral: a containment policy meant to keep the creation from becoming the
-creators' equal. The principal articulation appears in Claude Vorilhon's
-*The Book Which Tells the Truth* (1974), where the counsel "of the tree of the
-knowledge of good and evil you shall not eat" is glossed as an instruction about
-scientific education — "read all of the books that we have here at your disposal,
-but never touch the scientific books."
-
-## The Genesis narrative
-
-The two trees are introduced together at Genesis 2:9, which sets "the tree of
-life also in the midst of the garden, and the tree of the knowledge of good and
-evil." The [Tree of Life](../tree-of-life/) is located precisely; the tree of
-knowledge is named alongside it without a fixed position, a small asymmetry that
-later rabbinic and Christian interpreters worried over.
-
-The prohibition follows at Genesis 2:16–17:
-
-{% <library book="genesis-woh" chapter={2} verse={17}> %}
-but from the tree of knowing good and bad — you shall not eat from it. For on the day you eat from it, you shall surely die."
-{% </library> %}
-
-The Hebrew doubles its verbs for emphasis: *akhol tokhel*, "you may freely eat,"
-of every other tree, but *mot tamut*, "you shall surely die," from this one. The
-death sentence is stated as immediate and certain.
-
-In Genesis 3 the [serpent](../serpent/) (Hebrew הַנָּחָשׁ, *ha-nachash*),
-"more subtle than any beast of the field," questions the woman about the rule
-and flatly contradicts its penalty: "You shall not surely die. For Elohim doth
-know that in the day ye eat thereof, then your eyes shall be opened, and ye shall
-be like Elohim, knowing good and evil" (Genesis 3:4–5). The woman sees that the
-tree is "good for food, and that it was pleasant to the eyes, and a tree to be
-desired to make one wise"; she eats, and gives to the man, who eats. Their eyes
-are opened, they recognise their nakedness, and they cover themselves
-(Genesis 3:6–7).
-
-The confrontation that follows (Genesis 3:8–13) has Yahweh Elohim walking in the
-garden, calling out "where art thou?"; the man blames the woman, the woman blames
-the serpent. Sentences are then pronounced on all three parties (Genesis 3:14–19):
-the serpent is cursed to go "upon thy belly" and to eat dust, with enmity set
-between its seed and the woman's; the woman is given pain in childbirth; the man
-is given a cursed ground and toil, "for dust thou art, and unto dust shalt thou
-return." Finally comes the expulsion (Genesis 3:22–24). "Behold, the man is
-become as one of us, to know good and evil," Yahweh Elohim observes — "and now,
-lest he put forth his hand, and take also of the tree of life, and eat, and live
-for ever" — and the humans are sent out to till the ground. At the east of the
-garden are stationed the *keruvim* (cherubim) and "a flaming sword which turned
-every way, to keep the way of the tree of life."
-
-## Etymology and the *tov va-ra* merism
-
-The Hebrew phrase combines three elements. **עֵץ** (*etz*) means "tree" or "wood,"
-and ranges from the literal-arboreal to the metaphorical across the Hebrew Bible.
-**דַּעַת** (*daat*, "knowledge") derives from the verb יָדַע (*yada*, "to know"),
-a broad root that covers intellectual, experiential, and relational knowing —
-including the sexual sense of Genesis 4:1, "Adam *knew* Eve his wife." **טוֹב
-וָרָע** (*tov va-ra*, "good and evil") is the phrase that gives the tree its
-character.
-
-*Tov va-ra* is a **merism** — a figure in which two opposed terms name the whole
-category that lies between them, as "heavens and earth" (*shamayim va-aretz*)
-names the entire cosmos or "morning and evening" names the full day. "Good and
-evil" is therefore not a narrow moral test but a designation for the *entirety*
-of moral knowledge. To become "*ke-Elohim yodei tov va-ra*," "like Elohim,
-knowing good and evil" (Genesis 3:5, 3:22), is to become a moral agent capable
-of independent evaluation and judgement, rather than remaining in the simple
-obedience of the pre-knowledge state.
-
-The phrase travels through the ancient versions. The Septuagint renders it
-*ξύλον τοῦ εἰδέναι γνωστὸν καλοῦ καὶ πονηροῦ*, "tree of the knowing of good and
-evil." The Vulgate gives *lignum scientiae boni et mali*, using *scientia* —
-the word behind English "science" — which carries a more systematic,
-intellectual charge than the broader Hebrew *daat*, and inclined the later Latin
-tradition to hear the forbidden thing as knowledge in the cognitive sense. The
-Quran, by contrast, calls the tree *shajarat al-khuld*, the "tree of immortality"
-(Sura 20:120), reading it primarily as a matter of endless life rather than of
-knowledge — a difference discussed below.
-
-## The Wheel of Heaven reading
-
-The framework takes the Genesis account as a compressed but accurate
-record of operational events at the [Eden](../eden/) installation, and
-reads its details concretely rather than allegorically.
-
-**The garden as laboratory, the tree as archive.** {% <claim type="framework" id="woh-claim-0018"> %}Eden, on the corpus's
-reading, is the enclosed laboratory and habitation site of the Israel team of
-Elohim creators, where the first human lineage was synthesised, instructed, and
-observed.{% </claim> %} The tree of knowledge is the body of scientific knowledge that team
-possessed — held, Vorilhon's account allows, in "books, data systems, direct
-neural records, some combination." The humans were given free use of the
-garden's general education; they were denied the scientific knowledge that would
-let them close the gap with their makers. The paired [Tree of Life](../tree-of-life/)
-encodes the second withheld thing: the Elohim's biological-longevity technology.
-The two prohibitions run together, which is why Genesis 3:22 has the creators
-move specifically to bar the Tree of Life once the humans have acquired the
-knowledge — a creation with both scientific knowledge and extended life would be
-too close to its makers to control.
-
-**A political prohibition, not a moral test.** Vorilhon's source states the
-motive plainly: "The human beings they created there were the most intelligent.
-So steps had to be taken to ensure that they did not surpass their creators. The
-created, therefore, had to be kept in ignorance of the great scientific secrets."
-The rule against the tree is a containment order handed down by the home-world
-Council, and the "you shall surely die" attached to it is read as a deterrent
-rather than a biological fact — the humans do not die on eating; they acquire
-knowledge, exactly as the serpent says they will. Where the mainstream Christian
-tradition reads a moral test failed and a fall into sin, the framework reads a
-policy of restriction and an act of disobedience against it, with political
-rather than metaphysical consequences.
-
-**The serpent as the Lucifer faction.** The Genesis 3 *nachash* is read not as a
-snake and not as Satan but as a collective label for the [Lucifer](../lucifer/)
-faction — a minority of the Israel team's own scientists, led by an Eloha the
-tradition later names Lucifer ("light-bringer"), who had grown attached to the
-humans they had made and judged the containment order unjust. Their disclosure
-is an act of civil disobedience: they tell their creation the truth about its
-situation and give it access to the restricted knowledge. On the framework's
-reading the serpent does not deceive. Its two claims — that the humans will not
-die, and that they will become "like Elohim, knowing good and evil" — both prove
-accurate. The moral weight of the episode lies not in the humans' transgression
-but in the faction's recognition that a creation made intelligent and capable
-deserved the knowledge that would let it become fully itself.
-
-This identification is worth holding precisely, because later tradition blurred
-it. The framework keeps four figures distinct. **Yahweh**, the Israel team's
-leader, is the moderate who upholds the Council's containment policy and
-pronounces the Genesis 3 sentences. **Lucifer** leads the dissenting faction that
-wants the humans given full information; the **Serpent** is that faction in its
-specific Eden-disclosure role. **[Satan](../satan/)** is a different figure
-entirely — the leader of the home-world abolitionist faction, which held that the
-whole Earth project was a mistake and should be terminated. The Serpent and Satan
-are political opposites: the Serpent wanted humanity expanded and enlightened,
-Satan wanted it ended. Collapsing them into a single "devil," as the post-biblical
-tradition did, erases a real political division within the creator civilisation.
-
-**The expulsion as enforcement.** The sentences of Genesis 3:14–24 are read as
-the Council's verdict. The serpent "cursed to crawl upon the earth" registers the
-Lucifer faction's exile — the loss of access to the home world and to
-interstellar travel — condemned to live out its life on Earth among the humans it
-had chosen to enlighten. Adam and Eve are removed from the controlled installation
-into the wider [Eden](../eden/) region to subsist by their own labour. The
-cherubim and the "flaming sword which turned every way" are read, following
-Vorilhon, as the literal thing the imagery strains toward: "Soldiers with atomic
-disintegration weapons were placed at the entrance to the creators' residence to
-prevent human beings from stealing more scientific knowledge." The disclosure
-could not be undone — once the knowledge was out, the protective régime could not
-be restored — and so the settlement did what it could, sealing the archives and
-withdrawing the rest of the team.
-
-**The trajectory it opens.** The disclosure inaugurates the developmental line
-the rest of the primeval history compresses: the metallurgy and music of the line
-of Cain (Genesis 4), the long-lived antediluvian patriarchs (Genesis 5), the
-[Nephilim](../nephilim/) and the union of the "sons of God" with human women
-(Genesis 6), and the pre-Flood civilisation whose eventual advancement provokes
-the Council's destruction order and the [Great Flood](../great-flood/). It is
-also the first move of the [Theomachy](../theomachy/), the long conflict between
-creator factions that the disclosure sets going. The framework reads its own
-moment — the open disclosure of the Elohim to Aquarian-age humanity — as the
-structural counterpart of the Eden event: knowledge once withheld now offered
-across the same creator-created boundary.
-
-## Comparative traditions of forbidden knowledge
-
-Stories of a withheld gift, a defiant benefactor, and a punished disclosure recur
-widely, and the framework reads the closest of them as parallel memory rather than
-as mere coincidence — a comparative claim, offered as interpretation and held more
-loosely than the canon-internal reading above.
-
-The nearest Greek parallel is **Prometheus**, the Titan who steals fire from Zeus
-and gives it to humanity against the gods' will, and is chained to the Caucasus
-with an eagle at his liver for it (Hesiod; Aeschylus, *Prometheus Bound*). The
-structure is close to the Eden episode: a divine order withholding a
-knowledge-and-technology from humans, a disclosing figure who defies it out of
-regard for them, a punishment of that figure by confinement, and a human race
-that advances on the strength of what it was given. The **Pandora** narrative
-supplies a partial counter-image — a first woman whose act releases troubles into
-the world — though its logic differs, since Pandora releases evils rather than
-conferring knowledge.
-
-The **Mesopotamian Adapa** narrative is the most instructive of the Near Eastern
-parallels. Adapa, a human sage, is summoned before the sky-god Anu and is warned
-by his patron Ea not to eat the food he will be offered, on the claim that it is
-deadly; the food turns out to have been the bread and water of life, and Adapa,
-obeying the warning, forfeits immortality. The inversion is exact and pointed: a
-protective figure gives a false warning about a lethal substance, and the human
-loses a good he might have kept — the same interplay of prohibition, warning, and
-withheld gift that the corpus reads in Genesis 2–3, refracted through a
-distinct Mesopotamian framing. The **Epic of Gilgamesh** adds the serpent that
-steals the plant of rejuvenation from the bottom of the sea, a near neighbour of
-the Eden Tree of Life.
-
-The most direct reversal is the **gnostic** reading. Second- and third-century
-sects — the Ophites above all, and the Sethian material later recovered at Nag
-Hammadi — read the Eden serpent as a positive figure, a bringer of *gnosis*
-against a jealous demiurge who wanted humanity kept ignorant. The framework
-shares the structural intuition that the serpent transmitted something valuable
-and that reading the act as pure evil is mistaken; it parts company decisively on
-the wider theology. The gnostic tradition tends to reject the creator-god
-wholesale and to treat matter as a prison, whereas the corpus distinguishes
-*factions within* the creator civilisation — the Lucifer party against the
-Council — and holds neither the makers nor the material world to be evil. The
-framework's reading is, in this narrow sense, gnostic-adjacent on the serpent
-while non-gnostic on everything larger.
-
-## Scholarly and critical perspectives
-
-The framework's reading sits deliberately alongside the scholarship on Genesis 2–3
-rather than in place of it.
-
-**Source criticism.** Mainstream scholarship assigns Genesis 2:4b–3:24 to the
-Yahwist (J) material, marked by the compound divine name *YHWH Elohim*, an
-anthropomorphic portrait of a deity who walks in the garden, and a narrative-mythic
-texture distinct from the systematic Priestly account of Genesis 1. The
-commentaries of Claus Westermann, Gerhard von Rad, Gordon Wenham, Nahum Sarna, and
-E. A. Speiser read the passage as a theologically sophisticated story of the human
-condition, not a historical report. The framework does not dispute the analysis of
-the text's composition; it reads the seams as a memory carried through more than
-one channel rather than as pure literary invention.
-
-**Jewish reception.** The rabbinic tradition is notably various. The Talmud
-(Sanhedrin 70b) debates the tree's botanical identity — wheat, grape, fig, citron
-— without settling it. Maimonides, in the *Guide for the Perplexed* (I:2), reads
-the episode as a shift from purely rational apprehension to moral-evaluative
-thinking; Nahmanides reads the fruit as introducing a mixture of good and evil
-into a will that had known only the good. These are engaged as serious traditional
-readings of the same text.
-
-**Christian reception.** The dominant Western reading runs through Paul — "by one
-man sin entered into the world, and death by sin" (Romans 5:12) — and through
-Augustine, whose doctrine of inherited original sin made Genesis 3 the hinge of
-Western anthropology. The framework diverges here most sharply: it keeps the sense
-that the episode is pivotal while rejecting the moral-fall machinery, reading a
-political disclosure with political costs rather than a hereditary guilt requiring
-redemption. Elaine Pagels's *Adam, Eve, and the Serpent* (1988) documents how
-contested and late the Augustinian synthesis in fact was — a history the corpus
-reads as consistent with its own diagnosis.
-
-**Islamic reception.** The Quran names the tree *shajarat al-khuld*, the tree of
-immortality, and locates the tempter in *Iblis*, who refuses to bow to Adam and
-later whispers to the humans (Sura 2:30–39; 7:11–25; 20:115–123). The Islamic
-telling reads the episode primarily as a matter of forbidden endless life and
-places its antagonist in a different narrative role from the Hebrew serpent —
-a divergence the framework registers in its own terms rather than flattening into
-the biblical account.
-
-**Ancient-astronaut readings.** Earlier interventionist writers approach the tree
-as a real technological or political matter: Zecharia Sitchin reads it through an
-Enki-versus-Enlil conflict over the human genetic project, and Mauro Biglino's
-strict-literal Hebrew work reads Genesis 2–3 as a plainly physical account of the
-Elohim. The framework shares the premise of embodied creators and a real event
-but grounds its reading in the Raëlian canon rather than in Sitchin's Sumerian
-reconstruction, and declines Biglino's genetic reading of Genesis 3:15 in favour
-of the epistemic one — the transgression was the sharing of knowledge, not a
-bloodline.
-
-## See also
-
-- [Tree of Life](../tree-of-life/)
-- [Serpent](../serpent/)
-- [Lucifer](../lucifer/)
-- [Satan](../satan/)
-- [Eden](../eden/)
-- [Elohim](../elohim/)
-- [Yahweh](../yahweh/)
-- [Plurality of Gods](../plurality-of-gods/)
-- [Theomachy](../theomachy/)
-- [Nephilim](../nephilim/)
-- [Antediluvian](../antediluvian/)
-- [Great Flood](../great-flood/)
-- [Noah](../noah/)
-- [Babel](../babel/)
-- [Sodom and Gomorrah](../sodom-and-gomorrah/)
-- [Genesis](../genesis/)
-- [Hebrew Bible](../hebrew-bible/)
-- [Age of Leo](../../timeline/age-of-leo/)
-- [Age of Cancer](../../timeline/age-of-cancer/)
-- [Wheel of Heaven](../wheel-of-heaven/)
-- [Raël](../rael/)
-- [Message from the Designers](../message-from-the-designers/)
-- [Mauro Biglino](../mauro-biglino/)
-
-## References
-
-### Principal Raëlian source
-
-Vorilhon, Claude (Raël). *Le Livre qui dit la vérité*. 1974. The principal source articulation in "The Truth" chapter, "Genesis" section.
-
-Vorilhon, Claude (Raël). *Les Extra-Terrestres m'ont emmené sur leur planète*. 1975.
-
-Vorilhon, Claude (Raël). *Accueillir les Extra-Terrestres*. 1979.
-
-Vorilhon, Claude (Raël). *Message from the Designers*. Tagman Press, 2005. The consolidated English-language edition.
+The **tree of the knowledge of good and evil** (Hebrew *ʿetz ha-daʿat tov va-raʿ*) is the forbidden tree of the garden of {% <wiki slug="eden"> %}Eden{% </wiki> %} in Genesis 2 and 3.
+God allows the first human to eat from every tree but this one, and says that eating from it brings death.
+The {% <wiki slug="serpent"> %}serpent{% </wiki> %} tells the woman that it brings knowledge instead.
+She and the man eat, their eyes are opened, and they are sent out of the garden.{{ <cite id="genesis" text="[1]" title="Genesis 2:9–17; 3:1–24" /> }}
 
-### Hebrew Bible and New Testament primary text
+The story does not say what the knowledge of good and evil is.
+Interpreters have taken it for the sense of right and wrong, the maturity of an adult, sexual awareness, the art of civilization, the claim to decide good and bad for oneself, or knowledge of everything.{{ <cite id="skinner-genesis-icc" text="[2]" title="Skinner, pp. 95–97" /> }}{{ <cite id="4" text="[4]" title="Lee, p. 41, note 60" /> }}{{ <cite id="8" text="[8]" title="Walton, p. 145" /> }}
+They have also asked whether the warning came true, since the man does not die on the day he eats.
 
-The Hebrew Bible. Genesis 2:9, 2:16-17, 3:1-24; subsequent references in Ezekiel 28:13, 31:8-9, Joel 2:3, Isaiah 51:3. Various translations and editions.
+Jewish tradition gave the nameless fruit several names, among them grape, fig and wheat, and in northern Europe it became an apple in the Middle Ages.
+For most Christian writers the eating was the first sin.
+Some Gnostic writings of the first centuries CE turned the story around and praised the tree, which a jealous ruler had kept from humankind.{{ <cite id="nag-hammadi-library" text="[24]" title="The Nag Hammadi Library in English" /> }}
 
-The New Testament. Romans 5:12-21; 1 Corinthians 15:21-22, 45-49; Revelation 2:7, 22:2, 22:14, 22:19. Various translations and editions.
+## Name
 
-### Mainstream Genesis scholarship
+The Hebrew name is עֵץ הַדַּעַת טוֹב וָרָע.
+*Tov* and *raʿ*, “good” and “bad”, can mean what is right and wrong, but also what is pleasant and painful, or useful and harmful.{{ <cite id="skinner-genesis-icc" text="[2]" title="Skinner, p. 95" /> }}
+The word for “knowledge” is best taken as a verb with “good and bad” as its object, so that the phrase means “the tree of knowing good and bad”.
+The pair is often explained as a merism, a figure of speech in which two opposites stand for a whole.
+The Septuagint, the Greek translation begun in the third century BCE, has at 2:9 *to xylon tou eidenai gnōston kalou kai ponērou*, “the tree of the knowing knowledge of good and evil”.{{ <cite id="3" text="[3]" title="Fields, Hebrew and You" /> }}
+In Latin it became *lignum scientiae boni et mali*, with the word from which English “science” comes.{{ <cite id="19" text="[19]" title="Harvey, quoting Augustine" /> }}
 
-Westermann, Claus. *Genesis 1-11: A Commentary*. Augsburg, 1984. Originally *Genesis 1-11* (Neukirchener Verlag, 1974).
+## Text
 
-von Rad, Gerhard. *Genesis: A Commentary*. Westminster, 1972.
+### The command
 
-Wenham, Gordon J. *Genesis 1-15*. Word Biblical Commentary. Word Books, 1987.
+The tree is introduced together with the {% <wiki slug="tree-of-life"> %}tree of life{% </wiki> %} ({% <libref book="genesis-woh" chapter={2} verse={9}> %}Genesis 2:9{% </libref> %}).
+The command is given to the man before the woman is made:{{ <cite id="genesis" text="[1]" title="Genesis 2:16–17" /> }}
 
-Sarna, Nahum M. *Genesis: The JPS Torah Commentary*. Jewish Publication Society, 1989.
+> “From every tree of the garden you may freely eat; but from the tree of knowing good and bad — you shall not eat from it. For on the day you eat from it, you shall surely die.”
+>
+> ({% <libref book="genesis-woh" chapter={2} verse={16}> %}Genesis 2:16–17{% </libref> %})
 
-Speiser, E. A. *Genesis*. Anchor Bible. Doubleday, 1964.
+No reason is given.
+The German commentator Claus Westermann, like the German scholar Hermann Gunkel before him, compared the rule to a taboo, a ban without explanation.{{ <cite id="4" text="[4]" title="Lee, p. 36, note 50" /> }}
 
-Brueggemann, Walter. *Genesis*. Interpretation. John Knox Press, 1982.
+### The eating
 
-Hamilton, Victor P. *The Book of Genesis: Chapters 1-17*. New International Commentary on the Old Testament. Eerdmans, 1990.
+The woman tells the serpent that the fruit of “the tree which is in the midst of the garden” may be neither eaten nor touched ({% <libref book="genesis-woh" chapter={3} verse={3}> %}3:3{% </libref> %}).
+The serpent denies the danger:
 
-### Jewish rabbinic engagement
+> “You shall surely not die. For the Elohim knows that on the day you eat from it your eyes will be opened, and you will be like the Elohim, knowing good and bad.”
+>
+> ({% <libref book="genesis-woh" chapter={3} verse={4}> %}Genesis 3:4–5{% </libref> %})
 
-*The Babylonian Talmud*. Sanhedrin 70b and related passages. Various editions.
+She sees that the tree is good for food, a delight to the eyes and “desirable for gaining insight”.
+Both eat, “the eyes of the two of them were opened, and they knew that they were naked” ({% <libref book="genesis-woh" chapter={3} verse={6}> %}3:6–7{% </libref> %}).
+God then passes sentence on all three.
+The serpent is to crawl on its belly and eat dust, with “enmity” between its offspring and the woman's.
+The woman will bear children “in hardship”, and her husband “shall rule over” her.
+The man must sweat for his bread on cursed ground until he returns to the dust ({% <libref book="genesis-woh" chapter={3} verse={14}> %}3:14–19{% </libref> %}).
+God also confirms part of what the serpent said: “the human has become like one of us, knowing good and bad” ({% <libref book="genesis-woh" chapter={3} verse={22}> %}3:22{% </libref> %}).
+To keep the humans from the tree of life as well, he drives them out.{{ <cite id="genesis" text="[1]" title="Genesis 3:1–24" /> }}
 
-*Genesis Rabbah*. Various editions. c. 300-500 CE.
+### One tree or two
 
-Rashi (Solomon ben Isaac). *Commentary on the Pentateuch*. Various editions.
+The woman speaks of a single tree in the middle of the garden, and the tree of life plays no part between 2:9 and 3:22.
+The German scholar Karl Budde argued in 1883 that the original story had a single tree, the tree of knowledge.
+John Skinner, professor of Old Testament at Westminster College, Cambridge, whose commentary appeared in 1910, agreed, and traced the tree of life to a second version in which it too was forbidden.{{ <cite id="skinner-genesis-icc" text="[2]" title="Skinner, pp. 52–53, 58, 88, 94" /> }}
+The Swedish biblical scholar Tryggve Mettinger instead read both trees as one design: the first tests obedience, and the second is the reward that obedience would have earned.{{ <cite id="5" text="[5]" title="Mettinger, The Eden Narrative" /> }}
 
-Nahmanides (Moses ben Nahman). *Commentary on the Torah*. Various editions.
+### The phrase elsewhere in the Bible
 
-Maimonides, Moses. *The Guide for the Perplexed*. Trans. Shlomo Pines. University of Chicago Press, 1963. I:2 on the Tree of Knowledge.
+Small children “have no knowledge of good or evil” ({% <libref book="deuteronomy" chapter={1} verse={39}> %}Deuteronomy 1:39{% </libref> %}; compare {% <libref book="isaiah" chapter={7} verse={15}> %}Isaiah 7:15–16{% </libref> %}).
+A man of eighty asks, “can I discern between good and bad?” ({% <libref book="2-samuel" chapter={19} verse={35}> %}2 Samuel 19:35{% </libref> %}).
+King Solomon prays for the gift in order to judge his people ({% <libref book="1-kings" chapter={3} verse={9}> %}1 Kings 3:9{% </libref> %}).
+King David has it “as an angel of God”, and is said “to know all things that are in the earth” ({% <libref book="2-samuel" chapter={14} verse={17}> %}2 Samuel 14:17, 20{% </libref> %}).
+The phrase can thus mark an adult, a judge or a being with more than human knowledge.{{ <cite id="skinner-genesis-icc" text="[2]" title="Skinner, p. 95, note" /> }}
 
-### Christian theological engagement
+## Background
 
-Paul of Tarsus. *Epistle to the Romans*. New Testament primary text.
+### Date
 
-Augustine of Hippo. *De Civitate Dei* (*The City of God*). c. 413-426 CE.
+Chapters 2 and 3 belong to the part of {% <wiki slug="genesis"> %}Genesis{% </wiki> %} that older scholarship ascribed to an author called the Yahwist, and that many now call non-Priestly.
+Skinner thought them hardly older than the ninth century BCE; their age is disputed today.{{ <cite id="skinner-genesis-icc" text="[2]" title="Skinner, p. liv" /> }}
 
-Augustine of Hippo. *De Genesi ad Litteram*. c. 401-415 CE.
+### Mesopotamia
 
-Aquinas, Thomas. *Summa Theologiae*. c. 1265-1274. I.94-102.
+The Italian-born biblical scholar Umberto Cassuto remarked that no exact parallel to the two trees is known from the neighboring cultures.{{ <cite id="4" text="[4]" title="Lee, p. 41, note 60" /> }}
+Karel van der Toorn, historian of ancient religion at the University of Amsterdam, compares the story of Enkidu in the {% <wiki slug="epic-of-gilgamesh"> %}Epic of Gilgamesh{% </wiki> %}, a poem known from the eighteenth century BCE on.
+Enkidu lives among the animals until he sleeps with the prostitute Shamhat for six days and seven nights.
+The animals then flee from him, but he has “broad understanding”, she tells him “You are handsome, Enkidu, you are just like a god”, and she clothes him.{{ <cite id="6" text="[6]" title="Van der Toorn, Becoming Homo Erectus" /> }}
+Here nobody forbids the change, and no god is angered.
 
-Luther, Martin. *Lectures on Genesis*. 1535-1545.
+In the myth of Adapa, known from fragments of the early second millennium BCE on, the god Ea gives a man wisdom but “did not give him eternal life”.
+Adapa then loses the chance of immortality by obeying Ea, where the couple in Eden lose it by disobeying.{{ <cite id="8" text="[8]" title="Walton, p. 146" /> }}{{ <cite id="7" text="[7]" title="Dolansky, Five Ancient Near Eastern Myths" /> }}
 
-Calvin, John. *Commentary on Genesis*. 1554.
+A Mesopotamian cylinder seal of about 2200 to 2100 BCE in the British Museum shows two seated figures, a tree and a snake.
+George Smith, who worked at the museum in the nineteenth century, connected it with the temptation of Eve.
+The museum now describes a god and a worshipper beside a date palm, and sees “no reason to connect the scene” with Genesis.{{ <cite id="9" text="[9]" title="British Museum, Adam and Eve cylinder seal" /> }}
 
-Barth, Karl. *Church Dogmatics*. T&T Clark, 1932-1967. III/1.
+### Other traditions
 
-Niebuhr, Reinhold. *The Nature and Destiny of Man*. Scribner, 1941-1943.
+In the Greek poems of Hesiod, about 700 BCE, the Titan Prometheus steals fire for humankind, and Zeus takes revenge by sending the first woman ({% <libref book="theogony-woh" chapter={1} verse={565}> %}*Theogony* 565–593{% </libref> %}).{{ <cite id="10" text="[10]" title="Theogony 561–593" /> }}
+In *Works and Days* she is Pandora, who lifts the lid of a jar and lets out sorrow and disease.{{ <cite id="11" text="[11]" title="Works and Days 42–105" /> }}
+As in Genesis, a gain withheld by a god is paid for with toil and suffering, but what is stolen is fire, and the thief is himself divine.
+In the *Popol Vuh*, written by K'iche' Maya authors between 1554 and 1558 and known from a copy of the early eighteenth century, the first four men see and know everything.
+Their makers call it “a mistake that they have become like gods” and blur their eyes, so that knowledge is taken back and not seized.{{ <cite id="12" text="[12]" title="Popol Vuh, lines 4948–5130" /> }}
+In the Buddhist *Aggañña Sutta*, from the Pali canon of the last centuries BCE, shining beings taste the “savoury earth”; craving comes over them and their light disappears ({% <libref book="agganna-sutta-woh" chapter={1} verse={12}> %}1:12{% </libref> %}).{{ <cite id="13" text="[13]" title="Aggañña Sutta 1:11–16" /> }}
 
-### Islamic engagement
+## Reception
 
-The Quran. Sura 2 (al-Baqarah), Sura 7 (al-A'raf), Sura 20 (Ta-Ha). Various translations and editions.
+### Early Jewish writings
 
-al-Tabari. *Tafsir al-Tabari*. Various editions. c. 10th century CE.
+In the {% <wiki slug="book-of-enoch"> %}First Book of Enoch{% </wiki> %}, in a part usually dated to the third century BCE, the traveler sees “the tree of wisdom” in the far east.
+Its leaves are like those of the carob and “its fruit is like clusters of the vine” ({% <libref book="book-of-enoch-woh" chapter={32} verse={3}> %}1 Enoch 32:3–6{% </libref> %}).
+“Holy ones” eat from it and “know great wisdom”, and it is the tree “of which your father ate”.{{ <cite id="1-enoch-the-book-of-the-watchers-book-of-parables-astronomical-book" text="[14]" title="1 Enoch 32:3–6" /> }}
+The {% <wiki slug="book-of-jubilees"> %}Book of Jubilees{% </wiki> %}, of the second century BCE, explains the delayed death.
+Adam died at 930, seventy years short of a thousand, and “a thousand years are one day in the testimony of the heavens”, so that he did die on that day ({% <libref book="jubilees-woh" chapter={4} verse={30}> %}Jubilees 4:30{% </libref> %}).{{ <cite id="book-of-jubilees" text="[15]" title="Jubilees 4:29–30" /> }}
 
-### Kabbalistic engagement
+### The fruit
 
-*The Zohar*. c. 1280-1290 CE. Various editions.
+Genesis does not name the fruit.
+In the Babylonian Talmud, completed about the sixth century CE, three rabbis of the second century disagree.
+Rabbi Meir says the vine, because nothing brings so much woe as wine; Rabbi Nehemiah the fig, because the couple covered themselves with fig leaves; and Rabbi Judah wheat, because a child cannot say “father” and “mother” before it has tasted grain.{{ <cite id="16" text="[16]" title="Berakhot 40a; Sanhedrin 70a–b" /> }}
+Genesis Rabbah, a rabbinic commentary of the early fifth century CE, adds the citron.
 
-Scholem, Gershom. *Major Trends in Jewish Mysticism*. Schocken, 1941.
+Christian writers and artists long preferred the fig or the grape.
+The apple appears in France in the early twelfth century.
+The scholar of Jewish studies Azzan Yadin-Israel traces it to a change of language: Old French *pom*, “fruit”, came to mean “apple”.
+The older explanation, a play on Latin *malum*, “apple” and “evil”, has little support in the Latin commentaries.{{ <cite id="17" text="[17]" title="Yadin-Israel, How the Forbidden Fruit Became an Apple" /> }}
 
-Scholem, Gershom. *On the Kabbalah and Its Symbolism*. Schocken, 1965.
+### Medieval Jewish thinkers
 
-### Gnostic tradition
+Moses Maimonides, in the *Guide for the Perplexed* (about 1190), answers the objection that disobedience seems to have been rewarded with the noblest human faculty.
+He replies that Adam already had perfect intellect, which tells true from false.
+By eating he lost part of it, and gained only the lesser knowledge of what is held to be proper and improper.{{ <cite id="18" text="[18]" title="Guide for the Perplexed 1.2" /> }}
+Abraham ibn Ezra in the twelfth century and David Kimhi (1160–1235) held that the tree awakened sexual desire.
+Nahmanides (1194–1270) rejected this: the fruit gave free will, the power to choose good or evil.{{ <cite id="19" text="[19]" title="Harvey, Four Jewish Visions" /> }}
 
-Robinson, James M., ed. *The Nag Hammadi Library in English*. HarperSanFrancisco, 4th ed., 1996.
+In {% <wiki slug="kabbalah"> %}Kabbalah{% </wiki> %}, the Jewish mystical tradition, the tree of knowledge stands for Malkhut, the last of the ten powers through which God becomes manifest.
+For the Kabbalists of Gerona, and after them the *Zohar* of the late thirteenth century, it was bound together with the tree of life until Adam separated the two, which gave substance to the evil contained in it.{{ <cite id="34" text="[34]" title="Scholem, Kabbalah" /> }}
 
-Pagels, Elaine. *The Gnostic Gospels*. Random House, 1979.
+### Christianity
 
-Pagels, Elaine. *Adam, Eve, and the Serpent*. Random House, 1988.
+Paul, in the first century CE, wrote that “through one man sin entered into the world, and death through sin” ({% <libref book="romans" chapter={5} verse={12}> %}Romans 5:12{% </libref> %}).
+Theophilus, bishop of Antioch about 180 CE, defended the tree: it “was good, and its fruit was good”, and death lay in the disobedience.
+Adam was still “an infant in age” and was to receive knowledge later.{{ <cite id="20" text="[20]" title="To Autolycus 2.25" /> }}
+Irenaeus, bishop of Lyon in the same years, also thought of newly made humankind as “an infant”, not yet ready for perfection; by disobeying, Adam lost his “child-like mind”.{{ <cite id="23" text="[23]" title="Against Heresies 3.23.5; 4.38.1" /> }}
 
-Rudolph, Kurt. *Gnosis: The Nature and History of Gnosticism*. HarperSanFrancisco, 1987.
+Augustine (354–430), like Theophilus, held that the fruit was “not bad nor noxious, except because it was forbidden”; the command was light, and its breach came from pride.
+He also read the tree as an image of “the will's free choice”.{{ <cite id="city-of-god" text="[21]" title="City of God 13.21; 14.12–15" /> }}
+On this story Augustine elaborated the doctrine of original sin, inherited by all from {% <wiki slug="adam-and-eve"> %}Adam and Eve{% </wiki> %}.{{ <cite id="7" text="[7]" title="Dolansky, note 2" /> }}
+His opponent Julian of Eclanum, who knew Greek, objected to the Latin wording of Romans 5:12 on which he relied, “in whom all sinned”.{{ <cite id="35" text="[35]" title="Wang, On Augustine's Interpretation of Romans 5:12" /> }}
+Eastern Orthodox teaching holds that everyone bears the consequences, above all death, while “only Adam and Eve are guilty of that sin”.{{ <cite id="36" text="[36]" title="Orthodox Church in America, Original Sin" /> }}
+The historian of religion Elaine Pagels argued in *Adam, Eve, and the Serpent* (1988) that early Christians drew from the story a lesson of human freedom, and that with Augustine the stress moved to human depravity.{{ <cite id="pagels-adam-eve-serpent" text="[37]" title="Pagels, Adam, Eve, and the Serpent" /> }}{{ <cite id="38" text="[38]" title="Kirkus Reviews, 1988" /> }}
 
-### Contemporary psychological-mythological engagement
+In the *Book of Moses* (1830–31), a scripture of the Latter-day Saints, Eve is glad of the outcome: without the transgression they “never should have known good and evil” ({% <libref book="book-of-moses" chapter={5} verse={11}> %}Moses 5:11{% </libref> %}).{{ <cite id="book-of-moses" text="[22]" title="Moses 3:17; 5:11" /> }}
 
-Jung, Carl Gustav. *Symbols of Transformation*. Princeton University Press (Bollingen), 1956.
+### Gnostic writings
 
-Jung, Carl Gustav. *Mysterium Coniunctionis*. Princeton University Press (Bollingen), 1963.
+Irenaeus also reported a teaching in which the maker of the world forbids the tree, and his own mother, Sophia (“Wisdom”), uses the serpent to have the command broken.{{ <cite id="23" text="[23]" title="Against Heresies 1.30.7" /> }}
+Coptic books of the fourth century, found near Nag Hammadi in Egypt in 1945, contain similar readings.
+In *The Hypostasis of the Archons* the rulers of the world issue the ban, and the snake explains that “it was out of jealousy that he said this to you”.
+*The Testimony of Truth* asks, “what sort is this God?”, who “maliciously refused Adam from eating of the tree of knowledge”.
+In *The Apocryphon of John* the tree is the “Epinoia of the light”, a divine insight hidden from Adam, and Christ, not the serpent, brings the couple to eat.
+*The Gospel of Philip* sets two trees of knowledge side by side: “That one killed Adam, but here the Tree of Knowledge made men alive.”{{ <cite id="nag-hammadi-library" text="[24]" title="The Nag Hammadi Library in English" /> }}
 
-Campbell, Joseph. *The Masks of God*. 4 vols. Viking, 1959-1968.
+### Islam
 
-Fromm, Erich. *You Shall Be as Gods*. Holt, Rinehart and Winston, 1966.
+The Qur'an (seventh century CE) has one forbidden tree and does not call it a tree of knowledge.
+God says to Adam and his wife, “do not approach this tree” ({% <libref book="quran-woh" chapter={2} verse={35}> %}2:35{% </libref> %}).
+Satan claims that it would make them angels or immortal, and calls it the “tree of immortality” (7:20; 20:120).
+Adam repents and is forgiven (2:37).{{ <cite id="the-qur-an" text="[25]" title="Qur'an 2:35–37; 7:19–22; 20:120–122" /> }}
+The commentator Ibn Kathir, in the fourteenth century, lists the vine, barley, the date palm and the fig among the guesses, and the judgment of al-Tabari that nobody knows.{{ <cite id="26" text="[26]" title="Ibn Kathir on Qur'an 2:35–36" /> }}
 
-### Ancient-astronaut and alternative-history engagement
+### Modern philosophy
 
-Sitchin, Zecharia. *The 12th Planet*. Stein and Day, 1976.
+In an essay of 1786 Immanuel Kant retold the story as the first step of reason beyond instinct, “the first attempt at a free choice”, and as humankind's passage from nature to freedom.{{ <cite id="27" text="[27]" title="Schoof, Kantian Review 31" /> }}
 
-Sitchin, Zecharia. *The Wars of Gods and Men*. Avon, 1985.
+## Interpretation
 
-Biglino, Mauro. *Various works* (Italian-language scholarship).
+### What the knowledge is
 
-### Cross-cultural comparative scholarship
+Skinner called this “the most difficult question which the narrative presents”.{{ <cite id="skinner-genesis-icc" text="[2]" title="Skinner, p. 95" /> }}
+Six answers are widely held.
 
-Eliade, Mircea. *Patterns in Comparative Religion*. Sheed & Ward, 1958. (Substantial treatment of cosmic-tree symbolism.)
+The usual view, defended by Budde and later by the Scottish biblical scholar James Barr, is moral: the tree gives the ability to tell right from wrong.{{ <cite id="skinner-genesis-icc" text="[2]" title="Skinner, p. 96" /> }}{{ <cite id="4" text="[4]" title="Lee, p. 41, note 60" /> }}
+Skinner objected that a command already supposes that obedience is right, and asked whether God would withhold conscience from human beings.{{ <cite id="skinner-genesis-icc" text="[2]" title="Skinner, p. 96" /> }}
 
-Frazer, James G. *Folk-lore in the Old Testament*. 3 vols. Macmillan, 1918.
+A second view is that of maturity.
+For Gunkel the knowledge is the wider capacity and experience that divide the adult from the child.{{ <cite id="skinner-genesis-icc" text="[2]" title="Skinner, p. 96" /> }}
+Van der Toorn speaks of “the self-awareness and understanding that come with the transition from infancy and childhood to adolescence and adulthood”.{{ <cite id="6" text="[6]" title="Van der Toorn, Becoming Homo Erectus" /> }}
+For Robert S. Kawashima of the University of Florida the couple become legally competent adults, and the story is no fall.{{ <cite id="28" text="[28]" title="Kawashima, An Etiology for the Human Condition" /> }}
 
-Cook, Edward. *Solving the Mysteries of the Dead Sea Scrolls*. Zondervan, 1994.
+Others, among them the Swedish scholar Ivan Engnell, think of sexual knowledge.{{ <cite id="4" text="[4]" title="Lee, p. 41, note 60" /> }}
+The nakedness and the example of Enkidu support them, and so does the Hebrew verb: “the human knew his woman”, and she conceived ({% <libref book="genesis-woh" chapter={4} verse={1}> %}4:1{% </libref> %}).{{ <cite id="genesis" text="[1]" title="Genesis 4:1" /> }}
+Van der Toorn sees the overtone but notes that “nothing in the story says so explicitly”.{{ <cite id="6" text="[6]" title="Van der Toorn, Becoming Homo Erectus" /> }}
 
-### Mesopotamian Adapa and Gilgamesh sources
+A fourth view takes the knowledge as power over nature.
+Julius Wellhausen, the German scholar who gave the source theory of the Pentateuch its classic form, argued in 1878 that the knowledge “cannot be moral knowledge”.
+He meant “prying out the secret of things”, in order perhaps to learn God's secret “and imitate Him”, and added that “what is meant is what we call civilisation”: clothing, cities, metalwork and the tower of Babel.{{ <cite id="wellhausen-prolegomena" text="[29]" title="Wellhausen, Prolegomena, chapter 8" /> }}
+Skinner thought that this view alone does justice to God's words in 3:22, and that Gunkel's may be truer to the story told from 3:1 on.{{ <cite id="skinner-genesis-icc" text="[2]" title="Skinner, p. 96" /> }}
 
-Foster, Benjamin R. *Before the Muses: An Anthology of Akkadian Literature*. CDL Press, 3rd ed., 2005. (Includes the Adapa narrative.)
+A fifth view is autonomy: to eat is to claim the right to decide for oneself what is good and what is bad.
+Pope John Paul II gave this reading in 1993: the story teaches that “the power to decide what is good and what is evil does not belong to man, but to God alone”.{{ <cite id="39" text="[39]" title="Veritatis splendor 35" /> }}
+In 1969 the biblical scholar W. Malcolm Clark had already given the phrase a judicial setting.{{ <cite id="4" text="[4]" title="Lee, p. 41, note 60" /> }}
+Jonathan Harvey Walton, in a thesis of 2023, objects that theological readings of this kind usually rest on the logic of the punishment, and not on how the Hebrew phrase is used.{{ <cite id="8" text="[8]" title="Walton, p. 145" /> }}
 
-George, Andrew. *The Babylonian Gilgamesh Epic*. 2 vols. Oxford University Press, 2003.
+The German theologian Gerhard von Rad and others take “good and bad” as a phrase for everything there is to know.{{ <cite id="4" text="[4]" title="Lee, p. 41, note 60" /> }}
+The outcome speaks against it: in Walton's words the two “do not become superhuman wielders of insight and magic”, and what they notice is that they are naked.{{ <cite id="8" text="[8]" title="Walton, p. 147" /> }}
 
-Dalley, Stephanie. *Myths from Mesopotamia*. Oxford University Press, 1989; revised 2000.
+Walton himself proposes a general sense, the understanding of how the world ought to be ordered, which applies in morals, law and craft alike.{{ <cite id="8" text="[8]" title="Walton, pp. 149–151" /> }}
 
-### Greek Prometheus and Pandora sources
+### Whether the warning came true
 
-Hesiod. *Theogony*; *Works and Days*. Various translations and editions.
+God says that death will follow “on the day”, yet Adam lives to 930 ({% <libref book="genesis-woh" chapter={5} verse={5}> %}5:5{% </libref> %}).
+The Hebrew doubles the verb, *mot tamut*, to stress that death is certain, and the same phrase announces death sentences elsewhere in the Bible.{{ <cite id="4" text="[4]" title="Lee, pp. 36, 58–59, 64" /> }}
+Symmachus, a Greek translator of the second century CE, removed the difficulty by writing “you shall become mortal”.{{ <cite id="4" text="[4]" title="Lee, p. 29" /> }}
+Skinner insisted that immediate death was meant.{{ <cite id="skinner-genesis-icc" text="[2]" title="Skinner, p. 95" /> }}
+Barr concluded in 1984 that, measured by events, “God's utterance does not come very high in degree, and that of the serpent comes as high as it is possible to come”, though he did not call God a liar.
+The biblical scholar Walter Moberly, who debated the question with Barr, understands the death as alienation from God.
+John Day of Oxford calls the serpent's words a half-truth, because the couple lose the tree of life and so do die in the end.
+Chris W. Lee, in a thesis of 2018, takes the warning as the language of a death sentence, which was then not carried out.{{ <cite id="4" text="[4]" title="Lee, pp. 32, 44–47, 57, 64–65" /> }}
+Joseph Ryan Kelly reads it as advice about a danger and not as a threat of punishment.{{ <cite id="30" text="[30]" title="Kelly, The Secret of the Garden of Eden" /> }}
 
-Aeschylus. *Prometheus Bound*. Various translations and editions.
+### Ancient astronaut literature
 
-### Web resources
+Outside biblical scholarship, in the literature of the {% <wiki slug="ancient-astronaut-hypothesis"> %}ancient astronaut hypothesis{% </wiki> %}, the French writer {% <wiki slug="jean-sendy"> %}Jean Sendy{% </wiki> %} read the story in 1969 as a memory of teachers from the sky.
+Their human pupils were warned that they would die if they entered a laboratory and “ate” the books and pictures kept there.{{ <cite id="sendy-ces-dieux" text="[31]" title="Sendy, Ces dieux qui firent le ciel et la terre, chapter 29" /> }}
 
-"Tree of the knowledge of good and evil." *Wikipedia*. <https://en.wikipedia.org/wiki/Tree_of_the_knowledge_of_good_and_evil>.
+## In Wheel of Heaven
 
-"Tree of life (biblical)." *Wikipedia*. <https://en.wikipedia.org/wiki/Tree_of_life_(biblical)>.
+*The Book Which Tells the Truth* (1974), the first Raëlian book, places the garden among the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}, the human-like creators of life.
+The command, it says, meant “do not touch the scientific books or you will die” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={29}> %}2:29–30{% </libref> %}).
+{% <claim type="framework" id="woh-claim-0018"> %}Here the tree is the scientific knowledge of the creators in Eden, withheld so “that the created would not surpass the creator”{% </claim> %} ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={28}> %}2:28{% </libref> %}).
+The “serpent” is a small group of them who wanted to teach it and were exiled on Earth ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={35}> %}2:35–39{% </libref> %}), led, in Raël's later account, by {% <wiki slug="lucifer"> %}Lucifer{% </wiki> %} ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={22}> %}*Let's Welcome the Extraterrestrials* 2:22–24{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[33]" title="Let's Welcome the Extraterrestrials 2:22–24" /> }}
+The humans “understood that they too could become creators” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={37}> %}2:37{% </libref> %}).
+To the creators who decided on the Flood, evil was “the desire to become a people equal to its creators, a scientific and independent people”; good was that man “should remain a primitive being” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={57}> %}2:57{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[32]" title="The Book Which Tells the Truth 2:28–42; 2:55–58" /> }}
 
-"Forbidden fruit." *Wikipedia*. <https://en.wikipedia.org/wiki/Forbidden_fruit>.
-
-"Adam and Eve." *Wikipedia*. <https://en.wikipedia.org/wiki/Adam_and_Eve>.
-
-"Adapa." *Wikipedia*. <https://en.wikipedia.org/wiki/Adapa>.
-
-"Prometheus." *Wikipedia*. <https://en.wikipedia.org/wiki/Prometheus>.
-
-"Yggdrasil." *Wikipedia*. <https://en.wikipedia.org/wiki/Yggdrasil>.
-
-"Birch bark manuscript." *Wikipedia*. <https://en.wikipedia.org/wiki/Birch_bark_manuscript>.
+Wheel of Heaven agrees with several Gnostic writings that the serpent told the truth, but sees the creators as divided, neither ignorant nor evil.
+It places the command in the Age of Leo (11,010 to 8,850 BCE), since Yahweh dates the first humans to “some 13,000 years ago” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={208}> %}2:208{% </libref> %}), and, by conjecture, the eating in the Age of Cancer (8,850 to 6,690 BCE).{{ <cite id="lets-welcome-the-extraterrestrials" text="[33]" title="Let's Welcome the Extraterrestrials 2:208" /> }}
