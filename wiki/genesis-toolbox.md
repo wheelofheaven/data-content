@@ -144,7 +144,7 @@ Atomic energy “in a closed circuit”, solar energy and other sources supply t
 That a thing can be done is no evidence that it was done.
 
 Several of these means were already discussed when the book appeared in 1974.
-The Plowshare tests were still going on,{{ <cite id="12" text="[12]" title="Plowshare Program" /> }} and Sendy's astronauts of 1969 had left probes in orbit.{{ <cite id="sendy-ces-dieux" text="[3]" title="Sendy 1969" /> }}
+The Plowshare Program had held its last test in May 1973,{{ <cite id="12" text="[12]" title="Plowshare Program" /> }} and Sendy's astronauts of 1969 had left probes in orbit.{{ <cite id="sendy-ces-dieux" text="[3]" title="Sendy 1969" /> }}
 The technology of the book can therefore also be read as that of its own time.
 
 Biologists hold that all life on Earth shares a common ancestor and diversified by descent with modification,{{ <cite id="24" text="[24]" title="An Introduction to Evolution" /> }} and fossils of microorganisms are about 3.4 billion years old.{{ <cite id="25" text="[25]" title="When Did Life Originate?" /> }}
