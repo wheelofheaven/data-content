@@ -1,382 +1,209 @@
 +++
 title = "Noahic Covenant"
 slug = "noahic-covenant"
-description = "The Noahic Covenant is, in the Wheel of Heaven framework, the post-flood arrangement sealed at the altar Noah built after leaving the ark (Genesis 8:20-9:17), marked by the rainbow and by the promise never again to destroy the earth by flood. The corpus reads it not as a one-sided decree from a distant God but as a private compact between two parties who had just acted together against orders: the exiled Lucifer faction of creators, who built and crewed the ark, and Noah's family, who survived the Great Flood aboard it. On this reading the covenant is the founding charter of the Alliance — the durable partnership between the creators who sided with their creation and the human lineage they preserved — and it stands apart from the home-world Council of the Eternals that had ordered the destruction of both. The Council is absent from the altar scene; its later surprise at Babel shows it was never a party. The terms are mutual: the exiled creators commit to take no part in any future destruction of humanity and acknowledge the legitimacy of human scientific progress, reversing the grievance the Council had used to justify the flood; the humans commit to gratitude, rebuilding, and ritual recognition through offerings. The rainbow (Hebrew קֶשֶׁת keshet, both 'rainbow' and 'bow' as weapon) is read as the war-bow hung up and retired. Later Jewish tradition derives the Seven Noahide Laws (Talmud Sanhedrin 56a) from the covenant. The Noahic Covenant is the first in the biblical covenant sequence — Abrahamic, Mosaic, Davidic, New, and the anticipated Aquarian-age covenant — read as successive re-formations of the same post-flood Alliance."
+description = "The Noahic Covenant is the promise of Genesis 9 that no flood will destroy the Earth again, with the bow as its sign: text, bow debate, Noahide laws, reception."
 template = "wiki-page.html"
 toc = true
 
 [extra]
-same_as = ["https://www.wikidata.org/wiki/Q136618973", "https://en.wikipedia.org/wiki/Noahic_Covenant"]
+same_as = ["https://www.wikidata.org/wiki/Q10353803", "https://en.wikipedia.org/wiki/Noahic_Covenant"]
 category = "Events & Narratives"
-claim_type = "framework"
+entry_type = "event"
+claim_type = "direct"
 core_claim_ids = ["woh-claim-0010", "woh-claim-0045"]
 core_versions = { woh-claim-0010 = "0.2.0", woh-claim-0045 = "0.1.0" }
-editorial_pass = "2026-07"
-entry_type = "event"
-alternative_names = ["the Noahic Covenant", "the post-flood covenant", "the rainbow covenant", "the Noahide covenant (Jewish-tradition designation)", "the originary biblical covenant"]
-timeline = ["age-of-gemini"]
+editorial_pass = "2026-12"
+timeline = ["gemini"]
+summary = "The Noahic Covenant is the agreement that God makes in Genesis 9 with Noah, his descendants and every living creature after the Flood. It promises that no flood will destroy the Earth again and has the bow in the cloud as its sign; the same passage allows meat and forbids eating blood and killing people. Jewish tradition connects with it seven laws for all humankind."
+alternative_names = ["Covenant with Noah", "Rainbow covenant", "Berit Noach (Hebrew בְּרִית נֹחַ)"]
+keywords = ["Noahic covenant", "rainbow", "keshet", "berit", "Noahide laws", "Genesis 9"]
 see_also = [
-    { title = "Noah", path = "wiki/noah", description = "The human partner of the exiled creators and the covenant's junior party." },
-    { title = "Great Flood", path = "wiki/great-flood", description = "The Age of Gemini cataclysm the covenant answers and closes." },
-    { title = "Lucifer", path = "wiki/lucifer", description = "The exiled-creator faction that becomes the covenant's senior party at the altar." },
-    { title = "The Alliance", path = "wiki/the-alliance", description = "The cross-civilizational partnership the covenant founds." },
-    { title = "Yahweh", path = "wiki/yahweh", description = "The Council president on whose post-flood vote the never-again commitment rests." },
-    { title = "Babel", path = "wiki/babel", description = "The later project whose Council surprise shows the covenant's private character." },
-    { title = "Hebrew Bible", path = "wiki/hebrew-bible", description = "The source of the Genesis 8-9 covenant narrative and its rainbow token." },
-    { title = "New Commandments", path = "wiki/new-commandments", description = "The Aquarian-age covenant closing the sequence the Noahic Covenant opens." },
+    { title = "Noah", path = "/wiki/noah/", description = "The patriarch with whom the covenant is made, and his story in later tradition." },
+    { title = "Great Flood", path = "/wiki/great-flood/", description = "The deluge of Genesis 6–9 and the flood stories related to it." },
+    { title = "Noah's Ark", path = "/wiki/noahs-ark/", description = "The vessel of Genesis 6–8, its measurements and the search for its remains." },
+    { title = "Abraham", path = "/wiki/abraham/", description = "The patriarch of the next covenants in Genesis, with circumcision as a sign." },
+    { title = "The Alliance", path = "/wiki/the-alliance/", description = "The Wheel of Heaven term for the lasting bond between the creators and humankind." },
+    { title = "Book of Jubilees", path = "/wiki/book-of-jubilees/", description = "The retelling of Genesis that ties the covenant to the Feast of Weeks." },
+    { title = "Age of Gemini", path = "/timeline/age-of-gemini/", description = "The world age that the Wheel of Heaven timeline opens with the Flood." },
+]
+references = [
+    { id = "genesis", locator = "Genesis 6:18; 8:20–9:17", note = "Quoted from the Wheel of Heaven translation of the Hebrew." },
+    { id = "skinner-genesis-icc", locator = "pp. 157–158; 169–174", note = "Read directly. The commentary on the sacrifice, the commands and the bow." },
+    { title = "Berit (covenant), Semantics of Ancient Hebrew Database", author = "Paul Sanders and Michaël N. van der Meer", date = "2025", url = "https://sahd-online.com/words/brith/", note = "Read directly. A dictionary article on the word, its proposed origins and its ancient translations." },
+    { id = "wellhausen-prolegomena", locator = "chapter VIII, on the flood story", note = "Read directly in the English translation of 1885." },
+    { title = "The Covenant with Noah and the Noachic Commandments, in From Creation to Abraham", author = "John Day", date = "2022", locator = "pp. 151–152", url = "https://scripturalmormonism.blogspot.com/2023/06/john-day-on-symbolism-of-rainbow-in.html", note = "Read in the long extract on the bow quoted at the linked page, not in the book." },
+    { title = "The Mesopotamian Origin of the Biblical Flood Story, TheTorah.com", author = "John Day", date = "2020", url = "https://www.thetorah.com/article/the-mesopotamian-origin-of-the-biblical-flood-story", note = "Read directly. Reports Tikva Frymer-Kensky's article of 1977 on Atra-ḫasīs and Genesis 1–9." },
+    { id = "heidel-gilgamesh-ot", locator = "pp. 258–259", note = "Read directly in an online transcription. On the search for a Babylonian parallel to the covenant." },
+    { title = "Epic of Gilgamesh, Tablet XI", url = "/library/gilgamesh-woh/", locator = "lines 157–171; 183–195", note = "Wheel of Heaven translation from the Nineveh tablets." },
+    { title = "Isaiah 24:5; 54:9–10; Jeremiah 33:20–25; Ezekiel 1:28; Hosea 2:18", url = "/library/isaiah-woh/", note = "Isaiah and Ezekiel in the Wheel of Heaven translation; Hosea in the World English Bible, Jeremiah in the American Standard Version." },
+    { id = "book-of-jubilees", locator = "Jubilees 6:1–22; 7:20–33", note = "Quoted from the Wheel of Heaven translation of a 15th-century Ge'ez manuscript." },
+    { title = "Antiquities of the Jews 1.3.7–8", author = "Flavius Josephus, translated by William Whiston", date = "1737", url = "https://www.gutenberg.org/ebooks/2848", note = "Read directly." },
+    { title = "Babylonian Talmud, Sanhedrin 56a–b and 59a–b; Berakhot 59a (Soncino edition)", author = "Translated by Jacob Shachter, H. Freedman and Maurice Simon", date = "1935–1948", url = "http://www.halakhah.com/sanhedrin/sanhedrin_56.html", note = "Read directly." },
+    { title = "Laws, Noachian, The Jewish Encyclopedia, volume 7", author = "Isidore Singer and Julius H. Greenstone", date = "1904", url = "https://www.jewishencyclopedia.com/articles/9679-laws-noachian", note = "Read directly." },
+    { title = "Noachide Laws, Encyclopaedia Judaica, second edition", date = "2007", url = "https://www.jewishvirtuallibrary.org/noachide-laws", note = "Read directly at the Jewish Virtual Library. Cites the Tosefta and Maimonides." },
+    { title = "Public Law 102-14 (Education Day, U.S.A.), 105 Stat. 44", author = "United States Congress", date = "1991", url = "https://www.govinfo.gov/content/pkg/STATUTE-105/pdf/STATUTE-105-Pg44.pdf", note = "Read directly." },
+    { title = "Decree of the Council of Jerusalem (Acts 15), part 2: The Decree's Purpose", author = "Grace Communion International", url = "https://archive.gci.org/articles/decree-of-the-council-of-jerusalem-acts-15-part-2-the-decrees-purpose/", note = "Read directly. A church study that quotes Jack T. Sanders and Stephen G. Wilson on the two explanations of the decree." },
+    { title = "Kuyper on Common Grace, Credo Magazine", author = "Abraham Kuyper", date = "2023", url = "https://credomag.com/2023/10/kuyper-on-common-grace/", note = "Read directly. An extract from the English translation of Common Grace (1902–1904)." },
+    { title = "'As in the Days of Noah...' (5), Reformed Free Publishing Association", author = "Daniel Holstege", url = "https://rfpa.org/blogs/news/as-in-the-days-of-noah-5", note = "Read directly. Reports the criticism of Kuyper by Henry Danhof and Herman Hoeksema." },
+    { title = "The Noahic Covenant's Importance for Government, 9Marks", author = "David VanDrunen", url = "https://www.9marks.org/?p=272328", note = "Read directly." },
+    { id = "the-qur-an", locator = "33:7", note = "A plain rendering of the Arabic." },
+    { id = "the-book-which-tells-the-truth", locator = "2:58–68", note = "The first dictated Message, on the time after the Flood." },
+    { id = "lets-welcome-the-extraterrestrials", locator = "1:68–69; 2:27–28", note = "Raël's own explanation of the soul, and his account, published in 1979, of further revelations." },
+    { title = "Covenant, The Jewish Encyclopedia, volume 4", author = "Kaufmann Kohler and others", date = "1903", url = "https://www.jewishencyclopedia.com/articles/4714-covenant", note = "Read directly." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Post-flood political-religious event; founding of the alliance between the exiled Lucifer faction of creators and the surviving humans led by Noah"],
-    ["hebrew_term", "בְּרִית (brit, 'covenant, alliance, agreement')"],
-    ["biblical_location", "Genesis 8:20-9:17 (the principal narrative); subsequent references at Isaiah 24:5, Isaiah 54:9, Jeremiah 33:20-26, Hosea 6:7"],
-    ["biblical_dating", "Immediately after the Age of Gemini flood event (c. 6,690 BCE in the corpus chronology); mainstream biblical scholarship treats Genesis 9 as Priestly (P) composition, c. 6th century BCE"],
-    ["principal_source", "*The Book Which Tells the Truth* (Vorilhon, 1974), 'The Truth' chapter; consolidated in *Message from the Designers* (2005); principal corpus engagement in the Age of Gemini chapter"],
-    ["core_corpus_articulation", "Private arrangement between the exiled Lucifer faction of creators and the surviving humans led by Noah; founding of the Alliance, distinct from the home-world Council whose non-participation is shown by its later surprise at Babel"],
-    ["covenant_parties", "Exiled creators (the Lucifer faction, senior party); Noah and his family (the Eden-lineage survivors, junior party)"],
-    ["covenant_terms", "Exiled creators: non-participation in any future destruction of humanity; acknowledgment of the legitimacy of human scientific progress. Humans: gratitude, productive rebuilding, ritual recognition through offerings"],
-    ["covenant_sign", "Rainbow (Hebrew קֶשֶׁת keshet, dual meaning rainbow + bow-as-weapon); the bow used against the earth now hung in the cloud as the token of a laid-down weapon"],
-    ["seven_noahide_laws", "Later Jewish rabbinic articulation (Talmud Sanhedrin 56a-60a): prohibitions of idolatry, blasphemy, murder, sexual immorality, theft, and eating flesh from a living animal; plus the positive requirement of courts of justice"],
-    ["distinguished_from", "The home-world Council (not a party to the covenant); the subsequent biblical covenants (Abrahamic, Mosaic, Davidic, New — sequential elaborations); mainstream Christian covenant theology (which treats the covenant as an agreement with a single divine party rather than as a private creator-human arrangement)"],
-    ["status_in_framework", "Foundational post-flood event; the originary covenant founding the sequence that structures all subsequent alliance activity"],
+    ["type", "Covenant of the Hebrew Bible"],
+    ["hebrew_term", "בְּרִית (*berit*), 'covenant'"],
+    ["main_source", "Genesis 8:20–9:17"],
+    ["parties", "God; Noah, his descendants and every living creature"],
+    ["promise", "No flood will again destroy all life"],
+    ["commands", "To multiply; not to eat blood; not to shed human blood"],
+    ["sign", "The bow in the cloud (Hebrew קֶשֶׁת, *keshet*)"],
+    ["later_law", "The seven laws of the children of Noah (Noahide laws)"],
 ]
 +++
 
-**The Noahic Covenant** is the post-flood agreement recorded in Genesis
-8:20–9:17: the arrangement sealed at the altar [Noah](../noah/) built after
-leaving the ark, marked by the rainbow set in the cloud and by the promise that
-the earth would never again be destroyed by flood. In the Wheel of Heaven
-framework it is read not as a one-sided decree handed down by a distant God but
-as a private compact between two parties who had just acted together against
-orders — the exiled [Lucifer](../lucifer/) faction of creators, who built and
-crewed the ark, and Noah's family, who survived the [Great Flood](../great-flood/)
-aboard it. On that reading the covenant is the founding charter of
-[the Alliance](../the-alliance/), the durable partnership between the creators
-who sided with their creation and the human lineage they preserved, and it
-stands deliberately apart from the home-world
-[Council of the Eternals](../council-of-the-eternals/) that had ordered the
-destruction of both. The principal articulation is Claude Vorilhon's *The Book
-Which Tells the Truth* (1974).
-
-## Etymology and naming
-
-The Hebrew term is בְּרִית (*brit*) — "covenant," "alliance," "binding pact." Its
-most cited etymology connects it to a root meaning "to cut," recalling the
-ancient Near Eastern practice of *cutting* a covenant: sacrificial animals were
-divided and the parties passed between the pieces, invoking that fate on
-whoever broke faith — the rite [Abraham](../abraham/) performs in Genesis
-15:9–21. A secondary proposal links *brit* to Akkadian *birītu* ("bond,
-fetter"), stressing the binding character of the agreement. The Septuagint
-renders *brit* with Greek διαθήκη (*diathēkē*, "covenant, testament"), the term
-that later underwrites the "Old" and "New Testament" vocabulary; the Vulgate
-uses Latin *foedus* and *testamentum*; the Quran speaks of covenant as ميثاق
-(*mīthāq*) and عهد (*ʿahd*).
-
-The sign of this particular covenant turns on a second word. Hebrew קֶשֶׁת
-(*keshet*) means both "rainbow" and "bow" — the archer's weapon — and that
-double sense carries interpretive weight in the framework's reading, treated
-below.
-
-## The Genesis 9 covenant
-
-The covenant unfolds across three movements in Genesis 8:20–9:17.
-
-**The altar (Genesis 8:20–22).** Noah builds an altar and offers burnt
-offerings, and the text records the response: *"I will not again curse the
-ground any more for man's sake ... neither will I again smite any more every
-thing living, as I have done."* The seasons are guaranteed to hold — *"seedtime
-and harvest, and cold and heat, and summer and winter, and day and night shall
-not cease"* — a restoration of ordinary conditions after the cataclysm.
-
-**The blessing and the commands (Genesis 9:1–7).** Noah and his sons receive
-the charge of Eden renewed — *"Be fruitful, and multiply, and replenish the
-earth"* — and dominion over the animals, now with permission to eat meat. That
-permission carries its first restriction: *"flesh with the life thereof, which
-is the blood thereof, shall ye not eat."* And it carries the covenant's central
-moral command, the prohibition on shedding human blood, grounded in humanity's
-created likeness: *"Whoso sheddeth man's blood, by man shall his blood be shed:
-for in the image of God made he man."*
-
-**The covenant and its sign (Genesis 9:8–17).** The formal covenant is
-established with Noah, his descendants, and "every living creature" that left
-the ark. Its content is the "never again": *"neither shall all flesh be cut off
-any more by the waters of a flood; neither shall there any more be a flood to
-destroy the earth."* Its sign is the rainbow — *"I do set my bow in the cloud"*
-— given "for perpetual generations."
-
-## The Wheel of Heaven reading
-
-**A private arrangement, not a decree.** The framework reads the altar scene as
-the formalizing of a partnership between two parties who had just defied the
-Council together. The creators who preserved Noah were the exiled Lucifer
-faction — the dissenting minority who had carried out the [Eden](../eden/)
-disclosure and been exiled for it, the same faction the serpent of Genesis 3
-stands for. They are not to be confused with [Satan](../satan/), who led the
-home-world abolitionists arguing that the human experiment should be ended; {% <claim type="framework" id="woh-claim-0010"> %}the
-flood was the abolitionist program carried out, and the ark was mounted against
-it.{% </claim> %} Noah's family were the operational partners in that rescue, and the
-covenant records their joint position now that the waters had gone down.
-
-The home-world Council is conspicuously absent from the scene. The text reports
-no consultation with it, and its later reaction to [Babel](../babel/) betrays
-that it was never a party: *"The people on our planet became frightened when
-they heard about this. They were still observing the Earth and knew that life
-had not been destroyed."* A party to the covenant would have known at the time;
-the Council learns by observation, centuries on. The covenant, in short, is
-local — struck on the ground between the exiled creators and the survivors, not
-ratified from the home world.
-
-**The founding of the Alliance.** {% <claim type="speculative" id="woh-claim-0045"> %}This is the moment [the Alliance](../the-alliance/)
-comes into being: a cross-civilizational partnership with the exiled creators as
-senior partner and Noah's line as junior partner.{% </claim> %} Its terms are mutual. The
-creators commit to take no part in any future destruction of humanity — a
-commitment that means something precisely because they have just refused to do
-so — and they acknowledge the legitimacy of human scientific progress,
-reversing the very grievance the Council had used to justify the flood. The
-humans commit to gratitude, to rebuilding, and to ritual recognition, which is
-what the burnt offerings of Genesis 8:20 enact. Everything that follows in the
-post-flood biblical narrative happens inside the political framework this
-covenant establishes.
-
-**Yahweh's post-flood vote and the "never again."** The exiled faction on the
-ground could bind only itself; a guarantee that the earth would not be struck
-again required a decision at the level that had ordered the strike. Here the
-framework reads [Yahweh](../yahweh/) — president of the Council of the Eternals
-— as the figure who secured that outcome through the Council's own politics. The
-biblical "I will not again ... smite any more every thing living" is read not as
-a change of divine temperament but as the record of a decision taken among the
-Eternals: after the flood, humanity was argued for and allowed to continue. The
-"never again" rests on that vote rather than on a softened mood, and it is the
-institutional counterpart to the private compact sealed at the altar. The
-promise is, notably, specific — that *a flood to destroy the earth* will not
-recur — a pledge against repeating this particular kind of strike rather than a
-blanket guarantee of preservation, a precision the framework reads as consistent
-with a negotiated political undertaking.
-
-**The image and the blood.** The command of Genesis 9:6 grounds the prohibition
-on bloodshed in the *imago Dei* — humanity made "in the image of God." The
-framework reads this likeness literally: humans were fashioned in the creators'
-own image in the [Eden](../eden/) laboratories, and it is that kinship, not an
-abstract sanctity, that gives the blood-prohibition its force. The dietary rule
-that pairs with it — meat permitted, blood withheld — becomes, on this reading,
-the practical charter of the post-flood order rather than an arbitrary taboo:
-the first legislation of a community that has just been re-founded and now has
-to be told how to live.
-
-**The rainbow as a laid-down weapon.** The double meaning of *keshet* — rainbow
-and war-bow — carries the covenant's central gesture. The bow that had been
-turned against the earth is now hung in the cloud, set aside, no longer to be
-drawn: the visible rainbow is the token of a weapon retired. That the sign
-appears in the shared sky, visible to creators and humans alike, fits its
-function as the emblem of a bilateral covenant rather than a message aimed at
-one party. A complementary technical reading is also available — that the
-post-flood atmosphere, cleared and reset to a new equilibrium, simply began to
-throw the rainbow pattern as it now does, so that the renewed sky itself is the
-sign that conditions had stabilized. Both are offered as readings of the text
-rather than as claims the text states outright.
-
-**A three-part political world.** The covenant leaves three actors on the board
-rather than two: the home-world Council; the exiled-creator-and-human Alliance
-bound by the covenant on Earth; and the broader human population of the other
-post-flood lineages, who are not parties to it. The distinction matters for
-everything that follows. Many acts the Hebrew Bible ascribes to "Yahweh" or to
-"Elohim" in later chapters are, on this reading, the Alliance acting on its
-covenant commitments — protecting, teaching, intervening for its human partners;
-others are the Council acting against the Alliance or its work. The text uses
-one vocabulary for both because its authors did not have the political
-distinction the framework is drawing.
-
-## The covenant sequence
-
-The framework reads the Noahic Covenant as the first of a line, each later
-covenant a re-formation of the same Alliance for a new age:
-
-- **The Abrahamic Covenant** (Genesis 15, 17) narrows the arrangement to a
-  single lineage, with the promises of land and innumerable descendants and the
-  sign of circumcision.
-- **The Mosaic Covenant** (Exodus 19–24) reformulates it for the Israelite
-  people at Sinai, with the Decalogue and the covenant code as its detailed
-  terms.
-- **The Davidic Covenant** (2 Samuel 7) extends it to a royal dynasty and the
-  messianic line.
-- **The New Covenant** (Jeremiah 31:31–34, and its Christian reception) recasts
-  it for the Piscean age — "written on the heart" rather than on stone.
-- **The Aquarian-age covenant** anticipated in the corpus is the next
-  re-formation, the one the open return at the embassy is expected to inaugurate.
-
-Each of these specifies a particular party or a new scope while operating
-within the framework the Noahic Covenant first established. The pattern the
-framework reads is a repeated narrowing to a chosen lineage followed by a
-re-widening toward all humanity — the shape of a single partnership carried
-forward across the ages rather than a series of unrelated pacts.
-
-## The Noahide laws in Jewish tradition
-
-Later Jewish tradition read out of the covenant a universal ethic. The rabbinic
-**Seven Laws of Noah** (שבע מצוות בני נח, *sheva mitzvot bnei Noaḥ*), set out
-principally at Talmud *Sanhedrin* 56a–60a, are understood as binding on all
-humanity rather than on Israel alone: prohibitions of idolatry, blasphemy,
-murder, sexual immorality, theft, and eating flesh torn from a living animal,
-together with the positive duty to establish courts of justice. Two of the
-seven read directly off Genesis 9 — the prohibition on the "limb from the
-living" (Genesis 9:4) and the prohibition on bloodshed (Genesis 9:6).
-Maimonides systematized the framework in the *Mishneh Torah* (*Hilchot
-Melachim* 8–10), where the *ger toshav*, the "resident alien" who keeps the
-Noahide laws, holds a recognized status; in the modern period the
-Chabad-Lubavitch movement has made Noahide observance the subject of an active
-outreach to non-Jews.
-
-The framework treats this rabbinic construction as a reasonable systematization
-of the covenant's ethical content rather than as part of the Genesis text
-itself — a later reading, in its own tradition's voice, of what the post-flood
-settlement required. It notes in passing that the corpus's own Aquarian-age
-ethical program, the [New Commandments](../new-commandments/), sits in the same
-line of covenant articulations, without collapsing the two into one.
-
-## Scholarly and critical perspectives
-
-The covenant of Genesis 9 carries a large scholarly literature, and the
-framework's reading is offered alongside it rather than in its place.
-
-- **Source criticism.** Mainstream historical-critical scholarship assigns
-  Genesis 9 largely to the Priestly source (P), composed in or after the
-  Babylonian exile, and reads the Noahic covenant as a deliberately universal
-  covenant — with all flesh, sealed by a cosmic sign — set before the
-  particular covenants with Abraham and Israel (Westermann; Sarna). The
-  framework does not dispute that Genesis is a composite text; it reads the
-  seams as evidence of a memory carried through more than one channel.
-- **Ancient Near Eastern treaty form.** Since Mendenhall and Weinfeld, scholars
-  have shown that the biblical covenants share the structure of second-millennium
-  Hittite suzerain-vassal treaties — preamble, historical prologue, stipulations,
-  witnesses, blessings and curses. Where the mainstream reads a literary
-  borrowing of a diplomatic form, the framework reads the form as fitting
-  because the underlying reality was itself a political agreement between
-  distinct parties.
-- **Christian covenant theology.** The Reformed federal tradition (Cocceius;
-  the Westminster divines) and later dispensationalism both make the biblical
-  covenants the scaffolding of salvation history, the Noahic covenant marking
-  God's universal forbearance toward all creation. The framework reads the same
-  material as political rather than salvation-historical, and registers the
-  theological systems as developments of the text rather than as reconstructions
-  of the event behind it.
-- **Islamic engagement.** The Quran treats covenant (*mīthāq*, *ʿahd*) as a
-  recurring bond between God and the prophets, Nūḥ (Noah) among the foremost;
-  the post-flood assurance to a righteous remnant is embedded in that broader
-  prophetic-covenant frame rather than isolated as a distinct pact.
-
-## See also
-
-- [Noah](../noah/)
-- [Great Flood](../great-flood/)
-- [Lucifer](../lucifer/)
-- [The Alliance](../the-alliance/)
-- [Council of the Eternals](../council-of-the-eternals/)
-- [Yahweh](../yahweh/)
-- [Satan](../satan/)
-- [Eden](../eden/)
-- [Babel](../babel/)
-- [Theomachy](../theomachy/)
-- [Elohim](../elohim/)
-- [Hebrew Bible](../hebrew-bible/)
-- [Genesis](../genesis/)
-- [Abraham](../abraham/)
-- [Moses](../moses/)
-- [New Commandments](../new-commandments/)
-- [Embassy](../embassy/)
-- [Raël](../rael/)
-- [Message from the Designers](../message-from-the-designers/)
+The **Noahic Covenant** is the agreement that God makes with {% <wiki slug="noah"> %}Noah{% </wiki> %}, his descendants and every living creature after the {% <wiki slug="great-flood"> %}Great Flood{% </wiki> %}, in {% <libref book="genesis-woh" chapter={9} verse={8}> %}Genesis 9:8–17{% </libref> %}.
+It promises that no flood will destroy the Earth again, and its sign is the bow in the cloud, usually understood as the rainbow.
 
-## References
+The verses before it (9:1–7) bless the survivors, allow them to eat meat, and forbid them to eat blood or to kill human beings.
+Whether these commands are terms of the covenant is an old question.
 
-### Principal Raëlian source
+It is the first agreement that the Bible calls a covenant, and the widest, since its partners are all humankind and the animals.
+Rabbinic Judaism connected with it seven laws binding on all peoples, the Noahide laws.
+Christian theologians have read it as the basis of the world's lasting order or as a stage of the covenant of grace.
 
-Vorilhon, Claude (Raël). *Le Livre qui dit la vérité*. 1974.
+## The words
 
-Vorilhon, Claude (Raël). *Les Extra-Terrestres m'ont emmené sur leur planète*. 1975.
+*Berit*, “covenant”, means a solemn agreement or obligation between two parties.
+Its origin is disputed: the main proposals connect it with an Akkadian noun that can mean “fetter” or with an Akkadian preposition meaning “between”.
+In older texts a covenant is “cut”, and in {% <libref book="genesis-woh" chapter={15} verse={10}> %}Genesis 15{% </libref> %} animals are divided when YHWH makes one with Abraham.
+In texts from the Babylonian exile onward God often “establishes” or “gives” one, and those are the verbs used with Noah.
+The Greek Bible has *diathēkē*, elsewhere the word for a will, which stresses that one side lays down the terms.{{ <cite id="3" text="[3]" title="Sanders and van der Meer, 'Berit'" /> }}
 
-Vorilhon, Claude (Raël). *Accueillir les Extra-Terrestres*. 1979.
+*Keshet*, “bow”, is the Hebrew word for the weapon.
+Hebrew has no separate word for the rainbow, and besides Genesis 9 the Hebrew Bible speaks of one only in {% <wiki slug="ezekiel"> %}Ezekiel{% </wiki> %}'s vision, “the bow that is in the cloud on a day of rain” ({% <libref book="ezekiel-woh" chapter={1} verse={28}> %}Ezekiel 1:28{% </libref> %}).{{ <cite id="skinner-genesis-icc" text="[2]" title="Skinner, p. 173" /> }}
 
-Vorilhon, Claude (Raël). *Message from the Designers*. Tagman Press, 2005. The consolidated English-language edition.
+## The covenant in Genesis
 
-### Hebrew Bible and New Testament primary text
+God announces the covenant before the Flood, when Noah is told to enter the ark ({% <libref book="genesis-woh" chapter={6} verse={18}> %}6:18{% </libref> %}).
+Afterward Noah builds an altar and offers clean animals and birds.
+{% <wiki slug="yahweh"> %}YHWH{% </wiki> %} smells the offering and says “in his heart”:
 
-The Hebrew Bible. Genesis 8:20-9:17 (principal narrative); Isaiah 24:5, 54:9; Jeremiah 33:20-26; Hosea 6:7. Various translations and editions.
+> “I will not again curse the ground because of the human, for the inclination of the heart of the human is evil from his youth; and I will not again strike down every living thing as I have done.”
+> ({% <libref book="genesis-woh" chapter={8} verse={21}> %}Genesis 8:21{% </libref> %}){{ <cite id="genesis" text="[1]" title="Genesis 8:20–9:17" /> }}
 
-The New Testament. Matthew 24:37-39; Luke 17:26-27; 2 Peter 2:5; Hebrews 11:7. Various translations and editions.
+Seedtime and harvest, summer and winter, day and night are to continue as long as the Earth lasts (8:22).
 
-### Mainstream Genesis scholarship
+Then God (*Elohim*) blesses Noah and his sons with the words of the creation story, “be fruitful and multiply and fill the land” (9:1).
+At the creation humans had been given plants to eat (1:29); now every moving thing is theirs for food “as the green plants” (9:3), and the animals will fear them.
+Two limits follow.
+Flesh may not be eaten “with its life, its blood” (9:4), and God will demand an account for every human life, from animals as well as people: “One who sheds the blood of the human — by the human his blood shall be shed” ({% <libref book="genesis-woh" chapter={9} verse={6}> %}9:6{% </libref> %}).
+The reason given is that humankind was made in the image of God.
 
-Westermann, Claus. *Genesis 1-11: A Commentary*. Augsburg, 1984. Originally *Genesis 1-11* (Neukirchener Verlag, 1974).
+The covenant itself comes last, and the word *berit* stands seven times in nine verses.
 
-Wenham, Gordon J. *Genesis 1-15*. Word Biblical Commentary. Word Books, 1987.
+> “I will establish my covenant with you: never again shall all flesh be cut off by the waters of a flood; never again shall there be a flood to ruin the land.”
+> ({% <libref book="genesis-woh" chapter={9} verse={11}> %}Genesis 9:11{% </libref> %})
 
-Sarna, Nahum M. *Genesis: The JPS Torah Commentary*. Jewish Publication Society, 1989.
+God then sets the bow in the cloud.
+It is a reminder for God: “I will see it — to remember the everlasting covenant” ({% <libref book="genesis-woh" chapter={9} verse={16}> %}9:16{% </libref> %}).{{ <cite id="genesis" text="[1]" title="Genesis 8:20–9:17" /> }}
 
-Anderson, Bernhard W. *Creation versus Chaos: The Reinterpretation of Mythical Symbolism in the Bible*. Association Press, 1967.
+## Sources and form
 
-Skinner, John. *A Critical and Exegetical Commentary on Genesis*. T&T Clark, 1910; revised 1930.
+Critical scholarship finds two endings here.
+The sacrifice and the inward promise of 8:20–22 belong to the strand that uses the name YHWH, whose date is disputed.
+The blessing, the commands and the covenant (9:1–17) belong to the Priestly source, usually dated to the sixth or fifth century BCE.
+John Skinner, in his Genesis commentary of 1910, observed that in both the promise is “absolute, not contingent on the behaviour of the creatures”.
+He counted it as the first of two covenants in the Priestly writing, each with a sign; the second is that with {% <wiki slug="abraham"> %}Abraham{% </wiki> %}, whose sign is circumcision ({% <libref book="genesis-woh" chapter={17} verse={11}> %}Genesis 17:11{% </libref> %}).{{ <cite id="skinner-genesis-icc" text="[2]" title="Skinner, pp. 169–174" /> }}
 
-von Rad, Gerhard. *Genesis: A Commentary*. Westminster, 1972.
+Scholars differ on whether the commands of 9:1–7 are part of the covenant.
+The Dutch scholar J. J. P. Valeton held that the covenant is the promise alone.
+Skinner and Julius Wellhausen, the nineteenth-century founder of the classic source theory, included the commands, by analogy with the covenant of Abraham.{{ <cite id="skinner-genesis-icc" text="[2]" title="Skinner, pp. 169–174" /> }}{{ <cite id="wellhausen-prolegomena" text="[4]" title="Wellhausen, Prolegomena, chapter VIII" /> }}
+A line in Isaiah about people who have “broken the everlasting covenant” ({% <libref book="isaiah-woh" chapter={24} verse={5}> %}24:5{% </libref> %}) has been read in the same sense, since it speaks of the inhabitants of the Earth.{{ <cite id="skinner-genesis-icc" text="[2]" title="Skinner, pp. 173–174" /> }}
+Later tradition sets the covenant with Noah at the head of a series: with Abraham, with Israel at Sinai, with the house of David, and the new covenant promised in Jeremiah 31.{{ <cite id="23" text="[23]" title="Jewish Encyclopedia, 'Covenant'" /> }}
 
-Speiser, E. A. *Genesis*. Anchor Bible. Doubleday, 1964.
+## The bow as sign
 
-### Jewish rabbinic engagement
+The best-known debate concerns the bow.
+Wellhausen argued that it was at first the war bow of a god who shoots arrows, laid aside once his anger has passed; he compared the Arab god Quzaḥ, who hangs his bow in the clouds.{{ <cite id="wellhausen-prolegomena" text="[4]" title="Wellhausen, Prolegomena, chapter VIII" /> }}
+Skinner agreed, took the arrows to be lightning, and added the bow of the Indian god Indra and that of the Babylonian god Marduk, which becomes a constellation in {% <wiki slug="enuma-elish"> %}*Enūma eliš*{% </wiki> %} (late second millennium BCE).
+He also noted that the text of Genesis keeps no trace of this idea and makes the bow a reminder for God.{{ <cite id="skinner-genesis-icc" text="[2]" title="Skinner, pp. 172–173" /> }}
+The idea is older than modern research: the Spanish rabbi Nachmanides already had it in the thirteenth century.
 
-*The Babylonian Talmud*. Sanhedrin 56a-60a. Various editions.
+John Day of Oxford, who reports this, rejects the reading.
+The flood story has no image of God as a warrior, Marduk's bow turns into a star and not a rainbow, and a rainbow has no string.
+In his view the sign is simply the rainbow that follows rain.
+Laurence Turner proposed in 1993 that it pictures the dome of the sky holding back the waters; Day finds no support for this in the text.{{ <cite id="5" text="[5]" title="Day, 'The Covenant with Noah', pp. 151–152" /> }}
 
-Maimonides, Moses. *Mishneh Torah*, *Hilchot Melachim* (Laws of Kings), Chapters 8-10. c. 1180 CE.
+Readers have also asked whether there were rainbows before the Flood.
+Abraham ibn Ezra, a twelfth-century commentator, took this one to be new.
+Skinner calls that “the most obvious assumption, though not perhaps inevitable”.{{ <cite id="skinner-genesis-icc" text="[2]" title="Skinner, p. 172" /> }}
 
-Rashi (Solomon ben Isaac). *Commentary on the Pentateuch*. Various editions.
+## Mesopotamian comparisons
 
-Nahmanides (Moses ben Nahman). *Commentary on the Torah*. Various editions.
+The Babylonian flood hero also sacrifices after leaving his boat, and the gods gather “like flies”.
+In {% <libref book="gilgamesh-woh"> %}Tablet XI{% </libref> %} of the *Epic of Gilgamesh* (tablets of the seventh century BCE) the mother goddess Belet-ili then lifts her necklace of flies:
 
-Schochet, J. Immanuel. *The Seven Laws of Noah*. Kehot, 1981.
+> “These gods, (by) the lapis lazuli at my neck, may I not forget!
+> These days I have taken to heart: for all time may I not forget!”{{ <cite id="8" text="[8]" title="Gilgamesh XI 166–167" /> }}
 
-Lichtenstein, Aaron. *The Seven Laws of Noah*. Rabbi Jacob Joseph School Press, 1981; 2nd ed. 1986.
+The Assyriologist Peter Jensen asked whether this is a counterpart of the rainbow, a visible token of remembrance.
+Heinrich Zimmern declined the comparison.
+Alexander Heidel, writing in 1949, granted a likeness but pointed out that she is not the god who sent the Flood.
+He knew no real parallel to the covenant in a Babylonian text, though Enlil's presumed decision to send no second flood “comes close”.{{ <cite id="heidel-gilgamesh-ot" text="[7]" title="Heidel, pp. 258–259" /> }}
+In the same scene the god Ea tells Enlil to punish only the offender for his offense (XI 183–186).
 
-### Christian theological engagement
+Tikva Frymer-Kensky argued in 1977 that the blessing “be fruitful and multiply” answers the older poem {% <wiki slug="atrahasis"> %}*Atra-ḫasīs*{% </wiki> %} (seventeenth century BCE), where the gods limit human births after the Flood.{{ <cite id="6" text="[6]" title="Day, 2020, note 19" /> }}
 
-Augustine of Hippo. *De Civitate Dei* (*The City of God*). c. 413-426 CE. Various translations and editions.
+## Later biblical and Jewish texts
 
-Aquinas, Thomas. *Summa Theologiae*. c. 1265-1274. Various translations and editions.
+The prophet of {% <libref book="isaiah-woh" chapter={54} verse={9}> %}Isaiah 54:9–10{% </libref> %}, in the sixth century BCE, compares God's lasting favor to Jerusalem with the oath “that the waters of Noah should no more go over the earth”.
+{% <libref book="hosea" chapter={2} verse={18}> %}Hosea 2:18{% </libref> %} promises a covenant with the animals and a broken bow, and {% <libref book="jeremiah" chapter={33} verse={20}> %}Jeremiah 33:20–25{% </libref> %} speaks of God's covenant with day and night.{{ <cite id="9" text="[9]" title="Isaiah 54:9–10; Hosea 2:18; Jeremiah 33:20–25" /> }}
 
-Cocceius, Johannes. *Summa Doctrinae de Foedere et Testamento Dei*. 1648.
+In the {% <wiki slug="book-of-jubilees"> %}Book of Jubilees{% </wiki> %} (second century BCE) the covenant has two sides.
+God sets the bow in the cloud, and Noah and his sons swear “that they would not eat any blood that is in any flesh” ({% <libref book="jubilees-woh" chapter={6} verse={10}> %}6:10{% </libref> %}).
+The Feast of Weeks is to renew this covenant every year ({% <libref book="jubilees-woh" chapter={6} verse={17}> %}6:17{% </libref> %}).{{ <cite id="book-of-jubilees" text="[10]" title="Jubilees 6:1–22; 7:20–33" /> }}
+The historian Josephus, at the end of the first century CE, has Noah ask for the promise in prayer, and God calls the sign “my bow”.{{ <cite id="11" text="[11]" title="Josephus, Antiquities 1.3.7–8" /> }}
+The Talmud gives a blessing to say on seeing a rainbow: “Blessed is He who remembers the Covenant”.{{ <cite id="12" text="[12]" title="Berakhot 59a" /> }}
 
-Eichrodt, Walther. *Theology of the Old Testament*. 2 vols. Westminster, 1961-1967.
+## The seven laws of the children of Noah
 
-Robertson, O. Palmer. *The Christ of the Covenants*. Presbyterian and Reformed, 1980.
+The rabbis held that God had given laws to all humankind before Sinai.
+The oldest full list stands in the Tosefta (Avodah Zarah 8:4, or 9:4 in some editions), a collection of about the third century CE, and the Babylonian Talmud (completed about 500 CE) repeats it.
+The laws require courts of justice and forbid blasphemy, idolatry, sexual offenses, bloodshed, robbery and the eating of flesh cut from a living animal.{{ <cite id="12" text="[12]" title="Sanhedrin 56a" /> }}{{ <cite id="14" text="[14]" title="Encyclopaedia Judaica, 'Noachide Laws'" /> }}
 
-### Ancient Near Eastern treaty scholarship
+Only the last is taken from the words to Noah (9:4); the main view in the Talmud traces the other six to Adam, by interpreting Genesis 2:16, while Rabbi Judah found only the ban on idolatry there.{{ <cite id="12" text="[12]" title="Sanhedrin 56a–b" /> }}{{ <cite id="13" text="[13]" title="Jewish Encyclopedia, 'Laws, Noachian'" /> }}
+Jubilees has an earlier and different list: Noah tells his grandchildren to be just, cover their nakedness, bless their creator, honor their parents, love their neighbors and avoid fornication, uncleanness and injustice ({% <libref book="jubilees-woh" chapter={7} verse={20}> %}7:20{% </libref> %}).
 
-Mendenhall, George E. *Law and Covenant in Israel and the Ancient Near East*. Biblical Colloquium, 1955.
+Maimonides, in the twelfth century, taught that a non-Jew who keeps the seven laws because God revealed them has a share in the world to come.
+The philosophers Moses Mendelssohn, in the eighteenth century, and Hermann Cohen, in the early twentieth, saw in them a common moral ground of Israel and humankind.{{ <cite id="14" text="[14]" title="Encyclopaedia Judaica, 'Noachide Laws'" /> }}
+The Lubavitch movement promotes them today, and a joint resolution of the United States Congress in 1991 named them as “the bedrock of society from the dawn of civilization”.{{ <cite id="15" text="[15]" title="Public Law 102-14" /> }}
 
-Weinfeld, Moshe. *Deuteronomy and the Deuteronomic School*. Oxford University Press, 1972.
+## Christian and Islamic readings
 
-Kitchen, Kenneth A. *On the Reliability of the Old Testament*. Eerdmans, 2003.
+In {% <libref book="acts" chapter={15} verse={20}> %}Acts 15:20{% </libref> %} the apostles ask non-Jewish believers to abstain from idols, fornication, “what is strangled” and blood.
+Jack T. Sanders saw in this an early form of the Noahide laws; Stephen G. Wilson objected that the two lists differ in number and content.
+A more common view derives the decree from the rules for resident foreigners in Leviticus 17–18.{{ <cite id="16" text="[16]" title="Grace Communion International, on Acts 15" /> }}
 
-Beckman, Gary. *Hittite Diplomatic Texts*. Scholars Press, 2nd ed., 1999.
+The Dutch theologian Abraham Kuyper, in 1902, made the covenant with Noah the starting point of “common grace”, the favor by which God upholds the whole world.{{ <cite id="17" text="[17]" title="Kuyper, Common Grace" /> }}
+Henry Danhof and Herman Hoeksema answered in the 1920s that it belongs to the one covenant of grace.{{ <cite id="18" text="[18]" title="Holstege, 'As in the Days of Noah'" /> }}
+David VanDrunen, a Reformed theologian, takes it as the basis of civil government, since it is universal and promises preservation but no salvation.{{ <cite id="19" text="[19]" title="VanDrunen, 9Marks" /> }}
 
-### Broader covenant-theology scholarship
+The Qur'an (seventh century CE) names Noah among the prophets from whom God took a covenant, *mīthāq* (33:7), but its flood story has no bow and no promise to all creatures.{{ <cite id="the-qur-an" text="[20]" title="Qur'an 33:7" /> }}
 
-Cross, Frank Moore. *Canaanite Myth and Hebrew Epic*. Harvard University Press, 1973.
+## In Wheel of Heaven
 
-Levenson, Jon D. *Sinai and Zion: An Entry into the Jewish Bible*. Harper, 1985.
+The first Message in *The Book Which Tells the Truth* reads the {% <wiki slug="elohim"> %}Elohim{% </wiki> %} of Genesis as human creators.
+{% <claim type="framework" id="woh-claim-0010"> %}Their exiled group had Noah save life from the Flood, the destruction decided on the home planet{% </claim> %} (2:58).
+Noah's offering is a share of harvests and livestock for the creators' subsistence, given in thanks ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={64}> %}2:64{% </libref> %}).
+The creators “promised never to try to destroy them in the future”, having understood that the human wish for progress was normal ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={66}> %}2:66{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[21]" title="The Book Which Tells the Truth 2:58–68" /> }}
+The Wheel of Heaven timeline infers that the exiles gave this promise.
+Raël's later account says that the Elohim decided it on learning that they too had been created ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={28}> %}*Let's Welcome the Extraterrestrials* 2:28{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[22]" title="Let's Welcome the Extraterrestrials 2:27–28" /> }}
 
-Levenson, Jon D. *The Death and Resurrection of the Beloved Son*. Yale University Press, 1993.
-
-Hahn, Scott. *Kinship by Covenant: A Canonical Approach to the Fulfillment of God's Saving Promises*. Yale University Press, 2009.
-
-### Islamic engagement
-
-The Quran. Various passages engaging covenant content. Various translations and editions.
-
-Sells, Michael A. *Approaching the Qur'an: The Early Revelations*. White Cloud Press, 2nd ed., 2007.
-
-### Web resources
-
-"Covenant (biblical)." *Wikipedia*. <https://en.wikipedia.org/wiki/Covenant_(biblical)>.
-
-"Noahic covenant." *Wikipedia*. <https://en.wikipedia.org/wiki/Covenant_(biblical)#Noahic_covenant>.
-
-"Seven Laws of Noah." *Wikipedia*. <https://en.wikipedia.org/wiki/Seven_Laws_of_Noah>.
+{% <claim type="speculative" id="woh-claim-0045"> %}Wheel of Heaven sees here the beginning of {% <wiki slug="the-alliance"> %}the Alliance{% </wiki> %} between the creators and humankind, renewed with Abraham and at Sinai{% </claim> %}.
+This goes beyond the books, which do not mention the bow or call the promise a covenant.
+The timeline reads the *keshet* as a weapon hung up, its curve toward the sky.
+The Messages pass over the blood rule; Raël quotes it in a commentary, where he explains the “soul” in the blood as the genetic code (1:69).
