@@ -1,246 +1,251 @@
 +++
 title = "Pangaea"
 slug = "pangaea"
-description = "Pangaea is the name conventionally given to the supercontinent that mainstream geology identifies as having existed from approximately 335 to 195 million years ago, from the late Carboniferous through the early Jurassic, before breaking up into the continental configuration of the present-day Earth. In the Wheel of Heaven framework, the name *Pangaea* is also adopted for the antediluvian supercontinent the Raëlian source material describes — a single landmass deliberately raised from the planet's primordial seabed late in the Age of Sagittarius (c. 19,650 – 17,490 BCE on the corpus's precessional reckoning) — the continental-engineering work the Genesis text compresses into *yom* 3 — serving as the geographic substrate of the entire antediluvian period (including the Eden phase and the subsequent dispersed-civilisation phase), and broken apart at the deluge at the opening of the Age of Gemini (c. 6,690 BCE) by the operational intervention described in Genesis 6–9. The framework reads the two Pangaeas as referring to the same geographic structure, with the divergence between the mainstream geological timescale and the framework's human-history timescale registered explicitly as the entry's principal interpretive question."
+description = "Pangaea is the supercontinent that joined nearly all land about 320 to 200 million years ago: its name, discovery, evidence, assembly, climate and breakup."
 template = "wiki-page.html"
 toc = true
 
 [extra]
+summary = "Pangaea is the supercontinent that joined nearly all of the Earth's land from about 320 to about 200 million years ago. Alfred Wegener proposed in 1912 that the continents had once been one, and plate tectonics confirmed it in the 1960s. Its breakup opened the Atlantic and Indian oceans and continues today."
+tldr = "Pangaea is the supercontinent of about 320 to 200 million years ago whose breakup produced today's continents."
+keywords = ["Pangaea", "Pangea", "supercontinent", "continental drift", "Alfred Wegener", "plate tectonics", "Laurasia", "Gondwana", "Panthalassa", "Tethys"]
 same_as = ["https://www.wikidata.org/wiki/Q4398", "https://en.wikipedia.org/wiki/Pangaea", "https://www.britannica.com/place/Pangea"]
 image = "https://assets.wheelofheaven.world/images/wiki/pangaea-supercontinent-v1.webp"
 image_avif = "https://assets.wheelofheaven.world/images/wiki/pangaea-supercontinent-v1.avif"
-image_alt = "A single vast supercontinent surrounded by one world-ocean, seen from high altitude — the antediluvian landmass."
-image_caption = "Pangaea — the single antediluvian landmass, substrate of the Eden and dispersed-civilisation phases."
+image_alt = "A single vast supercontinent surrounded by one world ocean, seen from high altitude."
+image_caption = "Pangaea, a single landmass in a single world ocean (artist's impression)."
 category = "Places & Locations"
-editorial_pass = "2026-05"
+editorial_pass = "2026-12"
 entry_type = "place"
-claim_type = "framework"
-core_claim_ids = ["woh-claim-0010", "woh-claim-0019", "woh-claim-0071"]
-core_versions = { woh-claim-0010 = "0.2.0", woh-claim-0019 = "0.1.0", woh-claim-0071 = "0.3.1" }
-alternative_names = ["Pangea", "Antediluvian supercontinent", "The pre-deluge landmass", "The one continent"]
+claim_type = "direct"
+core_claim_ids = ["woh-claim-0071"]
+core_versions = { woh-claim-0071 = "0.3.1" }
+alternative_names = ["Pangea", "Pangäa (German)"]
+timeline = ["sagittarius", "gemini"]
+
 see_also = [
-    { title = "Eden", path = "wiki/eden", description = "The creation site located on this single antediluvian landmass." },
-    { title = "Antediluvian", path = "wiki/antediluvian", description = "The whole pre-deluge period for which Pangaea served as geographic substrate." },
-    { title = "Noah's Ark", path = "wiki/noahs-ark", description = "The deluge-survival account tied to the catastrophic single-event breakup of the landmass." },
-    { title = "Genesis", path = "wiki/genesis", description = "Its chapters 6–9 supply the deluge intervention that broke the continent apart." },
-    { title = "Terraforming", path = "wiki/terraforming", description = "The continental-engineering operation that raised Pangaea from the primordial seabed." },
-    { title = "The Tradition", path = "wiki/the-tradition", description = "The preserved memory the corpus reads as encoding the antediluvian supercontinent." },
+    { title = "Great Flood", path = "/wiki/great-flood/", description = "The deluge of Genesis 6–9, its Mesopotamian forerunners and its place in the history of geology." },
+    { title = "Genesis", path = "/wiki/genesis/", description = "The first book of the Hebrew Bible, whose first chapter tells how dry land appears." },
+    { title = "Eden", path = "/wiki/eden/", description = "The garden of Genesis 2–3 and the attempts to locate it." },
+    { title = "Antediluvian", path = "/wiki/antediluvian/", description = "The time before the Flood in Genesis and in Mesopotamian tradition." },
+    { title = "Babel", path = "/wiki/babel/", description = "The tower story of Genesis 11, which later readers set in the time of Peleg." },
+    { title = "Age of Sagittarius", path = "/timeline/age-of-sagittarius/", description = "The world age in which the Wheel of Heaven timeline has the first continent raised." },
+    { title = "Age of Gemini", path = "/timeline/age-of-gemini/", description = "The world age that the Wheel of Heaven timeline opens with the Flood." },
+]
+references = [
+    { title = "Phanerozoic polar wander, palaeogeography and dynamics, Earth-Science Reviews 114, pp. 325–368", author = "Trond H. Torsvik, Rob Van der Voo and others", date = "2012", locator = "sections 2 and 6.2–6.3", url = "https://doi.org/10.1016/j.earscirev.2012.06.007", note = "The sections named were read in the accepted manuscript held by the Oxford University Research Archive. The dates and figures of the assembly and breakup are taken from it." },
+    { title = "On the enigmatic birth of the Pacific Plate within the Panthalassa Ocean, Science Advances 2 (7), e1600022", author = "Lydian M. Boschman and Douwe J. J. van Hinsbergen", date = "2016", url = "https://doi.org/10.1126/sciadv.1600022", note = "Known from its title and published summary." },
+    { title = "Continental Drift (encyclopedia article)", author = "Naomi Oreskes", date = "2002", locator = "sections I–V", url = "https://web.archive.org/web/20120204234030/http://historyweb.ucsd.edu/oreskes/Papers/Continentaldrift2002.pdf", note = "Read directly in the archived copy from the author's page at the University of California, San Diego. The argument is set out in full in Oreskes, The Rejection of Continental Drift (Oxford University Press, 1999), which was not opened. The year of the paper by Vine and Matthews (Nature 199, pp. 947–949) is taken from its DOI record." },
+    { title = "The supercontinent cycle, Nature Reviews Earth & Environment 2, pp. 358–374", author = "Ross N. Mitchell, Nan Zhang and others", date = "2021", url = "https://doi.org/10.1038/s43017-021-00160-0", note = "The sections on the three supercontinents, on breakup and on the next supercontinent were read in the accepted manuscript held by the GFZ Helmholtz Centre, Potsdam." },
+    { title = "Supercontinent Pangea, Fossils and Paleontology", author = "Justin Tweet, U.S. National Park Service", date = "2021", url = "https://www.nps.gov/subjects/fossils/supercontinent-pangea.htm", note = "Read directly in the version of 8 July 2022." },
+    { title = "Style of rifting and the stages of Pangea breakup, Tectonics 34, pp. 1009–1029", author = "Dominique Frizon de Lamotte and others", date = "2015", url = "https://doi.org/10.1002/2014TC003760", note = "Known from the published abstract." },
+    { id = "this-dynamic-earth-usgs", locator = "Historical perspective; Developing the theory; Understanding plate motions", note = "Read directly. Ortelius, Snider-Pellegrini and Jeffreys are cited through it." },
+    { title = "Die Entstehung der Kontinente und Ozeane, second edition", author = "Alfred Wegener", date = "1920", locator = "pp. 12–13, 61, 71–72, 78–79, 114–117, 120–122, 127", url = "https://www.gutenberg.org/ebooks/45460", note = "The pages named were read in the German text of Project Gutenberg, with page numbers from a scan of the same edition (Braunschweig: Vieweg). The first edition of 1915 was not opened. Taylor's paper of 1910 is cited through it." },
+    { title = "Alfred Wegeners Notizbuch Kontinental-Verschiebungen: Eine Einführung, Berichte zur Polar- und Meeresforschung 516", author = "Reinhard Krause and Jörn Thiede", date = "2005", locator = "pp. 1–5, here p. 4, note 2", url = "https://epic.awi.de/id/eprint/26693/", note = "Read directly (Alfred Wegener Institute). The third and fourth editions of the book are cited through it." },
+    { title = "On the Early Permian shape of Pangea from paleomagnetism at its core, Gondwana Research 90, pp. 171–198", author = "Mathew Domeier, Eric Font and others", date = "2021", url = "https://doi.org/10.1016/j.gr.2020.11.005", note = "Known from the published abstract." },
+    { title = "Personal Narrative of Travels to the Equinoctial Regions of America, During the Years 1799–1804, volume 1", author = "Alexander von Humboldt, translated by Thomasina Ross", date = "1851", locator = "chapter 1.14", url = "https://www.gutenberg.org/ebooks/6322", note = "The passage was read directly. The date is that of the preface to the English edition." },
+    { title = "The fit of the continents around the Atlantic, Philosophical Transactions of the Royal Society A 258, pp. 41–51", author = "Edward Bullard, J. E. Everett and A. Gilbert Smith", date = "1965", url = "https://doi.org/10.1098/rsta.1965.0020", note = "Known from the published abstract." },
+    { title = "A Global Data Set of Present-Day Oceanic Crustal Age and Seafloor Spreading Parameters, Geochemistry, Geophysics, Geosystems 21, e2020GC009214", author = "Maria Seton, R. Dietmar Müller and others", date = "2020", url = "https://doi.org/10.1029/2020GC009214", note = "Known from the published abstract." },
+    { title = "Zircon U-Pb Geochronology Links the End-Triassic Extinction with the Central Atlantic Magmatic Province, Science 340, pp. 941–945", author = "Terrence J. Blackburn, Paul E. Olsen and others", date = "2013", url = "https://doi.org/10.1126/science.1234204", note = "Known from its title and the summary published by the journal." },
+    { title = "A geodetic plate motion and Global Strain Rate Model, Geochemistry, Geophysics, Geosystems 15, pp. 3849–3889", author = "Corné Kreemer, Geoffrey Blewitt and Elliot C. Klein", date = "2014", url = "https://doi.org/10.1002/2014GC005407", note = "Known from the published abstract." },
+    { title = "The Case for Pangea B, and the Intra-Pangean Megashear, Timescales of the Paleomagnetic Field, AGU Geophysical Monograph 145, pp. 13–27", author = "Edward Irving", date = "2004", note = "Cited through Torsvik and others 2012; not opened." },
+    { title = "Pangaean climates: Megamonsoons of the megacontinent, Journal of Geophysical Research: Atmospheres 94, pp. 3341–3357", author = "John E. Kutzbach and Robert G. Gallimore", date = "1989", url = "https://doi.org/10.1029/JD094iD03p03341", note = "Known from the published abstract." },
+    { title = "Climate of the Supercontinent Pangea, The Journal of Geology 101, pp. 215–233", author = "Judith Totman Parrish", date = "1993", url = "https://doi.org/10.1086/648217", note = "Known from the published abstract." },
+    { title = "High-precision timeline for Earth's most severe extinction, Proceedings of the National Academy of Sciences 111, pp. 3316–3321", author = "Seth D. Burgess, Samuel A. Bowring and Shu-zhong Shen", date = "2014", url = "https://doi.org/10.1073/pnas.1317692111", note = "Known from the published statement of significance." },
+    { title = "Mass extinctions drove increased global faunal cosmopolitanism on the supercontinent Pangaea, Nature Communications 8, article 733", author = "David J. Button, Graeme T. Lloyd and others", date = "2017", url = "https://doi.org/10.1038/s41467-017-00827-7", note = "Known from the published abstract." },
+    { title = "Supercontinents and the case for Pannotia, Geological Society, London, Special Publications 470, pp. 65–86", author = "R. Damian Nance and J. Brendan Murphy", date = "2018", url = "https://doi.org/10.1144/SP470.5", note = "Known from the published abstract, which argues for Pannotia and reports the disagreement." },
+    { title = "Will Earth's next supercontinent assemble through the closure of the Pacific Ocean?, National Science Review 9 (12), nwac205", author = "Chuan Huang, Zheng-Xiang Li and Nan Zhang", date = "2022", url = "https://doi.org/10.1093/nsr/nwac205", note = "Known from the published abstract." },
+    { title = "Climate extremes likely to drive land mammal extinction during next supercontinent assembly, Nature Geoscience 16, pp. 901–908", author = "Alexander Farnsworth, Y. T. Eunice Lo and others", date = "2023", url = "https://doi.org/10.1038/s41561-023-01259-3", note = "Known from the published abstract." },
+    { title = "Can Catastrophic Plate Tectonics Explain Flood Geology?, Answers in Genesis", author = "Andrew A. Snelling", date = "2007", url = "https://answersingenesis.org/geology/plate-tectonics/can-catastrophic-plate-tectonics-explain-flood-geology/", note = "Read directly. Snelling also names the reading of Genesis 10:25 as continental division and prefers the division of lands among peoples." },
+    { id = "genesis", locator = "Genesis 1:9; 10:25", note = "Quoted from the Wheel of Heaven translation of the Hebrew." },
+    { id = "skinner-genesis-icc", locator = "pp. 4–5, 220", note = "The pages named were read in the first edition of 1910 (Internet Archive)." },
+    { id = "doctrine-and-covenants", locator = "133:23–24", note = "Read directly at churchofjesuschrist.org. The Bible Dictionary of the same church refers from Peleg to this verse." },
+    { id = "the-book-which-tells-the-truth", locator = "2:14; 2:58", note = "The first dictated Message, on the single continent and on the Flood; French original and English translation." },
+    { id = "lets-welcome-the-extraterrestrials", locator = "1:30–31; 4:34–41", note = "Raël's answer to a reader, and part of the signed essay of Marcel Terrusse, both in the book of 1979; neither belongs to the dictated Messages." },
+    { title = "Etymology of Pangea, Geological Society of America Abstracts with Programs 39 (6), p. 415", author = "Hugh Rance", date = "2007", note = "Conference abstract, read directly." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Supercontinent — both a mainstream-geological reconstruction and a framework-adopted antediluvian referent"],
-    ["mainstream_dating", "c. 335 million years ago (Carboniferous assembly) through c. 195 million years ago (Triassic-Jurassic breakup)"],
-    ["framework_dating", "Raised late in the Age of Sagittarius (c. 19,650 – 17,490 BCE on the corpus's reckoning), the continental work the Genesis text compresses into *yom* 3, with stabilisation continuing into early Scorpio; broken apart at the deluge at the opening of the Age of Gemini (c. 6,690 BCE on the corpus's reckoning)"],
-    ["extent", "Approximately equal to the combined landmass of all present-day continents, organised as a single contiguous body"],
-    ["shape_mainstream", "C-shaped with the Tethys Sea contained within the curve, surrounded by the superocean Panthalassa"],
-    ["geographic_role_framework", "The geographic substrate of the entire antediluvian period: the location of Eden, the location of the post-Eden dispersed civilisations, the area destroyed by the deluge event"],
-    ["breakup_mainstream", "Plate-tectonic rifting beginning approximately 195 million years ago, with progressive separation continuing through the Jurassic and Cretaceous"],
-    ["breakup_framework", "Catastrophic single-event breakup at the deluge, the strike itself described in the first book as a deliberate intervention and the breakup in Marcel Terrusse's essay in the third book (LWTE-4); the framework reads the modern continental configuration as the surface signature of the deluge event preserved in the contemporary geological record"],
-    ["divergence_from_mainstream", "Approximately three orders of magnitude on timescale; the framework's reading is incompatible with mainstream plate-tectonic dating and is registered transparently in the entry's dedicated section on the divergence"],
+    ["type", "Supercontinent"],
+    ["existed", "About 320 to 200 million years ago (late Carboniferous to early Jurassic)"],
+    ["area", "About 160 million km² at 250 million years ago"],
+    ["main_parts", "Laurasia in the north, Gondwana in the south"],
+    ["surrounding_ocean", "Panthalassa, with the Tethys Sea in the east"],
+    ["proposed_by", "Alfred Wegener, 1912; name in the book edition of 1920"],
+    ["first_ocean_opened", "Central Atlantic, about 195 million years ago"],
 ]
 +++
 
-**Pangaea** is the name conventionally given to the single supercontinent identified by mainstream geology as having existed from approximately 335 million years ago through approximately 195 million years ago, before breaking up via plate-tectonic processes into the continental configuration of the present-day Earth. The name derives from the Greek *Παγγαία*, "all earth," and was introduced into geological scholarship by the German meteorologist and geophysicist **Alfred Wegener** in his 1912 paper *Die Entstehung der Kontinente* and subsequently developed in *Die Entstehung der Kontinente und Ozeane* (*The Origin of Continents and Oceans*, 1915, with major revisions through 1929) — the foundational works of the continental-drift theory that subsequently developed into the contemporary theory of plate tectonics.
+**Pangaea**, also spelled **Pangea**, is the supercontinent that joined nearly all of the Earth's land from about 320 to about 200 million years ago, in the late Paleozoic and early Mesozoic eras.{{ <cite id="1" text="[1]" title="Torsvik and others, sections 6.2–6.3" /> }}
+A single world ocean, called Panthalassa, surrounded it.{{ <cite id="2" text="[2]" title="Boschman and van Hinsbergen, summary" /> }}
+Today's continents are its pieces, and they are still moving.
 
-In the Wheel of Heaven framework, the name *Pangaea* is also adopted for the antediluvian supercontinent the Raëlian source material describes. The source material's account, developed principally in *Le Livre qui dit la vérité* (Vorilhon, 1974), describes Earth's surface at the start of the project as essentially a shallow water-covered planet on which the Elohim raised a single contiguous landmass through deliberate continental engineering, producing the substrate for the entire subsequent biological synthesis and for the antediluvian civilisation that occupied the substrate until the deluge event. The framework reads this antediluvian supercontinent as the same geographic structure that mainstream geology identifies as Pangaea — the same single landmass, the same general configuration, the same eventual breakup. What the framework reads differently from mainstream geology is the **timescale** of the supercontinent's existence and breakup: on the framework's reading, Pangaea was raised late in the Age of Sagittarius (c. 19,650 – 17,490 BCE on the corpus's precessional reckoning) — the continental work the Genesis text compresses into *yom* 3, with stabilisation continuing into early Scorpio — persisted across the entire antediluvian period (the Ages of Scorpio, Libra, Virgo, Leo, and Cancer), and was broken apart at the deluge at the opening of the Age of Gemini (c. 6,690 BCE on the corpus's reckoning) — a total duration of approximately eleven thousand years rather than the approximately 140 million years of the mainstream account.
+The German meteorologist Alfred Wegener proposed in 1912 that the continents had once been one and had drifted apart.
+Many geologists, above all in the United States, rejected the idea for decades.
+In the 1960s the study of the ocean floor revived it in a new form, the theory of plate tectonics.{{ <cite id="3" text="[3]" title="Oreskes, sections II–V" /> }}
 
-The divergence between the mainstream geological timescale and the framework's human-history timescale is the entry's principal interpretive question. The two accounts differ by approximately three orders of magnitude on dating. The framework's adopted position is that the source material's specific testimony about continental engineering on human-history timescales is correct, with the mainstream geological dating reflecting a misinterpretation of the available geological evidence rather than an accurate measurement of historical timescale. This is the framework's most substantial single divergence from mainstream science across the entire corpus, and the entry's dedicated divergence section treats it transparently rather than glossing the difference.
+Pangaea is the youngest of at least three supercontinents that geologists have identified.{{ <cite id="4" text="[4]" title="Mitchell and others, The supercontinent cycle" /> }}
+Its making raised mountain chains such as the Appalachians, and its breakup opened the Atlantic and Indian oceans.{{ <cite id="5" text="[5]" title="Supercontinent Pangea" /> }}{{ <cite id="6" text="[6]" title="Frizon de Lamotte and others, abstract" /> }}
 
-## Etymology
+## Name
 
-The name *Pangaea* is a modern neologism that does not derive from any line of {% <wiki slug="the-tradition"> %}the Tradition{% </wiki> %}. It was coined by **Alfred Wegener** (1880–1930), the German meteorologist and geophysicist whose 1912 paper *Die Entstehung der Kontinente* ("The Origin of Continents") and subsequent 1915 book *Die Entstehung der Kontinente und Ozeane* developed the continental-drift theory that subsequently became the foundation of plate tectonics. Wegener constructed the term from the Greek **πᾶν** (*pan*, "all") and **Γαῖα** (*Gaia* or *Gaea*, "Earth"), giving the literal meaning "all-Earth" or "whole-Earth" — a name for the single supercontinent the theory proposed.
+The name comes from Greek and means “all lands”.{{ <cite id="this-dynamic-earth-usgs" text="[7]" title="This Dynamic Earth, Historical perspective" /> }}
+Wegener himself made little of it.
+In the second edition of his book *Die Entstehung der Kontinente und Ozeane* (*The Origin of Continents and Oceans*, 1920) it stands once, in a sentence on “die Pangäa der Karbonzeit”, the Pangaea of the Carboniferous period.{{ <cite id="8" text="[8]" title="Wegener, Die Entstehung der Kontinente und Ozeane, p. 120" /> }}
+The editors of his notebook found the sentence again in the third edition of 1922, and noted that the name is missing from the index and from the fourth edition of 1929.{{ <cite id="9" text="[9]" title="Krause and Thiede, p. 4, note 2" /> }}
+The British geologist John William Evans turned it into a proper name in 1924, in the introduction to the English translation.{{ <cite id="30" text="[30]" title="Rance, Etymology of Pangea" /> }}
+It became the usual term, and both spellings are current in scientific writing.{{ <cite id="1" text="[1]" title="Torsvik and others" /> }}{{ <cite id="10" text="[10]" title="Domeier and others" /> }}
 
-The spelling **Pangaea** is the Latin-influenced classical form; the simplified spelling **Pangea** is also widely used in contemporary literature. Both spellings refer to the same supercontinent and the choice between them is conventional rather than substantive. The framework's adopted spelling follows the more classical *Pangaea*, consistent with the standard practice of the major geological reference works (Britannica, the British and American national park service publications, the principal university-level geological textbooks).
+## Earlier ideas
 
-The framework adopts the Wegenerian neologism for the antediluvian supercontinent of the source material because no specific source-tradition name for that supercontinent is preserved in the surviving Hebrew, Sumerian, or other ancient documentary traditions. The Hebrew Bible's Genesis 1:9–10 describes the gathering of the waters and the appearance of dry land as a single operation, without giving a specific name to the resulting landmass; the term *eretz* (<span class="hebrew">אֶרֶץ</span>, "earth, land") is used for the resulting dry land without distinguishing it from the present-day continental configuration. The framework uses *Pangaea* as the operational name for the antediluvian supercontinent because the mainstream geological term refers to the same geographic structure on the framework's reading, even where the dating differs.
+The matching shapes of the Atlantic coasts were noticed long before Wegener.
+In 1596 the Antwerp mapmaker Abraham Ortelius wrote that the Americas had been “torn away from Europe and Africa” by earthquakes and floods.{{ <cite id="this-dynamic-earth-usgs" text="[7]" title="This Dynamic Earth, Historical perspective" /> }}
+Alexander von Humboldt, in the narrative of his American journey of 1799–1804, called the Atlantic “an immense valley” whose jutting and receding coasts correspond, Brazil to the Gulf of Guinea.{{ <cite id="11" text="[11]" title="Humboldt, Personal Narrative, volume 1, chapter 1.14" /> }}
+At the end of the 1850s the geographer Antonio Snider-Pellegrini drew maps of the two shores joined and then separated.{{ <cite id="this-dynamic-earth-usgs" text="[7]" title="This Dynamic Earth, Historical perspective" /> }}
 
-## The mainstream scientific account
+The Austrian geologist Eduard Suess (1831–1914) explained the similar fossils of India, Africa and South America by a former southern continent, which he called Gondwanaland.
+In his view parts of it had sunk as the Earth cooled and shrank.{{ <cite id="3" text="[3]" title="Oreskes, section I" /> }}
+In 1910 the American geologist Frank B. Taylor argued for large sideways movements of the continents and linked them to the folding of young mountain belts.
+Wegener named Taylor's paper as the closest to his own theory.{{ <cite id="8" text="[8]" title="Wegener, Die Entstehung der Kontinente und Ozeane, p. 12" /> }}
 
-The mainstream scientific account of Pangaea is well-developed and substantially supported by multiple independent lines of evidence. The account presented in this section is the empirical baseline against which the framework's reading is registered, presented as accurately as the corpus can manage without endorsement of the specific timescale conclusions that the framework's reading contests.
+## Wegener's theory
 
-### The Wegener continental-drift hypothesis and its development
+Wegener (1880–1930) presented his theory in lectures at Frankfurt on 6 January and at Marburg on 10 January 1912.
+Two papers followed in the same year and the book in 1915.
+The first idea, he wrote, had come to him while looking at a map of the world, from the way the two Atlantic coasts run parallel.{{ <cite id="8" text="[8]" title="Wegener, Die Entstehung der Kontinente und Ozeane, pp. 12–13" /> }}
 
-Alfred Wegener proposed the continental-drift hypothesis between 1912 and his final 1929 revision of *Die Entstehung der Kontinente und Ozeane*. Wegener's principal evidence for Pangaea included:
+### Evidence
 
-- **The fit of the continental margins** — the famous observation that the eastern coast of South America fits closely against the western coast of Africa, with the broader continental shelves matching across the South Atlantic
-- **Geological correlations across now-separated continents** — matching rock formations, mountain ranges, and stratigraphic sequences that align when the present-day continents are reassembled into the proposed Pangaean configuration
-- **Biogeographic distributions** — fossil distributions of specific species (the seed-fern *Glossopteris*, the freshwater reptile *Mesosaurus*, the early Triassic reptile *Lystrosaurus*, the Triassic synapsid *Cynognathus*) that appear across now-separated continents in patterns consistent with Pangaean unity
-- **Paleoclimatic indicators** — glacial deposits, evaporite formations, and other climate-sensitive geological signatures that appear in present-day locations inconsistent with current climatic conditions but consistent with their paleogeographic positions on Pangaea
+His case rested on several kinds of evidence that pointed the same way:{{ <cite id="8" text="[8]" title="Wegener, Die Entstehung der Kontinente und Ozeane, pp. 61, 71–72, 78–79, 114–117" /> }}
 
-Wegener's hypothesis was substantially contested in his lifetime, principally because Wegener could not provide a mechanism for the continental movement he proposed. The mechanism question was resolved through the development of plate tectonic theory in the 1960s, with the work of **Harry Hess**, **Robert Dietz**, **J. Tuzo Wilson**, **Dan McKenzie**, **W. Jason Morgan**, and others. The contemporary theory holds that the Earth's crust is divided into approximately fifteen major tectonic plates (and a larger number of smaller ones), which move relative to one another through processes driven by mantle convection — divergent boundaries (such as mid-ocean ridges) producing new crust, convergent boundaries (such as subduction zones) consuming old crust, and transform boundaries (such as the San Andreas fault) producing lateral motion. Continental drift, on the mainstream theory, is the surface signature of the underlying plate-tectonic processes.
+- **Coasts:** the blocks of the continents, with their shallow shelves, can be fitted together on a globe.
+- **Rocks:** the folded Cape mountains of South Africa continue in the hills south of Buenos Aires, 6,220 km away.
+- **Life:** related plants and animals, living and extinct, occur on both sides of the oceans, such as the fossil *Glossopteris* flora of the southern continents.
+- **Ancient climate:** ice of the Carboniferous and Permian periods left traces in South Africa, India, Australia and South America, while coal formed in a tropical belt from the Appalachians to China.
 
-### The mainstream chronology of Pangaea
+The traces of ice, he held, make no sense unless the southern continents are pushed together.
 
-The mainstream chronology of Pangaea, as developed across the past sixty years of plate-tectonic research, places the supercontinent's assembly and breakup as follows:
+### Forces and reception
 
-- **Carboniferous assembly (c. 335–250 Ma).** Pangaea assembled progressively across the Carboniferous and Permian periods through the merger of earlier continental units: **Laurasia** (combining Laurentia, Baltica, and Avalonia in the northern hemisphere) and **Gondwana** (combining the South American, African, Antarctic, Australian, and Indian cratons in the southern hemisphere), with the addition of **Siberia** and other northern landmasses during the late Carboniferous and early Permian. Final assembly was complete by approximately 252 Ma, at the Permian-Triassic boundary.
-- **Persistence through the Permian-Triassic (c. 252–195 Ma).** Pangaea persisted as a single supercontinent for approximately 50–60 million years across the late Permian and Triassic periods. During this period, the supercontinent was **C-shaped**, with the bulk of its mass stretching between Earth's northern and southern polar regions, with the **Tethys Sea** contained within the C-curve on the eastern side, and surrounded by the **superocean Panthalassa** on the west and south.
-- **Triassic-Jurassic breakup (c. 195–175 Ma).** Pangaea began to rift apart beginning at approximately 195 Ma, at the Triassic-Jurassic boundary. The initial rifting opened the **Central Atlantic Ocean** between what is now North America and northwest Africa. The breakup proceeded through multiple phases over approximately 130 million years, with the progressive separation of Gondwana from Laurasia, the opening of the South Atlantic, the separation of India from Africa and its subsequent collision with Asia (producing the Himalayan orogeny), and the final separation of Australia from Antarctica in the Cenozoic.
+As causes Wegener suggested a force that drives continents away from the poles, and the friction of tides raised in the solid Earth by the Sun and Moon.{{ <cite id="8" text="[8]" title="Wegener, Die Entstehung der Kontinente und Ozeane, pp. 121–122" /> }}
+His speeds were far too high.
+In 1920 he placed the parting of Greenland from Scotland only 50,000 to 100,000 years ago, which gave 18 to 36 meters a year.{{ <cite id="8" text="[8]" title="Wegener, Die Entstehung der Kontinente und Ozeane, p. 127" /> }}
+The English geophysicist Harold Jeffreys objected that solid rock could not plow through the ocean floor without breaking up.{{ <cite id="this-dynamic-earth-usgs" text="[7]" title="This Dynamic Earth, Historical perspective" /> }}
 
-The mainstream chronology is supported by multiple independent dating methods: **radiometric dating** of igneous rocks formed during specific rifting events; **paleomagnetic data** showing the apparent polar wander paths of the various continents consistent with their reconstructed pre-rift positions; **biogeographic distributions** showing the timing of faunal separation between continents; **paleoclimatic indicators** showing the latitudinal positions of the various continental fragments at specific points in their breakup; and the **stratigraphic record** of the ocean basins formed by the breakup.
+The usual account is that the theory failed because it had no adequate force.{{ <cite id="this-dynamic-earth-usgs" text="[7]" title="This Dynamic Earth, Historical perspective" /> }}
+The historian of science Naomi Oreskes calls this explanation false.
+Mechanisms were widely debated, and the British geologist Arthur Holmes (1890–1965) proposed that radioactive heat drives slow currents in the Earth's mantle, which carry the continents along.
+In Oreskes's view American geologists resisted because drift clashed with their ideas of sound method and with their model of the crust.
+In South Africa Alexander du Toit gathered the evidence anew in *Our Wandering Continents* (1937).{{ <cite id="3" text="[3]" title="Oreskes, sections II–III" /> }}
+Du Toit had Pangaea split first into a northern continent, Laurasia, and a southern one, Gondwanaland.{{ <cite id="this-dynamic-earth-usgs" text="[7]" title="This Dynamic Earth, Historical perspective" /> }}
 
-### The mass extinctions associated with Pangaea
+## From drift to plate tectonics
 
-Mainstream paleontology identifies several mass extinctions associated with the Pangaean configuration and its breakup. The **end-Permian extinction** (c. 252 Ma), the most severe extinction in Earth's history (eliminating approximately 96% of marine species), coincides with the final assembly of Pangaea and is widely attributed to the volcanism of the **Siberian Traps** large igneous province. The **Triassic-Jurassic extinction** (c. 201 Ma) coincides with the initial Pangaean rifting and is linked to the eruptions of the **Central Atlantic Magmatic Province**. The **Cretaceous-Paleogene extinction** (c. 66 Ma) occurred during the later stages of Pangaean breakup, though its primary cause is widely attributed to an asteroid impact (the **Chicxulub** event).
+In the 1950s British groups led by P. M. S. Blackett and S. K. Runcorn studied the magnetism locked into old rocks, a field called paleomagnetism.
+They found that the rocks had moved in relation to the magnetic poles, and results from India and Australia pointed to moving continents.
+The American geologist Harry Hess then suggested that new ocean floor rises at the mid-ocean ridges and sinks again at the deep trenches.
+Robert Dietz named the process seafloor spreading.
 
-### The supercontinent cycle
+The Earth's magnetic field has often reversed its direction.
+Frederick Vine and Drummond Matthews in 1963, and independently Lawrence Morley, reasoned that a spreading floor must record these reversals as parallel stripes.
+By 1966 the stripes had confirmed the idea.
+In 1967 and 1968 Daniel McKenzie, Robert Parker and Jason Morgan described the motions as those of rigid plates on a sphere, and plate tectonics soon became the unifying theory of the earth sciences.{{ <cite id="3" text="[3]" title="Oreskes, section V" /> }}
 
-Mainstream geology places Pangaea within a broader pattern of supercontinent cycles — the periodic assembly and breakup of supercontinents over Earth's history. The principal supercontinents identified in the mainstream literature include **Kenorland** (c. 2.7 Ga), **Columbia / Nuna** (c. 1.8 Ga), **Rodinia** (c. 1.1 Ga), **Pannotia** (c. 600 Ma), and **Pangaea** (c. 335–195 Ma). The supercontinent cycle is generally treated as periodic, with new supercontinent assembly approximately every 300–500 million years; some models project a future supercontinent (sometimes called *Pangaea Ultima* or *Amasia*) at approximately 250 million years from the present.
+## How it is known
 
-## In the Wheel of Heaven framework
+**The fit.** In 1965 Edward Bullard, J. E. Everett and A. Gilbert Smith fitted the continents around the Atlantic by numerical methods.
+The best match lies about 900 meters down on the continental slope, at the 500-fathom line, with typical errors of 30 to 90 km between single pairs of continents.{{ <cite id="12" text="[12]" title="Bullard, Everett and Smith, abstract" /> }}
 
-The framework's adopted reading of Pangaea engages the same geographic structure as the mainstream account but on a fundamentally different timescale. The reading is developed in several connected sections below, treating the construction of Pangaea, the geography and life of the antediluvian world, the location of Eden, the deluge event and the supercontinent's breakup, and the relationship to the present-day continental configuration.
+**The ocean floor.** The floor is youngest at the ridges and grows older on both sides, as the magnetic stripes and dated drill cores show.{{ <cite id="this-dynamic-earth-usgs" text="[7]" title="This Dynamic Earth, Developing the theory" /> }}
+Old floor sinks back into the Earth at the trenches, so its mean age today is only about 64 million years.{{ <cite id="13" text="[13]" title="Seton and others, abstract" /> }}
 
-### The construction of Pangaea (late Age of Sagittarius)
+**Dated rocks.** Lava that poured out as the first ocean began to open has been dated by the decay of uranium to lead, in samples from North America and Morocco, to about 201 million years ago.{{ <cite id="14" text="[14]" title="Blackburn and others, summary" /> }}
 
-The framework's reading of the construction of Pangaea is developed principally in the [Genesis](../genesis/) entry and the [Age of Sagittarius](../../timeline/age-of-sagittarius/) entry (with the stabilisation phase continuing into the [Age of Scorpio](../../timeline/age-of-scorpio/)), and the [terraforming](../terraforming/) entry providing the broader theoretical context.
+**Old magnetism.** The magnetism of a rock shows the latitude at which it formed, though not the longitude.
+The record of the ocean floor makes the map of Pangaea far easier to draw than that of any older supercontinent.{{ <cite id="4" text="[4]" title="Mitchell and others, The supercontinent cycle" /> }}
 
-The source material's account of the construction is given in *Le Livre qui dit la vérité* (Vorilhon, 1974), where the visitor (identified in the source material as Yahweh) describes the work as follows:
+**Present motion.** The stripes give average speeds over long spans of time: about 2.5 centimeters a year at the Mid-Atlantic Ridge and more than 15 at the fastest ridge, in the Pacific.
+Satellite positioning measures the plates directly, and its results over several years agree well with the averages over millions of years.{{ <cite id="this-dynamic-earth-usgs" text="[7]" title="This Dynamic Earth, Understanding plate motions" /> }}
+A model of 2014 built on more than 22,000 measured velocities still finds significant differences from the geological averages.{{ <cite id="15" text="[15]" title="Kreemer, Blewitt and Klein, abstract" /> }}
 
-> So then, by means of fairly strong explosions, which acted rather like bulldozers, they raised matter from the bottom of the seas and piled it up into one place to form a continent. Originally there was on Earth only one continent, and your scientists have recently acknowledged that all the continents, which have drifted apart over many years, used to fit perfectly into one another to form one land mass.
->
-> — *Le Livre qui dit la vérité*, Vorilhon (1974); English in *Message from the Designers*
+## Assembly
 
-The framework reads the source material's account as describing a deliberate operational construction. The "explosions which acted rather like bulldozers" are read as the operational mechanism through which the Elohim raised seabed material to form the supercontinent — a mechanism the framework treats as preserving operational content about the actual continental-engineering technology, with the specifics (whether nuclear-scale explosives, controlled seismic events, or other large-energy techniques) left underdetermined by the source material's brief account.
+Pangaea grew by collisions as older oceans closed.
+The main step came about 320 million years ago, in the late Carboniferous, when Gondwana, which held the southern continents, met Laurussia, made of North America and much of Europe.
+The collision raised a mountain belt across western Europe.
+Siberia and smaller blocks of Asia came into place later.
+At 250 million years ago Pangaea covered about 160 million square kilometers, some 30 percent of the Earth's surface and 93 percent of all continental crust.
+North and South China were never part of it.{{ <cite id="1" text="[1]" title="Torsvik and others, sections 6.2–6.3" /> }}
 
-The framework places the construction within the broader Earth-project chronology. The continent-raising is carried in the corpus's age narrative as the closing work of the **Age of Sagittarius** (c. 19,650 – 17,490 BCE on the corpus's precessional reckoning) — the age that also holds the *yom* 2 atmospheric engineering — even though the Genesis text compresses the dry-land work into *yom* 3; the timeline chapters treat this seam explicitly, with continental stabilisation continuing into early Scorpio. The **Age of Scorpio** (*yom* 3, c. 17,490 – 15,330 BCE) then opens the biological program with the plant synthesis on the new landmass. The full preparation sequence of the first four *yamim* (c. 21,810 – 13,170 BCE) runs: *yom* 1 reconnaissance (Age of Capricorn), *yom* 2 atmospheric and continental engineering (Age of Sagittarius), *yom* 3 plant synthesis (Age of Scorpio), and *yom* 4 astronomical calibration (Age of Libra), before the animal and human syntheses of *yamim* 5 and 6 begin.
-
-The construction of Pangaea is therefore not the framework's reading of a primordial event in deep prehistory; it is the framework's reading of a specific operational phase of the deliberate Earth-project programme, occurring on the same timescale as the broader project — human-history timescales of approximately two thousand years per *yom* / precessional age. This is the framework's principal divergence from mainstream geology, treated more fully in the dedicated divergence section below.
-
-### The geography and life of the antediluvian world
-
-On the framework's reading, the antediluvian world from approximately 17,490 BCE through the deluge at the opening of the Age of Gemini (c. 6,690 BCE) was a single-continent configuration substantially different from the present-day Earth. The relevant features:
-
-- **A single contiguous landmass** of approximately the combined area of the present-day continents, configured as a single body with internal geographic features (mountains, river systems, climatic zones)
-- **Surrounded by a single global ocean** (corresponding to the mainstream-geology Panthalassa)
-- **An internal embayment or inland sea** corresponding approximately to the mainstream-geology Tethys
-- **Climatic conditions substantially shaped by the single-continent configuration** — interior continental climate substantially more extreme than present-day continental interiors, with monsoonal coastal climates around the supercontinent's periphery
-- **Biological communities including the human population** that the Elohim synthesised across the *yamim* 5 and 6 (Ages of Virgo and Leo), the early human cultures of the post-Eden period, and the broader fauna and flora of the antediluvian world
-
-The framework reads the antediluvian world as the substrate on which the entire pre-deluge phase of the Earth project occurred. **Eden** (the framework's reading of the post-synthesis Elohim-human direct-contact site) was located on Pangaea. {% <claim type="framework" id="woh-claim-0019"> %}The **post-Eden human dispersals** — the framework's reading of the period between the Eden phase and the deluge, during which humanity multiplied and developed across the antediluvian world — occurred on Pangaea.{% </claim> %} The **Nephilim period** (the framework's reading of the period of *bnei ha-Elohim*-*bnot ha-adam* reproductive contact, Genesis 6:1–4) occurred on Pangaea. The entire human prehistory the source material's account engages was conducted on the single antediluvian supercontinent, with the geographic implications this carries — humanity as a single population distributed across a single landmass, with relatively limited geographic isolation between regional groups, with the genetic and cultural unity of the antediluvian population that the source material's account presupposes.
-
-### The location of Eden on Pangaea
-
-The location of Eden is one of the framework's specific points of interpretive interest within the broader Pangaea question. The Hebrew Bible's Genesis 2:10–14 describes a river flowing out of Eden that divides into four headstreams: the **Pishon** (associated with the land of Havilah), the **Gihon** (associated with the land of Cush), the **Hiddekel** (the Tigris, associated with Assyria), and the **Phrath** (the Euphrates). On the present-day continental configuration, the four rivers cannot be reconciled with a single source — the Tigris and Euphrates rise in modern Turkey, the Gihon (if associated with Cush in the Ethiopian sense) flows in Africa, and the Pishon's identification is contested.
-
-The framework's reading of the four-rivers passage as preserving authentic geographic content from the antediluvian world resolves the impossibility: on Pangaea, the four rivers could have shared a common source, with the present-day separation of their drainages reflecting the post-deluge continental separation. The framework reads the four-rivers passage as one of the surviving geographic descriptions of the antediluvian world that depends specifically on the single-continent configuration; the passage's apparent geographic impossibility on the present-day Earth is, on the framework's reading, an indirect confirmation of the Pangaean substrate the passage assumes.
-
-The specific location of Eden on Pangaea is not determinable from the source material at present. The framework's tentative position is that Eden was located in what is now the Mesopotamian region (the Tigris-Euphrates association being the strongest of the four river identifications), with the broader Eden geography extending into what are now the African and Asian portions of Pangaea before the deluge separated them.
-
-### The deluge event and the breakup of Pangaea
-
-The framework's reading of the deluge event (Genesis 6–9) connects directly to the breakup of Pangaea. The first book describes the deluge as a catastrophic event in which the antediluvian continent was submerged:
-
-> When the explosion took place, life had already been preserved a few thousand kilometers above the Earth. The continent was submerged by a gigantic tidal wave, which destroyed all forms of life on its surface.
->
-> — *Le Livre qui dit la vérité*, Vorilhon (1974)
-
-The breakup itself is carried not by the message text but by the essay of the Raëlian guide and chemical engineer Marcel Terrusse printed as chapter 4 of the third book, *Let's Welcome the Extra-terrestrials* (1979), which has the strike "breaking up this original continent and sending each respective fragment drifting outwards from the centre of the shock" (see [Great Flood](../great-flood/)).
-
-The framework reads "the explosion" as a deliberate operational event — either a single catastrophic intervention or a sequence of coordinated interventions — that produced two distinct consequences: a global tidal wave that submerged the supercontinent's surface (the source material's reading of the deluge in Genesis 6–9) and the structural breakup of the supercontinent into the configuration that subsequently drifted to form the present-day continents. {% <claim type="framework" id="woh-claim-0071"> %}The framework reads the post-deluge continental configuration as the surface signature of the deluge event preserved in the contemporary geological record, with the apparent slow drift of the continents on the mainstream account corresponding, on the framework's reading, to a more rapid post-event repositioning following the initial breakup.{% </claim> %}
-
-The deluge event is dated by the framework to **c. 6,690 BCE**, the opening of the [Age of Gemini](../../timeline/age-of-gemini/) — the dating carried by the [Great Flood](../great-flood/) entry and the timeline chapters, which control the corpus's age assignments. The corpus registers, without enlisting, the contemporary catastrophist literature as establishing that mainstream paleoscience recognises substantial catastrophic events in the broad period: the Younger Dryas impact hypothesis (Firestone et al. 2007, registered in the [Pillar 43 of Göbekli Tepe](../list-of-megalithic-sites/) entry via Sweatman's archaeoastronomical work), the Ryan–Pitman Black Sea flood proposal (c. 5,600 BCE), and the major late-Pleistocene extinctions — none of which reaches the framework's continental-fragmentation reading. The broader catastrophe-and-renewal narrative of cross-cultural mythology is treated in the [List of mythemes and mythological motifs](../list-of-mythemes-and-mythological-motifs/) under the deluge motif.
-
-### Genetic preservation and the post-deluge reseeding
-
-The framework's reading of the Noah's Ark account connects to the deluge-and-breakup event. {% <claim type="framework" id="woh-claim-0010"> %}On the framework's reading, the Ark functioned as a genetic-preservation operation in advance of the deluge — preserving the genetic record of terrestrial life through the catastrophic phase, with the preservation effected in orbit above the Earth (the source material's "few thousand kilometers above the Earth" reading) and the subsequent reseeding of the post-deluge continents from the preserved material.{% </claim> %} The specific operational mechanism — whether a single orbital craft, a distributed orbital preservation system, or some other configuration — is left underdetermined by the source material's brief account, but the framework reads the broader Ark tradition as preserving operational content about the genetic-continuity engineering that bridged the antediluvian and post-deluge phases of the project.
-
-The post-deluge reseeding is the framework's reading of how the present-day continental biological communities came to be populated. On the framework's reading, the present-day distribution of plant and animal species — the substantial biogeographic similarities between now-separated continents that mainstream biogeography reads as the surviving signature of Pangaean unity — partly reflects the post-deluge reseeding from preserved genetic material, with the specifics of which species were re-established where reflecting both the available preserved material and operational decisions made during the reseeding phase. The framework does not treat all present-day biogeographic distributions as the product of a single reseeding event; the broader pattern includes natural dispersal across the post-deluge period as well as the initial reseeding.
-
-## The divergence from mainstream science
-
-The framework's reading of Pangaea diverges from the mainstream geological account on the question of **timescale**, and the divergence is the entry's most significant single interpretive question. The mainstream account places Pangaea's existence from approximately 335 to 195 million years ago, with the breakup occurring over a period of approximately 130 million years through plate-tectonic processes. The framework's reading places Pangaea's existence from approximately 17,490 BCE to the Gemini-age deluge of c. 6,690 BCE — a duration of approximately eleven thousand years — with the breakup occurring as a catastrophic event at the deluge rather than as a slow plate-tectonic process. The two accounts differ on timescale by roughly four orders of magnitude.
-
-The divergence has several specific points where the framework's position is at odds with established mainstream evidence:
-
-**Radiometric dating.** Mainstream geology dates Pangaea's assembly and breakup through radiometric dating of igneous rocks formed during the relevant tectonic events — particularly the rocks of the Central Atlantic Magmatic Province (the volcanic event associated with the initial Pangaean rifting) and the basalts of the various rift margins. The radiometric dates consistently support the mainstream chronology of breakup beginning around 195 Ma. The framework's reading would require either a substantial misinterpretation of radiometric dating methods or a substantial reinterpretation of the dated materials' relationship to the Pangaean breakup. The framework's adopted position is that the radiometric dating measures something real (the age of the dated rocks) but that the relationship between the dated rocks and the Pangaean configuration is more complex than the standard interpretation acknowledges; the corpus does not have a developed alternative explanation of the radiometric evidence at present.
-
-**Paleomagnetic data.** Mainstream geology reconstructs the positions of the continents at various points in the Pangaean assembly and breakup through paleomagnetic data — measurements of the magnetic orientations preserved in rocks of known age, indicating the latitudes and orientations at which the rocks formed. The paleomagnetic data are consistent with the mainstream chronology. The framework's reading would require a substantial reinterpretation of the paleomagnetic evidence; the corpus's adopted position is open on the specific reinterpretation required.
-
-**Biogeographic and stratigraphic correlations.** The biogeographic distributions of fossil species, the stratigraphic correlations across now-separated continents, and the paleoclimatic indicators that support the mainstream chronology together constitute a substantial body of independent evidence. The framework's reading does not have a developed alternative account of how these evidence-types should be interpreted; the corpus's adopted position acknowledges this as an open question.
-
-**The supercontinent cycle.** Mainstream geology places Pangaea within a longer-duration supercontinent cycle (Kenorland, Columbia, Rodinia, Pannotia, Pangaea) extending across approximately three billion years of Earth's history. The framework's reading of Pangaea on human-history timescales does not extend backward to a cyclical pattern; the framework's adopted position is that Pangaea was a deliberate single construction by the Elohim during the Earth-project preparation phase rather than the latest instance of a longer-duration natural cycle.
-
-The framework's grounds for the divergence are the source material's specific testimony — Vorilhon's 1974 account of Yahweh's description of the continental engineering, and Terrusse's 1979 essay on its breakup — combined with the broader corpus's interpretive synthesis that reads the source material as preserving authentic historical content. The framework reads the mainstream geological evidence as substantial and as requiring serious engagement, but as not decisive on the timescale question, with the specific reinterpretation of radiometric, paleomagnetic, biogeographic, and stratigraphic evidence required by the framework's reading registered as an open area for future work.
-
-The corpus does not treat the divergence as a casual matter. The framework's reading is incompatible with mainstream plate-tectonic dating in a way that the framework's readings on other topics (etymologies, motifs, religions, megalithic sites) are generally not incompatible with mainstream consensus on their respective domains. Readers who find the mainstream geological evidence decisive on the timescale question will find the framework's reading of Pangaea correspondingly difficult to accept; readers who place greater weight on the source material's specific testimony may find the framework's reading more accessible. The corpus's adopted position is the framework's reading, registered transparently with the divergence from mainstream science explicit.
-
-## Connections to the broader framework
-
-Pangaea's role as the antediluvian supercontinent connects to several specific aspects of the broader corpus's interpretive work.
-
-**The Earth-project timeline.** Pangaea's construction late in the Age of Sagittarius places it within the broader seven-age sequence of the Earth project: reconnaissance (Capricorn), atmospheric and continental engineering (Sagittarius), plant synthesis (Scorpio), and astronomical calibration (Libra), before the animal and human syntheses of *yamim* 5 and 6 begin. The full Earth-project timeline is developed in the [Genesis](../genesis/) entry and the dedicated entries on each precessional age.
-
-**Eden and the antediluvian period.** Eden's location on Pangaea is what makes the Hebrew Bible's specific Eden-geography (the four rivers from one source) operationally coherent. The broader antediluvian period — the entire pre-deluge phase of human history on the framework's reading — occurred on Pangaea. The [Eden](../eden/) entry develops the operational reading of Eden in detail; the present entry registers the geographic substrate the Eden phase occupied.
-
-**The deluge.** The deluge event is the framework's reading of the catastrophic intervention that ended the antediluvian phase. The intervention is read as both the destruction of the antediluvian human population (the Genesis 6–9 narrative) and the structural breakup of Pangaea (the geological event whose surface signature subsequent geology records). The [Deluge](../great-flood/) entry develops the operational reading of the event; the present entry registers Pangaea as the geographic substrate the deluge destroyed.
-
-**Post-deluge dispersal of humanity.** The framework's reading of the post-deluge period includes the dispersal of the preserved human population across the post-breakup continents, the establishment of regional civilisations (including those whose megalithic remains the corpus catalogues in the [List of megalithic sites](../list-of-megalithic-sites/)), and the gradual development of the present-day human cultural diversity. The post-deluge dispersal is conditioned by the post-breakup continental configuration — the human populations distributed across the separating continents developed in regional isolation from one another in a way the antediluvian population had not.
-
-**The cross-cultural deluge tradition.** The framework reads the cross-cultural attestation of deluge myths (treated in the [List of mythemes and mythological motifs](../list-of-mythemes-and-mythological-motifs/) under motif A1010) as preserving the historical memory of the deluge event across the dispersed post-deluge human populations. The cross-cultural deluge tradition is one of the framework's principal evidential clusters for the historical reality of the antediluvian-deluge phase, with the cross-cultural distribution best explained on the framework's reading by shared historical reference to the actual catastrophic event.
-
-**The geological-record question.** The framework's adopted reading does not have a developed alternative interpretation of the deep-time mainstream geological evidence (the Permian-Triassic boundary, the Triassic-Jurassic boundary, the multiple supercontinent cycles, the radiometric chronology). The corpus treats this as an open area; the framework's principal claims about Pangaea concern the human-history-scale antediluvian supercontinent, with the relationship between the framework's reading and the deeper geological record registered as a substantial unresolved question.
-
-## See also
-
-- [Genesis](../genesis/)
-- [Terraforming](../terraforming/)
-- [Eden](../eden/)
-- [Noah's Ark](../noahs-ark/)
-- [Deluge](../great-flood/)
-- [Antediluvian](../antediluvian/)
-- [Nephilim](../nephilim/)
-- [Age of Sagittarius](../../timeline/age-of-sagittarius/)
-- [Age of Scorpio](../../timeline/age-of-scorpio/)
-- [Age of Libra](../../timeline/age-of-libra/)
-- [Age of Virgo](../../timeline/age-of-virgo/)
-- [Age of Leo](../../timeline/age-of-leo/)
-- [Age of Gemini](../../timeline/age-of-gemini/)
-- [Elohim](../elohim/)
-- [List of mythemes and mythological motifs](../list-of-mythemes-and-mythological-motifs/)
-- [List of megalithic sites](../list-of-megalithic-sites/)
-
-## Read more
-
-- [Timeline › Age of Sagittarius](../../timeline/age-of-sagittarius/)
-
-## External links
-
-- [Pangaea | Wikipedia](https://en.wikipedia.org/wiki/Pangaea)
-- [Pangea | Britannica](https://www.britannica.com/place/Pangea)
-- [Supercontinent Pangea | U.S. National Park Service](https://www.nps.gov/subjects/fossils/supercontinent-pangea.htm)
-
-## References
-
-Vorilhon, Claude (Raël). *Le Livre qui dit la vérité* (1974) and *Les extra-terrestres m'ont emmené sur leur planète* (1976), collected as *Message from the Designers* (Raëlian Foundation, current English edition). [Primary source for the framework's account of the construction of Pangaea and the deluge event.]
-
-Wegener, Alfred. *Die Entstehung der Kontinente und Ozeane*. Friedrich Vieweg & Sohn, 1915. English: *The Origin of Continents and Oceans*. Translated by John Biram. Dover, 1966. [The foundational work of the continental-drift hypothesis and the source of the name *Pangaea*.]
-
-Wegener, Alfred. "Die Entstehung der Kontinente." *Petermanns Geographische Mitteilungen* 58 (1912): 185–195, 253–256, 305–309.
-
-Hess, Harry H. "History of Ocean Basins." In *Petrologic Studies: A Volume in Honor of A. F. Buddington*. Geological Society of America, 1962. [Foundational paper of the seafloor-spreading theory that resolved the mechanism problem in Wegener's continental drift.]
-
-Wilson, J. Tuzo. "A New Class of Faults and Their Bearing on Continental Drift." *Nature* 207 (1965): 343–347.
-
-Sendy, Jean. *La Lune, clé de la Bible*. Julliard, 1968. [The principal philological-historiographic engagement with the Genesis 1:9–10 continental-engineering passage in the broader neo-euhemerist tradition.]
-
-Sendy, Jean. *Ces dieux qui firent le ciel et la terre*. Robert Laffont, 1969.
-
-Stampfli, Gérard M., and G. D. Borel. "A Plate Tectonic Model for the Paleozoic and Mesozoic Constrained by Dynamic Plate Boundaries and Restored Synthetic Oceanic Isochrons." *Earth and Planetary Science Letters* 196 (2002): 17–33.
-
-Scotese, Christopher R. *PALEOMAP Project: Continental Drift Through Geologic Time*. <https://www.scotese.com/> [The principal contemporary visual reconstruction of the mainstream chronology of Pangaean assembly and breakup.]
-
-Firestone, R. B., et al. "Evidence for an Extraterrestrial Impact 12,900 Years Ago That Contributed to the Megafaunal Extinctions and the Younger Dryas Cooling." *Proceedings of the National Academy of Sciences* 104, no. 41 (2007): 16016–16021. [The Younger Dryas impact hypothesis, registered for its potential connection to the framework's deluge dating.]
-
-Hancock, Graham. *Magicians of the Gods: The Forgotten Wisdom of Earth's Lost Civilization*. Coronet, 2015. [The alternative-archaeology engagement with the Younger Dryas impact and the late-Pleistocene catastrophe hypothesis.]
-
-"Pangaea." *Wikipedia*. <https://en.wikipedia.org/wiki/Pangaea>
-
-"Plate tectonics." *Wikipedia*. <https://en.wikipedia.org/wiki/Plate_tectonics>
-
-"Continental drift." *Wikipedia*. <https://en.wikipedia.org/wiki/Continental_drift>
-
-"Alfred Wegener." *Wikipedia*. <https://en.wikipedia.org/wiki/Alfred_Wegener>
-
-"Supercontinent cycle." *Wikipedia*. <https://en.wikipedia.org/wiki/Supercontinent_cycle>
+Its early shape is disputed.
+Some geologists place Gondwana farther east against the northern continents at first, an arrangement called Pangea B.{{ <cite id="1" text="[1]" title="Torsvik and others, section 6.2" /> }}{{ <cite id="16" text="[16]" title="Irving, The Case for Pangea B" /> }}
+A study of Moroccan rocks published in 2021 found the magnetic data of the early Permian compatible with the familiar fit, Pangea A.{{ <cite id="10" text="[10]" title="Domeier and others, abstract" /> }}
+
+## Climate and life
+
+By the late Permian Pangaea was centered on the equator and reached from pole to pole.
+While it formed, ice sheets lay on Gondwana around a South Pole in southern Africa.{{ <cite id="1" text="[1]" title="Torsvik and others, section 6.2" /> }}
+In climate models its two halves, joined in the west and parted in the east by the Tethys Sea, have hot summers, cold winters and strong monsoons, with much of the land dry for all or part of the year.{{ <cite id="17" text="[17]" title="Kutzbach and Gallimore, abstract" /> }}
+Desert sands and other deposits suggest that this monsoon was strongest in the Triassic.{{ <cite id="18" text="[18]" title="Parrish, abstract" /> }}
+Land animals could walk from one end of the continent to the other, though deserts and high mountains lay in the way.{{ <cite id="5" text="[5]" title="Supercontinent Pangea" /> }}
+
+Two great extinctions fall in its lifetime.
+The one at the end of the Permian, about 252 million years ago, was the most severe of the last 540 million years.{{ <cite id="19" text="[19]" title="Burgess, Bowring and Shen, significance statement" /> }}
+The one at the end of the Triassic, about 201 million years ago, coincided with the lava of the opening Atlantic.{{ <cite id="14" text="[14]" title="Blackburn and others, summary" /> }}
+After both, the land vertebrates of the whole supercontinent became more alike, as new and widespread groups took over.
+Dinosaurs arose in the same span of time.{{ <cite id="20" text="[20]" title="Button and others, abstract" /> }}
+
+## Breakup
+
+Rifts between North America and Africa opened toward the end of the Triassic.{{ <cite id="5" text="[5]" title="Supercontinent Pangea" /> }}
+The U.S. Geological Survey puts the beginning of the breakup at about 225 to 200 million years ago.{{ <cite id="this-dynamic-earth-usgs" text="[7]" title="This Dynamic Earth, Historical perspective" /> }}
+A review of 2012 spreads the main steps over some 150 million years:{{ <cite id="1" text="[1]" title="Torsvik and others, section 6.3" /> }}
+
+| Step | Million years ago (approximate) |
+|---|---|
+| Lava of the Central Atlantic province | 200 |
+| Central Atlantic opens | 195 |
+| Madagascar, India, Antarctica and Australia part from Africa and South America | 180 to 155 |
+| South Atlantic opens from the south | 130 |
+| India parts from Antarctica and Australia | 130 |
+| India and the Seychelles leave Madagascar | 85 |
+| Greenland parts from Europe | 54 |
+| India's northern edge meets Asia | 50 |
+
+India moved at up to 18 centimeters a year, the highest speed known for a continent in the last 250 million years.{{ <cite id="1" text="[1]" title="Torsvik and others, section 6.3" /> }}
+How far hot rock rising from the deep mantle, or the pull of sinking plates, drove the breakup is still debated.
+The process continues in the East African Rift.{{ <cite id="4" text="[4]" title="Mitchell and others, The supercontinent cycle" /> }}
+
+## Other supercontinents
+
+Two earlier supercontinents are widely accepted, though their maps are uncertain: Rodinia, about 1 billion years ago, and Columbia, also called Nuna, which came together between 2.0 and 1.6 billion years ago.{{ <cite id="4" text="[4]" title="Mitchell and others, The supercontinent cycle" /> }}
+Another, Pannotia, shortly before the Paleozoic, is disputed.{{ <cite id="21" text="[21]" title="Nance and Murphy, abstract" /> }}
+
+The continents are expected to meet again.
+Forecasts differ on whether the Atlantic, the Pacific or a smaller sea will close.{{ <cite id="4" text="[4]" title="Mitchell and others, The supercontinent cycle" /> }}
+A model of 2022 favors the Pacific and calls the result Amasia.{{ <cite id="22" text="[22]" title="Huang, Li and Zhang, abstract" /> }}
+A climate study of 2023 calls the next supercontinent Pangea Ultima and expects it in about 250 million years.{{ <cite id="23" text="[23]" title="Farnsworth and others, abstract" /> }}
+
+## Genesis and the single continent
+
+Some Christian writers have linked the supercontinent with {% <wiki slug="genesis"> %}Genesis{% </wiki> %}.
+The geologist Andrew Snelling, a defender of a young Earth, writes that Snider-Pellegrini inferred a single landmass from Genesis 1:9, where the waters are “gathered to one place”, and set its breakup in the Flood.{{ <cite id="24" text="[24]" title="Snelling, Can Catastrophic Plate Tectonics Explain Flood Geology?" /> }}{{ <cite id="genesis" text="[25]" title="Genesis 1:9" /> }}
+The Scottish commentator John Skinner, writing in 1910, found in the chapter the ancient picture of a solid earth resting on a world ocean and surrounded by it.{{ <cite id="skinner-genesis-icc" text="[26]" title="Skinner, Genesis, pp. 4–5" /> }}
+
+Genesis 10:25 explains the name Peleg with the words “for in his days the land was divided”.{{ <cite id="genesis" text="[25]" title="Genesis 10:25" /> }}
+Some readers take this as a division of the continents, a view that Snelling reports but does not share.{{ <cite id="24" text="[24]" title="Snelling, Can Catastrophic Plate Tectonics Explain Flood Geology?" /> }}
+A revelation of {% <wiki slug="joseph-smith"> %}Joseph Smith{% </wiki> %} dated 1831 promises that “the islands shall become one land” and that the earth will be as it was “before it was divided”.{{ <cite id="doctrine-and-covenants" text="[27]" title="Doctrine and Covenants 133:23–24" /> }}
+The usual scholarly reading, as in Skinner, is a play on words, *Peleg* and *niflegah* (“was divided”), that refers to the spread of nations or the parting of related tribes.{{ <cite id="skinner-genesis-icc" text="[26]" title="Skinner, Genesis, p. 220" /> }}
+
+## In Wheel of Heaven
+
+In the first dictated Message, *The Book Which Tells the Truth* (1974), the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}, the human-like creators of life on Earth, raise a continent from the sea floor ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={14}> %}2:14{% </libref> %}).
+{% <wiki slug="yahweh"> %}Yahweh{% </wiki> %} adds: “Originally there was only one continent on Earth”, and says that the continents have since “drifted apart”.
+At the {% <wiki slug="great-flood"> %}Flood{% </wiki> %} nuclear missiles from the creators' home planet raise “an immense tidal wave” that covers the continent ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={58}> %}2:58{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[28]" title="The Book Which Tells the Truth 2:14; 2:58" /> }}
+The Messages give no date for the breakup.
+Raël himself wrote that the continents at first parted by “many hundreds of kilometers each year”, after the first one had been created ({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={31}> %}*Let's Welcome the Extraterrestrials* 1:31{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[29]" title="Let's Welcome the Extraterrestrials 1:30–31" /> }}
+
+{% <claim type="framework" id="woh-claim-0071"> %}In the Wheel of Heaven reading, which sets the raising of the continent in the Age of Sagittarius (19,650–17,490 BCE) and the Flood at about 6,690 BCE, this strike broke the continent, as the chemical engineer Marcel Terrusse argued in a signed essay in the third Raëlian book{% </claim> %} ({% <libref book="lets-welcome-the-extraterrestrials" chapter={4} verse={34}> %}4:34{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[29]" title="Let's Welcome the Extraterrestrials 4:34–41" /> }}
+On this reading the pieces moved fast at first, and the few centimeters a year measured today are the last of that motion.
+Geology dates the breakup to about 200 million years ago and finds rates of centimeters a year ever since, so the two accounts differ in both date and speed.{{ <cite id="this-dynamic-earth-usgs" text="[7]" title="This Dynamic Earth, Historical perspective; Understanding plate motions" /> }}
