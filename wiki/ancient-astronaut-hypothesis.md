@@ -211,7 +211,7 @@ Stefano Bigliardi, a scholar of religion and science, judges Sendy a cultivated 
 The Italian translator {% <wiki slug="mauro-biglino"> %}Mauro Biglino{% </wiki> %} sets aside theological and symbolic interpretation and keeps to the literal sense.
 “The Bible does not speak of God”, Biglino said in an interview of 2014: it speaks of a group called Elohim, of whom Yahweh was one.
 On this reading the Hebrew verb *bara*, usually translated “create”, means to intervene in something that already exists.{{ <cite id="19" text="[19]" title="Pieragostini 2014" /> }}
-{% <wiki slug="paul-wallis"> %}Paul Wallis{% </wiki> %}, a former archdeacon of the Anglican Church in Australia, asks in *Escaping from Eden* (2020) whether Genesis teaches that humanity was created by God or “engineered by ETs”.{{ <cite id="escaping-from-eden" text="[20]" title="Wallis, author's website" /> }}
+{% <wiki slug="paul-wallis"> %}Paul Wallis{% </wiki> %}, by his own account a former archdeacon of the Anglican Church in Australia, asks in *Escaping from Eden* (2020) whether Genesis teaches that humanity was created by God or “engineered by ETs”.{{ <cite id="escaping-from-eden" text="[20]" title="Wallis, author's website" /> }}
 
 Hebrew scholars reply that the form of a word does not settle its number.
 Michael S. Heiser, a specialist in Hebrew and ancient Semitic languages who answered Sitchin at length, wrote that the meaning of Elohim “is to be determined by grammatical and contextual clues”, and that they often show a single god or God.{{ <cite id="21" text="[21]" title="Heiser, Errors on Elohim" /> }}
