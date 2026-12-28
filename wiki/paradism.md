@@ -1,413 +1,229 @@
 +++
 title = "Paradism"
 slug = "paradism"
-description = "Paradism is the Raëlian doctrine of a post-scarcity, fully automated, moneyless society modeled on the home world of the Elohim — the socio-economic form of the Aquarian-age Golden Age, in which machines perform all necessary labor and human beings are freed from wage-work to think, create, and fulfill themselves. Its principal source is Claude Vorilhon (Raël)'s *Extra-Terrestrials Took Me to Their Planet* (1975), consolidated in *Message from the Designers* (2005): machines can look after the daily chores by themselves, thanks to automation. Paradism belongs to the New Commandments program alongside Geniocracy and Humanitarianism, and is offered as a third way beyond both capitalism (rejected for enslaving people to money) and communism (rejected for placing equality above liberty). A transitional stage preserves differentiated reward for differentiated work; the fully realized stage abolishes money entirely. The framework reads Paradism as convergent in structure with modern post-scarcity economics, Fully Automated Luxury Communism, Universal Basic Income, transhumanism, and the older utopian-socialist tradition, while grounding it in the Raëlian revelation rather than in any of those secular lineages."
+description = "Paradism is Raël's name, in use since 2009, for a society where machines do all the work and money is abolished: its sources, later form, parallels and critics."
 template = "wiki-page.html"
 toc = true
 
 [extra]
 category = "Raëlism"
-claim_type = "framework"
-core_claim_ids = ["woh-claim-0033"]
-core_versions = { woh-claim-0033 = "0.1.0" }
-editorial_pass = "2026-07"
 entry_type = "concept"
-alternative_names = ["Paradism", "paradisme (French)", "Earthly paradise", "Paradise on Earth (Vorilhon section title)", "the post-scarcity society", "fully automated post-money society"]
-timeline = ["age-of-aquarius"]
+claim_type = "framework"
+core_claim_ids = ["woh-claim-0033", "woh-claim-0055"]
+core_versions = { woh-claim-0033 = "0.1.0", woh-claim-0055 = "0.1.0" }
+editorial_pass = "2026-12"
+timeline = ["aquarius"]
+summary = "Paradism is the name that Raël, founder of the Raëlian Movement, has used since 2009 for a society in which machines do all the work, goods are free and money no longer exists. The idea goes back to his books of 1974 and 1975, which describe such a life on the planet of the Elohim. The Raëlian Movement campaigns for it, and critics question its economics and its biological robots."
+alternative_names = ["Paradisme (French)"]
 see_also = [
-    { title = "Golden Age", path = "wiki/golden-age", description = "The post-scarcity content of which Paradism is read as the operational form." },
-    { title = "New Commandments", path = "wiki/new-commandments", description = "The Aquarian-age program of which Paradism is a principal component." },
-    { title = "Geniocracy", path = "wiki/geniocracy", description = "The selective-democracy governance program integrated alongside Paradism." },
-    { title = "Humanitarianism", path = "wiki/humanitarianism", description = "The wealth-and-property reform program integrated alongside Paradism." },
-    { title = "Cyberparadism", path = "wiki/cyberparadism", description = "The digital-platform extension of the Paradism program." },
-    { title = "The Jubilee and the Machine", path = "articles/the-jubilee-and-the-machine", description = "The abolition of work and money read beside Fresco, peer production and the Techno-Optimist Manifesto, where the venture capitalist turns out to be the conservative." }
+    { title = "Golden Age", path = "/wiki/golden-age/", description = "The age without toil in Greek and Roman myth, and its later use for a time to come." },
+    { title = "Elohim Home Planet", path = "/wiki/elohim-home-planet/", description = "The world whose way of life the Raëlian books describe." },
+    { title = "Geniocracy", path = "/wiki/geniocracy/", description = "Raël's proposal for government." },
+    { title = "Humanitarianism", path = "/wiki/humanitarianism/", description = "The Raëlian proposal on property and inheritance." },
+    { title = "New Commandments", path = "/wiki/new-commandments/", description = "The Raëlian rules of life and society." },
+    { title = "Cyberparadism", path = "/wiki/cyberparadism/", description = "A term for futuristic imagery that joins advanced technology and wild nature." },
+    { title = "Age of Aquarius", path = "/timeline/age-of-aquarius/", description = "The timeline chapter on the present age, with a section on the golden age." },
+    { title = "The Jubilee and the Machine", path = "/articles/the-jubilee-and-the-machine/", description = "An article on plans to abolish debt, wages and money." },
+]
+references = [
+    { id = "the-book-which-tells-the-truth", locator = "5:59; 6:8–10, 16; 7:39–46", note = "Dictated passages on life on the planet of the Elohim and on a program for the Earth." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "2:23–24, 37–38, 51–54, 132; 3:93–100, 162", note = "Chapter 2 holds the second dictated message and Raël's account of his journey; chapter 3 is “The Keys”." },
+    { id = "lets-welcome-the-extraterrestrials", locator = "1:24; 2:76", note = "Raël's own commentary and narration." },
+    { title = "Paradism, text on the first page of paradism.org", author = "Raël", date = "2009", locator = "archived copy of 8 September 2009", url = "https://web.archive.org/web/20090908065732/http://www.paradism.org:80/", note = "Read directly in the Internet Archive." },
+    { title = "Registration record of the domain paradism.org", author = "Registration Data Access Protocol", date = "2009", locator = "registered 29 August 2009", url = "https://rdap.org/domain/paradism.org", note = "Read directly." },
+    { title = "Rael Encourages World Revolution to Bring Paradism, PR Newswire", author = "Raëlian Movement", date = "1 November 2011", url = "https://www.prnewswire.com/news-releases/rael-encourages-world-revolution-to-bring-paradism-133015838.html", note = "Read directly. Press release of the movement." },
+    { title = "Geniocracy", author = "Raël", date = "1977 (English edition 2008)", locator = "pp. 52, 64, 86", note = "Read directly in the English edition." },
+    { title = "Yes to Human Cloning", author = "Raël", date = "2001", locator = "pp. 69–73", note = "Read directly." },
+    { title = "Les Raëliens intensifient leur campagne “Paradisme, pour un monde sans travail ni argent”, Raelianews", author = "Raëlian Movement", date = "27 January 2012", url = "http://fr.raelianews.org/news.php?item.406.6=", note = "Read directly in French." },
+    { title = "International Paradism Day celebrations on May 1st, PR Newswire", author = "Raëlian Movement", date = "29 April 2019", url = "https://www.prnewswire.com/news-releases/international-paradism-day-celebrations-on-may-1st-300839546.html", note = "Read directly. Press release of the movement." },
+    { title = "Which elites for the age of AI?, press release", author = "Raëlian Movement", date = "1 May 2026", url = "https://newshub.medianet.com.au/2026/05/paradism-day-may-1st-which-elites-for-the-age-of-ai/150973/", note = "Read directly at Medianet News Hub." },
+    { title = "Paradism: World Without Work; World Without Money; World Without Government; World Sustainability; FAQ", author = "Paradism Movement", date = "read December 2026", url = "https://www.paradism.org/faq", note = "Read directly. The pages of the campaign's website carry no date." },
+    { title = "Utopia", author = "Thomas More", date = "1516", locator = "book 2", url = "https://www.gutenberg.org/ebooks/2130", note = "Read in the English translation at Project Gutenberg." },
+    { title = "Looking Backward, 2000 to 1887", author = "Edward Bellamy", date = "1888", locator = "ch. 6–9", url = "https://www.gutenberg.org/ebooks/624", note = "Read directly." },
+    { title = "R.U.R. (Rossum's Universal Robots), translated by Paul Selver and Nigel Playfair", author = "Karel Čapek", date = "1920 (translation 1923)", locator = "introduction and act 1", url = "https://www.gutenberg.org/ebooks/59112", note = "Read directly." },
+    { title = "Economic Possibilities for our Grandchildren, in Essays in Persuasion", author = "John Maynard Keynes", date = "1930", locator = "pp. 358–373 in the edition of 1963", url = "http://www.econ.yale.edu/smith/econ116a/keynes1.pdf", note = "Read directly." },
+    { title = "The French Movement for Abundance, Socialist Standard 906", author = "Adam Buick", date = "February 1980", url = "https://www.worldsocialism.org/spgb/socialist-standard/1980/1980s/no-906-february-1980/french-movement-abundance/", note = "Read directly. Source here for Jacques Duboin; written from a rival socialist position." },
+    { title = "Post-Scarcity Anarchism", author = "Murray Bookchin", date = "1971", locator = "introductions and title essay", url = "https://theanarchistlibrary.org/library/murray-bookchin-post-scarcity-anarchism-book", note = "Read directly in the online edition." },
+    { title = "Resource Based Economy", author = "The Venus Project", url = "https://www.thevenusproject.com/resource-based-economy/", note = "Read directly." },
+    { title = "Fully Automated Luxury Communism: A Manifesto", author = "Aaron Bastani", date = "2019", url = "https://www.versobooks.com/products/476-fully-automated-luxury-communism", note = "Known from the publisher's description." },
+    { title = "About basic income", author = "Basic Income Earth Network", url = "https://basicincome.org/about-basic-income/", note = "Read directly." },
+    { id = "aliens-adored", locator = "pp. 201–203", note = "Read directly. The main academic monograph on the movement." },
+    { title = "Pertinence théologique de la révélation raëlienne, doctoral thesis, Faculty of Theology, University of Neuchâtel", author = "Steve Maridor", date = "2009", locator = "pp. 130, 190–191, 197–198; note 249", url = "https://libra.unine.ch/bitstreams/4f828fc9-90d5-4250-b93f-c04dfa6a9f7a/download", note = "Read directly in French. A critical study of the first two books." },
+    { title = "Le Mouvement raëlien: Que sait-on de?, Bulles 161", author = "UNADFI", date = "March 2024", locator = "pp. 21–23", url = "https://www.unadfi.org/wp-content/uploads/2024/07/Le-Mouvement-raelien-Que-sait-on-de.pdf", note = "Read directly in French." },
+    { title = "Economic Calculation in Light of Advances in Big Data and Artificial Intelligence, Journal of Economic Behavior & Organization 206", author = "Karras J. Lambert and Tate Fegley", date = "2023", locator = "pp. 243–250", url = "https://ideas.repec.org/a/eee/jeborg/v206y2023icp243-250.html", note = "Known from its published abstract, which is also the source here for Mises's essay of 1920." },
+    { title = "Why Are There Still So Many Jobs? The History and Future of Workplace Automation, Journal of Economic Perspectives 29/3", author = "David H. Autor", date = "2015", url = "https://www.aeaweb.org/articles?id=10.1257/jep.29.3.3", note = "Known from its published abstract." },
+    { title = "The Conquest of Bread", author = "Peter Kropotkin", date = "1892", locator = "ch. 8 and 12–13", url = "https://www.gutenberg.org/ebooks/23428", note = "Read directly in the English translation." },
+    { title = "Calculation, Complexity and Planning: The Socialist Calculation Debate Once Again, Review of Political Economy 5", author = "Allin Cottrell and W. Paul Cockshott", date = "1993", locator = "pp. 73–112", url = "https://ideas.repec.org/p/wop/pokear/_014.html", note = "Known from the abstract." },
+    { title = "The 15-Hour Week: Keynes's Prediction Revisited, Economica 89", author = "Nicholas Crafts", date = "2022", locator = "pp. 815–829", url = "https://ideas.repec.org/p/wrk/warwec/1360.html", note = "Known from the abstract of the working paper of 2021." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Socio-economic concept; principal New Commandments program-component articulating a post-scarcity, post-money society through advanced automation"],
-    ["principal_source", "*Extra-Terrestrials Took Me to Their Planet* (Vorilhon, 1975), 'Welcoming the Extra-Terrestrials' material, 'Society and Government' subsection; consolidated *Message from the Designers* (2005), 'Paradise on Earth' section; further corpus treatment in the Age of Aquarius timeline chapter and the Golden Age material"],
-    ["core_corpus_articulation", "Post-scarcity, fully-automated, post-money society in the image of the Elohim home planet; advanced automation and AI systems substituting for human menial labor; humans liberated to fulfillment, creation, intellectual exploration"],
-    ["principal_mechanism", "Advanced automation (biological robots, AI systems, robotic infrastructure) performing all menial labor; abundance-distribution replacing scarcity-allocation; a post-money society eliminating monetary exchange"],
-    ["post_capitalism_post_communism_framing", "Paradism as third-way alternative; capitalism rejected (enslaves to money, benefits few); communism rejected (places equality above liberty); Paradism preserves liberty and differentiation while eliminating material scarcity"],
-    ["transitional_vs_realized", "Transitional Paradism preserves differentiated reward for differentiated contribution; fully-realized Paradism (fully-automated future) eliminates money entirely"],
-    ["new_commandments_integration", "Principal Aquarian-age program-component integrated with Geniocracy, Humanitarianism, Cyberparadism, World Government, Demilitarization, Science as Religion, Telepathic Cultivation, Metaphysical Clarifications"],
-    ["organizational_engagement", "Paradism movement (paradism.org) — a spin-off advocacy body promoting the doctrine, distinct from and parallel to the Movement for Worldwide Geniocracy"],
-    ["contemporary_parallels", "Post-scarcity economics (Frase, Reich); Fully Automated Luxury Communism (Bastani); Universal Basic Income; transhumanism (Bostrom, Kurzweil); technological singularity discourse; utopian-socialist tradition (Morris, Bellamy); Star Trek Federation post-money society"],
-    ["status_in_framework", "Principal Aquarian-age program-component; the operational form of the Golden Age's post-scarcity content; a third-way alternative to twentieth-century economic systems"],
+    ["type", "Raëlian proposal for society and economy"],
+    ["named_by", "Raël, 2009"],
+    ["earlier_statements", "Raël's books of 1974, 1975 and 1979"],
+    ["main_points", "Work done by machines; free goods; no money; public ownership of automated production"],
+    ["model", "The planet of the Elohim, as the Raëlian books describe it"],
+    ["campaign", "Paradism Movement; Paradism Day on May 1"],
+    ["compare", "Post-scarcity economics; basic income; utopian socialism"],
 ]
 +++
 
-{% <claim type="framework" id="woh-claim-0033"> %}**Paradism** is the Raëlian doctrine of a post-scarcity, fully automated, moneyless
-society — a civilisation in which machines perform all necessary work, material
-scarcity is abolished, and people are freed from wage-labour to think, create, and
-fulfil themselves.{% </claim> %} In the Wheel of Heaven framework it is read as the socio-economic
-shape of the [Golden Age](../golden-age/): the form Aquarian-age society takes once
-automation is carried through to its conclusion, modelled on the world of the
-[Elohim](../elohim/), whose home planet the canon describes as already organised
-this way. Its principal source is [Claude Vorilhon (Raël)](../rael/)'s
-*Extra-Terrestrials Took Me to Their Planet* (1975), consolidated in
-*[Message from the Designers](../message-from-the-designers/)* (2005), where the
-claim is put simply: machines can look after the daily chores by themselves, so
-human beings need no longer sell their lives to earn a living.
-
-Paradism belongs to the wider Aquarian-age programme the canon calls the
-[New Commandments](../new-commandments/), alongside [Geniocracy](../geniocracy/),
-which governs, and [Humanitarianism](../humanitarianism/), which reforms property
-and inheritance. Where Humanitarianism restructures an economy that still runs on
-money and labour, Paradism describes the further horizon in which both have become
-unnecessary. The two are read as stages rather than rivals: Humanitarianism the
-nearer-term transition, Paradism the long-term destination. A separate advocacy
-body, the Paradism movement (paradism.org), promotes the idea as a political
-proposal and is kept organisationally distinct from the Raëlian Movement, whose
-own mission remains the diffusion of the message and the building of the
-[Embassy](../embassy/).
-
-## The doctrine
-
-The core claim of Paradism is that technology has already made human toil obsolete,
-and that a society organised around this fact would free people for the work they
-were actually made for. Vorilhon states it directly:
-
-> *"Science and technology can totally liberate humanity, not only from the problem
-> of hunger in the world, but also from the obligation to work to live, since
-> machines can quite easily look after the daily chores by themselves, thanks to
-> automation."*
-
-The argument is not for better wages or shorter hours but for the abolition of
-necessary labour altogether. Vorilhon points to a trend he already saw underway in
-1975 — the factory where hundreds of workers had been replaced by one person
-overseeing a machine, and where, he predicts, even that one person will eventually
-be unnecessary. The half-century since has borne out the direction of travel:
-industrial robotics, and now artificial intelligence, have absorbed a widening
-share of routine physical and cognitive work.
-
-The point of that liberation is a positive one. Freed from labour, human beings are
-to turn to what the source calls their true vocation:
-
-> *"Machines can easily do all the chores and take care of all the work, enabling
-> people to dedicate themselves to the one thing for which they were created — to
-> think, create and blossom."*
-
-Paradism therefore rejects the moral elevation of work for its own sake. Vorilhon
-extends the critique to the trinity of *work, family, country* — the wartime Vichy
-slogan *Travail, Famille, Patrie* — arguing that each has been used to bind people
-to a labour they need not perform, and proposing in their place *fulfilment,
-freedom, and universal fraternity*.
-
-**The mechanism.** What makes a post-scarcity economy conceivable, on this account,
-is the convergence of automated manufacturing, artificial intelligence, and — in the
-corpus's forward reading — nanotechnology. If food, shelter, and everyday goods can
-be produced on demand from common materials at negligible cost, the central economic
-problem shifts. Production ceases to be the constraint; the remaining question is
-how to distribute an abundance rather than how to ration a scarcity. The corpus
-frames this as a change of kind, not degree: once the machines do the producing, the
-economic problem becomes political — how to organise the sharing of plenty — rather
-than a matter of extracting enough from human effort.
-
-**The abolition of money.** The endpoint of the doctrine is a society without money.
-Vorilhon distinguishes two stages. In the transitional phase, before automation is
-complete, differentiated reward still has a place:
-
-> *"Although everyone has the right to have sufficient means to live decently, those
-> who do more for their fellow human beings have the right to receive more than those
-> who do nothing for the community. This is obviously a temporary rule until human
-> beings can have robots to perform all menial labor, so that they can devote
-> themselves exclusively to their fulfillment, after having totally abolished money."*
-
-Money is thus read as a rationing device for scarce goods. Where scarcity ends, the
-reason for money ends with it, and a fully realised Paradism dispenses with monetary
-exchange altogether.
-
-**A third way.** The canon positions Paradism against the two dominant systems of the
-twentieth century. In the "Society and Government" material the judgment is blunt:
-capitalism "enslaves people to money, benefiting a few on the backs of others," while
-communism "places greater importance on equality than on liberty." Paradism claims to
-be neither. It does not redistribute a scarcity-bound economy, as communism proposes,
-nor accept the concentration of wealth that capitalism permits; it removes scarcity
-itself through automation, which the canon presents as making both extraction and
-forced redistribution obsolete. Human contribution becomes voluntary and creative
-rather than driven by necessity.
-
-Two further specifics recur in the source. The first is the **biological robot** —
-Vorilhon's preferred image of automated labour, a bioengineered worker rather than a
-mechanical one: *"Do everything possible to create the biological robot that will
-release you from all menial labor."* The second is a matching vision of **urban
-form**: tall communal buildings set in open country, each capable of housing some
-fifty thousand people and equipped with everything its residents need, so that
-individual houses do not, in the source's phrase, "devour" nature. Both are offered
-as concrete features of the paradise the doctrine names.
-
-## Etymology and naming
-
-The word joins *paradise* to the suffix *-ism*. *Paradise* descends from Old Persian
-*pairi-daēza*, an "enclosed garden" or walled park, by way of Greek *paradeisos*; the
-Septuagint used the same Greek word to render the *gan* — the garden — of
-[Eden](../eden/), fixing the long association between "paradise" and the garden of
-Genesis. The suffix marks Paradism as a systematic doctrine rather than a mood or a
-picture, on the pattern of the other Raëlian coinages [Geniocracy](../geniocracy/)
-and [Cyberparadism](../cyberparadism/).
-
-The French source terms matter for the sense. Vorilhon writes of a *paradis
-terrestre* — a *terrestrial* paradise — and titles a section *paradis sur Terre*,
-"paradise on Earth." The adjective is doing deliberate work: Paradism names a
-condition to be built on Earth by human hands and machines, not a heaven awaited
-after death. It is an engineering programme dressed in the oldest word for the
-garden, not an eschatology.
-
-## The Wheel of Heaven reading
-
-The framework reads Paradism as the economic face of the [Golden Age](../golden-age/)
-— the age the canon expects the [Elohim](../elohim/) to help humanity reach, and
-which it describes as a return, on Earth, to the conditions of the creators' own
-world. Of the several characteristics the corpus assigns to that age, Paradism
-carries the first two: the end of material scarcity through automated, and eventually
-molecular, manufacture, and the end of human labour through machine and
-artificial-intelligence substitution. Where the Golden Age names the whole realised
-civilisation, Paradism names the organising principle of its economy.
-
-Read in the canon's own voice, the doctrine is not a wish but a description of where
-the [Age of Aquarius](../../timeline/age-of-aquarius/) is meant to arrive. The Elohim created
-humanity scientifically and have, in the Raëlian account, already crossed this
-threshold themselves; the New Commandments they transmit through Vorilhon are the
-programme for humanity to do the same. Paradism supplies that programme's
-socio-economic content, as Geniocracy supplies its politics and Humanitarianism its
-property law. The full realisation is expected to follow the return of the creators
-and the transfer of advanced technological knowledge that the [Embassy](../embassy/)
-is built to receive.
-
-Like the rest of the New Commandments, Paradism is read as a directional orientation
-across the long Aquarian age — roughly the span from the mid-twentieth century to the
-fifth millennium in the corpus's chronology — rather than an overnight conversion.
-The transitional and fully realised phases are stages along that arc: today's partial
-automation, with its differentiated rewards, is understood as the early stretch of a
-road whose end is the moneyless society. Whether humanity reaches that end is, in the
-wider framework, bound up with how it navigates the
-[Number of Man](../number-of-man/) threshold and the choice the age presents.
-
-## Comparative currents
-
-Paradism's structural features — automation as liberation, the end of scarcity, the
-withering of money and wage-labour — recur across a long line of secular thought, and
-the resemblances are close enough to be worth naming, even though the canon grounds
-the idea differently from any of them.
-
-The oldest lineage is the utopian-socialist one. William Morris's *News from Nowhere*
-(1890) and Edward Bellamy's *Looking Backward* (1888) both imagine post-money
-commonwealths, as do the community experiments of Fourier and Owen and the anarchist
-abundance of Kropotkin's *The Conquest of Bread* (1892). These share Paradism's
-destination but not its engine: they precede the age of automation and place their
-hopes in reorganised human labour rather than in machines that make labour
-unnecessary.
-
-Closer in time and mechanism is the contemporary literature on post-scarcity and
-automation — Peter Frase's *Four Futures* (2016), Erik Brynjolfsson and Andrew
-McAfee's *The Second Machine Age* (2014), Daniel Susskind's *A World Without Work*
-(2020), and the post-capitalist arguments of Paul Mason and of Nick Srnicek and Alex
-Williams. The nearest single parallel is Aaron Bastani's *Fully Automated Luxury
-Communism* (2019), which likewise treats extreme automation as the infrastructure of
-a liberated, abundant society; the difference lies in the theoretical frame — a
-Marxist one for Bastani, the Raëlian revelation for Paradism. Universal Basic Income,
-in the work of Philippe Van Parijs or the campaign of Andrew Yang, converges only
-partway: it is compatible with the transitional stage but keeps both money and the
-market, and so falls short of the fully realised doctrine. Transhumanism and the
-technological-singularity discourse of Nick Bostrom and Ray Kurzweil share Paradism's
-technological optimism while pointing it elsewhere — at the enhancement of the human
-being rather than the reorganisation of the economy. In popular culture, the moneyless
-*Star Trek* Federation, with its matter replicators standing in for nanotechnology,
-has done more than any manifesto to make a post-scarcity future imaginable.
-
-The framework treats all of these as convergent readings of the same technological
-possibility, arrived at independently. Its own distinctive claim is not the vision of
-abundance, which it shares widely, but the account of where the vision comes from —
-the Elohim civilisation the canon holds up as the working model — and its integration
-into the single Aquarian-age programme of the New Commandments.
-
-The Explainer [The Jubilee and the Machine](/articles/the-jubilee-and-the-machine/)
-sets the doctrine beside Jacque Fresco's resource-based economy, the open-source
-commons and Marc Andreessen's *Techno-Optimist Manifesto* (2023). Its finding is one
-of position. Andreessen promises abundance with wages, prices and accumulation kept
-in place, and rejects a basic income outright, while the canon treats abundance as
-the end of all three
-({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={96}> %}ETTMTTP 3:96{% </libref> %},
-{% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={98}> %}3:98{% </libref> %}).
-On that reading the venture capitalist is the conservative in the family, and the
-1970s text is the radical.
-
-## Critical perspectives
-
-Paradism inherits the objections that attach to post-scarcity utopianism generally,
-and it is fairer to the doctrine to state them than to pass over them.
-
-The first concerns automation and work. That machines displace particular jobs is not
-in dispute; whether they abolish the need for human work in aggregate is very much so.
-Economic historians such as Carl Benedikt Frey (*The Technology Trap*, 2019) note that
-past waves of automation destroyed some occupations while creating others, and
-mainstream economists remain divided on whether the current wave is different in kind.
-Paradism reads displacement as a transition cost on the way to liberation; critics
-reply that the hard questions — who owns the machines, and how the gains are shared —
-are precisely the political problems the doctrine assumes will be solved rather than
-showing how.
-
-The second concerns money. Whether a complex economy can allocate resources without
-prices is a long-standing question in economics, sharpened in the twentieth-century
-"socialist calculation debate." The canon's answer is that artificial intelligence and
-distributed coordination can do what prices once did; that this could work at the scale
-of a planet is, on any honest account, unproven, and belongs to the *speculative*
-rather than the demonstrated. The same caution applies to the nanotechnology that
-underwrites the promise of near-costless goods: universal molecular manufacturing of
-the kind the doctrine assumes remains a hypothesis, not an achieved technology, and
-mainstream materials science has produced nothing like a general-purpose assembler.
+**Paradism** is the name that {% <wiki slug="rael"> %}Raël{% </wiki> %}, the founder of the {% <wiki slug="raelism"> %}Raëlian Movement{% </wiki> %}, has used since 2009 for a society in which machines do all the work, goods are free and money no longer exists.
+He presents it as the way of life of the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}, the people from another planet who, in his books, created life on Earth, and as the next step for humanity.
 
-Finally, Paradism's realisation is made to depend on the other New Commandments — on
-Geniocratic governance and on Humanitarian property reform — each of which carries its
-own well-rehearsed objections, treated in the [Geniocracy](../geniocracy/) and
-[Humanitarianism](../humanitarianism/) entries. Read as a forecast, Paradism is
-exposed on every one of these fronts. Read as the canon presents it — a directional
-orientation, a description of the destination rather than a route map — it is better
-understood as a normative vision of what a fully automated society could be for, and
-it is on that ground that it is most defensible.
+The idea is older than the name.
+Raël's first two books, published in 1974 and 1975, describe a world where robots do the work and nobody is paid, and the second urges the people of Earth to hand their own work to machines.
+The word “paradism” appears in none of his three founding books.
+His text of 2009 added a political program, in which everything that can be produced without human labor passes into public ownership.
 
-## See also
+The Raëlian Movement has campaigned for Paradism since then.
+Moneyless societies have been imagined at least since Thomas More's *Utopia* (1516), and modern writers have expected machines to end the need for work.
+Critics of such plans ask how goods would be shared out without prices and whether work would disappear.
+Critics of Raël object to the “biological robots” of his books, which they compare to slaves.
 
-- [Golden Age](../golden-age/)
-- [New Commandments](../new-commandments/)
-- [Geniocracy](../geniocracy/)
-- [Humanitarianism](../humanitarianism/)
-- [Cyberparadism](../cyberparadism/)
-- [Age of Aquarius](../../timeline/age-of-aquarius/)
-- [Number of Man](../number-of-man/)
-- [Cosmic Chain](../cosmic-chain/)
-- [Embassy](../embassy/)
-- [New Jerusalem](../new-jerusalem/)
-- [Elohim](../elohim/)
-- [Yahweh](../yahweh/)
-- [Raël](../rael/)
-- [Raëlism](../raelism/)
-- [Message from the Designers](../message-from-the-designers/)
+## Name
 
-## References
+Raël's text of 2009 explains the word.
+When robots do all the work and people do what they like, it says, “the world will finally reach the level of paradise. That is why this system is called paradism.”{{ <cite id="4" text="[4]" title="Raël, Paradism, 2009" /> }}
+The dictated message in his second book already speaks of a “terrestrial paradise”, in the French original *paradis terrestre* ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={24}> %}*Extraterrestrials Took Me to Their Planet* 2:24{% </libref> %}; {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={37}> %}2:37{% </libref> %}).
 
-### Principal Raëlian source
+The earliest dated evidence known for the word comes from the late summer of 2009.
+The internet address paradism.org was registered on August 29 of that year, and an archived copy of September 8 shows a text headed “Paradism” and signed by Raël.{{ <cite id="5" text="[5]" title="Registration record of paradism.org" /> }}{{ <cite id="4" text="[4]" title="Raël, Paradism, 2009" /> }}
+The movement gives the same year: Raël “officially launched the societal concept of paradism in 2009”.{{ <cite id="6" text="[6]" title="PR Newswire, 1 November 2011" /> }}
 
-Vorilhon, Claude (Raël). *Le Livre qui dit la vérité*. 1974.
+## In the Raëlian books
 
-Vorilhon, Claude (Raël). *Les Extra-Terrestres m'ont emmené sur leur planète*. 1975. The principal source articulation in "Welcoming the Extra-Terrestrials" material.
+The books contain three kinds of text on the subject: words that Raël says the Elohim dictated to him, called the Messages; his account of a journey to their world; and his own writing.
 
-Vorilhon, Claude (Raël). *Accueillir les Extra-Terrestres*. 1979.
+### The planet of the Elohim
 
-Vorilhon, Claude (Raël). *Geniocracy: Government of the People, for the People, by the Geniuses*. Nova Distribution, 2008. (English-language edition of the 1977 French original *La Géniocratie*.)
+In dictated passages of *The Book Which Tells the Truth* (1974) one of the Elohim answers Raël's questions about daily life on {% <wiki slug="elohim-home-planet"> %}their planet{% </wiki> %}.
 
-Vorilhon, Claude (Raël). *Message from the Designers*. Tagman Press, 2005. The consolidated English-language edition; principal "Paradise on Earth" section and "Society and Government" content.
+> “We practically work only intellectually, our scientific level allowing us to have robots for everything. We work only when we feel like it and only with our brain.”
+> ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={39}> %}7:39{% </libref> %})
 
-### Paradism organizational engagement
+Property “does not exist” ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={43}> %}7:43{% </libref> %}), and “there is no money among us” ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={45}> %}7:45{% </libref> %}).
+Seven hundred people, the eternals, do have fixed duties.
+They supervise the computers that regulate energy and food, and take care “of everything for the others, who are not obliged to work”.
+The speaker calls the result “a civilization of leisure in the full sense of the term” ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={46}> %}7:46{% </libref> %}).
+An earlier remark, on the survival and growth of humanity, is less sure: “we are not sure that man can ever stabilize himself in abundance” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={59}> %}5:59{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth 5:59, 7:39–46" /> }}
 
-Paradism Movement. *Paradism: A New Vision for Humanity*. paradism.org publications. Various publications, 2010–2025.
+*Extraterrestrials Took Me to Their Planet* (1975) contains Raël's narration of a visit to the planet of the eternals, where they live with people from the Earth.
+The economy is explained in words he attributes to Yahweh, the president of the {% <wiki slug="council-of-eternals"> %}council of the eternals{% </wiki> %}.
+The servants there are “biological robots”, living beings made by the same method as humans but “voluntarily limited and absolutely submissive to us” and “incapable of suffering” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={53}> %}2:53{% </libref> %}).
+About ninety thousand of them serve a little more than nine thousand residents and “do all the work which presents no interest” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={54}> %}2:54{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet 2:51–54" /> }}
+Men and women who do not want a partner of equal standing can have robots of the other sex as companions, also “absolutely submissive” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={55}> %}2:55{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet 2:55" /> }}
 
-International Raëlian Movement. *Various Paradism-related publications*. Available at raelradio.net, rael.org, and other International Raëlian Movement online resources.
+### Work and money on Earth
 
-### Contemporary post-scarcity economics
+The dictated message in the same book applies the idea to the Earth.
 
-Frase, Peter. *Four Futures: Life After Capitalism*. Verso, 2016.
+> “You could very quickly live in a veritable terrestrial paradise if the technology of which you dispose at present were put at the service of the well-being of people instead of being only at the service of violence, of armies, or of the personal profit of certain ones.”
+> ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={37}> %}2:37{% </libref> %})
 
-Reich, Robert B. *Saving Capitalism: For the Many, Not the Few*. Knopf, 2015.
+Its example is a car factory run by a computer.
+Machines that do the work of five hundred people “must permit these five hundred persons to live instead of serving to fatten a single person: the boss”.
+Nobody should “work for another for a wage”, the next paragraph says, and “work-family-fatherland”, the motto of France's wartime Vichy regime, should give way to “blossoming-liberty-universal fraternity” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={38}> %}2:38{% </libref> %}).{{ <cite id="23" text="[23]" title="Maridor, p. 130, note 246" /> }}
 
-Brynjolfsson, Erik, and Andrew McAfee. *The Second Machine Age: Work, Progress, and Prosperity in a Time of Brilliant Technologies*. W. W. Norton, 2014.
+These paragraphs speak of wages and compulsory work.
+The program for the Earth in the first book, also dictated, keeps money: people earn unequally, according to merit ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={8}> %}*The Book Which Tells the Truth* 6:8–10{% </libref> %}), and the world is to have a new common currency ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={16}> %}6:16{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth 6:8–10, 16" /> }}
+The end of money on Earth is stated in “The Keys”, the third chapter, which is Raël's text and which he presents as dictated ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={132}> %}2:132{% </libref> %}).
+Capitalism, it says, “enslaves man to money” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={94}> %}3:94{% </libref> %}), and communism is “equally bad for it gives more importance to equality than to freedom” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={95}> %}3:95{% </libref> %}).
+“Every being has the right to have enough to live even if he does not work” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={98}> %}3:98{% </libref> %}), and if everyone set about it, “it would only take a few years” to free people from the obligation to work ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={99}> %}3:99{% </libref> %}).
+Those who do more for others may have more, but only as a “provisional rule”, until robots do the chores and money has been “totally suppressed” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={96}> %}3:96{% </libref> %}).
+In the meantime the chapter asks for a single world currency ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={162}> %}3:162{% </libref> %}) and names {% <wiki slug="geniocracy"> %}geniocracy{% </wiki> %} “applying {% <wiki slug="humanitarianism"> %}humanitarianism{% </wiki> %}” as the only valid regime ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={93}> %}3:93{% </libref> %}).
 
-Susskind, Daniel. *A World Without Work: Technology, Automation, and How We Should Respond*. Metropolitan Books, 2020.
+In *Let's Welcome the Extraterrestrials* (1979) Raël writes that biological robots “will allow the elimination of work and consequently money” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={24}> %}1:24{% </libref> %}).
+He also reports a remark of Yahweh that Satan, the Eloha who distrusts humanity, will expect nothing good of humans “until they are united, and money and all weapons are destroyed” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={76}> %}2:76{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[3]" title="Let's Welcome the Extraterrestrials 1:24, 2:76" /> }}
 
-Frey, Carl Benedikt. *The Technology Trap: Capital, Labor, and Power in the Age of Automation*. Princeton University Press, 2019.
+## Later development
 
-Mason, Paul. *PostCapitalism: A Guide to Our Future*. Farrar, Straus and Giroux, 2015.
+### Books of 1977 and 2001
 
-Srnicek, Nick, and Alex Williams. *Inventing the Future: Postcapitalism and a World Without Work*. Verso, 2015.
+*Geniocracy* (1977) looks ahead to a “moneyless society” and expects money to be abolished “more or less in the long term”.{{ <cite id="7" text="[7]" title="Geniocracy, pp. 64, 86" /> }}
+It proposes a “distributive economy” that produces only what people need, the name that the French writer Jacques Duboin had used for his own system, though the book does not mention him.{{ <cite id="7" text="[7]" title="Geniocracy, p. 52" /> }}{{ <cite id="17" text="[17]" title="Buick 1980" /> }}
+*Yes to Human Cloning* (2001) has a chapter on nanotechnology, the building of things atom by atom, which is to end both money and labor.
+During the change everyone would receive “a sort of minimum payment” for life, as the Elohim are said to have arranged on their planet.
+In the end “money as we know it will disappear”, a change that “has nothing to do with communism, which tried to make everyone a worker”.{{ <cite id="8" text="[8]" title="Yes to Human Cloning, pp. 71–72" /> }}
 
-### Fully Automated Luxury Communism
+### The text of 2009
 
-Bastani, Aaron. *Fully Automated Luxury Communism: A Manifesto*. Verso, 2019.
+The text that introduced the name puts the relation to communism differently.
 
-Berger, Edmund. "Fully Automated Luxury Individualist Anarchism." *The Libertarian Ideal*, March 6, 2017. <https://thelibertarianideal.com/2017/03/06/fully-automated-luxury-individualist-anarchism/>.
+> “Paradism is a political system that is similar to communism but has no ‘proletariat.’ In a paradist system, robots, nanobots and computers take the place of the proletariat or workforce.”{{ <cite id="4" text="[4]" title="Raël, Paradism, 2009" /> }}
 
-### Universal Basic Income
+Whatever can be made “without even one human involved” can be nationalized, and this includes all land and housing except family homes.
+Products that cost no labor can be free, and money becomes “obsolete”.
+Communism failed, the text argues, because workers without hope of gain had no reason to work hard, a difficulty that robots remove.
+Paradism is to be accepted democratically, and its politicians have “no financial advantage or powers”.
+It leads to a world government, and Raël hopes for “paradist political parties”.
+Such a system, he writes, “is already in place on the Elohim Planet”.{{ <cite id="4" text="[4]" title="Raël, Paradism, 2009" /> }}
 
-Van Parijs, Philippe, and Yannick Vanderborght. *Basic Income: A Radical Proposal for a Free Society and a Sane Economy*. Harvard University Press, 2017.
+### Campaigns
 
-Standing, Guy. *Basic Income: And How We Can Make It Happen*. Penguin, 2017.
+In November 2011 Raël asked his followers to take Paradism to the Occupy Wall Street protests as the solution they lacked.{{ <cite id="6" text="[6]" title="PR Newswire, 1 November 2011" /> }}
+A French campaign “for a world without work or money” began in Paris that December.{{ <cite id="9" text="[9]" title="Raelianews, 27 January 2012" /> }}
+The movement keeps an International Paradism Day every May 1, the eighth in 2019, when its spokesperson called for “the nationalization of the means of production”.{{ <cite id="10" text="[10]" title="PR Newswire, 29 April 2019" /> }}
+The release for 2026 turned to artificial intelligence and warned against leaving it to leaders without “emotional maturity and ethical grounding”.{{ <cite id="11" text="[11]" title="Paradism Day release, 1 May 2026" /> }}
 
-Widerquist, Karl. *A Critical Analysis of Basic Income Experiments for Researchers, Policymakers, and Citizens*. Palgrave Macmillan, 2018.
+The campaign's website now goes further than the text of 2009.
+It describes a “World Without Government”, to be reached through a single currency and a world administration as a “necessary transitional phase”, and asks for complete demilitarization and control of population growth.{{ <cite id="12" text="[12]" title="paradism.org, World Without Government; World Sustainability; FAQ" /> }}
 
-Yang, Andrew. *The War on Normal People: The Truth About America's Disappearing Jobs and Why Universal Basic Income Is Our Future*. Hachette, 2018.
-
-### Transhumanism
-
-Bostrom, Nick. *Superintelligence: Paths, Dangers, Strategies*. Oxford University Press, 2014.
-
-More, Max, and Natasha Vita-More, eds. *The Transhumanist Reader*. Wiley-Blackwell, 2013.
-
-Kurzweil, Ray. *The Singularity Is Near: When Humans Transcend Biology*. Viking, 2005.
-
-Harari, Yuval Noah. *Homo Deus: A Brief History of Tomorrow*. Harper, 2017.
-
-### Technological singularity discourse
-
-Vinge, Vernor. "The Coming Technological Singularity: How to Survive in the Post-Human Era." NASA Vision-21 Symposium, 1993.
-
-Good, I. J. "Speculations Concerning the First Ultraintelligent Machine." *Advances in Computers* 6 (1965): 31-88.
-
-Russell, Stuart. *Human Compatible: Artificial Intelligence and the Problem of Control*. Viking, 2019.
-
-### Nineteenth-and-twentieth-century utopian socialist traditions
-
-Morris, William. *News from Nowhere*. 1890.
-
-Bellamy, Edward. *Looking Backward: 2000-1887*. 1888.
-
-Fourier, Charles. *Théorie de l'unité universelle*. 1822.
-
-Owen, Robert. *A New View of Society*. 1813-1816.
-
-Saint-Simon, Henri de. *Du système industriel*. 1821-1822.
-
-Kropotkin, Pyotr. *The Conquest of Bread*. 1892.
-
-Manuel, Frank E., and Fritzie P. Manuel. *Utopian Thought in the Western World*. Harvard University Press (Belknap), 1979.
-
-### Classical and Renaissance utopian traditions
-
-Plato. *Republic*. Various translations and editions. c. 375 BCE.
-
-More, Thomas. *Utopia*. 1516.
-
-Bacon, Francis. *New Atlantis*. 1627.
-
-Campanella, Tommaso. *Civitas Solis* (*The City of the Sun*). 1602/1623.
-
-Harrington, James. *The Commonwealth of Oceana*. 1656.
-
-### Indigenous and gift-economy traditions
-
-Mauss, Marcel. *Essai sur le don* (*The Gift*). 1925.
-
-Graeber, David. *Debt: The First 5,000 Years*. Melville House, 2011.
-
-### Star Trek Federation popular-cultural engagement
-
-Roddenberry, Gene, and various authors. *Star Trek* (television series and films). 1966-present.
-
-### Web resources
-
-"Paradism." *Wikipedia*. <https://en.wikipedia.org/wiki/Paradism>.
-
-"Post-scarcity economy." *Wikipedia*. <https://en.wikipedia.org/wiki/Post-scarcity_economy>.
-
-"Fully Automated Luxury Communism." *Wikipedia*. <https://en.wikipedia.org/wiki/Fully_Automated_Luxury_Communism>.
-
-"Universal basic income." *Wikipedia*. <https://en.wikipedia.org/wiki/Universal_basic_income>.
-
-"Transhumanism." *Wikipedia*. <https://en.wikipedia.org/wiki/Transhumanism>.
-
-"Technological singularity." *Wikipedia*. <https://en.wikipedia.org/wiki/Technological_singularity>.
-
-"Utopia." *Wikipedia*. <https://en.wikipedia.org/wiki/Utopia>.
-
-"Paradism Movement." paradism.org official website.
+## Related ideas
+
+In More's *Utopia* the citizens hold no property, “have no use for money among themselves” and work six hours a day.{{ <cite id="13" text="[13]" title="More, Utopia, book 2" /> }}
+The American novelist Edward Bellamy, in *Looking Backward* (1888), imagined the Boston of 2000 without money or trade, where every citizen draws the same share of the nation's product on a card.
+Both societies require everyone to work, and Bellamy's citizens serve in an “industrial army” until the age of forty-five.{{ <cite id="14" text="[14]" title="Bellamy, Looking Backward, ch. 6–9" /> }}
+The Russian anarchist Peter Kropotkin, in *The Conquest of Bread* (1892), wanted wages abolished and thought four or five hours of useful work a day enough.{{ <cite id="27" text="[27]" title="Kropotkin, The Conquest of Bread" /> }}
+
+The nearest relative of the biological robots is in *R.U.R.* (1920), a play by the Czech writer Karel Čapek.
+Its robots are made of artificial living matter, and the director of the factory promises that “all work will be done by living machines” and that everyone will be “liberated from the degradation of labor”.
+A colleague answers that this “sounds too much like Paradise”.
+In the play the robots revolt and destroy humankind.{{ <cite id="15" text="[15]" title="Čapek, R.U.R., introduction and act 1" /> }}
+
+The British economist John Maynard Keynes predicted in 1930 that within a century, without great wars or a great growth of population, the “economic problem” might be solved and three hours of work a day be enough.{{ <cite id="16" text="[16]" title="Keynes, Economic Possibilities for our Grandchildren" /> }}
+In France Duboin, a former deputy, argued from 1932 that machines had created an abundance that markets could not distribute.
+He proposed a “social income” for everyone, in money that could be spent only once.{{ <cite id="17" text="[17]" title="Buick, The French Movement for Abundance" /> }}
+The American anarchist Murray Bookchin wrote in *Post-Scarcity Anarchism* (1971) that machines can “reduce toil to the near vanishing point”, and hoped for a “stateless, classless, decentralized society”.{{ <cite id="18" text="[18]" title="Bookchin, Post-Scarcity Anarchism" /> }}
+The Venus Project of the American designer Jacque Fresco calls for a “resource based economy” with neither money nor barter.{{ <cite id="19" text="[19]" title="The Venus Project, Resource Based Economy" /> }}
+The Paradism website sees the difference in its own “complete suppression of labour”, after which there is “no longer an economy”.{{ <cite id="12" text="[12]" title="paradism.org, FAQ" /> }}
+In *Fully Automated Luxury Communism* (2019) the British writer Aaron Bastani expects automation, solar power and the mining of asteroids to carry society beyond work and scarcity.{{ <cite id="20" text="[20]" title="Bastani, publisher's description" /> }}
+A basic income, a regular payment to everyone without a duty to work, keeps money, and is closer to the “minimum payment” of Raël's book of 2001.{{ <cite id="21" text="[21]" title="Basic Income Earth Network" /> }}
+
+## Criticism
+
+### The biological robots
+
+The Canadian sociologist of religion Susan J. Palmer discussed the idea before it had its name, in *Aliens Adored* (2004), the main academic study of the Raëlians.
+She finds Raël's “utopian technological society in the future” so “absurd, even dystopian” that she wonders whether he is “a social satirist”.
+She calls his robots “a slave race” and reports his defense: people already use machines and animals as slaves, and millions of humans toil for a minimum wage.
+In this utopia, she writes, “the line between human and machine is wearing very thin”.{{ <cite id="aliens-adored" text="[22]" title="Palmer, Aliens Adored, pp. 201–203" /> }}
+
+Steve Maridor, in a doctoral thesis in theology (Neuchâtel, 2009), calls the robots the slaves of tomorrow.
+He notes that they can also serve “as sexual objects”.
+If beings that cannot reproduce or show feelings do not count as human, he argues, the definition opens the door to excluding some human beings.
+He also expects a world in which knowledge is implanted and money and property are gone to be uniform and dull.{{ <cite id="23" text="[23]" title="Maridor, pp. 190–191, 197–198" /> }}
+UNADFI, a French association that campaigns against cults, wrote in 2024 that the robots would be “slaves, in reality”, and that members meanwhile have to work for a living and finance the movement.{{ <cite id="24" text="[24]" title="Bulles 161, pp. 21–23" /> }}
+
+### Economics and work
+
+The best-known objection to an economy without money comes from the Austrian economist Ludwig von Mises, who argued in 1920 that without private property in the means of production, and so without money prices for them, nobody can calculate what is worth producing.
+The economists Karras Lambert and Tate Fegley maintain that big data and artificial intelligence do not remove the difficulty.{{ <cite id="25" text="[25]" title="Lambert and Fegley 2023, abstract" /> }}
+Allin Cottrell and Paul Cockshott had answered Mises in 1993 that rational economic planning is possible with the means of modern computing.{{ <cite id="28" text="[28]" title="Cottrell and Cockshott 1993" /> }}
+The Paradism website expects the opposite: people will tell supercomputers what they need, and these will manage production and distribution.{{ <cite id="12" text="[12]" title="paradism.org, World Without Work; FAQ" /> }}
+
+The American labor economist David Autor argues that automation also complements human work and raises the demand for it, and that observers tend to overstate how much labor machines replace.{{ <cite id="26" text="[26]" title="Autor 2015, abstract" /> }}
+Keynes, who welcomed the prospect, thought of an age of leisure with “dread” and believed that for a long time everybody would “need to do some work if he is to be contented”.{{ <cite id="16" text="[16]" title="Keynes, Economic Possibilities for our Grandchildren" /> }}
+The British economic historian Nicholas Crafts found in 2022 that his week of fifteen hours will not be reached by 2030, although the leisure expected over a lifetime has grown, chiefly through longer retirement.{{ <cite id="29" text="[29]" title="Crafts 2022" /> }}
+These objections concern moneyless or automated economies in general, not Raël's plan in particular.
+The second Raëlian book answers that people are made for something else: “to think, to create, to blossom” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={38}> %}2:38{% </libref> %}).
+
+## In Wheel of Heaven
+
+{% <claim type="framework" id="woh-claim-0033"> %}The Raëlian books propose a society modeled on the planet of the Elohim, in which machines do the necessary work, money is gone and people are free to think, create and blossom{% </claim> %} ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={39}> %}*The Book Which Tells the Truth* 7:39–46{% </libref> %}; {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={37}> %}*Extraterrestrials* 2:37–38{% </libref> %}; “The Keys”, {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={96}> %}3:96{% </libref> %}).
+Wheel of Heaven connects it with the {% <wiki slug="golden-age"> %}golden age{% </wiki> %} of the second message, one of two outcomes open to humanity in the age of Aquarius; the other is self-destruction ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={23}> %}2:23{% </libref> %}).
+It compares the biological robots with the field that bears fruit of itself in the Greek poet Hesiod, and asks how anyone would know whether a made servant can suffer.
+
+The name Paradism and the plan of nationalization are Raël's later work and no part of the Messages.
+{% <claim type="inferred" id="woh-claim-0055"> %}The site reads the modern writers on abundance and the end of work as one family of thought whose direction converges with the proposal of the books, though each holds a position of its own{% </claim> %}, without supposing that either side influenced the other.
