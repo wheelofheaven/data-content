@@ -1,7 +1,7 @@
 +++
 title = "Great Year"
 slug = "great-year"
-description = "The Great Year is the period of one complete cycle of axial precession — the time the Earth's rotational axis takes to trace one full cone against the fixed stars, equivalent to one circuit of the vernal equinox point around the ecliptic. On modern astronomical measurement it runs about 25,772 years; on the older astrological reckoning it is 25,920 years, the round figure 360° × 72 years per degree of precessional shift (2⁶ × 3⁴ × 5). The idea reaches back to Plato's *Timaeus* (c. 360 BCE), whose *Magnus Annus* or Perfect Year names the moment when the celestial bodies return together to their starting configuration; after Hipparchus identified precession (c. 129 BCE), the classical tradition merged Plato's cycle with the precessional one, and the figure 25,920 became standard through the medieval and Renaissance periods. The Wheel of Heaven framework reads the Great Year as its master clock: the container within which the twelve World Ages fall, and roughly the span of the Elohim project on Earth — from the Elohim's arrival about 25,000 years ago to the present recovery. The recurrence of Great-Year-scale cycles across cultures — the Hindu *kalpa*, the Stoic *ekpyrosis*, the Platonic *Magnus Annus*, and the wider mythological record read by Giorgio de Santillana and Hertha von Dechend in *Hamlet's Mill* (1969) — the framework reads as memory of precessional knowledge carried out of deep antiquity."
+description = "The Great Year is the period after which the planets return to the same places, a Greek idea from Plato. Later the name passed to the cycle of precession."
 template = "wiki-page.html"
 toc = true
 
@@ -12,204 +12,176 @@ same_as = ["https://www.wikidata.org/wiki/Q10862179", "https://en.wikipedia.org/
 featured_order = 6
 redirect_to = { title = "World Age", path = "/wiki/world-age/" }
 category = "Cosmic Chronology"
-editorial_pass = "2026-07"
 entry_type = "concept"
-claim_type = "inferred"
-alternative_names = ["Platonic Year", "Precessional year", "Magnus Annus (Latin)", "Annus Magnus", "Annus Perfectus / Perfect Year (Plato)", "Cosmic Year"]
+claim_type = "direct"
+editorial_pass = "2026-12"
+summary = "The Great Year is a long period at the end of which the heavens return to an earlier state. In Plato and other ancient writers it is the time in which the Sun, the Moon and the planets complete all their circuits together, and the Stoics tied it to the periodic burning of the world. From late antiquity on it was increasingly confused with the cycle of the precession of the equinoxes, about 25,770 years, which is the usual sense today."
+alternative_names = ["Platonic year", "Perfect year", "Complete year", "Annus magnus (Latin)"]
 see_also = [
-    { title = "Precession", path = "wiki/precession", description = "The mechanism that drives the Great Year — the slow wobble of Earth's axis." },
-    { title = "Great Month", path = "wiki/great-month", description = "One twelfth of the Great Year — the duration of a single precessional age." },
-    { title = "World Age", path = "wiki/world-age", description = "A precessional age treated as a chapter of human history." },
-    { title = "Zodiac", path = "wiki/zodiac", description = "The 12-fold celestial division that names each age of the Great Year." },
-    { title = "Great Return", path = "wiki/great-return", description = "The Raëlian framing of the cycle's culmination — the Elohim's promised return." },
-    { title = "Cosmic Evolution", path = "wiki/cosmic-evolution", description = "The framework that situates the Great Year within deep-time evolution." },
-    { title = "The Mill That Grinds the Ages", path = "articles/the-mill-that-grinds-the-ages", description = "The Great Year's precessional numbers (72, 2,160, 25,920, 432,000) traced across Berossus, the Rigveda, and Valhalla." },
-    { title = "Sampo", path = "wiki/sampo", description = "The Kalevala's cosmic mill, read as the turning heavens grinding out the ages." },
+    { title = "World Age", path = "/wiki/world-age/", description = "The ages into which traditions divide the history of the world." },
+    { title = "Precession", path = "/wiki/precession/", description = "The slow motion of the equinoxes that later took the name." },
+    { title = "Great Month", path = "/wiki/great-month/", description = "One twelfth of the precessional cycle." },
+    { title = "Zodiac", path = "/wiki/zodiac/", description = "The belt of twelve signs against which the return is measured." },
+    { title = "Berossus", path = "/wiki/berossus/", description = "The Babylonian priest credited with a cycle of fire and flood." },
+    { title = "The Wheel Keeps Turning", path = "/timeline/the-wheel-keeps-turning/", description = "The close of the site's timeline, on what a turning wheel does and does not repeat." },
 ]
-
-footnotes = [
-    { content = "Plato's *teleios eniautos* at *Timaeus* 39d is defined as the period required for the Sun, Moon, and five visible planets to return simultaneously to their initial configurations — a planetary-conjunction cycle, not a precessional one. Plato gives no duration figure for the Perfect Year in the *Timaeus*, and could not have done so on precessional grounds, since precession was not identified until Hipparchus c. 129 BCE, more than two centuries after the dialogue. The identification of Plato's Perfect Year with the precessional cycle is therefore a post-Hipparchian development, not a Platonic claim." },
-    { content = "The traditional 25,920-year figure is preferred in the framework's broader chronological work for mathematical convenience: it factors cleanly as 2⁶ × 3⁴ × 5, with 360 × 72, 60 × 432, and 12 × 2,160 among its readily available decompositions. Ptolemy's *Almagest* (c. 150 CE) gives a much longer figure of 36,000 years, derived from Hipparchus's measurement of precession at approximately 1° per century rather than the actual ~50 arcseconds per year. The Ptolemaic 36,000-year figure dominated the Western tradition through the medieval period before the 25,920-year reckoning, derived from the more accurate 72-years-per-degree rate, supplanted it during the Renaissance." },
-    { content = "Hesiod's *Works and Days* (c. 700 BCE) gives a four- or five-fold sequence of declining Ages — Gold, Silver, Bronze, the interpolated Heroic Age, and Iron — that is not explicitly precessional and could not have been, since Hesiod predates Hipparchus by approximately five centuries. The structural correspondence between the four Hesiodic Ages and a four-fold subdivision of the Great Year (each Age corresponding to three Great Months, or 6,480 years on the traditional reckoning) is one possible reading, but the corpus's adopted position on the specific relationship between the Hesiodic sequence and the precessional cycle is open." },
-    { content = "The Hindu cyclic-cosmology arithmetic runs at scales far larger than the precessional Great Year: the *mahayuga* totals 4,320,000 years (approximately 167 Great Years), and the full *kalpa* — the day of Brahma — totals 4,320,000,000 years. The numerical correspondences between the Hindu numbers and the precessional figures (particularly the 432-related numbers and their factorisations) are striking, but whether the Puranic sources derive their figures from precessional astronomy, develop independently with secondary precessional correspondence, or relate through some other mechanism is treated by the corpus as open." },
-    { content = "The Mesoamerican Long Count's 13-B'ak'tun Great Cycle of approximately 5,125 years (1,872,000 days) corresponds to approximately one-fifth of the precessional Great Year (25,920 / 5 = 5,184 years; 25,772 / 5 = 5,154 years — both close to the Mesoamerican figure). The numerical correspondence is consistent with the broader cross-cultural preservation pattern, but the specific question of whether the Mesoamerican tradition explicitly encoded precessional content — as opposed to deriving the cycle from independent astronomical or calendrical considerations — is treated by the corpus as open." },
+references = [
+    { id = "timaeus-39d-the-perfect-year-completed-when-all-the-eight-circuits-with-their-re", locator = "22c–d; 39c–d, with the translator's note", note = "Read directly in R. G. Bury's Loeb translation of 1929." },
+    { id = "the-great-year-astrology-millenarianism-and-history-in-the-western-tradition-the", locator = "pp. 243–247, 516–519", note = "Read directly. The fullest history of the subject in English." },
+    { title = "De die natali", author = "Censorinus", date = "238 CE", locator = "ch. 18", url = "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Censorinus/text*.html", note = "Read directly in Latin; paraphrased here." },
+    { title = "On the Nature of the Gods, translated by C. D. Yonge", author = "Cicero", date = "45 BCE", locator = "II 51–52", url = "https://www.gutenberg.org/ebooks/14988", note = "Read directly. The same volume holds Scipio's dream." },
+    { title = "On the Commonwealth (Scipio's dream), translated by C. D. Yonge", author = "Cicero", date = "c. 51 BCE", locator = "VI, ch. 22 in Yonge", url = "https://www.gutenberg.org/ebooks/14988", note = "Read directly." },
+    { id = "naturales-quaestiones-3-29-1-berossus-s-doctrine-the-world-burns-when-the-planet", locator = "III 29.1", note = "Read directly in John Clarke's translation of 1910." },
+    { title = "Revisiting Berossus' Astronomical Fragments, Greek, Roman, and Byzantine Studies 66", author = "Cristian Tolsa", date = "2026", locator = "pp. 390–392", url = "https://grbs.library.duke.edu/index.php/grbs/article/download/17187/7630/23750", note = "Read directly." },
+    { title = "Stoicism, section 2.5, Stanford Encyclopedia of Philosophy", author = "Marion Durand, Simon Shogry and Dirk Baltzly", date = "2023", url = "https://plato.stanford.edu/entries/stoicism/", note = "Read directly." },
+    { title = "Against Celsus, translated by Frederick Crombie", author = "Origen", date = "c. 248 CE", locator = "IV 67–68; V 20–21", url = "https://www.newadvent.org/fathers/0416.htm", note = "Read directly." },
+    { id = "city-of-god", locator = "XII 13", note = "Read directly in Marcus Dods's translation." },
+    { id = "ptolemy-almagest", locator = "VII 2–3", note = "Read directly in G. J. Toomer's translation." },
+    { title = "Prophecy, Cosmology and the New Age Movement: The Extent and Nature of Contemporary Belief in Astrology (PhD thesis, Bath Spa University College)", author = "Nicholas Campion", date = "2004", locator = "ch. 3, pp. 48–49", url = "https://researchspace.bathspa.ac.uk/1453/", note = "Read directly in the open-access version." },
+    { title = "A Source Book in Medieval Science", author = "Edward Grant (ed.)", date = "1974", url = "https://archive.org/details/sourcebookinmedi0000gran", note = "The Paris condemnation of 1277, article 6. Read only in search extracts of the scanned book." },
+    { title = "Oresme, Nicole, Dictionary of Scientific Biography 10", author = "Marshall Clagett", date = "1974", locator = "pp. 223–230", url = "https://mathshistory.st-andrews.ac.uk/DSB/Oresme.pdf", note = "Read directly in the online version." },
+    { title = "Cyclopaedia, or an Universal Dictionary of Arts and Sciences, 5th edition, vol. 2", author = "Ephraim Chambers", date = "1743", locator = "s.v. Platonic year", url = "https://archive.org/details/bim_eighteenth-century_cyclopaedia-or-an-univ_chambers-ephraim_1743_2", note = "Read directly in the scanned text; long s modernized." },
+    { title = "A Vision", author = "W. B. Yeats", date = "1925", locator = "pp. 144–145", url = "https://archive.org/details/yeats-1925-a-vision", note = "Read directly in the scanned text." },
+    { title = "Translation of the Sûrya-Siddhânta, a Text-Book of Hindu Astronomy, Journal of the American Oriental Society 6", author = "Ebenezer Burgess", date = "1860", locator = "I 29–34, with notes, pp. 161–162", url = "https://archive.org/details/jstor-592174", note = "Read directly in the scanned text." },
+    { id = "the-book-which-tells-the-truth", locator = "2:10; 3:279; 5:4", note = "The dictated Messages on the length of a “day”, the cycle of creations and the era of Aquarius." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "2:43", note = "Chapter 2, in the words the book reports from the Elohim." },
+    { title = "The Copernicus of Antiquity (Aristarchus of Samos)", author = "Thomas L. Heath", date = "1920", locator = "p. 53", url = "https://www.gutenberg.org/ebooks/58498", note = "Read directly. Reports Tannery's correction." },
 ]
-
-[[extra.references]]
-id = "hamlets-mill"
-note = "Santillana and von Dechend's foundational engagement with the thesis that pre-Hipparchian mythology systematically encodes precessional Great Year content."
-
-[[extra.references]]
-id = "theogony-and-works-and-days"
-note = "Hesiod's *Works and Days* — principal Greek source for the Four/Five Ages tradition the framework reads alongside the precessional Great Year."
-
-[[extra.references]]
-id = "the-book-which-tells-the-truth"
-note = "Vorilhon's first Raëlian work (1974) — primary source for the framework's reading of the Elohim project's ~25,000-year duration as approximately one Great Year."
 
 [extra.infobox]
 rows = [
-    ["type", "The full precessional cycle; one complete circuit of the vernal equinox around the ecliptic"],
-    ["duration_modern", "Approximately 25,772 years (modern astronomical measurement, based on the precessional rate of ~50.29 arcseconds/year)"],
-    ["duration_traditional", "Exactly 25,920 years (astrological-tradition reckoning, 360° × 72 years/°)"],
-    ["component_units", "1 Great Year = 12 Great Months (each ~2,160 years) = 360 Great Days (each ~72 years) = full 360° circuit of the ecliptic"],
-    ["plato_source", "*Timaeus* 39d — the *teleios eniautos* (\"Perfect Year\") concept"],
-    ["historical_milestones", "Plato (c. 360 BCE — original *Perfect Year* concept, not yet identified with precession); Hipparchus (c. 129 BCE — discovery of precession); Cicero (c. 45 BCE — Latin *Magnus Annus* tradition); Censorinus (c. 238 CE — preservation of variant ancient calculations); Ptolemy (c. 150 CE — 36,000-year figure); Renaissance tradition (identification with precessional cycle); 19th–20th-century revival in theosophical-esoteric thought; Santillana and von Dechend's *Hamlet's Mill* (1969) — scholarly engagement with cross-cultural preservation"],
-    ["cross_cultural_correspondences", "Hindu *Kalpa* / *Mahakalpa* (much longer cycles with substructure that may map to Great Year scale); Stoic *ekpyrosis* (cyclic cosmological destruction-renewal); Hesiodic Ages of Gold/Silver/Bronze/Iron (broader cyclic-cosmology tradition); Mesoamerican Long Count Great Cycle (5,125 years, approximately one-fifth of the Great Year); broader cyclic-cosmology tradition across cultures"],
-    ["framework_significance", "Foundational chronological framework for the corpus; approximately the duration of the Elohim project on Earth on the framework's reading; the master cycle within which the twelve Great Month identifications used across the corpus are organized"],
-    ["key_external_reference", "Santillana, Giorgio de, and Hertha von Dechend. *Hamlet's Mill: An Essay on Myth and the Frame of Time*. Gambit, 1969."],
+    ["type", "Long astronomical period"],
+    ["ancient_sense", "Common return of the Sun, Moon and planets"],
+    ["later_sense", "One circuit of the equinoxes (precession)"],
+    ["first_source", "Plato, *Timaeus* 39d, 4th century BCE"],
+    ["ancient_lengths", "From 2 years to 3,600,000 (Censorinus)"],
+    ["medieval_length", "36,000 years"],
+    ["modern_length", "About 25,770 years; 25,920 in round figures"],
 ]
 +++
 
-{{ <diagram name="great-year" hero={true} alt="A wheel divided into twelve equal Ages, one per zodiac sign, showing the ~25,772-year Great Year; a pointer marks the current Pisces-to-Aquarius boundary." caption="The Great Year as a wheel of twelve **Ages** (Great Months) of ~2,160 years each. Precession carries the equinox backward through the zodiac at roughly 1° every 72 years; it now sits at the Pisces → Aquarius cusp, entering the **Age of Aquarius**." /> }}
+{{ <diagram name="great-year" hero={true} alt="A wheel divided into twelve equal ages, one for each sign of the zodiac, around the words The Great Year; a pointer marks the boundary of Pisces and Aquarius." caption="The Great Year in its later sense: one circuit of the equinoxes through the twelve signs of the zodiac, with about 2,160 years to each sign." /> }}
 
-The **Great Year** — also called the **Platonic Year**, the **Magnus Annus**, the **Precessional Year**, or the **Cosmic Year** — is the period of one complete cycle of axial precession: the time the Earth's rotational axis takes to trace a full cone against the background of fixed stars, equivalent to one circuit of the vernal equinox point around the ecliptic. It is the longest of the natural clocks visible to naked-eye astronomy, and in the {% <wiki slug="wheel-of-heaven"> %}Wheel of Heaven{% </wiki> %} framework it is the master clock: the full turn of which the twelve [World Ages](../world-age/) are the twelfths, and the frame within which the corpus dates the events of the Elohim project.
+The **Great Year** is a long period at the end of which the heavens return to an earlier state.
+In ancient writers it is usually the time in which the Sun, the Moon and the five visible planets complete their different circuits together and stand again where they stood at the start.
+The classic statement is in Plato's *Timaeus*, and the period is therefore also called the Platonic or perfect year.
 
-Two figures for its length are in use, and the difference between them is small. Modern astronomy measures the cycle at about **25,772 years**, from a present precessional rate near 50.29 arcseconds per year. The older astrological tradition rounds it to **25,920 years**, taken from the ancient observation that the equinoxes slip about one degree westward every 72 years:
+Ancient estimates of its length ran from a few years to millions, and some thinkers held that it would never end.
+The Stoics and others joined it to the destruction and renewal of the world, by fire at one point of the cycle and by water at the other.
 
-$$
-360° \cdot 72 \tfrac{\text{years}}{°} = 25{,}920 \text{ years}
-$$
+From late antiquity on the Great Year was increasingly confused with a different cycle, the {% <wiki slug="precession"> %}precession of the equinoxes{% </wiki> %}, which the figures of the astronomer Ptolemy put at 36,000 years.
+Modern measurement gives about 25,770 years, and this precessional cycle is what “Great Year” usually means today.
 
-The two reckonings differ by roughly 150 years across the whole cycle — small enough that the corpus uses both, preferring the round 25,920 for its arithmetic and the measured 25,772 where astronomical precision matters. The cycle itself — its cause, its rate, its history of measurement — is treated in the dedicated [Precession](../precession/) entry; the twelfth-of-the-cycle unit in the [Great Month](../great-month/) entry; the broader doctrine of cosmic ages in the [World Age](../world-age/) entry. This entry is about the whole turn: its astronomy in brief, its classical history, and the framework's reading of it.
+## Terms
 
-## The astronomy of the cycle
+Plato's phrase is translated “perfect year” or “complete year”.
+Cicero uses “great year” in one work and speaks of the true “revolution of a year” in another.
+Censorinus, a Roman grammarian who wrote in 238 CE, says that Aristotle preferred to call it the “greatest” year.{{ <cite id="3" text="[3]" title="Censorinus, De die natali 18" /> }}
+The historian of astrology Nicholas Campion doubts that antiquity had one common name for such periods.{{ <cite id="the-great-year-astrology-millenarianism-and-history-in-the-western-tradition-the" text="[2]" title="Campion, The Great Year, p. 517" /> }}
 
-Precession is the slow wobble of the Earth's axis, driven by the gravitational pull of the Sun and Moon on the planet's equatorial bulge. As the axis sweeps its cone, two things move together against the fixed stars: the celestial pole — so the pole star is only ever a temporary appointment, Thuban having held the post when the pyramids were built, Polaris holding it now, Vega due to hold it in some twelve thousand years — and the equinox points along the ecliptic. One full circuit of the equinox is one Great Year.
+The same words had a humbler use.
+Greek calendar makers called any cycle that brought the months and the solar year back into step a great year, and Censorinus begins his list with these.
 
-The 72-years-per-degree figure that gives the traditional 25,920-year cycle is close to the real rate: the modern value works out to about 71.6 years per degree, a difference of well under one percent. The round number survives because it divides so cleanly. Since 25,920 factors as 2⁶ × 3⁴ × 5, the cycle can be cut into whole units that mirror the ordinary year:
+## Plato
 
-- the **[Great Month](../great-month/)** — one twelfth, about 2,160 years, one zodiacal sign of the ecliptic
-- the **Great Day** — one three-hundred-and-sixtieth, about 72 years, one degree of the ecliptic and roughly one human lifetime
-- and, more rarely used, the **Great Hour** of about three years
+In the *Timaeus*, written about 360 BCE, the planets exist to measure time.
+Their periods are hard to calculate, the speaker says, and few people know them:
 
-The correspondence between one degree of precession, seventy-two years, and a single human life is one the framework returns to: a lifetime is to the Great Year what a day is to the year. The precise rate, and the choice between the 25,772- and 25,920-year figures, is one of the open questions the corpus carries rather than resolves; the [Precession](../precession/) entry sets out both sides.
+> Nevertheless, it is still quite possible to perceive that the complete number of Time fulfils the Complete Year when all the eight circuits, with their relative speeds, finish together and come to a head, when measured by the revolution of the Same and Similarly-moving.
 
-The cycle was not always known to be a cycle. The Greek astronomer **Hipparchus of Rhodes**, working around 129 BCE, compared his own measurements of the star Spica against those of Timocharis a century and a half earlier, found the star had shifted about two degrees relative to the equinox, and read this correctly as a motion of the equinox rather than of the stars. That discovery — preserved through Ptolemy's *Almagest* — is the conventional birth of precession as a measured phenomenon, and it is the fixed point against which every claim of older knowledge is weighed.
+(*Timaeus* 39d, trans. R. G. Bury)
 
-## Plato's Perfect Year and the Magnus Annus
+The eight circuits are those of the Sun, the Moon, the five planets and the sphere of the fixed stars.
+Plato gives no length.
+Bury noted that he “seems to have put it at 36,000 years”, on the strength of an obscure passage about a “number” in the *Republic* (546).{{ <cite id="timaeus-39d-the-perfect-year-completed-when-all-the-eight-circuits-with-their-re" text="[1]" title="Plato, Timaeus 39d, trans. Bury, with note" /> }}
+James Adam, a classicist at Cambridge, had worked out the number in 1891 as 12,960,000, which is 36,000 times 360.
+Campion doubts that Plato meant a literal period of history at all, and reads the number as a symbol of order and decay in the state.{{ <cite id="the-great-year-astrology-millenarianism-and-history-in-the-western-tradition-the" text="[2]" title="Campion, The Great Year, pp. 243–246" /> }}
 
-The idea of a single great cycle completing the smaller ones is older than the discovery of precession. Its founding text is **Plato**'s *Timaeus* (c. 360 BCE), which names a *teleios eniautos* — a **Perfect Year**, in Latin the *Annus Magnus* or *Magnus Annus*:
+Earlier in the dialogue an Egyptian priest says that humankind has often been destroyed, “of which the greatest are by fire and water”.
+He explains the fire by “a shifting of the bodies in the heavens”, which “recurs at long intervals” (22c–d).
+Plato does not connect these disasters with the Complete Year, but later writers did.
+Nothing in either passage refers to precession, which Hipparchus discovered about two centuries later.{{ <cite id="timaeus-39d-the-perfect-year-completed-when-all-the-eight-circuits-with-their-re" text="[1]" title="Plato, Timaeus 22c–d; 39d, trans. Bury" /> }}
 
-> ...the perfect number of time brings to completion the perfect year at that moment when the relative speeds of all eight periods have been completed together and, measured by the circle of the Same that moves uniformly, have achieved their consummation.
->
-> — Plato, *Timaeus* 39d (trans. Cornford)
+## Length
 
-Plato's Perfect Year is the moment when the Sun, Moon, and five visible planets all return at once to their starting positions — a planetary-conjunction cycle, not a precessional one. Plato gives it no length, and could not have meant precession by it: the phenomenon would not be identified for another two centuries.{{ <footnote id="1" /> }} The *Timaeus* nonetheless fixed the shape of the idea for the Western tradition — time as the ordered motion of the heavens, governed by one master period — and the Latin **Magnus Annus** carried it forward through Cicero, Censorinus, and the medieval schools.
+Cicero defined the great year as the time in which “the sun, moon, and five wandering stars, having finished their revolutions, are found in their original situation”.
+Its length “is much disputed, but it must be a certain and definite period”.{{ <cite id="4" text="[4]" title="Cicero, On the Nature of the Gods II 51–52, trans. Yonge" /> }}
+In the dream that ends his *On the Commonwealth*, the year began with the death of Romulus, and “the twentieth part of it is not yet elapsed”.{{ <cite id="5" text="[5]" title="Cicero, On the Commonwealth VI, trans. Yonge" /> }}
+Macrobius, who wrote a commentary on the dream about 400 CE, made it 15,000 years.{{ <cite id="the-great-year-astrology-millenarianism-and-history-in-the-western-tradition-the" text="[2]" title="Campion, The Great Year, p. 518" /> }}
 
-After Hipparchus, the two ideas merged. Later astronomers identified Plato's great cycle with the newly measured precessional one, and the Perfect Year became the precessional Great Year. **Ptolemy** (c. 150 CE) used Hipparchus's cautious, too-slow rate of one degree per century, and so gave the cycle as 36,000 years — a figure that dominated the Western tradition until the Renaissance, when the more accurate 72-years-per-degree reckoning and its round 25,920 supplanted it.{{ <footnote id="2" /> }} The nineteenth-century Theosophists, above all Blavatsky's *The Secret Doctrine* (1888), revived the *Magnus Annus* and wove it together with Hindu *yuga* arithmetic, seeding the twentieth-century "Age of Aquarius" that popular culture inherited.
+Censorinus collected the figures known to him:
 
-The framework reads the whole line — Plato's planetary Perfect Year, the Latin *Magnus Annus*, the post-Hipparchian precessional cycle — as one continuous intuition finally attached to the right phenomenon. The instinct that a single long cycle structures history into ages was, on this reading, older than the astronomy that eventually explained it.
+| Authority | Years | Basis |
+|---|---|---|
+| Common Greek usage | 8 | Months and solar year |
+| Meton | 19 | Months and solar year |
+| Philolaus | 59 | Months and solar year |
+| Callippus | 76 | Months and solar year |
+| Egyptians | 1,461 | Civil year and the rising of Sirius |
+| Aristarchus | 2,484 | Return of the planets |
+| Heraclitus and Linus | 10,800 | Return of the planets |
+| Dion | 10,884 | Return of the planets |
+| Cassandrus | 3,600,000 | Return of the planets |
 
-## The Wheel of Heaven reading
+Others, he adds, thought it infinite and held that it never comes back to its beginning.{{ <cite id="3" text="[3]" title="Censorinus, De die natali 18" /> }}
+The historian of mathematics Paul Tannery took the figure of Aristarchus for a wrong reading of 2,434.{{ <cite id="20" text="[20]" title="Heath, The Copernicus of Antiquity, p. 53" /> }}
 
-For the framework the Great Year is not one cosmic cycle among many but the corpus's master clock, and the reading of it is stated directly, as canon.
+## Fire and flood
 
-**The Great Year is the container of the World Ages.** {% <claim type="framework" id="woh-claim-0003"> %}The twelve [World Ages](../world-age/) — the Age of Leo, the Age of Taurus, the Age of Aries, the Age of Pisces, and the rest — are the twelve [Great Months](../great-month/) of a single Great Year, each about 2,160 years, each named for the constellation the spring equinox rises against during it.{% </claim> %} The [zodiac](../zodiac/) supplies the twelve names; the Great Year supplies the whole turn they divide. Every date the corpus assigns — the human synthesis to the Age of Leo, the [Great Flood](../great-flood/) to the Age of Gemini, the Hebrew prophetic period to the Age of Aries, the Christian era to the Age of Pisces — is a position on this one great dial.
+Censorinus gives the great year seasons.
+Its winter is a *cataclysmos*, a flood, and its summer an *ecpyrosis*, a burning of the world.{{ <cite id="3" text="[3]" title="Censorinus, De die natali 18.11" /> }}
+The Roman philosopher Seneca ascribes a similar doctrine to {% <wiki slug="berossus"> %}Berossus{% </wiki> %}, the Babylonian priest who wrote in Greek in the third century BCE:
 
-**One Great Year is roughly the span of the Elohim project on Earth.** The Raëlian source material places the arrival of the [Elohim](../elohim/) about 25,000 years ago{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — the ~25,000-year Elohim-project chronology" /> }} — within a few percent of one full Great Year. The framework reads that as design rather than coincidence: the Elohim measured the precessional cycle as readily as they measured the day and the year, and used it as the chronological backbone of a project that would run across dozens of human generations. The contemporary transition from the Age of Pisces into the [Age of Aquarius](../../timeline/age-of-aquarius/) — which the canon dates to the mid-twentieth century, treating the boundary as a convention rather than a sharp astronomical line — falls near the completion of that first turn, at the point the corpus reads as the recovery and recognition phase of the project.
+> All that the earth inherits will, he assures us, be consigned to flame when the planets, which now move in different orbits, all assemble in Cancer, so arranged in one row that a straight line may pass through their spheres. When the same gathering takes place in Capricorn, then we are in danger of the deluge.
 
-**The cycle is the reach of cultural memory.** The framework reads the traditions it engages as preserving events of roughly the past Great Year and little from before it — the horizon of what human record, in whatever compressed and mythologised form, has carried forward.
+(*Natural Questions* III 29.1, trans. John Clarke){{ <cite id="naturales-quaestiones-3-29-1-berossus-s-doctrine-the-world-burns-when-the-planet" text="[6]" title="Seneca, Natural Questions III 29.1" /> }}
 
-The framework's answer to how any pre-Hipparchian culture could have known a cycle far too slow to notice within one lifetime is the answer it gives throughout: the knowledge was taught. On the canon's reading the precessional cycle was transmitted to early cultures by the exiled creators — the [Lucifer](../lucifer/) faction, the Serpent of [Eden](../eden/), who sided with their creation and remained on Earth as its teachers — and not by the home-world [Council of the Eternals](../council-of-the-eternals/) or by the rival [Satan](../satan/) faction, which had pressed for humanity's abolition and had no reason to instruct it. This is a framework claim, stated as such; it does not ask that every ancient star-alignment carry the mark of contact, only that the deep-time astronomical layer was handed down rather than independently rediscovered.
+Cancer and Capricorn are the signs of the summer and winter solstices.
+The authenticity of the fragment is debated.
+Floods foretold from the planets are at home in Babylonian omen texts, the classicist Cristian Tolsa notes, while the general conflagration is “likely due to Stoic influence”, which need not mean that the fragment is false.{{ <cite id="7" text="[7]" title="Tolsa, Revisiting Berossus' Astronomical Fragments, pp. 390–392" /> }}
 
-## Cross-cultural cycles and the critical view
+The Stoics taught that the cosmos passes through “a cycle of endless recurrence with periods of conflagration, a state in which all is fire”.
+Not all agreed: Panaetius, in the second century BCE, rejected the doctrine.{{ <cite id="8" text="[8]" title="Durand, Shogry and Baltzly, Stoicism, section 2.5" /> }}
+In the strict form every event returns.
+The Christian writer Origen reports the Stoic refinement that “Socrates will not live again, but one altogether like to Socrates, who will marry a wife exactly like Xanthippe”.
+He attributes the astronomical version to followers of Pythagoras and Plato: when the planets “assume the same positions”, all things on earth will be as they were.{{ <cite id="9" text="[9]" title="Origen, Against Celsus IV 68; V 21" /> }}
+Augustine rejected such cycles in the name of a single history of salvation: “For once Christ died for our sins; and, rising from the dead, He dies no more.”{{ <cite id="city-of-god" text="[10]" title="Augustine, City of God XII 13" /> }}
 
-Great-Year-scale cycles recur across the pre-modern world, and the framework reads the pattern — cautiously — as memory of the same precessional knowledge. The recurrences are real; what they prove is contested.
+## Indian counterpart
 
-The **Hindu** cosmological cycles run far longer than the Great Year — the *mahayuga* totals 4,320,000 years, the *kalpa* 4,320,000,000 — but their arithmetic is built on the same 432-family of numbers that runs through the precessional constants, and a minority tradition associated with **Sri Yukteswar** (*The Holy Science*, 1894) proposes a 24,000-year *yuga* cycle explicitly tied to precession.{{ <footnote id="4" /> }} The **Stoic** *ekpyrosis* — the periodic destruction and identical renewal of the cosmos — is a Great-Year-scale cycle of eternal recurrence. The **Hesiodic** ages of gold, silver, bronze, and iron give a four-fold sequence of decline that predates Hipparchus by five centuries and is not explicitly precessional.{{ <cite id="theogony-and-works-and-days" text="[2]" title="Hesiod, *Works and Days* — the Greek Four/Five Ages tradition" /> }}{{ <footnote id="3" /> }} The **Mesoamerican** Long Count's 13-B'ak'tun cycle of about 5,125 years is close to one-fifth of the Great Year.{{ <footnote id="5" /> }} And the same numbers — 72, 432, 432,000 — surface as bare counts in traditions with no known contact: Berossus's 432,000 years of antediluvian kingship, the 432,000 syllables of the Rigveda, the 432,000 warriors of Valhalla in *Grímnismál*.
+Indian astronomers had a period of the same kind.
+The *Surya Siddhanta*, a Sanskrit textbook of astronomy, gives each planet a whole number of revolutions in an age (*yuga*) of 4,320,000 years, so that all of them return together.
+The notes to Ebenezer Burgess's translation (1860) explain that at the start of the present Kali Yuga, in February 3102 BCE, “the planets are assumed to have been in mean conjunction for the last time”, and that earlier conjunctions were set at intervals of 1,080,000 years.
+They add that “no such conjunction as that assumed by the Hindu astronomers ever did or ever will take place”, although the planets did stand fairly near one another at that date.{{ <cite id="17" text="[17]" title="Burgess, Translation of the Sûrya-Siddhânta, I 29–34 and notes" /> }}
+The four Indian ages and their decline are described under {% <wiki slug="world-age"> %}World Age{% </wiki> %}.
 
-The most sustained scholarly case for reading these as encoded precessional knowledge is **Giorgio de Santillana and Hertha von Dechend**'s *Hamlet's Mill: An Essay on Myth and the Frame of Time* (1969),{{ <cite id="hamlets-mill" text="[3]" title="Santillana & von Dechend, *Hamlet's Mill* (1969) — the thesis that pre-Hipparchian myth encodes precession" /> }} which reads the cosmic mill of Norse and Finnish tradition as the turning sky and its wrecking as the passage from one age to the next. The book is treated in full in the [Hamlet's Mill](../hamlets-mill/) entry, along with its reception — which was largely hostile. The standing objections are worth keeping in view: humanity's favourite round numbers (12, 30, 60, 360) generate 72 and 432,000 on their own, without any precessional referent; the comparative net catches mills and floods wherever it is cast; and no assembled instance actually demonstrates that a pre-Hipparchian culture measured the precessional rate. The framework holds the encoding thesis as an inferred reading rather than a settled fact, and keeps the critics — Payne-Gaposchkin, Leach, Campion — on the shelf beside it. What the recurrences establish, at a minimum, is that a small, shared set of numbers keeps surfacing in cosmological contexts across unconnected cultures; what they mean remains open.
+## Identification with precession
 
-## See also
+In the second century CE Ptolemy set the motion of the fixed stars at one degree in a hundred years.{{ <cite id="ptolemy-almagest" text="[11]" title="Ptolemy, Almagest VII 2–3" /> }}
+At that rate a full circuit takes 36,000 years, the figure also drawn from Plato.
+From then on, Campion writes, the Great Year “defined by the planets” and the one “defined by the stars” were “increasingly confused”.{{ <cite id="the-great-year-astrology-millenarianism-and-history-in-the-western-tradition-the" text="[2]" title="Campion, The Great Year, pp. 246–247" /> }}
+Medieval scholars in the Islamic world and in Europe took 36,000 years to be the length of both.{{ <cite id="the-great-year-astrology-millenarianism-and-history-in-the-western-tradition-the" text="[2]" title="Campion, The Great Year, p. 517" /> }}{{ <cite id="12" text="[12]" title="Campion, Prophecy, Cosmology and the New Age Movement, pp. 48–49" /> }}
 
-- [Precession](../precession/)
-- [Great Month](../great-month/)
-- [World Age](../world-age/)
-- [Age of Virgo](../../timeline/age-of-virgo/)
-- [Age of Leo](../../timeline/age-of-leo/)
-- [Age of Cancer](../../timeline/age-of-cancer/)
-- [Age of Gemini](../../timeline/age-of-gemini/)
-- [Age of Taurus](../../timeline/age-of-taurus/)
-- [Age of Aries](../../timeline/age-of-aries/)
-- [Age of Pisces](../../timeline/age-of-pisces/)
-- [Age of Aquarius](../../timeline/age-of-aquarius/)
-- [Age of Apocalypse](../apocalypse/)
-- [Genesis](../genesis/)
-- [Terraforming](../terraforming/)
-- [List of mythemes and mythological motifs](../list-of-mythemes-and-mythological-motifs/)
-- [List of exegetic readings](../list-of-exegetic-readings/)
-- [List of megalithic sites](../list-of-megalithic-sites/)
+The two are different in kind.
+The planetary year asks eight circuits to close at one moment; the precessional cycle is a single slow motion whose length can be measured.
 
-## External links
+The idea of an exact return met with resistance.
+In 1277 Bishop Stephen Tempier of Paris condemned the proposition that the same effects return when all the heavenly bodies come back to the same point after 36,000 years.{{ <cite id="13" text="[13]" title="Condemnation of 1277, article 6, in Grant, A Source Book in Medieval Science" /> }}
+In the fourteenth century the French scholar Nicole Oresme argued that any two celestial motions are probably in an irrational ratio, so that no configuration can be counted on to recur exactly.{{ <cite id="14" text="[14]" title="Clagett, Oresme" /> }}
 
-- [Great Year | Wikipedia](https://en.wikipedia.org/wiki/Great_Year)
-- [Astrological age | Wikipedia](https://en.wikipedia.org/wiki/Astrological_age)
-- [Plato, Timaeus | Perseus Digital Library](http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0179)
-- [Hamlet's Mill | Wikipedia](https://en.wikipedia.org/wiki/Hamlet%27s_Mill)
+Better measurements shortened the period.
+Ephraim Chambers's *Cyclopaedia* (1743) defines the Platonic or great year simply as “a period of time determined by the revolution of the equinoxes”, and lists 25,816 years after Tycho Brahe, 25,920 after Giovanni Battista Riccioli and 24,800 after Cassini.{{ <cite id="15" text="[15]" title="Chambers, Cyclopaedia, s.v. Platonic year" /> }}
+The figure of 25,920, still common in astrological books, equals 360 degrees at 72 years to the degree.
+Divided by twelve it gives the 2,160 years of the {% <wiki slug="great-month"> %}Great Month{% </wiki> %}, on which modern schemes of zodiacal ages rest.
+In literature the precessional Great Year, “of some twenty-six thousand years”, frames the historical system of W. B. Yeats's *A Vision* (1925).{{ <cite id="16" text="[16]" title="Yeats, A Vision, pp. 144–145" /> }}
 
-## References
+## In Wheel of Heaven
 
-Vorilhon, Claude (Raël). *Le Livre qui dit la vérité* (1974) and *Les extra-terrestres m'ont emmené sur leur planète* (1976), collected as *Message from the Designers* (Raëlian Foundation, current English edition). [Primary source for the framework's reading of the Elohim project's ~25,000-year duration corresponding to approximately one Great Year.]
+The Raëlian books do not use the term Great Year.
+The Messages, the parts that Raël presents as dictated to him, measure a “day” of Genesis by the sign in which the sun rises at the spring equinox, “about two thousand Earth years” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={10}> %}*The Book Which Tells the Truth* 2:10{% </libref> %}).
+They put the decision to work on Earth “twenty-two thousand years ago” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={4}> %}5:4{% </libref> %}) and the landing “twenty-five thousand years ago” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={43}> %}*Extraterrestrials Took Me to Their Planet* 2:43{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[19]" title="Extraterrestrials Took Me to Their Planet 2:43" /> }}
+They also speak of creators and created who succeed one another from world to world: “The cycle continues” ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={279}> %}3:279{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[18]" title="The Book Which Tells the Truth 2:10; 3:279; 5:4" /> }}
 
-Santillana, Giorgio de, and Hertha von Dechend. *Hamlet's Mill: An Essay on Myth and the Frame of Time*. Boston: Gambit, 1969. [The foundational scholarly engagement with the thesis that pre-Hipparchian global mythology systematically encodes precessional Great Year content.]
-
-Plato. *Timaeus*. c. 360 BCE. Standard English translation: *Plato: Complete Works*, edited by John M. Cooper. Hackett, 1997. [The foundational philosophical source for the Magnus Annus / Great Year concept, with the *teleios eniautos* passage at *Timaeus* 39d.]
-
-Cicero. *De Natura Deorum*. c. 45 BCE. [The principal Latin source for the post-Platonic Magnus Annus tradition.]
-
-Censorinus. *De Die Natali*. c. 238 CE. [Preserves the various ancient calculations of the Great Year (Heraclitus, Aristarchus, Diogenes of Babylonia).]
-
-Ptolemy, Claudius. *Almagest*. c. 150 CE. Standard English translation: *Ptolemy's Almagest*, translated by G. J. Toomer. Princeton University Press, 1998. [The principal source for the 36,000-year Great Year figure that dominated the medieval Western tradition.]
-
-Plutarch. *De Iside et Osiride*. c. 100 CE. [Preserves the Egyptian Osiris-Set tradition with the 72 conspirators, a principal cross-cultural mythological motif identified by Santillana and von Dechend as preserving precessional content.]
-
-Lönnrot, Elias, compiler. *Kalevala*. 1835 (first edition), 1849 (expanded second edition). [The compiled Finnish national epic, principal source for the Sampo and Kullervo mythological cycles that Santillana and von Dechend identify as preserving precessional content.]
-
-Saxo Grammaticus. *Gesta Danorum*. c. 1200. [Source for the Amlethus tradition that gives *Hamlet's Mill* its title.]
-
-Hesiod. *Works and Days*. c. 700 BCE. [Source for the Greek Four Ages tradition.]
-
-Yukteshwar Giri, Swami Sri. *The Holy Science (Kaivalya Darsanam)*. Yogoda Satsanga Society of India, 1894. [The principal Indian tradition treating the *yuga* cycle as a 24,000-year precessional cycle.]
-
-Blavatsky, Helena Petrovna. *The Secret Doctrine*. Theosophical Publishing Company, 1888. [The 19th-century theosophical revival of the Magnus Annus and broader cross-cultural cosmic-cycle traditions.]
-
-Biglino, Mauro. *Il libro che cambierà per sempre le nostre idee sulla Bibbia*. Mondadori, 2011. [Source for the framework-relevant reading of precession as potential Elohim/Anunnaki navigation infrastructure.]
-
-Cruttenden, Walter. *Lost Star of Myth and Time*. St. Lynn's Press, 2006. [Contemporary popular treatment of the cross-cultural Great Year tradition.]
-
-Ulansey, David. *The Origins of the Mithraic Mysteries: Cosmology and Salvation in the Ancient World*. Oxford University Press, 1989. [The principal contemporary scholarly engagement with precession in the context of Mithraic mysteries, with a detailed application of the *Hamlet's Mill* methodology to a specific religious tradition.]
-
-Sellers, Jane B. *The Death of Gods in Ancient Egypt: An Essay on Egyptian {% <wiki slug="religion"> %}Religion{% </wiki> %} and the Frame of Time*. Lulu, 2007 (expanded edition). [Application of the *Hamlet's Mill* methodology to Egyptian astronomical tradition.]
-
-Krupp, E. C. *In Search of Ancient Astronomies*. Doubleday, 1978.
-
-Krupp, E. C. *Echoes of the Ancient Skies: The Astronomy of Lost Civilizations*. Harper & Row, 1983.
-
-Aveni, Anthony F. *Skywatchers of Ancient Mexico*. University of Texas Press, 1980 (revised 2001).
-
-Hancock, Graham. *Fingerprints of the Gods: The Evidence of Earth's Lost Civilization*. Crown, 1995.
-
-Bauval, Robert, and Adrian Gilbert. *The Orion Mystery: Unlocking the Secrets of the Pyramids*. Crown, 1994.
-
-Schoch, Robert M. *Forgotten Civilization: The Role of Solar Outbursts in Our Past and Future*. Inner Traditions, 2012.
-
-Sendy, Jean. *La Lune, clé de la {% <wiki slug="bible"> %}Bible{% </wiki> %}*. Julliard, 1968.
-
-Sendy, Jean. *Ces dieux qui firent le ciel et la terre*. Robert Laffont, 1969.
-
-Evans, James. *The History and Practice of Ancient Astronomy*. Oxford University Press, 1998.
-
-Neugebauer, Otto. *A History of Ancient Mathematical Astronomy*. 3 vols. Springer-Verlag, 1975.
-
-Campion, Nicholas. *The Book of World Horoscopes*. Aquarian Press, 1988 (revised editions subsequently). [Standard reference for the various proposed Age transition dates.]
-
-"Great Year." *Wikipedia*. <https://en.wikipedia.org/wiki/Great_Year>
-
-"Astrological age." *Wikipedia*. <https://en.wikipedia.org/wiki/Astrological_age>
-
-"Hamlet's Mill." *Wikipedia*. <https://en.wikipedia.org/wiki/Hamlet%27s_Mill>
-
-"Plato." *Stanford Encyclopedia of Philosophy*. <https://plato.stanford.edu/entries/plato/>
-
-"Ekpyrosis." *Stanford Encyclopedia of Philosophy*. <https://plato.stanford.edu/entries/stoicism/>
+{% <claim type="framework" id="woh-claim-0003"> %}Wheel of Heaven uses Great Year in the precessional sense, for a cycle of twelve world ages of 2,160 years each, from the Age of Capricorn, which opens about 21,810 BCE, to the end of the Age of Aquarius in 4106 CE{% </claim> %}.
+The length is a rounded one, and the starting point is counted back from 1946, the year the books name for the opening of Aquarius.
+The timeline treats Plato's planetary year as a separate idea, and does not teach that events repeat.
