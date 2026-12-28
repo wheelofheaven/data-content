@@ -1,375 +1,189 @@
 +++
 title = "The Tradition"
 slug = "the-tradition"
-description = "The Tradition (French *la Tradition*; Hebrew *shalshelet ha-Kabbalah*, 'chain of Tradition') is, in the Wheel of Heaven framework, the cross-cultural body of preserved knowledge — cosmic, astronomical, religious, and technical — handed down across millennia within esoteric teaching lineages and, on the framework's reading, traceable to the instruction the Elohim gave humanity in the early post-flood ages. The concept is principally the work of Jean Sendy (1910–1978), who argued across his books of 1963–1972 that the ancient and medieval traditions of the West — Egyptian priestly, Hebrew prophetic, Greek philosophical, Hermetic, Christian-scholastic — preserve accurate memory of contact with 'sky-people,' carried forward through specific priestly and pedagogical chains. The corpus inherits Sendy's Tradition and extends it, joining it to the later Raëlian material (Vorilhon's 1973–1975 contact accounts), the precessional reconstruction of Hamlet's Mill, and comparative traditions Sendy engaged less systematically. The capital T distinguishes it from tradition in the ordinary sociological sense: not the customs a culture passes down, but a specific preserved content with datable origins, identifiable transmission lineages, and recoverable substance — precessional astronomy, the plurality of the creators, and the wider cosmic-civilizational picture."
+description = "The Tradition is Wheel of Heaven's term for ancient knowledge handed down by teaching lineages, above all the Kabbalah: chains of tradition, Sendy and critics."
 template = "wiki-page.html"
 toc = true
 
 [extra]
 category = "Theology & Traditions"
+entry_type = "concept"
 claim_type = "speculative"
 core_claim_ids = ["woh-claim-0046"]
 core_versions = { woh-claim-0046 = "0.1.0" }
-editorial_pass = "2026-07"
-entry_type = "concept"
-alternative_names = ["la Tradition (French, Sendy's principal designation)", "the Tradition (capitalized to distinguish from generic 'tradition')", "the chain of Tradition (in the Hebrew *shalshelet ha-Kabbalah* sense)", "the perennial Tradition (in partial alignment with the perennialist designation)", "the Hermetic Tradition (in Western-esoteric usage)", "the Wisdom Tradition (in broader spiritual usage)"]
-timeline = ["multi-age"]
+editorial_pass = "2026-12"
+summary = "The Tradition is a term used by Wheel of Heaven for knowledge that the Elohim, the creators of humanity in the Raëlian books, are held to have given to early peoples and that teaching lineages passed on, above all the Kabbalah. The capitalized word comes from the French writer Jean Sendy. The article sets it beside the chains of transmission in Judaism, Islam, Hinduism and Chan Buddhism, the perennial philosophy of Ficino, Steuco and Guénon, and the objections of historians."
+alternative_names = ["La Tradition (French)", "Chain of Tradition"]
+keywords = ["Tradition", "Kabbalah", "chain of transmission", "isnad", "perennial philosophy", "René Guénon", "Jean Sendy"]
 see_also = [
-    { title = "Jean Sendy", path = "wiki/jean-sendy", description = "The author who articulated The Tradition as the central scaffold of his framework." },
-    { title = "Kabbalah", path = "wiki/kabbalah", description = "The Hebrew esoteric-protective stream Sendy treats as a principal transmission chain." },
-    { title = "Wheel of Heaven", path = "wiki/wheel-of-heaven", description = "The framework that inherits Sendy's Tradition and extends it with new source material." },
-    { title = "World Age", path = "wiki/world-age", description = "The precessional chronology the corpus integrates with Sendy's transmission lineages." },
-    { title = "Hebrew Bible", path = "wiki/hebrew-bible", description = "A principal body Sendy reads for preserved sky-people content within the Tradition." },
-    { title = "Plurality of Gods", path = "wiki/plurality-of-gods", description = "A recovered element of the preserved cosmic-religious knowledge the Tradition carries." },
-    { title = "The Man Who Bet the Bible on the Moon", path = "articles/the-man-who-bet-the-bible-on-the-moon", description = "Jean Sendy engaged the Tradition through Chief Rabbi Safran's Kabbalah — the full study." },
+    { title = "Kabbalah", path = "/wiki/kabbalah/", description = "The Jewish mystical tradition, its books, schools and modern study." },
+    { title = "Jean Sendy", path = "/wiki/jean-sendy/", description = "The French writer who used the word for a teaching handed down from visitors from the sky." },
+    { title = "Hamlet's Mill", path = "/wiki/hamlets-mill/", description = "The book of 1969 that reads myths as a means of handing down astronomy." },
+    { title = "Enoch", path = "/wiki/enoch/", description = "The patriarch who learns the secrets of heaven and leaves his books to his son." },
+    { title = "Hebrew Bible", path = "/wiki/hebrew-bible/", description = "The scriptures of Judaism, their formation and their textual transmission." },
+    { title = "Ancient Astronaut Hypothesis", path = "/wiki/ancient-astronaut-hypothesis/", description = "The idea that visitors from space influenced early humanity, and its critics." },
+    { title = "The Man Who Bet the Bible on the Moon", path = "/articles/the-man-who-bet-the-bible-on-the-moon/", description = "An article on Jean Sendy's reading of the Bible." },
+]
+references = [
+    { title = "Traditionalism: The Radical Project for Restoring Sacred Order", author = "Mark Sedgwick", date = "2023", locator = "pp. 22–31", url = "https://cdn.penguin.co.uk/dam-assets/books/9780241487921/9780241487921-sample.pdf", note = "Read directly in the publisher's sample, which contains chapter 2 up to p. 32." },
+    { id = "nous-autres-gens-du-moyen-ge", locator = "chapter “Les inventeurs”", note = "Read in the French digital edition, which has no page numbers. Translated for this article." },
+    { id = "sendy-ere-du-verseau", locator = "chapters 5 and 17", note = "Read in the French digital edition, with its quotation from Alexandre Safran, La Cabale (1960). Translated for this article." },
+    { title = "1 Enoch 82:1–2; Jubilees 10:14; 12:27", url = "/library/book-of-enoch-woh/", note = "Quoted from the Wheel of Heaven translations of Ge'ez manuscripts." },
+    { title = "Avot, in Encyclopaedia Judaica, 2nd edition", author = "Amram Tropper", date = "2007", url = "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/avot", note = "Read directly. Avot 1:1 is quoted in the translation given there." },
+    { title = "Kabbalah, in Encyclopaedia Judaica, 2nd edition", author = "Gershom Scholem", date = "2007", url = "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/kabbalah", note = "Read directly, in the section General Notes. Written for the first edition." },
+    { title = "Hadith, in Encyclopedia of Islam and the Muslim World", author = "Harald Motzki", date = "2004", url = "https://www.encyclopedia.com/philosophy-and-religion/islam/islam/hadith", note = "Read directly. Reports the views of Goldziher, Schacht and Wansbrough." },
+    { title = "The Song Celestial, or Bhagavad-Gita, chapter 4", author = "translated by Edwin Arnold", date = "1885", url = "https://www.gutenberg.org/ebooks/2388", note = "Read directly. A translation in verse." },
+    { title = "Bhagavad Gita", url = "https://www.encyclopedia.com/philosophy-and-religion/eastern-religions/hinduism/bhagavad-gita", note = "Read directly, for the range of proposed dates. A page that collects articles from several reference works." },
+    { title = "Chan Buddhism, in The Stanford Encyclopedia of Philosophy", author = "Peter Hershock", date = "2019", url = "https://plato.stanford.edu/entries/buddhism-chan/", note = "Read directly. Refers to John McRae (2003) and Bernard Faure (1991) for the historical criticism." },
+    { title = "Timaeus 22b–23c", author = "Plato, translated by Benjamin Jowett", url = "http://classics.mit.edu/Plato/timaeus.html", note = "Read directly." },
+    { title = "Marsilio Ficino, in The Stanford Encyclopedia of Philosophy", author = "Christopher S. Celenza", date = "2024", locator = "section 3.1 and the section on Ficino's influence", url = "https://plato.stanford.edu/entries/ficino/", note = "Read directly." },
+    { title = "La Crise du monde moderne", author = "René Guénon", date = "1927", locator = "chapters 1 and 2", url = "https://fr.wikisource.org/wiki/La_Crise_du_monde_moderne", note = "Read directly in French. Translated for this article." },
+    { title = "René Guénon and Traditionalism, in The Cambridge Handbook of Western Mysticism and Esotericism", author = "Mark Sedgwick", date = "2016", url = "https://www.cambridge.org/core/books/cambridge-handbook-of-western-mysticism-and-esotericism/rene-guenon-and-traditionalism/D36B907A674169BE7E540DA87F1EF94B", note = "Read in the opening extract on the publisher's page." },
+    { id = "sendy-ces-dieux", locator = "chapters 10, 20 and 23", note = "Read in the French digital edition, which has no page numbers. Translated for this article." },
+    { id = "a-gentlemans-joyous-esotericism", locator = "on the book of 1963, on Les temps messianiques, and the conclusions", note = "Read in the author's draft of September 2016. The article appeared in 2017 in Alternative Spirituality and Religion Review 8/1." },
+    { id = "the-book-which-tells-the-truth", locator = "2:2; 4:93; 5:51–54", note = "The first dictated Message." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "2:28", note = "The second dictated Message." },
+    { id = "lets-welcome-the-extraterrestrials", locator = "2:29", note = "Raël's account of further revelations." },
+    { title = "Mysticism, in The Stanford Encyclopedia of Philosophy", author = "Richard Jones and Jerome Gellman", date = "2026", locator = "sections 6 and 7", url = "https://plato.stanford.edu/entries/mysticism/", note = "Read directly. Reports Huxley (1945) and Katz (1978)." },
+    { id = "hamlets-mill", locator = "p. 3", note = "Read in a digital copy of the 1969 edition." },
+    { id = "bedtime-story-the-new-york-review-of-books-february-12-1970-the-anthropologist-s", note = "Read directly." },
+    { title = "Credentials, letter to The New York Review of Books", author = "Giorgio de Santillana", date = "1970", locator = "7 May 1970", url = "https://www.nybooks.com/articles/1970/05/07/credentials/", note = "Read directly. The reply to Leach." },
+    { title = "Review of Wiktor Stoczkowski, Des hommes, des dieux et des extraterrestres (1999), Contemporary Legend, new series 3", author = "Véronique Campion-Vincent", date = "2000", locator = "pp. 189–193", url = "https://scholarworks.iu.edu/journals/index.php/cl/article/view/34955", note = "Read directly. Stoczkowski's book is cited through this review." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Foundational Sendy-derived framework concept: the cross-cultural body of preserved knowledge handed down across millennia within esoteric teaching lineages"],
-    ["principal_articulator", "Jean Sendy (1910–1978), the French author whose books articulate The Tradition as the central interpretive scaffold of his framework"],
-    ["principal_works", "*Les cahiers de cours de Moïse* (Julliard, 1963); *La Lune, clé de la Bible* (Julliard, 1968); *Les dieux nous sont nés* (Grasset, 1966); *Ces dieux qui firent le ciel et la terre* (Robert Laffont, 1969); *L'ère du Verseau* (Robert Laffont, 1970); *Nous autres, gens du Moyen Âge*"],
-    ["core_content", "Body of preserved knowledge (cosmic, astronomical, religious, technical) traceable to Elohim contact in the early post-flood ages, handed down within priestly and pedagogical chains across many cultural-religious traditions"],
-    ["principal_transmission_lineages", "The Egyptian priesthood; the Hebrew prophetic and rabbinic tradition (with the Kabbalah as its principal esoteric stream); the Pythagorean-Platonic Greek philosophers; the Hermetic tradition (Hermes Trismegistus, the Corpus Hermeticum); the Christian medieval schools; and the later Western esoteric lineages"],
-    ["distinguished_from", "Tradition in the ordinary sociological sense (the customs a culture passes down); the perennialist 'transcendent unity of religions' (which rests on different commitments); and the popular New Age 'wisdom tradition' (which dilutes the specific content)"],
-    ["sendy_central_position", "Sendy's self-identification as a 'medievalist' (*médiéviste*) — siding with the medieval intellectual tradition that Renaissance and Enlightenment 'humanists' dismissed as superstition, on the argument that its anticipations (transmutation of metals, flying machines, travel to the Moon, life on other worlds) have since been confirmed by twentieth-century science while the humanist dismissals have been falsified"],
-    ["status_in_framework", "Foundational concept; the principal Sendy-derived scaffold for the corpus's cross-cultural integration"],
-    ["principal_corpus_treatment", "Sendy's *L'ère du Verseau* (1970), especially its *Le Sceau de Salomon et la Tradition de Platon* and *Les Sources de la Tradition* sections; *Ces dieux qui firent le ciel et la terre* (1969); *Les cahiers de cours de Moïse* (1963); extended by the corpus's integration of the Raëlian material and the *Hamlet's Mill* precessional reconstruction"],
+    ["type", "Term of Wheel of Heaven for a chain of handed-down knowledge"],
+    ["source_of_the_word", "Jean Sendy, La Tradition (books of 1969 and 1970)"],
+    ["hebrew_model", "Shalshelet ha-kabbalah, “chain of tradition”"],
+    ["main_passage", "The Book Which Tells the Truth 5:51–54"],
+    ["related_ideas", "Ancient theology; perennial philosophy; Guénon's Traditionalism"],
+    ["scholarly_view", "Many chains of transmission are later constructions; no common source is accepted"],
 ]
 +++
 
-**The Tradition** (French *la Tradition*; Hebrew שַׁלְשֶׁלֶת הַקַּבָּלָה,
-*shalshelet ha-Kabbalah*, "chain of Tradition") is, in the Wheel of Heaven
-framework, {% <claim type="speculative" id="woh-claim-0046"> %}the cross-cultural body of preserved knowledge — cosmic,
-astronomical, religious, and technical — handed down across millennia within a
-set of esoteric teaching lineages and, on the framework's reading, traceable to
-the instruction the [Elohim](../elohim/) gave humanity in the early post-flood
-ages.{% </claim> %} The concept is principally the work of [Jean Sendy](../jean-sendy/)
-(1910–1978), the French author who argued across his books from 1963 to 1972
-that the ancient and medieval traditions of the West — Egyptian priestly, Hebrew
-prophetic, Greek philosophical, Hermetic, Christian-scholastic — preserve
-accurate memory of contact with "sky-people," carried forward through specific
-priestly and pedagogical chains. The corpus inherits Sendy's Tradition and
-extends it, joining it to the later Raëlian material (Vorilhon's 1973–1975
-contact accounts), to the precessional reconstruction of *Hamlet's Mill*, and to
-comparative traditions Sendy engaged less systematically.
-
-The capital *T* is deliberate. **The Tradition** is not tradition in the ordinary
-sociological sense — the customs and practices a culture passes down — but a
-claim about a specific content: a preserved knowledge with datable origins (the
-post-flood ages, particularly [Taurus](../../timeline/age-of-taurus/) and
-[Aries](../../timeline/age-of-aries/) on the corpus's chronology), identifiable
-transmission lineages, and recoverable substance (precessional astronomy, the
-[plurality](../plurality-of-gods/) of the creators, the wider
-cosmic-civilizational picture). Sendy took the capitalization from the same
-convention the Hebrew sources use when they speak of *the* received tradition,
-and the corpus keeps it.
-
-## Etymology and naming
-
-The English *tradition* descends from Latin *traditio*, from *tradere* —
-*trans-* ("across") plus *dare* ("to give"), "to hand over." The word carries a
-spread of senses: a handing-over, a legal surrender, the body of teaching
-transmitted across generations, and, in late Latin, betrayal (the handing-over
-of someone to enemies). The Tradition works in the third sense — teaching handed
-across time — and marks it with the capital letter.
-
-The most developed vocabulary for this handing-over is Hebrew. *Kabbalah*
-(קַבָּלָה) means simply "reception," from the root ק־ב־ל, "to receive": that
-which is received from teacher to student. The phrase *shalshelet ha-Kabbalah*,
-"chain of Tradition," names the lineage itself, and its classic statement opens
-Pirkei Avot (Mishnah, c. 200 CE): "Moses received the Torah at Sinai and
-transmitted it to Joshua; Joshua to the Elders; the Elders to the Prophets; and
-the Prophets to the Men of the Great Assembly." The detailed treatment of the
-Jewish esoteric stream lives in the [Kabbalah](../kabbalah/) entry; here it
-stands as one instance of a wider pattern. Nearly every literate tradition names
-the same thing — Sanskrit *paramparā* ("succession," teacher to student), Greek
-*paradosis* ("handing over," used across Pythagorean philosophy and in Paul's
-letters), Arabic *isnād* and Sufi *silsila* ("chain"), Tibetan *rgyud*
-("continuum"), Chinese *daotong* ("lineage of the Way") — a convergence the
-framework reads as significant rather than incidental.
-
-## The Wheel of Heaven reading
-
-On the framework's reading The Tradition is not a diffuse spiritual inheritance
-but a definite body of knowledge that survived inside protected teaching
-lineages: the mathematics of [precession](../world-age/), the reading of the
-creators as a plurality rather than a single God, the picture of Earth as one
-site within a wider cosmic order, and a set of technical anticipations —
-transmutation, flight, travel to the Moon, life on other worlds — that Sendy
-pressed hardest. The knowledge originates, in this reading, in the instruction
-the exiled creators gave the human population that survived the
-[Flood](../great-flood/): a teaching begun before the Flood by the exiled
-[Lucifer](../lucifer/) faction — the creators who had sided with their creation
-and remained on Earth — and carried forward through the covenant lineages of the
-post-flood ages. This was the preservation-and-disclosure faction, and it is
-distinct from the abolitionist party led by [Satan](../satan/), which sought
-humanity's end rather than its schooling; the two held opposite positions, not
-one.
-
-Sendy located the transmission in specific chains: the Egyptian priesthood, the
-Hebrew prophetic-rabbinic-Kabbalistic line, the Pythagorean-Platonic
-philosophers, the Hermetic tradition, and the Christian medieval schools. His
-central argument for their unity is compact. In *Ces dieux qui firent le ciel et
-la terre* (1969) he set out four points: the priests of Egypt, the Jews, and the
-Christians all claimed to inherit a Tradition that came "from the sky"; the
-unbroken persistence of the Bull–Ram–Fish zodiacal symbolism shows that a single
-Tradition is at issue; the sky-knowledge the Egyptians credited to "gods," the
-Jews to "Elohim," and the Christians to "angels" names one reality under three
-vocabularies; and the concrete existence of those beings is the most rational
-explanation for the precise knowledge of the precession of the equinoxes that
-the shared symbolism preserves.
-
-Sendy framed the whole enterprise as a wager he called **medievalism**. He
-identified as a *médiéviste* against the Renaissance and Enlightenment
-"humanists" who had dismissed the medieval imagination — transmuting metals,
-building flying machines, reaching the Moon, populating other worlds — as
-superstition. The twentieth century, he argued, had confirmed the medievals and
-embarrassed the humanists: "Medievalists have always believed in the possibility
-of transmuting metals, making flying machines, and even going to the moon. They
-were positively ridiculous in the nineteenth century, when the absurdity of
-their wild notions was clearly demonstrated. Today, of course, being a
-medievalist, I feel more at ease than a humanist." His statement of the method
-is a single sentence: "This book is a reading of that Tradition in the light of
-today's scientific knowledge, and it will be either confirmed or invalidated by
-the knowledge and discoveries of tomorrow."
-
-Within the lineages Sendy read particular figures as carriers. Hermes
-Trismegistus is "the god who transmitted to humans the science of the gods," and
-his maxim — "what is above is like what is below" — states the cosmic
-correspondence the Tradition encodes. The Hebrew and Greek streams converge:
-what "the Hebrew Tradition teaches through linguistic symbolism, the Greek
-Tradition has always sought to express through mathematical symbolism," the two
-triangles of the Seal of Solomon (heaven pointing down, earth pointing up,
-interlaced) recalling the same promised alliance that Plato's number-series in
-the *Timaeus* encodes. And Sendy read his own century as the fulfilment of a
-prediction the Tradition carried: the entry into Aquarius as the end of the
-"times of secrecy," marked by the publication in Jerusalem of Kabbalistic texts
-that "were not to be published until the approach of the fulfillment of times"
-and by the convergence of modern science on what the Tradition had held.
-
-The corpus takes Sendy's Tradition as its principal interpretive scaffold and
-extends it. The Raëlian material postdates his major works — Vorilhon's first
-reported contact falls in December 1973 — and supplies detail Sendy lacked: the
-specificity of the Elohim as a biological civilization, the Aquarian-age embassy
-mission, the wider cosmic chain. To this the corpus adds the precessional
-reconstruction of *Hamlet's Mill* (Santillana and von Dechend, 1969) and
-comparative material from Mesopotamian, Vedic, Buddhist, Daoist, and
-Mesoamerican traditions that Sendy touched only lightly. The division of labour
-is worth stating plainly: the concept and its principal moves are Sendy's; the
-integration with the later canon and the wider comparative record is the
-corpus's own contribution, and is offered as such.
-
-## Comparative traditions
-
-The nearest neighbour to The Tradition is the **perennial philosophy**
-(*philosophia perennis*) — the idea, named by Agostino Steuco in 1540, revived by
-Aldous Huxley in 1945, and systematized by the perennialist school of René
-Guénon, Frithjof Schuon, Ananda Coomaraswamy, and Huston Smith, that a single
-wisdom underlies the world's religions. The proximity is real, and so is the
-difference. The perennialists locate the shared thing in a *transcendent unity of
-religions* — one metaphysical Absolute glimpsed through many symbolic forms — and
-their commitment is religious: the unity is a divine reality. The Tradition
-locates the shared thing in a *historical* memory — one episode of embodied
-contact, remembered many ways — and its commitment is materialist: the Elohim are
-biological beings, not a transcendent divinity. Both notice the same convergence
-across traditions; they explain it on different ground, and the framework does not
-collapse the two into one.
-
-The Tradition also overlaps the academic study of Western esotericism, where the
-work of Frances Yates on the Renaissance Hermetic tradition, and of Wouter
-Hanegraaff and Antoine Faivre on esotericism as a distinct and long-marginalized
-domain of European intellectual history, established that this material rewards
-serious study rather than dismissal. The framework shares that seriousness while
-making a stronger claim than any of these scholars would — that the content
-preserved is the memory of an actual event.
-
-Set beside the world's other transmission institutions, The Tradition is one
-entry in a crowded field. The Jewish *shalshelet ha-Kabbalah*, the Hindu
-*guru-shishya paramparā*, the Sufi *silsila*, the Buddhist lineage transmissions
-(the Zen line tracing itself back through the Indian patriarchs to the Buddha),
-the Daoist ordination lineages — each is a genuine, centuries-long apparatus for
-preserving knowledge across generations under conditions of restricted access.
-The framework reads them as parallel receptions of a shared content; it does not
-treat them as interchangeable, and their doctrinal and cultural differences are
-real and are kept.
-
-## Critical perspectives
-
-The mainstream explanation for the cross-cultural pattern needs no appeal to a
-single ancient event. Transmission lineages recur worldwide because the
-pedagogical impulse is universal, because human cognition throws up similar
-structures independently, and because cultures borrowed from one another across
-long histories of contact — the Mediterranean exchange, the Silk Road, the
-medieval transmission of Hermetic and Greek texts through the Islamic world. The
-framework does not dispute that any of these operated; independent development, a
-shared cognitive substrate, and diffusion plainly contribute to the record. What
-it adds is a further claim — that beneath the pattern lies a real transmitted
-content, the memory of actual contact — and that addition is where it parts from
-the scholarly consensus.
-
-The most careful academic engagement with Sendy himself is Stefano Bigliardi's
-"A Gentleman's Joyous Esotericism," which places him within the twentieth-century
-current that fed the ancient-astronaut genre while taking seriously his learning
-and his distinctive, playful tone. Bigliardi reconstructs the core of the
-Tradition thesis as Sendy stated it — Moses as "the custodian of an ancestral
-Tradition" with a historical element (the arrival of cosmonauts Sendy first
-called Theosites) and a prophetic one (humanity's later development), both keyed
-to the precession — and notes that Sendy's principal works of 1963–1972 developed
-the idea in parallel with, and in conceptual terms partly ahead of, Erich von
-Däniken's *Chariots of the Gods* (1968). The Tradition, in short, is a specific
-proposal with a real intellectual pedigree; the corpus presents it as a working
-hypothesis, grounded in Sendy and extended by the later canon, and labels the
-wider cross-cultural synthesis as the interpretive construction it is.
+The **Tradition** is a term used by Wheel of Heaven for knowledge that the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}, the creators of life on Earth in the Raëlian books, are held to have given to early peoples, and that lines of teachers then handed down.
+First among these lines is the {% <wiki slug="kabbalah"> %}Kabbalah{% </wiki> %}.
+The capitalized word comes from the French writer {% <wiki slug="jean-sendy"> %}Jean Sendy{% </wiki> %} (1910–1978), who called *la Tradition* a chain of teaching left by visitors from the sky.
+The Raëlian books speak of “traces of the truth” in many scriptures and give them no common name.
 
-## See also
+Many religions trace their teaching through a chain of teachers to a first revelation.
+Since the fifteenth century some European thinkers have gone further and supposed one ancient wisdom behind them all.
+Historians regard many of these chains as later constructions that lent authority to a school, and they do not accept a single source.
 
-- [Wheel of Heaven](../wheel-of-heaven/)
-- [Jean Sendy](../jean-sendy/)
-- [Religion](../religion/)
-- [Kabbalah](../kabbalah/)
-- [Hebrew Bible](../hebrew-bible/)
-- [Plurality of Gods](../plurality-of-gods/)
-- [World Age](../world-age/)
-- [Zodiac](../zodiac/)
-- [Doubled Signature](../doubled-signature/)
-- [Cosmic Chain](../cosmic-chain/)
-- [Cosmic Competition](../cosmic-competition/)
-- [Elohim](../elohim/)
-- [Yahweh](../yahweh/)
-- [Prophet](../prophet/)
-- [Apocalypse](../apocalypse/)
-- [Star of David](../star-of-david/)
-- [Hamlet's Mill](../hamlets-mill/)
-- [Mauro Biglino](../mauro-biglino/)
-- [Paul Anthony Wallis](../paul-wallis/)
+## Name
 
-## References
+English “tradition” comes from the Latin *traditio*, from *tradere*, “to hand over”.
+It can mean a custom, or a teaching that is handed down.{{ <cite id="1" text="[1]" title="Sedgwick, Traditionalism, pp. 22–23" /> }}
+Sendy wrote it with a capital letter and explained it by a Hebrew phrase:
 
-### Sendy's principal works
+> “The Tradition is a chain, the *chelchalet a kabala* of the Kabbalists, which has often been broken, then patched up.”
+> (*Nous autres, gens du Moyen Âge*, 1969){{ <cite id="nous-autres-gens-du-moyen-ge" text="[2]" title="Sendy, Nous autres, gens du Moyen Âge, 'Les inventeurs'" /> }}
 
-Sendy, Jean. *Les cahiers de cours de Moïse*. Julliard, 1963. The first major Sendy articulation of the Tradition framework.
+The phrase is *shalshelet ha-kabbalah* in the usual spelling.
+In 1970 Sendy quoted Alexandre Safran (1910–2006), the chief rabbi of Geneva, who called it the current name of the Kabbalah.{{ <cite id="sendy-ere-du-verseau" text="[3]" title="Sendy, L'Ère du Verseau, chapter 17" /> }}
 
-Sendy, Jean. *Les dieux nous sont nés*. Grasset, 1966.
+## Chains of transmission
 
-Sendy, Jean. *La Lune, clé de la Bible*. Julliard, 1968.
+### Judaism
 
-Sendy, Jean. *Ces dieux qui firent le ciel et la terre*. Robert Laffont, 1969. The principal mature Sendy articulation, with the four-point Tradition argument.
+The oldest example close to the idea is Jewish.
+In the Astronomical Book of {% <wiki slug="book-of-enoch"> %}1 Enoch{% </wiki> %}, known from a manuscript of about 200 BCE, the angel Uriel shows {% <wiki slug="enoch"> %}Enoch{% </wiki> %} the courses of the sun and moon, and Enoch leaves the books to his son:
 
-Sendy, Jean. *L'ère du Verseau*. Robert Laffont, 1970. The principal Aquarian-age Sendy articulation, with the *Le Sceau de Salomon et la Tradition de Platon* and *Les Sources de la Tradition* sections.
+> “Keep, my son Methuselah, the books of your father's hand, so that you may give them to the generation of eternity.”
+> ({% <libref book="book-of-enoch-woh" chapter={82} verse={1}> %}1 Enoch 82:1{% </libref> %}){{ <cite id="4" text="[4]" title="1 Enoch 82:1–2" /> }}
 
-Sendy, Jean. *Nous autres, gens du Moyen Âge*. Various editions.
+In the {% <wiki slug="book-of-jubilees"> %}Book of Jubilees{% </wiki> %} (second century BCE) Noah's books pass to Shem ({% <libref book="jubilees-woh" chapter={10} verse={14}> %}10:14{% </libref> %}), and {% <wiki slug="abraham"> %}Abraham{% </wiki> %} copies “the books of his fathers” ({% <libref book="jubilees-woh" chapter={12} verse={27}> %}12:27{% </libref> %}).{{ <cite id="4" text="[4]" title="Jubilees 10:14; 12:27" /> }}
 
-### Bigliardi's Sendy scholarship
+The tractate Avot of the Mishnah (about 200 CE; some scholars date Avot later) opens with a chain of teachers: “Moses received the Torah from Sinai and passed it on to Joshua, and Joshua to the elders, and the elders to the prophets”.
+Amram Tropper, a historian of rabbinic Judaism, compares it with the lists of successive heads in Greek schools of philosophy.
+Tropper calls it “a rhetorical construct designed to demonstrate the continuity of a school”.{{ <cite id="5" text="[5]" title="Tropper, 'Avot'" /> }}
 
-Bigliardi, Stefano. "A Gentleman's Joyous Esotericism: Jean Sendy's 'Religion of Cosmonauts'." Various scholarly publications.
+Many Kabbalists held that their teaching had been revealed to Adam or to Moses.
+Gershom Scholem (1897–1982), the founder of the modern study of the Kabbalah, judged several of their genealogies to be “lacking in any historical value”.{{ <cite id="6" text="[6]" title="Scholem, 'Kabbalah', General Notes" /> }}
 
-### Raëlian sources
+### Islam
 
-Vorilhon, Claude (Raël). *Message from the Designers*. Tagman Press, 2005.
+A report of the words or deeds of {% <wiki slug="muhammad"> %}Muhammad{% </wiki> %}, a hadith, is introduced by its *isnad*, the list of those who passed it on.
+Muslim scholars examined these lists and graded the reports from sound to forged.
+Most Sunni scholars hold that the history of the reports can be recovered in this way.
+Western skeptics, following Ignaz Goldziher (1890) and Joseph Schacht (1950), regard the lists as largely fabricated.
+Harald Motzki, a historian of early Islam, took a middle position: by comparing lists and texts, some collections can be shown to rest on real sources of the first half of the eighth century.{{ <cite id="7" text="[7]" title="Motzki, 'Hadith'" /> }}
 
-### Hamlet's Mill tradition
+### India and China
 
-de Santillana, Giorgio, and Hertha von Dechend. *Hamlet's Mill: An Essay on Myth and the Frame of Time*. Gambit, 1969.
+In the *Bhagavad Gita*, a Sanskrit poem dated between about 400 BCE and 400 CE,{{ <cite id="9" text="[9]" title="Bhagavad Gita, on the date" /> }} Krishna says that he taught his doctrine to the sun god, from whom it came to the first kings.
+“Then, with years, / The truth grew dim and perished”, and he teaches it again.{{ <cite id="8" text="[8]" title="The Song Celestial, chapter 4" /> }}
 
-### Perennialist / traditionalist tradition
+Chan Buddhism, the Chinese school known in Japan as Zen, traces its teaching to the {% <wiki slug="buddha"> %}Buddha{% </wiki> %} and counts Bodhidharma, who is said to have brought it to China, as its twenty-eighth holder.
+The account was well established by the tenth century.
+Present-day scholars count it among the “inventions of tradition”.{{ <cite id="10" text="[10]" title="Hershock, 'Chan Buddhism'" /> }}
 
-Guénon, René. *La Crise du Monde Moderne*. Bossard, 1927; subsequent editions.
+## One ancient wisdom
 
-Guénon, René. *Le Règne de la Quantité et les Signes des Temps*. Gallimard, 1945.
+The thought that a people might preserve what others have lost is found in Plato.
+In the *Timaeus* (about 360 BCE) an Egyptian priest tells the Athenian Solon that floods and fires destroy the memory of nations, while in Egypt the records are “preserved in our temples”.{{ <cite id="11" text="[11]" title="Timaeus 22b–23c" /> }}
 
-Guénon, René. *Symbolisme de la Croix*. Véga, 1931.
+The Florentine priest and philosopher Marsilio Ficino (1433–1499) joined several peoples in one line.
+His “ancient theology” ran from Hermes Trismegistus, a legendary Egyptian sage, through Orpheus and Pythagoras to Plato.
+The Italian scholar Agostino Steuco named the idea “perennial philosophy” in the sixteenth century.
+Early in the seventeenth, the classical scholar Isaac Casaubon showed that the {% <libref book="corpus-hermeticum"> %}writings of Hermes{% </libref> %}, now placed in late antiquity, could not be so old.{{ <cite id="12" text="[12]" title="Celenza, 'Marsilio Ficino'" /> }}
+Mark Sedgwick, a historian at Aarhus University, writes of Ficino's chain that it “makes no historical sense in terms of current knowledge”.{{ <cite id="1" text="[1]" title="Sedgwick, Traditionalism, p. 28" /> }}
 
-Schuon, Frithjof. *The Transcendent Unity of Religions*. Trans. Peter Townsend. Quest Books, 1984 [originally 1948].
+In the twentieth century the word “tradition” itself became the name of such a wisdom.
+The French writer René Guénon (1886–1951) taught in *La Crise du monde moderne* (1927) that a “non-human” wisdom, “prior to all the ages”, can never be lost, though it is hidden more and more in the present dark age.{{ <cite id="13" text="[13]" title="Guénon, La Crise du monde moderne, chapter 1" /> }}
+Guénon's followers, the Traditionalists, reject the modern world and insist on initiation.
+The English novelist Aldous Huxley, whose *The Perennial Philosophy* appeared in 1945, shared neither concern.{{ <cite id="14" text="[14]" title="Sedgwick, 'René Guénon and Traditionalism'" /> }}
 
-Schuon, Frithjof. *Logique et Transcendance*. Editions Traditionnelles, 1970.
+## Jean Sendy
 
-Coomaraswamy, Ananda K. *The Transformation of Nature in Art*. Harvard University Press, 1934.
+Sendy gave the chain a beginning in time.
+In *Ces dieux qui firent le ciel et la terre* (1969) he argued that Egyptian, Jewish and Christian priests alike called themselves heirs of a teaching “come ‘from heaven’”, and that the zodiac kept the same signs.
+The best explanation of the early knowledge of {% <wiki slug="precession"> %}precession{% </wiki> %} that he saw in the zodiac was that the “gods”, “Elohim” and “angels” were real beings.{{ <cite id="sendy-ces-dieux" text="[15]" title="Sendy, Ces dieux qui firent le ciel et la terre, chapter 20" /> }}
 
-Coomaraswamy, Ananda K. *Hinduism and Buddhism*. Philosophical Library, 1943.
+In *L'Ère du Verseau* (1970) he held that other peoples' traditions had been changed by poets, while the Hebrew one was kept to the letter.
+Safran explained its origin by revelation, and Giorgio de Santillana, coauthor of {% <wiki slug="hamlets-mill"> %}*Hamlet's Mill*{% </wiki> %}, by human genius; Sendy explained it by fellow beings “come from the sky and far ahead of them”.
+He offered a test: if the “bow of the alliance”, a sign that he expected the visitors to have left on the Moon, were not found there, “the proof will be given that I have misinterpreted the Tradition”.{{ <cite id="sendy-ere-du-verseau" text="[3]" title="Sendy, L'Ère du Verseau, chapter 17" /> }}
 
-Smith, Huston. *The World's Religions: Our Great Wisdom Traditions*. HarperOne, 1991 [originally *The Religions of Man*, 1958].
+Stefano Bigliardi, a scholar of religion and science, notes that Sendy's last book, of 1975, does not directly discuss that the Moon landings had brought no such proof.
+Some other writers with Traditionalist ideas turned to the extreme right, Bigliardi adds, while Sendy condemned Nazism, Communism and capitalism alike.{{ <cite id="a-gentlemans-joyous-esotericism" text="[16]" title="Bigliardi, A Gentleman's Joyous Esotericism" /> }}
 
-Huxley, Aldous. *The Perennial Philosophy*. Harper & Brothers, 1945.
+## In the Raëlian books
 
-Steuco, Agostino. *De Perenni Philosophia*. Lyon, 1540.
+In the first Message, the words that {% <wiki slug="rael"> %}Raël{% </wiki> %} says were dictated to him in December 1973, the Bible holds “traces of the truth”, “somewhat distorted by the copyists” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={2}> %}2:2{% </libref> %}).
+Its purpose is “that the trace of their work and of their presence be kept” until the creators return ({% <libref book="the-book-which-tells-the-truth" chapter={4} verse={93}> %}4:93{% </libref> %}).
+The Kabbalah is “the book closest to the truth”, and “almost all the religious books” allude to the creators, among them those of the Andes, the Himalayas, Greece, Buddhism, Islam and the Mormons ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={54}> %}5:54{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[17]" title="The Book Which Tells the Truth 2:2; 4:93; 5:54" /> }}
+In Raël's later account the Elohim chose people to found religions “designed to keep traces of their work on Earth” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={29}> %}2:29{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[19]" title="Let's Welcome the Extraterrestrials 2:29" /> }}
 
-### Hermetic-tradition scholarship
+The books show no reverence for tradition as such.
+The Message of 1975 calls distant ancestors people who “only knew how to transmit, from generation to generation, very few worthwhile things” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={28}> %}2:28{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[18]" title="Extraterrestrials Took Me to Their Planet 2:28" /> }}
 
-Yates, Frances A. *Giordano Bruno and the Hermetic Tradition*. University of Chicago Press, 1964.
+## Criticism
 
-Yates, Frances A. *The Art of Memory*. University of Chicago Press, 1966.
-
-Yates, Frances A. *The Rosicrucian Enlightenment*. Routledge & Kegan Paul, 1972.
-
-Yates, Frances A. *The Occult Philosophy in the Elizabethan Age*. Routledge & Kegan Paul, 1979.
-
-Hanegraaff, Wouter J. *New Age Religion and Western Culture: Esotericism in the Mirror of Secular Thought*. Brill, 1996.
-
-Hanegraaff, Wouter J. *Esotericism and the Academy: Rejected Knowledge in Western Culture*. Cambridge University Press, 2012.
-
-Faivre, Antoine. *Access to Western Esotericism*. SUNY Press, 1994.
-
-Faivre, Antoine, and Jacob Needleman, eds. *Modern Esoteric Spirituality*. Crossroad, 1992.
-
-### Western Esotericism academic field
-
-Hanegraaff, Wouter J., et al., eds. *Dictionary of Gnosis and Western Esotericism*. 2 vols. Brill, 2005.
-
-Versluis, Arthur. *Magic and Mysticism: An Introduction to Western Esotericism*. Rowman & Littlefield, 2007.
-
-Goodrick-Clarke, Nicholas. *The Western Esoteric Traditions: A Historical Introduction*. Oxford University Press, 2008.
-
-### Hermetic primary sources
-
-Copenhaver, Brian P., trans. *Hermetica: The Greek Corpus Hermeticum and the Latin Asclepius*. Cambridge University Press, 1992.
-
-Hermes Trismegistus. *Tabula Smaragdina (Emerald Tablet)*. Various medieval Latin and Arabic versions.
-
-### Pythagorean-Platonic primary sources
-
-Plato. *Timaeus*. Trans. Donald J. Zeyl. In *Plato: Complete Works*, ed. John M. Cooper. Hackett, 1997.
-
-Plato. *Republic*. Trans. G. M. A. Grube and C. D. C. Reeve. In *Plato: Complete Works*, ed. John M. Cooper. Hackett, 1997.
-
-Plotinus. *The Enneads*. Trans. Stephen MacKenna. Penguin Classics, 1991.
-
-### Hebrew chain of Tradition sources
-
-*Pirkei Avot*. Various translations and editions.
-
-Mishnah Avot 1:1. Various translations.
-
-Safran, Alexandre. *La Cabale*. Payot, 1960.
-
-### Vedic / Hindu sources
-
-Olivelle, Patrick, trans. *The Early Upaniṣads: Annotated Text and Translation*. Oxford University Press, 1998.
-
-Doniger, Wendy, trans. *The Rig Veda: An Anthology*. Penguin Classics, 1981.
-
-### Buddhist transmission sources
-
-Faure, Bernard. *The Will to Orthodoxy: A Critical Genealogy of Northern Chan Buddhism*. Stanford University Press, 1997.
-
-McRae, John R. *Seeing Through Zen: Encounter, Transformation, and Genealogy in Chinese Chan Buddhism*. University of California Press, 2003.
-
-### Sufi silsila sources
-
-Ernst, Carl W. *Sufism: An Introduction to the Mystical Tradition of Islam*. Shambhala, 1997.
-
-### Alternative-history sources
-
-Hancock, Graham. *Magicians of the Gods*. St. Martin's Press, 2015.
-
-West, John Anthony. *Serpent in the Sky: The High Wisdom of Ancient Egypt*. Julian Press, 1979.
-
-### Web resources
-
-"Tradition." *Wikipedia*. <https://en.wikipedia.org/wiki/Tradition>
-
-"Perennial philosophy." *Wikipedia*. <https://en.wikipedia.org/wiki/Perennial_philosophy>
-
-"Western esotericism." *Wikipedia*. <https://en.wikipedia.org/wiki/Western_esotericism>
-
-"Hermes Trismegistus." *Wikipedia*. <https://en.wikipedia.org/wiki/Hermes_Trismegistus>
+One objection concerns the common source.
+In the study of mysticism, contextualists such as the philosopher Steven Katz (1978) hold that every teaching must be understood from the culture and period of its teacher, against the view that all share one hidden doctrine.{{ <cite id="20" text="[20]" title="Jones and Gellman, 'Mysticism', sections 6–7" /> }}
+*Hamlet's Mill* (1969) traced ancient star lore to one origin in the Near East of the late Neolithic.{{ <cite id="hamlets-mill" text="[21]" title="Hamlet's Mill, p. 3" /> }}
+The anthropologist Edmund Leach answered in 1970 that “a single archaic system” across most of the civilized world “is pure fantasy”.{{ <cite id="bedtime-story-the-new-york-review-of-books-february-12-1970-the-anthropologist-s" text="[22]" title="Leach, 'Bedtime Story'" /> }}
+Santillana replied that Leach was “in no way equipped to review” the book.{{ <cite id="23" text="[23]" title="Santillana, 'Credentials'" /> }}
+
+Another concerns the age of the idea itself.
+The anthropologist Wiktor Stoczkowski (1999) derives the {% <wiki slug="ancient-astronaut-hypothesis"> %}belief in ancient visitors from space{% </wiki> %} mainly from Theosophy, the movement founded in New York in 1875.
+Helena Blavatsky, one of its founders, wrote of a book dictated to the first humans by divine beings.{{ <cite id="24" text="[24]" title="Campion-Vincent, review of Stoczkowski, pp. 190–192" /> }}
+
+A third difficulty lies in Sendy's own words.
+A chain that “has often been broken, then patched up” is hard to test, since any gap or contradiction can be put down to the damage.{{ <cite id="nous-autres-gens-du-moyen-ge" text="[2]" title="Sendy, Nous autres, gens du Moyen Âge, 'Les inventeurs'" /> }}
+
+## In Wheel of Heaven
+
+Wheel of Heaven takes the name from Sendy and the ranking of the Kabbalah from the first Message.
+{% <claim type="speculative" id="woh-claim-0046"> %}The lines of teaching, the Kabbalah above all, carry knowledge that began as instruction by the Elohim, worn and recast on the way{% </claim> %}.
+The books name single witnesses, scripture by scripture; the one chain that joins them is the site's inference.
+
+Two strands are followed.
+One is religious: the memory of makers in bodily form, as in the {% <wiki slug="shiur-qomah"> %}*Shi'ur Qomah*{% </wiki> %}.
+The other is astronomical: the zodiac and the precession of the equinoxes, which the site reads as encoded in myth.
+The timeline conjectures that the twelvefold zodiac was drawn in the Age of Libra, and that its Babylonian form belongs to “the last stage of a transmission”.
+
+The idea resembles the perennial philosophy and differs from it in one point.
+Its beginning is placed in history, with a particular people of makers, where Guénon spoke of a timeless wisdom.
+Each lineage keeps its own account of itself, and the site does not take over its metaphysics.
