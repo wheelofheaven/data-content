@@ -1,374 +1,198 @@
 +++
 title = "Elohim Home Planet"
 slug = "elohim-home-planet"
-description = "The Elohim Home Planet is, in the Wheel of Heaven framework, the extrasolar world the Elohim come from — the planet Claude Vorilhon reports being taken to in 1975 and describes in the Raëlian source material as mild, lush, and azure-sea'd, beneath a star larger than the Sun. The source places it roughly one light-year from Earth, gives it about seven billion inhabitants across seven provinces speaking a language close to ancient Hebrew, and seats there the Council of the Eternals — some 700 immortal Elohim under Yahweh, alongside about 8,400 resurrected humans. This entry gathers what the canon says about the planet, the framework's reading of its biblical and Kabbalistic traces, and the scientific context of exoplanet and habitability research."
+description = "The Elohim home planet is the world of the Elohim in the Raëlian books: its distance, its people, the planet of the eternals, and what astronomy says."
 template = "wiki-page.html"
 toc = true
 aliases = ["/wiki/planet-of-the-eternals/"]
 
 [extra]
-core_claim_ids = ["woh-claim-0001"]
-core_versions = { woh-claim-0001 = "1.0.0" }
-image = "https://assets.wheelofheaven.world/images/wiki/elohim-home-planet-v1.webp"
-image_avif = "https://assets.wheelofheaven.world/images/wiki/elohim-home-planet-v1.avif"
-image_alt = "A tranquil extrasolar coastline — lush exotic vegetation and azure seas beneath a large, low sun."
-image_caption = "The Elohim home world as the source describes it: mild, lush, azure-sea'd, beneath a larger star."
-editorial_pass = "2026-07"
 category = "Elohim"
 entry_type = "place"
 claim_type = "framework"
-alternative_names = ["the home planet", "the planet of the Elohim", "the planet of the creators", "the Planet of the Eternals"]
-timeline = ["age-of-capricorn", "age-of-aquarius"]
+core_claim_ids = ["woh-claim-0001"]
+core_versions = { woh-claim-0001 = "1.0.0" }
+editorial_pass = "2026-12"
+timeline = ["capricorn", "aquarius"]
+image = "https://assets.wheelofheaven.world/images/wiki/elohim-home-planet-v1.webp"
+image_avif = "https://assets.wheelofheaven.world/images/wiki/elohim-home-planet-v1.avif"
+image_alt = "AI-generated illustration of a quiet sea coast with dense vegetation under a large, low sun."
+image_caption = "AI-generated illustration of the landscape that Raël describes in his second book."
+summary = "The Elohim home planet is the world of the Elohim, the people who made life on Earth according to the Raëlian books. The first book gives its distance as a little less than a light-year and its population as seven billion. The second describes a “planet of the eternals”, and the books leave open whether the two are one world."
+alternative_names = ["Planet of the Elohim", "Planet of the creators", "Planet of the Eternals"]
 see_also = [
-    { title = "Council of the Eternals", path = "wiki/council-of-the-eternals", description = "The governing body seated on the home planet in the source description." },
-    { title = "Yahweh", path = "wiki/yahweh", description = "President of the Eternals and first immortal of the home world." },
-    { title = "Ancient Astronaut Hypothesis", path = "wiki/ancient-astronaut-hypothesis", description = "The broader framework in which an extrasolar creator homeworld is situated." },
-    { title = "Kabbalah", path = "wiki/kabbalah", description = "The tradition from which the parasang distance-measurements of the home world derive." },
-    { title = "Cosmic Chain", path = "wiki/cosmic-chain", description = "The nested creator-created lineage in which the home planet is one link." },
-    { title = "Forerunners", path = "wiki/forerunners", description = "The prior civilization that seeded the Elohim line preceding the home world." },
-    { title = "Six Mornings, Six Years", path = "articles/six-mornings-six-years", description = "Establishes from the itinerary that the 1975 voyage never reaches this world." },
-    { title = "The Jubilee and the Machine", path = "articles/the-jubilee-and-the-machine", description = "The moneyless home world and the planet of the eternals read as the working model the terrestrial program copies." }
+    { title = "Elohim", path = "/wiki/elohim/", description = "The Hebrew word, plural in form, that the Raëlian books use for the people of this planet." },
+    { title = "Council of the Eternals", path = "/wiki/council-of-the-eternals/", description = "The governing council described in the Raëlian books." },
+    { title = "Yahweh", path = "/wiki/yahweh/", description = "The name of the God of Israel, and of the council's president in the Raëlian books." },
+    { title = "Shi'ur Qomah", path = "/wiki/shiur-qomah/", description = "The Jewish mystical text on the measures of the divine body." },
+    { title = "Kabbalah", path = "/wiki/kabbalah/", description = "The Jewish mystical tradition that the first Raëlian book names as its source for two figures." },
+    { title = "Six Mornings, Six Years", path = "/articles/six-mornings-six-years/", description = "An essay on the settings of the three Raëlian books, which treats the two planets as distinct." },
+    { title = "The Book Closest to the Truth", path = "/articles/the-book-closest-to-the-truth/", description = "An essay on the two figures and where they were in print before 1973." },
+    { title = "Age of Capricorn", path = "/timeline/age-of-capricorn/", description = "The timeline chapter that describes the home planet." },
+]
+references = [
+    { id = "the-book-which-tells-the-truth", locator = "1:49–61; 2:2; 2:25; 3:42; 4:27; 5:51–57; 7:13–45; 7:54; 7:66–68", note = "First published in French in 1974. Quoted from the English text in the Wheel of Heaven library; every passage cited belongs to the dictated message." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "2:43–58; 2:99; 2:132; 3:193; 3:214–216", note = "First published in French in 1975. Chapter 2 reports the words of Yahweh within Raël's narration; Raël presents chapter 3, The Keys, as dictated." },
+    { id = "lets-welcome-the-extraterrestrials", locator = "1:2–12; 1:26–27; 2:128; 2:147; 2:222–228; 4:120–121", note = "First published in French in 1979. Chapter 1 is Raël's own commentary, the passages of chapter 2 belong to Yahweh's message, and chapter 4 is an essay by Marcel Terrusse." },
+    { title = "International Raëlian Movement, in Critical Dictionary of Apocalyptic and Millenarian Movements", author = "Robert Pearson Flaherty", date = "2021", url = "https://www.cdamm.org/articles/international-raelian-movement", note = "Read directly." },
+    { id = "aliens-adored", locator = "pp. 18–19, 38, 61, 86–87 and note 4 to chapter 2", note = "Read directly. The main academic monograph on the movement." },
+    { title = "Imagine the Universe: The Nearest Neighbor Star", author = "NASA Goddard Space Flight Center", url = "https://imagine.gsfc.nasa.gov/features/cosmic/nearest_star_info.html", note = "Read directly. Used for the limit that special relativity sets on travel." },
+    { id = "shi-ur-komah-in-encyclopaedia-judaica", url = "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/shiur-komah", note = "Read directly in the online reprint." },
+    { title = "Measure of the Divine Body (Shi'ur komah), translated by Martin Samuel Cohen, in The Posen Library of Jewish Culture and Civilization, vol. 3", author = "Arnold E. Franklin (ed.)", date = "2026", url = "https://www.posenlibrary.com/node/12761", note = "Read directly. Extracts from Cohen's translation of 1985 of the manuscript Oxford 1791, with an introduction." },
+    { id = "bacher-blau-shiur-komah-jewish-encyclopedia", url = "https://www.jewishencyclopedia.com/articles/13595-shi-ur-komah", note = "Read directly." },
+    { id = "histories-v-52-54-the-parasang-reckoned-at-thirty-stades-5-5-6-km", locator = "5.53", url = "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0126%3Abook%3D5%3Achapter%3D53", note = "Read in A. D. Godley's translation of 1920, which calls the Greek stadia furlongs." },
+    { title = "Astronomy 2e", author = "Andrew Fraknoi, David Morrison and Sidney Wolff", date = "2022", locator = "sections 5.1 and 19.2; appendix I", url = "https://openstax.org/books/astronomy-2e/pages/i-the-nearest-stars-brown-dwarfs-and-white-dwarfs", note = "Read directly. A university textbook in open access." },
+    { id = "nasa-exoplanet-archive", locator = "Proxima Centauri system: 1.30 parsecs", url = "https://exoplanetarchive.ipac.caltech.edu/overview/Proxima%20Cen", note = "Read directly in December 2026." },
+    { id = "is-god-a-space-alien-the-cosmology-of-the-ra-lian-church", locator = "Culture and Cosmos 4/1 (2000), p. 47", note = "Read directly in the journal's online text." },
+    { id = "book-of-abraham", locator = "Abraham 3:9", note = "Published in 1842. Quoted from the text in the Wheel of Heaven library." },
+    { title = "Zecharia Sitchin and The Earth Chronicles, The Skeptic's Dictionary", author = "Robert Todd Carroll", date = "2015", url = "https://skepdic.com/sitchin.html", note = "Read directly. A critical summary." },
+    { title = "Song of Songs, in Encyclopaedia Judaica", author = "Keith N. Schoville and S. David Sperling", url = "https://www.encyclopedia.com/philosophy-and-religion/bible/old-testament/song-songs", note = "Read directly in the online reprint, for the date of the book." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Extrasolar planet; political and civilizational center of the Elohim, the civilization the framework reads as having engineered terrestrial life"],
-    ["principal_source", "Claude Vorilhon, *Message from the Designers* (Tagman Press, 2005), consolidating *Le Livre qui dit la vérité* (1974), *Les Extra-Terrestres m'ont emmené sur leur planète* (1975), and *Accueillir les Extra-Terrestres* (1979)"],
-    ["location_from_home_star", "236,000 parasangs (~70.8 billion km, ~474 AU); the home star is described as much larger than the Sun"],
-    ["location_from_earth", "30,000,000 parasangs (~9 trillion km, roughly one light-year) — a figure that conflicts with known stellar distances, which the source addresses by deliberate obfuscation and a variable-lightspeed cosmology"],
-    ["parasang_unit", "A unit the source redefines as the distance light travels in one second (~300,000 km); the word is borrowed from an ancient Persian measure of road distance"],
-    ["environment", "Mild temperature; lush vegetation and exotic flora; azure seas; a landscape the source describes as paradisal"],
-    ["civilization", "~7 billion inhabitants; seven provinces; an official language close to ancient Hebrew"],
-    ["council_of_eternals", "~700 Elohim members plus ~8,400 resurrected humans, presided by Yahweh (the first individual cloned and memory-transferred, ~25,000 years ago)"],
-    ["economy", "Post-scarcity; atomic energy; biological robots performing manual labor; intellectual and creative work as the main human pursuit"],
-    ["travel_technology", "Atom-based propulsion at seven times lightspeed; the journey to Earth took about two months at the time of contact (1973–75), and far less by 1975"],
-    ["relationship_to_planet_of_eternals", "The source allows two readings: the home planet IS the Planet of the Eternals (single-planet), or the Planet of the Eternals is a second, smaller world in the same system (two-planet). The framework treats both as compatible with the source."],
-    ["distinguished_from", "The intergalactic ship stationed near Earth (nine crew: seven provincial representatives plus two vessel officers); the Elohim's Earth-based installations (Andean, Himalayan, Greek, and others); the Mormon Kolob, which the corpus does not identify with the Elohim's star"],
-    ["status_in_framework", "The principal extraterrestrial location in the framework: the seat of the Council of the Eternals and the home of the resurrected prophets, and the political center of the civilization that runs the Earth project"],
+    ["type", "Planet of the Elohim in the Raëlian books"],
+    ["first_described", "*The Book Which Tells the Truth* (1974), chapters 1, 5 and 7"],
+    ["distance_from_earth", "“A little less than a light-year” (5:52)"],
+    ["distance_from_its_star", "About 70.8 billion kilometers (5:53)"],
+    ["inhabitants", "About seven billion, in seven provinces"],
+    ["planet_of_the_eternals", "Home of 700 eternals and 8,400 people from the Earth in the second book; one world or two is left open"],
+    ["location", "Withheld, so that the planet is not disturbed (1:49; 5:57)"],
 ]
 +++
 
-**The Elohim Home Planet** is, in the Wheel of Heaven framework, the extrasolar
-world the [Elohim](../elohim/) come from — the planet **Claude Vorilhon**
-reports being taken to in 1975, and the seat of the
-[Council of the Eternals](../council-of-the-eternals/) that governs their
-civilization. It is described across the three Raëlian source books consolidated
-as *Message from the Designers*: a world roughly one light-year from Earth, mild
-and lush and ringed by azure seas, home to some seven billion people whose
-official language is close to ancient Hebrew, and organized as a post-scarcity
-civilization far in advance of Earth's. {% <claim type="framework" id="woh-claim-0001"> %}The corpus reads it as the political and
-civilizational center of the makers who, on its account, engineered terrestrial
-life{% </claim> %} — the place the [Yahweh](../yahweh/)-led Council directs the long Earth
-project from, and the home the resurrected prophets are said to inhabit. (This
-entry also covers what the source calls the *Planet of the Eternals*, treated
-below as a reading of the same material.)
-
-## What the source describes
-
-The account of the home planet comes principally from Vorilhon's second book,
-*Les Extra-Terrestres m'ont emmené sur leur planète* (1975), the record of a
-reported visit, together with the exposition Yahweh gives across the three
-volumes.
-
-### Location and the parasang
-
-The source fixes the planet's position with two numbers, both lifted from the
-[Kabbalah](../kabbalah/) and both stated in a unit it calls the *parasang*.
-Etymologically the parasang is an ancient Persian measure of road distance —
-three to four miles, about an hour's march — but the source redefines it as the
-distance light travels in one second, roughly 300,000 kilometers, on the analogy
-of modern astronomy's *parsec*:
-
-> *"It is written that the 'height of the creator' is 236,000 'parasangs', and
-> that 'the height of his heels' is 30,000,000 'parasangs'. The parasang is a
-> unit of measurement just like the parsec, which stands for the distance that
-> light can travel in one second, which is about 300,000 kilometers."*
-
-On this reading the "height of the creator," 236,000 parasangs (~70.8 billion km,
-about 474 AU), is the planet's distance from its star; and the "height of his
-heels," 30,000,000 parasangs (~9 trillion km), is its distance from Earth — just
-under one light-year. The great orbital distance does not leave the planet frozen
-because its star is, in the source's words, "a very big star": a more luminous
-star pushes its habitable zone outward. Whether any real star fits the figures is
-a separate question, taken up under *Scientific context* below.
-
-### Environment
-
-Vorilhon's account of arriving on the planet describes a temperate, cultivated
-world:
-
-> *"The temperature was very mild, and the air was perfumed with countless scents
-> of exotic flowers. We walked towards the top of a hill, and a marvelous
-> panorama began to appear. Innumerable small streams wound through the lush
-> vegetation, and far off an azure sea sparkled in the sun."*
-
-Streams, dense vegetation, open sea, and a mild climate give the description the
-character of a paradise — an Earth-like or richer biosphere, shaped by its
-inhabitants, who can "live in different cities with multiple architectural styles
-... that we can modify at will."
-
-### The civilization
-
-The planet holds roughly seven billion people — close to Earth's own population —
-kept stable by a two-child limit, and organized into seven provinces. Its
-official language, Yahweh tells Vorilhon, "closely resembles ancient Hebrew,"
-which the framework reads as no coincidence: on the corpus's account the Hebrew
-of the Bible descends from the makers' own tongue rather than the reverse.
-
-Manual work is done by biological robots — engineered, obedient organisms — and
-powered by a highly developed atomic energy that the source says need not use
-uranium. With production automated, the economy is post-scarcity: no money, no
-property, "everyone can have everything," and most work is intellectual or
-artistic and undertaken by choice. The ordinary lifespan is about ten times a
-human's — some seven hundred years — extended by "a small surgical adjustment"
-the source identifies with the biblical tree of life. The corpus reads this
-civilization as the working model behind its vision of Earth's own Golden Age
-(see [Forerunners](../forerunners/)).
-
-At the planet's political center sits the Council of the Eternals: about 700
-senior Elohim who have undergone the cloning-and-memory-transfer process that
-grants practical immortality, presided over by Yahweh — the first person on whom
-that process succeeded, some 25,000 years ago. Living alongside them are about
-8,400 humans resurrected from Earth, among them the figures remembered as
-prophets. The full treatment of that body belongs to the
-[Council of the Eternals](../council-of-the-eternals/) entry.
-
-### Reaching Earth
-
-The distance would be prohibitive by rocket — tens of thousands of years — so the
-source describes a different method:
-
-> *"We have the means to travel to Earth from our planet in less than two months
-> with an atom-based propulsion method, which enables us to move at the speed of
-> rays that are seven times faster than the speed of light."*
-
-A craft is said to shift out of the visible spectrum as it couples to these
-carrying rays, which the source offers as an explanation for UFO reports of
-objects changing color before vanishing. By 1975 the technology had improved
-enough, on the account, to cross the same distance "in a matter of moments." The
-home planet is not the makers' forward base, though: that role belongs to an
-intergalactic ship kept permanently near Earth, crewed by nine — one
-representative from each of the seven provinces plus two responsible for the
-vessel.
-
-## The Wheel of Heaven reading
-
-The framework reads the home planet not as a symbol but as a real place whose
-traces survive, distorted, in scripture and myth.
-
-**The figures come from the Kabbalah.** The two parasang measurements are not
-invented; the source takes them from the *Shi'ur Qomah* ("Measure of the
-Stature"), an early Jewish mystical text that enumerates the vast dimensions of
-the divine "body" in parasangs. Where the tradition reads these as apophatic
-anthropomorphism — numbers so large they defeat any literal picture of God — the
-corpus reads two of them as preserved astronomy: the creator's "height" as the
-planet's distance from its star, the "height of his heels" as its distance from
-Earth. This is why Yahweh tells Vorilhon that "the Kabala is the closest book to
-the truth, but almost all religious books allude to us with varying degrees of
-clarity." The fuller argument is set out in the Explainer
-[The Book Closest to the Truth](/articles/the-book-closest-to-the-truth/), which
-reads the text through the
-[*Shi'ur Qomah* — Wheel of Heaven Translation](/library/shiur-qomah-woh/).
-
-The same reading extends to the Hebrew Bible's "throne of God" and celestial-abode
-language — Isaiah's throne "high and lifted up," the "host of heaven" standing
-around Yahweh, Psalm 19's "tabernacle for the sun." The conventional reading
-takes these as metaphors of sovereignty; the framework reads them as compressed
-memory of an actual seat of government on an actual world.
-
-**One planet or two.** The source is not consistent about whether the home planet
-and the "Planet of the Eternals" are the same world. Yahweh's own words point
-toward identity — *"This residence is, in fact, very large, since it is an entire
-planet where the members of the Council of the Eternals live as well"* — and the
-single-planet reading takes the residence Vorilhon visited to be the whole home
-world. A two-planet reading, developed elsewhere in the corpus, instead treats
-the Planet of the Eternals as a smaller second world in the same system, reserved
-for the Council and the resurrected humans while the seven-billion population
-lives on the larger planet. The framework treats both as compatible with what the
-source actually says, and does not force the question.
-
-**Kolob and Sirius.** One adjacent tradition offers a candidate location. The
-Mormon Book of Abraham names a celestial body, Kolob, "nearest unto the throne of
-God"; the LDS scholar **John Tvedtnes** has argued that *Kolob* derives from the
-Semitic root *KLB*, "dog," pointing to *Sirius*, the Dog Star. If so, and if
-Sirius is where the makers are from, the home planet would orbit that system. The
-corpus notes the Kolob–Sirius reading as worth mentioning but does not adopt it:
-the Raëlian source never names Sirius, the Book of Abraham's own provenance is
-heavily disputed, and Sirius sits 8.6 light-years away — far outside the source's
-stated one — around a young binary star poorly suited to a settled biosphere.
-
-**Why the location is vague.** That vagueness is, on the source's account,
-deliberate. The Elohim do not want the planet found:
-
-> *"The Elohim do not want us to know exactly where their planet is located. This
-> is quite understandable when we consider man's persistence towards destruction,
-> even though the level of technology on Earth is still fairly primitive."*
-
-The framework therefore treats the one-light-year figure as a floor rather than a
-fix, and reads the recurring "celestial home of the gods" motif across
-traditions — the Egyptian Field of Reeds, the Greek Isles of the Blessed, Norse
-Asgard, the various Pure Lands and heavens — as scattered, culturally reshaped
-memories of the same world, without claiming that any one of them pins down its
-coordinates.
-
-## Scientific context
-
-Read against contemporary astronomy, the source's figures raise real
-difficulties, and the framework does not pretend otherwise.
-
-The most direct is distance. No star lies within one light-year of the Sun; the
-nearest, Proxima Centauri, is about 4.24 light-years away, and the exoplanet
-catalogue — more than 5,000 confirmed worlds since the first detection around a
-Sun-like star in 1995 — contains nothing in the gap the source describes. Several
-hundred of those planets sit in their stars' habitable zones (Proxima Centauri b,
-the seven-planet TRAPPIST-1 system, and others), so the broad claim that
-habitable worlds are common is consistent with current evidence; the specific
-claim of one within a light-year of Earth is not.
-
-The source offers two answers. The first is the deliberate obfuscation noted
-above: the stated distance is a lower bound, not a measurement. The second is
-cosmological — that the speed of light is not constant across the universe but
-varies with the local medium, so that distances inferred from light-travel time
-are unreliable:
-
-> *"I might add that light does not move at the same speed in all strata of the
-> universe, because nothing is invariable, neither in space nor time."*
-
-Variable-speed-of-light proposals are not unknown in professional cosmology —
-João Magueijo and others have developed them seriously — though none is
-mainstream, and none was framed to rescue this particular claim. The framework
-does not need the physics settled; it notes that the source raises the objection
-itself and answers it in its own terms.
-
-The orbital figures pose a subtler problem. A habitable zone reaching some 474 AU
-would require a star hundreds of thousands of times more luminous than the Sun —
-a massive, short-lived star whose few million years of life would not obviously
-allow the long civilizational history the source describes. The most economical
-reading is that the parasang distances are approximate or symbolic in origin
-(they are, after all, inherited from a mystical text) rather than exact orbital
-mechanics. On the corpus's own account the point they carry is qualitative: a
-larger star, a farther orbit, a world calibrated for life much as Earth is.
-
-## Critical perspectives
-
-The home-planet material draws the same objections as the broader Raëlian
-account, and several specific to it.
+The **Elohim home planet** is the world of the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}, the people who, according to the Raëlian books, came from the sky and created life on Earth.
+It is described in the three books that {% <wiki slug="rael"> %}Raël{% </wiki> %}, the French founder of {% <wiki slug="raelism"> %}Raëlism{% </wiki> %}, published between 1974 and 1979.
+The first places it a little less than a light-year from the Earth and gives it a population of seven billion.
+The second tells of a journey to a “planet of the eternals”, and the books leave open whether this is the same world or a second one.
 
-The *Shi'ur Qomah* reading is the weakest link for critics. Mainstream
-scholarship of Jewish mysticism (Gershom Scholem and after) treats the text's
-parasang figures as theosophical and deliberately unimaginable — a *via negativa*
-in numerical dress — not as veiled astronomy; reading two of the numbers as a
-star-distance and an Earth-distance is, on that view, a selection from a long
-body-catalogue rather than a decoding of it. The Book of Abraham fares worse as
-evidence: the surviving papyri Joseph Smith worked from have been identified by
-Egyptologists as ordinary funerary texts, so the Kolob material carries little
-external weight, and the Tvedtnes etymology is one LDS-internal proposal among
-several.
+The two figures that the first book gives for the planet's position also belong to the *{% <wiki slug="shiur-qomah"> %}Shi'ur Qomah{% </wiki> %}*, a Jewish mystical text on the measures of God's body.
+The distance has been questioned on astronomical grounds, and Raël gave his own answer in the third book.
 
-The cross-cultural "celestial home" pattern the framework reads as shared memory
-is, in mainstream folklore and comparative religion, more simply explained:
-sky-dwelling gods are a near-universal default of human cosmology, and
-paradise-beyond-death motifs arise independently, without any common historical
-referent. And the core astronomical claim remains unmet — no observation supports
-a populated planet within a light-year of Earth, and the source's own defenses
-(obfuscation, variable lightspeed) are, by design, not testable. The framework's
-honest position is that the home planet is a claim internal to the canon:
-coherent within it, tied to the source's reading of scripture, and not
-established by any independent evidence.
+## Name and sources
 
-## See also
+The books give the planet no proper name.
+They speak of “the planet of the creators” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={51}> %}5:51{% </libref> %}), “our planet” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={52}> %}5:52{% </libref> %}) and “the planet of the Elohim” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={216}> %}*Extraterrestrials* 3:216{% </libref> %}).
+“Elohim home planet” is an expression of the scholar of religion Robert Flaherty.{{ <cite id="4" text="[4]" title="Flaherty, International Raëlian Movement" /> }}
 
-- [Elohim](../elohim/)
-- [Yahweh](../yahweh/)
-- [Council of the Eternals](../council-of-the-eternals/)
-- [Kabbalah](../kabbalah/)
-- [Cosmic Chain](../cosmic-chain/)
-- [Cosmic Pluralism](../cosmic-pluralism/)
-- [Forerunners](../forerunners/)
-- [Ancient Astronaut Hypothesis](../ancient-astronaut-hypothesis/)
-- [Plurality of Gods](../plurality-of-gods/)
-- [Tree of Life](../tree-of-life/)
-- [Paradism](../paradism/)
-- [Golden Age](../golden-age/)
-- [Message from the Designers](../message-from-the-designers/)
-- [Raël](../rael/)
-- [*Shi'ur Qomah* — Wheel of Heaven Translation](/library/shiur-qomah-woh/)
-- [The Book Closest to the Truth (Explainer)](/articles/the-book-closest-to-the-truth/)
+The passages differ in standing; below, numbers without a title refer to the first book.
 
-## References
+| Passages | Whose words |
+|---|---|
+| *The Book Which Tells the Truth* (1974) 1:49–61; 5:51–57; 7:13–68 | Dictated by a visitor from the planet |
+| *Extraterrestrials Took Me to Their Planet* (1975) 2:43–99 | Raël's narration, with the words of {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %} |
+| The same book 3:193–216 | “The Keys”, Raël's text, which he presents as dictated ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={132}> %}*Extraterrestrials* 2:132{% </libref> %}) |
+| *Let's Welcome the Extraterrestrials* (1979) 1:2–27 | Raël's answers to questions |
+| The same book 2:128–228 | Dictated by Yahweh |
+| The same book 4:120–121 | An essay signed by Marcel Terrusse |
 
-### Principal Raëlian source
+## In the Raëlian books
 
-Vorilhon, Claude (Raël). *Le Livre qui dit la vérité*. 1974.
+### Distance and travel
 
-Vorilhon, Claude (Raël). *Les Extra-Terrestres m'ont emmené sur leur planète*. 1975.
+At the first meeting the visitor speaks only of “a distant planet about which I will tell you nothing, for fear that, if the people of Earth were not wise, they might disturb our tranquility” ({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={49}> %}1:49{% </libref> %}).
+On a later day he takes two figures from the {% <wiki slug="kabbalah"> %}Kabbalah{% </wiki> %}, a “height of the creator” of 236,000 parasangs and a “height of his heels” of 30 million ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={51}> %}5:51{% </libref> %}), and explains the second:
 
-Vorilhon, Claude (Raël). *Accueillir les Extra-Terrestres*. 1979.
+> “The parasang, which, like the parsec, is a unit of measure, equals the distance that light travels in one second, that is, about 300,000 kilometers. Our planet is at 30 million parasangs, that is, about nine thousand billion kilometers, or a little less than a light-year.” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={52}> %}5:52{% </libref> %})
 
-Vorilhon, Claude (Raël). *Message from the Designers*. Tagman Press, 2005.
+The first figure is the planet's distance from its own sun, “a big star” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={53}> %}5:53{% </libref> %}).
+The Elohim leave radio calls from the Earth unanswered, so that nobody can locate it ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={57}> %}5:57{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth 1:49; 5:51–57" /> }}
 
-### Hebrew Bible and Kabbalistic engagement
+The Elohim make the journey in “less than two months”, carried by rays “seven times faster than light” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={53}> %}5:53{% </libref> %}).
+In the second book Yahweh says that this was true 25,000 years ago, and that it now takes “only a few moments” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={43}> %}*Extraterrestrials* 2:43{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth 5:53" /> }}{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet 2:43" /> }}
+Under special relativity no craft can reach even the speed of light.{{ <cite id="6" text="[6]" title="NASA, The Nearest Neighbor Star" /> }}
 
-The Hebrew Bible. Masoretic Text. Biblia Hebraica Stuttgartensia, 5th edition, Deutsche Bibelgesellschaft, 1997.
+### Environment and society
 
-Psalm 19:4 and adjacent passages on the celestial divine abode. Various translations cited in context.
+The visitor calls his world “a planet quite similar to Earth” ({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={53}> %}1:53{% </libref> %}), but its air is different, and a human who went there without a suit “would die because the atmosphere does not suit him” ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={42}> %}3:42{% </libref> %}).
+It has seven provinces, formed according to its “different races and different cultures” ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={19}> %}7:19{% </libref> %}; {% <libref book="the-book-which-tells-the-truth" chapter={7} verse={66}> %}7:66{% </libref> %}).
+The population of about seven billion stays constant because each couple has two children ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={13}> %}7:13–15{% </libref> %}).
+The official language “closely resembles ancient {% <wiki slug="hebrew"> %}Hebrew{% </wiki> %}” ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={35}> %}7:35{% </libref> %}), a resemblance that the books do not explain.
 
-The Shi'ur Qomah tradition. Various early-medieval Jewish mystical texts; principal modern critical edition Martin Samuel Cohen, *The Shi'ur Qomah: Texts and Recensions*, Mohr Siebeck, 1985.
+Robots do the work, the energy is atomic and solar, and there is neither money nor property ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={39}> %}7:39{% </libref> %}; {% <libref book="the-book-which-tells-the-truth" chapter={7} verse={43}> %}7:43–45{% </libref> %}).
+Scientists first made living things there, until the government forbade it and they left for the Earth ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={2}> %}2:2{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth 1:53; 2:2; 3:42; 7:13–45; 7:66" /> }}
+The planet's governing body is the {% <wiki slug="council-of-eternals"> %}Council of the Eternals{% </wiki> %} ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={128}> %}*Let's Welcome* 2:128{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[3]" title="Let's Welcome the Extraterrestrials 2:128" /> }}
 
-Scholem, Gershom. *Major Trends in Jewish Mysticism*. Schocken, 1941.
+### The planet of the eternals
 
-### Mormon Book of Abraham engagement
+The first book says that the eternals, the few who are re-created after death ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={30}> %}7:30–31{% </libref> %}), live “in cities that are reserved for them” ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={54}> %}7:54{% </libref> %}).
+It also mentions a residence with the air of the Earth, the home of {% <wiki slug="moses"> %}Moses{% </wiki> %}, {% <wiki slug="elijah"> %}Elijah{% </wiki> %}, {% <wiki slug="jesus"> %}Jesus{% </wiki> %} and others ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={68}> %}7:68{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth 7:30–31; 7:54; 7:68" /> }}
 
-Smith, Joseph. *The Pearl of Great Price*. 1851 (compilation); the Book of Abraham included from earlier 1842 serial publication in *Times and Seasons*.
+In the second book Raël describes a journey of October 1975.
+He saw “immense flowers” and “an ocean of azure” that “shimmered in the sun” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={44}> %}*Extraterrestrials* 2:44–45{% </libref> %}).
+Yahweh then returns to the residence of the first book:
 
-Tvedtnes, John A. "Authentic Ancient Names and Words in the Book of Abraham and Related Kirtland Egyptian Papers." Fair Latter-day Saints conference paper, 2005. <https://www.fairlatterdaysaints.org/wp-content/uploads/2011/11/2005-John-Tvedtnes.pdf>.
+> “This residence is in fact very big since it is an entire planet where also live the members of the council of the eternals.” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={50}> %}*Extraterrestrials* 2:50{% </libref> %})
 
-Gee, John. *An Introduction to the Book of Abraham*. Religious Studies Center, Brigham Young University, 2017.
+It is home to 8,400 people from the Earth and 700 Elohim.
+It has no winter ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={58}> %}*Extraterrestrials* 2:58{% </libref> %}), and people who have done good may be re-created there after death ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={99}> %}*Extraterrestrials* 2:99{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet 2:44–58; 2:99" /> }}
+Yahweh's message of 1979 identifies this planet with the “new Earth” of the Book of Revelation ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={222}> %}*Let's Welcome* 2:222–228{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[3]" title="Let's Welcome the Extraterrestrials 2:222–228" /> }}
 
-### Contemporary astrobiology and SETI
+### One planet or two
 
-Drake, Frank, and Dava Sobel. *Is Anyone Out There?: The Scientific Search for Extraterrestrial Intelligence*. Delacorte Press, 1992.
+The books do not say how this planet is related to the world of seven billion.
+Some passages suggest two worlds.
+“The Keys” names “the planet of our creators, the Elohim, and the planet of the eternals” side by side ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={193}> %}*Extraterrestrials* 3:193{% </libref> %}), and Yahweh counts only some nine thousand residents on the planet that Raël visited ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={50}> %}*Extraterrestrials* 2:50{% </libref> %}).
+Of that planet he says that “as on earth, we have created here all life”, and that they could leave it “to create another ‘paradise’ elsewhere” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={51}> %}2:51{% </libref> %}).
+Others suggest one.
+Yahweh recalls that the first message spoke of a residence “found on our planet” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={50}> %}*Extraterrestrials* 2:50{% </libref> %}).
+“The Keys” promises eternal life first “on the planet of the eternals” and then “on the planet of the Elohim” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={214}> %}*Extraterrestrials* 3:214{% </libref> %}; {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={216}> %}*Extraterrestrials* 3:216{% </libref> %}), and a dictated passage of 1979 says that the prophets live “in our company on our planet” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={147}> %}*Let's Welcome* 2:147{% </libref> %}).
+Asked why he could visit a world whose air he had been told he could not breathe, Raël explained the first statement as psychology and did not speak of two worlds ({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={2}> %}*Let's Welcome* 1:2–12{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet 2:50–51; 3:193; 3:214–216" /> }}{{ <cite id="lets-welcome-the-extraterrestrials" text="[3]" title="Let's Welcome the Extraterrestrials 1:2–12; 2:147" /> }}
 
-Sagan, Carl, and I. S. Shklovsky. *Intelligent Life in the Universe*. Holden-Day, 1966.
+Flaherty writes that Raël was taken to the home planet “and to a second, smaller planet”, though the books never compare their size.{{ <cite id="4" text="[4]" title="Flaherty, International Raëlian Movement" /> }}
+Susan J. Palmer, a Canadian sociologist of religion, has the journey lead to “their home planet”.
+Elsewhere she puts the 700 on a “Planet of the Immortals” and the 8,400 on a “lower-class planet”, where the second book has them live together.{{ <cite id="aliens-adored" text="[5]" title="Palmer, Aliens Adored, pp. 38, 87" /> }}
 
-Webb, Stephen. *If the Universe Is Teeming with Aliens... Where Is Everybody?: Seventy-Five Solutions to the Fermi Paradox and the Problem of Extraterrestrial Life*. 2nd edition, Springer, 2015.
+## The figures and the *Shi'ur Qomah*
 
-Loeb, Avi. *Extraterrestrial: The First Sign of Intelligent Life Beyond Earth*. Houghton Mifflin Harcourt, 2021.
+The message finds the two figures in the Kabbalah and names chapter 5 of the Song of Songs, a biblical collection of love poems that was probably edited in the fifth century BCE.{{ <cite id="16" text="[16]" title="Schoville and Sperling, Song of Songs" /> }}
+That chapter praises a lover's body and contains no parasangs.
+They stand in the *Shi'ur Qomah*, “the measure of the body”, a Hebrew text that draws on its images.
+Gershom Scholem (1897–1982), the founder of the modern study of Jewish mysticism, traced its doctrine to the first centuries CE; the text itself has been dated to the seventh or eighth century.{{ <cite id="shi-ur-komah-in-encyclopaedia-judaica" text="[7]" title="Scholem, Shi'ur Komah" /> }}{{ <cite id="8" text="[8]" title="Measure of the Divine Body" /> }}
 
-### Variable-speed-of-light cosmology
+Scholem gives the height of the Creator as 236,000 parasangs, drawn by letter numerology from Psalm 147:5.{{ <cite id="shi-ur-komah-in-encyclopaedia-judaica" text="[7]" title="Scholem, Shi'ur Komah" /> }}
+Copies differ, and others have 2,300,000,000 or 2,370,000,000.{{ <cite id="8" text="[8]" title="Measure of the Divine Body" /> }}{{ <cite id="bacher-blau-shiur-komah-jewish-encyclopedia" text="[9]" title="Bacher and Blau, Shi'ur Ḳomah" /> }}
+The 30 million parasangs are the height of the soles of God's feet.{{ <cite id="8" text="[8]" title="Measure of the Divine Body" /> }}
+In his judgment the measures “cannot really have been intended to indicate any concrete measurements”.{{ <cite id="shi-ur-komah-in-encyclopaedia-judaica" text="[7]" title="Scholem, Shi'ur Komah" /> }}
 
-Magueijo, João. *Faster Than the Speed of Light: The Story of a Scientific Speculation*. Perseus, 2003.
+The parasang is an old Persian road measure.
+Herodotus, in the fifth century BCE, counted it as thirty Greek *stadia*, a little over three miles.{{ <cite id="histories-v-52-54-the-parasang-reckoned-at-thirty-stades-5-5-6-km" text="[10]" title="Herodotus, Histories 5.53" /> }}{{ <cite id="8" text="[8]" title="Measure of the Divine Body" /> }}
+The message gives the word a new value, the distance that light covers in one second.
+The parsec, to which it is compared, is a modern measure of 3.26 light-years.{{ <cite id="11" text="[11]" title="Astronomy 2e, section 19.2" /> }}
 
-### Speculative-fiction homeworld engagement
+## The distance in astronomy
 
-Stapledon, Olaf. *Star Maker*. Methuen, 1937.
-
-Lem, Stanisław. *Solaris*. MON, 1961.
-
-Le Guin, Ursula K. *The Left Hand of Darkness*. Ace, 1969.
-
-Le Guin, Ursula K. *The Dispossessed*. Harper & Row, 1974.
-
-Banks, Iain M. *Consider Phlebas*. Macmillan, 1987. (And subsequent Culture novels.)
-
-### Cross-cultural celestial-home traditions
-
-Eliade, Mircea. *Patterns in Comparative Religion*. Sheed & Ward, 1958.
-
-Couliano, Ioan P. *Out of This World: Otherworldly Journeys from Gilgamesh to Albert Einstein*. Shambhala, 1991.
-
-### Web resources
-
-"Planet of the Elohim." *Wikipedia*. <https://en.wikipedia.org/wiki/Ra%C3%ABlism#Planet_of_the_Elohim>.
-
-"Kolob." *Wikipedia*. <https://en.wikipedia.org/wiki/Kolob>.
-
-"Sirius." *Wikipedia*. <https://en.wikipedia.org/wiki/Sirius>.
-
-"Exoplanet." *Wikipedia*. <https://en.wikipedia.org/wiki/Exoplanet>.
-
-"Search for extraterrestrial intelligence." *Wikipedia*. <https://en.wikipedia.org/wiki/Search_for_extraterrestrial_intelligence>.
-
-"Variable speed of light." *Wikipedia*. <https://en.wikipedia.org/wiki/Variable_speed_of_light>.
-
-"Heaven." *Wikipedia*. <https://en.wikipedia.org/wiki/Heaven>.
+Astronomers know of no star nearer to the Sun than Proxima Centauri, which is 1.30 parsecs or 4.24 light-years away, more than four times the distance given in the first book.{{ <cite id="nasa-exoplanet-archive" text="[12]" title="NASA Exoplanet Archive, Proxima Centauri" /> }}{{ <cite id="11" text="[11]" title="Astronomy 2e, appendix I" /> }}
+At 70.8 billion kilometers the planet would be about 473 times as far from its star as the Earth is from the Sun.
+Since light weakens with the square of the distance, the star would have to be more than 200,000 times as bright as the Sun to give the planet as much light as the Earth receives.{{ <cite id="11" text="[11]" title="Astronomy 2e, section 5.1" /> }}
+By the same rule a star of that brightness, less than a light-year away, would outshine the full Moon in our sky.
+
+A question in the third book puts the difference to Raël, who answers in his own name: “The Elohim do not want us to know exactly where their planet is located.”
+He adds a hypothesis of scientists in his movement: along the path of light, “which could be moving in a pronounced curve”, the distance might be four light-years, but only one in a straight line.
+He also states that light “does not move at the same speed in all strata of the universe” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={27}> %}*Let's Welcome* 1:27{% </libref> %}).
+Terrusse, a chemical engineer and Raëlian guide, argues in the same book that all distances calculated in light-years “are overestimated” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={4} verse={121}> %}*Let's Welcome* 4:121{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[3]" title="Let's Welcome the Extraterrestrials 1:26–27; 4:120–121" /> }}
+Astronomers find the distances of near stars from the angle by which they appear to shift while the Earth goes around the Sun, and the light's travel time plays no part in the calculation.{{ <cite id="11" text="[11]" title="Astronomy 2e, section 19.2" /> }}
+
+## Scholarship and comparisons
+
+George Chryssides, a British scholar of new religions, observes that in Raëlism “heaven is a physical planet”.{{ <cite id="is-god-a-space-alien-the-cosmology-of-the-ra-lian-church" text="[13]" title="Chryssides, Is God a Space Alien?, p. 47" /> }}
+The first book reads the words “on earth as in heaven” of the Lord's Prayer in this sense ({% <libref book="the-book-which-tells-the-truth" chapter={4} verse={27}> %}4:27{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth 4:27" /> }}
+Palmer compares the journey of 1975 with “Muhammad's Night Journey or the shaman's ascent to the spirit world”.
+She adds that Raël describes {% <wiki slug="geniocracy"> %}geniocracy{% </wiki> %}, the rule of the most intelligent, as the planet's system of government, and that members imagine themselves on the planet in guided meditation.{{ <cite id="aliens-adored" text="[5]" title="Palmer, Aliens Adored, pp. 38, 61, 86" /> }}
+
+Other modern writings also give heavenly beings an address in space.
+The Book of Abraham, published by {% <wiki slug="joseph-smith"> %}Joseph Smith{% </wiki> %} in 1842, places the star Kolob “nigh unto the throne of God” ({% <libref book="book-of-abraham" chapter={3} verse={9}> %}Abraham 3:9{% </libref> %}).{{ <cite id="book-of-abraham" text="[14]" title="Book of Abraham 3:9" /> }}
+George Adamski, an American contactee of the 1950s, described visitors from Venus, Mars and Saturn; the visitors of later contactees, Raël among them, come from beyond the solar system.{{ <cite id="aliens-adored" text="[5]" title="Palmer, Aliens Adored, pp. 18–19" /> }}
+In 1976 {% <wiki slug="zecharia-sitchin"> %}Zecharia Sitchin{% </wiki> %} brought the {% <wiki slug="anunnaki"> %}Anunnaki{% </wiki> %} from Nibiru, a planet that he supposed to orbit the Sun every 3,600 years.{{ <cite id="15" text="[15]" title="Carroll, Zecharia Sitchin and The Earth Chronicles" /> }}
+
+## In Wheel of Heaven
+
+{% <claim type="framework" id="woh-claim-0001"> %}Wheel of Heaven takes as its premise that the Elohim were an advanced civilization from another planet and that they designed life on Earth, humanity included{% </claim> %}.
+Its timeline chapter on the Age of Capricorn (21,810–19,650 BCE) leaves two ways of taking the distance of “a little less than a light-year” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={52}> %}5:52{% </libref> %}).
+As a veil, the number says only that the home world is a near neighbor on the scale of the galaxy.
+As a measurement, it asks astronomy to look again at how the distances of the stars are taken.
+Which of the two it is remains to be worked out.{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth 5:52" /> }}
+
+The timeline also connects the planet's seven provinces ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={19}> %}7:19{% </libref> %}) with the statement that “each human race corresponds to a team of creators” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={25}> %}2:25{% </libref> %}).
+From the two it infers seven principal teams at work on the Earth, one from each province.
+The books themselves give no such number.{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth 2:25; 7:19" /> }}
