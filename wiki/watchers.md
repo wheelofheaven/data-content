@@ -25,7 +25,6 @@ see_also = [
     { title = "Book of Jubilees", path = "/wiki/book-of-jubilees/", description = "The retelling in which they are first sent to teach justice." },
     { title = "Great Flood", path = "/wiki/great-flood/", description = "The judgment that follows their descent." },
     { title = "Noah", path = "/wiki/noah/", description = "The survivor who is warned of the flood." },
-    { title = "Lucifer", path = "/wiki/lucifer/", description = "A figure of another story of a fall from heaven, later joined to this one." },
     { title = "Theomachy", path = "/wiki/theomachy/", description = "Conflict among gods in ancient myth." },
     { title = "Are the Watchers and the Nephilim the Same?", path = "/articles/watchers-and-the-nephilim/", description = "An article on the difference between the fathers and their offspring." },
 ]
