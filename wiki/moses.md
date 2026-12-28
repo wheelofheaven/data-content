@@ -1,7 +1,7 @@
 +++
 title = "Moses"
 slug = "moses"
-description = "Moses (Hebrew מֹשֶׁה *Moshe*; Arabic *Mūsā*) is the foundational prophet, lawgiver, and deliverer of the Hebrew Bible, conventionally dated to the 13th century BCE during the late Bronze Age (the middle of the Age of Aries on the corpus's precessional reckoning). The Pentateuch (the first five books of the Hebrew Bible — Genesis, Exodus, Leviticus, Numbers, Deuteronomy) is largely a Moses biography, recording his Egyptian birth, his exposure and adoption by the Egyptian royal house, his flight to Midian after killing an Egyptian taskmaster, his commissioning at the burning bush on Mount Horeb, his leadership of the Israelite exodus from Egyptian slavery, the parting of the Red Sea, the Sinai theophany and the reception of the Decalogue and the broader Torah, the construction of the Tabernacle and the Ark of the Covenant, the 40-year wilderness wandering, and his death on Mount Nebo before the Israelite entry into Canaan. The Wheel of Heaven framework reads the Moses narrative as preserving an extraordinarily dense record of operational contact with the Elohim during the Age of Aries — the most operationally specific sustained-contact relationship in the entire Hebrew Bible, with the burning bush event, the Sinai theophany, the 40-day fasts on the mountain, the Tabernacle and Ark specifications, the pillar of cloud and fire, and the broader 40-year wilderness leadership all constituting documented operational content."
+description = "Moses is the prophet and lawgiver of the Hebrew Bible who leads Israel out of Egypt and receives the law at Sinai: sources, historicity and later traditions."
 template = "wiki-page.html"
 toc = true
 
@@ -12,453 +12,356 @@ image_alt = "Moses in an ochre mantle against rocky Sinai ridges."
 image_caption = "Interpretive portrait generated with AI."
 same_as = ["https://www.wikidata.org/wiki/Q9077", "https://en.wikipedia.org/wiki/Moses", "https://www.britannica.com/biography/Moses-Hebrew-prophet", "https://viaf.org/viaf/805492"]
 category = "Biblical Figures"
-editorial_pass = "2026-05"
 entry_type = "biographical"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0038"]
 core_versions = { woh-claim-0038 = "0.1.1" }
+editorial_pass = "2026-12"
 timeline = ["aries"]
-alternative_names = ["Moshe", "Mosheh", "Mūsā", "Moisés", "Moses the Lawgiver", "Mosheh Rabbenu (\"Moses our Teacher\")"]
+summary = "Moses (Hebrew Mosheh, Arabic Mūsā) is the central human figure of the Torah, who leads the Israelites out of Egypt, receives the law at Mount Sinai and dies within sight of Canaan. No Egyptian text names him, and scholars differ on whether a historical leader stands behind the story. Judaism, Christianity and Islam all count him among the greatest prophets."
+alternative_names = ["Moshe, Mosheh (Hebrew מֹשֶׁה)", "Mūsā (Arabic موسى)", "Mōysēs (Greek)", "Moshe Rabbenu (Moses our teacher)"]
 see_also = [
-    { title = "Yahweh", path = "wiki/yahweh", description = "The Elohim president behind the burning bush and Sinai contact events." },
-    { title = "Council of the Eternals", path = "wiki/council-of-the-eternals", description = "The body at which Moses is reported present alongside the other prior prophets." },
-    { title = "Muhammad", path = "wiki/muhammad", description = "A later prophet in the same alliance-messenger lineage as Moses." },
-    { title = "Jesus", path = "wiki/jesus", description = "A subsequent covenant-mediator continuing the recovery Moses advances." },
-    { title = "Elijah", path = "wiki/elijah", description = "A later Hebrew prophet in the same operational-contact tradition on the mountain." },
-    { title = "List of prophets and religions", path = "wiki/list-of-prophets-and-religions", description = "The wider messenger sequence in which the corpus situates Moses." },
+    { title = "Yahweh", path = "/wiki/yahweh/", description = "The God of Israel, whose name is revealed to Moses at the bush." },
+    { title = "Tabernacle", path = "/wiki/tabernacle/", description = "The tent sanctuary built to the instructions Moses receives on Sinai." },
+    { title = "Ark of the Covenant", path = "/wiki/ark-of-the-covenant/", description = "The chest that holds the tablets of the law." },
+    { title = "Elijah", path = "/wiki/elijah/", description = "The prophet who returns to the mountain of Moses and appears with him at the Transfiguration." },
+    { title = "Jesus", path = "/wiki/jesus/", description = "The figure whom the New Testament compares with Moses." },
+    { title = "Muhammad", path = "/wiki/muhammad/", description = "The prophet of Islam, whose scripture retells the story of Moses." },
+    { title = "Book of Jubilees", path = "/wiki/book-of-jubilees/", description = "A retelling of Genesis and Exodus presented as a revelation to Moses." },
+    { title = "Age of Aries", path = "/timeline/age-of-aries/", description = "The timeline chapter in which the exodus and Sinai are told." },
 ]
-
-[[extra.references]]
-id = "exodus"
-locator = "Exodus 1:8; 2:10; 3:1–4:17; 12:37; 13:21–22; 14:19–21; 16; 17:1–7; 19; 20:1–17; 24:18; 25:9–40; 31:3; 34:28–35"
-note = "Primary Pentateuchal source for the Moses biography — birth, burning bush, Exodus, Sinai theophany, Tabernacle and Ark specifications, face-shining phenomenon."
-
-[[extra.references]]
-id = "numbers"
-locator = "Numbers 9:15–23; 13–14; 16; 20:1–29; 21:4–9"
-note = "The wilderness period — pillar guidance, the twelve spies, Korah, the bronze serpent, the deaths of Miriam and Aaron."
-
-[[extra.references]]
-id = "deuteronomy"
-locator = "Deuteronomy 34:5–10"
-note = "The death on Mount Nebo and the unmarked burial by YHWH."
-
-[[extra.references]]
-id = "the-book-which-tells-the-truth"
-note = "Vorilhon's first Raëlian work (1974); chapter 3, 'Watching Over the Chosen People,' is the foundational framework treatment of the Mosaic period, including the burning-bush-as-rocket and Sinai-as-flying-vessel readings."
-
-[[extra.references]]
-id = "extraterrestrials-took-me-to-their-planet"
-note = "Vorilhon's second Raëlian work (1976); the Périgord journey and the Council of the Eternals meeting at which Moses, Jesus, Muhammad, the Buddha and other prior prophets are reported present."
+references = [
+    { title = "Was Moses's Name Egyptian?, Bible Odyssey", author = "John Huddlestun", url = "https://bibleodyssey.com/articles/was-moses-name-egyptian/", note = "Read directly." },
+    { title = "Moses' Name Is Semitic, Not Egyptian, TheTorah.com", author = "Thomas Schneider", date = "2026", url = "https://www.thetorah.com/article/moses-name-is-semitic-not-egyptian", note = "Read directly. A short version of a study of 2023." },
+    { id = "exodus", locator = "Exodus 1–4; 6–12; 14–20; 24; 31–34", note = "Chapters 3, 14, 19, 24 and 33 quoted from the Wheel of Heaven translation of the Hebrew; the others from the American Standard Version (1901), which prints the divine name as Jehovah." },
+    { title = "The Quest for the Historical Israel: Debating Archaeology and the History of Early Israel", author = "Israel Finkelstein and Amihai Mazar, ed. Brian B. Schmidt", date = "2007", locator = "pp. 51–52, 59–61, 95", url = "https://www.sbl-site.org/wp-content/uploads/2024/12/FinkelsteinMazar.pdf", note = "Read in the open-access version." },
+    { title = "The Historical Exodus, TheTorah.com", author = "Richard Elliott Friedman", date = "2015", url = "https://www.thetorah.com/article/the-historical-exodus", note = "Read directly." },
+    { title = "Moses' Shining or Horned Face?, TheTorah.com", author = "Brent A. Strawn", date = "2021", url = "https://www.thetorah.com/article/moses-shining-or-horned-face", note = "Read directly. Also the source here for the ancient versions and for Ruth Mellinkoff's The Horned Moses in Medieval Art and Thought (1970)." },
+    { id = "numbers", locator = "Numbers 11–14; 20:1–13; 21:4–9; 26:59; 31; 33:2", note = "American Standard Version." },
+    { id = "deuteronomy", locator = "Deuteronomy 18:15; 31:9; 34", note = "American Standard Version." },
+    { title = "Babylonian Talmud, Bava Batra 14b–15a", url = "https://www.come-and-hear.com/bababathra/bababathra_14.html", note = "Read directly in the Soncino translation." },
+    { title = "Theologico-Political Treatise, chapter 8", author = "Baruch Spinoza", date = "1670", url = "https://www.gutenberg.org/ebooks/990", note = "Read directly in the public-domain English translation. Quotes and explains Ibn Ezra." },
+    { id = "wellhausen-prolegomena", locator = "Introduction", note = "The passages used read directly in the public-domain English translation." },
+    { title = "Archeology of the Hebrew Bible, NOVA", author = "William Dever (interview)", date = "2008", url = "https://www.pbs.org/wgbh/nova/article/archeology-hebrew-bible/", note = "Read directly." },
+    { title = "Exodus (New Cambridge Bible Commentary)", author = "Carol Meyers", date = "2005", locator = "pp. 1–9", url = "https://assets.cambridge.org/97805210/02912/excerpt/9780521002912_excerpt.pdf", note = "Introduction read in the publisher's open excerpt." },
+    { title = "Review of James K. Hoffmeier, Israel in Egypt, Denver Journal 1", author = "Richard S. Hess", date = "1998", url = "https://denverjournal.denverseminary.edu/the-denver-journal-article/israel-in-egypt-the-evidence-for-the-authenticity-of-the-exodus-tradition/", note = "Read directly. Hoffmeier's book is cited through this review." },
+    { title = "Moses and the Exodus, NOVA", author = "Carol Meyers (interview)", date = "2008", url = "https://www.pbs.org/wgbh/nova/article/moses-exodus", note = "Read directly." },
+    { title = "Moses as Abandoned Hero, My Jewish Learning", author = "Nahum M. Sarna", url = "https://www.myjewishlearning.com/article/moses-as-abandoned-hero/", note = "Read directly. Compares Exodus 2 with the Sargon legend." },
+    { title = "Against Apion", author = "Josephus", locator = "1.26–32", url = "https://www.gutenberg.org/ebooks/2849", note = "Read directly in William Whiston's translation. Preserves Manetho's account of Osarsiph." },
+    { title = "Preparation for the Gospel, book 9", author = "Eusebius of Caesarea", locator = "9.27–29", url = "https://www.tertullian.org/fathers/eusebius_pe_09_book9.htm", note = "Read directly in E. H. Gifford's translation (1903). Preserves Artapanus and the tragic poet Ezekiel." },
+    { title = "On the Life of Moses", author = "Philo of Alexandria", locator = "1.1; 2.3; 2.291", url = "http://www.earlyjewishwritings.com/text/philo/book24.html", note = "Read directly in C. D. Yonge's translation." },
+    { title = "Jewish Antiquities", author = "Josephus", locator = "2.9–10; 4.8.48", url = "https://www.gutenberg.org/ebooks/2848", note = "Read directly in William Whiston's translation." },
+    { id = "book-of-jubilees", locator = "Jubilees 1; 47–48", note = "Chapter 1 quoted from the Wheel of Heaven translation of the Ge'ez; chapters 47 and 48 in R. H. Charles's translation." },
+    { title = "The Assumption of Moses", author = "R. H. Charles (ed. and trans.)", date = "1897", locator = "1:14; 11:8", url = "https://archive.org/details/assumptionofmose00unknuoft", note = "Read directly." },
+    { title = "Pirke Avot: The Sayings of the Jewish Fathers", author = "Joseph I. Gorfinkle (trans.)", date = "1913", locator = "1:1, with note 4", url = "https://www.gutenberg.org/ebooks/8547", note = "Read directly." },
+    { title = "Babylonian Talmud, Sotah 13b–14a", url = "https://www.come-and-hear.com/sotah/sotah_13.html", note = "Read directly in the Soncino translation." },
+    { title = "New Testament: Matthew 17:1–8; Acts 3:22; 7:20–40; 2 Corinthians 3:7–16; Hebrews 3:2–6; Jude 9", url = "/library/acts/", note = "American Standard Version." },
+    { id = "book-of-moses", locator = "Moses 1:1–2", note = "Joseph Smith's revision of Genesis." },
+    { id = "the-qur-an", locator = "4:164; 7:143; 18:60–82; 19:51; 20:9–14; 28:7–9; 33:7", note = "Quoted from Marmaduke Pickthall's translation. The name was counted in the Arabic text." },
+    { title = "Moses and Monotheism, translated by Katherine Jones", author = "Sigmund Freud", date = "1939", locator = "pp. 11, 47–48, 59–60, 76–77, 138–139", url = "https://archive.org/details/mosesandmonothei032233mbp", note = "These pages read directly in a scan of the first English edition." },
+    { title = "Note on Jan Assmann, Moses the Egyptian, Religious Studies Review 25", author = "Scott B. Noegel", date = "1999", locator = "pp. 434–435", note = "Read directly. Assmann's book of 1997 is cited through this review." },
+    { title = "Polytheism and Monotheism in Jan Assmann's Concept of Mosaic Distinction, Nova prisutnost 20", author = "Ivica Musa and Ivan Šestak", date = "2022", locator = "pp. 511–523", url = "https://hrcak.srce.hr/file/413570", note = "Read in the open-access version. Assmann's later books are cited through this article." },
+    { id = "the-book-which-tells-the-truth", locator = "3:7–59; 4:74–75; 7:68", note = "The first Message, on Exodus and Numbers." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "2:50; 2:62–64", note = "The second Message, on the planet of the Eternals." },
+    { title = "Chronicles Concerning Early Babylonian Kings, 2 vols.", author = "L. W. King", date = "1907", locator = "vol. 1, p. 6; vol. 2, pp. 87 ff.", url = "https://archive.org/details/chroniclesconcer01king", note = "Edition of the Sargon legend. Read in the machine text of the scan." },
+    { title = "Genesis, Exodus, and the Composition of the Torah, TheTorah.com", author = "Konrad Schmid", date = "2021", url = "https://www.thetorah.com/article/genesis-exodus-and-the-composition-of-the-torah", note = "A summary of the European revision of the documentary hypothesis." },
+    { title = "The Land of the Shasu (Nomads) of Yhwh at Soleb, Dotawo: A Journal of Nubian Studies 6", author = "Titus Kennedy", date = "2019", locator = "pp. 175–192", url = "https://escholarship.org/uc/item/07x6659z", note = "Open access. The author takes the name for that of the god." },
+    { title = "Articles of Faith, Jewish Encyclopedia", date = "1901–1906", url = "https://www.jewishencyclopedia.com/articles/1832-articles-of-faith", note = "Read directly. Prints the thirteen principles in the form used in the daily prayer book." },
+]
 
 [extra.infobox]
 rows = [
-    ["type", "Hebrew prophet, lawgiver, and deliverer"],
-    ["hebrew", "<span class=\"hebrew\">מֹשֶׁה</span> *Moshe* (or *Mosheh*)"],
-    ["arabic", "<span class=\"arabic\">مُوسَىٰ</span> *Mūsā*"],
-    ["period", "Conventional dating: 13th century BCE (late Bronze Age); the Exodus traditionally dated to c. 1446 BCE (early-Exodus chronology) or c. 1250 BCE (late-Exodus chronology, the dominant academic position)"],
-    ["precessional_age", "Age of Aries (the corpus's precessional reckoning places the Mosaic period around the middle of Aries, which runs from 2370 to 210 BCE)"],
-    ["lifespan", "Traditional 120 years (Deuteronomy 34:7); the figure is theologically significant in Hebrew tradition as the maximum human lifespan after the deluge"],
-    ["parents", "Father Amram of the tribe of Levi; mother Jochebed; siblings Aaron (brother, three years older) and Miriam (sister, the prophetess)"],
-    ["wife", "Zipporah (daughter of Reuel / Jethro, priest of Midian); also a Cushite wife mentioned in Numbers 12:1"],
-    ["sons", "Gershom and Eliezer"],
-    ["principal_biblical_sources", "Exodus 1–40; Leviticus 1–27; Numbers 1–36; Deuteronomy 1–34"],
-    ["key_episodes", "Birth and exposure on the Nile; killing of the Egyptian taskmaster; flight to Midian; burning bush on Horeb; the ten plagues of Egypt; institution of the Passover; parting of the Red Sea; manna and quail in the wilderness; Sinai theophany; reception of the Decalogue and Torah; the golden calf and the breaking of the tablets; construction of the Tabernacle and Ark of the Covenant; the 12 spies and the wilderness wandering; the bronze serpent; the death on Mount Nebo"],
-    ["death", "On Mount Nebo (also called Mount Pisgah) in Moab; buried by YHWH in an unknown location in the valley (Deuteronomy 34:5–6); aged 120 with \"his eye undimmed and his vigor unabated\""],
-    ["mosaic_authorship", "Traditional Jewish and Christian tradition attributes the authorship of the Pentateuch to Moses; mainstream academic scholarship treats the Pentateuch as a composite of multiple source-strata (the documentary hypothesis: J, E, D, P) developed across the period from the 10th through the 5th centuries BCE"],
-    ["framework_significance", "The most operationally specific sustained-contact relationship in the Hebrew Bible; the burning bush event, the Sinai theophany, the 40-day fasts, the Tabernacle and Ark specifications, the pillar of cloud and fire, the bronze serpent, the manna provision, the face-shining phenomenon, and the death-and-unmarked-grave together constitute the densest concentration of operational content for any prophetic figure in the corpus"],
+    ["type", "Prophet and lawgiver of the Hebrew Bible"],
+    ["name", "Hebrew מֹשֶׁה (*Mosheh*); Arabic موسى (*Mūsā*)"],
+    ["main_sources", "Exodus, Leviticus, Numbers and Deuteronomy"],
+    ["family", "Parents Amram and Jochebed, of the tribe of Levi; siblings Aaron and Miriam; wife Zipporah; sons Gershom and Eliezer"],
+    ["setting", "Egypt, Midian, Sinai and Moab"],
+    ["proposed_dates", "16th to 12th century BCE, most often the 13th"],
+    ["death", "On Mount Nebo, aged 120; grave unknown (Deuteronomy 34)"],
 ]
 +++
 
-**Moses** (Hebrew <span class="hebrew">מֹשֶׁה</span>, *Moshe*; Greek *Mōusēs*; Arabic <span class="arabic">مُوسَىٰ</span>, *Mūsā*) is the foundational prophet, lawgiver, and deliverer of the Hebrew Bible, conventionally dated to the 13th century BCE during the late Bronze Age (the middle of the Age of Aries on the corpus's precessional reckoning). The **Pentateuch** — the first five books of the Hebrew Bible (Genesis, Exodus, Leviticus, Numbers, Deuteronomy), known in Jewish tradition as the **Torah** ("instruction") — is largely a Moses biography from Exodus 2 onward, recording his Egyptian birth, his exposure and adoption by the Egyptian royal house, his flight to Midian after killing an Egyptian taskmaster, his commissioning at the **burning bush** on Mount Horeb, his leadership of the Israelite exodus from Egyptian slavery, the parting of the **Red Sea**, the **Sinai theophany** and the reception of the **Decalogue** and the broader Torah, the construction of the **Tabernacle** and the **Ark of the Covenant**, the 40-year wilderness wandering, and his death on **Mount Nebo** before the Israelite entry into Canaan.
+**Moses** (Hebrew מֹשֶׁה, *Mosheh*; Arabic *Mūsā*) is the central human figure of the Torah, the first five books of the Hebrew Bible.
+In Exodus, Leviticus, Numbers and Deuteronomy he leads the Israelites out of slavery in Egypt, receives the law from God at Mount Sinai, guides the people through the wilderness for forty years, and dies within sight of Canaan.
+The last chapter of Deuteronomy says that no later prophet of Israel was his equal.
+
+Jewish tradition calls him “our teacher” and names him as the writer of the Torah.
+The New Testament measures Jesus against him, and the Qur'an mentions him by name more often than any other person.
+Greek-speaking Jews presented him as an inventor, a general and a philosopher, and an Egyptian account of the third century BCE as a rebel priest.
+
+No Egyptian text names him, and nothing found in Egypt or Sinai bears directly on the exodus.
+Most critical scholars regard the Torah as a compilation of several sources, written down long after the events it describes.
+Views of Moses himself range from a leader whose deeds were enlarged by tradition to a figure of literature.
+
+## Name
+
+Exodus explains the name through the pharaoh's daughter, who finds the child in the river: “And she called his name Moses, and said, Because I drew him out of the water” ({% <libref book="exodus" chapter={2} verse={10}> %}Exodus 2:10{% </libref> %}).
+The pun links *Mosheh* with the rare Hebrew verb *mashah*, “to draw out”.
+The grammar does not quite fit, since *mosheh* is an active form, “one who draws out”, where a child pulled from the water would be *mashuy*, “drawn out”.{{ <cite id="1" text="[1]" title="Huddlestun, Was Moses's Name Egyptian?" /> }}
+
+Since the 19th century most scholars have derived the name from Egyptian *msy*, “to give birth”, the element found in royal names such as Thutmose and Ahmose.
+On this view the name once contained that of a god, or was the short name Mose, which is attested in Egypt.{{ <cite id="1" text="[1]" title="Huddlestun, Was Moses's Name Egyptian?" /> }}
+The Egyptologist Thomas Schneider disputes the derivation.
+The Hebrew name has the consonant *shin*, while the same Egyptian element in *Rameses* (Exodus 1:11) is written with *samekh*, and the vowels and the stress differ as well.
+He explains the name from a Semitic root meaning “to draw” or “to glean”.{{ <cite id="2" text="[2]" title="Schneider, Moses' Name Is Semitic, Not Egyptian" /> }}
+
+## In the Hebrew Bible
+
+### Birth and flight to Midian
 
-Moses is recognised as a foundational prophetic figure in all three Abrahamic traditions. In **Judaism**, he is *Mosheh Rabbenu* ("Moses our Teacher"), the principal lawgiver whose authority underlies the entire rabbinic legal tradition and whose status as a prophet is held in classical Jewish thought (Maimonides's thirteen principles) to be qualitatively distinct from that of all other prophets ("no prophet like Moses has arisen in Israel," Deuteronomy 34:10). In **Christianity**, he is the giver of the Mosaic Law that Christ is variously held to have fulfilled, the figure who appears with Elijah at the Transfiguration of Jesus (Matthew 17:1–8), and the principal type for various New Testament figures (most notably Jesus himself, in the typology developed across the Gospels and the Epistle to the Hebrews). In **Islam**, he is **Mūsā**, the prophet named more frequently in the Qur'an than any other figure (approximately 136 explicit name references), and the principal figure whose Pentateuchal account the Qur'anic tradition both confirms and partially reformulates.
+Exodus opens under a king of Egypt who fears the growing Israelite population, sets it to forced labor and orders that newborn sons be thrown into the river ({% <libref book="exodus" chapter={1} verse={8}> %}Exodus 1:8–22{% </libref> %}).
+A woman of the tribe of Levi hides her son for three months, then lays him among the reeds in “an ark of bulrushes”, sealed with pitch ({% <libref book="exodus" chapter={2} verse={3}> %}2:3{% </libref> %}).
+The Hebrew word for this vessel, *tevah*, is also the word for {% <wiki slug="noahs-ark"> %}Noah's ark{% </wiki> %}.
+The pharaoh's daughter finds the child, hires his own mother as nurse, and raises him as her son.
+A later chapter names his parents as Amram and Jochebed ({% <libref book="exodus" chapter={6} verse={20}> %}6:20{% </libref> %}); his brother is Aaron and his sister Miriam ({% <libref book="numbers" chapter={26} verse={59}> %}Numbers 26:59{% </libref> %}).
+
+The adult Moses kills an Egyptian who is beating a Hebrew and flees to Midian, east of Egypt.
+There he marries Zipporah, the daughter of a priest who is called Reuel in one passage and Jethro in others, and keeps his flocks ({% <libref book="exodus" chapter={2} verse={11}> %}Exodus 2:11–22{% </libref> %}).{{ <cite id="exodus" text="[3]" title="Exodus 1–4" /> }}
 
-The Wheel of Heaven framework reads the Moses narrative as preserving an extraordinarily dense record of **operational contact with the Elohim** during the Age of Aries — the most operationally specific sustained-contact relationship in the entire Hebrew Bible. The principal framework-relevant features include: the **burning bush event** ({% <libref book="exodus" chapter={3}> %}Exodus 3{% </libref> %}) as the inaugural commissioning contact; the **Sinai theophany** ({% <libref book="exodus" chapter={19}> %}Exodus 19{% </libref> %}) as a documented aerial-vehicle event with substantial canonical detail; the **40-day fasts on the mountain** ({% <libref book="exodus" chapter={24} verse={18}> %}Exodus 24:18{% </libref> %}, {% <libref book="exodus" chapter={34} verse={28}> %}34:28{% </libref> %}) as sustained-contact periods of unclear operational specifics; the **Tabernacle and Ark of the Covenant specifications** (Exodus 25–31, 35–40) as detailed operational engineering provided "according to the pattern shown you on the mountain"; the **pillar of cloud and fire** ({% <libref book="exodus" chapter={13} verse={21}> %}Exodus 13:21–22{% </libref> %}) as a visible operational presence guiding the Israelites through the wilderness; the **manna provision** ({% <libref book="exodus" chapter={16}> %}Exodus 16{% </libref> %}) as sustained food-supply technology operating across 40 years for a large population; the **bronze serpent** ({% <libref book="numbers" chapter={21} verse={8}> %}Numbers 21:8–9{% </libref> %}) as a specific medical-technology instrument; the **face-shining phenomenon** ({% <libref book="exodus" chapter={34} verse={29}> %}Exodus 34:29–35{% </libref> %}) as the physical aftereffect of close-proximity operational contact; and the **death on Mount Nebo with unmarked burial by YHWH** ({% <libref book="deuteronomy" chapter={34} verse={5}> %}Deuteronomy 34:5–6{% </libref> %}) as a translation-pattern event comparable to the Enoch and Elijah ascensions.
+### The burning bush
 
-Vorilhon's source material (*Le Livre qui dit la vérité*, 1974) treats the Moses narrative as one of the foundational accounts of the Elohim's operational mission during the Age of Aries, with several specific episodes (the burning bush as a rocket landing, the Sinai theophany as a flying vessel arrival, the operational rationale for the laws given on Sinai) developed in the source material's reading of Exodus.{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="Vorilhon (Raël), *Le Livre qui dit la vérité* (1974) — chapter 3, 'Watching Over the Chosen People,' develops the burning-bush-as-rocket and Sinai-as-vessel readings" /> }} The framework's adopted reading develops Vorilhon's specific source-material claims within the broader operational interpretive framework the corpus has developed across the prophetic record.
+At Horeb, “the mountain of the Elohim”, Moses sees a bush that burns without being consumed.
+*Elohim* is the Hebrew word usually translated “God”; the rendering quoted here leaves it in place, together with the four letters of the divine name.
+
+> “And the messenger of YHWH appeared to him in a flame of fire from the midst of the bush. He looked, and behold, the bush was burning with fire, yet the bush was not consumed.”
+> ({% <libref book="exodus-woh" chapter={3} verse={2}> %}Exodus 3:2{% </libref> %})
 
-## Etymology of the name
+The one who appears is first a messenger, or angel; two verses later the voice that speaks from the bush is God's.
+Moses is told to remove his sandals, because the ground is holy, and he hides his face.
+He is then sent to bring the Israelites out of Egypt.
 
-The Hebrew name **<span class="hebrew">מֹשֶׁה</span>** (*Mosheh*, conventionally transliterated *Moshe*) has a contested etymology that involves both a **Hebrew popular etymology** preserved in the biblical text itself and a **mainstream Egyptological derivation** developed by modern scholars.
+Moses raises one objection after another, and the second is a request for the name of the one who sends him.
+The answer is *ehyeh asher ehyeh*, “I am that I am”, or “I will be what I will be” ({% <libref book="exodus-woh" chapter={3} verse={14}> %}3:14{% </libref> %}).
+The next verse gives the name {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %} and says: “This is my name forever” ({% <libref book="exodus-woh" chapter={3} verse={15}> %}3:15{% </libref> %}).
+The narrative thus derives the name from the verb “to be”.
+Moses also pleads that he is “slow of speech, and of a slow tongue” ({% <libref book="exodus" chapter={4} verse={10}> %}4:10{% </libref> %}), and Aaron is appointed to speak for him.
+On the road back to Egypt, at a lodging place, God attacks him and tries to kill him; Zipporah averts the danger by circumcising their son, an episode that the text leaves unexplained ({% <libref book="exodus" chapter={4} verse={24}> %}4:24–26{% </libref> %}).
+
+### Egypt and the sea
+
+Moses and Aaron demand the release of the people, and the pharaoh refuses.
+Ten plagues follow, from the river turned to blood to the death of the firstborn, which leads to the departure and is tied to the feast of Passover ({% <libref book="exodus" chapter={7} verse={1}> %}Exodus 7–12{% </libref> %}).
+The last plague is announced as a judgment “against all the gods of Egypt” ({% <libref book="exodus" chapter={12} verse={12}> %}12:12{% </libref> %}).
+
+By day a pillar of cloud goes before the people, by night a pillar of fire, and when the Egyptian army comes near the pillar moves behind them and stands between the two camps ({% <libref book="exodus" chapter={13} verse={21}> %}Exodus 13:21–22{% </libref> %}; {% <libref book="exodus" chapter={14} verse={19}> %}14:19–20{% </libref> %}).
+At the sea the army overtakes the fugitives:
 
-### The Hebrew popular etymology (Exodus 2:10)
+> “And Moses stretched out his hand over the sea; and YHWH drove back the sea by a strong east wind all night, and made the sea into dry land, and the waters were split apart.”
+> ({% <libref book="exodus-woh" chapter={14} verse={21}> %}Exodus 14:21{% </libref> %})
+
+The verse joins two pictures: a wind that blows the whole night and a sea that splits at Moses's gesture.
+In the next verse the water stands as a wall on both sides.
+The Hebrew name, *yam suf*, is usually understood as “Sea of Reeds”; “Red Sea” comes from the Greek translation.{{ <cite id="4" text="[4]" title="Mazar, pp. 60–61" /> }}
+The victory song that follows ({% <libref book="exodus" chapter={15} verse={1}> %}15:1–18{% </libref> %}) is widely held to be among the oldest poetry in the Bible.
+The poem itself names neither Moses nor Israel.{{ <cite id="5" text="[5]" title="Friedman, The Historical Exodus" /> }}
+
+### Sinai and the law
 
-{% <libref book="exodus" chapter={2} verse={10}> %}Exodus 2:10{% </libref> %} provides the canonical biblical etymology in the context of the birth narrative: Pharaoh's daughter, having drawn the infant Moses from the Nile, "called his name Moses, because, she said, *I drew him out of the water*" (Hebrew *ki min ha-mayim meshitihu*, "for from the waters I drew him out"). The name is here connected to the Hebrew verb **מָשָׁה** (*māshāh*, "to draw out"), with the name treated as the participial form "the one who draws out" — though biblical scholars have long noted that the standard Hebrew passive form would be *māshūy* ("drawn out") rather than *Mosheh* ("drawer"), creating a philological problem with the popular etymology.
+In the third month the people reach Sinai, and God descends on the mountain in fire, smoke and earthquake ({% <libref book="exodus-woh" chapter={19} verse={18}> %}Exodus 19:18{% </libref> %}).
+“Moses spoke, and the Elohim answered him by a voice” ({% <libref book="exodus-woh" chapter={19} verse={19}> %}19:19{% </libref> %}).
+The Ten Commandments are spoken to the people, who are afraid and ask Moses to listen in their place.
+From here on he is the mediator of the law.
+He writes down “all the words of YHWH”, seals the covenant with blood, and with Aaron, two of Aaron's sons and seventy elders sees the God of Israel and eats and drinks before him ({% <libref book="exodus-woh" chapter={24} verse={4}> %}24:4–11{% </libref> %}).
+He then stays on the mountain forty days and forty nights and receives stone tablets “written with the finger of God” ({% <libref book="exodus" chapter={31} verse={18}> %}31:18{% </libref> %}), along with instructions for the {% <wiki slug="tabernacle"> %}Tabernacle{% </wiki> %} and the {% <wiki slug="ark-of-the-covenant"> %}Ark of the Covenant{% </wiki> %}.
+
+While he is away the people make a golden calf.
+God offers to destroy them and to make a new nation from Moses.
+Moses argues against it, and “Jehovah repented of the evil which he said he would do unto his people” ({% <libref book="exodus" chapter={32} verse={14}> %}32:14{% </libref> %}).
+*Jehovah* is the form of the name Yahweh in the American Standard Version of 1901, from which this verse is quoted.
+Coming down, he breaks the tablets, grinds the calf to powder, and orders a killing in which about three thousand die ({% <libref book="exodus" chapter={32} verse={19}> %}32:19–28{% </libref> %}).
+He then asks to be blotted out of God's book if the people cannot be forgiven ({% <libref book="exodus" chapter={32} verse={32}> %}32:32{% </libref> %}).
+
+Two statements about his access to God stand close together in the following chapter.
+In a tent outside the camp, “YHWH would speak to Moses face to face, as a man speaks to his friend” ({% <libref book="exodus-woh" chapter={33} verse={11}> %}33:11{% </libref> %}).
+When Moses asks to see God's glory he is told: “You cannot see my face, for man shall not see me and live” ({% <libref book="exodus-woh" chapter={33} verse={20}> %}33:20{% </libref> %}).
+The chapter does not reconcile the two.
+
+After a second stay on the mountain “the skin of his face shone”, and he covers it with a veil ({% <libref book="exodus" chapter={34} verse={29}> %}34:29–35{% </libref> %}).
+The verb, *qaran*, is related to *qeren*, “horn”.
+The Greek and Aramaic versions understood it as glory or light.
+Aquila, a Jewish translator of the second century CE, and Jerome, in the Latin Vulgate, wrote that the face was “horned”.
+Horned figures of Moses appear in art from the 11th century, and the best known is Michelangelo's statue in Rome.
+The biblical scholar Brent Strawn compares the horns and the radiance of Mesopotamian gods and thinks the Hebrew may have meant both.{{ <cite id="6" text="[6]" title="Strawn, Moses' Shining or Horned Face?" /> }}
 
-### The Egyptian etymology
+### In the wilderness
 
-The dominant mainstream Egyptological position derives the name from the Egyptian **mose** or **mes** / **msy** ("son, born of"), a common element in New Kingdom Egyptian theophoric names where the divine name of a particular deity is combined with the *-mose* element to produce names such as:
+The people are fed with manna and quail and drink water from a rock ({% <libref book="exodus-woh" chapter={16} verse={4}> %}Exodus 16–17{% </libref> %}).
+On Jethro's advice Moses appoints judges to share his work ({% <libref book="exodus" chapter={18} verse={13}> %}18:13–26{% </libref> %}), and seventy elders later receive part of his spirit ({% <libref book="numbers" chapter={11} verse={16}> %}Numbers 11:16–29{% </libref> %}).
+Because the people refuse to enter Canaan after the report of the spies, they must wander for forty years ({% <libref book="numbers" chapter={14} verse={33}> %}14:33–34{% </libref> %}).
 
-- **Thutmose** (*Ḏḥwty-ms*, "Thoth is born" / "son of Thoth") — the name of four New Kingdom pharaohs of the Eighteenth Dynasty (15th–14th centuries BCE)
-- **Ahmose** (*Yʿḥ-ms*, "the Moon is born") — the name of the founder of the Eighteenth Dynasty
-- **Ramose** / **Ramesses** (*Rʿ-ms-sw*, "Ra is born" / "born of Ra") — the name of multiple Nineteenth-Twentieth Dynasty pharaohs
-- **Ptahmose** (*Ptḥ-ms*, "Ptah is born") — a common name in the New Kingdom
+When Aaron and Miriam challenge him, God distinguishes Moses from every other prophet.
+Others receive visions and dreams, but “with him will I speak mouth to mouth, even manifestly, and not in dark speeches” ({% <libref book="numbers" chapter={12} verse={8}> %}12:8{% </libref> %}).
+At Meribah he is told to speak to a rock and strikes it twice.
+For this he and Aaron are barred from the promised land ({% <libref book="numbers" chapter={20} verse={7}> %}20:7–13{% </libref> %}).
+He makes a bronze serpent on a pole that heals snakebite ({% <libref book="numbers" chapter={21} verse={4}> %}21:4–9{% </libref> %}).
+After a war against Midian he orders the killing of the captive boys and of every woman who is not a virgin ({% <libref book="numbers" chapter={31} verse={15}> %}31:15–18{% </libref> %}).{{ <cite id="numbers" text="[7]" title="Numbers 11–14; 20–21; 31" /> }}
 
-The Egyptian etymology reads the name *Moshe* as the *-mose* element abstracted from a theophoric name, yielding the simple meaning "son" or "born of [unspecified deity]." The interpretive significance is operationally interesting: a foundling named simply "born" or "son" (without a patronymic) is contextually appropriate for an infant of unknown parentage adopted into the Egyptian royal house. On this reading, the Hebrew popular etymology of Exodus 2:10 is a later interpretive overlay — a Hebrew folk-etymology applied to a foreign-language name whose original meaning had been lost or was not communicated.
+### Death on Mount Nebo
 
-A minority position, advanced by the Egyptologist Kenneth Kitchen and others, argues against the Egyptian derivation on phonological grounds: the Hebrew *shin* (<span class="hebrew">שׁ</span>) does not regularly correspond to the Egyptian *s* of *ms* / *msy* in the relevant period. The phonological argument is contested in subsequent scholarship, with most contemporary Egyptologists treating the Egyptian etymology as the most plausible derivation despite the imperfect phonological correspondence.
+Deuteronomy is framed as Moses's farewell speeches in Moab, east of the Jordan.
+He promises that God will raise up “a prophet from the midst of thee, of thy brethren, like unto me” ({% <libref book="deuteronomy" chapter={18} verse={15}> %}Deuteronomy 18:15{% </libref> %}), writes down the law and hands it to the priests.
+He then climbs Mount Nebo, sees the land, and dies at the age of 120.
 
-### The framework's reading of the etymology
+> “And he buried him in the valley in the land of Moab over against Beth-peor: but no man knoweth of his sepulchre unto this day.”
+> ({% <libref book="deuteronomy" chapter={34} verse={6}> %}Deuteronomy 34:6{% </libref> %})
 
-The framework's adopted reading does not require a definitive resolution of the Hebrew-vs-Egyptian etymology question; both etymologies are operationally interesting in different ways. The Egyptian derivation supports the broader reading of Moses's deep integration into the New Kingdom Egyptian elite (an Egyptian-named foundling raised in the Egyptian royal house, subsequently leading the Hebrew slave population out of Egypt) — a reading that emphasises Moses's biculturalism and his access to Egyptian operational technology and bureaucratic competence. The Hebrew popular etymology emphasises the *drawing-out* motif (preserving the operational pattern of selected human figures being "drawn out" of their original contexts for prophetic missions) that recurs across the broader prophetic record.
+The subject of “buried” is most naturally God.
+The book closes with the judgment that no prophet has arisen in Israel “like unto Moses, whom Jehovah knew face to face” ({% <libref book="deuteronomy" chapter={34} verse={10}> %}34:10{% </libref> %}).{{ <cite id="deuteronomy" text="[8]" title="Deuteronomy 18; 31; 34" /> }}
 
-### Cross-tradition transliterations
+### Outside the Torah
 
-The name has been transliterated across many languages over the subsequent three millennia, including: Greek *Mōusēs* (Μωυσῆς, the Septuagint and New Testament form); Latin *Moses*; Arabic *Mūsā* (<span class="arabic">مُوسَىٰ</span>, the Qur'anic form); French *Moïse*; Italian *Mosè*; Spanish and Portuguese *Moisés*; German *Moses*; Russian *Moisey* (Моисей); Armenian *Movses* (Մովսես). The English form *Moses* derives from the Greek via Latin and remains the standard contemporary English transliteration.
+The prophets seldom name Moses.
+Micah lists “Moses, Aaron, and Miriam” as the leaders of the exodus ({% <libref book="micah" chapter={6} verse={4}> %}Micah 6:4{% </libref> %}), and Hosea says only that Israel came out of Egypt “by a prophet” ({% <libref book="hosea" chapter={12} verse={13}> %}Hosea 12:13{% </libref> %}).
+The book of Joshua already knows a written “book of the law of Moses” ({% <libref book="joshua" chapter={8} verse={31}> %}Joshua 8:31{% </libref> %}).
+Two notices tie him to later sanctuaries: the priests of Dan descended from his grandson Jonathan ({% <libref book="judges" chapter={18} verse={30}> %}Judges 18:30{% </libref> %}), and King Hezekiah of Judah destroyed “the brazen serpent that Moses had made”, to which people were burning incense ({% <libref book="2-kings" chapter={18} verse={4}> %}2 Kings 18:4{% </libref> %}).
 
-## In Jewish, Christian, and Islamic tradition
+## Authorship of the Torah
 
-The biographical record of Moses in the mainstream Abrahamic traditions is extensive and theologically central. The principal sources are the **Pentateuch** itself (especially Exodus 1–40, Leviticus 1–27, Numbers 1–36, and Deuteronomy 1–34), with substantial additional material in the **prophetic** and **wisdom** literature of the Hebrew Bible, the **Qur'an** (where Moses appears across many surahs, particularly Surah 7 *al-Aʿrāf*, Surah 20 *Ṭā Hā*, Surah 26 *al-Shuʿarāʾ*, and Surah 28 *al-Qaṣaṣ*), and the extensive subsequent **midrashic**, **patristic**, and **hadith-tafsīr** traditions. The biographical chronology presented below follows the canonical Pentateuchal account; specific details vary across the three Abrahamic traditions, and the modern academic historical-critical scholarship has engaged the question closely of how reliably the Pentateuchal account preserves Bronze Age Egyptian and Levantine historical content.
+The Torah says that Moses wrote particular texts: a memorial of the war with Amalek ({% <libref book="exodus-woh" chapter={17} verse={14}> %}Exodus 17:14{% </libref> %}), the covenant laws of Sinai (24:4), a list of camping places ({% <libref book="numbers" chapter={33} verse={2}> %}Numbers 33:2{% </libref> %}) and “this law” in Deuteronomy ({% <libref book="deuteronomy" chapter={31} verse={9}> %}Deuteronomy 31:9{% </libref> %}).
+It does not say that he wrote all five books.
+Later Judaism and Christianity ascribed the whole to him.
+The rabbis discussed the last eight verses, which report his death.
+One opinion in the Babylonian Talmud gives them to Joshua; another holds that God dictated them and “Moses wrote with tears”.{{ <cite id="9" text="[9]" title="Bava Batra 14b–15a" /> }}
 
-### The historical and chronological context
+In the 12th century the Spanish Jewish commentator Abraham ibn Ezra hinted at verses that seemed later than Moses.
+In 1670 the philosopher Baruch Spinoza drew the conclusion openly.
+The books speak of Moses in the third person, compare him with the prophets who came after him and use place names of a later time, so that it is “clearer than the sun at noonday that the Pentateuch was not written by Moses”.{{ <cite id="10" text="[10]" title="Theologico-Political Treatise, chapter 8" /> }}
 
-The Mosaic period is conventionally dated to the **13th century BCE**, in the late Bronze Age. Two principal chronological positions are debated:
+Critical scholarship of the 18th and 19th centuries divided the Torah into sources.
+In the classic form of this documentary hypothesis there are four, known by the letters J, E, D and P.
+The German scholar Julius Wellhausen argued in 1878 that the priestly law was the latest of them, and that the “law of Moses” is the starting point of Judaism after the exile and not of ancient Israel.{{ <cite id="wellhausen-prolegomena" text="[11]" title="Prolegomena, Introduction" /> }}
+One of the oldest clues is the divine name.
+In Exodus 3 and again in {% <libref book="exodus" chapter={6} verse={3}> %}Exodus 6:3{% </libref> %} the name Yahweh is first revealed to Moses, while other passages have people use it from the earliest generations.{{ <cite id="5" text="[5]" title="Friedman, The Historical Exodus" /> }}
+Scholars today disagree about the number, extent and dates of the sources, and many now distinguish only a Priestly strand from other material that they call non-Priestly.{{ <cite id="34" text="[34]" title="Schmid 2021" /> }}
+That the Torah is composite is the general view outside traditional Judaism and conservative Christianity.
 
-- **The early-Exodus chronology** places the Exodus at c. 1446 BCE, based on the 1 Kings 6:1 statement that the Exodus occurred 480 years before the fourth year of Solomon (c. 966 BCE). On this reading, the Pharaoh of the Exodus is generally identified with Amenhotep II (c. 1450–1425 BCE) or Thutmose III (c. 1479–1425 BCE).
-- **The late-Exodus chronology** places the Exodus at c. 1250–1230 BCE, based on archaeological evidence from the destruction layers of various Late Bronze Age Canaanite cities and the mention of "Israel" in the Merneptah Stele (c. 1208 BCE — the earliest extrabiblical reference to Israel as a people). On this reading, the Pharaoh of the Exodus is generally identified with Ramesses II (c. 1279–1213 BCE) or his successor Merneptah (c. 1213–1203 BCE).
+## Date and historicity
 
-The mainstream contemporary academic position broadly favours the late-Exodus chronology, with the Pharaoh of the Exodus most commonly identified with Ramesses II. The corpus's precessional reckoning places the Mosaic period around the middle of the Age of Aries (2370 to 210 BCE), with the late-Exodus dating (c. 1250 BCE) falling near the centre of this age.
+### The evidence
 
-The **historicity of Moses** as an individual figure is contested in mainstream scholarship. Positions range from historical-conservative readings (the canonical narrative substantially reflects a historical figure of the 13th century BCE) through moderate-skeptical readings (a historical figure exists behind the tradition but the canonical narrative has been substantially elaborated) to skeptical-academic positions (the Moses figure is a literary composite or symbolic figure with no individual historical referent). The framework's reading depends on the broad reliability of the canonical narrative for its operational content but does not require a specific resolution of the academic-historical question of the figure's individual historicity.
+The Bible gives no name for the pharaoh of the exodus.
+{% <libref book="1-kings" chapter={6} verse={1}> %}1 Kings 6:1{% </libref> %} counts 480 years from the exodus to the fourth year of Solomon, which leads to about 1450 BCE.{{ <cite id="12" text="[12]" title="Dever, Archeology of the Hebrew Bible" /> }}
+The store city Raamses ({% <libref book="exodus" chapter={1} verse={11}> %}Exodus 1:11{% </libref> %}) points instead to the 13th century, when Ramesses II built his city Pi-Ramesse in the eastern Nile Delta.{{ <cite id="4" text="[4]" title="Mazar, p. 59" /> }}
+Proposed dates run from the 16th to the early 12th century.{{ <cite id="13" text="[13]" title="Meyers, Exodus, p. 8" /> }}
 
-### Birth, exposure, and adoption (Exodus 1:1–2:10)
+The oldest mention of Israel outside the Bible is the victory inscription of the pharaoh Merneptah, from the late 13th century BCE, which places Israel in Canaan and says nothing of an escape from Egypt.{{ <cite id="12" text="[12]" title="Dever, Archeology of the Hebrew Bible" /> }}
+Carol Meyers, an archaeologist and biblical scholar at Duke University, sums up a century of research: no text found in Egypt mentions Moses or Aaron, and no trace of a migrating people has been found in Sinai.
+Kadesh Barnea, where Numbers has the people camp, has no remains of that period.
+The villages that appear in the hills of Canaan after 1200 BCE continue Canaanite culture.{{ <cite id="13" text="[13]" title="Meyers, Exodus, pp. 5–7" /> }}
+The biblical figure of about 600,000 men on foot ({% <libref book="exodus" chapter={12} verse={37}> %}Exodus 12:37{% </libref> %}) is not accepted as history by critical scholars.{{ <cite id="4" text="[4]" title="Mazar, p. 60" /> }}
 
-The Moses narrative opens with the **enslavement of the Israelites** in Egypt after the death of Joseph and the rise of "a new king who knew not Joseph" ({% <libref book="exodus" chapter={1} verse={8}> %}Exodus 1:8{% </libref> %}). The new Pharaoh, fearing the increasing Israelite population, institutes forced labour and subsequently orders the killing of all male Hebrew infants. Moses is born to **Amram** (of the tribe of Levi) and **Jochebed**; the family includes an older sister (Miriam) and an older brother (Aaron, three years Moses's senior). Moses's mother hides him for three months, then places him in a waterproofed reed basket (the Hebrew *tevah*, the same word used for Noah's Ark) and sets him afloat on the Nile.
+Other details fit an Egyptian setting.
+West Semitic people lived in the eastern Delta through most of the second millennium BCE, captives from Canaan were brought to Egypt as slaves,{{ <cite id="13" text="[13]" title="Meyers, Exodus, pp. 8–9" /> }} and Egyptian papyri report small groups of slaves escaping into Sinai.{{ <cite id="4" text="[4]" title="Mazar, pp. 59–60" /> }}
 
-The basket is discovered by **Pharaoh's daughter** (named in subsequent Jewish tradition as Bithiah, though unnamed in the canonical text) while bathing in the Nile. She adopts the infant and names him **Moses** (with the Hebrew popular etymology described above). Miriam, who has been watching, offers to find a Hebrew wet-nurse — and brings Jochebed, who nurses her own son in the Egyptian palace. Moses is consequently raised within the Egyptian royal house with full Egyptian education ("Moses was instructed in all the wisdom of the Egyptians," Acts 7:22) while retaining knowledge of his Hebrew origins.
+### Positions
 
-### The killing of the Egyptian and flight to Midian (Exodus 2:11–22)
+**A historical exodus.** The Egyptologist James K. Hoffmeier defended the authenticity of the tradition in *Israel in Egypt* (1997).
+He relied on the Semitic presence in the Delta, on the identification of the places named in Exodus, and on the Egyptian background of the story of Moses's birth.{{ <cite id="14" text="[14]" title="Hess, review of Israel in Egypt" /> }}
 
-As an adult, Moses observes an Egyptian taskmaster beating a Hebrew slave and kills the Egyptian, burying the body in the sand. The act is discovered, and Pharaoh seeks Moses's death. Moses flees east into the Sinai/Arabian desert, reaching **Midian** — a region east of the Gulf of Aqaba, traditionally associated with descendants of Abraham through his second wife Keturah. At a well, Moses encounters the seven daughters of the priest of Midian (**Reuel**, also called **Jethro**); he defends them from hostile shepherds and is invited to the priest's household. Moses marries **Zipporah**, one of Jethro's daughters, and they have two sons: **Gershom** ("a stranger there," memorialising Moses's exile) and **Eliezer** ("my God is help"). Moses spends approximately **40 years** in Midian as a shepherd of Jethro's flocks before the burning bush event.
+**A small historical core.** The archaeologist Amihai Mazar calls the exodus “a national saga” that cannot be accepted as a historical event, and conjectures that it goes back to a group of slaves who fled the Delta in the late 13th century.{{ <cite id="4" text="[4]" title="Mazar, p. 60" /> }}
+William Dever, an archaeologist of ancient Israel, says of the missing evidence: “That doesn't mean it didn't happen. But I think it does mean what happened was rather more modest.”{{ <cite id="12" text="[12]" title="Dever, Archeology of the Hebrew Bible" /> }}
+The biblical scholar Richard Elliott Friedman argues that only the Levites, the priestly tribe of Moses, came out of Egypt.
+He points to Levites with Egyptian names, such as Hophni and Phinehas, and to the sources in which the plagues are told, all of which he traces to Levite writers.{{ <cite id="5" text="[5]" title="Friedman, The Historical Exodus" /> }}
+The biblical scholar Frank Moore Cross and others proposed that a “Moses group” came by way of Midian and Edom, south of Canaan, and brought the worship of Yahweh with it; an Egyptian inscription of the time of Ramesses II sets a name resembling Yahweh beside the nomads of that region.{{ <cite id="4" text="[4]" title="Mazar, p. 95" /> }}
+The same name stands in an older list at Soleb in Nubia, from the reign of Amenhotep III in the 14th century BCE.{{ <cite id="35" text="[35]" title="Kennedy, The Land of the Shasu (Nomads) of Yhwh at Soleb" /> }}
 
-### The burning bush and the divine commission (Exodus 3:1–4:17)
+**A late composition.** The archaeologist Israel Finkelstein points out that many places in the wandering narrative were not inhabited before the eighth or seventh century BCE.
+He suggests that an old story of a humiliated pharaoh was given its shape in the kingdom of Judah under King Josiah, when Judah and Egypt were rivals.{{ <cite id="4" text="[4]" title="Finkelstein, pp. 51–52" /> }}
+The most skeptical scholars date the texts to the Persian period or later and regard the exodus as an invention.{{ <cite id="13" text="[13]" title="Meyers, Exodus, p. 3" /> }}
 
-The decisive event of Moses's prophetic commissioning occurs at **Mount Horeb** (the alternate name for Mount Sinai, used predominantly in Deuteronomy and in some Exodus passages). Moses is grazing Jethro's flock at "the back of the wilderness" when he sees an unusual phenomenon: a bush burning with fire but not being consumed ({% <libref book="exodus" chapter={3} verse={2}> %}Exodus 3:2{% </libref> %}). The Hebrew text specifies that "the angel of YHWH appeared to him in a flame of fire from the midst of a bush" (*mal'akh YHWH ʾēlāyw bə-labbat-ʾēsh mi-tōkh ha-sneh*).
+On Moses himself the evidence allows less.
+John Huddlestun, a scholar of the Hebrew Bible, observes that a Moses of the 13th century is an assumption many scholars are “increasingly less inclined to accept”.{{ <cite id="1" text="[1]" title="Huddlestun, Was Moses's Name Egyptian?" /> }}
+Meyers thinks it possible that “a charismatic leader, a Moses,” led a few people out of Egypt, and that tradition then gave him every office of national leadership.
+She describes the result as mnemohistory, the past as a community remembers it.{{ <cite id="15" text="[15]" title="Meyers, Moses and the Exodus" /> }}
 
-Approaching the bush, Moses hears a voice calling his name and identifying itself as "the God of your father, the God of Abraham, the God of Isaac, and the God of Jacob" ({% <libref book="exodus" chapter={3} verse={6}> %}Exodus 3:6{% </libref> %}). The voice instructs Moses to remove his sandals because "the place where you stand is holy ground." The Hebrew term *qodesh* ("holy") here is operationally significant; the framework reads it not as a purely theological-aesthetic category but as preserving operational content about the specific physical conditions at the contact site.
+## Parallels to the birth story
 
-The voice commissions Moses to return to Egypt and lead the Israelites out of slavery. Moses raises a series of objections (his inadequacy, his ignorance of the divine name, the people's likely disbelief, his inability to speak well), each of which is answered: he is given the divine name (the **Tetragrammaton YHWH** in {% <libref book="exodus" chapter={3} verse={14}> %}Exodus 3:14{% </libref> %}, with the famous self-identification *ʾehyeh ʾasher ʾehyeh* — "I am that I am" / "I will be what I will be"), three confirmatory signs (his staff turning into a serpent, his hand becoming leprous and then restored, water from the Nile turning to blood), and Aaron is appointed as his spokesman.
+The closest parallel to Exodus 2 is the birth legend of Sargon of Akkad, king in Mesopotamia in the third millennium BCE, told in a cuneiform text in his own voice.
+The main copies come from the library of the Assyrian king Ashurbanipal at Nineveh, of the 7th century BCE; how much older the story is they do not show.{{ <cite id="33" text="[33]" title="King, Chronicles, vol. 1, p. 6; vol. 2, p. 87" /> }}
+His mother, a high priestess, sets him on the Euphrates in a basket of reeds sealed with bitumen; a water drawer named Akki finds and raises him, and the goddess Ishtar favors him.
 
-### The plagues of Egypt and the Exodus (Exodus 5–14)
+The biblical scholar Nahum Sarna stressed the differences.
+Sargon's mother abandons a child she may not have, while the mother of Moses is saving hers, places the basket among the reeds of the bank and has it watched.
+Sargon's origin remains hidden from his finder; the princess knows at once that the boy is a Hebrew.{{ <cite id="16" text="[16]" title="Sarna, Moses as Abandoned Hero" /> }}
 
-Moses returns to Egypt with Aaron and confronts Pharaoh, demanding the release of the Israelites. Pharaoh refuses, and increases the Israelites' labour burden. The confrontation escalates through the **ten plagues of Egypt**:
+## Later traditions
 
-1. The Nile turned to blood (Exodus 7:14–25)
-2. Frogs (Exodus 8:1–15)
-3. Lice / gnats (Exodus 8:16–19)
-4. Flies (Exodus 8:20–32)
-5. Death of livestock (Exodus 9:1–7)
-6. Boils (Exodus 9:8–12)
-7. Hail and fire (Exodus 9:13–35)
-8. Locusts (Exodus 10:1–20)
-9. Three days of darkness (Exodus 10:21–29)
-10. Death of the Egyptian firstborn (Exodus 11–12)
+### Egypt and the Greek-speaking world
 
-The tenth plague is preceded by the **institution of the Passover** (*Pesaḥ*), with detailed instructions for the slaughter of the lamb, the marking of the doorposts with blood, the consumption of the lamb with unleavened bread (*matzah*) and bitter herbs (*maror*), and the establishment of the festival as a perpetual commemoration of the event.
+The Egyptian priest Manetho, writing in Greek in the third century BCE, told of lepers and other impure people who were settled at Avaris in the Delta.
+They chose as leader a priest of Heliopolis named Osarsiph, who forbade them to worship the Egyptian gods, called in allies from Jerusalem and ravaged Egypt for thirteen years before they were driven out to Syria.
+The account ends with the statement that Osarsiph changed his name “and he was called Moses”.
+It survives because the Jewish historian Josephus quoted it in the first century CE in order to refute it.{{ <cite id="17" text="[17]" title="Against Apion 1.26–32" /> }}
 
-After the tenth plague, Pharaoh releases the Israelites; they depart Egypt under Moses's leadership, "about 600,000 men on foot, besides children" ({% <libref book="exodus" chapter={12} verse={37}> %}Exodus 12:37{% </libref> %}) — a figure that, with women and children, implies a population of approximately 2 million people. The figure is one of the historically contested elements of the Exodus tradition; mainstream academic positions range from accepting the number as accurate through reading it as a literary number through proposing that the Hebrew *eleph* (conventionally rendered "thousand") may here mean "military unit" or "clan."
+Jewish writers in Greek answered with portraits of their own.
+In Artapanus, a Jewish author of about the second century BCE, Moses is adopted by a childless princess, teaches the Greek singer Orpheus, invents ships and engines, divides Egypt into districts, founds its animal cults and is honored by the priests as Hermes.
+The tragic poet Ezekiel, of the same period, lets Moses dream of a throne on Mount Sinai whose occupant hands him scepter and crown and gives him his seat.{{ <cite id="18" text="[18]" title="Preparation for the Gospel 9.27–29" /> }}
+The philosopher Philo of Alexandria (first century CE) called him “the greatest and most perfect man that ever lived”, and described him as king, lawgiver, high priest and prophet in one person.{{ <cite id="19" text="[19]" title="On the Life of Moses 1.1; 2.3" /> }}
+Josephus made him an Egyptian general who defeats the Ethiopians.{{ <cite id="20" text="[20]" title="Antiquities 2.10" /> }}
 
-Pharaoh subsequently changes his mind and pursues the Israelites with his army. At the **Sea of Reeds** (*Yam Suph*, conventionally rendered "Red Sea" but possibly referring to a different body of water — a reed-sea or marsh region in the northern Sinai), Moses stretches out his staff over the sea, "and YHWH caused the sea to go back by a strong east wind all that night, and made the sea dry land" ({% <libref book="exodus" chapter={14} verse={21}> %}Exodus 14:21{% </libref> %}). The Israelites cross on dry ground; the Egyptian army follows and is destroyed when the waters return. The **Song of the Sea** (Exodus 15) — a hymn of victory attributed to Moses and Miriam — is one of the oldest surviving Hebrew literary compositions, generally dated by mainstream linguists to the 13th–12th centuries BCE on philological grounds.
+The unknown grave invited explanation.
+Philo wrote that Moses was buried “not by mortal hands, but by immortal powers”.{{ <cite id="19" text="[19]" title="On the Life of Moses 2.291" /> }}
+In Josephus a cloud covers him and he disappears; Moses had written that he died, Josephus explains, for fear that people would say he had gone to God because of his virtue.{{ <cite id="20" text="[20]" title="Antiquities 4.8.48" /> }}
 
-### The wilderness wandering and the Sinai theophany (Exodus 15:22–40:38)
+### Jubilees and the Testament of Moses
 
-The Israelites journey through the wilderness toward Mount Sinai. During this initial wilderness period, three operationally significant phenomena are recorded:
+The {% <wiki slug="book-of-jubilees"> %}Book of Jubilees{% </wiki> %}, of the second century BCE, presents itself as a revelation to Moses during the forty days on Sinai, where an angel tells him to write “from the beginning of creation” ({% <libref book="jubilees-woh" chapter={1} verse={27}> %}Jubilees 1:27{% </libref> %}).
+Its retelling of his life has his father teach him writing, and the attack at the lodging place comes from Mastema, the prince of the evil spirits, instead of from God ({% <libref book="book-of-jubilees" chapter={48} verse={2}> %}Jubilees 48:2–3{% </libref> %}).{{ <cite id="book-of-jubilees" text="[21]" title="Jubilees 1; 47–48" /> }}
 
-- **The pillar of cloud and fire** ({% <libref book="exodus" chapter={13} verse={21}> %}Exodus 13:21–22{% </libref> %}) — "YHWH went before them by day in a pillar of cloud to lead them along the way, and by night in a pillar of fire to give them light, so that they could travel by day or night." The pillar is described as visible to the entire Israelite population throughout the 40-year wilderness period.
-- **The manna and quail** ({% <libref book="exodus" chapter={16}> %}Exodus 16{% </libref> %}) — when the Israelites complain of hunger, food provision is established. Quail arrives at evening; "a fine flake-like thing, fine as hoarfrost on the ground" appears each morning as **manna** (*mān hū*, "what is it?" — the Israelite response on first seeing it). The manna provision continues for 40 years until the Israelites enter the cultivated land of Canaan (Joshua 5:12).
-- **Water from the rock** ({% <libref book="exodus" chapter={17} verse={1}> %}Exodus 17:1–7{% </libref> %}) — at Rephidim, when the Israelites complain of thirst, Moses strikes a rock with his staff and water flows out, sustaining the population.
+The Testament of Moses, also called the Assumption of Moses, survives in one Latin manuscript and is usually dated to the early first century CE.
+In it Moses tells Joshua that God prepared him “before the foundation of the world”, to be “the mediator of His covenant” (1:14).
+Joshua answers that no place is worthy of his burial: “all the world is thy sepulchre” (11:8).{{ <cite id="22" text="[22]" title="Assumption of Moses 1:14; 11:8" /> }}
 
-After approximately three months, the Israelites reach **Mount Sinai** (also called Mount Horeb). The **Sinai theophany** ({% <libref book="exodus" chapter={19}> %}Exodus 19{% </libref> %}) is the most dramatic single event in the entire Hebrew Bible. The Israelites are warned not to approach the mountain ("whoever touches the mountain shall surely die," {% <libref book="exodus" chapter={19} verse={12}> %}Exodus 19:12{% </libref> %}); a boundary is set around its base. On the third day:
+### Rabbinic Judaism
 
-> There were thunders and lightnings and a thick cloud on the mountain, and a very loud trumpet blast, so that all the people in the camp trembled. Then Moses brought the people out of the camp to meet God, and they stood at the foot of the mountain. Now Mount Sinai was wrapped in smoke because YHWH had descended on it in fire. The smoke of it went up like the smoke of a kiln, and the whole mountain trembled greatly. And as the sound of the trumpet grew louder and louder, Moses spoke, and Elohim answered him in a voice.
->
-> — Exodus 19:16–19
+The rabbis placed Moses at the head of the chain of teaching: “Moses received the Torah from Sinai, and handed it down to Joshua”, and Joshua to the elders, who gave it to the prophets and they to the scholars.
+The saying includes an oral teaching, given to him together with the written one.{{ <cite id="23" text="[23]" title="Avot 1:1, note 4" /> }}
+The Talmud calls him *Moshe rabbenu*, “Moses our teacher”.
+It tells of officials who looked for his grave: from above it seemed to lie below them, and from below it seemed to lie above.
+From God's burial of Moses it draws the duty to bury the dead.{{ <cite id="24" text="[24]" title="Sotah 13b–14a" /> }}
+In the 12th century the philosopher Maimonides made the unique rank of Moses an article of Jewish belief.
+In the wording of the prayer book Moses is “the chief of the Prophets, both of those that preceded him and of those that followed him”.{{ <cite id="36" text="[36]" title="Jewish Encyclopedia, Articles of Faith, no. 7" /> }}
 
-The **Decalogue** (the Ten Commandments) is delivered ({% <libref book="exodus" chapter={20} verse={1}> %}Exodus 20:1–17{% </libref> %}). Moses subsequently ascends the mountain alone and remains there for **40 days and 40 nights**, receiving the detailed legal and ritual content that constitutes the subsequent chapters of Exodus and the books of Leviticus and Numbers. The legal content includes the broader Covenant Code (Exodus 21–23), the detailed specifications for the Tabernacle and Ark of the Covenant (Exodus 25–31), and subsequent legal and ritual material.
+### Christianity
 
-### The golden calf and the second covenant (Exodus 32–34)
+The New Testament treats Moses as lawgiver, prophet and forerunner.
+At the Transfiguration he and {% <wiki slug="elijah"> %}Elijah{% </wiki> %} appear beside {% <wiki slug="jesus"> %}Jesus{% </wiki> %} on a mountain ({% <libref book="matthew" chapter={17} verse={3}> %}Matthew 17:3{% </libref> %}).
+Stephen's speech in Acts retells his life in three periods of forty years and recalls the promise of a prophet “like unto me” ({% <libref book="acts" chapter={7} verse={20}> %}Acts 7:20–40{% </libref> %}), which Peter had applied to Jesus ({% <libref book="acts" chapter={3} verse={22}> %}Acts 3:22{% </libref> %}).
+Hebrews ranks the two: Moses was faithful “as a servant”, Christ “as a son” ({% <libref book="hebrews" chapter={3} verse={5}> %}Hebrews 3:5–6{% </libref> %}).
+Paul turns the veil of Exodus 34 into an image of a glory that was passing away ({% <libref book="2-corinthians" chapter={3} verse={13}> %}2 Corinthians 3:13{% </libref> %}).
+Jude mentions a dispute between the archangel Michael and the devil over his body ({% <libref book="jude" chapter={1} verse={9}> %}Jude 9{% </libref> %}).{{ <cite id="25" text="[25]" title="New Testament passages on Moses" /> }}
 
-During Moses's first 40-day absence on Sinai, the Israelites — anxious about Moses's prolonged disappearance — pressure Aaron into constructing a golden calf as a visible deity. Moses descends carrying the two stone tablets of the Decalogue, observes the apostasy, and in anger breaks the tablets at the foot of the mountain. After the suppression of the apostasy and a plague among the people, Moses returns to the mountain for a second 40-day period, during which a second set of stone tablets is prepared and the covenant is renewed (Exodus 34).
+The Latter Day Saint movement has a further text, the Book of Moses, in which he is caught up to a high mountain and sees “God face to face” ({% <libref book="book-of-moses" chapter={1} verse={2}> %}Book of Moses 1:2{% </libref> %}).{{ <cite id="book-of-moses" text="[26]" title="Book of Moses 1" /> }}
 
-Following the second mountain ascent, Moses's face is described as **shining** (*qāran ʿor pānāyw* — {% <libref book="exodus" chapter={34} verse={29}> %}Exodus 34:29{% </libref> %}; the Hebrew root *qrn* literally means "horn" but here is used in the sense of "ray of light, emit beams"; the Vulgate's translation of this passage as *cornuta* "horned" produced the iconographic tradition of Moses with horns in medieval European art). The Israelites are afraid to approach him; Moses begins wearing a veil to conceal the radiance, removing it only when entering the Tabernacle to speak with YHWH ({% <libref book="exodus" chapter={34} verse={33}> %}Exodus 34:33–35{% </libref> %}). The face-shining phenomenon is preserved as a recurring feature of Moses's contact with YHWH throughout the remaining Pentateuchal narrative.
+### Islam
 
-### The Tabernacle and the Ark of the Covenant (Exodus 25–31, 35–40)
+The Arabic text of the Qur'an names Mūsā 136 times, in 34 of its 114 suras.
+He is a messenger and a prophet, sent with a scripture, and his struggle with the pharaoh is told repeatedly as a warning to those who reject God's envoys.
+Many scenes match Exodus: the child cast on the river, the command at the fire to take off his shoes (20:12), the staff, the sea, and the calf.
+Others differ.
+It is the pharaoh's wife who wants to keep the child (28:9).
+When Moses asks to see God he is told to look at the mountain, which crumbles, and he falls senseless (7:143).
+Sura 18 ({% <libref book="quran" chapter={18} verse={60}> %}18:60–82{% </libref> %}) sends him on a journey with a servant of God whose acts he cannot understand, a story without a biblical counterpart.
+Of his rank the Qur'an says that “Allah spake directly unto Moses” (4:164), and it lists him with Noah, Abraham, Jesus and {% <wiki slug="muhammad"> %}Muhammad{% </wiki> %} among the prophets with whom God made a covenant (33:7).{{ <cite id="the-qur-an" text="[27]" title="Qur'an 4:164; 7:143; 18:60–82; 20:12; 28:9; 33:7" /> }}
 
-A substantial portion of the Sinai legal-ritual material concerns the construction specifications for the **Tabernacle** (*Mishkān*, "dwelling-place") — the portable sanctuary that would house the divine presence during the wilderness period — and its principal furnishings, particularly the **Ark of the Covenant** (*Aron ha-Brit*). The specifications are extraordinarily detailed and are repeated twice in Exodus: first as instructions (chapters 25–31) and second as the construction record (chapters 35–40). The Tabernacle is constructed under the principal craftsmanship of **Bezalel ben Uri** of the tribe of Judah, who is described as having been given the *ruaḥ Elohim* ("spirit of God") specifically for the work ({% <libref book="exodus" chapter={31} verse={3}> %}Exodus 31:3{% </libref> %}).
+## Modern interpretation
 
-The Ark of the Covenant is the most operationally specific piece of equipment described in the Hebrew Bible. The specifications include: acacia wood overlaid with pure gold inside and out; a *kapporet* ("mercy seat" or "covering") of pure gold; two cherubim of hammered gold facing each other on the Ark cover with their wings outstretched. The Ark is the throne of YHWH's presence ("there I will meet with you, and from above the mercy seat, from between the two cherubim that are on the ark of the testimony, I will speak with you," {% <libref book="exodus" chapter={25} verse={22}> %}Exodus 25:22{% </libref> %}).
+Sigmund Freud, the founder of psychoanalysis, devoted his last completed book, *Moses and Monotheism* (1939), to the claim that Moses was an Egyptian.
+He made him a follower of the pharaoh Akhenaten, who in the 14th century BCE had replaced the gods of Egypt with the worship of the sun disk.
+After the king's fall, Freud argued, Moses gave this religion to the Israelites.
+From the biblical scholar Ernst Sellin he took the conjecture that the people had killed Moses, and he explained the later hold of the religion by the return of this repressed memory.{{ <cite id="28" text="[28]" title="Moses and Monotheism, pp. 11, 47–48, 59–60, 76–77, 138–139" /> }}
 
-The Tabernacle's other principal furnishings include the **Menorah** (the seven-branched golden lampstand — treated in the dedicated [Menorah](../menorah/) entry), the **Table of Showbread**, the **Altar of Incense**, the **Bronze Altar** for burnt offerings, and the **Bronze Basin** for ritual washing. The framework reads each of these objects as preserving operational content of varying specificity.
+The Egyptologist Jan Assmann took up the question in *Moses the Egyptian* (1997) and moved it from history to memory: how Egypt was remembered in the West, and what the figure of Moses came to stand for.{{ <cite id="29" text="[29]" title="Noegel, review of Moses the Egyptian" /> }}
+His term “Mosaic distinction” means the division of religion into true and false.
+In his view this division, more than the belief in a single god, was the new element in biblical religion.
+Akhenaten had drawn it before, but without separating religion from the state, a step Assmann connects with the name of Moses.{{ <cite id="30" text="[30]" title="Musa and Šestak, p. 521" /> }}
 
-### The wilderness wandering (Numbers 13–36)
+## In Wheel of Heaven
 
-After approximately one year at Sinai, the Israelites journey toward Canaan. The book of Numbers records the principal events of the subsequent 40-year wilderness period:
-
-- **The twelve spies** ({% <libref book="numbers" chapter={13}> %}Numbers 13–14{% </libref> %}): twelve representatives are sent to reconnaissance Canaan; ten return with discouraging reports about the inhabitants ("there we saw the giants, the sons of Anak, who come of the giants: and we were in our own sight as grasshoppers"; {% <libref book="numbers" chapter={13} verse={33}> %}Numbers 13:33{% </libref> %}). The people refuse to enter Canaan, and YHWH decrees that the entire adult generation will die in the wilderness — only Joshua and Caleb, the two faithful spies, will enter the land.
-- **The rebellion of Korah** ({% <libref book="numbers" chapter={16}> %}Numbers 16{% </libref> %}): a Levite uprising against Moses's leadership; the earth opens and swallows the rebels.
-- **The bronze serpent** ({% <libref book="numbers" chapter={21} verse={4}> %}Numbers 21:4–9{% </libref> %}): after the people are bitten by venomous serpents, Moses is instructed to construct a serpent of bronze and mount it on a pole; "everyone who is bitten, when he sees it, shall live." The bronze serpent is subsequently preserved in Israel (called *Nehushtan*) until destroyed by King Hezekiah (2 Kings 18:4) as an object of idolatrous worship.
-- **The death of Aaron** ({% <libref book="numbers" chapter={20} verse={22}> %}Numbers 20:22–29{% </libref> %}) on Mount Hor.
-- **The death of Miriam** ({% <libref book="numbers" chapter={20} verse={1}> %}Numbers 20:1{% </libref> %}) at Kadesh.
-- **Moses's striking of the rock at Meribah** ({% <libref book="numbers" chapter={20} verse={1}> %}Numbers 20:1–13{% </libref> %}) — an act of disobedience that causes YHWH to forbid Moses entry into Canaan.
-
-### The death on Mount Nebo (Deuteronomy 34)
-
-After the 40-year wilderness period and the delivery of the Deuteronomic addresses (the entire book of Deuteronomy is structured as Moses's farewell discourses on the plains of Moab), Moses ascends **Mount Nebo** in Moab, opposite Jericho. From the mountain summit, he views the Promised Land from end to end. The text records:
-
-> So Moses the servant of YHWH died there in the land of Moab, according to the word of YHWH. And he buried him in a valley in the land of Moab opposite Beth-Peor, but no one knows the place of his burial to this day. Moses was 120 years old when he died; his eye was undimmed and his vigor unabated.
->
-> — {% <libref book="deuteronomy" chapter={34} verse={5}> %}Deuteronomy 34:5–7{% </libref> %}
-
-The text's specification that **YHWH himself buried Moses** in an unmarked location is operationally significant and is treated more fully in the framework section below. The Hebrew uses the third-person singular masculine verb ("*wa-yiqbor ʾoto*" — "and he buried him") which most naturally refers to YHWH as the subject; subsequent Jewish tradition includes various developments of this unusual specification, including the apocryphal *Assumption of Moses* (preserved partially in Greek and referenced in Jude 9, where the archangel Michael is described as disputing with the devil over the body of Moses).
-
-### Subsequent significance
-
-Moses's significance across the three Abrahamic traditions is foundational. In **Judaism**, he is the singular paradigmatic prophet whose status is qualitatively distinguished from all other prophets (the standard rabbinic formulation, codified in Maimonides's *Mishneh Torah*, holds that Moses prophesied "face to face" with God while all other prophets received revelation through dreams, visions, or angelic mediation). The Torah is universally attributed to him in classical Jewish tradition (the *Toraht Moshe*, "the Torah of Moses"), and the entire subsequent rabbinic legal tradition is conceived as the elaboration and application of the Mosaic legal corpus.
-
-In **Christianity**, Moses appears at the **Transfiguration** of Jesus alongside Elijah (Matthew 17:1–8 and parallels), is the type of Jesus in the typological reading developed across the Gospels (particularly Matthew, which structures Jesus's career to parallel Moses's), and is the giver of the Law that the Pauline tradition variously interprets in relation to the new covenant in Christ. The Epistle to the Hebrews develops a sustained Moses-Christ typology across chapters 3, 11, and elsewhere.
-
-In **Islam**, **Mūsā** is the prophet named most frequently in the Qur'an (approximately 136 references), with substantial Qur'anic narrative material in Surah 7 (*al-Aʿrāf*), Surah 20 (*Ṭā Hā*), Surah 26 (*al-Shuʿarāʾ*), Surah 28 (*al-Qaṣaṣ*), and many others. The Qur'anic narrative substantially parallels the Pentateuchal account with several distinctive features: the explicit mention of Mūsā's encounters with **al-Khiḍr** (Surah 18:60–82), the development of the Mūsā-Hārūn (Aaron) relationship, and the framing of the Mosaic story within the broader pattern of prophetic missions. Mūsā is also the prophet whom Muhammad meets at the sixth heaven during the **Isrāʾ wa-l-Miʿrāj** (treated in the [Muhammad](../muhammad/) entry), and the prophet who, in the Hadith tradition, counsels Muhammad on the number of daily prayers during the Mi'raj.
-
-## In the Wheel of Heaven framework
-
-The framework reads the Moses narrative as preserving the densest concentration of operational contact content for any figure in the Hebrew Bible. The principal Vorilhon source-material discussion of Moses is developed in chapter 3 of *Le Livre qui dit la vérité* ("Watching Over the Chosen People"). The framework's reading is organised in several connected sections below.
-
-### The Vorilhon source-material passages
-
-The Vorilhon source material provides the foundational framework treatment of the Mosaic period. The first relevant passage establishes the historical context:
-
-> Because of the destruction of centers of progress such as Sodom and Gomorrah and the elimination of the most intelligent individuals, human beings had lapsed back into a very primitive state and had begun, rather stupidly, to adore pieces of stone and idols, forgetting those who had really created them:
->
-> > *Put away the foreign gods that are among you.*
-> >
-> > — Genesis 35:2
->
-> In Exodus, we appeared to Moses.
->
-> > *And the angel of Yahweh appeared unto him in a flame of fire out of the midst of a bush: and he looked, and, behold, the bush.*
-> >
-> > — Exodus 3:2
->
-> A rocket landed in front of him, and his description corresponds to what a Brazilian tribesman might say today if we were to land before him in a flying vessel illuminating the trees without burning them.
->
-> The people chosen as the most intelligent had lost their most brilliant minds and had become slaves to neighboring tribes who were more numerous since they had not undergone the same destruction. It was thus necessary to restore dignity to the people of Israel by returning their land to them.
->
-> — Vorilhon, *Le Livre qui dit la vérité* (1974); English in *Message from the Designers*{{ <cite id="the-book-which-tells-the-truth" text="[2]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — the Mosaic re-engagement passage" /> }}
-
-The second relevant passage develops the Sinai theophany:
-
-> Then in Chapter 20 of Exodus a certain number of rules are cited. Because the Israelites were so primitive, they needed laws regarding morals and especially hygiene. These were outlined in the commandments. The creators came to dictate these laws to Moses on Mount Sinai, and they arrived in a flying vessel:
->
-> > *And it came to pass on the third day in the morning, that there were thunders and lightnings, and a thick cloud upon the mount, and the voice of the trumpet exceeding loud; so that all the people that was in the camp trembled... And mount Sinai was altogether on a smoke, because Yahweh descended upon it in fire: and the smoke thereof ascended as the smoke of a furnace, and the whole mount quaked greatly. And when the voice of the trumpet sounded long, and waxed louder and louder. Moses spake, and Elohim answered him by a voice.*
-> >
-> > — Exodus 19:16–19
->
-> The creators were afraid of being invaded or maltreated by human beings. It was therefore essential that they be respected, even venerated, so that they would be in no danger:
->
-> > *The people cannot come up to mount Sinai... but let not the priests and the people break through to come up unto Yahweh, lest he break forth upon them.*
-> >
-> > — Exodus 19:23–24
->
-> — Vorilhon, *Le Livre qui dit la vérité* (1974){{ <cite id="the-book-which-tells-the-truth" text="[3]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — Sinai theophany as flying-vessel arrival" /> }}
-
-The two passages establish the framework's foundational reading: the Mosaic period is a sustained operational re-engagement with the Hebrew population after the previous destruction of centres of progress (Sodom and Gomorrah, treated more fully in the [Sodom and Gomorrah](../sodom-and-gomorrah/) entry), {% <claim type="framework" id="woh-claim-0038"> %}with the burning bush and Sinai theophany as the two principal operational contact events and the Mosaic legal content as operational instructions delivered to the relatively primitive contemporary Hebrew population{% </claim> %}.
-
-### The burning bush as inaugural contact event
-
-The framework reads the **burning bush event** ({% <libref book="exodus" chapter={3} verse={1}> %}Exodus 3:1–4:17{% </libref> %}) as Moses's inaugural commissioning contact with the Elohim — operationally comparable to the Cave of Hira event in the Muhammad biography (treated in the [Muhammad](../muhammad/) entry) but earlier by approximately 1,800 years. Several features of the canonical narrative support the operational reading:
-
-- **The specific physical phenomenology.** The bush burning without being consumed is operationally distinctive. The Vorilhon source material's reading — that the phenomenon corresponds to a flying vessel landing in a way that illuminates surrounding vegetation without burning it — is one possible operational interpretation. Other possibilities include a localised illumination effect from a hovering or proximate craft, a directed-light projection, or some other operational mechanism. The framework's adopted position is that the canonical text preserves authentic phenomenological content while underdetermining the specific operational mechanism.
-- **The named messenger and the divine voice.** The text specifies that "the **angel of YHWH** (*mal'akh YHWH*) appeared to him in a flame of fire from the midst of a bush" ({% <libref book="exodus" chapter={3} verse={2}> %}Exodus 3:2{% </libref> %}) — establishing the operational contact through a named *mal'akh* figure consistent with the broader operational pattern across the prophetic record. The subsequent dialogue is between Moses and YHWH directly, with the *mal'akh* functioning as the initial point of contact.
-- **The "holy ground" protocol.** The instruction to remove sandals "for the place where you stand is holy ground" ({% <libref book="exodus" chapter={3} verse={5}> %}Exodus 3:5{% </libref> %}) is read by the framework not as a purely theological-aesthetic category but as preserving operational content about the specific physical conditions at the contact site. The same protocol appears in Joshua 5:15 at the encounter with the "captain of the host of YHWH" before the conquest of Jericho, suggesting a recurring procedural pattern at operational contact sites.
-- **The disclosure of the divine name.** The disclosure of the Tetragrammaton **YHWH** at {% <libref book="exodus" chapter={3} verse={14}> %}Exodus 3:14{% </libref> %}, with the self-identification *ʾehyeh ʾasher ʾehyeh*, is operationally significant. The framework reads the name not as a metaphysical description but as the specific operational designation of a particular Elohim representative or class of representative. The dedicated [Yahweh](../yahweh/) entry develops this reading in more detail.
-- **The confirmatory signs.** The three operational signs (staff-to-serpent, leprosy-and-restoration, water-to-blood) are read by the framework as preserving content about specific operational capabilities that Moses is being equipped with for his subsequent mission — possibly involving small portable operational technology, possibly involving specific Elohim interventions that Moses is authorised to invoke.
-
-### The Sinai theophany as documented aerial-vehicle event
-
-The framework's most operationally significant reading of the Moses biography concerns the **Sinai theophany** ({% <libref book="exodus" chapter={19}> %}Exodus 19{% </libref> %}). The canonical text's description includes substantial phenomenological detail that the framework reads as preserving operational content about a documented aerial-vehicle event:
-
-- **The visible descent in fire.** "Mount Sinai was wrapped in smoke because YHWH had descended on it in fire" ({% <libref book="exodus" chapter={19} verse={18}> %}Exodus 19:18{% </libref> %}). The "descended on it in fire" formulation describes a downward visible motion accompanied by combustion-or-illumination effects — operationally consistent with an aerial-vehicle arrival.
-- **The smoke "like the smoke of a kiln."** The simile is unusual in the Hebrew Bible's theophanic vocabulary; most divine appearances are described in cloud-and-light vocabulary rather than industrial-process vocabulary. The framework reads the kiln-smoke comparison as preserving authentic phenomenological content about the specific visible signature of the operational vehicle.
-- **The mountain trembling.** "The whole mountain trembled greatly" — physical-disturbance phenomena are operationally interesting; the framework reads this as preserving content about the kinetic effects of the vehicle arrival.
-- **The trumpet sound growing louder.** "And the sound of the trumpet (*shofar*) grew louder and louder" — a sustained auditory phenomenon distinct from a normal natural-phenomenon thunder pattern.
-- **The death-penalty boundary.** The strict prohibition on Israelites approaching the mountain ("whoever touches the mountain shall surely die," {% <libref book="exodus" chapter={19} verse={12}> %}Exodus 19:12{% </libref> %}; "let not the priests and the people break through to come up unto YHWH, lest he break forth upon them," {% <libref book="exodus" chapter={19} verse={24}> %}Exodus 19:24{% </libref> %}) is operationally specific. The Vorilhon source material reads this protocol as reflecting the Elohim's concern about being invaded or mistreated by human beings; the framework's adopted reading additionally treats the prohibition as preserving content about specific safety considerations — possibly radiological, electromagnetic, or other physical hazards associated with proximity to the operational vehicle. The bronze-altar prohibition of {% <libref book="exodus" chapter={20} verse={24}> %}Exodus 20:24-26{% </libref> %} (against altars of hewn stone or stairs) is read by some neo-euhemerist commentators as additional procedural detail with operational significance.
-- **The 40-day duration on the mountain.** Moses's two 40-day periods on Sinai ({% <libref book="exodus" chapter={24} verse={18}> %}Exodus 24:18{% </libref> %} and {% <libref book="exodus" chapter={34} verse={28}> %}34:28{% </libref> %}) are operationally specific durations. The pattern parallels Elijah's 40-day journey to Horeb (1 Kings 19:8 — treated in the [Elijah](../elijah/) entry) and the broader 40-day pattern recurring across the biblical tradition. The framework's reading is open on the specific operational significance of the 40-day duration; possibilities include specific contact-protocol requirements, biological-rhythm considerations, or simply conventional usage.
-
-The framework reads the Sinai theophany as the most operationally specific theophanic event in the entire Hebrew Bible, with documented vehicle phenomenology, named witnesses (the entire Israelite population at the base of the mountain, plus Moses and the elders who ascended), specific protocol details (the boundary, the sandals-off practice, the priests' separate access), and substantial subsequent operational content (the legal corpus, the Tabernacle specifications, the Ark of the Covenant) emerging from the sustained-contact periods following the initial arrival.
-
-### The Tabernacle and Ark of the Covenant as operational installation
-
-The framework reads the **Tabernacle** and **Ark of the Covenant** specifications (Exodus 25–31, 35–40) as preserving operational engineering content. Several features of the specifications support this reading:
-
-- **The "pattern shown you on the mountain" formula.** {% <libref book="exodus" chapter={25} verse={9}> %}Exodus 25:9{% </libref> %} and {% <libref book="exodus" chapter={25} verse={40}> %}25:40{% </libref> %} specify that the Tabernacle and its furnishings are to be made "according to the pattern (*tavnit*) shown to you on the mountain" — language that recurs throughout the specifications. The framework reads the *tavnit* formula as preserving content about specific operational designs being provided to Moses during the Sinai contact periods, with the Israelite craftsmen subsequently constructing physical realisations of the provided designs.
-- **The Ark's specific physical features.** The acacia-wood-and-gold construction (a conductive-metal-clad insulating-core structure), the two cherubim above the mercy seat (the standard locus of operational contact with YHWH), the carrying poles that must remain in place ({% <libref book="exodus" chapter={25} verse={14}> %}Exodus 25:14–15{% </libref> %}), and the specific transport protocols are all operationally specific. The framework reads the Ark as preserving operational content about a specific piece of equipment — possibly a communications device, possibly some other operational installation.
-- **The Ark's documented physical effects.** Subsequent narratives describe the Ark as having specific physical effects on humans: the death of Uzzah for touching the Ark to steady it (2 Samuel 6:6–7), the destruction of the Beit-Shemesh men who looked into it (1 Samuel 6:19), the Philistine plague during the period the Ark was held captive (1 Samuel 5–6). The framework reads these accounts as preserving content about specific physical-hazard signatures of the operational equipment.
-- **The Menorah's seven-lamp configuration.** The Menorah's specific seven-branched design ({% <libref book="exodus" chapter={25} verse={31}> %}Exodus 25:31–40{% </libref> %}) is treated in the dedicated [Menorah](../menorah/) entry as preserving operational memory of the seven Elohim bases on elevated terrain (per the Vorilhon source material's specific reading), with the central installation's "switchboard with seven lighted switches" as the original referent of the seven-branched design.
-- **The Holy of Holies separation.** The Tabernacle's innermost chamber (the *Qodesh ha-Qodashim*, "Holy of Holies") containing the Ark is separated by a curtain (the *parochet*) and is accessible only by the high priest, only on a single day per year (Yom Kippur). The framework reads the strict access protocol as preserving content about the operational hazard requirements of close-proximity contact with the Ark equipment.
-
-### The pillar of cloud and fire as visible operational presence
-
-The framework reads the **pillar of cloud and fire** ({% <libref book="exodus" chapter={13} verse={21}> %}Exodus 13:21–22{% </libref> %}) as preserving operational content about a visible Elohim operational presence accompanying the Israelite population throughout the 40-year wilderness period. Several features support this reading:
-
-- **The dual-mode visibility.** Cloud by day, fire by night — operationally consistent with a sustained-presence operational installation visible across approximately 12-15 hours of daylight and 9-12 hours of darkness, with appropriate visibility signatures for each period.
-- **The continuous duration.** The pillar is described as accompanying the Israelites continuously through the wilderness period — "neither the pillar of cloud by day, nor the pillar of fire by night, departed from before the people" ({% <libref book="exodus" chapter={13} verse={22}> %}Exodus 13:22{% </libref> %}).
-- **The operational guidance function.** The pillar's movement signals to the Israelites when to march and when to camp ({% <libref book="numbers" chapter={9} verse={15}> %}Numbers 9:15–23{% </libref> %}). The framework reads this as preserving content about a specific operational decision-making function: the visible installation indicates the next operational waypoint.
-- **The protective function during the Red Sea crossing.** During the Egyptian pursuit, "the angel of God, who was going before the host of Israel, moved and went behind them... and there was the cloud and the darkness; and the night passed without the one coming near the other" ({% <libref book="exodus" chapter={14} verse={19}> %}Exodus 14:19–20{% </libref> %}). The framework reads this as preserving content about an active operational intervention during the Red Sea event.
-
-### The manna and the bronze serpent as operational technology
-
-Two additional features of the wilderness narrative warrant specific operational treatment.
-
-**The manna** ({% <libref book="exodus" chapter={16}> %}Exodus 16{% </libref> %}). Sustained food provision for approximately 2 million people across 40 years requires substantial logistics. The canonical narrative's description — daily provision of a specific quantity ("an omer per person"), with double provision on the sixth day to cover the Sabbath, with strict rules about not gathering more than the daily ration except on the sixth day — is operationally specific. The framework reads the manna provision as preserving content about a sustained operational food-supply technology with specific operational protocols. The biological-chemical specifics (the manna is described as "fine and flake-like, like coriander seed, white, with a taste like wafers made with honey," {% <libref book="exodus" chapter={16} verse={31}> %}Exodus 16:31{% </libref> %}) are sufficiently specific to suggest a designed nutritional product rather than a naturally occurring substance.
-
-**The bronze serpent** ({% <libref book="numbers" chapter={21} verse={4}> %}Numbers 21:4–9{% </libref> %}). The episode is brief but operationally specific: in response to a plague of venomous serpents, Moses constructs a bronze serpent on a pole; "everyone who is bitten, when he sees it, shall live." The framework reads this as preserving content about a specific operational medical technology — possibly an actual therapeutic device working through the visual contact pathway, possibly a focal point for a parallel operational intervention. The episode is operationally significant because the bronze serpent (called *Nehushtan*) was subsequently preserved as a cultic object in the Jerusalem Temple until destroyed by King Hezekiah c. 715 BCE (2 Kings 18:4) — indicating the device's continuing operational significance across at least five centuries.
-
-### The face-shining phenomenon
-
-The **face-shining phenomenon** ({% <libref book="exodus" chapter={34} verse={29}> %}Exodus 34:29–35{% </libref> %}) is one of the most operationally interesting features of the broader Moses biography. After the second 40-day period on Sinai, Moses's face is described as **emitting light** sufficient to require him to wear a veil (*masveh*) when in normal social contact, removing it only when entering the Tabernacle to speak with YHWH. The Hebrew verb *qāran* in {% <libref book="exodus" chapter={34} verse={29}> %}Exodus 34:29{% </libref> %} (literally "to put forth horns/rays") describes light specifically issuing from Moses's face.
-
-The framework reads the face-shining as preserving content about a specific physical aftereffect of close-proximity operational contact with the Elohim or with their equipment. Possibilities include: bioluminescent effect from a specific operational intervention, residual radiation signature from proximity to operational equipment, or some other operational mechanism. The recurring practice of wearing the veil suggests the effect was persistent rather than transient — possibly indicating ongoing exposure or a permanent physical change resulting from the contact.
-
-The face-shining phenomenon recurs in attenuated form across the broader prophetic and apocalyptic tradition (the angels of Daniel 10:5–6, the figure on the throne in Ezekiel 1:26–28, the transfigured Jesus in Matthew 17:2 "his face shone like the sun"), suggesting a recurring operational pattern.
-
-### The death and unmarked grave as translation-pattern event
-
-The framework reads Moses's **death on Mount Nebo and unmarked burial by YHWH** ({% <libref book="deuteronomy" chapter={34} verse={5}> %}Deuteronomy 34:5–6{% </libref> %}) as connecting to the broader translation pattern the corpus tracks across the prophetic record. Several features of the narrative support this reading:
-
-- **The Hebrew text's specification that YHWH himself buried Moses.** The third-person singular masculine verb (*wa-yiqbor ʾoto*, "and he buried him") most naturally refers to YHWH as the subject, making the Mosaic death the only canonical case of a divine burial of a human figure.
-- **The unmarked location.** "No one knows the place of his burial to this day" ({% <libref book="deuteronomy" chapter={34} verse={6}> %}Deuteronomy 34:6{% </libref> %}) is operationally significant — the burial site is deliberately concealed, in distinction to the carefully preserved patriarchal burial sites at the Cave of Machpelah (Genesis 23, 49:29–32) and the broader biblical practice of marked burials.
-- **Moses's physical condition at death.** "His eye was undimmed and his vigor unabated" ({% <libref book="deuteronomy" chapter={34} verse={7}> %}Deuteronomy 34:7{% </libref> %}) — the canonical text specifies that Moses did not die through normal age-related physical decline. The framework reads this as preserving content about an operational decision regarding the end of Moses's terrestrial mission rather than a natural death.
-- **The Assumption of Moses tradition.** The apocryphal *Assumption of Moses* (or *Testament of Moses*, partially preserved in a 6th-century Latin manuscript) develops the death narrative into a more explicit translation account, with the archangel Michael disputing with Satan over Moses's body (a passage referenced in Jude 9). The framework reads the apocryphal tradition as preserving content potentially closer to the original operational reality than the deliberately compressed canonical text.
-- **The Transfiguration appearance.** Moses's reappearance with Elijah at the Transfiguration of Jesus (Matthew 17:1–8) suggests the broader Christian tradition's reception of Moses as continuing in some operational sense — consistent with the Enoch and Elijah translation patterns and with the Vorilhon Council of the Eternals account.
-
-The framework's reading is that Moses's terrestrial mission ended through an operational removal rather than through natural death, with the unmarked grave preserving content about the deliberate concealment of the operational departure site. The pattern parallels Enoch (Genesis 5:24, "Elohim took him"), Elijah (2 Kings 2:11, "ascended in the chariot of fire"), and (in subsequent tradition) Jesus (Acts 1:9–11, "taken up").
-
-### The Vorilhon 1975 meeting with Moses
-
-The framework's most direct source-material connection between Moses and the broader Raëlian operational account is Vorilhon's reported **1975 second-contact event** — the journey to the Elohim planet described in *Les extra-terrestres m'ont emmené sur leur planète* (1976).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[4]" title="Vorilhon (Raël), *Extraterrestrials Took Me to Their Planet* (1976) — the Périgord journey and the meeting with the Council of the Eternals" /> }} During this contact, Vorilhon is brought to the **Council of the Eternals** (treated in the [Council of the Eternals](../council-of-the-eternals/) entry) and meets several prior prophets at a meal, where Yahweh places each named figure individually: "At his right is found Moses, at his left Elijah, at the left of Jesus is seated the one whom, on Earth, one remembers under the name of Buddha. A little further you can see Mohammed" (ETTMTTP-2:64).
-
-The framework reads the Council of the Eternals account as supporting the broader operational pattern: Moses, having completed his terrestrial mission, was translated into the Elohim's broader operational sphere (the death-on-Nebo account preserving the operational departure event) and continues to exist as an ongoing operational presence accessible at the Elohim's home location. The reading is consistent with the broader pattern across the prophetic record (Enoch, Elijah, Jesus) and with the apocryphal-tradition expansion of the Deuteronomy 34 narrative.
-
-## Connections to the broader framework
-
-The Moses entry connects to a substantial number of other corpus entries, more than any other single biographical figure.
-
-**The Ark of the Covenant.** The Ark's detailed operational reading is developed in the dedicated [Ark of the Covenant](../ark-of-the-covenant/) entry; the Moses entry establishes the Ark's origin context within the Sinai-period operational installation.
-
-**The Menorah.** The Menorah's seven-branched configuration is read in the dedicated [Menorah](../menorah/) entry as preserving operational memory of the seven Elohim bases on elevated terrain (per the Vorilhon source material); the Moses entry establishes the Menorah's origin within the Tabernacle specifications.
-
-**Sinai / Horeb.** The mountain is read as one of the principal operational contact sites of the Age of Aries, with the Moses Sinai theophany and Elijah's subsequent Horeb theophany (1 Kings 19, treated in the [Elijah](../elijah/) entry) as the two principal canonical contact events at the location.
-
-**Aaron** and the **Aaronic priesthood**. Aaron's role as Moses's brother and as the founder of the Israelite priesthood connects to the Moses narrative through the joint commissioning and the subsequent ritual-priestly structure established at Sinai.
-
-**Joshua** as Moses's successor. The Moses entry establishes the succession context (Numbers 27:18–23 and Deuteronomy 34:9), with Joshua subsequently leading the Israelite entry into Canaan and the conquest period.
-
-**Elijah** and the Moses-Elijah parallel. The Elijah biography (treated in the [Elijah](../elijah/) entry) deliberately echoes the Moses pattern — the 40-day journey to Horeb, the theophany at the same mountain, the cave location, the angel-feeding pattern. The framework reads the deliberate echoing as preserving operational continuity between the Mosaic and Elijah periods.
-
-**Jesus** and the Moses typology. The dedicated [Jesus](../jesus/) entry develops the substantial Moses-Jesus typological relationship in the Christian tradition; the Transfiguration appearance specifically connects the two figures across the prophetic lineage.
-
-**Muhammad** and the Mūsā references in the Qur'an. The dedicated [Muhammad](../muhammad/) entry develops the Islamic tradition's reception of the prior prophetic lineage, including the substantial Qur'anic Mūsā material and the Mi'raj meeting at the sixth heaven.
-
-**The forty-prophets lineage.** Moses is one of the principal figures in the broader Elohim prophetic lineage tracked across the [List of prophets and religions](../list-of-prophets-and-religions/) and elaborated in the [List of exegetic readings](../list-of-exegetic-readings/).
-
-**The translation-pattern.** Moses's death-and-unmarked-grave joins the Enoch translation (Genesis 5:24), the Elijah translation (2 Kings 2:11), the post-resurrection ascension of Jesus, and the Isrāʾ wa-l-Miʿrāj of Muhammad as the principal documented translation/ascent events in the broader prophetic record.
-
-**The Tabernacle and Temple tradition.** The Tabernacle and the Temple of Jerusalem are the subsequent operational installations that continue the Sinai-period institutional pattern.
-
-**Sodom and Gomorrah.** The Vorilhon source material's framing of the Mosaic period as a re-engagement after the destruction of "centres of progress" connects the Moses entry to the [Sodom and Gomorrah](../sodom-and-gomorrah/) entry's operational reading of the earlier destruction events.
-
-## Open questions
-
-The Moses entry surfaces several open questions for the framework's broader interpretive work.
-
-- **The chronology of the Exodus.** The early-Exodus chronology (c. 1446 BCE, traditional) and the late-Exodus chronology (c. 1250 BCE, mainstream academic) differ by approximately 200 years. The framework's reading depends on the broad reliability of the Pentateuchal narrative for operational content but does not require resolution of the specific chronological question. The corpus's precessional reckoning works with either dating but places the event in the Age of Aries either way.
-- **The historicity of the figure of Moses.** The mainstream academic question of whether Moses is a historical individual or a literary composite is treated by the framework as separable from the operational reading: the framework's reading depends on the canonical narrative's preservation of operational content from the late Bronze Age Levant rather than on a specific biographical resolution.
-- **The specific operational technology of the Tabernacle and Ark.** The framework's adopted reading treats the canonical specifications as preserving content about specific operational equipment without proposing definitive identifications of the technology involved. Future corpus work on the specific physical phenomena (the Ark's documented physical-hazard effects, the *kapporet* meeting-place function, the Tabernacle's overall operational installation function) may permit more developed readings.
-- **The biological-chemical specifics of the manna.** The canonical descriptions of the manna's appearance and properties are sufficiently specific to suggest an engineered nutritional product, but the framework's reading does not currently include a developed account of the actual biological-chemical composition.
-- **The Israelite population numbers.** The canonical figure of "600,000 men on foot, besides children" (Exodus 12:37) is variously interpreted in mainstream scholarship. The framework's reading is open on the specifics; the broader operational claim (sustained food and water provision for a large population across 40 years) does not require resolution of the exact population figure.
-- **The route of the Exodus and the specific location of Mount Sinai.** The traditional identification of Mount Sinai with Jabal Musa in the southern Sinai Peninsula is one of several proposed locations; alternatives include Jabal al-Lawz in northwest Arabia, locations in the Negev, and others. The framework's reading is open on the specific identification.
-- **The relationship between the Mosaic legal corpus and Bronze Age Near Eastern legal traditions.** The mainstream-academic identification of substantial parallels between the Mosaic legal codes and the broader Bronze Age Near Eastern legal tradition (the Code of Hammurabi, the Hittite laws, the Eshnunna laws, the Middle Assyrian laws) is well-developed. The framework's reading is that the Mosaic legal content includes both authentic operational instruction from the Sinai-period contact and standard Bronze Age legal-tradition content; the specific separation between the two is treated as open.
-
-## See also
-
-- [Yahweh](../yahweh/)
-- [Elohim](../elohim/)
-- [Ark of the Covenant](../ark-of-the-covenant/)
-- [Menorah](../menorah/)
-- [Sodom and Gomorrah](../sodom-and-gomorrah/)
-- [Abraham](../abraham/)
-- [Elijah](../elijah/)
-- [Ezekiel](../ezekiel/)
-- [Jesus](../jesus/)
-- [Muhammad](../muhammad/)
-- [Council of the Eternals](../council-of-the-eternals/)
-- [Raëlism](../raelism/)
-- [Age of Aries](../../timeline/age-of-aries/)
-- [List of prophets and religions](../list-of-prophets-and-religions/)
-- [List of exegetic readings](../list-of-exegetic-readings/)
-- [List of close encounters](../list-of-close-encounters/)
-- [Prophet](../prophet/)
-
-## Read more
-
-- [Timeline › Age of Aries](../../timeline/age-of-aries/)
-
-## External links
-
-- [Moses | Wikipedia](https://en.wikipedia.org/wiki/Moses)
-- [Moses | Britannica](https://www.britannica.com/biography/Moses-Hebrew-prophet)
-- [Moses | Jewish Encyclopedia](https://www.jewishencyclopedia.com/articles/11049-moses)
-- [Musa | Encyclopaedia of the Qur'an (Brill)](https://referenceworks.brillonline.com/entries/encyclopaedia-of-the-quran)
-
-## References
-
-Vorilhon, Claude (Raël). *Le Livre qui dit la vérité* (1974) and *Les extra-terrestres m'ont emmené sur leur planète* (1976), collected as *Message from the Designers* (Raëlian Foundation, current English edition). [Primary source for the framework's reading of Moses as one of the principal figures of the Elohim operational lineage; chapter 3 of the first book develops the specific reading of the burning bush and Sinai theophany events.]
-
-Sendy, Jean. *La Lune, clé de la Bible*. Julliard, 1968. [The principal philological-historiographic engagement with the Hebrew Bible's operational vocabulary; develops the Sinai theophany reading at substantial length.]
-
-Sendy, Jean. *Ces dieux qui firent le ciel et la terre*. Robert Laffont, 1969.
-
-Dhorme, Édouard. *La Bible: L'Ancien Testament*. Tome I (1956), Tome II (1959). Paris: Gallimard, Bibliothèque de la Pléiade. [The philologically rigorous French translation that preserves the operational vocabulary of the Hebrew Bible, including the entire Pentateuchal Moses narrative.]
-
-Brown, Francis, S. R. Driver, and Charles A. Briggs. *A Hebrew and English Lexicon of the Old Testament*. Oxford: Clarendon Press, 1906. Revised edition, Hendrickson, 1979. [For the etymology of *Mosheh* and the broader Hebrew vocabulary of the Mosaic narratives.]
-
-Koehler, Ludwig, and Walter Baumgartner. *The Hebrew and Aramaic Lexicon of the Old Testament* (HALOT). Revised by Johann Jakob Stamm. Translated by M. E. J. Richardson. Brill, 1994–2000.
-
-Propp, William H. C. *Exodus 1–18: A New Translation with Introduction and Commentary*. Anchor Bible 2. Doubleday, 1999.
-
-Propp, William H. C. *Exodus 19–40: A New Translation with Introduction and Commentary*. Anchor Bible 2A. Doubleday, 2006. [The most thorough contemporary academic critical commentary on the Exodus narrative.]
-
-Sarna, Nahum M. *Exploring Exodus: The Origins of Biblical Israel*. Schocken Books, 1986.
-
-Friedman, Richard Elliott. *Who Wrote the Bible?* Harper San Francisco, 1987. [The accessible academic introduction to the documentary hypothesis and the composite character of the Pentateuch.]
-
-Hoffmeier, James K. *Israel in Egypt: The Evidence for the Authenticity of the Exodus Tradition*. Oxford University Press, 1996. [The principal contemporary defence of the historical reliability of the Exodus narrative.]
-
-Hoffmeier, James K. *Ancient Israel in Sinai: The Evidence for the Authenticity of the Wilderness Tradition*. Oxford University Press, 2005.
-
-Dever, William G. *Who Were the Early Israelites and Where Did They Come From?* Eerdmans, 2003.
-
-Finkelstein, Israel, and Neil Asher Silberman. *The Bible Unearthed: Archaeology's New Vision of Ancient Israel and the Origin of Its Sacred Texts*. The Free Press, 2001. [The principal contemporary skeptical-academic treatment of the Exodus and wilderness narratives.]
-
-Kitchen, Kenneth A. *On the Reliability of the Old Testament*. Eerdmans, 2003. [The principal contemporary historical-conservative treatment.]
-
-Cogan, Mordechai. *I Kings: A New Translation with Introduction and Commentary*. Anchor Bible 10. Doubleday, 2001. [For the broader prophetic context and the Elijah-Moses parallels.]
-
-Biglino, Mauro. *La Bibbia non è un libro sacro*. Mondadori, 2012. [The contemporary philological reading of the Hebrew Bible that informs the framework's broader interpretive work, with substantial Mosaic material.]
-
-Wallis, Paul. *Escaping from Eden: Does Genesis Teach That the Human Race Was Created by God or Engineered by ETs?* 6th Books, 2020.
-
-Sweatman, Martin B. *Prehistory Decoded*. Troubador, 2019.
-
-"Moses." *Wikipedia*. <https://en.wikipedia.org/wiki/Moses>
-
-"The Exodus." *Wikipedia*. <https://en.wikipedia.org/wiki/The_Exodus>
-
-"Mount Sinai." *Wikipedia*. <https://en.wikipedia.org/wiki/Mount_Sinai>
-
-"Ark of the Covenant." *Wikipedia*. <https://en.wikipedia.org/wiki/Ark_of_the_Covenant>
-
-"Tabernacle." *Wikipedia*. <https://en.wikipedia.org/wiki/Tabernacle>
-
-"Mūsā (prophet)." *Wikipedia*. <https://en.wikipedia.org/wiki/Moses_in_Islam>
+Wheel of Heaven reads the Elohim of Exodus, with the Raëlian books, as a human civilization from another world.
+{% <claim type="framework" id="woh-claim-0038"> %}In this reading the prophets, Moses among them, were people whom the Elohim contacted, instructed and sent to a particular people and time{% </claim> %}.
+*The Book Which Tells the Truth* describes the burning bush as the landing of a rocket whose white light shone among the trees ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={9}> %}3:9{% </libref> %}), the pillar of cloud as a curtain of smoke ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={14}> %}3:14{% </libref> %}), the parting of the sea as the work of a “repelling ray” ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={15}> %}3:15{% </libref> %}), and the law as dictated on Sinai by creators who “came down in a flying craft” ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={24}> %}3:24{% </libref> %}).
+It explains the two statements of Exodus 33 by a protective suit, without which the creators cannot be seen on Earth ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={42}> %}3:42{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[31]" title="The Book Which Tells the Truth 3:7–59" /> }}
+Exodus presents these scenes as acts of God, and academic scholarship treats them as religious tradition.
+Deuteronomy buries Moses in Moab; the Raëlian books have him alive on a planet of the Elohim, where Yahweh points him out to Raël at a meal, beside Jesus ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={64}> %}*Extraterrestrials Took Me to Their Planet* 2:64{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[31]" title="The Book Which Tells the Truth 4:74–75; 7:68" /> }}{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[32]" title="Extraterrestrials Took Me to Their Planet 2:50; 2:62–64" /> }}
+The site's timeline treats Moses as a historical person of the {% <wiki slug="world-age"> %}world age{% </wiki> %} of Aries (2,370–210 BCE) and leaves the date of the exodus open.
