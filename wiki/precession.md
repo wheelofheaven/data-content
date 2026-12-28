@@ -1,385 +1,249 @@
 +++
 title = "Precession"
 slug = "precession"
-description = "Precession is the steady cyclical change in the orientation of Earth's rotational axis, traced as a slow circular motion of the celestial poles against the background of fixed stars. The third of the three principal Earth motions (after daily rotation and annual revolution), it completes one full cycle in approximately 25,772 years on modern astronomical measurement, or 25,920 years on the astrological-tradition reckoning that divides the cycle cleanly into twelve precessional Ages of 2,160 years each. The Greek astronomer Hipparchus of Rhodes first identified it empirically in approximately 129–127 BCE, comparing his own stellar positions against those of Timocharis from approximately 283 BCE and recognising that the celestial longitudes had shifted relative to the equinox points. Newton gave the mechanical explanation — the gravitational torque of the Sun and Moon on Earth's equatorial bulge — in the *Principia* (1687). The Wheel of Heaven framework treats precession as chronological infrastructure: the precessional Ages date the principal events of the Elohim project (the Age of Leo for the human synthesis, Taurus for the Sumerian-Egyptian civilisations, Aries for the Hebrew prophetic period, Pisces for the Christian era, Aquarius for the contemporary recovery), and the cross-cultural mythological preservation of precessional content (Santillana and von Dechend's *Hamlet's Mill*, 1969) is read as evidence for its pre-Hipparchian transmission."
+description = "Precession is the slow turning of Earth's rotation axis, which shifts the equinoxes and the pole star over about 26,000 years: cause, history, zodiacal ages."
 template = "wiki-page.html"
 toc = true
 
 [extra]
-seo_description = "How axial precession works, how its cycle is measured, and how Wheel of Heaven uses precessional ages to organize its interpretation of ancient traditions."
 core_claim_ids = ["woh-claim-0003"]
 core_versions = { woh-claim-0003 = "0.2.0" }
 same_as = ["https://www.wikidata.org/wiki/Q83094", "https://en.wikipedia.org/wiki/Axial_precession", "https://www.britannica.com/topic/precession-of-the-equinoxes"]
 featured_order = 5
 redirect_to = { title = "World Age", path = "/wiki/world-age/" }
 category = "Cosmic Chronology"
-editorial_pass = "2026-07"
+editorial_pass = "2026-12"
 entry_type = "concept"
-claim_type = "inferred"
-alternative_names = ["Precession of the equinoxes", "Axial precession", "Lunisolar precession (the principal component)", "Greek προήγησις (proēgēsis, \"a leading forth\")"]
+claim_type = "direct"
+summary = "Precession, in full the precession of the equinoxes, is the slow turning of Earth's rotation axis under the pull of the Moon and the Sun on the planet's equatorial bulge. It moves the equinoxes westward along the ecliptic by about 50.3 seconds of arc a year, a full circuit in about 25,770 years, and changes the pole star. Hipparchus found it in the second century BCE, Newton explained it in 1687, and the modern idea of zodiacal ages such as the Age of Aquarius is built on it."
+alternative_names = ["Precession of the equinoxes", "Axial precession", "General precession"]
 see_also = [
-    { title = "Great Year", path = "wiki/great-year", description = "The full ~26,000-year precessional cycle." },
-    { title = "Great Month", path = "wiki/great-month", description = "One twelfth of the Great Year — the duration of a single age." },
-    { title = "World Age", path = "wiki/world-age", description = "A precessional age treated as a chapter of human history." },
-    { title = "Zodiac", path = "wiki/zodiac", description = "The constellation belt against which precession is measured." },
-    { title = "Archaeoastronomy", path = "wiki/archaeoastronomy", description = "The discipline that reads ancient monuments against the precessional clock." },
-    { title = "The Mill That Grinds the Ages", path = "articles/the-mill-that-grinds-the-ages", description = "Reads Hamlet's Mill's thesis that precession was measured in deep antiquity and encoded in myth." },
+    { title = "Great Year", path = "/wiki/great-year/", description = "The full circuit of the equinox and the older idea of a cosmic year." },
+    { title = "Great Month", path = "/wiki/great-month/", description = "One twelfth of the Great Year." },
+    { title = "World Age", path = "/wiki/world-age/", description = "An age named for the constellation behind the Sun at the March equinox." },
+    { title = "Zodiac", path = "/wiki/zodiac/", description = "The belt of constellations along the ecliptic." },
+    { title = "Hamlet's Mill", path = "/wiki/hamlets-mill/", description = "The 1969 book that argued myths record precession." },
+    { title = "Archaeoastronomy", path = "/wiki/archaeoastronomy/", description = "The study of astronomy in past societies." },
+    { title = "Mazzaroth", path = "/wiki/mazzaroth/", description = "A Hebrew sky term in Job 38:32, often taken as the zodiac." },
+    { title = "The Mill That Grinds the Ages", path = "/articles/the-mill-that-grinds-the-ages/", description = "An essay on the thesis of Hamlet's Mill." },
 ]
-
-footnotes = [
-    { content = "The modern figure of approximately 50.29 arcseconds per year is the *general precession in longitude* at the standard epoch J2000.0, as given in the IAU 2006 precession model and tabulated in Meeus's *Astronomical Algorithms*. The corresponding full-cycle period of approximately 25,772 years is the value derived from this rate. The astrological-tradition figure of 25,920 years (with the clean 2,160-year division into twelve Ages) is a rounding convenience that simplifies the arithmetic at the cost of a small discrepancy with the measured rate; the two figures differ by roughly 0.6%, well within the range of variation produced by other methodological choices about Age boundaries." },
-    { content = "The lunisolar component (Sun and Moon acting on the equatorial bulge) and the planetary component (principally Jupiter and Venus) together produce the *general precession*. The conventional decomposition gives the Moon roughly two-thirds of the lunisolar effect and the Sun roughly one-third, reflecting the Moon's proximity despite its much smaller mass. The planetary contribution acts predominantly on the orbital plane rather than the rotational axis, so its inclusion in the precession total reflects the combined effect on the equinox position rather than a direct torque on the equatorial bulge." },
-    { content = "Hipparchus's value of approximately 36 arcseconds per year (one degree per century) is a lower bound, as he himself noted; the modern value of 50.29 arcseconds per year is roughly 40% larger. The Spica measurement Hipparchus relied on — Timocharis at 8° west of the autumnal equinox in approximately 283 BCE, Hipparchus at 6° in approximately 129 BCE — gives the rate directly from the 2° shift across 154 years. Ptolemy retained Hipparchus's lower figure, and the resulting calendrical drift was one of the inherited errors the medieval Islamic astronomers (notably al-Battani) subsequently corrected." },
-    { content = "The Thuban alignment of the Old Kingdom Egyptian pyramids is a well-established result in mainstream archaeoastronomy: the so-called *star shafts* of the Great Pyramid at Giza point, on the standard reconstruction, at the positions Thuban (then within ~0.1° of the celestial pole) and several other stars would have occupied at the period of construction. The alignment is consistent with the conventional Fourth Dynasty dating and does not by itself require pre-Hipparchian theoretical knowledge of precession — observational targeting of the contemporary pole star is sufficient. The Hamlet's Mill thesis goes further than this observational claim." },
-    { content = "The 2,160-year Age length is the astrological-tradition convention (25,920 / 12), not a measured astronomical interval. Using the modern rate, one twelfth of the cycle is approximately 2,148 years; constellation boundaries on the IAU 1930 definition produce Ages of unequal length, with Virgo spanning approximately 45° of the ecliptic and Cancer approximately 20°. The corpus's adopted reckoning treats the Ages as equal 2,160-year periods for chronological convenience and treats the boundary dates as approximate to within roughly ±200 years." },
-    { content = "The current Polaris alignment is unusually close compared with the rest of the precessional cycle: Polaris is within approximately 0.7° of the celestial pole now, with closest approach near 2102 CE at approximately 0.45°. Across most of the cycle, no comparably bright star sits within a degree of the pole. Thuban's previous closest approach (~2,800 BCE) reached approximately 0.1°, closer than Polaris will ever come, but Thuban is much fainter. Vega's closest approach (~13,727 CE) is brighter than any current pole-star configuration but at approximately 5° from the pole — a much larger angular separation than Polaris currently occupies." },
+references = [
+    { id = "ptolemy-almagest", locator = "VII 1–2", note = "Read directly in G. J. Toomer's translation, Ptolemy's Almagest (1984), pp. 321 and 327–328. The source of the quotations from Ptolemy and of his reports of Hipparchus." },
+    { title = "Hipparchus, in Dictionary of Scientific Biography, vol. 15 (Supplement I)", author = "G. J. Toomer", date = "1978", locator = "pp. 207–224", url = "https://mathshistory.st-andrews.ac.uk/DSB/Hipparchus.pdf", note = "Read directly in the online reprint. The standard account of Hipparchus's work on precession and on the length of the year." },
+    { title = "The Exact Sciences in Antiquity, 2nd edition", author = "Otto Neugebauer", date = "1957", locator = "p. 140", url = "https://archive.org/details/TheExactSciencesInAntiquity", note = "Read directly in the Internet Archive scan of the 1969 reprint. On the meaning of the year in Babylonian texts." },
+    { title = "Kidinnu, the Chaldaeans, and Babylonian Astronomy", author = "Jona Lendering", date = "2015, revised 2020", url = "https://www.livius.org/articles/person/kidinnu-the-chaldaeans-and-babylonian-astronomy/", note = "Read directly at Livius.org. A reference article, used for the abandoned claim that Kidinnu discovered precession." },
+    { title = "Criticism of Trepidation Models and Advocacy of Uniform Precession in Medieval Latin Astronomy, Archive for History of Exact Sciences 71", author = "C. Philipp E. Nothaft", date = "2017", locator = "pp. 211–244", url = "https://doi.org/10.1007/s00407-016-0184-1", note = "Read in the author's accepted version in the Oxford University Research Archive." },
+    { title = "On the Revolutions of the Heavenly Spheres, Book I, chapter 11", author = "Nicolaus Copernicus", date = "1543", url = "https://www.webexhibits.org/calendars/year-text-Copernicus.html", note = "Read in Edward Rosen's translation of Book I (Johns Hopkins University Press) as reproduced at WebExhibits." },
+    { title = "The Mathematical Principles of Natural Philosophy, Book III, Propositions 18–21 and 39", author = "Isaac Newton", date = "1687", url = "https://en.wikisource.org/wiki/The_Mathematical_Principles_of_Natural_Philosophy_(1846)", note = "Read at Wikisource in Andrew Motte's translation, American edition of 1846." },
+    { title = "d'Alembert, Jean-Le-Rond, in Biographical Encyclopedia of Astronomers", author = "Michelle Chapront-Touzé", date = "2007", url = "https://mathshistory.st-andrews.ac.uk/BEA/dalembert_bea.pdf", note = "Read directly in the online reprint." },
+    { title = "The IAU Resolutions on Astronomical Reference Systems, Time Scales, and Earth Rotation Models (U.S. Naval Observatory Circular 179)", author = "George H. Kaplan", date = "2005", locator = "pp. 9–10, 19–20, 35–40", url = "https://arxiv.org/abs/astro-ph/0602086", note = "Read directly. Source of the adopted rate of precession, the nutation figures and the reference epoch." },
+    { title = "Resolution B1 on the Adoption of the P03 Precession Theory and Definition of the Ecliptic", author = "International Astronomical Union", date = "2006", url = "https://syrte.obspm.fr/iauJD16/IAU2006_Resol1.pdf", note = "Read directly." },
+    { title = "Glossary, The Astronomical Almanac Online", author = "U.S. Naval Observatory", date = "2023", url = "https://aa.usno.navy.mil/faq/asa_glossary", note = "Read directly. Entries for precession and for the sidereal and tropical years." },
+    { title = "Measuring the Sky: A Quick Guide to the Celestial Sphere, with the star pages for Thuban and Polaris", author = "James B. Kaler", url = "http://stars.astro.illinois.edu/celsph.html", note = "Read directly on the author's site at the University of Illinois." },
+    { title = "Summer Triangle Corner: Vega", author = "NASA Night Sky Network", url = "https://science.nasa.gov/solar-system/skywatching/night-sky-network/summer-triangle-corner-vega/", note = "Read directly." },
+    { id = "timaeus-39d-the-perfect-year-completed-when-all-the-eight-circuits-with-their-re", locator = "39d", note = "Read at the Perseus Digital Library in the Loeb Classical Library translation, credited there to W. R. M. Lamb (1925)." },
+    { title = "Prophecy, Cosmology and the New Age Movement: The Extent and Nature of Contemporary Belief in Astrology (PhD thesis, Bath Spa University College), chapter 3", author = "Nicholas Campion", date = "2004", locator = "pp. 48–69", url = "https://researchspace.bathspa.ac.uk/1453/", note = "Read in the open-access version. Hunger and Pingree (1999), Ulansey (1989) and Jung's Aion are cited through it." },
+    { title = "When will the Age of Aquarius begin?", author = "Bruce McClure and Deborah Byrd", date = "2021", url = "https://earthsky.org/human-world/when-will-the-age-of-aquarius-begin/", note = "Read directly at EarthSky. Jean Meeus's computed dates and the range of dates in Nicholas Campion's Book of World Horoscopes are cited through it." },
+    { id = "hamlets-mill", locator = "pp. 2, 66, 142–144", note = "Read directly in the Internet Archive scan of the 1969 edition." },
+    { id = "myth-and-science-hamlet-s-mill-journal-for-the-history-of-astronomy-3-pp-206-211", locator = "pp. 206, 210–211", note = "Read directly in the scan at the NASA Astrophysics Data System." },
+    { id = "bedtime-story-the-new-york-review-of-books-february-12-1970-the-anthropologist-s", note = "Read directly on the website of The New York Review of Books." },
+    { title = "On the possible discovery of precessional effects in ancient astronomy", author = "Giulio Magli", date = "2004", url = "https://arxiv.org/abs/physics/0407108", note = "Read directly. An unrefereed preprint by a physicist and archaeoastronomer, sympathetic to early discovery." },
+    { id = "the-book-which-tells-the-truth", locator = "2:10; 5:4; 5:7", note = "The dictated Messages, quoted from the library edition." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "3:172", note = "Chapter 3, The Keys, which is Raël's own text." },
 ]
-
-[[extra.references]]
-id = "astronomical-algorithms"
-note = "Meeus, *Astronomical Algorithms* — standard reference for the modern precessional rate (~50.29 arcseconds/year) and the ~25,772-year period."
-
-[[extra.references]]
-id = "hamlets-mill"
-note = "Santillana & von Dechend, *Hamlet's Mill: An Essay on Myth and the Frame of Time* (Gambit, 1969) — the foundational scholarly engagement with the thesis that pre-Hipparchian global mythology systematically encodes precessional astronomical content."
-
-[[extra.references]]
-id = "the-bible-is-not-a-sacred-book"
-note = "Biglino, *Il libro che cambierà per sempre le nostre idee sulla Bibbia* (2011) — source of the Biglino reading of precession as potentially serving the Elohim/Anunnaki as navigation infrastructure."
-
-[[extra.references]]
-id = "the-gospels-in-the-stars"
-note = "Seiss, *The Gospel in the Stars* — 19th-century treatment of the zodiacal-Christian symbolic correspondence (Pisces / ichthys)."
-
-[[extra.references]]
-id = "mazzaroth-rolleston"
-note = "Rolleston, *Mazzaroth; or, The Constellations* — the principal Victorian source for the Hebrew/zodiacal interpretive tradition."
-
-[[extra.references]]
-id = "mazzaroth-dot-com"
-note = "*Mazzaroth* online compendium — contemporary aggregation of the zodiacal-biblical interpretive tradition."
-
-[[extra.references]]
-id = "the-book-which-tells-the-truth"
-note = "Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — primary Raëlian source for the corpus's chronological framework that the precessional Ages anchor."
 
 [extra.infobox]
 rows = [
-    ["type", "Cyclical change in the orientation of Earth's rotational axis; the third principal Earth motion"],
-    ["period", "Approximately 25,772 years for one complete cycle (modern astronomical measurement); 25,920 years in the astrological-tradition reckoning (12 × 2,160-year Ages)"],
-    ["rate", "Approximately 50.29 arcseconds per year (modern); 1° every approximately 71.6 years; 30° (one zodiacal sign) every approximately 2,150 years"],
-    ["cause", "Gravitational torque exerted by the Sun and Moon on Earth's equatorial bulge (the lunisolar component, ~96% of the effect); smaller contributions from the gravitational influence of the planets (planetary precession)"],
-    ["historical_discovery", "Hipparchus of Rhodes (c. 190 – c. 120 BCE), approximately 129–127 BCE; based on comparison of his star catalogue against the earlier measurements of Timocharis of Alexandria (c. 320 – c. 260 BCE)"],
-    ["modern_mechanical_explanation", "Isaac Newton, *Philosophiæ Naturalis Principia Mathematica* (1687), Book III, Propositions XXXIX-XLI"],
-    ["related_phenomena", "Axial obliquity variation (~41,000-year cycle, the second principal Milankovitch cycle); orbital eccentricity variation (~100,000-year cycle, the third principal Milankovitch cycle); the broader Milankovitch theory of long-term climate forcing"],
-    ["current_north_pole_star", "Polaris (α Ursae Minoris), currently within ~0.7° of the celestial north pole; closest approach in approximately 2102 CE; subsequently moving away"],
-    ["next_principal_north_pole_star", "Vega (α Lyrae), closest approach approximately 13,727 CE; Thuban (α Draconis) was the principal pole star approximately 2,800 BCE; the sequence is cyclical across the 25,772-year period"],
-    ["zodiacal_division", "Twelve equal Ages of 30° each (approximately 2,150-2,160 years per Age) constitute one full precessional cycle"],
-    ["framework_significance", "Foundational chronological infrastructure for the Wheel of Heaven corpus; the precessional Ages provide the temporal framework within which the corpus dates the principal events of the Elohim project and the prophetic record"],
-    ["key_external_references", "Santillana, Giorgio de, and Hertha von Dechend. *Hamlet's Mill: An Essay on Myth and the Frame of Time*. Gambit, 1969. — The foundational scholarly engagement with the thesis that pre-Hipparchian global mythology systematically encodes precessional astronomical content."],
+    ["type", "Slow change in the direction of Earth's rotation axis"],
+    ["rate", "About 50.3 arcseconds a year; one degree in about 72 years"],
+    ["period", "About 25,770 years, usually rounded to 26,000"],
+    ["cause", "Pull of the Moon and the Sun on Earth's equatorial bulge"],
+    ["discovered", "Hipparchus, about 128 BCE; reported in Ptolemy's *Almagest* VII"],
+    ["explained", "Isaac Newton (1687); Jean le Rond d'Alembert (1749)"],
+    ["effects", "Westward drift of the equinoxes; changing pole star; tropical year shorter than sidereal year"],
+    ["pole_stars", "Thuban (early third millennium BCE); Polaris (today); Vega (in about 12,000 years)"],
 ]
 +++
 
-{{ <diagram name="precession" hero={true} alt="Earth's tilted rotation axis sweeps a cone so the north celestial pole traces a circle through the fixed stars, passing Thuban, Polaris, and Vega." caption="Axial precession. Earth's axis, tilted 23.4° from the ecliptic normal, sweeps a full cone once per **Great Year** (≈ 25,772 years). The north celestial pole traces a slow circle against the fixed stars — Thuban held the pole around 2800 BCE, Polaris marks it today, and Vega will around 13,700 CE." /> }}
+{{ <diagram name="precession" hero={true} alt="Earth's tilted rotation axis sweeps a cone so the north celestial pole traces a circle through the fixed stars, passing Thuban, Polaris, and Vega." caption="Axial precession. Earth's axis, tilted 23.4° from the perpendicular to its orbit, sweeps out a cone about once every 26,000 years. The north celestial pole traces a circle among the stars: Thuban lay near it in the early third millennium BCE, Polaris marks it today, and Vega will lie near it in about 12,000 years." /> }}
 
-**Precession** — formally **axial precession** or **precession of the equinoxes** — is the steady cyclical change in the orientation of Earth's rotational axis, traced as a slow circular motion of the celestial poles against the fixed stars and as a corresponding shift of the equinoxes along the ecliptic. It is the **third of the three principal Earth motions**, alongside the daily rotation on the planetary axis (the day-night cycle) and the annual revolution around the Sun (the year). The cycle completes one full revolution in approximately **25,772 years** on modern astronomical measurement, or **25,920 years** on the astrological-tradition reckoning that divides it cleanly into twelve precessional **Ages** of 2,160 years each. The rate is approximately **50.29 arcseconds per year** — one degree of arc every approximately 71.6 years, or one full zodiacal sign (30°) every approximately 2,150 years.{{ <cite id="astronomical-algorithms" text="[1]" title="Meeus, *Astronomical Algorithms* — standard reference for the modern precessional rate and period" /> }}{{ <footnote id="1" /> }}
+**Precession**, in full the **precession of the equinoxes** or **axial precession**, is the slow change in the direction of Earth's rotation axis.
+The axis keeps its tilt of about 23.4° but circles around the perpendicular to Earth's orbit, as the axis of a leaning top circles around the vertical.
+The celestial poles therefore trace circles among the stars, and the equinoxes move westward along the ecliptic, the Sun's yearly path through the constellations of the zodiac.
+The shift is about 50.3 seconds of arc a year: one degree in about 72 years and a full circuit in about 25,770 years, usually rounded to 26,000.{{ <cite id="9" text="[9]" title="Kaplan, USNO Circular 179, pp. 35–40" /> }}
+Its cause is the pull of the Moon and the Sun on Earth's equatorial bulge.
 
-The phenomenon was first identified empirically by the Greek astronomer **Hipparchus of Rhodes** (c. 190 – c. 120 BCE) in approximately 129–127 BCE. Comparing his own positions for the bright stars against the measurements of **Timocharis of Alexandria** from approximately 283 BCE, he found that the stars' longitudes had all shifted by approximately 2° relative to the equinox points across the intervening 150 years. The **mechanical explanation** — precession as the gravitational torque of the Sun and Moon on Earth's equatorial bulge — came with **Isaac Newton** in the *Philosophiæ Naturalis Principia Mathematica* (1687), Book III.
+The Greek astronomer Hipparchus found the motion in the second century BCE by comparing his own star positions with observations made about 160 years earlier, and Ptolemy's *Almagest* preserves his argument.{{ <cite id="ptolemy-almagest" text="[1]" title="Almagest VII 2" /> }}{{ <cite id="2" text="[2]" title="Toomer, Hipparchus" /> }}
+Astronomers of the medieval Islamic world measured the rate more closely, and for several centuries many held that it rose and fell, a theory now called trepidation.{{ <cite id="5" text="[5]" title="Nothaft, Criticism of Trepidation Models" /> }}
+Nicolaus Copernicus ascribed the motion to Earth's axis in 1543, Isaac Newton derived it from gravitation in 1687, and Jean le Rond d'Alembert gave it a complete dynamical theory in 1749.{{ <cite id="8" text="[8]" title="Chapront-Touzé, d'Alembert" /> }}
 
-The {% <wiki slug="wheel-of-heaven"> %}Wheel of Heaven{% </wiki> %} framework reads precession as **chronological infrastructure** for the corpus's interpretive work. The precessional **Ages** date the principal events of the {% <wiki slug="elohim"> %}Elohim{% </wiki> %} project: **Virgo** (c. 13,170 – 11,010 BCE) for the *yom* 5 phase of Genesis 1; **Leo** (c. 11,010 – 8,850 BCE) for the *yom* 6 human synthesis; **Cancer** (c. 8,850 – 6,690 BCE) for the *yom* 7 antediluvian period; **Gemini** (c. 6,690 – 4,530 BCE) for the *yom* 8 Flood; **Taurus** (c. 4,530 – 2,370 BCE) for the Sumerian, Egyptian, and bronze-age civilisations; **Aries** (c. 2,370 – 210 BCE) for the Hebrew prophetic period; **Pisces** (c. 210 BCE – 1946 CE) for the Christian era; and **Aquarius** (c. 1946 CE forward) for the contemporary recovery. The cross-cultural mythological preservation of precessional content — developed in **Giorgio de Santillana and Hertha von Dechend's *Hamlet's Mill: An Essay on Myth and the Frame of Time*** (Gambit, 1969){{ <cite id="hamlets-mill" text="[2]" title="Santillana & von Dechend, *Hamlet's Mill* (1969) — the foundational thesis on pre-Hipparchian mythological encoding of precession" /> }} — is read as evidence for its pre-Hipparchian transmission through the source-tradition material the corpus engages.
+Precession makes the year of the seasons about twenty minutes shorter than the year measured against the stars, and it is the reason every star catalog carries a date.{{ <cite id="11" text="[11]" title="Astronomical Almanac Online, Glossary" /> }}
+It also changes the constellation behind the Sun at the March equinox, and since the late eighteenth century writers have divided history into “ages” named for that constellation, the Age of Aquarius among them, though no dates for such ages are agreed.{{ <cite id="15" text="[15]" title="Campion, Prophecy, Cosmology and the New Age Movement, ch. 3" /> }}
+Whether anyone knew of precession before Hipparchus is an old question, and the book *Hamlet's Mill* (1969) added the claim that ancient myths record it.
+Historians of astronomy have found no text older than Hipparchus that states it.{{ <cite id="myth-and-science-hamlet-s-mill-journal-for-the-history-of-astronomy-3-pp-206-211" text="[18]" title="Payne-Gaposchkin, Myth and Science, p. 210" /> }}
 
-## The astronomical phenomenon
+## Name
 
-The framework does not contest the mainstream astronomy; its interpretive moves concern the historical-mythological and chronological significance of precession, not the astronomy itself.
+The equinoxes are the two points where the celestial equator, the projection of Earth's equator onto the sky, crosses the ecliptic.
+The points are said to “precede” because they move against the order of the zodiacal signs, the opposite way to the Sun's yearly course.{{ <cite id="hamlets-mill" text="[17]" title="Hamlet's Mill, pp. 143–144" /> }}
 
-### Cause: the lunisolar gravitational torque
+Ptolemy described the observation as a slow eastward motion of the whole sphere of the fixed stars, while the title of Hipparchus's lost treatise, *On the Displacement of the Solsticial and Equinoctial Points*, places the motion in the points, as modern usage does.{{ <cite id="ptolemy-almagest" text="[1]" title="Almagest VII 1–2, with Toomer's note (p. 321)" /> }}
+According to C. Philipp E. Nothaft, a historian of medieval astronomy at the University of Oxford, the expression “precession of the equinoxes” was introduced by Copernicus.{{ <cite id="5" text="[5]" title="Nothaft, Criticism of Trepidation Models, note 1" /> }}
 
-The principal cause is the **gravitational torque** the Sun and Moon exert on the Earth's **equatorial bulge**. The Earth is an **oblate spheroid** — its equatorial diameter (approximately 12,756 km) exceeds the polar (approximately 12,714 km) by about 43 km, the excess thrown up by rotation — and its axis is tilted approximately 23.4° from the orbital plane (the **ecliptic**), so the pull on the bulge acts at an angle to the axis, producing a **torque** toward the perpendicular to the ecliptic. Resisted by the Earth's rotational angular momentum, that torque does not realign the axis but sweeps it around a cone over approximately 25,772 years, like a spinning top's wobble.
+Modern astronomy separates two components: the turning of Earth's equator under the pull of the Moon and the Sun, long called lunisolar precession, and a slow shift of the plane of Earth's orbit under the pull of the planets, long called planetary precession.
+In 2006 the International Astronomical Union (IAU) renamed them precession of the equator and precession of the ecliptic; together they make up the general precession.{{ <cite id="10" text="[10]" title="IAU 2006 Resolution B1" /> }}{{ <cite id="11" text="[11]" title="Astronomical Almanac Online, Glossary: precession" /> }}
 
-The **lunisolar component** (Moon and Sun) accounts for approximately 96% of the motion; the **planetary component** (chiefly Jupiter and Venus) adds the remaining approximately 4%. Their sum, the **general precession**, is approximately 50.29 arcseconds per year in the current epoch.{{ <footnote id="2" /> }}
+## Observed effects
 
-### Distinction from related phenomena
+The equinoxes move through the constellations of the {% <wiki slug="zodiac"> %}zodiac{% </wiki> %}.
+In antiquity the March equinox lay in Aries, which is why that constellation heads the classical list; it now lies in Pisces.
+The solstices then lay in Cancer and Capricornus, from which the Tropics of Cancer and Capricorn take their names.
+The June solstice has since moved through Gemini and crossed into Taurus around 1990.{{ <cite id="12" text="[12]" title="Kaler, Measuring the Sky" /> }}
 
-Precession is distinct from several related cyclical phenomena:
+The celestial pole, the point around which the stars appear to turn each night, moves in a circle about 23° in radius around the pole of the ecliptic.{{ <cite id="9" text="[9]" title="Kaplan, USNO Circular 179, p. 35" /> }}
+The star nearest that point serves as the pole star.
+Thuban, in Draco, stood almost exactly at the north celestial pole in the early third millennium BCE.
+Polaris holds the place today and will be nearest the pole around 2105, and in about 12,000 years the bright star Vega will stand near it.{{ <cite id="12" text="[12]" title="Kaler, Thuban; Polaris" /> }}{{ <cite id="13" text="[13]" title="NASA, Summer Triangle Corner: Vega" /> }}
 
-- **Axial obliquity variation** (often confused with precession in popular treatments): the variation in the *magnitude* of the axial tilt between approximately 22.1° and 24.5°, on a cycle of approximately **41,000 years**. The current tilt is approximately 23.44° and slowly decreasing. It is one of the three principal **Milankovitch cycles** driving long-term climate variation.
-- **Orbital eccentricity variation**: the variation in the *shape* of Earth's orbit, from nearly circular (eccentricity approximately 0.005) to more elliptical (approximately 0.058), on cycles of approximately **100,000 and 405,000 years**. The current eccentricity is approximately 0.0167. This is the second principal Milankovitch cycle.
-- **Apsidal precession** (precession of the orbit): the slow rotation of the orbital ellipse itself, distinct from axial precession. Combined with axial precession, it produces the **climatic precession** cycle of approximately **23,000 years**, the third principal Milankovitch cycle.
-- **Nutation**: a smaller-amplitude wobble superimposed on the main precession, with a principal period of approximately **18.6 years** from the regression of the Moon's orbital nodes, producing oscillations of approximately ±9 arcseconds in the celestial coordinates.
+Star positions are measured from the celestial equator and the equinox, so the coordinates of every star change continuously.{{ <cite id="12" text="[12]" title="Kaler, Measuring the Sky" /> }}
+Over centuries the change alters the height at which a star crosses the sky and the circumstances of its heliacal rising, its first reappearance in the dawn sky.{{ <cite id="20" text="[20]" title="Magli, On the possible discovery of precessional effects, section 2" /> }}
 
-Earth's orientation thus changes on multiple coupled timescales: the ~25,772-year axial precession dominates for cultural-historical purposes, the slower obliquity and eccentricity cycles the glacial-interglacial variations of the Pleistocene.
+## Cause
 
-### Empirical signatures of precession
+Earth's rotation makes it bulge slightly at the equator, where its diameter is about 40 kilometers greater than from pole to pole.{{ <cite id="12" text="[12]" title="Kaler, Measuring the Sky" /> }}
+The equator is tilted to the plane of the orbit, so the Moon and the Sun pull unevenly on the bulge and exert a torque, a twisting force, on the planet.
+A spinning body does not tip over under such a force: its axis turns sideways, and so Earth's axis slowly circles the perpendicular to the orbit.
+The planets add very little to the torque.{{ <cite id="9" text="[9]" title="Kaplan, USNO Circular 179, p. 35" /> }}
 
-The principal empirical signatures of axial precession are:
+The rate adopted by the IAU, from a theory in use since January 1, 2009, is 5,028.796195 seconds of arc per century at the beginning of the year 2000, or about 50.29 a year.
+At that rate the equinox moves one degree in 71.6 years and would complete the circle in about 25,770 years.
+The theory gives the motion as a series in powers of time, so the rate is not strictly constant, and the period is usually quoted as about 26,000 years.{{ <cite id="9" text="[9]" title="Kaplan, USNO Circular 179, pp. 35–40, table 5.1" /> }}{{ <cite id="10" text="[10]" title="IAU 2006 Resolution B1" /> }}
 
-- **The shift of the equinoxes** along the ecliptic. The vernal equinox point — the Sun's position against the fixed stars at the spring equinox — moves westward along the ecliptic at the precessional rate, traversing all 360° across one cycle.
-- **The change in the celestial pole position**. The celestial poles trace circles of approximately 23.4° radius against the fixed stars across the cycle. The current North Pole star is **Polaris** (α Ursae Minoris, ~0.7° from the celestial north pole); the South Pole has no comparably bright star nearby.{{ <footnote id="6" /> }}
-- **The shift in the rising and setting positions** of stars and constellations at seasonal markers, enough to alter the appearance of the seasonal night sky across 1,000–2,000 years.
-- **The difference between the tropical and sidereal years**. The **tropical year** (Sun returning to the same equinox or solstice) is approximately 365.2422 days; the **sidereal year** (Sun returning to the same position against the fixed stars) is approximately 365.2564 days; the difference of approximately 20 minutes per year is the cumulative effect of precession.
+Astronomers call this steady, long-term part of the motion precession and the periodic parts nutation.
+The largest nutation has a period of 18.6 years, in which the pole describes a small ellipse of about 14 by 18 seconds of arc.{{ <cite id="9" text="[9]" title="Kaplan, USNO Circular 179, p. 35" /> }}
 
-### The North Pole star sequence
+## History
 
-The slow motion of the celestial north pole brings a succession of stars near the pole across the cycle:
+### Hipparchus and Ptolemy
 
-- **Thuban** (α Draconis) — the North Pole star around **2,800 BCE**, within ~0.1° of the pole at closest approach. The Fourth Dynasty pyramid-builders (c. 2,600–2,500 BCE) aligned their pyramid shafts on Thuban as the pole star of that period.{{ <footnote id="4" /> }}
-- **Polaris** (α Ursae Minoris) — the current pole star, closest approach around **2102 CE** at approximately 0.45°.
-- **Errai** (γ Cephei) — the closest reasonably bright star to the pole around **4,000 CE**.
-- **Vega** (α Lyrae) — the closest bright star to the pole around **13,727 CE**, at approximately 5°. Vega is among the brightest stars in the sky (apparent magnitude 0.03), and its approach will give the most prominent pole-star configuration of the cycle.
-- **Thuban** (α Draconis) — returns as pole star around **22,800 CE**, closing one precessional cycle.
+Hipparchus was born at Nicaea in Bithynia and worked in the third quarter of the second century BCE, in his later years at Rhodes.{{ <cite id="2" text="[2]" title="Toomer, Hipparchus" /> }}
+His writings on the subject are lost, and what is known of them comes from Book VII of the *Almagest*, the astronomical treatise that Claudius Ptolemy wrote about 150 CE.
+Ptolemy reports the central measurement:
 
-## History of the concept
+> “For Hipparchus too, in his work ‘On the displacement of the solsticial and equinoctial points’, adducing lunar eclipses from among those accurately observed by himself, and from those observed earlier by Timocharis, computes that the distance by which Spica is in advance of the autumnal \[equinoctial\] point is about 6° in his own time, but was about 8° in Timocharis’ time.”{{ <cite id="ptolemy-almagest" text="[1]" title="Almagest VII 2 (Toomer, p. 327)" /> }}
 
-The framework's reading depends on the historical record for both the mainstream identification of precession and the question of pre-Hipparchian transmission.
+Timocharis had observed Spica, the brightest star of Virgo, in 294 and 283 BCE, when the Moon passed in front of it, and Hipparchus measured its distance from the Moon at two lunar eclipses.
+The star's distance from the September equinox had changed by about 2° in some 160 years.
+According to Gerald J. Toomer, the historian of ancient astronomy who translated the *Almagest* into English, Hipparchus first supposed that only the stars of the zodiac moved and then concluded that all the fixed stars shift with respect to the equinoxes.
+He knew that his data were too uncertain to fix the amount.
+Toomer places the treatise close to 128 BCE, at the end of Hipparchus's career.{{ <cite id="2" text="[2]" title="Toomer, Hipparchus" /> }}
 
-### Pre-Hipparchian period
+In a second work, *On the Length of the Year*, Hipparchus gave a lower limit.
+As Ptolemy quotes him, the solstices and equinoxes move by not less than a hundredth of a degree a year, so that in 300 years “they should have moved not less than 3°”.
+Ptolemy repeated the test with Regulus, in Leo.
+He found that it had moved 2⅔° in the 265 or so years between Hipparchus's observation and the beginning of the reign of Antoninus (137/138 CE), when he made most of his own, and concluded that “1° rearward motion takes place in approximately 100 years”.{{ <cite id="ptolemy-almagest" text="[1]" title="Almagest VII 2 (Toomer, p. 328)" /> }}
+That is a circuit of 36,000 years; the rate equals Hipparchus's lower limit and is too small by more than a quarter.
 
-The mainstream consensus is that **Babylonian astronomy** — the most sophisticated pre-Greek tradition, with continuous records from about the 8th century BCE — did not explicitly identify precession. Its positional star measurements (the **MUL.APIN** compendium, c. 1000–700 BCE, listing stars and their seasonal risings and settings) carry precessional effects in retrospect, but the Babylonian astronomers do not appear to have recognised the systematic shift as such. Earlier Egyptian temple alignments of the Old and Middle Kingdoms show awareness of stellar shifts across long periods, again without explicit identification in the surviving texts.
+The discovery found few followers in antiquity, and some astrologers rejected it outright.{{ <cite id="5" text="[5]" title="Nothaft, Criticism of Trepidation Models, introduction" /> }}
+The philosopher Proclus, in the fifth century CE, denied the motion on the ground that the Egyptians and the Chaldeans would have known of it if it were real.{{ <cite id="bedtime-story-the-new-york-review-of-books-february-12-1970-the-anthropologist-s" text="[19]" title="Leach, Bedtime Story" /> }}
 
-The **Vedic tradition** — the *Jyotisha* texts of roughly the 1st millennium BCE — contains extensive astronomical content including the *yuga* cycle (cosmological cycles of approximately 4.32 million years), but its relation to precession is genuinely contested: some read the shorter *yuga* periods (the *manvantaras* and lesser divisions) as precessional, others as purely cosmological numbers. The academic position holds that explicit Indian identification of precession postdates the Greek discovery; the framework remains open on earlier Indian transmission.
+### Question of earlier knowledge
 
-The **Hamlet's Mill thesis** (Santillana and von Dechend 1969){{ <cite id="hamlets-mill" text="[2]" title="Santillana & von Dechend, *Hamlet's Mill* (1969) — pre-Hipparchian mythological encoding of precession" /> }} contests this, arguing that pre-Hipparchian global mythology encodes precessional content in symbolic form — treated more fully below.
+Hipparchus drew on Babylonian material, including a value for the length of the year, and whether Babylonian astronomers had found the motion before him has long been debated.{{ <cite id="2" text="[2]" title="Toomer, Hipparchus" /> }}
+In the twentieth century the discovery was credited to Kidinnu, a Babylonian astronomer of the fourth century BCE; the historian Jona Lendering concludes that “there are no indications that he really reached this conclusion” and that the theory “has now been abandoned”.{{ <cite id="4" text="[4]" title="Lendering, Kidinnu, the Chaldaeans, and Babylonian Astronomy" /> }}
+Otto Neugebauer, the historian who reconstructed Babylonian mathematical astronomy from the cuneiform tablets, wrote that “year” in those texts always means the sidereal year, and that “there is no reason for assuming that one realized the difference between sidereal, tropical, and anomalistic year”.{{ <cite id="3" text="[3]" title="Neugebauer, The Exact Sciences in Antiquity, p. 140" /> }}
+The survey of Mesopotamian astronomy by Hermann Hunger and David Pingree (1999) likewise finds no knowledge of precession in the surviving texts, as the historian of astrology Nicholas Campion reports.{{ <cite id="15" text="[15]" title="Campion, Prophecy, Cosmology and the New Age Movement, ch. 3" /> }}
 
-### Hipparchus and the discovery
+The Italian physicist and archaeoastronomer Giulio Magli reviewed the wider claims in 2004, for Mesopotamia, India, Egypt, the Maya and the alignments of prehistoric monuments.
+He concluded that “there is no clear, absolute evidence of discovering of precession before Hellenistic times”, while holding that the risings of bright stars were followed long enough for many ancient astronomers to learn that a very slow change was under way.{{ <cite id="20" text="[20]" title="Magli, On the possible discovery of precessional effects, section 5" /> }}
 
-The discovery is conventionally attributed to **Hipparchus of Rhodes** (c. 190 – c. 120 BCE), regarded as antiquity's greatest observer; he worked on Rhodes and possibly Alexandria, and his work survives chiefly through **Claudius Ptolemy**'s *Almagest* (c. 150 CE).
+### Trepidation
 
-Dated to approximately **129–127 BCE**, in the context of his star catalogue (completed approximately 129 BCE, approximately 850 stars), the discovery followed from measuring the bright stars' longitudes against the equinox points and comparing them with **Timocharis of Alexandria** (c. 320 – c. 260 BCE) and **Aristyllos** (active early 3rd century BCE), made roughly 150 years earlier. Every longitude had shifted by about the same amount — **approximately 2°** — which Hipparchus correctly read as a motion of the equinox points relative to the fixed stars, not of the stars themselves.
+Astronomers writing in Arabic found a faster motion than Ptolemy's: al-Battānī, observing in 879/880 CE, obtained about one degree in 66 years.
+The new values did not agree with the rate handed down from Ptolemy, and one answer was to suppose that the motion changed speed or even reversed.
+Historians call models of this kind trepidation; medieval Latin writers spoke of the “access and recess” of the eighth sphere, the sphere of the fixed stars.
+The Alfonsine Tables, standard in Latin astronomy after 1320, combined a steady motion with a period of 49,000 years and an oscillation with a period of 7,000 years.{{ <cite id="5" text="[5]" title="Nothaft, Criticism of Trepidation Models" /> }}
 
-His first case was **Spica** (α Virginis): Timocharis in approximately 283 BCE placed it 8° west of the autumnal equinox, Hipparchus 6°. The 2° shift across approximately 150 years gave a rate of approximately **1°/century, or 36 arcseconds/year** — close to the modern 50.29 arcseconds/year, which Hipparchus took as a lower bound.{{ <footnote id="3" /> }}
-
-His two books on precession — **On the Displacement of the Solstitial and Equinoctial Points** and **On the Length of the Year** — are lost but extensively cited in Ptolemy's *Almagest*.
-
-### Ptolemy and the medieval Islamic tradition
-
-**Claudius Ptolemy** (c. 100 – c. 170 CE), whose *Almagest* (Greek *Μαθηματικὴ Σύνταξις*, "Mathematical Synthesis"; the Arabic *al-Majisṭī* gives the standard English title) was the foundational astronomical text for the next fourteen centuries, adopted Hipparchus's theory but used the low **1°/century** (36 arcseconds/year) rate, feeding later errors in calendars and ephemerides.
-
-The medieval **Islamic tradition** — al-Battani (c. 858–929 CE), al-Sufi (903–986 CE), al-Biruni (973–1048 CE), and al-Tusi (1201–1274 CE) — developed precessional astronomy further; al-Battani refined the rate to approximately **54.5 arcseconds/year**, closer to the modern value than Ptolemy's. These astronomers also developed **trepidation** (an oscillatory component on the secular precession), later rejected.
-
-### Newton and the mechanical explanation
-
-The mechanical explanation of precession as the gravitational torque of the Sun and Moon on the Earth's equatorial bulge came with **Isaac Newton** (1643–1727) in the *Philosophiæ Naturalis Principia Mathematica* (1687), Book III, Propositions XXXIX-XLI — the first physical account of a phenomenon earlier astronomers had only characterised. Newton derived the precessional period from the Earth's moment of inertia and the gravitational parameters, and his calculated value matched observation, confirming the gravitational theory.
-
-### Subsequent astronomy
-
-Later work through the 18th, 19th, and 20th centuries refined the measured rate, characterised the smaller perturbations (planetary precession, nutation), and folded precession into the Milankovitch theory of long-term climate variation. Modern precessional theory underpins all astronomical coordinate systems — the **epoch** of a star catalogue (e.g., J2000.0) depends on precession.
-
-## The zodiac and the precessional Ages
-
-The zodiac is a band of sky about 8° north and south of the ecliptic, divided into twelve **signs** of 30° each, named for the constellations the Sun appears to pass through across the year — though precession means the signs no longer align with those constellations.
-
-### The Babylonian origin and the Greek systematization
-
-The twelve-fold division has antecedents in Babylonian astronomy: the **MUL.APIN** compendium (c. 1000-700 BCE) lists the principal ecliptic constellations, and the systematic twelve-sign zodiac was established in Babylonia around the 5th century BCE, with work continuing through the Persian and Hellenistic periods. The Greek adoption came through Hipparchus and then Ptolemy, whose *Tetrabiblos* (his astrological work, distinct from the astronomical *Almagest*) set the basis for later Western astrology.
-
-The standard zodiacal signs are:
-
-- **Aries** (the Ram) — corresponding to the vernal equinox in the tropical zodiac
-- **Taurus** (the Bull)
-- **Gemini** (the Twins)
-- **Cancer** (the Crab)
-- **Leo** (the Lion)
-- **Virgo** (the Virgin)
-- **Libra** (the Scales)
-- **Scorpio** (the Scorpion)
-- **Sagittarius** (the Archer)
-- **Capricorn** (the Goat)
-- **Aquarius** (the Water-bearer)
-- **Pisces** (the Fish)
-
-### The tropical-sidereal distinction
-
-An important distinction concerns how the signs relate to the actual constellations:
-
-- The **tropical zodiac** (standard Western astrology) defines the signs from the vernal equinox point: **0° Aries** is the Sun's position on the spring equinox, regardless of the constellation behind it. The tropical signs are 30° divisions of the ecliptic moving westward at the precessional rate, reflecting the seasonal-solar relationship rather than the stellar background.
-- The **sidereal zodiac** (Vedic / Indian astrology) defines the signs from the fixed-star constellations: **0° Aries** is the actual constellation Aries, the signs fixed to the stars and not moving with precession.
-
-The gap between them is the **ayanamsa** (Sanskrit "precessional movement"), currently approximately **24°**. The two systems were in close alignment about 2,000 years ago — around the start of the Common Era, when the Western zodiac was being codified by Ptolemy and others — and have diverged at the precessional rate since.
-
-### The precessional Ages
-
-The westward shift of the vernal equinox produces the **precessional Ages** — periods of approximately 2,150-2,160 years during which the equinox sits in a given zodiacal sign. The standard sequence (moving backward through the precessional motion):
-
-| Age | Approximate dates (corpus reckoning) | Approximate dates (alternative reckonings) |
-|---|---|---|
-| **Age of Leo** | c. 11,010 – 8,850 BCE | c. 10,500 – 8,000 BCE (varies) |
-| **Age of Cancer** | c. 8,850 – 6,690 BCE | c. 8,000 – 6,000 BCE |
-| **Age of Gemini** | c. 6,690 – 4,530 BCE | c. 6,000 – 4,000 BCE |
-| **Age of Taurus** | c. 4,530 – 2,370 BCE | c. 4,000 – 2,000 BCE |
-| **Age of Aries** | c. 2,370 – 210 BCE | c. 2,000 – 0 BCE |
-| **Age of Pisces** | c. 210 BCE – 1946 CE | c. 0 – 2,000 CE |
-| **Age of Aquarius** | c. 1946 CE onward | c. 2,000 CE onward |
-
-The Age transitions are dated variously across traditions, depending on constellation-boundary definitions (not standardised in classical astrology), the starting reference point, and the choice between the modern astronomical and astrological-tradition rates. The framework's reckoning (used across the corpus) places the boundaries at the table's approximate dates, treating the transitions as gradual and approximate to within roughly ±200 years.{{ <footnote id="5" /> }} Its identification of the Ages with the events of the Elohim project and the prophetic record is treated below.
-
-## In the Wheel of Heaven framework
-
-### Precession as chronological infrastructure
-
-Precession's most basic use is as **chronological infrastructure**. {% <claim type="framework" id="woh-claim-0003"> %}The Ages give a frame spanning approximately 26,000 years per cycle — enough to hold the principal events of the Elohim project (the human synthesis about 13,000 years ago, c. 11,375 BCE) and the subsequent history — divided into twelve distinct Ages of approximately 2,150-2,160 years{% </claim> %}, tied to an independently verifiable phenomenon and aligned with the zodiacal signs' symbolic weight across religious and cultural traditions. The corpus dates the principal events to these Ages:
-
-- **Virgo** (c. 13,170 – 11,010 BCE) — the *yom* 5 phase of Genesis 1, the synthesis of the animal life humans depend on
-- **Leo** (c. 11,010 – 8,850 BCE) — the *yom* 6 human synthesis: the principal Adamite synthesis and the Eden phase
-- **Cancer** (c. 8,850 – 6,690 BCE) — the *yom* 7 antediluvian period: the Eden expulsion, the Nephilim, and the pre-flood civilisation
-- **Gemini** (c. 6,690 – 4,530 BCE) — the *yom* 8 Flood, Noah's covenant, and the war in heaven
-- **Taurus** (c. 4,530 – 2,370 BCE) — the Sumerian, Egyptian, and Bronze Age civilisations, and the principal megalithic construction
-- **Aries** (c. 2,370 – 210 BCE) — the Hebrew prophetic period: {% <wiki slug="abraham"> %}Abraham{% </wiki> %} through Moses, the Exodus, the Sinai theophany, the Davidic monarchy, the prophetic tradition
-- **Pisces** (c. 210 BCE – 1946 CE) — the Christian era and later religious developments
-- **Aquarius** (c. 1946 CE onward) — treated as the **Age of {% <wiki slug="apocalypse"> %}Apocalypse{% </wiki> %}**
-
-The dedicated [Age of Virgo](../../timeline/age-of-virgo/), [Age of Leo](../../timeline/age-of-leo/), [Age of Cancer](../../timeline/age-of-cancer/), [Age of Gemini](../../timeline/age-of-gemini/), [Age of Taurus](../../timeline/age-of-taurus/), [Age of Aries](../../timeline/age-of-aries/), [Age of Pisces](../../timeline/age-of-pisces/), and [Age of Aquarius](../../timeline/age-of-aquarius/) entries develop each Age; this entry establishes the framework they depend on.
-
-### The Hamlet's Mill thesis
-
-The fullest scholarly engagement with precession and pre-Hipparchian mythology is **Giorgio de Santillana and Hertha von Dechend's *Hamlet's Mill: An Essay on Myth and the Frame of Time*** (Gambit, 1969){{ <cite id="hamlets-mill" text="[2]" title="Santillana & von Dechend, *Hamlet's Mill* (1969) — full treatment of the precession-in-myth thesis" /> }}, by **Santillana** (1902–1974, professor of history of science at MIT) and **von Dechend** (1915–2001, professor of history of science at Goethe University Frankfurt). It argues that:
-
-- Precession was discovered well before Hipparchus, by Neolithic or earlier astronomers, possibly as early as 4,000–6,000 BCE
-- The knowledge passed across cultures and millennia through **mythological-symbolic encoding** rather than direct astronomical-textual transmission
-- The principal cross-cultural mythemes — the cosmic mill, the cosmic axis, the breaking of the mill, the heroes of the various Ages, the doctrine of the Four Ages or World Ages, the cyclic destruction-and-renewal patterns — preserve precessional content
-- That content links cultures separated by great distance in space and time (Mesopotamian, Egyptian, Vedic, Iranian, Norse, Finnish, Polynesian, Mesoamerican) through a common mythological vocabulary
-
-Reception was mixed — influential in the **archaeoastronomy** of the 1970s and 1980s, but met with skepticism by mainstream classicists and historians of astronomy, who question how to identify precessional content in myth without circular reasoning, whether the proposed Neolithic discovery is empirically supportable, and whether the cross-cultural patterns are distinctive enough to require it.
-
-The framework is broadly sympathetic. Its reading of the source-tradition material — the {% <wiki slug="hebrew-bible"> %}Hebrew Bible{% </wiki> %}, the Sumerian and Egyptian creation traditions, the Vedic *yuga* doctrine, the cross-cultural mythological record — as preserving operational content from the Elohim project runs parallel to *Hamlet's Mill*'s claim that pre-Hipparchian astronomy survives in mythological form. It reads the precessional content as evidence of the Elohim's own use of the cycle as a chronological reference — consistent with the Biglino reading below — and of its later human transmission through the symbolic vocabulary the corpus engages.
-
-### The Biglino reading: precession as navigation infrastructure
-
-The Italian biblical philologist **Mauro Biglino**, in his work on the Hebrew {% <wiki slug="bible"> %}Bible{% </wiki> %} and the {% <wiki slug="anunnaki"> %}Anunnaki{% </wiki> %} / Elohim tradition, developed a reading of precession the framework incorporates. From Biglino's *Il libro che cambierà per sempre le nostre idee sulla Bibbia* (2011, translated as *The Book That Will Forever Change Our Idea About The Bible*){{ <cite id="the-bible-is-not-a-sacred-book" text="[3]" title="Biglino, strict-literal Hebrew Bible series (2010 onward) — precession as Elohim/Anunnaki navigation infrastructure" /> }}:
-
-> This expression indicates the celestial phenomenon caused by the oscillation or wobble of the Earth axis making a circular motion similar to that of a slowly-spinning top. This oscillation results in an apparent demotion of the constellations in the celestial sphere. It happens because the imaginary line joining the ecliptic of spring and autumn equinoxes moves one degree approximately every 71 years. Each of the twelve signs of the zodiac that form the entire 360° sky arc, covered a period of 2,160 years, corresponding to what astrology labeled as "Ages": Age of Aries, Age of Taurus, and so on. The complete cycle of 360° thus requires a little less than 26,000 years (2160 × 12). Hence, it would have been impossible to observe and calculate. Regardless, this long period, called the "Great Year", was known by many civilizations in various parts of the world such as the Indus Valley, Egypt, Central America; and still today scholars wonder how a nomadic people of herders and farmers were able to calculate its duration! Might it have been of any use to ANUNNAKI "gods" to calculate the orbital timing of their home planet, and to plan their space travels that were inevitably very long? Perhaps, the answer to many mysteries resides in accepting this possibility...
->
-> — Mauro Biglino, *Il libro che cambierà per sempre le nostre idee sulla Bibbia* (2011)
-
-Biglino frames precession as a possible **navigation and chronological-calibration aid** for the Elohim (Anunnaki in his terms) — a long-period phenomenon suited to the long-duration interstellar travel and supervision the framework attributes to them. The framework's claims: the 26,000-year period is too long for early human cultures to have measured by direct observation within a lifetime; the cross-cultural pre-Hipparchian preservation of precessional content (Indus Valley, Egypt, Central America, and elsewhere) is hard to explain on the standard account; and transmission from a more advanced source — the Elohim, on this reading — supplies one. The exact Elohim use is left open (navigation, chronological calibration, the structure of the Elohim project on Earth, or other), and the framework does not commit. What it reads as significant is the pattern: precession is one of the few astronomical phenomena operating on timescales longer than human cultural memory, and its cross-cultural pre-Hipparchian preservation points to a transmission mechanism the framework can explain.
-
-### Precession in the source-tradition material
-
-The framework reads several source-tradition passages as preserving precessional content:
-
-- **The Genesis 1 *yamim* sequence.** The framework's reading of the seven *yamim* (in the [Genesis](../genesis/) and [Terraforming](../terraforming/) entries) places the phases of the Earth project in specific Ages: *yom* 1 in Capricorn, *yom* 2 in Sagittarius, *yom* 3 in Scorpio, *yom* 4 in Libra, *yom* 5 in Virgo, *yom* 6 in Leo, and *yom* 7 (the rest phase) in Cancer. On this reading, Genesis 1 preserves a precessional chronological structure.
-- **The Mosaic period (Age of Aries).** The framework reads the prominence of the **ram** in the Mosaic and Aries-period material — the ram caught in the thicket at the Aqedah (Genesis 22:13), the Passover lamb (Exodus 12), the ram's-horn *shofar* of the Sinai trumpet, and the Tabernacle's sacrificial system — as preserving the Age of Aries.
-- **The Christian period (Age of Pisces).** The Christian use of the **fish** (Greek *ichthys*, an acronym for "Jesus Christ, Son of God, Saviour") from the earliest period, the fish episodes in the Gospel narratives (the multiplication of loaves and fishes, the call of the fishermen-apostles, the post-resurrection beach breakfast in John 21), and the wider piscine vocabulary are read as preserving the Age of Pisces.{{ <cite id="the-gospels-in-the-stars" text="[4]" title="Seiss, *The Gospel in the Stars* — 19th-century treatment of the zodiacal-Christian symbolic correspondence" /> }}{{ <cite id="mazzaroth-rolleston" text="[5]" title="Rolleston, *Mazzaroth* — the principal Victorian source for the Hebrew/zodiacal interpretive tradition" /> }}{{ <cite id="mazzaroth-dot-com" text="[6]" title="*Mazzaroth* online compendium — contemporary aggregation of the zodiacal-biblical interpretive tradition" /> }}
-- **The contemporary transition (Pisces to Aquarius).** The framework reads the cultural recognition of the "Age of Aquarius" — popularised in the 1960s, with older astrological-tradition antecedents — as preserving the precessional identification of the current transition.
-
-The [List of mythemes and mythological motifs](../list-of-mythemes-and-mythological-motifs/) entry develops the cross-cultural preservation of this content across traditions.
-
-### The chronological precision question
-
-The Age boundaries vary with method, chiefly:
-
-- **Starting reference point** — traditions use different reference stars or constellation-boundary definitions
-- **Rate** — the modern astronomical rate (50.29 arcseconds/year) versus the astrological-tradition rate (2,160 years per Age) shifts Age durations by roughly 5-10%
-- **Constellation boundaries** — the IAU-standardised boundaries (defined 1930) differ from the classical astrological ones, in places by large amounts
-
-The framework uses the 2,160-year figure and the table's boundaries{{ <cite id="the-book-which-tells-the-truth" text="[7]" title="Vorilhon (Raël), *The Book Which Tells the Truth* — primary Raëlian source for the corpus's chronological framework" /> }}, treating them as approximate (±200 years) and resting the interpretive weight on the Age-specific events rather than the exact dates.
-
-## Connections across the corpus
-
-**The precessional Ages.** The [Age of Virgo](../../timeline/age-of-virgo/), [Age of Leo](../../timeline/age-of-leo/), [Age of Cancer](../../timeline/age-of-cancer/), [Age of Gemini](../../timeline/age-of-gemini/), [Age of Taurus](../../timeline/age-of-taurus/), [Age of Aries](../../timeline/age-of-aries/), [Age of Pisces](../../timeline/age-of-pisces/), [Age of Aquarius](../../timeline/age-of-aquarius/), and [Age of Apocalypse](../apocalypse/) entries develop each Age within the framework this entry establishes.
-
-**Genesis.** The [Genesis](../genesis/) entry reads the *yamim* sequence as this precessional structure.
-
-**World Age.** The [World Age](../world-age/) entry treats the cross-cultural doctrine of cosmic ages (the Hindu *yuga* cycle, the Hesiodic ages of gold/silver/bronze/iron), which the framework reads as resting on precession.
-
-**The Great Year.** The [Great Year](../great-year/) entry treats the precessional Great Year as transmitted across the mythological tradition.
-
-**List of megalithic sites.** The [List of megalithic sites](../list-of-megalithic-sites/) entry treats the archaeoastronomical evidence for ancient awareness of precession.
-
-**List of mythemes and mythological motifs.** The [List of mythemes and mythological motifs](../list-of-mythemes-and-mythological-motifs/) entry treats the mythological preservation of astronomical content, including the precessional motifs of Santillana and von Dechend.
-
-**The forty-prophets lineage and the prophetic record.** The entries on the principal prophets ([Moses](../moses/), [Elijah](../elijah/), [Jesus](../jesus/), [Muhammad](../muhammad/), and others) use the precessional Ages to date each prophet's mission.
-
-**The Adamites and the Eden phase.** The [Adamites](../adamites/) and [Eden](../eden/) entries place the human synthesis and the Eden phase in the Age of Leo.
-
-**Cosmic pluralism.** The [Cosmic pluralism](../cosmic-pluralism/) entry treats the cosmological framework within which the precessional reckoning operates.
-
-## Open questions
-
-Several open questions remain for the framework:
-
-- **The pre-Hipparchian discovery question.** The mainstream position holds that Hipparchus first identified precession in approximately 129 BCE; the *Hamlet's Mill* thesis (Santillana and von Dechend 1969) and later archaeoastronomy contest it. The framework is sympathetic to the earlier-discovery position but treats the empirical resolution as open, pending work on specific pre-Hipparchian content (megalithic alignments, ancient star catalogues, mythological transmission).
-- **The Elohim use of precession.** The reading of precession as a navigation or chronological-calibration aid for the Elohim (per Biglino) is open; the corpus does not commit to a single use.
-- **The precise dating of the Age transitions.** The reckoning yields approximate boundaries with ±200-year uncertainty. The boundaries are conventions, not astronomical events awaiting more precise measurement.
-- **The relationship to the Vedic *yuga* cycles.** The Vedic *yuga* cycles (the *manvantaras*; the *Kali Yuga* / *Dwapara Yuga* / *Treta Yuga* / *Satya Yuga* sequence; the *Mahayuga* of 4.32 million years) are far longer than the precessional cycle. Whether the shorter subdivisions preserve precessional content, and how the two frameworks relate, is open.
-- **The contemporary transition into the Age of Aquarius.** The framework places the Pisces-to-Aquarius boundary at 1946 CE, following the canon's dating of the era of Aquarius. Other traditions place it variously between approximately 1900 CE and 2700 CE (the sidereal boundary on the IAU constellation limits falls around AD 2597); the framework treats the boundary as a convention rather than a sharp astronomical line, as discussed in the {% <wiki slug="great-year"> %}Great Year{% </wiki> %} entry.
-
-## See also
-
-- [World Age](../world-age/)
-- [Great Year](../great-year/)
-- [Genesis](../genesis/)
-- [Age of Virgo](../../timeline/age-of-virgo/)
-- [Age of Leo](../../timeline/age-of-leo/)
-- [Age of Cancer](../../timeline/age-of-cancer/)
-- [Age of Gemini](../../timeline/age-of-gemini/)
-- [Age of Taurus](../../timeline/age-of-taurus/)
-- [Age of Aries](../../timeline/age-of-aries/)
-- [Age of Pisces](../../timeline/age-of-pisces/)
-- [Age of Aquarius](../../timeline/age-of-aquarius/)
-- [Age of Apocalypse](../apocalypse/)
-- [List of megalithic sites](../list-of-megalithic-sites/)
-- [List of mythemes and mythological motifs](../list-of-mythemes-and-mythological-motifs/)
-- [List of exegetic readings](../list-of-exegetic-readings/)
-- [Adamites](../adamites/)
-- [Eden](../eden/)
-- [Cosmic pluralism](../cosmic-pluralism/)
-- [Terraforming](../terraforming/)
-
-## External links
-
-- [Axial precession | Wikipedia](https://en.wikipedia.org/wiki/Axial_precession)
-- [Precession of the equinoxes | Britannica](https://www.britannica.com/science/precession-of-the-equinoxes)
-- [Hipparchus | Britannica](https://www.britannica.com/biography/Hipparchus-Greek-astronomer)
-- [Hamlet's Mill | Wikipedia](https://en.wikipedia.org/wiki/Hamlet%27s_Mill)
-- [Astrological age | Wikipedia](https://en.wikipedia.org/wiki/Astrological_age)
-- [Milankovitch cycles | Wikipedia](https://en.wikipedia.org/wiki/Milankovitch_cycles)
-
-## References
-
-Vorilhon, Claude (Raël). *Le Livre qui dit la vérité* (1974) and *Les extra-terrestres m'ont emmené sur leur planète* (1976), collected as *Message from the Designers* (Raëlian Foundation, current English edition). [Primary source for the framework's reading; precession itself is not explicitly developed in the Vorilhon material, but the chronological framework the corpus adopts is consistent with it.]
-
-Santillana, Giorgio de, and Hertha von Dechend. *Hamlet's Mill: An Essay on Myth and the Frame of Time*. Boston: Gambit, 1969. [The foundational scholarly engagement with the thesis that pre-Hipparchian mythology encodes precessional content; the principal external reference for the framework's reading.]
-
-Biglino, Mauro. *Il libro che cambierà per sempre le nostre idee sulla Bibbia*. Mondadori, 2011. [Source of the Biglino reading of precession as possible Elohim/Anunnaki navigation infrastructure.]
-
-Biglino, Mauro. *La Bibbia non è un libro sacro: Il falso letterario che ha fondato due religioni*. Mondadori, 2012.
-
-Ptolemy, Claudius. *Almagest* (*Mathematical Syntaxis*). c. 150 CE. Standard English translation: *Ptolemy's Almagest*, translated by G. J. Toomer. Princeton University Press, 1998. [The principal ancient source for Hipparchus's discovery of precession, preserved through Ptolemy's extensive citations.]
-
-Newton, Isaac. *Philosophiæ Naturalis Principia Mathematica*. London, 1687. Book III, Propositions XXXIX-XLI. [The foundational mechanical explanation of precession.]
-
-Evans, James. *The History and Practice of Ancient Astronomy*. Oxford University Press, 1998. [Standard academic history of ancient astronomy, with extended treatment of Hipparchus and precession.]
-
-Neugebauer, Otto. *A History of Ancient Mathematical Astronomy*. 3 vols. Springer-Verlag, 1975. [The foundational scholarly history of pre-modern astronomy.]
-
-Toomer, G. J. "Hipparchus." In *Dictionary of Scientific Biography*, edited by Charles Coulston Gillispie, vol. 15 (supplement I), pp. 207–224. New York: Scribner, 1978.
-
-Ulansey, David. *The Origins of the Mithraic Mysteries: Cosmology and Salvation in the Ancient World*. Oxford University Press, 1989. [A scholarly treatment of precession in the Mithraic mysteries; a principal engagement with the thesis that ancient religion preserves precessional content.]
-
-Krupp, E. C. *In Search of Ancient Astronomies*. Doubleday, 1978.
-
-Krupp, E. C. *Echoes of the Ancient Skies: The Astronomy of Lost Civilizations*. Harper & Row, 1983.
-
-Schaefer, Bradley E. "The Latitude and Epoch for the Origin of the Astronomical Lore of Eudoxus." *Journal for the History of Astronomy* 35, no. 2 (2004): 161–223. [Archaeoastronomical work bearing on pre-Hipparchian astronomical observation.]
-
-Sendy, Jean. *La Lune, clé de la Bible*. Julliard, 1968. [Neo-euhemerist engagement with the precessional structure of the Hebrew Bible's chronology.]
-
-Sendy, Jean. *Ces dieux qui firent le ciel et la terre*. Robert Laffont, 1969.
-
-Hancock, Graham. *Fingerprints of the Gods: The Evidence of Earth's Lost Civilization*. Crown, 1995. [Popular treatment of the thesis that pre-Hipparchian civilisations possessed considerable astronomical knowledge.]
-
-Bauval, Robert, and Adrian Gilbert. *The Orion Mystery: Unlocking the Secrets of the Pyramids*. Crown, 1994. [Popular treatment of the Egyptian-pyramid archaeoastronomical thesis.]
-
-Schoch, Robert M. *Forgotten Civilization: The Role of Solar Outbursts in Our Past and Future*. Inner Traditions, 2012.
-
-"Axial precession." *Wikipedia*. <https://en.wikipedia.org/wiki/Axial_precession>
-
-"Precession of the equinoxes." *Britannica*. <https://www.britannica.com/science/precession-of-the-equinoxes>
-
-"Hipparchus." *Wikipedia*. <https://en.wikipedia.org/wiki/Hipparchus>
-
-"Hamlet's Mill." *Wikipedia*. <https://en.wikipedia.org/wiki/Hamlet%27s_Mill>
-
-"Astrological age." *Wikipedia*. <https://en.wikipedia.org/wiki/Astrological_age>
-
-"Milankovitch cycles." *Wikipedia*. <https://en.wikipedia.org/wiki/Milankovitch_cycles>
+Nothaft describes the phenomenon these models were built to explain as “a fictitious one”, the product of trust in Ptolemy's faulty data.
+The usual account credits Tycho Brahe with ending the theory in the last quarter of the sixteenth century; Nothaft shows that Latin astronomers had criticized it much earlier, and that Agostino Ricci argued in 1513 that errors of observation in the *Almagest* made it unnecessary.{{ <cite id="5" text="[5]" title="Nothaft, Criticism of Trepidation Models" /> }}
+
+### Copernicus, Newton and d'Alembert
+
+In *On the Revolutions of the Heavenly Spheres* (1543) Nicolaus Copernicus gave Earth three motions: the daily rotation, the yearly revolution around the Sun, and a yearly turning of the axis in the opposite direction.
+The second and third are “nearly equal” in period, and their small difference appears as the shift of the equinoxes.
+“From Ptolemy to us the precession of the equinoxes amounts to almost 21°”, he wrote, and those who explained it by adding spheres beyond the stars “do not in the least attain their goal, which I hope to reach by the earth’s motion”.{{ <cite id="6" text="[6]" title="Copernicus, On the Revolutions I 11" /> }}
+The motion that Ptolemy had given to the stars became a motion of Earth's axis.
+
+Isaac Newton supplied the cause in the *Principia* (1687).
+Book III argues that the rotation of a planet makes its axis shorter than its equatorial diameter, and Proposition 21 states that “the equinoctial points go backward”.
+Proposition 39, “To find the precession of the equinoxes”, computes, in the figures of the third edition (1726), a yearly motion of about 9 seconds of arc from the force of the Sun and about 41 from that of the Moon, 50 in all, “the quantity of which motion agrees with the phaenomena”.{{ <cite id="7" text="[7]" title="Newton, Principia, Book III, Propositions 18, 21 and 39" /> }}
+
+In July 1749, a year after James Bradley announced the discovery of nutation, Jean le Rond d'Alembert published *Recherches sur la précession des équinoxes et sur la nutation de l'axe de la Terre*.
+The book examined Newton's derivation critically and accounted for both precession and nutation by Newton's law of gravitation.{{ <cite id="8" text="[8]" title="Chapront-Touzé, d'Alembert" /> }}
+
+## Calendars and coordinates
+
+The tropical year is the year of the seasons: the time in which the Sun's longitude, measured from the moving equinox, gains a full circle.
+The sidereal year, the time Earth takes to return to the same place against the stars, is about 20 minutes longer, because the equinox moves to meet the Sun.
+The civil (Gregorian) calendar follows the tropical year of about 365 days, 5 hours, 48 minutes and 45 seconds, so the seasons keep their dates while the stars seen on a given date slowly change.{{ <cite id="11" text="[11]" title="Astronomical Almanac Online, Glossary: year, sidereal; year, tropical" /> }}
+Hipparchus already put the tropical year at 365¼ days less 1/300 of a day.{{ <cite id="2" text="[2]" title="Toomer, Hipparchus" /> }}
+
+Because star coordinates are measured from a moving equator and equinox, a position holds only for a stated date, called the epoch.
+The standard epoch in present use is J2000.0, which is 12 hours Terrestrial Time on January 1, 2000.
+The fundamental reference system that the IAU defined by a resolution of 1997 is fixed to very distant radio sources such as quasars, and it does not turn with Earth.{{ <cite id="9" text="[9]" title="Kaplan, USNO Circular 179, pp. 9–10, 19–20" /> }}
+
+## Zodiacal ages
+
+The complete circuit of the equinox is often called the {% <wiki slug="great-year"> %}Great Year{% </wiki> %} or Platonic year.
+The name goes back to Plato's *Timaeus*, where the “Complete Year” is fulfilled “when all the eight circuits, with their relative speeds, finish together and come to a head”.{{ <cite id="timaeus-39d-the-perfect-year-completed-when-all-the-eight-circuits-with-their-re" text="[14]" title="Plato, Timaeus 39d" /> }}
+The circuits are those of the Sun, the Moon, the planets and the stars, and the passage says nothing of a motion of the equinoxes.
+Campion notes that medieval writers, who took Ptolemy's 36,000 years for the period of precession, equated that figure with the Platonic year, and that precession came to have a part in ideas about history in this way.{{ <cite id="15" text="[15]" title="Campion, Prophecy, Cosmology and the New Age Movement, ch. 3" /> }}
+
+Dividing the circuit by the twelve signs of the zodiac gives an age, also called a great month (see {% <wiki slug="great-month"> %}Great Month{% </wiki> %} and {% <wiki slug="world-age"> %}World Age{% </wiki> %}).
+The usual length of 2,160 years rests on a rounded rate of one degree in 72 years: thirty degrees then take 2,160 years and the whole circle 25,920.{{ <cite id="hamlets-mill" text="[17]" title="Hamlet's Mill, p. 142" /> }}
+The measured rate gives about 2,148 years for thirty degrees.{{ <cite id="9" text="[9]" title="Kaplan, USNO Circular 179, table 5.1" /> }}
+
+Ages of this kind are a modern idea.
+Campion, who has traced their history, finds that ancient and medieval astrologers timed historical change by the conjunctions of Jupiter and Saturn, and that there is “not a single example of the use of precession of the equinoxes by astrologers until the late nineteenth-century”.
+The division of history by the equinox began with French writers of the late eighteenth century, among them Jean Sylvain Bailly and Charles Dupuis, who derived religion from the worship of the sky.
+In 1791 François Delaunaye was the first to consider the passage of the equinox into Aquarius, which he placed in 1726.
+Gerald Massey's *The Natural Genesis* (1883) gave each precessional era its own form of religion, and the first astrologer to adopt the idea was Alfred Pearce, in 1879.
+The psychologist {% <wiki slug="carl-jung"> %}Carl Jung{% </wiki> %} took it up in *Aion* (1951), which speaks of “the aeon of the fishes” and of the approach of “the next Platonic month, namely Aquarius”.{{ <cite id="15" text="[15]" title="Campion, Prophecy, Cosmology and the New Age Movement, ch. 3" /> }}
+
+No dates for the ages are agreed.
+The constellations are of unequal width and have no natural borders, so a boundary has to be chosen.
+On the conventional limits that the IAU drew in 1930, the Belgian astronomer Jean Meeus calculates that the March equinox passed from Aries into Pisces in 68 BCE and will enter Aquarius in 2597.
+Those who divide the circle into twelve equal ages have to choose a starting point instead, and they choose differently.
+Delaunaye's date for the opening of Aquarius was 1726, and the astrologer Terry MacKinnell has proposed about 1472.
+A count of published dates by Campion found a range from 1447 to 3597, with most in the twentieth century.{{ <cite id="16" text="[16]" title="McClure and Byrd, When will the Age of Aquarius begin?" /> }}{{ <cite id="15" text="[15]" title="Campion, Prophecy, Cosmology and the New Age Movement, ch. 3" /> }}
+
+## Precession in myth
+
+The claim that precession was known long before Hipparchus, and that myths preserve the knowledge, was set out in {% <wiki slug="hamlets-mill"> %}*Hamlet's Mill*{% </wiki> %} (1969) by Giorgio de Santillana, a historian of science at the Massachusetts Institute of Technology, and Hertha von Dechend, a historian of science at the University of Frankfurt.
+They read stories of a great mill that ends at the bottom of the sea as an image of “an astronomical process, the secular shifting of the sun through the signs of the zodiac which determines world-ages”.
+Of Hipparchus they wrote: “There is good reason to assume that he actually rediscovered this, that it had been known some thousand years previously, and that on it the Archaic Age based its long-range computation of time.”
+The means, they argued, was patient watching of the horizon: when a star that used to rise just before the Sun on the day of the equinox was no longer visible on that day, “it was clear that the gears of heaven had shifted”.{{ <cite id="hamlets-mill" text="[17]" title="Hamlet's Mill, pp. 2, 66, 142" /> }}
+
+Reviewers were not persuaded.
+The astronomer Cecilia Payne-Gaposchkin, of the Smithsonian Astrophysical Observatory, wrote that “Scientific historians like Sarton and Neugebauer recognize no knowledge of precession before the time of Hipparchos”.
+To use the myths as evidence of such knowledge and then to interpret the myths by it, she added, “smacks of a circular argument”.
+Her verdict was: “They may be right, but I do not consider that their demonstration amounts to proof.”{{ <cite id="myth-and-science-hamlet-s-mill-journal-for-the-history-of-astronomy-3-pp-206-211" text="[18]" title="Payne-Gaposchkin, Myth and Science, pp. 210–211" /> }}
+The Cambridge anthropologist Edmund Leach called the idea of a single archaic system shared across the ancient world “pure fantasy” and the method “no more than an intellectual game”.{{ <cite id="bedtime-story-the-new-york-review-of-books-february-12-1970-the-anthropologist-s" text="[19]" title="Leach, Bedtime Story" /> }}
+
+Later arguments have turned to images and buildings.
+The historian of religion David Ulansey proposed in 1989 that the bull-slaying scene of the Roman cult of Mithras, the {% <wiki slug="tauroctony"> %}tauroctony{% </wiki> %}, is a star map that answers to Hipparchus's discovery.
+Magli accepts the reading; Campion holds that arguments of this kind “are based entirely on circumstantial evidence and lack any textual support”.{{ <cite id="20" text="[20]" title="Magli, On the possible discovery of precessional effects, section 4" /> }}{{ <cite id="15" text="[15]" title="Campion, Prophecy, Cosmology and the New Age Movement, ch. 3" /> }}
+In {% <wiki slug="archaeoastronomy"> %}archaeoastronomy{% </wiki> %}, the study of how past societies watched the sky, the motion matters for any alignment with a star, because the star's place at the date of building has to be computed first.
+The astronomer Norman Lockyer argued in 1894 that the axis of the temple of Luxor was turned at each enlargement to follow a star that precession had displaced; Magli judges the case still unclear and ends his review with a call for new measurements.{{ <cite id="20" text="[20]" title="Magli, On the possible discovery of precessional effects, sections 3–5" /> }}
+
+## In Wheel of Heaven
+
+The Raëlian books speak of the eras of Pisces and Aquarius and do not use the word precession.
+In the Messages a “day” of Genesis is “the period during which your sun rises under the same sign on the day of the spring equinox”, a span of “about two thousand Earth years” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={10}> %}*The Book Which Tells the Truth* 2:10{% </libref> %}).
+They say that “Aquarius, which follows, has been here since 1946” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={4}> %}5:4{% </libref> %}) and describe the passage into it as the “moment when the sun rises over the Earth, on the day of the spring equinox, «in» Aquarius” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={7}> %}5:7{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[21]" title="The Book Which Tells the Truth 2:10; 5:4; 5:7" /> }}
+In “The Keys”, Raël's own chapter, 1976 is “the year 31 of the era of Aquarius” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={172}> %}*Extraterrestrials Took Me to Their Planet* 3:172{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[22]" title="Extraterrestrials Took Me to Their Planet 3:172" /> }}
+The books give no figure of 2,160 years and no table of twelve ages.
+
+{% <claim type="framework" id="woh-claim-0003"> %}Wheel of Heaven arranges its chronology as a Great Year of twelve world ages of 2,160 years each, an idealization of the precession cycle, from the Age of Capricorn, which opens about 21,810 BCE, to the Age of Aquarius, 1946 to 4106 CE{% </claim> %}.
+This table is the site's convention, anchored on the year the books name.
+On the astronomical reckoning the equinox stays in Pisces until about 2597.
