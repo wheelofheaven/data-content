@@ -1,376 +1,206 @@
 +++
 title = "Geniocracy"
 slug = "geniocracy"
-description = "Geniocracy is, in the Wheel of Heaven framework, the Raëlian doctrine of government — a form of democracy that weights political participation by measured intelligence. Articulated by Yahweh as the first of the seven New Commandments delivered to Claude Vorilhon during the December 1973 contact and recorded in *The Book Which Tells the Truth* (1974), it proposes a 'selective democracy' that reserves the vote for those whose intelligence is at least ten percent above the population average and public office for those at least fifty percent above. Vorilhon set the doctrine out systematically in *Géniocratie* (1977) and founded the Movement for Worldwide Geniocracy the same year. This entry traces the argument — from the critique of universal suffrage through the cells-of-the-body metaphor to the psychometric proposal — its place in the Aquarian-age program, its parallels in Plato, technocracy, and epistocracy, and the mainstream objections on measurement, eugenics, and democratic principle."
+description = "Geniocracy is the form of government proposed in the Raëlian Messages: votes and public office for those who score above set levels in tests of intelligence."
 template = "wiki-page.html"
 toc = true
 
 [extra]
 same_as = ["https://www.wikidata.org/wiki/Q1276385", "https://en.wikipedia.org/wiki/Geniocracy"]
 category = "Raëlism"
+entry_type = "concept"
 claim_type = "framework"
 core_claim_ids = ["woh-claim-0032"]
 core_versions = { woh-claim-0032 = "0.1.0" }
-editorial_pass = "2026-07"
-entry_type = "concept"
-alternative_names = ["Geniocracy", "selective democracy", "the first New Commandment", "Raëlian governance doctrine", "Géniocratie (French)", "government by the geniuses"]
-timeline = ["age-of-aquarius"]
+editorial_pass = "2026-12"
+timeline = ["aquarius"]
+summary = "Geniocracy is a form of government proposed in the Raëlian Messages, in which only people whose measured intelligence is 10 percent above the average may vote and only those 50 percent above it may be elected. It was named in Raël's first book (1974) and worked out in his own book La Géniocratie (1977). It belongs with Plato's philosopher-kings, Mill's plural voting and present-day epistocracy, and it is criticized as elitist, unmeasurable and close to eugenics."
+alternative_names = ["Géniocratie (French)", "Selective democracy"]
 see_also = [
-    { title = "Humanitarianism", path = "wiki/humanitarianism", description = "The property-and-inheritance commandment paired with Geniocracy in the New Commandments." },
-    { title = "New Commandments", path = "wiki/new-commandments", description = "The seven-part Aquarian program of which Geniocracy is the first commandment." },
-    { title = "Yahweh", path = "wiki/yahweh", description = "The Elohim president who articulated the doctrine to Vorilhon." },
-    { title = "Raël", path = "wiki/rael", description = "The recipient of the doctrine and founder of the Movement for Worldwide Geniocracy." },
-    { title = "Message from the Designers", path = "wiki/message-from-the-designers", description = "The consolidated source text recording the doctrine's original articulation." },
-    { title = "Raëlism", path = "wiki/raelism", description = "The movement within which Geniocracy functions as foundational political doctrine." },
-    { title = "The Jubilee and the Machine", path = "articles/the-jubilee-and-the-machine", description = "The intelligence-gated franchise read beside the post-scarcity reformers, with the mainstream objection to it stated at full strength." }
+    { title = "Humanitarianism", path = "/wiki/humanitarianism/", description = "The economic proposal made in the same chapter of the first book." },
+    { title = "New Commandments", path = "/wiki/new-commandments/", description = "The chapter of the first book that opens with geniocracy." },
+    { title = "Raëlism", path = "/wiki/raelism/", description = "The religious movement in which the idea arose." },
+    { title = "Raël", path = "/wiki/rael/", description = "The author of the 1977 book on geniocracy." },
+    { title = "Council of Eternals", path = "/wiki/council-of-eternals/", description = "The body that governs the planet of the Elohim in the Raëlian books." },
+    { title = "Paradism", path = "/wiki/paradism/", description = "A later Raëlian proposal for society." },
+    { title = "Age of Aquarius", path = "/timeline/age-of-aquarius/", description = "The timeline chapter that discusses the political program of the first book." },
+    { title = "The Jubilee and the Machine", path = "/articles/the-jubilee-and-the-machine/", description = "An article on the economic side of the same program." },
+]
+references = [
+    { id = "the-book-which-tells-the-truth", locator = "5:65; 6:2–6; 6:14; 7:56", note = "The dictated passage in which geniocracy is proposed and named." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "2:1, 132 (narration); 2:23 (dictated); 3:78–86, 93 (“The Keys”)", note = "The second message, and the rules that Raël presents as dictated." },
+    { id = "lets-welcome-the-extraterrestrials", locator = "1:83–87", note = "Raël's own answer to a question about the political movement." },
+    { id = "la-g-niocratie-english-geniocracy-government-of-the-people-for-the-people-by-the", locator = "pp. xv, 9–23, 28, 30–38, 52–53, 72–73, 104", note = "Read directly in the English edition of 2008, whose pages are cited." },
+    { id = "aliens-adored", locator = "pp. 76, 86–87", note = "Read directly. The main academic monograph on the movement." },
+    { title = "Yes to Human Cloning", author = "Raël", date = "2001", locator = "pp. 85–86, 115", note = "Read directly." },
+    { title = "Interview by the president of Human Rights Without Borders, Amsterdam, April 8, 2000, printed in an anthology of his talks (The Raelian Foundation)", author = "Raël", date = "2004", locator = "pp. 224–226", note = "Read directly." },
+    { title = "Pertinence théologique de la révélation raëlienne, doctoral thesis, Faculty of Theology, University of Neuchâtel", author = "Steve Maridor", date = "2009", locator = "pp. 56–57, 144–145", url = "https://libra.unine.ch/bitstreams/4f828fc9-90d5-4250-b93f-c04dfa6a9f7a/download", note = "Read directly in French. A critical study of the first two books." },
+    { title = "The Republic, translated by Benjamin Jowett", author = "Plato", date = "4th century BCE", locator = "473d; 540a–b", url = "https://www.gutenberg.org/ebooks/1497", note = "Read directly." },
+    { title = "International Raelian Movement, World Religions and Spirituality Project", author = "Susan J. Palmer", date = "2012", url = "https://wrldrels.org/2016/10/08/international-raelian-movement/", note = "Read directly." },
+    { title = "Designing Heaven's Will: The Job Assignment in the Chinese Imperial Civil Service", author = "Inácio Bó and Li Chen", date = "2026", locator = "section 2.1", url = "https://arxiv.org/abs/2105.02457", note = "Read directly in the third version of the preprint, first posted in 2021." },
+    { title = "Letters from an Inhabitant of Geneva to His Contemporaries", author = "Henri de Saint-Simon", date = "1803", url = "https://www.marxists.org/reference/subject/philosophy/works/fr/st-simon.htm", note = "Read directly in the online English text, which omits part of the work." },
+    { title = "Considerations on Representative Government", author = "John Stuart Mill", date = "1861", locator = "ch. 8", url = "https://www.gutenberg.org/ebooks/5669", note = "Read directly." },
+    { title = "Howard Scott and His Technocratic Utopia, American Heritage 51/2", author = "Kevin Baker", date = "2000", url = "https://www.americanheritage.com/engineered-society", note = "Read directly. Relies on William E. Akin, Technocracy and the American Dream." },
+    { title = "Review of Michael Young, The Rise of the Meritocracy, American Journal of Sociology 115", author = "Barbara Celarent (pen name)", date = "2009", locator = "pp. 322–326", note = "Read directly. The novel is known here through this review." },
+    { title = "Democracy, in Stanford Encyclopedia of Philosophy", author = "Tom Christiano and Sameer Bajaj", date = "2024", locator = "§ 2.1.2", url = "https://plato.stanford.edu/entries/democracy/", note = "Read directly." },
+    { title = "The right to vote should be restricted to those with knowledge, Aeon", author = "Jason Brennan", date = "2016", url = "https://aeon.co/ideas/the-right-to-vote-should-be-restricted-to-those-with-knowledge", note = "Read directly. His short statement of the case." },
+    { title = "Epistemic Proceduralism and Democratic Authority, in Does Truth Matter? Democracy and Public Space", author = "David Estlund", date = "2008", locator = "p. 16", url = "https://philosophy.brown.edu/sites/default/files/papers/ESTLUND-Epistemic_Proceduralism_and_Democratic%20Authority.pdf", note = "Read directly." },
+    { title = "Intelligence: Knowns and Unknowns, American Psychologist 51", author = "Ulric Neisser and others", date = "1996", locator = "pp. 77–101", note = "Read directly. Report of a task force of the American Psychological Association." },
+    { title = "Voting Rights Act (1965), Milestone Documents", author = "U.S. National Archives", url = "https://www.archives.gov/milestone-documents/voting-rights-act", note = "Read directly." },
+    { id = "les-sectes-en-france-rapport-fait-au-nom-de-la-commission-d-enqu-te-sur-les-sect", locator = "Report no. 2468, December 1995", note = "Read directly in French on the website of the Assemblée nationale." },
+    { id = "mouvement-ra-lien-suisse-v-switzerland-application-no-16354-06-grand-chamber-the", locator = "Judgment of July 13, 2012, §§ 12, 19–21", note = "Read directly in the English text of the judgment." },
+    { title = "The Measurement of Intelligence", author = "Lewis M. Terman", date = "1916", locator = "ch. 1", url = "https://psychclassics.yorku.ca/Terman/terman1.htm", note = "Read directly in the online text of the chapter." },
+    { title = "Plato's Ethics and Politics in The Republic, in Stanford Encyclopedia of Philosophy", author = "Eric Brown", date = "2017", locator = "§ 4.4", url = "https://plato.stanford.edu/entries/plato-ethics-politics/", note = "Read directly. Popper's The Open Society and Its Enemies is cited through it." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Raëlian doctrine of government; the first of the seven New Commandments delivered to Vorilhon during the December 1973 contact"],
-    ["principal_source", "*The Book Which Tells the Truth* (Vorilhon, 1974), Sixth Chapter (The New Commandments), section titled Geniocracy; *Géniocratie* (Vorilhon, 1977), the dedicated systematic articulation"],
-    ["core_articulation", "A 'selective democracy' that weights political eligibility by measured intelligence — the vote reserved for those at least 10% above the population average, public office for those at least 50% above"],
-    ["position_within_seven_commandments", "First New Commandment; the governance dimension, alongside Humanitarianism, World Government, Demilitarization, Science as Religion, Telepathic Cultivation, and the Metaphysical Clarifications"],
-    ["principal_argument_structure", "Universal-suffrage democracy weighs every vote equally regardless of the voter's capacity to understand the issues; majority rule frequently overrules expert knowledge (the Copernicus example); the cells-of-the-body metaphor holds that political judgement should belong to those equipped for it; psychometric testing supplies the eligibility criterion"],
-    ["distinguished_from", "Universal-suffrage democracy (weights all votes equally); aristocracy (hereditary authority); plutocracy (wealth-based authority); monarchy (single hereditary ruler); theocracy (religious authority); technocracy (specialised technical expertise rather than general intelligence); meritocracy (demonstrated achievement rather than measured intelligence)"],
-    ["parallel_contemporary_articulations", "Plato's philosopher-kings (*Republic*); the Confucian meritocratic tradition and the Chinese imperial examination system; the twentieth-century technocracy movement (Howard Scott); Bertrand Russell on scientific oligarchy; the epistocracy debate (Jason Brennan, David Estlund); John Stuart Mill's plural voting; Robert Heinlein's fiction; the Singapore meritocratic experiment"],
-    ["mainstream_critical_engagement", "Measurement validity (Stephen Jay Gould, *The Mismeasure of Man*); historical eugenic associations (Galton and the twentieth-century record); democratic-egalitarian objections (Habermas, Rawls, Walzer); practical implementation and the risk of capture"],
-    ["status_in_framework", "Foundational Raëlian governance doctrine; the first of the seven New Commandments; a directional orientation for the Aquarian age rather than an immediate reform"],
-    ["principal_corpus_treatment", "*The Book Which Tells the Truth* (Vorilhon, 1974), Sixth Chapter — the principal articulation; *Géniocratie* (Vorilhon, 1977) — the dedicated systematic exposition; later contextualization within the broader New Commandments framework"],
+    ["type", "Proposed form of government"],
+    ["origin", "Raëlian Messages; first published in 1974"],
+    ["main_passage", "*The Book Which Tells the Truth* 6:3–6"],
+    ["may_vote", "Those 10 percent above average intelligence"],
+    ["may_be_elected", "Those 50 percent above average intelligence"],
+    ["fuller_statement", "Raël, *La Géniocratie* (1977)"],
+    ["related_ideas", "Philosopher-kings, plural voting, technocracy, epistocracy"],
 ]
 +++
 
-**Geniocracy** (from Latin *genius*, "innate ability, natural talent," and
-Greek *kratos*, "rule, power") is the Raëlian doctrine of government — a form of
-democracy that weights political participation by measured intelligence. It is
-the first of the seven [New Commandments](../new-commandments/) that
-[Yahweh](../yahweh/) delivered to [Raël](../rael/) (Claude Vorilhon) during the
-December 1973 contact and that Vorilhon recorded in
-[*The Book Which Tells the Truth*](../../library/the-book-which-tells-the-truth/)
-(1974). {% <claim type="framework" id="woh-claim-0032"> %}The doctrine proposes what its source calls a "selective democracy": the
-right to vote reserved for those whose measured intelligence is at least ten
-percent above the population average, and eligibility for public office reserved
-for those at least fifty percent above it.{% </claim> %} Vorilhon set the doctrine out at
-length in a dedicated 1977 book, *Géniocratie* (English: *Geniocracy: Government
-of the People, for the People, by the Geniuses*), and founded the **Movement for
-Worldwide Geniocracy** the same year.
-
-## The doctrine
-
-The name pairs two roots. *Genio-* comes from the Latin *genius* — attendant
-spirit, then innate ability or exceptional talent — and *-cracy* from the Greek
-*kratos*, "rule," the suffix that also yields *democracy*, *aristocracy*, and
-*technocracy*. The choice of *genius* rather than *meritum* (which would give
-*meritocracy*) or *techne* (which would give *technocracy*) is deliberate: the
-doctrine attaches authority to raw intellectual capacity rather than to
-demonstrated achievement or specialised technical skill.
-
-The argument begins as a critique of universal-suffrage democracy. In its
-present form, the source holds, democracy weighs every vote equally regardless
-of the voter's capacity to understand what is at stake — *"the voice of someone
-whom you might vulgarly call 'a cretin' is worth as much as that of a genius, who
-has thought maturely about the way he or she is going to vote."* Across history,
-Vorilhon argues, power has been held first by the physically strong, then by the
-wealthy, then by politicians and military men — never by the people who actually
-move civilisation forward:
-
-> *"Whether they discovered the wheel, gunpowder, the internal combustion engine
-> or the atom, the geniuses have always allowed less intelligent people in power
-> to benefit from their inventions. Often such people have used peaceful
-> inventions for murderous ends. All that must be changed."*
-
-The organising image is the body. Just as the cell in the foot does not vote on
-what the hand should pick up — that is the brain's task, and the foot benefits
-from the brain's good decisions — political judgement should belong to those
-equipped to exercise it rather than be spread evenly across the whole organism:
-
-> *"Each person is a useful cell in this huge body we call humanity. The cell in
-> your foot should not decide whether or not your hand should pick up a given
-> object. It is the brain, which must decide, and if the object in question is
-> good, the cell of your foot will benefit from it. It is not up to the foot to
-> vote."*
-
-The historical example is Copernicus, condemned by a Church majority that lacked
-the knowledge to judge him: *"Copernicus was condemned by a majority of
-incompetent people because he was the only one at that time who had a
-sufficiently high level of comprehension."* Where a decision turns on
-specialised knowledge, the source argues, weighting every opinion equally
-produces reliably worse outcomes than expertise-weighted judgement — had the
-public been polled on whether the automobile should be permitted, *"you would
-still be riding in a horse and cart."*
-
-The proposed mechanism is psychometric. Intelligence tests, applied from infancy
-and recorded on an identity or voter's card, would establish each person's
-intellectual coefficient and set eligibility against the two thresholds:
-
-> *"Only those with an intellectual capacity of at least fifty per cent above the
-> average should be eligible for a public post. To vote, individuals would need
-> an intellectual coefficient of at least ten per cent above average."*
-
-Vorilhon insists this is *"a totally democratic system"* — contested elections,
-free political organisation, and peaceful transitions all preserved — and
-stresses that it rewards intelligence rather than credentials. There are
-engineers of below-average intelligence who accumulated degrees on the strength
-of memory, he notes, and labourers and farm workers of no formal education whose
-intelligence runs fifty percent above the average. The aim, in the source's own
-naming, is *"placing the genius in power, and you may call that 'Geniocracy'."*
-
-Because the doctrine is framed as a *selective* democracy rather than a break
-with democracy, it is defined as much by what it is not. It is not monarchy or
-aristocracy, whose authority is hereditary; not plutocracy, whose criterion is
-wealth — the source explicitly casts the rule of "the rich, who used their money
-to employ many 'brutes'" as an earlier pattern to be left behind; and not
-theocracy, whose eligibility rests on religious standing. It parts from
-technocracy, too, which would empower narrow technical specialists — engineers,
-economists — whereas Geniocracy weights general intellectual capacity; and from
-meritocracy, which rewards demonstrated achievement and credentials, whereas the
-doctrine's test is measured intelligence, credentialed or not. The distinction
-matters to the source, since credentials tend to track privilege while raw
-intelligence, on its account, does not.
-
-## The Wheel of Heaven reading
-
-Yahweh delivered Geniocracy as the first of seven
-[New Commandments](../new-commandments/) — the Aquarian-age program the
-[Elohim](../elohim/) proposed for humanity's long-term development, alongside
-[Humanitarianism](../humanitarianism/) (property and inheritance),
-World Government,
-Demilitarization,
-Science as Religion,
-Telepathic Cultivation, and the
-Metaphysical Clarifications. Within that
-program Geniocracy is foundational: the other reforms presuppose leaders able to
-grasp their long-range logic. The source makes the dependency explicit in the
-Humanitarianism section — *"If geniuses are admitted to power, they will
-understand the usefulness of these reforms."*
-
-On the canon's account the doctrine is not a human invention but the standing
-practice of the Elohim's own world. The preface to *Géniocratie* states it
-plainly: *"These challenging concepts already apply on the planet of the Elohim.
-Unless we can come up with something better, they advise us to begin preparing to
-implement a similar system, since all human progress is ultimately dependent on
-the work of geniuses."* Earth's adoption of Geniocracy is read, then, as the
-taking-up of a cosmic-civilisational standard — offered rather than imposed, with
-humanity left free to devise something better if it can.
-
-Vorilhon carried the doctrine into a body distinct from the Raëlian Movement
-itself. The **Movement for Worldwide Geniocracy** (1977) pursues Geniocracy as a
-political project, while the Raëlian Movement remains a religious-cultural
-institution focused on diffusing the message and building the
-[Embassy](../embassy/). The two are deliberately separable: *"a person can be a
-Raelian and a 'Geniocrat', just as one can be a Democrat and a Christian; one can
-have a religion and a political opinion. Raelians do not have to get involved
-with the Geniocratic party."*
-
-The canon presents Geniocracy as a present task, not a distant ideal: the
-second book instructs Raël's followers to "do everything possible to put in place
-a government putting into practice geniocracy" and to refuse to vote except for
-candidates who advocate it (ETTMTTP-3:79–82); only geniocracy, it says, can let
-man "enter fully into the golden age", which the corpus places in the
-[Age of Aquarius](../../timeline/age-of-aquarius/). The corpus records that
-proposal and the objections to it; it neither endorses it nor specifies how it
-would be measured or implemented.
-
-## Comparative traditions
-
-Geniocracy joins a long line of proposals that would tie political authority to
-knowledge or intellect, and it is best read alongside them rather than in
-isolation.
-
-The nearest ancestor is Plato's philosopher-king. The *Republic* (c. 380 BCE)
-argues that political decisions, like medicine or navigation, are a kind of
-expertise, and that a specially cultivated guardian class should rule — an
-argument whose just-soul / just-city analogy runs parallel to Vorilhon's body
-metaphor. The differences are real: Plato's guardians are formed by philosophical
-education rather than measured by test, and the *Republic* is frankly
-non-democratic where Geniocracy keeps elections. The Confucian tradition,
-operationalised in China's imperial examination system (*keju*, c. 605–1905 CE),
-offers the largest historical experiment in merit-selected government, though it
-tested classical learning and moral cultivation rather than general intelligence.
-
-Closer to the present, the twentieth-century technocracy movement (Howard
-Scott's Technocracy Inc., founded 1933) would have handed governance to engineers
-and scientists, and Bertrand Russell weighed — and largely resisted — the idea of
-a "scientific oligarchy." The contemporary academic debate over **epistocracy**,
-rule by the knowledgeable, is the closest living parallel: Jason Brennan's
-*Against Democracy* (2016) argues that widespread voter ignorance makes universal
-suffrage produce poor outcomes, while David Estlund's *Democratic Authority*
-(2008) defends democratic legitimacy against exactly such proposals. Earlier
-still, John Stuart Mill proposed plural voting in *Considerations on
-Representative Government* (1861), giving the better-educated additional votes
-while keeping universal suffrage — a gentler cousin of Geniocracy's hard
-threshold. These convergences are probably best read as independent responses to
-a shared problem; Geniocracy differs from all of them in resting its case on the
-Raëlian source and in specifying exact psychometric cut-offs.
-
-## Critical perspectives
-
-The doctrine is, by any mainstream measure, deeply controversial, and its
-objections deserve to be stated fairly.
+**Geniocracy** (French *géniocratie*) is a form of government proposed in the Raëlian Messages, in which the right to vote and to hold office depends on measured intelligence.
+It is named in *The Book Which Tells the Truth* (1974), where a visitor from another planet recommends it to {% <wiki slug="rael"> %}Raël{% </wiki> %}, the French founder of {% <wiki slug="raelism"> %}Raëlism{% </wiki> %}.
+Only people whose intelligence is 10 percent above the average would vote, and only those 50 percent above it could be elected.
 
-The first is measurement. Geniocracy assumes that "intelligence" can be measured
-reliably enough to gate political rights. Whether any single number captures
-intelligence at all is contested: Charles Spearman's *g* factor gave the
-psychometric tradition its foundation, but Stephen Jay Gould's *The Mismeasure of
-Man* (1981), together with the multiple-intelligences and triarchic models of
-Howard Gardner and Robert Sternberg, questions whether intelligence is unitary or
-measurable in the way the doctrine requires. The Flynn effect — the sustained
-twentieth-century rise in test scores — further unsettles any fixed threshold.
+Raël developed the idea in a book of his own, *La Géniocratie* (1977), and some of his followers founded a political movement for it, which he soon told them to leave to others.
+The proposal belongs to a long line of plans to give the wise, the learned or the competent more power than their fellow citizens, from Plato's philosopher-kings to the “epistocracy” of present-day philosophers.
+Critics object that political rights should not depend on a test, that no existing test measures the ability to govern, and that the idea is elitist and close to eugenics.
 
-The second objection is historical. Proposals to attach political standing to
-measured intelligence sit uncomfortably close to the eugenics movements of the
-late nineteenth and early twentieth centuries — Francis Galton's hereditarian
-program and its later, darker applications — and critics reasonably ask whether
-an intelligence franchise could avoid reproducing those associations, or the
-class and racial biases documented in the testing itself.
+## Name
 
-The third is democratic principle. Mainstream democratic theory treats equal
-political liberty as basic rather than as something to be earned: Jürgen Habermas
-grounds legitimacy in the equal participation of all citizens in public
-deliberation, and both John Rawls and Michael Walzer reject distributing
-political authority by merit. On these views a "selective democracy" is close to
-a contradiction in terms.
+The visitor, later identified as {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %}, gives the name himself: “It is a matter of placing the genius in power; you can call that geniocracy” ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={6}> %}6:6{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth 6:6" /> }}
+The French word joins *génie*, “genius”, to the ending of *démocratie*.
+The first book calls the system “wholly democratic” ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={5}> %}6:5{% </libref> %}), and the second calls it “a selective democracy” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={84}> %}3:84{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet 3:84" /> }}
 
-The fourth is practical. Even granting a valid measure, critics doubt that
-intelligence testing could be administered honestly in real political conditions
-without capture, corruption, or manipulation by whoever controls the tests — the
-perennial question of who guards the guardians. The corpus itself concedes the
-force of these difficulties by casting Geniocracy as a distant developmental
-target rather than an immediate reform.
+## In the first two books
 
-## See also
+### The first message
 
-- [Wheel of Heaven](../wheel-of-heaven/)
-- [Raëlism](../raelism/)
-- [Raël](../rael/)
-- [Yahweh](../yahweh/)
-- [Elohim](../elohim/)
-- [Hebrew Bible](../hebrew-bible/)
-- [Message from the Designers](../message-from-the-designers/)
-- [Humanitarianism](../humanitarianism/)
-- [New Commandments](../new-commandments/)
-- [Paradism](../paradism/)
-- [Cyberparadism](../cyberparadism/)
-- [Embassy](../embassy/)
-- [Age of Aquarius](../../timeline/age-of-aquarius/)
-- [Apocalypse](../apocalypse/)
+Geniocracy is the first point of chapter 6, “The New Commandments”, which Raël presents as the visitor's own words, spoken in December 1973.
+Humanity owes its progress to geniuses, the visitor says, but power has gone in turn to the strong, the rich, the politicians and the military ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={3}> %}6:3{% </libref> %}).
+Elections and voting “in their present form” must therefore be abolished.
+He compares humanity to a body, in which the brain decides and the cells of the foot do not vote, and says that votes “are positive only when there is equality of knowledge and of intellectual levels” ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={4}> %}6:4{% </libref> %}).
+His example is Copernicus, condemned, he says, by a majority unable to understand him.
 
-## References
+Psychologists' tests would first guide each child's studies.
+An adult's “intellectual coefficient” would then be marked on the identity or voter card:
 
-### Principal Raëlian source
+> “Only individuals with an intellectual coefficient 50% above the average will be eligible for any public post whatsoever, and only those with an intellectual coefficient 10% above the average will be able to vote.” ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={5}> %}6:5{% </libref> %})
 
-Vorilhon, Claude (Raël). *Le Livre qui dit la vérité*. 1974. The principal source articulation of Geniocracy in Chapter VI (The New Commandments).
+Diplomas are no guide, he adds: some engineers are below the average in intelligence, and some unskilled workers or peasants are more than 50 percent above it.
+The passage describes no institutions and does not say who would supervise the tests.{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth 6:2–6" /> }}
 
-Vorilhon, Claude (Raël). *Géniocratie*. 1977. The dedicated systematic articulation of the doctrine. English translation: *Geniocracy: Government of the People, for the People, by the Geniuses*.
+### The second book
 
-Vorilhon, Claude (Raël). *Les Extra-Terrestres m'ont emmené sur leur planète*. 1975. Contains the Society and Government section extending the doctrinal articulation.
+The second message, which Raël dates to October 1975, repeats the advice as a warning: “The faster you put geniocracy in place, the faster you will suppress the risks of cataclysm due to beings with a little-evolved brain” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={23}> %}2:23{% </libref> %}).
 
-Vorilhon, Claude (Raël). *Accueillir les Extra-Terrestres*. 1979. Contains the FAQ section addressing the relationship between Raëlism and Geniocracy.
+“The Keys”, chapter 3 of the same book, is a set of rules that Raël presents as dictated to him ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={132}> %}2:132{% </libref> %}).
+Members are to help create “a world humanitarian party”, and to refuse to vote unless a candidate stands for geniocracy and {% <wiki slug="humanitarianism"> %}humanitarianism{% </wiki> %}, the economic proposal of the first book ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={80}> %}3:80–82{% </libref> %}).
+The thresholds are unchanged, but they now apply to “intelligence in the raw state”, which is likened to common sense and creative genius.
+Scientists are said to be still “in the process of perfecting techniques” to measure it ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={84}> %}3:84–85{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet 2:23; 3:78–86" /> }}
 
-Vorilhon, Claude (Raël). *Message from the Designers*. Tagman Press, 2005. The consolidated English-language edition.
+## Raël's book of 1977
 
-### Plato and the philosopher-kings tradition
+*La Géniocratie*, subtitled *Le génie au pouvoir!* (“Genius in power!”), is a manifesto in Raël's own name.
+He later said that Raëlians had asked him to develop the chapter of the first message for use in a political movement ({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={84}> %}*Let's Welcome the Extraterrestrials* 1:84{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[3]" title="Let's Welcome the Extraterrestrials 1:84" /> }}
+Its main text argues without mentioning the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}.
 
-Plato. *Republic*. Trans. G. M. A. Grube and C. D. C. Reeve. In *Plato: Complete Works*, ed. John M. Cooper. Hackett, 1997.
+The book calls existing democracy a “mediocracy”, since voters of average intelligence outnumber the others.
+On its bell curve 27.5 percent of the population would vote, and the “geniuses”, 0.5 percent, could stand for office.
+For the France of 1977 it counts 8,250,000 electors in place of 30 million, and 150,000 people eligible.
+The tests must favor no class, culture or schooling, and everyone would be tested again every seven years.
+Being a genius gives only the right to be a candidate, and the electors choose.
+The book denies that this is fascism or “dictatorship by one man”, since all parties could take part and a college of geniuses would govern.{{ <cite id="la-g-niocratie-english-geniocracy-government-of-the-people-for-the-people-by-the" text="[4]" title="Geniocracy, pp. 9–16, 20–23" /> }}
 
-Annas, Julia. *An Introduction to Plato's Republic*. Clarendon Press, 1981.
+Further chapters propose a world college of geniuses, an advisory council of “creatives”, and an economy without money that provides food, clothing and housing to all.
+Another proposes a “genetic identity card” to guide couples before a child is conceived, a form of selection that the book sets apart from what “the Nazi criminals attempted”.
+Geniocracy is to be established “democratically” and not imposed, and the proposals “are just ideas”.{{ <cite id="la-g-niocratie-english-geniocracy-government-of-the-people-for-the-people-by-the" text="[4]" title="Geniocracy, pp. 28, 30–38, 52–53, 72–73, 104" /> }}
 
-Pappas, Nickolas. *The Routledge Guidebook to Plato's Republic*. Routledge, 2013.
+Raël has returned to the subject several times.
+He has said that geniocracy is the political system of the {% <wiki slug="elohim-home-planet"> %}planet of the Elohim{% </wiki> %}, and that the first message explained it as such ({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={84}> %}*Let's Welcome the Extraterrestrials* 1:84{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[3]" title="Let's Welcome the Extraterrestrials 1:84" /> }}{{ <cite id="6" text="[6]" title="Yes to Human Cloning, p. 115" /> }}
+Chapter 6 itself does not say so, though shortly before it the visitor offers the Earth “our political and humanitarian baggage” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={65}> %}5:65{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth 5:65" /> }}
+In an interview in 2000 he said that “our intelligence tests today are not sufficient to detect those with sufficient wisdom to govern us”.{{ <cite id="7" text="[7]" title="Interview, April 8, 2000" /> }}
+On Quebec television in 2004 he said that the working of intelligence must first be understood, and spoke of projects for the very long term.{{ <cite id="8" text="[8]" title="Maridor, p. 144, notes 274–275" /> }}
+His book *Yes to Human Cloning* (2001) meanwhile recommends votes by all citizens on laws through the internet, as “a true direct democracy”.{{ <cite id="6" text="[6]" title="Yes to Human Cloning, pp. 85–86" /> }}
 
-### Confucian tradition
+## Political movement
 
-Confucius. *The Analects*. Trans. D. C. Lau. Penguin Classics, 1979.
+Raël applied the principle first to his own organization.
+The association MADECH, founded in 1974, went against the message, he writes, because all its members had a vote, while geniocracy would have left decisions to the most intelligent ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={1}> %}*Extraterrestrials Took Me to Their Planet* 2:1{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet 2:1" /> }}
 
-Mencius. *Mencius*. Trans. Irene Bloom. Columbia University Press, 2009.
+The Movement for Worldwide Geniocracy was announced at a press conference in 1978.
+Susan J. Palmer, a Canadian sociologist of religion and the author of the main study of Raëlism, writes that it ran three candidates for the French legislature and that a Raëlian won a seat on the town council of Sarlat.
+Raël's own account mentions one candidate ({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={84}> %}1:84{% </libref> %}).
+Police had searched his house and the homes of leading members in December 1977.
+Palmer connects this with a platform that was seen as “fascist” and with a swastika, part of the movement's emblem, on a poster.
+Raël then told his followers to give the project up: “We are not ready to fight on two fronts”, he said, and there was as yet no tool to measure a person's intelligence.
+Palmer finds the idea still at work in the movement's own two levels of guides and ordinary members.{{ <cite id="aliens-adored" text="[5]" title="Palmer, Aliens Adored, pp. 86–87" /> }}
 
-Bell, Daniel A. *The China Model: Political Meritocracy and the Limits of Democracy*. Princeton University Press, 2015.
+In *Let's Welcome the Extraterrestrials* (1979) he wished the movement well and said he would advise Raëlians to vote for its candidates, but asked them to leave the work to others.
+Their task was the {% <wiki slug="embassy"> %}embassy{% </wiki> %} ({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={85}> %}1:85–87{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[3]" title="Let's Welcome the Extraterrestrials 1:83–87" /> }}
 
-Bai, Tongdong. *Against Political Equality: The Confucian Case*. Princeton University Press, 2019.
+## Precedents and related ideas
 
-### Chinese imperial examination system
+**Plato**, in the *Republic* (4th century BCE), has Socrates say that cities will never rest from their evils “until philosophers are kings, or the kings and princes of this world have the spirit and power of philosophy”.
+His rulers are not elected: they are chosen by decades of training and trial, and govern from the age of fifty.{{ <cite id="9" text="[9]" title="Plato, Republic 473d, 540a–b" /> }}
+The philosopher Karl Popper charged in 1945 that such a city is totalitarian.{{ <cite id="24" text="[24]" title="Brown, Plato's Ethics and Politics in The Republic, § 4.4" /> }}
+Palmer calls geniocracy “an elitist oligarchy not unlike Plato's Guardians”.{{ <cite id="10" text="[10]" title="Palmer, International Raelian Movement" /> }}
 
-Elman, Benjamin A. *A Cultural History of Civil Examinations in Late Imperial China*. University of California Press, 2000.
+**Imperial China** selected many of its officials by competitive examination, chiefly in the Confucian classics, from the late sixth century until 1905.
+The examinations opened a career in the service of the emperor and gave no vote.{{ <cite id="11" text="[11]" title="Bó and Chen, section 2.1" /> }}
 
-Miyazaki, Ichisada. *China's Examination Hell: The Civil Service Examinations of Imperial China*. Trans. Conrad Schirokauer. Yale University Press, 1981.
+**Henri de Saint-Simon**, a French social theorist, proposed in 1803 that the public elect and pay twenty-one men of genius: mathematicians, physicists, chemists, physiologists, authors, painters and musicians.
+He wanted “spiritual power in the hands of the scientists” and worldly power in those of property owners.{{ <cite id="12" text="[12]" title="Saint-Simon, Letters from an Inhabitant of Geneva" /> }}
 
-### Twentieth-century technocracy movement
+**John Stuart Mill**, the English philosopher, argued in 1861 for giving extra votes to the educated.
+He rejected extra votes for wealth, and the favored group was never to outweigh all the others.{{ <cite id="13" text="[13]" title="Mill, Considerations on Representative Government, ch. 8" /> }}
 
-Scott, Howard, and M. King Hubbert. *Technocracy Study Course*. Technocracy Inc., 1934.
+**Technocracy**, a movement led by the American Howard Scott, drew large numbers in the winter of 1932–33 with the claim that engineers should run the economy.{{ <cite id="14" text="[14]" title="Baker, Howard Scott and His Technocratic Utopia" /> }}
+The British sociologist Michael Young mocked rule by tested intelligence in *The Rise of the Meritocracy* (1958), a fictional history in which work is assigned by IQ until the excluded revolt.{{ <cite id="15" text="[15]" title="Review of Young, American Journal of Sociology 115" /> }}
 
-Akin, William E. *Technocracy and the American Dream: The Technocrat Movement, 1900-1941*. University of California Press, 1977.
-
-### Bertrand Russell
-
-Russell, Bertrand. *The Scientific Outlook*. Allen & Unwin, 1931.
-
-Russell, Bertrand. *Authority and the Individual*. Allen & Unwin, 1949.
-
-### Contemporary epistocracy tradition
-
-Brennan, Jason. *Against Democracy*. Princeton University Press, 2016.
-
-Brennan, Jason. *The Ethics of Voting*. Princeton University Press, 2011.
-
-Estlund, David. *Democratic Authority: A Philosophical Framework*. Princeton University Press, 2008.
-
-Landemore, Hélène. *Democratic Reason: Politics, Collective Intelligence, and the Rule of the Many*. Princeton University Press, 2013.
-
-Caplan, Bryan. *The Myth of the Rational Voter: Why Democracies Choose Bad Policies*. Princeton University Press, 2007.
-
-### John Stuart Mill
-
-Mill, John Stuart. *Considerations on Representative Government*. Parker, Son, and Bourn, 1861.
-
-Mill, John Stuart. *On Liberty*. John W. Parker and Son, 1859.
-
-### Robert Heinlein
-
-Heinlein, Robert A. *Starship Troopers*. Putnam, 1959.
-
-Heinlein, Robert A. *Stranger in a Strange Land*. Putnam, 1961.
-
-### Singapore meritocratic experiment
-
-Lee Kuan Yew. *From Third World to First: The Singapore Story 1965-2000*. HarperCollins, 2000.
-
-Mauzy, Diane K., and R. S. Milne. *Singapore Politics Under the People's Action Party*. Routledge, 2002.
-
-### Intelligence-measurement scholarship
-
-Spearman, Charles. "General Intelligence Objectively Determined and Measured." *American Journal of Psychology*, 15:2, 1904, pp. 201-292.
-
-Galton, Francis. *Hereditary Genius*. Macmillan, 1869.
-
-Binet, Alfred, and Théodore Simon. "Méthodes nouvelles pour le diagnostic du niveau intellectuel des anormaux." *L'Année Psychologique*, 11, 1905, pp. 191-244.
-
-Wechsler, David. *The Measurement of Adult Intelligence*. Williams & Wilkins, 1939.
-
-Cattell, Raymond B. *Intelligence: Its Structure, Growth and Action*. North-Holland, 1987.
-
-Flynn, James R. *Are We Getting Smarter? Rising IQ in the Twenty-First Century*. Cambridge University Press, 2012.
-
-Gould, Stephen Jay. *The Mismeasure of Man*. W.W. Norton, 1981; expanded edition 1996.
-
-Sternberg, Robert J. *Beyond IQ: A Triarchic Theory of Human Intelligence*. Cambridge University Press, 1985.
-
-Gardner, Howard. *Frames of Mind: The Theory of Multiple Intelligences*. Basic Books, 1983.
-
-### Critical democratic-theory engagement
-
-Habermas, Jürgen. *Between Facts and Norms*. Trans. William Rehg. MIT Press, 1996.
-
-Rawls, John. *A Theory of Justice*. Harvard University Press, 1971.
-
-Rawls, John. *Political Liberalism*. Columbia University Press, 1993.
-
-Walzer, Michael. *Spheres of Justice: A Defense of Pluralism and Equality*. Basic Books, 1983.
-
-### Web resources
-
-"Geniocracy." *Wikipedia*. <https://en.wikipedia.org/wiki/Geniocracy>.
-
-Geniocracy.org. <http://www.geniocracy.org/>. The principal contemporary web presence of the Movement for Worldwide Geniocracy.
-
-"Epistocracy." *Stanford Encyclopedia of Philosophy*. <https://plato.stanford.edu/entries/epistocracy/>.
-
-"Imperial examination." *Wikipedia*. <https://en.wikipedia.org/wiki/Imperial_examination>.
+**Epistocracy**, rule by the knowledgeable, is the name given to such systems by the American philosopher David Estlund.{{ <cite id="16" text="[16]" title="Democracy, Stanford Encyclopedia of Philosophy" /> }}
+Jason Brennan, an American philosopher who defends it, would share out political power “according to knowledge or competence”, for example by a test of basic political knowledge.
+Unlike geniocracy, his proposals do not rank people by general intelligence, and some of them leave everyone a vote.{{ <cite id="17" text="[17]" title="Brennan, Aeon, 2016" /> }}
+
+## Reception and criticism
+
+Public bodies and opponents of new religions have treated the idea with suspicion.
+A French parliamentary commission on *sectes* (cults) counted it in 1995, as “government by the elites”, among the more disturbing notions of such groups.{{ <cite id="les-sectes-en-france-rapport-fait-au-nom-de-la-commission-d-enqu-te-sur-les-sect" text="[21]" title="Les sectes en France, report no. 2468" /> }}
+Info-Sect, an anticult center in Montreal, called it “a serious threat to democracy” in the early 1990s.{{ <cite id="aliens-adored" text="[5]" title="Palmer, Aliens Adored, p. 76" /> }}
+The Swiss Federal Court, in a case about a Raëlian poster campaign, found in 2005 that it was presented “as a utopia and not as a genuine political project” and did not appear likely to undermine public order.
+The court also found it “largely inspired by eugenics” and “manifestly capable of offending the democratic and anti-discriminatory convictions that underpin the rule of law”.{{ <cite id="mouvement-ra-lien-suisse-v-switzerland-application-no-16354-06-grand-chamber-the" text="[22]" title="Mouvement raëlien suisse v. Switzerland, § 21" /> }}
+
+The philosophical objection is that knowing better does not give anyone the right to rule.
+Estlund calls the opposite assumption the “expert/boss fallacy”: “You might be correct, but what makes you boss?”{{ <cite id="18" text="[18]" title="Estlund, Epistemic Proceduralism and Democratic Authority, p. 16" /> }}
+A second, also raised by Estlund and known as the “demographic objection”, is that any test is likely to favor some social groups, whose biases would then prevail.{{ <cite id="16" text="[16]" title="Democracy, Stanford Encyclopedia of Philosophy, § 2.1.2" /> }}
+In parts of the United States literacy tests kept Black citizens from voting until the Voting Rights Act of 1965 outlawed them.{{ <cite id="20" text="[20]" title="Voting Rights Act, National Archives" /> }}
+Intelligence testing also has a history with eugenics: the American psychologist Lewis Terman predicted in 1916 that it would lead to “curtailing the reproduction of feeble-mindedness”.{{ <cite id="23" text="[23]" title="Terman, The Measurement of Intelligence, ch. 1" /> }}
+Brennan replies that every system can be abused, democracy included, and that a vote need not be treated as a badge of equal worth.{{ <cite id="17" text="[17]" title="Brennan, Aeon, 2016" /> }}
+Raël's book answers that its geniuses would come “from all social classes, all races and both sexes”, and that people must have equal rights from birth.{{ <cite id="la-g-niocratie-english-geniocracy-government-of-the-people-for-the-people-by-the" text="[4]" title="Geniocracy, pp. 11, 15–19" /> }}
+
+A third objection concerns measurement.
+A task force of the American Psychological Association reported in 1996 that standardized tests “do not sample all forms of intelligence”, and named creativity, wisdom, practical sense and social sensitivity as examples of what they miss.{{ <cite id="19" text="[19]" title="Neisser and others, Intelligence: Knowns and Unknowns" /> }}
+The thresholds raise a question of their own.
+Test scores are by convention set to an average of 100 and a standard deviation of 15.{{ <cite id="19" text="[19]" title="Neisser and others, section 1" /> }}
+On that scale about a quarter of the population scores above 110, close to the share that Raël's book gives, but only about one person in 2,300 scores above 150, where the book counts one in 200.
+Steve Maridor, in a doctoral thesis on Raëlian doctrine (Neuchâtel, 2009), notes that the promised test of raw intelligence still did not exist.
+He asks whether a genius at invention is also a genius at politics, and how a majority could be brought to vote for its own exclusion, when the doctrine rules out force.
+He concludes that the proposal resembles a utopia.{{ <cite id="8" text="[8]" title="Maridor, pp. 56–57, 144–145" /> }}
+
+## In Wheel of Heaven
+
+Wheel of Heaven reports geniocracy as part of what the Messages propose for the Earth in the present age.
+{% <claim type="framework" id="woh-claim-0032"> %}The first message would reserve the vote for people whose tested intelligence is 10 percent above the average, and public office for those 50 percent above it{% </claim> %} ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={5}> %}6:5{% </libref> %}).
+The second message ties the proposal to the danger of self-destruction ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={23}> %}2:23{% </libref> %}).
+
+The site's timeline discusses it in the Age of Aquarius (1946–4106), beside Plato, Mill and Brennan, and gives the main objection its full weight: whoever writes the test rules.
+Two conclusions are the site's own.
+Since “The Keys” say that scientists were still perfecting the measurement of raw intelligence, the proposal waits on an instrument that the Earth has yet to build.
+And the visitor's remark that the genius “has always let his inventions benefit the power of men less intelligent than himself” ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={3}> %}6:3{% </libref> %}) is read as a caution, since the makers of the atomic bomb would have passed any test.
