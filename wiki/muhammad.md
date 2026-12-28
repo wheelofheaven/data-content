@@ -20,7 +20,7 @@ see_also = [
     { title = "Prophet", path = "/wiki/prophet/", description = "The idea of the prophet from Mari to the Bible and Islam." },
     { title = "Jesus", path = "/wiki/jesus/", description = "Honored in the Qur'an as the Messiah and a messenger of God." },
     { title = "Abraham", path = "/wiki/abraham/", description = "The patriarch whose religion the Qur'an says it renews." },
-    { title = "Mecca", path = "/wiki/mecca/", description = "The city of the Kaʿba and, by tradition, Muhammad's birthplace." },
+    { title = "Mecca", path = "/wiki/mecca/", description = "The city of the Kaaba and, by tradition, Muhammad's birthplace." },
     { title = "Hanafiyya", path = "/wiki/hanafiyya/", description = "The monotheism that the Qur'an connects with Abraham." },
     { title = "List of Prophets and Religions", path = "/wiki/list-of-prophets-and-religions/", description = "An overview of religious founders and the traditions linked with them." },
     { title = "The First Mosques Faced Petra, Not Mecca", path = "/articles/the-first-mosques-faced-petra-not-mecca/", description = "An article on Dan Gibson's theory and its critics." },
@@ -213,7 +213,7 @@ Ibn Isḥāq preserves an agreement between the emigrants, the people of Medina 
 It makes the believers “one community” and says of one group of Jews that they too “are one community with the believers (the Jews have their religion and the Muslims have theirs)”.{{ <cite id="the-life-of-muhammad-ibn-ishaq" text="[6]" title="Ibn Isḥāq, The Life of Muhammad" /> }}
 Even skeptical historians accept this text as broadly authentic.{{ <cite id="3" text="[3]" title="Crone, What Do We Actually Know About Mohammed?" /> }}
 
-Early in 624 the direction of prayer was changed from Jerusalem to the sanctuary of Mecca, the Kaʿba ({% <libref book="quran" chapter={2} verse={144}> %}2:144{% </libref> %}).
+Early in 624 the direction of prayer was changed from Jerusalem to the sanctuary of Mecca, the Kaaba ({% <libref book="quran" chapter={2} verse={144}> %}2:144{% </libref> %}).
 In the same years the Muslims raided Meccan caravans, and war followed.
 They won at Badr in 624, were beaten at Uḥud in 625, and withstood a siege of Medina in 627, called the Battle of the Trench.{{ <cite id="1" text="[1]" title="Armstrong, Muḥammad, Encyclopedia of Religion" /> }}{{ <cite id="33" text="[33]" title="Lecker, Muhammad, Encyclopaedia Judaica" /> }}
 
@@ -244,7 +244,7 @@ The question is still discussed: a study of 2023 by Mohammadreza al-Khaghani arg
 In 628 Muhammad set out for Mecca as a pilgrim and made a truce with Quraysh at Ḥudaybiya.
 In the same year he took Khaybar, an oasis to the north, whose Jewish farmers were allowed to stay in return for half the harvest.{{ <cite id="the-life-of-muhammad-ibn-ishaq" text="[6]" title="Ibn Isḥāq, The Life of Muhammad" /> }}{{ <cite id="33" text="[33]" title="Lecker, Muhammad, Encyclopaedia Judaica" /> }}
 When the truce was broken in 630 he marched on Mecca with ten thousand men and took it almost without bloodshed.{{ <cite id="1" text="[1]" title="Armstrong, Muḥammad, Encyclopedia of Religion" /> }}
-He had the {% <wiki slug="idolatry"> %}idols{% </wiki> %} around the Kaʿba destroyed and told his former enemies: “Go your way for you are the freed ones.”
+He had the {% <wiki slug="idolatry"> %}idols{% </wiki> %} around the Kaaba destroyed and told his former enemies: “Go your way for you are the freed ones.”
 Soon afterward he defeated the tribe of Hawāzin at Ḥunayn, and later in the year he led an army to Tabūk, toward the Byzantine frontier, and returned without a battle.{{ <cite id="the-life-of-muhammad-ibn-ishaq" text="[6]" title="Ibn Isḥāq, The Life of Muhammad" /> }}
 In 632 he led the pilgrimage for the last time.
 The sermon that Ibn Isḥāq reports abolishes usury and the blood feuds of the pagan time, sets out the duties of husbands and wives, and says that “every Muslim is a Muslim's brother”.{{ <cite id="the-life-of-muhammad-ibn-ishaq" text="[6]" title="Ibn Isḥāq, The Life of Muhammad" /> }}
