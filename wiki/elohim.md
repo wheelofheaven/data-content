@@ -1,347 +1,422 @@
 +++
 title = "Elohim"
 slug = "elohim"
-description = "Elohim (Hebrew: אֱלֹהִים) is the plural-form Hebrew name used throughout the Torah for the figures conventionally translated as God. On the reading developed in the Raëlian source material and adopted by the Wheel of Heaven corpus, the term refers to a specific extraterrestrial civilization of biological beings, technologically far in advance of present-day humanity, who designed and synthesized terrestrial life — including humanity itself — and whose subsequent interventions in human history are recorded in compressed and partially distorted form across the Hebrew Bible and a number of related ancient traditions."
+description = "Elohim is the most common Hebrew word for God in the Hebrew Bible: plural in form, usually singular in agreement. Forms, grammar, senses and interpretation."
 template = "wiki-page.html"
 toc = true
 aliases = ["/intro/extraterrestrial-civilization/"]
 
 [extra]
-seo_description = "Elohim in the Hebrew Bible: its plural form, divine-council context, and the Raëlian interpretation adopted by Wheel of Heaven, with sources and limitations."
 same_as = ["https://www.wikidata.org/wiki/Q868915", "https://en.wikipedia.org/wiki/Elohim", "https://www.britannica.com/topic/Elohim"]
 featured_order = 1
 category = "Elohim"
-editorial_pass = "2026-05"
 entry_type = "civilization"
-claim_type = "framework"
+claim_type = "direct"
 core_claim_ids = ["woh-claim-0001", "woh-claim-0009", "woh-claim-0030"]
 core_versions = { woh-claim-0001 = "1.0.0", woh-claim-0009 = "0.1.1", woh-claim-0030 = "0.1.0" }
-alternative_names = ["Anunnaki", "Celestials", "Creators", "El", "Gods", "Powerful Ones", "Sky People", "Theosites"]
+editorial_pass = "2026-12"
+summary = "Elohim is the most common word for a god in the Hebrew Bible, where it occurs about 2,600 times. It is plural in form, yet as a name of the God of Israel it normally takes singular verbs, and it is also used of other gods, of the members of the divine council and once of a dead man's spirit. Its root is unknown, and its plural form is usually explained as a plural of majesty or abstraction with parallels in Canaanite letters of the fourteenth century BCE."
+alternative_names = ["ʾĕlōhîm", "ha-Elohim", "Eloah (singular)"]
 portrait_id = "elohim"
 image = "https://assets.wheelofheaven.world/images/wiki/elohim-collective-v2.webp"
 image_avif = "https://assets.wheelofheaven.world/images/wiki/elohim-collective-v2.avif"
-image_alt = "AI-generated editorial group portrait of the Elohim as long-haired human-like creators in a green-lit council setting."
-image_caption = "Interpretive portrait for the Elohim wiki entry and library personality metadata."
+image_alt = "AI-generated illustration of a group of long-haired, human-like figures in a green-lit council setting."
+image_caption = "AI-generated illustration of the Elohim as the Raëlian books describe them. It is not based on any ancient image."
 see_also = [
-    { title = "The East Face of Homer", path = "/articles/the-east-face-of-homer/", description = "The Explainer that reads Greece as a province of the Elohimian sphere, on the strength of two canonical anchors." },
-    { title = "The Rain Over Helicon", path = "/articles/the-rain-over-helicon/", description = "The third Greek Explainer, weighing what documented literary transmission can and cannot establish about a shared referent behind the divine-combat traditions." },
-    { title = "Are the Anunnaki the Elohim?", path = "articles/anunnaki-and-the-elohim", description = "Whether the Sumerian Anunnaki name the same makers — a case-by-case comparison." },
-    { title = "Yahweh", path = "wiki/yahweh", description = "The principal Elohim — president of the Council of Eternals." },
-    { title = "Council of Eternals", path = "wiki/council-of-the-eternals", description = "The governing body that decides on the fate of the human creation." },
-    { title = "Plurality of Gods", path = "wiki/plurality-of-gods", description = "The philological case for treating Elohim as plural rather than a majestic singular." },
-    { title = "Raëlism", path = "wiki/raelism", description = "The contemporary interpretive lens that reads the Elohim as an advanced human civilization." },
-    { title = "Elohim's Home Planet", path = "wiki/elohim-home-planet", description = "The planet of origin described by Raël after his 1975 visit." },
-    { title = "The Archdeacon and the Dragon", path = "articles/the-archdeacon-and-the-dragon", description = "The plural 'Powerful Ones' reading of the Genesis elohim, on which the article's whole argument rests." },
-    { title = "The Scrolls That Woke in Year One", path = "articles/the-scrolls-that-woke-in-year-one", description = "4QDeut(j) 'sons of Elohim' and 11QMelchizedek's heavenly 'elohim' — the plural read on ancient Qumran leather." },
-    { title = "Monotheism Is the Wrong Question", path = "articles/monotheism-is-the-wrong-question", description = "Why the singular biblical 'God' may be a representative Eloha, not a supernatural Absolute — the plurality read across idol polemic." },
+    { title = "Yahweh", path = "/wiki/yahweh/", description = "The personal name of the God of Israel, used beside Elohim." },
+    { title = "Hebrew Bible", path = "/wiki/hebrew-bible/", description = "The collection of books in which the word occurs." },
+    { title = "Septuagint", path = "/wiki/septuagint/", description = "The Greek translation that rendered Elohim as theos." },
+    { title = "Monotheism", path = "/wiki/monotheism/", description = "Belief in one God and its history in ancient Israel." },
+    { title = "Watchers", path = "/wiki/watchers/", description = "The sons of God of Genesis 6 as 1 Enoch tells their story." },
+    { title = "Plurality of Gods", path = "/wiki/plurality-of-gods/", description = "The Wheel of Heaven reading of the plural passages." },
+    { title = "Council of the Eternals", path = "/wiki/council-of-the-eternals/", description = "The governing body of the Elohim in the Raëlian books." },
+    { title = "Are the Anunnaki the Elohim?", path = "/articles/anunnaki-and-the-elohim/", description = "An article that compares the Mesopotamian and the biblical terms." },
+    { title = "Sendy and the Raëlian Messages", path = "/articles/sendy-and-the-raelian-messages/", description = "An article on what the two bodies of work share and where they part." },
 ]
-
-footnotes = [
-    { content = "The semantic convergence of *sky*, *star*, and *divine* in the cuneiform sign 𒀭 is treated in mainstream Assyriology as a normal feature of ancient Near Eastern religious cosmology: in cosmologies that place the divine in the heavens, the sign for *sky* naturally acquires the determinative function *divine* and takes the pictographic form of a star. On that reading the convergence is a semantic-religious fact about the language, not evidence about the literal location or origin of the beings the sign names. The corpus's reading proposes the inverse mapping — that the cosmological vocabulary is downstream of literal observation — without claiming the standard reading is wrong about the semantics themselves." },
-    { content = "The Elohim count of approximately 2,600 and the Tetragrammaton count of approximately 6,800 are widely-cited concordance figures derived from work on the Masoretic Text. Exact figures vary by edition (the Leningrad Codex, BHS, and BHQ differ by small margins) and by whether occurrences in proper names with the *-el* / *-yah* endings are counted as instances of the root. Brown–Driver–Briggs and Strong's concordance (entries 430 and 3068) remain the standard reference points." },
-    { content = "The source material's *small surgical intervention* phrasing for the lifespan extension is under-specified by design. Vorilhon's transcripts do not describe the procedure mechanically, and the corpus does not extrapolate beyond the source — both because the source's own restraint suggests the explanation would not be useful at the receiving party's technical level, and because committing to a specific mechanism would invent a claim the source itself does not make. The corpus treats the figure as a source-internal assertion rather than as a falsifiable engineering specification." },
-    { content = "The seven-billion population figure was given to Vorilhon in 1973, when Earth's population stood at approximately 4 billion. By 2024 Earth's population was approximately 8.1 billion. The Elohim figure has remained constant across the Raëlian material's subsequent editions, and the temporal congruence is, on the corpus's reading, suggestive — the source produced a figure that has held up against Earth's actual population trajectory across more than fifty years — but the figure remains a source-internal datum and is not independently verifiable." },
-    { content = "The corpus's specific dates for the precessional ages derive from anchoring the cycle's twelve ages, each approximately 2,160 years, to the present age opening at approximately 1946 CE — the threshold the source identifies. The deep-time chronology that follows (Capricorn beginning c. 21,810 BCE, Leo ending c. 8,850 BCE, and so on) is therefore framework-internal: the precessional ages are real astronomical phenomena, but the boundary years the corpus places them at are framework conventions for organising the material. Other precessional-age systems anchor the cycle at different threshold points and arrive at correspondingly different dates." },
-    { content = "The Latin Vulgate translated the Hebrew הֵילֵל (*helel*) of Isaiah 14:12 — a poetic epithet meaning *shining one* or *morning star*, applied in context to the king of Babylon — as *Lucifer*. Patristic interpreters (Tertullian, Origen, and successors) read the Isaiah passage as referring to the fall of the angel who would later be identified with Satan. The conflation was codified in medieval Latin theology (Aquinas treats Lucifer–Satan as a single figure) and passed through to early modern translations and to *Paradise Lost*. The Hebrew text itself, by contrast, distinguishes the political-prosecutorial *ha-satan* of Job 1–2 from *helel ben shahar* of Isaiah 14, and the Hebrew Bible nowhere identifies the two." },
-    { content = "On plural nouns with singular agreement (*pluralis excellentiae* / plural of majesty) and the exceptions with plural verbs and adjectives, see Gesenius' *Hebrew Grammar*, ed. E. Kautzsch, trans. A. E. Cowley (2nd ed., Oxford, 1910), §124g and §132h, §145i; and Joüon and Muraoka, *A Grammar of Biblical Hebrew* (2nd ed., Rome, 2006), §136d. The grammars treat these plural constructions as exceptions, which Gesenius explains as speech to or by non-Israelites (Genesis 20:13 is spoken to Abimelech), a habit of the Elohist source, or concession to polytheistic phrasing; the reading here takes them as surviving traces of the collective referent. Both are interpretations of the same small set of passages." },
+references = [
+    { id = "a-hebrew-and-english-lexicon-of-the-old-testament", locator = "entries אֵל, אֱלוֹהַּ and אֱלֹהִים", note = "Brown–Driver–Briggs. Read in an online transcription of the 1906 text." },
+    { id = "dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr", locator = "Eloah (D. Pardee), pp. 285–288; God (I) (K. van der Toorn), pp. 352–365; Sons of (the) God(s) (S. B. Parker), pp. 794–800", note = "Read directly." },
+    { title = "Gesenius' Hebrew Grammar, edited by E. Kautzsch, second English edition by A. E. Cowley", author = "Wilhelm Gesenius", date = "1910", locator = "§124g–i with note; §132h; §145h–i", url = "https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar", note = "Read directly. Verse numbers supplied from the Hebrew text." },
+    { title = "Names of God, in The Jewish Encyclopedia, volume 9", author = "J. F. McLaughlin and Judah David Eisenstein", date = "1905", url = "https://www.jewishencyclopedia.com/articles/11305-names-of-god", note = "Read directly." },
+    { id = "genesis", locator = "Genesis 1:26–27; 3:22; 6:2; 11:7; 14:18; 20:13; 31:30, 53; 33:20; 35:7", note = "Wheel of Heaven translation from the Masoretic Hebrew. Hebrew verb and suffix forms checked in the Masoretic Text." },
+    { title = "Exodus 6:3; 7:1; 20:2–3; 21:6; 22:8–9; 32:4; Deuteronomy 4:35; 5:26; 10:17; 32:8; Joshua 24:19; Judges 11:24; 1 Samuel 5:7; 28:13–14; 2 Samuel 7:23; 1 Kings 11:33; 18:39; 19:2; Isaiah 6:8; Psalms 8; 14; 45; 53; 82; Job 1:6; 38:7; Nehemiah 9:18; 1 Chronicles 17:21; John 10:34; Hebrews 2:7", url = "/library/psalms/", note = "Exodus 20, Deuteronomy 4, 1 Samuel 5, 1 Kings 18 and 19, Psalm 8 and Job from the Wheel of Heaven translations; the other quotations from the American Standard Version of 1901. Hebrew forms checked in the Masoretic Text." },
+    { title = "A Reassessment of Biblical Elohim (Society of Biblical Literature Dissertation Series 183)", author = "Joel S. Burnett", date = "2001", note = "Cited through the review by John Barclay Burns." },
+    { title = "Review of Joel S. Burnett, A Reassessment of Biblical Elohim, Journal of Hebrew Scriptures 4", author = "John Barclay Burns", date = "2002–2003", url = "https://jhsonline.org/index.php/jhs/article/view/5932", note = "Read directly in an archived copy." },
+    { id = "the-early-history-of-god", locator = "Introduction; chapter 1, section 2, Yahweh and El", note = "Read directly, second edition of 2002." },
+    { id = "canaanite-myth-and-hebrew-epic", locator = "chapter 2, ʾĒl and the God of the Fathers", note = "Read directly." },
+    { title = "Should the Plural Elohim of Psalm 82 Be Understood as Men or Divine Beings? Paper read at the annual meeting of the Evangelical Theological Society", author = "Michael S. Heiser", date = "2010", url = "https://www.thedivinecouncil.com/Heiser%20Elohim%20of%20Ps82%20Gods%20or%20Men%20ETS2010.pdf", note = "Read directly." },
+    { id = "deuteronomy-32-8-and-the-sons-of-god-bibliotheca-sacra-158-the-4qdeutj-evidence-", locator = "pp. 52–74", note = "Opening sections read directly, in the author's copy." },
+    { id = "wellhausen-prolegomena", locator = "Introduction; chapter VIII", note = "English translation of 1885, read directly." },
+    { title = "Abraham, Genesis 20–22, and the Northern Elohist, Biblica 94", author = "Koog P. Hong", date = "2013", locator = "pp. 321–339", url = "https://www.bsw.org/biblica/vol-94-2013/abraham-genesis-20-22-and-the-northern-elohist/533/", note = "Abstract and opening page read directly." },
+    { id = "septuagint-greek-translation-of-the-hebrew-bible", locator = "Genesis 1:1, 26; Exodus 21:6; Deuteronomy 32:8; Psalms 8:6; 81:1; 96:7; 137:1 (Greek numbering)", note = "Greek text read in H. B. Swete's edition." },
+    { title = "Genesis Rabbah 8:8–9", url = "https://www.sefaria.org/Bereshit_Rabbah.8.8", note = "Read in the English translation of the Sefaria Midrash Rabbah (2022)." },
+    { title = "Commentary on Genesis 1:26", author = "Rashi", date = "11th century", url = "https://www.sefaria.org/Rashi_on_Genesis.1.26", note = "Read in excerpts, in the English translation of M. Rosenbaum and A. M. Silbermann (1929–1934)." },
+    { title = "Dialogue with Trypho, chapter 62, in The Ante-Nicene Fathers, volume 1", author = "Justin Martyr", date = "2nd century", url = "https://www.newadvent.org/fathers/01285.htm", note = "Translation of 1885, read directly." },
+    { id = "book-of-abraham", locator = "4:1, 26–27", note = "First published in 1842." },
+    { title = "The Father and the Son: A Doctrinal Exposition by the First Presidency and the Twelve", author = "The Church of Jesus Christ of Latter-day Saints", date = "1916", url = "https://www.churchofjesuschrist.org/study/ensign/2002/04/the-father-and-the-son", note = "Read in the reprint of 2002." },
+    { title = "Genèse, in Dictionnaire philosophique, Œuvres complètes, Garnier edition, volume 19", author = "Voltaire", date = "1878", url = "https://fr.wikisource.org/wiki/Dictionnaire_philosophique/Garnier_(1878)/Gen%C3%A8se", note = "Read directly. Written in the 18th century." },
+    { id = "a-gentlemans-joyous-esotericism", locator = "sections 4, 7 and 14", note = "Read in the author's draft of September 2016." },
+    { title = "Zecharia Sitchin's Errors on Elohim", author = "Michael S. Heiser", date = "2001–2012", url = "https://www.sitchiniswrong.com/Elohim/Elohim.htm", note = "The author's own web page. Read directly." },
+    { id = "the-book-which-tells-the-truth", locator = "1:53; 2:5; 2:16–25; 2:39; 2:78; 3:113; 3:251; 3:279; 5:21; 5:52; 5:58; 6:20–22; 7:21; 7:31; 7:33; 7:56", note = "The Messages of 1973, published in 1974." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "2:50; 2:121; 2:122", note = "Published in 1975. Chapter 2 is Raël's account of a second meeting and reports the words of the Elohim." },
+    { id = "lets-welcome-the-extraterrestrials", locator = "2:21–24; 2:208", note = "Published in 1979. Paragraphs 2:1–93 are Raël's own account of further revelations; 2:208 belongs to the message of Yahweh that follows it." },
+    { id = "aliens-adored", locator = "pp. 23, 28, 100", note = "Read directly." },
+    { title = "Should אלהים (ʾelōhîm) with Plural Predication Be Translated “Gods”?, The Bible Translator 61 (3), pp. 123–136", author = "Michael S. Heiser", date = "2010", url = "https://doi.org/10.1177/026009351006100302", note = "Read directly, in the author's copy." },
 ]
-
-[[extra.references]]
-id = "genesis"
-locator = "Genesis 1:26; Genesis 3:22; Genesis 11:7; Psalm 82:1"
-note = "Primary Hebrew Bible passages for the plural-subject and divine-council readings."
-
-[[extra.references]]
-id = "the-book-which-tells-the-truth"
-locator = "Chapter 1:51"
-note = "Foundational Raelian source for the Elohim as biological beings like humans."
-
-[[extra.references]]
-id = "those-gods-who-made-heaven-and-earth"
-note = "Jean Sendy's early philological-historiographic extraterrestrial reading of Elohim."
-
-[[extra.references]]
-id = "a-gentlemans-joyous-esotericism"
-note = "Academic engagement with Sendy's ancient-astronaut reading."
-
-[[extra.references]]
-id = "the-bible-is-not-a-sacred-book"
-note = "Mauro Biglino's strict-literal reading of the Hebrew Bible."
-
-[[extra.references]]
-id = "escaping-from-eden"
-note = "Paul Anthony Wallis's comparative reading of Genesis and the Elohim."
-
-[[extra.references]]
-id = "the-naked-bible"
-note = "Biglino's 2022 collaboration with Giorgio Cattaneo, extending the strict-literal-translation method to a broader Hebrew Bible survey."
-
-[[extra.references]]
-id = "extraterrestrials-took-me-to-their-planet"
-note = "Vorilhon's second Raëlian work (1976), the Périgord visit and Yahweh's exposition of the home world."
-
-[[extra.references]]
-id = "lets-welcome-the-extraterrestrials"
-note = "Vorilhon's third Raëlian work (1979), addressing the embassy project and the human role in the Aquarian transition."
-
-[[extra.references]]
-id = "the-coming-of-the-gods"
-note = "Sendy's *L'Ère du Verseau* (1970, English 1973) — the third volume of his Hebrew-Bible-as-historical-record project, treating the Aquarian-age framing."
-
-[[extra.references]]
-id = "the-early-history-of-god"
-note = "Mark S. Smith's standard scholarly account of the convergence of El and Yahweh out of West Semitic polytheism — the academic counterpart against which the corpus's reading is positioned."
-
-[[extra.references]]
-id = "canaanite-myth-and-hebrew-epic"
-note = "Frank Moore Cross's foundational study of West Semitic religion and the divine-council background of the Hebrew Bible."
 
 [extra.infobox]
 rows = [
-    ["hebrew_form", "אֱלֹהִים"],
-    ["transliteration", "ʾĕlōhîm"],
-    ["type", "Extraterrestrial civilization"],
-    ["home_world", "Single planet outside the solar system; specific astronomical location unspecified in source material"],
-    ["population", "Approximately 7 billion (1973 source material; figure has held in subsequent reports)"],
-    ["governance", "Council of the Eternals (deliberative body of approximately 700 members)"],
-    ["provinces", "Seven"],
-    ["civilizational_age", "At least 25,000 years (framework-internal, derived from Yahweh's stated age)"],
-    ["earth_project_began", "c. 21,810 BCE (Age of Capricorn arrival, on the corpus's chronology)"],
-    ["current_status", "Active; alliance vessel stationed near Earth; awaiting Aquarian-age open return at the embassy"],
-    ["principal_source", "*Message from the Designers* (Vorilhon/Raël, 1974–79)"],
+    ["hebrew", "אֱלֹהִים (*ʾĕlōhîm*)"],
+    ["form", "Masculine plural; with the God of Israel usually singular agreement"],
+    ["related_words", "El (אֵל); Eloah (אֱלוֹהַּ)"],
+    ["occurrences", "About 2,570 in the Hebrew Bible"],
+    ["senses", "The God of Israel; other gods; members of the divine council; a spirit of the dead; rarely a human being"],
+    ["cognates", "Ugaritic *il*, *ilh*, *ilhm*; Akkadian *ilu*; Aramaic *ʾĕlāh*; Arabic *ʾilāh*"],
+    ["greek", "*theos*; in some places *angeloi*"],
+    ["etymology", "Uncertain"],
 ]
 +++
 
-**Elohim** (Hebrew: <span class="hebrew">אֱלֹהִים</span>, *ʾĕlōhîm*) is the plural form of the Hebrew noun *Eloah* (<span class="hebrew">אֱלוֹהַּ</span>, *ʾĕlōah*) and is the most frequent term used in the {% <wiki slug="hebrew-bible"> %}Hebrew Bible{% </wiki> %} for the figures conventionally translated as *God*. The morphology is unambiguously plural: Hebrew adds the masculine plural ending *-im* to the singular *Eloah*. Form and grammar part company here, however. When the word names the God of Israel, it usually takes singular verbs and adjectives — {% <libref book="genesis-woh" chapter={1} verse={1}> %}Genesis 1:1{% </libref> %} opens with the singular *bārāʾ* ("he created") — while elsewhere it takes plural agreement and plainly means *gods*. The traditional Jewish and Christian interpretation reads the plural form with singular agreement as a *plural of majesty* designating a single deity. Modern critical scholarship has variously read it as a relic of West Semitic polytheism, as a generic noun for divinity, or as preserving the language of an earlier Israelite religion in which Yahweh was understood as the head of a divine assembly rather than as the sole god.
+**Elohim** (Hebrew אֱלֹהִים, *ʾĕlōhîm*) is the most common word for “god” in the {% <wiki slug="hebrew-bible"> %}Hebrew Bible{% </wiki> %}, where it occurs about 2,600 times.
+It is plural in form.
+In most of its uses it is a name or title of the God of Israel, {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %}, and then it normally takes singular verbs and adjectives.
+The same word also denotes the gods of other peoples, a single foreign god or goddess, the heavenly beings around the God of Israel and, once, the spirit of a dead man.
 
-A separate interpretive tradition, beginning with the French author Jean Sendy in 1968 and consolidated in the Raëlian source material from 1974 onward, {% <claim type="framework" id="woh-claim-0009"> %}takes the plural form at face value and identifies the referent as a specific civilization of physical beings{% </claim> %}. On this reading, {% <claim type="framework" id="woh-claim-0001"> %}**Elohim** names an extraterrestrial civilization of biological individuals physiologically similar to humans, technologically far in advance of present-day Earth humanity{% </claim> %}, organized as a single planetary civilization on a home world located outside the solar system, governed through a deliberative body called the Council of the Eternals, presently numbering approximately seven billion individuals, with a recorded civilizational history of at least twenty-five thousand years. Approximately twenty-two thousand years before the present, on this reading, the civilization undertook the project of synthesizing biological life on Earth — terrestrial flora, terrestrial fauna, and ultimately humanity itself — through techniques of genetic design and laboratory synthesis whose modern terrestrial equivalents are now beginning to develop. The Hebrew {% <wiki slug="bible"> %}Bible{% </wiki> %} and a number of related ancient traditions are read as preserving, in compressed and partially distorted form, the records of this civilization's subsequent interventions across the post-creation history of Earth.
+Why a plural form should name one deity is an old question.
+Hebrew grammars explain it as a plural of majesty or of abstraction, and letters written by Canaanite rulers in the fourteenth century BCE use the plural “gods” for one person in the same way.
+Historians of religion add that Israel's God was once pictured among other divine beings, and that a few passages still show them.
+The root of the word is unknown.
 
-The reading is contested. Within the modern academic study of the Hebrew Bible, the dominant readings remain the plural-of-majesty (in confessional Jewish and Christian scholarship) and the polytheistic-relic interpretations (in critical scholarship), with the extraterrestrial-civilization reading regarded as outside the academic mainstream. Within the broader landscape of alternative biblical interpretation, the reading has substantial parallels — Mauro Biglino's strict-translational work, Paul Anthony Wallis's comparative-cuneiform analysis, the broader ancient-astronaut literature originating with Erich von Däniken — though these positions vary in their specific commitments and in their relationship to the Raëlian source material. This article presents the term, its etymological history, the various interpretive traditions, and the civilizational claim adopted by the corpus, with attribution throughout.
+The word has also shaped the study of the Bible.
+Its alternation with the name Yahweh in the Pentateuch was the first clue of modern source criticism, which called one of its sources the Elohist.
+The Greek {% <wiki slug="septuagint"> %}Septuagint{% </wiki> %} rendered it *theos*, and Jewish and Christian interpreters argued for centuries over the places where the God of the Bible speaks in the plural, above all “Let us make humankind in our image” in Genesis 1:26.
+
+## Name and forms
+
+Biblical {% <wiki slug="hebrew"> %}Hebrew{% </wiki> %} has three related words for a god: El, Eloah and Elohim.{{ <cite id="a-hebrew-and-english-lexicon-of-the-old-testament" text="[1]" title="Brown–Driver–Briggs, entries El, Eloah, Elohim" /> }}
+
+*El* (אֵל, *ʾēl*) is the oldest, and most Semitic languages share it: Akkadian *ilu*, Ugaritic *il*, Phoenician *ʾl*.
+In the tablets of Ugarit, a Late Bronze Age city on the Syrian coast, Il is both the common noun “god” and the proper name of the head of the pantheon.
+Frank Moore Cross (1921–2012), professor of Hebrew at Harvard University, set out this evidence in a study that still frames the discussion.{{ <cite id="canaanite-myth-and-hebrew-epic" text="[10]" title="Cross, Canaanite Myth and Hebrew Epic, chapter 2" /> }}
+In the Bible, El stands mostly in poetry and in old titles such as “El Elyon” ({% <libref book="genesis-woh" chapter={14} verse={18}> %}Genesis 14:18{% </libref> %}) and “El Elohei Yisra'el”, that is, El the god of Israel ({% <libref book="genesis-woh" chapter={33} verse={20}> %}Genesis 33:20{% </libref> %}).
+The Brown–Driver–Briggs lexicon of 1906, long the standard English dictionary of biblical Hebrew, counts 217 places where El means the God of Israel.{{ <cite id="a-hebrew-and-english-lexicon-of-the-old-testament" text="[1]" title="Brown–Driver–Briggs, entry El" /> }}
+
+*Eloah* (אֱלוֹהַּ, *ʾĕlôah*) is a singular that occurs 57 times, 41 of them in the book of Job, and otherwise in poetry and late prose.{{ <cite id="a-hebrew-and-english-lexicon-of-the-old-testament" text="[1]" title="Brown–Driver–Briggs, entry Eloah" /> }}
+Its relatives are the ordinary words for “god” in Aramaic (*ʾĕlāh*) and Arabic (*ʾilāh*, from which *Allāh*, “the god”, is formed).{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[2]" title="Pardee, Eloah, in Dictionary of Deities and Demons in the Bible" /> }}
+
+*Elohim* has the masculine plural ending *-îm*.
+The lexicon counts 2,570 occurrences, against some 6,800 of the name Yahweh.{{ <cite id="a-hebrew-and-english-lexicon-of-the-old-testament" text="[1]" title="Brown–Driver–Briggs, entry Elohim" /> }}{{ <cite id="4" text="[4]" title="Jewish Encyclopedia, Names of God" /> }}
+With the article, *hāʾĕlōhîm*, it means “the God”.
+In the bound form *ʾĕlōhê* it means “god of” or “gods of”.
+Neither Eloah nor Elohim is used to form personal names, which are built with El or with a short form of Yahweh.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[2]" title="Pardee, Eloah" /> }}
+
+Grammars traditionally call Elohim the plural of Eloah.
+The oldest evidence for the pair comes from Ugarit, where ritual texts list offerings to *ilh* and to *ilhm*.
+Dennis Pardee, a specialist in Ugaritic at the University of Chicago, argues that there the plural came first: *ilhm* was an expanded plural of *il*, and the singular *ilh* was formed from it afterward.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[2]" title="Pardee, Eloah" /> }}
+Brown–Driver–Briggs had suggested the same for Hebrew, that Eloah is a singular inferred from the plural.{{ <cite id="a-hebrew-and-english-lexicon-of-the-old-testament" text="[1]" title="Brown–Driver–Briggs, entry Eloah" /> }}
 
 ## Etymology
 
-The Hebrew *ʾĕlōhîm* is the plural of *ʾĕlōah*, itself usually understood as an expanded form of the shorter *ʾēl* (<span class="hebrew">אֵל</span>). The underlying Semitic root is *ʾl* or *ʾlh*, attested across the Semitic family with cognates in Akkadian (*ilum*), Ugaritic (singular *ʾil*, plural *ʾilhm*), Aramaic (*ʾĕlāh*), Arabic (*ʾilāh*), and the Canaanite languages. The conventional gloss for the root is *power* or *strength*, and the plural *ʾilhm* is read as *powers* or *powerful ones*.
+The root meaning of the word is unknown.{{ <cite id="4" text="[4]" title="Jewish Encyclopedia, Names of God" /> }}
+Three proposals recur.
+One derives El from a root meaning “to be strong”, which would suit its use for mighty men and great mountains.
+A second derives it from a root meaning “to be in front”, so that El is a leader.
+A third connects Eloah with the Arabic verb *ʾaliha*, “to be afraid, to seek refuge”, so that the god is the one who is feared.
+The *Jewish Encyclopedia* of 1901–1906 thought the third the most probable and compared the divine title “the Fear of his father Yitzchaq” in {% <libref book="genesis-woh" chapter={31} verse={53}> %}Genesis 31:53{% </libref> %}, while it called the first extremely doubtful.{{ <cite id="4" text="[4]" title="Jewish Encyclopedia, Names of God" /> }}
+Pardee derives Eloah from a base that is perhaps a secondary form of the common Semitic *ʾil-*, and he notes that its meaning is debated.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[2]" title="Pardee, Eloah" /> }}
+
+The association of gods with the sky belongs to cosmology and to writing.
+The cuneiform sign for “god” began as a drawing of a star.
+Karel van der Toorn, a Dutch historian of ancient Near Eastern religion, takes this to mean that heaven was seen as the proper domain of the gods.
+He adds that Mesopotamian gods were not by definition celestial, since mythology also placed gods beneath the earth.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[2]" title="Van der Toorn, God (I)" /> }}
+
+## Grammar
+
+### Form, agreement and reference
 
-The Akkadian cognate *ilum* is written, in cuneiform, with the logogram 𒀭. The same sign functions as both a logogram for the word *ilum* and as a determinative placed before divine names to mark them as divine. As a stand-alone ideogram, however, the sign 𒀭 represents the Sumerian word *an*, meaning *sky* or *heaven*, and depicts a star pictographically. The convergence is significant. The cuneiform sign for divinity is the sign for sky; the earliest written form of the concept the Hebrew tradition would later render as *Elohim* depicts a star — that is, depicts a celestial origin pictographically. The Sumerian word {% <wiki slug="anunnaki"> %}*Anunnaki*{% </wiki> %} (𒀭𒀀𒉣𒈾), variously translated as *those of princely seed* or, more loosely, *those who from heaven came to earth*, contains this same 𒀭 element with the reading *an*.
+{% <claim type="direct"> %}Elohim is plural in form, and as a name of the God of Israel it is almost always treated as a singular{% </claim> %}.
+In the first sentence of Genesis the verb *bārāʾ*, “created”, is singular.
+So are the adjectives and pronouns that normally go with the word, as in *ʾĕlōhîm ṣaddîq*, “a righteous God” (Psalm 7:10 in the Hebrew numbering).{{ <cite id="3" text="[3]" title="Gesenius' Hebrew Grammar §132h" /> }}
+A translation that keeps the Hebrew word shows the agreement:
+
+> “To you it was shown, that you might know that YHWH, he is the Elohim; there is none else besides him.”
+> ({% <libref book="deuteronomy-woh" chapter={4} verse={35}> %}Deuteronomy 4:35{% </libref> %})
 
-The corpus records this as a comparative observation on which the modern reinterpretive tradition draws: in the earliest written sources of the ancient Near East, the divine is written with the sign for sky, depicted as a star. It does not derive the canon's gloss from it. The canon's rendering of *Elohim* as "those who came from the sky" is canonical, not lexical; the standard philological reading of the root remains *power*. The traditional supernatural reading and the extraterrestrial-civilization reading differ on whether the celestial imagery is a metaphor for transcendence or a memory of literal arrival.{{ <footnote id="1" /> }}
+The standard reference grammar is that of Wilhelm Gesenius (1786–1842), a German Hebraist, in the revision by Emil Kautzsch that Arthur Cowley put into English in 1910.
+It lists the exceptions.{{ <cite id="3" text="[3]" title="Gesenius' Hebrew Grammar §132h, §145i" /> }}
+A few adjectives are plural.
+*ʾĕlōhîm ḥayyîm* is “the living God” in {% <libref book="deuteronomy" chapter={5} verse={26}> %}Deuteronomy 5:26{% </libref> %}, where the participle “speaking” is nevertheless singular.
+*ʾĕlōhîm qĕdōšîm* is “a holy God” in {% <libref book="joshua" chapter={24} verse={19}> %}Joshua 24:19{% </libref> %}, where the next word is the singular pronoun “he”.
+
+A few verbs are plural as well.
+{% <wiki slug="abraham"> %}Abraham{% </wiki> %} tells Abimelech, the king of Gerar, of the time “when the Elohim caused me to wander from my father's house” ({% <libref book="genesis-woh" chapter={20} verse={13}> %}Genesis 20:13{% </libref> %}).
+Jacob names a place “because there the Elohim were revealed to him” ({% <libref book="genesis-woh" chapter={35} verse={7}> %}Genesis 35:7{% </libref> %}).{{ <cite id="genesis" text="[5]" title="Genesis 20:13; 35:7" /> }}
+In {% <libref book="2-samuel" chapter={7} verse={23}> %}2 Samuel 7:23{% </libref> %} Elohim “went” to redeem Israel, with a plural verb, where the later parallel in {% <libref book="1-chronicles" chapter={17} verse={21}> %}1 Chronicles 17:21{% </libref> %} has the singular.
+The people say of the golden calf, “These are thy gods, O Israel, which brought thee up out of the land of Egypt” ({% <libref book="exodus" chapter={32} verse={4}> %}Exodus 32:4{% </libref> %}).
+The retelling in {% <libref book="nehemiah" chapter={9} verse={18}> %}Nehemiah 9:18{% </libref> %} puts the pronoun and the verb in the singular.{{ <cite id="6" text="[6]" title="2 Samuel 7:23; 1 Chronicles 17:21; Exodus 32:4; Nehemiah 9:18" /> }}
 
-### Translation history
+Gesenius's grammar explains the plural verbs partly as “an acquiescence in a polytheistic form of expression” and partly as a habit of one of the sources of the Pentateuch.
+From the later parallels it concludes that the construction “was afterwards studiously avoided from fear of misconception”.{{ <cite id="3" text="[3]" title="Gesenius' Hebrew Grammar §145i" /> }}
 
-The translation of *Elohim* as the singular *God* in most Western Bibles follows the singular agreement of the Hebrew wherever the word names the God of Israel; it is a reading of the grammar, but it erases the plural form the Hebrew keeps. The Septuagint (3rd–2nd century BCE) generally renders *ʾĕlōhîm* in those passages with the Greek singular *ho theos*; this convention passes into the Latin Vulgate (*Deus*) and from there into the major European translations. A reader of those translations has no way to see that the underlying noun is plural in form.
+Where the speaker is not an Israelite, the plural may be a real one.
+The Phoenician queen Jezebel swears, “So may the elohim do, and more also” ({% <libref book="1-kings-woh" chapter={19} verse={2}> %}1 Kings 19:2{% </libref> %}), with plural verbs, and the grammar allows that she means her gods.{{ <cite id="3" text="[3]" title="Gesenius' Hebrew Grammar §145i" /> }}
 
-A small number of pre-modern commentators registered the discrepancy without challenging the prevailing theological reading. Voltaire, in the *Dictionnaire philosophique* (1764), noted that the Hebrew word translated as *God* in Genesis is plural and that this fact had been generally forgotten — a passing observation rather than a sustained argument. The systematic re-examination of the term belongs to the second half of the twentieth century.
+The form of the word therefore does not settle how many are meant.
+Verb, adjective, pronoun and context do, and they have to be read case by case.
 
-In English-language Bibles, several modern translations have addressed the issue editorially. The Jerusalem Bible (1966) and the {% <wiki slug="new-jerusalem"> %}New Jerusalem{% </wiki> %} Bible (1985) preserve the Hebrew name *Yahweh* in the English text where the Tetragrammaton appears, but continue to render *Elohim* as singular *God*. The Authorized Version, the Revised Standard Version, and the New International Version all render *Elohim* as singular *God* without comment. The Robert Alter translation of the Hebrew Bible (2018) translates *Elohim* as *God* but registers in his commentary that the form is plural and that this plurality is theologically and historically meaningful.
+## Usage in the Hebrew Bible
 
-## In the Hebrew Bible
+### The God of Israel
+
+Most occurrences refer to the God of Israel.
+Elohim can stand alone, almost as a proper name, as it does throughout the first chapter of {% <wiki slug="genesis"> %}Genesis{% </wiki> %}.
+It can be joined to the personal name, as in “YHWH-Elohim” in the garden story.
+It can take a possessive: “I am YHWH your Elohim” ({% <libref book="exodus-woh" chapter={20} verse={2}> %}Exodus 20:2{% </libref> %}).
 
-{% <library book="genesis-woh" chapter={1} verse={26}> %}
-And the Elohim said, "Let us make humankind in our image, according to our likeness; and let them rule over the fish of the sea, and over the birds of the skies, and over the cattle, and over all the land, and over every creeping thing that creeps upon the land."
-{% </library> %}
+With the article it is a claim of rank.
+After the contest with the prophets of Baal on Mount Carmel the people cry, “YHWH, he is the Elohim! YHWH, he is the Elohim!” ({% <libref book="1-kings-woh" chapter={18} verse={39}> %}1 Kings 18:39{% </libref> %}).{{ <cite id="6" text="[6]" title="Exodus 20:2; 1 Kings 18:39" /> }}
+Brown–Driver–Briggs glosses this use as “the (true) God”.{{ <cite id="a-hebrew-and-english-lexicon-of-the-old-testament" text="[1]" title="Brown–Driver–Briggs, entry Elohim, sense 3" /> }}
 
-The term *Elohim* appears approximately 2,600 times in the Hebrew Bible, making it the second most frequent designation for the divine after the Tetragrammaton *YHWH* (which appears approximately 6,800 times).{{ <footnote id="2" /> }} The two terms are distributed across the Hebrew Bible in patterns that have been studied since the eighteenth century.
+### Gods of other peoples
 
-In the Documentary Hypothesis developed by Wellhausen and refined across subsequent scholarship, the alternation between *YHWH* and *Elohim* is a principal marker for distinct compositional sources within the Pentateuch. The Yahwist source (J), conventionally dated to the 10th–9th century BCE, uses *YHWH* throughout and is associated with anthropomorphic narratives. The Elohist source (E), conventionally 9th–8th century BCE, uses *Elohim* until Exodus 3 (where *YHWH* is revealed to {% <wiki slug="moses"> %}Moses{% </wiki> %} for the first time on this source's account). The Priestly source (P), conventionally 6th–5th century BCE, uses *Elohim* in Genesis 1–11 and *YHWH* from Exodus 6. The Deuteronomist (D), 7th century BCE and after, uses *YHWH* throughout. The framework adopted by this corpus does not depend on any specific reconstruction of the textual sources; the historical referents preserved in the surviving text are what the framework reads, regardless of how those textual layers were assembled.
+The same word, with no change of form, names other gods.
+The first of the Ten Commandments reads, “You shall have no other elohim before my face” ({% <libref book="exodus-woh" chapter={20} verse={3}> %}Exodus 20:3{% </libref> %}), and Yahweh is called “God of gods” ({% <libref book="deuteronomy" chapter={10} verse={17}> %}Deuteronomy 10:17{% </libref> %}), in Hebrew *ʾĕlōhê hāʾĕlōhîm*.{{ <cite id="6" text="[6]" title="Exodus 20:3; Deuteronomy 10:17" /> }}
 
-Of particular significance is the alternation between Genesis 1 and Genesis 2. The first creation account (Genesis 1:1–2:3) names the agent as *Elohim* throughout, in the bare plural; the second creation account (Genesis 2:4–4:26) names the agent as *YHWH Elohim*, "Yahweh of the Elohim" or "Yahweh Elohim." The shift in nomenclature parallels the shift in narrative scope and detail. Source criticism reads this as evidence of distinct compositional sources; the framework adopted by this corpus reads the shift as marking a difference of operational scale (the Elohim collective at work in the cosmic-summary account of Genesis 1; one specific Eloha, Yahweh, leading the local {% <wiki slug="eden"> %}Eden{% </wiki> %} operation in Genesis 2). The two readings are not necessarily incompatible: a redactional joining of two source documents could itself reflect underlying operational realities that the source documents preserved at different scales.
+The plural form is also used of one foreign deity at a time.
+The Philistines of Ashdod speak of “Dagon our elohim” ({% <libref book="1-samuel-woh" chapter={5} verse={7}> %}1 Samuel 5:7{% </libref> %}), and Jephthah of “Chemosh thy god” ({% <libref book="judges" chapter={11} verse={24}> %}Judges 11:24{% </libref> %}).
+Biblical Hebrew uses no separate word for a goddess, so the same form serves for “Ashtoreth the goddess of the Sidonians” ({% <libref book="1-kings" chapter={11} verse={33}> %}1 Kings 11:33{% </libref> %}).{{ <cite id="a-hebrew-and-english-lexicon-of-the-old-testament" text="[1]" title="Brown–Driver–Briggs, entry Elohim, sense 2a" /> }}
+These cases matter for the grammar, because they show that the plural form for a single being is not peculiar to the God of Israel.
 
-A number of biblical passages are difficult to reconcile with a strict singular-deity reading of *Elohim*. {% <libref book="genesis-woh" chapter={1} verse={26}> %}Genesis 1:26{% </libref> %} ("Let *us* make man in *our* image, after *our* likeness") uses plural pronouns. {% <libref book="genesis-woh" chapter={3} verse={22}> %}Genesis 3:22{% </libref> %} ("the man is become as one of *us*") uses the same. {% <libref book="genesis-woh" chapter={11} verse={7}> %}Genesis 11:7{% </libref> %} ("let *us* go down, and there confound their language") at {% <wiki slug="babel"> %}Babel{% </wiki> %} similarly. {% <libref book="joshua" chapter={24} verse={14}> %}Joshua 24:14{% </libref> %}, where Joshua exhorts the Israelites to "put away the *elohim* whom your fathers served on the other side of the river and in Egypt, and serve *YHWH*," uses *elohim* in a way that cannot be a singular plural-of-majesty designating *YHWH* without rendering the passage incoherent. {% <libref book="psalms" chapter={82} verse={1}> %}Psalm 82:1{% </libref> %} describes *Elohim* as standing "in the assembly of *El*; in the midst of the *elohim* he judges," using the term in a way that requires multiple referents within the same verse.{{ <cite id="genesis" text="[1]" title="Plural-pronoun and divine-council passages: Genesis 1:26; 3:22; 11:7; Psalm 82:1" /> }} The traditional reading harmonizes these passages through theological devices (the divine council as servants of God, the *elohim* of Joshua 24 as foreign deities other than the true *Elohim*); the modern reinterpretive readings take the plurality the passages describe at face value.
+The word can also mean the images of gods.
+Laban asks Jacob, “why have you stolen my elohim?” ({% <libref book="genesis-woh" chapter={31} verse={30}> %}Genesis 31:30{% </libref> %}), and he means his household figures, the teraphim.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[2]" title="Van der Toorn, God (I)" /> }}
 
-### Form, agreement, and reference
+### The divine council
 
-Three questions are easily run together: what form the word has, how it behaves in a sentence, and what it refers to. On form, *ʾĕlōhîm* is always plural. On agreement, it varies. Where it names the God of Israel it normally takes singular verbs ({% <libref book="genesis-woh" chapter={1} verse={1}> %}Genesis 1:1{% </libref> %}, and most of the roughly 2,600 occurrences), but a minority of such passages put it with plural verbs or adjectives: "when the Elohim caused me to wander" ({% <libref book="genesis-woh" chapter={20} verse={13}> %}Genesis 20:13{% </libref> %}, plural *hitʿû*), "there the Elohim were revealed to him" ({% <libref book="genesis-woh" chapter={35} verse={7}> %}Genesis 35:7{% </libref> %}, plural *niglû*), "the living Elohim" ({% <libref book="deuteronomy" chapter={5} verse={26}> %}Deuteronomy 5:26{% </libref> %}, plural *ḥayyîm*), and "he is holy Elohim" ({% <libref book="joshua" chapter={24} verse={19}> %}Joshua 24:19{% </libref> %}, plural *qĕdōšîm*). On reference, the same word can name a single foreign deity — {% <libref book="1-kings" chapter={11} verse={5}> %}1 Kings 11:5{% </libref> %} calls Ashtoreth, one goddess, "the *elohim* of the Sidonians" — and can name a plurality, as in "other *elohim*" ({% <libref book="exodus" chapter={20} verse={3}> %}Exodus 20:3{% </libref> %}).{{ <footnote id="7" /> }}
+Several texts set the God of Israel among other beings who are also called elohim.
+The clearest is Psalm 82, quoted here from the American Standard Version of 1901:
 
-The singular agreement is the strongest argument for the traditional reading, and the plural form alone cannot overturn it. The Wheel of Heaven reading does not rest on the form alone. It rests on the passages in which the text itself speaks in the plural — the cohortatives and plural pronouns of Genesis 1:26, 3:22 and 11:7, the minority of plural verbs and adjectives above, and the council scenes of Psalm 82 — and on the Raëlian source material, which identifies the Elohim as a collective of physical beings. On that reading, singular agreement marks the speech of a single representative acting for the collective: in the Genesis 2 sense of *YHWH Elohim*, one Eloha of the Elohim.
+> “God standeth in the congregation of God; He judgeth among the gods.”
+> ({% <libref book="psalms" chapter={82} verse={1}> %}Psalm 82:1{% </libref> %})
 
-## Modern reinterpretations
+Both “God” at the start and “gods” at the end translate *ʾĕlōhîm*.
+The first has a singular verb.
+The second follows a preposition that means “in the midst of” and must be many.{{ <cite id="11" text="[11]" title="Heiser, Should the Plural Elohim of Psalm 82 Be Understood as Men or Divine Beings?" /> }}
+The speaker then condemns them:
 
-Several twentieth- and twenty-first-century authors have, on independent textual and comparative grounds, proposed readings of *Elohim* compatible with — though not always identical to — the corpus's adopted reading. The list below is partial; it identifies the principal figures whose work bears most directly on the question.
+> “I said, Ye are gods, And all of you sons of the Most High. Nevertheless ye shall die like men, And fall like one of the princes.”
+> ({% <libref book="psalms" chapter={82} verse={6}> %}Psalm 82:6–7{% </libref> %})
 
-### Jean Sendy (1968 onward)
+Three identifications have been defended.
+Many Jewish and Christian interpreters have taken these “gods” as human beings, whether judges and rulers or the people of Israel.
+Brown–Driver–Briggs still lists the psalm under the sense “rulers, judges”, while noting that others think of angels.{{ <cite id="a-hebrew-and-english-lexicon-of-the-old-testament" text="[1]" title="Brown–Driver–Briggs, entry Elohim, sense 1a" /> }}{{ <cite id="4" text="[4]" title="Jewish Encyclopedia, Names of God" /> }}
+Recent scholarship generally reads them as gods, the members of a heavenly assembly like the “assembly of the gods” (*pḫr ilm*) in the texts of Ugarit.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[2]" title="Parker, Sons of (the) God(s)" /> }}
+Michael S. Heiser (1963–2023), an American biblical scholar known for his work on the divine council, argued the point at length.
+One cannot stand in the midst of a single being, he wrote, and the sentence of verse 7 takes away an immortality that human judges never had.{{ <cite id="11" text="[11]" title="Heiser, Should the Plural Elohim of Psalm 82 Be Understood as Men or Divine Beings?" /> }}
 
-Jean Sendy (1910–1978) was a French author and translator whose books on biblical reinterpretation began with *La Lune, clé de la Bible* (1968) and *Ces dieux qui firent le ciel et la terre* (1969, translated as *Those Gods Who Made Heaven and Earth*). Sendy argued that the Hebrew Bible, read in its plain sense — as Heinrich Schliemann had read Homer — describes the arrival on Earth of physically embodied beings from elsewhere in the cosmos. He proposed translating *Elohim* as *the Celestials* or *those who came from the sky*, and used the term *Theosites* (inhabitants of *Theos*) for the same referent in his later *Les cahiers de cours de Moïse* (1974).
+The members of this company are also called “sons of God”, in Hebrew *bĕnê hāʾĕlōhîm*.
+They take human wives in {% <libref book="genesis-woh" chapter={6} verse={2}> %}Genesis 6:2{% </libref> %}, they present themselves before Yahweh in {% <libref book="job-woh" chapter={1} verse={6}> %}Job 1:6{% </libref> %}, and they were present at the creation, “when the morning stars sang together and all the sons of the Elohim shouted for joy” ({% <libref book="job-woh" chapter={38} verse={7}> %}Job 38:7{% </libref> %}).
+Simon B. Parker, a scholar of Ugaritic and biblical literature at Boston University, explains the phrase by a Semitic idiom in which a “son of” a class is a member of it.
+The expression then means “divine beings”, like *bn ilm* at Ugarit.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[2]" title="Parker, Sons of (the) God(s)" /> }}
+Ancient readers disagreed about Genesis 6.
+The Septuagint, 1 Enoch, Jubilees and most early church fathers understood angels, the {% <wiki slug="watchers"> %}Watchers{% </wiki> %} of later tradition.
+The Aramaic Targum of Onkelos and the rabbis understood the sons of princes.
+Later Christian writers, from Chrysostom and Augustine to Luther and Calvin, understood pious men.{{ <cite id="a-hebrew-and-english-lexicon-of-the-old-testament" text="[1]" title="Brown–Driver–Briggs, entry Elohim, sense 1c" /> }}
 
-Sendy's approach was philological and historiographic rather than revelatory.{{ <cite id="those-gods-who-made-heaven-and-earth" text="[2]" title="Sendy, *Ces dieux qui firent le ciel et la terre* (1969) / *Those Gods Who Made Heaven and Earth* (1972)" /> }} He reached the extraterrestrial-civilization reading from textual analysis alone, working with the Hebrew Bible as a historical document whose strangeness disappears when its claims about its own subject matter are taken seriously rather than allegorized. His work has been the principal scholarly antecedent of the corpus's adopted reading. The Italian scholar Stefano Bigliardi, in "A Gentleman's Joyous Esotericism: Jean Sendy's Reading of the Bible," has produced the most substantial academic engagement with Sendy's project.{{ <cite id="a-gentlemans-joyous-esotericism" text="[3]" title="Bigliardi, 'A Gentleman's Joyous Esotericism: Jean Sendy's Reading of the Bible,' *Journal of Religion in Europe*" /> }}
+A textual variant shows how such language could be removed.
+In {% <libref book="deuteronomy" chapter={32} verse={8}> %}Deuteronomy 32:8{% </libref> %} the {% <wiki slug="masoretic-text"> %}Masoretic Text{% </wiki> %} says that the Most High fixed the borders of the peoples “According to the number of the children of Israel”.
+The Septuagint has “angels of God”, and a manuscript among the {% <wiki slug="dead-sea-scrolls"> %}Dead Sea Scrolls{% </wiki> %}, 4QDeut-j, has “sons of Elohim”.{{ <cite id="deuteronomy-32-8-and-the-sons-of-god-bibliotheca-sacra-158-the-4qdeutj-evidence-" text="[12]" title="Heiser, Deuteronomy 32:8 and the Sons of God" /> }}{{ <cite id="septuagint-greek-translation-of-the-hebrew-bible" text="[15]" title="Septuagint, Deuteronomy 32:8" /> }}
+Heiser and Parker both take the reading of the scroll as the original one.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[2]" title="Parker, Sons of (the) God(s)" /> }}
+
+Elsewhere the reference is less clear.
+Psalm 8 says of the human being, “Yet you have made him a little less than Elohim” ({% <libref book="psalms-woh" chapter={8} verse={6}> %}Psalm 8:6{% </libref> %}, verse 5 in English Bibles).
+The Septuagint translated “angels” and the American Standard Version “God”, and Brown–Driver–Briggs proposes “divine ones”, a class that includes both.{{ <cite id="a-hebrew-and-english-lexicon-of-the-old-testament" text="[1]" title="Brown–Driver–Briggs, entry Elohim, sense 1b" /> }}{{ <cite id="septuagint-greek-translation-of-the-hebrew-bible" text="[15]" title="Septuagint, Psalm 8:6" /> }}
+
+### The dead
 
-### The Raëlian source material (1974 onward)
+When the medium of Endor raises the prophet Samuel for King Saul, she says, “I see a god coming up out of the earth” ({% <libref book="1-samuel" chapter={28} verse={13}> %}1 Samuel 28:13{% </libref> %}).
+The Hebrew is *ʾĕlōhîm* with a plural participle.
+Yet Saul asks, “What form is he of?”, and she describes one old man in a robe.{{ <cite id="6" text="[6]" title="1 Samuel 28:13–14" /> }}
+Van der Toorn calls this the one certain biblical case of the word for a spirit of the dead.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[2]" title="Van der Toorn, God (I)" /> }}
 
-{% <library book="the-book-which-tells-the-truth" chapter={1} verse={53}> %}
-We are men like you, and we live on a planet quite similar to Earth.
-{% </library> %}
+### Human beings
 
-The Raëlian source material consists principally of three texts authored by Claude Vorilhon (b. 1946) under the name Raël: *Le Livre qui dit la vérité* / *The Book Which Tells the Truth* (1974),{{ <cite id="the-book-which-tells-the-truth" text="[4]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — first contact at Clermont-Ferrand" /> }} *Les extraterrestres m'ont emmené sur leur planète* / *Extraterrestrials Took Me to Their Planet* (1976),{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[5]" title="Vorilhon (Raël), *Extraterrestrials Took Me to Their Planet* (1976) — the Périgord visit" /> }} and *Accueillir les extra-terrestres* / *Let's Welcome the Extraterrestrials* (1979),{{ <cite id="lets-welcome-the-extraterrestrials" text="[6]" title="Vorilhon (Raël), *Let's Welcome the Extraterrestrials* (1979) — the embassy project and the Aquarian transition" /> }} collected in subsequent editions as *Message from the Designers*. Vorilhon reports having received this material directly from a member of the Elohim civilization — Yahweh, the president of the Council of the Eternals — in a series of encounters beginning at Clermont-Ferrand on 13 December 1973 and continuing in the Périgord in October 1975. The texts are presented as Yahweh's first-person account of his civilization, of the historical events the Hebrew Bible preserves in compressed form, and of the relationship between the Elohim and Earth's humanity.
+In a few places the word is applied to a living person.
+Yahweh tells {% <wiki slug="moses"> %}Moses{% </wiki> %}, “See, I have made thee as God to Pharaoh” ({% <libref book="exodus" chapter={7} verse={1}> %}Exodus 7:1{% </libref> %}), and the Hebrew has no “as”.
+A royal wedding song seems to address the king himself: “Thy throne, O God, is for ever and ever” ({% <libref book="psalms" chapter={45} verse={6}> %}Psalm 45:6{% </libref> %}).{{ <cite id="6" text="[6]" title="Exodus 7:1; Psalm 45:6" /> }}
 
-The Raëlian source material is the principal textual basis for the corpus's adopted reading. Its convergence with Sendy's textual reconstruction — reached, in Sendy's case, through historical-critical analysis without revelatory contact — is one of the foundational observations of the corpus's framework. The two sources develop substantially the same picture of the Elohim from different methodological starting points.
+The laws of Exodus send a slave, or a disputed case, “unto God” ({% <libref book="exodus" chapter={21} verse={6}> %}Exodus 21:6{% </libref> %}; {% <libref book="exodus" chapter={22} verse={8}> %}22:8–9{% </libref> %}), once with a plural verb.
+Brown–Driver–Briggs lists these verses under the sense “rulers, judges”, following the Targum of Onkelos.
+In 21:6 the Septuagint wrote “the tribunal of God”, and the American Standard Version keeps “God”.
+Van der Toorn thinks instead of the ancestors of the family, whose place was at the door of the house.{{ <cite id="a-hebrew-and-english-lexicon-of-the-old-testament" text="[1]" title="Brown–Driver–Briggs, entry Elohim, sense 1a" /> }}{{ <cite id="septuagint-greek-translation-of-the-hebrew-bible" text="[15]" title="Septuagint, Exodus 21:6" /> }}{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[2]" title="Van der Toorn, God (I)" /> }}
 
-### Mauro Biglino (2010 onward)
+### Plural speech
 
-Mauro Biglino (b. 1950) is an Italian translator who worked for over a decade on Hebrew and Greek biblical texts for Edizioni San Paolo, a Catholic publishing house associated with the Vatican. His books, beginning with *Il Libro che cambierà per sempre le nostre idee sulla Bibbia* (2010, *The Book That Will Forever Change Our Ideas About the Bible*){{ <cite id="the-bible-is-not-a-sacred-book" text="[7]" title="Biglino, strict-literal Hebrew Bible series (2010 onward) — *Elohim* as plurality of physical beings" /> }} and continuing through *La Bibbia non parla di Dio* (2015) and *The Naked Bible* (2022, with Giorgio Cattaneo),{{ <cite id="the-naked-bible" text="[8]" title="Biglino & Cattaneo, *The Naked Bible* (2022) — strict-literal Hebrew Bible survey" /> }} argue from a strict literal translation of the Hebrew that *Elohim* designates a plurality of physical beings — *the lords from above* — whose works are described in concrete, non-metaphorical terms in the Hebrew text.
+Three times in Genesis, and once in Isaiah, the God of Israel speaks in the first person plural.
 
-Biglino's reading is independent of both Sendy and the Raëlian source material. He reaches substantially the same conclusion through philological analysis of the Hebrew alone, without recourse to revelatory testimony. His argument relies on the strict-literal-translation method: passages that the traditional theological reading harmonizes through metaphorical or allegorical interpretation are, on Biglino's reading, to be translated word-for-word from the Hebrew, and the resulting concrete text is what the original audience would have understood.
+> “And the Elohim said, ‘Let us make humankind in our image, according to our likeness …’”
+> ({% <libref book="genesis-woh" chapter={1} verse={26}> %}Genesis 1:26{% </libref> %})
 
-### Paul Anthony Wallis (2020 onward)
+In the Hebrew the verb “said” is singular, “let us make” and both possessives are plural, and the next verse returns to the singular with “in his image”.
+After the first couple has eaten from the tree, the speaker says, “Behold, the human has become like one of us, knowing good and bad” ({% <libref book="genesis-woh" chapter={3} verse={22}> %}Genesis 3:22{% </libref> %}).
+At the tower of Babel the words are “Come, let us go down and confuse their tongue there” ({% <libref book="genesis-woh" chapter={11} verse={7}> %}Genesis 11:7{% </libref> %}).{{ <cite id="genesis" text="[5]" title="Genesis 1:26–27; 3:22; 11:7" /> }}
+In Isaiah's vision of the heavenly throne room a voice asks, “Whom shall I send, and who will go for us?” ({% <libref book="isaiah" chapter={6} verse={8}> %}Isaiah 6:8{% </libref> %}).{{ <cite id="6" text="[6]" title="Isaiah 6:8" /> }}
 
-Paul Anthony Wallis is an Australian biblical scholar and former Anglican archdeacon whose books beginning with *Escaping from Eden* (2020){{ <cite id="escaping-from-eden" text="[9]" title="Wallis, *Escaping from Eden* (2020) — comparative reading of the Hebrew Bible's *Elohim* as the Sumerian Sky People" /> }} and continuing through *The Scars of Eden* (2021), *Echoes of Eden* (2021), and *The Eden Conspiracy* (2024) propose translating *Elohim* as *the Powerful Ones*, taking the plural as literal. Wallis's distinctive contribution is the comparative argument that the Powerful Ones of the Hebrew Bible are the same referent as the *Sky People* of the Sumerian cuneiform tradition — the figures known in Akkadian as the Anunnaki. He points to passages such as {% <libref book="joshua" chapter={24} verse={14}> %}Joshua 24:14{% </libref> %}, where Joshua exhorts the Israelites to abandon the *elohim* their ancestors served beyond the river, as cases where the term cannot be a singular plural-of-majesty without the passage becoming incoherent.
+Gesenius's grammar reviews the explanations in a note.
+It calls the explanation as a royal “we” incorrect, and adds that the plural as a form of respectful address “is quite foreign to Hebrew”.
+It allows that the plural may include the attendant angels, as it certainly does in Isaiah, or may express the fullness of power in the word Elohim.
+Its own preference is a plural of self-deliberation, in which the speaker takes counsel with himself.{{ <cite id="3" text="[3]" title="Gesenius' Hebrew Grammar §124g, note" /> }}
+Julius Wellhausen (1844–1918), the German scholar who gave the source criticism of the Pentateuch its classic form, thought that the sons of God were perhaps the ones addressed in Genesis 3:22 and 11:7.{{ <cite id="wellhausen-prolegomena" text="[13]" title="Wellhausen, Prolegomena, chapter VIII" /> }}
+Many later scholars see the divine council in these verses.
+Simon B. Parker, for example, takes “one of us” in Genesis 3:22 to mean any member of the group of divine beings, and reads 1:26 to say that human beings “are modelled on the divine beings”.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[2]" title="Parker, Sons of (the) God(s), DDD, p. 797" /> }}
 
-The convergence of these three reinterpretive positions — Sendy's philological-historiographic, Biglino's strict-translational, Wallis's comparative-cuneiform — is itself a datum for the corpus's adopted reading. Three modern researchers, working from different methods and largely independently of one another, have reached substantially the same reading of the term that the Raëlian source material reports as the original meaning.
+## Explanations of the plural
 
-### Earlier ancient-astronaut literature
+### Plural of majesty or abstraction
 
-The broader ancient-astronaut interpretive tradition preceding and surrounding these specific scholars includes Erich von Däniken's *Chariots of the Gods?* (1968), Zecharia Sitchin's *Earth Chronicles* series beginning with *The 12th Planet* (1976), and a substantial popular literature in their wake. The corpus's adopted reading shares the general direction of this literature — the identification of biblical and Mesopotamian "gods" with extraterrestrial visitors — but is critical of several of its specific claims. Sitchin's identification of the Anunnaki with a hypothetical planet *Nibiru* on a 3,600-year orbit, his particular chronology, and his identification of all ancient pantheons with the same set of Sumerian deities are not accepted by the corpus, which treats the relationship between the biblical Elohim and the various ancient pantheons as a matter for case-by-case comparative analysis rather than blanket equivalence.
+Jewish grammarians called forms of this kind a “plural of powers”, and later grammars speak of a plural of excellence or of majesty.
+Gesenius's grammar classes Elohim with other Hebrew plurals that denote one person or thing: *ʾădōnîm*, “lord”, used of a single master; *bĕʿālîm*, “owner”; *qĕdōšîm*, “the Most Holy”; and *tĕrāpîm*, a household image.
+It calls the plural of majesty “a variety of the abstract plural”, so that Elohim comes close to “Godhead”, and it distinguishes this from the numerical plural “gods”.{{ <cite id="3" text="[3]" title="Gesenius' Hebrew Grammar §124g–i" /> }}
 
-## The civilization
+The same paragraph judges it “at least highly improbable” that the form is “merely a remnant of earlier polytheistic views”, and adds that this would leave the parallel plurals unexplained.{{ <cite id="3" text="[3]" title="Gesenius' Hebrew Grammar §124g" /> }}
+The *Jewish Encyclopedia* agrees, and compares Ethiopic, where *Amlak*, literally “lords”, is the common name for God.{{ <cite id="4" text="[4]" title="Jewish Encyclopedia, Names of God" /> }}
 
-On the reading developed in the Raëlian source material and adopted by the corpus, **Elohim** names a specific extraterrestrial civilization with a recorded history, a home world, a population, a governance structure, a technological capability, and a continuing relationship with Earth. The features below are drawn from the source material, supplemented in some cases by the corpus's broader synthesis.
+### West Semitic usage
 
-### The home world
+Evidence from outside the Bible has since supported the grammatical account.
+The Amarna letters are diplomatic correspondence of the fourteenth century BCE, most of it written in Akkadian by the rulers of Canaanite cities to the Egyptian court.
+In them, van der Toorn observes, the vassals repeatedly address the pharaoh with a plural that is literally “my gods”, “but plainly referring to one person only”.
+They use the same plural, with a singular verb, for a personal god, and “this phenomenon parallels the Hebrew use” of Elohim.
+He adds a caution: in the peripheral Akkadian of these letters the plural sign is sometimes only a marker that a word-sign is being used.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[2]" title="Van der Toorn, God (I)" /> }}
 
-The Elohim home world is a single planet supporting a single civilization, located outside the solar system at an interstellar distance the source material does not specify with precision. The planet's geography, ecology, and physical character are not reconstructible in detail from the available material. The civilization is described as a unitary planetary culture rather than as a federation of competing civilizations, with the institutional infrastructure that any planetary-scale operation would require.
+Joel S. Burnett, an American biblical scholar, gathered this material in *A Reassessment of Biblical Elohim* (2001), a book-length study of the word.{{ <cite id="7" text="[7]" title="Burnett, A Reassessment of Biblical Elohim" /> }}
+According to the review by John Barclay Burns of George Mason University, Burnett concludes that the Canaanite plural had a singular meaning that “corresponds exactly to the use of elohim in the Hebrew Bible”.
+It spread from the coastal plain inland, and it worked as an abstract plural, “deity” as opposed to a particular god.
+Later parallels come from Phoenician, Aramaic and Assyrian texts.{{ <cite id="8" text="[8]" title="Burns, review of Burnett" /> }}
 
-The planet is organized into seven provinces, each with its own representation in the deliberative bodies of the civilization. On the corpus's inference, the seven-province structure of the home world (TBWTT-7:19) carried over into the original Earth creation project: each province contributed a creator team, and each team produced one of the regional human lineages of the antediluvian supercontinent. The source itself ties each human race to a team of creators but gives no count of teams (TBWTT-2:25). The geographic distribution of the Earth teams (treated more fully in the [Antediluvian](../antediluvian/) entry) reflects, on this reading, the political organization of the home civilization that staffed the project.
+Burnett also proposes that in the old formula of the northern kingdom, in which Elohim brought Israel out of Egypt, the plural may designate Yahweh together with his divine company.
+Burns finds this the one new idea in a book that otherwise “treads well-trodden scholarly highways”.
+He faults the book for circular argument and for taking the biblical account of the early monarchy at face value.{{ <cite id="8" text="[8]" title="Burns, review of Burnett" /> }}
 
-### Population and demographics
+### History of religion
 
-The Raëlian source material gives the Elohim population as approximately seven billion individuals at the time of the 1973 contact. The figure is striking for its similarity to contemporary Earth population (approximately 4 billion in 1973 when Vorilhon received the figure; approximately 8 billion as of 2024).{{ <footnote id="4" /> }} The population is reported as held constant through reproductive policies — specifically, a strict two-child policy that the source material describes Yahweh recommending to humanity as well, on the same population-management grounds. The seven-billion figure is a source-internal claim and is not independently verifiable; the corpus treats it as the source's own statement.
+A separate question is where the plural beings of the text come from.
+Mark S. Smith, an American scholar of the Hebrew Bible and of the Ugaritic texts, argues in *The Early History of God* that “The original god of Israel was El”, as the name Israel itself suggests.
+Yahweh, in his account, was at first a distinct god, and early Israel worshipped El, Baal and perhaps Asherah beside him.
+Smith calls the next step convergence: El and Yahweh were identified, and features of the other deities were absorbed into the figure of Yahweh.
+Deuteronomy 32:8–9, in its older wording, still “casts Yahweh in the role of one of the sons of El”.{{ <cite id="the-early-history-of-god" text="[9]" title="Smith, The Early History of God, chapter 1" /> }}
+On this view the sons of God and the council of Psalm 82 are remains of an older pantheon, whatever the grammatical explanation of the form Elohim.
 
-### Biology and physiology
+Heiser accepted the council and denied that it conflicts with Israel's belief in one supreme God.
+For him elohim is “a ‘place of residence’ term”.
+It names any inhabitant of the unseen world, whether Yahweh, the gods of the nations, demons or the dead, and it says nothing about their rank.
+He summed up the Israelite view in the formula that Yahweh is an elohim, but no other elohim is Yahweh.{{ <cite id="11" text="[11]" title="Heiser, Should the Plural Elohim of Psalm 82 Be Understood as Men or Divine Beings?" /> }}
 
-The Elohim are described as biologically very similar to humans. They have male and female individuals, have children in the ordinary biological sense, and live in family arrangements analogous to human families. Their natural lifespan, without the continuity technology described below, is approximately 700 to 1,200 years — ten times the ordinary human lifespan, with the difference attributed in the source material to a "small surgical intervention" not specified in detail.{{ <footnote id="3" /> }} The biological similarity is sufficient to permit fertile reproduction between Elohim and human individuals, a feature that bears directly on several specific episodes of the Hebrew Bible (the *benei ha-Elohim* / human-women unions of Genesis 6 producing the *Nephilim*; the alliance-Mary insemination producing {% <wiki slug="jesus"> %}Jesus{% </wiki> %}; the alliance-Vorilhon's-mother insemination producing Raël).
+Several points remain open: the root of the word, whether its plural was ever a plural of number, the identity of the gods of Psalm 82 and the addressee of “Let us make”.
 
-### Technology and capabilities
+## In source criticism
 
-The civilization's principal scientific capability is **biological synthesis**: the capacity to design organisms at the genetic level, assemble them in laboratory conditions, and release them into appropriate environments where they reproduce and propagate naturally. This is the capability behind the Earth project as a whole — the entire phylogenetic spread of terrestrial flora and fauna, including humanity, is on the source's account the product of this technology. Modern Earth biology is now beginning to develop comparable capabilities at vastly smaller scale; the Elohim version, on the source's account, operates at species- and ecosystem-scale.
+The divine names are unevenly spread.
+In Genesis some passages say Elohim throughout and others say Yahweh.
+The French physician Jean Astruc (1684–1766) used the difference to separate sources in Genesis, and the work that followed led to the documentary hypothesis.
+Wellhausen's *Prolegomena* of 1878 describes the outcome.{{ <cite id="wellhausen-prolegomena" text="[13]" title="Wellhausen, Prolegomena, Introduction" /> }}
+The source first called the Elohistic document, because it uses Elohim until the name Yahweh is revealed to Moses in {% <libref book="exodus" chapter={6} verse={3}> %}Exodus 6:3{% </libref> %}, is the one now called the Priestly source.
+Hermann Hupfeld then identified a second narrative source that also prefers Elohim, and this one kept the name Elohist, or E.
+Wellhausen held that E survives only in extracts worked into the Yahwist narrative.{{ <cite id="wellhausen-prolegomena" text="[13]" title="Wellhausen, Prolegomena, Introduction" /> }}
+Gesenius's grammar assigns the plural verbs of Genesis 20:13 and 35:7 to this source.{{ <cite id="3" text="[3]" title="Gesenius' Hebrew Grammar §145i" /> }}
 
-The civilization has also achieved **practical immortality** through a cell-transfer continuity technology — the source material's "tree of life" or "scientific secret of eternity." The technique involves preserving a cellular sample from an individual at the period of full development; at the natural end of the individual's body, generating a new body from the cellular material through cloning; and transferring the original individual's memory and personality into the new body. The result is the indefinite continuation of personal identity across successive bodies. Yahweh, the first individual on whom the technique was successfully applied some twenty-five thousand years ago, has lived continuously across twenty-five bodies on this account and remains the president of the Council of the Eternals. The technology is granted to a limited population: approximately 700 Elohim members of the Council, plus approximately 8,400 figures from Earth (prophets, scientists, artists, and others) whose lives or work the Council judged worthy of continuation.
+Whether E was ever a separate document has been doubted since the 1930s.
+Koog P. Hong, a scholar of the Hebrew Bible, described Pentateuchal criticism in 2013 as divided between a source model and a “block” model, proposed by Rolf Rendtorff and developed by Erhard Blum, which follows the growth of smaller units of tradition.{{ <cite id="14" text="[14]" title="Hong, Abraham, Genesis 20–22, and the Northern Elohist" /> }}
+Burnett argues that an extensive E narrative did exist and came from prophetic circles of the northern kingdom.{{ <cite id="8" text="[8]" title="Burns, review of Burnett" /> }}
 
-The civilization's transportation technology includes **interstellar travel**. The source material describes the journey from the home world to Earth as taking approximately two months in the civilization's current craft. The propulsion mechanism is described in terms the corpus treats with substantial epistemic caution; the physics involved falls outside what contemporary terrestrial physics can verify, and the source's description is suggestive rather than technically precise. The civilization maintains a regular communications and transport infrastructure between the home world and Earth across the duration of the Earth project; an alliance vessel is currently stationed near Earth, carrying seven provincial representatives plus two crew, providing the operational platform from which contact and supervision are conducted.
+A similar pattern appears in the Psalter.
+In Psalms 42–83 Elohim is far more frequent than Yahweh, probably because an editor replaced the name.
+Psalm 14 and Psalm 53 are the same poem: one says “Jehovah looked down from heaven upon the children of men” ({% <libref book="psalms" chapter={14} verse={2}> %}Psalm 14:2{% </libref> %}) and the other “God looked down from heaven upon the children of men” ({% <libref book="psalms" chapter={53} verse={2}> %}Psalm 53:2{% </libref> %}).{{ <cite id="4" text="[4]" title="Jewish Encyclopedia, Names of God" /> }}{{ <cite id="6" text="[6]" title="Psalms 14:2; 53:2" /> }}
 
-### Governance
+## Reception
 
-The Elohim civilization is governed through the **Council of the Eternals**, a deliberative body that constitutes the political authority of the civilization on its home world. The Council is composed of approximately 700 Elohim members at the time of the 1973 contact, drawn from those individuals who have undergone the cell-transfer continuity technology. Its function is not merely scientific but political: it is the body that makes major decisions binding on the institutional actors within the civilization, including the scientific institutions whose work the Council oversees.
+### Greek and English Bibles
 
-The political character of a body composed entirely of practical immortals is, on the corpus's reading, fundamentally different from any short-term political institution on Earth. Decisions are made by individuals who have been politically active for centuries or millennia, who have personal memory of the developmental periods that have shaped the civilization's current condition, who have direct continuity with the events that produced the institutions they are deliberating within. The deliberations have a different temporal weight than any contemporary terrestrial political deliberation. A decision to invest in a multi-millennial project — the Earth project itself, or the various policy responses to its developments across 22,000 years — is feasible for a body whose members will personally remain to see it through.
+The Septuagint, the Greek translation begun in the third century BCE, renders Elohim by the singular *ho theos*, “God”, where the God of Israel is meant, beginning with Genesis 1:1.
+It uses the plural *theoi* for other gods, as in Psalm 82:1.
+In several places where the Hebrew sets other elohim beside God the translators wrote “angels”: Psalm 8:6, Psalm 97:7, Psalm 138:1 and Deuteronomy 32:8.{{ <cite id="septuagint-greek-translation-of-the-hebrew-bible" text="[15]" title="Septuagint, Genesis 1:1; Psalms 8, 82, 97, 138" /> }}
 
-The Council also governs the cell-transfer process itself: at the natural end of each Elohim's life, the Council deliberates whether the individual should be granted continuity, with the criteria including contributions to the civilization's scientific, cultural, and political life. A "grand council of the eternals," in the source material's phrase, assembles to make this determination — the corpus's reading identifies this as the operational referent behind the biblical *yom ha-din*, the Day of Judgment, in its Aquarian-age application.
+The New Testament quotes the Greek.
+The Letter to the Hebrews cites Psalm 8 as “Thou madest him a little lower than the angels” ({% <libref book="hebrews" chapter={2} verse={7}> %}Hebrews 2:7{% </libref> %}).
+In the Gospel of John, {% <wiki slug="jesus"> %}Jesus{% </wiki> %} answers a charge of blasphemy with Psalm 82: “Is it not written in your law, I said, ye are gods?” ({% <libref book="john" chapter={10} verse={34}> %}John 10:34{% </libref> %}).{{ <cite id="6" text="[6]" title="Hebrews 2:7; John 10:34" /> }}
+English Bibles follow the same practice with “God” and “gods”.
+The capital letter is the translators' choice, since Hebrew script has no capitals.
 
-## Internal political structure
+### Judaism
 
-The Elohim civilization is internally differentiated. It is not a monoculture; it contains political factions with sharply different positions on the major policy questions the civilization has faced, particularly concerning the Earth creation project and its consequences. Three factional positions are load-bearing for the corpus's reading of the post-creation history.
+Rabbinic law counts Elohim among the seven divine names that a scribe may not erase, although Rabbi Ishmael held that it is a common noun.
+Jewish tradition also links Elohim with *din*, fixed law, and the name YHWH with *raḥamim*, mercy.{{ <cite id="4" text="[4]" title="Jewish Encyclopedia, Names of God" /> }}
 
-**The moderate position**, led by Yahweh in his capacity as Council president, has been the dominant Council position across most of the post-creation period. It holds that the Earth creation project was justified, that the resulting human civilization should be preserved, and that humanity should be permitted to develop scientifically toward eventual recognition of its origins — but with appropriate safeguards. The policies of cultivation, prophetic mission, and gradual disclosure across the post-creation history are the moderate position's operational expressions.
+The plural of Genesis 1:26 was discussed early.
+In Genesis Rabbah, a rabbinic commentary of late antiquity, God consults the angels before making the human being, and Moses, writing the verse down, objects that it will give heretics an opening.
+Rabbi Simlai answers that the verbs of creation are singular, and that “everywhere you find a basis for a claim of the heretics, you find a refutation alongside it”.{{ <cite id="16" text="[16]" title="Genesis Rabbah 8:8–9" /> }}
+Rashi (Rabbi Solomon ben Isaac, 1040–1105), the most widely read Jewish commentator, repeats the point.
+God took counsel with his court to teach humility, and the singular verb of the next verse answers those who would infer several creators.{{ <cite id="17" text="[17]" title="Rashi on Genesis 1:26" /> }}
 
-**The abolitionist position**, led by **Satan**, holds that the creation of beings in the Elohim's own image was a mistake from the beginning. Satan's argument has been consistent across the entire history: synthetic creations capable of equaling or surpassing their makers are fundamentally dangerous, and no protocol can be trusted to contain the risk. He was the leader of the home-world political faction that originally forced the shutdown of the biological-synthesis program on the home planet itself, after an early laboratory accident produced fatalities; the relocation of the program to Earth was a political compromise to permit the work to continue at sufficient distance to limit the home-world risk. Satan has remained the principal opposition figure across the entire subsequent history, with his position becoming operationally critical at moments of crisis (the Eden disclosure, the antediluvian advancement, the close of Aries) when the question of whether the creation should be destroyed has reached the Council. The Hebrew word *satan* means *adversary* or *prosecutor*; the corpus's reading aligns with the older Hebrew sense in which Satan is the political opposition's leader, not a metaphysical figure of cosmic evil.
+### Christianity
 
-**The full-disclosure position**, led by **Lucifer**, emerged within the Israel team during the Eden period and persists thereafter as an exiled faction on Earth until its pardon after Babel. Lucifer's position rejected the moderate-position policy of containing the humans in scientific ignorance; he and his faction held that the humans should be told who their creators were, taught what their creators knew, and permitted to develop with full information. The Genesis 3 disclosure was the operational expression of this position. The resulting political settlement — the exile of the Lucifer faction to Earth, the withdrawal of most of the Israel team to the home world, the establishment of the post-Eden mediated-contact pattern — is the framework's reading of how the Council resolved the Eden crisis.
+Christian writers read the same plural as evidence of more than one divine person.
+Justin Martyr, a Greek-speaking apologist of the second century, rejects in his *Dialogue with Trypho* the explanations that God spoke to himself, to the elements or to angels.
+From the words “as one of us” in Genesis 3:22 he argues that God “conversed with some one who was numerically distinct from Himself”, namely the Son, whom he identifies with Wisdom.{{ <cite id="18" text="[18]" title="Justin Martyr, Dialogue with Trypho 62" /> }}
 
-The relations among these three positions across the post-creation history have been complex. Satan and Lucifer are sometimes politically aligned in their joint opposition to the Yahweh-led moderate consensus, but their positions are opposite: Satan wants the humans destroyed; Lucifer wants the humans fully empowered. Yahweh is the moderate caught between them, and most of the Council's major decisions across the post-creation history have been variations on the moderate-position theme of preservation-with-containment. The four-figure political taxonomy (Yahweh / Lucifer / Serpent / Satan, with the Serpent being the Lucifer faction in its specific Eden-disclosure role) is treated more fully in the dedicated entries on each figure.
+### Latter-day Saints
 
-The conflation of Lucifer and Satan that became standard in medieval Christian theology — both treated as names for a single fallen-angel figure of cosmic evil — is, on the corpus's reading, one of the most consequential confusions in the history of religious interpretation. The Hebrew Bible itself does not equate the two figures; the conflation is a development of the late patristic and medieval Latin tradition.{{ <footnote id="6" /> }} Satan and Lucifer, on the corpus's reading, have opposite political positions, and treating them as identical obscures the actual structure of the events the Hebrew Bible describes.
+The Book of Abraham, published by {% <wiki slug="joseph-smith"> %}Joseph Smith{% </wiki> %} in 1842, retells Genesis 1 with a plural subject: “they, that is the Gods, organized and formed the heavens and the earth” ({% <libref book="book-of-abraham" chapter={4} verse={1}> %}Abraham 4:1{% </libref> %}).{{ <cite id="book-of-abraham" text="[19]" title="Book of Abraham 4:1" /> }}
+A statement of the leadership of the Church of Jesus Christ of Latter-day Saints in 1916 set out its usage: Elohim is the name of God the Father, and Jehovah is the name of Jesus Christ.{{ <cite id="20" text="[20]" title="The Father and the Son, 1916" /> }}
 
-## History
+### Ancient astronaut writers
 
-The Elohim civilization has a recorded history of at least twenty-five thousand years on the corpus's reading — the figure derived from Yahweh's stated age and the timeline of the immortality technology, with Yahweh having been the first beneficiary of the technique twenty-five millennia before the present. The civilization's history before this period is not specified in the available source material; what is recorded is the period from the immortality breakthrough through the present, with the major developments organized around the Earth creation project that has occupied much of the civilization's institutional attention across the most recent twenty-two millennia.
+Some writers outside biblical scholarship have insisted that Elohim be translated as a true plural.
+In the eighteenth century Voltaire wrote that every educated person knew the first verse of Genesis to say that “the gods made” heaven and earth, and he traced the wording to a Phoenician belief in lesser gods who put chaos in order.{{ <cite id="21" text="[21]" title="Voltaire, Dictionnaire philosophique, Genèse" /> }}
 
-### Origins and early scientific development
+In the 1960s the French author {% <wiki slug="jean-sendy"> %}Jean Sendy{% </wiki> %} (1910–1978) turned the plural into visitors from space.
+Stefano Bigliardi, a scholar of religion and science at Al Akhawayn University in Morocco, reports that Sendy dedicated a book of 1969 to Voltaire for this reason.
+Sendy read Genesis as the record of astronauts whom he called “Theosites”, and he used Elohim for one faction among them.
+The Italian essayist {% <wiki slug="mauro-biglino"> %}Mauro Biglino{% </wiki> %} offers a related reading.{{ <cite id="a-gentlemans-joyous-esotericism" text="[22]" title="Bigliardi, A Gentleman's Joyous Esotericism" /> }}
+These readings form one strand of the {% <wiki slug="ancient-astronaut-hypothesis"> %}ancient astronaut hypothesis{% </wiki> %}.
 
-The origins of the Elohim civilization itself are not described in detail in the source material. What the source material does establish is that the civilization, by the time of the events it begins to narrate, had reached a level of technological and scientific development comparable to what present-day Earth humanity is approaching. Yahweh's own characterization to Vorilhon — "a very long time ago on our distant planet, we had reached a level of technical and scientific knowledge, comparable to that which you will soon reach" — frames the analogy structurally rather than rhetorically: the Elohim, before they were what the corpus now calls the Elohim, were a civilization in the position our own civilization is now in. The biological-synthesis program that would eventually become the Earth project was developed during this period, on the home planet itself, with the early laboratory work producing the increasingly sophisticated organisms that the source material describes as preceding the Earth relocation.
+Hebrew scholars do not accept the argument from the form of the word.
+Heiser, answering {% <wiki slug="zecharia-sitchin"> %}Zecharia Sitchin{% </wiki> %}, pointed out that grammar and context decide the number, that plural verbs with Elohim are few, and that the Amarna plural for one person is a close parallel.
+He held that wherever Elohim has a plural predicate, something else in the context shows that the one God of Israel is meant, except where a non-Israelite is speaking.{{ <cite id="23" text="[23]" title="Heiser, Zecharia Sitchin's Errors on Elohim" /> }}
+In a journal article of 2010 he allowed that several of these passages may hint at the divine council, but concluded that “the evidence does not compel this conclusion”.{{ <cite id="28" text="[28]" title="Heiser 2010, The Bible Translator 61, p. 136" /> }}
 
-### The home-world crisis and the Earth relocation
+### Raëlism
 
-Sometime during the early development of the biological-synthesis program — the source material does not specify a precise date but the events are placed prior to the Earth project's initiation — a laboratory accident on the home world produced fatalities. The accident strengthened the political position of the abolitionist faction, led by Satan, who argued that the synthetic-creation program was fundamentally dangerous and should be terminated. The political crisis that followed produced a compromise: the home-world program would be shut down, but the scientists would be permitted to continue their work at sufficient distance from the home world to limit the risk to the home civilization itself. The chosen relocation site was Earth — a planet within reachable interstellar distance whose conditions were suitable for the work.
+{% <wiki slug="rael"> %}Raël{% </wiki> %}, the French founder of {% <wiki slug="raelism"> %}Raëlism{% </wiki> %}, published three books from 1974 in which Elohim is the name of a people.{{ <cite id="a-gentlemans-joyous-esotericism" text="[22]" title="Bigliardi, A Gentleman's Joyous Esotericism" /> }}
+The first book is presented as dictated in 1973 by a visitor who says, “We are men like you” ({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={53}> %}*The Book Which Tells the Truth* 1:53{% </libref> %}).
+He puts his {% <wiki slug="elohim-home-planet"> %}planet{% </wiki> %} almost a light-year away ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={52}> %}5:52{% </libref> %}) and its science 25,000 years ahead of Earth's ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={21}> %}7:21{% </libref> %}).
+Its scientists, he says, made plants on Earth in a “gigantic laboratory” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={16}> %}2:16{% </libref> %}), then animals and finally “a man like ourselves, artificially” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={25}> %}2:25{% </libref> %}).
+He glosses Elohim as “those who came from the sky” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={5}> %}2:5{% </libref> %}) and presents this as the literal meaning of the Hebrew ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={251}> %}3:251{% </libref> %}), a derivation that Hebrew scholars do not propose.
+He also calls it “the plural of Eloha” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={21}> %}5:21{% </libref> %}), and says that his people call themselves simply men ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={33}> %}7:33{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[24]" title="The Book Which Tells the Truth 1:53; 2:5; 2:16–25; 3:251; 5:21; 5:52; 7:21; 7:33" /> }}{{ <cite id="4" text="[4]" title="Jewish Encyclopedia, Names of God" /> }}
 
-The Earth relocation was therefore not, on the source material's account, the Elohim's preferred method of conducting the biological-synthesis program. It was the political compromise that permitted the program to continue at all in the face of strong abolitionist opposition. The creator teams that would conduct the Earth work were, on the corpus's inference, drawn from the seven home-world provinces, and the work was undertaken with the home-world Council's authorization but under continuing surveillance by the abolitionist political faction whose suspicions the original accident had confirmed.
+In the same book a {% <wiki slug="council-of-eternals"> %}council of the eternals{% </wiki> %} decides which of the dead live again ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={31}> %}7:31{% </libref> %}); its president says that he directed the creation of life on Earth ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={56}> %}7:56{% </libref> %}).
+Creators who wanted to teach the first humans the truth were condemned “to live on Earth in exile” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={39}> %}2:39{% </libref> %}) and later forgiven ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={78}> %}2:78{% </libref> %}).
+The biblical {% <wiki slug="prophet"> %}prophets{% </wiki> %} are called the creators' “ambassadors” ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={113}> %}3:113{% </libref> %}).
+The Elohim say that they too were created “by other men who have today disappeared” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={58}> %}5:58{% </libref> %}) and that the {% <wiki slug="cosmic-chain"> %}succession of creators{% </wiki> %} continues ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={279}> %}3:279{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[24]" title="The Book Which Tells the Truth 2:39; 2:78; 3:113; 3:279; 5:58; 7:31; 7:56" /> }}
+The words of the Elohim reported in the second book (1975) name the president as Yahweh ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={50}> %}*Extraterrestrials Took Me to Their Planet* 2:50{% </libref> %}) and Raël as “the last of the prophets” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={121}> %}2:121{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[25]" title="Extraterrestrials Took Me to Their Planet 2:50; 2:121" /> }}
+Raël's own account of further revelations in the third book (1979) names the exiles' leader as {% <wiki slug="lucifer"> %}Lucifer{% </wiki> %} ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={22}> %}*Let's Welcome the Extraterrestrials* 2:22{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[26]" title="Let's Welcome the Extraterrestrials 2:21–24" /> }}
+A message of Yahweh in the same book speaks of “the creation of the first men in the original laboratories” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={208}> %}2:208{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[26]" title="Let's Welcome the Extraterrestrials 2:208" /> }}
 
-### The Earth creation project: Capricorn through Leo
+The first book asks Raël to build a residence on neutral ground as an {% <wiki slug="embassy"> %}embassy{% </wiki> %} ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={22}> %}6:22{% </libref> %}), which the second asks for near Jerusalem ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={122}> %}2:122{% </libref> %}).
+The {% <wiki slug="great-return"> %}return{% </wiki> %} is conditional: “If a large enough number follow you, we will return openly” ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={20}> %}6:20{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[24]" title="The Book Which Tells the Truth 6:20–22" /> }}{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[25]" title="Extraterrestrials Took Me to Their Planet 2:122" /> }}
+Susan J. Palmer, a sociologist of religion then at Dawson College in Montreal, places the teaching in the “ancient astronaut” school of Bible exegesis and calls its Elohim “pragmatic, atheistic superscientists”.{{ <cite id="aliens-adored" text="[27]" title="Palmer, Aliens Adored, pp. 23, 100" /> }}
+She names Sendy's *La lune, clé de la Bible* (1968), which had already read Elohim as the plural of Eloha and as visitors from the sky, as “perhaps the seminal influence”.{{ <cite id="aliens-adored" text="[27]" title="Palmer, Aliens Adored, p. 28" /> }}
+Critics have accused Raël of plagiarism; Bigliardi calls the resemblance striking and leaves the charge open.{{ <cite id="a-gentlemans-joyous-esotericism" text="[22]" title="Bigliardi, A Gentleman's Joyous Esotericism" /> }}
 
-The Earth project began in the Age of Capricorn (c. 21,810 BCE on the corpus's chronology) and proceeded across the subsequent six precessional ages to the close of Leo (c. 8,850 BCE).{{ <footnote id="5" /> }} The creator teams, distributed across the supercontinent in their respective regional territories, conducted the synthesis of terrestrial flora and fauna across this approximately thirteen-millennium span, with the work organized around the seven *yamim* of Genesis 1 (each *yom* corresponding to a precessional age) and culminating in the creation of humans in the late Age of Leo. The detailed treatment of this creation period lives in the [Genesis](../genesis/) entry and in the dedicated entries on each precessional age; what matters here is that the project occupied the entire creative attention of the civilization across the period and produced the present-day terrestrial biosphere as its result.
+## In Wheel of Heaven
 
-### The Eden crisis and the post-creation political settlement
+Wheel of Heaven takes its hypothesis about the Elohim from the Messages that Raël reports receiving in 1973 (see Raëlism above), including their creation by earlier makers.{{ <cite id="the-book-which-tells-the-truth" text="[24]" title="The Book Which Tells the Truth 1:53; 2:5; 5:58" /> }}
+It uses their gloss “those who came from the sky” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={5}> %}*The Book Which Tells the Truth* 2:5{% </libref> %}) as their rendering of the name, not as an etymology.
 
-The conflict that emerged within the Israel team during the Eden period — the disagreement between the home-world's containment policy and the Lucifer faction's full-disclosure position — produced the most consequential political crisis the Elohim civilization had faced since the original home-world laboratory accident. The Council's resolution, treated above in *Internal political structure*, established the post-Eden settlement that has structured the Elohim's relationship with Earth ever since: the Lucifer faction exiled on Earth, until its pardon after Babel, in continuing relationship with the human population, the rest of the creator personnel withdrawn to the home world, the establishment of the mediated-contact pattern through prophetic intermediaries.
+{% <claim type="framework" id="woh-claim-0009"> %}Wheel of Heaven reads the plural speech of Genesis 1:26, 3:22 and 11:7 and the council of Psalm 82 as speech of, and about, many individuals{% </claim> %}.{{ <cite id="genesis" text="[5]" title="Genesis 1:26; 3:22; 11:7" /> }}{{ <cite id="6" text="[6]" title="Psalm 82" /> }}
+The reading rests on those passages, since the word itself usually takes singular verbs.
+It takes the few plural verbs and adjectives, in Genesis 20:13 and 35:7, Deuteronomy 5:26 and Joshua 24:19, as traces of the same sense, and would be weakened if older witnesses showed them to be copyists' variants.{{ <cite id="3" text="[3]" title="Gesenius' Hebrew Grammar §132h, §145i" /> }}
+The Samaritan Pentateuch already has a singular verb in Genesis 20:13.{{ <cite id="28" text="[28]" title="Heiser 2010, The Bible Translator 61, p. 133" /> }}
+It would also be weakened if the plural speech of Genesis 1:26, 3:22 and 11:7 proved to be a figure of speech of one speaker, attested elsewhere in Hebrew or its sister languages.
 
-### The cosmic-chain discovery
-
-Across the Age of Aries (c. 2,370 BCE – c. 210 BCE on the corpus's chronology), the Elohim civilization made a discovery about its own history that fundamentally transformed its self-understanding. The civilization had previously thought of itself as the originator of the biological-creation pattern — the autonomous prime mover of a creation project the Elohim had decided, on their own, to undertake. The discovery reframed this entirely. The Elohim discovered that they themselves had been created the same way they were creating life on other worlds: a prior civilization, on a prior home world, through a prior creation project, had brought the Elohim civilization into being — and that prior civilization had itself been created by yet earlier predecessors, in a chain extending back through deep time.
-
-The Elohim are not the originators of the cosmic creation pattern. They are the current local instance of a recurring cosmic process that has been operating for an unknown but very long span. Each civilization that reaches scientific maturity, on this pattern, eventually creates new humanities on suitable worlds, who in turn (if they survive and develop) eventually create their own humanities. The cycle has been operating across the galaxy for a long time. Earth is not its first instance. The Elohim are not its inventors. They are participants in something larger than themselves.
-
-The discovery's exact nature — what specific evidence the Elohim found, how they verified their own origins as a created rather than autonomously evolved civilization, what archaeological or genetic or cosmological signatures convinced them — the source material does not describe. It says only that the discovery came "in the light of our creation and of its evolution" (TBWTT-5:58), and it names the consequence: the Elohim's self-understanding shifted fundamentally, and the shift produced specific changes in their operational policy toward the humanities they had themselves created. The most consequential change was the decision to withdraw from direct contact and to allow the created humanities to demonstrate their development through their own efforts, with sufficient autonomy from their creators to constitute genuine independent maturation. The previous policy of direct intervention — alliance officers walking among the patriarchs, conducting the Exodus and the wilderness operations — had biased the experiment in ways the Elohim now recognized as inconsistent with the broader cosmic pattern.
-
-The policy shift defines the entire arc of post-Aries history. The transition from direct to indirect contact across the late Aries period, the Piscean-age withdrawal from operational visibility while the Christian and Islamic missions delivered the message in religious vocabulary, the long middle-Piscean period of indirect supervision while humanity developed its own scientific capacities — all of these are consequences of the discovery. The Aquarian-age return to direct contact through Vorilhon in 1973 is the close of the long indirect-contact phase: humanity has now reached the scientific maturity that the discovery required for inheritance to be considered, and the alliance has resumed direct contact at the threshold of the new age.
-
-### The Piscean and Aquarian periods
-
-The post-Aries operational arc — the Piscean-age missions of Jesus and {% <wiki slug="muhammad"> %}Muhammad{% </wiki> %}, the long middle-Piscean period of indirect supervision, the Aquarian-age opening with the 1973 Vorilhon contact — is the period of history the corpus treats most extensively in the dedicated chapter material. From the Elohim civilizational perspective, these two and a half millennia have been a period of careful, distant cultivation: the prophets sent at intervals appropriate to the cultural moment; the deliberate withdrawal from direct intervention to permit humanity's autonomous development; the supervision conducted from the alliance vessel stationed near Earth and from the home-world Council. The contemporary Aquarian period — coextensive with the Apocalypse, in the proper Greek sense of that term — is the period during which the framework's content becomes available to humanity for direct evaluation, and during which the conditions for the alliance's planned open return are being established. The relevant detailed treatments live in the [Age of Pisces](../../timeline/age-of-pisces/), [Age of Aquarius](../../timeline/age-of-aquarius/), [Apocalypse](../apocalypse/), and [Embassy](../embassy/) entries.
-
-## Relationships to other civilizations
-
-The Elohim civilization's relationships are structured by four distinct relational categories, each treated more fully in the dedicated entries it bears on.
-
-### The Alliance
-
-The Elohim civilization is, on the corpus's reading, the principal Earth-side actor within a broader cross-civilizational political body the corpus calls the **alliance**. The alliance is a structure that coordinates the activities of multiple advanced civilizations across cosmic distances, with shared procedures for biological-creation projects, shared technological infrastructure, and shared political authority for major decisions affecting multiple civilizations. The Elohim's role within the alliance is partly that of an executive operator — the civilization that conducted the Earth project on the alliance's behalf — and partly that of a member civilization with its own internal political life that operates alongside the broader alliance structure.
-
-The exact membership and structure of the alliance is, on the corpus's reading, an open question. Whether the alliance includes only the Elohim and their immediate predecessors (the prior civilization that created the Elohim), or whether it extends across multiple parallel civilizations of comparable maturity, is not fully specified in the available source material. The corpus's working position is that the alliance is the broader structure of which the Elohim are the most operationally relevant Earth-side member, with the relationship between the Elohim and the broader alliance left open pending fuller specification. The dedicated treatment lives in the [Alliance](../the-alliance/) entry.
-
-### Earth's humanity
-
-The Elohim's relationship to Earth's humanity is the corpus's principal subject. The relationship is structured as that between a creator civilization and its synthesized creation, with the specific operational character of the relationship having shifted across the post-creation history through several distinct phases:
-
-- **The creation phase** (Capricorn through Leo, c. 21,810 – 8,850 BCE): direct laboratory work, with humanity not yet existing as the relationship's counterparty.
-- **The Eden phase** (the Age of Leo, c. 11,010 – 8,850 BCE): direct teacher-student relationship between the Israel team and the first humans.
-- **The post-Eden mediated phase** (Cancer through early Aries, c. 8,850 – 1,500 BCE): continuing teaching by the exiled Lucifer faction; periodic alliance visitation through Yahweh and other officers; the Antediluvian crisis and the Flood reset.
-- **The patriarchal and Mosaic phase** (mid Taurus through Aries, c. 2,000 – 600 BCE): formal covenantal relationships established with selected human lineages (Abraham, the Hebrew people); sustained direct intervention through Moses and the wilderness operations.
-- **The discovery-driven withdrawal phase** (late Aries through middle Pisces, c. 600 BCE – 1500 CE): policy shift to indirect contact; prophetic missions delivering content in religious vocabulary; supervision from operational distance.
-- **The autonomous-development phase** (middle Pisces through 1946, c. 1500 – 1946 CE): essentially no direct contact; humanity permitted to develop scientific capacities on its own; the alliance observing without intervening.
-- **The Aquarian re-engagement phase** (1946 onward): the resumption of direct contact through the Vorilhon mission; the Apocalypse as the period of disclosure; the conditional return at the embassy planned for the age's culmination.
-
-The contemporary period is the early phase of the Aquarian re-engagement. The relationship's future shape — the Golden Age of full integration if humanity successfully completes the Aquarian transition, or a destructive failure mode if humanity's destructive capacities outrun its moral and political maturity — is undetermined and depends on the choices humanity makes across the present generation.
-
-### Prior creator civilizations: the cosmic chain
-
-The Elohim's relationship to the civilizations that created them is, on the corpus's reading, the framework's most expansive single claim. {% <claim type="framework" id="woh-claim-0030"> %}The discovery that the Elohim were themselves created, made during the Age of Aries, established the existence of at least one prior creator civilization and implies the existence of an indefinite chain extending backward through deep time.{% </claim> %} The Elohim civilization that created the Elohim is not described in the source material in any detail; its identity, location, and current status are not specified. What the source material affirms is that such a civilization existed, that it conducted on the Elohim's home world the same kind of work the Elohim conducted on Earth, and that the discovery of this fact transformed the Elohim's self-understanding as described in the History section above.
-
-The structural implications of the cosmic chain extend beyond the Elohim's immediate predecessors. If each creator civilization was itself created by an earlier civilization, the chain extends backward indefinitely, with each link having the same general pattern (a civilization reaches scientific maturity, eventually creates new humanities on suitable worlds, watches them develop, and is eventually superseded as those humanities reach their own maturity). The corpus does not commit to an origin point for the chain; the question of the original creator civilization, or of whether the chain is genuinely infinite, is treated as belonging to a domain of cosmological inquiry the framework does not currently engage.
-
-The dedicated treatment lives in the [Cosmic Chain](../cosmic-chain/) entry.
-
-### Parallel humanities
-
-The cosmic-chain discovery also implies the existence of parallel humanities — other Earth-like creations on other worlds, brought into being by the Elohim or by other civilizations within the broader pattern. The corpus calls the framework that organizes the relationship between Earth's humanity and these parallel humanities **cosmic competition**: each humanity is being evaluated, on its own development, against the standard required for inheritance — the standard that, when met, qualifies a humanity to become the next link in the chain of creation. The competition is real in the specific sense that the alliance is comparing the development of multiple humanities and that the first to reach the threshold becomes the inheritor. Each is evaluated on its own development, and the canon states the stakes plainly: the world that has not progressed "will be dominated by the other and annihilated" (TBWTT-4:88).
-
-The number, location, and current developmental state of the parallel humanities are not specified in the source material. The framework affirms that they exist and that the cosmic-competition framework organizes Earth's situation within the broader pattern; the specific details of the parallel cases are treated as currently unknown to the corpus. The dedicated treatment lives in the [Cosmic Competition](../cosmic-competition/) entry.
-
-## Current situation
-
-The Elohim civilization is, on the corpus's adopted reading, in the early-to-middle period of the Aquarian age — the period the Greek New Testament calls *apokalypsis*, the unveiling, in which the framework's content becomes available to humanity for direct evaluation. The civilization's current operational posture toward Earth includes several specific features.
-
-An alliance vessel is stationed permanently near Earth, carrying seven provincial representatives plus two crew, providing the operational platform from which contact and supervision are conducted. The resurrected prophets and other notable Earth figures (Jesus, Moses, {% <wiki slug="elijah"> %}Elijah{% </wiki> %}, Buddha, Muhammad, and others) currently live on the home world in conditions of practical immortality, awaiting the planned open return to Earth. The alliance has requested that an embassy be constructed on Earth as the venue for that open return; the embassy project is a major contemporary development, treated more fully in its dedicated entry.
-
-The return is conditional. The source material describes the alliance's planned return at the embassy's completion as conditional on humanity demonstrating the moral and political maturity that the Aquarian-age transition is testing. The successful outcome leads to the period the source material calls the Golden Age — a period of full integration between humanity and the alliance, in which the cumulative inheritance of the Elohim civilization becomes available to a humanity that has demonstrated itself worthy of receiving it. The failure-mode is the catastrophic alternative the popular Apocalypse tradition has projected onto the term: humanity destroying itself with the technologies it has developed before the integration can occur. The contemporary period is, on the corpus's reading, the period of decision; the outcome is undetermined.
-
-## What would revise this reading
-
-The entry makes claims of different kinds, and they would be revised by different findings.
-
-- **The framework premise.** That the Elohim are a civilization of physical beings is the Raëlian canon's claim, labeled *framework* on this site. The philology on this page is consistent with it but cannot prove it, and no reading of the Hebrew grammar would refute it.
-- **The philological argument.** The plural form alone carries little weight, as shown above. The reading would be weakened if the plural verbs and adjectives of Genesis 20:13, 35:7, Deuteronomy 5:26 and Joshua 24:19 proved to be scribal or dialectal variants absent from the older witnesses (the Dead Sea Scrolls and the Hebrew behind the Septuagint), or if the plural speech of Genesis 1:26, 3:22 and 11:7 were better explained by a pattern attested for single speakers elsewhere in Hebrew and its sister languages.
-- **The independence of the modern convergence.** The section on modern reinterpretations treats Biglino and Wallis as reaching the reading independently of the Raëlian source material; evidence that one depends on another would reduce that convergence to a single line of transmission. For Sendy, who wrote first, neither dependence of the Raëlian books on his work nor their independence is established. The question is examined in [Sendy and the Raëlian Messages](/articles/sendy-and-the-raelian-messages/), which finds selective adaptation a serious hypothesis for the Genesis chapter that cannot account for the book as a whole.
-- **The dates.** The precessional dates are framework conventions anchored at c. 1946 CE. A different anchor would move every date on this page without changing the argument.
-
-## Comparative vocabulary
-
-Different authors and traditions have proposed different anglicizations or translations for what they take to be the same referent or a closely related one. The table below summarizes; it is a comparative observation, not an assertion of strict identity across all rows.
-
-| Term | Source language / tradition | Gloss | Used by |
-|---|---|---|---|
-| Elohim (<span class="hebrew">אֱלֹהִים</span>) | Hebrew | Powerful Ones / those from above | Hebrew Bible; corpus primary term |
-| Anunnaki (𒀭𒀀𒉣𒈾) | Sumerian | those of princely seed; popularly *those who from heaven came to earth* | Sumerian cuneiform tradition; Sitchin and successors |
-| El | West Semitic | the high god of the Canaanite pantheon; cognate root | Ugaritic and biblical sources |
-| Celestials | Sendy's French | *les Célestes* — those who came from the sky | Sendy |
-| Theosites | Sendy's French | inhabitants of *Theos* | Sendy (later works) |
-| Sky People | English | beings from the sky | Wallis; broader literature |
-| Powerful Ones | English | literal gloss of the Semitic root | Wallis |
-| Lords from above | Italian / English | strict translation per Biglino | Biglino |
-
-The corpus uses **Elohim** as its preferred term, since it is the term used in the Hebrew Bible and in the Raëlian source material that the corpus treats as primary. *Sky People*, *Powerful Ones*, and *Celestials* appear as legitimate English glosses; *Anunnaki* is used specifically in connection with the Sumerian material and is not treated as automatically interchangeable with *Elohim* without case-by-case argument. The relationship between the biblical Elohim and the deities of the Sumerian, Egyptian, Greek, Hindu, and other ancient pantheons remains a matter for case-by-case comparative analysis rather than blanket equivalence — a position that distinguishes the corpus from much of the popular ancient-astronaut literature in which all such figures are treated as identical.
+{% <claim type="framework" id="woh-claim-0001"> %}In its hypothesis the Elohim were a human-like, technologically advanced civilization from another planet who designed life on Earth, humanity included{% </claim> %}.
+Biblical scholarship does not read the texts this way, and mainstream biology does not accept that design has been detected in life.
