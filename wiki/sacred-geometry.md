@@ -222,4 +222,4 @@ The first book also says that the creators asked for a residence “according to
 Wheel of Heaven's Timeline therefore reads the measurements of the tabernacle as a client's specification for a building.
 The same book gives measurements for a future {% <wiki slug="embassy"> %}embassy{% </wiki> %} ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={21}> %}6:21{% </libref> %}), a page that the Timeline's chapter on the Age of Aquarius calls “an architect's brief”.
 
-{% <claim type="inferred" id="woh-claim-0058"> %}Wheel of Heaven treats modern theories of sacred geometry as the theses of their authors, each with its own evidence, and counts no proportion or monument as evidence for its chronology{% </claim> %}.
+{% <claim type="inferred" id="woh-claim-0058"> %}Wheel of Heaven treats modern theories of sacred geometry as the theses of their authors, each with its own evidence{% </claim> %}.
