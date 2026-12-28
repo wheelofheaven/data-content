@@ -25,7 +25,6 @@ image_caption = "AI-generated illustration of the Elohim as the Raëlian books d
 see_also = [
     { title = "Yahweh", path = "/wiki/yahweh/", description = "The personal name of the God of Israel, used beside Elohim." },
     { title = "Hebrew Bible", path = "/wiki/hebrew-bible/", description = "The collection of books in which the word occurs." },
-    { title = "Septuagint", path = "/wiki/septuagint/", description = "The Greek translation that rendered Elohim as theos." },
     { title = "Monotheism", path = "/wiki/monotheism/", description = "Belief in one God and its history in ancient Israel." },
     { title = "Watchers", path = "/wiki/watchers/", description = "The sons of God of Genesis 6 as 1 Enoch tells their story." },
     { title = "Plurality of Gods", path = "/wiki/plurality-of-gods/", description = "The Wheel of Heaven reading of the plural passages." },
