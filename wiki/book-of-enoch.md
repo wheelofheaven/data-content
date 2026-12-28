@@ -20,7 +20,6 @@ see_also = [
     { title = "Enoch", path = "/wiki/enoch/", description = "The patriarch in whose name the book is written." },
     { title = "Watchers", path = "/wiki/watchers/", description = "The heavenly beings whose descent the first part tells." },
     { title = "Nephilim", path = "/wiki/nephilim/", description = "The offspring named in Genesis 6:4, called giants in 1 Enoch." },
-    { title = "Great Flood", path = "/wiki/great-flood/", description = "The deluge that the story of the Watchers leads up to." },
     { title = "Book of Jubilees", path = "/wiki/book-of-jubilees/", description = "A retelling of Genesis that uses the Enoch writings and shares their calendar." },
     { title = "Heavenly Tablets", path = "/wiki/heavenly-tablets/", description = "The writing in heaven that Enoch reads." },
     { title = "Dead Sea Scrolls", path = "/wiki/dead-sea-scrolls/", description = "The find that brought the Aramaic fragments to light." },
