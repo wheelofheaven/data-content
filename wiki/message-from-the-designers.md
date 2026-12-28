@@ -124,7 +124,7 @@ The movement offers the volume as a free download, but the text is not in the pu
 The first book has seven chapters and is set on six mornings of December 1973.
 
 1. *The Encounter*: Vorilhon meets a small bearded man beside a craft in the crater of the {% <wiki slug="puy-de-lassolas-encounter"> %}Puy de Lassolas{% </wiki> %} and is told to come back with a Bible.
-2. *The Truth*: the visitor explains Genesis 1–22 as the work of scientists, from the creation to the Flood, Babel, Sodom and the sacrifice of Abraham.
+2. *{% <wiki slug="the-truth"> %}The Truth{% </wiki> %}*: the visitor explains Genesis 1–22 as the work of scientists, from the creation to the Flood, Babel, Sodom and the sacrifice of Abraham.
 3. *Watching Over the Chosen People*: the longest chapter, on Moses, Jericho, Samson, the Temple, Elijah, Ezekiel and the later prophets.
 4. *The Role of Christ*: the Gospels, with the miracles explained by technology.
 5. *The End of the World*: 1946 as the first year of a new era, the churches, the State of Israel, and traces of the Elohim in other religions.
