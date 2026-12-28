@@ -1,272 +1,228 @@
 +++
 title = "List of prophets and religions"
 slug = "list-of-prophets-and-religions"
-description = "A reference catalogue of the world's principal religious traditions and the prophets, founders, and visionaries associated with them, with an indication of how each tradition is positioned within the Wheel of Heaven framework's reading of religious history. The corpus reads a substantial majority of established religious traditions as preserving, in varying states of clarity and corruption, authentic testimonies of contact between the Elohim and human populations. The catalogue below presents the principal traditions, places each on the corpus's comparative tier scale — a heuristic for organising comparison, not a ranking the canon gives and not an authenticity verdict — and supplies the cross-references needed to locate the dedicated treatment of each."
+description = "Prophets and founders of religions from Moses to Raël: dates, traditions, what each religion says of its founder, and the figures the Raëlian books name."
 template = "wiki-page.html"
 toc = true
 
 [extra]
 category = "Reference Lists"
-editorial_pass = "2026-05"
+editorial_pass = "2026-12"
 entry_type = "reference list"
 claim_type = "direct"
-core_claim_ids = ["woh-claim-0038", "woh-claim-0054"]
-core_versions = { woh-claim-0038 = "0.1.1", woh-claim-0054 = "0.1.0" }
-alternative_names = ["Catalogue of religions", "Prophet and tradition index", "Religious-tradition reference"]
+core_claim_ids = ["woh-claim-0038", "woh-claim-0054", "woh-claim-0077"]
+core_versions = { woh-claim-0038 = "0.1.1", woh-claim-0054 = "0.1.0", woh-claim-0077 = "0.1.0" }
+summary = "Prophets and founders are the people to whom religions trace their revelation, their teaching or their beginning. The list gives their dates and what each tradition says of them, first for the figures named in the books of Raël and then for others whom those books do not name. The dates of the ancient figures are estimates, and some traditions recognize no founder at all."
+alternative_names = ["List of founders of religions", "Prophets and founders of religions"]
 see_also = [
-    { title = "Religion", path = "wiki/religion", description = "The parent entry developing the framework reading of religious history this catalogue tabulates." },
-    { title = "Raëlism", path = "wiki/raelism", description = "The canon's own tradition, at the top of the comparative scale used here." },
-    { title = "Raël", path = "wiki/rael", description = "The final messenger in the prophetic lineage the catalogue indexes." },
-    { title = "Muhammad", path = "wiki/muhammad", description = "One of the founding prophets whose tradition the catalogue classifies and cross-references." },
-    { title = "Moses", path = "wiki/moses", description = "One of the founding prophets whose tradition the catalogue classifies and cross-references." },
-    { title = "Elohim", path = "wiki/elohim", description = "The civilization whose contacts the framework reads behind the authentic traditions listed." },
-    { title = "The Religion of Religions", path = "articles/the-religion-of-religions", description = "Sets three of the catalogue's tier-two universalisms — Bahá'í, Oomoto, Cao Đài — beside Raëlism in their own words." },
-    { title = "The Forty Chairs", path = "articles/the-forty-chairs", description = "Formalizes this catalogue's five-tier scale into six stated tests, calibrated on Scientology and on the Joseph Smith–Hubbard contrast." },
+    { title = "Prophet", path = "/wiki/prophet/", description = "The role, its names and its history from Mari to modern religions." },
+    { title = "Religion", path = "/wiki/religion/", description = "The general entry on religion." },
+    { title = "Raëlism", path = "/wiki/raelism/", description = "The religion founded by Raël in the 1970s." },
+    { title = "Forerunners", path = "/wiki/forerunners/", description = "Figures who prepare the way for a greater one." },
+    { title = "Reference Corpus of the Raëlian Canon", path = "/wiki/reference-corpus-of-the-raelian-canon/", description = "The texts that the Raëlian books quote and use." },
+    { title = "The Forty Chairs", path = "/articles/the-forty-chairs/", description = "An article on the forty or so guests at the meal in the second Raëlian book." },
+    { title = "Prophets & Religions Catalogue", path = "/datasets/prophets-and-religions/", description = "A dataset of religious traditions and their founders." },
 ]
 portrait_id = "prophetic-lineage"
 image = "https://assets.wheelofheaven.world/images/wiki/prophetic-lineage.webp"
 image_avif = "https://assets.wheelofheaven.world/images/wiki/prophetic-lineage.avif"
-image_alt = "AI-generated editorial group portrait of the prophetic lineage, with figures from multiple eras arranged around a luminous axis."
-image_caption = "Interpretive portrait for the prophets and religions reference catalogue."
+image_alt = "Five men in the dress of different eras stand in conversation: one holds a stone tablet, one wears an orange robe, one is seen from behind in a turban, and one writes in a notebook."
+image_caption = "Interpretive group portrait generated with AI."
+references = [
+    { title = "Religious Communities: Religion, Community, and Society, in Encyclopedia of Religion", author = "Joseph M. Kitagawa", date = "1987", locator = "Sacred National Communities; Founded Religious Communities", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/religious-communities-religion-community-and-society", note = "Read directly in the online reprint." },
+    { title = "Zarathushtra, in Encyclopedia of Religion", author = "Albert de Jong", date = "2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/zarathushtra", note = "Read directly in the online reprint." },
+    { title = "Jainism, in Encyclopedia of Religion", author = "Paul Dundas", date = "2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/jainism", note = "Read directly in the online reprint." },
+    { title = "Daoism: An Overview, in Encyclopedia of Religion", author = "Stephen R. Bokenkamp", date = "2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/daoism-overview", note = "Read directly in the online reprint." },
+    { title = "Confucius, in Encyclopedia of Religion", author = "Julia Ching", date = "1987", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/confucius", note = "Read directly in the online reprint." },
+    { title = "Muḥammad, in Encyclopedia of Religion", author = "Karen Armstrong", date = "2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/muhammad", note = "Read directly in the online reprint." },
+    { title = "Tenrikyo, official website of the Tenrikyo Church Headquarters", author = "Tenrikyō", url = "https://www.tenrikyo.org/eng/", note = "Read directly. The religion's own statement." },
+    { title = "Cao Dai, in Encyclopedia of Religion", author = "Robert S. Ellwood", date = "1987, revised 2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/cao-dai", note = "Read directly in the online reprint." },
+    { title = "Caodaism, World Religions and Spirituality Project", author = "Janet Alison Hoskins", date = "2017", url = "https://wrldrels.org/2017/08/10/caodaism/", note = "Read directly." },
+    { title = "Hinduism, in Encyclopedia of Religion", author = "Alf Hiltebeitel", date = "1987", locator = "section on śruti and smṛti", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hinduism", note = "Read directly in the online reprint." },
+    { id = "the-book-which-tells-the-truth", locator = "2:58–5:66; 7:68", note = "The first book, French original 1974. Read in English and French." },
+    { title = "Exodus (New Cambridge Bible Commentary)", author = "Carol Meyers", date = "2005", locator = "p. 8", url = "https://assets.cambridge.org/97805210/02912/excerpt/9780521002912_excerpt.pdf", note = "Introduction read directly in the publisher's excerpt." },
+    { title = "Elijah, in Encyclopedia of Religion", author = "John Van Seters", date = "1987", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/elijah-0", note = "Read directly in the online reprint." },
+    { title = "Ezekiel, in Encyclopedia of Religion", author = "Moshe Greenberg", date = "1987", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/ezekiel", note = "Read directly in the online reprint." },
+    { title = "Buddha, in Encyclopedia of Religion", author = "Frank E. Reynolds and Charles Hallisey", date = "1987", url = "https://www.encyclopedia.com/philosophy-and-religion/eastern-religions/buddhism/buddha", note = "Read directly in the online reprint." },
+    { title = "Jesus, in Encyclopedia of Religion", author = "Dale C. Allison, Jr.", date = "2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/jesus", note = "Read directly in the online reprint." },
+    { id = "the-qur-an", locator = "4:171; 33:40", note = "Quoted from Marmaduke Pickthall's translation." },
+    { title = "Against Heresies", author = "Irenaeus of Lyon", date = "about 180 CE", locator = "5.30.3", url = "https://www.newadvent.org/fathers/0103530.htm", note = "Read directly in the translation of the Ante-Nicene Fathers." },
+    { title = "Smith, Joseph, in Encyclopedia of Religion", author = "Klaus J. Hansen", date = "1987, revised 2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/smith-joseph", note = "Read directly in the online reprint." },
+    { id = "doctrine-and-covenants", locator = "21:1", note = "Read in the current edition of the church." },
+    { title = "Raëlians, in Encyclopedia of Religion", author = "Susan J. Palmer", date = "2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/raelians", note = "Read directly in the online reprint." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "2:47–132; 3:172; 3:226–259", note = "The second book, French original 1975. Chapter 2 holds the second Message, chapter 3 “The Keys”. Read in English and French." },
+    { id = "lets-welcome-the-extraterrestrials", locator = "1:75–87; 2:82–232; 3:27; 3:82; 4:90", note = "The third book, French original 1979. The dictated Message begins at 2:95; chapters 1 and 3 are Raël's commentary, and 4:90 is by a contributor. Read in English and French." },
+    { title = "Zoroastrianism, in Encyclopedia of Religion", author = "Jamsheed K. Choksy", date = "2005", locator = "section on Zarathushtra", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/zoroastrianism", note = "Read directly in the online reprint." },
+    { title = "Orpheus, in Encyclopedia of Religion", author = "Marcel Detienne and Alberto Bernabé", date = "1987 and 2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/orpheus", note = "Read directly in the online reprint." },
+    { title = "Mahāvīra, in Encyclopedia of Religion", author = "Colette Caillat", date = "1987", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/mahavira", note = "Read directly in the online reprint." },
+    { title = "Laozi, in Encyclopedia of Religion", author = "Judith Magee Boltz", date = "1987", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/laozi", note = "Read directly in the online reprint." },
+    { title = "Confucianism: An Overview, in Encyclopedia of Religion", author = "Mark Csikszentmihalyi", date = "2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/confucianism-overview", note = "Read directly in the online reprint." },
+    { title = "John the Baptist, in Encyclopaedia Judaica, 2nd edition", author = "Shimon Gibson", date = "2007", url = "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/john-baptist", note = "Read directly." },
+    { title = "Mandaean Religion, in Encyclopedia of Religion, 2nd edition", author = "Jorunn Jacobsen Buckley and Ezio Albrile", date = "1987 and 2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/mandaean-religion", note = "Read directly." },
+    { title = "Mani, in Encyclopedia of Religion", author = "Andrea Piras", date = "2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/mani", note = "Read directly in the online reprint." },
+    { title = "Quetzalcoatl, in Encyclopedia of Religion", author = "Davíd Carrasco", date = "1987", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/quetzalcoatl", note = "Read directly in the online reprint." },
+    { title = "Nānak, in Encyclopedia of Religion", author = "Nikky-Guninder Kaur Singh", date = "2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/nanak-0", note = "Read directly in the online reprint." },
+    { title = "Handsome Lake, in Encyclopedia of Religion", author = "Donald P. St. John", date = "1987", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/handsome-lake", note = "Read directly in the online reprint." },
+    { title = "Bābīs, in Encyclopedia of Religion", author = "Manfred Hutter", date = "2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/babis", note = "Read directly in the online reprint." },
+    { title = "Manifestations of God", author = "The Bahá'í Faith, official website", url = "https://www.bahai.org/beliefs/god-his-creation/revelation/manifestations-god", note = "Read directly. The faith's own statement." },
+    { title = "Bahāʾīs, in Encyclopedia of Religion", author = "Manfred Hutter", date = "2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/bahais", note = "Read directly in the online reprint." },
+    { title = "Aḥmadiyah, in Encyclopedia of Religion", author = "Yohanan Friedmann", date = "2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/ahmadiyah", note = "Read directly in the online reprint." },
+    { title = "Ch'ŏndogyo, in Encyclopedia of Religion", author = "Yong-Choon Kim", date = "1987", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/chondogyo", note = "Read directly in the online reprint." },
+    { title = "Nakayama Miki, in Encyclopedia of Religion", author = "Mark W. MacWilliams", date = "2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/nakayama-miki", note = "Read directly in the online reprint." },
+    { title = "Ōmotokyō, in Encyclopedia of Religion", author = "Murakami Shigeyoshi", date = "1987", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/omotokyo", note = "Read directly in the online reprint." },
+    { title = "Kimbanguist Church, World Religions and Spirituality Project", author = "Aurélien Mokoko Gampiot", date = "2023", url = "https://wrldrels.org/2023/04/25/kimbanguist-church/", note = "Read directly." },
+    { title = "Kimbangu, Simon, in Encyclopedia of Religion", author = "Bennetta Jules-Rosette", date = "1987", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/kimbangu-simon", note = "Read directly in the online reprint." },
+    { title = "Blavatsky, H. P., in Encyclopedia of Religion", author = "Robert S. Ellwood", date = "2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/blavatsky-h-p", note = "Read directly in the online reprint." },
+    { title = "Hubbard, L. Ron, in Encyclopedia of Religion", author = "J. Gordon Melton", date = "2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hubbard-l-ron", note = "Read directly in the online reprint." },
+    { title = "Crowley, Aleister, in Encyclopedia of Religion", author = "Hugh B. Urban", date = "2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/crowley-aleister", note = "Read directly in the online reprint." },
+    { title = "Wicca, in Encyclopedia of Religion", author = "Joanne E. Pearson", date = "2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/wicca", note = "Read directly in the online reprint." },
+    { title = "Unification Church, in Encyclopedia of Religion", author = "Eileen Barker", date = "1987, revised 2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/unification-church", note = "Read directly in the online reprint." },
+    { title = "Babylonian Talmud, Megillah 14a", url = "https://hadran.org.il/daf/megillah-14/", note = "Read directly in the translation of the William Davidson edition." },
+    { title = "Prophets, in Encyclopedia of Islam and the Muslim World", author = "Brannon M. Wheeler", date = "2004", url = "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/prophets", note = "Read directly in the online reprint." },
+    { title = "Rev. Sun Myung Moon, Founder of Unification Church, Dies, NPR", author = "Krishnadev Calamur", date = "September 2, 2012", url = "https://www.npr.org/sections/thetwo-way/2012/09/02/160470954/rev-sun-myung-moon-founder-of-unification-church-dies", note = "Read directly. Used for the date of his death." },
+]
 
 [extra.infobox]
 rows = [
-    ["type", "Reference catalogue of religious traditions and their founding figures"],
-    ["scope", "Major world religions, regional and ethnic traditions, ancient religions, new religious movements"],
-    ["classification_instrument", "Five-tier comparative scale (canonical / highly likely / likely / unlikely / highly unlikely) — the corpus's own heuristic for organising comparison; the canon gives no tiers"],
-    ["tier_basis", "Canonical records the dictated message's naming of messengers; the open tiers record the corpus's working comparison of each founding narrative with the canon's account of contact, not an authenticity verdict"],
-    ["companion_entries", "[Religion](../religion/); [Bible](../bible/); [Raëlism](../raelism/); individual entries on the major traditions and their founders"],
-    ["caveat", "The catalogue is not exhaustive; coverage is most complete for traditions with substantial historical documentation and dedicated wiki entries"],
+    ["type", "List of religious founders, prophets and teachers"],
+    ["named_in_the_raelian_books", "Moses, Elijah, Ezekiel, Buddha, Jesus, John of Patmos, Muhammad, Joseph Smith, Raël"],
+    ["earliest", "Moses or Zarathushtra; the dates of both are disputed"],
+    ["latest", "Raël, born 1946"],
+    ["without_a_founder", "Hinduism, tribal religions, the state religions of Mesopotamia and Egypt"],
+    ["related_terms", "Prophet, messenger, founder, *tīrthaṃkara*, Manifestation of God"],
 ]
 +++
 
-This entry catalogues the world's principal religious traditions and the prophets, founders, and visionaries associated with them, with an indication of how each tradition is positioned within the Wheel of Heaven framework's reading of religious history. The catalogue serves three functions: a navigation index for the wiki's coverage of individual traditions, a reference for the corpus's working positions in comparing different traditions, and a transparent statement of the methodology by which tier assignments are made.
+The **prophets and founders of religions** are the people to whom religious communities trace their revelation, their teaching or their beginning.
+Some traditions call such a person a prophet or a messenger and others a teacher, and some recognize no founder at all.
+They range from Moses and Zarathushtra, whose dates and even existence are debated, to men and women of the 19th and 20th centuries.
+Several of them, from Moses to Joseph Smith and Raël himself, appear as messengers in the books of Raël, the founder of {% <wiki slug="raelism"> %}Raëlism{% </wiki> %}; those books are silent about the rest.
 
-The framework reads a substantial majority of established religious traditions as preserving, in varying states of clarity and corruption, authentic testimonies of contact between the Elohim and human populations. The corpus's reading is not that one tradition is uniquely true and the others uniquely false, but that {% <claim type="framework" id="woh-claim-0038"> %}the broad pattern of human religious history reflects a long sequence of contacts, distributed across time and geography, with the resulting traditions preserving the relevant content with varying degrees of fidelity to the original events{% </claim> %}. The reading is developed at length in the [Religion](../religion/) entry; the present entry assumes that broader treatment and supplies the tabulated reference catalogue.
+## Prophet and founder
 
-The tier scale is the corpus's own heuristic for organising comparison. The canon gives no tiers: it names some messengers and ranks no traditions, so no tier is a canon ranking. Nor is a tier an authenticity verdict: it records how closely, on the criteria below, the corpus reads a tradition's founding narrative against the canon's account of contact — a working position that decides where comparison reads most closely, not a finding that a contact did or did not occur. Still less is a tier an assessment of spiritual or moral worth. A tradition placed "unlikely" may have substantial spiritual, ethical, or cultural value for its practitioners, and may preserve genuine human wisdom developed by its founders and elaborated by its tradition.
+A {% <wiki slug="prophet"> %}prophet{% </wiki> %} is a person believed to speak for a god.
+A founder is a person from whom a community starts.
+The historian of religions Joseph Kitagawa used the term “founded religious community” for one that “derives its initial impetus from the religious experience of the founder of a religion”.
+He counted Buddhists, Christians, Muslims, Jains, Zoroastrians and Manichaeans among these, and in later times Sikhs, Bahá'ís and Latter-day Saints.
+Their accounts of the founder, he observed, tend to share a pattern: a miraculous birth, an unusual childhood, a crisis before the decisive experience, a ministry and a memorable death.{{ <cite id="1" text="[1]" title="Kitagawa, Religious Communities" /> }}
 
-## Methodology
+The word “founder” is mostly the historian's, and many traditions describe their central figure in other terms:
 
-The five-tier scale used in the tables below requires explicit explanation, because the tiers carry specific meanings within the framework that may not be evident from the labels alone.
+- **Zoroastrianism.** Zarathushtra brings a revelation that the god Ahura Mazda had prepared before the creation.{{ <cite id="2" text="[2]" title="de Jong, Zarathushtra" /> }}
+- **Jainism.** Twenty-four teachers, called *Jinas* (“conquerors”) or *tīrthaṃkaras* (“makers of the ford”), appear in succession and teach the same unchanging doctrine.{{ <cite id="3" text="[3]" title="Dundas, Jainism" /> }}
+- **Daoism.** Most Daoists through history would have agreed that their religion “did not have a single founder”.{{ <cite id="4" text="[4]" title="Bokenkamp, Daoism" /> }}
+- **Confucianism.** Confucius considered himself “a transmitter of the wisdom of the ancients”.{{ <cite id="5" text="[5]" title="Ching, Confucius" /> }}
+- **Islam.** In the words of the writer Karen Armstrong, Muhammad “had no intention of founding a new religion, but saw himself as the latest in a long line of prophets”.{{ <cite id="6" text="[6]" title="Armstrong, Muḥammad" /> }}
+- **Tenrikyō.** The religion honors Nakayama Miki as its Foundress, and calls its teachings “direct revelations of God the Parent”.{{ <cite id="7" text="[7]" title="Tenrikyō, official website" /> }}
+- **Caodaism.** An encyclopedia article names the official Ngô Văn Chiêu as founder.{{ <cite id="8" text="[8]" title="Ellwood, Cao Dai" /> }} Caodaists call him the first disciple, and trace their religion to messages from the Supreme Being himself.{{ <cite id="9" text="[9]" title="Hoskins, Caodaism" /> }}
 
-### The five tiers
+Other religions have no founder to name.
+Hindu teaching came to hold that the Vedas are eternal and have no personal author: the ancient seers, the *ṛṣis*, only “heard” them.{{ <cite id="10" text="[10]" title="Hiltebeitel, Hinduism" /> }}
+Kitagawa set tribal religions apart from the founded ones, and also the early civilizations, such as Mesopotamia and Egypt, in which the state itself was the sacred community.{{ <cite id="1" text="[1]" title="Kitagawa, Religious Communities" /> }}
 
-**Canonical.** The label records the canon's own naming; it is not a grade the corpus awards. A tradition carries it when the dictated message names its founding figure among the messengers — Moses, Elijah, Jesus, Buddha, and Mohammed among the guests at Yahweh's table (ETTMTTP 2:62–64), and Moses, Ezekiel, Elijah, Jesus, Mohammed, and Buddha as the predecessors of "the last of the line of the prophets" (ETTMTTP 3:257) — together with Raëlism, the canon's own tradition. These are the traditions whose textual content the corpus engages most closely in its comparative work. Five traditions carry the label in the catalogue below: Judaism, Christianity, Islam, Buddhism, and Raëlism. Joseph Smith, named among the envoys only in Raël's commentary (LWTE 3:27), is not graded canonical; see the note on Mormonism below.
+## Figures named in the Raëlian books
 
-**Highly likely.** A tradition is placed highly likely when its founding narrative includes specific contact-event content of the kind the canon describes, with documentation and textual preservation full enough for close comparison. The corpus reads the highly-likely traditions as the closest comparanda to the canon's account, each having undergone substantial interpretive transformation in transmission.
+Raël's three books appeared in French in 1974, 1975 and 1979.
+They describe the prophets as “ambassadors” of the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}, human beings from another world who, in these books, created life on Earth ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={113}> %}first book 3:113{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[11]" title="The Book Which Tells the Truth" /> }}
+The table lists the figures whom the books count among these messengers and the religions connected with them.
 
-**Likely.** A tradition is placed likely when its founding narrative is consistent with the canon's account of contact and includes some specific content the corpus reads as characteristic, but where the documentation is substantially less specific, the founding figure is anonymous or collective, or the tradition's content has been substantially shaped by syncretism with neighbouring traditions. The likely tier covers many ancient and regional traditions whose origins predate substantial textual documentation.
+| Figure | Tradition | Dates | In the tradition |
+|---|---|---|---|
+| {% <wiki slug="moses"> %}Moses{% </wiki> %} | Judaism; also Christianity and Islam | Existence debated; proposed dates run from the 16th to the early 12th century BCE{{ <cite id="12" text="[12]" title="Meyers, Exodus, p. 8" /> }} | The prophet “whom Jehovah knew face to face” ({% <libref book="deuteronomy" chapter={34} verse={10}> %}Deuteronomy 34:10{% </libref> %}), who receives the law at Sinai |
+| {% <wiki slug="elijah"> %}Elijah{% </wiki> %} | Judaism; also Christianity and Islam | 9th century BCE; few scholars doubt that he lived, though the stories are shaped by legend{{ <cite id="13" text="[13]" title="Van Seters, Elijah" /> }} | The prophet who opposes the worship of Baal and goes up “by a whirlwind into heaven” ({% <libref book="2-kings" chapter={2} verse={11}> %}2 Kings 2:11{% </libref> %}) |
+| {% <wiki slug="ezekiel"> %}Ezekiel{% </wiki> %} | Judaism; also Christianity | Oracles dated from 593 to 571 BCE{{ <cite id="14" text="[14]" title="Greenberg, Ezekiel" /> }} | A priest and prophet among the exiles in Babylonia, who “saw visions of God” ({% <libref book="ezekiel" chapter={1} verse={1}> %}Ezekiel 1:1{% </libref> %}) |
+| {% <wiki slug="buddha"> %}Buddha{% </wiki> %} (Siddhārtha Gautama) | Buddhism | 5th century BCE or somewhat earlier; now often dated about 480–400 BCE{{ <cite id="3" text="[3]" title="Dundas, Jainism" /> }} | “One who has awakened”, a teacher of the way out of suffering, and one in a series of buddhas{{ <cite id="15" text="[15]" title="Reynolds and Hallisey, Buddha" /> }} |
+| {% <wiki slug="jesus"> %}Jesus{% </wiki> %} | Christianity; also Islam | Born about 7 to 4 BCE, crucified about 30 CE; 33 is also proposed{{ <cite id="16" text="[16]" title="Allison, Jesus" /> }} | “Jesus Christ, the Son of God” ({% <libref book="mark" chapter={1} verse={1}> %}Mark 1:1{% </libref> %}); in Islam the Messiah and “a messenger of Allah”, not God's son{{ <cite id="the-qur-an" text="[17]" title="Qur'an" /> }} |
+| John of Patmos | Christianity | Late 1st century CE; Irenaeus put his vision near the end of the reign of Domitian, who died in 96{{ <cite id="18" text="[18]" title="Irenaeus, Against Heresies 5.30.3" /> }} | The seer of Revelation, who writes down what an angel shows him ({% <libref book="revelation" chapter={1} verse={1}> %}Revelation 1:1{% </libref> %}); see {% <wiki slug="apocalypse"> %}Apocalypse{% </wiki> %} |
+| {% <wiki slug="muhammad"> %}Muhammad{% </wiki> %} | Islam | c. 570–632 CE{{ <cite id="6" text="[6]" title="Armstrong, Muḥammad" /> }} | “The messenger of Allah and the Seal of the Prophets”, to whom the Qur'an was revealed{{ <cite id="the-qur-an" text="[17]" title="Qur'an" /> }}{{ <cite id="6" text="[6]" title="Armstrong, Muḥammad" /> }} |
+| {% <wiki slug="joseph-smith"> %}Joseph Smith{% </wiki> %} | Latter-day Saint movement | 1805–1844{{ <cite id="19" text="[19]" title="Hansen, Joseph Smith" /> }} | “A seer, a translator, a prophet”, chosen for the restoration of the gospel{{ <cite id="doctrine-and-covenants" text="[20]" title="Doctrine and Covenants 21:1" /> }}{{ <cite id="19" text="[19]" title="Hansen, Joseph Smith" /> }} |
+| {% <wiki slug="rael"> %}Raël{% </wiki> %} (Claude Vorilhon) | Raëlism | Born 1946{{ <cite id="21" text="[21]" title="Palmer, Raëlians" /> }} | The final messenger of the Elohim; Raëlians deny the existence of God{{ <cite id="21" text="[21]" title="Palmer, Raëlians" /> }} |
 
-**Unlikely.** A tradition is placed unlikely when its founding narrative either lacks the specific content the corpus reads as characteristic of the canon's account of contact, or substantially contradicts that account, or originates in a documentable cultural-influence pattern that explains it without contact. The unlikely tier is not a judgment that the tradition is without value; it records that comparison with the canon's account finds little to work with.
+### Where the books name them
 
-**Highly unlikely.** A tradition is placed highly unlikely when the corpus's comparison finds its founding narrative best explained without contact — by the founder's own invention, by non-contact sources (occult, hallucinatory, or otherwise), or documentable human sources so thoroughly that the original-contact hypothesis has no operational content. This tier is applied sparingly and only where the negative evidence is substantial.
+The books speak in several voices.
+The Messages are the words that they attribute to {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %}, the president of the Elohim's council, and present as dictated.
+“The Keys”, the third chapter of the second book, is a separate text that Raël also presents as dictated ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={132}> %}2:132{% </libref> %}, {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={259}> %}3:259{% </libref> %}).
+The rest is his own narration and commentary.{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[22]" title="Extraterrestrials Took Me to Their Planet" /> }}{{ <cite id="lets-welcome-the-extraterrestrials" text="[23]" title="Let's Welcome the Extraterrestrials" /> }}
+The table gives the main passages; I, II and III stand for the first, second and third book.
 
-### The criteria
+| Figure | In the Messages | In “The Keys” | In Raël's narration and commentary |
+|---|---|---|---|
+| Moses | I {% <libref book="the-book-which-tells-the-truth" chapter={3} verse={7}> %}3:7{% </libref> %}, {% <libref book="the-book-which-tells-the-truth" chapter={3} verse={24}> %}3:24{% </libref> %}, {% <libref book="the-book-which-tells-the-truth" chapter={3} verse={38}> %}3:38{% </libref> %}, {% <libref book="the-book-which-tells-the-truth" chapter={4} verse={74}> %}4:74{% </libref> %}, {% <libref book="the-book-which-tells-the-truth" chapter={7} verse={68}> %}7:68{% </libref> %}; II {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={50}> %}2:50{% </libref> %}, {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={64}> %}2:64{% </libref> %}; III {% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={230}> %}2:230{% </libref> %} | II {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={246}> %}3:246{% </libref> %}, {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={257}> %}3:257{% </libref> %} | III {% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={75}> %}1:75{% </libref> %}, {% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={87}> %}1:87{% </libref> %}, {% <libref book="lets-welcome-the-extraterrestrials" chapter={3} verse={27}> %}3:27{% </libref> %}, {% <libref book="lets-welcome-the-extraterrestrials" chapter={3} verse={82}> %}3:82{% </libref> %} |
+| Elijah | I {% <libref book="the-book-which-tells-the-truth" chapter={3} verse={113}> %}3:113{% </libref> %}, {% <libref book="the-book-which-tells-the-truth" chapter={3} verse={129}> %}3:129{% </libref> %}, {% <libref book="the-book-which-tells-the-truth" chapter={4} verse={74}> %}4:74{% </libref> %}, {% <libref book="the-book-which-tells-the-truth" chapter={7} verse={68}> %}7:68{% </libref> %}; II {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={50}> %}2:50{% </libref> %}, {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={64}> %}2:64{% </libref> %} | II {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={246}> %}3:246{% </libref> %}, {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={257}> %}3:257{% </libref> %} | None |
+| Ezekiel | I {% <libref book="the-book-which-tells-the-truth" chapter={3} verse={158}> %}3:158{% </libref> %}, {% <libref book="the-book-which-tells-the-truth" chapter={3} verse={172}> %}3:172{% </libref> %}, {% <libref book="the-book-which-tells-the-truth" chapter={3} verse={174}> %}3:174{% </libref> %}; II {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={71}> %}2:71{% </libref> %} | II {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={257}> %}3:257{% </libref> %} | I {% <libref book="the-book-which-tells-the-truth" chapter={7} verse={3}> %}7:3{% </libref> %}, II {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={74}> %}2:74{% </libref> %}, both in passing |
+| Buddha | II {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={64}> %}2:64{% </libref> %} | II {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={257}> %}3:257{% </libref> %}; “the new Buddha” at {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={228}> %}3:228{% </libref> %} | III {% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={75}> %}1:75{% </libref> %}, {% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={87}> %}1:87{% </libref> %}, {% <libref book="lets-welcome-the-extraterrestrials" chapter={3} verse={27}> %}3:27{% </libref> %}, {% <libref book="lets-welcome-the-extraterrestrials" chapter={3} verse={82}> %}3:82{% </libref> %} |
+| Jesus | I {% <libref book="the-book-which-tells-the-truth" chapter={4} verse={2}> %}4:2{% </libref> %}, {% <libref book="the-book-which-tells-the-truth" chapter={4} verse={74}> %}4:74{% </libref> %}, {% <libref book="the-book-which-tells-the-truth" chapter={7} verse={68}> %}7:68{% </libref> %}; II {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={50}> %}2:50{% </libref> %}, {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={62}> %}2:62{% </libref> %}, {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={105}> %}2:105{% </libref> %}, {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={128}> %}2:128{% </libref> %}; III {% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={230}> %}2:230{% </libref> %} | II {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={226}> %}3:226{% </libref> %}, {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={246}> %}3:246{% </libref> %}, {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={257}> %}3:257{% </libref> %} | III {% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={75}> %}1:75{% </libref> %}, {% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={87}> %}1:87{% </libref> %}, {% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={32}> %}2:32{% </libref> %}, {% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={82}> %}2:82{% </libref> %}, {% <libref book="lets-welcome-the-extraterrestrials" chapter={3} verse={27}> %}3:27{% </libref> %}, {% <libref book="lets-welcome-the-extraterrestrials" chapter={3} verse={82}> %}3:82{% </libref> %} |
+| John of Patmos | III {% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={105}> %}2:105{% </libref> %}, {% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={123}> %}2:123{% </libref> %}, {% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={200}> %}2:200{% </libref> %}, {% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={230}> %}2:230{% </libref> %} | None | None |
+| Muhammad | II {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={64}> %}2:64{% </libref> %}, {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={105}> %}2:105{% </libref> %}, {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={110}> %}2:110{% </libref> %}, {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={112}> %}2:112{% </libref> %} | II {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={229}> %}3:229{% </libref> %}, {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={257}> %}3:257{% </libref> %} | III {% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={75}> %}1:75{% </libref> %}, {% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={87}> %}1:87{% </libref> %}, {% <libref book="lets-welcome-the-extraterrestrials" chapter={3} verse={27}> %}3:27{% </libref> %}, {% <libref book="lets-welcome-the-extraterrestrials" chapter={3} verse={82}> %}3:82{% </libref> %} |
+| Joseph Smith | None; “the Mormons” at I {% <libref book="the-book-which-tells-the-truth" chapter={5} verse={54}> %}5:54{% </libref> %} | None | III {% <libref book="lets-welcome-the-extraterrestrials" chapter={3} verse={27}> %}3:27{% </libref> %} |
+| Raël | I {% <libref book="the-book-which-tells-the-truth" chapter={5} verse={66}> %}5:66{% </libref> %}; II {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={105}> %}2:105{% </libref> %}, {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={121}> %}2:121{% </libref> %}; III {% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={95}> %}2:95{% </libref> %}, {% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={232}> %}2:232{% </libref> %} | II {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={172}> %}3:172{% </libref> %}, {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={257}> %}3:257{% </libref> %} | III {% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={85}> %}2:85{% </libref> %}, a reported speech of Yahweh |
 
-The criteria by which the framework assigns traditions to the tiers include several specific features that the corpus reads as characteristic of contact as the canon describes it:
+Five of them, Jesus, Moses, Elijah, Buddha and Muhammad, are pointed out to Raël at a meal on the planet of the Eternals.
+Yahweh calls the “forty or so men and women” there “representative of the religions created following our contacts on the Earth”, and names no others ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={62}> %}second book 2:62–64{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[22]" title="Extraterrestrials Took Me to Their Planet" /> }}
+The sociologist Susan Palmer reports that Raëlians count thirty-nine prophets before Raël.{{ <cite id="21" text="[21]" title="Palmer, Raëlians" /> }}
+The books come closest to that number in a contributor's text in the third, which has “nearly 40 in all” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={4} verse={90}> %}4:90{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[23]" title="Let's Welcome the Extraterrestrials" /> }}
 
-- **Documented contact narratives.** The founding narrative includes specific descriptions of contact with non-terrestrial beings, with operational detail consistent with the source material's account of how the Elohim conduct their interactions with human populations.
-- **Specific Elohim-consistent content.** The founding text or oral tradition includes content the framework reads as deriving from the Elohim's broader programme — including but not limited to discussions of cosmic origins, the design of life, the relationship between Earth and other inhabited worlds, the future history of humanity, and the eventual return of the Elohim.
-- **Historical traceability.** The contact event and its founder are historically attested in independent sources beyond the tradition's own internal records.
-- **Textual preservation.** The tradition's core texts have been transmitted with sufficient fidelity that the original content can still be reconstructed.
-- **Resistance to alternative explanations.** The founding narrative is not adequately explained by available alternative hypotheses — psychological, cultural-syncretic, fraudulent, or otherwise.
+The first book also retells biblical stories in which the creators deal with other people.
+Among them are {% <wiki slug="noah"> %}Noah{% </wiki> %} ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={58}> %}2:58{% </libref> %}), {% <wiki slug="abraham"> %}Abraham{% </wiki> %} ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={89}> %}2:89{% </libref> %}), Gideon ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={72}> %}3:72{% </libref> %}), Samson ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={86}> %}3:86{% </libref> %}), Samuel ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={87}> %}3:87{% </libref> %}), Elisha ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={134}> %}3:134{% </libref> %}), Daniel ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={209}> %}3:209{% </libref> %}) and Zechariah ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={233}> %}3:233{% </libref> %}).
+Jonah is called “the prophet” in passing ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={228}> %}3:228{% </libref> %}), and Isaiah appears as the author of his book ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={143}> %}3:143{% </libref> %}; second book {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={124}> %}2:124{% </libref> %}).
+It links none of them with the founding of a religion.{{ <cite id="the-book-which-tells-the-truth" text="[11]" title="The Book Which Tells the Truth" /> }}
 
-{% <claim type="inferred" id="woh-claim-0054"> %}A tradition's classification reflects the cumulative balance of these criteria. The classifications are not point-estimates and are subject to revision as new evidence or interpretation emerges; the catalogue below represents the framework's adopted positions as of the current editorial pass.{% </claim> %}
+## Figures the Raëlian books do not name
 
-### What the classifications do not claim
+The French and English texts of the three books mention none of the people in this table.
 
-Four things the classifications do not claim are worth stating explicitly.
+| Figure | Tradition | Dates | In the tradition |
+|---|---|---|---|
+| Zarathushtra (Zoroaster) | Zoroastrianism | Disputed: proposals run from the 18th to the 6th century BCE,{{ <cite id="24" text="[24]" title="Choksy, Zoroastrianism" /> }} and several scholars doubt that he lived{{ <cite id="2" text="[2]" title="de Jong, Zarathushtra" /> }} | The human prophet to whom Ahura Mazda gave his revelation in seven meetings{{ <cite id="2" text="[2]" title="de Jong, Zarathushtra" /> }} |
+| Orpheus | Orphism (ancient Greece) | A figure of myth; poems were ascribed to him from the 6th century BCE{{ <cite id="25" text="[25]" title="Detienne and Bernabé, Orpheus" /> }} | The Thracian singer on whose authority the movement rested; its followers believed that the soul is immortal and is reborn until its final liberation{{ <cite id="25" text="[25]" title="Detienne and Bernabé, Orpheus" /> }} |
+| Pārśva | Jainism | Perhaps 7th century BCE; the evidence is thin{{ <cite id="3" text="[3]" title="Dundas, Jainism" /> }} | The twenty-third Jina of the present cycle of time{{ <cite id="3" text="[3]" title="Dundas, Jainism" /> }} |
+| Mahāvīra | Jainism | Traditionally 599–527 BCE; by modern reckoning about 490–410 BCE{{ <cite id="3" text="[3]" title="Dundas, Jainism" /> }} | The twenty-fourth Jina, who renounced the world and reached enlightenment{{ <cite id="26" text="[26]" title="Caillat, Mahāvīra" /> }} |
+| Laozi | Daoism | Existence uncertain; the *Dao de jing* is not attested before about 250 BCE{{ <cite id="27" text="[27]" title="Boltz, Laozi" /> }} | The author of that book, revered as a god{{ <cite id="27" text="[27]" title="Boltz, Laozi" /> }} |
+| Confucius (Kongzi) | Confucianism | 551 or 552–479 BCE{{ <cite id="5" text="[5]" title="Ching, Confucius" /> }}{{ <cite id="28" text="[28]" title="Csikszentmihalyi, Confucianism" /> }} | A teacher and sage, to whom students sacrificed as founder of the scholarly tradition{{ <cite id="28" text="[28]" title="Csikszentmihalyi, Confucianism" /> }} |
+| John the Baptist | Mandaeism; also Christianity and Islam | Preached from about 26 or 28 CE{{ <cite id="29" text="[29]" title="Gibson, John the Baptist" /> }} | The prophet of the Mandaeans;{{ <cite id="30" text="[30]" title="Buckley and Albrile, Mandaean Religion" /> }} for Christians the herald of Jesus ({% <libref book="mark" chapter={1} verse={2}> %}Mark 1:2{% </libref> %}); see {% <wiki slug="forerunners"> %}Forerunners{% </wiki> %} |
+| Zhang Daoling | Daoism (Celestial Masters) | 2nd century CE | Received the title of Celestial Master from the deified Laozi in 142 CE{{ <cite id="4" text="[4]" title="Bokenkamp, Daoism" /> }} |
+| Mani | Manichaeism | 216–277 CE{{ <cite id="31" text="[31]" title="Piras, Mani" /> }} | The “Apostle of Jesus Christ” and last of a line of prophets, taught by a heavenly twin{{ <cite id="31" text="[31]" title="Piras, Mani" /> }} |
+| Topiltzin Quetzalcoatl | Toltec and Aztec religion (Mexico) | Known from a sacred history; his kingdom of Tula flourished about 900–1100 CE{{ <cite id="32" text="[32]" title="Carrasco, Quetzalcoatl" /> }} | The priest-king of Tula, or Tollan, closely identified with the god Quetzalcoatl; a source of religious authority who promised to return{{ <cite id="32" text="[32]" title="Carrasco, Quetzalcoatl" /> }} |
+| Guru Nanak | Sikhism | 1469–1539{{ <cite id="33" text="[33]" title="Singh, Nānak" /> }} | The first of ten Gurūs, who had a revelation of the oneness of reality{{ <cite id="33" text="[33]" title="Singh, Nānak" /> }} |
+| Handsome Lake | Longhouse religion of the Iroquois (Haudenosaunee) | 1735–1815{{ <cite id="34" text="[34]" title="St. John, Handsome Lake" /> }} | A Seneca prophet who received messages from the Creator through four messengers in 1799{{ <cite id="34" text="[34]" title="St. John, Handsome Lake" /> }} |
+| The Báb | Bábism; Bahá'í faith | 1819–1850{{ <cite id="35" text="[35]" title="Hutter, Bābīs" /> }} | Declared himself the gate to the hidden imam in 1844;{{ <cite id="35" text="[35]" title="Hutter, Bābīs" /> }} for Bahá'ís a Manifestation of God{{ <cite id="36" text="[36]" title="Bahá'í teaching on Manifestations" /> }} |
+| Bahá'u'lláh | Bahá'í faith | 1817–1892{{ <cite id="37" text="[37]" title="Hutter, Bahāʾīs" /> }} | Declared in 1863 that he was “the one whom God shall manifest”, foretold by the Báb;{{ <cite id="37" text="[37]" title="Hutter, Bahāʾīs" /> }} a Manifestation of God{{ <cite id="36" text="[36]" title="Bahá'í teaching on Manifestations" /> }} |
+| Mirza Ghulam Ahmad | Ahmadiyya | 1835–1908{{ <cite id="38" text="[38]" title="Friedmann, Aḥmadiyah" /> }} | Renewer of Islam and promised Messiah; one of two branches also holds him a prophet without a new law, a claim that mainstream Islam rejects{{ <cite id="38" text="[38]" title="Friedmann, Aḥmadiyah" /> }} |
+| Choe Je-u | Cheondogyo, at first called Donghak (Korea) | 1824–1864{{ <cite id="39" text="[39]" title="Kim, Ch'ŏndogyo" /> }} | Received the Heavenly Way from God in 1860 and died a martyr;{{ <cite id="39" text="[39]" title="Kim, Ch'ŏndogyo" /> }} the voice names itself Sangje ({% <libref book="donggyeong-daejeon-woh" chapter={1} verse={13}> %}*Donggyeong Daejeon* 1:13{% </libref> %}) |
+| Nakayama Miki | Tenrikyō (Japan) | 1798–1887{{ <cite id="40" text="[40]" title="MacWilliams, Nakayama Miki" /> }} | “The Shrine of God”, through whom God the Parent spoke from 1838{{ <cite id="7" text="[7]" title="Tenrikyō, official website" /> }} |
+| Deguchi Nao | Oomoto (Japan) | 1837–1918{{ <cite id="41" text="[41]" title="Murakami, Ōmotokyō" /> }} | Possessed in 1892 by the deity Konjin, at whose command she wrote{{ <cite id="41" text="[41]" title="Murakami, Ōmotokyō" /> }} |
+| Ngô Văn Chiêu | Caodaism (Vietnam) | 1878–1932{{ <cite id="8" text="[8]" title="Ellwood, Cao Dai" /> }} | The first disciple of Cao Đài, who saw the divine eye in a vision in 1921{{ <cite id="9" text="[9]" title="Hoskins, Caodaism" /> }} |
+| Simon Kimbangu | Kimbanguist Church (Congo) | 1887 or 1889–1951{{ <cite id="42" text="[42]" title="Mokoko Gampiot, Kimbanguist Church" /> }}{{ <cite id="43" text="[43]" title="Jules-Rosette, Kimbangu" /> }} | A healer, called the “special envoy” of Jesus Christ; many members believe that he was the Holy Spirit incarnate{{ <cite id="42" text="[42]" title="Mokoko Gampiot, Kimbanguist Church" /> }} |
+| Helena P. Blavatsky | Theosophy | 1831–1891{{ <cite id="44" text="[44]" title="Ellwood, Blavatsky" /> }} | Taught an “ancient wisdom” preserved by hidden masters, the mahatmas{{ <cite id="44" text="[44]" title="Ellwood, Blavatsky" /> }} |
+| L. Ron Hubbard | Scientology | 1911–1986{{ <cite id="45" text="[45]" title="Melton, Hubbard" /> }} | The founder, whose writings on Scientology are the church's scripture{{ <cite id="45" text="[45]" title="Melton, Hubbard" /> }} |
 
-**The classifications are not a canon ranking or an authenticity verdict.** The canon gives no tiers; the scale is the corpus's heuristic for organising comparison, and a tier records a working position, not a finding that a contact did or did not occur.
+Several other modern religions also go back to one person.
+Thelema rests on *The Book of the Law*, which the English occultist Aleister Crowley (1875–1947) said that a being named Aiwass dictated to him in 1904.{{ <cite id="46" text="[46]" title="Urban, Crowley" /> }}
+Wicca grew up in England in the 1940s around Gerald Gardner (1884–1964), who said that a group of hereditary witches had initiated him.{{ <cite id="47" text="[47]" title="Pearson, Wicca" /> }}
+Sun Myung Moon (1920–2012) founded the Unification Church in Korea in 1954 and said that Jesus had appeared to him at Easter 1936.{{ <cite id="48" text="[48]" title="Barker, Unification Church" /> }}{{ <cite id="51" text="[51]" title="Calamur, NPR 2012" /> }}
 
-**The classifications do not claim that traditions in lower tiers are without value.** A "likely" or even "unlikely" tradition may preserve genuine human spiritual and ethical wisdom, may serve its practitioners well, and may make substantial cultural contributions. The classifications concern only how a tradition's founding narrative compares with the canon's account of contact, not the broader question of religious value.
+## Lists within the traditions
 
-**The classifications do not claim universal contact-source uniformity.** The framework does not read all authentic contacts as having occurred at the same level of clarity or with the same Elohim representatives. Some traditions reflect more substantial and extended contact (Judaism, Christianity); others reflect briefer or more peripheral contact preserved in compressed form. The tier system collapses this variation into discrete categories for cataloguing convenience.
+Several religions keep lists of their own, which overlap only in part.
+A messenger honored by one community may be rejected by another: Muslims, for example, do not accept the claims of the Báb and Bahá'u'lláh to a revelation after Muhammad.{{ <cite id="37" text="[37]" title="Hutter, Bahāʾīs" /> }}
 
-**The classifications are not final.** The framework's reading is open to revision. Future evidence or interpretation may move traditions between tiers, and the catalogue below is a snapshot of the corpus's current positions rather than a fixed adjudication.
+- **Judaism.** The Babylonian Talmud speaks of forty-eight prophets and seven prophetesses: Sarah, Miriam, Deborah, Hannah, Abigail, Huldah and Esther.{{ <cite id="49" text="[49]" title="Babylonian Talmud, Megillah 14a" /> }}
+- **Islam.** The Qur'an names twenty-five prophets, among them Abraham, Moses, Elijah and Jesus. Totals in later sources go as high as 224,000.{{ <cite id="50" text="[50]" title="Wheeler, Prophets" /> }}
+- **Buddhism.** An early text tells of six buddhas before Gautama.{{ <cite id="15" text="[15]" title="Reynolds and Hallisey, Buddha" /> }}
+- **Manichaeism.** Mani placed himself at the end of a line that ran from Adam and Enoch through Zoroaster, Buddha and Jesus.{{ <cite id="31" text="[31]" title="Piras, Mani" /> }}
+- **Bahá'í faith.** The Manifestations of God include Abraham, Krishna, Zoroaster, Moses, Buddha, Jesus, Muhammad, the Báb and Bahá'u'lláh.{{ <cite id="36" text="[36]" title="Bahá'í teaching on Manifestations" /> }}
+- **Caodaism.** Its founding messages set out to join the teachings of Buddha, Confucius and Laozi with those of Jesus, Moses and Muhammad.{{ <cite id="9" text="[9]" title="Hoskins, Caodaism" /> }}
 
-## The catalogue of religious traditions
+## In Wheel of Heaven
 
-The catalogue below covers the principal religious traditions of historical and contemporary significance, classified by the five-tier system described above. The catalogue is not exhaustive; coverage is most complete for traditions with substantial historical documentation and existing dedicated wiki entries. Traditions are ordered by approximate historical period, most recent first.
+{% <claim type="direct" id="woh-claim-0077"> %}The Raëlian books name several figures as messengers of the Elohim{% </claim> %} and say that “almost all the religious books allude to us more or less clearly” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={54}> %}first book 5:54{% </libref> %}).
+The Messages give no list, order or exact number of the prophets.
+Wheel of Heaven follows the books' account: {% <claim type="framework" id="woh-claim-0038"> %}the prophets of whom these books speak were people whom the Elohim contacted, instructed and sent, each to a particular people and age{% </claim> %}.
 
-{% <info title="Explore the data"> %}
-This catalogue is available as a downloadable dataset — the [Prophets & Religions Catalogue](/datasets/prophets-and-religions/) gives all 48 traditions with founder, period, framework-relevant content, and the corpus's comparative tier as CC0 CSV and JSON.
-{% </info> %}
+{% <claim type="inferred" id="woh-claim-0054"> %}Because the books leave most of the guests at the meal unnamed, and warn of false prophets, every further name is a judgment that the site must give reasons for and may revise{% </claim> %} ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={64}> %}second book 2:64{% </libref> %}; “The Keys” {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={179}> %}3:179{% </libref> %}).
+Its timeline makes such judgments.
+It reads Zarathushtra as a Persian witness to contact with the Elohim, and places the Báb, Bahá'u'lláh, Choe Je-u, Nakayama Miki, Deguchi Nao and the first Caodaists beside Joseph Smith among the late prophets of the Age of Pisces.
 
-| Tradition | Period | Founder(s) / Prophet(s) | Principal content relevant to framework | Tier |
-|---|---|---|---|---|
-| **[Raëlism](../raelism/)** | 1973–present | [Claude Vorilhon (Raël)](../rael/) | Direct first-person contact narrative; Elohim creation account; cosmic-chain doctrine; embassy project | Canonical |
-| Eckankar | 1965–present | Paul Twitchell | Soul-travel doctrine; eclectic syncretism drawing on Sant Mat | Unlikely |
-| Wicca | 1953–present | Gerald Gardner | Reconstructed nature religion; goddess theology; horned-god theology | Unlikely |
-| **Caodism (Đạo Cao Đài)** | 1921–present | Ngô Văn Chiêu | Syncretism of Eastern and Western religions; spirit-communication narratives; supreme-being doctrine | Highly likely |
-| Thelema | 1900–present | Aleister Crowley | The *Book of the Law* (1904); Cairo working; Aiwass-contact narrative; "do what thou wilt" ethics | Highly unlikely |
-| Ōmoto (大本) | 1892–present | Nao Deguchi (出口 なお) | Spirit possession; transformation-of-the-world doctrine; influence on subsequent Japanese new religions | Highly likely |
-| Tenrikyō (天理教) | 1838–present | Nakayama Miki (中山 みき) | Direct contact with *Oyagami* (God the Parent); world-renewal doctrine; *Ofudesaki* scripture | Highly likely |
-| **Mormonism (LDS)** | 1830–present | Joseph Smith | Moroni visitation narrative; embodied-God and plural-gods theology; *Kolob*, a governing star near God's throne; plurality-of-worlds doctrine | Not graded (named in Raël's commentary, LWTE 3:27) |
-| Bahá'í Faith | 1844–present | The Báb; Bahá'u'lláh; 'Abdu'l-Bahá | Progressive revelation doctrine; unity of religions; world-government doctrine | Highly likely |
-| **Sikhism** | 15th c. CE–present | Guru Nanak | Monotheism; divine name; ten-guru lineage; *Guru Granth Sahib* | Likely |
-| **Islam** | 7th c. CE–present | [Muhammad](../muhammad/) | Quranic revelation; Gabriel-contact narrative; eschatological doctrine; final-prophet doctrine | Canonical |
-| **Christianity** | 1st c. CE–present | [Jesus](../jesus/) of Nazareth; the apostles | Incarnation; resurrection; Second Coming doctrine; apocalyptic literature; Trinity doctrine | Canonical |
-| Manichaeism | 3rd–14th c. CE | Mani | Dualism; light–darkness cosmology; world-religions-synthesis doctrine; once a world religion in its own right | Highly likely |
-| Mithraism | 1st c. BCE–4th c. CE | — | Roman mystery religion; Mithras as solar-bull-slayer; seven-grade initiation; possible Iranian roots | Likely |
-| Hermeticism | 1st c. BCE onward | (Hermes Trismegistus; pseudepigraphic) | *Corpus Hermeticum*; cosmic-correspondence doctrine; *Emerald Tablet*; foundational for Western esotericism | Likely |
-| Gnosticism (Sethian, Valentinian, etc.) | 1st–4th c. CE | Various | Demiurge theology; Elohim-as-archons readings; pneumatic anthropology; substantial textual corpus (Nag Hammadi) | Likely |
-| Eleusinian Mysteries | 14th c. BCE–4th c. CE | (mythologically: Demeter) | Death-and-rebirth initiation; agricultural cosmology; secrecy ethos | Likely |
-| Orphism | 6th c. BCE onward | (mythologically: Orpheus) | Soul–body dualism; reincarnation; cosmogonic poems; influence on Plato | Likely |
-| **Shintō (神道)** | 3rd c. BCE–present | — | Kami theology; ancestor veneration; sacred-place cosmology; imperial-ancestral myth | Likely |
-| **Taoism** | 4th c. BCE–present | Laozi (老子) | The *Tao Te Ching*; *Zhuangzi*; cosmic *Tao*; immortality traditions | Likely |
-| Confucianism | 5th c. BCE–present | Kongzi (Confucius, 孔子) | Ethical-political philosophy; ancestor veneration; ritual propriety; Five Classics | Likely |
-| **Buddhism** | 5th c. BCE–present | Siddhārtha Gautama (the Buddha) | Four Noble Truths; Eightfold Path; *anatta*; *karma*; *nirvana*; vast textual canon | Canonical |
-| **Judaism** | 13th c. BCE–present | [Moses](../moses/); the Hebrew prophets; the patriarchs | Hebrew Bible; covenant theology; messianic doctrine; the [Elohim](../elohim/) themselves | Canonical |
-| Zoroastrianism | 7th c. BCE–present | Zarathustra (Zoroaster) | Ahura Mazda; dualism (Ahura Mazda vs Angra Mainyu); eschatology; resurrection doctrine; influence on subsequent traditions | Highly likely |
-| **Hinduism** | 15th c. BCE–present | — (Vedic *rishis*) | Vedas, Upanishads, Bhagavad Gita, Mahabharata, Ramayana; *atman*–*brahman*; *avatar* doctrine; cyclical cosmology | Highly likely |
-| Vedic religion (pre-Hindu) | 15th c. BCE–6th c. BCE | — (Vedic *rishis*) | The four Vedas; *rishi*-contact narratives; soma rituals; Indo-Aryan religion | Highly likely |
-| Jainism | 9th c. BCE–present | Parshvanatha; Mahavira | Twenty-four *tirthankaras*; *ahimsa*; ascetic tradition; jiva–ajiva dualism | Highly likely |
-| Sabaean / Harranian tradition | 12th c. BCE–10th c. CE | Hermes / Idris / Enoch | Sabian astral religion; the Harranian Sabians; transmission of late antique pagan philosophy to Islamic philosophy | Highly likely |
-| Ancient Egyptian religion | 31st c. BCE–4th c. CE | — | The *netjeru* (Ennead, Ogdoad); afterlife doctrine; pyramid and coffin texts; *Book of the Dead*; long temple tradition | Highly likely |
-| Sumerian religion | 31st c. BCE–6th c. BCE | — | {% <wiki slug="anunnaki"> %}The Anunnaki{% </wiki> %}; *Enuma Elish*; *Gilgamesh*; the deluge tradition; cuneiform sources | Highly likely |
-| Akkadian / Babylonian religion | 24th c. BCE–6th c. BCE | — | Continuation of Sumerian theology in Semitic form; *Enuma Elish*; astrological tradition | Highly likely |
-| Canaanite religion | 24th c. BCE–6th c. BCE | — | El, Baal, Asherah, Mot, Yam; Ugaritic texts; substrate of Hebrew Bible terminology | Highly likely |
-| Hittite religion | 17th c. BCE–8th c. BCE | — | "Thousand gods" syncretic pantheon; Anatolian–Hurrian–Mesopotamian fusion | Likely |
-| Indo-European religion (reconstructed) | 4th millennium BCE | — | Reconstructed proto-tradition; *Dyēus Pətḗr* (sky-father); thunder god; threefold social-functional theology (Dumézil) | Likely |
-| Maya religion | 1st millennium BCE–16th c. CE | — | Long Count calendar; the *Popol Vuh*; astronomical-religious complex; world-age doctrine | Likely |
-| Aztec religion | 14th–16th c. CE | — | Five-suns cosmology; Quetzalcoatl; calendrical-religious complex | Likely |
-| Inca religion | 13th–16th c. CE | — | Viracocha; solar theology; *huacas*; Andean cosmology | Likely |
-| Norse religion | 1st millennium CE | — | The Æsir and Vanir; *Eddas*; Ragnarök; world-tree (Yggdrasil) cosmology | Likely |
-| Celtic religion | 1st millennium BCE–1st millennium CE | (druids) | Polytheism; otherworld traditions; druidic priesthood; partial preservation in Welsh and Irish texts | Likely |
-| Slavic religion | 1st millennium CE | — | Perun; Veles; pre-Christian Slavic mythology; partial textual preservation | Likely |
-| African Traditional Religions | Various antiquity–present | Various | Yoruba (Orisha); Akan; Bantu; Vodun (West Africa); diverse regional traditions | Likely |
-| Native American traditions | Various antiquity–present | Various | Diverse traditions across the Americas; star-people contact narratives in many traditions | Likely |
-| Polynesian traditions | Various antiquity–present | Various | Hawaiian, Maori, Tongan, Samoan; the *Kumulipo*; voyaging-knowledge religion | Likely |
-| Greco-Roman religion | 8th c. BCE–4th c. CE | — | The Olympian pantheon; mystery cults; philosophical-religious schools (Stoicism, Neoplatonism) | Likely |
-| Theosophy | 1875–present | Helena Blavatsky | Esoteric synthesis; root-races doctrine; ascended-masters; influence on subsequent occult and New Age traditions | Unlikely |
-| Anthroposophy | 1912–present | Rudolf Steiner | Spiritual science; Christian mysticism; biodynamic agriculture; Waldorf education | Unlikely |
-| Scientology | 1954–present | L. Ron Hubbard | Thetan theology; auditing; the Xenu narrative; cosmic-history doctrine | Highly unlikely |
-| New Age movement | 20th c.–present | (various) | Eclectic syncretism; channelling; reincarnation; energy-and-vibration doctrine | Unlikely (varies by branch) |
-
-### Notes on selected classifications
-
-Several of the classifications in the catalogue above warrant specific comment, since the framework's adopted positions are not always obvious from the tradition's surface characteristics.
-
-**Mormonism, not graded.** Mormonism is the one tradition in the catalogue left off the scale. Raël names Joseph Smith, in his own commentary in the third book, among the envoys of the creators whose return Raëlians await (LWTE 3:27), and the founding book lists "the Mormons" among the religions that allude to the creators "more or less clearly" (TBWTT 5:54); the dictated message does not place Smith at Yahweh's table or among the predecessors of the last prophet. Neither passage grades the LDS founding, and the corpus returns no authenticity verdict on it. What the corpus records is resemblance. Scripture produced by Smith contains an embodied God (D&C 130:22), plural creators (Abraham 4:1), a plurality of created and inhabited worlds (D&C 76:24), and a named governing star near God's throne, Kolob (Abraham 3:2–3) — features that resemble the canon's embodied, plural creators, its chain of created creators, and its plurality of created humanities. The resemblance is recorded as resemblance only: not dependence in either direction, not identity of referents (Kolob is not identified with the Elohim's star, nor Moroni with an Elohim emissary), and not evidence for the authenticity of the LDS founding or for any tier. The [Joseph Smith](../joseph-smith/) entry sets out the comparison.
-
-**Caodism as highly likely.** Caodism (Đạo Cao Đài), the 1921 Vietnamese syncretic religion founded by Ngô Văn Chiêu, integrates Buddhism, Confucianism, Taoism, Christianity, Islam, and Vietnamese folk traditions under a supreme-being theology, with substantial spirit-communication content as part of its founding narrative. The corpus reads the founding narrative and the syncretic-revelation pattern as consistent with the canon's account of contact, with the high-syncretism feature distinguishing it from more exclusivist contact traditions.
-
-**Tenrikyō and Ōmoto as highly likely.** Both are Japanese new religious movements whose founders reported direct experiences of divine contact (Nakayama Miki of Tenrikyō: contact with *Oyagami*/God-the-Parent in 1838; Nao Deguchi of Ōmoto: spirit-possession contact in 1892), with each developing a tradition that includes world-renewal eschatology and substantial scripture (the *Ofudesaki* of Tenrikyō; the *Reikai Monogatari* of Ōmoto). The corpus reads the founder-contact narratives as close comparanda to the canon's account of contact, and the resulting traditions as preserving comparable content despite substantial cultural specificity.
-
-**Zoroastrianism as highly likely rather than canonical.** Zoroastrianism is one of the historically most influential religions and arguably the source of several doctrinal features (eschatology, dualism, resurrection, angelology) that subsequently shaped Judaism, Christianity, and Islam. It does not carry the canonical label because the dictated message does not name Zarathustra, and the label records only the canon's naming. Within the open tiers, the highly-likely placement reflects the relative scarcity of well-preserved primary Zoroastrian texts (the Gathas of Zarathustra are preserved but the bulk of the Avesta has been transmitted in compromised form) rather than any judgement about the authenticity of Zarathustra's founding contact.
-
-**Theosophy and Anthroposophy as unlikely.** Both are 19th- and early-20th-century esoteric synthetic traditions (Blavatsky's *The Secret Doctrine*, 1888; Steiner's *Occult Science*, 1909) with substantial elaborate cosmologies, claimed contact with ascended masters or higher beings, and influential subsequent traditions (the New Age movement in part descends from Theosophy; Waldorf education and biodynamic agriculture descend from Anthroposophy). The framework reads both as substantially derived from documentable human sources (Theosophy from a synthesis of Hindu, Buddhist, and Western esoteric materials; Anthroposophy from a synthesis of Goethean science, Christian mysticism, and Theosophical content) rather than from contact of the kind the canon describes, while recognising the cultural and intellectual value of both traditions.
-
-**Scientology as highly unlikely.** The classification of Scientology in the highly-unlikely tier is the lowest placement in the contemporary catalogue. The reasoning is that Scientology's founding narrative (the Xenu cosmology, the broader cosmic-history doctrine, the thetan theology) is read by the framework as substantially fabricated by L. Ron Hubbard, with documentable origins in Hubbard's earlier science-fiction writing and Dianetics work and without the contact-event substrate that would make the originative-contact hypothesis available. The classification is a judgment about the founding narrative, not about contemporary practitioners.
-
-**Thelema as highly unlikely.** Thelema's founding event is the 1904 Cairo working in which Aleister Crowley received the *Book of the Law* from a discarnate intelligence named Aiwass. The framework reads the Cairo working as a documentable case of altered-state experience (consistent with Crowley's broader work in ritual magic and altered-state induction) with Aiwass as a psychological rather than non-terrestrial entity, and reads the resulting text and tradition as Crowley's elaboration of his own broader synthesis of Eastern, Western esoteric, and personal-ethical material. The classification reflects the strong cultural-influence and personal-creation pattern of the Thelemic founding rather than a contact pattern of the kind the framework reads as characteristic.
-
-### Excluded categories
-
-Several categories of religious phenomena are deliberately excluded from the catalogue above.
-
-- **Strictly philosophical or ethical traditions** without religious-contact content (Epicureanism, Stoicism in its non-religious phases, secular humanism) are excluded as not falling within the catalogue's scope.
-- **Modern revivalist or reconstructionist movements** of older traditions (modern Druidry, Heathenry, Hellenismos, Kemetism) are not separately classified; they inherit the classification of the older traditions they reconstruct.
-- **Hybrid New Age and esoteric movements** without strong founder-contact narratives are noted in aggregate under "New Age movement" rather than catalogued individually.
-- **Specific Christian denominations** beyond the major branches inherit Christianity's canonical label, with Mormonism treated separately (not graded; see the note above).
-- **Specific Buddhist schools** (Theravada, Mahayana, Vajrayana, Zen, Pure Land) inherit Buddhism's canonical classification; specific Hindu schools inherit Hinduism's highly-likely classification.
-
-## The catalogue of prophets and founders
-
-The catalogue below lists the principal prophets, founders, and visionary figures associated with the traditions catalogued above. Where the prophet's own wiki entry exists, the figure's name is linked.
-
-| Prophet / Founder | Tradition | Approximate dates | Principal contact narrative | Tier |
-|---|---|---|---|---|
-| **[Claude Vorilhon (Raël)](../rael/)** | Raëlism | 1946–present | 1973 Clermont-Ferrand contact with Yahweh; 1975 contact and Elohim-planet visit | Canonical |
-| Joseph Smith | Mormonism | 1805–1844 | Reported Moroni visitations from 1823; First Vision (1820) | Not graded (named in Raël's commentary, LWTE 3:27) |
-| Báb (Siyyid 'Ali Muhammad) | Bahá'í Faith | 1819–1850 | Self-declaration as the Báb (Gate) in 1844 | Highly likely |
-| Bahá'u'lláh | Bahá'í Faith | 1817–1892 | Garden of Riḍván declaration (1863) | Highly likely |
-| Aleister Crowley | Thelema | 1875–1947 | Cairo working (1904); reception of *Book of the Law* from Aiwass | Highly unlikely |
-| Nakayama Miki | Tenrikyō | 1798–1887 | 1838 contact with *Oyagami* (God the Parent) | Highly likely |
-| Nao Deguchi | Ōmoto | 1837–1918 | 1892 spirit possession by Ushitora-no-Konjin | Highly likely |
-| Ngô Văn Chiêu | Caodism | 1878–1932 | Spirit-communication contacts beginning 1921 | Highly likely |
-| Helena Blavatsky | Theosophy | 1831–1891 | Claimed contact with the Mahatmas / ascended masters | Unlikely |
-| Rudolf Steiner | Anthroposophy | 1861–1925 | Claimed clairvoyant access to the Akashic record | Unlikely |
-| Paul Twitchell | Eckankar | 1909–1971 | Claimed succession from a line of ECK masters | Unlikely |
-| Gerald Gardner | Wicca | 1884–1964 | Claimed initiation into an existing New Forest coven | Unlikely |
-| L. Ron Hubbard | Scientology | 1911–1986 | Dianetics (1950) developed without explicit contact narrative; Xenu cosmology developed subsequently | Highly unlikely |
-| Guru Nanak | Sikhism | 1469–1539 | Direct experience of the divine in 1499 | Likely |
-| **[Muhammad](../muhammad/)** | Islam | c. 570–632 CE | Quranic revelations via Gabriel from 610 CE | Canonical |
-| **[Jesus](../jesus/) of Nazareth** | Christianity | c. 4 BCE – c. 30 CE | Baptism vision; Transfiguration; the broader ministry | Canonical |
-| Mani | Manichaeism | 216–276 CE | First revelation at age 12; second at age 24 | Highly likely |
-| Laozi (老子) | Taoism | 6th c. BCE (traditional) | Authorship of *Tao Te Ching*; departure to the west | Likely |
-| Kongzi (Confucius) | Confucianism | 551–479 BCE | No contact narrative; teacher and ethical reformer | Likely |
-| **Siddhārtha Gautama (the Buddha)** | Buddhism | c. 563–483 BCE | Enlightenment under the Bodhi tree | Canonical |
-| Mahavira | Jainism | c. 599–527 BCE | Enlightenment after twelve years of asceticism | Highly likely |
-| Parshvanatha | Jainism (earlier *tirthankara*) | c. 8th c. BCE | Twenty-third of twenty-four *tirthankaras* | Highly likely |
-| Zarathustra (Zoroaster) | Zoroastrianism | c. 1500–500 BCE (dating contested) | Vision of Ahura Mazda; the Gathas | Highly likely |
-| **[Moses](../moses/)** | Judaism | c. 13th c. BCE | Burning bush; Sinai theophany; sustained contact across forty years | Canonical |
-| Abraham | Judaism (patriarchal period) | c. 2nd millennium BCE | Covenant theophany; Sodom-and-Gomorrah contact | Highly likely |
-| Enoch (Hanokh) | Antediluvian period | (mythological) | Walked with God; translated to heaven | Highly likely |
-| Noah | Antediluvian / postdiluvian period | (mythological) | Pre-flood instructions; covenant after flood | Highly likely |
-| Hermes Trismegistus / Thoth / Idris | Sabaean / Hermetic | (pseudepigraphic / mythological) | Variable across traditions | Highly likely |
-| Vedic *rishis* (Vyasa, Vasishtha, Vishvamitra, etc.) | Vedic / Hindu | 2nd millennium BCE | Reception of the Vedas | Highly likely |
-
-## Open questions
-
-Several open questions about the catalogue's scope and methodology deserve explicit registration.
-
-- **The treatment of Mormonism.** The catalogue leaves Mormonism ungraded: Smith is named among the envoys only in Raël's commentary (LWTE 3:27), and the corpus records the resemblance between LDS cosmology and the canon without an authenticity verdict on the founding. Post-Smith LDS doctrinal development (the introduction and later renunciation of plural marriage, the priesthood policy regarding Black members, the various sectarian developments after Smith's death) lies outside that comparison. Whether and how the tradition should be placed on the scale is an open question.
-- **The treatment of Christianity's textual development.** Christianity is classified as canonical, but the framework's adopted position acknowledges substantial subsequent transformation: the Pauline interpretive overlay, the late-antique theological synthesis, the council-period doctrinal definitions, the various subsequent denominational developments. The relationship between the framework's reading of the Jesus contact and its assessment of the subsequent Christian tradition is treated in the Christianity entry but remains an active interpretive area.
-- **The collective-prophet question.** Several traditions (Hinduism, ancient Egyptian, ancient Sumerian, Shinto, the Native American and African traditions) have no single founding prophet but rather a collective tradition developed over many generations. The framework's reading of these traditions depends on the assumption that authentic contact can be distributed across many figures and across long time-periods, rather than requiring a single founding-contact event. The methodology for assessing collective traditions is less developed than for single-prophet traditions and represents an open area.
-- **The boundary between contact-bearing and human syncretism.** Several traditions explicitly synthesise elements from earlier traditions (Caodism, Bahá'í, Manichaeism, Theosophy, Anthroposophy). The classifications distinguish between syncretism the corpus reads as carrying content comparable to the canon's account of contact (Caodism, Bahá'í, Manichaeism — placed highly likely) and substantially-human syncretism (Theosophy, Anthroposophy — placed unlikely). The criteria by which this distinction is made are partly methodological and partly substantive, and represent an active interpretive area.
-- **The treatment of indigenous and shamanic traditions.** Many indigenous traditions (across the Americas, Australia, Africa, Siberia, and elsewhere) have substantial founder-figure or culture-hero narratives whose specific historical content is difficult to assess. The catalogue above treats these collectively under "likely" but the individual traditions vary substantially in their content and would warrant individual treatment as the wiki's coverage expands.
-
-## See also
-
-- [Religion](../religion/)
-- [Bible](../bible/)
-- [Raëlism](../raelism/)
-- [Elohim](../elohim/)
-- [Genesis](../genesis/)
-- [Jesus](../jesus/)
-- [Moses](../moses/)
-- [Muhammad](../muhammad/)
-- [Raël](../rael/)
-- [Apocalypse](../apocalypse/)
-- [Cosmic Chain](../cosmic-chain/)
-
-## References
-
-Vorilhon, Claude (Raël). *The Book Which Tells the Truth* (1974) and *Extraterrestrials Took Me to Their Planet* (1976), collected as *Message from the Designers* (Raëlian Foundation, current English edition).
-
-Sendy, Jean. *La Lune, clé de la Bible*. Julliard, 1968.
-
-Sendy, Jean. *Ces dieux qui firent le ciel et la terre*. Robert Laffont, 1969. English: *Those Gods Who Made Heaven and Earth*. Berkley, 1972.
-
-Smart, Ninian. *The World's Religions*. 2nd ed. Cambridge University Press, 1998. [Standard reference for the comparative-religion overview adopted as the encyclopedic baseline.]
-
-Eliade, Mircea. *A History of Religious Ideas*. 3 vols. University of Chicago Press, 1978–1985.
-
-Eliade, Mircea, ed. *The Encyclopedia of Religion*. 16 vols. Macmillan, 1987. [Foundational reference for the historical and comparative treatment of individual traditions.]
-
-Smith, Joseph. *The Book of Mormon* (1830); *Doctrine and Covenants*; *Pearl of Great Price*. [Standard LDS scriptures.]
-
-Bahá'u'lláh. *The Kitáb-i-Aqdas*. 1873. [Principal Bahá'í scripture.]
-
-Nakayama Miki. *Ofudesaki*. 19th c. [Principal Tenrikyō scripture.]
-
-Hutchison, William R. *Religious Pluralism in America: The Contentious History of a Founding Ideal*. Yale University Press, 2003.
-
-Stark, Rodney. *The Rise of Christianity: A Sociologist Reconsiders History*. Princeton University Press, 1996.
-
-Boyce, Mary. *Zoroastrians: Their Religious Beliefs and Practices*. 2nd ed. Routledge, 2001.
-
-Ferrer, Daniel C., ed. *Caodaism: A New Religion*. Hartford Institute, 2009.
-
-Reader, Ian. *Religion in Contemporary Japan*. University of Hawaii Press, 1991.
-
-Pew Research Center. *The Future of World Religions: Population Growth Projections, 2010–2050*. 2015. <https://www.pewresearch.org/religion/2015/04/02/religious-projections-2010-2050/>
-
-"List of religions and spiritual traditions." *Wikipedia*. <https://en.wikipedia.org/wiki/List_of_religions_and_spiritual_traditions>
-
-"List of founders of religious traditions." *Wikipedia*. <https://en.wikipedia.org/wiki/List_of_founders_of_religious_traditions>
-
-"Major religious groups." *Wikipedia*. <https://en.wikipedia.org/wiki/Major_religious_groups>
+The religions themselves name other sources: one God, a deity of their own, or a human being's awakening.
+For Muslims the line of prophets ends with Muhammad.
