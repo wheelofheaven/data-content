@@ -112,7 +112,7 @@ In an essay printed in 1788 he compared the gods of Greece, Italy and India, and
 
 In Germany the study of myth met the study of folktales.
 Wilhelm Grimm held that the tales shared by the peoples of Europe and India were an inheritance from Indo-European antiquity and the remains of broken-down myths.
-Theodor Benfey, in his edition of the Indian *Panchatantra* (1859), argued instead that most of them had been invented in India and had travelled west.{{ <cite id="the-folktale-the-working-definition-of-the-motif-the-smallest-element-in-a-tale-" text="[32]" title="Thompson, The Folktale, pp. 368–380" /> }}
+Theodor Benfey, in his edition of the Indian *Panchatantra* (1859), argued instead that most of them had come from India and had traveled west.{{ <cite id="the-folktale-the-working-definition-of-the-motif-the-smallest-element-in-a-tale-" text="[32]" title="Thompson, The Folktale, pp. 368–380" /> }}
 
 Müller explained myth by language.
 In his view the earliest speakers of the Indo-European languages described sunrise and sunset in words that sounded like the acts of persons, and later generations took the words for stories.
