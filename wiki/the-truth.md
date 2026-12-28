@@ -1,361 +1,132 @@
 +++
 title = "The Truth"
 slug = "the-truth"
-description = "The Truth (French *la Vérité*; Hebrew אֱמֶת *emet*) is the foundational opening chapter of Claude Vorilhon's *The Book Which Tells the Truth* (1974), in which the Elohim officer the Bible calls Yahweh gives Vorilhon a decoded reading of Genesis — creation as laboratory work, Adam and Eve, the Serpent, the expulsion, the Flood, Babel. By extension, in the Wheel of Heaven framework 'the Truth' names the historical reality that chapter recovers: the record of the Elohim's work on Earth, preserved but mystified across the religious traditions and readable again once the supernatural overlay is stripped away."
+description = "The Truth is the second chapter of Raël's first book (1974), a reading of Genesis as the work of visitors from space, and a Raëlian name for its whole message."
 template = "wiki-page.html"
 toc = true
 
 [extra]
 category = "Theology & Traditions"
-claim_type = "framework"
+entry_type = "concept"
+claim_type = "direct"
 core_claim_ids = ["woh-claim-0039"]
 core_versions = { woh-claim-0039 = "0.1.0" }
-editorial_pass = "2026-07"
-entry_type = "concept"
-alternative_names = ["la Vérité (French)", "The Truth (chapter of *Le Livre qui dit la vérité*)", "the message (Raëlian usage)", "*emet* (אֱמֶת, Hebrew)", "*aletheia* (ἀλήθεια, Greek)"]
-timeline = ["multi-age"]
+editorial_pass = "2026-12"
+summary = "The Truth is a Raëlian term. It is the title of the second chapter of The Book Which Tells the Truth (1974), in which a visitor from another planet explains the first twenty-two chapters of Genesis as the record of scientific work. The books also use the phrase for their message as a whole."
+alternative_names = ["*La Vérité* (French)"]
 see_also = [
-    { title = "The Tradition", path = "wiki/the-tradition", description = "The preserved transmission channel through which The Truth has been carried across millennia." },
-    { title = "Elohim", path = "wiki/elohim", description = "The civilization whose history is the specific content The Truth recovers." },
-    { title = "Hebrew Bible", path = "wiki/hebrew-bible", description = "The principal religious text whose mystified vocabulary etymological recovery decodes." },
-    { title = "Wheel of Heaven", path = "wiki/wheel-of-heaven", description = "The corpus whose restoration project is the recovery of The Truth." },
-    { title = "Kabbalah", path = "wiki/kabbalah", description = "One esoteric tradition read as preserving the historical content in mystified form." },
-    { title = "World Age", path = "wiki/world-age", description = "The precessional framework structuring the historical reality The Truth recovers." },
+    { title = "Genesis", path = "/wiki/genesis/", description = "The biblical book on which the chapter comments." },
+    { title = "Message from the Designers", path = "/wiki/message-from-the-designers/", description = "The three Raëlian books, their editions and their reception." },
+    { title = "Raëlism", path = "/wiki/raelism/", description = "The movement founded on the books." },
+    { title = "Reference Corpus of the Raëlian Canon", path = "/wiki/reference-corpus-of-the-raelian-canon/", description = "Which parts of the books are dictated and which are commentary." },
+    { title = "Elohim", path = "/wiki/elohim/", description = "The Hebrew word that the chapter translates in its own way." },
+    { title = "The Tradition", path = "/wiki/the-tradition/", description = "A related term." },
+    { title = "The Dragon Curve", path = "/articles/the-dragon-curve/", description = "An essay on the great sea creatures of Genesis 1:21 and the chapter." },
+]
+references = [
+    { id = "the-book-which-tells-the-truth", locator = "1:44; 2:1–90; 3:288; 5:19–21; 5:51–56; 6:26; 7:81", note = "Quoted from the English text in the Wheel of Heaven library, translated from the French. The first Message, 1974." },
+    { id = "lets-welcome-the-extraterrestrials", locator = "1:131–134; 2:22; 3:5; 4:88", note = "1979. Chapters 1 and 3 are Raël's own commentary; chapter 4 collects texts signed by members." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "3:181", note = "1975. Chapter 3, “The Keys”, is presented by Raël as dictated and is quoted apart from the Message." },
+    { id = "sendy-ere-du-verseau", locator = "p. 27", note = "Read directly in French." },
+    { id = "the-qur-an", locator = "Qur'an 4:46; 5:13", note = "Arabic text; plain rendering." },
+    { title = "Taḥrīf, in The Concise Oxford Dictionary of World Religions", author = "John Bowker (ed.)", date = "1997", url = "https://www.encyclopedia.com/religion/dictionaries-thesauruses-pictures-and-press-releases/tahrif", note = "Read in the online reprint at Encyclopedia.com." },
+    { id = "the-book-of-mormon", locator = "1 Nephi 13:24–29 (chapter 3 in the division of 1830)", note = "Read directly." },
+    { title = "On Socialisation and Rebellion: A Sociological Analysis of the Religious Experiences of Young Jehovah's Witnesses", author = "Andrew Holden", date = "2002", url = "https://www.lancaster.ac.uk/fass/resources/sociology-online-papers/papers/holden-on-socialisation.pdf", note = "The passages on the term read directly." },
+    { id = "aliens-adored", locator = "pp. 31, 100", note = "The passages on the first book read directly." },
+    { id = "extraterrestrial-exegesis-the-ra-lian-movement-as-a-biblical-religion-nova-relig", locator = "Nova Religio 14/2 (2010), pp. 14–33", note = "Known from its published abstract." },
+    { title = "International Raëlian Movement, in Critical Dictionary of Apocalyptic and Millenarian Movements", author = "Robert Pearson Flaherty", date = "2021", url = "https://www.cdamm.org/articles/international-raelian-movement", note = "Read directly." },
+    { id = "skinner-genesis-icc", locator = "pp. 4–5", note = "Read directly." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Foundational chapter of *The Book Which Tells the Truth* (1974); the framework's name for the recovered historical reality preserved in mystified form across the religious traditions"],
-    ["principal_source_anchor", "*Le Livre qui dit la vérité* (*The Book Which Tells the Truth*, 1974), 'The Truth' chapter — Vorilhon's foundational source text"],
-    ["framework_definition", "The underlying historical reality — the Elohim, their work on Earth across the precessional ages, and the contact moments the religious traditions record — preserved but mystified, and recoverable through etymological and rational reading of the source texts"],
-    ["methodological_framework", "Vorilhon's etymology-as-'science of the truth' (recovering the original meaning of religious vocabulary); Jean Sendy's four conditions for reading the Hebrew Bible (know the Bible; know the possibilities and limits of space flight; hold current biology / prehistory / history / evolution; refuse 'explanation by the Inexplicable')"],
-    ["distinguished_from", "Philosophical theories of truth (correspondence, coherence, pragmatist, deflationary), which analyse what truth is; here 'the Truth' names specific historical content, not an epistemological category. Also distinct from popular 'truth movement' framings, and from novel revelation — the framework positions itself as restoration."],
-    ["self_positioning", "Restoration rather than novel revelation — reassembling what the traditions preserved, not receiving new content"],
-    ["status_in_framework", "Foundational; the source-text core of Raëlism and the corpus's account of what it recovers"],
-    ["principal_corpus_treatment", "*Le Livre qui dit la vérité* (Vorilhon, 1974); Jean Sendy's *Ces dieux qui firent le ciel et la terre* (1969) and *L'ère du Verseau* (1970) for the method"],
+    ["type", "Raëlian term; title of a book chapter"],
+    ["french", "*La Vérité*"],
+    ["book", "*The Book Which Tells the Truth*, chapter 2"],
+    ["first_published", "1974, Clermont-Ferrand"],
+    ["speaker", "A visitor from another planet, as reported by Raël"],
+    ["subject", "Genesis 1–22"],
 ]
 +++
 
-**The Truth** (French *la Vérité*; Hebrew אֱמֶת, *emet*) is the opening chapter
-of Claude Vorilhon's *[The Book Which Tells the
-Truth](../../library/the-book-which-tells-the-truth/)* (*Le Livre qui dit la
-vérité*, 1974), the founding scripture of [Raëlism](../raelism/). In it the
-[Elohim](../elohim/) officer the Hebrew Bible calls [Yahweh](../yahweh/) gives
-Vorilhon a decoded reading of Genesis: creation as laboratory work, Adam and
-Eve, the [Serpent](../serpent/), the expulsion, the Flood, and Babel, told back
-as the compressed and half-forgotten memory of an advanced civilisation's work
-on Earth. The chapter gives the book its name — the claim that this reading, and
-not the supernatural surface, is what the text was always about.
-
-By extension, "the Truth" (capitalised, *la Vérité*) is the framework's name for
-the reality that chapter recovers: the record of the Elohim, their work across
-the twelve precessional ages, and the contact moments preserved across the
-world's traditions. On this account the record was never lost, only mystified —
-carried faithfully in the religious texts but wrapped, over millennia of
-pre-scientific transmission, in a supernatural vocabulary that hid what it
-described. Recovering it means reading the same texts through the plain sense the
-mystical overlay obscured.
-
-## The chapter and the book
-
-*The Book Which Tells the Truth* records what Vorilhon says took place over six
-successive mornings, beginning December 13, 1973, at the Puy-de-Lassolas crater
-near Clermont-Ferrand, where an occupant of a landed craft met him and dictated
-a teaching. "The Truth" is the long doctrinal chapter at its centre. It is not a
-philosophical essay on truth but a guided walk through the Hebrew Bible, in which
-Yahweh corrects the text passage by passage and Vorilhon records the corrections.
-The format is dialogue throughout — Vorilhon questions, Yahweh explains — and much
-of the chapter's force comes from that back-and-forth rather than from bare
-assertion. The timing is framed as deliberate: the account is given now, at the
-opening of the Age of Aquarius, because only a scientific age could receive it
-without turning it back into myth.
-
-Its through-line is that the Bible is a human record of contact, garbled by the
-limits of the people who preserved it. The plural noun *Elohim*, conventionally
-rendered "God," is read as a genuine plural — a group, "those who came from the
-sky" — rather than a single deity. {% <claim type="framework" id="woh-claim-0039"> %}The Genesis creation days become a compressed
-account of deliberate biological work: a team synthesising plants, animals, and
-finally humanity "in their own image," in laboratories, on a young Earth.{% </claim> %} Adam
-and Eve are the first successful human results. The tree of knowledge is the
-scientific understanding the creators debated sharing; the Serpent is the faction
-that shared it. The expulsion from the garden is the creators withdrawing the new
-humans from the research station once that knowledge was out. The later chapters
-of Genesis are read the same way, as real events behind a miraculous telling: the
-[Nephilim](../nephilim/) as hybrid offspring, the [Flood](../great-flood/) as a
-decision to destroy a civilisation that had grown too capable, the tower of
-[Babel](../babel/) as a technological advance that had to be broken up, and the
-testing of [Abraham](../abraham/) as a loyalty check — the last of these a titled
-section within this same chapter.
-
-This decoded run-through is the doctrinal foundation on which the rest of the
-teaching rests. Everything Raëlism goes on to ask of humanity — that it recognise
-its makers, and prepare an embassy to receive them — follows from the claim
-established here, that the makers were real people and the scriptures their
-misremembered record. That is what makes "The Truth" the load-bearing chapter of
-the book and, through it, of the movement.
-
-The book collects Vorilhon's first contact account. Two further volumes
-followed — *Extra-Terrestrials Took Me to Their Planet* (1975) and *Let Us
-Welcome the Extra-Terrestrials* (1979) — and were gathered with it in the
-consolidated *[Message from the Designers](../message-from-the-designers/)*
-(Tagman Press, 2005).
-
-## What "the Truth" means
-
-The chapter's title is also a claim about method. In the framework's usage "the
-Truth" is not an abstract property of statements but a body of specific
-historical content — what actually happened — that the traditions have carried in
-disguised form. The world's words for truth already hold the two registers the
-framework leans on: the Hebrew *emet* and the Old English *trēowþ* carry truth as
-faithfulness and reliability, while the Greek *alḗtheia* carries it as
-un-concealment, a bringing to light of what was hidden. "The Truth" is meant in
-both senses at once — fidelity to what occurred, and the uncovering of it.
-
-This is a deliberately different use of the word from the one philosophers
-debate. The long argument over what truth *is* — whether it lies in a
-proposition's correspondence to fact, its coherence with other beliefs, or its
-practical usefulness, or whether "true" names no real property at all — asks
-after the nature of truth in general. The framework brackets that question.
-It reserves "the Truth" for particular content, the events themselves, and reads
-the same concern for a truth preserved and awaiting recovery in other traditions'
-key words — the Hebrew *emet*, the Greek *alḗtheia*, the Sanskrit *satya*, the
-Arabic *al-Ḥaqq* — as parallel keepers of one memory rather than as rival
-philosophies.
-
-Two methods do the uncovering. Vorilhon's is etymological: religious words, read
-back to their roots, turn out to describe something plain. He glosses *etymology*
-itself (Greek *etumos*, "true," + *logos*, "science") as "the science of the
-truth," and treats terms like *apocalypse* ("uncovering"), *religion* (Latin
-*religare*, "that which links"), and *prophet* ("the one who reveals") as
-recoverable in the same way. The second method is older and more systematic. Jean
-[Sendy](../jean-sendy/), whose 1960s work anticipates much of the Raëlian
-reading, set four conditions for reading the Hebrew Bible as history rather than
-legend: know the Bible; know the real possibilities and limits of space flight;
-hold current knowledge of biology, prehistory, history, and evolution; and refuse
-"explanation by the Inexplicable," any appeal to the supernatural. Meet those,
-Sendy argued, and the text acquires "the relief and coherence of a hologram."
-
-Both methods share a self-limiting claim: the framework presents itself as
-restoration, not revelation. It does not ask to be believed on the authority of a
-new vision; it asks the reader to look at the same old texts and judge whether
-the plain reading holds. What it offers is the reassembly of something the
-traditions preserved and later forgot how to read — which is why the corpus
-treats the recovery as ongoing rather than finished.
-
-## The Wheel of Heaven reading
-
-Stated in the framework's own voice, the chapter's claim is that the Hebrew Bible
-is a record of contact with a physical, mortal, technologically advanced people —
-the Elohim — and that its "God" is that people, remembered as a deity once the
-memory of who they were had faded. Yahweh, who speaks with Vorilhon, is not that
-abstract God but a specific officer: the president of the
-[Council of the Eternals](../council-of-the-eternals/) on the Elohim home world.
-
-The decoded Eden turns on a political split among the creators, and the framework
-is careful to keep that split distinct from the single "Devil" of later
-tradition. The [Serpent](../serpent/) who tells the first humans the truth —
-"your eyes shall be opened" — is read as the dissenting faction of creators who
-wanted humanity to know what it was and who had made it. Their leader is
-[Lucifer](../lucifer/), the "light-bringer"; for that disclosure the faction was
-exiled to Earth, where it became the teacher of early humanity through the
-centuries before the Flood. This is a different figure and a different quarrel
-from [Satan](../satan/), an Eloha who remained on the home world leading the
-faction that opposed the human project outright and pressed for its abolition.
-Disclosure and abolition are two separate positions held by two separate figures;
-the framework reads the later collapse of Serpent, Lucifer, Satan, and Devil into
-one personified evil as exactly the kind of mystifying overlay it sets out to
-strip.
-
-The same reading runs through the rest of the chapter. The Flood is a deliberate
-strike ordered by the home-world Council against a human civilisation that had
-grown too capable, survived through the intervention of the exiled creators, with
-the ark preserving genetic samples rather than breeding pairs. Babel is a human
-technological reach alarming enough to be broken up. Sodom is a targeted strike on
-a rebel centre, and the testing of Abraham the vetting of the lineage rebuilt
-after it. Across all of it the framework reads one
-continuous history: the Elohim's cultivation, correction, and occasional
-punishment of the humanity they had made, recorded by that humanity in the only
-vocabulary it had. The present age — the
-[Age of Aquarius](../../timeline/age-of-aquarius/) — is when the record can finally
-be read plainly, which is the literal sense the framework gives to *apocalypse*:
-not catastrophe but unveiling.
-
-## Context and criticism
-
-*The Book Which Tells the Truth* is the founding text of Raëlism and an anchor of
-the Wheel of Heaven corpus, and it belongs to a wider twentieth-century lineage.
-Sendy had already argued for reading Genesis as a record of visitors from the
-sky; Zecharia Sitchin built a parallel case from Mesopotamian sources, Erich von
-Däniken popularised the ancient-astronaut theme, and later authors such as Mauro
-Biglino and Paul Anthony Wallis pressed the philological argument further. The
-framework shares the interventionist premise with these writers but grounds
-itself in its own contact claim and differs from each on the specifics. Whatever
-one makes of that claim, the book's influence is a matter of record: it launched a
-movement that grew into an international organisation and has kept this reading of
-Genesis in circulation for half a century.
-
-Mainstream scholarship reads the same texts very differently, and the framework's
-reading sits alongside that work rather than displacing it. Biblical scholars
-explain Genesis through source criticism and its dependence on older Near Eastern
-literature — the Mesopotamian creation and flood traditions in particular — and
-account for its doublets and seams as marks of composition rather than of
-contact. Historical linguists do not accept the etymological method as it is used
-here: several of its key glosses, including the reading of *Elohim* as "those who
-came from the sky," are folk-etymological rather than standard derivations, and
-the plural form has a well-established grammatical explanation. And the contact
-account rests finally on one person's testimony, which is unverifiable in
-principle; skeptics treat it as such. The framework's answer is not to dispute the
-scholarship but to read the same seams and parallels as the signature of one real
-event remembered through many channels — a reading it presents as interpretation,
-offered for the reader to weigh, not as established fact.
-
-## See also
-
-- [Wheel of Heaven](../wheel-of-heaven/)
-- [Religion](../religion/)
-- [The Tradition](../the-tradition/)
-- [Hebrew Bible](../hebrew-bible/)
-- [Kabbalah](../kabbalah/)
-- [Plurality of Gods](../plurality-of-gods/)
-- [Elohim](../elohim/)
-- [Yahweh](../yahweh/)
-- [Lucifer](../lucifer/)
-- [Satan](../satan/)
-- [Serpent](../serpent/)
-- [Apocalypse](../apocalypse/)
-- [Prophet](../prophet/)
-- [Raël](../rael/)
-- [Raëlism](../raelism/)
-- [Jean Sendy](../jean-sendy/)
-- [Message from the Designers](../message-from-the-designers/)
-- [World Age](../world-age/)
-- [Doubled Signature](../doubled-signature/)
-- [Hamlet's Mill](../hamlets-mill/)
-- [Mauro Biglino](../mauro-biglino/)
-- [Paul Anthony Wallis](../paul-wallis/)
-- [Neo-Euhemerism](../neo-euhemerism/)
-- [Genesis](../genesis/)
-
-## References
-
-### Vorilhon's principal works (the title-anchor)
-
-Vorilhon, Claude (Raël). *Le Livre qui dit la vérité*. Self-published, 1974. The principal source-textual title-anchor for The Truth concept.
-
-Vorilhon, Claude (Raël). *Les Extra-Terrestres m'ont emmené sur leur planète*. 1975.
-
-Vorilhon, Claude (Raël). *Accueillir les Extra-Terrestres*. 1979.
-
-Vorilhon, Claude (Raël). *Message from the Designers*. Tagman Press, 2005. The consolidated English-language edition of the three principal Vorilhon source works.
-
-### Sendy's principal works (the methodological framework)
-
-Sendy, Jean. *Les cahiers de cours de Moïse*. Julliard, 1963.
-
-Sendy, Jean. *Les dieux nous sont nés*. Grasset, 1966.
-
-Sendy, Jean. *La Lune, clé de la Bible*. Julliard, 1968.
-
-Sendy, Jean. *Ces dieux qui firent le ciel et la terre*. Robert Laffont, 1969.
-
-Sendy, Jean. *L'ère du Verseau*. Robert Laffont, 1970. The principal articulation of the four-condition methodological framework.
-
-### Mainstream philosophical engagement with truth
-
-Aristotle. *Metaphysics*. Trans. Hugh Tredennick. Loeb Classical Library, Harvard University Press, 1933.
-
-Aquinas, Thomas. *Quaestiones Disputatae de Veritate*. Trans. Robert W. Mulligan, James V. McGlynn, and Robert W. Schmidt. Henry Regnery, 1952-1954.
-
-Aquinas, Thomas. *Summa Theologiae*. Various translations and editions.
-
-Tarski, Alfred. "The Concept of Truth in Formalized Languages." 1933. In *Logic, Semantics, Metamathematics*. Trans. J. H. Woodger. Hackett, 1983.
-
-Russell, Bertrand. *The Problems of Philosophy*. Williams and Norgate, 1912.
-
-Bradley, F. H. *Essays on Truth and Reality*. Clarendon Press, 1914.
-
-James, William. *Pragmatism: A New Name for Some Old Ways of Thinking*. Longmans, Green, 1907.
-
-James, William. *The Meaning of Truth: A Sequel to "Pragmatism"*. Longmans, Green, 1909.
-
-Dewey, John. *Logic: The Theory of Inquiry*. Henry Holt, 1938.
-
-Ramsey, Frank P. "Facts and Propositions." *Proceedings of the Aristotelian Society*, 1927.
-
-Quine, W. V. O. *Word and Object*. MIT Press, 1960.
-
-Horwich, Paul. *Truth*. Basil Blackwell, 1990.
-
-Heidegger, Martin. *Sein und Zeit*. Niemeyer, 1927; trans. *Being and Time* by John Macquarrie and Edward Robinson, Harper & Row, 1962.
-
-Heidegger, Martin. "Vom Wesen der Wahrheit." 1930; trans. "On the Essence of Truth" in *Basic Writings*, ed. David Farrell Krell, Harper & Row, 1977.
-
-### Twentieth-century post-modern engagements
-
-Foucault, Michel. *L'archéologie du savoir*. Gallimard, 1969.
-
-Foucault, Michel. *L'ordre du discours*. Gallimard, 1971.
-
-Derrida, Jacques. *De la grammatologie*. Éditions de Minuit, 1967.
-
-Rorty, Richard. *Philosophy and the Mirror of Nature*. Princeton University Press, 1979.
-
-Rorty, Richard. *Contingency, Irony, and Solidarity*. Cambridge University Press, 1989.
-
-### Philosophy-of-science engagement
-
-Popper, Karl. *Logik der Forschung*. Julius Springer, 1934. Trans. *The Logic of Scientific Discovery*. Hutchinson, 1959.
-
-Popper, Karl. *Conjectures and Refutations*. Routledge & Kegan Paul, 1963.
-
-Kuhn, Thomas S. *The Structure of Scientific Revolutions*. University of Chicago Press, 1962.
-
-### Religious-traditional engagements with truth (cross-referenced from Comparative observations)
-
-Augustine of Hippo. *De Vera Religione*. Various editions and translations.
-
-Augustine of Hippo. *Confessions*. Trans. Henry Chadwick. Oxford University Press, 1991.
-
-The *Bhagavad Gita*. Various translations.
-
-The *Daodejing*. Various translations.
-
-The Buddha. The Four Noble Truths. Various Buddhist textual sources, particularly the *Dhammacakkappavattana Sutta*.
-
-Nāgārjuna. *Mūlamadhyamakakārikā*. Trans. Jay L. Garfield. Oxford University Press, 1995.
-
-The *Quran*. Various translations.
-
-al-Hallaj. Various translated works.
-
-### Alternative-history "suppressed truth" tradition
-
-Hancock, Graham. *Fingerprints of the Gods*. Crown, 1995.
-
-Hancock, Graham. *Magicians of the Gods*. St. Martin's Press, 2015.
-
-Hancock, Graham. *America Before*. St. Martin's Press, 2019.
-
-Sitchin, Zecharia. *The 12th Planet*. Stein and Day, 1976.
-
-Wallis, Paul Anthony. *Escaping from Eden*. 6th Books, 2020.
-
-Wallis, Paul Anthony. *The Eden Conspiracy*. 6th Books, 2024.
-
-### UFO disclosure community engagement
-
-Kean, Leslie, Ralph Blumenthal, and Helene Cooper. "Glowing Auras and 'Black Money': The Pentagon's Mysterious U.F.O. Program." *The New York Times*, December 16, 2017.
-
-Various Congressional testimony from David Grusch, Ryan Graves, and David Fravor, July 26, 2023.
-
-### Hamlet's Mill tradition
-
-de Santillana, Giorgio, and Hertha von Dechend. *Hamlet's Mill: An Essay on Myth and the Frame of Time*. Gambit, 1969.
-
-### Web resources
-
-"Truth." *Wikipedia*. <https://en.wikipedia.org/wiki/Truth>
-
-"Theories of truth." *Stanford Encyclopedia of Philosophy*. <https://plato.stanford.edu/entries/truth/>
-
-"The Book Which Tells the Truth." *Wikipedia*. <https://en.wikipedia.org/wiki/The_Book_Which_Tells_the_Truth>
+**The Truth** (French *La Vérité*) is a term of {% <wiki slug="raelism"> %}Raëlism{% </wiki> %}.
+It is the title of the second chapter of *The Book Which Tells the Truth* (*Le Livre qui dit la vérité*, 1974), the first book by the movement's founder, {% <wiki slug="rael"> %}Raël{% </wiki> %}, and a frequent name in the Raëlian books for the message as a whole.
+The message says that human scientists from another planet, the {% <wiki slug="elohim"> %}Elohim{% </wiki> %} of the Hebrew Bible, made life on Earth, and that the Bible preserves a distorted record of their work.
+
+Raël reports that a visitor dictated the chapter to him in December 1973, on the second day of their meetings.
+It goes through {% <wiki slug="genesis"> %}Genesis{% </wiki> %} from the creation to the binding of Isaac and explains each episode as an event in the history of these visitors.{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth 2:1–90" /> }}
+Biblical scholars do not accept its translations, and students of new religions treat it as a modern interpretation of the Bible.
+
+## The chapter
+
+In Raël's narrative he comes to the second meeting with a notebook, a pen and a Bible, and takes notes while the visitor speaks ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={1}> %}*The Book Which Tells the Truth* 2:1{% </libref> %}).
+The visitor first explains why the Bible matters.
+In it one can find “the traces of the truth”, though “somewhat distorted by the copyists”, who knew nothing of such technology and took what was described for the supernatural ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={2}> %}2:2{% </libref> %}).
+Only some passages count, and the rest is “poetic chatter” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={3}> %}2:3{% </libref> %}).
+
+The commentary then quotes Genesis a phrase at a time and explains it:
+
+- **Creation** ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={4}> %}2:4–27{% </libref> %}). *Elohim* is said to mean “those who came from the sky”. Scientists study the Earth from orbit, raise a continent from the sea floor, and make plants, sea animals, birds, land animals and at last human beings in their own image. A “day” is the time in which the sun rises in one sign at the spring equinox, “about two thousand Earth years” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={10}> %}2:10{% </libref> %}).
+- **Eden** ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={28}> %}2:28–45{% </libref> %}). The garden is the place where the most gifted team worked, in the region of today's Israel. The serpent is a small group of creators who “wanted to teach Adam and Eve the truth” and are exiled to the Earth for it ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={39}> %}2:39{% </libref> %}).
+- **The Flood** ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={46}> %}2:46–69{% </libref> %}). The government of the distant planet destroys life on Earth with nuclear missiles, and {% <wiki slug="noah"> %}Noah{% </wiki> %} preserves living cells in a craft that orbits the Earth.
+- **Babel** ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={71}> %}2:71–76{% </libref> %}). The tower is a rocket, built with the help of the exiled creators, who hope to win their planet's pardon.
+- **Sodom and the test of Abraham** ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={77}> %}2:77–90{% </libref> %}). Sodom and Gomorrah are destroyed by an atomic explosion, and Abraham's loyalty is tested.
+
+## The term in the books
+
+“The truth” occurs throughout the three books, spoken by different voices.
+
+| Passage | Voice | What is called the truth |
+|---|---|---|
+| {% <libref book="the-book-which-tells-the-truth" chapter={1} verse={44}> %}*The Book Which Tells the Truth* 1:44{% </libref> %} | The visitor | “what they are and what we are”, which Raël is to tell humankind |
+| {% <libref book="the-book-which-tells-the-truth" chapter={5} verse={19}> %}*The Book Which Tells the Truth* 5:19{% </libref> %}; {% <libref book="the-book-which-tells-the-truth" chapter={5} verse={56}> %}*The Book Which Tells the Truth* 5:56{% </libref> %} | The visitor | The finished message: “There, you now know the truth. It must be written and made known throughout the world.” |
+| {% <libref book="the-book-which-tells-the-truth" chapter={5} verse={21}> %}*The Book Which Tells the Truth* 5:21{% </libref> %} | The visitor | What the Church obscured by putting “too much of the supernatural into the truth” |
+| {% <libref book="the-book-which-tells-the-truth" chapter={7} verse={81}> %}*The Book Which Tells the Truth* 7:81{% </libref> %} | Raël as author | The whole book, “only the profound truth” |
+| {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={181}> %}*Extraterrestrials* 3:181{% </libref> %} | “The Keys”, rules that Raël presents as dictated through him | Something to be found within: “the truth is in you” |
+| {% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={131}> %}*Let's Welcome the Extraterrestrials* 1:131{% </libref> %} | Raël, answering questions | What everyone seeks, and the Raëlians have found and show |
+
+In the dictated speeches the word usually means the same historical claim, that the creators were people; an exception is the second Message, which weighs each person by whether they have walked “towards love and truth” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={98}> %}*Extraterrestrials Took Me to Their Planet* 2:98{% </libref> %}).
+The Bible is a “witness of the truth” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={21}> %}*The Book Which Tells the Truth* 5:21{% </libref> %}), testimonies to it survive in almost every religion ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={51}> %}*The Book Which Tells the Truth* 5:51{% </libref> %}), and the {% <wiki slug="kabbalah"> %}Kabbalah{% </wiki> %} is “the book closest to the truth” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={54}> %}*The Book Which Tells the Truth* 5:54{% </libref> %}).
+The {% <wiki slug="raelian-symbol-of-infinity"> %}emblem{% </wiki> %} on the visitor's craft “represents the truth” as well ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={288}> %}*The Book Which Tells the Truth* 3:288{% </libref> %}).
+
+The third book (1979) returns to the serpent's offense.
+In Raël's account of further revelations, {% <wiki slug="lucifer"> %}Lucifer{% </wiki> %} and the other exiles had disobeyed an order that forbade them “from telling their creations the truth” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={22}> %}*Let's Welcome the Extraterrestrials* 2:22{% </libref> %}).
+In an essay of his own Raël derives *etymology* from the Greek words for “true” and “science”, calls it the “science of the truth”, and finds it natural that readers of the first book should be etymologists ({% <libref book="lets-welcome-the-extraterrestrials" chapter={3} verse={5}> %}*Let's Welcome the Extraterrestrials* 3:5{% </libref> %}).
+A member writing in the same volume found the title of the first book foretold in Daniel 10:21, which speaks of a “book of truth” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={4} verse={88}> %}*Let's Welcome the Extraterrestrials* 4:88{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[2]" title="Let's Welcome the Extraterrestrials 1:131–134; 2:22; 3:5; 4:88" /> }}{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[3]" title="Extraterrestrials Took Me to Their Planet 3:181" /> }}
+
+## Precedents and parallels
+
+A close precedent is French.
+In *L'Ère du Verseau* (1970) the writer {% <wiki slug="jean-sendy"> %}Jean Sendy{% </wiki> %} asked readers to take Genesis as an ethnologue takes a pagan myth, looking only for a “fond éventuel de vérité historique”, a possible basis of historical truth.
+He had little use for the Bibles he called “usuelles”, the usual ones, which translate the plural *Elohim* as “God”.{{ <cite id="sendy-ere-du-verseau" text="[4]" title="Sendy, L'Ère du Verseau, p. 27" /> }}
+The visitor in Raël's book makes the same complaint in similar words, about the “usual Bibles”, in French “Bibles usuelles” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={21}> %}*The Book Which Tells the Truth* 5:21{% </libref> %}).
+
+The idea that earlier scriptures hold a truth since corrupted is much older.
+The Qur'an (7th century CE) says that some Jews “turn words from their places”, and Islamic teaching speaks of *taḥrīf*, the alteration or misreading of the Jewish and Christian scriptures.{{ <cite id="the-qur-an" text="[5]" title="Qur'an 4:46; 5:13" /> }}{{ <cite id="6" text="[6]" title="Taḥrīf" /> }}
+In the Book of Mormon (1830) an angel tells Nephi that a church has taken away “many parts which are plain and most precious” from the gospel.{{ <cite id="the-book-of-mormon" text="[7]" title="1 Nephi 13:24–29" /> }}
+In both cases the truth lost is God's word, whereas in the Raëlian book it is the memory of human visitors.
+
+As a name for one's own teaching the term has a well-known parallel among Jehovah's Witnesses, who, as a sociological study of 2002 records, call their organization “the truth” and speak of leaving “the truth”.{{ <cite id="8" text="[8]" title="Holden, On Socialisation and Rebellion" /> }}
+
+## Reception
+
+Susan J. Palmer, the Canadian sociologist whose *Aliens Adored* (2004) is the main study of the movement, reports that followers call the first book simply “the Book”.{{ <cite id="aliens-adored" text="[9]" title="Palmer, Aliens Adored, p. 31" /> }}
+The movement, she writes, “has always placed strict emphasis on the literal truth of its first revealed text”, so that its members might be called fundamentalists.
+She quotes an early member who was comforted by the idea that “the truth is truly written in the book that tells the Truth”.{{ <cite id="aliens-adored" text="[9]" title="Palmer, Aliens Adored, p. 100" /> }}
+The historian of religion Eugene V. Gallagher (2010) describes the method as “extraterrestrial exegesis” and Raëlism as a biblical religion.{{ <cite id="extraterrestrial-exegesis-the-ra-lian-movement-as-a-biblical-religion-nova-relig" text="[10]" title="Gallagher, Extraterrestrial Exegesis, abstract" /> }}
+
+Biblical scholars do not accept two of the chapter's main premises.
+They generally take *Elohim* in Genesis 1 as a name of the one God, with the plural explained as a plural of majesty.{{ <cite id="11" text="[11]" title="Flaherty, International Raëlian Movement" /> }}
+Long before Raël, the Scottish commentator John Skinner (1910) called the reading of the biblical “day” as a geological period “exegetically indefensible”.{{ <cite id="skinner-genesis-icc" text="[12]" title="Skinner, Genesis, p. 5" /> }}
+Evidence outside the book is lacking, and the visitor says that none will be given: the creators will not help “in any way that could serve as proof to the skeptics” ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={26}> %}*The Book Which Tells the Truth* 6:26{% </libref> %}).
+
+## In Wheel of Heaven
+
+Wheel of Heaven uses “The Truth” as the name of this chapter and takes its reading of the creation as a starting point.
+{% <claim type="framework" id="woh-claim-0039"> %}The seven days of Genesis 1 are read as a compressed report of creation work done in stages: each day is a long working period, the works follow one another like the phases of a project, and the last of them is the making of human beings{% </claim> %}.
+The waters and the firmament are, on this reading, what observers on the spot described.
+
+The chapter gives the days as about two thousand years each.
+The site's {% <wiki slug="world-age"> %}world ages{% </wiki> %} of 2,160 years, and the dates it assigns to each day, are its own calculation and go beyond the book.
+The comparison with other creation stories is likewise the site's work.
+Scholars who read Genesis 1 as a priestly text about an ordered world explain its form and purpose; Wheel of Heaven asks in addition what events it may remember.
