@@ -200,7 +200,7 @@ The oldest evidence, from the twenty-first century BCE, bears this out: it menti
 Y. S. Chen, in a study of the Mesopotamian flood traditions, concludes that they emerged only in the Old Babylonian period, from about 2000 BCE.{{ <cite id="15" text="[15]" title="Leithart 2014, quoting Chen, p. 254" /> }}
 Mesopotamian scribes first spoke of the most ancient time as the time *after* the flood; the age before it was a later idea.{{ <cite id="14" text="[14]" title="Annus 2024, citing Chen 2012" /> }}
 
-The Sumerian flood story, known from a copy of about 1600 BCE, names the same five cities.
+The {% <wiki slug="sumerian-flood-story"> %}Sumerian flood story{% </wiki> %}, known from a copy of about 1600 BCE, names the same five cities.
 There too kingship “had descended from heaven”, and a king, Ziusudra, survives in a great boat.{{ <cite id="16" text="[16]" title="segments B to E" /> }}
 The Babylonian poem *{% <wiki slug="atrahasis"> %}Atra-ḫasīs{% </wiki> %}*, copied in the seventeenth century BCE, describes the same age as one of overcrowding: “The land had grown wide, the people had multiplied”, and their noise robs the god Enlil of sleep ({% <libref book="atrahasis-woh" chapter={2} verse={2}> %}Tablet II, lines 2–8{% </libref> %}).
 Its gods send the flood against noise, the God of Genesis against violence.{{ <cite id="atrahasis" text="[17]" title="Tablet II, lines 1–8" /> }}
