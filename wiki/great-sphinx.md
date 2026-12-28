@@ -157,7 +157,7 @@ He ascribed the erosion to rainwater running off the plateau, which Giza receive
 The Sphinx faces the point where the sun rises at the equinoxes.
 Egyptologists connect this with the cult of the sun: the statue was Horemakhet, the chapels of the Sphinx Temple are set toward the rising and setting sun, and from the temple the equinox sun sets at the southern edge of Khafre's pyramid.{{ <cite id="15" text="[15]" title="Krupp, The Sphinx Blinks (2001)" /> }}
 
-In 1996 {% <wiki slug="graham-hancock"> %}Graham Hancock{% </wiki> %} and Robert Bauval, building on Bauval's {% <wiki slug="orion-correlation"> %}Orion correlation{% </wiki> %}, proposed that Giza is a map of the sky at the spring equinox of 10,500 BCE.{{ <cite id="hancock-bauval-message-of-the-sphinx" text="[14]" title="Hancock and Bauval, The Message of the Sphinx (1996)" /> }}
+In 1996 {% <wiki slug="graham-hancock"> %}Graham Hancock{% </wiki> %} and Robert Bauval, building on Bauval's {% <wiki slug="orion-correlation"> %}Orion correlation{% </wiki> %}, proposed that Giza is a map of the sky at the spring equinox of 10,500 BCE, an idea that Hancock had first put forward in 1995.{{ <cite id="hancock-bauval-message-of-the-sphinx" text="[14]" title="Hancock and Bauval, The Message of the Sphinx (1996)" /> }}
 Because of the {% <wiki slug="precession"> %}precession of the equinoxes{% </wiki> %}, the slow shift of the sky against the seasons, the equinox sun then rose in Leo.
 On this view the lion was carved to face its own constellation, and the authors dated the Sphinx to that time.
 
