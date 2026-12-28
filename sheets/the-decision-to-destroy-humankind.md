@@ -9,7 +9,7 @@ date = 2026-12-06
 claim_type = "inferred"
 editorial_pass = "2026-05"
 passages = [
-    { ref = "ATRA-WOH-II:vii.5", note = "*Atrahasis*, Old Babylonian, about 1700 BCE. Enlil has tried plague, drought and famine to quiet the noise of humankind; this is the line in which he resolves on a flood. The decision is taken in the assembly of the gods, and Enki is bound by oath not to reveal it." },
+    { ref = "ATRA-WOH-II:vii.391", note = "*Atrahasis*, Old Babylonian, 17th century BCE. The line in which the flood is decided is lost on this tablet. What survives is the debate that follows: the gods want to bind Enki by an oath, and he objects to the flood they speak of (lines 389–391)." },
     { ref = "FLS-WOH-C:23", note = "The Sumerian *Flood Story* (Eridu Genesis), on a broken tablet from Nippur. A decree of the gods' assembly: the flood is to destroy 'the seed of humankind'. The reason is lost in a gap." },
     { ref = "GEN-WOH-6:13", note = "Genesis, in the Wheel of Heaven translation from the Hebrew. The Elohim give their reason to Noah directly: the land is filled with violence." },
     { ref = "GEN-WOH-6:17", note = "The means is named: 'the deluge of waters', to destroy all flesh that has the breath of life." },

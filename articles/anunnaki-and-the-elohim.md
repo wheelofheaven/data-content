@@ -75,12 +75,12 @@ The Mesopotamian record is also internally layered in a way the slogans flatten.
 
 Where the Mesopotamian material converges most sharply with the corpus is not in a name but in a story: why humanity exists at all. *Atra-ḫasīs* is explicit:
 
-> "Let the womb-goddess create a *lullû* …
-> Let man bear the labor of the gods."
+> "Create the human being, let him bear the yoke. […]
+> Let man carry the basket [of the god]."
 >
-> — *Atra-ḫasīs* I.191–195
+> — {% <libref book="atrahasis-woh"> %}*Atra-ḫasīs*{% </libref> %}, Tablet I, on an Old Babylonian copy (lines 9–11)
 
-The Akkadian *lullû* is the primeval human to be formed; *dullu* is the imposed labor or corvée, and the poem repeatedly pictures it as a yoke or toil-basket. The lower gods strike; the wise god **Enki**, called **Ea** in Akkadian, proposes a solution; the mother goddess mixes clay with the flesh and blood of a slaughtered god; and human beings are manufactured, in numbers, to carry the labor the gods no longer wish to carry. *Enūma eliš* gives the same account in a Babylonian key — Marduk decrees, and Ea fashions humanity from the blood of Qingu so "that the gods may be at ease." The tablets describe a procedure, with a purpose, a method, and a workforce — closer to an industrial account than to a hymn.
+The human being is called *lullû* here, the primeval human to be formed; *dullu* is the imposed labor or corvée, and the poem repeatedly pictures it as a yoke or toil-basket. The lower gods strike; the wise god **Enki**, called **Ea** in Akkadian, proposes a solution; the mother goddess mixes clay with the flesh and blood of a slaughtered god; and human beings are manufactured, in numbers, to carry the labor the gods no longer wish to carry. *Enūma eliš* gives the same account in a Babylonian key — Marduk decrees, and Ea fashions humanity from the blood of Qingu so "that the gods may be at ease." The tablets describe a procedure, with a purpose, a method, and a workforce — closer to an industrial account than to a hymn.
 
 That is the same structural claim the corpus reads out of Genesis: humanity as a made thing, fashioned by a plurality of powerful makers for reasons of their own. The convergence can be read at first hand in the Library edition of [Atrahasis](../../library/atrahasis-woh/), and the Flood convergence in [the Flood was a reset, not a punishment](../the-flood-was-a-reset-not-a-punishment/). Enki's role is the sharpest single point of contact. He is the crafty, humanity-favoring god who, against the council's decision, warns his human client of the coming Flood — the exact narrative function the corpus assigns to the dissenting {% <wiki slug="lucifer"> %}Lucifer faction{% </wiki> %} among the Elohim, and to the {% <wiki slug="serpent"> %}Serpent{% </wiki> %} in Eden. The Sumerologist Samuel Noah Kramer's studies of the Enki myths lay out a god who is on humanity's side against his own council. The corpus reads that recurring figure — the maker who breaks ranks to protect the made — as one of the load-bearing convergences between the traditions, not a stray resemblance.
 

@@ -9,9 +9,9 @@ date = 2026-12-06
 claim_type = "inferred"
 editorial_pass = "2026-05"
 passages = [
-    { ref = "ATRA-WOH-I:210", note = "*Atrahasis* I. The gods, weary of digging the canals, agree that a human shall carry their labour. First a god must be slaughtered." },
-    { ref = "ATRA-WOH-I:212", note = "The god's flesh and blood are to be mixed with clay, so that god and human are 'mixed together in the clay' (I:215)." },
-    { ref = "ATRA-WOH-I:225", note = "The birth goddess Nintu mixes the clay. Fourteen pieces are pinched off (I:260): seven male, seven female." },
+    { ref = "ATRA-WOH-I:o.iii.22", note = "*Atrahasis* I, on an Old Babylonian tablet. The gods ask for a human being who will bear the yoke in their place (line 9). Enki answers that a god must first be slaughtered." },
+    { ref = "ATRA-WOH-I:o.iii.24", note = "The god's flesh and blood are to be mixed with clay, so that god and man 'are mixed together in the clay' (line 27)." },
+    { ref = "ATRA-WOH-AS:iv.5", note = "The making itself, from the Assyrian version, about a thousand years younger. The birth goddess pinches off fourteen pieces of clay; seven become male and seven female (lines 9–10)." },
     { ref = "ENUM-WOH-VI:33", note = "*Enūma eliš* VI, the Babylonian epic of creation. Humankind is made from the blood of the god who led the rebellion, named in our copy only as '[…]gu' (VI:29), Qingu in the fuller copies; the surviving line names no clay. Its purpose, as in Atrahasis, is to bear the gods' toil." },
     { ref = "GEN-WOH-2:7", note = "Genesis 2. YHWH-Elohim forms the human from dust of the ground and breathes the breath of life into his nostrils. No god dies; nothing is said of labour for the gods." },
     { ref = "QUR-WOH-15:26", note = "The Qur'an, sūra 15, in the Wheel of Heaven translation from the oldest manuscript witness. The human is created 'from ringing clay, from black mud altered'." },
