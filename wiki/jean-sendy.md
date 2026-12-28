@@ -1,466 +1,215 @@
 +++
 title = "Jean Sendy"
 slug = "jean-sendy"
-description = "Jean Sendy (born Dimitri Abelson; Petrograd, 16 November 1910 – Coulommiers, 24 April 1978) was a Russian-born French author and translator whose books of 1963–1975 constitute the first finished statement of the literal plural-Elohim reading of the Hebrew Bible — the position that the biblical text, taken at the letter, relates the sojourn on Earth of a plurality of physical, mortal beings called the Elohim, published five years before Erich von Däniken made the general idea a commonplace and eleven years before the Raëlian canon of 1974. A child of the Russian revolution carried through exile to New York and finally Paris, photographed in the 1930s avant-garde by Wols wearing a monocle, naturalized French in 1938, and surfacing after the war as London correspondent for the Resistance-founded Parisien libéré, Sendy spent his working life in the engine room of French publishing — translator of Raymond Chandler, James Hadley Chase, and Fredric Brown, subtitler of The Graduate — while building, from Les cahiers de cours de Moïse (1963) through La lune, clé de la Bible (1968), Ces dieux qui firent le ciel et la terre (1969), L'Ère du Verseau (1970), and Les temps messianiques (1975), a system that read Genesis as the log of a cosmonaut recolonization of a ruined Ice Age Earth, its 'days' as precessional epochs of 2,160 years, Eden as a biological installation, the Flood as a decommissioning, and Babel as unauthorized rocketry. He is unique in the entire reinterpretive tradition for having staked the reading on a falsifiable prediction with a deadline — traces of the Elohim's lunar staging base would be found within a year of the first Moon landing, and if not, 'my hypothesis is to be held false' — a wager Apollo settled against him and whose loss he faced with a dignity his imitators rarely acknowledge. The Wheel of Heaven corpus registers Sendy as its principal pre-Raëlian methodological inheritance: his five conditions of coherence and his Schliemann-Homer reading principle anchor the corpus's hermeneutic, his precessional world-ages supply the architecture the project is named for, and his register — 'I bring no gospel, I propose a hypothesis' — is the corpus's own. Because he wrote a decade before the canon, the convergence between his text-derived system and the 1974 testimony cuts both ways, and the corpus states the symmetry openly while marking the structural divergences — recolonization rather than creation, Yahweh as immaterial Principle rather than Council president, an inheritance to excavate rather than a return to host — that separate the two projects."
+description = "Jean Sendy (1910–1978) was a Russian-born French translator and writer who read the plural Elohim of Genesis as human visitors from space in books of 1963–1975."
 template = "wiki-page.html"
 toc = true
 
 [extra]
 same_as = ["https://www.wikidata.org/wiki/Q3174611", "https://en.wikipedia.org/wiki/Jean_Sendy", "https://viaf.org/viaf/59089162"]
 category = "Methodology"
-editorial_pass = "2026-05"
+editorial_pass = "2026-12"
 entry_type = "biographical"
 claim_type = "direct"
-core_claim_ids = ["woh-claim-0064"]
-core_versions = { woh-claim-0064 = "0.1.0" }
-alternative_names = ["Dimitri Abelson (birth name)", "the man who bet the Bible on the Moon"]
-timeline = ["age-of-aquarius"]
+keywords = ["Jean Sendy", "Dimitri Abelson", "La lune, clé de la Bible", "L'Ère du Verseau", "Those Gods Who Made Heaven and Earth", "ancient astronauts", "Elohim plural"]
+core_claim_ids = ["woh-claim-0064", "woh-claim-0072"]
+core_versions = { woh-claim-0064 = "0.1.0", woh-claim-0072 = "0.2.0" }
+alternative_names = ["Dimitri Abelson (birth name)"]
+timeline = ["aquarius"]
+summary = "Jean Sendy (1910–1978) was a Russian-born French translator, journalist and writer. In books published between 1963 and 1975 he read the Elohim of Genesis as human beings from another planet, counted the days of creation by the precession of the equinoxes, and proposed that a find on the Moon would prove or disprove his reading. His books are often compared with the first Raëlian book."
 see_also = [
-    { title = "Sendy and the Raëlian Messages", path = "articles/sendy-and-the-raelian-messages", description = "Passage-level comparison of Sendy's books with the first Raëlian Message: the shared Genesis readings, the differences, and the post-Genesis commentary his thesis excludes." },
-    { title = "Sendy's Conditions of Coherence", path = "wiki/sendys-conditions-of-coherence", description = "The five preconditions Sendy listed in L'Ère du Verseau (1970) for the biblical text to appear 'with the relief and coherence of a hologram' — the corpus's formal entry on his methodological legacy." },
-    { title = "Biglino Method", path = "wiki/biglino-method", description = "The strict-literal hermeneutic that re-derived Sendy's Schliemann-Homer principle four decades later; the corpus pairs the two as its complete contemporary hermeneutic." },
-    { title = "Neo-euhemerism", path = "wiki/neo-euhemerism", description = "The umbrella tradition — gods as remembered visitors — in which the corpus places Sendy as the principal pre-Däniken articulator." },
-    { title = "Paul Wallis", path = "wiki/paul-wallis", description = "The principal Anglophone voice of the same literal reading, reached independently half a century after Sendy stated it." },
-    { title = "Elohim", path = "wiki/elohim", description = "The Hebrew plural whose concrete reading — les Venus-du-ciel, 'the Come-from-the-sky' — is the foundation of Sendy's whole system." },
-    { title = "Yahweh", path = "wiki/yahweh", description = "The figure Sendy removed from the roster of persons altogether, reading Iahvé as an immaterial Principle; the corpus reads him as the Council president." },
-    { title = "Precession", path = "wiki/precession", description = "The astronomical cycle Sendy read the Genesis 'days' against, 2,160 years per sign — the spine of his chronology and of the corpus's world-age framework." },
-    { title = "World Age", path = "wiki/world-age", description = "The precessional-age architecture the corpus inherits, at structural scale, from Sendy's reading of the creation week." },
-    { title = "The Tradition", path = "wiki/the-tradition", description = "The corpus's concept of a transmitted pre-Mosaic teaching, descending directly from Sendy's engagement with Safran's Kabbalah." },
-    { title = "Dhorme Bible translation", path = "wiki/dhorme-bible-translation", description = "The scholarly French Bible — the one that leaves Iahvé Elohim standing — against which Sendy told his readers to check him." },
-    { title = "Raël", path = "wiki/rael", description = "The claimed eyewitness whose 1974 message shares Sendy's vocabulary; the relationship between the two men's work is treated below." },
-    { title = "Ancient astronaut hypothesis", path = "wiki/ancient-astronaut-hypothesis", description = "The broader tradition Sendy pre-dated, disliked in its sensational forms, and disciplined by example." },
-    { title = "The Dragon Curve", path = "articles/the-dragon-curve", description = "The Explainer finding no Sendy counterpart for the first Message's dragons-at-the-bird-stage passage — only a « diplodocus raté » joke in Ces dieux." },
+    { title = "Sendy's Conditions of Coherence", path = "/wiki/sendys-conditions-of-coherence/", description = "The conditions he set in 1970 for a reader of the Bible." },
+    { title = "The Tradition", path = "/wiki/the-tradition/", description = "The handed-down teaching that Sendy traced to visitors from the sky." },
+    { title = "Ancient Astronaut Hypothesis", path = "/wiki/ancient-astronaut-hypothesis/", description = "The wider literature in which his books are usually placed." },
+    { title = "Elohim", path = "/wiki/elohim/", description = "The Hebrew word, its plural form and its readings." },
+    { title = "Raël", path = "/wiki/rael/", description = "The founder of Raëlism, whose first book appeared in 1974." },
+    { title = "Precession", path = "/wiki/precession/", description = "The slow shift of the equinoxes on which he built his chronology." },
+    { title = "Sendy and the Raëlian Messages", path = "/articles/sendy-and-the-raelian-messages/", description = "An article comparing the two readings of Genesis." },
+    { title = "The Man Who Bet the Bible on the Moon", path = "/articles/the-man-who-bet-the-bible-on-the-moon/", description = "An article on Sendy's life and his lunar test." },
 ]
-external_links = [
-    { title = "Jean Sendy — Wikipedia (French)", url = "https://fr.wikipedia.org/wiki/Jean_Sendy" },
+references = [
+    { title = "Sendy, Jean (1910–1978), authority record 027132064 and linked titles, IdRef/Sudoc union catalogue of French academic libraries", author = "Agence bibliographique de l'enseignement supérieur", url = "https://www.idref.fr/027132064", note = "Read directly. Dates, French titles, publishers and translations; the record links to the authority file of the Bibliothèque nationale de France, which could not be opened." },
+    { id = "a-gentlemans-joyous-esotericism", locator = "abstract; sections 1, 9, 10, 13, 14 and 15; bibliography", url = "https://doi.org/10.5840/asrr201751735", note = "The main academic study of Sendy. Read in the author's draft of September 2016; the article appeared in Alternative Spirituality and Religion Review 8/1 (2017), pp. 1–35. It gives his age at death as 68; its dates make it 67." },
+    { id = "sendy-cahiers-moise", locator = "Paris: Julliard, 1963; first and second notebooks; author's note", note = "Read in French in the FeniXX digital edition (2019), which has no printed page numbers." },
+    { id = "sendy-lune-cle-bible", locator = "Paris: Julliard, 1968; opening pages; chapters 2, 9 and 12; second part, on Genesis 1", note = "Read in French in a digital text without printed page numbers. Quotations from all of Sendy's books are translated here from the French." },
+    { id = "sendy-ces-dieux", locator = "Paris: Robert Laffont, 1969; chapters 1, 2, 10, 16–22, 29–35 and 39", note = "Read in French in the FeniXX digital edition, which has no printed page numbers." },
+    { id = "nous-autres-gens-du-moyen-ge", locator = "Paris: Julliard, 1969; opening chapter, “De profundis”, and last chapter, “Notre âge d'or”", note = "Read in French in the FeniXX digital edition, which has no printed page numbers." },
+    { id = "sendy-ere-du-verseau", locator = "Paris: Robert Laffont, 1970; chapters 17, 18 and 22", note = "Read in French in the FeniXX digital edition, which has no printed page numbers." },
+    { id = "les-temps-messianiques-ouverture-sur-le-cosmos", locator = "Paris: Robert Laffont, 1975; chapters 17, 20 and 21", note = "Read in French in the FeniXX digital edition, which has no printed page numbers. Bigliardi gives p. 233 for the remark on “the good young man”." },
+    { id = "aliens-adored", locator = "p. 28", note = "Read directly." },
+    { title = "Pertinence théologique de la révélation raëlienne, doctoral thesis, Faculty of Theology, University of Neuchâtel", author = "Steve Maridor", date = "2009", locator = "pp. 85–90", url = "https://libra.unine.ch/bitstreams/4f828fc9-90d5-4250-b93f-c04dfa6a9f7a/download", note = "Read directly in French." },
+    { id = "the-book-which-tells-the-truth", locator = "1:53; 2:5–72; 3:113; 5:4, 61–64; 6:22; 7:56", note = "The first Raëlian book. All the passages cited are given there as the words of the visitor." },
+    { title = "Gesenius' Hebrew Grammar, edited by E. Kautzsch, second English edition by A. E. Cowley", author = "Wilhelm Gesenius", date = "1910", locator = "§124g; §145h–i", url = "https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar", note = "Read directly." },
+    { title = "Zodiaque de Dendéra, D 38, collections database", author = "Musée du Louvre", url = "https://collections.louvre.fr/en/ark:/53355/cl010028871", note = "Read directly. Date and provenance of the ceiling." },
+    { title = "Lunar Rocks and Soils from Apollo Missions", author = "NASA, Astromaterials Curation, Johnson Space Center", url = "https://curator.jsc.nasa.gov/lunar/", note = "Read directly. Number of landings and mass of the samples." },
+    { title = "Review of Wiktor Stoczkowski, Des hommes, des dieux et des extraterrestres, Contemporary Legend, new series 3", author = "Véronique Campion-Vincent", date = "2000", locator = "pp. 189–193", url = "https://scholarworks.iu.edu/journals/index.php/cl/article/view/34955", note = "Read directly. Stoczkowski's book itself was not opened." },
 ]
-
-[[extra.references]]
-id = "sendy-cahiers-moise"
-locator = "the 1963 foundation: the Torah as course notes of a pre-Mosaic teaching; the 'Theosites' of planet Theos; the Genesis days as precessional epochs"
-note = "The first book (Julliard, February 1963; manuscript dated 1962) — the system arrives essentially complete, five years before von Däniken."
-
-[[extra.references]]
-id = "les-dieux-nous-sont-n-s-i-l-ge-ingrat-the-1966-sequel-sendy-s-postulate-on-joyou"
-note = "The 1966 sequel: 'Sendy's Postulate' on joyous expression; the honnête homme lexicon; the lunar-relics thesis firmed up."
-
-[[extra.references]]
-id = "sendy-lune-cle-bible"
-locator = "the wager book: the pottery-shard prediction and the falsification clause (ch. 2); the 'Orly cosmonautique'; Safran and the Kabbalah (ch. 7); the errata pages that print his critics' objections"
-note = "Julliard, 1968. English as The Moon: Outpost of the Gods (Berkley, 1975, tr. Lowell Bair)."
-
-[[extra.references]]
-id = "sendy-ces-dieux"
-locator = "the 'novel of the Bible': the Schliemann method stated (ch. 1); the Voltaire dedication; Eden as biological installation; the tebah as capsule; the block-capitals claim-discipline disclaimer of ch. 39"
-note = "Robert Laffont, 1969. English as Those Gods Who Made Heaven and Earth (Berkley, 1972)."
-
-[[extra.references]]
-id = "sendy-ere-du-verseau"
-locator = "the mature system: the dedication to Giordano Bruno; the five conditions of coherence (ch. 18); the negative mascon at 56°N 75°W; Safran chairing the 1969 Geneva lecture; the 1970 American tour (Dyson, Sagan)"
-note = "Robert Laffont, 1970. English as The Coming of the Gods (Berkley, 1973) — a title that has misled more than one bibliography into treating it as a separate work."
-
-[[extra.references]]
-id = "the-moon-outpost-of-the-gods"
-note = "The 1975 Berkley edition of La lune, clé de la Bible — one of only three Sendy titles to reach English; the medieval thesis and the Safran engagement were never translated."
-
-[[extra.references]]
-title = "Nous autres, gens du Moyen Âge"
-author = "Jean Sendy"
-date = "1969"
-
-[[extra.references]]
-title = "Les temps messianiques: ouverture sur le cosmos"
-author = "Jean Sendy"
-date = "1975"
-
-[[extra.references]]
-id = "the-book-which-tells-the-truth"
-locator = "chs. 1–3 and 7 — the canon passages compared against Sendy's system: the laboratory creation, the Flood decision, Babel as interrupted conquest of space, the presidency of the Council of the Eternals"
-note = "The 1974 canon text whose relationship to Sendy's books is treated in the 'Relation to the framework' section below."
-
-[[extra.references]]
-id = "a-gentlemans-joyous-esotericism"
-note = "Bigliardi's 2017 study — the first and still the principal academic treatment of Sendy, and the source of the biographical reconstruction (the Abelson identification, the Ellis Island record, the 1938 naturalization) used here."
-
-[[extra.references]]
-id = "hamlets-mill"
-locator = "the Santillana–von Dechend argument that precessional knowledge is ancestral and transmitted through myth"
-note = "Sendy called it 'a time bomb,' treated it as the vindication of his earlier books, and sought out Santillana at MIT in 1969."
-
-[[extra.references]]
-id = "intelligent-life-in-the-universe-the-sagan-shklovsky-survey-that-gave-sendy-his-"
-note = "The Sagan–Shklovsky survey that gave Sendy his scientific warrant: past visitation treated as an open question, possible artifacts in the solar system, a possible lunar base."
-
-[[extra.references]]
-title = "La Cabale"
-author = "Alexandre Safran"
-date = "1960"
-
-[[extra.references]]
-id = "chariots-of-the-gods"
-note = "Von Däniken's 1968 bestseller — five years after the Cahiers; Sendy's verdict on it, in Les temps messianiques, was lukewarm."
-
-[[extra.references]]
-id = "the-naked-bible"
-note = "Biglino's consolidated methodological statement — the Italian re-derivation of the reading Sendy stated in 1963–69; Biglino has denied having read Sendy."
-
-[[extra.references]]
-id = "escaping-from-eden"
-note = "Wallis's 2020 opening of the Anglophone branch of the same literal method; Wallis does not cite Sendy."
-
-[[extra.references]]
-id = "des-hommes-des-dieux-et-des-extraterrestres-ethnologie-d-une-croyance-moderne-th"
-note = "Stoczkowski's 1999 ethnological genealogy of the ancient-astronaut belief in its French corpus, in which Sendy figures — the principal critical-scholarly control on this entry."
-
-[[extra.references]]
-id = "les-dieux-nous-sont-n-s-ou-les-tribulations-d-un-honn-te-homme-ph-nom-nes-spatia"
-note = "The rationalist ufologists' contemporary review (Maurel, Phénomènes Spatiaux 12, 1967): Sendy's laser hypothesis judged scientifically untenable — critics engaged him in his lifetime, and he printed their objections."
-
-[[extra.references]]
-title = "Raël: Voleur d'âmes"
-author = "Maryse Péloquin"
-date = "2004"
 
 [extra.infobox]
 rows = [
-    ["type", "Author and translator; first finished articulator of the literal plural-Elohim reading of the Hebrew Bible"],
-    ["full_name", "Jean Sendy, born Dimitri Abelson"],
-    ["born", "16 November 1910, Petrograd (Russian Empire)"],
-    ["died", "24 April 1978, Coulommiers, France"],
-    ["nationality", "Russian-born, of a Jewish émigré family from Kaunas; carried through Finland, Norway, and New York (Ellis Island, May 1919) to Paris; naturalized French in 1938"],
-    ["prior_career", "1930s Parisian avant-garde (photographed by Wols); London correspondent for the Resistance-founded Parisien libéré after the war; translator of Raymond Chandler, James Hadley Chase, Peter Cheyney, and Fredric Brown; translator of documents on the Katyn massacre and the German-Soviet pact; subtitler of The Graduate"],
-    ["principal_works", "*Les cahiers de cours de Moïse* (1963); *Les dieux nous sont nés* (1966); *La lune, clé de la Bible* (1968); *Ces dieux qui firent le ciel et la terre* (1969); *Nous autres, gens du Moyen Âge* (1969); *L'Ère du Verseau* (1970); *Les temps messianiques* (1975)"],
-    ["method", "Read the Bible 'as Schliemann read Homer' — the text taken at the letter, exegetical accumulation set aside — under the five conditions of coherence; claims held in three separated registers (affirmed / argued / believed)"],
-    ["signature_theses", "The Torah as course notes of a pre-Mosaic teaching; Genesis as the log of a cosmonaut recolonization of a glacial Earth (~21,000 BCE); the creation 'days' as precessional epochs of 2,160 years; Eden as biological installation; the Flood as decommissioning, the tebah as capsule; Babel as launch infrastructure; the medieval postulate (pre-Renaissance exegesis closer to the text than Enlightenment secularism); the Kabbalah, via Chief Rabbi Alexandre Safran, as a teaching older than Moses"],
-    ["the_wager", "A falsifiable prediction published with a deadline: traces of the Elohim's lunar staging base — 'a single pottery shard would suffice' — found within a year of the first crewed landing, failing which 'my hypothesis is to be held false.' Apollo found nothing; by his own charlatan-clause the lunar ark stands refuted as formulated"],
-    ["relation_to_corpus", "Principal pre-Raëlian methodological inheritance: the conditions of coherence, the Schliemann principle, the precessional world-age spine, and the working-hypothesis register; converges with the canon on the plural physical Elohim, the laboratory Eden, the Flood, Babel, and the age-turn; diverges on creation (his Elohim recolonize, they do not create life), on Yahweh (Principle, not president), and on the return (an archive to excavate, not an embassy to build)"],
-    ["distinguished_from", "Erich von Däniken (artifact-led popularization, five years after the Cahiers); Zecharia Sitchin (Mesopotamian apparatus, no documented contact in either direction); Mauro Biglino and Paul Wallis (later independent re-derivations of the literal method); Pauwels–Bergier 'fantastic realism' (an association he detested)"],
-    ["status_in_framework", "Registered across the corpus as the tradition's conscience and its first finished voice; formal methodology entry at Sendy's Conditions of Coherence; full-length study in the Explainer 'The Man Who Bet the Bible on the Moon'"],
+    ["born", "Dimitri Abelson, 16 November 1910, Saint Petersburg (Petrograd in the French record)"],
+    ["died", "24 April 1978"],
+    ["nationality", "French (naturalized 1938)"],
+    ["occupation", "Journalist, translator, film subtitler, writer"],
+    ["known_for", "*La lune, clé de la Bible* (1968); *Ces dieux qui firent le ciel et la terre* (1969)"],
+    ["thesis", "The Elohim of Genesis were human visitors from another planet"],
+    ["proposed_test", "Traces of the visitors on the Moon"],
+    ["english_translator", "Lowell Bair"],
 ]
 +++
 
-**Jean Sendy** (1910–1978) was a Russian-born French author and
-translator who published, between 1963 and 1975, the first sustained
-statement of the reading this project is built on: that the Hebrew
-Bible, taken at the letter, relates the sojourn on Earth of a
-plurality of physical, mortal beings called the
-[Elohim](../elohim/). He published it five years before Erich von
-Däniken made the general idea a global commonplace, eleven years
-before the Raëlian canon of 1974, and roughly half a century before
-Mauro Biglino and [Paul Wallis](../paul-wallis/) re-derived the
-reading from the Hebrew text in Italy and Australia. Within the
-lineage the corpus files under [neo-euhemerism](../neo-euhemerism/),
-Sendy is the earliest finished voice — and, in one respect, still the
-most disciplined: he is the only author in the tradition's history to
-have staked his entire reading on a falsifiable prediction, in print,
-with a deadline, and to have accepted in advance what its failure
-would mean.
+**Jean Sendy** (1910–1978) was a Russian-born French journalist, translator and writer.
+In books published in Paris between 1963 and 1975 he argued that the {% <wiki slug="elohim"> %}Elohim{% </wiki> %} of Genesis, a Hebrew word that is plural in form and usually translated “God”, were a group of human beings from another planet.{{ <cite id="1" text="[1]" title="IdRef, authority record 027132064" /> }}{{ <cite id="sendy-ces-dieux" text="[5]" title="Sendy, Ces dieux qui firent le ciel et la terre, chapter 1" /> }}
+He counted the days of creation by the {% <wiki slug="precession"> %}precession of the equinoxes{% </wiki> %}, and he offered a test: if no trace of the visitors was found on the Moon, his reading would be refuted.{{ <cite id="sendy-lune-cle-bible" text="[4]" title="Sendy, La lune, clé de la Bible, chapter 2" /> }}
 
-Because Sendy wrote a decade before the canon, his position in the
-corpus's reference apparatus differs from that of the later
-fellow-travelers. With Wallis, independence runs forward: an author
-who never read the Raëlian material converged on its load-bearing
-joints from the text alone, which is what makes the convergence
-evidential. With Sendy the same logic runs in reverse, and the corpus
-states it openly rather than around it: his system was on the shelves
-of France for eleven years before the 1974 message, Sendy later said the young Claude Vorilhon had read him, and whether
-the canon owes anything to his books is a fair question, treated below without polemic.
-What the record supports on either reading of that question is that
-Sendy worked his system out from the Hebrew text and the exact
-sciences, with no claimed help from anyone — a parallel witness to the reading. The full-length study is the Explainer [*The Man Who
-Bet the Bible on the
-Moon*](/articles/the-man-who-bet-the-bible-on-the-moon/); this entry
-gives the biographical and bibliographical record.
+His first book on the subject came five years before Erich von Däniken's *Chariots of the Gods?*, the best-known work of the {% <wiki slug="ancient-astronaut-hypothesis"> %}ancient astronaut hypothesis{% </wiki> %}.
+Today he is discussed chiefly because the first book of {% <wiki slug="rael"> %}Raël{% </wiki> %} (1974), the founder of {% <wiki slug="raelism"> %}Raëlism{% </wiki> %}, reads Genesis in a similar way.
+Stefano Bigliardi, a scholar of religion and science who wrote the main academic study of Sendy, calls the resemblance “striking” and the question of plagiarism “a marginal issue” beside the interest of the books themselves.{{ <cite id="a-gentlemans-joyous-esotericism" text="[2]" title="Bigliardi, A Gentleman's Joyous Esotericism, sections 14–15" /> }}
 
 ## Life
 
-Sendy was born Dimitri Abelson in Petrograd on 16 November 1910, to a
-Jewish family from Kaunas. The revolution carried the family through
-Finland and Norway to New York harbor — the Ellis Island registers of
-May 1919 land the eight-year-old Dimitri off a liner from Kristiania —
-and finally to Paris. The 1930s photographs by Wols show a young man
-of the avant-garde with slicked-back hair, a patterned necktie, and a
-monocle; the pseudonym he later adopted may nod to the Polish
-alchemist Michael Sendivogius. He was naturalized French in 1938 as a
-"journalist," and after the war he surfaces filing from London for
-the Resistance-founded *Parisien libéré*.
+Sendy was born Dimitri Abelson on 16 November 1910.
+The French naturalization notice of 1938 gives his birthplace as Petrograd, the later name of Saint Petersburg, and his profession as journalist.
+Passenger records show the family landing in New York from Norway in May 1919, when he was eight.
+From 1945 he was London correspondent of the newspaper *Le Parisien libéré*.
+He died on 24 April 1978, aged 67.
+The details of his early life rest on archival research reported by Bigliardi.{{ <cite id="a-gentlemans-joyous-esotericism" text="[2]" title="Bigliardi, section 1" /> }}
 
-The career that followed ran through the engine room of French
-publishing: translator of Raymond Chandler, James Hadley Chase, and
-Peter Cheyney for the crime imprints, of Fredric Brown's science
-fiction, of documents on the Katyn massacre and the German-Soviet
-pact; subtitler of *The Graduate*. A friend who visited his flat
-found it nearly empty except for a professional woodworking machine
-on which Sendy was building his own dining table. He described
-himself as an *honnête homme* in the seventeenth-century sense — the
-cultivated gentleman whose ambition, in his own formulation, "is not
-to know everything about everything, but to reduce the number of his
-wrong ideas to a minimum." The sentence is on his gravestone. He died
-at Coulommiers on 24 April 1978, three years before the first Space
-Shuttle flew.
+In a note to the book of 1963 he says that he went to secondary school in Paris, trained in a bank, worked on the building of an oil refinery, translated detective novels and finally earned his living by subtitling films.{{ <cite id="sendy-cahiers-moise" text="[3]" title="Sendy, Les cahiers de cours de Moïse, author's note" /> }}
+Library catalogues list his translations, among them James Hadley Chase, Fredric Brown, Irwin Shaw and Barry Ulanov's history of jazz from English, and Gaito Gazdanov from Russian.{{ <cite id="1" text="[1]" title="IdRef, linked titles" /> }}
+He wrote as an amateur, outside the universities.{{ <cite id="a-gentlemans-joyous-esotericism" text="[2]" title="Bigliardi, section 15" /> }}
 
-## The books and the thesis
+## Books
 
-The system arrives essentially complete in *Les cahiers de cours de
-Moïse* — "Moses' Course Notebooks" — published by Julliard in
-February 1963 from a manuscript dated 1962. The title states the
-thesis: the Torah is not divine dictation but a *notebook*, the
-course notes of a teaching that predates Moses, who recovered and
-codified it. The teachers are "Theosites" from a planet Theos in
-1963, *les Célestes* and *les Venus-du-ciel* — "the
-Come-from-the-sky" — from 1968, *Galaxiens* by 1970; under every
-coinage sits the Hebrew plural Elohim. The sequence that followed —
-*Les dieux nous sont nés* (1966), *La lune, clé de la Bible* (1968),
-*Ces dieux qui firent le ciel et la terre* (1969), *Nous autres, gens
-du Moyen Âge* (1969), *L'Ère du Verseau* (1970), and the late *Les
-temps messianiques* (1975) — develops one hypothesis "from book to
-book," as he put it. Three titles reached English through Berkley in
-New York, all translated by Lowell Bair: *Those Gods Who Made Heaven
-and Earth* (1972), *The Coming of the Gods* (1973), and *The Moon:
-Outpost of the Gods* (1975).
+An early volume of “impertinences”, *De gueules sur fond de clés*, came out in 1948.{{ <cite id="a-gentlemans-joyous-esotericism" text="[2]" title="Bigliardi, bibliography" /> }}
+The books for which he is known began in 1963.
 
-On Sendy's reading, [Genesis](../genesis/) is the log of a
-recolonization. Around twenty-one millennia before our era, with
-Earth wrapped in the cloud cover of the last glacial maximum — the
-*tohu-bohu* of Genesis 1:2 — a small expedition of cosmonauts arrived
-at a drowned and lightless world and began a six-phase public-works
-program that he reads off the days of the creation week: dispersal of
-the clouds, management of the waters, drainage and revegetation, the
-re-mapping of the sky, the restocking of seas and land, and the
-taking in hand of the planet's surviving bipeds. Each "day"
-corresponds to a precessional epoch — one twelfth of the
-[Great Year](../great-year/), 2,160 years per sign — which makes the
-biblical chronology an astronomical one and the
-[precession of the equinoxes](../precession/) the clock of the whole
-account. [Eden](../eden/) is the walled biological installation of
-the sixth phase, where staff with "all the time in the world" breed a
-managerial elite from indigenous stock and enforce an access policy
-on knowledge; the serpent is the leak. The
-[Flood](../great-flood/) is the decommissioning of the installations
-at departure, with Noah's *tebah* — a word that names a sealed
-container, never a ship — as the capsule of "seeds of life" that
-rides it out. The [tower of Babel](../tower-of-babel/) is a
-post-departure heresy: initiates' descendants attempting to reach the
-departed teachers prematurely, with launch infrastructure — for, as
-Sendy argued, nobody who has not seen an industrial launch site
-conceives the *necessity* of a tower "whose head reaches the
-heavens."
+| French title | Publisher and year | English edition |
+|---|---|---|
+| *Les cahiers de cours de Moïse* | Julliard, 1963 | none known |
+| *Les dieux nous sont nés* | Grasset, 1966 | none known |
+| *La lune, clé de la Bible* | Julliard, 1968 | *The Moon: Outpost of the Gods* (Berkley, 1975) |
+| *Ces dieux qui firent le ciel et la terre* | Robert Laffont, 1969 | *Those Gods Who Made Heaven and Earth* (Berkley, 1972) |
+| *Nous autres, gens du Moyen Âge* | Julliard, 1969 | none known |
+| *L'Ère du Verseau* | Robert Laffont, 1970 | *The Coming of the Gods* (Berkley, 1973) |
+| *Plaidoyer pour un génocide* | Julliard, 1972 | none known |
+| *Les temps messianiques* | Robert Laffont, 1975 | none known |
 
-Two disciplines set Sendy apart from every telling that came after.
-The first is his claim hygiene. In block capitals in *Ces dieux*: he
-has NEVER affirmed that cosmonauts arrived; he AFFIRMS that the
-biblical text, taken at the letter, relates that; he THINKS that
-Genesis reflects a historical truth. Affirmed, argued, believed —
-three registers kept separate on the page, an ancestor of the
-claim-type discipline this corpus practices by rule. He told readers
-to check him against nothing but the Hebrew or the
-[Dhorme translation](../dhorme-bible-translation/), the one French
-Bible that leaves *Iahvé Elohim* standing. The second is the reading
-principle stated in 1969: read the Bible *"comme Schliemann lisait
-Homère"* — as Schliemann read Homer, a document that means what it
-says, all of what it says, and nothing more than what it says. The
-corpus catalogs that principle, and its later independent
-re-derivation, under the [Biglino Method](../biglino-method/).
+Lowell Bair translated the three English editions.{{ <cite id="a-gentlemans-joyous-esotericism" text="[2]" title="Bigliardi, bibliography" /> }}
+The book of 1972 is a satire on overpopulation, whose title means “plea for a genocide”; Sendy says in it that he does not want one.{{ <cite id="a-gentlemans-joyous-esotericism" text="[2]" title="Bigliardi, section 9" /> }}
+*Nous autres, gens du Moyen Âge* (“We people of the Middle Ages”) attacks the humanism of the Renaissance.
+Humanity, it says, is only the “concessionaire” of the Earth, holding it from celestial beings who left a teaching behind.{{ <cite id="nous-autres-gens-du-moyen-ge" text="[6]" title="Sendy, Nous autres, gens du Moyen Âge, De profundis" /> }}
 
-Beneath the space-age surface ran two theses that were entirely his
-own. The first is the medieval postulate, the argument of *Nous
-autres, gens du Moyen Âge*: that on the one question that matters,
-pre-Renaissance exegesis stood closer to the text's real meaning than
-Renaissance and Enlightenment humanism ever did — that humanity is
-not owner of the planet but *concessionaire*, trustee of a grant from
-grantors who left and promised to be findable again. He dedicated
-*L'Ère du Verseau* to the memory of Giordano Bruno, burned in 1600
-"because these medieval ideas... displeased the humanists of the
-Renaissance." The second is the Kabbalah, engaged not through
-occultist compilations but through *La Cabale* of Alexandre Safran,
-Chief Rabbi of Geneva, whose testimony that the Tradition "surpasses
-the Sinai revelation in antiquity" — and whose sentence "man will
-renew the acts related at the beginning of Genesis" — Sendy read as
-the custodians' own confirmation that the teaching is older than its
-codifier, and as a program now underway. Safran agreed to chair
-Sendy's 1969 Geneva lecture; each man borrowed the other's facts and
-declined the other's frame. The corpus's entry on
-[the Tradition](../the-tradition/) descends directly from this seam,
-and its [Kabbalah](../kabbalah/) entry works the same material from
-the canon's side.
+## Ideas
 
-## The Moon wager
+### The plural Elohim
 
-What makes Sendy unique in this literature — unique, as far as the
-corpus can determine, in the history of religious reinterpretation —
-is the move he made in 1968. If the Celestials were physically "in
-our image," their seven-millennium operation on Earth needed a
-staging base, and celestial mechanics dictates the Moon. Its subsoil
-should therefore still hold traces — *"un Orly cosmonautique,"* a
-cosmonautical Orly. In *La lune, clé de la Bible* he published the
-positive case — "a single pottery shard would suffice... to validate
-the totality of the biblical text that allowed me to predict, by
-theory, the discovery" — and then wrote the negative case with equal
-care: if no trace of cosmonauts is found on the Moon, "the overall
-coherence I propose will be refuted." In *Nous autres*, signed to
-press in December 1968, he formalized the protocol and set the
-deadline: *"En 1970, si rien de tel n'est retrouvé, mon hypothèse
-sera à tenir pour fausse"* — in 1970, if nothing of the kind is
-found, my hypothesis is to be held false. A hypothesis that leaves
-its author branches to grab when refuted, he added, "is not a
-hypothesis but a charlatan's enterprise." In *L'Ère du Verseau* he
-went further and printed coordinates, seizing on a provisional
-negative gravity anomaly in the early JPL mascon data: 56°N 75°W.
+Sendy proposed to read the Bible “as Schliemann read Homer” (« comme Schliemann lisait Homère »), setting aside two thousand years of commentary.
+Heinrich Schliemann was the German excavator who had looked for Troy with the *Iliad* in hand.
+Read in this way, Elohim became « les Venus-du-ciel » or « les Célestes », “those who have come from the sky” or “the Celestials”.
+Genesis then told “the arrival of perfectly concrete Celestials, physically in our image”.{{ <cite id="sendy-ces-dieux" text="[5]" title="Sendy, Ces dieux, chapter 1" /> }}
+In his narrative some thirty travelers arrive, “so like you and me that it is simpler to see in them men and women of today”.{{ <cite id="sendy-ces-dieux" text="[5]" title="Sendy, Ces dieux, chapter 10" /> }}
+He also called them “Theosites”, from the Greek *theos*, “god”.{{ <cite id="sendy-ere-du-verseau" text="[7]" title="Sendy, L'Ère du Verseau, chapter 18" /> }}
 
-Apollo settled the wager. Six landings returned basalt and breccia
-and no shard; the lunar anomalies he had leaned on dissolved, over
-the following decades, into tidal locking, the giant-impact origin,
-and better gravimetry. By the letter of his own charlatan-clause the
-lunar ark, as formulated, stands refuted — the plain reading of the
-record, and the one he would have demanded be written. His own
-conduct afterward sits between concession and relapse: the 1975 book
-quietly relocates the target to a subsurface cavity awaiting the
-Space Shuttle, which his own protocol must count as a branch grabbed;
-but he never denied the miss, never re-dated the prophecy, founded
-nothing, monetized nothing, and went on publicly refuting
-UFO-contactee claims at the height of the von Däniken tide. He had
-also printed his critics inside the wager book itself — the errata of
-*La lune* thank Leroi-Gourhan for correcting his Lascaux dating,
-Schatzman for redoing his energy calculations, and quote the
-geneticist Cuny's verdict that his interbreeding scenario had "no
-more than a 0.01% chance of being right." It was Schatzman, a
-militant rationalist, who wrote the introductions for Sendy's 1970
-American tour, where he put his questions to Freeman Dyson at
-Princeton and Carl Sagan at Cornell. The corpus reads the wager, won
-or lost, as the tradition's conscience: a standing challenge to stake
-any part of the framework on a checkable consequence.
+The visitors did not create life on Earth.
+Sendy thought it probable that humanity was “the product of a slow evolution, starting from elementary forms of life”.{{ <cite id="sendy-ces-dieux" text="[5]" title="Sendy, Ces dieux, chapter 2" /> }}
+The six days described how they restored a planet darkened by an ice age and then took its people in hand.{{ <cite id="sendy-ces-dieux" text="[5]" title="Sendy, Ces dieux, chapters 16–22" /> }}
 
-## The conditions of coherence
+He was unsure about {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %}.
+He took the name first as an immaterial principle, like a law of physics, and allowed that the Elohim might also have used it for “their hereditary king, or their elected president”.
+“‘Iahvé’ is the weak point of my thesis”, he wrote.{{ <cite id="sendy-lune-cle-bible" text="[4]" title="Sendy, La lune, clé de la Bible, chapter 9" /> }}
 
-Sendy's methodological legacy is codified in the corpus under
-[Sendy's Conditions of Coherence](../sendys-conditions-of-coherence/)
-— the five preconditions he listed in chapter 18 of *L'Ère du
-Verseau* for the biblical text to appear "with the relief and
-coherence of a hologram": familiarity with the Bible itself;
-familiarity with astronautics within the framework of contemporary
-physics; elementary but recent knowledge of biology, prehistory,
-history, and evolution; refusal of any "explanation by the
-Inexplicable"; and the implicit fifth, acceptance of a universe
-intelligible to human reason. That entry treats the framework in
-full, including its pairing with the Biglino Method — {% <claim type="framework" id="woh-claim-0064"> %}Sendy supplies
-what the reader must *have*, Biglino what the reader must *do*{% </claim> %} — and
-the medievalist-rationalist positioning of the fourth condition,
-which rejects the supernatural not as Enlightenment naturalism but as
-the recovery of a pre-Plotinian reading in which the Tradition is
-transmitted knowledge from physical visitors. This entry does not
-duplicate that treatment; the biographical point is only that the
-conditions were the late formalization of habits Sendy had practiced
-from the first book onward.
+### Precession and the ages
 
-## Relation to the Wheel of Heaven framework
+Each day of Genesis lasted 2,160 years for Sendy, the time in which the spring equinox crosses one sign of the zodiac.
+The arrival fell between 22,000 and 21,000 BCE, the visitors left about 8000 BCE in the book of 1968 and about 7000 BCE in that of 1969, and the sign of Aquarius began about 1950.{{ <cite id="sendy-lune-cle-bible" text="[4]" title="Sendy, La lune, clé de la Bible, chapter 2" /> }}{{ <cite id="sendy-ces-dieux" text="[5]" title="Sendy, Ces dieux, chapters 16–22 and 30" /> }}
+He held that the knowledge of the visitors had been passed on, above all among the Jews, as {% <wiki slug="the-tradition"> %}the Tradition{% </wiki> %}.
+Its closing sign was the bow of {% <wiki slug="the-alliance"> %}the alliance{% </wiki> %} with Noah, which he expected to find on the Moon.{{ <cite id="sendy-ere-du-verseau" text="[7]" title="Sendy, L'Ère du Verseau, chapters 17 and 22" /> }}
 
-The convergences between Sendy's system and the canon are extensive
-and specific. The plural Elohim read as concrete physical beings —
-his *Venus-du-ciel* and the canon's gloss "those come from the sky"
-are nearly the same French words. Eden as a managed biological
-installation, with the forbidden tree as access policy rather than
-morality, and nothing falling — a protocol breached. The Flood as a
-deliberate reset with genetic stock preserved in a sealed container;
-Babel as an interrupted reach for the creators' sky. History
-structured by the precessional [world ages](../world-age/), with the
-decisive threshold at the turn into Aquarius — Sendy's 1950, by the
-vernal point, sits five years from the canon's 1945, dated by
-Hiroshima: two entirely different roads to almost the same door. And
-deepest, the shared eschatology of graduation: Sendy's Aquarius is
-the age in which men "equal themselves to the gods" and in time seed
-other worlds as a new race of Elohim — the relay the corpus files
-under [the cosmic chain](../cosmic-chain/).
+### The Moon
 
-The divergences are equally structural, though by themselves they
-cannot settle the dependence question. First, creation. The
-canon's Elohim create life on Earth — all of it, from alga to man —
-in their laboratories; Sendy's Celestials create nothing of the
-kind. His bipeds are indigenous, evolved on Earth by the standard
-account; his six days are a restoration of a ruined biosphere, and
-his Eden accelerates and selects existing stock. His fifth day
-accordingly has no dragons. In *La lune, clé de la Bible* it is a
-repopulation after glaciation, and *L'ère du Verseau*, which quotes
-Genesis 1:21 itself, reads the verse as the resurrection of a lost
-fauna. The only dinosaur in the five inspected books is the
-« diplodocus raté » of *Ces dieux*, a joke about evolution. The
-canon's fifth day, by contrast, names "dragons, or what you have named
-dinosaurs," the work of dissenting teams beside the birds; see
-[*The Dragon Curve*](/articles/the-dragon-curve/). On this axis Sendy
-stands farther from the canon than Biglino or Wallis, both of whom
-keep the fabrication of the Adam. Second, Yahweh. The canon seats
-[Yahweh](../yahweh/) as president of the
-[Council of the Eternals](../council-of-the-eternals/); Sendy removes
-him from the roster of persons altogether — his Iahvé is the
-unpronounceable *Principle*, "as immaterial as a mathematical
-principle," the Law of laws that the Elohim themselves obey — and he
-flagged the area himself: "Yahweh is the weak point of my thesis."
-Third, the return. Sendy expected none: "the cosmonauts, in all
-likelihood, will not come back," leaving humanity an inheritance to
-excavate and, beyond it, contact between equals. The canon's entire
-practical program is the opposite — the
-[Great Return](../great-return/) as diplomacy, with an
-[embassy](../embassy/) to build and hosts rather than excavators.
+Visitors in our image, he reasoned, would have used the Moon as a spaceport, « un Orly cosmonautique », after the Paris airport.
+In 1968 he wrote that if no trace of earlier travelers was found there, “the overall coherence that I propose will be refuted”.{{ <cite id="sendy-lune-cle-bible" text="[4]" title="Sendy, La lune, clé de la Bible, opening pages and chapter 2" /> }}
+In a book sent to press that December he set a date:
 
-Then there is the question of 1974. Sendy read, or heard enough of,
-the young Claude Vorilhon's first book, and left one sentence about
-it in *Les temps messianiques*: the "amiable humbug of the good young
-man who, having read my books, decided to call 'the Elohim' those
-extraterrestrials to whom he attributes the platitudes he delivers in
-lectures." The plagiarism dossier built on that resemblance —
-catalogued motif by motif by ex-Raëlians and at book length by Maryse
-Péloquin, answered point by point from the Raëlian side, recorded
-without adjudication by academic observers from Palmer to Bigliardi —
-is summarized in the Explainer. The corpus reads the Raëlian texts as
-canon, so its own position is stated with complete transparency, and
-it can be, because the logic is symmetrical. If the 1973 encounter did not happen, the Message would need human
-sources, and Sendy is the obvious candidate for its Genesis chapter;
-but most of the book's commentary has no counterpart in his work (see
-[Sendy and the Raëlian Messages](/articles/sendy-and-the-raelian-messages/)),
-so even on that branch the Message is not a condensation of Sendy. If it did happen, then the Elohim chose a France in which
-Sendy had spent eleven years teaching the reading public how to parse
-the words "we are men like you," and left in print an independent
-corroboration arrived at by scholarship alone — which is how French
-Raëlians in fact used his books. On either branch Sendy's stature
-rises: he is either the true author of the century's most
-consequential reinterpretation of Genesis, or the man who worked out
-from the text, unaided, most of what the canon says a witness was
-later told. The one verdict the record cannot support is the
-dismissive one — *scooped precursor*, *mere source* — that both camps
-have filed him under.
+> « En 1970, si rien de tel n'est retrouvé, mon hypothèse sera à tenir pour fausse. »
+>
+> “In 1970, if nothing of the kind has been found, my hypothesis will have to be held false.”
 
-## Legacy
+A hypothesis that leaves its author a way out even when refuted, he added, is “a charlatan's enterprise”.{{ <cite id="nous-autres-gens-du-moyen-ge" text="[6]" title="Sendy, Nous autres, gens du Moyen Âge, Notre âge d'or" /> }}
 
-In the lineage the corpus calls neo-euhemerist, Sendy's priority is
-simply chronological fact: the *Cahiers* precede *Chariots of the
-Gods?* by five years, Sitchin's *The 12th Planet* by thirteen, and
-the entire text-led branch of the tradition descends from — or, more
-precisely, re-derives — positions he stated first. Biglino, who
-reached the same Schliemann principle through seventeen years of
-professional Hebrew translation, has denied having read Sendy; Wallis
-cites him nowhere; the corpus treats both re-derivations as
-methodological convergence rather than influence, and notes that the
-convergence itself is evidence — two later readers, working the same
-text independently, arriving at the structure Sendy published in
-1963–1969 suggests the text produces the method when engaged closely.
-His contemporary reception was thin and largely adversarial: the
-rationalist ufologists reviewed him skeptically in his lifetime,
-mainstream scholarship ignored him, and the one substantial academic
-study — Stefano Bigliardi's "A Gentleman's Joyous Esotericism"
-(2017) — arrived four decades after his death. Only three of the
-seven books were ever translated, which left his two most original
-contributions, the medieval thesis and the Safran engagement,
-invisible to Anglophone readers.
+Six Apollo landings between 1969 and 1972 brought back 382 kilograms of lunar samples.{{ <cite id="14" text="[14]" title="NASA, Lunar Rocks and Soils from Apollo Missions" /> }}
+No trace of earlier visitors has been reported from them.
+By the terms that Sendy set in December 1968 the hypothesis had failed.
+Bigliardi notes that Sendy's last book does not discuss this directly.{{ <cite id="a-gentlemans-joyous-esotericism" text="[2]" title="Bigliardi, section 10" /> }}
+That book of 1975 renews the test for about 1980, when the Space Shuttle was to be ready: if a cavity that he had singled out on the Moon was only a cavity, “my hypothesis is false”.
+It adds that NASA has no plan to return there to test his hypothesis, and allows that a base could also be on Mars.{{ <cite id="les-temps-messianiques-ouverture-sur-le-cosmos" text="[8]" title="Sendy, Les temps messianiques, chapters 17, 20 and 21" /> }}
 
-Within this corpus his standing is different in kind from any other
-author's. The conditions of coherence and the Schliemann principle
-anchor the methodology entries; the medieval postulate charters the
-corpus's stance that the supernatural is a late corruption of a
-concrete record; the precessional spine — Genesis days as world
-ages, the pre-Hipparchan antiquity of precessional knowledge, the
-alliance with *Hamlet's Mill* — is structural in the
-[Wheel of Heaven](../wheel-of-heaven/) framing itself, which takes
-its name from the object Sendy spent his life pointing at. And the
-register is his: *"je n'apporte pas un évangile, je propose une
-hypothèse"* — I bring no gospel, I propose a hypothesis. A project
-that reads apocalypse as unveiling and holds every exit unlocked is
-writing in Sendy's voice, and knows it.
+Sendy marked the degrees of his own certainty.
+“I have NEVER affirmed that cosmonauts arrived on Earth”, he wrote in 1969; he affirmed that the biblical text, taken literally, tells of it, and he thought that Genesis reflects a historical truth.{{ <cite id="sendy-ces-dieux" text="[5]" title="Sendy, Ces dieux, chapter 39" /> }}
+
+## Relation to the Raëlian books
+
+*The Book Which Tells the Truth* by Claude Vorilhon, later called Raël, reports an encounter of December 1973 and appeared in 1974, after seven of the eight books listed above.{{ <cite id="the-book-which-tells-the-truth" text="[11]" title="The Book Which Tells the Truth" /> }}
+
+| Subject | Sendy | *The Book Which Tells the Truth* |
+|---|---|---|
+| Elohim | A plural, “those who have come from the sky” (*Ces dieux*, ch. 1) | “those who came from the sky”, a plural ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={5}> %}2:5{% </libref> %}) |
+| Day of creation | The time the spring sun stays in one sign, 2,160 years (*Ces dieux*, chs. 16–22) | The time the spring sun rises under one sign, “about two thousand Earth years” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={10}> %}2:10{% </libref> %}) |
+| Arrival | Between 22,000 and 21,000 BCE (*La lune*, ch. 2) | The decision to work on Earth, “twenty-two thousand years ago” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={4}> %}5:4{% </libref> %}) |
+| Origin of life | Natural evolution is probable (*Ces dieux*, ch. 2) | Plant cells made “from nothing other than chemicals” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={16}> %}2:16{% </libref> %}); chance evolution rejected ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={62}> %}5:62{% </libref> %}) |
+| Forbidden tree | Books and pictures in a laboratory (*Ces dieux*, ch. 29) | “the scientific books” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={30}> %}2:30{% </libref> %}) |
+| Serpent | A native “mutant” in the visitors' experiment (*Ces dieux*, ch. 29); a dissident visitor (*L'Ère du Verseau*, ch. 18) | A small group of the creators ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={39}> %}2:39{% </libref> %}) |
+| Flood | Set off by the visitors, who decide to destroy everything and leave; its reach is local (*Ces dieux*, chs. 33–34) | Nuclear missiles sent from the creators' planet to destroy all life ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={58}> %}2:58{% </libref> %}) |
+| Noah's ark | A closed vessel, likened to an Apollo capsule, with “the seeds of life” (*Ces dieux*, ch. 31) | A rocket in orbit with living cells of each species ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={58}> %}2:58{% </libref> %}) |
+| Tower of Babel | Base of a launcher for the Moon (*Ces dieux*, ch. 35) | A rocket bound for the creators' planet ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={72}> %}2:72{% </libref> %}) |
+| Afterwards | Return “infinitely improbable”, radio contact with the prophets excluded (*Ces dieux*, ch. 34) | Prophets as ambassadors ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={113}> %}3:113{% </libref> %}); an embassy to be built ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={22}> %}6:22{% </libref> %}) |
+
+None of the three Raëlian books names Sendy.
+Sendy, for his part, wrote in 1975 of “the amiable humbug of the good young man who, having read my books, decided to call ‘the Elohim’ those extraterrestrials to whom he attributes the platitudes he reels off in lectures”.{{ <cite id="les-temps-messianiques-ouverture-sur-le-cosmos" text="[8]" title="Sendy, Les temps messianiques, chapter 17" /> }}
+He gives no name; it is Bigliardi who takes the young man to be Raël.{{ <cite id="a-gentlemans-joyous-esotericism" text="[2]" title="Bigliardi, section 14" /> }}
+
+Scholars weigh the likeness differently.
+In 2004 Susan Palmer, a Canadian sociologist of new religions, called *La lune, clé de la Bible* “perhaps the seminal influence”, among ideas already “in the air”.{{ <cite id="aliens-adored" text="[9]" title="Palmer, Aliens Adored, p. 28" /> }}
+The theologian Steve Maridor, in a thesis of 2009, finds Vorilhon strongly influenced by this kind of book, but could not verify how far.
+He adds a difference of authority: such writers present their own inquiry, while Vorilhon reports the words of a visitor.{{ <cite id="10" text="[10]" title="Maridor 2009, pp. 85–90" /> }}
+Accusations of plagiarism circulate online, and Raëlians have answered them in detail.
+The Raëlian Damien Marsic told Bigliardi that many French Raëlians of the 1970s and 1980s had read Sendy and saw “supportive evidence” for their own message.{{ <cite id="a-gentlemans-joyous-esotericism" text="[2]" title="Bigliardi, section 14" /> }}
+Bigliardi reports no contact between Sendy and the movement.
+
+## Reception and criticism
+
+Sendy found critics and admirers.
+In 1967 Patrick Maurel, writing in the bulletin of a French group that studied reports of flying saucers, found Sendy's idea that some of them were laser projections scientifically untenable.
+The astrophysicist Evry Schatzman, a leading French rationalist, corresponded with Sendy and introduced him to scientists in the United States.
+The cartoonist Hergé said that Sendy's theses had “strongly unsettled” him.{{ <cite id="a-gentlemans-joyous-esotericism" text="[2]" title="Bigliardi, section 13" /> }}
+
+Academic notice came late.
+The anthropologist Wiktor Stoczkowski's French study of the belief in ancient astronauts (1999) deals, according to a review, mainly with Robert Charroux and {% <wiki slug="erich-von-daniken"> %}Erich von Däniken{% </wiki> %}.{{ <cite id="15" text="[15]" title="Campion-Vincent 2000, pp. 189–193" /> }}
+Bigliardi judges Sendy “deeply different” in quality from the authors with whom he is grouped.{{ <cite id="a-gentlemans-joyous-esotericism" text="[2]" title="Bigliardi, abstract" /> }}
+
+The main objection is grammatical.
+Elohim, when it means the God of Israel, normally takes a singular verb, and the standard grammar of Wilhelm Gesenius classes it with other plurals that denote one being.{{ <cite id="12" text="[12]" title="Gesenius' Hebrew Grammar §124g, §145h–i" /> }}
+Maridor adds that the word has no link with the Hebrew for “sky”.{{ <cite id="10" text="[10]" title="Maridor 2009, p. 90" /> }}
+Sendy knew of the singular verb.
+He explained it by an unspoken collective, the group of the Celestials acting as one, and pointed to “let us make man in our image” (Genesis 1:26).{{ <cite id="sendy-lune-cle-bible" text="[4]" title="Sendy, La lune, clé de la Bible, second part, on Genesis 1" /> }}
+
+A second objection is biological.
+Two humanities that had evolved on different planets would hardly be able to have children together, as his reading of Genesis 6 requires.
+Hilaire Cuny, who read the book of 1968 in manuscript, raised the point and gave Sendy “no more than a 0.01 percent chance of being right”.
+Sendy printed both and called the objection “rational”, one that “touches on an essential point”.{{ <cite id="sendy-lune-cle-bible" text="[4]" title="Sendy, La lune, clé de la Bible, end of chapter 12" /> }}
+
+Some of his evidence was wrong.
+He dated the zodiac of Dendera in the Louvre to the tenth millennium BCE; the museum dates it to 50 BCE.{{ <cite id="sendy-ces-dieux" text="[5]" title="Sendy, Ces dieux, chapters 20 and 30" /> }}{{ <cite id="13" text="[13]" title="Musée du Louvre, D 38" /> }}
+He withdrew an argument of 1966 himself, because it had placed the paintings of Lascaux some six thousand years too early.{{ <cite id="sendy-lune-cle-bible" text="[4]" title="Sendy, La lune, clé de la Bible, end of chapter 12" /> }}
+
+## In Wheel of Heaven
+
+{% <claim type="framework" id="woh-claim-0064"> %}The working method of Wheel of Heaven takes from Sendy what a reader should bring to the text, listed under {% <wiki slug="sendys-conditions-of-coherence"> %}Sendy's conditions of coherence{% </wiki> %}, and from {% <wiki slug="mauro-biglino"> %}Mauro Biglino{% </wiki> %} the steps of a literal reading{% </claim> %}.
+
+On the Raëlian books the site keeps the question open.
+{% <claim type="inferred" id="woh-claim-0072"> %}Selective adaptation of Sendy is a serious hypothesis for the Genesis chapter of the first book, but it cannot by itself account for the book as a whole, and neither dependence nor independence is established{% </claim> %}.
+By the site's own count, 105 of the 147 comments on Israel, the prophets and Jesus in that book have no counterpart in the five Sendy books compared.
+
+The site follows the Messages where the two part.
+There the Elohim created life on Earth ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={16}> %}2:16–25{% </libref> %}), Yahweh is the president of their council ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={56}> %}7:56{% </libref> %}; *Extraterrestrials Took Me to Their Planet* {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={50}> %}2:50{% </libref> %}), and Aquarius began in 1946 ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={4}> %}5:4{% </libref> %}).
