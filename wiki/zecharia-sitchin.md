@@ -1,7 +1,7 @@
 +++
 title = "Zecharia Sitchin"
 slug = "zecharia-sitchin"
-description = "Zecharia Sitchin (1920–2010), author of the Earth Chronicles and the Nibiru–Anunnaki thesis. The corpus keeps his direction and discards his apparatus."
+description = "Zecharia Sitchin (1920–2010) was the author of The 12th Planet (1976), which made the Anunnaki visitors from a planet Nibiru. Life, theory and criticism."
 template = "wiki-page.html"
 toc = true
 
@@ -12,179 +12,180 @@ entry_type = "biographical"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0068"]
 core_versions = { woh-claim-0068 = "0.1.0" }
-editorial_pass = "2026-05"
-summary = "**Zecharia Sitchin** (1920–2010) was an Azerbaijani-born American author whose *Earth Chronicles* — beginning with the best-seller *The 12th Planet* (1976) — advanced the most detailed and widely read version of the ancient-astronaut reading of Mesopotamia: the Sumerian Anunnaki as flesh-and-blood visitors from a planet Nibiru, who came to mine gold and engineered humanity from their own genes. His cuneiform translations are rejected across Assyriology. The Wheel of Heaven corpus shares his broad direction — the gods as physically embodied makers — while discarding his apparatus, and reads the Anunnaki through the Elohim and the *Message*, not through Sitchin."
-alternative_names = [
-    "Zecharia Sitchin (1920–2010)",
-    "the Earth Chronicles author",
-    "author of The 12th Planet",
-]
-timeline = ["age-of-aquarius"]
+editorial_pass = "2026-12"
+alternative_names = ["Zechariah Sitchin"]
+timeline = ["aquarius"]
+summary = "Zecharia Sitchin (1920–2010) was a writer who read the myths of ancient Mesopotamia as a record of visitors from another planet. In The 12th Planet (1976) and the later books of The Earth Chronicles he argued that the Anunnaki came from an undiscovered planet named Nibiru to mine gold, and made human beings as workers. Specialists in cuneiform reject his translations, and astronomers find no such planet."
 see_also = [
-    { title = "Anunnaki", path = "wiki/anunnaki", description = "The Sumerian great gods Sitchin identified as visitors from Nibiru; the corpus reads them as the Elohim under a Mesopotamian name, without his apparatus." },
-    { title = "Elohim", path = "wiki/elohim", description = "The biblical makers through whom the corpus reads the Anunnaki, in place of Sitchin's Nibiru system." },
-    { title = "Ancient astronaut hypothesis", path = "wiki/ancient-astronaut-hypothesis", description = "The wider interpretive field of which Sitchin is the single most widely read popularizer." },
-    { title = "Neo-euhemerism", path = "wiki/neo-euhemerism", description = "The reading method — gods as remembered visitors — that Sitchin practises in its most systematized form." },
-    { title = "Sumerian King List", path = "wiki/sumerian-king-list", description = "The antediluvian king-and-reign frame Sitchin folds into his chronology of the Anunnaki on Earth." },
-    { title = "Are the Anunnaki the Elohim?", path = "articles/anunnaki-and-the-elohim", description = "The Explainer that states the corpus's identity claim while drawing the boundary against Sitchin's machinery." },
+    { title = "Anunnaki", path = "/wiki/anunnaki/", description = "The great gods of Sumer and Babylon, and what the texts say of them." },
+    { title = "Ancient Astronaut Hypothesis", path = "/wiki/ancient-astronaut-hypothesis/", description = "The history, arguments and critics of the wider idea." },
+    { title = "Erich von Däniken", path = "/wiki/erich-von-daniken/", description = "Author of Chariots of the Gods?, published eight years before The 12th Planet." },
+    { title = "Enuma Elish", path = "/wiki/enuma-elish/", description = "The Babylonian poem of creation from which he took Nibiru." },
+    { title = "Atrahasis", path = "/wiki/atrahasis/", description = "The Babylonian poem in which humans take over the work of the gods." },
+    { title = "Nephilim", path = "/wiki/nephilim/", description = "The figures of Genesis 6 with whom his interest began." },
+    { title = "Sodom and Gomorrah", path = "/wiki/sodom-and-gomorrah/", description = "The destroyed cities of Genesis and the readings of their end." },
+    { title = "Are the Anunnaki the Elohim?", path = "/articles/anunnaki-and-the-elohim/", description = "An article on the two groups and on Sitchin's part in the question." },
 ]
 references = [
-    { id = "sitchin-12th-planet", locator = "1976 — the Nibiru hypothesis; the 3,600-year orbit; the Anunnaki as gold-mining genetic engineers; the reading of the Nefilim as 'those who came down' — the specific apparatus the corpus does not adopt" },
-    { title = "The Earth Chronicles (series: The 12th Planet, 1976; The Stairway to Heaven, 1980; The Wars of Gods and Men, 1985; The Lost Realms, 1990; When Time Began, 1993; The Cosmic Code, 1998; The End of Days, 2007)", author = "Zecharia Sitchin", date = "1976–2007", url = "https://www.sitchin.com/" },
-    { title = "The Myth of a Sumerian 12th Planet: 'Nibiru' According to the Cuneiform Sources", author = "Michael S. Heiser", date = "2009", url = "https://www.sitchiniswrong.com/" },
-    { title = "Invented Knowledge: False History, Fake Science and Pseudo-religions", author = "Ronald H. Fritze", date = "2009" },
-    { title = "Zecharia Sitchin (encyclopedic biographical entry)", author = "Wikipedia contributors", url = "https://en.wikipedia.org/wiki/Zecharia_Sitchin" },
-    { id = "the-book-which-tells-the-truth", locator = "the Elohim as 'those who came from the sky'; humanity created in laboratories — the Message frame through which the corpus reads the Anunnaki, in place of Sitchin's Nibiru apparatus" },
-    { id = "intelligent-design-message-from-the-designers", locator = "the consolidated English edition; the case-by-case reading of ancient pantheons against the Elohim record rather than the blanket merger Sitchin proposes" },
+    { title = "The Official Web Site of Zecharia Sitchin, news page", author = "J. Sitchin and Zecharia Sitchin", date = "2008–2021", url = "https://www.sitchin.com/", note = "Read directly. Dates of life, his own notes of 2008–2010, and later notes by the relative who runs the website." },
+    { title = "Sitchin, Zecharia, in Encyclopedia of Occultism and Parapsychology", url = "https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/sitchin-zecharia", note = "Read directly. Life, summary of the theory, and Alan Alford's change of mind." },
+    { title = "The Return of Ancient Astronauts: Zecharia Sitchin Rekindles an Old Pseudoscience, Skeptic 5(1), pp. 30–33", author = "Eric Wojciehowski", date = "1997", url = "https://www.hallofmaat.com/aa/the-return-of-ancient-astronauts-zecharia-sitchin-rekindles-an-old-pseudoscience/", note = "Read directly. Gives page numbers for the word readings in The 12th Planet." },
+    { title = "Metaphysical Conspiracism: UFOs as Discursive Object between Popular Millennial and Conspiracist Fields (PhD thesis, University of Edinburgh)", author = "David G. Robertson", date = "2014", locator = "pp. 77–79; 132", url = "https://era.ed.ac.uk/bitstreams/2fe94e1e-a112-4b3c-8429-73798d5d7027/download", note = "Read directly. Cites Ronald H. Fritze, Invented Knowledge (2009), pp. 210–211, for the life." },
+    { title = "R.I.P. Zecharia Sitchin, 1920–2010, NBC News", author = "Alan Boyle", date = "2010-10-26", url = "https://www.nbcnews.com/science/cosmic-log/r-i-p-zecharia-sitchin-1920-2010-flna6C10403719", note = "Read directly." },
+    { title = "Works by Zecharia Sitchin, Open Library", url = "https://openlibrary.org/search.json?q=author%3A%22Zecharia+Sitchin%22", note = "Read directly. First publishers, years and volume numbers." },
+    { id = "sitchin-12th-planet", locator = "New York: Stein and Day, 1976", note = "Not opened. Cited through the author's own articles and the critics named here." },
+    { title = "Robbing Pluto of Its Planethood: Leave It the Way the Sumerians Had It", author = "Zecharia Sitchin", date = "2006", url = "https://www.sitchin.com/Pluto.htm", note = "Read directly. His own summary of the theory of Nibiru." },
+    { title = "The Case of Adam's Alien Genes", author = "Zecharia Sitchin", date = "2001", url = "https://www.sitchin.com/adam.htm", note = "Read directly. His own summary of the theory of human origins." },
+    { id = "the-wars-of-gods-and-men", locator = "New York: Avon Books, 1985, chapter 14, “The Nuclear Holocaust”, pp. 310–342", note = "Not opened. Chapter title and pages from the table of contents recorded by Open Library (OL3456761W); the content from the author's own article of 2001." },
+    { title = "The Case of the Evil Wind: Climate Study Corroborates Sumer's Nuclear Fate", author = "Zecharia Sitchin", date = "2001-11", url = "https://www.sitchin.com/evilwind.htm", note = "Read directly. His own summary of the nuclear reading of 1985." },
+    { title = "An Open Letter to the followers of Zecharia Sitchin, sitchiniswrong.com", author = "Michael S. Heiser", date = "2001, rewritten 2011", url = "https://www.sitchiniswrong.com/letter/letter.htm", note = "Read directly, with the author's page about himself." },
+    { id = "the-myth-of-a-sumerian-12th-planet-nibiru-according-to-the-cuneiform-sources", url = "https://www.sitchiniswrong.com/nibirunew.pdf", note = "Read directly. Self-published; lists the astronomical texts that mention Nibiru." },
+    { title = "The Myth of a 12th Planet: A Brief Analysis of Cylinder Seal VA 243", author = "Michael S. Heiser", url = "https://www.sitchiniswrong.com/VA243seal.pdf", note = "Read directly. Self-published; the inscription after Anton Moortgat, Vorderasiatische Rollsiegel (1940), p. 101." },
+    { title = "The Meaning of the Word Nephilim: Fact vs. Fantasy", author = "Michael S. Heiser", url = "https://www.sitchiniswrong.com/nephilim/nephilim.htm", note = "Read directly." },
+    { title = "On the words mu, shumu and shem, sitchiniswrong.com", author = "Michael S. Heiser", url = "https://www.sitchiniswrong.com/shumu/shumu.htm", note = "Read directly. Uses the word lists collected in Wayne Horowitz, Mesopotamian Cosmic Geography (1998)." },
+    { title = "Anunna (Anunnaku, Anunnaki), Ancient Mesopotamian Gods and Goddesses", author = "Nicole Brisch", date = "2019", url = "https://oracc.museum.upenn.edu/amgg/listofdeities/anunna/index.html", note = "Read directly." },
+    { title = "Mesopotamian Astrology: An Introduction to Babylonian and Assyrian Celestial Divination", author = "Ulla Koch-Westenholz", date = "1995", locator = "pp. 116–117", note = "Copenhagen: Museum Tusculanum Press. Read in a digitized copy." },
+    { title = "Poem of Atraḫasīs, Tablet I, electronic Babylonian Library", author = "Enrique Jiménez and Geraldina Rozzi (eds.), Benjamin R. Foster (translation)", locator = "I 1–38; 184–192", url = "https://www.ebl.lmu.de/corpus/L/1/1", note = "Read directly." },
+    { title = "Erra Epic, Tablet I, electronic Babylonian Library", author = "Enrique Jiménez (translation)", locator = "I 28–45", url = "https://www.ebl.lmu.de/corpus/L/1/5", note = "Read directly." },
+    { title = "The Lament for Ur, Electronic Text Corpus of Sumerian Literature 2.2.2", locator = "lines 179–187; 241–249", url = "https://etcsl.orinst.ox.ac.uk/section2/tr222.htm", note = "Read directly." },
+    { title = "Doomsday 2012, the Planet Nibiru, and Cosmophobia, Astronomy Beat 32", author = "David Morrison", date = "2009-09-21", url = "https://www.physics.smu.edu/pseudo/2012/Doomsday2012.pdf", note = "Read directly. Published by the Astronomical Society of the Pacific." },
+    { title = "Nibiru: The Nonexistent Planet, Space.com", author = "Nola Taylor Tillman", date = "2021-12-30", url = "https://www.space.com/15551-nibiru.html", note = "Read directly." },
+    { title = "Zecharia Sitchin and The Earth Chronicles, The Skeptic's Dictionary", author = "Robert Todd Carroll", date = "2015", url = "https://skepdic.com/sitchin.html", note = "Read directly." },
+    { id = "the-book-which-tells-the-truth", locator = "2:5; 2:25; 2:83–87; 5:52–53", note = "The first of the Raëlian books, published in 1974." },
+    { title = "Electronic Pennsylvania Sumerian Dictionary, 2nd edition (ePSD2), entries diŋir, “deity”; mu, “name”; mu, “year”", url = "https://oracc.museum.upenn.edu/epsd2/sux", note = "Read directly." },
+    { id = "dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr", locator = "God (I) (K. van der Toorn), pp. 355–356", note = "Read directly, for the sign for “god”." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Author; the most widely read systematizer of the ancient-astronaut reading of Mesopotamian and biblical sources"],
-    ["born", "1920, Baku (then Soviet Azerbaijan); raised in Mandatory Palestine"],
-    ["died", "2010, New York City"],
-    ["nationality", "American; Azerbaijani-born, Israeli-raised"],
-    ["known_for", "*The 12th Planet* (1976); the *Earth Chronicles*"],
-    ["key_claims", "The Anunnaki come from Nibiru, a planet on a 3,600-year orbit; they came to mine gold; they engineered humanity by splicing their genes into *Homo erectus*; essentially every ancient pantheon names the same beings"],
-    ["mainstream_status", "His cuneiform translations are rejected across Assyriology; no such planet exists in the solar system; *nibiru* denotes a crossing or marker-star — prominently Jupiter in *Enūma eliš* — not a hidden world"],
-    ["relation_to_wheel", "The corpus shares his broad direction — the gods as physically embodied makers — while discarding his apparatus (Nibiru, the orbit, gold-mining, the DNA chronology, the blanket merger of pantheons), and reads the Anunnaki through the Elohim and the *Message*, not through Sitchin"],
-    ["distinguished_from", "The text-led philological line the corpus prefers — Jean Sendy's plain-sense reading and Mauro Biglino's strict-literal Hebrew — which build no astronomical system and reach the embodied-makers reading from the words on the page"],
+    ["known_for", "*The 12th Planet* (1976); *The Earth Chronicles* (seven volumes, 1976–2007)"],
+    ["born", "11 July 1920, Baku"],
+    ["died", "9 October 2010"],
+    ["occupation", "Journalist, editor and author"],
+    ["education", "London School of Economics; degree in economic history, University of London"],
+    ["main_thesis", "The Anunnaki came from the planet Nibiru and made humans to mine gold"],
+    ["translations", "More than twenty languages"],
+    ["critics", "Michael S. Heiser, Eric Wojciehowski, David Morrison"],
 ]
 +++
 
-**Zecharia Sitchin** (1920–2010) was an Azerbaijani-born American author who,
-across the roughly thirteen volumes of his *Earth Chronicles* — beginning with
-the international best-seller *The 12th Planet* (1976) — advanced the single most
-detailed and widely read version of the claim that humanity was manufactured by
-visitors from another world. On his reading the Sumerian
-{% <wiki slug="anunnaki"> %}Anunnaki{% </wiki> %} were flesh-and-blood astronauts from
-a planet he called **Nibiru**, and the gods of every ancient culture are the
-mythologized memory of them. For the Wheel of Heaven corpus Sitchin matters for
-one blunt reason: more than any other writer, he put the Anunnaki question in
-front of a mass audience — and he is also the figure from whom the corpus most
-carefully distinguishes itself. {% <claim type="inferred" id="woh-claim-0068"> %}It shares the broad direction of his work while
-rejecting nearly all of its machinery.{% </claim> %}
+**Zecharia Sitchin** (1920–2010) was a writer, born in Baku and later based in New York, who read the myths of ancient Mesopotamia as a record of visitors from another planet.
+In *The 12th Planet* (1976) and the later books of *The Earth Chronicles* he argued that the {% <wiki slug="anunnaki"> %}Anunnaki{% </wiki> %}, the great gods of Sumer and Babylon, came to Earth from Nibiru, an undiscovered planet of the solar system.
+They mined gold here, he wrote, and made the first human beings to do the work.{{ <cite id="9" text="[9]" title="Sitchin, The Case of Adam's Alien Genes" /> }}
 
-The distinction is easy to blur, because the conclusion sounds similar even where
-the route to it is not. Sitchin argued that the biblical and Mesopotamian "gods"
-were embodied beings; so does the corpus. But the corpus reaches that reading
-through the plain sense of the texts and through the Raëlian *Message*, not
-through a hidden planet, a gold-mining expedition, and a chronology of DNA. Where
-the two agree, they agree at the level of *identity* — that the ancient records
-remember real makers — and part company almost everywhere below it.
+His books have been translated into more than twenty languages.{{ <cite id="1" text="[1]" title="The Official Web Site of Zecharia Sitchin" /> }}
+With those of {% <wiki slug="erich-von-daniken"> %}Erich von Däniken{% </wiki> %} they are among the best-known works of the {% <wiki slug="ancient-astronaut-hypothesis"> %}ancient astronaut hypothesis{% </wiki> %}.
+Specialists in cuneiform, the wedge-shaped script of Mesopotamia, reject his translations, and astronomers find no such planet.{{ <cite id="12" text="[12]" title="Heiser, open letter" /> }}{{ <cite id="22" text="[22]" title="Morrison 2009" /> }}
 
-## The Earth Chronicles
+## Life
 
-Sitchin was born in 1920 in Baku, then part of Soviet Azerbaijan, and was raised
-in Mandatory Palestine, where he learned modern and biblical Hebrew. He took a
-degree in economic history from the University of London and worked for years as
-a journalist and editor in Israel before settling in New York. He was not a
-trained Assyriologist, and this is not a small point: he taught himself to read
-the cuneiform scripts on which his whole system rests, and the specialists who
-read those languages professionally do not accept his renderings. His authority
-was that of a gifted, self-directed amateur who had spent decades with the
-Sumerian and Akkadian material.
+Sitchin was born on 11 July 1920 in Baku, now the capital of Azerbaijan.
+His family moved to Palestine soon afterwards.
+He attended the London School of Economics, took a degree in economic history at the University of London, worked as a journalist and editor in Israel, and later settled in New York.{{ <cite id="1" text="[1]" title="The Official Web Site of Zecharia Sitchin" /> }}{{ <cite id="2" text="[2]" title="Encyclopedia of Occultism and Parapsychology" /> }}{{ <cite id="3" text="[3]" title="Wojciehowski 1997" /> }}
 
-The *Earth Chronicles* ran from ***The 12th Planet*** (1976) through *The
-Stairway to Heaven* (1980), *The Wars of Gods and Men* (1985), *The Lost Realms*
-(1990), *When Time Began* (1993), *The Cosmic Code* (1998), and *The End of Days*
-(2007), with companion volumes such as *Genesis Revisited* (1990) and *Divine
-Encounters* (1995) elaborating the same framework. The books sold in the millions
-and were translated into dozens of languages; through them, and through the
-television and popular-culture ecosystem that grew up around them, the word
-"Anunnaki" entered ordinary vocabulary. Whatever a specialist makes of the
-argument, its reach is a fact: for a very large number of readers, Sitchin *is*
-the ancient-astronaut question.
+By his own account his interest began at school in Tel Aviv, when his class reached the {% <wiki slug="nephilim"> %}Nephilim{% </wiki> %} of Genesis 6 and he read the name as “those who had come down”, where the translation has “giants”.{{ <cite id="3" text="[3]" title="Wojciehowski 1997, quoting Sitchin" /> }}
+The scholar of religion David G. Robertson writes that he taught himself to read cuneiform; the relative who runs his website could only speculate where he had learned it.{{ <cite id="4" text="[4]" title="Robertson 2014, p. 79" /> }}{{ <cite id="1" text="[1]" title="The Official Web Site of Zecharia Sitchin, February 2012" /> }}
+In the 1990s and early 2000s he led groups of readers to ancient sites.{{ <cite id="1" text="[1]" title="The Official Web Site of Zecharia Sitchin" /> }}
+He died on 9 October 2010, aged 90.{{ <cite id="5" text="[5]" title="NBC News, 26 October 2010" /> }}
 
-## The thesis
+## Books
 
-Sitchin's reconstruction is a single, tightly interlocking system. Its keystone is
-**Nibiru** — from a Sumerian number-word he associated with the *sar*, 3,600 — a
-large planet he placed within our own solar system on a highly elliptical orbit
-that returns to the inner system once every 3,600 years. Nibiru is the home of
-the Anunnaki, and the long orbit sets the clock for everything that follows.
+*The Earth Chronicles* has seven volumes.{{ <cite id="6" text="[6]" title="Open Library" /> }}
 
-On Sitchin's account the Anunnaki came to Earth some 450,000 years ago to mine
-**gold**, which they needed — dispersed as a fine particulate — to repair their
-own planet's failing atmosphere. The lower ranks of the workforce, the Igigi,
-rebelled at the labor in the mines, and so the Anunnaki solved their labor problem
-by *making* a worker: the wise god Enki and a mother goddess engineered a primitive
-being by splicing Anunnaki genes into *Homo erectus*, producing the first human,
-whom Sitchin reads behind the biblical Adam. From there he read the Hebrew
-*Nefilim* as "those who came down," identified them with the Anunnaki, and treated
-essentially every pantheon — Sumerian, Egyptian, Greek, Vedic, Mesoamerican — as
-the same beings under different names. Gold, orbit, genetic workforce, and a
-single global cast: the pieces lock together into a vivid, self-consistent story,
-and that coherence is a large part of why it is the reason most readers arrive at
-the Anunnaki–Elohim question in the first place.
+| Volume | Title | First published |
+|---|---|---|
+| 1 | *The 12th Planet* | Stein and Day, 1976 |
+| 2 | *The Stairway to Heaven* | St. Martin's Press, 1980 |
+| 3 | *The Wars of Gods and Men* | Avon, 1985 |
+| 4 | *The Lost Realms* | Avon, 1990 |
+| 5 | *When Time Began* | Avon, 1993 |
+| 6 | *The Cosmic Code* | Avon, 1998 |
+| 7 | *The End of Days* | William Morrow, 2007 |
 
-## The mainstream rejection
+Companion volumes include *Genesis Revisited* (1990), *Divine Encounters* (1995), *The Lost Book of Enki* (2001), written as the memoirs of the god Enki, and *There Were Giants Upon the Earth* (2010).
+A novel, *The King Who Refused to Die*, appeared after his death, in 2013.{{ <cite id="6" text="[6]" title="Open Library" /> }}
 
-The system is rejected by the scholars best placed to test it, and the objection
-deserves its own voice. The core problem is philological: Sitchin's translations
-of the cuneiform are not accepted across Assyriology. Specialists who read
-Sumerian and Akkadian do not find his readings in the tablets, and where his
-argument depends on a particular rendering of a sign or a name, the reading that
-carries the weight is usually his own rather than the field's.
+## Theory
 
-The Nibiru claim is the clearest case. In the cuneiform sources *nibiru* is an
-ordinary Akkadian word for a **crossing** or crossing-point, and in astronomical
-texts it names a **marker-star** — a celestial reference point associated, most
-prominently in *Enūma eliš*, with Jupiter as the star of Marduk — not a hidden
-planet on a long orbit. The biblical scholar and Semitic-languages specialist
-Michael S. Heiser assembled the cuneiform attestations in detail and concluded
-that nothing in them supports a twelfth planet; the term does astronomical
-bookkeeping, not planetary discovery. The **3,600-year orbit** itself is Sitchin's
-own construction, read out of a number-word rather than out of any orbital
-observation, and astronomy recognizes no such body in the solar system. Ronald H.
-Fritze's *Invented Knowledge* (2009) places the *Earth Chronicles* squarely among
-the modern pseudo-histories — inventive, internally consistent, and unsupported by
-the evidence it claims to rest on. The corpus records this rejection at full
-strength rather than paraphrasing it away; the popular case for the Anunnaki does
-not need Sitchin's apparatus, and the parts of it that scholarship has actually
-falsified should be let go.
+### Nibiru
 
-## In the Wheel of Heaven framework
+Sitchin read {% <wiki slug="enuma-elish"> %}*Enūma eliš*{% </wiki> %}, the Babylonian poem of creation, as science: it “is not an allegorical myth but a sophisticated cosmogony scientifically describing how our solar system came to be”.
+In his reading the battle of the god Marduk with Tiamat was a collision, in which an invading planet, Nibiru, broke up the planet Tiamat.
+Nibiru was captured by the sun and became the twelfth member of its family: “Sun, Moon, and ten planets including Earth, Nibiru and Pluto”.{{ <cite id="8" text="[8]" title="Sitchin 2006" /> }}{{ <cite id="sitchin-12th-planet" text="[7]" title="Sitchin, The 12th Planet" /> }}
+It returns every 3,600 years, on an orbit calculated for him by his brother Amnon, an aeronautical engineer.{{ <cite id="1" text="[1]" title="The Official Web Site of Zecharia Sitchin, January 2016" /> }}
+Its pull, he held, once made the Antarctic ice cap slip into the sea and so caused the {% <wiki slug="great-flood"> %}Flood{% </wiki> %}.{{ <cite id="1" text="[1]" title="The Official Web Site of Zecharia Sitchin, 2017" /> }}
 
-The corpus's position is best stated as a division. It keeps Sitchin's
-**direction** and discards his **apparatus**. The direction is the identity claim
-at the collective level: that the biblical and Mesopotamian gods remember the same
-physically embodied makers, and that "god," here, is a pre-scientific culture's
-word for a technologically advanced civilization it could not otherwise describe —
-the reading method the corpus calls
-{% <wiki slug="neo-euhemerism"> %}neo-euhemerism{% </wiki> %} and the wider field calls
-the {% <wiki slug="ancient-astronaut-hypothesis"> %}ancient-astronaut hypothesis{% </wiki> %}.
-On that much, Sitchin and the corpus agree.
+### Gold and the first humans
 
-The apparatus is everything the corpus sets aside: the planet Nibiru, the
-3,600-year orbit, the gold-mining motive, the *Homo erectus* DNA chronology, and
-the blanket merger of every pantheon into a single Sumerian roster. None of it is
-load-bearing for the corpus, and most of it is what mainstream scholarship has
-specifically rejected. Wheel of Heaven reads the
-{% <wiki slug="anunnaki"> %}Anunnaki{% </wiki> %} through the
-{% <wiki slug="elohim"> %}Elohim{% </wiki> %} and the *Message* frame — the same
-embodied creator-civilization remembered under a Mesopotamian name — rather than
-through Nibiru, and it treats the relationship between the Elohim and the various
-ancient pantheons as a matter for case-by-case comparison, not automatic identity.
-The antediluvian frame Sitchin folds into his chronology is read instead through
-the {% <wiki slug="sumerian-king-list"> %}Sumerian King List{% </wiki> %} on its own
-terms. Collective identity does not license merging every named deity into one
-individual: the Anunnaki and the Elohim can name the same civilization while each
-proposed mapping between a Sumerian and an Egyptian or Vedic figure remains a
-comparative claim to be argued one by one.
+Sitchin translated Anunnaki as “Those Who From Heaven to Earth Came”, and gave them the part that the {% <wiki slug="elohim"> %}Elohim{% </wiki> %} play in Genesis.
+They arrived some 450,000 years ago in search of gold, with which to protect the thinning atmosphere of their planet.
+When the mining exhausted them, the god Enki proposed to create “Primitive Workers”.
+Some 300,000 years ago he and the goddess Ninharsag added genes of the Anunnaki to those of hominids who had already evolved on Earth.{{ <cite id="9" text="[9]" title="Sitchin, The Case of Adam's Alien Genes" /> }}
 
-The distinction matters most in choosing whom the corpus stands with. Sitchin is
-the on-ramp — the writer who made the question unignorable — but he is not the
-method. The corpus's own antecedents lie in the text-led philological line: **Jean
-Sendy**, who reached the embodied-makers reading of the Hebrew Bible in the 1960s
-by taking the text at its plain word, as Schliemann took Homer; and **Mauro
-Biglino**, who reaches substantially the same reading through a strict-literal
-translation of the Hebrew. That line builds no astronomical system and needs no
-hidden planet; it stays on the words on the page. It is also, tellingly,
-independent of Sitchin — the philological writers the corpus most values, Biglino
-and Paul Anthony Wallis among them, do not cite him at all, and their convergence
-with the framework is worth more precisely because it was not routed through his
-machinery. Sitchin drew the crowd to the door; the corpus reads the Anunnaki with
-different tools once inside. The full identity claim, together with the boundary
-against Sitchin's system, is set out in [*Are the Anunnaki the
-Elohim?*](/articles/anunnaki-and-the-elohim/).
+### The nuclear destruction of Sodom and Sumer
+
+*The Wars of Gods and Men* (1985) tells of wars between clans of the Anunnaki and ends with a chapter called “The Nuclear Holocaust”.{{ <cite id="the-wars-of-gods-and-men" text="[10]" title="Sitchin 1985, chapter 14, pp. 310–342" /> }}
+Its main source is the *Erra Epic*, a Babylonian poem of the first millennium BCE about the god of war and plague.
+Sitchin concluded that nuclear weapons had been used in 2024 BCE to destroy a spaceport in the Sinai and “some ‘sinning cities’ such as {% <wiki slug="sodom-and-gomorrah"> %}Sodom and Gomorrah{% </wiki> %}”.
+The wind then carried the cloud east and killed the people of Sumer, which explained the “Evil Wind” of the Sumerian laments.
+In 2001 he took climate studies of a severe drought at about that date as confirmation.{{ <cite id="11" text="[11]" title="Sitchin, The Case of the Evil Wind, 2001" /> }}
+
+## Criticism
+
+A detailed reply came from Michael S. Heiser, a scholar of Hebrew and ancient Semitic languages (doctorate 2004), who wrote an open letter to Sitchin in 2001 and collected his objections on a website.
+He wrote that he had yet to find anyone trained in Sumerian or Akkadian, the two main languages of ancient Mesopotamia, who judged the work favorably.{{ <cite id="12" text="[12]" title="Heiser, open letter" /> }}
+Eric Wojciehowski, who checked quotations for the magazine *Skeptic* in 1997, found texts shortened or taken out of context.{{ <cite id="3" text="[3]" title="Wojciehowski 1997" /> }}
+Sitchin held that the Assyriologists had taken a scientific text for an allegory.{{ <cite id="1" text="[1]" title="The Official Web Site of Zecharia Sitchin, November 2009" /> }}
+
+| Point | Sitchin | Objection |
+|---|---|---|
+| Nibiru | An unknown planet | In the astronomical texts a star or a known planet, nearly always Jupiter, seen every year and never said to be inhabited{{ <cite id="the-myth-of-a-sumerian-12th-planet-nibiru-according-to-the-cuneiform-sources" text="[13]" title="Heiser, The Myth of a Sumerian 12th Planet" /> }} |
+| Number of planets | Twelve bodies | The texts list five planets, or seven with the sun and moon{{ <cite id="the-myth-of-a-sumerian-12th-planet-nibiru-according-to-the-cuneiform-sources" text="[13]" title="Heiser, The Myth of a Sumerian 12th Planet" /> }} |
+| Cylinder seal VA 243, Berlin | The sun and eleven planets | The central sign is that of a star, not of the sun, and the dots are stars; the inscription gives two personal names and “your servant”{{ <cite id="14" text="[14]" title="Heiser, Cylinder Seal VA 243" /> }} |
+| Anunnaki | “Those Who From Heaven to Earth Came” | Most likely “those of princely seed”; no text links them with Nibiru{{ <cite id="17" text="[17]" title="Brisch 2019" /> }}{{ <cite id="the-myth-of-a-sumerian-12th-planet-nibiru-according-to-the-cuneiform-sources" text="[13]" title="Heiser, The Myth of a Sumerian 12th Planet" /> }} |
+| *Din.gir*, “god” | “The pure ones of the blazing rockets” | The word is written with a single sign, 𒀭, which began as a drawing of a star; even by his own reading of two parts it is no more than a “pure” or “bright” pointed object{{ <cite id="26" text="[26]" title="ePSD2, diŋir" /> }}{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[27]" title="Van der Toorn, God (I)" /> }}{{ <cite id="3" text="[3]" title="Wojciehowski 1997, on The 12th Planet, pp. 168–170" /> }} |
+| *Mu* and Hebrew *shem* | A flying vehicle | *Mu* usually means “name” or “year”, and in Mesopotamian word lists also “heaven” or perhaps “rain”; *shem* is the common word for “name” ({% <libref book="genesis-woh" chapter={11} verse={4}> %}Genesis 11:4{% </libref> %}){{ <cite id="26" text="[26]" title="ePSD2, mu" /> }}{{ <cite id="16" text="[16]" title="Heiser, on mu and shem" /> }} |
+| Nephilim | “Those who came down from above” | The spelling does not allow this; the word is most likely Aramaic for “giants”{{ <cite id="15" text="[15]" title="Heiser, The Meaning of the Word Nephilim" /> }} |
+
+Heiser also pointed out that Sitchin took the *Genesis Apocryphon*, an Aramaic scroll from the Dead Sea, for Hebrew, and denied that it mentions the {% <wiki slug="watchers"> %}Watchers{% </wiki> %}, although the word stands in the lines he printed.{{ <cite id="15" text="[15]" title="Heiser, The Meaning of the Word Nephilim" /> }}
+
+### What the cuneiform texts say
+
+The word *nēberu* means a crossing or ford.
+In *Enūma eliš* Marduk founds the station of Nēberu to mark the bonds of the stars ({% <libref book="enuma-elish-woh" chapter={5} verse={6}> %}V 6{% </libref> %}).
+Ulla Koch-Westenholz, author of an introduction to Babylonian astrology, writes that its astronomical meaning is not clear: it may be Jupiter or Mercury, and the important thing is that it is an incarnation of Marduk, whose forty-ninth name it is in tablet VII.{{ <cite id="18" text="[18]" title="Koch-Westenholz 1995, pp. 116–117" /> }}
+
+One part of Sitchin's story has a basis in the texts.
+In {% <wiki slug="atrahasis"> %}*Atra-ḫasīs*{% </wiki> %}, a Babylonian poem known from copies of the seventeenth century BCE, humans are made to relieve the lesser gods of forced labor.
+That labor is the digging of waterways, among them the Tigris and the Euphrates; the passage does not mention gold.{{ <cite id="19" text="[19]" title="Atra-ḫasīs I 1–38 and 184–192" /> }}
+
+The weapons of the *Erra Epic* are seven warrior gods, born to the sky god Anu and the Earth, who march at Erra's side.{{ <cite id="20" text="[20]" title="Erra Epic I 28–45" /> }}
+The *Lament for Ur* does speak of an “evil wind”, sent by the god Enlil, and it names the destroyers of the temple: “the people of Cimacki and Elam”, that is, of Shimashki and Elam in what is now Iran.{{ <cite id="21" text="[21]" title="Lament for Ur, lines 179–187 and 241–249" /> }}
+
+### Astronomy
+
+David Morrison, an astronomer at NASA's Astrobiology Institute, answered in 2009 that if a large mass passed through the inner solar system every 3,600 years, “we would see its disruptive effects on the orbits of the inner planets, and we don't”.{{ <cite id="22" text="[22]" title="Morrison 2009" /> }}
+Such an orbit would itself have been changed after a few passages by the pull of the other planets.{{ <cite id="23" text="[23]" title="Tillman, Space.com" /> }}
+Sitchin's website disagreed in 2017 and suggested that a large object suspected in the Kuiper Belt, beyond Neptune, might be Nibiru.{{ <cite id="1" text="[1]" title="The Official Web Site of Zecharia Sitchin, 2017" /> }}
+
+## Influence
+
+Through Sitchin the names Anunnaki and Nibiru entered popular culture; the film *Star Trek Into Darkness* (2013) opens on a planet called Nibiru.{{ <cite id="1" text="[1]" title="The Official Web Site of Zecharia Sitchin, July 2013" /> }}
+Nancy Lieder, who said that she received messages from extraterrestrials, announced a collision with the planet for 2003, later moved to 2012.{{ <cite id="23" text="[23]" title="Tillman, Space.com" /> }}
+Robertson reads Sitchin's last Chronicles volume, *The End of Days* (2007), as using such ideas about 2012 to argue that a return of the Anunnaki is imminent.{{ <cite id="4" text="[4]" title="Robertson 2014, p. 79" /> }}
+Sitchin's website complained that speculation about 2012 was “mostly using and misusing” his work, and later explained that he did not expect Nibiru for several hundred years.{{ <cite id="1" text="[1]" title="The Official Web Site of Zecharia Sitchin" /> }}
+The conspiracy writer David Icke took over his history of the Anunnaki and joined it to tales of reptilian beings from distant stars.{{ <cite id="4" text="[4]" title="Robertson 2014, p. 132" /> }}
+The author Alan Alford, at first a supporter, broke with Sitchin at the end of the 1990s, when his own research convinced him that some of the astronomical claims were impossible.{{ <cite id="2" text="[2]" title="Encyclopedia of Occultism and Parapsychology" /> }}
+In his last year Sitchin campaigned for a DNA test of the remains of Puabi, a noblewoman of Ur who died some 4,500 years ago and whom he took for a goddess.{{ <cite id="5" text="[5]" title="NBC News, 26 October 2010" /> }}{{ <cite id="1" text="[1]" title="The Official Web Site of Zecharia Sitchin, 2010" /> }}
+
+## In Wheel of Heaven
+
+None of the three Raëlian books names Sitchin, Nibiru or the Anunnaki.
+Robert T. Carroll, author of *The Skeptic's Dictionary*, wrote that Raël had taken over Sitchin's ideas, but *The Book Which Tells the Truth* appeared in 1974, two years before *The 12th Planet*.{{ <cite id="24" text="[24]" title="Carroll, The Skeptic's Dictionary" /> }}
+It explains the name Elohim as “those who came from the sky” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={5}> %}2:5{% </libref> %}) and describes the end of Sodom and Gomorrah as “an atomic explosion” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={83}> %}2:83–87{% </libref> %}).
+Otherwise the accounts differ.
+The planet of the Elohim circles a sun of its own ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={53}> %}5:52–53{% </libref> %}).
+They create all life on Earth instead of altering a hominid, and they want “a man like ourselves”, not a miner ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={25}> %}2:25{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[25]" title="The Book Which Tells the Truth, 2:5; 2:25; 2:83–87; 5:52–53" /> }}
+
+{% <claim type="inferred" id="woh-claim-0068"> %}Wheel of Heaven shares Sitchin's idea that the Anunnaki were physical beings, but not his planet Nibiru, its orbit, the mining of gold or his translations.{% </claim> %}
+Its view that the Anunnaki and the Elohim are one civilization rests on a comparison of the texts themselves.
