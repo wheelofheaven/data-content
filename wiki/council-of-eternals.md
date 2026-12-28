@@ -54,6 +54,8 @@ references = [
     { id = "is-god-a-space-alien-the-cosmology-of-the-ra-lian-church", locator = "pp. 48–49, 52", note = "Read directly. Open access." },
     { title = "Cloning Fact Sheet", author = "National Human Genome Research Institute", date = "2020", url = "https://www.genome.gov/about-genomics/fact-sheets/Cloning-Fact-Sheet", note = "Read directly, in the version last updated on August 15, 2020." },
     { title = "Personal Identity, in The Stanford Encyclopedia of Philosophy", author = "Eric T. Olson", date = "2023", locator = "sections 4 and 5", url = "https://plato.stanford.edu/entries/identity-personal/", note = "Read directly, in the revision of June 30, 2023." },
+    { id = "wallis-eden-conspiracy", date = "2023", locator = "Paul Wallis Books; chapters 5 and 6", note = "Read directly in the author’s edition of 2023." },
+    { id = "escaping-from-eden", locator = "Axis Mundi Books (John Hunt Publishing); chapters 1 and 2", note = "Read directly." },
 ]
 
 [extra.infobox]
@@ -202,6 +204,9 @@ In {% <libref book="daniel-woh" chapter={7} verse={9}> %}Daniel 7:9–10{% </lib
 In the scenes of Kings and Job, Parker writes, “there is never any doubt of Yahweh's effective authority over the council”.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[5]" title="Parker, 'Council', p. 206" /> }}
 Mark S. Smith, an American historian of Israelite religion, derives the image from the royal court, and refers for its vocabulary to the study of E. Theodore Mullen (1980).{{ <cite id="the-early-history-of-god" text="[9]" title="Smith, The Early History of God, chapter 1, section 2" /> }}{{ <cite id="the-assembly-of-the-gods" text="[10]" title="Mullen 1980, cited through Smith" /> }}
 {% <wiki slug="plurality-of-gods"> %}Plurality of Gods{% </wiki> %} treats the debate on these passages.
+
+Among writers who take such beings for visitors from other worlds, {% <wiki slug="paul-wallis"> %}Paul Wallis{% </wiki> %} holds that an older story about a council was later edited to agree with belief in one God, and makes Yahweh one of its junior members.{{ <cite id="escaping-from-eden" text="[27]" title="Wallis, Escaping from Eden, chapters 1 and 2" /> }}{{ <cite id="wallis-eden-conspiracy" text="[26]" title="Wallis, The Eden Conspiracy, chapters 5 and 6" /> }}
+In the Raëlian books he is its president.
 
 Later Judaism understood the council as angels.
 The Babylonian Talmud, completed about the sixth century CE, says that God does nothing without consulting the “entourage of Above” (*Sanhedrin* 38b).{{ <cite id="11" text="[11]" title="Babylonian Talmud, Sanhedrin 38b" /> }}
