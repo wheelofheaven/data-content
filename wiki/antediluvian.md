@@ -196,7 +196,7 @@ Every reign is a multiple of 600, a round number in the Sumerian system of count
 
 The opening section was not always part of the list.
 Thorkild Jacobsen, the Danish-American Assyriologist who edited the text in 1939, showed that several copies begin directly with Kish and that the section has formulas of its own, and concluded that “it is a later addition”, taken from traditions of the city of Eridu.{{ <cite id="13" text="[13]" title="Jacobsen 1939, pp. 55–64" /> }}
-The two oldest copies now known, from the twenty-first century BCE, bear this out: they mention neither the flood nor kings before it.{{ <cite id="14" text="[14]" title="Annus 2024, citing Chen 2012" /> }}
+The oldest evidence, from the twenty-first century BCE, bears this out: it mentions neither the flood nor kings before it.{{ <cite id="14" text="[14]" title="Annus 2024, citing Chen 2012" /> }}
 Y. S. Chen, in a study of the Mesopotamian flood traditions, concludes that they emerged only in the Old Babylonian period, from about 2000 BCE.{{ <cite id="15" text="[15]" title="Leithart 2014, quoting Chen, p. 254" /> }}
 Mesopotamian scribes first spoke of the most ancient time as the time *after* the flood; the age before it was a later idea.{{ <cite id="14" text="[14]" title="Annus 2024, citing Chen 2012" /> }}
 
