@@ -204,7 +204,7 @@ The infinite “exists in time as in space”, and matter has neither beginning 
 
 {% <claim type="framework" id="woh-claim-0023"> %}In this teaching the universe is also infinite in scale, with no largest thing and no smallest{% </claim> %}, as described under {% <wiki slug="fractal-cosmology"> %}fractal cosmology{% </wiki> %}.
 The emblem, the {% <wiki slug="raelian-symbol-of-infinity"> %}symbol of infinity{% </wiki> %}, stands for these levels and for cycles ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={35}> %}2:35{% </libref> %}).
-“The Keys”, which Raël presents as dictated, puts the infinite first among the {% <wiki slug="four-levels"> %}four levels{% </wiki> %} by which acts are judged ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={5}> %}3:5{% </libref> %}).
+“The Keys”, which Raël presents as dictated, puts the infinite first among the {% <wiki slug="four-levels"> %}four levels{% </wiki> %} by which acts are judged ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={5}> %}3:5–6{% </libref> %}).
 In his own commentary Raël adds that the infinite “has no power over us” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={44}> %}*Let's Welcome* 1:44{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[26]" title="Let's Welcome the Extraterrestrials 1:42–44, 1:64–65, 1:91–94" /> }}
 
 Wheel of Heaven reads the 13.8 billion years of cosmology as the age of a region, not of being itself.
