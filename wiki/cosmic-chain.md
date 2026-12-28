@@ -1,503 +1,198 @@
 +++
 title = "Cosmic Chain"
 slug = "cosmic-chain"
-description = "The Cosmic Chain is the Wheel of Heaven corpus's framework concept for the cosmological situation in which the Elohim civilization operates: an indefinitely extended sequence of created-and-creating civilizations across cosmic time, each civilization that reaches scientific maturity eventually creating new humanities on suitable worlds, which in turn become creators themselves. The Elohim discovered during the Aries age that they had themselves been created by a prior civilization rather than being autonomous originators of a unique pattern — a discovery that produced the policy shift from direct to indirect contact and the framework within which the present Aquarian-age inheritance evaluation operates."
+description = "The Cosmic Chain is this site's name for the Raëlian teaching that the makers of life on Earth had makers of their own: passages, objections and parallels."
 template = "wiki-page.html"
 toc = true
 
 [extra]
 category = "Cosmology & Framework"
-editorial_pass = "2026-07"
 entry_type = "concept"
 claim_type = "framework"
 core_claim_ids = ["woh-claim-0030"]
 core_versions = { woh-claim-0030 = "0.1.0" }
-alternative_names = ["the cosmic chain", "the chain of creation", "the cosmic chain of creation", "the recurring cosmic process", "the cosmic creative cycle", "the cycle of creators"]
-timeline = ["pre-creation", "aries", "pisces", "aquarius", "post-aquarius"]
+editorial_pass = "2026-12"
+timeline = ["aries", "pisces", "aquarius"]
+summary = "The Cosmic Chain is Wheel of Heaven's name for a teaching of the Raëlian books. The people who created life on Earth had themselves been created by others, and human beings will one day create life elsewhere. The page gives the passages, the old objection that such a series explains nothing, and related ideas in philosophy, religion and science."
+alternative_names = ["Chain of creators", "Cycle of creators", "Cosmic evolution"]
 see_also = [
-    { title = "Macrobiology", path = "wiki/macrobiology", description = "Humanity read as an organism one scale up, propagating along the chain of created-and-creating civilizations." },
-    { title = "Cosmic Competition", path = "wiki/cosmic-competition", description = "The specific evaluation phase within the broader Cosmic Chain — the inheritance-qualification assessment." },
-    { title = "Elohim", path = "wiki/elohim", description = "The creator civilization that discovered, during the Aries age, that it had itself been created." },
-    { title = "Apocalypse", path = "wiki/apocalypse", description = "The Aquarian-age inheritance evaluation — the present-day phase of the chain for Earth's humanity." },
-    { title = "Embassy", path = "wiki/embassy", description = "The projected venue of the inheritance event at which Earth would receive the alliance's accumulated knowledge." },
-    { title = "Doubled Signature", path = "wiki/doubled-signature", description = "A related interpretive principle operating within the broader Cosmic Chain framework." },
-    { title = "Genesis", path = "wiki/genesis", description = "The creation account read as one specific instance of the chain's recurring creation pattern." },
+    { title = "Elohim", path = "/wiki/elohim/", description = "The Hebrew word, plural in form, that the Raëlian books use for the makers of life on Earth." },
+    { title = "Cosmic Competition", path = "/wiki/cosmic-competition/", description = "The passages on the other humanities made by the same creators." },
+    { title = "Infinity", path = "/wiki/infinity/", description = "The teaching of a universe without beginning or end." },
+    { title = "Intelligent Design", path = "/wiki/intelligent-design/", description = "The argument from design, and the question of who designed the designer." },
+    { title = "Great Return", path = "/wiki/great-return/", description = "The expected return of the Elohim and the handing over of their knowledge." },
+    { title = "Plurality of Gods", path = "/wiki/plurality-of-gods/", description = "Divine plurality in the Bible and in Joseph Smith's sermons of 1844." },
+    { title = "The Wheel Keeps Turning", path = "/timeline/the-wheel-keeps-turning/", description = "The timeline chapter that asks who made the makers." },
 ]
-
-footnotes = [
-    { content = "The Cosmic Chain as a systematic framework is corpus construction beyond the source material. The Raëlian source gives the basic premise in a single direct statement — \"The Elohim were created by people from another planet, who had been created by other people coming from another planet, and so on to Infinity\" — and rejects the \"first creator\" question, but does not develop the systematic framework (the integration with the Cosmic Competition, the Lord's Prayer reading, the seven-stage cycle, the projected forward trajectory) that the corpus articulates. The corpus is explicit that this is interpretive development, not direct source content." },
-    { content = "The \"no first creator\" position rejects the presupposition of the conventional Western theological question (\"who created the first creator?\") as not matching the structure of reality — the corpus uses the analogy \"what is north of the North Pole?\". The position diverges from the principal Western monotheistic traditions (which posit an uncreated *causa prima*) while overlapping with Eastern beginningless-cycle cosmologies (the Buddhist beginningless saṃsāra, the Jain beginningless-and-endless time-cycles, the Hindu yuga and kalpa cycles) and, in the West, with the Stoic eternal recurrence. The corpus does not claim the framework is proven; it registers it as a distinctive cosmological position consistent with the source's explicit framing." },
-    { content = "The dates the corpus assigns to the Aries-age discovery (c. 2,160–1,200 BCE) are framework-internal, derived from the precessional-age chronology. The precessional ages are real astronomical phenomena; the boundary years are framework conventions. The range covers the part of the Age of Aries (c. 2,370 – 210 BCE) in which the corpus places the discovery. The source says only that it came \"in the light of our creation and of its evolution\" (TBWTT-5:58) and describes no particular piece of evidence." },
-    { content = "The framework's reading of the Lord's Prayer's \"thy will be done in earth, as it is in heaven\" (Matthew 6:10) as a compressed statement of the cyclical structure — heaven being the creator civilization that has already passed through Earth's developmental stages, earth being the civilization currently traversing them — goes beyond the standard Christian interpretation (a petition for divine sovereignty on earth). The corpus registers this distinction honestly: the cosmic-chain reading is the source's explicit framing, not a claim about the original authorial intent of the Gospel text." },
-    { content = "The framework's position on \"God\" is twofold. If \"God\" means the infinite cosmos itself, then God exists — but is impersonal, does not intervene, is not a recipient of prayer, and is \"infinitely indifferent\" (LWTE-1:44) to events at any particular scale. If \"God\" means a personal creator who cares about humanity, then such beings exist — the Elohim, our specific creators — but they are not God in the traditional theological sense: they are advanced beings of our own kind, themselves created, themselves operating within the larger infinite cosmos. Neither sense yields the omnipotent uncreated personal deity of conventional Western monotheism." },
-    { content = "The corpus reads the cross-cultural recurrence of beginningless-cycle and successive-world cosmologies (Stoic *ekpyrosis*, Hindu yuga/kalpa, Buddhist kalpa, Jain time-cycles, Mesoamerican world-ages, and the contemporary scientific cyclic and multiverse cosmologies of Steinhardt-Turok, Penrose, Linde, and Vilenkin) as a striking convergence on the chain's recursive structure. The corpus does not claim these traditions are direct memories of the Cosmic Chain; it registers the convergence as consistent with the framework while acknowledging that cyclic cosmology can arise independently from the observation of natural cycles." },
+references = [
+    { id = "the-book-which-tells-the-truth", locator = "3:279; 3:288; 3:302; 4:27; 4:61; 4:77; 5:58–59; 5:65; 7:23–27", note = "The first dictated Message (published 1974). Quoted from the library translation; the French original was compared." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "2:24–25; 2:34; 2:132; 3:23; 3:219", note = "The second book (1975). Raël presents chapter 3, 'The Keys', as dictated." },
+    { id = "lets-welcome-the-extraterrestrials", locator = "1:88–94; 2:28", note = "The third book (1979). Chapter 1 gives Raël's own answers and 2:1–93 his account of further revelations; the dictated Message begins at 2:95." },
+    { id = "aliens-adored", locator = "pp. 81–82; chapter 4, note 1", note = "Read directly. The main academic monograph on the movement." },
+    { id = "is-god-a-space-alien-the-cosmology-of-the-ra-lian-church", locator = "p. 45", note = "Read directly. Open access." },
+    { title = "International Raëlian Movement, in Critical Dictionary of Apocalyptic and Millenarian Movements", author = "Robert Pearson Flaherty", date = "2021", url = "https://www.cdamm.org/articles/international-raelian-movement", note = "Read directly." },
+    { id = "dialogues-concerning-natural-religion-the-foundational-critique-the-inferred-des", locator = "parts 4 and 9", note = "Read directly. Published in 1779, after Hume's death." },
+    { title = "Why There Almost Certainly Is No God, Edge", author = "Richard Dawkins", date = "2006", url = "https://www.edge.org/conversation/richard_dawkins-why-there-almost-certainly-is-no-god", note = "Read directly. An essay on the argument of The God Delusion." },
+    { title = "Summa Theologiae, translated by the Fathers of the English Dominican Province", author = "Thomas Aquinas", date = "about 1265–1274", locator = "part I, question 46, article 2, reply to objection 7", url = "https://www.newadvent.org/summa/1046.htm", note = "Read directly in translation." },
+    { title = "Infinite Regress Arguments, Stanford Encyclopedia of Philosophy", author = "Ross Cameron", date = "2018, revised 2026", url = "https://plato.stanford.edu/entries/infinite-regress/", note = "Read directly. Reports the arguments of Ricki Bliss and Graham Priest." },
+    { title = "Planck Reveals an Almost Perfect Universe", author = "European Space Agency", date = "2013", url = "https://www.esa.int/Science_Exploration/Space_Science/Planck/Planck_reveals_an_almost_perfect_Universe", note = "Read directly. Gives 13.82 billion years." },
+    { title = "Against Heresies, in Ante-Nicene Fathers 1", author = "Irenaeus of Lyons", date = "about 180", locator = "2.1.3–4; 2.16.1–3", url = "https://www.newadvent.org/fathers/0103216.htm", note = "Read directly in the English translation of 1885." },
+    { title = "Tiṇakaṭṭha Sutta, Saṁyutta Nikāya 15.1, translated by Bhikkhu Sujato", url = "https://suttacentral.net/sn15.1/en/sujato", note = "Read directly in translation." },
+    { title = "Brahmajāla Sutta, Dīgha Nikāya 1, translated by Bhikkhu Sujato", locator = "2.3–2.6", url = "https://suttacentral.net/dn1/en/sujato", note = "Read directly in translation." },
+    { title = "Discourse, 16 June 1844–A, as Reported by Thomas Bullock", author = "The Joseph Smith Papers", locator = "p. 3", url = "https://www.josephsmithpapers.org/paper-summary/discourse-16-june-1844-a-as-reported-by-thomas-bullock/3", note = "Read directly. Notes taken by a hearer, with abbreviations." },
+    { id = "crick-orgel-directed-panspermia", locator = "Icarus 19, pp. 341–346", note = "Not opened; described through Orlic." },
+    { title = "The Origins of Directed Panspermia, Scientific American guest blog", author = "Christian Orlic", date = "January 9, 2013", url = "https://www.scientificamerican.com/blog/guest-blog/the-origins-of-directed-panspermia/", note = "Read directly. By a student of the theory's history." },
+    { title = "The Natural Selection of Universes Containing Intelligent Life, Quarterly Journal of the Royal Astronomical Society 36", author = "Edward R. Harrison", date = "1995", locator = "pp. 193–203", note = "Not opened; described through Gott and Li." },
+    { title = "Can the Universe Create Itself?, Physical Review D 58, 023501", author = "J. Richard Gott III and Li-Xin Li", date = "1998", url = "https://arxiv.org/abs/astro-ph/9712344", note = "The passage on Harrison read directly in the arXiv version." },
+    { title = "Are You Living in a Computer Simulation?, Philosophical Quarterly 53 (211)", author = "Nick Bostrom", date = "2003", locator = "pp. 243–255", url = "https://simulation-argument.com/simulation.pdf", note = "Read directly in the author's copy." },
+    { title = "Cosmic Evolution: State of the Science, in Cosmos & Culture (NASA SP-2009-4802)", author = "Eric J. Chaisson", date = "2009", url = "https://www.cfa.harvard.edu/~ejchaisson/reprints/nasa_cosmos_and_culture.pdf", note = "Definition read directly in the author's galley copy." },
+    { title = "A Cyclic Model of the Universe, Science 296", author = "Paul J. Steinhardt and Neil Turok", date = "2002", url = "https://arxiv.org/abs/hep-th/0111030", note = "Abstract read directly." },
+    { title = "Introduction to Human Evolution", author = "Smithsonian National Museum of Natural History, Human Origins Program", url = "https://humanorigins.si.edu/education/introduction-human-evolution", note = "Read directly." },
+    { title = "The Laws of Manu, translated by Georg Bühler (Sacred Books of the East 25)", date = "1886", locator = "I 80", url = "https://archive.org/details/lawsofmanu00manuuoft", note = "Read directly in the scanned text." },
+    { title = "Uplift; Brin, David, in The Encyclopedia of Science Fiction", date = "2026", url = "https://sf-encyclopedia.com/entry/uplift", note = "Both entries read directly." },
 ]
-
-[[extra.references]]
-id = "lets-welcome-the-extraterrestrials"
-locator = "chapter 1, 'Neither God nor Soul' and 'Who Created the Creator of the Creators?' (LWTE-1:61–94)"
-note = "Vorilhon's third work (1979) — the principal source-material statement of the chain ('and so on to Infinity', LWTE-1:93) and the rejection of the 'first creator' question."
-
-[[extra.references]]
-id = "the-book-which-tells-the-truth"
-note = "Foundational Raelian source — the Aries-discovery policy shift and the broader cosmological framing."
-
-[[extra.references]]
-id = "those-gods-who-made-heaven-and-earth"
-note = "Sendy's reading of the Hebrew Bible as preserving an alliance-mediated cosmic history within which the chain's creation pattern operates."
-
-[[extra.references]]
-id = "the-naked-bible"
-note = "Biglino's strict-translational reading of the plural creator material consistent with the chain's created-creators premise."
-
-[[extra.references]]
-id = "wallis-eden-conspiracy"
-note = "Wallis's accessible recent treatment of the created-creators framework."
-
-[[extra.references]]
-id = "bruno-infinite-universe"
-note = "Bruno's foundational early-modern statement of cosmic infinity and the plurality of inhabited worlds."
-
-[[extra.references]]
-id = "yates-giordano-bruno-hermetic"
-note = "Yates's standard study situating Bruno's infinite cosmos within the Renaissance Hermetic 'as above, so below' tradition."
-
-[[extra.references]]
-id = "kant-critique-pure-reason"
-note = "Kant's treatment of cosmic infinity within the antinomies of pure reason — the principal philosophical reference for the 'no first creator' question."
-
-[[extra.references]]
-id = "hawking-penrose-nature-space-time"
-note = "Hawking and Penrose on spacetime structure, singularities, and cosmic origins."
-
-[[extra.references]]
-id = "linde-inflation-quantum-cosmology"
-note = "Linde's development of eternal inflation — the multiverse framework overlapping with the chain's recursive structure."
-
-[[extra.references]]
-id = "vilenkin-many-worlds-in-one"
-note = "Vilenkin on eternal inflation and the multiverse."
-
-[[extra.references]]
-id = "tegmark-mathematical-universe"
-note = "Tegmark's four-level multiverse and mathematical-universe hypothesis."
-
-[[extra.references]]
-id = "steinhardt-turok-endless-universe"
-note = "Steinhardt and Turok's ekpyrotic / cyclic cosmology — successive Big Bangs rather than a single origin."
-
-[[extra.references]]
-id = "penrose-cycles-of-time"
-note = "Penrose's conformal cyclic cosmology — endless successive aeons."
-
-[[extra.references]]
-id = "crick-orgel-directed-panspermia"
-note = "Crick and Orgel's 1973 directed-panspermia hypothesis — deliberate extraterrestrial seeding of Earth life, the principal scientific parallel to the chain's directed-creation premise."
-
-[[extra.references]]
-id = "crick-life-itself"
-note = "Crick's extended argument for cosmic seeding of terrestrial life."
-
-[[extra.references]]
-id = "arrhenius-worlds-in-the-making"
-note = "Arrhenius's classical panspermia."
-
-[[extra.references]]
-id = "hoyle-wickramasinghe-lifecloud"
-note = "Hoyle and Wickramasinghe's cometary panspermia."
-
-[[extra.references]]
-id = "nietzsche-zarathustra"
-note = "Nietzsche's eternal-recurrence doctrine — the principal modern Western cyclic-cosmology engagement."
-
-[[extra.references]]
-id = "long-sedley-hellenistic-philosophers"
-note = "Long and Sedley's sourcebook including the Stoic doctrine of eternal cosmic cycles."
-
-[[extra.references]]
-id = "williams-mahayana-buddhism"
-note = "Williams on Mahāyāna doctrine including the beginningless saṃsāra and kalpa cosmology."
-
-[[extra.references]]
-id = "buswell-lopez-princeton-buddhism"
-note = "The standard Buddhist reference for the kalpa cosmology and beginningless-time doctrines."
-
-[[extra.references]]
-id = "dundas-the-jains"
-note = "Dundas on the Jain doctrine of beginningless and endless cosmic time-cycles."
-
-[[extra.references]]
-id = "carrasco-religions-mesoamerica"
-note = "Carrasco on the Mesoamerican successive-world-ages cosmology."
-
-[[extra.references]]
-id = "bhagavad-gita"
-note = "The cosmic-cycle framework of Hindu tradition: days and nights of Brahma, dissolution and renewal."
-
-[[extra.references]]
-id = "doniger-hindu-myths"
-note = "Doniger's anthology of Hindu creation and cycle myths."
-
-[[extra.references]]
-id = "tedlock-popol-vuh"
-note = "Tedlock's translation of the Maya Popol Vuh with its successive creations."
-
-[[extra.references]]
-id = "poetic-edda"
-note = "Völuspá on Ragnarök and the renewal of the world."
-
-[[extra.references]]
-id = "lindow-norse-mythology"
-note = "Lindow's reference work, for Ragnarök and the renewed world."
-
-[[extra.references]]
-id = "hannah-greek-roman-calendars"
-note = "Hannah on classical cyclic-time concepts including the Great Year."
-
-[[extra.references]]
-id = "the-12th-planet"
-note = "Sitchin's Anunnaki framework — a popular ancient-astronaut engagement with created-creators material the corpus distinguishes from its own reading."
 
 [extra.infobox]
 rows = [
-    ["type", "Framework concept; cosmological pattern of indefinitely extended created-and-creating civilizations"],
-    ["basic_premise", "The Elohim themselves were created by a prior civilization, which had been created by an earlier civilization, and so on indefinitely backward; humanity will, after reaching scientific maturity, itself become a creator civilization, continuing the chain forward indefinitely"],
-    ["character", "Cyclical-recursive; infinite in both temporal directions; no findable beginning, no findable end"],
-    ["operational_origin", "The Aries-age discovery (c. 2,160–1,200 BCE) when the Elohim recognized that they themselves had been created"],
-    ["principal_consequence", "The policy shift from direct to indirect contact; the broader framework within which the Cosmic Competition operates"],
-    ["relationship_to_cosmic_competition", "The Cosmic Competition is one specific phase within the broader Cosmic Chain — the evaluation phase during which a creator civilization assesses its created humanities for inheritance qualification"],
-    ["distinguished_from", "The Cosmic Competition framework (the specific evaluation phase); the precessional ages framework (Earth's specific chronological position); the Earth project specifically (the alliance's specific work on Earth); the broader infinite cosmos (the larger cosmological structure within which the chain operates)"],
-    ["status_in_source_material", "Partial; the Raëlian source explicitly states the basic premise ('the Elohim were created by people from another planet, who had been created by other people coming from another planet, and so on to Infinity') but does not develop the systematic Cosmic Chain framework that the corpus articulates"],
-    ["principal_text", "Matthew 6:10 (the Lord's Prayer); various Raëlian source-material passages on the chain of creators and the rejection of the 'first creator' question"],
-    ["principal_framework_source", "*Let's Welcome the Extra-Terrestrials* (Vorilhon/Raël, 1979), chapter 1; *The Book Which Tells the Truth* (1974), various passages"],
+    ["type", "Teaching of the Raëlian books, named by this site"],
+    ["content", "The creators of life on Earth were created by others; humans will create in turn"],
+    ["words_in_the_books", "Cycle, chain, link, torch"],
+    ["main_passages", "*The Book Which Tells the Truth* 3:279, 5:58–59, 7:25; *Let's Welcome the Extraterrestrials* 1:93"],
+    ["main_objection", "Infinite regress: who made the first maker?"],
+    ["nearest_parallels", "Joseph Smith's sermon of June 1844; directed panspermia; stacked simulations"],
 ]
 +++
 
-The **Cosmic Chain** is the framework concept the Wheel of Heaven corpus uses to describe the cosmological situation in which the Elohim civilization operates: an indefinitely extended sequence of created-and-creating civilizations across cosmic time. Each civilization that reaches scientific maturity eventually creates new humanities on suitable worlds, which in turn become creator civilizations themselves, continuing the chain. During the Aries age (c. 2,160–1,200 BCE on the corpus's reckoning) the Elohim discovered that they had themselves been created by a prior civilization rather than being the originators of the biological-creation pattern they were extending across the galaxy — they were the current local instance of a recurring process of unknown but very long duration. The chain extends indefinitely backward through prior creators and forward through future creations, with no findable beginning and no findable end.
+The **Cosmic Chain** is the name this site gives to a teaching of the Raëlian books: the people who created life on Earth had themselves been created by others, and human beings will one day create life on other worlds.
+The books, written by {% <wiki slug="rael"> %}Raël{% </wiki> %}, the French founder of {% <wiki slug="raelism"> %}Raëlism{% </wiki> %}, have no fixed name for it and speak of a cycle, a chain and a torch that is passed on.
+They call the creators {% <wiki slug="elohim"> %}Elohim{% </wiki> %}, a human-like people from another planet.
 
-The framework integrates several strands of source material. The Raëlian source provides the principal warrant in a direct statement: *"The Elohim were created by people from another planet, who had been created by other people coming from another planet, and so on to Infinity."* It addresses and rejects the conventional theological question — "who created the first creator?" — treating it as grammatically well-formed but resting on a presupposition (that there is a first creator) that does not match reality's structure. The Lord's Prayer's central petition — *"thy will be done in earth, as it is in heaven"* (Matthew 6:10) — is read as a compressed statement of the chain's cyclical structure: "heaven" is the home world that has already become a creator civilization, "earth" is Earth's projected trajectory toward the same threshold.
+The main statements stand in the first book, published in 1974, whose text Raël presents as dictated to him by one of these people.
+In his third book, of 1979, Raël added in his own words that the series goes on “to Infinity”.
 
-The Cosmic Chain is the broadest cosmological framework in the corpus's apparatus. It is wider than the Cosmic Competition (the evaluation phase in which a creator civilization assesses its created humanities for inheritance qualification), the precessional-ages framework (Earth's chronological position within the chain), and the Earth project (the alliance's work on Earth) — each of these operates within it as one aspect of a larger pattern. Its distinctive features are its infinity in both temporal directions, its cyclical-recursive structure (each cycle repeats the same shape of created-developing-creating), its theological implications (the rejection of the "first creator" question, the reframing of "God," the position on humanity's cosmic role), and its integration with the wider Wheel of Heaven framework — the Cosmic Competition, the Doubled Signature, the Aquarian-age developments, and the Embassy all operating within it.
+Scholars of the movement have described the teaching as an endless regress.
+It touches an old question of philosophy: whether a maker who also needs a maker explains anything.
 
-The reading is interpretive construction.{{ <footnote id="1" /> }} The Raëlian source provides the basic premise directly{{ <cite id="lets-welcome-the-extraterrestrials" text="[1]" title="Vorilhon (Raël), *Let's Welcome the Extra-Terrestrials* (1979), 'Who Created the Creator of the Creators?' — 'and so on to Infinity'" /> }} but does not develop the systematic framework the corpus articulates — the integration with the Cosmic Competition, the Lord's Prayer reading, the engagement with the chain's epistemological and theological implications, and the projection of Earth's future trajectory. On the wider questions the framework touches, mainstream thought has its own long development: cosmic infinity from Bruno's *De l'infinito universo et mondi* (1584){{ <cite id="bruno-infinite-universe" text="[2]" title="Bruno, *On the Infinite Universe and Worlds* (1584)" /> }} through contemporary multiverse cosmology; theological engagement with creation and divine eternality, against which the chain's "no first creator" position diverges from Western traditions but aligns with Eastern beginningless-cycle frameworks; and the panspermia tradition, in which Crick and Orgel's directed-panspermia hypothesis (1973){{ <cite id="crick-orgel-directed-panspermia" text="[3]" title="Crick & Orgel, 'Directed Panspermia' (Icarus, 1973)" /> }} overlaps with the chain's directed-creation premise. The corpus's reading is distinctive in its recursive-cyclical articulation and its integration with the Wheel of Heaven framework's operational history.
+## Name
 
-## Etymology and naming
+“Cosmic Chain” is not a phrase of the books.
+The dictated text says that “the cycle continues” ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={279}> %}*The Book Which Tells the Truth* 3:279{% </libref> %}), that “the chain has always continued” and that humanity is “the link of a precious human continuity” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={59}> %}5:59{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth 3:279; 5:59" /> }}
 
-The Cosmic Chain has no single source-material designation; the corpus condenses several related phrasings under the standard term.
+This site has also used the name “cosmic evolution” for the same idea.
+In science that phrase means something else: the study of the changes in “radiation, matter, and life throughout all space and across all time”.{{ <cite id="21" text="[21]" title="Chaisson, Cosmic Evolution: State of the Science" /> }}
 
-### "Cosmic Chain" as the principal designation
+## In the Raëlian books
 
-**"Cosmic Chain"** is the corpus's principal term. "Cosmic" marks the scale — across cosmic time, multiple civilizations, multiple worlds; "Chain" marks the linked-sequential character, each civilization a link connected to prior and subsequent ones. The term is corpus-internal and does not appear in the Raëlian source under this designation.
+### The dictated text of 1974
 
-### Source-material terminology
+The most general statement is a comment on Proverbs 8, where Wisdom says that she was present at the creation:
 
-The Raëlian source uses several terms for what the corpus organizes as the Cosmic Chain:
+> “Since the beginning of time it is thus: men create other men, similar to themselves, on other worlds. The cycle continues. Some die, others take over. We are your creators, and you will create other men.” ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={279}> %}3:279{% </libref> %})
 
-- **"Recurring cosmic process"** — the broad cyclical pattern
-- **"Cycle of creators"** — the pattern of created civilizations becoming creators
-- **"On to Infinity"** — the infinite-recursion character of the chain
-- **"As above, so below"** — the Hermetic phrase the source occasionally invokes (without its Hermetic theological content)
-- **"On Earth as it is in heaven"** — the Lord's Prayer phrase read as a compressed statement of the chain
+Later in the book the speaker says that his people did not know this when they began their work on Earth:
 
-### Related conceptual terminology
+> “We have discovered, in the light of our creation and of its evolution, our own origins. For we too were created by other men who have today disappeared, their world has certainly disintegrated, but thanks to them, we were able to take over and create you.” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={58}> %}5:58{% </libref> %})
 
-Several related terms operate within the framework:
+He calls this a “secondary mission, «written» in us”, and hopes that with enough inhabited worlds “man will no longer be in danger of total disappearance” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={59}> %}5:59{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth 3:279; 5:58–59" /> }}
+Each new creation may bring “a slight improvement, a veritable evolution of the human race” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={65}> %}5:65{% </libref> %}).
+The emblem on the visitor's craft is explained in the same sense: “The origins and the destiny of the creators and of men are alike and linked” ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={288}> %}3:288{% </libref> %}).
+There is a practical reason too, for planets do not stay habitable, and a people may create another before its own end, “which will inherit, before the end of the creators, their knowledge” ({% <libref book="the-book-which-tells-the-truth" chapter={4} verse={61}> %}4:61{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth 3:288; 4:61; 5:65" /> }}
 
-- **"Chain of creators"** — the backward-extending sequence of prior creator civilizations
-- **"Chain of created"** — the forward-extending sequence of future creators (currently civilizations like Earth's humanity, in their pre-maturity phase)
-- **"Cosmic creative cycle"** — the recurring pattern that produces new creator civilizations
-- **"Inheritance threshold"** — the point at which a created civilization becomes capable of becoming a creator (the Cosmic Competition's evaluation criterion)
-- **"Generational cosmology"** — the framework the chain produces, in which civilizations stand in genealogical relationships across cosmic time
+A third passage says how knowledge passed from one people to the next.
+The earlier creators had left “an immense craft containing all their knowledge” in orbit, and it landed by itself when their world was destroyed.
+“Thanks to them we took up the torch” ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={25}> %}7:25{% </libref> %}).
+The Elohim never saw these creators again and could not find their world.
+They have arranged for the same thing to happen for Earth if their own planet is annihilated ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={27}> %}7:27{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth 7:25–27" /> }}
 
-## Conventional understanding
+The book also reads the future of humanity from the Gospels.
+It explains the line “on earth as in heaven” in the Lord's Prayer by saying that scientists came to rule on the planet of the creators and made other intelligent beings, and that “on Earth the same thing will happen” ({% <libref book="the-book-which-tells-the-truth" chapter={4} verse={27}> %}4:27{% </libref> %}).
+“The first will be the last and the last will be the first” is explained as “the created will be creators as the creators were created” ({% <libref book="the-book-which-tells-the-truth" chapter={4} verse={77}> %}4:77{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth 4:27; 4:77" /> }}
 
-The Cosmic Chain is largely a corpus-internal category; its points of contact with conventional scholarship are the questions of cosmic infinity and the origin of life on Earth.
+### The later books
 
-### Mainstream Western theological tradition
+The dictated part of the second book (1975) answers the question of a beginning without mentioning the makers of the Elohim.
+Whoever objects that the account cannot say what there was at the start “has not become aware of the infinite which exists in time as in space. There is neither beginning nor end to matter” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={34}> %}*Extraterrestrials Took Me to Their Planet* 2:34{% </libref> %}).
+It speaks also of another cycle, in which humanities rise and destroy themselves ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={24}> %}2:24{% </libref> %}).
+“The Keys”, a chapter of rules that Raël presents as dictated, hopes that humans will be capable of “creating elsewhere other humanities, scientifically” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={23}> %}3:23{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet 2:24–25; 2:34; 2:132; 3:23" /> }}
 
-Mainstream Western theology positions a creator deity at the origin of the cosmic process.
+In the third book Raël answers readers' questions, one of them under the heading “Who Created the Creator of the Creators?”
 
-**Christian tradition** posits a single uncreated creator (God) originating the cosmos through *creatio ex nihilo*; the classical formulations (Augustine, Aquinas, the medieval scholastics) develop divine eternality and the priority of creator over creation. The chain's "no first creator" position diverges sharply from it.
+> “The Elohim were created by people from another planet, who had been created by other people coming from another planet, and so on to Infinity.” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={93}> %}*Let's Welcome the Extraterrestrials* 1:93{% </libref> %})
 
-**Jewish tradition** likewise posits a creator deity (YHWH/Elohim), with Genesis 1 as the foundational text and elaboration in Maimonides, Crescas, and the rabbinic philosophical tradition. Kabbalah adds the *Ein Sof* (the infinite divine source) and the *Sefirot* (emanated divine attributes), which overlap structurally with the chain's infinite-cosmology framing though the theological content differs.
+To look for a beginning of the universe in time, he adds, is as foolish as to look for its beginning in space ({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={94}> %}1:94{% </libref> %}).
+The words “to Infinity” are Raël's own; the dictated text says that “the chain has always continued” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={59}> %}*The Book Which Tells the Truth* 5:59{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[3]" title="Let's Welcome the Extraterrestrials 1:88–94" /> }}
 
-**Islamic tradition** posits Allah as the single uncreated creator, on the Qur'anic creation material, with elaboration in the Mu'tazilite, Ash'arite, Maturidite, and Sufi traditions. Again the chain's position diverges.
+### Points on which the passages differ
 
-The framework's relationship to Western theology is one of divergence on the "first creator" question while overlapping with Eastern cyclic-cosmology traditions (treated under *Comparative observations*).
+- **When the Elohim learned of their origin.** The first book mentions the discovery where a messiah is about to be announced: they decide never again to intervene directly, “having understood that they themselves were created in the same way” ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={302}> %}3:302{% </libref> %}). “The Keys” and Raël's account of further revelations place it after the Elohim had destroyed most of humanity, at the {% <wiki slug="great-flood"> %}Flood{% </wiki> %} in the second text, and say that they then resolved never to do so again ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={219}> %}*Extraterrestrials* 3:219{% </libref> %}; {% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={28}> %}*Let's Welcome* 2:28{% </libref> %}).
+- **How many peoples create.** One passage says that in this part of the universe “our world is the only one to have created” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={59}> %}5:59{% </libref> %}). Another speaks of many planets “on which life was created by other men”, and says that the creators of the nearest ones could not be found ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={23}> %}7:23{% </libref> %}).
 
-### Mainstream cosmology
+The books do not comment on either difference.{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth 3:302; 5:59; 7:23" /> }}{{ <cite id="lets-welcome-the-extraterrestrials" text="[3]" title="Let's Welcome the Extraterrestrials 2:28" /> }}
 
-Mainstream cosmology addresses cosmic origin, infinity, and structure.
+## The question of the first maker
 
-**The Big Bang model** posits the universe's origin in a hot, dense state about 13.8 billion years ago, confirmed through galactic redshift, the cosmic microwave background, light-element abundances, and large-scale structure. **Cosmic inflation** (Guth, Linde, Steinhardt and others, from about 1980) extends it, predicting cosmic flatness and isotropy. **Eternal inflation and multiverse cosmology** (Linde, Vilenkin) proposes that our observable universe is one region within a larger multiverse — overlapping with the chain's recursive structure though differing in content. **Cyclic cosmologies** — the Steinhardt-Turok ekpyrotic model,{{ <cite id="steinhardt-turok-endless-universe" text="[14]" title="Steinhardt & Turok, *Endless Universe* (2007) — the ekpyrotic cyclic model" /> }} Penrose's conformal cyclic cosmology,{{ <cite id="penrose-cycles-of-time" text="[15]" title="Penrose, *Cycles of Time* (2011) — conformal cyclic cosmology" /> }} and others — propose multiple successive Big Bang events rather than a single origin, with the underlying spacetime-structure questions treated in Hawking and Penrose's exchange.{{ <cite id="hawking-penrose-nature-space-time" text="[16]" title="Hawking & Penrose, *The Nature of Space and Time* (1996)" /> }} These overlap with the chain's recursive structure at the cosmological level. The framework does not contradict observational cosmology; it extends beyond it into the chain's civilizational-recursive content.
+The best-known objection was put by the Scottish philosopher David Hume in his *Dialogues Concerning Natural Religion* (1779).
+If an ordered world needs a designing mind, that mind needs a cause as well, and so on without end.
+“But if we stop, and go no further; why go so far? why not stop at the material world?”{{ <cite id="dialogues-concerning-natural-religion-the-foundational-critique-the-inferred-des" text="[7]" title="Hume, Dialogues, part 4" /> }}
+In 2006 the biologist Richard Dawkins applied the point to visitors from space.
+If life on Earth had been sent here by “intelligent aliens”, he wrote, they “must have evolved by gradual degrees from simpler beginnings”, and only a gradual process of that kind can end the regress.{{ <cite id="8" text="[8]" title="Dawkins, Why There Almost Certainly Is No God" /> }}
 
-### The infinite-universe philosophical tradition
+Others have held that an endless series is no contradiction.
+Thomas Aquinas, who believed on faith that the world began, granted in the 13th century that it is “not impossible for a man to be generated by man to infinity”, since a father begets “as a man, and not as the son of another man”.{{ <cite id="9" text="[9]" title="Aquinas, Summa Theologiae I.46.2" /> }}
+He denied it of causes that depend on one another in acting, and concluded that these need a first cause, God.{{ <cite id="9" text="[9]" title="Aquinas, Summa Theologiae I.46.2" /> }}{{ <cite id="10" text="[10]" title="Cameron, Infinite Regress Arguments" /> }}
+A speaker in Hume's *Dialogues* says that where each part is caused by the one before it, it is absurd to ask for a first author of the whole.{{ <cite id="dialogues-concerning-natural-religion-the-foundational-critique-the-inferred-des" text="[7]" title="Hume, Dialogues, part 9" /> }}
 
-The philosophical tradition has long treated cosmic infinity. **Giordano Bruno**, in *De l'infinito universo et mondi* (1584), argued for an infinite universe of infinite inhabited worlds; his cosmological-theological doctrines contributed to his execution by the Roman Inquisition in 1600. **Immanuel Kant**, in the *Critique of Pure Reason* (1781), placed cosmic infinity among the antinomies of pure reason. The framework aligns with the tradition's recognition of infinity as a real cosmological feature while extending beyond it through the chain's civilizational-recursive content.
+Present-day philosophers such as Ricki Bliss and Graham Priest separate two questions.
+An endless series can explain why each member exists, because the one before it does.
+It cannot explain why there is such a series at all.{{ <cite id="10" text="[10]" title="Cameron, Infinite Regress Arguments" /> }}
 
-### Contemporary panspermia research
+Raël's answer also needs a universe without a beginning.
+Astronomers date the observed expansion to about 13.8 billion years ago.{{ <cite id="11" text="[11]" title="European Space Agency, Planck" /> }}
+Some cosmologists have proposed models in which it was preceded by earlier cycles, such as the “endless sequence of cosmic epochs” of Paul Steinhardt and Neil Turok (2002).{{ <cite id="22" text="[22]" title="Steinhardt and Turok, A Cyclic Model of the Universe" /> }}
 
-**Panspermia** — that life on Earth came from cosmic sources rather than autochthonous emergence — has developed over the past century. **Classical panspermia** (Arrhenius, early 20th century){{ <cite id="arrhenius-worlds-in-the-making" text="[4]" title="Arrhenius, *Worlds in the Making* (1908) — classical panspermia" /> }} proposed that microbial life travels across cosmic distances on dust or meteoric material; Hoyle and Wickramasinghe extended this into cometary panspermia.{{ <cite id="hoyle-wickramasinghe-lifecloud" text="[5]" title="Hoyle & Wickramasinghe, *Lifecloud* (1978)" /> }} **Directed panspermia** (Crick and Orgel, "Directed Panspermia," *Icarus* 19 (1973): 341–346) proposed that Earth's life was deliberately seeded by an extraterrestrial civilization rather than arriving naturally. Developed by Francis Crick (Nobel-laureate co-discoverer of DNA structure) and Leslie Orgel (a principal scientist of early-Earth chemical biology), it addressed the universality of the genetic code, the dependence of all Earth life on molybdenum (of limited terrestrial abundance), and biochemical features that appear well-suited to deliberate engineering. The chain aligns with directed panspermia — both read Earth's life as deliberately produced — and extends it through the recursive content: the Elohim themselves created by a prior civilization, backward indefinitely.
+## Comparable ideas
 
-### Mainstream Western philosophical engagement with cyclic cosmology
+**Gnostic systems.** About 180 CE Bishop Irenaeus of Lyons attacked Christian teachers who placed higher powers above the creator of the world.
+If the creator worked from a model above him, he argued, that model needs another, “and thus go on supposing innumerable images of images”.
+He says that the teacher Basilides, of the early 2nd century, had 365 heavens formed one from another.{{ <cite id="12" text="[12]" title="Irenaeus, Against Heresies 2.1; 2.16" /> }}
+These systems end in a highest divine source, which the Raëlian books do not have.
 
-Western philosophy has engaged cyclic cosmology less than the Eastern traditions. **The Stoic eternal-recurrence doctrine** (Chrysippus and others) held that the cosmos undergoes successive cycles of conflagration and renewal, each reproducing the last in identical form — the principal Western antecedent for cyclic cosmology.{{ <cite id="long-sedley-hellenistic-philosophers" text="[7]" title="Long & Sedley, *The Hellenistic Philosophers* (1987) — the Stoic eternal-recurrence doctrine" /> }} **Nietzsche**, in *Thus Spoke Zarathustra* (1883–1885) and *The Will to Power* (posthumous), treated eternal return as both cosmological hypothesis and existential test{{ <cite id="nietzsche-zarathustra" text="[8]" title="Nietzsche, *Thus Spoke Zarathustra* (1883–1885) — the eternal-recurrence doctrine" /> }} — a modern Western engagement that differs from the chain's civilizational-recursive content. Contemporary cyclic cosmologies (Steinhardt-Turok, Penrose) are the principal current scientific engagement. The framework aligns structurally with the cyclic principle while developing the civilizational-recursive content as its own contribution.
+**Indian texts.** The *Laws of Manu*, a Sanskrit law book usually dated between about 200 BCE and 300 CE, calls the creations and destructions of the world “numberless”, all of them the work of one god ({% <wiki slug="world-age"> %}world ages{% </wiki> %}).{{ <cite id="24" text="[24]" title="Laws of Manu I 80" /> }}
+An early Buddhist discourse, written down with the others in the 1st century BCE, says that the {% <wiki slug="samsara"> %}round of rebirth{% </wiki> %} “has no known beginning”: all the grass and sticks of a country would not suffice to count off a person's mothers and grandmothers.{{ <cite id="13" text="[13]" title="Saṁyutta Nikāya 15.1" /> }}
+In another discourse the god Brahmā, reborn first in a new age, wrongly believes that he made the beings who appear after him.{{ <cite id="14" text="[14]" title="Dīgha Nikāya 1" /> }}
+In the Buddhist texts nobody creates the world, and the series is one of births.
 
-## In primary sources
-
-The framework's primary-source material is a set of Raëlian passages on the chain of creators, the rejection of the "first creator" question, and the cyclical-recursive structure.
-
-### The fundamental source-material statement
-
-The Raëlian source's principal statement appears in *Let's Welcome the Extra-Terrestrials* (1979), under the heading "Who Created the Creator of the Creators?" (LWTE-1:93):
-
-> *"The Elohim were created by people from another planet, who had been created by other people coming from another planet, and so on to Infinity."*
-
-This single statement is the framework's principal warrant.{{ <cite id="the-book-which-tells-the-truth" text="[9]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — the Aries-discovery and cosmological framing" /> }} The corpus develops it into the full Cosmic Chain framework. Its features:
-
-- The Elohim are identified as created, not as autonomous originators of the pattern
-- Their prior creators were themselves created, not uncreated first creators
-- The chain extends "to Infinity," not terminating at a prior point
-- Each step is structurally identical: a civilization is created, then itself becomes a creator
-
-### The "no first creator" position
-
-The source rejects the conventional question — "who created the first creator?" — as grammatically well-formed but resting on a presupposition that does not match reality. Western theology presupposes a first, uncreated creator (the *causa prima* of the scholastics); the chain rejects this. It extends backward indefinitely just as it extends forward indefinitely — no ultimate origin, no ultimate end. The question is, on this view, like asking "what is north of the North Pole?" The position is distinctive within Western philosophy and theology while overlapping with Eastern beginningless-cycle frameworks.{{ <footnote id="2" /> }}
-
-### The Lord's Prayer reading
-
-The Lord's Prayer's central petition — *"Thy kingdom come; thy will be done in earth, as it is in heaven"* (Matthew 6:10, with parallel in Luke 11:2) — is read as a compressed statement of the chain's structure. The source's reading: *"In 'heaven', on the creators' planet, the scientists eventually became the ruling group and then created other intelligent beings. The same thing will happen on Earth. The torch will be taken up again. This prayer, which has been repeated time and time again without anyone understanding its profound meaning, now takes on its full significance: On Earth, as it is in heaven."*
-
-"Heaven" is the Elohim home world, a civilization that has already passed through the stages Earth is traversing; "earth" is Earth, now in a stage the home world has passed. The petition is for Earth to reach the home world's level — the point at which its humanity can itself create new intelligent life. The reading is shared with the Cosmic Competition entry but operates within the wider chain: the Competition is the evaluation phase, the chain the cyclical structure within which it sits.
-
-### The "as above, so below" Hermetic reading
-
-The source occasionally invokes the Hermetic phrase **"as above, so below"** (the *Tabula Smaragdina*, or Emerald Tablet) in connection with the framework. The phrase belongs to the Western Hermetic tradition from late antiquity, with later Renaissance development (Ficino, Pico della Mirandola, Bruno, and others).{{ <cite id="yates-giordano-bruno-hermetic" text="[17]" title="Yates, *Giordano Bruno and the Hermetic Tradition* (1964)" /> }} The framework keeps the recursive insight the phrase preserves — what occurs at one level of the creative hierarchy repeats at the level it produces — without adopting the wider Hermetic theological apparatus.
-
-### The Aries-discovery passage
-
-The source describes the policy shift produced by the Aries-age discovery:
-
-> *"Because of recent discoveries, the creators decided to appear as little as possible in order not to influence the destiny of Man too much, so that they could see if they would reach the age of scientific knowledge on their own. So, the creators began to use increasingly discreet means of communicating with humans, as in the method of feeding Elijah using 'homing' ravens. This was the beginning of a gigantic experiment throughout the galaxy in which several humanities are in competition. The creators decided to appear less often, while at the same time reinforcing the authority and reputation of their ambassadors - the prophets - by using miracles."*
-
-The passage establishes several things at once: the discovery is real and specific, not metaphorical; it produced a deliberate shift in operational practice; the shift inaugurated the cosmic-competition framework; the framework operates "throughout the galaxy," not only on Earth; and it applies to all the parallel humanities the alliance had created. The Aries-discovery is the operational origin of the chain in the corpus's narrative — before it, the Elohim assumed they originated the creation pattern; after it, they recognized themselves as participants in a much wider one.
-
-### The infinity-of-cosmos passages
-
-The source provides material on the infinite cosmos within which the chain operates:
-
-- **Infinite in space** — no center and no boundary in any direction
-- **Infinite in time** — no beginning and no end
-- **Infinite hierarchy of scales** — intelligent civilizations at every scale, from infinitely small to infinitely large
-- **Infinity as the foundational feature** — the local features, the chain among them, operate within the infinite structure
-
-This material is treated more fully in the wider Wheel of Heaven cosmology; the chain entry's contribution is registering that the chain operates within this infinite structure rather than being a complete account of the cosmos.
-
-### The cyclical-cosmic-future passages
-
-The source also provides material on humanity's future role:
-
-- **Earth's projected transition** from created to creator civilization, following the Aquarian-age inheritance event
-- **Future creation by humanity** of new humanities on suitable worlds
-- **The pattern's continuation** as those future civilizations become creators in turn
-- **Infinite forward extension** of the chain through these cycles
-
-This is the framework's warrant for the chain's forward extension; the corpus develops it through integration with the Cosmic Competition, the Aquarian-age developments, and the projected post-inheritance trajectory.
-
-## The concept's content
-
-The framework integrates the source strands into a coherent account.
-
-### The basic cyclical-recursive structure
-
-**The fundamental cycle.** Each civilization follows a structurally identical trajectory:
-
-1. **Creation** — created by a prior creator civilization through operational interventions (as in the Elohim's work on Earth)
-2. **Development** — developing across cosmic time, through ages analogous to Earth's precessional ages
-3. **Discovery** — discovering, at some point, that it has itself been created (as in the Elohim's Aries-age discovery)
-4. **Maturation** — reaching the threshold of scientific maturity required to become a creator
-5. **Inheritance** — receiving the accumulated knowledge of its creators (as in Earth's projected Aquarian-age inheritance)
-6. **Creator-civilization phase** — conducting its own creation projects on suitable worlds
-7. **Continuation** — its created humanities developing through the same trajectory, indefinitely
-
-**Structural identity across cycles.** Every instance has the same shape — creation, development, discovery, maturation, inheritance, creator phase, continuation — even where specific contents differ. The cycle is what repeats, not the contents.
-
-**Infinite extension in both directions.** The chain extends indefinitely backward through prior creators and forward through future creations; neither direction reaches a findable limit. The cosmos has no first creator and no final creator.
-
-### The infinite-recursion character
-
-**The "no first creator" position.** The chain extends backward without findable beginning; the question "who created the first creator?" is rejected as resting on a presupposition that does not match reality — distinct from Western theology, aligned with Eastern cyclic cosmologies.
-
-**The infinite forward extension.** Symmetrically, each matured civilization becomes a creator and produces civilizations that will do the same, without findable end.
-
-**The implication for Earth.** {% <claim type="framework" id="woh-claim-0030"> %}Earth's humanity was created by the Elohim, who were created by their predecessors, and so on backward; Earth will itself become a creator, whose creations will become creators, and so on forward.{% </claim> %} Earth's situation is one link in a pattern operating across the cosmos for an unknown but very long span in each direction.
-
-### The integration with Aries-discovery
-
-The chain's operational origin is the Aries-age discovery (c. 2,160–1,200 BCE), when the Elohim recognized that they had themselves been created.{{ <footnote id="3" /> }} The source says that they discovered their origins "in the light of our creation and of its evolution" (TBWTT-5:58){{ <cite id="the-book-which-tells-the-truth" text="[6]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974), ch. 5 — how the Elohim discovered their own origins" /> }} and gives no further detail. The consequence was that the Elohim's self-understanding shifted, changing their policy toward the humanities they had created.
-
-The discovery produced several operational changes:
-
-- **The shift from direct to indirect contact** — a humanity carried to scientific maturity by sustained intervention has not demonstrated it; the pattern presumably requires each humanity to mature with enough autonomy from its creators to count as genuine.
-- **The prophetic tradition** — the principal mechanism for indirect contact, maintaining communication while preserving the appearance of autonomy the pattern required.
-- **The cultivation of multiple lineages** — Hebrew, Persian, Greek, Indian, Chinese, Mesoamerican — reflecting the cosmic-competition evaluation function.
-- **The eventual disclosure** — communicated first in parable (Jesus's parable of the sower), then explicitly in the Aquarian-age revelation (the Raëlian source material).
-
-The Aries-discovery is thus the operational pivot of the corpus's narrative: the moment the Elohim's self-understanding transformed and the practices of the later ages were set.
-
-### The Lord's Prayer as compressed statement
-
-The framework reads the petition — *"Thy kingdom come; thy will be done in earth, as it is in heaven"* (Matthew 6:10) — as a compressed statement of the cyclical structure:
-
-- **"In heaven"** — the Elohim home world, which has already passed through Earth's developmental stages
-- **"On earth"** — Earth, in a stage the home world has passed
-- **"Thy will be done"** — the continuation of the cosmic creative cycle, from created to creator civilization
-- **"As it is in heaven"** — the structural identity across cycles: what occurs at one level repeats at the level it produces
-
-So read, the prayer is less a petition for divine intervention than a program: humanity is to develop until it becomes what the Elohim are, then itself become a creator continuing the chain. This goes well beyond the standard Christian reading, which for two millennia has taken the prayer as a petition for divine sovereignty on earth; the framework registers the distinction honestly, its warrant being the Raëlian source's explicit framing.{{ <footnote id="4" /> }}
-
-### Earth's projected trajectory
-
-The framework's account of Earth's future gives the chain's forward extension its content:
-
-**The Aquarian-age inheritance evaluation** (1946–present). Earth's humanity is being evaluated against the moral, scientific, and political maturity required to receive the alliance's knowledge and continue the chain; the detailed treatment is in the [Cosmic Competition](../cosmic-competition/) entry.
-
-**The inheritance event** (projected, following the Aquarian-age preparation). The accumulated knowledge of the alliance is transmitted to humanity at the embassy, after the alliance's open return, providing the basis for Earth's transition from created to creator civilization; the detailed treatment is in the [Embassy](../embassy/) entry.
-
-**Post-inheritance development** (projected, over the following centuries). Earth develops the capacities of a creator civilization — interstellar travel, de novo biological synthesis, and the maturity to use them responsibly.
-
-**The first human-conducted creation** (projected). Earth's humanity conducts its first creation project on a suitable world — the moment it becomes a creator civilization in the operational sense.
-
-**Continuation** (projected, indefinitely forward). The humanities Earth creates develop through the same cycle and become creators in turn.
-
-### The relationship to the broader infinite cosmos
-
-The chain operates within an infinite cosmos:
-
-- **Infinity in space** — no center, no boundary; creator civilizations distributed across it
-- **Infinity in time** — no beginning, no end; cycles across cosmic time without origin or termination
-- **Infinite hierarchy of scales** — civilizations at every scale from infinitely small to infinitely large, each scale largely unaware of the others
-
-**On "God."** If "God" means the infinite cosmos itself, then God exists — but is impersonal, does not intervene, receives no prayer, and is "infinitely indifferent" (LWTE-1:44) to events at any scale. If "God" means a personal creator who cares about humanity, then such beings exist — the Elohim, our creators — but they are not God in the traditional sense: advanced beings of our own kind, themselves created, themselves within the infinite cosmos.{{ <footnote id="5" /> }}
-
-The chain is one feature of the infinite cosmos, not the cosmos itself: the infinite cosmos contains the chain, along with other features the framework does not develop, rather than being identical with it.
-
-## Application across the corpus
-
-The chain operates as the broadest analytical category across several corpus entries.
-
-### The Cosmic Competition entry
-
-The Cosmic Competition is the evaluation phase within the chain — where a creator civilization assesses its created humanities for inheritance qualification. Detail in the [Cosmic Competition](../cosmic-competition/) entry; the chain entry supplies the surrounding cyclical structure.
-
-### The Aries-age entry
-
-The Aries-discovery is the chain's operational origin. Detail in the [Age of Aries](../../timeline/age-of-aries/) entry; the chain entry supplies the cosmological framework the discovery produced.
-
-### The Aquarian-age entries
-
-The Aquarian-age inheritance evaluation is the chain's present-day phase. Detail in the [Apocalypse](../apocalypse/), [Embassy](../embassy/), and [Age of Aquarius](../../timeline/age-of-aquarius/) entries; the chain entry supplies the cosmic-cyclical context.
-
-### The corpus's broader cosmological framing
-
-The chain provides the widest cosmological context for the corpus's narratives — the Earth project, the age-specific developments, and the alliance's operational history all sit within it as one link in a much longer chain.
-
-## Distinguishing from adjacent concepts
-
-The chain must be kept distinct from several adjacent concepts.
-
-### The Cosmic Chain vs. the Cosmic Competition
-
-The Competition is one phase — the evaluation of created humanities for inheritance qualification; the chain is the full cyclical structure that contains it. The chain runs infinitely in both directions; the Competition occupies a specific evaluation window.
-
-### The Cosmic Chain vs. the precessional ages framework
-
-The precessional ages organize Earth's trajectory across twelve roughly 2,160-year ages; the chain is the cosmic-recursive framework of which Earth's precessional trajectory is one instance.
-
-### The Cosmic Chain vs. the Earth project specifically
-
-The Earth project is the alliance's specific work here — the creator-team distribution, the antediluvian developments, the later ages, the current Aquarian preparation; the chain is the framework within which that work is one instance.
-
-### The Cosmic Chain vs. the broader infinite cosmos
-
-The chain is the recursive-cyclical pattern of created-and-creating civilizations; the infinite cosmos is the larger structure — spatial and temporal infinity, infinite hierarchy of scales — that contains the chain along with much else.
-
-### The Cosmic Chain vs. theological "creation" doctrines
-
-Western creation doctrine posits a creator deity originating the cosmos through creative acts. The chain agrees that civilizations and their biological systems are created rather than self-originating, but rejects the first-uncreated-creator presupposition.
-
-## Modern reinterpretations
-
-The framework's modern reinterpretive landscape has several strands.
-
-### Mainstream cosmology infinite-universe questions
-
-Bruno's *De l'infinito universo et mondi* (1584) argued for an infinite universe of infinite inhabited worlds, among the doctrines that contributed to his execution in 1600; he is the principal early-modern antecedent of the contemporary discussion. Kant, in the *Critique of Pure Reason* (1781), placed the finite-or-infinite question among the antinomies, arguing it cannot be settled by pure reason alone since both answers generate contradictions.{{ <cite id="kant-critique-pure-reason" text="[10]" title="Kant, *Critique of Pure Reason* (1781) — the antinomies on cosmic infinity" /> }} Contemporary multiverse cosmology (Linde, Vilenkin, Tegmark) develops the question scientifically — through eternal-inflation models (our universe one region of a larger multiverse), string-theory-landscape models (physical constants varying across regions), and many-worlds quantum mechanics. Tegmark's mathematical-universe hypothesis (*Our Mathematical Universe*, 2014) holds that all mathematically consistent universes are physically real.{{ <cite id="tegmark-mathematical-universe" text="[11]" title="Tegmark, *Our Mathematical Universe* (2014)" /> }}{{ <cite id="vilenkin-many-worlds-in-one" text="[12]" title="Vilenkin, *Many Worlds in One* (2006)" /> }}{{ <cite id="linde-inflation-quantum-cosmology" text="[13]" title="Linde, *Inflation and Quantum Cosmology* (1990)" /> }} The chain does not contradict observational cosmology while extending beyond it into civilizational-recursive content.
-
-### The steady-state vs. Big Bang debate
-
-The steady-state model (Hoyle, Bondi, Gold, 1940s–50s) held that the universe has no origin, new matter being continuously created to keep density constant — a serious competitor to the Big Bang through the mid-20th century. The Big Bang model (Lemaître, Gamow, and others) placed the origin in a hot, dense state about 13.8 billion years ago. Penzias and Wilson's 1965 detection of the cosmic microwave background settled the question in the Big Bang's favor. Cyclic alternatives have continued since: the Steinhardt-Turok ekpyrotic model makes the Big Bang one event in an ongoing cycle, and Penrose's conformal cyclic cosmology proposes another cyclic framework. The chain is structurally compatible with these cyclic models, though its content is civilizational rather than purely physical.
-
-### Contemporary panspermia and directed-panspermia hypotheses
-
-Classical panspermia (Arrhenius, *Worlds in the Making*, 1908) proposed cosmic transmission of microbial life; Crick and Orgel's "Directed Panspermia" (*Icarus* 19, 1973: 341–346) proposed deliberate seeding by an extraterrestrial civilization, citing the universality of the genetic code, the molybdenum dependence of Earth life, and biochemical features suggestive of engineering. Contemporary research continues on microbial survivability in space, transmission vectors, and whether Earth's life is unique or part of a wider pattern. The chain aligns with directed panspermia on the deliberate-creation premise and extends it through the recursive content — the Elohim themselves created by a prior civilization, backward indefinitely.
-
-### Sendy on cosmic recursion
-
-**Jean Sendy** read the Hebrew Bible's references to multiple cosmic powers as preserving fragmentary memory of the wider cosmic context, and treated the Hebrew cosmological framework as compatible with cosmic-recursive content, integrated with the alliance-mediated history he reconstructed. His development of the chain is more limited than its contemporary articulation, though his method is compatible with it.
-
-### Biglino on cosmic recursion
-
-**Mauro Biglino**'s strict-translational reading of the Hebrew Bible's plural cosmic powers is compatible with the chain but does not develop the recursive-cyclical content explicitly.
-
-### Wallis on cosmic recursion
-
-**Paul Anthony Wallis**'s work on the alliance-mediated history touches cosmic-recursive questions, mainly through ancient texts' references to cosmic-political pluralism; his development of the chain is more limited than the contemporary articulation, though compatible with it.
-
-### The broader ancient-astronaut tradition
-
-The ancient-astronaut tradition has engaged cosmic-recursive questions variously: von Däniken (*Chariots of the Gods*, 1968) treats the cosmic-political situation as involving advanced extraterrestrial civilizations; Sitchin (*The 12th Planet*, 1976) develops a different Anunnaki-Nibiru cosmology with little specific engagement with the chain; other contemporary writers add their own treatments. The corpus's framework is distinctive within this tradition through its recursive-cyclical content and its integration with the Wheel of Heaven operational history.
-
-### The framework's relationship to the broader landscape
-
-In sum, the framework is empirically consistent with mainstream cosmology even where its claims exceed what has been confirmed; aligned with directed panspermia on deliberate creation while extending beyond it; compatible with contemporary cyclic cosmologies (Steinhardt-Turok, Penrose) while differing on civilizational content; distinct from Western theology on the "first creator" question; aligned with Eastern cyclic-cosmology traditions (below); and distinctive within the ancient-astronaut tradition through its recursive-cyclical content.
-
-## Comparative observations
-
-Cyclical cosmologies appear across many traditions, with structural parallels to the chain. The corpus reads this recurrence as fragmentary preservation of a genuine underlying reality.
-
-### Hindu cyclic cosmology: kalpa-yuga
-
-The Hindu tradition preserves the most developed cyclic cosmology in the world's religions. The four **yugas** — Krita (Satya), Treta, Dvapara, Kali — form the cosmic developmental cycle, of 1,728,000; 1,296,000; 864,000; and 432,000 years respectively, together comprising a **Mahayuga** of 4,320,000 years. One thousand mahayugas form a **Kalpa** of roughly 4.32 billion years — one "day of Brahma," followed by an equally long "night" of cosmic dissolution. The cosmos undergoes infinite successive Kalpas of creation, development, dissolution, and re-creation — structurally similar to the chain's recursive content. Various texts describe multiple Brahma-systems, each Brahma within its own cosmic system, paralleling the chain's multiple creator civilizations. The framework reads the Hindu cosmology as preserving fragmentary memory of the recursive structure in Hindu terms,{{ <cite id="bhagavad-gita" text="[18]" title="*The Bhagavad Gita* (trans. Easwaran) — the cosmic-cycle framework" /> }}{{ <cite id="doniger-hindu-myths" text="[19]" title="Doniger, *Hindu Myths: A Sourcebook* (1975)" /> }} the yuga durations and kalpa cosmology being the tradition's distinctive elaboration of the underlying pattern.
-
-### Buddhist beginningless cycles
-
-The Buddhist tradition treats *saṃsāra* as **beginningless** (*anavarāgra*) — not lacking a beginning in absolute time but having no findable first moment; the Pali *anamatagga* ("without findable beginning") captures it. Buddhist cosmology develops elaborate *kalpa* cycles (paralleling the Hindu kalpa) and treats Śākyamuni as the most recent of a long series of buddhas across cosmic time, with Maitreya the next — a succession that parallels the chain's recursive structure. The Mahāyāna preserves extensive multiple-worlds material in its buddha-fields (treated more fully in the [Cosmic Competition](../cosmic-competition/) entry). The framework reads the beginningless-cycle tradition as parallel content,{{ <cite id="williams-mahayana-buddhism" text="[20]" title="Williams, *Mahāyāna Buddhism* (2008) — the beginningless saṃsāra and buddha-field cosmology" /> }}{{ <cite id="buswell-lopez-princeton-buddhism" text="[21]" title="Buswell & Lopez, *The Princeton Dictionary of Buddhism* (2014)" /> }} the "without findable beginning" framing being structurally identical with the chain's "no first creator" position.
-
-### Jain anadi cosmology
-
-The Jain tradition preserves an **anadi** ("without beginning") cosmology: the universe is eternal and uncreated, with no origin and no ending, undergoing cyclic phases without ultimate beginning or termination. Its cosmic time-cycle (the *kalachakra*, "wheel of time") comprises alternating ascending and descending half-cycles of six ages each, continuing indefinitely, and the cosmos contains infinite souls (*jīva*), each on its own trajectory across the cycles. The *anadi* framework parallels the chain's "no first creator" position closely — both reject the presupposition of an ultimate cosmic origin and build alternative content within an eternal-universe frame.{{ <cite id="dundas-the-jains" text="[22]" title="Dundas, *The Jains* (2002) — the anadi beginningless-and-endless time-cycle cosmology" /> }}
-
-### Stoic eternal recurrence
-
-The Stoic tradition (Chrysippus and others) held that the cosmos undergoes successive cycles of conflagration (*ekpyrosis*) and renewal (*palingenesis*), each reproducing the last in identical form — the same events in the same sequence, the same individuals living the same lives. The *ekpyrosis* consumes the whole cosmos before renewal begins. The chain differs in treating cycles as structurally identical but with different contents, while the recursive-cyclical pattern is aligned.
-
-### Hermetic "as above, so below"
-
-The Hermetic tradition preserves cosmic correspondence in **"as above, so below"**: the macrocosm corresponds to the microcosm, the celestial to the terrestrial, the divine to the human. The phrase's principal source is the *Tabula Smaragdina* (Emerald Tablet), attributed to Hermes Trismegistus and preserved in medieval Latin and Arabic versions; it was elaborated across the Renaissance Hermetic tradition (Ficino, Pico della Mirandola, Bruno, Dee, and others). The correspondence principle parallels the chain's recursive content — what occurs at one level of the creative hierarchy repeats at the level it produces — which the framework keeps without the wider Hermetic apparatus. The Lord's Prayer's "thy will be done in earth, as it is in heaven" preserves the same insight in Christian form; the framework reads both as fragmentary memory of the same recursive structure.
-
-### Mesoamerican cyclic cosmologies
-
-The Aztec tradition preserves the doctrine of five successive cosmic ages (the **five suns**), each ending in catastrophe — preserved principally in the *Codex Chimalpopoca* (whose *Leyenda de los Soles* gives the fullest account). They are the Jaguar Sun (ended by jaguar attacks), the Wind Sun (hurricanes), the Rain Sun (fiery rain), the Water Sun (flood), and the present Movement Sun (projected to end in earthquakes). The Maya Long Count preserves cyclic-temporal content — the 360-day *tun*, the 7,200-day *katun*, the 144,000-day *baktun*, and longer cycles — integrated with cosmological-religious material. Other Mesoamerican traditions preserve further cyclic material, treated in the [Antediluvian](../antediluvian/) and [Great Flood](../great-flood/) entries' comparative observations. The framework reads these as parallel content.{{ <cite id="carrasco-religions-mesoamerica" text="[23]" title="Carrasco, *Religions of Mesoamerica* — the five-suns successive-world cosmology" /> }}{{ <cite id="tedlock-popol-vuh" text="[24]" title="Tedlock (trans.), *Popol Vuh* (1996)" /> }}
-
-### Norse cyclic cosmology
-
-The Norse tradition preserves cyclic material in the **Ragnarök-and-renewal** framework. Ragnarök is the cosmic catastrophe in which the principal Aesir die in battle with their adversaries — Loki, the Fenrir wolf, the Midgard serpent, the giants — preserved principally in the *Poetic Edda*'s *Völuspá* and Snorri Sturluson's *Prose Edda* (*Gylfaginning*).{{ <cite id="poetic-edda" text="[25]" title="*The Poetic Edda* (trans. Larrington) — Völuspá on Ragnarök and renewal" /> }} After Ragnarök a new earth rises from the sea, repopulated by surviving deities (Vidar, Vali, Modi, Magni) and surviving humans (Líf and Lífþrasir, who sheltered in Hoddmímis holt). Various readings treat the cosmology as cyclic rather than linear-eschatological.{{ <cite id="lindow-norse-mythology" text="[26]" title="Lindow, *Norse Mythology* (2001)" /> }} The framework reads it as parallel content in a distinctive cultural form.
-
-### The convergence
-
-The corpus's working position is that the global recurrence of cyclic cosmologies across traditions is meaningful — evidence of a genuine underlying reality.{{ <footnote id="6" /> }}{{ <cite id="hannah-greek-roman-calendars" text="[27]" title="Hannah, *Greek and Roman Calendars* (2005) — classical cyclic-time and the Great Year" /> }} The mainstream explanation — internal religious-philosophical development plus cultural diffusion — is read as insufficient to account for the breadth and the structural parallels (the recursive-cyclical pattern, the eternal-recurrence implications, the multiple-cosmic-cycles content) that recur across geographically and chronologically separated traditions.
-
-Each tradition, on the framework's reading, preserves the same memory in its own terms: the Hindu and Buddhist traditions most directly relative to the recursive content; the Jain *anadi* tradition the "no first creator" position; the Stoic tradition the eternal-recurrence content within Western philosophy; the Hermetic tradition the correspondence principle; the Mesoamerican and Norse traditions cyclic material within their own channels.
-
-The corpus does not reject the whole mainstream account. Cultural diffusion certainly occurred, and the cosmologies show both common structural features and culturally specific elaborations. What the framework adds is the underlying historical-cosmic situation that produced the commonalities — a situation the mainstream account, lacking the corpus's cosmological framework, has had to attribute to independent development and diffusion.
+**Joseph Smith.** In a sermon of June 1844 the founder of the {% <wiki slug="joseph-smith"> %}Latter Day Saint movement{% </wiki> %} taught that God the Father had a Father too, and asked where there was ever a son without a father.{{ <cite id="15" text="[15]" title="Joseph Smith, Discourse, 16 June 1844" /> }}
+This is a line of {% <wiki slug="plurality-of-gods"> %}divine beings{% </wiki> %} joined by fatherhood, and laboratories have no part in it.
+
+**Directed panspermia.** In 1973 Francis Crick and Leslie Orgel suggested that a distant civilization had sent microbes to Earth in a spacecraft.
+They called this a “bold speculation”.{{ <cite id="crick-orgel-directed-panspermia" text="[16]" title="Crick and Orgel, Directed Panspermia" /> }}{{ <cite id="17" text="[17]" title="Orlic, The Origins of Directed Panspermia" /> }}
+It explains life on Earth by one earlier people and leaves the rest to evolution.
+
+**Made worlds.** In 1995 the astronomer Edward Harrison proposed that intelligent beings make new universes, in which new intelligent beings arise.
+The physicists J. Richard Gott and Li-Xin Li remarked that he could explain every universe in this way “except for the first one!”{{ <cite id="18" text="[18]" title="Harrison, The Natural Selection of Universes" /> }}{{ <cite id="19" text="[19]" title="Gott and Li, Can the Universe Create Itself?" /> }}
+In 2003 the philosopher Nick Bostrom noted that if our world were a computer simulation, its makers “may also be simulated beings”, though the series may have to “bottom out at some stage”.{{ <cite id="20" text="[20]" title="Bostrom, Are You Living in a Computer Simulation?" /> }}
+The Uplift novels of the American writer David Brin (from 1980) tell of a universe in which every intelligent species has been raised by an older one, except the first.{{ <cite id="25" text="[25]" title="Encyclopedia of Science Fiction, Uplift" /> }}
+
+## Reception
+
+The sociologist Susan Palmer, author of the main study of the movement (2004), calls the teaching an “eternal regress of artifice”, a phrase she owes to Bryan Sentes.
+She sees in it a promise that humans can become what their makers are: “If the ‘gods’ are human, then we humans can become gods.”{{ <cite id="aliens-adored" text="[4]" title="Palmer, Aliens Adored, p. 81" /> }}
+George D. Chryssides, a British scholar of new religions, reports that Raëlians “see no problem in positing an infinite series of worlds and hierarchies of beings”.{{ <cite id="is-god-a-space-alien-the-cosmology-of-the-ra-lian-church" text="[5]" title="Chryssides, Is God a Space Alien?, p. 45" /> }}
+Robert Pearson Flaherty's survey of the movement (2021) quotes Raël's answer of 1979.{{ <cite id="6" text="[6]" title="Flaherty, International Raëlian Movement" /> }}
+
+No evidence outside the books is known for any member of the series.
+Biology explains human origins by evolution on Earth from apelike ancestors, over about six million years.{{ <cite id="23" text="[23]" title="Smithsonian, Introduction to Human Evolution" /> }}
+The {% <wiki slug="intelligent-design"> %}debate about design{% </wiki> %} is described in its own article.
+
+## In Wheel of Heaven
+
+{% <claim type="framework" id="woh-claim-0030"> %}Wheel of Heaven holds with the Raëlian books that the Elohim were themselves created, in a succession of creators without a first member{% </claim> %}.
+This is the site's answer to the question of who designed the designers.
+The site's timeline compares the search for a first creator with asking what lies north of the North Pole.
+The answer rests on the {% <wiki slug="infinity"> %}infinite universe{% </wiki> %} of the Messages, in which matter has “neither beginning nor end” and the chain “has always continued”; the series “to Infinity” is Raël's wording of 1979.
+On this reading the expansion that astronomers observe began one region of a larger universe.
+
+One link in the timeline is the site's own.
+The first book says that the creators began to show themselves less in the days of {% <wiki slug="elijah"> %}Elijah{% </wiki> %} “because of recent discoveries” ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={113}> %}3:113{% </libref> %}); the timeline takes this to be the discovery of their own origin.
+For the present age it reads the teaching as a task, since humans are beginning to acquire the means of making life.
