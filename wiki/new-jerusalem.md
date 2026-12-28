@@ -1,321 +1,216 @@
 +++
 title = "New Jerusalem"
 slug = "new-jerusalem"
-description = "New Jerusalem is, in the Wheel of Heaven framework, one of three names — with Third Temple and Embassy — for the structure meant to receive the Elohim's formal return in the Age of Aquarius. New Jerusalem is its Christian-apocalyptic name, drawn from the holy city that descends from heaven in Revelation 21; Third Temple is its Jewish-historical name, successor to the First Temple (destroyed 586 BCE) and the Second (destroyed 70 CE); Embassy is its operational name. Yahweh invokes the term in Extra-Terrestrials Took Me to Their Planet (1975), asking Israel for land near Jerusalem; after repeated Israeli refusals the December 13, 1997 message authorized building it in any nation granting extraterritorial status. The corpus reads the descending city of Revelation 21, the river of Ezekiel 47, and the rebuilt tabernacle of Acts 15 as prefigurations of the Embassy and the alliance's return."
+description = "The New Jerusalem is the renewed or heavenly city of Jewish and Christian hope: Ezekiel, Isaiah, the Qumran text, Revelation 21 and its later readings."
 template = "wiki-page.html"
 toc = true
 
 [extra]
 same_as = ["https://www.wikidata.org/wiki/Q567888", "https://en.wikipedia.org/wiki/New_Jerusalem", "https://www.britannica.com/topic/New-Jerusalem"]
 category = "Places & Locations"
-claim_type = "framework"
+entry_type = "concept"
+claim_type = "direct"
 core_claim_ids = ["woh-claim-0016"]
 core_versions = { woh-claim-0016 = "0.1.0" }
-editorial_pass = "2026-07"
-entry_type = "concept"
-alternative_names = ["the New Jerusalem", "the Heavenly Jerusalem", "the descending Holy City", "Third Temple", "Embassy", "the residence of the Elohim"]
-timeline = ["age-of-aquarius"]
+editorial_pass = "2026-12"
+timeline = ["aquarius"]
+summary = "The New Jerusalem is the restored, transformed or heavenly city that Jewish and Christian writings expect at the end of the present age. The hope begins with the prophets of the exile, above all Ezekiel, and its best-known form is the jeweled city that comes down from heaven in Revelation 21. Interpreters have understood it as a future city, as the Church and as a symbol of the redeemed, and several movements have tried to build it."
+alternative_names = ["Heavenly Jerusalem", "Holy City", "Jerusalem above", "Zion"]
 see_also = [
-    { title = "Embassy", path = "wiki/embassy", description = "The operational specifications of the same structure." },
-    { title = "Third Temple", path = "wiki/third-temple", description = "The Jewish-historical name for the same intended reception structure." },
-    { title = "Ezekiel", path = "wiki/ezekiel", description = "The prophet whose temple-threshold vision the corpus reads as prefiguration." },
-    { title = "Apocalypse", path = "wiki/apocalypse", description = "The Revelation eschatology that supplies the descending-city imagery." },
-    { title = "Golden Age", path = "wiki/golden-age", description = "The Aquarian transformation the structure is meant to center and radiate outward." },
-    { title = "Unsealed in Year One", path = "articles/unsealed-in-year-one", description = "Reads the Qumran Aramaic New Jerusalem text — the measured city awaiting construction — as an ancestor of this entry." },
+    { title = "Third Temple", path = "/wiki/third-temple/", description = "The Temple that Jewish tradition expects to be rebuilt in Jerusalem." },
+    { title = "Ezekiel", path = "/wiki/ezekiel/", description = "The prophet whose last vision measures a temple and names a city." },
+    { title = "Apocalypse", path = "/wiki/apocalypse/", description = "The literary genre and the hope to which the city of Revelation belongs." },
+    { title = "Sacred Geometry", path = "/wiki/sacred-geometry/", description = "The symbolic use of figures such as the cube in religious building." },
+    { title = "Golden Age", path = "/wiki/golden-age/", description = "Ideal ages of the past and future in several traditions." },
+    { title = "Embassy", path = "/wiki/embassy/", description = "The residence requested in the Raëlian books, near Jerusalem by first preference." },
+    { title = "Unsealed in Year One", path = "/articles/unsealed-in-year-one/", description = "An article that discusses the Aramaic New Jerusalem text from Qumran." },
+]
+references = [
+    { id = "revelation", locator = "3:12; 21:1–22:5", note = "Read and quoted in the American Standard Version (1901) in the library." },
+    { id = "ezekiel", locator = "40–48", note = "Quoted from the American Standard Version (1901) in the library." },
+    { title = "Isaiah 54, 60 and 65", url = "/library/isaiah-woh/", note = "Chapters 54 and 65 in the Wheel of Heaven translation; chapter 60 in the American Standard Version (1901)." },
+    { title = "Zechariah 2 and 14, American Standard Version", date = "1901", url = "https://ebible.org/asv/ZEC02.htm", note = "Read directly." },
+    { title = "Tobit 13–14, World English Bible", url = "https://ebible.org/eng-web/TOB13.htm", note = "Read directly in this public-domain translation. The date is that of the introduction in the New American Bible, revised edition." },
+    { title = "A Handbook of the Aramaic Scrolls from the Qumran Caves: Manuscripts, Language, and Scribal Practices (STDJ 140)", author = "Daniel A. Machiela", date = "2023", locator = "profiles of 1Q32, 2Q24, 4Q554, 4Q554a, 4Q555, 5Q15 and 11Q18", url = "https://library.oapen.org/bitstream/id/a64a77b5-5b0b-49c7-9ae0-89d3cc9979a8/9789004513815.pdf", note = "Read in the open-access version. Reports the positions of Émile Puech, Florentino García Martínez, Lorenzo DiTommaso, Eibert Tigchelaar and others." },
+    { title = "4 Ezra (2 Esdras) 7:26; 10:25–59; 13:35–36, King James Version", date = "1611", note = "Read directly in the public-domain text." },
+    { title = "2 Baruch 4:2–6, in The Apocrypha and Pseudepigrapha of the Old Testament", author = "R. H. Charles", date = "1913", note = "Read in an online text of this translation." },
+    { id = "book-of-enoch", locator = "90:28–29", note = "R. H. Charles's translation, in the library; the house and tower are first described at 89:50. George W. E. Nickelsburg reads them as city and temple (“The Temple According to 1 Enoch”, BYU Studies 53/1)." },
+    { title = "Galatians 4:21–31 and Hebrews 12:22", url = "/library/galatians/", note = "Quoted from the American Standard Version (1901) in the library." },
+    { title = "Babylonian Talmud, Bava Batra 75a–b and Ta'anit 5a, Soncino translation", author = "I. Epstein (ed.)", date = "1935–1948", url = "https://halakhah.com/bababathra/bababathra_75.html", note = "Read directly." },
+    { title = "An Assessment of the City Motif in Revelation 17–18 and 21–22 (MTh(R) thesis, University of Glasgow)", author = "Martin H. Paterson", date = "2022", locator = "pp. 77–79, 92–93, 105–107", url = "http://theses.gla.ac.uk/82784/", note = "Read directly. The views of Robert Gundry, G. K. Beale, G. B. Caird, David Mathewson, T. D. Alexander and Buist Fanning are cited through this survey, which itself favors a real city." },
+    { title = "Against Heresies 5.35", author = "Irenaeus of Lyons", date = "c. 180", url = "https://www.newadvent.org/fathers/0103535.htm", note = "Read directly in the Ante-Nicene Fathers translation." },
+    { title = "Against Marcion 3.24 (3.25 in the English edition)", author = "Tertullian", date = "early 3rd century", url = "https://www.newadvent.org/fathers/03123.htm", note = "Read directly in the Ante-Nicene Fathers translation." },
+    { title = "Church History 5.18", author = "Eusebius of Caesarea", date = "early 4th century", url = "https://www.newadvent.org/fathers/250105.htm", note = "Read directly. Quotes the anti-Montanist writer Apollonius." },
+    { title = "Montanists, in The Catholic Encyclopedia, vol. 10", author = "John Chapman", date = "1911", url = "https://www.newadvent.org/cathen/10521a.htm", note = "Read directly. Quotes the oracle preserved by Epiphanius." },
+    { id = "city-of-god", locator = "20.17", note = "Read in the Nicene and Post-Nicene Fathers translation at New Advent." },
+    { title = "Sacrosanctum Concilium 8", author = "Second Vatican Council", date = "1963", url = "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_en.html", note = "Read directly." },
+    { title = "Easter Sunday: The Holy Pascha, in The Orthodox Faith", author = "Thomas Hopko (Orthodox Church in America)", url = "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/easter-sunday-the-holy-pascha", note = "Read directly." },
+    { title = "Bernard of Cluny, in The Catholic Encyclopedia, vol. 2", author = "Thomas J. Shahan", date = "1907", url = "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Bernard_of_Cluny", note = "Read directly." },
+    { title = "Jerusalem (“And did those feet in ancient time”)", author = "William Blake", date = "1808", url = "https://en.wikisource.org/wiki/Jerusalem_(Blake)", note = "Read directly." },
+    { title = "Anabaptists, in The Catholic Encyclopedia, vol. 1", author = "Nicholas Weber", date = "1907", url = "https://www.newadvent.org/cathen/01445b.htm", note = "Read directly. Hostile in tone; used for names and dates." },
+    { title = "Phaenomena quaedam Apocalyptica (1697), ed. Reiner Smolinski, editor's abstract", author = "Samuel Sewall", date = "1697", url = "https://digitalcommons.unl.edu/etas/25/", note = "Only the abstract was read." },
+    { title = "New Jerusalem Church, in Encyclopaedia Britannica, 11th ed.", date = "1911", url = "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/New_Jerusalem_Church", note = "Read directly." },
+    { id = "doctrine-and-covenants", locator = "57:1–3; 84:2–4", note = "Read on the website of The Church of Jesus Christ of Latter-day Saints, with Articles of Faith 1:10 in the Pearl of Great Price." },
+    { title = "Zion/New Jerusalem, Church History Topics", author = "The Church of Jesus Christ of Latter-day Saints", url = "https://www.churchofjesuschrist.org/study/history/topics/zion-new-jerusalem?lang=eng", note = "Read directly. The church's own account." },
+    { title = "Kimbangu, Simon, in Dictionary of African Christian Biography", url = "https://dacb.org/stories/democratic-republic-of-congo/kimbangu4-simon/", note = "Read directly." },
+    { title = "Zion Christian Church, World Religions and Spirituality Project", author = "Johanneke Kroesbergen-Kamps", date = "2019", url = "https://wrldrels.org/2019/05/23/zion-christian-church/", note = "Read directly." },
+    { title = "Some Answered Questions, chapter 13", author = "ʻAbdu'l-Bahá", date = "1908", url = "https://www.bahai.org/library/authoritative-texts/abdul-baha/some-answered-questions/5", note = "Read directly at the Bahá'í Reference Library." },
+    { title = "Shincheonji, World Religions and Spirituality Project", author = "Massimo Introvigne", date = "2019", url = "https://wrldrels.org/2019/08/29/shincheonji/", note = "Read directly." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "2:122–128", note = "First published in French in 1975. Presented as dictated by Yahweh." },
+    { id = "lets-welcome-the-extraterrestrials", locator = "2:220–228", note = "First published in French in 1979. Presented as dictated by Yahweh." },
+    { title = "The Display of the Pure Land of Sukhāvatī (Toh 115)", author = "Sakya Pandita Translation Group (trans.)", locator = "i.1; 1.3", url = "https://84000.co/translation/toh115", note = "Read directly at 84000. Translated from the Tibetan; the introduction gives Luis Gómez's dating of the Sanskrit." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Aquarian-age structure built to receive the Elohim's formal return; the seat of open Elohim-human contact"],
-    ["three_term_identification", "New Jerusalem (Christian-apocalyptic name); Third Temple (Jewish-historical name); Embassy (operational name) — three names for one building"],
-    ["principal_source", "*Extra-Terrestrials Took Me to Their Planet* (Vorilhon, 1975), 'To the People of Israel'; *Let Us Welcome the Extra-Terrestrials* (1979); *Message from the Designers* (2005)"],
-    ["biblical_prefigurations", "Ezekiel 47:1-2 (water from the temple threshold); Acts 15:16 (rebuild the tabernacle of David); Revelation 21:1-3 (the descending New Jerusalem)"],
-    ["original_location_preference", "Israel, near Jerusalem — the site of the original Eden operation"],
-    ["relocation_authorization", "December 13, 1997 message from Yahweh — authorization to seek extraterritorial status from any nation after Israel's refusals; Israel keeps a 'last chance' option"],
-    ["distinguished_from", "The Embassy (operational specifications, own entry); the Third Temple (Jewish-historical succession, own entry); the historic First and Second Temples"],
-    ["status_in_framework", "Foundational Aquarian-age structure; the operational center from which the age's transformation is to radiate"],
+    ["type", "Restored, transformed or heavenly city of Jewish and Christian expectation"],
+    ["hebrew_and_greek", "*Yerushalayim*; *Ierousalēm kainē*, “new Jerusalem”"],
+    ["earliest_sources", "Ezekiel 40–48 and later chapters of Isaiah (6th–5th century BCE)"],
+    ["first_use_of_the_name", "Revelation 3:12 and 21:2 (about 95 CE, disputed)"],
+    ["shape_in_revelation", "Cube of 12,000 stadia, twelve gates, wall of 144 cubits"],
+    ["temple_in_the_city", "Beside the city in Ezekiel, described in the Qumran text, absent in Revelation 21:22"],
+    ["main_readings", "Future city; the Church; symbol of the redeemed"],
 ]
 +++
 
-**New Jerusalem** is, in the Wheel of Heaven framework, one of three names — alongside
-[Third Temple](../third-temple/) and [Embassy](../embassy/) — for the single structure
-the [Elohim](../elohim/) have asked humanity to build to receive their formal return.
-The three names describe the same building from three angles. *New Jerusalem* is its
-Christian-apocalyptic name, taken from the holy city that descends from heaven in
-Revelation 21. *Third Temple* is its Jewish-historical name, successor to Solomon's
-First Temple (destroyed by the Babylonians in 586 BCE) and the Second Temple (destroyed
-by the Romans in 70 CE). *Embassy* is its operational name — the reception residence
-with extraterritorial status whose architecture the source material lays out in detail.
-The corpus reaches for whichever name suits the passage at hand, but all three point to
-one physical thing: the seat of open Elohim–human contact in the
-[Age of Aquarius](../../timeline/age-of-aquarius/).
-
-The phrase is scriptural, and [Yahweh](../yahweh/) uses it directly. In Claude
-Vorilhon's *Extra-Terrestrials Took Me to Their Planet* (1975), in the passage addressed
-"To the People of Israel," the request is made explicit:
-
-> *"The State of Israel must give some territory located near Jerusalem to the Guide of
-> Guides so that he may build there the residence, the embassy of the Elohim. The time
-> has come, people of Israel, to build the New Jerusalem as it was foreseen. Claude Rael
-> is the one who was foretold. Reread your writings and open your eyes."*
-
-Three moves are folded together here: a request for land near Jerusalem with
-extraterritorial status; the identification of that building with the New Jerusalem of
-Revelation 21; and the claim that the request arrives through a prophet whose coming had
-been foretold.
-
-## The Revelation 21 vision
-
-Revelation 21 opens the New Testament's closing vision. John of Patmos, writing in the
-late first century CE, describes what he is shown:
-
-> *"And I saw a new heaven and a new earth: for the first heaven and the first earth were
-> passed away; and there was no more sea. And I John saw the holy city, new Jerusalem,
-> coming down from God out of heaven, prepared as a bride adorned for her husband. And I
-> heard a great voice out of heaven saying, Behold, the tabernacle of God is with men,
-> and he will dwell with them, and they shall be his people, and God himself shall be
-> with them, and be their God."*
->
-> — Revelation 21:1–3 (KJV)
-
-The chapter goes on to measure the city: twelve foundations bearing the names of the
-twelve apostles, a perfect cube twelve thousand furlongs on a side, a wall of jasper,
-foundations of precious stones, gates of pearl, streets of pure gold (Revelation
-21:9–21). In the mainstream Christian reading this is the crowning image of the
-*eschaton* — the perfected City of God arriving at the end of history, when heaven and
-earth are made new.
-
-## The Wheel of Heaven reading
-
-The framework reads the descending city as a building, not a miracle. What John saw, and
-recorded in the only vocabulary first-century apocalyptic gave him, is the Embassy: the
-residence the Elohim asked humanity to prepare, and their return to occupy it. The line
-that follows the descent names exactly what the Embassy is for — *"the tabernacle of God
-is with men, and he will dwell with them."* That is the whole purpose of the structure:
-a place where the Elohim land openly and take up settled, continuous contact with the
-humanity they created. On this reading the precious-stone architecture is John's attempt
-to render an advanced building he had no words for; the descent "out of heaven" is the
-arrival of the alliance's craft; and the "no more sea" is the transition between worlds
-seen from a departing vantage. The [Apocalypse](../apocalypse/), understood this way,
-culminates not in destruction but in construction — a city built, a residence occupied,
-the makers dwelling with their creation as a lasting arrangement rather than a passing
-theophany.
-
-Two further passages point the corpus at the same event. **Ezekiel 47:1–2** shows water
-issuing from under the threshold of the temple and running eastward, deepening into a
-river that heals the Dead Sea and makes everything it touches live. The framework reads
-this as the image of the New Jerusalem as a source — the point from which the Aquarian
-age's knowledge and renewal flow outward to the world, the Ezekiel river made
-institutional. **Acts 15:16** — *"After this I will return, and will build again the
-tabernacle of David, which is fallen down"* — carries the same two movements the
-framework tracks throughout: a return after departure, and a rebuilding of what had
-fallen. On the corpus reading the "tabernacle of David" is the whole Elohim–Israel
-arrangement of the earlier ages, and its rebuilding is the Embassy's completion.
-
-### The site: near Jerusalem, then anywhere
-
-Yahweh's stated preference was for Israel, near Jerusalem — the ground of the original
-[Eden](../eden/) operation and the long Eden-lineage project that followed it. The
-passage to the people of Israel frames the grant as a last chance, warning that a refusal
-would send the Embassy elsewhere "as happened 2,000 years ago" — Vorilhon's reading of
-the rejection narrative repeating itself.
-
-The Raëlian Movement made its first formal request in November 1991, to the Chief Rabbi
-in Jerusalem, with further requests to the prime minister and other officials. An Israeli
-government commission in 1993 found the movement peaceful and no threat to Israel's
-security; two rabbis on it reportedly advised that "it would be better not to do anything
-against Rael in case he really is the awaited Messiah." Prime Minister Yitzhak Rabin
-declined the request, and no later administration reopened it.
-
-On 13 December 1997 — the twenty-fourth anniversary of the first 1973 contact — a message
-attributed to Yahweh released the project from Israel:
-
-> *"We must from now on ask for the necessary permission and extra-territorial status from
-> all nations on Earth for the erection of our Embassy."*
-
-Israel keeps a final option — *"for the last time, a short period of reflection"* — but the
-Embassy may now be built in any country that grants the required status. The same message
-also reidentifies the chosen people: the "real Jews on Earth," it says, are no longer the
-people of Israel by descent but those who recognize the Elohim as their creators — the
-Raëlians. The corpus records this as the source's own claim, a shift from lineage to
-recognition; mainstream Judaism does not accept it, and the entry marks it as canon
-rather than consensus.
-
-### What the New Jerusalem is for
-
-Beyond the reception itself, the source casts the site as "the spiritual and intellectual
-center of the world for millennia to come." From it the Aquarian age's knowledge,
-technology, and reorganization are to radiate: pilgrimage from every nation, research and
-educational institutions clustering around it, and a public replica open to visitors
-alongside the working Embassy so ordinary people can see the site without disturbing its
-operations. The building's specifications belong to the [Embassy](../embassy/) entry, but
-their scale fits the role — an extraterritorial site of roughly four square kilometers
-(land or water, with navigation barred in any water portion), a conference room and
-dining room, seven guest rooms, a swimming pool, a landing platform for the alliance
-craft, and a surrounding wall no more than two stories high.
-
-## Comparative traditions
-
-The New Jerusalem stands where several older sacred-city expectations meet. The framework
-reads them in dialogue with the canon, preserving each tradition's own terms rather than
-collapsing them into one.
-
-**The Jewish Third Temple.** Jewish tradition anticipates a Third Temple succeeding the
-First and Second, its most detailed blueprint the nine-chapter vision of Ezekiel 40–48.
-The contemporary Third Temple movement — the Temple Institute (founded 1987), the Temple
-Mount Faithful, and related organizations — actively prepares vessels, priestly training,
-and architectural plans, though the historic site is occupied by the Dome of the Rock and
-the al-Aqsa Mosque, the third-holiest site in Islam. The corpus's position differs from
-both the rabbinic mainstream and the activist movement: it does not require the Temple
-Mount specifically, since the source's preference for Israel-near-Jerusalem is not a
-requirement for that exact platform, and its New Jerusalem is the Aquarian-age Embassy
-with its own specifications.
-
-**The Christian heavenly Jerusalem.** Beyond Revelation 21–22, the New Testament already
-speaks of "the heavenly Jerusalem" as a present reality for the community (Hebrews 12:22),
-and the theme runs through Augustine's *City of God* into the later theological tradition.
-Christian eschatology divides over what the descending city means — premillennialists
-read it as a literal future city, amillennialists as a symbol of the Church or the
-redeemed, postmillennialists variously — but in each case it is a theological image. The
-framework reads the same tradition as a Christian rendering of the New Jerusalem it
-identifies with the Embassy.
-
-**The Mormon New Jerusalem.** The Latter-day Saint tradition names a specific site:
-Joseph Smith's 1831 revelation (Doctrine and Covenants 57) locates the New Jerusalem at
-Independence, Missouri, to be built in preparation for Christ's return. The parallel to
-the corpus's reading is structural — a prophet designating a particular divinely appointed
-place — while the content is entirely distinct. The two are noted side by side, not merged.
-
-**Islamic al-Quds and the wider pattern.** Islam holds Jerusalem — *al-Quds*, "the Holy" —
-as the site of Muhammad's Night Journey (Quran 17:1) and of the Dome of the Rock
-(691–692 CE) and al-Aqsa Mosque. Beyond the Abrahamic sphere, sacred-center traditions
-recur across the world — Varanasi and the Hindu Sapta Puri, Bodhgaya and the Buddhist
-pilgrimage sites, Teotihuacan and Tenochtitlan in Mesoamerica, and many more.
-Comparative-religion scholarship explains the recurrence through shared human cognition,
-cultural diffusion, and independent elaboration of common concerns, and is right to
-caution against reading one event behind every version. The framework does not reject that
-account; it adds, as interpretation, that the recurrence may also preserve cultural memory
-of real sites of Elohim presence, of which the New Jerusalem would be the Aquarian-age
-recovery. That further reading is `speculative`, offered transparently as such.
+The **New Jerusalem** is the restored, transformed or heavenly city that Jewish and Christian writings expect at the end of the present age.
+The hope took shape after the Babylonians destroyed Jerusalem in 587 or 586 BCE, and its first great witness is the plan of temple, land and city that closes the book of {% <wiki slug="ezekiel"> %}Ezekiel{% </wiki> %} ({% <libref book="ezekiel" chapter={48} verse={35}> %}Ezekiel 40–48{% </libref> %}).{{ <cite id="ezekiel" text="[2]" title="Ezekiel 40–48" /> }}
 
-## Critical perspectives
+The name itself comes from the Book of Revelation, written about 95 CE (the date is disputed), where “the holy city, new Jerusalem” comes down out of heaven, a jeweled cube with twelve gates and no temple ({% <libref book="revelation" chapter={21} verse={2}> %}Revelation 21:2{% </libref> %}).{{ <cite id="revelation" text="[1]" title="Revelation 21" /> }}
+Christians have understood the city as a place on a renewed Earth, as the Church, or as an image of the redeemed.{{ <cite id="12" text="[12]" title="Paterson, City Motif, pp. 77–79" /> }}
+From the second century to the present, movements have also claimed to know its site, and some have tried to build it.
 
-The framework's reading is not the scholarly one, and the entry marks the difference
-plainly. Academic study of Revelation — Bauckham, Beale, Koester, Aune — reads chapter 21
-as first-century apocalyptic literature written into the pressures of Roman imperial rule.
-Its descending city is understood as a symbol: of the Church, of the redeemed community,
-or of a literal future act of God, but in every case a theological image rather than the
-description of a building to be constructed. Mainstream Judaism, for its part, does not
-accept the identification of a Raëlian Embassy with Ezekiel's Third Temple, which it holds
-to belong to the messianic age rather than to a diplomatic residence in an unnamed
-country.
+## Name
 
-The corpus does not dispute that these are the consensus positions. {% <claim type="framework" id="woh-claim-0016"> %}It presents the
-immanent, physical reading — the descending city as the Embassy, the Elohim's return as
-the event Revelation 21 preserves — as the framework's own: a claim explicit in the
-Raëlian canon and foreign to the scholarship.{% </claim> %} The two readings are left standing beside
-each other. The corpus's reading does not require dismissing the mainstream symbolic or
-eschatological interpretation; it adds a reading the mainstream does not make, and is
-honest that the addition rests on the canon rather than on academic agreement.
+The Hebrew Bible does not contain the phrase “new Jerusalem”.
+It speaks of new names for the city, such as Ezekiel's *YHWH shammah*, “Jehovah is there” ({% <libref book="ezekiel" chapter={48} verse={35}> %}Ezekiel 48:35{% </libref> %}).{{ <cite id="ezekiel" text="[2]" title="Ezekiel 48:35" /> }}
+The Greek phrase occurs twice, in {% <libref book="revelation" chapter={3} verse={12}> %}Revelation 3:12{% </libref> %} and 21:2.
+Paul, in the 50s CE, writes of “the Jerusalem that is above” ({% <libref book="galatians" chapter={4} verse={26}> %}Galatians 4:26{% </libref> %}), and the Letter to the Hebrews, later in the century, of “the heavenly Jerusalem” ({% <libref book="hebrews" chapter={12} verse={22}> %}Hebrews 12:22{% </libref> %}).{{ <cite id="10" text="[10]" title="Galatians 4:26; Hebrews 12:22" /> }}
+Paul sets it against “the Jerusalem that now is”, and Hebrews against the mountain where the law was given; in Revelation the city belongs to “a new heaven and a new earth”.
 
-## See also
+## Hebrew Bible
 
-- [Wheel of Heaven](../wheel-of-heaven/)
-- [Embassy](../embassy/)
-- [Third Temple](../third-temple/)
-- [Apocalypse](../apocalypse/)
-- [Golden Age](../golden-age/)
-- [Cosmic Chain](../cosmic-chain/)
-- [Age of Aquarius](../../timeline/age-of-aquarius/)
-- [Age of Pisces](../../timeline/age-of-pisces/)
-- [Book of Revelation](../book-of-revelation/)
-- [Hebrew Bible](../hebrew-bible/)
-- [Yahweh](../yahweh/)
-- [Elohim](../elohim/)
-- [Raël](../rael/)
-- [Raëlism](../raelism/)
-- [Message from the Designers](../message-from-the-designers/)
-- [Jesus](../jesus/)
-- [Moses](../moses/)
-- [Ezekiel](../ezekiel/)
-- [Eden](../eden/)
+Ezekiel's vision is dated to 573 BCE.
+A guide with a measuring reed shows the prophet a temple “upon a very high mountain”, and at the end a square city, 4,500 reeds on each side, with twelve gates named after the tribes of Israel ({% <libref book="ezekiel" chapter={48} verse={30}> %}48:30–35{% </libref> %}).
+The temple stands apart from the city, in the priests' portion of the land, and a river runs from its threshold to the Dead Sea ({% <libref book="ezekiel" chapter={47} verse={1}> %}47:1–12{% </libref> %}).{{ <cite id="ezekiel" text="[2]" title="Ezekiel 40:2; 47:1–12; 48:30–35" /> }}
 
-## References
+The later chapters of Isaiah, usually dated to the sixth and fifth centuries BCE, describe the city's future in richer colors:
 
-### Principal Raëlian source
+> “I will set your stones in antimony, and lay your foundations with sapphires.
+> And I will make your pinnacles of rubies, and your gates of carbuncles, and all your border of precious stones.” ({% <libref book="isaiah-woh" chapter={54} verse={11}> %}Isaiah 54:11–12{% </libref> %})
 
-Vorilhon, Claude (Raël). *Le Livre qui dit la vérité*. 1974.
+In {% <libref book="isaiah" chapter={60} verse={11}> %}Isaiah 60{% </libref> %} the nations bring their wealth through gates that “shall not be shut day nor night”.
+{% <libref book="isaiah-woh" chapter={65} verse={17}> %}Isaiah 65:17–18{% </libref> %} sets the city within a new creation: “I am creating new skies and a new earth”, and “I am creating Jerusalem as a rejoicing”.{{ <cite id="3" text="[3]" title="Isaiah 54, 60 and 65" /> }}
 
-Vorilhon, Claude (Raël). *Les Extra-Terrestres m'ont emmené sur leur planète*. 1975. The principal source articulation in "To the People of Israel" section.
+Zechariah, who preached about 520 BCE while the Temple was being rebuilt, sees a man going out to measure Jerusalem and hears that it “shall be inhabited as villages without walls”, since God will be “a wall of fire round about”.
+The last chapter of his book, generally held to be later, has living waters flow from the city and all nations come up to it each year.{{ <cite id="4" text="[4]" title="Zechariah 2:1–5; 14:8–16" /> }}
 
-Vorilhon, Claude (Raël). *Accueillir les Extra-Terrestres*. 1979.
+## Second Temple Judaism
 
-Vorilhon, Claude (Raël). *Message from the Designers*. Tagman Press, 2005. The consolidated English-language edition; contains the December 13, 1997 relocation-authorization message.
+A temple was rebuilt around 515 BCE, but the greater promises stayed open.
+In Tobit, a Jewish tale probably of the early second century BCE, of which copies were found at Qumran, the aged hero foretells in a prayer that “Jerusalem will be built with sapphires, emeralds, and precious stones”.{{ <cite id="5" text="[5]" title="Tobit 13:16" /> }}
+The *Animal Apocalypse* of 1 Enoch (second century BCE) is an allegory in which Jerusalem is a house and its temple a tower on it.
+At the end God folds up the “old house” and brings “a new house greater and loftier than that first”, and no tower is mentioned ({% <libref book="book-of-enoch" chapter={90} verse={28}> %}1 Enoch 90:28–29{% </libref> %}).{{ <cite id="book-of-enoch" text="[9]" title="1 Enoch 90:28–29" /> }}
 
-### Hebrew Bible and New Testament prefiguration sources
+### The Aramaic New Jerusalem text
 
-The Hebrew Bible. Ezekiel 47:1-12; Isaiah 2:2-4; Isaiah 60:1-3; Zechariah 14:8-9. Various translations and editions.
+The fullest description before Revelation is an Aramaic work found at Qumran and called *New Jerusalem* by its editors.
+Daniel Machiela, a scholar of the Aramaic scrolls, lists seven copies from five caves (1Q32, 2Q24, 4Q554, 4Q554a, 4Q555, 5Q15 and 11Q18), written between about 100 BCE and 25 CE; for 1Q32 and 4Q555 the identification is less certain.
+A seer is led through a vast city and its temple by an angelic figure who measures as they go.
+The units are the cubit, the rod of seven cubits and, for the larger features such as the wall, a stade of sixty rods.
+The fragments cover the twelve gates, named after the sons of Jacob, then the blocks of houses with their entries, stairs and pillars; the copies from Caves 2 and 11 describe priests, vestments and sacrifices.
+One fragment mentions Babylon, the *Kittim*, Edom, Moab and Ammon, which gives the text an end-time setting.
+The seer's name is lost.
+Eibert Tigchelaar, who has edited the scrolls, argues for Jacob, while others have proposed Ezekiel or Moses, and Machiela leaves open whether the city is seen in heaven or on Earth.{{ <cite id="6" text="[6]" title="Machiela, Handbook of the Aramaic Scrolls, on 4Q554 and the other copies" /> }}
 
-The New Testament. Acts 15:13-18; Revelation 21:1-22:5; Hebrews 12:22. Various translations and editions.
+### After 70 CE
 
-### Mainstream Christian eschatological scholarship
+The Romans burned the Second Temple in 70 CE, and two Jewish {% <wiki slug="apocalypse"> %}apocalypses{% </wiki> %} written around 100 CE answer with a city that God keeps ready.
+In 2 Baruch, God says that the building in Jerusalem “is not that which is revealed with Me”: the true city was prepared with Paradise, shown to Adam, Abraham and Moses, and is kept with God.{{ <cite id="8" text="[8]" title="2 Baruch 4:2–6" /> }}
+In 4 Ezra a mourning woman turns into a city before the seer's eyes, “For in the place wherein the Highest beginneth to shew his city, there can no man's building be able to stand”, and Zion “shall be shewed to all men, being prepared and builded”.{{ <cite id="7" text="[7]" title="4 Ezra 10:54; 13:36" /> }}
 
-Bauckham, Richard. *The Theology of the Book of Revelation*. Cambridge University Press, 1993.
+The rabbis kept both cities.
+In the Babylonian Talmud (about 500–600 CE) Rabbi Johanan, a teacher of the third century, has God say, “I will not enter the heavenly Jerusalem until I can enter the earthly Jerusalem”; he also describes gates cut from gems thirty cubits square.{{ <cite id="11" text="[11]" title="Ta'anit 5a; Bava Batra 75a–b" /> }}
 
-Beale, G. K. *The Book of Revelation: A Commentary on the Greek Text*. Eerdmans, 1999.
+## Revelation
 
-Koester, Craig R. *Revelation: A New Translation with Introduction and Commentary*. Yale University Press, 2014.
+In the last vision of Revelation the city appears after the old heaven and Earth have passed away.
+An angel calls it “the bride, the wife of the Lamb” and measures it with a golden reed:
 
-Aune, David E. *Revelation*. 3 vols. Word Biblical Commentary, 1997-1998.
+> “And the city lieth foursquare, and the length thereof is as great as the breadth: and he measured the city with the reed, twelve thousand furlongs: the length and the breadth and the height thereof are equal.
+> And he measured the wall thereof, a hundred and forty and four cubits, \[according to\] the measure of a man, that is, of an angel.” ({% <libref book="revelation" chapter={21} verse={16}> %}Revelation 21:16–17{% </libref> %})
 
-McGinn, Bernard. *Visions of the End: Apocalyptic Traditions in the Middle Ages*. Columbia University Press, 1979; revised 1998.
+The “furlong” is the Greek *stadion*, so that each side comes to some 1,400 miles or more (about 2,200 kilometers).{{ <cite id="12" text="[12]" title="Paterson, City Motif, p. 106" /> }}
+The gates carry the names of the twelve tribes and the foundations those of the twelve apostles; the materials are jasper, pearl and “pure gold, like unto pure glass”.
+A river of life and the tree of life return from Eden ({% <libref book="revelation" chapter={22} verse={1}> %}22:1–2{% </libref> %}).{{ <cite id="revelation" text="[1]" title="Revelation 21:9–22:5" /> }}
 
-### Jewish Third Temple movement
+Much of this is drawn from Ezekiel, Isaiah and Zechariah: the high mountain, the reed, the named gates, the jewels, the open gates, the river.
+The great change is in one verse:
 
-The Temple Institute. <https://www.templeinstitute.org/>.
+> “And I saw no temple therein: for the Lord God the Almighty, and the Lamb, are the temple thereof.” ({% <libref book="revelation" chapter={21} verse={22}> %}Revelation 21:22{% </libref> %})
 
-Inbari, Motti. *Jewish Fundamentalism and the Temple Mount: Who Will Build the Third Temple?* SUNY Press, 2009.
+The cube explains the omission.
+In Solomon's Temple the innermost room, where God was present, measured twenty cubits in length, breadth and height ({% <libref book="1-kings" chapter={6} verse={20}> %}1 Kings 6:20{% </libref> %}), so that the whole city has become the holy of holies.{{ <cite id="12" text="[12]" title="Paterson, City Motif, pp. 92–93" /> }}
+Commentators also compare the square plan of Babylon in the Greek historian Herodotus (fifth century BCE), since Revelation sets its bride against the harlot Babylon; some picture the city as a stepped pyramid.{{ <cite id="12" text="[12]" title="Paterson, City Motif, pp. 92–93" /> }}
 
-### Mormon New Jerusalem doctrine
+A jeweled world of bliss was described in Buddhism at about the same time.
+The shorter *Sukhāvatīvyūha*, a Sanskrit scripture that one specialist places in the first century CE, gives the Pure Land of the Buddha Amitābha terraces and pools of “gold, silver, beryl, and crystal”.
+Believers are reborn there after death; it has no earthly city behind it and does not descend.{{ <cite id="33" text="[33]" title="The Display of the Pure Land of Sukhāvatī 1.3" /> }}
 
-Smith, Joseph. *Doctrine and Covenants*. The Church of Jesus Christ of Latter-day Saints, 1835. (Section 57, July 20, 1831 revelation.)
+## Interpretation
 
-Bushman, Richard L. *Joseph Smith: Rough Stone Rolling*. Knopf, 2005.
+### Early Christianity
 
-### Hebrew Bible and Second Temple historical scholarship
+Many early Christians expected the city on Earth.
+Irenaeus, bishop of Lyons (about 180 CE), placed in the thousand-year kingdom of Christ a “Jerusalem rebuilt after the pattern of the Jerusalem above”, with the heavenly city to descend afterward on the new Earth, and he insisted that “nothing is capable of being allegorized”.{{ <cite id="13" text="[13]" title="Irenaeus, Against Heresies 5.35" /> }}
+Tertullian of Carthage (early third century) wrote of a thousand years “in the divinely-built city of Jerusalem, let down from heaven”, and reported that a city had lately been seen in the sky over Judaea on forty mornings.{{ <cite id="14" text="[14]" title="Tertullian, Against Marcion 3.24" /> }}
 
-Vermes, Geza. *The Dead Sea Scrolls in English*. Penguin, revised ed., 2004.
+He was close to the Montanists, a prophetic movement that began in Phrygia (in modern Turkey) in the later second century.
+Their opponent Apollonius says that Montanus gave the name Jerusalem to two small towns, Pepuza and Tymion.{{ <cite id="15" text="[15]" title="Eusebius, Church History 5.18.2" /> }}
+An oracle of the prophetess Priscilla or Quintilla, preserved by the fourth-century bishop Epiphanius, declared of Pepuza that “here Jerusalem above comes down”.{{ <cite id="16" text="[16]" title="Chapman, Montanists" /> }}
 
-García Martínez, Florentino. *The Dead Sea Scrolls Translated*. Brill, 2nd ed., 1996.
+Augustine of Hippo turned the Latin West from this view in *The City of God* (413–426).
+For him the city has been coming down “from its commencement, since its citizens during the course of this world grow by the grace of God”, while its glory without tears belongs after the last judgment.{{ <cite id="city-of-god" text="[17]" title="Augustine, City of God 20.17" /> }}
 
-Schiffman, Lawrence H. *Reclaiming the Dead Sea Scrolls*. Jewish Publication Society, 1994.
+### Modern scholarship
 
-Murphy-O'Connor, Jerome. *The Holy Land: An Oxford Archaeological Guide*. Oxford University Press, 5th ed., 2008.
+The main question is whether John describes a place or a people, for his city is also a bride.
+Robert Gundry, a New Testament scholar, argued in 1987 that John “is not describing the eternal dwelling place of the saints; he is describing them, and them alone”, and G. K. Beale holds that to look for a literal future city “is to miss its fundamental symbolic nature”.
+T. D. Alexander and Buist Fanning answer that John means a real city on a renewed Earth, even if its dimensions are symbolic.
+On the numbers another commentator, G. B. Caird, remarked that they “show how much John cared for symbolism and how little he cared for mathematics”: all are built on twelve, the number of the tribes and the apostles.{{ <cite id="12" text="[12]" title="Paterson, City Motif, pp. 77–79, 105–107" /> }}
 
-### Islamic Al-Quds content
+## Liturgy and arts
 
-Grabar, Oleg. *The Shape of the Holy: Early Islamic Jerusalem*. Princeton University Press, 1996.
+Christian worship treats the city as already near.
+The Second Vatican Council (1963) calls the liturgy “a foretaste of that heavenly liturgy which is celebrated in the holy city of Jerusalem toward which we journey as pilgrims”.{{ <cite id="18" text="[18]" title="Sacrosanctum Concilium 8" /> }}
+Orthodox Christians sing at Easter, “Shine! Shine! O New Jerusalem! The glory of the Lord has shone upon you!”{{ <cite id="19" text="[19]" title="Hopko, Easter Sunday: The Holy Pascha" /> }}
+The hymn “Jerusalem the Golden” comes from a satire by the monk Bernard of Cluny, written about 1140.{{ <cite id="20" text="[20]" title="Shahan, Bernard of Cluny" /> }}
+In William Blake's poem of about 1808 the city is a task: “Till we have built Jerusalem / In England's green and pleasant land.”{{ <cite id="21" text="[21]" title="Blake, Jerusalem" /> }}
 
-Elad, Amikam. *Medieval Jerusalem and Islamic Worship*. Brill, 2nd ed., 1999.
+## Movements
 
-### Cross-cultural sacred-city traditions
+In February 1534 radical Anabaptists took control of Münster in Westphalia and declared it the New Jerusalem.
+Under John of Leiden, who was made king, goods were held in common and polygamy was introduced; the bishop's army retook the city in June 1535.{{ <cite id="22" text="[22]" title="Weber, Anabaptists" /> }}
+In New England the judge Samuel Sewall argued in 1697 for America's place in the coming kingdom, against colleagues who looked to Europe and the Holy Land.{{ <cite id="23" text="[23]" title="Sewall, Phaenomena, editor's abstract" /> }}
+Followers of the Swedish visionary Emanuel Swedenborg, who had founded no church himself, organized the New Jerusalem Church, or New Church, in London in 1787.{{ <cite id="24" text="[24]" title="New Jerusalem Church, Encyclopaedia Britannica" /> }}
 
-Eck, Diana L. *Banaras: City of Light*. Knopf, 1982.
+The tenth Article of Faith of the Latter-day Saints says that “Zion (the New Jerusalem) will be built upon the American continent”.
+A revelation of {% <wiki slug="joseph-smith"> %}Joseph Smith{% </wiki> %} in July 1831 named Independence, Missouri, as its “center place”.{{ <cite id="doctrine-and-covenants" text="[25]" title="Doctrine and Covenants 57:1–3; 84:2–4; Articles of Faith 1:10" /> }}
+Other residents drove the Saints from the county in 1833; the church still looks to the promise, and also teaches that Zion is a people “pure in heart”, wherever they live.{{ <cite id="26" text="[26]" title="Zion/New Jerusalem, Church History Topics" /> }}
 
-Eliade, Mircea. *The Sacred and the Profane: The Nature of Religion*. Harcourt, 1959.
+In the Belgian Congo, the village of Nkamba became known as the New Jerusalem after the healing ministry that Simon Kimbangu began there in 1921.{{ <cite id="27" text="[27]" title="Kimbangu, Dictionary of African Christian Biography" /> }}
+The Zion Christian Church of South Africa founded a holy city of its own, Zion City Moria, on land bought in 1942, and up to a million members visit it each year.{{ <cite id="28" text="[28]" title="Kroesbergen-Kamps, Zion Christian Church" /> }}
+The Bahá'í teacher ʻAbdu'l-Bahá explained that the New Jerusalem “is not a city of stone and lime, of brick and mortar, but is rather the religion of God”, renewed in each age.{{ <cite id="29" text="[29]" title="Some Answered Questions, chapter 13" /> }}
+The South Korean movement Shincheonji, founded by Lee Man-hee in 1984, takes its name, “New Heaven and New Earth”, from the same chapter of Revelation.{{ <cite id="30" text="[30]" title="Introvigne, Shincheonji" /> }}
 
-Eliade, Mircea. *Patterns in Comparative Religion*. Sheed & Ward, 1958.
+## In Wheel of Heaven
 
-Smith, Jonathan Z. *To Take Place: Toward Theory in Ritual*. University of Chicago Press, 1987.
+The Raëlian books use the name in two senses, both in passages presented as the words of {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %}, leader of the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}, the people from another planet who in these books made life on Earth.
 
-### Web resources
+In the second book it stands for the {% <wiki slug="embassy"> %}embassy{% </wiki> %}, the residence in which they wish to be received.
+{% <claim type="framework" id="woh-claim-0016"> %}Israel is asked for land “situated near Jerusalem” for this house{% </claim> %}: “The times have come, people of Israel, to build the new Jerusalem as it was foreseen”; if Israel refuses, the house is to stand in another country ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={122}> %}*Extraterrestrials Took Me to Their Planet* 2:122–125{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[31]" title="Extraterrestrials Took Me to Their Planet 2:122–128" /> }}
 
-"New Jerusalem." *Wikipedia*. <https://en.wikipedia.org/wiki/New_Jerusalem>.
+The third book explains Revelation 21 as a journey: John saw a city on “the planet of the Eternals”, where those saved from a final catastrophe are to wait, and it seemed to be “coming down out of Heaven” because he looked from an approaching spacecraft ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={222}> %}*Let's Welcome the Extraterrestrials* 2:222–228{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[32]" title="Let's Welcome the Extraterrestrials 2:220–228" /> }}
 
-"Third Temple." *Wikipedia*. <https://en.wikipedia.org/wiki/Third_Temple>.
-
-"New Jerusalem (Christian concept)." *Britannica*. <https://www.britannica.com/topic/New-Jerusalem>.
-
-"New Jerusalem Dead Sea Scroll." *Wikipedia*. <https://en.wikipedia.org/wiki/New_Jerusalem_Dead_Sea_Scroll>.
-
-"Jerusalem in Islam." *Wikipedia*. <https://en.wikipedia.org/wiki/Jerusalem_in_Islam>.
+Wheel of Heaven follows both, and itself connects the “tabernacle of God” that is “with men” in {% <libref book="revelation" chapter={21} verse={3}> %}Revelation 21:3{% </libref> %} with the embassy, as a place where someone comes to stay.
+In Revelation the city is God's work alone; in this reading the house is for people to build.
