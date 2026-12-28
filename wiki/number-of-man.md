@@ -1,400 +1,241 @@
 +++
 title = "Number of Man"
 slug = "number-of-man"
-description = "The Number of Man is, in the Wheel of Heaven framework, the value 666 (Greek χξϛ) of Revelation 13:18 — read, following Vorilhon's *Let Us Welcome the Extra-Terrestrials* (1979), not as a coded name but as the number of human generations from the creation of the first finalized humans in the Elohim's laboratories to the 1945 nuclear threshold. At about twenty years per generation, 666 generations span roughly 13,320 years, placing that creation near the Virgo–Leo precessional boundary, c. 11,375 BCE — the anchor of the corpus's chronology. The reading stands apart from the mainstream scholarly consensus, which decodes 666 (or the 616 variant) as the gematria of Nero Caesar."
+description = "The number of man is 666, the number of the beast in Revelation 13:18, or 616 in two manuscripts. The text, the Nero solution, other readings and later uses."
 template = "wiki-page.html"
 toc = true
 
 [extra]
 category = "Symbolism & Motifs"
-editorial_pass = "2026-07"
+editorial_pass = "2026-12"
 entry_type = "concept"
-claim_type = "framework"
+claim_type = "direct"
 core_claim_ids = ["woh-claim-0050"]
 core_versions = { woh-claim-0050 = "0.1.0" }
-alternative_names = ["666", "Six Hundred Sixty-Six", "the Number of the Beast", "the Number of Man (proper-noun framework concept)", "χξϛ (Greek isopsephic representation)"]
-timeline = ["multi-age"]
+summary = "The number of man, better known as the number of the beast, is the number 666 in Revelation 13:18. Two early Greek manuscripts have 616 instead. Most historians explain both as the sum of the letters of “Nero Caesar” in Hebrew, and many other solutions have been proposed since the second century."
+alternative_names = ["Number of the beast", "666", "616"]
+timeline = ["leo", "aquarius"]
 see_also = [
-    { title = "Apocalypse", path = "wiki/apocalypse", description = "The Revelation 13:18 setting and the 1945 nuclear threshold marking the 666th generation." },
-    { title = "Genesis", path = "wiki/genesis", description = "The Eden-laboratory creation event the generation-count dates to 11,375 BCE." },
-    { title = "World Age", path = "wiki/world-age", description = "The precessional ages across which the 13,320-year span runs to the Virgo-Leo boundary." },
-    { title = "Golden Age", path = "wiki/golden-age", description = "The Aquarian culmination the creation-to-Apocalypse trajectory arrives at after half the cycle." },
-    { title = "Wheel of Heaven", path = "wiki/wheel-of-heaven", description = "The framework whose precessional chronology the 666 calculation helps anchor." },
-    { title = "Raël", path = "wiki/rael", description = "The source of the generation-count interpretation in Let Us Welcome the Extra-Terrestrials." },
-    { title = "The Mill That Grinds the Ages", path = "articles/the-mill-that-grinds-the-ages", description = "The broader precessional number-family (72, 2,160, 25,920, 432,000) this generation-count sits beside — and the round-numbers caution that travels with it." },
+    { title = "Apocalypse", path = "/wiki/apocalypse/", description = "The kind of writing to which the Book of Revelation belongs." },
+    { title = "Kabbalah", path = "/wiki/kabbalah/", description = "The Jewish mystical tradition in which letter numbers were widely used." },
+    { title = "Hebrew", path = "/wiki/hebrew/", description = "The language and alphabet used in the Nero solution." },
+    { title = "Satan", path = "/wiki/satan/", description = "The dragon of Revelation, who gives the beast its power." },
+    { title = "World Age", path = "/wiki/world-age/", description = "Schemes that divide history into periods." },
+    { title = "Raël", path = "/wiki/rael/", description = "The author of the book that reads 666 as a count of generations." },
+    { title = "Age of Leo", path = "/timeline/age-of-leo/", description = "The timeline chapter that discusses the count of 666 generations." },
+]
+references = [
+    { id = "revelation", locator = "Revelation 1:4–11; 13:1–18; 17:9–11; 21:17", note = "American Standard Version." },
+    { title = "Numerals in Early Greek New Testament Manuscripts: Text-Critical, Scribal and Theological Studies (PhD thesis, University of Edinburgh)", author = "Zachary John Cole", date = "2016", locator = "§§ 2, 3.2.7 and 7.6", url = "https://era.ed.ac.uk/handle/1842/21711", note = "Read directly. The author examined Papyrus 115 in person." },
+    { title = "New Testament Virtual Manuscript Room, transcriptions of Revelation 13:18 in Papyrus 47, Papyrus 115 and codices 01, 02 and 04", author = "Institute for New Testament Textual Research, University of Münster", url = "https://ntvmr.uni-muenster.de/", note = "Read directly in the online transcriptions." },
+    { title = "Against Heresies, Book 5, chapters 28–30, translated by Alexander Roberts and William Rambaut", author = "Irenaeus of Lyon", date = "c. 180 CE", locator = "5.29.2; 5.30.1–4", url = "https://www.newadvent.org/fathers/0103530.htm", note = "Read directly." },
+    { title = "A New Oxyrhynchus Papyrus of Revelation: P115 (P. Oxy. 4499), New Testament Studies 46, 159–174", author = "David C. Parker", date = "2000", url = "https://doi.org/10.1017/S0028688500000102", note = "Read in the publisher's abstract." },
+    { title = "Accounting for 616, Journal of Biblical Text Research 55, 197–217", author = "Jonathon Lookadoo", date = "2024", url = "https://doi.org/10.28977/jbtr.2024.10.55.197", note = "Read directly. Used also for Birdsall, Koester and the Liber genealogus." },
+    { title = "Publication of four new volumes of “Editio Critica Maior”", author = "University of Münster", date = "2024", url = "https://www.uni-muenster.de/news/view.php?cmdid=14213", note = "Read directly. News release of 7 August 2024." },
+    { title = "Leonides of Alexandria's Isopsephic Epigrams, in Poetry and Number in Graeco-Roman Antiquity", author = "Max Leventhal", date = "2022", locator = "pp. 73–75", url = "https://doi.org/10.1017/9781009127295.003", note = "Read directly in the open-access edition." },
+    { title = "Light from the Ancient East, translated by Lionel R. M. Strachan", author = "Adolf Deissmann", date = "1910", locator = "pp. 275–277", url = "https://archive.org/details/lightfromancie00deis", note = "Read directly in the scanned text." },
+    { title = "The Lives of the Twelve Caesars: Nero, translated by J. C. Rolfe", author = "Suetonius", date = "c. 120 CE", locator = "39.2; 57.1", url = "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Nero*.html", note = "Read directly in the online text." },
+    { title = "Epistle of Barnabas, translated by Alexander Roberts and James Donaldson", author = "Anonymous", locator = "chapter 9", url = "https://www.newadvent.org/fathers/0124.htm", note = "Read directly." },
+    { title = "Gematria, Encyclopaedia Judaica, 2nd edition", author = "David Derovan, Gershom Scholem and Moshe Idel", date = "2007", url = "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/gematria", note = "Read directly." },
+    { title = "A Critical and Exegetical Commentary on the Revelation of St. John, vol. 1", author = "R. H. Charles", date = "1920", locator = "pp. 364–368", url = "https://archive.org/details/acriticalandexeg01charuoft", note = "Read directly in the scanned text." },
+    { title = "Murabbaʿat Scrolls, Encyclopaedia Judaica, 2nd edition", date = "2007", url = "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/murabbaat-scrolls", note = "Read directly." },
+    { title = "Monks, Manuscripts, Muhammad, and Digital Editions of the New Testament, in From Scrolls to Scrolling (De Gruyter)", author = "Garrick V. Allen", date = "2020", locator = "pp. 181–212", url = "https://doi.org/10.1515/9783110634440-009", note = "Read directly in the accepted manuscript. A study of marginal notes on Revelation 13:18." },
+    { title = "The Number of the Beast in Revelation 13 in Light of Papyri, Graffiti, and Inscriptions, Journal of Early Christian History 6(3), 1–21", author = "Craig R. Koester", date = "2016", url = "https://digitalcommons.luthersem.edu/faculty_articles/15", note = "Read in the abstract." },
+    { title = "Ancient Voices on the Social Context of an Apocalyptic Riddle, Journal of Biblical and Ancient Studies 1(2), 108–134", author = "Jonathon Lookadoo", date = "2025", url = "https://www.accesson.kr/jbas/assets/pdf/58108/journal-1-2-108.pdf", note = "Read directly. Used also for Hippolytus and the modern proposals." },
+    { title = "Solomon and 666 (Revelation 13.18), New Testament Studies 66, 299–312", author = "Keith Bodner and Brent A. Strawn", date = "2020", url = "https://www.cambridge.org/core/journals/new-testament-studies/article/abs/solomon-and-666-revelation-1318/A6CEF70BFD261E6980C36E75B5001C3D", note = "Read in the publisher's abstract." },
+    { id = "1-kings", locator = "1 Kings 10:14" },
+    { title = "Michael Stifel, MacTutor History of Mathematics", author = "J. J. O'Connor and E. F. Robertson", url = "https://mathshistory.st-andrews.ac.uk/Biographies/Stifel/", note = "Read directly." },
+    { title = "The Prophetic Faith of Our Fathers, vol. 2", author = "LeRoy Edwin Froom", date = "1948", locator = "pp. 605–608", url = "https://m.egwwritings.org/en/book/1579.3871", note = "Read directly. By an Adventist historian; used for Helwig's book of 1612." },
+    { title = "War and Peace, translated by Louise and Aylmer Maude", author = "Leo Tolstoy", date = "1869", locator = "Book 9, chapter 19", url = "https://www.gutenberg.org/ebooks/2600", note = "Read directly." },
+    { title = "Crowley, Aleister (1875–1947), Occultist", author = "Bradford Verter", url = "https://www.encyclopedia.com/religion/legal-and-political-magazines/crowley-aleister-1875-1947-occultist", note = "Read directly." },
+    { title = "50 Years Ago, The Omen Brought the Devil Home, Inverse", author = "Katie Rife", date = "2026", url = "https://www.inverse.com/entertainment/the-omen-50-year-anniversary", note = "Read directly." },
+    { title = "Iron Maiden's The Number of the Beast: the story behind the song and its meaning, Louder", author = "Rich Hobson", url = "https://www.loudersound.com/bands-artists/iron-maiden-story-behind-the-song-number-of-the-beast", note = "Read directly." },
+    { title = "Reagan, Ronald and Nancy, House, Bel Air, Pacific Coast Architecture Database", author = "Alan Michelson, University of Washington", url = "https://pcad.lib.washington.edu/building/6261/", note = "Read directly." },
+    { title = "Say goodbye to U.S. 666, the Devil's Highway", author = "Indianz.com", date = "2003", url = "https://www.indianz.com/News/archives/000465.asp", note = "Read directly." },
+    { title = "Russian Church Reassures Members Who Fear Codes Signify “The Beast”", author = "Christianity Today", date = "2001", url = "https://www.christianitytoday.com/ct/2001/marchweb-only/3-5-55.0.html", note = "Read directly." },
+    { title = "Radical Orthodox Anti-Globalism in 1999–2002", author = "Alexander Verkhovsky, SOVA Center", date = "2003", url = "https://www.sova-center.ru/en/religion/publications/2003/04/d357", note = "Read directly." },
+    { id = "lets-welcome-the-extraterrestrials", locator = "2:205–210", note = "Chapter 2, words attributed to Yahweh." },
+    { title = "Beast Number, MathWorld", author = "Eric W. Weisstein", url = "https://mathworld.wolfram.com/BeastNumber.html", note = "Read directly." },
+    { title = "Three Books of Occult Philosophy, Book 2, chapter 22, edited by Joseph H. Peterson", author = "Heinrich Cornelius Agrippa", date = "1533", url = "http://www.esotericarchives.com/agrippa/agripp2b.htm", note = "Read directly in the online edition of the English translation." },
+    { title = "Interpretation of the Number 666 in the Apocalypse (13:18) and the Various Reading 616, translated by Henry Boynton Smith, Bibliotheca Sacra 1, 84–86", author = "Ferdinand Benary", date = "1844", url = "https://www.gospelstudies.org.uk/biblicalstudies/pdf/bsac/1844_84-86_smith.pdf", note = "Read directly. The German original appeared in 1836." },
+    { title = "A History of Mathematics", author = "Florian Cajori", date = "1893", locator = "p. 155", url = "https://en.wikisource.org/wiki/Page:A_History_of_Mathematics_(1893).djvu/174", note = "Read directly." },
+    { title = "Homo sapiens, Human Origins Program", author = "Smithsonian National Museum of Natural History", url = "https://humanorigins.si.edu/evidence/human-fossils/species/homo-sapiens", note = "Read directly." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Number-symbolic concept; the 666 of Revelation 13:18 read as the number of human generations from creation to the nuclear-acquisition threshold"],
-    ["value", "666 (Indo-Arabic numeral); χξϛ (Greek isopsephic representation: chi 600 + xi 60 + stigma 6); שש מאות ששים ושש (Hebrew)"],
-    ["principal_source", "Revelation 13:18 (the source text); *Let Us Welcome the Extra-Terrestrials* (Vorilhon, 1979) and *Message from the Designers* (2005) — the principal corpus interpretation; *timeline.epub* — the finalized-humans refinement"],
-    ["core_articulation", "666 = number of human generations from the original Eden-laboratory creation through the 1945 nuclear-acquisition threshold; the canon (LWTE-2:208–209) puts the first humans 'some 13,000 years ago' and computes 666 × 20 = 13,320 years; the date 11,375 BCE (1945 − 13,320) and its placement near the Virgo–Leo boundary are the corpus's own arithmetic, not the canon's"],
-    ["mathematical_features", "Triangular number (T₃₆ = 666); sum of the squares of the first seven primes (2² + 3² + 5² + 7² + 11² + 13² + 17² = 666); harshad number (divisible by its digit-sum)"],
-    ["precessional_calculation", "13,320 years ÷ 2,160 years per Great Month = 6.166 Great Months; close to half a Great Year (12,960 years, six Great Months exactly), a 360-year excess; creation-to-Apocalypse trajectory across roughly half the precessional cycle"],
-    ["distinguished_from", "the mainstream Nero Caesar gematria reading (Irenaeus and the subsequent scholarly tradition); the 616 textual variant (Papyrus 115); Reformation-era papacy-as-beast readings; contemporary-political-figure identifications; conspiracy-theoretic Mark-of-the-Beast readings"],
-    ["parallel_traditions", "Hebrew gematria; Greek isopsephy; Sanskrit, Chinese, and Mesoamerican numerical-symbolic traditions"],
-    ["status_in_framework", "Foundational chronological-mathematical anchor for the corpus's 11,375 BCE creation date and its precessional chronology"],
-    ["principal_corpus_treatment", "*Let Us Welcome the Extra-Terrestrials* (Vorilhon, 1979), 'The Apocalypse of the Final Nuclear Cataclysm' section; *Message from the Designers* (2005); *timeline.epub* — the finalized-humans refinement"],
+    ["source", "Revelation 13:18, c. 95 CE"],
+    ["value", "666; 616 in Papyrus 115 and the Codex Ephraemi"],
+    ["greek", "ἑξακόσιοι ἑξήκοντα ἕξ, or in letters χξϛ"],
+    ["also_called", "Number of the beast"],
+    ["usual_explanation", "“Nero Caesar” in Hebrew letters"],
+    ["ancient_solutions", "Teitan, Lateinos, Euanthas (Irenaeus, c. 180 CE)"],
+    ["method", "Isopsephy (Greek) or gematria (Hebrew)"],
 ]
 +++
 
-**The Number of Man** is the value **666** — written in the Greek of Revelation
-13:18 as χξϛ — that the seer calls "the number of the beast." In the Wheel of
-Heaven framework, following Claude Vorilhon (Raël)'s reading in *Let Us Welcome
-the Extra-Terrestrials* (1979), {% <claim type="framework" id="woh-claim-0050"> %}it is taken not as a cipher hiding a name but as
-a literal count: the number of human generations that will have lived on Earth
-between the creation of the first finalized humans in the [Elohim](../elohim/)'s
-laboratories and the moment humanity first turned nuclear energy to destruction.{% </claim> %}
-At roughly twenty years to a generation, 666 generations span some 13,320 years,
-and counting back from the atomic threshold of 1945 — the corpus's arithmetic,
-not the canon's — places that first creation near the Virgo–Leo precessional
-boundary, around 11,375 BCE — the date from
-which the framework's whole [World Age](../world-age/) chronology descends.
-
-This reading runs against the grain of mainstream scholarship, which treats the
-same verse as a puzzle to be decoded and answers it with a name — Nero Caesar.
-The two readings are not, on the framework's account, simple rivals; they
-address the verse at different levels, and much of the interest of the entry
-lies in keeping them apart. What follows sets out the verse and the gematria
-tradition that gathered around it, then the framework's generation-count
-reading, and finally the comparative and critical landscape in which both sit.
-
-## Revelation 13:18 and the gematria tradition
-
-The verse reads, in the King James rendering: *"Here is wisdom. Let him that
-hath understanding count the number of the beast: for it is the number of a man;
-and his number is Six hundred threescore and six."* The Greek phrase behind "the
-number of a man" is *ἀριθμὸς γὰρ ἀνθρώπου ἐστίν* (*arithmos gar anthrōpou
-estin*) — and the number itself is given not in words but as three letters used
-as numerals: **χξϛ**, that is chi (600) + xi (60) + stigma (6). Stigma is an
-archaic Greek letter kept in the numeral system after it had dropped out of the
-alphabet proper; its presence marks χξϛ as a figure, not a word.
-
-Writing a number as letters invited the ancient reader to run the operation in
-reverse. In both the Greek **isopsephy** tradition (from *isopsēphia*,
-"equal-pebble") and its Hebrew cousin **gematria**, every letter carries a fixed
-numerical value, so any name can be summed to a number and any number
-back-matched to candidate names. Revelation 13:18 all but instructs the reader
-to do exactly this — "count the number" — and interpreters have obliged for two
-thousand years.
-
-The dominant modern solution is **Nero Caesar**. Written in Hebrew letters as
-נרון קסר (*Nrwn Qsr*), the emperor's name sums to nun (50) + resh (200) + vav
-(6) + nun (50) + qof (100) + samekh (60) + resh (200) = **666**. The solution
-has the rare merit of also explaining the text's chief variant: a minority of
-manuscripts — most importantly **Papyrus 115**, among the earliest witnesses to
-Revelation — read **616** rather than 666, and 616 is what the same name yields
-when spelled in its Latin form without the final *nun* (*Nrw Qsr*). The
-second-century bishop **Irenaeus of Lyon** already weighed the number in *Against
-Heresies* (c. 180 CE), canvassing candidate names and noting the 616 reading only
-to reject it as a copyist's slip; the specifically Neronian identification
-hardened into scholarly consensus much later, in the nineteenth and twentieth
-centuries.
-
-The number has drawn attention on purely mathematical grounds as well, which is
-part of why it resists being left alone. It is the **36th triangular number** —
-the sum of every integer from 1 to 36, since 36 × 37 ÷ 2 = 666. It is the sum of
-the squares of the first seven primes (2² + 3² + 5² + 7² + 11² + 13² + 17² =
-666). It is a **harshad number**, divisible by its own digit-sum (6 + 6 + 6 =
-18, and 666 ÷ 18 = 37), and it is both a repdigit and a palindrome. None of this
-bears on the framework's reading, which turns on counting rather than on
-number theory; but the accumulated numerical coincidence helps explain the
-cultural charge the figure has carried.
-
-## The Wheel of Heaven reading
-
-The framework reads 666 through the same direct-reading lens it brings to the
-rest of the apocalyptic material: the verse means what it says, and what it says
-is a number of humans. The articulation is Vorilhon's, in the section of *Let Us
-Welcome the Extra-Terrestrials* titled "The Apocalypse of the Final Nuclear
-Cataclysm," where [Yahweh](../yahweh/) glosses the passage directly:
-
-> *"This final test of Humanity, that is, the choice between self-destruction or
-> the passage into the Golden Age, is the last opportunity for Satan to prove
-> that he was right in saying that humanity was bad. [...] The 'beast', as
-> described further on in the text, is simply the use of nuclear energy for
-> murderous means: [...] In fact, 666 is the number of human generations which
-> will have existed on Earth since the creation of the first men in the original
-> laboratories. The very first humans were created some 13,000 years ago, and a
-> human generation is estimated at an average of 20 years, so if one multiplies
-> 666 by 20, it equals 13,320 years. The generation born at the beginning of the
-> Age of Apocalypse in 1945 of the Christian era, was in fact the 666th since
-> the creation of the first man in a laboratory by the Elohim. [...] Once again,
-> interpretation was not required in order to understand. One had only to read
-> what had been written."*
-
-**The beast as nuclear weaponry.** On this reading the *thērion* — the "beast"
-the number belongs to — is not a person to be unmasked but a technology: nuclear
-energy turned to killing, the capability humanity acquired at Alamogordo,
-Hiroshima, and Nagasaki in 1945. The "last opportunity for Satan" is exact
-canon: [Satan](../satan/) is the framework's name for the leader of the
-home-world abolitionist faction that argued from the beginning that humanity was
-a bad creation and should be destroyed. A species that can now destroy itself is
-Satan's case made concrete — and its choice not to is the case refuted. (This is
-a separate figure from [Lucifer](../lucifer/), the exiled pro-human faction of
-creators who stayed with their creation; the two are routinely conflated in the
-inherited tradition and kept firmly apart here.)
-
-**666 as a census of generations.** The count runs from the finalized creation
-of humanity to that threshold. Taking the source's working figure of twenty
-years to a generation, 666 generations come to 13,320 years; subtracting that
-span from 1945 CE places the creation at about 11,375 BCE — near the boundary
-between the Age of Virgo and the [Age of Leo](../../timeline/age-of-leo/) on the corpus's
-precessional reckoning. The generation born as the atomic age opened, in 1945,
-is on this scheme the 666th, and its arrival coincides precisely with the first
-destructive use of nuclear energy. (Raël himself, born on 30 September 1946, is
-read as the first of that generation to receive the alliance's contact.)
-
-**The finalized-humans refinement.** A later corpus reading, in the
-*timeline.epub* material, sharpens what the 11,375 BCE date marks, against a
-natural objection from the fossil record:
-
-> *"The 13,320-year figure is the date of the *finalized* humans — the
-> production of *Homo sapiens sapiens*, the design endpoint, the version of
-> humanity the seven teams agreed was satisfactory. It is not the date of the
-> first hominid prototype. The earlier hominid forms in the fossil record
-> represent the prior iterations, distributed across the longer span of the
-> active design phase."*
-
-So the date does not deny the earlier hominids — *Homo erectus*,
-*heidelbergensis*, the Neanderthals, archaic *sapiens* — that paleoanthropology
-places across hundreds of thousands of years. It reads them as earlier drafts of
-a long design programme and reserves 11,375 BCE for the moment the design was
-finalized and the current form produced in parallel by the creator teams.
-
-**The generation length is a working figure, not a fixed one.** The corpus is
-candid that twenty years is an estimate the source supplies rather than an
-independently verified constant; historical generation lengths have varied, and
-demographic studies often put the average nearer 25 to 30 years. A plausible
-range of eighteen to twenty-five years shifts the creation date by several
-centuries either way:
-
-| Generation length | 666 × generations | Creation date | Precessional age |
-|---|---|---|---|
-| 18 years | 11,988 years | 10,043 BCE | mid Age of Leo |
-| 20 years | 13,320 years | 11,375 BCE | Virgo–Leo boundary |
-| 22 years | 14,652 years | 12,707 BCE | mid Age of Virgo |
-| 25 years | 16,650 years | 14,705 BCE | early Age of Virgo |
-
-The defensible claim is therefore that human finalization occurred *near* the
-Virgo–Leo boundary, with the exact year sensitive to the figure chosen — not
-that 11,375 BCE is a precise calendar date.
-
-**The precessional geometry.** The 13,320-year span carries a structural
-resonance the framework reads as more than accident. Divided by the 2,160-year
-[Great Month](../great-month/) — one-twelfth of the 25,920-year Great Year, the
-full precessional cycle — it comes to about 6.166 Great Months, close to half a
-complete [Great Year](../great-year/) (six Great Months, or 12,960 years,
-exactly). The creation-to-Apocalypse trajectory thus runs across roughly half
-the precessional wheel, opening near the Virgo–Leo boundary and closing at the
-Pisces–Aquarius boundary of the mid-twentieth century — two points nearly
-opposite each other on the circle. The framework reads the remaining half-cycle
-as humanity's own turn on the [Cosmic Chain](../cosmic-chain/), the passage from
-being a creation to becoming a creator. The 360-year excess over the exact half
-(13,320 − 12,960) is left as an open question rather than smoothed away: a
-slightly shorter generation would erase it, the rounded Great Year is not the
-precise astronomical value, and 360 has its own numerical weight (the degrees of
-a circle, the days of several ancient calendar years). The corpus holds the
-13,320-year figure as canonical while flagging the 360-year remainder honestly.
-
-**The paired number, 144,000.** Revelation supplies a second figure the
-framework reads alongside 666: the 144,000 of Revelation 7:4–8 and 14:1, read as
-the number of individuals to be reconstituted on the
-[Planet of the Eternals](../elohim-home-planet/) should the cataclysm come —
-"a sufficient number to start a new generation on Earth" once it is habitable
-again. Where 666 counts the generations up to the threshold, 144,000 (structured
-as 12 × 12 × 1,000) counts the individuals held in reserve past it; together they
-frame the dual-path stakes of the [Apocalypse](../apocalypse/) — the
-[Golden Age](../golden-age/) on one side, self-destruction on the other.
-
-Read this way, the Number of Man is less a curiosity than a load-bearing part of
-the chronology. It fixes the Age of Leo creation date, dates the close of the
-old age and the opening of the [Age of Aquarius](../../timeline/age-of-aquarius/) to the
-1945 threshold, and preserves in a single much-read verse a quantitative claim
-the framework can check against its own precessional record.
-
-## Comparative and scholarly perspectives
-
-The framework's reading is a minority one, and it does not pretend otherwise.
-The mainstream consensus reads Revelation 13:18 as first-century political
-cryptography: 666 encodes Nero, the emperor whose persecution shadowed the early
-church, and the verse is a warning legible to insiders and opaque to Roman
-censors. That reading is developed with care across the standard commentaries —
-the New Testament scholars Adela Yarbro Collins, Richard Bauckham, G. K. Beale,
-Craig Koester, and David Aune all defend some form of it — and the 616 variant,
-far from unsettling it, is usually taken to confirm it, since both figures
-resolve to the same name under different spellings. The corpus does not require
-this reading to be wrong. It treats the Neronian solution as a sound
-historical-contextual reading of what John may have encoded for his own
-moment, and reads its own generation-count as a second, deeper register that the
-Roman-political reading does not reach. The honest point is that the framework's
-reading rests on the authority of the Raëlian source, not on scholarly
-consensus, and the two should not be confused.
-
-The verse's later history is a caution in its own right. Once a number can be
-matched to a name, almost any adversary can be fitted to it. The Reformation
-turned 666 against the papacy — Martin Luther and a long Protestant line read
-the beast as Rome — and the modern centuries have in turn named Napoleon, an
-assortment of monarchs, Hitler, Soviet leaders, and a rotating cast of sitting
-politicians. The pattern of each generation discovering its own villain in the
-figure is precisely why mainstream scholars are wary of confident name-matching,
-and the framework shares that wariness: its reading deliberately does not name a
-person at all.
-
-The verse also sits inside a much wider human habit of reading meaning in
-numbers. Alphabetic-numeral systems — Hebrew gematria, Greek isopsephy, and the
-Sanskrit *kaṭapayādi* among them — let letters and numbers trade places;
-non-alphabetic traditions build their symbolism differently, from the Chinese
-five phases and sexagenary cycle to the Mesoamerican Long Count and its 260-day
-sacred calendar. Mainstream comparative religion and cognitive science generally
-explain this near-universal recurrence through a shared human facility with
-number, cultural diffusion, and independent elaboration, and the framework does
-not dispute that those factors are real and largely sufficient. What it adds is
-narrower and specific to this case: that behind the number 666 lies not only a
-cognitive habit but an actual generational count, supplied by the alliance and
-recoverable once the chronology is in hand.
-
-Finally, the framework keeps its distance from the conspiracy-theoretic material
-that has attached itself to 666 and to the paired
-Mark of the Beast — the successive identifications with
-barcodes, credit cards, RFID chips, vaccines, and digital-identity schemes. The
-corpus does not endorse those readings. It notes only that the Revelation
-imagery describes an identity-and-commerce infrastructure whose partial
-contemporary realization raises a real moral question about tracking and human
-freedom, and it engages that question at the civilizational level rather than
-the conspiratorial one.
-
-## See also
-
-- [Wheel of Heaven](../wheel-of-heaven/)
-- [Apocalypse](../apocalypse/)
-- [Genesis](../genesis/)
-- [Age of Leo](../../timeline/age-of-leo/)
-- [Age of Virgo](../../timeline/age-of-virgo/)
-- [Age of Aquarius](../../timeline/age-of-aquarius/)
-- [Golden Age](../golden-age/)
-- [Cosmic Chain](../cosmic-chain/)
-- [Cosmic Competition](../cosmic-competition/)
-- [Embassy](../embassy/)
-- [World Age](../world-age/)
-- [Zodiac](../zodiac/)
-- [Doubled Signature](../doubled-signature/)
-- [Book of Revelation](../book-of-revelation/)
-- [Hebrew Bible](../hebrew-bible/)
-- [Kabbalah](../kabbalah/)
-- [Elohim](../elohim/)
-- [Yahweh](../yahweh/)
-- [Lucifer](../lucifer/)
-- [Satan](../satan/)
-- [Raël](../rael/)
-- [Raëlism](../raelism/)
-- [Message from the Designers](../message-from-the-designers/)
-- [Eden](../eden/)
-- [Planet of the Eternals](../elohim-home-planet/)
+The **number of man**, better known as the **number of the beast**, is the number 666 in the Book of Revelation, the last book of the New Testament.
+Its author, John, asks the reader to count it, “for it is the number of a man”.
+Two early Greek manuscripts have 616 instead.
+
+Greek and Hebrew letters also served as numerals, so any name had a number.
+Most historians take 666 for the sum of the letters of “Nero Caesar”, the Roman emperor of 54 to 68 CE, written in Hebrew.
+The same name in its Latin form gives 616.
+Other scholars look for another emperor, for King Solomon's gold or for a symbol of imperfection, and some think that only the author and his circle were meant to know the answer.
 
-## References
+Since the second century the number has also been matched with the enemies of the day, from popes to Napoleon.
+In modern popular culture it stands for the Devil.
+
+## The verse
+
+Revelation is a Greek book addressed to seven churches in western Asia Minor.
+It is usually dated to about 95 CE, because Irenaeus, bishop of Lyon in the second century, says that the vision was seen “towards the end of Domitian's reign”.{{ <cite id="4" text="[4]" title="Irenaeus, Against Heresies 5.30.3" /> }}
+Its thirteenth chapter describes two beasts.
+The first rises from the sea with seven heads, one of them wounded to death and healed ({% <libref book="revelation" chapter={13} verse={3}> %}Revelation 13:3{% </libref> %}).
+The second makes the people of the earth worship the first.
+It has them marked on the right hand or the forehead, so that nobody can buy or sell without “the name of the beast or the number of his name” ({% <libref book="revelation" chapter={13} verse={17}> %}13:17{% </libref> %}).{{ <cite id="revelation" text="[1]" title="Revelation 13:1–18" /> }}
+Then the author turns to the reader:
+
+> “Here is wisdom. He that hath understanding, let him count the number of the beast; for it is the number of a man: and his number is Six hundred and sixty and six.”
+> ({% <libref book="revelation" chapter={13} verse={18}> %}Revelation 13:18{% </libref> %})
+
+The Greek words *arithmos anthrōpou* can mean “the number of a man”, that is, of a certain person, or “a human number”, as in “the measure of a man” in {% <libref book="revelation" chapter={21} verse={17}> %}21:17{% </libref> %}.
+R. H. Charles, whose commentary of 1920 was long the standard one in English, argued for the first, because the beast is identified with one of its heads, and the heads are kings ({% <libref book="revelation" chapter={17} verse={9}> %}17:9–11{% </libref> %}).{{ <cite id="13" text="[13]" title="Charles, Revelation, pp. 364–365" /> }}
+
+## The number in the manuscripts
+
+### Words and letters
 
-### Principal Raëlian source
+Greek scribes could write a number in words or in letters with a line above them.
+Papyrus 47, of the third century CE, has the letters χξϛ: *chi* (600), *xi* (60) and *stigma* (6).
+Two of the great parchment Bibles, the Codex Sinaiticus (fourth century) and the Codex Alexandrinus (fifth century), write words.{{ <cite id="3" text="[3]" title="NTVMR transcriptions of Revelation 13:18" /> }}
+Zachary Cole, who studied the numerals of the early New Testament manuscripts, found no sign that scribes treated this number differently from others.{{ <cite id="2" text="[2]" title="Cole, Numerals, § 7.6" /> }}
 
-Vorilhon, Claude (Raël). *Le Livre qui dit la vérité*. 1974.
+### The variant 616
+
+The Codex Ephraemi, of the fifth century, reads “six hundred and sixteen” in words.
+Papyrus 115, copied in the third or fourth century and found at Oxyrhynchus in Egypt, has the letters χιϛ, 616.
+The Greek letter before them can be read as the word “or”, and the online edition of the University of Münster restores the lost text as “666 or 616”.{{ <cite id="3" text="[3]" title="NTVMR transcriptions of Revelation 13:18" /> }}
 
-Vorilhon, Claude (Raël). *Les Extra-Terrestres m'ont emmené sur leur planète*. 1975.
+The variant is older than either manuscript.
+Irenaeus discussed it about 180 CE.
+He states that 666 stands “in all the most approved and ancient copies” and was confirmed by “those men who saw John face to face”, and he explains 616 as a copyist's slip.
+He forgives those who followed it in good faith and warns those who build a name on the “erroneous and spurious number”.{{ <cite id="4" text="[4]" title="Irenaeus, Against Heresies 5.30.1" /> }}
 
-Vorilhon, Claude (Raël). *Accueillir les Extra-Terrestres*. 1979. The principal source articulation in "The Apocalypse of the Final Nuclear Cataclysm" section.
+After Papyrus 115 was published in 1999, two leading textual scholars, David Parker and Neville Birdsall, suggested that 616 was the earlier reading.{{ <cite id="5" text="[5]" title="Parker, A New Oxyrhynchus Papyrus of Revelation" /> }}{{ <cite id="6" text="[6]" title="Lookadoo, Accounting for 616" /> }}
+Craig Koester, a commentator on Revelation, defends 666, and proposes that 616 spread because it was easier to interpret.{{ <cite id="6" text="[6]" title="Lookadoo, Accounting for 616" /> }}
+The large critical edition published in 2024, based on more than a hundred Greek manuscripts, prints 666.{{ <cite id="7" text="[7]" title="University of Münster, Editio Critica Maior" /> }}
 
-Vorilhon, Claude (Raël). *Message from the Designers*. Tagman Press, 2005. The consolidated English-language edition.
+## Letters as numbers
+
+Greek used 27 letters as numerals, three of them otherwise obsolete: nine for 1 to 9, nine for 10 to 90 and nine for 100 to 900.
+Adding up the letters of a word was called *isopsephy*, “equal reckoning”, because the point was often to find two expressions with the same sum.
+In the first century CE the poet Leonides of Alexandria wrote whole epigrams in this way.{{ <cite id="8" text="[8]" title="Leventhal, Poetry and Number, pp. 73–75" /> }}
 
-### Revelation textual sources
+Ordinary people played the same game.
+On a wall in Pompeii, buried in 79 CE, someone wrote: “I love her whose number is 545.”{{ <cite id="9" text="[9]" title="Deissmann, Light from the Ancient East, pp. 275–277" /> }}
+A verse that went round in Nero's Rome pointed out that his name in Greek, *Nerōn*, has the same sum, 1005, as the words “killed his own mother”.{{ <cite id="10" text="[10]" title="Suetonius, Nero 39.2, with the translator's note" /> }}
 
-The New Testament. Revelation 13:16-18, 7:4-8, 14:1-5. Various translations and editions.
+The Hebrew practice is called *gematria*, and the rabbis used it from the second century CE.
+One explanation, ascribed to Bar Kappara (about 200 CE), takes the 318 men of Abraham in Genesis 14:14 as his servant Eliezer alone, whose name adds up to 318.
+A forerunner is known from Assyria, where Sargon II (eighth century BCE) recorded the length of a city wall as the number of his name.{{ <cite id="12" text="[12]" title="Gematria, Encyclopaedia Judaica" /> }}
+Christians did the same in Greek: the Epistle of Barnabas, of the late first or early second century, finds in the 318 the first two letters of the name of {% <wiki slug="jesus"> %}Jesus{% </wiki> %} (18) and the cross (T, 300).{{ <cite id="11" text="[11]" title="Epistle of Barnabas 9" /> }}
+Gematria later became a favorite tool of {% <wiki slug="kabbalah"> %}Kabbalah{% </wiki> %}.
+
+## The Nero solution
+
+Four scholars of the nineteenth century, among them Ferdinand Benary, who published it in 1836, Ferdinand Hitzig and Eduard Reuss, reached the same answer independently.{{ <cite id="13" text="[13]" title="Charles, Revelation, p. 367" /> }}{{ <cite id="33" text="[33]" title="Benary, Interpretation of the Number 666" /> }}
+Written in {% <wiki slug="hebrew"> %}Hebrew{% </wiki> %} letters, which run from right to left and leave out most vowels, the Greek form *Nerōn Kaisar* becomes נרון קסר (*nrwn qsr*).
+The Latin form *Nero Caesar* becomes נרו קסר (*nrw qsr*), without the last *n*.
+
+| Letter | Greek form, *nrwn qsr* | Latin form, *nrw qsr* |
+|---|---|---|
+| נ *nun* | 50 | 50 |
+| ר *resh* | 200 | 200 |
+| ו *vav* | 6 | 6 |
+| ן final *nun* | 50 | absent |
+| ק *qof* | 100 | 100 |
+| ס *samekh* | 60 | 60 |
+| ר *resh* | 200 | 200 |
+| **Sum** | **666** | **616** |
+
+One name thus accounts for both readings, which is a strength of the solution.{{ <cite id="2" text="[2]" title="Cole, Numerals, § 7.6" /> }}
+It is the most widely accepted explanation today.{{ <cite id="15" text="[15]" title="Allen, Monks, Manuscripts, Muhammad" /> }}
+It also fits the wounded head that was healed: after Nero's suicide some people published his edicts “as if he were still alive and would shortly return”.{{ <cite id="10" text="[10]" title="Suetonius, Nero 57.1" /> }}
+The Greek word for beast, *thērion*, spelled in Hebrew letters as תריון (400 + 200 + 10 + 6 + 50), gives 666 as well.{{ <cite id="15" text="[15]" title="Allen, Monks, Manuscripts, Muhammad" /> }}
+
+### Objections
+
+The first objection concerns spelling.
+“Caesar” is normally written קיסר in Hebrew, with a *yod* (10), which makes the sum 676.
+Charles replied that the short form also occurs.{{ <cite id="13" text="[13]" title="Charles, Revelation, p. 367" /> }}
+It has since been found with Nero's name in an Aramaic document of 55–56 CE from Murabbaʿat in the Judean desert.{{ <cite id="14" text="[14]" title="Murabbaʿat Scrolls, Encyclopaedia Judaica" /> }}
+
+The second concerns language.
+Adolf Deissmann, a German scholar of the Greek of the New Testament, held that a riddle in a Greek book should be solved in Greek, and proposed “Caesar god” (*Kaisar theos*), which gives 616.{{ <cite id="9" text="[9]" title="Deissmann, Light from the Ancient East, p. 277" /> }}
+Koester answers with inscriptions from synagogues, among them that of Sardis in Asia Minor, papyri and graffiti, and argues that Jewish believers there could have counted in Hebrew letters.{{ <cite id="16" text="[16]" title="Koester, The Number of the Beast" /> }}{{ <cite id="17" text="[17]" title="Lookadoo, Ancient Voices, p. 127" /> }}
+
+The third is the silence of the early church.
+Irenaeus lists several names and does not mention Nero.
+The first known text to link the number with him is a North African chronicle of 427 CE, the *Liber genealogus*, and it reaches 616 by another calculation.{{ <cite id="6" text="[6]" title="Lookadoo, Accounting for 616" /> }}
+Jonathon Lookadoo, a historian of early Christianity, grants that Nero may be the best answer but notes that scholars often assume the method, and a Roman emperor, without arguing for them.{{ <cite id="17" text="[17]" title="Lookadoo, Ancient Voices, pp. 111–113, 127" /> }}
 
-Aland, Barbara, Kurt Aland, Johannes Karavidopoulos, Carlo M. Martini, and Bruce M. Metzger, eds. *The Greek New Testament*. United Bible Societies, 5th ed., 2014.
+## Other solutions
 
-Nestle-Aland. *Novum Testamentum Graece*. Deutsche Bibelgesellschaft, 28th ed., 2012.
+**Ancient.** Irenaeus gives three Greek names that add up to 666: *Euanthas*, *Lateinos* (“Latin”, for the ruling Romans) and, his favorite, *Teitan*, the name of the Titans.
+He declines to decide, since the seer would have named the man if his name were meant to be known in the present.{{ <cite id="4" text="[4]" title="Irenaeus, Against Heresies 5.30.3" /> }}
+Hippolytus, in the third century, preferred *Lateinos*.{{ <cite id="17" text="[17]" title="Lookadoo, Ancient Voices" /> }}
 
-### Mainstream Nero Caesar interpretation
+**Medieval and Ottoman.** Of the 310 Greek manuscripts of Revelation, 47 have notes in the margin that decode the number.
+Some, written under the pressure of Ottoman expansion, find in it a Greek form of the name of Muhammad, *Moametis*.{{ <cite id="15" text="[15]" title="Allen, Monks, Manuscripts, Muhammad" /> }}
 
-Irenaeus of Lyon. *Adversus Haereses*. c. 180 CE. Various editions and translations.
+**Reformation and after.** Protestants applied it to the papacy.
+Michael Stifel (1487–1567), a mathematician and follower of Martin Luther, added the Roman numerals in *Leo Decimus*, Pope Leo X, dropped the M, counted ten for the ten letters and so reached 666.{{ <cite id="20" text="[20]" title="Michael Stifel, MacTutor" /> }}
+The Catholic writer Peter Bungus replied by finding 666 in a misspelled form of Luther's own name.{{ <cite id="34" text="[34]" title="Cajori, A History of Mathematics, p. 155" /> }}
+In 1612 the German schoolmaster Andreas Helwig found 666 in the Roman numerals of *Vicarius Filii Dei*, “vicar of the Son of God”, a solution that was repeated more and more around the time of the French Revolution.{{ <cite id="21" text="[21]" title="Froom, Prophetic Faith, vol. 2, pp. 605–608" /> }}
+In Leo Tolstoy's *War and Peace* (1869) the hero is shown that *L'Empereur Napoléon* makes 666, and then bends the spelling of his own name until it does too.{{ <cite id="22" text="[22]" title="Tolstoy, War and Peace" /> }}
 
-Yarbro Collins, Adela. *The Combat Myth in the Book of Revelation*. Scholars Press, 1976.
+**Modern.** Birdsall preferred the emperor Gaius, known as Caligula, whose name in Greek gives 616.
+Others have proposed Domitian or an unknown figure in Asia Minor.{{ <cite id="17" text="[17]" title="Lookadoo, Ancient Voices, p. 112" /> }}
+The biblical scholars Keith Bodner and Brent Strawn connect 666 with the talents of gold that came to Solomon in one year ({% <libref book="1-kings" chapter={10} verse={14}> %}1 Kings 10:14{% </libref> %}).{{ <cite id="18" text="[18]" title="Bodner and Strawn, Solomon and 666" /> }}{{ <cite id="1-kings" text="[19]" title="1 Kings 10:14" /> }}
+J. Massyngberde Ford and Robert Mounce, both authors of commentaries on Revelation, held that the answer was meant only for the author and a small circle around him.{{ <cite id="17" text="[17]" title="Lookadoo, Ancient Voices, p. 113" /> }}
 
-Yarbro Collins, Adela. *Crisis and Catharsis: The Power of the Apocalypse*. Westminster, 1984.
+## Symbolic readings
 
-Bauckham, Richard. *The Climax of Prophecy: Studies on the Book of Revelation*. T&T Clark, 1993.
+Irenaeus read the number as a symbol too.
+Noah was 600 years old at the Flood, and the golden image of Nebuchadnezzar in Daniel 3 was sixty cubits high and six wide, so that 666 sums up all rebellion and idolatry since the beginning.{{ <cite id="4" text="[4]" title="Irenaeus, Against Heresies 5.29.2" /> }}
 
-Beale, G. K. *The Book of Revelation: A Commentary on the Greek Text*. Eerdmans, 1999.
+Many later commentators start from seven as the number of completeness in Revelation.
+Six falls short of it, and three sixes stand for something that never reaches it.
+Charles objected that this does not explain why the number is 666 and not 6 or 66.{{ <cite id="13" text="[13]" title="Charles, Revelation, p. 367" /> }}
+In a related view, held by the New Testament scholar George Ladd among others, the number stands for fallen humanity.{{ <cite id="17" text="[17]" title="Lookadoo, Ancient Voices, p. 112" /> }}
 
-Koester, Craig R. *Revelation: A New Translation with Introduction and Commentary*. Yale University Press, 2014.
+The number has mathematical properties as well.
+It is triangular, the sum of all numbers from 1 to 36.{{ <cite id="31" text="[31]" title="Beast Number, MathWorld" /> }}
+For that reason it is also the total of the six-by-six magic square that Heinrich Cornelius Agrippa, a German writer on magic, assigned to the sun in 1533.{{ <cite id="32" text="[32]" title="Agrippa, Three Books of Occult Philosophy 2.22" /> }}
 
-Aune, David E. *Revelation*. 3 vols. Word Biblical Commentary, 1997-1998.
+## In modern life
 
-Metzger, Bruce M. *Breaking the Code: Understanding the Book of Revelation*. Abingdon Press, 1993.
+The English occultist Aleister Crowley (1875–1947) called himself “the Beast 666”.{{ <cite id="23" text="[23]" title="Verter, Crowley, Aleister" /> }}
+Hal Lindsey's best seller *The Late Great Planet Earth* (1970) tied the number to fears of a worldwide system of economic control, and in the *Left Behind* novels (1995–2007) the mark includes an implanted chip.{{ <cite id="17" text="[17]" title="Lookadoo, Ancient Voices, p. 110" /> }}
+The film *The Omen* (1976), in which the child Damien bears the number as a birthmark, made it a general sign of Satan.{{ <cite id="24" text="[24]" title="Inverse, The Omen" /> }}
+Iron Maiden's album *The Number of the Beast* (1982) brought protests at the band's concerts in the United States.{{ <cite id="25" text="[25]" title="Hobson, The Number of the Beast" /> }}
 
-Rowland, Christopher. *The Open Heaven: A Study of Apocalyptic in Judaism and Early Christianity*. Crossroad, 1982.
+Public numbers have been changed because of it.
+The house of Ronald and Nancy Reagan in Los Angeles went from 666 to 668 Saint Cloud Road.{{ <cite id="26" text="[26]" title="Pacific Coast Architecture Database" /> }}
+In 2003 U.S. Route 666, in the American Southwest, became Route 491 at the request of the states it crosses.{{ <cite id="27" text="[27]" title="Indianz.com, U.S. 666" /> }}
 
-### Textual-variant 616 evidence
+In Russia many Orthodox believers refused the new taxpayer numbers around 2000, because they saw three sixes in the bar codes on the forms.{{ <cite id="28" text="[28]" title="Christianity Today, 2001" /> }}
+A commission of the Russian Orthodox Church declared in February 2001 that neither the codes nor the numbers had any apocalyptic meaning.{{ <cite id="29" text="[29]" title="Verkhovsky, Radical Orthodox Anti-Globalism" /> }}
 
-Aland, Kurt, and Barbara Aland. *The Text of the New Testament*. Eerdmans, 2nd ed., 1989.
+## In Wheel of Heaven
 
-Comfort, Philip W., and David P. Barrett. *The Text of the Earliest New Testament Greek Manuscripts*. Tyndale House, 2001. (Contains discussion of Papyrus 115.)
+The third Raëlian book, *Let's Welcome the Extraterrestrials* (1979), explains the verse in a message it presents as dictated by Yahweh, the president of the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}.
+The beast is “simply the use of nuclear energy for murderous means” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={205}> %}2:205{% </libref> %}).
+{% <claim type="framework" id="woh-claim-0050"> %}The number 666 counts the human generations from the creation of the first humans in the laboratories to the generation born in 1945{% </claim> %}, the year of Hiroshima ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={208}> %}2:208–209{% </libref> %}).
+At an average of twenty years each, the book says, this makes 13,320 years (2:208), and “number of Man” means the number of generations ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={210}> %}2:210{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[30]" title="Let's Welcome the Extraterrestrials 2:205–210" /> }}
 
-### Christian apocalyptic tradition
-
-McGinn, Bernard. *Visions of the End: Apocalyptic Traditions in the Middle Ages*. Columbia University Press, 1979; revised 1998.
-
-McGinn, Bernard. *Antichrist: Two Thousand Years of the Human Fascination with Evil*. HarperSanFrancisco, 1994.
-
-Boyer, Paul. *When Time Shall Be No More: Prophecy Belief in Modern American Culture*. Harvard University Press, 1992.
-
-Cohn, Norman. *The Pursuit of the Millennium: Revolutionary Millenarians and Mystical Anarchists of the Middle Ages*. Secker & Warburg, 1957; revised 1970.
-
-### Reformation-era papacy-as-beast tradition
-
-Luther, Martin. Various works engaging Revelation. Sixteenth century.
-
-Hill, Christopher. *Antichrist in Seventeenth-Century England*. Oxford University Press, 1971.
-
-### Number-symbolism scholarly tradition
-
-Dudley, Underwood. *Numerology: Or, What Pythagoras Wrought*. Mathematical Association of America, 1997.
-
-Schimmel, Annemarie. *The Mystery of Numbers*. Oxford University Press, 1993.
-
-Hopper, Vincent Foster. *Medieval Number Symbolism: Its Sources, Meaning, and Influence on Thought and Expression*. Columbia University Press, 1938; reprint Dover, 2000.
-
-### Hebrew gematria
-
-Scholem, Gershom. *Major Trends in Jewish Mysticism*. Schocken, 1941; revised 1946.
-
-Scholem, Gershom. *Kabbalah*. Quadrangle, 1974.
-
-Idel, Moshe. *Kabbalah: New Perspectives*. Yale University Press, 1988.
-
-### Greek isopsephy
-
-Dornseiff, Franz. *Das Alphabet in Mystik und Magie*. Teubner, 2nd ed., 1925.
-
-### Mathematical features of 666
-
-Conway, John H., and Richard K. Guy. *The Book of Numbers*. Copernicus, 1996.
-
-Pickover, Clifford A. *The Mathematics of Oz: Mental Gymnastics from Beyond the Edge*. Cambridge University Press, 2002.
-
-### Mesoamerican calendrical traditions
-
-Aveni, Anthony F. *Skywatchers: A Revised and Updated Version of Skywatchers of Ancient Mexico*. University of Texas Press, 2001.
-
-Coe, Michael D. *The Maya*. Thames & Hudson, 9th ed., 2015.
-
-### Web resources
-
-"Number of the beast." *Wikipedia*. <https://en.wikipedia.org/wiki/Number_of_the_beast>.
-
-"666 (number)." *Wikipedia*. <https://en.wikipedia.org/wiki/666_(number)>.
-
-"Gematria." *Wikipedia*. <https://en.wikipedia.org/wiki/Gematria>.
-
-"Isopsephy." *Wikipedia*. <https://en.wikipedia.org/wiki/Isopsephy>.
-
-"666 (New Testament)." *Britannica*. <https://www.britannica.com/topic/666-New-Testament>.
+The book places the first humans “some 13,000 years ago” and names no year.
+Wheel of Heaven counts back from 1945 and arrives at about 11,375 BCE, in the last centuries of the Age of Virgo.
+Since twenty years is an average, it reads the count as pointing to the threshold of the Age of Leo, the {% <wiki slug="world-age"> %}world age{% </wiki> %} that follows.
+Most historians explain the number from the name of Nero, and paleoanthropology dates the first *Homo sapiens* to about 300,000 years ago.{{ <cite id="35" text="[35]" title="Smithsonian, Homo sapiens" /> }}
