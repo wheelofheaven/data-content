@@ -212,7 +212,7 @@ The birth goddess mourns the drowned as her own children, and one of the great g
 The flood in *Gilgamesh* XI repeats this version closely, but lets the survivor tell it himself.
 It leaves out the reason for the flood, and twice keeps the name Atra-ḫasīs.{{ <cite id="1" text="[1]" title="Wasserman, pp. 2, 61 and 133" /> }}
 
-A Sumerian {% <libref book="flood-story-woh"> %}Flood Story{% </libref> %}, known from one damaged tablet of about the same age as Ipiq-Aya's copy, has the same outline.
+A Sumerian {% <wiki slug="sumerian-flood-story"> %}Flood Story{% </wiki> %}, known from one damaged tablet of about the same age as Ipiq-Aya's copy, has the same outline.
 Which version is older is not known.{{ <cite id="4" text="[4]" title="Frymer-Kensky 1978" /> }}
 There the hero Ziusudra receives eternal life.{{ <cite id="9" text="[9]" title="The Flood Story, ETCSL 1.7.4" /> }}
 The surviving Old Babylonian lines of *Atra-ḫasīs* do not say this of their hero.

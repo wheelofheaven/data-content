@@ -184,7 +184,7 @@ The Mesopotamian flood accounts, older than Genesis and closely parallel to it,
 each turn on a sealed vessel built at a god's warning: the reed-and-bitumen
 craft that **Atra-ḫasīs** (Akkadian) and **Utnapishtim** (in Tablet XI of the
 *Epic of Gilgamesh*) build at the instruction of the god Enki/Ea, and the
-earlier vessel of the Sumerian **Ziusudra** in the *Eridu Genesis*. The
+earlier vessel of the Sumerian **{% <wiki slug="sumerian-flood-story"> %}Ziusudra{% </wiki> %}** in the *Eridu Genesis*. The
 parallels run deep — a warned survivor, a pitched vessel, the release of birds
 to test the waters, a sacrifice on emergence — and mainstream scholarship
 regards the literary relationship between the Mesopotamian and Hebrew accounts
