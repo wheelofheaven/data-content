@@ -1,368 +1,308 @@
 +++
 title = "Intelligent Design"
 slug = "intelligent-design"
-description = "Intelligent Design is, in the broad sense, the claim that the functional complexity of living things is better explained by an intelligent designer than by undirected natural processes. In the narrow sense it names a specific American movement — centered on the Discovery Institute (founded 1991) and figures such as Michael Behe, William Dembski, and Stephen Meyer — whose arguments were rejected as non-science in the 2005 Kitzmiller v. Dover ruling. The Wheel of Heaven framework shares the bare design claim but not the movement: its designer is not a supernatural deity but the Elohim, a physical civilization that engineered terrestrial life — a position closer to Crick and Orgel's directed panspermia than to the theistic ID movement."
+description = "Intelligent design holds that life or the universe shows the work of a designer. The argument, the American movement, the Dover trial, critics and variants."
 template = "wiki-page.html"
 toc = true
 aliases = ["/intro/intelligent-design/"]
 
 [extra]
-core_claim_ids = ["woh-claim-0001"]
-core_versions = { woh-claim-0001 = "1.0.0" }
-same_as = ["https://www.wikidata.org/wiki/Q172618", "https://en.wikipedia.org/wiki/Intelligent_design", "https://www.britannica.com/topic/intelligent-design"]
 category = "Science & Technology"
-editorial_pass = "2026-07"
 entry_type = "concept"
-claim_type = "framework"
-alternative_names = ["ID", "Design theory", "Design hypothesis", "Directed design (the Raëlian variant)"]
+claim_type = "direct"
+core_claim_ids = ["woh-claim-0001", "woh-claim-0036", "woh-claim-0080"]
+core_versions = { woh-claim-0001 = "1.0.0", woh-claim-0036 = "0.2.0", woh-claim-0080 = "0.1.0" }
+editorial_pass = "2026-12"
+timeline = ["scorpio", "aquarius"]
+same_as = ["https://www.wikidata.org/wiki/Q172618", "https://en.wikipedia.org/wiki/Intelligent_design", "https://www.britannica.com/topic/intelligent-design"]
+summary = "Intelligent design is the claim that some features of living things or of the universe are best explained by an intelligent cause. The name belongs above all to an American movement that arose after 1987, whose arguments scientific organizations reject and which a federal court in 2005 found to be a form of creationism. Raëlism uses the same name for a different idea, the making of life on Earth by people from another planet."
+alternative_names = ["ID", "Design theory"]
 see_also = [
-    { title = "Genesis Toolbox", path = "wiki/genesis-toolbox", description = "The framework's answer to the design debate in operational form: designers with a documented toolbox." },
-    { title = "Life engineering", path = "wiki/life-engineering", description = "The corpus mechanism by which the Elohim designer is held to have acted." },
-    { title = "Synthetic biology", path = "wiki/synthetic-biology", description = "The contemporary discipline the framework treats as recovering the designer's engineering capability." },
-    { title = "Synthetic genomics", path = "wiki/synthetic-genomics", description = "The genome-synthesis science the framework reads as continuous with the original design work." },
-    { title = "Pantropy", path = "wiki/pantropy", description = "The organism-tailoring concept extending the design claim to deliberate human modification." },
-    { title = "Genesis", path = "wiki/genesis", description = "The text whose Yamim phases the framework reads as the record of the engineering." },
-    { title = "Eden", path = "wiki/eden", description = "The site the framework identifies as the laboratory where humans were synthesised." },
-    { title = "The Signature and the Designers", path = "/articles/the-signature-and-the-designers/", description = "The Explainer placing the framework on the full design spectrum — Meyer's transcendent designer answered with an embodied, made one." }
+    { title = "Raëlism", path = "/wiki/raelism/", description = "The religion that speaks of an atheist intelligent design." },
+    { title = "Elohim", path = "/wiki/elohim/", description = "The designers in the Raëlian account." },
+    { title = "Genesis", path = "/wiki/genesis/", description = "The biblical account that creationism defends." },
+    { title = "Life Engineering", path = "/wiki/life-engineering/", description = "The making of living things as a technique." },
+    { title = "Synthetic Genomics", path = "/wiki/synthetic-genomics/", description = "The writing of whole genomes in present-day laboratories." },
+    { title = "Ancient Astronaut Hypothesis", path = "/wiki/ancient-astronaut-hypothesis/", description = "The wider family of ideas about visitors from space." },
+    { title = "The Signature and the Designers", path = "/articles/the-signature-and-the-designers/", description = "An Explainer on Stephen Meyer's argument and natural designers." },
+    { title = "Age of Scorpio", path = "/timeline/age-of-scorpio/", description = "The timeline chapter on the first living things." },
+]
+references = [
+    { title = "Trial transcripts, Kitzmiller v. Dover Area School District", author = "U.S. District Court, Middle District of Pennsylvania", date = "2005", locator = "Miller, September 26 and 27; Forrest, October 5; Behe, October 17–19", url = "http://www.talkorigins.org/faqs/dover/kitzmiller_v_dover.html", note = "Consulted directly in the TalkOrigins Archive transcripts, in the passages cited." },
+    { title = "The True Origin of “Intelligent Design”, The Panda's Thumb", author = "Nick Matzke", date = "August 14, 2007", url = "https://pandasthumb.org/archives/2007/08/the-true-origin.html", note = "Read directly. A critic's account." },
+    { title = "Memorabilia, translated by H. G. Dakyns", author = "Xenophon", date = "4th century BCE", locator = "1.4", url = "https://www.gutenberg.org/ebooks/1177", note = "Read directly in translation." },
+    { title = "On the Nature of the Gods, translated by C. D. Yonge", author = "Cicero", date = "45 BCE", locator = "book 2, chapter 34", url = "https://www.gutenberg.org/ebooks/14988", note = "Read directly in translation." },
+    { title = "The Nyāyakusumāñjali's Injection of Revelation into Philosophy: The Role of the First Two Stabakas, Religions 16 (11), 1336", author = "John Kronen and Sandra Menssen", date = "2025", url = "https://doi.org/10.3390/rel16111336", note = "Read directly." },
+    { title = "Summa Theologiae, translated by the Fathers of the English Dominican Province", author = "Thomas Aquinas", date = "about 1265–1274", locator = "part I, question 2, article 3", url = "https://www.newadvent.org/summa/1002.htm", note = "Read directly in translation." },
+    { id = "natural-theology-or-evidences-of-the-existence-and-attributes-of-the-deity-the-w", locator = "chapters 1 and 3", note = "Read directly in a later printing." },
+    { id = "dialogues-concerning-natural-religion-the-foundational-critique-the-inferred-des", locator = "parts 2, 4 and 5", note = "Read directly. Published after Hume's death." },
+    { id = "on-the-origin-of-species", locator = "chapter 6 (first edition, p. 189)", note = "Read directly in the text of the first edition." },
+    { title = "Creationism, Stanford Encyclopedia of Philosophy", author = "Michael Ruse", date = "2003, revised 2018", url = "https://plato.stanford.edu/entries/creationism/", note = "Read directly. By a philosopher who testified against creation science in 1981; critical of intelligent design." },
+    { title = "McLean v. Arkansas Board of Education, 529 F. Supp. 1255 (E.D. Ark. 1982)", author = "Judge William R. Overton", date = "January 5, 1982", url = "http://www.talkorigins.org/faqs/mclean-v-arkansas.html", note = "Opinion consulted directly in the passages cited." },
+    { title = "Edwards v. Aguillard, 482 U.S. 578 (1987)", author = "Supreme Court of the United States", date = "June 19, 1987", url = "https://www.law.cornell.edu/supremecourt/text/482/578", note = "Opinion consulted directly in the passages cited." },
+    { id = "kitzmiller-v-dover-area-school-district-400-f-supp-2d-707-m-d-pa-2005-judge-john", locator = "Memorandum Opinion of December 20, 2005", note = "Read directly in the TalkOrigins Archive transcript. The statements of the scientific bodies are quoted from it." },
+    { title = "“Cdesign Proponentsists”", author = "National Center for Science Education", date = "September 25, 2008", url = "https://ncse.ngo/cdesign-proponentsists", note = "Read directly. NCSE advised the plaintiffs' lawyers." },
+    { title = "The “Wedge Document”: “So What?”", author = "Discovery Institute", url = "https://www.discovery.org/m/2019/04/Wedge-Document-So-What.pdf", note = "Read directly. The institute's own reply; undated, written after Forrest and Gross's book of 2004." },
+    { title = "The Wedge Document", author = "Center for the Renewal of Science and Culture, Discovery Institute", date = "1998", url = "https://ncse.ngo/wedge-document", note = "Read directly in the copy kept by the National Center for Science Education." },
+    { title = "How Not to Detect Design, Philosophy of Science 66", author = "Branden Fitelson, Christopher Stephens and Elliott Sober", date = "1999", locator = "pp. 472–488", url = "http://fitelson.org/dembski.pdf", note = "Read directly." },
+    { id = "the-design-inference-eliminating-chance-through-small-probabilities-2nd-ed-speci", note = "Not opened; the argument is cited through Ruse and through Fitelson, Stephens and Sober." },
+    { title = "Design Arguments for the Existence of God, Internet Encyclopedia of Philosophy", author = "Kenneth Einar Himma", locator = "section on the argument from biological information", url = "https://iep.utm.edu/design/", note = "Read directly. Quotes Meyer's papers of 1998 and 2002." },
+    { title = "BSW Repudiates Meyer; BSW Strengthens Statement Repudiating Meyer Paper", author = "National Center for Science Education", date = "September 7 and October 24, 2004", url = "https://ncse.ngo/bsw-strengthens-statement-repudiating-meyer-paper", note = "Read directly. Both reproduce the council's statements in full." },
+    { title = "Teleological Arguments for God's Existence, Stanford Encyclopedia of Philosophy", author = "Del Ratzsch and Jeffrey Koperski", date = "2005, revised 2026", locator = "section 4.1", url = "https://plato.stanford.edu/entries/teleological-arguments/", note = "Read directly." },
+    { title = "Dover Voters Choose Good Science at Polls; Returning to Normal in Dover", author = "National Center for Science Education", date = "November 9, 2005, and January 5, 2006", url = "https://ncse.ngo/returning-normal-dover", note = "Read directly." },
+    { title = "Intelligent Design Will Survive: Kitzmiller v. Dover, Montana Law Review 68", author = "David DeWolf, John G. West and Casey Luskin", date = "2007", locator = "pp. 7–57", url = "https://scholarworks.umt.edu/mlr/vol68/iss1/2", note = "The article was not opened; it is quoted through Hofman (2013)." },
+    { title = "Kennedy v. Bremerton School District, No. 21-418", author = "Supreme Court of the United States", date = "June 27, 2022", url = "https://www.law.cornell.edu/supremecourt/text/21-418", note = "Opinion consulted directly in the passages cited." },
+    { title = "Senate Bill 280, as introduced and as enrolled", author = "West Virginia Legislature", date = "2024", url = "https://www.wvlegislature.gov/Bill_Text_HTML/2024_SESSIONS/RS/bills/sb280%20sub1%20enr.pdf", note = "Both texts read directly. Signed on March 22, 2024." },
+    { title = "Council of Europe Approves Resolution Against Creationism", author = "National Center for Science Education", date = "October 4, 2007", url = "https://ncse.ngo/council-europe-approves-resolution-against-creationism", note = "Read directly. Quotes Resolution 1580." },
+    { title = "UFO Group Supports Intelligent Design", author = "National Center for Science Education", date = "November 25, 2002", url = "https://ncse.ngo/ufo-group-supports-intelligent-design", note = "Read directly. Quotes the Raëlian press release of November 15, 2002." },
+    { id = "crick-orgel-directed-panspermia", locator = "Icarus 19, pp. 341–346", note = "Not opened; described and quoted through Orlic, and described in the testimony at Dover." },
+    { title = "The Origins of Directed Panspermia, Scientific American guest blog", author = "Christian Orlic", date = "January 9, 2013", url = "https://www.scientificamerican.com/blog/guest-blog/the-origins-of-directed-panspermia/", note = "Read directly. By a student of the theory's history." },
+    { title = "Lies, Damned Lies, Statistics, and Probability of Abiogenesis Calculations, TalkOrigins Archive", author = "Ian Musgrave", url = "http://www.talkorigins.org/faqs/abioprob/abioprob.html", note = "Read directly. A critic of Hoyle's argument." },
+    { title = "His Holiness Rael Endorses Intelligent Design, The Panda's Thumb", author = "Nick Matzke", date = "March 25, 2004", url = "https://pandasthumb.org/archives/2004/03/his-holiness-ra.html", note = "Read directly for its quotation of the Raëlian press release of March 24, 2004." },
+    { id = "intelligent-design-message-from-the-designers", locator = "pp. xix–xx (foreword by Anthony Grey); pp. 366–367 (Author's Postscript)", note = "Read directly in the English edition of 2005." },
+    { id = "is-god-a-space-alien-the-cosmology-of-the-ra-lian-church", locator = "p. 45", note = "Read directly." },
+    { title = "Review of Robert T. Pennock, Tower of Babel: The Evidence against the New Creationism, Reports of the National Center for Science Education 19 (6)", author = "Eugenie C. Scott", url = "https://ncse.ngo/review-tower-babel", note = "Read directly; Pennock's book (MIT Press, 1999; the review cites the printing of 2000) is cited through it." },
+    { id = "the-book-which-tells-the-truth", locator = "2:24; 5:58; 5:62–64", note = "The dictated Messages of 1973, published in 1974." },
+    { id = "lets-welcome-the-extraterrestrials", locator = "1:89–93; 1:194–196; 4:2–25", note = "First published in French in 1979. Chapter 1 gives Raël's own answers; chapter 4 opens with the signed essay of Marcel Terrusse, his own view. Neither is part of the Messages." },
+    { id = "signature-in-the-cell", note = "Not opened; listed for its title and date, which Ratzsch and Koperski give." },
+    { title = "Epperson v. Arkansas, 393 U.S. 97 (1968)", author = "Supreme Court of the United States", date = "November 12, 1968", url = "https://www.law.cornell.edu/supremecourt/text/393/97", note = "Opinion consulted directly in the passages cited." },
+    { title = "Camreta v. Greene, 563 U.S. 692 (2011)", author = "Supreme Court of the United States", date = "May 26, 2011", locator = "note 7", url = "https://www.law.cornell.edu/supct/html/09-1454.ZO.html", note = "Consulted directly for its note on the reach of district court rulings." },
+    { title = "DNA and Other Designs, First Things", author = "Stephen C. Meyer", date = "April 2000", url = "https://www.firstthings.com/article/2000/04/dna-and-other-designs", note = "Read directly. The argument from information in Meyer's own words." },
+    { title = "Science and Design, First Things", author = "William A. Dembski", date = "October 1998", url = "https://www.firstthings.com/article/1998/10/science-and-design", note = "Read directly. The design criterion in Dembski's own words." },
+    { title = "Editor Attacked over ‘Intelligent Design’ Article, The Washington Post, reprinted by NBC News", author = "Michael Powell", date = "August 18, 2005", url = "https://www.nbcnews.com/id/wbna9002297", note = "Read directly in the NBC News reprint." },
+    { title = "Living in the Material World: Why Intelligent Design in Public Schools Is No Threat to the Establishment Clause, Regent University Law Review 25", author = "Ryan Hofman", date = "2013", locator = "pp. 471–495", url = "https://progdb.regent.edu/acad/schlaw/student_life/studentorgs/lawreview/docs/issues/v25n2/07Hofmanvol.25.2.pdf", note = "Read directly in the passages cited. A student note in favor of ID; quotes DeWolf, West and Luskin." },
+    { title = "Defending Intelligent Design after Dover, Washington Examiner", author = "Patrick W. Gavin", date = "July 19, 2006", url = "https://www.washingtonexaminer.com/opinion/392761/patrick-w-gavin-defending-intelligent-design-after-dover/", note = "Read directly. An interview with the authors of Traipsing into Evolution (2006), with an excerpt from p. 30." },
+    { id = "scientific-creationism-a-study-of-the-ra-lian-church-in-christopher-partridge-ed", locator = "pp. 45–61", note = "Not opened. The label is cited through Flaherty." },
+    { title = "International Raëlian Movement, in Critical Dictionary of Apocalyptic and Millenarian Movements", author = "Robert Pearson Flaherty", date = "2021", url = "https://www.cdamm.org/articles/international-raelian-movement", note = "Read directly." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Philosophical and scientific doctrine that the functional complexity of biological systems is best explained by intelligent design"],
-    ["two_senses", "Broad sense: any design-by-intelligence doctrine, with antecedents reaching back to Aristotelian teleology and the medieval scholastic tradition. Narrow sense: the specific American intellectual movement c. 1991 onward associated with the Discovery Institute."],
-    ["foundational_modern_text", "Phillip E. Johnson, *Darwin on Trial* (Regnery Gateway, 1991)"],
-    ["key_movement_figures", "Phillip E. Johnson (1940–2019); Michael Behe (b. 1952); William Dembski (b. 1960); Stephen C. Meyer (b. 1958); Jonathan Wells (b. 1942); Paul Nelson; Jay Richards; Douglas Axe"],
-    ["principal_organisations", "Discovery Institute (Seattle, founded 1991); Center for Science and Culture (founded 1996, originally Center for the Renewal of Science and Culture)"],
-    ["foundational_arguments", "Irreducible complexity (Behe 1996); specified complexity / the design inference (Dembski 1998); the fine-tuning of physical constants; the origin of biological information; abiogenesis difficulty"],
-    ["historical_antecedents", "Aristotelian teleology; the medieval scholastic tradition (Aquinas's fifth way); William Paley's *Natural Theology* (1802); the broader 19th-century natural theology tradition"],
-    ["foundational_critique", "David Hume, *Dialogues Concerning Natural Religion* (1779); Charles Darwin, *On the Origin of Species* (1859); the broader mainstream evolutionary-biology tradition"],
-    ["landmark_court_case", "Kitzmiller v. Dover Area School District (M.D. Pa. 2005), Judge John E. Jones III; 139-page ruling that ID is not science and that teaching it in public schools violates the Establishment Clause"],
-    ["relevant_scientific_alternative", "Francis Crick and Leslie E. Orgel, \"Directed Panspermia,\" *Icarus* 19 (1973): 341–346; Crick, *Life Itself* (1981) — the proposal that life on Earth may have been deliberately seeded by an extraterrestrial intelligence, the closest mainstream-scientific cognate of the framework's position"],
-    ["framework_position", "The core ID claim (biological systems are best explained by intelligent design) is reinterpreted as: terrestrial biological complexity, particularly humans, is the product of deliberate engineering by the Elohim, a non-terrestrial biological civilisation. The corpus's position is closer to the Crick-Orgel directed-panspermia hypothesis than to the contemporary ID movement, sharing with ID the central design claim while differing on the designer's identity, on the relationship to evolutionary biology, and on the political-religious context."],
+    ["type", "Argument about origins; American movement"],
+    ["claim", "Some features of life or the universe are best explained by an intelligent cause"],
+    ["older_form", "The design argument for the existence of God"],
+    ["name_in_current_use", "Since *Of Pandas and People* (1989)"],
+    ["main_center", "Center for Science and Culture, Discovery Institute, Seattle (since 1996)"],
+    ["main_arguments", "Irreducible complexity; specified complexity; biological information; fine-tuning"],
+    ["leading_case", "*Kitzmiller v. Dover Area School District* (2005)"],
+    ["scientific_standing", "Not accepted as science by scientific organizations"],
 ]
 +++
 
-**Intelligent Design** (ID) is, in the broad sense, the claim that the functional
-organization of living things — the way biological parts fit together toward a
-working whole — is better explained by an intelligent designer than by wholly
-undirected natural processes. In the narrow and more familiar sense, the term
-names a specific American movement that built this claim into a structured set of
-arguments, developed from the early 1990s onward by the **Discovery Institute**
-and figures such as Phillip Johnson, Michael Behe, William Dembski, and Stephen
-Meyer. That movement's arguments were tested in court and rejected as non-science
-in the 2005 *Kitzmiller v. Dover* ruling.
-
-The phrase carries a second, easily missed meaning here. The
-[Raëlian](../raelism/) source material — *Le Livre qui dit la vérité* (1974) and
-its sequels — was collected in English under the title *Intelligent Design:
-Message from the Designers*, and the [Wheel of Heaven](../wheel-of-heaven/)
-framework uses the words in that sense: life on Earth was intelligently designed,
-by the [Elohim](../elohim/). The framework therefore agrees with the bare design
-claim while standing well apart from the American ID movement. The difference is
-the designer. For the movement, the designer is left publicly unnamed but
-functions, on its own strategy documents, as the Abrahamic God — a supernatural
-being beyond investigation. For the framework, the designer is physical: a
-biological civilization that engineered terrestrial life with tools continuous
-with the genetic engineering our own biology is now developing. That places the
-framework's reading closer to a serious if minority scientific hypothesis —
-Francis Crick and Leslie Orgel's 1973 *directed panspermia* — than to theistic
-ID.
-
-This entry keeps the three apart: the design argument and the movement that
-carries its name today; the framework's own physical-designer claim; and the
-verdict of mainstream science, which rejects ID as science and which the
-framework does not dispute on its own terms.
-
-## The design argument before the movement
-
-The inference from complex, well-fitted structure to a designing mind is old.
-Aristotle's natural philosophy already reasoned from the purposive organization
-of living things, and Thomas Aquinas made a version of the argument the fifth of
-his five ways of demonstrating God's existence (c. 1265–1274). Its most
-influential statement is William Paley's *Natural Theology* (1802) and its
-**watchmaker analogy**: a watch found on a heath, unlike a stone, so plainly
-shows contrivance toward a purpose that one must infer a watchmaker — and, Paley
-argued, every organ of every living thing shows the same contrivance to a far
-greater degree. For a generation of English naturalists this was simply how
-biological complexity was understood.
-
-Two developments unsettled it. David Hume's *Dialogues Concerning Natural
-Religion* (published 1779) had already pressed the argument hard through the
-character Philo: the analogy between organism and artifact is weaker than it
-looks; even granting a designer, the argument establishes little about the
-designer's nature — it might be limited, plural, or unlike the God of tradition;
-and the designer, if itself complex, would seem to need a designer in turn,
-opening a regress. Then in 1859 Charles Darwin's *On the Origin of Species*
-supplied a mechanism — undirected variation filtered by differential survival —
-by which the appearance of design could arise without a designer. The design
-argument did not vanish, but after Darwin it could no longer rest on the bare
-claim that complexity requires design; it had to show why particular biological
-features could not have evolved. That demand is what gave the modern movement its
-shape.
-
-## The Intelligent Design movement
-
-The movement that now owns the phrase "Intelligent Design" is a distinct
-historical thing, and it is worth separating carefully from both the older design
-argument and the framework's reading.
-
-Its immediate origin is legal. In 1987 the U.S. Supreme Court, in *Edwards v.
-Aguillard*, ruled that teaching "creation science" in public schools violated the
-Establishment Clause of the Constitution. The decision closed the door on
-explicit creationism in the science classroom, and Intelligent Design emerged in
-its place. The transition left a documentary fingerprint: drafts of the textbook
-*Of Pandas and People* (1989) were revised, after *Edwards*, to swap
-"creationist" for "design proponent" throughout — one botched edit produced the
-hybrid word "cdesign proponentsists," later cited in court as evidence that ID
-was creationism relabeled.
-
-The movement's institutional center is the **Discovery Institute**, a Seattle
-think tank founded in 1991, and its **Center for Science and Culture** (1996). An
-internal strategy memo leaked in 1999, the **Wedge Document**, stated the aim
-plainly: to "defeat scientific materialism" and to replace it with "the theistic
-understanding that nature and human beings are created by God." However the
-movement described its designer in public — deliberately unnamed, to preserve a
-claim to neutrality — its own strategy identified that designer with God. This is
-the decisive point of contrast with the Wheel of Heaven reading, whose designer
-is physical rather than divine.
-
-Its principal figures and arguments are well defined. Phillip Johnson's *Darwin
-on Trial* (1991) set the movement's agenda. Michael Behe's *Darwin's Black Box*
-(1996) introduced **irreducible complexity** — the claim that systems such as the
-bacterial flagellum, needing all their parts at once to function, could not have
-been assembled in selectable steps. William Dembski's *The Design Inference*
-(1998) offered **specified complexity**, a proposed statistical filter for
-telling design from chance. Stephen Meyer's *Signature in the Cell* (2009) argued
-that the information carried in DNA is best explained by a mind. Alongside these
-runs the older **fine-tuning** argument, that the physical constants of the
-universe are improbably well-suited to life.
-
-Mainstream biology has answered each in turn — irreducible complexity by the
-co-option of parts that first served other functions (the flagellum's components
-have homologues in the bacterial secretion system), specified complexity by
-disputing how its probabilities are even to be computed, the information argument
-by the ongoing, unfinished science of life's origins. Whatever one makes of the
-replies, the framework's stake in these particular arguments is limited: it does
-not need the strong claim that *all* biological complexity resists an
-evolutionary account. Its claim is narrower, and about specific engineering
-events; it is developed on its own grounds below.
-
-## The Wheel of Heaven reading
-
-The framework agrees with the design argument's core intuition — that the
-functional complexity of terrestrial life, and of humanity above all, is the work
-of intelligence rather than of undirected chemistry — and then parts from the ID
-movement on almost everything else.
-
-On the reading developed from the [Raëlian](../raelism/) source material, life on
-Earth did not assemble itself from unguided chemistry. {% <claim type="framework" id="woh-claim-0001"> %}It was **designed and
-synthesized** by the [Elohim](../elohim/), an advanced civilization from a world
-outside the solar system, who built terrestrial plants, animals, and finally
-humanity in laboratories and released them into a prepared biosphere.{% </claim> %} The
-[Genesis](../genesis/) creation account is read as a compressed record of that
-work — the "days" as ordered phases of engineering, the making of humanity "in
-our image" as the deliberate modeling of a species on its makers — and
-[Eden](../eden/) as the enclosed laboratory where the first human lineage was
-made. These are foundational claims of the framework, stated here as the corpus
-states them and not endorsed by mainstream science.
-
-What separates this from the ID movement is not the design inference but the
-designer. Three differences carry the weight.
-
-**The designer is physical.** The Elohim are not a metaphysical or supernatural
-cause but biological beings with a technology some tens of thousands of years
-ahead of ours. Their work is, in principle, the kind of thing that could leave
-traces — in the genome, in the archaeological record — and so an object of
-investigation rather than an article of faith. The ID movement's designer,
-identified in its own documents with God, is by definition beyond such
-investigation. On this axis the framework sits closer to ordinary science than
-the movement does: its designer belongs to the same natural order as
-[genetic engineering](../genetic-engineering/) and [astrobiology](../astrobiology/).
-
-**It is not anti-evolutionary.** The framework does not deny natural selection or
-reject the deep-time history of life. It reads the Elohim as having engineered
-particular organisms — humanity above all — on top of a biosphere that itself
-involved evolutionary processes, not as having conjured every species from
-nothing. Its one sharp divergence from mainstream biology is narrow and datable:
-it places the synthesis of anatomically modern humans at roughly 13,000 years
-ago, against the mainstream figure of some 200,000 years, and it treats that
-tension openly as an unresolved question rather than smoothing it over. The
-[pantropy](../pantropy/) entry develops the human-synthesis reading in detail.
-
-**It carries no political-religious program.** The ID movement is embedded in
-American religious politics; the framework is not. It reaches instead for its
-scientific cognate. In 1973 Francis Crick — co-discoverer of the structure of DNA
-— and Leslie Orgel proposed, in a peer-reviewed paper, that life on Earth might
-have been deliberately seeded by an extraterrestrial civilization: *directed
-panspermia*. Crick and Orgel left the seeding civilization abstract. The framework
-supplies what they left blank — the makers, the method, and a claimed contact
-history — while conceding, as they did, that the idea is not demonstrated. The
-convergence in vocabulary is real and worth stating precisely: two of the leading
-molecular biologists of the century entertained the general shape of the claim,
-even as science rejects the framework's particular account. The point is
-developed in the [astrobiology](../astrobiology/) and
-[genetic engineering](../genetic-engineering/) entries.
-
-The framework also answers Hume's old regress in a way traditional design
-arguments cannot. Where classical ID halts the regress by positing a first,
-uncreated designer — God — the corpus lets it run. The Elohim were themselves
-engineered by an earlier civilization, which was engineered by an earlier one,
-along the [Cosmic Chain](../cosmic-chain/) of makers and
-[Forerunners](../forerunners/) that reaches back beyond any first link the source
-material claims to know (the point is pressed in the [Infinity](../infinity/) and
-[cosmic pluralism](../cosmic-pluralism/) entries). Design, on this reading, is not
-the signature of a unique supreme intelligence but the ordinary work of
-civilizations that reach maturity — including, before long, our own. The
-framework reads today's [genetic engineering](../genetic-engineering/),
-[synthetic biology](../synthetic-biology/), and
-[synthetic genomics](../synthetic-genomics/) as humanity beginning to recover the
-designer's craft: a marker of the [Apocalypse](../apocalypse/)-age transition, and
-preparation for the [Great Return](../great-return/).
-
-## Mainstream science and the Kitzmiller ruling
-
-Two verdicts have to be kept apart, because the framework accepts both.
-
-The first is mainstream science's verdict on the ID movement, which is settled:
-ID is not science. The National Academy of Sciences (2008) and the American
-Association for the Advancement of Science (2002) have both said as much, and the
-reasons are specific. ID generates no testable predictions; its design inference
-is drawn after the fact rather than used to predict anything. Its signature
-arguments have been answered within evolutionary biology. It has produced no
-sustained peer-reviewed research program in the decades since *Darwin on Trial*.
-And its own history — the Wedge Document, the *Pandas* editing trail — makes its
-claim to religious neutrality hard to credit.
-
-Those threads were pulled together in court. In *Kitzmiller v. Dover Area School
-District* (2005), eleven parents challenged a Pennsylvania school board that had
-required biology teachers to present ID as an alternative to evolution. Judge
-John E. Jones III — a conservative appointee — heard six weeks of testimony and
-issued a 139-page ruling that ID is not science, that it is "creationism
-relabeled" rather than an independent scientific position, and that teaching it in
-public-school science classes violates the Establishment Clause. The decision did
-not dissolve the movement, but it ended its bid for the classroom.
-
-The framework does not contest any of this, and it takes care not to smuggle its
-own claim in under the movement's. The distance it keeps from theistic ID does not
-exempt its own reading from scrutiny. The standing objection to directed
-panspermia in every form applies to the framework too: naming a prior
-civilization does not solve the origin-of-life problem but relocates it, adding an
-unobserved civilization without shrinking the mystery. There is no independent
-physical evidence — no laboratory signature, no artifact, no confirmed contact —
-for an engineered origin of terrestrial life, and Carl Sagan's rule that
-extraordinary claims require extraordinary evidence applies with full force. The
-corpus rests its case on a reading of ancient texts and a contact narrative that
-science does not accept as data, and it says so plainly.
-
-What it claims is narrower, and worth holding onto. Science has itself raised the
-possibility of deliberate design — tentatively, in Crick and Orgel — and the
-framework states its own commitments openly, keeping the line visible between what
-the canon asserts and what has been demonstrated. Mainstream science and the
-framework agree that the origin and design of life is a real and unsettled
-question, among the most consequential a civilization can ask. They differ on
-whether it has already been answered — and on whether the answer is written in the
-genome or in the texts.
-
-## See also
-
-- [Genesis Toolbox](../genesis-toolbox/)
-- [Elohim](../elohim/)
-- [Genetic engineering](../genetic-engineering/)
-- [Astrobiology](../astrobiology/)
-- [Pantropy](../pantropy/)
-- [Synthetic biology](../synthetic-biology/)
-- [Synthetic genomics](../synthetic-genomics/)
-- [Life engineering](../life-engineering/)
-- [Genesis](../genesis/)
-- [Eden](../eden/)
-- [Cosmic Chain](../cosmic-chain/)
-- [Cosmic pluralism](../cosmic-pluralism/)
-- [Cosmic evolution](../cosmic-evolution/)
-- [Forerunners](../forerunners/)
-- [Apocalypse](../apocalypse/)
-- [Great Return](../great-return/)
-- [Infinity](../infinity/)
-- [Neo-Euhemerism](../neo-euhemerism/)
-- [Ancient Astronaut Hypothesis](../ancient-astronaut-hypothesis/)
-- [Raëlism](../raelism/)
-- [List of exegetic readings](../list-of-exegetic-readings/)
-
-## External links
-
-- [Intelligent Design | Wikipedia](https://en.wikipedia.org/wiki/Intelligent_design)
-- [Intelligent Design | Britannica](https://www.britannica.com/topic/intelligent-design)
-- [Directed Panspermia (Crick & Orgel 1973) | ScienceDirect](https://www.sciencedirect.com/science/article/abs/pii/0019103573901103)
-- [Kitzmiller v. Dover Area School District (M.D. Pa. 2005) | Court ruling](https://www.pamd.uscourts.gov/sites/pamd/files/opinions/05v2688.pdf)
-- [Discovery Institute Center for Science and Culture](https://www.discovery.org/id/)
-
-## References
-
-Vorilhon, Claude (Raël). *Le Livre qui dit la vérité* (1974) and *Les extra-terrestres m'ont emmené sur leur planète* (1976), collected as *Message from the Designers* (Raëlian Foundation, current English edition). [Primary source for the framework's reading of the Elohim as the designers of terrestrial life.]
-
-Crick, F. H. C., and L. E. Orgel. "Directed Panspermia." *Icarus* 19, no. 3 (1973): 341–346. [The foundational mainstream-scientific paper proposing that life on Earth may have been deliberately seeded by an extraterrestrial intelligence; the closest scientific cognate of the framework's position.]
-
-Crick, Francis. *Life Itself: Its Origin and Nature*. Simon & Schuster, 1981.
-
-Paley, William. *Natural Theology; or, Evidences of the Existence and Attributes of the Deity*. London: R. Faulder, 1802. [The foundational modern formulation of the watchmaker analogy and the broader design argument.]
-
-Hume, David. *Dialogues Concerning Natural Religion*. Posthumous edition, 1779. [The foundational critique of the design argument.]
-
-Aquinas, Thomas. *Summa Theologiae*, Part I, Question 2, Article 3. c. 1265–1274. [The medieval scholastic articulation of the design argument as the fifth of the Five Ways.]
-
-Darwin, Charles. *On the Origin of Species by Means of Natural Selection*. John Murray, 1859. [The foundational work establishing the evolutionary mechanism that transformed the landscape of design arguments.]
-
-Johnson, Phillip E. *Darwin on Trial*. Regnery Gateway, 1991. [The foundational text of the modern Intelligent Design movement.]
-
-Behe, Michael J. *Darwin's Black Box: The Biochemical Challenge to Evolution*. Free Press, 1996. [The foundational biochemical argument for ID, introducing irreducible complexity.]
-
-Behe, Michael J. *The Edge of Evolution: The Search for the Limits of Darwinism*. Free Press, 2007.
-
-Dembski, William A. *The Design Inference: Eliminating Chance Through Small Probabilities*. Cambridge University Press, 1998. [The foundational mathematical-philosophical argument for ID, introducing specified complexity and the explanatory filter.]
-
-Dembski, William A. *No Free Lunch: Why Specified Complexity Cannot Be Purchased Without Intelligence*. Rowman & Littlefield, 2002.
-
-Meyer, Stephen C. *Signature in the Cell: DNA and the Evidence for Intelligent Design*. HarperOne, 2009.
-
-Meyer, Stephen C. *Darwin's Doubt: The Explosive Origin of Animal Life and the Case for Intelligent Design*. HarperOne, 2013.
-
-Meyer, Stephen C. *Return of the God Hypothesis: Three Scientific Discoveries That Reveal the Mind Behind the Universe*. HarperOne, 2021.
-
-Wells, Jonathan. *Icons of Evolution: Science or Myth? Why Much of What We Teach About Evolution Is Wrong*. Regnery, 2000.
-
-Davis, Percival, and Dean H. Kenyon. *Of Pandas and People: The Central Question of Biological Origins*. Foundation for Thought and Ethics, 1989 (and subsequent editions). [The textbook at the center of the Kitzmiller case, with the "cdesign proponentsists" editing artifact evidencing the creationism-to-ID terminology transition.]
-
-*Kitzmiller v. Dover Area School District*, 400 F. Supp. 2d 707 (M.D. Pa. 2005). Judge John E. Jones III. [The landmark federal court ruling that ID is not science.]
-
-Forrest, Barbara, and Paul R. Gross. *Creationism's Trojan Horse: The Wedge of Intelligent Design*. Oxford University Press, 2004. [The principal critical academic treatment of the modern ID movement, documenting the Wedge Document and the broader political-religious context.]
-
-Pennock, Robert T. *Tower of Babel: The Evidence Against the New Creationism*. MIT Press, 1999.
-
-Miller, Kenneth R. *Finding Darwin's God: A Scientist's Search for Common Ground Between God and Evolution*. HarperCollins, 1999. [Scientific engagement with ID by a mainstream evolutionary biologist who is also a Christian.]
-
-Miller, Kenneth R. *Only a Theory: Evolution and the Battle for America's Soul*. Viking, 2008.
-
-Sober, Elliott. *Evidence and Evolution: The Logic Behind the Science*. Cambridge University Press, 2008. [Philosophical-scientific engagement with the design argument and its evidential structure.]
-
-Sagan, Carl, and I. S. Shklovskii. *Intelligent Life in the Universe*. Holden-Day, 1966. [Mid-20th-century scientific engagement with the broader question of extraterrestrial intelligence and the possibility of cosmic design.]
-
-Sendy, Jean. *La Lune, clé de la Bible*. Julliard, 1968. [The principal philological-historiographic engagement with the Genesis design content in the broader neo-euhemerist tradition.]
-
-Sendy, Jean. *Ces dieux qui firent le ciel et la terre*. Robert Laffont, 1969.
-
-Biglino, Mauro. *La Bibbia non è un libro sacro*. Mondadori, 2012. [The contemporary philological reading of the Hebrew Bible that informs the framework's broader interpretive work, including the Genesis engineering content.]
-
-Wallis, Paul. *Escaping from Eden: Does Genesis Teach That the Human Race Was Created by God or Engineered by ETs?* 6th Books, 2020.
-
-Ginsburg, Idan, and Manasvi Lingam. "The History and Origins of Directed Panspermia." *Research Notes of the AAS* 5, no. 6 (2021): 154.
-
-Sleator, Roy D., and Niall Smith. "Directed Panspermia: A 21st Century Perspective." *Science Progress* 100, no. 2 (2017): 187–193.
-
-"Intelligent design." *Wikipedia*. <https://en.wikipedia.org/wiki/Intelligent_design>
-
-"Directed panspermia." *Wikipedia*. <https://en.wikipedia.org/wiki/Directed_panspermia>
-
-"Kitzmiller v. Dover Area School District." *Wikipedia*. <https://en.wikipedia.org/wiki/Kitzmiller_v._Dover_Area_School_District>
-
-"William Paley." *Wikipedia*. <https://en.wikipedia.org/wiki/William_Paley>
-
-"Watchmaker analogy." *Wikipedia*. <https://en.wikipedia.org/wiki/Watchmaker_analogy>
+**Intelligent design** (ID) is the claim that some features of living things, or of the universe, are best explained by an intelligent cause and not by undirected natural processes.
+The name belongs above all to a movement that arose in the United States after 1987, when the Supreme Court struck down a law that tied the teaching of evolution to the teaching of creationism.
+Since 1996 its center has been the Discovery Institute in Seattle, and its best-known authors are the law professor Phillip Johnson, the biochemist Michael Behe, the mathematician and philosopher William Dembski and the philosopher of science Stephen Meyer.
+
+The underlying argument, from the order of nature to a designing mind, is as old as Greek philosophy.
+Scientific organizations hold that ID is not science, and in *Kitzmiller v. Dover Area School District* (December 20, 2005) a federal court found that it is a form of creationism and may not be taught as an alternative to evolution in public school science classes.
+
+The movement leaves the designer unnamed, although many of its leading advocates believe that it is God.
+{% <wiki slug="raelism"> %}Raëlism{% </wiki> %}, whose books have taught since 1974 that scientists from another planet made life on Earth, adopted the name between 2002 and 2005 for designers who are not divine.
+
+## Definition and name
+
+Testifying in 2005, Behe described ID as a theory that “looks to see if aspects of life exhibit a purposeful arrangement of parts”.
+He agreed that it does not say who the designer is, how the design was carried out or when, and that it “takes no position on the age of the earth”.{{ <cite id="1" text="[1]" title="Testimony of Michael Behe, October 17 and 18, 2005" /> }}
+
+The *design argument* is a philosophical argument for the existence of God.
+*Creationism*, in the usual American sense, defends the account of {% <wiki slug="genesis"> %}Genesis{% </wiki> %}: separate creation of living kinds and a worldwide flood, and in its best-known form an Earth only thousands of years old.
+*Intelligent design* claims to detect design from biological evidence alone, without appeal to the Bible.
+
+The words are older than the movement.
+The biologist Nick Matzke, a critic of the movement, notes examples in *Scientific American* in 1847 and in a letter of Charles Darwin in 1861.
+As the name of a theory he traces the term to the school textbook *Of Pandas and People* (1989).{{ <cite id="2" text="[2]" title="Matzke, The True Origin of “Intelligent Design”" /> }}
+
+## Background: the design argument
+
+In Xenophon's *Memorabilia* (4th century BCE) Socrates points to eyelids that close “as with folding doors” and asks whether such things are “products of chance or intelligence”.{{ <cite id="3" text="[3]" title="Xenophon, Memorabilia 1.4" /> }}
+Cicero has a Stoic argue in *On the Nature of the Gods* (45 BCE) that nobody who sees a sundial or a water clock believes that it shows the hours by chance, and that the universe deserves the same judgment.{{ <cite id="4" text="[4]" title="Cicero, On the Nature of the Gods 2.34" /> }}
+In India the Nyāya school of philosophy argued in the same way for an intelligent maker of the world.
+Its classic statement is by Udayana, who is usually placed in the 11th or 12th century CE, and the materialist Cārvāka school attacked arguments of this kind.{{ <cite id="5" text="[5]" title="Kronen and Menssen, The Nyāyakusumāñjali's Injection of Revelation into Philosophy" /> }}
+Thomas Aquinas, in the *Summa Theologiae* (about 1265–1274), compared natural things that act for an end to an arrow directed by an archer, and concluded that “some intelligent being exists by whom all natural things are directed to their end; and this being we call God”.{{ <cite id="6" text="[6]" title="Aquinas, Summa Theologiae I, q. 2, a. 3" /> }}
+
+The English clergyman William Paley gave the argument its most famous form in *Natural Theology* (1802).
+Whoever finds a watch on a heath concludes that it “must have had a maker”, and the eye shows the same signs of contrivance as a telescope.{{ <cite id="natural-theology-or-evidences-of-the-existence-and-attributes-of-the-deity-the-w" text="[7]" title="Paley, Natural Theology, chapters 1 and 3" /> }}
+The Scottish philosopher David Hume had already raised the main objections in his *Dialogues Concerning Natural Religion* (1779).
+The likeness between the world and a machine is weak, and even if it holds, the evidence does not show a single or perfect maker: “why may not several deities combine in contriving and framing a world?”
+A designing mind, moreover, would need a cause in its turn: “Have we not the same reason to trace that ideal world into another ideal world, or new intelligent principle?”{{ <cite id="dialogues-concerning-natural-religion-the-foundational-critique-the-inferred-des" text="[8]" title="Hume, Dialogues, parts 2, 4 and 5" /> }}
+
+Charles Darwin's *On the Origin of Species* (1859) offered an explanation of adaptation that needed no designer, natural selection acting on small inherited differences.
+Darwin also named a test: if any complex organ could be shown not to have formed “by numerous, successive, slight modifications, my theory would absolutely break down”.{{ <cite id="on-the-origin-of-species" text="[9]" title="Darwin, On the Origin of Species, chapter 6" /> }}
+Behe presents his own argument as an answer to this challenge.{{ <cite id="1" text="[1]" title="Testimony of Michael Behe, October 17, 2005" /> }}
+
+## The movement
+
+### From creation science to intelligent design
+
+Modern American creationism took shape after *The Genesis Flood* (1961) by John Whitcomb and Henry Morris, which defended a literal reading of Genesis by scientific arguments.{{ <cite id="10" text="[10]" title="Ruse, Creationism, sections 1–4" /> }}
+In *Epperson v. Arkansas* (November 12, 1968) the Supreme Court struck down an Arkansas law of 1928 against teaching human evolution, because it banned the theory “for the sole reason that it is deemed to conflict with a particular religious doctrine”.{{ <cite id="38" text="[38]" title="Epperson v. Arkansas, 393 U.S. 97" /> }}
+In *McLean v. Arkansas* (January 5, 1982) a federal district court struck down a law requiring balanced treatment of “creation science” and evolution.{{ <cite id="11" text="[11]" title="McLean v. Arkansas Board of Education" /> }}
+Its ruling ended the Arkansas law, but the decision of a district court is not binding on any other court.{{ <cite id="39" text="[39]" title="Camreta v. Greene, note 7" /> }}
+The question was settled for the whole country in *Edwards v. Aguillard* (June 19, 1987), when the Supreme Court, by seven votes to two, struck down a similar law of Louisiana because its primary purpose was to endorse a religious doctrine.
+It added that teaching “a variety of scientific theories about the origins of humankind” might be lawful if the intent was clearly secular.{{ <cite id="12" text="[12]" title="Edwards v. Aguillard, 482 U.S. 578" /> }}
+
+*Of Pandas and People* was being written at that moment.
+Its publisher, the Foundation for Thought and Ethics, had also produced *The Mystery of Life's Origin* (1984), by the chemist Charles Thaxton, Walter Bradley and Roger Olsen, and Thaxton was an editor of the new book.{{ <cite id="1" text="[1]" title="Testimony of Barbara Forrest, October 5, 2005" /> }}
+Drafts produced in the Dover case show that about 150 words of the “creation” family were replaced by “intelligent design” and related terms in 1987, soon after *Edwards*, while the definition stayed the same.{{ <cite id="kitzmiller-v-dover-area-school-district-400-f-supp-2d-707-m-d-pa-2005-judge-john" text="[13]" title="Kitzmiller v. Dover, 400 F. Supp. 2d 707" /> }}
+In one draft an incomplete replacement of “creationists” by “design proponents” left the word “cdesign proponentsists”, which the philosopher Barbara Forrest, an expert witness for the plaintiffs, found when she compared the versions.{{ <cite id="14" text="[14]" title="NCSE, “Cdesign Proponentsists”" /> }}
+
+### The Discovery Institute
+
+Johnson, who taught law at Berkeley, gave the movement its public start with *Darwin on Trial* (1991), which presented the dispute over evolution as a conflict between philosophies and not only between bodies of evidence.{{ <cite id="10" text="[10]" title="Ruse, Creationism, section 5" /> }}
+In 1996 the Discovery Institute set up the Center for the Renewal of Science and Culture, now the Center for Science and Culture.{{ <cite id="15" text="[15]" title="Discovery Institute, The “Wedge Document”: “So What?”" /> }}
+A plan of the center from 1998, known as the Wedge Document, became public in 1999.
+It names two governing goals: “To defeat scientific materialism and its destructive moral, cultural and political legacies” and “To replace materialistic explanations with the theistic understanding that nature and human beings are created by God.”{{ <cite id="16" text="[16]" title="The Wedge Document" /> }}
+
+Critics read the document as proof that ID is a religious program.
+The institute answered that it was an early fundraising proposal, that many of its fellows believe in God and “So what?”, and that a scientist “can make arguments for the intelligent design of life or the universe without making God a premise in the argument”.{{ <cite id="15" text="[15]" title="Discovery Institute, The “Wedge Document”: “So What?”" /> }}
+
+## Arguments and scientific criticism
+
+### Irreducible complexity
+
+Behe, a professor at Lehigh University, introduced the term in *Darwin's Black Box* (1996).
+An irreducibly complex system is “composed of several well-matched, interacting parts that contribute to the basic function, wherein the removal of any one of the parts causes the system to effectively cease functioning”.{{ <cite id="10" text="[10]" title="Behe 1996, p. 39, quoted in Ruse, section 7" /> }}
+Such a system, he argued, could not be built by small steps, because its precursors would not work and selection would have nothing to preserve.
+His main examples were the bacterial flagellum (a rotating tail driven by a molecular motor), the clotting of blood and the immune system.
+
+Critics reply that a part may have served another use before, and that a structure may lose the supports with which it was built, as a stone arch does.{{ <cite id="10" text="[10]" title="Ruse, Creationism, section 8" /> }}
+At Dover the cell biologist Kenneth Miller, a witness for the plaintiffs, pointed to the type III secretory system of bacteria, a subsystem that works by itself, as a possible precursor of the flagellum.{{ <cite id="kitzmiller-v-dover-area-school-district-400-f-supp-2d-707-m-d-pa-2005-judge-john" text="[13]" title="Kitzmiller v. Dover, “Whether ID is Science”" /> }}
+Behe answered that researchers disagree about which of the two came first, and that they “were taking the mechanism of natural selection and random mutation for granted. They were not demonstrating it.”{{ <cite id="1" text="[1]" title="Testimony of Michael Behe, October 19, 2005" /> }}
+On the immune system he was shown fifty-eight articles, nine books and several textbook chapters about its evolution.
+The judge wrote that Behe insisted they were not “good enough”.{{ <cite id="kitzmiller-v-dover-area-school-district-400-f-supp-2d-707-m-d-pa-2005-judge-john" text="[13]" title="Kitzmiller v. Dover, “Whether ID is Science”" /> }}
+In the transcript the phrase is the lawyer's, and Behe calls them “wonderful articles” but “addressed to a different subject”, since none gives a step-by-step account by mutation and selection.{{ <cite id="1" text="[1]" title="Testimony of Michael Behe, October 19, 2005" /> }}
+
+### Specified complexity and information
+
+Dembski's *The Design Inference* (1998) proposed a general test.
+An event is assigned to natural law, to chance or to design; it counts as designed when it is both very improbable and matches an independently given pattern, as a radio signal listing the prime numbers would.{{ <cite id="10" text="[10]" title="Ruse, Creationism, section 9" /> }}
+This criterion, he wrote in the same year, “belongs to probability and complexity theory, not to metaphysics and theology”, and applied “to the complex, information-rich structures of biology, it detects design”.{{ <cite id="41" text="[41]" title="Dembski, Science and Design" /> }}
+The philosophers Branden Fitelson, Christopher Stephens and Elliott Sober judged the account “deeply flawed”.
+The test reaches design only by eliminating the alternatives, they argued, and never asks how probable the evidence would be if design were true.{{ <cite id="17" text="[17]" title="Fitelson, Stephens and Sober, How Not to Detect Design" /> }}
+Dembski has since revised the book with Winston Ewert (2023).{{ <cite id="the-design-inference-eliminating-chance-through-small-probabilities-2nd-ed-speci" text="[18]" title="Dembski and Ewert, The Design Inference, second edition" /> }}
+
+Meyer applies the idea to the origin of life, at book length in *Signature in the Cell* (2009).{{ <cite id="signature-in-the-cell" text="[37]" title="Meyer, Signature in the Cell" /> }}
+Experience with codes and languages, he wrote in 2000, “indicates that such systems always come from an intelligent source”, and the sequences in DNA are such a system.
+He adds that design theory “does not constitute an argument from ignorance”, because it reasons from what intelligent agents are known to produce.{{ <cite id="40" text="[40]" title="Meyer, DNA and Other Designs" /> }}
+The philosopher Kenneth Einar Himma objects that we infer design from an inscription because we already know that beings able to write it exist; without such knowledge, improbability alone does not favor design.{{ <cite id="19" text="[19]" title="Himma, Design Arguments for the Existence of God" /> }}
+Critics also ask why a designer able to build a cell would leave harmful mutations in place; Dembski replies that his test assigns them to chance.{{ <cite id="10" text="[10]" title="Ruse, Creationism, sections 8 and 9" /> }}
+
+In August 2004 a paper by Meyer appeared in the *Proceedings of the Biological Society of Washington*.
+The society's council declared in September that it would have found the paper inappropriate for the journal, and in October that it did “not meet the scientific standards of the *Proceedings*”; it added that the former editor had handled the whole review process himself, without an associate editor.{{ <cite id="20" text="[20]" title="NCSE, statements of the Biological Society of Washington" /> }}
+The editor, the biologist Richard Sternberg, answered that the three scientists to whom he had sent the paper “were critical of the paper and gave 50 things to consider”, but held that “we should air the views”.{{ <cite id="42" text="[42]" title="Powell, The Washington Post, August 18, 2005" /> }}
+
+### Fine-tuning
+
+In physics, if certain constants of nature were slightly different, neither stars nor life would exist, and some authors conclude that they were set.
+The usual alternatives are that observers could only ever find themselves in a universe that permits them, and that there are many universes with different values.{{ <cite id="21" text="[21]" title="Ratzsch and Koperski, Teleological Arguments, section 4.1" /> }}
+
+### Standing in science
+
+The National Academy of Sciences of the United States stated in 1999 that “creationism, intelligent design, and other claims of supernatural intervention in the origin of life or of species are not science because they are not testable by the methods of science”.
+The American Association for the Advancement of Science said in 2002 that ID “has not proposed a scientific means of testing its claims”.
+Miller testified, “unrebutted” in the judge's word, that evolution, common descent and natural selection included, is “overwhelmingly accepted” by scientists.{{ <cite id="kitzmiller-v-dover-area-school-district-400-f-supp-2d-707-m-d-pa-2005-judge-john" text="[13]" title="Kitzmiller v. Dover, with the statements it quotes" /> }}
+
+As evidence for common descent Miller had shown on the first day of the trial that gorillas, chimpanzees and humans carry the same broken copy of the beta-globin gene, with “the exact same set of molecular mistakes”, and that human chromosome 2 bears the traces of two chromosomes, separate in other primates, that were joined in the human line.{{ <cite id="1" text="[1]" title="Testimony of Kenneth Miller, September 26, 2005" /> }}
+Behe testified that ID makes no claim about common descent and “focuses exclusively on the proposed mechanism of how complex biological structures arose”.{{ <cite id="1" text="[1]" title="Testimony of Michael Behe, October 18, 2005" /> }}
+
+Paul Nelson, a founding member of the movement, said in remarks read at the trial that the movement had “a bag of powerful intuitions” but “as yet, no general theory of biological design”.{{ <cite id="1" text="[1]" title="Testimony of Barbara Forrest, October 5, 2005" /> }}
+
+## In the courts
+
+### Kitzmiller v. Dover
+
+On October 18, 2004, the school board of Dover, Pennsylvania, resolved by six votes to three that students would be “made aware of gaps/problems in Darwin's theory and of other theories of evolution including, but not limited to, intelligent design”.
+A statement to be read in ninth-grade biology classes referred them to *Of Pandas and People*.
+Eleven parents sued on December 14, 2004, and the case was tried without a jury from September 26 to November 4, 2005, before Judge John E. Jones III in the federal court at Harrisburg.
+
+Jones decided for the parents on December 20, 2005.
+He held that the policy violated the Establishment Clause of the First Amendment, which bars any “law respecting an establishment of religion”, and the constitution of Pennsylvania.
+Its purpose and its effect were religious, and the history of *Pandas* supported the claim that ID is “creationism re-labeled”.
+On the question of science he wrote that “while ID arguments may be true, a proposition on which the Court takes no position, ID is not science”, for three reasons:
+
+- it breaks “the centuries-old ground rules of science by invoking and permitting supernatural causation”;
+- irreducible complexity rests on the “contrived dualism” of creation science, in which evidence against evolution counts as evidence for design;
+- its “negative attacks on evolution have been refuted by the scientific community”.
+
+The court barred the policy in the Dover schools.
+It added that ID should “continue to be studied, debated, and discussed”, and that evolution does not conflict with belief in a divine creator.{{ <cite id="kitzmiller-v-dover-area-school-district-400-f-supp-2d-707-m-d-pa-2005-judge-john" text="[13]" title="Kitzmiller v. Dover, 400 F. Supp. 2d 707" /> }}
+
+### After the ruling
+
+Dover's voters had replaced eight board members on November 8, 2005.
+The new board voted on January 4, 2006, not to appeal, so no higher court reviewed the decision.{{ <cite id="22" text="[22]" title="NCSE, reports on Dover, 2005–2006" /> }}
+David DeWolf, with John West and Casey Luskin of the Discovery Institute, answered it in the article “Intelligent Design Will Survive” (2007).
+Design theory, they argue, “does not try to address questions about whether the designer is natural or supernatural because such questions lie outside of the empirical domain of science”.{{ <cite id="23" text="[23]" title="DeWolf, West and Luskin, Intelligent Design Will Survive" /> }}{{ <cite id="43" text="[43]" title="Hofman, Living in the Material World, p. 475" /> }}
+West also held that the board's religious motive “alone was enough to invalidate the Dover policy”, so that the judge had no need to rule on science, and noted that the institute had opposed that policy.{{ <cite id="44" text="[44]" title="Gavin, Defending Intelligent Design after Dover" /> }}
+
+Some philosophers who reject creationism had already doubted, after *McLean*, that any rule separates science from non-science; Larry Laudan was the most prominent.
+The philosopher Thomas Nagel, an atheist, argued in 2008 against excluding ID from public school classes; Ruse, who reports both, disagrees.{{ <cite id="10" text="[10]" title="Ruse, Creationism, sections 4 and 12" /> }}
+
+The legal tests that Jones applied have since been given up: in *Kennedy v. Bremerton School District* (June 27, 2022), a case about a football coach's prayers, the Supreme Court said that it had “long ago abandoned *Lemon* and its endorsement test offshoot” in favor of “historical practices and understandings”.{{ <cite id="24" text="[24]" title="Kennedy v. Bremerton School District" /> }}
+A West Virginia bill of 2024 would at first have let teachers present intelligent design; the version enacted speaks only of answering students' questions about “scientific theories of how the universe and/or life came to exist”.{{ <cite id="25" text="[25]" title="West Virginia Senate Bill 280, 2024" /> }}
+In Europe the Parliamentary Assembly of the Council of Europe called ID “the latest, more refined version of creationism” in a resolution of October 4, 2007.{{ <cite id="26" text="[26]" title="NCSE, Council of Europe approves resolution against creationism" /> }}
+
+## The identity of the designer
+
+Behe told the court that he believes the designer to be God, and that this is no part of the scientific argument.{{ <cite id="1" text="[1]" title="Testimony of Michael Behe, October 18, 2005" /> }}
+Dembski has said that, as far as the evidence goes, the designer “could be an extraterrestrial”.{{ <cite id="27" text="[27]" title="NCSE, UFO Group Supports Intelligent Design" /> }}
+Jones noted that members of the movement “occasionally suggest that the designer could be a space alien or a time-traveling cell biologist”, but that “no serious alternative to God as the designer has been proposed” by any of them.{{ <cite id="kitzmiller-v-dover-area-school-district-400-f-supp-2d-707-m-d-pa-2005-judge-john" text="[13]" title="Kitzmiller v. Dover, 400 F. Supp. 2d 707" /> }}
+
+The relation to biblical creationism is close but not identity.
+The philosopher Michael Ruse, a critic who testified in the Arkansas case, writes that most ID authors accept a long history of the Earth and that most accept common descent.
+He nevertheless calls the movement “Creationism-lite”, because of shared aims, allies and religious motives.{{ <cite id="10" text="[10]" title="Ruse, Creationism, section 11" /> }}
+Young-earth creationists such as Nelson belong to it as well, under what its members call a “big tent”.{{ <cite id="1" text="[1]" title="Testimony of Barbara Forrest, October 5, 2005" /> }}
+
+## Designers without God
+
+### Directed panspermia
+
+In 1973 Francis Crick, who had shared the Nobel Prize for the structure of DNA, and the chemist Leslie Orgel proposed in the journal *Icarus* that life on Earth might have been sent here deliberately, as microorganisms in a spacecraft of another civilization (*directed panspermia*).
+They offered two weak clues, the single genetic code of all life and the part that the rare metal molybdenum plays in living things, and themselves called the idea “highly unorthodox” and a “bold speculation”.{{ <cite id="crick-orgel-directed-panspermia" text="[28]" title="Crick and Orgel, Directed Panspermia" /> }}{{ <cite id="29" text="[29]" title="Orlic, The Origins of Directed Panspermia" /> }}
+
+At Dover Behe cited the paper to show that “intelligent design does not exclude natural explanations”, though he found this one implausible.
+Miller called it “farfetched”, with no evidence for it, but “potentially testable” and not supernatural.{{ <cite id="1" text="[1]" title="Testimony of Kenneth Miller, September 27, and Michael Behe, October 18 and 19, 2005" /> }}
+Hume's question returns here, since the senders must have had an origin too.
+Asked about it, Behe answered that Crick and Orgel supposed that life might have arisen more easily under other conditions.{{ <cite id="1" text="[1]" title="Testimony of Michael Behe, October 19, 2005" /> }}
+
+The astronomer Fred Hoyle and the astrophysicist Chandra Wickramasinghe also placed the origin of life in space.
+Wickramasinghe told the Arkansas court in 1981 that comets had seeded the Earth; the judge remarked that the theory was not generally accepted but had been reached by scientific method.{{ <cite id="11" text="[11]" title="McLean v. Arkansas Board of Education, section IV(D)" /> }}
+Hoyle held that an origin of life by chance is too improbable to believe.
+The usual reply is that such calculations assume a single leap to a complex molecule, where research on the origin of life supposes many small steps.{{ <cite id="30" text="[30]" title="Musgrave, Probability of Abiogenesis Calculations" /> }}
+
+### Raëlism
+
+{% <wiki slug="rael"> %}Raël{% </wiki> %}'s first book (1974) reports the words of a visitor from another planet, one of the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}, who says of himself: “I am one of those who created life on Earth” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={24}> %}*The Book Which Tells the Truth* 2:24{% </libref> %}).
+In a later book (1979) Raël, speaking for himself, rejects both belief in an immaterial, almighty God and evolution by “successive random chance events”, and repeats the comparison with a watch and its maker ({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={194}> %}*Let's Welcome the Extraterrestrials* 1:194–196{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[36]" title="Let's Welcome the Extraterrestrials 1:194–196" /> }}
+
+The Messages also argue from improbability and from beauty.
+The visitor says that “an accidental evolution has very little chance of occurring so as to arrive at such a great variety of forms of life”, and that the spiral horns of ibexes and the blue or red feathers of birds, which answer no natural need, are “the work of our «artists»” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={63}> %}5:63{% </libref> %}).
+Of the makers themselves they say: “we too were created by other men who have today disappeared” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={58}> %}5:58{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[35]" title="The Book Which Tells the Truth 5:58–64" /> }}
+The question of a first origin thus moves back, as it does in directed panspermia, and Raël later continued the series “to Infinity” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={93}> %}*Let's Welcome* 1:93{% </libref> %}).
+The book of 1979 also prints an essay by Marcel Terrusse, a chemical engineer and Raëlian guide, who argues in his own name that mutations only damage or vary what exists and that evolution contradicts the law of entropy ({% <libref book="lets-welcome-the-extraterrestrials" chapter={4} verse={2}> %}4:2–25{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[36]" title="Let's Welcome the Extraterrestrials 1:93; 4:2–25" /> }}
+Creationists use the entropy argument too, and the usual reply is that order can grow locally where energy flows in, as it does from the Sun.{{ <cite id="10" text="[10]" title="Ruse, Creationism, section 2" /> }}
+
+The teaching is thus older than the American movement, and only the name was borrowed.
+A press release of November 15, 2002, supported “the Intelligent Design Movement and their attempt to promote the teaching of ID theory within science classes”.{{ <cite id="27" text="[27]" title="NCSE, UFO Group Supports Intelligent Design" /> }}
+Another, in March 2004, said that the “new concept” fitted the Raëlian account of the Bible as “an atheist book describing the scientific creation of life on Earth”.{{ <cite id="31" text="[31]" title="Matzke, His Holiness Rael Endorses Intelligent Design" /> }}
+In 2005, the year of the Dover trial, a new English edition of Raël's books appeared as *Intelligent Design: Message from the Designers*.
+The foreword, by the novelist Anthony Grey, explains the new title by Meyer's paper of 2004, which it says brought the term into public awareness.{{ <cite id="intelligent-design-message-from-the-designers" text="[32]" title="Intelligent Design, pp. xix–xx" /> }}
+Raël's postscript says that American religious conservatives use ID as “camouflage” for dogma, and offers “atheist Intelligent Design”, creation by “an advanced human civilization from another planet”, as a third option that could be taught in schools because it promotes no religion; believers in God, it adds, could use it as a “Trojan horse” to bring an alternative to Darwinism into them.{{ <cite id="intelligent-design-message-from-the-designers" text="[32]" title="Intelligent Design, pp. 366–367" /> }}
+
+The scholar of religion George D. Chryssides calls the Raëlian position “an alternative both to creationism and to evolutionism”.{{ <cite id="is-god-a-space-alien-the-cosmology-of-the-ra-lian-church" text="[33]" title="Chryssides, Is God a Space Alien?, p. 45" /> }}
+In a study of 2003 he named it “scientific creationism”,{{ <cite id="scientific-creationism-a-study-of-the-ra-lian-church-in-christopher-partridge-ed" text="[45]" title="Chryssides, Scientific Creationism" /> }}{{ <cite id="46" text="[46]" title="Flaherty, International Raëlian Movement" /> }} a term that American fundamentalists had used for their own teaching since about 1965.{{ <cite id="11" text="[11]" title="McLean v. Arkansas Board of Education, section II" /> }}
+The philosopher Robert Pennock used the Raëlian teaching in *Tower of Babel* (1999) against the movement: disproving evolution would not establish God, since Raëlians draw a different designer from the same arguments.
+In the view of Pennock and his reviewer Eugenie Scott, both versions fail as science for the same reasons.{{ <cite id="34" text="[34]" title="Scott, review of Pennock, Tower of Babel" /> }}
+
+## In Wheel of Heaven
+
+{% <claim type="framework" id="woh-claim-0001"> %}Wheel of Heaven takes as its premise that all life on Earth, humanity included, was designed by the Elohim, a human-like civilization from another planet{% </claim> %}.
+The Messages accept that life went from simple to complex forms, “But not by chance!” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={62}> %}*The Book Which Tells the Truth* 5:62{% </libref> %}), and call that sequence “the evolution of the techniques of creation” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={64}> %}5:64{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[35]" title="The Book Which Tells the Truth 5:58–64" /> }}
+On this reading the genetic code common to all life points to one workshop, the errors that species share were copied from model to model, and the order of the fossils is in the main the order of manufacture.
+{% <claim type="framework" id="woh-claim-0080"> %}The work falls within roughly the last twenty-five thousand years{% </claim> %}, where geology and biology count in billions.
+
+{% <claim type="speculative" id="woh-claim-0036"> %}The site therefore sets natural designers beside the movement's unnamed or divine designer and an unguided origin{% </claim> %}.
+They are people with laboratories, and had makers themselves.
+The premise rests on what the Messages report; the improbability of accidental evolution is a further argument there, and not its ground.
+The Dover court took no position on whether design is true; mainstream biology does not accept it.
+Its nearest scientific relative is directed panspermia, though Crick and Orgel's senders dispatched microbes and left the rest to evolution.
