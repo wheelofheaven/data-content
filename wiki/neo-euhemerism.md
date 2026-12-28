@@ -65,6 +65,7 @@ references = [
     { id = "the-book-which-tells-the-truth", locator = "2:2; 3:273; 5:54", note = "The first of the Raëlian Messages." },
     { title = "Geomythology and Science: a long lasting yet hidden relationship, European Geosciences Union blog, Tectonics and Structural Geology", author = "Filippo Carboni and Tim Burbery", date = "2026", url = "https://blogs.egu.eu/divisions/ts/2026/03/19/geomythology-and-science-a-long-lasting-yet-hidden-relationship/", note = "Read directly, for Vitaliano's definition, which it quotes." },
     { id = "extraterrestrials-took-me-to-their-planet", locator = "2:29", note = "The second dictated Message." },
+    { title = "Racism Is behind Outlandish Theories about Africa's Ancient Architecture, The Conversation", author = "Julien Benoit", date = "2017", url = "https://theconversation.com/racism-is-behind-outlandish-theories-about-africas-ancient-architecture-83898", note = "Read directly." },
 ]
 
 [extra.infobox]
@@ -221,9 +222,10 @@ Duane Hamacher and Ray Norris found many Aboriginal accounts of meteorite falls 
 ### Visitors
 
 Euhemerus explained the gods by something known to exist, human kings.
-The newer theory explains them by visitors who would themselves have to be shown to exist.
+The newer theory explains them by visitors who would themselves have to be shown to exist, so that one unknown takes the place of another.
 Grünschloß objects that it is projected onto myths without “an attempt at falsification” and without comparison with “the original contextual data”.{{ <cite id="33" text="[33]" title="Grünschloß 2006, p. 13" /> }}
 François classes it as pseudoscience.{{ <cite id="32" text="[32]" title="François 2019, p. 8" /> }}
+There is also a moral objection: Julien Benoit, a researcher at the University of the Witwatersrand in Johannesburg, argues that the refusal to credit non-European peoples with their own monuments “boils down to profound racism”.{{ <cite id="40" text="[40]" title="Benoit 2017" /> }}
 
 ## In Wheel of Heaven
 
