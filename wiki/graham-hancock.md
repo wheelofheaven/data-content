@@ -199,4 +199,4 @@ Marcel Terrusse's essay in *Let's Welcome the Extraterrestrials* explains Atlant
 
 Wheel of Heaven's Timeline reports two of Hancock's observations in its Leo chapter (11,010–8,850 BCE): the lion-bodied Sphinx would then have faced Leo at the equinox sunrise, and the age encloses the Younger Dryas.
 It leaves the age of the Sphinx open, assigns the pyramids to the kings whose names they bear, and keeps the Younger Dryas apart from the {% <wiki slug="great-flood"> %}Flood{% </wiki> %}, which it places at about 6,690 BCE.
-{% <claim type="inferred" id="woh-claim-0068"> %}The site judges such authors by their method: it registers the lost civilization as an outside thesis without adopting it, and counts neither his agreement with its own conclusions nor his rejection by the mainstream in his favor{% </claim> %}.
+{% <claim type="inferred" id="woh-claim-0068"> %}The site judges such authors by their method: it reports the lost civilization as the thesis of its authors without adopting it, and counts neither his agreement with its own conclusions nor his rejection by the mainstream in his favor{% </claim> %}.
