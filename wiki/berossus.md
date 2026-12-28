@@ -193,7 +193,7 @@ Berossus knew of people in Armenia who scraped pitch from the remains of the boa
 | Landing | Armenia | Mount Nimush | Mountains of Ararat |
 | Afterwards | Taken to the gods | Made immortal | Covenant |
 
-*Xisouthros* is the Greek form of Ziusudra, the hero of the Sumerian {% <libref book="flood-story-woh"> %}Flood Story{% </libref> %}.{{ <cite id="11" text="[11]" title="The Flood Story, ETCSL 1.7.4" /> }}
+*Xisouthros* is the Greek form of Ziusudra, the hero of the Sumerian {% <wiki slug="sumerian-flood-story"> %}Flood Story{% </wiki> %}.{{ <cite id="11" text="[11]" title="The Flood Story, ETCSL 1.7.4" /> }}
 The buried writings are not found in the cuneiform flood stories that survive.
 They have been compared with Jewish legends of writings that outlast the flood, such as the inscription found by Kainan in {% <libref book="jubilees-woh" chapter={8} verse={3}> %}Jubilees 8:3{% </libref> %}.
 Ararat is the Hebrew name of Urartu, the land later called Armenia, so that Berossus and Genesis point to the same region.

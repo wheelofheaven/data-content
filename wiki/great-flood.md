@@ -84,7 +84,7 @@ It closes the first age of the biblical world and ends with a divine promise tha
 Judaism, Christianity and Islam all hand the story down, and for many centuries it was read as plain history.
 
 The biblical account belongs to a family of older stories.
-A Sumerian flood story, the Babylonian poem {% <wiki slug="atrahasis"> %}Atra-ḫasīs{% </wiki> %} and the eleventh tablet of the {% <wiki slug="epic-of-gilgamesh"> %}Epic of Gilgamesh{% </wiki> %} tell of a flood sent by the gods and of one man who survives it in a boat.
+A {% <wiki slug="sumerian-flood-story"> %}Sumerian flood story{% </wiki> %}, the Babylonian poem {% <wiki slug="atrahasis"> %}Atra-ḫasīs{% </wiki> %} and the eleventh tablet of the {% <wiki slug="epic-of-gilgamesh"> %}Epic of Gilgamesh{% </wiki> %} tell of a flood sent by the gods and of one man who survives it in a boat.
 Their oldest copies are many centuries older than the text of Genesis.
 Most scholars hold that the Genesis story goes back to this Mesopotamian tradition, which it retells with a single God and a moral cause.
 Flood stories of other kinds are told in Greece, in India and in many other parts of the world.

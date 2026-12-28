@@ -194,7 +194,7 @@ The earlier narrative is a reconstruction; no manuscript preserves it.{{ <cite i
 
 ## Mesopotamian counterparts
 
-Four bodies of text from Mesopotamia tell of a man who survives the flood: a Sumerian poem, the Babylonian poem {% <wiki slug="atrahasis"> %}*Atra-ḫasīs*{% </wiki> %}, the eleventh tablet of the {% <wiki slug="epic-of-gilgamesh"> %}Epic of Gilgamesh{% </wiki> %}, and the Greek history of {% <wiki slug="berossus"> %}Berossus{% </wiki> %}, a Babylonian priest.{{ <cite id="heidel-gilgamesh-ot" text="[11]" title="Heidel, The Hero of the Flood" /> }}{{ <cite id="12" text="[12]" title="Day, sections on Berossus, Gilgamesh and Atrahasis" /> }}
+Four bodies of text from Mesopotamia tell of a man who survives the flood: a {% <wiki slug="sumerian-flood-story"> %}Sumerian poem{% </wiki> %}, the Babylonian poem {% <wiki slug="atrahasis"> %}*Atra-ḫasīs*{% </wiki> %}, the eleventh tablet of the {% <wiki slug="epic-of-gilgamesh"> %}Epic of Gilgamesh{% </wiki> %}, and the Greek history of {% <wiki slug="berossus"> %}Berossus{% </wiki> %}, a Babylonian priest.{{ <cite id="heidel-gilgamesh-ot" text="[11]" title="Heidel, The Hero of the Flood" /> }}{{ <cite id="12" text="[12]" title="Day, sections on Berossus, Gilgamesh and Atrahasis" /> }}
 
 | Text | Date | Hero | Who he is | Who warns him |
 |---|---|---|---|---|

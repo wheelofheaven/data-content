@@ -138,7 +138,7 @@ Its section closes:
 Kingship now descends again, to Kish in the north (lines 40–42).
 The first king there, Ĝušur, rules 1,200 years, and the list gives the 23 kings of the dynasty a total of 24,510 years, 3 months and 3½ days (lines 43–92).
 Short notes interrupt the names.
-Etana is “the shepherd, the one who ascended to heaven” ({% <libref book="sumerian-king-list-woh" chapter={1} verse={64}> %}line 64{% </libref> %}), a story told at length in the Akkadian {% <libref book="etana-woh" chapter={1}> %}poem of Etana{% </libref> %}.
+{% <wiki slug="etana"> %}Etana{% </wiki> %} is “the shepherd, the one who ascended to heaven” ({% <libref book="sumerian-king-list-woh" chapter={1} verse={64}> %}line 64{% </libref> %}), a story told at length in the Akkadian {% <libref book="etana-woh" chapter={1}> %}poem of Etana{% </libref> %}.
 Enmebaragesi “carried off” the weapons of Elam “as spoil” (lines 83–86).{{ <cite id="1" text="[1]" title="Sumerian King List, lines 40–92" /> }}
 
 From this point a city no longer loses kingship by being abandoned but by war: “Then Kiš was defeated by force of arms” ({% <libref book="sumerian-king-list-woh" chapter={1} verse={93}> %}line 93{% </libref> %}).
@@ -202,7 +202,7 @@ The museum gives Larsa as its probable origin.{{ <cite id="3" text="[3]" title="
 Jacobsen judged from the language that the opening “is a later addition”.
 Its formulas differ from those of the main list, and it favors Eridu, where he supposed the tradition had arisen.
 W-B 62 showed him that this tradition had also circulated on its own.
-He saw further that it is close in wording to the Sumerian {% <libref book="flood-story-woh" chapter={1}> %}Flood Story{% </libref> %}, known from a copy of about 1600 BCE, in which kingship “had descended from heaven” and the same five cities are founded in the same order.{{ <cite id="2" text="[2]" title="Jacobsen 1939, pp. 55–64" /> }}{{ <cite id="8" text="[8]" title="The Flood Story, segment B" /> }}{{ <cite id="13" text="[13]" title="Day 2020, for the date" /> }}
+He saw further that it is close in wording to the Sumerian {% <wiki slug="sumerian-flood-story"> %}Flood Story{% </wiki> %}, known from a copy of about 1600 BCE, in which kingship “had descended from heaven” and the same five cities are founded in the same order.{{ <cite id="2" text="[2]" title="Jacobsen 1939, pp. 55–64" /> }}{{ <cite id="8" text="[8]" title="The Flood Story, segment B" /> }}{{ <cite id="13" text="[13]" title="Day 2020, for the date" /> }}
 
 The Ur III copy, unknown to Jacobsen, confirmed his view.
 Its opening reads, in the translation of the Assyriologists Walther Sallaberger and Ingo Schrakamp, “When kingship descended from heaven, (the city of) Kish was king.”{{ <cite id="4" text="[4]" title="Sallaberger and Schrakamp 2015, p. 13" /> }}
