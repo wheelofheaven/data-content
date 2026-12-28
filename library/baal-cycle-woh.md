@@ -16,7 +16,7 @@ source_family = "ane"
 editorial_pass = "2026-05"
 edition = "Ugaritic text reconstructed from KTU³ (Dietrich, Loretz and Sanmartín 2013), Smith 1994 and Smith & Pitard 2009, Pardee 2003, Gibson 1978 and Ginsberg's *ANET* translation. The English translation and notes are released CC0."
 coverage = "Tablets KTU 1.1–1.4 translated (860 lines in two chapters). KTU 1.5–1.6, Baal's conflict with Death, is not yet translated."
-review_status = "Reviewed and signed off. Checking against KTU³ is still pending."
+review_status = "Under revision. A check in December 2026 found serious faults in tablets 1.2 to 1.4. Please do not quote this version."
 editorial_history = '''
 **Review record.** Both chapter files carry `status: stable` (v1.0.0) with a named human reviewer, dated 2026-06-02, and full reviewer reports. `chapter-1-signoff-package.md` and `chapter-2-signoff-package.md`: "reviewer-approved (clean approve sweep; sign-off is formality, but with a **verificationStatus caveat**)". `verificationStatus`: "best-effort reconstruction; verification pending against KTU³ (Dietrich-Loretz-Sanmartín 2013)".
 
@@ -29,6 +29,8 @@ editorial_history = '''
 Methodology: [Source-Text Translation](https://docs.wheelofheaven.world/contributing/content/source-text-translation/).
 '''
 +++
+**This text contains errors and will be redone.** In December 2026 we compared it with a scholarly corpus of the Ugaritic tablets. Tablet 1.1 is close to the original. In tablets 1.2, 1.3 and 1.4 many lines are misplaced or wrong, and most line numbers do not match the tablets. Tablets 1.5 and 1.6, the story of Baal and Death, are not included. Please do not quote this version.
+
 The Baal Cycle is a Late Bronze Age myth from Ugarit (Ras Shamra, on the Syrian coast), written on clay tablets in the Ugaritic alphabetic cuneiform and found in the royal palace in 1929–1931. It was probably copied in the 14th–13th centuries BCE by the scribe Ilimilku. It tells how the storm-god Baʿlu fights Yammu (Sea) and Môtu (Death) and becomes king among the gods. No other text sheds as much light on the Northwest-Semitic background of the Hebrew Bible: YHWH's battle with the sea (Psalm 74:13–14, Psalm 89:9–10, Isaiah 27:1), El and the divine council, the *bn ʾilm* (Hebrew *bnei elohim*), Asherah, Leviathan (Ugaritic Lôtanu), and the storm imagery of Psalm 29.
 
 **Chapter 1 (KTU 1.1–1.2)** covers the conflict with Sea: Yammu's demand for tribute, the duel, and Baʿlu's victory with two named weapons forged by the craftsman-god Kothar-wa-Khasis. Much of these tablets is broken. At KTU 1.1 IV 14 the line *šm bny yw* has been read as an early form of the name YHWH; the notes give three scholarly readings (de Moor, Cross, Smith) without choosing between them. **Chapter 2 (KTU 1.3–1.4)** covers ʿAnat's battle, ʾAṯirat's plea to ʾIlu on Baʿlu's behalf, and Kothar's building of Baʿlu's palace on Mount Ṣapunu, including the dispute over whether the palace should have a window and Baʿlu's thundering voice, which the notes compare with the seven-fold "voice of YHWH" in Psalm 29.
