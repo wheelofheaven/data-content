@@ -182,7 +182,7 @@ The style of the writing dates it to about the seventeenth century BCE.{{ <cite 
 That is roughly the age of the main copy of *Atra-ḫasīs*.
 
 The date of the tablet is not the date of the poem, which may be older.
-How much older is disputed (see [below](#sumerian-or-babylonian)).
+How much older is disputed (see below).
 
 ### Other pieces
 
