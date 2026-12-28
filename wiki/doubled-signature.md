@@ -114,7 +114,7 @@ In {% <wiki slug="comparative-mythology"> %}comparative mythology{% </wiki> %}, 
 The second kind is called euhemerism, after Euhemerus of Messene, who wrote about 300 BCE that Uranus, Cronus and Zeus had been kings.
 The fragment of Diodorus Siculus that reports him lists both kinds of god side by side: some “are eternal and imperishable, such as the sun and moon and the other stars of the heavens”, while others “were terrestrial beings who attained to immortal honour and fame because of their benefactions to mankind”.{{ <cite id="8" text="[8]" title="Diodorus Siculus, Library of History 6.1" /> }}
 
-The authors of *Hamlet's Mill* rejected euhemerism as “too simple-minded to last” and declared that “Myth is essentially cosmological”.{{ <cite id="hamlets-mill" text="[1]" title="Hamlet's Mill, p. 50" /> }}
+The authors of *Hamlet's Mill* rejected euhemerism as “too simpleminded to last” and declared that “Myth is essentially cosmological”.{{ <cite id="hamlets-mill" text="[1]" title="Hamlet's Mill, p. 50" /> }}
 The anthropologist Edmund Leach, reviewing the book, traced its method back to the nineteenth-century Sanskritist Max Müller, for whom mythology grew from “the personification of natural phenomena”.{{ <cite id="bedtime-story-the-new-york-review-of-books-february-12-1970-the-anthropologist-s" text="[12]" title="Leach, Bedtime Story" /> }}
 Sendy combined the two.
 His historical reading, of the kind now called {% <wiki slug="neo-euhemerism"> %}neo-euhemerism{% </wiki> %}, took Genesis as the record of a stay of visitors from space, and the signs of the zodiac dated it.{{ <cite id="9" text="[9]" title="Bigliardi, A Gentleman's Joyous Esotericism" /> }}
