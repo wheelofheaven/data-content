@@ -1,320 +1,459 @@
 +++
 title = "List of exegetic readings"
 slug = "list-of-exegetic-readings"
-description = "A reference catalogue of the Wheel of Heaven framework's adopted neo-euhemeristic readings of religious, mythological, and traditional terms. The corpus's interpretive method translates each term's surface content into operational terms consistent with the source material's account of the Elohim's interaction with human populations across the Earth project. The catalogue organises these readings by category (cosmological terms, narrative episodes, persons and titles, sacred objects, symbols, eschatological terms, theological concepts) and attributes each reading to the specific point in the framework lineage where it originates — most commonly the Raëlian source material, Jean Sendy's foundational neo-euhemerist work, the broader corpus's interpretive synthesis, or the wider neo-euhemerist tradition descending from Euhemerus of Messene through the modern ancient-astronaut interpretive lineage."
+description = "Passages of the Bible in canonical order, each with its usual reading, its reading in the Raëlian books and the word or detail on which that reading rests."
 template = "wiki-page.html"
 toc = true
 
 [extra]
 category = "Reference Lists"
-editorial_pass = "2026-05"
+editorial_pass = "2026-12"
 entry_type = "reference list"
 claim_type = "direct"
-alternative_names = ["Catalogue of neo-euhemeristic readings", "Framework exegesis index", "Glossary of operational readings"]
+core_claim_ids = ["woh-claim-0053", "woh-claim-0059", "woh-claim-0066"]
+core_versions = { woh-claim-0053 = "0.1.0", woh-claim-0059 = "0.1.0", woh-claim-0066 = "0.1.0" }
+summary = "The books of Raël explain many passages of the Bible as reports of human visitors from another planet, the Elohim. This list takes them from Genesis to Revelation and sets three things side by side: the usual reading in tradition or scholarship, the reading in the Raëlian books with its paragraph, and what that reading rests on. A short section names other authors who have read the same passages in a similar way."
+alternative_names = ["Raëlian readings of the Bible", "Raëlian exegesis of the Bible"]
 see_also = [
-    { title = "List of mythemes and mythological motifs", path = "wiki/list-of-mythemes-and-mythological-motifs", description = "The companion catalogue covering recurring cross-cultural narrative patterns rather than individual terms." },
-    { title = "List of etymological readings", path = "wiki/list-of-etymological-readings", description = "The companion catalogue covering philological readings of specific words and phrases." },
-    { title = "Elohim", path = "wiki/elohim", description = "A cataloged term the framework reads operationally as the historical extraterrestrial creators." },
-    { title = "Genesis", path = "wiki/genesis", description = "A principal source whose narrative episodes the catalogue reads neo-euhemeristically." },
-    { title = "Yahweh", path = "wiki/yahweh", description = "A cataloged person-title reading translating the divine name into operational terms." },
-    { title = "Tower of Babel", path = "wiki/tower-of-babel", description = "A narrative episode the catalogue re-reads as recovered operational history." },
+    { title = "Bible", path = "/wiki/bible/", description = "The books, their history and their translations." },
+    { title = "Genesis", path = "/wiki/genesis/", description = "The book to which the first Raëlian book gives a chapter." },
+    { title = "Dhorme Bible translation", path = "/wiki/dhorme-bible-translation/", description = "The French version that the first Raëlian book quotes." },
+    { title = "Reference corpus of the Raëlian canon", path = "/wiki/reference-corpus-of-the-raelian-canon/", description = "The texts that the Raëlian books quote and use." },
+    { title = "List of etymological readings", path = "/wiki/list-of-etymological-readings/", description = "The companion list, on the history of single words." },
+    { title = "Neo-euhemerism", path = "/wiki/neo-euhemerism/", description = "The explanation of gods as real beings remembered." },
+    { title = "Ancient astronaut hypothesis", path = "/wiki/ancient-astronaut-hypothesis/", description = "The wider claim that visitors from space came in antiquity." },
+]
+references = [
+    { id = "the-book-which-tells-the-truth", locator = "1:52–53; chapters 2–4; 5:25–29", note = "The first book, published in French in 1974. The dictated Message. Read in English and French in the library edition." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "2:50; 2:69–73", note = "The second book, published in French in 1975. Read in English and French." },
+    { id = "lets-welcome-the-extraterrestrials", locator = "2:31–33; 2:105–228", note = "The third book, published in French in 1979. Paragraphs 2:1–93 are Raël's own account; from 2:95 the words are presented as Yahweh's. Read in English and French." },
+    { title = "Pertinence théologique de la révélation raëlienne", author = "Steve Maridor", date = "2009", locator = "pp. 83–96, 219–223, 274–298", url = "https://libra.unine.ch/bitstreams/4f828fc9-90d5-4250-b93f-c04dfa6a9f7a/download", note = "Doctoral thesis, University of Neuchâtel. Read directly, in French; quotation translated here. An annex lists every biblical passage that the books quote." },
+    { title = "“Ancient Astronaut” Narrations: A Popular Discourse on Our Religious Past, Marburg Journal of Religion 11/1", author = "Andreas Grünschloß", date = "2006", locator = "pp. 9–11", url = "https://archiv.ub.uni-marburg.de/ep/0004/article/view/3617", note = "Read directly." },
+    { title = "The Bible, library texts", url = "/library/genesis-woh/", note = "Genesis to Zechariah from the Wheel of Heaven translations; 2 Kings 18:4 and the New Testament from the American Standard Version of 1901." },
+    { title = "The First Creation, Bible Odyssey (Society of Biblical Literature)", author = "David M. Carr", date = "2020", url = "https://www.bibleodyssey.org/articles/the-first-creation/", note = "Read directly." },
+    { title = "Midrash Rabbah: Genesis", author = "translated by H. Freedman", date = "1939", locator = "8:3–4, pp. 55–56", url = "https://archive.org/details/RabbaGenesis", note = "Read directly." },
+    { id = "city-of-god", locator = "15.22–23; 15.26; 16.6; 20.17", note = "Written 413–426 CE. Read directly in the Nicene and Post-Nicene Fathers translation." },
+    { title = "Created in the Image of God, Bible Odyssey (Society of Biblical Literature)", author = "Tamar Kamionkowski", date = "2018", url = "https://www.bibleodyssey.org/articles/created-in-the-image-of-god/", note = "Read directly." },
+    { title = "The Second Creation, Bible Odyssey (Society of Biblical Literature)", author = "Martien A. Halvorson-Taylor", date = "2019", url = "https://www.bibleodyssey.org/articles/the-second-creation/", note = "Read directly." },
+    { id = "skinner-genesis-icc", locator = "pp. 87–89, 226–229", note = "Read directly in the scanned text." },
+    { title = "Nephilim, Bible Odyssey (Society of Biblical Literature)", author = "Joseph Angel", date = "2024", url = "https://www.bibleodyssey.org/articles/nephilim/", note = "Read directly." },
+    { title = "Two Flood Narratives, Bible Odyssey (Society of Biblical Literature)", author = "Jeffrey Geoghegan", date = "2021", url = "https://www.bibleodyssey.org/articles/two-flood-narratives/", note = "Read directly." },
+    { title = "Sodom and Gomorrah, Bible Odyssey (Society of Biblical Literature)", author = "Paul Borgman", date = "2022", url = "https://www.bibleodyssey.org/articles/sodom-and-gomorrah/", note = "Read directly." },
+    { title = "The Burning Bush, Bible Odyssey (Society of Biblical Literature)", author = "Marc Zvi Brettler", date = "2022", url = "https://www.bibleodyssey.org/articles/the-burning-bush/", note = "Read directly." },
+    { title = "The Book of Exodus (Cambridge Bible for Schools and Colleges)", author = "S. R. Driver", date = "1911", locator = "pp. 19, 119–128, 153–154", url = "https://archive.org/details/bookofexodusinre00driv", note = "Read directly in the scanned text." },
+    { title = "Sinai, Bible Odyssey (Society of Biblical Literature)", author = "Benjamin Sommer", date = "2017", url = "https://www.bibleodyssey.org/articles/sinai/", note = "Read directly." },
+    { title = "The Tabernacle, Bible Odyssey (Society of Biblical Literature)", author = "Nathan MacDonald", date = "2026", url = "https://www.bibleodyssey.org/articles/the-tabernacle/", note = "Read directly." },
+    { title = "A Critical and Exegetical Commentary on Numbers (International Critical Commentary)", author = "George Buchanan Gray", date = "1903", locator = "pp. 274–276", url = "https://archive.org/details/criticalexegetic04grayuoft", note = "Read directly in the scanned text." },
+    { title = "The Walls of Jericho, Bible Odyssey (Society of Biblical Literature)", author = "Maura Sala", date = "2017", url = "https://www.bibleodyssey.org/articles/the-walls-of-jericho/", note = "Read directly." },
+    { title = "The Book of Joshua (Cambridge Bible for Schools and Colleges)", author = "G. A. Cooke", date = "1918", locator = "pp. 90–91", url = "https://archive.org/details/bookofjoshuarevi00cookuoft", note = "Read directly in the scanned text. Cooke lists other explanations beside this one." },
+    { title = "A Critical and Exegetical Commentary on Judges (International Critical Commentary)", author = "George Foot Moore", date = "1895", locator = "pp. 317–318, 355–357", url = "https://archive.org/details/acriticalandexeg00mooruoft", note = "Read directly in the scanned text." },
+    { title = "The Ark of the Covenant, Bible Odyssey (Society of Biblical Literature)", author = "Maria Metzler", date = "2018", url = "https://www.bibleodyssey.org/articles/the-ark-of-the-covenant/", note = "Read directly." },
+    { title = "A Critical and Exegetical Commentary on the Books of Samuel (International Critical Commentary)", author = "Henry Preserved Smith", date = "1899", locator = "pp. 39–40, 292–293", url = "https://archive.org/details/criticalexegeti09smituoft", note = "Read directly in the scanned text." },
+    { title = "Elijah, Bible Odyssey (Society of Biblical Literature)", author = "Beth Glazier-McDonald", date = "2014", url = "https://www.bibleodyssey.org/articles/elijah/", note = "Read directly." },
+    { title = "Satan, Bible Odyssey (Society of Biblical Literature)", author = "Adam Porter", date = "2022", url = "https://www.bibleodyssey.org/articles/satan/", note = "Read directly." },
+    { title = "Isaiah’s Call, Bible Odyssey (Society of Biblical Literature)", author = "John Goldingay", date = "2017", url = "https://www.bibleodyssey.org/articles/isaiahs-call/", note = "Read directly." },
+    { title = "Seraphs, Bible Odyssey (Society of Biblical Literature)", author = "Benjamin Sommer", date = "2022", url = "https://www.bibleodyssey.org/articles/seraphs/", note = "Read directly." },
+    { title = "A Critical and Exegetical Commentary on the Book of Isaiah I–XXVII (International Critical Commentary)", author = "George Buchanan Gray", date = "1912", locator = "pp. 251–256, 450–451", url = "https://archive.org/details/criticalexegetic01grayuoft", note = "Read directly in the scanned text." },
+    { title = "Leviathan, Bible Odyssey (Society of Biblical Literature)", author = "Alessandro Rivera and Dexter Callender", date = "2022", url = "https://www.bibleodyssey.org/articles/leviathan/", note = "Read directly." },
+    { title = "A Critical and Exegetical Commentary on the Book of Ezekiel, vol. 1 (International Critical Commentary)", author = "G. A. Cooke", date = "1936", locator = "pp. 8–10, 28–29", url = "https://archive.org/details/in.ernet.dli.2015.75820", note = "Read directly in the scanned text." },
+    { title = "Ezekiel, Bible Odyssey (Society of Biblical Literature)", author = "Sara Wells", date = "2023", url = "https://www.bibleodyssey.org/articles/ezekiel/", note = "Read directly." },
+    { title = "Daniel, Bible Odyssey (Society of Biblical Literature)", author = "Amy C. Merrill Willis", date = "2015", url = "https://www.bibleodyssey.org/articles/daniel/", note = "Read directly." },
+    { title = "Resurrection, Bible Odyssey (Society of Biblical Literature)", author = "Stephen L. Cook", date = "2016", url = "https://www.bibleodyssey.org/articles/resurrection/", note = "Read directly." },
+    { title = "Interpretations of Jonah, Bible Odyssey (Society of Biblical Literature)", author = "Aron Tillema", date = "2020", url = "https://www.bibleodyssey.org/articles/interpretations-of-jonah/", note = "Read directly. The source here for Cyril of Alexandria." },
+    { title = "A Critical and Exegetical Commentary on Haggai, Zechariah, Malachi and Jonah (International Critical Commentary)", author = "Hinckley G. Mitchell, John Merlin Powis Smith and Julius A. Bewer", date = "1912", locator = "Zechariah, pp. 163–164; Jonah, pp. 4–5", url = "https://archive.org/details/criticalexegetic25mitcuoft", note = "Read directly in the scanned text." },
+    { title = "Virgin Birth and What It Means, Bible Odyssey (Society of Biblical Literature)", author = "Mary Foskett", date = "2020", url = "https://www.bibleodyssey.org/articles/virgin-birth-and-what-it-means/", note = "Read directly." },
+    { title = "Homilies on the Gospel of Matthew", author = "John Chrysostom", date = "late 4th century CE", locator = "Homilies 6 and 13", url = "https://www.newadvent.org/fathers/200106.htm", note = "Read directly in the Nicene and Post-Nicene Fathers translation." },
+    { title = "A Critical and Exegetical Commentary on the Gospel According to S. Matthew (International Critical Commentary)", author = "Willoughby C. Allen", date = "1907", locator = "pp. 32–33", url = "https://archive.org/details/criticalexegetic00allerich", note = "Read directly in the scanned text." },
+    { title = "The Parable of the Sower, Bible Odyssey (Society of Biblical Literature)", author = "David B. Gowler", date = "2017", url = "https://www.bibleodyssey.org/articles/the-parable-of-the-sower/", note = "Read directly. It treats the version in Mark 4." },
+    { title = "Pentecost in the Book of Acts, Bible Odyssey (Society of Biblical Literature)", author = "F. Scott Spencer", date = "2017", url = "https://www.bibleodyssey.org/articles/pentecost-in-the-book-of-acts/", note = "Read directly." },
+    { title = "A Critical and Exegetical Commentary on the Revelation of St. John, vol. 1 (International Critical Commentary)", author = "R. H. Charles", date = "1920", locator = "pp. 34–35, 242–246", url = "https://archive.org/details/acriticalandexe00chargoog", note = "Read directly in the scanned text." },
+    { title = "The Sign of the Beast, Bible Odyssey (Society of Biblical Literature)", author = "David A. deSilva", date = "2017", url = "https://www.bibleodyssey.org/articles/the-sign-of-the-beast/", note = "Read directly." },
+    { id = "the-sky-people", note = "Not opened. Known from its bibliographic record and from Véronique Campion-Vincent's review in Contemporary Legend, new series 3 (2000), pp. 189–193, which sets Trench's books of the 1960s beside those of von Däniken and Charroux." },
+    { title = "Soviet Scientist Claims Space Invaders Blasted Sodom and Gomorrah", author = "Jewish Telegraphic Agency", date = "1960-02-11", url = "https://www.jta.org/archive/soviet-scientist-claims-space-invaders-blasted-sodom-and-gomorrah", note = "Read directly. A news report on Agrest's article." },
+    { id = "sendy-ces-dieux", locator = "Paris: Robert Laffont, 1969; chapters 17 and 31", note = "Read in French in a digital edition without printed page numbers. Quotation translated here." },
+    { id = "chariots-of-the-gods", locator = "German original: Erinnerungen an die Zukunft. Düsseldorf: Econ, 1968. First English edition: London: Souvenir Press, 1969", note = "Not opened. Cited through Maridor and Grünschloß." },
+    { title = "The Return of Ancient Astronauts: Zecharia Sitchin Rekindles an Old Pseudoscience, Skeptic 5(1), pp. 30–33", author = "Eric Wojciehowski", date = "1997", url = "https://www.hallofmaat.com/aa/the-return-of-ancient-astronauts-zecharia-sitchin-rekindles-an-old-pseudoscience/", note = "Read directly. The source here for the word readings in The 12th Planet (1976), which was not opened." },
+    { id = "gods-of-the-bible-a-new-interpretation-of-the-bible-reveals-the-oldest-secret-in", title = "Gods of the Bible: A New Interpretation of the Bible Reveals the Oldest Secret in History", author = "Mauro Biglino, translated by Davide Bolognesi", date = "2023", locator = "Chapters 2 and 3", note = "Read directly." },
+    { id = "escaping-from-eden", locator = "Axis Mundi Books (John Hunt Publishing), 2020", note = "Read directly." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Reference catalogue of framework readings of religious and mythological terms"],
-    ["interpretive_method", "Neo-euhemeristic exegesis — translation of mythologised content into operational terms consistent with the source material's account"],
-    ["methodological_lineage", "Euhemerus of Messene (3rd c. BCE); Brinsley Le Poer Trench (1960); Jean Sendy (1968–1972); Erich von Däniken (1968); Zecharia Sitchin (1976–2010); Claude Vorilhon / Raël (1974–present); Mauro Biglino (1990s–present); Paul Wallis (2018–present)"],
-    ["scope", "Cosmological terms; narrative episodes; persons and titles; sacred objects and architecture; symbols and iconographic motifs; eschatological terms; theological concepts"],
-    ["catalogue_columns", "Term; framework reading; primary source within the framework lineage"],
-    ["companion_catalogues", "[List of mythemes and mythological motifs](../list-of-mythemes-and-mythological-motifs/); [List of etymological readings](../list-of-etymological-readings/); [List of prophets and religions](../list-of-prophets-and-religions/)"],
-    ["caveat", "Coverage is most complete for terms in widely attested traditions; the catalogue is open to expansion as the corpus's coverage deepens"],
+    ["type", "List of biblical passages with their readings"],
+    ["order", "Christian canonical order, Genesis to Revelation"],
+    ["condition_for_inclusion", "Quoted or retold, and explained, in one of Raël's three books"],
+    ["main_source", "*The Book Which Tells the Truth* (1974), chapters 2–4"],
+    ["other_sources", "*Extraterrestrials Took Me to Their Planet* (1975); *Let's Welcome the Extraterrestrials* (1979)"],
+    ["bible_version_quoted_in_the_books", "Édouard Dhorme's French translation, 1956–1959 (Hebrew Bible)"],
+    ["academic_study", "Steve Maridor, University of Neuchâtel, 2009"],
 ]
 +++
 
-This entry catalogues the Wheel of Heaven framework's adopted neo-euhemeristic readings of religious, mythological, and traditional terms — its glossary of operational readings, presented as a navigable reference instrument. The corpus's interpretive method here is the one applied throughout the wiki and the long-form chapter material: each term's surface content is translated into operational terms consistent with the source material's account of the Elohim civilisation and the Earth project, on the working hypothesis that the relevant traditions preserve, in varying states of clarity, historical content that the operational translation recovers.
+This **list of exegetic readings** sets out passages of the {% <wiki slug="bible"> %}Bible{% </wiki> %} that the books of {% <wiki slug="rael"> %}Raël{% </wiki> %}, the founder of {% <wiki slug="raelism"> %}Raëlism{% </wiki> %}, explain in their own way.
+Exegesis is the explanation of a text, above all of scripture.
+For each passage the list gives the usual reading in Jewish or Christian tradition or in scholarship, the reading in the Raëlian books, and what that second reading rests on.
+
+The passages follow the order of the Christian Bible, from Genesis to Revelation.
+Each is quoted or retold, and explained, in one of the three books.
+Those explained most fully have an entry each; a selection of the others follows in brief.
 
-The catalogue serves three functions. First, it is a navigation index for the wiki's coverage of individual terms, with the short-form framework reading of each term pointing readers toward the dedicated entry where one exists. Second, it is a transparent statement of the framework's adopted positions on each term, presented at catalogue scale so that the corpus's interpretive method can be assessed against its full output rather than against single instances. Third, it is a reference instrument for the corpus's broader interpretive work, providing the operational vocabulary that the chapter material draws on.
+In the usual readings these passages speak of God, angels and visions, or are explained from the literature and customs of the ancient Near East.
+The Raëlian books take the same figures for the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}, human beings from another planet who created life on Earth by science.
+Where the Bible tells of wonders, the books find machines, weapons, medicine and journeys.
+
+## The books and their method
+
+Raël's three books appeared in French in 1974, 1975 and 1979.
+The first, *The Book Which Tells the Truth*, holds most of the readings.
+In it a visitor from another planet goes through the Bible from Genesis 1 to the Acts of the Apostles while Raël takes notes (chapters 2–4).{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth 2–5" /> }}
+The visitor gives no name there; in the second book he calls himself {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %} ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={50}> %}second book 2:50{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet 2:50; 2:69–73" /> }}
+The third, *Let's Welcome the Extraterrestrials*, adds a commentary on Revelation presented as Yahweh's words ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={105}> %}third book 2:105–228{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[3]" title="Let's Welcome the Extraterrestrials 2" /> }}
+Below, paragraph numbers without a title belong to the first book.
 
-The catalogue is paired with two other reference lists that together cover the corpus's interpretive instruments: the [List of mythemes and mythological motifs](../list-of-mythemes-and-mythological-motifs/), which catalogues recurring cross-cultural narrative patterns and the framework's readings of them, and the [List of etymological readings](../list-of-etymological-readings/), which catalogues specific philological-historiographic readings of individual words and phrases. The present catalogue covers the framework's readings of specific terms and referents rather than the structural motifs or the etymological roots; the three catalogues together constitute the framework's interpretive infrastructure at reference-list scale.
+The visitor says that the Bible keeps “the traces of the truth” under changes made by copyists “who could not technologically conceive of such things”, and that he will “translate” only the parts that matter ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={2}> %}2:2–3{% </libref> %}).
+{% <claim type="direct" id="woh-claim-0066"> %}His quotations from the Hebrew Bible come from a modern French version, that of Édouard Dhorme{% </claim> %}, published from 1956 to 1959 (see {% <wiki slug="dhorme-bible-translation"> %}Dhorme Bible translation{% </wiki> %}).
 
-The reading on which the framework's interest in neo-euhemeristic exegesis depends is not contested. The neo-euhemeristic interpretive tradition exists as a documented current of modern thought, with substantial published literature going back at least to Brinsley Le Poer Trench's *The Sky People* (1960), and the framework is one specific instance within that tradition. What is contested is the correctness of the readings themselves — whether the operational translations the framework offers do in fact recover the historical content of the relevant traditions, or whether the readings are post-hoc impositions of a contemporary interpretive frame on materials that were originally about something else. The corpus's adopted position is that the convergence between the framework's readings and the source material's specific account, combined with the cross-cultural coherence of the readings across traditions and the alignment with the broader corpus's interpretive synthesis, is more parsimoniously explained by the framework's reading than by the alternatives. The reading is open to revision; the catalogue below presents the corpus's currently adopted positions.
+The theologian Steve Maridor, in a doctoral thesis at the University of Neuchâtel (2009), found many of the quotations exact or very close to that version, and others altered without explanation.
+He knows of no other author on visitors from space who quotes the Bible so systematically, in its own order.
+In his judgment Raël “has no method”: the copyists' changes are assumed and never shown, and the Hebrew word Elohim has no link with the word for sky.{{ <cite id="4" text="[4]" title="Maridor 2009" /> }}
+The scholar of religion Andreas Grünschloß calls the wider genre a “ufological” euhemerism, after the ancient theory that the gods had once been human rulers.{{ <cite id="5" text="[5]" title="Grünschloß 2006, pp. 9–11" /> }}
 
-## Methodology
+The scholarly readings below come from Bible Odyssey, the public site of the Society of Biblical Literature, and from standard commentaries of 1895 to 1936, whose dates are given.
+Biblical quotations follow the texts in the library.{{ <cite id="6" text="[6]" title="The Bible, library texts" /> }}
 
-The neo-euhemeristic interpretive method has a specific philosophical history and a specific contemporary lineage that the catalogue draws on. Both deserve explicit treatment, since the method's content depends on its lineage.
+## Genesis
+
+### Genesis 1:1–2:3: the six days
 
-### Classical euhemerism
+- **Usual reading.** David Carr, a biblical scholar at Union Theological Seminary in New York, reads the chapter as God's ordering of chaos within an actual week that ends in the Sabbath.
+  To stretch the days into eras, he writes, is to miss that point.{{ <cite id="7" text="[7]" title="Carr, The First Creation" /> }}
+- **Raëlian reading.** Scientists from another planet survey an Earth covered with water and create life there in stages.
+  The spirit over the waters stands for reconnaissance flights and satellites, and the waters above the firmament for clouds.
+  A day is the time in which the sun rises under the same sign at the spring equinox, “about two thousand Earth years” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={5}> %}2:5–24{% </libref> %}).
+- **Rests on.** The name Elohim, plural in form, which the book renders “those who came from the sky”.
+  The length of the day is its own statement.
+  See {% <wiki slug="genesis"> %}Genesis{% </wiki> %}.
 
-The term *euhemerism* derives from the Greek mythographer **Euhemerus of Messene** (c. 330 – c. 260 BCE), whose lost work *Hiera Anagraphē* (*Sacred Inscription*) developed the interpretive hypothesis that the gods of Greek mythology had been historical kings and benefactors of humanity, deified by their grateful subjects after their deaths and gradually transformed by tradition into the supernatural figures of subsequent religious life. Euhemerus's specific framework — that the gods were deified mortals — was widely discussed in late antiquity and adopted by several early Christian apologists as a polemic against pagan religion (the gods of the pagans had been mere humans; the God of Christianity was the true and only deity). The reception was contested but the method survived, and the term *euhemerism* became the standard name for any interpretive approach that reads myths about gods as mythologised accounts of historical persons.
+### Genesis 1:26: “in our image”
 
-The classical method has several characteristic features. It treats myth as historically derivative rather than as primary religious discourse. It identifies specific historical referents (persons, places, events) behind mythological figures and narratives. It accounts for the supernatural content of myths as the product of tradition's elaboration rather than as the original content. And it preserves the truth-value of the myth at the historical level while declining the truth-value at the supernatural level. These features carry forward into the contemporary neo-euhemeristic tradition.
+- **Usual reading.** In *Genesis Rabbah*, a Jewish commentary of the early fifth century CE, one rabbi says that God “took counsel with the ministering angels”.{{ <cite id="8" text="[8]" title="Genesis Rabbah 8:4" /> }}
+  Augustine of Hippo (354–430) heard the Trinity in the plural.{{ <cite id="city-of-god" text="[9]" title="Augustine, City of God" /> }}
+  Tamar Kamionkowski, a biblical scholar, explains the image as the office of God's representative, a royal title in Mesopotamia.{{ <cite id="10" text="[10]" title="Kamionkowski, Created in the Image of God" /> }}
+- **Raëlian reading.** Teams of scientists made human beings artificially, in the likeness of their own bodies: “You can see that the resemblance is striking” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={25}> %}2:25–27{% </libref> %}).
+- **Rests on.** The plural “us” and “our”, and the word “image” taken literally.
 
-### Neo-euhemerism
+### Genesis 2:15–3:24: the garden
 
-*Neo-euhemerism*, sometimes called *ufological euhemerism* in the academic literature on the ancient-astronaut discourse, is the modern interpretive tradition that extends euhemerism by identifying the historical referents of religious and mythological content not as deified mortals but as visiting non-terrestrial intelligences. The neo-euhemeristic position is that the gods of various traditions were historical, that their reported actions were operational rather than supernatural, and that the historical referents are recoverable through careful operational re-reading of the relevant texts.
+- **Usual reading.** Christian tradition speaks here of the fall and of original sin.
+  Martien Halvorson-Taylor, of the University of Virginia, points out that neither term occurs in the story.{{ <cite id="11" text="[11]" title="Halvorson-Taylor, The Second Creation" /> }}
+  John Skinner (1910) took the flaming sword at the gate for lightning.{{ <cite id="skinner-genesis-icc" text="[12]" title="Skinner, Genesis, pp. 87–89" /> }}
+- **Raëlian reading.** The garden is the place where one team of creators keeps the humans it has made.
+  The {% <wiki slug="tree-of-the-knowledge-of-good-and-evil"> %}tree of knowledge{% </wiki> %} stands for its scientific books, the {% <wiki slug="serpent"> %}serpent{% </wiki> %} for a few scientists who wanted to teach the humans and were exiled, the {% <wiki slug="tree-of-life"> %}tree of life{% </wiki> %} for a means of prolonging life, and the cherubim for armed guards ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={28}> %}2:28–45{% </libref> %}).
+- **Rests on.** “The human has become like one of us” ({% <libref book="genesis-woh" chapter={3} verse={22}> %}Genesis 3:22{% </libref> %}), which the book quotes with the added words “thanks to science” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={42}> %}2:42{% </libref> %}).
+  See {% <wiki slug="eden"> %}Eden{% </wiki> %} and {% <wiki slug="adam-and-eve"> %}Adam and Eve{% </wiki> %}.
 
-The modern neo-euhemeristic lineage that the framework draws on has several principal figures:
+### Genesis 6:1–4: the sons of the Elohim
 
-- **Brinsley Le Poer Trench**, 8th Earl of Clancarty, published *The Sky People* (1960) — among the earliest modern works to read Genesis specifically as a neo-euhemeristic document, identifying the Elohim of Genesis 1 as one creator-civilisation and Jehovah of Genesis 2 as another, and proposing that the contradiction between the two Genesis creation accounts reflects two different creator interventions rather than a literary aporia. Trench's work predates both Sendy and von Däniken and is the earliest substantial work in the modern lineage.
+- **Usual reading.** In the *Book of the Watchers* (3rd century BCE), the first part of 1 Enoch, they are angels who take human wives.{{ <cite id="13" text="[13]" title="Angel, Nephilim" /> }}
+  Augustine took them for men of the line of Seth.{{ <cite id="city-of-god" text="[9]" title="Augustine, City of God" /> }}
+- **Raëlian reading.** The exiled creators married human women, and their “exceptional children” show that the two could have offspring ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={51}> %}2:51–55{% </libref> %}).
+- **Rests on.** The plain wording of the verses, in which the sons of the Elohim take wives and have children.
+  See {% <wiki slug="nephilim"> %}Nephilim{% </wiki> %}.
 
-- **Jean Sendy** published *La Lune, clé de la Bible* (*The Moon: Outpost of the Gods*, 1968), *Ces dieux qui firent le ciel et la terre* (*Those Gods Who Made Heaven and Earth*, 1969), and *L'Ère du Verseau* (*The Age of Aquarius*, 1970) — the foundational works of the specifically philological-historiographic wing of the neo-euhemeristic tradition. Sendy's method is more textually careful than the broader ancient-astronaut literature; he reads the Hebrew Bible's specific lexical choices, syntactic features, and narrative details for their operational content, identifying *Elohim* as a plural creator-civilisation, Genesis 1 as a compressed account of the Earth project's preparatory and biological phases, and the broader Hebrew tradition as preserving authentic content despite subsequent theological transformation. Sendy is the corpus's principal scholarly antecedent.
+### Genesis 6:5–9:17: the Flood
 
-- {% <wiki slug="erich-von-daniken"> %}**Erich von Däniken**{% </wiki> %} published *Erinnerungen an die Zukunft* (*Chariots of the Gods?*, 1968), which became the popular ancient-astronaut tradition's most widely read text. Von Däniken's approach is more associative and less philologically careful than Sendy's, but its global cultural impact established the ancient-astronaut interpretive frame as a recognised position in popular discourse. The framework's adopted positions are substantially more aligned with Sendy than with von Däniken, though the broader cultural recognition of the neo-euhemeristic frame derives substantially from von Däniken's work.
+- **Usual reading.** Jeffrey Geoghegan, a historian, describes two older traditions woven into one story.{{ <cite id="14" text="[14]" title="Geoghegan, Two Flood Narratives" /> }}
+  Augustine saw in the ark a figure of the Church.{{ <cite id="city-of-god" text="[9]" title="Augustine, City of God" /> }}
+- **Raëlian reading.** The home planet destroys life on Earth with nuclear missiles, while the exiles have Noah save living cells of each species in a rocket ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={55}> %}2:55–62{% </libref> %}).
+- **Rests on.** Two details.
+  The ark “rose above the land” ({% <libref book="genesis-woh" chapter={7} verse={17}> %}Genesis 7:17{% </libref> %}), which the book contrasts with floating, and it has “lower, second, and third decks” ({% <libref book="genesis-woh" chapter={6} verse={16}> %}6:16{% </libref> %}), read as a “three-stage rocket”.
+  See {% <wiki slug="great-flood"> %}Great Flood{% </wiki> %} and {% <wiki slug="noahs-ark"> %}Noah's Ark{% </wiki> %}.
 
-- {% <wiki slug="zecharia-sitchin"> %}**Zecharia Sitchin**{% </wiki> %} published *The 12th Planet* (1976) and twelve subsequent volumes in the *Earth Chronicles* series, developing a specifically Sumerian-source neo-euhemerism that identifies the Anunnaki of the Mesopotamian sources as the creator civilisation. Sitchin's lexical and philological claims are substantially contested within Assyriological scholarship, and the framework's adopted readings differ from Sitchin's on several specific points (most importantly, the framework reads humanity as a Late-Pleistocene synthesis from the Age of Leo, not as a Sitchin-style modification of an existing hominid stock from a much earlier period). The Sitchin tradition is nonetheless part of the broader neo-euhemeristic lineage and informs the corpus's broader interpretive work.
+### Genesis 11:1–9: the tower of Babel
 
-- **Claude Vorilhon (Raël)** published *Le Livre qui dit la vérité* (1974), *Les extra-terrestres m'ont emmené sur leur planète* (1976), and subsequent volumes, collectively the Raëlian source material. Vorilhon's text differs from the rest of the neo-euhemeristic lineage in two important respects: it is presented as a first-person contact narrative rather than as a textual reconstruction, and it provides a substantial body of specific operational content (about the Elohim civilisation, the cosmic chain, the future history of humanity, the Earth project's organisation) that the textual-reconstruction tradition can only partially access. The Raëlian source material is the corpus's principal source.
+- **Usual reading.** Skinner saw in the tower a Babylonian temple tower, and in the story a lesson on “the folly of human pride”.{{ <cite id="skinner-genesis-icc" text="[12]" title="Skinner, Genesis, pp. 226–229" /> }}
+- **Raëlian reading.** The people of Israel and the exiled creators build “an immense rocket” to reach the home planet and win pardon for the exiles.
+  The planet takes fright and scatters the most learned among peoples of other languages ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={72}> %}2:72–76{% </libref> %}).
+- **Rests on.** The fear voiced in {% <libref book="genesis-woh" chapter={11} verse={6}> %}Genesis 11:6{% </libref> %}, “nothing will be withheld from them”.
+  The rocket and the pardon are the book's own statement.
+  See {% <wiki slug="babel"> %}Babel{% </wiki> %}.
 
-- **Mauro Biglino**, an Italian biblical translator who worked on Catholic Church publications in the 1990s and early 2000s before publishing independent neo-euhemeristic work from approximately 2010 onward, has developed a strict-philological neo-euhemerism that reads the Hebrew Bible without theological overlay. Biglino's principal works include *La Bibbia non è un libro sacro* (*The Bible Is Not a Sacred Book*, 2012) and *La Bibbia non parla di Dio* (*The Bible Does Not Speak of God*, 2015). The framework draws on Biglino's specific philological readings of Hebrew terms and his strict-operational interpretive method.
+### Genesis 19: Sodom and Gomorrah
 
-- **Paul Wallis**, a former Anglican Archdeacon who left the church in approximately 2020 to develop a neo-euhemeristic reading of the Hebrew Bible from a Christian-clerical interior perspective, has published *Escaping from Eden* (2020), *The Scars of Eden* (2021), and subsequent works developing a specifically Christian-engaged version of the neo-euhemeristic method. Wallis's contribution is the application of the method to the broader Christian textual tradition, including the New Testament.
+- **Usual reading.** The towns burn “because of their unthinkable inhospitality” toward two visitors, writes Paul Borgman, a professor of literature.{{ <cite id="15" text="[15]" title="Borgman, Sodom and Gomorrah" /> }}
+- **Raëlian reading.** Two spies find men preparing an expedition of revenge against the creators, who destroy the cities by “an atomic explosion” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={78}> %}2:78–87{% </libref> %}).
+- **Rests on.** The “sulfur and fire” from the sky ({% <libref book="genesis-woh" chapter={19} verse={24}> %}Genesis 19:24{% </libref> %}) and the fate of Lot's wife, who in the book is burned so that she looks “like a statue of salt”.
+  See {% <wiki slug="sodom-and-gomorrah"> %}Sodom and Gomorrah{% </wiki> %}.
 
-The framework's adopted positions draw substantially from Vorilhon (as primary source) and Sendy (as principal scholarly antecedent), with selective use of Biglino and Wallis on specific philological and theological points and selective engagement with the broader Trench–von Däniken–Sitchin tradition where their specific readings align with the framework's broader synthesis.
+## Exodus and Numbers
 
-### The framework's interpretive method
+### Exodus 3:1–6: the burning bush
 
-The framework's neo-euhemeristic exegesis has six characteristic moves that the catalogue applies systematically across its rows.
+- **Usual reading.** Marc Brettler, of Duke University, finds the story “closer to figurative”, with a play on *sneh*, “bush”, and Sinai.{{ <cite id="16" text="[16]" title="Brettler, The Burning Bush" /> }}
+  S. R. Driver, in his commentary of 1911, noted that fire is a frequent sign of God's presence.{{ <cite id="17" text="[17]" title="Driver, Exodus, p. 19" /> }}
+- **Raëlian reading.** “A rocket landed before him”, and its white light shone among the trees ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={9}> %}3:9{% </libref> %}).
+- **Rests on.** The detail that “the bush was not consumed” ({% <libref book="exodus-woh" chapter={3} verse={2}> %}Exodus 3:2{% </libref> %}).
 
-**First, de-supernaturalisation.** Each term's supernatural content is re-read as an operational description of activities performed by the Elohim civilisation. The "speaking the world into existence" of Genesis 1 is re-read as the design-and-synthesis programme; the "burning bush" of Exodus 3 is re-read as a specific Elohim-presence event; the "heavenly host" of various traditions is re-read as the council of the Elohim. The de-supernaturalisation move is the foundational interpretive operation of the entire method.
+### Exodus 13:17–14:31: the cloud and the sea
 
-**Second, operational translation.** The de-supernaturalised content is translated into the operational vocabulary of contemporary science and engineering, where appropriate. The creation of humanity is translated into the contemporary vocabulary of synthetic biology and synthetic genomics (treated in those entries); the deluge is translated into the operational vocabulary of orbital intervention; the various theophanies are translated into the operational vocabulary of localised technological encounter.
+- **Usual reading.** Driver thought of a strong wind that laid bare a shallow ford, and took the “wall” of water for poetry.{{ <cite id="17" text="[17]" title="Driver, Exodus, pp. 119–128" /> }}
+- **Raëlian reading.** Smoke behind the Israelites “made a curtain” against the pursuers, and a “repelling ray” cleared a passage through the water ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={13}> %}3:13–15{% </libref> %}).
+  The same ray later opens the Jordan ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={59}> %}3:59{% </libref> %}).
+- **Rests on.** The pillar of cloud that moves behind the camp ({% <libref book="exodus-woh" chapter={14} verse={19}> %}Exodus 14:19{% </libref> %}).
+  The ray is the book's own statement.
 
-**Third, cross-source synthesis.** Each term's reading is checked against the broader corpus's interpretive synthesis — against the Raëlian source material, against the comparative-religion data, against the historical and archaeological record, against the contemporary scientific picture. A reading is adopted when it coheres with the broader synthesis; readings that would require revision of the broader synthesis are flagged for further consideration.
+### Exodus 16: the manna
 
-**Fourth, preservation of authentic content.** The framework reads each tradition as preserving authentic historical content, even where the surface theological frame has substantially transformed that content. The interpretive move is to identify the preserved content rather than to dismiss the tradition as inauthentic. Where a tradition's content cannot be operationally translated, the framework reads this either as authentic content the framework has not yet successfully recovered, or as content that originates in non-Elohim sources (cultural-syncretic, theological-development, or otherwise).
+- **Usual reading.** Driver compared the sweet drops of the tamarisk in the Sinai peninsula, which the story turns into a miracle and a symbol of God's care.{{ <cite id="17" text="[17]" title="Driver, Exodus, pp. 153–154" /> }}
+- **Raëlian reading.** It was “a synthetic chemical food sprayed onto the surface of the ground” ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={22}> %}3:22{% </libref> %}).
+- **Rests on.** The layer of dew in {% <libref book="exodus-woh" chapter={16} verse={14}> %}Exodus 16:14{% </libref> %}, which in the book makes the food swell.
 
-**Fifth, registration of source attribution.** Each reading in the catalogue is attributed to the specific point in the framework lineage where it originates. The catalogue's *Source* column registers whether a given reading is foundational to Vorilhon, originates with Sendy, is adopted from Biglino or Wallis, derives from the broader corpus's interpretive synthesis, or constitutes a framework-original reading not previously developed in the lineage.
+### Exodus 19–24: Sinai
 
-**Sixth, epistemic humility.** The framework readings are best-fit hypotheses about what each term preserves. The catalogue's adopted positions are open to revision; alternative readings within the framework's broader interpretive space are recognised where they exist.
+- **Usual reading.** At Sinai Israel “became God's partner in a covenant”, writes Benjamin Sommer, of the Jewish Theological Seminary in New York.{{ <cite id="18" text="[18]" title="Sommer, Sinai" /> }}
+- **Raëlian reading.** The creators land in a flying craft to dictate laws of morality and hygiene, and the “glory” of Yahweh is the craft itself ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={24}> %}3:24–33{% </libref> %}).
+- **Rests on.** Two details of chapter 24: the “devouring fire” on the mountain, and the pavement of sapphire under God's feet ({% <libref book="exodus-woh" chapter={24} verse={10}> %}Exodus 24:10{% </libref> %}), for the book a pedestal of “bluish alloy”.
+  See {% <wiki slug="moses"> %}Moses{% </wiki> %}.
 
-### What the catalogue does not claim
+### Exodus 25–33: the tent and the Face
 
-Three things the catalogue does not claim deserve explicit statement.
+- **Usual reading.** The tent is God's dwelling among the people.
+  Since the 19th century, writes Nathan MacDonald, of the University of Cambridge, scholars have argued that its description was modeled on the temple in Jerusalem.{{ <cite id="19" text="[19]" title="MacDonald, The Tabernacle" /> }}
+- **Raëlian reading.** The creators order a residence and fresh food, and speak with Moses “man to man”.
+  No one can see the Face because the air of the two planets differs, so that the creators need a suit on Earth ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={34}> %}3:34–42{% </libref> %}).
+- **Rests on.** The contrast between “face to face” ({% <libref book="exodus-woh" chapter={33} verse={11}> %}Exodus 33:11{% </libref> %}) and “You cannot see my face” ({% <libref book="exodus-woh" chapter={33} verse={20}> %}33:20{% </libref> %}).
+  See {% <wiki slug="tabernacle"> %}Tabernacle{% </wiki> %}.
 
-The catalogue does not claim that the framework's readings exhaust the meaning of the relevant terms. Many religious and mythological terms carry substantial spiritual, ethical, and cultural meaning beyond their operational-historical content; the framework's readings address the operational-historical content specifically and leave the other dimensions to the traditions' practitioners and to the broader religious-studies literature.
+### Numbers 21:4–9: the bronze serpent
 
-The catalogue does not claim that traditions whose terms are read on the framework as preserving authentic content are thereby authoritative in their subsequent development. The framework reads many traditions as authentic in origin but substantially transformed by interpretive development; the catalogue's readings concern the original content rather than the subsequent transformation.
+- **Usual reading.** G. B. Gray (1903) held that the story explains an old cult object, the bronze serpent that King Hezekiah destroyed ({% <libref book="2-kings" chapter={18} verse={4}> %}2 Kings 18:4{% </libref> %}).{{ <cite id="20" text="[20]" title="Gray, Numbers, pp. 274–276" /> }}
+  In the Gospel of John it is a sign of Christ ({% <libref book="john" chapter={3} verse={14}> %}John 3:14{% </libref> %}).
+- **Raëlian reading.** The creators teach people to inject a serum against snakebite ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={50}> %}3:50–52{% </libref> %}).
+- **Rests on.** The healing of those who had been bitten.
+  The syringe is the book's own statement.
 
-The catalogue does not claim methodological uniformity across all the readings. The strength of the framework's confidence varies substantially across the entries below. Some readings are foundational to Vorilhon and well-supported by the corpus's broader synthesis; others are tentative framework-original readings that may require revision. The catalogue presents the adopted readings without uniformly distinguishing the confidence level, but the source-attribution column gives readers a way to assess the readings' provenance.
+## Joshua to Kings
 
-## The catalogue of exegetic readings
+### Joshua 6: Jericho
 
-The catalogue below is organised by category rather than alphabetically, since the framework readings cluster naturally around several distinct kinds of referent. Within each category, entries are ordered by approximate prominence within the framework's interpretive work.
+- **Usual reading.** The archaeologist Maura Sala, who directed fieldwork at the site, writes that the walls fell about 1550 BCE, well before the time given to Joshua.
+  No find supports the account, which the ruins may have inspired.{{ <cite id="21" text="[21]" title="Sala, The Walls of Jericho" /> }}
+- **Raëlian reading.** The creators send a military adviser, and an instrument of “greatly amplified ultrasound”, which the Bible calls a trumpet, brings down the wall ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={61}> %}3:61–65{% </libref> %}).
+- **Rests on.** The long blast before the wall falls ({% <libref book="joshua-woh" chapter={6} verse={5}> %}Joshua 6:5{% </libref> %}).
+  The book compares a singer whose voice cracks a glass.
 
-### Cosmological and cosmogonic terms
+### Joshua 10:11–14: the sun stands still
 
-| Term | Framework reading | Source |
-|---|---|---|
-| **[Elohim](../elohim/)** (אֱלֹהִים) | The non-terrestrial creator civilisation that designed and synthesised terrestrial life across the Earth project; plural in form in Hebrew, the term preserves the council-civilisation structure of the actual referent | Sendy; Vorilhon; Biglino |
-| **[Genesis](../genesis/)** (creation account) | The compressed operational record of the Earth project's seven-phase work programme, from initial planetary survey (*yom* 1) through biological synthesis of humanity (*yom* 6) to the seventh-day cessation of active synthesis (*yom* 7); covers approximately half a Great Year (c. 21,810 – 11,375 BCE) in precessional-age units | Vorilhon; Sendy |
-| **Heaven** (שָׁמַיִם, *shamayim*) | The originating location of the Elohim civilisation — their home planet or planetary system — rather than a metaphysical realm; the term preserves the directional sense (above, sky) appropriate to the literal arrival pattern | Sendy; Vorilhon |
-| **The firmament** (רָקִיעַ, *raqia*) | The atmospheric engineering of *yom* 2 — the deliberate establishment of Earth's atmospheric envelope and the separation of surface waters from atmospheric water as part of the terraforming phase | Sendy; corpus synthesis |
-| **The deep** (תְּהוֹם, *tehom*) | The primordial oceanic state of Earth before the *yom* 3 continental-engineering operations; the term preserves the planet's pre-terraforming condition rather than a cosmological abstraction | Biglino; corpus synthesis |
-| **Light and darkness** (Genesis 1:3–5) | The orbital/operational reconnaissance phase of *yom* 1, during which the Elohim characterised the planetary conditions; the separation of "day" and "night" refers to the establishment of operational rhythms rather than to the cosmogonic creation of physical light | Vorilhon; corpus synthesis |
-| **The waters above and the waters below** (Genesis 1:6–8) | The water-cycle establishment between atmospheric water vapour ("waters above") and surface water ("waters below") as part of *yom* 2 atmospheric engineering | Sendy; Vorilhon |
-| **The gathering of waters** (Genesis 1:9–10) | The *yom* 3 continental-engineering operations — the deliberate shaping of the planet's surface into the continental and oceanic distribution required for the biological work | Sendy; Vorilhon |
-| **The sun, moon, and stars as signs** (Genesis 1:14–19) | The *yom* 4 astronomical-calibration phase — the deliberate use of celestial cycles as the reference frame for human time-reckoning and for the precessional-age timing of the project's subsequent phases | Vorilhon; corpus synthesis |
+- **Usual reading.** G. A. Cooke (1918) found here a poet's figurative wish for a longer day, taken from the lost Book of Jashar, which the prose writer understood literally.{{ <cite id="22" text="[22]" title="Cooke, Joshua, pp. 90–91" /> }}
+- **Raëlian reading.** The stones from the sky are a “bombardment”, and the standing sun means “a lightning war that lasted only a day” ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={66}> %}3:66–71{% </libref> %}).
+- **Rests on.** The phrase “about a whole day” ({% <libref book="joshua-woh" chapter={10} verse={13}> %}Joshua 10:13{% </libref> %}).
+  The book counts the passage among the “most distorted”.
 
-### Narrative episodes
+### Judges 13–16: Samson
 
-| Term | Framework reading | Source |
-|---|---|---|
-| **[Eden](../eden/)** (גַּן עֵדֶן) | The specific operational site of the post-synthesis Elohim-human direct contact phase; a controlled environment where the first humans were maintained in active contact with the Elohim during the early post-creation period | Vorilhon; Sendy |
-| **The Fall** (Genesis 3) | The transition from the Eden direct-contact phase to the post-Eden indirect-contact phase; the framework reads the "fall" as the operational change in the relationship between humanity and the Elohim rather than as a moral catastrophe of universal significance | Vorilhon; Sendy |
-| **The serpent of Eden** | A figure from within the Elohim council associated with the transmission of forbidden knowledge to humanity — the framework reads as either Lucifer or a Lucifer-aligned faction within the council; not a literal reptile, not a moral abstraction | Vorilhon; Trench |
-| **Cain and Abel** (Genesis 4) | The transition between hunter-gatherer (Abel as shepherd) and agricultural-civilisational (Cain as tiller) modes of human life, with the operational content preserving the framework's account of the cultural-transmission programme | Sendy; corpus synthesis |
-| **The Nephilim** (Genesis 6:1–4) | The Elohim-human hybrid offspring produced during the period of *bnei ha-Elohim*–*bnot ha-adam* interbreeding before the deluge; the framework reads the *nephilim* as the operational basis of the demigod motif across cross-cultural mythology | Vorilhon; Sendy; Biglino |
-| **[Noah's Ark](../noahs-ark/)** | A genetic-preservation operation conducted in anticipation of the deluge; the framework reads "ark" as preserving operational content about the systematic preservation of terrestrial genetic material, with the specifics of the vessel (orbital craft, surface vessel with seed-bank, or other configuration) varying by source within the framework lineage | Vorilhon; Trench |
-| **The Deluge** (Genesis 6–9) | The deliberate Elohim intervention against a deteriorated human population in the post-Eden period; conducted from orbit, with the destruction targeted at the specific human populations that had become problematic and with selected human survivors deliberately preserved through warning and instruction | Vorilhon; Sendy |
-| **[The Tower of Babel](../tower-of-babel/)** (Genesis 11:1–9) | An ambitious human technological project oriented toward direct contact with the Elohim's originating planet; the framework reads "tower" as preserving operational content about an attempted human space-faring project, with the project's failure and the subsequent "confusion of tongues" reading as the deliberate Elohim disruption of the project for reasons consistent with the period's developmental constraints | Vorilhon; corpus synthesis |
-| **Sodom and Gomorrah** (Genesis 19) | A deliberate localised intervention against specific human populations whose conduct had become unacceptable to the Elohim; the framework reads the destruction in operational terms (specific technological intervention) rather than as supernatural punishment | Vorilhon; Sendy |
-| **The Exodus** (Exodus 1–15) | A specific Elohim-supervised migration of a particular human population from one geographic and cultural setting to another, conducted with sustained Elohim intervention (the plagues, the pillar of cloud and fire, the parting of the sea); the framework reads the operational sequence as deliberate Elohim action consistent with the broader Earth-project pattern | Vorilhon; Sendy |
-| **The Sinai theophany** (Exodus 19–20) | A specific localised Elohim-presence event at a designated mountain operational site; the framework reads the cloud, fire, smoke, and trumpet imagery as preserving the operational signature of the encounter | Sendy; Vorilhon |
+- **Usual reading.** G. F. Moore (1895) tied Samson's strength to hair consecrated by a vow; when it is cut, the spirit of God leaves him.{{ <cite id="23" text="[23]" title="Moore, Judges, pp. 317–318, 355–357" /> }}
+- **Raëlian reading.** Samson is the son of a creator and a human woman, and his hair works as “antennas” for telepathy, by which he calls for help ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={77}> %}3:77–86{% </libref> %}).
+- **Rests on.** The angel's visit to the wife while her husband is away ({% <libref book="judges-woh" chapter={13} verse={9}> %}Judges 13:9{% </libref> %}) and the ban on the razor ({% <libref book="judges-woh" chapter={13} verse={5}> %}13:5{% </libref> %}).
 
-### Persons and titles
-
-| Term | Framework reading | Source |
-|---|---|---|
-| **[Yahweh](../yahweh/)** (יהוה) | A specific Elohim representative — the framework reads as the principal Elohim contact for the Hebrew tradition and the contemporary leader of the Elohim council, the one who continues to maintain operational contact with humanity through the prophetic and contact lineage; not the supreme being of subsequent monotheistic theology | Vorilhon; Biglino |
-| **Adam** | The first synthesised human, or the broader generic humanity ("the adam" in Hebrew); the framework reads the term as preserving the operational designation rather than as a personal name | Sendy; Biglino |
-| **Eve** (חַוָּה, *Chawah*) | The first synthesised female human; the framework reads the name's etymological connection to the verb "to live" as preserving the operational content about the founding of the reproductive lineage | Sendy; corpus synthesis |
-| **[Noah](../noah/)** | The specific human preserved through the deluge intervention; the framework reads Noah as the survivor-leader of the deliberately-preserved human population | Vorilhon; Sendy |
-| **[Abraham](../abraham/)** | A specific human figure with sustained direct contact with Yahweh, foundational for the subsequent Hebrew tradition; the framework reads Abraham's contact narratives (the covenant, Sodom-and-Gomorrah, the binding of Isaac) as preserving authentic operational content | Sendy; Vorilhon |
-| **[Moses](../moses/)** | The principal human leader of the Exodus and the recipient of sustained operational contact with Yahweh during the wilderness period; the framework reads the Mosaic contact as one of the most extensively documented operational contacts in the biblical material | Vorilhon; Sendy |
-| **[Jesus](../jesus/)** | A specific Elohim-aligned figure whose birth, life, ministry, and resurrection the framework reads as a deliberate operational programme within the broader Earth project; the framework reads the contemporary Christian tradition as preserving substantial authentic content despite the subsequent theological development | Vorilhon; Wallis |
-| **[Muhammad](../muhammad/)** | The principal contact figure for the Islamic tradition; the framework reads the Quranic-revelation contact narrative as authentic operational content | Vorilhon; corpus synthesis |
-| **[Lucifer](../lucifer/)** | The specific Elohim figure who advocated for direct transmission of knowledge to humanity against the more cautious position of the broader council; the framework reads Lucifer as historically authentic and as the "light-bearer" of the etymological tradition rather than as the evil opposition of subsequent theological development | Vorilhon; Trench |
-| **[Satan](../satan/)** (שָׂטָן) | A council role rather than a personal name — "the satan" in the Hebrew Bible is "the adversary" within the divine council; the framework reads the role as the operational designation for the council member tasked with the negative-case advocacy in council deliberations | Biglino; Wallis |
-| **The angels / The host** (מַלְאָכִים, *mal'akhim*) | The operational class of Elohim representatives tasked with specific terrestrial missions; the framework reads "angel" as preserving the operational role (messenger, agent) rather than designating a distinct supernatural class of beings | Sendy; Biglino |
-| **The cherubim** (כְּרוּבִים, *keruvim*) | Specific operational figures from the Elohim's broader entourage; the framework reads the cherubim's iconographic features (wings, multiple faces, intermediate-creature appearance) as preserving operational content about specific Elohim representatives whose appearance differed from the principal Elohim's broadly humanoid form | Biglino; corpus synthesis |
-| **The seraphim** (שְׂרָפִים, *serafim*) | Operational figures specifically associated with fire or light imagery; the framework reads the burning-and-blazing imagery as preserving operational content about specific Elohim representatives or their equipment | Biglino; corpus synthesis |
-
-### Sacred objects and architecture
-
-| Term | Framework reading | Source |
-|---|---|---|
-| **The Ark of the Covenant** (אֲרוֹן הַבְּרִית) | A specific operational device used by the Hebrew tradition for sustained communication with Yahweh; the framework reads the construction specifications (Exodus 25), the prohibitions on improper handling (with documented fatal consequences), the directional and operational instructions for its movement, and the broader cultic apparatus as preserving operational content about a working communication device of Elohim manufacture | Sendy; Vorilhon |
-| **The Tabernacle** (מִשְׁכָּן, *mishkan*) | The portable operational shrine for the Ark, with construction specifications and operational protocols the framework reads as preserving authentic Elohim-supervised technical content | Sendy; Biglino |
-| **The Temple** (Solomon's, Second, eschatological) | The successive permanent operational installations housing the Ark and the broader cultic apparatus; the framework reads the Temple's specifications and operational protocols as preserving authentic content about a working installation rather than as ritually significant architecture only | Vorilhon; Biglino |
-| **[The Tree of Life](../tree-of-life/)** | The framework reads the Tree of Life as preserving multiple distinct operational referents across traditions: in Eden, the specific operational marker for the longevity-knowledge withheld from humanity; in Kabbalah, the genealogical and emanative structure of the Elohim civilisation and the cosmic chain; in broader cross-cultural attestation, the cosmological-genealogical pattern of inter-civilisational succession | Vorilhon; corpus synthesis |
-| **[The Tree of Knowledge of Good and Evil](../tree-of-the-knowledge-of-good-and-evil/)** | The operational marker for the genetic-engineering and life-design knowledge specifically — the knowledge by which the Elohim themselves work, withheld from humanity during the Eden phase and the subject of the serpent's transmission | Vorilhon; corpus synthesis |
-| **The Embassy** (Raëlian context) | The contemporary architectural project specified by the Raëlian source material — a designated reception facility to be constructed for the Elohim's anticipated public return; the framework reads the Embassy as the contemporary operational counterpart to the Tabernacle and Temple of the ancient lineage | Vorilhon |
-| **The Urim and Thummim** (אוּרִים וְתֻמִּים) | The specific operational devices used by the Hebrew priesthood for binary-decision divination; the framework reads as preserving operational content about a working communication or decision-support technology | Sendy; corpus synthesis |
-| **The pillar of cloud and fire** (Exodus 13:21–22) | The visible operational signature of the Elohim presence accompanying the Exodus migration; the framework reads the cloud-and-fire imagery as preserving the observed appearance of the Elohim's actual operational craft or atmospheric-presence equipment | Sendy; Vorilhon |
-| **The chariots of fire** (2 Kings 2:11; Ezekiel 1) | Operational craft of Elohim manufacture observed by specific witnesses; the framework reads the Ezekiel-vision content (the wheels, the four living creatures, the firmament) as a particularly detailed operational description preserved by an exceptionally observant witness | Sendy; Vorilhon |
-| **The pyramids** | The framework attributes no pyramid complex (Egyptian, Mesoamerican) to the Elohim and enlists none as evidence; it registers each at its own grade, carries the mainstream archaeological account in full, and declines the Sitchin-style claim that they served as landing infrastructure (see [Ancient Builders](../ancient-builders/)) | Sitchin (registered, declined) |
-
-### Symbols and iconographic motifs
-
-| Term | Framework reading | Source |
-|---|---|---|
-| **[Star of David](../star-of-david/)** (מָגֵן דָּוִד, *Magen David*) | The Elohimian symbol representing infinity of space — specifically, the equivalence of macroscopic and microscopic scales of existence, with the two interpenetrating triangles signifying the upward-and-downward symmetry of the cosmic-scale pattern; the framework reads the symbol as foundational to the Raëlian symbolic system, paired with the swastika as the time-counterpart symbol | Vorilhon |
-| **[Swastika](../swastika/)** (Sanskrit *svastika*, "well-being") | The Elohimian symbol representing infinity of time — specifically, the eternal cyclical nature of time with the four-armed rotational figure signifying the recurring pattern of cosmic ages; the framework reads the symbol's ancient sacred meaning across Hindu, Buddhist, Jain, and many other traditions as preserving the original Elohimian significance, with the symbol's 20th-century Nazi appropriation as a documented misuse that does not affect the original meaning. The Raëlian movement's symbol historically combined the Star of David and the swastika; the symbol was modified in 1991 to a swirled-galaxy variant out of respect for Holocaust survivors while maintaining the original interpretive content | Vorilhon |
-| **The cross** | A pre-Christian sacred symbol with substantial cross-cultural attestation; the framework reads the cross as preserving operational content about either a specific Elohim-presence configuration or the cardinal-direction reference frame used in operational work, with the Christian appropriation of the symbol from approximately the 4th century CE as a subsequent development | Vorilhon; corpus synthesis |
-| **The serpent / Caduceus / Ouroboros** | A complex symbolic family the framework reads as preserving multiple distinct referents — the Lucifer-aligned faction within the Elohim council (the Eden serpent), the DNA double-helix structure (the medical caduceus, the Mesoamerican feathered serpent), and the cyclical pattern of cosmic ages (the Ouroboros). The specific referent in each context depends on the tradition and on the operational details of the figure's deployment | Vorilhon; corpus synthesis |
-| **The eye / The all-seeing eye** | A symbol the framework reads as preserving operational content about Elohim surveillance — the periodic monitoring of human populations from orbit, registered in mythologised form as the eye of the divine | Vorilhon; corpus synthesis |
-| **The triple spiral / Triskelion** | A pre-Christian sacred symbol (Celtic, Mediterranean, others) the framework reads as preserving operational content about the threefold council structure or the threefold phase organisation of the Earth project | Corpus synthesis |
-| **The pentagram / Five-pointed star** | A symbol the framework reads as preserving operational content variably across traditions — in some traditions, the morning-and-evening-star pattern of Venus (associated with specific Elohim figures); in others, the human-figure proportion within the broader symbolic frame | Corpus synthesis |
-| **The bull / The horned figure** | A symbol the framework reads as preserving the iconographic record of the Age of Taurus (c. 4225 – 2065 BCE), when bull imagery became dominant across Mediterranean and Near Eastern religious tradition; the framework reads the bull-iconographic period as preserving operational content about the Taurean phase of the Earth project | Sendy; corpus synthesis |
-| **The fish / Ichthys** | A symbol the framework reads as preserving the iconographic record of the Age of Pisces (c. 95 BCE – 2065 CE, by the corpus's reckoning); the early Christian *ichthys* and the broader fish symbolism in late antique and medieval contexts preserve the Piscean-age signature | Sendy; corpus synthesis |
-| **The water-bearer / Aquarius** | The astrological-precessional symbol of the current age (c. 2065 CE onward, by the corpus's reckoning); the framework reads the water-bearer iconography as preserving the Aquarian-age signature, with the "water" of the symbol corresponding either to the knowledge-transmission pattern of the Aquarian disclosure or to the literal element of the constellation | Sendy; Vorilhon |
-
-### Eschatological terms
-
-| Term | Framework reading | Source |
-|---|---|---|
-| **[Age of Apocalypse](../apocalypse/)** | The current period of disclosure (Greek *apokalypsis*, "uncovering") — the framework reads the Apocalypse not as a catastrophic end-times event but as the period during which previously concealed content (the source material, the broader corpus's interpretive synthesis) becomes available for direct evaluation. The current period (approximately mid-20th century onward) is read as the Aquarian transition's disclosure phase | Vorilhon; Sendy |
-| **The Second Coming** | The anticipated return of the Elohim — specifically, of Jesus and the principal Elohim representatives — at a designated future point; the framework reads the Second Coming as a literal operational event consistent with the source material's specific predictions, occurring in connection with the Embassy facility and the broader Aquarian-age disclosure | Vorilhon; Wallis |
-| **The Messianic Age** | The post-return period of direct Elohim-human interaction comparable in some respects to the Eden phase, but operating at the scale of all of humanity rather than at the scale of an initial population; the framework reads the Messianic Age as a specific anticipated phase of the Earth project's later development | Vorilhon; Sendy |
-| **The Resurrection** | The framework reads resurrection in operational terms — the specific contemporary biotechnology of cellular regeneration from preserved genetic material, which the Elohim possessed and which the source material describes as available for specific deceased figures (Jesus in the Christian tradition; the broader resurrection of the dead in eschatological traditions); not as a supernatural reanimation but as a documented technological capability | Vorilhon |
-| **The Day of the Lord** | A specific anticipated future event involving Elohim return and intervention; the framework reads the eschatological "day" terminology as a specific time-marker rather than as a metaphorical reference to a vague future | Sendy; Vorilhon |
-| **The Last Judgement** | An anticipated evaluation event in which the conduct of contemporary humanity and recent historical figures is assessed; the framework reads the judgement in operational terms — a specific Elohim assessment of human development against the project's anticipated standards rather than a supernatural moral reckoning | Vorilhon |
-| **The New Jerusalem / Celestial Jerusalem** (Revelation 21–22) | The Elohim's planned operational installation for the post-return phase; the framework reads the architectural specifications of Revelation 21 as preserving operational content about the planned facility | Vorilhon; Wallis |
-| **Heaven and Hell** | The framework reads "heaven" as the Elohim's originating location and "hell" as either a specific deteriorated state on a particular planet (within the broader cosmic chain) or as the metaphorical-then-literal location for figures deemed unworthy of continued operational engagement; the framework declines the supernatural-metaphysical reading of either term in favour of operational readings | Vorilhon |
-| **Eternal life / Immortality** | The framework reads the eternal-life tradition as preserving the operational capability of indefinite biological lifespan that the Elohim possess and that contemporary terrestrial life engineering is developing — the longevity-knowledge withheld from humanity during the Eden phase, now becoming accessible through the Aquarian-age development of biotechnology | Vorilhon |
-
-### Theological and conceptual terms
-
-| Term | Framework reading | Source |
-|---|---|---|
-| **God** (generic theological usage) | The framework's reading varies by source and tradition; where "God" refers to the council of the Elohim collectively, the framework reads the term as preserving authentic content despite the singular-vs-plural conflict with the Hebrew *Elohim*; where "God" refers to a metaphysically conceived supreme being beyond the cosmic chain, the framework reads the term as the product of subsequent theological development without operational referent | Vorilhon; Sendy |
-| **Soul** (נֶפֶשׁ, *nefesh*; ψυχή, *psyche*) | The framework reads "soul" terminology variably — in some uses, as the integration of consciousness into the biological substrate (a specific operational feature of the Elohim's biological-design programme); in other uses, as the preserved genetic-and-experiential pattern that survives the death of the biological substrate (the framework reads the Elohim as possessing the capability to preserve and re-instantiate such patterns, which underlies the resurrection content) | Vorilhon |
-| **Spirit** (רוּחַ, *ruach*; πνεῦμα, *pneuma*) | The framework reads "spirit" terminology variably — in cosmogonic contexts (Genesis 1:2, the *ruach* over the waters), as preserving operational content about the Elohim's directing activity; in personal contexts, as preserving operational content about consciousness, breath, and the integration of design features into the biological substrate | Sendy; Biglino |
-| **Creation** | The deliberate operational design and synthesis of complex biological and cosmological structures by the Elohim civilisation; the framework reads "creation" as preserving the engineering-discipline content of the actual referent rather than as a supernatural-emanation concept | Vorilhon; Sendy |
-| **Covenant** (בְּרִית, *berit*) | A specific formal operational agreement between the Elohim and a particular human population, with documented terms, obligations, and consequences; the framework reads "covenant" as preserving the contractual-operational content rather than as a religious abstraction | Sendy; Biglino |
-| **Sin** (חַטָּא, *chata*) | The framework reads "sin" terminology in operational terms — specific human conduct contrary to the Elohim's stated norms for the relevant period and population; not as a metaphysical condition of human nature but as registered specific violations | Biglino; corpus synthesis |
-| **Sacrifice** | The framework reads sacrifice in operational terms — a specific ritualised offering practice the Elohim deliberately taught to human populations for reasons that the source material partly clarifies; the framework declines the universal-symbolic reading of sacrifice in favour of operational-historical readings consistent with the broader Earth-project pattern | Sendy; Wallis |
-| **Faith** (אֱמוּנָה, *emunah*; πίστις, *pistis*) | The framework reads "faith" in operational terms — the human-population's specific trust in the Elohim's instructions during periods of indirect contact; the framework reads the post-Eden period as characterised by required faith because direct contact was no longer available, with the contemporary Aquarian period as the transition back to evidential-rather-than-faith access to the source material's content | Vorilhon; Wallis |
-| **Eternity / Infinity** | The framework reads "eternity" and "infinity" terminology in operational terms — the actual cosmological condition of the broader universe in which the Elohim civilisation and the cosmic chain operate, with the cyclical-time and indefinite-extension content of the relevant traditions preserving genuine cosmological content rather than metaphysical abstractions | Vorilhon |
+### 1 Samuel 5 and 2 Samuel 6: the ark
 
-## Structural patterns the catalogue surfaces
+- **Usual reading.** Maria Metzler, of Harvard University, describes the ark as the seat of a divine presence that can be violent.{{ <cite id="24" text="[24]" title="Metzler, The Ark of the Covenant" /> }}
+  For the tumors of the Philistines H. P. Smith (1899) thought of bubonic plague.{{ <cite id="25" text="[25]" title="Smith, Samuel, pp. 39–40" /> }}
+- **Raëlian reading.** The ark carries a “transmitter-receiver” with “its own atomic battery”.
+  An electrical discharge throws down the idol Dagon, another kills Uzzah, and radiation burns the Philistines ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={96}> %}3:96–100{% </libref> %}).
+- **Rests on.** The harm done to those who handle it.
+  See {% <wiki slug="ark-of-the-covenant"> %}Ark of the Covenant{% </wiki> %}.
 
-The catalogue's distribution of readings surfaces several structural patterns that the framework's interpretive work depends on.
+### 1 Kings 17–2 Kings 2: Elijah
 
-### The clustering of readings around specific source-material content
+- **Usual reading.** Scholars agree that Elijah existed, writes Beth Glazier-McDonald, of Centre College; the stories are partly legendary and portray him as “a prophet like Moses”.{{ <cite id="26" text="[26]" title="Glazier-McDonald, Elijah" /> }}
+- **Raëlian reading.** Ravens guided by electrodes bring him food, a ray “close to a laser” lights the altar on Carmel, and a spaceship carries him away ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={111}> %}3:111–133{% </libref> %}).
+- **Rests on.** The “chariot of fire and horses of fire” ({% <libref book="2-kings-woh" chapter={2} verse={11}> %}2 Kings 2:11{% </libref> %}), read as the flames of a craft at takeoff.
+  See {% <wiki slug="elijah"> %}Elijah{% </wiki> %}.
 
-The framework readings cluster heavily around several specific source-material claims: the Elohim's plural-creator structure (multiple entries across the cosmological and persons categories), the seven-phase Earth project organisation (the *yamim* readings in the cosmological category), the cosmic-competition pattern (the Lucifer/Satan and serpent readings), the deluge-and-preservation pattern (the Noah and ark readings), the cultural-transmission programme (the patriarchal and Mosaic readings), the Aquarian-age disclosure pattern (the eschatological readings). The clustering is not arbitrary — it reflects the source material's principal content areas, which the catalogue's framework readings systematically engage.
+## Job
 
-### The pre-existing referents the framework recovers
+### Job 1–2: the accuser
 
-A striking pattern across the catalogue is that the framework readings typically translate terms into operational referents that *already exist* in the contemporary scientific and engineering landscape, rather than into hypothetical or speculative referents. Creation translates into the contemporary discipline of synthetic biology (treated in the [life engineering](../life-engineering/) and [synthetic biology](../synthetic-biology/) entries). Resurrection translates into the operational capability of biological reconstitution from preserved genetic material (a capability whose lower bound is now demonstrated in contemporary terrestrial science). Heaven translates into the originating planet of the Elohim civilisation (a referent consistent with contemporary astrobiology and exoplanetary science). The framework reads this pattern as one of the structural features supporting the broader interpretive synthesis — the readings are not arbitrary metaphorical translations but operational translations into referents whose existence is independently demonstrated by contemporary scientific work.
+- **Usual reading.** In Hebrew “the satan” is a title, “the accuser”, writes Adam Porter, of Illinois College.
+  Its bearer belongs to God's court and acts like a prosecuting attorney.{{ <cite id="27" text="[27]" title="Porter, Satan" /> }}
+- **Raëlian reading.** Satan is one of the Elohim, opposed to the creation of intelligent beings so near their planet.
+  He tests Job's loyalty with leave from their government ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={251}> %}3:251–255{% </libref> %}).
+- **Rests on.** The “sons of the Elohim” who come to report ({% <libref book="job-woh" chapter={1} verse={6}> %}Job 1:6{% </libref> %}).
+  See {% <wiki slug="satan"> %}Satan{% </wiki> %}.
 
-### The preservation pattern across traditions
+## The prophets
 
-The catalogue's coverage extends across many traditions (Hebrew, Christian, Islamic, Mesopotamian, Egyptian, Vedic, broader Indo-European, Mesoamerican, and others). The framework readings show that the same specific operational content is preserved, in varying states of transformation, across many of these traditions independently. The cross-traditional preservation pattern is the basis of the framework's broader claim that the source material is recovering historical content rather than constructing a contemporary interpretive frame — the convergence is more parsimoniously explained by shared historical reference than by parallel modern interpretation.
+### Isaiah 6: the seraphim
 
-### The relationship to the etymological and motif catalogues
+- **Usual reading.** John Goldingay, of Fuller Theological Seminary, reads a vision of God as king, with the seraphs as attendants.{{ <cite id="28" text="[28]" title="Goldingay, Isaiah’s Call" /> }}
+  Sommer adds that the word means both “fiery” and “snake”, and that the image probably comes from Egyptian art.{{ <cite id="29" text="[29]" title="Sommer, Seraphs" /> }}
+- **Raëlian reading.** They are creators in suits “fitted with six small thrusters” ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={145}> %}3:145{% </libref> %}).
+- **Rests on.** The six wings ({% <libref book="isaiah-woh" chapter={6} verse={2}> %}Isaiah 6:2{% </libref> %}), taken in pairs for the back, the hands and the feet.
 
-The present catalogue is structurally complementary to the [List of etymological readings](../list-of-etymological-readings/) and the [List of mythemes and mythological motifs](../list-of-mythemes-and-mythological-motifs/). The etymological catalogue addresses the philological-historiographic level: what individual words in the original languages mean, recovered through careful philology and operational re-reading. The mythemes catalogue addresses the structural-comparative level: what recurring cross-cultural narrative patterns preserve. The present catalogue addresses the referential level: what specific terms refer to operationally. The three catalogues together constitute a triple instrument for the framework's interpretive work, with each providing access to a distinct layer of the underlying material.
+### Isaiah 14:12–14: the fallen star
 
-## Open questions
+- **Usual reading.** Gray (1912) read a taunt over a king of Babylon, clothed in a myth of the morning star.{{ <cite id="30" text="[30]" title="Gray, Isaiah, pp. 251–256" /> }}
+- **Raëlian reading.** The boast belongs to the men of Sodom and Gomorrah, who had meant to reach the creators' planet and were destroyed ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={148}> %}3:148–152{% </libref> %}).
+- **Rests on.** The words “I will ascend to the heavens” ({% <libref book="isaiah-woh" chapter={14} verse={13}> %}Isaiah 14:13{% </libref> %}), taken literally.
+  On the name that the Latin Bible drew from this passage, see {% <wiki slug="lucifer"> %}Lucifer{% </wiki> %}.
 
-The catalogue surfaces several open questions of method and substance.
+### Isaiah 27:1: the dragon in the sea
 
-- **The boundary between authentic preservation and post-hoc interpretation.** The framework's readings are claimed to recover authentic historical content from the relevant traditions. The risk inherent in any interpretive method is that the readings impose a contemporary frame on materials that were originally about something else. The framework distinguishes itself from arbitrary post-hoc interpretation through three commitments: the readings align with specific source-material content rather than with general interpretive convenience; the readings cohere across many traditions independently rather than requiring tradition-by-tradition adjustment; and the readings translate into operational referents that exist independently in the contemporary scientific landscape rather than into speculative or merely metaphorical referents. The cumulative weight of these commitments, on the framework's reading, supports the authentic-preservation interpretation; the question remains open whether the commitments succeed in distinguishing the framework's readings from sophisticated post-hoc imposition.
-- **The unevenness of confidence across the catalogue.** Some readings in the catalogue are foundational to Vorilhon, well-supported by the corpus's broader synthesis, and convergent with multiple independent lines of evidence (the Elohim reading, the *yom*-as-precessional-age reading, the deluge reading). Other readings are more tentative — framework-original readings, single-source readings, or readings whose specific operational content is partly speculative. The catalogue presents the adopted positions without uniformly distinguishing confidence levels; the source-attribution column gives readers a way to assess provenance, but a more developed confidence-coding system might be valuable in future editorial passes.
-- **The treatment of competing framework readings.** For several terms in the catalogue, the broader neo-euhemeristic tradition has produced multiple distinct framework readings (the Sitchin-tradition reading of the Anunnaki versus the Sendy-tradition reading of the Elohim; the Sitchin-tradition reading of human modification from a hominid stock versus the Raëlian reading of de novo human synthesis; the various readings of specific Genesis chapters). The catalogue's adopted positions reflect the corpus's specific synthesis but do not always engage the competing readings in detail. A more developed treatment would map the framework readings within the broader interpretive space.
-- **The integration of contemporary scientific advance.** Several readings in the catalogue translate religious-mythological content into operational referents in contemporary scientific disciplines (synthetic biology, synthetic genomics, etc.). As those disciplines continue to advance — as the contemporary capability extends toward the scale the source material attributes to the Elohim — the operational referents of the framework readings will themselves change. The catalogue is to that extent a snapshot of the readings under current scientific conditions, and is open to revision as those conditions develop.
-- **The treatment of non-Abrahamic traditions.** The catalogue's coverage is more developed for the Hebrew Bible and broader Abrahamic traditions than for the Vedic, Egyptian, Mesoamerican, and other major traditions. The framework readings for those traditions exist in the corpus's broader interpretive work but are not yet systematically catalogued at the same level of granularity. The catalogue is open to substantial expansion in this direction.
+- **Usual reading.** Gray understood the end of all that opposes God in heaven, told in the language of an old myth.{{ <cite id="30" text="[30]" title="Gray, Isaiah, pp. 450–451" /> }}
+  The same epithets describe the sea monster Litan in the older poems of Ugarit, in Syria.{{ <cite id="31" text="[31]" title="Rivera and Callender, Leviathan" /> }}
+- **Raëlian reading.** The first exiles had hidden in bases under the oceans, and their home government wanted to destroy them ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={271}> %}3:271–273{% </libref> %}).
+- **Rests on.** The place where the dragon lives.
+  The bases are the book's own statement.
+  See {% <wiki slug="leviathan"> %}Leviathan{% </wiki> %}.
 
-## See also
+### Ezekiel 1: the wheels
 
-- [Neo-euhemerism](../neo-euhemerism/) (project topic page)
-- [List of mythemes and mythological motifs](../list-of-mythemes-and-mythological-motifs/)
-- [List of etymological readings](../list-of-etymological-readings/)
-- [List of prophets and religions](../list-of-prophets-and-religions/)
-- [Bible](../bible/)
-- [Genesis](../genesis/)
-- [Elohim](../elohim/)
-- [Yahweh](../yahweh/)
-- [Eden](../eden/)
-- [Tree of Life](../tree-of-life/)
-- [Tree of Knowledge](../tree-of-the-knowledge-of-good-and-evil/)
-- [Noah's Ark](../noahs-ark/)
-- [Tower of Babel](../tower-of-babel/)
-- [Star of David](../star-of-david/)
-- [Swastika](../swastika/)
-- [Apocalypse](../apocalypse/)
-- [Cosmic Chain](../cosmic-chain/)
-- [Embassy](../embassy/)
-- [Raëlism](../raelism/)
-- [Jean Sendy](../jean-sendy/)
-- [Raël](../rael/)
-- [Mauro Biglino](../mauro-biglino/)
-- [Paul Wallis](../paul-wallis/)
-- [Zecharia Sitchin](../zecharia-sitchin/)
-- [Erich von Däniken](../erich-von-daniken/)
-- [The Archdeacon and the Dragon](/articles/the-archdeacon-and-the-dragon/) (the Joshua 24 'smoking gun' reading)
+- **Usual reading.** G. A. Cooke (1936) saw “the moving throne” of God in a storm cloud, pictured from Hebrew tradition.{{ <cite id="32" text="[32]" title="Cooke, Ezekiel, pp. 8–10" /> }}
+- **Raëlian reading.** This is “the most interesting description of one of our flying craft”.
+  The four beings are creators in suits, the wheels are flying saucers, and the throne stands in a larger ship above ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={158}> %}3:158–166{% </libref> %}).
+- **Rests on.** The wheels, “as if a wheel were within a wheel” ({% <libref book="ezekiel-woh" chapter={1} verse={16}> %}Ezekiel 1:16{% </libref> %}), the shine of metal, and the eyes on the rims, read as portholes.
+  See {% <wiki slug="ezekiel"> %}Ezekiel{% </wiki> %}.
 
-## References
+### Ezekiel 37: the dry bones
 
-Vorilhon, Claude (Raël). *The Book Which Tells the Truth* (1974) and *Extraterrestrials Took Me to Their Planet* (1976), collected as *Message from the Designers* (Raëlian Foundation, current English edition).
+- **Usual reading.** Sara Wells, of Fuller Theological Seminary, stresses that the vision concerns the nation, which will be reunited and return to its land.{{ <cite id="33" text="[33]" title="Wells, Ezekiel" /> }}
+- **Raëlian reading.** The dead are rebuilt from a particle of bone, which holds the plan of the whole body ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={184}> %}3:184–186{% </libref> %}).
+  The second book connects the vision with a machine that Raël sees at work on the planet of the Eternals ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={69}> %}second book 2:69–73{% </libref> %}).
+- **Rests on.** The order in which sinews, flesh and skin cover the bones ({% <libref book="ezekiel-woh" chapter={37} verse={8}> %}Ezekiel 37:8{% </libref> %}).
 
-Sendy, Jean. *La Lune, clé de la Bible*. Julliard, 1968. English: *The Moon: Outpost of the Gods*. Berkley, 1975.
+### Daniel 12:2–4: the sleepers and the sealed book
 
-Sendy, Jean. *Ces dieux qui firent le ciel et la terre*. Robert Laffont, 1969. English: *Those Gods Who Made Heaven and Earth*. Berkley, 1972.
+- **Usual reading.** Amy Merrill Willis, a scholar of Daniel, dates the final form of the book to about 163 BCE and finds here the first mention of individual resurrection in the Hebrew Bible.{{ <cite id="34" text="[34]" title="Merrill Willis, Daniel" /> }}
+  Stephen Cook, of Virginia Theological Seminary, thinks that the belief is older.{{ <cite id="35" text="[35]" title="Cook, Resurrection" /> }}
+- **Raëlian reading.** A last judgment will bring great men back to life, and the book was sealed until an age of science ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={217}> %}3:217–227{% </libref> %}).
+- **Rests on.** The words “knowledge shall be increased” ({% <libref book="daniel-woh" chapter={12} verse={4}> %}Daniel 12:4{% </libref> %}).
 
-Sendy, Jean. *L'Ère du Verseau*. Robert Laffont, 1970. English: *The Age of Aquarius*. Available in various editions.
+### Jonah 1:17–2:10: the great fish
 
-Trench, Brinsley Le Poer. *The Sky People*. Neville Spearman, 1960.
+- **Usual reading.** For Cyril of Alexandria, in the fifth century, Jonah foreshadows Christ's three days in death.{{ <cite id="36" text="[36]" title="Tillema, Interpretations of Jonah" /> }}
+  Julius Bewer (1912) took the book for a story with a message, in which the fish saves the prophet.{{ <cite id="37" text="[37]" title="Bewer, Jonah, pp. 4–5" /> }}
+- **Raëlian reading.** The fish is a submarine, in which the creators talk with Jonah ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={228}> %}3:228–233{% </libref> %}).
+- **Rests on.** The objection that a man could neither breathe in a fish nor escape being digested.
 
-Von Däniken, Erich. *Erinnerungen an die Zukunft: Ungelöste Rätsel der Vergangenheit*. Econ Verlag, 1968. English: *Chariots of the Gods?: Unsolved Mysteries of the Past*. Putnam, 1970.
+### Zechariah 4–5: the seven eyes and the scroll
 
-Sitchin, Zecharia. *The 12th Planet*. Stein and Day, 1976.
+- **Usual reading.** Hinckley Mitchell (1912) took the seven lights for the all-seeing knowledge of God.
+  Philo and Josephus (1st century CE) took the lamps of the temple lampstand for the planets.{{ <cite id="37" text="[37]" title="Mitchell, Zechariah, pp. 163–164" /> }}
+- **Raëlian reading.** The eyes are the creators' seven bases, and the seven-branched lampstand copies a console with seven indicator lights ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={292}> %}3:292–294{% </libref> %}).
+  The flying scroll is a craft, and the two winged women wear flight suits ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={233}> %}3:233–238{% </libref> %}).
+- **Rests on.** The number seven, and eyes that “run to and fro through the whole earth” ({% <libref book="zechariah-woh" chapter={4} verse={10}> %}Zechariah 4:10{% </libref> %}).
+  See {% <wiki slug="menorah"> %}Menorah{% </wiki> %}.
 
-Sitchin, Zecharia. *The Stairway to Heaven*. St. Martin's Press, 1980.
+## The Gospels and Acts
 
-Sitchin, Zecharia. *The Wars of Gods and Men*. Avon, 1985.
+### Matthew 1–2: the birth and the star
 
-Biglino, Mauro. *La Bibbia non è un libro sacro*. Mondadori, 2012.
+- **Usual reading.** For Mary Foskett, of Wake Forest University, the virgin conception speaks of God's concern for the downtrodden.{{ <cite id="38" text="[38]" title="Foskett, Virgin Birth and What It Means" /> }}
+  John Chrysostom, a preacher of the late fourth century, held that the star was “some invisible power transformed into this appearance”.{{ <cite id="39" text="[39]" title="Chrysostom, Homilies on Matthew 6" /> }}
+- **Raëlian reading.** Jesus is the child of a woman and of one of the creators, from whom he inherits telepathic gifts, and a flying craft guides the visitors to him ({% <libref book="the-book-which-tells-the-truth" chapter={4} verse={3}> %}4:3–10{% </libref> %}).
+- **Rests on.** The star that “went before them” and stood over the child ({% <libref book="matthew" chapter={2} verse={9}> %}Matthew 2:9{% </libref> %}).
+  See {% <wiki slug="jesus"> %}Jesus{% </wiki> %}.
 
-Biglino, Mauro. *La Bibbia non parla di Dio*. Mondadori, 2015.
+### Matthew 4:1–11: the temptation
 
-Biglino, Mauro, and Giorgio Cattaneo. *La Bibbia non è un libro sacro* (subsequent collaborative work). Various editions.
+- **Usual reading.** Chrysostom taught that Jesus let himself be tempted so that the baptized would learn to resist.{{ <cite id="39" text="[39]" title="Chrysostom, Homilies on Matthew 13" /> }}
+  W. C. Allen (1907) called the three temptations “clearly symbolical”.{{ <cite id="40" text="[40]" title="Allen, Matthew, p. 32" /> }}
+- **Raëlian reading.** Satan, the creator who expects nothing good of humans, tests whether Jesus “respects and loves the creators” ({% <libref book="the-book-which-tells-the-truth" chapter={4} verse={19}> %}4:19–20{% </libref> %}).
+- **Rests on.** The identity of the devil with the Satan of Job.
+  In the third book Raël adds that the Greek word for “devil” means “slanderer” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={31}> %}third book 2:31–33{% </libref> %}).
 
-Wallis, Paul. *Escaping from Eden: Does Genesis Teach That the Human Race Was Created by God or Engineered by ETs?* 6th Books, 2020.
+### Matthew 13:3–9: the sower
 
-Wallis, Paul. *The Scars of Eden: Has Humanity Confused the Idea of God with Memories of an ET Contact?* 6th Books, 2021.
+- **Usual reading.** The Gospel itself explains the seed as “the word of the kingdom” ({% <libref book="matthew" chapter={13} verse={19}> %}Matthew 13:19{% </libref> %}).
+  David Gowler, of Emory University, writes that the parable illustrates differing responses to Jesus.{{ <cite id="41" text="[41]" title="Gowler, The Parable of the Sower" /> }}
+- **Raëlian reading.** The creators set out to make life on other worlds.
+  Three attempts fail and the fourth succeeds, on the Earth and two other planets ({% <libref book="the-book-which-tells-the-truth" chapter={4} verse={44}> %}4:44–50{% </libref> %}).
+- **Rests on.** The number of sowings, and a cause of failure found for the birds, the sun and the thorns.
 
-Wallis, Paul. *Echoes of Eden: From the Archives of Astonishing Bible Research*. 6th Books, 2022.
+### Matthew 28: the empty tomb
 
-Roubekas, Nickolas P. *An Ancient Theory of Religion: Euhemerism from Antiquity to the Present*. Routledge, 2017.
+- **Usual reading.** Paul, writing in the 50s CE, made the resurrection the ground of the faith: “if Christ hath not been raised, then is our preaching vain” ({% <libref book="1-corinthians" chapter={15} verse={14}> %}1 Corinthians 15:14{% </libref> %}).
+- **Raëlian reading.** “The creators treat and revive Jesus” ({% <libref book="the-book-which-tells-the-truth" chapter={4} verse={94}> %}4:94–96{% </libref> %}).
+- **Rests on.** The angel who comes down from the sky, “as lightning” ({% <libref book="matthew" chapter={28} verse={3}> %}Matthew 28:2–3{% </libref> %}).
+  The treatment is the book's own statement.
 
-Stuckrad, Kocku von. *Western Esotericism: A Brief History of Secret Knowledge*. Routledge, 2005.
+### Acts 2: Pentecost
 
-Hammer, Olav. *Claiming Knowledge: Strategies of Epistemology from Theosophy to the New Age*. Brill, 2001. [Standard reference on the wider esoteric tradition within which neo-euhemerism is situated.]
+- **Usual reading.** Wind and fire are “classic biblical symbols” of God's power and guidance, writes F. Scott Spencer, a New Testament scholar.{{ <cite id="42" text="[42]" title="Spencer, Pentecost in the Book of Acts" /> }}
+- **Raëlian reading.** Teaching in the form of “amplified telepathic waves”, applied “in a form akin to electroshock”, imprints elements of other languages in the memory of the apostles ({% <libref book="the-book-which-tells-the-truth" chapter={4} verse={107}> %}4:107{% </libref> %}).
+- **Rests on.** The tongues “like as of fire” and the sudden speech ({% <libref book="acts" chapter={2} verse={3}> %}Acts 2:3–4{% </libref> %}).
 
-Ball, Philip. *How Life Works: A User's Guide to the New Biology*. Picador / University of Chicago Press, 2023.
+## Revelation
 
-"Euhemerism." *Wikipedia*. <https://en.wikipedia.org/wiki/Euhemerism>
+### Revelation 1 and 4: the lampstands and the throne
 
-"Ancient astronauts." *Wikipedia*. <https://en.wikipedia.org/wiki/Ancient_astronauts>
+- **Usual reading.** R. H. Charles (1920) followed the text's own key, in which the seven lampstands are seven churches ({% <libref book="revelation" chapter={1} verse={20}> %}Revelation 1:20{% </libref> %}).{{ <cite id="43" text="[43]" title="Charles, Revelation, vol. 1, pp. 34–35" /> }}
+- **Raëlian reading.** John is shown the future on a screen.
+  The lampstands are golden flying machines around a being in a flying suit, and on the throne sits Yahweh, with twenty-four other Eternals of his council ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={105}> %}third book 2:105–128{% </libref> %}).
+- **Rests on.** The metal, the lights and the numbers of the vision.
 
-"Neo-Euhemerism." Wheel of Heaven (wiki entry). <https://www.wheelofheaven.world/wiki/neo-euhemerism/>
+### Revelation 8–9: the trumpets and the locusts
 
-International Raëlian Movement. <https://www.rael.org>
+- **Usual reading.** Charles took the locusts for demons, pictured after the plague of Exodus and the prophet Joel.{{ <cite id="43" text="[43]" title="Charles, Revelation, vol. 1, pp. 242–246" /> }}
+- **Raëlian reading.** The trumpets announce a nuclear war, and the locusts are “airplanes loaded with atomic bombs” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={161}> %}third book 2:161–190{% </libref> %}).
+- **Rests on.** The breastplates “of iron”, the human faces and the noise of the wings ({% <libref book="revelation" chapter={9} verse={7}> %}Revelation 9:7–9{% </libref> %}), read as fuselage, pilots and jet engines.
 
-Mauro Biglino official website. <https://www.maurobiglino.it>
+### Revelation 13:18: the number 666
 
-Paul Wallis (5th Kind). <https://www.5thkind.tv>
+- **Usual reading.** David deSilva, of Ashland Theological Seminary, explains 666 and its variant 616 as two spellings of “Nero Caesar” in Hebrew letters.{{ <cite id="44" text="[44]" title="deSilva, The Sign of the Beast" /> }}
+- **Raëlian reading.** It counts the human generations from the first people made in the laboratories to those born in 1945, the year of Hiroshima: at twenty years each, 13,320 years ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={208}> %}third book 2:208–210{% </libref> %}).
+- **Rests on.** The words “the number of a man” ({% <libref book="revelation" chapter={13} verse={18}> %}Revelation 13:18{% </libref> %}), read as the number of humanity.
+  See {% <wiki slug="number-of-man"> %}Number of Man{% </wiki> %}.
+
+### Revelation 21: the new Jerusalem
+
+- **Usual reading.** For Augustine the city is the Church in its future glory, which comes down from heaven because it is God's gift.{{ <cite id="city-of-god" text="[9]" title="Augustine, City of God" /> }}
+- **Raëlian reading.** John looks out of a spacecraft as it approaches a city on the planet of the Eternals, where those saved from a last catastrophe will live until the Earth is habitable again ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={222}> %}third book 2:222–228{% </libref> %}).
+- **Rests on.** The city “coming down out of heaven” ({% <libref book="revelation" chapter={21} verse={2}> %}Revelation 21:2{% </libref> %}), explained by the movement of the craft.
+  See {% <wiki slug="new-jerusalem"> %}New Jerusalem{% </wiki> %}.
+
+## Shorter readings
+
+The books explain these passages in a sentence or two.
+
+- **Genesis 22.** In the binding of Isaac the creators test whether Israel's leader still has “good feelings toward them” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={89}> %}2:89–90{% </libref> %}); see {% <wiki slug="abraham"> %}Abraham{% </wiki> %}.
+- **Genesis 28:12.** Jacob's ladder, with angels going up and down, is “another description of our presence” ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={2}> %}3:2–3{% </libref> %}).
+- **Exodus 17:5–6.** The staff of Moses is a detector of underground water ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={23}> %}3:23{% </libref> %}).
+- **1 Kings 8:10–13.** Solomon's temple is a residence for the creators' visits, and the cloud in which Yahweh dwells is a craft in orbit ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={103}> %}3:103–107{% </libref> %}).
+- **Job 37:18.** The solid clouds are metal flying craft ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={259}> %}3:259–260{% </libref> %}).
+- **Psalm 8:5.** Copyists did not dare to write “equal to the Elohim” of human beings ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={239}> %}3:239–240{% </libref> %}).
+- **Isaiah 13:4–5.** The army from the ends of the sky is that of the creators ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={146}> %}3:146–149{% </libref> %}).
+- **Isaiah 43:5–10.** The return of the exiles is the founding of the State of Israel, and “You are my witnesses” refers to the Bible that the Jewish people preserved ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={25}> %}5:25–29{% </libref> %}).
+- **Daniel 3 and 6.** A ray holds back the flames of the furnace, and another paralyzes the lions ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={207}> %}3:207–210{% </libref> %}).
+- **Tobit 12:19–20.** The angel Raphael is a robot of the creators ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={263}> %}3:263–264{% </libref> %}).
+- **Matthew 14:13–33.** The loaves are concentrated food, and a ray that cancels gravity lets Jesus walk on the water ({% <libref book="the-book-which-tells-the-truth" chapter={4} verse={64}> %}4:64–66{% </libref> %}).
+- **Matthew 17:1–8.** The light of the transfiguration comes from the searchlights of a craft ({% <libref book="the-book-which-tells-the-truth" chapter={4} verse={74}> %}4:74–75{% </libref> %}).
+
+## Other authors
+
+Other writers have read some of these passages in a similar way, within what is called the {% <wiki slug="ancient-astronaut-hypothesis"> %}ancient astronaut hypothesis{% </wiki> %}.
+
+- **Brinsley Le Poer Trench**, a British writer, published one of the early books of the kind, *The Sky People*, in 1960.{{ <cite id="the-sky-people" text="[45]" title="Trench, The Sky People" /> }}
+- **Matest Agrest**, a Soviet mathematician, suggested in an article reported in February 1960 that a nuclear blast destroyed Sodom and Gomorrah.{{ <cite id="46" text="[46]" title="Jewish Telegraphic Agency, February 11, 1960" /> }}
+- **{% <wiki slug="jean-sendy"> %}Jean Sendy{% </wiki> %}**, a French writer, took the Elohim for human space travelers in books that began in 1963.
+  He counted each day of creation as 2,160 years and likened Noah's ark to an Apollo capsule filled with “the seeds of life”.{{ <cite id="sendy-ces-dieux" text="[47]" title="Sendy, Ces dieux qui firent le ciel et la terre" /> }}
+- **{% <wiki slug="erich-von-daniken"> %}Erich von Däniken{% </wiki> %}** published *Erinnerungen an die Zukunft* in 1968 (*Chariots of the Gods?*, London, 1969).{{ <cite id="chariots-of-the-gods" text="[48]" title="Von Däniken, Chariots of the Gods?" /> }}
+  Maridor finds that his books and Raël's explain Sodom by an atomic bomb and Jericho by ultrasound.{{ <cite id="4" text="[4]" title="Maridor 2009" /> }}
+  The engineer Josef Blumrich tried in 1973 to reconstruct Ezekiel's flying machine.{{ <cite id="5" text="[5]" title="Grünschloß 2006, pp. 9–11" /> }}
+- **{% <wiki slug="zecharia-sitchin"> %}Zecharia Sitchin{% </wiki> %}**, in *The Earth Chronicles* (seven volumes, 1976–2007), read Nephilim as “those who had come down” and *shem*, “name”, as a “skyborne vehicle”.{{ <cite id="49" text="[49]" title="Wojciehowski 1997, on The 12th Planet" /> }}
+- **{% <wiki slug="mauro-biglino"> %}Mauro Biglino{% </wiki> %}**, once a translator for a Catholic publisher, has argued in books since 2010 that *ruach* (“spirit”), *kavod* (“glory”) and the cherubim were flying machines.{{ <cite id="gods-of-the-bible-a-new-interpretation-of-the-bible-reveals-the-oldest-secret-in" text="[50]" title="Biglino, Gods of the Bible" /> }}
+- **{% <wiki slug="paul-wallis"> %}Paul Wallis{% </wiki> %}**, by his own account a former Anglican archdeacon in Australia, renders Elohim as “Powerful Ones” in *Escaping from Eden* (2020) and takes Babel for a gateway to them.{{ <cite id="escaping-from-eden" text="[51]" title="Wallis, Escaping from Eden" /> }}
+
+## In Wheel of Heaven
+
+Wheel of Heaven follows most of these readings.
+{% <claim type="framework" id="woh-claim-0053"> %}It takes the Hebrew Bible for a compressed and reworked record of what the Elohim did on Earth{% </claim> %}.
+
+Its timeline tells the episodes in the order of the world ages, periods of 2,160 years.
+The books date few of them, so most of the places, and the sign of the first day, are the site's own reckoning.
+{% <claim type="framework" id="woh-claim-0059"> %}Each day of creation is counted as one world age: the six days run from the Age of Capricorn, which opens in 21,810 BCE, to the Age of Leo, and the seventh is the Age of Cancer{% </claim> %}.
+The closing of the garden is placed in the Age of Cancer by conjecture.
+The Flood opens the Age of Gemini, in which Babel is also built.
+Sodom and Abraham belong to the Age of Taurus, the time from Moses to Ezekiel to Aries, and the Gospels to Pisces.
+The events foretold in Revelation belong to the Age of Aquarius, which began in 1946.
