@@ -1,19 +1,19 @@
 +++
 title = "Wheel of Heaven Parallel Corpus"
-description = "15,416 verse-aligned rows across 75 ancient texts, from Hebrew, Greek and Akkadian to Hittite, Sanskrit and Egyptian, beside new English translations. Free."
+description = "14,385 verse-aligned rows across 70 ancient texts, from Hebrew, Greek and Akkadian to Hittite, Sanskrit and Egyptian, beside new English translations. Free."
 template = "dataset-page.html"
 
 [extra]
 dataset_name = "Wheel of Heaven Parallel Corpus"
-dataset_version = "1.26"
+dataset_version = "1.28"
 license = "CC-BY-SA-4.0"
 license_url = "https://creativecommons.org/licenses/by-sa/4.0/"
-updated = "2026-12-28"
+updated = "2026-12-29"
 keywords = ["parallel corpus", "ancient languages dataset", "biblical Hebrew parallel text", "Koine Greek", "Ge'ez", "Coptic", "Akkadian", "cuneiform", "Ugaritic", "Avestan", "Hittite", "Latin", "Classical Chinese", "Japanese", "Prakrit", "Pāli", "Vedic Sanskrit", "Middle Egyptian", "Aramaic", "machine translation", "transliteration", "religious texts dataset", "Hugging Face", "open data"]
 
 stats = [
-    { label = "Rows", value = "15,416" },
-    { label = "Books", value = "75" },
+    { label = "Rows", value = "14,385" },
+    { label = "Books", value = "70" },
     { label = "Source languages", value = "19" },
     { label = "License", value = "CC BY-SA 4.0" },
 ]
@@ -23,12 +23,12 @@ downloads = [
     { label = "Kaggle", url = "https://www.kaggle.com/datasets/zarazinsfuss/woh-parallel-corpus", format = "application/jsonl", note = "The same files as a single Kaggle download." },
 ]
 
-citation_text = "Zinsfuss, Zara. Wheel of Heaven Parallel Corpus, version 1.26. Wheel of Heaven, 2026. CC BY-SA 4.0. https://www.wheelofheaven.world/datasets/woh-parallel-corpus/"
+citation_text = "Zinsfuss, Zara. Wheel of Heaven Parallel Corpus, version 1.28. Wheel of Heaven, 2026. CC BY-SA 4.0. https://www.wheelofheaven.world/datasets/woh-parallel-corpus/"
 citation_bibtex = '''@misc{woh-parallel-corpus,
   title  = {Wheel of Heaven Parallel Corpus},
   author = {Zinsfuss, Zara},
   year   = {2026},
-  note   = {Version 1.26; CC BY-SA 4.0, per-row source licences},
+  note   = {Version 1.28; CC BY-SA 4.0, per-row source licences},
   url    = {https://www.wheelofheaven.world/datasets/woh-parallel-corpus/}
 }'''
 +++
@@ -40,7 +40,7 @@ program has translated, the Greek New Testament books, 1 Enoch 1–36 and 72–8
 from a Greek codex and a 15th-century Geʿez manuscript, Jubilees 1–12 from a 15th-century Geʿez manuscript, the Gospel of Thomas in
 Coptic, the Vendidad in Avestan, the Theogony, Tobit and the Wisdom of Solomon
 in Greek, and the Mesopotamian and Ugaritic texts (Atrahasis, Adapa,
-Gilgamesh XI, the Baal Cycle, the Sumerian poems and the King List). Since
+Gilgamesh XI and the Baal Cycle). Since
 version 1.1 it also holds texts from beyond the Near East: the Chinese
 Manichaean Hymnscroll, Tenrikyō's Ofudesaki, the Kojiki, the Jain Kalpa
 Sūtra in Prakrit, the Korean Podeok-mun and Samguk yusa in Classical Chinese,
@@ -85,7 +85,10 @@ Version 1.25 replaces 1 Enoch 1–36 and 72–82 with a new transcription and
 translation from the Codex Panopolitanus and Gunda Gunde 151 (Provisional).
 Version 1.26 replaces Gilgamesh XI, Atrahasis (except Tablet III) and Adapa
 with new translations made from the oldest tablets that are free to use. No
-Assyriologist has checked them yet.
+Assyriologist has checked them yet. Version 1.28 takes out the five Sumerian
+books (the Flood Story, the King List, Enki and Ninhursag, Enki and Ninmah and
+the Song of the Hoe): part of their English followed the Oxford translation
+(ETCSL) too closely, and they will be translated again.
 
 ## What each row holds
 
@@ -117,9 +120,7 @@ CC BY 4.0, and so is the TLHdig transliteration of the Song of Emergence; the pa
 texts of the Digital Corpus of Literary Papyri are CC BY 3.0; and the Perseus
 and First1KGreek texts are CC BY-SA 4.0. Every row
 names its source licence in `original_license`, so the collection is offered
-under CC BY-SA 4.0 and single rows can be reused under their own terms. The
-Sumerian sources (ETCSL) are not openly licensed; for those books only the
-English is included.
+under CC BY-SA 4.0 and single rows can be reused under their own terms.
 
 ## Read the texts
 
