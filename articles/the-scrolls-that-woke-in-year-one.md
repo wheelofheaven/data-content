@@ -50,7 +50,7 @@ references = [
     { title = "The Dead Sea Scrolls Deception (the Vatican-conspiracy bestseller — 'engagingly written,' in Collins's verdict, 'but now something of an historical curiosity'; kept here as the cautionary control on sensational readings, including this article's own)", author = "Michael Baigent & Richard Leigh", date = "1991" },
 
     # — The comparative panels —
-    { id = "nag-hammadi-library", locator = "the thirteen Coptic codices found in a jar at Jabal al-Tarif in December 1945 — the other buried library of year zero" },
+    { id = "nag-hammadi-library", locator = "the thirteen Coptic codices found in a jar at Jabal al-Tarif in December 1945 — the other buried library, found weeks before year one began" },
     { id = "qur-anic-geography", locator = "Gibson's argument that early Islam's sacred geography points to Petra — the later chapter of the same desert corridor's history" },
     { id = "early-islamic-qiblas", locator = "the qibla survey underlying the corpus's Petra discussion" }
 ]
@@ -59,7 +59,7 @@ references = [
 # {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
-    { content = "The Raëlian era counts from the first atomic explosion over Hiroshima on August 6, 1945: the following calendar year, 1946, is year 1, so a given Gregorian year N corresponds to year N − 1945 of the era (2022, for instance, was year 77). The corpus's chronology opens the Age of Aquarius in the same year, 1946. See the Apocalypse wiki entry for the full treatment." },
+    { content = "The second book gives the rule: 'You shall date your writings counting the year 1946 as year one after Raël, the last of the prophets' (ETTMTTP 3:172). A given Gregorian year N is therefore year N − 1945 of the era: 2022 was year 77, and the winter of 1946–47, in which the first cave was opened, runs from the end of year 1 into year 2. The movement itself keeps August 6, the anniversary of Hiroshima, as the feast of the new age. The corpus's chronology opens the Age of Aquarius in the same year, 1946. See the Apocalypse wiki entry for the full treatment." },
     { content = "Muhammad edh-Dhib ('the wolf') gave differing versions of the discovery in later interviews, and the retellings differ on the animal (a stray goat in most), the stone, and who first entered the cave. Collins's biography of the scrolls declines to adjudicate and records only what the documents support: Ta'amireh Bedouin, a cave south of Jericho, 'some time in late 1946 or early 1947.' The fullest documentary reconstruction is Weston Fields, The Dead Sea Scrolls: A Full History, vol. 1 (2009)." },
     { content = "The Nash Papyrus: four fragments acquired in Egypt and published in 1903, containing the Ten Commandments and the Shema, dated to the second century BCE — before 1947, the oldest known Hebrew manuscript fragment of any part of the Bible. Trever's recognition that the Isaiah scroll's script resembled it was the first dating of the scrolls, confirmed within days by Albright." },
     { content = "Pesher (plural pesharim), from the Hebrew for 'interpretation': the sect's distinctive commentary form, which quotes a verse of prophecy and then decodes it — 'its interpretation concerns…' — as a prediction of events in the commentator's own generation, understood to be the last one. The form assumes that prophecy is coded writing about the end-time, and that the key to the code was given to one man, the Teacher of Righteousness." },
@@ -98,12 +98,12 @@ cliffs. Two millennia of silence, and then jar after jar of voices.
 
 Eighteen months before the stone went into the cave, a different flash
 had gone up over a different sea. The {% <wiki slug="rael"> %}Raëlian{% </wiki> %}
-canon — the founding source material of this project — dates the
-present age from it: the atomic destruction of Hiroshima on August 6,
-1945 marks the opening of the {% <wiki slug="apocalypse"> %}Apocalypse{% </wiki> %},
-the age of *unveiling* in the word's plain Greek sense, and the
-movement counts its years from that hinge, so that 1946 is year
-one.{{ <footnote id="1" /> }} The chapter of the first message that
+canon — the founding source material of this project — ties the
+present age to it: the messenger was chosen after the atomic explosion
+of August 1945, and the count begins with the year that followed. The
+year 1946 is year one of the {% <wiki slug="apocalypse"> %}Apocalypse{% </wiki> %},
+the age of *unveiling* in the word's plain Greek
+sense.{{ <footnote id="1" /> }} The chapter of the first message that
 explains the count is titled exactly that —
 {% <libref book="the-book-which-tells-the-truth" chapter={5} verse={1}> %}"1946, year 1 of the new era"{% </libref> %} —
 and the messenger's own selection is pinned to the same event:
@@ -132,10 +132,11 @@ The Greek *apokalypsis* means an uncovering — the removal of a veil,
 the disclosure of what was hidden. The catastrophic sense is a
 medieval accretion; the {% <wiki slug="apocalypse"> %}corpus's reading{% </wiki> %},
 following the canon, takes the word at its etymology: the age that
-opened in 1945 is the age in which concealed things become legible,
+opened in 1946 is the age in which concealed things become legible,
 because humanity has finally built the instruments — scientific,
 archaeological, philological — to read them. On that frame, one would
-expect the opening years of such an age to be busy. They were.
+expect the opening years of such an age to be busy. They were, and the
+first find came a few weeks early.
 
 In December 1945, at the base of the Jabal al-Tarif cliffs in Upper
 Egypt, a farmer named Muhammad Ali al-Samman dug up a sealed jar and
@@ -633,7 +634,7 @@ library — its Enoch, its two-spirit cosmology, its "sons of Elohim,"
 its heavenly *elohim* named Melchizedek — into jars in a cliff, and
 the jars stayed shut through the entire run of the era whose scripture
 was edited, translated, and closed without them. They opened in the
-first months of the calendar that counts 1946 as year one, into the one
+winter that closed the year the canon counts as year one, into the one
 generation equipped with the philology to read them, the photography
 to fix them, the computer to reconstruct them, and — on the canon's
 account — the explanation to place them. The skeptic's reading is

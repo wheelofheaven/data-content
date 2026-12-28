@@ -146,13 +146,15 @@ A reviewer for the National Space Society, which promotes settlement, missed a s
 
 ## In Wheel of Heaven
 
-*The Book Which Tells the Truth* (1974) states the idea without the word: “If the environment cannot adapt to men, one must create a man adapted to the environment” ({% <libref book="the-book-which-tells-the-truth" chapter={4} verse={61}> %}4:61{% </libref> %}).
-Planets do not stay habitable, it says, so a people should be able to move or to create “another race of men living in a totally different atmosphere”, who inherit its knowledge.{{ <cite id="the-book-which-tells-the-truth" text="[15]" title="The Book Which Tells the Truth 4:61" /> }}
+*The Book Which Tells the Truth* (1974) states the idea without the word.
+Planets “have a life and one day are no longer habitable”, it says, and a people that wants to outlast its own must be able to undertake “either a move to another planet, or the creation of a humanoid form of life adapted to another world”: “If the environment cannot adapt to men, one must create a man adapted to the environment” ({% <libref book="the-book-which-tells-the-truth" chapter={4} verse={61}> %}4:61{% </libref> %}).
+The new people then inherits the knowledge of the old.{{ <cite id="the-book-which-tells-the-truth" text="[15]" title="The Book Which Tells the Truth 4:61" /> }}
 
-This comes close to Blish's meaning.
-Wheel of Heaven extends the idea, more widely than is usual, to the origin of humanity itself.
+Wheel of Heaven reads the origin of humanity in this light, a wider use of the word than Blish's.
 {% <claim type="framework" id="woh-claim-0001"> %}Its premise is that the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}, people from another planet, designed all life on Earth, humanity included{% </claim> %}.
-The book says that they improved their “techniques of adaptation to the environment” from the first creatures up to man, whom they made “in our image” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={62}> %}5:62{% </libref> %}), yet our air does not suit them and theirs would kill us ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={42}> %}3:42{% </libref> %}).
-From this the site infers that people were fitted to the Earth's air from the start, a step the book does not spell out.{{ <cite id="the-book-which-tells-the-truth" text="[15]" title="The Book Which Tells the Truth 3:42; 5:62" /> }}
-Evolutionary biology explains such a fit by natural selection.{{ <cite id="16" text="[16]" title="Adaptation, Understanding Evolution" /> }}
+Our air does not suit them, and theirs would kill us ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={42}> %}3:42{% </libref> %}).
+The book says that they improved their “techniques of adaptation to the environment” from the first creatures up to man, whom they made “in our image” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={62}> %}5:62{% </libref> %}), and that their scientists, by creating life elsewhere, “were transferring their procreative instinct onto other worlds” ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={31}> %}7:31{% </libref> %}).
+From this the site infers that the Elohim carried the human kind to a planet on which they could not live themselves, by making people who could.{{ <cite id="the-book-which-tells-the-truth" text="[15]" title="The Book Which Tells the Truth 3:42; 5:62; 7:31" /> }}
+Evolutionary biology explains the fit between people and the Earth's air by natural selection.{{ <cite id="16" text="[16]" title="Adaptation, Understanding Evolution" /> }}
+
 {% <claim type="inferred" id="woh-claim-0065"> %}In present-day genetic engineering the site sees humanity learning the same art, with people made for other worlds as a projected later step{% </claim> %}.

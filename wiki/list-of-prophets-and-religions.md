@@ -11,8 +11,8 @@ category = "Reference Lists"
 editorial_pass = "2026-12"
 entry_type = "reference list"
 claim_type = "direct"
-core_claim_ids = ["woh-claim-0038", "woh-claim-0054", "woh-claim-0077"]
-core_versions = { woh-claim-0038 = "0.1.1", woh-claim-0054 = "0.1.0", woh-claim-0077 = "0.1.0" }
+core_claim_ids = ["woh-claim-0038", "woh-claim-0054", "woh-claim-0060", "woh-claim-0077"]
+core_versions = { woh-claim-0038 = "0.1.1", woh-claim-0054 = "0.1.0", woh-claim-0060 = "0.1.0", woh-claim-0077 = "0.1.0" }
 summary = "Prophets and founders are the people to whom religions trace their revelation, their teaching or their beginning. The list gives their dates and what each tradition says of them, first for the figures named in the books of Raël and then for others whom those books do not name. The dates of the ancient figures are estimates, and some traditions recognize no founder at all."
 alternative_names = ["List of founders of religions", "Prophets and founders of religions"]
 see_also = [
@@ -142,12 +142,12 @@ The table lists the figures whom the books count among these messengers and the 
 ### Where the books name them
 
 The books speak in several voices.
-The Messages are the words that they attribute to {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %}, the president of the Elohim's council, and present as dictated.
-“The Keys”, the third chapter of the second book, is a separate text that Raël also presents as dictated ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={132}> %}2:132{% </libref> %}, {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={259}> %}3:259{% </libref> %}).
+The Messages are the words that they present as dictated by the Elohim, most of them in speeches of {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %}, the president of the Elohim's council.
+“The Keys”, the third chapter of the second book, belongs to them in another form: Raël says that the Elohim wrote it through his hand ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={132}> %}2:132{% </libref> %}, {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={259}> %}3:259{% </libref> %}).
 The rest is his own narration and commentary.{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[22]" title="Extraterrestrials Took Me to Their Planet" /> }}{{ <cite id="lets-welcome-the-extraterrestrials" text="[23]" title="Let's Welcome the Extraterrestrials" /> }}
 The table gives the main passages; I, II and III stand for the first, second and third book.
 
-| Figure | In the Messages | In “The Keys” | In Raël's narration and commentary |
+| Figure | In the speeches | In “The Keys” | In Raël's narration and commentary |
 |---|---|---|---|
 | Moses | I {% <libref book="the-book-which-tells-the-truth" chapter={3} verse={7}> %}3:7{% </libref> %}, {% <libref book="the-book-which-tells-the-truth" chapter={3} verse={24}> %}3:24{% </libref> %}, {% <libref book="the-book-which-tells-the-truth" chapter={3} verse={38}> %}3:38{% </libref> %}, {% <libref book="the-book-which-tells-the-truth" chapter={4} verse={74}> %}4:74{% </libref> %}, {% <libref book="the-book-which-tells-the-truth" chapter={7} verse={68}> %}7:68{% </libref> %}; II {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={50}> %}2:50{% </libref> %}, {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={64}> %}2:64{% </libref> %}; III {% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={230}> %}2:230{% </libref> %} | II {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={246}> %}3:246{% </libref> %}, {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={257}> %}3:257{% </libref> %} | III {% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={75}> %}1:75{% </libref> %}, {% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={87}> %}1:87{% </libref> %}, {% <libref book="lets-welcome-the-extraterrestrials" chapter={3} verse={27}> %}3:27{% </libref> %}, {% <libref book="lets-welcome-the-extraterrestrials" chapter={3} verse={82}> %}3:82{% </libref> %} |
 | Elijah | I {% <libref book="the-book-which-tells-the-truth" chapter={3} verse={113}> %}3:113{% </libref> %}, {% <libref book="the-book-which-tells-the-truth" chapter={3} verse={129}> %}3:129{% </libref> %}, {% <libref book="the-book-which-tells-the-truth" chapter={4} verse={74}> %}4:74{% </libref> %}, {% <libref book="the-book-which-tells-the-truth" chapter={7} verse={68}> %}7:68{% </libref> %}; II {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={50}> %}2:50{% </libref> %}, {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={64}> %}2:64{% </libref> %} | II {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={246}> %}3:246{% </libref> %}, {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={257}> %}3:257{% </libref> %} | None |
@@ -218,12 +218,30 @@ A messenger honored by one community may be rejected by another: Muslims, for ex
 ## In Wheel of Heaven
 
 {% <claim type="direct" id="woh-claim-0077"> %}The Raëlian books name several figures as messengers of the Elohim{% </claim> %} and say that “almost all the religious books allude to us more or less clearly” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={54}> %}first book 5:54{% </libref> %}).
-The Messages give no list, order or exact number of the prophets.
+The Messages give no complete list, no order and no exact number of the prophets.
 Wheel of Heaven follows the books' account: {% <claim type="framework" id="woh-claim-0038"> %}the prophets of whom these books speak were people whom the Elohim contacted, instructed and sent, each to a particular people and age{% </claim> %}.
 
 {% <claim type="inferred" id="woh-claim-0054"> %}Because the books leave most of the guests at the meal unnamed, and warn of false prophets, every further name is a judgment that the site must give reasons for and may revise{% </claim> %} ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={64}> %}second book 2:64{% </libref> %}; “The Keys” {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={179}> %}3:179{% </libref> %}).
 Its timeline makes such judgments.
 It reads Zarathushtra as a Persian witness to contact with the Elohim, and places the Báb, Bahá'u'lláh, Choe Je-u, Nakayama Miki, Deguchi Nao and the first Caodaists beside Joseph Smith among the late prophets of the Age of Pisces.
+
+### Comparison with the Raëlian account
+
+Wheel of Heaven compares 48 traditions with contact as the Messages describe it.
+{% <claim type="inferred" id="woh-claim-0060"> %}A grade says how closely the story of a tradition's beginning resembles that account: whether it tells of a meeting with beings from the sky, how well founder and event are attested, how well the texts are preserved, and whether another explanation serves as well{% </claim> %}.
+The scale is the site's own.
+It does not measure the truth or the worth of a religion, and the Messages contain no such ranking.
+
+| Grade | Meaning | Traditions |
+|---|---|---|
+| Canonical | The Messages name the founder as a messenger, or, for Raëlism, are its founding text | Judaism, Buddhism, Christianity, Islam, Raëlism |
+| Highly likely | The founding story tells of contact in detail, and the texts are well preserved | Sumerian, Akkadian and Babylonian, Canaanite and Egyptian religion; Vedic religion, Hinduism, Jainism; Zoroastrianism, Manichaeism, the Sabians of Harran; Tenrikyō, the Bahá'í Faith, Ōmoto, Caodaism |
+| Likely | The story fits, but the founder is unknown or the record is thinner | Hittite, Greco-Roman, Norse, Celtic, Slavic and reconstructed Indo-European religion; the Eleusinian Mysteries, Orphism, Mithraism, Hermeticism, Gnosticism; Taoism, Confucianism, Shintō, Sikhism; Maya, Aztec and Inca religion; the traditions of Africa, Native America and Polynesia |
+| Unlikely | The story lacks such contact, or its human sources are documented | Theosophy, Anthroposophy, Wicca, Eckankar, most of the New Age movement |
+| Highly unlikely | The story is best explained without contact | Thelema, Scientology |
+| Not graded | Raël names Joseph Smith in his own commentary, not in a dictated passage | Mormonism |
+
+The full table, with periods, founders and contents, is the [data set of prophets and religions](/datasets/prophets-and-religions/).
 
 The religions themselves name other sources: one God, a deity of their own, or a human being's awakening.
 For Muslims the line of prophets ends with Muhammad.

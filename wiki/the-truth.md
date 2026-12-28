@@ -27,7 +27,7 @@ see_also = [
 references = [
     { id = "the-book-which-tells-the-truth", locator = "1:44; 2:1–90; 3:288; 5:19–21; 5:51–56; 6:26; 7:81", note = "Quoted from the English text in the Wheel of Heaven library, translated from the French. The first Message, 1974." },
     { id = "lets-welcome-the-extraterrestrials", locator = "1:131–134; 2:22; 3:5; 4:88", note = "1979. Chapters 1 and 3 are Raël's own commentary; chapter 4 collects texts signed by members." },
-    { id = "extraterrestrials-took-me-to-their-planet", locator = "3:181", note = "1975. Chapter 3, “The Keys”, is presented by Raël as dictated and is quoted apart from the Message." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "3:181", note = "1975. Chapter 3, “The Keys”, is presented by Raël as dictated through him." },
     { id = "sendy-ere-du-verseau", locator = "p. 27", note = "Read directly in French." },
     { id = "the-qur-an", locator = "Qur'an 4:46; 5:13", note = "Arabic text; plain rendering." },
     { title = "Taḥrīf, in The Concise Oxford Dictionary of World Religions", author = "John Bowker (ed.)", date = "1997", url = "https://www.encyclopedia.com/religion/dictionaries-thesauruses-pictures-and-press-releases/tahrif", note = "Read in the online reprint at Encyclopedia.com." },

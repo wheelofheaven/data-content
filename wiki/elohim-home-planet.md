@@ -82,7 +82,7 @@ The passages differ in standing; below, numbers without a title refer to the fir
 |---|---|
 | *The Book Which Tells the Truth* (1974) 1:49–61; 5:51–57; 7:13–68 | Dictated by a visitor from the planet |
 | *Extraterrestrials Took Me to Their Planet* (1975) 2:43–99 | Raël's narration, with the words of {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %} |
-| The same book 3:193–216 | “The Keys”, Raël's text, which he presents as dictated ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={132}> %}*Extraterrestrials* 2:132{% </libref> %}) |
+| The same book 3:193–216 | “The Keys”, dictated through Raël, as he presents it ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={132}> %}*Extraterrestrials* 2:132{% </libref> %}) |
 | *Let's Welcome the Extraterrestrials* (1979) 1:2–27 | Raël's answers to questions |
 | The same book 2:128–228 | Dictated by Yahweh |
 | The same book 4:120–121 | An essay signed by Marcel Terrusse |

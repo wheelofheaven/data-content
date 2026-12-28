@@ -294,4 +294,5 @@ Raël adds the “perhaps”, answering a reader: the success may explain the un
 Wheel of Heaven's timeline reads the first as the makers' verdict on their own work, which ranks no people now living.
 It reads the second as a statement about descent and a task, a message for everyone; it is no claim about genes and places no people above another.
 Genesis draws no line from those marriages to Israel, and Deuteronomy grounds the choice in love and an oath.
+The same paragraph explains the sufferings of the Jews by an “original fault”; the timeline quotes it in full and answers it in the [Age of Cancer](/timeline/age-of-cancer/#vii-the-sons-of-the-elohim).
 For the conditions this Message sets the State of Israel, see {% <wiki slug="embassy"> %}Embassy{% </wiki> %}.

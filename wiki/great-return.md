@@ -7,7 +7,6 @@ toc = true
 
 [extra]
 keywords = ["Great Return", "Return of the Elohim", "Arrival of the Elohim", "world ages"]
-redirect_to = { title = "Embassy", path = "/wiki/embassy/" }
 category = "Events & Narratives"
 entry_type = "event"
 claim_type = "framework"
@@ -29,9 +28,9 @@ see_also = [
 ]
 references = [
     { id = "the-book-which-tells-the-truth", locator = "4:93; 5:3–4; 5:56; 5:65–66; 6:19–28; 7:21; 7:68–71", note = "First published in French in 1974. Quoted from the English text in the Wheel of Heaven library; every passage cited belongs to the dictated message." },
-    { id = "extraterrestrials-took-me-to-their-planet", locator = "2:23; 2:132; 3:226–229; 3:260", note = "First published in French in 1975. 2:23 is presented as dictation, 2:132 is Raël's narration, and chapter 3, The Keys, is cited as Raël's text." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "2:23; 2:132; 3:226–229; 3:260", note = "First published in French in 1975. 2:23 and chapter 3, The Keys, are presented as dictation; 2:132 is Raël's narration." },
     { id = "lets-welcome-the-extraterrestrials", locator = "1:10; 1:75–82; 2:95–104; 2:205; 2:231; 3:82", note = "First published in French in 1979. The passages of chapter 2 belong to Yahweh's message; those of chapters 1 and 3 are Raël's own commentary." },
-    { id = "intelligent-design-message-from-the-designers", locator = "p. 360 (text dated December 13, 1997); p. 370 (Author's Postscript)", note = "Read directly in the English edition of 2005. Both texts are later than the three books." },
+    { id = "intelligent-design-message-from-the-designers", locator = "p. 360 (text dated December 13, 1997); p. 370 (Author's Postscript)", note = "Read directly in the English edition of 2005. The text of 1997 is printed as a message of the Elohim; the postscript is Raël's own." },
     { id = "aliens-adored", locator = "pp. 80, 92–99 and note 10 to chapter 4", note = "Read directly. The main academic monograph on the movement." },
     { title = "Raëlians, in Encyclopedia of Religion, 2nd edition", author = "Susan J. Palmer", date = "2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/raelians", note = "Read directly in the online reprint." },
     { title = "International Raëlian Movement, in Critical Dictionary of Apocalyptic and Millenarian Movements", author = "Robert Pearson Flaherty", date = "2021", url = "https://www.cdamm.org/articles/international-raelian-movement", note = "Read directly." },
@@ -104,7 +103,7 @@ An earlier appearance is ruled out: a man who landed and called himself the Chri
 
 Raël's own commentary goes further.
 It says that the Elohim will come “in the company of the great prophets, Moses, Jesus, Buddha, Mohammed and others as the scriptures have announced” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={3} verse={82}> %}*Let's Welcome* 3:82{% </libref> %}), and that most believers would then join his movement while “a great number of narrow minded fanatics” would call the visitors usurpers ({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={76}> %}*Let's Welcome* 1:76{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[3]" title="Let's Welcome the Extraterrestrials 1:75–82; 3:82" /> }}
-“The Keys”, the rule of life in the second book, *Extraterrestrials Took Me to Their Planet* (1975), is Raël's text, which he presents as dictated ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={132}> %}*Extraterrestrials* 2:132{% </libref> %}).
+“The Keys”, the rule of life in the second book, *Extraterrestrials Took Me to Their Planet* (1975), is presented by Raël as dictated through him ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={132}> %}*Extraterrestrials* 2:132{% </libref> %}).
 It urges Christians, Jews, Buddhists and Muslims in turn to recognize what their own writings foretold ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={226}> %}*Extraterrestrials* 3:226–229{% </libref> %}) and asks its reader “to prepare the coming of our creators” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={260}> %}*Extraterrestrials* 3:260{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet 2:132; 3:226–229; 3:260" /> }}
 
 ### If the conditions are not met
@@ -165,7 +164,7 @@ The Raëlian expectation concerns a whole people from another planet, who bring 
 
 {% <claim type="framework" id="woh-claim-0015"> %}In the Messages, the dictated parts of the Raëlian books, the open arrival of the Elohim is conditional: humanity must want it, its warlike forces must no longer threaten, and the embassy must stand; no date is given{% </claim> %} ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={19}> %}6:19–25{% </libref> %}).
 Wheel of Heaven gives no date either.
-The years named in later Raëlian statements lie outside the Messages.
+The message of 1997 calls the return “near” and names no year; the years in circulation come from later Raëlian statements.
 
 The expectation belongs to the {% <wiki slug="world-age"> %}world age{% </wiki> %} of Aquarius, 1946 to 4106, of which the first message says that “the times have come for the truth to be revealed to you” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={4}> %}5:4{% </libref> %}).
 Wheel of Heaven sets it beside the hopes of the older traditions as a comparison, in which each keeps its own figure and its own grounds.

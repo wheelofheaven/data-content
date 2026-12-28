@@ -24,7 +24,7 @@ see_also = [
     { title = "Serpent", path = "/wiki/serpent/", description = "The animal that speaks to the woman in Genesis 3, and its later interpretations." },
     { title = "Genesis", path = "/wiki/genesis/", description = "The biblical book that tells the story." },
     { title = "Book of Jubilees", path = "/wiki/book-of-jubilees/", description = "A retelling of Genesis that dates each step of the couple's life." },
-    { title = "Adamites", path = "/wiki/adamites/", description = "The early human population named after Adam." },
+    { title = "Adamites", path = "/wiki/adamites/", description = "The people of Eden, named after Adam." },
     { title = "Age of Leo", path = "/timeline/age-of-leo/", description = "The world age in which Wheel of Heaven places the first humans." },
 ]
 references = [

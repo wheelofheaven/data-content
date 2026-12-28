@@ -11,7 +11,6 @@ core_claim_ids = ["woh-claim-0003"]
 core_versions = { woh-claim-0003 = "0.2.0" }
 same_as = ["https://www.wikidata.org/wiki/Q10862179", "https://en.wikipedia.org/wiki/Great_Year"]
 featured_order = 6
-redirect_to = { title = "World Age", path = "/wiki/world-age/" }
 category = "Cosmic Chronology"
 entry_type = "concept"
 claim_type = "direct"

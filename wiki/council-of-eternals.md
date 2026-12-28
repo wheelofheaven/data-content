@@ -93,7 +93,7 @@ The council, or the planet of the eternals, appears in passages of different sta
 |---|---|---|
 | *The Book Which Tells the Truth* (1974) | 7:30–58 | Dictated by a visitor who gives no name |
 | *Extraterrestrials Took Me to Their Planet* (1975), chapter 2 | 2:50–99 | Words of Yahweh within Raël's narration of a journey |
-| The same book, chapter 3, “The Keys” | 3:193 and others | Raël's text, which he presents as dictated by the Elohim (2:132) |
+| The same book, chapter 3, “The Keys” | 3:193 and others | Dictated by the Elohim through Raël, as he presents it (2:132) |
 | *Let's Welcome the Extraterrestrials* (1979), chapter 1 | 1:33–38 | Raël's answers to questions |
 | The same book, chapter 2 | 2:20–28, 2:55, 2:79 | Raël's own account of further revelations |
 | The same book, chapter 2, from 2:95 on | 2:128, 2:147 | Dictated by Yahweh |

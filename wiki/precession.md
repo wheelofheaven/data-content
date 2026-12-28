@@ -10,7 +10,6 @@ core_claim_ids = ["woh-claim-0003"]
 core_versions = { woh-claim-0003 = "0.2.0" }
 same_as = ["https://www.wikidata.org/wiki/Q83094", "https://en.wikipedia.org/wiki/Axial_precession", "https://www.britannica.com/topic/precession-of-the-equinoxes"]
 featured_order = 5
-redirect_to = { title = "World Age", path = "/wiki/world-age/" }
 category = "Cosmic Chronology"
 editorial_pass = "2026-12"
 entry_type = "concept"
@@ -49,7 +48,7 @@ references = [
     { id = "bedtime-story-the-new-york-review-of-books-february-12-1970-the-anthropologist-s", note = "Read directly on the website of The New York Review of Books." },
     { title = "On the possible discovery of precessional effects in ancient astronomy", author = "Giulio Magli", date = "2004", url = "https://arxiv.org/abs/physics/0407108", note = "Read directly. An unrefereed preprint by a physicist and archaeoastronomer, sympathetic to early discovery." },
     { id = "the-book-which-tells-the-truth", locator = "2:10; 5:4; 5:7", note = "The dictated Messages, quoted from the library edition." },
-    { id = "extraterrestrials-took-me-to-their-planet", locator = "3:172", note = "Chapter 3, The Keys, which is Raël's own text." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "3:172", note = "Chapter 3, The Keys, which Raël presents as dictated." },
 ]
 
 [extra.infobox]
@@ -241,7 +240,7 @@ The astronomer Norman Lockyer argued in 1894 that the axis of the temple of Luxo
 The Raëlian books speak of the eras of Pisces and Aquarius and do not use the word precession.
 In the Messages a “day” of Genesis is “the period during which your sun rises under the same sign on the day of the spring equinox”, a span of “about two thousand Earth years” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={10}> %}*The Book Which Tells the Truth* 2:10{% </libref> %}).
 They say that “Aquarius, which follows, has been here since 1946” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={4}> %}5:4{% </libref> %}) and describe the passage into it as the “moment when the sun rises over the Earth, on the day of the spring equinox, «in» Aquarius” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={7}> %}5:7{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[21]" title="The Book Which Tells the Truth 2:10; 5:4; 5:7" /> }}
-In “The Keys”, Raël's own chapter, 1976 is “the year 31 of the era of Aquarius” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={172}> %}*Extraterrestrials Took Me to Their Planet* 3:172{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[22]" title="Extraterrestrials Took Me to Their Planet 3:172" /> }}
+In “The Keys”, which Raël presents as dictated, 1976 is “the year 31 of the era of Aquarius” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={172}> %}*Extraterrestrials Took Me to Their Planet* 3:172{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[22]" title="Extraterrestrials Took Me to Their Planet 3:172" /> }}
 The books give no figure of 2,160 years and no table of twelve ages.
 
 {% <claim type="framework" id="woh-claim-0003"> %}Wheel of Heaven arranges its chronology as a Great Year of twelve world ages of 2,160 years each, an idealization of the precession cycle, from the Age of Capricorn, which opens about 21,810 BCE, to the Age of Aquarius, 1946 to 4106 CE{% </claim> %}.

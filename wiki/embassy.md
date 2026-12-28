@@ -27,9 +27,9 @@ see_also = [
 ]
 references = [
     { id = "the-book-which-tells-the-truth", locator = "3:36; 3:102; 3:199; 5:66; 6:19–25; 7:21; 7:83", note = "First published in French in 1974. Quoted from the English text in the Wheel of Heaven library; 7:83 is from Raël's own closing words." },
-    { id = "extraterrestrials-took-me-to-their-planet", locator = "2:23; 2:104; 2:120; 2:122–128; 3:69", note = "First published in French in 1975. The speeches of chapter 2 are presented as dictation; chapter 3, The Keys, is cited as Raël's text." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "2:23; 2:104; 2:120; 2:122–128; 3:69", note = "First published in French in 1975. The speeches of chapter 2 and chapter 3, The Keys, are presented as dictation." },
     { id = "lets-welcome-the-extraterrestrials", locator = "1:23; 1:87", note = "First published in French in 1979. Raël's own answers to questions." },
-    { id = "intelligent-design-message-from-the-designers", locator = "pp. 358–360 (text dated December 13, 1997); pp. 367–369 (Author's Postscript)", note = "Read directly in the English edition of 2005. Both texts are later than the three books and give the Movement's own account." },
+    { id = "intelligent-design-message-from-the-designers", locator = "pp. 358–360 (text dated December 13, 1997); pp. 367–369 (Author's Postscript)", note = "Read directly in the English edition of 2005. The text of 1997 is printed there as a message of the Elohim; the postscript is Raël's own." },
     { title = "Raëlians, in Encyclopedia of Religion, 2nd edition", author = "Susan J. Palmer", date = "2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/raelians", note = "Read in the online reprint at Encyclopedia.com. Has a section on the embassy." },
     { title = "International Raelian Movement, World Religions and Spirituality Project", author = "Susan J. Palmer", date = "2012", url = "https://wrldrels.org/2016/10/08/international-raelian-movement/", note = "Read directly." },
     { title = "Raelian UFO Peace Park and UFOland, World Religions and Spirituality Project", author = "David G. Bromley", date = "2018", url = "https://wrldrels.org/2018/01/19/raelian-ufo-peace-park-and-ufoland/", note = "Read directly." },
@@ -225,6 +225,7 @@ Raël's own statement is that “finance is not the chief obstacle to the comple
 ## In Wheel of Heaven
 
 *The Book Which Tells the Truth* asks for a residence on ground recognized as neutral ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={21}> %}6:21–22{% </libref> %}), and the message of 1975 asks Israel for a site near Jerusalem ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={122}> %}*Extraterrestrials* 2:122{% </libref> %}).
+The message of 1997 opens the request to every nation.{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, pp. 358–360" /> }}
 {% <claim type="framework" id="woh-claim-0015"> %}The Messages make the open arrival depend on conditions, among them that humanity want it, that its warlike forces no longer threaten and that the embassy stand, and they give no date{% </claim> %} ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={25}> %}6:25{% </libref> %}).
 Wheel of Heaven gives none either, and takes no government's answer as the last word on the request.
 
@@ -232,3 +233,6 @@ Wheel of Heaven gives none either, and takes no government's answer as the last 
 The words “third temple” are Raël's own and are not in the dictated text, which speaks of “the new Jerusalem”.
 Judaism does not make this identification, and its expectation of a Temple of worship in Jerusalem keeps its own meaning.
 The measurements and schedules of the Movement's prospectus go beyond the books.
+
+The paragraph of 1975 that first asks for an embassy in Israel also explains the sufferings of the Jews by an “original fault” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={104}> %}2:104{% </libref> %}).
+The site's timeline quotes it in full and answers it in the [Age of Cancer](/timeline/age-of-cancer/#vii-the-sons-of-the-elohim).

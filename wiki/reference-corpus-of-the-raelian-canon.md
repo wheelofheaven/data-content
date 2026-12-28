@@ -77,7 +77,7 @@ In the printed editions the chapters are divided by section titles such as “Th
 | | 2–6 | Commentary on the Bible; new commandments | The visitor |
 | *Extraterrestrials Took Me to Their Planet* | 1 | Raël's life up to the first meeting | Raël |
 | | 2 | Second meeting, journey and second message | Raël as narrator, with the visitor's speeches |
-| | 3, “The Keys” | Rules of life | Raël, who presents it as dictated |
+| | 3, “The Keys” | Rules of life | The Elohim through Raël, as he presents it |
 | *Let's Welcome the Extraterrestrials* | 1 | Answers to journalists' questions | Raël |
 | | 2 | “The New Revelations” | Raël's report, then a message in the voice of Yahweh |
 | | 3 | “An Atheist Religion”, two essays | Raël |
@@ -185,10 +185,9 @@ The scholar of religion Robert Pearson Flaherty notes that biblical scholars gen
 ## In Wheel of Heaven
 
 Wheel of Heaven gives the name “the Messages” to the dictated words alone.
-They are the visitor's speeches in the first book, Yahweh's speeches in the second chapter of the second, and the words reported as spoken by the Elohim in the second chapter of the third.
+In the three books they are the visitor's speeches in the first, Yahweh's speeches in the second chapter of the second, “The Keys”, which the site reads as dictated through Raël, and the words reported as spoken by the Elohim in the second chapter of the third.
+The messages of March 14, 1978 and December 13, 1997 belong to them too: they are printed in the one-volume edition, though neither was ever a book of its own.
 Raël's life story, his narration, his answers and his essays are read as his own view, and the signed contributions as the view of their authors.
-“The Keys” is read as Raël's text, although he presents it as dictated.
-The messages of 1978 and 1997 are not on this list.
 
 The rule fixes what counts as a statement of the Messages.
 Whether what they report happened is a separate question, which the site examines with evidence from outside the books.

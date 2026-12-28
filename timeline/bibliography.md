@@ -394,6 +394,7 @@ Everything cited, quoted or argued with, including works whose conclusions this 
 - Gleick, James. *Chaos: Making a New Science*. New York: Viking, 1987.
 - Goldenberg, David M. *The Curse of Ham: Race and Slavery in Early Judaism, Christianity, and Islam*. Princeton, NJ: Princeton University Press, 2003.
 - Gordon, Richard G., and Seth Stein. “Global Tectonics and Space Geodesy.” *Science* 256 (1992): 333–342. [doi:10.1126/science.256.5055.333](https://doi.org/10.1126/science.256.5055.333)
+- Gottheil, Richard, Meyer Kayserling, and Joseph Jacobs. “Spain.” In *The Jewish Encyclopedia*, edited by Isidore Singer, vol. 11, 484–502. New York: Funk and Wagnalls, 1905.
 - Gould, Stephen Jay, and Niles Eldredge. “Punctuated Equilibria: The Tempo and Mode of Evolution Reconsidered.” *Paleobiology* 3 (1977): 115–151. [doi:10.1017/S0094837300005224](https://doi.org/10.1017/S0094837300005224)
 - Gould, Stephen Jay, and Niles Eldredge. “Punctuated Equilibrium Comes of Age.” *Nature* 366 (1993): 223–227. [doi:10.1038/366223a0](https://doi.org/10.1038/366223a0)
 - Gould, Stephen Jay. “The Episodic Nature of Evolutionary Change.” In *The Panda’s Thumb: More Reflections in Natural History*, 179–85. New York: W. W. Norton, 1980. First published as “Evolution’s Erratic Pace,” *Natural History* 86, no. 5 (May 1977): 12–16.
@@ -531,6 +532,7 @@ Everything cited, quoted or argued with, including works whose conclusions this 
 - Kouwenhoven, W. B., James R. Jude, and G. Guy Knickerbocker. “Closed-Chest Cardiac Massage.” *JAMA* 173, no. 10 (1960): 1064–67. [doi:10.1001/jama.1960.03020280004002](https://doi.org/10.1001/jama.1960.03020280004002)
 - Kramer, Samuel Noah. “The ‘Babel of Tongues’: A Sumerian Version.” *Journal of the American Oriental Society* 88, no. 1 (1968): 108–111. [doi:10.2307/597903](https://doi.org/10.2307/597903)
 - Krause, Johannes, et al. “The Derived *FOXP2* Variant of Modern Humans Was Shared with Neandertals.” *Current Biology* 17 (2007): 1908–1912. [doi:10.1016/j.cub.2007.10.008](https://doi.org/10.1016/j.cub.2007.10.008)
+- Krey, August C. *The First Crusade: The Accounts of Eye-Witnesses and Participants*. Princeton, NJ: Princeton University Press, 1921.
 - Kriegman, Sam, Douglas Blackiston, Michael Levin, and Josh Bongard. “A Scalable Pipeline for Designing Reconfigurable Organisms.” *Proceedings of the National Academy of Sciences* 117 (2020): 1853–1859. [doi:10.1073/pnas.1910837117](https://doi.org/10.1073/pnas.1910837117)
 - Kriegman, Sam, Douglas Blackiston, Michael Levin, and Josh Bongard. “Kinematic Self-Replication in Reconfigurable Organisms.” *Proceedings of the National Academy of Sciences* 118 (2021): e2112672118. [doi:10.1073/pnas.2112672118](https://doi.org/10.1073/pnas.2112672118)
 - Kristan-Tollmann, Edith, and Alexander Tollmann. “The Youngest Big Impact on Earth Deduced from Geological and Historical Evidence.” *Terra Nova* 6 (1994): 209–217. [doi:10.1111/j.1365-3121.1994.tb00656.x](https://doi.org/10.1111/j.1365-3121.1994.tb00656.x)
@@ -770,6 +772,7 @@ Everything cited, quoted or argued with, including works whose conclusions this 
 - Sagan, Carl. “The Planet Venus.” *Science* 133 (1961): 849–858. [doi:10.1126/science.133.3456.849](https://doi.org/10.1126/science.133.3456.849)
 - Sagnotti, Leonardo, et al. “Extremely Rapid Directional Change during Matuyama-Brunhes Geomagnetic Polarity Reversal.” *Geophysical Journal International* 199 (2014): 1110–1124. [doi:10.1093/gji/ggu287](https://doi.org/10.1093/gji/ggu287)
 - Salawitch, Ross J., et al. *Twenty Questions and Answers About the Ozone Layer: 2022 Update*. Scientific Assessment of Ozone Depletion: 2022. Geneva: World Meteorological Organization, 2023.
+- Sallaberger, Walther, and Ingo Schrakamp. “Philological Data for a Historical Chronology of Mesopotamia in the 3rd Millennium.” In *ARCANE III: History & Philology*, edited by Walther Sallaberger and Ingo Schrakamp, 1–136. Turnhout: Brepols, 2015.
 - Salzer, Matthew W., Charlotte L. Pearson, and Christopher H. Baisan. “Dating the Methuselah Walk Bristlecone Pine Floating Chronologies.” *Tree-Ring Research* 75, no. 1 (2019): 61 and following. [doi:10.3959/1536-1098-75.1.61](https://doi.org/10.3959/1536-1098-75.1.61)
 - Sanders, E. P. *The Historical Figure of Jesus*. London: Allen Lane, 1993.
 - Santillana, Giorgio de, and Hertha von Dechend. *Hamlet’s Mill: An Essay on Myth and the Frame of Time*. Boston: Gambit, 1969.
@@ -867,6 +870,7 @@ Everything cited, quoted or argued with, including works whose conclusions this 
 - United Nations. *Vienna Convention on Diplomatic Relations*. Vienna, April 18, 1961. *Treaty Series* 500, p. 95.
 - United Nations General Assembly. Resolution 1 (I), “Establishment of a Commission to Deal with the Problems Raised by the Discovery of Atomic Energy.” London, January 24, 1946.
 - United States. Department of Defense, All-domain Anomaly Resolution Office. *Report on the Historical Record of U.S. Government Involvement with Unidentified Anomalous Phenomena*. Vol. 1. Washington, DC, 2024.
+- United States Holocaust Memorial Museum. “How Many People Did the Nazis Murder?” *Holocaust Encyclopedia*. https://encyclopedia.ushmm.org/content/en/article/documenting-numbers-of-victims-of-the-holocaust-and-nazi-persecution.
 - U.S. Food and Drug Administration. “FDA Approves First Gene Therapies to Treat Patients with Sickle Cell Disease.” Press release, December 8, 2023.
 - University of Minnesota. “World’s First Synthetic Cell with a Complete Life Cycle Could Revolutionize Biological Engineering.” News release, July 1, 2026. The work of the laboratories of Kate Adamala and Aaron Engelhart, posted as a preprint.
 - United Nations Scientific Committee on the Effects of Atomic Radiation. *Sources and Effects of Ionizing Radiation: UNSCEAR 2000 Report to the General Assembly*. Vol. 1. New York: United Nations, 2000.

@@ -57,7 +57,7 @@ references = [
     { title = "Racist Apocalypse: Millennialism on the Far Right, American Studies 31(2)", author = "Michael Barkun", date = "1990", locator = "pp. 121–140", url = "https://journals.ku.edu/amsj/article/download/2905/2864/3235", note = "Read directly, in open access." },
     { title = "Review of Adam's Ancestors, Reports of the National Center for Science Education 29(3)", author = "J. David Pleins", date = "2009", url = "https://ncse.ngo/review-adams-ancestors", note = "Read directly." },
     { title = "Homo sapiens, Human Origins Program", author = "Smithsonian National Museum of Natural History", url = "https://humanorigins.si.edu/evidence/human-fossils/species/homo-sapiens", note = "Read directly." },
-    { id = "the-book-which-tells-the-truth", locator = "2:25–55", note = "The first dictated Message." },
+    { id = "the-book-which-tells-the-truth", locator = "2:25–78", note = "The first dictated Message." },
     { id = "lets-welcome-the-extraterrestrials", locator = "2:208", note = "Words attributed to Yahweh." },
     { id = "extraterrestrials-took-me-to-their-planet", locator = "2:42", note = "The second dictated Message." },
 ]
@@ -190,11 +190,18 @@ The American Society of Human Genetics states that there can be “no genetics-b
 ## In Wheel of Heaven
 
 The Raëlian books do not use the word “Adamites”.
-*The Book Which Tells the Truth* (1974) says that several teams of the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}, its creators of life, each made people ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={25}> %}2:25{% </libref> %}).
-Wheel of Heaven reads Adam, made at {% <wiki slug="eden"> %}Eden{% </wiki> %} ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={28}> %}2:28–39{% </libref> %}), as the beginning of one people among several, where tradition makes him the father of all.{{ <cite id="the-book-which-tells-the-truth" text="[30]" title="The Book Which Tells the Truth 2:25–55" /> }}
-{% <claim type="framework" id="woh-claim-0019"> %}It reads the generations from Adam to Noah as the memory of a growing human civilization in contact with the exiled creators{% </claim> %}, and has used “Adamites” as a name for its people and for no one now living.
-It places the first humans at the threshold of the Age of Leo (11,010 to 8,850 BCE), on Yahweh's words that they “were created some 13,000 years ago” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={208}> %}*Let's Welcome the Extraterrestrials* 2:208{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[31]" title="Let's Welcome the Extraterrestrials 2:208" /> }}
+Wheel of Heaven gives it a meaning of its own: one people of the ancient world, the people of Eden and their descendants.
+
+*The Book Which Tells the Truth* (1974) says that each human race was made by a different team of the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}, its creators of life ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={25}> %}2:25{% </libref> %}).
+One team worked at {% <wiki slug="eden"> %}Eden{% </wiki> %}, in the country now called Israel ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={28}> %}2:28{% </libref> %}); the site supposes seven teams in all, a number that the book does not give.
+Tradition makes Adam the father of all, and Wheel of Heaven reads him as the beginning of this one people.
+{% <claim type="framework" id="woh-claim-0019"> %}It reads the generations from Adam to Noah as the memory of a growing human civilization in contact with the exiled creators{% </claim> %}, whom Genesis remembers as the serpent ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={33}> %}2:33–39{% </libref> %}) and who had children with its daughters ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={51}> %}2:51–55{% </libref> %}).
+In the book its tradition outlasts the Flood.
+The same people build the {% <wiki slug="babel"> %}Tower of Babel{% </wiki> %} with the exiles' help and are scattered, and some of them prepare at {% <wiki slug="sodom-and-gomorrah"> %}Sodom and Gomorrah{% </wiki> %} an expedition against those who had wanted to destroy them ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={72}> %}2:72–78{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[30]" title="The Book Which Tells the Truth 2:25–78" /> }}
+
+The site places the first humans at the threshold of the Age of Leo (11,010 to 8,850 BCE), on Yahweh's words that they “were created some 13,000 years ago” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={208}> %}*Let's Welcome the Extraterrestrials* 2:208{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[31]" title="Let's Welcome the Extraterrestrials 2:208" /> }}
 Science finds a single origin in Africa, about 300,000 years ago.{{ <cite id="29" text="[29]" title="Smithsonian, Homo sapiens" /> }}
 
-The first book calls the man made at Eden “the most intelligent” (2:28), which Wheel of Heaven reads as the makers' verdict on their own work, ranking no living people: all are of mixed descent.
-The second book has Yahweh speak against the “fear of the neighbouring race”: “all fear of the foreigner is the proof of a primitive level of civilization” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={42}> %}*Extraterrestrials Took Me to Their Planet* 2:42{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[32]" title="Extraterrestrials Took Me to Their Planet 2:42" /> }}
+This use of the name has nothing in common with the racist theory described above, and it ranks no one now living: all are of mixed descent.
+The first book calls the man made at Eden “the most intelligent” (2:28), which Wheel of Heaven reads as the makers' verdict on their own work.
+The second has Yahweh say that “all fear of the foreigner is the proof of a primitive level of civilization” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={42}> %}*Extraterrestrials Took Me to Their Planet* 2:42{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[32]" title="Extraterrestrials Took Me to Their Planet 2:42" /> }}

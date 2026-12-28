@@ -160,8 +160,8 @@ The message of 1997 opens the request for an embassy to every country.{{ <cite i
 Several voices speak in the three books.
 Raël presents the visitor's speeches as dictation, noted down on the spot in 1973 and in 1975 fixed in his memory by “a technical means” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={22}> %}*Extraterrestrials* 2:22{% </libref> %}).
 The narrative around them is his own, and so are the answers and essays of 1979.
-“The Keys” stands between the two.
-It is a text by Raël, but he presents it too as dictated, saying that the Elohim began “to write through my hand” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={132}> %}2:132{% </libref> %}).
+“The Keys” came in a third way.
+Raël says that he wrote it down after his return without feeling himself its author, because the Elohim began “to write through my hand” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={132}> %}2:132{% </libref> %}).
 The testimonies of 1979 carry the names of their authors.
 The {% <wiki slug="reference-corpus-of-the-raelian-canon"> %}division of the books by speaker{% </wiki> %} has its own entry.
 
@@ -202,8 +202,9 @@ Stefano Bigliardi, a scholar of the relations between science and religion, judg
 ## In Wheel of Heaven
 
 The three books are the texts from which Wheel of Heaven starts, and it does not give all their parts equal weight.
-It calls “the Messages” only the words attributed to the Elohim: those of the first book, those of the second chapter of the second, and those reported in the second chapter of the third.
-Everything else is read as the view of Raël or of the followers who signed it, and so is “The Keys”.
+It calls “the Messages” the words attributed to the Elohim: those of the first book, those of the second chapter of the second, “The Keys”, which it reads as dictated through Raël, and those reported in the second chapter of the third.
+The two later messages, of 1978 and 1997, belong to them as well, although neither was ever a book of its own.
+Everything else is read as the view of Raël or of the followers who signed it.
 
 From the Messages the site takes its main hypothesis: {% <claim type="framework" id="woh-claim-0001"> %}the Elohim were an advanced civilization from another world, and they designed life on Earth, humanity included{% </claim> %} ({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={53}> %}*The Book Which Tells the Truth* 1:53{% </libref> %}; {% <libref book="the-book-which-tells-the-truth" chapter={2} verse={5}> %}2:5{% </libref> %}).
 Whether it happened is a question that the site examines with evidence from outside the books.

@@ -44,7 +44,7 @@ references = [
     { title = "Symbolism of the Fish, in The Catholic Encyclopedia, vol. 6", author = "Maurice Hassett", date = "1909", url = "https://www.newadvent.org/cathen/06083a.htm", note = "Read directly." },
     { title = "Genesis 9:13; Exodus 34:29", url = "/library/genesis-woh/", note = "Genesis from the Wheel of Heaven translation; Exodus from the American Standard Version; the Latin of Exodus 34:29 from the Vulgate." },
     { id = "the-book-which-tells-the-truth", locator = "2:10; 5:4–7", note = "The first dictated Message, on the “day” of creation and on Pisces and Aquarius." },
-    { id = "extraterrestrials-took-me-to-their-planet", locator = "3:172", note = "“The Keys”, Raël's own text, on counting years from 1946." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "3:172", note = "“The Keys”, which Raël presents as dictated, on counting years from 1946." },
 ]
 
 [extra.infobox]
@@ -190,7 +190,7 @@ He admitted unease at how well his scheme fitted the events of his own day: “T
 The Raëlian books do not contain the term, and they name no opposite sign.
 In the Messages, however, a “day” of creation is “the period during which your sun rises under the same sign on the day of the spring equinox” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={10}> %}*The Book Which Tells the Truth* 2:10{% </libref> %}).
 They say that “Pisces was the Christ and his fishermen”, and that Aquarius “has been here since 1946” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={4}> %}5:4{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[19]" title="The Book Which Tells the Truth 2:10; 5:4–7" /> }}
-“The Keys”, Raël's own text, counts years from 1946 as years “of the era of Aquarius” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={172}> %}*Extraterrestrials Took Me to Their Planet* 3:172{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[20]" title="Extraterrestrials Took Me to Their Planet 3:172" /> }}
+“The Keys”, which Raël presents as dictated, counts years from 1946 as years “of the era of Aquarius” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={172}> %}*Extraterrestrials Took Me to Their Planet* 3:172{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[20]" title="Extraterrestrials Took Me to Their Planet 3:172" /> }}
 In the books each age has one sign.
 The second sign is the site's addition, taken from Sendy.
 

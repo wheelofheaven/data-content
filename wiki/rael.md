@@ -293,10 +293,11 @@ Three things remain uncertain: the experience itself, the true size of the movem
 
 ## In Wheel of Heaven
 
-Wheel of Heaven takes from Raël the three Raëlian books and treats only the dictated Messages in them, the words attributed to the Elohim, as its primary text.
+Wheel of Heaven takes from Raël the three Raëlian books and treats the dictated Messages in them, the words attributed to the Elohim, as its primary text.
+“The Keys,” which he says was written through his hand, and the two later messages of 1978 and 1997 count among them.
 {% <claim type="direct" id="woh-claim-0020"> %}That Raël reported two encounters, in 1973 and 1975, and published those reports is documented fact, and the site builds on them as reports.{% </claim> %}
 That they took place is the site's hypothesis.
-His life story, his essays and all he has said since 1979 are read as his own views, and so is “The Keys,” which he presents as dictated too.
+His life story, his essays and his later books and talks are read as his own views.
 
 The Messages call him “the last of the prophets before the Judgement” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={121}> %}*Extraterrestrials Took Me to Their Planet* 2:121{% </libref> %}) and tie his choice to his birth in 1946 ({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={47}> %}*The Book Which Tells the Truth* 1:47{% </libref> %}), the year from which the site dates the Age of Aquarius.
 “The Keys” tells the Buddhist that his writings “indicate that the new Buddha must be born in the West” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={228}> %}3:228{% </libref> %}).
