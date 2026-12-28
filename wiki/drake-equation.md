@@ -1,339 +1,194 @@
 +++
 title = "Drake Equation"
 slug = "drake-equation"
-description = "The Drake equation is the formula the American radio astronomer Frank Drake (1930-2022) wrote in 1961 to organize the factors that determine how many communicative extraterrestrial civilizations exist in the Milky Way. It expresses that number, N, as a product of seven terms: the rate of star formation, the fraction of stars with planets, the number of habitable planets per such star, the fractions on which life, intelligence, and detectable communication arise, and the average lifetime of a communicating civilization. Drake meant it as an agenda rather than a calculator — 'a way of quantifying our ignorance.' The Wheel of Heaven framework treats the equation as sound but reads the Fermi paradox it raises as already answered: on the canon's account contact with the Elohim has occurred, so N is greater than one by record rather than by estimate."
+description = "The Drake equation, written by the astronomer Frank Drake in 1961, estimates how many civilizations in the galaxy could be heard. Terms, values and critics."
 template = "wiki-page.html"
 toc = true
 
 [extra]
+summary = "The Drake equation is a formula of 1961 that estimates how many civilizations in the Milky Way send signals we could detect. It multiplies seven terms, from the birth rate of stars to the lifetime of a technical civilization. The astronomical terms have since been measured in part; the terms for life, intelligence and technology remain unknown, so the equation gives no agreed number."
+keywords = ["Drake equation", "Frank Drake", "SETI", "Green Bank conference", "Fermi paradox", "extraterrestrial civilizations", "technosignatures"]
 same_as = ["https://www.wikidata.org/wiki/Q180316", "https://en.wikipedia.org/wiki/Drake_equation", "https://www.britannica.com/science/Drake-equation"]
-editorial_pass = "2026-07"
+editorial_pass = "2026-12"
 claim_type = "direct"
-core_claim_ids = ["woh-claim-0067"]
-core_versions = { woh-claim-0067 = "0.1.0" }
 category = "Science & Technology"
 entry_type = "concept"
-alternative_names = ["Drake Equation", "Green Bank Equation (occasional alternative)", "Drake-Sagan Equation (rarely used)", "équation de Drake (French)", "Drake-Gleichung (German)"]
-timeline = ["age-of-aquarius"]
+alternative_names = ["Équation de Drake (French)", "Drake-Gleichung (German)"]
+timeline = ["aquarius"]
 see_also = [
-    { title = "Astrobiology", path = "wiki/astrobiology", description = "The mainstream research program within which the corpus engages the equation." },
-    { title = "Ufology", path = "wiki/ufology", description = "The contact-evidence domain the corpus reads as already resolving the equation's Fermi question." },
-    { title = "Elohim Home Planet", path = "wiki/elohim-home-planet", description = "The specific documented civilization the corpus treats as the equation's answered case." },
-    { title = "Cosmic Competition", path = "wiki/cosmic-competition", description = "The framework reading of galactic-civilization dynamics the equation abstractly counts." },
-    { title = "Sendy's Conditions of Coherence", path = "wiki/sendys-conditions-of-coherence", description = "The single-data-point constraint on the equation's biological and civilizational parameters." },
-    { title = "Ancient Astronaut Hypothesis", path = "wiki/ancient-astronaut-hypothesis", description = "The broader frame in which the corpus positions the contact-already-established claim." },
+    { title = "Cosmic Pluralism", path = "/wiki/cosmic-pluralism/", description = "The history of the belief in many inhabited worlds." },
+    { title = "Astrobiology", path = "/wiki/astrobiology/", description = "The scientific study of life in the universe." },
+    { title = "Cosmic Competition", path = "/wiki/cosmic-competition/", description = "The Raëlian account of three humanities made by the same creators." },
+    { title = "Elohim Home Planet", path = "/wiki/elohim-home-planet/", description = "What the Raëlian books say about the planet of the Elohim." },
+    { title = "Ancient Astronaut Hypothesis", path = "/wiki/ancient-astronaut-hypothesis/", description = "The proposal that visitors from other worlds came to the Earth in antiquity." },
+    { title = "Age of Aquarius", path = "/timeline/age-of-aquarius/", description = "The timeline chapter that discusses the Fermi question." },
+]
+references = [
+    { title = "Direct Contact among Galactic Civilizations by Relativistic Interstellar Spaceflight, Planetary and Space Science 11", author = "Carl Sagan", date = "1963", locator = "pp. 486–489; 495–497", url = "https://ntrs.nasa.gov/citations/19630011050", note = "Read in the open-access version. Written by a participant within two years of the meeting; lists those present and gives values for every term." },
+    { title = "The Drake Equation", author = "SETI Institute", url = "https://www.seti.org/research/seti-101/drake-equation/", note = "Read directly, December 2026." },
+    { title = "Cosmic Evolution: History, Culture, and Human Destiny, in Cosmos and Culture (NASA SP-2009-4802)", author = "Steven J. Dick", date = "2009", locator = "pp. 31–32", url = "https://www.nasa.gov/wp-content/uploads/2023/03/sp-4802.pdf", note = "Read in the open-access version." },
+    { title = "Archaeology, Anthropology, and Interstellar Communication (NASA SP-2013-4413)", author = "Douglas A. Vakoch (ed.), with chapters by John Billingham, Stephen J. Garber and Garry Chick", date = "2014", locator = "chapters 1, 2 and 13", url = "https://www.nasa.gov/wp-content/uploads/2015/01/archaeology_anthropology_and_interstellar_communication_tagged.pdf", note = "Read in the open-access version. Chick prints the product of the first values as 0.01; it is 10. Garber's chapter cites Frank Drake and Dava Sobel, Is Anyone Out There? (1992), which was not opened." },
+    { title = "The Value of “L” and the Cosmic Bottleneck, in Cosmos and Culture (NASA SP-2009-4802)", author = "Seth Shostak", date = "2009", locator = "pp. 399–402", url = "https://www.nasa.gov/wp-content/uploads/2023/03/sp-4802.pdf", note = "Read in the open-access version." },
+    { title = "Improved Estimates of the Milky Way's Stellar Mass and Star Formation Rate, Astrophysical Journal 806", author = "Timothy C. Licquia and Jeffrey A. Newman", date = "2015", locator = "96", url = "https://arxiv.org/abs/1407.1078", note = "Known from its published abstract." },
+    { title = "One or More Bound Planets per Milky Way Star from Microlensing Observations, Nature 481", author = "Arnaud Cassan and others", date = "2012", locator = "pp. 167–169", url = "https://arxiv.org/abs/1202.0903", note = "Known from its published abstract." },
+    { title = "The Occurrence of Rocky Habitable Zone Planets around Solar-Like Stars from Kepler Data, Astronomical Journal 161", author = "Steve Bryson and others", date = "2021", locator = "36, abstract", url = "https://arxiv.org/abs/2010.14812", note = "Read in the open-access version." },
+    { title = "A New Empirical Constraint on the Prevalence of Technological Species in the Universe, Astrobiology 16", author = "Adam Frank and Woodruff T. Sullivan III", date = "2016", locator = "pp. 359–362", url = "https://arxiv.org/abs/1510.08837", note = "Read in the open-access version." },
+    { title = "Dissolving the Fermi Paradox", author = "Anders Sandberg, Eric Drexler and Toby Ord", date = "2018", url = "https://arxiv.org/abs/1806.02404", note = "Read in the open-access version. Quotes Jill Tarter and Steven J. Dick on the equation." },
+    { title = "The Astrobiological Copernican Weak and Strong Limits for Intelligent Life, Astrophysical Journal 896", author = "Tom Westby and Christopher J. Conselice", date = "2020", locator = "58", url = "https://arxiv.org/abs/2004.03968", note = "Read in the open-access version." },
+    { title = "A Stochastic Process Approach of the Drake Equation Parameters, International Journal of Astrobiology 11", author = "Nicolas Glade, Pascal Ballet and Olivier Bastien", date = "2012", locator = "pp. 103–108", url = "https://arxiv.org/abs/1112.1506", note = "Read in the open-access version. Follows Milan Ćirković (2004) on the missing element of time." },
+    { title = "“Where Is Everybody?” An Account of Fermi's Question (Los Alamos report LA-10311-MS)", author = "Eric M. Jones", date = "1985", url = "https://www.osti.gov/biblio/5746675", note = "Read directly. Prints the letters of the three witnesses." },
+    { title = "The Fermi Paradox Is Neither Fermi's Nor a Paradox, Astrobiology 15/3", author = "Robert H. Gray", date = "2015", locator = "pp. 195–199", url = "https://arxiv.org/abs/1605.09187", note = "Read in the open-access version." },
+    { title = "Fermi's Paradox: The Last Challenge for Copernicanism?, Serbian Astronomical Journal 178", author = "Milan M. Ćirković", date = "2009", locator = "sections 5 and 6", url = "https://arxiv.org/abs/0907.3432", note = "Read in the open-access version. Reviews the zoo hypothesis of John Ball (1973) and Ward and Brownlee, Rare Earth (2000)." },
+    { title = "The Great Filter: Are We Almost Past It?", author = "Robin Hanson", date = "September 15, 1998", url = "https://mason.gmu.edu/~rhanson/greatfilter.html", note = "Read directly." },
+    { title = "Project Ozma", author = "SETI Institute", url = "https://www.seti.org/research/seti-101/project-ozma/", note = "Read directly, December 2026." },
+    { title = "The Big Ear Wow! Signal: What We Know and Don't Know about It after 20 Years", author = "Jerry R. Ehman", date = "1997", url = "http://www.bigear.org/wow20th.htm", note = "Read directly. By the astronomer who found the signal in the printout." },
+    { title = "Arecibo Wow! I: An Astrophysical Explanation for the Wow! Signal", author = "Abel Méndez, Kevin Ortiz Ceballos and Jorge I. Zuluaga", date = "2024", url = "https://arxiv.org/abs/2408.08513", note = "Known from its published abstract. A preprint." },
+    { title = "The Breakthrough Listen Search for Intelligent Life: Observations of 1327 Nearby Stars over 1.10–3.45 GHz, Astronomical Journal 159", author = "Danny C. Price and others", date = "2020", locator = "86", url = "https://arxiv.org/abs/1906.07750", note = "Known from its published abstract." },
+    { title = "Analysis of the Breakthrough Listen Signal of Interest blc1 with a Technosignature Verification Framework", author = "Sofia Z. Sheikh and others", date = "2021", url = "https://arxiv.org/abs/2111.06350", note = "Known from its published abstract." },
+    { title = "How Much SETI Has Been Done? Finding Needles in the n-Dimensional Cosmic Haystack, Astronomical Journal 156", author = "Jason T. Wright, Shubham Kanodia and Emily Lubar", date = "2018", locator = "260", url = "https://arxiv.org/abs/1809.07252", note = "Known from its published abstract." },
+    { title = "NASA and the Search for Technosignatures: A Report from the NASA Technosignatures Workshop", author = "NASA Technosignatures Workshop Participants", date = "2018", url = "https://arxiv.org/abs/1812.08681", note = "Known from its published abstract." },
+    { title = "The Search for Habitable Planets with Biosignature Gases Framed by a ‘Biosignature Drake Equation’, International Journal of Astrobiology 17", author = "Sara Seager", date = "2017", locator = "pp. 294–302", url = "https://doi.org/10.1017/S1473550417000052", note = "Known from the publisher's abstract." },
+    { id = "the-book-which-tells-the-truth", locator = "5:57; 7:23", note = "French original compared. Dictated text of 1974." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "2:25", note = "French original compared. Dictated Message of 1975." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Probabilistic formula expressing the number of detectable communicative extraterrestrial civilizations in the Milky Way as the product of seven factors"],
-    ["formulated_by", "Frank Drake (1930-2022); November 1, 1961 at the National Radio Astronomy Observatory, Green Bank, West Virginia, for the first SETI conference (the 'Order of the Dolphin' meeting)"],
+    ["type", "Formula for estimating the number of detectable civilizations"],
+    ["author", "Frank Drake, radio astronomer"],
+    ["date", "1961, for a meeting at Green Bank, West Virginia"],
     ["equation", "N = R* × fp × ne × fl × fi × fc × L"],
-    ["parameters", "R* (rate of star formation); fp (fraction of stars with planets); ne (number of habitable planets per planet-bearing star); fl (fraction of habitable planets developing life); fi (fraction with intelligence); fc (fraction with detectable communication); L (lifetime of communicative civilizations)"],
-    ["principal_purpose", "An agenda organizing the questions a SETI program must engage; 'a way of quantifying our ignorance' (Drake) — not primarily a tool for calculation"],
-    ["parameter_constraint_status", "The astronomical terms (R*, fp, ne) are well constrained since the 1995 exoplanet revolution; the biological and civilizational terms (fl, fi, fc, L) remain contested"],
-    ["principal_reformulations", "Sara Seager's biosignature equation (2013); the Frank-Sullivan archaeological reformulation (2016); the Sandberg-Drexler-Ord uncertainty analysis (2018)"],
-    ["principal_framing_question", "The Fermi paradox (1950): if the equation's optimistic values imply a galaxy full of civilizations, why do we observe none?"],
-    ["corpus_position", "The framework treats the equation as sound science but reads the Fermi paradox it generates as already resolved — contact with the Elohim, reported in the Raelian source, establishes N as greater than one rather than leaving it to estimation"],
-    ["distinguished_from", "The broader SETI program (the equation is one part of it); the Fermi paradox (the question the equation's optimistic values raise); the Seager equation (biosignature-focused, 2013); the Frank-Sullivan archaeological equation (past rather than present civilizations, 2016)"],
-    ["status_in_framework", "A contemporary scientific formulation engaged within the framework's broader astrobiology reading; the framework locates its resolution of the Fermi paradox in the reported Elohim contact"],
+    ["partly_measured_terms", "R*, fp, ne"],
+    ["unknown_terms", "fl, fi, fc, L"],
+    ["signals_confirmed", "None as of December 2026"],
 ]
 +++
 
-**The Drake equation** is a formula for estimating the number of communicative
-extraterrestrial civilizations in the Milky Way. The American radio astronomer
-**Frank Drake** (1930-2022) wrote it in 1961 while preparing the agenda for the
-first scientific meeting on the search for extraterrestrial intelligence, held
-that November at the National Radio Astronomy Observatory in Green Bank, West
-Virginia. The gathering is remembered by the nickname its participants gave
-themselves — the "Order of the Dolphin" — and the equation it produced has
-organized the field ever since.
+The **Drake equation** is a formula for estimating how many civilizations in the Milky Way send signals that could be detected from the Earth.
+The American radio astronomer Frank Drake (1930–2022) wrote it in 1961 as the agenda for a small meeting at Green Bank, West Virginia, the first devoted to the search for extraterrestrial intelligence, or SETI.
 
-Drake set out to list everything one would need to know in order to predict how
-hard it would be to detect another civilization by radio. The result multiplies
-seven factors:
+The equation multiplies seven terms, from the rate at which stars are born to the time for which a civilization can be heard.
+Three concern astronomy and have been measured in part.
+The other four concern life, intelligence, technology and survival, for which the Earth is the only known example.
+Published answers therefore run from one civilization, our own, to many millions.{{ <cite id="3" text="[3]" title="Dick, Cosmic Evolution, pp. 31–32" /> }}
+The formula serves above all as a list of what would have to be known.{{ <cite id="2" text="[2]" title="SETI Institute, The Drake Equation" /> }}
+
+## Origin
+
+In 1959 the physicists Giuseppe Cocconi and Philip Morrison proposed searching for signals from other stars by radio.
+Drake had come to the same idea independently and carried out the first search in 1960, as Project Ozma, at the National Radio Astronomy Observatory in Green Bank.{{ <cite id="4" text="[4]" title="Billingham and Garber, in Archaeology, Anthropology, and Interstellar Communication" /> }}
+J. P. T. Pearman of the National Academy of Sciences then encouraged him to call a meeting, which took place there in November 1961.
+Drake wrote the equation while planning it.{{ <cite id="2" text="[2]" title="SETI Institute, The Drake Equation" /> }}
+
+The number of participants is given as ten{{ <cite id="4" text="[4]" title="Garber, A Political History of NASA's SETI Program, p. 25" /> }} or eleven.{{ <cite id="3" text="[3]" title="Dick, Cosmic Evolution, p. 31" /> }}
+A list printed in 1963 by one of them, the astronomer Carl Sagan, has eleven names: Dana Atchley, Melvin Calvin, Cocconi, Drake, Su-Shu Huang, John Lilly, Morrison, Bernard Oliver, Pearman, Sagan and Otto Struve.{{ <cite id="1" text="[1]" title="Sagan, Direct Contact among Galactic Civilizations, p. 486" /> }}
+They later called themselves the Order of the Dolphin, after a discussion of the intelligence of dolphins.{{ <cite id="4" text="[4]" title="Garber, A Political History of NASA's SETI Program" /> }}
+
+## The equation
 
 **N = R\* × f<sub>p</sub> × n<sub>e</sub> × f<sub>l</sub> × f<sub>i</sub> × f<sub>c</sub> × L**
 
-where:
+N is the number of civilizations in the galaxy whose signals could be detected now.
+The first six terms give the number of such civilizations that appear each year, and L turns this rate into a standing number, as births per year times length of life give a population.{{ <cite id="2" text="[2]" title="SETI Institute, The Drake Equation" /> }}
 
-- **R\*** — the rate at which new stars form in the galaxy, in stars per year
-- **f<sub>p</sub>** — the fraction of those stars that have planets
-- **n<sub>e</sub>** — the number of potentially habitable planets per planet-bearing star
-- **f<sub>l</sub>** — the fraction of habitable planets on which life actually arises
-- **f<sub>i</sub>** — the fraction of life-bearing planets on which intelligence evolves
-- **f<sub>c</sub>** — the fraction of intelligent species that develop communication detectable across interstellar distances
-- **L** — the average length of time such a civilization stays detectable
+| Term | Meaning | Sagan, 1963 | Present knowledge |
+|---|---|---|---|
+| R\* | stars formed in the galaxy each year | 10 | about 1.65 solar masses of new stars a year (2015){{ <cite id="6" text="[6]" title="Licquia and Newman, abstract" /> }} |
+| f<sub>p</sub> | fraction of stars with planets | about 1 | close to 1: stars have planets “as a rule, rather than the exception” (2012){{ <cite id="7" text="[7]" title="Cassan and others, abstract" /> }} |
+| n<sub>e</sub> | suitable planets for each star that has planets | 1 | 0.37 to 0.60 rocky planets for each Sun-like star, in a narrowly drawn habitable zone and with wide margins (2021){{ <cite id="8" text="[8]" title="Bryson and others, abstract" /> }} |
+| f<sub>l</sub> | fraction of these on which life appears | about 1 | unknown |
+| f<sub>i</sub> | fraction of these with intelligent life | 0.1 | unknown |
+| f<sub>c</sub> | fraction of these with detectable technology | 0.1 | unknown |
+| L | years for which a civilization can be detected | 10 million | unknown |
 
-Multiplying a rate (stars per year) by a lifetime (years) leaves a pure number:
-N, the count of civilizations currently broadcasting in the galaxy. Each fraction
-in between narrows the field from "all the stars" down to "the ones we could
-actually hear."
+The *habitable zone* is the range of distances from a star at which a planet could have liquid water on its surface.
+A planet inside it need not have water, air or life.{{ <cite id="8" text="[8]" title="Bryson and others, introduction" /> }}
+The two values of R\* are not alike: Sagan's 10 counts stars and is an average over the age of the galaxy, while the modern figure gives the mass of new stars at present.{{ <cite id="1" text="[1]" title="Sagan, Direct Contact among Galactic Civilizations, p. 486" /> }}{{ <cite id="6" text="[6]" title="Licquia and Newman, abstract" /> }}
 
-Drake never meant the equation as a calculator. "The importance of the Drake
-equation is not in the solving," he wrote, "but rather in the contemplation. It
-was written not for purposes of quantification at all, but rather as the agenda"
-for the Green Bank meeting. His most-quoted description is blunter: the equation
-is "a way of quantifying our ignorance." Its value is that it breaks one
-unanswerable question — *are we alone?* — into seven smaller ones, some of which
-have turned out to be answerable.
+### The first estimates
 
-When Drake and his colleagues put numbers to the terms in 1961, they arrived at
-values for N ranging from around a thousand to as high as a hundred million.
-Almost all of that spread came from a single factor, L. No one could agree
-whether a technological civilization lasts a few thousand years or many millions,
-and that one uncertainty moves N by orders of magnitude.
+Sagan's values, which he called “in substantial agreement” with the meeting, give a million civilizations.
+He reported that the answers at Green Bank had run from ten thousand to a billion.{{ <cite id="1" text="[1]" title="Sagan, Direct Contact among Galactic Civilizations, pp. 486–489" /> }}
+Another account puts the lower end below a thousand.{{ <cite id="4" text="[4]" title="Billingham, SETI: The NASA Years" /> }}
+Later lists of the values used in 1961 differ from one another.
+One that is often reprinted has 10 stars a year, 0.5, 2, 1, 0.01, 0.01 and 10,000 years, which multiply to only 10 civilizations.{{ <cite id="4" text="[4]" title="Chick, Biocultural Prerequisites, p. 205" /> }}
+By the account of the SETI Institute, the group guessed that about one new civilization appears each year, so that N is roughly equal to L in years.{{ <cite id="2" text="[2]" title="SETI Institute, The Drake Equation" /> }}
+Drake himself came to favor about 10,000.{{ <cite id="4" text="[4]" title="Garber, A Political History of NASA's SETI Program" /> }}
 
-### The terms today
+Nearly everything thus depended on L.
+Sagan saw two likely outcomes: a civilization destroys itself within a century of learning to communicate, or it learns “to live with itself” and lasts for a hundred million years or more.{{ <cite id="1" text="[1]" title="Sagan, Direct Contact among Galactic Civilizations, pp. 488–489" /> }}
 
-Sixty years of astronomy have split the seven factors into two groups. The three
-astronomical terms are now reasonably well pinned down. The star-formation rate
-R\* is a few solar masses per year, which works out to several stars per year.
-The planet fraction f<sub>p</sub> has climbed close to 1: the 1995 discovery of
-51 Pegasi b by Michel Mayor and Didier Queloz opened the exoplanet era, and
-NASA's Kepler mission then showed that planets are the rule rather than the
-exception, with more than five thousand now confirmed. The number of
-habitable-zone planets per star, n<sub>e</sub>, is harder — estimates cluster
-around a few tenths — and depends heavily on what one is willing to call
-"habitable."
+## Later versions
 
-The four remaining terms — f<sub>l</sub>, f<sub>i</sub>, f<sub>c</sub>, and L —
-are almost as open as they were in 1961. The obstacle here is not a shortage of
-telescopes but a shortage of examples. Earth is the only planet known to have
-produced life, then intelligence, then radio, then a technological civilization
-of measurable duration. From a single instance no fraction can be estimated with
-confidence. This is the methodological limit Jean Sendy named in 1970 (treated in
-[Astrobiology](../astrobiology/) and [Sendy's Conditions of Coherence](../sendys-conditions-of-coherence/)):
-a biology built on one specimen cannot state general laws, and the equation
-inherits that weakness in exactly the terms that matter most.
+**Frank and Sullivan (2016).** The astronomers Adam Frank and Woodruff Sullivan left out L and asked whether another technological species has *ever* existed.
+With the astronomical terms now known, they found that humanity is probably the only one in the history of the observable universe only if the chance for each habitable-zone planet is below about one in 10<sup>24</sup>.
+In the Milky Way alone, another has probably existed at some time if the chance is better than about one in 60 billion.
+The result sets a threshold and does not say on which side of it the true chance lies.{{ <cite id="9" text="[9]" title="Frank and Sullivan, A New Empirical Constraint" /> }}
+
+**Seager (2017).** The astronomer Sara Seager uses a “Biosignature Drake Equation” for a different search, that for planets whose air contains gases made by living things.{{ <cite id="24" text="[24]" title="Seager, abstract" /> }}
+
+**Sandberg, Drexler and Ord (2018).** Three researchers at Oxford objected to putting a single best guess in each place, which hides how little is known.
+When they used the whole range of possible values, which for the origin of life spans many powers of ten, they found a chance of about 52 percent that we are alone in the galaxy and about 38 percent that we are alone in the observable universe, before counting the lack of signals.
+An empty sky is then no great surprise.
+They stress that this does not show that we are alone.{{ <cite id="10" text="[10]" title="Sandberg, Drexler and Ord, Dissolving the Fermi Paradox" /> }}
+
+**Westby and Conselice (2020).** Tom Westby and Christopher Conselice of the University of Nottingham calculated 36 communicating civilizations in the galaxy, with a possible range from 4 to 211.
+The figure rests on strong assumptions: that intelligent life must arise on a suitable planet between 4.5 and 5.5 billion years after it forms, as it did on Earth, that its star is rich in metals, and that signals are sent for 100 years.
+The nearest neighbor would be some 17,000 light-years away, too far for a conversation.{{ <cite id="11" text="[11]" title="Westby and Conselice, Astrobiological Copernican Limits" /> }}
+
+## Criticism
+
+The commonest objection is that the answer reflects the opinions of the person who fills in the terms.
+The historian Steven J. Dick wrote that perhaps never in the history of science had an equation been devised “yielding values differing by eight orders of magnitude”.
+The astronomer Jill Tarter called it “a wonderful way to organize our ignorance”.{{ <cite id="10" text="[10]" title="Tarter and Dick, quoted in Sandberg, Drexler and Ord, section 1.1" /> }}
+The novelist Michael Crichton went further in a lecture of 2003: because the terms can only be guessed, he argued, the search rests on faith and is not science.
+The anthropologist Garry Chick replied that evidence can be brought to bear even on the terms for intelligence and technology, for instance from the evolution of animals and the history of human societies.{{ <cite id="4" text="[4]" title="Chick, Biocultural Prerequisites, pp. 204–206" /> }}
+
+Other objections concern its form.
+It has no element of time, although stars, heavy elements and planets built up over billions of years.{{ <cite id="12" text="[12]" title="Glade, Ballet and Bastien, A Stochastic Process Approach" /> }}
+It also assumes that each civilization arises on its own and stays at its home star, so that settlers on other planets would upset the count.{{ <cite id="5" text="[5]" title="Shostak, The Value of L, p. 402" /> }}
+Sagan noted in 1963 that travelers might carry life to lifeless planets, by accident or on purpose, and that f<sub>l</sub> would then depend on N.{{ <cite id="1" text="[1]" title="Sagan, Direct Contact among Galactic Civilizations, p. 489" /> }}
 
 ## The Fermi paradox
 
-The equation has a shadow. If the optimistic 1961 values were right, the galaxy
-should be crowded — and yet the sky is silent. The physicist **Enrico Fermi**
-(1901-1954) put the tension into a single line over lunch at Los Alamos in the
-summer of 1950, in conversation with Edward Teller, Emil Konopinski, and Herbert
-York: *"Where is everybody?"*
+Large values of N raise the question of why nobody has been seen.
+The physicist Enrico Fermi asked it at a lunch in Los Alamos, probably in the summer of 1950.
+One of those present, Herbert York, remembered him multiplying the chances of Earth-like planets, of life, of humans and of lasting technology, much as Drake would do eleven years later.
+Fermi concluded, in York's account, that “we ought to have been visited long ago and many times over”, and that travel between stars might be impossible or not worth the effort, or civilizations might not last.{{ <cite id="13" text="[13]" title="Jones, Where Is Everybody?" /> }}
+Sagan reckoned in 1963 that, if starships are possible, Earth has been visited many times in its long history, perhaps even “within historical times”.
+He added that ancient texts and images alone may never prove it.{{ <cite id="1" text="[1]" title="Sagan, Direct Contact among Galactic Civilizations, pp. 495–497" /> }}
+The {% <wiki slug="ancient-astronaut-hypothesis"> %}ancient astronaut hypothesis{% </wiki> %} takes up that question.
+The argument that the absence of visitors proves the absence of civilizations came later, from Michael Hart in 1975 and Frank Tipler in 1980.{{ <cite id="14" text="[14]" title="Gray, The Fermi Paradox" /> }}
 
-His reasoning was simple. The galaxy holds hundreds of billions of stars and is
-billions of years older than the Sun. Even slow interstellar travel, far below
-the speed of light, would let a single expanding civilization cross the galaxy in
-a few tens of millions of years — a brief span against galactic time. If
-civilizations are as common as generous Drake values imply, the galaxy should
-have been settled many times over, and we should see the evidence. We do not.
-Michael Hart (1975) and Frank Tipler (1980) later turned the lunchtime remark
-into a formal argument that we are, in fact, alone.
+The replies can be sorted by the terms they change.
+The *Rare Earth* hypothesis of Peter Ward and Donald Brownlee (2000) makes complex life rare.
+The *zoo hypothesis* of John Ball (1973) supposes that others exist and avoid being noticed.{{ <cite id="15" text="[15]" title="Ćirković, Fermi's Paradox" /> }}
+The economist Robin Hanson speaks of a *Great Filter*, some step that almost nothing survives, and asks whether it lies in our past or in our future.{{ <cite id="16" text="[16]" title="Hanson, The Great Filter" /> }}
+The longer history of the debate is told under {% <wiki slug="cosmic-pluralism"> %}cosmic pluralism{% </wiki> %}.
 
-Every proposed answer amounts either to pushing one of the Drake terms downward
-or to explaining why civilizations that do exist stay hidden. The **Rare Earth
-hypothesis** of Peter Ward and Donald Brownlee (2000) argues that complex life
-depends on a long chain of lucky conditions and is therefore rare, collapsing
-f<sub>l</sub> and f<sub>i</sub>. Robin Hanson's **Great Filter** (1996) proposes
-that some barrier eliminates almost every candidate before it becomes visible;
-whether that filter lies behind us — meaning we are unusually lucky survivors —
-or ahead of us — meaning our own destruction is still to come — is a genuinely
-open and sobering question. The **Zoo hypothesis** (John Ball, 1973) holds that
-advanced civilizations exist but deliberately watch without making contact. The
-**Dark Forest** picture, popularized by Liu Cixin's novels, has everyone stay
-silent from fear of predatory neighbors.
+## The searches
 
-A sharper statistical critique arrived in 2018, when Anders Sandberg, Eric
-Drexler, and Toby Ord published "Dissolving the Fermi Paradox." Their point is
-methodological: the usual practice of plugging one best-guess number into each
-term hides the fact that several terms span many orders of magnitude. If you
-carry the *uncertainty* through the multiplication instead of the midpoints, the
-probability distribution for N develops a long tail toward zero. On their
-accounting there is roughly a 53 percent chance humanity is alone in the galaxy
-and about a 38 percent chance alone in the observable universe — and, they argue,
-no paradox at all. Silence is close to what a careful reckoning predicts.
+Project Ozma listened to two nearby stars, Tau Ceti and Epsilon Eridani, from April to July 1960.
+It heard one false alarm, probably caused by aircraft radar.{{ <cite id="17" text="[17]" title="SETI Institute, Project Ozma" /> }}
 
-## The Wheel of Heaven reading
+The best-known candidate is the “Wow!” signal, a strong narrow-band burst of 72 seconds recorded by the Big Ear telescope of Ohio State University on August 15, 1977, and named after a note that Jerry Ehman wrote on the printout.{{ <cite id="18" text="[18]" title="Ehman, The Big Ear Wow! Signal" /> }}
+It has never been found again.
+A study of 2024 proposes that a cloud of cold hydrogen flared up briefly.{{ <cite id="19" text="[19]" title="Méndez and others, abstract" /> }}
 
-The framework treats the Drake equation as sound science and honest bookkeeping.
-What it rejects is the premise buried inside the Fermi paradox — that no contact
-has occurred.
+Breakthrough Listen, a ten-year program announced in 2015, reported no candidates among 1,327 nearby stars in 2020.{{ <cite id="20" text="[20]" title="Price and others, abstract" /> }}
+A signal it recorded in 2019 from the direction of Proxima Centauri proved to be interference from the Earth.{{ <cite id="21" text="[21]" title="Sheikh and others, abstract" /> }}
+Searches now look for *technosignatures*, any detectable trace of technology, and not for radio messages alone.{{ <cite id="23" text="[23]" title="NASA Technosignatures Workshop, abstract" /> }}
+Only a small part of the possible signals has been looked for: a study of 2018 compared the portion searched so far to a large hot tub of water taken from all the oceans.{{ <cite id="22" text="[22]" title="Wright, Kanodia and Lubar, abstract" /> }}
 
-On the framework's reading, contact has occurred. The [Elohim](../elohim/), the
-civilization the Raëlian source identifies behind the Hebrew *elohim*, are an
-advanced human civilization from another world; the account reported by Claude
-Vorilhon (Raël) from 1973 onward (see [Message from the Designers](../message-from-the-designers/))
-describes direct encounter, not inference from ancient ruins. Read that way, N is
-not a quantity to be approached upward from zero. It is already known to be
-greater than one, because Earth has a second civilization on record — its own
-makers. The equation asks how many communicative civilizations the galaxy holds;
-the canon answers that at least one besides ourselves is not a statistical
-expectation but a documented fact.
+## In Wheel of Heaven
 
-This is a claim internal to the canon, and the framework states it plainly while
-marking its status. It is not endorsed by mainstream science, and the corpus does
-not claim the Raëlian material has been independently verified to scientific
-standards. The narrower claim it does make is this: grant the contact, and the
-Fermi paradox dissolves rather than needing a demographic solution. "Where is
-everybody?" presupposes that no one has arrived. Drop the presupposition and the
-question changes from *why the silence* to *why the silence is maintained* — and
-that question has an answer close to the Zoo hypothesis. The Elohim have kept
-their presence deliberately quiet, working through a handful of individuals across
-history rather than through open mass contact, while the exiled [Lucifer](../lucifer/)
-faction — the group that broke with the home world's containment policy and
-remained on Earth in continuing relationship with humanity — stayed close to the
-human population and the home world supervised from a distance. On this reading
-the galaxy is not empty; it is discreet.
+Two passages dictated to Raël touch on the last terms of the equation.
+In the first, {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %} mentions the radio searches: “Certain researchers want to contact us by radio”, but the {% <wiki slug="elohim"> %}Elohim{% </wiki> %} do not answer, so that their planet cannot be located, and they use waves that instruments on Earth cannot perceive ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={57}> %}*The Book Which Tells the Truth* 5:57{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[25]" title="The Book Which Tells the Truth 5:57" /> }}
+On this account a civilization can exist, know of us and still not be counted in N.
 
-The equation keeps its value even so. {% <claim type="inferred" id="woh-claim-0067"> %}Its four unconstrained terms —
-f<sub>l</sub>, f<sub>i</sub>, f<sub>c</sub>, and L — describe the *general*
-galactic population, and about that broader census the framework claims no
-special knowledge.{% </claim> %} The Elohim are one known civilization, not a survey of the
-Milky Way (the corpus reading of the wider field of civilizations is developed in
-[Cosmic Competition](../cosmic-competition/)). The framework resolves Earth's own
-case without pretending to have solved the equation for everyone else's.
+The second concerns L.
+A “natural selection, on the cosmic scale” lets only peoples who have mastered their aggressiveness leave their planetary system, while the others destroy themselves with their own weapons ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={25}> %}*Extraterrestrials Took Me to Their Planet* 2:25{% </libref> %}).
+“Thousands of contacts” (French: *des milliers de contacts*) are said to have confirmed the rule.{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[26]" title="Extraterrestrials Took Me to Their Planet 2:25" /> }}
 
-## Modern reformulations and the critical view
-
-Two reworkings of the equation have reshaped how the question is framed today,
-and a third line of argument sharpens the case against optimism.
-
-**The Seager equation (2013).** The MIT astrophysicist Sara Seager rewrote Drake's
-formula for the exoplanet era, replacing the search for radio signals with the
-search for atmospheric biosignatures. Her version —
-N = N\* × F<sub>Q</sub> × F<sub>HZ</sub> × F<sub>O</sub> × F<sub>L</sub> × F<sub>S</sub> —
-counts, over a sample of observed stars, how many should show the chemical
-fingerprint of life in their atmospheres. It abandons the requirement of
-intelligence altogether: any life that measurably alters an atmosphere qualifies.
-This is the equation that guides the James Webb Space Telescope's biosignature
-program.
-
-**The Frank-Sullivan archaeological equation (2016).** Adam Frank and Woodruff
-Sullivan turned the question backward. Instead of asking how many civilizations
-exist *now*, they asked whether any technological civilization has *ever* existed
-in the observable universe — and so dropped L, the lifetime term, entirely. Using
-the now well-constrained astronomical factors, they calculated the odds below
-which humanity would be the only technological species ever to arise: about one in
-ten thousand billion billion (10<sup>22</sup>). Unless the biological odds are
-worse than that vanishingly small threshold, we were not the first. Whether any of
-the others are still here is a separate question their equation does not touch.
-
-**The critical view.** Stated fairly, the skeptical case is strong. The four
-biological and civilizational terms remain guesses, and multiplying guesses that
-each span orders of magnitude produces a result with no real precision. The
-Sandberg-Drexler-Ord analysis makes this rigorous, and its conclusion is that
-cosmic loneliness is statistically unremarkable rather than paradoxical. The
-framework takes the methodological point seriously: point estimates do mislead,
-and honest uncertainty about the general population is the correct scientific
-posture. Its disagreement is not with the mathematics but with the assumption that
-Earth's own case is still unknown. On the framework's reading the two are working
-at different levels — mainstream analysis estimates a population of civilizations
-from a single example, while the corpus reads a second example as already on the
-record — and both can be right at once.
-
-## See also
-
-- [Astrobiology](../astrobiology/)
-- [Cosmic Pluralism](../cosmic-pluralism/)
-- [Ufology](../ufology/)
-- [Elohim](../elohim/)
-- [Elohim Home Planet](../elohim-home-planet/)
-- [Plurality of Gods](../plurality-of-gods/)
-- [Cosmic Competition](../cosmic-competition/)
-- [Sendy's Conditions of Coherence](../sendys-conditions-of-coherence/)
-- [Ancient Astronaut Hypothesis](../ancient-astronaut-hypothesis/)
-- [Lucifer](../lucifer/)
-- [Comparative Mythology](../comparative-mythology/)
-- [Mass Effect](../mass-effect/)
-- [Fractal Cosmology](../fractal-cosmology/)
-- [Wheel of Heaven](../wheel-of-heaven/)
-- [Jean Sendy](../jean-sendy/)
-- [Raël](../rael/)
-- [Message from the Designers](../message-from-the-designers/)
-- [Council of the Eternals](../council-of-the-eternals/)
-
-## References
-
-### Principal Raëlian and Sendy source
-
-Vorilhon, Claude (Raël). *Message from the Designers*. Tagman Press, 2005.
-
-Sendy, Jean. *L'Ère du Verseau*. Robert Laffont, 1970.
-
-### Foundational Drake Equation sources
-
-Drake, Frank D. "Project Ozma." *Physics Today* 14, no. 4 (1961): 40-46.
-
-Drake, Frank, and Dava Sobel. *Is Anyone Out There?: The Scientific Search for Extraterrestrial Intelligence*. Delacorte Press, 1992.
-
-Cocconi, Giuseppe, and Philip Morrison. "Searching for Interstellar Communications." *Nature* 184, no. 4690 (1959): 844-846.
-
-### Sagan and Shklovsky
-
-Shklovsky, I. S., and Carl Sagan. *Intelligent Life in the Universe*. Holden-Day, 1966.
-
-Sagan, Carl. *The Cosmic Connection: An Extraterrestrial Perspective*. Doubleday, 1973.
-
-Sagan, Carl, ed. *Communication with Extraterrestrial Intelligence (CETI)*. MIT Press, 1973.
-
-Sagan, Carl. *Cosmos*. Random House, 1980.
-
-Sagan, Carl. *Pale Blue Dot: A Vision of the Human Future in Space*. Random House, 1994.
-
-### The Fermi Paradox
-
-Hart, Michael H. "An Explanation for the Absence of Extraterrestrials on Earth." *Quarterly Journal of the Royal Astronomical Society* 16 (1975): 128-135.
-
-Tipler, Frank J. "Extraterrestrial Intelligent Beings Do Not Exist." *Quarterly Journal of the Royal Astronomical Society* 21 (1980): 267-281.
-
-Webb, Stephen. *If the Universe Is Teeming with Aliens... Where Is Everybody?: Seventy-Five Solutions to the Fermi Paradox and the Problem of Extraterrestrial Life*. 2nd edition, Springer, 2015.
-
-Ćirković, Milan M. *The Great Silence: The Science and Philosophy of Fermi's Paradox*. Oxford University Press, 2018.
-
-Cixin, Liu. *The Three-Body Problem*. Tor Books, 2014 (English translation).
-
-Cixin, Liu. *The Dark Forest*. Tor Books, 2015 (English translation).
-
-### Rare Earth and Great Filter
-
-Ward, Peter, and Donald Brownlee. *Rare Earth: Why Complex Life Is Uncommon in the Universe*. Copernicus, 2000.
-
-Hanson, Robin. "The Great Filter — Are We Almost Past It?" 1996. <https://mason.gmu.edu/~rhanson/greatfilter.html>.
-
-### Contemporary reformulations
-
-Seager, Sara. "Exoplanet Habitability." *Science* 340, no. 6132 (2013): 577-581.
-
-Frank, Adam, and W. T. Sullivan III. "A New Empirical Constraint on the Prevalence of Technological Species in the Universe." *Astrobiology* 16, no. 5 (2016): 359-362.
-
-Sandberg, Anders, Eric Drexler, and Toby Ord. "Dissolving the Fermi Paradox." *arXiv preprint arXiv:1806.02404* (2018).
-
-Frank, Adam. *Light of the Stars: Alien Worlds and the Fate of the Earth*. W. W. Norton, 2018.
-
-### Contemporary engagement
-
-Loeb, Avi. *Extraterrestrial: The First Sign of Intelligent Life Beyond Earth*. Houghton Mifflin Harcourt, 2021.
-
-Walker, Sara Imari. *Life as No One Knows It: The Physics of Life's Emergence*. Riverhead Books, 2024.
-
-Ćirković, Milan M. *The Astrobiological Landscape: Philosophical Foundations of the Study of Cosmic Life*. Cambridge University Press, 2012.
-
-### Aestivation Hypothesis
-
-Sandberg, Anders, Stuart Armstrong, and Milan M. Ćirković. "That Is Not Dead Which Can Eternal Lie: The Aestivation Hypothesis for Resolving Fermi's Paradox." *Journal of the British Interplanetary Society* 69 (2017): 406-415.
-
-### Existential risk and civilizational longevity
-
-Bostrom, Nick. "Are We Living in a Computer Simulation?" *Philosophical Quarterly* 53, no. 211 (2003): 243-255.
-
-Ord, Toby. *The Precipice: Existential Risk and the Future of Humanity*. Hachette, 2020.
-
-### Web resources
-
-"Drake equation." *Wikipedia*. <https://en.wikipedia.org/wiki/Drake_equation>.
-
-"Drake equation (astronomy)." *Encyclopædia Britannica*. <https://www.britannica.com/science/Drake-equation>.
-
-"Drake Equation." *SETI Institute*. <https://www.seti.org/drake-equation-index>.
-
-"Fermi paradox." *Wikipedia*. <https://en.wikipedia.org/wiki/Fermi_paradox>.
-
-"Frank Drake." *Wikipedia*. <https://en.wikipedia.org/wiki/Frank_Drake>.
-
-"Order of the Dolphin." *Wikipedia*. <https://en.wikipedia.org/wiki/Order_of_the_Dolphin>.
-
-"Sara Seager." *Wikipedia*. <https://en.wikipedia.org/wiki/Sara_Seager>.
+Wheel of Heaven's timeline reads this as an answer to Fermi's question: the filter stands at the discovery of atomic energy, and whoever arrives from elsewhere has passed it.
+The books speak of “an infinity of worlds inhabited by beings of humanoid type” ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={23}> %}*The Book Which Tells the Truth* 7:23{% </libref> %}) but give no figure for N, and the “thousands” count contacts, not civilizations.
