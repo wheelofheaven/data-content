@@ -203,7 +203,7 @@ Heiser connected the seventy sons of El with the seventy nations of Genesis 10 a
 
 The presiding god differs in power.
 In the Mesopotamian poems the gods propose and object freely under a high god who holds them on a loose rein, and in the Ugaritic Baal Cycle El “exercises minimal control”.
-In the biblical scenes, Parker writes, “there is never any doubt of Yahweh's effective authority over the council”.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[4]" title="Parker, Council" /> }}
+In the scenes of 1 Kings and Job, Parker writes, “there is never any doubt of Yahweh's effective authority over the council”.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[4]" title="Parker, Council" /> }}
 Outside Genesis 6, Deuteronomy 32 and Psalm 82 the divine beings mostly appear as his servants and worshippers.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[4]" title="Parker, Sons of (the) God(s)" /> }}
 
 ## Reception
