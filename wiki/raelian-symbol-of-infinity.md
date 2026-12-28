@@ -1,295 +1,169 @@
 +++
 title = "Raëlian Symbol of Infinity"
 slug = "raelian-symbol-of-infinity"
-description = "The Raëlian Symbol of Infinity is the principal emblem of the Raëlian movement and the Wheel of Heaven framework, presented to Raël by Yahweh at the December 13, 1973 contact at Puy-de-Lassolas, engraved on the alliance craft and on Yahweh's suit. It combines a Star of David (two intertwined triangles) for the spatial dimension of infinity, through the Hermetic 'as above, so below' principle, with a central swastika for the temporal dimension, through the cyclic-eternal principle. The source calls the combined symbol one that contains 'all the wisdom in the world' and treats it as the iconographic correlate of the Infinity framework. In 1990, Raël proposed and the Elohim authorized replacing the central swastika with a galaxy-shaped spiral in Western branches, to ease the Israeli embassy negotiations and to respect the sensitivities of Holocaust victims. The original swastika form continues in Asian branches, where the swastika carries no such Western associations."
+description = "The Raëlian symbol of infinity is the emblem of Raëlism, a Star of David with a swastika at its center: its stated meaning, its history and the protests."
 template = "wiki-page.html"
 toc = true
 
 [extra]
 category = "Symbolism & Motifs"
-editorial_pass = "2026-07"
 entry_type = "concept"
 claim_type = "framework"
 core_claim_ids = ["woh-claim-0043"]
 core_versions = { woh-claim-0043 = "0.1.0" }
-alternative_names = ["the Symbol of Infinity", "the Raëlian emblem", "the Raëlian movement symbol", "the Elohim emblem"]
+editorial_pass = "2026-12"
 timeline = ["aquarius"]
+summary = "The Raëlian symbol of infinity is the emblem of Raëlism, a Star of David with a swastika at its center. Raël says that he saw it on the craft of the Elohim in 1973, and his movement reads the star as infinity in space and the swastika as infinity in time. After Jewish protests the swastika was replaced with a spiral in the West in the early 1990s, and it was restored in 2007."
+alternative_names = ["Raëlian emblem", "Symbol of Infinity"]
 see_also = [
-    { title = "Infinity", path = "wiki/infinity", description = "The broader framework the emblem distills into a single iconographic form." },
-    { title = "Fractal Cosmology", path = "wiki/fractal-cosmology", description = "The as-above-so-below spatial dimension the Star of David component encodes." },
-    { title = "Cosmic Chain", path = "wiki/cosmic-chain", description = "The nested-scales structure the symbol's spatial dimension represents visually." },
-    { title = "Mass Effect", path = "wiki/mass-effect", description = "One of the frameworks the emblem condenses into apprehensible visual form." },
-    { title = "Raëlism", path = "wiki/raelism", description = "The movement whose principal identifier the emblem is, delivered by Yahweh in 1973." },
-    { title = "Embassy", path = "wiki/embassy", description = "The Israeli negotiations that prompted the 1990 swastika-to-spiral modification." },
+    { title = "Star of David", path = "/wiki/star-of-david/", description = "The six-pointed star and its history as a Jewish symbol." },
+    { title = "Swastika", path = "/wiki/swastika/", description = "The other sign in the emblem." },
+    { title = "Raëlism", path = "/wiki/raelism/", description = "The religious movement that uses the emblem." },
+    { title = "Raël", path = "/wiki/rael/", description = "The founder of the movement, who describes the emblem in his books." },
+    { title = "Embassy", path = "/wiki/embassy/", description = "The building the movement asked Israel to allow, one reason for changing the emblem." },
+    { title = "Infinity", path = "/wiki/infinity/", description = "The idea that the emblem is said to express." },
+    { title = "Age of Aquarius", path = "/timeline/age-of-aquarius/", description = "The timeline chapter that covers the movement and its emblem." },
+]
+references = [
+    { id = "the-book-which-tells-the-truth", locator = "3:288; 3:305", note = "3:288 is dictated Message; 3:305 is an editor's note. Quoted from the Wheel of Heaven translation of the French text." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "2:24; 2:34–35", note = "Dictated Messages. Quoted from the Wheel of Heaven translation of the French text." },
+    { id = "intelligent-design-message-from-the-designers", locator = "Author's Postscript, p. 369", note = "Read directly. Raël's own account of the change of the emblem." },
+    { title = "Raëlians, in Encyclopedia of Religion, 2nd edition", author = "Susan J. Palmer", date = "2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/raelians", note = "Read in the online reprint at Encyclopedia.com." },
+    { title = "International Raelian Movement, World Religions and Spirituality Project", author = "Susan J. Palmer", date = "2012", url = "https://wrldrels.org/2016/10/08/international-raelian-movement/", note = "Read directly." },
+    { title = "International Raëlian Movement, in Critical Dictionary of Apocalyptic and Millenarian Movements", author = "Robert Pearson Flaherty", date = "2021", url = "https://www.cdamm.org/articles/international-raelian-movement", note = "Read directly." },
+    { title = "Pertinence théologique de la révélation raëlienne: Analyse historico-critique de la « Nouvelle Bible de l'Humanité », doctoral thesis, University of Neuchâtel", author = "Steve Maridor", date = "2009", locator = "pp. 40, 108, 160, 164", url = "https://libra.unine.ch/bitstreams/4f828fc9-90d5-4250-b93f-c04dfa6a9f7a/download", note = "Read directly, in French. Describes the drawings of the emblem in the first editions." },
+    { title = "The Tibetan Book of the Dead, Oxford University Press", author = "W. Y. Evans-Wentz (ed.), Kazi Dawa-Samdup (trans.)", date = "1927", locator = "front cover; Emblems, p. xxiii", url = "https://archive.org/details/the-tibetan-book-of-the-dead_202401", note = "Cover and text read in the scan at the Internet Archive." },
+    { title = "Sex, Space and Swastikas, Jewish Journal (Jewish Telegraphic Agency)", author = "Steve North", date = "2003", locator = "January 2, 2003", url = "https://jewishjournal.com/judaism/up_front/7232/", note = "Read directly." },
+    { title = "The Official Raelian Symbol gets its swastika back, Raelianews", author = "International Raëlian Movement", date = "2007", locator = "January 18, 2007", url = "https://raelianews.org/news.php?item.206.3", note = "Read directly. The movement's own notice." },
+    { title = "Raelians revive swastika/Star of David symbol, Canadian Jewish News", author = "David Lazarus", date = "2007", locator = "February 7, 2007", url = "https://wwrn.org/articles/24156/", note = "Read in the reprint at World-wide Religious News." },
+    { id = "ra-lism-an-unconventional-religious-pathway-into-transhumanism-ilahiyat-studies-", locator = "pp. 40–42", note = "Read directly in the open-access version." },
+    { title = "Meet The Alien Acolytes Who Want To Bring Back The Swastika, Talking Points Memo", author = "Hunter Walker", date = "2013", locator = "July 24, 2013", url = "https://talkingpointsmemo.com/dc/meet-the-alien-acolytes-who-want-to-bring-back-the-swastika", note = "Read directly. Quotes the movement and the Anti-Defamation League." },
+    { title = "Religious group defends swastika banner, CBS News", author = "Sara Dover", date = "2012", locator = "June 26, 2012", url = "https://www.cbsnews.com/news/religious-group-defends-swastika-banner/", note = "Read directly." },
+    { title = "No Take Backs, Moment", author = "Steven Philp", date = "2011", locator = "July 11, 2011", url = "https://momentmag.com/no-take-backs/", note = "Read directly." },
+    { title = "Mothership Zion, Ynetnews", author = "Liran Friedmann", date = "2026", locator = "May 2, 2026", url = "https://www.ynetnews.com/magazine/article/rktzey7rbx", note = "Read directly." },
+    { title = "Did Ye's Tweet Contain the Symbol of a UFO-Based Religious Movement?, Snopes", author = "Alex Kasprak", date = "2022", locator = "December 2, 2022", url = "https://www.snopes.com/fact-check/ye-raelian-symbol/", note = "Read directly." },
+    { title = "Magen David, in Encyclopaedia Judaica, 2nd edition", author = "Gershom Scholem", date = "2007", url = "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/magen-david", note = "Read in the online reprint at Encyclopedia.com. The article was written for the edition of 1971–1972." },
+    { title = "The Seal of The Theosophical Society (pamphlet)", author = "Theosophical Society, Pasadena", url = "https://theosophy-nw.org/theosnw/theos/ts-seal.htm", note = "Read directly." },
+    { title = "Transcendental Magic: Its Doctrine and Ritual, trans. Arthur Edward Waite", author = "Éliphas Lévi", date = "1896", locator = "pp. 34, 44", url = "https://archive.org/details/transcendentalma00leviuoft", note = "Read directly. Translation of Dogme et rituel de la haute magie (1854–1856)." },
+    { id = "the-secret-doctrine-vol-ii-the-swastika-as-the-continual-motion-and-revolution-o", locator = "vol. II, p. 99", note = "Read directly in the online edition of the Theosophical University Press." },
+    { id = "sendy-ere-du-verseau", locator = "chapter 22", note = "Read directly, in French." },
+    { title = "Svastika: Bliss Whorl Confusion, Himalayan Art Resources", author = "Jeff Watt", date = "2013", url = "https://www.himalayanart.org/search/set.cfm?setID=3275", note = "Read directly." },
+    { title = "Tibetan Book of the Dead, in Macmillan Encyclopedia of Death and Dying", date = "2003", url = "https://www.encyclopedia.com/social-sciences/encyclopedias-almanacs-transcripts-and-maps/tibetan-book-dead", note = "Read in the online reprint at Encyclopedia.com." },
+    { title = "Das Davidschild: Geschichte eines Symbols, trans. Gerold Necker, Jüdischer Verlag im Suhrkamp", author = "Gershom Scholem", date = "2010", locator = "p. 12", url = "https://res.cloudinary.com/suhrkamp/images/v1742120134/99577/das-davidschild_9783633542444_leseprobe.pdf", note = "Read in the publisher's sample (pp. 7–19), in German. The first Hebrew version appeared in 1948." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Iconographic emblem; principal symbol of the Raëlian movement and the broader Wheel of Heaven framework"],
-    ["basic_form", "Two intertwined equilateral triangles forming a six-pointed star (the Star of David), with a central inscribed symbol representing the cyclic-temporal dimension"],
-    ["original_central_element", "Swastika (the form delivered by Yahweh at the December 13, 1973 contact; remains in use in Asian Raëlian movement branches)"],
-    ["modified_central_element", "Galaxy-shaped spiral (the modification authorized by the Elohim at Raël's 1990 suggestion; in use in Western Raëlian movement branches since 1991)"],
-    ["spatial_dimension", "Star of David (two intertwined triangles representing the Hermetic 'as above, so below' principle; the spatial-fractal-self-similar dimension of infinity)"],
-    ["temporal_dimension", "Swastika or galaxy-spiral (representing cyclic-eternal time; the temporal dimension of infinity)"],
-    ["source_status", "Delivered by Yahweh to Raël at the December 13, 1973 contact at Puy-de-Lassolas; engraved on the alliance craft and on Yahweh's suit; explicitly identified by Yahweh as containing 'all the wisdom in the world'"],
-    ["modification_date", "1990 (modification authorized); November 8, 1991 onward (Western branches in operational use)"],
-    ["modification_rationale", "(1) Facilitating the Israeli embassy negotiations initiated November 8, 1991; (2) respecting the sensitivities of Holocaust victims and the broader post-1945 European-North American complications around the swastika"],
-    ["distinguished_from", "The Star of David alone (with its own Jewish-tradition history); the swastika alone (with a long pre-Nazi religious history); the Infinity framework (which the symbol represents iconographically); the movement's other institutional symbols and emblems"],
-    ["status_in_source_material", "Documented; the principal passages establish both the symbol's form and Yahweh's framing of its meaning"],
-    ["principal_text", "*The Book Which Tells the Truth* (1974), 'Mankind: A Disease of the Universe' chapter and 'Watching Over the Chosen People' content; *Extra-Terrestrials Took Me to Their Planet* (1975), 'Neither God nor Soul' section; the *Message from the Designers* foreword by Anthony Grey treating the post-1990 modification"],
+    ["type", "Religious emblem"],
+    ["used_by", "International Raëlian Movement"],
+    ["form", "Six-pointed star with a swastika at its center"],
+    ["stated_meaning", "Infinity in space (the star) and in time (the swastika)"],
+    ["first_published", "1974, in *The Book Which Tells the Truth*"],
+    ["western_variant", "A spiral in place of the swastika, early 1990s to 2007"],
+    ["original_restored", "January 2007"],
 ]
 +++
 
-The **Raëlian Symbol of Infinity** is the principal emblem of the Raëlian movement and the Wheel of Heaven framework: **two intertwined equilateral triangles forming a six-pointed star** (the Star of David) with a **central inscribed symbol** for the cyclic-temporal dimension. In the original form, delivered by Yahweh to Raël at the December 13, 1973 contact at Puy-de-Lassolas, that center is a **swastika**. A modified Western form, authorized by the Elohim at Raël's 1990 suggestion, replaces it with a **galaxy-shaped spiral** — a change made to ease the Israeli embassy negotiations initiated November 8, 1991 and to respect the sensitivities of Holocaust victims and the post-1945 European–North American complications around the swastika. The original form remains in use in Asian branches, where the swastika appears in nearly all Buddhist temples and carries no such complication.
+The **Raëlian symbol of infinity** is the emblem of {% <wiki slug="raelism"> %}Raëlism{% </wiki> %}, a new religious movement founded in France in the mid-1970s: a six-pointed {% <wiki slug="star-of-david"> %}Star of David{% </wiki> %} with a {% <wiki slug="swastika"> %}swastika{% </wiki> %} at its center.
+The movement's founder, {% <wiki slug="rael"> %}Raël{% </wiki> %} (Claude Vorilhon, born 1946), says that he saw it on the craft of the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}, the human creators of life in his teaching, in December 1973.
+Raëlians read the star as a sign of infinity in space and the swastika as a sign of infinity in time.{{ <cite id="6" text="[6]" title="Flaherty, International Raëlian Movement" /> }}{{ <cite id="13" text="[13]" title="Walker, Alien Acolytes" /> }}
 
-Yahweh assigns each element a meaning. {% <claim type="framework" id="woh-claim-0043"> %}The **Star of David** encodes the **spatial dimension of infinity** through the Hermetic "as above, so below" principle — the same pattern of organization recurring, mirror-fashion, at every scale. The **swastika** (or, in the Western form, the **galaxy-spiral**) encodes the **temporal dimension** through the cyclic-eternal principle, in which the top becomes the bottom and the bottom the top.{% </claim> %} The combined emblem distills the {% <wiki slug="mass-effect"> %}Mass Effect{% </wiki> %}, Fractal Cosmology, and Infinity frameworks into one image, of which Yahweh says it "contains all the wisdom in the world."
+In the West the swastika stands for Nazi Germany and the murder of the Jews of Europe.
+Its place inside the star, which the Nazis forced Jews to wear as a badge, has drawn protest from Jewish organizations and from families of survivors.{{ <cite id="18" text="[18]" title="Scholem, Magen David" /> }}
+For Europe and North America the movement replaced it with a spiral in the early 1990s, and in January 2007 it restored the original form.{{ <cite id="6" text="[6]" title="Flaherty, International Raëlian Movement" /> }}{{ <cite id="9" text="[9]" title="North, Sex, Space and Swastikas" /> }}
 
-The reading is source-grounded: the form and its meanings are stated explicitly across *The Book Which Tells the Truth* (1974) and *Extra-Terrestrials Took Me to Their Planet* (1975), with the 1990 modification documented in the *Message from the Designers* foreword by Anthony Grey. Where the corpus goes beyond the source — treating the emblem as the iconographic correlate of the wider Infinity architecture — it extends the given material rather than departing from it.
+## Name and form
 
-## Etymology and naming
+In Raël's second book (1975) the Elohim call it “our emblem”.{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet 2:35" /> }}
+“Symbol of Infinity” is the name he uses in the postscript to the English edition of 2005.{{ <cite id="intelligent-design-message-from-the-designers" text="[3]" title="Intelligent Design, p. 369" /> }}
 
-The source's principal designation is **Symbol of Infinity**, naming the emblem's function as iconographic representation of the Infinity framework; the fuller **Raëlian Symbol of Infinity** adds the movement's institutional context. In Yahweh's own phrasing the emblem is simply **the emblem** or **the Raëlian emblem**, registering its status as an institutional identifier rather than a bare concept. Because it is delivered by the Elohim rather than invented by the movement, it is also called **the Elohim emblem**; other usages include **the Raëlian movement symbol**, **the IRM symbol** (for the International Raëlian Movement), and **the original Symbol of Infinity** for the pre-1990 swastika form. The corpus uses **Raëlian Symbol of Infinity** as its primary term, the shorter variants where context makes them clearer.
+The emblem consists of two interlocked triangles, one pointing up and one down, with the swastika in the space they share.
+The first edition of *The Book Which Tells the Truth* (1974) printed a rough drawing of it beside a drawing of the craft.{{ <cite id="7" text="[7]" title="Maridor, Pertinence théologique, p. 40" /> }}
+Members wear it as a medallion.
+In the Western variant a swirl took the place of the swastika; the sociologist Susan J. Palmer, author of *Aliens Adored* (2004), the main study of the movement, describes it as a “daisy-shaped swirling galaxy”.{{ <cite id="5" text="[5]" title="Palmer, International Raelian Movement" /> }}
 
-## Scholarly context
+## In the Raëlian books
 
-The emblem's two elements each carry centuries of pre-Raëlian history, well documented in mainstream scholarship.
+Three passages explain the emblem, all of them words that Raël attributes to the Elohim.
+In the first book Yahweh, the leader of the Elohim, says:
 
-### The Star of David in scholarship
+> “The emblem you see engraved on this craft and on my suit represents the truth: it is also the emblem of the Jewish people: the Star of David, which means «As it is above, so it is below», and at its center the «swastika», which means that everything is cyclical, the high becoming low and the low becoming high.
+> The origins and the destiny of the creators and of men are alike and linked.”
+> ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={288}> %}*The Book Which Tells the Truth* 3:288{% </libref> %})
 
-Gershom Scholem's *Magen David: History of a Symbol* (in the *Festschrift for Leo Baeck*, 1953; later folded into his Kabbalistic studies) established the mainstream account. Scholem found that the hexagram has pre-Jewish usage across many traditions and that its identification as *the* Jewish symbol is relatively recent — spreading from seventeenth-century Prague and the Central European Jewish context. The hexagram appears in medieval Jewish settings (synagogue architecture, manuscript illumination, ritual objects) but was not the principal Jewish symbol until the modern period; earlier symbols included the seven-branched menorah of the Temple and the lion of Judah. The Zionist movement's adoption of the hexagram — formalized at Theodor Herzl's First Zionist Congress in 1897 — and the Israeli flag of 1948 fixed the modern association. The name *Magen David* ("Shield of David") comes from medieval kabbalistic and apotropaic traditions tying the hexagram to King David's protection. Joseph Gutmann's *The Jewish Sanctuary* (1983) extended this account, which remains the consensus.
+The second book (1975) takes the two signs separately.
+The swastika “signifies the cycle”, and the cycle is a choice: “between paradise, which a peaceful use of science permits, and the hell of a return to the primitive stage” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={24}> %}*Extraterrestrials Took Me to Their Planet* 2:24{% </libref> %}).
+The star stands for “the infinite of the levels of life”, the teaching that worlds are nested inside one another without end, under the maxim “that which is on high is like that which is below”.
+Together they make an “emblem which contains all the wisdom of the world” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={35}> %}2:35{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet 2:24, 2:35" /> }}
 
-The framework's own claim — that the emblem is the alliance's, preserved cross-culturally — is consistent with the scholarly finding of pre-Jewish usage. Where it extends the scholarship is in reading that cross-cultural presence as a trace of the alliance's operational reach, with Jewish adoption of the Star of David as one instance among many.
+The pair “infinity in space” and “infinity in time” is not in these passages, although the paragraph before the last one speaks of “the infinite which exists in time as in space” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={34}> %}2:34{% </libref> %}).
+It comes from an editor's note at the end of the first book, which also calls the emblem “certainly the most ancient symbol to have appeared on our planet” ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={305}> %}3:305{% </libref> %}), and from Raël himself, who writes in the postscript to the edition of 2005 that the swastika “represents infinity in time”.{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth 3:305" /> }}{{ <cite id="intelligent-design-message-from-the-designers" text="[3]" title="Intelligent Design, p. 369" /> }}
 
-### The swastika in scholarship
+## Parallels and precedents
 
-Thomas Wilson's *The Swastika: The Earliest Known Symbol, and Its Migrations; with Observations on the Migration of Certain Industries in Prehistoric Times* (Smithsonian Institution Annual Report, 1894) remains the foundational study. Wilson documented the swastika as one of the oldest religious symbols on Earth, attested for at least 10,000–12,000 years, distributed across virtually every major tradition, and consistently auspicious, protective, or cosmic-cyclic in meaning; its Sanskrit name *svastika* (सुस्तिक, "well-being," "good fortune," "auspiciousness") is the etymological anchor. Later archaeology confirmed and extended this range: the Mezin culture (Ukraine, c. 10,000 BCE) left one of the earliest examples on a carved mammoth-ivory bracelet; the symbol recurs in Neolithic and Bronze Age Europe (Cucuteni-Trypillian, c. 5,000–3,000 BCE; Vinča, Serbia, c. 5,500–4,500 BCE), the Indus Valley (c. 3,300–1,300 BCE), the ancient Mediterranean (Greek, Etruscan, Roman), East Asian Buddhism (Chinese 卍 *manji*, Japanese, Korean), pre-Columbian South America, and Native America (Navajo, Hopi). Joseph Campbell (*The Hero with a Thousand Faces*, 1949; *The Masks of God*, 1959–1968) and Bernard Sergent (*Genèse de l'Inde*, 1997) place it within comparative mythology and Indo-European studies.
+The Message of 1975 says that the two signs are found together “in ancient writings like the Bardo Thödol or Book of the Dead of Tibet” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={35}> %}2:35{% </libref> %}).
+That text, by tradition composed in the 8th century and found again in the 14th, was published in English by Oxford University Press in 1927, and the cover of the edition bears the figure: a crossed *dorje* (the thunderbolt scepter of Tibetan ritual) whose hub holds a six-pointed star with a swastika inside.{{ <cite id="24" text="[24]" title="Tibetan Book of the Dead" /> }}{{ <cite id="8" text="[8]" title="Evans-Wentz, front cover and p. xxiii" /> }}
+The editor's list of emblems explains the *dorje* and passes over the star, and the translated text describes no such figure.
+Raël's second book printed an image in 1975 with the caption that the symbol is found “sur le livre des Morts du Tibet” (“on the Book of the Dead of Tibet”), which points to such a cover.{{ <cite id="7" text="[7]" title="Maridor, Pertinence théologique, p. 108" /> }}
 
-The symbol's modern rupture came from Europe. Nineteenth-century scholarship — Friedrich Max Müller's Indo-European philology, Ernst Haeckel's cultural anthropology, the Theosophical movement (whose seal carries a swastika) — conflated an "Aryan" linguistic-cultural identity with a racial-political one. The Nazi regime then adopted the tilted, clockwise *Hakenkreuz* as the NSDAP symbol (1920) and the German national flag (1933–1945), one of the most consequential appropriations in modern history. After 1945 several European states legally restrict the symbol's display (with religious and educational exceptions), and reception in the West remains fraught; Mukti Jain Campion's *The Swastika: A Symbol Beyond Redemption?* (BBC, 2014) surveys efforts to separate the pre-Nazi religious symbol from the Nazi one. The Raëlian movement's 1990 modification is one such institutional response. As with the hexagram, the framework's reading is consistent with the scholarly picture of cross-cultural auspicious-cyclic usage and extends it by attributing that breadth to the alliance's operational presence.
+Other claims of an ancient pairing are weaker.
+A carved frieze of the synagogue at Capernaum in Galilee sets a hexagram beside a pentagram and a swastika, as separate ornaments.{{ <cite id="18" text="[18]" title="Scholem, Magen David" /> }}
+Gershom Scholem, the historian of Jewish mysticism who wrote the standard history of the star, remarks that nobody would call the swastika a Jewish symbol on that account.{{ <cite id="25" text="[25]" title="Scholem, Das Davidschild, p. 12" /> }}
+In Tibetan mandalas of the goddess Vajrayoginī, whorls at the corners of a six-pointed star are easily mistaken for swastikas.{{ <cite id="23" text="[23]" title="Himalayan Art Resources, Svastika" /> }}
 
-### The 1990 modification in context
+The meanings given to the two signs have modern precedents, most of them in occult literature.
+The seal of the Theosophical Society, first printed in 1875, unites interlaced triangles with a small swastika placed above them.{{ <cite id="19" text="[19]" title="The Seal of The Theosophical Society" /> }}
+The French occultist Éliphas Lévi (1810–1875) wrote that the six-pointed star expresses “the notion of the infinite and the absolute”, and quoted the maxim “That which is above is like that which is below” as the teaching of Hermes.{{ <cite id="20" text="[20]" title="Lévi, Transcendental Magic, pp. 34, 44" /> }}
+Helena Blavatsky, a founder of the Society, saw in the swastika “the rotation in the cycles of Time of the world's axes” (1888).{{ <cite id="the-secret-doctrine-vol-ii-the-swastika-as-the-continual-motion-and-revolution-o" text="[21]" title="Blavatsky, The Secret Doctrine II, p. 99" /> }}
+In 1970 the French author {% <wiki slug="jean-sendy"> %}Jean Sendy{% </wiki> %} explained the star as two identical triangles, one of the heavens and one of men, a reminder that what is above is like what is below.{{ <cite id="sendy-ere-du-verseau" text="[22]" title="Sendy, L'ère du Verseau, chapter 22" /> }}
+The three Raëlian books name none of these writers.
 
-Raël proposed the modification in 1990, roughly a year before the embassy negotiations formally opened on November 8, 1991 (the Jewish New Year) with a request to Israel's Chief Rabbi for extraterritorial status for the embassy site. It was therefore proactive — an attempt to remove an obstacle in advance — rather than a response to any Israeli demand, and it was made out of respect for the sensitivities of Holocaust victims. The change applied only to Western branches; Asian branches, where the swastika appears in nearly all Buddhist temples within its pre-Nazi meaning, kept the original. It was iconographic, not doctrinal: the cyclic-temporal content carried by the swastika is carried equally by the galaxy-spiral, and the Infinity framework is unchanged. Susan J. Palmer's *Aliens Adored: Raël's UFO Religion* (Rutgers University Press, 2004), the main scholarly treatment, reads the decision as a reasonable institutional accommodation consistent with the movement's stated values on respect for victims of historical violence, rather than as doctrinal compromise or public-relations maneuver.
+## History
 
-### Semiotics and symbol studies
+### Early years
 
-Broader work on religious symbolism supplies the theoretical frame. Mircea Eliade (*Patterns in Comparative Religion*, 1958; *Images and Symbols*, 1952; *The Sacred and the Profane*, 1959) reads religious symbols as *hierophanies*, manifestations of the sacred in ordinary matter. Carl Gustav Jung's *Mandala* archetype (*Mandala Symbolism*; *Aion*, 1951; *Mysterium Coniunctionis*, 1955–1956) is a close structural parallel to the emblem's form. Erwin Panofsky's iconological method (*Studies in Iconology*, 1939; *Meaning in the Visual Arts*, 1955) and the semiotic tradition (Saussure, Peirce, Eco, Greimas) frame how such signs carry meaning. Within this field the emblem is distinctive for three things: it combines two pre-existing symbols precisely, its meaning is attributed explicitly to Yahweh, and it carries a specific institutional history. Methodologically the entry sits within this tradition; it diverges only in its cosmological claim, reading the two symbols' worldwide recurrence as evidence of the alliance's presence rather than of independent invention and diffusion.
+In France in the 1970s the emblem was read as a political sign.
+Palmer reports that, together with Raël's party for government by the intelligent, it “led to fears that the Raëlians were preaching a form of fascism”, and that leaders of the movement were arrested and questioned.{{ <cite id="4" text="[4]" title="Palmer, Raëlians" /> }}
 
-### Sendy, Biglino, and Wallis
+### The spiral
 
-Jean Sendy, Mauro Biglino, and Paul Anthony Wallis engage the emblem only glancingly: Sendy's work on the alliance-mediated Hebrew Bible touches its iconography, Biglino's strict-translation approach stays textual, and Wallis's alliance-mediated history does not treat the symbol at length. The entry therefore rests on the Raëlian source material and corpus development rather than on these authors.
+The sources agree on the main reasons for the change and differ on its date.
+Raël's postscript puts it in 1990: the Elohim “agreed to my suggestion to modify their original Symbol of Infinity when used by Raelian Movement branches in the West”, to help the negotiations for an {% <wiki slug="embassy"> %}embassy{% </wiki> %} in Israel and “out of respect for the sensitivities of the victims who suffered and died under the Nazi swastika”.
+In Asia, he adds, “the original symbol is not a problem”.{{ <cite id="intelligent-design-message-from-the-designers" text="[3]" title="Intelligent Design, p. 369" /> }}
+Palmer gave the same year in 2005 and the year 1992 in a later profile.{{ <cite id="4" text="[4]" title="Palmer, Raëlians" /> }}{{ <cite id="5" text="[5]" title="Palmer, International Raelian Movement" /> }}
+Flaherty also has 1992, a Turkish study of 2024 has 1991, and the movement's own notice of 2007 counts back fifteen years, to 1992.{{ <cite id="6" text="[6]" title="Flaherty, International Raëlian Movement" /> }}{{ <cite id="ra-lism-an-unconventional-religious-pathway-into-transhumanism-ilahiyat-studies-" text="[12]" title="Yeşilyurt and Yeşilyurt, Raëlism, pp. 41–42" /> }}{{ <cite id="10" text="[10]" title="Raelianews, January 18, 2007" /> }}
 
-## In primary sources
+A first-hand account from outside the movement supports 1992.
+The American journalist Steve North writes that he confronted Raël in California early that year: “how dare you use a combined swastika and Star of David as your symbol!”
+Raël asked, “Why does this offend you?”, and explained: “It is an ancient Sanskrit design which means ‘well-being’ and also represents infinity!”
+North replied that he would show it “to my mother and grandmother, who escaped from Nazi Germany”, and to cousins “whose parents and siblings were murdered by people wearing this grotesque symbol. Do you think it will say ‘well-being’ to them?”
+A week or two later he received a press release with the new emblem and a letter in which Raël wrote that he had prayed to the Elohim “for a solution to not make more suffering for old people who were victims of the Nazi Holocaust”.{{ <cite id="9" text="[9]" title="North, Sex, Space and Swastikas" /> }}
 
-The core material is the Yahweh-delivered passages in *The Book Which Tells the Truth* (1974) and *Extra-Terrestrials Took Me to Their Planet* (1975), with the 1990 modification documented later.
+### Restoration
 
-### The principal Yahweh passage in *The Book Which Tells the Truth*
+On January 18, 2007, in answer to a German plan to have the swastika banned in Europe, the movement announced that the original would again be its only official symbol worldwide.
+The removal had been a “courteous gesture” toward Jews, the notice said, and it “didn’t help educate people”.{{ <cite id="10" text="[10]" title="Raelianews, January 18, 2007" /> }}
+Mike Kropveld, director of the Montreal group Info-Secte, called the decision “just another attempt to get media attention”.{{ <cite id="11" text="[11]" title="Lazarus, Canadian Jewish News" /> }}
 
-> *"The emblem you see engraved on this machine and on my suit represents the truth. It is also the emblem of the Jewish people, the Star of David, which means: 'That which is above is like that which is below', and in its center is the swastika, which means that everything is cyclic, the top becoming the bottom, and the bottom in turn becoming the top. The origins and destiny of the creators and human beings are similar and linked."*
+Since about 2010 the movement has held a yearly “Swastika Rehabilitation Day”, with banners flown over beaches near New York and in other cities.{{ <cite id="13" text="[13]" title="Walker, Alien Acolytes" /> }}{{ <cite id="14" text="[14]" title="Dover, CBS News" /> }}
+On December 1, 2022, the rapper Ye posted the emblem on Twitter hours after praising Hitler, and his account was suspended.
+The fact-checking site Snopes confirmed that the image matched the movement's trademarked symbol and found it unclear whether he knew that.{{ <cite id="17" text="[17]" title="Kasprak, Snopes" /> }}
 
-The passage fixes the emblem's form (Star of David with central swastika) and its origin: it is engraved on the alliance craft ("this machine") and Yahweh's suit — the alliance's own emblem, later adopted by the movement as the teaching's vehicle. It assigns the Star of David the Hermetic "as above, so below" (the spatial dimension, developed in [Fractal Cosmology](../fractal-cosmology/)) and the swastika the cyclic principle (the temporal dimension, developed in [Mass Effect](../mass-effect/) and, for the wider cosmic cycle, [Cosmic Chain](../cosmic-chain/)). Its identification of the Star of David as "the emblem of the Jewish people" places Jewish usage as one instance of a symbol the alliance has carried across many traditions. The closing line — "the origins and destiny of the creators and human beings are similar and linked" — reads the emblem as a statement that the Elohim's situation parallels humanity's within a recurring cycle of created-and-creating civilizations.
+## Criticism and replies
 
-### The "Neither God nor Soul" passage in *Extra-Terrestrials Took Me to Their Planet*
+Jewish critics have answered the campaign in different tones.
+Don Pripstein, president of a Jewish community center in New Jersey, said in 2012: “So many people have parents or grandparents who were affected by it. The image is so profound, a detestful thing ... it seems too soon.”{{ <cite id="14" text="[14]" title="Dover, CBS News" /> }}
+Steven Philp wrote in the Jewish magazine *Moment* that “for some symbols—there are no take backs”.{{ <cite id="15" text="[15]" title="Philp, No Take Backs" /> }}
+Abraham Foxman, national director of the Anti-Defamation League, wished in 2013 that Raëlians “would understand why this Nazi symbol is so fraught with pain and so disturbing to many people — especially Jews”, and added that “there is no anti-Semitic intent so far as we know”.{{ <cite id="13" text="[13]" title="Walker, Alien Acolytes" /> }}
+The Israeli journalist Liran Friedmann judged more harshly in 2026, pointing to the movement's use of Jewish symbols and to its statement of 2015, which ended its support for Zionism and urged Jews to leave Israel: “The Raëlian relationship with Judaism is built on appropriation, inversion and hostility.”{{ <cite id="16" text="[16]" title="Friedmann, Mothership Zion" /> }}
 
-> *"With regard to the origin of life on Earth, some people might say: 'Your explanation doesn't change a thing, since you cannot say what there was at the very beginning.' This is a foolish comment, which proves that the person who makes it has no awareness of infinity, which exists in time as well as in space. There is neither a beginning nor an end to matter, since 'nothing is lost, nothing is created, everything is transformed,' as you have already heard it said. Only the form of matter can change according to the wishes of those who have reached a scientific level, which allows them to accomplish this."*
+The movement replies that the sign belongs to Hindus, Buddhists and Jains as well, that it stands in ancient synagogues too, and that shunning it leaves it to the Nazis.{{ <cite id="6" text="[6]" title="Flaherty, International Raëlian Movement" /> }}{{ <cite id="11" text="[11]" title="Lazarus, Canadian Jewish News" /> }}
+“If we keep associating the swastika with something negative, with the horrible regime of Hitler, we basically give credit to him or his regime”, said Thomas Kaenzig, president of its Pro-Swastika Alliance.{{ <cite id="13" text="[13]" title="Walker, Alien Acolytes" /> }}
 
-> *"It is the same for the infinite levels of life. That is what the second part of our emblem represents. The Star of David, which is composed of two intertwined triangles, means 'as above, so below.' With the swastika, which signifies that everything is cyclic, in the middle of a six-pointed star, you have our emblem, which contains all the wisdom in the world. You can also find the two symbols together in ancient writings like the Bardo Thodol or Tibetan Book of the Dead, and in many other writings as well."*
+## In Wheel of Heaven
 
-Here the emblem is framed as the "second part" of the teaching and as an iconographic distillation of the whole. Yahweh's claim that it "contains all the wisdom in the world" is unusually strong for the corpus, marking the symbol as load-bearing within the framework. The cross-reference to the Bardo Thodol (the Tibetan Book of the Dead), and the phrase "many other writings," present that text as one instance of a wider cross-cultural preservation of the two symbols together — treated below under Comparative observations.
-
-### The 1990 modification documentation
-
-> *"Already, in 1990, as a sign of their special feelings towards the people of Israel, the Elohim agreed to my suggestion to modify their original Symbol of Infinity when used by Raelian Movement branches in the West. The central swastika, which means 'well-being' in Sanskrit and also represents infinity in time, was replaced with a galaxy-shaped swirl. This change was made in an effort to help the negotiations for building the embassy of the Elohim in Israel and also out of respect for the sensitivities of the victims who suffered and died under the Nazi swastika during the Second World War. In Asia, where the swastika can be found in most Buddhist temples and where it represents infinity in time, the original symbol is not a problem."*
-
-The account is procedural — Raël proposed the change, the Elohim authorized it, and the movement applied it in the West — and it records both rationales (the embassy negotiations and respect for Holocaust victims), the swastika's Sanskrit sense of "well-being," and the preservation of the original form in Asia.
-
-### The atheist-religion framing
-
-The source ties the emblem to Raëlism itself — "an atheist one — that of infinity as represented by their symbol":
-
-> *"We are now today's human beings using tomorrow's technology, with yesterday's religions and yesterday's thinking. Thanks to the Elohim, we will be able to reach new spiritual levels by embracing their own religion - an atheist one - that of infinity as represented by their symbol. The Guides of the Raelian Movement will become the priests of this new religion, allowing human beings to feel in harmony with the infinitely small and the infinitely large, allowing them to realize that we are stardust and energies forever."*
-
-The symbol is thus the iconographic sign of the whole religion of infinity, with the movement's Guides cast as its priests. The wider treatment lives in the [Raëlism](../raelism/) entry.
-
-## The concept's content
-
-### Form
-
-The outer figure is the Star of David: two equilateral triangles, one pointing up and one down, superimposed into a six-pointed hexagram, producing six points and a twelve-segment hexagonal outline. At its center sits the cyclic-temporal element. In the original form (1973 onward, still used in Asian branches) this is a swastika, oriented in the Asian-Buddhist rather than the Nazi manner — the two are distinguished by orientation, the angle of the arms, and visual style. In the Western form (1990 onward) it is a stylized multi-armed spiral galaxy.
-
-### Star of David: the spatial dimension
-
-The two triangles encode the "as above, so below" principle. The upward triangle stands for the macrocosmic scales (planetary, stellar, galactic, intergalactic, and beyond), the downward one for the microcosmic (cellular, molecular, atomic, subatomic, and beyond); their intertwining asserts that the same organizing patterns recur at every scale. The principle is the Hermetic one preserved in the *Tabula Smaragdina* (Emerald Tablet): *"Quod est inferius est sicut quod est superius, et quod est superius est sicut quod est inferius, ad perpetranda miracula rei unius"* ("That which is below is like that which is above, and that which is above is like that which is below, to accomplish the miracles of one thing"), later developed across the Renaissance Hermetic and Western esoteric traditions. This is the emblem's contribution to [Fractal Cosmology](../fractal-cosmology/): the spatial, self-similar dimension in iconographic form.
-
-### Swastika: the temporal dimension
-
-The swastika's four arms turning about a center encode cyclic time — the top becoming the bottom, and the bottom the top. Its Sanskrit sense of "well-being" fits this cosmic-cyclic reading, in which successive cycles renew the opportunity for civilizational development; Raël glosses it in the 1990 context as "infinity in time." This is the emblem's link to [Cosmic Chain](../cosmic-chain/): the recurring cycle of created-and-creating civilizations, distilled to a single figure.
-
-### Galaxy-spiral: the Western form
-
-The galaxy-spiral carries the same cyclic-temporal meaning by a different image: the rotation of spiral arms about a galactic center over cosmological time. It also doubles as a reminder of scale — the galaxy as one tier of the fractal hierarchy, echoing the rotational patterns found in atomic orbitals and planetary orbits, and presumably at larger scales too. Doctrinally it is equivalent to the swastika; only the picture changes.
-
-### The combined emblem
-
-Together, the spatial Star of David and the temporal center give the Infinity framework's two principal dimensions in one image; the third, hierarchical dimension is implied by "as above, so below" but not drawn separately. Yahweh's "all the wisdom in the world" marks this compression as unusually complete. In practice the emblem serves as the movement's principal identifier, across publications, ceremonial contexts, and public-facing materials.
-
-### The two forms in practice
-
-The original swastika form remains in use in the Asian branches (Japan, South Korea, Taiwan, and others), where the swastika's Buddhist context raises no difficulty; the galaxy-spiral form is used in the Western branches (European, North American, Latin American, and African), where the post-1945 associations do. Both are recognized within the movement as legitimate renderings of the same meaning — the difference is pragmatic, not doctrinal.
-
-## The emblem across the corpus
-
-The emblem is the iconographic correlate of several framework entries, each developed in its own place: [Infinity](../infinity/) supplies the cosmology it distills; [Fractal Cosmology](../fractal-cosmology/) the spatial "as above, so below" content of the Star of David; [Mass Effect](../mass-effect/) the temporal scaling and [Cosmic Chain](../cosmic-chain/) the cyclic-eternal cycle carried by the swastika; [Raëlism](../raelism/) the movement whose principal identifier it is; and [Embassy](../embassy/), where it is to be displayed. It also stands as the visual sign of the cosmological content across the precessional ages.
-
-## Distinctions
-
-**From the Star of David alone.** The hexagram has its own Jewish history, as the principal Jewish symbol since roughly the seventeenth to nineteenth centuries; here it is one component, carrying the spatial dimension.
-
-**From the swastika alone.** The swastika has deep pre-Raëlian religious use across many cultures; here it is one component, its central placement marking the temporal dimension.
-
-**From the Infinity framework.** Infinity is the cosmological content; the emblem is its iconographic correlate, not the framework itself.
-
-**From the movement's other symbols.** The movement also uses the Order of Angels emblem, national-branch emblems, and various ceremonial symbols; the Symbol of Infinity is the principal one, the rest subsidiary.
-
-## Comparative observations
-
-The emblem's two elements have wide cross-cultural parallels.
-
-### Hindu tradition
-
-The swastika appears on Indus Valley artifacts (c. 3,300–1,300 BCE), before the Vedic period, giving it Indian roots that predate the Indo-Aryan migrations. Vedic and later tradition treats it as a principal auspicious sign — its Sanskrit name from *sv-* (good, well), *asti* (to be), and the *-ka* suffix, "well-being" — in temple architecture, household markings, Diwali, and weddings. Hinduism distinguishes the right-facing *svastika* (clockwise; day, the male principle, Vishnu) from the left-facing *sauwastika* (counterclockwise; night, the female principle, Kali). Both remain in wide use.
-
-### Buddhist tradition
-
-The swastika is among the marks on the Buddha's footprint (*Buddhapada*), set at the heel or center, and it appears in nearly all Buddhist temples, standing for auspiciousness and the eternal cycles of existence. The Chinese form 卍 (*manji*) functions as both symbol and written character, carrying senses of "ten thousand years," "infinity," and "eternity"; Japanese Buddhism uses both the right- and left-facing forms, with meanings varying by denomination.
-
-### Jain tradition
-
-The swastika is one of the eight auspicious symbols (*ashtamangala*), alongside the *Shrivatsa*, *Nandavarta*, *Vardhmanaka*, *Bhadrasana*, *Kalasha*, *Minayugma*, and *Darpana*. It represents the seventh Tirthankara, Suparshva, and its four arms stand for the four states of existence in Jain cosmology: heavenly beings (*deva*), humans (*manushya*), animals (*tiryancha*), and hell-beings (*naraka*).
-
-### Ancient Mediterranean and Mesopotamia
-
-The swastika recurs across the ancient Mediterranean and Near East: on Cucuteni-Trypillian pottery and ritual objects (c. 5,000–3,000 BCE), prominently on Greek geometric-period pottery and architecture, in Etruscan and Roman religious and decorative work, and across Mesopotamian traditions.
-
-### Native American traditions
-
-The Navajo used the swastika as a sacred sign in the "whirling logs" healing tradition, and the Hopi within their own cosmology, among other Indigenous nations. Many abandoned it after the Nazi appropriation — the Navajo Nation issued a 1940 declaration discontinuing its use.
-
-### Hexagram parallels
-
-The hexagram itself recurs widely. As *Solomon's Seal* it served Jewish, Christian, and Islamic protective magic through the medieval period. The Hindu *Shatkona* (षट्कोण) reads its two interlocked triangles as the union of male (upward, Shiva) and female (downward, Shakti) — a close parallel to "as above, so below" in a different key — and the Hermetic-alchemical hexagram reads them as the union of fire (upward) and water (downward). Christian and Islamic architecture and iconography use the hexagram as well.
-
-### The Bardo Thodol
-
-The source's one explicit cross-reference is to the Bardo Thodol, the Tibetan Book of the Dead — "Liberation Through Hearing in the Intermediate State," composed in the eighth century by Padmasambhava and Yeshe Tsogyal. Its mandalas integrate both swastika and hexagram, which is why the source names it; the added "many other writings" makes it one case of a wider preservation.
-
-### The Hermetic image
-
-The "as above, so below" of the *Tabula Smaragdina*, transmitted in Latin and Arabic through the medieval period, was given visual form in the Renaissance Hermetic tradition (Ficino, Pico della Mirandola, Dee, Bruno) and in alchemical illustration, often through hexagram- and mandala-based figures — the pictorial lineage in which the emblem's Star of David sits.
-
-### The convergence
-
-The corpus reads the worldwide recurrence of these two figures as meaningful rather than accidental. The mainstream account — independent invention within each tradition plus cultural diffusion — it regards as insufficient to explain both the breadth of the pattern and its consistency: the hexagram tied to cosmic correspondence, the swastika to cyclic cosmos, and the two integrated in traditions as far apart as the Bardo Thodol and Hindu iconography. Its reading is that this shared inheritance preserves a common memory of the alliance's presence across cultures, each preserving the content in its own idiom — Hindu, Buddhist, Jain, Hermetic, Mesopotamian, Mediterranean, and Native American alike. The source itself names several of these: the Bardo Thodol, the Sanskrit etymology, the Buddhist temples, and the Jewish Star of David.
-
-The corpus does not discard the mainstream picture wholesale. Diffusion plainly occurred, and the traditions show both common structure and local elaboration. What the framework adds is the underlying situation that would explain the common structure — one that mainstream scholarship, lacking the cosmological premise, has had to assign to independent development and diffusion alone.
-
-## See also
-
-- [Infinity](../infinity/)
-- [Fractal Cosmology](../fractal-cosmology/)
-- [Mass Effect](../mass-effect/)
-- [Cosmic Chain](../cosmic-chain/)
-- [Cosmic Competition](../cosmic-competition/)
-- [Doubled Signature](../doubled-signature/)
-- [Four Levels](../four-levels/)
-- [Elohim](../elohim/)
-- [Yahweh](../yahweh/)
-- [The Alliance](../the-alliance/)
-- [Raël](../rael/)
-- [Raëlism](../raelism/)
-- [Council of the Eternals](../council-of-the-eternals/)
-- [Tree of Life](../tree-of-life/)
-- [Embassy](../embassy/)
-- [Star of David](../star-of-david/)
-- [Swastika](../swastika/)
-
-## References
-
-Vorilhon, Claude (Raël). *The Book Which Tells the Truth* (1974); collected in *Message from the Designers*. The "Watching Over the Chosen People" content includes the principal initial passage establishing the symbol's specific form and semantic content.
-
-Vorilhon, Claude (Raël). *Extra-Terrestrials Took Me to Their Planet* (1975); collected in *Message from the Designers*. The "Neither God nor Soul" section includes the principal subsequent passage establishing the "all the wisdom in the world" framing and the Bardo Thodol cross-reference.
-
-Vorilhon, Claude (Raël). *Message from the Designers*. Tagman Press, 2005. The foreword by Anthony Grey includes the principal documentation of the 1990 modification.
-
-Sendy, Jean. *Ces dieux qui firent le ciel et la terre*. Robert Laffont, 1969.
-
-Sendy, Jean. *L'ère du Verseau*. Robert Laffont, 1970.
-
-Biglino, Mauro, and Giorgio Cattaneo. *The Naked Bible: The Truth About the Most Famous Book in History*. Uno, 2022.
-
-Wallis, Paul Anthony. *The Eden Conspiracy*. 6th Books, 2024.
-
-Scholem, Gershom. "Magen David: History of a Symbol." In *Festschrift for Leo Baeck*, 1953. Subsequently expanded in Scholem, *The Messianic Idea in Judaism and Other Essays on Jewish Spirituality*. Schocken, 1971.
-
-Scholem, Gershom. *Major Trends in Jewish Mysticism*. Schocken, 1941.
-
-Scholem, Gershom. *Kabbalah*. Quadrangle, 1974.
-
-Gutmann, Joseph. *The Jewish Sanctuary*. Brill, 1983.
-
-Wilson, Thomas. *The Swastika: The Earliest Known Symbol, and Its Migrations; with Observations on the Migration of Certain Industries in Prehistoric Times*. Smithsonian Institution Annual Report, 1894.
-
-Sergent, Bernard. *Genèse de l'Inde*. Payot, 1997.
-
-Quinn, Malcolm. *The Swastika: Constructing the Symbol*. Routledge, 1994.
-
-Heller, Steven. *The Swastika: Symbol Beyond Redemption?*. Allworth Press, 2000.
-
-Campion, Mukti Jain. *The Swastika: A Symbol Beyond Redemption?*. BBC, 2014.
-
-Campbell, Joseph. *The Hero with a Thousand Faces*. Pantheon, 1949.
-
-Campbell, Joseph. *The Masks of God*. 4 vols. Viking, 1959-1968.
-
-Eliade, Mircea. *Patterns in Comparative Religion*. Sheed & Ward, 1958.
-
-Eliade, Mircea. *The Sacred and the Profane*. Harcourt, Brace and World, 1959.
-
-Eliade, Mircea. *Images and Symbols*. Sheed & Ward, 1952.
-
-Jung, Carl Gustav. *Mandala Symbolism*. Princeton University Press, 1973.
-
-Jung, Carl Gustav. *Aion: Researches into the Phenomenology of the Self*. Princeton University Press, 1959.
-
-Jung, Carl Gustav. *Mysterium Coniunctionis*. Princeton University Press, 1970.
-
-Panofsky, Erwin. *Studies in Iconology*. Oxford University Press, 1939.
-
-Panofsky, Erwin. *Meaning in the Visual Arts*. Doubleday, 1955.
-
-Palmer, Susan J. *Aliens Adored: Raël's UFO Religion*. Rutgers University Press, 2004.
-
-Doniger, Wendy. *Hindu Myths: A Sourcebook*. Penguin Classics, 1975.
-
-Doniger, Wendy. *The Hindus: An Alternative History*. Penguin Press, 2009.
-
-Williams, Paul. *Mahāyāna Buddhism: The Doctrinal Foundations*. Routledge, 2nd ed., 2008.
-
-Buswell, Robert E., Jr., and Donald S. Lopez Jr. *The Princeton Dictionary of Buddhism*. Princeton University Press, 2014.
-
-Dundas, Paul. *The Jains*. Routledge, 2nd ed., 2002.
-
-Padmasambhava and Karma Lingpa. *The Tibetan Book of the Dead: The Great Liberation by Hearing in the Intermediate States*. Trans. Gyurme Dorje. Penguin, 2005.
-
-Faivre, Antoine. *The Eternal Hermes*. Phanes Press, 1995.
-
-Yates, Frances A. *Giordano Bruno and the Hermetic Tradition*. University of Chicago Press, 1964.
-
-International Raëlian Movement. <https://www.rael.org>
-
-"Magen David." *Encyclopaedia Britannica*. <https://www.britannica.com/topic/Magen-David>
-
-"Swastika." *Encyclopaedia Britannica*. <https://www.britannica.com/topic/swastika>
-
-"Star of David." *Wikipedia*. <https://en.wikipedia.org/wiki/Star_of_David>
-
-"Swastika." *Wikipedia*. <https://en.wikipedia.org/wiki/Swastika>
+{% <claim type="framework" id="woh-claim-0043"> %}Wheel of Heaven reads the emblem as a sign of infinity: the star for space, in which the levels of life succeed one another without end, and the swastika for time, which moves in cycles.{% </claim> %}
+The reading rests on the dictated passages of the first two books ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={288}> %}*The Book Which Tells the Truth* 3:288{% </libref> %}; {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={34}> %}*Extraterrestrials Took Me to Their Planet* 2:34–35{% </libref> %}).
+The swastika carries a cyclic meaning in Asia to this day: at the center of the Buddhist wheel it symbolizes {% <wiki slug="samsara"> %}saṃsāra{% </wiki> %}, “ceaseless change”.{{ <cite id="8" text="[8]" title="Evans-Wentz, p. xxiii" /> }}{{ <cite id="intelligent-design-message-from-the-designers" text="[3]" title="Intelligent Design, p. 369" /> }}
+In the West it stands for the murder of the Jews of Europe, and a request to the State of Israel under this emblem was unlikely to be heard: it is one of the obstacles that the embassy has met.
+The first book also draws a wider meaning from the sign: “The origins and the destiny of the creators and of men are alike and linked” ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={288}> %}3:288{% </libref> %}).
