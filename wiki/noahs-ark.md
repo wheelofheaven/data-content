@@ -1,366 +1,220 @@
 +++
 title = "Noah's Ark"
 slug = "noahs-ark"
-description = "Noah's Ark (Hebrew תֵּבָה, *tevah*, a sealed vessel or chest rather than a boat) is the craft in which Noah, his family, and a remnant of Earth's life are preserved through the flood of Genesis 6–9. In the Wheel of Heaven framework it is read not as a wooden ship but as a shielded craft built under the direction of the exiled Lucifer faction of creators to carry a small human crew and the genetic material of the biosphere through the Age of Gemini flood cataclysm (c. 6,690 BCE in the corpus chronology). Drawing on Vorilhon's *The Book Which Tells the Truth* (1974), the framework reads the tevah's pitch (kopher) as radiation shielding, its being 'lifted up above the earth' (Genesis 7:17) as ascent into orbit, the 150 days as the interval of fallout decay, and its cargo as single living cells of each species rather than physical animal pairs."
+description = "Noah's Ark is the vessel of Genesis 6–8 that carries Noah, his family and the animals through the Flood: its build, older parallels, landing place and searches."
 template = "wiki-page.html"
 toc = true
 
 [extra]
 same_as = ["https://www.wikidata.org/wiki/Q126553", "https://en.wikipedia.org/wiki/Noah%27s_Ark", "https://www.britannica.com/topic/Noahs-Ark-biblical-story"]
 category = "Events & Narratives"
-claim_type = "framework"
+entry_type = "event"
+claim_type = "direct"
 core_claim_ids = ["woh-claim-0010"]
 core_versions = { woh-claim-0010 = "0.2.0" }
-editorial_pass = "2026-07"
-entry_type = "event"
-alternative_names = ["Noah's Ark", "the ark of Noah", "תֵּבַת נֹחַ (Hebrew tevat Noaḥ)", "the tevah", "سَفِينَةُ نُوحٍ (Arabic safīnat Nūḥ)"]
-timeline = ["age-of-gemini", "age-of-cancer"]
+editorial_pass = "2026-12"
+timeline = ["gemini", "cancer"]
+summary = "Noah's Ark is the vessel in which Noah, his family and the animals survive the Flood in Genesis. The text describes a closed, three-level box of wood and pitch, 300 cubits long, and older Mesopotamian flood stories describe round and cube-shaped boats of the same kind. Its landing place was sought on several mountains from antiquity on, and no claimed remains have been confirmed."
+alternative_names = ["Tevat Noach (Hebrew תֵּבַת נֹחַ)", "Kibōtos (Greek κιβωτός)", "Safīnat Nūḥ (Arabic سفينة نوح)"]
+keywords = ["Noah's Ark", "tevah", "gopher wood", "Ark Tablet", "Mount Ararat", "Mount Judi", "Durupınar"]
 see_also = [
-    { title = "Noah", path = "wiki/noah", description = "The Eden-lineage human who coordinated the ark-preservation operation." },
-    { title = "Great Flood", path = "wiki/great-flood", description = "The Age of Gemini cataclysm the ark was built against." },
-    { title = "Lucifer", path = "wiki/lucifer", description = "The exiled-creator faction under whose direction the ark was built." },
-    { title = "Noahic Covenant", path = "wiki/noahic-covenant", description = "The post-flood agreement formalizing the preservation the ark accomplished." },
-    { title = "Ark of the Covenant", path = "wiki/ark-of-the-covenant", description = "The later aron chest the English word 'ark' conflates with the tevah." },
-    { title = "Raël", path = "wiki/rael", description = "Recipient of the source account reading the ark as a shielded preservation craft." }
+    { title = "Noah", path = "/wiki/noah/", description = "The patriarch who builds the ark, and his story in later tradition." },
+    { title = "Great Flood", path = "/wiki/great-flood/", description = "The deluge of Genesis 6–9 and the flood stories related to it." },
+    { title = "Noahic Covenant", path = "/wiki/noahic-covenant/", description = "The promise and the commands given after the Flood, with the bow as its sign." },
+    { title = "Atra-ḫasīs", path = "/wiki/atrahasis/", description = "The Babylonian poem of the creation of humankind and the flood, and its hero." },
+    { title = "Epic of Gilgamesh", path = "/wiki/epic-of-gilgamesh/", description = "The Babylonian poem whose eleventh tablet describes the boat of Uta-napishti." },
+    { title = "Ark of the Covenant", path = "/wiki/ark-of-the-covenant/", description = "The sacred chest of Israel, a different object with a different Hebrew name." },
+    { title = "Age of Gemini", path = "/timeline/age-of-gemini/", description = "The world age that the Wheel of Heaven timeline opens with the Flood." },
+]
+references = [
+    { id = "genesis", locator = "Genesis 6:14–8:19", note = "Quoted from the Wheel of Heaven translation of the Hebrew." },
+    { id = "skinner-genesis-icc", locator = "pp. 160–166", note = "Read directly. The notes on the building of the ark and on the mountains of Ararat." },
+    { id = "heidel-gilgamesh-ot", locator = "pp. 233–237; 250–251", note = "Read directly in an online transcription. The comparison of the Hebrew and Babylonian vessels and landing places." },
+    { title = "Hebrew tebah: A Kompositions- und Redaktionsgeschichte, Journal for Semitics 23/2", author = "Joshua Joel Spoelstra", date = "2014", locator = "pp. 484–499", url = "https://unisapressjournals.co.za/index.php/JSEM/article/download/3502/1894/15889", note = "Read directly. Surveys the proposals on the origin of the word, including Chayim Cohen's of 1972." },
+    { title = "The Flood Myth as Paradigm, in Art and Immortality in the Ancient Near East", author = "Mehmet-Ali Ataç", date = "2018", url = "https://doi.org/10.1017/9781316651186.004", note = "Read directly at Cambridge Core. Quotes the Ark Tablet in Irving Finkel's translation and reports Steven W. Holloway's comparison of ark and temple." },
+    { title = "The Mesopotamian Origin of the Biblical Flood Story, TheTorah.com", author = "John Day", date = "2020", url = "https://www.thetorah.com/article/the-mesopotamian-origin-of-the-biblical-flood-story", note = "Read directly. Cites Irving Finkel, The Ark before Noah (2014), for the Ark Tablet." },
+    { title = "Noah's Ark: Was it really round?, The Christian Science Monitor", author = "Associated Press", date = "2014", url = "https://www.csmonitor.com/Science/2014/0125/Noah-s-Ark-Was-it-really-round", note = "Read directly. Interview with Irving Finkel at the presentation of the Ark Tablet." },
+    { title = "Epic of Gilgamesh, Tablet XI", url = "/library/gilgamesh-woh/", locator = "lines 24–96; 142", note = "Wheel of Heaven translation from the Nineveh tablets, which prints the hero's name as Utnapishtim." },
+    { title = "Berossus, Babyloniaca (fragments)", url = "/library/berossus-woh/", locator = "Polyhistor 37–47", note = "Wheel of Heaven translation of the Greek and Armenian witnesses." },
+    { title = "Shatapatha Brahmana 1.8.1, and Vendidad 2", url = "/library/shatapatha-flood-woh/", locator = "Shatapatha Brahmana 1.8.1.4–6; Vendidad 2:25–30", note = "Wheel of Heaven translations of the Sanskrit and the Avestan." },
+    { title = "Library 1.7.2", author = "Pseudo-Apollodorus, translated by James George Frazer", date = "1921", note = "Read directly in an online copy of the Loeb edition." },
+    { id = "book-of-jubilees", locator = "Jubilees 5:28", note = "Quoted from the Wheel of Heaven translation of a 15th-century Ge'ez manuscript." },
+    { title = "Antiquities of the Jews 1.3.5–6", author = "Flavius Josephus, translated by William Whiston", date = "1737", url = "https://www.gutenberg.org/ebooks/2848", note = "Read directly." },
+    { id = "the-qur-an", locator = "11:37–44; 54:13–15", note = "Sura 11 is quoted from the Wheel of Heaven translation of an early manuscript; sura 54 is a plain rendering of the Arabic." },
+    { title = "History of the Armenians 3.10", author = "P'awstos Buzand (Faustus of Byzantium), translated by Robert Bedrosian", date = "1985", url = "https://www.attalus.org/armenian/pb2.htm", note = "Read directly. An Armenian history of the 5th century CE." },
+    { title = "Ağrı Dağı (the so-called Ararat), Livius.org", author = "Jona Lendering", date = "2014", url = "https://www.livius.org/ap-ark/ararat/ararat.html", note = "Read directly. The history of the name Ararat." },
+    { title = "The Case for Ağrı Dağı/Masis as Biblical Mt. Ararat, Journal of the Adventist Theological Society 32/1", author = "Randall W. Younker", date = "2021", url = "https://digitalcommons.andrews.edu/jats/vol32/iss1/1", note = "Known from its published abstract." },
+    { title = "Journey to Ararat", author = "Friedrich Parrot, translated by W. D. Cooley", date = "1846", locator = "p. 162", url = "https://archive.org/details/journeytoararat00parr", note = "Read directly in a scan of the New York edition." },
+    { title = "Index to Creationist Claims, CH504.1 and CH504.2", author = "The TalkOrigins Archive", date = "2003", url = "https://talkorigins.org/indexcc/CH/CH504_2.html", note = "Read directly. Collects the laboratory dates from Lloyd R. Bailey, Noah: The Person and the Story in History and Tradition (1989)." },
+    { title = "Bogus 'Noah's Ark' from Turkey Exposed as a Common Geologic Structure, Journal of Geoscience Education 44", author = "Lorence G. Collins and David F. Fasold", date = "1996", url = "https://www.csun.edu/~vcgeo005/Nr1Bogus2.pdf", note = "Read directly in the author's copy, which has a later postscript." },
+    { title = "Ark of Noah, The Jewish Encyclopedia, volume 2", author = "J. Frederic McCurdy, Louis Ginzberg and Duncan B. Macdonald", date = "1902", url = "https://www.jewishencyclopedia.com/articles/1780-ark-of-noah", note = "Read directly. Used for the midrash and for later Muslim writers." },
+    { title = "Babylonian Talmud, Sanhedrin 108b (Soncino edition)", author = "Translated by H. Freedman", date = "1935", url = "http://www.halakhah.com/sanhedrin/sanhedrin_108.html", note = "Read directly." },
+    { title = "Against Celsus 4.41", author = "Origen, translated by Frederick Crombie", date = "1885", url = "https://www.newadvent.org/fathers/04164.htm", note = "Read directly." },
+    { id = "city-of-god", locator = "15.26–27", note = "Read directly in Marcus Dods's translation at New Advent." },
+    { title = "The Ark, in The Garden, the Ark, the Tower, the Temple (exhibition catalog, no. 36)", author = "Museum of the History of Science, Oxford", date = "1998", url = "https://www.mhs.ox.ac.uk/gatt/catalog5caf.html?num=36", note = "Read directly. On the ark of John Wilkins and its debt to Johannes Buteo; the year of Buteo's treatise is from John S. Wilkins in The Conversation, 2013." },
+    { title = "The Schooner Wyoming, The Engines of Our Ingenuity 2492", author = "John H. Lienhard", url = "https://engines.egr.uh.edu/episode/2492", note = "Read directly." },
+    { title = "Noah's Ark: Longitudinal Strength Based on Trusses, Proceedings of the Seventh International Conference on Creationism", author = "John Woodmorappe", date = "2013", url = "https://cedarville.tind.io/record/21091/files/2013_ICC_Woodmorappe.pdf", note = "The abstract and introduction, read directly. A young-earth creationist study." },
+    { title = "Kentucky Gets an Ark-Shaped Second Creation 'Museum', National Center for Science Education", author = "Dan Phelps", date = "2016", url = "https://ncse.ngo/kentucky-gets-ark-shaped-second-creation-museum", note = "Read directly. A critical review by a geologist." },
+    { id = "the-book-which-tells-the-truth", locator = "2:58–64", note = "The first dictated Message, on the ark." },
+    { id = "lets-welcome-the-extraterrestrials", locator = "1:45–48", note = "Raël's own answer to a question about wood found on Mount Ararat." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Biblical vessel; read in the framework as a shielded craft built under the exiled Lucifer faction's direction to preserve life through the Age of Gemini flood"],
-    ["hebrew_term", "תֵּבָה (tevah, 'sealed vessel, chest'); the same rare word used for the basket of the infant Moses (Exodus 2:3), distinct from the ordinary word for ship (oniyyah) and from the aron of the Ark of the Covenant"],
-    ["biblical_location", "Genesis 6:14–9:18 (principal narrative); later references at Matthew 24:38; Luke 17:27; Hebrews 11:7; 1 Peter 3:20; 2 Peter 2:5"],
-    ["biblical_dating", "Age of Gemini in the corpus chronology (c. 6,690 BCE); traditional Genesis chronologies place it c. 2,300–3,000 BCE in Ussher and Septuagint frames"],
-    ["principal_source", "*The Book Which Tells the Truth* (Vorilhon, 1974), 'The Flood' section; consolidated in *Message from the Designers* (2005)"],
-    ["specifications", "Gopher wood sealed with pitch (kopher) within and without; 300 × 50 × 30 cubits; a single window and a single door; three decks (Genesis 6:14–16)"],
-    ["ark_reading", "A sealed, shielded craft 'lifted up above the earth' (Genesis 7:17); pitch read as shielding, the 150 days (Genesis 7:24) as the fallout-decay interval, the cargo as genetic samples rather than animal pairs"],
-    ["mesopotamian_counterparts", "The reed-and-bitumen vessel of Atra-ḫasīs and Utnapishtim (Gilgamesh XI); the vessel of Ziusudra (Sumerian Eridu Genesis)"],
-    ["distinguished_from", "The mainstream wooden-boat reading; the Ark of the Covenant (Hebrew aron); young-earth literal-global-flood readings; ancient-astronaut alternative readings (Sitchin, von Däniken)"],
+    ["type", "Vessel of the biblical flood story"],
+    ["hebrew_term", "תֵּבָה (*tevah*), 'chest, box'"],
+    ["main_source", "Genesis 6:14–8:19"],
+    ["dimensions", "300 × 50 × 30 cubits, about 137 × 23 × 14 m"],
+    ["materials", "Gopher wood, coated with pitch inside and out"],
+    ["layout", "Three levels, compartments, a door in the side"],
+    ["landing_place", "'The mountains of Ararat' (Genesis 8:4)"],
+    ["counterparts", "The boats of Atra-ḫasīs, Uta-napishti and Xisouthros"],
 ]
 +++
 
-**Noah's Ark** (Hebrew תֵּבָה, *tevah*, a "sealed vessel" or "chest") is the
-craft in which [Noah](../noah/), his family, and a remnant of Earth's living
-creatures are carried through the flood of [Genesis](../genesis/) 6–9. In the
-Wheel of Heaven framework it is read not as a wooden boat but as a shielded
-craft — built under the direction of the exiled [Lucifer](../lucifer/) faction
-of creators — that preserved a small human crew and the genetic material of the
-biosphere through the [Great Flood](../great-flood/), read as a deliberate
-strike ordered against the antediluvian [Eden](../eden/) civilisation in the
-[Age of Gemini](../../timeline/age-of-gemini/) (c. 6,690 BCE in the corpus's
-reckoning). {% <claim type="framework" id="woh-claim-0010"> %}On this reading the ark is not a feat of carpentry but the
-instrument of a technical rescue: its pitch is shielding, its "lifting up above
-the earth" is ascent into orbit, and its cargo is not breeding pairs of animals
-but single living cells from which the living world could be regrown.{% </claim> %}
-
-## The Genesis account
-
-The ark instruction opens at Genesis 6:14, where Noah is told to build a *tevah*
-of gopher wood. The text is unusually specific about the vessel, and its details
-anchor every later reading:
-
-- **Materials and sealing.** The ark is made of "gopher wood" (*atzei-gofer*, a
-  term that appears nowhere else in the Hebrew Bible) and coated "within and
-  without with pitch" — Hebrew *kofer* (כֹּפֶר), bitumen. The verb used for the
-  coating, *kafar*, is the same root later used for ritual "covering" or
-  atonement.
-- **Dimensions.** Three hundred cubits long, fifty wide, thirty high (Genesis
-  6:15) — a long, low box rather than a ship's hull. The length of the cubit in
-  view is itself uncertain, so the vessel's absolute scale is not fixed by the
-  text.
-- **Structure.** A single window (*tzohar*), a single door set in the side, and
-  three decks — "lower, second, and third stories" (Genesis 6:16).
-- **The cargo.** Noah's household and representatives of the animals: "two of
-  every kind" in one strand of the narrative (Genesis 6:19–20), "seven pairs" of
-  clean animals in another (Genesis 7:2–3).
-- **The flood and the release of birds.** The waters come and the vessel is
-  "lifted up above the earth" (Genesis 7:17); the flood prevails 150 days
-  (Genesis 7:24). As the waters recede Noah sends out first a raven, then a dove,
-  to test the land; the dove returns with an olive leaf, and on its third
-  sending does not return (Genesis 8:6–12).
-- **Landing and covenant.** The ark comes to rest "on the mountains of Ararat"
-  (Genesis 8:4); Noah, his family, and the animals disembark, and the account
-  closes with the sacrifice, the [Noahic covenant](../noahic-covenant/), and the
-  rainbow set as its sign (Genesis 9).
-
-## The *tevah*: a sealed vessel, not a boat
-
-Hebrew has an ordinary word for a ship — *oniyyah* (אֳנִיָּה) — and it is used
-across the Hebrew Bible for seagoing craft. It does not appear in Genesis 6–9.
-The word the flood narrative uses instead, *tevah* (תֵּבָה), occurs in only one
-other place in the entire Hebrew Bible: the basket of bulrushes, sealed with
-pitch, in which the infant Moses is set afloat on the Nile (Exodus 2:3). In both
-cases the object is a sealed container that carries a precious cargo safely
-through water it cannot navigate — not a vessel steered, but a vessel closed and
-entrusted to the current.
-
-The English word "ark" obscures this. It descends from Latin *arca* ("chest,
-box"), which the Vulgate used to render two different Hebrew words: *tevah*
-(Noah's vessel and Moses's basket) and *aron* (אֲרוֹן), the chest that is the
-[Ark of the Covenant](../ark-of-the-covenant/) and, elsewhere, Joseph's coffin.
-The Septuagint had already blurred the two under Greek *kibōtos*. So the shared
-English name links objects the Hebrew keeps firmly apart: a sealed vessel of
-preservation and a sacred container of a much later age. The Wheel of Heaven
-reading leans on exactly the Hebrew distinction the translations lost — a
-*tevah* is a sealed chest, and the only question is what it was sealed against.
-
-## The Wheel of Heaven reading
-
-The framework takes the Genesis account as a compressed, partly misremembered
-record of a real event, following the articulation in *The Book Which Tells the
-Truth*, and reads its details operationally.
-
-**The flood as a Council strike.** On the canon's reading the flood was not
-weather but a deliberate military action: the home-world
-[Council of the Eternals](../council-of-the-eternals/) resolved to destroy the
-antediluvian civilisation that had grown up on Earth under the continuing
-tutelage of the exiled creators. The full treatment lives in the
-[Great Flood](../great-flood/) entry; what matters for the ark is that the
-destruction was foreseen, and that the vessel was a countermeasure against it
-rather than a response to rain.
-
-**The ark as a shielded craft.** Read against such a strike, the ark's peculiar
-specifications resolve into shielding and sealing. The pitch (*kopher*) that
-coats it "within and without" is read as radiation shielding rather than
-ordinary waterproofing, and its being "lifted up above the earth" (Genesis 7:17)
-is taken more literally than the tradition allows. The Hebrew there — *vatarom
-me-al ha-aretz* — uses the directional compound *me-al*, "up from over," which
-Raël's account presses: the ark was raised *above* the earth, not floated *on*
-the water. The source takes the three decks as the stages of a "three-stage rocket"
-(TBWTT 2:62), and the single
-sealed door and small window the fittings of a closed hull.
-
-**The 150 days as a fallout-decay orbit.** The interval for which "the waters
-prevailed" (Genesis 7:24) is read as the period the vessel spent aloft while the
-surface became survivable again — the time required for the most intense fallout
-to decay. The source describes the creators, at the end of it, "monitoring the
-level of radioactivity and dispersing it scientifically" before the occupants
-emerged, and reads the raven and the dove as reconnaissance: instruments for
-testing whether the surface had recovered, the returning olive leaf the signal
-that it had.
-
-**The cargo as genetic samples.** The framework's sharpest departure from the
-wooden-boat picture concerns the cargo. Where the surface text has breeding
-pairs of every animal, the canon reads a genetic archive. The source states it
-directly:
-
-> *"When the exiled creators were informed of the project they asked Noah to
-> build a spaceship, which would orbit the Earth during the cataclysm containing
-> a pair of each species that was to be preserved. This was true figuratively
-> speaking, but in reality — and your scientific knowledge will very soon enable
-> you to understand this — a single living cell of each species, male and
-> female, is all that is required to recreate a whole being."*
-
-On this reading "a pair, male and female" is not two adult animals but the two
-chromosomal complements needed to regrow a species — a requirement of
-reproduction, not of cargo space. The claim was speculative when it was written
-in 1974; the cloning of Dolly the sheep from a single adult cell in 1996, and
-the cell- and seed-banking of endangered species at facilities like the San
-Diego Zoo's Frozen Zoo and the Svalbard Global Seed Vault, are read by the
-framework as the same principle demonstrated at small scale. A vessel carrying
-cells rather than herds is also, the framework notes, adequate to a task a
-wooden boat full of breeding pairs could not plausibly meet.
-
-**Built under the exiled creators' direction.** The construction is read as a
-joint operation between Noah and the exiled [Lucifer](../lucifer/) faction — the
-creators who had sided with their creation and remained on Earth, and whose
-intervention preserved the human line through the catastrophe. This corrects a
-common confusion: it was Lucifer's faction, not [Satan](../satan/)'s, that
-mounted the rescue. Satan led the home-world faction that pressed for humanity's
-destruction and would have had no reason to preserve it. Noah, in turn, is read
-not as a uniquely righteous man saved for his virtue but as the human
-coordinator of the effort — the New Testament epithet "preacher of
-righteousness" (2 Peter 2:5) read as pointing to an actual task, the warning of
-a population that a strike was coming. The source says that the exiles
-had been forewarned and that the task was "colossal" but "completed in time"
-(TBWTT 2:58); it does not say whether the Council knew of the work. The framework
-reads the building of the ark as an act of preservation, which the later
-[Noahic covenant](../noahic-covenant/) would formalise into a standing
-arrangement between the exiled creators and the people they had saved.
-
-## Mesopotamian and other parallels
-
-The ark belongs to the most widely attested vessel-motif in the ancient world.
-The Mesopotamian flood accounts, older than Genesis and closely parallel to it,
-each turn on a sealed vessel built at a god's warning: the reed-and-bitumen
-craft that **Atra-ḫasīs** (Akkadian) and **Utnapishtim** (in Tablet XI of the
-*Epic of Gilgamesh*) build at the instruction of the god Enki/Ea, and the
-earlier vessel of the Sumerian **Ziusudra** in the *Eridu Genesis*. The
-parallels run deep — a warned survivor, a pitched vessel, the release of birds
-to test the waters, a sacrifice on emergence — and mainstream scholarship
-regards the literary relationship between the Mesopotamian and Hebrew accounts
-as beyond serious dispute. The Greek tradition preserves a cognate object in the
-*larnax* — the "chest" in which Deucalion and Pyrrha ride out their flood — a
-term as distinct from the Greek word for "ship" as *tevah* is from *oniyyah*.
-
-Where the mainstream reads borrowing, the framework reads shared descent: the
-recurrence of the same sealed-vessel pattern across the closest traditions is
-treated as several cultures preserving the memory of one event, refracted
-through many retellings — the [Doubled Signature](../doubled-signature/)
-principle applied to the ark. This is offered as interpretation, not as a claim
-that every flood-vessel story descends from one source; it holds only that the
-tightest cluster of parallels is better explained by common memory than by
-coincidence.
-
-## Ark-ology and critical perspectives
-
-The literal ark has been searched for since antiquity, and intensively in the
-modern era. Expeditions to Mount Ararat across the twentieth century, the
-boat-shaped Durupınar formation south of the mountain promoted by Ron Wyatt, and
-the full-scale timber replica at the Ark Encounter theme park in Kentucky (2016)
-all rest on the wooden-boat reading and the assumption that the vessel's remains
-might survive. No claimed find has withstood dating or authentication; the wood
-recovered near Ararat has repeatedly dated far too late. The framework reads such
-debris, where genuine, as material carried and stranded by the cataclysm rather
-than as the ark itself, and — since the ark it describes was neither wooden nor
-left on a mountainside — does not expect a hull to be found.
-
-Mainstream biblical scholarship reads the ark narrative as myth rather than
-record. The meticulous specifications of Genesis 6:14–16 are assigned to the
-Priestly (P) source, whose interest is theological and liturgical rather than
-architectural, and the account as a whole is read as a theologically shaped
-reworking of the inherited Mesopotamian flood tradition (Westermann; Wenham;
-Sarna; Speiser). The framework does not dispute that the text is composite or
-that it depends on older material; it reads the seams and the borrowings as the
-marks of a memory transmitted through more than one channel, and parts company
-with both the mainstream and the young-earth literalists (Whitcomb and Morris)
-on what the memory is a memory *of*. Earlier interventionist writers — Sitchin,
-von Däniken, and the philological work of Biglino — also read the ark as a craft
-rather than a boat; the framework shares that premise but grounds its reading in
-the Raëlian canon rather than in Sitchin's Sumerian reconstruction.
+**Noah's Ark** (Hebrew תֵּבָה, *tevah*) is the vessel in which {% <wiki slug="noah"> %}Noah{% </wiki> %}, his family and the animals survive the {% <wiki slug="great-flood"> %}Great Flood{% </wiki> %} in the book of {% <wiki slug="genesis"> %}Genesis{% </wiki> %}.
+Genesis 6:14–16 describes a closed box of wood and pitch, three hundred cubits long, with three levels, compartments and a door in its side.
+The text mentions no mast, rudder or crew.
 
-## See also
+The ark has close relatives in older Mesopotamian flood stories, whose heroes also build a pitched vessel at a god's warning.
+Most historians and biblical scholars therefore treat it as part of a shared literary tradition and not as the record of one ship.
 
-- [Noah](../noah/)
-- [Great Flood](../great-flood/)
-- [Lucifer](../lucifer/)
-- [Satan](../satan/)
-- [Noahic Covenant](../noahic-covenant/)
-- [Antediluvian](../antediluvian/)
-- [Eden](../eden/)
-- [Theomachy](../theomachy/)
-- [Babel](../babel/)
-- [Council of the Eternals](../council-of-the-eternals/)
-- [Elohim](../elohim/)
-- [Yahweh](../yahweh/)
-- [Ark of the Covenant](../ark-of-the-covenant/)
-- [Genesis](../genesis/)
-- [Hebrew Bible](../hebrew-bible/)
-- [Doubled Signature](../doubled-signature/)
-- [Age of Gemini](../../timeline/age-of-gemini/)
-- [Age of Cancer](../../timeline/age-of-cancer/)
-- [Message from the Designers](../message-from-the-designers/)
-- [Raël](../rael/)
+Genesis lets the ark come to rest “on the mountains of Ararat”, a region and not a single peak.
+Ancient writers reported its remains in Armenia and Kurdistan, and modern expeditions have looked for it on the volcano now called Mount Ararat.
+None of the finds put forward so far has been confirmed.
 
-## References
+## The word
 
-### Principal Raëlian source
+The Hebrew *tevah* occurs in the Bible for two objects only: Noah's vessel and the basket in which the infant {% <wiki slug="moses"> %}Moses{% </wiki> %} is laid among the reeds, which is also daubed with pitch ({% <libref book="exodus" chapter={2} verse={3}> %}Exodus 2:3{% </libref> %}).
+Hebrew has ordinary words for a ship, such as *oniyyah*, and the story does not use them.{{ <cite id="4" text="[4]" title="Spoelstra, pp. 484–487" /> }}
 
-Vorilhon, Claude (Raël). *Le Livre qui dit la vérité*. 1974. The principal source articulation in "The Truth" chapter, "The Flood" section.
+Most scholars derive the word from an Egyptian term for a chest or coffin.
+John Skinner, in his Genesis commentary of 1910, and Alexander Heidel, an Assyriologist at the University of Chicago, both took this view.{{ <cite id="skinner-genesis-icc" text="[2]" title="Skinner, pp. 160–161" /> }}{{ <cite id="heidel-gilgamesh-ot" text="[3]" title="Heidel, pp. 233–237" /> }}
+Heinrich Zimmern proposed in 1915 a Babylonian word used of a kind of boat.
+Chayim Cohen accepted neither in 1972, since the Egyptian word is never used of boats.{{ <cite id="4" text="[4]" title="Spoelstra, pp. 484–487" /> }}
 
-Vorilhon, Claude (Raël). *Les Extra-Terrestres m'ont emmené sur leur planète*. 1975.
+The Greek Bible has *kibōtos*, “chest”, and the Latin Bible *arca*, the source of the English word.
+Both also serve for the {% <wiki slug="ark-of-the-covenant"> %}Ark of the Covenant{% </wiki> %}, which in Hebrew has another name, *aron*.{{ <cite id="skinner-genesis-icc" text="[2]" title="Skinner, pp. 160–161" /> }}
 
-Vorilhon, Claude (Raël). *Accueillir les Extra-Terrestres*. 1979.
+## The ark in Genesis
 
-Vorilhon, Claude (Raël). *Message from the Designers*. Tagman Press, 2005. The consolidated English-language edition; contains the principal FAQ engagement with Mount Ararat wooden-boat claims.
+> “Make for yourself an ark of gopher wood.
+> Make the ark with compartments, and coat it inside and out with pitch.
+> This is how you shall make it: the length of the ark three hundred cubits, its breadth fifty cubits, and its height thirty cubits.”
+> ({% <libref book="genesis-woh" chapter={6} verse={14}> %}Genesis 6:14–15{% </libref> %}){{ <cite id="genesis" text="[1]" title="Genesis 6:14–8:19" /> }}
 
-### Hebrew Bible and New Testament primary text
+At eighteen inches to the cubit this gives about 137 by 23 by 14 meters.{{ <cite id="heidel-gilgamesh-ot" text="[3]" title="Heidel, p. 236" /> }}
+Several of the building terms are rare.
+“Gopher” is found nowhere else in the Bible; most guesses point to a resinous wood such as cypress or pine.
+The word for pitch, *kofer*, has this sense only here, and matches the Akkadian *kupru* of the Babylonian flood story, where native Hebrew would have *ḥemar*.
+Some scholars read the word for compartments, *qinnim* (literally “nests”), as *qanim*, “reeds”, a material of the Mesopotamian boats.{{ <cite id="6" text="[6]" title="Day, on Genesis 6:14" /> }}
+The *tsohar* of 6:16 is either an opening for light or a roof, and Skinner calls the details of the verse “very confused and mostly obscure”.{{ <cite id="skinner-genesis-icc" text="[2]" title="Skinner, pp. 160–161" /> }}
+The same verse asks for “lower, second, and third decks”; the Hebrew has the three adjectives without a noun.
 
-The Hebrew Bible. Genesis 6:14-9:18 (principal narrative). Various translations and editions.
+Two of every living thing go aboard in {% <libref book="genesis-woh" chapter={6} verse={19}> %}6:19{% </libref> %}, but seven pairs of the clean animals in {% <libref book="genesis-woh" chapter={7} verse={2}> %}7:2{% </libref> %}.
+Eight people enter: Noah, his wife, his three sons and their wives (7:13).
+{% <wiki slug="yahweh"> %}YHWH{% </wiki> %} closes the door behind him, and the rising water “lifted up the ark, and it rose above the land” ({% <libref book="genesis-woh" chapter={7} verse={17}> %}7:16–17{% </libref> %}).
+After the landing Noah opens a window to send out a raven and a dove, and takes off the covering to look at the ground (8:6–13).
 
-The New Testament. Matthew 24:38; Luke 17:27; Hebrews 11:7; 1 Peter 3:20; 2 Peter 2:5. Various translations and editions.
+Critical scholars divide these chapters between two strands.
+The measurements and the three levels belong to the Priestly source, usually dated to the sixth or fifth century BCE, and the seven pairs, the window and the birds to the other strand, whose date is disputed.{{ <cite id="skinner-genesis-icc" text="[2]" title="Skinner, pp. 147–166" /> }}
+Joshua Spoelstra of Stellenbosch University points out that the Priestly writing has both Noah's ark and the Ark of the Covenant built to a plan given by God, and argues that Noah's vessel was at first also called *aron* there.{{ <cite id="4" text="[4]" title="Spoelstra, pp. 484–499" /> }}
 
-### Mesopotamian flood-vessel sources
+## Mesopotamian vessels
 
-Lambert, W. G., and A. R. Millard. *Atra-Ḫasīs: The Babylonian Story of the Flood*. Oxford University Press, 1969.
+The oldest detailed description of such a boat is on a small clay tablet of the Old Babylonian period (early second millennium BCE), published in 2014 by Irving Finkel of the British Museum and known as the Ark Tablet.
+Its place of discovery is unknown.{{ <cite id="6" text="[6]" title="Day, note 15" /> }}
+A god tells {% <wiki slug="atrahasis"> %}Atra-ḫasīs{% </wiki> %}:
 
-George, Andrew. *The Babylonian Gilgamesh Epic: Introduction, Critical Edition and Cuneiform Texts*. 2 vols. Oxford University Press, 2003.
+> “Draw out the boat that you will make
+> On a circular plan;
+> Let her length and breadth be equal,
+> Let her floor area be one field, let her sides be one nindan high.”{{ <cite id="5" text="[5]" title="Ataç, quoting Finkel's translation" /> }}
 
-Dalley, Stephanie. *Myths from Mesopotamia: Creation, the Flood, Gilgamesh, and Others*. Oxford University Press, 1989; revised 2000.
+One field is about 3,600 square meters, and one *nindan* about six meters.
+Finkel understands a giant coracle, the round basket boat long used on the rivers of Iraq, made of rope and wooden ribs and coated with bitumen.{{ <cite id="7" text="[7]" title="Associated Press, 2014" /> }}
+He also reads in it that the animals entered “two by two”.{{ <cite id="6" text="[6]" title="Day, quoting Ark Tablet 51–52" /> }}
+The art historian Mehmet-Ali Ataç doubts that the line must mean a round hull, and takes the figures as an ideal design.{{ <cite id="5" text="[5]" title="Ataç, 'The Flood Myth as Paradigm'" /> }}
 
-Tigay, Jeffrey H. *The Evolution of the Gilgamesh Epic*. University of Pennsylvania Press, 1982.
+In {% <libref book="gilgamesh-woh"> %}Tablet XI{% </libref> %} of the *Epic of Gilgamesh*, known from tablets of the seventh century BCE, Uta-napishti's boat has the same floor area, but its walls rise ten *nindan*, about sixty meters, so that it is as high as it is wide.
+It is decked six times and divided into seven levels and nine parts, in lines that are partly restored, sealed with three *šār* each of pitch and bitumen, and loaded with silver, gold, “the seed of every living thing”, the builder's family, animals and craftsmen (XI 27; 58–86).{{ <cite id="8" text="[8]" title="Gilgamesh XI 24–96" /> }}
+Heidel took this as a cube, built like a coracle but “by no means identical” with one; Finkel holds that a round boat lies behind it.{{ <cite id="heidel-gilgamesh-ot" text="[3]" title="Heidel, pp. 233–237" /> }}{{ <cite id="5" text="[5]" title="Ataç, reporting Finkel" /> }}
+In 1991 Steven W. Holloway compared the cube with the ziggurat of Babylon, and the ark of Genesis with a temple.{{ <cite id="5" text="[5]" title="Ataç, reporting Holloway" /> }}
+In the Greek account of the Babylonian priest {% <wiki slug="berossus"> %}Berossus{% </wiki> %} (about 280 BCE) the vessel of the hero Xisouthros is “five stades in length and two stades in breadth”, close to a kilometer long ({% <libref book="berossus-woh" chapter={1} verse={37}> %}Polyhistor 37{% </libref> %}).{{ <cite id="9" text="[9]" title="Berossus, Polyhistor 37–47" /> }}
 
-### Mainstream Genesis scholarship
+The common points are the divine warning, the closed and pitched vessel, the inner divisions, the animals and the landing on a mountain.
+The differences are as clear: Genesis has a long box where the cuneiform texts have equal sides, and it carries neither treasure nor craftsmen nor a boatman.
 
-Westermann, Claus. *Genesis 1-11: A Commentary*. Augsburg, 1984. Originally *Genesis 1-11* (Neukirchener Verlag, 1974).
+## Vessels in other flood stories
 
-Wenham, Gordon J. *Genesis 1-15*. Word Biblical Commentary. Word Books, 1987.
+The Greek hero Deucalion also rides out his flood in a chest, *larnax*, in the handbook of myths ascribed to Apollodorus (first or second century CE).{{ <cite id="11" text="[11]" title="Apollodorus, Library 1.7.2" /> }}
+In the Indian *Shatapatha Brahmana* (no later than the sixth century BCE) Manu builds a ship and ties it to the horn of a great fish, which tows it to a mountain ({% <libref book="shatapatha-flood-woh" chapter={1} verse={5}> %}1.8.1.4–6{% </libref> %}).
+The Iranian *Vendidad*, a part of the Avesta whose date is disputed, tells of an enclosure and not of a ship: Yima shelters “the seeds” of people, animals and plants from a deadly winter, in pairs, behind a sealed door with a window ({% <libref book="vendidad-woh" chapter={2} verse={28}> %}2:25–30{% </libref> %}).{{ <cite id="10" text="[10]" title="Shatapatha Brahmana 1.8.1; Vendidad 2" /> }}
 
-Sarna, Nahum M. *Genesis: The JPS Torah Commentary*. Jewish Publication Society, 1989.
+## Landing place
 
-Speiser, E. A. *Genesis*. Anchor Bible. Doubleday, 1964.
+Ararat is the Hebrew form of Urartu, a kingdom around Lake Van known from Assyrian records, and Genesis speaks of its “mountains” in the plural ({% <libref book="genesis-woh" chapter={8} verse={4}> %}8:4{% </libref> %}).{{ <cite id="skinner-genesis-icc" text="[2]" title="Skinner, p. 166" /> }}
+Other texts name other places.
 
-Skinner, John. *A Critical and Exegetical Commentary on Genesis*. T&T Clark, 1910; revised 1930.
+- The Syriac Bible and an Aramaic Targum put Kurdistan in place of Ararat.{{ <cite id="skinner-genesis-icc" text="[2]" title="Skinner, p. 166" /> }}
+- *Gilgamesh* has Mount Nimush (formerly read Nisir), often identified with Pir Omar Gudrun in Iraqi Kurdistan.{{ <cite id="heidel-gilgamesh-ot" text="[3]" title="Heidel, pp. 250–251" /> }}
+- The {% <wiki slug="book-of-jubilees"> %}Book of Jubilees{% </wiki> %} (second century BCE) has “Lubar, one of the mountains of Ararat” ({% <libref book="jubilees-woh" chapter={5} verse={28}> %}5:28{% </libref> %}).{{ <cite id="book-of-jubilees" text="[12]" title="Jubilees 5:28" /> }}
+- Berossus has the mountains of the Korkyraeans, or Gordyaeans, in Armenia, where people scraped bitumen from the wreck for use in rites against evil ({% <libref book="berossus-woh" chapter={1} verse={47}> %}Polyhistor 47{% </libref> %}).
+- The Qur'an (seventh century CE) has al-Jūdī ({% <libref book="quran-woh" chapter={11} verse={44}> %}11:44{% </libref> %}), which Muslim tradition places near Cizre on the upper Tigris, in the same region as Berossus.{{ <cite id="21" text="[21]" title="Jewish Encyclopedia, 'Ark of Noah'" /> }}
 
-von Rad, Gerhard. *Genesis: A Commentary*. Westminster, 1972.
+The Jewish historian Josephus, at the end of the first century CE, repeats Berossus and says that the inhabitants still showed the remains.{{ <cite id="13" text="[13]" title="Josephus, Antiquities 1.3.5–6" /> }}
+In the fifth century the Armenian history of P'awstos Buzand tells how Jacob of Nisibis, a bishop of the fourth century, climbed a mountain in the district of Korduk', in the same region, and received a piece of the ark's wood.{{ <cite id="15" text="[15]" title="P'awstos Buzand 3.10" /> }}
 
-### Conservative young-earth creationist tradition
+The volcano Ağrı Dağı (Armenian Masis, about 5,100 meters) took the name Ararat in the Middle Ages.{{ <cite id="16" text="[16]" title="Lendering, Livius.org" /> }}
+Skinner and Heidel both call this a misunderstanding of Genesis 8:4.{{ <cite id="skinner-genesis-icc" text="[2]" title="Skinner, p. 166" /> }}{{ <cite id="heidel-gilgamesh-ot" text="[3]" title="Heidel, pp. 250–251" /> }}
+Randall Younker, an archaeologist at Andrews University, has argued the contrary: that the author of Genesis had this mountain in view.{{ <cite id="17" text="[17]" title="Younker, abstract" /> }}
 
-Whitcomb, John C., and Henry M. Morris. *The Genesis Flood: The Biblical Record and Its Scientific Implications*. Presbyterian and Reformed Publishing, 1961.
+## Modern searches
 
-Morris, Henry M. *Scientific Creationism*. Master Books, 1974.
-
-Ham, Ken. *The Lie: Evolution*. Master Books, 1987.
-
-Ham, Ken, et al. *The Answers Book*. Master Books, 2000.
-
-### Mount Ararat expedition tradition
-
-Cummings, Eryl. *Has Anybody Really Seen Noah's Ark?* Creation Life Publishers, 1972.
-
-Bailey, Lloyd R. *Noah: The Person and the Story in History and Tradition*. University of South Carolina Press, 1989.
-
-Bouwer, Robin. *Searching for the Ark of Noah*. (Various Mount Ararat expedition accounts.)
-
-### Jewish rabbinic engagement
-
-*The Babylonian Talmud*. Sanhedrin. Various editions.
-
-*Genesis Rabbah*. Various editions. c. 300-500 CE.
-
-Sarna, Nahum M. *Understanding Genesis*. Schocken, 1966.
-
-### Islamic engagement
-
-The Quran. Sura 11 (Hud), Sura 71 (Nūḥ), and related passages. Various translations and editions.
-
-Sells, Michael A. *Approaching the Qur'an: The Early Revelations*. White Cloud Press, 2nd ed., 2007.
-
-### Ancient-astronaut tradition
-
-Sitchin, Zecharia. *The Twelfth Planet*. Stein and Day, 1976.
-
-Sitchin, Zecharia. *The Wars of Gods and Men*. Avon, 1985.
-
-von Däniken, Erich. *Chariots of the Gods?* Econ-Verlag, 1968.
-
-Biglino, Mauro. *Various works* (Italian-language scholarship).
-
-### Cross-cultural flood-vessel comparative scholarship
-
-Frazer, James G. *Folk-lore in the Old Testament*. 3 vols. Macmillan, 1918.
-
-Dundes, Alan, ed. *The Flood Myth*. University of California Press, 1988.
-
-Cohn, Norman. *Noah's Flood: The Genesis Story in Western Thought*. Yale University Press, 1996.
-
-Ryan, William, and Walter Pitman. *Noah's Flood: The New Scientific Discoveries About the Event That Changed History*. Simon & Schuster, 1998.
-
-### Contemporary cultural-popular engagement
-
-Aronofsky, Darren. *Noah*. Paramount Pictures, 2014.
-
-Ham, Ken. *The Ark Encounter: The Building of a Modern Marvel*. Answers in Genesis, 2017.
-
-### Web resources
-
-"Noah's Ark." *Wikipedia*. <https://en.wikipedia.org/wiki/Noah%27s_Ark>.
-
-"Genesis flood narrative." *Wikipedia*. <https://en.wikipedia.org/wiki/Genesis_flood_narrative>.
-
-"Ark Encounter." *Wikipedia*. <https://en.wikipedia.org/wiki/Ark_Encounter>.
-
-"Searches for Noah's Ark." *Wikipedia*. <https://en.wikipedia.org/wiki/Searches_for_Noah%27s_Ark>.
-
-"Durupınar site." *Wikipedia*. <https://en.wikipedia.org/wiki/Durup%C4%B1nar_site>.
-
-"Ark of Noah." *Jewish Encyclopedia*. <https://www.jewishencyclopedia.com/articles/1780-ark-of-noah>.
+When the naturalist Friedrich Parrot made the first recorded ascent in 1829, he reported that “all the Armenians are firmly persuaded that Noah's ark remains to this very day on the top of Ararat”.{{ <cite id="18" text="[18]" title="Parrot, Journey to Ararat, p. 162" /> }}
+In 1876 the British scholar James Bryce found a worked piece of wood high on the mountain and admitted that it might have another origin.
+In 1955 and 1969 the French explorer Fernand Navarra brought down hewn wood.
+Most of the radiocarbon dates for it fall in the seventh and eighth centuries CE.{{ <cite id="19" text="[19]" title="TalkOrigins Archive, CH504.1–2" /> }}
+
+A second site is a boat-shaped formation at Durupınar, near Doğubayazıt, south of the mountain, shown on an aerial photograph in *Life* magazine in 1960 and promoted in the 1980s by the American Ron Wyatt.
+The geologist Lorence Collins examined samples with David Fasold, who had himself searched there for the ark.
+They found in 1996 that the supposed iron fittings and timbers were natural minerals and the shape “a completely natural rock formation”.
+Collins later changed his account of how it formed, from a fold in the rock to landslide debris, but not his verdict.{{ <cite id="20" text="[20]" title="Collins and Fasold, 1996, with postscript" /> }}
+
+## Shape, size and capacity
+
+The question whether the animals could fit is ancient.
+The Christian scholar Origen (third century) described the ark as narrowing upward to a top one cubit square, and suggested that the numbers could stand for a far larger building.{{ <cite id="23" text="[23]" title="Origen, Against Celsus 4.41" /> }}
+Augustine, in the early fifth century, answered doubters by adding up the floors.{{ <cite id="city-of-god" text="[24]" title="Augustine, City of God 15.27" /> }}
+Johannes Buteo in 1554 and John Wilkins in 1668 worked out stalls and fodder in detail; Wilkins allowed 1,825 sheep to feed the carnivores for a year.{{ <cite id="25" text="[25]" title="Museum of the History of Science, Oxford" /> }}
+
+The ark is often compared with the American schooner *Wyoming* of 1909, one of the largest wooden ships ever built.
+Its hull was about 100 meters long, and it flexed and leaked in spite of steel bracing.{{ <cite id="26" text="[26]" title="Lienhard, 'The Schooner Wyoming'" /> }}
+Young-earth creationists, who hold that the ark existed as described, answer with calculations for an internally braced hull.{{ <cite id="27" text="[27]" title="Woodmorappe, 2013" /> }}
+To the objection that the known species could never have fitted, they reply that Noah took a much smaller number of “kinds”, from which the later species came.{{ <cite id="28" text="[28]" title="Phelps, 2016" /> }}
+One such group, Answers in Genesis, opened a full-size timber model in Kentucky in 2016.{{ <cite id="28" text="[28]" title="Phelps, 2016" /> }}
+
+## Jewish, Christian and Islamic tradition
+
+The Babylonian Talmud (completed about 500 CE) gives the three levels to dung, animals and people, from bottom to top, and reads the *tsohar* as precious stones that shone “bright as the noon”.{{ <cite id="22" text="[22]" title="Babylonian Talmud, Sanhedrin 108b" /> }}
+In the midrash the building takes 120 years, so that the wicked have time to repent.{{ <cite id="21" text="[21]" title="Jewish Encyclopedia, 'Ark of Noah'" /> }}
+
+The First Letter of Peter compares the rescue “through water” with baptism ({% <libref book="1-peter" chapter={3} verse={20}> %}1 Peter 3:20–21{% </libref> %}).
+For Augustine the ark is the Church, its proportions are those of the human body, and the door in its side is the wound of Christ.{{ <cite id="city-of-god" text="[24]" title="Augustine, City of God 15.26" /> }}
+Coins of Apamea in Phrygia, struck from about 200 CE, show Noah and his wife in an open chest with a dove above them.{{ <cite id="heidel-gilgamesh-ot" text="[3]" title="Heidel, pp. 233–237" /> }}
+
+In the Qur'an Noah builds the ship under God's eyes while the leaders of his people mock him ({% <libref book="quran-woh" chapter={11} verse={37}> %}11:37–38{% </libref> %}).
+It is a thing “of planks and nails”, left as a sign (54:13–15).{{ <cite id="the-qur-an" text="[14]" title="Qur'an 11:37–44; 54:13–15" /> }}
+
+## In Wheel of Heaven
+
+In *The Book Which Tells the Truth* the exiled {% <wiki slug="elohim"> %}Elohim{% </wiki> %}, human creators of life on Earth, learn that their home planet will destroy that life with nuclear missiles, and Noah builds a rocket for them.
+{% <claim type="framework" id="woh-claim-0010"> %}The first Message identifies the ark with this craft, which stayed in orbit during the cataclysm{% </claim> %} ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={58}> %}2:58{% </libref> %}).
+It reads Genesis 7:17 as rising above the Earth and not upon the waters (2:60), and the three levels as the stages of a “three-stage rocket” (2:62).
+The cargo was a living cell of each species; the passengers were Noah and “a couple of each human race of the Earth”.
+It landed when the fallout had passed, and the animals that Noah let out tested the air (2:60–64).{{ <cite id="the-book-which-tells-the-truth" text="[29]" title="The Book Which Tells the Truth 2:58–64" /> }}
+Asked about wood from Ararat, {% <wiki slug="rael"> %}Raël{% </wiki> %} replies that tidal waves carried ordinary boats up there ({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={47}> %}*Let's Welcome the Extraterrestrials* 1:45–48{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[30]" title="Let's Welcome the Extraterrestrials 1:45–48" /> }}
+
+The Wheel of Heaven timeline takes 7:17 as an older layer of the story; its Hebrew verb, to be lifted high, serves for either reading.
+It notes that a *tevah* is a closed box without mast or rudder; the boat of *Gilgamesh* and the enclosure of the *Vendidad* also carry “seed”.
+The Messages give no landing place or date; about 6,690 BCE is the site's reckoning.
