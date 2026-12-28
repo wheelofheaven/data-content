@@ -28,9 +28,9 @@ see_also = [
     { title = "Age of Aquarius", path = "/timeline/age-of-aquarius/", description = "The timeline chapter in which the movement's history is told." },
 ]
 references = [
-    { id = "the-book-which-tells-the-truth", locator = "1:2–4; 1:44; 1:53; 1:63; 2:2; 2:5; 5:1; 5:7; 5:54; 5:66; 6:5–10; 6:14–17; 6:21–26; 6:29; 7:30–31", note = "First published in French in 1974. Quoted from the English text in the Wheel of Heaven library, which follows the French combined edition of 1998; the first printing has not been compared." },
+    { id = "the-book-which-tells-the-truth", locator = "1:2–4; 1:44; 1:53; 1:63; 2:2; 2:5; 5:1; 5:7; 5:54; 5:66; 6:5–10; 6:14–17; 6:21–26; 6:29; 7:30–31", note = "First published in French in 1974. Quoted from the English text in the Wheel of Heaven library, which follows the French combined edition (© 1998); the first printing has not been compared." },
     { id = "extraterrestrials-took-me-to-their-planet", locator = "2:1–3; 2:9–10; 2:23; 2:30–31; 2:35; 2:50; 2:64; 2:98–99; 2:101; 2:105; 2:116–121; 3:10; 3:43; 3:69; 3:113; 3:172; 3:266", note = "First published in French in 1975. Quoted from the English text in the Wheel of Heaven library. The speeches of chapter 2 are presented as dictation; the opening of chapter 2 and chapter 3, The Keys, are Raël's own text." },
-    { id = "lets-welcome-the-extraterrestrials", locator = "1:70; 1:74; 2:85–88; 3:10; 3:26–27", note = "First published in French in 1979. Quoted from the English text in the Wheel of Heaven library. Raël's own answers, reports and essays." },
+    { id = "lets-welcome-the-extraterrestrials", locator = "1:70; 1:74; 1:84; 2:85–88; 3:10; 3:26–27", note = "First published in French in 1979. Quoted from the English text in the Wheel of Heaven library. Raël's own answers, reports and essays." },
     { id = "intelligent-design-message-from-the-designers", locator = "p. xvi (foreword by Anthony Grey); p. 104; pp. 364–370 (Author's Postscript); p. 379 (note 23)", note = "Read directly in the English edition of 2005. The foreword and postscript give the movement's own figures and its own account of Clonaid and of the emblem." },
     { title = "Raëlians, in Encyclopedia of Religion, 2nd edition", author = "Susan J. Palmer", date = "2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/raelians", note = "Read in the online reprint at Encyclopedia.com." },
     { title = "International Raelian Movement, World Religions and Spirituality Project", author = "Susan J. Palmer", date = "2012", url = "https://wrldrels.org/2016/10/08/international-raelian-movement/", note = "Read directly." },
@@ -85,7 +85,7 @@ In the first book the visitor tells Vorilhon to take the name Raël in place of 
 
 The first organization, founded in 1974, was called MADECH, for *Mouvement pour l'accueil des Elohim, créateurs de l'humanité* (Movement for Welcoming the Elohim, Creators of Humanity).
 The English edition of 2005 has the visitor himself prescribe this name, and adds that the initials also stand for a French sentence meaning “Moses preceded Elijah and the Christ”.{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, p. 104" /> }}{{ <cite id="5" text="[5]" title="Palmer, Raëlians" /> }}
-In the French combined edition of 1998 the same sentence reads, in translation, “You will call your movement the Raëlian Movement” ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={29}> %}6:29{% </libref> %}), the name in use from 1975 or 1976.{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth 6:29" /> }}
+In the French combined edition (© 1998) the same sentence reads, in translation, “You will call your movement the Raëlian Movement” ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={29}> %}6:29{% </libref> %}), the name in use from 1975 or 1976.{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth 6:29" /> }}
 An editor's note in the 2005 edition says that Raël changed the name in 1975 “with the authorization of the Elohim”.{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, p. 379, note 23" /> }}
 
 The full name today is the International Raëlian Movement (IRM), and members are called Raëlians.{{ <cite id="7" text="[7]" title="Flaherty, International Raëlian Movement" /> }}
@@ -125,7 +125,7 @@ Palmer observes that his standing rose from book to book: in 1974 a contactee (a
 
 ### Growth
 
-In France Raël also founded a political party, La Géniocratie, to promote government by tested intelligence.
+In France a political party, La Géniocratie, was founded to promote government by tested intelligence; Raël writes that his followers created it ({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={84}> %}*Let's Welcome the Extraterrestrials* 1:84{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[3]" title="Let's Welcome the Extraterrestrials 1:84" /> }}
 Together with the emblem, a {% <wiki slug="swastika"> %}swastika{% </wiki> %} inside a {% <wiki slug="star-of-david"> %}six-pointed star{% </wiki> %}, it raised fears of fascism; leaders were arrested and questioned, and the party was given up.{{ <cite id="5" text="[5]" title="Palmer, Raëlians" /> }}
 
 Until the 1980s the movement spread mainly through the French-speaking world.
@@ -146,7 +146,7 @@ The *Independent* wrote in 2024 that Raël once lived in Quebec and “has since
 *Let's Welcome the Extraterrestrials* consists of his answers to questions, further reports of what he was told, his essays, and signed contributions by members.{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth" /> }}{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet" /> }}{{ <cite id="lets-welcome-the-extraterrestrials" text="[3]" title="Let's Welcome the Extraterrestrials" /> }}
 Raëlians call the dictated parts the messages, as the books do when the speaker refers back to “the first message” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={30}> %}*Extraterrestrials* 2:30{% </libref> %}).
 
-Raël lists four later books of his own: *Geniocracy* (1978), on government; *Sensual Meditation* (1980), on the movement's meditation practice; *Yes to Human Cloning* (2000); and an anthology of later talks.
+Raël lists four later books of his own: *Geniocracy* (1978, first printed in 1977), on government; *Sensual Meditation* (1980), on the movement's meditation practice; *Yes to Human Cloning* (2000); and an anthology of later talks.
 By his figures of 2005, the books had been translated into nearly thirty languages and more than two million copies had been sold.{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, p. 364" /> }}
 
 ## Beliefs
