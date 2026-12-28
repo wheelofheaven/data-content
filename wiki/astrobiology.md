@@ -1,391 +1,251 @@
 +++
 title = "Astrobiology"
 slug = "astrobiology"
-description = "Astrobiology is the scientific study of the origin, evolution, distribution, and future of life in the universe, drawing on astronomy, biology, geology, chemistry, and planetary science to ask whether life exists beyond Earth. The Wheel of Heaven framework reads its own central claim — that terrestrial life was designed and seeded by the Elohim — as a concrete instance of what science calls directed panspermia: the hypothesis, proposed by Francis Crick and Leslie Orgel in 1973, that life on Earth was deliberately sown by an advanced civilization."
+description = "Astrobiology is the science of life in the universe: how it began, where it could exist and how to find it. History, missions, disputed claims, panspermia."
 template = "wiki-page.html"
 toc = true
 
 [extra]
 same_as = ["https://www.wikidata.org/wiki/Q411", "https://en.wikipedia.org/wiki/Astrobiology", "https://www.britannica.com/science/astrobiology"]
-editorial_pass = "2026-07"
+category = "Science & Technology"
+entry_type = "concept"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0067"]
 core_versions = { woh-claim-0067 = "0.1.0" }
-category = "Science & Technology"
-entry_type = "concept"
-alternative_names = ["astrobiology", "exobiology (earlier synonymous term)", "bioastronomy", "xenobiology (related but distinct)", "astrobiologie (French)", "Astrobiologie (German)"]
-timeline = ["age-of-aquarius"]
+editorial_pass = "2026-12"
+summary = "Astrobiology is the study of the origin, evolution, distribution and future of life in the universe. It grew out of the exobiology of the early space age and now covers the origin of life on Earth, the limits of living things, the planets and moons of the Solar System and the worlds of other stars. As of December 2026 no life beyond the Earth has been confirmed, and several claims are in dispute."
+alternative_names = ["Exobiology", "Bioastronomy", "Astrobiologie (French, German)"]
+timeline = ["aquarius"]
 see_also = [
-    { title = "Macrobiology", path = "wiki/macrobiology", description = "The sister discipline: where astrobiology studies life in the universe, macrobiology studies life as the universe's larger living units." },
-    { title = "Elohim Home Planet", path = "wiki/elohim-home-planet", description = "The world the framework offers as astrobiology's missing second example of life." },
-    { title = "Ancient Astronaut Hypothesis", path = "wiki/ancient-astronaut-hypothesis", description = "The adjacent tradition reading historical rather than contemporary evidence for contact." },
-    { title = "Cosmic Chain", path = "wiki/cosmic-chain", description = "The framework's account of civilizations seeding life, the setting for its directed-panspermia reading." },
-    { title = "Wheel of Heaven", path = "wiki/wheel-of-heaven", description = "The broader framework positioning the creation claim alongside mainstream astrobiology." },
-    { title = "Drake Equation", path = "wiki/drake-equation", description = "The probabilistic framework for counting communicative civilizations and the Fermi question it raises." },
-    { title = "Jean Sendy", path = "wiki/jean-sendy", description = "The author whose single-data-point argument frames the corpus reading of the astrobiology question." },
+    { title = "Xenobiology", path = "/wiki/xenobiology/", description = "An older word for life elsewhere, now also the making of organisms with an unnatural chemistry." },
+    { title = "Drake Equation", path = "/wiki/drake-equation/", description = "The formula for estimating how many civilizations could be heard from." },
+    { title = "Macrobiology", path = "/wiki/macrobiology/", description = "Life on the scale of planets and beyond." },
+    { title = "Cosmic Chain", path = "/wiki/cosmic-chain/", description = "The teaching that creators were themselves created." },
+    { title = "Elohim Home Planet", path = "/wiki/elohim-home-planet/", description = "The world from which the Elohim came, in the Raëlian books." },
+    { title = "Genesis Toolbox", path = "/wiki/genesis-toolbox/", description = "What laboratories can do today towards making life." },
+    { title = "Intelligent Design", path = "/wiki/intelligent-design/", description = "The arguments for and against design in living things." },
+    { title = "In the Beginning", path = "/timeline/in-the-beginning/", description = "The arrival of the Elohim and their choice of the Earth." },
+]
+references = [
+    { title = "NASA Astrobiology Institute: Introduction and Overview", author = "NASA", date = "July 24, 2018", url = "https://astrobiology.nasa.gov/nai/about/index.html", note = "Read directly, with the notice of December 20, 2019 on the end of the institute." },
+    { title = "A Possible First Use of the Word Astrobiology?, Astrobiology 12", author = "Danielle Briot", date = "2012", locator = "pp. 1154–1156", url = "https://arxiv.org/abs/1207.1491", note = "Read directly in the author's version, titled Is It the First Use of the Word Astrobiology?" },
+    { title = "What's in a Name: The Etymology of Astrobiology", author = "Manasvi Lingam and Abraham Loeb", date = "2020", url = "https://arxiv.org/abs/2004.11312", note = "Read directly in the authors' version. Quotes Lafleur (1941) and lists Berthelot (1938) and Tikhov (1953)." },
+    { title = "The Living Universe: NASA and the Development of Astrobiology", author = "Steven J. Dick and James E. Strick", date = "2004", locator = "pp. 4–5, 16–31, 71–78, 83–109, 128–129, 142, 171–208", url = "https://ntrs.nasa.gov/citations/20050167071", note = "Read directly in part. The standard history of the field, written with NASA's support." },
+    { title = "Exobiology: Approaches to Life beyond the Earth, Science 132", author = "Joshua Lederberg", date = "August 12, 1960", locator = "pp. 393–400", note = "Not opened; described through Dick and Strick." },
+    { title = "Viking Project", author = "NASA", url = "https://science.nasa.gov/mission/viking/", note = "Read directly, December 2026." },
+    { title = "I'm Convinced We Found Evidence of Life on Mars in the 1970s, Scientific American blog", author = "Gilbert V. Levin", date = "October 10, 2019", url = "https://www.scientificamerican.com/blog/observations/im-convinced-we-found-evidence-of-life-on-mars-in-the-1970s/", note = "Read directly. By the experiment's designer." },
+    { title = "Comparing the Standards of Evidence for Recent Life Detection Claims", author = "Jacob Haqq-Misra", date = "December 18, 2026", url = "https://arxiv.org/abs/2612.31440", note = "Read directly. Preprint, not yet peer reviewed." },
+    { title = "A Technical Reanalysis of the Viking Carbon Assimilation-Pyrolytic Release Experiment", author = "Jan Spacek, Clay A. Abraham and Steven A. Benner", date = "October 21, 2026", url = "https://arxiv.org/abs/2610.30368", note = "Known from its abstract. Preprint." },
+    { title = "History of Astrobiology", author = "NASA Astrobiology Program", url = "https://astrobiology.nasa.gov/about/history-of-astrobiology/", note = "Read directly." },
+    { title = "Organic Synthesis Associated with Serpentinization and Carbonation on Early Mars, Science 375", author = "Andrew Steele and others", date = "January 14, 2022", locator = "pp. 172–177", url = "https://doi.org/10.1126/science.abg7905", note = "Known from the publisher's summary." },
+    { id = "a-production-of-amino-acids-under-possible-primitive-earth-conditions", locator = "Science 117, pp. 528–529", note = "Not opened; described through Dick and Strick, pp. 25–26." },
+    { title = "The Hydrothermal Vent Hypothesis, Understanding Evolution", author = "University of California Museum of Paleontology", url = "https://evolution.berkeley.edu/the-origin-of-life/the-hydrothermal-vent-hypothesis/", note = "Read directly." },
+    { title = "NASA's Asteroid Bennu Sample Reveals Mix of Life's Ingredients", author = "NASA", date = "January 29, 2025", url = "https://www.nasa.gov/news-release/nasas-asteroid-bennu-sample-reveals-mix-of-lifes-ingredients/", note = "Read directly. Announces the papers of D. Glavin and others (Nature Astronomy) and T. McCoy and others (Nature)." },
+    { title = "NASA's Asteroid Bennu Sample Yields Phosphorous Critical for Life", author = "Christian Elliott, NASA", date = "December 11, 2026", url = "https://science.nasa.gov/missions/osiris-rex/nasa-asteroid-bennu-sample-yields-phosphorous-critical-for-life/", note = "Read directly." },
+    { title = "Living at the Extremes: Extremophiles and the Limits of Life in a Planetary Context, Frontiers in Microbiology 10", author = "Nancy Merino and others", date = "2019", locator = "article 780", url = "https://doi.org/10.3389/fmicb.2019.00780", note = "Read directly." },
+    { title = "Habitable Zones around Main-Sequence Stars: New Estimates", author = "Ravi Kumar Kopparapu and others", date = "2013", url = "https://arxiv.org/abs/1301.6674", note = "Known from its abstract." },
+    { title = "NASA Cassini Data Reveals Building Block for Life in Enceladus' Ocean", author = "Jet Propulsion Laboratory, NASA", date = "June 14, 2023", url = "https://www.nasa.gov/missions/cassini/nasa-cassini-data-reveals-building-block-for-life-in-enceladus-ocean/", note = "Read directly. On the paper of F. Postberg and others in Nature." },
+    { title = "Cassini Proves Complex Chemistry in Enceladus Ocean", author = "European Space Agency", date = "2025", url = "https://www.esa.int/articles/about-us/directorates/science/cassini-huygens/cassini-proves-complex-chemistry-in-enceladus-ocean", note = "Read directly. On the paper of N. Khawaja and others in Nature Astronomy." },
+    { title = "Europa Clipper", author = "NASA", url = "https://science.nasa.gov/mission/europa-clipper/", note = "Read directly, December 2026." },
+    { title = "Juice", author = "European Space Agency", url = "https://www.esa.int/missions/about-us/directorates/science/juice", note = "Read directly, December 2026." },
+    { title = "Dragonfly", author = "NASA", url = "https://science.nasa.gov/mission/dragonfly/", note = "Read directly, December 2026." },
+    { id = "nasa-exoplanet-archive", locator = "Exoplanet and Candidate Statistics", note = "Read directly, December 29, 2026." },
+    { title = "Exoplanet Biosignatures: A Review of Remotely Detectable Signs of Life, Astrobiology 18", author = "Edward W. Schwieterman and others", date = "2018", url = "https://arxiv.org/abs/1705.05791", note = "Known from its abstract." },
+    { title = "NASA Says Mars Rover Discovered Potential Biosignature Last Year", author = "NASA", date = "September 10, 2025", url = "https://www.nasa.gov/news-release/nasa-says-mars-rover-discovered-potential-biosignature-last-year/", note = "Read directly. Announces the paper of Joel Hurowitz and others (Nature 645, pp. 332–340), which was not opened." },
+    { title = "Advocacy Success: The FY 2026 NASA Budget", author = "The Planetary Society", date = "January 2026", url = "https://www.planetary.org/articles/advocacy-success-fy2026-nasa-budget", note = "Read directly. The Society campaigns for space science." },
+    { title = "Senate Clears NASA Authorization Bill, Now to the President, SpacePolicyOnline", author = "Marcia Smith", date = "December 18, 2026", url = "https://spacepolicyonline.com/news/senate-clears-nasa-authorization-now-to-the-president/", note = "Read directly." },
+    { title = "Phosphine Gas in the Cloud Decks of Venus", author = "Jane S. Greaves and others", date = "September 2020", url = "https://arxiv.org/abs/2009.06593", note = "Known from its abstract." },
+    { title = "Re-analysis of the 267-GHz ALMA Observations of Venus: No Statistically Significant Detection of Phosphine", author = "Ignas Snellen and others", date = "October 2020", url = "https://arxiv.org/abs/2010.09761", note = "Known from its abstract." },
+    { title = "New Constraints on DMS and DMDS in the Atmosphere of K2-18 b from JWST MIRI", author = "Nikku Madhusudhan and others", date = "April 2025", url = "https://arxiv.org/abs/2504.12267", note = "Known from its abstract and from the announcement of the University of Cambridge, April 17, 2025." },
+    { title = "Challenges in the Detection of Gases in Exoplanet Atmospheres, Nature Astronomy", author = "Luis Welbanks and others", date = "2025", url = "https://arxiv.org/abs/2504.21788", note = "Known from its abstract." },
+    { title = "A Water-Rich Envelope in the Temperate Sub-Neptune K2-18 b Revealed by JWST", author = "Renyu Hu and others", date = "July 2025", url = "https://arxiv.org/abs/2507.12622", note = "Known from its abstract." },
+    { title = "A Homogeneous Survey of JWST MIRI Transmission Spectra of 10 Exoplanets", author = "Martin Binet, Nikku Madhusudhan and others", date = "September 4, 2026", url = "https://arxiv.org/abs/2609.05264", note = "Known from its abstract." },
+    { id = "arrhenius-worlds-in-the-making", locator = "chapter VIII, pp. 212–230", note = "Read directly in the English edition of 1908." },
+    { id = "crick-orgel-directed-panspermia", locator = "Icarus 19, pp. 341–346", note = "Not opened; described and quoted through Orlic." },
+    { title = "The Origins of Directed Panspermia, Scientific American guest blog", author = "Christian Orlic", date = "January 9, 2013", url = "https://www.scientificamerican.com/blog/guest-blog/the-origins-of-directed-panspermia/", note = "Read directly. By a student of the theory's history." },
+    { title = "Cosmic Biology in Perspective", author = "N. Chandra Wickramasinghe and others", date = "2018", url = "https://arxiv.org/abs/1805.10126", note = "Read directly in part. A statement of the theory by its author." },
+    { title = "Panspermia, Past and Present, Space Science Reviews", author = "Paul S. Wesson", date = "2010", url = "https://arxiv.org/abs/1011.0101", note = "Known from its abstract." },
+    { title = "DNA Damage and Survival Time Course of Deinococcal Cell Pellets During 3 Years of Exposure to Outer Space, Frontiers in Microbiology 11", author = "Yuko Kawaguchi and others", date = "August 26, 2020", locator = "article 2050", url = "https://doi.org/10.3389/fmicb.2020.02050", note = "Read directly." },
+    { title = "The Unreasonable Likelihood of Being: Origin of Life, Terraforming, and AI", author = "Robert G. Endres", date = "2025", url = "https://arxiv.org/abs/2507.18545", note = "Read directly in part. Preprint, not peer reviewed." },
+    { title = "The Nonprevalence of Humanoids, Science 143", author = "George Gaylord Simpson", date = "February 21, 1964", locator = "pp. 769–775", url = "https://gwern.net/doc/algernon/1964-simpson.pdf", note = "Read directly in a scan." },
+    { title = "Astrobiology: The Study of the Living Universe, Annual Review of Astronomy and Astrophysics 43", author = "Christopher F. Chyba and Kevin P. Hand", date = "2005", locator = "pp. 31–74", url = "https://doi.org/10.1146/annurev.astro.43.051804.102202", note = "Known from the publisher's abstract." },
+    { id = "the-book-which-tells-the-truth", locator = "2:2; 4:49; 5:58; 7:23", note = "The dictated Messages." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "2:36", note = "The dictated Messages, chapter 2." },
+    { title = "Life Detection: About", author = "NASA Astrobiology Program", url = "https://astrobiology.nasa.gov/research/life-detection/about/", note = "Read directly, December 2026." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Scientific field studying the origin, evolution, distribution, and future of life in the universe; the mainstream discipline the Wheel of Heaven framework reads through the lens of directed panspermia"],
-    ["discipline_founding", "*Exobiology* coined by Joshua Lederberg in 1960; NASA Exobiology Program established 1959–1960; *astrobiology* came into general use in the 1990s, formalised by the founding of the NASA Astrobiology Institute (1998)"],
-    ["principal_methodological_constraint", "Sendy's single-data-point problem (1970): biology has only terrestrial life as its one example, so any general laws drawn from it stay provisional until a second case is found or supplied"],
-    ["principal_research_methods", "Observational astronomy and atmospheric spectroscopy; laboratory simulation of planetary conditions and prebiotic chemistry; in-situ measurement (Mars rovers, the Europa Clipper); theoretical modelling; meteorite analysis; extremophile biology"],
-    ["principal_contemporary_programs", "Exoplanet detection (Kepler, TESS, JWST); Mars missions (Curiosity, Perseverance); Europa Clipper (launched 2024); SETI (Allen Telescope Array, Breakthrough Listen); origin-of-life research (RNA World, hydrothermal vents, metabolism-first)"],
-    ["principal_pre_modern_history", "Greek atomists (Anaxagoras, Democritus, Epicurus, Lucretius); medieval Islamic thought (al-Kindi, al-Biruni); the Renaissance plurality-of-worlds tradition (Nicholas of Cusa, Bruno, Kepler); early-modern writers (Fontenelle, Huygens); Flammarion in the nineteenth century"],
-    ["corpus_position", "Mainstream astrobiology engaged as legitimate science; the framework reads terrestrial life as the designed work of the Elohim — a concrete version of directed panspermia (Crick and Orgel, 1973) — while conceding the reading is not independently verified to scientific standards"],
-    ["distinguished_from", "SETI (the search for technosignals; one part of astrobiology); UFO/UAP studies (a distinct evidentiary register); the Ancient Astronaut Hypothesis (historical rather than contemporary evidence); xenobiology (designing non-Earth-like biochemistry)"],
-    ["status_in_framework", "The contemporary scientific discipline that engages the corpus's creation claim most directly; the field within which the framework locates its directed-panspermia reading"],
+    ["type", "Interdisciplinary science"],
+    ["subject", "Origin, evolution, distribution and future of life in the universe"],
+    ["older_name", "Exobiology (Joshua Lederberg, 1960)"],
+    ["earliest_known_use", "*Astrobiologie*, Ary J. Sternfeld, 1935"],
+    ["main_fields", "Origin of life; extreme environments; Solar System exploration; exoplanets"],
+    ["confirmed_life_elsewhere", "None as of December 2026"],
+    ["confirmed_exoplanets", "6,488 (December 29, 2026)"],
 ]
 +++
 
-**Astrobiology** is the scientific study of life in the universe — its origin,
-evolution, distribution, and future. It draws on astronomy, biology, geology,
-chemistry, and planetary science to ask whether life exists beyond Earth and, if
-it does, what forms it takes and under what conditions it arises. The term came
-into general use in the 1990s, formalised by the founding of the **NASA
-Astrobiology Institute** in 1998; it largely replaced the older *exobiology*,
-coined by the Nobel-laureate geneticist **Joshua Lederberg** in 1960 and still
-preferred by the European Space Agency.
+**Astrobiology** is the study of “the origins, evolution, distribution, and future of life in the universe”.{{ <cite id="1" text="[1]" title="NASA Astrobiology Institute, Overview" /> }}
+It brings together biology, chemistry, geology, planetary science and astronomy.
+Its questions are how life begins, what it needs, whether it exists beyond the Earth and how it could be recognized.
 
-For the Wheel of Heaven framework, astrobiology is the contemporary discipline
-that engages the corpus's central claim most directly. Where mainstream
-astrobiology treats the origin of life as an open question and life beyond Earth
-as unconfirmed, the framework reads terrestrial life as the deliberate work of an
-advanced civilization — a claim that corresponds, in the vocabulary of science,
-to *directed panspermia*. This entry sets out the discipline as it actually
-stands before turning to that reading and to the objections it faces.
+The field took shape in the early years of spaceflight under the name *exobiology*.
+It has since sent experiments to Mars, found living things on Earth in places once thought sterile, and turned to the planets of other stars.
+Life is known on Earth alone.
+As of December 2026 several reports of possible signs of life elsewhere are under discussion, and none has been confirmed.{{ <cite id="8" text="[8]" title="Haqq-Misra, Standards of Evidence" /> }}
 
-## The science
+## Name
 
-Astrobiology is organised around a small number of large questions.
+The word *astrobiology* is older than the science that now bears it.
+The earliest use known in the present sense is in a French magazine article of July 1, 1935, by Ary J. Sternfeld, a Polish-born pioneer of astronautics, who called it a new science that asks whether other worlds are habitable.{{ <cite id="2" text="[2]" title="Briot, First Use of the Word" /> }}
+The American philosopher Lawrence J. Lafleur, often credited with the word, used it as the title of a paper in 1941.
+The astronomer Gavriil Tikhov, who studied how plants might be detected on Mars, published a book called *Astrobiology* in Moscow in 1953.
+In 1938 the French historian René Berthelot had used the word for something else, the ancient belief that the heavens govern life on Earth.{{ <cite id="3" text="[3]" title="Lingam and Loeb, Etymology" /> }}
+
+*Exobiology* was coined by the American geneticist Joshua Lederberg, a Nobel laureate, and made known by his article in *Science* in 1960.{{ <cite id="5" text="[5]" title="Lederberg, Exobiology" /> }}{{ <cite id="4" text="[4]" title="Dick and Strick, The Living Universe, pp. 18, 29" /> }}
+NASA adopted *astrobiology* in the middle of the 1990s for a wider program that includes the history and future of life on Earth.{{ <cite id="4" text="[4]" title="Dick and Strick, pp. 4–5, 202–208" /> }}
+A third word, {% <wiki slug="xenobiology"> %}xenobiology{% </wiki> %}, now usually means the making of organisms with an unnatural chemistry.
+
+## History
+
+### Beginnings
+
+The question itself is ancient, and belongs to the history of {% <wiki slug="cosmic-pluralism"> %}cosmic pluralism{% </wiki> %}.
+It became a matter for experiment after the launch of Sputnik in October 1957.
+Lederberg feared that a rocket crashed on the Moon for prestige would contaminate it with earthly microbes and destroy the evidence.
+He began to write to colleagues that December, and the sterilization of spacecraft, now called *planetary protection*, became a task of the new agency NASA.{{ <cite id="4" text="[4]" title="Dick and Strick, pp. 23–31" /> }}
+In 1961 the radio astronomer Frank Drake convened the first conference on communication with other civilizations, where the {% <wiki slug="drake-equation"> %}Drake equation{% </wiki> %} was formulated.{{ <cite id="4" text="[4]" title="Dick and Strick, p. 16" /> }}
+The absence of any contact so far is known as the *Fermi paradox*, after a remark of the physicist Enrico Fermi in 1950.{{ <cite id="4" text="[4]" title="Dick and Strick, p. 142" /> }}
+
+### Viking
+
+Two Viking landers reached the surface of Mars on July 20 and September 3, 1976, each with three biological experiments.
+NASA's summary is that they found “unexpected and enigmatic chemical activity” but “no clear evidence for the presence of living microorganisms”.{{ <cite id="6" text="[6]" title="NASA, Viking Project" /> }}
+In the *labeled release* experiment, designed by the engineer Gilbert Levin and run with the biochemist Patricia Ann Straat, a nutrient solution was added to the soil and a labeled gas came off at once, but not from samples sterilized by heat.
+That was the result agreed in advance as a sign of life.
+Because another instrument found no organic matter, most of the team decided for a chemical cause.
+Perchlorate salts, later found on Mars by the Phoenix lander, could explain why that instrument saw nothing, but they could also have produced the gas without life.{{ <cite id="8" text="[8]" title="Haqq-Misra, section 3.2" /> }}
+Levin and Straat did not agree, and in 2019 Levin wrote that he was convinced they had found life.{{ <cite id="7" text="[7]" title="Levin 2019" /> }}
+The discussion goes on: a preprint of October 2026 argues that no known chemical process explains every result of a second Viking experiment.{{ <cite id="9" text="[9]" title="Spacek, Abraham and Benner 2026" /> }}
+
+### Renewal in the 1990s
+
+In October 1995 the Swiss astronomers Michel Mayor and Didier Queloz announced a planet around 51 Pegasi, a star like the Sun.{{ <cite id="4" text="[4]" title="Dick and Strick, pp. 171–172" /> }}
+On August 7, 1996, a NASA team led by David McKay reported possible traces of ancient microbes in ALH84001, a meteorite from Mars found in Antarctica in 1984.
+The authors have kept to their view, and most specialists have rejected it.{{ <cite id="10" text="[10]" title="NASA, History of Astrobiology" /> }}
+A study of 2022 found that organic matter in the stone was made by water acting on rock, without life.{{ <cite id="11" text="[11]" title="Steele and others 2022" /> }}
+The publicity helped to found the NASA Astrobiology Institute in 1998, which worked until the end of 2019.{{ <cite id="10" text="[10]" title="NASA, History of Astrobiology" /> }}{{ <cite id="1" text="[1]" title="NASA Astrobiology Institute" /> }}
+
+## Subjects of research
+
+NASA works with the definition that life is “a self-sustaining chemical system capable of Darwinian evolution”, and adds that a definition has eluded scientists and philosophers for generations.{{ <cite id="45" text="[45]" title="NASA, Life Detection" /> }}
 
 ### The origin of life
 
-How life first arose from non-living chemistry — *abiogenesis* — is the
-discipline's foundational problem, and it remains unsolved. The geological record
-places microbial life on Earth by at least 3.5 billion years ago, and possibly
-earlier, within a few hundred million years of the planet's surface becoming
-habitable. That rapidity is itself a clue: whatever the mechanism, it appears to
-have worked quickly.
-
-Several research programmes compete to explain it. The **Miller–Urey experiment**
-(1953) showed that amino acids form readily from simple gases under an electrical
-discharge, establishing that the building blocks of life assemble under plausible
-early-Earth conditions. The **RNA World** hypothesis, named by Walter Gilbert in
-1986, proposes that RNA — which can both carry information and catalyse reactions
-— preceded the DNA-and-protein system. The **alkaline hydrothermal vent**
-hypothesis, developed by Michael Russell, Nick Lane, and others, locates the
-origin in the chemical gradients of deep-sea vents, where the energy for early
-metabolism is freely available. **Metabolism-first** models reverse the usual
-order, placing self-sustaining chemical cycles before any genetic molecule. Part
-of the difficulty is that there is no agreed line dividing complex chemistry from
-life itself, so even a successful synthesis would be a matter of interpretation.
-None of the programmes has yet produced life in the laboratory, and the field's
-honest position is that the origin of life is not understood.
-
-### Extremophiles and habitability
-
-Much of what astrobiology knows about where life can exist comes from studying
-where it does exist on Earth. **Extremophiles** — organisms thriving in
-conditions once thought lethal — have repeatedly widened the definition of a
-habitable environment: hyperthermophiles such as *Pyrolobus fumarii* growing
-above 100°C at deep-sea vents; psychrophiles in Antarctic ice; halophiles in
-saturated brine; acidophiles in mine drainage; and *Deinococcus radiodurans*,
-which survives radiation doses thousands of times the human lethal level. Each
-discovery makes more of the solar system look potentially habitable — the
-subsurface oceans of Jupiter's moon Europa and Saturn's Enceladus, the methane
-lakes of Titan, the briny subsurface of Mars.
-
-The classical **habitable zone** — the orbital band around a star where a planet
-can hold liquid water at its surface — has been complicated accordingly. Tidal
-heating, atmospheric composition, and subsurface environments all extend the
-range of places where life might persist beyond the simple Goldilocks picture.
-
-### Exoplanets and biosignatures
-
-Until 1995 there was no confirmed planet orbiting another Sun-like star. The
-detection of **51 Pegasi b** that year by Michel Mayor and Didier Queloz (Nobel
-Prize, 2019) opened the exoplanet era; the Kepler mission (2009–2018) then showed
-that planets are common, and the confirmed count now exceeds five thousand
-worlds, several hundred of them in their stars' habitable zones — among them
-Proxima Centauri b and the seven-planet TRAPPIST-1 system.
-
-The current frontier is the **biosignature**: a sign of life detectable at a
-distance. Atmospheric chemistry is the leading candidate — gases in
-disequilibrium, such as oxygen together with methane, that are hard to sustain
-without biology. The James Webb Space Telescope, operating since 2022, can now
-take the spectra of some exoplanet atmospheres, and has drawn both interest and
-caution: the 2023 report of possible dimethyl sulfide on the sub-Neptune K2-18b,
-like the 2020 claim of phosphine on Venus, remains disputed. The history of the
-field counsels that caution — the 1996 claim of microfossils in the Martian
-meteorite ALH 84001 was announced at the highest level and then contested, and
-has never been resolved either way. **Technosignatures** — radio signals,
-artificial pollutants, megastructures — are the biosignatures specific to a
-technological civilization.
-
-### SETI and the Fermi paradox
-
-The **Search for Extraterrestrial Intelligence** looks for technosignatures
-directly. Frank Drake's Project Ozma (1960) first pointed a radio telescope at
-nearby stars listening for a deliberate signal; his **Drake equation** (1961)
-organised the factors bearing on how many communicative civilizations the galaxy
-might hold, and is treated in the [Drake Equation](../drake-equation/) entry. Six
-decades of listening — now through the Allen Telescope Array and the Breakthrough
-Listen programme — have produced no confirmed signal.
-
-That silence frames the **Fermi paradox**: if the galaxy is old and large and
-life is not rare, as Enrico Fermi observed in 1950, "where is everybody?"
-Proposed answers range from the pessimistic — the **Rare Earth** hypothesis (Ward
-and Brownlee, 2000) and the **Great Filter** (Robin Hanson, 1996) — to the
-concealment scenarios of the **Zoo** and **Dark Forest** hypotheses, in which
-advanced civilizations exist but decline to announce themselves.
-
-### Panspermia
-
-One further idea sits at the edge of the mainstream and matters especially here.
-**Panspermia** holds that life, or its precursors, is distributed through space
-rather than arising independently on each world. Its ordinary form is
-*lithopanspermia* — microbes carried between planets inside meteorites, a
-mechanism with some laboratory support, given the survival of certain organisms
-in vacuum and radiation. The idea has a real observational anchor: carbon-rich
-meteorites such as the Murchison meteorite, which fell in Australia in 1969, carry
-amino acids and nucleobases formed off Earth, showing that the chemical
-precursors of life travel between worlds unaided by biology. Its strong form is
-**directed panspermia**, proposed in
-a 1973 paper by Francis Crick — co-discoverer of the structure of DNA — and
-Leslie Orgel: the hypothesis that life on Earth was deliberately seeded by an
-advanced extraterrestrial civilization. Crick and Orgel offered it as a serious
-if speculative possibility rather than a claim they could demonstrate, and it has
-remained a minority position within science. It is also the point at which
-mainstream astrobiology and the Wheel of Heaven reading reach for the same words.
-
-## The Wheel of Heaven reading
-
-{% <claim type="inferred" id="woh-claim-0067"> %}The framework's account of terrestrial life is, in scientific vocabulary, a
-specific and detailed version of directed panspermia.{% </claim> %}
-
-On the reading developed from the [Raëlian](../raelism/) source material, life on
-Earth did not arise from unguided chemistry. It was **designed and synthesised**
-by the [Elohim](../elohim/) — an advanced civilization from a world outside the
-solar system — who assembled terrestrial flora, fauna, and ultimately humanity in
-laboratories and released them into a prepared biosphere, where they reproduced
-and spread naturally. The [Genesis](../genesis/) creation account is read as a
-compressed, partly garbled record of that project, and the
-[Cosmic Chain](../cosmic-chain/) as its wider setting: the Elohim were themselves
-created the same way, by an earlier civilization, in a sequence reaching back
-through deep time. These are foundational claims of the framework — stated here
-directly, as the corpus states them, and not endorsed by mainstream science.
-
-What the framework adds to Crick and Orgel is concreteness. Directed panspermia,
-in its scientific form, is an abstract possibility with no named agent; the
-corpus supplies the agent, the method — genetic design and laboratory synthesis,
-capabilities present-day biology is only beginning to approach — and a claimed
-contact history. The correspondence is genuine, but the framework does not claim
-that Crick, Orgel, or any mainstream researcher endorses its particular account.
-The point is narrower and worth stating carefully: science has independently
-entertained the general shape of the claim, even as it rejects the framework's
-specifics.
-
-The reading also reframes two of the discipline's open problems.
-
-**The origin-of-life problem.** Where abiogenesis research asks how life
-self-assembled on Earth, the framework answers that it did not: it was made. This
-does not dissolve the deeper question so much as relocate it — to the makers, and
-then to their makers, along the Cosmic Chain. The corpus accepts that regress
-openly rather than treating it as an embarrassment. It does not claim to know how
-the chain began, and marks the ultimate origin of life as lying beyond what the
-source material addresses.
-
-**The Fermi paradox.** The corpus reads the "great silence" not as evidence of
-absence but as the expected condition of a civilization kept, for most of its
-history, in deliberate ignorance of its origins. On this reading contact is not
-awaited but already recorded — in the
-[ancient astronaut](../ancient-astronaut-hypothesis/) traditions and in the
-modern Raëlian account. This resembles the mainstream Zoo hypothesis, in which
-advanced observers refrain from open contact; the framework notes the parallel
-while grounding its version in the canon rather than in speculation.
-
-Behind all of this stands a methodological point drawn from
-[Jean Sendy](../jean-sendy/), whose *L'Ère du Verseau* (1970) the corpus treats
-as a principal source. Biology, Sendy argued, has only one example to reason from
-— terrestrial life — and any "general laws" drawn from a single case stay
-provisional. A second example, whether found by science or supplied by contact,
-would change the discipline's footing entirely. Mainstream astrobiology pursues
-that second example through telescopes and probes; the framework holds that the
-source material already supplies it — a claim it presses without pretending that
-science has accepted it.
-
-## Mainstream and critical perspectives
-
-The framework's reading is a minority position, and the scientific case against
-it deserves to be stated plainly.
-
-The mainstream default is **abiogenesis**: life arose from chemistry on the early
-Earth, with no designer. The position is not proven — the origin of life is
-genuinely unsolved — but it is the more parsimonious hypothesis, because it does
-not require a prior civilization whose own existence then needs explaining. That
-is the standing objection to directed panspermia in every form: it does not
-answer the origin-of-life question but only moves it elsewhere, and each move adds
-an unobserved civilization without shrinking the mystery. Crick and Orgel
-themselves advanced the idea tentatively, and Crick came to regard it as less
-necessary as prebiotic chemistry matured.
-
-For the framework's specific version the objections are sharper. There is no
-independent physical evidence — no laboratory signature, no artefact, no
-confirmed contact — for a designing civilization, and the claim rests on a
-contact narrative that mainstream science does not accept as data. **Carl
-Sagan**'s maxim that "extraordinary claims require extraordinary evidence" applies
-with full force, and by that standard the reading is unproven. The corpus does not
-dispute this. Its position is not that the directed-panspermia reading has cleared
-the scientific bar, but that it names a possibility science has itself raised,
-states its own claims openly, and keeps the line visible between what the source
-material asserts and what has been demonstrated.
-
-The real convergence is a narrow one, and worth holding onto: mainstream
-astrobiology and the framework agree that the origin and distribution of life is a
-real question, still unsettled, and among the most consequential a civilization
-can ask. They differ on whether the answer has already been given.
-
-## See also
-
-- [Wheel of Heaven](../wheel-of-heaven/)
-- [Elohim](../elohim/)
-- [Elohim Home Planet](../elohim-home-planet/)
-- [Cosmic Chain](../cosmic-chain/)
-- [Cosmic Competition](../cosmic-competition/)
-- [Plurality of Gods](../plurality-of-gods/)
-- [Genesis](../genesis/)
-- [Mass Effect](../mass-effect/)
-- [Ancient Astronaut Hypothesis](../ancient-astronaut-hypothesis/)
-- [Drake Equation](../drake-equation/)
-- [Jean Sendy](../jean-sendy/)
-- [Raël](../rael/)
-- [Raëlism](../raelism/)
-- [Message from the Designers](../message-from-the-designers/)
-- [Sendy's Conditions of Coherence](../sendys-conditions-of-coherence/)
-- [Neo-Euhemerism](../neo-euhemerism/)
-- [Comparative Mythology](../comparative-mythology/)
-- [Age of Aquarius](../../timeline/age-of-aquarius/)
-
-## References
-
-### Principal Raëlian and Sendy source
-
-Vorilhon, Claude (Raël). *Message from the Designers*. Tagman Press, 2005.
-
-Sendy, Jean. *L'Ère du Verseau*. Robert Laffont, 1970.
-
-Sendy, Jean. *La Lune, clé de la Bible*. Julliard, 1968. English: *The Moon: Outpost of the Gods*. Berkley, 1975.
-
-### Panspermia and directed panspermia
-
-Crick, Francis H. C., and Leslie E. Orgel. "Directed Panspermia." *Icarus* 19, no. 3 (1973): 341–346.
-
-Crick, Francis. *Life Itself: Its Origin and Nature*. Simon & Schuster, 1981.
-
-Hoyle, Fred, and Chandra Wickramasinghe. *Lifecloud: The Origin of Life in the Universe*. J. M. Dent, 1978.
-
-### Ancient and classical sources
-
-Lucretius. *De Rerum Natura*. Various editions; principal English translation A. E. Stallings, Penguin, 2007.
-
-Plutarch. *De Facie in Orbe Lunae* (*The Face in the Moon*). Various editions.
-
-### Renaissance and early-modern engagement
-
-Bruno, Giordano. *De l'infinito universo et mondi*. 1584. English: *On the Infinite Universe and Worlds*. Various translations.
-
-Kepler, Johannes. *Somnium*. 1634 (posthumous). English: *Kepler's Somnium: The Dream, or Posthumous Work on Lunar Astronomy*. University of Wisconsin Press, 1967.
-
-Fontenelle, Bernard le Bovier de. *Entretiens sur la pluralité des mondes*. 1686. English: *Conversations on the Plurality of Worlds*. University of California Press, 1990.
-
-Huygens, Christiaan. *Cosmotheoros*. 1698 (posthumous). Various editions.
-
-### 19th-century engagement
-
-Flammarion, Camille. *La pluralité des mondes habités*. Mallet-Bachelier, 1862.
-
-Lowell, Percival. *Mars*. Houghton Mifflin, 1895.
-
-Lowell, Percival. *Mars and Its Canals*. Macmillan, 1906.
-
-### 20th-century engagement
-
-Tsiolkovsky, Konstantin. *The Will of the Universe: The Unknown Intelligence*. 1928. English: various translations.
-
-Shklovsky, I. S., and Carl Sagan. *Intelligent Life in the Universe*. Holden-Day, 1966.
-
-Sagan, Carl. *Cosmos*. Random House, 1980.
-
-Sagan, Carl. *Pale Blue Dot: A Vision of the Human Future in Space*. Random House, 1994.
-
-Sagan, Carl. *The Demon-Haunted World: Science as a Candle in the Dark*. Random House, 1995.
-
-Sagan, Carl. *Contact*. Simon & Schuster, 1985.
-
-Drake, Frank, and Dava Sobel. *Is Anyone Out There?: The Scientific Search for Extraterrestrial Intelligence*. Delacorte Press, 1992.
-
-Ward, Peter, and Donald Brownlee. *Rare Earth: Why Complex Life Is Uncommon in the Universe*. Copernicus, 2000.
-
-### Contemporary astrobiology
-
-Cockell, Charles S. *Astrobiology: Understanding Life in the Universe*. 2nd edition, Wiley-Blackwell, 2020.
-
-Catling, David C., and James F. Kasting. *Atmospheric Evolution on Inhabited and Lifeless Worlds*. Cambridge University Press, 2017.
-
-Lane, Nick. *The Vital Question: Energy, Evolution, and the Origins of Complex Life*. W. W. Norton, 2015.
-
-Lane, Nick. *Transformer: The Deep Chemistry of Life and Death*. W. W. Norton, 2022.
-
-Szostak, Jack W. "The Origin of Life on Earth." *Scientific American* 301, no. 3 (2009): 54-61.
-
-Walker, Sara Imari. *Life as No One Knows It: The Physics of Life's Emergence*. Riverhead Books, 2024.
-
-Cronin, Lee, and Sara Imari Walker. "Beyond Prebiotic Chemistry." *Science* 352, no. 6290 (2016): 1174-1175.
-
-### Fermi Paradox engagement
-
-Webb, Stephen. *If the Universe Is Teeming with Aliens... Where Is Everybody?: Seventy-Five Solutions to the Fermi Paradox and the Problem of Extraterrestrial Life*. 2nd edition, Springer, 2015.
-
-Cixin, Liu. *The Three-Body Problem*. Tor Books, 2014 (English translation).
-
-### ʻOumuamua and contemporary engagement
-
-Loeb, Avi. *Extraterrestrial: The First Sign of Intelligent Life Beyond Earth*. Houghton Mifflin Harcourt, 2021.
-
-Bialy, Shmuel, and Abraham Loeb. "Could Solar Radiation Pressure Explain ʻOumuamua's Peculiar Acceleration?" *The Astrophysical Journal Letters* 868, no. 1 (2018): L1.
-
-### UAP and non-human intelligence
-
-Office of the Director of National Intelligence. *Preliminary Assessment: Unidentified Aerial Phenomena*. June 2021.
-
-NASA UAP Independent Study Team. *Final Report*. September 2023.
-
-### Mainstream astrobiology research programs
-
-NASA Astrobiology Institute publications. <https://nai.nasa.gov>.
-
-European Space Agency Exobiology programs. <https://www.esa.int>.
-
-### Web resources
-
-"Astrobiology." *Wikipedia*. <https://en.wikipedia.org/wiki/Astrobiology>.
-
-"Directed panspermia." *Wikipedia*. <https://en.wikipedia.org/wiki/Directed_panspermia>.
-
-"Astrobiology (science)." *Encyclopædia Britannica*. <https://www.britannica.com/science/astrobiology>.
-
-"Drake equation." *Wikipedia*. <https://en.wikipedia.org/wiki/Drake_equation>.
-
-"Fermi paradox." *Wikipedia*. <https://en.wikipedia.org/wiki/Fermi_paradox>.
-
-"Exoplanet." *Wikipedia*. <https://en.wikipedia.org/wiki/Exoplanet>.
-
-"Search for extraterrestrial intelligence." *Wikipedia*. <https://en.wikipedia.org/wiki/Search_for_extraterrestrial_intelligence>.
-
-"Giordano Bruno." *Wikipedia*. <https://en.wikipedia.org/wiki/Giordano_Bruno>.
-
-"Camille Flammarion." *Wikipedia*. <https://en.wikipedia.org/wiki/Camille_Flammarion>.
-
-"NASA Astrobiology Institute." *NASA*. <https://nai.nasa.gov>.
+How life began on Earth is not known.
+Fossils of microorganisms are about 3.4 billion years old, and chemical traces may be older.{{ <cite id="13" text="[13]" title="Understanding Evolution, Hydrothermal Vents" /> }}
+Exobiologists took up the question from the start, because the conditions under which life arose here suggest where to look for it elsewhere.{{ <cite id="4" text="[4]" title="Dick and Strick, p. 29" /> }}
+In 1953 Stanley Miller, working with Harold Urey, sent sparks through a flask of simple gases and obtained amino acids, the building blocks of proteins, within days.{{ <cite id="a-production-of-amino-acids-under-possible-primitive-earth-conditions" text="[12]" title="Miller, Production of Amino Acids" /> }}
+Later work has concentrated on RNA, a relative of DNA that stores information and, as Sidney Altman and Thomas Cech found in 1982, can also speed up reactions.{{ <cite id="4" text="[4]" title="Dick and Strick, pp. 71, 128–129" /> }}
+Another line of work looks to hot springs on the ocean floor, which John Corliss, John Baross and a colleague proposed in 1981 as the birthplace of life.{{ <cite id="4" text="[4]" title="Dick and Strick, pp. 109, 267" /> }}{{ <cite id="13" text="[13]" title="Understanding Evolution, Hydrothermal Vents" /> }}
+How a first cell could have come together unaided is still an open question.{{ <cite id="40" text="[40]" title="Endres 2025" /> }}
+
+Some ingredients also form in space.
+Amino acids were identified in 1970 in the Murchison meteorite, which had fallen in Australia the year before.{{ <cite id="4" text="[4]" title="Dick and Strick, pp. 75–78" /> }}
+Samples of the asteroid Bennu, brought to Earth in 2023, contain 14 of the 20 amino acids of proteins and all five bases of DNA and RNA.
+The amino acids come in equal left-handed and right-handed forms, whereas life uses almost only the left-handed.{{ <cite id="14" text="[14]" title="NASA, Bennu, January 2025" /> }}
+In December 2026 two teams added phosphorus compounds of the kind found in DNA and in the energy carrier ATP.
+NASA stresses that these are ingredients formed without life.{{ <cite id="15" text="[15]" title="NASA, Bennu, December 2026" /> }}
+
+### The limits of life
+
+Animals and microbes were found around hot springs on the floor of the Pacific in 1977, living without sunlight.{{ <cite id="10" text="[10]" title="NASA, History of Astrobiology" /> }}
+Since then *extremophiles*, organisms at home in extreme conditions, have been found in acid, brine, ice and deep rock.
+Microbes are active from about −20 °C to 122 °C, and some survive outside that range.{{ <cite id="16" text="[16]" title="Merino and others 2019" /> }}
+The *habitable zone* of a star is the range of distances at which a planet could keep liquid water on its surface.
+For the Sun one widely used estimate is 0.99 to 1.70 times the distance of the Earth.{{ <cite id="17" text="[17]" title="Kopparapu and others 2013" /> }}
+
+### Oceans under ice
+
+Several moons far outside that zone are thought to keep liquid water under their ice.
+Saturn's moon Enceladus throws its ocean into space as a plume, which the Cassini spacecraft sampled.
+Phosphates were identified in the ice grains in 2023, and further organic molecules in 2025.{{ <cite id="18" text="[18]" title="NASA, Phosphorus in Enceladus" /> }}{{ <cite id="19" text="[19]" title="ESA, Enceladus" /> }}
+Europa Clipper, launched in October 2024, is to reach Jupiter in April 2030 and find out whether the moon Europa could support life.{{ <cite id="20" text="[20]" title="NASA, Europa Clipper" /> }}
+The European probe Juice should arrive in July 2031.{{ <cite id="21" text="[21]" title="ESA, Juice" /> }}
+The flying laboratory Dragonfly is to leave for Saturn's moon Titan in 2028 at the earliest, to study chemistry rather than to detect life.{{ <cite id="22" text="[22]" title="NASA, Dragonfly" /> }}
+
+### Planets of other stars
+
+NASA's archive listed 6,488 confirmed exoplanets on December 29, 2026.{{ <cite id="nasa-exoplanet-archive" text="[23]" title="NASA Exoplanet Archive" /> }}
+None is known to be inhabited.
+A *biosignature* is something that life would leave behind, such as a gas in an atmosphere.{{ <cite id="24" text="[24]" title="Schwieterman and others 2018" /> }}
+In the 1960s the British chemist James Lovelock proposed looking for gases that should destroy each other, such as oxygen and methane, and therefore must be constantly renewed; the idea led him to the Gaia hypothesis (see {% <wiki slug="living-earth"> %}Living Earth{% </wiki> %}).{{ <cite id="4" text="[4]" title="Dick and Strick, pp. 83–84" /> }}
+
+## Claims in dispute
+
+A review of December 2026 compared eleven claims of life or technology beyond Earth made between 1906 and 2024.
+None had excluded every lifeless explanation, and none was supported by a second, independent line of evidence.{{ <cite id="8" text="[8]" title="Haqq-Misra, Standards of Evidence" /> }}
+Three recent cases have drawn the most attention.
+
+**Mars.** In July 2024 the rover Perseverance found a spotted rock, “Cheyava Falls”, in an ancient river valley and drilled a core named “Sapphire Canyon”.
+The spots contain two iron minerals: vivianite, which on Earth is often found around decaying organic matter, and greigite, which some microbes produce.
+In September 2025 the team called this a *potential* biosignature.
+Its project scientist, Katie Stack Morgan, said that lifeless explanations were “less likely” but could not be ruled out.{{ <cite id="25" text="[25]" title="NASA, Cheyava Falls" /> }}
+A decision needs laboratories on Earth, but in January 2026 the American Congress declined to support the existing Mars Sample Return program.{{ <cite id="26" text="[26]" title="Planetary Society, FY 2026 budget" /> }}
+A bill passed by Congress in December 2026 tells NASA to propose a new plan.{{ <cite id="27" text="[27]" title="SpacePolicyOnline, December 18, 2026" /> }}
+
+**Venus.** In September 2020 a team led by the British astronomer Jane Greaves reported phosphine in the clouds, a gas for which they knew no lifeless source there.{{ <cite id="28" text="[28]" title="Greaves and others 2020" /> }}
+Other astronomers, using the same data, found no significant signal.{{ <cite id="29" text="[29]" title="Snellen and others 2020" /> }}
+Her team has defended the finding, and the question is open.{{ <cite id="8" text="[8]" title="Haqq-Misra, section 3.6" /> }}
+
+**K2-18 b.** This planet is larger than the Earth and smaller than Neptune.
+A team led by Nikku Madhusudhan of Cambridge reported a hint of dimethyl sulfide in 2023 and stronger signs in April 2025, and asked for more observations.
+On Earth the gas comes mostly from marine microbes.{{ <cite id="30" text="[30]" title="Madhusudhan and others 2025" /> }}
+Other groups found that the signal disappears when more gases are considered,{{ <cite id="31" text="[31]" title="Welbanks and others 2025" /> }} and further observations, with Madhusudhan among the authors, gave no strong evidence for the gas, which can also form without life.{{ <cite id="32" text="[32]" title="Hu and others 2025" /> }}
+In September 2026 Madhusudhan's group reported hints of complex molecules on this and two similar planets.{{ <cite id="33" text="[33]" title="Binet and others 2026" /> }}
+
+## Panspermia
+
+*Panspermia* is the idea that life travels between worlds.
+The Swedish chemist Svante Arrhenius gave it a physical form in *Worlds in the Making* (1908): the pressure of starlight could drive bacterial spores from one planetary system to another.
+In that case, he wrote, “all organic beings in the whole universe should be related to one another”.
+He saw little chance of proving it.{{ <cite id="arrhenius-worlds-in-the-making" text="[34]" title="Arrhenius, Worlds in the Making, pp. 212–230" /> }}
+
+In *directed panspermia* the journey is intended.
+Francis Crick, who had shared the Nobel Prize for the structure of DNA, and the chemist Leslie Orgel presented the idea at a conference in Soviet Armenia in 1971 and published it in *Icarus* in 1973.
+Another civilization, they suggested, might have sent microbes to the young Earth in a spacecraft.
+They pointed to the single genetic code of all life and to its use of the rare metal molybdenum, called these “weak facts” and called the idea a “bold speculation”.
+The second argument lost force because molybdenum is more plentiful in sea water.{{ <cite id="crick-orgel-directed-panspermia" text="[35]" title="Crick and Orgel, Directed Panspermia" /> }}{{ <cite id="36" text="[36]" title="Orlic, Origins of Directed Panspermia" /> }}
+
+From the 1970s the astronomers Fred Hoyle and Chandra Wickramasinghe argued that dust between the stars is partly biological, and from 1981 that comets brought living microbes to Earth and still do.
+By Wickramasinghe's own account the prevailing view is against them.{{ <cite id="37" text="[37]" title="Wickramasinghe and others 2018" /> }}
+
+The usual objections are two.
+Radiation would kill most travelers, so that they would arrive “broken and dead”.{{ <cite id="38" text="[38]" title="Wesson 2010" /> }}
+Against this, clumps of the bacterium *Deinococcus* half a millimeter thick survived three years outside the International Space Station, long enough, the authors say, for the shortest trips between Mars and Earth; inside rock, microbes would be better protected still.{{ <cite id="39" text="[39]" title="Kawaguchi and others 2020" /> }}
+The second objection is that panspermia moves the origin of life to another place without explaining it.
+The biophysicist Robert Endres of Imperial College London wrote in 2025 that a deliberate seeding of the Earth might violate the rule of preferring the simpler explanation, yet that directed panspermia remains “a speculative but logically open alternative”.{{ <cite id="40" text="[40]" title="Endres 2025" /> }}
+
+## Criticism
+
+The best-known critic was the American paleontologist George Gaylord Simpson.
+In *Science* in 1964 he found exobiology a curious development, since “this ‘science’ has yet to demonstrate that its subject matter exists!”
+He thought life around other stars probable but beyond our power to study, held that humanlike beings there were extremely improbable, and called the search a gamble at “the most adverse odds in history”.
+He asked that at least a part of the money go to the study of living things on Earth.{{ <cite id="41" text="[41]" title="Simpson, Nonprevalence of Humanoids, pp. 769, 774–775" /> }}
+The phrase “a science in search of a subject”, sometimes linked with him, is the title of a friendly article by the writer Isaac Asimov in 1965.{{ <cite id="4" text="[4]" title="Dick and Strick, p. 31" /> }}
+
+Defenders replied within months that the field did have data, from a meteorite, a Moon probe and a first radio search.{{ <cite id="4" text="[4]" title="Dick and Strick, pp. 30–31" /> }}
+A later answer is that astrobiology studies “the living universe”, and that life on Earth is itself part of its subject.{{ <cite id="42" text="[42]" title="Chyba and Hand 2005" /> }}
+The difficulty behind the criticism remains: conclusions about life in general rest on a single example.{{ <cite id="40" text="[40]" title="Endres 2025" /> }}
+
+## In Wheel of Heaven
+
+In the messages of the Raëlian books, life on other worlds is a fact and the making of life is a science.
+Yahweh, who speaks for the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}, tells of “an infinity of worlds inhabited by beings of humanoid type” ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={23}> %}*The Book Which Tells the Truth* 7:23{% </libref> %}), and calls people who wonder whether life elsewhere is possible “bounded brains” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={36}> %}*Extraterrestrials Took Me to Their Planet* 2:36{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[44]" title="Extraterrestrials Took Me to Their Planet 2:36" /> }}
+His people first made living cells on their own planet, then chose the Earth ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={2}> %}first book, 2:2{% </libref> %}) and created its plants, animals and human beings.
+They too had been created by others ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={58}> %}5:58{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[43]" title="The Book Which Tells the Truth 2:2; 4:49; 5:58; 7:23" /> }}
+
+Astrobiology assumes that life arises by itself where conditions allow; Wheel of Heaven holds, with the messages, that all life on Earth was designed and made by the Elohim.
+{% <claim type="inferred" id="woh-claim-0067"> %}In the terms of the field, this is a case of directed panspermia{% </claim> %}, but a fuller one: Crick and Orgel's senders dispatched microbes, while the Elohim came in person and built whole organisms here.
+On this reading the Earth is one inhabited world among many, and the messages name two others, relatively near, with beings like us made by the same creators ({% <libref book="the-book-which-tells-the-truth" chapter={4} verse={49}> %}4:49{% </libref> %}).
