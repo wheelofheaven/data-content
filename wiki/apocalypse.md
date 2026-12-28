@@ -1,359 +1,352 @@
 +++
 title = "Apocalypse"
 slug = "apocalypse"
-description = "Apocalypse (Greek: ἀποκάλυψις, apokalypsis, 'uncovering, unveiling, revelation') is, in its plain Greek meaning, the disclosure of what has been concealed. On the reading developed in the Raëlian source material and adopted by the Wheel of Heaven corpus, the Apocalypse is the contemporary period — coextensive with the Age of Aquarius, opening in 1946 — during which the framework's content becomes available to humanity for direct evaluation, the religious vocabulary of the preceding two and a half millennia is replaced by accurate scientific account, and the cumulative work of the prophetic tradition reaches its culmination."
+description = "An apocalypse is a revelation of hidden things and, in modern use, the end of the world. The word, the Jewish and Christian texts, their origins and influence."
 template = "wiki-page.html"
 toc = true
 aliases = ["/wiki/age-of-apocalypse/"]
 
 [extra]
-seo_description = "What apocalypse means as revelation, and how Raëlian sources and Wheel of Heaven interpret it in relation to the contemporary Age of Aquarius."
 same_as = ["https://www.wikidata.org/wiki/Q696203", "https://en.wikipedia.org/wiki/Apocalypse"]
 category = "Events & Narratives"
-editorial_pass = "2026-05"
+editorial_pass = "2026-12"
 entry_type = "concept"
-claim_type = "framework"
+claim_type = "direct"
 core_claim_ids = ["woh-claim-0015", "woh-claim-0031"]
 core_versions = { woh-claim-0015 = "0.1.0", woh-claim-0031 = "0.1.0" }
-alternative_names = ["Revelation", "ἀποκάλυψις", "Age of Apocalypse", "Age of Revelation"]
+summary = "Apocalypse is the Greek word for an uncovering or revelation. It names a kind of Jewish and Christian writing, from 1 Enoch and Daniel to the Book of Revelation, in which a seer is shown the secrets of heaven and the course of history. In modern use it means the end of the world."
+alternative_names = ["Revelation", "Apokalypsis (Greek)", "Age of Apocalypse"]
 timeline = ["aquarius"]
 see_also = [
-    { title = "Macrobiology", path = "wiki/macrobiology", description = "The biology of humanity-as-organism, for which 1945 marks the planetary nervous system switching on." },
-    { title = "Golden Age", path = "wiki/golden-age", description = "The civilizational outcome the Apocalypse opens toward once the transition is navigated." },
-    { title = "Prophet", path = "wiki/prophet", description = "The tradition whose cumulative work the Apocalypse brings to culmination." },
-    { title = "Embassy", path = "wiki/embassy", description = "The planned open return made operationally possible during this period." },
-    { title = "Elohim", path = "wiki/elohim", description = "The alliance whose content becomes available for direct evaluation in the Apocalypse." },
-    { title = "Raël", path = "wiki/rael", description = "The prophet through whom the framework content of the Apocalypse was delivered." },
-    { title = "The Scrolls That Woke in Year One", path = "articles/the-scrolls-that-woke-in-year-one", description = "The Dead Sea Scrolls surfaced in year one of the era's calendar — the unveiling read against the manuscript find." },
-    { title = "Unsealed in Year One", path = "articles/unsealed-in-year-one", description = "The companion reading of the same find — Daniel's sealed book opened, and what the scrolls' contents say to the era." },
-    { title = "The Shape of Humanity", path = "articles/the-shape-of-humanity", description = "The Explainer reading 1945 as the moment the planetary organism's nervous system switched on alongside the power to end itself." },
-    { title = "Carl Jung", path = "wiki/carl-jung", description = "Jung's Aion and the two-fishes reading of the Piscean aeon now ending." },
-    { title = "The Reporter at the Razor's Edge", path = "articles/the-reporter-at-the-razors-edge", description = "Annie Jacobsen's books on the bomb, its secrecy and nuclear war, read as the record of the age that opened in 1945." },
+    { title = "Book of Enoch", path = "/wiki/book-of-enoch/", description = "The collection that holds the oldest known Jewish apocalypses." },
+    { title = "Heavenly Tablets", path = "/wiki/heavenly-tablets/", description = "The records in heaven that apocalyptic seers are allowed to read." },
+    { title = "World Age", path = "/wiki/world-age/", description = "Schemes that divide history into periods, in the apocalypses and elsewhere." },
+    { title = "Dead Sea Scrolls", path = "/wiki/dead-sea-scrolls/", description = "The manuscripts that changed the dating of the early apocalypses." },
+    { title = "Prophet", path = "/wiki/prophet/", description = "The older role from which the apocalyptic seer is often derived." },
+    { title = "Golden Age", path = "/wiki/golden-age/", description = "The happy time placed at the beginning or the end of history." },
+    { title = "Number of Man", path = "/wiki/number-of-man/", description = "The number 666 of Revelation 13:18 and its readings." },
+    { title = "Age of Aquarius", path = "/timeline/age-of-aquarius/", description = "The timeline chapter on the present age, with a section on Revelation." },
+]
+references = [
+    { title = "Reimagining Apocalypticism: Apocalyptic Literature in the Dead Sea Scrolls and Related Writings (Early Judaism and Its Literature 57)", author = "Lorenzo DiTommaso and Matthew Goff (eds.)", date = "2023", locator = "DiTommaso and Goff, pp. 1–25; Collins, pp. 35–57; Rowland, pp. 61–83; DiTommaso, pp. 85–110; Beyerle, pp. 119–121; Goff, pp. 201–217; Silverman, pp. 257–279", url = "https://www.sbl-site.org/wp-content/uploads/2024/12/9781628375336_txt.pdf", note = "Read directly in the open-access version." },
+    { title = "Introduction: Towards the Morphology of a Genre, Semeia 14", author = "John J. Collins", date = "1979", locator = "p. 9", note = "The standard definition of the genre. Quoted through Neujahr; also in DiTommaso and Goff, p. 3." },
+    { title = "Revelation as an apocalypse: Critical considerations on the literary genre apocalypse, Verbum et Ecclesia 46(1), a3553", author = "R. J. van Niekerk and Ernest van Eck", date = "2025", url = "https://doi.org/10.4102/ve.v46i1.3553", note = "Read directly. A review of the debate, used here for Smith, von Rad, Hanson, Hellholm and Yarbro Collins." },
+    { title = "Apocalypticism, Critical Dictionary of Apocalyptic and Millenarian Movements", author = "CenSAMM", date = "2021", url = "https://www.cdamm.org/articles/apocalypticism", note = "Read directly." },
+    { title = "A Greek-English Lexicon of the New Testament, entry ἀποκάλυψις (Strong's 602)", author = "Joseph Henry Thayer", date = "1889", url = "https://biblehub.com/thayers/602.htm", note = "Read directly in the online text." },
+    { id = "daniel", locator = "Daniel 2:28; 7–12", note = "Wheel of Heaven translation." },
+    { id = "1-enoch-the-book-of-the-watchers-book-of-parables-astronomical-book", locator = "1 Enoch 1:2; 14:8; 81:1–2", note = "Wheel of Heaven translation." },
+    { id = "book-of-enoch", locator = "1 Enoch 85–90; 91:12–17; 93:1–10", note = "R. H. Charles's translation of 1917." },
+    { title = "2 Esdras (4 Ezra), King James Version", author = "Anonymous", date = "1611", locator = "3:1, 28–31; 12:10–12; 14:10, 44–47", url = "https://www.earlyjewishwritings.com/text/2esdras.html", note = "Read directly. Chapters 3–14 are the Jewish apocalypse." },
+    { title = "2 Baruch (Syriac Apocalypse of Baruch), translated by R. H. Charles", author = "Anonymous", locator = "1:1; 24:1", url = "http://www.pseudepigrapha.com/pseudepigrapha/2Baruch.html", note = "Read directly in the online text." },
+    { id = "revelation", locator = "Revelation 1:1–11; 2–3; 5:1; 6:1–11:19; 13:18; 16; 17:9–10; 20:1–12; 21:1–4; 22:10", note = "American Standard Version." },
+    { title = "Revelation, Book of, Encyclopædia Britannica, 11th edition", author = "Robert Henry Charles", date = "1911", url = "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Revelation,_Book_of", note = "Read directly. Old, but a full survey of the date, the number of the beast and the schools of interpretation." },
+    { title = "Against Heresies, Book 5, chapter 30, translated by Alexander Roberts and William Rambaut", author = "Irenaeus of Lyon", date = "c. 180 CE", url = "https://www.newadvent.org/fathers/0103530.htm", note = "Read directly." },
+    { title = "The Apocalypse of Peter, in The Apocryphal New Testament", author = "M. R. James (trans.)", date = "1924", url = "https://www.earlychristianwritings.com/text/apocalypsepeter-mrjames.html", note = "Read directly." },
+    { title = "Apocalypse! The Evolution of Apocalyptic Belief (Frontline), interviews", author = "L. Michael White, Adela Yarbro Collins, Norman Cohn, Bernard McGinn, Paul Boyer and others", date = "1999", url = "https://www.pbs.org/wgbh/pages/frontline/shows/apocalypse/explanation/brevelation.html", note = "Read directly, with the pages on Daniel, Joachim of Fiore and American prophecy belief." },
+    { title = "Predicting the Past in the Ancient Near East: Mantic Historiography in Ancient Mesopotamia, Judah, and the Mediterranean World (Brown Judaic Studies 354)", author = "Matthew Neujahr", date = "2012", locator = "pp. 1–5, 117–120, 129–130, 223–225", url = "https://www.sbl-site.org/wp-content/uploads/2024/12/PredictingthePast_Meujahr_BJS.pdf", note = "Read directly in the open-access version." },
+    { title = "Apocalyptic Literature, Encyclopædia Britannica, 11th edition", author = "Robert Henry Charles", date = "1911", url = "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Apocalyptic_Literature", note = "Read directly. The classic statement of the derivation from prophecy." },
+    { title = "Millenarianism, Critical Dictionary of Apocalyptic and Millenarian Movements", author = "CenSAMM", date = "2021", url = "https://www.cdamm.org/articles/millenarianism", note = "Read directly." },
+    { title = "Dispensationalism, Critical Dictionary of Apocalyptic and Millenarian Movements", author = "Sean Durbin", date = "2022", url = "https://www.cdamm.org/articles/dispensationalism", note = "Read directly." },
+    { title = "Antichrist, Critical Dictionary of Apocalyptic and Millenarian Movements", author = "CenSAMM", date = "2021", url = "https://www.cdamm.org/articles/antichrist", note = "Read directly. Its lines on Islam rest on the historian David Cook." },
+    { title = "Qur'an 33:63; 54:1; 81:1–14", url = "/library/quran/", note = "54:1 from the Wheel of Heaven translation; the other passages paraphrased from the Arabic text." },
+    { title = "Zand-i Vohuman Yasn, translated by B. T. Anklesaria", author = "Anonymous", date = "1957", locator = "1.1–11", url = "http://www.avesta.org/mp/vohuman.html", note = "Read directly in the online edition by Joseph H. Peterson." },
+    { title = "The Poetic Edda, translated by Henry Adams Bellows", author = "Anonymous", date = "1923", locator = "Voluspo 57–59 and introduction", url = "https://www.gutenberg.org/ebooks/73533", note = "Read directly." },
+    { id = "the-book-which-tells-the-truth", locator = "5:3–4; 6:25", note = "The first dictated Message." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "2:23; 2:121; 3:178", note = "Chapter 2 is dictated Message; chapter 3, “The Keys”, is presented by Raël as dictated." },
+    { id = "lets-welcome-the-extraterrestrials", locator = "2:105; 2:184; 2:208", note = "Chapter 2, words attributed to Yahweh." },
+    { title = "International Raëlian Movement, Critical Dictionary of Apocalyptic and Millenarian Movements", author = "Robert Pearson Flaherty", date = "2021", url = "https://www.cdamm.org/articles/international-raelian-movement", note = "Read directly." },
+    { title = "Rethinking the Dates of the New Testament: The Evidence for Early Composition", author = "Jonathan Bernier", date = "2022", locator = "pp. 3–4, 15", url = "https://cdn.shopify.com/s/files/1/2773/2624/files/9781540961808-rethinking-the-dates-of-the-new-testament-the-evidence-for-early-composition-jonathan-bernier.pdf", note = "Read in the publisher's excerpt. Gives 93–96 CE as the majority date of Revelation; the author himself argues for early dates." },
+    { title = "Sirach (Ecclesiasticus), King James Version", author = "Ben Sira", date = "1611", locator = "22:22", url = "https://en.wikisource.org/wiki/Bible_(King_James)/Sirach", note = "Read directly, with the Greek text (mysteriou apokalypseos)." },
+    { title = "The War Scroll, c. 100 BCE", author = "Center for Online Judaic Studies", url = "https://cojs.org/The_War_Scroll-_c-_100_BCE/", note = "Read directly. Short description with an extract." },
+    { title = "Numerals in Early Greek New Testament Manuscripts: Text-Critical, Scribal and Theological Studies (PhD thesis, University of Edinburgh)", author = "Zachary John Cole", date = "2016", locator = "§§ 3.2.7 and 7.6; p. 80", url = "https://era.ed.ac.uk/handle/1842/21711", note = "Read directly. The author examined Papyrus 115 in person." },
+    { title = "Babylonian Talmud, tractate Sanhedrin, Soncino translation", author = "I. Epstein (ed.)", locator = "97a; 99a", url = "https://halakhah.com/sanhedrin/sanhedrin_99.html", note = "Read directly in the online text." },
+    { title = "Eschatology, The Jewish Encyclopedia", author = "Kaufmann Kohler", date = "1903", url = "https://www.jewishencyclopedia.com/articles/5849-eschatology", note = "Read directly." },
+    { title = "Amillennialism: Millennium Today, Christian History 61", author = "David F. Wright", date = "1999", url = "https://christianhistoryinstitute.org/magazine/article/amillennialism-millennium-today", note = "Read directly. By a church historian of the University of Edinburgh, for general readers." },
+    { title = "Norman Rufus Colin Cohn 1915–2007, Proceedings of the British Academy 161", author = "William Lamont", date = "2009", locator = "p. 87", url = "https://www.thebritishacademy.ac.uk/documents/1658/161p087.pdf", note = "Read directly. Used for the argument of The Pursuit of the Millennium." },
+    { title = "Debunking “When Prophecy Fails”, Journal of the History of the Behavioral Sciences 62(1), e70043", author = "Thomas Kelly", date = "2026", url = "https://doi.org/10.1002/jhbs.70043", note = "Read directly. Also used for the argument of Festinger, Riecken and Schachter." },
+    { title = "Dajjal, Critical Dictionary of Apocalyptic and Millenarian Movements", author = "Hugh Beattie", date = "2022", url = "https://www.cdamm.org/articles/dajjal", note = "Read directly." },
+    { title = "Mahdi, Encyclopædia Britannica, 11th edition", author = "Anonymous", date = "1911", url = "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Mahdi", note = "Read directly." },
+    { title = "Theravada Buddhism: A Chronology", author = "Access to Insight, Barre Center for Buddhist Studies", date = "2013", url = "https://www.accesstoinsight.org/history.html", note = "Read directly." },
+    { title = "Maitreya and the Wheel-turning King, Asian Literature and Translation 2(7), 1–29", author = "Anālayo", date = "2014", locator = "pp. 19–20", url = "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/maitreya.pdf", note = "Read directly. Translation and comparison of the three versions of the sutta." },
+]
+
+[extra.infobox]
+rows = [
+    ["type", "Greek word, literary genre and idea of the end"],
+    ["greek", "ἀποκάλυψις (*apokalypsis*), “uncovering”"],
+    ["jewish_examples", "1 Enoch; Daniel 7–12; 4 Ezra; 2 Baruch"],
+    ["christian_examples", "Book of Revelation; Apocalypse of Peter; Apocalypse of Paul"],
+    ["period", "3rd century BCE to 2nd century CE; later forms continue"],
+    ["usual_features", "Vision or heavenly journey; angelic interpreter; review of history; last judgment"],
+    ["proposed_sources", "Prophecy; wisdom; Mesopotamian prediction texts; Persian religion"],
+    ["modern_sense", "The end of the world, or a catastrophe on that scale"],
 ]
 +++
 
-**Apocalypse** (Greek: *ἀποκάλυψις*, *apokalypsis*) is, in its plain Greek meaning, an *uncovering* or *unveiling* — the disclosure of what was previously concealed. The English word entered medieval and early-modern usage through the Latin *apocalypsis* and the Vulgate's title for the New Testament's Book of Revelation (*Apocalypsis Iohannis*, "the Unveiling of John"). Across the medieval and early-modern centuries, the term acquired a secondary set of connotations — catastrophic destruction, end-of-the-world judgment, eschatological cataclysm — that the original Greek does not carry and that have come to dominate popular English usage. The two senses are now substantially distinct in contemporary English: the popular *apocalypse* names a destructive end; the technical *apocalypse* names a revelation of hidden truth.
+An **apocalypse** (Greek *apokalypsis*, “uncovering” or “revelation”) is, in the older sense of the word, a disclosure of things hidden in heaven or in the future.
+The word also names a kind of Jewish and Christian writing, known from the third century BCE onward, in which a seer receives such a disclosure from an angel or another heavenly being.
+The best-known examples are the second half of the Book of Daniel, parts of {% <wiki slug="book-of-enoch"> %}1 Enoch{% </wiki> %}, and the Book of Revelation, whose first word in Greek is *apokalypsis*.{{ <cite id="1" text="[1]" title="DiTommaso and Goff, Reimagining Apocalypticism, pp. 1–5" /> }}
 
-On the reading developed in the Raëlian source material and adopted by the Wheel of Heaven corpus, the Apocalypse is the *uncovering* in the original Greek sense — coextensive with the present period, the Age of Aquarius, opening in 1946, and continuing through the period during which humanity is in transition between the religious framing of the preceding ages and the scientific framing the framework articulates. The Apocalypse is the period during which the content the prophetic tradition has been preserving in religious vocabulary becomes intelligible in its own technical terms; during which the framework can be presented to a humanity now equipped to evaluate it; during which the alliance's planned open return to Earth becomes operationally possible. The destructive associations that English usage has accumulated are not the framework's reading of the term — though the period does contain real destructive events, treated below, that the apocalyptic literature of the first century preserved in vision form.
+In everyday modern English the word means the end of the world, or a catastrophe on that scale.{{ <cite id="4" text="[4]" title="Apocalypticism, CDAMM" /> }}
+The change came through the contents of the books, above all Revelation, which describe wars, plagues and a last judgment.
+In Daniel, 1 Enoch and Revelation the disaster is the way to something else: a lasting kingdom, a new heaven and a new earth.
 
-The reading is contested. Within the Christian theological traditions, the dominant readings of the term identify the Apocalypse with the Last Judgment, the eschaton, the second coming of Christ, and various more specific eschatological scenarios developed across two thousand years of theological elaboration. Within mainstream secular contexts, the popular catastrophic reading dominates, with "apocalyptic" functioning principally as a metaphor for any large-scale destructive event. Within the broader landscape of alternative interpretation, the Aquarian-age tradition (originating with the late-19th-century Theosophical movement and elaborated across the twentieth century) shares with the corpus's reading the precessional-age framing while differing substantially in the specific operational content. The corpus's reading positions itself against the popular catastrophic reading, partially aligned with the Aquarian-age tradition, and reframing the Christian eschatological tradition by treating its content as preserved memory of operational events rather than as supernatural prediction.
+Apocalyptic writing shaped early Christianity, Islamic teaching about the last day, and a long series of movements that expected the end in their own time.
+Scholars still debate where it came from, and whether teaching about the end belongs to its definition at all.
 
-## Etymology and terminology
+## Name
 
-The Greek noun *ἀποκάλυψις* (*apokalypsis*) is composed of the prefix *ἀπό-* (*apo-*, "away from") and the verbal root *καλύπτω* (*kalyptō*, "to cover, to hide, to veil"). The compound verb *ἀποκαλύπτω* (*apokalyptō*) means "to uncover, to unveil, to lay bare, to reveal." The noun therefore means, in plain Greek, *unveiling* or *uncovering* — the act of removing the covering so that what was concealed becomes visible.
+The Greek noun *apokalypsis* comes from *apokalyptein*, “to uncover”, made up of *apo* (“off, away”) and *kalyptein* (“to cover”).
+The nineteenth-century lexicographer Joseph Henry Thayer gives “a laying bare, making naked” as its literal sense, and notes that the biographer Plutarch (about 100 CE) uses it of baring the body.{{ <cite id="5" text="[5]" title="Thayer, Greek-English Lexicon, ἀποκάλυψις" /> }}
+The Greek Bible has it for nakedness in {% <libref book="1-samuel" chapter={20} verse={30}> %}1 Samuel 20:30{% </libref> %}, and Sirach, a Jewish book of the second century BCE, for the “disclosing of secrets” that ends a friendship (22:22).{{ <cite id="5" text="[5]" title="Thayer, Greek-English Lexicon, ἀποκάλυψις" /> }}{{ <cite id="29" text="[29]" title="Sirach 22:22" /> }}
+Paul, writing in the 50s CE, uses it for knowledge given by God: his gospel came to him “through revelation of Jesus Christ” ({% <libref book="galatians" chapter={1} verse={12}> %}Galatians 1:12{% </libref> %}).
 
-The opposition between *apokalypsis* and *kalypsis* is etymologically perfect, and Greek mythology preserves the matched pair in personified form. **Calypso** (*Καλυψώ*, *Kalypsṓ*), the daughter of Atlas in Homer's *Odyssey*, is the *kalýptousa* — the one who covers, the one who hides. Her name *is* the act she performs: Calypso conceals Odysseus on her island Ogygia for seven years. *Apokalypsis* is the operation that undoes what Calypso does: the removal of the covering, the disclosure of what had been hidden. The framework treats this etymological opposition as no accident — the language preserves, in its concrete imagery, the basic principle the framework reads in the term.
+The Book of Revelation opens with the words “The Revelation of Jesus Christ, which God gave him to show unto his servants” ({% <libref book="revelation" chapter={1} verse={1}> %}Revelation 1:1{% </libref> %}).
+From this opening the book took its title, and other works were later named after it.
+Morton Smith, a historian of ancient religion, found that “the literary form we call an apocalypse carries that title for the first time in the very late first or early second century”.{{ <cite id="3" text="[3]" title="Smith 1983, in van Niekerk and van Eck, Revelation as an apocalypse" /> }}
+Daniel and 1 Enoch, which are older, do not use it as a title.
 
-The Hebrew Bible has a near-equivalent in the verbal root *g-l-h* (<span class="hebrew">גלה</span>), "to uncover, to disclose, to reveal." The form *gilui* (<span class="hebrew">גילוי</span>) functions in Hebrew religious vocabulary much as *apokalypsis* does in Greek. The Septuagint regularly uses *apokalypsis* and its cognates to translate the Hebrew *galah* and its derivatives, particularly in contexts where the disclosure is of something previously hidden.
+Hebrew and Aramaic have a comparable verb, *g-l-h* or *g-l-y*, “to uncover, to reveal”.
+Daniel uses it when he tells the king of Babylon that “there is a God in heaven who reveals mysteries” (Aramaic *gale razin*, {% <libref book="daniel-woh" chapter={2} verse={28}> %}Daniel 2:28{% </libref> %}).
+Whether there was also a Semitic name for the genre is contested.{{ <cite id="1" text="[1]" title="Beyerle, in Reimagining Apocalypticism, p. 119" /> }}
 
-The word's drift from "unveiling" to "catastrophe" in popular English is a medieval and early-modern development. The Book of Revelation's vivid imagery — wars, plagues, beasts, bowls of wrath, the destruction of Babylon, the fall of stars — became so closely associated with the term that *apocalyptic* in vernacular usage came to mean "world-ending disastrous." The slippage is reflected in dictionary definitions: the *Oxford English Dictionary*'s primary modern sense is "an event involving destruction or damage on a great scale," with the etymological "revelation" sense relegated to secondary status. The framework's reading insists on the original meaning: an apocalypse is a *revealing*, and the Book of Revelation is a *book of revealing* — of disclosure of what has been concealed — even though parts of what it discloses are descriptions of destructive events.
+Modern scholars separate several related terms.
+An *apocalypse* is a text, *apocalypticism* is a view of the world, and *eschatology* is teaching about the last things (Greek *eschata*), which can occur without any vision.
+Paul Hanson, a scholar of the Hebrew Bible, added *apocalyptic eschatology*, an outlook that no longer expects God's plan to be fulfilled, as the prophets did, through “plain history, real politics and human instrumentality”.{{ <cite id="3" text="[3]" title="Hanson 1979, in van Niekerk and van Eck" /> }}
+The first academic study of the genre was published in 1832 by the German theologian Friedrich Lücke, in an introduction to Revelation.{{ <cite id="1" text="[1]" title="Reimagining Apocalypticism, pp. 1–5, 144–145" /> }}
 
-## Conventional understanding
+## The genre
 
-The Apocalypse has been one of the most theologically loaded concepts in Western religious tradition, with substantial elaboration across Christian, Jewish, Islamic, and broader cultural contexts.
+The definition in general use was drawn up by a group of the Society of Biblical Literature under John J. Collins, a historian of ancient Judaism, and published in the journal *Semeia* in 1979:
 
-### Christian eschatology
+> “a genre of revelatory literature with a narrative framework, in which a revelation is mediated by an otherworldly being to a human recipient, disclosing a transcendent reality which is both temporal, insofar as it envisages eschatological salvation, and spatial insofar as it involves another, supernatural world”{{ <cite id="2" text="[2]" title="Collins, Semeia 14, p. 9" /> }}
 
-In Christian theology, the Apocalypse is closely associated with — and often identified with — the doctrine of the *eschaton*, the "last things" (Greek *ta eschata*), comprising death, judgment, heaven, and hell as the four traditional categories of eschatological doctrine. The Book of Revelation is the principal textual source for Christian apocalyptic theology, with its imagery of the Lamb's victory, the seven seals, the seven trumpets, the seven bowls, the Beast, the Whore of Babylon, the Millennium, the New Jerusalem, and the Last Judgment providing the structural elements that subsequent Christian theology has elaborated.
+The group examined texts from 250 BCE to 250 CE and counted more than sixty examples.
+Collins later sorted them into two types.
+*Historical* apocalypses explain the course of history and its end, and *otherworldly* apocalypses describe a journey through heaven or the underworld.
+In 1986 the New Testament scholar Adela Yarbro Collins added the purpose: an apocalypse is meant to “interpret present, earthly circumstances in light of the supernatural world and of the future, and to influence both the understanding and the behaviour of the audience”.{{ <cite id="3" text="[3]" title="Yarbro Collins 1986, in van Niekerk and van Eck" /> }}
+The definition is a modern tool, as its authors stressed, and the ancient writers did not know it.{{ <cite id="1" text="[1]" title="DiTommaso and Goff, Reimagining Apocalypticism, pp. 3–4" /> }}
 
-Major Christian eschatological positions developed across two millennia include:
+Several features recur.
+Most apocalypses are written in the name of a figure from the distant past, such as Enoch, Daniel, Ezra or Baruch.
+The seer often retells known history as if it were still to come, a device called *vaticinium ex eventu*, “prophecy after the event”.
+Empires appear as beasts, periods are counted in weeks or sevens, an angel explains what is seen, and at the end the dead are judged.{{ <cite id="17" text="[17]" title="Charles, Apocalyptic Literature" /> }}{{ <cite id="1" text="[1]" title="Collins, in Reimagining Apocalypticism, p. 39" /> }}
 
-- **Premillennialism** holds that Christ will return before establishing a literal thousand-year reign on Earth (the Millennium), with the Apocalypse comprising a sequence of cataclysmic events leading up to and accompanying the return. Within premillennialism, **dispensationalist premillennialism** (developed by John Nelson Darby in the nineteenth century, popularized through the Scofield Reference Bible and modern figures like Hal Lindsey and the *Left Behind* literature) is particularly elaborate, with detailed schedules of Rapture, Tribulation, Antichrist, and Second Coming events.
-- **Postmillennialism** holds that Christ will return after a millennium of Christian-influenced peace and prosperity, with the Apocalypse functioning as the culminating revelation rather than as a sequence of preceding catastrophes.
-- **Amillennialism** (the historically dominant position in Catholic, Eastern Orthodox, and mainline Protestant traditions) treats the Millennium symbolically rather than literally, with the Apocalypse comprising the gradual unfolding of God's purposes across history culminating in the Last Judgment.
-- **Preterism** holds that most or all of the Apocalypse's content was fulfilled in the events of the first century CE, particularly the destruction of Jerusalem in 70 CE.
+The main examples are these; several of the dates are approximate.{{ <cite id="1" text="[1]" title="Reimagining Apocalypticism, pp. 2, 90, 97, 201" /> }}{{ <cite id="17" text="[17]" title="Charles, Apocalyptic Literature" /> }}
 
-The historically dominant Christian reading across the medieval and early-modern periods was strongly catastrophic and judicial: the Apocalypse as the dramatic end-time scenario in which divine judgment is rendered on history, the wicked are punished, the righteous are vindicated, and the world is renewed. This reading shaped Western art, literature, and political imagination across centuries — the Last Judgment imagery of medieval cathedrals, the apocalyptic political movements of the Reformation period, the elaborate eschatological structures of seventeenth- and eighteenth-century Christian theology, and the substantial popular apocalyptic literature of the modern period.
+| Work | Date | Preserved in | Content |
+|---|---|---|---|
+| Astronomical Book (1 Enoch 72–82) | 3rd century BCE | Aramaic fragments, Ge'ez | The paths of sun, moon and stars |
+| Book of the Watchers (1 Enoch 1–36) | 3rd century BCE | Aramaic and Greek in part, Ge'ez | Ascent to God's throne; tour of the world's edges |
+| Daniel 7–12 | About 164 BCE | Hebrew and Aramaic | Four beasts, seventy weeks, resurrection |
+| Animal Apocalypse; Apocalypse of Weeks (1 Enoch 85–90; 93 and 91) | 2nd century BCE | Aramaic fragments, Ge'ez | World history as animals, and in ten weeks |
+| Revelation | About 95 CE (disputed) | Greek | Seven seals, the beast, the {% <wiki slug="new-jerusalem"> %}new Jerusalem{% </wiki> %} |
+| 4 Ezra (2 Esdras 3–14) | About 100 CE | Latin and other versions | Why Jerusalem fell; the eagle vision |
+| 2 Baruch | About 100 CE | Syriac | The same question, answered through Baruch |
+| Apocalypse of Abraham | About 100 CE (uncertain) | Old Slavonic | Abraham's ascent to heaven |
+| Apocalypse of Peter | 2nd century CE | Greek in part, Ge'ez | The punishments of hell and the joys of heaven |
+| Apocalypse of Paul | Late 4th century CE | Many versions | A longer tour of both |
 
-### Jewish apocalyptic tradition
+## Jewish apocalypses
 
-Jewish apocalyptic tradition predates and shaped the Christian, with the Book of Daniel (canonical Hebrew Bible, dated principally to the second century BCE in its visionary chapters) as the foundational text. The substantial pseudepigraphical literature of the Second Temple period (1 Enoch, 2 Baruch, 4 Ezra, the Apocalypse of Abraham, the Sibylline Oracles in their Jewish layers) developed elaborate apocalyptic frameworks, with the Qumran sectarian writings (the War Scroll, the Pesharim) preserving particularly developed end-time scenarios. The Talmudic and rabbinic traditions subsequently developed the *acharit ha-yamim* ("end of days") concept and the *yom ha-din* ("day of judgment") theology, with the messianic-age expectation as a major component.
+### 1 Enoch
 
-Jewish messianic-eschatological tradition has typically distinguished between the *yemot ha-mashiach* (the days of the Messiah, a this-worldly period of restoration and peace) and *olam ha-ba* (the world to come, the post-historical state). Modern Jewish theology has produced a wide range of positions on apocalyptic expectations, from traditional Orthodox literal-historical readings to the various non-literal interpretations of Reform and Reconstructionist Judaism.
+The oldest known apocalypses are written in the name of {% <wiki slug="enoch"> %}Enoch{% </wiki> %}, the patriarch whom God “took”.
+Copies of two of them, the Astronomical Book and the Book of the Watchers, were found among the {% <wiki slug="dead-sea-scrolls"> %}Dead Sea Scrolls{% </wiki> %} in manuscripts of the first half of the second century BCE, and the texts themselves are placed in the third.{{ <cite id="1" text="[1]" title="Goff, in Reimagining Apocalypticism, p. 201" /> }}
+
+The book begins as a disclosure: “a vision from God was opened to him, and he had the vision of the Holy One and of heaven” ({% <libref book="book-of-enoch-woh" chapter={1} verse={2}> %}1 Enoch 1:2{% </libref> %}).
+Clouds and winds then carry the seer upward and “brought me into heaven” ({% <libref book="book-of-enoch-woh" chapter={14} verse={8}> %}14:8{% </libref> %}).
+Much of what he learns concerns stars, winds and the places of the dead.
+He also reads the {% <wiki slug="heavenly-tablets"> %}heavenly tablets{% </wiki> %}, on which “all the works of human beings” are written ({% <libref book="book-of-enoch-woh" chapter={81} verse={1}> %}81:1–2{% </libref> %}).{{ <cite id="1-enoch-the-book-of-the-watchers-book-of-parables-astronomical-book" text="[7]" title="1 Enoch 1:2; 14:8; 81:1–2" /> }}
 
-### Islamic eschatology
+The Apocalypse of Weeks, of the second century BCE, divides history into ten “weeks”.
+At the close of the tenth “the first heaven shall depart and pass away, And a new heaven shall appear”, and after it “there will be many weeks without number for ever” ({% <libref book="book-of-enoch" chapter={91} verse={16}> %}91:16–17{% </libref> %}).{{ <cite id="book-of-enoch" text="[8]" title="1 Enoch 91:12–17, trans. Charles" /> }}
 
-Islamic eschatology preserves substantial apocalyptic content in the Qur'an, the Hadith, and the broader Islamic theological tradition. The Day of Judgment (*Yawm al-Qiyāmah*) is one of the foundational doctrines of Islam, with elaborate descriptions of the resurrection, the weighing of deeds, the bridge over hellfire, paradise and hell. The signs of the Hour (*ʿAlāmāt al-Sāʿah*) — the major and minor signs preceding the Day of Judgment — are extensively elaborated in Hadith literature, including the appearance of the Mahdi, the descent of Jesus, the emergence of the Dajjāl (the Antichrist figure), and various cosmic events. Sunni and Shia traditions differ on specific aspects, particularly concerning the Mahdi's identity and role.
+### Daniel
 
-### Modern secular usage
+Daniel is the only apocalypse in the {% <wiki slug="hebrew-bible"> %}Hebrew Bible{% </wiki> %}.
+Its hero lives at the Babylonian court in the sixth century BCE, but historians date the visions to about 164 BCE, when the Seleucid king Antiochus IV had banned Jewish worship and desecrated the Temple.{{ <cite id="1" text="[1]" title="DiTommaso and Goff, Reimagining Apocalypticism, p. 2" /> }}{{ <cite id="15" text="[15]" title="Cohn and White, in Apocalypse! (Frontline), on Daniel" /> }}
+Four beasts rise from the sea, standing for four empires.
+Then a court sits, “and the books were opened” ({% <libref book="daniel-woh" chapter={7} verse={10}> %}Daniel 7:10{% </libref> %}), and “one like a son of man” receives “an everlasting dominion” ({% <libref book="daniel-woh" chapter={7} verse={13}> %}7:13–14{% </libref> %}).
+
+The last chapter speaks plainly of a resurrection of the dead: “many of them that sleep in the dust of the earth shall awake, some to everlasting life, and some to shame and everlasting contempt” ({% <libref book="daniel-woh" chapter={12} verse={2}> %}12:2{% </libref> %}).
+Daniel is then told to “shut up the words, and seal the book, even to the time of the end” ({% <libref book="daniel-woh" chapter={12} verse={4}> %}12:4{% </libref> %}).{{ <cite id="daniel" text="[6]" title="Daniel 7:10–14; 12:2–4" /> }}
+Such commands explained to the first readers why a book said to be centuries old had appeared only now.{{ <cite id="17" text="[17]" title="Charles, Apocalyptic Literature" /> }}
 
-In modern secular usage, "apocalypse" and "apocalyptic" have detached from their religious origins almost entirely. An "apocalyptic" film, novel, or political scenario is one involving large-scale destruction; "post-apocalyptic" describes the world after such destruction. The pattern of usage in twentieth- and twenty-first-century English-language media — from *Apocalypse Now* (1979) through *The Road* (2006) and the substantial post-apocalyptic genre — treats the term as essentially synonymous with civilizational collapse, typically through nuclear war, pandemic, environmental catastrophe, or extraterrestrial invasion. The original Greek meaning has been substantially lost in this usage.
+### 4 Ezra and 2 Baruch
 
-### The corpus's relationship to the conventional readings
+Two apocalypses of about 100 CE respond to the Roman destruction of Jerusalem in 70 CE.{{ <cite id="1" text="[1]" title="Reimagining Apocalypticism, on 4 Ezra and 2 Baruch" /> }}
+Both set their story at the time of the earlier, Babylonian destruction of 587 BCE.
+In 4 Ezra the seer asks why God lets “Babylon” rule over Zion when its deeds are no better (3:28–31).
+An angel shows him an eagle and tells him that it “is the kingdom which was seen in the vision of thy brother Daniel. But it was not expounded unto him” (12:11–12), so that Daniel's fourth beast now becomes Rome.
+“The world hath lost his youth, and the times begin to wax old”, Ezra hears (14:10).
+At the end he dictates books by inspiration, some to be published openly and “the seventy last” to be kept for “such as be wise among the people” (14:45–46).{{ <cite id="9" text="[9]" title="2 Esdras 3:28–31; 12:10–12; 14:10, 44–47" /> }}
+
+In 2 Baruch the scribe of Jeremiah is told that “the days come and the books shall be opened in which are written the sins of all those who have sinned” (24:1).{{ <cite id="10" text="[10]" title="2 Baruch 1:1; 24:1, trans. Charles" /> }}
+
+### Related writings
+
+The War Scroll from Qumran (about 100 BCE) is not an apocalypse in form, but it shares the outlook.
+It sets out the last battle, in which the Sons of Light, with God and the angels on their side, defeat the Sons of Darkness.{{ <cite id="30" text="[30]" title="The War Scroll, Center for Online Judaic Studies" /> }}{{ <cite id="1" text="[1]" title="Beyerle, in Reimagining Apocalypticism, pp. 120–121" /> }}
+The *Sibylline Oracles* are twelve books of Greek verse in the name of the Sibyl, a prophetess of the pagan world.
+The oldest parts were written by Egyptian Jews between about 165 BCE and 135 CE, and foretell wars, disasters and the ruin of hostile nations, above all Rome.{{ <cite id="1" text="[1]" title="DiTommaso, in Reimagining Apocalypticism, p. 102" /> }}
+
+## Christian apocalypses
+
+### The Gospels
+
+A speech of {% <wiki slug="jesus"> %}Jesus{% </wiki> %} in Mark 13, a Gospel usually dated to about 70 CE, is often called the “little apocalypse”.
+{% <libref book="matthew" chapter={24} verse={1}> %}Matthew 24{% </libref> %} and {% <libref book="luke" chapter={21} verse={5}> %}Luke 21{% </libref> %} give their own versions of it.{{ <cite id="17" text="[17]" title="Charles, Apocalyptic Literature, on Mark 13" /> }}
+The speech foretells wars, the desecration of the Temple, a darkened sun, and “the Son of man coming in clouds with great power and glory” ({% <libref book="mark" chapter={13} verse={26}> %}Mark 13:26{% </libref> %}).
+It says that “This generation shall not pass away, until all these things be accomplished”, and also that “of that day or that hour knoweth no one” ({% <libref book="mark" chapter={13} verse={30}> %}13:30–32{% </libref> %}).
+
+### The Book of Revelation
+
+The author calls himself John and writes from the island of Patmos to seven churches in the Roman province of Asia ({% <libref book="revelation" chapter={1} verse={9}> %}Revelation 1:9–11{% </libref> %}).
+Unlike Enoch or Daniel, his name is not a pseudonym borrowed from the past.{{ <cite id="3" text="[3]" title="van Niekerk and van Eck, Revelation as an apocalypse" /> }}
+He never says that he was an apostle.
+Justin Martyr, in the middle of the second century CE, was the first to take him for the apostle John, and this became the usual view in the Church.
+Dionysius, bishop of Alexandria (about 255 CE), disagreed, because the language, style and ideas differ from those of the Gospel of John.
+The biblical scholar R. H. Charles wrote in 1911 that later criticism had largely confirmed Dionysius, and ascribed the two books to different authors of one circle.{{ <cite id="12" text="[12]" title="Charles, Revelation, Book of" /> }}
+
+The plan of the book rests on groups of seven: letters to the seven churches (chapters 2–3), seven seals (6:1–8:1), seven trumpets (8:2–11:19) and seven bowls of wrath (chapter 16).
+John sees a book “close sealed with seven seals” ({% <libref book="revelation" chapter={5} verse={1}> %}5:1{% </libref> %}), and as the seals are opened, war, famine and death ride out.
+A beast rules the earth, a woman named Babylon sits on “seven mountains” ({% <libref book="revelation" chapter={17} verse={9}> %}17:9{% </libref> %}), and Satan is bound “for a thousand years” ({% <libref book="revelation" chapter={20} verse={2}> %}20:2{% </libref> %}).
+The dead are judged from open books, and there appears “a new heaven and a new earth” ({% <libref book="revelation" chapter={21} verse={1}> %}21:1{% </libref> %}).{{ <cite id="revelation" text="[11]" title="Revelation 5:1; 17:9; 20:2, 12; 21:1" /> }}
+
+Daniel was told to seal his book, and John is told the opposite: “Seal not up the words of the prophecy of this book; for the time is at hand” ({% <libref book="revelation" chapter={22} verse={10}> %}22:10{% </libref> %}).
+He expected the events soon.
+
+**Date.** Irenaeus, bishop of Lyon, wrote about 180 CE that the vision was seen “almost in our day, towards the end of Domitian's reign”, that is, shortly before 96.{{ <cite id="13" text="[13]" title="Irenaeus, Against Heresies 5.30.3" /> }}
+Most scholars accept this.{{ <cite id="28" text="[28]" title="Bernier, Rethinking the Dates of the New Testament, pp. 3–4" /> }}
+A minority date the book before 70 CE, because the Temple seems to be standing in {% <libref book="revelation" chapter={11} verse={1}> %}11:1–2{% </libref> %} and because the sixth of the seven kings in {% <libref book="revelation" chapter={17} verse={10}> %}17:10{% </libref> %} can be counted as Nero.
+Modern defenders of the early date include the New Testament scholars John A. T. Robinson (1976), who proposed 68 CE, and Jonathan Bernier (2022).{{ <cite id="28" text="[28]" title="Bernier, Rethinking the Dates of the New Testament, pp. 4, 15" /> }}
+Charles explained these passages as older material taken into a book finished under Domitian.{{ <cite id="12" text="[12]" title="Charles, Revelation, Book of" /> }}
 
-The corpus's reading is positioned against the popular catastrophic reading and partially aligned with the recovered Greek-etymological sense that some scholarly traditions preserve. It reframes the Christian eschatological tradition by treating its content as preserved memory of operational alliance events rather than as supernatural prediction or theological allegory. It engages the Jewish apocalyptic literature as containing alliance-contact material in vision form. It registers the Islamic eschatological tradition as preserving structurally parallel content with culturally specific elaboration. And it explicitly rejects the modern secular catastrophic-reading as a degraded popular sense that has lost the term's actual meaning.
-
-## In primary sources
-
-The textual basis for the framework's reading of the Apocalypse rests principally on the apocalyptic literature of the late Second Temple and early Christian periods, with several specific passages from the Hebrew Bible and the New Testament treated by the corpus as preserving particular operational content.
-
-### The apocalyptic literature
-
-The genre of apocalyptic literature, in mainstream scholarly usage, comprises a body of texts produced principally in the period from the third century BCE through the second century CE, predominantly in Jewish and early Christian contexts. The core texts include:
-
-- **The Book of Daniel** (Hebrew Bible, dated principally to the second century BCE in its visionary chapters), particularly chapters 7–12 with their vision of the four beasts, the Son of Man, and the schedule of historical periods.
-- **The Book of Revelation** (New Testament, conventionally dated to the late first century CE), attributed to John of Patmos.
-- **1 Enoch** (a Jewish pseudepigraphical work compiled across several centuries from the third century BCE onward), preserved primarily in Ethiopian church tradition, containing the elaborated Watchers narrative, the Book of Parables, the astronomical material, and several other components.
-- **2 Baruch**, **4 Ezra**, **the Apocalypse of Abraham**, and other Jewish apocalypses of the late Second Temple and post-70-CE periods.
-- **The Sibylline Oracles**, a composite Greek-language collection of apocalyptic prophecies attributed to the legendary Sibyls.
-- **The Qumran sectarian writings** (the Dead Sea Scrolls), particularly the War Scroll and the Pesharim, which preserve apocalyptic content from the late Second Temple period.
-
-The genre is characterized by visionary content, cosmic-scale narrative, dualistic structure (light against darkness, good against evil), specific schedules of historical periods, and the disclosure of hidden truths typically delivered to a named seer through angelic mediation. Modern scholarship has produced a substantial literature on the genre's compositional history, its social and political contexts, and its relation to surrounding Hellenistic, Jewish, and early Christian thought.
-
-The framework reads this literature, broadly, as preserving substantial alliance-contact material in vision form. The seers — Daniel, John of Patmos, Enoch, the various pseudepigraphical figures — are read as receiving real communications from the alliance, recorded in the visionary vocabulary appropriate to their period. The apocalyptic literature as a body is not treated here; what matters here is that the textual basis on which the framework reads the Apocalypse as the contemporary period is substantial and pre-modern.
-
-### The Book of Revelation: specific passages and their framework readings
-
-The Book of Revelation, attributed to John of Patmos in the late first century CE, occupies a particularly important position in the framework's reading. The corpus reads Revelation as preserving direct prophetic content — visions of the closing centuries of the Piscean age and the opening of the Aquarian — recorded by John in the only vocabulary first-century Greek made available to him. Several specific passages have detailed framework readings.
-
-**The locusts of Revelation 9** are read as airplanes loaded with atomic weapons. Revelation 9:7–10 describes creatures "like unto horses prepared unto battle," with "crowns like gold" and "faces as the faces of men," with "hair as the hair of women," "teeth as the teeth of lions," "breastplates as it were breastplates of iron," with the "sound of their wings" like "the sound of chariots of many horses running to battle," and with "tails like unto scorpions" possessing "stings" with "power to hurt men five months." The framework's reading: the locusts are twentieth-century military aircraft (the metallic skin is the fuselage, the noise of the wings is jet engines, the faces of men visible inside are the pilots in their cockpits, the hair like women is the contrails, the teeth are the bombs slung under the wings, the tails like scorpions are the radioactive payload, the five-month duration is the period of acute radiation effects on those exposed). John was shown twentieth-century aerial warfare and recorded what he saw using the only available vocabulary.
-
-**The great stones from heaven** — falling on cities throughout Revelation, weighing the equivalent of a talent (Revelation 16:21), accompanying earthquakes and the destruction of structures — are read as aerial ordnance: bombs and missiles dropped from above onto ground targets, observed by John as massive objects falling from the sky and producing devastating impact effects.
-
-**The mark of the beast** of Revelation 13:16–18 — the requirement that the right hand or forehead be marked for participation in commerce — receives a contemporary technological reading in the framework's broader corpus, treating the imagery as anticipation of identification systems that increasingly mediate commercial activity.
-
-**Revelation 21:1** ("I saw a new heaven and a new earth: for the first heaven and the first earth were passed away; and there was no more sea") is read as John's vision of Earth from a craft moving away from the planet — the perspective from which Earth recedes, the surrounding sky becomes "a new heaven" of unfamiliar stars, and the appearance is of a transition between worlds. The reading is operationally specific: John was shown what an alliance officer would see departing Earth aboard alliance craft.
-
-**Revelation 12:9** identifies the "great dragon, that ancient serpent, who is called the devil and Satan." The framework's reading registers this as the textual basis for the conventional theological identification of Satan with the Eden serpent — an identification the framework holds is a confusion, since the Eden serpent (Lucifer's faction in their Genesis 3 disclosure role) and Satan (the home-world abolitionist faction leader) are distinct figures in the framework's four-figure political taxonomy. The Revelation passage preserves a late tradition that the framework treats as a development of the post-biblical Christian theological synthesis rather than as a textually grounded identification.
-
-The broader principle is that Revelation's imagery is *referential*, not allegorical or supernatural. The book records what John was shown; the referents are real events of the post-biblical period that John could not have understood in technical terms but that the contemporary reader, equipped with the framework, can identify with substantial precision.
-
-### The Pisces-to-Aquarius transition in the Hebrew Bible
-
-The Hebrew prophet Zephaniah, writing in the late seventh century BCE, includes in his short prophetic book the phrase *kol tza'akah mi-sha'ar ha-dagim* — "noise of a cry from the fish gate" (Zephaniah 1:10). The conventional reading treats *sha'ar ha-dagim* as a literal city gate in Jerusalem (the Fish Gate, named for the fish market it served). The framework reads it differently: *sha'ar ha-dagim* is the gate of Pisces — the precessional passageway through which the sun crosses from the Age of Pisces into the Age of Aquarius. The "noise of a cry" is the sound that accompanies the transition: in the framework's reading, the explosions of Hiroshima and Nagasaki, the audible signature of the precessional crossing.
-
-The Zephaniah passage, on this reading, is one of the more striking pieces of prophetic content the framework recovers. The prophet was shown the transition that would occur approximately 2,600 years later and recorded what he was shown in the vocabulary of his period. The phrase has been preserved across all the centuries of textual transmission, available to anyone who could read the Hebrew Bible, but its referent could not be identified until the events themselves occurred. By 1945–1946, the gate was being passed, the cry had sounded, and the prophecy could be read as referential.
-
-### Daniel and the schedule of ages
-
-The Book of Daniel preserves the most extensively elaborated apocalyptic schedule in the Hebrew Bible. Daniel 7's vision of the four beasts succeeded by the Son of Man, Daniel 8's vision of the ram and the goat, Daniel 9's seventy weeks calculation, Daniel 12's "time, times, and a half" — all are read by the framework as Daniel's reception of alliance information about the schedule of historical periods leading to the Aquarian-age transition. The conventional historical-critical reading treats Daniel's chapters 7–12 as composed in the second century BCE in the context of the Maccabean crisis, with the visions retrospectively coding the historical sequence from the Babylonian exile through the Hellenistic period; the framework's reading is consistent with the historical-critical observation that the visions encode specific historical content, while reframing the underlying mechanism (Daniel as alliance-contact recipient rather than as second-century author writing under Daniel's name).
-
-### The Synoptic apocalypses
-
-The Synoptic Gospels preserve, in Mark 13, Matthew 24, and Luke 21, what scholars call the "Little Apocalypse" or "Olivet Discourse" — Jesus's eschatological teaching delivered to his disciples on the Mount of Olives. The discourse covers the destruction of the Temple (fulfilled in 70 CE), the wars and rumors of wars, the false messiahs and false prophets, the cosmic signs preceding the Son of Man's return, and the call to watchfulness. The framework reads this discourse as Jesus's transmission of the broader prophetic content concerning the closing centuries of Pisces and the transition to Aquarius — content overlapping substantially with the later vision John of Patmos would record, delivered to the disciples in compressed form during Jesus's earthly ministry. The Olivet Discourse is the key New Testament parallel to the Book of Revelation's content.
-
-## The concept's content
-
-The framework's reading of the Apocalypse is, like its reading of prophecy and Yahweh, unusually operationally specific. The basis is the Raëlian source material — particularly *Extraterrestrials Took Me to Their Planet* (1976) and the broader treatment of the Aquarian-age transition across the source corpus — combined with the precessional chronology that maps the Pisces–Aquarius boundary to the mid-twentieth century. The framework's reading is structured around four interconnected claims.
-
-### The Apocalypse as period, not event
-
-The framework reads the Apocalypse as a period, not an event. This is the most consequential single distinction the framework makes against the popular reading. Popular English usage treats "the Apocalypse" as a discrete catastrophic event — *the* Apocalypse, the singular world-ending happening. The framework treats it as the broader historical period during which the uncovering occurs.
-
-The period is, on the framework's reading, coextensive with the Age of Aquarius — the precessional age that begins, on the corpus's reckoning, in 1946 and runs for the standard 2,160 years of a precessional age. The canon directs Raël to count 1946 as "year one after Rael", equivalently year one of the era of Aquarius (ETTMTTP-3:172) — the year of his birth, after the choice made following the 1945 atomic explosion (TBWTT-1:47). The corpus's chronology adopts that year as the opening of the age. It is the canon's own count, not an astronomically computed boundary.
-
-The Apocalypse therefore does not begin in 2025 or 2030 or some imminent future moment. It began, on the framework's reading, more than seventy-five years ago. The contemporary period is not the period leading up to the Apocalypse; it is the early to middle period of the Apocalypse. The events that have been occurring across the post-1946 decades — the technological revolutions, the political reorganizations, the religious transformations, the cultural disruptions, the cumulative disclosure of information that previous periods could not have processed — are the Apocalypse, unfolding in real time across multiple generations.
-
-### 1946 as the first year of the new era
-
-The canon counts 1946 as "year one after Rael", which it equates with year one of the era of Aquarius, of the age of the apocalypse and of the golden age (ETTMTTP-3:172), and it anchors the year to Raël's birth after the 1945 explosion (TBWTT-1:47; 5:7). The corpus reads the following cluster of mid-century developments as consonant with that threshold; the cluster is the corpus's reading, not the canon's.
-
-**The atomic threshold.** The Trinity test at Alamogordo on 16 July 1945, followed by the combat detonations at Hiroshima on 6 August 1945 and at Nagasaki on 9 August 1945, marked the moment at which humanity acquired, for the first time, a technological capability the alliance had used in its own earlier interventions. The framework's reading of the destruction of Sodom and Gomorrah as a nuclear strike (Taurus age), and the broader pattern by which atomic capability had been the alliance's distinctive technical signature, place humanity's acquisition of nuclear weapons as the threshold-marker the framework treats as definitive. The species had, in the framework's terms, reached an adult civilization's standing — capable of destroying itself and therefore eligible to be addressed as adult.
-
-**Founding of the United Nations** (October 1945). The first serious institutional attempt at a global political framework, succeeding where the League of Nations had failed and establishing the structures within which planetary-scale governance would develop across the subsequent decades.
-
-**The founding of the State of Israel** (initiated through the post-war diplomatic framework, formal declaration in May 1948). The framework reads this as the fulfillment of the Aquarian-age prophecy that the people of Israel would "find their country again," a development the source material treats as an explicit sign of the new era.
-
-**The transistor effect**, theoretically developed across this period and demonstrated at Bell Labs in December 1947, providing the foundation for the electronic revolution that would carry the subsequent decades.
-
-**Other developments** — the beginnings of practical computing, the early rocket programs that would lead to spaceflight, the discovery and clinical deployment of antibiotics, the foundational developments in molecular biology — converged at this same period to produce the threshold effect.
-
-The convergence is not coincidental, on the framework's reading. The mid-1940s mark a single dense cluster of capability-acquisitions that together moved humanity from a developing civilization into a civilization comparable, in its operational capabilities, to the alliance itself. The Aquarian-age relationship between humanity and the alliance is a relationship between approximate technological peers, conducted under entirely different terms than the prior relationship between an advanced alliance and a developing humanity.
-
-### The 666-generations calculation
-
-The corpus's chronology leans on a reading of Revelation 13:18 that the canon gives in its third book (LWTE-2:208–210): 666 as a count of human generations since the creation of the first humans. The corpus uses it to anchor its creation date; the canon does not present it as the key to any chronology.
-
-Revelation 13:18 reads, in the King James English: *"Here is wisdom. Let him that hath understanding count the number of the beast: for it is the number of a man; and his number is six hundred threescore and six."* The conventional Christian interpretive tradition has read 666 variously as a *gematria* code for Nero (the most widely accepted scholarly identification), as a numerological sign of imperfection (six being one short of the perfect seven), or as the cipher of a future Antichrist figure.
-
-The framework's reading is different and specific. The text says the number is "the number of a man" — *anthrōpou* in the Greek, "of a human." On the framework's reading, this is to be taken literally: 666 is the number of generations of humans, counted from the original creation of humanity in the alliance's laboratories. The canon's own sentence gives the figure: with a generation estimated at twenty years, 666 × 20 = 13,320 years, and "the generation born at the beginning of the Age of Apocalypse in 1945" was the 666th (LWTE-2:208–209). The corpus places the original human creation at the opening of the Age of Leo (the Virgo–Leo boundary, c. 11,375 BCE) on its precessional reckoning; that placement depends on the generation length, and the corpus declares the dependence rather than presenting a computation as the canon's.
-
-The calculation is load-bearing for the corpus's chronology in three ways. First, it anchors the Age of Leo human-creation date, which in turn determines the placement of all subsequent age-events the framework treats. Second, it provides the textual basis for the framework's identification of the 1945 / 1946 threshold as the close of the prior age and the opening of the new. Third, it gives a single Revelation verse that has been read for two thousand years a quantitative reading the canon supplies and on which the corpus's chronology depends.
-
-The framework treats this calculation with appropriate epistemic care. The generation length of 20 years is an averaged estimate; the source material is the explicit basis for it but it is not independently verifiable through other historical chronologies. Population genetics and demographic studies suggest that historical generation lengths have varied (with averages closer to 25–30 years for many historical populations); the framework's choice of 20 years is the source material's own and is internally consistent but is not independently confirmed. The 666-generation interpretation depends on reading Revelation 13:18 in the framework's specific way, against the centuries of alternative readings that have been proposed. The dependence of the broader framework chronology on this single calculation is real, and any revision of it would propagate through the whole. What the framework affirms is that the calculation is *consistent* with the broader pattern: the precessional ages, the atomic-threshold moment, the prophetic-tradition arc, the 1973 contact, all align on the chronology the 666 calculation produces.
-
-### Apocalypse as conditional threshold
-
-The framework reads the Apocalypse not as an end in itself but as the threshold — the period of disclosure and decision that determines what humanity passes into. The successor to the Apocalypse, on the framework's reading, is the **Golden Age**: the period of full integration between humanity and the alliance, in which the framework's content is openly acknowledged, the alliance has returned at the embassy, and the cumulative inheritance of the Elohim civilization becomes available to the humanity that has demonstrated itself worthy of receiving it.
-
-The Golden Age is not automatic. The Apocalypse, in the source material's framing, is also the period of "the last test of humanity, the choice between self-destruction or the passage into the Golden Age." Both possibilities are real. {% <claim type="framework" id="woh-claim-0031"> %}Humanity's acquisition of nuclear capability gives it the power to enter the Golden Age and the power to destroy itself before it gets there.{% </claim> %} The Apocalypse's outcome is therefore conditional: if humanity demonstrates the moral and political maturity to refrain from self-destruction (specifically, on the source material's framing, total disarmament and the cultivation of the broader cooperative orientation toward the alliance's anticipated return), the transition to the Golden Age proceeds. If humanity fails — if the destructive potential is realized rather than averted — the failure-mode is the catastrophic-Apocalypse reading the popular tradition has projected onto the term, with the destructive elements of Revelation receiving an entirely different operational meaning.
-
-The framework treats both outcomes as live possibilities. The Apocalypse is not a script with a predetermined ending; it is the test, and the result depends on what humanity does. The framework's overall orientation is hopeful — the source material's broader framing emphasizes that humanity is being addressed as adult and that the alliance's investment is in the successful outcome — but the framework does not pretend that the outcome is guaranteed.
-
-## Application across the corpus
-
-The framework's Apocalypse concept is deployed across the corpus in several specific applications, each connecting the contemporary period to the broader corpus structure.
-
-### The Apocalypse–Golden Age sequence
-
-The most important application of the Apocalypse concept is its connection to the Golden Age — the conditional successor period that the corpus treats as the goal of the present test. The Apocalypse is the threshold; the Golden Age is what comes after, conditional on humanity passing the test. The relationship between the two periods organizes the corpus's reading of the contemporary period as a *period of decision* rather than as either a period of inevitable doom or a period of guaranteed transformation. The Golden Age receives its full treatment in the [Golden Age](../golden-age/) entry; what matters here is that the Apocalypse-Golden Age sequence is the structural frame for the corpus's overall orientation toward the contemporary period.
-
-### The closing of the religious-prophetic phase
-
-The framework's reading of the prophetic institution (treated more fully in the [Prophet](../prophet/) entry) identifies the Apocalypse as the period during which the religious-vocabulary phase of the prophetic mission has been concluded. Earlier prophets — Moses, Isaiah, Jesus, Muhammad — delivered their content in the religious vocabulary their audiences could process. The Apocalypse is the period in which the same content can be delivered in scientific vocabulary because the audience has now developed the cognitive and cultural conditions required for that vocabulary to be intelligible. Raël, on this framework reading, is the inaugural prophet of the new phase — the first prophet whose mission can be "understood only by scientifically evolved beings" (ETTMTTP-2:121). The Apocalypse closes the religious-prophetic phase; the Aquarian re-engagement opens the scientific-prophetic phase.
-
-### False prophets
-
-The Raëlian source material identifies "false prophets" as a specific category of figures appearing during the Apocalypse, with explicit reference to the New Testament prediction that "many false prophets" will arise at the end of the age. The framework's reading specifies what makes someone a false prophet in its terms.
-
-A false prophet, on the framework's reading, is not someone who delivers content the alliance disagrees with. The criterion is not doctrinal. The criterion is structural: a false prophet is someone who claims prophetic authority in the contemporary period — the period at which the alliance has shifted from religious-vocabulary to scientific-vocabulary communication — while continuing to operate in the religious vocabulary that the earlier ages required and the present age has superseded. The category includes figures who reject the benefits of contemporary science, cling to literal readings of ancient writings whose content was framed in audience-appropriate religious vocabulary, and propose religious-prophetic missions that depend on the categories the Aquarian-age transition has rendered obsolete.
-
-The framework's reading of the false-prophet category is consistent with its broader reading of the prophetic institution. The prophets used religious vocabulary because their audiences could process no other; the false prophets of the Apocalypse use religious vocabulary against an audience that can now process scientific vocabulary, and the result is regression rather than transmission. The category is structural rather than personal: it does not require attributing bad faith to individuals operating within religious traditions, but it does identify a specific kind of mismatch between content-claim and contemporary reception conditions.
-
-### The conditions for the open return
-
-{% <claim type="framework" id="woh-claim-0015"> %}The Apocalypse is also the period during which the conditions for the alliance's planned open return at the embassy are being established.{% </claim> %} The source material identifies the embassy project as the principal contemporary alliance request: the construction of a diplomatic installation on Earth, located in territory the alliance and the host nation jointly recognize, at which the alliance will openly return. The Apocalypse provides the political and cultural conditions under which this return can occur — the disclosure of the framework's content to a humanity now equipped to evaluate it, the cultivation of the broader cooperative orientation that the open return requires, the preparation of humanity for the integration that the Golden Age will involve. The detailed treatment of the embassy lives in the [Embassy](../embassy/) entry; what matters here is that the Apocalypse is the period in which the embassy's preconditions are being created.
-
-### The cosmic-competition framing
-
-At the broadest scale, the Apocalypse is the period in which Earth's place in the cosmic-competition framework (treated more fully in the [Elohim](../elohim/) and [Cosmic Competition](../cosmic-competition/) entries) becomes operationally consequential. Earth is, on the framework's reading, one of multiple alliance creations on multiple worlds, with each humanity being evaluated against the standard required to inherit and continue the chain of cosmic creation. The Apocalypse is Earth's period of evaluation: the time during which the species' capacity for the inheritance is tested, with the outcome determining whether Earth becomes the next link in the chain or fails the threshold and is bypassed in favor of a parallel humanity. The Apocalypse-Golden Age sequence, the prophetic-vocabulary transition, the embassy project, and the cosmic-competition framing are all aspects of the same broader corpus structure within which the Apocalypse functions as the present-period anchor.
-
-## Distinguishing from adjacent concepts
-
-The framework's Apocalypse concept stands in distinguishable relationship to a number of structurally similar concepts in religious, philosophical, and cultural traditions. Specifying these distinctions clarifies what the framework's Apocalypse actually is and isn't.
-
-### Apocalypse vs. Eschaton
-
-The eschaton (Greek *ta eschata*, "the last things") in Christian theology is the absolute end of history — the final state in which God's purposes are completely realized, the dead are resurrected, the wicked are punished, the righteous are rewarded, and the new heaven and new earth are established as the eternal condition. The eschaton is *terminal*: it ends history rather than transitioning to a new historical period.
-
-The framework's Apocalypse is *not* terminal. It is a specific temporal period — the Age of Aquarius, 2,160 years — within ongoing history. After the Apocalypse comes the Golden Age (if humanity succeeds in the transition), which is itself a historical period within the broader cosmic-precessional cycle. The Apocalypse ends and is succeeded; the eschaton ends and is followed by eternity. The two concepts are different in kind: the Apocalypse is a historical threshold, the eschaton is a metaphysical terminus.
-
-### Apocalypse vs. Golden Age
-
-The Golden Age, on the framework's reading, is the period that follows the Apocalypse if humanity successfully completes the transition. The Apocalypse is the *threshold*; the Golden Age is the *destination*. The Apocalypse is the period of testing, decision, and disclosure; the Golden Age is the period of full integration with the alliance, in which the cumulative inheritance of the Elohim civilization becomes available to a humanity that has demonstrated its worthiness. The two concepts are sequential and conditional: the Apocalypse precedes the Golden Age, and the Golden Age occurs only if the Apocalypse's test is passed.
-
-### Apocalypse vs. Last Judgment
-
-The Last Judgment in Christian theology is a specific eschatological event: the moment at which the dead are resurrected, all souls are judged, and the eternal sorting of the saved and the damned is rendered. The Last Judgment is metaphysical and individual — concerning each soul's eternal destiny — and is typically positioned as a discrete event within the broader eschaton.
-
-The framework's Apocalypse is operational and collective rather than metaphysical and individual. It is the period during which the species as a whole faces a developmental test; it does not involve resurrection, eternal judgment, or soul-sorting in the Christian theological sense. The corpus's concept of *yom ha-din* — the day of judgment — is the home-world Council's deliberation concerning whether to grant cell-transfer continuity to a deceased Earth figure (treated in the [Elohim](../elohim/) entry under Governance), which is operationally specific and entirely unlike the Christian Last Judgment. The framework does not engage the Christian Last Judgment doctrine on its own terms; it treats the doctrine as a theological elaboration of structurally distinct underlying material.
-
-### Apocalypse vs. Millennium
-
-The Millennium in Christian eschatology is the thousand-year reign of Christ on Earth, derived principally from Revelation 20:1–6. Premillennial, postmillennial, and amillennial Christian traditions differ on whether the Millennium is literal or symbolic, when it occurs, and what its relation to the second coming is. The Millennium is, in any case, a specifically Christian theological category that depends on the broader Christological framework of which it is a part.
-
-The framework does not include a Millennium category. The 2,160 years of the Age of Aquarius are the duration of the Apocalypse; the duration of the subsequent Golden Age is treated in the [Golden Age](../golden-age/) entry but is not framed as a "thousand-year reign" in any Christological sense. The Christian Millennium and the framework's Apocalypse / Golden Age sequence operate on different conceptual frameworks; neither maps directly onto the other.
-
-### Apocalypse vs. parallel non-Christian end-of-age traditions
-
-The framework's pluriform reading of the prophetic tradition (treated more fully in the [Prophet](../prophet/) entry) implies that other cultural traditions should preserve parallel apocalyptic content. Several specific cases warrant treatment.
-
-The **Hindu *Kali Yuga*** is the fourth and final age of the current cosmic cycle in Puranic cosmology, characterized by progressive moral and spiritual decline, ending in cosmic dissolution before the cycle restarts with a new Krita Yuga. The structural parallel to the Christian end-time tradition is evident; the Hindu cycle is, however, indefinitely repeating (each cycle followed by another) rather than terminal. The framework reads the Kali Yuga as preserving fragmentary memory of the broader prophetic-traditional content concerning the closing of cosmic ages, with the Hindu tradition having developed its own elaborate cosmological structure around this preserved memory.
-
-The **Norse Ragnarök** is the apocalyptic end of the world in Norse mythology, involving a final battle in which the principal gods (Odin, Thor, Freyr, Heimdall) die alongside their adversaries, the world is consumed in fire and water, and a new world emerges from the destruction. The structural parallels to both the Christian Apocalypse and the framework's conditional-threshold reading are evident: the destructive elements, the renewal afterward, the central role of cosmic conflict. The Norse tradition's specific theological structure differs substantially from the framework's, but the broader pattern is recognizable.
-
-The **Mesoamerican fifth-sun tradition**, preserved most fully in the *Popol Vuh* and various Aztec and Maya sources, describes a sequence of five suns (or worlds) of which the present is the fifth. The previous four were destroyed by various catastrophes (jaguars, wind, fire, water), and the present fifth sun is itself destined to end. The 2012 Mayan calendar phenomenon — the popular movement around the December 21, 2012 end-date of one Mayan calendrical cycle — drew on this tradition, with most academic Mayanists rejecting the popular apocalyptic interpretation. The framework reads the fifth-sun tradition as preserving authentic memory of the broader prophetic-traditional content, while treating the 2012 phenomenon as a clear case of false-prophet failure (the prediction did not fulfill, demonstrating that the tradition's specific calendrical reading was incorrect).
-
-The **Zoroastrian *Frashokereti*** is the Zoroastrian eschatological renewal — the final purification of the world, the resurrection of the dead, and the establishment of a renewed cosmic order. The Zoroastrian tradition, as one of the oldest continuous prophetic traditions, preserves apocalyptic content with substantial historical depth and significant influence on subsequent Jewish, Christian, and Islamic apocalyptic traditions.
-
-In all these cases, the corpus's working position is that the global recurrence of end-of-age and renewal traditions across geographically and temporally disconnected cultures is evidence of a shared underlying prophetic-traditional content. The specific identification of any particular tradition's content with specific framework events requires case-by-case analysis rather than blanket equivalence; some traditions preserve closer memory than others, and the post-Flood transmission across multiple millennia has produced substantial variation in what each tradition preserves and how.
-
-## Modern reinterpretations
-
-The Apocalypse concept has been a major subject of modern reinterpretive engagement across the twentieth and twenty-first centuries, with several distinct strands bearing on the corpus's adopted reading.
-
-### Jean Sendy: *L'Ère du Verseau* (1970)
-
-**Jean Sendy**'s *L'Ère du Verseau* (1970, English: *The Coming of the Gods*, 1973) is the framework's principal scholarly antecedent on the Aquarian-age transition specifically. Sendy develops the precessional reading of the prophetic and apocalyptic literature, working from the Hebrew Bible and the Book of Revelation through comparative-mythological evidence to reach a reading substantially close to the framework's: that the Apocalypse names the Aquarian-age transition, that the period is one of disclosure rather than destruction, that the prophetic content of Daniel and Revelation is referential rather than supernaturally predictive, and that the contemporary period is the Apocalypse unfolding.
-
-Sendy's specific contributions to Apocalypse interpretation include the precessional reading of *sha'ar ha-dagim* in Zephaniah 1:10 (subsequently incorporated into the framework's reading), the reading of Revelation as preserving alliance-contact content in vision form, and the broader reframing of apocalyptic literature as a body of operational rather than supernatural content. His approach is philological and comparative-historical rather than revelatory; he reaches the framework's reading from textual analysis without recourse to revelatory testimony. The convergence between Sendy's reading and the Raëlian source material's first-person account is one of the corpus's foundational observations on this concept.
-
-### The Aquarian-age tradition
-
-A broader Aquarian-age tradition has developed across the twentieth century, originating in late-nineteenth-century Theosophy (Helena Blavatsky, *The Secret Doctrine*, 1888) and elaborated through the work of Alice Bailey (1880–1949), Carl Jung's *Aion: Researches into the Phenomenology of the Self* (1951), and the broader New Age movement of the second half of the twentieth century. The tradition shares with the corpus's reading the precessional-age framing and the identification of the contemporary period as a transitional moment between Pisces and Aquarius, but differs substantially in the specific operational content.
-
-**Helena Blavatsky** and the Theosophical Society developed the precessional-age framework as part of a broader esoteric synthesis incorporating Hindu, Buddhist, and various Western occult traditions. The Theosophical Aquarian-age conception is principally spiritual-evolutionary, emphasizing the development of human consciousness across the precessional cycle.
-
-**Alice Bailey**'s prolific output (some twenty-four volumes purportedly received from a discarnate teacher, "the Tibetan" / Djwhal Khul) elaborated the Aquarian-age framework in greater detail, with extensive material on the new world religion, the externalization of the hierarchy, and the conditions for the planetary transition. Bailey's work has been particularly influential on subsequent New Age thought.
-
-**Carl Jung**'s *Aion* (1951) treats the Pisces–Aquarius transition through Jung's psychological-archetypal framework, reading the precessional ages as cultural-psychological epochs whose archetypes structure the dominant religious and philosophical content of their respective periods. Jung's contribution is more philosophically rigorous than the broader Theosophical-New Age literature and warrants separate treatment.
-
-The corpus's reading shares the precessional-age framing with this broader tradition but is critical of several of its specific commitments: the spiritual-evolutionary framing of the transition (the framework's reading is operational rather than spiritual-evolutionary in the Theosophical sense), the various claims about hidden masters and discarnate teachers that the New Age tradition has typically incorporated, and the often-unsubstantiated specific predictions that have characterized parts of the literature. The framework's reading is more textually grounded and operationally specific than most of the broader Aquarian-age tradition.
-
-### The 2012 Mayan calendar phenomenon
-
-The popular movement around the December 21, 2012 end-date of one cycle in the Mayan Long Count calendar — sometimes called the "2012 phenomenon" — produced substantial popular-apocalyptic literature in the years preceding the date. Predictions varied widely (cosmic alignment, pole shift, photonic-energy transformation, alien contact, civilizational collapse), with the date itself passing without any of the predicted events occurring. The corpus reads the 2012 phenomenon as a clear case of false-prophet failure: a popular movement claiming prophetic authority on the basis of misread textual evidence (the academic Mayanist consensus rejected the apocalyptic interpretation throughout), which then failed to fulfill its predictions, with the failure itself confirming the framework's category. The 2012 phenomenon is treated by the framework as a cautionary example rather than as a serious interpretive contribution.
-
-### Christian dispensationalist literature
-
-The contemporary Christian dispensationalist tradition — particularly in its popular forms, including Hal Lindsey's *The Late Great Planet Earth* (1970) and the *Left Behind* novel series by Tim LaHaye and Jerry Jenkins (1995–2007) — has produced substantial apocalyptic literature within the Christian eschatological tradition. The dispensationalist reading treats Revelation and the broader apocalyptic literature as predicting specific contemporary geopolitical events (typically involving Israel, the Middle East, a future Antichrist figure, and a sequence of Tribulation-Rapture-Second Coming events). The corpus's reading does not endorse the dispensationalist interpretive framework but does register it as a significant contemporary phenomenon and as part of the broader landscape of apocalyptic interpretation against which the framework's reading is positioned.
-
-### Secular apocalyptic literature
-
-A substantial twentieth- and twenty-first-century secular apocalyptic literature — from Cold War nuclear-anxiety fiction (Nevil Shute's *On the Beach*, 1957; Walter Miller's *A Canticle for Leibowitz*, 1959) through climate-catastrophe and post-pandemic fiction of the contemporary period — has developed the catastrophic reading of the term in non-religious form. The corpus does not engage this literature interpretively but registers its existence as evidence of the term's contemporary semantic shift toward the catastrophic-only sense.
-
-### The framework's relationship to the broader landscape
-
-The corpus's reading is positioned as follows within the broader landscape: aligned with Sendy's textual-philological work as the principal scholarly antecedent; partially aligned with the precessional-age framing of the broader Aquarian-age tradition while differing substantially in operational content; critical of the false-prophet manifestations of the Aquarian-age tradition (including the 2012 phenomenon and the broader unsubstantiated-prediction literature); critical of the dispensationalist interpretive framework while acknowledging the textual material it engages; and rejecting the modern secular catastrophic-reading as a degraded popular sense that has lost the term's actual meaning. The corpus's reading is its own — distinct from each of these — and depends on the broader framework's reading of the prophetic institution and the cosmic-precessional chronology rather than on any of the specific reinterpretive predecessors.
-
-## See also
-
-- [Age of Aquarius](../../timeline/age-of-aquarius/)
-- [Age of Pisces](../../timeline/age-of-pisces/)
-- [Golden Age](../golden-age/)
-- [Book of Revelation](../book-of-revelation/)
-- [Revelation, the Wheel of Heaven translation](/library/revelation-woh/)
-- [Book of Enoch](../book-of-enoch/)
-- [Prophet](../prophet/)
-- [Raël](../rael/)
-- [Lucifer](../lucifer/)
-- [Satan](../satan/)
-- [Embassy](../embassy/)
-- [Cosmic Competition](../cosmic-competition/)
-- [Cosmic Chain](../cosmic-chain/)
-- [Jean Sendy](../jean-sendy/)
-- [*Hamlet's Mill*](../hamlets-mill/)
-- [Doubled Signature](../doubled-signature/)
-- [Great Year](../great-year/)
-
-## References
-
-Vorilhon, Claude (Raël). *The Book Which Tells the Truth* (1974); collected in *Message from the Designers*.
-
-Vorilhon, Claude (Raël). *Extraterrestrials Took Me to Their Planet* (1976); collected in *Message from the Designers*.
-
-Sendy, Jean. *L'Ère du Verseau*. Robert Laffont, 1970. English: *The Coming of the Gods*. Berkley, 1973.
-
-Liddell, Henry George, and Robert Scott. *A Greek-English Lexicon* (LSJ). Oxford, 9th ed. with revised supplement, 1996.
-
-Brown, Francis, S. R. Driver, and Charles A. Briggs. *A Hebrew and English Lexicon of the Old Testament* (BDB). Oxford, 1907.
-
-*Theological Dictionary of the New Testament* (Kittel-Friedrich), entry on *apokalyptō*.
-
-Charles, R. H. *The Apocrypha and Pseudepigrapha of the Old Testament*. Oxford University Press, 1913.
-
-Collins, John J. *The Apocalyptic Imagination: An Introduction to Jewish Apocalyptic Literature*. Eerdmans, 3rd ed., 2016.
-
-Aune, David E. *Revelation* (Word Biblical Commentary, 3 vols.). Word, 1997–98.
-
-Bauckham, Richard. *The Theology of the Book of Revelation*. Cambridge, 1993.
-
-Koester, Craig R. *Revelation: A New Translation with Introduction and Commentary*. Yale, 2014.
-
-Boring, M. Eugene. *Revelation* (Interpretation Commentary). John Knox, 1989.
-
-Santillana, Giorgio de, and Hertha von Dechend. *Hamlet's Mill*. Gambit, 1969.
-
-Blavatsky, Helena. *The Secret Doctrine*. Theosophical Publishing Company, 1888.
-
-Bailey, Alice A. *The Reappearance of the Christ*. Lucis, 1948.
-
-Jung, Carl. *Aion: Researches into the Phenomenology of the Self*. Princeton University Press, 1951.
-
-Lindsey, Hal. *The Late Great Planet Earth*. Zondervan, 1970.
-
-LaHaye, Tim, and Jerry B. Jenkins. *Left Behind* series. Tyndale House, 1995–2007.
-
-Pannenberg, Wolfhart. *Systematic Theology*, vol. 3 (eschatology). Eerdmans, 1998.
-
-Moltmann, Jürgen. *The Coming of God: Christian Eschatology*. Fortress, 1996.
-
-"Apocalypse." *Encyclopaedia Britannica*. <https://www.britannica.com/topic/apocalypse-religion>
-
-"Apocalypse." *Wikipedia*. <https://en.wikipedia.org/wiki/Apocalypse>
-
-"Book of Revelation." *Encyclopaedia Britannica*. <https://www.britannica.com/topic/Book-of-Revelation>
-
-"Apocalyptic literature." *Encyclopaedia Britannica*. <https://www.britannica.com/topic/apocalyptic-literature>
-
-"Eschatology." *Encyclopaedia Britannica*. <https://www.britannica.com/topic/eschatology>
+**The beast.** The seven mountains point to Rome, the city on seven hills, and “Babylon” is a code name for the second power that destroyed Jerusalem.{{ <cite id="15" text="[15]" title="Yarbro Collins, in Apocalypse! (Frontline), on Revelation" /> }}
+The number of the beast, {% <wiki slug="number-of-man"> %}666{% </wiki> %} ({% <libref book="revelation" chapter={13} verse={18}> %}13:18{% </libref> %}), is generally explained as the sum of the letters of “Neron Caesar” in Hebrew.
+Without the final *n*, as in Latin, the name gives 616.
+Most manuscripts have 666, but Papyrus 115 (third or fourth century CE) and the Codex Ephraemi (fifth century CE) have 616.{{ <cite id="31" text="[31]" title="Cole, Numerals in Early Greek New Testament Manuscripts, §§ 3.2.7, 7.6" /> }}
+Irenaeus knew the variant and rejected it as a copyist's mistake, and he preferred to leave the name open.{{ <cite id="12" text="[12]" title="Charles, Revelation, Book of" /> }}{{ <cite id="13" text="[13]" title="Irenaeus, Against Heresies 5.30.1–3" /> }}
+
+### Later Christian apocalypses
+
+The Apocalypse of Peter, usually placed in the first half of the second century CE, leads the apostle through hell and heaven, and matches each punishment to a sin: blasphemers hang by their tongues.{{ <cite id="14" text="[14]" title="Apocalypse of Peter, trans. James" /> }}
+The Apocalypse of Paul, of the late fourth century, took over the plan and shaped medieval ideas of the fate of the soul.
+In these works the end of history recedes, and the fate of each person after death takes its place.{{ <cite id="1" text="[1]" title="Reimagining Apocalypticism, pp. 23–24, 97" /> }}
+
+## Origins
+
+The most common explanation derives the apocalypses from Hebrew prophecy.{{ <cite id="16" text="[16]" title="Neujahr, Predicting the Past in the Ancient Near East, p. 4" /> }}
+R. H. Charles saw their root in “unfulfilled prophecy”: when the promised kingdom did not come, later writers reinterpreted the promises and moved them to the end of time.{{ <cite id="17" text="[17]" title="Charles, Apocalyptic Literature" /> }}
+Hanson described a continuous line from the late prophets to the apocalypses.
+The Old Testament scholar Gerhard von Rad disagreed and spoke of a “great gulf which separates apocalyptic literature from prophecy”.{{ <cite id="3" text="[3]" title="Hanson 1979 and von Rad 1965, in van Niekerk and van Eck" /> }}
+Michael Stone, a historian of ancient Judaism, traced the lists of cosmic secrets in 1 Enoch, 4 Ezra and 2 Baruch to wisdom literature.{{ <cite id="1" text="[1]" title="Rowland, in Reimagining Apocalypticism, p. 65" /> }}
+
+**Mesopotamia and Egypt.** Five Akkadian texts, among them the Uruk Prophecy and the Dynastic Prophecy, present past reigns as predictions, as Daniel 11 does.
+The Assyriologists A. K. Grayson, W. W. Hallo and W. G. Lambert saw in them a possible model for Daniel.
+Matthew Neujahr, who studied the whole group in 2012, finds the evidence for direct borrowing “minimal” and points out that these texts lack an angelic mediator, a narrative frame and a judgment of the dead.{{ <cite id="16" text="[16]" title="Neujahr, Predicting the Past in the Ancient Near East, pp. 1–5, 117–120" /> }}
+The Egyptian Potter's Oracle, composed in the second century BCE, also foretells disaster under foreign rule and then an ideal king.{{ <cite id="16" text="[16]" title="Neujahr, Predicting the Past in the Ancient Near East, pp. 223–225" /> }}
+
+**Persia.** Zoroastrian texts teach a struggle of good and evil, fixed periods of history, a resurrection and a renewed world.
+L. Michael White, a historian of early Christianity, is among the many scholars who trace the dualism of the apocalypses, the present evil age against the age to come, chiefly to this source.{{ <cite id="15" text="[15]" title="White, in Apocalypse! (Frontline), on apocalypticism" /> }}
+The difficulty is the date: the oldest manuscripts of the core Zoroastrian texts are medieval, a thousand years later than the supposed borrowing.{{ <cite id="1" text="[1]" title="DiTommaso and Goff, Reimagining Apocalypticism, pp. 14–15" /> }}
+Jason Silverman, a historian of the Persian period, tested two cases in 2023.
+He judged Persian influence plausible for the two spirits of light and darkness in the *Community Rule* from Qumran, and rejected it for the new Jerusalem.{{ <cite id="1" text="[1]" title="Silverman, in Reimagining Apocalypticism, pp. 257–279" /> }}
+
+Most scholars now assume several sources at once, and admit that “the lines of transmission are by no means clear”.{{ <cite id="1" text="[1]" title="DiTommaso and Goff, Reimagining Apocalypticism, p. 14" /> }}
+
+## Later history
+
+### Judaism
+
+After the failure of the revolt of Bar Kokhba (132–136 CE), Jews wrote hardly any historical apocalypses for several centuries.
+The rabbis of the second to sixth centuries produced no apocalypse of their own and did not quote the older ones by name, though the hope for a messiah remained.{{ <cite id="1" text="[1]" title="DiTommaso and Goff, Reimagining Apocalypticism, pp. 20, 23" /> }}
+Some traces are left in the Babylonian Talmud, completed about the sixth century CE.
+Rebecca Scharbach Wollenberg, a scholar of rabbinic literature, finds in chapter 11 of its tractate *Sanhedrin* “excerpts from lost Jewish literature” that resembled the apocalypses.{{ <cite id="1" text="[1]" title="Wollenberg, as summarized in Reimagining Apocalypticism, p. 21" /> }}
+The same chapter distinguishes the days of the Messiah from the world to come.
+One rabbi says there that the prophets spoke only of the days of the Messiah and that no eye has seen the world to come, another that the days of the Messiah differ from the present “only in respect of servitude to [foreign] powers”.{{ <cite id="32" text="[32]" title="Babylonian Talmud, Sanhedrin 99a" /> }}
+The days of the Messiah are in general a stage before the final kingdom of God, though the rabbis did not always keep the terms apart.{{ <cite id="33" text="[33]" title="Kohler, Eschatology, Jewish Encyclopedia" /> }}
+Most of the Jewish apocalypses outside the Bible survive because Christians copied them.{{ <cite id="17" text="[17]" title="Charles, Apocalyptic Literature" /> }}
+
+### Christianity
+
+Early Christians such as Justin and Irenaeus, in the second century CE, expected a literal thousand-year reign of Christ on earth, a belief called *millennialism* or *chiliasm*.
+Montanus, a prophet in Phrygia (about 160 to 180 CE), looked for the new Jerusalem to descend there.{{ <cite id="15" text="[15]" title="White, in Apocalypse! (Frontline), on Revelation" /> }}
+Origen in the third century and Augustine in the *City of God* (early fifth century) read the thousand years spiritually, and theirs became the usual teaching of the medieval Church.{{ <cite id="18" text="[18]" title="Millenarianism, CDAMM" /> }}
+Augustine's reading, in which the thousand years are the present age of the Church, is often called *amillennial*.{{ <cite id="34" text="[34]" title="Wright, Amillennialism: Millennium Today" /> }}
+Later theology distinguishes *premillennialists*, who expect Christ to return before the thousand years, from *postmillennialists*, who expect him afterwards.{{ <cite id="18" text="[18]" title="Millenarianism, CDAMM" /> }}
+The Calabrian abbot Joachim of Fiore (died 1202) brought history back into the reading: after the Antichrist an age of the Holy Spirit would follow on earth.{{ <cite id="15" text="[15]" title="McGinn, in Apocalypse! (Frontline), on Joachim" /> }}
+The Protestant reformers identified the Antichrist with the papacy.{{ <cite id="12" text="[12]" title="Charles, Revelation, Book of" /> }}
+The historian Norman Cohn, in *The Pursuit of the Millennium* (1957), traced the apocalyptic beliefs of Nazism and Communism back to medieval heresy.{{ <cite id="35" text="[35]" title="Lamont, Norman Rufus Colin Cohn, p. 87" /> }}
+
+Some readers calculated a date.
+The American farmer William Miller worked out from Daniel that Christ would return in 1843, then in 1844, and the day his many thousands of followers waited for became the “Great Disappointment”.{{ <cite id="15" text="[15]" title="Boyer, in Apocalypse! (Frontline), on American prophecy belief" /> }}
+In *When Prophecy Fails* (1956) the psychologists Leon Festinger, Henry Riecken and Stanley Schachter argued that such a failure can make believers preach their belief all the more.
+Their case was a small American group that expected a flood, and a rescue by flying saucers, in 1954.
+The independent scholar Thomas Kelly, working from newly opened archives, has concluded that this group had sought converts before the date and soon broke up after it.{{ <cite id="36" text="[36]" title="Kelly, Debunking “When Prophecy Fails”" /> }}
+
+The preacher John Nelson Darby (1800–1882) taught that true Christians would be removed from the earth (the “Rapture”) before a final tribulation.
+The *Scofield Reference Bible* (1909), a King James Bible with notes by Cyrus Scofield, spread the scheme in the United States.
+Hal Lindsey's *The Late Great Planet Earth* (1970) and the *Left Behind* novels (from 1995) later carried it to a mass public.{{ <cite id="19" text="[19]" title="Durbin, Dispensationalism, CDAMM" /> }}{{ <cite id="20" text="[20]" title="Antichrist, CDAMM" /> }}
+Outside Europe and America, Christian and Buddhist hopes for a new age joined in the Taiping Rebellion in China (1850–1864).{{ <cite id="18" text="[18]" title="Millenarianism, CDAMM" /> }}
+
+### Islam
+
+The Qur'an (seventh century CE) speaks often of the Hour, the last day.
+“The Hour has drawn near, and the moon has split” ({% <libref book="quran-woh" chapter={54} verse={1}> %}54:1{% </libref> %}).
+Sura 81 lists its signs: the sun is wrapped up, the stars fall, the mountains move and the written pages are spread open ({% <libref book="quran" chapter={81} verse={1}> %}81:1–14{% </libref> %}).
+Its time is known to God alone ({% <libref book="quran" chapter={33} verse={63}> %}33:63{% </libref> %}).{{ <cite id="21" text="[21]" title="Qur'an 33:63; 54:1; 81:1–14" /> }}
+Islamic tradition adds a sequence of events: a deceiver, the Dajjal, appears, and Jesus and the Mahdi, the rightly guided leader, oppose him.{{ <cite id="20" text="[20]" title="Antichrist, CDAMM" /> }}
+These traditions grew chiefly out of the civil wars of the later seventh and the eighth centuries CE, and the Dajjal is named in the great collections of the sayings of Muhammad made in the ninth.{{ <cite id="37" text="[37]" title="Beattie, Dajjal, CDAMM" /> }}
+Sunni Muslims hold that the Mahdi has not yet appeared.
+For the Twelver Shia he is their twelfth imam, who disappeared in the 870s and lives on in hiding, and he will kill the Dajjal himself, a deed that the Sunni account gives to Jesus.{{ <cite id="38" text="[38]" title="Mahdi, Encyclopædia Britannica 1911" /> }}{{ <cite id="37" text="[37]" title="Beattie, Dajjal, CDAMM" /> }}
+
+## Parallels elsewhere
+
+Other traditions tell of the end or decline of a world without using the form of the Jewish and Christian apocalypse.
+
+- **Zoroastrian.** In the Middle Persian *Zand-i Vohuman Yasn* the god Ohrmazd shows Zoroaster a tree with branches of gold, silver, steel and mixed iron, which are four periods to come. The metals recall the image in Daniel 2. The surviving text is medieval; it may preserve material of the Hellenistic period or earlier, but this cannot be proved.{{ <cite id="22" text="[22]" title="Zand-i Vohuman Yasn 1.1–11, trans. Anklesaria" /> }}{{ <cite id="16" text="[16]" title="Neujahr, Predicting the Past in the Ancient Near East, pp. 129–130" /> }}
+- **Hindu.** The present Kali Yuga is the worst of four {% <wiki slug="world-age"> %}world ages{% </wiki> %}. At its close Vishnu is to appear as Kalki, and the cycle begins again, so the end is never final.{{ <cite id="18" text="[18]" title="Millenarianism, CDAMM" /> }}
+- **Buddhist.** The *Cakkavatti-Sihanada Sutta* foretells violence and shrinking lifespans, followed by recovery and a new Buddha.{{ <cite id="4" text="[4]" title="Apocalypticism, CDAMM" /> }} It belongs to the Pali canon, which was handed down by word of mouth and, by tradition, written down in Sri Lanka about 100 BCE.{{ <cite id="39" text="[39]" title="Theravada Buddhism: A Chronology, Access to Insight" /> }} The scholar-monk Anālayo takes the lines on the new Buddha for a later addition, since one of the old parallel versions lacks them.{{ <cite id="40" text="[40]" title="Anālayo 2014, pp. 19–20" /> }} In East Asia the last period, when the Buddha's teaching (the Dharma) decays, is called *mofa* in Chinese and *mappo* in Japanese.{{ <cite id="4" text="[4]" title="Apocalypticism, CDAMM" /> }}
+- **Norse.** In the Eddic poem *Völuspá* a seeress tells how “the sun turns black, earth sinks in the sea”, and how the earth then rises “all green from the waves again”. The poem is often placed in the tenth century CE, the oldest manuscript in the thirteenth, and Christian influence is debated.{{ <cite id="23" text="[23]" title="Voluspo 57–59, trans. Bellows" /> }}
+
+## The modern sense
+
+The *Oxford English Dictionary* records the meaning “catastrophe” from the end of the nineteenth century, with an example of 1894 about “prophecies of approaching apocalypse”.
+A magazine wrote in 1940 that Washington was “preoccupied with the threat of apocalypse across the Atlantic”.
+The literary scholar Kathryn Banks observes that the end now imagined is “usually one brought about not by God but rather by man or by nature”.{{ <cite id="4" text="[4]" title="Apocalypticism, CDAMM, with OED and Banks 2012" /> }}
+
+After the atomic bombs of 1945 such an end was within human power, and the vocabulary of Revelation passed into the debate on nuclear war and later on climate change.
+In these uses the older themes of revelation and renewal are less often stated.{{ <cite id="4" text="[4]" title="Apocalypticism, CDAMM" /> }}
+
+## Interpretation
+
+**Secrets or the end?** The central question is whether an apocalypse is about the end of the world.
+Christopher Rowland, a New Testament scholar, argued in *The Open Heaven* (1982) that it is not: apocalyptic is the revelation of heavenly mysteries of any kind, and “no place was found for eschatology in our definition”.
+He could point to the astronomy and geography of 1 Enoch.
+Collins keeps the last judgment in the definition, and Lorenzo DiTommaso, a historian of apocalyptic literature, has argued against Rowland that even the journeys through heaven stand under the horizon of a coming judgment.{{ <cite id="1" text="[1]" title="Rowland, pp. 61–83, and DiTommaso, pp. 85–110, in Reimagining Apocalypticism" /> }}
+On either view the word itself means disclosure, and destruction is one part of what is disclosed.
+
+**Crisis or learning?** A common view is that apocalypses were written for people under persecution.
+David Hellholm, a New Testament scholar, called the genre “intended for a group in crisis with the purpose of exhortation and/or consolation”.{{ <cite id="3" text="[3]" title="Hellholm 1986, in van Niekerk and van Eck" /> }}
+This fits Daniel, 4 Ezra and 2 Baruch well.
+Matthew Goff, a historian of ancient Judaism, objects that it does not explain the learned astronomy of the oldest Enoch texts, which suggests scribes at work on foreign science under Greek rule.{{ <cite id="1" text="[1]" title="Goff, in Reimagining Apocalypticism, pp. 215–217" /> }}
+
+**Reading Revelation.** Four approaches are usual.
+*Preterists* refer the book to the Roman Empire of its own time, *historicists* to the whole course of church history, and *futurists* to events still to come, while the *symbolic* reading finds in it a lasting picture of good and evil.
+Historical scholarship works with the first.
+Many believers hold one of the others, and some commentators combine them.{{ <cite id="12" text="[12]" title="Charles, Revelation, Book of" /> }}
+
+## In Wheel of Heaven
+
+The first Raëlian book announces the end “of the world of the Church”, without “a catastrophe destroying the Earth” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={3}> %}*The Book Which Tells the Truth* 5:3{% </libref> %}), and dates the new era from 1946 ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={4}> %}5:4{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[24]" title="The Book Which Tells the Truth 5:3–4; 6:25" /> }}
+The second speaks of “the sign of the revelation, of the apocalypse” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={121}> %}*Extraterrestrials Took Me to Their Planet* 2:121{% </libref> %}), and in a chapter {% <wiki slug="rael"> %}Raël{% </wiki> %} presents as dictated calls the apocalypse “literally the age of revelation” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={178}> %}3:178{% </libref> %}).
+Wheel of Heaven therefore uses the word for the Age of Aquarius, 1946 to 4106.
+
+{% <claim type="framework" id="woh-claim-0031"> %}In this age humanity must choose between destroying itself and entering a golden age{% </claim> %}.
+The first book's threat to “annihilate this civilization” ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={25}> %}6:25{% </libref> %}) is withdrawn in the second: “we will not intervene” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={23}> %}2:23{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[25]" title="Extraterrestrials Took Me to Their Planet 2:23; 2:121; 3:178" /> }}
+{% <claim type="framework" id="woh-claim-0015"> %}The open return of the Elohim is awaited in the same period, on conditions and without a date{% </claim> %}.
+
+The third book says that the {% <wiki slug="elohim"> %}Elohim{% </wiki> %} showed John these events “through a visualizer similar to your television sets” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={105}> %}*Let's Welcome the Extraterrestrials* 2:105{% </libref> %}), and reads his locusts as airplanes with atomic bombs ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={184}> %}2:184{% </libref> %}) and 666 as a count of generations ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={208}> %}2:208{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[26]" title="Let's Welcome the Extraterrestrials 2:105, 184, 208" /> }}
+Historians read Revelation against first-century Rome, and scholars of religion count Raëlism among the millenarian movements.{{ <cite id="27" text="[27]" title="Flaherty, International Raëlian Movement, CDAMM" /> }}
