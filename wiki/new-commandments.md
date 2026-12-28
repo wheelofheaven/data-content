@@ -1,375 +1,185 @@
 +++
 title = "New Commandments"
 slug = "new-commandments"
-description = "The New Commandments are, in the Wheel of Heaven framework, the seven political-religious-cultural directives Yahweh delivered to Claude Vorilhon during the December 1973 contact and set out across the Raëlian source corpus (1974–1979, consolidated 2005): Geniocracy, Humanitarianism, World Government, Demilitarization, Science as Religion, Telepathic Cultivation, and the Metaphysical Clarifications. Together they form the Aquarian-age program the Elohim propose for humanity's long-term political and religious development — read by the corpus as the successor, for the Age of Aquarius, to the Mosaic Decalogue Yahweh gave for the Age of Aries, and as a direction the age is to grow toward across centuries rather than an immediate institutional change."
+description = "The New Commandments are two passages of the Raëlian books: a political program of 1974, with rule by the most intelligent, and six rules for believers of 1975."
 template = "wiki-page.html"
 toc = true
 
 [extra]
 category = "Raëlism"
-claim_type = "framework"
-core_claim_ids = ["woh-claim-0032", "woh-claim-0033"]
-core_versions = { woh-claim-0032 = "0.1.0", woh-claim-0033 = "0.1.0" }
-editorial_pass = "2026-07"
 entry_type = "concept"
-alternative_names = ["the New Commandments", "the Aquarian-age program", "the seven commandments", "the Raëlian socio-political-religious doctrine"]
-timeline = ["age-of-aquarius"]
+claim_type = "framework"
+core_claim_ids = ["woh-claim-0032"]
+core_versions = { woh-claim-0032 = "0.1.0" }
+editorial_pass = "2026-12"
+timeline = ["aquarius"]
+summary = "The New Commandments is the heading of two passages in the books of Raël, the founder of Raëlism. The first, chapter 6 of The Book Which Tells the Truth (1974), is a political program: rule by the most intelligent, property on leases of forty-nine years, one world government and an embassy for the Elohim. The second, in his next book (1975), is a list of six rules for believers."
+alternative_names = ["Les nouveaux commandements (French)"]
 see_also = [
-    { title = "Moses", path = "wiki/moses", description = "Mediator of the paired Aries-age Decalogue these commandments succeed for the Aquarian age." },
-    { title = "Geniocracy", path = "wiki/geniocracy", description = "The first commandment — the governance dimension of the seven-part program." },
-    { title = "Humanitarianism", path = "wiki/humanitarianism", description = "The second commandment — the property-and-inheritance dimension of the program." },
-    { title = "Golden Age", path = "wiki/golden-age", description = "The form of life that full implementation of the program is meant to produce." },
-    { title = "Embassy", path = "wiki/embassy", description = "The building requirement set apart in the original Your Mission section." },
-    { title = "Apocalypse", path = "wiki/apocalypse", description = "The threshold moment opening the age these directives orient toward." },
-    { title = "The Jubilee and the Machine", path = "articles/the-jubilee-and-the-machine", description = "The property and automation commandments read beside a century and a half of land, money and automation reformers." }
+    { title = "Geniocracy", path = "/wiki/geniocracy/", description = "The first point of the program of 1974." },
+    { title = "Humanitarianism", path = "/wiki/humanitarianism/", description = "The second point, on property and inheritance." },
+    { title = "Embassy", path = "/wiki/embassy/", description = "The building requested at the end of the same chapter." },
+    { title = "Message from the Designers", path = "/wiki/message-from-the-designers/", description = "The Raëlian books and their editions." },
+    { title = "Raëlism", path = "/wiki/raelism/", description = "The religious movement and its practices." },
+    { title = "Moses", path = "/wiki/moses/", description = "The prophet who receives the Ten Commandments in the Bible." },
+    { title = "Age of Aquarius", path = "/timeline/age-of-aquarius/", description = "The timeline chapter that discusses the program." },
+    { title = "The Jubilee and the Machine", path = "/articles/the-jubilee-and-the-machine/", description = "An article on the economic side of the program." },
+]
+references = [
+    { id = "the-book-which-tells-the-truth", locator = "3:24; 5:3; 5:65; 6:1–29; 7:45", note = "First published in French in 1974. Quoted from the English text in the Wheel of Heaven library." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "2:23; 2:26–27; 2:115–121 (dictated); 2:132; 3:80; 3:91–92; 3:160–162 (“The Keys”)", note = "First published in French in 1975. Quoted from the English text in the Wheel of Heaven library." },
+    { id = "lets-welcome-the-extraterrestrials", locator = "1:83–87; 3:26", note = "First published in French in 1979. Raël's own answers and essays." },
+    { id = "intelligent-design-message-from-the-designers", locator = "p. 358", note = "Read directly in the English edition of 2005." },
+    { title = "Accueillir les extra-terrestres", author = "Raël", date = "2001", locator = "p. 18", note = "Read directly in the French edition of 2001." },
+    { title = "Pertinence théologique de la révélation raëlienne, doctoral thesis, Faculty of Theology, University of Neuchâtel", author = "Steve Maridor", date = "2009", locator = "pp. 55–59, 113, 132–133", url = "https://libra.unine.ch/bitstreams/4f828fc9-90d5-4250-b93f-c04dfa6a9f7a/download", note = "Read directly in French. A critical study of the first two books." },
+    { id = "aliens-adored", locator = "pp. 63–64, 86–88", note = "Read directly. The main academic monograph on the movement." },
+    { id = "science-replacing-supernatural-the-ra-lian-movement-and-their-reinterpretation-o", locator = "pp. 41–43", note = "Read directly. An undergraduate honors paper, Connecticut College, 2010." },
+    { title = "Decalogue, in Encyclopaedia Judaica, second edition", author = "Moshe Greenberg", date = "2007", url = "https://www.jewishvirtuallibrary.org/decalogue", note = "Read directly, as reproduced by the Jewish Virtual Library." },
+    { title = "The Credibility of Liberty: The Plausibility of the Jubilee Legislation of Leviticus 25 in Ancient Israel and Judah, Catholic Biblical Quarterly 81", author = "Jonathan Kaplan", date = "2019", locator = "pp. 183–184", note = "Read directly." },
+    { title = "Description of the Kitáb-i-Aqdas, printed with the English translation of that book", author = "Shoghi Effendi", date = "1944", url = "https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas/4", note = "Read directly. The view of the Bahá'í leadership." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Raëlian umbrella concept; the seven principal political-religious-cultural directives Yahweh delivered to Vorilhon during the December 1973 contact"],
-    ["principal_source", "*The Book Which Tells the Truth* (Vorilhon, 1974), Sixth Chapter; *Extra-Terrestrials Took Me to Their Planet* (Vorilhon, 1975), 'The Keys' section; *Let Us Welcome the Extra-Terrestrials* (Vorilhon, 1979); consolidated in *Message from the Designers* (2005)"],
-    ["the_seven_commandments", "(1) Geniocracy — political-governance; (2) Humanitarianism — property-and-inheritance; (3) World Government — political-coordination; (4) Demilitarization — peace; (5) Science as Religion — religious-cultural; (6) Telepathic Cultivation — cognitive-developmental; (7) Metaphysical Clarifications — doctrinal-cosmological"],
-    ["source_textual_structure", "Original 1974 Chapter VI: four sections (Geniocracy, Humanitarianism, World Government, Your Mission), with Your Mission setting out the Raëlian institutional task apart from the structural commandments; the sevenfold enumeration is a later consolidation faithful to the wider corpus"],
-    ["mosaic_decalogue_parallel", "Paired with the Aries-age Mosaic Decalogue (Exodus 20:1-17; Deuteronomy 5:6-21) as the Aquarian-age successor articulation; both delivered by Yahweh; the shift is from individual-ethical prohibition ('thou shalt not') to collective-civilizational construction ('you shall develop')"],
-    ["distinguished_from", "the Mosaic Decalogue (the Aries-age paired articulation); the Raëlian Mission (the institutional task set apart in the 1974 'Your Mission' section); the Embassy (the specific building requirement); the Apocalypse (the threshold moment); the Golden Age (the form of life full implementation is meant to produce)"],
-    ["parallel_traditions", "The Mosaic Decalogue; the Holiness and Deuteronomic Codes; the Sermon on the Mount; the Islamic Five Pillars; the Buddhist Eightfold Path and Five Precepts; the Hindu purusharthas; the Confucian Five Relationships; Plato's *Republic* and *Laws*; the utopian tradition (More, Bacon, Campanella); Enlightenment, socialist, and democratic programs; the Universal Declaration of Human Rights (1948); the UN Sustainable Development Goals (2015)"],
-    ["status_in_framework", "Foundational umbrella concept gathering the seven Aquarian-age program elements; load-bearing for the corpus's eschatological and cosmological architecture"],
-    ["contingent_implementation", "Not an immediate institutional change but a direction to grow toward across centuries; long-term socio-political-cultural reorganization at planetary scale"],
+    ["type", "Heading of two passages in the Raëlian books"],
+    ["first_passage", "*The Book Which Tells the Truth* (1974), chapter 6"],
+    ["second_passage", "*Extraterrestrials Took Me to Their Planet* (1975), 2:115–121"],
+    ["speaker", "Yahweh, according to Raël"],
+    ["program_of_1974", "Geniocracy, humanitarianism, world government, embassy"],
+    ["rules_of_1975", "Six rules for believers"],
+    ["later_change", "Rules four and six modified by Raël"],
 ]
 +++
 
-**The New Commandments** are, in the Wheel of Heaven framework, the seven
-political-religious-cultural directives that [Yahweh](../yahweh/) delivered to
-[Claude Vorilhon](../rael/) during the December 1973 contact at the
-Puy-de-Lassolas crater and set out across the Raëlian source corpus
-(1974–1979, consolidated in 2005). They are Geniocracy, Humanitarianism, World
-Government, Demilitarization, Science as Religion, Telepathic Cultivation, and
-the Metaphysical Clarifications — and together they form the program the
-[Elohim](../elohim/) propose for the [Age of Aquarius](../../timeline/age-of-aquarius/):
-a direction for humanity's long-term political and religious development rather
-than a set of rules for immediate adoption. The corpus reads them as the
-successor, for the incoming age, to the Mosaic Decalogue that Yahweh gave
-[Moses](../moses/) for the Age of Aries — the same source, a new age, and a
-shift in emphasis from individual prohibition to collective construction.
-Because the Raëlian material is presented as Yahweh's own first-person account,
-the corpus treats the program as the Elohim's stated intentions for the age
-rather than as Vorilhon's private political philosophy.
-
-## The seven commandments
-
-The seven are meant to be read as one integrated program, not seven separate
-proposals. Each names a dimension of the same Aquarian-age reorganization, and
-each has, or will have, its own dedicated entry; the summaries below give only
-enough to place them.
-
-**1. [Geniocracy](../geniocracy/) — governance.** {% <claim type="framework" id="woh-claim-0032"> %}A "selective democracy" that
-ties political eligibility to measured intelligence: voting for those at least
-ten percent above the population average, eligibility for office for those at
-least fifty percent above.{% </claim> %} The source argues the case through the
-cells-of-the-body metaphor — the foot does not vote on what the hand should
-lift — and through the example of Copernicus, condemned by a majority that
-lacked the knowledge to judge him.
-
-**2. [Humanitarianism](../humanitarianism/) — property and inheritance.** The
-abolition of outright ownership in favour of forty-nine-year rental tenures,
-and the end of inheritance beyond the family home. The forty-nine-year term is
-drawn explicitly from the Jubilee of Leviticus 25; the doctrine is offered as a
-third way that keeps individual reward (against Communism) while ending the
-intergenerational concentration of wealth (against Capitalism).
-
-**3. World Government — coordination.** A single
-planetary political authority, with one world currency and a common second
-language kept alongside local mother tongues, to handle the questions that can
-only be settled at the planetary scale. The proposal is not the erasure of
-regional and cultural difference but a single coordinating centre for
-planetary problems; the corpus reads the founding of the United Nations in 1945
-as a first step toward it, and Isaiah's vision of "all nations flowing to the
-mountain of Yahweh's house" (Isaiah 2:2–4) as its prophetic anticipation.
-
-**4. Demilitarization — peace.** The end of national
-military service and the dismantling of national armed forces, with career
-soldiers repurposed as a global peace corps under the World Government. The
-source reads Isaiah's "swords into plowshares" (Isaiah 2:4) as the same
-instruction, and names France — as it moves to help unite Europe — as the
-country that might set the example by becoming the first without an army.
-
-**5. Science as Religion — the religious dimension.**
-The reorientation of religious commitment toward scientific inquiry itself:
-*"Science should be your religion, for the Elohim created you scientifically."*
-The traditional supernatural cosmologies give way to a religious life whose
-content is the pursuit of understanding and whose ethic is the use of that
-understanding for human benefit rather than destruction — the position the
-Raëlian tradition has taken in describing itself as "an atheist religion."
-
-**6. Telepathic Cultivation — the cognitive dimension.** The
-deliberate development, from early childhood, of a latent faculty of
-mind-to-mind communication: *"Telepathy enables us to communicate directly with
-our creators, the Elohim."* The source treats it as an inherited human capacity
-that has atrophied for want of cultivation, and that a mature humanity would
-recover through education, meditation, and the encouragement of the relevant
-habits of mind.
-
-**7. The Metaphysical Clarifications — the
-doctrinal dimension.** A correction of inherited religious metaphysics: there is
-no immortal soul in the traditional sense — the principle of life is the genetic
-code, a physical structure — and no original sin, so the moral machinery built
-to address these supposed conditions falls away. Continued existence remains
-possible, but as a technical achievement (cloning, the transfer of memory)
-within the material world rather than as a supernatural guarantee.
-
-## The source-textual structure
-
-The sevenfold list is a consolidation, and the corpus is candid about that.
-*The Book Which Tells the Truth* (1974), in the Sixth Chapter titled "The New
-Commandments," sets out four sections: Geniocracy, Humanitarianism, World
-Government, and "Your Mission." The first three are structural directives
-addressed to human civilization at large. The fourth is different in kind — it
-is the Raëlian Mission itself: the diffusion of the message, the
-building of the [Embassy](../embassy/), and the development of the movement. It
-is an institutional task set apart from the commandments proper, and it is
-treated in its own entry.
-
-The remaining commandments — Demilitarization, Science as Religion, Telepathic
-Cultivation, and the Metaphysical Clarifications — are drawn from the wider
-corpus, principally the "The Keys" material of *Extra-Terrestrials Took Me to
-Their Planet* (1975) and the later clarifications of *Let Us Welcome the
-Extra-Terrestrials* (1979), all consolidated in the 2005 *Message from the
-Designers*. The sevenfold enumeration is therefore a systematic reading of the
-whole body of Vorilhon's teaching rather than a numbered list in the 1974 text.
-The corpus presents the difference as a matter of later organization, not of
-doctrinal disagreement: the content of the four added commandments is present
-across the source material even where it is not set out as a chapter section.
-
-## The Wheel of Heaven reading
-
-Two features of the program matter most to the way the corpus reads it: its
-pairing with the Decalogue, and its long time horizon.
-
-**A paired succession.** The New Commandments stand in deliberate parallel with
-the Mosaic Decalogue (Exodus 20:1–17; Deuteronomy 5:6–21). Both are given by
-Yahweh; both orient a precessional age; both are addressed to the developmental
-stage the age has reached. The Decalogue, given for the Age of Aries, is
-individual and prohibitive — a set of "thou shalt nots" fitted to a tribal
-civilization learning its ethical foundations. The New Commandments, given for
-the Age of Aquarius, are collective and constructive — "you shall develop" in
-place of "you shall not" — fitted to a planetary civilization ready to build on
-those foundations. The corpus reads the Decalogue's individual ethics not as
-superseded but as the prerequisite work the Aquarian program builds upon: one
-age preparing the next along a single trajectory (Aries → Pisces → Aquarius).
-
-**A direction, not a deadline.** The corpus is insistent that the program is a
-long-term orientation rather than a mandate for tomorrow. Its own summary is
-explicit:
-
-> *"These seven commandments — geniocracy, humanitarianism, world government,
-> demilitarization, science as religion, telepathic cultivation, and the
-> metaphysical clarifications — constitute the specific political and religious
-> program the alliance has proposed for the Aquarian age. Their full
-> implementation is a long-term project, extending across centuries rather than
-> years. The corpus presents them not as immediate mandates but as the
-> directional orientation the age is to develop in."*
-
-Implementation is spread across the whole Aquarian age (c. 1946 to c. 4106 on
-the corpus's chronology), and current institutions fall short of the program in
-nearly every dimension. Naming the program, on this reading, is a way of
-identifying the direction of travel — not a rod for measuring present
-arrangements against.
-
-**An integrated system.** The commandments presuppose one another. Geniocracy
-is treated as foundational: the source expects that "if geniuses are admitted
-to power, they will understand the usefulness of these reforms," so the later
-commandments assume the kind of leadership Geniocracy is meant to produce. World
-Government is the coordinating precondition for the rest — Humanitarianism
-cannot hold in one jurisdiction while capital flees to another, and
-Demilitarization cannot be safely unilateral — with Demilitarization as its
-natural complement. Science as Religion supplies the cultural reorientation
-within which scientifically-grounded institutions become legitimate; Telepathic
-Cultivation and the Metaphysical Clarifications reshape, respectively, the
-cognitive and doctrinal ground the program stands on. Implementing any one
-commandment well requires progress across the others.
-
-**Its place in the wider program.** The New Commandments are the
-socio-political-cultural core of a larger Aquarian-age plan that also includes
-the Mission and [Embassy](../embassy/) (the institutional task
-set apart in 1974), the [Apocalypse](../apocalypse/) as the threshold the age
-must navigate, and the [Golden Age](../golden-age/) as the form of life that
-full implementation is meant to produce. {% <claim type="framework" id="woh-claim-0033"> %}The related doctrines of
-[Paradism](../paradism/) and [Cyberparadism](../cyberparadism/) work out the
-post-scarcity, post-money end-state toward which Humanitarianism points.{% </claim> %}
-
-## Comparative and critical perspectives
-
-Comprehensive religious-ethical-political programs of this kind are common
-across traditions, and the corpus reads the New Commandments alongside them
-rather than in isolation.
-
-The closest antecedent within the canon's own lineage is the Decalogue, which
-the Hebrew Bible itself extends in the Holiness Code (Leviticus 17–26) and the
-Deuteronomic Code (Deuteronomy 12–26). Beyond it, the pattern recurs widely: the
-Sermon on the Mount in the Christian tradition, the Five Pillars and the wider
-Sharia in Islam, the Eightfold Path and Five Precepts in Buddhism, the Hindu
-*purusharthas*, and the Confucian Five Relationships each set out an integrated
-ethical-social program in their own idiom. In the philosophical register,
-Plato's *Republic* and *Laws* supply the principal Western antecedent for
-comprehensive civic design, and the modern utopian tradition — More's *Utopia*,
-Bacon's *New Atlantis*, Campanella's *City of the Sun* — carries it into the
-early-modern period, followed by the Enlightenment, socialist, and democratic
-programs and, in the twentieth and twenty-first centuries, the Universal
-Declaration of Human Rights (1948) and the UN Sustainable Development Goals
-(2015). These are offered as parallels, and the irreducible differences between
-the traditions are not flattened: each program answers to its own sources and
-its own civilization.
-
-Mainstream comparative religion and political philosophy generally explain this
-cross-cultural recurrence through some mixture of shared social-cognitive needs,
-cultural diffusion, and the independent elaboration of common organizational
-problems — and the corpus does not dispute that these factors operate. Its own
-reading adds a further claim, offered as interpretation: that the recurring
-pattern also preserves the memory of programs articulated by the Elohim across
-successive ages — Aries, Pisces, Aquarius — of which the New Commandments are
-the current instance. That synthesis is `speculative` where it goes beyond what
-any single source states, and is labelled as such.
+**The New Commandments** (French *Les nouveaux commandements*) is the heading of two passages in the books of {% <wiki slug="rael"> %}Raël{% </wiki> %}, the French founder of {% <wiki slug="raelism"> %}Raëlism{% </wiki> %}.
+The first, chapter 6 of *The Book Which Tells the Truth* (1974), is a political program: government by the most intelligent, property held on leases of forty-nine years, a single world government, and a residence for visitors from another planet.
+The second, in *Extraterrestrials Took Me to Their Planet* (1975), is a list of six rules for believers.
 
-The individual commandments carry their own controversies, treated in their
-dedicated entries rather than here. Geniocracy in particular draws sustained
-criticism — over the validity of intelligence measurement, over the historical
-record of intelligence-based political proposals, and over its departure from
-democratic-egalitarian commitments — and the [Geniocracy](../geniocracy/) entry
-sets out that critical engagement in full. The point for the umbrella concept is
-only that the program's most contested element is not incidental to it but
-foundational, and that the corpus presents the whole as a direction for debate
-across centuries rather than a settled blueprint.
+Raël presents both as the words of {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %}, the leader of the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}, the people from another planet who are said to have created life on Earth; the first book leaves the speaker unnamed.
+Neither passage mentions the Ten Commandments or claims to replace them.
 
-## See also
+## Name
 
-- [Wheel of Heaven](../wheel-of-heaven/)
-- [Raëlism](../raelism/)
-- [Raël](../rael/)
-- [Yahweh](../yahweh/)
-- [Elohim](../elohim/)
-- [Moses](../moses/)
-- [Hebrew Bible](../hebrew-bible/)
-- [Message from the Designers](../message-from-the-designers/)
-- [Geniocracy](../geniocracy/)
-- [Humanitarianism](../humanitarianism/)
-- [Embassy](../embassy/)
-- [Apocalypse](../apocalypse/)
-- [Golden Age](../golden-age/)
-- [Paradism](../paradism/)
-- [Cyberparadism](../cyberparadism/)
-- [Age of Aquarius](../../timeline/age-of-aquarius/)
-- [Age of Aries](../../timeline/age-of-aries/)
-- [Age of Pisces](../../timeline/age-of-pisces/)
-- [Religion](../religion/)
+For these proposals the word “commandments” is used only in the two headings.
+In chapter 6 the visitor calls his proposals “reforms” ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={14}> %}6:14{% </libref> %}), and the list of 1975 is introduced as “the rules I am going to give you now” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={115}> %}2:115{% </libref> %}).
+Steve Maridor, who wrote a doctoral thesis in theology on the first two books (Neuchâtel, 2009), notes that the title of chapter 6 stood in quotation marks in the first printing and lost them in later ones.{{ <cite id="6" text="[6]" title="Maridor, p. 56 and note 91" /> }}
 
-## References
+## The chapter of 1974
 
-### Principal Raëlian source
+The chapter is set on the last of the six mornings of December 1973 on which Raël says he met the visitor ({% <wiki slug="puy-de-lassolas-encounter"> %}Puy-de-Lassolas encounter{% </wiki> %}).
+The day before, the visitor had said that the Elohim could not yet hand over their science, but could give “without danger our political and humanitarian baggage” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={65}> %}5:65{% </libref> %}).
+After one sentence of narration ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={1}> %}6:1{% </libref> %}), the chapter is his speech to Raël, then still Claude Vorilhon.{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth 5:65; 6:1–29" /> }}
 
-Vorilhon, Claude (Raël). *Le Livre qui dit la vérité*. 1974. The principal source articulation in Chapter VI (The New Commandments).
+### Geniocracy
 
-Vorilhon, Claude (Raël). *Les Extra-Terrestres m'ont emmené sur leur planète*. 1975. Substantial subsequent corpus engagement, particularly "The Keys" section.
+Humanity owes its progress to geniuses and has never let them govern, the visitor begins ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={3}> %}6:3{% </libref> %}).
+Elections and voting, which “in their present form are completely unsuited to the evolution of humanity”, must be abolished ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={4}> %}6:4{% </libref> %}).
+Tests of intelligence would decide who takes part: those 10 percent above the average could vote, and those 50 percent above it could hold public office ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={5}> %}6:5{% </libref> %}).
+He calls this “a wholly democratic system” and names it {% <wiki slug="geniocracy"> %}geniocracy{% </wiki> %} ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={5}> %}6:5–6{% </libref> %}).
 
-Vorilhon, Claude (Raël). *Accueillir les Extra-Terrestres*. 1979. Substantial FAQ engagement and subsequent doctrinal development.
+### Humanitarianism
 
-Vorilhon, Claude (Raël). *Géniocratie*. 1977. Dedicated systematic articulation of Geniocracy.
+The “second point” is property ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={7}> %}6:7{% </libref> %}).
+The world is “paralyzed by profit”, while communism gives people too little reason to make an effort.
+Property must therefore be abolished “without, however, instituting communism”, and all goods leased for forty-nine years: “call it {% <wiki slug="humanitarianism"> %}Humanitarianism{% </wiki> %} if you want to give it a name”.
 
-Vorilhon, Claude (Raël). *Message from the Designers*. Tagman Press, 2005. The consolidated English-language edition.
+In the visitor's example a man of twenty-one pays the state for a house in monthly installments, owes nothing from the age of seventy, and leaves the use of it to his children ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={8}> %}6:8{% </libref> %}).
+Whatever else he has earned returns to the community at his death.
+Earnings stay unequal: “To each his merit” ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={9}> %}6:9{% </libref> %}).
+The same rule covers businesses, farmland, stocks, gold and cash ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={10}> %}6:10{% </libref> %}).
+As its authority the visitor quotes the law of the Jubilee from Leviticus 25 ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={11}> %}6:11{% </libref> %}).
+The program thus keeps money, which the next chapter says is unknown on the planet of the Elohim ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={45}> %}7:45{% </libref> %}).
 
-### The Mosaic Decalogue
+### World government
 
-The Hebrew Bible. Exodus 20:1-17, Deuteronomy 5:6-21. Various translations and editions.
+All nations should unite under a single government ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={14}> %}6:14{% </libref> %}).
+The means are a new world currency, “neither the franc, nor the dollar, nor the yen”, and a new language, compulsory in every school as a second language ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={16}> %}6:16{% </libref> %}).
+The “trigger” is the end of military service, in all countries at the same time, with career soldiers placed “in the service of public order” ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={17}> %}6:17{% </libref> %}).
+In the second book Yahweh asks that France begin, as “the first country without an army”, with its career soldiers as the core of a European and later a worldwide peacekeeping force (*Extraterrestrials Took Me to Their Planet* {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={26}> %}2:26{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet 2:26" /> }}
 
-Childs, Brevard S. *The Book of Exodus: A Critical, Theological Commentary*. Westminster Press, 1974.
+### “Your mission”
 
-Miller, Patrick D. *The Ten Commandments*. Westminster John Knox Press, 2009.
+The last and longest section concerns Raël himself.
+He is to proclaim the meeting throughout the world ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={20}> %}6:20{% </libref> %}) and to build a residence that nations recognize as the {% <wiki slug="embassy"> %}embassy{% </wiki> %} of the Elohim ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={21}> %}6:21–22{% </libref> %}).
+He is also to collect funds, appoint someone in each nation, and gather readers once a year on a mountain near the residence ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={23}> %}6:23–24{% </libref> %}).
+If enough people wish for them, the Elohim will come openly and hand over their scientific knowledge ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={25}> %}6:25{% </libref> %}).
 
-Greenberg, Moshe. *The Decalogue Tradition Critically Re-Examined*. In *Decalogue Through the Centuries*, ed. Jeffrey P. Greenman and Timothy Larsen. Westminster John Knox, 2012.
+The same paragraph threatens to “annihilate this civilization” if humanity becomes a danger to other worlds.
+The second book withdraws this: Yahweh says there that Raël “transcribed badly” and that “we will not intervene” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={23}> %}2:23{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet 2:23" /> }}
+The visitor then refuses any proof that would convince skeptics ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={26}> %}6:26{% </libref> %}), promises that those who lead humanity on this path can be brought back to life ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={27}> %}6:27{% </libref> %}), and announces more frequent appearances ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={28}> %}6:28{% </libref> %}).
+He ends by naming the movement ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={29}> %}6:29{% </libref> %}).
 
-### Plato's programmatic works
+## The rules of 1975
 
-Plato. *Republic*. Trans. G. M. A. Grube and C. D. C. Reeve. Hackett, 1992.
+The second message, which Raël dates to October 1975, has a section with the same title, addressed to “Those who want to follow you” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={115}> %}2:115{% </libref> %}).
+It gives six rules ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={116}> %}2:116–120{% </libref> %}):
 
-Plato. *Laws*. Trans. Trevor J. Saunders. Penguin Classics, 2004.
+1. Appear at least once in life before the Guide of Guides, the head of the movement, so that one's “cellular plan” can be transmitted to the computer that will weigh one's life.
+2. Think of the Elohim at least once a day.
+3. Spread their message by every means.
+4. Give the Guide of Guides at least a hundredth of one's income each year.
+5. Invite the regional guide to one's table at least once a year, together with people who are interested.
+6. Each Guide of Guides names his successor and is the guardian of the embassy.{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet 2:115–121" /> }}
 
-### Confucian tradition
+The text does not number them, but an undated note added to the third book does.
+It changes “the sixth of the new commandments”: the Guide of Guides is now elected for seven years by the highest guides, at least twelve of them.
+The yearly gift of the fourth rule goes to the Raelian Foundation.
+The note, printed in French in 2001 and in English in 2005, says that Raël suggested the change and that the creators accepted it.{{ <cite id="5" text="[5]" title="Accueillir les extra-terrestres, p. 18" /> }}{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design: Message from the Designers, p. 358" /> }}
 
-Confucius. *The Analects*. Trans. D. C. Lau. Penguin Classics, 1979.
+## Later use
 
-Mencius. *Mencius*. Trans. Irene Bloom. Columbia University Press, 2009.
+“The Keys”, the last chapter of the second book, is a set of rules that Raël presents as dictated ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={132}> %}2:132{% </libref> %}).
+It repeats the program of 1974 and asks members to support a party for it ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={80}> %}3:80{% </libref> %}), to refuse armed service ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={91}> %}3:91{% </libref> %}), and to accept Esperanto if no better world language is proposed ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={161}> %}3:161{% </libref> %}).
+The world currency becomes a stage on the way to a world without money ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={162}> %}3:162{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet 3:80–93, 160–162" /> }}
 
-Xunzi. *Xunzi: The Complete Text*. Trans. Eric L. Hutton. Princeton University Press, 2014.
+Some followers founded a geniocratic party in France in 1978.{{ <cite id="aliens-adored" text="[7]" title="Palmer, Aliens Adored, p. 86" /> }}
+Raël soon asked them to leave it to others and work for the embassy ({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={85}> %}*Let's Welcome the Extraterrestrials* 1:85–87{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[3]" title="Let's Welcome the Extraterrestrials 1:83–87" /> }}
+Susan J. Palmer, a Canadian sociologist of religion, records that Raëlians presented a charter outside the United Nations in Geneva on December 11, 1998, which said: “A world government must be in place quickly and democratically.”{{ <cite id="aliens-adored" text="[7]" title="Palmer, Aliens Adored, pp. 86–88" /> }}
 
-### Utopian-programmatic tradition
+The rules of 1975 became part of religious practice.
+In an essay of 1979 Raël counts the daily thought and the yearly invitation among the acts by which Raëlians honor their creators ({% <libref book="lets-welcome-the-extraterrestrials" chapter={3} verse={26}> %}*Let's Welcome the Extraterrestrials* 3:26{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[3]" title="Let's Welcome the Extraterrestrials 3:26" /> }}
+Palmer reported in 2004 that members were encouraged to give 11 percent of their net income, 1 percent of it to Raël, and that by the movement's own account fewer than half did so.{{ <cite id="aliens-adored" text="[7]" title="Palmer, Aliens Adored, pp. 63–64" /> }}
 
-More, Thomas. *Utopia*. 1516. Trans. Paul Turner. Penguin Classics, 2003.
+## Comparison with other commandments
 
-Bacon, Francis. *New Atlantis*. 1626. Various editions.
+**The Ten Commandments** ({% <libref book="exodus" chapter={20} verse={2}> %}Exodus 20:2–17{% </libref> %}; {% <libref book="deuteronomy" chapter={5} verse={6}> %}Deuteronomy 5:6–21{% </libref> %}) are called the “ten words” in Hebrew.
+The Bible gives them in two slightly different versions, and their date is uncertain.{{ <cite id="9" text="[9]" title="Greenberg, Decalogue" /> }}
+The biblical scholar Moshe Greenberg describes them as the terms of a covenant between God and Israel: they forbid other gods and images, protect God's name and the Sabbath, command honor to parents, and forbid murder, adultery, theft, false witness and coveting.{{ <cite id="9" text="[9]" title="Greenberg, Decalogue" /> }}
+None of these is among the New Commandments.
+The first book deals with the law of {% <wiki slug="moses"> %}Moses{% </wiki> %} elsewhere, and says that the creators dictated it on Mount Sinai because the Israelites, “given their primitive level, needed laws in matters of morality and above all of hygiene” ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={24}> %}3:24{% </libref> %}).
 
-Campanella, Tommaso. *La Città del Sole*. 1623. Trans. Daniel J. Donno. *The City of the Sun*. University of California Press, 1981.
+The list of 1975 does share a form with the Ten.
+Maridor points out that it uses the future tense in the second person singular, as French Bibles do in Exodus 20.{{ <cite id="6" text="[6]" title="Maridor, pp. 113, 132" /> }}
+Claire S. Gould, in an honors paper in religious studies (2010), finds that these rules “focus internally within the Movement”, while the Ten order a whole society.{{ <cite id="science-replacing-supernatural-the-ra-lian-movement-and-their-reinterpretation-o" text="[8]" title="Gould, Science Replacing Supernatural, pp. 41–43" /> }}
 
-Bellamy, Edward. *Looking Backward, 2000-1887*. Ticknor, 1888.
+**The Jubilee law** differs from the use that chapter 6 makes of it.
+In Leviticus, land that has been sold goes back in the fiftieth year to the family that first held it ({% <libref book="leviticus" chapter={25} verse={10}> %}25:10{% </libref> %}, {% <libref book="leviticus" chapter={25} verse={28}> %}28{% </libref> %}), and a house in a walled city can be sold for good ({% <libref book="leviticus" chapter={25} verse={29}> %}25:29–30{% </libref> %}).
+The price counts the harvests left until then ({% <libref book="leviticus" chapter={25} verse={15}> %}25:15–16{% </libref> %}), so that a sale is in effect a lease, as in the book.
+But the law protects family inheritance, which chapter 6 abolishes except for the family house.
+Whether the Jubilee was ever observed cannot be shown.{{ <cite id="10" text="[10]" title="Kaplan, The Credibility of Liberty, pp. 183–184" /> }}
 
-Morris, William. *News from Nowhere*. Reeves & Turner, 1890.
+**Other new laws** have been announced before.
+In the Gospel of John (late first century CE) {% <wiki slug="jesus"> %}Jesus{% </wiki> %} gives his disciples “a new commandment”, to love one another ({% <libref book="john" chapter={13} verse={34}> %}13:34{% </libref> %}).
+The *Kitáb-i-Aqdas* (about 1873) of Bahá'u'lláh, the founder of the Bahá'í Faith, sets out daily prayers, a religious payment and the leadership after his death, and urges parliaments to adopt a universal script and language.{{ <cite id="11" text="[11]" title="Shoghi Effendi, Description of the Kitáb-i-Aqdas" /> }}
 
-### Enlightenment programmatic articulations
+## Criticism
 
-Rousseau, Jean-Jacques. *Du contrat social*. 1762. Trans. *The Social Contract*. Various editions.
+Maridor discusses both passages.
+He finds their contents unrelated, although both in fact provide for the embassy ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={22}> %}6:22{% </libref> %}; {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={120}> %}2:120{% </libref> %}).
+He objects that chapter 6 treats gifted inventors as gifted rulers without arguing the point, and that it does not say when or how the program would be put into practice.
+Its use of Leviticus is “totally out of context” in his view, since the forty-nine years count the time between Jubilees and are not the term of a lease.{{ <cite id="6" text="[6]" title="Maridor, pp. 56–59, 132 (translated from the French)" /> }}
 
-Condorcet, Marquis de. *Esquisse d'un tableau historique des progrès de l'esprit humain*. 1795.
+The objections to a vote that depends on tested intelligence, from the bias of the tests to the principle of political equality, are described under {% <wiki slug="geniocracy"> %}geniocracy{% </wiki> %}.
 
-Paine, Thomas. *Rights of Man*. 1791-1792.
+## In Wheel of Heaven
 
-### Nineteenth-century socialist programmatic articulations
+Wheel of Heaven reports chapter 6 as the political program that the Messages propose for the present world age, the Age of Aquarius (1946–4106).
+{% <claim type="framework" id="woh-claim-0032"> %}Its first point would reserve the vote for people whose tested intelligence is 10 percent above the average, and public office for those 50 percent above it{% </claim> %} ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={5}> %}6:5{% </libref> %}).
 
-Saint-Simon, Henri de. *Various works*. 1810s-1820s.
+The site's timeline sets each point beside its history and its critics.
+It objects that whoever writes the intelligence test would hold the real power, and that a state which takes back every fortune at death would have to be both strong and honest.
+It also notes that the second message asks for “a single European currency” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={27}> %}2:27{% </libref> %}), which Europe adopted in 1999.
 
-Fourier, Charles. *Théorie des quatre mouvements*. 1808.
-
-Marx, Karl, and Friedrich Engels. *Manifest der Kommunistischen Partei*. 1848. Trans. *The Communist Manifesto*. Various editions.
-
-### Twentieth-century programmatic articulations
-
-Lenin, V. I. *State and Revolution*. 1917.
-
-Universal Declaration of Human Rights. United Nations, 1948.
-
-Rawls, John. *A Theory of Justice*. Harvard University Press, 1971.
-
-### Contemporary programmatic articulations
-
-United Nations. *Sustainable Development Goals*. 2015. <https://sdgs.un.org/>.
-
-### Christian Sermon on the Mount
-
-The New Testament. Matthew 5-7, Luke 6:20-49. Various translations and editions.
-
-Allison, Dale C. *The Sermon on the Mount: Inspiring the Moral Imagination*. Crossroad, 1999.
-
-### Islamic Five Pillars and Sharia tradition
-
-Esposito, John L. *Islam: The Straight Path*. Oxford University Press, 5th ed., 2016.
-
-Hallaq, Wael B. *An Introduction to Islamic Law*. Cambridge University Press, 2009.
-
-### Buddhist Eightfold Path and Five Precepts
-
-Bhikkhu Bodhi. *The Noble Eightfold Path: The Way to the End of Suffering*. Buddhist Publication Society, 1984.
-
-### Hindu purusharthas
-
-Doniger, Wendy. *The Hindus: An Alternative History*. Penguin Press, 2009.
-
-### Indigenous programmatic traditions
-
-Wallace, Paul A. W. *White Roots of Peace: Iroquois Book of Life*. Clear Light Publishers, 1994.
-
-### Web resources
-
-"Ten Commandments." *Wikipedia*. <https://en.wikipedia.org/wiki/Ten_Commandments>.
-
-"Five Pillars of Islam." *Wikipedia*. <https://en.wikipedia.org/wiki/Five_Pillars_of_Islam>.
-
-"Noble Eightfold Path." *Wikipedia*. <https://en.wikipedia.org/wiki/Noble_Eightfold_Path>.
-
-"Sustainable Development Goals." *Wikipedia*. <https://en.wikipedia.org/wiki/Sustainable_Development_Goals>.
+Two steps are the site's own.
+It reads the commandments and the embassy together as what follows the Church, which in the visitor's words “has done its work” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={3}> %}5:3{% </libref> %}).
+And it counts the rules of “The Keys” among the commandments, a wider use of the word than the books make.
