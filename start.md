@@ -114,7 +114,7 @@ The singular verbs | One God acts | One representative acts for the group
 Held by | Most biblical scholars today | The Raëlian Messages and Wheel of Heaven
 {% </compare> %}
 
-Nothing in the Hebrew alone decides between them, and the [Elohim](/wiki/elohim/#what-would-revise-this-reading) entry lists the findings that would weaken the project's reading.
+Nothing in the Hebrew alone decides between them, and the [Elohim](/wiki/elohim/#in-wheel-of-heaven) entry lists the findings that would weaken the project's reading.
 
 ## 5. Where to go next {#next}
 

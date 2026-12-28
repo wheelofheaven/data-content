@@ -32,7 +32,7 @@ The methods, sources and data must remain useful even if Raëlism or a contact r
 
 A hypothesis that nothing could revise would be a creed under another name, so the project records, claim by claim, what would make it change its mind.
 Each foundational claim has a record in the project's [research core](https://github.com/wheelofheaven/core), listing the alternative readings at full strength and the findings that would trigger a revision.
-The pages that rest on those claims summarize the conditions in plain terms; the [Elohim](/wiki/elohim/#what-would-revise-this-reading) entry is the model.
+The pages that rest on those claims summarize the conditions in plain terms; the [Elohim](/wiki/elohim/#in-wheel-of-heaven) entry is the model.
 
 The conditions differ by kind of claim.
 A philological reading is revised when the text turns out to say something else: a better manuscript witness, a parallel construction elsewhere in Hebrew, a grammar that explains the passage more simply.
