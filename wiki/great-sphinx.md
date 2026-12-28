@@ -177,4 +177,4 @@ It sets out the three ways of dating the statue, by its setting, by its weatheri
 It leaves the question open until something datable and older than the dynasties is found in the enclosure.
 On the older reading, somebody of the age in which human beings were made carved a lion to face the constellation of the Lion.
 In this it departs from Egyptology, which regards the Fourth Dynasty date as settled; on the same count that date falls in the Age of Taurus (4,530–2,370 BCE).
-{% <claim type="inferred" id="woh-claim-0058"> %}Wheel of Heaven registers the older datings as contested theses and does not count the Sphinx as evidence for its chronology{% </claim> %}.
+{% <claim type="inferred" id="woh-claim-0058"> %}Wheel of Heaven reports the older datings as contested theses and does not count the Sphinx as evidence for its chronology{% </claim> %}.
