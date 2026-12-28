@@ -135,7 +135,7 @@ The Raëlian books do not mention West, Schwaller de Lubicz or the Sphinx.
 What they say about the equinox is general: a “day” of the creation account is the time during which the sun rises in the same sign at the spring equinox ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={10}> %}*The Book Which Tells the Truth* 2:10{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[19]" title="The Book Which Tells the Truth 2:10" /> }}
 Wheel of Heaven's Timeline takes the Sphinx as it stands in its Taurus chapter and calls the dispute still open.
 Its Leo chapter sets Schoch's argument beside the replies of Egyptologists and geologists and concludes that both readings stand, each on its premise, until the enclosure yields something datable.
-{% <claim type="inferred" id="woh-claim-0058"> %}The site reports the redating as the thesis of its authors and counts no monument or redating as evidence for its chronology{% </claim> %}.
-That chronology of world ages of 2,160 years differs from West's dates: Taurus runs from 4,530 to 2,370 BCE and Aries from 2,370 to 210 BCE.
+{% <claim type="inferred" id="woh-claim-0058"> %}The site reports the redating as the thesis of its authors{% </claim> %}.
+Its own chronology of world ages of 2,160 years differs from West's dates: Taurus runs from 4,530 to 2,370 BCE and Aries from 2,370 to 210 BCE.
 Its Aries chapter notes the change of royal names from Mentuhotep to Amenemhat, gives the local explanation, the rise of Thebes, and counts the pattern of rams as a signature of that age.
 The Timeline does not discuss the symbolist thesis and leaves Plato's Atlantis out of its case for a world before the Flood.
