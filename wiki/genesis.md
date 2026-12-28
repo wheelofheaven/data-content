@@ -242,7 +242,7 @@ Other scholars, who call their approach neo-documentarian, keep the model of ind
 
 ### Date
 
-The Priestly strand is usually dated to the Babylonian exile or the decades after it, in the sixth or fifth century BCE.
+The Priestly strand is usually placed at the end of the Babylonian exile of the sixth century BCE or after it; Schmid speaks of “the Priestly author in the post-exilic period”.
 The non-Priestly material is mostly older, with some later additions; Carr places its flood story late in the monarchy or in the exile.{{ <cite id="3" text="[3]" title="Schmid 2021, with notes 10 and 17" /> }}{{ <cite id="4" text="[4]" title="Carr 2021" /> }}
 The joining of the strands is later than both.
 The oldest manuscript fragments of the Torah, from about 250 BCE, set the latest possible date.
