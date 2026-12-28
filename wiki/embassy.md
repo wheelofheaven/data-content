@@ -1,503 +1,234 @@
 +++
 title = "Embassy"
 slug = "embassy"
-description = "The Embassy is the designated physical structure, on land granted extraterritorial status by a host country, prepared to receive the formal arrival of the Elohim alliance and to host the meetings between the alliance and humanity's representatives that the arrival will inaugurate. Its specifications were given in the 1973 contact and elaborated in later communications. The source first specified a strong preference for Israel near Jerusalem, identifying the embassy as the Third Temple of Jewish apocalyptic tradition; the December 13, 1997 message authorized relocation to other countries after repeated Israeli refusals."
+description = "In the Raëlian books the embassy is a residence the Elohim ask to be built on neutral ground for their open arrival: the texts, the campaign and its critics."
 template = "wiki-page.html"
 toc = true
 
 [extra]
 category = "Cosmology & Framework"
-editorial_pass = "2026-07"
 entry_type = "concept"
 claim_type = "framework"
-core_claim_ids = ["woh-claim-0016"]
-core_versions = { woh-claim-0016 = "0.1.0" }
-alternative_names = ["the embassy", "the Third Temple", "the embassy of the Elohim", "the residence", "the alliance embassy"]
+core_claim_ids = ["woh-claim-0016", "woh-claim-0015"]
+core_versions = { woh-claim-0016 = "0.1.0", woh-claim-0015 = "0.1.0" }
+editorial_pass = "2026-12"
 timeline = ["aquarius"]
+summary = "In the Raëlian books, the embassy is a residence that the Elohim ask humanity to build on neutral ground, so that they can arrive openly and meet the governments of the Earth. The request is made in The Book Which Tells the Truth (1974), and a second message (1975) asks Israel for land near Jerusalem. The International Raëlian Movement has sought a site since 1991, first in Israel and then elsewhere, and no state is known to have granted one."
+alternative_names = ["The residence", "Embassy of the Elohim", "Embassy for Extraterrestrials", "ET Embassy"]
 see_also = [
-    { title = "Apocalypse", path = "wiki/apocalypse", description = "The Aquarian-age unveiling within which the embassy's projected inheritance event occurs." },
-    { title = "Third Temple", path = "wiki/third-temple", description = "The Jewish prophetic-apocalyptic temple the source identifies the embassy with." },
-    { title = "New Jerusalem", path = "wiki/new-jerusalem", description = "The Revelation vision the framework reads in connection with the embassy's projected role." },
-    { title = "Cosmic Chain", path = "wiki/cosmic-chain", description = "The broader cosmological framework within which the embassy's inheritance event is one specific phase." },
-    { title = "Elohim", path = "wiki/elohim", description = "The alliance whose formal arrival the embassy is built to receive." },
-    { title = "Raël", path = "wiki/rael", description = "The prophet (Claude Vorilhon) charged with organising the embassy project." },
+    { title = "Third Temple", path = "/wiki/third-temple/", description = "The Temple that Jewish tradition expects in Jerusalem, with which Raël identifies the embassy." },
+    { title = "Great Return", path = "/wiki/great-return/", description = "The open arrival of the Elohim for which the embassy is to be built." },
+    { title = "Raël", path = "/wiki/rael/", description = "The author of the three books and the embassy's intended guardian." },
+    { title = "Raëlism", path = "/wiki/raelism/", description = "The movement whose stated aims are to spread the books and to build the embassy." },
+    { title = "New Jerusalem", path = "/wiki/new-jerusalem/", description = "The name used in the appeal to Israel of 1975." },
+    { title = "Tabernacle", path = "/wiki/tabernacle/", description = "The tent of meeting, read in the first book as an earlier residence." },
+    { title = "Raëlian Symbol of Infinity", path = "/wiki/raelian-symbol-of-infinity/", description = "The emblem that was changed during the approaches to Israel." },
+    { title = "Age of Aquarius", path = "/timeline/age-of-aquarius/", description = "The timeline chapter in which the request is told." },
 ]
-
-footnotes = [
-    { content = "The embassy is the most source-grounded element of the corpus's framework. Unlike the Cosmic Competition, the Doubled Signature, and the Cosmic Chain — all of which involve corpus interpretive construction beyond the source — the embassy's architectural specifications, location preferences, operational requirements, and projected role come directly from the Raëlian source material (*The Book Which Tells the Truth*, 1974, 'The New Commandments — Your Mission'). The corpus's contribution is mainly integrating the embassy material with the Aquarian-age framework." },
-    { content = "The corpus registers the Raëlian movement's projected 2027–2030 timeline and the project's current stage as organizational history, without endorsing the dates. Progress depends on diplomatic negotiations and host-country political conditions, and the corpus does not treat it, or any host-country decision, as validating or invalidating the canon's premise; timing belongs to the canon's conditional, undated return." },
-    { content = "The source's identification of the embassy with the Jewish prophetic-apocalyptic Third Temple is explicit. In Jewish expectation the Third Temple succeeds the Solomonic First Temple (built c. 950 BCE, destroyed 586 BCE) and the Second Temple (built c. 516 BCE, expanded by Herod, destroyed 70 CE); the identification maps the embassy onto that expectation without superseding it, and the corpus draws no line of reception sites running from those temples to the embassy (the canon calls Solomon's Temple « la première résidence pour l'accueil des Elohim », TBWTT-3:102, but says nothing of a succession). Mainstream Jewish tradition does not accept the identification; the corpus registers it as the source's explicit claim, not a mainstream-endorsed reading. The corpus reads Ezekiel 47:1–2 (waters issuing from the temple threshold) as the prefiguration of the embassy's projected role." },
-    { content = "The original preference was Israel near Jerusalem — the site of the alliance's original Eden operation and the extended Eden-lineage project. After repeated Israeli refusals across formal requests from 1991 onward, the December 13, 1997 message from Yahweh authorised the Raëlian movement to seek extraterritorial status from 'all nations on Earth,' with Israel retaining only a final option. The corpus treats the location question as source-grounded but unsettled in practice." },
-    { content = "The corpus engages the UAP-disclosure discourse (the 2017 New York Times AATIP revelations; Luis Elizondo's *Imminent*; David Grusch's 2023 congressional testimony; Avi Loeb's Galileo Project and ʻOumuamua argument; the Sol Foundation) as the present-day context within which the embassy's projected open contact would occur — without claiming the UAP phenomena are the Elohim alliance or that the disclosure movement endorses the embassy. The corpus reads the trajectory as a shift in the plausibility conditions for open extraterrestrial contact, not as confirmation of the framework." },
-    { content = "The returning-figure expectations compared here are the Jewish Messiah and Third Temple, the Christian Parousia, the Islamic Mahdi, the Buddhist Maitreya, the Hindu Kalki avatar, the Zoroastrian Saoshyant and the Aztec Quetzalcoatl-return. Only the Third Temple is identified with the embassy by the canon itself (see note 3). The canon addresses the Buddhist expectation in its own words — 'your writings indicate that the new Buddha must be born in the West' (ETTMTTP-3:228) — without the name Maitreya, which comes from Raël's post-canon writings. The corpus records the expectations' resemblance to the canon's return as resemblance only: it does not identify them with the canon's return, does not treat them as evidence of an underlying reality, and preserves each tradition's distinct theological content." },
+references = [
+    { id = "the-book-which-tells-the-truth", locator = "3:36; 3:102; 3:199; 5:66; 6:19–25; 7:21; 7:83", note = "First published in French in 1974. Quoted from the English text in the Wheel of Heaven library; 7:83 is from Raël's own closing words." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "2:23; 2:104; 2:120; 2:122–128; 3:69", note = "First published in French in 1975. The speeches of chapter 2 are presented as dictation; chapter 3, The Keys, is cited as Raël's text." },
+    { id = "lets-welcome-the-extraterrestrials", locator = "1:23; 1:87", note = "First published in French in 1979. Raël's own answers to questions." },
+    { id = "intelligent-design-message-from-the-designers", locator = "pp. 358–360 (text dated December 13, 1997); pp. 367–369 (Author's Postscript)", note = "Read directly in the English edition of 2005. Both texts are later than the three books and give the Movement's own account." },
+    { title = "Raëlians, in Encyclopedia of Religion, 2nd edition", author = "Susan J. Palmer", date = "2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/raelians", note = "Read in the online reprint at Encyclopedia.com. Has a section on the embassy." },
+    { title = "International Raelian Movement, World Religions and Spirituality Project", author = "Susan J. Palmer", date = "2012", url = "https://wrldrels.org/2016/10/08/international-raelian-movement/", note = "Read directly." },
+    { title = "Raelian UFO Peace Park and UFOland, World Religions and Spirituality Project", author = "David G. Bromley", date = "2018", url = "https://wrldrels.org/2018/01/19/raelian-ufo-peace-park-and-ufoland/", note = "Read directly." },
+    { title = "International Raëlian Movement, in Critical Dictionary of Apocalyptic and Millenarian Movements", author = "Robert Pearson Flaherty", date = "2021", url = "https://www.cdamm.org/articles/international-raelian-movement", note = "Read directly. Its chronology of the requests to Israel cites Raël's book of 2005." },
+    { id = "aliens-adored", note = "The main academic monograph on the Movement. Not opened; known through Palmer's later articles and Bromley, who cite it." },
+    { title = "Sex, Space and Swastikas, Jewish Journal (Jewish Telegraphic Agency)", author = "Steve North", date = "2003", locator = "January 2, 2003", url = "https://jewishjournal.com/judaism/up_front/7232/", note = "Read directly." },
+    { title = "Raelians want to establish ET embassy in Jerusalem, Middle East Times", author = "Amelia Thomas", date = "2005", locator = "November 18, 2005", url = "https://wwrn.org/articles/19567/", note = "Read in the reprint at World-Wide Religious News." },
+    { title = "Raelians: 'Give Extraterrestrials Special Diplomatic Status ASAP!', news release, PR Newswire", author = "Raelian Movement", date = "2016", locator = "March 28, 2016", url = "https://www.prnewswire.com/news-releases/raelians-give-extraterrestrials-special-diplomatic-status-asap-300241827.html", note = "Read directly. The Movement's own announcement." },
+    { title = "An Embassy to Welcome an Extraterrestrial Civilization to Earth (prospectus)", author = "International Raëlian Movement", date = "2026", url = "https://etembassy.org/wp-content/uploads/2026/01/broch_Embassy_angl_janv2026_WEB.pdf", note = "Read directly. The Movement's own plan, dated January 2026." },
+    { id = "vienna-convention-diplomatic-relations", locator = "Articles 2 and 22", note = "Read directly in the United Nations text." },
+    { title = "Draft Articles on Diplomatic Intercourse and Immunities with commentaries, Yearbook of the International Law Commission 1958, vol. II", author = "International Law Commission", date = "1958", locator = "pp. 94–95", url = "https://legal.un.org/ilc/texts/instruments/english/commentaries/9_1_1958.pdf", note = "Read directly." },
+    { id = "lateran-treaty", locator = "Article 3", note = "Read directly in an English translation." },
+    { id = "maimonides-mishneh-torah", locator = "Kings and Wars 11:1, 11:4", note = "Read in Eliyahu Touger's translation at Sefaria." },
+    { title = "Unarius, World Religions and Spirituality Project", author = "Diana Tumminia", date = "2025", url = "https://wrldrels.org/2025/01/14/unarius/", note = "Read directly." },
+    { title = "Crop Circles, Psi Encyclopedia (Society for Psychical Research)", author = "Melvyn Willin", date = "2018", url = "https://psi-encyclopedia.spr.ac.uk/articles/crop-circles/", note = "Read directly. Cites the press report of 1991 on Bower and Chorley." },
+    { title = "Exodus 25:8–9", url = "/library/exodus-woh/", note = "Wheel of Heaven translation." },
 ]
-
-[[extra.references]]
-id = "the-book-which-tells-the-truth"
-locator = "'The New Commandments — Your Mission'"
-note = "Foundational Raelian source — the detailed embassy architectural specifications, the Third Temple identification, and the conditions for the alliance's open return."
-
-[[extra.references]]
-id = "extraterrestrials-took-me-to-their-planet"
-note = "Vorilhon's second work (1975) — the October 7, 1975 Roc Plat second-contact elaborations of the embassy specifications and Raël's organising role."
-
-[[extra.references]]
-id = "those-gods-who-made-heaven-and-earth"
-note = "Sendy's reading of the Hebrew Bible's temple and prophetic material as preserving alliance-contact content."
-
-[[extra.references]]
-id = "the-naked-bible"
-note = "Biglino's strict-translational reading of the Ezekiel temple-vision material."
-
-[[extra.references]]
-id = "wallis-eden-conspiracy"
-note = "Wallis's treatment of the alliance-contact framework underlying the prophetic return material."
-
-[[extra.references]]
-id = "vienna-convention-diplomatic-relations"
-note = "The principal contemporary legal framework for diplomatic missions and extraterritorial status the embassy site must possess."
-
-[[extra.references]]
-id = "lateran-treaty"
-note = "The 1929 treaty establishing Vatican City — the closest legal precedent for a religious entity holding sovereign extraterritorial territory."
-
-[[extra.references]]
-id = "maimonides-mishneh-torah"
-note = "The classical Jewish-legal position on the messianic age and the rebuilding of the Temple (Hilchot Melachim 11:1)."
-
-[[extra.references]]
-id = "halperin-faces-of-the-chariot"
-note = "Halperin's study of the reception of Ezekiel's temple and chariot visions — the Ezekiel 40–48 material behind the Third Temple."
-
-[[extra.references]]
-id = "goldberg-fight-for-jerusalem"
-note = "Political-historical context for the contemporary contest over Jerusalem and the Temple Mount bearing on the embassy's original location preference."
-
-[[extra.references]]
-id = "wright-resurrection-son-of-god"
-note = "Wright's standard treatment of early Christian resurrection belief and the Parousia expectation."
-
-[[extra.references]]
-id = "sandt-zangenberg-matthew-james-didache"
-note = "Scholarly context for the Jewish-Christian milieu of the prophetic-return material."
-
-[[extra.references]]
-id = "sachedina-islamic-messianism"
-note = "The standard treatment of the Mahdi expectation in Twelver Shi'ism."
-
-[[extra.references]]
-id = "cook-muslim-apocalyptic"
-note = "The standard treatment of the Muslim apocalyptic and end-times tradition."
-
-[[extra.references]]
-id = "doniger-the-hindus"
-note = "Doniger's survey including the Kalki future-avatar expectation."
-
-[[extra.references]]
-id = "boyce-zoroastrians"
-note = "Boyce on the Zoroastrian Saoshyant future-saviour and frashokereti world-renewal doctrine."
-
-[[extra.references]]
-id = "carrasco-quetzalcoatl"
-note = "Carrasco on the Quetzalcoatl return-prophecy in Aztec tradition."
-
-[[extra.references]]
-id = "elizondo-imminent"
-note = "Elizondo's account by the former head of the Pentagon AATIP — a principal text of the contemporary UAP-disclosure movement."
-
-[[extra.references]]
-id = "grusch-congressional-testimony"
-note = "Grusch's 2023 sworn congressional testimony — a watershed in the contemporary UAP-disclosure discourse."
-
-[[extra.references]]
-id = "loeb-extraterrestrial"
-note = "Loeb's argument that ʻOumuamua may have been extraterrestrial technology — contemporary scientific context for the contact question."
-
-[[extra.references]]
-id = "loeb-interstellar"
-note = "Loeb's extension of the search-for-artifacts argument and the Galileo Project observational program."
 
 [extra.infobox]
 rows = [
-    ["type", "Designated physical structure for the formal arrival of the Elohim alliance"],
-    ["basic_specifications", "≈4 km² site (1 km radius); conference room for 21; dining room for 21; seven guest rooms with separate bathrooms; swimming pool; landing platform for 12-m spacecraft; protective wall (max 2 stories); residence ≥1,000 m from the wall"],
-    ["legal_requirement", "Extraterritorial status granted by host country"],
-    ["preferred_original_location", "Israel near Jerusalem (per 1973-1974 source material)"],
-    ["current_authorization", "All nations of Earth (per the December 13, 1997 message from Yahweh)"],
-    ["identification_with_third_temple", "Yes; the source explicitly identifies the embassy as the Third Temple of Jewish apocalyptic tradition"],
-    ["prophetic_imagery", "Ezekiel 47:1-2; Acts 15:16; Isaiah 2:2-4; Micah 4:1-3"],
-    ["current_state_2026", "2024 Memorandum of Collaboration with undisclosed national government; site acquisition phase 2025-2027; planning and construction 2027-2030"],
-    ["project_responsibility", "International Raëlian Movement; Daniel Turcotte as Raëlian guide responsible for the embassy project"],
-    ["distinguished_from", "The Solomonic First Temple; the Second Temple; the broader Apocalypse event; the Cosmic Competition framework"],
-    ["status_in_source_material", "Substantially source-grounded; detailed architectural specifications come directly from Raëlian source material"],
-    ["principal_text", "*The Book Which Tells the Truth* (Vorilhon/Raël, 1974), 'The New Commandments — Your Mission'; *Extra-Terrestrials Took Me to Their Planet* (1975); the December 13, 1997 message"],
+    ["type", "Residence and meeting place requested in the Raëlian books"],
+    ["first_described", "*The Book Which Tells the Truth* (1974), 6:21–25"],
+    ["purpose", "Open arrival of the Elohim and a meeting with governments"],
+    ["requested_status", "Neutral territory recognized by the host country and the nations"],
+    ["location", "No country named in 1974; near Jerusalem from 1975; any country since 1997"],
+    ["promoter", "International Raëlian Movement"],
+    ["design", "Plan by Jacques Aizac, shown to the press in 1991"],
+    ["status", "Not built; no host country announced"],
 ]
 +++
 
-The **Embassy** is the designated physical structure, on land granted extraterritorial status by a host country, prepared to receive the formal arrival of the Elohim alliance and to host the meetings between the alliance and humanity's representatives that the arrival will inaugurate. It is the most concrete element of the Aquarian-age program the alliance has proposed, with architectural specifications given in the 1973 contact between Yahweh and Raël (Claude Vorilhon) at the Roc Plat crater of Clermont-Ferrand and elaborated in later communications. It is the **physical-operational center** at which the projected Aquarian-age inheritance event will occur — where the alliance's accumulated knowledge will be transmitted to humanity after its open return, and from which the Aquarian-age transformation will operate across the following centuries.
+In the Raëlian Messages, the **embassy** (French *ambassade*; in the first book usually “the residence”) is the house that the {% <wiki slug="elohim"> %}Elohim{% </wiki> %} ask humanity to build on neutral ground, so that they can arrive openly and meet its governments.
+In these books the Elohim are a human civilization from another planet that made life on Earth.
+The request is made in the first book of {% <wiki slug="rael"> %}Raël{% </wiki> %}, *The Book Which Tells the Truth* (1974).
+The second, *Extraterrestrials Took Me to Their Planet* (1975), asks the State of Israel for land near Jerusalem.{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth 6:19–25" /> }}{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet 2:122" /> }}
 
-The specifications — enumerated in full under *In primary sources* below — cover the site (roughly 4 km² with at least a 1 km radius, extraterritorial status, air space free of military or radar surveillance), the operational facilities (conference and dining rooms for 21, seven guest rooms with separate bathrooms, a swimming pool, a roof-terrace landing platform for a 12-metre alliance craft), and the security features (a metal door sealing the alliance area under the terrace, an aseptic chamber, walls blocking any exterior view). They reflect a structure that must house two species — humans and Elohim, biologically similar but with distinct biochemistries requiring aseptic separation — and serve both the ceremonial inheritance event and the millennia of alliance-humanity meetings the source projects.
+Building the embassy is one of the two declared aims of the International Raëlian Movement, the organization of {% <wiki slug="raelism"> %}Raëlism{% </wiki> %}, and it has not been built.{{ <cite id="5" text="[5]" title="Palmer, Raëlians" /> }}
+By the Movement's account Israel was asked repeatedly from 1991 and did not agree, and a message dated 1997 opened the request to every country.{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, pp. 358–360, 367–369" /> }}
+The Movement now campaigns for an “Embassy for Extraterrestrials” under a proposed protocol to the Vienna Convention on Diplomatic Relations, and no state is known to have accepted.{{ <cite id="8" text="[8]" title="Flaherty, International Raëlian Movement" /> }}{{ <cite id="13" text="[13]" title="An Embassy to Welcome an Extraterrestrial Civilization to Earth" /> }}
 
-{% <claim type="framework" id="woh-claim-0016"> %}The embassy's identification with the Jewish prophetic-apocalyptic **Third Temple** is central.{% </claim> %} The source names the embassy as the Third Temple, the successor, in Jewish expectation, to the Solomonic First Temple (built c. 950 BCE, destroyed by the Babylonians in 586 BCE) and the Second Temple (built c. 516 BCE, expanded by Herod, destroyed by the Romans in 70 CE); the corpus draws no line of reception sites running from those temples to the embassy (the canon calls Solomon's Temple « la première résidence pour l'accueil des Elohim », TBWTT-3:102, but says nothing of a succession). The original preference was Israel near Jerusalem — the site of the alliance's original Eden operation and of the extended Eden-lineage human project. The framework reads **Ezekiel 47:1-2** (waters issuing from the threshold of the temple) as the direct prefiguration of the embassy's role: the temple as the source from which the Aquarian-age waters of understanding flow outward, transforming the world they reach.{{ <footnote id="3" /> }} Israel has not granted the requested extraterritorial status across formal requests from 1991 onward, and the December 13, 1997 message from Yahweh authorized the Raëlian movement to seek it from "all nations on Earth," with Israel keeping only a final option to grant before the embassy is built elsewhere.{{ <footnote id="4" /> }}
+Scholars of new religious movements treat the embassy as the practical goal of a millenarian hope, the movement's expected {% <wiki slug="great-return"> %}return of the Elohim{% </wiki> %}.{{ <cite id="5" text="[5]" title="Palmer, Raëlians" /> }}{{ <cite id="8" text="[8]" title="Flaherty, International Raëlian Movement" /> }}
+Raël and the Movement also call it the {% <wiki slug="third-temple"> %}Third Temple{% </wiki> %}, a name that is not in the three books and an identification that Judaism does not make.{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, p. 368" /> }}
 
-As of 2026 the project is at the most advanced stage in its half-century history, after three decades of diplomatic engagement (detailed under *The history of the embassy project* below) — most significantly the 2024 Memorandum of Collaboration signed with an undisclosed national government, with construction projected for 2027–2030. The corpus registers this timeline without endorsing its dates — progress depends on the diplomatic negotiations and host-country conditions — but treats the project's existence and current stage as present facts.
+## Name
 
-The embassy is the most **source-grounded** element of the corpus's apparatus.{{ <footnote id="1" /> }} Unlike the Cosmic Competition, the Doubled Signature, and the Cosmic Chain — which involve corpus construction beyond the source material — its specifications, location, requirements, and projected role come straight from the Raëlian sources; the corpus mainly integrates them with the Aquarian-age framework. Its construction timeline is organizational history, not a test of the canon's premise.{{ <footnote id="2" /> }}
+The first book calls the building a “residence” (French *résidence*) and uses “embassy” for the legal standing of its grounds, which are to be recognized “as our embassy on Earth” ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={22}> %}6:22{% </libref> %}).
+It connects the word with the name it gives its author, glossed as “«Ambassador of the Elohim», for you will indeed be our ambassador on the Earth, and we will officially land only in your embassy” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={66}> %}5:66{% </libref> %}).
+From the second book on, “embassy” is the usual word.
 
-## Etymology and naming
+## In the Raëlian books
 
-The embassy has several designations across the source material and the corpus.
+Only parts of the three books are presented as dictation by the Elohim: the speeches of the first book and those in the second chapter of each of the others.
+The rest, apart from signed essays by other members in the third book, is Raël's narration and commentary and is cited as his; numbers without a title refer to the first book.{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth" /> }}{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet, chapter 2" /> }}{{ <cite id="lets-welcome-the-extraterrestrials" text="[3]" title="Let's Welcome the Extraterrestrials, chapter 2" /> }}
 
-### "Embassy" as the principal designation
+### Request and conditions
 
-**"Embassy"** is the principal term in both the source material and the corpus, drawn from modern diplomatic vocabulary: an embassy is the formal representation of one polity to another, with features (extraterritorial status, formal protocols, designated facilities) that distinguish it from other forms of cross-polity contact.
+The request comes at the end of the first book, where an open arrival is said to wait for an invitation:
 
-### Source-material variations
+> “But before that we will wait until we see that men truly want us to come, that they love us and respect us as the fathers that we are, and that our craft will not be threatened by your destructive warlike forces.” ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={19}> %}6:19{% </libref> %})
 
-The source material uses several phrasings:
+Raël is to gather followers, and then “we will return openly. Where? In the place that you will have had arranged to receive us” ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={20}> %}6:20{% </libref> %}).
+After the building instructions the condition is repeated: the Elohim will come when those who wish for it are “numerous enough and have intensely enough the desire to see us, without religious mysticism”, and “If the warlike temperaments are reduced to a total impotence in the whole world” ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={25}> %}6:25{% </libref> %}).
+No date is given.
+The same paragraph threatens destruction if humanity “remains aggressive and progresses in a way dangerous for the other worlds”.
+The second book withdraws the threat: the passage was “transcribed badly”, and “we will not intervene” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={23}> %}*Extraterrestrials* 2:23{% </libref> %}).
+The purpose of the visit is a meeting at the residence with “the official representatives of the most important countries of humanity” ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={21}> %}7:21{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth 6:19–25; 7:21" /> }}
 
-- **"The residence"** — the most common term in the 1973–1974 specifications, for the building complex within the site
-- **"The embassy of the Elohim"** — the formal designation in later communications
-- **"Our embassy"** — the phrasing in the December 13, 1997 message
-- **"The Third Temple"** — the source's identification with the Jewish prophetic-apocalyptic third temple
+### Specifications
 
-### Related conceptual terminology
+> “Have a residence built in a pleasant country with a mild climate, comprising seven bedrooms always ready to receive guests, each having a bathroom, a conference room able to receive at least twenty-one persons, a swimming pool, a dining room able to accommodate twenty-one persons.” ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={21}> %}6:21{% </libref> %})
 
-Related terms:
+The house is to stand “at least 1,000 meters from the wall” of a park with a gate to the north and one to the south, and to have “at most one upper floor”.
+On the roof there is to be “a terrace on which a craft twelve meters in diameter can land”, and the air above “must not be subjected to a military surveillance, direct or carried out by radar”.
+Inside, the seven guest rooms lie under the terrace, “separated from the places used by men by a thick metal door, permanently closed and able to be locked from the inside”, and “A sterilization airlock must be built at the entrance of the conference room” ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={22}> %}6:22{% </libref> %}).
+The plan thus keeps visitors and household apart, with one room in which they meet.
 
-- **"Extraterritorial status"** — the legal exemption from host-country jurisdiction the site must hold
-- **"The Great Return"** — the source's phrasing for the alliance's projected arrival
-- **"The Inheritance event"** — the corpus's term for the transmission of alliance knowledge at the embassy
-- **"The replica embassy"** — the public-facing model the source specifies will be built near the functional embassy
+### Neutral ground
 
-## Conventional understanding
+> “You will try to have the land where this residence will be established, if possible larger than prescribed, recognized as neutral territory by the nations and by the country where it is chosen, as our embassy on Earth.” ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={22}> %}6:22{% </libref> %})
 
-As an operational project the embassy is largely a Raëlian-movement initiative; scholarly and theological treatment engages the related Jewish Third Temple and Christian Parousia traditions rather than the embassy project itself.
+The sentence asks for recognition twice, by the host country and by “the nations”, and it is worded as an attempt.
+In his third book, *Let's Welcome the Extraterrestrials* (1979), Raël asks in ordinary terms for “the kind of diplomatic immunity that even the smallest state has for its embassy” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={23}> %}*Let's Welcome* 1:23{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[3]" title="Let's Welcome the Extraterrestrials 1:23" /> }}
 
-### Mainstream Jewish theological-historical treatment
+### Location
 
-**The First Temple (Solomonic)** was built by Solomon c. 950 BCE on the Temple Mount, its specifications preserved in 1 Kings 6–8 and 2 Chronicles 2–7, and was Israelite religion's principal cultic center until the Babylonians under Nebuchadnezzar II destroyed it in 586 BCE.
+The first book names no country.
+It asks for “a pleasant country with a mild climate”, and Raël's closing words leave “the choice of the land where the residence will rise” to the future ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={83}> %}7:83{% </libref> %}).
+Israel enters with the message of 1975: “The State of Israel must give a territory situated near Jerusalem to the Guide of guides so that he have edified there the residence, the embassy of the Elohim” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={122}> %}*Extraterrestrials* 2:122{% </libref> %}; the wish is first stated at 2:104).
+The reason given is descent: “We wish to have our embassy among our descendants”, the people of Israel being in this book the offspring of “the sons of Elohim and the daughters of men” of Genesis 6 ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={123}> %}*Extraterrestrials* 2:123{% </libref> %}).
+The request carries a warning: if the government refuses, “another country will welcome the Guide of guides and will edify our embassy on its territory”, and the State of Israel “will be destroyed once again” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={125}> %}*Extraterrestrials* 2:125{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet 2:104; 2:122–128" /> }}
 
-**The Second Temple** was begun c. 538 BCE after the Exile and largely complete by 516 BCE; Herod the Great expanded it from c. 20 BCE (the "Herodian Temple"), and the Romans under Titus destroyed it in 70 CE during the Jewish Revolt.
+### Household and funds
 
-**The Third Temple in Jewish prophetic tradition.** Prophetic-apocalyptic tradition has long anticipated a Third Temple in the messianic age, with material across the prophetic books (particularly the "Ezekiel's Temple" of Ezekiel 40–48){{ <cite id="halperin-faces-of-the-chariot" text="[1]" title="Halperin, *The Faces of the Chariot* (1988) — the reception of Ezekiel's temple vision" /> }} and the rabbinic-apocalyptic tradition.{{ <cite id="maimonides-mishneh-torah" text="[2]" title="Maimonides, *Mishneh Torah, Hilchot Melachim* 11:1 — the Temple in the messianic age" /> }}
+The money is to come from supporters, and every year those who wish for the arrival are to gather on “a mountain near the residence” ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={23}> %}6:23–24{% </libref> %}).
+The second book makes each head of the Movement, the “Guide of guides”, its guardian ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={120}> %}*Extraterrestrials* 2:120{% </libref> %}).
+In “The Keys”, the chapter of rules in Raël's own voice that closes that book, a piece of each follower's frontal bone is to be kept “in our earthly embassy” for the re-creation of the dead that the books promise ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={69}> %}*Extraterrestrials* 3:69{% </libref> %}).
 
-**Contemporary Jewish positions** range from the Temple Movement, which presses for active preparation, through traditional views that place construction in the messianic age but not by ordinary human initiative, to secular-Israeli views that regard it as politically destabilizing. Mainstream Jewish scholarship does not engage the embassy project directly, and broadly does not accept its identification with the Third Temple.
+### Earlier residences
 
-### Mainstream Christian theological treatment
+The first book prepares the request with a reading of the Hebrew Bible in which sanctuaries are houses for visitors.
+The tent of meeting is “a residence for them according to their plans”, where “they were to meet the representatives of men” ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={36}> %}3:36{% </libref> %}), and Solomon's Temple comes under the heading “The first residence for the reception of the Elohim” ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={102}> %}3:102{% </libref> %}).
+In the temple that {% <wiki slug="ezekiel"> %}Ezekiel{% </wiki> %} sees in a vision, the gate stays shut and “the prince had to come through an airlock where he was sterilized” ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={199}> %}3:199{% </libref> %}), details that the specification repeats.
+The form has a biblical model, since in Exodus the sanctuary is ordered by its future occupant and built to a pattern that he shows ({% <libref book="exodus-woh" chapter={25} verse={8}> %}Exodus 25:8–9{% </libref> %}).{{ <cite id="20" text="[20]" title="Exodus 25:8–9" /> }}
+The Raëlian reading changes the occupant and the purpose: in Jewish and Christian tradition, and in biblical scholarship, the {% <wiki slug="tabernacle"> %}tabernacle{% </wiki> %} and the Temple are places of worship and sacrifice, and the embassy has neither.
 
-Christian theology has produced two millennia of scholarship on the Parousia (the projected Second Coming) and related apocalyptic traditions. It does not engage the Raëlian embassy project directly, and broadly does not accept the framework's identification of the alliance's projected return with the Parousia.
+## History
 
-### Mainstream international-diplomatic treatment
+### Movement and funds
 
-Extraterritorial-status arrangements for diplomatic missions are well developed in international law.
+The association that Raël founded was first called MADECH, a French acronym for “Movement for the Welcome of the Elohim, Creators of Humanity”, and took the name International Raëlian Movement in 1975.{{ <cite id="8" text="[8]" title="Flaherty, International Raëlian Movement" /> }}
+Susan J. Palmer, the sociologist of religion who wrote the main academic monograph on the Movement, *Aliens Adored* (2004), gives its aims as two: to spread the message, and “to build the Embassy in Jerusalem that will receive and welcome the Elohim”.{{ <cite id="6" text="[6]" title="Palmer, International Raelian Movement" /> }}{{ <cite id="aliens-adored" text="[9]" title="Palmer, Aliens Adored" /> }}
+Members are expected to give a tenth of their income to the embassy fund, a rule that she says is not enforced.{{ <cite id="6" text="[6]" title="Palmer, International Raelian Movement" /> }}
+In his third book Raël calls the building “The priority of priorities” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={87}> %}*Let's Welcome* 1:87{% </libref> %}).
 
-**The Vienna Convention on Diplomatic Relations** (signed 1961, in force 1964) is the principal framework for diplomatic missions and extraterritorial status, setting mission protocols and the immunities and privileges of diplomatic personnel.{{ <cite id="vienna-convention-diplomatic-relations" text="[3]" title="Vienna Convention on Diplomatic Relations (1961)" /> }}
+### Plans and models
 
-**Vatican City** is the principal example of a sovereign extraterritorial entity — about 0.49 km² within Rome, the spiritual and administrative center of the Roman Catholic Church, established by the Lateran Treaty of 1929, which granted the Holy See full sovereignty over the territory.{{ <cite id="lateran-treaty" text="[4]" title="Lateran Treaty (1929) — establishing Vatican City State" /> }}
+According to the Movement, its plan was drawn by the French architect Jacques Aizac (1950–2010) and presented to the press in August 1991.{{ <cite id="13" text="[13]" title="An Embassy to Welcome an Extraterrestrial Civilization to Earth" /> }}
+Raël writes in a postscript of 2005: “Not long after we built a small scale model of the embassy based on these drawings, a crop circle appeared in England which bore an astonishing resemblance to it.”{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, p. 368" /> }}
+The Movement dates the formation to August 11, 1990, at Cheesefoot Head in Hampshire.{{ <cite id="13" text="[13]" title="An Embassy to Welcome an Extraterrestrial Civilization to Earth" /> }}
+Two Englishmen, Doug Bower and Dave Chorley, said in 1991 that they had made about two hundred {% <wiki slug="crop-circles"> %}crop circles{% </wiki> %} since 1978, Cheesefoot Head being one of their sites.{{ <cite id="19" text="[19]" title="Willin, Crop Circles" /> }}
 
-**Sovereign Military Order of Malta** is a sovereign subject of international law without controlling territory in the conventional sense, holding extraterritorial properties in Rome and diplomatic relationships worldwide.
+### Requests to Israel
 
-**Extraterritorial status for non-state entities** is more complex. The Raëlian request is unconventional: it seeks status for an entity — the alliance — not yet in formal diplomatic relations with any host country and only entering such relations once the embassy is built.
+Palmer reports that in October 1991 the Movement wrote to Israeli embassies around the world to demand land in Jerusalem, with the warning that the Elohim would otherwise withdraw their protection from the Jewish people.{{ <cite id="5" text="[5]" title="Palmer, Raëlians" /> }}
+Raël's postscript dates the first approach to November 8, 1991.
+He writes that an Israeli government commission found the Movement peaceful in 1993, that a request was put to Prime Minister Yitzhak Rabin in Canada that November, and that Rabin's office answered “that he could not comply”; by 2005 he counted seven requests.{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, pp. 368–369" /> }}
+Robert Pearson Flaherty, author of the entry on the Movement in the *Critical Dictionary of Apocalyptic and Millenarian Movements* (2021), gives the same chronology with Raël's book as his source.{{ <cite id="8" text="[8]" title="Flaherty, International Raëlian Movement" /> }}
 
-### Mainstream UFO/UAP studies
+The {% <wiki slug="raelian-symbol-of-infinity"> %}Raëlian symbol{% </wiki> %} sets a {% <wiki slug="swastika"> %}swastika{% </wiki> %} inside a Star of David, and the sociologist David G. Bromley writes that Israel “was not receptive to this idea, in part because the Raelian symbol contained a variation on the Swastika”.{{ <cite id="7" text="[7]" title="Bromley, Raelian UFO Peace Park and UFOland" /> }}
+For its Western branches the Movement replaced the swastika with a spiral, in 1990 by Raël's account and in 1992 by Flaherty's, and it restored the original in 2007.{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, p. 369" /> }}{{ <cite id="8" text="[8]" title="Flaherty, International Raëlian Movement" /> }}
 
-Extraterrestrial contact has drawn recent academic and governmental attention, treated under *Modern reinterpretations* below; UAP studies have not engaged the embassy project directly, focusing on observational data and empirical questions rather than religious-prophetic frameworks.
+### Other countries
 
-## In primary sources
+A text dated December 13, 1997, twenty-four years to the day after the {% <wiki slug="puy-de-lassolas-encounter"> %}encounter{% </wiki> %} that the first book describes, and printed in the edition of 2005 as a “Message of the Elohim”, changed the terms.
+It is not part of the three books.
+It says that the authorities of Israel “have refused several times”, calls the preference for Jerusalem “merely sentimental”, and tells the Movement to ask “all nations on Earth”.
+It relaxes one measure: “the radius of one kilometer can be composed of water as well as firm land, with the condition that navigation be prohibited.”{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, pp. 358–360" /> }}{{ <cite id="5" text="[5]" title="Palmer, Raëlians" /> }}
+Flaherty reports later “negotiations with other nations, including Canada and Russia”.{{ <cite id="8" text="[8]" title="Flaherty, International Raëlian Movement" /> }}
 
-### The 1973-1974 specifications
+### Embassy for Extraterrestrials campaign
 
-The principal source for the specifications is "The New Commandments — Your Mission" in *The Book Which Tells the Truth* (Vorilhon/Raël, 1974).{{ <cite id="the-book-which-tells-the-truth" text="[5]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974), 'The New Commandments — Your Mission' — the embassy specifications" /> }} It details the residence (maximum two stories, at least 1,000 metres from the park walls, screened by an inner barrier of trees and bushes, with two entrances of its own), the surrounding park (walls preventing any exterior view, two entrances in the wall — one south, one north), the facilities (seven guest rooms each with a separate bathroom, a conference room and a dining room for 21, a swimming pool, a roof terrace able to receive a 12-metre-diameter craft), the air-space restriction (no military or radar surveillance), the extraterritorial-status requirement, and the prophet's own permitted residence there with his wife, children, servants, and invited guests.
+In 2015 the Movement sent the United Nations a draft “Optional Protocol Concerning Embassies for Extraterrestrials”, meant as a third optional protocol to the Vienna Convention on Diplomatic Relations, and in 2016 it declared April 2 “ET Embassy Day”.{{ <cite id="8" text="[8]" title="Flaherty, International Raëlian Movement" /> }}{{ <cite id="12" text="[12]" title="Raelian Movement, news release of March 28, 2016" /> }}
+By its own account the United Nations answered that a conference on the draft can be called only at the request of a member state's head of mission.{{ <cite id="13" text="[13]" title="An Embassy to Welcome an Extraterrestrial Civilization to Earth" /> }}
+The prospectus of January 2026 works the 1,000 meters of the first book into a minimum site of 2,070 by 2,370 meters, about 491 hectares, and describes a building about 132 meters long with a central residence 50 meters across.
+Its schedule runs from a diplomatic phase for the adoption of the protocol (2021–2026) through the choice of a site (2027–2028) to construction (2028–2030), and it does not mention Israel or Jerusalem.{{ <cite id="13" text="[13]" title="An Embassy to Welcome an Extraterrestrial Civilization to Earth" /> }}
 
-Security features separate the alliance-officer area from the human area: the seven rooms sit directly under the terrace, sealed by a thick metal door (lockable from inside, kept permanently closed), with an aseptic chamber at the conference-room entrance for biosecurity.
+## Third Temple
 
-The purpose is stated plainly: the embassy is where the alliance will land openly and "give you our scientific knowledge as our heritage to all peoples of the Earth." Its completion is one condition for the alliance's open return, alongside a sufficient population wanting the return ("If those with warlike temperaments are rendered harmless all over the whole world... If the love of life and humanity's love for us and itself are strong enough") and the absence of military threat to the alliance craft.
+Raël and the Movement identify the embassy with the Third Temple, the sanctuary that Jewish tradition expects to be rebuilt in Jerusalem.
+Raël's postscript of 2005 is explicit: “The first temple of the Jewish religion was in fact a previous embassy around which the ancient city was built”, and Israel is asked for extraterritorial status “for the new embassy - the third temple”.{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, p. 368" /> }}
+Palmer reports the equation in her account of the letters of 1991, and the journalist Steve North writes that Raël asked Israel for leave to build “what he calls ‘the third temple’ somewhere near Jerusalem”.{{ <cite id="5" text="[5]" title="Palmer, Raëlians" /> }}{{ <cite id="10" text="[10]" title="North, Sex, Space and Swastikas" /> }}
+The three books do not use the phrase.
+They supply its parts in the “first residence” of Solomon (3:102) and in the call of 1975 “to build the new Jerusalem as it was foreseen” (*Extraterrestrials* 2:122; see {% <wiki slug="new-jerusalem"> %}New Jerusalem{% </wiki> %}).
 
-The source also sets out supporting practices: a national representative in each country to spread the message and coordinate local efforts; records of those who contribute financially to the embassy's construction and upkeep (whose contributions, however modest, will be rewarded when the alliance comes); and an annual gathering on a mountain near the residence, where all who want the alliance to come assemble to think intensely of it.
+Maimonides, the twelfth-century jurist whose code, the *Mishneh Torah*, states the Jewish expectation in legal form, writes that the messianic king “will build the Temple and gather the dispersed of Israel”, that sacrifices will then be offered again, and that a claimant is confirmed when he “builds the Temple in its place”.{{ <cite id="maimonides-mishneh-torah" text="[17]" title="Mishneh Torah, Kings and Wars 11:1, 11:4" /> }}
+That Temple stands on the site of the first two and serves the worship of the God of Israel.
+The Raëlian embassy is a guest house on neutral ground, to be approached “without religious mysticism” (6:25).{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth 6:25" /> }}
 
-### The 1975 Roc Plat second contact
+## Background and parallels
 
-The main elaborations appear in *Extra-Terrestrials Took Me to Their Planet* (Vorilhon/Raël, 1975), recording the second contact between Raël and the alliance on October 7, 1975 at Roc Plat.{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[6]" title="Vorilhon (Raël), *Extra-Terrestrials Took Me to Their Planet* (1975) — the Roc Plat second-contact elaborations" /> }} They clarify the embassy's role and name Raël as the prophet responsible for organizing the project.
+### Diplomatic law
 
-On Raël's role: "You are the one whose coming was announced in all the religions by the ancient prophets, our representatives. You are the one who will bring back the shepherds' flock before the water is spilled, the one who will bring back to their creators those they have created."
+The word “embassy” borrows a legal institution.
+Under the Vienna Convention on Diplomatic Relations (1961), missions are established between states “by mutual consent” (Article 2), and “The premises of the mission shall be inviolable. The agents of the receiving State may not enter them, except with the consent of the head of the mission” (Article 22).{{ <cite id="vienna-convention-diplomatic-relations" text="[14]" title="Vienna Convention on Diplomatic Relations, Articles 2 and 22" /> }}
+The International Law Commission, which prepared the draft of the Convention, recalled the older theory that the premises are “a sort of extension of the territory of the sending State” and said that it had been guided by “functional necessity”, the needs of a mission's work.{{ <cite id="15" text="[15]" title="International Law Commission, Yearbook 1958, vol. II, pp. 94–95" /> }}
 
-Addressed directly to the people of Israel: "The State of Israel must give some territory located near Jerusalem to the Guide of Guides so that he may build there the residence, the embassy of the Elohim. The time has come, people of Israel, to build the New Jerusalem as it was foreseen. Claude Rael is the one who was foretold. Reread your writings and open your eyes."
+The Raëlian request goes beyond the Convention in asking for neutral territory, recognition by all nations and airspace free of military surveillance.
+It is also made for a sender that no government knows as a state, and the Movement's proposal of a protocol acknowledges the gap.{{ <cite id="13" text="[13]" title="An Embassy to Welcome an Extraterrestrial Civilization to Earth" /> }}
+A nearer precedent for ground set apart by agreement is the Lateran Treaty of 1929, concluded between two parties that recognized each other, in which Italy accepted the “sovereign authority and jurisdiction of the Holy See over the Vatican” (Article 3).{{ <cite id="lateran-treaty" text="[16]" title="Lateran Treaty, Article 3" /> }}
 
-It invokes the Aries-age covenant and the Hebrew lineage's mission: "We removed you from the clutches of the Egyptians, and you did not show yourselves worthy of our confidence; we entrusted you with a message destined for all humanity, and you jealously kept it instead of spreading it abroad." It warns of the cost of refusal: "This is your last chance, otherwise another country will welcome the Guide of Guides and build our embassy on its territory, and that country will be close to yours; it will be protected and happiness shall prevail, and the State of Israel will be destroyed once more."
+### Other landing sites
 
-### The December 13, 1997 message authorizing relocation
+Other movements centered on extraterrestrials have prepared places of arrival.
+The sociologist Diana Tumminia describes how Unarius, a Californian group founded in 1954, “had purchased sixty-seven acres of land in the mountains for the landing of starships” and fixed on the year 2001.
+When the year passed, “Unarius explained that the warlike nature of humans prevented the Space Brothers from completing the mission.”{{ <cite id="18" text="[18]" title="Tumminia, Unarius" /> }}
+The Raëlian books name conditions and a building where Unarius named a year and a fleet, and they give beforehand the reason that Unarius gave afterward (6:19).
 
-The primary source for relocation is the message from Yahweh delivered to Raël on December 13, 1997, the twenty-fourth anniversary of the 1973 contact:
+## Reception and criticism
 
-> *"It has been 24 years during which you Raelians, who have officially and publicly recognized us as your Creators, have worked so that we may be welcomed in the requested Embassy. Your devotion and your efforts have warmed our hearts."*
+Bromley calls Israel's rebuff “a distinct setback for the group”, since a site there “fit most closely with their doctrines”.{{ <cite id="7" text="[7]" title="Bromley, Raelian UFO Peace Park and UFOland" /> }}
+On the date, the books give conditions and no year, Palmer writes that Raëlians expect the Elohim “on or before the year 2035”, and the prospectus of 2026 plans for a building ready in 2030.{{ <cite id="5" text="[5]" title="Palmer, Raëlians" /> }}{{ <cite id="13" text="[13]" title="An Embassy to Welcome an Extraterrestrial Civilization to Earth" /> }}
 
-> *"In all the religions, there are people who deserve our love, but Raelians are the ones closest to us. They are our new Chosen People and will one day have a new Promised Land, because their love is based on consciousness and understanding, and not on blind faith."*
+The address to Israel has drawn objection.
+Palmer summarizes the Raëlian position at the time of the letters of 1991: “the sole purpose of Israel is to recognize the messiah (Raël) and build an embassy (the third temple)”.{{ <cite id="5" text="[5]" title="Palmer, Raëlians" /> }}
+The text of 1997 goes further: “The real Jews on Earth are no longer the people of Israel but those who recognize us as their creators”.{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, p. 359" /> }}
+In both statements the standing of Israel depends on its recognition of Raël and of the Elohim.
+Amelia Thomas, reporting from Tel Aviv for the *Middle East Times*, heard “Orwellian overtones” in the accompanying teaching that Jews stand closer to the Elohim than other people.{{ <cite id="11" text="[11]" title="Thomas, Raelians want to establish ET embassy in Jerusalem" /> }}
 
-> *"We asked that an Embassy be built to welcome us near Jerusalem, and the authorities of the stiff necked people have refused several times to grant the necessary authorizations and extra-territorial status. Our preference for Jerusalem is merely sentimental, because for us Jerusalem is everywhere where human beings love us, respect us and wish to welcome us with due respect."*
+The conditions have no outside measure: the Elohim are to judge when those who wish for them are “numerous enough” (6:25), and the books set no number.
+The embassy remains unbuilt, and it remains one of the Movement's two declared aims and the stated purpose of its tithe.{{ <cite id="5" text="[5]" title="Palmer, Raëlians" /> }}{{ <cite id="6" text="[6]" title="Palmer, International Raelian Movement" /> }}
+Raël's own statement is that “finance is not the chief obstacle to the completion of this project”, and that the difficulties are political and diplomatic.{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, p. 368" /> }}
 
-> *"In the meantime, we must from now on ask for the necessary permission and extra-territorial status from all nations on Earth for the erection of our Embassy, and the radius of one kilometer can be composed of water as well as firm land, with the condition that navigation be prohibited."*
+## In Wheel of Heaven
 
-> *"When a country grants this authorization, Israel will have, for the last time, a short period of reflection to grant this authorization and will keep the privilege, or the Embassy will be built elsewhere, and the people of David will lose our protection and will be dispersed."*
+*The Book Which Tells the Truth* asks for a residence on ground recognized as neutral ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={21}> %}6:21–22{% </libref> %}), and the message of 1975 asks Israel for a site near Jerusalem ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={122}> %}*Extraterrestrials* 2:122{% </libref> %}).
+{% <claim type="framework" id="woh-claim-0015"> %}The Messages make the open arrival depend on conditions, among them that humanity want it, that its warlike forces no longer threaten and that the embassy stand, and they give no date{% </claim> %} ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={25}> %}6:25{% </libref> %}).
+Wheel of Heaven gives none either, and it does not count any government's answer as evidence for or against the request.
 
-> *"The country which will build the Embassy on its territory or on a territory it will give or sell to this effect, with the necessary extraterritorial status, will have a guaranteed and flourishing future, will benefit from our protection and will become the spiritual and scientific centre of the whole planet for the millenniums to come."*
-
-> *"The hour of our Great Return is near, and we will support and protect the most devoted ones among you."*
-
-The message establishes four things: authorization to seek extraterritorial status from all nations rather than only Israel; that the 1-kilometre radius may include water as well as land, with navigation prohibited; the consequences for the host country (protection, a flourishing future, status as the planet's spiritual and scientific centre for millennia); and Israel's reduction to a final option rather than the exclusive candidate.
-
-### The Ezekiel 47:1-2 prophetic connection
-
-The framework's reading of the embassy's prophetic prefiguration draws principally on **Ezekiel 47:1-2**:
-
-> וַיְשִׁבֵנִי אֶל־פֶּתַח הַבַּיִת וְהִנֵּה־מַיִם יֹצְאִים מִתַּחַת מִפְתַּן הַבַּיִת קָדִימָה
-> *Vayeshiveni el petach ha-bayit, ve-hineh mayim yotz'im mi-tachat miftan ha-bayit kadimah*
-> "Afterward he brought me again unto the door of the house; and, behold, waters issued out from under the threshold of the house eastward."
-
-The Hebrew מַיִם יֹצְאִים (*mayim yotz'im*), "waters going out," from the threshold of the temple is read as the Hebrew Bible's most direct prefiguration of the Aquarian-age water-bearer iconography. Ezekiel's vision describes water issuing from the temple, flowing eastward, growing into a river, reaching the Dead Sea and rejuvenating its dead waters — which the framework reads as the Aquarian-age pouring-out unfolding from the rebuilt temple (the embassy), recorded by Ezekiel in the vocabulary available to him.
-
-### The Acts 15:16 rebuilt-tabernacle passage
-
-The framework's secondary prophetic prefiguration draws on **Acts 15:16**:
-
-> μετὰ ταῦτα ἀναστρέψω καὶ ἀνοικοδομήσω τὴν σκηνὴν Δαυὶδ τὴν πεπτωκυῖαν
-> *Meta tauta anastrepsō kai anoikodomēsō tēn skēnēn David tēn peptōkuian*
-> "After this I will return, and will build again the tabernacle of David, which is fallen down."
-
-The Greek ἀναστρέφω (*anastrephō*), "to turn back, to return," marks a return after departure; ἀνοικοδομέω (*anoikodomeō*), "to build again, to rebuild," marks restoration of what was destroyed. τὴν σκηνὴν Δαυίδ (*tēn skēnēn David*), "the tabernacle of David," refers to the Davidic political-religious structure — the kingdom David established, the tabernacle that housed the Ark before Solomon's Temple, and by extension the whole alliance-Israelite arrangement that governed the alliance's Earth presence during the Aries age.
-
-The framework reads it as the source's preferred New Testament passage for the Aquarian-age return: a return after departure, a rebuilding of what was brought low, a restoration of the alliance-presence arrangement of the Aries age — the "rebuilding" being the establishment of the embassy and the alliance's return at its completion.
-
-## The concept's content
-
-### The basic operational features
-
-The embassy combines the physical specifications (set out under *In primary sources* above), extraterritorial legal status (exemption from host-country jurisdiction, like the Vienna Convention's missions or Vatican City), the air-space restriction (no military or radar surveillance, so craft can land and depart freely), biosecurity separation (the metal door under the terrace and the aseptic chamber divide the human and alliance-officer areas), and a continuing operational role beyond the inheritance event — the center for the Aquarian age's later development, from meetings and pilgrimage to educational, scientific, and cultural institutions.
-
-### The conditions for the alliance's open return
-
-The source specifies several:
-
-**The embassy must be built.** Its completion is the first condition; the alliance will not arrive without a structure prepared to receive it.
-
-**A sufficient population must want the return.** "The love of life and humanity's love for us and itself" must be "strong enough" — enough people must consciously want the return, recognizing the alliance as creators rather than gods or adversaries.
-
-**Military threat must be neutralized.** The alliance craft must not be threatened by humanity's military forces; the source's demilitarization commandment is a condition of the return.
-
-**Conscious recognition, not blind faith.** Those welcoming the alliance must do so through consciousness and understanding, not blind faith — a scientifically and philosophically mature humanity that has weighed the alliance's content on its merits.
-
-### The inheritance event
-
-The framework reads the embassy as the site of the **inheritance event** — the formal transmission of the alliance's accumulated knowledge to humanity after its open return.
-
-It includes:
-
-**Scientific knowledge.** The alliance's science — biotechnology, advanced physics, propulsion — in forms suited to humanity's maturity and capacity to absorb it.
-
-**Political-philosophical content.** The cosmic-political situation, the Cosmic Chain framework, and the alliance's political and ethical traditions, as context for humanity's role as a future creator civilization.
-
-**Confirmation of the corpus.** The alliance's testimony will confirm or correct the corpus — the Genesis 1 creation framework, the age-specific operations, the creator teams and the human races (seven on the corpus's inference), the cosmology.
-
-**Start of the ongoing arrangement.** It inaugurates the millennia-long arrangement between alliance and humanity, the embassy its center across the following centuries.
-
-### The replica embassy and broader infrastructure
-
-The source specifies a **replica embassy**, open to the public, near the functional one, so visitors can experience the site without disrupting the work. Around it the projected infrastructure includes pilgrimage facilities (accommodation, transport, commercial and cultural support); educational and scientific institutions (universities, research institutes, libraries, archives) to integrate the transmitted knowledge with humanity's existing science and education; and, as "the spiritual center of the world for millennia to come," wide cultural and religious development.
-
-### The Aquarian-age operational role
-
-The embassy is where the **Pisces-to-Aquarius transition** takes concrete form. The Piscean age worked through indirect contact by prophetic mediation; the Aquarian age works through direct contact via the formal embassy, the center from which the age's developments operate.
-
-The source places it at the center of the Aquarian-age program: where the seven new commandments (geniocracy, humanitarianism, world government, demilitarization, science as religion, telepathic cultivation, the metaphysical clarifications) are implemented through the alliance's direct involvement; where the Aquarian-age Apocalypse (the unveiling phase) reaches completion; and from which the age's transformative content flows outward to humanity.
-
-## The history of the embassy project
-
-### The 1973-1991 preparatory period
-
-The 1973 contact fixed the basic specifications; through the 1970s and 1980s the movement built its institutional infrastructure (founding the International Raëlian Movement, developing the Raëlian philosophy and the seven new commandments), holding the embassy project in preparatory mode.
-
-In 1990, as a sign of regard for the people of Israel, the Elohim agreed to Raël's suggestion to modify the Raëlian Symbol of Infinity for Western branches: the central swastika (Sanskrit for "well-being," infinity in time) was replaced with a galaxy-shaped swirl, to aid the Israeli negotiations and respect the sensitivities of victims of the Nazi swastika in the Second World War. In Asia, where the swastika appears in Buddhist temples, the original symbol remained.
-
-### The 1991-1997 Israeli engagement
-
-The first formal request went to the Chief Rabbi in Jerusalem on November 8, 1991 (Jewish New Year), with a further request some months later, and a study began. In summer 1993 an Israeli government commission judged the Raëlian Movement peaceful and no threat to Israel's security; two rabbis on it reportedly held that "it would be better not to do anything against Rael in case he really is the awaited Messiah."
-
-In November 1993 a direct request reached Prime Minister Yitzhak Rabin at the Montreal Jewish Convention; about a month later Rabin replied through an office representative that he could not comply. Later administrations have not reopened the question.
-
-### The December 13, 1997 authorization
-
-The December 13, 1997 message from Yahweh authorized relocation to other countries, with Israel keeping a final option but the project no longer contingent on Israeli cooperation. Its content is treated above under *In primary sources*.
-
-### The 1998-2020 negotiations
-
-Over the next two decades the movement negotiated with potential host countries, including Canada, Russia, and Lebanon across the 1990s and 2000s. None produced a formal extraterritorial grant.
-
-In 2005 Raël's commentary in *Message from the Designers* named Mount Sinai's lower slopes as a possible Egyptian alternative ("the lower slopes of Mount Sinai would make an excellent alternative choice since that is where Yahweh, the leader of the Elohim, first appeared to Moses"), with Palestinian or other neighboring-state sites also considered.
-
-### The 2015 UN Optional Protocol
-
-In 2015 the movement submitted to the United Nations an "Optional Protocol Concerning Embassies for Extraterrestrials," a standard framework any host country could use to formalize the extraterritorial grant — its fullest attempt to fit the embassy's legal status into established international frameworks.
-
-### The 2021-2024 acceleration
-
-From 2021 the project accelerated:
-
-**February 2021.** The Alliance for Extraterrestrial Diplomatic Contact (AEDC) was founded — an international non-profit of politicians, diplomats, and officials committed to welcoming extraterrestrial civilizations to Earth.
-
-**2022.** Project teams began presentations to mayors of fifty selected cities on every continent, widening the project's political-diplomatic visibility.
-
-**2024.** A national government — whose identity the movement is keeping confidential pending later stages of the negotiation — signed a Memorandum of Collaboration to explore hosting the project. Daniel Turcotte, the Raëlian guide responsible for the embassy, called the signing "a historic day for humanity," noting that "a nation has finally shown the courage and vision to prepare for the return of an advanced extraterrestrial civilization to Earth." The memorandum sets out objectives, roles, principles of cooperation, and a timeline for the exploratory work.
-
-### The 2025-2030 projected timeline
-
-The published timeline projects:
-
-**2025–2027 (site acquisition).** The preferred site is identified, the extraterritorial transfer legally effected, and off-site infrastructure agreements concluded.
-
-**2027–2030 (planning and construction).** Master planning, architectural and engineering design, contracts, and construction of the complex, including the public replica embassy.
-
-**Post-2030 (caretaker mode).** The embassy waits in caretaker mode for the alliance delegation.
-
-The corpus registers these projections without endorsing them; the timeline is the movement's own.
-
-## Application across the corpus
-
-The embassy recurs across the corpus as the site where several projected events land: it is where the [Apocalypse](../apocalypse/) (the unveiling phase) reaches completion; the form in which the inheritance event follows the [Cosmic Competition](../cosmic-competition/)'s evaluation phase; where Earth's transition from created to creator civilization is formalized within the [Cosmic Chain](../cosmic-chain/); the realization of the Aquarian age's water-bearer signature, the Ezekiel 47 imagery prefiguring its role as the source from which the age's waters flow (the [Doubled Signature](../doubled-signature/)); the principal project of the Aquarian-age prophet's mission (the [Raël](../rael/) entry); and the central element of the Aquarian-age program (the [Age of Aquarius](../../timeline/age-of-aquarius/) entry). Each entry carries the full treatment.
-
-## Distinguishing from adjacent concepts
-
-### The Embassy vs. the First and Second Temples
-
-The canon calls Solomon's Temple (built c. 950 BCE, destroyed 586 BCE) « la première résidence pour l'accueil des Elohim » (TBWTT-3:102) and says nothing of the Second Temple (built c. 516 BCE, expanded c. 20 BCE, destroyed 70 CE). The Embassy is the canon's Third Temple (woh-claim-0016); the corpus draws no line of succession running from the earlier temples to it.
-
-### The Embassy vs. the broader Apocalypse event
-
-The Apocalypse is the unveiling phase in which the alliance's concealed work becomes openly known — **event and site**, the Embassy is where that unveiling reaches formal completion.
-
-### The Embassy vs. the Cosmic Competition framework
-
-The Cosmic Competition is the evaluation phase in which a creator civilization assesses its created humanities for inheritance — **evaluation and inheritance site**, the Embassy is where the inheritance transmission occurs once evaluation is complete.
-
-### The Embassy vs. the alliance's residence on the home world
-
-The alliance's home-world residence is the seat of its day-to-day activity — **home base and Earth-side outpost**, the Earth Embassy an outpost with limited, specific functions for the alliance's work during the Aquarian age.
-
-## Modern reinterpretations
-
-### The contemporary UFO/UAP disclosure movement
-
-Extraterrestrial contact has drawn recent academic and governmental attention, reshaping the landscape in which the embassy project operates.
-
-**Christopher Mellon** (former Deputy Assistant Secretary of Defense for Intelligence) has been a leading advocate for UAP (Unidentified Aerial Phenomena) transparency, with op-eds and policy advocacy across 2017–2025.{{ <footnote id="5" /> }}
-
-**Luis Elizondo** (former director of the U.S. Department of Defense's Advanced Aerospace Threat Identification Program, AATIP) rose to prominence after the December 2017 *New York Times* articles on AATIP and the Tom DeLonge / To the Stars Academy disclosures. His 2024 book *Imminent: Inside the Pentagon's Hunt for UFOs* documented the government's UAP investigation programs.{{ <cite id="elizondo-imminent" text="[7]" title="Elizondo, *Imminent: Inside the Pentagon's Hunt for UFOs* (2024)" /> }}
-
-**David Grusch** (former U.S. intelligence officer, retired) testified to the U.S. House Oversight Committee on July 26, 2023 about alleged government UAP retrieval programs, driving much of the subsequent congressional and media engagement.{{ <cite id="grusch-congressional-testimony" text="[8]" title="Grusch, Testimony to the U.S. House Oversight Committee (July 26, 2023)" /> }}
-
-**Congressional hearings.** Congress held multiple UAP hearings across 2022–2025 with bipartisan engagement; the 2023 UAP Disclosure Act, though heavily amended in committee, marked serious engagement with the disclosure question.
-
-**The disclosure movement** has widened the cultural-political space for extraterrestrial-contact discussion — relevant background for the embassy's diplomatic engagement, even though it does not address the embassy directly.
-
-### Academic UAP studies
-
-Academic work on UAP has grown in recent years.
-
-**The Stanford Sol Foundation** (established 2023, led by Garry Nolan and Peter Skafish) engages UAP questions through conferences and publications, focused on the empirical phenomena rather than religious-prophetic frameworks.
-
-**The Harvard Galileo Project** (established 2021, led by Avi Loeb) conducts empirical research on UAP and extraterrestrial intelligence, centered on observational methodology, across 2021–2025.{{ <cite id="loeb-extraterrestrial" text="[9]" title="Loeb, *Extraterrestrial* (2021) — the ʻOumuamua argument" /> }}{{ <cite id="loeb-interstellar" text="[10]" title="Loeb, *Interstellar* (2023) — the Galileo Project" /> }}
-
-**Other work** spans conferences and initiatives across many universities and organizations, as the field expands from its former peripheral status. The framework is structurally compatible with academic UAP studies on the empirical question while extending well beyond what they address.
-
-### Extraterritorial diplomatic precedents
-
-Beyond the Vienna Convention, Vatican City, and the Sovereign Military Order of Malta (treated above under *Conventional understanding*), further precedent comes from international-organization headquarters — the UN, EU institutions, and other intergovernmental sites — and various diplomatic-mission arrangements in international law. The framework reads these as the infrastructure within which the embassy's requirements can be formalized.
-
-### Sendy on the prophesied return
-
-**Jean Sendy** engaged much of what would become the embassy framework, reading the Hebrew Bible's prophetic passages as preserving operational content about the alliance's projected return and integrating them with the Aquarian-age framework of his *L'ère du Verseau*. His embassy development is thinner than the framework's current articulation, but he supplies the methodological warrant for treating the Hebrew prophetic tradition as operational.
-
-### Biglino on the prophesied return
-
-**Mauro Biglino**'s strict-translational reading of the Hebrew Bible addresses the embassy project little, but reading its prophetic literature as operational rather than theological-symbolic gives the framework a scholarly antecedent.
-
-### Wallis on the prophesied return
-
-**Paul Anthony Wallis**'s work on alliance-mediated history touches the projected return through ancient texts' references to anticipated alliance-contact events, though his embassy development is thinner than the framework's current articulation.
-
-### The framework's relationship to the broader landscape
-
-The corpus's embassy framework is thus source-grounded in Raëlian material, engaged with the UFO/UAP disclosure movement at the cultural-political level, anchored to established extraterritorial-status precedents, compatible with the Sendy-Biglino-Wallis reading of the Hebrew prophetic tradition, and a present-day project whose progress the corpus records as organizational history.
-
-## Comparative observations
-
-Anticipated-return traditions appear across cultures worldwide, with structural parallels to the embassy reading. The corpus records the parallels as resemblances to the canon's expected return, not as evidence of an underlying reality.
-
-### Jewish Third Temple traditions
-
-The Jewish tradition preserves the most directly relevant comparative material.
-
-**Ezekiel's Temple** (Ezekiel 40–48) gives the Hebrew Bible's most elaborate prophetic-architectural specifications — dimensions, structures, courtyards, and ritual arrangements of a future temple. They differ from the First and Second Temples in several respects, suggesting a third yet to be built.
-
-**The messianic-age tradition.** Positions on the messianic-age Third Temple include the Maimonidean view (the Messiah builds it on his arrival, *Mishneh Torah*, *Hilchot Melachim* 11:1), debate over whether construction precedes or follows the messianic arrival, and contemporary views on its place in eschatology.
-
-**The Temple Movement.** Contemporary organizations press for active preparation — the Temple Institute (founded 1987), the Temple Mount Faithful — preparing ritual implements and training priests.
-
-**The Temple Mount.** The main practical constraint today: the Temple Mount in Jerusalem hosts the al-Aqsa Mosque and the Dome of the Rock, both major Islamic sites, and the Israeli-Palestinian-Islamic situation constrains any construction.
-
-The canon itself identifies the embassy with the Third Temple (see note 3). Beyond that identification, the corpus reads the Jewish expectation as the closest resemblance to the canon's return, its elaborations carrying the tradition's own distinctive content.
-
-### Christian Second Coming and Parousia traditions
-
-The Christian tradition preserves rich material on the **Parousia** (the projected Second Coming of Christ).
-
-**The Synoptic apocalyptic discourses** (Matthew 24, Mark 13, Luke 21) are the principal Gospel material, describing the return in apocalyptic-symbolic language.
-
-**The Pauline material.** 1 Thessalonians 4:13-18 is Paul's principal statement ("the Lord himself shall descend from heaven with a shout, with the voice of the archangel, and with the trump of God").
-
-**Revelation.** The Apocalypse of John gives the most elaborate New Testament treatment, covered in the [Apocalypse](../apocalypse/) entry.
-
-**Later development.** Christian theology has elaborated the Parousia across two millennia — the amillennialist, premillennialist, and postmillennialist frameworks within Protestantism; Catholic and Orthodox positions on its place in eschatology; and contemporary historical-theological scholarship.
-
-The corpus notes the resemblance between the Parousia and the canon's expected return, which the canon itself addresses to the Christian reader ("you have reread a hundred times that Jesus would return", ETTMTTP-3:226).{{ <cite id="wright-resurrection-son-of-god" text="[11]" title="Wright, *The Resurrection of the Son of God* (2003) — resurrection and Parousia" /> }}{{ <cite id="sandt-zangenberg-matthew-james-didache" text="[12]" title="van de Sandt & Zangenberg, *Matthew, James, and Didache* (2008)" /> }}
-
-### Islamic Mahdi traditions
-
-The Islamic tradition preserves rich material on anticipated figures.
-
-**The Mahdi.** Both Sunni and Shia traditions await the Mahdi (the "guided one"), who appears at the end of times to restore justice. The Sunni tradition is more diffuse; the Shia — especially the Twelver identification of the Mahdi with the Twelfth Imam Muhammad al-Mahdi, in occultation since 874 CE — is more elaborate.
-
-**The Isa (Jesus) tradition.** Islam preserves the return of Isa (Jesus), chiefly in the Hadith, treating him as raised to heaven without dying and returning at the end of times.
-
-**Mahdi and Isa.** Various traditions develop the coordinated arrival of both figures.
-
-The corpus notes the resemblance between the Mahdi and Isa traditions and the canon's expected return.{{ <cite id="sachedina-islamic-messianism" text="[13]" title="Sachedina, *Islamic Messianism* (1981) — the Mahdi in Twelver Shi'ism" /> }}{{ <cite id="cook-muslim-apocalyptic" text="[14]" title="Cook, *Studies in Muslim Apocalyptic* (2002)" /> }}
-
-### Buddhist Maitreya tradition
-
-The Buddhist tradition preserves the **Maitreya** — the next Buddha after Śākyamuni (the historical Buddha), now residing in the Tuṣita heaven and set to appear after the present Buddhist tradition declines.
-
-**Iconography.** Maitreya appears in many forms — the seated Maitreya of the Indian-Nepalese tradition, the standing Maitreya of East Asia, the laughing-Buddha Maitreya of Chinese folk religion.
-
-**The Raëlian connection.** Raël's post-canon writings, including the published *Maitreya* book, and the movement identify him as the Buddhist Maitreya; the corpus does not adopt that identification. The canon's own words address the Buddhist reader: "your writings indicate that the new Buddha must be born in the West; recognize the foreseen signs!" (ETTMTTP-3:228).
-
-### Hindu Kalki avatar
-
-The Hindu tradition preserves the **Kalki avatar** — the tenth and final avatar of Vishnu, expected at the end of the present Kali Yuga to restore righteousness. Puranic texts describe him appearing on a white horse, wielding a sword, conducting the cleansing that ends the Kali Yuga and begins the Satya Yuga. Kalki operates within Hindu cyclic cosmology (treated more fully in the [Cosmic Chain](../cosmic-chain/) entry), marking the transition between cosmic ages. The corpus notes its resemblance to the canon's expected return, in Hindu cosmological terms.{{ <cite id="doniger-the-hindus" text="[15]" title="Doniger, *The Hindus: An Alternative History* (2009) — the Kalki avatar" /> }}
-
-### Zoroastrian Saoshyant
-
-The Zoroastrian tradition preserves the **Saoshyant** — the savior figure (or three successive saviors) who conducts the renewal at the end of the present cosmic age. The Avesta, Pahlavi literature, and later traditions develop it in detail; the principal figure, Astvat-ereta, conducts the *frashokereti* (cosmic renewal), restoring the cosmos to its original perfect state. The Saoshyant is widely held to have shaped Jewish, Christian, and Islamic eschatology, especially through the Persian period of Israelite history and the Hellenistic religious synthesis. The corpus notes its resemblance to the canon's expected return; that influence on Western eschatology also means that several of the resemblances between traditions are shared descent among the traditions themselves.{{ <cite id="boyce-zoroastrians" text="[16]" title="Boyce, *Zoroastrians* (2001) — the Saoshyant and frashokereti" /> }}
-
-### Indigenous return-of-creators traditions
-
-Various indigenous traditions preserve material on anticipated returns of creator-figures.
-
-**Mesoamerican Quetzalcoatl.** The Aztec and wider Mesoamerican tradition preserves the return of Quetzalcoatl (the feathered serpent deity), which carried weight early in the Spanish conquest — Moctezuma II reportedly first identifying Cortés as Quetzalcoatl returning, though scholarship has since debated that account.{{ <cite id="carrasco-quetzalcoatl" text="[17]" title="Carrasco, *Quetzalcoatl and the Irony of Empire* (1982) — the return-prophecy" /> }}
-
-**Other traditions** across many regions — Polynesian, North American, South American, African, Australian Aboriginal, and others — preserve return-of-creator content in their own terms. The corpus notes their resemblance to the canon's expected return, each in its own cultural terms.
-
-### The resemblance
-
-The traditions' return expectations resemble the canon's: a returning figure or party, a renewal at the turn of an age, in several cases a sanctuary prepared for the arrival. The corpus records this as resemblance, not as evidence of an underlying reality.{{ <footnote id="6" /> }} The canon itself makes one identification — the embassy as the Third Temple — and addresses several traditions' expectations in its own words, calling on the Christian, the child of Israel, the Buddhist, and the Muslim to recognize their own expectation in its message (ETTMTTP-3:226–229); it says of the Buddhist writings only that they indicate "the new Buddha must be born in the West" (ETTMTTP-3:228). The name Maitreya belongs to Raël's post-canon writings, not to the canon.
-
-Mainstream scholarship explains the recurrence through each tradition's internal development and through diffusion — Zoroastrian eschatology's influence on Jewish, Christian, and Islamic expectation is the best-documented channel — and the corpus does not set that explanation aside. The resemblance places the traditions beside the canon's expected return for comparison; it does not show that they remember the same events.
+{% <claim type="framework" id="woh-claim-0016"> %}Wheel of Heaven reads the embassy as the Third Temple, the latest of the residences that the first book begins with the tent of meeting and Solomon's Temple{% </claim> %}.
+The words “third temple” are Raël's own and are not in the dictated text, which speaks of “the new Jerusalem”.
+Judaism does not make this identification, and its expectation of a Temple of worship in Jerusalem keeps its own meaning.
+The measurements and schedules of the Movement's prospectus go beyond the books.
