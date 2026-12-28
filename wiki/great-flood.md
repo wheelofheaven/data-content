@@ -25,7 +25,7 @@ see_also = [
     { title = "Noah's Ark", path = "/wiki/noahs-ark/", description = "The vessel of Genesis 6–8, its measurements and the search for its remains." },
     { title = "Noahic Covenant", path = "/wiki/noahic-covenant/", description = "The promise and the commands given after the Flood, with the bow as its sign." },
     { title = "Atra-ḫasīs", path = "/wiki/atrahasis/", description = "The Babylonian poem that joins the creation of humankind and the flood in one story." },
-    { title = "Epic of Gilgamesh", path = "/wiki/epic-of-gilgamesh/", description = "The Babylonian poem whose eleventh tablet tells the flood story of Utnapishtim." },
+    { title = "Epic of Gilgamesh", path = "/wiki/epic-of-gilgamesh/", description = "The Babylonian poem whose eleventh tablet tells the flood story of Uta-napishti." },
     { title = "Berossus", path = "/wiki/berossus/", description = "The Babylonian priest who retold the flood story in Greek about 280 BCE." },
     { title = "Pangaea", path = "/wiki/pangaea/", description = "The former supercontinent and the dating of its breakup." },
     { title = "Age of Gemini", path = "/timeline/age-of-gemini/", description = "The world age that the Wheel of Heaven timeline opens with the Flood." },
@@ -176,7 +176,7 @@ Three related cuneiform versions are known today, two of them much older.
 |---|---|---|---|---|---|
 | Sumerian Flood Story | about 1600 BCE | Ziusudra, king and priest | a voice through a wall | seven days and nights | lost |
 | *Atra-ḫasīs* | seventeenth century BCE | Atra-ḫasīs | the god Enki | seven days and nights | lost |
-| *Gilgamesh*, Tablet XI | seventh century BCE | Utnapishtim | the god Ea, through a reed fence | six days, calm on the seventh | Mount Nimush |
+| *Gilgamesh*, Tablet XI | seventh century BCE | Uta-napishti | the god Ea, through a reed fence | six days, calm on the seventh | Mount Nimush |
 | Berossus | about 280 BCE | Xisouthros, the tenth king | Kronos, in sleep | soon over | a mountain in Armenia |
 | Genesis | sixth century BCE and earlier | Noah | the deity himself | forty days of rain; 150 days of high water | the mountains of Ararat |
 
@@ -212,11 +212,11 @@ Afterwards the gods gather at his sacrifice, and a new order keeps human numbers
 
 ### Gilgamesh, Tablet XI
 
-In the Epic of Gilgamesh the survivor Utnapishtim tells the story himself, as a secret, to the hero who has come to ask how he escaped death.
+In the Epic of Gilgamesh the survivor Uta-napishti, long spelled Utnapishtim, tells the story himself, as a secret, to the hero who has come to ask how he escaped death.
 He gives no reason for the flood: “The hearts of the great gods \[moved them to bring on the Flood\]”.
 The god Ea, bound by oath, speaks to a reed fence so that the man behind it can hear: “\[tear down\] the house, build a boat! Let go \[of wealth, seek life\].”
 The boat is as wide as it is long.
-Utnapishtim loads it with silver, gold, his family, craftsmen, animals and the “seed of every living thing”.{{ <cite id="7" text="[7]" title="Gilgamesh XI, lines 8–86" /> }}
+Uta-napishti loads it with silver, gold, his family, craftsmen, animals and the “seed of every living thing”.{{ <cite id="7" text="[7]" title="Gilgamesh XI, lines 8–86" /> }}
 
 The storm is so violent that “the gods took fright at the Flood” and “like dogs the gods lay huddled, crouching out of doors.”
 On the seventh day the sea grows calm, and he sees that “the whole of mankind had turned to clay.”
@@ -225,7 +225,7 @@ He sends out a dove, a swallow and a raven, and only the raven does not come bac
 At his sacrifice “the gods gathered like flies around the lord of the sacrifice.”
 Enlil is furious that anyone has survived, and Ea rebukes him: “how could you, without taking counsel, bring on the Flood?”
 A lion, a wolf, a famine or the plague god Erra, he says, could have reduced the people instead.
-Enlil then makes Utnapishtim and his wife “like us, the gods” and settles them far away, “at the mouth of the rivers” ({% <libref book="gilgamesh-woh"> %}Tablet XI, lines 8–206{% </libref> %}).{{ <cite id="7" text="[7]" title="Gilgamesh XI, lines 8–206" /> }}
+Enlil then makes Uta-napishti and his wife “like us, the gods” and settles them far away, “at the mouth of the rivers” ({% <libref book="gilgamesh-woh"> %}Tablet XI, lines 8–206{% </libref> %}).{{ <cite id="7" text="[7]" title="Gilgamesh XI, lines 8–206" /> }}
 
 The tablet names its own source.
 “I showed Atra-hasis a dream”, says Ea (line 197), using the name of the hero of the older poem, and Day concludes that the flood story of *Gilgamesh* was taken from *Atra-ḫasīs*.{{ <cite id="4" text="[4]" title="Day 2020" /> }}
