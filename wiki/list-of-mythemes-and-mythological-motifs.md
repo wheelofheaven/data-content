@@ -1,304 +1,389 @@
 +++
 title = "List of mythemes and mythological motifs"
 slug = "list-of-mythemes-and-mythological-motifs"
-description = "A reference catalogue of the principal cross-cultural mythological motifs the Wheel of Heaven framework reads as preserving, in mythologised form, historical content from the Elohim's interaction with human populations across the Earth project. The catalogue uses Stith Thompson's *Motif-Index of Folk-Literature* (1955) as its principal academic classification instrument and supplies, for each motif, a brief inventory of cross-cultural attestations and the framework's adopted reading of what the motif preserves. The corpus's interpretive method translates mythological patterns into operational terms consistent with the source material's account, on the working hypothesis that the wide cross-cultural distribution of certain motifs reflects shared historical reference rather than coincidence or independent invention."
+description = "A list of recurring themes of world mythology, from the flood to the stolen fire, with their numbers in Thompson's Motif-Index and dated examples from texts."
 template = "wiki-page.html"
 toc = true
 
 [extra]
 category = "Reference Lists"
-editorial_pass = "2026-05"
-entry_type = "reference list"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0056"]
 core_versions = { woh-claim-0056 = "0.1.0" }
-alternative_names = ["Catalogue of mythological motifs", "Mythological-motif index (framework reading)", "Cross-cultural mythemes catalogue"]
+editorial_pass = "2026-12"
+entry_type = "reference list"
+alternative_names = ["List of mythological motifs", "Mythological motifs"]
+summary = "This list gives themes that recur in the myths of different peoples, such as the flood, the theft of fire and the dragon fight. Each has its number in Stith Thompson's Motif-Index of Folk-Literature and examples from dated texts or recorded oral traditions. Scholars explain the likenesses by common descent, by contact and by independent invention."
 see_also = [
-    { title = "Mytheme", path = "wiki/mytheme", description = "The technical unit the catalogue's usage draws on and distinguishes from motif and tale type." },
-    { title = "Genesis", path = "wiki/genesis", description = "The chapter-scale application of the same operational-translation method the catalogue extends." },
-    { title = "Eden", path = "wiki/eden", description = "A source narrative several catalogued motifs are read back onto." },
-    { title = "Lucifer", path = "wiki/lucifer", description = "A figure recurring across the catalogue's forbidden-knowledge and rebellion motifs." },
-    { title = "Cosmic Competition", path = "wiki/cosmic-competition", description = "The framework reading several catalogued war-among-powers motifs converge on." },
-    { title = "Religion", path = "wiki/religion", description = "The broader tradition-forming category the catalogued motifs are embedded within." },
-    { title = "The Filing Cabinet of the Gods", path = "articles/the-filing-cabinet-of-the-gods", description = "The Explainer on Stith Thompson's Motif-Index and the eight scenes it keeps returning to." },
+    { title = "Mytheme", path = "/wiki/mytheme/", description = "Claude Lévi-Strauss's term for the unit from which a myth is built." },
+    { title = "Comparative Mythology", path = "/wiki/comparative-mythology/", description = "The study of myths from different peoples side by side." },
+    { title = "Theomachy", path = "/wiki/theomachy/", description = "Battles between gods in mythology." },
+    { title = "Great Flood", path = "/wiki/great-flood/", description = "The flood stories of Mesopotamia, the Bible and other traditions." },
+    { title = "World Age", path = "/wiki/world-age/", description = "Schemes that divide the history of the world into ages." },
+    { title = "Serpent", path = "/wiki/serpent/", description = "The serpent in the Bible and in other mythologies." },
+    { title = "The Filing Cabinet of the Gods", path = "/articles/the-filing-cabinet-of-the-gods/", description = "An article on Stith Thompson's Motif-Index." },
+]
+references = [
+    { title = "Motif-Index of Folk-Literature, revised edition, 6 vols.", author = "Stith Thompson", date = "1955–1958", locator = "vol. 1, introduction, pp. 10–17; the numbers given in the list", url = "https://ruthenia.ru/folklore/thompson/", note = "Read directly, in the online text and in scans of the printed volumes. First edition 1932–1936." },
+    { title = "The Folktale", author = "Stith Thompson", date = "1946", locator = "pp. 383, 415", note = "Page 383 read directly in the reprint of 1977. The definition on p. 415 is quoted from Ibrahim H. Alyami and Mark A. Finlayson, arXiv 2603.19283 (2026)." },
+    { title = "Anthropologie structurale", author = "Claude Lévi-Strauss", date = "1958", locator = "pp. 227, 233–236", note = "Read directly. Chapter 11 is the author's French version of his essay The Structural Study of Myth (1955)." },
+    { title = "Finding Trolls Under Bridges: Preliminary Work on a Motif Detector, Proceedings of the Ninth Annual Conference on Advances in Cognitive Systems", author = "W. Victor H. Yarlott and others", date = "2021", url = "https://arxiv.org/abs/2204.06085", note = "Read directly, for the number of motifs." },
+    { title = "The Types of International Folktales: Introductions to the editions of 2004 and 2024 (Folklore Fellows' Communications 284–286)", author = "Hans-Jörg Uther", date = "2024", url = "https://folklorefellows.fi/wp-content/uploads/FFC-284-286-Uther-2024-Introductions.pdf", note = "Read directly." },
+    { title = "A Large-Scale Study of World Myths, Trames 22(4)", author = "Marc Thuillard, Jean-Loïc Le Quellec, Julien d'Huy and Yuri Berezkin", date = "2018", locator = "p. 408", url = "https://kirj.ee/public/trames_pdf/2018/issue_4/Trames-2018-4-407-424.pdf", note = "Read directly." },
+    { title = "Thematic Classification and Distribution of Folklore and Mythological Motifs by Area: Analytical Catalogue", author = "Yuri Berezkin and Evgeny Duvakin", locator = "motifs c6d and d4a", url = "https://ruthenia.ru/folklore/berezkin/", note = "In Russian, with an English list of motifs. The two entries were read directly." },
+    { title = "Comparing Mythologies on a Global Scale, Journal of the Anthropological Society of Oxford, new series 6(1)", author = "N. J. Allen", date = "2014", locator = "pp. 99–103", url = "https://test-anthro.web.ox.ac.uk/sites/default/files/anthro/documents/media/jaso6_1_2014_99_103.pdf", note = "Read directly. Review article on Witzel's The Origins of the World's Mythologies (2012), which is cited through it." },
+    { title = "Review of E. J. Michael Witzel, The Origins of the World's Mythologies, Journal of Folklore Research Reviews", author = "Tok Thompson", date = "2013", url = "https://scholarworks.iu.edu/journals/index.php/jfrr/article/view/38998", note = "Read directly." },
+    { id = "enuma-elish", locator = "I 1–5; IV 137–138", note = "Wheel of Heaven translation from the Akkadian." },
+    { id = "genesis", locator = "Genesis 1:2; 2:7, 17; 3:1–24; 6:1–4; 8:6–12; 11:1–9; 28:12", note = "Quoted from the Wheel of Heaven translation of the Hebrew." },
+    { title = "Myths of the Cherokee, Nineteenth Annual Report of the Bureau of American Ethnology, part 1", author = "James Mooney", date = "1900", locator = "introduction; pp. 239–242, 267–269", url = "https://www.gutenberg.org/ebooks/45634", note = "Read directly." },
+    { title = "Song of Ullikummi, tablet III", author = "Anonymous (Hittite)", url = "/library/song-of-ullikummi-woh/", locator = "column iii, lines 48′–54′", note = "Wheel of Heaven translation from the Hittite. Provisional." },
+    { id = "theogony-and-works-and-days", locator = "Theogony 176–182, 565–569, 617–638; Works and Days 109–201", note = "Wheel of Heaven translation from the Greek." },
+    { title = "Polynesian Mythology, and Ancient Traditional History of the New Zealand Race", author = "George Grey", date = "1855", locator = "preface; pp. 1–5", url = "https://archive.org/details/polynesianmythol00greyuoft", note = "Read directly." },
+    { title = "Rig Veda 10.90", author = "Anonymous", url = "/library/rig-veda-selections-woh/", locator = "stanzas 13–14", note = "Wheel of Heaven translation from the Sanskrit." },
+    { title = "The Poetic Edda, translated by Henry Adams Bellows", author = "Anonymous", date = "1923", locator = "Voluspo 57–59; Grimnismol 32–35, 40", url = "https://www.gutenberg.org/ebooks/73533", note = "Read directly." },
+    { id = "atrahasis", locator = "Tablet I", note = "Wheel of Heaven translation from the Akkadian. Provisional." },
+    { title = "Hesiod, the Homeric Hymns and Homerica", author = "Hugh G. Evelyn-White (trans.)", date = "1914", locator = "Works and Days 60–105; Homeric Hymns 4 and 33", url = "https://www.gutenberg.org/ebooks/348", note = "Read directly. The date of the Hymn to Hermes follows the introduction." },
+    { title = "Popol Vuh: Sacred Book of the Quiché Maya People", author = "Allen J. Christenson (trans.)", date = "2007", locator = "pp. 27, 65–71, 177, 181", url = "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf", note = "Read directly in the electronic edition." },
+    { title = "Aggañña Sutta (Dīgha Nikāya 27)", author = "Anonymous", url = "/library/agganna-sutta-woh/", locator = "1:11–12", note = "Wheel of Heaven translation from the Pali." },
+    { title = "Epic of Gilgamesh, Tablet XI", author = "Anonymous", url = "/library/gilgamesh-woh/", locator = "lines 148–156, 299–307", note = "Wheel of Heaven translation of the tablets from Nineveh. Damaged words are restored." },
+    { title = "Adapa", author = "Anonymous (Babylonian)", url = "/library/adapa-woh/", locator = "1:4; 2:29–32, 60–69", note = "Wheel of Heaven translation from the Akkadian. Provisional." },
+    { title = "Reynard the Fox in South Africa; or, Hottentot Fables and Tales", author = "W. H. I. Bleek", date = "1864", locator = "nos. 31–34, pp. 69–73", url = "https://archive.org/details/reynardfoxinsout00blee", note = "Read directly. Hottentot is the old colonial name for the Khoikhoi." },
+    { title = "Vedic Mythology", author = "Arthur Anthony Macdonell", date = "1897", locator = "sections 21 and 25", url = "https://archive.org/details/vedicmythology00macduoft", note = "Read directly." },
+    { title = "Berossus, Babyloniaca (fragments)", url = "/library/berossus-woh/", locator = "1:10–13", note = "Wheel of Heaven translation of the Greek witnesses." },
+    { id = "book-of-enoch", locator = "1 Enoch 6:1–8:3; 14:8", note = "Wheel of Heaven translation from the manuscripts. Provisional." },
+    { title = "West African Folk-Tales", author = "W. H. Barker and Cecilia Sinclair", date = "1917", locator = "introduction; pp. 29–31", url = "https://archive.org/details/westafricanfolkt00bark_0", note = "Read directly." },
+    { title = "Shatapatha Brahmana 1.8.1: Manu and the fish", author = "Anonymous", url = "/library/shatapatha-flood-woh/", locator = "paragraphs 1–6", note = "Wheel of Heaven translation of the Sanskrit." },
+    { id = "book-of-jubilees", locator = "Jubilees 10:18–26", note = "Quoted from the Wheel of Heaven translation of the Ge'ez. Provisional." },
+    { title = "Folk-lore in the Old Testament, vol. 1", author = "James George Frazer", date = "1918", locator = "pp. 377–384", url = "https://archive.org/details/folkloreinoldtes01fraz_1", note = "Read directly." },
+    { title = "The Laws of Manu, translated by Georg Bühler (Sacred Books of the East 25)", author = "Anonymous", date = "1886", locator = "I 9–13; I 68–86", url = "https://archive.org/details/lawsofmanu00manuuoft", note = "Read directly in the scanned text." },
+    { title = "Los cinco soles cosmogónicos, Estudios de Cultura Náhuatl 7", author = "Roberto Moreno de los Arcos", date = "1967", locator = "pp. 191–192", url = "https://nahuatl.historicas.unam.mx/index.php/ecn/article/view/78558", note = "Read directly. Includes Miguel León-Portilla's Spanish translation of the text of 1558." },
+    { title = "Bundahishn, translated by E. W. West (Sacred Books of the East 5)", author = "Anonymous", date = "1880", locator = "30.18–20", url = "http://www.avesta.org/mp/bundahis.html", note = "Read directly in the online edition by Joseph H. Peterson." },
+    { id = "revelation", locator = "Revelation 12:7–9; 21:1", note = "American Standard Version of 1901." },
+    { title = "The Iliad of Homer", author = "Andrew Lang, Walter Leaf and Ernest Myers (trans.)", date = "1882", locator = "20.1–30", url = "https://www.gutenberg.org/ebooks/3059", note = "Read directly. Line numbers follow the Greek text." },
+    { id = "psalms", locator = "Psalm 82:1", note = "American Standard Version of 1901." },
+    { title = "Song of Emergence", author = "Anonymous (Hittite)", url = "/library/song-of-emergence-woh/", locator = "column I, lines 18–24", note = "Wheel of Heaven translation from the Hittite. Provisional." },
+    { title = "How to Kill a Dragon: Aspects of Indo-European Poetics", author = "Calvert Watkins", date = "1995", locator = "pp. viii, 299–305", note = "Read directly. Also the source of the translation of Rig Veda 1.32.1." },
+    { title = "Illuyanka", author = "Anonymous (Hittite)", url = "/library/illuyanka-woh/", locator = "first version", note = "Wheel of Heaven translation from the Hittite. Provisional." },
+    { id = "isaiah", locator = "Isaiah 27:1", note = "Quoted from the Wheel of Heaven translation of the Hebrew." },
+    { title = "Dying and Rising Gods, in Encyclopedia of Religion", author = "Jonathan Z. Smith", date = "1987", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/dying-and-rising-gods", note = "Read directly in the online copy of the second edition (2005)." },
+    { title = "Review of Tryggve N. D. Mettinger, The Riddle of Resurrection (2001), Bryn Mawr Classical Review 2002.09.07", author = "David Frankfurter", date = "2002", url = "https://bmcr.brynmawr.edu/2002/2002.09.07/", note = "Read directly. Mettinger's book is cited through it." },
+    { title = "Telipinu", author = "Anonymous (Hittite)", url = "/library/telipinu-woh/", locator = "first version", note = "Wheel of Heaven translation from the Hittite. Provisional." },
+    { title = "History Begins at Sumer", author = "Samuel Noah Kramer", date = "1956", locator = "pp. 214–220 of the London edition of 1958", url = "https://archive.org/details/in.gov.ignca.15629", note = "Read directly. Contains his translation of Inanna's descent." },
+    { title = "The Library, translated by James George Frazer", author = "Apollodorus", date = "1921", locator = "1.3.2", url = "https://www.theoi.com/Text/Apollodorus1.html", note = "Read directly in the online copy of the Loeb edition." },
+    { id = "daniel", locator = "Daniel 4:10–12", note = "Quoted from the Wheel of Heaven translation of the Aramaic." },
+    { title = "Etana", author = "Anonymous (Akkadian)", url = "/library/etana-woh/", locator = "Nineveh version, the flight", note = "Wheel of Heaven translation from the Akkadian. Provisional." },
+    { id = "2-kings", locator = "2 Kings 2:11", note = "Wheel of Heaven translation of the Hebrew." },
+    { title = "Chronicles Concerning Early Babylonian Kings, vol. 2", author = "L. W. King", date = "1907", locator = "pp. 87–96; on the tablets, vol. 1, p. 6", url = "https://archive.org/details/chroniclesconcer02king", note = "Read directly. Edition and translation of the Sargon legend." },
+    { id = "exodus", locator = "Exodus 2:3–10", note = "American Standard Version of 1901." },
+    { title = "The History of Rome, book 1", author = "Livy, translated by D. Spillan", date = "late 1st century BCE; translation 1853", locator = "1.4", url = "https://www.gutenberg.org/ebooks/19725", note = "Passage read directly." },
+    { title = "Histories, translated by G. C. Macaulay", author = "Herodotus", date = "c. 430 BCE", locator = "1.107–113", url = "https://www.gutenberg.org/ebooks/2707", note = "Read directly." },
+    { title = "Review of M. L. West, The East Face of Helicon, Bryn Mawr Classical Review 2000.05.08", author = "Barry B. Powell", date = "2000", url = "https://bmcr.brynmawr.edu/2000/2000.05.08/", note = "Read directly. The sentence from West's edition of the Theogony (1966), p. 31, is quoted from it." },
+    { title = "Custom and Myth", author = "Andrew Lang", date = "1884", locator = "pp. 21–22; 166", url = "https://archive.org/details/cu31924029075427", note = "Read directly." },
+    { title = "Large language models for folktale type automation based on motifs: Cinderella case study", author = "Tjaša Arčon, Marko Robnik-Šikonja and Polona Tratnik", date = "2025", url = "https://arxiv.org/abs/2510.18561", note = "Read directly. Quotes Alan Dundes, The Motif-Index and the Tale Type Index: A Critique, Journal of Folklore Research 34(3), 1997, pp. 195–202, which is cited through it." },
+    { id = "the-book-which-tells-the-truth", locator = "2:25–27, 51–58, 72; 5:51", note = "The first dictated Message." },
+    { title = "The Thirteen Principal Upanishads", author = "Robert Ernest Hume (trans.)", date = "1921", locator = "pp. 214–215", url = "https://archive.org/details/thirteenprincipa028442mbp", note = "Read directly in the scanned text." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Reference catalogue of cross-cultural mythological motifs with framework readings"],
-    ["classification_instrument", "Stith Thompson, *Motif-Index of Folk-Literature* (1955), Section A (Mythological Motifs)"],
-    ["scope", "Cosmogonic, theogonic, anthropogonic, and culture-hero motifs with substantial cross-cultural attestation"],
-    ["catalogue_columns", "Motif name; Motif-Index code; principal cross-cultural attestations; framework reading"],
-    ["framework_method", "Translation of mythological patterns into operational terms consistent with the source material's account of the Elohim's work"],
-    ["working_hypothesis", "Wide cross-cultural distribution of certain motifs reflects shared historical reference (the Elohim's contact pattern across human populations) rather than coincidence or independent invention"],
-    ["caveat", "Coverage is most complete for motifs with clear framework-relevant content; the catalogue does not exhaust the Motif-Index even within Section A"],
+    ["type", "Reference list"],
+    ["contents", "Themes that recur in the myths of different peoples"],
+    ["numbering", "Stith Thompson, *Motif-Index of Folk-Literature* (1932–1936; revised 1955–1958)"],
+    ["related_catalogs", "Aarne–Thompson–Uther tale types; Yuri Berezkin's database of motifs"],
+    ["oldest_examples", "Egyptian Pyramid Texts of the third millennium BCE; Sumerian, Babylonian and Hittite tablets of the second"],
+    ["oral_traditions", "Cherokee, Khoikhoi, Māori, Akan"],
+    ["explanations", "Common descent, contact, independent invention"],
 ]
 +++
 
-This entry catalogues the principal cross-cultural mythological motifs the Wheel of Heaven framework reads as preserving, in mythologised form, historical content from the Elohim's interaction with human populations across the Earth project. {% <claim type="speculative" id="woh-claim-0056"> %}The catalogue uses **Stith Thompson's *Motif-Index of Folk-Literature*** (1955) as its principal academic classification instrument and supplies, for each motif, a brief inventory of cross-cultural attestations and the framework's adopted reading of what the motif preserves.{% </claim> %}
+This list gives themes that recur in the myths of different peoples, with their numbers in the standard catalog, the *Motif-Index of Folk-Literature* by the American folklorist Stith Thompson (1932–1936, revised edition 1955–1958).{{ <cite id="1" text="[1]" title="Thompson, Motif-Index" /> }}
 
-The corpus's interpretive method here is the same one applied at chapter scale to the Genesis material and to the broader source-text catalogue: mythological patterns are translated into operational terms consistent with the source material's account of the Elohim's work, on the working hypothesis that the wide cross-cultural distribution of certain motifs reflects shared historical reference — the Elohim's contact pattern across human populations distributed across the post-creation millennia — rather than coincidence or independent invention. The framework reads the convergence between cross-cultural mythological patterns and the source material's specific account as one of the structural features supporting the broader framework reading; the present entry presents that convergence at catalogue scale.
+A **motif** is a single element of a story, such as a flood or a stolen fire.
+Thompson defined it as “the smallest element in a tale having a power to persist in tradition”.{{ <cite id="2" text="[2]" title="Thompson, The Folktale" /> }}
+A **tale type** is a whole story that is told again and again.
+A {% <wiki slug="mytheme"> %}mytheme{% </wiki> %}, in the strict sense of the French anthropologist Claude Lévi-Strauss, is a bundle of relations within a myth; he set out the idea in 1955 and used the word in 1958.{{ <cite id="3" text="[3]" title="Lévi-Strauss, Anthropologie structurale" /> }}
+The title of this list uses it in the wider sense, for any motif that recurs.
 
-The catalogue is not exhaustive. The Stith Thompson Motif-Index contains tens of thousands of individual motifs across twenty-three top-level sections (A through Z plus K2 and elsewhere); the present catalogue concentrates on Section A (Mythological Motifs) and within Section A on the motifs whose cross-cultural attestation and framework-relevant content together make them load-bearing for the corpus's interpretive project. Coverage of mythological motifs without strong framework relevance (the great majority of the Motif-Index, particularly Sections B through Z which cover folktale rather than myth proper) is not attempted.
+Each theme below has its number, the wording of the Index, and two to four examples with the passage where they can be read.
+The examples are a selection, and the texts behind them differ widely in age and purpose.
 
-The catalogue is also not a comparative-mythology research programme in the strict sense. The professional comparative-mythology literature — Joseph Campbell's *The Hero with a Thousand Faces* (1949), Mircea Eliade's multi-volume *History of Religious Ideas* (1978–1985), Wendy Doniger's broader Hindu and Indo-European comparative work, Bruce Lincoln's Indo-European comparative work, the substantial Dumézilian tradition — supplies the scholarly substrate against which the corpus's specific framework readings are formulated. The relationship between the corpus's readings and the mainstream comparative-mythology literature is one of overlap and divergence: overlap in the identification of which motifs are cross-culturally significant, divergence in the interpretation of why those motifs cluster the way they do. The interpretive specificity of the framework reading is registered explicitly throughout.
+## The indexes
 
-## Methodology
+Thompson's Index sorts motifs by subject.
+A letter names the chapter, for example A for mythological motifs, B for animals and F for marvels.
+The numbers run from the general to the particular: A1010 is the deluge, A1021 the escape in a boat, A1021.2 the birds sent out from the ark.
+Thompson compared the work to that of a library cataloger and left aside the “psychological basis” of motifs and their “structural value”.{{ <cite id="1" text="[1]" title="Thompson, Motif-Index" /> }}
+The six volumes hold 46,248 motifs and sub-motifs.{{ <cite id="4" text="[4]" title="Yarlott and others, Finding Trolls Under Bridges" /> }}
 
-The terminology in this area is contested within folkloristics and comparative mythology; the catalogue's adopted usage requires explicit statement.
+Tale types have a catalog of their own.
+The Finnish folklorist Antti Aarne published it in 1910, Thompson enlarged it in 1928 and 1961, and the German scholar Hans-Jörg Uther revised it in 2004.{{ <cite id="5" text="[5]" title="Uther, The Types of International Folktales" /> }}
+Types are cited by ATU numbers, after the three names.
 
-### Mytheme, motif, and tale type
+The Russian folklorist Yuri Berezkin has built a newer database for world mythology.
+In 2018 it held 2,264 motifs from 934 peoples.{{ <cite id="6" text="[6]" title="Thuillard and others, A Large-Scale Study of World Myths" /> }}
+It uses its own codes, such as c6d for the earth diver and d4a for the theft of fire.{{ <cite id="7" text="[7]" title="Berezkin and Duvakin, catalog of motifs" /> }}
+The Harvard Sanskritist Michael Witzel went further in 2012 and proposed one ancient story line behind the myths of North Africa, Eurasia and the Americas.{{ <cite id="8" text="[8]" title="Allen, Comparing Mythologies on a Global Scale" /> }}
+The folklorist Tok Thompson rejected the book as built on outdated scholarship and called its main claim “explicitly racist”.{{ <cite id="9" text="[9]" title="Tok Thompson, review of Witzel" /> }}
 
-Three closely related technical terms have specific scholarly histories that the catalogue draws on.
+## Creation of the world
 
-***Mytheme*** is the term introduced by **Claude Lévi-Strauss** in his structuralist analysis of myth, principally in "The Structural Study of Myth" (*Journal of American Folklore*, 1955) and subsequent work. For Lévi-Strauss, a mytheme is an irreducible structural unit of a myth — typically a relation between two terms (often a binary opposition) — whose meaning is constituted by its place within the larger structural pattern of the myth. The Lévi-Straussian programme treats myths as systems of mythemes whose underlying structure can be analysed independently of their surface content. The structuralist methodology is influential but contested; the corpus draws on its identification of cross-cultural structural patterns without committing to the strict structuralist analytical framework.
+### Primeval waters
 
-***Motif*** is the term introduced and developed by **Stith Thompson** in *The Folktale* (1946) and applied systematically in the *Motif-Index of Folk-Literature*. Thompson defined a motif as "the smallest element in a tale having a power to persist in tradition" — a recurring narrative element (a character, an object, an action, an event) that appears across multiple texts and traditions. The Motif-Index catalogues these elements with hierarchical codes (A1, A21, A1010, A1415, etc.) covering the full range of folkloric and mythological materials. Thompson's methodology is empirical and cataloguing-oriented rather than theoretical; the Motif-Index is a reference instrument rather than an interpretive framework.
+**A810** “Primeval water: In the beginning everything is covered with water”; **A812** “Earth Diver”.
 
-***Tale type*** is the term introduced by **Antti Aarne** in his 1910 *Verzeichnis der Märchentypen*, revised and expanded by Thompson in 1928 and 1961, and further revised by **Hans-Jörg Uther** in 2004 to produce the contemporary *Aarne-Thompson-Uther (ATU) Index*. A tale type is a complete, self-contained traditional narrative — a recurring plot pattern composed of multiple motifs. The ATU Index focuses on folktales rather than myths proper; its scope (principally Indo-European, North African, and West Asian folktales) is narrower than the broader cross-cultural scope at which the framework's reading operates.
+The world begins as a sea.
+In the second motif an animal dives and brings up the mud from which land is made.
 
-### The catalogue's adopted usage
+- **Babylonia.** In {% <wiki slug="enuma-elish"> %}*Enūma eliš*{% </wiki> %}, usually dated to the late second millennium BCE, the waters of Apsû and Tiamat “were mingling together as one” before heaven and earth had names ({% <libref book="enuma-elish-woh" chapter={1} verse={5}> %}I 1–5{% </libref> %}).{{ <cite id="enuma-elish" text="[10]" title="Enūma eliš" /> }}
+- **Israel.** {% <wiki slug="genesis"> %}Genesis{% </wiki> %}, joined after the exile of the sixth century BCE from partly older writings, opens with “darkness over the face of the deep” ({% <libref book="genesis-woh" chapter={1} verse={2}> %}1:2{% </libref> %}).{{ <cite id="genesis" text="[11]" title="Genesis" /> }}
+- **Cherokee.** A water beetle dives and comes up “with some soft mud, which began to grow and spread on every side until it became the island which we call the earth”. The American ethnographer James Mooney recorded the story between 1887 and 1890, chiefly from the storytellers Swimmer and John Ax.{{ <cite id="12" text="[12]" title="Mooney, Myths of the Cherokee" /> }}
 
-The present catalogue uses *motif* in Thompson's sense as its operational unit and follows the Motif-Index hierarchical coding system where applicable. The title's reference to *mythemes* reflects the term's broader popular usage as a synonym for *motif* in non-strict contexts, and the catalogue does not attempt the formal structuralist analysis of myth that the Lévi-Straussian sense of *mytheme* would imply. Where the term *mytheme* appears in the catalogue, it is in the broader popular sense.
+### Separation of heaven and earth
 
-### The Stith Thompson Motif-Index as classification instrument
+**A625** “World parents: sky-father and earth-mother as parents of the universe”; **A625.2** “Raising of the sky”.
 
-The Stith Thompson *Motif-Index of Folk-Literature* (six volumes, 1955–1958) remains the standard academic reference for the cataloguing of cross-cultural mythological and folkloric motifs, and is the principal instrument used in the catalogue below. The Motif-Index is organised by twenty-three top-level sections (A through Z, with some additional sub-sections), of which only **Section A (Mythological Motifs)** falls substantially within the framework's interpretive scope. Section A is itself organised into approximately twenty-two thematic clusters:
+Sky and earth lie together until someone forces them apart.
 
-| Code range | Cluster |
-|---|---|
-| A0–A99 | Creator |
-| A100–A499 | Gods (general, upper world, underworld, earth) |
-| A500–A599 | Demigods and culture heroes |
-| A600–A899 | Cosmogony and cosmology |
-| A900–A999 | Topographical features of the earth |
-| A1000–A1099 | World calamities |
-| A1100–A1199 | Establishment of natural order |
-| A1200–A1299 | Creation of man |
-| A1300–A1399 | Ordering of human life |
-| A1400–A1499 | Acquisition of culture |
-| A1500–A1599 | Origin of customs |
-| A1600–A1699 | Distribution and differentiation of peoples |
-| A1700–A2199 | Creation of animal life |
+- **Hittites.** In the *Song of Ullikummi*, on tablets of the second millennium BCE, the god Ea calls for the ancient saws “with which heaven and earth they cut apart” ({% <libref book="song-of-ullikummi-woh" chapter={3}> %}tablet III{% </libref> %}).{{ <cite id="13" text="[13]" title="Song of Ullikummi, tablet III" /> }} The song belongs to the {% <wiki slug="kumarbi-cycle"> %}Kumarbi Cycle{% </wiki> %}.
+- **Greece.** In Hesiod's *Theogony*, about 700 BCE, Kronos castrates Ouranos, the sky, as he lies upon Gaia, the earth ({% <libref book="theogony-woh" chapter={1} verse={176}> %}176–182{% </libref> %}).{{ <cite id="theogony-and-works-and-days" text="[14]" title="Hesiod, Theogony and Works and Days" /> }}
+- **Māori.** Rangi, heaven, and Papa, earth, hold their children in darkness until Tane-mahuta, father of forests, pushes them apart: “It was the fierce thrusting of Tane which tore the heaven from the earth”. George Grey, governor of New Zealand from 1845, published the account in 1855.{{ <cite id="15" text="[15]" title="Grey, Polynesian Mythology" /> }}
 
-The framework's interest is most concentrated in three clusters: A0–A99 and A100–A499 (the creator and gods motifs, which connect to the source material's account of the Elohim and the cosmic chain), A1000–A1099 (world calamities, which connect to the Elohim's interventions across the Earth project — the deluge being the principal documented instance), and A1200–A1499 (the creation of man and the acquisition of culture, which connect to the source material's account of the biological synthesis of humanity and the subsequent cultural transmissions). The catalogue below is concentrated in these clusters, with selective coverage of others.
+### The world made from a body
 
-### The framework reading method
+**A642** “Universe from body of slain giant. Ymir”.
 
-The corpus's interpretive method translates mythological patterns into operational terms consistent with the source material's account. The method has four characteristic moves:
+- **Babylonia.** Marduk splits the dead Tiamat, and “half of her he set up and roofed the sky with it” ({% <libref book="enuma-elish-woh" chapter={4} verse={138}> %}IV 137–138{% </libref> %}).{{ <cite id="enuma-elish" text="[10]" title="Enūma eliš" /> }}
+- **India.** In a late hymn of the *Rig Veda*, of about 1000 BCE, the gods sacrifice the giant Puruṣa: “from his eye the sun was born”, and from his feet came the earth ({% <libref book="rig-veda-selections-woh" chapter={2} verse={13}> %}10.90.13–14{% </libref> %}).{{ <cite id="16" text="[16]" title="Rig Veda 10.90" /> }}
+- **Iceland.** The poem *Grímnismál*, preserved in a manuscript of the thirteenth century CE, says: “Out of Ymir’s flesh was fashioned the earth, / And the ocean out of his blood” (stanza 40).{{ <cite id="17" text="[17]" title="The Poetic Edda, trans. Bellows" /> }}
 
-**First, the de-supernaturalisation of the motif's content.** Mythological patterns describing supernatural actions are re-read as descriptions of operational actions performed by the Elohim civilisation as the source material describes them. The "speaking the world into existence" of various creation traditions, on this reading, corresponds to the design-and-synthesis programme the source material attributes to the Elohim, with the linguistic-creation imagery preserving in mythologised form the original operational reality.
+### The cosmic egg
 
-**Second, the identification of cross-cultural convergence.** Where the same motif appears across geographically and chronologically distant traditions, the framework reads the convergence as significant. The strong cross-cultural attestation of the deluge motif, the creation-of-man-from-clay motif, the serpent-slaying motif, and several others is not adequately explained on the framework's reading by independent invention or simple cultural diffusion; the convergence is more parsimoniously explained by shared historical reference.
+**A641** “Cosmic egg. The universe brought forth from an egg”.
 
-**Third, the alignment with source-material content.** Each framework reading is checked against the specific content of the Raëlian source material and the broader corpus's interpretive synthesis. The framework reads a motif as preserving authentic content when its operational translation matches the source material's account at the level of specific detail rather than at the level of general impression.
+- **India.** In the *Chāndogya Upaniṣad*, about 700–500 BCE, the world turns into an egg and splits: “One of the two eggshell-parts became silver, one gold.” The silver part is the earth, the gold part the sky (3.19.1–2).{{ <cite id="58" text="[58]" title="Hume, The Thirteen Principal Upanishads, pp. 214–215" /> }} In the *Laws of Manu* the creator is born in a golden egg and makes heaven and earth from its halves (I 9–13).{{ <cite id="32" text="[32]" title="The Laws of Manu, trans. Bühler" /> }}
+- **Finland.** In the *Kalevala*, which Elias Lönnrot composed from folk songs and published in 1835 and 1849, earth, sky, sun and moon come from the eggs that a bird lays on the daughter of Nature.{{ <cite id="55" text="[55]" title="Lang, Custom and Myth, p. 166" /> }}
 
-**Fourth, the registration of interpretive humility.** The framework readings are not point-claims that each motif preserves *exactly* the specific operational content the framework identifies. The readings are best-fit hypotheses about what the motifs preserve, and they are open to revision. Each table cell's framework reading should be understood as the corpus's adopted position rather than as a settled interpretive judgement.
+## Human beings
 
-## The catalogue of mythological motifs
+### Humans from clay
 
-The catalogue below covers the principal cross-cultural mythological motifs of framework relevance. Motifs are organised by Thompson's coding system where applicable, with motifs lacking Motif-Index codes listed by descriptive name. Each entry includes principal cross-cultural attestations (a representative sample rather than an exhaustive list) and the framework's adopted reading.
+**A1241** “Man made from clay (earth)”; **A1226** “Man created after series of unsuccessful experiments”.
 
-### Creator and creation motifs (Motif-Index A0–A99)
+- **Babylonia.** In {% <wiki slug="atrahasis"> %}*Atra-ḫasīs*{% </wiki> %}, copied in the seventeenth century BCE, a god is slaughtered and his flesh and blood are kneaded into the clay, “so that god and man / are mixed together” ({% <libref book="atrahasis-woh" chapter={1} verse={26}> %}tablet I{% </libref> %}).{{ <cite id="atrahasis" text="[18]" title="Atra-ḫasīs, tablet I" /> }}
+- **Israel.** The first human is “dust from the ground”, into which the breath of life is blown ({% <libref book="genesis-woh" chapter={2} verse={7}> %}Genesis 2:7{% </libref> %}).{{ <cite id="genesis" text="[11]" title="Genesis" /> }}
+- **Greece.** Hephaestus makes the first woman, Pandora, from earth and water (Hesiod, *Works and Days* 60–68).{{ <cite id="19" text="[19]" title="Hesiod, the Homeric Hymns and Homerica" /> }}
+- **K'iche' Maya.** In the *Popol Vuh*, written between 1554 and 1558, people of mud dissolve, people of wood are destroyed by a flood, and people of maize remain (pp. 65–71, 181).{{ <cite id="20" text="[20]" title="Popol Vuh, trans. Christenson" /> }}
 
-| Motif | Code | Principal attestations | Framework reading |
-|---|---|---|---|
-| **Plural creators** | A1.2 | Sumerian (Enki and Enlil); Egyptian (Ogdoad and Ennead); Hebrew (*Elohim*, plural in form); Polynesian (Te Atua and Tane); various Native American (twin creators) | The formal and theological plurality of the creators corresponds to the Elohim as a civilisation of many scientists working as a collective on the Earth project, rather than to any single supreme being |
-| **Creator from above / Creator descends from sky** | A21 | Vedic (Indra and the Devas descending); Hebrew (*Elohim* moving over the waters); Sumerian ({% <wiki slug="anunnaki"> %}Anunnaki{% </wiki> %}, popularly but wrongly glossed "those who from heaven to earth came"); Greek (Olympians descending to earth); Andean (Viracocha descending); Native American (sky-people contact narratives) | Direct preservation of the Elohim's arrival on Earth at the start of the Earth project; the "above" of the motif is the originating planet rather than a metaphysical heaven |
-| **Creator goes to sky / Departure of the creator** | A81 | California Native American; various traditions of the gods departing after the work is done; Mesopotamian (the gods returning to their own realm); Genesis 1:31–2:3 (the seventh-day rest) | The Elohim's withdrawal from active intervention at the close of the project's initial phase; the source material describes the Elohim as having departed Earth while maintaining periodic surveillance |
-| **Creation from chaos** | A605 | Babylonian (*Enuma Elish*, Tiamat as the chaotic waters); Egyptian (Nun as primordial waters); Greek (Chaos as primal); Hebrew (*tohu wa-bohu* of Genesis 1:2); Polynesian (Te Kore as the void); Chinese (Hundun) | The Earth as the Elohim found it before the terraforming phase — uninhabitable, unorganised, requiring substantial preparatory work; the chaos motif preserves the planet's pre-project condition rather than indicating absence of physical substrate |
-| **Cosmic egg** | A641 | Vedic (*Hiranyagarbha*); Egyptian (the egg laid by the celestial bird); Chinese (Pangu emerging from cosmic egg); Greek (Orphic cosmic egg); Polynesian (Te Tumu as primordial egg) | Less directly framework-relevant; the cosmic-egg motif may preserve the spherical-vessel imagery of arrival rather than a cosmogonic claim about the universe |
-| **Separation of heaven and earth** | A625 | Egyptian (Geb and Nut separated by Shu); Greek (Ouranos and Gaia, separated by Kronos); Maori (Ranginui and Papatuanuku); Hebrew (Genesis 1:6–8, the firmament); Sumerian (An and Ki) | The *yom* 2 atmospheric-engineering work — the establishment of the atmospheric envelope separating surface waters from atmospheric water; the motif preserves the planetary-terraforming phase |
+### Paradise lost
 
-### Sky-god and divine-hierarchy motifs (A100–A499)
+**A1331** “Paradise lost. Original happy state forfeited because of one sin”; **C621** “Forbidden tree”.
 
-| Motif | Code | Principal attestations | Framework reading |
-|---|---|---|---|
-| **Sky-god** | A210 | Vedic (Dyaus Pita); Greek (Zeus); Roman (Jupiter); Indo-European (*Dyēus Pətḗr*); Hebrew (YHWH as celestial); Chinese (Tian, Shangdi); virtually universal | The Elohim collectively, with the "sky" of the motif representing the location from which they arrived; the specific sky-god figure typically corresponds to either the council of the Elohim or the principal Elohim representative for the relevant tradition |
-| **Sky father** | A210.2 | Indo-European (*Dyēus Pətḗr*); Native American (Wakan Tanka, "Great Spirit"); Hebrew (God as Father); Greek (Zeus Pater); Roman (Jupiter as paterfamilias) | The fatherhood relationship reflects the literal genealogical relationship the source material attributes to the Elohim as the engineers of human biological origin; the motif preserves the creator-as-father content rather than expressing a metaphor |
-| **Supreme god / Chief of the gods** | A101 | Babylonian (Marduk); Egyptian (Ra, later Amun-Ra); Hebrew (YHWH); Greek (Zeus); Norse (Odin); Aztec (Huitzilopochtli in war function, Quetzalcoatl in creation function) | The chief Elohim representative for a given period and tradition; the framework reads different supreme-god figures across traditions as different Elohim or as different presentations of the same Elohim to different populations |
-| **Council of the gods** | A189.1 | Hebrew ("council of YHWH" / *sod*; Psalm 82); Babylonian (Anunnaki council); Greek (Olympian council); Norse (the Aesir at Idavoll); Vedic (the assembly of the Devas) | Direct preservation of the council structure of the Elohim civilisation as the source material describes it; the motif is one of the strongest cross-cultural attestations of the framework's reading of the Elohim as a council rather than a single being |
-| **Gods as warring factions** | A162 | Greek (Titanomachy, Olympians vs. Titans); Norse (Aesir vs. Vanir); Babylonian (Marduk vs. Tiamat); Vedic (Devas vs. Asuras); Aztec (the five-suns succession battles); Iranian (Ahura Mazda vs. Angra Mainyu) | The cosmic-competition between the Elohim and rival factions in the broader cosmic chain; the source material describes the Elohim's work as having proceeded in the context of competing creator factions, and the cross-cultural attestation of warring-gods narratives preserves this competition in mythologised form |
-| **Triple deity / Trinitarian structure** | A116 | Christian (Father, Son, Holy Spirit); Hindu (Trimurti — Brahma, Vishnu, Shiva); Egyptian (Osiris, Isis, Horus); Roman (Capitoline triad); Norse (Odin, Vili, Vé) | The triple-deity pattern likely preserves either the council structure compressed to a three-way symbolic representation, or the specific roles of design, execution, and ongoing presence within the Elohim's project organisation |
+- **Israel.** Adam and Eve eat from the forbidden tree and are driven from {% <wiki slug="eden"> %}Eden{% </wiki> %} ({% <libref book="genesis-woh" chapter={3} verse={24}> %}Genesis 2:17; 3:1–24{% </libref> %}).{{ <cite id="genesis" text="[11]" title="Genesis" /> }}
+- **Greece.** People lived without toil or sickness until Pandora opened her jar (*Works and Days* 90–105).{{ <cite id="19" text="[19]" title="Hesiod, the Homeric Hymns and Homerica" /> }} The Index lists the story under C321, “Tabu: looking into box”.
+- **India.** In the Buddhist *Aggañña Sutta*, of the last centuries BCE, shining beings taste the “savoury earth”, craving comes over them, and their light goes out ({% <libref book="agganna-sutta-woh" chapter={1} verse={12}> %}1:12{% </libref> %}).{{ <cite id="21" text="[21]" title="Aggañña Sutta" /> }}
 
-### Demigods and culture heroes (A500–A599)
+### The origin of death
 
-| Motif | Code | Principal attestations | Framework reading |
-|---|---|---|---|
-| **Culture hero teaches arts of civilisation** | A541 | Sumerian (Oannes / Adapa); Aztec (Quetzalcoatl as teacher); Egyptian (Osiris as bringer of agriculture); Greek (Prometheus); Andean (Viracocha as civiliser); Hebrew (Cain as city-builder, Tubal-Cain as smith); Chinese (Fuxi, Shennong) | The post-creation programme of cultural transmission from the Elohim to humanity; the source material describes the gradual delivery of knowledge to humanity across the project's middle phase, with specific Elohim representatives serving as teachers in different regions |
-| **Culture hero as half-god half-man** | A511 | Greek (Heracles, Achilles, Perseus); Hebrew (the *nephilim* of Genesis 6:4 as offspring of "sons of God" and human women); Mesopotamian (Gilgamesh as two-thirds god); Egyptian (the dynastic pharaohs as divine offspring) | The Elohim–human hybrid offspring the source material describes from the Eden period onward; the framework reads the demigod motif as preserving the genetic-mixing content of the source material in mythologised form |
-| **Hero's journey to the underworld** | A571 | Sumerian (Inanna's descent); Greek (Orpheus, Heracles, Odysseus, Aeneas); Egyptian (Osiris's death and resurrection); Christian (Jesus's harrowing of hell); Mayan (the Hero Twins in Xibalba) | The motif preserves either the death-and-rebirth pattern of biological succession or, more speculatively on the framework's reading, the journey to the Elohim's planet (rather than to an underworld proper); the source material treats the "underworld" of various traditions as a transposed reference to the originating planet |
-| **Hero as twin or pair** | A515 | Roman (Romulus and Remus); Hebrew (Cain and Abel, Jacob and Esau); Greek (Castor and Pollux, the Dioscuri); Aztec (Quetzalcoatl and Xolotl); Mayan (Hunahpu and Xbalanque); Indo-European (the *Aśvins* in Vedic) | The twin pattern likely preserves the council-of-the-Elohim's pair-working method or, in a specific reading, the Lucifer/Satan factional division within the council; the framework reading varies by the specific tradition |
+**A1335** “Origin of death”; **A1335.1** “Origin of death from falsified message”; **A1335.5** “Origin of death: serpent given immortality instead of man. Renews his skin”.
 
-### Cosmogonic motifs (A600–A899)
+- **Babylonia.** In the {% <wiki slug="epic-of-gilgamesh"> %}Epic of Gilgamesh{% </wiki> %}, on tablets of the seventh century BCE, a serpent carries off the plant that makes the old young, and casts its skin ({% <libref book="gilgamesh-woh"> %}XI 299–307{% </libref> %}).{{ <cite id="22" text="[22]" title="Epic of Gilgamesh, tablet XI" /> }}
+- **Babylonia.** The god Ea gives Adapa wisdom but not eternal life. In heaven Adapa refuses the food and water of life, because Ea has told him they bring death ({% <libref book="adapa-woh"> %}*Adapa* 1:4; 2:29–32, 60–63{% </libref> %}, main tablet fourteenth century BCE).{{ <cite id="23" text="[23]" title="Adapa" /> }}
+- **Khoikhoi of southern Africa.** The Moon sends the Hare to say that people will die and rise again as she does, and the Hare reverses the message. The philologist Wilhelm Bleek printed four versions in 1864, one of them published by the missionary H. C. Knudsen in 1848.{{ <cite id="24" text="[24]" title="Bleek, Reynard the Fox in South Africa" /> }}
 
-| Motif | Code | Principal attestations | Framework reading |
-|---|---|---|---|
-| **Earth from primeval water** | A810 | Hebrew (Genesis 1:2 and 1:9, the gathering of the waters); Mesopotamian (the *Apsu* as primal water); Egyptian (Nun); Polynesian (Te Tumu and the rising of land); various Native American (earth-diver myths) | The *yom* 3 continental-engineering phase of the Earth project; the source material describes the deliberate emergence of dry land from a water-covered planetary surface, which the motif preserves at the level of cosmogonic narrative |
-| **Earth-diver creation** | A812 | Native American (across many tribes); Siberian; Finnish (the *Kalevala*'s creation account); Indian (sub-Himalayan traditions); Eastern European Slavic | A specifically focused version of the dry-land-emergence motif, with the diver representing either the Elohim's surveying activity or one of the specific operational steps of the continental-engineering phase |
-| **Sun, moon, and stars established as time-markers** | A700, A720, A760 | Hebrew (Genesis 1:14–19, the establishment of the lights as signs and seasons); Sumerian (the establishment of the year and seasons); Mayan (the Long Count calendar's anchoring); Aztec (the calendar stones); Egyptian (Sothic year) | The *yom* 4 astronomical-calibration phase of the Earth project; the source material describes the deliberate calibration of human time-reckoning to the natural celestial cycles, which the motif preserves |
-
-### World calamities and the deluge (A1000–A1099)
-
-| Motif | Code | Principal attestations | Framework reading |
-|---|---|---|---|
-| **The deluge / Universal flood** | A1010 | Mesopotamian (Atrahasis, Utnapishtim in *Gilgamesh* XI, Ziusudra in Sumerian); Hebrew (Noah in Genesis 6–9); Greek (Deucalion and Pyrrha); Vedic (Manu); Aztec (Tata and Nena, fourth sun); Mayan (Popol Vuh's wooden men); Andean (Inca flood narratives); Chinese (Gun and Yu the Great); Polynesian (numerous); Hopi (the Third World) | The Elohim's intervention against a deteriorated human population in the post-Eden period; the source material describes the deluge as a deliberate Elohim operation, conducted from orbit, against a population that had become problematic. The motif is attested in at least five separate cultural traditions (Mesopotamian, Hebrew, Vedic, Mesoamerican, Chinese); the catalogue registers that spread as context, not as evidence |
-| **Deluge survivors saved by warning from the gods** | A1021 | Mesopotamian (Utnapishtim warned by Enki); Hebrew (Noah warned by YHWH); Greek (Deucalion warned by Prometheus); Vedic (Manu warned by Matsya/Vishnu); Aztec (Tata warned by Tezcatlipoca) | The framework reads the warning-of-the-righteous motif as the Elohim's deliberate preservation of selected human individuals through the deluge; the specific operational mechanism the source material describes is direct contact with the chosen survivors prior to the event |
-| **World destroyed by fire** | A1030 | Norse (Ragnarök, partly by fire); Iranian (the eschatological purification by molten metal); Aztec (the third sun ended by fire); Christian (the final judgement by fire, 2 Peter 3:10–12); Stoic (*ekpyrosis*) | Less directly framework-relevant than the deluge; the framework's reading is that the fire-destruction motif may preserve either eschatological content from the source material's prediction of future events or memory of pre-deluge regional disasters |
-| **World ages / Cyclical destruction and renewal** | A1080 | Hesiod's *Works and Days* (gold, silver, bronze, heroic, iron ages); Vedic (the four *yugas*); Aztec (the five suns); Mayan (the world ages of the Long Count); Iranian (the four-age scheme); Hopi (the four worlds, currently in the fourth) | The world-ages motif preserves the structural memory of the Earth project's organisation into successive phases — the *yamim* of Genesis 1 read on the framework as precessional ages, and the broader project history as a sequence of phases with periodic transitions; the cross-cultural attestation of multi-age cosmologies is read on the framework as preserving the project's organisational structure |
+## Fire, crafts and tricks
 
-### Establishment of natural order (A1100–A1199)
+### Theft of fire
 
-| Motif | Code | Principal attestations | Framework reading |
-|---|---|---|---|
-| **Establishment of seasons** | A1150 | Hebrew (Genesis 1:14); Sumerian; Greek (Demeter and Persephone); Egyptian (the inundation cycle); various Native American and Polynesian | The deliberate setting of the seasonal cycle as part of the Earth project's preparation phase, consistent with the astronomical-calibration content of the framework's reading of *yom* 4 |
-| **Origin of death** | A1335 | Hebrew (Genesis 3, the consequence of the fall); Mesopotamian (Gilgamesh's failure to obtain immortality); Greek (Pandora's release of the evils); various African (death as a misdelivered message); Polynesian (Maui's failed attempt to bypass death) | The withdrawal of the longevity capability the Elohim could have shared with humanity but did not; the source material treats biological mortality as the standard condition the Elohim themselves had to overcome through scientific means, and reads the loss-of-immortality motif as preserving the gap between Elohim and human lifespans |
+**A1415** “Theft of fire. Mankind is without fire. A culture hero steals it from the owner”; **A1415.2** “Theft of fire by animals”.
 
-### Creation of man (A1200–A1299)
+- **Greece.** Prometheus steals fire from Zeus “in a hollow fennel-stalk” ({% <libref book="theogony-woh" chapter={1} verse={567}> %}*Theogony* 565–569{% </libref> %}).{{ <cite id="theogony-and-works-and-days" text="[14]" title="Hesiod, Theogony and Works and Days" /> }}
+- **India.** In the *Rig Veda* Mātariśvan brings the hidden fire to humans from the gods (3.9.5).{{ <cite id="25" text="[25]" title="Macdonell, Vedic Mythology" /> }}
+- **Cherokee.** After birds and snakes have failed, the Water Spider carries a coal from an island in a bowl on her back.{{ <cite id="12" text="[12]" title="Mooney, Myths of the Cherokee" /> }}
 
-| Motif | Code | Principal attestations | Framework reading |
-|---|---|---|---|
-| **Man created from clay / earth** | A1241 | Hebrew (Genesis 2:7, Adam from the *adamah*); Qur'anic (23:12, man from clay); Sumerian (Enki and Ninhursag, man from clay); Egyptian (Khnum's potter's wheel); Greek (Prometheus moulding humans from clay); Chinese (Nüwa creating humans from yellow clay) | The biological synthesis of humanity from designed genetic material using available terrestrial substrates; the "clay" of the motif preserves in mythologised form the operational reality of laboratory synthesis using readily available planetary materials. The motif is attested in at least six separate cultural traditions; the catalogue registers that spread as context, not as evidence for the source material |
-| **Man created in image of the gods** | A1212 | Hebrew (Genesis 1:26–27, *b'tselem Elohim*); Sumerian (humans made in the gods' likeness); Quranic; various Polynesian | The biological design of humanity to be morphologically and physiologically continuous with the Elohim; the source material describes humans as a deliberately designed approximation of the Elohim themselves, which the motif preserves in its specific phrasing of "image" and "likeness" |
-| **Man created from blood / divine material** | A1263 | Babylonian (humans created from the blood of Kingu in the *Enuma Elish*); Norse (humans from Ymir's body); Egyptian (humans from Ra's tears) | The biological-material origin of humanity in materials taken from the creators themselves; the framework reads the "blood of the gods" motif as preserving the genetic-material content of the synthesis programme |
-| **Man created paired (male and female)** | A1275 | Hebrew (Genesis 1:27, 2:22); Sumerian; Greek (Hesiod's account of the first woman); various Native American twin-creation traditions | The deliberate creation of humanity as a sexually reproducing biological species rather than as an asexual or singly created form; the framework reads the paired-creation motif as preserving the reproductive-engineering content of the source material's account |
-| **Multiple creations of humanity (successive attempts)** | A1280 | Mayan (Popol Vuh's wooden men, then maize men); Aztec (the five suns each with their humanity); various Native American (early failed humanities) | The successive iterations of the Elohim's biological synthesis programme; the source material describes the design work as having proceeded through multiple attempts before producing the contemporary human form, with the multi-attempt motif preserving this engineering-iteration content |
-| **Man created with breath of the gods** | A1255 | Hebrew (Genesis 2:7, the *neshamah*); Quranic (15:29); Greek (the soul as divine breath) | The integration of complex consciousness into the biological substrate as a specific design step; the framework reads the breath-of-life motif as preserving the operational reality of the consciousness-integration phase of the human-synthesis programme rather than as a strictly biological claim |
+### The culture hero
 
-### Acquisition of culture (A1400–A1499)
+**A541** “Culture hero teaches arts and crafts”.
 
-| Motif | Code | Principal attestations | Framework reading |
-|---|---|---|---|
-| **Theft of fire from the gods** | A1415 | Greek (Prometheus stealing fire from Zeus); Polynesian (Maui stealing fire); Cherokee (Grandmother Spider bringing fire); Indian (Mātariśvan bringing fire from heaven); various Australian Aboriginal | The transmission of a specific technology — fire, by extension all the foundational technologies — from the Elohim to humanity, but with the *theft* framing preserving the partial-withholding pattern; the framework reads the cross-cultural attestation as memory of a specific moment when the technology was given partially or against opposition from a faction within the Elohim council |
-| **Gift of agriculture from the gods** | A1441 | Sumerian (Enki and Enkimdu); Egyptian (Osiris); Greek (Demeter and Triptolemus); Aztec (Quetzalcoatl bringing maize); Andean (Pachamama); Chinese (Shennong) | The post-Eden agricultural-transmission programme; the source material describes the gradual delivery of cultivation knowledge to humanity through specific Elohim-aligned culture heroes |
-| **Gift of writing / Origin of language** | A1481 | Sumerian (Nabu); Egyptian (Thoth); Greek (Hermes inventing writing); Mayan (Itzamna); Chinese (Cangjie) | The transmission of literacy and language as deliberate cultural-transmission acts by Elohim representatives; the framework reads the universal attribution of writing to specific divine figures as preserving the operational reality of the transmission |
-| **Gift of metalworking / Origin of the smith's art** | A1447 | Greek (Hephaestus); Norse (the dwarves); Hebrew (Tubal-Cain in Genesis 4:22); various African (the divine smith) | The transmission of metallurgy as a specific technology delivery; the framework reads the divine-smith motif as preserving memory of the period when metalworking knowledge was transmitted to humanity |
+- **Babylonia.** Oannes, who had the body of a fish, came out of the sea and taught “letters and sciences and arts of every kind”. The priest Berossus wrote this in Greek about 280 BCE ({% <libref book="berossus-woh" chapter={1} verse={12}> %}1:10–12{% </libref> %}).{{ <cite id="26" text="[26]" title="Berossus, Babyloniaca" /> }}
+- **Judaism.** In {% <wiki slug="book-of-enoch"> %}1 Enoch{% </wiki> %}, in a part of the third century BCE, the angel Azael teaches the making of weapons and ornaments. Here the teaching is a crime ({% <libref book="book-of-enoch-woh" chapter={8} verse={1}> %}8:1–2{% </libref> %}).{{ <cite id="book-of-enoch" text="[27]" title="1 Enoch" /> }}
 
-### Other major motifs (selected)
+### The trickster
 
-| Motif | Code (where applicable) | Principal attestations | Framework reading |
-|---|---|---|---|
-| **Serpent-slaying battle (chaoskampf)** | A1082, A531 | Greek (Zeus vs. Typhon, Apollo vs. Python); Norse (Thor vs. Jörmungandr); Canaanite (Baʿal vs. Yam, Baʿal vs. Lotan); Babylonian (Marduk vs. Tiamat); Egyptian (Ra vs. Apep); Vedic (Indra vs. Vritra); Aztec (Quetzalcoatl vs. Cipactli); Hittite (Tarhunt vs. Illuyanka); Chinese (Yu the Great vs. Xiangliu / Gong Gong); Japanese Buddhist (Benzaiten vs. Gozuryu); Vietnamese (Lac Long Quan vs. Ngu Tinh); Christian (Michael vs. the dragon of Revelation 12) | Victory over the rival faction in the cosmic-competition pattern, with the serpent-figure (Leviathan/Lotan in the Hebrew tradition; the broader chaos-monster across traditions) representing the Lucifer-led exiled faction in the framework's reading. The motif cluster is exceptionally widely attested |
-| **Tower or ladder reaching heaven** | A661, F50 | Hebrew (Babel in Genesis 11; Jacob's ladder in Genesis 28); Sumerian (the ziggurats); Mesoamerican (the stepped pyramids); Egyptian (the pyramids as ascent-architecture); Buddhist (Mount Sumeru); Indian (the *vimanas* of the Mahabharata) | The attempted human emulation of the Elohim's transport capability; the source material describes the post-Eden period as one of repeated human attempts to reach the Elohim's home and the related architectural cults as preserving memory of the attempts |
-| **World tree / Tree of life** | A652 | Norse (Yggdrasil); Vedic (Aśvattha); Hebrew (the Tree of Life in Eden, Genesis 2:9); Mayan (the *ceiba*); Mesopotamian (the cosmic *kishkanu*); Siberian (shamanic world-tree); Chinese (the *fusang*) | The framework's reading is complex; the world-tree motif may preserve either the genealogical structure of the Elohim-human relationship across generations or the specific Edenic content of the source material, with the trees of Eden corresponding to specific operational features of the project's biological-engineering phase |
-| **Garden / Paradise** | A661.0.1 | Hebrew (Eden); Mesopotamian (Dilmun); Greek (the Garden of the Hesperides); Iranian (Pairidaēza, etymological source of "paradise"); Chinese (the Peach Garden of Xiwangmu); Aztec (Tlalocan) | The specific operational site of the post-synthesis interaction between the Elohim and the first humans; the source material describes Eden as a specific location where the Elohim and the synthesised humans maintained direct contact during the early post-creation period |
-| **Fall from primal state** | A1330 | Hebrew (Genesis 3, the expulsion from Eden); Greek (Hesiod's decline-of-the-ages); Vedic (the four-yuga decline); Iranian (Yima's fall); various Native American (humans falling from a previous condition) | The transition from direct Elohim-human contact to indirect contact; the framework reads the fall motif as preserving the operational transition from the Eden-contact phase to the post-Eden phase of the project |
-| **Forbidden knowledge / Forbidden tree** | C621 | Hebrew (Tree of Knowledge of Good and Evil in Eden); Greek (Pandora's jar); Norse (Loki's involvement in introducing dangerous knowledge); various traditions | The deliberate withholding of specific knowledge from humanity by the Elohim, with the "forbidden" character of the knowledge corresponding to its inappropriateness to humanity's developmental stage; the source material reads the Eden tree as the genetic-engineering knowledge specifically, which the Elohim were withholding from humanity until the appropriate developmental phase |
-| **Mountain of the gods** | A151 | Greek (Olympus); Vedic (Mount Meru); Iranian (Mount Hara); Japanese (Mount Fuji as divine); Mesoamerican (the sacred mountains); Hebrew (Sinai, Zion) | Specific topographical locations the Elohim used as operational bases on Earth, with the mountain-of-the-gods motif preserving the localised-presence pattern of the Elohim's regional interactions with human populations |
-| **Sacred marriage / Hierogamy** | A164, T411 | Sumerian (the sacred marriage of Inanna and Dumuzi); Greek (Zeus and Hera, Zeus and Europa, etc.); Hebrew (the "sons of God" and the "daughters of men" in Genesis 6); various Polynesian | The historical pattern of Elohim-human reproductive contact described in the source material and preserved in the *nephilim* tradition of Genesis 6; the cross-cultural attestation of god-mortal sexual unions preserves this content |
-| **Dying and rising god** | A192 | Egyptian (Osiris); Mesopotamian (Dumuzi/Tammuz, Inanna's descent); Greek (Adonis, Persephone, Dionysus); Phrygian (Attis); Canaanite (Baʿal); Christian (Jesus); Indigenous American (various corn-and-resurrection figures) | The framework's reading varies by tradition; in some cases the motif may preserve specific biographical content about Elohim individuals (the framework reads Christian resurrection as preserving operational content about Jesus's relationship to the Elohim), while in agricultural-cycle contexts the motif may be more straightforwardly seasonal |
-| **Cosmic axis / Centre of the world** | A875 | Norse (Yggdrasil as world-axis); Vedic (Mount Meru); various sacred mountains and sacred trees; Hebrew (Zion as the cosmic centre) | The specific location-marking pattern by which the Elohim's principal operational sites were identified to subsequent traditions; the framework reads "centre of the world" as preserving the localised-presence content of the Elohim's regional operations |
-| **Star ancestors / Sky-people genealogy** | A700.1 | Native American (many traditions of star-people ancestry); Australian Aboriginal (Dreamtime sky-beings); Polynesian (genealogies tracing to celestial bodies); Mayan (descent from the Pleiades) | Direct preservation of the Elohim-genealogical-origin pattern in indigenous traditions that have retained the original content with less interpretive transformation than the major historical religions; the framework reads star-ancestor traditions as particularly preserved testimonies |
+**A177.1** “God as dupe or trickster”; **J1117** “Animal as trickster”.
 
-## Structural patterns the catalogue surfaces
+- **Greece.** The newborn Hermes plays the lyre at midday, “and in the evening he stole the cattle of far-shooting Apollo” (*Homeric Hymn* 4, probably of the sixth century BCE, lines 17–18).{{ <cite id="19" text="[19]" title="Hesiod, the Homeric Hymns and Homerica" /> }}
+- **Ghana.** Anansi, the spider, wins all stories from Nyankupon, the chief of the gods, by trapping bees, a boa and a tiger. W. H. Barker and Cecilia Sinclair collected the tale from students at Accra and published it in 1917.{{ <cite id="28" text="[28]" title="Barker and Sinclair, West African Folk-Tales" /> }}
+- **Cherokee.** The Rabbit throws hot coals into the air, shouts that it is raining fire, and steals the coat of the fleeing Otter.{{ <cite id="12" text="[12]" title="Mooney, Myths of the Cherokee" /> }}
 
-The catalogue's distribution of motifs surfaces several structural patterns that the framework's reading attends to.
+### Twins
 
-### Concentration in cosmogonic, anthropogonic, and intervention motifs
+**A116** “Twin gods”; **A515.1.1** “Twin culture heroes”.
 
-The framework-relevant motifs cluster heavily in three Motif-Index regions: cosmogony (A600–A899), the creation of humanity (A1200–A1299), and world calamities (A1000–A1099) — particularly the deluge. The concentration is not arbitrary. These are precisely the motif-regions in which the Elohim's specific operational content (planetary preparation, biological synthesis, periodic intervention) would naturally be encoded if it were preserved in mythologised form across human cultures. The catalogue's distribution is what the framework's reading would predict if the source material's account is approximately correct.
+- **India.** The twin Aśvins are named over 400 times in the *Rig Veda*.{{ <cite id="25" text="[25]" title="Macdonell, Vedic Mythology" /> }}
+- **Greece.** Castor and Polydeuces, sons of Zeus, rescue ships in storms (*Homeric Hymn* 33, date uncertain).{{ <cite id="19" text="[19]" title="Hesiod, the Homeric Hymns and Homerica" /> }}
+- **K'iche' Maya.** Hunahpu and Xbalanque defeat the lords of the underworld and rise into the sky, one as the sun and the other as the moon (*Popol Vuh*, p. 177).{{ <cite id="20" text="[20]" title="Popol Vuh, trans. Christenson" /> }}
 
-### Universal versus regional attestation
+## Catastrophes and ages
 
-Several motifs in the catalogue have genuinely universal cross-cultural attestation (the deluge, creation from clay, the sky-god, the chaoskampf, the world tree); others have substantial but regional attestation (the dying-and-rising god, more concentrated in the eastern Mediterranean; the cosmic egg, more concentrated in East Asia and the Indo-European world); others have limited attestation. Breadth of attestation is not an argument: counting motifs proves nothing, and the catalogue ranks none of them as evidence. It is the surface on which comparative tests of the framework's readings would run.
+### The flood
 
-### The serpent-and-chaoskampf cluster as exceptionally widespread
+**A1010** “Deluge. Inundation of whole world or section”; **A1021** “Deluge: escape in boat (ark)”; **A1021.2** “Bird scouts sent out from ark”.
 
-The serpent-slaying or chaos-monster-slaying motif (chaoskampf) is among the most widely attested mythological motifs known to comparative mythology, with strong instances in essentially every major Old World tradition and most New World traditions. The framework reads this exceptional distribution as preserving memory of the cosmic-competition pattern — the conflict between Elohim factions or between the Elohim and rival creator civilisations — at a level of cultural deep-structure that survived essentially every subsequent transformation of religious tradition. The detailed treatment lives in the [Cosmic Competition](../cosmic-competition/) and [Lucifer](../lucifer/) entries; the catalogue registers the universality of the motif, not its evidential weight.
+- **Babylonia.** Uta-napishti, the survivor in the Epic of Gilgamesh, sends out a dove, a swallow and a raven ({% <libref book="gilgamesh-woh"> %}XI 148–156{% </libref> %}).{{ <cite id="22" text="[22]" title="Epic of Gilgamesh, tablet XI" /> }}
+- **Israel.** Noah sends a raven and then a dove, which brings back an olive leaf ({% <libref book="genesis-woh" chapter={8} verse={7}> %}Genesis 8:6–12{% </libref> %}).{{ <cite id="genesis" text="[11]" title="Genesis" /> }}
+- **India.** In the *Shatapatha Brahmana*, dated no later than the sixth century BCE, a fish warns Manu and tows his ship to a mountain ({% <libref book="shatapatha-flood-woh" chapter={1} verse={5}> %}1.8.1{% </libref> %}).{{ <cite id="29" text="[29]" title="Shatapatha Brahmana 1.8.1" /> }}
 
-### The convergence with source-material content
+More versions are described under {% <wiki slug="great-flood"> %}Great Flood{% </wiki> %}.
 
-Across the catalogue's range, the framework's readings cluster around a small set of specific source-material claims: the Elohim's plural-creator structure, the planetary-preparation and biological-synthesis sequence, the post-creation cultural transmission, the deluge intervention, the cosmic-competition pattern with rival factions, the Elohim-human reproductive contact. These claims are the source material's principal historical content; the catalogue's framework readings show that the cross-cultural mythological record preserves substantially the same content distributed across many traditions. The framework reads this convergence as evidence that the source material is reporting historical content that the broader mythological record independently preserves — the convergence not requiring the alternative hypotheses of cultural diffusion alone or of coincidence.
+### The tower and the confusion of tongues
 
-## Open questions
+**C771.1** “Tabu: building too high a tower. (Tower of Babel.)”; **A1333** “Confusion of tongues”.
 
-The catalogue surfaces several open methodological and interpretive questions.
+- **Israel.** At {% <wiki slug="babel"> %}Babel{% </wiki> %} people build a tower “with its top in the skies”, and YHWH confuses their speech and scatters them ({% <libref book="genesis-woh"> %}Genesis 11:1–9{% </libref> %}).{{ <cite id="genesis" text="[11]" title="Genesis" /> }}
+- **Judaism.** In the {% <wiki slug="book-of-jubilees"> %}Book of Jubilees{% </wiki> %}, of the second century BCE, a great wind also overthrows the tower ({% <libref book="jubilees-woh" chapter={10} verse={26}> %}10:26{% </libref> %}).{{ <cite id="book-of-jubilees" text="[30]" title="Jubilees 10" /> }}
+- **Mexico.** Xelhua, one of seven survivors of the flood, builds the pyramid of Cholula toward the clouds, and the gods throw fire on it. The Dominican friar Pedro de los Ríos recorded the legend. The British anthropologist James George Frazer, who retold it in 1918, thought that most of the versions close to Genesis had been shaped by the Bible.{{ <cite id="31" text="[31]" title="Frazer, Folk-lore in the Old Testament" /> }}
 
-- **The boundary between authentic preservation and cultural diffusion.** Some cross-cultural motif distribution is plausibly explained by historical cultural contact — the Mesopotamian deluge tradition's influence on the Hebrew Bible's account being a clear case. The framework's reading attempts to identify motifs whose distribution exceeds what cultural-contact diffusion alone can explain, but the criteria are not always sharp. The relationship between authentic shared-historical-reference and ordinary cultural diffusion is an active interpretive area.
-- **The motifs not catalogued.** The Motif-Index contains tens of thousands of motifs; the catalogue above covers a small selection. Many motifs that have not been included may have framework-relevant content that the catalogue's current coverage does not capture. The catalogue is open to expansion.
-- **The unclassified motifs.** Several culturally significant motifs do not have clear Motif-Index codes (the lack of coding for certain modern New World traditions; the limited coverage of African and Pacific motifs in Thompson's original work; the post-Thompson ATU revisions). The corpus is to that extent constrained by the limitations of the underlying classification instrument.
-- **The interpretive specificity of the framework readings.** The framework readings in the catalogue are best-fit hypotheses about what each motif preserves. Alternative framework readings — within the broader corpus's interpretive space — are possible for many of the entries. The catalogue's adopted readings are the corpus's positions but they are not uniquely determined by the available evidence.
-- **The chronological-correlation question.** Some motifs in the catalogue correspond to specific phases of the Earth project as the framework reads it (the early *yamim* motifs corresponding to the planetary-preparation phase, the deluge corresponding to the specific post-Eden intervention, the culture-hero motifs corresponding to the cultural-transmission phase). The systematic correlation between motif-clusters and project phases is an active area of the broader interpretive work and is treated more fully in the precessional-age entries and the [Genesis](../genesis/) and [Timeline](../../timeline/) entries.
+### The golden age and the four ages
 
-## See also
+**A1101** “The four ages of the world”; **A1101.1** “Golden age. A former age of perfection”.
 
-- [Mytheme](../mytheme/)
-- [Religion](../religion/)
-- [List of prophets and religions](../list-of-prophets-and-religions/)
-- [Genesis](../genesis/)
-- [Elohim](../elohim/)
-- [Deluge](../great-flood/)
-- [Eden](../eden/)
-- [Tree of Life](../tree-of-life/)
-- [Tree of Knowledge](../tree-of-the-knowledge-of-good-and-evil/)
-- [Nephilim](../nephilim/)
-- [Cosmic Chain](../cosmic-chain/)
-- [Cosmic Competition](../cosmic-competition/)
-- [Lucifer](../lucifer/)
-- [Satan](../satan/)
-- [Leviathan](../leviathan/)
-- [Yahweh](../yahweh/)
-- [Jean Sendy](../jean-sendy/)
-- [Raël](../rael/)
+- **Greece.** Hesiod has five races of people: gold, silver, bronze, the heroes, and iron ({% <libref book="works-and-days-woh" chapter={1} verse={109}> %}*Works and Days* 109–201{% </libref> %}).{{ <cite id="theogony-and-works-and-days" text="[14]" title="Hesiod, Theogony and Works and Days" /> }}
+- **India.** In the *Laws of Manu*, usually dated between about 200 BCE and 300 CE, people of the first age “live four hundred years”, and each later age takes away a quarter (I 83).{{ <cite id="32" text="[32]" title="The Laws of Manu, trans. Bühler" /> }}
+- **Aztecs.** A Nahuatl text of 1558 counts four earlier suns, ended by jaguars, wind, a rain of fire, and water.{{ <cite id="33" text="[33]" title="Moreno de los Arcos, Los cinco soles cosmogónicos" /> }}
 
-## References
+The schemes are compared under {% <wiki slug="golden-age"> %}Golden Age{% </wiki> %} and {% <wiki slug="world-age"> %}World Age{% </wiki> %}.
 
-Vorilhon, Claude (Raël). *The Book Which Tells the Truth* (1974) and *Extraterrestrials Took Me to Their Planet* (1976), collected as *Message from the Designers* (Raëlian Foundation, current English edition).
+### The end of the world
 
-Sendy, Jean. *La Lune, clé de la Bible*. Julliard, 1968.
+**A1000** “World catastrophe”; **A1030** “World-fire”; **A1006** “Renewal of world after world calamity”.
 
-Sendy, Jean. *Ces dieux qui firent le ciel et la terre*. Robert Laffont, 1969. English: *Those Gods Who Made Heaven and Earth*. Berkley, 1972.
+- **Iceland.** The poem *Völuspá*, often placed in the tenth century CE, says: “The sun turns black, earth sinks in the sea”. Then the earth rises green from the waves (stanzas 57–59). Whether Christian ideas shaped the poem is debated.{{ <cite id="17" text="[17]" title="The Poetic Edda, trans. Bellows" /> }}
+- **Iran.** In the *Bundahishn*, a Zoroastrian work of about the ninth century CE, a river of molten metal covers the earth. To the righteous it feels like warm milk (chapter 30).{{ <cite id="34" text="[34]" title="Bundahishn, trans. West" /> }}
+- **Christianity.** Near the end of Revelation, of about 95 CE (disputed), John sees “a new heaven and a new earth” ({% <libref book="revelation" chapter={21} verse={1}> %}21:1{% </libref> %}).{{ <cite id="revelation" text="[35]" title="Revelation" /> }} See {% <wiki slug="apocalypse"> %}Apocalypse{% </wiki> %}.
 
-Thompson, Stith. *Motif-Index of Folk-Literature: A Classification of Narrative Elements in Folktales, Ballads, Myths, Fables, Mediaeval Romances, Exempla, Fabliaux, Jest-Books and Local Legends*. 6 vols. Revised and enlarged edition. Indiana University Press, 1955–1958.
+## Gods and their enemies
 
-Thompson, Stith. *The Folktale*. Dryden Press, 1946.
+### The council of the gods
 
-Uther, Hans-Jörg. *The Types of International Folktales: A Classification and Bibliography Based on the System of Antti Aarne and Stith Thompson*. 3 vols. Folklore Fellows Communications 284–286. Suomalainen Tiedeakatemia, 2004.
+**A167.1** “Council of the gods”.
 
-Aarne, Antti. *Verzeichnis der Märchentypen*. Helsinki: Suomalaisen Tiedeakatemian Toimituksia, 1910.
+- **Greece.** Zeus has Themis “call the gods to council” before the last battles at Troy (*Iliad* 20.4–6, eighth or seventh century BCE).{{ <cite id="36" text="[36]" title="The Iliad, trans. Lang, Leaf and Myers" /> }}
+- **Israel.** In Psalm 82, of disputed date, God stands in the divine assembly and “judgeth among the gods” ({% <libref book="psalms" chapter={82} verse={1}> %}82:1{% </libref> %}).{{ <cite id="psalms" text="[37]" title="Psalm 82" /> }}
 
-Lévi-Strauss, Claude. "The Structural Study of Myth." *Journal of American Folklore* 68, no. 270 (1955): 428–444.
+### War in heaven
 
-Lévi-Strauss, Claude. *Mythologiques*. 4 vols. Plon, 1964–1971. English: *Introduction to a Science of Mythology*. Harper & Row, 1969–1981.
+**A162** “Conflicts of the gods”; **A162.8** “Rebellion of lesser gods against chief”; **A106.2** “Revolt of evil angels against God”.
 
-Campbell, Joseph. *The Hero with a Thousand Faces*. Pantheon Books, 1949.
+- **Hittites.** In the *Song of Emergence*, on tablets of the fourteenth and thirteenth centuries BCE, Kumarbi seizes the sky god Anu by the feet and drags him down from heaven ({% <libref book="song-of-emergence-woh" chapter={1} verse={23}> %}I 18–24{% </libref> %}).{{ <cite id="38" text="[38]" title="Song of Emergence, tablet I" /> }}
+- **Greece.** The Titans and the gods of Olympus fight “for ten full years” ({% <libref book="theogony-woh" chapter={1} verse={636}> %}*Theogony* 629–638{% </libref> %}).{{ <cite id="theogony-and-works-and-days" text="[14]" title="Hesiod, Theogony and Works and Days" /> }}
+- **Christianity.** Michael and his angels fight the dragon, who is thrown down to the earth ({% <libref book="revelation" chapter={12} verse={7}> %}Revelation 12:7–9{% </libref> %}).{{ <cite id="revelation" text="[35]" title="Revelation" /> }}
 
-Campbell, Joseph. *The Masks of God*. 4 vols. Viking, 1959–1968.
+The stories are treated under {% <wiki slug="theomachy"> %}Theomachy{% </wiki> %}.
 
-Eliade, Mircea. *Myth and Reality*. Harper & Row, 1963.
+### The dragon fight
 
-Eliade, Mircea. *A History of Religious Ideas*. 3 vols. University of Chicago Press, 1978–1985.
+**B11.11** “Fight with dragon”; **A1111** “Impounded water”.
 
-Eliade, Mircea, ed. *The Encyclopedia of Religion*. 16 vols. Macmillan, 1987.
+Tale type 300 builds a whole folktale on this motif.
 
-Dumézil, Georges. *Mythe et Épopée*. 3 vols. Gallimard, 1968–1973.
+- **India.** Indra frees the waters held by the serpent Vṛtra: “He slew the serpent, drilled through to the waters” (*Rig Veda* 1.32.1, late second millennium BCE).{{ <cite id="39" text="[39]" title="Watkins, How to Kill a Dragon" /> }}
+- **Hittites.** The serpent of the Illuyanka myth, copied in the second millennium BCE, first defeats the Storm-god. It is then lured to a feast, bound by a mortal, and killed ({% <libref book="illuyanka-woh" chapter={1} verse={9}> %}first version{% </libref> %}).{{ <cite id="40" text="[40]" title="Illuyanka" /> }}
+- **Israel.** God “will slay the dragon that is in the sea”, Leviathan ({% <libref book="isaiah-woh" chapter={27} verse={1}> %}Isaiah 27:1{% </libref> %}, date disputed).{{ <cite id="isaiah" text="[41]" title="Isaiah 27:1" /> }}
 
-Doniger, Wendy. *The Implied Spider: Politics and Theology in Myth*. Columbia University Press, 1998.
+More are described under {% <wiki slug="dragons"> %}Dragons{% </wiki> %}.
 
-Lincoln, Bruce. *Priests, Warriors, and Cattle: A Study in the Ecology of Religions*. University of California Press, 1981.
+### Dying and returning gods
 
-Witzel, E. J. Michael. *The Origins of the World's Mythologies*. Oxford University Press, 2012.
+**A192.1** “Death of the gods”; **A193** “Resurrection of gods”.
 
-Frazer, James George. *The Golden Bough: A Study in Magic and Religion*. 3rd ed., 12 vols. Macmillan, 1906–1915.
+This class is disputed.
+Frazer joined Osiris, Tammuz, Adonis and Attis in one pattern of gods who die and return with the crops.
+The American historian of religions Jonathan Z. Smith answered in 1987 that there is “no unambiguous instance” of such a god.{{ <cite id="42" text="[42]" title="Smith, Dying and Rising Gods" /> }}
+The Swedish biblical scholar Tryggve Mettinger argued in 2001 that some gods of the ancient Near East did die and return.{{ <cite id="43" text="[43]" title="Frankfurter, review of Mettinger" /> }}
+Thompson's entry A193 cites one example, from China.{{ <cite id="1" text="[1]" title="Thompson, Motif-Index" /> }}
 
-Watkins, Calvert. *How to Kill a Dragon: Aspects of Indo-European Poetics*. Oxford University Press, 1995. [The foundational comparative study of the chaoskampf motif in Indo-European traditions.]
+- **Egypt.** Osiris is murdered and his body is put together again, but he stays in the underworld as lord of the dead. The Pyramid Texts of the third millennium BCE already know the myth; Plutarch tells it in full in the early second century CE.{{ <cite id="42" text="[42]" title="Smith, Dying and Rising Gods" /> }}
+- **Hittites.** Telipinu does not die. He leaves in anger, and “Human beings and gods perish from hunger” until he comes back ({% <libref book="telipinu-woh" chapter={1}> %}first version{% </libref> %}, tablet of the second millennium BCE).{{ <cite id="44" text="[44]" title="Telipinu" /> }}
 
-Cohen, Norman J. "The Deluge Tradition: A Study in Cross-Cultural Mythology." *History of Religions* 17 (1977): 27–63.
+## Between the worlds
 
-Berezkin, Yuri E. "The Cosmic Hunt: Variants of a Siberian–North American Myth." *Folklore: Electronic Journal of Folklore* 31 (2005): 79–100.
+### Descent to the underworld
 
-Stith Thompson, "Motif-Index of Folk-Literature." Online version, Indiana University. <https://sites.ualberta.ca/~urban/Projects/English/Motif_Index.htm>
+**F81** “Descent to lower world of dead (Hell, Hades)”; **F81.1** “Orpheus”; **F85** “Ishtar unveiled”.
 
-Aarne-Thompson-Uther Index. <https://www.mftd.org/index.php?action=atu>
+- **Sumer.** In a poem known from tablets of the early second millennium BCE, the goddess Inanna passes seven gates, gives up a garment or jewel at each, and is turned into a corpse. The god Enki has her revived.{{ <cite id="45" text="[45]" title="Kramer, History Begins at Sumer" /> }}
+- **Greece.** Orpheus may lead his dead wife Eurydice out of Hades if he does not turn round, and he turns (Apollodorus, *Library* 1.3.2, second century CE).{{ <cite id="46" text="[46]" title="Apollodorus, Library 1.3.2" /> }}
 
-"Motif (folkloristics)." *Wikipedia*. <https://en.wikipedia.org/wiki/Motif_(folkloristics)>
+### The world tree
 
-"Aarne-Thompson-Uther Index." *Wikipedia*. <https://en.wikipedia.org/wiki/Aarne-Thompson-Uther_Index>
+**A652** “World-tree. Tree extending from lowest to highest world”; **A878** “Earth-tree. Tree of life or fate”.
 
-"Comparative mythology." *Wikipedia*. <https://en.wikipedia.org/wiki/Comparative_mythology>
+- **Iceland.** An eagle sits above the ash Yggdrasil, the serpent Nithhogg gnaws below, and a squirrel carries words between them (*Grímnismál* 32–35).{{ <cite id="17" text="[17]" title="The Poetic Edda, trans. Bellows" /> }}
+- **Israel.** Nebuchadnezzar dreams of a tree whose “top reached to heaven” ({% <libref book="daniel-woh" chapter={4} verse={11}> %}Daniel 4:10–12{% </libref> %}, in a book completed about 164 BCE).{{ <cite id="daniel" text="[47]" title="Daniel 4" /> }}
 
-"Chaoskampf." *Wikipedia*. <https://en.wikipedia.org/wiki/Chaoskampf>
+See also {% <wiki slug="tree-of-life"> %}Tree of Life{% </wiki> %}.
 
-"Flood myth." *Wikipedia*. <https://en.wikipedia.org/wiki/Flood_myth>
+### Ascent to heaven
 
-"Creation myth." *Wikipedia*. <https://en.wikipedia.org/wiki/Creation_myth>
+**F11** “Journey to heaven (upper-world paradise)”; **F52** “Ladder to upper world”; **F62.1** “Birds carry person to upper world”.
+
+- **Babylonia.** Etana rises on an eagle and sees the sea shrink to the size of a cattle-pen. When he can no longer make out the land, he says: “My friend, I will not go up to heaven” ({% <libref book="etana-woh" chapter={4} verse={40}> %}*Etana*, Nineveh version{% </libref> %}, seventh century BCE).{{ <cite id="48" text="[48]" title="Etana" /> }}
+- **Israel.** Jacob dreams of a stairway to heaven ({% <libref book="genesis-woh" chapter={28} verse={12}> %}Genesis 28:12{% </libref> %}), and {% <wiki slug="elijah"> %}Elijah{% </wiki> %} goes up in a whirlwind ({% <libref book="2-kings-woh" chapter={2} verse={11}> %}2 Kings 2:11{% </libref> %}).{{ <cite id="genesis" text="[11]" title="Genesis" /> }}{{ <cite id="2-kings" text="[49]" title="2 Kings 2:11" /> }}
+- **Judaism.** Winds lift {% <wiki slug="enoch"> %}Enoch{% </wiki> %} into heaven ({% <libref book="book-of-enoch-woh" chapter={14} verse={8}> %}1 Enoch 14:8{% </libref> %}).{{ <cite id="book-of-enoch" text="[27]" title="1 Enoch" /> }}
+
+### Unions of gods and mortals
+
+**T111.1** “Marriage of a mortal and a god”; **F531.6.1.1** “Sons of God and Daughters of men”.
+
+- **Israel.** The “sons of the Elohim” take human wives, whose children are “men of name” ({% <libref book="genesis-woh" chapter={6} verse={4}> %}Genesis 6:1–4{% </libref> %}).{{ <cite id="genesis" text="[11]" title="Genesis" /> }} See {% <wiki slug="nephilim"> %}Nephilim{% </wiki> %}.
+- **Judaism.** In 1 Enoch the fathers are angels and the children giants ({% <libref book="book-of-enoch-woh" chapter={7} verse={1}> %}6:1–7:2{% </libref> %}).{{ <cite id="book-of-enoch" text="[27]" title="1 Enoch" /> }}
+- **Greece.** Leda bears Castor and Polydeuces to Zeus (*Homeric Hymn* 33).{{ <cite id="19" text="[19]" title="Hesiod, the Homeric Hymns and Homerica" /> }}
+
+### The exposed child
+
+**S331** “Exposure of child in boat (floating chest)”; **L111.2.1** “Future hero found in boat (basket, bushes)”.
+
+- **Mesopotamia.** Sargon of Akkad, king in the third millennium BCE, says in a legend known mainly from tablets of the seventh century BCE that his mother set him in a basket of rushes on the river.{{ <cite id="50" text="[50]" title="King, Chronicles Concerning Early Babylonian Kings" /> }}
+- **Israel.** {% <wiki slug="moses"> %}Moses{% </wiki> %} is laid in a basket among the reeds and found by Pharaoh's daughter ({% <libref book="exodus" chapter={2} verse={3}> %}Exodus 2:3–10{% </libref> %}).{{ <cite id="exodus" text="[51]" title="Exodus 2" /> }}
+- **Rome.** Romulus and Remus drift ashore in a trough and are suckled by a she-wolf (Livy 1.4, late first century BCE).{{ <cite id="52" text="[52]" title="Livy, The History of Rome 1.4" /> }}
+- **Persia.** Cyrus is to be left on a mountain, but a herdsman raises him (Herodotus 1.108–113, fifth century BCE).{{ <cite id="53" text="[53]" title="Herodotus, Histories 1" /> }}
+
+## Why myths resemble each other
+
+Scholars use three main explanations, which are described more fully under {% <wiki slug="comparative-mythology"> %}Comparative Mythology{% </wiki> %}.
+
+- **Common descent.** Related peoples inherit a story with their language. The American linguist Calvert Watkins found the phrase “he slew the serpent” built on the same inherited verb in Indian, Iranian, Hittite and Greek texts, and traced it to their common parent language.{{ <cite id="39" text="[39]" title="Watkins, How to Kill a Dragon" /> }}
+- **Contact.** Stories travel. The British classicist M. L. West held that much of Greek myth came from the Near East, and wrote in 1966 that “Greek literature is a Near Eastern literature”.{{ <cite id="54" text="[54]" title="Powell, review of West" /> }}
+- **Independent invention.** People in similar conditions make similar stories. The Scottish writer Andrew Lang wrote in 1884: “Similar conditions of mind produce similar practices, apart from identity of race, or borrowing of ideas and manners.”{{ <cite id="55" text="[55]" title="Lang, Custom and Myth" /> }}
+
+Thompson warned in 1946 that the same simple motif “may arise independently in different places, or it may be carried from place to place”.{{ <cite id="2" text="[2]" title="Thompson, The Folktale" /> }}
+A shared number in the Index therefore leaves the question of origin open.
+
+## Limits of the indexes
+
+Coverage is uneven.
+Thompson used 639 works, 58 of them on Africa; Berezkin uses 7,456, with 469 on Africa.
+In the judgment of Berezkin and three colleagues, the Index gives Eurasia and North America too much weight against Africa and Oceania.{{ <cite id="6" text="[6]" title="Thuillard and others, A Large-Scale Study of World Myths" /> }}
+Uther writes that in the past European tradition “unjustly dominated” the tale-type catalog as well.{{ <cite id="5" text="[5]" title="Uther, The Types of International Folktales" /> }}
+
+Some material was left out on purpose.
+Thompson omitted jests “whose only point is obscenity”.{{ <cite id="1" text="[1]" title="Thompson, Motif-Index" /> }}
+
+The units are disputed too.
+The American folklorist Alan Dundes objected in 1997 that motifs and tale types overlap, and that most animal tales are at once a single type and a single motif.
+He also discussed the charge that both concepts are Eurocentric.{{ <cite id="56" text="[56]" title="Arčon and others, on Dundes 1997" /> }}
+
+## In Wheel of Heaven
+
+Wheel of Heaven reads several of these themes as memories of the same events.
+The Raëlian books tell of the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}, a human civilization from another world that created life on Earth.
+The first Message says that testimonies to them “are found in practically all the religions” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={51}> %}*The Book Which Tells the Truth* 5:51{% </libref> %}, 1974).
+
+The book itself explains several of the themes in their biblical form.
+The makers of humankind are scientists who made people in their own image (2:25–27).
+The gods who marry mortals are creators living in exile on Earth (2:51).
+The Flood is the decision of their home planet (2:55–58), and the tower is a rocket (2:72).{{ <cite id="the-book-which-tells-the-truth" text="[57]" title="The Book Which Tells the Truth, chapter 2" /> }}
+
+Wheel of Heaven extends this to the parallels in other mythologies, and reads the wars of the gods as a memory of the quarrel among the Elohim over humankind.
+That extension is the site's inference.
+{% <claim type="speculative" id="woh-claim-0056"> %}Thompson's Index serves it as the neutral list on which such comparisons are to be tested{% </claim> %}.
