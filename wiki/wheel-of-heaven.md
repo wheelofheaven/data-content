@@ -1,429 +1,206 @@
 +++
 title = "Wheel of Heaven"
 slug = "wheel-of-heaven"
-description = "Wheel of Heaven is a curated comparative knowledge project — both the name of an interpretive framework and the corpus that articulates it — centered on revelation, cosmic chronology, ancient memory, sacred history, and modern reinterpretation. The project's working hypothesis: terrestrial life was produced by the deliberate scientific work of a specific advanced civilization, called in the Hebrew Bible the *Elohim*, who arrived on Earth approximately 22,000 years ago and conducted across the subsequent precessional ages a project of planetary preparation, life synthesis, and the eventual creation of humanity in their own image. The framework draws principally on Raëlian source material (Claude Vorilhon's 1973-1975 contact accounts), Jean Sendy's pre-Raëlian work (the broader 'Tradition' framework), the precessional-mythological reconstruction articulated in Giorgio de Santillana and Hertha von Dechend's *Hamlet's Mill* (1969), and a wide cross-cultural body of religious-mythological-iconographic-archaeological-textual evidence read as preserved cultural memory of the project. The name 'Wheel of Heaven' carries a dual meaning: principally, the precessional cycle (~25,920 years) through which the vernal equinox rotates against the zodiacal background, organizing the corpus's twelve-age narrative; secondarily, the wheel-within-a-wheel imagery preserved in Ezekiel's vision (אוֹפַן בְּתוֹךְ הָאוֹפָן, *ofan betokh ha-ofan*), which the framework reads as describing an Elohim craft in pre-scientific vocabulary. The corpus is not a final synthesis but one stage in an ongoing collective project of integration, with the broader work expected to continue across the coming decades through the corpus's own development and through parallel work by other authors and traditions."
+description = "The wheel of heaven is the image of the sky, the sun or the year as a turning wheel, found in Vedic, Jewish, Greek and Persian texts, and the name of a website."
 template = "wiki-page.html"
 toc = true
 
 [extra]
 featured_order = 4
 category = "Meta"
-editorial_pass = "2026-07"
-claim_type = "framework"
+entry_type = "concept"
+claim_type = "direct"
 core_claim_ids = ["woh-claim-0003"]
 core_versions = { woh-claim-0003 = "0.2.0" }
-entry_type = "concept"
-alternative_names = ["the Wheel of Heaven framework", "the Wheel of Heaven corpus", "the Wheel of Heaven project", "the Wheel of Heaven thesis", "the framework (corpus-internal short form)", "the corpus (when referring to the written body of project content)"]
+editorial_pass = "2026-12"
+summary = "The wheel of heaven is an image in which the sky, the sun or the year is pictured as a turning wheel. It occurs in the Rig Veda, the Babylonian Talmud, Greek and Roman writing and Persian poetry, with different meanings in each. It is also the name of a website that takes the cycle of precession as its scheme of world ages."
+alternative_names = ["Wheel of the sky", "Galgal (Hebrew)", "Charkh (Persian)"]
 see_also = [
-    { title = "The Tradition", path = "wiki/the-tradition", description = "The wider stream of comparative readings the project sits within." },
-    { title = "Biglino Method", path = "wiki/biglino-method", description = "A literalist Hebrew-reading approach the project draws on." },
-    { title = "Comparative Mythology", path = "wiki/comparative-mythology", description = "The scholarly discipline the project applies to canon-internal reading." },
-    { title = "Mytheme", path = "wiki/mytheme", description = "The unit of comparative analysis the project uses to track motifs across traditions." },
-    { title = "Sendy's Conditions of Coherence", path = "wiki/sendys-conditions-of-coherence", description = "The interpretive constraints the project tries to satisfy when reading sacred texts." },
+    { title = "Zodiac", path = "/wiki/zodiac/", description = "The circle of twelve signs along the yearly path of the sun." },
+    { title = "Precession", path = "/wiki/precession/", description = "The slow motion that carries the celestial pole around a circle." },
+    { title = "Great Year", path = "/wiki/great-year/", description = "The long cycles of Plato and of later astronomers." },
+    { title = "World Age", path = "/wiki/world-age/", description = "The division of time into successive ages." },
+    { title = "Mazzaroth", path = "/wiki/mazzaroth/", description = "The Hebrew words for constellations and signs." },
+    { title = "Ezekiel", path = "/wiki/ezekiel/", description = "The prophet of the vision of the wheels." },
+    { title = "Hamlet's Mill", path = "/wiki/hamlets-mill/", description = "The book of 1969 on the sky as a turning mill." },
+    { title = "Samsara", path = "/wiki/samsara/", description = "The round of rebirth, pictured in Buddhism as a wheel." },
 ]
-timeline = ["multi-age"]
-
-footnotes = [
-    { content = "The ~25,920-year figure for the Great Year is a framework-internal rounding: twelve precessional ages of exactly 2,160 years each. The contemporary astronomical value for the period of axial precession, computed from IAU 2006 precession-nutation models, is approximately 25,772 years — itself a slowly-varying figure rather than a strict constant, since the precession rate is affected by long-term changes in Earth's orbital geometry and in the lunisolar torque. The corpus's preference for 25,920 reflects the framework's organising convenience (twelve equal ages) rather than a claim that the cycle is literally 25,920 years; the difference is approximately 0.6%." },
-    { content = "The wheel-within-a-wheel imagery of Ezekiel 1:15–16 has a long Jewish and Christian interpretive history that does not require the spacecraft reading. The principal Jewish tradition reads the *ofanim* as one of the orders of heavenly beings in the *merkavah* (chariot-throne) tradition, with the *Hekhalot* literature and later Maimonidean and Kabbalistic engagement developing the imagery as a vision of the structure of divine reality. Mainstream biblical scholarship — Greenberg's Anchor Bible commentary, Block's NICOT volume — reads the passage as visionary-prophetic rhetoric rather than literal description. The corpus's reading takes the description's mechanical specificity (the wheels' interlocked motion, the rims full of eyes, the non-rotating travel) as evidence of observation rather than rhetoric, without claiming the standard interpretive traditions are wrong about the visionary genre." },
-    { content = "The approximate-forty prophets figure is a source-internal claim drawn from Vorilhon's transcripts and is not derived from external head-counts of the religious traditions. Different traditions count prophets differently — Islamic tradition speaks of twenty-five named prophets in the Qur'an against a broader corpus of 124,000 sent across human history; the Hebrew Bible names eighteen figures explicitly designated *navi* across the canonical books; the Bahá'í tradition counts nine Manifestations as central. The figure is a head-count of the table, not an enumeration of sent intermediaries: \"the forty men and women present at this meal are all beings representative of the religions created following our contacts on the Earth\" (ETTMTTP-2:64). It is not a number convertible to or derivable from any single tradition's prophetic register." },
-    { content = "Whether Akhenaten's Aten cult constituted genuine monotheism, henotheism, or a politically-motivated monolatry remains contested among Egyptologists. Cyril Aldred (1988) reads the Atenist reform as authentically monotheistic in its mature phase. Donald Redford (1984) emphasises the political-economic dimensions — the strike against the Amun priesthood at Karnak — over the theological. Erik Hornung (1999) treats the reform as a *henotheism* in which other gods were not denied but rendered functionally inert beneath the universal sun-disc. The corpus does not commit to the Atenist-monotheism question in either direction; the proposed wheel-of-heaven-vehicle connection is registered as one tradition reads it while the principal Egyptological literature is acknowledged as not containing direct textual attestation of the specific terminology." },
-    { content = "The corpus's framework operates orthogonally to the Documentary Hypothesis's specific source reconstructions (J / E / D / P, and the various subsequent refinements through Van Seters, Rendtorff, Schmid, and the broader post-Wellhausen tradition). Whether the Pentateuch was assembled from four discrete documentary sources, from supplementary layers around a Yahwist or Priestly core, or through fragment-redactional processes is a question internal to source-critical methodology; the framework's reading attends to what the surviving text preserves about its referents rather than to the compositional history that produced the surviving text. The two questions are independent: a text could be compositionally complex in any of the ways the source-critical tradition has proposed and still preserve the kind of historical-referential content the framework reads it as preserving." },
+references = [
+    { title = "Semantics of Ancient Hebrew Database, s.v. galgal, wheel, well-wheel", author = "Bas ter Haar Romeny and Raymond de Hoop", date = "2026", locator = "sections 1, 4 and 6", url = "https://sahd-online.com/words/galgal/", note = "Read directly." },
+    { title = "Rig Veda 1.164, verses 11 and 48", url = "/library/rig-veda-selections-woh/", note = "Wheel of Heaven translation, with the note to verse 11." },
+    { title = "The Rigveda: The Earliest Religious Poetry of India", author = "Stephanie W. Jamison and Joel P. Brereton", date = "2014", locator = "introduction and translation of I.164, pp. 349–356", note = "Read in an extract posted to the Indology mailing list." },
+    { title = "Translation of the Sûrya-Siddhânta, a Text-Book of Hindu Astronomy, Journal of the American Oriental Society 6", author = "Ebenezer Burgess", date = "1860", locator = "XII 73; III 9–12, pp. 243–248; on the date, commentary to VIII 9, p. 356", url = "https://www.swaveda.com/texts/surya-siddhanta/12/", note = "Verse read in the online text, with the Sanskrit; commentary read in the text of a scan of the 1860 volume." },
+    { id = "ezekiel", locator = "Ezekiel 1:15–22; 10:13", note = "Wheel of Heaven translation." },
+    { id = "psalms", locator = "Psalm 77:18 (Hebrew 77:19)", note = "American Standard Version, compared with the King James Version of 1611." },
+    { id = "1-enoch-the-book-of-the-watchers", locator = "1 Enoch 18:4", note = "Wheel of Heaven translation." },
+    { title = "Babylonian Talmud, tractate Pesachim, Soncino translation", locator = "94b, with the translator's notes", url = "https://www.halakhah.com/pdf/moed/Pesachim.pdf", note = "Read directly." },
+    { title = "Pesachim 94: The Orbit of the Sun around the Earth, Talmudology", author = "Jeremy Brown", date = "2021", url = "https://talmudology.com/jeremybrownmdgmailcom/category/Pesachim+94", note = "Read directly. Isadore Twersky is cited through it." },
+    { title = "Babylonian Talmud, tractate Baba Bathra, Soncino translation", locator = "74a", url = "https://halakhah.com/bababathra/bababathra_74.html", note = "Read directly. The Aramaic text was read at Talmudology." },
+    { title = "The Guide for the Perplexed, translated by M. Friedländer", author = "Moses Maimonides", date = "c. 1190", locator = "III 4", url = "https://www.gutenberg.org/ebooks/73584", note = "Read directly. The Targum of Ezekiel is cited through it." },
+    { title = "Anaximander, Internet Encyclopedia of Philosophy", author = "Dirk L. Couprie", url = "https://iep.utm.edu/anaximander/", note = "Read directly." },
+    { title = "Zodiac, Encyclopaedia Britannica, 11th edition", author = "Agnes Mary Clerke", date = "1911", url = "https://penelope.uchicago.edu/Thayer/E/Gazetteer/Topics/astronomy/_Texts/secondary/Britannica_1911*/zodiac.html", note = "Read directly. Used for the Greek term." },
+    { title = "On the Nature of Things, translated by William Ellery Leonard", author = "Lucretius", date = "1st century BCE", locator = "Book V, on the motion of the stars", url = "https://www.gutenberg.org/ebooks/785", note = "Read directly." },
+    { title = "Charkh in Iranian music, Toyo ongaku kenkyu 70", author = "Masato Tani", date = "2005", locator = "pp. 19–33", url = "https://www.jstage.jst.go.jp/article/toyoongakukenkyu1936/2005/70/2005_70_19/_article/-char/en", note = "Known from its published abstract." },
+    { title = "The Quatrains of Omar Khayyam", author = "E. H. Whinfield", date = "1883", locator = "nos. 310, 367 and 390", url = "https://en.wikisource.org/wiki/Quatrains_of_Omar_Khayyam_(tr._Whinfield,_1883)/Quatrains_301-400", note = "Read directly at Wikisource." },
+    { title = "Umar Khayyam, Stanford Encyclopedia of Philosophy", author = "Mehdi Aminrazavi and Glen Van Brummelen", locator = "sections 1 and 3", url = "https://plato.stanford.edu/entries/umar-khayyam/", note = "Read directly. Used for his dates and for the question of authenticity." },
+    { title = "Paradise Lost", author = "John Milton", date = "1667", locator = "Book VIII, in the numbering of the second edition (1674)", url = "https://www.gutenberg.org/ebooks/26", note = "Read directly." },
+    { title = "Chuang-tzŭ: The Inner Chapters", author = "A. C. Graham", date = "1981", locator = "chapters 2 and 27", url = "https://terebess.hu/english/Chuang-Tzu-Graham.pdf", note = "Read directly in the scan of the 2001 reprint." },
+    { title = "Milankovitch (Orbital) Cycles and Their Role in Earth's Climate", author = "NASA", url = "https://science.nasa.gov/science-research/earth-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/", note = "Read directly. Used for the length of the precession cycle." },
+    { id = "hamlets-mill", locator = "p. 2", note = "The subtitle of 1969 is An Essay on Myth and the Frame of Time. Read in an online transcription of the 1977 paperback." },
+    { title = "On the possible discovery of precessional effects in ancient astronomy", author = "Giulio Magli", date = "2004", url = "https://arxiv.org/abs/physics/0407108", note = "Read directly. An unrefereed preprint, sympathetic to early discovery." },
+    { title = "About, Wheel of Heaven", url = "/about/", note = "The website's description of itself." },
+    { id = "the-book-which-tells-the-truth", locator = "2:10; 3:158–165; 5:4", note = "The dictated Messages, quoted from the library edition." },
+    { title = "Dead Sea Scrolls, Anchor Bible Dictionary, vol. 2", author = "John J. Collins", date = "1992", locator = "pp. 85–101, on the Damascus Document and the history of the community", url = "https://cojs.org/the_dead_sea_scrolls-_john_j-_collins-_anchor_bible_dictionary_-ed-_david_noel_freedman-_doubleday-_ny-_1992-_vol-2-_p-85-101/", note = "Read in an online transcription. Used for the date of the Damascus Document." },
+    { title = "“The Heavens Proclaim the Glory of God...”: A Study in Rabbinic Cosmology, B.D.D. 20", author = "Moshe Simon-Shoshan", date = "2008", locator = "pp. 84–85", url = "https://asif.co.il/wp-content/uploads/2024/01/E-067-096.pdf", note = "Read directly. Gad Sarfatti is cited through it." },
+    { title = "The Republic, translated by Benjamin Jowett", author = "Plato", date = "4th century BCE", locator = "Book X, 616–617", url = "https://www.gutenberg.org/ebooks/1497", note = "Read directly." },
 ]
-
-[[extra.references]]
-id = "the-book-which-tells-the-truth"
-note = "Vorilhon's 1974 foundational Raelian text — the principal source for the framework's specific content; first contact at Clermont-Ferrand on 13 December 1973."
-
-[[extra.references]]
-id = "extraterrestrials-took-me-to-their-planet"
-note = "Vorilhon's 1976 second Raelian work — record of the October 1975 Perigord visit and Yahweh's exposition of the home world."
-
-[[extra.references]]
-id = "lets-welcome-the-extraterrestrials"
-note = "Vorilhon's 1979 third Raelian work — the embassy project and the human role in the Aquarian transition."
-
-[[extra.references]]
-id = "intelligent-design-message-from-the-designers"
-note = "The collected Raelian source compilation; cited as the principal articulation of the alliance-creator claim that organises the corpus's working hypothesis."
-
-[[extra.references]]
-id = "those-gods-who-made-heaven-and-earth"
-note = "Sendy's 1969 pre-Raelian philological reading of Elohim as a physical civilization — an early articulation of the Tradition framework."
-
-[[extra.references]]
-id = "the-coming-of-the-gods"
-note = "Sendy's *L'Ere du Verseau* (1970) — the Aquarian-age framing within the Tradition framework, foundational to the corpus's precessional-zodiacal reading of the Hebrew Bible."
-
-[[extra.references]]
-id = "hamlets-mill"
-note = "Santillana and von Dechend's 1969 foundational scholarly anchor for the corpus's precessional-mythological reading."
-
-[[extra.references]]
-id = "ezekiel"
-note = "Hebrew Bible book providing the wheel-within-a-wheel imagery (Ezekiel 1:15-16) that anchors the secondary semantic dimension of the project name."
-
-[[extra.references]]
-id = "genesis"
-note = "Hebrew Bible book whose creation narrative the corpus reads as compressed cultural memory of the alliance's genetic-engineering project."
-
-[[extra.references]]
-id = "the-12th-planet"
-note = "Sitchin's 1976 foundational work in the Anunnaki / Nibiru framework — engaged as an adjacent alternative-history reading with shared direction but distinct source-material warrant."
-
-[[extra.references]]
-id = "escaping-from-eden"
-note = "Wallis's 2020 strict-translational comparative reading of the Hebrew Bible's Elohim — engaged as an adjacent framework registering shared direction."
-
-[[extra.references]]
-id = "the-naked-bible"
-note = "Biglino and Cattaneo's 2022 strict-literal Hebrew translation work — methodological background to Wallis's broader strict-translational engagement."
-
-[[extra.references]]
-id = "prolegomena-zur-geschichte-israels"
-note = "Wellhausen's 1878 foundational articulation of the Documentary Hypothesis — anchor for the corpus's engagement with mainstream Hebrew Bible source-critical scholarship."
-
-[[extra.references]]
-id = "who-wrote-the-bible"
-note = "Friedman's 1987 accessible restatement of the Documentary Hypothesis — corpus reference point for contemporary critical scholarship."
-
-[[extra.references]]
-id = "the-zohar-pritzker"
-note = "Matt's Pritzker Edition translation of the Zohar (2003-2017) — standard scholarly access point for the corpus's Kabbalah engagement."
 
 [extra.infobox]
 rows = [
-    ["type", "Curated comparative knowledge project; interpretive framework for the integrated reading of revelation, cosmic chronology, ancient memory, sacred history, and modern reinterpretation"],
-    ["project_url", "https://www.wheelofheaven.world"],
-    ["project_status", "Active; ongoing development across multiple workstreams (wiki, library, blog, narrated introduction)"],
-    ["working_hypothesis", "Terrestrial life was produced by the deliberate scientific work of a specific advanced civilization, called in the Hebrew Bible the Elohim, who arrived on Earth approximately 22,000 years ago and conducted across twelve precessional ages a project of planetary preparation, life synthesis, and the eventual creation of humanity in their own image"],
-    ["principal_source_families", "Raëlian canonical texts (Claude Vorilhon, 1974 onward); Jean Sendy's pre-Raëlian Tradition framework (1963 onward); the precessional-mythological reconstruction of *Hamlet's Mill* (Santillana and von Dechend, 1969); the Hebrew Bible read with framework-specific hermeneutic; cross-cultural religious-mythological-archaeological evidence"],
-    ["principal_temporal_framework", "The precessional cycle (~25,920-year Great Year) divided into twelve precessional ages of approximately 2,160 years each; the corpus period extends from the Capricorn-age opening at -21,810 to the present Aquarian age (opened in 1946)"],
-    ["name_meaning_principal", "The precessional cycle as the 'wheel of heaven' that turns through the twelve zodiacal constellations across the Great Year; the principal organizing temporal-cosmological framework of the corpus"],
-    ["name_meaning_secondary", "The wheel-within-a-wheel imagery of Ezekiel's vision (Ezekiel 1:16, אוֹפַן בְּתוֹךְ הָאוֹפָן, *ofan betokh ha-ofan*) and broader Hebrew Bible spacecraft-imagery preserved in pre-scientific vocabulary"],
-    ["distinguished_from", "The Raëlian Movement (the corpus draws on Raëlian source material but is not affiliated with the institutional Raëlian Movement and does not require Raëlian commitments of its readers); Sendy's pre-Raëlian Tradition framework (the corpus extends Sendy's work substantially while retaining its principal interpretive moves); the broader 'ancient aliens' popular-television tradition (the corpus holds to a scholarly register and source-material discipline it lacks); mainstream comparative-religion scholarship (the corpus engages mainstream scholarship in earnest but works from distinctive interpretive commitments)"],
-    ["governance_documents", "Project Charter; Editorial Style Guide; Chronology Rules; Nomenclature; Source Methodology; Chapter Index; Master Timeline"],
-    ["status_in_framework", "Foundational meta-concept; the entry that articulates what the broader project IS, what it draws on, what it claims, and how it operates"],
+    ["type", "Image of the turning sky, the sun or the year"],
+    ["main_sources", "*Rig Veda* 1.164; Babylonian Talmud, Pesachim 94b and Bava Batra 74a; Persian poetry"],
+    ["hebrew_and_aramaic", "*galgal*, wheel; *galgela di-reqia*, wheel of the firmament"],
+    ["sanskrit", "*cakra*, wheel; *bhacakra*, circle of the stars"],
+    ["persian", "*charkh*, wheel, firmament, fate"],
+    ["compared_with", "Wheels of Ezekiel 1 and 10; zodiac; circle of precession"],
+    ["also_the_name_of", "A website, www.wheelofheaven.world"],
 ]
 +++
 
-{{ <diagram name="wheel-of-heaven" hero={true} alt="A twelve-spoke wheel of the precessional ages, each read as a phase of the Elohim project — Leo (humans made), Cancer (Eden), Gemini (the Flood), Taurus (Babel), Aries (the prophets), Pisces (the gospels), and Aquarius, the current age." caption="The **Wheel of Heaven** proper: the twelve ~2,160-year precessional ages, each read as a phase of the Elohim project. Ages advance clockwise; the equinox now stands at the Pisces → Aquarius cusp." /> }}
-
-**Wheel of Heaven** names two things that belong together but should not be
-confused. The first is a celestial image: the slow turning of the whole sky
-produced by the [precession of the equinoxes](../precession/) — the roughly
-25,920-year cycle across which the spring-equinox point drifts backward through
-the twelve constellations of the zodiac at about one constellation every 2,160
-years. That is the wheel of heaven in the literal sense: the heavens wheeling
-overhead, dividing deep time into the twelve [World Ages](../world-age/). The
-second is the name of this project, which takes that image as its central
-metaphor and its organizing spine.
-
-Holding the two apart matters. The wheel itself is ordinary astronomy — a real,
-measurable motion of Earth's axis, recognized since Hipparchus. The project is
-an interpretive framework, and the corpus of writing that states it: a
-comparative reading of revelation, cosmic chronology, ancient memory, and sacred
-history, built around a single working hypothesis about who first set that wheel
-turning as a calendar. This entry takes the celestial wheel first, then the
-framework that borrows its name, then how both stand against mainstream
-scholarship.
-
-## The turning heavens
-
-Precession is the third of Earth's principal motions, after the daily rotation
-that makes the day and the yearly orbit that makes the year. Earth's axis is
-tilted about 23.4° from the plane of its orbit and is not fixed in space:
-gravitational torque from the Sun and Moon on the planet's equatorial bulge
-makes the axis sweep a slow cone, like a spinning top that has begun to wobble,
-once every roughly 25,772 years on the modern measurement. {% <claim type="framework" id="woh-claim-0003"> %}The framework rounds
-this to 25,920 years, which divides cleanly into twelve ages of 2,160 years
-each.{% </claim> %}{{ <footnote id="1" /> }} As the axis wheels around, the point where the Sun
-stands at the spring equinox slides westward through the zodiac at about one
-degree every seventy-two years, and the constellation rising behind that equinox
-Sun — the signature of the epoch — changes roughly every 2,160 years. One
-visible token of the turning is the pole star itself: the axis pointed near
-Thuban in Draco around 2,800 BCE, points near Polaris today, and will point near
-Vega around 13,700 CE before the wheel carries it back again. The full astronomy
-is set out in the [Precession](../precession/), [Great Year](../great-year/),
-and [Zodiac](../zodiac/) entries.
-
-The picture of the heavens as a turning wheel, or a great mill grinding, is old
-and widely scattered. Giorgio de Santillana and Hertha von Dechend's *Hamlet's
-Mill* (1969){{ <cite id="hamlets-mill" text="[1]" title="de Santillana & von Dechend, *Hamlet's Mill: An Essay on Myth and the Frame of Time* (1969) — the precession-in-myth thesis" /> }}
-assembled a wide body of cross-cultural myth — the Norse and Finnish cosmic
-mills (the *Grotti*, the Finnish *Sampo*), the world-tree and world-pillar that
-"break" at cosmic turning points, the recurring sequences of declining ages —
-and argued that these preserve, in symbolic form, a memory of precession
-measured in deep antiquity. The thesis is contested (see below), but it gives
-the framework its governing figure: the sky as a mill or wheel whose slow
-grinding marks out the ages.
-
-The project's name carries a second, textual echo as well. In Ezekiel's vision
-the prophet describes "a wheel in the middle of a wheel" — אוֹפַן בְּתוֹךְ
-הָאוֹפָן, *ofan betokh ha-ofan* ({% <libref book="ezekiel-woh" chapter={1} verse={16}> %}Ezekiel 1:15–16{% </libref> %}).{{ <cite id="ezekiel" text="[2]" title="Ezekiel 1:15–16 — the wheel-within-a-wheel vision" /> }}
-That phrase has a long interpretive history in Jewish and Christian tradition,
-most of it reading the *ofanim* as an order of heavenly beings rather than as
-machinery.{{ <footnote id="2" /> }} The framework reads the passage more literally,
-as one of several biblical descriptions of an Elohim craft rendered in the only
-vocabulary its witness had. This echo is deliberately secondary: the primary
-wheel of heaven is the precessional cycle, not the wheels of the *merkavah*.
-
-## The Wheel of Heaven reading
-
-On the framework's reading — and here a canon claim can be stated plainly — the
-wheel of heaven is not a mystical inheritance but an instrument. The zodiac is
-the calendar the [Elohim](../elohim/), the advanced human civilization the
-Hebrew Bible names with that plural word, devised to keep their bearings across
-a project that ran for tens of thousands of years, and the precessional ages are
-its slow hand. The Elohim arrived on Earth roughly 22,000 years ago and, across
-the twelve ages of a single [Great Year](../great-year/), surveyed and prepared
-the planet, synthesized life, and at last created humanity in their own
-image.{{ <cite id="the-book-which-tells-the-truth" text="[3]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — the foundational contact account" /> }}
-Each age carried a phase of the work: the human synthesis in the
-[Age of Leo](../../timeline/age-of-leo/), [Eden](../eden/) in Cancer, the
-[Great Flood](../great-flood/) in Gemini, Babel and the patriarchs in Taurus,
-the Hebrew prophets in Aries, the Christian era in Pisces, and the present
-recovery in the [Age of Aquarius](../../timeline/age-of-aquarius/).{{ <cite id="genesis" text="[4]" title="Genesis — read by the corpus as compressed memory of the Elohim project" /> }}
-
-{{ <diagram name="world-ages-timeline" alt="A horizontal timeline of the twelve contiguous precessional ages from the Age of Capricorn (~21,810 BCE, project opening) to the Age of Aquarius (from 1946 CE, the current age), with key events marked under Leo, Cancer, Gemini, Taurus, Aries, and Pisces." caption="The precessional-age framework as a timeline: twelve contiguous ~2,160-year ages carrying the corpus's narrative from the project's opening in the Age of Capricorn to the current Age of Aquarius." /> }}
-
-Because the wheel turns far too slowly to be caught within one lifetime, the
-framework holds that early cultures did not discover precession on their own but
-were taught it. The teachers were the exiled creators who had sided with their
-own creation and stayed on Earth — the [Lucifer](../lucifer/) faction, the party
-of the Eden [Serpent](../serpent/) — and not the home-world
-[Council of the Eternals](../council-of-the-eternals/), nor
-[Satan](../satan/)'s faction, which had argued for humanity's abolition and had
-no reason to instruct it. The astronomical knowledge was then set into sacred
-iconography — the bull of the Age of Taurus, the ram of Aries, the fish of
-Pisces — so that each age left a signature its cultures could carry forward long
-after its meaning was lost. The corpus formalizes this as the
-[Doubled Signature](../doubled-signature/): each age marked by both its own
-constellation and its zodiacal opposite, the redundancy that lets the
-astronomical content survive transmission.{{ <cite id="intelligent-design-message-from-the-designers" text="[5]" title="Vorilhon (Raël), *Intelligent Design: Message from the Designers* — the collected canon" /> }}
-
-That the whole Elohim project fits inside roughly one Great Year — some 25,000
-years from the human synthesis to the present transition — is, on this reading,
-deliberate rather than coincidental: the wheel of heaven was chosen as the
-master clock of the work. The present moment sits at the Pisces–Aquarius cusp,
-which the corpus dates to 1946 CE,
-the turn it reads as the age of recovery, when the memory the wheel
-preserved becomes legible again. This is a framework claim, explicit in the
-corpus and its Raëlian sources but not one that mainstream scholarship makes.
-
-## The project
-
-The Wheel of Heaven project is the framework stated at length — an interpretive
-position and the growing corpus that argues it — published at
-**www.wheelofheaven.world** through a wiki of several hundred entries, a library
-of source texts, a narrated introduction, and a running blog. Its working
-hypothesis is the one sketched above: that terrestrial life was the deliberate
-scientific work of the Elohim, and that the world's religious and mythological
-record preserves a decipherable memory of that work. The hypothesis is advanced
-as exactly that — a working hypothesis, a basis for inquiry rather than a
-settled result — and the corpus keeps four kinds of statement visibly apart:
-what a source directly says, comparison across traditions, the framework's own
-synthesis, and questions left open.
-
-The reading rests on a few source families. The Raëlian canon — Claude
-Vorilhon's contact accounts, beginning with *The Book Which Tells the Truth*
-(1974) and collected as *Message from the Designers* — supplies the specific
-content of the hypothesis. Jean Sendy's pre-Raëlian books, above all *Ces dieux
-qui firent le ciel et la terre* (1969){{ <cite id="those-gods-who-made-heaven-and-earth" text="[6]" title="Sendy, *Ces dieux qui firent le ciel et la terre* (1969) — Elohim as a physical civilization" /> }}
-and *L'ère du Verseau* (1970),{{ <cite id="the-coming-of-the-gods" text="[7]" title="Sendy, *L'Ère du Verseau* (1970) — the Aquarian-age framing and the precessional reading of the Bible" /> }}
-give the earlier reading of the Elohim as a physical civilization and of the
-Hebrew Bible through a precessional-zodiacal lens. *Hamlet's Mill* anchors the
-precessional-mythology reading. And a wide body of primary religious,
-mythological, and archaeological material — Mesopotamian, Egyptian, Greek,
-Vedic, Mesoamerican, and beyond — supplies the comparative evidence the
-framework reads as preserved cultural memory.
-
-The project also defines itself by what it is not. It draws on Raëlian material
-but is not the [Raëlian Movement](../raelism/) and asks no Raëlian commitment of
-its readers. It extends Sendy's "Tradition" rather than simply restating it. It
-shares its subject with popular "ancient aliens" media but not its method,
-holding to a scholarly register, cited sources, and explicit epistemic labels
-where that tradition tends toward spectacle. And it reads mainstream
-comparative-religion and biblical scholarship in earnest, parting from it on
-interpretation rather than on the textual and historical facts it establishes.
-
-## Comparative and critical perspectives
-
-The framework's strongest claims stand on contested ground, and the corpus keeps
-the disagreement in view.
-
-The astronomy itself is not in dispute. Precession is real, its rate is well
-measured, and Hipparchus of Nicaea identified it around 129 BCE by comparing his
-star positions against older ones — the mainstream date the framework accepts.
-What the framework adds, and what mainstream scholarship does not grant, is that
-precession was known and tracked well before Hipparchus. Its evidence for that
-is *Hamlet's Mill*, whose reception has been mixed: influential in the
-archaeoastronomy that grew up in the 1970s and 1980s, but treated skeptically by
-most classicists and historians of astronomy, who object that its cross-cultural
-parallels are too loose to demand a precessional reading and that the case for a
-Neolithic discovery is unproven. The corpus adopts the thesis as interpretive
-infrastructure — honestly, as an inferred reading rather than an established
-fact — and attributes the pre-Hipparchean knowledge to teaching by the Elohim.
-
-Several neighboring frameworks share the direction while differing on warrant.
-{% <wiki slug="zecharia-sitchin"> %}Zecharia Sitchin{% </wiki> %}'s *The 12th Planet* (1976){{ <cite id="the-12th-planet" text="[8]" title="Sitchin, *The 12th Planet* (1976) — the Anunnaki / Nibiru reading" /> }}
-reads the Mesopotamian Anunnaki as extraterrestrial engineers of humanity; the
-Wheel of Heaven framework works principally from Hebrew Bible sources and
-differs from Sitchin on interpretation more than on the basic identification.
-Paul Anthony Wallis's *Escaping from Eden* (2020){{ <cite id="escaping-from-eden" text="[9]" title="Wallis, *Escaping from Eden* (2020) — a strict-translational reading of the Elohim" /> }}
-and Mauro Biglino's strict-literal Hebrew work reach a similar reading of the
-Elohim from a translational rather than a Raëlian starting point. Against all of
-these stands ordinary source criticism — the Documentary Hypothesis and its
-successors — which the framework does not contest: whether the Pentateuch was
-assembled from several documentary sources is a separate question from what the
-surviving text remembers, and both can be true at once.{{ <footnote id="5" /> }}
+The **wheel of heaven** is an image in which the sky, the sun or the year is pictured as a turning wheel.
+It occurs in Vedic hymns, rabbinic literature, Greek and Roman writing and Persian poetry.
+It rests on a common sight: the stars circle the celestial pole every night, and the sun comes back to the same stars after a year.
+
+These wheels do not all stand for the same thing.
+In the *Rig Veda*, from the late second millennium BCE, the wheel is the sun or the year.
+In the Babylonian Talmud, completed about the sixth century CE, it is the celestial sphere, and the sages disagree on whether it moves.
+In Persian verse the wheel of the sky also means fate.
+The wheels in the vision of the prophet {% <wiki slug="ezekiel"> %}Ezekiel{% </wiki> %} stand on the ground in the biblical text; some later interpreters took them for the heavens.
+
+The slow motion called {% <wiki slug="precession"> %}precession{% </wiki> %} also traces a circle in the sky, over nearly 26,000 years.
+None of the ancient and medieval passages quoted below speaks of it.
+Wheel of Heaven is also the name of this website, which takes it from that cycle.
+
+## Name and terms
+
+No single ancient expression stands behind the English phrase.
+The words translated “wheel” in this connection come from several languages:
+
+| Term | Language | First meaning | Use for the sky |
+|---|---|---|---|
+| *cakra* | Sanskrit | wheel | the sun, the year; *bhacakra*, the circle of the stars |
+| *galgal* | Hebrew, Aramaic | wheel, rolling thing | orbit of the sun, celestial sphere |
+| *kyklos* | Greek | circle, wheel | the circle of the zodiac |
+| *charkh* | Persian | wheel | firmament, fate |
+
+In the Hebrew Bible *galgal* is usually the wheel of a cart or chariot.
+It can also be a pulley over a well and, in two passages, probably a dead thistle rolling in the wind.
+The senses “celestial sphere and sphere of the Zodiac” and “wheel or rotation of fortune” belong to later Hebrew.
+An early step toward them is the *Damascus Document*, a rule book of the Qumran movement from the second or first century BCE,{{ <cite id="25" text="[25]" title="Collins, Dead Sea Scrolls, Anchor Bible Dictionary" /> }} where *galgal ha-shemesh* (10:15) is the disc or orbit of the sun.{{ <cite id="1" text="[1]" title="Semantics of Ancient Hebrew Database, s.v. galgal" /> }}
+
+## Vedic and later India
 
-Two proposed anchors for the name deserve a caution. The connection sometimes
-drawn between "wheel of heaven" and Akhenaten's Aten cult has no direct warrant
-in the Amarna record and is not one the corpus treats as
-established.{{ <footnote id="4" /> }} And the "forty or so" at the table on the planet of the Eternals
-(ETTMTTP-2:64) is a figure internal to the Raëlian source, not one derived from
-any single tradition's own reckoning.{{ <footnote id="3" /> }}
-
-## See also
-
-- [World Age](../world-age/)
-- [Precession](../precession/)
-- [Great Year](../great-year/)
-- [Zodiac](../zodiac/)
-- [Doubled Signature](../doubled-signature/)
-- [Hamlet's Mill](../hamlets-mill/)
-- [Archaeoastronomy](../archaeoastronomy/)
-- [Cosmic Chain](../cosmic-chain/)
-- [Elohim](../elohim/)
-- [Yahweh](../yahweh/)
-- [Lucifer](../lucifer/)
-- [Satan](../satan/)
-- [Serpent](../serpent/)
-- [Hebrew Bible](../hebrew-bible/)
-- [Genesis](../genesis/)
-- [Kabbalah](../kabbalah/)
-- [Raël](../rael/)
-- [Jean Sendy](../jean-sendy/)
-- [Raëlism](../raelism/)
-- [Embassy](../embassy/)
-- [Mauro Biglino](../mauro-biglino/)
-- [Paul Anthony Wallis](../paul-wallis/)
-
-## References
-
-### Project governance documents
-
-Wheel of Heaven Project. *Project Charter*. Internal governance document.
-
-Wheel of Heaven Project. *Editorial Style Guide*. Internal governance document.
-
-Wheel of Heaven Project. *Chronology Rules*. Internal governance document.
-
-Wheel of Heaven Project. *Nomenclature*. Internal governance document.
-
-Wheel of Heaven Project. *Source Methodology*. Internal governance document.
-
-Wheel of Heaven Project. *Chapter Index*. Internal governance document.
-
-Wheel of Heaven Project. *Master Timeline*. Internal governance document.
-
-### Principal Raëlian sources
-
-Vorilhon, Claude (Raël). *The Book Which Tells the Truth* (1974); collected in *Message from the Designers*. The principal source for the framework's specific content.
-
-Vorilhon, Claude (Raël). *Extra-Terrestrials Took Me to Their Planet* (1975); collected in *Message from the Designers*.
-
-Vorilhon, Claude (Raël). *Let's Welcome the Extra-Terrestrials* (1979); collected in *Message from the Designers*.
-
-Vorilhon, Claude (Raël). *Message from the Designers*. Tagman Press, 2005. The collected source compilation.
-
-Vorilhon, Claude (Raël). *{% <wiki slug="geniocracy"> %}Geniocracy{% </wiki> %}*. Various editions.
-
-Vorilhon, Claude (Raël). *Sensual Meditation*. Various editions.
-
-### Sendy's principal works
-
-Sendy, Jean. *Les cahiers de cours de Moïse*. Julliard, 1963.
-
-Sendy, Jean. *La Lune, clé de la Bible*. Julliard, 1968.
-
-Sendy, Jean. *Ces dieux qui firent le ciel et la terre*. Robert Laffont, 1969.
-
-Sendy, Jean. *L'ère du Verseau*. Robert Laffont, 1970.
-
-Sendy, Jean. *Les dieux nous sont nés*. Grasset, 1966.
-
-### Hamlet's Mill tradition
-
-de Santillana, Giorgio, and Hertha von Dechend. *Hamlet's Mill: An Essay on Myth and the Frame of Time*. Gambit, 1969.
-
-Cruttenden, Walter. *Lost Star of Myth and Time*. St. Lynn's Press, 2005.
-
-Sellers, Jane B. *The Death of Gods in Ancient Egypt*. Penguin, 1992.
-
-Aveni, Anthony F. *Skywatchers of Ancient Mexico*. University of Texas Press, 1980.
-
-Krupp, Edwin C. *Echoes of the Ancient Skies*. Harper & Row, 1983.
-
-### Hebrew Bible scholarship
-
-Wellhausen, Julius. *Prolegomena to the History of Israel*. Trans. J. Sutherland Black and Allan Menzies. Adam & Charles Black, 1885 [originally 1878].
-
-Friedman, Richard Elliott. *Who Wrote the Bible?* Harper & Row, 1987.
-
-Friedman, Richard Elliott. *The Bible with Sources Revealed*. HarperOne, 2003.
-
-von Rad, Gerhard. *Genesis: A Commentary*. Westminster, revised ed., 1972 [originally 1949].
-
-Westermann, Claus. *Genesis 1-11: A Commentary*. Augsburg / Fortress, 1984.
-
-Brueggemann, Walter. *Theology of the Old Testament*. Augsburg Fortress, 1997.
-
-Alter, Robert. *The Hebrew Bible: A Translation with Commentary*. 3 vols. W. W. Norton, 2018.
-
-Dever, William G. *What Did the Biblical Writers Know and When Did They Know It?* Eerdmans, 2001.
-
-Finkelstein, Israel, and Neil Asher Silberman. *The Bible Unearthed*. Free Press, 2001.
-
-Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. Augsburg Fortress, 3rd ed., 2012 [originally 1992].
-
-### Kabbalah scholarship
-
-Scholem, Gershom. *Major Trends in Jewish Mysticism*. Schocken, 1941.
-
-Idel, Moshe. *Kabbalah: New Perspectives*. Yale University Press, 1988.
-
-Wolfson, Elliot R. *Through a Speculum That Shines*. Princeton University Press, 1994.
-
-Matt, Daniel C., trans. *The Zohar: Pritzker Edition*. 12 vols. Stanford University Press, 2003-2017.
-
-### Alternative-history scholarship
-
-Sitchin, Zecharia. *The 12th Planet*. Stein and Day, 1976.
-
-Hancock, Graham. *Magicians of the Gods*. St. Martin's Press, 2015.
-
-Bauval, Robert, and Adrian Gilbert. *The Orion Mystery*. Crown, 1994.
-
-West, John Anthony. *Serpent in the Sky*. Julian Press, 1979.
-
-Wallis, Paul Anthony. *Escaping from Eden*. 6th Books, 2020.
-
-Wallis, Paul Anthony. *The Eden Conspiracy*. 6th Books, 2024.
-
-Biglino, Mauro, and Giorgio Cattaneo. *The Naked Bible*. Uno, 2022.
-
-### Egyptological sources (Akhenaten question)
-
-Aldred, Cyril. *Akhenaten: King of Egypt*. Thames & Hudson, 1988.
-
-Redford, Donald B. *Akhenaten: The Heretic King*. Princeton University Press, 1984.
-
-Hornung, Erik. *Akhenaten and the Religion of Light*. Cornell University Press, 1999.
-
-### Web resources
-
-Wheel of Heaven Project. <https://www.wheelofheaven.world>. The principal project web platform.
-
-Wheel of Heaven GitHub. <https://github.com/wheelofheaven/>. The principal technical infrastructure repository.
+Hymn 1.164 of the *Rig Veda* is a long chain of riddles.
+One of them reads: “The twelve-spoked wheel of order — for it does not wear out with age — rolls round and round the sky. Here, O Agni, the sons in pairs have taken their stand, seven hundred and twenty” ({% <libref book="rig-veda-selections-woh" chapter={1} verse={11}> %}1.164.11{% </libref> %}).
+Another asks about “twelve fellies, one wheel, three naves”, in which three hundred and sixty are fixed “like pegs” ({% <libref book="rig-veda-selections-woh" chapter={1} verse={48}> %}1.164.48{% </libref> %}).
+The usual solution is the year: twelve months, and 360 days with their nights.{{ <cite id="2" text="[2]" title="Rig Veda 1.164.11, note" /> }}
+The Vedic scholars Stephanie Jamison and Joel Brereton, who published a complete English translation in 2014, take the wheel of both verses as the sun, which brings the days and nights, and the five-spoked wheel of verse 13 as the year.{{ <cite id="3" text="[3]" title="Jamison and Brereton, The Rigveda, I.164" /> }}
+In verse 11 the wheel goes round the sky and is distinct from it.
+
+Later Sanskrit astronomy calls the starry sky itself a wheel.
+The *Surya Siddhanta*, a textbook of the first millennium CE, says that the *bhacakra*, the “circle of asterisms, bound at the two poles”, is driven by winds and “revolves eternally”, and that the orbits of the planets are attached to it.{{ <cite id="4" text="[4]" title="Burgess, Translation of the Sûrya-Siddhânta, XII 73; on the date, p. 356" /> }}
+Another passage, which its translator suspected to be a later insertion, describes precession: the circle of the asterisms shifts slowly east and west against the equinox, by up to 27 degrees.{{ <cite id="4" text="[4]" title="Surya Siddhanta III 9–12, with Burgess's commentary" /> }}
+
+## Ezekiel and early Jewish texts
+
+In the vision dated to the fifth year of the exile (593 BCE), four winged creatures appear, and beside each of them “one wheel on the land” ({% <libref book="ezekiel-woh" chapter={1} verse={15}> %}Ezekiel 1:15{% </libref> %}).
+The wheels look “as if a wheel were within a wheel”, and their rims are “full of eyes round about” ({% <libref book="ezekiel-woh" chapter={1} verse={16}> %}1:16–18{% </libref> %}).
+The Hebrew word is *ofan*.
+In a second vision the prophet hears another name: “As for the wheels — they were called *galgal* in my hearing” ({% <libref book="ezekiel-woh" chapter={10} verse={13}> %}10:13{% </libref> %}).{{ <cite id="ezekiel" text="[5]" title="Ezekiel 1:15–22; 10:13" /> }}
+
+Neither chapter says that the wheels are the sky.
+They stand on the land and rise with the creatures, while the “dome” (*raqiaʿ*, the word used for the sky in Genesis 1) is a separate thing, spread above the creatures' heads ({% <libref book="ezekiel-woh" chapter={1} verse={22}> %}1:22{% </libref> %}).
+*Galgal* also occurs in Psalm 77:18, where the voice of God's thunder is heard in it.
+The King James Version of 1611 has “in the heaven”, the American Standard Version “in the whirlwind” ({% <libref book="psalms" chapter={77} verse={18}> %}Psalm 77:18{% </libref> %}).{{ <cite id="psalms" text="[6]" title="Psalm 77:18" /> }}
+The Hebrew database prefers the whirlwind, or the roll of the thunder itself.{{ <cite id="1" text="[1]" title="Semantics of Ancient Hebrew Database, s.v. galgal" /> }}
+
+A wheel in the sky does appear in {% <wiki slug="book-of-enoch"> %}1 Enoch{% </wiki> %}, in a section usually dated to the third century BCE.
+Enoch sees winds “turning and beckoning the wheel of the sun and all the stars” ({% <libref book="book-of-enoch-woh" chapter={18} verse={4}> %}1 Enoch 18:4{% </libref> %}).{{ <cite id="1-enoch-the-book-of-the-watchers" text="[7]" title="1 Enoch 18:4" /> }}
+
+## Rabbinic and medieval Judaism
+
+The best-known text is a short tradition in the Babylonian Talmud (Pesachim 94b):{{ <cite id="8" text="[8]" title="Babylonian Talmud, Pesachim 94b" /> }}
+
+> The Sages of Israel maintain: The Galgal is stationary [fixed], while the mazzaloth revolve; while the Sages of the nations of the world maintain: The Galgal revolves and the mazzaloth are stationary.
+
+The *mazzalot* are the constellations (see {% <wiki slug="mazzaroth"> %}Mazzaroth{% </wiki> %}).
+“Rabbi”, Judah ha-Nasi, who lived around 200 CE, objects to the foreign view: the Wain is never found in the south, nor Scorpio in the north.
+Rav Aha bar Jacob answers that the sphere might turn like the pivot of a millstone or a door socket.
+In a second dispute, on where the sun goes at night, Rabbi finds the view of the nations preferable: it passes below the earth.
+The Soncino translators take *galgal* as “probably the celestial sphere” and call the view of the Jewish sages “difficult to explain”.{{ <cite id="8" text="[8]" title="Babylonian Talmud, Pesachim 94b, with notes" /> }}
+Moshe Simon-Shoshan, in a study of rabbinic cosmology (2008), follows Gad Sarfatti in taking the sages of the nations for Greek cosmologists, who set the stars in a turning sphere.{{ <cite id="26" text="[26]" title="Simon-Shoshan 2008, pp. 84–85" /> }}
+
+Jeremy Brown, a physician who writes on science in the Talmud, explains it by a solid and immovable sky, while the constellations move on their own.
+He rejects a reading that makes the *galgal* the sun and finds Copernicus in the passage.
+The historian Isadore Twersky wrote that the text “has a long history of interpretation, reflecting various moods: embarrassment, perplexity, satisfaction”.{{ <cite id="9" text="[9]" title="Brown, Pesachim 94, Talmudology" /> }}
+
+Another passage has the phrase itself.
+In a series of tall tales, the traveler Rabbah bar bar Hana is led to the place where heaven and earth touch.
+He sets his basket in a window of heaven, prays, and finds it gone.
+His guide tells him: “It is the heavenly wheel revolving. Wait here until tomorrow and you will find it” (Bava Batra 74a).
+The Aramaic is *galgela di-reqia*, “wheel of the firmament”.{{ <cite id="10" text="[10]" title="Babylonian Talmud, Bava Batra 74a" /> }}
+
+Such usage shaped the reading of Ezekiel.
+The philosopher Moses Maimonides reports, about 1190, that the Aramaic translation of the Prophets took Ezekiel's wheels as the heavens because of the word *galgal*.
+He prefers another explanation, but leaves the choice to the reader.
+The word, he says, first meant “anything rolling”; the heavens were called by it “on account of their spherical form”, and the prophet “did not mean to say that the Ofannim are the same as the heavens”.{{ <cite id="11" text="[11]" title="Maimonides, Guide for the Perplexed III 4" /> }}
+
+## Greece and Rome
+
+Anaximander of Miletus (c. 610–546 BCE), known through later reports, explained the sun, moon and stars as wheels like those of a chariot.
+Their rims are hollow and filled with fire, which shines out through openings.{{ <cite id="12" text="[12]" title="Couprie, Anaximander" /> }}
+In the tenth book of Plato's *Republic* (4th century BCE) the heavens turn as eight nested whorls on “the spindle of Necessity”: the outermost carries the fixed stars, and the seven inside it move slowly the other way.{{ <cite id="27" text="[27]" title="Plato, Republic 616–617, trans. Jowett" /> }}
+The Greek name of the {% <wiki slug="zodiac"> %}zodiac{% </wiki> %}, *zōidiakos kyklos*, contains the ordinary word for a circle or wheel.{{ <cite id="13" text="[13]" title="Clerke, Zodiac, 1911" /> }}
+The Roman poet Lucretius, in the first century BCE, left the cause of the motion open.
+Among other possibilities, air might whirl the sphere of heaven as “the rivers turn the wheels and water-scoops”, or the heavens might “remain at rest” while the constellations move.{{ <cite id="14" text="[14]" title="Lucretius, On the Nature of Things V" /> }}
+The Talmud's two parties divide over the same alternatives.
+
+## Persian poetry and English usage
+
+Persian *charkh* means a wheel, and secondarily “firmament and fate”.{{ <cite id="15" text="[15]" title="Tani, Charkh in Iranian music, abstract" /> }}
+Quatrains under the name of Omar Khayyam (born about 1048, died in the 1120s) complain of this wheel; which of them are his is disputed.{{ <cite id="17" text="[17]" title="Aminrazavi and Van Brummelen, Umar Khayyam" /> }}
+E. H. Whinfield's translation of 1883 has the English phrase: “This wheel of heaven, which makes us all afraid, / I liken to a lamp's revolving shade”.
+Elsewhere he writes of “heaven's treacherous wheel”.{{ <cite id="16" text="[16]" title="Whinfield, Quatrains of Omar Khayyam, nos. 310 and 367" /> }}
+English poetry knew the image earlier: in Milton's *Paradise Lost* (1667) the outermost sphere, supposed to carry the heavens round each day, is “the wheel / Of day and night”.{{ <cite id="18" text="[18]" title="Milton, Paradise Lost VIII" /> }}
+
+## China
+
+A similar phrase in the Chinese *Zhuangzi* has another sense.
+In A. C. Graham's translation the sage “stays at the point of rest on the potter's wheel of Heaven”.
+The chapter, which Graham assigns to Zhuangzi himself in the late fourth century BCE, is about seeing both sides of a dispute.
+Heaven here is the natural order, and the wheel is an image of balance; the visible sky is not the subject.{{ <cite id="19" text="[19]" title="Graham, Chuang-tzŭ, ch. 2" /> }}
+
+## The circle of precession
+
+Earth's axis wobbles like a spinning top, in a cycle of about 25,772 years.{{ <cite id="20" text="[20]" title="NASA, Milankovitch Cycles" /> }}
+The celestial pole therefore moves round a circle among the stars, and the equinoxes move through the zodiac.
+The first astronomer known to have described the shift is Hipparchus, in the second century BCE.{{ <cite id="22" text="[22]" title="Magli, On the possible discovery of precessional effects" /> }}
+
+{{ <diagram name="great-year" alt="A wheel divided into twelve equal ages, one for each sign of the zodiac, around the words The Great Year; a pointer marks the boundary of Pisces and Aquarius." caption="The circuit of the equinoxes drawn as a wheel of twelve signs, a modern scheme with about 2,160 years to each sign." /> }}
+
+In {% <wiki slug="hamlets-mill"> %}*Hamlet's Mill*{% </wiki> %} (1969) Giorgio de Santillana and Hertha von Dechend argued for a much older knowledge of it.
+They read myths of a turning mill as images of “the secular shifting of the sun through the signs of the zodiac which determines world-ages”.{{ <cite id="hamlets-mill" text="[21]" title="Hamlet's Mill, p. 2" /> }}
+The archaeoastronomer Giulio Magli, who is open to an early discovery, objects that the proofs offered, similar images and numbers in many myths, “cannot be considered as true scientific proofs”.{{ <cite id="22" text="[22]" title="Magli, On the possible discovery of precessional effects" /> }}
+
+## In Wheel of Heaven
+
+This website investigates “the hypothesis that life on Earth, including humanity, was engineered by a technologically advanced, human-like parent civilization”.
+It publishes a wiki, a timeline and a library of source texts, names the Raëlian Messages as a major source, and speaks independently of the Raëlian Movement.{{ <cite id="23" text="[23]" title="About, Wheel of Heaven" /> }}
+Its name is taken from the precession cycle and also echoes Ezekiel's “wheel within a wheel”.{{ <cite id="2" text="[2]" title="Rig Veda 1.164.11, note" /> }}
+{% <claim type="framework" id="woh-claim-0003"> %}It arranges history as a Great Year of twelve world ages of 2,160 years each, an idealization of the precession cycle, from the Age of Capricorn, which opens about 21,810 BCE, to the Age of Aquarius, 1946 to 4106 CE{% </claim> %}.
+
+The Raëlian books use neither the phrase “wheel of heaven” nor the word precession.
+The Messages measure a “day” of Genesis by the sign under which the sun rises at the spring equinox, “about two thousand Earth years” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={10}> %}*The Book Which Tells the Truth* 2:10{% </libref> %}), and place Aquarius “here since 1946” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={4}> %}5:4{% </libref> %}).
+They take that vision as a description of “one of our flying craft” ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={158}> %}3:158{% </libref> %}).
+The wheels are “flying saucers”, and the eyes on the rims are portholes ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={164}> %}3:164{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[24]" title="The Book Which Tells the Truth 2:10; 3:158–165; 5:4" /> }}
+Biblical scholars see a vision of God's throne.
