@@ -327,7 +327,7 @@ See also {% <wiki slug="tree-of-life"> %}Tree of Life{% </wiki> %}.
 
 **F11** “Journey to heaven (upper-world paradise)”; **F52** “Ladder to upper world”; **F62.1** “Birds carry person to upper world”.
 
-- **Babylonia.** Etana rises on an eagle and sees the sea shrink to the size of a cattle-pen. When he can no longer make out the land, he says: “My friend, I will not go up to heaven” ({% <libref book="etana-woh" chapter={4} verse={40}> %}*Etana*, Nineveh version{% </libref> %}, seventh century BCE).{{ <cite id="48" text="[48]" title="Etana" /> }}
+- **Babylonia.** {% <wiki slug="etana"> %}Etana{% </wiki> %} rises on an eagle and sees the sea shrink to the size of a cattle-pen. When he can no longer make out the land, he says: “My friend, I will not go up to heaven” ({% <libref book="etana-woh" chapter={4} verse={40}> %}*Etana*, Nineveh version{% </libref> %}, seventh century BCE).{{ <cite id="48" text="[48]" title="Etana" /> }}
 - **Israel.** Jacob dreams of a stairway to heaven ({% <libref book="genesis-woh" chapter={28} verse={12}> %}Genesis 28:12{% </libref> %}), and {% <wiki slug="elijah"> %}Elijah{% </wiki> %} goes up in a whirlwind ({% <libref book="2-kings-woh" chapter={2} verse={11}> %}2 Kings 2:11{% </libref> %}).{{ <cite id="genesis" text="[11]" title="Genesis" /> }}{{ <cite id="2-kings" text="[49]" title="2 Kings 2:11" /> }}
 - **Judaism.** Winds lift {% <wiki slug="enoch"> %}Enoch{% </wiki> %} into heaven ({% <libref book="book-of-enoch-woh" chapter={14} verse={8}> %}1 Enoch 14:8{% </libref> %}).{{ <cite id="book-of-enoch" text="[27]" title="1 Enoch" /> }}
 
