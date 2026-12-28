@@ -21,7 +21,7 @@ see_also = [
     { title = "PURSUE", path = "/wiki/pursue/", description = "The release of United States government files on unidentified phenomena in 2026." },
     { title = "Military Cover-up of Exobiology", path = "/wiki/military-cover-up-of-exobiology/", description = "The claim that governments conceal evidence of visitors." },
     { title = "Crop Circles", path = "/wiki/crop-circles/", description = "Patterns in fields that some researchers have linked with UFOs." },
-    { title = "List of Close Encounters", path = "/wiki/list-of-close-encounters/", description = "Older reports collected by ufologists." },
+    { title = "List of Close Encounters", path = "/wiki/list-of-close-encounters/", description = "Modern reports with their explanations, and ancient texts read as encounters." },
     { title = "Ancient Astronaut Hypothesis", path = "/wiki/ancient-astronaut-hypothesis/", description = "The idea of visits in antiquity." },
     { title = "Puy-de-Lassolas Encounter", path = "/wiki/puy-de-lassolas-encounter/", description = "The meeting Raël reports for December 1973." },
     { title = "Astrobiology", path = "/wiki/astrobiology/", description = "The scientific study of life in the universe." },
