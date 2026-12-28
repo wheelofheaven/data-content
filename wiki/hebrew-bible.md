@@ -153,7 +153,7 @@ John J. Collins, the author of a textbook on the Hebrew Bible, still thinks it l
 A smaller group, among them Joel S. Baden, defends the older model of independent documents joined by a compiler.{{ <cite id="28" text="[28]" title="Schmid 2023, note 9" /> }}
 
 Deuteronomy gives the firmest date.
-Its central law allows sacrifice at one place only, and King Josiah of Judah enforced such a law about 621 BCE after a “book of the law” had been found in the temple ({% <libref book="2-kings" chapter={22} verse={8}> %}2 Kings 22:8{% </libref> %}).
+Its central law allows sacrifice at one place only, and King Josiah of Judah enforced such a law about 622 BCE after a “book of the law” had been found in the temple ({% <libref book="2-kings" chapter={22} verse={8}> %}2 Kings 22:8{% </libref> %}).
 Since the early nineteenth century that book has been identified with some form of Deuteronomy.{{ <cite id="2" text="[2]" title="Collins, pp. 37–39" /> }}
 
 Most scholars date the Priestly strand to the exile of the sixth century BCE or to the century after it.{{ <cite id="7" text="[7]" title="Rendsburg, p. 60" /> }}
