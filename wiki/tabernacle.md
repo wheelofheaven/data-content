@@ -1,128 +1,252 @@
 +++
 title = "Tabernacle"
 slug = "tabernacle"
-description = "The Tabernacle (mishkan) is the portable sanctuary of Exodus 25–40. The canon reads its tent of meeting as a residence built to the creators' own plans."
+description = "The Tabernacle is the portable tent sanctuary that Israel builds at Sinai in Exodus 25–40: its plan and furniture, later history, origins and interpretation."
 template = "wiki-page.html"
 toc = true
 
 [extra]
-editorial_pass = "2026-05"
-claim_type = "framework"
-core_claim_ids = ["woh-claim-0075", "woh-claim-0040", "woh-claim-0069", "woh-claim-0053"]
-core_versions = { woh-claim-0075 = "0.1.2", woh-claim-0040 = "0.1.0", woh-claim-0069 = "0.1.0", woh-claim-0053 = "0.1.0" }
-same_as = ["https://en.wikipedia.org/wiki/Tabernacle"]
 category = "Places & Locations"
 entry_type = "site"
-summary = "The Tabernacle is the portable sanctuary whose construction Exodus 25–31 and 35–40 specifies: the mishkan, or 'dwelling', also called the tent of meeting. Mainstream scholarship assigns these chapters to the Priestly source. The Raëlian canon reads the tent of meeting as a residence the Israelites built to the creators' plans, where food and goods were brought and where Moses spoke with a suited creator face to face."
-alternative_names = ["Mishkan (Hebrew מִשְׁכָּן, 'dwelling')", "Tent of meeting (ohel moʿed, אֹהֶל מוֹעֵד)", "Tent of the testimony", "Miqdash (sanctuary)", "Skēnē (Septuagint)", "Tabernaculum (Vulgate)"]
+claim_type = "direct"
+core_claim_ids = ["woh-claim-0075", "woh-claim-0040"]
+core_versions = { woh-claim-0075 = "0.1.2", woh-claim-0040 = "0.1.0" }
+editorial_pass = "2026-12"
+same_as = ["https://en.wikipedia.org/wiki/Tabernacle"]
+summary = "The Tabernacle is the tent sanctuary that the Israelites build at Mount Sinai in the book of Exodus and carry through the wilderness, with the Ark of the Covenant in its inner room. Its chapters belong to the Priestly part of the Pentateuch. Scholars disagree on whether they describe a real tent, project the Jerusalem Temple into the wilderness, or draw on older tent shrines of the Near East."
+alternative_names = ["Mishkan (Hebrew)", "Tent of meeting", "Tent of the testimony", "Skēnē (Greek)"]
 see_also = [
-    { title = "Ark of the Covenant", path = "wiki/ark-of-the-covenant", description = "The chest kept in the innermost room, read in the canon as a transmitter-receiver for the times the creators were far away." },
-    { title = "Menorah", path = "wiki/menorah", description = "The seven-branched lampstand of Exodus 25, read in the canon as the memory of a console linking the creators' bases." },
-    { title = "Moses", path = "wiki/moses", description = "The prophet who received the pattern on the mountain and spoke with Yahweh at the door of the tent." },
-    { title = "Yahweh", path = "wiki/yahweh", description = "The president of the Council of Eternals, whom the canon places at the tent of meeting." },
-    { title = "Elohim", path = "wiki/elohim", description = "The creators for whom, on the canon's reading, the residence was built." },
-    { title = "Hebrew Bible", path = "wiki/hebrew-bible", description = "The framework's reading posture toward the text that preserves the Tabernacle chapters." },
-    { title = "Dhorme Bible Translation", path = "wiki/dhorme-bible-translation", description = "The French Bible through which the canon quotes Exodus and Leviticus." },
+    { title = "Ark of the Covenant", path = "/wiki/ark-of-the-covenant/", description = "The chest kept in the innermost room." },
+    { title = "Menorah", path = "/wiki/menorah/", description = "The seven-branched lampstand of the outer room." },
+    { title = "Moses", path = "/wiki/moses/", description = "The prophet who is shown the pattern on the mountain." },
+    { title = "Hebrew Bible", path = "/wiki/hebrew-bible/", description = "The collection to which Exodus belongs, and the debate on its sources." },
+    { title = "Heavenly Tablets", path = "/wiki/heavenly-tablets/", description = "Another idea of a heavenly original behind an earthly copy." },
+    { title = "Third Temple", path = "/wiki/third-temple/", description = "The hoped-for successor of the two temples in Jerusalem." },
+    { title = "Embassy", path = "/wiki/embassy/", description = "The residence requested in the Raëlian Messages." },
+    { title = "Age of Aries", path = "/timeline/age-of-aries/", description = "The timeline chapter that treats the tent, the Ark and the conquest." },
 ]
 references = [
-    { id = "the-book-which-tells-the-truth", locator = "TBWTT-3:33–45 (the glory as the craft at Sinai; the residence built to the creators' plans, Exodus 26; the tent of meeting; Exodus 33:9–11, 20 and the suit; Leviticus 21:17 as provisioning); TBWTT-3:95–96 (telepathy when near, the Ark's transmitter when distant); TBWTT-3:294 (the seven-branched lampstand)" },
-    { id = "exodus", locator = "Exodus 25–31 and 35–40 (the Tabernacle specifications and their execution); 33:7–11, 33:20 (the tent outside the camp; face to face) — ASV (1901)" },
-    { id = "leviticus", locator = "Leviticus 21:17–18 (the blemished may not approach to offer 'the bread of his God')" },
-    { id = "numbers", locator = "Numbers 2:2 (the camp around the tent of meeting); 3–4 (the Levites carry it); 11:16–30 and 12:4–10 (the tent and the pillar of cloud at its door); 28:2 ('my food for my offerings')" },
-    { id = "wellhausen-prolegomena", locator = "The history of the place of worship; the Tabernacle as the Jerusalem Temple projected into the wilderness (page not verified)" },
-    { id = "friedman-who-wrote-bible", locator = "The Priestly source; the oracle tent of Exodus 33 and the Priestly Mishkan (chapter not verified)" },
-    { id = "finkelstein-bible-unearthed", locator = "The Exodus and wilderness narratives against the archaeological record" },
-    { id = "the-bodies-of-god-and-the-world-of-ancient-israel", locator = "The Priestly theology of the divine kavod dwelling in the Tabernacle, beside the Deuteronomic theology of the name" },
-    { id = "major-trends-jewish-mysticism", locator = "The Shekhinah in rabbinic and kabbalistic usage" },
-    { title = "The Epistle to the Hebrews", author = "Anonymous", date = "1st century CE" },
-    { id = "aliens-adored", locator = "The academic account of the Raëlian movement and its reinterpretation of the Bible" },
+    { id = "exodus", locator = "Exodus 25–31; 33:7–11, 20; 35–40", note = "Chapters 25 and 33 quoted from the Wheel of Heaven translation, the others from the American Standard Version." },
+    { id = "numbers", locator = "Numbers 2:2; 4:5–15; 11:24–30; 12:4–5", note = "American Standard Version; also Leviticus 21:17 and Deuteronomy 31:14–15." },
+    { title = "Joshua 18:1; 1 Samuel 1:9; 2:22; 21:1–6; 2 Samuel 7:6; 1 Kings 8:4; 1 Chronicles 16:39; 21:29; 2 Chronicles 1:3–5; Psalm 78:60; Jeremiah 7:12", url = "/library/1-samuel/", note = "1 Kings 8 from the Wheel of Heaven translation, the others from public-domain translations." },
+    { title = "The Tabernacle in Its Ancient Near Eastern Context, TheTorah.com", author = "Michael M. Homan", date = "2018", url = "https://www.thetorah.com/article/the-tabernacle-in-its-ancient-near-eastern-context", note = "Read directly. Argues for a real tent behind the description." },
+    { id = "wellhausen-prolegomena", locator = "chapter I, on the place of worship", note = "Read directly, in the English translation of 1885." },
+    { title = "Tabernacle, in Encyclopædia Britannica, 11th edition, volume 26", author = "A. R. S. Kennedy", date = "1911", locator = "p. 323", url = "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Tabernacle", note = "Read directly." },
+    { title = "The Tabernacle: A Study from an Archaeological and Historical Approach, Biblical Archaeologist 10", author = "Frank Moore Cross", date = "1947", locator = "pp. 45–68", note = "Cited through Homan." },
+    { title = "A Short Introduction to the Hebrew Bible, 3rd edition", author = "John J. Collins", date = "2018", locator = "pp. 91–93", note = "Chapter 7 read directly." },
+    { title = "Pentateuch, Linguistic Layers in the, in Encyclopedia of Hebrew Language and Linguistics, volume 3", author = "Gary A. Rendsburg", date = "2013", locator = "p. 60", url = "https://jewishstudies.rutgers.edu/images/documents/faculty/Rendsburg/ehll-pentateuch-linguistic-layers.pdf", note = "Read directly." },
+    { title = "Diachronic Diversity in Classical Biblical Hebrew", author = "Aaron D. Hornkohl", date = "2024", locator = "pp. 12–14", url = "https://doi.org/10.11647/OBP.0433", note = "Pages read in the open-access version." },
+    { title = "Why Does the Torah Devote So Much Text to the Tabernacle?, TheTorah.com", author = "Baruch J. Schwartz and Herzl Hefter", date = "2018", url = "https://www.thetorah.com/article/why-does-the-torah-devote-so-much-text-to-the-tabernacle", note = "Read directly." },
+    { title = "The Tabernacle: A Post-Exilic Polemic Against Rebuilding the Temple, TheTorah.com", author = "Isaac S. D. Sassoon", date = "2018", url = "https://www.thetorah.com/article/the-tabernacle-a-post-exilic-polemic-against-rebuilding-the-temple", note = "Read directly." },
+    { title = "What Was the Tachash Covering the Tabernacle?, TheTorah.com", author = "Norman Solomon", date = "2017", url = "https://www.thetorah.com/article/what-was-the-tachash-covering-the-tabernacle", note = "Read directly. Reports the studies of Wilhelm Gesenius and Stephanie Dalley." },
+    { id = "dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr", locator = "s.v. Serpent, on the shrine at Timna", note = "Read directly." },
+    { title = "On the Life of Moses, book 2", author = "Philo of Alexandria", date = "1st century CE", locator = "2.88; 2.102–105", note = "C. D. Yonge's translation, read directly." },
+    { title = "Jewish Antiquities", author = "Flavius Josephus", date = "93–94 CE", locator = "3.6.4, 3.7.7; 18.4.1", note = "William Whiston's translation, read directly." },
+    { title = "The Babylonian Talmud (Soncino edition)", author = "Isidore Epstein (ed.)", date = "1935–1948", locator = "Zebahim 112b (with Mishnah Zevahim 14:4–8); Sotah 9a; Megillah 29a", url = "https://www.halakhah.com/", note = "Passages read directly." },
+    { title = "The Tabernacle, the Creation, and the Ideal of an Orderly World, TheTorah.com", author = "Naftali S. Cohn", date = "2015", url = "https://www.thetorah.com/article/tabernacle-creation-and-the-ideal-of-an-orderly-world", note = "Read directly. Reports Nahum Sarna and Peter Kearney." },
+    { title = "Sinai, Tabernacle, Golden Calf, and More Tabernacle: Compiling Exodus, TheTorah.com", author = "Daniel Kirzane", date = "2023", url = "https://www.thetorah.com/article/sinai-tabernacle-golden-calf-and-more-tabernacle-compiling-exodus", note = "Read directly." },
+    { title = "The Textual Source for the 39 Melachot of Shabbat, TheTorah.com", author = "Yoel Bin-Nun", date = "2013", url = "https://www.thetorah.com/article/the-textual-source-for-the-39-melachot-of-shabbat", note = "Read directly." },
+    { title = "Shekinah, in The Jewish Encyclopedia", author = "Kaufmann Kohler and Ludwig Blau", date = "1905", url = "https://www.jewishencyclopedia.com/articles/13537-shekinah", note = "Read directly." },
+    { id = "the-epistle-to-the-hebrews", locator = "Hebrews 8:1–5; 9:1–12", note = "American Standard Version." },
+    { title = "Tabernacle, in The Catholic Encyclopedia, volume 14 (two articles)", author = "Charles Souvay and others", date = "1912", url = "https://www.newadvent.org/cathen/14424b.htm", note = "Read directly: the biblical tent and the receptacle on the altar." },
+    { id = "the-book-which-tells-the-truth", locator = "3:32–45; 3:95–96", note = "Raël, 1974. The words of the Elohim, chapter 3." },
+    { title = "The Samaritan Pentateuch: An Introduction to Its Origin, History, and Significance for Biblical Studies", author = "Robert T. Anderson and Terry Giles", date = "2012", locator = "pp. 7–8", note = "Pages read directly. Quotes the Samaritan chronicle Kitab al-Tarikh." },
+    { title = "The Tabernacle: A Concession to Human Religious Needs?, TheTorah.com", author = "Kenneth Seeskin", date = "2020", url = "https://www.thetorah.com/article/the-tabernacle-a-concession-to-human-religious-needs", note = "Read directly. On Maimonides." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Portable sanctuary of the Israelite wilderness narrative"],
-    ["hebrew", "<span class=\"hebrew\">מִשְׁכָּן</span> *mishkan* ('dwelling', root *š-k-n*); <span class=\"hebrew\">אֹהֶל מוֹעֵד</span> *ohel moʿed* ('tent of meeting')"],
-    ["principal_passages", "Exodus 25–31 (instructions); 35–40 (execution); 33:7–11 (the tent outside the camp); Leviticus; Numbers 1–4"],
-    ["mainstream_account", "A Priestly (P) composition; for Wellhausen, the Temple projected into the wilderness; source critics distinguish it from the oracle tent of Exodus 33"],
-    ["framework_reading", "A residence built to the creators' plans for a team staying on Earth for a time; the place where they met the people's representatives and received food and goods"],
-    ["related_objects", "[Ark of the Covenant](../ark-of-the-covenant/); [Menorah](../menorah/); the altars, table and laver (no framework reading)"],
+    ["type", "Portable tent sanctuary"],
+    ["hebrew", "*mishkan*, “dwelling”; *ohel moʿed*, “tent of meeting”"],
+    ["main_texts", "Exodus 25–31 and 35–40; Leviticus; Numbers 1–10"],
+    ["size", "About 30 × 10 × 10 cubits (13.7 × 4.6 × 4.6 m), in a court of 100 × 50 cubits"],
+    ["makers", "Bezalel and Oholiab"],
+    ["contents", "Ark, table, lampstand, incense altar; bronze altar and laver in the court"],
+    ["later_sites", "Shiloh; Gibeon; Solomon's Temple"],
+    ["date", "Set in the wilderness period; text usually dated to the 6th or 5th century BCE, by some earlier"],
 ]
 +++
 
-The **Tabernacle** (Hebrew <span class="hebrew">מִשְׁכָּן</span>, *mishkan*, "dwelling") is the portable sanctuary whose construction the book of Exodus specifies in chapters 25–31 and narrates in chapters 35–40; the text also calls it the *ohel moʿed*, the "tent of meeting". {% <claim type="framework" id="woh-claim-0075"> %}The Raëlian canon calls the tent a residence the Israelites built to the creators' own plans, for a team of [Elohim](../elohim/) staying on Earth for a time{% </claim> %}.
+The **Tabernacle** (Hebrew <span class="hebrew">מִשְׁכָּן</span>, *mishkan*, “dwelling”) is the portable sanctuary that the Israelites build at Mount Sinai in the book of Exodus and carry with them through the wilderness.
+It is a tent of linen, goats' hair and skins over a gilded wooden frame, standing in a fenced court, with the {% <wiki slug="ark-of-the-covenant"> %}Ark of the Covenant{% </wiki> %} in its inner room.
+In the Bible it is the place where God dwells among the people and speaks with {% <wiki slug="moses"> %}Moses{% </wiki> %}, and it serves until Solomon builds the Temple in Jerusalem.
 
-## Name and terms
+Exodus 25–31 gives the instructions, and chapters 35–40 report that they were carried out.
+These chapters belong to the Priestly part of the Pentateuch.
+Since the nineteenth century many scholars have taken the description for an ideal picture modeled on the Temple, while others have pointed to real tent shrines and royal tents of the ancient Near East.
 
-The Hebrew *mishkan* is a noun of place from the root *š-k-n*, "to settle, to dwell". The instruction that opens the section gives the purpose in the same root: "let them make me a sanctuary, that I may dwell among them" (Exodus 25:8), and the theme returns at the close of the priestly ordination laws: "I will dwell among the children of Israel, and will be their God" (Exodus 29:45). Three other names run alongside it. *Miqdash*, "sanctuary" or "holy place", stresses separation. *Ohel moʿed*, "tent of meeting" or "tent of appointment", stresses the encounter that takes place there. *Ohel ha-ʿedut*, "tent of the testimony", names it after the tablets kept inside.
+Jewish interpreters have read the Tabernacle as a second creation or a model of the universe, and Christian ones as a copy of a sanctuary in heaven.
 
-The English word comes from the Latin *tabernaculum*, "tent, hut", which renders the Greek *skēnē* of the Septuagint. Later rabbinic Hebrew formed *Shekhinah*, the indwelling presence of God, from the same root as *mishkan*.
+## Names
 
-One more term carries weight in the text and in the canon's reading. *Tavnit*, "pattern" or "model", is what [Moses](../moses/) is shown on the mountain: "According to all that I show thee, the pattern of the tabernacle, and the pattern of all the furniture thereof, even so shall ye make it" (Exodus 25:9; compare 25:40).
+The Hebrew *mishkan* comes from the root *š-k-n*, “to settle, to dwell”.
+Other names are used beside it: *miqdash*, “sanctuary”; *ohel moʿed*, “tent of meeting”; and *ohel ha-ʿedut*, “tent of the testimony”, after the tablets kept inside.{{ <cite id="23" text="[23]" title="Catholic Encyclopedia, Tabernacle" /> }}
+*Mishkan* stresses that God lives there, *ohel moʿed* that he can be met there.
+The English word comes from the Latin *tabernaculum*, a hut or tent.{{ <cite id="6" text="[6]" title="Kennedy, p. 323" /> }}
+Rabbinic Hebrew formed *Shekhinah*, the presence of God in the world, from the same root as *mishkan*.{{ <cite id="21" text="[21]" title="Shekinah" /> }}
 
-## The Tabernacle in Exodus
+## Description in Exodus
 
-The section opens with a voluntary offering. "Of every man whose heart maketh him willing ye shall take my offering" (Exodus 25:2): gold, silver and bronze, blue, purple and scarlet yarn, fine linen, goats' hair, rams' skins, acacia wood, oil, spices and precious stones (25:3–7). The instructions then proceed from the inside out. First come the furnishings of the innermost room: the [Ark](../ark-of-the-covenant/) and its cover with the two cherubim (25:10–22). Then come the table (25:23–30) and the lampstand, the [Menorah](../menorah/) (25:31–40). Chapter 26 gives the dwelling itself: ten curtains of twined linen worked with cherubim, a covering of goats' hair and skins, a frame of acacia boards, and a veil dividing the holy place from the most holy. Chapter 27 adds the bronze altar and the courtyard. Chapters 28–30 deal with the priestly vestments, the ordination of Aaron and his sons, the incense altar and the laver.
+### The offering and the pattern
 
-Exodus 31 names the craftsmen, Bezalel of the tribe of Judah and Oholiab of the tribe of Dan (31:2, 31:6). Chapters 35–40 then repeat the instructions almost word for word as a report of their execution. The dwelling is set up "in the first month in the second year, on the first day of the month" (40:17). The book closes with the cloud covering the tent of meeting and "the glory of Jehovah" filling the Tabernacle so that Moses cannot enter (40:34–35).
+The section begins with a voluntary gift of metals, dyed yarn, linen, hair, skins, wood, oil, spices and gems ({% <libref book="exodus-woh" chapter={25} verse={2}> %}Exodus 25:2–7{% </libref> %}).
+Its purpose follows: “And let them make me a sanctuary, that I may dwell in their midst” ({% <libref book="exodus-woh" chapter={25} verse={8}> %}25:8{% </libref> %}).
+Moses is to work from a *tavnit*, a pattern or model: “According to all that I show you, the pattern of the tabernacle and the pattern of all its furnishings, so you shall make it” ({% <libref book="exodus-woh" chapter={25} verse={9}> %}25:9{% </libref> %}).
+The text does not say what he saw.
+It may mean a vision, like Ezekiel's of the future temple, or a dwelling of God in heaven that the tent copies.
+A Mesopotamian parallel is older by far: Gudea, ruler of Lagash in the late third millennium BCE, was shown in a dream the model of the temple he was to build.{{ <cite id="4" text="[4]" title="Homan, The Tabernacle in Its Ancient Near Eastern Context" /> }}
 
-The structure is the centre of the rest of the Priestly legislation. Leviticus sets out the offerings brought to it and the rules for those who approach it. Numbers arranges the tribes around it: "over against the tent of meeting shall they encamp round about" (Numbers 2:2). The Levites dismantle, carry and erect it on the march (Numbers 3–4).
+Two craftsmen are named, Bezalel of Judah and Oholiab of Dan ({% <libref book="exodus" chapter={31} verse={2}> %}31:2–6{% </libref> %}).
+The work is finished about nine months after the arrival at Sinai, on the first day of the second year after the exodus ({% <libref book="exodus" chapter={40} verse={17}> %}40:17{% </libref> %}).
 
-### The tent outside the camp
+### The tent and its court
 
-A second tradition stands beside this one. In Exodus 33, after the golden-calf episode, "Moses used to take the tent and to pitch it without the camp, afar off from the camp; and he called it, The tent of meeting" (33:7). When Moses enters, "the pillar of cloud descended, and stood at the door of the Tent" (33:9), and "Jehovah spake unto Moses face to face, as a man speaketh unto his friend" (33:11). Joshua, not a priest, keeps the tent (33:11). The same picture appears in Numbers 11–12, where the seventy elders are gathered "round about the Tent" and the cloud descends at its door, and in Deuteronomy 31:14–15. This tent stands outside the camp. Its function is oracular, it has no furnishings or sacrifices, and its attendant is not a priest. The Priestly Mishkan stands at the centre of the camp, served by Aaron's line.
+The frame consists of 48 upright pieces of acacia wood overlaid with gold, each 10 cubits high, standing in silver sockets on three sides ({% <libref book="exodus" chapter={26} verse={15}> %}26:15–30{% </libref> %}).
+Older translations call them boards; the Scottish scholar A. R. S. Kennedy argued in the early twentieth century that they were light, open frames.{{ <cite id="6" text="[6]" title="Kennedy, p. 323" /> }}
+On the usual reconstruction the structure measures 30 by 10 by 10 cubits, about 13.7 by 4.6 by 4.6 meters, with its entrance to the east.{{ <cite id="4" text="[4]" title="Homan, The Tabernacle in Its Ancient Near Eastern Context" /> }}
 
-## Composition and history
+Ten linen curtains woven with cherubim form the dwelling proper.
+Over them lie curtains of goats' hair, then rams' skins dyed red, then a covering of *taḥash* skins ({% <libref book="exodus" chapter={26} verse={1}> %}26:1–14{% </libref> %}).
+A veil divides the interior: it “shall separate unto you between the holy place and the most holy” ({% <libref book="exodus" chapter={26} verse={33}> %}26:33{% </libref> %}).
+Around the tent runs a court of 100 by 50 cubits, fenced with linen hangings 5 cubits high ({% <libref book="exodus" chapter={27} verse={9}> %}27:9–19{% </libref> %}).
 
-Modern critical scholarship assigns Exodus 25–31 and 35–40 to the Priestly source (P), one of the strands the documentary hypothesis distinguishes in the Pentateuch. The decisive formulation came from Julius Wellhausen, the German biblical scholar and orientalist, in his *Prolegomena to the History of Israel* (first published in 1878). Wellhausen argued that the Tabernacle has no history before the Priestly writer. On his reading, the older narrative sources know only a simple tent, and P took the centralized Temple of Jerusalem, made it portable and projected it back into the wilderness, so that the cult of the Second Temple period could claim Mosaic origin. This retrojection reading remains the baseline of the historical-critical account.
+The meaning of *taḥash* is unknown.
+The Greek translation of the third century BCE took it for a color, hyacinth blue.
+Rabbis of the Talmud thought of an unknown animal, many-colored or one-horned, created for this one purpose.
+Modern Bibles have badgers, seals, porpoises or dolphins, partly on the strength of an Arabic word.
+The Assyriologist Stephanie Dalley proposed in 2000 that it matches Akkadian *duḫšu*, a kind of beadwork on leather.{{ <cite id="13" text="[13]" title="Solomon, What Was the Tachash" /> }}
 
-Richard Elliott Friedman, the American biblical scholar whose *Who Wrote the Bible?* (1987) presented the documentary hypothesis to a general readership, sets out the Priestly attribution and the source-critical distinction between the oracle tent of Exodus 33 and the Priestly Mishkan. Not every critic follows Wellhausen on the structure itself. Some have argued that the Priestly description preserves an actual tent shrine older than the Temple, which would give the specifications a historical referent that Wellhausen's account denies. The question remains open in the scholarship.
+### Furnishings
 
-Archaeology has not settled the wilderness period in favour of either. Israel Finkelstein, the Tel Aviv University archaeologist, and Neil Asher Silberman report in *The Bible Unearthed* (2001) that the sites associated with the wandering have yielded no remains of a large population in the period the narrative implies. They read the Exodus and wilderness stories as compositions of the monarchic period. The framework makes no claim about the historicity or the dating of the wilderness period.
+| Object | Description | Place |
+|---|---|---|
+| Ark, with its cover and two cherubim | Acacia and gold, 2½ × 1½ × 1½ cubits ({% <libref book="exodus-woh" chapter={25} verse={10}> %}25:10–22{% </libref> %}) | Most holy place |
+| Table for the bread of the presence | Acacia and gold, 2 × 1 × 1½ cubits ({% <libref book="exodus-woh" chapter={25} verse={23}> %}25:23–30{% </libref> %}) | Holy place, north |
+| Lampstand, the {% <wiki slug="menorah"> %}menorah{% </wiki> %} | One talent of hammered gold, seven lamps ({% <libref book="exodus-woh" chapter={25} verse={31}> %}25:31–40{% </libref> %}) | Holy place, south |
+| Incense altar | Acacia and gold, 1 × 1 × 2 cubits ({% <libref book="exodus" chapter={30} verse={1}> %}30:1–10{% </libref> %}) | Before the veil |
+| Altar of burnt offering | Acacia and bronze, 5 × 5 × 3 cubits ({% <libref book="exodus" chapter={27} verse={1}> %}27:1–8{% </libref> %}) | Court |
+| Laver | Bronze basin for washing ({% <libref book="exodus" chapter={30} verse={17}> %}30:17–21{% </libref> %}) | Court |
 
-## In Jewish and Christian tradition
+The holiness of the parts rises from the court to the inner room, and the materials rise with it, from bronze to pure gold.{{ <cite id="6" text="[6]" title="Kennedy, p. 323" /> }}
 
-In Jewish thought the Mishkan is the model of divine presence in the midst of the people. Benjamin D. Sommer, the Jewish Theological Seminary scholar of the Hebrew Bible, reads the Priestly chapters in *The Bodies of God and the World of Ancient Israel* (2009) as a theology of the *kavod*, the divine glory, dwelling in a particular place. He sets this against the Deuteronomic tradition, which locates only God's name in the sanctuary. Rabbinic literature carried the presence forward under the name *Shekhinah*, and taught that wherever Israel was exiled the Shekhinah went with them (Babylonian Talmud, Megillah 29a). In the Kabbalah the Shekhinah became the tenth and last of the divine emanations, as Gershom Scholem, the Hebrew University historian who founded the academic study of Jewish mysticism, describes in *Major Trends in Jewish Mysticism* (1941). The Tabernacle work also shaped Jewish law. Because the Torah sets the Sabbath command beside it (Exodus 31:12–17; 35:1–3), the rabbis derived the thirty-nine categories of work forbidden on the Sabbath, listed in Mishnah Shabbat 7:2, from the labours that built the Tabernacle.
+### Priests, camp and cloud
 
-Christian reading turned the Tabernacle into typology. The Epistle to the Hebrews calls the priests' service "a copy and shadow of the heavenly things", citing the instruction to make all things "according to the pattern that was showed thee in the mount" (Hebrews 8:5). Christ enters "through the greater and more perfect tabernacle, not made with hands" (9:11). The Gospel of John says the Word "dwelt among us" (John 1:14), using the Greek verb *skēnoō*, from *skēnē*, "tent". Both traditions are carried here in their own terms. The canon's reading does not replace them.
+Aaron and his sons serve in the tent, in vestments described in Exodus 28.
+The high priest's include a breastpiece with twelve stones, one for each tribe, and a robe whose bells must sound when he enters, “that he die not” ({% <libref book="exodus" chapter={28} verse={35}> %}28:35{% </libref> %}).
+Much of Leviticus concerns the offerings made there, which it calls “the bread of his God” ({% <libref book="leviticus" chapter={21} verse={17}> %}Leviticus 21:17{% </libref> %}).
+Neighboring peoples spoke of sacrifice as feeding the gods; the biblical scholar John J. Collins finds no suggestion in Leviticus that God needs the food.{{ <cite id="8" text="[8]" title="Collins, p. 93" /> }}
+In Numbers the tribes camp around the tent on every side, and the Levites take it down, carry it and set it up again; the bearers must not touch the holy things, “lest they die” ({% <libref book="numbers" chapter={4} verse={15}> %}Numbers 4:15{% </libref> %}).{{ <cite id="numbers" text="[2]" title="Numbers 2:2; 4:5–15" /> }}
 
-## In the Wheel of Heaven reading
+When the work is complete, “the cloud covered the tent of meeting, and the glory of Jehovah filled the tabernacle”, so that Moses cannot go in ({% <libref book="exodus" chapter={40} verse={34}> %}Exodus 40:34–35{% </libref> %}).
+The cloud, with fire in it by night, then gives the signal to camp or to march.
+The “glory” (*kavod*) had rested on Mount Sinai before.
+For the biblical scholar Baruch J. Schwartz, the whole Priestly narrative is the story of how this presence came to live on earth, and the Tabernacle is its goal.{{ <cite id="11" text="[11]" title="Schwartz and Hefter" /> }}
 
-{% <claim type="framework" id="woh-claim-0053"> %}The framework reads the [Hebrew Bible](../hebrew-bible/) as a compressed, transmitted and theologically reworked record of the creators' engagement with humanity{% </claim> %}. That posture licenses no specific reading on its own. The reading of the Tabernacle stands on its own record, which follows the canon's text in *The Book Which Tells the Truth* (Raël, 1974), chapter 3.
+## The tent outside the camp
 
-### A residence built to plan
+Exodus 33 speaks of another tent.
+After the episode of the golden calf, “Moses used to take the tent and pitch it outside the camp, far off from the camp, and he called it the tent of meeting” ({% <libref book="exodus-woh" chapter={33} verse={7}> %}33:7{% </libref> %}).
+A pillar of cloud comes down to its entrance, and “YHWH would speak to Moses face to face, as a man speaks to his friend” ({% <libref book="exodus-woh" chapter={33} verse={11}> %}33:11{% </libref> %}).
+A few verses later Moses is told: “You cannot see my face, for man shall not see me and live” ({% <libref book="exodus-woh" chapter={33} verse={20}> %}33:20{% </libref> %}).{{ <cite id="exodus" text="[1]" title="Exodus 33:7–11, 20" /> }}
 
-The canon's account opens with the offering. {% <claim type="framework" id="woh-claim-0075"> %}A team of creators "was going to reside for a time on Earth and wanted fresh food", and asked the people of Israel to supply it regularly, together with riches to take back to its planet{% </claim> %} (TBWTT-3:34). The canon calls this "a bit of colonization, if you like" and quotes the list of Exodus 25:2–7 (TBWTT-3:35). It then reads the structure:
+This tent stands at a distance, and the Priestly one stands in the middle of the camp.
+It has no altar or furniture in the text, its attendant is Joshua and not a priest, and people go to it to ask for guidance.
+The same picture returns in Numbers 11–12 and Deuteronomy 31:14–15.{{ <cite id="numbers" text="[2]" title="Numbers 11:24–30; 12:4–5" /> }}
+Source critics assign it to older strands of the Pentateuch and regard it as the simpler, earlier tradition on which the Priestly writers built.{{ <cite id="6" text="[6]" title="Kennedy, p. 323" /> }}
 
-> Ils avaient également décidé de s'installer plus confortablement et demandèrent aux hommes de leur confectionner une résidence suivant leurs plans. C'est ce qui est dicté au chapitre XXVI de l'Exode. Dans cette résidence ils devaient rencontrer les représentants des hommes : c'est la tente du rendez-vous où les hommes apportaient nourriture et présents en gage de soumission.
->
-> *They had also decided to settle more comfortably and asked men to fashion a residence for them according to their plans. This is what is dictated in chapter XXVI of Exodus. In this residence they were to meet the representatives of men: it is the tent of meeting, where men brought food and presents as a pledge of submission.* (TBWTT-3:36)
+## Later history in the Bible
 
-{% <claim type="framework" id="woh-claim-0075"> %}The canon reads the Tabernacle as a residence built to the creators' plans, the meeting place between the creators and the people's representatives, and the place where food and goods were delivered{% </claim> %}. The "pattern" shown on the mountain becomes, on this reading, a set of plans. The offerings become provisioning. The canon extends the reading to the Levitical rules on who may approach: it says that the beginning of Leviticus "explains how the foods offered to the creators must be brought for their provisioning". It quotes Leviticus 21:17, where a descendant of Aaron with a blemish may not approach to offer "the food of his God", as a rule governing who came before the creators (TBWTT-3:43–45).
+After the conquest the people “set up the tent of meeting” at Shiloh ({% <libref book="joshua" chapter={18} verse={1}> %}Joshua 18:1{% </libref> %}).
+In the stories of Samuel the sanctuary there has a doorpost and is called a temple ({% <libref book="1-samuel" chapter={1} verse={9}> %}1 Samuel 1:9{% </libref> %}), though one verse names the tent of meeting ({% <libref book="1-samuel" chapter={2} verse={22}> %}2:22{% </libref> %}) in words that the Greek translation lacks.{{ <cite id="wellhausen-prolegomena" text="[5]" title="Prolegomena, chapter I" /> }}
+A psalm says that God “forsook the tabernacle of Shiloh, The tent which he placed among men” ({% <libref book="psalms" chapter={78} verse={60}> %}Psalm 78:60{% </libref> %}).
+At Nob, David receives holy bread from the priest, but no tent is mentioned ({% <libref book="1-samuel" chapter={21} verse={1}> %}1 Samuel 21:1–6{% </libref> %}).
 
-### Face to face, and the suit
+David houses the Ark in a new tent in Jerusalem.
+Only Chronicles, a work of the fifth or fourth century BCE, says that the tent of Moses and its bronze altar then stood at Gibeon ({% <libref book="1-chronicles" chapter={21} verse={29}> %}1 Chronicles 21:29{% </libref> %}; {% <libref book="2-chronicles" chapter={1} verse={3}> %}2 Chronicles 1:3–5{% </libref> %}).{{ <cite id="3" text="[3]" title="Later biblical passages" /> }}
+At the dedication of Solomon's Temple the priests bring up “the ark of YHWH, and the tent of meeting, and all the holy vessels that were in the tent” ({% <libref book="1-kings-woh" chapter={8} verse={4}> %}1 Kings 8:4{% </libref> %}).
+After that the tent disappears from the narrative.
 
-The canon quotes Exodus 33:9 and 33:11, the cloud at the door of the tent and Yahweh speaking with Moses "face to face, as a man speaketh unto his friend", and glosses it: "Just as today I can speak to you and you can speak to me, man to man" (TBWTT-3:38–40). It then sets beside it the refusal of Exodus 33:20, "Thou canst not see my face: for there shall no man see me, and live". {% <claim type="framework" id="woh-claim-0075"> %}The canon resolves the two verses through a difference of atmosphere between the planets: a human could meet [Yahweh](../yahweh/) at the tent only while the creator was protected by a suit{% </claim> %} (TBWTT-3:41–42).
+The Mishnah, compiled around 200 CE, orders these places into a sequence: Gilgal, Shiloh, where the tent stood on stone walls, then Nob, Gibeon and Jerusalem.
+The Talmud adds that the tent was stored under the Temple.{{ <cite id="17" text="[17]" title="Zebahim 112b; Sotah 9a" /> }}
+The American scholar Richard Elliott Friedman argued in 1980 that it was set up inside the Temple, beneath the wings of the great cherubim.{{ <cite id="4" text="[4]" title="Homan, on Friedman" /> }}
 
-### Two modes of contact
+## Origin and date
 
-The canon distinguishes two ways the creators kept in touch with Israel's leaders. Telepathy was possible "only when the Elohim were in proximity to Earth". When they were on their distant planet or elsewhere, they used "a transmitter-receiver that was carried in the 'ark of God'" (TBWTT-3:95–96). The tent of meeting belongs to the first mode: presence and direct exchange while the creators were near. {% <claim type="framework" id="woh-claim-0040"> %}The Ark, kept within the Tabernacle, is read as a communication device for the times the creators were far away{% </claim> %}. That reading is the [Ark of the Covenant](../ark-of-the-covenant/) entry's, and it extends to that one artifact only. The altars, the table and the laver have no framework reading.
+### A copy of the Temple
 
-The lampstand of Exodus 25:31–40 has its own reading. {% <claim type="framework" id="woh-claim-0069"> %}The canon calls the seven-branched lampstand the lost memory of a console at the creators' headquarters, whose seven indicator lights kept contact with their other bases and with the craft in orbit{% </claim> %} (TBWTT-3:294). The [Menorah](../menorah/) entry treats that reading and its alternatives.
+The German scholar Julius Wellhausen gave the critical view its classic form in 1878: “the tabernacle is the copy, not the prototype, of the temple at Jerusalem”.
+He argued that the books of Samuel and Kings know nothing of such a tent, and that its features betray the model.
+A wooden altar plated with bronze, for example, would burn, and makes sense only as a portable version of Solomon's.
+He did accept that a simple tent had sheltered the Ark.{{ <cite id="wellhausen-prolegomena" text="[5]" title="Prolegomena, chapter I" /> }}
 
-### What the reading does not claim
+This remains the starting point of the debate.
+Collins writes that most scholars find the structure too elaborate for the desert.
+He adds that it does not match what is known of the Jerusalem Temple, and may reflect a later shrine, perhaps at Shiloh, or a pure ideal.{{ <cite id="8" text="[8]" title="Collins, pp. 91–92" /> }}
+Isaac S. D. Sassoon turns Wellhausen's argument around: the Priestly writers, working after the exile, promoted a movable tent because they opposed rebuilding the Temple.{{ <cite id="12" text="[12]" title="Sassoon" /> }}
 
-The canon draws on both tent traditions at once. It cites Exodus 26 for the residence, which belongs to the Priestly Mishkan, and Exodus 33 for the face-to-face meetings, which belongs to the tent outside the camp. The framework registers that the canon merges the two. It does not settle the source-critical question of how they relate, and it offers no reconstruction of the structure, its materials or its dimensions beyond what the canon states.
+### Tents of the ancient Near East
 
-The canon reads the "glory" as the creators' craft at Sinai. It quotes Exodus 24:17, the glory "like devouring fire on the top of the mount", and says that the craft "takes on a coloring similar to that of fire" when it departs (TBWTT-3:32–33). It does not make that reading of the cloud and glory that fill the Tabernacle at Exodus 40:34–38, and the framework does not extend it there.
+In 1947 the American scholar Frank Moore Cross argued from ancient texts and images that the description rests on records of an actual tent.
+He did not mean a tent in the wilderness, and suggested the one that David pitched for the Ark in Jerusalem.{{ <cite id="7" text="[7]" title="Cross, cited through Homan" /> }}
+Michael M. Homan, author of a book on tents in the Bible (2002), holds that the evidence found since then favors a real structure.{{ <cite id="4" text="[4]" title="Homan, The Tabernacle in Its Ancient Near Eastern Context" /> }}
 
-The canon heads its account of Solomon's Temple "the first residence for the reception of the Elohim" (TBWTT-3:102), which sits uneasily beside its calling the tent a residence. The framework records no line of continuity running from the Tabernacle through the Temples, and the Tabernacle reading carries no claim about the [Embassy](../embassy/).
+- At Ugarit in Syria, in the Late Bronze Age, the god El lives in a tent, and the poems use the same words for it as Exodus: *ahl*, *mškn* and *qrš*, the term for the frames.
+- Texts of the eighteenth century BCE from Mari, on the Euphrates, mention a large tent with heavy frames called *qersū*.
+- In the tomb of Tutankhamun, in the fourteenth century BCE, a cloth pall hung over a gilded wooden frame.
+- Reliefs of the camp of Ramesses II at the battle of Qadesh, in the thirteenth century BCE, show a court twice as long as wide and open to the east, with a long tent and an inner square room, where winged figures flank the king's name.
 
-## Alternatives and critical views
+At Timna, north of the Gulf of Aqaba, a shrine of the Egyptian goddess Hathor was taken over by Midianites in the twelfth century BCE and covered with a tent.
+Excavators found the pole holes, masses of red and yellow cloth and a copper snake.{{ <cite id="4" text="[4]" title="Homan, The Tabernacle in Its Ancient Near Eastern Context" /> }}{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[14]" title="s.v. Serpent" /> }}
+Collins adds that the Phoenicians carried tent shrines into battle and that such shrines survived into modern times.{{ <cite id="8" text="[8]" title="Collins, p. 91" /> }}
 
-**Priestly retrojection.** On the Wellhausen line, the Tabernacle of Exodus 25–31 and 35–40 is the priestly writer's Temple projected into the wilderness. No desert structure stands behind the specifications, and a reading that treats them as a builder's plans takes a theological composition for a technical document.
+The Egyptologist Kenneth Kitchen argued in 2003 that the materials and craftsmanship fit Egypt in the Late Bronze Age, the period in which the story of Moses is often set.{{ <cite id="4" text="[4]" title="Homan, on Kitchen" /> }}
+The parallels show that such tents existed and could be carried.
+They do not show that this one did, and Collins, who accepts that early Israel may have had a tent shrine, doubts that it served all the tribes.{{ <cite id="8" text="[8]" title="Collins, p. 92" /> }}
 
-**Two tents.** Source critics separate the oracle tent pitched outside the camp (Exodus 33:7–11; Numbers 11–12) from the Priestly Mishkan at the camp's centre. On this view, the canon's reading depends on a harmonization the texts themselves resist, since it takes its plans from one tradition and its face-to-face meetings from the other.
+### Date of the text
 
-**Cultic idiom.** "The bread of his God" (Leviticus 21:17, in the ASV wording) and "my food for my offerings made by fire, of a sweet savor unto me" (Numbers 28:2) belong to the ordinary vocabulary of ancient Near Eastern temple cult, in which offerings are spoken of as the deity's food. Read this way, the language expresses a theology of divine dwelling and says nothing about the provisioning of resident beings. This objection is aimed directly at the provisioning clause.
+Most scholars date the Priestly writings to the sixth or fifth century BCE.
+A minority, among them the Hebraist Gary Rendsburg, places them before the exile, chiefly because their Hebrew looks older than that of {% <wiki slug="ezekiel"> %}Ezekiel{% </wiki> %}.{{ <cite id="9" text="[9]" title="Rendsburg, p. 60" /> }}
+Critics answer that late writers can use old language and old material.{{ <cite id="10" text="[10]" title="Hornkohl, pp. 12–14" /> }}
 
-**Speculation lineage.** Susan J. Palmer, the Canadian sociologist of new religious movements, studies the Raëlian movement in *Aliens Adored* (2004), including its reading of the Bible as an account of extraterrestrial contact. Critics place the residence-and-provisioning reading within the 1970s ancient-astronaut register: on that view the reading reflects the interests of its period, and the texts do not yield it. The same objection is raised against the Ark reading.
+## Interpretation
+
+### Jewish
+
+Philo of Alexandria, in the first century CE, explained the four colors of the hangings as the four elements and the seven lamps as the seven planets.{{ <cite id="15" text="[15]" title="Life of Moses 2.88; 2.102–105" /> }}
+Josephus, at the end of that century, called the whole “an imitation of the system of the world”: the outer rooms are land and sea, and the inner one is heaven, closed to human beings.{{ <cite id="16" text="[16]" title="Antiquities 3.6.4; 3.7.7" /> }}
+
+Other readers start from the wording of Exodus.
+Moses sees the finished work and blesses it (39:43) and “finished the work” (40:33), as God does at the end of the {% <wiki slug="genesis"> %}creation story{% </wiki> %}, and the instructions come in seven speeches that close with the Sabbath.{{ <cite id="18" text="[18]" title="Cohn, on Sarna and Kearney" /> }}
+The Talmud says that the builder Bezalel knew how to combine the letters by which heaven and earth were made.{{ <cite id="11" text="[11]" title="Hefter, on Berakhot 55a" /> }}
+A midrash lets the gold of the Tabernacle atone for the gold of the calf, and Rashi (about 1040–1105) placed the command after that sin.
+Nahmanides, in the thirteenth century, kept the order of the text and took the tent as the continuation of Sinai.{{ <cite id="19" text="[19]" title="Kirzane" /> }}
+The philosopher Maimonides (1138–1204) explained sanctuary, priests and sacrifices as a concession to the habits of worship that Israel had learned in Egypt.{{ <cite id="26" text="[26]" title="Seeskin, on Guide of the Perplexed 3.32" /> }}
+
+The rabbis also connected the thirty-nine kinds of work forbidden on the Sabbath with the work of the Tabernacle.{{ <cite id="20" text="[20]" title="Bin-Nun" /> }}
+Of the divine presence they said that “to every place to which they were exiled the Shechinah went with them”.{{ <cite id="17" text="[17]" title="Megillah 29a" /> }}
+
+### Samaritan
+
+Samaritans hold Mount Gerizim, not Jerusalem, to be the chosen place, and their medieval chronicles describe the sanctuary at Shiloh as the seat of a breakaway faction.{{ <cite id="25" text="[25]" title="Anderson and Giles, p. 8" /> }}
+Josephus reports that around 36 CE a man promised to show a crowd the sacred vessels that Moses had buried on the mountain; the Roman governor Pilate had many of them killed.{{ <cite id="16" text="[16]" title="Antiquities 18.4.1" /> }}
+
+### Christian
+
+The Epistle to the {% <wiki slug="hebrews"> %}Hebrews{% </wiki> %}, of the first century CE, calls the earthly service “a copy and shadow of the heavenly things” and cites the pattern shown on the mountain ({% <libref book="hebrews" chapter={8} verse={5}> %}Hebrews 8:5{% </libref> %}).
+Christ enters “the greater and more perfect tabernacle, not made with hands” ({% <libref book="hebrews" chapter={9} verse={11}> %}9:11{% </libref> %}).{{ <cite id="the-epistle-to-the-hebrews" text="[22]" title="Hebrews 8:1–5; 9:1–12" /> }}
+The Gospel of John says that the Word “dwelt among us”, with a Greek verb formed from the word for tent ({% <libref book="john" chapter={1} verse={14}> %}John 1:14{% </libref> %}).
+In Catholic churches the tabernacle is the locked case for the consecrated bread.{{ <cite id="23" text="[23]" title="Catholic Encyclopedia, Tabernacle" /> }}
+
+## In Wheel of Heaven
+
+*The Book Which Tells the Truth* (1974) reads the sanctuary as a residence in the ordinary sense.
+{% <claim type="framework" id="woh-claim-0075"> %}A team of {% <wiki slug="elohim"> %}Elohim{% </wiki> %} staying on Earth “asked men to fashion a residence for them according to their plans”, and there received the people's representatives, who brought “food and presents as a pledge of submission”{% </claim> %} ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={36}> %}3:36{% </libref> %}).
+The offerings are provisions, where Exodus and Leviticus speak of worship, and the rules of Leviticus 21 decide who may appear before the visitors ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={43}> %}3:43–45{% </libref> %}).
+Moses speaks with {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %} “man to man”; the warning that no one can see his face refers to the different atmosphere of the two planets, against which a suit protected him ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={40}> %}3:40–42{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[24]" title="The Book Which Tells the Truth 3:32–45" /> }}
+
+The book draws on Exodus 26 and Exodus 33 together and treats the two tents as one.
+{% <claim type="framework" id="woh-claim-0040"> %}For the times when the Elohim were far away it describes a transmitter carried in the Ark{% </claim> %} ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={95}> %}3:95–96{% </libref> %}).
+
+Wheel of Heaven infers from this that the measurements of Exodus are a client's specification for a building.
+On this reading the pattern shown on the mountain was a plan, and the tent was real.
