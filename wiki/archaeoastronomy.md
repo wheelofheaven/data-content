@@ -1,415 +1,231 @@
 +++
 title = "Archaeoastronomy"
 slug = "archaeoastronomy"
-description = "Archaeoastronomy is the interdisciplinary study of how ancient and pre-modern cultures observed the sky, encoded that knowledge in their architecture and calendars, and wove it into their cosmologies. Drawing on archaeology, anthropology, astronomy, and the history of science, it reads monuments, artifacts, texts, and living traditions against reconstructions of the ancient sky. The field emerged through Norman Lockyer's Egyptian temple-alignment work (The Dawn of Astronomy, 1894), Alexander Thom's mid-century surveys of British megaliths, and Gerald Hawkins's Stonehenge Decoded (1965), maturing into a peer-reviewed discipline that separates rigorous statistical alignment studies from the speculative lost-civilization readings at its fringe. The Wheel of Heaven framework treats archaeoastronomy as the empirical discipline most directly relevant to its precessional-age chronology, and reads the cross-cultural record of solstice, stellar, and precessional alignments as consistent with astronomical knowledge taught to early cultures by the exiled creators rather than discovered independently."
+description = "Archaeoastronomy studies how past societies watched the sky and built it into monuments and calendars: its history, methods, best cases and known failures."
 template = "wiki-page.html"
 toc = true
 
 [extra]
 same_as = ["https://www.wikidata.org/wiki/Q463923", "https://en.wikipedia.org/wiki/Archaeoastronomy"]
 category = "Methodology"
-claim_type = "inferred"
+claim_type = "direct"
 core_claim_ids = ["woh-claim-0014"]
 core_versions = { woh-claim-0014 = "0.1.0" }
-editorial_pass = "2026-07"
+editorial_pass = "2026-12"
 entry_type = "concept"
-alternative_names = ["archaeoastronomy", "astroarchaeology (earlier term)", "cultural astronomy (broader contemporary term)", "ethnoastronomy (related discipline)", "astronomy in culture (alternative designation)", "archéoastronomie (French)", "Archäoastronomie (German)"]
-timeline = ["age-of-leo", "age-of-cancer", "age-of-gemini", "age-of-taurus", "age-of-aries", "age-of-pisces", "age-of-aquarius"]
+summary = "Archaeoastronomy is the study of how past societies observed and used the sky, chiefly through the monuments, objects and texts they left. It tests alignments by measuring them against the horizon and the ancient sky, by comparing groups of similar monuments, and by looking for cultural evidence. Orientation to the solstices and to sunrise is well established at many sites, while claims of high precision, of observatories and of dates read from the stars have often failed."
+alternative_names = ["Cultural astronomy", "Astroarchaeology", "Astro-archaeology"]
+timeline = ["leo", "cancer", "gemini", "taurus", "aries", "pisces", "aquarius"]
 see_also = [
-    { title = "Hamlet's Mill", path = "wiki/hamlets-mill", description = "The precessional-encoding hypothesis whose ancient astronomical claims archaeoastronomy is equipped to test." },
-    { title = "World Age", path = "wiki/world-age", description = "The precessional-age structure that depends on ancient cultures possessing precessional knowledge." },
-    { title = "Zodiac", path = "wiki/zodiac", description = "The constellational framework whose ancient reckoning archaeoastronomy documents through site alignments." },
-    { title = "Ancient Astronaut Hypothesis", path = "wiki/ancient-astronaut-hypothesis", description = "The interpretive tradition the corpus threads against mainstream archaeoastronomy on pre-Hipparchean awareness." },
-    { title = "Ancient Builders", path = "wiki/ancient-builders", description = "The megalithic and temple constructors whose astronomical alignments the discipline field-surveys." },
-    { title = "Sacred Geometry", path = "wiki/sacred-geometry", description = "The architectural-mathematical encoding of celestial knowledge the discipline reads at aligned sites." },
-    { title = "Göbekli Tepe", path = "wiki/gobekli-tepe", description = "The ~9600 BCE sanctuary at the centre of the Pillar 43 archaeoastronomy debate." },
-    { title = "Graham Hancock", path = "wiki/graham-hancock", description = "The writer whose books popularized — and provoked debate over — the archaeoastronomical reading of ancient sites." },
-    { title = "Great Sphinx", path = "wiki/great-sphinx", description = "The equinox-facing lion monument at the centre of the older-dating and Age-of-Leo argument." },
-    { title = "Orion Correlation", path = "wiki/orion-correlation", description = "Bauval's Giza–Orion ground-map thesis and the c. 10,500 BCE dating." },
-    { title = "John Anthony West", path = "wiki/john-anthony-west", description = "West and Schwaller's symbolist Egypt and the precession-tracked iconography claim." }
+    { title = "Precession", path = "/wiki/precession/", description = "The slow shift of Earth's axis that moves the stars against the horizon." },
+    { title = "Hamlet's Mill", path = "/wiki/hamlets-mill/", description = "The 1969 book that argued myths record precession." },
+    { title = "Göbekli Tepe", path = "/wiki/gobekli-tepe/", description = "An early Neolithic site with a disputed astronomical reading." },
+    { title = "Orion Correlation", path = "/wiki/orion-correlation/", description = "The proposal that the Giza pyramids map the Belt of Orion." },
+    { title = "Great Sphinx", path = "/wiki/great-sphinx/", description = "The colossal statue at Giza and the debate about its date." },
+    { title = "Sacred Geometry", path = "/wiki/sacred-geometry/", description = "Religious meaning given to shapes, numbers and proportions." },
+    { title = "List of Megalithic Sites", path = "/wiki/list-of-megalithic-sites/", description = "Large stone monuments by region and date." },
+    { title = "Zodiac", path = "/wiki/zodiac/", description = "The belt of constellations along the Sun's yearly path." },
+]
+references = [
+    { title = "Pushing back the frontiers or still running around the same circles? ‘Interpretative archaeoastronomy’ thirty years on, in Archaeoastronomy and Ethnoastronomy: Building Bridges between Cultures (IAU Symposium 278)", author = "Clive L. N. Ruggles", date = "2011", locator = "pp. 1–18", url = "https://doi.org/10.1017/S1743921311012427", note = "Read directly. A review of the field's methods by one of its leading scholars." },
+    { title = "Astronomy and Stonehenge, Proceedings of the British Academy 92", author = "Clive Ruggles", date = "1997", locator = "pp. 203–229", url = "https://www.thebritishacademy.ac.uk/documents/3920/92p203.pdf", note = "Read directly." },
+    { title = "Archaeoastronomy and Ethnoastronomy So Far, Current Anthropology 14(4)", author = "Elizabeth Chesley Baity", date = "1973", locator = "pp. 389–449", note = "Read in an online scan for the choice of the field's name." },
+    { title = "Stonehenge and Other British Stone Monuments Astronomically Considered", author = "Norman Lockyer", date = "1906", locator = "the chapter on the solar observations made at Stonehenge in 1901", url = "https://www.gutenberg.org/ebooks/62342", note = "Read directly at Project Gutenberg. Reprints the paper by Lockyer and F. C. Penrose." },
+    { title = "Sun and moon stones", author = "The Royal Society", date = "2024", url = "https://royalsociety.org/blog/2024/05/sun-and-moon-stones/", note = "Read directly. An article from the Society's library on early studies of Stonehenge by its Fellows." },
+    { title = "On the orientation of ancient Egyptian temples: (1) Upper Egypt and Lower Nubia, Journal for the History of Astronomy 36", author = "Mosalam Shaltout and Juan Antonio Belmonte", date = "2005", locator = "pp. 273–298", url = "https://webs.um.es/bussons/arqueoastronomia.pdf", note = "Read directly in an online copy, whose own page numbers (1–26) are used in the citations." },
+    { title = "Stonehenge (letters), The New York Review of Books, August 18, 1966", author = "Gerald S. Hawkins and R. J. C. Atkinson", date = "1966", url = "https://www.nybooks.com/articles/1966/08/18/stonehenge/", note = "Read directly. Hawkins's answer to Atkinson's review of Stonehenge Decoded, with Atkinson's reply." },
+    { title = "Cosmology, calendars and society in Neolithic Orkney: a rejoinder to Euan MacKie, Antiquity 74", author = "Clive Ruggles and Gordon Barclay", date = "2000", locator = "pp. 62–74", url = "https://doi.org/10.1017/S0003598X00066151", note = "Read directly. Critical of Thom and MacKie; MacKie's papers are cited through it." },
+    { title = "Purpose and history", author = "European Society for Astronomy in Culture", url = "https://www.archeoastronomy.org/content/about-seac/purpose.html", note = "Read directly on the society's website." },
+    { title = "Establishment of ISAAC", author = "Clive Ruggles and Stephen McCluskey", date = "1996", url = "https://terpconnect.umd.edu/~tlaloc/archastro/isaacestab.html", note = "Read directly at the Center for Archaeoastronomy, University of Maryland." },
+    { title = "Orientations of dolmens of Western Europe, Complutum 20(2)", author = "Michael Hoskin", date = "2009", locator = "pp. 165–175", note = "Read directly." },
+    { title = "Winter Solstice Phenomenon at Newgrange: Research Report", author = "Frank Prendergast", date = "2024", locator = "pp. 12–20", url = "https://newgrange.com/pdf/newgrange-winter-wolstice-research-report.pdf", note = "Read directly. Written for Ireland's National Monuments Service. The papers of O'Kelly, Patrick (1974), Ray (1989) and Silva (2020) are cited through it." },
+    { title = "The social and ritual context of horizon astronomical observations at Chankillo, in IAU Symposium 278", author = "Iván Ghezzi and Clive Ruggles", date = "2011", locator = "pp. 144–153", url = "https://doi.org/10.1017/S1743921311012567", note = "Read directly. The first report, in Science 315 (2007), is cited through it." },
+    { title = "The Orientations of the Giza Pyramids and Associated Structures, Journal for the History of Astronomy 45(3)", author = "Erin Nell and Clive Ruggles", date = "2014", locator = "pp. 304–360; Tables 1b and 3b of the preprint", url = "https://arxiv.org/abs/1302.5622", note = "Read in the authors' preprint of 2013." },
+    { title = "Archaeoastronomy and the alleged ‘Stonehenge calendar’, Antiquity 97", author = "Giulio Magli and Juan Antonio Belmonte", date = "2023", url = "https://arxiv.org/abs/2211.07981", note = "Read in the authors' preprint. Darvill's original article, Keeping time at Stonehenge (Antiquity 96, 2022), is cited through it." },
+    { title = "Times they are a-changin’: a response to Magli and Belmonte, Antiquity 97", author = "Timothy Darvill", date = "2023", locator = "pp. 752–754", note = "Read directly." },
+    { title = "Equinoctial Sun and Astronomical Alignments in Mesoamerican Architecture: Fiction and Fact, Ancient Mesoamerica 34", author = "Ivan Šprajc", date = "2023", locator = "pp. 281–297", url = "https://doi.org/10.1017/S0956536121000419", note = "Only the published abstract was read." },
+    { title = "Pyramid Marketing Schemes, Sky & Telescope, February 1997", author = "E. C. Krupp", date = "1997", url = "https://www.hallofmaat.com/orioncorrelation/pyramid-marketing-schemes/", note = "Read in an online reprint." },
+    { title = "The Sphinx Blinks, Sky & Telescope, March 2001", author = "E. C. Krupp", date = "2001", url = "https://www.hallofmaat.com/orioncorrelation/the-sphinx-blinks/", note = "Read in an online reprint. The books of Bauval and Hancock are cited through Krupp." },
+    { title = "On the possible discovery of precessional effects in ancient astronomy", author = "Giulio Magli", date = "2004", locator = "sections 1, 3 and 5", url = "https://arxiv.org/abs/physics/0407108", note = "Read directly. An unrefereed preprint, sympathetic to early discovery." },
+    { id = "more-than-a-vulture-a-response-to-sweatman-and-tsikritsis-mediterranean-archaeol", locator = "pp. 57–63", note = "Not opened for this page. Cited through the entry Göbekli Tepe, which sets out both sides." },
+    { id = "the-book-which-tells-the-truth", locator = "2:10", note = "The dictated Messages, quoted from the library edition." },
+    { title = "The Nebra Sky Disc", author = "European Space Agency", date = "2022", url = "https://www.esa.int/media/the-nebra-sky-disc", note = "Read directly. The text is by the State Museum of Prehistory in Halle, which keeps the disc." },
+    { title = "Study casts doubt on 'sky disk' thought to be oldest representation of the heavens", author = "Live Science", date = "2020", url = "https://www.livescience.com/famous-nebra-sky-disk-debate.html", note = "Read directly. The study by Rupert Gebhard and Rüdiger Krause, and the reply from Halle, are cited through it." },
+    { title = "Origins of the ancient constellations: I. The Mesopotamian traditions, Journal of the British Astronomical Association 108", author = "John H. Rogers", date = "1998", locator = "pp. 9, 20", url = "https://articles.adsabs.harvard.edu/pdf/1998JBAA..108....9R", note = "Read directly in the scan at the NASA Astrophysics Data System." },
+    { title = "Maya Numeration, Computation, and Calendrical Astronomy, in the Dictionary of Scientific Biography", author = "Floyd G. Lounsbury", locator = "sections I and IV", url = "https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/maya-numeration-computation-and-calendrical-astronomy", note = "Read directly in the online edition." },
+    { title = "El Sol en Chichén Itzá y Dzibilchaltún: la supuesta importancia de los equinoccios en Mesoamérica, Arqueología Mexicana 149", author = "Ivan Šprajc and Pedro Francisco Sánchez Nava", date = "2018", locator = "pp. 26–29", url = "https://iaps.zrc-sazu.si/sites/default/files/sprajcsol_chichen_dzibilchaltun_am149.pdf", note = "Read directly, in Spanish." },
+    { title = "Maeshowe Chambered Cairn: history and stories", author = "Historic Environment Scotland", url = "https://www.historicenvironment.scot/visit/all/maeshowe-chambered-cairn/history-and-stories/", note = "Read directly." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Interdisciplinary scientific field studying the astronomical knowledge, practices, and beliefs of ancient and pre-modern cultures; the empirical discipline most directly relevant to the corpus chronological framework"],
-    ["disciplinary_emergence", "Sir Norman Lockyer (*The Dawn of Astronomy*, 1894); Alexander Thom (1950s–1970s); Gerald Hawkins (*Stonehenge Decoded*, 1965); consolidation into a distinct discipline through the 1960s–1970s"],
-    ["principal_methodological_framework", "Green vs. brown archaeoastronomy distinction (Ruggles): statistical-quantitative analysis of site samples (green) vs. intensive cultural-ethnographic reading of single sites (brown)"],
-    ["principal_research_methods", "Field surveys with theodolite measurements of alignment azimuths; astronomical reconstruction of ancient skies; ethnographic and ethnohistorical work; statistical analysis of alignment populations; computational simulation of ancient celestial conditions; integrated archaeological-astronomical analysis"],
-    ["principal_documented_phenomena", "Solar alignments (solstices, equinoxes, cross-quarter days); lunar alignments (18.6-year lunar standstill cycle); stellar alignments (Sirius heliacal rising, Orion, Pleiades, others); planetary alignments (Venus principally); precessional content (contested degree); calendar-mathematical content; broader cosmological-religious content"],
-    ["principal_corpus_engagement", "Mainstream archaeoastronomy as the empirical foundation for the corpus chronological framework; the *Hamlet's Mill* precessional-encoding hypothesis as the load-bearing methodological commitment; pre-Hipparchean precessional awareness, taught through creator contact, as the corpus's distinctive claim"],
-    ["distinguished_from", "Astrology (the tradition of celestial-terrestrial correspondence); the history of astronomy (the study of astronomical knowledge chiefly through written records); pseudo-archaeoastronomy (the alternative tradition whose method mainstream archaeoastronomy criticizes)"],
-    ["status_in_framework", "The empirical discipline most relevant to the corpus chronological framework; adopts the *Hamlet's Mill* hypothesis as inferred infrastructure; distinguishes rigorous archaeoastronomy from the speculative alternative tradition while reading both fairly"],
+    ["type", "Field of study between archaeology, astronomy and anthropology"],
+    ["subject", "How past societies observed the sky and what they did with it"],
+    ["name", "Adopted in print by Elizabeth Chesley Baity in 1973, after Euan MacKie"],
+    ["early_work", "William Stukeley at Stonehenge (1720); Norman Lockyer, *The Dawn of Astronomy* (1894)"],
+    ["evidence", "Orientations, horizon surveys, texts, images, living traditions"],
+    ["secure_cases", "Newgrange, Stonehenge's main axis, the dolmens of the Alentejo, Chankillo"],
+    ["societies", "European Society for Astronomy in Culture (1992); ISAAC (1996)"],
 ]
 +++
 
-**Archaeoastronomy** is the interdisciplinary study of how ancient and
-pre-modern cultures watched the sky — how they observed the Sun, Moon, planets,
-and stars, encoded what they learned in their monuments and calendars, and wove
-it into their cosmologies and religions. It sits where archaeology,
-anthropology, astronomy, and the history of science meet: its practitioners
-survey the orientation of temples and tombs, read ancient astronomical texts and
-instruments, work with the living sky-knowledge of surviving cultures, and
-reconstruct by computation what a given horizon looked like on a given date
-thousands of years ago. In the Wheel of Heaven framework it is the empirical
-discipline most directly relevant to the corpus's
-[precessional-age chronology](../world-age/) — the field best equipped to ask
-whether ancient cultures could have known what the framework claims they were
-taught.
-
-## The discipline
-
-The word joins Greek *archaios* ("ancient") to *astronomia* ("the law of the
-stars"). It came into general use only in the 1970s, when the scattered study of
-ancient sky-lore consolidated into a discipline with journals, conferences, and
-a shared method; the older term *astroarchaeology* and the broader label
-*cultural astronomy* — which folds in the ethnoastronomy of living traditions
-and the text-based history of astronomy — both still circulate.
-
-The field remembers a handful of founders. **Norman Lockyer** (1836–1920), the
-solar physicist who founded the journal *Nature*, opened the subject in *The
-Dawn of Astronomy* (1894) by measuring the alignments of Egyptian temples to the
-rising and setting of the Sun and of bright stars. **Alexander Thom**
-(1894–1985), a Scottish engineer, surveyed some six hundred British and Breton
-megalithic sites between the 1930s and the 1970s with a theodolite's precision,
-arguing for systematic solar and lunar alignments, a standard "megalithic yard,"
-and deliberate geometric design. **Gerald Hawkins** put Stonehenge through an
-early computer in *Stonehenge Decoded* (1965). From the 1970s the discipline
-matured: **Anthony Aveni** built the archaeoastronomy of Mesoamerica in
-*Skywatchers of Ancient Mexico* (1980); **Clive Ruggles** systematized its
-methods for the British Isles and edited the three-volume *Handbook of
-Archaeoastronomy and Ethnoastronomy* (2015); **Edwin Krupp**, director of
-Griffith Observatory, carried it to a wide readership in *Echoes of the Ancient
-Skies* (1983).
-
-Ruggles also gave the field the vocabulary it uses to police itself. **Green
-archaeoastronomy** tests statistical samples of many sites, asking whether a
-population of alignments departs from chance; **brown archaeoastronomy** reads
-single sites deeply in their cultural and ethnographic context. (The colors are
-simply those of two conference-proceeding covers; Aveni proposed the split in
-1989 and Ruggles named it.) The distinction matters because it separates the
-discipline's cautious, falsifiable core — theodolite surveys, corrections for
-horizon height and atmospheric refraction, controls for chance — from the
-temptation the subject constantly invites: to find an alignment wherever one
-goes looking for it.
-
-By the end of the twentieth century the field had the apparatus of a mature
-discipline: the International Society for Archaeoastronomy and Astronomy in
-Culture (ISAAC, founded 1996), the "Oxford" international conferences held since
-1981, the European Society for Astronomy in Culture, and a peer-reviewed
-literature spread across the *Journal for the History of Astronomy*, the
-*Journal of Astronomical History and Heritage*, and *Culture and Cosmos*.
-
-## The documented record
-
-Mainstream archaeoastronomy has established, to a standard of evidence its own
-critics accept, that many ancient cultures observed the sky with real
-sophistication.
-
-**Solar alignments** are the best-attested category. Stonehenge (c. 3000–2000
-BCE) is built along the axis of the midsummer sunrise and midwinter sunset; at
-Newgrange in Ireland (c. 3200 BCE) the winter-solstice sunrise runs the length
-of the passage to light the inner chamber, and Maeshowe in Orkney catches the
-solstice sunset the same way. The great temple at Karnak frames the midwinter
-sunrise, and at Ramesses II's temple at Abu Simbel the Sun reaches the inner
-sanctuary only twice a year. At Chichén Itzá the equinox sun throws a serpent of
-light and shadow down the balustrade of El Castillo; at Teotihuacan the whole
-city is laid out some 15.5° east of true north, an orientation still argued over
-but clearly tied to the sky. Between the solstices and equinoxes, the
-**cross-quarter days** mark themselves at many British and Irish sites.
-**Lunar alignments** turn on the 18.6-year
-cycle of lunar standstills — the slow swing of the Moon's rising points out to
-their extremes and back — recorded at the Callanish stones in the Outer Hebrides
-and across the Orkney complexes. To recognize an 18.6-year period at all is
-itself evidence of sustained, multi-generational observation.
-
-**Stellar alignments** recur across unrelated cultures. Egypt tied its civil
-calendar to the heliacal rising of Sirius — the Sothic cycle that heralded the
-Nile flood — and the Old Kingdom builders gave the Great Pyramid its near-perfect
-cardinal orientation and aimed its shafts at the pole star of their epoch,
-Thuban (α Draconis), which precession then held close to the celestial pole.
-Orion, identified in Egypt with Osiris, and the Pleiades, tracked from Greece to
-Mesoamerica to Polynesia, appear again and again. **Planetary work** is dominated
-by the Maya, whose Dresden Codex tabulates the 584-day cycle of Venus to a
-precision matching the modern value, alongside the interlocking Long Count,
-Tzolkin, and Haab calendars.
-
-The written and mechanical record is equally concrete: the Babylonian
-star-catalogue **MUL.APIN** (compiled c. 1000 BCE) and the long series of
-Babylonian astronomical diaries; the **Antikythera mechanism** (c. 100 BCE), a
-geared bronze device that modeled the Sun, Moon, and eclipse cycles; the Bronze
-Age **Nebra sky disc**; the **Dendera zodiac** of Ptolemaic Egypt. The same
-attentiveness reaches well beyond these centers. In the Andes the Inca aligned
-the Torreón at Machu Picchu to the June-solstice sunrise and ran the Cusco
-*ceque* system of sightlines out to sacred points on the horizon; China kept the
-longest continuous astronomical record in human history and mapped the sky into
-twenty-eight lunar mansions; the Vedic *Jyotisha* tradition and the geometric
-*Shulba Sutras* carried astronomical mathematics in India; and Polynesian
-navigators crossed thousands of kilometers of open ocean by a memorized system
-of stars, swells, and horizon-rising points.
-
-**Precession of the equinoxes** — the roughly 26,000-year wobble of Earth's axis
-that slides the equinox point slowly backward through the zodiac — is the one
-category where the history is genuinely contested. The standard account credits
-its discovery to **Hipparchus** around 128 BCE; whether any culture recognized
-it earlier is the open question on which the framework's reading turns (see
-[Precession](../precession/) and [Hamlet's Mill](../hamlets-mill/)).
-
-One site sits on the seam between the discipline's core and its frontier.
-**Göbekli Tepe** in southeastern Turkey (c. 9500 BCE), a monumental sanctuary
-raised before agriculture, has drawn peer-reviewed astronomical analysis —
-Giulio Magli on possible Sirius alignments, Martin Sweatman's contested reading
-of the carved Pillar 43 as a date-stamp of a comet impact — that the site's
-excavators dispute. It matters to the framework because its age precedes both
-the conventional Neolithic and the corpus's Age-of-Gemini flood boundary
-(c. 6690 BCE), and it shows monumental, sky-attentive building far earlier than
-the textbook chronology once allowed.
-
-## The Wheel of Heaven reading
-
-For the framework, archaeoastronomy is not decoration but load-bearing. The
-corpus dates the principal events of the [Elohim](../elohim/) project to the
-[precessional ages](../world-age/) — the human synthesis to the Age of Leo, the
-flood to the Age of Gemini, the Hebrew prophetic period to the Age of Aries, the
-Christian era to the Age of Pisces — so the whole chronology presupposes that
-the precessional cycle, the [Great Year](../great-year/) of roughly 26,000
-years, was known, tracked, and remembered in deep antiquity. The discipline that
-can test that presupposition is archaeoastronomy.
-
-The framework accepts the mainstream record without argument. The solstice and
-equinox alignments, the lunar-standstill cycles, the Sirius and Venus calendars,
-the pole-star targeting at Giza — these document real astronomical knowledge,
-and Hipparchus's measurement of precession around 128 BCE is genuine and
-correctly dated. What the corpus adds is a reading of the *pattern*: the
-recurrence of the same astronomical content across cultures that had no ordinary
-contact, and above all the traces of precessional awareness that the
-[Hamlet's Mill](../hamlets-mill/) thesis (Giorgio de Santillana and Hertha von
-Dechend, 1969) finds encoded in the world's mythology. {% <claim type="inferred" id="woh-claim-0014"> %}The corpus adopts that
-precessional-encoding thesis as interpretive infrastructure — honestly, as an
-inferred reading rather than an established fact, with the mainstream verdict
-that it remains unproven kept in plain view.{% </claim> %}
-
-Where the corpus parts from the mainstream is on a single empirical claim: that
-explicit awareness of precession existed well before Hipparchus. On the
-framework's reading this knowledge was not the slow yield of an unbroken
-multi-century observing program but was *taught* — transmitted to early cultures
-through direct contact with their makers. This is the framework's answer to what
-*Hamlet's Mill* calls the detection problem: precession is far too slow to notice
-within a single lifetime, so whoever demonstrably knew it either kept an
-observational archive intact across dozens of generations or had been told. The
-corpus attributes the teaching to the exiled creators — the
-[Lucifer](../lucifer/) faction that sided with its creation and remained on Earth
-as the teachers of the antediluvian civilization — and not to the home-world
-Council or to [Satan](../satan/)'s faction, which had pressed for humanity's
-abolition and had no reason to instruct it. Stated plainly, this is a canon
-claim. The corpus does not dress it as mainstream science, and it does not
-require that every ancient alignment carry the mark of contact: common human
-skywatching and ordinary cultural diffusion account for much of the record. The
-framework's specific contribution is to read the pre-Hipparchean precessional
-layer as taught knowledge.
-
-One documented case shows the mechanism the framework reads more broadly. David
-Ulansey's *The Origins of the Mithraic Mysteries* (1989) argues that the Roman
-tauroctony — Mithras slaying the bull — is a star map commemorating the end of
-the Age of Taurus, a religious icon built around precession in a period late
-enough that the documentary evidence can bear it. The corpus reads that as a
-worked example of a general pattern: precessional knowledge preserved in the
-symbolic vocabulary of a religion. Its own systematic extension of the pattern —
-applying a doubled zodiacal signature across all twelve ages — is flagged as the
-corpus's own [speculative](../doubled-signature/) move rather than something the
-discipline or *Hamlet's Mill* itself establishes.
-
-## Rigorous archaeoastronomy and its fringe
-
-The framework's stance here demands a distinction the subject makes hard to
-hold: between disciplined archaeoastronomy and the "alternative" or
-pseudo-archaeoastronomy that shares its raw material. The two are not the same,
-and the corpus does not pretend otherwise.
-
-Mainstream archaeoastronomy is conservative by design. It measures, controls for
-chance, and treats a striking alignment as a hypothesis to be tested against a
-population of sites rather than a discovery to be announced. The alternative
-tradition proceeds differently — **Graham Hancock**'s lost-civilization
-synthesis (*Fingerprints of the Gods*, 1995); **Robert Bauval**'s Orion
-Correlation Theory, matching the three Giza pyramids to the belt of Orion for
-c. 10,500 BCE; **Robert Schoch**'s water-erosion argument for a Sphinx far older
-than the Old Kingdom; **John Anthony West**'s symbolist Egypt, carried from
-R. A. Schwaller de Lubicz. Mainstream archaeoastronomy and Egyptology have
-criticized this body of work on consistent grounds: selection bias in which
-alignments are allowed to count, interpretation fitted after the fact, absent
-statistical controls, and datings (Bauval's c. 10,500 BCE, Schoch's pre-5000 BCE
-Sphinx) that collide with the archaeological context. Edwin Krupp and Anthony
-Aveni have answered the specific claims point by point. This alternative
-tradition also overlaps with the broader
-[ancient astronaut hypothesis](../ancient-astronaut-hypothesis/), from which
-archaeoastronomy proper keeps a deliberate distance.
-
-The corpus treats this tradition descriptively and declines to lean on its
-weak points. The framework's precessional-age chronology comes from the Raëlian
-source material and from Jean Sendy's and *Hamlet's Mill*'s readings, not from
-the Orion Correlation or the Sphinx redating; it shares the alternative
-tradition's interest in deep-time astronomical knowledge while grounding its own
-account in the canon rather than in a lost *human* civilization, and it needs
-neither Bauval's precision nor Schoch's geology to be right. This is the fair
-position, and it is worth stating without hedging: the mainstream discipline is
-the one that settles what the alignments actually are; the alternative writers
-pose provocative questions that mostly do not survive the discipline's controls;
-and the framework's own distinctive claim — taught precessional knowledge — is a
-canon claim, honestly labeled, that neither camp makes and that
-archaeoastronomy is the field best equipped, one day, to test.
-
-## See also
+**Archaeoastronomy** is the study of how past societies observed the sky and what they did with their observations.
+It works with monuments, objects, images and written accounts, and it combines archaeology, positional astronomy and anthropology.
+Clive Ruggles, a British archaeoastronomer who has reviewed much of the evidence from Britain and Ireland, calls it “a science that asks social questions”.{{ <cite id="1" text="[1]" title="Ruggles, Pushing back the frontiers (2011), p. 1" /> }}
+
+Many ancient monuments face the rising or setting sun, and some were built for the light of a single season.
+At Newgrange in Ireland, built about 3200 BCE, the sun of the winter solstice shines through a slit above the entrance into the burial chamber.
+The axis of Stonehenge points to midsummer sunrise in one direction and midwinter sunset in the other.{{ <cite id="12" text="[12]" title="Prendergast, Newgrange report (2024), pp. 12–13" /> }}{{ <cite id="2" text="[2]" title="Ruggles, Astronomy and Stonehenge (1997), pp. 218–219" /> }}
 
-- [Wheel of Heaven](../wheel-of-heaven/)
-- [Hamlet's Mill](../hamlets-mill/)
-- [Precession](../precession/)
-- [Zodiac](../zodiac/)
-- [World Age](../world-age/)
-- [Comparative Mythology](../comparative-mythology/)
-- [Mytheme](../mytheme/)
-- [Sacred Geometry](../sacred-geometry/)
-- [Ancient Builders](../ancient-builders/)
-- [Ancient Astronaut Hypothesis](../ancient-astronaut-hypothesis/)
-- [Göbekli Tepe](../gobekli-tepe/)
-- [Astrobiology](../astrobiology/)
-- [Number of Man](../number-of-man/)
-- [Age of Leo](../../timeline/age-of-leo/)
-- [Age of Aquarius](../../timeline/age-of-aquarius/)
-- [Jean Sendy](../jean-sendy/)
-- [Raël](../rael/)
-- [Message from the Designers](../message-from-the-designers/)
+The field is also known for its failures.
+Because the sky offers many targets and a monument offers many lines, some will match by chance.
+Claims that Stonehenge was a computer, that stone circles were precision observatories, or that Egyptian temples can be dated by the stars have not held up.{{ <cite id="2" text="[2]" title="Ruggles, Astronomy and Stonehenge (1997), p. 203" /> }}{{ <cite id="8" text="[8]" title="Ruggles and Barclay, Neolithic Orkney (2000), pp. 63–64, 69–70" /> }}{{ <cite id="6" text="[6]" title="Shaltout and Belmonte, Egyptian temples (2005), pp. 1–2, 17" /> }}
 
-## References
+## Name and scope
 
-### Foundational disciplinary figures
+Gerald Hawkins, an astronomer at Boston University, proposed the name *astro-archaeology* in the 1960s.
+The archaeologist Euan MacKie preferred *archaeoastronomy*, and Elizabeth Chesley Baity adopted it in a long survey in *Current Anthropology* in 1973 as the broader term.{{ <cite id="3" text="[3]" title="Baity, Archaeoastronomy and Ethnoastronomy So Far (1973)" /> }}
+*Ethnoastronomy* is the companion study of the sky in living societies, and *cultural astronomy* covers both.{{ <cite id="1" text="[1]" title="Ruggles, Pushing back the frontiers (2011)" /> }}
+
+## History
 
-Lockyer, Norman. *The Dawn of Astronomy*. Cassell, 1894.
+The antiquary William Stukeley (1687–1765) recognized in his survey of 1720 that Stonehenge is laid out toward midsummer sunrise.
+He also tried to date the monument from a small error in its direction, on the false assumption that the builders had used a magnetic compass; the earliest date he reached was 460 BCE.{{ <cite id="5" text="[5]" title="The Royal Society, Sun and moon stones (2024)" /> }}
 
-Lockyer, Norman. *Stonehenge and Other British Stone Monuments Astronomically Considered*. Macmillan, 1906.
+Norman Lockyer (1836–1920), an astronomer and the first editor of the journal *Nature*, is often called the founder of the field.
+His book *The Dawn of Astronomy* (1894) used the slow movement of the stars to date Egyptian temples.
+It supported a chronology that placed Egypt's First Dynasty around 5000 BCE, and when that chronology was abandoned, Egyptologists set the whole approach aside.{{ <cite id="6" text="[6]" title="Shaltout and Belmonte, Egyptian temples (2005), pp. 1–2" /> }}
+
+The subject returned with Hawkins's *Stonehenge Decoded* (1965) and with Alexander Thom, an engineer who surveyed British stone circles and published *Megalithic Sites in Britain* in 1967.
+Reassessments of Thom's work in the late 1970s shaped the modern discipline.{{ <cite id="2" text="[2]" title="Ruggles, Astronomy and Stonehenge (1997), pp. 203–204" /> }}
+A conference at Oxford in 1981 brought two schools together.
+The American archaeoastronomer Anthony Aveni later named them “green” and “brown”, after the covers of the two volumes of proceedings.
+The green volume dealt with the Old World, where the work leaned on measurement and statistics; the brown one dealt with the Americas, where written and living traditions could be used.{{ <cite id="1" text="[1]" title="Ruggles, Pushing back the frontiers (2011), pp. 1–2, 8" /> }}
+The European Society for Astronomy in Culture was founded in 1992, and the International Society for Archaeoastronomy and Astronomy in Culture in 1996.{{ <cite id="9" text="[9]" title="SEAC, Purpose and history" /> }}{{ <cite id="10" text="[10]" title="Ruggles and McCluskey, Establishment of ISAAC (1996)" /> }}
+
+## How an alignment is tested
 
-Thom, Alexander. *Megalithic Sites in Britain*. Oxford University Press, 1967.
+### Horizon data
 
-Thom, Alexander. *Megalithic Lunar Observatories*. Oxford University Press, 1971.
+A surveyor measures the direction of the structure (its azimuth) and the height of the horizon in that direction.
+Together with the latitude, these give a declination, the position on the sky of whatever rises or sets there.
+Between 4000 and 1500 BCE the sun's declination was about +24° at the summer solstice and −24° at the winter solstice.
+The moon reaches wider limits, near +28° and −30°, at the major standstill that recurs every 18.6 years.{{ <cite id="2" text="[2]" title="Ruggles, Astronomy and Stonehenge (1997), pp. 207–210" /> }}
 
-Thom, Alexander, and A. S. Thom. *Megalithic Remains in Britain and Brittany*. Oxford University Press, 1978.
+The solstice limits change slowly, because the tilt of Earth's axis has fallen from about 24.1° in the Neolithic to 23.4° today.{{ <cite id="12" text="[12]" title="Prendergast, Newgrange report (2024), p. 13" /> }}
+The stars move much faster, through {% <wiki slug="precession"> %}precession{% </wiki> %}.
+A proposed alignment on a star therefore depends on the date assumed for the building.
 
-Hawkins, Gerald S., with John B. White. *Stonehenge Decoded*. Doubleday, 1965.
+### Statistics
 
-Hawkins, Gerald S. *Beyond Stonehenge*. Harper & Row, 1973.
+The first question is whether the directions of a group of similar monuments are random; the second is whether the sky explains the pattern.
+Michael Hoskin, a historian of astronomy at Cambridge, warned against running the two together, since mosques show a clear pattern of orientation that has nothing to do with the sky.{{ <cite id="11" text="[11]" title="Hoskin, Orientations of dolmens (2009), p. 167" /> }}
+The sample must also be chosen fairly.
+Ruggles describes a bad habit of working through a “recipe book” of targets: “if the sun doesn’t fit, then try the moon, and if that doesn’t fit then try the stars”.{{ <cite id="1" text="[1]" title="Ruggles, Pushing back the frontiers (2011), p. 8" /> }}
 
-### Mainstream contemporary archaeoastronomy
+### Cultural evidence
 
-Aveni, Anthony F. *Skywatchers of Ancient Mexico*. University of Texas Press, 1980. Revised edition: *Skywatchers*, 2001.
+Texts, images and the accounts of living people can show that an alignment was meant.
+Inscriptions at the temple of Edfu in Egypt, founded in 237 BCE, describe the king fixing the axis while “looking at the stars of Meskhet(yu)”, the Plough.{{ <cite id="6" text="[6]" title="Shaltout and Belmonte, Egyptian temples (2005), pp. 1–2" /> }}
+In a debate over sites in the Americas, Aveni and the astronomer Bradley Schaefer disagreed on much but shared one maxim: “A word of ethnography is worth a thousand alignments.”{{ <cite id="1" text="[1]" title="Ruggles, Pushing back the frontiers (2011), p. 11" /> }}
 
-Aveni, Anthony F. *Empires of Time: Calendars, Clocks, and Cultures*. Basic Books, 1989.
+## Well-supported cases
 
-Aveni, Anthony F. *Stairways to the Stars: Skywatching in Three Great Ancient Cultures*. John Wiley & Sons, 1997.
+**Newgrange, Ireland (about 3200 BCE).**
+The excavator Michael J. O'Kelly watched from inside the chamber on December 21, 1969, and saw direct sunlight for 17 minutes after sunrise.
+The light enters through an opening over the door, the roof-box, the only developed structure of its kind known in the passage tombs of Europe.
+Surveys in 1974 and 1989 showed that the opening admits the sun over a range of a few degrees, so it marks the season and not the exact day.
+A test of 136 Irish passage tombs found no orientation beyond chance in the group as a whole (p = 0.896).
+The case for Newgrange therefore rests on its design.{{ <cite id="12" text="[12]" title="Prendergast, Newgrange report (2024), pp. 12–20" /> }}
+At Maeshowe in Orkney, built around 5,000 years ago, it is the setting sun that shines down the passage to the back of the chamber, for about three weeks before and after the winter solstice.{{ <cite id="28" text="[28]" title="Historic Environment Scotland, Maeshowe" /> }}
 
-Aveni, Anthony F., ed. *Foundations of New World Cultural Astronomy: A Reader with Commentary*. University Press of Colorado, 2008.
+**The dolmens of the Alentejo, Portugal and Spain (Neolithic).**
+Hoskin measured 177 tombs built of seven stones.
+The rising sun covers only about a sixth of the horizon in the course of a year, yet “every single one of the 177 faced sunrise (to within a couple of degrees)”.
+That this could happen by chance, he wrote, “is out of the question”.{{ <cite id="11" text="[11]" title="Hoskin, Orientations of dolmens (2009), pp. 166–167" /> }}
+In Britain and Ireland, Ruggles finds the most compelling evidence in regional groups of small Bronze Age monuments, such as the recumbent stone circles of northeastern Scotland, which tend to face the moon.{{ <cite id="2" text="[2]" title="Ruggles, Astronomy and Stonehenge (1997), pp. 203, 225" /> }}
 
-Ruggles, Clive L. N. *Astronomy in Prehistoric Britain and Ireland*. Yale University Press, 1999.
+**Stonehenge, England (great stones about 2600–2500 BCE).**
+The main axis runs at an azimuth of about 49° to the northeast and 229° to the southwest, declinations of +24° and −24°.{{ <cite id="2" text="[2]" title="Ruggles, Astronomy and Stonehenge (1997), pp. 218–219" /> }}
+The stones do not say whether midsummer sunrise or midwinter sunset mattered more.
+The archaeoastronomers Giulio Magli and Juan Antonio Belmonte lean to the winter solstice, which they think Neolithic societies connected with the afterlife.{{ <cite id="15" text="[15]" title="Magli and Belmonte, The alleged Stonehenge calendar (2023)" /> }}
+An interest in the moon in the earlier phases is only a tentative hypothesis.{{ <cite id="2" text="[2]" title="Ruggles, Astronomy and Stonehenge (1997), pp. 217–225" /> }}
 
-Ruggles, Clive L. N., ed. *Handbook of Archaeoastronomy and Ethnoastronomy*. 3 vols. Springer, 2015.
+**Egypt.**
+In more than a hundred temples of Upper Egypt and Lower Nubia, the commonest rule was to face the Nile.
+A second, smaller group faces sunrise at the winter solstice, including a temple built at Karnak by Hatshepsut in the fifteenth century BCE.
+At Abu Simbel, built under Ramesses II (1279–1213 BCE), sunrise in late February and late October lights three of the four statues in the inner sanctuary and leaves Ptah in darkness.
+The two dates may have marked the opening of two seasons in the Egyptian calendar of his time.{{ <cite id="6" text="[6]" title="Shaltout and Belmonte, Egyptian temples (2005), pp. 8–10, 13, 19–21" /> }}
+The sides of the Great Pyramid lie within about four minutes of arc of the cardinal directions; how this was done is still debated.{{ <cite id="14" text="[14]" title="Nell and Ruggles, Orientations of the Giza Pyramids (2014), Table 1b" /> }}
 
-Ruggles, Clive L. N., ed. *Records in Stone: Papers in Memory of Alexander Thom*. Cambridge University Press, 1988.
+**Chankillo, Peru (about 400–100 BCE).**
+Thirteen towers stand in a row along a ridge, with gaps of 4.7 to 5.1 meters.
+Seen from a doorway 235 meters to the west, they span the whole yearly range of sunrise, and the sun appears in each gap for only one or two days.{{ <cite id="13" text="[13]" title="Ghezzi and Ruggles, Chankillo (2011), pp. 144–151" /> }}
+The Inca used similar pillars at Cusco almost two thousand years later.
+J. McKim Malville has argued that the alignments are accidental and that the towers served processions; both sides agree that the site had to do with rituals of the sun and was not only a place for observation.{{ <cite id="1" text="[1]" title="Ruggles, Pushing back the frontiers (2011), pp. 11–12" /> }}
 
-Krupp, Edwin C., ed. *In Search of Ancient Astronomies*. Doubleday, 1977.
+## Written and portable astronomy
 
-Krupp, Edwin C. *Echoes of the Ancient Skies: The Astronomy of Lost Civilizations*. Harper & Row, 1983. Dover reprint, 2003.
+Texts and objects show an interest in the sky without any alignment.
+The bronze disc from Nebra in Germany, usually dated to about 1600 BCE, carries a crescent, stars and a large disc that may be the sun or the full moon, and its museum calls it the oldest known concrete image of the sky; two archaeologists argued in 2020 for an Iron Age date, which the state's archaeologists reject.{{ <cite id="23" text="[23]" title="ESA, The Nebra Sky Disc (2022)" /> }}{{ <cite id="24" text="[24]" title="Live Science on the Nebra disc (2020)" /> }}
+MUL.APIN, a Babylonian compendium dated between about 1100 and 700 BCE, lists the constellations, among them the “gods who stand in the path of the Moon” from which the {% <wiki slug="zodiac"> %}zodiac{% </wiki> %} later came.{{ <cite id="25" text="[25]" title="Rogers, Origins of the ancient constellations I (1998), pp. 9, 20" /> }}
+The Dresden Codex, a Maya book presumably of the 12th century CE, has a table that follows Venus through five periods of 584 days, close to the true mean of 583.92.{{ <cite id="26" text="[26]" title="Lounsbury, Maya Numeration, Computation, and Calendrical Astronomy" /> }}
 
-Krupp, Edwin C. *Beyond the Blue Horizon: Myths and Legends of the Sun, Moon, Stars, and Planets*. HarperCollins, 1991.
+## Disputed and rejected claims
 
-Krupp, Edwin C. *Skywatchers, Shamans, and Kings: Astronomy and the Archaeology of Power*. John Wiley & Sons, 1997.
+### Dates read from the sky
 
-### Disciplinary infrastructure
+Lockyer held that the temple of Amun at Karnak had been aimed at sunset on the summer solstice.
+Hills block that view, and the light could have reached the inner rooms only around 3600 BCE, more than a millennium before the temple existed.{{ <cite id="6" text="[6]" title="Shaltout and Belmonte, Egyptian temples (2005), pp. 11–13" /> }}
+With the architect F. C. Penrose he used the change in the solstice to date Stonehenge to 1680 BCE, give or take 200 years, some eight or nine centuries too late.{{ <cite id="4" text="[4]" title="Lockyer, Stonehenge (1906)" /> }}{{ <cite id="15" text="[15]" title="Magli and Belmonte, The alleged Stonehenge calendar (2023)" /> }}
+His measurements were careful, but stones may have moved, and the original axis cannot be recovered to the precision the method needs.{{ <cite id="5" text="[5]" title="The Royal Society, Sun and moon stones (2024)" /> }}
 
-International Society for Archaeoastronomy and Astronomy in Culture (ISAAC). <https://www.archaeoastronomy.org>.
+### Stonehenge as computer and calendar
 
-Journal for the History of Astronomy archaeoastronomy supplements, 1979-2001.
+Hawkins argued that Stonehenge held many sightlines to the sun and moon and could predict eclipses.
+The archaeologist R. J. C. Atkinson accepted the midsummer axis and rejected the rest, objecting that Hawkins “has assumed arbitrarily” that errors of two degrees were acceptable.{{ <cite id="7" text="[7]" title="Hawkins and Atkinson, letters, NYRB (1966)" /> }}
+Later reviews agree with him: there is “no convincing evidence” of many precise alignments or of an eclipse computer.{{ <cite id="2" text="[2]" title="Ruggles, Astronomy and Stonehenge (1997), p. 203" /> }}
+In 2022 the archaeologist Timothy Darvill proposed that the stones counted a year of 365.25 days.
+Magli and Belmonte called the idea “totally unsubstantiated”; Darvill answered that number patterns are common in calendars outside the modern West.{{ <cite id="15" text="[15]" title="Magli and Belmonte, The alleged Stonehenge calendar (2023)" /> }}{{ <cite id="16" text="[16]" title="Darvill, Times they are a-changin’ (2023), pp. 752–754" /> }}
 
-Journal of Astronomical History and Heritage.
+### Thom's precision observatories
 
-Mediterranean Archaeology and Archaeometry archaeoastronomy issues.
+Thom came to believe that some standing stones marked the sun and moon to a single minute of arc.
+MacKie defended the idea of a Neolithic solar calendar.
+When Ruggles reassessed the sites, every proposed sightline finer than about half a degree could be explained as chance.
+He and the archaeologist Gordon Barclay judged the case for high-precision astronomy “completely unproven”.{{ <cite id="8" text="[8]" title="Ruggles and Barclay, Neolithic Orkney (2000), pp. 69–70" /> }}
+Thom's unit of length, the megalithic yard, has fared no better (see {% <wiki slug="sacred-geometry"> %}Sacred Geometry{% </wiki> %}).
 
-Culture and Cosmos journal.
+### Equinoxes and sites in the Americas
 
-### Alternative archaeoastronomy
+The equinox is a popular target in modern accounts, but the sun's rising point on that day looks no different from its neighbors, and Ruggles doubts that the concept meant anything to prehistoric builders.{{ <cite id="2" text="[2]" title="Ruggles, Astronomy and Stonehenge (1997), pp. 206–208" /> }}
+In Mesoamerica, the archaeologist Ivan Šprajc finds that many buildings do face sunrise or sunset on chosen dates, while the belief that they marked the equinox is “deeply rooted but unfounded”.{{ <cite id="17" text="[17]" title="Šprajc, Equinoctial Sun (2023), abstract" /> }}
+The most famous claim concerns the Temple of Kukulkan at Chichén Itzá, where crowds gather at the equinox to see triangles of sunlight form a serpent on the northern stairway.
+Šprajc and Pedro Francisco Sánchez Nava show photographs of 15 days in a row in March 2017 on which the effect hardly changes; it lasts for weeks, could not mark a date, and may not have been intended.{{ <cite id="27" text="[27]" title="Šprajc and Sánchez Nava, El Sol en Chichén Itzá (2018), pp. 26–29" /> }}
+Schaefer argued that the Bighorn medicine wheel, Cahokia and the Caracol at Chichén Itzá are unproven as astronomical sites; Aveni defended the Caracol.{{ <cite id="1" text="[1]" title="Ruggles, Pushing back the frontiers (2011), p. 11" /> }}
 
-Hancock, Graham. *Fingerprints of the Gods*. Crown, 1995.
+### Maps of the sky
 
-Hancock, Graham. *Heaven's Mirror: Quest for the Lost Civilization*. Crown, 1998. (With Santha Faiia.)
+Robert Bauval's {% <wiki slug="orion-correlation"> %}Orion correlation{% </wiki> %} (1994) matches the three pyramids of Giza to the Belt of Orion, and with {% <wiki slug="graham-hancock"> %}Graham Hancock{% </wiki> %} he tied the plan and the {% <wiki slug="great-sphinx"> %}Great Sphinx{% </wiki> %} to the sky of 10,500 BCE.
+E. C. Krupp, director of the Griffith Observatory in Los Angeles, replied that the match requires turning the map of Egypt upside down and that the Sphinx stands on the wrong side of the river.{{ <cite id="18" text="[18]" title="Krupp, Pyramid Marketing Schemes (1997)" /> }}{{ <cite id="19" text="[19]" title="Krupp, The Sphinx Blinks (2001)" /> }}
+A similar reading of a carved pillar at {% <wiki slug="gobekli-tepe"> %}Göbekli Tepe{% </wiki> %} has been rejected by the excavators.{{ <cite id="more-than-a-vulture-a-response-to-sweatman-and-tsikritsis-mediterranean-archaeol" text="[21]" title="Notroff et al., More than a vulture (2017)" /> }}
 
-Hancock, Graham. *Magicians of the Gods*. Thomas Dunne, 2015.
+## Precession before Hipparchus
 
-Hancock, Graham. *America Before: The Key to Earth's Lost Civilization*. St. Martin's Press, 2019.
+The Greek astronomer Hipparchus described precession about 128 BCE.
+Whether anyone noticed it earlier is an open question that alignments might help to answer, since a temple rebuilt to follow a moving star would be evidence.
+Lockyer thought he saw this at Luxor, but his explanation depends on dates that have since been abandoned.{{ <cite id="6" text="[6]" title="Shaltout and Belmonte, Egyptian temples (2005), p. 17" /> }}
+Magli, reviewing the possible cases in 2004, found “no clear, absolute evidence” of discovery before Hellenistic times, though he thinks it likely that long watching of bright stars revealed a slow change.{{ <cite id="20" text="[20]" title="Magli, On the possible discovery of precessional effects (2004), sections 3 and 5" /> }}
+{% <wiki slug="hamlets-mill"> %}*Hamlet's Mill*{% </wiki> %} (1969), by Giorgio de Santillana and Hertha von Dechend, looked for the same knowledge in myths.
+Magli found the book interesting but held that its parallels are not scientific proofs.{{ <cite id="20" text="[20]" title="Magli, On the possible discovery of precessional effects (2004), section 1" /> }}
 
-Bauval, Robert, and Adrian Gilbert. *The Orion Mystery: Unlocking the Secrets of the Pyramids*. Crown, 1994.
+## In Wheel of Heaven
 
-Bauval, Robert, and Graham Hancock. *Keeper of Genesis: A Quest for the Hidden Legacy of Mankind*. Heinemann, 1996. US edition: *The Message of the Sphinx*. Crown, 1996.
+The Raëlian books say nothing about the orientation of monuments.
+They do measure time by the sky: a “day” of Genesis is “the period during which your sun rises under the same sign on the day of the spring equinox” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={10}> %}*The Book Which Tells the Truth* 2:10{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[22]" title="The Book Which Tells the Truth 2:10" /> }}
 
-Bauval, Robert. *The Egypt Code*. Century, 2006.
-
-Schoch, Robert M., with Robert Aquinas McNally. *Voices of the Rocks: A Scientist Looks at Catastrophes and Ancient Civilizations*. Harmony, 1999.
-
-Schoch, Robert M. *Forgotten Civilization: The Role of Solar Outbursts in Our Past and Future*. Inner Traditions, 2012.
-
-West, John Anthony. *Serpent in the Sky: The High Wisdom of Ancient Egypt*. Harper & Row, 1979. Revised edition, Quest, 1993.
-
-West, John Anthony. *The Traveler's Key to Ancient Egypt*. Knopf, 1985.
-
-### *Hamlet's Mill*
-
-de Santillana, Giorgio, and Hertha von Dechend. *Hamlet's Mill: An Essay Investigating the Origins of Human Knowledge and Its Transmission Through Myth*. Gambit, 1969.
-
-### Göbekli Tepe astronomical research
-
-Schmidt, Klaus. *Göbekli Tepe: A Stone Age Sanctuary in South-Eastern Anatolia*. ex oriente, 2012.
-
-Magli, Giulio. "Sirius and the Project of the Megalithic Enclosures at Gobekli Tepe." *Nexus Network Journal* 18, no. 2 (2016): 337-346.
-
-Sweatman, Martin B., and Dimitrios Tsikritsis. "Decoding Göbekli Tepe with Archaeoastronomy: What Does the Fox Say?" *Mediterranean Archaeology and Archaeometry* 17, no. 1 (2017): 233-250.
-
-### Mithraic engagement
-
-Ulansey, David. *The Origins of the Mithraic Mysteries: Cosmology and Salvation in the Ancient World*. Oxford University Press, 1989.
-
-### Specific cultural traditions
-
-Aaboe, Asger. *Episodes from the Early History of Astronomy*. Springer, 2001.
-
-Hunger, Hermann, and David Pingree. *Astral Sciences in Mesopotamia*. Brill, 1999.
-
-Neugebauer, Otto. *A History of Ancient Mathematical Astronomy*. 3 vols. Springer, 1975.
-
-Pankenier, David W. *Astrology and Cosmology in Early China: Conforming Earth to Heaven*. Cambridge University Press, 2013.
-
-Pingree, David. *Jyotiḥśāstra: Astral and Mathematical Literature*. Otto Harrassowitz, 1981.
-
-Lewis, David. *We, the Navigators: The Ancient Art of Landfinding in the Pacific*. University of Hawaii Press, 1972.
-
-Bauer, Brian S., and David S. P. Dearborn. *Astronomy and Empire in the Ancient Andes*. University of Texas Press, 1995.
-
-### The Antikythera Mechanism
-
-Freeth, Tony, et al. "Decoding the Ancient Greek Astronomical Calculator Known as the Antikythera Mechanism." *Nature* 444 (2006): 587-591.
-
-Jones, Alexander. *A Portable Cosmos: Revealing the Antikythera Mechanism, Scientific Wonder of the Ancient World*. Oxford University Press, 2017.
-
-### Web resources
-
-"Archaeoastronomy." *Wikipedia*. <https://en.wikipedia.org/wiki/Archaeoastronomy>.
-
-"Anthony Aveni." *Wikipedia*. <https://en.wikipedia.org/wiki/Anthony_F._Aveni>.
-
-"Clive Ruggles." *Wikipedia*. <https://en.wikipedia.org/wiki/Clive_Ruggles>.
-
-"Stonehenge." *Wikipedia*. <https://en.wikipedia.org/wiki/Stonehenge>.
-
-"Orion correlation theory." *Wikipedia*. <https://en.wikipedia.org/wiki/Orion_correlation_theory>.
-
-"Robert M. Schoch." *Wikipedia*. <https://en.wikipedia.org/wiki/Robert_M._Schoch>.
-
-"Hamlet's Mill." *Wikipedia*. <https://en.wikipedia.org/wiki/Hamlet%27s_Mill>.
-
-"Göbekli Tepe." *Wikipedia*. <https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe>.
-
-"Antikythera mechanism." *Wikipedia*. <https://en.wikipedia.org/wiki/Antikythera_mechanism>.
+The site's Timeline takes the measurements at Newgrange and Giza as archaeologists give them and adds a reading.
+Its chapter on the Age of Taurus (4,530–2,370 BCE) says that people “who had been taught by visitors from the sky, and had seen the visitors leave, went on looking at the place they had gone to”.
+Its chapter on the Age of Libra holds that the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}, the teachers of early humanity, already knew precession, whenever human beings came to learn of it.
+{% <claim type="inferred" id="woh-claim-0014"> %}The site adopts a bounded form of the reading of *Hamlet's Mill*, in which a family of myths carries observations of precession made by people who watched the sky{% </claim> %}.
+No single alignment is offered as proof of this.
