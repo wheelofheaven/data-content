@@ -1,7 +1,7 @@
 +++
 title = "Comparative Mythology"
 slug = "comparative-mythology"
-description = "Comparative mythology is the academic discipline that studies myths across cultures and explains the motifs and structures that recur between traditions with no documented contact — from Friedrich Max Müller and James Frazer through Dumézil, Eliade, Jung and Campbell, Lévi-Strauss, and the cognitive science of religion. The Wheel of Heaven framework uses it as a working method, reading the closest cross-cultural convergences — creation, flood, sky-visitors, war among the gods — as scattered memory of real Elohim operations, by way of neo-euhemerism and the Hamlet's Mill doubled-signature principle."
+description = "Comparative mythology studies the myths of different peoples side by side and asks whether their likenesses come from common descent, contact or the human mind."
 template = "wiki-page.html"
 toc = true
 aliases = ["/intro/religious-syncretism/"]
@@ -9,387 +9,276 @@ aliases = ["/intro/religious-syncretism/"]
 [extra]
 same_as = ["https://www.wikidata.org/wiki/Q640280", "https://en.wikipedia.org/wiki/Comparative_mythology"]
 category = "Methodology"
-claim_type = "speculative"
+claim_type = "direct"
 core_claim_ids = ["woh-claim-0056"]
 core_versions = { woh-claim-0056 = "0.1.0" }
-editorial_pass = "2026-07"
+editorial_pass = "2026-12"
 entry_type = "concept"
-alternative_names = ["Comparative Mythology", "comparative religion (overlapping discipline)", "mythography (related but distinct discipline)", "comparative folklore", "Mythologie comparée (French)", "vergleichende Mythologie (German)"]
-timeline = ["age-of-aquarius"]
+alternative_names = ["Comparative study of myth", "Mythologie comparée", "Vergleichende Mythologie"]
+summary = "Comparative mythology is the study of myths from different peoples side by side. It began in the late eighteenth century, when Sanskrit was found to be related to Greek and Latin, and has since produced several rival theories of why myths resemble each other. The main explanations are descent from a common source, borrowing between peoples, and independent invention."
+timeline = ["aquarius"]
 see_also = [
-    { title = "Hamlet's Mill", path = "wiki/hamlets-mill", description = "The precessional-encoding thesis the corpus adopts as the discipline's structural organizing principle." },
-    { title = "Theomachy", path = "wiki/theomachy", description = "The war-among-the-gods motif cluster the discipline catalogues cross-culturally." },
-    { title = "Ancient Astronaut Hypothesis", path = "wiki/ancient-astronaut-hypothesis", description = "The broader interpretive frame the corpus reads the recurring motifs through." },
-    { title = "Neo-Euhemerism", path = "wiki/neo-euhemerism", description = "The common-historical-referent method the corpus applies to the cross-cultural patterns." },
-    { title = "Tree of the Knowledge of Good and Evil", path = "wiki/tree-of-the-knowledge-of-good-and-evil", description = "The cosmic-tree motif as one instance of the discipline's recurring pattern set." },
-    { title = "Wheel of Heaven", path = "wiki/wheel-of-heaven", description = "The project engaging the discipline as one of its principal methodological commitments." },
-    { title = "Carl Jung", path = "wiki/carl-jung", description = "The founder of the archetypal school of myth-reading (with Campbell); his Aion reads the Pisces aeon." },
-    { title = "Jane Sellers", path = "wiki/jane-sellers", description = "The precessional reading of the Osiris death-and-rising myth." },
-    { title = "Sampo", path = "wiki/sampo", description = "The Finnish Sampo as the Baltic-Finnic instance of the world-mill mytheme." },
-    { title = "The World Behind the Odyssey", path = "/articles/the-world-behind-the-odyssey/", description = "The corpus's Greek case study — documented transmission from the Near East to Hesiod and Homer, with the framework reading kept separate." },
-    { title = "The East Face of Homer", path = "/articles/the-east-face-of-homer/", description = "The second half of the Greek case study: the eighth-century transmission corridor in detail, and the discipline of what literary borrowing can and cannot prove." },
-    { title = "The Rain Over Helicon", path = "/articles/the-rain-over-helicon/", description = "A method audit of the discipline itself: the tests that raise a parallel above coincidence, graded across Hesiod, Homer, poetic diction, and the contact routes." },
-    { title = "The Filing Cabinet of the Gods", path = "articles/the-filing-cabinet-of-the-gods", description = "The Explainer on Stith Thompson's Motif-Index and the eight scenes it keeps returning to." },
+    { title = "Mytheme", path = "/wiki/mytheme/", description = "Claude Lévi-Strauss's term for the unit from which a myth is built." },
+    { title = "List of Mythemes and Mythological Motifs", path = "/wiki/list-of-mythemes-and-mythological-motifs/", description = "Recurring motifs of world mythology, listed with their sources." },
+    { title = "Kumarbi Cycle", path = "/wiki/kumarbi-cycle/", description = "The Hittite songs of Hurrian origin that resemble Hesiod's Theogony." },
+    { title = "Great Flood", path = "/wiki/great-flood/", description = "The flood stories of Mesopotamia, the Bible and other traditions." },
+    { title = "Carl Jung", path = "/wiki/carl-jung/", description = "The psychiatrist who explained the likeness of myths by archetypes." },
+    { title = "Hamlet's Mill", path = "/wiki/hamlets-mill/", description = "The 1969 study that reads myth as astronomy." },
+    { title = "The Filing Cabinet of the Gods", path = "/articles/the-filing-cabinet-of-the-gods/", description = "An article on Stith Thompson's Motif-Index." },
+    { title = "The Rain Over Helicon", path = "/articles/the-rain-over-helicon/", description = "An article on how parallels between Greek and Near Eastern poetry are tested." },
+]
+references = [
+    { title = "The Works of Sir William Jones, vol. 3", author = "William Jones", date = "1807", locator = "pp. 34, 319–320", url = "https://archive.org/details/b33486967_0003", note = "Read directly. Contains the discourse on the Hindus (1786) and the essay On the Gods of Greece, Italy, and India, first printed in Asiatick Researches 1 (1788). The long s is modernized." },
+    { title = "Comparative Mythology (1856), in Chips from a German Workshop, vol. 2", author = "Max Müller", date = "1876", locator = "pp. 87–93", url = "https://archive.org/details/chipsfromagerman02meuluoft", note = "Read directly." },
+    { title = "Histories 2.50, translated by A. D. Godley", author = "Herodotus", date = "1920", url = "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/2A*.html", note = "Read directly." },
+    { title = "Custom and Myth", author = "Andrew Lang", date = "1884", locator = "pp. 2–3, 21–22", url = "https://archive.org/details/cu31924029075427", note = "Read directly." },
+    { title = "Modern Mythology", author = "Andrew Lang", date = "1897", locator = "pp. xxii–xxiii", url = "https://archive.org/details/modernmythology00lang", note = "Read directly. Quotes Müller's reply." },
+    { title = "The Golden Bough: A Study in Comparative Religion, vol. 1", author = "J. G. Frazer", date = "1890", locator = "pp. vii, 1–3", url = "https://archive.org/details/b21904455", note = "Read directly." },
+    { id = "dying-and-rising-gods-in-the-encyclopedia-of-religion-ed-eliade-the-classic-demo", note = "Read directly in the online edition at encyclopedia.com." },
+    { title = "Review of Tryggve N. D. Mettinger, The Riddle of Resurrection (2001), Bryn Mawr Classical Review 2002.09.07", author = "David Frankfurter", date = "2002", url = "https://bmcr.brynmawr.edu/2002/2002.09.07/", note = "Read directly. Mettinger's book is cited through it." },
+    { title = "Dumézil, Georges, in Encyclopedia of Religion, second edition", author = "C. Scott Littleton", date = "2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/dumezil-georges", note = "Read directly. Names the critics Momigliano and Lincoln and the defense by Eribon." },
+    { title = "Review of Marco V. García Quintela, Dumézil: une introduction (2001), Bryn Mawr Classical Review 2002.07.25", author = "David Frauenfelder", date = "2002", url = "https://bmcr.brynmawr.edu/2002/2002.07.25/", note = "Read directly." },
+    { id = "myth-of-the-eternal-return", locator = "pp. 4–5", note = "Read directly in the edition of 1959, titled Cosmos and History." },
+    { title = "Sermons by a Man on a Ladder, The New York Review of Books, 20 October 1966", author = "Edmund Leach", date = "1966", url = "https://www.nybooks.com/articles/1966/10/20/sermons-by-a-man-on-a-ladder/", note = "Read directly." },
+    { title = "“One Knows the Tree by the Fruit That It Bears”: Mircea Eliade's Influence on Current Far-Right Ideology, Religions 11(5), 250", author = "Mark Weitzman", date = "2020", url = "https://mdpi.com/2077-1444/11/5/250", note = "Read directly. Names defenders and critics." },
+    { title = "Campbell, Joseph, in Encyclopedia of Religion, second edition", author = "Mark W. MacWilliams", date = "2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/campbell-joseph", note = "Read directly. The criticisms by Dundes, Doniger and Segal are cited through it." },
+    { title = "The Faces of Joseph Campbell, The New York Review of Books, 28 September 1989", author = "Brendan Gill", date = "1989", url = "https://www.nybooks.com/articles/1989/09/28/the-faces-of-joseph-campbell/", note = "Read directly." },
+    { title = "Joseph Campbell: An Exchange, The New York Review of Books, 9 November 1989", author = "Joan Konner, Carol Wallace Orr, Roberta H. Markman, Peter T. Markman, Brendan Gill and others", date = "1989", url = "https://www.nybooks.com/articles/1989/11/09/joseph-campbell-an-exchange/", note = "Read directly." },
+    { id = "the-structural-study-of-myth-journal-of-american-folklore-68-the-mytheme-the-riv", locator = "pp. 51–53, 65 in the reprint in Myth: A Symposium", note = "Read directly in the volume edited by Thomas A. Sebeok (1955)." },
+    { title = "Review of M. L. West, The East Face of Helicon, Bryn Mawr Classical Review 2000.05.08", author = "Barry B. Powell", date = "2000", url = "https://bmcr.brynmawr.edu/2000/2000.05.08/", note = "Read directly." },
+    { id = "the-orientalizing-revolution-near-eastern-influence-on-greek-culture-in-the-earl", locator = "p. 31", note = "Cited through Powell's review." },
+    { id = "the-east-face-of-helicon-west-asiatic-elements-in-greek-poetry-and-myth", note = "Cited through the reviews by Powell and Rutherford." },
+    { title = "Review of M. L. West, Hellenica I, Bryn Mawr Classical Review 2012.11.33", author = "R. B. Rutherford", date = "2012", url = "https://bmcr.brynmawr.edu/2012/2012.11.33/", note = "Read directly." },
+    { id = "origins-of-the-worlds-mythologies", note = "Cited through the reviews by Allen and Thompson." },
+    { title = "Comparing Mythologies on a Global Scale, Journal of the Anthropological Society of Oxford, new series 6(1)", author = "N. J. Allen", date = "2014", locator = "pp. 99–103", url = "https://test-anthro.web.ox.ac.uk/sites/default/files/anthro/documents/media/jaso6_1_2014_99_103.pdf", note = "Read directly. Review article on Witzel." },
+    { title = "Review of E. J. Michael Witzel, The Origins of the World's Mythologies, Journal of Folklore Research Reviews", author = "Tok Thompson", date = "2013", url = "https://scholarworks.iu.edu/journals/index.php/jfrr/article/view/38998", note = "Read directly." },
+    { title = "The Phylogeny of Little Red Riding Hood, PLOS ONE 8(11), e78871", author = "Jamshid J. Tehrani", date = "2013", url = "https://doi.org/10.1371/journal.pone.0078871", note = "Read directly." },
+    { title = "Scientists Trace Society's Myths to Primordial Origins, Scientific American, December 2016", author = "Julien d'Huy", date = "2016", url = "https://www.scientificamerican.com/article/scientists-trace-society-s-myths-to-primordial-origins/", note = "Read directly." },
+    { title = "Folktale phylogeny, Language Log", author = "Mark Liberman", date = "2016", url = "https://languagelog.ldc.upenn.edu/nll/?p=23701", note = "Read directly. The study by da Silva and Tehrani, Royal Society Open Science (2016), is cited through it." },
+    { title = "A Large-Scale Study of World Myths, Trames 22(4)", author = "Marc Thuillard, Jean-Loïc Le Quellec, Julien d'Huy and Yuri Berezkin", date = "2018", locator = "pp. 407–424", url = "https://kirj.ee/public/trames_pdf/2018/issue_4/Trames-2018-4-407-424.pdf", note = "Read directly." },
+    { title = "The Types of International Folktales: Introductions to the editions of 2004 and 2024 (Folklore Fellows' Communications 284–286)", author = "Hans-Jörg Uther", date = "2024", url = "https://folklorefellows.fi/wp-content/uploads/FFC-284-286-Uther-2024-Introductions.pdf", note = "Read directly." },
+    { id = "motif-index-of-folk-literature-a-classification-of-narrative-elements-in-folktal", locator = "vol. 1, preface and introduction; A1010, A1021.2", note = "Read directly." },
+    { title = "Finding Trolls Under Bridges: Preliminary Work on a Motif Detector, Proceedings of the Ninth Annual Conference on Advances in Cognitive Systems", author = "W. Victor H. Yarlott and others", date = "2021", url = "https://arxiv.org/abs/2204.06085", note = "Read directly. Counts 46,248 motifs and sub-motifs, 41,796 of them with references to tales." },
+    { id = "the-folktale-the-working-definition-of-the-motif-the-smallest-element-in-a-tale-", locator = "pp. 367–384", note = "Read directly in the reprint of 1977." },
+    { title = "Epic of Gilgamesh, Tablet XI", url = "/library/gilgamesh-woh/", locator = "lines 148–156", note = "Wheel of Heaven translation from the Nineveh tablets." },
+    { title = "Genesis", url = "/library/genesis-woh/", locator = "8:7–12", note = "Wheel of Heaven translation from the Hebrew." },
+    { id = "heidel-gilgamesh-ot", locator = "pp. 252–253, 260–267", note = "Read directly, in the second edition of 1949." },
+    { title = "Song of Emergence (CTH 344)", url = "/library/song-of-emergence-woh/", locator = "I 12–31; II 52–75", note = "Wheel of Heaven translation from the Hittite text. Provisional." },
+    { id = "theogony-and-works-and-days", locator = "Theogony 178–182, 459–467, 485–500", note = "Quoted from the Wheel of Heaven translation of Hesiod's Theogony." },
+    { title = "Parallelomania, Journal of Biblical Literature 81", author = "Samuel Sandmel", date = "1962", locator = "pp. 1–13", url = "https://gospelstudies.org.uk/biblicalstudies/pdf/jbl/parallelomania_sandmel.pdf", note = "Read directly." },
+    { id = "the-book-which-tells-the-truth", locator = "2:2, 5:51, 5:54", note = "Dictated Message." },
+    { id = "lets-welcome-the-extraterrestrials", locator = "4:101–108", note = "Signed contribution by Marcel Terrusse." },
+    { id = "bedtime-story-the-new-york-review-of-books-february-12-1970-the-anthropologist-s", note = "Read directly. Edmund Leach's review of Hamlet's Mill, The New York Review of Books, 12 February 1970." },
+    { title = "Georges Dumézil's Journalism and His 1924 Account of the Tutankhamun Discovery, Progressive Geographies, 20 September 2026", author = "Stuart Elden", date = "2026", url = "https://progressivegeographies.com/2026/09/20/georges-dumezils-journalism-and-his-1924-account-of-the-tutankhamun-discovery/", note = "Read directly." },
+    { title = "Myth and Ritual School, in Encyclopedia of Religion", author = "Walter Harrelson", date = "2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/myth-and-ritual-school", note = "Read directly." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Academic and interpretive discipline studying recurring patterns across geographically and historically separated mythological corpora; one of the corpus's principal methodological commitments"],
-    ["disciplinary_origin", "Late eighteenth-century European Romantic engagement with non-Western mythologies; formal disciplinary emergence in the nineteenth century with Friedrich Max Müller's comparative-philological work and James George Frazer's anthropological-comparative work"],
-    ["principal_methodological_schools", "Solar-mythology (Müller); anthropological-comparative (Frazer, Tylor, Lang); diffusionist (Bastian, Vienna school, Pan-Babylonianism); trifunctional structuralism (Dumézil); phenomenological-religious (Eliade, Otto, van der Leeuw); archetypal-Jungian (Jung, Neumann, Campbell); structural-anthropological (Lévi-Strauss); cognitive science of religion (Boyer, Atran, Barrett)"],
-    ["principal_motif_clusters", "Creation narratives; flood narratives; sky-visitor and culture-bringer traditions; theomachy / war-among-the-gods; divine descent and divine-human hybrids; golden age and ages-of-the-world traditions; dying-and-rising-god pattern; cosmic mountain and world-axis; cosmic tree; descent-to-the-underworld"],
-    ["corpus_position", "Comparative mythology is one of the corpus's principal methodological commitments; the cross-cultural patterns are taken as real evidence that calls for explanation; the corpus differs from the contemporary discipline's retreat from grand-theoretical engagement"],
-    ["corpus_explanatory_framework", "Cross-cultural patterns explained principally by common historical referents in the alliance-contact framework, integrated with the Hamlet's Mill precessional structural framework; the corpus does not require rejecting cognitive-science, diffusionist, or archetypal explanations but treats them as partial explanations that miss the common-referent component"],
-    ["distinguished_from", "Comparative religion (broader disciplinary engagement with religious traditions beyond their mythological content); mythography (descriptive cataloguing of mythological content without comparative-theoretical framework); folklore studies (focused on contemporary oral tradition rather than ancient mythological corpora); cognitive science of religion (which engages cross-cultural patterns but explains them through evolved cognitive structures)"],
-    ["status_in_framework", "Principal methodological commitment alongside Sendy's Conditions of Coherence, the Biglino Method, the Hamlet's Mill precessional integration, and the broader corpus's disciplined epistemic-pluralism methodology"],
+    ["field", "Study of myth, with ties to linguistics, folklore studies and anthropology"],
+    ["began", "Late 18th century; the name was made known by Max Müller's essay of 1856"],
+    ["main_question", "Why myths of distant peoples resemble each other"],
+    ["main_explanations", "Common descent, contact between peoples, independent invention"],
+    ["catalogs", "Aarne-Thompson-Uther index of tale types; Thompson's *Motif-Index of Folk-Literature*"],
+    ["well_studied_cases", "Mesopotamian and biblical flood stories; Kumarbi and Hesiod"],
 ]
 +++
 
-**Comparative mythology** is the academic discipline that studies myths from
-different cultures and tries to explain the patterns, motifs, and structures that
-recur across traditions with no documented contact between them. Why do creation
-by divine figures, a world-destroying flood, sky-visitors who bring civilization,
-wars among the gods, and journeys to the underworld appear again and again, in
-cultures separated by oceans and by millennia? That question — and the competing
-answers to it — is the discipline's subject. In the
-[Wheel of Heaven](../wheel-of-heaven/) framework, comparative mythology is a
-working method: the closest cross-cultural convergences are read as scattered
-memory of the same real events, refracted through many retellings.
-
-The field sits among several adjacent disciplines it should not be confused with.
-*Comparative religion* studies whole religious traditions — ritual, ethics,
-institutions, experience — where comparative mythology attends to the narrative
-content specifically. *Mythography* catalogues and arranges myths without the
-comparative theory that defines the field. *Folklore studies* works mainly on
-living oral tradition rather than the ancient corpora comparative mythology
-engages. What the schools share, across their disagreements, is the object: the
-recurring cross-cultural pattern, and the demand to account for it.
-
-## The discipline and its schools
-
-The field took shape in the nineteenth century and has passed through several
-methodological schools, each with its own account of why the patterns recur.
-
-**Friedrich Max Müller** (1823–1900), the Oxford Sanskritist, founded the first.
-In *Comparative Mythology* (1856) he argued that the Indo-European gods began as
-personifications of the sun, the dawn, and other celestial events, and that myth
-arose from a later "disease of language" that forgot the original metaphors and
-mistook their subjects for divine persons. The solar-mythology school could read
-almost any figure as a sun-god or dawn-goddess, and by the century's end that
-very elasticity had discredited it — Andrew Lang led the anthropological
-criticism that displaced it.
-
-**James George Frazer** (1854–1941) offered the principal alternative in
-*The Golden Bough* (1890), a vast cross-cultural catalogue organized around the
-dying-and-rising vegetation god and the sacrificed sacred king. Frazer's method —
-comparison at a distance, drawn from secondhand reports and detached from
-cultural context — shaped twentieth-century literature more than it convinced
-later anthropologists, and Jonathan Z. Smith's *Dying and Rising Gods* (1987)
-argued that Frazer's central pattern was overstated, with real disanalogies among
-the traditions he had grouped together.
-
-The twentieth century produced more disciplined approaches. **Georges Dumézil**
-(1898–1986) restricted comparison to the Indo-European family, where common
-descent is documented, and found a recurring "trifunctional" structure —
-sovereignty, force, and fertility — organizing its societies and their gods; his
-findings remain broadly accepted within Indo-European studies. **Mircea Eliade**
-(1907–1986) read myth phenomenologically, as the disclosure of the sacred through
-sacred time and space and the "eternal return," though critics have faulted the
-method's vagueness and questioned how Eliade's interwar politics shaped his work.
-**Carl Jung** (1875–1961) and **Joseph Campbell** (1904–1987) traced myth to
-archetypes of a collective unconscious, with Campbell's "monomyth" of the hero's
-journey reaching a wide popular audience; the framework is criticized as
-unfalsifiable and as flattening the differences between traditions.
-**Claude Lévi-Strauss** (1908–2009) analyzed myth structurally, reading it not as
-narrative but as systems of binary oppositions built from relational units (see
-[Mytheme](../mytheme/)).
-
-Since the 1990s the **cognitive science of religion** — Pascal Boyer, Scott
-Atran, Justin Barrett — has explained the recurrences through evolved features of
-the mind: agency detection, theory of mind, and the memory biases that favor
-certain "minimally counterintuitive" concepts. Over the same decades the
-discipline's older grand syntheses have given way to more cautious area-studies
-work confined to single cultural regions.
-
-Whatever the school, the discipline has converged on a stable inventory of
-recurring clusters: creation by divine figures; the world-flood; sky-visitors and
-culture-bringers; theomachy, or war among the gods; divine descent and
-divine–human offspring; the dying-and-rising god; the cosmic mountain and the
-cosmic tree; the ages of the world; and the descent to the underworld. These
-clusters are the material every method works on — and, for the framework, the
-material to be read historically.
-
-Alongside the academic mainstream stands *[Hamlet's Mill](../hamlets-mill/)*
-(1969), in which Giorgio de Santillana and Hertha von Dechend argued that the
-world's myths encode precise astronomical knowledge — above all the slow wobble
-of the equinoxes through the zodiac, the precession of the equinoxes. Contested
-in the mainstream, that thesis is central to the framework.
-
-## The Wheel of Heaven reading
-
-The framework treats the cross-cultural patterns as real and takes them to need
-an explanation — not as accidents of selective compilation, and not as artifacts
-of the comparativist's own categories. It parts company with the contemporary
-discipline's retreat from broad theorizing: the recurrences are too wide to
-dissolve into regional case studies without asking why they recur at all.
-
-Its own explanation is that the closest, most detailed convergences preserve
-memory of real history. On the canon's account the [Elohim](../elohim/) — a
-plural civilization of physical creators, not a supernatural God — carried out
-concrete operations on Earth, and those operations left their trace in the myths
-of the peoples who witnessed or inherited them. These are foundational premises
-of the framework, stated as such rather than as findings mainstream scholarship
-shares:
-
-- **Creation by divine figures**, across Genesis, the *Enuma Elish*, Hesiod's
-  *Theogony*, the Vedic *Purusha Sukta*, and the rest, preserves memory of the
-  Elohim's creation work — the synthesis of terrestrial life described in
-  [Genesis](../genesis/).
-- **The flood cluster** — Mesopotamian, biblical, Greek, Indian, Chinese, and
-  spread across the Americas and the Pacific — preserves the
-  [Great Flood](../great-flood/), a real cataclysm the framework dates to the Age
-  of Gemini (c. 6,690 BCE); the reading is developed in the [Noah](../noah/)
-  entry.
-- **Sky-visitor and culture-bringer traditions** — Oannes, Prometheus,
-  Quetzalcoatl, Viracocha — preserve actual contact and cultivation operations,
-  the subject of the [Ancient Astronaut Hypothesis](../ancient-astronaut-hypothesis/).
-- **Divine descent and divine–human offspring** — the *bnei ha-elohim* and the
-  Nephilim of Genesis 6, the Greek heroic line, the two-thirds-divine Gilgamesh —
-  preserve actual reproductive contact between alliance figures and humans.
-- **The ages of the world** — the Hesiodic metals, the Hindu yugas, the
-  Mesoamerican suns — preserve the precessional structure of the Elohim's work,
-  which the corpus organizes as its twelve [World Age](../world-age/) framework.
-- **The theomachy, or war among the gods** — the Titanomachy, the deva–asura
-  wars, the Hittite {% <wiki slug="kumarbi-cycle"> %}Kumarbi cycle{% </wiki> %} — preserves political conflict inside the
-  Elohim. Here the canon keeps two figures firmly apart: [Lucifer](../lucifer/),
-  the exiled faction (the [Serpent](../serpent/) of the Eden disclosure) who
-  wanted humanity told the truth and empowered, and [Satan](../satan/), leader of
-  the separate abolitionist party who held the creation a mistake and argued for
-  its destruction. Lucifer and Satan are opposite positions, not one fallen
-  figure; the [Theomachy](../theomachy/) entry develops the point.
-
-The interpretive engine behind these readings is
-[neo-euhemerism](../neo-euhemerism/) — reading the gods as garbled memory of real
-actors — extended by the doubled-signature principle drawn from *Hamlet's Mill*.
-On the framework's [Doubled Signature](../doubled-signature/) reading, each
-precessional age encodes its astronomy twice, in a zodiacal sign and its
-opposite, so the record survives even after its meaning is lost; the corpus adopts
-*Hamlet's Mill* as the structural spine along which the Elohim's work is organized
-across the twelve ages. Jean Sendy's *L'ère du Verseau* (1970) supplies the
-bridge between the astronomical thesis and the reading of scripture as history
-(see [Jean Sendy](../jean-sendy/)).
-
-The framework also uses this history to explain why the parallels diverge as much
-as they converge. Some apparent variants of one event in fact record several
-distinct operations: the corpus's account of creator teams working
-different regions predicts several parallel traditions preserving structurally
-similar but genuinely different content, so that honest comparison must weigh the
-divergence as carefully as the similarity, and read each tradition in its own
-vocabulary rather than collapsing them into one story.
-
-None of this claims to be the only explanation. Cognitive structures, cultural
-diffusion, and psychological archetypes are all real and all contribute; what the
-framework holds is that they miss a further component — a shared historical
-referent — that the tightest convergences require. The move from "these myths
-converge" to "they converge because they remember the same event" is where the
-reading leaves firm ground, and the framework labels it plainly: the broad claim
-that convergent myth preserves compressed history is `inferred`, and the
-identification of a specific event behind a specific cluster is `speculative`
-where it goes beyond what any single source states.
-
-## Critical and scholarly perspectives
-
-Mainstream scholarship views the discipline's grand syntheses with skepticism,
-and the framework grants the force of the objection. The nineteenth-century
-projects overreached: Müller's solar reductions, Frazer's decontextualized
-cataloguing, and the racial hierarchies built into much early comparative and
-diffusionist work were real faults, and the discipline's turn toward cautious
-area-studies was a correction, not merely a loss of nerve. Any reading that
-resolves myth into "garbled history" also risks losing what the phenomenological,
-structural, and cognitive approaches recover — that myths do symbolic, social,
-and cognitive work at the same time. The framework accepts this: reading a myth as
-memory of contact does not require denying that the same story also thinks
-through a culture's contradictions. Its position is that the symbolic elaboration
-is real but accreted around historical content rather than out of nothing.
-
-The *Hamlet's Mill* thesis in particular remains outside the consensus. Its
-etymological links are often speculative, its cross-cultural pattern-matching
-admits many alternative readings, and whether pre-literate cultures had the
-astronomical sophistication to track precession is disputed — even though
-precession itself is well established, described by Hipparchus in the second
-century BCE and measured precisely today. Archaeoastronomers such as Anthony
-Aveni and E. C. Krupp have been cautious about the book's specific claims while
-granting that real astronomical content does survive in ancient traditions.
-
-The wider interventionist reading the framework belongs to draws sharper
-criticism still, some of it deserved. Archaeology — Kenneth Feder's *Frauds,
-Myths, and Mysteries* is the standard text — rejects the assumption that ancient
-peoples needed outside help to raise their monuments or work out their astronomy,
-an assumption that carries real moral weight when it implies that non-European
-builders could not have produced their own achievements. The framework grants the
-point without reservation: indigenous achievement is real, contact was occasional
-cultivation rather than a substitute for human work, and unfalsifiable claims are
-worthless. What it holds, openly and as a minority position, is that a disciplined
-reading — anchored in specific texts and honest about each inferential step — can
-still recover a real history behind *some* of the traditions without discarding
-what the other methods legitimately establish.
-
-## See also
-
-- [Wheel of Heaven](../wheel-of-heaven/)
-- [Hamlet's Mill](../hamlets-mill/)
-- [Neo-Euhemerism](../neo-euhemerism/)
-- [Ancient Astronaut Hypothesis](../ancient-astronaut-hypothesis/)
-- [Biglino Method](../biglino-method/)
-- [Sendy's Conditions of Coherence](../sendys-conditions-of-coherence/)
-- [Jean Sendy](../jean-sendy/)
-- [Mauro Biglino](../mauro-biglino/)
-- [The Tradition](../the-tradition/)
-- [The Truth](../the-truth/)
-- [Theomachy](../theomachy/)
-- [Plurality of Gods](../plurality-of-gods/)
-- [Elohim](../elohim/)
-- [Yahweh](../yahweh/)
-- [Hebrew Bible](../hebrew-bible/)
-- [Genesis](../genesis/)
-- [Noah](../noah/)
-- [Noah's Ark](../noahs-ark/)
-- [Tree of the Knowledge of Good and Evil](../tree-of-the-knowledge-of-good-and-evil/)
-- [Forerunners](../forerunners/)
-- [Religion](../religion/)
-- [World Age](../world-age/)
-- [Zodiac](../zodiac/)
-- [Mytheme](../mytheme/)
-- [The Archdeacon and the Dragon](/articles/the-archdeacon-and-the-dragon/) (the cross-cultural k-k dragon-name pattern)
+**Comparative mythology** is the study of myths from different peoples side by side, in order to find what they share, where they differ and why.
+It took shape among European scholars between the 1780s and the 1850s, when the discovery that Sanskrit is related to Greek and Latin suggested that the gods and stories of India and Europe might be related too.{{ <cite id="1" text="[1]" title="Jones, Works, vol. 3, pp. 34, 319–320" /> }}{{ <cite id="2" text="[2]" title="Müller, Comparative Mythology, pp. 87–93" /> }}
 
-## References
+Its central question is how to explain likeness.
+Two stories may resemble each other because both descend from an older one, because one people took it from another, or because human minds and circumstances are much the same everywhere.
+Several large theories built on one of these answers, such as the solar theory of the nineteenth century, have since been abandoned.{{ <cite id="the-folktale-the-working-definition-of-the-motif-the-smallest-element-in-a-tale-" text="[32]" title="Thompson, The Folktale, pp. 367–384" /> }}
+The best documented cases concern neighbors whose contact is known, among them Mesopotamia and Israel, and the Near East and Greece.
 
-### Principal foundational works
+## Name and scope
 
-de Santillana, Giorgio, and Hertha von Dechend. *Hamlet's Mill: An Essay Investigating the Origins of Human Knowledge and Its Transmission Through Myth*. Gambit, 1969.
+The name became widely known through “Comparative Mythology”, an essay that the Oxford philologist Max Müller published in 1856.{{ <cite id="2" text="[2]" title="Müller, Comparative Mythology" /> }}
+The neighboring field of comparative religion also takes in ritual, law and belief: James George Frazer's *The Golden Bough* (1890), a study of priesthood and custom as much as of stories, was subtitled *A Study in Comparative Religion*.{{ <cite id="6" text="[6]" title="Frazer, The Golden Bough, vol. 1" /> }}
+Folklore studies work largely with tales told by word of mouth, but the border is open, and the great index of motifs by the American folklorist Stith Thompson covers folktales, myths, ballads, fables and local legends together.{{ <cite id="motif-index-of-folk-literature-a-classification-of-narrative-elements-in-folktal" text="[30]" title="Motif-Index, introduction" /> }}
 
-Müller, Friedrich Max. *Comparative Mythology*. 1856. Various editions.
+## History
 
-Müller, Friedrich Max. *Lectures on the Science of Language*. 1861.
+### Beginnings
 
-Müller, Friedrich Max. *Contributions to the Science of Mythology*. 1897.
+Comparison of gods is ancient.
+In the fifth century BCE the Greek historian Herodotus wrote that “wellnigh all the names of the gods came to Hellas from Egypt”.{{ <cite id="3" text="[3]" title="Herodotus 2.50" /> }}
+The modern study is often traced to Sir William Jones, a British judge in Calcutta.
+In 1786 he argued that Sanskrit, Greek and Latin had “sprung from some common source, which, perhaps, no longer exists”.
+In an essay printed in 1788 he compared the gods of Greece, Italy and India, and set out a rule that is still debated: gods of all shapes may be invented “in countries never connected”, but where “features of resemblance, too strong to have been accidental” appear, some old connection must be supposed.{{ <cite id="1" text="[1]" title="Jones, Works, vol. 3, pp. 34, 319–320" /> }}
 
-Frazer, James George. *The Golden Bough: A Study in Comparative Religion*. 1st edition, 2 vols. Macmillan, 1890. 3rd edition, 12 vols. Macmillan, 1906–1915. Abridged edition, Macmillan, 1922.
+### Müller and the solar school
 
-### Müllerian school criticism
+In Germany the study of myth met the study of folktales.
+Wilhelm Grimm held that the tales shared by the peoples of Europe and India were an inheritance from Indo-European antiquity and the remains of broken-down myths.
+Theodor Benfey, in his edition of the Indian *Panchatantra* (1859), argued instead that most of them had been invented in India and had travelled west.{{ <cite id="the-folktale-the-working-definition-of-the-motif-the-smallest-element-in-a-tale-" text="[32]" title="Thompson, The Folktale, pp. 368–380" /> }}
 
-Lang, Andrew. *Custom and Myth*. 1884.
+Müller explained myth by language.
+In his view the earliest speakers of the Indo-European languages described sunrise and sunset in words that sounded like the acts of persons, and later generations took the words for stories.
+He derived the name of the Greek nymph Daphne, who flees from Apollo, from a Sanskrit word for the dawn: “Apollo loves her, — she flies before him, and dies as he embraces her with his brilliant rays”.{{ <cite id="2" text="[2]" title="Müller, Comparative Mythology, pp. 91–93" /> }}
 
-Lang, Andrew. *Myth, Ritual, and Religion*. 2 vols. 1887.
+The Scottish writer Andrew Lang answered in *Custom and Myth* (1884) that the analysis of names is “a foundation of shifting sand”, since each scholar found in them the sun or the cloud that the scholar's own school required.
+Lang compared myths to stone arrowheads, which are alike everywhere because people with the same needs and materials make the same thing: “Similar conditions of mind produce similar practices, apart from identity of race, or borrowing of ideas and manners.”{{ <cite id="4" text="[4]" title="Lang, Custom and Myth, pp. 2–3, 21–22" /> }}
+Müller replied that only the first studies had happened to concern solar myths, but complained as well of “the omnipresent sun and the inevitable dawn appearing in ever so many disguises”.{{ <cite id="5" text="[5]" title="Lang, Modern Mythology, pp. xxii–xxiii" /> }}
+By the end of the century the solar theory was, in Thompson's words, “generally discredited”.{{ <cite id="the-folktale-the-working-definition-of-the-motif-the-smallest-element-in-a-tale-" text="[32]" title="Thompson, The Folktale, p. 383" /> }}
 
-Lang, Andrew. *Modern Mythology*. 1897.
+### Frazer and the dying god
 
-Tylor, Edward Burnett. *Primitive Culture: Researches into the Development of Mythology, Philosophy, Religion, Language, Art, and Custom*. 2 vols. John Murray, 1871.
+Frazer, a Cambridge classicist, gathered customs and myths from the whole world to explain one Italian rite, the succession of priests at Nemi.
+He relied on “the essential similarity with which, under many superficial differences, the human mind has elaborated its first crude philosophy of life”, and granted that such reasoning “can never amount to demonstration”.{{ <cite id="6" text="[6]" title="Frazer, The Golden Bough, vol. 1, p. 3" /> }}
+His best-known pattern, the god who dies and returns with the crops, joined Osiris, Tammuz, Adonis and Attis.{{ <cite id="dying-and-rising-gods-in-the-encyclopedia-of-religion-ed-eliade-the-classic-demo" text="[7]" title="Smith, Dying and Rising Gods" /> }}
 
-### Twentieth-century structural and phenomenological schools
+In 1987 the historian of religions Jonathan Z. Smith called this class of gods “largely a misnomer based on imaginative reconstructions and exceedingly late or highly ambiguous texts”.{{ <cite id="dying-and-rising-gods-in-the-encyclopedia-of-religion-ed-eliade-the-classic-demo" text="[7]" title="Smith, Dying and Rising Gods" /> }}
+The Swedish biblical scholar Tryggve Mettinger reopened the case in 2001 and concluded that some gods of the ancient Near East did die and return.
+The historian David Frankfurter praised the book in a review of 2002 but found that its attention to differences “fractures the very usefulness of the category”.{{ <cite id="8" text="[8]" title="Frankfurter, review of Mettinger" /> }}
 
-Dumézil, Georges. *Mythe et épopée*. 3 vols. Gallimard, 1968–1973.
+### Myth and ritual
 
-Dumézil, Georges. *Mitra-Varuna*. 1940. English translation, Zone Books, 1988.
+In Britain the biblical scholar S. H. Hooke gathered a circle that read myths as the words of rituals.
+Its volumes *Myth and Ritual* (1933) and *The Labyrinth* (1935) looked for one pattern in the whole ancient Near East, a New Year festival in which the king renewed the world.
+Henri Frankfort in 1948 and S. G. F. Brandon in 1958 criticized the scheme.{{ <cite id="43" text="[43]" title="Harrelson, Myth and Ritual School" /> }}
 
-Dumézil, Georges. *L'Idéologie tripartite des Indo-Européens*. Latomus, 1958.
+### Dumézil
 
-Eliade, Mircea. *Patterns in Comparative Religion (Traité d'histoire des religions)*. 1949. English: Sheed & Ward, 1958.
+The French scholar Georges Dumézil (1898–1986) returned to the Indo-European peoples, but compared structures instead of names.
+From 1938 he argued that their myths share an ideology of three functions: sovereignty, force, and fertility with wealth.
+In India these are represented by Mitra and Varuna, Indra, and the Aśvins; in Scandinavia by Odin and Týr, Thor, and Njord and Freyr.
+Critics object that he sometimes imposed the scheme on material that allows other readings.{{ <cite id="9" text="[9]" title="Littleton, Dumézil" /> }}
 
-Eliade, Mircea. *The Myth of the Eternal Return*. 1949. English: Pantheon, 1954.
+His politics are disputed as well.
+In the 1930s he wrote editorials under another name for two newspapers that favored fascism, and he admitted having supported Mussolini.{{ <cite id="10" text="[10]" title="Frauenfelder, review of García Quintela" /> }}
+Stuart Elden, a British scholar who has read the columns, describes one of the two papers, *Le Jour*, as “pro-Mussolini but anti-Nazi”, and finds that the columns “broadly took the same position”.{{ <cite id="42" text="[42]" title="Elden 2026" /> }}
+The historians Arnaldo Momigliano, Carlo Ginzburg and Bruce Lincoln, among others, argued that such sympathies marked his scholarship.
+Didier Eribon and Marco García Quintela wrote in his defense; García Quintela points to his friendships with Jews, Marxists and other opponents of fascism, and to his membership in a Masonic lodge.
+The anthropologist C. Scott Littleton (2005) considers the accusation “laid to rest”;{{ <cite id="9" text="[9]" title="Littleton, Dumézil" /> }} the classicist David Frauenfelder (2002) finds that “the case is not so clear-cut”.{{ <cite id="10" text="[10]" title="Frauenfelder, review of García Quintela" /> }}
 
-Eliade, Mircea. *The Sacred and the Profane*. 1957. English: Harcourt Brace, 1959.
+### Eliade
 
-Eliade, Mircea. *Myth and Reality*. Harper & Row, 1963.
+Mircea Eliade (1907–1986), a Romanian historian of religions who taught at Chicago, held that myth tells of deeds done by gods and ancestors “in those days”, and that ritual returns to them.
+An act has meaning, he wrote in *The Myth of the Eternal Return* (French 1949, English 1954), “solely to the extent to which it repeats a primordial act”.{{ <cite id="myth-of-the-eternal-return" text="[11]" title="Eliade, Cosmos and History, pp. 4–5" /> }}
+The British anthropologist Edmund Leach objected in 1966 that comparison in Eliade's style “can only illustrate by example” and gives no basis for general statements.{{ <cite id="12" text="[12]" title="Leach, Sermons by a Man on a Ladder" /> }}
 
-Eliade, Mircea. *A History of Religious Ideas*. 3 vols. University of Chicago Press, 1978–1985.
+In the 1930s Eliade wrote in support of the Iron Guard, the antisemitic Romanian movement.
+Whether this shaped his theory of religion is contested.
+Bryan Rennie, David Cave and Mac Linscott Ricketts have defended him; Daniel Dubuisson, Adriana Berger, Steven Wasserstrom and others have argued the opposite.
+Mark Weitzman, who listed both sides in 2020, holds with the critics.{{ <cite id="13" text="[13]" title="Weitzman 2020" /> }}
 
-Otto, Rudolf. *Das Heilige*. 1917. English: *The Idea of the Holy*. Oxford University Press, 1923.
+### Jung and Campbell
 
-van der Leeuw, Gerardus. *Phänomenologie der Religion*. 1933. English: *Religion in Essence and Manifestation*. Harper, 1963.
+The Swiss psychiatrist {% <wiki slug="carl-jung"> %}Carl Jung{% </wiki> %} traced the likeness of myths to a collective unconscious.
+The American writer Joseph Campbell (1904–1987) drew on Jung in *The Hero with a Thousand Faces* (1949), which finds one pattern of separation, initiation and return behind hero stories everywhere.
+Television interviews with the journalist Bill Moyers made him perhaps the best-known writer on myth of the century.
+The folklorist Alan Dundes objected that supposedly universal motifs in the book are not universal: stories of a person swallowed by a fish are missing south of the Sahara.
+The Indologist Wendy Doniger held that meaning lies in the local details that Campbell left out.{{ <cite id="14" text="[14]" title="MacWilliams, Campbell" /> }}
 
-Lévi-Strauss, Claude. *Mythologiques*. 4 vols. Plon, 1964–1971.
+After Campbell's death the critic Brendan Gill, who had been his friend, accused him in 1989 of an antisemitism that had “tainted” his scholarship.{{ <cite id="15" text="[15]" title="Gill, The Faces of Joseph Campbell" /> }}
+In the exchange that followed, Carol Wallace Orr, who had worked on one of his books at Princeton University Press, supported the charge, while Roberta and Peter Markman, friends of twenty years, called it “utterly false”.{{ <cite id="16" text="[16]" title="Joseph Campbell: An Exchange" /> }}
 
-Lévi-Strauss, Claude. *Structural Anthropology*. Basic Books, 1963.
+### Lévi-Strauss
 
-### Jungian-Campbellian archetypal school
+The French anthropologist Claude Lévi-Strauss proposed in 1955 that the meaning of a myth lies in the way its elements are combined, and that a myth works as “a logical model capable of overcoming a contradiction”.{{ <cite id="the-structural-study-of-myth-journal-of-american-folklore-68-the-mytheme-the-riv" text="[17]" title="Lévi-Strauss, The Structural Study of Myth, pp. 53, 65" /> }}
+On this view myths are alike because minds work alike.
+The unit of the analysis is the {% <wiki slug="mytheme"> %}mytheme{% </wiki> %}.
 
-Jung, Carl Gustav. *Symbols of Transformation*. 1912.
+### Greece and the Near East
 
-Jung, Carl Gustav. *Aion*. 1951.
+Cuneiform tablets, read since the nineteenth century, gave comparison a firmer base, because they brought older texts from regions in contact with Greece and Israel.{{ <cite id="18" text="[18]" title="Powell, review of West" /> }}
+The British classicist M. L. West wrote in 1966 that “Greece is part of Asia; Greek literature is a Near Eastern literature”.{{ <cite id="18" text="[18]" title="Powell, review of West" /> }}
+The German historian of Greek religion Walter Burkert argued in *The Orientalizing Revolution* (English 1992) that in the eighth century BCE a continuum of written culture stretched “from the Euphrates to Italy”.{{ <cite id="the-orientalizing-revolution-near-eastern-influence-on-greek-culture-in-the-earl" text="[19]" title="Burkert, The Orientalizing Revolution, p. 31" /> }}
+West's *The East Face of Helicon* (1997) collected the parallels and named two periods of transmission, the Late Bronze Age and the eighth and seventh centuries BCE.{{ <cite id="the-east-face-of-helicon-west-asiatic-elements-in-greek-poetry-and-myth" text="[20]" title="West, The East Face of Helicon" /> }}{{ <cite id="18" text="[18]" title="Powell, review of West" /> }}
+The classicist R. B. Rutherford, an admirer of the book, still wondered in 2012 “how many of the countless parallels presented there prove influence”, since writers often hit on the same images.{{ <cite id="21" text="[21]" title="Rutherford, review of West, Hellenica I" /> }}
 
-Jung, Carl Gustav. *Mysterium Coniunctionis*. 1956.
+### Witzel
 
-Neumann, Erich. *The Origins and History of Consciousness*. Princeton University Press, 1954.
+In *The Origins of the World's Mythologies* (2012) the Harvard Sanskritist Michael Witzel applied the family tree of languages to the whole world.
+The book reconstructs a “Laurasian” mythology, some 40,000 years old, that tells one story from creation to destruction and spread over Eurasia and the Americas, and sets it apart from an older “Gondwana” type in Africa south of the Sahara, New Guinea and Australia.{{ <cite id="origins-of-the-worlds-mythologies" text="[22]" title="Witzel, The Origins of the World's Mythologies" /> }}
+Witzel presents the scheme as provisional.
+The Oxford anthropologist N. J. Allen found that reasonable in 2014 and thought that the idea “merits further testing”.{{ <cite id="23" text="[23]" title="Allen 2014" /> }}
+The folklorist Tok Thompson rejected it as built on outdated scholarship, called its main claim “explicitly racist” because it ranks one large group of peoples above another, and noted that peoples of the northern group lack parts of the supposed story.{{ <cite id="24" text="[24]" title="Tok Thompson, review of Witzel" /> }}
 
-Neumann, Erich. *The Great Mother*. Princeton University Press, 1955.
+### Quantitative studies
 
-Campbell, Joseph. *The Hero with a Thousand Faces*. Pantheon, 1949.
+Since the 2010s researchers have borrowed statistical methods from evolutionary biology.
+The British anthropologist Jamshid Tehrani compared 58 versions of tales like Little Red Riding Hood in 2013 and separated two old tale types; the East Asian versions, the study suggests, are a later blend of both.{{ <cite id="25" text="[25]" title="Tehrani 2013" /> }}
+The French scholar Julien d'Huy built family trees for myths such as the Cosmic Hunt, in which hunted animals become constellations.
+The study argues that the story reached America over the Bering Strait, and that its near absence in Indonesia and New Guinea speaks against a universal psychic cause such as Jung's.{{ <cite id="26" text="[26]" title="d'Huy 2016" /> }}
 
-Campbell, Joseph. *The Masks of God*. 4 vols. Viking, 1959–1968.
+The linguist Mark Liberman doubted a study of 2016 by Sara Graça da Silva and Tehrani, which dated some Indo-European tales to prehistory, because it reduced each language to one point on the map although peoples have “moved around a lot”.{{ <cite id="27" text="[27]" title="Liberman 2016" /> }}
+D'Huy, the Russian folklorist Yuri Berezkin and two colleagues have themselves pointed out that tree models assume that each motif arose only once, a condition “seldom perfectly satisfied”.
+Their study of 2018, based on Berezkin's database of 2,264 motifs from 934 peoples, confirmed a broad division like that between Laurasian and Gondwanan myths, but warned that the distribution of myths “cannot be reduced to such simple oppositions”.{{ <cite id="28" text="[28]" title="Thuillard and others 2018" /> }}
 
-Campbell, Joseph. *The Mythic Image*. Princeton University Press, 1974.
+## Catalogs
 
-Campbell, Joseph, with Bill Moyers. *The Power of Myth*. Doubleday, 1988.
+The Finnish folklorist Antti Aarne published a list of European tale types in 1910.
+Thompson enlarged it in 1928 and 1961, and the German scholar Hans-Jörg Uther in 2004, in three volumes with more than 250 new types.
+Tales are now cited by their ATU numbers, after the three names; Little Red Riding Hood is ATU 333.{{ <cite id="25" text="[25]" title="Tehrani 2013" /> }}
+Uther concedes that European tradition long dominated the catalog unjustly, and that any typology is an intellectual construct.{{ <cite id="29" text="[29]" title="Uther, Introductions" /> }}
 
-### Diffusionist tradition
+Thompson's *Motif-Index of Folk-Literature*, first issued in the 1930s and about doubled in the edition of 1955–1958, classifies smaller elements.{{ <cite id="motif-index-of-folk-literature-a-classification-of-narrative-elements-in-folktal" text="[30]" title="Motif-Index, preface" /> }}
+Its six volumes hold about 46,000 motifs and sub-motifs.{{ <cite id="31" text="[31]" title="Yarlott and others 2021" /> }}
+Thompson compared the work to a library catalog and left aside the psychological basis of the motifs.{{ <cite id="motif-index-of-folk-literature-a-classification-of-narrative-elements-in-folktal" text="[30]" title="Motif-Index, introduction" /> }}
+Its sources lean heavily toward Eurasia and North America; Berezkin's catalog draws on 7,456 sources against Thompson's 639.{{ <cite id="28" text="[28]" title="Thuillard and others 2018, p. 408" /> }}
 
-Bastian, Adolf. *Der Mensch in der Geschichte*. 3 vols. Wigand, 1860.
+## Examples
 
-Schmidt, Wilhelm. *Der Ursprung der Gottesidee*. 12 vols. Aschendorff, 1912–1955.
+### The birds of the flood
 
-Smith, Grafton Elliot. *The Migrations of Early Culture*. Manchester University Press, 1915.
+Motif A1021.2 in Thompson's index is “Bird scouts sent out from ark”.{{ <cite id="motif-index-of-folk-literature-a-classification-of-narrative-elements-in-folktal" text="[30]" title="Motif-Index, A1021.2" /> }}
+It occurs in the {% <wiki slug="epic-of-gilgamesh"> %}Epic of Gilgamesh{% </wiki> %} and in Genesis:
 
-Perry, W. J. *The Children of the Sun*. Methuen, 1923.
+> “I brought out a dove and set it free. The dove went off and came back: no resting-place appeared for it, and it turned back.”
+> ({% <libref book="gilgamesh-woh"> %}Gilgamesh XI 148–150{% </libref> %})
 
-### Cognitive science of religion
+> “But the dove found no resting place for the sole of her foot, and she returned to him to the ark”
+> ({% <libref book="genesis-woh" chapter={8} verse={9}> %}Genesis 8:9{% </libref> %})
 
-Boyer, Pascal. *The Naturalness of Religious Ideas: A Cognitive Theory of Religion*. University of California Press, 1994.
+The Babylonian hero sends a dove, a swallow and a raven, once each, and the raven does not return.
+Noah sends the raven first and then the dove three times; the olive leaf is only in Genesis, the swallow only in the Babylonian poem.{{ <cite id="33" text="[33]" title="Gilgamesh XI 148–156" /> }}{{ <cite id="34" text="[34]" title="Genesis 8:7–12" /> }}
+The Assyriologist Alexander Heidel (1949) found the kinship of the two accounts “too obvious to require proof”, yet judged the arguments for the most widely accepted view, that Genesis draws on Babylonian material, indecisive and left a common source possible.{{ <cite id="heidel-gilgamesh-ot" text="[35]" title="Heidel, pp. 260–267" /> }}
+A flood by itself proves much less.
+Tok Thompson points to flood stories of the earthquake coast of northwestern America, and sees no reason to derive them from the Bible.{{ <cite id="24" text="[24]" title="Tok Thompson, review of Witzel" /> }}
+Other versions are described under {% <wiki slug="great-flood"> %}Great Flood{% </wiki> %}.
 
-Boyer, Pascal. *Religion Explained: The Evolutionary Origins of Religious Thought*. Basic Books, 2001.
+### Kumarbi and Hesiod
 
-Atran, Scott. *In Gods We Trust: The Evolutionary Landscape of Religion*. Oxford University Press, 2002.
+The Hittite *Song of Emergence*, on tablets of the 14th and 13th centuries BCE, and the *Theogony* of the Greek poet Hesiod, of about 700 BCE, both tell how kingship in heaven changed hands.{{ <cite id="36" text="[36]" title="Song of Emergence I 12–31; II 52–75" /> }}{{ <cite id="theogony-and-works-and-days" text="[37]" title="Theogony 178–182, 459–467, 485–500" /> }}
 
-Barrett, Justin L. *Why Would Anyone Believe in God?*. AltaMira Press, 2004.
+| | Song of Emergence | *Theogony* |
+|---|---|---|
+| The sky god is maimed | Kumarbi bites off the manhood of Anu ({% <libref book="song-of-emergence-woh" chapter={1}> %}I 25–27{% </libref> %}) | Kronos cuts off the genitals of Ouranos with a sickle ({% <libref book="theogony-woh" chapter={1} verse={178}> %}178–182{% </libref> %}) |
+| The victor carries gods in his body | He has swallowed Anu's manhood and is pregnant with the Storm-god ({% <libref book="song-of-emergence-woh" chapter={1}> %}I 26–31{% </libref> %}) | He swallows his children as they are born ({% <libref book="theogony-woh" chapter={1} verse={459}> %}459–467{% </libref> %}) |
+| A stone | It hurts his teeth and is thrown down and honored ({% <libref book="song-of-emergence-woh" chapter={2}> %}II 52–72{% </libref> %}) | He swallows it in place of Zeus; it is later set up at Pytho ({% <libref book="theogony-woh" chapter={1} verse={485}> %}485–500{% </libref> %}) |
+| The victor is a storm god | The Storm-god, who comes out of Kumarbi's body ({% <libref book="song-of-emergence-woh" chapter={2}> %}II 75{% </libref> %}); how he won the throne is lost | Zeus, who was never swallowed ({% <libref book="theogony-woh" chapter={1} verse={485}> %}485–491{% </libref> %}) |
 
-Whitehouse, Harvey. *Modes of Religiosity: A Cognitive Theory of Religious Transmission*. AltaMira Press, 2004.
+Here the argument rests on several unusual details in the same order, and on contact that is otherwise attested.
+The differences are real too: the Hittite song begins one king earlier, with Alalu, and in the view reported from West the castration does not mean the same in both.{{ <cite id="18" text="[18]" title="Powell, review of West" /> }}
+The case is set out under {% <wiki slug="kumarbi-cycle"> %}Kumarbi Cycle{% </wiki> %}.
 
-### Critical engagement with the discipline
+## Method and criticism
 
-Smith, Jonathan Z. *Map Is Not Territory: Studies in the History of Religions*. Brill, 1978.
+Stith Thompson stated the basic difficulty in 1946: “The same simple motif may arise independently in different places, or it may be carried from place to place.”
+Each school, he added, had usually neglected whatever did not fit its theory.{{ <cite id="the-folktale-the-working-definition-of-the-motif-the-smallest-element-in-a-tale-" text="[32]" title="Thompson, The Folktale, p. 383" /> }}
+Common descent, diffusion, independent invention and universals of the mind all remain in use, and one likeness can have more than one cause.{{ <cite id="23" text="[23]" title="Allen 2014, p. 100" /> }}
+Research on memory adds that tales are kept more easily when they hold a few counterintuitive ideas, such as talking animals, or information useful for survival.{{ <cite id="25" text="[25]" title="Tehrani 2013" /> }}
 
-Smith, Jonathan Z. *Imagining Religion: From Babylon to Jonestown*. University of Chicago Press, 1982.
+Other readings look for a content behind the stories.
+Jones named distorted history first among four sources of mythology: “Historical, or natural, truth has been perverted into fable by ignorance, imagination, flattery, or stupidity”.{{ <cite id="1" text="[1]" title="Jones, Works, vol. 3, p. 320" /> }}
+Giorgio de Santillana and Hertha von Dechend took myths across the world as a record of astronomy in {% <wiki slug="hamlets-mill"> %}*Hamlet's Mill*{% </wiki> %} (1969); Leach called the idea of one archaic system shared by most of the civilized world “pure fantasy”.{{ <cite id="bedtime-story-the-new-york-review-of-books-february-12-1970-the-anthropologist-s" text="[41]" title="Leach, Bedtime Story" /> }}
 
-Smith, Jonathan Z. "Dying and Rising Gods." In *The Encyclopedia of Religion*, edited by Mircea Eliade. Macmillan, 1987.
+The best-known warning came from the American biblical scholar Samuel Sandmel.
+In a lecture printed in 1962 he defined “parallelomania” as “that extravagance among scholars which first overdoes the supposed similarity in passages and then proceeds to describe source and derivation”.
+Two passages may sound alike out of context, he wrote, and “when seen in context reflect difference rather than similarity”.{{ <cite id="38" text="[38]" title="Sandmel, Parallelomania, pp. 1–2" /> }}
 
-Doniger, Wendy. *The Implied Spider: Politics and Theology in Myth*. Columbia University Press, 1998.
+## In Wheel of Heaven
 
-Mack, Burton L. *The Lost Gospel: The Book of Q and Christian Origins*. HarperSanFrancisco, 1993.
+The Raëlian books compare traditions too.
+The first Message, printed in *The Book Which Tells the Truth*, says that testimonies to the {% <wiki slug="elohim"> %}Elohim{% </wiki> %} “are found in practically all the religions” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={51}> %}5:51{% </libref> %}).
+Almost all religious books allude to them, it adds, “especially in the countries where the creators had bases”: the Andes, the Himalayas and Greece, “where Mythology also contains great testimonies” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={54}> %}5:54{% </libref> %}).
+Copyists of the Bible “somewhat distorted” what they could not understand ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={2}> %}2:2{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[39]" title="The Book Which Tells the Truth 2:2, 5:51, 5:54" /> }}
+Marcel Terrusse, a contributor to a later book, lists Greek, Indian, Mesopotamian, Japanese and Maya texts that hold such traces ({% <libref book="lets-welcome-the-extraterrestrials" chapter={4} verse={102}> %}*Let's Welcome the Extraterrestrials* 4:102–108{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[40]" title="Let's Welcome the Extraterrestrials 4:102–108" /> }}
 
-Strenski, Ivan. *Four Theories of Myth in Twentieth-Century History*. University of Iowa Press, 1987.
-
-### Reference works
-
-Doniger, Wendy, ed. *The Norton Anthology of World Religions*. 2 vols. Norton, 2014.
-
-Bonnefoy, Yves, ed. *Mythologies*. 2 vols. University of Chicago Press, 1991.
-
-### Web resources
-
-"Comparative mythology." *Wikipedia*. <https://en.wikipedia.org/wiki/Comparative_mythology>.
-
-"Friedrich Max Müller." *Wikipedia*. <https://en.wikipedia.org/wiki/Friedrich_Max_M%C3%BCller>.
-
-"James George Frazer." *Wikipedia*. <https://en.wikipedia.org/wiki/James_George_Frazer>.
-
-"Georges Dumézil." *Wikipedia*. <https://en.wikipedia.org/wiki/Georges_Dum%C3%A9zil>.
-
-"Mircea Eliade." *Wikipedia*. <https://en.wikipedia.org/wiki/Mircea_Eliade>.
-
-"Joseph Campbell." *Wikipedia*. <https://en.wikipedia.org/wiki/Joseph_Campbell>.
-
-"Claude Lévi-Strauss." *Wikipedia*. <https://en.wikipedia.org/wiki/Claude_L%C3%A9vi-Strauss>.
-
-"Cognitive science of religion." *Wikipedia*. <https://en.wikipedia.org/wiki/Cognitive_science_of_religion>.
-
-"Mythology." *World History Encyclopedia*. <https://www.worldhistory.org/mythology/>.
+Wheel of Heaven therefore takes the agreement of distant myths as worn memory of real events, a method it calls {% <wiki slug="neo-euhemerism"> %}neo-euhemerism{% </wiki> %}.
+Mainstream scholarship explains the same agreement by descent, contact and the common ways of the mind.
+{% <claim type="speculative" id="woh-claim-0056"> %}The site takes Thompson's Motif-Index as the neutral register on which its comparisons are to be tested{% </claim> %}.
+Thompson built it as a catalog and drew no conclusion of this kind from it.
