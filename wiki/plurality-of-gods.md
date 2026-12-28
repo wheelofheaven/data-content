@@ -1,398 +1,283 @@
 +++
 title = "Plurality of Gods"
 slug = "plurality-of-gods"
-description = "Plurality of Gods is the Wheel of Heaven reading that the Hebrew Bible describes many divine beings rather than one abstract God. Its basis is philological: *Elohim*, the word conventionally translated 'God', is plural in form — the plural of *Eloah* — and the text preserves plural verbs and pronouns ('let us make man in our image,' Genesis 1:26; 'as one of us,' Genesis 3:22), the *benei ha-Elohim* ('sons of the Elohim'), and repeated divine-council scenes (Psalm 82; Job 1-2; 1 Kings 22; Isaiah 6). On the framework's reading these plurals are not a grammatical accident or a majestic singular but the memory of the actual plural creators — the Elohim, a physical civilization — and the later Christian rendering of *Elohim* as a singular 'God' is read as the Church's first mistake. The entry sets this reading beside the divine councils of other traditions, the mainstream scholarship on Israel's polytheistic background (Smith, Barker, Heiser), and the convergent doctrines of Mormon plural-Elohim theology and Eastern Orthodox theosis."
+description = "The plurality of gods is the idea that several divine beings exist: the divine council of the Hebrew Bible, the scholarly debate and Joseph Smith's sermon."
 template = "wiki-page.html"
 toc = true
 
 [extra]
-same_as = ["https://www.wikidata.org/wiki/Q9163", "https://en.wikipedia.org/wiki/Polytheism", "https://www.britannica.com/topic/polytheism"]
 category = "Cosmology & Framework"
-claim_type = "framework"
+claim_type = "direct"
 core_claim_ids = ["woh-claim-0009", "woh-claim-0011"]
 core_versions = { woh-claim-0009 = "0.1.1", woh-claim-0011 = "0.1.0" }
-editorial_pass = "2026-07"
+editorial_pass = "2026-12"
 entry_type = "concept"
-alternative_names = ["plurality of the gods", "plurality of the Elohim", "the multiple-creators reading", "biblical polytheism", "Hebrew Bible plurality content", "the divine council reading", "the Elohim plural reading"]
+summary = "The plurality of gods is the idea that more than one divine being exists. The phrase is used for the passages of the Hebrew Bible that place other divine beings beside the God of Israel, such as Psalm 82 and Deuteronomy 32:8–9, and for a doctrine preached by Joseph Smith in 1844. Historians debate how the religion of Israel moved from a world of many gods to the belief in one."
+alternative_names = ["Plurality of the gods", "Divine plurality", "Many gods"]
 timeline = ["all-ages"]
 see_also = [
-    { title = "Elohim", path = "wiki/elohim", description = "The plural Hebrew noun at the heart of the plurality reading." },
-    { title = "Yahweh", path = "wiki/yahweh", description = "One specific Eloha, distinguished from the Elohim collective the plural names." },
-    { title = "Council of the Eternals", path = "wiki/council-of-the-eternals", description = "The governing body that gives the biblical plural a political referent." },
-    { title = "Watchers", path = "wiki/watchers", description = "A second biblical plural-of-beings the reading draws on." },
-    { title = "Satan", path = "wiki/satan", description = "A Council figure read politically rather than as metaphysical evil." },
-    { title = "The Scrolls That Woke in Year One", path = "articles/the-scrolls-that-woke-in-year-one", description = "4QDeut(j) preserves 'sons of Elohim' where the Masoretic text was edited to 'sons of Israel' — the plurality caught in the manuscripts." },
+    { title = "Elohim", path = "/wiki/elohim/", description = "The Hebrew word, plural in form, that means both God and gods." },
+    { title = "Monotheism", path = "/wiki/monotheism/", description = "The belief in one God and the history of how it arose." },
+    { title = "Yahweh", path = "/wiki/yahweh/", description = "The God of Israel, his name and the debate on his origins." },
+    { title = "Idolatry", path = "/wiki/idolatry/", description = "The worship of images and of other gods, as the Bible condemns it." },
+    { title = "Joseph Smith", path = "/wiki/joseph-smith/", description = "The founder of the Latter-day Saint movement, who preached the plurality of Gods in 1844." },
+    { title = "Council of the Eternals", path = "/wiki/council-of-the-eternals/", description = "The governing body of the Elohim in the Raëlian books." },
+    { title = "The Scrolls That Woke in Year One", path = "/articles/the-scrolls-that-woke-in-year-one/", description = "An essay on the Dead Sea Scrolls and the older wording of Deuteronomy 32:8." },
+    { title = "Monotheism Is the Wrong Question", path = "/articles/monotheism-is-the-wrong-question/", description = "An essay on one God and many in the Bible, Paul and the Qur'an." },
+]
+references = [
+    { id = "psalms", locator = "Psalms 29:1; 82:1, 6–8; 89:6–7; 96:7", note = "American Standard Version of 1901." },
+    { id = "deuteronomy", locator = "Deuteronomy 4:19, 35, 39; 32:8–9, 17, 43", note = "Chapter 4 is quoted from the Wheel of Heaven translation of the Hebrew, chapter 32 from the American Standard Version of 1901." },
+    { title = "Genesis 1:26; 3:22; 11:7; Exodus 15:11; 20:3; Judges 11:24; 1 Kings 11:33; 22:19–22; 2 Kings 3:27; Job 1:6; Isaiah 6:8; 45:5; 47:8; Jeremiah 44:17; Daniel 10:13–21; Micah 4:5; John 10:34–36; 1 Corinthians 8:5–6", url = "/library/1-kings-woh/", note = "Genesis, Exodus 20, 1 Kings 22, Job, Daniel and Isaiah 6 and 45 are quoted from the Wheel of Heaven translations of the Hebrew, Micah from the World English Bible, the other passages from the American Standard Version of 1901." },
+    { id = "dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr", locator = "Simon B. Parker, 'Council', pp. 204–208, and 'Sons of (the) God(s)', pp. 794–800; Hans-Peter Müller, 'Chemosh', pp. 186–189; Karel van der Toorn, 'Yahweh', pp. 917–918; 'Melchizedek', pp. 561–562", note = "Read directly. The standard dictionary articles on the divine council and its members." },
+    { id = "the-early-history-of-god", locator = "Introduction; chapter 1, section 2; chapter 3; chapter 6, sections 4 and 5", note = "Read in an online copy of the second edition of 2002, without reliable page numbers." },
+    { id = "deuteronomy-32-8-and-the-sons-of-god-bibliotheca-sacra-158-the-4qdeutj-evidence-", locator = "pp. 52–74", note = "Read directly in the author's copy, for the manuscripts and the Greek versions of Deuteronomy 32:8 and 32:43." },
+    { title = "YHWH's Divine Images: A Cognitive Approach", author = "Daniel O. McClellan", date = "2022", locator = "pp. 88–89, 96–102", url = "https://www.sbl-site.org/assets/pdfs/pubs/9781628374407.pdf", note = "Chapter 3 read in the open-access edition of SBL Press." },
+    { title = "One God or One Lord? Deuteronomy and the Meaning of 'Monotheism'", author = "Nathan MacDonald", date = "2001", locator = "abstract; pp. 17–18, 72–73, 107–110, 117–118, 263–265", url = "https://etheses.durham.ac.uk/id/eprint/3806/", note = "Read directly in the pages named. Doctoral thesis, Durham University; the book of 2003, Deuteronomy and the Meaning of Monotheism, goes back to it." },
+    { title = "Lectures on the Origin and Growth of Religion, as Illustrated by the Religions of India", author = "F. Max Müller", date = "1878", locator = "pp. 271, 285–289", url = "https://archive.org/details/lecturesonorigin00mluoft", note = "Read directly. Public domain. The Hibbert Lectures of 1878." },
+    { title = "Henotheism, in Encyclopedia of Religion", author = "Michiko Yusa", date = "1987", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/henotheism", note = "Read directly in the online edition." },
+    { title = "Should the Plural Elohim of Psalm 82 Be Understood as Men or Divine Beings?", author = "Michael S. Heiser", date = "2010", locator = "sections 2 and 3", url = "https://www.thedivinecouncil.com/Heiser%20Elohim%20of%20Ps82%20Gods%20or%20Men%20ETS2010.pdf", note = "Read directly. Paper for the annual meeting of the Evangelical Theological Society." },
+    { title = "The Most Heiser: Yahweh and Elyon in Psalm 82 and Deuteronomy 32", author = "Thom Stark", date = "2011", url = "http://religionatthemargins.com/2011/07/the-most-heiser-yahweh-and-elyon-in-psalm-82-and-deuteronomy-32/", note = "Read directly, in the copy kept on Heiser's own website, which adds Heiser's response. Reproduces and answers Heiser's article 'Are Yahweh and El Distinct Deities in Deut. 32:8–9 and Psalm 82?', HIPHIL 3 (2006), which is cited here from this copy." },
+    { id = "philo-herod-paul-and-the-many-gods-of-ancient-jewish-monotheism", locator = "abstract", url = "https://doi.org/10.1017/S0017816022000049", note = "Known from its published abstract. Harvard Theological Review 115." },
+    { title = "Genesis Rabbah 8:8", author = "Sefaria Midrash Rabbah", date = "2022", url = "https://www.sefaria.org/Bereshit_Rabbah.8.8", note = "Read directly in the online translation." },
+    { title = "Dialogue with Trypho, chapter 124", author = "Justin Martyr", url = "https://www.newadvent.org/fathers/01288.htm", note = "Read directly. Public-domain translation from the Ante-Nicene Fathers." },
+    { title = "Summa Theologiae, part I, question 11, article 3", author = "Thomas Aquinas", url = "https://www.newadvent.org/summa/1011.htm", note = "Read directly in the English Dominican translation." },
+    { title = "Discourse, 16 June 1844–A, as Reported by Thomas Bullock", author = "The Joseph Smith Papers", url = "https://www.josephsmithpapers.org/paper-summary/discourse-16-june-1844-a-as-reported-by-thomas-bullock/1", note = "Historical introduction and first page of the transcript read directly." },
+    { title = "The Words of Joseph Smith: 16 June 1844", author = "Andrew F. Ehat and Lyndon W. Cook (eds.)", date = "1980", url = "https://rsc.byu.edu/words-joseph-smith/16-june-1844-1-sunday-morning-grove-east-temple", note = "Read directly. Prints the notes of Thomas Bullock and George Laub and the notebook of William McIntire, and quotes the resolution of the Nauvoo Expositor in note 4." },
+    { id = "book-of-abraham", locator = "Abraham 4:1", note = "Published in 1842." },
+    { title = "Becoming Like God", author = "The Church of Jesus Christ of Latter-day Saints", url = "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/becoming-like-god", note = "Read directly. The church's own essay on the doctrine and its sources." },
+    { title = "Godhead, in Encyclopedia of Mormonism", author = "Brigham Young University", date = "1992", url = "https://eom.byu.edu/index.php/Godhead", note = "Read directly in the online edition." },
+    { title = "The Question of the Validity of Baptism Conferred in the Church of Jesus Christ of Latter-day Saints, L'Osservatore Romano, weekly English edition, 1 August 2001", author = "Luis Ladaria", date = "2001", locator = "p. 4", url = "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20010605_battesimo_mormoni-ladaria_en.html", note = "Read directly." },
+    { id = "the-book-which-tells-the-truth", locator = "2:5; 2:25–26; 5:21", note = "The first dictated Message." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "2:29–30", note = "The second book. Chapter 2 is Raël's account of a second meeting and reports the words of the Elohim." },
+    { title = "Discourse, 7 April 1844, as Reported by Thomas Bullock", author = "The Joseph Smith Papers", url = "https://www.josephsmithpapers.org/paper-summary/discourse-7-april-1844-as-reported-by-thomas-bullock/4", note = "Historical introduction read directly. The sermon known as the King Follett discourse." },
+    { title = "How Jesus Became God: The Exaltation of a Jewish Preacher from Galilee", author = "Bart D. Ehrman", date = "2014", locator = "pp. 68–69", note = "Read directly in the pages named. Cited for its summary of Alan F. Segal, Two Powers in Heaven (1977), which was not read." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Foundational interpretive concept; the corpus's position that the Hebrew Bible and the broader mythological traditions describe multiple divine beings rather than one supreme deity"],
-    ["basic_premise", "The Hebrew Bible and the wider religious-mythological record describe many divine beings, not one supreme God; the framework reads this plurality as the preserved memory of the actual plural creators (the Elohim)"],
-    ["principal_evidence", "*Elohim* is plural in form; plural verbs (*na'aseh adam*, 'let us make man,' Genesis 1:26); plural possessives (*be-tzalmenu*, 'in our image'); plural self-address (*ke-achad mimenu*, 'as one of us,' Genesis 3:22); the *benei ha-Elohim* ('sons of the Elohim,' Genesis 6, Job 1-2, Psalm 82); and the divine-council scenes of 1 Kings 22, Job 1-2, Isaiah 6, and Psalm 82"],
-    ["the_first_mistake", "Yahweh's articulation in the Raëlian source: 'It replaced the term Elohim, which refers to the creators, with a singular term God, whereas in fact Elohim in Hebrew is the plural of Eloha. In this way, the Church transformed the creators into a single incomprehensible God.'"],
-    ["relationship_to_cosmic_chain", "The plurality is dynamic as well as descriptive: through the Cosmic Chain, humanity is read as a future creator in its own right — 'the created shall become creators just as the creators were created' — so the reading names not only how many divine beings exist but what humanity may become"],
-    ["mormon_lds_alignment", "Close structural convergence with Mormon (Latter-day Saints) theology — Joseph Smith's King Follett discourse (1844), Lorenzo Snow's couplet ('as man now is, God once was; as God now is, man may be'), the plural-Elohim and exaltation doctrines — the nearest mainstream-religious parallel to the reading"],
-    ["distinguished_from", "Conventional Christian and Jewish monotheism; conventional polytheism; cosmic pluralism (the plurality of inhabited worlds, a separate concept); henotheism (one supreme deity above others); modalistic monarchianism (one deity in several modes); pantheism"],
-    ["status_in_source_material", "Well documented; the key Yahweh passages are distributed across the Raëlian source books, with detailed Hebrew exegesis developed in the corpus timeline material"],
-    ["principal_text", "*Message from the Designers* (the 'first mistake' passage on the Church's singular rendering of *Elohim*); *The Book Which Tells the Truth* (1974, the Genesis 1 articulation); the corpus timeline chapters (Capricorn through Pisces) for the detailed Hebrew exegesis; Jean Sendy's works as complementary material"],
+    ["type", "Religious idea; also the name of a Latter-day Saint doctrine"],
+    ["meaning", "More than one divine being exists"],
+    ["related_terms", "Polytheism, henotheism, monolatry"],
+    ["contrasting_term", "Monotheism"],
+    ["key_passages", "Deuteronomy 32:8–9; 1 Kings 22:19–22; Job 1–2; Psalms 29, 82 and 89"],
+    ["ancient_parallels", "Assemblies of the gods at Ugarit, in Mesopotamia and at Byblos"],
+    ["latter_day_saint_sources", "Sermons of Joseph Smith, 7 April and 16 June 1844"],
 ]
 +++
 
-**Plurality of Gods** is the Wheel of Heaven reading that the
-[Hebrew Bible](../hebrew-bible/) — and, behind it, most of the world's religious
-and mythological traditions — describes *many* divine beings rather than one
-supreme deity. The reading rests on a philological fact the standard English
-translation hides: the word rendered "God" through most of
-[Genesis](../genesis/) is *Elohim* (Hebrew אֱלֹהִים), and *Elohim* is
-plural in form — the plural of the singular *Eloah*. {% <claim type="framework" id="woh-claim-0009"> %}Wheel of Heaven takes
-that plural at face value: the beings the text names *Elohim* are the actual,
-embodied [Elohim](../elohim/), a physical creator civilization, not one
-incomprehensible abstraction.{% </claim> %}
-
-Read this way, the plurality is not a residue to be explained away but the
-plainest datum in the text. The framework's specific contribution is to say what
-the plural refers to: not a pantheon of imagined gods, and not a poetic flourish
-of majesty, but the memory of the real makers — the plural teams that carried out
-the creation project the Genesis account compresses. {% <claim type="speculative" id="woh-claim-0011"> %}The later Christian and
-Jewish habit of collapsing *Elohim* into a singular "God" is, on this reading,
-the point at which the record of a plurality of creators hardened into the
-doctrine of one supreme being.{% </claim> %}
-
-## A plural name
-
-Hebrew builds masculine plurals with the ending *-im*, and *Elohim* carries it.
-It stands in the same morphological family as *malakhim* ("messengers"),
-*sarim* ("princes"), and *adonim* ("lords"). The singular forms exist and are
-used — *Eloah* (אֱלוֹהַּ) and the shorter *El* (אֵל) — but across the Hebrew
-Bible the plural *Elohim* is by far the more common word for the divine,
-appearing roughly 2,600 times.
-
-The form does not settle the question by itself. When *Elohim* names the God of
-Israel it usually takes a singular verb — Genesis 1:1 opens with *bara*, "he
-created" — and that singular agreement is the main support of the
-plural-of-majesty reading. A minority of passages break the pattern with plural
-verbs or adjectives: "the Elohim caused me to wander" (Genesis 20:13), "there the
-Elohim were revealed to him" (Genesis 35:7), "the living Elohim" (Deuteronomy
-5:26). The fuller grammatical picture is set out in the
-[Elohim](../elohim/#form-agreement-and-reference) entry.
-
-What makes the plurality more than a fossil is that the text itself repeatedly
-speaks in the plural around the name. At the creation of humanity the verb is first-person
-plural: *na'aseh adam* (נַעֲשֶׂה אָדָם), "let us make man" (Genesis 1:26), with
-the plural possessives *be-tzalmenu* ("in our image") and *ki-dmutenu* ("after
-our likeness"). After Eden the speaker says of the human, *ke-achad mimenu*
-(כְּאַחַד מִמֶּנּוּ), "as one of us" (Genesis 3:22). At [Babel](../babel/) the
-plan is *havah nerdah* (הָבָה נֵרְדָה), "let us go down, and there confound their
-language" (Genesis 11:7). Isaiah hears the same first-person plural from the
-throne: "Whom shall I send, and who will go for us?" (Isaiah 6:8). These are the
-passages a strict singular reading has to work hardest to absorb.
-
-Beyond the pronouns, the text names a class of plural beings outright: the
-*benei ha-Elohim* (בְּנֵי־הָאֱלֹהִים), "the sons of the Elohim." They appear
-before the flood taking human wives (Genesis 6:1–4), in the heavenly scenes of
-Job (1:6; 2:1; 38:7), and in the Psalms (29:1; 89:6), with an Aramaic cognate at
-Daniel 3:25. In each case the phrase denotes discrete individuals with their own
-agency, not attributes of a single deity — a category of beings, not a facet of
-one being.
-
-## The divine council
-
-The plural name has a plural setting. Across the Hebrew Bible the divine is
-repeatedly shown deliberating as a body — an assembly the scholarship calls the
-divine council. In 1 Kings 22:19–22 the prophet Micaiah sees Yahweh enthroned
-"with all the host of heaven standing beside him," and the council debates how to
-entrap Ahab. In Job 1–2 the *benei ha-Elohim* "present themselves before Yahweh,"
-and one member — *ha-satan*, "the adversary" — argues a case against Job. Isaiah's
-commissioning (Isaiah 6) sets the prophet before an enthroned Yahweh and the
-seraphim, who ask, "Whom shall I send, and who will go for us?"
-
-The sharpest text is Psalm 82. It opens: "Elohim stands in the assembly of El;
-among the elohim he judges" (אֱלֹהִים נִצָּב בַּעֲדַת־אֵל בְּקֶרֶב אֱלֹהִים
-יִשְׁפֹּט) — a single verse that uses *elohim* both for the one who presides and
-for the many who are judged, a usage no plural-of-majesty can carry. It goes on:
-"I said, you are elohim, sons of the Most High, all of you" (82:6). Centuries
-later the Gospel of John has Jesus quote exactly this line — "Is it not written
-in your law, I said, ye are gods?" (John 10:34) — and treat it as authoritative
-scripture rather than as an embarrassment to be explained away.
-
-## The Wheel of Heaven reading
-
-On the framework's reading the plurals are exactly what they appear to be. The
-Elohim who made humanity were many because the teams were many: the canon has
-several teams at work on the creation of man (TBWTT-2:25) — the corpus infers
-seven, from the seven provinces of the home planet (TBWTT-7:19) — and the "let us make man" of Genesis 1:26 is the ordinary grammar of
-a collaborative operation, not a theological riddle. The [Elohim](../elohim/) are
-not deities, not personified natural forces, and not a polytheistic residue that
-later editors failed to scrub out. They are a physical civilization of biological
-beings, and the Hebrew text names them in the plural because there were, in fact,
-many of them.
-
-The consequential change came later, in translation. Rendering *Elohim* as a
-singular "God" is, in the Raëlian source, the Church's founding error. In
-Yahweh's own articulation:
-
-> "It replaced the term Elohim, which refers to the creators, with a singular
-> term God, whereas in fact Elohim in Hebrew is the plural of Eloha. In this way,
-> the Church transformed the creators into a single incomprehensible God."
-
-The mechanism was gradual and cumulative. The {% <wiki slug="septuagint"> %}Septuagint{% </wiki> %} rendered *Elohim* with
-the Greek *Theos*, the Vulgate with the Latin *Deus*, and the vernacular Bibles
-that followed with "God," "Dieu," "Gott," "Dios." Each step was defensible on its
-own terms; together they effaced a company of named, embodied makers into one
-abstract absolute — and, with it, turned the recovery of who the creators
-actually were into the [idolatry](../idolatry/) of an image the tradition could
-no longer identify. On this reading the corrective is not the rejection of
-[monotheism](../monotheism/) so much as the recovery of its referent.
-
-The plurality is political as well as numerical. The Elohim govern themselves
-through the [Council of Eternals](../council-of-the-eternals/), and the Council
-contains standing factions that disagreed sharply over the human creation.
-[Yahweh](../yahweh/) presides as its moderate president. [Satan](../satan/) led
-the abolitionist faction, which held the making of beings in the creators' own
-image to have been a mistake and pressed, at each crisis, for humanity's
-destruction. [Lucifer](../lucifer/) led the opposite faction — pro-human, and
-exiled to Earth for it — which wanted humanity told the truth about its origins
-and taught what its makers knew; the [Serpent](../serpent/) of Eden is this same
-faction in its disclosure role. The medieval fusion of Lucifer and Satan into a
-single figure of cosmic evil is, on the framework's reading, a costly confusion:
-it collapses two opposed political positions — one that wanted humanity
-destroyed, one that wanted it enlightened — into one, and erases the very
-plurality the divine-council texts preserve.
-
-Finally, the plurality points forward as well as back. Through the
-[Cosmic Chain](../cosmic-chain/) the framework reads the divine-council texts as
-describing not a fixed hierarchy but an open process: the created are meant to
-become creators in their turn. "This means," the source glosses of the reversal
-in Matthew 19:30, "that the created shall become creators just as the creators
-were created." Psalm 82's "you are elohim, sons of the Most High," and Jesus's
-citation of it, are read in the same key — not as blasphemy but as the claim that
-humanity stands in the same category as its makers, an early link in a chain with
-no visible first term. Plurality of Gods, in this sense, describes not only how
-many divine beings exist but what humanity may yet join.
-
-## Comparative divine pluralities
-
-A plural, deliberating company of divine beings is one of the most widely
-distributed patterns in the history of religion, and the framework reads its
-recurrence as meaningful without flattening the traditions into one another.
-
-The Mesopotamian record is the closest neighbour: the high triad of Anu, Enlil,
-and Ea presides over the broader assembly of the {% <wiki slug="anunnaki"> %}Anunnaki{% </wiki> %}, and the councils of
-the *Enuma Elish* and *Atrahasis* deliberate over creation and flood much as the
-Hebrew council deliberates over Ahab or Sodom. Egypt orders its gods into the
-Heliopolitan Ennead and the Hermopolitan Ogdoad; Greece into the Olympian twelve,
-who overthrow an older Titan generation; the Norse into the Aesir and the Vanir,
-two divine kindreds who war and then reconcile. The Vedic *devas*, the later
-Hindu *Trimurti*, the Chinese celestial bureaucracy under the Jade Emperor, and
-the Shinto *yaoyorozu no kami* — the "eight million *kami*" — each organise the
-divine as a populous, structured plurality rather than as a solitary sovereign.
-
-The framework's reading of this distribution is offered as interpretation, not as
-proof: that the tightest of these parallels — councils that deliberate, factions
-that divide, makers who are many — preserve, in their own cultural idioms, the
-memory of the one creator civilization the corpus calls the Elohim. Mainstream
-comparative religion accounts for the same distribution through independent
-invention, shared cognitive tendencies, and cultural diffusion, and the framework
-does not claim those explanations are wrong so much as incomplete. It adds a
-historical referent beneath the structural commonality; it does not require that
-every pantheon descend from a single source, only that the closest cluster of
-parallels is better explained by shared memory than by coincidence.
-
-## Scholarly and critical perspectives
-
-At the textual level the claim that the Hebrew Bible preserves a suppressed
-plurality is closer to mainstream scholarship than the framework's conclusions
-are. A generation of critical work has documented the polytheistic background of
-Israelite religion. Mark S. Smith (*The Early History of God*; *The Origins of
-Biblical Monotheism*) traces the emergence of biblical monotheism out of a West
-Semitic world in which El and Yahweh were originally distinct; Frank Moore Cross
-(*Canaanite Myth and Hebrew Epic*) established the Canaanite-council background,
-corroborated since 1928 by the Ugaritic tablets from Ras Shamra. Margaret Barker
-(*The Great Angel*) reconstructs a pre-exilic "two powers" theology later edited
-toward strict unity, and Michael Heiser (*The Unseen Realm*) reads the divine
-council as a structuring feature of the whole corpus, with *elohim* functioning
-as a category-term for the residents of the spiritual realm. Alan Segal's *Two
-Powers in Heaven* shows the rabbis still polemicizing, centuries on, against Jews
-who read two divine figures in the text. The Documentary Hypothesis's very
-division of sources rests in part on the alternation between *Yahweh* and
-*Elohim*. The framework accepts this scholarship at the philological level and
-parts from it only at the interpretive one: where the academy reads a literary
-and religious development, the framework reads the memory of an actual
-civilization.
-
-Against the plural reading the mainstream marshals a set of long-standing
-objections, and they deserve to be stated fairly. The most common is the *plural
-of majesty* (*pluralis majestatis*): the claim that *Elohim*, like a royal "we,"
-is plural in form but singular in sense, and that the verbs governing it are
-usually singular in any case. Close relatives are the *plural of intensity* (the
-plural form heightening a single divine fullness, as *chayim*, "life," is plural
-in form), the Christian reading of the plural as a *Trinitarian foreshadowing*,
-the *heavenly-court* reading (the plural gestures at God's attendant angels
-rather than at multiple gods), and the source-critical view that the plural is an
-*archaic survival* of an earlier polytheism within a text that is monotheistic in
-its final form. These are serious positions, and the majestic-plural reading in
-particular is the working default of most translators. The framework's rejoinders
-are that Biblical Hebrew does not otherwise use a majestic plural for God; that
-an intensive plural cannot account for the plural *verbs and pronouns* rather
-than the noun alone; that a Trinitarian reading is anachronistic to the Hebrew
-text; and that the "archaic survival" view already concedes the plurality and
-differs only on whether it records anything real. None of these rejoinders is
-decisive, and the framework does not pretend the question is closed. What it
-claims is narrower: that the plainest reading of the grammar is the plural one.
-
-Two living theological traditions have independently built doctrine on the same
-plural. Mormon (Latter-day Saints) theology reads *Elohim* as a genuine plurality
-and teaches, in Joseph Smith's King Follett discourse (1844) and Lorenzo Snow's
-couplet — "as man now is, God once was; as God now is, man may be" — a doctrine
-of exaltation in which humans may themselves become gods. It is the nearest
-mainstream-religious parallel to both the plurality reading and the Cosmic Chain.
-The Eastern Orthodox doctrine of *theosis* — "the Son of God became man that we
-might become God," in Athanasius's formula, elaborated by Gregory Palamas and the
-*Philokalia* and grounded in Psalm 82:6 and 2 Peter 1:4 — converges with the
-framework's dynamic dimension while remaining within a Christian metaphysics the
-framework does not share. Within the alternative-history literature, Jean Sendy,
-Mauro Biglino, and Paul Anthony Wallis each reach a plural-creators reading of
-*Elohim* by their own routes. These convergences are structural, not identities:
-each tradition keeps commitments the framework rejects, and the framework
-preserves the differences rather than absorbing them.
-
-## See also
-
-- [Elohim](../elohim/)
-- [Yahweh](../yahweh/)
-- [Monotheism](../monotheism/)
-- [Idolatry](../idolatry/)
-- [Hebrew Bible](../hebrew-bible/)
-- [Hebrew](../hebrew/)
-- [Genesis](../genesis/)
-- [Council of Eternals](../council-of-the-eternals/)
-- [Cosmic Chain](../cosmic-chain/)
-- [Cosmic Competition](../cosmic-competition/)
-- [Cosmic Pluralism](../cosmic-pluralism/)
-- [Watchers](../watchers/)
-- [Satan](../satan/)
-- [Lucifer](../lucifer/)
-- [Serpent](../serpent/)
-- [Theomachy](../theomachy/)
-- [Doubled Signature](../doubled-signature/)
-- [Adam and Eve](../adam-and-eve/)
-- [Eden](../eden/)
-- [Antediluvian](../antediluvian/)
-- [Apocalypse](../apocalypse/)
-- [Jean Sendy](../jean-sendy/)
-- [Mauro Biglino](../mauro-biglino/)
-- [Paul Anthony Wallis](../paul-wallis/)
-- [Monotheism Is the Wrong Question](/articles/monotheism-is-the-wrong-question/)
-- [The Translators' Wager](/articles/the-translators-wager/) (Biglino's plural-Elohim reading, and the Psalm 82 / Deuteronomy 32:8 divine-council data, audited)
-- [The Archdeacon and the Dragon](/articles/the-archdeacon-and-the-dragon/) (the redaction / monotheizing-edit argument)
-- [The Scrolls That Woke in Year One](/articles/the-scrolls-that-woke-in-year-one/)
+The **plurality of gods** is the idea that more than one divine being exists.
+The phrase is used in two main settings.
+In the study of the {% <wiki slug="hebrew-bible"> %}Hebrew Bible{% </wiki> %} it refers to the passages that place other divine beings beside the God of Israel.
+In the Latter-day Saint movement it is the name of a doctrine that {% <wiki slug="joseph-smith"> %}Joseph Smith{% </wiki> %} preached in 1844.
+The idea is wider than polytheism, the worship of many gods, since a people may accept that many gods exist and worship only one.
+
+The Hebrew Bible forbids Israel to serve other gods, and some of its passages say that there are none.
+Others ask who among the gods is like Yahweh, or show him in a council of heavenly beings.
+In the wording that many scholars take to be original, Deuteronomy 32:8 divides the nations according to the number of these beings.
+Similar assemblies are known from Ugarit, Mesopotamia and Phoenicia.
+
+Most historians of Israelite religion conclude that the belief in one only God grew out of an earlier religion that knew several.
+Others hold that Israel worshipped Yahweh alone from an early date, or that he was always thought to be of a kind of his own.
+Jewish and Christian tradition explained the other beings as angels or as human beings, while Latter-day Saint teaching took the plural literally.
+
+## Terms
 
-## References
+The words that sort religions by the number of their gods are mostly modern.
+*Polytheism* goes back to a Greek word used by the Jewish philosopher Philo and was revived by the French jurist Jean Bodin in 1580.
+The Cambridge philosopher Henry More coined {% <wiki slug="monotheism"> %}*monotheism*{% </wiki> %} in 1660.{{ <cite id="8" text="[8]" title="MacDonald, One God or One Lord?, pp. 17–18" /> }}
+Two middle terms, henotheism and monolatry, came into use in the nineteenth century.
+
+| Term | Usual meaning |
+|---|---|
+| Polytheism | The worship of several gods |
+| Henotheism | The worship of one god at a time, while others are acknowledged |
+| Monolatry | The exclusive worship of one god by a community that does not deny the others |
+| Monotheism | The belief that only one God exists |
 
-Vorilhon, Claude (Raël). *The Book Which Tells the Truth* (1974); collected in *Message from the Designers*. The foundational source for the framework's reading.
-
-Vorilhon, Claude (Raël). *Extra-Terrestrials Took Me to Their Planet* (1975); collected in *Message from the Designers*.
-
-Vorilhon, Claude (Raël). *Let's Welcome the Extra-Terrestrials* (1979); collected in *Message from the Designers*. The "first mistake" passage on the Church's rendering of *Elohim* as a singular *God* appears in this volume.
-
-Vorilhon, Claude (Raël). *Message from the Designers*. Tagman Press, 2005.
-
-Sendy, Jean. *Ces dieux qui firent le ciel et la terre*. Robert Laffont, 1969.
-
-Sendy, Jean. *L'ère du Verseau*. Robert Laffont, 1970.
-
-Biglino, Mauro, and Giorgio Cattaneo. *The Naked Bible: The Truth About the Most Famous Book in History*. Uno, 2022.
-
-Wallis, Paul Anthony. *Escaping from Eden: Does Genesis Teach That the Human Race Was Created by God or Engineered by ETs?*. 6th Books, 2020.
-
-Wallis, Paul Anthony. *The Eden Conspiracy*. 6th Books, 2024.
-
-Smith, Mark S. *The Early History of God: Yahweh and the Other Deities in Ancient Israel*. Harper & Row, 1990; revised ed. Eerdmans, 2002.
-
-Smith, Mark S. *The Origins of Biblical Monotheism: Israel's Polytheistic Background and the Ugaritic Texts*. Oxford University Press, 2001.
-
-Smith, Mark S. *God in Translation: Deities in Cross-Cultural Discourse in the Biblical World*. Eerdmans, 2010.
-
-Smith, Mark S. *The Memoirs of God: An Historical Memoir of God in the Hebrew Bible*. Augsburg Fortress, 2004.
-
-Barker, Margaret. *The Great Angel: A Study of Israel's Second God*. Westminster John Knox, 1992.
-
-Barker, Margaret. *The Older Testament: The Survival of Themes from the Ancient Royal Cult in Sectarian Judaism and Early Christianity*. SPCK, 1987; revised ed. Sheffield Phoenix, 2005.
-
-Barker, Margaret. *The Mother of the Lord: Volume 1 — The Lady in the Temple*. Bloomsbury, 2012.
-
-Heiser, Michael S. *The Unseen Realm: Recovering the Supernatural Worldview of the Bible*. Lexham Press, 2015.
-
-Heiser, Michael S. *Supernatural: What the Bible Teaches About the Unseen World — and Why It Matters*. Lexham Press, 2015.
-
-Cross, Frank Moore. *Canaanite Myth and Hebrew Epic: Essays in the History of the Religion of Israel*. Harvard University Press, 1973.
-
-Day, John. *Yahweh and the Gods and Goddesses of Canaan*. Sheffield Academic Press, 2000.
-
-Albertz, Rainer. *A History of Israelite Religion in the Old Testament Period*. 2 vols. Westminster John Knox, 1994.
-
-Segal, Alan F. *Two Powers in Heaven: Early Rabbinic Reports about Christianity and Gnosticism*. Brill, 1977; reprint Baylor University Press, 2002.
-
-Boyarin, Daniel. *The Jewish Gospels: The Story of the Jewish Christ*. The New Press, 2012.
-
-Schäfer, Peter. *Two Gods in Heaven: Jewish Concepts of God in Antiquity*. Trans. Allison Brown. Princeton University Press, 2020.
-
-Friedman, Richard Elliott. *Who Wrote the Bible?* Harper & Row, 1987.
-
-Friedman, Richard Elliott. *The Bible with Sources Revealed*. HarperOne, 2003.
-
-Van Seters, John. *The Pentateuch: A Social-Science Commentary*. Sheffield Academic Press, 1999.
-
-Baden, Joel S. *The Composition of the Pentateuch: Renewing the Documentary Hypothesis*. Yale University Press, 2012.
-
-Smith, Joseph. *The King Follett Discourse* (April 7, 1844). Various editions including LDS Church publications.
-
-Snow, Lorenzo. Various sermons and writings. *The Teachings of Lorenzo Snow*, ed. Clyde J. Williams. Bookcraft, 1984.
-
-Roberts, Brigham H. *The Truth, The Way, The Life: An Elementary Treatise on Theology*. Eds. Stan Larson. Smith Research Associates, 1994 [originally 1928].
-
-Robinson, Stephen E. *Are Mormons Christians?* Bookcraft, 1991.
-
-Peterson, Daniel C., and Stephen D. Ricks. *Offenders for a Word: How Anti-Mormons Play Word Games to Attack the Latter-day Saints*. Aspen Books, 1992.
-
-Givens, Terryl L. *Wrestling the Angel: The Foundations of Mormon Thought: Cosmos, God, Humanity*. Oxford University Press, 2014.
-
-Givens, Terryl L., and Fiona Givens. *The God Who Weeps: How Mormonism Makes Sense of Life*. Ensign Peak, 2012.
-
-Lossky, Vladimir. *The Mystical Theology of the Eastern Church*. James Clarke, 1957.
-
-Meyendorff, John. *Byzantine Theology: Historical Trends and Doctrinal Themes*. Fordham University Press, 1979.
-
-Ware, Kallistos. *The Orthodox Way*. SVS Press, 1979; revised ed. 1995.
-
-Palamas, Gregory. *The Triads*. Trans. Nicholas Gendle. Paulist Press, 1983.
-
-*The Philokalia*. Trans. and ed. G. E. H. Palmer, Philip Sherrard, and Kallistos Ware. 4 vols. Faber and Faber, 1979-1995.
-
-Russell, Norman. *The Doctrine of Deification in the Greek Patristic Tradition*. Oxford University Press, 2004.
-
-Sitchin, Zecharia. *The 12th Planet*. Stein and Day, 1976.
-
-Sitchin, Zecharia. *The Wars of Gods and Men*. Avon, 1985.
-
-Hesiod. *Theogony*. Trans. M. L. West. Oxford University Press, 1988.
-
-Doniger, Wendy. *The Hindus: An Alternative History*. Penguin Press, 2009.
-
-Olivelle, Patrick, trans. *The Early Upaniṣads: Annotated Text and Translation*. Oxford University Press, 1998.
-
-Birrell, Anne. *Chinese Mythology: An Introduction*. Johns Hopkins University Press, 1993.
-
-Lambert, W. G. *Babylonian Creation Myths*. Eisenbrauns, 2013.
-
-Pritchard, James B., ed. *Ancient Near Eastern Texts Relating to the Old Testament*. Princeton University Press, 3rd ed., 1969.
-
-Hornung, Erik. *Conceptions of God in Ancient Egypt: The One and the Many*. Trans. John Baines. Cornell University Press, 1982.
-
-Lincoln, Bruce. *Gods and Demons, Priests and Scholars: Critical Explorations in the History of Religions*. University of Chicago Press, 2012.
-
-"Plurality of Gods." *Wikipedia*. <https://en.wikipedia.org/wiki/God_in_Mormonism#Plurality_of_Gods>
-
-"Theosis." *Wikipedia*. <https://en.wikipedia.org/wiki/Divinization_(Christian)>
-
-"Divine Council." *Wikipedia*. <https://en.wikipedia.org/wiki/Divine_council>
+Friedrich Max Müller (1823–1900), a scholar of Sanskrit at Oxford, used *henotheism* for the hymns of the Rigveda, which praise each god in turn as if that god were supreme.
+He defined it as “a worship of single gods, which must be carefully distinguished both from monotheism, or the worship of one god, involving a distinct denial of all other gods, and from polytheism, the worship of many deities which together form one divine polity, under the control of one supreme god”.{{ <cite id="9" text="[9]" title="Müller, Lectures on the Origin and Growth of Religion, p. 289" /> }}
+
+The origin of the two terms is reported in different ways.
+Nathan MacDonald, a scholar of the Old Testament, says that *henotheism* is attributed to a review that Müller wrote in 1860.{{ <cite id="8" text="[8]" title="MacDonald, One God or One Lord?, pp. 72–73" /> }}
+The *Encyclopedia of Religion* gives the first use to the philosopher Friedrich Schelling (1775–1854), who meant by it a rudimentary form of monotheism.{{ <cite id="10" text="[10]" title="Encyclopedia of Religion, Henotheism" /> }}
+*Monolatry* is probably first found in *The Christian Faith* by the German theologian Friedrich Schleiermacher, where it means a kind of idol worship.
+Biblical scholars now often treat the two as synonyms.{{ <cite id="8" text="[8]" title="MacDonald, One God or One Lord?, pp. 72–73" /> }}
+The encyclopedia keeps monolatry for ancient Israel at the stage “when the existence of gods other than Yahveh was admitted but their worship was strictly forbidden”.{{ <cite id="10" text="[10]" title="Encyclopedia of Religion, Henotheism" /> }}
+
+## In the Hebrew Bible
+
+### Other gods
+
+The usual Hebrew word for “gods” is {% <wiki slug="elohim"> %}*elohim*{% </wiki> %}, which is plural in form.
+The same word serves as a name of the God of Israel, and then it usually takes singular verbs.
+Whether one or many are meant depends on the sentence.
+A rarer word, *elim*, stands in Exodus 15:11 and Psalm 29:1.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[4]" title="Parker, Sons of (the) God(s)" /> }}
+
+Several passages take the gods of other peoples for granted.
+The song at the Red Sea asks, “Who is like unto thee, O Jehovah, among the gods?” ({% <libref book="exodus" chapter={15} verse={11}> %}Exodus 15:11{% </libref> %}).
+The judge Jephthah says to the king of Ammon, “Wilt not thou possess that which Chemosh thy god giveth thee to possess?” ({% <libref book="judges" chapter={11} verse={24}> %}Judges 11:24{% </libref> %}).
+Elsewhere Chemosh is the god of Moab, and Milcom the god of Ammon ({% <libref book="1-kings" chapter={11} verse={33}> %}1 Kings 11:33{% </libref> %}).
+When a king of Moab sacrifices his son on the city wall, “there was great wrath against Israel”, and the Israelites withdraw ({% <libref book="2-kings" chapter={3} verse={27}> %}2 Kings 3:27{% </libref> %}).
+The verse does not say whose wrath it was, and several modern commentators think of Chemosh.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[4]" title="Müller, Chemosh, p. 188" /> }}{{ <cite id="7" text="[7]" title="McClellan, YHWH's Divine Images, pp. 88–89" /> }}
+Micah declares that all the nations “may walk in the name of their gods”, while Israel walks in the name of its own ({% <libref book="micah" chapter={4} verse={5}> %}Micah 4:5{% </libref> %}).
+The commandment “You shall have no other elohim before my face” ({% <libref book="exodus-woh" chapter={20} verse={3}> %}Exodus 20:3{% </libref> %}) forbids a practice and does not say whether other gods exist.
+The practice was real: in {% <libref book="jeremiah" chapter={44} verse={17}> %}Jeremiah 44:17{% </libref> %} Judeans in Egypt say that they, their fathers and their kings burned incense to “the queen of heaven” in the cities of Judah.{{ <cite id="3" text="[3]" title="Exodus, Judges, Jeremiah and Micah" /> }}
+
+### The divine council
+
+A group of texts shows Yahweh among other heavenly beings, in what scholars call the divine council.
+The prophet Micaiah describes a sitting of it:
+
+> “I saw YHWH sitting on his throne, and all the host of the heavens standing by him, on his right hand and on his left.”
+> ({% <libref book="1-kings-woh" chapter={22} verse={19}> %}1 Kings 22:19{% </libref> %})
+
+In the next verses Yahweh asks who will entice King Ahab into battle, several members make proposals, and he accepts the offer of a spirit.
+In {% <libref book="job-woh" chapter={1} verse={6}> %}Job 1:6{% </libref> %} “the sons of the Elohim came to present themselves before YHWH”, and {% <wiki slug="satan"> %}the adversary{% </wiki> %} is among them.
+Psalm 89 praises Yahweh as “feared above all them that are round about him” in “the council of the holy ones” ({% <libref book="psalms" chapter={89} verse={7}> %}Psalm 89:7{% </libref> %}).
+The plurals in which God speaks, “Let us make humankind in our image” ({% <libref book="genesis-woh" chapter={1} verse={26}> %}Genesis 1:26{% </libref> %}), “like one of us” ({% <libref book="genesis-woh" chapter={3} verse={22}> %}Genesis 3:22{% </libref> %}), “let us go down” ({% <libref book="genesis-woh" chapter={11} verse={7}> %}Genesis 11:7{% </libref> %}) and “who will go for us?” ({% <libref book="isaiah-woh" chapter={6} verse={8}> %}Isaiah 6:8{% </libref> %}), are widely read as spoken to or for the same court.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[4]" title="Parker, Council; Sons of (the) God(s)" /> }}{{ <cite id="the-early-history-of-god" text="[5]" title="Smith, The Early History of God, chapter 3" /> }}
+
+Psalm 82 goes furthest, for it puts the members of the council on trial:
+
+> “God standeth in the congregation of God; He judgeth among the gods.”
+> ({% <libref book="psalms" chapter={82} verse={1}> %}Psalm 82:1{% </libref> %})
+
+God accuses them of favoring the wicked and neglecting the poor, and then gives sentence:
+
+> “I said, Ye are gods, And all of you sons of the Most High. Nevertheless ye shall die like men, And fall like one of the princes.”
+> ({% <libref book="psalms" chapter={82} verse={6}> %}Psalm 82:6–7{% </libref> %})
+
+The biblical scholar Simon B. Parker, who wrote the articles on the council in the *Dictionary of Deities and Demons in the Bible*, takes the accused to be the gods held to rule the nations.
+In his account Yahweh appears as one of them only in order to expose their misrule, announce their end and take over the government of the world.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[4]" title="Parker, Council; Sons of (the) God(s)" /> }}
+Daniel O. McClellan, a scholar of the Hebrew Bible, dates the psalm to the Neo-Babylonian or Persian period and connects it with the loss of the Temple.{{ <cite id="7" text="[7]" title="McClellan, YHWH's Divine Images, pp. 96–100" /> }}
+
+### The division of the nations
+
+The Song of Moses tells how the peoples of the world received their places:
+
+> “When the Most High gave to the nations their inheritance, When he separated the children of men, He set the bounds of the peoples According to the number of the children of Israel. For Jehovah's portion is his people; Jacob is the lot of his inheritance.”
+> ({% <libref book="deuteronomy" chapter={32} verse={8}> %}Deuteronomy 32:8–9{% </libref> %})
+
+The translation follows the {% <wiki slug="masoretic-text"> %}Masoretic Text{% </wiki> %}, the standard Hebrew text of the Middle Ages.
+Older witnesses differ in the words after “the number of”.
+
+| Witness | Reading |
+|---|---|
+| Masoretic Text | “sons of Israel” (“children of Israel” above) |
+| 4QDeut-j, a manuscript of the {% <wiki slug="dead-sea-scrolls"> %}Dead Sea Scrolls{% </wiki> %} | “sons of Elohim” |
+| {% <wiki slug="septuagint"> %}Septuagint{% </wiki> %}, most manuscripts | “angels of God” |
+| Septuagint, a few manuscripts | “sons of God” |
+
+Many scholars take the reading of the scroll to be the original one, and the Göttingen edition of the Septuagint prints “sons of God”.{{ <cite id="deuteronomy-32-8-and-the-sons-of-god-bibliotheca-sacra-158-the-4qdeutj-evidence-" text="[6]" title="Heiser, Deuteronomy 32:8 and the Sons of God" /> }}{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[4]" title="Parker, Sons of (the) God(s)" /> }}
+On this wording each people was assigned to a divine being, and Yahweh's share was Israel.
+Mark S. Smith, a historian of Israelite religion, says that the passage “presents an order in which each deity received its own nation”.
+For Smith and Parker the Most High and Yahweh are two gods here: the poem casts Yahweh “in the role of one of the sons of El”, and he receives Israel from the Most High.{{ <cite id="the-early-history-of-god" text="[5]" title="Smith, The Early History of God, chapter 1, section 2" /> }}{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[4]" title="Parker, Sons of (the) God(s)" /> }}
+MacDonald and the biblical scholar Michael S. Heiser (1963–2023) take them as one, and Heiser points out that the two verses before give Yahweh titles that belong to El.{{ <cite id="8" text="[8]" title="MacDonald, One God or One Lord?, p. 117" /> }}{{ <cite id="12" text="[12]" title="Heiser, quoted in Stark, The Most Heiser" /> }}
+
+The end of the song shows a similar difference.
+At {% <libref book="deuteronomy" chapter={32} verse={43}> %}Deuteronomy 32:43{% </libref> %} the Masoretic Text calls only on the nations to rejoice, while the scroll 4QDeut-q adds the line “Bow to Him, all divinities”, and the Septuagint has “all sons of the divine”.{{ <cite id="deuteronomy-32-8-and-the-sons-of-god-bibliotheca-sacra-158-the-4qdeutj-evidence-" text="[6]" title="Heiser, Deuteronomy 32:8 and the Sons of God, printing the versions from Jeffrey Tigay" /> }}
+
+Later texts change the picture.
+In {% <libref book="deuteronomy-woh" chapter={4} verse={19}> %}Deuteronomy 4:19{% </libref> %} it is Yahweh himself who has allotted the sun, the moon and the stars to the other peoples.
+In {% <libref book="daniel-woh" chapter={10} verse={13}> %}Daniel 10{% </libref> %}, of the second century BCE, the nations have angelic “princes”.{{ <cite id="7" text="[7]" title="McClellan, YHWH's Divine Images, p. 88" /> }}
+{% <libref book="psalms" chapter={29} verse={1}> %}Psalm 29:1{% </libref> %} calls on beings whose Hebrew name means “sons of gods” to give glory to Yahweh, and {% <libref book="psalms" chapter={96} verse={7}> %}Psalm 96:7{% </libref> %} repeats the line with “kindreds of the peoples” in their place.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[4]" title="Parker, Sons of (the) God(s)" /> }}{{ <cite id="psalms" text="[1]" title="Psalms 29 and 96" /> }}
+
+### The denial of other gods
+
+Other passages say that Yahweh has no rival at all.
+“YHWH, he is the Elohim; there is none else besides him”, says {% <libref book="deuteronomy-woh" chapter={4} verse={35}> %}Deuteronomy 4:35{% </libref> %}.
+The later chapters of Isaiah, usually dated to the Babylonian exile in the sixth century BCE, repeat the thought: “I am YHWH, and there is no other; besides me there is no God” ({% <libref book="isaiah-woh" chapter={45} verse={5}> %}Isaiah 45:5{% </libref> %}).
+Smith counts this passage among the first unambiguous statements of monotheism in Israel.{{ <cite id="the-early-history-of-god" text="[5]" title="Smith, The Early History of God, chapter 6, section 4" /> }}
+McClellan reads such sentences as the language of rank, and points out that Isaiah lets the city of Babylon say, “I am, and there is none else besides me” ({% <libref book="isaiah" chapter={47} verse={8}> %}Isaiah 47:8{% </libref> %}).{{ <cite id="7" text="[7]" title="McClellan, YHWH's Divine Images, p. 101" /> }}
+MacDonald draws on the same comparison and concludes that even Deuteronomy 4:35 and 4:39 do not deny that other gods exist, but call Yahweh unique and the only god for Israel.{{ <cite id="8" text="[8]" title="MacDonald, One God or One Lord?, pp. 109, 263–264" /> }}
+Deuteronomy 32 itself says that Israel sacrificed “to gods that they knew not” ({% <libref book="deuteronomy" chapter={32} verse={17}> %}Deuteronomy 32:17{% </libref> %}) and calls them demons and no God.{{ <cite id="deuteronomy" text="[2]" title="Deuteronomy 32:17" /> }}
+
+## Near Eastern background
+
+The assembly of the gods was a common idea in the ancient Near East.
+Akkadian texts call it *puḫur ilāni*, and the texts of Ugarit, an ancient city on the Syrian coast, call it *pḫr ilm*; both mean “assembly of the gods”.
+An inscription of the tenth century BCE from Byblos names the assembly of the holy gods of the city.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[4]" title="Parker, Council" /> }}
+In Mesopotamian poems the great gods meet to debate a crisis and to decide the fate of cities and of humankind.
+At Ugarit the god El presides over his sons.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[4]" title="Parker, Council" /> }}
+Heiser connected the seventy sons of El with the seventy nations of Genesis 10 and with the division of the peoples in Deuteronomy; the Ugaritic line itself speaks of the “seventy sons of Athirat”, a goddess.{{ <cite id="deuteronomy-32-8-and-the-sons-of-god-bibliotheca-sacra-158-the-4qdeutj-evidence-" text="[6]" title="Heiser, Deuteronomy 32:8 and the Sons of God" /> }}{{ <cite id="8" text="[8]" title="MacDonald, One God or One Lord?, p. 118" /> }}
+
+The presiding god differs in power.
+In the Mesopotamian poems the gods propose and object freely under a high god who holds them on a loose rein, and in the Ugaritic Baal Cycle El “exercises minimal control”.
+In the biblical scenes, Parker writes, “there is never any doubt of Yahweh's effective authority over the council”.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[4]" title="Parker, Council" /> }}
+Outside Genesis 6, Deuteronomy 32 and Psalm 82 the divine beings mostly appear as his servants and worshippers.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[4]" title="Parker, Sons of (the) God(s)" /> }}
+
+## Reception
+
+### Judaism and Christianity
+
+By the last centuries BCE most Jews understood the beings of these passages as angels, servants of the one God who, in Parker's words, “no longer partook of divinity”.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[4]" title="Parker, Sons of (the) God(s)" /> }}
+The First Book of Enoch retells the “sons of God” of Genesis 6 in this way, as the angels called {% <wiki slug="watchers"> %}Watchers{% </wiki> %}.{{ <cite id="7" text="[7]" title="McClellan, YHWH's Divine Images, p. 102" /> }}
+A scroll from Qumran, 11QMelchizedek, applies the first *elohim* of Psalm 82:1 to Melchizedek, whom it regards as a heavenly being.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[4]" title="Dictionary of Deities and Demons in the Bible, Melchizedek" /> }}
+
+Others took the “gods” of the psalm to be human beings.
+In {% <libref book="john" chapter={10} verse={34}> %}John 10:34–36{% </libref> %} Jesus quotes “I said, ye are gods” and speaks of those “unto whom the word of God came”.
+Justin Martyr, a Christian writer of the second century CE, concluded from the psalm that “all men are deemed worthy of becoming gods”.{{ <cite id="15" text="[15]" title="Justin Martyr, Dialogue with Trypho 124" /> }}
+Paul wrote of beings “that are called gods, whether in heaven or on earth; as there are gods many, and lords many”, and went on, “yet to us there is one God, the Father” ({% <libref book="1-corinthians" chapter={8} verse={5}> %}1 Corinthians 8:5–6{% </libref> %}).{{ <cite id="3" text="[3]" title="John 10:34–36; 1 Corinthians 8:5–6" /> }}
+
+The plural speech of Genesis remained a point of dispute.
+In Genesis Rabbah, a rabbinic commentary, Moses objects that the words “Let us make man” will give heretics an argument, and God answers, “Just write, and if someone wants to err, let him err.”{{ <cite id="14" text="[14]" title="Genesis Rabbah 8:8" /> }}
+Alan F. Segal, a scholar of ancient Judaism, argued that some Jews drew from this verse and others a belief in “two powers in heaven”, which the rabbis condemned as heresy.{{ <cite id="26" text="[26]" title="Ehrman, How Jesus Became God, pp. 68–69, on Segal" /> }}
+The Christian theologian Thomas Aquinas, in the thirteenth century, argued from reason that there cannot be several gods, because each would have to lack something that another had, and what lacks something is not perfect.{{ <cite id="16" text="[16]" title="Thomas Aquinas, Summa Theologiae I, 11, 3" /> }}
+
+### Latter-day Saint doctrine
+
+Joseph Smith published the *Book of Abraham* in 1842.
+Its account of creation uses the plural throughout: “they, that is the Gods, organized and formed the heavens and the earth” ({% <libref book="book-of-abraham" chapter={4} verse={1}> %}Abraham 4:1{% </libref> %}).{{ <cite id="book-of-abraham" text="[19]" title="Book of Abraham 4:1" /> }}
+At a conference on 7 April 1844, in the sermon known as the King Follett discourse, Smith taught that God had once been a man and had advanced to godhood, and that men and women must learn to become gods.{{ <cite id="25" text="[25]" title="Discourse, 7 April 1844, historical introduction" /> }}{{ <cite id="20" text="[20]" title="Becoming Like God" /> }}
+On 7 June William Law and other dissenters attacked this teaching in a newspaper, the *Nauvoo Expositor*, and listed the “plurality of Gods” among his “false and damnable doctrines”.{{ <cite id="17" text="[17]" title="Discourse, 16 June 1844, historical introduction" /> }}{{ <cite id="18" text="[18]" title="The Words of Joseph Smith, 16 June 1844, note 4" /> }}
+
+Smith answered on 16 June 1844, in a sermon given in the rain beside the unfinished temple at Nauvoo, Illinois.
+According to the notes of the clerk Thomas Bullock, he said that he had always taught Father, Son and Holy Ghost as “3 distinct personages & 3 Gods”.
+He called the doctrine “as prominent in the Bible as any doctrine”, cited Paul's “gods many” and Psalm 82, and said that “the word Eloiheam ought to be in the plural all the way thro”.
+He added that “to us there is but one God pertaining to us”.{{ <cite id="18" text="[18]" title="The Words of Joseph Smith, 16 June 1844" /> }}
+He was killed eleven days later, on 27 June.{{ <cite id="17" text="[17]" title="Discourse, 16 June 1844, historical introduction" /> }}
+
+The Church of Jesus Christ of Latter-day Saints, the largest church that goes back to him, teaches that the Father, the Son and the Holy Ghost are separate beings, and the *Encyclopedia of Mormonism* says that “These three Gods form the Godhead”.{{ <cite id="21" text="[21]" title="Encyclopedia of Mormonism, Godhead" /> }}
+It also teaches that human beings may become like God, and points to Psalm 82 and to early Christian writers on deification, an idea that remains central in Eastern Orthodoxy.
+Its essay on the subject grants that the church fathers and Latter-day Saint teaching are likely to differ in important ways, and states that the text of the King Follett discourse is not canonized.{{ <cite id="20" text="[20]" title="Becoming Like God" /> }}
+The Catholic Church rejects the doctrine.
+In 2001 it declared Latter-day Saint baptism invalid, and the theologian Luis Ladaria explained that in Latter-day Saint belief the three are not persons of one Godhead “but three gods who form one divinity”.{{ <cite id="22" text="[22]" title="Ladaria, The Question of the Validity of Baptism" /> }}
+
+## Interpretation
+
+### The history of Israelite religion
+
+One view holds that Israel was essentially devoted to Yahweh alone from the beginning and that other cults were lapses or foreign imports.
+Smith names the archaeologist William F. Albright and the biblical scholars Yehezkel Kaufmann and Jeffrey Tigay among those who have defended it in whole or in part.{{ <cite id="the-early-history-of-god" text="[5]" title="Smith, The Early History of God, introduction" /> }}
+Personal names support it, since Yahweh is by far the commonest divine element in the names of Israelites.
+Karel van der Toorn, a historian of religion, accepts that evidence but holds that “the practical monolatry of Yahweh should not be taken for a strict monotheism”, because the Israelites continued to recognize other deities.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[4]" title="Van der Toorn, Yahweh, pp. 917–918" /> }}
+
+Most scholars today assume a longer development, a view that its critic Heiser called “axiomatic in current biblical scholarship”.{{ <cite id="12" text="[12]" title="Heiser, quoted in Stark, The Most Heiser" /> }}
+In Smith's account Yahweh took over the traits of El, Baal and other deities, a process he calls convergence, and from the ninth century BCE features such as the worship of Baal were rejected as foreign, which he calls differentiation.
+“Monolatry grew out of an early, limited Israelite polytheism that was not strictly discontinuous with that of its Iron Age neighbors”, he writes, and monotheism took its distinct form in the exile.{{ <cite id="the-early-history-of-god" text="[5]" title="Smith, The Early History of God, introduction; chapter 6, section 5" /> }}
+
+Heiser, an evangelical scholar, agreed that the *elohim* of Psalm 82 are divine beings and rejected the reading that makes them human judges.
+He denied that they are evidence of an older polytheism.
+For him *elohim* names any inhabitant of the spiritual world, and Yahweh was “species unique” among them, so that polytheism, henotheism and monolatry all fail to describe the religion of Israel.{{ <cite id="11" text="[11]" title="Heiser, Should the Plural Elohim of Psalm 82 Be Understood as Men or Divine Beings?" /> }}{{ <cite id="12" text="[12]" title="Heiser, quoted in Stark, The Most Heiser" /> }}
+The writer Thom Stark replied that hymns to Shamash, Nanshe and Amun-Re also call their god beyond compare, and that such praise does not set a god apart from the class of gods.
+Heiser answered that Yahweh's uniqueness rested on what the biblical writers say of no other god: that he is the creator, the ultimate sovereign and the only proper object of worship.{{ <cite id="12" text="[12]" title="Stark, The Most Heiser, with Heiser's response" /> }}
+
+### The word monotheism
+
+Some scholars doubt that the modern term fits the ancient texts.
+MacDonald argues that the word has carried a particular idea of God and the world since it was coined.
+Deuteronomy asks for love and loyalty to Yahweh, he says, and a bare statement that one God exists does not capture that demand.{{ <cite id="8" text="[8]" title="MacDonald, One God or One Lord?, abstract and pp. 264–265" /> }}
+Paula Fredriksen, a historian of ancient Christianity, makes a similar case for the Roman period: “Many gods lived in the Roman Empire. All ancient peoples, including Jews and, eventually, Christians, knew this to be the case.”{{ <cite id="philo-herod-paul-and-the-many-gods-of-ancient-jewish-monotheism" text="[13]" title="Fredriksen, Philo, Herod, Paul, abstract" /> }}
+She adds that Philo, Herod the Great and Paul acknowledged the power of foreign gods while staying loyal to their own.{{ <cite id="philo-herod-paul-and-the-many-gods-of-ancient-jewish-monotheism" text="[13]" title="Fredriksen, Philo, Herod, Paul, abstract" /> }}
+
+## In Wheel of Heaven
+
+*The Book Which Tells the Truth* says that the word Elohim means “those who came from the sky” and that it is “indeed in the plural” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={5}> %}2:5{% </libref> %}).
+Its speaker describes several teams of scientists on Earth ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={25}> %}2:25{% </libref> %}) and gives “Let us make man in our image” as their words ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={26}> %}2:26{% </libref> %}).
+He blames the Church for replacing Elohim with a singular God, “thus transforming the creators into a single incomprehensible God” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={21}> %}5:21{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[23]" title="The Book Which Tells the Truth 2:5, 2:25–26, 5:21" /> }}
+
+{% <claim type="framework" id="woh-claim-0009"> %}Wheel of Heaven reads the plural speech of Genesis and the council of Psalm 82 as references to many individual Elohim{% </claim> %}, a human-like civilization from another world.
+The meaning “those who came from the sky” is that of the Raëlian books and differs from the accepted etymology.
+{% <claim type="speculative" id="woh-claim-0011"> %}On the site's reading, prophetic monotheism gradually re-described these plural makers as one immaterial God{% </claim> %}.
+In the second Message the Elohim say that visitors to “primitive worlds” pass themselves off “as gods in their eyes” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={29}> %}*Extraterrestrials Took Me to Their Planet* 2:29{% </libref> %}) and that “there is no god” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={30}> %}2:30{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[24]" title="Extraterrestrials Took Me to Their Planet 2:29–30" /> }}
+Latter-day Saint doctrine differs here, since it teaches faith in God the Father, his Son and the Holy Ghost.{{ <cite id="21" text="[21]" title="Encyclopedia of Mormonism, Godhead" /> }}
