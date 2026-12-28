@@ -1,375 +1,231 @@
 +++
 title = "Zodiac"
 slug = "zodiac"
-description = "The Zodiac (Greek: ζῳδιακὸς κύκλος, zōidiakos kyklos, 'circle of small figures') is the band of sky about 8° on either side of the ecliptic — the sun's apparent yearly path against the stars — divided into twelve constellations: Aries, Taurus, Gemini, Cancer, Leo, Virgo, Libra, Scorpio, Sagittarius, Capricorn, Aquarius, and Pisces. One of the oldest documented astronomical schemes, it runs in a continuous line from Babylonian astronomy through Greek systematisation into modern astronomy and astrology. In the Wheel of Heaven framework the twelve signs name the twelve precessional World Ages, and the zodiac is read as the calendar the Elohim used to organise their project on Earth rather than as a mystical human invention."
+description = "The zodiac is the belt of sky along the Sun's yearly path, divided into twelve equal signs. It was devised in Babylonia and passed on by Greek astronomers."
 template = "wiki-page.html"
 toc = true
 
 [extra]
 core_claim_ids = ["woh-claim-0003"]
 core_versions = { woh-claim-0003 = "0.2.0" }
+summary = "The zodiac is the belt of sky along the yearly path of the Sun, in which the Moon and the planets also move. Babylonian astronomers divided it during the fifth century BCE into twelve equal signs, named after constellations that lie along it. Greek astronomers took over the scheme, and from them it spread to Egypt, India, the Islamic world and Europe."
+tldr = "The zodiac is the belt of twelve equal signs along the Sun's yearly path, devised in Babylonia in the fifth century BCE."
+keywords = ["zodiac", "zodiac signs", "zodiac constellations", "Babylonian astronomy", "Dendera zodiac", "tropical zodiac", "sidereal zodiac", "Ophiuchus"]
 same_as = ["https://www.wikidata.org/wiki/Q40540", "https://en.wikipedia.org/wiki/Zodiac", "https://www.britannica.com/topic/zodiac"]
 category = "Cosmic Chronology"
-editorial_pass = "2026-07"
+editorial_pass = "2026-12"
 entry_type = "concept"
-claim_type = "inferred"
-alternative_names = ["the zodiac belt", "the zodiacal circle", "*zōidiakos kyklos* (Greek: ζῳδιακὸς κύκλος, 'circle of small figures')", "*Mazzaroth* (Hebrew: מַזָּרוֹת)", "the celestial circle", "the wheel of heaven (in older usage)", "the twelve houses (in astrological usage)"]
-timeline = ["multi-age"]
+claim_type = "direct"
+alternative_names = ["Zodiacal circle", "Rāśicakra (Sanskrit)", "Al-burūj (Arabic)"]
 see_also = [
-    { title = "World Age", path = "wiki/world-age", description = "The precessional age each zodiacal segment marks in the framework's calendar." },
-    { title = "Doubled Signature", path = "wiki/doubled-signature", description = "The principle produced by the zodiac's six paired-opposition axes." },
-    { title = "Hamlet's Mill", path = "wiki/hamlets-mill", description = "The scholarly anchor for reading zodiacal-precessional encoding cross-culturally." },
-    { title = "Cosmic Chain", path = "wiki/cosmic-chain", description = "The broader chronological framework the zodiacal calendar structures." },
-    { title = "Hebrew Bible", path = "wiki/hebrew-bible", description = "A tradition whose Mazzaroth content the corpus reads through the zodiacal framework." },
-    { title = "Jean Sendy", path = "wiki/jean-sendy", description = "The author whose religion zodiacale reading precedes the corpus's precessional treatment." },
-    { title = "The Mill That Grinds the Ages", path = "articles/the-mill-that-grinds-the-ages", description = "The zodiac as the twelve hours of the Great Year, each age named for its equinox constellation." },
-    { title = "Mazzaroth", path = "wiki/mazzaroth", description = "The Hebrew name for the zodiac — the Mazzaroth of Job 38 and its mazzal descendants." },
-    { title = "Tauroctony", path = "wiki/tauroctony", description = "The Mithraic bull-slaying read as a star-map of the Age of Taurus." },
+    { title = "Precession", path = "/wiki/precession/", description = "The slow motion that shifts the equinoxes through the zodiac." },
+    { title = "Great Month", path = "/wiki/great-month/", description = "The time in which the equinox crosses one sign." },
+    { title = "World Age", path = "/wiki/world-age/", description = "The ages of the world, in some modern schemes named after the signs." },
+    { title = "Mazzaroth", path = "/wiki/mazzaroth/", description = "A Hebrew sky word in the Book of Job, often taken as the zodiac." },
+    { title = "Tauroctony", path = "/wiki/tauroctony/", description = "The bull-slaying image of Mithras, read by some as a star map." },
+    { title = "Doubled Signature", path = "/wiki/doubled-signature/", description = "The pairing of opposite signs in the symbols of an age." },
+    { title = "Archaeoastronomy", path = "/wiki/archaeoastronomy/", description = "The study of astronomy in past societies." },
+    { title = "The Mill That Grinds the Ages", path = "/articles/the-mill-that-grinds-the-ages/", description = "An essay on the thesis of Hamlet's Mill." },
 ]
-
-[[extra.references]]
-id = "hamlets-mill"
-note = "Santillana & von Dechend's foundational scholarly anchor for reading the zodiac's precessional content across cultures."
-
-[[extra.references]]
-id = "the-coming-of-the-gods"
-note = "Sendy's *L'Ère du Verseau* (1970) — Moses working through *religion zodiacale*, and the precessional reading of biblical content."
-
-[[extra.references]]
-id = "mazzaroth-rolleston"
-note = "Frances Rolleston's *Mazzaroth; or, The Constellations* (1862) — the principal nineteenth-century Gospel-in-the-Stars statement."
-
-[[extra.references]]
-id = "the-gospels-in-the-stars"
-note = "Joseph A. Seiss's *The Gospel in the Stars* (1882) — extends Rolleston's Gospel-in-the-Stars reading."
+references = [
+    { title = "Mesopotamian Astrology: An Introduction to Babylonian and Assyrian Celestial Divination", author = "Ulla Koch-Westenholz", date = "1995", locator = "pp. 22–25, 132–133, 163–167", url = "https://archive.org/details/koch-westenholz-1995-mesopotamian-astrology", note = "Read directly in the scanned text." },
+    { title = "Origins of the ancient constellations: I. The Mesopotamian traditions, Journal of the British Astronomical Association 108", author = "John H. Rogers", date = "1998", locator = "pp. 9–28", url = "https://articles.adsabs.harvard.edu/pdf/1998JBAA..108....9R", note = "Read directly in the scan at the NASA Astrophysics Data System." },
+    { title = "Origins of the ancient constellations: II. The Mediterranean traditions, Journal of the British Astronomical Association 108", author = "John H. Rogers", date = "1998", locator = "pp. 79–89", url = "https://articles.adsabs.harvard.edu/pdf/1998JBAA..108...79R", note = "Read directly in the scan at the NASA Astrophysics Data System. Pliny on Cleostratus and Eudoxus on the Chaldeans are cited through it." },
+    { title = "A Study of Babylonian Goal-Year Astronomy (PhD thesis, Durham University)", author = "Jennifer Mary Knightley Gray", date = "2009", locator = "sections 1.3.5.4 and 3.3", url = "https://etheses.durham.ac.uk/id/eprint/101/", note = "Read in the open-access version." },
+    { title = "Review of Francesca Rochberg, The Heavenly Writing, Bryn Mawr Classical Review 2005.06.29", author = "Eleanor Robson", date = "2005", url = "https://bmcr.brynmawr.edu/2005/2005.06.29/", note = "Read directly. Rochberg's book (2004, pp. 126–131) is cited through it." },
+    { id = "ptolemy-almagest", locator = "II 7; VII 2", note = "Read directly in G. J. Toomer's translation." },
+    { title = "Tetrabiblos, translated by F. E. Robbins", author = "Claudius Ptolemy", date = "2nd century CE", locator = "I 22, with the translator's note", url = "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/1B*.html", note = "Read directly in the Loeb translation of 1940." },
+    { title = "Prophecy, Cosmology and the New Age Movement: The Extent and Nature of Contemporary Belief in Astrology (PhD thesis, Bath Spa University College)", author = "Nicholas Campion", date = "2004", locator = "ch. 3, pp. 48–49; ch. 8, p. 175", url = "https://researchspace.bathspa.ac.uk/1453/", note = "Read in the open-access version." },
+    { title = "Sun in zodiac constellations, 2018, EarthSky", author = "Bruce McClure", date = "2018", url = "https://earthsky.org/astronomy-essentials/dates-of-suns-entry-into-each-constellation-of-the-zodiac/", note = "Read directly. The widths in the table are the differences between the longitudes given there." },
+    { title = "Is Ophiuchus the 13th constellation of the zodiac?, EarthSky", author = "EarthSky", url = "https://earthsky.org/constellations/ophiuchus-the-serpent-bearer-13th-constellation/", note = "Read directly." },
+    { title = "Zodiaque de Dendéra, D 38, collections database", author = "Musée du Louvre", url = "https://collections.louvre.fr/en/ark:/53355/cl010028871", note = "Read directly. Date, place and history of the ceiling." },
+    { title = "The Zodiac of Dendera, Napoleon and the Scientific Expedition to Egypt", author = "Linda Hall Library", url = "https://www.lindahall.org/experience/digital-exhibitions/napoleon-and-the-scientific-expedition-to-egypt/14-the-zodiac-of-dendera", note = "Read directly. On the dispute over its age." },
+    { title = "Report of the Calendar Reform Committee", author = "M. N. Saha, N. C. Lahiri and others, Government of India", date = "1955", locator = "Part A, on the religious calendar; Part C, sections 4.1 and 4.6", url = "https://archive.org/details/calendar_reform_comittee_report", note = "Read directly in the scanned text." },
+    { title = "Yavanajātaka, Encyclopedia of Ancient History: Asia and Africa", author = "Bill M. Mak", date = "2023", url = "https://doi.org/10.1002/9781119399919.eahaa00596", note = "Read in the copy on the author's own website." },
+    { id = "heaven-on-earth-helios-and-the-zodiac-cycle-in-ancient-palestinian-synagogues-du", locator = "pp. 4–15", note = "Read directly." },
+    { title = "Zodiac, Encyclopaedia Britannica, 11th edition", author = "Agnes Mary Clerke", date = "1911", url = "https://penelope.uchicago.edu/Thayer/E/Gazetteer/Topics/astronomy/_Texts/secondary/Britannica_1911*/zodiac.html", note = "Read directly. Used for the names in the Bundahishn and the Chinese cycle of animals; its account of origins is out of date." },
+    { title = "Lacquer objects from the tomb of Marquis Yi of Zeng, A Visual Sourcebook of Chinese Civilization", author = "Patricia Buckley Ebrey, University of Washington", url = "https://depts.washington.edu/chinaciv/archae/2marlacq.htm", note = "Read directly, with the page on the tomb, which dates it to around 430 BC." },
+    { title = "Hypsicles, MacTutor History of Mathematics Archive", author = "J. J. O'Connor and E. F. Robertson", url = "https://mathshistory.st-andrews.ac.uk/Biographies/Hypsicles/", note = "Read directly. Quotes On the Ascension of Stars." },
+    { title = "Astrology: Is it scientific?, Understanding Science", author = "University of California Museum of Paleontology", url = "https://undsci.berkeley.edu/astrology-is-it-scientific/", note = "Read directly. Refers to Shawn Carlson, A double-blind test of astrology, Nature 318 (1985)." },
+    { id = "hamlets-mill", locator = "pp. 2, 66, 142", note = "Read directly in the scan of the 1969 edition." },
+    { id = "the-book-which-tells-the-truth", locator = "2:10; 5:4; 5:7", note = "The dictated Messages, quoted from the library edition." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "3:179", note = "Chapter 3, The Keys, which Raël presents as dictated." },
+    { id = "myth-and-science-hamlet-s-mill-journal-for-the-history-of-astronomy-3-pp-206-211", locator = "p. 211", note = "Read directly in the scan at the NASA Astrophysics Data System." },
+    { title = "Commentary on the Phenomena of Aratus and Eudoxus (Commentari di Ipparco ai Fenomeni di Arato ed Eudosso)", author = "Hipparchus, translated by Bruna Cusinato and Gabriele Vanin", date = "2nd century BCE", locator = "II 1.15–19", url = "https://arxiv.org/abs/2206.08243", note = "Read directly in the Italian translation (third edition, 2022, pp. 46–47)." },
+    { title = "Lettre à M. Dacier relative à l'alphabet des hiéroglyphes phonétiques", author = "Jean-François Champollion", date = "1822", locator = "on the title autokrator", url = "https://fr.wikisource.org/wiki/Lettre_%C3%A0_M._Dacier_relative_%C3%A0_l%E2%80%99alphabet_des_hi%C3%A9roglyphes_phon%C3%A9tiques", note = "Read directly in French." },
+    { title = "Ḥuqoq – 2017: Preliminary Report, Hadashot Arkheologiyot – Excavations and Surveys in Israel 130", author = "Jodi Magness, Shua Kisilevitz, Matthew Grey, Dennis Mizzi and Karen Britt", date = "2018", url = "https://um.edu.mt/library/oar/handle/123456789/38551", note = "Read directly." },
+]
 
 [extra.infobox]
 rows = [
-    ["type", "The band of constellations along the ecliptic; the observational framework underlying the precessional World Ages"],
-    ["definition", "The band of sky extending approximately 8° on either side of the ecliptic, divided into twelve constellational regions named after small figures (animal, human, and inanimate) traversed by the sun, moon, and planets in their apparent celestial motion"],
-    ["the_twelve_signs", "Aries (the Ram), Taurus (the Bull), Gemini (the Twins), Cancer (the Crab), Leo (the Lion), Virgo (the Virgin), Libra (the Scales), Scorpio (the Scorpion), Sagittarius (the Archer), Capricorn (the Sea-Goat), Aquarius (the Water-Bearer), Pisces (the Fishes)"],
-    ["six_paired_oppositions", "Aries↔Libra, Taurus↔Scorpio, Gemini↔Sagittarius, Cancer↔Capricorn, Leo↔Aquarius, Virgo↔Pisces — six axes producing the doubled-signature principle"],
-    ["ecliptic_basis", "The ecliptic — the apparent annual path of the sun against the stellar background, produced by Earth's orbital motion around the sun, inclined approximately 23.44° to the celestial equator"],
-    ["constellational_basis", "The twelve constellations occupy varying angular extents along the ecliptic (modern IAU boundaries; idealized 30°-per-sign in classical astrological usage); the constellations are not equal in size — Virgo is the largest, Cancer the smallest"],
-    ["mechanism_of_precessional_relevance", "The vernal equinox precesses backward (westward) through the zodiac at approximately one constellation per 2,160 years, producing the precessional age sequence (Capricorn → Sagittarius → Scorpio → ... → Pisces → Aquarius → back to Capricorn)"],
-    ["framework_reading", "The zodiac as the Elohim's engineering tool — the long-duration calendar devised for their project on Earth, its names and paired-opposition structure functional features rather than mystical conventions"],
-    ["zodiacal_names_origin", "On the corpus's reading, the Elohim's own shorthand for the twelve ecliptic segments, inherited by human civilizations through post-flood cultural transmission and modified while the twelvefold structure was preserved"],
-    ["distinguished_from", "Mainstream astrology's tropical zodiac (signs tied to seasonal positions rather than actual constellations, decoupled from precession); the cross-cultural zodiac-equivalents (the Chinese twelve-animal cycle, the Indian nakshatra system, Mesoamerican calendrical traditions) that carry parallel content in their own framings; and the wider astronomical constellation set (the 88 IAU constellations, of which the twelve zodiacal ones are a subset)"],
-    ["status_in_framework", "Foundational; the zodiac is the observational-symbolic complement to the World Age chronology, the two together forming the corpus's cosmic-chronological architecture"],
-    ["principal_corpus_treatment", "*timeline.epub*, particularly the Libra chapter's 'The Zodiacal Framework as Engineering Tool'; Jean Sendy, *L'ère du Verseau* (1970), on Moses's use of zodiacal symbolism (the *religion zodiacale*)"],
+    ["type", "Belt of the sky and system of celestial coordinates"],
+    ["position", "About 8° to either side of the ecliptic"],
+    ["divisions", "Twelve signs of 30° each"],
+    ["origin", "Babylonia, 5th century BCE"],
+    ["forerunner", "17 or 18 constellations in the path of the Moon"],
+    ["early_dated_use", "Horoscopes of 410 BCE"],
+    ["two_forms", "Tropical (tied to the seasons), sidereal (tied to the stars)"],
 ]
 +++
 
-The **Zodiac** (Greek: ζῳδιακὸς κύκλος, *zōidiakos kyklos*, "circle of small
-figures") is the band of sky reaching about 8° on either side of the
-**ecliptic** — the sun's apparent yearly path against the stars — divided into
-twelve named regions: **Aries** (the Ram), **Taurus** (the Bull), **Gemini**
-(the Twins), **Cancer** (the Crab), **Leo** (the Lion), **Virgo** (the Virgin),
-**Libra** (the Scales), **Scorpio** (the Scorpion), **Sagittarius** (the
-Archer), **Capricorn** (the Sea-Goat), **Aquarius** (the Water-Bearer), and
-**Pisces** (the Fishes). Because the moon and planets also keep close to the
-ecliptic, this belt is the reference frame against which the classical
-"wandering stars" were tracked. It is among the oldest documented astronomical
-schemes on record, with a continuous line of development from Babylonian
-astronomy through Greek systematisation into modern astronomy and astrology
-alike.
-
-The zodiac matters to the Wheel of Heaven framework as the constellational
-backbone of its chronology. {% <claim type="framework" id="woh-claim-0003"> %}The twelve signs name the twelve **precessional
-ages** — the roughly 2,160-year intervals through which the
-[precession of the equinoxes](../precession/) carries the spring equinox point
-backward around the [Great Year](../great-year/) of about 25,920 years.{% </claim> %} On the
-framework's reading the zodiac is not a mystical inheritance but an engineering
-instrument: the long-duration calendar the [Elohim](../elohim/) used to organise
-their project on Earth, its names and structure inherited — and mythologised —
-by the human cultures that came after. The full chronology lives in the
-[World Age](../world-age/) entry; this entry covers the constellational
-framework itself.
-
-## The astronomical zodiac
-
-The **ecliptic** is the path the sun appears to trace against the fixed stars
-over a year, a reflection of Earth's orbit around it. Because Earth's axis is
-tilted about 23.44° to the orbital plane, the ecliptic meets the celestial
-equator at that angle; the two crossing points are the **equinoxes**. The
-zodiacal band runs about 8° to either side of the ecliptic — wide enough to
-hold the sun's path and, with it, the paths of the moon and the visible
-planets, which orbit in nearly the same plane.
-
-The twelve constellations are not equal. On the boundaries the International
-Astronomical Union fixed in 1930 (Eugène Delporte's *Délimitation Scientifique
-des Constellations*), Virgo spans some 44° of the ecliptic while Cancer covers
-barely 20°. Classical astrology instead divides the circle into twelve
-idealised 30° signs — a convenience that no longer matches the constellations
-behind them, and one source of the disagreement over when precessional ages
-begin and end. A thirteenth constellation, **Ophiuchus** (the Serpent-Bearer),
-actually crosses the ecliptic between Scorpio and Sagittarius, where the sun
-spends some eighteen days each year; its exclusion from the twelvefold scheme,
-settled long before the boundaries were drawn precisely, periodically resurfaces
-as popular controversy (most loudly in 2011).
-
-The English word descends from the Greek **ζῳδιακός** (*zōidiakos*), "of little
-figures," from **ζῴδιον** (*zōidion*), the diminutive of **ζῷον** (*zōion*),
-"living thing." The common gloss "circle of animals" is close but imprecise:
-Libra is an inanimate scale, Virgo and Gemini are human, Sagittarius is a
-centaur, and Aquarius is a figure pouring water. The Hebrew tradition calls the
-belt **Mazzaroth** (מַזָּרוֹת), a word that surfaces once — in Yahweh's
-challenge to Job, "Can you bring forth Mazzaroth in its season?" (Job 38:32) —
-and is most often read as the zodiacal constellations. It is cognate with the
-Akkadian *manzaltu*, an astronomical "station" or position, which ties the
-Hebrew term back to the Mesopotamian source of the scheme.
-
-## From Babylon to the Greeks
-
-The zodiac's documented history begins in Mesopotamia. The Babylonian compendium
-**MUL.APIN** (compiled c. 1000 BCE) already catalogues the constellations in the
-"path of the moon," the ecliptic band along which the sun, moon, and planets
-move. The fully systematised twelve-sign zodiac — equal signs used as a
-coordinate scheme — appears in Babylonian astronomy around the 5th century BCE
-and passes from there into the Greek world.
-
-The Greeks refined the inheritance rather than inventing it. Eudoxus of Cnidus
-(4th century BCE) described the constellations, Aratus set them to verse in the
-*Phaenomena*, and **Hipparchus of Nicaea** (c. 190–120 BCE) — comparing his
-star positions against older ones — discovered the precession of the equinoxes
-around 129 BCE. **Claudius Ptolemy** (c. 150 CE) then fixed the tradition for
-the next fourteen centuries, handling the astronomy in the *Almagest* and the
-astrology in the *Tetrabiblos*. Egypt, working natively through its 36
-**decans**, took up the twelve-fold zodiac in the Hellenistic period; the
-ceiling of the temple at Dendera (c. 50 BCE) preserves the earliest full
-Egyptian zodiac. India folded the twelve **rāśis** into its older system of
-27–28 lunar mansions (*nakshatras*), and China kept its own 28 mansions
-alongside a twelve-animal cycle that runs by the year rather than by position in
-the sky. Mainstream scholarship reads these as a mixture of transmission from
-the Babylonian-Greek core and independent local astronomy; the framework reads
-them as separate human receptions of one older scheme.
-
-The names travelled onward with the astronomy. Medieval Arabic astronomers knew
-the belt as *al-burūj*, "the towers," and preserved and corrected the Ptolemaic
-system through the long Islamic period before it returned to the Latin West;
-Sanskrit called it the *Rāśicakra*, the "wheel of signs." The Latin sign-names —
-*Aries*, *Taurus*, *Gemini*, and the rest — eventually became the standard
-scientific labels still used for the constellations today, a thread of continuity
-running unbroken from the Babylonian tablets to the modern star atlas.
-
-## The Wheel of Heaven reading
-
-The framework treats the zodiac as the Elohim's own instrument — the calendar an
-extended project needs to keep its bearings across thousands of years — and
-reads its features as engineering choices rather than mystical givens.
-
-**Why twelve.** The division is not arbitrary. The moon completes about 12.37
-cycles in a solar year, so twelve is the natural rounding; twelve also divides
-cleanly into halves, thirds, quarters, and sixths, and it yields precessional
-ages of about 2,160 years — long enough to count as an epoch, short enough that
-a sustained project passes through several and can use them as bookkeeping
-units. A division into ten or eight would have served worse. On the framework's
-reading the Elohim, whose astronomy far outran anything that followed, arrived at
-twelve by that kind of direct reasoning, not by divination or aesthetic
-preference.
-
-**The signs and their pairings.** The figures themselves — Ram, Bull, Twins,
-and the rest — are read as the Elohim's own shorthand for the twelve segments of
-the ecliptic, chosen to evoke qualities associated with each, and inherited with
-modifications by later cultures rather than invented by them. Any circle divided
-into twelve produces six opposed pairs, and the framework holds that the figures
-were chosen with the oppositions in mind: Aries and Libra (impulse and balance),
-Taurus and Scorpio (life and death), Cancer and Capricorn (hearth and summit),
-and so on across the wheel. This paired structure underwrites the
-[doubled signature](../doubled-signature/) principle — the claim that events in
-the project tend to bear the stamp of both signs of a pair, not only the one the
-equinox currently occupies — which the corpus flags as its own `speculative`
-extension.
-
-**Calendar, not myth.** Like the day and the year, the precessional age is a
-natural unit the astronomy hands over ready to be measured, not a symbol imposed
-on the sky. For the Elohim, on this reading, the zodiac was an operational
-instrument on two scales at once: a reference grid telling them what season and
-stage of the annual cycle their work stood in, and a long-term chronometer whose
-slowly precessing equinox marked the epoch. The mythology came later, when human
-cultures received fragments of the framework and wove them into sacred
-traditions. That transmission is the one the [archaeoastronomy](../archaeoastronomy/)
-entry describes: astronomical knowledge taught to early cultures by the exiled
-creators — the [Lucifer](../lucifer/) faction that sided with humanity and
-remained on Earth — rather than reached independently. (The rival
-[Satan](../satan/) faction, which had argued for humanity's abolition, had no
-such interest in instructing it.)
-
-The reading has a scholarly lineage. Its cross-cultural half rests on *Hamlet's
-Mill* (Giorgio de Santillana and Hertha von Dechend, 1969), the study of
-precession encoded in world mythology that the corpus adopts as interpretive
-infrastructure — honestly, as an inferred reading rather than settled
-fact.{{ <cite id="hamlets-mill" text="[1]" title="de Santillana & von Dechend, *Hamlet's Mill* (1969) — precessional content encoded in cross-cultural myth" /> }}
-Its biblical half draws on **Jean Sendy**, whose *L'ère du Verseau* (1970) reads
-Moses as working through a *religion zodiacale*: aware that the equinox had moved
-from Taurus into Aries, he cast the Golden Calf as a "calf, son of the Bull" —
-the old bull-cult surviving illegitimately into the age of the
-ram.{{ <cite id="the-coming-of-the-gods" text="[2]" title="Sendy, *L'Ère du Verseau* (1970) — Moses and the religion zodiacale; the precessional reading of biblical symbolism" /> }}
-Sendy carries the same logic into the next age: Christianity as a *religion
-zodiacale* of Pisces, with the fish as its emblem and the Virgin as the paired
-opposite sign. The nineteenth-century "Gospel in the Stars" writers — Frances
-Rolleston, Joseph Seiss, Ethelbert Bullinger — pressed a related case that the
-constellations encode a Hebrew salvation
-narrative;{{ <cite id="mazzaroth-rolleston" text="[3]" title="Rolleston, *Mazzaroth; or, The Constellations* (1862)" /> }}{{ <cite id="the-gospels-in-the-stars" text="[4]" title="Seiss, *The Gospel in the Stars* (1882)" /> }}
-the framework takes their evidence of an old zodiacal-encoding awareness
-seriously without endorsing the Christian reading they built on it. David
-Ulansey's account of the Mithraic *tauroctony* as a star-map of the
-Taurus-to-Aries transition (see [Tauroctony](../tauroctony/)) is the
-best-documented worked example of the same pattern.
-
-## Astronomy and astrology
-
-The single word "zodiac" hides three things that must be kept apart. The
-**astronomical zodiac** is the real belt of unequal constellations on the IAU
-boundaries. The **tropical zodiac** of mainstream Western astrology is a set of
-twelve idealised 30° signs pinned to the seasons: 0° Aries is defined as the
-sun's place at the spring equinox, whatever constellation actually lies behind
-it. The **sidereal zodiac** of Indian (*Jyotisha*) astrology keeps its signs
-tied to the constellations themselves. Because the tropical signs are fixed to
-the equinox and the sidereal signs to the stars, precession pulls them apart;
-the gap, the *ayanamsa*, is now about 24°, having opened from near-alignment
-around the start of the Common Era, when the Western scheme was codified.
-
-This distinction is where the framework draws a firm line. Precession is real
-astronomy, and the precessional ages it produces are the framework's chronology;
-the corpus therefore works in the sidereal, constellation-tracking sense, where
-"which age are we in?" is answered by which constellation the equinox sun
-actually rises against — at present the transition from Pisces to Aquarius.
-Predictive horoscopic astrology is a separate matter, and the framework does not
-endorse it. The elaborate substructure Western astrology built onto the signs —
-the four elements, the three modalities, the positive and negative polarities —
-is treated as human cultural embroidery on the underlying twelvefold scheme, not
-as encoded content from the Elohim. What the framework takes from the
-astrological tradition is its preservation of the sidereal-precessional clock,
-not its claim to read character or foretell events from the stars.
+The **zodiac** is the belt of sky that follows the ecliptic, the yearly path of the Sun among the stars.
+The Moon and the planets known in antiquity stay within about eight degrees of that path, so the belt served as the frame in which their movements were recorded.{{ <cite id="1" text="[1]" title="Koch-Westenholz, Mesopotamian Astrology, pp. 24–25" /> }}
+It is divided into twelve equal **signs** of thirty degrees each: Aries, Taurus, Gemini, Cancer, Leo, Virgo, Libra, Scorpio, Sagittarius, Capricorn, Aquarius and Pisces.
 
-## See also
+The signs take their names from constellations that lie along the belt, but the two are different things.
+The constellations are star pictures of unequal size, some of them known in Mesopotamia before 2000 BCE.
+The signs are a mathematical division of the circle, made by Babylonian astronomers and first attested in the fifth century BCE.{{ <cite id="1" text="[1]" title="Koch-Westenholz, Mesopotamian Astrology, pp. 163–164" /> }}{{ <cite id="2" text="[2]" title="Rogers, Origins of the ancient constellations I, pp. 9–28" /> }}
 
-- [World Age](../world-age/)
-- [Precession](../precession/)
-- [Great Year](../great-year/)
-- [Doubled Signature](../doubled-signature/)
-- [Cosmic Chain](../cosmic-chain/)
-- [Hamlet's Mill](../hamlets-mill/)
-- [Archaeoastronomy](../archaeoastronomy/)
-- [Mazzaroth](../mazzaroth/)
-- [Tauroctony](../tauroctony/)
-- [Age of Taurus](../../timeline/age-of-taurus/)
-- [Age of Aries](../../timeline/age-of-aries/)
-- [Age of Pisces](../../timeline/age-of-pisces/)
-- [Age of Aquarius](../../timeline/age-of-aquarius/)
-- [Hebrew Bible](../hebrew-bible/)
-- [Genesis](../genesis/)
-- [Jean Sendy](../jean-sendy/)
+Greek astronomers took over the zodiac, and from the Hellenistic world it passed to Egypt, Iran and India, and later to the Islamic world and medieval Europe.
+It gave astronomy its first system of celestial coordinates and astrology its signs.
+Because of the {% <wiki slug="precession"> %}precession of the equinoxes{% </wiki> %}, signs counted from the equinox have by now moved almost a whole sign away from the constellations whose names they bear.
+
+## Name
+
+The word comes from the Greek *zōidiakos kyklos*, a circle of *zōidia*, “little animals” or small figures.{{ <cite id="16" text="[16]" title="Clerke, Zodiac, 1911" /> }}
+The usual gloss “circle of animals” fits only in part, since the figures include human beings, a pair of scales and a water carrier.
+In Sanskrit a sign is a *rāśi*, in Arabic a *burj* (plural *burūj*).
+A Hebrew word that has often been understood as the zodiac, {% <wiki slug="mazzaroth"> %}Mazzaroth{% </wiki> %}, occurs once in the Book of Job.
 
-## References
+## The twelve signs
 
-Vorilhon, Claude (Raël). *Message from the Designers*. Tagman Press, 2005.
+The table gives the Babylonian figure behind each sign, the Sanskrit name, and the length of the Sun's path that lies within the constellation on the boundaries now used by astronomers.
 
-Sendy, Jean. *L'ère du Verseau*. Robert Laffont, 1970. Sendy's principal treatment of the zodiac, including Moses's use of *religion zodiacale*.
+| Sign | Figure | Babylonian figure | Sanskrit | Constellation |
+|---|---|---|---|---|
+| Aries | Ram | Hired Man | Meṣa | 24° |
+| Taurus | Bull | Bull of Heaven | Vṛṣabha | 37° |
+| Gemini | Twins | Great Twins | Mithuna | 28° |
+| Cancer | Crab | Crab | Karka | 20° |
+| Leo | Lion | Lion | Siṃha | 36° |
+| Virgo | Maiden | Furrow | Kanyā | 44° |
+| Libra | Scales | Scales | Tulā | 23° |
+| Scorpio | Scorpion | Scorpion | Vṛścika | 7° |
+| Sagittarius | Archer | Pabilsag, an archer god | Dhanus | 33° |
+| Capricorn | Goat | Goat-fish | Makara | 28° |
+| Aquarius | Water carrier | The Great One | Kumbha | 24° |
+| Pisces | Fishes | Tails, or the Field | Mīna | 38° |
 
-Sendy, Jean. *La Lune, clé de la Bible*. Julliard, 1968.
+Most of the figures therefore go back to Babylonia with little change.{{ <cite id="1" text="[1]" title="Koch-Westenholz, Mesopotamian Astrology, pp. 132–133" /> }}{{ <cite id="2" text="[2]" title="Rogers, Origins of the ancient constellations I, pp. 23–28" /> }}{{ <cite id="13" text="[13]" title="Report of the Calendar Reform Committee, section 4.6" /> }}{{ <cite id="9" text="[9]" title="McClure, Sun in zodiac constellations, 2018" /> }}
+The Hired Man, a farm laborer, became the Ram, and the Furrow became a maiden with an ear of grain.
+The Greeks long called the stars of Libra the Claws of the Scorpion, although the Babylonian list already had the Scales.
 
-Sendy, Jean. *Ces dieux qui firent le ciel et la terre*. Robert Laffont, 1969.
+### Ophiuchus
 
-de Santillana, Giorgio, and Hertha von Dechend. *Hamlet's Mill: An Essay on Myth and the Frame of Time*. Gambit, 1969. The foundational scholarly anchor for the framework's cross-cultural zodiacal reading.
+The remaining nineteen degrees belong to Ophiuchus, the Serpent Bearer, which the Sun crosses from about November 30 to December 18.
+The ecliptic thus runs through thirteen constellations, and Ophiuchus is sometimes called the thirteenth sign.
+That confuses constellations with signs: the signs are twelve equal parts of a circle, and the drawing of modern constellation borders does not alter their number.{{ <cite id="10" text="[10]" title="EarthSky, Is Ophiuchus the 13th constellation of the zodiac?" /> }}
 
-Hunger, Hermann, and David Pingree. *MUL.APIN: An Astronomical Compendium in Cuneiform*. Verlag Ferdinand Berger & Söhne, 1989.
+### Tropical and sidereal zodiac
 
-Hunger, Hermann, and David Pingree. *Astral Sciences in Mesopotamia*. Brill, 1999.
+The Babylonian signs were fixed in relation to the stars, which makes a *sidereal* zodiac.{{ <cite id="4" text="[4]" title="Gray, Babylonian Goal-Year Astronomy, section 3.3" /> }}
+Ptolemy, the leading astronomer of the Roman period, counted them from the spring equinox instead, which makes a *tropical* zodiac, tied to the seasons.
+His *Almagest* (about 150 CE) calls the first thirty degrees after the equinox Aries, whatever stars stand there.{{ <cite id="ptolemy-almagest" text="[6]" title="Almagest II 7" /> }}
+In the *Tetrabiblos*, his handbook of astrology, he argued that the signs take their powers “from the solstitial and equinoctial starting-places, and from no other source”.{{ <cite id="7" text="[7]" title="Tetrabiblos I 22" /> }}
 
-Neugebauer, Otto. *A History of Ancient Mathematical Astronomy*. 3 vols. Springer, 1975.
+Western astrology still follows Ptolemy, while most Indian astrology uses a sidereal zodiac.{{ <cite id="8" text="[8]" title="Campion, Prophecy, Cosmology and the New Age Movement, pp. 48–49" /> }}
+On the reckoning that many Indian almanacs follow, the two coincided in about 285 CE, and precession has since drawn them apart.
+The difference, called *ayanāṃśa* in Sanskrit, has no agreed value, because the starting star is disputed; the Indian government's Calendar Reform Committee fixed it at 23° 15′ for March 21, 1956, and at that rate it is now about 24 degrees.{{ <cite id="13" text="[13]" title="Report of the Calendar Reform Committee" /> }}
 
-Neugebauer, Otto. *The Exact Sciences in Antiquity*. Brown University Press, 2nd ed., 1957.
+## History
 
-Rochberg, Francesca. *The Heavenly Writing: Divination, Horoscopy, and Astronomy in Mesopotamian Culture*. Cambridge University Press, 2004.
+### Babylonia
 
-Rochberg, Francesca. *Babylonian Horoscopes*. American Philosophical Society, 1998.
+The oldest figures of the belt are the Bull, the Lion, the Scorpion and a god pouring water, the later Aquarius.
+John H. Rogers, who has surveyed the origins of the constellations for the British Astronomical Association, notes that they marked the solstices and equinoxes between about 4400 and 2200 BCE.
+Bulls and lions are common in Mesopotamian art from about 3200 BCE.{{ <cite id="2" text="[2]" title="Rogers, Origins of the ancient constellations I, p. 24" /> }}
 
-Cauville, Sylvie. *Le Zodiaque d'Osiris*. Peeters, 1997.
+The first list of the whole belt is in MUL.APIN, a compendium of astronomy usually dated to about 1000 BCE, though a date near 700 BCE has also been proposed.
+It names seventeen constellations as “gods standing in the path of the moon”, from the Pleiades to the Hired Man.
+Besides the later twelve they include Orion, Perseus and Auriga, which are not in the zodiac.
+Assyrian scholars of the seventh century BCE still gave the places of planets by these constellations.{{ <cite id="1" text="[1]" title="Koch-Westenholz, Mesopotamian Astrology, pp. 43, 132–133" /> }}
 
-Lull, José, and Juan Antonio Belmonte. *In Search of Cosmic Order: Selected Essays on Egyptian Archaeoastronomy*. Supreme Council of Antiquities Press, 2009.
+The twelve equal signs followed in the fifth century BCE.
+They were modeled on an ideal year of twelve months of thirty days, and gave astronomers evenly spaced divisions without gaps, which made calculation much easier.{{ <cite id="4" text="[4]" title="Gray, Babylonian Goal-Year Astronomy, sections 1.3.5.4 and 3.3" /> }}
+The exact date is debated.
+Rogers puts the division “possibly around 600 BC, certainly before 475 BC”; Francesca Rochberg, a historian of Babylonian science, has it fixed by about 450 BCE.{{ <cite id="2" text="[2]" title="Rogers, Origins of the ancient constellations I, p. 23" /> }}{{ <cite id="5" text="[5]" title="Robson, review of The Heavenly Writing" /> }}
+Among the earliest dated texts that use it are two birth horoscopes of 410 BCE.{{ <cite id="1" text="[1]" title="Koch-Westenholz, Mesopotamian Astrology, p. 163" /> }}
 
-Aratus. *Phaenomena*. Trans. Douglas Kidd. Cambridge University Press, 1997.
+### Greece and Rome
 
-Ptolemy, Claudius. *Almagest*. Trans. G. J. Toomer. Springer, 1984.
+The Roman writer Pliny (first century CE) credits Cleostratus, an astronomer of the late sixth century BCE, with making the signs known to the Greeks, “starting with Aries and Sagittarius”.
+Eudoxus of Cnidus described the full sky of constellations in about 370 BCE, and the poet Aratus put his account into verse about a century later.{{ <cite id="3" text="[3]" title="Rogers, Origins of the ancient constellations II, pp. 79–81" /> }}
+In the second century BCE Hypsicles of Alexandria wrote of “the circle of the zodiac having been divided into 360 equal arcs”, the first Greek known to do so.{{ <cite id="18" text="[18]" title="MacTutor, Hypsicles" /> }}
+In the same century Hipparchus found that the equinoxes move against the stars.{{ <cite id="ptolemy-almagest" text="[6]" title="Almagest VII 2" /> }}
+He placed the equinoxes at the beginnings of their signs, and says that most of the older astronomers had done the same.{{ <cite id="24" text="[24]" title="Hipparchus, Commentary on Aratus and Eudoxus II 1.15–19" /> }}
 
-Ptolemy, Claudius. *Tetrabiblos*. Trans. F. E. Robbins. Loeb Classical Library, Harvard University Press, 1940.
+### Egypt
 
-Hipparchus of Nicaea. Various fragments preserved in Ptolemy's *Almagest* and Strabo's *Geography*.
+Egyptian astronomy had its own system, in which thirty-six star groups called decans marked periods of ten days.
+The zodiac came to Egypt in the Hellenistic period.{{ <cite id="3" text="[3]" title="Rogers, Origins of the ancient constellations II, p. 79" /> }}
+Its best-known monument is the round ceiling relief from the temple of Hathor at Dendera, now in the Louvre, which places the twelve figures among Egyptian constellations and the decans.
+The Louvre dates it to between June and August of 50 BCE.
 
-Barton, Tamsyn. *Ancient Astrology*. Routledge, 1994.
+French officers and scholars saw the ceiling in January 1799, and it was cut out in 1821 and sold to King Louis XVIII in 1822.{{ <cite id="11" text="[11]" title="Musée du Louvre, Zodiaque de Dendéra" /> }}
+Some scholars of the time thought it up to 14,000 years old, which conflicted with biblical chronology.{{ <cite id="12" text="[12]" title="Linda Hall Library, The Zodiac of Dendera" /> }}
+Jean-François Champollion, who was then deciphering hieroglyphs, read the imperial title *autokrator* in an inscription beside it and in 1822 assigned it to the time of Roman rule.{{ <cite id="25" text="[25]" title="Champollion, Lettre à M. Dacier" /> }}
+Later research has moved it back only slightly, to the last decades of the Ptolemies.{{ <cite id="11" text="[11]" title="Musée du Louvre, Zodiaque de Dendéra" /> }}{{ <cite id="12" text="[12]" title="Linda Hall Library, The Zodiac of Dendera" /> }}
 
-Beck, Roger. *A Brief History of Ancient Astrology*. Blackwell, 2007.
+### Iran and India
 
-Campion, Nicholas. *A History of Western Astrology*. 2 vols. Continuum, 2008-2009.
+The twelve signs appear in the *Bundahishn*, a Middle Persian compilation of the ninth century CE, as leaders of the army of the good god Ohrmazd.{{ <cite id="16" text="[16]" title="Clerke, Zodiac, 1911" /> }}
 
-Tester, Jim. *A History of Western Astrology*. Boydell Press, 1987.
+Vedic India followed the Moon through 27 or 28 star groups, the *nakṣatras*, whose full list first stands in the *Yajurveda*, before about 600 BCE.
+The twelve signs are absent from the older ritual books and from the *Vedāṅgajyotiṣa*, the earliest Vedic text on the calendar.{{ <cite id="13" text="[13]" title="Report of the Calendar Reform Committee, sections 4.1 and 4.6" /> }}{{ <cite id="14" text="[14]" title="Mak, Yavanajātaka" /> }}
+A hymn of the *Rig Veda*, from the late second millennium BCE, speaks of a “twelve-spoked wheel of order” that carries 720 sons in pairs ({% <libref book="rig-veda-selections-woh" chapter={1} verse={11}> %}1.164.11{% </libref> %}).
+The sons are the days and nights of the year, and the spokes are probably its months.
 
-Holden, James Herschel. *A History of Horoscopic Astrology*. American Federation of Astrologers, 2nd ed., 2006.
+The signs came with Greek astrology in the early centuries CE.
+A well-known witness is the *Yavanajātaka*, “the horoscopy of the Greeks”, by Sphujidhvaja.
+The historian of science David Pingree dated it to 269 or 270 CE; Bill Mak, who has re-edited part of the text, finds that it gives no such date and places it between about 550 and 600.{{ <cite id="14" text="[14]" title="Mak, Yavanajātaka" /> }}
+In the sixth century the astronomer Varāhamihira still listed Greek names such as *Kriya* (*krios*, ram) beside the Sanskrit ones.{{ <cite id="13" text="[13]" title="Report of the Calendar Reform Committee, section 4.6" /> }}
 
-Pingree, David. *The Yavanajātaka of Sphujidhvaja*. 2 vols. Harvard Oriental Series, 1978. The principal scholarly edition bearing on the Greek-to-Indian astronomical-astrological transmission.
+### Judaism, Islam, Europe and China
 
-Pingree, David. *Jyotiḥśāstra: Astral and Mathematical Literature*. Otto Harrassowitz, 1981.
+Mosaic floors with the zodiac around the sun god Helios in his chariot have been found in at least seven ancient synagogues of Palestine, among them Hammath Tiberias, Beth Alpha, Sepphoris and, uncovered in 2016 and 2017, Huqoq.{{ <cite id="26" text="[26]" title="Magness and others, Ḥuqoq – 2017" /> }}
+The archaeologist Jodi Magness dates the oldest, at Hammath Tiberias, to the late fourth or early fifth century CE; its excavator, Moshe Dothan, put it in the early fourth.
+Scholars have read the design as a calendar for worship, as a picture of God's ordered creation, or as an image of heaven above the Temple.{{ <cite id="heaven-on-earth-helios-and-the-zodiac-cycle-in-ancient-palestinian-synagogues-du" text="[15]" title="Magness, Heaven on Earth, pp. 4–15" /> }}
 
-Sastri, V. Subrahmanya, and M. Ramakrishna Bhat, trans. *Brihat Jataka of Varahamihira*. Motilal Banarsidass, various editions.
+The Qur'an swears by the sky that holds the *burūj* ({% <libref book="quran" chapter={85} verse={1}> %}85:1{% </libref> %}, seventh century CE), the word that became the Arabic name of the signs.
+Arab astronomers also used 28 mansions of the Moon.{{ <cite id="13" text="[13]" title="Report of the Calendar Reform Committee, section 4.1" /> }}
 
-Sharma, Girish Chand. *Brihat Parashara Hora Shastra*. 2 vols. Sagar Publications, 1995.
+In Latin Europe illustrated manuscripts of Aratus kept the figures in view from the early ninth century CE.{{ <cite id="3" text="[3]" title="Rogers, Origins of the ancient constellations II, pp. 80–82" /> }}
 
-Sun, Xiaochun, and Jacob Kistemaker. *The Chinese Sky During the Han: Constellating Stars and Society*. Brill, 1997.
+China divided the sky differently, into 28 lodges.
+Their names are painted on a lacquer chest from the tomb of Marquis Yi of Zeng, of about 430 BCE.{{ <cite id="17" text="[17]" title="Ebrey, Lacquer objects from the tomb of Marquis Yi" /> }}
+The “Chinese zodiac” of twelve animals, from the Rat to the Pig, is a cycle for counting years and hours and does not mark places in the sky.{{ <cite id="16" text="[16]" title="Clerke, Zodiac, 1911" /> }}
 
-Pankenier, David W. *Astrology and Cosmology in Early China: Conforming Earth to Heaven*. Cambridge University Press, 2013.
+## Claims of greater age
 
-Aveni, Anthony F. *Skywatchers of Ancient Mexico*. University of Texas Press, 1980.
+Several authors have argued that the zodiac is much older than the Babylonian texts.
+The astronomer Alexander Gurshtein proposed that Gemini, Virgo, Sagittarius and Pisces formed a first set of four that marked the seasons around 6600 to 4400 BCE.
+Rogers replies that there is “no historical evidence” for these figures at so early a date.{{ <cite id="2" text="[2]" title="Rogers, Origins of the ancient constellations I, p. 26" /> }}
+{% <wiki slug="hamlets-mill"> %}*Hamlet's Mill*{% </wiki> %} (1969), by the historians of science Giorgio de Santillana and Hertha von Dechend, holds that the passage of the equinox through the signs was known thousands of years before Hipparchus and was handed down in myth.{{ <cite id="hamlets-mill" text="[20]" title="Hamlet's Mill, pp. 2, 66, 142" /> }}
+The astronomer Cecilia Payne-Gaposchkin, who reviewed it, answered: “They may be right, but I do not consider that their demonstration amounts to proof.”{{ <cite id="myth-and-science-hamlet-s-mill-journal-for-the-history-of-astronomy-3-pp-206-211" text="[23]" title="Payne-Gaposchkin, Myth and Science, p. 211" /> }}
 
-Aveni, Anthony F. *Stairways to the Stars: Skywatching in Three Great Ancient Cultures*. John Wiley & Sons, 1997.
+## Astrology
 
-Krupp, Edwin C. *Echoes of the Ancient Skies: The Astronomy of Lost Civilizations*. Harper & Row, 1983.
+Babylonian diviners had long read signs for king and country in the sky.
+Forecasts from the sky at a person's birth are later, and appear together with the twelve signs in the fifth century BCE.
+They met with doubt early: Eudoxus is reported to have written that “not the least credence should be given to the Chaldeans in their predictions” from the day of birth.{{ <cite id="3" text="[3]" title="Rogers, Origins of the ancient constellations II, p. 82" /> }}
+The gap between signs and constellations became a standard objection, first found in the Christian writer Origen in the third century CE.{{ <cite id="7" text="[7]" title="Robbins, note to Tetrabiblos I 22" /> }}
+It has less force against the tropical zodiac, since Ptolemy had already tied the powers of the signs to the seasons and not to the stars.
 
-Krupp, Edwin C. *Beyond the Blue Horizon: Myths and Legends of the Sun, Moon, Stars, and Planets*. HarperCollins, 1991.
+Tests of modern astrology have been few.
+The physicist John McGervey looked for a link between birth signs and careers in science and found no bias toward particular signs.{{ <cite id="19" text="[19]" title="Astrology: Is it scientific?, note 1" /> }}
+The University of California Museum of Paleontology, in its guide to scientific method, sums up that where specific predictions were carefully tested “the evidence did not support the validity of astrological ideas”.{{ <cite id="19" text="[19]" title="Astrology: Is it scientific?" /> }}
+Astrologers have disputed the methods of such studies.{{ <cite id="8" text="[8]" title="Campion, Prophecy, Cosmology and the New Age Movement, p. 175" /> }}
 
-Hawkins, Gerald S. *Stonehenge Decoded*. Doubleday, 1965.
+Since the late eighteenth century some writers have also used the zodiac to divide history, each age being named after the sign or constellation in which the spring equinox lies.
+These ages, such as the Age of Aquarius, are treated under {% <wiki slug="great-month"> %}Great Month{% </wiki> %} and {% <wiki slug="world-age"> %}World Age{% </wiki> %}.
 
-Hawkins, Gerald S. *Beyond Stonehenge*. Harper & Row, 1973.
+## In Wheel of Heaven
 
-Cruttenden, Walter. *Lost Star of Myth and Time*. St. Lynn's Press, 2005.
+The Messages measure time by the zodiac without using the word.
+*The Book Which Tells the Truth* defines a “day” of Genesis by the sign under which the sun rises at the spring equinox ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={10}> %}2:10{% </libref> %}) and names two eras, Pisces and Aquarius ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={4}> %}5:4{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[21]" title="The Book Which Tells the Truth 2:10; 5:4" /> }}
+Astrology is another matter: “The Keys”, a chapter that Raël presents as dictated, counts “the makers of horoscopes” among the false prophets ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={179}> %}*Extraterrestrials Took Me to Their Planet* 3:179{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[22]" title="Extraterrestrials Took Me to Their Planet 3:179" /> }}
 
-Sellers, Jane B. *The Death of Gods in Ancient Egypt*. Penguin, 1992.
-
-Ulansey, David. *The Origins of the Mithraic Mysteries: Cosmology and Salvation in the Ancient World*. Oxford University Press, 1989.
-
-Hancock, Graham. *Magicians of the Gods*. St. Martin's Press, 2015.
-
-Hancock, Graham. *Heaven's Mirror*. With Santha Faiia. Crown, 1998.
-
-Bauval, Robert, and Adrian Gilbert. *The Orion Mystery*. Crown, 1994.
-
-West, John Anthony. *Serpent in the Sky: The High Wisdom of Ancient Egypt*. Julian Press, 1979.
-
-Rolleston, Frances. *Mazzaroth; or, The Constellations*. 1862. Various subsequent editions.
-
-Seiss, Joseph A. *The Gospel in the Stars; or, Prīmeval Astronomy*. 1882. Various subsequent editions.
-
-Bullinger, Ethelbert W. *The Witness of the Stars*. 1893. Various subsequent editions.
-
-Cornwell, Jim A. *The Alpha and the Omega: The Hebrew Bible and the Mazzaroth*. mazzaroth.com, various editions.
-
-Delporte, Eugène. *Délimitation Scientifique des Constellations*. Cambridge University Press, 1930. The IAU 1930 constellational boundaries.
-
-International Astronomical Union. Various publications on constellational definitions and precessional standards.
-
-"Zodiac." *Wikipedia*. <https://en.wikipedia.org/wiki/Zodiac>
-
-"Zodiac." *Encyclopaedia Britannica*. <https://www.britannica.com/topic/zodiac>
-
-"Mazzaroth." *Wikipedia*. <https://en.wikipedia.org/wiki/Mazzaroth>
-
-"Babylonian astronomy." *Wikipedia*. <https://en.wikipedia.org/wiki/Babylonian_astronomy>
-
-"Egyptian astronomy." *Wikipedia*. <https://en.wikipedia.org/wiki/Egyptian_astronomy>
-
-"Hindu astrology." *Wikipedia*. <https://en.wikipedia.org/wiki/Hindu_astrology>
-
-"Chinese astronomy." *Wikipedia*. <https://en.wikipedia.org/wiki/Chinese_astronomy>
-
-"Dendera zodiac." *Wikipedia*. <https://en.wikipedia.org/wiki/Dendera_zodiac>
+{% <claim type="framework" id="woh-claim-0003"> %}Wheel of Heaven names its twelve world ages, of 2,160 years each, after the signs{% </claim> %}; they are equal parts of a circle and do not follow the borders of the constellations.
+The site's timeline adds a conjecture: that the {% <wiki slug="elohim"> %}Elohim{% </wiki> %} divided the circle into twelve in the Age of Libra (15,330–13,170 BCE), and that figures such as the ram, the bull and the lion came down from them to the Babylonians.
+On this view the tablets record the last stage of a long transmission.
+No trace of the twelvefold circle is known from the millennia between.
