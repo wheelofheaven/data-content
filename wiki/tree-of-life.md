@@ -1,750 +1,337 @@
 +++
 title = "Tree of Life"
 slug = "tree-of-life"
-description = "What is the Tree of Life? The Genesis 2:9 tree of Eden, read in the Raëlian canon as the Elohim's life-extension biotechnology behind the patriarchal lifespans."
+description = "The tree of life stands in the garden of Eden in Genesis and gives endless life. Its texts, ancient parallels, Jewish and Christian reception, and debates."
 template = "wiki-page.html"
 toc = true
 
 [extra]
-summary = "The Tree of Life (Hebrew: עֵץ הַחַיִּים, ʿēṣ ha-ḥayyîm) is the figure introduced at Genesis 2:9 as one of the two named trees in the garden of Eden, alongside the Tree of the Knowledge of Good and Evil. The Tree of Life appears in the Genesis narrative as the source of extended life that, after the Eden disclosure, was barred from human access by the cherubim and the flaming sword. On the reading developed in the Raëlian source material and adopted by the Wheel of Heaven corpus, the Tree of Life is read as a specific historical biotechnology: the cellular-extension technique that the Elohim civilization developed to extend natural lifespan, granted on a limited basis to specific Eden-lineage patriarchal leaders during the antediluvian period (producing the recorded lifespans of 930 years for Adam, 969 for Methuselah, 950 for Noah) and operating in its mature form on the home world as the cloning-and-memory-transfer technology that produces the practical immortality of the Council of the Eternals."
-tldr = "In the Wheel of Heaven framework, the Genesis Tree of Life is the Elohim's longevity biotechnology — granted briefly to the antediluvian patriarchs and operating today as the Eternals' cloning-and-memory-transfer immortality."
-keywords = ["Tree of Life", "ʿēṣ ha-ḥayyîm", "Genesis 2:9", "Eden", "longevity biotechnology", "patriarchal lifespans", "Council of the Eternals", "Kabbalah"]
-same_as = ["https://www.wikidata.org/wiki/Q4746911", "https://en.wikipedia.org/wiki/Tree_of_life_%28biblical%29"]
 category = "Cosmology & Framework"
-editorial_pass = "2026-08"
-claim_type = "framework"
-core_claim_ids = ["woh-claim-0018"]
-core_versions = { woh-claim-0018 = "0.1.0" }
 entry_type = "concept"
-alternative_names = ["the Tree of Life", "ʿēṣ ha-ḥayyîm", "עֵץ הַחַיִּים", "the Tree of Eternal Life", "the Tree of Immortality", "the longevity technology", "the cellular-transfer technology"]
+claim_type = "direct"
+core_claim_ids = ["woh-claim-0018", "woh-claim-0029"]
+core_versions = { woh-claim-0018 = "0.1.0", woh-claim-0029 = "0.1.0" }
+editorial_pass = "2026-12"
 timeline = ["leo", "cancer", "gemini", "taurus", "aries", "pisces", "aquarius"]
+summary = "The tree of life is one of two named trees in the garden of Eden in Genesis 2 and 3. Whoever eats from it lives forever, and the first humans are sent away so that they cannot reach it. Proverbs uses the phrase as an image of wisdom, Revelation promises the tree to the faithful, and Kabbalah gives the name to one of the ten powers of God, which are themselves drawn as a tree."
+alternative_names = ["Etz ha-ḥayyim (Hebrew)", "Xylon tēs zōēs (Greek)", "Lignum vitae (Latin)"]
+same_as = ["https://www.wikidata.org/wiki/Q4746911", "https://en.wikipedia.org/wiki/Tree_of_life_%28biblical%29"]
+keywords = ["Tree of Life", "etz ha-chayim", "Genesis 2:9", "Genesis 3:22", "Garden of Eden", "Assyrian sacred tree", "sefirot", "Revelation 22"]
 see_also = [
-    { title = "Tree of Knowledge", path = "wiki/tree-of-the-knowledge-of-good-and-evil", description = "The parallel Eden tree — the restricted scientific-knowledge archive, distinct from the longevity biotechnology." },
-    { title = "Antediluvian", path = "wiki/antediluvian", description = "The period whose patriarchal lifespans (Adam 930, Methuselah 969) the framework reads as the Tree of Life's operational record." },
-    { title = "Council of the Eternals", path = "wiki/council-of-the-eternals", description = "The Eternal community sustained by the mature cloning-and-memory-transfer form of the technology." },
-    { title = "Eden", path = "wiki/eden", description = "The installation where the Tree of Life was restricted infrastructure." },
-    { title = "Lucifer", path = "wiki/lucifer", description = "The exiled faction that negotiated the post-Eden longevity grants for the patriarchal leadership." },
-    { title = "Apocalypse", path = "wiki/apocalypse", description = "The Aquarian-age context for the projected restoration of the longevity technology to humanity." },
+    { title = "Tree of the Knowledge of Good and Evil", path = "/wiki/tree-of-the-knowledge-of-good-and-evil/", description = "The other named tree of the garden, and the forbidden one." },
+    { title = "Eden", path = "/wiki/eden/", description = "The garden in which both trees stand." },
+    { title = "Adam and Eve", path = "/wiki/adam-and-eve/", description = "The couple who are kept from it." },
+    { title = "Antediluvian", path = "/wiki/antediluvian/", description = "The age before the Flood and its very long lives." },
+    { title = "Epic of Gilgamesh", path = "/wiki/epic-of-gilgamesh/", description = "The poem in which a serpent steals the plant of youth." },
+    { title = "Kabbalah", path = "/wiki/kabbalah/", description = "The Jewish tradition that pictures the powers of God as a tree." },
+    { title = "Menorah", path = "/wiki/menorah/", description = "The lampstand with branches and almond blossoms." },
+    { title = "Age of Cancer", path = "/timeline/age-of-cancer/", description = "The timeline chapter on the expulsion and the long lives of the patriarchs." },
 ]
-
-footnotes = [
-    { content = "The corpus reads the Genesis Tree of Life not as a botanical tree or a theological symbol but as a specific cellular-extension biotechnology with multiple operational phases. This is the framework's foundational reframing: the mainstream-scholarly observation that the Genesis material reflects the broader ancient Near Eastern sacred-tree tradition is accepted, but the underlying ontology is reframed — all such material is read as preserving fragmentary memory of an actual technology the Elohim civilization developed and transmitted in limited grants. The source material specifies the result (the patriarchal lifespans, the Eloha 700–1,200-year longevity, the Eternal cloning-and-memory-transfer) without detailing the mechanism; the corpus does not extrapolate a specific biology beyond what the source states." },
-    { content = "The dates the corpus assigns to the Tree of Life's operational phases — the original Eden installation c. 11,375 BCE, the post-Eden patriarchal grant c. 8,850–6,690 BCE, the post-Flood restriction from c. 6,690 BCE — are framework-internal, derived from the precessional-age chronology. The precessional ages are real astronomical phenomena; the specific boundary years are framework conventions. See the Antediluvian entry for the chronology's derivation." },
-    { content = "The patriarchal lifespans of Genesis 5 (Adam 930, Seth 912, Methuselah 969, Noah 950) are read literally on the corpus's account as the consequence of the limited, non-hereditary longevity grant the exiled Lucifer faction negotiated with the Council. The source material is explicit that the grant did not pass to the patriarchs' children — \"the secret of life was lost\" — which the framework reads as the operational reason lifespans contract sharply across the post-Flood genealogy of Genesis 11. Mainstream readings of the lifespans as numerological or symbolic are noted and not adopted." },
-    { content = "The Raëlian source material's striking endorsement of the Kabbalah as \"the closest book to the truth\" of any religious tradition frames the corpus's critical-respectful relationship to the Kabbalistic Tree of Life. The corpus respects the Kabbalistic recognition of a structured plurality of related beings/principles (against simple monotheistic singleness) and the Lurianic vocabulary of cosmic catastrophe and repair (*tikkun*) as preserving fragmentary memory of real cosmic-political conflict — while NOT adopting the Sephirot emanationist apparatus as the operational form of the framework's Tree of Life. The Kabbalistic Tree is a cosmological diagram; the framework's Tree of Life is a biotechnology. They share the *ʿēṣ ḥayyim* terminology, and the framework takes each to have a real referent, but they differ in content." },
-    { content = "The corpus reads the contemporary longevity-research trajectory (the Yamanaka factors and partial cellular reprogramming, the hallmarks-of-aging framework, telomere and senolytic research, cloning and CRISPR) as developing in directions consistent with the framework's Tree of Life claims — without claiming it vindicates the framework. Current research has not produced practical immortality, and the cellular-transfer-plus-memory-transfer technology remains beyond contemporary capability. What the trajectory demonstrates is that radical lifespan extension is not biologically impossible: a civilization with several thousand years of sustained research could plausibly have developed the technologies the framework attributes to the Elohim." },
-    { content = "The corpus reads the global recurrence of sacred-tree imagery (Yggdrasil, the Egyptian sycamore and *ished* tree, the Mesopotamian *kishkanu* and *huluppu*, the Hindu *Ashvattha* and *Kalpavriksha*, the Chinese *Fusang* and *Jianmu*, the Mesoamerican *Wakah-Chan*) as evidence of a genuine underlying reality preserved in fragmentary form. The corpus does not reject cultural diffusion as a partial explanation — diffusion certainly occurred — but reads the breadth and the specific structural parallels (the cosmic-axis function, the longevity associations, the divine-attendant figures) as more than independent religious development and diffusion can account for. It does not claim every sacred-tree figure is a direct memory of the biotechnology; many are independently developed cultural constructions." },
+references = [
+    { id = "genesis", locator = "Genesis 2:9, 16–17; 3:3, 22–24", note = "Quoted from the Wheel of Heaven translation of the Hebrew." },
+    { id = "skinner-genesis-icc", locator = "pp. liv, 52–53, 58–59, 88–90, 94–95", note = "Read directly. The classic English commentary of 1910; it holds that two versions of the story were joined." },
+    { title = "Proverbs 3:18; 11:30; 13:12; 15:4; Isaiah 65:22; Ezekiel 47:12; Exodus 25:31–36; Revelation 2:7; 22:1–2, 14, 19", author = "American Standard Version", date = "1901", url = "/library/proverbs/", note = "Read directly. Public-domain translation." },
+    { title = "Dialogue with Trypho, chapters 81 and 86", author = "Justin Martyr", date = "about 160 CE", url = "https://www.newadvent.org/fathers/01286.htm", note = "Read directly, in the Ante-Nicene Fathers translation. Chapter 81 quotes Isaiah 65:22 in Greek form." },
+    { id = "1-enoch-the-book-of-the-watchers-book-of-parables-astronomical-book", locator = "1 Enoch 24:4–25:6; 32:3–6", note = "Wheel of Heaven translation of the Greek Codex Panopolitanus." },
+    { id = "charles-apocrypha-pseudepigrapha", locator = "vol. 2: Testament of Levi 18:10–11; 4 Ezra 8:52; Psalms of Solomon 14; Apocalypse of Moses 28", note = "Read directly. R. H. Charles's collection of 1913." },
+    { title = "Epic of Gilgamesh, Tablet XI 281–307", url = "/library/gilgamesh-woh/", note = "Wheel of Heaven translation of the tablets from Nineveh. Damaged lines are marked." },
+    { title = "Of Wings and Wheels: A Synthetic Study of the Biblical Cherubim (BZAW 385)", author = "Alice Wood", date = "2008", locator = "p. 57, note 86", url = "https://scripturalmormonism.blogspot.com/2024/01/alice-wood-on-tree-of-life-in-ancient.html", note = "This note only, read in a full online quotation. It also quotes Sjöberg 1984 and reports Stordalen 2000 and Widengren 1951." },
+    { title = "Assyrian Prophecies, the Assyrian Tree, and the Mesopotamian Origins of Jewish Monotheism, Greek Philosophy, Christian Theology, Gnosticism, and Much More, Journal of the American Oriental Society 120", author = "Jerrold S. Cooper", date = "2000", locator = "pp. 430–444", url = "https://drmsh.com/wp-content/uploads/2015/07/Cooper-Review-of-Parpola-Assyrian-Prophecies.pdf", note = "Read directly. A critical review article." },
+    { id = "parpola-assyrian-tree-of-life", locator = "pp. 161–208", note = "The case for a link with the sefirot. Cited through Cooper, a critic." },
+    { id = "giovino-assyrian-sacred-tree", note = "A history of interpretations. Known from the published abstract of the dissertation behind it." },
+    { id = "the-early-history-of-god", locator = "chapter 3, section 5", note = "Read directly, in the second edition of 2002." },
+    { title = "Asherah, the Tree of Life and the Menorah", author = "Asphodel P. Long", url = "http://www.s608487333.websitehome.co.uk/Asherah.pdf", note = "Read directly. A lecture that quotes at length from Carol L. Meyers, The Tabernacle Menorah (1976)." },
+    { title = "Menorah, in Encyclopedia of the Bible and Its Reception, vol. 18", author = "Mark Wilson, Steven D. Fraade and others", date = "2020", locator = "cols. 645–660", url = "https://campuspress.yale.edu/stevenfraade/files/2020/10/Encyclopedia-of-the-Bible-and-Its-Reception-Online-Menorah.pdf", note = "Read directly." },
+    { title = "Five Ancient Near Eastern Myths behind the Bible's Three Creation Accounts, TheTorah.com", author = "Shawna Dolansky", url = "https://www.thetorah.com/article/five-ancient-near-eastern-myths-behind-the-bibles-three-creation-accounts", note = "Read directly." },
+    { title = "Genesis Rabbah 12:6; 15:6, in Midrash Rabbah", author = "H. Freedman (trans.)", date = "1939", note = "Read directly. Compiled in the early fifth century CE." },
+    { title = "Allegorical Interpretation I, 56–62", author = "Philo of Alexandria", date = "first century CE", note = "Read directly, in C. D. Yonge's translation." },
+    { title = "A Stick of Wood, a Tree of Life, MAVCOR Journal", author = "Jonathan Boyarin", url = "https://mavcor.yale.edu/node/3397", note = "Read directly. On the rollers of a Torah scroll." },
+    { title = "Kabbalah, in Encyclopaedia Judaica, 2nd edition", author = "Gershom Scholem", date = "2007", url = "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/kabbalah", note = "Read directly." },
+    { title = "Spheres, Sefirot, and the Imaginal Astronomical Discourse of Classical Kabbalah, Harvard Theological Review 113", author = "J. H. Chajes", date = "2020", locator = "pp. 230–262", url = "https://doi.org/10.1017/S0017816020000061", note = "Read in the open-access version." },
+    { title = "Against Heresies 3.23.6", author = "Irenaeus of Lyon", date = "about 180 CE", url = "https://www.newadvent.org/fathers/0103323.htm", note = "Read directly, in the Ante-Nicene Fathers translation." },
+    { id = "city-of-god", locator = "13.20–21", note = "Read directly, in Marcus Dods's translation." },
+    { title = "Pacino di Bonaguida's Tree of Life: Interpreting the Bible in Paint in Early Fourteenth-Century Italy, Biblical Reception", author = "Philip F. Esler", date = "2015", locator = "pp. 1–29", url = "https://eprints.glos.ac.uk/2857/", note = "Read in the author's accepted version." },
+    { title = "The Book of Mormon, 1 Nephi 11:25", date = "1830", url = "/library/1-nephi/", note = "Read directly. Paragraph 3:18 in the library, which follows the chapters of the first edition." },
+    { title = "Qur'an 20:120–123", url = "/library/quran/", note = "Arabic text; plain rendering." },
+    { title = "Development of Religion and Thought in Ancient Egypt", author = "James Henry Breasted", date = "1912", locator = "pp. 133–134", note = "Read directly. Translates Pyramid Texts §§ 1209–1216." },
+    { title = "Bundahishn, chapters 9, 18, 24 and 27", author = "E. W. West (trans.)", date = "1880", url = "https://avesta.org/mp/bundahis.pdf", note = "Read directly, with Mary Boyce's note on the dating." },
+    { title = "Katha Upanishad 6.1, in The Upanishads", author = "Swami Paramananda (trans.)", date = "1919", url = "https://www.gutenberg.org/ebooks/3283", note = "Read directly." },
+    { title = "Shanhaijing (Classic of Mountains and Seas), Hainei xi jing", url = "https://zh.wikisource.org/wiki/%E5%B1%B1%E6%B5%B7%E7%B6%93/%E6%B5%B7%E5%85%A7%E8%A5%BF%E7%B6%93", note = "Chinese text; plain rendering." },
+    { title = "The Poetic Edda: Voluspo 19 and 47; Grimnismol 31–35", author = "Henry Adams Bellows (trans.)", date = "1923", url = "https://www.gutenberg.org/ebooks/73533", note = "Read directly." },
+    { title = "From Mud to the Sun: The World Tree of the Maya, JSTOR Daily", author = "Matthew Wills", date = "2022", url = "https://daily.jstor.org/from-mud-to-the-sun-the-world-tree-of-the-maya", note = "Read directly. Reports J. Andrew McDonald's study in Ancient Mesoamerica (2016)." },
+    { id = "on-the-origin-of-species", locator = "end of chapter 4", note = "Read directly." },
+    { title = "The Eden Narrative: A Literary and Religio-Historical Study of Genesis 2–3", author = "Tryggve N. D. Mettinger", date = "2007", url = "https://www.eisenbrauns.org/books/titles/978-1-57506-141-2.html", note = "Known from the publisher's description." },
+    { title = "Untangled Branches: The Edenic Tree(s) and the Multivocal WAW, Journal of Theological Studies 71", author = "Mark Makowiecki", date = "2020", url = "https://doi.org/10.1093/jts/flaa093", note = "Known from its published abstract." },
+    { title = "The Secret of the Garden of Eden: Knowledge or Immortality, TheTorah.com", author = "Joseph Ryan Kelly", date = "2022", url = "https://www.thetorah.com/article/the-secret-of-the-garden-of-eden-knowledge-or-immortality", note = "Read directly." },
+    { title = "Knowing Good and Evil (PhD thesis, University of St Andrews)", author = "Jonathan H. Walton", date = "2023", url = "https://doi.org/10.17630/sta/491", note = "Read in part. Quotes James Barr, The Garden of Eden and the Hope of Immortality (1992), p. 21." },
+    { title = "'For in the Day that You Eat of It, You Shall Surely Die': The Early Reception History of the Death Warning in Genesis 2:17 (PhD thesis, University of Edinburgh)", author = "Chris W. Lee", date = "2018", locator = "pp. 25, 36, 82–83", url = "https://era.ed.ac.uk/bitstreams/aa930c7d-2915-44f9-89f2-7ac2a1b41a9a/download", note = "Read in part. Reports the argument between H. Th. Obbink, Umberto Cassuto and James Barr." },
+    { id = "the-book-which-tells-the-truth", locator = "2:28–53; 3:186; 4:75; 7:13; 7:30", note = "Yahweh's dictated words." },
+    { title = "Implausibility of radical life extension in humans in the twenty-first century, Nature Aging 4", author = "S. Jay Olshansky and others", date = "2024", locator = "pp. 1635–1642", url = "https://doi.org/10.1038/s43587-024-00702-3", note = "Known from its published abstract." },
 ]
-
-[[extra.references]]
-id = "the-book-which-tells-the-truth"
-locator = "Chapter 2"
-note = "Foundational Raelian source — the post-Eden patriarchal grant, the non-hereditary character of longevity, and the Eloha 'small surgical adjustment'."
-
-[[extra.references]]
-id = "extraterrestrials-took-me-to-their-planet"
-note = "Vorilhon's second work (1975) — the cellular-transfer technology, Yahweh's 25,000 years across 25 bodies, and the Eternal community."
-
-[[extra.references]]
-id = "those-gods-who-made-heaven-and-earth"
-note = "Sendy's reading of the Genesis Tree of Life as actual longevity biotechnology and the patriarchal lifespans as accurate records — the principal scholarly antecedent."
-
-[[extra.references]]
-id = "the-naked-bible"
-note = "Biglino's strict-translational reading of *ʿēṣ ha-ḥayyîm* as referring to specific biotechnology rather than theological symbol."
-
-[[extra.references]]
-id = "wallis-eden-conspiracy"
-note = "Wallis's structural reading of the Eden installation's infrastructure including the Tree of Life as a key component."
-
-[[extra.references]]
-id = "sarna-genesis-jps"
-note = "Sarna's JPS commentary — standard treatment of the Hebrew of the Eden narrative and the patriarchal genealogies."
-
-[[extra.references]]
-id = "westermann-genesis-1-11"
-note = "Westermann's standard form-critical commentary on the Genesis primeval history including the two Eden trees."
-
-[[extra.references]]
-id = "stordalen-echoes-of-eden"
-note = "Stordalen's comprehensive treatment of the Eden garden's symbolism and the Tree of Life's reception across the Hebrew Bible."
-
-[[extra.references]]
-id = "wallace-eden-narrative"
-note = "Wallace's study of the Genesis 2–3 narrative in its ancient Near Eastern sacred-tree context."
-
-[[extra.references]]
-id = "giovino-assyrian-sacred-tree"
-note = "Giovino's comprehensive history of the Neo-Assyrian sacred-tree iconography and its interpretation."
-
-[[extra.references]]
-id = "parpola-assyrian-tree-of-life"
-note = "Parpola's controversial proposal that the Assyrian sacred tree preserves a structured cosmological system with Sephirot parallels."
-
-[[extra.references]]
-id = "bonaventure-lignum-vitae"
-note = "Bonaventure's medieval meditative treatise structuring Christian contemplation around the Tree-of-Life motif."
-
-[[extra.references]]
-id = "sefer-yetzirah"
-note = "The foundational text of Jewish esoteric cosmology establishing the sefirot framework the Kabbalistic Tree of Life develops."
-
-[[extra.references]]
-id = "zohar-pritzker"
-note = "The principal classical Kabbalistic text — the developed Sephirot Tree of Life the corpus engages comparatively."
-
-[[extra.references]]
-id = "major-trends-jewish-mysticism"
-note = "Scholem's foundational study of Kabbalah including the Lurianic Tree of Life and the tzimtzum / shevirah / tikkun cosmology."
-
-[[extra.references]]
-id = "idel-kabbalah-new-perspectives"
-note = "Idel's modern scholarly reassessment of Kabbalah after Scholem."
-
-[[extra.references]]
-id = "matt-essential-kabbalah"
-note = "Matt's accessible anthology of Kabbalistic texts including the Tree of Life sefirot diagram."
-
-[[extra.references]]
-id = "city-of-god"
-note = "Augustine's framing of the Edenic Tree of Life prohibition within the original-sin and human-mortality framework."
-
-[[extra.references]]
-id = "sinclair-lifespan"
-note = "Sinclair and LaPlante's synthesis of the contemporary cellular-reprogramming longevity trajectory."
-
-[[extra.references]]
-id = "takahashi-yamanaka-2006"
-note = "The landmark induced-pluripotent-stem-cell paper underlying the contemporary cellular-reprogramming research."
-
-[[extra.references]]
-id = "hallmarks-of-aging"
-note = "López-Otín et al.'s foundational synthesis of the molecular and cellular contributors to aging."
-
-[[extra.references]]
-id = "ending-aging-de-grey"
-note = "De Grey and Rae's SENS engineering framework for comprehensive rejuvenation."
-
-[[extra.references]]
-id = "atra-hasis-lambert-millard"
-note = "Lambert and Millard's edition of the Mesopotamian flood-and-creation tradition with related sacred-tree material."
-
-[[extra.references]]
-id = "black-green-mesopotamia"
-note = "Black and Green's reference on Mesopotamian iconography including the *kishkanu* and sacred-tree figures."
-
-[[extra.references]]
-id = "poetic-edda"
-note = "The Old Norse poems describing Yggdrasil, the cosmic tree the corpus reads comparatively."
-
-[[extra.references]]
-id = "prose-edda"
-note = "Snorri Sturluson's systematic account of Norse mythology including the Yggdrasil material."
-
-[[extra.references]]
-id = "lindow-norse-mythology"
-note = "Lindow's reference on the Yggdrasil cosmic-tree tradition."
-
-[[extra.references]]
-id = "bhagavad-gita"
-note = "The Hindu cosmic Ashvattha tree (chapter 15) read comparatively against the Tree of Life."
-
-[[extra.references]]
-id = "doniger-hindu-myths"
-note = "Doniger's anthology including the Hindu sacred-tree material."
-
-[[extra.references]]
-id = "shan-hai-jing"
-note = "The ancient Chinese cosmography describing the Fusang sun-tree and related sacred-tree material."
-
-[[extra.references]]
-id = "birrell-chinese-mythology"
-note = "Birrell's study including the Fusang and Jianmu world-tree traditions."
-
-[[extra.references]]
-id = "schele-freidel-forest-of-kings"
-note = "Schele and Freidel's study of Maya cosmology including the Wakah-Chan world-tree."
-
-[[extra.references]]
-id = "tedlock-popol-vuh"
-note = "The Maya Popol Vuh with its world-tree and ceiba cosmology."
-
-[[extra.references]]
-id = "book-of-enoch"
-note = "1 Enoch's sacred-tree material including references to the Tree of Life."
 
 [extra.infobox]
 rows = [
-    ["hebrew_name", "עֵץ הַחַיִּים (ʿēṣ ha-ḥayyîm)"],
-    ["greek_name", "τὸ ξύλον τῆς ζωῆς (to xylon tēs zōēs, in the Septuagint and New Testament)"],
-    ["latin_name", "lignum vitae"],
-    ["arabic_name", "شجرة الخلد (shajarat al-khuld, 'tree of immortality', in the Qur'anic tradition)"],
-    ["type", "Biotechnology for cellular extension and life-span prolongation; in mature form, cloning-and-memory-transfer technology producing practical immortality"],
-    ["biblical_appearance", "Genesis 2:9 (the Tree of Life in the garden); Genesis 3:22–24 (the access prohibition after the disclosure); Proverbs 3:18, 11:30, 13:12, 15:4 (figurative wisdom-tradition uses); Ezekiel 47:12 (the trees by the river of life); Revelation 2:7, 22:2, 22:14, 22:19 (the Tree of Life in the New Jerusalem)"],
-    ["operational_phases", "1) Original Eden installation feature (restricted to alliance personnel); 2) Post-Eden patriarchal grant phase (limited longevity for specific leaders, c. 8,850–6,690 BCE); 3) Post-Flood restricted phase (progressively reduced human access); 4) Basic Eloha longevity phase (700–1,200 years per body, standard for Elohim civilization); 5) Eternal cloning-and-memory-transfer phase (practical immortality, the Council of the Eternals)"],
-    ["recipients_in_framework", "Eden-lineage patriarchal leaders via the post-Eden longevity grant (Adam, Seth, Enos, Kenan, Mahalalel, Jared, Methuselah, Lamech, Noah, and others); the broader Elohim civilization (~7 billion individuals with natural extended lifespan); the Eternals on the Planet of the Eternals (~700 Council members plus ~8,400 resurrected humans, including pre-Flood figures extracted before natural death such as Enoch)"],
-    ["distinguished_from", "The Tree of Knowledge of Good and Evil (the parallel Eden tree); the resurrection technology specifically (cellular-transfer plus memory-transfer for previously deceased individuals); the basic Eloha longevity treatment (the simpler 'small surgical adjustment')"],
-    ["current_status", "Operational on the Elohim home world and on the Planet of the Eternals; Earth-side longevity grants withdrawn after the post-Flood Council restrictions; projected extension to humanity following the Aquarian-age open return"],
-    ["principal_text", "Genesis 2:9; Genesis 3:22–24; the patriarchal genealogies of Genesis 5; Revelation 22:2"],
-    ["principal_framework_source", "*The Book Which Tells the Truth* (Vorilhon/Raël, 1974), chapter 2; *Extra-Terrestrials Took Me to Their Planet* (1975)"],
+    ["type", "Tree whose fruit gives endless life"],
+    ["hebrew", "עֵץ הַחַיִּים, *ʿeṣ ha-ḥayyim*"],
+    ["main_passages", "Genesis 2:9; 3:22–24; Proverbs 3:18; 11:30; 13:12; 15:4; Revelation 2:7; 22:2, 14, 19"],
+    ["place", "The garden of Eden; in later texts paradise and the New Jerusalem"],
+    ["guarded_by", "Cherubim and a flaming, turning sword (Genesis 3:24)"],
+    ["often_compared", "The plant of youth in Gilgamesh XI; the Assyrian sacred tree; the menorah"],
+    ["later_meanings", "Wisdom; the Torah; the cross; the sefirot"],
 ]
 +++
 
-The **Tree of Life** (Hebrew: <span class="hebrew">עֵץ הַחַיִּים</span>, *ʿēṣ ha-ḥayyîm*; Greek: *to xylon tēs zōēs*; Latin: *lignum vitae*) is the figure introduced at Genesis 2:9 as one of two named trees in the garden of Eden, alongside the Tree of the Knowledge of Good and Evil. The Tree of Life appears in the Hebrew Bible's Genesis narrative as the source of extended life that, after the Eden disclosure event, was barred from human access by the cherubim stationed at the entrance to the garden along with the *lahaṭ ha-ḥereb ha-mithappeḵet* — the "flaming sword that turns every way" (Genesis 3:24). The Tree subsequently appears across the Hebrew Bible's wisdom literature in figurative-symbolic uses (Proverbs 3:18, 11:30, 13:12, 15:4), in Ezekiel's vision of the river of life (Ezekiel 47:12), and ultimately in the New Testament's Revelation as the Tree of Life in the New Jerusalem (Revelation 2:7, 22:2, 22:14). The figure has been the subject of substantial theological, mystical, and cultural elaboration across two and a half millennia, with the Christian tradition typically treating the Tree of Life as a theological symbol of eternal life and the Kabbalistic tradition developing the Tree of Life as the principal cosmological diagram of the ten emanated divine attributes (the Sephirot).
+The **tree of life** is one of two named trees in the garden of {% <wiki slug="eden"> %}Eden{% </wiki> %}, in the second and third chapters of {% <wiki slug="genesis"> %}Genesis{% </wiki> %}.
+Whoever eats from it lives forever.
+After the first humans have eaten from the other tree, the {% <wiki slug="tree-of-the-knowledge-of-good-and-evil"> %}tree of the knowledge of good and evil{% </wiki> %}, God sends them away so that they cannot reach this one, and has the way to it guarded.
 
-On the reading developed in the Raëlian source material and adopted by the Wheel of Heaven corpus, the Tree of Life is read as a specific historical biotechnology rather than as a theological symbol or as a literal botanical tree.{{ <footnote id="1" /> }} The Tree of Life is the **cellular-extension technique** that the Elohim civilization developed to extend natural lifespan — a technology with multiple operational phases across the framework's broader history. In its original Eden installation phase, the Tree was restricted Eden-installation infrastructure, accessible to alliance personnel but not to the synthesized humans (the Genesis 3:22 prohibition reflecting the home-world Council's specific policy of withholding longevity from the Earth creation). In its post-Eden patriarchal phase, the exiled Lucifer faction negotiated with the Council to grant the longevity treatment to specific Eden-lineage leaders, producing the recorded biblical lifespans (Adam at 930 years, Methuselah at 969, Noah at 950, and the broader patriarchal genealogy of Genesis 5). In its mature contemporary form on the home world, the Tree of Life operates as the cloning-and-memory-transfer technology that produces the practical immortality of the Council of the Eternals — with Yahweh as the first successful beneficiary across 25 successive bodies and 25,000 years of continuous personal existence.
+The Book of Proverbs uses the phrase as an image of wisdom and other good things.
+Jewish writings of the last centuries BCE and the first century CE moved the tree into the world to come, and the Book of Revelation closes the Christian Bible with it.
+Judaism came to see it in the Torah, Kabbalah among the ten powers of God, and Christianity in the cross.
 
-The reading is contested. Within Christian theological tradition, the Tree of Life is read variously as a theological symbol of eternal life, as a typological prefiguration of Christ's redemptive work, or as a literal feature of an actual but inaccessible Edenic original creation. Within Kabbalistic Jewish tradition, the Tree of Life has been developed across the medieval and early-modern periods as the principal cosmological diagram of the ten emanated divine attributes, with substantial theosophical-mystical elaboration. Within mainstream historical-critical biblical scholarship, the Genesis Tree of Life is read as a literary-mythological motif drawing on the broader ancient Near Eastern sacred-tree tradition, with Mesopotamian, Egyptian, and Canaanite parallels providing the textual-historical context. Within mainstream biology, no biological tree producing human longevity has been identified, with the Genesis material treated as religious narrative rather than as referring to actual biotechnology. Within the contemporary longevity-research trajectory (Yamanaka factors, partial cellular reprogramming, telomere research, senolytic interventions), substantial progress has been made toward technologies that, while distinct from the framework's specific reading, demonstrate that lifespan extension at biological scales beyond conventional human limits is plausibly achievable. The corpus's reading is structurally distinctive: it accepts the mainstream-scholarly observation that the Genesis Tree of Life material reflects the broader ancient Near Eastern sacred-tree tradition, but reframes the underlying ontology by reading all such material as preserving fragmentary memory of an actual biotechnology developed by the Elohim civilization and transmitted in limited grants to specific human partners across the framework's broader history.
+Plants that give life or youth appear in other ancient literatures, above all in the Mesopotamian Epic of Gilgamesh.
+Whether the ancient Near East knew a “tree of life” in the biblical sense is disputed.
+So is the place of the tree in Genesis, where it is named once at the beginning and then not again until the end.
 
-## Etymology and naming
+## Name
 
-### Hebrew *ʿēṣ ha-ḥayyîm*
+The Hebrew of Genesis is *ʿeṣ ha-ḥayyim*, “the tree of the life”, with the article.
+Proverbs has *ʿeṣ ḥayyim*, “a tree of life”, without it.{{ <cite id="genesis" text="[1]" title="Genesis 2:9; 3:22, 24" /> }}{{ <cite id="3" text="[3]" title="Proverbs 3:18; 11:30; 13:12; 15:4" /> }}
+Greek has *xylon tēs zōēs* and Latin *lignum vitae*.{{ <cite id="23" text="[23]" title="Esler, on Revelation 22:2" /> }}
+The Greek word *xylon* means wood as well as tree, and the New Testament also uses it for the cross ({% <libref book="acts" chapter={5} verse={30}> %}Acts 5:30{% </libref> %}).
 
-The Hebrew *ʿēṣ ha-ḥayyîm* (<span class="hebrew">עֵץ הַחַיִּים</span>) is the specific Hebrew Bible designation for the Tree of Life. The construction combines:
+The Greek Bible has the phrase in one place where the Hebrew does not.
+Isaiah 65:22 promises that “as the days of a tree shall be the days of my people”; the Greek form, quoted by Justin Martyr in the second century CE, reads “according to the days of the tree of life”.{{ <cite id="3" text="[3]" title="Isaiah 65:22" /> }}{{ <cite id="4" text="[4]" title="Justin, Dialogue 81" /> }}
 
-- **ʿēṣ** (<span class="hebrew">עֵץ</span>) — the standard Hebrew term for "tree," used across the Hebrew Bible for both literal trees and various figurative-metaphorical uses. The term derives from a Proto-Semitic root with parallel cognates across the Semitic family.
-- **ha-** (<span class="hebrew">הַ</span>) — the definite article, marking "the" specific tree
-- **ḥayyîm** (<span class="hebrew">חַיִּים</span>) — "life" or "lives," a plural form (the so-called *intensive plural* in Hebrew grammar) that conveys the abundance or fullness of life rather than ordinary plural multiplicity. The form derives from the root *ḥ-y-h* meaning "to live."
+## In the Hebrew Bible
 
-The full construction *ʿēṣ ha-ḥayyîm* preserves the literal sense of "the tree of (the abundance of) life" — a specific tree associated with the giving or extending of life. The intensive plural *ḥayyîm* shapes the sense of the whole construction: "the tree of life-in-its-fullness," with the connotation of abundant, extended life rather than ordinary mortal existence.
+### Genesis
 
-The Hebrew Bible uses the construction *ʿēṣ ha-ḥayyîm* exclusively for the Eden tree (Genesis 2:9, 3:22, 3:24) and for the figurative-wisdom uses (Proverbs 3:18, 11:30, 13:12, 15:4). The figurative uses in Proverbs apply the construction to wisdom, righteousness, fulfilled desire, and gentle speech — preserving the underlying sense that the *ʿēṣ ha-ḥayyîm* is the source of substantial, life-extending benefit.
+The tree is introduced when the garden is planted:
 
-### Other Hebrew Bible designations
+> “YHWH-Elohim caused every tree desirable to the sight and good for food to sprout from the ground — and within the garden, the tree of life and the tree of knowing good and bad.”
+> ({% <libref book="genesis-woh" chapter={2} verse={9}> %}Genesis 2:9{% </libref> %})
 
-Several related Hebrew terms appear in connection with the Tree of Life material:
+God then allows the human to eat from every tree but one, the tree of knowing good and bad ({% <libref book="genesis-woh" chapter={2} verse={16}> %}2:16–17{% </libref> %}).
+Nothing is said about the tree of life, neither a ban nor an explanation.
+The {% <wiki slug="serpent"> %}serpent{% </wiki> %} and the woman do not mention it.
+It returns only when the couple have eaten from the forbidden tree:
 
-- **ʿaṣē ḥayyîm** (<span class="hebrew">עֲצֵי חַיִּים</span>, "trees of life," plural) appears at Ezekiel 47:7, 12 in the visionary description of the trees lining the river flowing from the temple, with the trees yielding fruit monthly and producing leaves "for healing" (*li-trupâ*).
-- **ʿēṣ peri** (<span class="hebrew">עֵץ פְּרִי</span>, "fruit tree") and parallel constructions appear across the Hebrew Bible without specific Tree-of-Life associations.
+> “Behold, the human has become like one of us, knowing good and bad. And now, lest he reach out his hand and take also from the tree of life, and eat, and live forever—”
+> ({% <libref book="genesis-woh" chapter={3} verse={22}> %}Genesis 3:22{% </libref> %})
 
-### Greek and Latin designations
+The sentence breaks off, and an act follows.
+The human is sent out, and God “placed at the east of the garden of Eden the cherubim and the flaming blade that turns itself, to guard the way to the tree of life” ({% <libref book="genesis-woh" chapter={3} verse={24}> %}3:24{% </libref> %}).
+Cherubim are winged guardians of holy places.{{ <cite id="skinner-genesis-icc" text="[2]" title="Skinner, pp. 89–90" /> }}
 
-The Greek Septuagint translates *ʿēṣ ha-ḥayyîm* as **to xylon tēs zōēs** (τὸ ξύλον τῆς ζωῆς), with *xylon* meaning "wood" or "tree" and *zōē* meaning "life." The Greek term *zōē* carries specific philosophical-theological connotations — distinguished from *bios* (the biological-temporal aspect of life) as referring to life in its substantial, qualitative, or eternal aspect. The Greek New Testament uses *to xylon tēs zōēs* in Revelation 2:7, 22:2, 22:14, and 22:19, with the construction preserving the specific theological connotations the Greek philosophical tradition had developed around *zōē*.
+These verses contain almost everything Genesis says about the tree.
+It stands inside the garden, its fruit gives life without end, and that life belongs to the divine side, to “one of us”.
+John Skinner, the author of a standard English commentary (1910), noted that the words “reach out his hand” suggest that a single taste would have been enough.{{ <cite id="skinner-genesis-icc" text="[2]" title="Skinner, p. 88" /> }}
+The text does not name its species, describe it, or say whether anyone had eaten from it.
+Nor does Genesis connect the tree with the long lives of chapter 5, where Adam lives 930 years ({% <libref book="genesis-woh" chapter={5} verse={5}> %}5:5{% </libref> %}), or with the limit of 120 years that God sets before the {% <wiki slug="great-flood"> %}Flood{% </wiki> %} ({% <libref book="genesis-woh" chapter={6} verse={3}> %}6:3{% </libref> %}).
 
-The Latin Vulgate translates the construction as **lignum vitae**, with *lignum* meaning "wood" and *vitae* meaning "of life." The Latin term has provided the basis for the modern scientific-Latin name *Lignum vitae* applied to the Caribbean tree *Guaiacum officinale*, whose dense wood was historically valued for its purported medicinal properties — an association reflecting the broader cultural transmission of Tree-of-Life imagery into pharmacological contexts.
+The story belongs to the parts of Genesis that are not from the Priestly writer.
+Skinner thought them hardly older than the ninth century BCE; their age is disputed today.{{ <cite id="skinner-genesis-icc" text="[2]" title="Skinner, p. liv" /> }}
 
-### Arabic *shajarat al-khuld*
+### Proverbs
 
-The Arabic Qur'anic tradition uses **shajarat al-khuld** (<span class="hebrew">شجرة الخلد</span>, "tree of immortality") at Qur'an 20:120 in the Adamic narrative. The Qur'anic narrative inverts the Hebrew Bible's specific tree-naming: the tree from which Adam and Eve are forbidden to eat is in the Qur'anic context the *shajarat al-khuld* (the tree of immortality), with the Qur'anic theological framework treating the prohibition as God's specific test of Adamic obedience rather than as the Genesis Tree of the Knowledge of Good and Evil distinction.
+Proverbs, a collection that grew over centuries, has the phrase four times, always as a comparison.
+Wisdom “is a tree of life to them that lay hold upon her” ({% <libref book="proverbs" chapter={3} verse={18}> %}3:18{% </libref> %}).
+So are “the fruit of the righteous” ({% <libref book="proverbs" chapter={11} verse={30}> %}11:30{% </libref> %}), a desire fulfilled ({% <libref book="proverbs" chapter={13} verse={12}> %}13:12{% </libref> %}) and a gentle tongue ({% <libref book="proverbs" chapter={15} verse={4}> %}15:4{% </libref> %}).
+Here the tree stands for a good and happy life within ordinary limits.
+There is no garden, no guard and no talk of living forever, and unlike the tree in Genesis this one is there to be grasped.{{ <cite id="3" text="[3]" title="Proverbs 3:18; 11:30; 13:12; 15:4" /> }}
 
-The Qur'anic *shajarat al-khuld* is structurally distinct from the Hebrew *ʿēṣ ha-ḥayyîm*. The framework reads this difference as reflecting different theological-narrative emphases between the Hebrew and Qur'anic traditions rather than as referring to fundamentally different underlying realities — both traditions preserve fragmentary memory of the same underlying biotechnology, with the specific narrative framings reflecting the distinctive theological developments of each tradition.
+### Ezekiel
 
-### Other tradition designations
+The Book of Ezekiel, set in the sixth century BCE, describes a river that will flow from a new temple.
+On both banks grow trees that bear fruit every month, “and the fruit thereof shall be for food, and the leaf thereof for healing” ({% <libref book="ezekiel" chapter={47} verse={12}> %}Ezekiel 47:12{% </libref> %}).
+The phrase “tree of life” does not occur, but the author of Revelation later joined this picture to the tree of Genesis.{{ <cite id="3" text="[3]" title="Ezekiel 47:12; Revelation 22:1–2" /> }}
 
-The Tree of Life appears across various other traditions under additional designations:
+## Jewish writings of the Second Temple period
 
-- **The Akkadian *kishkanu*** (𒄑𒋽) tree at Eridu, the sacred tree of the Mesopotamian Eridu temple, identified in some texts as the cosmic tree connecting heaven and earth
-- **The Norse *Yggdrasil*** ("Odin's horse" or "tree of terror"), the cosmic ash tree connecting the nine worlds in Norse cosmology
-- **The Egyptian *ished* tree**, associated with various divine figures and with the recording of the pharaoh's name and reign
-- **The Sanskrit *Ashvattha*** (अश्वत्थ, the *Pippala* / sacred fig tree), the cosmic tree of the *Bhagavad Gita* with roots in heaven and branches in earth
-- **The Sanskrit *Kalpavriksha*** (कल्पवृक्ष, "wish-fulfilling tree"), the tree of paradise in Hindu and Buddhist tradition
-- **The Chinese *Fusang*** (扶桑) and *Jianmu* (建木), the eastern sun-tree and the central world-tree of Chinese mythology
-- **The Mesoamerican *yaxche*** (Maya) and parallel ceiba-tree traditions, the world tree connecting the cosmic levels
+In the {% <wiki slug="book-of-enoch"> %}First Book of Enoch{% </wiki> %}, in a part usually dated to the third century BCE, the traveler sees a fragrant tree among those that surround a mountain shaped like a throne.
+An angel explains that no one may touch it before the great judgment:
 
-The cross-tradition convergence on substantial sacred-tree imagery is part of the framework's evidence that the underlying referent is a specific historical reality preserved in fragmentary form across multiple cultural-religious traditions.
+> “Its fruit is for the chosen, for life, for food, and it will be transplanted to a holy place beside the house of God, the King of eternity.”
+> ({% <libref book="book-of-enoch-woh" chapter={25} verse={5}> %}1 Enoch 25:5{% </libref> %})
 
-## Conventional understanding
+Those who receive it will “live a longer life on earth, one that your fathers lived” ({% <libref book="book-of-enoch-woh" chapter={25} verse={6}> %}25:6{% </libref> %}).
+That is a long life like that of the {% <wiki slug="antediluvian"> %}first generations{% </wiki> %}, and the text does not call it endless.
+The tree of wisdom, from which Adam and Eve ate, stands elsewhere, in the far east ({% <libref book="book-of-enoch-woh" chapter={32} verse={3}> %}32:3–6{% </libref> %}).{{ <cite id="1-enoch-the-book-of-the-watchers-book-of-parables-astronomical-book" text="[5]" title="1 Enoch 24–25; 32" /> }}
 
-{% <library book="genesis-woh" chapter={2} verse={9}> %}
-YHWH-Elohim caused every tree desirable to the sight and good for food to sprout from the ground — and within the garden, the tree of life and the tree of knowing good and bad.
-{% </library> %}
+Other works use the name itself.
+In the Testament of Levi, a work of disputed date known in a Christian form, a future priest will open paradise, remove the sword, and “give to the saints to eat from the tree of life”.
+In Fourth Ezra, of about 100 CE, the seer is told that paradise is opened and the tree planted for people like him.
+The Psalms of Solomon, of the first century BCE, make it a figure of speech: “the trees of life, are His pious ones”.
+In the Greek Life of Adam and Eve, also called the Apocalypse of Moses and of disputed date, Adam begs for the fruit before he leaves.
+God refuses, and promises it to him at the resurrection.{{ <cite id="charles-apocrypha-pseudepigrapha" text="[6]" title="Testament of Levi 18:10–11; 4 Ezra 8:52; Psalms of Solomon 14; Apocalypse of Moses 28" /> }}
 
-### Mainstream historical-critical biblical scholarship
+## Revelation
 
-Mainstream historical-critical biblical scholarship treats the Genesis Tree of Life material as drawing on the broader ancient Near Eastern sacred-tree tradition. The principal positions:
+Revelation, written in Asia Minor near the end of the first century CE, names the tree in its opening letters and in its last chapter.
+The one who overcomes is promised “to eat of the tree of life, which is in the Paradise of God” ({% <libref book="revelation" chapter={2} verse={7}> %}Revelation 2:7{% </libref> %}).
+In the New Jerusalem a river flows from the throne of God:
 
-**The Mesopotamian background.** The Mesopotamian sacred-tree tradition — preserved across Sumerian, Akkadian, and Assyrian textual and iconographic material — is read as the immediate background for the Hebrew Bible's parallel material. The Akkadian *kishkanu* tree at Eridu, the Sumerian *huluppu* tree of the *Inanna and the Huluppu Tree* narrative, the elaborate sacred-tree iconography of the Neo-Assyrian palace reliefs (with the winged figures attending the stylized tree), and the various other Mesopotamian sacred-tree material provide substantial textual-historical context for the Hebrew tradition's tree imagery.
+> “And on this side of the river and on that was the tree of life, bearing twelve [manner of] fruits, yielding its fruit every month: and the leaves of the tree were for the healing of the nations.”
+> ({% <libref book="revelation" chapter={22} verse={2}> %}Revelation 22:2{% </libref> %})
 
-**The Canaanite-Ugaritic context.** The Ugaritic *Baal Cycle* and related texts preserve substantial sacred-tree material with parallels to the Hebrew tradition. The *asherah* tradition (the cultic tree-pole associated with the goddess Asherah, condemned in various Hebrew Bible passages) reflects continuing Canaanite sacred-tree practice that the Israelite religious tradition both drew on and polemically opposed.
+The river, the monthly fruit and the healing leaves come from Ezekiel, and the name from Genesis.
+What was closed at the beginning of the Bible is opened at its end: those who wash their robes have “the right [to come] to the tree of life” ({% <libref book="revelation" chapter={22} verse={14}> %}22:14{% </libref> %}).
+No cherubim stand in the way, and the threat is now to lose one's share in the tree ({% <libref book="revelation" chapter={22} verse={19}> %}22:19{% </libref> %}).{{ <cite id="3" text="[3]" title="Revelation 2:7; 22:1–19" /> }}
 
-**The Egyptian context.** The Egyptian sacred-tree material — the sycamore associated with Hathor, Isis, and Nut, the *ished* tree associated with various divine figures, the broader sacred-tree imagery preserved across Egyptian temple iconography — provides additional textual-historical context for the broader ancient Near Eastern sacred-tree tradition within which the Hebrew Bible's material developed.
+## Ancient Near Eastern background
 
-**The mythological-aetiological reading.** Mainstream scholarship typically treats the Genesis Tree of Life as a literary-mythological motif rather than as referring to specific biological reality. The principal interpretive positions include:
+### Plants and food of life
 
-- The Tree of Life as **mythological symbol** of eternal life, with the Genesis narrative using the symbol to address theological questions about human mortality and the human relationship to divine life
-- The Tree of Life as **aetiological narrative** explaining why humans are mortal, with the Genesis story functioning as a religious explanation of human biological reality
-- The Tree of Life as **theological prefiguration** of later biblical themes (eternal life in the wisdom tradition, the New Jerusalem in Revelation, Christian theological developments)
+The nearest parallel is a plant in the {% <wiki slug="epic-of-gilgamesh"> %}Epic of Gilgamesh{% </wiki> %}, known in this form from tablets of the seventh century BCE.
+Gilgamesh, in search of life without death, learns of a thorny plant at the bottom of the waters and brings it up:
 
-The principal recent works in mainstream sacred-tree scholarship include:
+> “Its name (?) is ‘The Old Man \[Has Grown Young\]’.
+> I myself will eat it and return \[to what I was in my youth\].”
+> ({% <libref book="gilgamesh-woh"> %}Gilgamesh XI 299–300{% </libref> %})
 
-- **Mariana Giovino**'s *The Assyrian Sacred Tree: A History of Interpretations* (2007) — comprehensive treatment of the Assyrian sacred tree iconographic tradition and its scholarly reception{{ <cite id="giovino-assyrian-sacred-tree" text="[1]" title="Giovino, *The Assyrian Sacred Tree: A History of Interpretations* (2007)" /> }}
-- **Simo Parpola**'s "The Assyrian Tree of Life" (1993) and related work — the controversial proposal that the Assyrian iconographic tradition preserves a structured cosmological-philosophical system{{ <cite id="parpola-assyrian-tree-of-life" text="[2]" title="Parpola, 'The Assyrian Tree of Life' (Journal of Near Eastern Studies, 1993)" /> }}
-- **Howard N. Wallace**'s *The Eden Narrative* (1985) — substantial treatment of the Genesis 2–3 material in its ancient Near Eastern context{{ <cite id="wallace-eden-narrative" text="[3]" title="Wallace, *The Eden Narrative* (1985)" /> }}
-- **Terje Stordalen**'s *Echoes of Eden: Genesis 2–3 and Symbolism of the Eden Garden in Biblical Hebrew Literature* (2000) — comprehensive scholarly treatment of the Eden material's literary and theological reception across the Hebrew Bible{{ <cite id="stordalen-echoes-of-eden" text="[4]" title="Stordalen, *Echoes of Eden* (2000)" /> }}
+While he bathes, a serpent smells the plant, carries it off and sheds its skin (XI 305–307).{{ <cite id="7" text="[7]" title="Epic of Gilgamesh XI 281–307" /> }}
+Both stories have a plant, a serpent and a lost chance.
+The differences are as clear.
+The plant is a small one that can be carried, it makes the old young again and is not said to give endless life, no god forbids it, and it is lost by accident.
 
-### Christian theological tradition
+In the myth of Adapa, known from fragments of the early second millennium BCE on, a wise man is offered the food and water of life in heaven and refuses them on a god's advice.
+The biblical scholar Shawna Dolansky compares the two stories with Genesis: in each, a human being comes close to both wisdom and immortality and keeps only the first.{{ <cite id="15" text="[15]" title="Dolansky, Five Ancient Near Eastern Myths" /> }}
 
-Christian theological tradition has developed substantial elaboration of the Tree of Life material across two millennia. The principal positions:
+### The Assyrian sacred tree
 
-**The typological reading.** The Christian theological tradition has read the Tree of Life typologically in connection with Christ's redemptive work. Patristic and medieval theology developed elaborate typological systems in which the Tree of Life prefigures the cross of Christ (the *lignum vitae* iconographic tradition), with the redemption restoring the access to eternal life that the Eden expulsion had barred. The Revelation 22:2 reference to the Tree of Life in the New Jerusalem is read as the eschatological fulfillment of this typological pattern.
+Assyrian palace reliefs, above all those of Ashurnasirpal II (883 to 859 BCE), show a stylized tree flanked by kings or winged figures.
+It has often been called a tree of life.
+Skinner described it as a palm combined with a conifer, and took winged figures of this kind to be pollinating the date palm.{{ <cite id="skinner-genesis-icc" text="[2]" title="Skinner, pp. 59, 90" /> }}
+In 1993 the Finnish Assyriologist Simo Parpola went much further.
+He argued that the tree was a secret diagram of the divine world order, that it strikingly resembles the tree of the sefirot in Kabbalah, and that the later Jewish doctrine goes back to it.{{ <cite id="parpola-assyrian-tree-of-life" text="[10]" title="Parpola 1993, through Cooper" /> }}
 
-**The theological-symbolic reading.** Various Christian theological traditions have treated the Tree of Life as a theological symbol of eternal life, divine grace, or specific theological realities (the Eucharist, the Holy Spirit, the church). The specific symbolic content varies across traditions, with Catholic, Orthodox, and various Protestant traditions developing distinctive interpretive frameworks.
+The American Assyriologist Jerrold Cooper granted that the image was of central importance in the Assyrian palaces.
+He found no striking resemblance, pointed to the lack of texts that explain the tree, and judged Parpola's arguments “often circular and flawed”.
+Parpola had answered such criticism at a conference in 1996 and held to his view.{{ <cite id="9" text="[9]" title="Cooper, pp. 430–434" /> }}
+Mariana Giovino, who wrote a history of the interpretations (2007), concluded that no evidence allows the tree to be firmly identified as a date palm, as the *kiškanû* tree of the incantations, or as a cult object.{{ <cite id="giovino-assyrian-sacred-tree" text="[11]" title="Giovino, abstract" /> }}
 
-**The literal-historical reading.** Conservative Christian traditions have generally treated the Eden Tree of Life as a literal feature of an actual original creation, with the Genesis narrative read as historically accurate description of original conditions. The various creationist traditions develop this reading with substantial elaboration of the original-creation framework.
+The name itself is a further difficulty.
+The biblical scholar Alice Wood points out that the expression “tree of life” is not found in ancient Near Eastern literature outside Genesis and Proverbs.
+She quotes the Assyriologist Åke Sjöberg: “There is no evidence that there was a Tree of Life in Mesopotamian myth and cult.”
+On the other side stand scholars such as Geo Widengren (1951), who argued, mainly from images, that the idea of a tree of life was widespread in the religions of the ancient Near East.{{ <cite id="8" text="[8]" title="Wood, p. 57, note 86" /> }}
 
-**The medieval *lignum vitae* iconographic tradition.** Medieval Christian art developed elaborate *lignum vitae* iconography, with the cross of Christ depicted as the renewed Tree of Life bearing fruit (Christ's body, the Eucharist, the saints, the various theological realities). Bonaventure's *Lignum Vitae* (c. 1260) is the principal medieval theological-meditative treatment, structuring Christian contemplative practice around the Tree-of-Life motif.{{ <cite id="bonaventure-lignum-vitae" text="[5]" title="Bonaventure, *The Tree of Life (Lignum Vitae)* (c. 1260)" /> }}
+### Asherah and the menorah
 
-### Jewish theological tradition
+Trees also had a place in the worship of ancient Israel.
+The *asherah*, a wooden pole or tree condemned by the biblical writers, bore the name of a Canaanite goddess.
+Mark S. Smith, a historian of Israelite religion, suggests that the tree of life in Proverbs recalls this symbol: wisdom too is a female figure who gives life, and the word for “happy” that frames Proverbs 3:13–18 may play on the goddess's name.{{ <cite id="the-early-history-of-god" text="[12]" title="Smith, chapter 3, section 5" /> }}
 
-Jewish theological tradition has developed elaborate engagement with the Tree of Life material across multiple distinct schools.
+The {% <wiki slug="menorah"> %}menorah{% </wiki> %}, the golden lampstand of the sanctuary, has branches, buds and “cups made like almond-blossoms” ({% <libref book="exodus" chapter={25} verse={33}> %}Exodus 25:33{% </libref> %}).
+Carol Meyers, a biblical scholar and archaeologist, argued in 1976 that in form and detail it follows the usual Near Eastern way of depicting sacred plant life.{{ <cite id="13" text="[13]" title="Long, quoting Meyers, p. 133" /> }}
+Exodus itself gives the lampstand no such meaning.
+The explicit pairing is later: a French Hebrew manuscript of the late thirteenth century shows the tree of life with seven branches, like a menorah.{{ <cite id="14" text="[14]" title="Menorah, cols. 645–646, 658" /> }}
 
-**Rabbinic tradition** treats the Tree of Life within the broader Genesis interpretive framework, with substantial midrashic elaboration of the specific narrative details. The rabbinic tradition's specific contributions include the Talmudic discussions of whether Adam was originally created with eternal-life capacity, the various midrashic narratives elaborating the post-expulsion situation, and the broader exegetical engagement with the Eden material.
+## Reception
 
-**Kabbalistic tradition** has developed the Tree of Life as the principal cosmological diagram of the ten emanated divine attributes (the Sephirot). The detailed treatment of the Kabbalistic Tree of Life lives in the *Modern reinterpretations* section below; what matters here is that the Kabbalistic Tree of Life is the most extensively developed Jewish-mystical engagement with the underlying material, with substantial theosophical-cosmological elaboration across the medieval and early-modern periods.
+### Judaism
 
-**Modern Jewish thought** has continued to engage the Tree of Life material within broader theological-philosophical frameworks, with various positions on the specific content and significance of the underlying material.
+The philosopher Philo of Alexandria, in the first century CE, read the tree as “the most general virtue”, goodness, from which the others derive.
+He also reports people who took it to mean the heart.{{ <cite id="17" text="[17]" title="Philo, Allegorical Interpretation I, 59" /> }}
+Genesis Rabbah, a rabbinic commentary of the early fifth century CE, gives the tree cosmic size: it “covered a five hundred years' journey”, and the primeval waters branched out beneath it.{{ <cite id="16" text="[16]" title="Genesis Rabbah 15:6" /> }}
 
-### Islamic theological tradition
+Rabbinic tradition identified the wisdom of Proverbs with the Torah, so that the Torah became the tree of life within reach.{{ <cite id="16" text="[16]" title="Genesis Rabbah 12:6" /> }}
+The two wooden rollers of a Torah scroll are each called *ets ḥayyim*; one made about 1920 carries Proverbs 3:17–18.{{ <cite id="18" text="[18]" title="Boyarin, A Stick of Wood, a Tree of Life" /> }}
 
-Islamic theological tradition treats the Tree of Life material principally through the Qur'anic *shajarat al-khuld* framework. The Qur'anic narrative (Qur'an 20:120) presents the tree as the specific object of the prohibition that Adam and Eve violate, with the broader Islamic theological tradition developing this material in connection with broader themes of human mortality, divine testing, and the eschatological promise of paradise.
+### Kabbalah
 
-## In primary sources
+{% <wiki slug="kabbalah"> %}Kabbalah{% </wiki> %}, the Jewish mystical tradition that took shape in the twelfth and thirteenth centuries, describes ten powers or *sefirot* through which the hidden God becomes manifest.
+The *Sefer ha-Bahir*, which appeared in the late twelfth or early thirteenth century, says that these powers “are like a tree”.
+Detailed diagrams of this “tree of the sefirot” are known from the fourteenth century on.
+The tree of life of Genesis was at first a symbol of one of the ten, Yesod, and later mainly of Tiferet, while the tree of knowledge stood for the last, Malkhut.
+Adam's sin, on this view, separated two trees that had been joined.{{ <cite id="19" text="[19]" title="Scholem, Kabbalah" /> }}
 
-The Tree of Life appears across multiple primary sources, with substantial fragmentary preservation in both ancient textual traditions and the modern Raëlian source material.
+The kabbalists called such a diagram simply *ilan*, “tree”.
+The arrangement now best known was printed in 1516 on the title page of a Latin translation, *Portae Lucis*.{{ <cite id="20" text="[20]" title="Chajes, Spheres, Sefirot" /> }}
+The common modern name “the Tree of Life” for the whole figure joins the two ideas.
 
-### Genesis 2:9 and 3:22–24
+### Christianity
 
-The principal Hebrew Bible Tree of Life material appears in the Genesis 2–3 Eden narrative.
+Justin Martyr, about 160 CE, saw the tree as a symbol of the crucified Christ.{{ <cite id="4" text="[4]" title="Justin, Dialogue 86" /> }}
+Irenaeus of Lyon, about 180, explained the expulsion as mercy.
+God removed Adam from the tree “because He pitied him”, so that sin would not go on forever.{{ <cite id="21" text="[21]" title="Irenaeus, Against Heresies 3.23.6" /> }}
+Augustine of Hippo, in the early fifth century, held that the couple did eat from it.
+Other fruits were their food, “but this their sacrament”, and it kept them from aging as long as they obeyed.
+He also took it as an image of wisdom and of Christ.{{ <cite id="city-of-god" text="[22]" title="Augustine, City of God 13.20–21" /> }}
 
-**Genesis 2:9** introduces the Tree of Life as one of two named trees in the garden:
+The Franciscan theologian Bonaventure, in the thirteenth century, arranged meditations on the life of Jesus as the fruits of a tree, in his *Lignum vitae*.
+The Florentine painter Pacino di Bonaguida turned the book into a panel of about 1305 to 1310, with Christ crucified on a branching tree.{{ <cite id="23" text="[23]" title="Esler, Pacino di Bonaguida's Tree of Life" /> }}
+In the Book of Mormon, published in 1830, the prophet Nephi sees the tree in a vision and learns that it “was a representation of the love of God” ({% <libref book="1-nephi" chapter={3} verse={18}> %}1 Nephi 11:25{% </libref> %}).{{ <cite id="24" text="[24]" title="1 Nephi 11:25" /> }}
 
-> *"And out of the ground Yahweh Elohim made to grow every tree that is pleasant to the sight, and good for food; the tree of life (ʿēṣ ha-ḥayyîm) also in the midst of the garden, and the tree of the knowledge of good and evil."*
+### Islam
 
-{% <claim type="framework" id="woh-claim-0018"> %}The framework reads this passage as the operational record of the Eden installation's specific infrastructure, with the Tree of Life and the Tree of the Knowledge of Good and Evil being the two principal restricted-access technological resources of the installation.{% </claim> %}
+The Qur'an, of the seventh century CE, knows a single tree in the garden.
+Satan himself gives it the name that recalls the tree of life: he offers to lead Adam to “the tree of immortality” and to a kingdom that does not decay ({% <libref book="quran" chapter={20} verse={120}> %}Qur'an 20:120{% </libref> %}).
+Adam and his wife eat, and they do not become immortal.
+God later turns to Adam and guides him.{{ <cite id="25" text="[25]" title="Qur'an 20:120–123" /> }}
 
-**Genesis 3:22–24** records the post-disclosure access prohibition:
+## Trees in other traditions
 
-> *"And Yahweh Elohim said, 'Behold, the man is become as one of us, to know good and evil: and now, lest he put forth his hand, and take also of the tree of life, and eat, and live for ever:' Therefore Yahweh Elohim sent him forth from the garden of Eden... So he drove out the man; and he placed at the east of the garden of Eden Cherubim, and a flaming sword which turned every way, to keep the way of the tree of life."*
+Some traditions tell of a tree that gives life.
 
-The corpus reads this passage as preserving substantial operational content:
+- **Egypt.** The Pyramid Texts, carved in royal tombs of the later third millennium BCE, send the dead king to an island in the sky, where the imperishable stars give him “this tree of life, whereof they live”.{{ <cite id="26" text="[26]" title="Breasted, p. 134" /> }}
+- **Iran.** The *Bundahishn*, a Zoroastrian work in Middle Persian whose last main redaction dates from about the ninth century CE, tells of the Gokaren tree in the ocean. A lizard sent by the evil spirit threatens it and ten fish guard it, and from it immortality will be prepared when the world is renewed. Another chapter identifies it with the white *haoma*, the healing plant, and says that “every one who eats it becomes immortal”.{{ <cite id="27" text="[27]" title="Bundahishn 18; 27" /> }}
+- **China.** The *Shanhaijing* (“Classic of Mountains and Seas”), compiled in the last centuries BCE, lists a “tree of not dying” among the wonders of Mount Kunlun.{{ <cite id="29" text="[29]" title="Shanhaijing, Hainei xi jing" /> }}
 
-- The plural "as one of us" preserves the Council's collective character at the moment of the post-disclosure deliberation
-- The specific concern about humans accessing the Tree of Life and "living forever" reflects the Council's specific policy of withholding longevity from the Earth creation
-- The expulsion is the operational consequence of the political verdict
-- The cherubim with the *lahaṭ ha-ḥereb ha-mithappeḵet* (the "flaming sword that turns every way") are read by the framework as armed sentries with directed-energy weapons preventing re-access — the same kind of personal technology that the source material elsewhere attributes to alliance scouts (treated more fully in the [Eden](../eden/) entry)
+Others tell of a world tree, which holds the cosmos together.
 
-### The patriarchal genealogies of Genesis 5
+- **India.** The *Katha Upanishad*, of disputed date (proposals run from about the fifth to the first century BCE), describes an eternal fig tree with “its root above and branches below”, and identifies it with Brahman, the ground of all being.{{ <cite id="28" text="[28]" title="Katha Upanishad 6.1" /> }}
+- **Scandinavia.** The ash Yggdrasil has three roots, over the dead, the frost giants and humankind. The poems about it survive in an Icelandic manuscript of the thirteenth century CE.{{ <cite id="30" text="[30]" title="Voluspo 19; Grimnismol 31" /> }}
+- **The Maya.** The sarcophagus lid of King Pakal of Palenque, who died in 683 CE, shows a world tree. It has been identified as a kapok or as maize, and J. Andrew McDonald argues for a water lily.{{ <cite id="31" text="[31]" title="Wills, From Mud to the Sun" /> }}
 
-Genesis 5 preserves the patriarchal genealogy with specific recorded ages. The principal data:
+In these last three the tree supports or pictures the universe, and nobody gains endless life by eating from it.
 
-- Adam: 930 years (Genesis 5:5)
-- Seth: 912 years (Genesis 5:8)
-- Enos (Enosh): 905 years (Genesis 5:11)
-- Kenan: 910 years (Genesis 5:14)
-- Mahalalel: 895 years (Genesis 5:17)
-- Jared: 962 years (Genesis 5:20)
-- Enoch: 365 years (with the specific note "and he was not, for Elohim took him" at Genesis 5:24, treated as a special case — the framework reads Enoch as one of the small number of pre-Flood figures specifically extracted to the Planet of the Eternals before his natural death)
-- Methuselah: 969 years (Genesis 5:27, the longest recorded patriarchal lifespan)
-- Lamech: 777 years (Genesis 5:31)
-- Noah: 950 years (Genesis 9:29)
+In biology the phrase has a separate meaning.
+Charles Darwin compared the descent of species to “the great Tree of Life”, which covers the surface of the earth “with its ever branching and beautiful ramifications” (1859), and diagrams of evolutionary descent still bear the name.{{ <cite id="on-the-origin-of-species" text="[32]" title="Darwin, end of chapter 4" /> }}
 
-The framework reads these recorded ages as the actual lifespans of the named individuals.{{ <footnote id="3" /> }} The Genesis 5 genealogy is therefore the principal primary-source evidence for the Tree of Life's operational presence in the antediluvian period — preserving the biographical record of beings who received the longevity treatment in limited measure.
+## Interpretation
 
-### The figurative wisdom-tradition references
+### One tree or two
 
-The Hebrew Bible's wisdom literature contains several figurative uses of the Tree of Life construction:
+Genesis 2:9 names two trees.
+The woman speaks of only one, “the tree which is in the midst of the garden” ({% <libref book="genesis-woh" chapter={3} verse={3}> %}3:3{% </libref> %}), and she means the forbidden one.
+In 1883 the German scholar Karl Budde concluded that the original story had a single tree.
+Skinner agreed.
+For the main narrative, he wrote, “the tree of life is an irrelevance”, and it came from a second version in which it too was forbidden.{{ <cite id="skinner-genesis-icc" text="[2]" title="Skinner, pp. 52–53, 88, 94" /> }}
 
-- **Proverbs 3:18**: *"She [wisdom] is a tree of life to those who lay hold of her; those who hold her fast are called blessed."*
-- **Proverbs 11:30**: *"The fruit of the righteous is a tree of life, and whoever captures souls is wise."*
-- **Proverbs 13:12**: *"Hope deferred makes the heart sick, but a desire fulfilled is a tree of life."*
-- **Proverbs 15:4**: *"A gentle tongue is a tree of life, but perverseness in it breaks the spirit."*
+Others read the text as one design.
+The Swedish biblical scholar Tryggve Mettinger holds that both trees are needed: the tree of knowledge is the test, and the tree of life the reward that obedience would have brought.{{ <cite id="33" text="[33]" title="Mettinger, publisher's description" /> }}
+Mark Makowiecki argues that the blurring has a function in the story, and that the trees are “one and two in number”.{{ <cite id="34" text="[34]" title="Makowiecki, abstract" /> }}
 
-These figurative uses apply the Tree of Life construction to wisdom, righteousness, fulfilled hope, and gentle speech — each cast as a source of the life-extending benefit the tree denotes. The framework reads them as preserving cultural memory of the Tree of Life as a real and desirable benefit, familiar enough to serve the wisdom tradition as a standard figure.
+### Did humans lose immortality?
 
-### Ezekiel 47:12 — the trees of the river of life
+The best-known reading holds that humans would not have died without sin.
+It rests on Paul, who wrote that death came into the world through the sin of one man ({% <libref book="romans" chapter={5} verse={12}> %}Romans 5:12{% </libref> %}), and on Augustine.
+On this view the tree sustained a life that was already theirs, and the expulsion took it away.{{ <cite id="city-of-god" text="[22]" title="Augustine, City of God 13.20" /> }}
 
-Ezekiel's vision of the river flowing from the temple includes a description of the trees lining the river:
+Many modern interpreters disagree.
+“Man was capable of immortality, but not by nature immortal”, Skinner wrote.{{ <cite id="skinner-genesis-icc" text="[2]" title="Skinner, p. 95" /> }}
+The biblical scholar James Barr made this the theme of a book in 1992.
+For him the story tells of a chance that was lost, and “its purport is the acceptance of mortality”.{{ <cite id="36" text="[36]" title="Walton, quoting Barr, p. 21" /> }}
+Joseph Ryan Kelly adds that God never tells the couple about the tree, so that they could not know what they had given up.
+He finds in 3:22 a boundary between the divine and the human, drawn from necessity and not as a punishment.{{ <cite id="35" text="[35]" title="Kelly, The Secret of the Garden of Eden" /> }}
 
-> *"And by the river upon the bank thereof, on this side and on that side, shall grow all trees for meat, whose leaf shall not fade, neither shall the fruit thereof be consumed: it shall bring forth new fruit according to his months, because their waters they issued out of the sanctuary: and the fruit thereof shall be for meat, and the leaf thereof for medicine (li-trupâ)."*
+A related question is whether they had already eaten from it.
+The rule of 2:16 allowed it, and the Dutch scholar H. Th. Obbink suggested that “lest” in 3:22 could mean “lest further”, so that they had been eating from it all along.
+Barr checked every use of the Hebrew word for “lest” in the Bible and found none with that sense.
+Chris Lee, who has studied the early history of the passage, concludes that Genesis never says whether the first humans were mortal or immortal before they ate.{{ <cite id="37" text="[37]" title="Lee, on Genesis 2:17 and 3:22" /> }}
 
-The framework reads this passage as preserving fragmentary memory of substantial alliance-mediated agricultural and medical infrastructure, with the specific features (continuous productivity, monthly fruit-bearing, medicinal leaves) reflecting the kind of alliance-supported ecosystem that the Tree-of-Life infrastructure produces. The Ezekiel vision is structurally significant as preserving the connection between the Eden Tree of Life and the eschatological-renewal tradition that Revelation will subsequently develop.
+## In Wheel of Heaven
 
-### Revelation 2:7 and 22:2, 22:14, 22:19
+In *The Book Which Tells the Truth* (1974), the first Raëlian book, the tree of life is “a scientific means of prolonging” human lives ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={43}> %}2:43{% </libref> %}).
+The {% <wiki slug="elohim"> %}Elohim{% </wiki> %}, the human-like creators of life, kept it back, because people who lived ten times longer “would very quickly have become our equals”.
+{% <claim type="framework" id="woh-claim-0018"> %}Eden was the ground of one of their teams, and the first humans, once they had learned the truth there, were sent away and kept out by armed guards{% </claim> %} ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={28}> %}2:28–45{% </libref> %}).
+Exiled creators later obtained the treatment for “the chiefs of these first men”, hence Adam's 930 years ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={49}> %}2:49{% </libref> %}).
+It was “not hereditary”, and “the secret was lost” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={53}> %}2:53{% </libref> %}).
+Genesis reports no such gift.
 
-The New Testament's Revelation preserves substantial Tree of Life material in connection with the New Jerusalem vision.
+The Elohim themselves live ten times longer than humans through “a small surgical intervention, the biblical «tree of life»” ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={13}> %}7:13{% </libref> %}).
+{% <claim type="framework" id="woh-claim-0029"> %}Their scientific immortality is something else, a new body grown from a preserved cell, with the memory kept{% </claim> %} ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={30}> %}7:30{% </libref> %}), though the book links the tree with that too ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={186}> %}3:186{% </libref> %}; 4:75).{{ <cite id="the-book-which-tells-the-truth" text="[38]" title="The Book Which Tells the Truth 2:28–53; 3:186; 4:75; 7:13; 7:30" /> }}
 
-**Revelation 2:7** records the promise to the church at Ephesus:
-
-> *"He that overcometh, to him will I give to eat of the tree of life, which is in the midst of the paradise of God."*
-
-**Revelation 22:2** describes the Tree of Life in the New Jerusalem:
-
-> *"In the midst of the street of it, and on either side of the river, was there the tree of life, which bare twelve manner of fruits, and yielded her fruit every month: and the leaves of the tree were for the healing of the nations."*
-
-**Revelation 22:14** records the conditional access:
-
-> *"Blessed are they that do his commandments, that they may have right to the tree of life, and may enter in through the gates into the city."*
-
-The framework reads these passages as preserving prophetic-visionary memory of the Tree of Life's projected restoration to humanity following the Aquarian-age open return. The "healing of the nations" is read as the operational reality of the future longevity-extension project that will follow the formal alliance establishment at the embassy. The specific features (the twelve manner of fruits, the monthly fruit-bearing, the medicinal leaves) preserve the same operational character that the Ezekiel vision preserves — alliance-mediated biotechnological infrastructure operating at substantial scale.
-
-### The Raëlian source material
-
-The principal Raëlian source-material passages on the Tree of Life appear in *The Book Which Tells the Truth* (1974), chapter 2 ("Truth"),{{ <cite id="the-book-which-tells-the-truth" text="[6]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974), ch. 2 — the patriarchal longevity grant" /> }} with substantial supplementary material in *Extra-Terrestrials Took Me to Their Planet* (1975).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[7]" title="Vorilhon (Raël), *Extra-Terrestrials Took Me to Their Planet* (1975) — the cellular-transfer technology and Yahweh's 25 bodies" /> }}
-
-The principal source-material content on the Tree of Life:
-
-**The post-Eden patriarchal grant** (from Yahweh's account in *The Book Which Tells the Truth*, chapter 2):
-
-> *"The creators in exile who were left under military surveillance, urged the human beings to bring them food in order to show their own superiors that the newly created people were good, and that they would never turn against their creators. Thus they managed to obtain permission for the leaders of these first human beings to benefit from the 'tree of life', and this explains how they lived so long: Adam lived for 930 years, Seth for 912 years and Enos for 905 years, and so on."*
-
-**The non-hereditary character of the grant** (from the same passage):
-
-> *"Longevity is not hereditary and much to the relief of the authorities on the distant planet, the children of the new human beings did not automatically benefit from the 'tree of life'. Thus the secret of life was lost, and mankind's progress was slowed down."*
-
-**The Eloha standard longevity** (from the same chapter):
-
-> *"For us, the problem is very different. We are not eternal, but we are able to live ten times longer than you, thanks to a small surgical adjustment, which in effect is the biblical 'tree of life'."*
-
-**The cellular-transfer technology and Yahweh's continuous existence** (from *Extra-Terrestrials Took Me to Their Planet*, "Meeting the Ancient Prophets"):
-
-> *"The oldest, the president of the council of the eternals, is 25,000 years old, and you see him before you now. I have lived in twenty-five bodies up to this day, and I was the first one on whom this experiment was successfully carried out."*
-
-**The cellular-transfer mechanism** (from *Extra-Terrestrials Took Me to Their Planet* (1975), the Planet of the Eternals account):
-
-> *"The body is made up of new elements with the potential for another one thousand years of life — and so on eternally. But in order to limit the growth of the population, only geniuses have the right to eternity. Everybody on our planet has a cell sample taken at a certain age, hoping that they will be chosen for re-creation after their death."*
-
-The Raëlian source material's specific technical content thus establishes the Tree of Life as a developmental trajectory of biotechnologies rather than as a single fixed mechanism: the basic Eloha longevity ("small surgical adjustment" extending lifespan to approximately 700–1,200 years per body) and the more advanced Eternal cloning-and-memory-transfer technology (practical immortality through successive bodies with preserved personal continuity).
-
-### Other primary sources
-
-The Tree of Life is referenced across various other primary-source materials:
-
-- **The Book of 1 Enoch** preserves substantial sacred-tree material including specific references to the Tree of Life
-- **The Apocalypse of Moses** and **Life of Adam and Eve** preserve substantial pseudepigraphical Tree of Life narrative
-- **The Mesopotamian *huluppu* and *kishkanu* traditions** preserve parallel sacred-tree material with substantial structural correspondences
-- **The Hindu *Ashvattha* tradition** preserves substantial cosmic-tree material in the *Bhagavad Gita* and broader Vedic-Upanishadic literature
-- **The Norse *Yggdrasil* tradition** preserves substantial cosmic-tree material in the *Poetic Edda* and *Prose Edda*
-
-The framework reads all these primary sources as preserving fragmentary memory of the actual underlying biotechnology, with each tradition's specific cultural-religious framing reflecting the distinctive context of its preservation.
-
-## The concept's content
-
-The framework's specific reading of the Tree of Life integrates the various operational phases the source material describes into a unified developmental account of a single underlying biotechnology with multiple operational forms.
-
-### The basic operational principle
-
-The Tree of Life is, on the framework's reading, a cellular-extension biotechnology that operates by addressing the principal biological mechanisms of aging. The specific technical content the source material specifies is limited (the source describes "a small surgical adjustment" without detailing its specific mechanism), but the broader framework reading is that the technology operates through some combination of:
-
-- **Cellular-level rejuvenation**: addressing the progressive cellular damage and epigenetic changes that produce biological aging
-- **Genetic-level intervention**: modifying the genetic mechanisms that limit natural lifespan
-- **Tissue-level regeneration**: replacing or repairing damaged tissues and organs across the lifespan
-- **Systemic-level optimization**: maintaining the broader physiological systems that decline with aging
-
-The contemporary research trajectory (treated more fully in *Modern reinterpretations* below) provides substantial parallel content for understanding what such technologies might involve in detail, though the source material does not specify the exact mechanisms.
-
-### The five operational phases
-
-The framework reads the Tree of Life as having five distinct operational phases across the broader history:
-
-**Phase I: Original Eden installation (c. 11,375 BCE)**.{{ <footnote id="2" /> }} The Tree of Life as restricted Eden-installation infrastructure, accessible to alliance personnel but explicitly prohibited to the synthesized humans. The Genesis 3:22 prohibition reflects the home-world Council's specific policy of withholding longevity from the Earth creation. The Tree of Life's presence in the original Eden installation made it operationally available to the alliance personnel conducting the educational program with Adam and Eve, but the technology was not transferred to the synthesized humans during the pre-disclosure period.
-
-**Phase II: Post-Eden patriarchal grant (c. 8,850–6,690 BCE)**. The exiled Lucifer faction's negotiation with the Council to grant longevity treatment to specific Eden-lineage leaders. The grant was conditional, limited, and non-hereditary — the children of the long-lived patriarchs did not automatically inherit the treatment. The recorded biblical lifespans (930 for Adam, 969 for Methuselah, 950 for Noah, the broader Genesis 5 genealogy) reflect the specific lifespans achieved by the patriarchs who received the limited treatment. The framework reads this as the operational reality of the post-Eden settlement: the exiled creators, having been condemned to remain on Earth, were permitted to grant limited longevity to specific human leaders as a continuing demonstration that the human creation was worth preserving.
-
-**Phase III: Post-Flood restricted phase (c. 6,690 BCE onward)**. The longevity treatment becoming progressively rare across the post-Flood generations. The Genesis 11 post-Flood genealogy preserves declining lifespans (Shem at 600 years, Arphaxad at 438, the gradual reduction through subsequent generations), with the framework reading this as the operational reality of the Council's progressive restriction of the longevity-grant policy following the Flood. The Genesis 6:3 specification ("his days shall be an hundred and twenty years") is read as the formal Council restriction of human lifespan to natural limits, with the actual implementation taking centuries to fully manifest in the human population.
-
-**Phase IV: Basic Eloha longevity (continuous, present)**. The standard Elohim civilization's natural-but-extended lifespan of 700–1,200 years per body, achieved through "a small surgical adjustment" applied universally within the civilization. This is the standard operational form of the Tree of Life technology on the home world, providing substantial lifespan extension without producing the practical immortality of the Eternals.
-
-**Phase V: Eternal cloning-and-memory-transfer (continuous, present)**. The most advanced operational form, producing practical immortality through successive bodies with preserved personal identity. The technology operates by:
-
-- Taking cellular samples from each candidate at a specified age
-- Conducting periodic Council deliberation (the annual Last Judgment) to select candidates for the Eternal status
-- Constructing new bodies from the preserved cellular material at the appropriate moment
-- Transferring the preserved memory and personality from the original biological substrate to the new body
-- Producing continuous personal identity across multiple successive bodies
-
-Yahweh's 25,000-year continuous existence across 25 bodies is the principal known instance of this technology's operation. The Council membership (700 Eternals) and the broader Eternal community on the Planet of the Eternals (including approximately 8,400 resurrected humans) represent the broader population currently sustained by this technology.
-
-### The relationship between phases
-
-The five operational phases represent a developmental trajectory rather than separate technologies. The basic principle — cellular-level intervention to extend natural lifespan — operates across all five phases, with the specific implementation becoming progressively more sophisticated across the developmental trajectory. The Eloha standard longevity (Phase IV) represents the basic application of the underlying principle; the Eternal cloning-and-memory-transfer (Phase V) represents the advanced application that produces practical immortality.
-
-The Earth-side operational phases (Phases I, II, III) reflect the various political-historical conditions under which the technology has been made available to humans. The original Eden installation made the technology operationally present on Earth; the post-Eden patriarchal grant made it conditionally available to specific human partners; the post-Flood restricted phase progressively withdrew the human access. The current Aquarian-age preparation is anticipating the technology's eventual restoration to humanity following the formal alliance establishment at the embassy.
-
-### The political-historical character
-
-The Tree of Life's operational history is substantially shaped by the political-historical conditions surrounding it. The technology is not merely a biological-technical capability; it is a politically-controlled resource whose distribution reflects specific political decisions across the framework's broader history.
-
-The Council's specific policy considerations:
-
-- **The original Eden prohibition** reflects the Council's specific concern about human technological development. If humans had access to substantial longevity from the beginning, they would accumulate knowledge and capability rapidly, potentially threatening the home world. The original prohibition was a containment measure.
-- **The post-Eden patriarchal grant** was a compromise allowing the exiled creators to demonstrate the human creation's value while limiting the specific extension to selected leaders rather than the broader population.
-- **The post-Flood restriction** reflects the Council's specific response to the antediluvian civilization's threatening development — the Flood having destroyed the broader population that had received various benefits from the exiled creators, the Council subsequently restricted the longevity-grant policy more strictly.
-- **The current Aquarian-age preparation** reflects the Council's eventual recognition that humanity has developed sufficient maturity to warrant access to substantial alliance technology, with the open return at the embassy projected to inaugurate the formal extension of longevity technology to humanity.
-
-## Application across the corpus
-
-### The patriarchal lifespans
-
-The Genesis 5 patriarchal genealogy is the framework's principal evidence for the Tree of Life's operational presence in the antediluvian period. The detailed treatment of the patriarchs (Adam, Seth, Enos, Kenan, Mahalalel, Jared, Enoch, Methuselah, Lamech, Noah, and others) lives in the [Antediluvian](../antediluvian/) entry; the Tree of Life entry's specific contribution is establishing the technological mechanism behind the recorded lifespans.
-
-The framework's reading of the lifespans:
-
-- The recorded figures are the actual lifespans of the named individuals
-- The lifespans reflect the operational reality of the limited longevity grant
-- The asymmetry between the patriarchal lifespans and the broader human population's normal lifespans reflects the limited and selective character of the grant
-- The progressive reduction in lifespans across the post-Flood generations reflects the Council's restriction policy
-
-### The Eden installation
-
-The Tree of Life's role in the Eden installation is treated more fully in the [Eden](../eden/) entry. The Tree's specific function in the installation:
-
-- It served as the longevity-extending infrastructure available to alliance personnel
-- It was deliberately positioned in the central area of the garden alongside the Tree of the Knowledge of Good and Evil
-- Its restriction from human access was a specific policy decision, with the post-disclosure expulsion specifically preventing human access to the technology
-
-### The Council of the Eternals
-
-The Tree of Life's mature operational form is the cloning-and-memory-transfer technology that produces the Eternals. The detailed treatment of the Council and the Eternal population lives in the [Council of the Eternals](../council-of-the-eternals/) entry; the Tree of Life entry's specific contribution is establishing the technological basis for the Council's continuing operation.
-
-### The Aquarian-age projected restoration
-
-The Tree of Life's projected restoration to humanity following the Aquarian-age open return is treated more fully in the [Apocalypse](../apocalypse/) and [Embassy](../embassy/) entries. The Revelation 22:2 reference to the Tree of Life in the New Jerusalem is read by the framework as preserving prophetic-visionary memory of this projected restoration, with the "healing of the nations" reflecting the substantial transformation of human biological reality that the technology's restoration will produce.
-
-### The contemporary research trajectory
-
-The contemporary longevity-research trajectory (Yamanaka factors, partial cellular reprogramming, telomere research, senolytics) is treated more fully in *Modern reinterpretations* below; the Tree of Life entry's specific contribution is registering that the contemporary research is moving in directions consistent with the framework's reading. The trajectory is not vindicating the framework directly, but is demonstrating that the framework's specific claims about biotechnology are not biologically impossible.
-
-## Distinguishing from adjacent concepts
-
-### The Tree of Life vs. the Tree of the Knowledge of Good and Evil
-
-The two Eden trees are paired but functionally distinct:
-
-- **The Tree of Life** is the longevity-extending biotechnology, with the operational function of extending biological existence
-- **The Tree of the Knowledge of Good and Evil** is the restricted scientific-knowledge archive, with the operational function of providing scientific and technological knowledge
-
-The trees are paired in the Genesis narrative because they are the two principal restricted-access resources of the Eden installation, both subject to the original prohibition. The Eden disclosure event (treated in the [Serpent](../serpent/) entry) involved access to the Tree of the Knowledge specifically, not the Tree of Life — the post-disclosure prohibition on the Tree of Life (Genesis 3:22–24) was the Council's specific response to prevent humans from acquiring longevity in addition to the knowledge they had just acquired.
-
-The detailed treatment of the Tree of the Knowledge lives in the [Tree of Knowledge](../tree-of-the-knowledge-of-good-and-evil/) entry.
-
-### The Tree of Life vs. the resurrection technology
-
-The Tree of Life and the resurrection technology are related but distinct:
-
-- **The Tree of Life** specifically refers to the longevity-extending biotechnology applied during life — extending the natural lifespan through cellular intervention
-- **The resurrection technology** specifically refers to the cellular-transfer-plus-memory-transfer technology applied after death — recreating an individual from preserved cellular material with restored memory and personality
-
-The two technologies are technologically related but operationally distinct. The Tree of Life operates on living individuals to extend their lifespans; the resurrection technology operates on previously deceased individuals to restore their existence in new bodies. The Eternal cloning-and-memory-transfer technology (Phase V of the Tree of Life) integrates both functions — extending lifespan during life through successive cellular-transfer events, with each new body produced from the preserved cellular material in a process that is technically the same as the resurrection mechanism.
-
-### The Tree of Life vs. basic Eloha longevity
-
-The basic Eloha longevity treatment (the "small surgical adjustment" producing 700–1,200-year lifespans) and the advanced Eternal technology (producing practical immortality) are both forms of the Tree of Life but operate at different sophistication levels:
-
-- The basic Eloha treatment is universally applied within the Elohim civilization, providing substantial but bounded lifespan extension
-- The Eternal technology is restricted to selected individuals (the Council members and the resurrected humans), providing practical immortality through successive bodies
-
-The basic treatment can be understood as the foundation on which the advanced technology builds; the advanced technology represents the fully developed application of the underlying principle.
-
-### The Tree of Life vs. the Hebrew Bible's *qedoshim* and angelic categories
-
-The Tree of Life is a specific technology, not a category of beings. Various Hebrew Bible passages reference categories of beings with extended life or immortality (the *qedoshim* "holy ones," various angelic figures, the *benei ha-Elohim*) — these are referring to the Elohim civilization's members rather than to the Tree of Life specifically. The Tree of Life is the technology that produces the extended lifespans; the categories of beings are those who benefit from the technology.
-
-## Modern reinterpretations
-
-### The Kabbalistic Sephirot tradition
-
-The Kabbalistic Tree of Life (*ʿEṣ Ḥayyim* in Hebrew, with the same construction as the Genesis Tree of Life) is the principal cosmological diagram of the medieval and early-modern Kabbalistic tradition. The principal features:
-
-**The ten Sephirot.** The Kabbalistic Tree of Life is structured around ten emanated divine attributes (Sephirot, singular *Sephirah*), arranged in a specific geometric pattern. The standard order:
-
-- **Keter** (Crown) — the supernal crown, the first emanation from Ein Sof
-- **Chokhmah** (Wisdom) — the second emanation, masculine principle
-- **Binah** (Understanding) — the third emanation, feminine principle
-- **Chesed** (Mercy/Loving-kindness) — the fourth emanation
-- **Gevurah** (Severity/Strength) — the fifth emanation
-- **Tiferet** (Beauty/Harmony) — the sixth emanation, central balancing principle
-- **Netzach** (Eternity/Victory) — the seventh emanation
-- **Hod** (Glory/Splendor) — the eighth emanation
-- **Yesod** (Foundation) — the ninth emanation
-- **Malkhut** (Kingdom/Sovereignty) — the tenth emanation, manifested reality
-
-**The three pillars and four worlds.** The ten Sephirot are organized into three vertical pillars (the Pillar of Mercy, the Pillar of Severity, the Middle Pillar) and across four cosmological worlds (Atzilut, Beriah, Yetzirah, Asiyah). The structure provides the principal Kabbalistic cosmological framework.
-
-**The Lurianic developments.** Isaac Luria (1534–1572) developed elaborate cosmological extensions of the basic Sephirot structure, including the concepts of *Tzimtzum* (divine contraction), *Shevirat ha-Kelim* (the breaking of the vessels), and *Tikkun* (repair/restoration). The Lurianic Tree of Life is the most extensively developed Kabbalistic cosmological framework.
-
-**The principal texts.** The *Sefer Yetzirah* ("Book of Formation," composed somewhere between the 3rd and 6th centuries CE) provides foundational material;{{ <cite id="sefer-yetzirah" text="[8]" title="*Sefer Yetzirah* (trans. Kaplan, 1997) — the foundational sefirot framework" /> }} the *Bahir* (12th century) develops the early medieval Kabbalistic framework; the *Zohar* (composed in its preserved form c. late 13th century) provides the principal classical Kabbalistic text;{{ <cite id="zohar-pritzker" text="[9]" title="The Zohar, Pritzker Edition (Matt et al., 2003–2017)" /> }} the various Lurianic works (preserved through Hayyim Vital and other students) develop the Lurianic synthesis.{{ <cite id="major-trends-jewish-mysticism" text="[10]" title="Scholem, *Major Trends in Jewish Mysticism* (1941)" /> }}{{ <cite id="idel-kabbalah-new-perspectives" text="[11]" title="Idel, *Kabbalah: New Perspectives* (1988)" /> }}{{ <cite id="matt-essential-kabbalah" text="[12]" title="Matt, *The Essential Kabbalah* (1996)" /> }}
-
-The framework's relationship to the Kabbalistic Tree of Life is critical-respectful. The Raëlian source material identifies the Kabbalah as *"the closest book to the truth"* of any religious tradition.{{ <footnote id="4" /> }} The framework specifically respects:
-
-- The Kabbalistic tradition's recognition that the underlying reality involves a structured plurality of related beings/principles rather than a simple monotheistic singleness
-- The Kabbalistic vocabulary of *sephirot* as preserving fragmentary memory of the broader cosmic-political-structural reality
-- The Lurianic concepts of cosmic catastrophe and repair (*tikkun olam*) as preserving fragmentary memory of the actual political-historical conflicts the corpus's framework reads
-- The tradition's preservation of this material across centuries of esoteric transmission
-
-The framework does not adopt the Kabbalistic Tree of Life as the operational form of the framework's Tree of Life. The Kabbalistic Tree is principally a cosmological-emanationist diagram; the framework's Tree of Life is principally a biotechnology. The two are related — they share the *ʿēṣ ḥayyim* terminology, and the framework takes each to refer to a real cosmic-historical reality — but distinct in content and operational character.
-
-### Christian theological traditions of immortality and resurrection
-
-Christian theological tradition has developed elaborate engagement with immortality and resurrection themes that bear on the Tree of Life material. The principal positions:
-
-**The patristic developments.** Patristic theology (Irenaeus, Origen, Gregory of Nyssa, Augustine) developed substantial treatment of human mortality, the Edenic original condition, and the eschatological restoration. The Augustinian doctrine of original sin specifically frames the Edenic Tree of Life prohibition as part of the broader human-condition framework that the Christian salvation narrative addresses.{{ <cite id="city-of-god" text="[13]" title="Augustine, *The City of God* — the Tree of Life prohibition in the original-sin framework" /> }}
-
-**The medieval *lignum vitae* tradition.** Bonaventure's *Lignum Vitae* (c. 1260) develops the meditation on Christ's life and passion structured around the Tree-of-Life motif, with the cross of Christ as the renewed Tree of Life. The medieval iconographic tradition develops elaborate *lignum vitae* imagery in church art, with the cross typically depicted as a stylized tree bearing fruit (Christ's body, the Eucharist, the saints, various theological realities).
-
-**The Reformation and post-Reformation developments.** Protestant Reformation theology generally maintains the basic Augustinian framework while developing distinctive emphases on justification by faith, the imputed righteousness of Christ, and the eschatological restoration. Various Protestant traditions develop the Tree of Life material with specific theological-symbolic content within their broader systematic frameworks.
-
-**The Eastern Orthodox tradition.** Orthodox theology develops distinctive engagement with the deification (*theosis*) tradition, with the Tree of Life material read in connection with the broader theme of human transformation through participation in divine life. The Orthodox iconographic tradition preserves substantial Tree-of-Life imagery, with specific theological-liturgical applications.
-
-**The contemporary theological developments.** Contemporary Christian theology has continued to engage the Tree of Life material within various theological frameworks, including the various ecological theologies that engage the Tree-of-Life motif in connection with environmental theology, the various process theologies that engage the material in connection with broader cosmological-theological frameworks, and the various engagements with eschatology and the new-creation tradition.
-
-The framework does not adopt the specific Christian theological readings. The framework treats the Christian theological elaborations as substantial theological developments of the underlying material that have shaped Western religious consciousness across two millennia, while reading the underlying material as referring to specific historical biotechnology rather than as theological symbol or typological prefiguration.
-
-### Mainstream longevity research
-
-Contemporary longevity research has produced substantial findings relevant to the framework's reading. The principal areas:
-
-**The Yamanaka factors and partial cellular reprogramming.** Shinya Yamanaka and colleagues at Kyoto University demonstrated in 2006 (Nobel Prize 2012) that four transcription factors (Oct4, Sox2, Klf4, c-Myc) can reprogram adult cells back to a pluripotent state similar to embryonic stem cells.{{ <cite id="takahashi-yamanaka-2006" text="[14]" title="Takahashi & Yamanaka, 'Induction of Pluripotent Stem Cells…' (Cell, 2006)" /> }} The discovery has substantially shaped subsequent longevity research.{{ <footnote id="5" /> }}
-
-**Partial cellular reprogramming research.** David Sinclair's lab at Harvard Medical School has been particularly active,{{ <cite id="sinclair-lifespan" text="[15]" title="Sinclair & LaPlante, *Lifespan* (2019)" /> }} demonstrating in mouse models that partial reprogramming can:
-
-- Restore vision in aged mice
-- Reverse certain markers of cellular aging in various tissues
-- Extend healthspan in treated animals
-
-Other labs (Juan Carlos Izpisua Belmonte at the Salk Institute, Vittorio Sebastiano at Stanford) have produced complementary findings. The trajectory of the research is clear: cellular aging is, at least in part, reversible, and the techniques for reversing it are being progressively refined.
-
-**Other principal aging mechanisms and interventions.** Contemporary research has identified several principal contributors to aging, each with associated intervention research:{{ <cite id="hallmarks-of-aging" text="[16]" title="López-Otín et al., 'The Hallmarks of Aging' (Cell, 2013)" /> }}{{ <cite id="ending-aging-de-grey" text="[17]" title="de Grey & Rae, *Ending Aging* (2007) — the SENS rejuvenation framework" /> }}
-
-- **Telomere shortening** — the progressive loss of protective DNA sequences at chromosome ends; telomerase-activation research aims to address this
-- **Senescent cell accumulation** — cells that have stopped dividing but resist normal cell death; senolytic drug research aims to selectively kill these cells
-- **Mitochondrial dysfunction** — the progressive decline of cellular energy production; mitochondrial-targeted therapies address this
-- **Stem cell exhaustion** — the loss of stem cell function with age; stem cell treatments address this
-- **Intercellular communication breakdown** — the progressive failure of communication between cells; various interventions address this
-
-**The current state of the research.** Optimistic projections within the longevity field envision human lifespans of 150–200 years through combinations of these interventions; mainstream geroscience treats such figures as speculative. Lifespans of 500–1,000 years would require either substantial breakthroughs beyond the current trajectory or entirely different approaches (such as the cellular-transfer technology the source material describes).
-
-**Cloning and regeneration research.** The cloning of Dolly the sheep (1996) demonstrated that complete mammals could be regenerated from single somatic cells. Subsequent work has extended cloning to numerous species, with substantial research now applied to species recovery (the Frozen Zoo's work, the de-extinction projects). The CRISPR-based gene editing technology (developed since c. 2012) has dramatically expanded the precision with which genetic material can be modified.
-
-The corpus reads the contemporary longevity research as developing in directions consistent with the framework's reading of the Tree of Life. The contemporary research is not vindicating the framework directly — current research has not produced practical immortality, and the cellular-transfer-plus-memory-transfer technology specifically remains beyond contemporary scientific capability. But the trajectory of the research demonstrates that the framework's specific claims about biotechnology are not biologically impossible. A more advanced civilization with several thousand years of sustained research could plausibly have developed the technologies the framework attributes to the Elohim.
-
-### Sendy on the Tree of Life
-
-**Jean Sendy** developed the principal scholarly antecedent of the framework's Tree of Life reading. Sendy's *Ces dieux qui firent le ciel et la terre* (1969) and related works treat the Genesis Tree of Life as referring to actual longevity-extending biotechnology rather than as theological symbol or mythological motif.{{ <cite id="those-gods-who-made-heaven-and-earth" text="[18]" title="Sendy, *Ces dieux qui firent le ciel et la terre* (1969)" /> }} Sendy's specific contributions include:
-
-- The philological-historical reading of the Hebrew *ʿēṣ ha-ḥayyîm* as preserving operational content
-- The reading of the patriarchal lifespans of Genesis 5 as actual ages rather than symbolic numbers
-- The broader treatment of the Eden material as preserving accurate political-historical content rather than as religious mythology
-- The integration of the Tree of Life material with the broader alliance-mediated history Sendy reconstructed
-
-The framework's Tree of Life reading is structurally aligned with Sendy's approach while developing it substantially through the specific Raëlian source-material content (the five operational phases, the Eternal cloning-and-memory-transfer technology, the contemporary research-trajectory parallels).
-
-### Biglino on the Tree of Life
-
-**Mauro Biglino**'s strict-translational engagement with the Tree of Life material is developed across his works.{{ <cite id="the-naked-bible" text="[19]" title="Biglino & Cattaneo, *The Naked Bible* (2022)" /> }} Biglino's specific contributions include:
-
-- The Hebrew *ʿēṣ ha-ḥayyîm* read as referring to specific biotechnology rather than as theological symbol
-- The patriarchal lifespans read literally as the actual lifespans achieved by the named individuals
-- The various Hebrew Bible Tree-of-Life references (the wisdom-literature uses, the Ezekiel vision, the broader material) read as preserving operational content
-- The integration of the Tree of Life material into his broader strict-translational reading of the Hebrew Bible
-
-The framework's reading is broadly aligned with Biglino's reading at the methodological level, with substantial overlap on specific lexical-philological readings.
-
-### Wallis on the Tree of Life
-
-**Paul Anthony Wallis**'s engagement with the Tree of Life material in his broader corpus develops substantial treatment of the underlying biotechnology and its operational history.{{ <cite id="wallis-eden-conspiracy" text="[20]" title="Wallis, *The Eden Conspiracy* (2024)" /> }} Wallis's specific contributions include the structural reading of the Eden installation's specific infrastructure (including the Tree of Life as a key component), the careful treatment of the post-Eden patriarchal grants as historical-operational events, and the comparative engagement with parallel ancient biotechnology references.
-
-## Comparative observations
-
-Sacred-tree imagery appears across an extraordinarily wide range of cultural-religious traditions worldwide. The corpus reads this cross-cultural pattern as evidence of broader operational realities preserved in fragmentary form across the various traditions.{{ <footnote id="6" /> }}
-
-### Norse Yggdrasil
-
-The Norse tradition preserves the **Yggdrasil** ("Odin's horse" or "tree of terror") as the cosmic ash tree at the center of the cosmos. The principal features:
-
-- Yggdrasil connects the **nine worlds** of Norse cosmology — Asgard (the home of the Aesir), Vanaheim (the home of the Vanir), Alfheim (the home of the light elves), Midgard (the human world), Jotunheim (the world of giants), Svartalfheim (the world of dark elves/dwarfs), Niflheim (the world of mist), Muspelheim (the world of fire), and Helheim (the underworld)
-- The tree has **three roots** extending to three wells: Urðarbrunnr (the well of fate, where the Norns dwell), Mímisbrunnr (the well of wisdom, attended by Mímir), and Hvergelmir (the source of all rivers in Niflheim)
-- The tree is sustained by the **Norns** (Urðr, Verðandi, Skuld) who water it from Urðarbrunnr
-- Various creatures inhabit the tree: **Ratatoskr** (the squirrel running messages between top and bottom), the **eagle** at the top, **Níðhöggr** (the dragon at the roots), various **deer** browsing on the branches
-- The tree will be the **center of Ragnarök** — the cosmic final battle in which the world is destroyed and renewed
-
-The principal sources are the *Poetic Edda* (especially *Völuspá* and *Grímnismál*){{ <cite id="poetic-edda" text="[21]" title="*The Poetic Edda* (trans. Larrington, 2014) — the Yggdrasil material" /> }} and Snorri Sturluson's *Prose Edda* (especially *Gylfaginning*).{{ <cite id="prose-edda" text="[22]" title="Sturluson, *The Prose Edda* (trans. Byock) — Gylfaginning on Yggdrasil" /> }} The framework reads the Yggdrasil tradition as preserving fragmentary memory of the cosmic-political structure within which the Tree of Life operates, with the Norse cultural-religious framing being the tradition's distinctive elaboration of the underlying material.
-
-### Egyptian Tree of Life
-
-The Egyptian tradition preserves substantial sacred-tree material across its long pharaonic history. The principal features:
-
-**The sycamore (*nehet*)** is the principal Egyptian Tree of Life, associated with multiple goddesses including:
-
-- **Hathor** as the Lady of the Sycamore, providing the deceased with food and water from the sycamore in funerary contexts
-- **Isis** as goddess of the sycamore, with various funerary-mythological associations
-- **Nut** as the sky-goddess associated with the sycamore in some traditions
-
-**The *ished* tree** is the sacred persea tree of Heliopolis, on which the sun-god Re's name was inscribed at the time of each new pharaoh's accession, with Thoth and Seshat recording the pharaoh's name and reign. The *ished* tree is the principal Egyptian Tree of Life associated with kingship and longevity.
-
-**The Egyptian *djed* pillar** preserves related sacred-tree imagery, with the *djed* as a stylized tree-trunk associated with Osiris and the broader funerary-resurrection tradition.
-
-The framework reads the Egyptian sacred-tree material as preserving fragmentary memory of the African creator team's specific transmissions, with the various Egyptian sacred-tree associations (the sycamore-Hathor connection, the *ished* tree's pharaonic associations, the *djed* pillar's resurrection associations) reflecting the Egyptian tradition's distinctive cultural elaboration.
-
-### Mesopotamian sacred trees
-
-The Mesopotamian tradition preserves substantial sacred-tree material across the Sumerian, Akkadian, and Assyrian periods. The principal cases:
-
-**The Akkadian *kishkanu* tree** at Eridu is described in cuneiform texts as the cosmic tree at the center of the world, associated with the god Enki/Ea and providing access to underworld waters.{{ <cite id="black-green-mesopotamia" text="[23]" title="Black & Green, *Gods, Demons and Symbols of Ancient Mesopotamia* (1992)" /> }}
-
-**The Sumerian *huluppu* tree** of *Inanna and the Huluppu Tree* (c. early 2nd millennium BCE) is the sacred tree planted by Inanna, eventually inhabited by the *anzu* bird, the *kiskil-lila* (a female demon, often identified with later Lilith), and the serpent that knows no charm.
-
-**The Neo-Assyrian sacred tree** is preserved in elaborate iconographic form across the Assyrian palace reliefs of the 9th–7th centuries BCE. The stylized tree is typically depicted with attending winged figures (sometimes anthropomorphic, sometimes eagle-headed), with the winged figures performing what appear to be ritual actions toward the tree. The interpretive history of the Assyrian sacred tree iconography has been substantially debated, with **Simo Parpola**'s "The Assyrian Tree of Life" (1993) proposing that the iconographic tradition preserves a structured cosmological-philosophical system with substantial parallels to the later Kabbalistic Sephirot structure.
-
-The framework reads the Mesopotamian sacred-tree material as preserving the most directly relevant cross-cultural parallels to the Hebrew tradition's Tree of Life material, given the geographical and chronological proximity.
-
-### Mesoamerican world tree
-
-The Mesoamerican tradition preserves substantial world-tree material across the Maya, Aztec, and broader Mesoamerican religious frameworks. The principal features:
-
-**The ceiba tree** is the principal sacred tree across Mesoamerican cultures, with the Maya specifically treating the *yaxche* (the giant ceiba) as the cosmic tree connecting the underworld, earth, and heaven.
-
-**The Maya world tree** (*Wakah-Chan*) appears in elaborate iconographic form across Maya monumental art, with the tree depicted as connecting the cosmic levels and supporting various cosmic-political functions.{{ <cite id="schele-freidel-forest-of-kings" text="[28]" title="Schele & Freidel, *A Forest of Kings* (1990) — the Wakah-Chan world-tree" /> }}{{ <cite id="tedlock-popol-vuh" text="[29]" title="Tedlock (trans.), *Popol Vuh* (1996)" /> }}
-
-**The Aztec world tree** preserves parallel imagery within the distinctive Aztec cosmological framework, with the world tree associated with the various directional deities and the cosmic-cyclical framework.
-
-The framework reads the Mesoamerican world-tree material as preserving fragmentary memory of the same underlying reality within the distinctive Mesoamerican cultural-religious framing.
-
-### Hindu Ashvattha and Kalpavriksha
-
-The Hindu tradition preserves substantial sacred-tree material in two principal forms.
-
-**The Ashvattha (sacred fig / Pippala)** is the cosmic tree of the *Bhagavad Gita* (15.1–3), described as the eternal *aśvattha* with roots in heaven and branches extending downward into the earth.{{ <cite id="bhagavad-gita" text="[24]" title="*The Bhagavad Gita* (trans. Easwaran) — the cosmic Ashvattha, ch. 15" /> }} The Vedic-Upanishadic tradition develops the *Ashvattha* extensively, with the *Katha Upanishad* (6.1) and other principal Upanishadic texts treating the cosmic tree with substantial philosophical-metaphysical elaboration.{{ <cite id="doniger-hindu-myths" text="[25]" title="Doniger, *Hindu Myths: A Sourcebook* (1975)" /> }}
-
-**The Kalpavriksha** (कल्पवृक्ष, "wish-fulfilling tree") is the divine tree of paradise in Hindu and Buddhist tradition, providing all desires to those who approach it. The *Kalpavriksha* tradition appears across Vedic, Puranic, and broader Hindu literature, with substantial elaboration in connection with the cosmic-cyclical framework and the various paradisal traditions.
-
-The framework reads the Hindu sacred-tree material as preserving fragmentary memory of the same underlying biotechnological reality within the distinctive Hindu cultural-religious framing, with the *Ashvattha*'s specific philosophical-metaphysical elaboration and the *Kalpavriksha*'s paradisal associations reflecting the tradition's distinctive content.
-
-### Chinese Fusang and Jianmu
-
-The Chinese tradition preserves substantial sacred-tree material in multiple traditions.
-
-**The Fusang** (扶桑) is the eastern sun-tree in Chinese cosmology, described in the *Shan Hai Jing* (Classic of Mountains and Seas) and other classical sources.{{ <cite id="shan-hai-jing" text="[26]" title="*Shan Hai Jing (Classic of Mountains and Seas)* (trans. Birrell) — the Fusang sun-tree" /> }}{{ <cite id="birrell-chinese-mythology" text="[27]" title="Birrell, *Chinese Mythology: An Introduction* (1993)" /> }} The tree was the dwelling place of the ten suns of antiquity, with each sun rising from the Fusang in turn.
-
-**The Jianmu** (建木) is the central world-tree of Chinese cosmology, described as the cosmic axis connecting heaven and earth at the center of the world. The Jianmu provides the principal Chinese cosmological framework within which the various other sacred-tree traditions operate.
-
-**The Buddhist Bodhi tree** (the specific Pippala under which the Buddha achieved enlightenment) entered Chinese Buddhist tradition with substantial elaboration, with various sacred-tree associations developed across Chinese Buddhist practice.
-
-The framework reads the Chinese sacred-tree material as preserving fragmentary memory of the same underlying reality within the distinctive Chinese cultural-religious framing.
-
-### The Buddhist Bodhi tree
-
-The Buddhist tradition preserves the **Bodhi tree** (the *Pippala* or sacred fig under which Siddhartha Gautama achieved enlightenment c. 528 BCE) as the principal sacred tree of Buddhism. The original Bodhi tree at Bodh Gaya, Bihar, India is the most sacred site in Buddhism, with descendants of the original tree (notably the Anuradhapura Bodhi tree in Sri Lanka, planted from a cutting in the 3rd century BCE) preserved across Buddhist centers worldwide.
-
-The Buddhist Bodhi tree is structurally distinct from the broader sacred-tree traditions in being a specific historical tree with specific religious-historical associations rather than a cosmological-mythological figure. The Bodhi tree's significance is the specific Buddha-enlightenment event that occurred beneath it; the tree itself does not embody cosmic-mythological functions in the way Yggdrasil or the Mesoamerican world tree does.
-
-The framework registers the Buddhist Bodhi tree as parallel to but distinct from the broader sacred-tree material — preserving the specific Buddhist-tradition development rather than the broader cosmological-mythological pattern.
-
-### Polynesian sacred trees
-
-Various Polynesian traditions preserve sacred-tree material with distinctive cultural elaborations. The principal cases include:
-
-**The Hawaiian *ulu* (breadfruit)** as the sacred tree associated with the god Ku, with substantial mythological-cultural elaboration of the breadfruit's role in Hawaiian sacred history.
-
-**The Maori *Tāne mahuta*** as the god of forests and the principal sacred tree of Maori tradition, with the cosmic separation of Rangi (sky father) and Papa (earth mother) creating the world that the trees of Tāne fill.
-
-**Various Pacific Island sacred-tree traditions** preserve regional variations on the broader sacred-tree pattern.
-
-The framework reads the Polynesian sacred-tree material as preserving fragmentary memory of the same underlying reality within the distinctive Polynesian cultural-religious framing.
-
-### The convergence
-
-The corpus's working position on the comparative-sacred-tree question is that the global recurrence of sacred-tree imagery across cultural-religious traditions is meaningful as evidence of a genuine underlying reality. The mainstream scholarly explanation (independent religious-conceptual development across cultures combined with diffusion patterns) is read by the corpus as substantially insufficient to account for the breadth and the specific structural parallels (the cosmic-axis function, the longevity-extending associations, the divine-attendant figures, the connection between trees and immortality) that appear consistently across geographically and chronologically separated traditions.
-
-The framework's specific reading is that the global sacred-tree pattern preserves common memory of the actual Tree of Life biotechnology, with each cultural-religious tradition preserving the memory in its own terms and with its own specific details reflecting its own perspective and its own subsequent transmission history. The Hebrew tradition preserves the memory most directly through the specific Eden-lineage Alliance partnership; the Mesopotamian and Egyptian traditions preserve substantial parallels through their geographical proximity; the Hindu, Chinese, Mesoamerican, Norse, and other traditions preserve the memory through their respective cultural channels.
-
-The corpus does not require rejecting all of the mainstream scholarly framework. Cultural diffusion certainly occurred across the historical period, and the sacred-tree traditions across cultures show both common structural features (preserving the original biotechnology) and culturally specific elaborations (reflecting the diffusion and local development). What the corpus's framework adds is the underlying historical biotechnology that gave rise to the structural commonalities — a reality that the mainstream framework, lacking the corpus's broader cosmological framework, has had no way to identify and has therefore had to attribute to combinations of independent religious development and cultural diffusion.
+Wheel of Heaven places the expulsion and the long lives in the Age of Cancer (8,850 to 6,690 BCE), which is conjecture.
+Demographers in 2024 called radical life extension “implausible in this century” unless aging is markedly slowed.{{ <cite id="39" text="[39]" title="Olshansky and others, abstract" /> }}
