@@ -187,7 +187,7 @@ Sky and earth lie together until someone forces them apart.
 **A1335** “Origin of death”; **A1335.1** “Origin of death from falsified message”; **A1335.5** “Origin of death: serpent given immortality instead of man. Renews his skin”.
 
 - **Babylonia.** In the {% <wiki slug="epic-of-gilgamesh"> %}Epic of Gilgamesh{% </wiki> %}, on tablets of the seventh century BCE, a serpent carries off the plant that makes the old young, and casts its skin ({% <libref book="gilgamesh-woh"> %}XI 299–307{% </libref> %}).{{ <cite id="22" text="[22]" title="Epic of Gilgamesh, tablet XI" /> }}
-- **Babylonia.** The god Ea gives Adapa wisdom but not eternal life. In heaven Adapa refuses the food and water of life, because Ea has told him they bring death ({% <libref book="adapa-woh"> %}*Adapa* 1:4; 2:29–32, 60–63{% </libref> %}, main tablet fourteenth century BCE).{{ <cite id="23" text="[23]" title="Adapa" /> }}
+- **Babylonia.** The god Ea gives Adapa wisdom but not eternal life. In heaven Adapa refuses the food and water of life, because Ea has told him they bring death ({% <libref book="adapa-woh" chapter={1} verse={4}> %}*Adapa* 1:4{% </libref> %}; {% <libref book="adapa-woh" chapter={2} verse={29}> %}2:29–32{% </libref> %}, {% <libref book="adapa-woh" chapter={2} verse={60}> %}60–63{% </libref> %}, main tablet fourteenth century BCE).{{ <cite id="23" text="[23]" title="Adapa" /> }}
 - **Khoikhoi of southern Africa.** The Moon sends the Hare to say that people will die and rise again as she does, and the Hare reverses the message. The philologist Wilhelm Bleek printed four versions in 1864, one of them published by the missionary H. C. Knudsen in 1848.{{ <cite id="24" text="[24]" title="Bleek, Reynard the Fox in South Africa" /> }}
 
 ## Fire, crafts and tricks
