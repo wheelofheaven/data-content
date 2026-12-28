@@ -1,419 +1,174 @@
 +++
 title = "The Alliance"
 slug = "the-alliance"
-description = "The Alliance is the formal cross-civilizational political body that, on the Wheel of Heaven corpus's reading, structures the long historical relationship between the Elohim civilization and the Eden-lineage human population. It came into being at the post-Flood Noahic covenant, when the exiled Lucifer-faction creators and the surviving humans who had built the ark formalized their joint position against the home-world Council that had ordered the destruction of both. It later expanded — incorporating the Elohim civilization after the Taurus-age pardon, conducting the prophetic missions of the Aries and Piscean ages through indirect contact, and preparing in the Aquarian age for the open return at the embassy that will inaugurate the next phase of the relationship."
+description = "The Alliance is Wheel of Heaven's term for the bond between the Elohim and humankind after the Flood: its name, biblical covenant, treaty studies and critics."
 template = "wiki-page.html"
 toc = true
 
 [extra]
 category = "Cosmology & Framework"
-editorial_pass = "2026-07"
 entry_type = "concept"
 claim_type = "speculative"
 core_claim_ids = ["woh-claim-0045"]
 core_versions = { woh-claim-0045 = "0.1.0" }
-alternative_names = ["the alliance", "the cross-civilizational alliance", "the Eloha-human alliance", "the Noahic alliance", "the covenant partnership"]
+editorial_pass = "2026-12"
 timeline = ["gemini", "taurus", "aries", "pisces", "aquarius"]
+summary = "The Alliance is a term used by Wheel of Heaven for the bond between the Elohim, the creators of humanity in the Raëlian books, and the human beings they made. It takes its name from the French word for the biblical covenant and starts from the promise made to Noah after the Flood. The article gives the passages behind it, the covenants of the Bible, their comparison with ancient treaties, and the earlier use of the word by Jean Sendy."
+alternative_names = ["Alliance between the Elohim and humankind", "L'Alliance (French)"]
+keywords = ["Alliance", "covenant", "berit", "Noah", "Elohim", "Hittite treaties", "Jean Sendy"]
 see_also = [
-    { title = "Council of the Eternals", path = "wiki/council-of-the-eternals", description = "The home-world Council the Alliance formed in opposition to at the Noahic moment." },
-    { title = "Elohim", path = "wiki/elohim", description = "The creator civilization the Alliance binds to the human population." },
-    { title = "Cosmic Chain", path = "wiki/cosmic-chain", description = "The deep-time succession of creator civilizations the Alliance sits within." },
-    { title = "Cosmic Competition", path = "wiki/cosmic-competition", description = "The evaluative framework applied to the humanities the Alliance sponsors." },
-    { title = "Prophet", path = "wiki/prophet", description = "The human intermediaries through whom the Alliance conducted mediated contact." },
+    { title = "Noahic Covenant", path = "/wiki/noahic-covenant/", description = "The covenant of Genesis 9 with Noah and every living creature, and its sign, the bow." },
+    { title = "Abraham", path = "/wiki/abraham/", description = "The patriarch with whom the covenants of Genesis 15 and 17 are made." },
+    { title = "Moses", path = "/wiki/moses/", description = "The prophet through whom the covenant at Sinai is concluded." },
+    { title = "Council of the Eternals", path = "/wiki/council-of-the-eternals/", description = "The governing body of the Elohim in the Raëlian books." },
+    { title = "Satan", path = "/wiki/satan/", description = "The accuser of the Bible, and in the Raëlian books the opponent of the human creation." },
+    { title = "Jean Sendy", path = "/wiki/jean-sendy/", description = "The French author who wrote of an alliance between Noah and visitors from the sky." },
+    { title = "Age of Gemini", path = "/timeline/age-of-gemini/", description = "The world age that the Wheel of Heaven timeline opens with the Flood and the promise." },
+]
+references = [
+    { id = "the-book-which-tells-the-truth", locator = "2:48–78; 5:64", note = "The first dictated Message. Searched with the two later books, in French and in English, for the words of covenant and alliance." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "2:104; 3:219", note = "2:104 belongs to the second dictated Message; 3:219 to The Keys, a text that Raël presents as dictated." },
+    { id = "lets-welcome-the-extraterrestrials", locator = "2:26–28", note = "Raël's account, published in 1979, of further revelations." },
+    { title = "Alliance, Trésor de la langue française informatisé", author = "ATILF, CNRS and Université de Lorraine", url = "https://www.cnrtl.fr/definition/alliance", note = "Read directly, with the page on etymology." },
+    { title = "Berit (covenant), Semantics of Ancient Hebrew Database", author = "Paul Sanders and Michaël N. van der Meer", date = "2025", url = "https://sahd-online.com/words/brith/", note = "Read directly. A dictionary article on the word, its proposed origins and its ancient translations." },
+    { title = "Covenant, The Jewish Encyclopedia, volume 4", author = "Kaufmann Kohler and others", date = "1903", url = "https://www.jewishencyclopedia.com/articles/4714-covenant", note = "Read directly." },
+    { title = "Covenant, Encyclopaedia Judaica", author = "Moshe Weinfeld", date = "2007", url = "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/covenant", note = "Read directly in the online reprint of the second edition; the article goes back to the first edition of 1971." },
+    { title = "Genesis 9:8–17; 15:7–18; 17:1–14; Exodus 2:24; 24:3–8; 2 Samuel 7:12–16; Jeremiah 31:31–34; Luke 22:20", url = "/library/genesis-woh/", note = "Genesis in the Wheel of Heaven translation, the other books in the American Standard Version." },
+    { title = "Against Heresies 3.11.8", author = "Irenaeus of Lyon, translated by Alexander Roberts and William Rambaut", date = "1885", url = "https://www.newadvent.org/fathers/0103311.htm", note = "Read directly." },
+    { title = "Westminster Confession of Faith, chapter 7", date = "1646", url = "https://www.opc.org/wcf.html", note = "Read directly in the text of the Orthodox Presbyterian Church." },
+    { id = "wellhausen-prolegomena", locator = "chapter XI, section I.4", note = "Read directly in the English translation of 1885." },
+    { title = "God's Alliance with Man, Azure 25", author = "Joshua A. Berman", date = "2006", url = "https://azure.org.il/include/print.php?id=131", note = "Read directly." },
+    { title = "Israel and the Assyrians: Deuteronomy, the Succession Treaty of Esarhaddon, and the Nature of Subversion", author = "Carly L. Crouch", date = "2014", locator = "pp. 123–124; 128, note 5", url = "https://www.sbl-site.org/assets/pdfs/pubs/9781628370263_OA.pdf", note = "Read in the open-access edition. Reports Nicholson's God and His People (1986) in the reprint of 2002." },
+    { title = "Ancient Near Eastern Royal Grants and the Davidic Covenant: A Parallel?, Journal of the American Oriental Society 116/4", author = "Gary N. Knoppers", date = "1996", locator = "pp. 670–697", url = "https://doi.org/10.2307/605439", note = "Known from its published abstract." },
+    { title = "On the Expression ṭuppi adê ša dAššur in Neo-Assyrian Prophetic Text K.2401, Archivum Anatolicum 9/2", author = "Selim F. Adalı", date = "2015", locator = "pp. 1–24", url = "https://dergipark.org.tr/tr/download/article-file/770359", note = "In Turkish. Read for its English abstract and its survey of earlier views." },
+    { id = "the-qur-an", locator = "7:172; 33:7", note = "Paraphrased from the Arabic." },
+    { title = "Theology and Economy in the Popol Wuj and Theologia Indorum, Ancient Mesoamerica 34/2", author = "Timothy W. Knowlton", date = "2021", locator = "pp. 476–488", url = "https://doi.org/10.1017/S0956536121000511", note = "Known from its published abstract. Published online in 2021, in print in 2023." },
+    { id = "sendy-cahiers-moise", locator = "second notebook, section VII", note = "First published in 1963. Read in the French digital edition, which has no page numbers; quotations translated here." },
+    { id = "sendy-ces-dieux", locator = "chapter 33", note = "Read in the French digital edition, which has no page numbers; quotations translated here." },
+    { id = "sendy-ere-du-verseau", locator = "chapters 16, 17 and 22", note = "Read in the French digital edition, which has no page numbers; quotations translated here." },
+    { id = "aliens-adored", locator = "p. 83", note = "Read directly for this passage." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Cross-civilizational political body; formal partnership between Eloha and human parties"],
-    ["formation_event", "The Noahic covenant (Genesis 9:8–17), at the post-Flood altar; c. 6,690 BCE on the corpus's chronology, late Age of Gemini"],
-    ["founding_parties", "The exiled Lucifer-faction creators (senior partner); the human Eden-lineage survivors led by Noah (junior partner)"],
-    ["subsequent_expansion", "Extended to include the Elohim civilization following the Taurus-age pardon of the exiled creators, c. 4,000–3,800 BCE"],
-    ["distinguished_from", "The Elohim civilization (~7 billion on the home world); the Council of the Eternals (the home-world ruling body); the Lucifer faction (the dissenting subset of creators); the prophetic tradition (a contact mechanism the Alliance has used)"],
-    ["operational_modes", "Direct contact (pre-Flood through early Aries); indirect contact through prophets (mid-Aries through late Pisces); preparing for open return (Aquarian age)"],
-    ["current_status", "Active; operating in the Aquarian-age preparation phase since 1946; preparing for the open return at the embassy"],
-    ["principal_text", "Genesis 9:8–17 (the Noahic covenant); subsequent Hebrew Bible covenant material (Abrahamic, Mosaic, Davidic); the Hebrew Bible's narrative of alliance-mediated history"],
-    ["principal_framework_source", "*The Book Which Tells the Truth* (Vorilhon/Raël, 1974); developed extensively across the Wheel of Heaven corpus"],
+    ["type", "Term used by Wheel of Heaven"],
+    ["named_after", "French *alliance*, the word for the biblical covenant"],
+    ["parties", "The Elohim; humankind"],
+    ["main_passage", "*The Book Which Tells the Truth* 2:64–66"],
+    ["biblical_background", "Covenants with Noah, Abraham, Israel at Sinai and David"],
+    ["earlier_use", "Jean Sendy, in books of 1963 to 1970"],
 ]
 +++
 
-**The Alliance** is the formal cross-civilizational political body that, on the Wheel of Heaven corpus's reading, structures the long historical relationship between the Elohim civilization and the Eden-lineage human population. It is one of the framework's principal interpretive constructions — the category the corpus uses to organize the Raëlian source material's account of the operational history connecting the Elohim creators with their human creations across the post-Flood millennia. On this reading the Alliance is not a metaphor or a theological abstraction but a historical political entity with a founding moment, founding parties, operations across documented history, and a projected future.
+The **Alliance** is a term used by Wheel of Heaven for the bond between the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}, the creators of life on Earth in the Raëlian books, and the human beings they made.
+It begins with a promise given to {% <wiki slug="noah"> %}Noah{% </wiki> %} after the {% <wiki slug="great-flood"> %}Great Flood{% </wiki> %}.
+The name is the French *alliance*, the usual French word for the covenant of the Bible.
 
-{% <claim type="speculative" id="woh-claim-0045"> %}The Alliance came into being at the post-Flood Noahic covenant, when the exiled Lucifer-faction creators and the surviving humans who had built the ark formalized their joint position against the home-world Council that had ordered the destruction of both.{% </claim> %} Genesis 9:8–17 records the terms — the creators' commitment never to join another destruction of humanity, the humans' commitment to gratitude and recognition through ritual offerings, the rainbow as the covenant's visible sign. The framework reads the passage as the operational record of the Alliance's founding: a private arrangement between two parties who had just acted together against the Council's orders, not the cosmic-theological event the conventional reading imagines.
+The Raëlian books tell of this promise but give it no such name.
+The French writer {% <wiki slug="jean-sendy"> %}Jean Sendy{% </wiki> %} had already spoken of an “alliance” between Noah and visitors from the sky, in books published between 1963 and 1970.
 
-Its subsequent history is one of expansion and transformation. The Taurus-age pardon of the exiled Lucifer-faction creators reintegrated them with the Elohim civilization, extending the Alliance to include the home-world Council and the Eloha population that had previously been adversarial. The Aries-age discovery that the Elohim themselves had been created shifted how the Alliance operated, direct contact giving way to indirect contact through the prophetic tradition. The Piscean-age missions extended its engagement to multiple cultural traditions through Jesus, Muhammad, and the pluriform prophetic strategy. The Aquarian age — opening in 1946, after the atomic threshold of 1945, and marked by the messages Raël received in 1973–1975 — is the age in which the Alliance prepares for its open return at the embassy.
+The background is a series of biblical covenants: with Noah, with {% <wiki slug="abraham"> %}Abraham{% </wiki> %}, with Israel at Sinai and with the house of David.
+Since the 1950s scholars have compared them with the treaties of Hittite and Assyrian kings.
+How old the idea is, and how far the comparison reaches, remains disputed.
 
-The reading is contested. Mainstream historical-critical scholarship treats the covenant material as theological-literary construction rather than the record of a political entity, reading the Noahic covenant as a Priestly-source development of older covenant traditions. Christian theology reads the biblical covenants within salvation history rather than as political arrangements between Elohim and human parties. Within the ancient-astronaut and reinterpretive traditions various readings exist, among which the corpus's Alliance-as-formal-political-body framing is distinctive: it treats the source material's gestures toward an alliance structure — which the Raëlian texts never develop systematically — as the framework for the whole operational history, and makes the Alliance the load-bearing political category organizing the corpus's reading of every subsequent age.
+## Name
 
-## Etymology and naming
+French *alliance* comes from the verb *allier*, “to join”, and is attested from about 1160.
+It covers marriage between families and pacts between states, and in religious use a “pact between God and men”.
+The *Trésor de la langue française*, the standard historical dictionary, describes that pact as concluded with Adam and renewed with Noah, Abraham and the Hebrew people at Sinai; the *nouvelle alliance* is the new covenant of Christianity.{{ <cite id="4" text="[4]" title="Trésor de la langue française, 'Alliance'" /> }}
+English says “covenant” for the biblical pact.
 
-The English "alliance" derives from Old French *aliance* (12th century), from Latin *alligare* ("to bind to") — binding parties together through a formal agreement. The word carries the diplomatic connotations the corpus trades on: a formal arrangement between distinct parties who keep their separate identities but commit to coordinated action, with mutual obligations and benefits.
+Both words translate the Hebrew *berit*, an agreement or obligation, whose origin is disputed.
+The Greek Bible has *diathēkē*, elsewhere the word for a will.{{ <cite id="5" text="[5]" title="Sanders and van der Meer, 'Berit'" /> }}
+The Latin Bible has *testamentum*, from which the Old and New Testaments take their names.{{ <cite id="6" text="[6]" title="Jewish Encyclopedia, 'Covenant'" /> }}
 
-Using "the Alliance" as a proper name is itself an interpretive construction. The Raëlian source material has no such technical term; its vocabulary speaks of "the creators," "the Elohim," "our planet," "the Council," and named figures (Yahweh, Lucifer, Satan), leaving the political structure implied. "The Alliance" is the framework's single term for what the source gestures at but never systematically names.
+## In the Raëlian books
 
-The Hebrew Bible's vocabulary for the underlying material includes:
+The main passage stands in the first Message, words that {% <wiki slug="rael"> %}Raël{% </wiki> %} says were dictated to him in December 1973.
+It retells Genesis 6–9 as a story of human creators.
+Those who had taught humans against orders are exiled on Earth, and they urge the men to bring them food, to show their superiors that “the beings they had created were good” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={48}> %}2:48{% </libref> %}).
+When the home planet decides to destroy life on Earth, the exiles have Noah build the craft that preserves it ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={58}> %}2:58{% </libref> %}).
+After the Flood each side takes something on itself:
 
-- **Bərît** (<span class="hebrew">בְּרִית</span>, "covenant") — the principal Hebrew term for the formal agreement between Elohim and human parties. It appears at Genesis 9:8 (Noahic), Genesis 17 (Abrahamic), Exodus 19–24 (Mosaic, at Sinai), and throughout the Hebrew Bible's covenant material. *Bərît* derives from a root meaning "to cut" or "to bind" — connected to the practice of cutting sacrificial animals in covenant-making ceremonies.
-- **ʿEdâ** (<span class="hebrew">עֵדָה</span>, "congregation, assembly") — used in some passages to designate the human side of the covenant relationship.
-- **Qehal Yhwh** (<span class="hebrew">קְהַל יְהוָה</span>, "the assembly of Yahweh") — used in Deuteronomic passages for the gathered Israelite community in covenant relationship.
+> “Noah committed to giving a share of all the harvests or livestock to the creators for their subsistence.”
+> ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={64}> %}*The Book Which Tells the Truth* 2:64{% </libref> %})
 
-The Greek New Testament renders *bərît* as *diathēkē* (διαθήκη), carrying the added sense of "testament" or "will" that the Latin *testamentum* preserves; the English "Old Testament" / "New Testament" inherits this Greek-Latin framing.
+> “The creators were happy to see that the men wished them well, and promised never to try to destroy them in the future, for they had understood that it was normal for them to want to make progress.”
+> ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={66}> %}2:66{% </libref> %}){{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth 2:48–66" /> }}
 
-"The Alliance" keeps the political-structural character of the underlying reality without the theological connotations "covenant" carries in Christian and Jewish tradition.
+In the same Message the exiles are later pardoned, return home and plead “the cause of their magnificent creation” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={78}> %}2:78{% </libref> %}).
+Raël's account of 1979 puts the pardon earlier, at the decision to send the Flood ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={26}> %}*Let's Welcome the Extraterrestrials* 2:26{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[3]" title="Let's Welcome the Extraterrestrials 2:26" /> }}
 
-## Conventional understanding
+Two other texts give the promise a different reason: the Elohim had learned that they too had been created.
+One is Raël's account of further revelations, published in 1979 ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={28}> %}*Let's Welcome the Extraterrestrials* 2:28{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[3]" title="Let's Welcome the Extraterrestrials 2:26–28" /> }}
+The other is “The Keys”, a text in the book of 1975 that Raël presents as dictated, where they “swore never again to try to suppress us” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={219}> %}*Extraterrestrials Took Me to Their Planet* 3:219{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet 3:219" /> }}
 
-The covenant material the corpus reads as evidence for the Alliance is treated across several scholarly and theological traditions.
+None of the three books calls this an alliance or a covenant, in French or in English.
+The Canadian sociologist Susan J. Palmer, author of the standard study of the movement, does use the word: the Raëlians sought Israel's help for their {% <wiki slug="embassy"> %}embassy{% </wiki> %}, Palmer writes, because “the ancient Israelites had a special covenant with our creators”.{{ <cite id="aliens-adored" text="[21]" title="Palmer, Aliens Adored, p. 83" /> }}
+The Message of 1975 comes nearest to such a bond where it says that the Jews “are our direct descendants on the Earth” and that “a particular destiny is reserved for them” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={104}> %}2:104{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet 2:104" /> }}
 
-### Mainstream historical-critical biblical scholarship
+## Covenants in the Bible
 
-Mainstream historical-critical scholarship treats the covenant material as theological-literary construction reflecting stages of Israelite religious development. The **Noahic covenant** (Genesis 9:8–17) is generally attributed to the Priestly source (P), composed during or after the Babylonian exile (6th century BCE); it reflects post-exilic reflection on the universal scope of divine relationship, extending the covenant to all humanity and all living creatures rather than to Israel alone, with the rainbow as a Priestly theological symbol.
+The {% <wiki slug="noahic-covenant"> %}Noahic Covenant{% </wiki> %} is a promise to every living creature that no flood will destroy the Earth again ({% <libref book="genesis-woh" chapter={9} verse={11}> %}Genesis 9:8–17{% </libref> %}).
+Abraham is promised land and descendants ({% <libref book="genesis-woh" chapter={15} verse={18}> %}Genesis 15{% </libref> %} and {% <libref book="genesis-woh" chapter={17} verse={7}> %}17{% </libref> %}).
+At Sinai Israel accepts a law, and {% <wiki slug="moses"> %}Moses{% </wiki> %} sprinkles the people with “the blood of the covenant” ({% <libref book="exodus" chapter={24} verse={8}> %}Exodus 24:8{% </libref> %}).
+David is promised a lasting dynasty ({% <libref book="2-samuel" chapter={7} verse={16}> %}2 Samuel 7{% </libref> %}).
+The book of Jeremiah announces a “new covenant” ({% <libref book="jeremiah" chapter={31} verse={31}> %}31:31{% </libref> %}), and in Luke, written in the late first century CE, {% <wiki slug="jesus"> %}Jesus{% </wiki> %} uses the phrase at the Last Supper ({% <libref book="luke" chapter={22} verse={20}> %}22:20{% </libref> %}).{{ <cite id="8" text="[8]" title="Biblical passages on the covenants" /> }}
 
-The **Abrahamic covenant** (Genesis 15, 17) is attributed to multiple sources (J, P, and possibly others): the land promise (Genesis 15) is read against the settlement and monarchical periods, the circumcision sign (Genesis 17) against the post-exilic Priestly emphasis on markers of Israelite distinctiveness. The **Mosaic covenant** at Sinai (Exodus 19–24) reflects several periods of development, the covenant code (Exodus 21–23) read as early Israelite legal material and the surrounding narrative as theological elaboration.
+Whether these are several agreements or one is an old question.
+The texts connect them: when Israel groans in Egypt, God “remembered his covenant with Abraham, with Isaac, and with Jacob” ({% <libref book="exodus" chapter={2} verse={24}> %}Exodus 2:24{% </libref> %}).
+The Priestly layer of the Pentateuch, usually dated to the sixth or fifth century BCE, gives three of its turning points a sign each: the Sabbath for the creation, the bow after the Flood, and circumcision for Abraham.{{ <cite id="7" text="[7]" title="Weinfeld, 'Covenant', Encyclopaedia Judaica" /> }}
 
-On this reading the covenants do not refer to political entities of the kind the framework describes; they are constructions reflecting roughly a thousand years of compositional history, their referent the Israelite religious community itself.
+Later readers have counted differently.
+Irenaeus, bishop of Lyon, about 180 CE, counted four covenants “given to the human race”, under Adam, Noah, Moses and the Gospel.{{ <cite id="9" text="[9]" title="Irenaeus, Against Heresies 3.11.8" /> }}
+The Westminster Confession of 1646, a founding text of the Presbyterian churches, teaches one covenant of grace, “one and the same, under various dispensations”.{{ <cite id="10" text="[10]" title="Westminster Confession 7.5–6" /> }}
+On the Jewish side the *Jewish Encyclopedia* (1903) states that Judaism “knows of no other than the old Sinaitic covenant”, and that Christianity read a new religious order into Jeremiah's words.{{ <cite id="6" text="[6]" title="Jewish Encyclopedia, 'Covenant'" /> }}
 
-### The ancient Near Eastern covenant tradition
+## Covenant and treaty
 
-Comparative scholarship has identified parallels between the covenant material and the ancient Near Eastern treaty tradition, particularly the **Hittite suzerain-vassal treaties** of the 14th–13th centuries BCE, whose form runs preamble, historical prologue, stipulations, deposit-and-public-reading provisions, divine witnesses, and blessings and curses. The similarities — particularly with the Mosaic covenant in Deuteronomy — have been documented since George E. Mendenhall's *Law and Covenant in Israel and the Ancient Near East* (1955); the mainstream position is that the Hebrew material drew on the treaty tradition's patterns while expressing its own theological content.
+Julius Wellhausen, the German scholar who gave the source theory of the Pentateuch its classic form, held in 1878 that the bond between YHWH and Israel was at first “a natural one”.
+The idea of a covenant with conditions grew out of the preaching of the prophets under the Assyrian threat, and became central after King Josiah's reform in the late seventh century BCE.{{ <cite id="wellhausen-prolegomena" text="[11]" title="Wellhausen, Prolegomena, chapter XI, section I.4" /> }}
 
-The corpus reads the parallel as significant: those shared features are exactly what a formal political alliance between distinct parties would produce, so it reads the covenants' underlying referent as itself a diplomatic-political agreement rather than a purely theological one.
+In 1954 the American scholar George Mendenhall compared the covenant at Sinai with treaties that Hittite kings imposed on lesser kings in the fourteenth and thirteenth centuries BCE.
+These treaties name the overlord, recall his past favors, set out the terms, call on divine witnesses, and end with blessings and curses.
+Moshe Weinfeld of the Hebrew University found the pattern clearest in Deuteronomy, whose curses ({% <libref book="deuteronomy" chapter={28} verse={15}> %}chapter 28{% </libref> %}) match those in the treaty that the Assyrian king Esarhaddon imposed in 672 BCE.
+He compared the promises to Abraham and David with grants that kings gave to loyal servants.{{ <cite id="7" text="[7]" title="Weinfeld, 'Covenant', Encyclopaedia Judaica" /> }}
+Joshua Berman of Bar-Ilan University, in an essay entitled “God's Alliance with Man” (2006), calls the treaty between a great king and a subordinate king “the correct model for understanding covenant”.{{ <cite id="12" text="[12]" title="Berman, 'God's Alliance with Man'" /> }}
 
-### Christian theological tradition
+Others see less in the comparison.
+The Oxford Old Testament scholar Ernest Nicholson (1986) warned against reading too many biblical texts as treaty language, since much of their cursing belongs to a wider tradition.
+The biblical scholar Carly Crouch concluded in 2014 that a specifically Assyrian source for Deuteronomy is “difficult, perhaps impossible, to demonstrate”.{{ <cite id="13" text="[13]" title="Crouch, Israel and the Assyrians, pp. 123–124; 128, note 5" /> }}
+Gary Knoppers, a historian of ancient Israel, argued in 1996 that the royal grants are no true parallel to the promises to David, and that most of them were conditional.{{ <cite id="14" text="[14]" title="Knoppers, 'Ancient Near Eastern Royal Grants', abstract" /> }}
+These studies treat the covenant as the form in which Israel understood its bond with its god; Berman speaks of an “international treaty metaphor”.{{ <cite id="12" text="[12]" title="Berman, 'God's Alliance with Man'" /> }}
 
-Christian theology has elaborated the covenant material across several frameworks. **Federal (covenant) theology**, developed in the Reformed Protestant tradition (Cocceius, the Westminster divines), reads the whole biblical narrative through three covenants: the **covenant of redemption** (within the Trinity), the **covenant of works** (with Adam in Eden), and the **covenant of grace** (with Abraham, Moses, David, culminating in Christ). **Dispensational theology** (19th-century Anglo-American; Darby, Scofield) reads the narrative through distinct dispensations, the covenants marking their transitions and carrying distinct scopes — the Noahic for all humanity, the Abrahamic for Israel, the New for the Church. **Catholic sacramental theology** sets the covenants within the Church's sacramental life, fulfilled in Christ and continued in the sacraments.
+## Pacts with gods elsewhere
 
-The corpus adopts none of these: it reads the covenants as historical-political agreements, not theological constructions within a salvation-historical narrative. The Christian frameworks are registered as major developments that shaped Western religious consciousness across two millennia, not as accounts of what the covenants actually were.
+Weinfeld, in an article that goes back to 1971, wrote that “the idea of a covenant between a deity and a people is unknown from other religions and cultures”.{{ <cite id="7" text="[7]" title="Weinfeld, 'Covenant', Encyclopaedia Judaica" /> }}
+The nearest Mesopotamian case concerns a king: a tablet of prophecies for Esarhaddon speaks of a *ṭuppi adê ša Aššur*, a “treaty tablet of Ashur”, usually explained as a treaty between the king and the god Ashur.
+The Turkish historian Selim Adalı notes that the phrase may instead be a title for the prophecy itself.{{ <cite id="15" text="[15]" title="Adalı, 'On the Expression ṭuppi adê ša Aššur'" /> }}
 
-### Jewish covenant theology
+In the {% <libref book="quran"> %}Qur'an{% </libref> %} (seventh century CE) all the descendants of Adam acknowledge God as their Lord before they are born (7:172), and Noah is among the prophets from whom God takes a pledge (33:7).{{ <cite id="the-qur-an" text="[16]" title="Qur'an 7:172; 33:7" /> }}
 
-Jewish tradition treats the covenant material as foundational to Jewish self-understanding. **Rabbinic covenant theology** makes the covenants the basis of the people's relationship with God, with halakhic observance as their ongoing fulfillment; the Mishnah and Talmud develop covenant themes (circumcision, Sabbath, dietary laws, festival observance) as its practical content. **Medieval Jewish philosophy** (Maimonides, Halevi, Crescas) sets the material within philosophical frameworks — covenant obligation and natural law, particularism and universal truth. **Modern Jewish thought** (Buber, Heschel, Soloveitchik, Plaskow) continues it in contemporary contexts: ethics, gender, political Zionism, interfaith dialogue. As with the Christian frameworks, the corpus registers this as major intellectual work, not an account of what the covenants actually were.
+Students of ancient Maya religion often speak of “covenants” in which human beings repay by ritual a first debt to the gods.
+The anthropologist Timothy Knowlton cautioned in 2021 that this picture, drawn from modern fieldwork, overlooks what Christian missions of the sixteenth century taught about debt.
+In the *Popol Wuj*, a creation story written down by the K'iche' Maya elite in the same century, Knowlton finds “reciprocal obligations between different beings within an ontological hierarchy”.{{ <cite id="17" text="[17]" title="Knowlton, 'Theology and Economy in the Popol Wuj', abstract" /> }}
 
-## In primary sources
+## Jean Sendy
 
-The Raëlian source material is the framework's principal evidence for the Alliance, distributed across *The Book Which Tells the Truth* and *Extra-Terrestrials Took Me to Their Planet*; the Wheel of Heaven corpus develops the systematic reading.
+Sendy (1910–1978) read the Elohim of Genesis as space travelers before Raël's first book appeared.
+In *Les cahiers de cours de Moïse* (1963) he suggested that the “alliance” of Genesis 9 consisted in handing Noah the scientific records saved in the ark, on condition that they be disclosed only gradually, through the prophets.{{ <cite id="sendy-cahiers-moise" text="[18]" title="Sendy, Les cahiers de cours de Moïse, second notebook, VII" /> }}
+In 1969 he called Noah “the man who signed the alliance with the Celestials”.{{ <cite id="sendy-ces-dieux" text="[19]" title="Sendy, Ces dieux qui firent le ciel et la terre, chapter 33" /> }}
+In *L'Ère du Verseau* (1970) the two triangles of the {% <wiki slug="star-of-david"> %}Seal of Solomon{% </wiki> %}, one for the heavens and one for humankind, are interlaced “to recall the promised ‘alliance’”.
+He expected its sign, the bow, to be found on the Moon, and wrote that if it were not, he would have read the tradition wrongly.{{ <cite id="sendy-ere-du-verseau" text="[20]" title="Sendy, L'Ère du Verseau, chapters 16, 17 and 22" /> }}
 
-### The Noahic covenant material
+## In Wheel of Heaven
 
-The Raëlian account of the Noah narrative — the ark's construction, the Flood, and the post-Flood altar where the relationship between the exiled creators and Noah's family was established — is the principal source for the founding. The source does not develop the political-structural reading; reading the Noahic covenant as the founding moment is interpretive construction on its gestures.
+Wheel of Heaven uses the name for one relationship that runs through many episodes.
+{% <claim type="speculative" id="woh-claim-0045"> %}It was formed after the Flood between the exiled creators and the people they had saved, outlasted the exiles' pardon, and stands behind the later dealings of the Elohim with humankind{% </claim> %}.
+The books narrate these episodes separately; the single bond and its name are the site's reading.
 
-The Genesis 9:8–17 text itself records the covenant terms:
-
-> *"Then Elohim said to Noah and to his sons with him, 'Behold, I establish my covenant with you and your descendants after you, and with every living creature that is with you, the birds, the cattle, and every beast of the earth with you, as many as came out of the ark.... I establish my covenant with you, that never again shall all flesh be cut off by the waters of a flood, and never again shall there be a flood to destroy the earth.' And Elohim said, 'This is the sign of the covenant which I make between me and you and every living creature that is with you, for all future generations: I set my bow in the cloud, and it shall be a sign of the covenant between me and the earth.'"* (Genesis 9:8–13, RSV-modified)
-
-The framework's reading of this passage:
-
-- The "Elohim" who establish the covenant are the exiled Lucifer-faction creators, not the home-world Council, which was not present at the altar and learned only later, by observation, that life had survived.
-- The commitment "never again to destroy the earth" reverses the Council's order to destroy the human creation — meaningful precisely because the exiled creators had just refused to carry that order out.
-- The parties are mutual: the creators commit to non-destruction, the humans (through the burnt offerings of Genesis 8:20) to gratitude and recognition. Both carry obligations.
-- The rainbow is the covenant's visible sign — seen by both parties in the shared sky above the new continents, marking the partnership's formal beginning.
-
-### The subsequent covenant material
-
-The framework reads the later biblical covenants (Abrahamic, Mosaic, Davidic, New) as successive re-formations of the original Noahic Alliance.
-
-**The Abrahamic covenant** (Genesis 15, 17) extends the relationship to a genealogical line through which the alliance's work would proceed; its terms — the land promise, the descendants promise, the divine-name disclosure, the circumcision sign — are read as the alliance's arrangements with the Abrahamic line for the post-Babel period.
-
-**The Mosaic covenant** at Sinai (Exodus 19–24) reformulates the relationship for the Israelite people, the Decalogue and covenant code setting out their obligations. The framework reads the narrative's operational detail — the cloud and fire, the trumpet sounds, the topography — as the record of an alliance contact event rather than theophanic mythology.
-
-**The Davidic covenant** (2 Samuel 7) extends the relationship to the Davidic monarchy, establishing the messianic line through which later interventions (Jesus) would proceed.
-
-**The New Covenant**, announced in Jeremiah 31:31–34 and inaugurated by Jesus, is read as the reformulation for the Piscean age, extending the earlier Israelite framing to the humanity the Piscean universal mission would reach.
-
-**The Aquarian-age covenant** is the next reformulation, which the open return at the embassy will inaugurate. The source does not name it, but the pattern — each major age opening with a covenant reformulation — implies one.
-
-### The Council-vs-Alliance political structure
-
-The Raëlian account of the Council's interventions across post-Flood history is the framework's principal evidence for the Council-vs-Alliance structure.
-
-- **The Tower of Babel** (Genesis 11:1–9) — the Council's intervention against the Alliance's reconstruction project, scattering its scientific elite to prevent interstellar capability.
-- **The Sodom and Gomorrah strike** (Genesis 18–19) — the Council's targeted action against a human rebel movement that had turned alliance-transmitted technology to offensive purposes.
-- **The Egyptian-bondage and Exodus events** — alliance interventions on behalf of the Israelite party.
-- **The Mosaic period** — the alliance operating in direct-contact mode with Moses as principal human partner.
-
-The pattern is the framework's evidence for the structure: the Council intervenes against alliance-mediated projects that exceed its tolerance for human technological development; the Alliance protects its partners and works within the constraints the Council imposes.
-
-### The Aries-age policy shift
-
-The Raëlian description of the Aries-age shift from direct to indirect contact is the framework's principal evidence for this transformation. The source's phrase: *"the creators began to use increasingly discreet means of communicating with humans... This was the beginning of a gigantic experiment throughout the galaxy in which several humanities are in competition. The creators decided to appear less often, while at the same time reinforcing the authority and reputation of their ambassadors - the prophets - by using miracles."*
-
-The framework reads this as the transition from the direct-contact mode of the pre-Aries operations to the indirect-contact mode of the later Aries, Pisces, and early Aquarius operations, with the prophetic tradition becoming the principal mechanism of contact.
-
-### The Aquarian-age opening
-
-The Raëlian account of the 1973 Clermont-Ferrand contact, the 1975 Périgord contact, and the Aquarian-age opening is the framework's evidence for the Alliance's preparation for the open return. Its descriptions of the alliance craft, the meeting with Yahweh and the resurrected prophets, the embassy specifications, and the Aquarian-age program are the principal source for the Alliance's current operations.
-
-## The concept's content
-
-### The Alliance as cross-civilizational
-
-The Alliance is **cross-civilizational** in a strict sense: not an internal body of the Elohim civilization (that is the Council of the Eternals), nor of the human Eden lineage (the Israelite and related institutions), but a **partnership between** the Eloha and human parties that keeps the distinct identity of each. Unusually, it is not confined to one civilization and has endured roughly 8,500 years from the Noahic founding — where such arrangements are normally temporary treaties — its membership transforming while its core character held. That character yields three features:
-
-- **Bilateral obligation**: the Eloha party commits to support and protect the human party; the human party to recognize and cooperate with it.
-- **Bilateral benefit**: the humans receive protection, teaching, and developmental support otherwise unavailable; the Eloha get the Earth project accomplished through their partners.
-- **Bilateral identity preservation**: neither party becomes the other; the partnership joins distinct civilizations rather than merging them.
-
-### The Alliance's transformation across history
-
-The Alliance's structure has been transformed repeatedly:
-
-**Phase I — Foundation (post-Flood Gemini, c. 6,690 BCE)**. Founded at the Noahic altar between the exiled Lucifer-faction creators (senior partner, ~70 surviving Eloha exiles) and Noah's family (junior partner, the surviving Eden-lineage humans), both acting in defiance of the Council that had ordered their destruction.
-
-**Phase II — Open conflict (late Gemini, c. 6,500–4,800 BCE)**. Open conflict with the Council through the Tower of Babel and the war in heaven; the Alliance's scope grows under the exiled creators' teaching even as the Council moves to scatter (Babel) and then destroy (the war in heaven).
-
-**Phase III — Pardon and reintegration (early-to-mid Taurus, c. 4,000–3,800 BCE)**. The Council pardons the exiled creators and takes them home to advocate for their human creation; the senior partner is reabsorbed into the Elohim civilization, which — Council included, increasingly persuaded of the creation's value — becomes the senior partner. Reintegration is partial and the Council stays cautious, but the open conflict ends.
-
-**Phase IV — Long quiet and discipline (mid-to-late Taurus, c. 3,800–2,200 BCE)**. A "long quiet" across most of Taurus, the creators no longer continuously present and the human partners running their own affairs; Sodom and Gomorrah (c. 2,000 BCE) shows the Council still willing to use force against projects exceeding its tolerance.
-
-**Phase V — Aries-age direct contact (early Aries, c. 2,160–1,200 BCE)**. Direct-contact operations resume with the Abrahamic-Mosaic-Davidic line — the liberation from Egypt, the Sinai covenant, the Conquest, the Israelite monarchy — the Hebrew Bible's most operationally detailed narrative.
-
-**Phase VI — Aries-age indirect contact (mid-to-late Aries, c. 1,200 BCE – 0 CE)**. After the discovery that the Elohim themselves had been created (treated more fully in the [Cosmic Chain](../cosmic-chain/) entry), contact shifts to the prophetic tradition; the major Hebrew prophets (Elijah, Isaiah, Jeremiah, Ezekiel, Daniel) serve as ambassadors and direct operations grow rare.
-
-**Phase VII — Piscean-age pluriform mission (early Pisces, c. 0–700 CE)**. Intervention through Jesus, extended through Muhammad and the pluriform prophetic strategy — a mission built for the universal-distribution requirements of the post-Aries age.
-
-**Phase VIII — Piscean-age silence (mid-to-late Pisces, c. 700–1945 CE)**. Direct interventions grow rare as the alliance lets humanity develop on its own. Of later figures, only Joseph Smith is named, in Raël's own commentary, among the prophets the movement recognises (LWTE 3:27); the corpus registers other modern movements, such as the Bábí and Bahá'í faiths, in their own terms.
-
-**Phase IX — Aquarian-age opening (1946–present)**. The atomic threshold of 1945 precedes the opening of the age in 1946; the alliance resumes more direct contact through Raël (the 1973–1975 contacts) and prepares the embassy for the open return.
-
-**Phase X — Aquarian-age open return (forthcoming)**. The open return at the embassy will bring the largest transformation since the Taurus-age pardon, moving the Alliance from indirect operation to formal open relations centered on the embassy.
-
-### The Alliance's current composition
-
-The Alliance's current composition (2026):
-
-**The Eloha senior partner**:
-- The Council of the Eternals — the home-world ruling body of approximately 700 members (treated more fully in the [Council of the Eternals](../council-of-the-eternals/) entry)
-- The home-world population — approximately 7 billion individuals
-- The resurrected prophets living on the Planet of the Eternals
-- The operational personnel currently engaged in Earth operations
-
-**The human junior partner**:
-- The Raëlian movement, as the formal contemporary partnership
-- The Eden-lineage population (descendants of the post-Flood Israelite tradition, broadly construed)
-- Other human populations that have received alliance-mediated communication across the post-Flood ages
-- All humanity, in the Aquarian-age universal-extension sense
-
-The composition has widened across history and, in the Aquarian-age expectation, will extend to all humanity through the open return; the Raëlian movement's role is preparatory — cultivating receptivity and building the embassy.
-
-### The Alliance's operational modes
-
-Three operational modes recur. **Direct contact** — officers (the exiled Lucifer-faction creators) present on Earth face-to-face — spans the founding period, the patriarchs (Abraham, Isaac, Jacob), and the early Mosaic period (Moses, Joshua). **Indirect contact through prophets** — officers absent, working through prophets — spans the Hebrew prophetic tradition (Elijah onward) and the Piscean missions (Jesus, Muhammad). **Open formal relations** — the mode the Aquarian open return will inaugurate — is not yet operational, its features projected from the source's account of the embassy.
-
-## Application across the corpus
-
-The Alliance is the load-bearing political category organizing the corpus's reading of every age.
-
-### The corpus's narrative structure
-
-The corpus's narrative is structured age by age by the Alliance's operations:
-
-- Pre-Alliance (Capricorn through Cancer): the creator-team operations, the Eden disclosure, the post-Eden settlement, the antediluvian Eden civilization
-- Foundation and early development (Gemini): the Flood, the Noahic founding, the Tower of Babel conflict, the war in heaven
-- Expansion and discipline (Taurus): the pardon, the long quiet, the Sodom strike, the Abrahamic continuity
-- Direct-contact missions (early Aries): the Mosaic operation, the Sinai covenant, the Conquest, the monarchy
-- Indirect-contact missions (late Aries): the prophetic tradition, the Persian and Greek cultivation, the Axial Age coordinated missions
-- Pluriform mission (Pisces): the Christic mission, the Islamic mission, the medieval and modern minimal presence
-- Open return (Aquarius): the atomic threshold, the Raëlian opening, the embassy preparation, the planned open return
-
-The Alliance is therefore the principal narrative thread through the corpus.
-
-### The Alliance and the prophetic tradition
-
-Across the indirect-contact period the prophets were the Alliance's operational mechanism — human partners commissioned for particular missions, so the framework's reading of any prophet (Moses, Elijah, Isaiah, Jesus, Muhammad, Raël) turns on that prophet's role in the Alliance operations of the time. See the [Prophet](../prophet/) entry for the tradition itself.
-
-### The Alliance and the cosmic-competition framework
-
-The Alliance is the form the alliance-with-humanity dimension of the cosmic-competition framework takes in Earth's case. That framework (treated more fully in the [Cosmic Competition](../cosmic-competition/) entry) reads the cosmic situation as multiple parallel humanities evaluated against criteria of moral and scientific maturity, each shaped by the alliance's operations on its world. Other humanities have presumably had their own arrangements; the Alliance is Earth-specific in composition while being one instance of that pattern.
-
-### The Alliance and the Aquarian-age opening
-
-The Aquarian age is the Alliance's largest transformation since the Taurus-age pardon — the 1945 atomic threshold, the 1973–1975 Raëlian opening after the long Piscean silence, the embassy preparation, and the coming return that replaces prophetic mediation with formal open relations. The [Apocalypse](../apocalypse/) entry treats these developments in detail.
-
-## Distinguishing from adjacent concepts
-
-The Alliance must be distinguished from several adjacent concepts.
-
-### The Alliance vs. the Elohim civilization
-
-The Elohim civilization is the home-world population of approximately 7 billion; the Alliance is a cross-civilizational body whose Eloha membership is a subset of it. That membership has changed: in the founding period (Noahic to late Gemini) it was the exiled Lucifer faction, a minority opposed to the Council; after the Taurus-age pardon it extended to the whole civilization, the Council now part of the Alliance rather than against it. See [Elohim](../elohim/) for the civilization itself.
-
-### The Alliance vs. the Council of the Eternals
-
-The Council of the Eternals is the home-world ruling body of approximately 700 members; the Alliance is a different structure that includes humans as partners and originally formed in opposition to the Council. That opposition drove much of the Alliance's history — its founding against the Council's order to destroy the human creation, the late Gemini war between them, the Taurus-age pardon reconciling the Council with the exiled Lucifer faction, and the subsequent operation under the Council's authorization. The relationship is now cooperation rather than opposition, but the distinction holds: the Alliance is wider than the Council and contains it. See [Council of the Eternals](../council-of-the-eternals/).
-
-### The Alliance vs. the Lucifer faction
-
-The Lucifer faction is the dissenting subset of the Israel team that conducted the Eden disclosure and was exiled; the Alliance is the partnership it entered — as senior partner, in its post-Flood capacity — with the surviving humans at the Noahic covenant. Its role was foundational: the faction built the ark, supervised the Flood, conducted the post-Flood reseeding, and stood at the Noahic altar with Noah's family, so the Alliance's founding was its political achievement. After the Taurus-age pardon the faction was reintegrated with the Elohim civilization and the senior partnership extended to the once-adversarial Council; the Lucifer faction persisted as a body of individuals (Lucifer and his members) even as the Alliance's composition outgrew the original founding party. See [Lucifer](../lucifer/).
-
-### The Alliance vs. the prophetic tradition
-
-The prophetic tradition is the mechanism through which the Alliance conducted its indirect-contact work across the post-Aries period; the Alliance is the political body, the prophets the human partners it commissions for particular missions, each reflecting the Alliance strategy of its period. See [Prophet](../prophet/).
-
-### The Alliance vs. the covenant
-
-The covenant tradition is the textual-religious record of the Alliance's formal-agreement moments; the Alliance is the body those moments belong to. Preserved principally in the Hebrew Bible's Genesis-through-Deuteronomy narrative, each covenant — Noahic, Abrahamic, Mosaic, Davidic, New, Aquarian — is one such moment, and the Alliance is the body that made them and operates between them. Individual covenants are treated in the [Genesis](../genesis/), [Hebrew Bible](../hebrew-bible/), and related entries.
-
-## Modern reinterpretations
-
-The Alliance is largely the corpus's own construction, not a category developed elsewhere. The principal modern engagements with the underlying material:
-
-### Sendy on the alliance structure
-
-**Jean Sendy** is the framework's principal scholarly antecedent. His *Ces dieux qui firent le ciel et la terre* (1969) and *La lune, clé de la Bible* (1968) treat the covenant material as the record of an actual political relationship between identifiable parties — the Elohim creators and the Hebrew people — rather than theological-mythological construction. His contributions include reading *bərît* as an actual diplomatic agreement, recognizing the covenant material's parallels to ancient Near Eastern treaty traditions, and treating the Hebrew Bible as preserving recoverable political-historical content. The framework extends him, specifying that relationship as the cross-civilizational body developed here.
-
-### Biglino on the operational political structure
-
-**Mauro Biglino** develops a related reading across his works. His strict-translational method reads covenant vocabulary (*bərît*, *kāḇôḏ*, *malʾāḵ*) as referring to physically embodied beings within political-operational arrangements — broadly compatible with the framework at the methodological level and overlapping on many lexical points. The two diverge on the Cain-as-serpent-lineage hypothesis (treated in the [Serpent](../serpent/) entry) and other interpretive points, but on the Alliance itself the framework simply supplies fuller structural development of the cross-civilizational body Biglino's reading also implies.
-
-### Wallis on the alliance and the Eden conspiracy
-
-**Paul Anthony Wallis**'s *The Eden Conspiracy* (2024) and wider work engage the alliance-structure material closely — reading the Eden crisis structurally (the disagreement between the senior authority and the dissenting faction as the underlying conflict), treating the post-Eden settlement as producing the exile arrangement, and reading the alliance-with-humanity material as preserving political content. Wallis is broadly compatible with the corpus and offers accessible recent engagement with material the framework develops through the Sendy-Raëlian tradition.
-
-### Mainstream covenant theology and historical-critical scholarship
-
-Treated under *Conventional understanding* above. The corpus disagrees structurally — reading the material as historical political entities where the mainstream reads theological-literary construction — but does not treat the mainstream as simply wrong: its approaches produce real results within their own framing, and the framework engages them as work its reading complements rather than dismisses. In sum, the Alliance reading aligns with Sendy and Wallis on the covenant material as political-historical content and with Biglino at the lexical level, stands apart from mainstream historical-critical, Christian, and Jewish covenant theology, and offers the Alliance-as-cross-civilizational-body construction as its own contribution.
-
-## Comparative observations
-
-Cross-civilizational alliance structures and covenant traditions appear across many cultural-religious contexts. The corpus reads this cross-cultural pattern as evidence of operational realities that several traditions preserve in fragmentary form.
-
-### The ancient Near Eastern covenant tradition
-
-The most developed comparative case is the **ancient Near Eastern covenant tradition** — the Hittite suzerain-vassal treaty form and the wider Mesopotamian treaty literature, preserved across the Hebrew Bible's covenant material with close fidelity as the Israelite tradition adapted the inherited form to its own theological content. Where the mainstream reads borrowing, the corpus reads a similar underlying referent: a formal agreement between distinct parties. The specific parallels include:
-
-- **The preamble** — identification of the parties
-- **The historical prologue** — the parties' prior relationship (the Mosaic covenant's "I am the Yahweh your Elohim who brought you out of the land of Egypt" parallels the Hittite preamble directly)
-- **The stipulations** — the terms of the agreement
-- **The deposit and public-reading provisions** — the agreement kept in a set location (the Ark of the Covenant) and read publicly (the Deuteronomic covenant-renewal ceremonies)
-- **The divine witnesses** — cosmic powers invoked as witnesses
-- **The blessings and curses** — consequences for compliance and non-compliance (Deuteronomy 28 follows the Hittite pattern directly)
-
-Mainstream scholarship has documented this fidelity extensively; the corpus reads it as evidence that the covenant material reflects an actual political-agreement structure.
-
-### Mesopotamian treaty traditions
-
-The wider **Mesopotamian treaty tradition** preserves parallel material: **Sumerian and Akkadian treaty texts**, whose formal-agreement structures provide the context in which the Hittite form developed; **the Esarhaddon Vassal Treaties** (early 7th century BCE), a Neo-Assyrian tradition with direct parallels to the Deuteronomic covenant that some scholars read as its source, with Yahweh replacing the Assyrian king as suzerain; and **the Mari and Tell el-Amarna correspondence**, diplomatic-political material with further covenant parallels. The corpus reads this as the cultural-political background against which the covenant material developed, the Noahic founding and its Abrahamic and Mosaic re-formations drawing on the region's inherited diplomatic vocabulary.
-
-### Greek and Roman alliance traditions
-
-The **Greek tradition** of *symmachia* (συμμαχία, "fighting together") and *philia* (φιλία, "friendship") supplied the vocabulary for Greek alliance arrangements (the Delian League, the Peloponnesian League, the Hellenistic kingdoms), with material on bilateral and multilateral structures, city-states as parties to formal agreements, religious oaths, and procedures for dissolution and renewal. The **Roman tradition** of *foedus* (treaty) and *amicitia* (friendship) built the legal infrastructure for Roman arrangements (the Italian alliances, the provincial arrangements, the imperial structures), with an elaborate treaty-making apparatus, distinct categories of allied states (*foederati*, *socii*, *amici*), and treaty obligation integrated into Roman legal thought. The corpus reads both as parallel developments rather than memories of the Alliance — their resemblances products of the shared logic of formal agreements between distinct parties.
-
-### Hindu cosmic-divine alliance traditions
-
-The Hindu tradition preserves cosmic-divine alliance material. The **deva-asura** opposition — devas (gods) against asuras (anti-gods, demons in later tradition), their conflicts elaborated in the *samudra-manthana* (churning of the ocean) and the divine battles of the Puranas — is the foundational cosmic-political division of Vedic and post-Vedic tradition, suggestively parallel to the Alliance-vs-Council opposition of the pre-pardon period. The **avatar tradition** — Vishnu (or other deities) descending at particular moments to restore cosmic order, as Rama, Krishna, Buddha, and the awaited Kalki — parallels the prophetic-mediation reading; the corpus reads it as fragmentary memory of alliance-mediated interventions in the Indian subcontinent, its framing the tradition's own.
-
-### Buddhist sangha and the bodhisattva tradition
-
-The Buddhist tradition preserves cosmic-spiritual alliance material through the **sangha** (the community of practitioners) and the **bodhisattva** tradition (figures who, having reached enlightenment, remain to help others toward liberation). The sangha parallels the Alliance as a formal community with obligations and benefits, organized around a teacher-student relationship across generations, its ordination procedures and *vinaya* monastic code developed within the Indian religious context. The bodhisattva tradition parallels the prophetic-mediation reading — bodhisattvas as mediators between the cosmic order and the practitioners they assist — and the corpus reads it as fragmentary memory of alliance-mediated interventions in the Buddhist context.
-
-### Indigenous American treaty traditions
-
-Various **indigenous American traditions** preserve alliance-treaty material. The **Iroquois Confederacy** (the Haudenosaunee, the Six Nations), with its *Great Law of Peace* founding the multi-nation federation, parallels the Alliance as a formal cross-body arrangement organized around covenant-making moments preserved in tradition; **Plains tribes' alliance traditions** preserve inter-tribal confederations, and the **Pacific Northwest potlatch** preserves formal alliance-establishing ceremonies with covenant-like features. Given the temporal distance from the Alliance's founding, the framework claims no direct memory-preservation here, only parallels evidencing a broad human pattern of formalizing political-cosmic relationships through covenant structures.
-
-### Theological-political alliance traditions: the broader pattern
-
-Beyond these, the framework registers a wider pattern of **theological-political alliance traditions** — formal arrangements between human communities and divine or quasi-divine figures, foundational to a community's identity and survival:
-
-- **Egyptian pharaonic-divine alliance traditions** — the pharaoh as the gods' earthly representative
-- **Mesopotamian city-deity alliance traditions** — cities and their patron deities structuring political-religious life
-- **Ancient Near Eastern royal-divine adoption traditions** — the divine adoption of kings, establishing royal authority
-- **Chinese mandate of heaven tradition** — the dynasty and Heaven, the mandate's withdrawal justifying dynastic change
-- **African sacred-kingship traditions** — kings and ancestral or divine figures, varying by tradition
-
-The corpus reads this as a universal human recognition of formal arrangements between communities and the cosmic powers. The Alliance is one instance — distinguished by the claim that it names an actual cross-civilizational political body rather than a theological-conceptual construction.
-
-### The convergence
-
-The corpus's working position is that this global recurrence is meaningful as evidence of operational realities that each tradition preserves in its own framing. The Alliance is the Earth-specific instance — the arrangement between the Eloha civilization and the Eden-lineage population — for which the cross-cultural pattern supplies comparative-religious context.
-
-## See also
-
-- [Elohim](../elohim/)
-- [Council of the Eternals](../council-of-the-eternals/)
-- [Lucifer](../lucifer/)
-- [Yahweh](../yahweh/)
-- [Satan](../satan/)
-- [Noah](../noah/)
-- [Great Flood](../great-flood/)
-- [Genesis](../genesis/)
-- [Hebrew Bible](../hebrew-bible/)
-- [Prophet](../prophet/)
-- [Apocalypse](../apocalypse/)
-- [Embassy](../embassy/)
-- [Cosmic Competition](../cosmic-competition/)
-- [Cosmic Chain](../cosmic-chain/)
-- [Antediluvian](../antediluvian/)
-- [Tower of Babel](../babel/)
-- [Sodom and Gomorrah](../sodom-and-gomorrah/)
-- [Abraham](../abraham/)
-- [Moses](../moses/)
-- [Jesus](../jesus/)
-- [Muhammad](../muhammad/)
-- [Raël](../rael/)
-- [Age of Gemini](../../timeline/age-of-gemini/)
-- [Age of Taurus](../../timeline/age-of-taurus/)
-- [Age of Aries](../../timeline/age-of-aries/)
-- [Age of Pisces](../../timeline/age-of-pisces/)
-- [Age of Aquarius](../../timeline/age-of-aquarius/)
-- [Jean Sendy](../jean-sendy/)
-- [Mauro Biglino](../mauro-biglino/)
-- [Paul Anthony Wallis](../paul-wallis/)
-
-## References
-
-Vorilhon, Claude (Raël). *The Book Which Tells the Truth* (1974); collected in *Message from the Designers*.
-
-Vorilhon, Claude (Raël). *Extra-Terrestrials Took Me to Their Planet* (1975); collected in *Message from the Designers*.
-
-Sendy, Jean. *Ces dieux qui firent le ciel et la terre*. Robert Laffont, 1969. English: *Those Gods Who Made Heaven and Earth*. Berkley, 1972.
-
-Sendy, Jean. *La lune, clé de la Bible*. Julliard, 1968.
-
-Biglino, Mauro, and Giorgio Cattaneo. *The Naked Bible: The Truth About the Most Famous Book in History*. Uno, 2022.
-
-Wallis, Paul Anthony. *The Eden Conspiracy*. 6th Books, 2024.
-
-*Biblia Hebraica Stuttgartensia*. Deutsche Bibelgesellschaft, 4th rev. ed., 1997.
-
-Sarna, Nahum. *Genesis: The JPS Torah Commentary*. Jewish Publication Society, 1989.
-
-Westermann, Claus. *Genesis 1–11: A Continental Commentary*. Fortress, 1994.
-
-Mendenhall, George E. *Law and Covenant in Israel and the Ancient Near East*. The Biblical Colloquium, 1955.
-
-Mendenhall, George E., and Gary A. Herion. "Covenant." In *The Anchor Bible Dictionary*, vol. 1, ed. David Noel Freedman. Doubleday, 1992.
-
-Hillers, Delbert R. *Covenant: The History of a Biblical Idea*. Johns Hopkins University Press, 1969.
-
-Weinfeld, Moshe. *Deuteronomy and the Deuteronomic School*. Oxford University Press, 1972.
-
-McCarthy, Dennis J. *Treaty and Covenant: A Study in Form in the Ancient Oriental Documents and in the Old Testament*. Pontifical Biblical Institute, 2nd rev. ed., 1978.
-
-Beckman, Gary. *Hittite Diplomatic Texts*. Society of Biblical Literature, 2nd ed., 1999.
-
-Parpola, Simo, and Kazuko Watanabe. *Neo-Assyrian Treaties and Loyalty Oaths*. Helsinki University Press, 1988.
-
-Cocceius, Johannes. *Summa doctrinae de foedere et testamento Dei* (1648).
-
-Westminster Assembly. *The Westminster Confession of Faith* (1647).
-
-Buber, Martin. *Königtum Gottes*. Schocken, 1932. English: *Kingship of God*. Trans. Richard Scheimann. Humanities Press, 1990.
-
-Heschel, Abraham Joshua. *God in Search of Man: A Philosophy of Judaism*. Farrar, Straus and Giroux, 1955.
-
-Soloveitchik, Joseph B. *The Lonely Man of Faith*. Doubleday, 1965.
-
-Plaskow, Judith. *Standing Again at Sinai: Judaism from a Feminist Perspective*. Harper, 1990.
-
-Doniger, Wendy. *Hindu Myths: A Sourcebook*. Penguin Classics, 1975.
-
-Williams, Paul. *Mahāyāna Buddhism: The Doctrinal Foundations*. Routledge, 2nd ed., 2008.
-
-Parker, Arthur C. *The Constitution of the Five Nations* (1916). In *Parker on the Iroquois*, ed. William N. Fenton. Syracuse University Press, 1968.
-
-"Covenant." *Encyclopaedia Britannica*. <https://www.britannica.com/topic/covenant-religion>
-
-"Covenant (biblical)." *Encyclopaedia Britannica*. <https://www.britannica.com/topic/Covenant-biblical-Judaism>
-
-"Hittite Empire." *Encyclopaedia Britannica*. <https://www.britannica.com/place/Hittite-Empire>
-
-"Iroquois Confederacy." *Encyclopaedia Britannica*. <https://www.britannica.com/topic/Iroquois-Confederacy>
+The timeline places the promise at the opening of the Age of Gemini, about 6,690 BCE, and infers that the exiles gave it.
+With their pardon in the Age of Taurus the bond had “a world behind it”.
+The timeline takes the covenants with Abraham and at Sinai as renewals with one people, and the new covenant of the Gospels as its opening to all others.
+It names as members the exiles, the people they saved, and in the end the majority of the {% <wiki slug="council-of-the-eternals"> %}Council of the Eternals{% </wiki> %}, who believe that humankind will never seek to destroy its makers ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={64}> %}5:64{% </libref> %}).
+On the other side stands {% <wiki slug="satan"> %}Satan{% </wiki> %}, for whom the human creation is a danger.
