@@ -223,7 +223,7 @@ Words that also stand in the Bible appear centuries before the first manuscripts
 They carry parts of the priestly blessing of {% <libref book="numbers" chapter={6} verse={24}> %}Numbers 6:24–26{% </libref> %}, which may have been in use as a prayer independently of the book.{{ <cite id="15" text="[15]" title="Ketef Hinnom amulets" /> }}
 
 The oldest manuscripts are the Dead Sea Scrolls, copied between about 250 BCE and 70 CE.
-The caves near Qumran held fragments of some 210 biblical scrolls; Psalms, Deuteronomy, Isaiah and Genesis are the best represented, and one scroll of Isaiah is complete.
+The caves near Qumran held fragments of some 210 biblical scrolls; Psalms, Deuteronomy, Isaiah and Genesis are the best represented, and one scroll of Isaiah is almost complete.
 Emanuel Tov, for many years editor-in-chief of the scrolls, stresses their variety.
 Some agree closely with the later Masoretic Text, some with the Hebrew behind the Greek translation, some with the Samaritan Torah, and others stand apart from all three.
 Twenty-five scrolls from other sites in the Judean Desert, the latest from about 135 CE, have the same consonants as the medieval manuscripts, apart from tiny details.{{ <cite id="12" text="[12]" title="Tov, pp. 89–96" /> }}
