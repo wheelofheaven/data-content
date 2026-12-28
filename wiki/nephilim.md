@@ -1,260 +1,339 @@
 +++
 title = "Nephilim"
 slug = "nephilim"
-description = "The Nephilim of Genesis 6 are the offspring of the 'sons of the Elohim' and human women — in the Raëlian canon, hybrid children of the exiled Elohim faction."
+description = "The Nephilim are figures of the Hebrew Bible, named in Genesis 6:4 and Numbers 13:33. The Greek Bible calls them giants, and their origin is still debated."
 template = "wiki-page.html"
 toc = true
 aliases = ["/wiki/sons-of-elohim/"]
 
 [extra]
-summary = "The Nephilim (Hebrew: nephilim, conventionally 'the fallen ones,' rendered gigantes — 'giants' — in the Greek Septuagint) are the figures introduced in Genesis 6:1–4, where the benei ha-Elohim ('sons of the Elohim') take human women as wives and the resulting generation are 'the mighty men that were of old, the men of renown.' The term recurs once more in the Hebrew Bible, in the spies' report of Numbers 13:33, where the Anakim of Canaan are said to descend 'from the Nephilim.' The passage is among the most contested in the biblical corpus, with three historic lines of interpretation — the angelic, the Sethite, and the dynastic — and a substantial Second Temple expansion in the Enochic Watchers literature. On the reading developed in the Raëlian source material and adopted by the Wheel of Heaven corpus, the Nephilim are the hybrid offspring of reproductive unions between members of the exiled Elohim faction present on Earth after the Eden settlement and human women of the Eden lineage — a substantial population within the antediluvian civilization's leadership, and one of the developments that produced the home-world Council's decision to send the Flood."
-tldr = "The hybrid offspring of Genesis 6 — children of the Watchers and human women, not the Watchers themselves."
-keywords = ["Nephilim", "Genesis 6", "giants", "benei ha-Elohim", "sons of God", "Nephilim vs Watchers", "Anakim"]
+summary = "The Nephilim are figures of the Hebrew Bible. Genesis 6:4 places them on the earth in the days when the 'sons of God' had children with human women, and in Numbers 13:33 Israelite scouts claim to have seen them in Canaan. The Greek translators called them giants, and early Jewish writings such as 1 Enoch and Jubilees made them the violent offspring of fallen heavenly beings."
+tldr = "Mighty figures of Genesis 6:4 and Numbers 13:33, called giants in the Greek Bible and usually understood as the children of the 'sons of God' and human women."
+keywords = ["Nephilim", "Genesis 6", "giants", "sons of God", "benei ha-Elohim", "Nephilim vs Watchers", "Anakim", "Rephaim"]
 same_as = ["https://www.wikidata.org/wiki/Q747737", "https://en.wikipedia.org/wiki/Nephilim"]
 category = "Peoples & Groups"
-editorial_pass = "2026-05"
-claim_type = "framework"
+entry_type = "people group"
+claim_type = "direct"
 core_claim_ids = ["woh-claim-0012"]
 core_versions = { woh-claim-0012 = "0.1.0" }
-entry_type = "people group"
-alternative_names = ["Nefilim", "the fallen ones", "giants (LXX gigantes)", "benei ha-Elohim offspring", "gibborim"]
+editorial_pass = "2026-12"
 timeline = ["cancer", "gemini", "aries"]
+alternative_names = ["Nefilim", "Gigantes (Greek)", "Nephilin (Aramaic)"]
 see_also = [
-    { title = "Antediluvian", path = "wiki/antediluvian", description = "The pre-Flood period within which the benei ha-Elohim unions and the Nephilim population belong." },
-    { title = "Adamites", path = "wiki/adamites", description = "The engineered human population whose Eden lineage supplied the 'daughters of men' of Genesis 6:2." },
-    { title = "Watchers", path = "wiki/watchers", description = "The Enochic elaboration of the benei ha-Elohim — the two hundred who descended at Mount Hermon." },
-    { title = "Lucifer", path = "wiki/lucifer", description = "The exiled dissident Elohim faction the corpus identifies as the benei ha-Elohim of Genesis 6." },
-    { title = "Great Flood", path = "wiki/great-flood", description = "The catastrophic intervention that, on the corpus's reading, ended the Nephilim lineages." },
-    { title = "Genesis", path = "wiki/genesis", description = "The source text whose sixth chapter carries the four-verse Nephilim notice." },
-    { title = "Elohim", path = "wiki/elohim", description = "The civilization of which the benei ha-Elohim are, on the corpus's reading, literal members." },
-    { title = "List of mythemes and mythological motifs", path = "wiki/list-of-mythemes-and-mythological-motifs", description = "The corpus's motif register, including the divine-human union cluster around Thompson F531.6.1.1." },
-    { title = "Tree of Life", path = "wiki/tree-of-life", description = "The longevity technology whose restriction is the policy context of the corpus's antediluvian reading." },
-    { title = "Noah", path = "wiki/noah", description = "The preserved remnant through whom the post-Flood population descends on the corpus's reading." },
-    { title = "Theomachy", path = "wiki/theomachy", description = "The broader conflict between the Elohim government and the exiled faction within which the unions episode sits." },
+    { title = "Watchers", path = "/wiki/watchers/", description = "The heavenly beings who father the giants in 1 Enoch." },
+    { title = "Book of Enoch", path = "/wiki/book-of-enoch/", description = "The collection that tells the story of the giants at length." },
+    { title = "Book of Jubilees", path = "/wiki/book-of-jubilees/", description = "A retelling of Genesis that names three kinds of offspring." },
+    { title = "Great Flood", path = "/wiki/great-flood/", description = "The event that follows the notice in Genesis." },
+    { title = "Genesis", path = "/wiki/genesis/", description = "The book in which the Nephilim first appear." },
+    { title = "Elohim", path = "/wiki/elohim/", description = "The Hebrew word behind 'God' in the phrase 'sons of God'." },
+    { title = "Lucifer", path = "/wiki/lucifer/", description = "A figure later joined to the story of the fallen angels." },
+    { title = "Are the Watchers and the Nephilim the Same?", path = "/articles/watchers-and-the-nephilim/", description = "An article on the difference between the fathers and their offspring." },
 ]
-
-footnotes = [
-    { content = "The derivation of *nephilim* from *naphal* ('to fall') is the traditional one and remains the most widely cited, but it is philologically insecure. The expected Hebrew form for a passive 'fallen ones' would be *nephulim* or, for an active 'those who fall (upon)', *nophelim*; the attested *nephilim* matches neither cleanly. Alternative proposals include a loan from Aramaic *naphil(a)* ('giant' — the Aramaic name of the constellation Orion), a derivation through *nephel* ('miscarriage, abortive birth' — the Nephilim as unnaturally born), and readings in which the 'falling' is causative ('those who cause others to fall,' i.e., violent attackers). The scholarly literature treats the etymology as genuinely unresolved; the Septuagint's *gigantes* is an interpretation, not a translation." },
-    { content = "Numbers 13:32 explicitly labels the spies' account a *dibbah* — an 'evil report' or defamation — before the Nephilim claim of 13:33 is delivered, and the same verse has the spies describe themselves as grasshoppers in their own sight. Even within the biblical narrative, then, the identification of the Anakim with the Nephilim is contested testimony rather than narratorial statement: it is what frightened men said to justify refusing the campaign. Both the mainstream commentaries and the corpus's own reading register this framing. A separate text-critical point: the clause 'the sons of Anak, who come from the Nephilim' is widely regarded as an explanatory gloss, and part of it is absent from the Septuagint." },
-    { content = "The kingship-legitimacy explanation deserves to be stated at full strength, because it is the strongest mainstream account of the comparative material. Ancient Near Eastern and Mediterranean royal ideology routinely styled kings as sons of gods — the Egyptian pharaoh as son of Ra, Mesopotamian kings as sons or nurslings of their city gods, Greek royal and aristocratic houses tracing descent from Zeus or Heracles. A political institution that needs divine ancestry will generate divine-union narratives wherever it appears, without any underlying event. On this account the cross-cultural demigod pattern is convergent ideology, not convergent memory. The corpus accepts that this mechanism explains much of the comparative record and rests its own claim on the canon's testimony, treating the motif cluster as corroborating pattern rather than independent proof." },
-    { content = "Genesis 6:3 — 'My spirit shall not strive with the human forever, for that he also is flesh: yet his days shall be a hundred and twenty years' — is disputed on two axes. The hundred and twenty years is read either as a new ceiling on the human lifespan (in tension with the post-Flood patriarchs who exceed it, though the lifespans do decline steadily toward it) or as a countdown: one hundred and twenty years of respite before the Flood. And the verse's placement — between the unions of 6:1–2 and the Nephilim notice of 6:4 — leaves open whether the pronouncement responds to the unions specifically or to the broader multiplication of humanity. The corpus registers the verse's natural fit with its broader reading — a decision about human access to longevity, taken at the level of policy — without building on a verse whose text and syntax are this contested; the corpus's longevity account rests on Genesis 5 and is treated in the Tree of Life entry." },
-    { content = "The manuscript history of the Septuagint preserves the interpretive shift inside the translation itself: the oldest reading of Genesis 6:2 is *hoi huioi tou theou* ('the sons of God'), but a substantial strand of witnesses — known to Josephus, Philo, and several church fathers — reads *hoi angeloi tou theou*, 'the angels of God,' making the angelic interpretation textually explicit. Augustine, arguing for the Sethite reading in *The City of God*, knew and rejected the angel reading partly on the authority of manuscripts before him. The variant is a small window onto a large process: the passage's earliest readers did not find the angelic reading exotic; they found it obvious enough to write into the text." },
+references = [
+    { id = "genesis", locator = "Genesis 4–6", note = "Quoted from the Wheel of Heaven translation of the Hebrew." },
+    { title = "Numbers 13:28–33", url = "/library/numbers/", note = "American Standard Version, 1901." },
+    { title = "Deuteronomy 2–3; Joshua 11; 1 Samuel 17; Ezekiel 32", url = "/library/deuteronomy/", note = "American Standard Version, 1901." },
+    { id = "a-hebrew-and-english-lexicon-of-the-old-testament", locator = "p. 658", note = "The standard older Hebrew dictionary. Read in an online copy of the entry." },
+    { title = "The Meaning of the Word Nephilim: Fact vs. Fantasy", author = "Michael S. Heiser", url = "https://www.sitchiniswrong.com/nephilim/nephilim.htm", note = "Read directly. On the form of the word and on Zecharia Sitchin's translation of it." },
+    { title = "The Origin of Evil Spirits: The Reception of Genesis 6:1–4 in Early Jewish Literature", author = "Archie T. Wright", date = "2005", locator = "chapters 1–4", url = "https://etheses.durham.ac.uk/id/eprint/1275/", note = "Read directly in the thesis version (Durham, 2004). On the Greek and Aramaic versions, the terms, and 1 Enoch." },
+    { title = "The Septuagint Version of the Old Testament, According to the Vatican Text, Translated into English", author = "Lancelot C. L. Brenton", date = "1844", locator = "Genesis 6:1–4; Numbers 13:33; 1 Samuel 17:4; Ezekiel 32:27", url = "https://ebible.org/eng-Brenton/", note = "Read directly. The older English translation of the Greek Bible." },
+    { title = "Midrash Rabbah: Genesis", author = "translated by H. Freedman", date = "1939", locator = "26:5 and 26:7, pp. 213–218", url = "https://archive.org/details/RabbaGenesis", note = "Read directly." },
+    { id = "skinner-genesis-icc", locator = "pp. 140–147", note = "Read directly. The classic critical commentary in English." },
+    { title = "The Problems of Sons of Gods, Daughters of Humans, and the Nephilim in Genesis 6:1–4: A Reassessment, Religions 16, 972", author = "Ki-Eun Jang", date = "2025", url = "https://doi.org/10.3390/rel16080972", note = "Read in the open-access version." },
+    { title = "Sin, Immortality and Genesis 6:1–4, Biblica et Patristica Thoruniensia 18", author = "Neil O'Hara", date = "2025", locator = "pp. 437–455", url = "https://doi.org/10.12775/BPTh.2025.021", note = "Read in the open-access version. Also used for the views of Westermann, Day, Clines and Hendel." },
+    { id = "westermann-genesis-1-11", locator = "on Genesis 6:1–4", note = "The standard modern commentary. Cited through Wright and O'Hara." },
+    { title = "Rephaim, Encyclopaedia Judaica", url = "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/rephaim", note = "Read directly. On the biblical, Ugaritic and Phoenician evidence." },
+    { title = "The Rephaim: Biblical Memories of West Semitic Ancestral Giants and Shades, TheTorah.com", author = "Amar Annus", date = "2026", url = "https://www.thetorah.com/article/the-rephaim-biblical-memories-of-west-semitic-ancestral-giants-and-shades", note = "Read directly." },
+    { title = "The Last of the Rephaim: Conquest and Cataclysm in the Heroic Ages of Ancient Israel", author = "Brian R. Doak", date = "2012", url = "https://digitalcommons.georgefox.edu/ccs/3/", note = "Known from the published abstract of the dissertation of 2011 on which the book is based, and through Jang." },
+    { title = "The Book of Watchers in the Qur'an", author = "Patricia Crone", url = "https://www.ias.edu/sites/default/files/hs/Crone_Book_of_Watchers.pdf", note = "Read in the author's manuscript version. On Julius Africanus and the reading of the sons of God as sons of Seth." },
+    { id = "city-of-god", locator = "15.9 and 15.23", note = "Read in the Nicene and Post-Nicene Fathers translation, newadvent.org/fathers/120115.htm." },
+    { title = "Divine Kingship and Genesis 6:1–4, Westminster Theological Journal 24", author = "Meredith G. Kline", date = "1962", locator = "pp. 187–204", url = "https://meredithkline.com/files/articles/Divine-Kingship-and-Genesis-6_1-4.pdf", note = "Read directly." },
+    { id = "1-enoch-the-book-of-the-watchers", locator = "1 Enoch 7; 9–10; 15–16", note = "Quoted from the Wheel of Heaven translation of the Greek Codex Panopolitanus." },
+    { title = "The Book of Enoch, or 1 Enoch", author = "R. H. Charles", date = "1912", locator = "notes on 7:2 and 16:1", url = "https://archive.org/details/bookofenochor1en00char", note = "Read directly. For the Greek text of 7:2 preserved by George Syncellus." },
+    { title = "Jubilees 5:1–11; 7:21–25; 10:1–11", url = "/library/jubilees-woh/", note = "Quoted from the Wheel of Heaven translation of the Ge'ez." },
+    { title = "The End of the World of Giants: Qumran Enochic Traditions, ARYS 10", author = "Albert L. A. Hogeterp", date = "2012", locator = "pp. 147–162", url = "https://e-revistas.uc3m.es/index.php/ARYS/article/download/4849/3332", note = "Read in the open-access version. On the Aramaic Book of Giants, with its manuscripts and dates." },
+    { title = "Translation of 1Q Genesis Apocryphon", author = "John C. Reeves", locator = "column 2", url = "https://pages.charlotte.edu/john-reeves/course-materials/rels-2104-hebrew-scripturesold-testament/translation-of-1q-genesis-apocryphon/", note = "Read directly." },
+    { title = "Sirach 16:7; Wisdom of Solomon 14:6; Baruch 3:26–28", url = "https://ebible.org/kjv/", note = "King James Version, Apocrypha." },
+    { title = "On the Giants 58–60", author = "Philo of Alexandria, translated by C. D. Yonge", url = "https://www.earlyjewishwritings.com/text/philo/book9.html", note = "Read directly." },
+    { title = "Jewish Antiquities 1.73", author = "Flavius Josephus, translated by William Whiston", url = "https://penelope.uchicago.edu/josephus/ant-1.html", note = "Read directly (1.3.1 in Whiston's numbering)." },
+    { title = "Nephilim, Encyclopaedia Judaica", url = "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/nephilim", note = "Read directly. On the Targums, the Midrash and the medieval commentators." },
+    { title = "Babylonian Talmud, Niddah 61a", url = "https://www.halakhah.com/niddah/niddah_61.html", note = "Soncino translation." },
+    { title = "Pirkê de Rabbi Eliezer", author = "translated by Gerald Friedlander", date = "1916", locator = "chapters 22–23", url = "https://archive.org/details/pirkderabbieli00frieuoft", note = "Read directly." },
+    { title = "The Cardiff Giant: The Biggest Hoax of the 19th Century, JSTOR Daily", author = "Matthew Wills", date = "2015", url = "https://daily.jstor.org/cardiff-giant-biggest-hoax-19th-century", note = "Read directly." },
+    { title = "Works and Days 156–173", author = "Hesiod", url = "/library/works-and-days-woh/", note = "Quoted from the Wheel of Heaven translation of the Greek." },
+    { title = "Of Demigods and the Deluge: Toward an Interpretation of Genesis 6:1–4, Journal of Biblical Literature 106", author = "Ronald S. Hendel", date = "1987", locator = "pp. 13–26", note = "Cited through Jang, O'Hara and published extracts." },
+    { title = "Stories of Origins in the Bible and Ancient Mediterranean Literature", author = "Guy Darshan", date = "2023", locator = "chapter 'Destruction of the Generation of Heroes'", url = "https://www.cambridge.org/core/books/stories-of-origins-in-the-bible-and-ancient-mediterranean-literature/destruction-of-the-generation-of-heroes/40C4ED9419F89B3A82BE70C678DA4B12", note = "Known from the published abstract." },
+    { title = "Heroes and Nephilim: Sex between Gods and Mortals, in Gods and Mortals in Early Greek and Near Eastern Mythology", author = "Ruth Scodel", date = "2021", locator = "pp. 169–184", url = "https://www.cambridge.org/core/books/gods-and-mortals-in-early-greek-and-near-eastern-mythology/heroes-and-nephilim/F243DB753E4335A4FD40DC609BA52856", note = "Known from the published abstract." },
+    { id = "on-the-origin-of-watchers-a-comparative-study-of-the-antediluvian-wisdom-in-meso", locator = "p. 282", note = "Amar Annus's study of 2010. Cited through his article of 2024." },
+    { title = "The Story of the Watchers as a Counter Narrative, Religions 15, 1024", author = "Amar Annus", date = "2024", url = "https://doi.org/10.3390/rel15091024", note = "Read in the open-access version." },
+    { id = "the-book-which-tells-the-truth", locator = "2:39; 2:50–58", note = "The first dictated Message, on the exiled creators and Genesis 6." },
+    { title = "Jude 6; 2 Peter 2:4; 1 Peter 3:19–20", url = "/library/jude/", note = "American Standard Version." },
+    { title = "Second Apology, chapter 5", author = "Justin Martyr", url = "https://www.newadvent.org/fathers/0127.htm", note = "Read in the Ante-Nicene Fathers translation." },
+    { title = "A Plea for the Christians, chapters 24–25", author = "Athenagoras", url = "https://www.newadvent.org/fathers/0205.htm", note = "Read in the Ante-Nicene Fathers translation." },
+    { title = "The Book of Giants from Qumran: Texts, Translation, and Commentary", author = "Loren T. Stuckenbruck", date = "1997", note = "The standard edition. Cited from summaries." },
+    { id = "deuteronomy-32-8-and-the-sons-of-god-bibliotheca-sacra-158-the-4qdeutj-evidence-", locator = "pp. 52–74", note = "Opening sections read directly, in the author's copy." },
+    { id = "lets-welcome-the-extraterrestrials", locator = "2:25–26", note = "Raël's own account of further revelations, published in 1979; not dictated text." },
 ]
-
-[[extra.references]]
-id = "the-book-which-tells-the-truth"
-locator = "Chapter 2"
-note = "Foundational Raëlian source for the corpus's reading of the benei ha-Elohim unions and the Nephilim as Eloha-human hybrid offspring within the antediluvian Eden civilization."
-
-[[extra.references]]
-id = "those-gods-who-made-heaven-and-earth"
-note = "Jean Sendy's philological-historiographic treatment of the Genesis 6 benei ha-Elohim / Nephilim material — a substantially convergent reading reached without revelatory testimony, six years before the Raëlian source material."
-
-[[extra.references]]
-id = "westermann-genesis-1-11"
-locator = "on Genesis 6:1–4"
-note = "The standard contemporary academic commentary on the primeval history — the principal scholarly access point for the passage's philology, form-criticism, and history of interpretation."
-
-[[extra.references]]
-id = "dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr"
-note = "The standard reference work for the divine-council vocabulary of the Hebrew Bible and its Ugaritic background — the benei ha-Elohim within the broader 'sons of God' complex."
-
-[[extra.references]]
-id = "the-unseen-realm"
-note = "Michael Heiser's book-length case, from within evangelical biblical scholarship, that the benei ha-Elohim of Genesis 6 and the divine-council passages must be read as real supernatural beings rather than Sethites or kings."
-
-[[extra.references]]
-id = "1-enoch-the-book-of-the-watchers"
-locator = "1 Enoch 6–16"
-note = "The principal Second Temple expansion of Genesis 6:1–4 — the two hundred Watchers, the oath at Hermon, the forbidden teachings, the giant offspring, and their post-mortem spirits."
-
-[[extra.references]]
-id = "nickelsburg-enoch-1"
-note = "George Nickelsburg's standard critical commentary on 1 Enoch 1–36 — the scholarly apparatus for the Book of the Watchers and its relationship to the Genesis text."
-
-[[extra.references]]
-id = "enoch-and-the-growth-of-an-apocalyptic-tradition-cbqms-16"
-note = "James VanderKam's developmental study of the Enochic tradition — the growth of the Watchers narrative and its Mesopotamian background."
-
-[[extra.references]]
-id = "reed-fallen-angels"
-note = "Annette Yoshiko Reed's standard study of the reception of the Enochic fallen-angels tradition — the history of how the angelic reading of Genesis 6 rose, was suppressed, and returned."
-
-[[extra.references]]
-id = "city-of-god"
-locator = "XV.22–23"
-note = "Augustine's classic statement of the Sethite interpretation — the reading that displaced the angelic one and dominated Western Christendom for over a millennium."
-
-[[extra.references]]
-id = "theogony-and-works-and-days"
-locator = "Works and Days 156–173"
-note = "Hesiod's race of heroes — the *hemitheoi*, the half-gods — the principal Greek instance of the divine-human hybrid generation belonging to a closed heroic past."
-
-[[extra.references]]
-id = "before-the-muses"
-locator = "Standard Babylonian *Gilgamesh*, Tablet I"
-note = "Foster's anthology of Akkadian literature — access point for the description of Gilgamesh as two-thirds divine, the principal Mesopotamian instance of the mixed-descent hero."
 
 [extra.infobox]
 rows = [
-    ["type", "Hybrid population of the antediluvian period (framework reading); contested figures of Genesis 6:1–4 and Numbers 13:33 (textual attestation)"],
-    ["hebrew", "<span class=\"hebrew\">נְפִלִים</span> *nephilim*; the parent generation: <span class=\"hebrew\">בְנֵי־הָאֱלֹהִים</span> *benei ha-Elohim*, \"sons of the Elohim\""],
-    ["etymology", "Traditionally from <span class=\"hebrew\">נָפַל</span> *naphal*, \"to fall\" — \"the fallen ones\" — though the derivation is debated; the Septuagint renders *gigantes*, \"giants\""],
-    ["period", "Age of Cancer for the antediluvian population (c. 8,850 – 6,690 BCE on the corpus's reckoning); the Numbers 13 report belongs to the Age of Aries"],
-    ["principal_biblical_texts", "Genesis 6:1–4; Numbers 13:32–33"],
-    ["principal_extrabiblical_text", "1 Enoch 6–16 (the Book of the Watchers)"],
-    ["principal_framework_source", "*The Book Which Tells the Truth* (Vorilhon/Raël, 1974), chapter 2"],
-    ["framework_significance", "Hybrid offspring of exiled-Elohim and Eden-lineage unions; a substantial component of the antediluvian leadership; one of the developments producing the Flood decision"],
-    ["motif_index", "Thompson F531.6.1.1 — \"Sons of God and Daughters of men\""],
+    ["type", "Figures of the Hebrew Bible, later described as giants"],
+    ["hebrew", "nəfilim, always with the article"],
+    ["greek", "gigantes ('giants')"],
+    ["biblical_passages", "Genesis 6:4; Numbers 13:33"],
+    ["parentage", "Usually the 'sons of God' and human women; disputed"],
+    ["associated_groups", "Gibborim ('mighty ones'), Anakim, Rephaim"],
+    ["later_texts", "1 Enoch, Jubilees, Book of Giants, Genesis Apocryphon"],
 ]
 +++
 
-The **Nephilim** (Hebrew <span class="hebrew">נְפִלִים</span>, *nephilim*) are the figures introduced in {% <libref book="genesis-woh" chapter={6} verse={4}> %}Genesis 6:4{% </libref> %}, in the four-verse notice that closes the antediluvian genealogies and opens the Flood narrative: the ***benei ha-Elohim*** — the "sons of the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}" — take human women as wives, and the generation associated with those unions are "the mighty men (*gibborim*) that were of old, the men of renown." The term appears once more in the Hebrew Bible, in the spies' report of {% <libref book="numbers" chapter={13} verse={33}> %}Numbers 13:33{% </libref> %}, where the Anakim of Canaan are said to come "from the Nephilim." The name is traditionally derived from the Hebrew *naphal*, "to fall" — hence "the fallen ones" — though the derivation is debated in the scholarly literature;{{ <footnote id="1" /> }} the Greek {% <wiki slug="septuagint"> %}Septuagint{% </wiki> %} renders the word *gigantes*, "giants," in both attestations, and the giant reading dominated the passage's ancient reception.
+The **Nephilim** (Hebrew <span class="hebrew">נְפִילִים</span>) are figures of the {% <wiki slug="hebrew-bible"> %}Hebrew Bible{% </wiki> %}, named in two passages.
+{% <libref book="genesis-woh" chapter={6} verse={4}> %}Genesis 6:4{% </libref> %} places them on the earth shortly before the Flood, in the days when “the sons of the Elohim”, usually translated “sons of God”, had children with human women.
+In {% <libref book="numbers" chapter={13} verse={33}> %}Numbers 13:33{% </libref> %} Israelite scouts report that they have seen them in Canaan, and that they felt like grasshoppers beside them.
 
-The two verses have generated an interpretive literature out of all proportion to their length. Three historic readings compete: the **angelic** reading (the oldest attested, carried by the Septuagint, the Enochic literature, and the first Christian centuries), the **Sethite** reading (dominant in Christendom from Augustine to the modern period), and the **dynastic-rulers** reading (rooted in the rabbinic tradition and in ancient Near Eastern royal ideology). The Second Temple period produced, in the {% <wiki slug="book-of-enoch"> %}Book of the Watchers{% </wiki> %} ({% <libref book="book-of-enoch" chapter={6} verse={1}> %}1 Enoch 6–16{% </libref> %}), a full narrative expansion of the four verses — the two hundred {% <wiki slug="watchers"> %}Watchers{% </wiki> %}, the oath at Mount Hermon, the forbidden teachings, and the devouring giants.
+Neither passage explains who they were.
+The ancient Greek translation calls them *gigantes*, “giants”, and that is how most later readers have pictured them.
+Early Jewish writings such as the {% <wiki slug="book-of-enoch"> %}Book of Enoch{% </wiki> %} and the {% <wiki slug="book-of-jubilees"> %}Book of Jubilees{% </wiki> %} tell a much longer story, in which heavenly beings called {% <wiki slug="watchers"> %}Watchers{% </wiki> %} father violent giants who bring the earth to ruin.
+In these texts the Watchers are the fathers and the giants are their children, although later tradition often confused the two.
 
-On the reading developed in the Raëlian source material and adopted by the Wheel of Heaven corpus, the passage is read at face value: the *benei ha-Elohim* are members of the Elohim civilization — specifically, the exiled {% <wiki slug="lucifer"> %}Lucifer{% </wiki> %} faction whose continuing presence on Earth was the structural feature of the post-{% <wiki slug="eden"> %}Eden{% </wiki> %} settlement — and {% <claim type="framework" id="woh-claim-0012"> %}the Nephilim are the hybrid offspring of their unions with human women of the Eden lineage.{% </claim> %} The corpus treats the four verses as compressed memory of real reproductive contact between the creators and the created during the {% <wiki slug="antediluvian"> %}antediluvian{% </wiki> %} period, and treats the resulting hybrid population as one of the developments that produced the home-world Council's decision to send the {% <wiki slug="great-flood"> %}Flood{% </wiki> %}. The reading is a foundational premise of the framework, explicit in the canon and not endorsed by mainstream scholarship; the entry presents the mainstream alternatives in their own voices below.
+The meaning of the name, the identity of the “sons of God” and the purpose of the passage have been disputed since antiquity.
+Modern scholars mostly see a brief trace of an older story about gods, mortal women and heroes, and compare it with Greek and Mesopotamian traditions.
 
-## Etymology
+## Name
 
-The Hebrew **<span class="hebrew">נְפִלִים</span>** (*nephilim*, with plene spelling <span class="hebrew">נְפִילִים</span> in Numbers 13:33) is traditionally connected to the verb **<span class="hebrew">נָפַל</span>** (*naphal*), "to fall." On this derivation the Nephilim are "the fallen ones" — with the sense of the falling itself left open: fallen from heaven (the reading the Enochic tradition develops, though there it is the Watcher fathers rather than the offspring who descend), fallen in moral state, fallen in battle (the *gibborim* as warriors who fall by the sword, a sense echoed in Ezekiel 32's oracle over the fallen warriors of old), or "those who fall upon" others — violent men, attackers.
+The Hebrew word has a plural ending and always carries the article: “the Nephilim”.
+It looks as if it came from the verb *nafal*, “to fall”, and “the fallen ones” is the traditional explanation.
+The form does not fit well.
+The dictionary of Brown, Driver and Briggs calls the etymology “dubious” and the proposed explanations “all very precarious”.{{ <cite id="a-hebrew-and-english-lexicon-of-the-old-testament" text="[4]" title="Brown, Driver and Briggs, p. 658" /> }}
+The biblical scholar Michael S. Heiser pointed out that “fallen ones” would be *nefulim* in Hebrew, and “those who fall” *nofelim*.
+He derived the word from Aramaic *nafil* or *nafila*, “giant”, borrowed into Hebrew with a Hebrew plural.{{ <cite id="5" text="[5]" title="Heiser, on the word Nephilim" /> }}
+Another old explanation links it with *nefel*, a miscarried child.
+It appears in the rabbinic commentary *Genesis Rabbah*, which says that the Nephilim “filled the world with abortions” through their immorality.{{ <cite id="8" text="[8]" title="Genesis Rabbah 26:7" /> }}
 
-The traditional derivation is philologically insecure, and the scholarly literature is candid about this.{{ <cite id="westermann-genesis-1-11" text="[1]" title="Westermann, *Genesis 1–11*, on 6:1–4 — the standard critical commentary's treatment of the term's philology" /> }} The attested form matches neither the expected passive ("fallen ones") nor the expected active participle ("those who fall"); alternative proposals include a loan from the Aramaic *naphil(a)*, "giant" — which is also the Aramaic name of the constellation Orion, the giant of the sky — and a connection to *nephel*, "miscarriage," the Nephilim as the unnaturally born.{{ <footnote id="1" /> }} What the ancient translators did is at least clear: the Septuagint rendered *gigantes* ("giants") in both Genesis 6:4 and Numbers 13:33, the Vulgate followed with *gigantes*, and the giant reading — reinforced by the Anakim association of Numbers and by the Enochic elaboration — became the default of the passage's reception history. *Gigantes* is an interpretation rather than a translation, but it is an interpretation as old as any surviving witness to how the word was understood.
+The ancient translators were already divided.
+The {% <wiki slug="septuagint"> %}Septuagint{% </wiki> %}, the oldest Greek version, uses *gigantes* both for the Nephilim and for the “mighty ones” of the same verse.
+The same Greek word also stands for the Anakim and the Rephaim elsewhere, so that several Hebrew terms merged into one race of giants.
+In the second century CE Aquila, who translated word for word, wrote “those who fall”, or “those who fall upon others”.
+Symmachus wrote “the violent ones”.
+Two of the Targums, the Aramaic translations of the Bible, use one word for the Nephilim and the mighty ones alike.{{ <cite id="6" text="[6]" title="Wright, on the ancient versions" /> }}
 
-Two companion terms in Genesis 6:4 belong to the same lexical field. The offspring are called ***gibborim*** (<span class="hebrew">גִּבֹּרִים</span>) — "mighty men, warriors, heroes," the standard Hebrew term for a champion in battle — and ***anshei ha-shem***, "men of the name," men of renown. Whatever the Nephilim were, the text remembers them as the famous strong men of remote antiquity.
+To a Greek reader *gigantes* suggested more than size.
+The Giants of Greek myth were sons of Gaia, the Earth, who fought the gods of Olympus.{{ <cite id="6" text="[6]" title="Wright, on the Greek term" /> }}
 
-## The biblical attestations
+## In the Hebrew Bible
 
 ### Genesis 6:1–4
 
-The primary attestation is the four-verse unit that sits between the Sethite genealogy of Genesis 5 and the Flood announcement of Genesis 6:5–8:
+The passage stands between the list of generations from Adam to Noah and the story of the {% <wiki slug="great-flood"> %}Flood{% </wiki> %}.
 
-{% <library book="genesis-woh" chapter={6} verse={1}> %}
-And it came to pass, when humankind began to multiply on the face of the ground, and daughters were born unto them, that the *benei ha-Elohim* saw the daughters of men that they were fair, and they took them wives of all that they chose. … There were *Nephilim* in the earth in those days, and also after that, when the *benei ha-Elohim* came in unto the daughters of men, and they bore children to them: the same were the mighty men that were of old, the men of renown.
-{% </library> %}
+> When humankind began to multiply on the face of the ground, and daughters were born to them, the sons of the Elohim saw that the daughters of the human were good; and they took wives for themselves — any they chose.
+> YHWH said, “My breath shall not abide in the human forever — since he is flesh after all. His days shall be one hundred and twenty years.”
+> The Nephilim were on the land in those days — and also afterward, when the sons of the Elohim came in to the daughters of the human and they bore to them. These were the mighty ones who were from of old, men of name.
+>
+> {% <libref book="genesis-woh" chapter={6} verse={1}> %}Genesis 6:1–4{% </libref> %}{{ <cite id="genesis" text="[1]" title="Genesis 6:1–4" /> }}
 
-The unit's compression is extreme even by the standards of the primeval history. Verse 1 sets the scene (humanity multiplying, daughters born); verse 2 states the unions (the *benei ha-Elohim* see, choose, take); verse 3 carries the divine response — "My spirit shall not strive with the human forever… his days shall be a hundred and twenty years" — a limit on the human lifespan whose precise relationship to the unions is itself disputed;{{ <footnote id="4" /> }} verse 4 delivers the Nephilim notice, including the phrase that has exercised every subsequent interpreter: the Nephilim were on the earth "in those days, **and also afterward**" (*we-gam aḥarei-khen*). The clause concedes, within the text itself, that beings called Nephilim were known after the period the verse describes — which is precisely the thread Numbers 13:33 picks up.
+The text says that the Nephilim were there at the time of the marriages.
+It does not say in so many words that they were the children.
+The verb “bore” has no object, and “these” in the last sentence can point back to the Nephilim or to the unnamed children.
+Most interpreters, among them the German commentator Claus Westermann, have taken the Nephilim to be the offspring.{{ <cite id="10" text="[10]" title="Jang, on the syntax of Genesis 6:4" /> }}
+John Skinner, whose commentary of 1910 was long the standard one in English, thought the writer had avoided saying so: he “apparently shrinks from the direct statement that the Nephilim were the offspring of the marriages”.{{ <cite id="skinner-genesis-icc" text="[9]" title="Skinner, Genesis, p. 146" /> }}
+Others separate two groups, the Nephilim who were already on the earth and the mighty ones who were born.{{ <cite id="6" text="[6]" title="Wright, on Nephilim and gibborim" /> }}
 
-A further compression should be marked: the syntax of verse 4 does not actually say that the Nephilim *were* the offspring of the unions. It says the Nephilim were on the earth in those days — "and also afterward, when the *benei ha-Elohim* came in unto the daughters of men, and they bore children to them" — and then identifies an antecedent that could be either the Nephilim or the children: "the same were the mighty men that were of old." The near-universal reading, ancient and modern, takes the Nephilim as the offspring, and both the Enochic tradition and the corpus's reading do so; but the looseness is real, and some commentators have argued that the verse merely synchronizes the Nephilim with the unions rather than deriving them from them. The looseness is one more sign of the unit's character as a compressed remainder of a fuller account.
+The mighty ones are *gibborim*, the ordinary Hebrew word for warriors and heroes, and “men of name” means men of fame.
+Nothing in the four verses calls them giants, and nothing calls them wicked.
+The wickedness that brings on the Flood is that of humankind, and it is mentioned only in the next verse ({% <libref book="genesis-woh" chapter={6} verse={5}> %}Genesis 6:5{% </libref> %}).{{ <cite id="10" text="[10]" title="Jang, on Genesis 6:1–4 and the flood" /> }}
 
-Critical scholarship treats the unit as an ancient fragment — older mythological material preserved, and visibly abbreviated, by the Genesis compiler, its narrative torso amputated and its function redirected to introduce the Flood.{{ <cite id="westermann-genesis-1-11" text="[1]" title="Westermann, *Genesis 1–11* — the fragment character and redactional placement of 6:1–4" /> }} On the corpus's reading the fragment character is real but has a different explanation: the four verses are the compressed remainder of a substantial historical episode, treated at length under *In the Wheel of Heaven framework* below.
+The hundred and twenty years have been understood in two ways.
+Some read them as a new limit on human life, others as the time left until the Flood.
+The second view is at least as old as a commentary on Genesis found among the {% <wiki slug="dead-sea-scrolls"> %}Dead Sea Scrolls{% </wiki> %}.{{ <cite id="11" text="[11]" title="O'Hara, on the hundred and twenty years" /> }}
 
 ### Numbers 13:33
 
-The second attestation comes roughly at the far end of the Torah's narrative arc, in the report of the spies sent into Canaan:
+Moses sends twelve men to explore Canaan.
+Most of them advise against an invasion, and their report ends with the Nephilim:
 
-> And there we saw the Nephilim, the sons of Anak, who come from the Nephilim: and we were in our own sight as grasshoppers, and so we were in their sight. — {% <libref book="numbers" chapter={13} verse={33}> %}Numbers 13:33{% </libref> %}
+> And there we saw the Nephilim, the sons of Anak, who come of the Nephilim: and we were in our own sight as grasshoppers, and so we were in their sight.
+>
+> {% <libref book="numbers" chapter={13} verse={33}> %}Numbers 13:33{% </libref> %}{{ <cite id="2" text="[2]" title="Numbers 13:33" /> }}
 
-The verse identifies the **Anakim** — the tall inhabitants of Hebron and the Judean hill country, who reappear in Deuteronomy and Joshua alongside the Rephaim, Emim, and Zamzummim as the giant peoples of pre-Israelite Canaan — as descendants of the antediluvian Nephilim. The identification carries an internal caution that both mainstream commentary and the corpus's reading take seriously: it occurs inside a report the text itself brands, one verse earlier, as a *dibbah* — an "evil report," a defamation — delivered by frightened men arguing against the campaign.{{ <footnote id="2" /> }} The narrator does not assert that the Anakim descend from the Nephilim; the spies do. The verse's chief evidential value is what it shows about the term's currency: for the text's audience, "Nephilim" was the available superlative for terrifying size and strength, the name of the mighty ones of old.
+The narrator introduces these words as “an evil report of the land” ({% <libref book="numbers" chapter={13} verse={32}> %}Numbers 13:32{% </libref> %}).
+The narrator also mentions “the children of Anak” at Hebron ({% <libref book="numbers" chapter={13} verse={22}> %}13:22{% </libref> %}), but the Nephilim of Canaan appear only in the words of the scouts.
+The explanation about the sons of Anak is missing from the Greek, which says only: “And there we saw the giants; and we were before them as locusts.”{{ <cite id="7" text="[7]" title="Brenton, Numbers 13:33" /> }}
+It is often regarded as a note added to the Hebrew text.{{ <cite id="a-hebrew-and-english-lexicon-of-the-old-testament" text="[4]" title="Brown, Driver and Briggs, on Numbers 13:33" /> }}{{ <cite id="10" text="[10]" title="Jang, on the comment in Numbers 13:33" /> }}
 
-### The Anakim, Rephaim, and the giant peoples of Canaan
+The verse also raises a difficulty.
+If the Flood destroyed everyone outside the ark, there should be no Nephilim in the time of Moses.
+The words “and also afterward” in Genesis 6:4 may have been added to make room for them.{{ <cite id="6" text="[6]" title="Wright, on the words 'and also afterward'" /> }}
+Westermann thought that the two passages need not mean the same beings.{{ <cite id="westermann-genesis-1-11" text="[12]" title="Westermann, cited through Wright" /> }}
 
-The broader Hebrew Bible sustains a consistent tradition of tall pre-Israelite populations, and it is worth registering how that tradition relates to the Nephilim term — and how it does not. Deuteronomy 2 preserves an ethnographic catalogue: the **Emim**, former inhabitants of Moab, "a people great, and many, and tall, as the Anakim," who "also were counted as Rephaim, as the Anakim; but the Moabites call them Emim" ({% <libref book="deuteronomy" chapter={2} verse={10}> %}Deuteronomy 2:10–11{% </libref> %}); and the **Zamzummim**, former inhabitants of Ammon, described in the same terms ({% <libref book="deuteronomy" chapter={2} verse={20}> %}Deuteronomy 2:20–21{% </libref> %}). **Og of Bashan**, the defeated king remembered as the last "of the remnant of the Rephaim," is credentialed by an artifact: an iron bedstead nine cubits long — roughly four meters — "is it not in Rabbah of the children of Ammon?" ({% <libref book="deuteronomy" chapter={3} verse={11}> %}Deuteronomy 3:11{% </libref> %}). Joshua 11:21–22 records the Anakim's destruction from the hill country with a remnant surviving "in Gaza, in Gath, and in Ashdod" — and the narrative of **Goliath of Gath**, with his brothers the "descendants of the Rapha" in 2 Samuel 21, reads as the deliberate continuation of that remnant into the monarchic period.
+### Ezekiel 32:27
 
-Two observations discipline the material. First, outside Numbers 13:33 the operative terms are always *Anakim* and *Rephaim*, never *Nephilim*: the connection of the Canaanite giants to the antediluvian figures hangs on the single contested spies' verse. Second, *Rephaim* is itself double-booked — elsewhere in the Hebrew Bible and at Ugarit the *rephaim* are the dead, the shades in Sheol, and the relationship between the giant ethnos and the underworld shades is a standing scholarly problem.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[2]" title="*Dictionary of Deities and Demons in the Bible* — the Rephaim complex, ethnos and shades" /> }} The giant-peoples tradition is real and old; its genealogical attachment to the Nephilim is late, thin, and internal to a discredited report.
+A lament over Egypt in the Book of Ezekiel describes the dead of many nations in the underworld.
+Some are warriors “that are gone down to Sheol with their weapons of war” ({% <libref book="ezekiel" chapter={32} verse={27}> %}Ezekiel 32:27{% </libref> %}).
+The Hebrew calls them “the mighty that are fallen”, *gibborim nofelim*, which sounds close to the wording of Genesis 6:4.
+The Greek has “the giants that fell of old”.{{ <cite id="7" text="[7]" title="Brenton, Ezekiel 32:27" /> }}
+The German scholar Carl Heinrich Cornill proposed that the Hebrew text once named the Nephilim here, and Ronald Hendel, a specialist on Genesis at Berkeley, has also connected the verse with them.{{ <cite id="skinner-genesis-icc" text="[9]" title="Skinner, on Cornill's reading of Ezekiel 32:27" /> }}{{ <cite id="6" text="[6]" title="Wright, on Hendel and Ezekiel 32:27" /> }}
+If so, the verse remembers them as warriors of old who fell and went armed to the underworld.
 
-## The sons of the Elohim (*benei ha-Elohim*)
+### Anakim, Rephaim and other giants
 
-The parent generation of Genesis 6 — the ***benei ha-Elohim*** (<span class="hebrew">בְנֵי־הָאֱלֹהִים</span>), "sons of the Elohim," with the definite article making the reference specific rather than generic — belongs to a vocabulary that extends well beyond this passage, and any reading of the Nephilim stands or falls on what it makes of the phrase.
+Several peoples of the land are described as unusually tall.
+Deuteronomy says that the Emim were “a people great, and many, and tall, as the Anakim”, and that they “also are accounted Rephaim” ({% <libref book="deuteronomy" chapter={2} verse={10}> %}Deuteronomy 2:10–11{% </libref> %}).
+Og, king of Bashan, “remained of the remnant of the Rephaim”, and his iron bed was nine cubits long, about four meters ({% <libref book="deuteronomy" chapter={3} verse={11}> %}Deuteronomy 3:11{% </libref> %}).{{ <cite id="3" text="[3]" title="Deuteronomy 2–3" /> }}
+Joshua drives the Anakim from the hill country, and some survive “in Gaza, in Gath, and in Ashdod” ({% <libref book="joshua" chapter={11} verse={22}> %}Joshua 11:22{% </libref> %}).
+Gath is the home of Goliath, who stands “six cubits and a span” in the Hebrew text ({% <libref book="1-samuel" chapter={17} verse={4}> %}1 Samuel 17:4{% </libref> %}) and four cubits and a span in the Greek.{{ <cite id="7" text="[7]" title="Brenton, 1 Samuel 17:4" /> }}
 
-Within the Hebrew Bible the *benei (ha-)Elohim* appear in the frame narrative of Job, where they "came to present themselves before Yahweh" ({% <libref book="job" chapter={1} verse={6}> %}Job 1:6{% </libref> %}; again at 2:1) and where they "shouted for joy" at the earth's foundation ({% <libref book="job" chapter={38} verse={7}> %}Job 38:7{% </libref> %}); closely related forms — *benei elim* — appear in Psalms 29:1 and 89:7, and Psalm 82 depicts a council of *elohim* under judgment. In {% <libref book="deuteronomy" chapter={32} verse={8}> %}Deuteronomy 32:8{% </libref> %}, the {% <wiki slug="dead-sea-scrolls"> %}Dead Sea Scrolls{% </wiki> %} and the Septuagint preserve a reading in which the Most High fixed the boundaries of the peoples "according to the number of the *benei Elohim*" — a reading widely judged more original than the Masoretic "sons of Israel." Behind the biblical usage stands the Ugaritic *bn il*, the "sons of El" who constitute the council of the high god in the Canaanite texts; the standard reference literature treats the biblical *benei ha-Elohim* as the Hebrew Bible's inheritance of this council vocabulary.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[2]" title="*Dictionary of Deities and Demons in the Bible*, 2nd ed. — the divine-council vocabulary and its Ugaritic background" /> }}
+The Rephaim have a second meaning.
+In poetry the word stands for the dead in the underworld, and Phoenician tomb inscriptions use it in the same way.
+Texts from Ugarit, a city on the Syrian coast destroyed about 1200 BCE, know similar beings called *rpum*, who are linked with kings and warriors.{{ <cite id="13" text="[13]" title="Encyclopaedia Judaica, 'Rephaim'" /> }}
+Amar Annus, a historian of ancient Near Eastern religion, takes them to be deified royal ancestors, remembered in the Bible both as an extinct race of giants and as powerless shades.{{ <cite id="14" text="[14]" title="Annus, 'The Rephaim'" /> }}
+The Bible never equates the Nephilim directly with the Rephaim, but it connects both with the Anakim.{{ <cite id="10" text="[10]" title="Jang, on Nephilim, Anakim and Rephaim" /> }}
 
-The philological consensus across critical scholarship is therefore that *benei ha-Elohim*, in its plain sense, designates **beings of the Elohim class** — members of the divine assembly, not human lineages and not kings. The consensus stops there: what such beings *are* is answered theologically (heavenly beings, angels, the host) by mainstream scholarship. Michael Heiser's *The Unseen Realm* argued at book length, from within evangelical biblical scholarship, that the divine-council passages and Genesis 6 alike must be read as describing real supernatural beings rather than Sethites or rulers — a useful witness that the plain-sense reading survives on philological grounds even within confessional scholarship.{{ <cite id="the-unseen-realm" text="[3]" title="Heiser, *The Unseen Realm* — the book-length case for the supernatural plain-sense reading of the benei ha-Elohim" /> }}
+## The sons of God
 
-The corpus accepts the philological consensus and gives the class a concrete referent: the *Elohim* of the Hebrew Bible are, on the framework's reading, the members of the creator civilization, and the *benei ha-Elohim* — "sons of" functioning here as the standard Semitic idiom of class membership, as in *benei Yisrael* ("members of Israel") or *benei ha-neviim* ("members of the prophetic guild") — are simply **individual members of the Elohim civilization**. The phrase does not require literal sonship any more than *benei Yisrael* requires that every Israelite be Jacob's immediate child. Which members were present on Earth in the relevant period, and under what political circumstances, is the framework question treated below.
+The fathers in Genesis 6 are called *benei ha-Elohim* (<span class="hebrew">בְּנֵי הָאֱלֹהִים</span>), “sons of God” or “sons of the gods”.
+Three explanations have been handed down.
 
-Because the corpus treats the *benei ha-Elohim* and the Nephilim as two generations of a single episode — the fathers and the offspring — the two are treated in this single entry, and `/wiki/sons-of-elohim/` resolves here.
+**Divine beings.**
+Elsewhere in the Bible the phrase means members of the heavenly court.
+In the Book of Job “the sons of the Elohim came to present themselves before YHWH” ({% <libref book="job-woh" chapter={1} verse={6}> %}Job 1:6{% </libref> %}), and they shouted for joy when the earth was founded ({% <libref book="job-woh" chapter={38} verse={7}> %}Job 38:7{% </libref> %}).
+A manuscript of Deuteronomy 32:8 from the Dead Sea has the peoples of the earth divided according to the number of the “sons of Elohim”.{{ <cite id="deuteronomy-32-8-and-the-sons-of-god-bibliotheca-sacra-158-the-4qdeutj-evidence-" text="[42]" title="Heiser, Deuteronomy 32:8 and the Sons of God" /> }}
+This is the oldest reading on record: 1 Enoch and Jubilees make them angels, and some copies of the Septuagint have “angels of God” in Genesis 6:2.{{ <cite id="7" text="[7]" title="Brenton, note on Genesis 6:2" /> }}{{ <cite id="city-of-god" text="[17]" title="Augustine, City of God 15.23" /> }}
+It is also the usual one today.
+John Day, an Old Testament scholar at Oxford, describes it as the subject of “widespread, though not universal, agreement”.{{ <cite id="11" text="[11]" title="O'Hara, quoting John Day" /> }}
+A common objection is that angels do not marry ({% <libref book="matthew" chapter={22} verse={30}> %}Matthew 22:30{% </libref> %}).
 
-## The three historic interpretations
+**Descendants of Seth.**
+In this reading the sons of God are the pious line of Adam's son Seth, and the women come from the line of Cain.
+It is first found in the Christian chronicler Julius Africanus, about 200 CE, and it became the common view of the churches.{{ <cite id="16" text="[16]" title="Crone, on Julius Africanus" /> }}
+It keeps the story human and follows on from the two family lines of Genesis 4 and 5.
+Its weakness is that the Bible never uses the phrase for the family of Seth, and it does not explain why such marriages should produce Nephilim.{{ <cite id="11" text="[11]" title="O'Hara, on the Sethite reading" /> }}
 
-The history of interpretation of Genesis 6:1–4 sorts into three principal readings, each of which deserves statement in its own voice.
+**Rulers.**
+The Targums speak of “sons of the great ones” or “sons of the judges”.{{ <cite id="6" text="[6]" title="Wright, on the Targums" /> }}
+The American scholar Meredith G. Kline gave this view a modern form in 1962.
+Ancient Near Eastern kings were called sons of gods, and he took the passage to be about such kings and their harems; the Nephilim were the tyrannical princes born into their houses.{{ <cite id="18" text="[18]" title="Kline, 'Divine Kingship and Genesis 6:1–4'" /> }}
+Critics reply that the evidence comes mainly from outside the Bible.{{ <cite id="11" text="[11]" title="O'Hara, on the royal reading" /> }}
 
-### The angelic reading
+## Second Temple literature
 
-The oldest attested interpretation takes the *benei ha-Elohim* as heavenly beings — angels, Watchers, sons of heaven — and the Nephilim as their hybrid offspring. This is the reading of the Septuagint (whose *gigantes* presupposes it, and a substantial strand of whose manuscripts renders *benei ha-Elohim* as *angeloi tou theou*, "angels of God"{{ <footnote id="5" /> }}), of the Enochic literature and Jubilees, of the Qumran texts (the Genesis Apocryphon and the Book of Giants), of Philo's *De Gigantibus* and Josephus's *Antiquities*, and of the first Christian centuries — Justin Martyr, Irenaeus, Athenagoras, Tertullian all take it for granted, and the New Testament letters of Jude (vv. 6–7) and 2 Peter (2:4–5) allude to the angels who sinned before the Flood in terms that presuppose the Enochic form of the story.{{ <cite id="reed-fallen-angels" text="[9]" title="Reed, *Fallen Angels and the History of Judaism and Christianity* — the reception history of the angelic reading" /> }} Its strength is philological: everywhere else the phrase *benei (ha-)Elohim* occurs, it denotes members of the divine assembly, and modern critical scholarship — without endorsing the events — agrees that divine beings are the plain sense of the phrase.{{ <cite id="westermann-genesis-1-11" text="[1]" title="Westermann, *Genesis 1–11* — divine beings as the philological plain sense of benei ha-Elohim" /> }} Its ancient difficulty was theological: it requires heavenly beings capable of biological fatherhood.
+### 1 Enoch
 
-### The Sethite reading
+The *Book of the Watchers*, usually dated to the third century BCE, turns the four verses into a long narrative.
+The women bear “great giants, of three thousand cubits” ({% <libref book="book-of-enoch-woh" chapter={7} verse={2}> %}1 Enoch 7:2{% </libref> %}), a height of more than a kilometer.
+The giants eat everything that people have grown, then the people themselves, then one another ({% <libref book="book-of-enoch-woh" chapter={7} verse={3}> %}7:3–5{% </libref> %}).{{ <cite id="1-enoch-the-book-of-the-watchers" text="[19]" title="1 Enoch 7" /> }}
+God sends the angel Gabriel to set them against each other “into a war of destruction” ({% <libref book="book-of-enoch-woh" chapter={10} verse={9}> %}10:9{% </libref> %}).
 
-From the third century CE onward, an alternative gained ground within both Judaism and Christianity: the "sons of God" are the righteous line of **Seth**, the "daughters of men" the line of Cain, and the sin of Genesis 6 is intermarriage between the covenant line and the apostate one — no angels, no hybrids, and the Nephilim at most the degenerate or tyrannical issue of bad marriages. Julius Africanus proposed it; **Augustine** gave it its classic form in *The City of God*, arguing from the two-lines structure of Genesis 4–5 and from the dominical saying that angels do not marry (Matthew 22:30);{{ <cite id="city-of-god" text="[10]" title="Augustine, *The City of God*, XV.22–23 — the classic statement of the Sethite interpretation" /> }} and from Augustine it became the dominant reading of Western Christendom for over a millennium. Its strength is contextual — the passage does sit at the junction of the two genealogies — and theological coherence. Its weakness, pressed by critical scholarship since the nineteenth century, is that it must read *ha-adam* ("humankind") in two different senses within three verses and must supply the Seth/Cain identification from outside the text entirely.
+Their death explains where demons come from.
+The giants were born of spirit and flesh, so when their bodies die their spirits remain on the earth and trouble humankind:
 
-### The dynastic-rulers reading
+> Evil spirits have come out of their body, because they came to be from those above, and from the holy Watchers is the beginning of their creation and the beginning of foundation; evil spirits they will be called.
+>
+> {% <libref book="book-of-enoch-woh" chapter={15} verse={9}> %}1 Enoch 15:9{% </libref> %}
 
-A third tradition, rooted in the rabbinic period, takes the *benei ha-Elohim* as **rulers** — kings, judges, nobles — and the episode as royal polygamy and the abuse of power: great men seizing "wives of all that they chose." Targum Onqelos renders the phrase "sons of the nobles" (*benei ravrevaya*), and the tradition preserved in Genesis Rabbah has Rabbi Shimon bar Yochai cursing those who translate "sons of God" literally. The reading has genuine ancient Near Eastern support: royal ideology across Egypt, Mesopotamia, and the Levant styled kings as sons of gods, so that "sons of the gods" could function as a period idiom for dynasts, and the Nephilim / *gibborim* / "men of renown" would then be the ancient warrior-kings — a Hebrew analogue to the heroic age. Its modern advocates (Meredith Kline most prominently) developed it precisely along these divine-kingship lines. Its strength is that it explains the passage without either angels or intermarriage doctrine; its weakness is the same philological fact that anchors the angelic reading — the Hebrew Bible's own usage of *benei ha-Elohim* consistently points at the divine assembly, not at human courts.
+The main Greek manuscript calls the offspring giants and does not use the name Nephilim.
+The Byzantine chronicler George Syncellus preserves another Greek text of 7:2 with three generations: great giants, who beget the *Naphilim*, who beget the *Elioud*.
+R. H. Charles, the editor of 1 Enoch, traced the three names to Genesis 6:4, with its Nephilim, mighty ones and men of name.{{ <cite id="20" text="[20]" title="Charles, notes on 1 Enoch 7:2 and 16:1" /> }}
 
-### The three readings compared
+### Jubilees
 
-| Reading | *benei ha-Elohim* | Nephilim | Principal carriers | Chief strength | Chief difficulty |
-|---|---|---|---|---|---|
-| Angelic | Heavenly beings | Hybrid offspring of angels and women | LXX, 1 Enoch, {% <wiki slug="book-of-jubilees"> %}Jubilees{% </wiki> %}, Qumran, Philo, Josephus, Jude / 2 Peter, ante-Nicene fathers | Matches the phrase's usage everywhere else in the Hebrew Bible | Requires heavenly beings capable of biological fatherhood |
-| Sethite | The line of Seth | Issue of Sethite–Cainite intermarriage | Julius Africanus, Augustine, medieval and Reformation Christendom | Fits the junction of the Genesis 4–5 genealogies | Reads *ha-adam* in two senses; Seth/Cain supplied from outside the text |
-| Dynastic | Kings, judges, nobles | Warrior-kings of the heroic age | Targum Onqelos, rabbinic tradition, Kline | Matches ancient Near Eastern royal "son of god" idiom | The Hebrew Bible's own usage of the phrase points at the divine assembly |
+The Book of Jubilees, from the second century BCE, has a similar list.
+“And the giant killed the Nafil, and the Nafil killed the Ilyu, and the Ilyu humankind, and man too his fellow” ({% <libref book="jubilees-woh" chapter={7} verse={22}> %}Jubilees 7:22{% </libref> %}).
+It applies the hundred and twenty years of Genesis 6:3 to the giants themselves ({% <libref book="jubilees-woh" chapter={5} verse={8}> %}5:8{% </libref> %}).
+After the Flood their spirits still lead people astray, and at Noah's prayer nine tenths of them are locked away ({% <libref book="jubilees-woh" chapter={10} verse={5}> %}10:5–9{% </libref> %}).{{ <cite id="21" text="[21]" title="Jubilees 5; 7; 10" /> }}
 
-The corpus's position, developed below, is structurally closest to the angelic reading — it takes the *benei ha-Elohim* as real non-human-lineage beings and the Nephilim as real hybrids — while replacing the supernatural ontology with a concrete one: not angels, but members of the creator civilization.
+### The Book of Giants and other writings
 
-## The Enochic expansion
+The *Book of Giants* is an Aramaic work known from fragments found at Qumran, the oldest of them copied in the early first century BCE.
+It tells the story from the side of the giants.
+They have names, among them Ohyah, Mahawai and Gilgamesh, the hero of the {% <wiki slug="epic-of-gilgamesh"> %}Epic of Gilgamesh{% </wiki> %}, and they are frightened by dreams of the coming judgment.
+Both words occur in it, *gibbarin* (“giants”) and *nefilin*, and one passage describes an assembly of the Nephilin.{{ <cite id="22" text="[22]" title="Hogeterp, 'The End of the World of Giants'" /> }}
+In the third century CE Mani, the founder of Manichaeism, adapted it as one of his scriptures.{{ <cite id="41" text="[41]" title="Stuckenbruck 1997" /> }}
+In the *Genesis Apocryphon*, another Aramaic scroll, Lamech looks at his wife's pregnancy with the wonderful child Noah and fears that it came from the Watchers, or from the Nephilim.{{ <cite id="23" text="[23]" title="Genesis Apocryphon, column 2" /> }}
 
-The Second Temple period did not leave the four verses alone. The **Book of the Watchers** ({% <libref book="book-of-enoch" chapter={6} verse={1}> %}1 Enoch 6–16{% </libref> %}, third century BCE) expands them into a full narrative: two hundred **{% <wiki slug="watchers"> %}Watchers{% </wiki> %}** — "sons of heaven" — led by Shemihazah, bind themselves by oath on the summit of Mount Hermon and descend to take human wives.{{ <cite id="1-enoch-the-book-of-the-watchers" text="[4]" title="1 Enoch 6–16 (Book of the Watchers) — the principal Second Temple expansion of Genesis 6:1–4" /> }} The expansion adds three elements the Genesis text lacks. First, **forbidden teaching**: the Watchers, with Asael prominent, teach their wives and humanity metallurgy and weapon-making, cosmetics, enchantments, root-cutting, and astrology ({% <libref book="book-of-enoch" chapter={8} verse={1}> %}1 Enoch 8{% </libref> %}) — the unions and the illicit transfer of knowledge arrive as a single package. Second, **monstrous offspring**: the wives bear giants of impossible stature who consume the produce of human labor and then humanity itself, filling the earth with violence and bloodshed ({% <libref book="book-of-enoch" chapter={7} verse={2}> %}1 Enoch 7{% </libref> %}). Third, an **afterlife for the hybrids**: when the giants' bodies are destroyed, their spirits remain on earth as the evil spirits — the demons of the subsequent demonological tradition ({% <libref book="book-of-enoch" chapter={15} verse={8}> %}1 Enoch 15–16{% </libref> %}). The Flood then arrives, in the Enochic frame, explicitly as the cleansing of the earth from the Watchers' corruption.
+Jewish books preserved in Greek mention the giants as a warning.
+They were “of so great stature, and so expert in war”, says the Book of Baruch, and they “perished through their own foolishness”.{{ <cite id="24" text="[24]" title="Baruch 3:26–28; Sirach 16:7; Wisdom 14:6" /> }}
+Philo of Alexandria, a Jewish philosopher of the first century CE, insisted that Moses “utters no fable whatever respecting the giants” and read them as an allegory of people who live for the body.{{ <cite id="25" text="[25]" title="Philo, On the Giants 58–60" /> }}
+The historian Josephus, writing in the 90s CE, compared their deeds with those “whom the Grecians call Giants”.{{ <cite id="26" text="[26]" title="Josephus, Jewish Antiquities 1.73" /> }}
 
-The scholarly apparatus for the Watchers material is Nickelsburg's commentary and VanderKam's developmental study, which treat among much else the disputed priority question — whether 1 Enoch expands Genesis 6:1–4 (the majority view) or whether Genesis 6:1–4 abbreviates an older and fuller Watcher tradition of which 1 Enoch is an independent heir (argued by Milik and taken seriously since).{{ <cite id="nickelsburg-enoch-1" text="[5]" title="Nickelsburg, *1 Enoch 1* — the standard critical commentary on the Book of the Watchers" /> }}{{ <cite id="enoch-and-the-growth-of-an-apocalyptic-tradition-cbqms-16" text="[11]" title="VanderKam, *Enoch and the Growth of an Apocalyptic Tradition* — the tradition's development and Mesopotamian background" /> }} The Qumran **Book of Giants** carried the expansion further and, remarkably, names Gilgamesh among the giants — a direct textual thread between the Jewish giant tradition and the Mesopotamian heroic one. Jubilees 5 and 7 fold the Watchers story into its retold Genesis. The full treatment of the Watchers — the descent, the named leaders, the teaching catalogue, the imprisonment, and the Mesopotamian Apkallu background — lives in the dedicated [Watchers](../watchers/) entry; what matters here is that the Enochic tradition is the earliest surviving *reading* of the Nephilim material, that it is unambiguous in taking the *benei ha-Elohim* as real non-human beings and the Nephilim as real hybrids, and that it preserves the connection between the unions and the transfer of forbidden technical knowledge.
+## Later reception
 
-The subsequent fate of the Enochic reading is its own story, told in Reed's standard study: dominant in the Second Temple period and the first Christian centuries, the angelic-hybrid interpretation was progressively suppressed on both sides from roughly the fourth century — in rabbinic Judaism through the "sons of nobles" reading and the recorded curse on those who translated literally, in Christianity through the Sethite alternative that Augustine consolidated — and 1 Enoch itself fell out of transmission everywhere except the Ethiopian canon, returning to European scholarship only in the eighteenth century and to full textual grounding only with the Qumran Aramaic fragments.{{ <cite id="reed-fallen-angels" text="[9]" title="Reed, *Fallen Angels* — the suppression and recovery of the Enochic reading" /> }} The interpretive career of the passage is therefore not a story of an eccentric reading gradually corrected, but of an original reading progressively displaced under theological pressure and then recovered by modern philology.
+### Jewish tradition
 
-## In later Jewish and Christian tradition
+The rabbis mostly rejected the story of the angels.
+In *Genesis Rabbah* Rabbi Simeon ben Yohai calls the fathers sons of nobles and curses anyone who calls them sons of God.
+The same work lists seven names for the giants, from Nephilim and Emim to Rephaim and Anakim.{{ <cite id="8" text="[8]" title="Genesis Rabbah 26:5 and 26:7" /> }}
+The Targum called Pseudo-Jonathan goes another way and makes the Nephilim the fallen angels themselves, Shemihazai and Azael.{{ <cite id="6" text="[6]" title="Wright, on Targum Pseudo-Jonathan" /> }}
+The *Zohar*, the main work of medieval Jewish mysticism, identifies them in the same way.{{ <cite id="27" text="[27]" title="Encyclopaedia Judaica, 'Nephilim'" /> }}
 
-The official interpretive turns did not erase the giants from the tradition's imagination; they merely drove them into other channels.
+Og of Bashan was used to explain how a giant could outlive the Flood.
+The Babylonian Talmud makes him a grandson of Shamhazai, whose name is that of a leader of the fallen angels, and says that he “escaped the fate of the generation of the flood”.{{ <cite id="28" text="[28]" title="Babylonian Talmud, Niddah 61a" /> }}
+In the *Pirqe de-Rabbi Eliezer*, an early medieval retelling of the Bible, he sits on the outside of the ark, swears to serve Noah's family for ever, and is fed through a hole.{{ <cite id="29" text="[29]" title="Pirqe de-Rabbi Eliezer 23" /> }}
 
-Within rabbinic Judaism, the aggadic literature retained substantial Nephilim material even after the "sons of nobles" reading became the sanctioned one. **Og of Bashan** — the Deuteronomic giant with the four-meter bed — accumulated a full legendary biography: the Babylonian Talmud (Niddah 61a) preserves a tradition making Sihon and Og descendants of Shemhazai, the chief of the fallen Watchers, and the midrashic tradition (Pirqe de-Rabbi Eliezer 23) has Og surviving the Flood itself by clinging to the ark — the aggadah's own solution to the "and also afterward" problem, a giant bridging the antediluvian and post-Flood worlds. The medieval **Midrash of Shemhazai and Azael** transmits the Watcher story more or less whole, centuries after the official reading had turned away from it: the descent, the unions, the giant sons, and the fallen Watcher hanging repentant between heaven and earth. The Aramaic use of *naphila* for Orion kept the fallen giant fixed in the night sky of the tradition's own vocabulary.
+### Christian tradition
 
-Within Christianity, the Sethite consensus coexisted with a durable **gigantology**. Augustine himself, in the same book of *The City of God* that argues against angelic fathers, attests the giants' bones — reporting an enormous human molar he saw displayed at Utica — and the interpretation of large fossil bones (in fact typically elephant, mammoth, or whale remains) as relics of the giants of Genesis 6 persisted through the medieval and early-modern periods as a standing point of contact between the biblical text and what counted as physical evidence.{{ <cite id="city-of-god" text="[10]" title="Augustine, *The City of God* XV — the Sethite argument alongside the giant-bones report" /> }} The King James Version's rendering — "There were giants in the earth in those days" — fixed the *gigantes* interpretation in the English language itself, where "there were giants in those days" survives as an idiom for a greater departed generation: the *anshei ha-shem*, the men of renown, dissolved into a figure of speech.
+The first Christian writers took the fathers for angels.
+The Letter of Jude speaks of “angels that kept not their own principality, but left their proper habitation” ({% <libref book="jude" chapter={1} verse={6}> %}Jude 6{% </libref> %}), and 2 Peter of angels who sinned ({% <libref book="2-peter" chapter={2} verse={4}> %}2 Peter 2:4{% </libref> %}).{{ <cite id="38" text="[38]" title="Jude 6; 2 Peter 2:4" /> }}
+In the second century Justin Martyr said that the children of the angels and the women are the demons, and Athenagoras of Athens that the souls of the giants are demons who wander about the world.{{ <cite id="39" text="[39]" title="Justin Martyr, Second Apology 5" /> }}{{ <cite id="40" text="[40]" title="Athenagoras, Plea 24–25" /> }}
 
-The Islamic tradition has no direct Nephilim equivalent; comparative discussion sometimes adduces the tall and mighty people of ʿĀd destroyed for their arrogance, or the tested angels Hārūt and Mārūt of Surah 2:102, as functional parallels to the giant and fallen-angel motifs respectively. The parallels are structural at most, and the corpus registers them without pressing them.
+Augustine of Hippo gave the reading from Seth its lasting form in *The City of God*, early in the fifth century.
+He accepted that giants had existed and offered evidence.
+At Utica in North Africa he had seen a human molar so large that a hundred ordinary teeth could have been cut from it: “But that, I believe, belonged to some giant.”
+Giants had been born before these marriages as well as after them, he argued, so no angels were needed to explain them.{{ <cite id="city-of-god" text="[17]" title="Augustine, City of God 15.9 and 15.23" /> }}
 
-## The comparative frame
+The King James Version of 1611 has “There were giants in the earth in those days”, and the verse kept giants in popular belief.
+In 1869 a gypsum figure ten feet (three meters) tall was dug up at Cardiff, New York, and shown as a petrified man.
+Its maker, George Hull, had been moved to the hoax by an argument about whether Genesis 6:4 is literally true.{{ <cite id="30" text="[30]" title="JSTOR Daily, on the Cardiff Giant" /> }}
 
-The motif of Genesis 6:1–4 is not confined to the Hebrew Bible, and the comparative apparatus registers this precisely. In Stith Thompson's *Motif-Index of Folk-Literature*, the episode is filed at **F531.6.1.1** — "Sons of God and Daughters of men. Before the flood angels have relations with human women: origin of giants" — one call number among the tens of thousands of the index, sitting in the giant-lore section between the origin of giants and giants transformed from men. The corpus's engagement with the motif-index instrument, and the divine-human union cluster around F531.6.1.1 (with T111.1, *marriage of a mortal and a god*, and A511, the demigod culture hero), is treated in the [List of mythemes and mythological motifs](../list-of-mythemes-and-mythological-motifs/) entry.
+### Modern popular readings
 
-The cluster's better-known members deserve naming, with the hedges kept explicit. The Standard Babylonian *Gilgamesh* epic introduces its hero as **two-thirds divine and one-third human** — the son of the goddess Ninsun and the (deified but mortal) king Lugalbanda — and remembers him precisely as Genesis 6:4 remembers the Nephilim: a *gibbor*, a man of renown, of the old time.{{ <cite id="before-the-muses" text="[6]" title="Foster, *Before the Muses* — Standard Babylonian *Gilgamesh*, Tablet I: the hero as two-thirds god" /> }} The Greek tradition built an entire age on the pattern: Hesiod's fourth race in *Works and Days* is the race of **heroes, the *hemitheoi*** — the half-gods, "the divine race of heroes who are called demigods" — a generation of exceptional beings who fought at Thebes and Troy and then were removed from the earth, closing the heroic age as decisively as the Flood closes the Nephilim's.{{ <cite id="theogony-and-works-and-days" text="[12]" title="Hesiod, *Works and Days* 156–173 — the race of heroes, the hemitheoi" /> }} The genealogies of Heracles, Perseus, Aeneas, and Achilles run one parent up to Olympus as a matter of course. Comparable god-mortal union traditions appear in the Ugaritic, Indian, and Norse materials.
+In *The 12th Planet* (1976) the writer {% <wiki slug="zecharia-sitchin"> %}Zecharia Sitchin{% </wiki> %} translated the name as “those who came down from above” and identified the Nephilim with visitors from another planet.
+Heiser, who was trained in Hebrew and other ancient Semitic languages, answered that the spelling of the word does not allow it to be built from the verb “to fall” in this way.{{ <cite id="5" text="[5]" title="Heiser, on Sitchin's translation" /> }}
 
-The Qumran Book of Giants' naming of Gilgamesh among the Watchers' offspring shows that the ancient tradents themselves saw the connection between the Jewish and Mesopotamian giant traditions — the comparative observation is not a modern imposition. And the structural details align beyond the bare union motif: in both the Hebrew and the Greek framing, the hybrid generation belongs to a *bounded* past, terminated by divine decision (the Flood; the removal of the heroes), and remembered under a collective name (*gibborim*, *hemitheoi*) rather than as a continuing lineage.
+## Parallels
 
-The comparative claim must be made carefully, and the corpus makes it in hedged voice: what these traditions share with Genesis 6:1–4 is **functional homology, not identity**. In each case, unions between members of the divine class and mortal women produce a generation of exceptional beings — mighty, famous, and belonging to a closed-off past. That is a structural convergence; it is not evidence that the Greek heroes and the Nephilim are the same figures, and the corpus does not flatten the traditions into each other. Moreover, the strongest mainstream explanation of the pattern — that royal and aristocratic legitimacy ideology *generates* divine-descent narratives wherever kingship exists — explains much of the comparative material without remainder, and the corpus says so plainly.{{ <footnote id="3" /> }} The convergence is registered as a pattern consistent with the framework's reading, not as independent proof of it.
+**Greek heroes.**
+Greek poetry has a whole generation born of gods and mortals.
+Hesiod calls them “a divine race of men, heroes, who are called / demigods” ({% <libref book="works-and-days-woh" chapter={1} verse={159}> %}Works and Days 159–160{% </libref> %}).
+They fall in the wars at Thebes and Troy, and some are settled in the islands of the blessed.{{ <cite id="31" text="[31]" title="Works and Days 156–173" /> }}
+In the *Catalogue of Women*, a poem that circulated under Hesiod's name, the chief god decides to end these unions and to destroy the heroes.
+The biblical scholar Guy Darshan compares this sequence with Genesis 6 and with the flood stories of the eastern Mediterranean.{{ <cite id="33" text="[33]" title="Darshan, 'Destruction of the Generation of Heroes'" /> }}
+The classicist Ruth Scodel argues that the Genesis passage reflects Greek influence.{{ <cite id="34" text="[34]" title="Scodel, 'Heroes and Nephilim'" /> }}
+There are differences too.
+The Greek heroes have names, family trees and adventures of their own.
+The Nephilim are a nameless group, and Genesis tells nothing of their deeds or their end.
 
-## Modern reinterpretations
+**Mesopotamian sages.**
+Babylonian tradition knew seven sages, the *apkallu*, who taught the arts of civilization before the flood, and later sages who were partly human.
+Annus argued in 2010 that Jewish writers reversed this tradition: the sages before the flood became the sinful Watchers, and the later, partly human ones became the giants.{{ <cite id="on-the-origin-of-watchers-a-comparative-study-of-the-antediluvian-wisdom-in-meso" text="[35]" title="Annus 2010, p. 282" /> }}{{ <cite id="36" text="[36]" title="Annus 2024, on the sages and the giants" /> }}
+The comparison concerns 1 Enoch more than Genesis, which says nothing about teaching.
 
-Three modern currents bear on the passage, each with a different relationship to the corpus's reading.
+## Interpretation
 
-**The critical-philological recovery.** Modern academic scholarship, from the nineteenth century onward, dismantled the Sethite consensus on philological grounds and restored divine beings as the plain sense of *benei ha-Elohim* — while reclassifying the referent as mythology. Westermann's commentary is representative: the unit is an ancient narrative fragment about divine beings and human women, preserved and truncated by the compiler, and its subject matter belongs to the history of religion rather than the history of events.{{ <cite id="westermann-genesis-1-11" text="[1]" title="Westermann, *Genesis 1–11* — the critical consensus on the fragment" /> }} The divine-council scholarship consolidated in the standard reference literature supplied the Ugaritic background,{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[2]" title="*Dictionary of Deities and Demons in the Bible* — the council vocabulary" /> }} and Heiser's *The Unseen Realm* carried the plain-sense case into confessional scholarship, insisting that the beings are real within the Bible's own worldview.{{ <cite id="the-unseen-realm" text="[3]" title="Heiser, *The Unseen Realm*" /> }} The corpus shares this current's philology in full and parts from it only at the final step: where the critical reading files the referent under myth and Heiser files it under the supernatural, the corpus files it under history.
+Many critical scholars hold that Genesis 6:1–4 shortens a longer story.
+Skinner called it a fragment whose writer “tantalises the curiosity of his readers”, and found in it no reference to the Flood.{{ <cite id="skinner-genesis-icc" text="[9]" title="Skinner, Genesis, pp. 140–147" /> }}
+Westermann saw behind it a story, probably Canaanite, about the origin of the heroes, and held that the present text, a tale of guilt and punishment, has lost the punishment it once described.{{ <cite id="westermann-genesis-1-11" text="[12]" title="Westermann, cited through Wright and O'Hara" /> }}
 
-**The reception-historical turn.** Reed's study and the broader Enoch scholarship (Nickelsburg, VanderKam, Milik, the Enoch Seminar) reconstructed how the angelic reading rose, was suppressed, and returned — establishing that the earliest readers of Genesis 6 took the passage as a factual account of pre-Flood unions and their consequences.{{ <cite id="reed-fallen-angels" text="[9]" title="Reed, *Fallen Angels* — the reception history" /> }} For the corpus this current matters evidentially: the interpretive tradition closest in time to the text's composition is the one that read it the way the corpus reads it — as a report, not a figure.
+Hendel proposed in 1987 that the story “was originally connected to the flood narrative and functioned as its motivation”.
+On this view the Flood once served to destroy the demigods, as the Trojan War does in Greece, and the biblical writer replaced that motive with human wickedness.{{ <cite id="32" text="[32]" title="Hendel 1987, quoted by Jang" /> }}
+His commentary of 2024 does not expressly repeat the proposal.{{ <cite id="11" text="[11]" title="O'Hara, on Hendel" /> }}
 
-**The neo-euhemerist tradition.** Jean Sendy's *Ces dieux qui firent le ciel et la terre* (1969) treated the *benei ha-Elohim* / Nephilim material as the memory of reproductive contact between a visiting technological population and early humanity, on philological-historiographic grounds and six years before the Raëlian source material.{{ <cite id="those-gods-who-made-heaven-and-earth" text="[8]" title="Sendy, *Ces dieux qui firent le ciel et la terre* (1969)" /> }} The Raëlian source material then supplied, in first-person testimonial form, the account the corpus adopts.{{ <cite id="the-book-which-tells-the-truth" text="[7]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974), chapter 2" /> }} The broader popular ancient-astronaut literature also engages the passage — it is among the genre's most-cited texts — but with a looseness the corpus does not endorse: the corpus's reading is specific (one faction, one lineage, one period, ended by the Flood) and declines the genre's tendency to find Nephilim in every megalith and every tall skeleton report.
+Recent studies have gone in other directions.
+Brian Doak, in a dissertation of 2011 on the biblical giants, treats them as a sign of disorder: an excess of heroes ends in a leveling catastrophe, whether flood or war.{{ <cite id="15" text="[15]" title="Doak, The Last of the Rephaim, abstract" /> }}
+Ki-Eun Jang of Fordham University argues that the passage looks forward to the conquest of Canaan and not to the Flood, and that its Nephilim were a human population known for their size.{{ <cite id="10" text="[10]" title="Jang 2025" /> }}
+Neil O'Hara finds neither crime nor punishment in the four verses, and reads them as the closing of a way to human immortality.{{ <cite id="11" text="[11]" title="O'Hara 2025" /> }}
 
-## In the Wheel of Heaven framework
+No proposal has settled the question.
+The word occurs too rarely for its meaning to be fixed, and the four verses give too little to show what the older story contained.
 
-The corpus's reading of the Nephilim is stated in the canon's direct voice, as a framework claim.
+## In Wheel of Heaven
 
-The *benei ha-Elohim* of Genesis 6 are members of the Elohim civilization — specifically, on the framework's reading, the exiled **{% <wiki slug="lucifer"> %}Lucifer{% </wiki> %} faction**, the dissident creator-scientists whose permanent presence on Earth was the structural feature of the post-Eden political settlement.{{ <cite id="the-book-which-tells-the-truth" text="[7]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974), chapter 2 — the foundational source for the corpus's reading of the benei ha-Elohim unions" /> }} The "daughters of men" are human women of the Eden lineage — the {% <wiki slug="adamites"> %}Adamite{% </wiki> %} population engineered in the Elohim's own biological image, which is precisely what made the unions fertile: two populations close enough in design for reproduction. The **Nephilim are the hybrid offspring** of these unions — a population possessing capabilities the source material describes as exceptional, which the surrounding tradition (Enochic and biblical alike) remembers as the *gibborim*, the men of renown. Jean Sendy reached a substantially convergent reading of the same verses on philological-historiographic grounds, six years before the Raëlian source material and without revelatory testimony.{{ <cite id="those-gods-who-made-heaven-and-earth" text="[8]" title="Sendy, *Ces dieux qui firent le ciel et la terre* (1969) — the convergent pre-Raëlian reading of the benei ha-Elohim / Nephilim material" /> }}
+*The Book Which Tells the Truth* (1974) retells Genesis 6 as an episode in the exile of a group of creators on Earth.
+“The creators in exile took from the men their most beautiful daughters and made them their wives” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={51}> %}2:51{% </libref> %}), and could “have exceptional children by them” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={55}> %}2:55{% </libref> %}).
+{% <claim type="framework" id="woh-claim-0012"> %}Wheel of Heaven identifies these children with the Nephilim, and their fathers, the exiled creators, with the Watchers of 1 Enoch{% </claim> %}.
 
-Within the corpus's account of the {% <wiki slug="antediluvian"> %}antediluvian{% </wiki> %} period, the Nephilim are one of the five compounding advantages that carried the Eden civilization ahead of the other lineages: by mid-Cancer the hybrids were a substantial population within the Eden civilization, naturally rising into its leadership as warriors, builders, and scientists — the canon's "exceptional children" (TBWTT-2:55) — so that the civilization was not only being taught by the exiled Elohim but was raising the creators' own children among its leaders. Together with the Lucifer faction's continuing instruction, the {% <wiki slug="tree-of-life"> %}Tree of Life{% </wiki> %} longevity granted to the patriarchal line, and the transmitted technologies, the Nephilim development was among the conditions that the home-world {% <wiki slug="council-of-the-eternals"> %}Council{% </wiki> %} — watching the containment policy fail across two thousand years — weighed in reaching the Flood decision. The {% <wiki slug="great-flood"> %}Flood{% </wiki> %} of the Age of Gemini ended the antediluvian civilization, with the preserved remnant passing through {% <wiki slug="noah"> %}Noah{% </wiki> %}. The canon nonetheless carries the descent of the unions forward: the Jews are "the descendants of the sons of Elohim and the daughters of men of whom it is question in Genesis" (ETTMTTP-2:104; also 2:123), and Raël, in his commentary, reconciles this with the account of the Israel lineage only tentatively — « peut-être » (LWTE-1:18).
-
-The corpus handles the two textual loose ends as follows. The clause "and also afterward" in Genesis 6:4 is read as the compiler's acknowledgment that beings called Nephilim were spoken of after the days the verse describes; the only post-Flood descent from the unions the corpus asserts is the one the canon states (ETTMTTP-2:104), and whether any renewed Eloha-human contact occurred in the post-Flood period is left open. The Anakim identification of {% <libref book="numbers" chapter={13} verse={33}> %}Numbers 13:33{% </libref> %} is read the way the text itself frames it: as the spies' *dibbah*, terrified testimony that reached for the old superlative — the mighty ones of the world before the Flood — to describe a tall post-Flood Canaanite population.{{ <footnote id="2" /> }} The corpus reads the verse as evidence of the Nephilim's standing in cultural memory, not as a genealogical datum.
-
-The honest caution the corpus applies elsewhere applies here in full. The framework claim — real reproductive contact between members of a small advanced human civilization and the engineered Eden lineage in the pre-Flood period — **rests on the canon's testimony**, with Sendy's independent philological convergence as supporting argument. The cross-cultural motif cluster around F531.6.1.1 is corroborating pattern: it is what the framework's reading would predict, but it is also what kingship-legitimacy ideology would produce on its own, and the corpus does not pretend otherwise.{{ <footnote id="3" /> }} What the corpus does insist on is the philological point that mainstream scholarship itself concedes: the *benei ha-Elohim* of the Hebrew text are, in their plain sense, beings of the Elohim class — and the Sethite and dynastic readings that dominated later centuries were retreats from that plain sense, made under theological pressure the corpus's reading does not share.
-
-## Open questions
-
-The entry surfaces several questions the framework treats as open.
-
-- **The etymology.** The *naphal* derivation remains traditional rather than established; whether *nephilim* originally meant "fallen ones," carried the Aramaic sense "giants," or preserved something else entirely is unresolved in the scholarly literature and left open by the corpus.{{ <footnote id="1" /> }}
-- **The Genesis–Enoch priority.** Whether 1 Enoch 6–16 expands Genesis 6:1–4 or both descend from an older and fuller Watcher tradition bears directly on the corpus's reading: on the Milik-style priority, the four Genesis verses are the compressed survivor of a larger historical memory of which the Enochic literature is an independent — if elaborated — witness. The corpus finds the second picture congenial but does not require it.
-- **The offspring's capabilities.** The source material describes the hybrids' capabilities as exceptional and the tradition remembers them as *gibborim*; what this amounted to operationally — physical stature, cognitive capacity, access to Elohim instruction, or all three — is not specified, and the corpus declines to read the Enochic three-thousand-cubit giants literally.
-- **The post-Flood question.** Whether any renewed Eloha-human reproductive contact occurred after the Flood — the strongest reading of "and also afterward" — is left open. The corpus's account of the Anakim as a tall post-Flood population carrying a projected antediluvian name does not require it; a renewed-contact reading would not contradict the framework but has no specific support in the source material.
-- **The Rephaim problem.** The double life of *rephaim* — giant ethnos in the conquest ethnography, shades of the dead at Ugarit and in the poetic books — is a standing scholarly puzzle. Whether the two senses share a history (dead heroes of the old world becoming both the giants of memory and the shades below) is a question the corpus registers without resolving.
-
-## External links
-
-- [Nephilim | Wikipedia](https://en.wikipedia.org/wiki/Nephilim)
-- [Sons of God | Wikipedia](https://en.wikipedia.org/wiki/Sons_of_God)
-- [Watcher (angel) | Wikipedia](https://en.wikipedia.org/wiki/Watcher_(angel))
-- [Anakim | Wikipedia](https://en.wikipedia.org/wiki/Anakim)
-- [Giants | Jewish Encyclopedia](https://jewishencyclopedia.com/articles/6674-giants)
+The book itself quotes Genesis 6:4 without the clause that names the Nephilim ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={54}> %}2:54{% </libref> %}), and it does not speak of giants.
+It also gives the marriages a different sequel.
+In 1 Enoch the giants ruin the earth; here the authorities of the home planet see a danger in these unions and in the scientific progress of humankind, and decide on the Flood.{{ <cite id="the-book-which-tells-the-truth" text="[37]" title="The Book Which Tells the Truth 2:50–58" /> }}
+In a later book Raël tells of men who obtained weapons through these relations and turned them on each other ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={25}> %}*Let's Welcome the Extraterrestrials* 2:25–26{% </libref> %}), which comes closer to 1 Enoch.{{ <cite id="lets-welcome-the-extraterrestrials" text="[43]" title="Let's Welcome the Extraterrestrials 2:25–26" /> }}
+The site's timeline places the marriages in the Age of Cancer (8,850–6,690 BCE), before the Flood at its close, and reads the “men of name” as the honored sons and daughters of these unions.
