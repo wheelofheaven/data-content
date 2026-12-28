@@ -1,446 +1,306 @@
 +++
 title = "Lucifer"
 slug = "lucifer"
-description = "Lucifer (Latin: lūcifer, 'light-bringer'; Hebrew: הֵילֵל בֶּן־שַׁחַר, Helel ben Shahar, 'Day Star, son of the Dawn') is the figure named in Christian theological tradition as the leader of the angels who fell from heaven, conventionally identified with Satan and with the Eden Serpent. On the reading developed in the Raëlian source material and adopted by the Wheel of Heaven corpus, Lucifer is read as a specific historical figure: the leader of a dissenting faction within the Israel team of Elohim creators, exiled to Earth after the Eden disclosure, and the principal teacher of the antediluvian human civilization across the long centuries between the expulsion and the Flood."
+description = "Lucifer, Latin for the morning star, became the Christian name of the devil before his fall: Isaiah 14, the church fathers, Dante, Milton and modern movements."
 template = "wiki-page.html"
 toc = true
 
 [extra]
-seo_description = "Lucifer, the morning star and the Eden serpent: biblical and Christian traditions alongside the distinct interpretation developed in Raëlian sources."
 same_as = ["https://www.wikidata.org/wiki/Q185498", "https://en.wikipedia.org/wiki/Lucifer", "https://www.britannica.com/topic/Lucifer-classical-mythology"]
 category = "Biblical Figures"
-editorial_pass = "2026-07"
-claim_type = "framework"
+entry_type = "figure"
+claim_type = "direct"
 core_claim_ids = ["woh-claim-0008", "woh-claim-0013"]
 core_versions = { woh-claim-0008 = "0.1.0", woh-claim-0013 = "0.1.0" }
-entry_type = "figure"
-alternative_names = ["the Light-Bringer", "lūcifer", "Helel ben Shahar", "הֵילֵל בֶּן־שַׁחַר", "the Morning Star", "Phosphoros", "Heosphoros", "the Lucifer faction leader"]
+editorial_pass = "2026-12"
 timeline = ["leo", "cancer"]
+summary = "Lucifer is the Latin name of the morning star, the planet Venus before sunrise. In Isaiah 14:12 it translates a Hebrew phrase, “day star, son of the dawn”, that mocks a king of Babylon. Christian writers from the third century read the verse as the fall of the devil, and the name passed into theology, poetry and modern religious movements."
+alternative_names = ["Hêlēl ben-Šāḥar (Hebrew הֵילֵל בֶּן־שָׁחַר)", "Heōsphoros (Greek Ἑωσφόρος)", "Phosphoros (Greek Φωσφόρος)", "Light-bringer", "Day Star"]
 portrait_id = "lucifer"
 image = "https://assets.wheelofheaven.world/images/wiki/lucifer-light-bringer-v3.webp"
 image_avif = "https://assets.wheelofheaven.world/images/wiki/lucifer-light-bringer-v3.avif"
-image_alt = "AI-generated editorial portrait of Lucifer as the Light-Bringer, an Eloha faction leader with long hair and a green-gold luminosity."
-image_caption = "Interpretive portrait for the Lucifer wiki entry and library personality metadata."
+image_alt = "Portrait of a man with long dark hair and a white high-collared jacket, in a glasshouse laboratory."
+image_caption = "Lucifer as imagined after the Raëlian account. Modern illustration, made with AI."
 see_also = [
-    { title = "Are Lucifer and Satan the Same?", path = "articles/lucifer-and-satan", description = "The head-to-head reading distinguishing Lucifer from Satan as opposite factions." },
-    { title = "Serpent", path = "wiki/serpent", description = "Lucifer in his specific Genesis 3 Eden-disclosure role." },
-    { title = "Yahweh", path = "wiki/yahweh", description = "The Israel-team leader and alliance moderate; Lucifer's former colleague and post-Eden political opponent." },
-    { title = "Satan", path = "wiki/satan", description = "A separate Elohim figure leading the home-world abolitionist faction — politically opposite to Lucifer, not identical." },
-    { title = "Adam and Eve", path = "wiki/adam-and-eve", description = "The first humans Lucifer's faction educated and to whom they made the Eden disclosure." },
-    { title = "Antediluvian", path = "wiki/antediluvian", description = "The period across which the exiled Lucifer faction served as teachers of the Eden-lineage civilization." },
-    { title = "Tree of Life", path = "wiki/tree-of-life", description = "The longevity technology the Lucifer faction obtained for the Eden patriarchal leadership." },
-    { title = "The Archdeacon and the Dragon", path = "articles/the-archdeacon-and-the-dragon", description = "Maps Wallis's four-dragons arc onto the Lucifer-faction reading." },
+    { title = "Satan", path = "/wiki/satan/", description = "The accuser of the Hebrew Bible, with whom later tradition identified Lucifer." },
+    { title = "Serpent", path = "/wiki/serpent/", description = "The speaking animal of Genesis 3, also identified with the devil in later tradition." },
+    { title = "Watchers", path = "/wiki/watchers/", description = "The angels of 1 Enoch whose descent was an older explanation of evil." },
+    { title = "Adam and Eve", path = "/wiki/adam-and-eve/", description = "The first couple of Genesis, whom the devil envies in the Life of Adam and Eve." },
+    { title = "Yahweh", path = "/wiki/yahweh/", description = "The God of Israel, called the Most High in several biblical texts." },
+    { title = "Babel", path = "/wiki/babel/", description = "The city and tower of Genesis 11, another biblical story of a climb toward heaven." },
+    { title = "Are Lucifer and Satan the Same?", path = "/articles/lucifer-and-satan/", description = "An article comparing the two figures." },
 ]
-
-footnotes = [
-    { content = "The Lucifer name is a Latin Vulgate artefact. Jerome (c. 405 CE) rendered the Hebrew *Helel ben Shahar* of Isaiah 14:12 as *lūcifer* (\"light-bringer\"), in a passage the Hebrew text itself addresses to the king of Babylon (Isaiah 14:4) — a satirical lament over an arrogant historical king, not a cosmic figure. Mainstream historical-critical scholarship reads the passage as political rhetoric using cosmic-mythological imagery as intensification. The patristic-medieval tradition reread it as referring to a cosmic fallen figure and fused it with the Eden Serpent and the *satan* references; the corpus adopts the name *Lucifer* as a traditional designation for the figure whose Genesis 3 role it recovers, while recognising the name's specific translation-history origin." },
-    { content = "The four-figure political taxonomy — Yahweh (alliance moderate), Lucifer (dissenting faction leader, advocating full disclosure), the Serpent (Lucifer in his Eden-disclosure role specifically), and Satan (a separate Elohim figure leading the home-world abolitionist faction that wants the project terminated) — is the corpus's most consequential corrective to conventional Christian theology. Later tradition collapsed all four into a single figure of cosmic evil; the corpus reads them as politically distinct actors, with Lucifer and Satan in fact holding opposite positions (Lucifer wants humanity expanded and empowered; Satan wants it eliminated). The detailed taxonomy lives in the Serpent entry." },
-    { content = "On the corpus's reading the relationship between Lucifer and Yahweh was not initially adversarial. Both were members of the same Israel team, both committed to the Earth project, both engaged in the educational work with the synthesized humans. The dissenting position that distinguished Lucifer's faction emerged across the Eden period rather than as a pre-existing antagonism. The post-Eden opposition was a political disagreement between former colleagues whose positions had become irreconcilable — not the cosmic-evil opposition of the conventional Christian reading." },
-    { content = "The dates the corpus assigns to Lucifer's career — the Eden exile c. 8,850 BCE, the antediluvian teaching role across the Age of Cancer (c. 8,850 – 6,690 BCE) — are framework-internal, derived from the precessional-age chronology and the 666-generation calculation that anchors the human-creation date. The precessional ages are real astronomical phenomena; the boundary years the corpus places them at are framework conventions. See the Antediluvian entry for the chronology's derivation." },
-    { content = "The corpus's reading of Lucifer is neither the conventional Christian \"cosmic evil\" reading nor the simple Romantic \"heroic rebel\" reading, but something more nuanced: a historical figure with a specific dissenting position, condemned in his specific moment for real political reasons with real costs (the loss of the controlled environment, the Nephilim hybrid population that contributed to the Flood decision, the long-term political tensions), yet gradually vindicated by the alliance's long-term trajectory toward open disclosure — the trajectory the corpus reads itself as participating in. The framework does not claim Lucifer is morally good in an unqualified sense, nor that he is the cosmic adversary of God and humanity." },
-    { content = "The pardon is stated in the canon: after Babel, \"the exiled creators were forgiven and were granted the right to return to their planet of origin\" (TBWTT-2:78). The date, early in the Age of Taurus (c. 4,000 – 3,800 BCE), is the corpus's own reckoning. Raël's commentary in *Let's Welcome the Extra-Terrestrials* places the offer of pardon earlier, at the decision to send the Flood (LWTE-2:26); the corpus follows the dictated message. Reading world traditions of culture-bringers (Prometheus, Quetzalcoatl, and the broader culture-hero pattern) as fragmentary memory of the faction is the corpus's interpretation. It does not claim every culture-hero figure is a direct memory of Lucifer specifically; many are independently developed mythological constructions." },
+references = [
+    { title = "Lucifer, in The Catholic Encyclopedia, vol. 9", author = "Anthony Maas", date = "1910", url = "https://www.newadvent.org/cathen/09410a.htm", note = "Read directly. On the uses of the word in the Latin Bible and the fathers." },
+    { title = "Darkness Visible: A Study of Isaiah 14:3–23 as Christian Scripture (doctoral thesis, Durham University)", author = "Karlo V. Bordjadze", date = "2015", url = "https://etheses.durham.ac.uk/id/eprint/11256/", note = "Read in the open-access version, in the parts cited. Survey of the text, the proposed kings and myths, and the readings of Origen and Calvin; Duhm, Ginsberg, Wildberger, Forsyth, Chaucer and Calvin are cited through it." },
+    { id = "cain-a-mystery", locator = "Act I, scene 1", note = "Read directly in the Project Gutenberg text of Byron's Works, vol. 5." },
+    { title = "What's in a Name? Why the Magazine Is Called 'Lucifer', in Lucifer 1", author = "Helena P. Blavatsky and Mabel Collins (editors)", date = "September 1887", url = "https://www.gutenberg.org/ebooks/60852", note = "Read directly." },
+    { title = "On the Nature of the Gods (De natura deorum)", author = "Marcus Tullius Cicero", date = "45 BCE", locator = "2.53", url = "https://www.thelatinlibrary.com/cicero/nd2.shtml", note = "Read directly in Latin." },
+    { title = "Natural History (Naturalis historia)", author = "Pliny the Elder", date = "c. 77 CE", locator = "2.36", url = "https://www.thelatinlibrary.com/pliny.nh2.html", note = "Read directly in Latin." },
+    { id = "metamorphoses", locator = "2.114–115; 11.271", note = "Read directly in Latin." },
+    { title = "Vulgate (Latin Bible)", locator = "Job 11:17; 38:32; Psalm 109:3", url = "https://www.thelatinlibrary.com/bible/job.shtml", note = "Read directly in Latin; the psalm on the same site." },
+    { title = "Hêlēl ben-Šaḥar and the Chthonic Sun: A New Suggestion for the Mythological Background of Isa 14:12–15, Vetus Testamentum 68", author = "Laura Quick", date = "2018", locator = "pp. 129–148", url = "https://ora.ox.ac.uk/objects/uuid:76163d31-ede1-4f6a-b3ff-4e63b499d448", note = "Read in the open-access accepted manuscript. Heiser, Gunkel and Grelot are cited through it." },
+    { title = "Commentaries on Isaiah 14:12 (Gill; Keil and Delitzsch; Jamieson, Fausset and Brown)", author = "John Gill, Franz Delitzsch and others", date = "18th–19th century", url = "https://biblehub.com/commentaries/isaiah/14-12.htm", note = "Read directly in an online collection of public-domain commentaries, which also prints the King James text." },
+    { id = "isaiah", locator = "Isaiah 14:3–23", note = "Quoted from the Wheel of Heaven translation of the Hebrew. The Greek of the Septuagint is cited through Quick; the Latin of the Vulgate was read directly." },
+    { title = "Lucifer, in The Jewish Encyclopedia, vol. 8", author = "Kaufmann Kohler", date = "1904", url = "https://www.jewishencyclopedia.com/articles/10177-lucifer", note = "Read directly. Gives the star-myth explanation and the Jewish sources." },
+    { title = "Assyria and Babylon in the Oracles against the Nations Tradition: The Death of a King (Isa. 14:5–20; Isa. 30:27–33), Journal of the American Oriental Society 140.2", author = "JoAnn Scurlock", date = "2020", locator = "pp. 398–412", url = "https://lockwoodonlinejournals.com/index.php/jaos/article/view/718", note = "Read directly. Vanderhooft's count is cited through it." },
+    { title = "Life of Adam and Eve (Latin version)", author = "Translated by B. Custis with G. Anderson and R. Layton", locator = "12–16", url = "https://www.marquette.edu/maqom/latinlifeadameve.html", note = "Read directly in translation." },
+    { title = "Guarding His Body, Mourning His Death, and Pleading for Him in Heaven: On Adam's Death and Eve's Virtues in the Greek Life of Adam and Eve, Coming Back to Life", author = "Vita Daphna Arbel", date = "2017", locator = "p. 106", url = "https://comingbacktolife.library.mcgill.ca/article/view/14", note = "Read in the open-access version, for the date and origin of the work." },
+    { title = "The Watchers of Satanail: The Fallen Angels Traditions in 2 (Slavonic) Enoch", author = "Andrei A. Orlov", url = "https://www.marquette.edu/maqom/watch55.html", note = "Read directly in the online version. A later version was printed in New Perspectives on 2 Enoch (2012)." },
+    { id = "kelly-satan-biography", locator = "Introduction, p. 8; chapter 9", note = "Read in the publisher's open excerpt (introduction, pp. 1–8), which summarizes the chapter." },
+    { id = "2-enoch-slavonic-apocalypse-of-enoch-chs-13-39-i-saw-the-extent-of-the-lord-with", locator = "2 Enoch 29 (longer version)", note = "Read directly in F. I. Andersen's translation." },
+    { title = "2 Enoch: Manuscripts, Recensions, and Original Language, in New Perspectives on 2 Enoch: No Longer Slavonic Only, edited by Andrei A. Orlov and Gabriele Boccaccini", author = "Grant Macaskill", date = "2012", locator = "pp. 83–101", note = "Read directly." },
+    { title = "Against Marcion (Adversus Marcionem)", author = "Tertullian", date = "early 3rd century CE", locator = "5.11; 5.17", url = "https://www.newadvent.org/fathers/03125.htm", note = "Read directly in the Ante-Nicene Fathers translation." },
+    { id = "de-principiis", locator = "1.5.4–5", note = "Read directly in the Ante-Nicene Fathers translation, made from the Latin of Rufinus." },
+    { title = "Letter 22, to Eustochium", author = "Jerome", date = "384", locator = "22.4", url = "https://www.newadvent.org/fathers/3001022.htm", note = "Read directly in the Nicene and Post-Nicene Fathers translation." },
+    { id = "city-of-god", locator = "11.15", note = "Read directly in the Nicene and Post-Nicene Fathers translation." },
+    { title = "On Christian Doctrine (De doctrina Christiana)", author = "Augustine of Hippo", date = "426", locator = "3.37", url = "https://www.newadvent.org/fathers/12023.htm", note = "Read directly in translation." },
+    { title = "Lucifer of Cagliari, in The Catholic Encyclopedia, vol. 9", author = "Henri Leclercq", date = "1910", url = "https://www.newadvent.org/cathen/09410b.htm", note = "Read directly." },
+    { title = "Dialogue Against the Luciferians", author = "Jerome", date = "c. 379", url = "https://www.newadvent.org/fathers/3005.htm", note = "Read in the Nicene and Post-Nicene Fathers translation, whose introduction gives the date and the argument." },
+    { title = "The Homilies of the Anglo-Saxon Church: Catholic Homilies, First Series", author = "Ælfric of Eynsham, translated by Benjamin Thorpe", date = "c. 990; translation 1844", locator = "Homily 1", url = "https://www.gutenberg.org/ebooks/38334", note = "Read directly in the Old English and in Thorpe's translation." },
+    { id = "summa-theologiae", locator = "Part I, question 63, article 5", note = "Read directly in the English Dominican translation." },
+    { title = "Inferno (Divine Comedy)", author = "Dante Alighieri, translated by Henry Wadsworth Longfellow", date = "c. 1314; translation 1867", locator = "Canto 34", url = "https://www.gutenberg.org/ebooks/1001", note = "Read directly." },
+    { id = "paradise-lost", locator = "5.658–659; 5.760; 7.131–133", note = "Read directly." },
+    { id = "marriage-of-heaven-and-hell", locator = "Note to 'The Voice of the Devil'", note = "Read directly." },
+    { id = "prometheus-unbound", locator = "Preface", note = "Read directly in the Project Gutenberg text of Shelley's poems." },
+    { title = "The Secret Doctrine, vol. II: Anthropogenesis", author = "Helena P. Blavatsky", date = "1888", locator = "p. 243", url = "https://www.theosociety.org/pasadena/sd/sd2-1-13.htm", note = "Read directly." },
+    { title = "Anton LaVey, Encyclopedia.com", url = "https://www.encyclopedia.com/people/philosophy-and-religion/other-religious-beliefs-biographies/anton-lavey", note = "Read directly. Biographical article with a description of the four parts of The Satanic Bible (1969), which is cited through it." },
+    { title = "Church of Satan, EBSCO Research Starters", url = "https://www.ebsco.com/research-starters/history/church-satan", note = "Read directly. Reference article on the church's history and teaching." },
+    { title = "Is Satanism Dangerous? 4. Contemporary Satanism: 'Rationalist' and 'Theistic', Bitter Winter", author = "Massimo Introvigne", date = "2022", url = "https://bitterwinter.org/4-contemporary-satanism-rationalist-and-theistic/", note = "Read directly. Survey of present-day groups by a sociologist of religion." },
+    { id = "lets-welcome-the-extraterrestrials", locator = "2:20–28; 2:76", note = "Raël's account of further revelations, 1979." },
+    { id = "the-book-which-tells-the-truth", locator = "2:35–39; 2:78; 3:148–150", note = "The first dictated Message, on the exiled creators, their pardon, and the boast of Isaiah 14." },
 ]
-
-[[extra.references]]
-id = "the-book-which-tells-the-truth"
-locator = "Chapter 2"
-note = "Foundational Raelian source for Lucifer as the dissenting Israel-team faction leader, exiled after the Eden disclosure, teacher of the antediluvian civilization; the canon's statement of the pardon after Babel (TBWTT-2:78)."
-
-[[extra.references]]
-id = "lets-welcome-the-extraterrestrials"
-locator = "Chapter 2"
-note = "Raël's commentary on Lucifer and Satan, and his report of meeting both with Yahweh in 1975 (LWTE-2:76)."
-
-[[extra.references]]
-id = "those-gods-who-made-heaven-and-earth"
-note = "Jean Sendy's philological reading of Lucifer as an Elohim figure in conflict with the Eden commanders over human education — the principal scholarly antecedent of the corpus's reading."
-
-[[extra.references]]
-id = "the-naked-bible"
-note = "Biglino's strict-translational reading of Lucifer and the morning-star passages as referring to physically embodied beings rather than metaphysical categories."
-
-[[extra.references]]
-id = "wallis-eden-conspiracy"
-note = "Wallis's recent accessible treatment of Lucifer as the dissenting-faction leader whose Eden disclosure produced the post-Eden settlement."
-
-[[extra.references]]
-id = "paradise-lost"
-note = "Milton's 1667 epic — the most influential post-biblical literary engagement with Lucifer; the charismatic, sympathetic Lucifer the corpus reads as the literary antecedent of the figure's moral rehabilitation."
-
-[[extra.references]]
-id = "marriage-of-heaven-and-hell"
-note = "Blake's 1790 reading that Milton was 'of the Devil's party without knowing it' — the foundational Romantic inversion of the figure."
-
-[[extra.references]]
-id = "cain-a-mystery"
-note = "Byron's 1821 sympathetic Lucifer who offers Cain a cosmological vision challenging the orthodox account."
-
-[[extra.references]]
-id = "prometheus-unbound"
-note = "Shelley's 1820 drama of Prometheus as the moral hero of resistance to arbitrary authority; its preface compares him with Milton's Satan."
-
-[[extra.references]]
-id = "prometheus-bound"
-note = "Aeschylus's tragedy presenting Prometheus as benefactor of humanity wrongly punished — the classical primary source for the Prometheus parallel."
-
-[[extra.references]]
-id = "theogony-works-and-days"
-note = "Hesiod's poems preserving the Prometheus fire-theft narrative and the Golden Race / ages-of-decline tradition."
-
-[[extra.references]]
-id = "metamorphoses"
-note = "Ovid's compilation including the Phaethon falling-figure narrative the corpus reads in the broader falling-figure tradition."
-
-[[extra.references]]
-id = "inanna-queen-of-heaven"
-note = "Wolkstein and Kramer's translation of the Sumerian Inanna descent cycle — comparative material for the descent-and-restoration pattern."
-
-[[extra.references]]
-id = "kelly-satan-biography"
-note = "Kelly's comprehensive account of the Satan figure's development — scholarly support for the corpus's Lucifer/Satan/Devil disambiguation."
-
-[[extra.references]]
-id = "forsyth-the-old-enemy"
-note = "Forsyth's tracing of the cosmic-adversary combat-myth tradition from ancient Near Eastern sources through the Christian Satan."
-
-[[extra.references]]
-id = "pagels-origin-of-satan"
-note = "Pagels's study of the social-political construction of the Christian Satan figure."
-
-[[extra.references]]
-id = "russell-lucifer-middle-ages"
-note = "Russell's standard account of the medieval consolidation of the cosmic-Lucifer synthesis."
-
-[[extra.references]]
-id = "city-of-god"
-note = "Augustine's consolidation of the patristic Lucifer-fall reading — a principal stage in the cosmic-figure synthesis the corpus distinguishes."
-
-[[extra.references]]
-id = "de-principiis"
-note = "Origen's early application of the Isaiah 14 Helel passage to a cosmic fallen figure."
-
-[[extra.references]]
-id = "summa-theologiae"
-note = "Aquinas's scholastic elaboration of the Lucifer-fall doctrine (Summa Theologiae I, qq. 63–64)."
-
-[[extra.references]]
-id = "the-satanic-bible"
-note = "LaVey's foundational text of LaVeyan Satanism — a contemporary symbolic appropriation of the Lucifer name the corpus registers but does not endorse."
 
 [extra.infobox]
 rows = [
-    ["hebrew_name", "הֵילֵל בֶּן־שַׁחַר (Helel ben Shahar)"],
-    ["greek_name", "Φωσφόρος (Phosphoros); Ἑωσφόρος (Heosphoros)"],
-    ["latin_name", "Lūcifer ('light-bringer')"],
-    ["title", "Light-Bringer; leader of the dissenting faction within the Israel team"],
-    ["born", "Eloha home world; born approximately during the late Age of Capricorn or early Age of Sagittarius (no specific date in the source material)"],
-    ["operational_period", "Late Age of Leo through the present; in exile on Earth from the Eden disclosure (c. 8,850 BCE on the corpus's reckoning) until the pardon after Babel (c. 4,000 – 3,800 BCE)"],
-    ["date_type", "framework-internal; derived from the Eden chronology and the corpus's dating of the pardon"],
-    ["biblical_appearance", "Genesis 3 (the Eden episode, in his Serpent role); Isaiah 14:12 (Helel ben Shahar); Job 38:7 (the morning stars); 2 Peter 1:19 (the morning star); Revelation 22:16 (Jesus identified as the morning star — distinct from Lucifer)"],
-    ["faction", "The dissenting faction within the Israel team; advocates for full disclosure of scientific knowledge to the synthesized humans"],
-    ["relationship_to_yahweh", "Subordinate within the Israel team during the pre-Eden period; political opponent during the exile; forgiven after Babel and later presented by Yahweh as his companion"],
-    ["distinguished_from", "Satan (a separate Elohim figure leading the home-world abolitionist faction); the Serpent (Lucifer himself in his specific Eden-disclosure role); the Devil (a later Christian theological synthesis combining multiple distinct figures)"],
-    ["current_status", "Forgiven and allowed to return to the home world (TBWTT-2:78); presented by Yahweh as his companion in 1975 (LWTE-2:76)"],
-    ["principal_text", "Genesis 3 (Serpent role); Isaiah 14:12 (Helel ben Shahar); the broader Lucifer-tradition Christian literature"],
-    ["principal_framework_source", "*The Book Which Tells the Truth* (Vorilhon/Raël, 1974), chapter 2"],
+    ["type", "Name of the morning star; in Christian tradition, the devil before his fall"],
+    ["meaning", "'Light-bringer' (Latin *lux*, 'light', and *ferre*, 'to carry')"],
+    ["hebrew_name", "הֵילֵל בֶּן־שָׁחַר (*hêlēl ben-šāḥar*), 'day star, son of the dawn'"],
+    ["greek_name", "Ἑωσφόρος (*Heōsphoros*); Φωσφόρος (*Phosphoros*)"],
+    ["biblical_source", "Isaiah 14:12, a taunt against the king of Babylon"],
+    ["identified_with_satan", "From the 3rd century CE, by Tertullian, Origen and later church fathers"],
+    ["major_literary_works", "Dante, *Inferno*; Milton, *Paradise Lost*; Byron, *Cain*"],
 ]
 +++
 
-**Lucifer** (Latin: *lūcifer*, "light-bringer," from *lux* "light" + *ferre* "to bear, to bring"; Hebrew: <span class="hebrew">הֵילֵל בֶּן־שַׁחַר</span>, *Helel ben Shahar*, "Day Star, son of the Dawn"; Greek: *Phosphoros* and *Heosphoros*, "light-bearer" and "dawn-bearer") is the figure named in Christian theological tradition as the leader of the angels who fell from heaven, conventionally identified with Satan, with the Eden Serpent, and with cosmic evil. The name is a Latin Vulgate translation (Jerome, c. 405 CE) of the Hebrew *Helel ben Shahar* of Isaiah 14:12 — a passage the Hebrew text addresses to the king of Babylon, a satirical lament over an arrogant historical king that the patristic-medieval tradition reread as a cosmic figure.{{ <footnote id="1" /> }} That identification shaped nearly all subsequent Western Christian reflection on the figure, and "Lucifer" in popular English now functions as a synonym for Satan or the Devil.
+**Lucifer** (Latin *lūcifer*, “light-bringer”) was the Roman name of the morning star, the planet Venus when it is seen before sunrise.
+In Christian tradition it became the name of the devil before his fall from heaven.
+The link between the two rests on one verse of the Hebrew Bible, {% <libref book="isaiah-woh" chapter={14} verse={12}> %}Isaiah 14:12{% </libref> %}, in which a king of Babylon is mocked as a fallen “day star, son of the dawn”.
+The Latin Bible translates the Hebrew words for the day star as *lucifer*.{{ <cite id="1" text="[1]" title="Maas, Lucifer" /> }}
+
+The verse belongs to a taunt over a dead tyrant, and the Hebrew text mentions neither Satan nor an angel.
+In the third century CE Christian writers, above all Origen of Alexandria, read it as an account of the devil's fall.
+This reading prevailed in the Western church until the Reformation.
+Most modern commentaries on Isaiah no longer mention it.{{ <cite id="2" text="[2]" title="Bordjadze, Darkness Visible, pp. 156, 164" /> }}
+
+The figure had a long life outside theology.
+Dante placed him in the ice at the bottom of hell, and Milton made his rebellion the subject of an epic.
+From the Romantic period onward poets, occultists and new religious movements also took Lucifer as an emblem of knowledge and independence.{{ <cite id="cain-a-mystery" text="[3]" title="Byron, Cain, Act I" /> }}{{ <cite id="4" text="[4]" title="Blavatsky, What's in a Name?" /> }}
+
+## Name
+
+### Greek and Latin
+
+The Latin word joins *lux*, “light”, and *ferre*, “to carry”.
+Cicero, writing in 45 BCE, explains that the star of Venus is called Phosphoros in Greek and Lucifer in Latin when it goes before the sun, and Hesperos when it follows it.{{ <cite id="5" text="[5]" title="Cicero, On the Nature of the Gods 2.53" /> }}
+Pliny the Elder says the same in the first century CE, with Vesper as the Latin name of the evening star.{{ <cite id="6" text="[6]" title="Pliny, Natural History 2.36" /> }}
+
+An older Greek form is *Heōsphoros*, “dawn-bringer”.
+In Hesiod's *Theogony* the goddess of dawn “bore the star Eosphoros” ({% <libref book="theogony-woh" chapter={1} verse={381}> %}Theogony 381{% </libref> %}).
+Roman poets also treat the star as a person: in Ovid's *Metamorphoses* Lucifer is the last to leave the sky at daybreak and the father of King Ceyx.{{ <cite id="metamorphoses" text="[7]" title="Ovid, Metamorphoses 2.114–115; 11.271" /> }}
+
+The Latin Bible also uses the word in its ordinary sense.
+Job is told that he will rise like the morning star (*ut lucifer*, Job 11:17); in Job 38:32 the word stands beside *vesper*, the evening star; and in Psalm 109:3 (110:3 in the Hebrew numbering) a birth is placed before the morning star (*ante luciferum*).{{ <cite id="8" text="[8]" title="Vulgate, Job 11:17; 38:32; Psalm 109:3" /> }}
+In the Second Letter of Peter it stands for the day star that is to “arise in your hearts” ({% <libref book="2-peter" chapter={1} verse={19}> %}2 Peter 1:19{% </libref> %}), and the Easter hymn *Exsultet* applies it to Christ.{{ <cite id="1" text="[1]" title="Maas, Lucifer" /> }}
+In the Book of Revelation Jesus calls himself “the bright, the morning star” ({% <libref book="revelation" chapter={22} verse={16}> %}Revelation 22:16{% </libref> %}).
+
+### Hebrew
+
+The Hebrew phrase in Isaiah is הֵילֵל בֶּן־שָׁחַר, *hêlēl ben-šāḥar*.
+The second part means “son of the dawn”.
+The first word occurs nowhere else in the Hebrew Bible, and its meaning was disputed in antiquity.
+Some ancient translators connected it with a verb for wailing.
+Most modern scholars derive it from *hll*, “to shine”; others have compared the Arabic word for the new moon or the Akkadian *ellu*, “bright”.{{ <cite id="2" text="[2]" title="Bordjadze, Darkness Visible, pp. 24–25" /> }}{{ <cite id="9" text="[9]" title="Quick, Hêlēl ben-Šaḥar" /> }}
+
+| Version | Rendering of *hêlēl ben-šāḥar* |
+|---|---|
+| Septuagint (Greek) | *heōsphoros*, the dawn-bringer that rises early |
+| Aquila (Greek, second century CE) | *ololyzōn*, “crying out loud” |
+| Peshitta (Syriac) | “wail at the dawn” |
+| Vulgate (Latin) | *lucifer qui mane oriebaris*, “light-bringer, who used to rise in the morning” |
+| King James Version (1611) | “O Lucifer, son of the morning” |
+| American Standard Version (1901) | “O day-star, son of the morning” |
+
+The translators of the King James Version kept the Latin word, as earlier English Bibles had done, and so left English readers with a proper name where the Hebrew has a description.{{ <cite id="10" text="[10]" title="Commentaries on Isaiah 14:12" /> }}
+Jerome, who made the Latin translation, knew the other explanation too, and also gave the rendering “howl, son of morning”.{{ <cite id="2" text="[2]" title="Bordjadze, Darkness Visible, p. 24" /> }}
+
+## The taunt in Isaiah 14
+
+The poem is introduced as something Israel will say when its oppression is over: “you will take up this taunt against the king of Babylon” ({% <libref book="isaiah-woh" chapter={14} verse={4}> %}Isaiah 14:4{% </libref> %}).
+The Hebrew word is *māšāl*, which can mean a proverb, a parable or a mocking song.
+The dead kings in the underworld rise to greet the newcomer, and then the image of the star begins:{{ <cite id="isaiah" text="[11]" title="Isaiah 14:3–23" /> }}
+
+> How you have fallen from the heavens, O day star, son of the dawn!
+> How you are cut down to the ground, you who laid the nations low!
+> And you said in your heart: ‘I will ascend to the heavens; above the stars of God I will raise my throne; and I will sit on the mount of assembly, in the far reaches of Zaphon;
+> I will ascend above the heights of the clouds; I will make myself like the Most High.’
+> Yet you are brought down to She'ol, to the far reaches of the pit.
+> ({% <libref book="isaiah-woh" chapter={14} verse={12}> %}Isaiah 14:12–15{% </libref> %})
+
+The passage is built on height and depth.
+The king boasts of his plans in five clauses that climb from the heavens to the level of the Most High.
+The answer uses his own words against him: he wanted “the far reaches” of the divine mountain and receives “the far reaches” of the pit.
+The comparison with the morning star suits the theme, since it outshines all other stars and then fades from view.{{ <cite id="12" text="[12]" title="Kohler, Lucifer" /> }}{{ <cite id="9" text="[9]" title="Quick, Hêlēl ben-Šaḥar" /> }}
+
+The next verses speak of a human being.
+Those who see the corpse ask: “Is this the man who made the earth tremble, who shook kingdoms” ({% <libref book="isaiah-woh" chapter={14} verse={16}> %}Isaiah 14:16{% </libref> %}).
+Other kings lie in their tombs, but this one is “cast out away from your grave like a loathed shoot” ({% <libref book="isaiah-woh" chapter={14} verse={19}> %}Isaiah 14:19{% </libref> %}).
+Nothing in the chapter speaks of a rebellion of angels.{{ <cite id="isaiah" text="[11]" title="Isaiah 14:16–20" /> }}
+
+### The king and the date
+
+The poem does not name its king.
+Since the commentary of Bernhard Duhm (1892), most scholars have dated Isaiah 13–14 in its present form to the sixth century BCE or later, after Babylon had conquered Judah.
+On that view the obvious candidates are Nebuchadnezzar II and Nabonidus.{{ <cite id="2" text="[2]" title="Bordjadze, Darkness Visible, pp. 129–145" /> }}
+
+Many think that an older poem about an Assyrian king was given a new introduction.
+The favorite is Sargon II, who died in battle in 705 BCE and, according to a cuneiform text, “was not buried in his house”.{{ <cite id="2" text="[2]" title="Bordjadze, Darkness Visible, pp. 136–137" /> }}
+The Assyriologist JoAnn Scurlock disagrees: Sargon is the “least likely Assyrian candidate”, Sennacherib and Nabonidus do not fit either, and Nebuchadnezzar II is left as “the sole remaining candidate”.
+Scurlock also cites a count by David Vanderhooft: in 118 of its 132 occurrences in the Hebrew Bible, “king of Babylon” means Nebuchadnezzar.{{ <cite id="13" text="[13]" title="Scurlock, Assyria and Babylon, pp. 398–405" /> }}
+Hans Wildberger, author of a major commentary on Isaiah, held that the search leads to little more than “idle speculations” and that the anonymity of the king should be respected.{{ <cite id="2" text="[2]" title="Bordjadze, Darkness Visible, p. 145" /> }}
+
+## Mythological background
+
+The boast draws on the religious language of Canaan.
+Zaphon was the mountain of the storm god Baal at Ugarit, a Bronze Age city on the Syrian coast, and the “mount of assembly” recalls the meeting of the gods in the texts found there.
+Many scholars have therefore looked for a myth about a star that tried to climb too high.
+Three proposals have been discussed most.{{ <cite id="9" text="[9]" title="Quick, Hêlēl ben-Šaḥar" /> }}
+
+- **Athtar.** In the Ugaritic Baal Cycle the god Athtar, linked with Venus in South Arabian inscriptions, is set on the throne of the dead Baal, proves too small for it, and comes down to rule the earth.
+  Michael Heiser, a scholar of the Hebrew Bible, held that “all the elements” of Isaiah's song can be related to this story.
+  Critics answer that Athtar was nominated by the goddess Athirat and did not rebel, and that he is not a son of the dawn: Ugarit had a separate god of dawn, Shahru.
+- **Phaethon.** In one Greek tradition Phaethon is a son of the Dawn; in another he is the son of the sun god, loses control of his father's chariot and is struck down by Zeus.
+  Hermann Gunkel proposed this parallel in 1895.
+  Its later advocate Pierre Grelot had to suppose a lost Canaanite version between the Greek story and the Hebrew poem.
+- **Ishtar.** The Mesopotamian goddess of the planet Venus goes down to the underworld in *Ishtar's Descent*.
+  She is not punished for pride, however, and she returns.
 
-On the reading developed in the Raëlian source material and adopted by the Wheel of Heaven corpus, Lucifer is a historical figure, not a metaphysical category: an Eloha — a member of the Elohim civilization — who served as a senior scientist of the Israel team during its work in Eden in the late Age of Leo. He became leader of a dissenting faction that held the synthesized humans should be given full scientific education rather than kept in ignorance of their makers' technological and biological knowledge. The faction acted on this by transmitting restricted knowledge to the first humans — the act Genesis 3 narrates as the Serpent's intervention. The home-world authorities condemned it and imposed a settlement: Lucifer and his faction were exiled to Earth, a sentence lifted only after Babel, while the rest of the Israel team and the other creator teams withdrew to the home world. Across the subsequent two millennia of the Age of Cancer, the exiled faction served as teachers of the Eden-lineage civilization, transmitting the knowledge the containment policy had restricted and producing — through the *benei ha-Elohim* unions of Genesis 6:1–4 — the hybrid Nephilim whose descendants populated the antediluvian world.
+Laura Quick, a scholar of the Hebrew Bible, concludes that no proposed myth “has provided a complete analogy”.
+Quick suggests that the shining one is the sun, which was thought to pass through the world of the dead each night, and that the poem turns this image against the king.{{ <cite id="9" text="[9]" title="Quick, Hêlēl ben-Šaḥar" /> }}
+Scurlock sees in the shining one the Babylonian god Marduk, who at the New Year festival rose against the sky god Anu with the planet Mercury as his star.{{ <cite id="13" text="[13]" title="Scurlock, Assyria and Babylon, pp. 407–412" /> }}
+Others doubt that the poet used one particular myth at all, and see familiar motifs freely combined.{{ <cite id="2" text="[2]" title="Bordjadze, Darkness Visible, pp. 118–129" /> }}
 
-The reading is contested. Christian theology treats Lucifer as identical with Satan and the Devil — a high-ranking fallen angel whose pride occasioned his fall, now the principal cosmic adversary of God and humanity. Mainstream historical-critical scholarship recognizes him as a post-biblical development: the *Helel ben Shahar* of Isaiah 14:12 refers to a historical king, and the Lucifer synthesis is a patristic-medieval elaboration. The Romantic tradition, from Milton's *Paradise Lost* (1667) through Blake, Byron, and Shelley, read Lucifer as a sympathetic rebel against arbitrary authority — a reading that overlaps with the corpus's own. The ancient-astronaut writers (Sendy, Biglino, Wallis) read him in ways close to the corpus's. The corpus preserves the Romantic recognition that orthodox theology misread the figure while grounding it in an operational account the Romantics do not provide.
+## From morning star to fallen angel
 
-## Etymology and naming
+### Early Jewish and Christian texts
 
-The figure carries distinct names across the languages in which his story survives.
+A second prophetic poem was later read together with Isaiah's.
+In Ezekiel 28 the king of Tyre is told: “Thou wast in Eden, the garden of God”, and is cast out of the mountain of God because his heart was lifted up ({% <libref book="ezekiel" chapter={28} verse={13}> %}Ezekiel 28:13–17{% </libref> %}).
 
-### Latin *Lūcifer*
+The boast of Isaiah 14 is given to the devil in two works about the first generations of Genesis.
+Both passages are hard to date, and neither is certain to be older than the church fathers named below.
 
-The Latin *lūcifer* compounds *lux* (light) and the verbal root *ferre* (to bear, to bring): "light-bringer." It carries several senses in classical usage:
+In the Latin *Life of Adam and Eve* the devil refuses to bow to the newly made {% <wiki slug="adam-and-eve"> %}Adam{% </wiki> %} and says: “I will place my seat above the stars of heaven and I will be like the Most High.”{{ <cite id="14" text="[14]" title="Life of Adam and Eve 15.3" /> }}
+Most scholars place the Greek version of the work between about 100 and 300 CE and debate whether its origin is Jewish or Christian.{{ <cite id="15" text="[15]" title="Arbel, Guarding His Body, p. 106" /> }}
+The scene of the refusal is known from the Latin, Armenian and Georgian versions,{{ <cite id="16" text="[16]" title="Orlov, The Watchers of Satanail" /> }} and the medievalist Henry Ansgar Kelly counts the *Life* as a fourth-century work.{{ <cite id="kelly-satan-biography" text="[17]" title="Kelly, Satan: A Biography, p. 8" /> }}
 
-- **The astronomical sense**: the standard Latin name for Venus as the morning star, preceding the dawn. The same body as the evening star is *vesper* or *hesperus*; that the two were one planet was not recognized in early antiquity, the identification settling across the Hellenistic period.
-- **The metaphorical sense**: classical Latin uses *lūcifer* for figures of brightness or beneficence, with no negative connotation.
-- **The theological sense**: *lūcifer* enters Christian Latin through Jerome's Vulgate rendering of *Helel ben Shahar* as *lūcifer qui mane oriebaris* ("light-bringer who rose in the morning"). The choice was philological — *Helel* derives from a root meaning "to shine" — but identifying it with the fallen-figure tradition produced the theological term.
+In 2 Enoch, preserved in Slavonic, an archangel “thought up the impossible idea, that he might place his throne higher than the clouds”, and is thrown down with his angels.{{ <cite id="2-enoch-slavonic-apocalypse-of-enoch-chs-13-39-i-saw-the-extent-of-the-lord-with" text="[18]" title="2 Enoch 29:4–5" /> }}
+The lines stand only in the longer of the two versions, and all the Slavonic manuscripts date from the fourteenth century or later.
+The biblical scholar Grant Macaskill explains the story of this angel, Satanail, as a later addition, made at least in part during the Slavonic transmission.{{ <cite id="19" text="[19]" title="Macaskill, 2 Enoch, pp. 83, 93–94, 101" /> }}
+Andrei Orlov, a specialist in the Slavonic texts, dates the book to the first century CE and defends its traditions about Satanail as early Jewish.{{ <cite id="16" text="[16]" title="Orlov, The Watchers of Satanail" /> }}
 
-English "Lucifer" preserves the Latin form, with the theological figure as its principal modern referent; the astronomical sense survives in the phrase "Lucifer's morning star" and occasional poetic use.
+Neither passage uses the name of the morning star, but the rabbi and scholar Kaufmann Kohler saw in them the transfer of a star myth to Satan.{{ <cite id="12" text="[12]" title="Kohler, Lucifer" /> }}
 
-### Hebrew *Helel ben Shahar*
+The New Testament has two sayings that were drawn into the same story.
+In Luke, Jesus says: “I beheld Satan fallen as lightning from heaven” ({% <libref book="luke" chapter={10} verse={18}> %}Luke 10:18{% </libref> %}).
+In Revelation the dragon, “he that is called the Devil and {% <wiki slug="satan"> %}Satan{% </wiki> %}”, is thrown down to the earth with his angels ({% <libref book="revelation" chapter={12} verse={9}> %}Revelation 12:9{% </libref> %}).
+Neither saying mentions Isaiah or the morning star.
 
-The Hebrew *Helel ben Shahar* (<span class="hebrew">הֵילֵל בֶּן־שַׁחַר</span>) appears in Isaiah 14:12, in a passage addressed to the king of Babylon, named explicitly at Isaiah 14:4. *Helel* derives from the root *h-l-l*, "to shine" or "to give praise," a participial form meaning "shining one." *Ben Shahar* is "son of the Dawn" — *Shahar* being Hebrew for "dawn" and also a divine name in Ugaritic tradition (the god Šaḥar, paired with Šalim, "evening, completion").
+### The church fathers
 
-The passage reads (KJV): *"How art thou fallen from heaven, O Lucifer, son of the morning! How art thou cut down to the ground, which didst weaken the nations!"* In context (Isaiah 14:3–23), the lament announces the imminent fall of the king of Babylon, using cosmic imagery — the falling star, the descent to Sheol, the rebellion against God — to characterize his pride and destruction. Historical-critical scholarship reads it as poetic rhetoric aimed at a historical king, the imagery functioning as intensification rather than cosmological reference.
+Tertullian of Carthage, writing in the early third century, hears the devil speaking in Isaiah: “I will be like the Most High; I will exalt my throne in the clouds.”{{ <cite id="20" text="[20]" title="Tertullian, Against Marcion 5.11" /> }}
+His contemporary Origen made the case at length in *On First Principles*.
+Origen quotes the whole passage as teaching about “another opposing power” and joins it to the saying in Luke.
+Origen wrote in Greek, where the star is *heōsphoros*; the work survives in full only in the Latin of Rufinus, where it is *Lucifer*.
+The name of the light served an argument: against those who held that the devil was evil by nature, Origen asks how a being of darkness could once have been Lucifer, and concludes that “at one time he was light”.{{ <cite id="de-principiis" text="[21]" title="Origen, On First Principles 1.5.5" /> }}
+Ezekiel's king of Tyre is explained in the same way.{{ <cite id="de-principiis" text="[21]" title="Origen, On First Principles 1.5.4" /> }}
 
-The Septuagint translates *Helel* as *Heosphoros* (Ἑωσφόρος, "dawn-bringer"), preserving the morning-star sense; the Vulgate's *lūcifer* follows the same reading, the two being precise equivalents.
+The literary scholar Neil Forsyth credits this reading with displacing an older explanation of evil, in which angels called the {% <wiki slug="watchers"> %}Watchers{% </wiki> %} fell through desire for human women.{{ <cite id="2" text="[2]" title="Bordjadze, Darkness Visible, p. 164" /> }}
+Jerome wrote in a letter: “Lucifer fell, Lucifer who used to rise at dawn”.{{ <cite id="22" text="[22]" title="Jerome, Letter 22.4" /> }}
+Augustine taught that Isaiah “represents the devil under the person of the king of Babylon”.{{ <cite id="city-of-god" text="[23]" title="Augustine, City of God 11.15" /> }}
+In another work he added that one line of the poem fits the devil's followers better than the devil himself.{{ <cite id="24" text="[24]" title="Augustine, On Christian Doctrine 3.37" /> }}
 
-### Greek *Phosphoros* and *Heosphoros*
+For these writers *Lucifer* described a lost condition.
+The Catholic Encyclopedia sums up their view: it “is not the proper name of the devil, but denotes only the state from which he has fallen”.{{ <cite id="1" text="[1]" title="Maas, Lucifer" /> }}
+The word could still be an ordinary Christian name.
+Lucifer, bishop of Cagliari in Sardinia (died 371), was a fierce defender of the Nicene Creed, and his followers, a small sect, were called Luciferians.{{ <cite id="25" text="[25]" title="Leclercq, Lucifer of Cagliari" /> }}
+Jerome wrote a dialogue against them in about 379; its subject is whether bishops who had returned from Arianism, the doctrine rejected at Nicaea, could keep their office.{{ <cite id="26" text="[26]" title="Jerome, Dialogue Against the Luciferians" /> }}
 
-*Phosphoros* (Φωσφόρος, "light-bringer") and *Heosphoros* (Ἑωσφόρος, "dawn-bringer") are the two principal Greek terms for the morning-star planet; *Phosphoros* is used more broadly, *Heosphoros* marks the dawn. Both share the etymological structure of Latin *lūcifer* — light/dawn plus the root for bringing. They enter Christian Greek through the Septuagint's Isaiah 14:12 and run through the patristic Greek tradition, without the elaborate fallen-figure development the Latin tradition produced.
+## Middle Ages and Reformation
 
-### The Christian theological synthesis
+Medieval Christianity turned the interpretation into a story.
+In a homily of about 990 the English monk Ælfric, later abbot of Eynsham, told how the prince of the tenth host of angels “was formed very fair and beauteous, so that he was called ‘Light-bearing’ (Lucifer)”, grew proud of his beauty, and was changed with his followers into devils.{{ <cite id="27" text="[27]" title="Ælfric, Catholic Homilies I" /> }}
+Thomas Aquinas cites both Isaiah 14 and Ezekiel 28 to show that the devil was created good.{{ <cite id="summa-theologiae" text="[28]" title="Aquinas, Summa Theologiae I, q. 63, a. 5" /> }}
+In Chaucer's *Monk's Tale* the change of name marks the fall: “O Lucifer, brightest of angels alle, / Now artow Sathanas”.{{ <cite id="2" text="[2]" title="Bordjadze, Darkness Visible, p. 155" /> }}
 
-Identifying *Lucifer* / *Helel* / *Phosphoros* with the cosmic fallen figure is a patristic-medieval development that fixes across roughly 200–1200 CE. The principal stages:
+In the last canto of Dante's *Inferno* Lucifer is a giant with three faces, frozen to the chest at the center of the earth, chewing Judas, Brutus and Cassius.
+His former beauty is the measure of his ruin: “Were he as fair once, as he now is foul, / And lifted up his brow against his Maker, / Well may proceed from him all tribulation”.{{ <cite id="29" text="[29]" title="Dante, Inferno 34.28–67" /> }}
 
-- **Origen** (c. 185–254 CE), in *De Principiis* I.5.5 and *Homilies on Ezekiel* 13.1–2, applies Isaiah 14 to the cosmic fallen figure, treating the king of Babylon as a type of an underlying spiritual reality.{{ <cite id="de-principiis" text="[1]" title="Origen, *De Principiis* I.5.5 — early application of Isaiah 14 to a cosmic fallen figure" /> }}
-- **Tertullian** (c. 155–c. 240 CE) develops the Lucifer-fall narrative alongside the doctrine of demonic origin.
-- **Augustine** (354–430 CE) consolidates the patristic reading in *City of God*, treating Lucifer's fall as the foundational event of cosmic-evil history.{{ <cite id="city-of-god" text="[2]" title="Augustine, *City of God* — consolidation of the patristic Lucifer-fall reading" /> }}
-- **Jerome's Vulgate** (c. 405 CE) cements the Latin *lūcifer* form, the textual basis for the medieval tradition.
-- **Medieval scholastic theology** (Aquinas and others) elaborates the Lucifer doctrine within the demonology of medieval Christianity.{{ <cite id="summa-theologiae" text="[3]" title="Aquinas, *Summa Theologiae* I, qq. 63–64 — scholastic elaboration of the Lucifer-fall doctrine" /> }}
+The Reformers returned to the plain sense.
+John Calvin wrote that the application to Satan “has arisen from ignorance”, since the context shows that the king of the Babylonians is meant, and called it an instance “of very gross ignorance, to imagine that Lucifer was the king of devils”.{{ <cite id="2" text="[2]" title="Bordjadze, Darkness Visible, pp. 202–203, quoting Calvin on Isaiah" /> }}
+The Baptist commentator John Gill made the same point in the eighteenth century: Satan “is never in Scripture called Lucifer”.{{ <cite id="10" text="[10]" title="Commentaries on Isaiah 14:12" /> }}
 
-This produced the figure familiar in popular culture: the highest of the angels, whose pride led to his fall and that of a third of the angels with him, who rules the rest in hell, and who is one and the same as Satan and the Devil. It is a synthesis of distinct sources — Isaiah 14, Ezekiel 28 (the lament over the king of Tyre, also reread as cosmic), the Second Temple fallen-angel traditions, the Hebrew Bible's *satan* references, and the patristic-medieval framework.
+## Modern literature and religion
 
-## In the Hebrew Bible and New Testament
+John Milton's *Paradise Lost* (1667) kept the traditional story and gave it its best-known form in English.
+Milton uses the name sparingly, as that of an angel who no longer exists: “Satan; so call him now, his former name / Is heard no more in Heaven”.
+The poem explains the older name by the star: he was “brighter once amidst the host / Of Angels, than that star the stars among”.{{ <cite id="paradise-lost" text="[30]" title="Milton, Paradise Lost 5.658–659; 7.131–133" /> }}
 
-Lucifer as a named figure does not appear in the Hebrew Bible; the name is the Vulgate's rendering of *Helel ben Shahar* at Isaiah 14:12 and corresponds to no single biblical figure. The material read as referring to him falls into several bodies.
+The Romantic poets read Milton's rebel with sympathy.
+William Blake wrote that Milton was “of the Devil's party without knowing it”.{{ <cite id="marriage-of-heaven-and-hell" text="[31]" title="Blake, The Marriage of Heaven and Hell" /> }}
+Percy Bysshe Shelley, in the preface to *Prometheus Unbound* (1820), called Satan the “only imaginary being resembling in any degree Prometheus”, but preferred the Greek fire-bringer, who is free of Satan's ambition, envy and revenge.{{ <cite id="prometheus-unbound" text="[32]" title="Shelley, Prometheus Unbound, preface" /> }}
+In Lord Byron's drama *Cain* (1821) Lucifer denies that he deceived Eve, says that he tempts no one “Save with the truth”, and asks who the real demon was: the one who would not let humans live, or the one who would have let them live for ever “in the joy / And power of Knowledge”.{{ <cite id="cain-a-mystery" text="[3]" title="Byron, Cain, Act I" /> }}
 
-### Isaiah 14:12 and the king of Babylon
+Helena Blavatsky, a founder of the Theosophical Society, went back to the star.
+In 1887 Blavatsky and Mabel Collins launched a London magazine called *Lucifer*, whose opening article explains the title as “the pale morning-star, the precursor of the full blaze of the noon-day sun”.{{ <cite id="4" text="[4]" title="Blavatsky, What's in a Name?" /> }}
+*The Secret Doctrine* (1888) goes further and calls the serpent of Genesis, “bright radiant Lucifer, who opened the eyes” of the first humans, a benefactor.{{ <cite id="33" text="[33]" title="Blavatsky, The Secret Doctrine, vol. II, p. 243" /> }}
 
-Isaiah 14:3–23, the passage from which the Lucifer name derives, is a lament *(mašal)* against the king of Babylon, announcing his fall and descent to Sheol. Its cosmic imagery includes:
+Anton LaVey, who founded the Church of Satan in 1966, called one of the four parts of *The Satanic Bible* (1969) “The Book of Lucifer”.
+It argues that a Roman god of light and enlightenment was made into a figure of evil by Christian teaching.{{ <cite id="34" text="[34]" title="Anton LaVey, Encyclopedia.com" /> }}
+The church is atheist and treats Satan as a symbol.{{ <cite id="35" text="[35]" title="Church of Satan, EBSCO Research Starters" /> }}
+Groups that call themselves Luciferian are small and varied; some see Lucifer as a symbol, others as a god or a real spiritual power.{{ <cite id="36" text="[36]" title="Introvigne, Bitter Winter" /> }}
 
-- The falling star imagery (14:12: *"How art thou fallen from heaven, O Helel ben Shahar"*)
-- The rebellion-against-heaven imagery (14:13–14: *"I will ascend to the heavens; I will raise my throne above the stars of God; I will sit enthroned on the mount of assembly... I will ascend above the tops of the clouds; I will make myself like the Most High"*)
-- The descent-to-Sheol imagery (14:15: *"But you are brought down to Sheol, to the depths of the Pit"*)
+In the scriptures of the Latter-day Saints the traditional story remains.
+A vision recorded by Joseph Smith in 1832 describes an angel in authority who rebelled and was thrust down: “he was Lucifer, a son of the morning” ({% <libref book="doctrine-and-covenants-selections" chapter={76} verse={26}> %}Doctrine and Covenants 76:26{% </libref> %}).
 
-The corpus reads Isaiah 14 as a historical-political prophecy against the king of Babylon. The framework's Lucifer does not depend on it — the figure is grounded in Genesis 3 and the Raëlian source material — but the imagery still fits Lucifer's career (the Eden disclosure and exile cast as a "fall" from home-world authority), which is why the patristic-medieval tradition could plausibly read the passage as cosmic even though Isaiah addresses a different figure.
+## Interpretation
 
-### Ezekiel 28 and the king of Tyre
+Two questions are kept apart in modern study: what the poem meant, and what it became.
+On the first there is wide agreement that it is aimed at a human ruler.
+The introduction names the king of Babylon, the onlookers see a man, and the insult depends on an unburied body.{{ <cite id="isaiah" text="[11]" title="Isaiah 14:3–23" /> }}
+The nineteenth-century Hebraist Franz Delitzsch, himself a conservative Lutheran, wrote that the fathers applied the verse to the fall of the angels “without any warrant whatever”.{{ <cite id="10" text="[10]" title="Commentaries on Isaiah 14:12" /> }}
+Kelly, in a history of the figure of Satan, argues that the proud rebel of Christian tradition is a “New Biography” composed by the early fathers, and that the Bible itself knows Satan as an official who tests human beings.{{ <cite id="kelly-satan-biography" text="[17]" title="Kelly, Satan: A Biography" /> }}
 
-Ezekiel 28 offers a parallel passage addressed to the king of Tyre (28:1–10, 12–19). The relevant verses (28:12–17) describe the king as having been "in Eden, the garden of Elohim," covered with precious stones, "the anointed cherub who covers," and cast out for pride and corruption. The patristic-medieval tradition, with Isaiah 14, reread this as a cosmic-Lucifer reference. The corpus reads it as it reads Isaiah 14, but the Eden reference is suggestive, since Lucifer was in Eden with the Israel team. It does not commit to the patristic claim that the passage is about Lucifer, but registers the correspondence as real.
+The older reading has its reasons.
+Origen thought that parts of Ezekiel's poem were too large for any human being, and Augustine that a prophet could speak of one person under the figure of another.{{ <cite id="de-principiis" text="[21]" title="Origen, On First Principles 1.5.4" /> }}{{ <cite id="city-of-god" text="[23]" title="Augustine, City of God 11.15" /> }}
+Some later Protestant commentators kept a double sense: the words apply to the Babylonian king first, and also “shadow forth” a final enemy of God.{{ <cite id="10" text="[10]" title="Commentaries on Isaiah 14:12" /> }}
 
-### The morning-star references
+A third position lies between them.
+Gunkel, a pioneer in the study of myth in the Bible, supposed that the prophet compared the king with a figure of legend, a star that fell.
+If so, a story of a fallen heavenly being stood behind the verse before Christians found one in it.
+Kohler, writing in the Jewish Encyclopedia, accepted this view and dated the transfer of the myth to Satan before the time of Christ.{{ <cite id="12" text="[12]" title="Kohler, Lucifer" /> }}
+No known text tells such a story in full.{{ <cite id="9" text="[9]" title="Quick, Hêlēl ben-Šaḥar" /> }}
 
-Several passages refer to "the morning star" or "day star" without naming a cosmic figure:
+## In Wheel of Heaven
 
-- **Job 38:7**: *"When the morning stars sang together, and all the sons of Elohim shouted for joy"* — read by some as Lucifer's pre-fall state among the angels, though the Hebrew (*kokvei boker*, "morning stars") is plural and celebrates creation rather than naming individuals.
-- **2 Peter 1:19**: *"You will do well to pay attention to it, as to a lamp shining in a dark place, until the day dawns and the morning star [phosphoros] rises in your hearts"* — applied to Christ in subsequent Christian tradition.
-- **Revelation 22:16**: *"I am the root and the descendant of David, the bright morning star [aster ho lampros ho proinos]"* — Jesus's self-identification as the morning star, distinguished by Christian tradition from the fallen Lucifer.
+*The Book Which Tells the Truth*, which does not name Lucifer, explains the {% <wiki slug="serpent"> %}serpent{% </wiki> %} of Genesis as a “small group of creators” who wanted to teach the first humans the truth and were exiled on Earth ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={39}> %}2:39{% </libref> %}).
+In *Let's Welcome the Extraterrestrials* Raël reports that Lucifer, “one of the Elohim who created life on Earth”, led this group, and Satan a party opposed to creating humans ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={20}> %}2:20–22{% </libref> %}).
+{% <claim type="framework" id="woh-claim-0013"> %}Lucifer and Satan are here two persons on opposite sides, whom later tradition merged into one devil{% </claim> %}.{{ <cite id="lets-welcome-the-extraterrestrials" text="[37]" title="Let's Welcome the Extraterrestrials 2:20–26; 2:76" /> }}
 
-The corpus treats none of these as direct references to Lucifer in the framework's sense.
+{% <claim type="framework" id="woh-claim-0008"> %}The conflict ended for the exiles after Babel, when they “were forgiven” and allowed to return home{% </claim> %} ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={78}> %}2:78{% </libref> %}).
+Raël's later account places this at the decision to send the Flood ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={26}> %}2:26{% </libref> %}).
+Wheel of Heaven follows the first book, and conjectures an exile in the Age of Cancer and a pardon early in the Age of Taurus.
+In 1975, Raël reports, Yahweh presented Lucifer as “the first to put faith in mankind” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={76}> %}2:76{% </libref> %}).
 
-### The Eden Serpent reference
-
-The framework's reading of Lucifer rests principally on the Genesis 3 Eden Serpent narrative, treated in the [Serpent](../serpent/) entry. The Serpent of Genesis 3 is Lucifer in his Eden-disclosure role; the biographical arc below develops the career of which that disclosure is one episode.
-
-### New Testament references
-
-The New Testament does not name Lucifer. Several passages have been read as Lucifer-references:
-
-- **Luke 10:18**: *"I saw Satan fall like lightning from heaven"* — read in some traditions as Lucifer's pre-cosmic fall, in others as Jesus's victory over demonic powers.
-- **2 Corinthians 11:14**: *"Even Satan disguises himself as an angel of light"* — Paul's warning about false apostles, its *"angel of light"* sometimes tied to the Lucifer light-bringer etymology.
-- **Revelation 12:7–9**: the cosmic war — *"And there was war in heaven, Michael and his angels fighting against the dragon... And the great dragon was thrown down, that ancient serpent, who is called the devil and Satan, the deceiver of the whole world"* — read as the foundational narrative of Lucifer's fall.
-
-The corpus reads these as continuing the post-biblical synthesis rather than preserving memory of Lucifer-specific events. Revelation 12 conflates the Eden Serpent (Lucifer) with Satan and the devil-figure — a conflation the framework rejects on the four-figure taxonomy developed in the Serpent entry.
-
-## Biographical arc
-
-Lucifer's biographical arc runs from his pre-Earth origins on the Eloha home world through his exile on Earth to his pardon and return.{{ <footnote id="4" /> }} It divides into eight phases; the Eden-disclosure phase, treated in the [Serpent](../serpent/) entry, is registered briefly here.
-
-### Origin and pre-Earth identity
-
-Lucifer is an Eloha, born and educated on the alliance home world. The source material gives no birth date, but the framework places his origins in the late Age of Capricorn or early Age of Sagittarius, several thousand years before Eden. His biology is that of all Elohim — a natural lifespan of roughly 700–1,200 years, cellular-continuity infrastructure, and the cognitive and physical capacities that distinguished the Elohim from the synthesized humans.
-
-He served as a senior scientist of the Israel team, one of the creator teams responsible for the Earth biological-synthesis project; his role was educational, instructing the synthesized humans in the Eden installation under Yahweh as team leader. His relationship with Yahweh was not initially adversarial.{{ <footnote id="3" /> }} Both were committed to the project and both taught the humans; the dissent that distinguished Lucifer's faction emerged across the Eden work, not as a pre-existing antagonism, and the figures who became post-Eden opponents had been colleagues.
-
-### The Eden period: education and dissent formation
-
-Across the Age of Leo, Lucifer educated the synthesized humans in the Eden installation. The work was demanding: created in functional adulthood, they still needed instruction in language, basic technology, and the cultural patterns that would make them fully human.
-
-His dissent emerged from three commitments. First, that the home-world's containment policy — withholding scientific and technological knowledge, expressed in the prohibition on the Tree of the Knowledge of Good and Evil — was inadequate to the education he was conducting; humans capable of real technical understanding were being kept in artificial ignorance. Second, a personal attachment to the humans he taught, so that treating them as a controlled population felt like a betrayal of the teaching relationship. Third, a principled claim that they were entitled to full information about their origin, their makers, and the cosmological context they lived in. This position, not merely the attachment, would define the faction's career across the following millennia. The faction formed within the team — a sizable subset of its scientific personnel who kept their duties while developing their position.
-
-### The Eden disclosure
-
-The disclosure itself — Genesis 3 — is treated in the [Serpent](../serpent/) entry. The Serpent is Lucifer at that moment: giving the first humans (Adam and Eve) access to the garden's restricted scientific and technological materials and stating publicly the faction's claim that they were entitled to full information.
-
-The decision was weighty. Lucifer and his faction knew the act would be condemned, the consequences severe, the education disrupted, and their standing in the alliance altered irreversibly. They acted anyway, having concluded that their position demanded it regardless of cost — Lucifer's own act, taken as faction leader, the deliberate principal of the dissenting action rather than a bystander at Eden.
-
-### The post-Eden exile
-
-The corpus reads Yahweh's response in Genesis 3:14–24 as the home-world's verdict on the disclosure, its three components (Lucifer's exile, the humans' expulsion, the Israel team's withdrawal) treated in the Serpent entry. For Lucifer's arc, the principal consequences are:
-
-**Exile on Earth.** Lucifer and his faction were condemned to spend the rest of their lives on Earth, losing access to interstellar travel, the home-world's technological infrastructure, and the alliance's resources. The "on your belly you shall go, and dust you shall eat" of Genesis 3:14 is read as the reality of that exile: they would live out their lives on terms closer to the humans they had taught, unable to return home or operate with full alliance support. The sentence stood until the pardon after Babel.
-
-**Political severance from Yahweh.** {% <claim type="framework" id="woh-claim-0008"> %}The exile set Yahweh (home-world authority and the alliance) and Lucifer (the exiled faction) as political opponents across the following millennia — not cosmic-evil opposition, which the framework firmly rejects, but a disagreement between former colleagues whose positions had become irreconcilable.{% </claim> %}
-
-**Reduced but continuing capacities.** In exile the faction kept its Eloha capabilities — natural longevity, superiority to the humans, the team's accumulated knowledge. Cut off from the home-world's resources, they drew on their own, which made the antediluvian teaching role possible.
-
-### The antediluvian teaching role
-
-Across the Age of Cancer (c. 8,850 – 6,690 BCE on the corpus's chronology), Lucifer and his faction served as teachers of the Eden-lineage civilization.{{ <cite id="the-book-which-tells-the-truth" text="[4]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974), ch. 2 — the antediluvian teaching role of the exiled faction" /> }} This period holds the corpus's fullest biographical material on Lucifer, and the teaching had four features.
-
-**First**, the education resumed without the containment policy's constraints: the humans were now a developing civilization across the Eden region, and the teaching could cover the full scientific and technological content the faction possessed.
-
-**Second**, the longevity granted to the patriarchal leadership. Genesis 5 records the ages of the Sethite patriarchs — Adam at 930, Methuselah at 969, Noah at 950. The corpus reads these lifespans, treated in the [Antediluvian](../antediluvian/) and [Tree of Life](../tree-of-life/) entries, as the result of Tree of Life longevity technology the faction obtained case-by-case, giving an institutional continuity a short-lived civilization could not achieve.
-
-**Third**, the technological transmissions. The Genesis 4 cultural-founders genealogy — Jabal for pastoral nomadism, Jubal for music, Tubal-Cain for metallurgy — attributes developments to named persons the framework reads as products of the faction's teaching.
-
-**Fourth**, the civilization's overall development — by the late Age of Cancer advanced enough that the home-world authorities judged it a threat, leading to the Flood decision (treated in the [Great Flood](../great-flood/) entry). The corpus reads this as largely the faction's work across the two millennia of Cancer, grown under the faction's tutelage rather than in isolation.
-
-### The *benei ha-Elohim* episode and the Nephilim
-
-Genesis 6:1–4 introduces the *benei ha-Elohim* / Nephilim narrative — the "sons of Elohim" who took human women as wives and produced hybrid offspring with exceptional capabilities. The framework reads this as an episode within the faction's career, treated in the [Antediluvian](../antediluvian/) and [Nephilim](../nephilim/) entries.
-
-The *benei ha-Elohim* are the exiled faction in their reproductive role: members taking human women of the Eden lineage as wives and producing hybrid offspring. The unions are biological, between two species related closely enough for fertile reproduction — the canon has the creators able to have children with the daughters of men (TBWTT-2:55), the humans having been made in their image (TBWTT-2:27). Lucifer's role is not detailed: the framework reads him as faction leader, implicated in the decisions that produced the unions without specifying whether he took part himself. By mid-to-late Cancer the Nephilim population was large and made up a meaningful part of the civilization's leadership.
-
-The Nephilim episode is one of the principal factors the corpus identifies behind the Flood decision.{{ <footnote id="5" /> }} The canon says that the exiled creators' unions with the daughters of men produced exceptional children, and that "all this was becoming dangerous in the eyes of the distant planet" while scientific progress on Earth was enormous (TBWTT-2:55). The corpus reads the Flood as targeting, among other concerns, the Nephilim specifically.
-
-### The Flood and post-Flood status
-
-The Flood of the Age of Gemini (c. 6,690 BCE on the corpus's chronology) is treated in the [Great Flood](../great-flood/) entry. The faction outlasted it, but in much reduced circumstances: the civilization they had taught was largely gone, and only a small group of humans had survived. The canon next shows the exiled creators helping the people of Israel build the Tower of Babel, a rocket meant to carry men to the creators' planet "in order to obtain their forgiveness" (TBWTT-2:72). The home world stopped the project and scattered its scientists (TBWTT-2:76); the episode is treated in the [Babel](../babel/) entry.
-
-### Pardon and return
-
-The canon says how the exile ended. After Babel, "the exiled creators were forgiven and were granted the right to return to their planet of origin, where they pleaded the cause of their magnificent creation" (TBWTT-2:78). The corpus dates this pardon to the early Age of Taurus, c. 4,000 – 3,800 BCE.{{ <footnote id="6" /> }}
-
-**Reconciliation with the home world.** The pardon ended the opposition that had begun in Eden, and the exiles' plea changed the home world itself: "the whole distant planet began to look fondly upon the Earth" (TBWTT-2:78). The framework reads the alliance's later move toward open disclosure as vindicating the position Lucifer had taken.
-
-**A remembered teaching role.** The framework reads the ancient world's culture-bringer traditions (Prometheus in Greece, wisdom-bringers elsewhere) as fragmentary memory of the faction's teaching during the exile.
-
-**At Yahweh's side.** Lucifer appears once more in Raël's account of the second contact, in 1975. Yahweh introduces him as "my second companion", the one "who was the first to put faith in mankind even before I had understood the need to let Humanity progress" (LWTE-2:76). The French original is more specific: Yahweh had not yet understood "que nous ne devions pas intervenir", that is, "that we must not intervene". The sources say nothing further about his present role, and they do not describe him as still living on Earth.
-
-## Role in the framework
-
-Lucifer's role in the framework is set by three things: his place in the four-figure political taxonomy, his historical role as teacher of the antediluvian civilization, and his position in the corpus's cosmological narrative.
-
-### The four-figure political taxonomy
-
-The framework distinguishes four figures whom later religious tradition confused: Yahweh (Israel team leader and alliance moderate), Lucifer (the dissenting faction leader), the Serpent (Lucifer in his Eden-disclosure role), and Satan (a separate Elohim figure leading the home-world abolitionist faction).{{ <footnote id="2" /> }} The taxonomy is treated in the {% <wiki slug="serpent"> %}Serpent{% </wiki> %} entry; here the point is that Lucifer holds the **disclosure-and-education** position. Where Yahweh advocated preservation under containment and Satan advocated termination, Lucifer's stance across his whole career has been advocacy for human full-information access, implemented through teaching.
-
-### The teacher of the antediluvian civilization
-
-Lucifer's principal historical role was as teacher of the Eden-lineage civilization across the antediluvian period — by the corpus's reckoning the most operationally consequential role any single figure has played in the alliance's engagement with Earth, greater in cumulative civilizational impact than the more famous Mosaic and Christic interventions of later ages.
-
-The civilization the faction taught reached a level of development the home-world authorities judged a threat, and was destroyed in the Flood — its traces surviving only in fragmentary post-Flood memory (Atlantis, the antediluvian kings of the Sumerian King List, the lost-civilization traditions). But the *fact* of that development — that humans, taught across two millennia, could build an advanced civilization — is the framework's principal evidence that humans are capable of far more than the containment policy permitted.
-
-### The cosmological position
-
-On the framework's reading, Lucifer's dissenting position has been gradually vindicated by the alliance's own trajectory. The movement toward open disclosure across the post-creation period — from the antediluvian containment policy to the Aquarian-age disclosure the corpus reads itself as part of — is largely the course his faction advocated after Eden, so that the home-world's policy and the faction's position have now converged. He was condemned for reasons that were, in their moment, real; but the underlying question — whether humans should have access to the alliance's accumulated knowledge — has been answered largely in the faction's favor. This is the corpus's fullest reading of Lucifer as sympathetic: neither the Christian "cosmic evil" nor the Romantic "heroic rebel," but a historical figure condemned in his moment and gradually vindicated.
-
-### What the framework does not claim
-
-The framework does not claim Lucifer is morally good without qualification: the disclosure had real costs — the loss of the controlled environment, the Nephilim population that fed the Flood decision, the long-term tensions with the alliance — and it treats Yahweh's condemnation in Genesis 3 as a genuine political verdict.
-
-Nor does it claim Lucifer is the cosmic adversary of God or humanity. It rejects the identification of Lucifer with Satan and cosmic evil on several grounds: the textual basis is post-biblical (the Vulgate choice plus the patristic-medieval development), the distinction between Lucifer and Satan is real (they are politically opposed Elohim figures, not one actor), and the cosmic-evil cosmology the conventional reading presupposes is no part of the framework's account. The corpus reads Lucifer as reconciled with the alliance and constructive today; the contemporary occult and Satanist appropriations of the name (treated below) are not endorsed as accurate readings of who he is.
-
-## Identifications and conflations
-
-Lucifer has been identified with many figures across two millennia of Christian development; sorting them clarifies the corpus's reading.
-
-### Lucifer vs. the Serpent
-
-Lucifer and the Serpent are *the same actor in different moments*: the Serpent is Lucifer in his Genesis 3 Eden-disclosure role, Lucifer that same figure across his whole career, which extends well before and after it. They are one figure in different roles, not two — treated in the [Serpent](../serpent/) entry.
-
-### Lucifer vs. Satan
-
-The distinction between Lucifer and Satan is the framework's most consequential. Satan, treated in the [Satan](../satan/) entry, is a separate Elohim figure leading the home-world abolitionists, who have opposed the Earth project from its inception. His position is that the synthesized humans are a mistake and the project should be terminated; his role across the Hebrew Bible material is the prosecution of humanity before the alliance councils.
-
-Lucifer's position is the opposite: he wants the project *expanded* — humans given full information, treated as peers, allowed to develop without restriction — while Satan wants it *terminated*, humans treated as a failed experiment and eliminated. Yahweh's moderate position, preservation under containment, lies between them. {% <claim type="framework" id="woh-claim-0013"> %}The post-biblical conflation erases this structure, making the two one figure of cosmic evil; on the framework's reading they are political opposites.{% </claim> %}
-
-Recovering the distinction means distinguishing the Hebrew Bible sources (Job 1–2 and Zechariah 3 for Satan; Genesis 3 for the Serpent / Lucifer; Isaiah 14 for the *Helel ben Shahar* that became Lucifer through the Vulgate) and recognizing that the post-biblical synthesis collapsed sources that originally named distinct figures. Scholarship on the adversary figure — Henry Ansgar Kelly's *Satan: A Biography*,{{ <cite id="kelly-satan-biography" text="[5]" title="Kelly, *Satan: A Biography* (2006) — the developed cosmic Satan as post-biblical synthesis" /> }} Neil Forsyth's *The Old Enemy*,{{ <cite id="forsyth-the-old-enemy" text="[6]" title="Forsyth, *The Old Enemy: Satan and the Combat Myth* (1987)" /> }} Elaine Pagels's *The Origin of Satan*,{{ <cite id="pagels-origin-of-satan" text="[7]" title="Pagels, *The Origin of Satan* (1995)" /> }} and Jeffrey Burton Russell's *Lucifer: The Devil in the Middle Ages*{{ <cite id="russell-lucifer-middle-ages" text="[8]" title="Russell, *Lucifer: The Devil in the Middle Ages* (1984)" /> }} — independently documents that the developed cosmic-adversary is a post-biblical construction, not a single Hebrew Bible referent.
-
-### Lucifer vs. the Devil
-
-The Devil (Greek *diabolos*, Latin *diabolus*) folds Lucifer, Satan, the Eden Serpent, the Watchers tradition, and other sources into one category; Revelation 12:9 — *"that ancient serpent, who is called the devil and Satan"* — is the principal text fusing these strands. The corpus reads the Devil as a synthesis, not a single referent: Lucifer is one component, treated here, with Satan in the [Satan](../satan/) entry and the Eden Serpent in the [Serpent](../serpent/) entry.
-
-### Lucifer and the Light-Bringer tradition
-
-The Latin *lūcifer* literally means "light-bringer," and that sense — bringer of beneficial knowledge — corresponds closely to Lucifer's operational role on the framework's reading. Adopting the name for the cosmic fallen figure was a translational accident with large consequences: Jerome's rendering of *Helel* as *lūcifer* was defensible, but identifying the *lūcifer* of Isaiah 14 with the Eden Serpent and cosmic evil produced a name whose etymological sense is inverted from its theological one. Popular usage holds both uneasily — the etymological sense surfacing in occasional positive uses (the morning-star-as-Christ of 2 Peter 1:19 and Revelation 22:16), the theological sense dominating.
-
-### Lucifer and the Helel ben Shahar tradition
-
-In historical-critical scholarship the *Helel ben Shahar* of Isaiah 14:12 is the king of Babylon, not a cosmic figure, so the Lucifer name's derivation from the Vulgate rendering is a post-biblical elaboration treating a political prophecy as cosmic. The corpus accepts this: the Hebrew *Helel* is not directly Lucifer in the framework's sense. The name is adopted as a useful designation, given its long Christian usage, while the figure itself is identified through Genesis 3 and the source material — the two connected by translation history but not identical referents.
-
-### Lucifer and Prometheus
-
-The Prometheus parallel is Lucifer's closest positional counterpart in Greek myth — both bring beneficial knowledge to humanity and are punished by superior authorities — treated in full under *Comparative observations* below.
-
-## Modern reinterpretations
-
-Lucifer has been a major subject of modern reinterpretation, the literary-philosophical engagement of the seventeenth through nineteenth centuries most developed.
-
-### Milton's *Paradise Lost* (1667)
-
-**John Milton**'s *Paradise Lost* (1667) is the most influential post-biblical literary engagement with Lucifer in the Western tradition.{{ <cite id="paradise-lost" text="[9]" title="Milton, *Paradise Lost* (1667)" /> }} The blank-verse epic, in ten books in 1667 and twelve from the 1674 edition, retells Lucifer's fall, the temptation in Eden, and humanity's expulsion, elaborating the cosmic-political dynamics behind the events.
-
-Milton's Lucifer is, controversially, the most charismatic figure in the poem. The opening books (1–2) show him just after his fall, addressing the rebel angels in the burning lake of hell: *"What though the field be lost? / All is not lost; the unconquerable will, / And study of revenge, immortal hate, / And courage never to submit or yield."* He declares it *"Better to reign in Hell, than serve in Heav'n"* (Book 1, line 263). He is not simply evil — drawn with sympathy, intellectual force, and motivations (resistance to arbitrary authority, refusal to accept subordination) the reader is positioned to take seriously — and so reads, to many, as the true protagonist despite Milton's ostensibly orthodox framing.
-
-**William Blake**, in *The Marriage of Heaven and Hell* (1790), gave the most influential reading: *"The reason Milton wrote in fetters when he wrote of Angels & God, and at liberty when of Devils & Hell, is because he was a true Poet and of the Devil's party without knowing it."*{{ <cite id="marriage-of-heaven-and-hell" text="[10]" title="Blake, *The Marriage of Heaven and Hell* (1790)" /> }} The framework shares Milton's recognition that Lucifer has real political-philosophical content, while differing on the cosmology and on the figure's reality — Milton's Lucifer is a literary construction, the corpus's a historical referent.
-
-### The Romantic inversion: Blake, Byron, Shelley
-
-The Romantic-era inversion of Lucifer developed across the late eighteenth and early nineteenth centuries.
-
-**William Blake** (1757–1827), beyond *The Marriage of Heaven and Hell*, engaged Lucifer / Satan figures across his prophetic works (*The Book of Urizen*, *Jerusalem*, *Milton*) — his Urizen a tyrannical-rational divine figure, his Satan-figures inverted from the orthodox valuation, his Lucifer tending to the heroic-rebel pole.
-
-**Lord Byron** (1788–1824), in *Cain: A Mystery* (1821), develops a sympathetic Lucifer who appears to Cain and gives him knowledge of the cosmic order.{{ <cite id="cain-a-mystery" text="[11]" title="Byron, *Cain: A Mystery* (1821)" /> }} His vision includes the prior-worlds tradition (Pre-Adamite humans, earlier cosmic ages) and challenges the orthodox account.
-
-**Percy Bysshe Shelley** (1792–1822), in *Prometheus Unbound* (1820), develops the Promethean parallel at length, with Prometheus as the moral hero against an oppressive Jupiter.{{ <cite id="prometheus-unbound" text="[12]" title="Shelley, *Prometheus Unbound* (1820)" /> }} His preface compares Prometheus with Milton's Satan, "the only imaginary being resembling in any degree Prometheus", and judges Prometheus the more poetical of the two because he is free of ambition, envy, and revenge. The comparison is with Satan, not with Lucifer by name, but it is the most thorough Romantic development of the rebel against arbitrary authority as positive moral exemplar.
-
-The Romantic inversion is the corpus's principal modern antecedent: the Romantics saw that the "Lucifer = cosmic evil" reading misidentified the figure's content, and the framework shares this while grounding it in an operational account they do not provide.
-
-### LaVeyan Satanism and contemporary occult appropriation
-
-The contemporary occult appropriation of Lucifer takes several forms, the principal movement being **LaVeyan Satanism** (Anton LaVey, who founded the Church of Satan in 1966 and published *The Satanic Bible* in 1969){{ <cite id="the-satanic-bible" text="[13]" title="LaVey, *The Satanic Bible* (1969)" /> }} and its successors. LaVeyan Satanism is a secular-humanist tradition that uses Lucifer / Satan iconography for its symbolic value rather than as a theological referent — the figures stand for human autonomy, self-determination, and resistance to religious authority, the Church of Satan and its successors being explicitly atheistic. **Theistic Satanism** is a smaller, distinct movement that treats Lucifer / Satan as actual cosmic figures; various Luciferian groups build occult-religious frameworks around Lucifer-content.
-
-The corpus endorses neither: Lucifer is a historical Eloha figure with real operational content — neither a symbol of secular autonomy nor a cosmic-religious figure to be venerated. The occult appropriations are cultural phenomena, not accurate readings of who he is.
-
-### Sendy on Lucifer
-
-**Jean Sendy** treats Lucifer across his work, notably in *Ces dieux qui firent le ciel et la terre* (1969).{{ <cite id="those-gods-who-made-heaven-and-earth" text="[14]" title="Sendy, *Ces dieux qui firent le ciel et la terre* (1969) — Lucifer as dissenting Elohim over human education" /> }} He reads Lucifer as a member of the Elohim plurality who came into conflict with the Eden commanders over human education, and afterward taught the antediluvian civilization. His contributions — the philological reading of the Lucifer name, the recognition that the Eden Serpent and the post-biblical Lucifer are the same actor, and the treatment of Lucifer's career as an operational story rather than a cosmic allegory — make him the principal scholarly antecedent of the corpus's reading.
-
-### Biglino on Lucifer
-
-**Mauro Biglino** treats Lucifer in *The Naked Bible* (2022) and across his corpus.{{ <cite id="the-naked-bible" text="[15]" title="Biglino & Cattaneo, *The Naked Bible* (2022) — Lucifer as physically embodied being" /> }} His strict-translational method reads Lucifer's role in Eden and later biblical narrative as operational, not cosmic-allegorical, and the relevant Hebrew passages — the *Helel ben Shahar* of Isaiah 14, the morning-star references — as naming physically embodied beings rather than metaphysical categories. He and the corpus overlap widely, diverging on the Cain-as-serpent-lineage hypothesis (treated in the [Serpent](../serpent/) entry), which the corpus does not adopt.
-
-### Wallis on Lucifer
-
-**Paul Anthony Wallis** treats Lucifer in *The Eden Conspiracy* (2024) and across his corpus.{{ <cite id="wallis-eden-conspiracy" text="[16]" title="Wallis, *The Eden Conspiracy* (2024)" /> }} He reads Lucifer as leader of the dissenting Elohim faction whose Eden disclosure produced the post-Eden settlement — compatible with the corpus's reading, and accessible recent engagement with material the framework has developed for fifty years through the Sendy-Raëlian tradition.
-
-Across this landscape the corpus's reading is aligned with the Romantic rehabilitation and with Sendy, Biglino, and Wallis on Lucifer as a historical Eloha figure, respectful of Milton but differing on the cosmology, and non-aligned with both Satanist appropriations — distinct from each in offering an operational account the others do not.
-
-## Comparative observations
-
-Lucifer's structural position — a divine-class figure who transmits beneficial knowledge to humanity and is punished by superior authorities — has parallels across several mythological traditions, which the corpus reads as evidence of operational realities preserved in fragmentary form.
-
-### Prometheus
-
-The Prometheus parallel is the most developed comparative case for Lucifer. **Prometheus** is a Titan whose principal narrative — preserved in Hesiod's *Theogony* and *Works and Days* (c. 700 BCE){{ <cite id="theogony-works-and-days" text="[17]" title="Hesiod, *Theogony* and *Works and Days* (c. 700 BCE) — the Prometheus fire-theft and the Golden Race" /> }} and Aeschylus's *Prometheus Bound* (c. 5th century BCE){{ <cite id="prometheus-bound" text="[18]" title="Aeschylus, *Prometheus Bound* — Prometheus as wrongly-punished benefactor of humanity" /> }} — parallels the Lucifer career directly on the framework's reading. The narrative includes:
-
-- **The theft of fire**: Prometheus steals fire from the gods (Zeus's hearth or Hephaestus's forge, by version) and gives it to humanity — the foundational technology of civilization.
-- **The further gifts**: in some versions he gives more — writing, mathematics, astronomy, agriculture, medicine, the range of civilizational arts, catalogued elaborately in *Prometheus Bound* (lines 442–506).
-- **The punishment**: Zeus, angered, binds Prometheus to a rock in the Caucasus where an eagle daily tears at his liver, which regenerates each night — a punishment he suffers indefinitely.
-- **The eventual liberation**: in Aeschylus's lost trilogy Prometheus is released by Heracles, with reconciliation between him and Zeus in some versions.
-
-The parallels to Lucifer's framework-career are direct: a divine-class figure transmits withheld knowledge to humanity, is judged transgressive and severely punished by the superior authorities, and is eventually reconciled with the cosmic order in some versions. The corpus reads the Prometheus tradition as fragmentary memory of the Lucifer-faction reality, its Greek elaboration (the Titan-vs-Olympian frame, the eagle-and-liver detail) layered onto historical content. The fire-as-foundational-technology parallel is especially close: the Promethean fire-gift occupies the place in the Greek plot that the faction's transmission of scientific and technological knowledge occupies in the canon's.
-
-**Aeschylus's *Prometheus Bound*** matters especially because it presents Prometheus sympathetically as a benefactor wrongly punished — exactly the position the framework places Lucifer in — calling the punishment unjust and Zeus tyrannical. The Romantic reception (Goethe's *Prometheus*, Shelley's *Prometheus Unbound*, others) extended this reading, making the figure a principal Romantic moral exemplar.
-
-The corpus does not commit to a direct connection between the Greek and Hebrew traditions — their historical relationship is much debated in comparative-mythology scholarship — but registers the correspondence as close enough that, on its reading of traditions preserving fragmentary memory of operational realities, Prometheus is Lucifer's positional counterpart — the same place in the plot, not the same figure or name.
-
-### Phaethon and the falling-figure tradition
-
-**Phaethon**, in Ovid's *Metamorphoses* and earlier sources,{{ <cite id="metamorphoses" text="[19]" title="Ovid, *Metamorphoses* (c. 8 CE) — the Phaethon falling-figure narrative" /> }} tries to drive the chariot of his father Helios across the sky, loses control of the horses, and is destroyed when Zeus strikes him with a thunderbolt to keep the world from burning. He falls from the sky in a blaze, the imagery shaping the later Western imagination of fallen divine figures.
-
-The parallel is structural, not genealogical: a semi-divine figure attempts something the authorities deem transgressive and is cast down from heaven. Phaethon's story is about youthful overreach rather than knowledge transmission, so the parallel is looser than Prometheus, but its falling-figure imagery has weighed heavily on the Western cosmic-fall tradition.
-
-### Inanna's descent
-
-The Sumerian **Inanna's descent** (preserved in *Inanna's Descent to the Netherworld*, c. early 2nd millennium BCE){{ <cite id="inanna-queen-of-heaven" text="[20]" title="Wolkstein & Kramer, *Inanna: Queen of Heaven and Earth* (1983) — the descent-and-restoration cycle" /> }} recounts the goddess's journey to the underworld of her sister Ereshkigal, her death there, and her restoration — passing the seven gates, stripped in turn of her garments and powers, killed and hung as a corpse on a hook, before Enki's intervention restores her.
-
-The Lucifer parallel is looser than Prometheus or Phaethon; its core is descent-and-restoration. The corpus reads Inanna as part of the ancient Near Eastern context in which the Hebrew Bible's narratives developed, with correspondences to several framework-relevant figures (Lucifer, but also Mary in some readings and Christ in the harrowing-of-hell tradition).
-
-### The light-bringer / culture-hero pattern
-
-Beyond the Greek and Mesopotamian cases, a cross-cultural pattern of **culture-hero** or **culture-bringer** figures preserves the correspondence to the Lucifer career across many traditions:
-
-- **Quetzalcoatl** in Mesoamerican tradition — the feathered-serpent god / culture-hero who brings agriculture, writing, the calendar, and the civilizational arts to humanity, the feathered-serpent imagery adding a further correspondence.
-- **Wisdom-bringer figures across indigenous American traditions** — culture-heroes who bring their peoples beneficial knowledge, often crops, technology, or social-cultural arts.
-- **The Polynesian Maui** — who fishes up islands, slows the sun, and brings fire to humanity, closely paralleling the Promethean tradition.
-- **The Norse Loki** — a more ambiguous figure, sometimes a bringer of beneficial knowledge, sometimes the cosmic adversary; the tradition is much contested in modern scholarship.
-- **Various African culture-hero traditions** — the trickster-and-culture-bringer figures in West African and Bantu traditions, whose narratives often parallel the Promethean structure.
-
-The corpus reads this pattern as evidence of the faction's continuing teaching role — the culture-hero figures preserving, in fragmentary form, memory of Lucifer and his ongoing role teaching human populations after Eden.
-
-### The convergence
-
-The corpus's working position is that the global recurrence of these light-bringer / culture-hero / fallen-figure narratives is meaningful as evidence of operational patterns, the Prometheus tradition being the most developed parallel. It does not claim every culture-hero is a direct memory of Lucifer — many are independent constructions — but registers the broad pattern as consistent with the faction's continuing teaching role.
+The Messages apply the boast of Isaiah 14 to human scientists of Sodom and Gomorrah, not to Lucifer ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={148}> %}3:148–150{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[38]" title="The Book Which Tells the Truth 2:35–39; 2:78; 3:148–150" /> }}
+Wheel of Heaven hears in it an older story of a bright one thrown down, and sets it beside the war over the exiles.
