@@ -1,736 +1,417 @@
 +++
 title = "Theomachy"
 slug = "theomachy"
-description = "The Theomachy is the multi-age narrative event of the political-military conflict between the Elohim home-world Council and the exiled-creator-and-human alliance on Earth, beginning with Lucifer's disclosure of forbidden knowledge to Adam and Eve in the late Age of Cancer (c. 9,300-9,200 BCE), developing through the antediluvian period and the events leading to the Great Flood, reaching open military expression in the late Age of Gemini (c. 6,690 BCE forward), and resolving through the negotiated settlement and pardon of the original exiles in the early Age of Taurus. The Wheel of Heaven framework's distinctive analytical contribution is registering this single historical event as the underlying referent for the cross-cultural mythological pattern that mainstream scholarship calls Theomachy — the battle of the gods — preserved in virtually every major mythological tradition worldwide as the conflict between an older displaced generation of divine figures and a younger established pantheon. The event is preserved in the Hebrew Bible principally through the *liwyatan*/*nachash*/*tannin* vocabulary of Isaiah 27:1 and various other passages, and has continued cultural-political afterlife across all subsequent ages."
+description = "Theomachy is war among the gods: the Iliad's divine battle, Zeus and the Titans, Marduk and Tiamat, the Bible's sea dragon and the war in heaven of Revelation."
 template = "wiki-page.html"
 toc = true
 
 [extra]
 same_as = ["https://www.wikidata.org/wiki/Q2419033", "https://en.wikipedia.org/wiki/Theomachy"]
 category = "Events & Narratives"
-editorial_pass = "2026-05"
+editorial_pass = "2026-12"
 entry_type = "event/period"
-claim_type = "framework"
-core_claim_ids = ["woh-claim-0008"]
-core_versions = { woh-claim-0008 = "0.1.0" }
-alternative_names = ["Serpentine Rebellion", "the War in Heaven", "the Battle of the Gods", "the First War", "the Cosmic Conflict", "the War of the Serpent", "the Lucifer-Council Conflict"]
+claim_type = "direct"
+core_claim_ids = ["woh-claim-0008", "woh-claim-0004"]
+core_versions = { woh-claim-0008 = "0.1.0", woh-claim-0004 = "0.2.0" }
+summary = "Theomachy, “battle of the gods”, is the Greek name for fighting among gods, given in antiquity to a scene in the Iliad. The theme appears in the wars of Zeus with the Titans, in Marduk's victory over Tiamat, in the biblical poems about God and the sea dragon, and in the war in heaven of Revelation 12. Scholars explain the parallels by contact, inheritance, nature and royal ideology, and dispute whether the Bible contains a combat at creation."
+alternative_names = ["Battle of the Gods", "Chaoskampf", "Combat myth", "War in Heaven", "Titanomachy", "Serpentine Rebellion", "Elohimian War"]
 timeline = ["cancer", "gemini", "taurus"]
 see_also = [
-    { title = "Lucifer", path = "wiki/lucifer", description = "The exiled-creator faction leader whose Eden disclosure initiates the conflict." },
-    { title = "Serpent", path = "wiki/serpent", description = "The nachash vocabulary through which the Hebrew Bible preserves the conflict's memory." },
-    { title = "Great Flood", path = "wiki/great-flood", description = "The Gemini-age destructive event operating within the broader war." },
-    { title = "Eden", path = "wiki/eden", description = "The setting of the forbidden-knowledge disclosure that begins the conflict." },
-    { title = "Babel", path = "wiki/babel", description = "A Council intervention against the post-flood human project during the same conflict." },
-    { title = "Dragons", path = "wiki/dragons", description = "The tannin imagery the corpus reads as the pursued exiled creators." },
-    { title = "The World Behind the Odyssey", path = "/articles/the-world-behind-the-odyssey/", description = "The Explainer that excavates the Greek strata of the pattern — Homer, Hesiod, and the Anatolian succession myths — before the framework reading." },
-    { title = "The East Face of Homer", path = "/articles/the-east-face-of-homer/", description = "The companion Explainer that follows the pattern's eastward strata into Mesopotamia: the documented transmission corridor, and the canon's reading of Greece inside the Elohimian sphere." },
-    { title = "The Rain Over Helicon", path = "/articles/the-rain-over-helicon/", description = "The third Greek Explainer, auditing M. L. West's comparative method: why the divine-combat family holds together historically while its members keep their differences." },
-    { title = "The Dragon Curve", path = "/articles/the-dragon-curve/", description = "The Explainer on the tannin of Genesis 1:21 and the serpent-dragon-sea-monster vocabulary of the combat myths, read against the first Message." },
-    { title = "The Filing Cabinet of the Gods", path = "articles/the-filing-cabinet-of-the-gods", description = "The Explainer on Stith Thompson's Motif-Index and the eight scenes it keeps returning to." },
+    { title = "Kumarbi Cycle", path = "/wiki/kumarbi-cycle/", description = "The Hurrian and Hittite songs about kingship in heaven." },
+    { title = "Enūma eliš", path = "/wiki/enuma-elish/", description = "The Babylonian poem of Marduk and Tiamat." },
+    { title = "Dragons", path = "/wiki/dragons/", description = "The great serpents that gods and heroes fight." },
+    { title = "Leviathan", path = "/wiki/leviathan/", description = "The sea serpent of the Hebrew Bible." },
+    { title = "Lucifer", path = "/wiki/lucifer/", description = "The day star of Isaiah 14 and its later history." },
+    { title = "Age of Gemini", path = "/timeline/age-of-gemini/", description = "The timeline chapter that tells the war in heaven." },
+    { title = "The Rain Over Helicon", path = "/articles/the-rain-over-helicon/", description = "An essay on M. L. West's comparison of Greek and Near Eastern myth." },
+    { title = "Theomachy Cross-References", path = "/datasets/theomachy-crossrefs/", description = "A dataset of combat myths from eight traditions." },
+]
+references = [
+    { title = "A Greek-English Lexicon, entry theomachia", author = "Henry George Liddell, Robert Scott and Henry Stuart Jones", url = "https://lsj.gr/wiki/θεομαχία", note = "Known from an extract in a search result; the page itself could not be opened." },
+    { title = "The Bacchae, translated into English rhyming verse", author = "Euripides, trans. Gilbert Murray", url = "https://www.gutenberg.org/ebooks/35173", locator = "the prologue of Dionysus (Greek line 45)", note = "Read directly. The Greek verb there is theomachein." },
+    { title = "The War with God: Theomachy in Roman Imperial Poetry", author = "Pramit Chaudhuri", date = "2014", url = "https://bmcr.brynmawr.edu/2015/2015.07.26/", note = "Cited through Helen Lovatt's review, Bryn Mawr Classical Review 2015.07.26, which was read directly." },
+    { id = "the-east-face-of-helicon-west-asiatic-elements-in-greek-poetry-and-myth", locator = "pp. 103–104, 276–282, 296–302, 626–627", note = "Read directly." },
+    { title = "The Iliad of Homer", author = "Andrew Lang, Walter Leaf and Ernest Myers (trans.)", url = "https://www.gutenberg.org/ebooks/3059", locator = "Books 20.1–74 and 21.328–520", note = "Read directly. Books 17–24 are translated by Myers; line numbers follow the Greek text." },
+    { id = "theogony-and-works-and-days", locator = "Theogony 459–506, 617–885", note = "Wheel of Heaven translation from the Greek." },
+    { title = "The Library, volume I", author = "Apollodorus, trans. James George Frazer", date = "1921", url = "https://www.theoi.com/Text/Apollodorus1.html", locator = "1.6.1–3", note = "Read directly in an online reproduction." },
+    { id = "enuma-elish", locator = "Tablets I 60–69; IV 93–140; VI 23–34", note = "Wheel of Heaven translation from the oldest copies, which have gaps." },
+    { title = "Prophets and Prophecy in the Ancient Near East (Writings from the Ancient World 12)", author = "Martti Nissinen", date = "2003", url = "https://www.sbl-site.org/wp-content/uploads/2024/11/Nissinen.pdf", locator = "no. 2 (A.1968), pp. 21–22", note = "Read directly. Text and translation of the letter from Mari, first published by Jean-Marie Durand in 1993." },
+    { id = "god-s-conflict-with-the-dragon-and-the-sea-echoes-of-a-canaanite-myth-in-the-old", locator = "pp. 1–10, 19, 141–143", note = "Read directly. The standard study of the biblical passages against the Ugaritic texts." },
+    { title = "Should the Plural Elohim of Psalm 82 Be Understood as Men or Divine Beings?", author = "Michael S. Heiser", date = "2010", note = "Paper read to the Evangelical Theological Society. Read directly." },
+    { id = "canaanite-myth-and-hebrew-epic", locator = "p. 71", note = "Read directly." },
+    { title = "The Combat Myth in the Book of Revelation", author = "Adela Yarbro Collins", date = "1976", note = "Cited through Day, p. 141." },
+    { title = "Eschatology (Early Christian), in The Anchor Bible Dictionary, volume 2", author = "David E. Aune", date = "1992", locator = "section C.3, The Combat Myth", note = "Read directly." },
+    { id = "paradise-lost", locator = "I 34–49; VI", note = "Read directly in the Project Gutenberg text." },
+    { id = "pritchard-anet", locator = "pp. 14–17", note = "The Contest of Horus and Seth for the Rule, translated by John A. Wilson. Read directly." },
+    { title = "Vedic Mythology", author = "Arthur Anthony Macdonell", date = "1897", url = "https://archive.org/details/vedicmythology00macduoft", locator = "p. 41; section 67, pp. 156–157", note = "Read directly." },
+    { title = "The Poetic Edda", author = "Henry Adams Bellows (trans.)", date = "1923", url = "https://www.gutenberg.org/ebooks/73533", locator = "Voluspo, stanzas 21–24 and note", note = "Read directly." },
+    { title = "Heimskringla, volume I", author = "Snorri Sturluson, trans. Alison Finlay and Anthony Faulkes", date = "2011", locator = "Ynglinga saga, chapter 4, pp. 7–8", note = "Read directly in the Viking Society for Northern Research edition." },
+    { title = "The War of the Æsir and the Vanir: A Note on Sources, TijdSchrift voor Skandinavistiek 22(1)", author = "Kees Samplonius", date = "2001", url = "https://ugp.rug.nl/tvs/article/download/10576/8153/10826", locator = "pp. 267–270", note = "Read directly. Quotes and criticizes Dumézil's Tarpeia (1947) and Gods of the Ancient Northmen (1973)." },
+    { title = "Early Greek Philosophy", author = "John Burnet", locator = "Xenophanes, fragment 1", note = "Read directly in the Project Gutenberg text." },
+    { title = "Republic, trans. Paul Shorey", author = "Plato", url = "http://data.perseus.org/citations/urn:cts:greekLit:tlg0059.tlg030.perseus-eng1:2.378d", locator = "378d", note = "Read directly in the Perseus Digital Library." },
+    { title = "Explaining the Poets: Greek Literary Exegesis from the Sixth to the Fourth Centuries BCE, dissertation, Cornell University", author = "Matthieu Real", date = "2023", url = "https://ecommons.cornell.edu/server/api/core/bitstreams/9c334446-3651-4fe6-bb2a-297c976fa1f5/content", locator = "pp. 190–197", note = "Read directly. Prints the Greek text of Porphyry's note on Iliad 20.67–75." },
+    { title = "The Conflict Myth and the Biblical Tradition", author = "Debra Scoggins Ballentine", date = "2015", note = "Cited through Tsumura 2020, pp. 966–967." },
+    { id = "sch-pfung-und-chaos-in-urzeit-und-endzeit-the-1895-book-that-first-read-the-old-", locator = "pp. 114–115 and 384", note = "Read directly in the archive.org text; see also Day, pp. 1–4." },
+    { title = "The Chaoskampf Myth in the Biblical Tradition, Journal of the American Oriental Society 140(4)", author = "David Toshio Tsumura", date = "2020", url = "https://lockwoodonlinejournals.com/index.php/jaos/article/download/600/459", locator = "pp. 963–968", note = "Read directly. Reviews Mobley, Batto and Ballentine and restates the argument of Creation and Destruction (2005)." },
+    { title = "Chaos Uncreated: A Reassessment of the Theme of “Chaos” in the Hebrew Bible", author = "Rebecca S. Watson", date = "2005", url = "https://www.degruyterbrill.com/document/doi/10.1515/9783110900866/html", note = "Known from the published abstract, read as an extract in a search result." },
+    { id = "dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr", locator = "entry Titans, by G. Mussies", note = "Read directly." },
+    { id = "mahabharata", locator = "Adi Parva 1.15–17 (sections XVII–XIX in Ganguli)", note = "Read directly in Kisari Mohan Ganguli's English translation, in the Project Gutenberg text." },
+    { title = "History of the Mexicans as Told by Their Paintings (Historia de los mexicanos por sus pinturas)", author = "Henry Phillips Jr. (trans.), ed. Alec Christensen", date = "1883", url = "https://www.famsi.org/research/christensen/pinturas/index.html", locator = "chapters 3–5, pp. 619–621", note = "Read directly in the online edition of the Foundation for the Advancement of Mesoamerican Studies, whose introduction gives the date and origin of the text." },
+    { title = "Los cinco soles cosmogónicos, Estudios de Cultura Náhuatl 7", author = "Roberto Moreno de los Arcos", date = "1967", locator = "p. 189", url = "https://nahuatl.historicas.unam.mx/index.php/ecn/article/view/78558", note = "Read directly in Spanish." },
+    { title = "Readings in Classical Nahuatl: The Death of Quetzalcoatl", author = "David K. Jordan (trans.)", url = "https://pages.ucsd.edu/~dkjordan/nahuatl/ReadingQuetzalcoatl.html", locator = "Annals of Cuauhtitlan, Codex Chimalpopoca, sections 5–8", note = "Read directly. Nahuatl text with an English rendering and notes." },
+    { title = "The Essential Huainanzi", author = "Liu An, trans. John S. Major, Sarah A. Queen, Andrew Seth Meyer and Harold D. Roth", locator = "3.1, with the note on “thearch” and the glossary entries Gong Gong and Zhuan Xu", note = "Read directly in an electronic collection of Daoist classics that reprints this translation, without the page numbers of the book." },
+    { title = "The Russian Primary Chronicle: Laurentian Text", author = "Samuel Hazzard Cross and Olgerd P. Sherbowitz-Wetzor (trans.)", date = "1953", url = "https://www.mgh-bibliothek.de/dokumente/a/a011458.pdf", locator = "pp. 65, 90, and the editors' introduction", note = "Read directly." },
+    { id = "how-to-kill-a-dragon-aspects-of-indo-european-poetics-the-reconstructed-formula-", locator = "pp. 297–300", note = "Read directly." },
+    { title = "New Insights on Slavic god Volosъ/Velesъ from a Vedic Perspective, Studia mythologica Slavica 22", author = "Milorad Ivanković", date = "2019", url = "https://ojs.zrc-sazu.si/sms/article/download/7597/7081", locator = "pp. 55–57", note = "Read directly. Argues for a different comparison, with the Vedic god Varuna." },
+    { title = "Cyber Gods: The Theory of “Principal Indo-European Myth”, Information Theory, and Russian Philology, Novoe literaturnoe obozrenie 196", author = "Alexander Panchenko", date = "2025", url = "https://doi.org/10.53953/08696365_2025_196_6_169", note = "In Russian. Cited from the author's abstract." },
+    { title = "Python: A Study of Delphic Myth and Its Origins", author = "Joseph Fontenrose", date = "1959", note = "Cited through Daniel Ogden, Drakōn (2013), introduction, and Watkins 1995, pp. 297–300, both read directly." },
+    { id = "the-book-which-tells-the-truth", locator = "2:39; 2:78; 3:271–273; 5:54", note = "The first dictated Message." },
+    { id = "lets-welcome-the-extraterrestrials", locator = "2:19–26", note = "Raël's own account, not part of the dictated Messages." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Multi-age narrative event; political-military conflict between the Elohim home-world Council and the exiled-creator-and-human alliance on Earth"],
-    ["beginning", "Late Age of Cancer (c. 9,300-9,200 BCE on the corpus's compressed timeline); Lucifer's disclosure of forbidden knowledge to Adam and Eve in Eden; the political condemnation and exile to Earth"],
-    ["open_military_phase", "Late Age of Gemini (c. 6,690 BCE forward); Council military action against the Serpentine faction in multiple theaters (orbital combat, surface engagements, possibly elsewhere in the solar system)"],
-    ["resolution", "Early Age of Taurus; negotiated settlement and pardon of the original exiles; the alliance covenant with the human partners persists"],
-    ["participants_council_side", "Yahweh (Council president), Satan (home-world abolitionist faction leader), various Council military forces from the home world"],
-    ["participants_serpentine_side", "Lucifer (exiled-creator faction leader), the original exiled Eloha scientists, various subsequent adherents from the home-world dissenting tradition, the human alliance partners (with full participation in the post-flood phases)"],
-    ["casualty_scope", "Substantial; the source registers the conflict as substantial in scope, duration, and destructive intensity, with the pre-flood civilization's destruction and substantial military engagement during the post-flood phase"],
-    ["geographical_scope", "Multiple theaters: Earth surface engagements at Serpentine faction installation sites; orbital combat between Council spacecraft and Serpentine defensive systems; possibly engagements at locations elsewhere in the solar system"],
-    ["political_settlement", "Pardon for the original exiles only; not a general amnesty for the broader Lucifer-faction movement; the hybrid Nephilim lineages and the post-flood human population not parties to the pardon; the covenant alliance with the human partners not unmade"],
-    ["cultural_afterlife", "Preserved in virtually every major mythological tradition worldwide as the cross-cultural Theomachy pattern; preserved in the Hebrew Bible principally through the *liwyatan*/*nachash*/*tannin* vocabulary"],
-    ["distinguished_from", "The Eden Expulsion (the specific late-Cancer event that initiates the broader conflict); the Great Flood (the specific Gemini-age destructive event that operates within the broader conflict); the Tower of Babel intervention (the specific Council intervention against the post-flood human technological project); the Sodom and Gomorrah strike (a chronologically later Taurus-age event with distinct operational character); the broader cross-cultural Theomachy pattern (which the corpus reads as cultural memory of this single historical event)"],
-    ["status_in_source_material", "Substantially documented; the principal source-material passages establish both the conflict's specific narrative arc and its identification with the cross-cultural Theomachy pattern"],
-    ["principal_text", "*The Book Which Tells the Truth* (1974), 'Eden,' 'The Flood,' 'Babel,' and broader narrative chapters; *timeline.epub* Age of Cancer chapter (Eden disclosure); *timeline.epub* Age of Gemini chapter (Sections X-XII, with substantial treatment of the open-military phase, the cross-cultural Theomachy convergence, and the political settlement); *timeline.epub* Age of Taurus chapter (the pardon)"],
+    ["type", "Theme of myth and literature"],
+    ["name", "Greek *theomachia*, “battle of the gods”"],
+    ["first_scene_so_called", "*Iliad* 20–21"],
+    ["main_patterns", "Succession myth; combat myth (*Chaoskampf*)"],
+    ["best_known_examples", "Zeus and the Titans; Marduk and Tiamat; Baal and Yam; Michael and the dragon"],
+    ["biblical_passages", "Psalms 74 and 89; Job 26; Isaiah 27 and 51; Revelation 12"],
+    ["modern_study", "Hermann Gunkel (1895) onward"],
 ]
 +++
 
-{% <claim type="framework" id="woh-claim-0008"> %}The **Theomachy** is the multi-age narrative event of the political-military conflict between the Elohim home-world Council and the exiled-creator-and-human alliance on Earth.{% </claim> %} The conflict begins with **Lucifer's disclosure of forbidden knowledge to Adam and Eve** in Eden during the late Age of Cancer (c. 9,300-9,200 BCE on the corpus's compressed timeline), develops through the antediluvian period and the events leading to the Great Flood, reaches **open military expression** in the late Age of Gemini (c. 6,690 BCE forward) with substantial military engagement across multiple theaters, and resolves through the **negotiated settlement and pardon of the original exiles** in the early Age of Taurus. The conflict's principal participants are: on the Council side, Yahweh (Council president, moderate), Satan (home-world abolitionist faction leader), and various Council military forces from the home world; on the Serpentine side, Lucifer (the exiled-creator faction leader), the original exiled Eloha scientists, various subsequent adherents from the home-world dissenting tradition, and the human alliance partners with full participation in the post-flood phases.
+**Theomachy** (Greek *theomachia*, “battle of the gods”) is fighting among gods, or between gods and human beings, as a theme of myth and literature.
+In antiquity the word was the heading of the scene in the *Iliad* in which the Olympian gods join the Trojan War on opposite sides.
+Scholars use it more widely, for the wars of Zeus against the Titans and the monster Typhoeus, for the victory of the Babylonian god Marduk over Tiamat, and for similar stories.
 
-The Wheel of Heaven framework's distinctive analytical contribution is registering this single historical event as the **underlying referent for the cross-cultural mythological pattern** that mainstream scholarship calls **Theomachy** — the battle of the gods. The pattern is preserved in virtually every major mythological tradition worldwide: the Greek Titanomachy and Gigantomachy, the Norse Aesir-Vanir war, the Hindu deva-asura conflicts, the Egyptian Horus-Set conflict, the Mesopotamian Marduk-Tiamat narrative, the Mesoamerican Quetzalcoatl-Tezcatlipoca opposition, the Slavic Perun-Veles conflict, and various other cultural-traditional articulations across virtually every continent and major cultural region. The framework's specific reading: the cross-cultural distribution of the Theomachy motif is not the result of cultural diffusion across continents that were, for most of human history, isolated from one another by the post-flood ocean barriers. It is the result of common memory — preserved by each lineage, in its own terms, from a period before those lineages were geographically separated, when the conflict was a contemporary reality that all of humanity could observe.
+Two patterns recur in the ancient Near East and Greece.
+In the succession myth, one generation of gods takes the kingship of heaven from another.
+In the combat myth, often called by its German name *Chaoskampf*, a storm god defeats the sea or a great serpent.
+The Hebrew Bible praises its God for breaking the heads of sea monsters, and the New Testament tells of a “war in heaven”.
+Egypt, India, Scandinavia and Mexico have divine conflicts of other kinds.
 
-The conflict's specific narrative arc is registered with substantial source-material articulation. The principal Yahweh passages in *The Book Which Tells the Truth* (1974) establish the broader narrative; the *timeline.epub* Age of Gemini chapter (Sections X-XII) develops the substantial subsequent treatment of the open-military phase, the cross-cultural Theomachy convergence, and the political settlement. The Hebrew Bible preserves the conflict's memory in fragmentary but recognizable form, principally through the *liwyatan*/*nachash*/*tannin* vocabulary of Isaiah 27:1 and various other passages. The Isaiah 27:1 specific verse — *"In that day Yahweh with his sore and great and strong sword shall punish leviathan the piercing serpent, even leviathan that crooked serpent; and he shall slay the dragon that is in the sea"* — is, on the framework's reading, the Israelite prophetic memory of the war, projected forward into eschatological language. The "leviathan" and "dragon" of this passage are not mythological monsters in the abstract; they are the exiled creators themselves, hiding in the oceans, against whom the Council had moved and whom the Council's forces had pursued.
+Historians explain the resemblances by contact between neighboring peoples, by common inheritance, by the experience of storms and seasons, and by the use of such stories to support kings.
+They disagree about how many of the stories belong together, and about whether the Bible knows a battle at the creation of the world.
 
-The reading is substantially source-grounded at the Raëlian-framework-specific level, with the principal narrative arc explicitly articulated in the source material and the substantial subsequent corpus development in *timeline.epub* providing extensive elaboration of the specific phases, the Hebrew vocabulary, and the cross-cultural mythological convergence. The framework's epistemic status is one of **substantial-source-grounding-with-corpus-systematic-extension**: the principal narrative components (the Eden disclosure, the antediluvian period, the flood, the Babel intervention, the open-military phase, the eventual pardon) are articulated in the Raëlian source material; the corpus's specific reading of cross-cultural Theomachy traditions as preserving common memory of this single historical event represents corpus development beyond what the source material directly provides, while remaining substantially anchored in the source-material's articulation of the broader conflict's substantial scope and substantial cultural-historical implications.
+## The word
 
-## Etymology and naming
+The Greek noun joins *theos*, “god”, and *machē*, “battle”.
+The standard Greek dictionary gives “battle of the gods” as the first sense, citing the heading of *Iliad* 20 and a passage of Plato, and “fighting against God” as the second.{{ <cite id="1" text="[1]" title="LSJ, entry theomachia" /> }}
 
-The conflict has substantial designations across multiple cultural-linguistic contexts.
+The second sense is found in Greek drama and in the New Testament.
+In the *Bacchae* of Euripides the god Dionysus says that King Pentheus has begun “A war with God”.{{ <cite id="2" text="[2]" title="Euripides, Bacchae 45, trans. Murray" /> }}
+In the Acts of the Apostles the teacher Gamaliel warns the council in Jerusalem not to be found “fighting against God” ({% <libref book="acts" chapter={5} verse={39}> %}Acts 5:39{% </libref> %}).
+The classicist Pramit Chaudhuri, who studied the theme in Roman poetry, counts as theomachy the acts of all who fight, scorn or deny the gods, from Diomedes and Achilles in the *Iliad* onward.{{ <cite id="3" text="[3]" title="Chaudhuri 2014, in Lovatt's review" /> }}
+Studies of Greek and Near Eastern myth use the word for wars among the gods themselves.{{ <cite id="the-east-face-of-helicon-west-asiatic-elements-in-greek-poetry-and-myth" text="[4]" title="West 1997, p. 296" /> }}
 
-### "Theomachy" as principal scholarly designation
+Several related terms are distinguished:
 
-The English term **Theomachy** derives from the Greek θεομαχία (*theomakhia*), formed from θεός (*theos*, "god") and μάχη (*makhē*, "battle, war, combat"). The literal meaning is "war of the gods" or "battle among the gods." The term has been the principal scholarly designation in classical studies and comparative mythology for the broader cross-cultural pattern of cosmic divine warfare across multiple traditions.
+| Term | Meaning |
+|---|---|
+| Titanomachy | the war of Zeus and his allies with the Titans |
+| Gigantomachy | the war of the gods with the Giants |
+| Succession myth | kingship in heaven passes by force from one generation to the next |
+| Combat myth, *Chaoskampf* | a god defeats the sea or a serpent of the sea |
+| War in heaven | the battle of Michael and the dragon in Revelation 12, and its later retellings |
 
-The framework's use of **Theomachy** as principal designation registers the corpus's specific reading: the cross-cultural mythological pattern that scholarly tradition calls Theomachy is, on the framework's reading, the cultural memory of a specific historical event rather than purely abstract mythological-archetypal pattern. The naming therefore registers both the alignment with mainstream scholarly designation and the corpus's distinctive interpretive position.
+## Greek epic
 
-### "Serpentine Rebellion" as corpus-internal alternative
+### The battle of the gods in the *Iliad*
 
-The corpus has previously used **Serpentine Rebellion** as alternative designation for the broader narrative event. The "Serpentine" component derives from the Hebrew *nachash* (serpent) vocabulary that the Hebrew Bible uses for the Lucifer faction across multiple passages (Genesis 3, Isaiah 27:1, various others). The "Rebellion" component registers the political-rebellion character of the Lucifer faction's actions against the Council's prohibitions.
+In Book 20 Zeus gives the gods leave to help whichever side they like.
+Hera, Athena, Poseidon, Hermes and Hephaestus go to the Greek ships.
+Ares, Apollo, Artemis, Leto, Aphrodite and the river god Xanthus go to the Trojans.
 
-The Serpentine Rebellion designation has substantial corpus-internal usage but operates within distinct scope from the broader Theomachy designation: the Serpentine Rebellion framing focuses on the Lucifer faction's specific defiance of the Council's authority; the Theomachy framing registers the broader cross-cultural pattern preserved in mythological tradition. The two designations refer to the same historical event from different operational perspectives.
+> “So urged the blessed gods both hosts to battle, then themselves burst into fierce war.”
 
-### Other designations
+Zeus thunders above and Poseidon shakes the earth below.
+Hades leaps from his throne, afraid that the ground will split and lay his realm open.
+The gods line up in pairs: Apollo faces Poseidon, Athena faces Ares, Artemis faces Hera, Hermes faces Leto, and the river faces Hephaestus.{{ <cite id="5" text="[5]" title="Iliad 20.1–74" /> }}
 
-Several additional designations operate within the broader framework:
+The fighting comes in Book 21 and is lighter in tone.
+Hephaestus boils the river until Hera stops him, since it is wrong “for mortals’ sake to do violence to an immortal god”.
+Athena fells Ares with a stone, and Hera beats Artemis about the ears.
+Apollo refuses to fight Poseidon “for the sake of pitiful mortals”, and Zeus laughs as he looks on.
+No god is killed, and they return to Olympus “some angry and some greatly triumphing”.{{ <cite id="5" text="[5]" title="Iliad 21.328–520" /> }}
 
-- **"The War in Heaven"** — the Christian-traditional designation, particularly in connection with the Revelation 12:7 passage and the broader Christian apocalyptic-eschatological framework
-- **"The Battle of the Gods"** — the literal English translation of the Greek Theomachy
-- **"The First War"** — registering the conflict's specific historical position as the first major military engagement involving extra-terrestrial-civilization-level technology on Earth
-- **"The Cosmic Conflict"** — registering the conflict's specific cosmic-civilizational scope
-- **"The War of the Serpent"** — alternative designation registering the Lucifer-faction's specific identification through the serpentine vocabulary
-- **"The Lucifer-Council Conflict"** — the operational-political designation registering the principal participating factions
+### Titans, Typhoeus and Giants
 
-### Cross-cultural designations
+Hesiod's *Theogony*, composed around 700 BCE, tells of two divine wars.
+In the first, the Titanomachy, Zeus and his brothers and sisters fight from Mount Olympus against the older gods, the Titans, on Mount Othrys.
+The two sides are close kin.
+Zeus is the son of the Titan Kronos, who had swallowed his children at birth to keep his throne.
+The war lasts “ten full years and more”, and its issue “hung evenly balanced” ({% <libref book="theogony-woh" chapter={1} verse={636}> %}*Theogony* 636–638{% </libref> %}).
 
-The conflict has substantial cross-cultural designations across multiple traditions:
+On the advice of Gaia, the Earth, Zeus releases three giants with a hundred arms each, who had been bound underground, and attacks with his thunderbolts:
 
-- **Greek**: Titanomachy (Τιτανομαχία, "war of the Titans"); Gigantomachy (Γιγαντομαχία, "war of the Giants")
-- **Norse**: the Aesir-Vanir war (no single specific designation; the conflict is recorded as a continuous narrative across multiple sources)
-- **Sanskrit**: *deva-asura yuddha* (देव-असुर युद्ध, "war between the devas and asuras"); various specific battle names
-- **Akkadian**: the Marduk-Tiamat conflict; *Enuma Elish* (the principal textual articulation)
-- **Egyptian**: the Horus-Set conflict; the Osirian cycle
-- **Náhuatl**: the Quetzalcoatl-Tezcatlipoca opposition
-- **Slavic**: the Perun-Veles conflict
-- **Chinese**: various specific cosmic-battle narratives in the *Shan Hai Jing* and broader Daoist tradition
-- **Hebrew**: the Isaiah 27:1 *liwyatan*/*nachash*/*tannin* passage; the broader Hebrew Bible draconic-vocabulary passages
+> “All the earth boiled, and the streams of Okeanos, and the barren sea; and the hot blast enveloped the earth-born Titans” ({% <libref book="theogony-woh" chapter={1} verse={695}> %}695–697{% </libref> %}).
 
-The cross-cultural distribution of cognate narratives — registering the same broader pattern in distinctively different cultural-religious framings — is one of the framework's principal comparative-observational findings.
+The Titans are bound in Tartaros, as far below the earth as heaven is above it, behind doors of bronze ({% <libref book="theogony-woh" chapter={1} verse={717}> %}717–733{% </libref> %}).
+Gaia then bears a last opponent, Typhoeus, who has a hundred serpent heads.
+He would have “ruled over mortals and immortals” had Zeus not seen the danger ({% <libref book="theogony-woh" chapter={1} verse={836}> %}836–838{% </libref> %}).
+Zeus burns the heads and throws him into Tartaros as well, and the storm winds that sink ships come from him.
+When the fighting is over the gods ask Zeus to be their king, and he divides the honors among them ({% <libref book="theogony-woh" chapter={1} verse={881}> %}881–885{% </libref> %}).{{ <cite id="theogony-and-works-and-days" text="[6]" title="Theogony 459–506, 617–885" /> }}
 
-### Corpus-internal usage
+The Gigantomachy is told in the *Library* that goes under the name of Apollodorus, a handbook of myths generally dated to the second century CE.
+The Giants are sons of Earth, and an oracle says that the gods cannot kill them without the help of a mortal.
+Athena fetches Heracles, who finishes them with his arrows.
+In the same book Typhon, as Typhoeus is called there, cuts out the sinews of Zeus on Mount Casius, on the Syrian coast, before he is beaten.{{ <cite id="7" text="[7]" title="Apollodorus, Library 1.6.1–3" /> }}
 
-The Wheel of Heaven corpus uses **Theomachy** as the principal designation for the broader narrative event, with **Serpentine Rebellion** preserved as alternative designation in contexts where the Lucifer-faction-specific framing is operationally clearer. The corpus's specific use registers the substantial structural correspondence between the corpus's framework reading and the mainstream scholarly Theomachy designation while preserving operational distinctness in specific contexts.
+## The ancient Near East
 
-## Conventional understanding
+### Kingship in heaven
 
-The Theomachy as a cross-cultural mythological pattern has substantial mainstream scholarly engagement across multiple disciplines.
+The closest relative of Hesiod's succession story opens the {% <wiki slug="kumarbi-cycle"> %}Kumarbi Cycle{% </wiki> %}, a group of Hurrian songs preserved in Hittite on tablets of the fourteenth and thirteenth centuries BCE.
+“For nine counted years Alalu was king in heaven”, it says; in the ninth year his cupbearer Anu gave him battle and drove him down to the dark earth ({% <libref book="song-of-emergence-woh" chapter={1} verse={12}> %}*Song of Emergence* I 12–15{% </libref> %}).
+Nine years later Anu in turn is overthrown by Kumarbi and flees toward the sky ({% <libref book="song-of-emergence-woh" chapter={1} verse={18}> %}I 18–22{% </libref> %}); Kumarbi's own successor is the Storm-god.
 
-### Classical studies and Greek Theomachy
+In another song of the group, the *Song of Ullikummi*, Kumarbi raises a rival against the Storm-god.
+He fathers a child of stone and names it with a wish: “And let him go up to heaven, to [kingship]!” ({% <libref book="song-of-ullikummi-woh" chapter={1}> %}*Song of Ullikummi* I iii 19{% </libref> %}).
+Ullikummi grows out of the sea until he covers the houses of the gods, and they cannot stop him.
+The wise god Ea sends for the old saws “with which heaven and earth they cut apart”, so that the giant can be sawn off at the feet ({% <libref book="song-of-ullikummi-woh" chapter={3}> %}III iii 35–54{% </libref> %}).
+The Storm-god attacks again, and the tablet breaks off during the fight.
+In a different Hittite myth a serpent (*illuyanka*) defeats the Storm-god, who kills it only after a human being has tied it up ({% <libref book="illuyanka-woh" chapter={1}> %}*Illuyanka* I 9–11 and the end of the first version{% </libref> %}).
 
-The principal mainstream scholarly engagement with Theomachy as a Greek-cultural-religious phenomenon has produced substantial documentation across the past century-plus.
+Hittite rituals also know a group of “Former Gods”, often twelve in number, whom the Storm-god drove down into the underworld.
+They match the twelve Titans, whom Hesiod too calls “the former gods”, as the British classicist M. L. West shows in *The East Face of Helicon*, a large study of Near Eastern parallels to Greek poetry.{{ <cite id="the-east-face-of-helicon-west-asiatic-elements-in-greek-poetry-and-myth" text="[4]" title="West 1997, pp. 276–279, 298" /> }}
+Ullikummi has often been seen as the main parallel to Typhoeus.
+West considers Mesopotamian and Canaanite stories at least as important for the comparison.{{ <cite id="the-east-face-of-helicon-west-asiatic-elements-in-greek-poetry-and-myth" text="[4]" title="West 1997, pp. 103–104, 300–301" /> }}
 
-**Hesiod's Theogony**. Hesiod's *Theogony* (composed approximately 700 BCE) is the principal Greek textual articulation of the Theomachy narrative. The text describes the Titanomachy — the war between the older generation of Titan gods led by Cronus and the younger Olympian generation led by Zeus — as a foundational cosmogonic event preceding the establishment of the Olympian cosmic order.
+### Marduk and Tiamat
 
-**Apollodorus's Bibliotheca**. The pseudo-Apollodoran *Bibliotheca* (1st-2nd century CE) preserves substantial mythological narrative including the Gigantomachy (the war between the Olympians and the Giants) and various other Theomachy-related material.
+The Babylonian poem {% <wiki slug="enuma-elish"> %}*Enūma eliš*{% </wiki> %}, usually dated to the late second millennium BCE, contains two conflicts.
+In the first, the god Ea puts Apsu, the father of the gods, to sleep with a spell and kills him ({% <libref book="enuma-elish-woh" chapter={1} verse={60}> %}I 60–69{% </libref> %}).
+In the second, Apsu's consort Tiamat, the sea, raises an army of monsters, and some of the gods march with her.
+The others promise the kingship to young Marduk if he will fight her.
 
-**Walter Burkert's foundational scholarship**. **Walter Burkert** (1931-2015) produced the principal twentieth-century scholarly synthesis of Greek religious and mythological content. Burkert's *Greek Religion* (1985) and *Structure and History in Greek Mythology and Ritual* (1979) provided substantial foundational treatment of the Theomachy pattern within the broader Greek religious tradition.
+> “Tiamat and Marduk, the sage of the gods, drew close together; they advanced to single combat, closing in for battle” ({% <libref book="enuma-elish-woh" chapter={4} verse={93}> %}IV 93–94{% </libref> %}).
 
-**Joseph Fontenrose's *Python***. **Joseph Fontenrose**'s *Python: A Study of Delphic Myth and its Origins* (University of California Press, 1959) provided substantial comparative-mythological treatment of the dragon-slaying narrative pattern across multiple cultural traditions, with the Greek Apollo-Python conflict providing the principal anchor for substantial cross-cultural comparative work.
+Marduk catches her in a net, fills her with storm winds and shoots an arrow into her heart.
+The gods who helped her are netted too, disarmed and imprisoned ({% <libref book="enuma-elish-woh" chapter={4} verse={107}> %}IV 107–114{% </libref> %}).
+Then he makes the world from her body: “He split her into two, like a fish for drying; half of her he set up and roofed the sky with it” ({% <libref book="enuma-elish-woh" chapter={4} verse={137}> %}IV 137–138{% </libref> %}).
+Qingu, who led the revolt, is executed, and humankind is made from his blood ({% <libref book="enuma-elish-woh" chapter={6} verse={29}> %}VI 29–33{% </libref> %}).
+A single war thus accounts for Marduk's rule, the shape of the world and the origin of human beings.{{ <cite id="enuma-elish" text="[8]" title="Enūma eliš I, IV and VI" /> }}
 
-**G. S. Kirk's myth scholarship**. **G. S. Kirk**'s *Myth: Its Meaning and Functions in Ancient and Other Cultures* (Cambridge University Press, 1970) and *The Nature of Greek Myths* (Penguin, 1974) provided substantial methodological foundation for comparative-mythological analysis, with substantial implications for the broader Theomachy comparative work.
+The fight has an older model in the Akkadian epic of Anzu, a monstrous bird who steals the Tablet of Destinies and with it the royal power.
+The god Ninurta marshals the winds against him and kills him with an arrow, and West finds these motifs echoed in Marduk's combat.{{ <cite id="the-east-face-of-helicon-west-asiatic-elements-in-greek-poetry-and-myth" text="[4]" title="West 1997, pp. 301–302" /> }}
 
-### The chaoskampf scholarship
+### The storm god and the sea
 
-Mainstream biblical scholarship has produced substantial work on the broader **chaoskampf** (German: "chaos-conflict") motif as it appears across Near Eastern traditions.
+An early mention of the combat with the sea comes from Mari, a city on the Euphrates.
+In a letter of the eighteenth century BCE an envoy reports to King Zimri-Lim what a prophet of Adad, the storm god of Aleppo, had said.
+The god had restored the king to his father's throne and handed him “the weapon[s] with which I fought with Sea”.{{ <cite id="9" text="[9]" title="Nissinen 2003, no. 2, pp. 21–22" /> }}
 
-**Hermann Gunkel's foundational work**. **Hermann Gunkel** (1862-1932) introduced the chaoskampf framework in his *Schöpfung und Chaos in Urzeit und Endzeit* (1895), establishing the comparative scholarly engagement with cosmogonic-conflict narratives across Mesopotamian and Hebrew traditions. Gunkel's foundational thesis: the Hebrew Bible's various draconic-conflict passages (Genesis 1:21, Isaiah 27:1, Psalm 74:13, Job 41, and various others) reflect substantial chaoskampf-mythological background drawn from broader Near Eastern cultural-religious context.
+Ugarit, a city on the Syrian coast destroyed early in the twelfth century BCE, has left the fullest version.
+There the storm god Baal fights Yam, whose name means “Sea”, for the kingship.
+A craftsman god makes him two clubs, the second club strikes Yam down, and the text declares: “Baal shall be king!”{{ <cite id="god-s-conflict-with-the-dragon-and-the-sea-echoes-of-a-canaanite-myth-in-the-old" text="[10]" title="Day 1985, pp. 8–9" /> }}
+The surviving tablets do not connect this victory with the creation of the world.
+Other lines from Ugarit name a seven-headed serpent who is the forerunner of the biblical {% <wiki slug="leviathan"> %}Leviathan{% </wiki> %}.
+Such serpents are treated in the entry on {% <wiki slug="dragons"> %}dragons{% </wiki> %}.
 
-**John Day's *God's Conflict with the Dragon and the Sea***. **John Day**'s *God's Conflict with the Dragon and the Sea: Echoes of a Canaanite Myth in the Old Testament* (Cambridge University Press, 1985) provided substantial subsequent scholarly engagement with the chaoskampf material in the Hebrew Bible. Day's principal contribution: substantial documentation of the Hebrew Bible's draconic-conflict passages and their relationship to broader Canaanite-Ugaritic textual antecedents.
+## The Hebrew Bible
 
-**Mary Wakeman's *God's Battle with the Monster***. **Mary Wakeman**'s *God's Battle with the Monster: A Study in Biblical Imagery* (Brill, 1973) provided substantial earlier scholarly engagement with the broader chaoskampf-monster motif in Hebrew Bible context.
+### The sea and the dragon
 
-**Mark S. Smith's broader Israelite religion scholarship**. **Mark S. Smith**'s *The Origins of Biblical Monotheism: Israel's Polytheistic Background and the Ugaritic Texts* (Oxford University Press, 2001) and various other works have produced substantial scholarly engagement with the broader Israelite-religion development, with substantial implications for the Hebrew-Bible Theomachy material.
+Several poems praise the God of Israel for a victory over the sea and its monsters.
+Psalm 74 is the most explicit:
 
-### Indo-European comparative mythology
+> “Thou didst divide the sea by thy strength: Thou brakest the heads of the sea-monsters in the waters. Thou brakest the heads of leviathan in pieces” ({% <libref book="psalms" chapter={74} verse={13}> %}Psalm 74:13–14{% </libref> %}).
 
-Mainstream comparative mythology has produced substantial work on Indo-European Theomachy patterns.
+Psalm 89 and Job 26 say the same of a monster named Rahab ({% <libref book="psalms" chapter={89} verse={10}> %}Psalm 89:10{% </libref> %}; {% <libref book="job" chapter={26} verse={12}> %}Job 26:12–13{% </libref> %}).
+Isaiah 51 joins the blow against Rahab to the drying up of the sea at the exodus from Egypt ({% <libref book="isaiah" chapter={51} verse={9}> %}51:9–10{% </libref> %}).
+Isaiah 27 moves the battle into the future: God “will slay the dragon that is in the sea” ({% <libref book="isaiah-woh" chapter={27} verse={1}> %}27:1{% </libref> %}).
 
-**Bruce Lincoln's foundational work**. **Bruce Lincoln** (born 1948) has produced substantial scholarship on Indo-European mythology and ritual, with substantial implications for the broader Theomachy framework. Lincoln's *Priests, Warriors, and Cattle* (University of California Press, 1981) and various subsequent works have documented substantial structural patterns across Indo-European cultural traditions.
+The biblical scholar John Day, author of the standard study of these passages, traces their wording to Canaan.
+Isaiah 27:1 repeats epithets of the serpent that stand in the Ugaritic texts almost a millennium earlier.
+Day also notes that Psalms 29, 74 and 93 link the victory with God's kingship, as the stories of Baal and Marduk do.{{ <cite id="god-s-conflict-with-the-dragon-and-the-sea-echoes-of-a-canaanite-myth-in-the-old" text="[10]" title="Day 1985, pp. 4–7, 19, 142" /> }}
 
-**Calvert Watkins on the dragon-slaying motif**. **Calvert Watkins**'s *How to Kill a Dragon: Aspects of Indo-European Poetics* (Oxford University Press, 1995) provided substantial linguistic-philological documentation of the dragon-slaying poetic formula across Indo-European traditions. Watkins's specific finding: the Indo-European poetic tradition preserves a specific verbal formula (*HERO SLEW SERPENT*) that recurs across substantial linguistic-cultural diversity, with substantial implications for the broader Theomachy convergence.
+### Judgment among heavenly beings
 
-**Georges Dumézil's tripartite hypothesis**. **Georges Dumézil** (1898-1986) produced substantial scholarship on Indo-European tripartite social-mythological structure, with substantial implications for the broader comparative-mythological framework within which Theomachy analysis operates.
+Other passages speak of conflict or judgment in heaven, all of them briefly.
+In Psalm 82 God stands in the divine assembly, accuses the “gods” of judging unjustly and sentences them: “Nevertheless ye shall die like men, And fall like one of the princes” ({% <libref book="psalms" chapter={82} verse={7}> %}82:7{% </libref> %}).
+Some interpreters have taken these gods for human judges.
+Michael Heiser, a scholar of the Hebrew Bible, answered that they are divine beings, because Psalm 89 places the same council in the sky.{{ <cite id="11" text="[11]" title="Heiser 2010" /> }}
+Frank Moore Cross of Harvard read the psalm as the moment when Yahweh condemns the older gods to death.{{ <cite id="canaanite-myth-and-hebrew-epic" text="[12]" title="Cross 1973, p. 71" /> }}
 
-### The "forgotten history" alternative-history scholarly engagement
+In Isaiah 14 a king of Babylon is mocked as the “day star, son of the dawn”, who wished to set his throne above the stars and was thrown down to the pit ({% <libref book="isaiah-woh" chapter={14} verse={12}> %}14:12–15{% </libref> %}).
+Isaiah 24 announces punishment for “the host of the height on high” together with the kings of the earth ({% <libref book="isaiah-woh" chapter={24} verse={21}> %}24:21–22{% </libref> %}).
+In the Song of Deborah the stars fight from heaven against the general Sisera ({% <libref book="judges" chapter={5} verse={20}> %}Judges 5:20{% </libref> %}).
+In Daniel the angel Michael helps another heavenly messenger against “the prince of the kingdom of Persia”, so that wars between nations have a counterpart in heaven ({% <libref book="daniel-woh" chapter={10} verse={13}> %}Daniel 10:13{% </libref> %}).
 
-Various alternative-history scholarly traditions have engaged substantially with Theomachy material as evidence of forgotten historical content.
+## War in heaven
 
-**Zecharia Sitchin's broader engagement**. {% <wiki slug="zecharia-sitchin"> %}**Zecharia Sitchin**{% </wiki> %} (1920-2010) produced substantial alternative-history work engaging Mesopotamian and Hebrew material as evidence of extra-terrestrial-civilization presence in human prehistory. Sitchin's specific framework (the "Anunnaki" reading of Mesopotamian texts) is broadly compatible with the corpus's framework at the structural level, while differing in specific details.
+The Revelation of John, a Christian prophecy of the first century CE, turns these images into a battle of angels:
 
-**Erich von Däniken's broader work**. {% <wiki slug="erich-von-daniken"> %}**Erich von Däniken**{% </wiki> %}'s broader alternative-history scholarship (*Chariots of the Gods?*, 1968, and various subsequent works) engaged substantial cross-cultural mythological material as evidence of extra-terrestrial-civilization presence, with substantial popular-cultural reach despite limited mainstream scholarly acceptance.
+> “And there was war in heaven: Michael and his angels [going forth] to war with the dragon; and the dragon warred and his angels; And they prevailed not, neither was their place found any more in heaven” ({% <libref book="revelation" chapter={12} verse={7}> %}Revelation 12:7–8{% </libref> %}).
 
-**The broader alternative-history landscape**. Various other alternative-history scholars (Graham Hancock, Robert Bauval, various others) have engaged substantial cross-cultural mythological material as evidence of forgotten historical content, with various specific framings and varying degrees of mainstream scholarly engagement.
+The dragon has seven heads, like the sea serpent in the texts from Ugarit.{{ <cite id="god-s-conflict-with-the-dragon-and-the-sea-echoes-of-a-canaanite-myth-in-the-old" text="[10]" title="Day 1985, pp. 141–142" /> }}
+The next verse calls it “the old serpent, he that is called the Devil and Satan”, and says that it was cast down to the earth with its angels ({% <libref book="revelation" chapter={12} verse={9}> %}12:9{% </libref> %}).
+Adela Yarbro Collins, a scholar of the New Testament, devoted a study to the combat myth in this book.{{ <cite id="13" text="[13]" title="Yarbro Collins 1976, in Day, p. 141" /> }}
+David Aune, a scholar of early Christianity, describes two changes that the myth went through in Judaism and Christianity.
+The opponent became Satan, to whom suffering and evil could be ascribed, and the decisive battle moved from the beginning of the world to its end.{{ <cite id="14" text="[14]" title="Aune 1992, Eschatology (Early Christian)" /> }}
 
-The corpus's framework operates within this broader alternative-history landscape while drawing principally on the Raëlian source material rather than on these various alternative-history traditions. The framework's specific positions register substantial structural alignment with various alternative-history readings while operating from distinct source-material warrant.
+John Milton's *Paradise Lost* (1667) gave the war its best-known form in English.
+Satan, out of pride, “Raised impious war in Heaven and battle proud” (I 43).
+Book VI describes the fighting: it goes on for two days without a decision, since wounded angels heal, and on the third day the Son of God drives the rebels out.{{ <cite id="paradise-lost" text="[15]" title="Paradise Lost I 34–49; VI" /> }}
 
-## In primary sources
+## Other traditions
 
-The framework's principal primary-source material on the Theomachy is contained in the Yahweh-delivered passages in *The Book Which Tells the Truth* (1974), with substantial subsequent corpus development in *timeline.epub*.
+### Egypt
 
-### The Eden disclosure passage
+In Egypt the gods Horus and Seth contend for the office of the dead king Osiris, father of Horus and brother of Seth.
+A papyrus of the twelfth century BCE tells the story as a comic folktale about a lawsuit, which has been before the gods for eighty years.
+Horus finally wins.
+Seth is given to the sun god as a son, to “speak out in the sky” as the thunder.
+The Egyptologist John A. Wilson connected the theme with the union of the two lands of Egypt, since the feuding gods end as a reconciled pair.{{ <cite id="pritchard-anet" text="[16]" title="Wilson in ANET, pp. 14–17" /> }}
 
-The principal initial source-material passage establishing the broader conflict's specific origin appears in *The Book Which Tells the Truth* (1974), in the Eden chapter. The Yahweh articulation:
+### India and Iran
 
-> *"One of the creators saw the importance and the consequences of these works, and his teaching was bearing fruit. He revealed to those whom he had created, that if they continued listening to him, they would have the power to become a people equal to those that lived on the distant planet, and even surpass them. They would have the power to dominate the creators."*
+In the Vedic literature of India the *devas*, “gods”, are at war with the *asuras*.
+Both descend from the creator Prajāpati and were at first equals.
+The gods often lose at the outset and use a trick to recover “the supremacy”.{{ <cite id="17" text="[17]" title="Macdonell 1897, p. 41" /> }}
+In the oldest hymns, however, *asura* is mostly a title of the gods themselves, and the related Iranian word *ahura* is the name of the highest god.
+The Sanskrit scholar A. A. Macdonell held that the war of two camps grew out of older hymns in which one god fights one demon, as Indra fights Vritra.{{ <cite id="17" text="[17]" title="Macdonell 1897, pp. 156–157" /> }}
 
-> *"So [the creators] decided to keep the man and the woman away from the residence of the creators, and reveal nothing more to them about scientific matters. They also decided to suppress all the writings and objects, which could enable them to find the truth and the secret of their creation. That was the original sin from which mankind suffered for so long, that of having wanted to be the equal of his creators."*
+The *Mahabharata*, an epic that took shape over several centuries around the beginning of the Common Era, gives the two camps a common task.
+Gods and *asuras* churn the ocean together to win *amrita*, the drink of immortality.
+When it comes up the *asuras* cry, “It be ours”.
+Vishnu takes it from them in the shape of a beautiful woman, the gods drink, and “the dreadful battle of the gods and the Asuras” begins on the shore.
+The beaten *asuras* withdraw into the earth and the sea, and the gods keep the drink.{{ <cite id="mahabharata" text="[29]" title="Mahabharata 1.15–17, trans. Ganguli" /> }}
 
-The passage establishes:
+### Scandinavia
 
-**1. The Lucifer faction's specific position**. One of the creator-scientists ("Lucifer," who is identified by name in subsequent source material) recognized the operational significance of the developing human civilization and revealed to Adam and Eve that the broader Council was deliberately suppressing scientific knowledge to maintain political control over the human creation.
+The Old Norse poem *Völuspá* recalls a war, “the first in the world”, between two families of gods, the Aesir and the Vanir.
+Odin throws his spear over the enemy, but the wall of the Aesir is broken and the Vanir tread the field.{{ <cite id="18" text="[18]" title="Völuspá 21–24, trans. Bellows" /> }}
+In the thirteenth-century *Ynglinga saga* both sides grow weary, make peace and exchange hostages.{{ <cite id="19" text="[19]" title="Ynglinga saga, ch. 4" /> }}
+The sources are few, and no interpretation of this war has won general acceptance.{{ <cite id="20" text="[20]" title="Samplonius 2001" /> }}
 
-**2. The political condemnation**. The broader Council recognized the Lucifer faction's disclosure as substantial political defiance and responded with the Eden expulsion (treated more fully in the [Eden](../eden/) and [Adam and Eve](../adam-and-eve/) entries).
+### Mexico
 
-**3. The exile to Earth**. The Lucifer faction's specific punishment was permanent exile to Earth — the same Earth on which the human creation had been conducted. The exile placed the Lucifer faction in continuing operational proximity to the human creation, with substantial implications for the subsequent narrative arc.
+Texts written after the Spanish conquest tell of a rivalry between the gods Tezcatlipoca, “Smoking Mirror”, and Quetzalcoatl, the feathered serpent.
+The *Historia de los mexicanos por sus pinturas*, a Spanish account of the 1530s that seems to rest on native picture books, makes them take turns as the sun.
+Quetzalcoatl ends the first age: he “gave him a blow with a great stick, and threw him over into the water”, where Tezcatlipoca turned into a jaguar.
+Later Tezcatlipoca kicks Quetzalcoatl down in turn.
+They also work together: when a flood has brought down the sky, both turn into trees and help to raise it.{{ <cite id="30" text="[30]" title="History of the Mexicans, chapters 3–5, trans. Phillips" /> }}
+The historian Roberto Moreno de los Arcos, who compared the colonial versions of the myth, found the struggle in this one alone.{{ <cite id="31" text="[31]" title="Moreno de los Arcos 1967, p. 189" /> }}
 
-### The antediluvian period passages
+The *Annals of Cuauhtitlan*, written in Nahuatl around 1570, tell a story of ruin without a battle.
+Quetzalcoatl is here a ruler of the city of Tula.
+Tezcatlipoca unsettles him by showing him his face in a mirror, and in the end he burns himself and becomes the star of dawn.
+The translator, David K. Jordan, notes that this ruler is easily confused with the god of the same name.{{ <cite id="32" text="[32]" title="Annals of Cuauhtitlan, trans. Jordan" /> }}
 
-The principal subsequent source-material passages establishing the antediluvian phase appear in the Flood chapter of *The Book Which Tells the Truth*. Yahweh's specific articulation:
+### China
 
-> *"The creators in exile who were left under military surveillance, urged the human beings to bring them food in order to show their own superiors that the newly created people were good, and that they would never turn against their creators. Thus they managed to obtain permission for the leaders of these first human beings to benefit from the 'tree of life', and this explains how they lived so long: Adam lived for 930 years, Seth for 912 years and Enos for 905 years."*
+The *Huainanzi*, a compendium presented to the Chinese emperor in 139 BCE, tells of a fight that damaged sky and earth:
 
-> *"And it came to pass, when men began to multiply on the face of the earth, and daughters were born unto them, that the sons of Elohim saw the daughters of men that they were fair; and they took them wives of all which they chose. (Genesis 6: 1-2)*
+> “In ancient times Gong Gong and Zhuan Xu fought, each seeking to become the thearch. Enraged, they crashed against Mount Buzhou; Heaven's pillars broke; the cords of Earth snapped.”
 
-> *"The creators living in exile took the most beautiful daughters of humanity and made them their wives."*
+That is why the stars move to the northwest and the waters to the southeast.
+“Thearch” stands for *di*, a title of divine rulers.
+The translators call Zhuan Xu a mythical sage-ruler of the age before the dynasties, so the story stands between a war of gods and a legend of kings.{{ <cite id="33" text="[33]" title="Huainanzi 3.1, trans. Major and others" /> }}
 
-> *"When the sons of Elohim came in unto the daughters of men, and they bare children to them, the same became mighty men which were of old, men of renown. (Genesis 6: 4)*
+### The Slavs
 
-> *"There you have proof that the creators could have intercourse with the daughters of humanity whom they had created in their own image, and in so doing produced exceptional children. These actions seemed very dangerous to people on the distant planet. The scientific progress on Earth was fantastic, and they decided to destroy what had been created."*
+The gods of the pagan Slavs are named in old documents, but the battle between two of them is a modern reconstruction.
+The *Russian Primary Chronicle*, compiled in the early twelfth century, says that the Rus' swore to treaties with Byzantium in 907 and 971 by Perun and by Volos, or Veles, “the god of cattle”.{{ <cite id="34" text="[34]" title="Russian Primary Chronicle, pp. 65, 90" /> }}
+In the 1960s and 1970s the Russian linguists Vyacheslav Ivanov and Vladimir Toporov reconstructed a myth of a storm god and a serpent, chiefly from Slavic and Baltic folklore.{{ <cite id="how-to-kill-a-dragon-aspects-of-indo-european-poetics-the-reconstructed-formula-" text="[35]" title="Watkins 1995, p. 297" /> }}
+Perun and Veles fill the two roles.
+Milorad Ivanković objects that the documents name them together, as guarantors of oaths,{{ <cite id="36" text="[36]" title="Ivanković 2019, pp. 55–57" /> }} and the folklorist Alexander Panchenko calls the theory historically problematic.{{ <cite id="37" text="[37]" title="Panchenko 2025, abstract" /> }}
 
-The passage establishes the antediluvian phase's specific developments:
+## Comparison
 
-**1. The continued exile under military surveillance**. The Lucifer faction's exile was conducted under direct Council military surveillance during the antediluvian period.
+The table sums up the stories cited above.
 
-**2. The longevity-grant negotiation**. The Lucifer faction successfully negotiated permission for the human creation to access the longevity technology ("tree of life"), producing the substantial pre-flood lifespans (Adam 930 years, Seth 912 years, Enos 905 years, and so on through the broader pre-flood patriarchal line).
+| Story | Sides | At stake | Outcome |
+|---|---|---|---|
+| *Iliad* 20–21 | gods for the Greeks, gods for the Trojans | a human war | the gods go home |
+| *Theogony* | Zeus and his siblings, the Titans | rule and honors | Titans imprisoned below the earth |
+| *Song of Emergence* | Alalu, Anu, Kumarbi in turn | the throne of heaven | the loser flees to the earth or the sky |
+| *Song of Ullikummi* | the Storm-god, a son of Kumarbi | kingship | the end is lost |
+| Epic of Anzu | Ninurta, a monstrous bird | the Tablet of Destinies | Anzu is killed |
+| *Enūma eliš* | Marduk, Tiamat and her allies | kingship and survival of the gods | Tiamat becomes sky and earth |
+| Baal and Yam | storm and sea | kingship | Baal is king |
+| Horus and Seth | nephew and uncle | the office of Osiris | a verdict and a settlement |
+| *Devas* and *asuras* | two lines of one father | supremacy | the gods prevail |
+| Churning of the ocean | gods and *asuras* | the drink of immortality | the gods keep it |
+| Aesir and Vanir | two families of gods | disputed | peace and hostages |
+| Quetzalcoatl and Tezcatlipoca | two gods in turn | to be the sun | each brings the other down |
+| Gong Gong and Zhuan Xu | two figures of legend | to become ruler | sky and earth are tilted |
+| Revelation 12 | Michael, the dragon | a place in heaven | the dragon is cast down |
 
-**3. The hybrid offspring development**. The Lucifer faction produced hybrid offspring with human women — the Nephilim of Genesis 6:4, "the men of renown." The hybrid lineage's development was one of the principal triggers for the Council's subsequent destruction decision.
+The opponents are often relatives, and the stake is often kingship.
+The differences are as marked.
+Tiamat is killed, the Titans are locked away, Seth and the Vanir are given a place, and the gods of the *Iliad* lose nothing.
+In *Enūma eliš* the body of the defeated becomes the world, and in the *Huainanzi* the fight itself tilts the sky.
 
-**4. The Council's destruction decision**. The home-world Council, observing the substantial scientific progress on Earth and the hybrid lineage's development, decided to destroy the entire human creation. The passage registers the specific concern: "These actions seemed very dangerous to people on the distant planet."
+## Interpretation
 
-### The flood and Noah's preservation passages
+### Ancient critics
 
-The principal subsequent source-material passages establishing the flood and the Noah's-preservation phase appear in the same Flood chapter. Yahweh's specific articulation:
+Greek thinkers were already uneasy with the theme.
+Xenophanes, a poet and philosopher of the sixth century BCE, asked singers at a feast to leave out Titans and Giants, “those fictions of the men of old”.{{ <cite id="21" text="[21]" title="Xenophanes, fragment 1, trans. Burnet" /> }}
+Plato wanted Homer's battles of the gods kept out of his ideal city, “wrought in allegory or without allegory”, because the young cannot tell the difference.{{ <cite id="22" text="[22]" title="Plato, Republic 378d, trans. Shorey" /> }}
+The defense by allegory is traced to Theagenes of Rhegium, a contemporary of Xenophanes.
+A note by the philosopher Porphyry, which names Theagenes as the originator of this method, takes the paired gods of *Iliad* 20 as opposed elements: Apollo and Hephaestus are fire, Poseidon and the river are water.
+The classicist Matthieu Real cautions that the word “defense” belongs to the note, and does not show that Theagenes himself meant to defend Homer.{{ <cite id="23" text="[23]" title="Real 2023, pp. 190–197" /> }}
 
-> *"The government then decided from their distant planet to destroy all life on Earth by sending nuclear missiles. But one of the creators, who was very fond of Noah, his synthetic creation, told him to build a spaceship which would orbit Earth during the cataclysm with a male and a female of each species he wished to preserve, contained in suspended animation. The spaceship was kept in orbit during the time the Earth was uninhabitable, and life on Earth was given a fresh start when the danger had passed. The creators understood that humanity could be peaceful, and the rainbow was created as a symbol of the new agreement between humanity and the creators."*
+### Nature
 
-The passage establishes:
+Many of the stories have weather in them.
+Hesiod derives the destructive sea winds from Typhoeus, and Baal's fight with Yam has often been taken to reflect the winter storms on the coast of Ugarit.
+Day considers this possible; other scholars see the meaning as cosmic.{{ <cite id="god-s-conflict-with-the-dragon-and-the-sea-echoes-of-a-canaanite-myth-in-the-old" text="[10]" title="Day 1985, pp. 9–10" /> }}
 
-**1. The nuclear destruction mechanism**. The flood event was caused by Council nuclear weapons rather than natural meteorological phenomena. The detailed treatment of the flood mechanism lives in the [Great Flood](../great-flood/) entry.
+### Kingship
 
-**2. The Noah's-preservation operation**. The Lucifer faction's faction-internal "creator who was very fond of Noah" assisted Noah's preservation through the spacecraft-orbit operation. The detailed treatment lives in the [Great Flood](../great-flood/) entry.
+The Mari letter shows a god's victory being used for a human king.
+In Babylon Marduk's victory was celebrated at the New Year festival.
+The Norwegian scholar Sigmund Mowinckel argued, following Paul Volz, that Israel had an autumn festival at which Yahweh was enthroned in the same way.{{ <cite id="god-s-conflict-with-the-dragon-and-the-sea-echoes-of-a-canaanite-myth-in-the-old" text="[10]" title="Day 1985, p. 19" /> }}
+Debra Scoggins Ballentine's study of the conflict myth stresses such uses.
+Writers brought in the motif to support particular gods and kings and to present their enemies as bound to lose.{{ <cite id="24" text="[24]" title="Ballentine 2015, in Tsumura 2020, p. 967" /> }}
 
-**3. The covenant establishment**. The post-flood covenant was established between the Lucifer faction (the "creators" in this passage) and the surviving humans, formalized through the rainbow as the principal symbol of the new agreement. The detailed treatment lives in the [The Alliance](../the-alliance/) entry.
+### The *Chaoskampf* debate
 
-### The Babel intervention passage
+The German scholar Hermann Gunkel opened the modern discussion in 1895 with *Schöpfung und Chaos*, “Creation and Chaos”.
+He compared the first chapter of Genesis with Revelation 12 and derived both from the Babylonian myth of Marduk and Tiamat.{{ <cite id="sch-pfung-und-chaos-in-urzeit-und-endzeit-the-1895-book-that-first-read-the-old-" text="[25]" title="Gunkel 1895" /> }}
+After the discovery of the Ugaritic tablets, Day and others replaced the Babylonian source with a Canaanite one.
+Day still held that some psalms connect the battle with creation.
 
-The principal subsequent source-material passage establishing the Tower of Babel intervention appears in the broader narrative. Yahweh's articulation:
+David Toshio Tsumura, a specialist in Semitic languages, rejects the connection.
+In Tsumura's view conflict and creation occur together only in *Enūma eliš*.
+The verb in Psalm 74:13 means “break” and not “divide”, and the Hebrew word for the deep, *tehom*, does not come from the name Tiamat.
+Tsumura also finds the word “chaos” unsuitable for the biblical texts.{{ <cite id="26" text="[26]" title="Tsumura 2020, pp. 963–968" /> }}
+Rebecca Watson, in *Chaos Uncreated* (2005), holds that the Bible's earliest sea passages contain no combat, and that the slaying of a dragon was first ascribed to Yahweh around the time of the Babylonian exile.{{ <cite id="27" text="[27]" title="Watson 2005" /> }}
+Bernard Batto has defended Gunkel's position against Watson, under the name “combat myth”.{{ <cite id="26" text="[26]" title="Tsumura 2020, p. 966" /> }}
 
-> *"And they said, 'Come, let us build us a city and a tower, whose top may reach unto heaven; and let us make us a name, lest we be scattered abroad upon the face of the whole earth.' (Genesis 11:4)*
+### Contact, inheritance and memory
 
-> *"This is when the Israelites, who were the most learned of the men, sought to use their scientific knowledge to find their creators by setting out into space and building a tower or rather a rocket capable of putting them into orbit. The other people on the distant planet, who were observing them, then put a stop to this venture, fearing that men might bring back from their distant planet means with which they would defend themselves and even attack."*
+West traced a probable path of the succession myth “from Hurrian country to Hesiod”, through northern Syria or Cilicia and then Cyprus, Crete and Delphi.
+West regarded the Typhoeus episode as a separate story from the same area.{{ <cite id="the-east-face-of-helicon-west-asiatic-elements-in-greek-poetry-and-myth" text="[4]" title="West 1997, pp. 300–302, 626–627" /> }}
 
-The passage establishes the Babel intervention's specific operational character:
+In *Python* (1959) the American classicist Joseph Fontenrose set Apollo's fight with the serpent of Delphi beside dragon combats from many countries and derived a common plot from them.
+Daniel Ogden, a historian of Greek religion, values the collection and finds the plot so loose that it fits almost any fight.{{ <cite id="38" text="[38]" title="Fontenrose 1959, in Ogden 2013" /> }}
+The linguist Calvert Watkins, in *How to Kill a Dragon* (1995), allows that the myth “may be a quasi-universal” and looks for its Indo-European share in the wording, above all in the formula “hero slew the serpent”.{{ <cite id="how-to-kill-a-dragon-aspects-of-indo-european-poetics-the-reconstructed-formula-" text="[35]" title="Watkins 1995, pp. 297–298" /> }}
 
-**1. The post-flood human technological project**. The post-flood human population — specifically the Eden lineage that had become the Israelites — undertook substantial technological development under Lucifer-faction guidance, with the Tower of Babel project being the principal specific articulation.
+For the Norse war an Indo-European origin has been proposed.
+Georges Dumézil, a French historian of religion, compared the Aesir and Vanir with the Romans and Sabines of legend: in both cases rulers and warriors fight a people of wealth and fertility and then unite with it.
+Kees Samplonius, reviewing the sources, sides with critics who find the scheme too abstract.{{ <cite id="20" text="[20]" title="Samplonius 2001, pp. 267–270" /> }}
 
-**2. The Council's intervention rationale**. The home-world Council intervened specifically to prevent the Earth-based human population from achieving interstellar capability that might threaten the home world.
+A third explanation takes the wars as a memory of real events, the replacement of one people's gods by another's.
+The Titans have been seen as the gods of the population before the Greeks,{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[28]" title="Mussies, Titans, in DDD" /> }} the Vanir as gods whose cult came from the coasts of the Baltic and the North Sea,{{ <cite id="18" text="[18]" title="Bellows 1923, note on stanza 21" /> }} and the *asuras* as gods of foreign tribes.
+Macdonell objected that no tradition supports the last of these.{{ <cite id="17" text="[17]" title="Macdonell 1897, p. 156" /> }}
 
-**3. The scattering mechanism**. The Council's intervention took the specific form of language confusion and geographical dispersion, scattering the scientifically-advanced Eden lineage across the broader Earth and effectively eliminating the technological project's institutional infrastructure.
+## In Wheel of Heaven
 
-### The open-military-phase content
+The Raëlian books name no war of the gods.
+They tell of a quarrel among the Elohim about humankind.
+The creators who taught the first humans the truth, the “serpent” of Eden, were exiled to Earth ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={39}> %}*The Book Which Tells the Truth* 2:39{% </libref> %}).
+Later they “hid under the oceans”, and their home government “wanted at that time to destroy the creators of men”; Isaiah 27:1 is quoted in between ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={271}> %}3:271–273{% </libref> %}).
+They were finally forgiven ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={78}> %}2:78{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[39]" title="The Book Which Tells the Truth 2:39, 2:78, 3:271–273, 5:54" /> }}
 
-The principal source-material content establishing the open-military phase is treated more fully in *timeline.epub* Age of Gemini chapter Section X. The principal articulation:
-
-> *"The conflict's specific phases are not described in the source in detail, but the broader shape can be reconstructed. The Council's military forces would have moved against the Serpentine faction's positions, attempting to identify and destroy the hidden installations. The Serpentine faction would have defended itself with whatever military technology it possessed — possibly including the same class of weapons that had been used against the pre-flood civilization, now turned against the Council's own forces. The conflict would have taken place across multiple theaters: orbital combat between the Council's spacecraft and whatever defensive systems the Serpentine faction had deployed in Earth orbit; surface engagements at specific installation sites; possibly engagements at locations elsewhere in the solar system if the Serpentine faction had bases beyond Earth itself. The conflict would have been substantial in scope, in duration, and in destructive intensity. The traces that survive in global mythology — the various battles between gods preserved in Theomachy traditions across cultures — are the cultural memory of these engagements."*
-
-The passage establishes the open-military phase's specific operational character:
-
-**1. The multi-theater scope**. The conflict took place across multiple theaters, with substantial engagement at orbital, surface, and possibly broader solar-system levels.
-
-**2. The substantial scope, duration, and destructive intensity**. The conflict was substantial in scope, duration, and destructive intensity.
-
-**3. The cross-cultural Theomachy preservation**. The traces that survive in global mythology — the various battles between gods preserved in Theomachy traditions across cultures — are the cultural memory of these engagements.
-
-### The pardon and resolution passages
-
-The principal subsequent source-material passages establishing the conflict's resolution appear at the opening of the Sodom and Gomorrah passage (which the Theomachy entry does not treat at length, but which provides the operational framing for the pardon):
-
-> *"The exiled creators were pardoned and allowed to return to their original planet where they pleaded the case of their magnificent creation."*
-
-The passage establishes:
-
-**1. The pardon for the original exiles**. The pardon was granted specifically to the original exiled Eloha scientists who had been condemned at the end of Cancer for the disclosure of forbidden knowledge to Adam and Eve.
-
-**2. The return to the home world**. The pardoned exiles were permitted to return to their original civilization.
-
-**3. The advocacy on humanity's behalf**. The returned exiles pleaded the case of "their magnificent creation" before the home-world Council, swaying broader home-world sentiment toward Earth and its human inhabitants.
-
-The detailed treatment of the pardon's specific scope and limitations lives in *timeline.epub* Age of Taurus chapter; the Theomachy entry's specific contribution is registering the pardon as the operational endpoint of the open-military phase rather than as full reconciliation between the participating factions.
-
-### The Isaiah 27:1 three-term passage
-
-The principal Hebrew Bible passage preserving the conflict's memory is Isaiah 27:1:
-
-> בַּיּוֹם הַהוּא יִפְקֹד יְהוָה בְּחַרְבוֹ הַקָּשָׁה וְהַגְּדוֹלָה וְהַחֲזָקָה עַל לִוְיָתָן נָחָשׁ בָּרִחַ וְעַל לִוְיָתָן נָחָשׁ עֲקַלָּתוֹן וְהָרַג אֶת־הַתַּנִּין אֲשֶׁר בַּיָּם
-> 
-> *Ba-yom ha-hu yifqod Adonai be-charvo ha-qashah ve-ha-gedolah ve-ha-chazaqah al liwyatan nachash bariach, ve-al liwyatan nachash aqalaton, ve-harag et ha-tannin asher ba-yam*
-> 
-> "In that day, Yahweh with his hard and great and strong sword shall punish *liwyatan nachash bariach* — Leviathan the fleeing serpent — and *liwyatan nachash aqalaton* — Leviathan the twisting serpent — and shall slay *ha-tannin asher ba-yam* — the dragon that is in the sea."
-
-The verse applies three Hebrew terms in parallel to a single subject: *liwyatan* (Leviathan), *nachash* (serpent), and *tannin* (dragon, sea-monster). Each term carries cross-referential implications:
-
-- ***liwyatan*** — "the twisting one," from the Hebrew root *lwh* meaning "to twist, to coil"
-- ***nachash*** — the same Hebrew word as the Eden serpent in Genesis 3 (*ha-nachash*); the verse therefore identifies the figure being punished with the Eden serpent
-- ***tannin*** — the same Hebrew word as the Day 5 creation in Genesis 1:21; the verse therefore associates the figure with the Virgo-age dragon-creation
-
-The framework's reading: the three terms together identify the **Lucifer faction** — the same group that disclosed knowledge to Adam and Eve in Eden (the *nachash*), and whose serpentine-twisting character the *liwyatan* designation registers. The canon does not itself connect this faction with the Day 5 dragon-work, which it attributes to "other teams of scientists"; the conjecture that the *tannin* remembers the faction for that work too is flagged as speculative and argued in [*The Dragon Curve*](/articles/the-dragon-curve/). The detailed treatment of the *tannin* component lives in the [Dragons](../dragons/) entry; the detailed treatment of the *nachash* component lives in the [Serpent](../serpent/) entry; the detailed treatment of the broader Lucifer-faction identification lives in the [Lucifer](../lucifer/) entry.
-
-The Isaiah 27:1 passage is, on the framework's reading, the Israelite prophetic memory of the war, projected forward into eschatological language. The "leviathan" and "dragon" of this passage are not mythological monsters in the abstract. They are the exiled creators themselves, hiding in the oceans, against whom the Council had moved and whom the Council's forces had pursued. The promise that "in that day" the slaying will occur is the prophetic memory of the conflict, preserved in the form of an anticipated future judgment but reflecting an event that, on the Raëlian timeline, had already occurred in the distant past. The Hebrew text, read with this framework, contains far more military narrative than the conventional reading recognizes.
-
-### The broader source-material context
-
-The Theomachy operates within the broader Raëlian source-material context, with substantial supporting material across multiple passages:
-
-- The Eden disclosure connects to the broader [Eden](../eden/), [Adam and Eve](../adam-and-eve/), [Lucifer](../lucifer/), and [Serpent](../serpent/) entries
-- The antediluvian period connects to the broader [Antediluvian](../antediluvian/) entry
-- The flood event connects to the broader [Great Flood](../great-flood/) entry
-- The Babel intervention connects to the broader [Babel](../babel/) entry
-- The covenant establishment connects to the broader [The Alliance](../the-alliance/) entry
-- The open-military phase connects to the broader [Lucifer](../lucifer/) and [Council of the Eternals](../council-of-the-eternals/) entries
-- The pardon and resolution connect to the broader political-settlement framework
-
-## The narrative arc
-
-The Theomachy's specific narrative arc unfolds across three principal phases.
-
-### Phase 1: The political prologue (Late Cancer, c. 9,300-9,200 BCE)
-
-The conflict's specific origin lies in the political tensions surrounding the human creation during the Age of Cancer.
-
-**The political settlement after the human creation**. The original political settlement after the Leo-age human creation had been: the human civilization could exist, but the humans were not to be informed about scientific matters or about the truth of their creation. The settlement was a compromise between the Council's faction-political positions — the Satan-led abolitionist faction's preference for human destruction, the Lucifer-led full-disclosure faction's preference for human equality with the creators, and Yahweh's moderate-containment position.
-
-**The Lucifer-faction defection**. One of the creator-scientists ("Lucifer") defected from the political settlement and disclosed the forbidden knowledge to Adam and Eve. The disclosure constituted substantial political defiance of the Council's authority and of the original political settlement.
-
-**The Eden expulsion**. The Council responded with the Eden expulsion — the formal removal of Adam and Eve from the creators' residence ("Eden") and the political condemnation of the Lucifer faction. The detailed treatment of the Eden expulsion lives in the [Eden](../eden/) and [Adam and Eve](../adam-and-eve/) entries.
-
-**The exile to Earth**. The Lucifer faction's specific punishment was permanent exile to Earth — the same Earth on which the human creation had been conducted. The exile placed the faction in continuing operational proximity to the human creation while removing them from home-world political authority.
-
-### Phase 2: The antediluvian development (Cancer-Gemini boundary)
-
-The exiled-creator-and-human alliance's specific development across the antediluvian period produced substantial subsequent escalation.
-
-**The continued exile under military surveillance**. The Lucifer faction's exile was conducted under direct Council military surveillance. The faction maintained operational presence on Earth while the broader Council monitored their activities.
-
-**The longevity-grant negotiation**. The Lucifer faction successfully negotiated permission for the human creation to access the longevity technology, producing the substantial pre-flood patriarchal lifespans documented in Genesis 5.
-
-**The hybrid offspring development**. The Lucifer faction produced hybrid offspring with human women — the Nephilim of Genesis 6:4, "the men of renown." The hybrid lineage's development was one of the principal triggers for the Council's subsequent destruction decision.
-
-**The substantial human civilizational development**. The pre-flood human civilization, under Lucifer-faction guidance, achieved substantial scientific and technological progress. The "fantastic" scientific progress on Earth was one of the principal Council concerns.
-
-**The Council's destruction decision**. The home-world Council, observing the substantial pre-flood developments, decided to destroy the entire human creation through nuclear weapons. Yahweh's specific shift from his original moderate position to support for the destruction reflects the source's articulation of the political situation having become untenable rather than betrayal of original principles.
-
-### Phase 3: The Gemini conflict and resolution (c. 6,690 BCE forward, into Taurus)
-
-The conflict's specific Gemini-age development comprises several interrelated components.
-
-**The flood event and Noah's preservation**. The Council's nuclear destruction of the pre-flood civilization (the "Great Flood" event) was one of the principal Gemini-age developments. The Lucifer faction, in defiance of the Council's destruction order, assisted Noah's preservation through the spacecraft-orbit operation, preserving the human creation despite the Council's intent. The detailed treatment lives in the [Great Flood](../great-flood/) entry.
-
-**The post-flood covenant**. The post-flood covenant between the Lucifer faction (the "exiled creators") and the surviving humans (the "Noahic" line) formalized the alliance that had operated informally since the Eden disclosure. The covenant committed both parties to mutual support against any future Council action that would threaten either of them. The rainbow was the sign of this private alliance. The detailed treatment lives in the [The Alliance](../the-alliance/) entry.
-
-**The Tower of Babel project**. The post-flood human population, under Lucifer-faction guidance, undertook the substantial technological project that the Hebrew Bible records as the Tower of Babel. The project's specific operational character was the construction of an interstellar spacecraft capable of carrying the alliance's human partners to the home world. The Council intervened with language confusion and geographical dispersion, breaking up the project's institutional infrastructure. The detailed treatment lives in the [Babel](../babel/) entry.
-
-**The open-military phase**. The Council's escalation from the Babel intervention to direct military action produced the open-military phase of the conflict. The military action took the specific form of Council military forces moving against the Serpentine faction's positions on Earth, attempting to identify and destroy the hidden installations. The conflict took place across multiple theaters: orbital combat between Council spacecraft and Serpentine defensive systems; surface engagements at installation sites; possibly engagements at locations elsewhere in the solar system. The conflict was substantial in scope, in duration, and in destructive intensity.
-
-**The Serpentine faction's withdrawal**. The Serpentine faction's specific response to the Council's military action was withdrawal into hidden installations — particularly mountain installations and underwater installations in the ocean depths. The Hebrew Bible's specific framing — "the dragon that is in the sea" — preserves the memory of the Serpentine faction's underwater-installation withdrawal.
-
-**The negotiated settlement**. The conflict's resolution, on the source's account, was eventual but not catastrophic for the exiled creators. The conflict ended in a negotiated outcome — a pardon, presumably granted on terms that the exiled creators accepted, and that allowed them to return to their original civilization while the Earth project continued under modified arrangements.
-
-**The pardon's specific scope**. The pardon was for the **original exiles** — the specific Eloha scientists who had been condemned at the end of Cancer for the disclosure of forbidden knowledge to Adam and Eve. It was **not** a general amnesty extended to the broader Lucifer-faction movement that had developed across the intervening millennia. The hybrid Nephilim lineages were not parties to the pardon; they were human, by the political categories the corpus has been developing, even though they carried Eloha genetic material. They remained on Earth. The post-flood human population that had grown from the alliance's continuous teaching and that had built the Tower of Babel was likewise not a party to the pardon.
-
-**The covenant's persistence**. The exiled creators returned to their original civilization to plead their case, but they did not unmake the covenant they had bound themselves to with their human partners. The alliance persisted, even as its formal political situation changed. The covenant operates across all subsequent ages as the principal political-relational framework within which the broader alliance operates.
-
-### The conflict's outcome characterization
-
-The source's specific characterization of the conflict's outcome is operationally important. The exiled creators "did not win in the sense of overthrowing the Council, and they did not lose in the sense of being eliminated. The outcome was, on the available evidence, closer to a stalemate that resolved into a political settlement: the exiled creators were granted clemency in exchange for accepting limits on their continued operations, and the Council in turn accepted both the continuation of the human civilization and the standing of the alliance that had preserved it."
-
-The conflict's specific outcome therefore comprises several interrelated components:
-
-**1. Council acceptance of human civilization continuation**. The Council, despite having attempted to destroy the human creation through the flood event, accepted in the post-conflict settlement the continuation of the human civilization that had survived through the alliance's preservation operation.
-
-**2. Council acceptance of alliance standing**. The Council accepted the formal standing of the alliance between the exiled creators and the human partners, even though the Council had moved militarily against the alliance during the open-military phase.
-
-**3. Serpentine faction acceptance of operational limits**. The Serpentine faction accepted limits on its continued operations, with substantial implications for the post-conflict relationship between the alliance and the broader Council political authority.
-
-**4. The covenant's persistence as private agreement**. The covenant alliance persisted as the private agreement between the Lucifer faction and the human partners, operating within the broader political framework that the post-conflict settlement established.
-
-## Application across the corpus
-
-The Theomachy operates as one of the principal narrative-historical events across multiple corpus framework entries.
-
-### The Eden entry
-
-The Theomachy's specific origin in Lucifer's Eden disclosure is one of the principal operational components of the broader [Eden](../eden/) entry. The detailed treatment of the Eden environment and the expulsion event lives in that entry; the Theomachy entry's specific contribution is the broader narrative-historical context within which the Eden disclosure operates.
-
-### The Adam and Eve entry
-
-The Theomachy's specific origin in Adam and Eve's reception of the forbidden knowledge is one of the principal operational components of the broader [Adam and Eve](../adam-and-eve/) entry. The detailed treatment of the human creation and the Eden episode lives in that entry; the Theomachy entry's specific contribution is registering the broader narrative arc within which the Adam and Eve episode operates as the conflict's specific origin point.
-
-### The Lucifer entry
-
-The Theomachy's principal participating faction is the Lucifer faction, with substantial corpus development of Lucifer's specific role across multiple phases. The detailed treatment of Lucifer as figure lives in the [Lucifer](../lucifer/) entry; the Theomachy entry's specific contribution is registering the broader narrative-political context within which Lucifer's specific actions operate.
-
-### The Serpent entry
-
-The Theomachy's specific connection to the broader Hebrew Bible serpentine vocabulary (*nachash* across multiple passages) is one of the principal operational components of the [Serpent](../serpent/) entry. The detailed treatment of the broader serpentine vocabulary lives in that entry; the Theomachy entry's specific contribution is registering the Isaiah 27:1 three-term identification within the broader narrative-historical context.
-
-### The Great Flood entry
-
-The Theomachy's specific Gemini-age developments (the flood event, the Noah's-preservation operation, the post-flood covenant) are substantially treated in the [Great Flood](../great-flood/) entry. The detailed treatment of the flood event lives in that entry; the Theomachy entry's specific contribution is registering the broader narrative arc within which the flood event operates as one specific phase.
-
-### The Alliance entry
-
-The Theomachy's specific covenant-establishment outcome is the principal foundational event of the broader [The Alliance](../the-alliance/) entry. The detailed treatment of the alliance's institutional development lives in that entry; the Theomachy entry's specific contribution is registering the conflict's specific role in producing the alliance's formal foundation.
-
-### The Babel entry
-
-The Theomachy's specific post-flood Tower of Babel intervention is one of the principal operational components of the broader [Babel](../babel/) entry. The detailed treatment of the Babel project lives in that entry; the Theomachy entry's specific contribution is registering the broader narrative-political context within which the Babel intervention operates.
-
-### The Council of the Eternals entry
-
-The Theomachy's specific factional dimension on the Council side connects substantially to the broader [Council of the Eternals](../council-of-the-eternals/) entry. The detailed treatment of the Council's institutional structure lives in that entry; the Theomachy entry's specific contribution is registering the conflict's specific role in the broader Council political dynamics.
-
-### The Yahweh entry
-
-The Theomachy's specific Council-side participation by Yahweh is one of the principal operational components of the broader [Yahweh](../yahweh/) entry. The detailed treatment of Yahweh as figure lives in that entry; the Theomachy entry's specific contribution is registering the broader narrative-political context within which Yahweh's specific actions operate.
-
-### The Dragons entry
-
-The Theomachy's specific connection to the Hebrew *tannin* vocabulary (Isaiah 27:1, Genesis 1:21, and various other passages) connects substantially to the [Dragons](../dragons/) entry. The detailed treatment of the *tannin* vocabulary lives in that entry; the Theomachy entry's specific contribution is registering the Isaiah 27:1 three-term identification within the broader narrative-historical context.
-
-## Distinguishing from adjacent concepts
-
-### Theomachy vs. the Eden Expulsion
-
-The Eden Expulsion is the specific late-Cancer event that initiates the broader Theomachy conflict. The Theomachy is the broader multi-age narrative event that unfolds from the Eden Expulsion through the eventual pardon. The relationship is one of **specific-initiating-event-vs-broader-narrative-arc**: the Eden Expulsion is one specific component within the broader Theomachy narrative.
-
-### Theomachy vs. the Great Flood
-
-The Great Flood is the specific Gemini-age destructive event that operates within the broader Theomachy conflict. The Theomachy is the broader narrative event that includes the flood as one specific component while extending substantially beyond the flood event itself. The relationship is one of **specific-component-event-vs-broader-narrative-arc**.
-
-### Theomachy vs. the Tower of Babel
-
-The Tower of Babel is the specific post-flood human technological project that the Council intervened to suppress. The Theomachy is the broader narrative event that includes the Babel project and its suppression as one specific component within the broader political-military conflict. The relationship is one of **specific-episode-vs-broader-narrative-arc**.
-
-### Theomachy vs. the Sodom and Gomorrah strike
-
-The Sodom and Gomorrah strike is a chronologically later Taurus-age event with distinct operational character — a localized military strike against a specific post-Babel scientific remnant rather than a phase of the broader Theomachy conflict. The relationship is one of **chronologically-later-distinct-event-vs-Theomachy-narrative-arc**: the Sodom and Gomorrah strike operates after the Theomachy's principal resolution rather than as a phase within the Theomachy itself.
-
-### Theomachy vs. the broader cross-cultural Theomachy pattern
-
-The broader cross-cultural Theomachy pattern is the cross-cultural mythological motif that mainstream scholarship has documented across virtually every major mythological tradition. The corpus's specific reading registers this single historical event as the underlying referent for the cross-cultural pattern. The relationship is one of **historical-event-vs-cultural-mythological-preservation**: the corpus's framework reads the cross-cultural pattern as preserving cultural memory of this single historical event, rather than as purely abstract mythological-archetypal pattern.
-
-## Modern reinterpretations
-
-### Mainstream comparative-mythology Theomachy scholarship
-
-The mainstream scholarly engagement with Theomachy as cross-cultural mythological pattern has produced substantial documentation across the past century-plus.
-
-**Walter Burkert**'s foundational scholarship on Greek religion and broader comparative mythology produced substantial twentieth-century synthesis. Burkert's *Greek Religion* (1985), *Structure and History in Greek Mythology and Ritual* (1979), *Homo Necans* (1972), and various other works established substantial methodological foundations for cross-cultural mythological analysis. Burkert's specific contribution to the Theomachy framework: substantial documentation of the structural patterns across Greek and broader Indo-European traditions.
-
-**Joseph Fontenrose**'s *Python: A Study of Delphic Myth and its Origins* (University of California Press, 1959) provided substantial comparative-mythological treatment of the dragon-slaying narrative pattern across multiple cultural traditions. Fontenrose's principal thesis: the Greek Apollo-Python conflict and various analogous narratives across cultures (Indra-Vritra, Marduk-Tiamat, Yahweh-Leviathan, Thor-Jörmungandr, various others) reflect a substantial cross-cultural narrative pattern with structural features that suggest common origin or substantial structural correspondence.
-
-**G. S. Kirk**'s *Myth: Its Meaning and Functions in Ancient and Other Cultures* (Cambridge University Press, 1970) and *The Nature of Greek Myths* (Penguin, 1974) provided substantial methodological foundation for comparative-mythological analysis. Kirk's specific approach: emphasis on the social-cultural functions of mythological narratives within their specific cultural contexts, with comparative analysis as one specific methodological approach among several.
-
-**Mircea Eliade**'s broader work on cross-cultural religious patterns (*Patterns in Comparative Religion*, 1958; various subsequent works) provided substantial complementary engagement with cross-cultural mythological content, with substantial implications for the broader Theomachy framework.
-
-### The chaoskampf scholarship
-
-Mainstream biblical scholarship has produced substantial work on the broader chaoskampf motif as it appears across Near Eastern traditions.
-
-**Hermann Gunkel**'s *Schöpfung und Chaos in Urzeit und Endzeit* (1895) introduced the chaoskampf framework. Gunkel's principal thesis: the Hebrew Bible's various draconic-conflict passages reflect substantial chaoskampf-mythological background drawn from broader Near Eastern cultural-religious context.
-
-**John Day**'s *God's Conflict with the Dragon and the Sea: Echoes of a Canaanite Myth in the Old Testament* (Cambridge University Press, 1985) provided substantial subsequent scholarly engagement. Day's principal contribution: substantial documentation of the Hebrew Bible's draconic-conflict passages and their relationship to broader Canaanite-Ugaritic textual antecedents.
-
-**Mary Wakeman**'s *God's Battle with the Monster: A Study in Biblical Imagery* (Brill, 1973) provided substantial earlier scholarly engagement with the broader chaoskampf-monster motif in Hebrew Bible context.
-
-**Mark S. Smith**'s *The Origins of Biblical Monotheism: Israel's Polytheistic Background and the Ugaritic Texts* (Oxford University Press, 2001) and various other works have produced substantial scholarly engagement with the broader Israelite-religion development, with substantial implications for the Hebrew-Bible Theomachy material. Smith's broader work on the development of monotheism from substantial polytheistic Near Eastern background substantially documents the Hebrew Bible's specific cultural-religious context.
-
-### Indo-European comparative mythology
-
-Mainstream comparative mythology has produced substantial work on Indo-European Theomachy patterns.
-
-**Bruce Lincoln**'s *Priests, Warriors, and Cattle* (University of California Press, 1981) and various subsequent works documented substantial structural patterns across Indo-European cultural traditions. Lincoln's specific contribution to the Theomachy framework: documentation of the substantial structural correspondences across Indo-European cosmogonic-conflict narratives.
-
-**Calvert Watkins**'s *How to Kill a Dragon: Aspects of Indo-European Poetics* (Oxford University Press, 1995) provided substantial linguistic-philological documentation of the dragon-slaying poetic formula across Indo-European traditions. Watkins's specific finding: the Indo-European poetic tradition preserves a specific verbal formula (*HERO SLEW SERPENT*) that recurs across substantial linguistic-cultural diversity. The formula appears with substantial linguistic-formal regularity across Vedic Sanskrit, Avestan, Greek, Latin, Hittite, Old Norse, Old Irish, and various other Indo-European languages, with the Indo-European linguistic relationship being clearly preserved across the broader cultural geographical spread.
-
-**Georges Dumézil**'s tripartite hypothesis (across various works including *Mitra-Varuna*, 1948; *Idéologie tripartite des Indo-Européens*, 1958) produced substantial scholarship on Indo-European tripartite social-mythological structure. Dumézil's broader framework provides substantial methodological context for comparative-mythological analysis, with particular implications for the analysis of divine-faction conflicts within Indo-European traditions.
-
-### The "forgotten history" alternative-history scholarly engagement
-
-Various alternative-history scholarly traditions have engaged substantially with Theomachy material as evidence of forgotten historical content.
-
-**Zecharia Sitchin**'s broader engagement with Mesopotamian and Hebrew material as evidence of extra-terrestrial-civilization presence in human prehistory produced substantial alternative-history work across the late twentieth century. Sitchin's specific framework (the "Anunnaki" reading of Mesopotamian texts, particularly developed across his "Earth Chronicles" series beginning with *The 12th Planet*, 1976) is broadly compatible with the corpus's framework at the structural level — both frameworks read ancient mythological-religious texts as preserving memory of actual extra-terrestrial-civilization presence — while differing in specific details.
-
-**Erich von Däniken**'s broader alternative-history scholarship (*Chariots of the Gods?*, 1968, and various subsequent works) engaged substantial cross-cultural mythological material as evidence of extra-terrestrial-civilization presence. Von Däniken's broader framework has substantial popular-cultural reach despite limited mainstream scholarly acceptance, with various specific framings and varying degrees of methodological rigor across his extensive bibliography.
-
-**Mauro Biglino**'s strict-translational engagement with the Hebrew Bible (*The Naked Bible: The Truth About the Most Famous Book in History*, with Giorgio Cattaneo, Uno, 2022; various other works) has produced substantial alternative-history engagement with the Hebrew Bible's draconic-conflict and broader divine-faction content. Biglino's specific position: strict literal translation of the Hebrew text reveals substantial content that mainstream translation traditions have systematically obscured. The framework's specific positions on the Theomachy's Hebrew-Bible preservation register substantial structural alignment with Biglino's broader translational approach.
-
-**Paul Anthony Wallis**'s broader alliance-mediated history engagement (*The Eden Conspiracy*, 6th Books, 2024; various other works) has produced substantial engagement with the Hebrew Bible's narrative as evidence of extra-terrestrial-civilization presence and ongoing political-mediated history. Wallis's specific framework registers substantial structural alignment with the corpus's framework while operating from distinct source-material warrant.
-
-### The framework's relationship to the broader landscape
-
-The Wheel of Heaven corpus's Theomachy treatment is positioned within this scholarly landscape as follows: substantially aligned with mainstream comparative-mythology Theomachy scholarship at the cross-cultural-pattern documentation level (recognizing the substantial cross-cultural distribution and the structural correspondences); distinct from mainstream comparative-mythology at the interpretive-theoretical level (reading the cross-cultural pattern as preserving cultural memory of a specific historical event rather than as purely archetypal-mythological pattern); substantially aligned with mainstream chaoskampf scholarship at the textual-philological level (recognizing the substantial Hebrew Bible draconic-conflict content); distinct from mainstream chaoskampf scholarship at the interpretive level (reading the Hebrew material as preserving memory of actual events rather than as purely mythological imagery); substantially aligned with Indo-European comparative-mythology scholarship at the structural-correspondence level; substantially aligned with various alternative-history scholarly traditions at the broader interpretive-framework level while operating from distinct source-material warrant principally drawn from the Raëlian source material and the broader corpus development.
-
-## Comparative observations
-
-The cross-cultural distribution of Theomachy traditions across virtually every major mythological tradition is one of the framework's principal comparative-observational findings. The pattern is global, with substantial structural correspondences appearing consistently across geographically and chronologically separated traditions.
-
-{% <info title="Explore the data"> %}
-The combat-myth parallels surveyed below are cross-referenced in the [Theomachy Cross-References](/datasets/theomachy-crossrefs/) dataset — eight traditions compared by champion, adversary, chaos-form, weapon, and outcome, as downloadable CC0 CSV and JSON.
-{% </info> %}
-
-### Greek Titanomachy and Gigantomachy
-
-The Greek tradition preserves two distinct but related Theomachy narratives.
-
-**The Titanomachy**. Recorded most fully in Hesiod's *Theogony* (composed around 700 BCE), the Titanomachy describes the war between the older generation of gods — the Titans, led by Cronus — and the younger Olympian generation led by Zeus and the Olympians. The narrative arc:
-
-- The Titans had ruled the cosmos in the prior age
-- Zeus, raised in secret by his mother Rhea after Cronus had attempted to consume him along with his other children, eventually overthrew his father
-- The conflict lasted ten years
-- The Olympians, eventually allied with the Hecatoncheires (the hundred-handed ones) and the Cyclopes, defeated the Titans
-- The defeated Titans were imprisoned in Tartarus, the deepest part of the underworld
-
-The structural parallels with the corpus's reading are substantial. Two factions of the same divine class, in conflict over fundamental questions of how the cosmos should be governed. An older generation, displaced in the conflict and imprisoned beneath the earth. A younger generation, victorious and establishing a new cosmic order. The conflict's duration described as substantial. The presence of unusual allies (the Hecatoncheires, with their hundred hands, and the Cyclopes, with their forging skills — beings that on the corpus's framework might represent specific Serpentine faction subgroups with distinctive technological capacities). The eventual imprisonment of the defeated party — a structural parallel to the Serpentine faction's withdrawal into hidden installations and their eventual political marginalization through the negotiated settlement.
-
-**The Gigantomachy**. The related Greek tradition recorded in various sources including the works of Apollodorus (1st-2nd century CE) describes a separate but parallel conflict between the Olympians and the Giants — earth-born beings of enormous power who challenged the gods. The Giants are described as the offspring of Gaia (the earth) and Uranus (the sky), born from the blood that fell to earth when Uranus was castrated by Cronus. They rose against the Olympian gods in an attempt to overthrow the cosmic order. The Olympians defeated them with the help of the hero Heracles, whose mortal blood was required (according to the prophecy) for the Giants to be permanently killed.
-
-The corpus's reading: the Giants are identified with the *Nephilim* of the biblical text and with the hybrid offspring of the *benei ha-Elohim* and the human women — the "men of renown" whose existence in the pre-flood and early post-flood period was the immediate cause of the home-world Council's alarm. The Gigantomachy preserves the memory of the Council's eventual military action against the hybrid lineage, with the requirement of "mortal blood" for the Giants' defeat reflecting the involvement of human partners in the conflict.
-
-### Norse Aesir-Vanir war
-
-The Norse tradition preserves a distinct Theomachy narrative in the war between two factions of gods.
-
-**The two factions**. The Aesir (associated with sky, war, and order) and the Vanir (associated with fertility, magic, and the earth). The narrative is recorded in the *Völuspá* (one of the principal poetic Edda compositions, dating from approximately the 10th century CE) and elaborated in the *Heimskringla* (Snorri Sturluson, 13th century CE) and various other sagas.
-
-**The negotiated resolution**. The conflict ends not in total victory for either side but in a negotiated settlement and the exchange of hostages. The Vanir send Njord, Freyr, and Freyja to live among the Aesir; the Aesir send Hoenir and Mimir to live among the Vanir. The settlement establishes peace between the two factions and allows the unified Norse pantheon to face the eventual cosmic threats together.
-
-**The structural parallel**. The structural parallel to the Raëlian narrative is striking. Two factions of the same divine class, in conflict over fundamental questions, resolving through an eventually negotiated arrangement rather than total victory. The exchange of hostages as the formal mechanism of the settlement parallels the kind of negotiated outcome the corpus's framework predicts for the Gemini conflict's resolution. The persistence of both factions after the settlement, with the exchange of personnel allowing each faction to monitor and influence the other, is consistent with the corpus's reading that the post-conflict settlement preserved both the Council's authority and the alliance's standing rather than eliminating either party.
-
-### Hindu deva-asura conflicts
-
-The Hindu cosmological tradition preserves the most extensive Theomachy material of any single mythological corpus.
-
-**The recurring conflicts**. The conflicts between the *devas* (the gods, associated with the established cosmic order, light, and the heavens) and the *asuras* (often translated "demons" but more accurately "the powerful ones" or "the other gods," associated with the older generation and with chthonic or oceanic realms) run through the entire Vedic, Puranic, and epic literature. The two classes share a common origin — both are the children of Kashyapa and his various wives — but are locked in repeating cycles of opposition.
-
-**The principal textual sources**. The *Mahabharata*, the *Ramayana*, and the various *Puranas* describe particular battles in which the conflict reaches military expression. Specific textual articulations include:
-
-- The *Bhagavata Purana*'s extensive deva-asura conflict material
-- The *Vishnu Purana*'s cosmogonic deva-asura content
-- The *Mahabharata*'s various deva-asura battle narratives
-- The various Vedic hymns describing Indra's conflicts with various asura figures (Vritra, Vala, Namuci, others)
-
-**The Samudra Manthan**. The Samudra Manthan (Churning of the Ocean) episode, in which the *devas* and *asuras* cooperate to obtain the *amrita* (the elixir of immortality) but then fight over its possession, parallels the corpus's framework of two factions in tension over access to the longevity technology.
-
-**The specific battles**. The various wars between Indra (the *deva* king) and various *asura* leaders — Vritra, Bali, Hiranyakashipu, and others — represent specific moments in the long-running conflict between the two factions. The *asuras*, often described as the older generation, are characterized as having fallen from grace and as opposing the established cosmic order represented by the *devas*. The structural parallel to the corpus's framework — the older "fallen" faction opposing the established order, with both factions sharing common origin — is direct.
-
-**The cyclical character**. The Hindu tradition's distinctive contribution is its treatment of the conflict as cyclical rather than singular. The *deva-asura* conflicts repeat across the cosmic ages, with each yuga bringing new manifestations of the underlying tension. The corpus's framework would read this cyclical preservation as reflecting the multiple phases of the actual historical conflict (the original Eden disclosure and expulsion, the post-flood Tower of Babel intervention, the war in heaven proper, and possibly subsequent conflicts in later ages) all preserved in the Hindu tradition as variations on a single mythological pattern.
-
-### Egyptian Horus-Set conflict
-
-The Egyptian tradition preserves the Theomachy in the long-running conflict between Horus and Set.
-
-**The mythological narrative**. The narrative comprises the murder of Osiris by Set, the resurrection of Osiris by Isis, the conflict between Horus (Osiris's son) and Set over the kingship of Egypt, and the eventual resolution through divine judgment that establishes Horus as the legitimate king while leaving Set with rulership of the desert and the foreign lands.
-
-**The two figures**. Horus and Set represent older and younger gods, one associated with the established cosmic order and the other with the disruptive principle. Set is, by some readings, the older figure, displaced from his original prominence by the rise of Horus and the Osirian cycle.
-
-**The corpus's reading**. The corpus's reading would identify Set with the Serpentine faction in its post-conflict political marginalization. Set's relegation to the deserts and the foreign lands — peripheral regions outside the cultivated centers of Egyptian civilization — parallels the Serpentine faction's withdrawal into mountain and underwater installations after the war. Set is not destroyed in the Egyptian narrative; he persists, retains certain powers, but is excluded from the cosmic centrality that he had originally claimed. This is the political shape of the corpus's framework's predicted settlement: the Serpentine faction survives but accepts marginalization, with the dominant political authority returning to the Council-equivalent figures.
-
-### Mesopotamian Marduk-Tiamat conflict
-
-The Babylonian *{% <wiki slug="enuma-elish"> %}Enuma Elish{% </wiki> %}*, composed in the late second millennium BCE but drawing on substantially older Sumerian materials, describes the creation of the cosmos as the product of a war between Marduk, the young storm god, and Tiamat, the primordial dragon-goddess of the salt sea.
-
-**The narrative arc**. Marduk slays Tiamat and forms the cosmos from her body. The Tiamat figure — a serpent-like sea creature, defeated by the younger generation of gods — bears an unmistakable resemblance to the Hebrew Leviathan, and the structural parallel between the two narratives reflects, scholars now generally agree, a common Near Eastern source from which both Mesopotamian and Hebrew traditions derived.
-
-**The corpus's reading**. The corpus's reading identifies Tiamat with the Serpentine faction in its sea-dwelling configuration — the Lucifer-led group that had withdrawn into underwater installations during the war. The "primordial" character of Tiamat in the Mesopotamian narrative reflects the Serpentine faction's older status (they predate the post-flood Council-aligned authority that the Marduk figure represents). Tiamat's serpent-dragon character preserves the same imagery that the Hebrew tradition uses for the Lucifer faction (*nachash*, *liwyatan*, *tannin*). The defeat of Tiamat by Marduk, with Marduk fashioning the cosmos from her body, represents the post-conflict reorganization of the divine order with the Serpentine faction's defeat formalized into the structure of the new cosmos itself.
-
-### Mesoamerican Quetzalcoatl-Tezcatlipoca conflict
-
-In Mesoamerican traditions, the conflict between Quetzalcoatl (the feathered serpent) and Tezcatlipoca (the smoking mirror) preserves a similar Theomachy pattern.
-
-**The two figures**. Quetzalcoatl is often associated with civilization, knowledge, wind, and the morning star. Tezcatlipoca is often associated with night, the jaguar, sorcery, and the established political order.
-
-**The displacement narrative**. Quetzalcoatl is variously cast as the displaced or returning figure — the god who was driven into exile by Tezcatlipoca's machinations and who is prophesied to return to reclaim his proper place. The Quetzalcoatl figure, often associated with the elevation of humanity and the gift of civilization, is the one who is exiled or defeated, in a structural parallel to the Lucifer-faction figure of the corpus's reading.
-
-**The serpent association**. The serpent association is particularly notable. Quetzalcoatl is explicitly the *feathered serpent* — a winged, snake-like being whose iconography matches the *nachash*/*liwyatan*/*tannin* complex of Hebrew imagery. The feathers, on the corpus's reading, may represent the Serpentine faction's flight capacity (their spacecraft, their ability to move freely between planets and orbits). The serpent body represents the same essential character that all the cross-cultural Serpentine traditions preserve. Quetzalcoatl's exile and predicted return parallels the Serpentine faction's negotiated marginalization and the long human tradition of expecting their eventual reappearance.
-
-### Slavic Perun-Veles conflict
-
-The Slavic tradition preserves the Indo-European Theomachy structure with particular clarity through the conflict between **Perun** (the sky-god, thunder-wielder, associated with the heavens and the established cosmic order) and **Veles** (the chthonic serpent-god, associated with the earth, the underworld, water, and cattle).
-
-The conflict's specific structural features:
-
-- Perun pursues Veles through various transformations
-- Veles takes serpent and other forms in attempting to escape
-- The conflict resolves through Perun's eventual victory and Veles's relegation to underworld/chthonic domains
-
-The Slavic Perun-Veles conflict preserves the Indo-European dragon-slayer formula (the *HERO SLEW SERPENT* pattern) with substantial linguistic-cultural depth. The corpus's reading: the Veles figure preserves the Serpentine faction's chthonic-underworld marginalization in distinctively Slavic cultural-religious framing.
-
-### Polynesian sea-vs-sky god conflicts
-
-Polynesian traditions preserve substantial conflicts between the older gods of the sea and the newer gods of the sky.
-
-**The principal Polynesian articulations**. Various specific Polynesian traditions preserve sea-vs-sky god conflicts: the Hawaiian conflicts between Pele (volcanic goddess) and various sea-gods; the Maori conflicts involving Tangaroa (sea-god) and Tāne (sky-forest-god); the various Polynesian creation narratives involving cosmic battles between different elemental-divine factions.
-
-**The corpus's reading**. The Polynesian sea-vs-sky pattern preserves the Theomachy structure with the Serpentine faction's sea-dwelling configuration matching the older sea-god figures and the Council's sky-orbital position matching the younger sky-god figures.
-
-### Celtic Tuathá Dé Danann succession
-
-The Celtic tradition preserves substantial succession-conflict material through the Tuathá Dé Danann narrative.
-
-**The narrative arc**. The Tuathá Dé Danann arrived in Ireland and displaced earlier divine inhabitants (the Fir Bolg and the Fomorians); the Tuathá themselves were eventually displaced by the human Milesians and went underground (becoming the *Aos Sí* or "fairy-folk").
-
-**The structural pattern**. The succession of divine generations, with each generation being eventually displaced and going to peripheral domains (underworld, hidden mountain places, supernatural realms), preserves the broader Theomachy pattern of older-faction-displaced-by-younger-faction with the older faction surviving in marginalized form rather than being eliminated.
-
-### Chinese Shan Hai Jing cosmic battles
-
-Chinese mythological accounts of conflicts between the celestial bureaucracy and various rebel divine figures preserve the Theomachy pattern in distinctive form.
-
-**The principal Chinese articulations**:
-- The conflict between the Jade Emperor and various challenger figures
-- The cosmic battles preserved in the *Shan Hai Jing* (Classic of Mountains and Seas, compiled approximately 4th century BCE through 1st century CE)
-- The various Daoist accounts of cosmic wars
-- The Yu the Great flood-control and dragon-conflict narratives
-- The Gonggong-Zhuanxu cosmic-pillar conflict
-
-The Chinese tradition's distinctive features include the bureaucratic-political characterization of cosmic authority, with the rebel figures often characterized as challenging the established celestial-bureaucratic order rather than as primordial chaos-figures. The corpus's framework reads the Chinese articulations as preserving the broader Theomachy structure within the distinctively Chinese cultural-political framing.
-
-### African divine-faction conflicts
-
-African traditions across multiple cultures preserve conflicts between divine factions in various forms.
-
-**Various African articulations**:
-- The Egyptian Horus-Set narrative (treated above)
-- Various West African traditions involving conflicts between sky-gods and earth/water-deities
-- The Yoruba conflicts between various Orisha figures
-- The Bantu traditions involving the high god and various subordinate deities
-- The various Bushman and Khoikhoi traditions involving cosmic figures in conflict
-
-The African material preserves substantial cross-cultural variation while registering the broader Theomachy pattern across multiple distinct cultural-religious traditions.
-
-### The convergence
-
-The corpus's working position on the comparative-mythological question is that the cross-cultural distribution of Theomachy traditions across virtually every major mythological tradition points to a broader pattern. The mainstream scholarly explanation treats the cross-cultural Theomachy pattern through some combination of independent cultural development, shared cognitive-archetypal substrate, and cultural diffusion; where diffusion routes are documented (Kumarbi to Hesiod), they explain the resemblance and the corpus does not contest them. What the corpus attends to are the specific structural parallels (the consistent older-vs-younger-generation conflict structure, the consistent serpentine-iconography for the older faction, the consistent older-faction-marginalized-but-not-destroyed resolution pattern, the consistent preservation across geographically isolated traditions including Mesoamerican, Australian Aboriginal, sub-Saharan African, and Polynesian materials) that appear consistently across geographically and chronologically separated traditions.
-
-The framework's specific reading is that the cross-cultural Theomachy pattern preserves common memory of an actual historical event — the political-military conflict between the home-world Council and the exiled-creator-and-human alliance on Earth that the corpus has been articulating. On this reading: the universality of the Theomachy pattern reflects the universality of the conflict's implications for the human civilization that survived the events and dispersed across the post-flood continents; the consistent older-vs-younger structural pattern reflects the actual political situation (the older Lucifer-faction creators being displaced by the younger Council-aligned authority); the consistent serpentine iconography for the older faction reflects the actual cultural-religious associations that the conflict produced; the consistent older-faction-marginalized-but-not-destroyed resolution reflects the actual political settlement (the pardon for the original exiles with continued operational limits).
-
-Where diffusion routes are documented, they explain the resemblance. The corpus proposes common memory — preserved by each lineage, in its own terms, from a period before those lineages were geographically separated — as the deeper referent of the pattern, not as a rival transmission route.
-
-The corpus does not require rejecting all of the mainstream explanatory framework. Some combination of cultural diffusion, shared cognitive-archetypal substrate, and independent cultural development may have contributed to the specific elaboration of Theomachy traditions across cultures, even if the underlying historical foundation involves a single actual historical event. What the corpus's framework adds is the underlying historical foundation that gave rise to the structural commonalities — a foundation that mainstream explanations, lacking the corpus's broader framework, have had no way to identify and have therefore had to attribute to combinations of independent cultural development, archetypal substrate, and limited diffusion.
-
-The Greek tradition preserves the principal Indo-European articulation through the Titanomachy and Gigantomachy; the Norse tradition preserves substantial parallel content through the Aesir-Vanir war with the distinctive negotiated-settlement resolution; the Hindu tradition preserves the most extensive parallel material through the deva-asura conflicts with the distinctive cyclical-character; the Egyptian tradition preserves the Horus-Set conflict with the distinctive desert-marginalization resolution; the Mesopotamian tradition preserves the Marduk-Tiamat narrative with the principal cognate connection to the Hebrew tradition; the Mesoamerican traditions preserve the feathered-serpent material with the distinctive exile-and-predicted-return pattern; the Slavic tradition preserves the Indo-European dragon-slayer formula in distinctively pure form; the Polynesian, Celtic, Chinese, and African traditions preserve substantial parallel content within their distinctive cultural-religious framings.
-
-The mythologies are not invention. They are testimony, distorted by long transmission but preserving the structural outline of what happened. Our own civilization, which has lost the operational meaning of these stories and has reduced them to "myth" in the dismissive contemporary sense, has lost the ability to recognize that essentially every culture on Earth preserves the memory of the same historical event. The corpus's task, in this entry and in the broader framework, is to recover that recognition.
-
-## See also
-
-- [Eden](../eden/)
-- [Adam and Eve](../adam-and-eve/)
-- [Lucifer](../lucifer/)
-- [Serpent](../serpent/)
-- [Yahweh](../yahweh/)
-- [Satan](../satan/)
-- [Council of the Eternals](../council-of-the-eternals/)
-- [Antediluvian](../antediluvian/)
-- [Great Flood](../great-flood/)
-- [The Alliance](../the-alliance/)
-- [Babel](../babel/)
-- [Dragons](../dragons/)
-- [Elohim](../elohim/)
-- [Cosmic Competition](../cosmic-competition/)
-- [Tree of Life](../tree-of-life/)
-- [Hebrew Bible](../hebrew-bible/)
-- [The Archdeacon and the Dragon](/articles/the-archdeacon-and-the-dragon/) (the war whose dragon-verses both readings claim)
-
-## References
-
-Vorilhon, Claude (Raël). *The Book Which Tells the Truth* (1974); collected in *Message from the Designers*. The "Eden," "The Flood," and broader narrative chapters establish the principal narrative arc.
-
-Vorilhon, Claude (Raël). *Extra-Terrestrials Took Me to Their Planet* (1975); collected in *Message from the Designers*. Various passages develop the broader factional-political context.
-
-Vorilhon, Claude (Raël). *Message from the Designers*. Tagman Press, 2005.
-
-Sendy, Jean. *Ces dieux qui firent le ciel et la terre*. Robert Laffont, 1969.
-
-Sendy, Jean. *L'ère du Verseau*. Robert Laffont, 1970.
-
-Biglino, Mauro, and Giorgio Cattaneo. *The Naked Bible: The Truth About the Most Famous Book in History*. Uno, 2022.
-
-Wallis, Paul Anthony. *The Eden Conspiracy*. 6th Books, 2024.
-
-Wallis, Paul Anthony. *Echoes of Eden*. 6th Books, 2021.
-
-Hesiod. *Theogony*. Trans. M. L. West. Oxford University Press, 1988.
-
-Apollodorus. *The Library*. Trans. James George Frazer. Loeb Classical Library, Harvard University Press, 1921.
-
-Burkert, Walter. *Greek Religion*. Harvard University Press, 1985.
-
-Burkert, Walter. *Structure and History in Greek Mythology and Ritual*. University of California Press, 1979.
-
-Burkert, Walter. *Homo Necans*. University of California Press, 1972.
-
-Fontenrose, Joseph. *Python: A Study of Delphic Myth and its Origins*. University of California Press, 1959.
-
-Kirk, G. S. *Myth: Its Meaning and Functions in Ancient and Other Cultures*. Cambridge University Press, 1970.
-
-Kirk, G. S. *The Nature of Greek Myths*. Penguin, 1974.
-
-Eliade, Mircea. *Patterns in Comparative Religion*. Sheed & Ward, 1958.
-
-Gunkel, Hermann. *Schöpfung und Chaos in Urzeit und Endzeit*. Vandenhoeck & Ruprecht, 1895.
-
-Day, John. *God's Conflict with the Dragon and the Sea: Echoes of a Canaanite Myth in the Old Testament*. Cambridge University Press, 1985.
-
-Wakeman, Mary K. *God's Battle with the Monster: A Study in Biblical Imagery*. Brill, 1973.
-
-Smith, Mark S. *The Origins of Biblical Monotheism: Israel's Polytheistic Background and the Ugaritic Texts*. Oxford University Press, 2001.
-
-Smith, Mark S. *The Early History of God: Yahweh and the Other Deities in Ancient Israel*. Eerdmans, 2nd ed., 2002.
-
-Lincoln, Bruce. *Priests, Warriors, and Cattle*. University of California Press, 1981.
-
-Lincoln, Bruce. *Death, War, and Sacrifice: Studies in Ideology and Practice*. University of Chicago Press, 1991.
-
-Watkins, Calvert. *How to Kill a Dragon: Aspects of Indo-European Poetics*. Oxford University Press, 1995.
-
-Dumézil, Georges. *Mitra-Varuna*. Zone Books, 1988 [originally 1948].
-
-Dumézil, Georges. *L'idéologie tripartite des Indo-Européens*. Latomus, 1958.
-
-Sturluson, Snorri. *The Prose Edda*. Trans. Jesse L. Byock. Penguin Classics, 2005.
-
-*The Poetic Edda*. Trans. Jackson Crawford. Hackett, 2015.
-
-Doniger, Wendy. *Hindu Myths: A Sourcebook*. Penguin Classics, 1975.
-
-Doniger, Wendy. *The Hindus: An Alternative History*. Penguin Press, 2009.
-
-O'Flaherty, Wendy Doniger, trans. *The Rig Veda: An Anthology*. Penguin Classics, 1981.
-
-Heidel, Alexander. *The Babylonian Genesis: The Story of Creation*. University of Chicago Press, 1951.
-
-Lambert, W. G. *Babylonian Creation Myths*. Eisenbrauns, 2013.
-
-Pardee, Dennis. *Ritual and Cult at Ugarit*. Society of Biblical Literature, 2002.
-
-León-Portilla, Miguel. *Aztec Thought and Culture: A Study of the Ancient Nahuatl Mind*. University of Oklahoma Press, 1963.
-
-Tedlock, Dennis, trans. *Popol Vuh: The Mayan Book of the Dawn of Life*. Simon & Schuster, 1985.
-
-Birrell, Anne. *Chinese Mythology: An Introduction*. Johns Hopkins University Press, 1993.
-
-Strassberg, Richard E., trans. *A Chinese Bestiary: Strange Creatures from the Guideways through Mountains and Seas*. University of California Press, 2002.
-
-Sitchin, Zecharia. *The 12th Planet*. Stein and Day, 1976.
-
-von Däniken, Erich. *Chariots of the Gods?*. Putnam, 1968.
-
-Hancock, Graham. *Magicians of the Gods*. Thomas Dunne Books, 2015.
-
-"Theomachy." *Encyclopaedia Britannica*. <https://www.britannica.com/topic/theomachy>
-
-"Chaoskampf." *Wikipedia*. <https://en.wikipedia.org/wiki/Chaoskampf>
-
-"Dragonslaying." *Wikipedia*. <https://en.wikipedia.org/wiki/Dragonslaying>
+The books tell these episodes separately.
+{% <claim type="framework" id="woh-claim-0008"> %}Wheel of Heaven joins them into one long conflict, the Serpentine Rebellion or Elohimian War, and reads the wars of the gods in many mythologies as a common memory of it{% </claim> %}.
+{% <claim type="speculative" id="woh-claim-0004"> %}The wars of Zeus and the punishment of Prometheus are read as the same memory, transformed{% </claim> %}; the first Message finds “great testimonies” in Greek mythology ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={54}> %}5:54{% </libref> %}).
+The timeline places the open fighting after {% <wiki slug="babel"> %}Babel{% </wiki> %}, in the Age of Gemini (6,690–4,530 BCE).
+That date is an inference, and the books do not say how the war was fought.
+The reading accepts that myths also traveled.
+Unlike Revelation 12:9, Raël's account puts {% <wiki slug="lucifer"> %}Lucifer{% </wiki> %}, who led the exiles, and {% <wiki slug="satan"> %}Satan{% </wiki> %}, who opposed humankind, on opposite sides ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={19}> %}*Let's Welcome the Extraterrestrials* 2:19–26{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[40]" title="Let's Welcome the Extraterrestrials 2:19–26" /> }}
