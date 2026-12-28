@@ -11,7 +11,7 @@ category = "Peoples & Groups"
 entry_type = "concept"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0058"]
-core_versions = { woh-claim-0058 = "0.1.0" }
+core_versions = { woh-claim-0058 = "0.2.0" }
 editorial_pass = "2026-12"
 summary = "Ancient builders is a heading for theories that credit the great monuments of antiquity to a lost or unknown people. Archaeologists explain the same monuments from quarries, tools, written records and experiments, and assign them to the peoples of their own time and place. In North America and southern Africa the idea of a vanished race of builders was used to deny monuments to the ancestors of living peoples."
 alternative_names = ["Builder race", "Lost-builder theories", "Lost race of builders"]

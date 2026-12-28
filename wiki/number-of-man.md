@@ -11,7 +11,7 @@ editorial_pass = "2026-12"
 entry_type = "concept"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0050"]
-core_versions = { woh-claim-0050 = "0.1.0" }
+core_versions = { woh-claim-0050 = "0.2.0" }
 summary = "The number of man, better known as the number of the beast, is the number 666 in Revelation 13:18. Two early Greek manuscripts have 616 instead. Most historians explain both as the sum of the letters of “Nero Caesar” in Hebrew, and many other solutions have been proposed since the second century."
 alternative_names = ["Number of the beast", "666", "616"]
 timeline = ["leo", "aquarius"]

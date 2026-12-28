@@ -12,7 +12,7 @@ editorial_pass = "2026-12"
 entry_type = "site"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0058"]
-core_versions = { woh-claim-0058 = "0.1.0" }
+core_versions = { woh-claim-0058 = "0.2.0" }
 alternative_names = ["Great Sphinx of Giza", "Horemakhet", "Abu al-Hawl (Arabic)"]
 summary = "The Great Sphinx of Giza is a colossal statue of a reclining lion with a human head, carved from the bedrock of the Giza plateau in Egypt. Most Egyptologists date it to the reign of Khafre, about 2550 BCE, as part of his pyramid complex. Proposals of a much older date, argued from the weathering of the rock or from the stars, have not been accepted by the geologists and Egyptologists who studied the monument."
 see_also = [

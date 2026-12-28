@@ -12,7 +12,7 @@ editorial_pass = "2026-12"
 entry_type = "concept"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0058"]
-core_versions = { woh-claim-0058 = "0.1.0" }
+core_versions = { woh-claim-0058 = "0.2.0" }
 alternative_names = ["Orion correlation theory", "Giza–Orion correlation"]
 summary = "The Orion correlation is the theory, published by Robert Bauval in 1989 and in The Orion Mystery (1994, with Adrian Gilbert), that the three great pyramids of Giza represent the three stars of Orion's Belt. The authors held that the plan matches the sky of about 10,450 BCE best, and Graham Hancock and Bauval later added the Sphinx as an image of Leo. Egyptologists accept that the Egyptians linked Orion with Osiris and with the dead king, but not that the pyramids copy the stars."
 see_also = [

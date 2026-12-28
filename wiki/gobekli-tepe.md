@@ -12,7 +12,7 @@ editorial_pass = "2026-12"
 entry_type = "site"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0058"]
-core_versions = { woh-claim-0058 = "0.1.0" }
+core_versions = { woh-claim-0058 = "0.2.0" }
 alternative_names = ["Göbeklitepe", "Potbelly Hill"]
 summary = "Göbekli Tepe is a prehistoric site near Şanlıurfa in southeastern Turkey, occupied from about 9500 to 8000 BCE. Its round buildings with carved T-shaped limestone pillars are among the oldest monumental architecture known. The first excavator read it as a sanctuary of hunter-gatherers; later work has found houses and water storage, and archaeologists reject the astronomical readings of its reliefs."
 see_also = [

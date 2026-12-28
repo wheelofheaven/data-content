@@ -14,7 +14,7 @@ editorial_pass = "2026-12"
 entry_type = "reference list"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0058"]
-core_versions = { woh-claim-0058 = "0.1.0" }
+core_versions = { woh-claim-0058 = "0.2.0" }
 alternative_names = ["Megaliths of the world", "Megalithic monuments", "List of megaliths"]
 see_also = [
     { title = "Göbekli Tepe", path = "/wiki/gobekli-tepe/", description = "The oldest known site with monumental stone pillars, in southeastern Turkey." },

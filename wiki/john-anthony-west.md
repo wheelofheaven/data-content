@@ -13,7 +13,7 @@ editorial_pass = "2026-12"
 entry_type = "biographical"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0058"]
-core_versions = { woh-claim-0058 = "0.1.0" }
+core_versions = { woh-claim-0058 = "0.2.0" }
 alternative_names = ["John West", "J. A. West"]
 summary = "John Anthony West (1932–2018) was an American writer who presented in English the symbolist interpretation of ancient Egypt of R. A. Schwaller de Lubicz, above all in Serpent in the Sky (1979). From 1990 he worked with the geologist Robert M. Schoch on the hypothesis that the Great Sphinx was weathered by rain and is thousands of years older than the reign of Khafre. Egyptologists rejected the redating, and other geologists have explained the weathering by wet sand, salt and runoff."
 see_also = [

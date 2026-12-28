@@ -11,7 +11,7 @@ same_as = ["https://www.wikidata.org/wiki/Q583915", "https://en.wikipedia.org/wi
 category = "Symbolism & Motifs"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0058"]
-core_versions = { woh-claim-0058 = "0.1.0" }
+core_versions = { woh-claim-0058 = "0.2.0" }
 editorial_pass = "2026-12"
 entry_type = "concept"
 summary = "Sacred geometry is the religious or cosmic meaning given to shapes, numbers and proportions, and a modern name for its study. Ancient and medieval sources do link geometry with the divine, from Plato's solids to Indian altars and Luca Pacioli's divine proportion. The claims that the Great Pyramid and the Parthenon were designed by the golden ratio, or megalithic circles by an exact yard, have not held up under examination."
