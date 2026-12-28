@@ -34,7 +34,7 @@ image_caption = "Illustrative portrait of Raël in the 1970s. The image is AI-ge
 references = [
     { id = "the-book-which-tells-the-truth", locator = "1:1–6, 1:44–47, 2:5, 5:66, 6:26, 7:76", note = "First Raëlian book (French original 1974). Read directly in the library's English text and cited by chapter and paragraph." },
     { id = "extraterrestrials-took-me-to-their-planet", locator = "Chapter 1 (his life story); 2:1–10, 2:43–50, 2:114–121, 2:131; 3:172, 3:226–229, 3:257", note = "Second Raëlian book (French original 1975). Read directly in the library's English text and cited by chapter and paragraph." },
-    { id = "lets-welcome-the-extraterrestrials", locator = "2:1–2, 2:85–93", note = "Third Raëlian book (French original 1979). Read directly in the library's English text and cited by chapter and paragraph." },
+    { id = "lets-welcome-the-extraterrestrials", locator = "1:84, 2:1–2, 2:85–93", note = "Third Raëlian book (French original 1979). Read directly in the library's English text and cited by chapter and paragraph." },
     { id = "aliens-adored", locator = "pp. 1, 15, 17–20, 23, 26–29, 31–56, 61, 65–66, 71–76, 86, 180–181, 187–189", note = "The standard academic study, based on fieldwork begun in 1987 and an interview with Raël in 1994. Read directly." },
     { title = "Raëlians", author = "Susan J. Palmer", date = "2005", locator = "Entry in the Encyclopedia of Religion, second edition (Macmillan Reference USA)", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/raelians", note = "Read in the online reproduction at Encyclopedia.com." },
     { title = "International Raelian Movement", author = "Susan J. Palmer", date = "2012", locator = "World Religions and Spirituality Project, group profile posted 20 February 2012", url = "https://wrldrels.org/2016/10/08/international-raelian-movement/", note = "Read directly. The profile contains some slips in dates, so it is used here only where Palmer's book is silent." },
@@ -192,7 +192,7 @@ Three of his books report the encounters; the others set out his own programs an
 | 2001 | *Oui au clonage humain* | *Yes to Human Cloning* | Cloning as a step toward an indefinitely extended life |
 
 An English volume of the first two books was published in 1986 as *The Message Given to Me by Extraterrestrials*, and all three were issued in a new translation in 2005 as *Intelligent Design: Message from the Designers*.{{ <cite id="7" text="[7]" title="Flaherty, International Raëlian Movement" /> }}
-The 1977 book describes the political system he says he saw on the visitors' planet, {% <wiki slug="geniocracy"> %}geniocracy{% </wiki> %}.{{ <cite id="aliens-adored" text="[4]" title="Palmer, Aliens Adored, pp. 75, 86, 181" /> }}
+The 1977 book works out {% <wiki slug="geniocracy"> %}geniocracy{% </wiki> %}, which he describes as the political organization of the planet of the Elohim ({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={84}> %}*Let's Welcome the Extraterrestrials* 1:84{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[3]" title="Let's Welcome the Extraterrestrials 1:84" /> }}{{ <cite id="aliens-adored" text="[4]" title="Palmer, Aliens Adored, pp. 75, 86, 181" /> }}
 
 ## The movement
 
