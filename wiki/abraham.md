@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Abraham", "Abram", "Avraham (Hebrew אַבְרָהָם)", "Ibrāhīm (Arabic إبراهيم)", "Abraam (Greek Ἀβραάμ)", "Elohim", "Yahweh", "Sodom and Gomorrah"]
 image = "https://assets.wheelofheaven.world/images/wiki/abraham-portrait-v1.webp"
 image_avif = "https://assets.wheelofheaven.world/images/wiki/abraham-portrait-v1.avif"
 image_alt = "Abraham in a woven headcloth with a distant tent camp."

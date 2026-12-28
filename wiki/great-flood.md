@@ -9,7 +9,7 @@ aliases = ["/wiki/deluge/"]
 [extra]
 summary = "The Great Flood is the deluge of Genesis 6–9, which destroys all life on land except Noah and those with him in the ark. The story goes back to older Mesopotamian flood stories and was long used to explain rocks and fossils. Geology has found no trace of a worldwide flood, and scholars explain the tradition by literary transmission and by memories of regional floods."
 tldr = "The Great Flood is the biblical deluge of Noah's time, a story inherited from Mesopotamia for which geology finds no worldwide evidence."
-keywords = ["Great Flood", "Deluge", "Noah's flood", "Genesis flood narrative", "flood myth", "Atra-hasis", "Gilgamesh Tablet XI", "flood geology", "Black Sea deluge hypothesis"]
+keywords = ["Great Flood", "Deluge", "Noah's flood", "Genesis flood narrative", "flood myth", "Atra-hasis", "Gilgamesh Tablet XI", "flood geology", "Black Sea deluge hypothesis", "Elohim"]
 same_as = ["https://www.wikidata.org/wiki/Q134052", "https://en.wikipedia.org/wiki/Flood_myth", "https://www.britannica.com/topic/flood-myth"]
 category = "Events & Narratives"
 editorial_pass = "2026-12"

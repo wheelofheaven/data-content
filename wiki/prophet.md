@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Prophet", "Navi (Hebrew נָבִיא)", "Prophētēs (Greek προφήτης)", "Nabī (Arabic نبي)", "Prophetess", "Elohim", "Raël"]
 same_as = ["https://www.wikidata.org/wiki/Q42857", "https://en.wikipedia.org/wiki/Prophet"]
 category = "Cosmic Roles"
 editorial_pass = "2026-12"

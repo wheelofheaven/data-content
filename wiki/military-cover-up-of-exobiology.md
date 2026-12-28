@@ -7,6 +7,7 @@ toc = true
 aliases = ["/wiki/government-uap-coverup/"]
 
 [extra]
+keywords = ["Military cover-up of exobiology", "UFO cover-up", "UAP secrecy", "UFO conspiracy theory", "UAP disclosure"]
 category = "Ufology"
 entry_type = "concept"
 summary = "The military cover-up of exobiology, better known as the UFO cover-up, is the allegation that armed forces and governments hide evidence of extraterrestrial life. Official inquiries from 1994 to 2024 found no such evidence. They and other records show that secret aircraft, balloons and intelligence work were hidden from the public, and the demand for full disclosure continues in the United States Congress."

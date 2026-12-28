@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Dhorme Bible translation", "Bible de la Pléiade", "Bible Dhorme", "Yahweh", "Raëlism"]
 category = "Methodology"
 editorial_pass = "2026-12"
 entry_type = "biographical and methodological"

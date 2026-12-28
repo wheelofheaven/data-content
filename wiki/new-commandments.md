@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["New Commandments", "Ten Commandments"]
 category = "Raëlism"
 entry_type = "concept"
 claim_type = "framework"

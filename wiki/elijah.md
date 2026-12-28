@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Elijah", "Elias (Greek and Latin)", "Ilyās (Arabic)", "Elijah the Tishbite", "Elohim", "Hebrew Bible"]
 image = "https://assets.wheelofheaven.world/images/wiki/elijah-portrait-v1.webp"
 image_avif = "https://assets.wheelofheaven.world/images/wiki/elijah-portrait-v1.avif"
 image_alt = "Elijah in a dark mantle looking across clouded hills."

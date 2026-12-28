@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Sampo", "Sammas", "Sampu", "Kirjokansi (its cover)", "precession"]
 category = "Symbolism & Motifs"
 editorial_pass = "2026-12"
 entry_type = "concept"

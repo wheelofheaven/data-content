@@ -7,7 +7,7 @@ toc = true
 
 [extra]
 summary = "Cosmic pluralism, or the plurality of worlds, is the belief that the universe contains many worlds besides the Earth, usually with living inhabitants. Greek atomists taught it in the 5th century BCE, Plato and Aristotle rejected it, and it became common in Europe after Copernicus. Since the 1990s thousands of planets of other stars have been found, but life is known on the Earth alone."
-keywords = ["cosmic pluralism", "plurality of worlds", "inhabited worlds", "extraterrestrial life debate", "Giordano Bruno", "exoplanets", "Rare Earth hypothesis"]
+keywords = ["cosmic pluralism", "plurality of worlds", "inhabited worlds", "extraterrestrial life debate", "Giordano Bruno", "exoplanets", "Rare Earth hypothesis", "astrobiology", "infinity"]
 same_as = ["https://www.wikidata.org/wiki/Q541598", "https://en.wikipedia.org/wiki/Cosmic_pluralism"]
 category = "Science & Technology"
 editorial_pass = "2026-12"

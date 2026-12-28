@@ -16,7 +16,7 @@ editorial_pass = "2026-12"
 timeline = ["gemini"]
 summary = "The Noahic Covenant is the agreement that God makes in Genesis 9 with Noah, his descendants and every living creature after the Flood. It promises that no flood will destroy the Earth again and has the bow in the cloud as its sign; the same passage allows meat and forbids eating blood and killing people. Jewish tradition connects with it seven laws for all humankind."
 alternative_names = ["Covenant with Noah", "Rainbow covenant", "Berit Noach (Hebrew בְּרִית נֹחַ)"]
-keywords = ["Noahic covenant", "rainbow", "keshet", "berit", "Noahide laws", "Genesis 9"]
+keywords = ["Noahic covenant", "rainbow", "keshet", "berit", "Noahide laws", "Genesis 9", "Elohim"]
 see_also = [
     { title = "Noah", path = "/wiki/noah/", description = "The patriarch with whom the covenant is made, and his story in later tradition." },
     { title = "Great Flood", path = "/wiki/great-flood/", description = "The deluge of Genesis 6–9 and the flood stories related to it." },

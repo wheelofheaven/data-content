@@ -16,7 +16,7 @@ editorial_pass = "2026-12"
 timeline = ["gemini", "cancer"]
 summary = "Noah's Ark is the vessel in which Noah, his family and the animals survive the Flood in Genesis. The text describes a closed, three-level box of wood and pitch, 300 cubits long, and older Mesopotamian flood stories describe round and cube-shaped boats of the same kind. Its landing place was sought on several mountains from antiquity on, and no claimed remains have been confirmed."
 alternative_names = ["Tevat Noach (Hebrew תֵּבַת נֹחַ)", "Kibōtos (Greek κιβωτός)", "Safīnat Nūḥ (Arabic سفينة نوح)"]
-keywords = ["Noah's Ark", "tevah", "gopher wood", "Ark Tablet", "Mount Ararat", "Mount Judi", "Durupınar"]
+keywords = ["Noah's Ark", "tevah", "gopher wood", "Ark Tablet", "Mount Ararat", "Mount Judi", "Durupınar", "Elohim"]
 see_also = [
     { title = "Noah", path = "/wiki/noah/", description = "The patriarch who builds the ark, and his story in later tradition." },
     { title = "Great Flood", path = "/wiki/great-flood/", description = "The deluge of Genesis 6–9 and the flood stories related to it." },

@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Carl Jung", "C. G. Jung", "Carl Gustav Jung", "precession"]
 same_as = ["https://www.wikidata.org/wiki/Q41532", "https://en.wikipedia.org/wiki/Carl_Jung", "https://www.britannica.com/biography/Carl-Jung", "https://viaf.org/viaf/88819182"]
 category = "Methodology"
 editorial_pass = "2026-12"

@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Sacred Geometry", "Sacred proportion", "Divine geometry", "Heilige Geometrie (German)", "Géométrie sacrée (French)", "Plato"]
 same_as = ["https://www.wikidata.org/wiki/Q583915", "https://en.wikipedia.org/wiki/Sacred_geometry"]
 category = "Symbolism & Motifs"
 claim_type = "direct"

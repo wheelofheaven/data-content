@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Third Temple", "Beit HaMikdash HaShlishi", "Future Temple", "creators"]
 same_as = ["https://www.wikidata.org/wiki/Q1415267", "https://en.wikipedia.org/wiki/Third_Temple"]
 category = "Places & Locations"
 entry_type = "place"

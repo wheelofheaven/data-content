@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Wheel of Heaven", "Wheel of the sky", "Galgal (Hebrew)", "Charkh (Persian)", "Elohim hypothesis", "astronomy", "creation"]
 featured_order = 4
 category = "Meta"
 entry_type = "concept"

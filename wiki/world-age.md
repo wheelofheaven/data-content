@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["World Age", "Age of the world", "Cosmic age", "Precessional age", "Zodiacal age", "astronomy"]
 category = "Cosmic Chronology"
 entry_type = "concept"
 claim_type = "direct"

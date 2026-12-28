@@ -7,6 +7,7 @@ toc = true
 aliases = ["/wiki/paul-anthony-wallis/"]
 
 [extra]
+keywords = ["Paul Wallis", "Paul Anthony Wallis", "Christianity", "comparative mythology"]
 same_as = ["https://www.wikidata.org/wiki/Q122853552"]
 category = "Methodology"
 editorial_pass = "2026-12"

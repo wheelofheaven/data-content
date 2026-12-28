@@ -14,7 +14,7 @@ core_versions = { woh-claim-0046 = "0.1.0" }
 editorial_pass = "2026-12"
 summary = "The Tradition is a term used by Wheel of Heaven for knowledge that the Elohim, the creators of humanity in the Raëlian books, are held to have given to early peoples and that teaching lineages passed on, above all the Kabbalah. The capitalized word comes from the French writer Jean Sendy. The article sets it beside the chains of transmission in Judaism, Islam, Hinduism and Chan Buddhism, the perennial philosophy of Ficino, Steuco and Guénon, and the objections of historians."
 alternative_names = ["La Tradition (French)", "Chain of Tradition"]
-keywords = ["Tradition", "Kabbalah", "chain of transmission", "isnad", "perennial philosophy", "René Guénon", "Jean Sendy"]
+keywords = ["Tradition", "Kabbalah", "chain of transmission", "isnad", "perennial philosophy", "René Guénon", "Jean Sendy", "esotericism"]
 see_also = [
     { title = "Kabbalah", path = "/wiki/kabbalah/", description = "The Jewish mystical tradition, its books, schools and modern study." },
     { title = "Jean Sendy", path = "/wiki/jean-sendy/", description = "The French writer who used the word for a teaching handed down from visitors from the sky." },

@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Babel", "Tower of Babel", "Confusion of tongues", "Migdal Bavel (Hebrew)", "Elohim"]
 category = "Events & Narratives"
 entry_type = "event/period"
 claim_type = "direct"

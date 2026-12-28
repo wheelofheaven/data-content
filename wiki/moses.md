@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Moses", "Moshe, Mosheh (Hebrew מֹשֶׁה)", "Mūsā (Arabic موسى)", "Mōysēs (Greek)", "Moshe Rabbenu (Moses our teacher)", "Elohim", "tabernacle"]
 image = "https://assets.wheelofheaven.world/images/wiki/moses-portrait-v1.webp"
 image_avif = "https://assets.wheelofheaven.world/images/wiki/moses-portrait-v1.avif"
 image_alt = "Moses in an ochre mantle against rocky Sinai ridges."

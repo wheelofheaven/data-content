@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Geniocracy", "Géniocratie (French)", "Selective democracy", "Raël"]
 same_as = ["https://www.wikidata.org/wiki/Q1276385", "https://en.wikipedia.org/wiki/Geniocracy"]
 category = "Raëlism"
 entry_type = "concept"

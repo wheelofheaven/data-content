@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Menorah", "Temple menorah", "Seven-branched lampstand", "Golden lampstand", "Hebrew Bible"]
 same_as = ["https://www.wikidata.org/wiki/Q170476", "https://en.wikipedia.org/wiki/Temple_menorah", "https://www.britannica.com/topic/menorah"]
 category = "Symbolism & Motifs"
 editorial_pass = "2026-12"

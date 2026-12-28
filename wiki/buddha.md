@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Buddha", "Siddhārtha Gautama (Sanskrit)", "Siddhattha Gotama (Pali)", "Śākyamuni", "Tathāgata", "prophets"]
 same_as = ["https://www.wikidata.org/wiki/Q9441", "https://en.wikipedia.org/wiki/The_Buddha", "https://www.britannica.com/biography/Buddha-founder-of-Buddhism"]
 category = "Theology & Traditions"
 entry_type = "biographical"

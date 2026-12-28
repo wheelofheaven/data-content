@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Lucifer", "Heōsphoros (Greek Ἑωσφόρος)", "Phosphoros (Greek Φωσφόρος)", "Light-bringer", "Day Star", "Elohim"]
 same_as = ["https://www.wikidata.org/wiki/Q185498", "https://en.wikipedia.org/wiki/Lucifer", "https://www.britannica.com/topic/Lucifer-classical-mythology"]
 category = "Biblical Figures"
 entry_type = "figure"

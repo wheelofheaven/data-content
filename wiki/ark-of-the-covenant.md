@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Ark of the Covenant", "Ark of the Testimony", "Ark of God", "Aron ha-berit (Hebrew)", "Tābūt (Arabic)", "Elohim", "Yahweh"]
 category = "Symbolism & Motifs"
 entry_type = "object"
 claim_type = "direct"

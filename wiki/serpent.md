@@ -15,7 +15,7 @@ core_claim_ids = ["woh-claim-0022"]
 core_versions = { woh-claim-0022 = "0.1.0" }
 summary = "The serpent of Genesis 3 is the animal that speaks to the woman in the garden of Eden and leads her to eat from the forbidden tree. The Hebrew Bible also knows a bronze serpent that heals and the sea serpents Leviathan and Rahab. The identification of the serpent of Eden with the devil is later than Genesis, and scholars still disagree about where the figure came from."
 tldr = "The serpent is the speaking animal of Genesis 3, whom later Jewish and Christian writers identified with the devil."
-keywords = ["Serpent of Eden", "nachash", "Genesis 3", "Leviathan", "Rahab", "Nehushtan", "bronze serpent", "Ophites"]
+keywords = ["Serpent of Eden", "nachash", "Genesis 3", "Leviathan", "Rahab", "Nehushtan", "bronze serpent", "Ophites", "Elohim"]
 alternative_names = ["Nachash (Hebrew)", "Ophis (Greek)", "Serpent of Eden", "Leviathan"]
 see_also = [
     { title = "Adam and Eve", path = "/wiki/adam-and-eve/", description = "The first man and woman of Genesis, to whom the serpent speaks." },

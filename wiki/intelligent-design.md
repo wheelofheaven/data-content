@@ -7,6 +7,7 @@ toc = true
 aliases = ["/intro/intelligent-design/"]
 
 [extra]
+keywords = ["Intelligent Design", "ID", "Design theory", "Elohim"]
 category = "Science & Technology"
 entry_type = "concept"
 claim_type = "direct"

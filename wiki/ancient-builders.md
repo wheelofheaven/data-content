@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Ancient Builders", "Builder race", "Lost-builder theories", "Lost race of builders", "ancient astronaut theory", "ancient Egypt"]
 category = "Peoples & Groups"
 entry_type = "concept"
 claim_type = "direct"

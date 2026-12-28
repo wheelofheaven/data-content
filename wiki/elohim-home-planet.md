@@ -7,6 +7,7 @@ toc = true
 aliases = ["/wiki/planet-of-the-eternals/"]
 
 [extra]
+keywords = ["Elohim Home Planet", "Planet of the Elohim", "Planet of the creators", "Planet of the Eternals", "Raëlism", "Council of the Eternals"]
 category = "Elohim"
 entry_type = "place"
 claim_type = "framework"

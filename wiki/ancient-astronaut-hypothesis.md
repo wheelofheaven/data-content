@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Ancient Astronaut Hypothesis", "Ancient astronaut theory", "Paleocontact hypothesis", "Paleo-SETI", "Ancient aliens (popular)", "Mesopotamia"]
 category = "Methodology"
 entry_type = "concept"
 claim_type = "direct"

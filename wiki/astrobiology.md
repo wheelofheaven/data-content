@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Astrobiology", "Exobiology", "Bioastronomy", "Astrobiologie (French, German)", "astronomy"]
 same_as = ["https://www.wikidata.org/wiki/Q411", "https://en.wikipedia.org/wiki/Astrobiology", "https://www.britannica.com/science/astrobiology"]
 category = "Science & Technology"
 entry_type = "concept"

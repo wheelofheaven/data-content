@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Cosmic Competition", "The parallel humanities", "Competing humanities", "The three worlds", "Raëlism"]
 category = "Cosmology & Framework"
 entry_type = "concept"
 claim_type = "framework"

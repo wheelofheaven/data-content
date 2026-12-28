@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Cyberparadism", "Cyber Paradise", "Cybergenesis", "Neogenesis", "Raëlism"]
 category = "Culture & Aesthetics"
 entry_type = "concept"
 claim_type = "direct"

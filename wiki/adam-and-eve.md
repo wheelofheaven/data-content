@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Adam and Eve", "Adam", "Eve", "אָדָם וְחַוָּה", "Adam and Chavvah (Hebrew)", "Elohim", "Hebrew Bible", "creation"]
 same_as = ["https://www.wikidata.org/wiki/Q58701", "https://en.wikipedia.org/wiki/Adam_and_Eve", "https://www.britannica.com/biography/Adam-and-Eve-biblical-literary-figures", "https://viaf.org/viaf/62342107"]
 category = "Biblical Figures"
 entry_type = "figure"

@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Cosmic Chain", "Chain of creators", "Cycle of creators", "Cosmic evolution", "creation"]
 category = "Cosmology & Framework"
 entry_type = "concept"
 claim_type = "framework"

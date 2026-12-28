@@ -16,7 +16,7 @@ timeline = ["leo", "cancer", "gemini", "taurus", "aries", "pisces", "aquarius"]
 summary = "The tree of life is one of two named trees in the garden of Eden in Genesis 2 and 3. Whoever eats from it lives forever, and the first humans are sent away so that they cannot reach it. Proverbs uses the phrase as an image of wisdom, Revelation promises the tree to the faithful, and Kabbalah gives the name to one of the ten powers of God, which are themselves drawn as a tree."
 alternative_names = ["Etz ha-ḥayyim (Hebrew)", "Xylon tēs zōēs (Greek)", "Lignum vitae (Latin)"]
 same_as = ["https://www.wikidata.org/wiki/Q4746911", "https://en.wikipedia.org/wiki/Tree_of_life_%28biblical%29"]
-keywords = ["Tree of Life", "etz ha-chayim", "Genesis 2:9", "Genesis 3:22", "Garden of Eden", "Assyrian sacred tree", "sefirot", "Revelation 22"]
+keywords = ["Tree of Life", "etz ha-chayim", "Genesis 2:9", "Genesis 3:22", "Garden of Eden", "Assyrian sacred tree", "sefirot", "Revelation 22", "Elohim"]
 see_also = [
     { title = "Tree of the Knowledge of Good and Evil", path = "/wiki/tree-of-the-knowledge-of-good-and-evil/", description = "The other named tree of the garden, and the forbidden one." },
     { title = "Eden", path = "/wiki/eden/", description = "The garden in which both trees stand." },

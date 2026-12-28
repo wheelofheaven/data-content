@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Biglino Method", "Fare finta che…", "Let's pretend", "Elohim", "Yahweh"]
 category = "Methodology"
 editorial_pass = "2026-12"
 entry_type = "concept"

@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Genesis Toolbox", "Genesis toolkit", "genetic engineering"]
 editorial_pass = "2026-12"
 claim_type = "framework"
 core_claim_ids = ["woh-claim-0039", "woh-claim-0059", "woh-claim-0065"]

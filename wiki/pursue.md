@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["PURSUE", "UAP files", "UFO files", "UAP disclosure"]
 category = "Ufology"
 entry_type = "concept"
 claim_type = "direct"

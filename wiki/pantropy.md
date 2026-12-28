@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Pantropy", "Panatropy", "genetic engineering"]
 same_as = ["https://www.wikidata.org/wiki/Q3362485", "https://en.wikipedia.org/wiki/Pantropy"]
 editorial_pass = "2026-12"
 claim_type = "direct"

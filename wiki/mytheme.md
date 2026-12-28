@@ -8,7 +8,7 @@ toc = true
 [extra]
 summary = "Mytheme is the term of the French anthropologist Claude Lévi-Strauss for the unit from which a myth is built. In his method of 1955 the unit is a bundle of similar relations found at different points of a story, and the meaning of the myth lies in how the bundles are combined. In later and looser use the word often means any recurring motif."
 tldr = "A mytheme is the unit of myth in Claude Lévi-Strauss's structural analysis; in looser use, any recurring mythological motif."
-keywords = ["mytheme", "Claude Lévi-Strauss", "structural anthropology", "structuralism", "mythological motif", "Oedipus myth"]
+keywords = ["mytheme", "Claude Lévi-Strauss", "structural anthropology", "structuralism", "mythological motif", "Oedipus myth", "comparative mythology", "folklore"]
 same_as = ["https://www.wikidata.org/wiki/Q253855", "https://en.wikipedia.org/wiki/Mytheme"]
 editorial_pass = "2026-12"
 category = "Symbolism & Motifs"

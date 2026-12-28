@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Hamlet's Mill", "Die Mühle des Hamlet", "Il mulino di Amleto", "comparative mythology", "folklore"]
 same_as = ["https://www.wikidata.org/wiki/Q16840912", "https://en.wikipedia.org/wiki/Hamlet%27s_Mill"]
 category = "Texts & Sources"
 editorial_pass = "2026-12"

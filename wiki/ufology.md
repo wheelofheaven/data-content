@@ -7,6 +7,7 @@ toc = true
 aliases = ["/intro/ufology/"]
 
 [extra]
+keywords = ["Ufology", "UFO studies", "UAP studies", "Ufologie (French, German)", "Raëlism"]
 same_as = ["https://www.wikidata.org/wiki/Q219611", "https://en.wikipedia.org/wiki/Ufology"]
 category = "Ufology"
 entry_type = "concept"

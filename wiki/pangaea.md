@@ -8,7 +8,7 @@ toc = true
 [extra]
 summary = "Pangaea is the supercontinent that joined nearly all of the Earth's land from about 320 to about 200 million years ago. Alfred Wegener proposed in 1912 that the continents had once been one, and plate tectonics confirmed it in the 1960s. Its breakup opened the Atlantic and Indian oceans and continues today."
 tldr = "Pangaea is the supercontinent of about 320 to 200 million years ago whose breakup produced today's continents."
-keywords = ["Pangaea", "Pangea", "supercontinent", "continental drift", "Alfred Wegener", "plate tectonics", "Laurasia", "Gondwana", "Panthalassa", "Tethys"]
+keywords = ["Pangaea", "Pangea", "supercontinent", "continental drift", "Alfred Wegener", "plate tectonics", "Laurasia", "Gondwana", "Panthalassa", "Tethys", "Flood"]
 same_as = ["https://www.wikidata.org/wiki/Q4398", "https://en.wikipedia.org/wiki/Pangaea", "https://www.britannica.com/place/Pangea"]
 image = "https://assets.wheelofheaven.world/images/wiki/pangaea-supercontinent-v1.webp"
 image_avif = "https://assets.wheelofheaven.world/images/wiki/pangaea-supercontinent-v1.avif"

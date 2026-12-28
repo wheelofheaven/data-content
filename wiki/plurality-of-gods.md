@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Plurality of Gods", "Plurality of the gods", "Divine plurality", "Many gods", "Elohim", "Latter-day Saints"]
 category = "Cosmology & Framework"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0009", "woh-claim-0011"]

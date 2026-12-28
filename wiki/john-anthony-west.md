@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["John Anthony West", "John West", "J. A. West", "symbolism"]
 same_as = ["https://www.wikidata.org/wiki/Q6219218", "https://en.wikipedia.org/wiki/John_Anthony_West", "https://viaf.org/viaf/47643302"]
 category = "Methodology"
 editorial_pass = "2026-12"

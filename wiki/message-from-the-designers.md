@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Message from the Designers", "The Raëlian Messages", "The Final Message", "The True Face of God", "Elohim"]
 core_claim_ids = ["woh-claim-0001"]
 core_versions = { woh-claim-0001 = "1.0.0" }
 category = "Raëlism"

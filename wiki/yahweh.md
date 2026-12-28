@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Yahweh", "YHWH", "יהוה (Hebrew)", "the tetragrammaton", "Yah, Yahu (short forms)", "Raëlism", "divine council"]
 same_as = ["https://www.wikidata.org/wiki/Q766677", "https://en.wikipedia.org/wiki/Yahweh", "https://www.britannica.com/topic/Yahweh", "https://viaf.org/viaf/529159234869003372966"]
 featured_order = 2
 category = "Elohim"

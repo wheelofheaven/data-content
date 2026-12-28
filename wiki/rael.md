@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Raël", "Claude Vorilhon", "Rael", "Claude Celler", "Elohim", "embassy", "prophets"]
 same_as = ["https://www.wikidata.org/wiki/Q1190688", "https://en.wikipedia.org/wiki/Ra%C3%ABl", "https://viaf.org/viaf/85463355"]
 category = "Raëlism"
 entry_type = "figure"

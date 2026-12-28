@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Golden Age", "Golden race", "Age of Kronos", "Age of Saturn", "Aurea aetas", "Hinduism"]
 same_as = ["https://www.wikidata.org/wiki/Q238526", "https://en.wikipedia.org/wiki/Golden_Age"]
 category = "Cosmic Chronology"
 entry_type = "concept"

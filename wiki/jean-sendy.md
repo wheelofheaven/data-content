@@ -11,7 +11,7 @@ category = "Methodology"
 editorial_pass = "2026-12"
 entry_type = "biographical"
 claim_type = "direct"
-keywords = ["Jean Sendy", "Dimitri Abelson", "La lune, clé de la Bible", "L'Ère du Verseau", "Those Gods Who Made Heaven and Earth", "ancient astronauts", "Elohim plural"]
+keywords = ["Jean Sendy", "Dimitri Abelson", "La lune, clé de la Bible", "L'Ère du Verseau", "Those Gods Who Made Heaven and Earth", "ancient astronauts", "Elohim plural", "Hebrew Bible"]
 core_claim_ids = ["woh-claim-0064", "woh-claim-0072"]
 core_versions = { woh-claim-0064 = "0.1.0", woh-claim-0072 = "0.2.0" }
 alternative_names = ["Dimitri Abelson (birth name)"]

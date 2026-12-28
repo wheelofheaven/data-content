@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Forerunners", "Forerunner", "Precursor", "Prodromos (Greek πρόδρομος)", "Bahá'í"]
 editorial_pass = "2026-12"
 claim_type = "speculative"
 core_claim_ids = ["woh-claim-0052"]

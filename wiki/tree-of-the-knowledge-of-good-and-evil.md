@@ -7,6 +7,7 @@ aliases = ["/wiki/tree-of-knowledge/"]
 toc = true
 
 [extra]
+keywords = ["Tree of the Knowledge of Good and Evil", "Tree of Knowledge", "עֵץ הַדַּעַת טוֹב וָרָע", "ʿetz ha-daʿat tov va-raʿ", "Forbidden tree", "Elohim"]
 same_as = ["https://www.wikidata.org/wiki/Q639789", "https://en.wikipedia.org/wiki/Tree_of_the_knowledge_of_good_and_evil", "https://www.britannica.com/topic/tree-of-knowledge"]
 editorial_pass = "2026-12"
 claim_type = "direct"

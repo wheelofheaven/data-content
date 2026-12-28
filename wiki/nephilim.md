@@ -9,7 +9,7 @@ aliases = ["/wiki/sons-of-elohim/"]
 [extra]
 summary = "The Nephilim are figures of the Hebrew Bible. Genesis 6:4 places them on the earth in the days when the 'sons of God' had children with human women, and in Numbers 13:33 Israelite scouts claim to have seen them in Canaan. The Greek translators called them giants, and early Jewish writings such as 1 Enoch and Jubilees made them the violent offspring of fallen heavenly beings."
 tldr = "Mighty figures of Genesis 6:4 and Numbers 13:33, called giants in the Greek Bible and usually understood as the children of the 'sons of God' and human women."
-keywords = ["Nephilim", "Genesis 6", "giants", "sons of God", "benei ha-Elohim", "Nephilim vs Watchers", "Anakim", "Rephaim"]
+keywords = ["Nephilim", "Genesis 6", "giants", "sons of God", "benei ha-Elohim", "Nephilim vs Watchers", "Anakim", "Rephaim", "Elohim", "Flood"]
 same_as = ["https://www.wikidata.org/wiki/Q747737", "https://en.wikipedia.org/wiki/Nephilim"]
 category = "Peoples & Groups"
 entry_type = "people group"

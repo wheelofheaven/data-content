@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Sodom and Gomorrah", "Cities of the Plain", "Sodoma and Gomorra (Greek)", "People of Lot (Qur'an)", "creators", "Abraham"]
 same_as = ["https://www.wikidata.org/wiki/Q180141", "https://en.wikipedia.org/wiki/Sodom_and_Gomorrah", "https://www.britannica.com/place/Sodom-and-Gomorrah"]
 category = "Events & Narratives"
 entry_type = "event/period"

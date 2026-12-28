@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Great Return", "Return of the Elohim", "Arrival of the Elohim", "world ages"]
 redirect_to = { title = "Embassy", path = "/wiki/embassy/" }
 category = "Events & Narratives"
 entry_type = "event"

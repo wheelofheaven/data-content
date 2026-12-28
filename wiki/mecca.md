@@ -14,7 +14,7 @@ category = "Places & Locations"
 entry_type = "place"
 summary = "Mecca is a city in western Saudi Arabia and the holiest city of Islam. Muslims pray toward the Kaaba in its great mosque and make the pilgrimage to it. By Muslim tradition Muhammad was born there about 570 CE and took the city for Islam in 630."
 timeline = ["pisces"]
-keywords = ["Mecca", "Makkah", "Kaaba", "Black Stone", "hajj", "umrah", "qibla", "Quraysh", "Macoraba", "Great Mosque of Mecca"]
+keywords = ["Mecca", "Makkah", "Kaaba", "Black Stone", "hajj", "umrah", "qibla", "Quraysh", "Macoraba", "Great Mosque of Mecca", "Abraham"]
 alternative_names = ["Makkah", "Makka", "Bakka", "Umm al-Qurā", "مكة"]
 see_also = [
     { title = "Muhammad", path = "/wiki/muhammad/", description = "The prophet of Islam and the sources for his life." },

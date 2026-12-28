@@ -10,7 +10,7 @@ category = "Methodology"
 editorial_pass = "2026-12"
 entry_type = "concept"
 claim_type = "direct"
-keywords = ["Jean Sendy", "conditions of coherence", "L'Ère du Verseau", "biblical interpretation", "ancient astronauts", "literal reading"]
+keywords = ["Jean Sendy", "conditions of coherence", "L'Ère du Verseau", "biblical interpretation", "ancient astronauts", "literal reading", "Hebrew Bible"]
 core_claim_ids = ["woh-claim-0064"]
 core_versions = { woh-claim-0064 = "0.1.0" }
 alternative_names = ["Sendy's five conditions"]

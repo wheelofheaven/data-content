@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Ezekiel", "Yeḥezqel (Hebrew יְחֶזְקֵאל)", "Iezekiēl (Greek)", "Ezechiel", "Ḥizqīl (Arabic)", "Elohim", "Hekhalot"]
 image = "https://assets.wheelofheaven.world/images/wiki/ezekiel-portrait-v1.webp"
 image_avif = "https://assets.wheelofheaven.world/images/wiki/ezekiel-portrait-v1.avif"
 image_alt = "Ezekiel beside a reed-lined canal with mudbrick buildings in the distance."

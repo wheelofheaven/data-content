@@ -15,7 +15,7 @@ category = "Peoples & Groups"
 entry_type = "people"
 summary = "The Hebrews (ʿivrim) are the people of ancient Israel and their ancestors, under a name that the Hebrew Bible uses 34 times, mostly in dealings with foreigners. The origin of the word is disputed, as is its relation to the ḫabiru or ʿapiru of Near Eastern texts. A people called Israel is first named outside the Bible in an Egyptian inscription of about 1208 BCE."
 tldr = "The people of ancient Israel and their ancestors, under a name the Hebrew Bible uses mostly in dealings with foreigners."
-keywords = ["Hebrews", "Hebrew people", "ivri", "Israelites", "Judeans", "Samaritans", "Habiru", "Apiru", "Merneptah Stele", "origins of Israel", "Eber"]
+keywords = ["Hebrews", "Hebrew people", "ivri", "Israelites", "Judeans", "Samaritans", "Habiru", "Apiru", "Merneptah Stele", "origins of Israel", "Eber", "Abraham"]
 alternative_names = ["ʿIvrim (Hebrew עִבְרִים)", "ʿIvri (singular)", "Hebraioi (Greek)", "Hebraei (Latin)"]
 see_also = [
     { title = "Hebrew", path = "/wiki/hebrew/", description = "The language that bears the name of the people." },

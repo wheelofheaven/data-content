@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Infinity", "The infinite", "Apeiron (Greek)", "Infinitas (Latin)", "Raëlism"]
 same_as = ["https://www.wikidata.org/wiki/Q205", "https://en.wikipedia.org/wiki/Infinity", "https://www.britannica.com/topic/infinity-mathematics", "https://plato.stanford.edu/entries/infinity/"]
 category = "Cosmology & Framework"
 entry_type = "concept"

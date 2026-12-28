@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Raëlian Symbol of Infinity", "Raëlian emblem", "Symbol of Infinity", "embassy"]
 category = "Symbolism & Motifs"
 entry_type = "concept"
 claim_type = "framework"

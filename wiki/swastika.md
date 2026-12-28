@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["Swastika", "स्वस्तिक", "Svastika", "Gammadion", "Fylfot", "Raëlism"]
 same_as = ["https://www.wikidata.org/wiki/Q45513", "https://en.wikipedia.org/wiki/Swastika", "https://www.britannica.com/topic/swastika"]
 category = "Symbolism & Motifs"
 entry_type = "concept"

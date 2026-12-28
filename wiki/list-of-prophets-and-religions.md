@@ -6,6 +6,7 @@ template = "wiki-page.html"
 toc = true
 
 [extra]
+keywords = ["List of prophets and religions", "List of founders of religions", "Elohim"]
 category = "Reference Lists"
 editorial_pass = "2026-12"
 entry_type = "reference list"
