@@ -1,377 +1,296 @@
 +++
 title = "Babel"
 slug = "babel"
-description = "Babel (Hebrew: בָּבֶל, Bavel) is the Tower of Babel episode of Genesis 11:1-9. In the Wheel of Heaven framework it is read as a post-flood recovery project: the Eden-lineage survivors of the Great Flood, still working with the exiled Lucifer faction of creators, rebuilt a technological civilization and began building toward the heavens — an enormous rocket meant to carry a human delegation to the creators' home world to seek the Council's pardon. The home-world Council of the Eternals, alarmed that the population it had tried to destroy in the Flood had not only survived but was reaching for space, intervened: it scattered the scientific elite, confounded the single language, and destroyed the project's instruments. On this reading the Tower is a peace offering rather than an act of defiance, and the Council's surprise at it shows it was never party to the private covenant the exiled creators had struck with Noah."
+description = "Babel in Genesis 11 is the city where one language became many. The Tower of Babel story, its Babylonian background, its parallels and how it has been read."
 template = "wiki-page.html"
 toc = true
 
 [extra]
 category = "Events & Narratives"
-editorial_pass = "2026-07"
 entry_type = "event/period"
-claim_type = "framework"
+claim_type = "direct"
 core_claim_ids = ["woh-claim-0017"]
 core_versions = { woh-claim-0017 = "0.1.0" }
-alternative_names = ["the Tower of Babel", "*Migdal Bavel* (מִגְדַּל בָּבֶל)", "*Bavel* (בָּבֶל)", "*Bab-ilu* (Akkadian: 'gate of the god')", "the Babel project", "the Babel event", "the Confounding of Tongues", "the Confusion of Languages"]
+editorial_pass = "2026-12"
 timeline = ["gemini"]
+summary = "Babel is the city of Genesis 11:1–9, where a humankind of one language builds a city and a tower until God confuses its speech and scatters it over the earth. The name is the Hebrew name of Babylon, and most scholars connect the tower with the ziggurat Etemenanki. The story has been read as a lesson about pride, a criticism of empire and an account of how the world's languages and cultures began."
+alternative_names = ["Tower of Babel", "Confusion of tongues", "Migdal Bavel (Hebrew)"]
 see_also = [
-    { title = "Great Flood", path = "wiki/great-flood", description = "The prior Council reset; Babel is the next intervention against renewed human advancement." },
-    { title = "Noahic Covenant", path = "wiki/noahic-covenant", description = "The private post-flood pact whose local character Babel exposes." },
-    { title = "Sodom and Gomorrah", path = "wiki/sodom-and-gomorrah", description = "The later strike, distinguished from Babel as suppression of rebellion rather than refusal of reconciliation." },
-    { title = "Theomachy", path = "wiki/theomachy", description = "The wider Elohim political conflict the Babel intervention belongs to." },
-    { title = "Yahweh", path = "wiki/yahweh", description = "Speaks the plural 'let us go down' that triggers the Babel dispersal." },
-    { title = "The Alliance", path = "wiki/the-alliance", description = "The cross-civilizational body whose peace-offering the Babel tower was." },
+    { title = "Great Flood", path = "/wiki/great-flood/", description = "The story that comes before Babel in Genesis." },
+    { title = "Noah", path = "/wiki/noah/", description = "The ancestor of the peoples who are scattered." },
+    { title = "Genesis", path = "/wiki/genesis/", description = "The book that contains the story." },
+    { title = "Book of Jubilees", path = "/wiki/book-of-jubilees/", description = "An early retelling, in which a wind overthrows the tower." },
+    { title = "Hebrew", path = "/wiki/hebrew/", description = "The language long believed to be older than Babel." },
+    { title = "Sodom and Gomorrah", path = "/wiki/sodom-and-gomorrah/", description = "Another judgment on cities in Genesis." },
+    { title = "Age of Gemini", path = "/timeline/age-of-gemini/", description = "The world age in which the site places the episode." },
+]
+references = [
+    { id = "genesis", locator = "Genesis 1:26; 3:22; 9:1; 10:5–25; 11:1–26; 12:2", note = "Wheel of Heaven translation from the Hebrew." },
+    { id = "skinner-genesis-icc", locator = "pp. 223–231", note = "Read directly. Also the source here for the views of Hermann Gunkel and Bernhard Stade." },
+    { title = "The Tower of Babel, Bible Odyssey (Society of Biblical Literature)", author = "Jan Christian Gertz", date = "2017", url = "https://bibleodyssey.org/passages/main-articles/the-tower-of-babel-gen-111-9", note = "Read directly." },
+    { title = "The Mesopotamian Influence behind the Tower of Babel, Bible Odyssey (Society of Biblical Literature)", author = "Christoph Uehlinger", date = "2020", url = "https://www.bibleodyssey.org/articles/the-mesopotamian-influence-behind-the-tower-of-babel/", note = "Read directly. A short account by the author of the monograph Weltreich und „eine Rede“ (1990)." },
+    { title = "The Tower of Babel: A Polemic against Marduk's Temple Esagil, TheTorah.com", author = "Takayoshi M. Oshima", date = "2022", url = "https://www.thetorah.com/article/the-tower-of-babel-a-polemic-against-marduks-temple-esagil", note = "Read directly. Also the source here for the views of Ran Zadok and Claus Westermann." },
+    { title = "Septuagint, Genesis 11, in the translation of Lancelot Brenton", date = "1851", locator = "Genesis 11:9", url = "https://ebible.org/eng-Brenton/GEN11.htm", note = "Read directly." },
+    { title = "The Tower of Babylon Stele Found in Babylon, Iraq 85", author = "Olof Pedersén", date = "2023", locator = "pp. 179–191", url = "https://doi.org/10.1017/irq.2024.4", note = "Read in the open-access version." },
+    { title = "Royal Inscriptions of Babylonia online, Babylon 7", author = "Jamie Novotny and Frauke Weiershäuser", locator = "Nabopolassar 6; Nebuchadnezzar II 1 and 27", url = "https://oracc.museum.upenn.edu/ribo/babylon7/Q005365", note = "Read directly." },
+    { title = "Histories, translated by G. C. Macaulay", author = "Herodotus", date = "c. 430 BCE", locator = "1.179–181", url = "https://www.gutenberg.org/ebooks/2707", note = "Read directly." },
+    { id = "the-electronic-text-corpus-of-sumerian-literature", locator = "Enmerkar and the Lord of Aratta (t.1.8.2.3), lines 134–155", note = "Read directly." },
+    { title = "History Begins at Sumer", author = "Samuel Noah Kramer", date = "1956", locator = "ch. 25", url = "https://archive.org/details/in.gov.ignca.15629", note = "Read directly. His later translation, in the Journal of the American Oriental Society 88 (1968), pp. 108–111, is known here through citations." },
+    { title = "Sargon II 43, cylinder inscription from Dūr-Šarrukīn, Royal Inscriptions of the Neo-Assyrian Period online", author = "Grant Frame", date = "2019", locator = "lines 72–74", url = "https://oracc.museum.upenn.edu/rinap/rinap2/Q006524", note = "Read directly." },
+    { title = "Folk-lore in the Old Testament, vol. 1", author = "James George Frazer", date = "1918", locator = "pp. 362–387", url = "https://archive.org/details/folkloreinoldtes01fraz_1", note = "Read directly." },
+    { id = "book-of-jubilees", locator = "Jubilees 10:18–27; 12:25–26", note = "Quoted from the Wheel of Heaven translation of a 15th-century Ge'ez manuscript. Provisional." },
+    { id = "charles-apocrypha-pseudepigrapha", locator = "vol. 2, Sibylline Oracles 3:97–107; 3 Baruch 3:5–8", note = "Read directly." },
+    { id = "the-chaldean-account-of-genesis", locator = "3:28", note = "For the passage of Abydenus, in I. P. Cory's translation." },
+    { title = "On the Confusion of Tongues", author = "Philo of Alexandria", date = "1st c. CE", locator = "1–9", url = "https://www.earlyjewishwritings.com/text/philo/book15.html", note = "Read directly in C. D. Yonge's translation." },
+    { title = "Jewish Antiquities, translated by William Whiston", author = "Flavius Josephus", date = "c. 94 CE", locator = "1.4.1–3", url = "https://www.gutenberg.org/ebooks/2848", note = "Read directly." },
+    { title = "The Reception History of the Tower of Babel, Bible Odyssey (Society of Biblical Literature)", author = "Phillip Michael Sherman", date = "2017", url = "https://www.bibleodyssey.org/articles/the-reception-history-of-the-tower-of-babel/", note = "Read directly. Also the source here for Genesis Rabbah 38." },
+    { title = "Babylonian Talmud, Sanhedrin 109a, Soncino translation", url = "https://halakhah.com/sanhedrin/sanhedrin_109.html", note = "Read directly." },
+    { title = "The Legends of the Jews, vol. 1", author = "Louis Ginzberg", date = "1909", locator = "pp. 179–181", url = "https://www.gutenberg.org/ebooks/1493", note = "Read directly." },
+    { title = "The History of al-Ṭabarī, vol. 2: Prophets and Patriarchs, translated by William M. Brinner", author = "al-Ṭabarī", date = "1987", locator = "pp. 107–108", note = "Read directly." },
+    { title = "Acts 2:4–11; Ether 1; Qur'an 28:38 and 40:36–37", url = "/library/acts/", note = "Acts in the American Standard Version; the Book of Ether in the Book of Mormon; the Qur'an from the Arabic text, in a plain rendering." },
+    { id = "city-of-god", locator = "16.4; 16.10–11", note = "Read directly in Marcus Dods's translation." },
+    { title = "Paradiso, translated by Henry Wadsworth Longfellow", author = "Dante Alighieri", date = "c. 1320", locator = "canto 26, lines 124–126", url = "https://www.gutenberg.org/ebooks/1003", note = "Read directly." },
+    { title = "Lectures on the Science of Language", author = "F. Max Müller", date = "1861", locator = "lecture 4", url = "https://www.gutenberg.org/ebooks/32856", note = "Read directly. Also the source here for Leibniz." },
+    { title = "The Comparative Method, in The Handbook of Historical Linguistics", author = "Robert L. Rankin", date = "2003", locator = "pp. 183–212, section 11", url = "https://lx.berkeley.edu/sites/default/files/rankin_comparative_method.pdf", note = "Read directly." },
+    { title = "The Tower of Babel, 1563, Gemäldegalerie 1026", author = "Kunsthistorisches Museum, Vienna", url = "https://www.khm.at/en/objectdb/detail/323/", note = "Collection record, read directly." },
+    { title = "The Ziggurat of Babel: Why YHWH Descends but Does Not Stay, TheTorah.com", author = "John H. Walton", date = "2026", url = "https://www.thetorah.com/article/the-ziggurat-of-babel-why-yhwh-descends-but-does-not-stay", note = "Read directly." },
+    { title = "Reclaiming Babel: Diversity and God's Original Design (interview), Trinity Church Wall Street", author = "Theodore Hiebert", date = "2026", url = "https://trinitychurchnyc.org/stories-news/reclaiming-babel-diversity-and-gods-original-design", note = "Read directly. Summarizes the argument of his article in the Journal of Biblical Literature 126 (2007), pp. 29–58, which was not consulted." },
+    { title = "Linguistic Incommensurability at the Tower of Babel, Scottish Journal of Theology 78/2", author = "Brian Hughes", date = "2025", note = "Known from its published abstract." },
+    { id = "sendy-ces-dieux", locator = "ch. 35", note = "Cited through the article Sendy and the Raëlian Messages on this site." },
+    { id = "the-book-which-tells-the-truth", locator = "2:72–78", note = "The dictated Message on the tower." },
+    { title = "Geography 16.1.5", author = "Strabo", url = "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/16A*.html", note = "Read in the Loeb translation by H. L. Jones." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Post-flood narrative event; a human-and-exiled-creator space project read as a bid for reconciliation, and the home-world Council intervention that ended it"],
-    ["chronology", "Late Age of Gemini (c. 6,690 BCE onward in the corpus chronology); after the Great Flood and the Noahic covenant; before the long Taurus-age quiet that preceded the Sodom and Gomorrah strike"],
-    ["location", "The land of Shinar (biblical) — ancient Sumer, in the alluvial plain of the lower Tigris and Euphrates; the principal site corresponds to the Babylon-Babel area of southern Mesopotamia"],
-    ["participants", "The post-flood Eden-lineage humans (the source's 'people of Israel', the population that, through the unions of the sons of Elohim with the daughters of men, became the Jewish people); the exiled Lucifer faction of creators; the home-world Council of the Eternals (the intervening party)"],
-    ["purpose_of_the_tower", "A peace offering: the alliance's attempt to argue the human creation's case before the Council by sending a delegation of humans to the home world to show they were intelligent, peaceful and grateful — and to win a pardon"],
-    ["technological_character", "An interstellar-capable spacecraft (the source's 'immense rocket'); on the corpus reading a second-generation craft following earlier interplanetary ones, with the Tower being either the craft itself or its launch facility"],
-    ["council_intervention", "(1) scattering of the scientific elite across the post-flood continents; (2) destruction of the research materials and instruments; (3) fragmentation of the single language into mutually unintelligible tongues; (4) termination of the space program"],
-    ["consequence", "The exiled Lucifer faction turns from peaceful dissent toward open rebellion; a long quiet across most of the Age of Taurus before the Sodom rebellion"],
-    ["distinguished_from", "The Great Flood (the earlier Gemini-age strike); the Sodom and Gomorrah strike (the later Taurus-age one — a military strike against rebellion, not a dispersal against reconciliation); the broader Theomachy (of which Babel is one phase); and the conventional reading of Babel as defiance (the framework reads it as a peace offering)"],
-    ["status_in_source_material", "Well documented; the Yahweh passage in the 'Tower of Babel' section of *The Book Which Tells the Truth* states the framework's core content directly"],
-    ["principal_text", "*The Book Which Tells the Truth* (1974), 'The Tower of Babel' section (the principal Yahweh passage); developed in the corpus's Age of Gemini material with Hebrew exegesis, the Enmerkar parallel, and the wider narrative-arc context"],
+    ["type", "Biblical narrative of origins"],
+    ["main_text", "Genesis 11:1–9"],
+    ["setting", "The land of Shinar (Babylonia), after the Flood"],
+    ["hebrew_name", "בָּבֶל (*Bavel*), the name of Babylon"],
+    ["babylonian_name", "*Bāb-ili*, understood as “gate of the god”"],
+    ["building_often_compared", "Etemenanki, the ziggurat of Marduk in Babylon"],
+    ["later_retellings", "Jubilees 10; Josephus, Antiquities 1.4; Genesis Rabbah 38"],
 ]
 +++
 
-**Babel** (Hebrew: בָּבֶל, *Bavel*) is the Tower of Babel episode of
-[Genesis](../genesis/) 11:1–9: a people of one language settle in the plain of
-Shinar, set out to build a city and a tower "whose top may reach unto heaven,"
-and are scattered when their speech is confounded. In the Wheel of Heaven
-framework the episode is read as a post-flood recovery project. The Eden-lineage
-survivors of the [Great Flood](../great-flood/), still working with the exiled
-[Lucifer](../lucifer/) faction of creators who had preserved them, rebuilt a
-technological civilization and began to reach for space — building, on the
-source's account, an enormous rocket meant to carry a human delegation to the
-creators' home world. The home-world [Council of the Eternals](../council-of-the-eternals/),
-alarmed that the population it had tried to erase in the Flood had not only
-survived but was approaching interstellar travel, intervened to break the
-project up. On this reading the Tower is a peace offering rather than an act of
-defiance, and the Council's surprise at it shows that the home world had never
-been party to the private covenant the exiled creators struck with
-[Noah](../noah/).
-
-## Etymology and naming
-
-The place name is glossed inside the text itself. Genesis 11:9 derives *Bavel*
-from the verb בָּלַל (*balal*, "to confuse, to mix"): the name is given
-"because Yahweh did there confound the language of all the earth." This is folk
-etymology — a sound-play rather than a true derivation — but it fixes the
-meaning the Hebrew tradition attached to the name: the place of the confusion of
-tongues.
-
-The older Akkadian etymology runs differently. *Bāb-ilu* (singular) or
-*Bāb-ilāni* (plural) means "gate of the god" or "gate of the gods" — *bāb*,
-"gate," plus *ilu / ilāni*, "god / gods." Paul Anthony Wallis notes in
-*Escaping from Eden* (2020) that if *el* is read as short for *Elohim*, the name
-resolves as "gate for the Elohim," which fits the framework's reading of the
-structure as a gateway between Earth and the home world rather than a cult
-tower. The two etymologies are complementary rather than rival: the Akkadian
-preserves the project's original purpose, the Hebrew preserves what the
-Council's intervention made of it.
-
-*Migdal Bavel* ("Tower of Babel") names the built structure specifically —
-*migdal*, "tower," read by the corpus as the rocket or its launch facility. The
-traditional Christian label "the Confusion of Tongues" names only the linguistic
-component of the event. The corpus uses **Babel** for the whole episode and
-**Tower of Babel** when the craft itself is in view.
-
-## The Genesis 11 narrative
-
-{% <library book="genesis-woh" chapter={11} verse={1}> %}
-The whole land was of one lip and one set of words.
-{% </library> %}
-
-The account is compact — nine verses closing the primeval history before the
-story narrows to Abraham. Its beats:
-
-- **One language (11:1).** After the Flood "the whole earth was of one language,
-  and of one speech."
-- **Shinar and the bricks (11:2–3).** Migrants settle in the plain of Shinar and
-  master kiln-fired brick and bitumen — the building technology of early
-  Mesopotamia.
-- **The city and the tower (11:4).** They resolve to build "a city and a tower,
-  whose top may reach unto heaven," to make a name and to keep from being
-  scattered.
-- **The descent (11:5–6).** "The Lord came down to see," and observes that "the
-  people is one, and they have all one language ... and now nothing will be
-  restrained from them, which they have imagined to do."
-- **The confounding (11:7–8).** "Let us go down, and there confound their
-  language" — and the builders are scattered "upon the face of all the earth."
-- **The name (11:9).** The place is called Babel, "because the Lord did there
-  confound the language of all the earth."
-
-## The Wheel of Heaven reading
-
-The framework takes Genesis 11 as a compressed, partly misremembered record of a
-real event, and reads its details operationally, following the articulation in
-*The Book Which Tells the Truth*.
-
-**A recovery, not a first ascent.** The one language of verse 1 is the surviving
-speech of the drowned [Eden](../eden/) civilization, carried through the Flood by
-the few who came through it. Under the continuing tutelage of the exiled
-creators, the Eden lineage rebuilt quickly — agriculture, cities, writing — and
-the unity of language is what let the recovery become a coordinated technical
-project rather than scattered local effort.
-
-**The tower as a spacecraft.** The principal source is a passage Yahweh delivers
-in the "Tower of Babel" section:
-
-> *"But the most intelligent people, the people of Israel, were making such
-> progress that they soon undertook to launch into the conquest of space, helped
-> by the exiled creators. The latter wanted men to go to the creators' planet in
-> order to obtain their forgiveness by showing that men were intelligent and
-> scientific but grateful and peaceful. So they built an immense rocket: the
-> Tower of Babel."* (TBWTT-2:72)
-
-"An immense rocket" is the source's own gloss on the *migdal*. On the corpus
-reading the Tower is an interstellar craft — or the facility that would launch
-one — not a ziggurat; the Hebrew *ve-rosho va-shamayim*, "its top in the
-heavens," is taken for once at face value, a structure built to reach beyond the
-atmosphere. The "people of Israel" here is the population made by the creator team in the
-land of Israel; the canon calls the Jews the creators' descendants through the
-unions of the sons of Elohim with the daughters of men (ETTMTTP-2:104), and Raël,
-in his commentary, says that population became the Jewish people (LWTE-1:17–18); two paragraphs later it calls the scattered builders "the Jews"
-(TBWTT-2:76).
-
-**A peace offering, not defiance.** This is the framework's sharpest departure
-from the received reading. In Christian and Jewish tradition the Tower is
-hubris — humanity storming heaven, justly punished. {% <claim type="framework" id="woh-claim-0017"> %}The canon reverses the
-motive: the exiled creators wanted their people to fly to the home world "to
-obtain their pardon," to argue in person that the human creation was intelligent,
-peaceful and grateful and deserved to be allowed to live.{% </claim> %} The rocket was a
-diplomatic mission, an attempt at reconciliation with the very Council that had
-ordered the Flood.
-
-**"Let us go down" — a Council decision.** The alarm comes not from the creators
-on Earth but from the home world:
-
-> *"The people on our planet became frightened when they heard about this. They
-> were still observing the Earth and knew that life had not been destroyed."*
-
-The plural of Genesis 11:7 — "let us go down, and there confound their
-language" — reads, as elsewhere in Genesis, as the voice of the plural
-[Elohim](../elohim/): a decision taken in the Council rather than by a single
-God (see [Plurality of Gods](../plurality-of-gods/)). The Council was still
-watching Earth, still uneasy that the Flood had not finished its work, and it
-moved to stop the ascent before a human delegation could reach its planet.
-
-**The intervention.** Its form, in the source's words:
-
-> *"So they came and took the Jews who had the most scientific knowledge and
-> scattered them all over the continent among primitive tribes in countries
-> where nobody could understand them because the language was different, and they
-> destroyed all their scientific instruments."*
-
-The strike was targeted: not the whole population but the scientific elite who
-held the critical knowledge, moved into regions where no one shared their
-language, their instruments and records destroyed. "They left off to build the
-city" (Genesis 11:8). The single language broke into many, and the coordinated
-recovery was over.
-
-**The Council was not party to Noah's covenant.** The home world's surprise is
-the load-bearing detail. The [Noahic covenant](../noahic-covenant/) — the
-never-again sealed at Noah's altar — was a private arrangement between the exiled
-creators on the ground and Noah's family, not a treaty ratified from the home
-world. A party to it would have known that survivors had been preserved; the
-Council instead learns by observation, centuries later, and reacts with alarm.
-Babel is the episode that exposes the covenant's local character.
-
-**Lucifer, not Satan.** The creators who built the rocket with their human
-partners were the exiled [Lucifer](../lucifer/) faction — the dissenting
-minority who had sided with their creation at Eden and been exiled for it, the
-faction the Genesis 3 [serpent](../serpent/) stands for. They are not
-[Satan](../satan/), who led the home-world abolitionists arguing that the human
-experiment should be ended; the Flood had been that abolitionist program carried
-out, and the ark was mounted against it. Babel is the moment the distinction
-turns tragic: the Lucifer faction had sought reconciliation, the Council refused
-it, and a faction that had never wanted rebellion was forced toward it. The long
-resistance the corpus calls the [Theomachy](../theomachy/) runs on from here.
-
-## Comparative traditions
-
-The Babel pattern — one language, a tower, a divine act that scatters the
-builders and divides their speech — recurs across several traditions. The
-framework reads the closest of these as cultural memories of the same event; the
-parallels themselves are drawn from the standard scholarship.
-
-**Enmerkar and the Lord of Aratta.** The tightest parallel is Sumerian. The epic
-opens on a world of one tongue — "the whole universe, the people in unison, to
-Enlil in one tongue gave praise" — and then has Enki "change the speech in their
-mouths, brought contention into it, into the speech of man that until then had
-been one." A unified language and a deliberate divine act that ends it: the two
-elements of Genesis 11, in a text older than the biblical one. On the framework's
-reading the Sumerian and Hebrew accounts preserve the same intervention from
-different vantage points, with Enki standing where Yahweh stands in the biblical
-telling.
-
-**Nimrod and Enmerkar.** Genesis 10:8–12 makes Nimrod the first post-flood
-empire-builder, with Babel as his first city and Erech (Sumerian Uruk) among the
-others; later Jewish and Islamic tradition made him the tower's architect.
-Enmerkar, an early king of Uruk credited with a great temple-tower meant to unite
-the land, occupies the same slot. The framework reads the two as one remembered
-figure refracted through two traditions — offered as a reasonable identification,
-not a certainty.
-
-**The apkallu.** Mesopotamian tradition remembers seven *apkallu*, sages who came
-from the sea before the Flood to teach humanity writing, agriculture and the rest
-of civilization's arts. The corpus reads them as the exiled creators working from
-hidden coastal bases — the channel through which the knowledge the Babel project
-later drew on first reached the human population.
-
-**The wider pattern.** Tower-to-heaven and confusion-of-tongues stories appear
-well beyond Mesopotamia — the Greek Aloadae piling mountains to reach the gods,
-the Mesoamerican Cholula traditions, and others. Mainstream folklore study reads
-this spread as some mix of independent invention, diffusion, and the human need
-to explain linguistic diversity, and is right to caution against forcing one
-event behind every version. The framework's claim is narrower: the closest and
-most specific parallels — above all the Sumerian — are better explained by shared
-memory than by coincidence.
-
-## Scholarly and critical perspectives
-
-The Genesis 11 narrative carries a large scholarly literature, and the
-framework's reading is offered alongside it rather than in its place.
-
-- **Source criticism.** Historical-critical scholarship assigns Babel to the
-  Yahwist (J) source and reads it as the closing episode of the primeval history
-  (Genesis 1–11), an etiology for the diversity of languages set just before the
-  call of Abraham. The classic commentaries — Gunkel, von Rad, Westermann — treat
-  it as an ancient etiological tale carrying Mesopotamian cultural memory. The
-  framework does not dispute the composite, memory-laden character of the text;
-  it reads that memory as pointing to an event.
-- **Ancient Near Eastern parallels.** Assyriology since Samuel Noah Kramer has
-  documented the Sumerian one-language and confounding-of-speech traditions and
-  their relation to Genesis. Where the mainstream reads shared literary heritage,
-  the framework reads shared descent from an event.
-- **The ziggurat and the anti-imperial reading.** Archaeology identifies the
-  likely referent of the Tower with the Etemenanki, the great ziggurat of Babylon
-  dedicated to Marduk, excavated by Robert Koldewey; a well-supported scholarly
-  reading takes Genesis 11 as Hebrew polemic against Babylonian imperial-religious
-  pretension. The framework treats this as a real layer of the text's meaning
-  without taking it to exhaust the underlying event.
-- **Alternative-history readings.** Interventionist writers — Wallis on the "gate
-  for the elohim," Sitchin's Anunnaki reconstruction, Biglino's strict-literal
-  Hebrew — read the Tower as space-related infrastructure and non-human agents
-  behind the episode. The framework shares the interventionist premise but grounds
-  its reading in the Raëlian canon rather than in Sitchin's Sumerian scheme, and
-  differs from each on the specifics.
-- **The critical caution.** Nothing outside the text attests a Gemini-age space
-  program, and mainstream scholarship reads Babel as theology and etiology, not
-  history. The framework presents its reading as an interpretation built on the
-  canon, not as an archaeological finding — and marks it, in the corpus's own
-  terms, as a framework claim.
+**Babel** is the city of {% <wiki slug="genesis"> %}Genesis{% </wiki> %} 11:1–9, where a humankind of one language sets out to build “a city, and a tower with its top in the skies”.
+{% <wiki slug="yahweh"> %}Yahweh{% </wiki> %} comes down, confuses the speech of the builders and scatters them over the earth, and the city is left unfinished.
+The episode is known as the **Tower of Babel**, and its outcome as the **confusion of tongues**.
 
-## See also
+*Babel* is the Hebrew name of Babylon.
+The story explains it from a verb meaning “to confuse”, while the Babylonians understood it as “gate of the god”.
+Most scholars connect the tower with the stepped temple towers of Mesopotamia, above all with Etemenanki, the great ziggurat of Babylon, though some dispute the link.
 
-- [Theomachy](../theomachy/)
-- [Great Flood](../great-flood/)
-- [Noah](../noah/)
-- [Noahic Covenant](../noahic-covenant/)
-- [Sodom and Gomorrah](../sodom-and-gomorrah/)
-- [The Alliance](../the-alliance/)
-- [Lucifer](../lucifer/)
-- [Yahweh](../yahweh/)
-- [Council of the Eternals](../council-of-the-eternals/)
-- [Antediluvian](../antediluvian/)
-- [Adam and Eve](../adam-and-eve/)
-- [Eden](../eden/)
-- [Serpent](../serpent/)
-- [Satan](../satan/)
-- [Elohim](../elohim/)
-- [Hebrew](../hebrew/)
-- [Hebrew Bible](../hebrew-bible/)
-- [Abraham](../abraham/)
-- [Paul Anthony Wallis](../paul-wallis/)
-- [The Archdeacon and the Dragon](/articles/the-archdeacon-and-the-dragon/) (Babel as the sabotage of a spacefaring civilization)
+For some two thousand years the story has been read as a lesson about human pride and its punishment.
+Modern scholars have also read it as a criticism of empire, a polemic against Babylon, and an account of how the world's cultures began.
+It governed ideas about the first human language until the rise of modern linguistics, and it is the subject of a famous painting by Pieter Bruegel the Elder.
 
-## References
+## Name
 
-Vorilhon, Claude (Raël). *The Book Which Tells the Truth* (1974); collected in *Message from the Designers*. The "Tower of Babel" section is the principal source for the framework's specific content.
+The Hebrew *Bavel* (בָּבֶל) is the ordinary biblical name of the city of Babylon.{{ <cite id="13" text="[13]" title="Frazer, Folk-lore in the Old Testament, p. 365" /> }}
+Genesis derives it from *balal*, “to mix, to confuse”: “there YHWH confounded the tongue of the whole land” ({% <libref book="genesis-woh" chapter={11} verse={9}> %}11:9{% </libref> %}).{{ <cite id="genesis" text="[1]" title="Genesis 11:9" /> }}
+This is a play on sound.
+In Akkadian, the language of Babylonia, the name *Bābili* was often written with signs that mean “the gate of the god”.
+That may itself be a learned explanation, since an early spelling points to an older form of the name.{{ <cite id="5" text="[5]" title="Oshima, The Tower of Babel" /> }}
+The {% <wiki slug="septuagint"> %}Septuagint{% </wiki> %}, the ancient Greek translation, puts the pun in place of the name: “its name was called Confusion”.{{ <cite id="6" text="[6]" title="Septuagint, Genesis 11:9" /> }}
 
-Vorilhon, Claude (Raël). *Extra-Terrestrials Took Me to Their Planet* (1975); collected in *Message from the Designers*.
+*Shinar*, where the story takes place, is Babylonia, the southern part of Mesopotamia.
+The Semitist Ran Zadok derives the word from *Šanḫara*, the name of a Kassite tribe that peoples west of the Euphrates used for the whole country.{{ <cite id="5" text="[5]" title="Oshima, The Tower of Babel" /> }}
 
-Vorilhon, Claude (Raël). *Message from the Designers*. Tagman Press, 2005.
+The phrase “tower of Babel” does not occur in the story, which speaks of “the city and the tower” ({% <libref book="genesis-woh" chapter={11} verse={5}> %}11:5{% </libref> %}).
+The Hebrew word for the tower, *migdal*, can also mean a fortress or citadel.{{ <cite id="4" text="[4]" title="Uehlinger, The Mesopotamian Influence" /> }}
+The word for language is *safah*, “lip”.
 
-Sendy, Jean. *Ces dieux qui firent le ciel et la terre*. Robert Laffont, 1969.
+## The story in Genesis
 
-Sendy, Jean. *L'ère du Verseau*. Robert Laffont, 1970.
+The nine verses stand between the table of nations in chapter 10 and the line of descent from Shem to {% <wiki slug="abraham"> %}Abram{% </wiki> %}.
+They begin with a single speech: “The whole land was of one lip and one set of words” ({% <libref book="genesis-woh" chapter={11} verse={1}> %}11:1{% </libref> %}).
+People journeying from the east find a valley in the land of Shinar and settle there.
+No king, leader or nation is named.
+Their first words concern building material:
 
-Biglino, Mauro, and Giorgio Cattaneo. *The Naked Bible: The Truth About the Most Famous Book in History*. Uno, 2022.
+> “Come, let us make bricks, and burn them in fire.” The brick was for them as stone, and the bitumen was for them as mortar.
+> ({% <libref book="genesis-woh" chapter={11} verse={3}> %}Genesis 11:3{% </libref> %})
 
-Wallis, Paul Anthony. *Escaping from Eden: Does Genesis Teach That the Human Race Was Created by God or Engineered by ETs?*. 6th Books, 2020.
+The remark explains a foreign technique.
+Fired brick set in bitumen, a natural tar, was typical of Babylonia and unknown in ancient Israel.{{ <cite id="3" text="[3]" title="Gertz, The Tower of Babel" /> }}
+Then comes the plan:
 
-Wallis, Paul Anthony. *The Eden Conspiracy*. 6th Books, 2024.
+> “Come, let us build for ourselves a city, and a tower with its top in the skies; and let us make for ourselves a name, lest we be scattered upon the face of the whole land.”
+> ({% <libref book="genesis-woh" chapter={11} verse={4}> %}Genesis 11:4{% </libref> %})
 
-Gunkel, Hermann. *Genesis*. Trans. Mark E. Biddle. Mercer University Press, 1997 [originally 3rd German ed., 1910].
+The builders have two motives, fame and the fear of being dispersed.
+The text does not say what the tower is for.
+John Skinner, a Scottish commentator on Genesis, thought that they seriously meant to reach the dwelling place of the gods, but that the idea of storming heaven is “foreign to the passage”.{{ <cite id="skinner-genesis-icc" text="[2]" title="Skinner, Genesis, p. 226" /> }}
 
-Westermann, Claus. *Genesis 1-11: A Commentary*. Trans. John J. Scullion. Augsburg / Fortress, 1984.
+Yahweh comes down to see the city and the tower.
+He finds “one people and one tongue for all of them”, and concludes that “nothing will be withheld from them which they have schemed to do” ({% <libref book="genesis-woh" chapter={11} verse={6}> %}11:6{% </libref> %}).
+His decision echoes the builders' own “Come, let us”:
 
-von Rad, Gerhard. *Genesis: A Commentary*. Trans. John H. Marks. Westminster, revised ed., 1972 [originally 1949].
+> “Come, let us go down and confuse their tongue there, so that they may not understand each other's tongue.”
+> ({% <libref book="genesis-woh" chapter={11} verse={7}> %}Genesis 11:7{% </libref> %})
 
-Alter, Robert. *The Five Books of Moses: A Translation with Commentary*. W. W. Norton, 2004.
+What the builders feared then happens.
+Yahweh scatters them “upon the face of the whole land, and they ceased to build the city” ({% <libref book="genesis-woh" chapter={11} verse={8}> %}11:8{% </libref> %}).{{ <cite id="genesis" text="[1]" title="Genesis 11:1–9" /> }}
 
-Arnold, Bill T. *Genesis*. New Cambridge Bible Commentary. Cambridge University Press, 2009.
+Several familiar features of the story are absent from this text.
+The tower is not destroyed; the Hebrew says only that work on the city stopped.{{ <cite id="3" text="[3]" title="Gertz, The Tower of Babel" /> }}
+Nimrod does not appear, and the builders are nowhere accused of a sin.{{ <cite id="5" text="[5]" title="Oshima, The Tower of Babel" /> }}
 
-Hendel, Ronald S. *The Text of Genesis 1-11: Textual Studies and Critical Edition*. Oxford University Press, 1998.
+### “Let us go down”
 
-Friedman, Richard Elliott. *Who Wrote the Bible?* Harper & Row, 1987.
+The plural in 11:7 recalls “Let us make humankind in our image” ({% <libref book="genesis-woh" chapter={1} verse={26}> %}1:26{% </libref> %}) and “like one of us” ({% <libref book="genesis-woh" chapter={3} verse={22}> %}3:22{% </libref> %}).
+In {% <wiki slug="book-of-jubilees"> %}Jubilees{% </wiki> %} God speaks these words to the angels ({% <libref book="jubilees-woh" chapter={10} verse={22}> %}Jubilees 10:22{% </libref> %}).{{ <cite id="book-of-jubilees" text="[14]" title="Jubilees 10:22" /> }}
+The German biblical scholar Bernhard Stade supposed an older version with many gods, in which an envoy inspected the building and reported to a heavenly council.
+Skinner thought this ingenious but unlikely.{{ <cite id="skinner-genesis-icc" text="[2]" title="Skinner, Genesis, p. 227" /> }}
 
-Kramer, Samuel Noah. *The Sumerians: Their History, Culture, and Character*. University of Chicago Press, 1963.
+### Place in the book
 
-Kramer, Samuel Noah. *Sumerian Mythology*. American Philosophical Society, revised ed., 1961.
+Chapter 10 has already divided the descendants of {% <wiki slug="noah"> %}Noah{% </wiki> %} into nations, “each by his tongue” ({% <libref book="genesis-woh" chapter={10} verse={5}> %}10:5{% </libref> %}), before chapter 11 begins with one language.
+Later readers often placed the tower in the time of Peleg, “for in his days the land was divided” ({% <libref book="genesis-woh" chapter={10} verse={25}> %}10:25{% </libref> %}).
+Critical scholars assign the two accounts to different hands: in chapter 10 peoples and languages multiply as families grow, in chapter 11 they are divided at a stroke.{{ <cite id="skinner-genesis-icc" text="[2]" title="Skinner, Genesis, p. 224" /> }}
+Soon afterward Abram is promised the thing the builders wanted: “I will make your name great” ({% <libref book="genesis-woh" chapter={12} verse={2}> %}12:2{% </libref> %}).
 
-Kramer, Samuel Noah. *History Begins at Sumer: Thirty-Nine Firsts in Recorded History*. University of Pennsylvania Press, 3rd ed., 1981.
+## Composition and date
 
-Jacobsen, Thorkild. *The Treasures of Darkness: A History of Mesopotamian Religion*. Yale University Press, 1976.
+Scholars who divide Genesis into sources have generally given the passage to the Yahwist, the older of the two writers they find in the primeval history.{{ <cite id="3" text="[3]" title="Gertz, The Tower of Babel" /> }}
+Hermann Gunkel, a German pioneer in the study of biblical legends, separated two stories within it, one about a city and the confusion of speech, the other about a tower and the dispersion.
+Skinner accepted this with some hesitation.{{ <cite id="skinner-genesis-icc" text="[2]" title="Skinner, Genesis, pp. 223–224" /> }}
 
-Jacobsen, Thorkild. *The Harps That Once...: Sumerian Poetry in Translation*. Yale University Press, 1987.
+Jan Christian Gertz, an Old Testament scholar at Heidelberg, finds such reconstructions “hardly convincing”, because no element of the text is superfluous.
+He regards the story as a late addition, probably made after the Babylonian exile of the sixth century BCE.
+One of his arguments is the fired brick: the ziggurat of Babylon was at first built of mud brick and received a casing of fired brick only in its last building stage, in the seventh century BCE.{{ <cite id="3" text="[3]" title="Gertz, The Tower of Babel" /> }}
 
-Hallo, William W., and K. Lawson Younger Jr., eds. *The Context of Scripture*. 3 vols. Brill, 1997-2002.
+## Babylonian background
 
-George, Andrew. *The Babylonian Gilgamesh Epic: Introduction, Critical Edition and Cuneiform Texts*. 2 vols. Oxford University Press, 2003.
+### Etemenanki
 
-Cohen, Sol. *Enmerkar and the Lord of Aratta*. Doctoral dissertation, University of Pennsylvania, 1973.
+A **ziggurat** is a stepped temple tower; the Akkadian word comes from a verb meaning “to build high”.{{ <cite id="5" text="[5]" title="Oshima, The Tower of Babel" /> }}
+The ziggurat of Babylon belonged to the god Marduk and had the Sumerian name *Etemenanki*, “house, foundation of heaven and earth”.{{ <cite id="4" text="[4]" title="Uehlinger, The Mesopotamian Influence" /> }}
+It was probably first built no later than the Old Babylonian period, in the early second millennium BCE.
+The Assyrian king Sennacherib says that he tore it down in 689 BCE, his son Esarhaddon rebuilt it, and the Babylonian kings Nabopolassar (625–605 BCE) and Nebuchadnezzar II (604–562 BCE) raised it anew.
+German archaeologists excavated the remains in 1913 and 1962.
+The base measured about 91 meters on each side, with a core of mud brick and a mantle of baked brick some 15 meters thick.
+A tablet with the measurements of the temple and a stele with a picture of the tower both give it about the same height.
+Most of it was cleared away, probably in the Hellenistic period, for a rebuilding that was never carried out.{{ <cite id="7" text="[7]" title="Pedersén, The Tower of Babylon Stele" /> }}
+The Greek geographer Strabo says that Alexander the Great meant to repair it, that clearing the mound alone was work for ten thousand men for two months, and that the king died before he could finish.{{ <cite id="34" text="[34]" title="Strabo, Geography 16.1.5" /> }}
+
+The royal inscriptions come close to the wording of Genesis.
+Nabopolassar says that Marduk commanded him to secure the foundation of Etemenanki in the netherworld and “to have its summit rival the heavens”.
+He had workers “mold baked bricks like countless drops of rain” and had the river carry bitumen “like a raging flood”.
+Nebuchadnezzar levied labor for the tower from “all of the lands, everywhere”.{{ <cite id="8" text="[8]" title="Nabopolassar 6; Nebuchadnezzar II 27" /> }}
+
+A black stone monument, often called the Tower of Babel stele, shows Nebuchadnezzar beside the ziggurat, with a front view, a plan of the temple on top and a caption naming Etemenanki.
+It was long in the private Schøyen Collection and is now in the Iraq Museum.
+The Assyriologist Olof Pedersén has traced its discovery to Babylon itself.{{ <cite id="7" text="[7]" title="Pedersén, The Tower of Babylon Stele" /> }}
+The Greek historian Herodotus describes the building in the fifth century BCE as “a solid tower measuring a furlong both in length and in breadth”, with further towers set on it “up to the number of eight” (*Histories* 1.181).{{ <cite id="9" text="[9]" title="Herodotus, Histories 1.181" /> }}
 
-Vanstiphout, Herman. *Epics of Sumerian Kings: The Matter of Aratta*. Society of Biblical Literature, 2003.
+### Was Etemenanki the tower of Genesis?
 
-Tigay, Jeffrey H. *The Evolution of the Gilgamesh Epic*. University of Pennsylvania Press, 1982.
+Until the early twentieth century many identified the biblical tower with Birs Nimrud, a ruin 17 kilometers south of Babylon.
+It is now known to be the ziggurat of the god Nabu at Borsippa.{{ <cite id="4" text="[4]" title="Uehlinger, The Mesopotamian Influence" /> }}
+Most scholars today think of Etemenanki, and Gertz calls the identification “reasonable” because the story is set in Babylon.{{ <cite id="3" text="[3]" title="Gertz, The Tower of Babel" /> }}
+Christoph Uehlinger, a historian of religions at Zurich, finds it “far from obvious”: *migdal* may mean a citadel, and Genesis gives the tower no religious function.{{ <cite id="4" text="[4]" title="Uehlinger, The Mesopotamian Influence" /> }}
+Others, among them the commentator Claus Westermann, object that the story concerns humankind in primeval times and no particular building.{{ <cite id="5" text="[5]" title="Oshima, The Tower of Babel" /> }}
 
-Koldewey, Robert. *The Excavations at Babylon*. Trans. Agnes S. Johns. Macmillan, 1914.
-
-Schmid, Hansjörg. *Der Tempelturm Etemenanki in Babylon*. Verlag Philipp von Zabern, 1995.
-
-Liverani, Mario. *Uruk: The First City*. Trans. Zainab Bahrani and Marc Van De Mieroop. Equinox, 2006.
-
-Sitchin, Zecharia. *The 12th Planet*. Stein and Day, 1976.
-
-Sitchin, Zecharia. *The Wars of Gods and Men*. Avon, 1985.
-
-von Däniken, Erich. *Chariots of the Gods?*. Putnam, 1968.
-
-Hancock, Graham. *Magicians of the Gods*. Thomas Dunne Books, 2015.
-
-Berossus. *History of Babylonia*. Various editions and translations.
-
-Lewis, C. S. *The Discarded Image: An Introduction to Medieval and Renaissance Literature*. Cambridge University Press, 1964. (For the Greek tower-to-heaven traditions)
-
-Doniger, Wendy. *Hindu Myths: A Sourcebook*. Penguin Classics, 1975.
-
-Doniger, Wendy. *The Hindus: An Alternative History*. Penguin Press, 2009.
-
-Birrell, Anne. *Chinese Mythology: An Introduction*. Johns Hopkins University Press, 1993.
-
-León-Portilla, Miguel. *Aztec Thought and Culture: A Study of the Ancient Nahuatl Mind*. University of Oklahoma Press, 1963.
-
-"Tower of Babel." *Encyclopaedia Britannica*. <https://www.britannica.com/topic/Tower-of-Babel>
-
-"Babel, Tower of." *Jewish Encyclopedia*. <https://www.jewishencyclopedia.com/articles/2279-babel-tower-of>
-
-"Etemenanki." *Wikipedia*. <https://en.wikipedia.org/wiki/Etemenanki>
-
-"Enmerkar and the Lord of Aratta." *Wikipedia*. <https://en.wikipedia.org/wiki/Enmerkar_and_the_Lord_of_Aratta>
+## Parallels
+
+No Babylonian version of the story is known, although the creation and flood narratives of Genesis have close Mesopotamian counterparts.{{ <cite id="4" text="[4]" title="Uehlinger, The Mesopotamian Influence" /> }}
+A tablet that the Assyriologist George Smith took for one in the 1870s proved to contain nothing of the kind.{{ <cite id="skinner-genesis-icc" text="[2]" title="Skinner, Genesis, p. 230" /> }}
+
+The nearest text is a passage in the Sumerian epic *Enmerkar and the Lord of Aratta*.
+It speaks of a day without snake, scorpion, hyena or lion, on which all lands “address Enlil together in a single language”.
+The god Enki “shall change the speech in their mouths, as many as he had placed there, and so the speech of mankind is truly one”.{{ <cite id="the-electronic-text-corpus-of-sumerian-literature" text="[10]" title="Enmerkar and the Lord of Aratta, lines 134–155" /> }}
+This translation takes the lines as a promise of one language to come.
+The Sumerologist Samuel Noah Kramer read them as the memory of a lost golden age. He suggested with caution in 1956 that Enki had ended it by confusing the languages, and in 1968, with more of the text, translated the lines to say so.{{ <cite id="11" text="[11]" title="Kramer, History Begins at Sumer, ch. 25" /> }}
+On either reading the passage has no city, no tower and no scattering.
+It was not copied after the middle of the second millennium BCE, and Uehlinger rules out a direct link.{{ <cite id="4" text="[4]" title="Uehlinger, The Mesopotamian Influence" /> }}
+
+Assyrian royal inscriptions offer a political parallel.
+Sargon II (721–705 BCE) says that he took people of “foreign language(s)” and “diverse speech” from the four quarters of the world, made them “act in concert”, literally “of one mouth”, and settled them in his new capital.{{ <cite id="12" text="[12]" title="Sargon II 43, lines 72–74" /> }}
+
+The anthropologist James George Frazer collected similar tales from other continents in 1918.
+In several African stories people try to climb to the sky on a mast of poles, which collapses.
+A Mexican legend tells of the pyramid of Cholula, and peoples of Burma, Assam and the Admiralty Islands had stories of a tower and a confusion of speech.
+Frazer thought that most of the versions close to Genesis had been shaped by the Bible.{{ <cite id="13" text="[13]" title="Frazer, Folk-lore in the Old Testament, pp. 377–384" /> }}
+
+## Later tradition
+
+### Jewish retellings
+
+Jubilees, of the second century BCE, gives the builders an open purpose: “Let us go up by it into heaven” ({% <libref book="jubilees-woh" chapter={10} verse={19}> %}10:19{% </libref> %}).
+They build for forty-three years, until God “sent a great wind against that tower and overthrew it to the ground” ({% <libref book="jubilees-woh" chapter={10} verse={26}> %}10:26{% </libref> %}).{{ <cite id="book-of-jubilees" text="[14]" title="Jubilees 10:18–27" /> }}
+The storm also appears in the Jewish *Sibylline Oracles* and in Abydenus, a Greek writer on Babylonia.{{ <cite id="charles-apocrypha-pseudepigrapha" text="[15]" title="Sibylline Oracles 3:97–107" /> }}{{ <cite id="the-chaldean-account-of-genesis" text="[16]" title="Abydenus, in The Chaldean Account of Genesis 3:28" /> }}
+In 3 Baruch the builders try to bore through the sky to learn whether it is made “of clay, or of brass, or of iron”.{{ <cite id="charles-apocrypha-pseudepigrapha" text="[15]" title="3 Baruch 3:7" /> }}
+Philo of Alexandria answers critics who compared the story with the Greek myth of the Aloadae, giants who piled mountain on mountain to reach heaven.{{ <cite id="17" text="[17]" title="Philo, On the Confusion of Tongues 2–5" /> }}
+
+The historian Josephus, in the first century CE, makes **Nimrod** the leader.
+Genesis says only that this “mighty hunter” had Babel among the first cities of his kingdom ({% <libref book="genesis-woh" chapter={10} verse={9}> %}10:9–10{% </libref> %}).
+In Josephus he is a tyrant who promises a tower “too high for the waters to be able to reach” and revenge on God for the {% <wiki slug="great-flood"> %}Flood{% </wiki> %}.{{ <cite id="18" text="[18]" title="Josephus, Antiquities 1.4.2" /> }}
+His name can be heard in Hebrew as “let us rebel”.{{ <cite id="19" text="[19]" title="Sherman, The Reception History" /> }}
+
+In the rabbinic commentary Genesis Rabbah the builders plan to set an idol on the summit with a sword in its hand, as if at war with God.{{ <cite id="19" text="[19]" title="Genesis Rabbah 38, in Sherman" /> }}
+The Talmud reports that a third of the tower was burned, a third sank and “a third is still standing”.{{ <cite id="20" text="[20]" title="Sanhedrin 109a" /> }}
+In a legend retold by the scholar Louis Ginzberg, the builders wept when a brick fell but ignored a man who fell.
+They were nevertheless spared the fate of the generation of the Flood, because they lived in peace with one another.{{ <cite id="21" text="[21]" title="Ginzberg, The Legends of the Jews, vol. 1" /> }}
+
+### Christianity, Islam and the Book of Mormon
+
+At Pentecost, in the New Testament, the apostles speak and “every man heard them speaking in his own language” ({% <libref book="acts" chapter={2} verse={6}> %}Acts 2:6{% </libref> %}).{{ <cite id="23" text="[23]" title="Acts 2:4–11" /> }}
+Christians have usually read this as the healing of Babel.{{ <cite id="30" text="[30]" title="Hiebert, Reclaiming Babel" /> }}
+Augustine made the tower the mark of the earthly city, “a symbol of godless exaltation”.{{ <cite id="city-of-god" text="[24]" title="Augustine, City of God 16.10" /> }}
+
+The Qur'an does not tell the story, but its Pharaoh orders a tower from which to look upon the God of {% <wiki slug="moses"> %}Moses{% </wiki> %} ({% <libref book="quran" chapter={28} verse={38}> %}28:38{% </libref> %}; {% <libref book="quran" chapter={40} verse={36}> %}40:36–37{% </libref> %}).
+In the first of these passages he has a fire lit on clay to make it.{{ <cite id="23" text="[23]" title="Qur'an 28:38; 40:36–37" /> }}
+The historian al-Ṭabarī (died 923) relates that Nimrod built a tower to see the God of Abraham.
+When it fell, languages became confused from fright, and people who had all spoken Syriac came to speak seventy-three.{{ <cite id="22" text="[22]" title="al-Ṭabarī, vol. 2, p. 108" /> }}
+In the Book of Mormon, the Book of Ether follows Jared, his brother and their people, who left “the great tower” when the languages were confounded; at the brother's prayer their own language was spared ({% <libref book="ether" chapter={1}> %}Ether 1{% </libref> %}).{{ <cite id="23" text="[23]" title="Ether 1" /> }}
+
+### The first language
+
+If one language came before Babel, readers asked which it was.
+Jubilees calls {% <wiki slug="hebrew"> %}Hebrew{% </wiki> %} “the speech of creation”, silent since the fall of the tower until an angel taught it to Abraham ({% <libref book="jubilees-woh" chapter={12} verse={26}> %}12:26{% </libref> %}).{{ <cite id="book-of-jubilees" text="[14]" title="Jubilees 12:25–26" /> }}
+Augustine held that it survived in the family of Heber.{{ <cite id="city-of-god" text="[24]" title="Augustine, City of God 16.11" /> }}
+Dante disagreed: his Adam says that the language he spoke “was quite extinct” before Nimrod's people began to build.{{ <cite id="25" text="[25]" title="Dante, Paradiso 26" /> }}
+
+Scholars of the seventeenth and eighteenth centuries still tried to derive all languages from Hebrew.
+The philologist Max Müller credited the philosopher Leibniz with breaking the hold of this idea.{{ <cite id="26" text="[26]" title="Müller, Lectures on the Science of Language" /> }}
+Linguists now explain the variety of languages by continual change and separation, and group them in families by systematic comparison.
+How far back the method reaches is debated: about 10,000 years is considered within its range, and somewhere short of 20,000 it ceases to give results.{{ <cite id="27" text="[27]" title="Rankin, The Comparative Method, section 11" /> }}
+
+### Art
+
+The most famous image is *The Tower of Babel* by Pieter Bruegel the Elder, painted in 1563 and now in Vienna.
+It shows a vast round building of ancient and Romanesque forms beside a Flemish-looking port, with the work of the masons in minute detail.{{ <cite id="28" text="[28]" title="Kunsthistorisches Museum, Gemäldegalerie 1026" /> }}
+Nimrod inspects the work in the lower left corner, a figure taken from Josephus and later tradition.{{ <cite id="19" text="[19]" title="Sherman, The Reception History" /> }}
+
+## Interpretation
+
+The usual reading, Jewish and Christian, is that the builders were proud and were punished.{{ <cite id="19" text="[19]" title="Sherman, The Reception History" /> }}
+Skinner saw at the center of the story the effort of the human mind “to transcend its divinely appointed limitations”.{{ <cite id="skinner-genesis-icc" text="[2]" title="Skinner, Genesis, p. 229" /> }}
+A related view, already found in Josephus, is that they disobeyed God by staying together, since Noah's sons had been told to “fill the land” ({% <libref book="genesis-woh" chapter={9} verse={1}> %}9:1{% </libref> %}).{{ <cite id="18" text="[18]" title="Josephus, Antiquities 1.4.1" /> }}
+
+Other scholars look to politics.
+Some take the one language and the one city as a picture of empire, supported by the Assyrian inscriptions.{{ <cite id="4" text="[4]" title="Uehlinger, The Mesopotamian Influence" /> }}
+The Assyriologist Takayoshi Oshima reads the passage as a polemic against the {% <wiki slug="enuma-elish"> %}*Enuma Elish*{% </wiki> %}, the Babylonian poem in which Marduk's city and its high temple are founded as the center of the world.{{ <cite id="5" text="[5]" title="Oshima, The Tower of Babel" /> }}
+John H. Walton, an Old Testament scholar, starts from the ziggurat as a stairway by which a god came down to be served.
+The builders want Yahweh's presence for their own benefit, he refuses, and the confusion of speech is a means of stopping the work.{{ <cite id="29" text="[29]" title="Walton, The Ziggurat of Babel" /> }}
+
+Theodore Hiebert, of McCormick Theological Seminary in Chicago, rejected the theme of pride in an article of 2007.
+In his view the story shows people “wanting to preserve their distinctive culture after the flood, while God wants to create a new world with many different cultures”.{{ <cite id="30" text="[30]" title="Hiebert, Reclaiming Babel" /> }}
+Several scholars replied in defense of the traditional reading.{{ <cite id="31" text="[31]" title="Hughes, Linguistic Incommensurability" /> }}
+
+In the ancient-astronaut literature the French writer {% <wiki slug="jean-sendy"> %}Jean Sendy{% </wiki> %} explained the tower in 1969 as the base of a primitive launching machine aimed at the Moon, which failed for lack of skill.{{ <cite id="sendy-ces-dieux" text="[32]" title="Sendy, Ces dieux, ch. 35" /> }}
+
+## In Wheel of Heaven
+
+In *The Book Which Tells the Truth* (1974) the tower is a spacecraft.
+After the Flood the people of Israel, “helped by the exiled creators”, set out for space; the exiles wanted them to reach the creators' planet and obtain “their forgiveness” by showing that humans were “intelligent and scientific but grateful and peaceful”: “So they built an immense rocket: the Tower of Babel” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={72}> %}2:72{% </libref> %}).
+The book uses the later name for a people of this early time.
+Those on the home planet took fright, came, scattered the most learned among peoples of other languages and destroyed the equipment ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={74}> %}2:74–76{% </libref> %}).
+{% <claim type="framework" id="woh-claim-0017"> %}Wheel of Heaven therefore reads the tower as a mission to seek pardon, and the confusion of tongues as the memory of its dispersal{% </claim> %}.
+Afterward the exiled {% <wiki slug="elohim"> %}Elohim{% </wiki> %} were forgiven ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={78}> %}2:78{% </libref> %}); Raël's later account has this decided at the Flood ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={26}> %}*Let's Welcome the Extraterrestrials* 2:26{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[33]" title="The Book Which Tells the Truth 2:72–78" /> }}
+
+Genesis gives the builders another motive, and neither archaeology nor linguistics knows of such an event.
+The Message gives no date; the site places the episode in the Age of Gemini (6,690 to 4,530 BCE).
+Etemenanki was built thousands of years later; the biblical writer may have had it in mind, but it is not the tower of this reading.
