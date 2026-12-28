@@ -1,323 +1,291 @@
 +++
 title = "List of megalithic sites"
 slug = "list-of-megalithic-sites"
-description = "Which megalithic sites does the Wheel of Heaven framework engage? A region-by-region catalogue of locations, conventional dating, alignments and readings."
+description = "Megalithic sites of the world by region, from Göbekli Tepe and Stonehenge to Easter Island: dates, types, building facts and the disputes over their age."
 template = "wiki-page.html"
 toc = true
 
 [extra]
-summary = "A reference catalogue of megalithic sites of the ancient world — large stone structures whose construction features, dating, or astronomical alignments make them objects of substantial archaeological interest and, in many cases, objects of the Wheel of Heaven framework's interpretive engagement. The catalogue presents each site with its location, conventional dating, principal construction features, documented archaeoastronomical alignments where applicable, and the framework's adopted reading. Coverage extends across Europe, the Mediterranean and Near East, Egypt, sub-Saharan Africa, South and East Asia, the Pacific, Mesoamerica, the Andean region, and North America. The framework registers each site at its own grade, carries the mainstream archaeological account in full, and treats no site or alignment as evidence for the framework."
-tldr = "A region-by-region reference catalogue pairing each megalithic site's mainstream archaeological dating with the framework's adopted reading."
-keywords = ["megalithic sites", "Göbekli Tepe", "Giza pyramids", "Stonehenge", "Puma Punku", "archaeoastronomy", "alternative archaeology", "ancient construction"]
+summary = "Megalithic sites are places with monuments built of very large stones: tombs, standing stones, stone circles, temples and statues. The list gives about forty of them by region, with the dates that archaeology assigns, from the tenth millennium BCE to the present. It also covers the debate on how the custom spread, and famous sites that are younger than often claimed."
+tldr = "Monuments of large stones were built by many unrelated peoples, from the tenth millennium BCE in Turkey to the present day in Indonesia."
+keywords = ["megalithic sites", "megaliths", "dolmen", "menhir", "stone circle", "Stonehenge", "Carnac", "Göbekli Tepe", "Baalbek", "Easter Island"]
 category = "Reference Lists"
-editorial_pass = "2026-08"
+editorial_pass = "2026-12"
 entry_type = "reference list"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0058"]
 core_versions = { woh-claim-0058 = "0.1.0" }
-alternative_names = ["Catalogue of megalithic sites", "Ancient megalithic architecture index", "Cyclopean and megalithic construction reference"]
+alternative_names = ["Megaliths of the world", "Megalithic monuments", "List of megaliths"]
 see_also = [
-    { title = "Ancient Builders", path = "wiki/ancient-builders", description = "The paired entry addressing who constructed the sites this catalogue lists." },
-    { title = "Archaeoastronomy", path = "wiki/archaeoastronomy", description = "The systematic astronomical alignments documented across many catalogued sites." },
-    { title = "Elohim", path = "wiki/elohim", description = "The creators the framework credits with intermittent support of advanced ancient construction." },
-    { title = "List of mythemes and mythological motifs", path = "wiki/list-of-mythemes-and-mythological-motifs", description = "The mythological record the corpus reads alongside the megalithic material evidence." },
-    { title = "Pangaea", path = "wiki/pangaea", description = "The antediluvian landmass predating and framing the corpus's deep construction chronology." },
-    { title = "Genesis", path = "wiki/genesis", description = "The source narrative anchoring the corpus's account of early advanced human civilisation." },
-    { title = "Göbekli Tepe", path = "wiki/gobekli-tepe", description = "The ~9600 BCE sanctuary — the earliest dated site the catalogue addresses." },
-    { title = "Great Sphinx", path = "wiki/great-sphinx", description = "The Giza lion-monument — the other anomalously-dated site the catalogue addresses." },
+    { title = "Göbekli Tepe", path = "/wiki/gobekli-tepe/", description = "The oldest known site with monumental stone pillars, in southeastern Turkey." },
+    { title = "Great Sphinx", path = "/wiki/great-sphinx/", description = "The colossal statue at Giza and the debate over its age." },
+    { title = "Archaeoastronomy", path = "/wiki/archaeoastronomy/", description = "The study of astronomy in ancient cultures and of the alignment of monuments." },
+    { title = "Ancient Builders", path = "/wiki/ancient-builders/", description = "Theories that credit early monuments to a lost people, and the evidence on who built them." },
+    { title = "Graham Hancock", path = "/wiki/graham-hancock/", description = "The British writer known for his case for a lost Ice Age civilization." },
+    { title = "Ancient astronaut hypothesis", path = "/wiki/ancient-astronaut-hypothesis/", description = "The idea that visitors from space influenced early cultures." },
+    { title = "Age of Cancer", path = "/timeline/age-of-cancer/", description = "The timeline chapter that discusses Göbekli Tepe." },
+    { title = "Age of Taurus", path = "/timeline/age-of-taurus/", description = "The timeline chapter that covers Newgrange, Stonehenge and the pyramids." },
+]
+references = [
+    { title = "Megaliths of the World, 2 vols. (Oxford, Archaeopress)", author = "Luc Laporte, Jean-Marc Large, Laurent Nespoulous, Chris Scarre and Tara Steimer-Herbet (eds.)", date = "2022", url = "https://www.archaeopress.com/Archaeopress/Products/9781803273204", note = "Read directly in the publisher's open-access edition: the pages cited here, not the whole work. The authors of the chapters are named in the citations." },
+    { title = "Trésor de la langue française, etymological notices for mégalithe, mégalithique, menhir and dolmen (CNRTL)", author = "Centre national de ressources textuelles et lexicales", url = "https://www.cnrtl.fr/etymologie/m%C3%A9galithe", note = "Read directly, in French. The English dates are quoted there from the Oxford English Dictionary." },
+    { title = "Viewscapes and Cosmology in the Prehistoric Temples of Malta (doctoral thesis, University of Malta)", author = "Tore Lomsdalen", date = "2022", locator = "abstract; p. 4, table 1.1", url = "https://www.um.edu.mt/library/oar/bitstream/123456789/104296/1/22PHDARC002.pdf", note = "Read directly in part. The table sets the older chronology of David Trump beside that of the FRAGSUS project." },
+    { title = "Rapa Nui (Easter Island) monument (ahu) locations explained by freshwater sources, PLOS ONE 14(1)", author = "Robert J. DiNapoli and others", date = "2019", locator = "e0210409", url = "https://doi.org/10.1371/journal.pone.0210409", note = "Read directly in part, in the open-access version." },
+    { title = "Dating the megalithic culture of Laos: Radiocarbon, optically stimulated luminescence and U/Pb zircon results, PLOS ONE 16(3)", author = "Louise Shewan and others", date = "2021", locator = "e0247167", url = "https://doi.org/10.1371/journal.pone.0247167", note = "Read directly in part, in the open-access version." },
+    { title = "Earliest direct evidence of monument building at the archaeological site of Nan Madol (Pohnpei, Micronesia), Quaternary Research 86(3)", author = "Mark D. McCoy and others", date = "2016", locator = "pp. 295–303", url = "https://doi.org/10.1016/j.yqres.2016.08.002", note = "Known from its published abstract." },
+    { title = "Cairn of Barnenez: history of the monument", author = "Centre des monuments nationaux", url = "https://www.barnenez.fr/en/discover/history-of-the-barnenez-cairn", note = "Read directly." },
+    { title = "Radiocarbon dates and Bayesian modeling support maritime diffusion model for megaliths in Europe, PNAS 116(9)", author = "Bettina Schulz Paulsson", date = "2019", locator = "pp. 3460–3465", url = "https://doi.org/10.1073/pnas.1813268116", note = "Known from its published abstract." },
+    { title = "Radiocarbon dates show the origins of megalith graves and how they spread across Europe", author = "University of Gothenburg", date = "2019", url = "https://www.gu.se/en/news/radiocarbon-dates-show-the-origins-of-megalith-graves-and-how-they-spread-across-europe", note = "Read directly. The university's press release, with statements by Schulz Paulsson." },
+    { title = "A Map of European Megaliths, Journal of Neolithic Archaeology", author = "Johannes Müller, Clemens Kruckenberg, Ralph Großmann and Julia Luckner", date = "2023", url = "https://doi.org/10.12766/jna.2023.6", note = "Known from its published abstract." },
+    { title = "Les Mégalithes du sud Morbihan, un Bien exceptionnel", author = "Paysages de Mégalithes, official site of the World Heritage property", url = "https://www.megalithes-morbihan.fr/decouvrez-lassociation-et-les-sites-megalithiques/un-bien-exceptionnel/", note = "Read directly, in French." },
+    { title = "Locmariaquer Megalithic Site: the Great Broken Menhir", author = "Centre des monuments nationaux", url = "https://www.site-megalithique-locmariaquer.fr/en/discover/the-great-broken-menhir", note = "Read directly." },
+    { title = "Brú na Bóinne Visitor Centre (Newgrange, Knowth and Dowth)", author = "Heritage Ireland", url = "https://heritageireland.ie/places-to-visit/bru-na-boinne-visitor-centre-newgrange-knowth-and-dowth/", note = "Read directly." },
+    { title = "Maeshowe Chambered Cairn: history", author = "Historic Environment Scotland", url = "https://www.historicenvironment.scot/visit/all/maeshowe-chambered-cairn/history-and-stories/", note = "Read directly." },
+    { title = "Stones of Stenness", author = "Historic Environment Scotland", url = "https://www.historicenvironment.scot/visit/all/stones-of-stenness/", note = "Read directly." },
+    { title = "Ring of Brodgar: history", author = "Historic Environment Scotland", url = "https://www.historicenvironment.scot/visit/all/ring-of-brodgar-stone-circle-and-henge/history-and-stories/", note = "Read directly." },
+    { title = "Calanais Standing Stones: history", author = "Historic Environment Scotland", url = "https://www.historicenvironment.scot/visit/all/calanais-standing-stones/history-and-stories/", note = "Read directly." },
+    { title = "Avebury: history", author = "English Heritage", url = "https://www.english-heritage.org.uk/visit/places/avebury/history/", note = "Read directly." },
+    { title = "History of Stonehenge", author = "English Heritage", url = "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/history/", note = "Read directly." },
+    { id = "nash-sarsen-megaliths-2020", note = "Known from its published abstract." },
+    { title = "A Scottish provenance for the Altar Stone of Stonehenge, Nature 632", author = "Anthony J. I. Clarke and others", date = "2024", locator = "pp. 570–575", url = "https://doi.org/10.1038/s41586-024-07652-1", note = "Known from its published abstract." },
+    { title = "Giants' tomb Coddu Vecchiu", author = "Sardegna Turismo", url = "https://www.sardegnaturismo.it/en/explore/giants-tomb-coddu-vecchiu", note = "Read directly. The tourist office of the region." },
+    { title = "Göbekli Tepe, Turkey. A brief summary of research at a new World Heritage Site (2015–2019), e-Forschungsberichte des DAI 2020, Faszikel 2", author = "Lee Clare", date = "2020", locator = "pp. 81–88", url = "https://doi.org/10.34780/efb.v0i2.1012", note = "Not opened for this list. Cited through the entry on Göbekli Tepe." },
+    { title = "Last Stand of the Hunter-Gatherers?, Archaeology, May/June 2021", author = "Andrew Curry", date = "2021", url = "https://archaeology.org/issues/online/collection/turkey-gobekli-tepe-hunter-gatherers/", note = "Read directly. It gives 8200 BCE for the end of the settlement." },
+    { title = "Discovering a New Neolithic World, Archaeology, March/April 2024", author = "Tolga İldun", date = "2024", url = "https://archaeology.org/issues/march-april-2024/features/discovering-a-new-neolithic-world/", note = "Read directly." },
+    { title = "Monumental megalithic burial and rock art tell a new story about the Levant Intermediate Bronze “Dark Ages”, PLOS ONE 12(3)", author = "Gonen Sharon and others", date = "2017", locator = "e0172969", url = "https://doi.org/10.1371/journal.pone.0172969", note = "Read directly in part, in the open-access version." },
+    { title = "Discussion Points of the Remote Sensing Study and Integrated Analysis of the Archaeological Landscape of Rujm el-Hiri, Remote Sensing 16(22)", author = "Olga Khabarova and others", date = "2024", locator = "article 4239", url = "https://www.mdpi.com/2072-4292/16/22/4239", note = "Read directly in part, in the open-access version." },
+    { title = "Archaeoastronomy and the Chronology of the Temple of Jupiter at Baalbek", author = "Giulio Magli", date = "2016", url = "https://arxiv.org/abs/1606.05888", note = "Read directly. Reports the study of Andreas Kropp and Daniel Lohmann, Levant 43 (2011)." },
+    { title = "The Myth of the Megalith, The New Yorker", author = "Elif Batuman", date = "December 18, 2014", url = "https://www.newyorker.com/tech/annals-of-technology/baalbek-myth-megalith", note = "Read directly. A report with statements by Margarete van Ess, and a history of ideas about the site." },
+    { title = "Neolithic Skywatchers, Archaeology, online news", date = "May 27, 1998", url = "https://archive.archaeology.org/online/news/nubia.html", note = "Read directly. Reports the article of J. McKim Malville, Fred Wendorf and others in Nature 392 (1998), which was not opened." },
+    { title = "Reconstructing the Sphinx, Cambridge Archaeological Journal 2(1)", author = "Mark Lehner", date = "1992", locator = "pp. 3–26, at pp. 4–5", note = "Not opened for this list. Cited through the entry on the Great Sphinx." },
+    { title = "A monumental cemetery built by eastern Africa's first herders near Lake Turkana, Kenya, PNAS 115(36)", author = "Elisabeth A. Hildebrand and others", date = "2018", locator = "pp. 8942–8947", url = "https://doi.org/10.1073/pnas.1721975115", note = "Known from its published abstract." },
+    { title = "Goindol (dolmen), in Encyclopedia of Korean Culture", author = "Academy of Korean Studies", url = "https://encykorea.aks.ac.kr/Article/E0003901", note = "Read directly, in Korean." },
+    { title = "A Bayesian Re-Assessment of the Earliest Radiocarbon Dates from Tiwanaku, Bolivia, Radiocarbon 54(2)", author = "Erik J. Marsh", date = "2012", locator = "pp. 203–218", url = "https://doi.org/10.2458/azu_js_rc.v54i2.15826", note = "Known from its published abstract." },
+    { title = "Reconstructing ancient architecture at Tiwanaku, Bolivia: the potential and promise of 3D printing, Heritage Science 6", author = "Alexei Vranich", date = "2018", url = "https://doi.org/10.1186/s40494-018-0231-0", note = "Known from its published abstract." },
+    { title = "Sacsayhuaman, Rough Guides", author = "Rough Guides", url = "https://www.roughguides.com/peru/cusco-and-around/sacsayhuaman/", note = "Read directly. A travel guide, used for the dates of building." },
+    { title = "History of the Incas (Hakluyt Society)", author = "Pedro Sarmiento de Gamboa, translated by Clements Markham", date = "written 1572, translated 1907", locator = "ch. 53 and note 113", url = "https://www.gutenberg.org/ebooks/20218", note = "Read directly. Public-domain translation." },
+    { title = "Monumentality and the development of the Tongan maritime chiefdom, Antiquity 82", author = "Geoffrey Clark, David Burley and Tim Murray", date = "2008", locator = "pp. 994–1008", url = "https://doi.org/10.1017/S0003598X00097738", note = "Known from its published abstract." },
+    { title = "The center cannot hold: A Bayesian chronology for the collapse of Tiwanaku (Vanderbilt University, Department of Anthropology)", author = "Erik Marsh", date = "March 26, 2025", url = "https://as.vanderbilt.edu/anthropology/2025/03/26/the-center-cannot-hold-a-bayesian-chronology-for-the-collapse-of-tiwanaku/", note = "Read directly. The department's summary of the study." },
+    { title = "What was the population of Great Zimbabwe (CE1000 – 1800)?, PLOS ONE 12(6)", author = "Shadreck Chirikure and others", date = "2017", locator = "e0178335", url = "https://doi.org/10.1371/journal.pone.0178335", note = "Read directly in part, in the open-access version." },
+    { title = "Yonaguni, Japan (author's website)", author = "Robert M. Schoch", date = "undated", url = "https://www.robertschoch.com/yonaguni.html", note = "Read directly." },
+    { title = "Arthur Posnansky's alternative theory on the origin of Tiahuanaco (Neperos)", url = "https://www.neperos.com/article/s56whd7747c0de91", note = "Read directly. A popular article that favors the theory. Posnansky's own Tihuanacu was not opened." },
+    { title = "Soviet Scientist Claims Space Invaders Blasted Sodom and Gomorrah", author = "Jewish Telegraphic Agency", date = "February 11, 1960", url = "https://www.jta.org/archive/soviet-scientist-claims-space-invaders-blasted-sodom-and-gomorrah", note = "Read directly." },
+    { title = "The Bosnia-Atlantis Connection, Archaeology, online feature", author = "Mark Rose", date = "April 27, 2006", url = "https://archive.archaeology.org/online/features/osmanagic/", note = "Read directly." },
+    { title = "Controversial pyramid paper retracted when authors turn out to have radiocarbon-dated nearby dirt, Retraction Watch", date = "March 20, 2024", url = "https://retractionwatch.com/2024/03/20/controversial-pyramid-paper-retracted-when-authors-turn-out-to-have-radiocarbon-dated-nearby-dirt/", note = "Read directly. Quotes the retraction notice of Archaeological Prospection and the authors' reply." },
+    { id = "the-book-which-tells-the-truth", locator = "3:271", note = "The first book, French original 1974. A dictated Message. Read in English and French." },
+    { id = "lets-welcome-the-extraterrestrials", locator = "4:109", note = "The third book, French original 1979. From the signed contribution of Marcel Terrusse in chapter 4, not from the dictated Messages. Read in English and French." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Reference catalogue of megalithic archaeological sites"],
-    ["scope", "Pre-Pottery Neolithic through pre-Columbian eras; primary focus on sites with substantial framework relevance"],
-    ["criteria_for_inclusion", "Substantial use of large stone blocks (megaliths); evidence of advanced construction technique; documented archaeoastronomical alignments; cultural prominence; or framework relevance for the corpus's interpretive work"],
-    ["date_ranges_represented", "From c. 9600 BCE (Göbekli Tepe and Pre-Pottery Neolithic complex) to c. 1600 CE (late pre-Columbian Andean and Mesoamerican)"],
-    ["catalogue_columns", "Site name; location; conventional dating; construction features; archaeoastronomy where applicable; framework reading"],
-    ["mainstream_archaeology_position", "Sites are products of human civilisations using documented construction techniques appropriate to their periods; framework readings of extreme antiquity or extraterrestrial-assistance are not endorsed by mainstream archaeology"],
-    ["framework_position", "Per-site registration at each thesis's own grade, with mainstream archaeology's accounts carried in full; no site, alignment or redating is evidence for the framework"],
-    ["caveat", "Coverage is selective rather than exhaustive; dating and construction-feature claims follow mainstream archaeological consensus where one exists, with contested or alternative claims explicitly flagged"],
+    ["type", "List of monuments built of large stones"],
+    ["word", "Greek *megas*, “great”, and *lithos*, “stone”; in English since the 19th century"],
+    ["oldest_site_listed", "Göbekli Tepe, Turkey, from about 9500 BCE"],
+    ["living_tradition", "Sumba (Indonesia), southern Ethiopia, Madagascar"],
+    ["main_kinds", "Menhir, stone row, stone circle, dolmen, passage grave, temple, statue platform"],
+    ["megalithic_tombs_in_europe", "17,409 mapped (2023)"],
+    ["related_terms", "Cyclopean masonry, henge, stele, cairn"],
 ]
 +++
 
-This entry catalogues megalithic sites of the ancient world — large stone structures whose construction features, dating, or astronomical alignments make them objects of substantial archaeological interest and, in many cases, objects of the Wheel of Heaven framework's interpretive engagement. *Megalith* derives from the Greek *megas* "great" + *lithos* "stone," and is used in archaeology to designate any structure incorporating large stone blocks as principal construction elements. The conventional archaeological literature treats the megalithic phenomenon as a feature of the Neolithic and Bronze Age periods (c. 9600 BCE through c. 1500 BCE in different regional contexts), with later megalithic traditions (Andean, Mesoamerican, sub-Saharan African) extending in some cases into the second millennium CE. The catalogue's scope encompasses this full range.
-
-The corpus's interest in the catalogue is bifocal. At the level of mainstream archaeology, the catalogue documents the empirical record of large-stone construction across the ancient world, with the conventional dating, construction techniques, and cultural attributions that the relevant scholarly literatures supply. At the level of the framework, the catalogue registers the sites the corpus engages, with any reading it has developed recorded at its own grade; the framework's chronology stands on its own anchors and leans on no site or redating. The catalogue presents both layers transparently, with the mainstream-archaeological consensus presented as the empirical baseline and the framework's reading registered separately where it has been developed.
-
-The catalogue is paired with the [Ancient builders](../ancient-builders/) entry, which addresses the specific question of who built the various sites, and with the broader [Archaeoastronomy](../archaeoastronomy/) entry which addresses the systematic astronomical-alignment features of the relevant sites. The present catalogue addresses the sites themselves; the dedicated entries on each site develop the specific interpretive work at site-level depth where that work exists in the corpus.
-
-The reading on which the framework's interest depends is contested. Mainstream archaeology does not accept the framework's broader interpretive synthesis — does not accept that the megalithic record preserves operational evidence of non-terrestrial assistance, does not accept the extreme-antiquity dating claims of several sites in the alternative-archaeology tradition, and does not generally accept the broader ancient-astronaut interpretive frame. The catalogue handles this disagreement transparently. {% <claim type="inferred" id="woh-claim-0058"> %}The conventional dating and the conventional archaeological account of each site are presented as the empirical baseline; the framework's adopted reading is registered separately.{% </claim> %} Where the corpus's reading aligns with mainstream archaeology and merely contributes a different interpretive layer, no archaeological divergence is involved. Where the corpus adopts a non-mainstream dating or construction-feature claim, the divergence is explicitly flagged so that readers can assess the framework's contribution against the scholarly consensus.
-
-## Methodology
-
-The catalogue's methodological assumptions require explicit treatment, since the field of megalithic archaeology is one of substantial divergence between mainstream scholarship and the broader alternative-archaeology tradition.
-
-### Defining the megalithic
-
-The term *megalithic* covers a substantial range of large-stone construction traditions across multiple regions and time-periods. The conventional archaeological criteria for treating a site as megalithic include: the use of large stone blocks (typically several tonnes or more per block) as principal construction elements; the transport and placement of those blocks by deliberate human or assisted action (rather than natural geological accumulation); and the integration of the blocks into structures with discernible architectural, religious, ceremonial, or astronomical function.
-
-The criteria admit a substantial range of structural types: free-standing single-stone monuments (menhirs), aligned-stone configurations (cromlechs, alignments, stone rows), chamber tombs and passage graves (dolmens, allées couvertes), circular constructions (henges, stone circles), and large-stone architectural complexes (temples, palaces, pyramidal structures, walled enclosures). The catalogue includes representative examples of each type.
-
-The conventional chronological scope of megalithic construction begins with the Pre-Pottery Neolithic A period in southwest Asia (Göbekli Tepe and the broader Taş Tepeler complex, c. 9600 BCE onward), expands across western Europe and Mediterranean during the Neolithic and Chalcolithic periods (c. 5000–2000 BCE), continues into the Bronze Age across the Old World, and persists with regional variation through the pre-Columbian period in the Americas and into late antiquity and the medieval period in some regions (Easter Island, Great Zimbabwe). The catalogue's date ranges follow the conventional periodization for each region.
-
-### Criteria for inclusion
-
-The catalogue's coverage is selective rather than exhaustive. The criteria for inclusion in the present catalogue are:
-
-- **Substantial use of large stone blocks** — the conventional megalithic criterion, with block weights typically in the multi-tonne range
-- **Evidence of advanced construction technique** — precise stone-cutting, polygonal-fit construction, accurate astronomical orientation, or other features that bear on the framework's interpretive interest
-- **Documented archaeoastronomical alignment** — sites with verified astronomical orientations (solstice alignment, equinox alignment, lunar standstill alignment, stellar alignment)
-- **Cultural prominence** — sites of established cultural-historical significance whose inclusion is required for catalogue completeness
-- **Framework relevance** — sites for which the corpus has developed a specific interpretive reading or which connect to specific aspects of the corpus's broader synthesis
-
-A site meeting one of these criteria is generally included; sites meeting multiple criteria are given correspondingly more developed coverage.
-
-### The mainstream archaeology vs framework reading distinction
-
-The catalogue maintains a clear distinction between two layers of content for each site.
-
-**The mainstream archaeology layer** presents the conventional scholarly position on each site: the conventional dating (typically derived from radiocarbon analysis, stratigraphic context, and comparative artifact assemblages), the conventional cultural attribution (which population built the site, with what tools and techniques, for what purposes), and the documented architectural and astronomical features. The mainstream layer is sourced from the standard archaeological literature for each region and represents the consensus position of contemporary professional archaeology.
-
-**The framework reading layer** presents the corpus's adopted position on each site, where one has been developed: the framework's interpretive reading, the relevant connection to the source material's account of the Earth project, and (where applicable) the corpus's adopted position on contested dating or construction-feature claims. No site is enlisted as evidence for the framework.
-
-The distinction between the two layers is essential to the catalogue's integrity. Where the corpus's reading aligns with mainstream archaeology, the catalogue contributes the operational interpretive layer rather than disputing the empirical baseline. Where the corpus diverges from mainstream archaeology, the divergence is named and the framework's grounds for the divergence are registered.
-
-### The alternative-archaeology lineage
-
-The framework's interest in megalithic sites is informed by the broader alternative-archaeology tradition that has developed across the past century in parallel with mainstream archaeology. The principal figures the corpus draws on:
-
-**Graham Hancock**, the British journalist and author, has been the most influential popular figure in the alternative-archaeology tradition since the publication of *Fingerprints of the Gods* (1995). Hancock's central thesis is that a lost advanced civilisation existed before the Younger Dryas climate disruption (c. 10,900–9,700 BCE), which destroyed it, but with surviving figures transmitting knowledge to subsequent cultures, producing the apparently anomalous features of various megalithic and pre-megalithic sites. The corpus registers the Hancock thesis at its own grade; it does not adopt Hancock's lost-civilisation narrative or treat it as evidence for the framework, whose chronology leans on no redating.
-
-**Robert Bauval**, the Belgian-Egyptian writer, has developed the *Orion Correlation Theory* (in *The Orion Mystery*, 1994, with Adrian Gilbert) that proposes the three principal Giza pyramids correspond in their ground-plan layout to the three stars of Orion's Belt as they would have appeared at the meridian crossing during the so-called "First Time" or *Zep Tepi* (c. 10,500 BCE), with the Sphinx oriented to the constellation Leo at the same astronomical moment. The Orion Correlation Theory is contested within mainstream Egyptology; Bauval and Hancock have continued to defend it across subsequent works.
-
-**John Anthony West**, the American writer (1932–2018), developed the *water-erosion hypothesis* for the Great Sphinx, in collaboration with the geologist Robert Schoch (Boston University), arguing that the weathering patterns on the Sphinx and on the walls of its enclosure are characteristic of long-duration rainfall erosion rather than wind-sand erosion, and therefore that the Sphinx predates the Old Kingdom Egyptian period to which it is conventionally attributed (the Schoch dating proposes the Sphinx to a much earlier period, in some readings c. 7000–5000 BCE or earlier). The water-erosion hypothesis is contested within mainstream Egyptology; among alternative-dating claims it is unusual in resting on a published geological argument.
-
-**Jean-Pierre Houdin**, the French architect, has developed an interior-ramp construction-method theory for the Great Pyramid (published in *Khufu: The Secrets behind the Building of the Great Pyramid*, 2006), arguing on architectural and engineering grounds that the conventional external-ramp theory is mechanically implausible and that the pyramid's actual construction required an internal corkscrew ramp system whose remains are visible in the pyramid's interior structure. Houdin's work, unlike the Hancock-Bauval-West tradition, operates strictly within mainstream chronology and conventional cultural attribution; it is included here because it addresses one of the most contested construction-method questions in megalithic archaeology.
-
-**Klaus Schmidt** (1953–2014), the German archaeologist who led the principal excavations at Göbekli Tepe from 1995 until his death, is the mainstream-archaeology figure whose work transformed the field's understanding of Pre-Pottery Neolithic capability. Schmidt's work demonstrated that complex monumental construction predated the agricultural revolution by at least a millennium — a result that has substantially expanded the scholarly understanding of pre-agricultural human capability. The framework reads Schmidt's work as foundational for the broader recognition that the megalithic record extends substantially earlier than the conventional chronology had assumed.
-
-### What the catalogue does not claim
-
-Three things the catalogue does not claim deserve explicit statement.
-
-The catalogue does not claim that mainstream archaeology is mistaken in its principal findings. The conventional dating, the conventional cultural attribution, and the conventional construction-technique account for most sites are accepted by the catalogue as the empirical baseline. The framework's contribution is interpretive layer rather than empirical replacement.
-
-The catalogue does not claim that all sites it covers were built with Elohim assistance. Nor does it treat any site as evidence of Elohim-supported cultural development. Most megalithic sites were built by their attributed human populations using documented techniques; the framework's interest is in the subset of sites whose features bear on the corpus's broader synthesis.
-
-The catalogue does not endorse the alternative-archaeology tradition or its methods. It registers specific proposals from that literature (the broad chronological revision implied by the Hancock thesis, the water-erosion hypothesis for the Sphinx, the Orion Correlation) at each thesis's own grade, with the mainstream accounts and the skeptical controls carried alongside. None of them is treated as evidence for the framework, whose chronology stands on its own anchors and leans on no redating.
-
-## The catalogue of megalithic sites
-
-The catalogue below is organised by region. Within each region, sites are ordered approximately by chronology, oldest first. Each entry registers the site's location, conventional dating, principal construction features, documented archaeoastronomical alignments where applicable, and the framework's adopted reading where the corpus has developed one.
-
-### Mediterranean and Near East
-
-The Mediterranean and Near East region contains the oldest known megalithic sites in the world and is the foundational region for the corpus's interpretive engagement with megalithic archaeology.
-
-| Site | Location | Conventional dating | Construction features | Archaeoastronomy | Framework reading |
-|---|---|---|---|---|---|
-| **Göbekli Tepe** | Şanlıurfa Province, southeastern Turkey | c. 9600–8000 BCE (PPNA–PPNB) | Multiple circular and oval enclosures with T-shaped limestone pillars up to 5.5 m in height; high-relief animal and abstract symbol carvings; deliberate burial of the structures at the end of the active period | Pillar arrangements documented by Sweatman (2024) as encoding constellational and calendrical content; Pillar 43 (Enclosure D) interpreted as a Younger Dryas-impact memorial encoding the date c. 10,950 ± 250 BCE through precessional symbolism | The site falls within the corpus's Age of Leo (c. 11,375 – 9,215 BCE), at the boundary of the Leo–Cancer transition; the framework reads Göbekli Tepe as a major surviving monument of the Leonine cultural transmission, deliberately constructed and deliberately buried as the period closed |
-| **Karahan Tepe** | Şanlıurfa Province, southeastern Turkey (45 km east of Göbekli Tepe) | c. 9600–8000 BCE (PPNA–PPNB, possibly slightly earlier than Göbekli Tepe in initial phase) | Approximately 250 standing T-shaped pillars; bedrock-carved structures including a "Pillars Building" of partly excavated linked rooms; pillars carved with anthropomorphic and zoomorphic figures | Astronomical alignments under active investigation; some pillar groupings appear to encode specific stellar positions | Part of the same Leonine cultural complex as Göbekli Tepe; the broader Taş Tepeler ("Stone Hills") complex of approximately a dozen related Pre-Pottery Neolithic sites in the region preserves the operational signature of a major cultural transmission |
-| **Çatalhöyük** | Konya Province, southern Anatolia | c. 7100–5950 BCE (Neolithic) | Densely packed mud-brick houses (not strictly megalithic) with elaborate wall paintings, including the world's oldest known maps and animal-figure murals | Several wall-painting compositions interpreted as astronomical or proto-astronomical | Included for cultural-historical significance; the framework reads Çatalhöyük as a major surviving Neolithic settlement representing the broader cultural pattern in which the megalithic capability transmitted from earlier periods became integrated into established human population centres |
-| **Megalithic Temples of Malta** (Ġgantija, Ħaġar Qim, Mnajdra, Tarxien, Skorba, Ta' Ħaġrat) | Maltese Islands | c. 3600–2500 BCE (Neolithic and Chalcolithic) | Free-standing temple complexes constructed from coralline and globigerina limestone blocks weighing up to 50 tonnes; elaborate carved spiral and curvilinear decoration; specific temple alignments | Mnajdra is oriented to the equinoxes and solstices; specific solar alignments documented across multiple temple complexes | The framework reads the Maltese temple complex as one of the principal western-Mediterranean surviving megalithic traditions, with the specific astronomical alignment content preserving operational knowledge consistent with the broader pattern of Neolithic-period megalithic astronomy |
-| **Baalbek temple complex** | Beqaa Valley, Lebanon | Roman temples constructed c. 1st–3rd c. CE; underlying Trilithon platform of uncertain (and contested) earlier date | Three monolithic limestone blocks of the Trilithon, each weighing approximately 800 tonnes, are the largest worked stones in any ancient structure; the nearby unfinished "Stone of the Pregnant Woman" weighs approximately 1,000 tonnes; the underlying platform blocks predate the Roman temples but the dating of the platform itself is contested | Some temple alignments to solstitial positions; the broader site's pre-Roman astronomical organisation is incompletely understood | The mainstream-archaeology dating of the Trilithon platform is Roman or pre-Roman Hellenistic; the alternative-archaeology tradition (Hancock, Schoch, others) has proposed substantially earlier dates for the underlying platform on construction-technique grounds. The framework registers both positions; it does not adjudicate the platform's date, makes no construction-impossibility argument, and does not treat the site as evidence for the framework. The question is left to excavation |
-| **Petra** | Jabal Al-Madbah, Jordan | Nabataean construction c. 4th c. BCE – 1st c. CE; some earlier Edomite habitation | Carved-from-living-rock facades and structures including the famous Al-Khazneh (Treasury) and Ad-Deir (Monastery); polychrome sandstone construction; integrated water-management system | Some structures oriented to solstitial positions; the broader site's astronomical organisation is documented but not central to its construction | Petra is technically not megalithic in the strict sense (carved from living rock rather than constructed from transported large blocks), but the catalogue includes it because of the framework's interest in the broader Near Eastern monumental tradition. The corpus's reading does not propose extreme-antiquity dating; the conventional Nabataean attribution is accepted |
-
-### Egypt and the Nile Valley
-
-The Egyptian megalithic tradition is among the most studied and most contested in the catalogue, with several sites that have been the object of substantial alternative-archaeology engagement.
-
-| Site | Location | Conventional dating | Construction features | Archaeoastronomy | Framework reading |
-|---|---|---|---|---|---|
-| **Nabta Playa** | Western Desert, Egypt | c. 5500–3000 BCE | Stone circle of approximately 30 standing stones in a 4 m diameter; calendar-circle alignment elements; megalithic burial complexes; possibly one of the oldest known astronomically aligned megalithic complexes | Stone alignments oriented to summer solstice sunrise and to the position of stars including Arcturus, Sirius, and the stars of Orion's Belt | The framework reads Nabta Playa as preserving operational evidence of substantial pre-dynastic Egyptian astronomical knowledge, predating the Old Kingdom by approximately 2,000 years; the site is among the earliest documented examples of organised megalithic astronomy in the Old World |
-| **Giza pyramid complex** | Giza Plateau, near Cairo, Egypt | Conventional dating: Khufu pyramid c. 2580–2560 BCE; Khafre pyramid c. 2520 BCE; Menkaure pyramid c. 2490 BCE; Great Sphinx c. 2500 BCE (Khafre attribution) | Khufu pyramid contains an estimated 2.3 million stone blocks averaging 2.5 tonnes each (some interior granite blocks weighing 50–80 tonnes); precise cardinal alignment to within 0.05° error; original height 146.6 m (now 138.8 m due to lost casing); precision of construction beyond what mainstream archaeology has fully explained | Khufu pyramid oriented to true north with extraordinary precision; the three principal pyramids' ground-plan layout corresponds to the Orion's Belt asterism (Bauval's Orion Correlation Theory, 1994); the southern shaft of the King's Chamber aligned in c. 2500 BCE to the southern transit of Sirius | The mainstream-archaeology dating of the principal construction at c. 2500 BCE is registered alongside the alternative-archaeology positions (Bauval's Zep Tepi alignment of the layout to c. 10,500 BCE; Schoch's water-erosion hypothesis for the Sphinx). The corpus's adopted position is that the conventional dating of the principal construction is plausible but that the original *plan* of the complex (the ground-plan layout aligned to the c. 10,500 BCE Orion configuration) may preserve operational content from a substantially earlier period — the early portion of the Age of Leo or earlier |
-| **Saqqara (Step Pyramid of Djoser)** | Saqqara, Egypt | c. 2670 BCE (Third Dynasty); attributed to the architect Imhotep | The first major Egyptian pyramid construction; six-stepped mastaba evolution into pyramidal form; underground chamber and tunnel complex; subsidiary complexes | Some chamber alignments to circumpolar stars; the Pyramid Texts of the later Old Kingdom (Sixth Dynasty) preserve detailed astronomical content | The framework reads the Step Pyramid as the foundational Egyptian state-organised monumental project, the immediate predecessor of the Giza tradition; Imhotep is read on the framework as a possible historical individual whose technical capability suggests significant cultural transmission from an earlier period |
-| **Dahshur (Red Pyramid and Bent Pyramid)** | Dahshur, Egypt | c. 2600–2580 BCE (Sneferu, Fourth Dynasty) | The Red Pyramid is the third largest in Egypt; the Bent Pyramid changes angle of construction partway up, registering a documented engineering iteration in the development of the smooth-sided pyramid form | Some alignment to cardinal directions consistent with the broader Egyptian tradition | The framework reads the Sneferu-period pyramids as the iterative development phase that produced the Khufu pyramid's mature form, with the engineering content preserved in the visible evolution from Step Pyramid through Bent Pyramid to Red Pyramid to Khufu |
-| **Abu Sir** | Abu Sir, Egypt | Fifth Dynasty, c. 2500–2400 BCE | Smaller pyramid complex of the Fifth Dynasty kings (Sahure, Neferirkare, Niuserre, others); generally less well-preserved than the Giza or Saqqara complexes | Solar-temple complex of Niuserre at Abu Gurob includes solar-orientation features | Included for cultural-historical completeness; the framework does not develop a distinctive reading for the Fifth Dynasty pyramid complexes beyond the broader Old Kingdom pattern |
-| **Osireion at Abydos** | Abydos, Egypt | Conventional dating: Nineteenth Dynasty, c. 1290 BCE (Seti I), or possibly earlier as an integral element of the Seti I temple complex | Massive granite block construction; rectangular plan with island chamber surrounded by water channels; substantial construction depth below current surface; the Flower of Life geometric pattern carved on its columns (early CE addition) | Not principally astronomical | The mainstream-archaeology dating of the Osireion is Nineteenth Dynasty; the alternative-archaeology tradition has proposed substantially earlier dates for the underlying structure on construction-technique grounds. The framework registers the alternative dating without adopting it as the corpus's primary position |
-| **Karnak temple complex** | Luxor (ancient Thebes), Egypt | c. 2055 BCE onward (Middle Kingdom through Roman period) | Vast temple complex with multiple obelisks, hypostyle hall of approximately 50,000 m² with 134 columns of 21 m height; substantial astronomical orientation throughout | The Karnak main axis aligned to the winter solstice sunrise | The framework reads Karnak as preserving operational content about the long-duration Theban religious tradition, with the broader Egyptian astronomical and architectural tradition continuously elaborated across nearly two millennia |
-
-### Europe and the British Isles
-
-The European megalithic tradition is the most geographically distributed and is the region from which the conventional terminology of megalithic archaeology principally derives.
-
-| Site | Location | Conventional dating | Construction features | Archaeoastronomy | Framework reading |
-|---|---|---|---|---|---|
-| **Carnac alignments** | Brittany, France | c. 4500–3300 BCE (Neolithic) | More than 3,000 standing stones (menhirs) arranged in multiple parallel alignments extending more than 4 km; one of the largest concentrations of megalithic standing stones in the world | Some alignments oriented to solstice positions; broader astronomical purpose contested | The framework reads Carnac as the principal surviving example of the Western European Neolithic megalithic tradition, with the multi-kilometre scale of the alignments preserving operational content about the period's monumental-construction capability |
-| **Boyne Valley complex (Newgrange, Knowth, Dowth)** | County Meath, Ireland | c. 3200 BCE (Neolithic) | Three large passage tombs constructed in stone with covering earth mounds; Newgrange's passage opens to a chamber 19 m from the entrance; the chamber is illuminated by sunrise on the winter solstice through a precisely engineered roof-box | Newgrange's winter-solstice alignment is one of the most precisely documented megalithic astronomical alignments | The framework reads the Boyne Valley complex as preserving operational evidence of substantial Neolithic astronomical knowledge; the precision of the Newgrange winter-solstice alignment establishes that the period's builders had calendrical capability sufficient for the engineering of a sustained multi-millennium-stable alignment |
-| **Stones of Stenness and Ring of Brodgar** | Orkney, Scotland | c. 3100 BCE (Stones of Stenness); c. 2500 BCE (Ring of Brodgar) | Stones of Stenness: the earliest known henge in the British Isles, with four surviving stones up to 5 m tall. Ring of Brodgar: 27 surviving stones (originally 60) in a circle 104 m in diameter | Both monuments aligned to lunar and solar positions; part of the Heart of Neolithic Orkney UNESCO complex | The framework reads the Orkney complex as the principal surviving northern-European Neolithic megalithic centre, with the precision of construction and the chronological priority over Stonehenge establishing the developmental sequence from Orkney through the British mainland tradition |
-| **Maeshowe** | Orkney, Scotland | c. 2800 BCE (Neolithic) | Chambered cairn (passage grave) with central chamber and three side cells; precisely engineered stone construction; integrated into the Heart of Neolithic Orkney complex | Maeshowe's passage is oriented to the winter solstice sunset, with the chamber illuminated by the setting sun on and around the winter solstice | Companion entry to the broader Orkney complex; the framework reads Maeshowe as preserving particularly well-engineered solstice-alignment content |
-| **Skara Brae** | Orkney, Scotland | c. 3100–2500 BCE (Neolithic) | Stone-built domestic settlement of eight clustered houses with interior stone furniture (beds, dressers, hearths); not principally megalithic but cultural-context counterpart to the Orkney megalithic monuments | Not principally astronomical | Included for the broader Orkney complex context; the framework reads Skara Brae as the domestic-life counterpart to the period's monumental construction, providing the cultural context for the megalithic capability the period possessed |
-| **Avebury complex** | Wiltshire, England | c. 2850–2200 BCE (Neolithic) | Large henge enclosing an outer stone circle of 98 stones (the largest stone circle in Britain at 331 m diameter) and two inner circles; integrated landscape with West Kennet Avenue, Silbury Hill (Europe's largest prehistoric artificial mound), and West Kennet Long Barrow | Some alignments to solar and lunar positions; broader astronomical purpose contested | The framework reads the Avebury complex as one of the principal surviving British Neolithic ritual landscapes, with the integrated multi-monument complex preserving operational content about the period's organised religious and astronomical practice |
-| **Stonehenge** | Salisbury Plain, Wiltshire, England | c. 3000–1500 BCE (multiple construction phases across Neolithic and Bronze Age) | Iconic circular monument with outer ring of sarsen stones (averaging 25 tonnes; the largest weighing 30+ tonnes) capped by lintels; inner ring of bluestones transported from the Preseli Hills in Wales (240 km distant); central trilithons of paired upright stones with lintels | Stonehenge's principal axis aligned to the summer solstice sunrise and the winter solstice sunset; broader alignments to lunar standstills documented | The framework reads Stonehenge as the most prominent surviving British megalithic monument; the engineering capability required for the transport of the Preseli bluestones over 240 km is registered as preserving operational content about the period's organisation. The Stonehenge alignment system is among the catalogue's clearest examples of intentional astronomical engineering |
-
-### South and Southeast Asia
-
-The South and Southeast Asian region's megalithic record is less centrally engaged by the corpus than the European, Near Eastern, and American records, but several specific sites deserve registration.
-
-| Site | Location | Conventional dating | Construction features | Archaeoastronomy | Framework reading |
-|---|---|---|---|---|---|
-| **Gunung Padang** | Karyamukti, West Java, Indonesia | Conventional dating: c. 2500–1500 BCE (Bronze Age); contested earlier-dating claims | Terraced hill structure with columnar basalt blocks; multiple terraces with stone arrangements; underlying geological structure debated as either natural volcanic feature with surface modification or constructed in deeper antiquity | Some surface alignments to solar positions documented | The 2023 Natawidjaja et al. paper claiming the site contained a 25,000+ year old buried pyramid was retracted by *Archaeological Prospection* in March 2024 for misuse of radiocarbon dating (the dated soil samples were not associated with human artifacts); the framework's adopted position is that the surface megalithic terraces are real and the conventional Bronze Age dating is plausible, while the underlying-pyramid claim and the extreme-antiquity dating are not currently supported by reliable evidence. The site remains worth cataloguing but the corpus does not endorse the retracted claims |
-| **Mohenjo-daro and the Harappan sites** | Sindh Province, Pakistan | c. 2500–1700 BCE (Indus Valley Civilisation) | Large-scale planned urban construction with sophisticated drainage, the Great Bath, the Granary; principally brick rather than megalithic construction, but the scale and planning are catalogue-relevant | Some structural alignment to cardinal directions; the broader astronomical organisation of the Harappan culture remains incompletely understood | Included for cultural-historical completeness; the framework's reading of the Indus Valley Civilisation is treated in the dedicated entries on that tradition rather than at the catalogue's site-level |
-| **Hampi (Vijayanagara)** | Karnataka, India | c. 1336–1565 CE (medieval) | Substantial stone construction including the Vittala Temple, the Lotus Mahal, the Elephant Stables; sometimes catalogued in megalithic-tradition contexts for its construction scale | Some temple alignments to solar positions | Included as an example of the persistence of large-stone construction tradition in South Asia through the medieval period |
-| **Yonaguni Monument** | Off Yonaguni Island, southern Ryukyu, Japan | Contested: mainstream geology proposes natural rock formation (Cretaceous-period sandstone with characteristic stepped weathering); alternative-archaeology proposes deliberate human construction c. 5000–10,000 BCE or earlier | Submerged stepped formation approximately 50 m long and 25 m high in 25 m water depth; sharp angles and apparently terraced features | Not applicable in mainstream reading; if constructed, would predate the regional sea-level rise of approximately 8000–10,000 years ago | Included because of substantial framework-tradition interest. The framework registers the contested status of the formation: the mainstream-geology position (natural formation with characteristic weathering) and the alternative-archaeology position (deliberate human construction in deep antiquity) are both noted; the corpus's adopted position is open pending further investigation |
-
-### East Asia and the Pacific
-
-| Site | Location | Conventional dating | Construction features | Archaeoastronomy | Framework reading |
-|---|---|---|---|---|---|
-| **Easter Island moai** | Rapa Nui (Easter Island), Pacific | c. 1100–1680 CE | Approximately 900 large stone statues (moai) carved from volcanic tuff, averaging 4 m tall (some up to 10 m and 75+ tonnes); transported across the island from the Rano Raraku quarry to ahu (ceremonial platforms) | Some ahu alignments to solstitial positions | The framework reads the moai tradition as a late-period megalithic culture exhibiting substantial transport and carving capability with relatively limited population base; the question of how the moai were transported across the island is among the most studied questions in megalithic-archaeology research, with both rolling-on-logs and "walking" (rocking) hypotheses currently competing |
-| **Nan Madol** | Pohnpei, Micronesia | c. 1180–1628 CE | Artificial islands constructed from basalt columns; ceremonial centre of the Saudeleur dynasty; an estimated 750,000 tonnes of basalt prismatic columns transported from quarries on the main island | Some structural alignment to cardinal directions; broader astronomical organisation incompletely understood | Included as an example of large-scale Oceanic megalithic construction; the corpus does not develop a distinctive reading beyond the broader pattern |
-
-### Sub-Saharan Africa
-
-| Site | Location | Conventional dating | Construction features | Archaeoastronomy | Framework reading |
-|---|---|---|---|---|---|
-| **Adam's Calendar (Mpumalanga stone circles)** | Mpumalanga Province, South Africa | Contested: mainstream archaeology has not extensively investigated; alternative-archaeology (Michael Tellinger and others) proposes extreme antiquity (c. 75,000 BCE or earlier) on stellar-alignment grounds | Stone circle complex with central calendar-style stone arrangements; substantial number of related circular stone structures across the broader region | Stellar alignments documented but the specific astronomical content is contested | Mainstream archaeology has not produced a consensus dating for the Mpumalanga stone circles; the Tellinger extreme-antiquity proposal is not endorsed by mainstream archaeology. The framework's adopted position is that the site is worth cataloguing as a substantial regional megalithic complex but that the extreme-antiquity dating is speculative and the corpus does not adopt it as its primary position |
-| **Great Zimbabwe** | Masvingo Province, Zimbabwe | c. 1100–1450 CE (medieval Shona) | Substantial dry-stone construction including the Great Enclosure (the largest pre-modern stone structure in sub-Saharan Africa, with a 250 m circumference outer wall up to 11 m high); part of a broader tradition of dry-stone construction across southern Africa | Some structural alignment to cardinal directions; broader astronomical content incompletely studied | Included for cultural-historical completeness; the framework's reading does not propose extreme-antiquity dating; the conventional Shona attribution is accepted |
-
-### Mesoamerica
-
-| Site | Location | Conventional dating | Construction features | Archaeoastronomy | Framework reading |
-|---|---|---|---|---|---|
-| **Teotihuacan** | Valley of Mexico, near present-day Mexico City | c. 100 BCE – 750 CE (Classic period) | Vast urban complex with the Pyramid of the Sun (third-largest pyramid in the world by volume after Cholula and Khufu), Pyramid of the Moon, Avenue of the Dead; construction by an unknown civilisation (the site was already in ruins by the Aztec period) | The principal axis of Teotihuacan oriented 15.5° east of north — an orientation reflecting astronomical calibration whose specific significance is contested | The framework reads Teotihuacan as preserving operational content from a major Classic-period Mesoamerican culture whose specific identity remains unattributed; the precision of the urban layout's astronomical orientation and the scale of the construction are catalogue-significant features |
-| **Tlachihualtepetl (Cholula pyramid)** | Cholula, Puebla, Mexico | c. 300 BCE – 900 CE (multiple construction phases) | The largest pyramid in the world by volume (an estimated 4.45 million m³, larger than the Great Pyramid of Giza); buried under a modern hill with a church (the Santuario de los Remedios) atop its summit | Some alignment to solar positions; the broader Mesoamerican astronomical tradition is documented at the site | The framework reads Tlachihualtepetl as one of the major surviving Classic-Mesoamerican monumental constructions; the scale of the structure is preserved alongside the cultural significance |
-| **Palenque** | Chiapas, Mexico | c. 226 BCE – 799 CE (Classic Maya) | Substantial Classic Maya temple complex including the Temple of Inscriptions (containing the tomb of K'inich Janaab' Pakal); detailed iconographic and inscriptional record | Multiple temple alignments to astronomical positions; the broader Maya astronomical tradition is exceptionally well-documented | The framework reads Palenque as preserving the Maya tradition's astronomical and calendrical content at one of its peak points; the Pakal sarcophagus iconography has been the subject of substantial alternative-archaeology interpretation, with the framework registering the broader interest while not endorsing the specific "Pakal as astronaut" reading |
-| **Chichén Itzá** | Yucatán, Mexico | c. 600–1200 CE (Terminal Classic and Postclassic Maya) | Major Maya-Toltec complex including El Castillo (the Pyramid of Kukulkan), the Great Ball Court, the Temple of the Warriors, the Caracol observatory | El Castillo's stairway demonstrates the equinox descending-serpent illusion; the Caracol is among the best-documented ancient astronomical observatories | The framework reads Chichén Itzá as preserving the late-period Maya astronomical tradition at high resolution; the equinox-alignment of El Castillo is among the catalogue's most precise examples of deliberate astronomical engineering |
-| **La Venta and the Olmec heads** | Tabasco, Mexico (and other Olmec sites) | c. 1200–400 BCE (Olmec) | Colossal basalt heads (17 confirmed examples) up to 3 m tall and 50 tonnes; transported from the Tuxtla Mountains, distances of 80+ km in some cases | Some Olmec sites with documented astronomical alignment | The framework reads the Olmec tradition as the foundational Mesoamerican civilisational pattern from which subsequent Mesoamerican traditions (Zapotec, Maya, Aztec) descended; the transport of the colossal heads over substantial distances preserves operational content about the period's logistical capability |
-
-### Andean region
-
-The Andean megalithic tradition is the most consistently engaged by the corpus's alternative-archaeology interest after the Egyptian, with several specific sites at the centre of substantial discussion.
-
-| Site | Location | Conventional dating | Construction features | Archaeoastronomy | Framework reading |
-|---|---|---|---|---|---|
-| **Tiahuanaco (Tiwanaku)** | Near La Paz, Bolivia | Conventional dating: c. 500–1000 CE (Tiwanaku civilisation, with earlier monumental construction extending to c. 200 CE and earlier habitation back to c. 1500 BCE); contested earlier-dating claims | Substantial stone construction including the Akapana pyramid, the Kalasasaya temple, the Gateway of the Sun; precisely cut and fitted andesite and sandstone blocks | The Kalasasaya's western wall demonstrates equinox alignment; the broader site organisation includes substantial astronomical content | The mainstream-archaeology dating of Tiahuanaco places its principal construction in the first millennium CE; the alternative-archaeology tradition (Posnansky, 1945; subsequent figures) has proposed substantially earlier dates on archaeoastronomical grounds, with Posnansky's calculation placing the Kalasasaya's construction at c. 15,000 BCE based on inferred obliquity of the ecliptic at construction. The framework registers Posnansky's calculation; the corpus's adopted position is that the conventional Tiwanaku-civilisation dating is plausible while the earlier-dating claim remains open |
-| **Puma Punku** | Tiwanaku complex, Bolivia | Conventional dating: c. 536–600 CE (Tiwanaku) | Massive stone blocks with extraordinarily precise cuts including right-angle joints, drilled holes, and complex inter-locking surfaces; "H-blocks" with bilateral symmetry and apparently machine-precise finish; some blocks weighing 100+ tonnes | Some structural alignment to solar positions | Puma Punku is one of the catalogue's most-discussed sites in the alternative-archaeology tradition. The precision of the stone-cutting and the apparent machine-precise quality of some surfaces have been adduced by the alternative-archaeology tradition (Hancock, Bauval, others) as evidence of construction capability beyond what the conventional Tiwanaku-period toolkit (stone, bronze, simple woodworking) can plausibly account for. The corpus registers that reading at its own grade, alongside the mainstream account that attributes the precision to Tiwanaku stone-working techniques; it makes no construction-impossibility argument and does not treat the site as evidence for the framework |
-| **Sacsayhuamán** | Above Cusco, Peru | Conventional dating: c. 1100–1500 CE (Inca, with possibly earlier pre-Inca construction in the foundational walls) | Polygonal-fit construction with massive andesite blocks (some weighing 100–200+ tonnes) fitted with extraordinarily precise inter-locking joints requiring no mortar; three-tier zig-zag wall configuration | Some structural alignment to solar positions | The framework reads Sacsayhuamán as one of the catalogue's clearest examples of polygonal-fit megalithic construction; the precision of the joints (often described as "you cannot fit a piece of paper between the stones") is attributed in mainstream archaeology to Inca stone-working and repeated test-fitting. Some alternative writers propose that the foundational walls predate the Inca, with the upper walls as Inca additions; the corpus registers that proposal without adopting it and makes no construction-impossibility argument |
-| **Ollantaytambo** | Sacred Valley, Peru | Conventional dating: c. 1440 CE (Inca, with possibly earlier construction in some elements) | Polygonal-fit construction with substantial transported stones (from the Kachiqhata quarry 6 km away across the Urubamba River and 600 m vertical) up to 100+ tonnes; the "Six Monoliths" of the Sun Temple wall | Some alignment to solar and lunar positions; the broader Inca astronomical tradition extensively documented | Companion entry to Sacsayhuamán; the framework reads the Ollantaytambo construction as preserving the same polygonal-fit tradition with extraordinary transport capability |
-| **Machu Picchu** | Eastern Cordillera, Peru | c. 1450–1572 CE (Inca, with possibly earlier site use) | Mountaintop city with terraced cultivation, substantial polygonal-fit stone construction in the temple structures, integrated water-management system | Multiple alignments to solar and stellar positions, particularly winter solstice (June 21 in southern hemisphere) | The framework reads Machu Picchu as the iconic surviving Inca royal estate, with its construction quality preserving the late-period Andean megalithic tradition at high resolution; the corpus does not endorse extreme-antiquity dating claims for the principal construction |
-| **Caral** | Supe Valley, Peru | c. 2600–2000 BCE (Norte Chico / Caral-Supe civilisation) | Substantial monumental construction including six pyramidal mounds and sunken plazas; foundational for the Andean civilisational tradition; predates the Olmecs in the New World by well over a thousand years | Some structural alignment to solar positions | The framework reads Caral as the earliest substantial New World monumental construction; the chronological priority of Caral over the Olmecs and the absence of pottery at the site establish Caral as a foundational point in New World civilisational development |
-
-### North America
-
-| Site | Location | Conventional dating | Construction features | Archaeoastronomy | Framework reading |
-|---|---|---|---|---|---|
-| **Cahokia mounds** | Near St. Louis, Illinois, USA | c. 900–1350 CE (Mississippian) | The largest pre-Columbian construction north of Mexico; Monks Mound is a four-tiered earthen platform 30 m tall with a base larger than the Great Pyramid; broader complex includes more than 80 mounds | Documented alignment of "Woodhenge" wooden post circles to solar positions | The framework reads Cahokia as the principal surviving North American example of large-scale mound-builder construction; included for cultural-historical completeness rather than for distinctive framework engagement |
-| **Serpent Mound** | Adams County, Ohio, USA | c. 1070 CE (Fort Ancient culture); some earlier-dating proposals | Earthen serpent effigy 411 m long; among the largest serpent effigies in the world | Some alignment of the serpent's head to summer solstice sunset | Included as an example of the broader North American mound-builder tradition with documented astronomical content |
-| **Mesa Verde and the Chaco Canyon complex** | Colorado and New Mexico, USA | c. 600–1300 CE (Ancestral Puebloan) | Substantial stone-and-adobe pueblo construction including cliff dwellings (Mesa Verde) and great houses (Chaco Canyon's Pueblo Bonito with 800 rooms); not principally megalithic but architecturally substantial | Multiple Chaco Canyon great houses aligned to cardinal directions and to solar and lunar positions; the famous Fajada Butte "Sun Dagger" petroglyph documents solar and lunar marking | The framework reads the Ancestral Puebloan tradition as preserving substantial astronomical knowledge in a non-megalithic construction tradition; included for catalogue completeness |
-
-## Structural observations
-
-### The clustering of construction features across regions
-
-A pattern that emerges across the catalogue is the cross-regional clustering of specific construction features that do not have obvious diffusion pathways. Polygonal-fit construction with massive blocks appears in Andean (Sacsayhuamán, Ollantaytambo), in eastern Mediterranean (some Baalbek platform stones, certain pre-Greek substructures), and in Egyptian (some pre-Old Kingdom or contested-dating elements). Precise astronomical orientation appears in Egyptian (Giza, Nabta Playa), in British (Stonehenge, Newgrange), in Mesoamerican (Chichén Itzá, Teotihuacan), and in Andean (Tiahuanaco) traditions whose direct cultural contact would have been impossible at the relevant time-depths. Alternative writers read this clustering as pointing to a shared source; mainstream archaeology attributes it to independent invention working with similar materials and the same sky. The corpus registers the pattern without treating it as evidence for its framework.
-
-### The chronological clustering of the earliest sites
-
-The earliest sites in the catalogue (Göbekli Tepe c. 9600 BCE, Karahan Tepe c. 9600 BCE, the broader Taş Tepeler complex c. 10,000–8000 BCE) fall within or at the boundary of the corpus's Age of Leo (c. 11,375 – 9,215 BCE). The corpus registers that the clustering falls in the age it reads as the age of human creation and early cultural establishment; it does not treat the clustering as evidence for that reading.
-
-### The dating-controversy cluster
-
-Several sites in the catalogue are objects of substantial dating-controversy between mainstream archaeology and the alternative-archaeology tradition: the Giza Sphinx (Schoch water-erosion hypothesis), the broader Giza complex (Bauval Orion Correlation), Baalbek's Trilithon platform, Tiahuanaco (Posnansky's archaeoastronomical dating), Puma Punku (construction-methodology questions), Gunung Padang (the retracted 2023 paper), and Yonaguni (natural-formation vs. constructed-monument). The framework's adopted position handles each controversy individually rather than uniformly: in some cases registering the alternative-archaeology proposal as worth considering (the Orion Correlation, the water-erosion hypothesis), in some cases declining to endorse the alternative claim (the Gunung Padang extreme-antiquity dating after the 2024 retraction), and in some cases treating the question as open (the Trilithon platform's pre-Roman dating, the Puma Punku construction methodology).
-
-### The framework's specific points of engagement
-
-Across the catalogue, the framework's most distinctive interpretive engagement clusters around several specific points: the Giza complex (the Orion Correlation, the Sphinx erosion, the precision of the Khufu construction), the Andean polygonal-fit tradition (Sacsayhuamán, Ollantaytambo, Puma Punku), the Pre-Pottery Neolithic Taş Tepeler complex (Göbekli Tepe and Karahan Tepe), and the Baalbek platform.
-
-### The integration of mainstream and alternative perspectives
-
-The catalogue maintains the discipline of treating mainstream archaeology as the empirical baseline while registering the framework's interpretive layer separately. This integration is intentional: it permits readers to engage the catalogue at multiple levels (mainstream archaeology only; mainstream archaeology with framework interpretation; or the framework reading directly), and it protects the catalogue's credibility by avoiding the conflation of established empirical findings with contested interpretive positions.
-
-## Open questions
-
-- **The boundary between mainstream and alternative archaeology.** The catalogue handles the boundary case-by-case: some alternative-archaeology positions are registered as serious proposals (the Orion Correlation, the water-erosion hypothesis, the Puma Punku construction-methodology question); others are noted as contested or as not endorsed by the framework (the Gunung Padang extreme-antiquity dating after the 2024 retraction; the most extreme Adam's Calendar dating claims). The methodology for distinguishing these cases could be more systematically developed.
-- **The expansion to additional sites.** The catalogue's coverage is selective. Many additional sites could warrant inclusion: the broader European megalithic landscape (Locmariaquer, Filitosa, Almendres Cromlech), the Caucasus (the dolmens of the Western Caucasus), the Mediterranean islands (Sardinia's nuraghe culture, Corsica), the Indian subcontinent (the Brahmagiri and broader South Indian megalithic tradition), the African dolmen and stone-circle traditions, and others.
-- **The dating-controversy positions.** For several sites, the framework's adopted position involves a specific stance on a contested dating question. These positions could be more transparently registered with the corpus's grounds for each stance — particularly for the Sphinx erosion question, the Trilithon platform dating, and the Tiahuanaco/Puma Punku chronology.
-- **The framework's relationship to specific alternative-archaeology figures.** The framework draws selectively from Hancock, Bauval, West/Schoch, and others, but its relationship to each is partial rather than uniformly endorsing. A more developed treatment of where the corpus agrees and disagrees with each figure would be valuable.
-- **The connection between megalithic sites and the corpus's precessional-age framework.** Several of the earliest sites in the catalogue fall within or at the boundary of the Age of Leo, but the systematic mapping of megalithic-site chronology onto the precessional-age framework is incomplete. A more developed treatment of this mapping would be useful for the corpus's broader interpretive work.
-
-## See also
-
-- [Archaeoastronomy](../archaeoastronomy/)
-- [Ancient Builders](../ancient-builders/)
-- [List of mythemes and mythological motifs](../list-of-mythemes-and-mythological-motifs/)
-- [List of prophets and religions](../list-of-prophets-and-religions/)
-- [Elohim](../elohim/)
-- [Genesis](../genesis/)
-- [Age of Leo](../../timeline/age-of-leo/)
-- [Age of Cancer](../../timeline/age-of-cancer/)
-- [Age of Taurus](../../timeline/age-of-taurus/)
-- [Age of Aries](../../timeline/age-of-aries/)
-- [Pangaea](../pangaea/)
-- [Cosmic Chain](../cosmic-chain/)
-
-## Read more
-
-- [Graham Hancock, *Fingerprints of the Gods*](/sources/fingerprints-of-the-gods/)
-
-## References
-
-Hancock, Graham. *Fingerprints of the Gods: The Evidence of Earth's Lost Civilization*. Crown, 1995.
-
-Hancock, Graham. *Magicians of the Gods: The Forgotten Wisdom of Earth's Lost Civilization*. Coronet, 2015.
-
-Hancock, Graham. *America Before: The Key to Earth's Lost Civilization*. St Martin's Press, 2019.
-
-Bauval, Robert, and Adrian Gilbert. *The Orion Mystery: Unlocking the Secrets of the Pyramids*. Heinemann, 1994.
-
-West, John Anthony. *Serpent in the Sky: The High Wisdom of Ancient Egypt*. Quest Books, 1979; revised 1993.
-
-Schoch, Robert M. *Voices of the Rocks: A Scientist Looks at Catastrophes and Ancient Civilizations*. Harmony, 1999.
-
-Houdin, Jean-Pierre. *Khufu: The Secrets behind the Building of the Great Pyramid*. Farid Atiya Press, 2006.
-
-Schmidt, Klaus. *Sie bauten die ersten Tempel: Das rätselhafte Heiligtum der Steinzeitjäger*. C. H. Beck, 2006. English: *Göbekli Tepe: A Stone Age Sanctuary in South-Eastern Anatolia*. ex oriente, 2012.
-
-Sweatman, Martin B. "Representations of Calendars and Time at Göbekli Tepe and Karahan Tepe Support an Astronomical Interpretation of Their Symbolism." *Time and Mind* 17, no. 3 (2024): 189–221.
-
-Posnansky, Arthur. *Tihuanacu: The Cradle of American Man*. J. J. Augustin, 1945.
-
-Natawidjaja, Danny Hilman, et al. "Geo-archaeological prospecting of Gunung Padang buried prehistoric pyramid in West Java, Indonesia." *Archaeological Prospection* 31, no. 2 (2024). [Retracted by the journal in March 2024.]
-
-Retraction notice: "Retraction: Geo-Archaeological Prospecting of Gunung Padang Buried Prehistoric Pyramid in West Java, Indonesia." *Archaeological Prospection* 31, no. 2 (2024): 199.
-
-Dietrich, Oliver, Jens Notroff, and Klaus Schmidt. "Establishing a Radiocarbon Sequence for Göbekli Tepe: State of Research and New Data." *Neo-Lithics* 1/13 (2013): 36–41.
-
-Magli, Giulio. *Architecture, Astronomy and Sacred Landscape in Ancient Egypt*. Cambridge University Press, 2013.
-
-Ruggles, Clive. *Ancient Astronomy: An Encyclopedia of Cosmologies and Myth*. ABC-CLIO, 2005.
-
-Aveni, Anthony F. *Skywatchers: A Revised and Updated Version of Skywatchers of Ancient Mexico*. University of Texas Press, 2001.
-
-Hawkins, Gerald S. *Stonehenge Decoded*. Doubleday, 1965.
-
-Lemonick, Michael D., and Andrea Dorfman. "When Did the Americas Become Inhabited?" *Time*, 13 March 2006. [For broader pre-Clovis-period context.]
-
-UNESCO World Heritage Centre. <https://whc.unesco.org>
-
-The Megalithic Portal. <https://www.megalithic.co.uk>
-
-The Theban Mapping Project. <https://thebanmappingproject.com>
-
-"Megalith." *Wikipedia*. <https://en.wikipedia.org/wiki/Megalith>
-
-"Göbekli Tepe." *Wikipedia*. <https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe>
-
-"Karahan Tepe." *Wikipedia*. <https://en.wikipedia.org/wiki/Karahan_Tepe>
-
-"Great Pyramid of Giza." *Wikipedia*. <https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza>
-
-"Stonehenge." *Wikipedia*. <https://en.wikipedia.org/wiki/Stonehenge>
-
-"Tiwanaku." *Wikipedia*. <https://en.wikipedia.org/wiki/Tiwanaku>
-
-"Puma Punku." *Wikipedia*. <https://en.wikipedia.org/wiki/Pumapunku>
-
-"Gunung Padang." *Wikipedia*. <https://en.wikipedia.org/wiki/Gunung_Padang_Megalithic_Site>
-
-"Baalbek." *Wikipedia*. <https://en.wikipedia.org/wiki/Baalbek>
-
-"Megalithic Temples of Malta." *Wikipedia*. <https://en.wikipedia.org/wiki/Megalithic_Temples_of_Malta>
-
-"Newgrange." *Wikipedia*. <https://en.wikipedia.org/wiki/Newgrange>
+A **megalithic site** is a place with one or more monuments built of very large stones, which people set upright, assembled into chambers or carved into figures.
+The oldest known examples, the pillared buildings of {% <wiki slug="gobekli-tepe"> %}Göbekli Tepe{% </wiki> %} in Turkey, belong to the tenth millennium BCE.
+In western Europe building began in the fifth millennium BCE, and in a few regions, such as Sumba in Indonesia, southern Ethiopia and Madagascar, large tombs or standing stones are still raised.{{ <cite id="1" text="[1]" title="Joussaume, Preface, in Megaliths of the World (2022), pp. 15–16; Jeunesse, p. 358; Cros, p. 994; Parker Pearson, p. 1023" /> }}
+
+The monuments do not go back to one people or one period.
+A survey by some 150 researchers, published in 2022, describes them as “far from being a single unified phenomenon, having varied chronologies, and diverse origins”.{{ <cite id="1" text="[1]" title="Megaliths of the World (2022), publisher's description" /> }}
+They include tombs, standing stones, stone circles, temples and platforms with statues, and their builders ranged from hunters and herders to farming villages and early states.{{ <cite id="1" text="[1]" title="Scarre, in Megaliths of the World (2022), p. 94" /> }}
+Whether the custom spread through Europe from a single region, or arose in several, is still debated.
+
+The tables below list about forty sites or groups of sites by region, with the dates that archaeology gives.
+They take in monuments whose main parts are single very large stones, and a few famous buildings of unusually large fitted blocks.
+The pyramids of Giza and most temples and cities of cut stone are left out; {% <wiki slug="ancient-builders"> %}Ancient Builders{% </wiki> %} describes how the Great Pyramid was built.
+Sacsayhuamán stands for the Inca walls, such as those of Ollantaytambo and Machu Picchu.
+Several of the most famous, among them Baalbek, Tiwanaku and the statues of Easter Island, are megalithic only in a wide sense, or are much younger than popular books say.
+
+## Terms and types
+
+*Megalith* is a modern word made from the Greek *megas*, “great”, and *lithos*, “stone”.
+English had the adjective *megalithic* by 1839 and the noun by 1853, and the French equivalents followed in the 1860s.{{ <cite id="2" text="[2]" title="Trésor de la langue française, mégalithe and mégalithique" /> }}
+The French prehistorian Roger Joussaume notes that those who began the study of these monuments in the 19th century never specified how heavy a stone had to be.{{ <cite id="1" text="[1]" title="Joussaume, Preface, in Megaliths of the World (2022), p. 15" /> }}
+A limit of 15 metric tons has since been proposed, but the Swiss archaeologist Alain Gallay holds that megalithic building cannot be separated from related building without “huge stones”.{{ <cite id="1" text="[1]" title="Gallay, in Megaliths of the World (2022), p. 49" /> }}
+
+The main kinds are these:
+
+- **Menhir:** a single standing stone. The word is Breton, from *men*, “stone”, and *hir*, “long”.{{ <cite id="2" text="[2]" title="Trésor de la langue française, menhir" /> }}
+- **Alignment and stone circle:** standing stones in rows, or in a closed ring. Rings are sometimes called *cromlechs*, a use that Joussaume rejects.{{ <cite id="1" text="[1]" title="Joussaume, Preface, in Megaliths of the World (2022), p. 15" /> }}
+- **Dolmen:** a burial chamber of upright slabs under one or more capstones, often once covered by a mound. The word has been in print since 1796.{{ <cite id="2" text="[2]" title="Trésor de la langue française, dolmen" /> }}
+- **Passage grave:** a chamber reached by a corridor, under a mound of earth or stones.{{ <cite id="1" text="[1]" title="Joussaume, Preface, in Megaliths of the World (2022), pp. 15–16" /> }}
+- **Temple:** a building for ritual, as on Malta.{{ <cite id="3" text="[3]" title="Lomsdalen, Viewscapes and Cosmology (2022), abstract" /> }}
+- **Platform with statues:** a stone terrace that carries figures, as on Easter Island.{{ <cite id="4" text="[4]" title="DiNapoli and others, PLOS ONE 14 (2019)" /> }}
+
+*Cyclopean* masonry is a different technique: walls of large, roughly squared blocks fitted without mortar.
+It began in the Mediterranean in the Bronze Age.
+Most of the famous monuments of Menorca, such as the *navetas* (boat-shaped tombs) and the *taula* sanctuaries, are cyclopean although they are usually called megalithic.{{ <cite id="1" text="[1]" title="Bravo Asensio and Riudavets González, in Megaliths of the World (2022), pp. 1304–1305" /> }}
+The same distinction applies to the fitted walls of the Incas.{{ <cite id="1" text="[1]" title="Laporte, in Megaliths of the World (2022), p. 31" /> }}
+
+## Dating
+
+The cutting or raising of a stone can seldom be dated directly.
+Archaeologists therefore date what lies under or beside it: bone and charcoal by radiocarbon, buried soil by the last time it saw light (luminescence), and coral by uranium and thorium.{{ <cite id="5" text="[5]" title="Shewan and others, PLOS ONE 16 (2021)" /> }}{{ <cite id="6" text="[6]" title="McCoy and others, Quaternary Research 86 (2016), abstract" /> }}
+Dates below are given in calendar years, BCE and CE, as the cited sources report them.
+
+Standing stones are the hardest to date, since charcoal from the pit of a stone shows only that the stone went up later.{{ <cite id="1" text="[1]" title="Laporte and Bueno Ramírez, in Megaliths of the World (2022), p. 1192" /> }}
+Radiocarbon changed the subject in the 1960s.
+The first dates from the Breton cairns of Carn and Barnenez made them more than 2,000 years older than the pyramids.{{ <cite id="1" text="[1]" title="Laporte and Bueno Ramírez, in Megaliths of the World (2022), p. 1177" /> }}
+Barnenez is one long cairn (a mound of dry stone) with eleven tombs inside.{{ <cite id="7" text="[7]" title="Cairn of Barnenez, history of the monument" /> }}
+
+## Origin and spread
+
+In the first half of the 20th century the archaeologist V. Gordon Childe derived the western tombs from the eastern Mediterranean and spoke of “megalithic missionaries”, while Pere Bosch-Gimpera defended a western origin.
+After radiocarbon had cut the link with the Near East, Colin Renfrew proposed in 1973 that megaliths had arisen independently in five parts of western Europe.{{ <cite id="1" text="[1]" title="Guilaine, in Megaliths of the World (2022), p. 1282" /> }}
+
+In 2019 Bettina Schulz Paulsson, an archaeologist at the University of Gothenburg, reopened the question with 2,410 radiocarbon dates.
+The study concluded that Europe's first megalithic graves were built in northwestern France in the middle of the fifth millennium BCE, and that the idea traveled by sea in three phases.{{ <cite id="8" text="[8]" title="Schulz Paulsson, PNAS 116 (2019), abstract" /> }}{{ <cite id="9" text="[9]" title="University of Gothenburg, press release (2019)" /> }}
+
+Luc Laporte and Primitiva Bueno Ramírez, specialists in the megaliths of France and Spain, answered that this model leads back to the Swedish archaeologist Oscar Montelius, who had drawn such sea routes a century earlier.
+In their view the sequence of the Gulf of Morbihan is “only one case among the diversity of interactions” in western France, and debates on the oldest megaliths in Europe are “far from closed”.{{ <cite id="1" text="[1]" title="Laporte and Bueno Ramírez, in Megaliths of the World (2022), pp. 1174, 1177, 1185, 1192" /> }}
+
+For other regions specialists often argue for local beginnings.
+Viktor Trifonov sees no strong reason to seek the origin of the Caucasian dolmens beyond the Caucasus, and James Fraser treats the dolmens of the Jordan valley as the custom of local farming communities.{{ <cite id="1" text="[1]" title="Trifonov, in Megaliths of the World (2022), p. 837; Fraser, pp. 891–895" /> }}
+In India the question whether the custom was native or came from abroad remains open.{{ <cite id="1" text="[1]" title="Mohanty, in Megaliths of the World (2022), p. 419" /> }}
+
+## Builders
+
+In the 1970s and 1980s Renfrew linked the greatest monuments of Britain to chiefdoms that could command labor.
+The archaeologist Christian Jeunesse, who has studied the living custom on Sumba, holds that this greatly underestimates what village societies without a ruling class can organize.
+The Breton evidence, Jeunesse adds, also contradicts a slow growth from small to large, since the biggest stones there belong to the very beginning.{{ <cite id="1" text="[1]" title="Jeunesse, in Megaliths of the World (2022), pp. 360–361" /> }}
+Stones could be moved in several ways.
+Transport on logs is the usual explanation for the heaviest slabs in Europe, and it was tried in an experiment at Bougon in western France in the 1970s.
+On Sumba a new roof slab was drawn on a wooden sledge, the *tina watu*, over a road of logs.
+A ramp found inside the mound of Klekkendehøj in Denmark may have served to slide the cover slabs into place.{{ <cite id="1" text="[1]" title="Laporte, in Megaliths of the World (2022), pp. 39–41; Bec Drelon and Jeunesse, p. 371" /> }}
+{% <wiki slug="ancient-builders"> %}Ancient Builders{% </wiki> %} has more on quarrying and transport.
+
+## Europe and the Mediterranean
+
+A map published in 2023 records 17,409 megalithic tombs in Europe.{{ <cite id="10" text="[10]" title="Müller and others, A Map of European Megaliths (2023), abstract" /> }}
+The table gives the best-known sites and one example of each large regional group.
+
+| Site | Country | Date | Type | Of note |
+|---|---|---|---|---|
+| Carnac | France | Between about 5000 and 2300 BCE for the megaliths of the area{{ <cite id="11" text="[11]" title="Paysages de Mégalithes, Les Mégalithes du sud Morbihan" /> }} | Stone rows, mounds | More than 12,000 standing stones are recorded in southern Morbihan.{{ <cite id="11" text="[11]" title="Paysages de Mégalithes, Les Mégalithes du sud Morbihan" /> }} Some rows run for a kilometer or more.{{ <cite id="1" text="[1]" title="Scarre and Laporte, in Megaliths of the World (2022), p. 1276" /> }} |
+| Locmariaquer (Great Broken Menhir) | France | Middle of the 5th millennium BCE{{ <cite id="1" text="[1]" title="Jeunesse, in Megaliths of the World (2022), p. 361" /> }} | Standing stone | The largest stone of a vanished row, now lying in four pieces.{{ <cite id="12" text="[12]" title="Locmariaquer Megalithic Site, the Great Broken Menhir" /> }} |
+| Almendres, near Évora | Portugal | 5th millennium BCE; an earlier date is disputed | Stone enclosure | Manuel Calado argued from surface pottery for the 6th millennium. Laporte and Bueno Ramírez reply that such early dates “have yet to be validated”.{{ <cite id="1" text="[1]" title="Laporte and Bueno Ramírez, in Megaliths of the World (2022), p. 1187" /> }} |
+| Menga, Antequera | Spain | About 4000–3500 BCE | Passage or gallery grave | The French prehistorian Jean Guilaine calls it a hybrid of the two types of tomb.{{ <cite id="1" text="[1]" title="Guilaine, in Megaliths of the World (2022), p. 1286" /> }} |
+| Ġgantija and the other temples of Malta | Malta | About 3600–2500 BCE, or 3400–2400 in a newer chronology | Temples | A style of building not known elsewhere at the time. The two chronologies differ by one to three centuries.{{ <cite id="3" text="[3]" title="Lomsdalen, Viewscapes and Cosmology (2022), abstract and p. 4" /> }} |
+| Newgrange | Ireland | About 3200 BCE | Passage grave | At sunrise around the winter solstice a beam enters above the door, runs 19 meters along the passage and lights the chamber for 17 minutes.{{ <cite id="13" text="[13]" title="Heritage Ireland, Brú na Bóinne" /> }} |
+| Maeshowe, Stenness and Brodgar, Orkney | United Kingdom | Maeshowe and Stenness about 3000 BCE; Brodgar perhaps 2600–2400 BCE | Chambered tomb, stone circles | Each wall of Maeshowe's passage is mostly a single slab.{{ <cite id="14" text="[14]" title="Historic Environment Scotland, Maeshowe" /> }} Stenness may be the earliest henge (ditched ring) in the British Isles.{{ <cite id="15" text="[15]" title="Historic Environment Scotland, Stones of Stenness" /> }} Brodgar, which has no scientific dates, keeps 36 of 60 stones.{{ <cite id="16" text="[16]" title="Historic Environment Scotland, Ring of Brodgar" /> }} |
+| Calanais, Lewis | United Kingdom | 2900–2600 BCE | Stone circle with rows | Rows of stones radiate from a circle around a central stone 4.8 meters high.{{ <cite id="17" text="[17]" title="Historic Environment Scotland, Calanais Standing Stones" /> }} |
+| Avebury | United Kingdom | About 2850–2200 BCE | Henge with stone circles | Many stones were buried or broken up in later centuries. Alexander Keiller, who owned the site, set many up again in the late 1930s.{{ <cite id="18" text="[18]" title="English Heritage, Avebury" /> }} |
+| Stonehenge | United Kingdom | Earthwork about 3000 BCE, great stones about 2500 BCE{{ <cite id="19" text="[19]" title="English Heritage, History of Stonehenge" /> }} | Stone circle with lintels | The great sarsens came from the area of West Woods in Wiltshire.{{ <cite id="nash-sarsen-megaliths-2020" text="[20]" title="Nash and others, Origins of the sarsen megaliths at Stonehenge (2020)" /> }} The six-ton Altar Stone came from northeastern Scotland, at least 750 kilometers away.{{ <cite id="21" text="[21]" title="Clarke and others, Nature 632 (2024), abstract" /> }} |
+| *Hunebedden* of Drenthe | Netherlands | Within the span 4100–2800 BCE of the north European tombs | Passage graves | Fifty-three are known.{{ <cite id="1" text="[1]" title="Müller and Sjögren, in Megaliths of the World (2022), p. 1214; Scarre and Laporte, p. 1275" /> }} The poet Titia Brongersma dug into the one at Borger in June 1685, one of the first recorded excavations of a megalithic tomb.{{ <cite id="1" text="[1]" title="Scarre and Laporte, in Megaliths of the World (2022), p. 1254" /> }} |
+| Giants' Tombs of Sardinia | Italy | From about 1800 or 1500 BCE | Gallery graves with a curved forecourt | Collective tombs of the Nuragic people, the oldest built of upright slabs with a low doorway cut in the front stone.{{ <cite id="1" text="[1]" title="Guilaine, in Megaliths of the World (2022), p. 1292" /> }} The first phase of Coddu Vecchiu is put around the 18th century BCE.{{ <cite id="22" text="[22]" title="Sardegna Turismo, Coddu Vecchiu" /> }} |
+| Dolmens of the western Caucasus | Russia, Georgia (Abkhazia) | Late 4th to late 2nd millennium BCE | Dolmens with a round porthole | The slabs are joined by tongue and groove. One near Tuapse held about 70 people.{{ <cite id="1" text="[1]" title="Trifonov, in Megaliths of the World (2022), pp. 837–838, 846–850" /> }} |
+
+## Near East
+
+| Site | Country | Date | Type | Of note |
+|---|---|---|---|---|
+| {% <wiki slug="gobekli-tepe"> %}Göbekli Tepe{% </wiki> %} | Turkey | About 9500–8000 BCE{{ <cite id="23" text="[23]" title="Clare, Göbekli Tepe, Turkey (2020)" /> }} | Buildings with T-shaped pillars | The two central pillars of Building D stand 5.5 meters high and weigh an estimated eight tons each. The site is now thought to have been a settlement as well.{{ <cite id="24" text="[24]" title="Curry, Last Stand of the Hunter-Gatherers? (2021)" /> }} |
+| Karahantepe | Turkey | Pre-Pottery Neolithic; sculptures dated 9600–8700 BCE | Buildings with T-shaped pillars | One oval room, cut into the bedrock, holds ten pillars about 1.8 meters high.{{ <cite id="25" text="[25]" title="İldun, Discovering a New Neolithic World (2024)" /> }} |
+| Dolmens of Damiyeh and Shamir | Jordan, Israel | Damiyeh about 3700–3000 BCE; Shamir about 2350–2000 BCE | Dolmens | Most dolmens of the region were emptied long ago, which made their age a long dispute.{{ <cite id="1" text="[1]" title="Fraser, in Megaliths of the World (2022), p. 891" /> }} The largest at Shamir has a capstone of some 50 tons.{{ <cite id="26" text="[26]" title="Sharon and others, PLOS ONE 12 (2017)" /> }} |
+| Rujm el-Hiri | Golan Heights | Disputed: between 5000 and 4500 BCE, or between 4000 and 2200 BCE | Concentric stone rings around a cairn | Often called an observatory. A study of 2024 found that the ground has turned since it was built, so its present orientation proves no alignment.{{ <cite id="27" text="[27]" title="Khabarova and others, Remote Sensing 16 (2024)" /> }} |
+| Baalbek, temple of Jupiter | Lebanon | About 15 BCE to the early 3rd century CE | Roman temple on a podium of giant blocks | Three blocks of the podium, the *trilithon*, measure about 4 by 4 by 20 meters. A block of 1,650 tons lies in the quarry.{{ <cite id="28" text="[28]" title="Magli, Archaeoastronomy and the Chronology of the Temple of Jupiter at Baalbek (2016)" /> }}{{ <cite id="29" text="[29]" title="Batuman, The Myth of the Megalith (2014)" /> }} |
+
+## Africa
+
+| Site | Country | Date | Type | Of note |
+|---|---|---|---|---|
+| Nabta Playa | Egypt | 5th millennium BCE | Small stone circle, rows of stones | Its first investigators saw a line to the midsummer sunrise.{{ <cite id="30" text="[30]" title="Neolithic Skywatchers, Archaeology (1998)" /> }} Gallay objects that the stones had to be put back in supposed positions, so that no significant alignment can be defined.{{ <cite id="1" text="[1]" title="Gallay, in Megaliths of the World (2022), p. 1080" /> }} |
+| Sphinx Temple and valley temple of Khafre, Giza | Egypt | About 2550 BCE | Temples beside the Sphinx | The Sphinx Temple is built of limestone blocks of up to a hundred tons. It stands before the {% <wiki slug="great-sphinx"> %}Great Sphinx{% </wiki> %}.{{ <cite id="31" text="[31]" title="Lehner, Reconstructing the Sphinx (1992), pp. 4–5" /> }} |
+| Lothagam North | Kenya | About 3000–2300 BCE | Cemetery with stone pillars | Built by the first herders of the region, several hundred of whom lie there. The graves show no sign of rank.{{ <cite id="32" text="[32]" title="Hildebrand and others, PNAS 115 (2018), abstract" /> }} |
+| Stone circles of Senegambia | Gambia, Senegal | Last centuries BCE to the 16th century CE | Stone circles, burial mounds | The mounds of the group have one or more stones set up in front of them.{{ <cite id="1" text="[1]" title="Gallay, in Megaliths of the World (2022), p. 970" /> }} |
+| Aksum | Ethiopia | Kingdom from the 2nd century CE; last giant stelae in the first half of the 4th{{ <cite id="1" text="[1]" title="Gallay, in Megaliths of the World (2022), p. 982; Cros, p. 989" /> }} | Carved stelae over royal tombs | The stelae imitate buildings of many storeys.{{ <cite id="1" text="[1]" title="Gallay, in Megaliths of the World (2022), p. 982" /> }} The largest, now broken, is estimated at 517 metric tons.{{ <cite id="1" text="[1]" title="Scarre, in Megaliths of the World (2022), p. 94" /> }} |
+| Tiya | Ethiopia | 12th–14th centuries CE | Cemetery with stelae | Forty-one stelae stand in three rows, many carved with swords. The largest, 5 meters high, shows nineteen.{{ <cite id="1" text="[1]" title="Cros, in Megaliths of the World (2022), pp. 991–992" /> }} |
+
+## South and Southeast Asia
+
+| Site | Country | Date | Type | Of note |
+|---|---|---|---|---|
+| Iron Age burials of peninsular India, such as Mahurjhari | India | 13th–12th centuries BCE to 2nd–3rd centuries CE{{ <cite id="1" text="[1]" title="Mohanty, in Megaliths of the World (2022), p. 419" /> }} | Graves with stone circles and other settings | Many graves hold iron tools, and some hold horses with their harness.{{ <cite id="1" text="[1]" title="Mohanty, in Megaliths of the World (2022), pp. 509–514" /> }} |
+| Khasi and Jaintia Hills, such as Nartiang | India | Beginning perhaps between the 1st century BCE and the 1st century CE | Standing and flat stones | The stones commemorate the dead. Upright ones, *mao shinran*, are called male and flat ones, *mao kynthai*, female. The botanist Joseph Hooker described them in 1854, some up to 9 meters high.{{ <cite id="1" text="[1]" title="Jamir and Müller, in Megaliths of the World (2022), pp. 449–456" /> }} |
+| Plain of Jars | Laos | Jars perhaps from the late 2nd millennium BCE; burials beside them mostly 9th–13th centuries CE | Hollowed stone jars | The jars are up to 3 meters high, in groups of up to 400 or more. Madeleine Colani, who first studied them, thought them of the Iron Age.{{ <cite id="5" text="[5]" title="Shewan and others, PLOS ONE 16 (2021)" /> }} |
+| Gunung Padang, Java | Indonesia | Probably 12th–15th centuries CE, by comparison with similar sites | Five terraces of volcanic columns | Local tradition links it with King Siliwangi, of the late 15th century.{{ <cite id="1" text="[1]" title="Steimer-Herbet, in Megaliths of the World (2022), pp. 294–298" /> }} A claim of a far greater age has been retracted (see below). |
+| Sumba | Indonesia | Living tradition | Dolmens | A tomb completed in 2018 has a capstone of close to 50 tons.{{ <cite id="1" text="[1]" title="Jeunesse, in Megaliths of the World (2022), p. 358" /> }} |
+
+## East Asia
+
+| Site | Country | Date | Type | Of note |
+|---|---|---|---|---|
+| Ganghwa, Gochang and Hwasun | South Korea | Bronze Age and early Iron Age, mostly 1st millennium BCE{{ <cite id="1" text="[1]" title="Scarre, in Megaliths of the World (2022), p. 101" /> }} | Dolmens | The Korean peninsula has an estimated 40,000 dolmens, more than half of them in its southwest.{{ <cite id="33" text="[33]" title="Encyclopedia of Korean Culture, Goindol" /> }} |
+| Deer stones | Mongolia and neighboring lands | From about 1200 BCE | Carved standing stones | About 1,500 are known, some 85 percent of them in Mongolia, many carved with leaping deer.{{ <cite id="1" text="[1]" title="Magail and others, in Megaliths of the World (2022), p. 754" /> }} |
+| Ishibutai, Asuka | Japan | 6th or early 7th century CE | Chamber of a burial mound | Two roof stones weigh about 75 and 60 metric tons.{{ <cite id="1" text="[1]" title="Joussaume, Preface, in Megaliths of the World (2022), p. 16" /> }} It is usually taken for the tomb of a minister of the Soga family.{{ <cite id="1" text="[1]" title="Macé and Nespoulous, in Megaliths of the World (2022), pp. 68, 80" /> }} |
+
+## The Americas
+
+| Site | Country | Date | Type | Of note |
+|---|---|---|---|---|
+| Olmec heads of Veracruz and Tabasco | Mexico | Mostly late 2nd millennium BCE | Colossal statues | Seventeen heads of basalt are known, weighing up to 26 metric tons by one estimate. The stone came from mountains some 80 kilometers away.{{ <cite id="1" text="[1]" title="Scarre, in Megaliths of the World (2022), p. 96" /> }} |
+| San Agustín | Colombia | About 300 BCE to 900 CE | Statues, dolmens, stone coffins | Some 483 statues are known. Few absolute dates exist.{{ <cite id="1" text="[1]" title="Oliver, in Megaliths of the World (2022), pp. 179–185" /> }} |
+| Tiwanaku and Pumapunku | Bolivia | Founded about 110 CE (once put at 300 BCE); monuments about 500–950 CE{{ <cite id="34" text="[34]" title="Marsh, Radiocarbon 54 (2012), abstract" /> }}{{ <cite id="35" text="[35]" title="Vranich, Heritage Science 6 (2018), abstract" /> }} | Platforms and gateways of cut stone | Treasure hunters broke up Pumapunku. Of some 150 blocks of the standing building, none is in its original place.{{ <cite id="35" text="[35]" title="Vranich, Heritage Science 6 (2018), abstract" /> }} |
+| Rego Grande, Amapá | Brazil | About 1000–1500 CE | Stone circles with graves | A leaning block lines up with the December solstice.{{ <cite id="1" text="[1]" title="Saldanha, in Megaliths of the World (2022), pp. 193–199" /> }} |
+| Sacsayhuamán, Cusco | Peru | 15th to early 16th century CE{{ <cite id="36" text="[36]" title="Rough Guides, Sacsayhuaman" /> }} | Cyclopean walls of an Inca complex | In 1572 the chronicler Pedro Sarmiento de Gamboa wrote that Topa Inca Yupanqui drew laborers from all the provinces, who shaped the blocks with other stones.{{ <cite id="37" text="[37]" title="Sarmiento de Gamboa, History of the Incas, ch. 53" /> }} |
+
+## The Pacific
+
+| Site | Country | Date | Type | Of note |
+|---|---|---|---|---|
+| Rapa Nui (Easter Island) | Chile | 13th century CE to 1722 and after | Platforms (*ahu*) with statues (*moai*) | The islanders built over 300 platforms and nearly 1,000 statues in about 500 years.{{ <cite id="4" text="[4]" title="DiNapoli and others, PLOS ONE 14 (2019)" /> }} |
+| Nan Madol, Pohnpei | Micronesia | Great building from about 1180–1200 CE;{{ <cite id="6" text="[6]" title="McCoy and others, Quaternary Research 86 (2016), abstract" /> }} abandoned by the early 17th century | Artificial islets with walls of basalt columns | Capital of the Saudeleur dynasty. The walls of the main tomb, Nan Dawas, rise 6 to almost 9 meters.{{ <cite id="1" text="[1]" title="Sand, in Megaliths of the World (2022), pp. 283–284" /> }} |
+| Royal tombs of Tongatapu | Tonga | From the 14th–15th centuries CE{{ <cite id="38" text="[38]" title="Clark, Burley and Murray, Antiquity 82 (2008), abstract" /> }} | Tombs faced with slabs | Slabs of up to 20 metric tons came by canoe, some of them up to 16 kilometers.{{ <cite id="1" text="[1]" title="Scarre, in Megaliths of the World (2022), p. 100" /> }} |
+| *Latte* of the Mariana Islands | Guam and Northern Marianas (United States) | From the end of the 1st millennium CE to the 17th century | Two-part stone columns | A shaft (*haligi*) bears a cap (*tasa*). They carried houses, as Spanish visitors recorded. Those of the House of Taga on Tinian are 5 meters high.{{ <cite id="1" text="[1]" title="Sand, in Megaliths of the World (2022), pp. 282–283" /> }} |
+
+## Famous sites outside the strict sense
+
+The largest single stones of the world before modern times were handled by early states: the stelae of Aksum, the obelisks of Egypt (up to 455 metric tons) and the blocks of Baalbek (about 800).{{ <cite id="1" text="[1]" title="Scarre, in Megaliths of the World (2022), p. 94" /> }}
+They served temples and royal tombs of dressed stone.
+
+**Baalbek** is a Roman sanctuary with unusually large blocks.
+Margarete van Ess of the German Archaeological Institute, who has excavated in its quarry, says that the Romans built the temple of Jupiter, in at least four phases from about 15 BCE.{{ <cite id="29" text="[29]" title="Batuman, The Myth of the Megalith (2014)" /> }}
+The archaeoastronomer Giulio Magli, following Andreas Kropp and Daniel Lohmann, assigns the first podium to the time of Herod the Great.
+A mason's note on a column gives a date in August of 60 CE.{{ <cite id="28" text="[28]" title="Magli, Archaeoastronomy and the Chronology of the Temple of Jupiter at Baalbek (2016)" /> }}
+
+**Tiwanaku** and **Sacsayhuamán** are the works of Andean states of the last two thousand years.
+Their masonry is cut and fitted, unlike the rough stones of a dolmen or a row.
+A radiocarbon study by the archaeologist Erik Marsh and others places the fall of Tiwanaku between about 1010 and 1050 CE, some four centuries before the Incas built at Cusco.{{ <cite id="39" text="[39]" title="Marsh, The center cannot hold (2025)" /> }}{{ <cite id="36" text="[36]" title="Rough Guides, Sacsayhuaman" /> }}
+
+**Nan Madol** and the statues of **Easter Island** are megalithic by the size of their stones, but the great building at both dates from after 1100 CE.{{ <cite id="6" text="[6]" title="McCoy and others, Quaternary Research 86 (2016), abstract" /> }}{{ <cite id="4" text="[4]" title="DiNapoli and others, PLOS ONE 14 (2019)" /> }}
+**Great Zimbabwe**, in southern Africa, is often listed with them, but its walls are dry-stone masonry without mortar, raised mainly between 1000 and 1700 CE.{{ <cite id="40" text="[40]" title="Chirikure and others, PLOS ONE 12 (2017)" /> }}
+The stone circles of Oyu in Japan, of the 2nd millennium BCE, consist of thousands of large pebbles from a stream, none too heavy for two people.{{ <cite id="1" text="[1]" title="Megaliths of the World (2022), pp. 101 and 712" /> }}
+
+## Alternative datings
+
+Some authors have held that certain of these places are far older than archaeologists say.
+
+- **The Great Sphinx.** The geologist Robert Schoch and the writers {% <wiki slug="john-anthony-west"> %}John Anthony West{% </wiki> %}, {% <wiki slug="graham-hancock"> %}Graham Hancock{% </wiki> %} and Robert Bauval have argued for dates between 5000 and 10,500 BCE; Schoch now puts it before the end of the last ice age.{{ <cite id="41" text="[41]" title="Schoch, Yonaguni, Japan" /> }} The arguments and the answers to them are set out under {% <wiki slug="great-sphinx"> %}Great Sphinx{% </wiki> %}.
+- **Tiwanaku.** The engineer Arthur Posnansky (1873–1946) calculated, from the tilt of the earth's axis that the Kalasasaya temple seemed to record, that the city was founded about 15,000 BCE.{{ <cite id="42" text="[42]" title="Arthur Posnansky's alternative theory on the origin of Tiahuanaco" /> }} In 1907 the geographer Clements Markham gave Tiwanaku and the great walls of Sacsayhuamán to a “far distant age” before the Incas.{{ <cite id="37" text="[37]" title="Markham, note 113 to Sarmiento de Gamboa, History of the Incas, ch. 53" /> }} The radiocarbon dates cited above contradict both for Tiwanaku.
+- **Baalbek.** In 1860 the Scottish traveler David Urquhart supposed that contemporaries of Noah had built it.{{ <cite id="29" text="[29]" title="Batuman, The Myth of the Megalith (2014)" /> }} In 1960 the Soviet mathematician Matest Agrest suggested a launching platform of visitors from space, an early case of the {% <wiki slug="ancient-astronaut-hypothesis"> %}ancient astronaut hypothesis{% </wiki> %}.{{ <cite id="43" text="[43]" title="Jewish Telegraphic Agency, February 11, 1960" /> }}
+
+Theories that credit such places to a lost people are the subject of {% <wiki slug="ancient-builders"> %}Ancient Builders{% </wiki> %}, and claims about their alignments that of {% <wiki slug="archaeoastronomy"> %}Archaeoastronomy{% </wiki> %}.
+
+## Claimed sites
+
+Three places that often appear in lists of megaliths do not belong there, or not in the form claimed.
+The stepped rock under the sea off **Yonaguni** in Japan has been taken for a sunken pyramid.
+Schoch, who is sympathetic to early dates elsewhere, dived there repeatedly and concluded that it is “primarily a natural structure”, perhaps touched up by people in places.{{ <cite id="41" text="[41]" title="Schoch, Yonaguni, Japan" /> }}
+The “pyramids” of **Visoko** in Bosnia are hills that the building contractor Semir Osmanagić dated to 12,000 BCE.
+The prehistorian Curtis Runnels answered that only hunters and gatherers lived in the Balkans at that time, without the means for such work.{{ <cite id="44" text="[44]" title="Rose, The Bosnia-Atlantis Connection (2006)" /> }}
+**Gunung Padang** is a real terraced site, probably of the 12th to 15th centuries CE by comparison with similar sites.{{ <cite id="1" text="[1]" title="Steimer-Herbet, in Megaliths of the World (2022), pp. 294–298" /> }}
+A paper of 2023 by Danny Hilman Natawidjaja and colleagues made it a pyramid begun in the Paleolithic.
+The journal retracted it in March 2024, because the dated soil was not associated with any trace of human work; the authors disagreed.{{ <cite id="45" text="[45]" title="Retraction Watch, March 20, 2024" /> }}
+
+## In Wheel of Heaven
+
+The Messages dictated to Raël name none of the sites listed here.
+They say that the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}, the people from another world who in these books created life on Earth, had bases on high mountains, where “traces of high civilizations are now found (Himalaya, Peru, etc.)” ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={271}> %}*The Book Which Tells the Truth* 3:271{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[46]" title="The Book Which Tells the Truth 3:271" /> }}
+In the Raëlian books only a signed essay by the engineer Marcel Terrusse names some of them: it sees “physical traces” of contact with them at Baalbek, Tiahuanaco and Easter Island ({% <libref book="lets-welcome-the-extraterrestrials" chapter={4} verse={109}> %}*Let's Welcome the Extraterrestrials* 4:109{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[47]" title="Let's Welcome the Extraterrestrials 4:109" /> }}
+
+The site's timeline gives Göbekli Tepe, Newgrange, Stonehenge and the pyramids their archaeological dates, and leaves open whether the Great Sphinx is older.
+It takes the builders of Göbekli Tepe for early generations of humankind, taught by the Elohim, and offers as conjecture that the pillars with arms and belts portray those makers.
+The ruins of the Andes and the Himalaya it dates thousands of years after the bases, as their possible heirs.
+{% <claim type="inferred" id="woh-claim-0058"> %}Older datings are reported here as the theses of their authors, and no people is held to have been unable to build its own monuments{% </claim> %}.
