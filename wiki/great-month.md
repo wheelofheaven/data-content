@@ -1,371 +1,136 @@
 +++
 title = "Great Month"
 slug = "great-month"
-description = "The Great Month is one-twelfth of the precessional Great Year — about 2,160 years, the astrological age that frames the chronology of the Elohim project."
+description = "The Great Month is one-twelfth of the cycle of precession, about 2,150 years, in which the March equinox crosses one sign of the zodiac: an astrological age."
 template = "wiki-page.html"
 toc = true
 
 [extra]
 core_claim_ids = ["woh-claim-0003"]
 core_versions = { woh-claim-0003 = "0.2.0" }
-summary = "The Great Month is the unit of time corresponding to one-twelfth of the precessional Great Year — the period required for the vernal equinox point to traverse 30° (one zodiacal sign) along the ecliptic at the precessional rate. On the modern astronomical reckoning, the Great Month is approximately 2,147.6 years (one-twelfth of the precessional cycle of 25,772 years). On the astrological-tradition reckoning, the Great Month is 2,160 years exactly (one-twelfth of the 25,920-year Great Year, with the convenient factorization 2⁶ × 3⁴ × 5). The Great Month is also called the **Astrological Age**, the **Precessional Month**, or the **World Age**, and constitutes the principal chronological unit on which the corpus's broader temporal framework depends. The Wheel of Heaven framework uses the Great Months (Age of Virgo, Age of Leo, Age of Cancer, Age of Gemini, Age of Taurus, Age of Aries, Age of Pisces, Age of Aquarius) as the structured temporal framework within which the principal events of the Elohim project and the broader prophetic record are dated."
-tldr = "One Great Month — a single astrological age of roughly 2,160 years — is the base unit of the Wheel of Heaven chronology."
-keywords = ["Great Month", "astrological age", "precession", "Great Year", "World Age", "2160 years", "zodiacal signs", "cosmic chronology"]
+summary = "A Great Month is one-twelfth of the cycle of the precession of the equinoxes: the time in which the March equinox moves through one sign of the zodiac. It lasts about 2,150 years, or 2,160 in the usual round figure, and is better known as an astrological age, such as the Age of Pisces or the Age of Aquarius. The unit is modern, and its boundaries depend on where the signs are taken to begin."
+tldr = "A Great Month is one-twelfth of the precession cycle, about 2,150 years, or 2,160 in round figures."
+keywords = ["Great Month", "Platonic month", "astrological age", "precession", "Great Year", "Age of Aquarius", "2160 years"]
 same_as = ["https://www.wikidata.org/wiki/Q15027185", "https://en.wikipedia.org/wiki/Astrological_age"]
 see_also = [
-    { title = "World Age", path = "/wiki/world-age/" },
-    { title = "Great Year", path = "wiki/great-year", description = "The full precessional cycle, and the 432,000 count across Berossus, the Rigveda, Valhalla, and Angkor." },
-    { title = "The Mill That Grinds the Ages", path = "articles/the-mill-that-grinds-the-ages", description = "The precessional number-code — 72, 2,160, 25,920, 432,000 — traced across the traditions that preserved it." },
+    { title = "Great Year", path = "/wiki/great-year/", description = "The full cycle of which the Great Month is a twelfth." },
+    { title = "World Age", path = "/wiki/world-age/", description = "The ages into which traditions divide the history of the world." },
+    { title = "Precession", path = "/wiki/precession/", description = "The slow motion of the equinoxes and the history of its discovery." },
+    { title = "Zodiac", path = "/wiki/zodiac/", description = "The belt of twelve signs through which the equinox moves." },
+    { title = "Doubled Signature", path = "/wiki/doubled-signature/", description = "The pairing of each age's sign with the sign opposite to it." },
+    { title = "The Mill That Grinds the Ages", path = "/articles/the-mill-that-grinds-the-ages/", description = "An essay on the thesis of Hamlet's Mill and its numbers." },
+]
+references = [
+    { title = "The IAU Resolutions on Astronomical Reference Systems, Time Scales, and Earth Rotation Models (U.S. Naval Observatory Circular 179)", author = "George H. Kaplan", date = "2005", locator = "pp. 35–40, table 5.1", url = "https://arxiv.org/abs/astro-ph/0602086", note = "Read directly. Source of the adopted rate of precession." },
+    { title = "Prophecy, Cosmology and the New Age Movement: The Extent and Nature of Contemporary Belief in Astrology (PhD thesis, Bath Spa University College)", author = "Nicholas Campion", date = "2004", locator = "ch. 3, pp. 48–69", url = "https://researchspace.bathspa.ac.uk/1453/", note = "Read in the open-access version. Delaunaye, La Clef and Rudhyar are cited through it." },
+    { id = "aion-researches-into-the-phenomenology-of-the-self-cw-9ii-the-pisces-aeon-as-syn", locator = "foreword; §§ 142, 149 with note 84", note = "Read directly in R. F. C. Hull's translation." },
+    { title = "A Vision", author = "W. B. Yeats", date = "1925", locator = "Book II, on the months of the Great Year", url = "https://archive.org/details/yeats-1925-a-vision", note = "Read directly in the scanned text." },
+    { title = "Eclogues, translated by H. R. Fairclough", author = "Virgil", date = "c. 40 BCE", locator = "4.11–12", url = "https://www.theoi.com/Text/VirgilEclogues.html", note = "Read directly in the public-domain Loeb translation; the Latin checked at The Latin Library." },
+    { id = "ptolemy-almagest", locator = "II 7; VII 2", note = "Read directly in G. J. Toomer's translation." },
+    { id = "hamlets-mill", locator = "p. 142", note = "Read directly in the scan of the 1969 edition." },
+    { title = "When will the Age of Aquarius begin?, EarthSky", author = "Bruce McClure and Deborah Byrd", date = "2021", url = "https://earthsky.org/human-world/when-will-the-age-of-aquarius-begin/", note = "Read directly. Reports Jean Meeus's calculations and Campion's count of dates." },
+    { id = "sendy-ere-du-verseau", locator = "ch. 7 and 18", note = "Read directly in the French." },
+    { title = "On Isis and Osiris, translated by F. C. Babbitt", author = "Plutarch", date = "early second century CE", locator = "chs. 12–13", url = "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Isis_and_Osiris*/A.html", note = "Read directly in the Loeb translation of 1936." },
+    { id = "the-book-which-tells-the-truth", locator = "2:10; 5:4", note = "The dictated Messages, quoted from the library edition." },
+    { id = "timaeus-39d-the-perfect-year-completed-when-all-the-eight-circuits-with-their-re", locator = "39d", note = "Read directly in R. G. Bury's Loeb translation of 1929." },
+    { title = "Bundahishn, translated by E. W. West (Sacred Books of the East 5)", author = "Anonymous", locator = "34.1–9", url = "http://www.avesta.org/mp/bundahis.html", note = "Read directly in the online edition by Joseph H. Peterson." },
+    { id = "fingerprints-of-the-gods", locator = "ch. 31", note = "Read directly. Quotes and reports Sellers's argument about the number 72." },
 ]
 category = "Cosmic Chronology"
-editorial_pass = "2026-08"
+editorial_pass = "2026-12"
 entry_type = "concept"
-claim_type = "inferred"
-alternative_names = ["Astrological age", "Precessional month", "World Age", "Aeon (in some Greek-derived usages)", "Platonic Month (in some Renaissance-tradition usages)"]
+claim_type = "direct"
+alternative_names = ["Platonic month", "Astrological age", "Zodiacal age"]
 
 [extra.infobox]
 rows = [
-    ["type", "Unit of chronological measurement; one-twelfth of the precessional Great Year"],
-    ["duration_modern", "Approximately 2,147.6 years (25,771.5 years ÷ 12, based on the modern astronomical precessional rate of ~50.29 arcseconds/year)"],
-    ["duration_traditional", "Exactly 2,160 years (25,920 years ÷ 12, based on the astrological-tradition Great Year)"],
-    ["component_units", "1 Great Month = 30° of ecliptic precession; 12 Great Months = 1 Great Year (full precessional cycle); 30 Great Days = 1 Great Month (where 1 Great Day = 72 years ≈ one human lifespan)"],
-    ["zodiacal_correspondence", "Each Great Month corresponds to the period during which the vernal equinox point lies within one of the twelve zodiacal signs; the current Age is in transition between Pisces and Aquarius"],
-    ["mathematical_properties", "The traditional figure 25,920 factors as 2⁶ × 3⁴ × 5 = 64 × 405 = 60 × 432 = 360 × 72; the Great Month figure 2,160 factors as 2⁴ × 3³ × 5; both numbers have substantial divisibility properties that account for their prominence in cross-cultural cosmological tradition"],
-    ["cross_cultural_preservation", "The 25,920 / 2,160 / 432 numerical structure appears in Hindu *yuga* arithmetic (Kali Yuga = 432,000 years = 1/3 of the precessional Great Year measured in arcseconds), Babylonian sexagesimal numerology, the Platonic-tradition Magnus Annus, and other cross-cultural cosmological systems"],
-    ["framework_significance", "Principal chronological unit for the corpus; the precessional Great Months provide the structured temporal framework within which the Elohim project and the broader prophetic record are dated"],
+    ["type", "Unit of long-range chronology"],
+    ["definition", "One-twelfth of the cycle of precession"],
+    ["arc", "30° of the ecliptic, one sign of the zodiac"],
+    ["length_measured", "About 2,148 years"],
+    ["length_round", "2,160 years (30 × 72)"],
+    ["origin", "Modern; ages of this kind first proposed in the late 18th century"],
+    ["examples", "Age of Pisces, Age of Aquarius"],
 ]
 +++
 
-The **Great Month** is the unit of chronological measurement corresponding to **one-twelfth of the precessional Great Year** — the period required for the vernal equinox point to traverse 30° (one zodiacal sign) along the ecliptic at the precessional rate. The unit is also known as the **Astrological Age**, the **Precessional Month**, or the **World Age**, and constitutes the principal chronological building block on which the Wheel of Heaven corpus's broader temporal framework depends.
+A **Great Month**, also called a **Platonic month** or an **astrological age**, is one-twelfth of the cycle of the {% <wiki slug="precession"> %}precession of the equinoxes{% </wiki> %}.
+In that time the March equinox, the point where the Sun crosses the celestial equator going north, moves backward through one of the twelve signs of the {% <wiki slug="zodiac"> %}zodiac{% </wiki> %}.
+At the measured rate this takes about 2,148 years; the usual round figure is 2,160.{{ <cite id="1" text="[1]" title="Kaplan, USNO Circular 179, table 5.1" /> }}
 
-On the modern astronomical reckoning, the precessional Great Year completes one full cycle in approximately **25,771.5 years**, giving a Great Month of approximately **2,147.625 years** (≈ 2,147 years 7.5 months). On the astrological-tradition reckoning, the Great Year is taken as **25,920 years** exactly — a number whose divisibility (2⁶ × 3⁴ × 5 = 64 × 405 = 60 × 432 = 360 × 72) makes it mathematically convenient and accounts for its prominence in cross-cultural cosmological tradition. On the traditional reckoning, the Great Month is exactly **2,160 years** (one-twelfth of 25,920), with the convenient factorization 2⁴ × 3³ × 5. The two reckonings differ by approximately 12 years per Great Month, sufficient to produce moderate divergence in long-period chronologies but small enough that the practical use of either figure produces broadly consistent results for the corpus's chronological purposes.
+The unit stands to the {% <wiki slug="great-year"> %}Great Year{% </wiki> %}, in the modern sense of one full circuit of the equinox, as a month stands to a year.
+Each Great Month takes its name from the sign in which the equinox lies, and the months run against the yearly order of the signs: the Age of Aries is followed by the Age of Pisces, and Pisces by Aquarius.
+Such ages belong to modern astrology and esoteric writing.
+They have been used to divide history since the late eighteenth century, and there is no agreement on when any of them begins.{{ <cite id="2" text="[2]" title="Campion, Prophecy, Cosmology and the New Age Movement, ch. 3" /> }}
 
-The corpus uses the Great Month as its principal chronological unit because the Great Months align with the principal events of the prophetic record: the Adamite synthesis in the **Age of Leo** (c. 11,010 – 8,850 BCE), the Sumerian and Egyptian civilisations in the **Age of Taurus** (c. 4,530 – 2,370 BCE), the Hebrew prophetic period in the **Age of Aries** (c. 2,370 – 210 BCE, with the principal events concentrated in the middle-to-late portion), the Christian era in the **Age of Pisces** (c. 210 BCE – 1946 CE), and the contemporary **Age of Aquarius** (c. 1946 CE onward). The framework reads this alignment as deliberate: the Great Months structure the chronology of the Elohim project, and that structure is preserved in cross-cultural mythological tradition through the symbolic vocabulary of the zodiacal signs.
+## Name
 
-The astronomical phenomenon of precession itself is treated more fully in the dedicated [Precession](../precession/) entry; the broader cross-cultural doctrine of cosmic ages (the Hindu *yuga* cycle, the Hesiodic ages, the broader cyclical-cosmological tradition) is treated in the dedicated [World Age](../world-age/) entry; the full Great Year is treated in the dedicated [Great Year](../great-year/) entry. The present entry focuses specifically on the Great Month as a unit of time, its mathematical structure, the cross-cultural preservation of its numerical signatures, and the framework's specific use of the unit as chronological infrastructure.
+“Great months” is an old phrase with a different meaning.
+Virgil's fourth *Eclogue*, written about 40 BCE, promises that in the consulship of Pollio “shall this glorious age begin, and the mighty months commence their march”; the Latin words are *magni menses*, “great months”.{{ <cite id="5" text="[5]" title="Virgil, Eclogues 4.11–12" /> }}
+The poem gives them no length and does not mention the equinox.
 
-## Duration and mathematical structure
+The modern term is formed from “Great Year”, a name that passed from the common return of the planets to the cycle of precession.
+Who first used “Great Month” for a twelfth of that cycle has not been established.
+The poet W. B. Yeats, in *A Vision* (1925), divided a Great Year of some 26,000 years into twelve “Solar Months” that “coincide with the signs”.{{ <cite id="4" text="[4]" title="Yeats, A Vision, Book II" /> }}
+The psychologist {% <wiki slug="carl-jung"> %}Carl Jung{% </wiki> %} wrote in *Aion* (1951) of “the ‘Platonic month’ of the Fishes” and of “the next Platonic month, namely Aquarius”.{{ <cite id="aion-researches-into-the-phenomenology-of-the-self-cw-9ii-the-pisces-aeon-as-syn" text="[3]" title="Jung, Aion, foreword; § 142" /> }}
+Plato describes no such month: the “complete year” of his *Timaeus* (about 360 BCE) is a common return of the planets, more than two centuries older than the discovery of precession.{{ <cite id="timaeus-39d-the-perfect-year-completed-when-all-the-eight-circuits-with-their-re" text="[12]" title="Plato, Timaeus 39d" /> }}
 
-The Great Month's duration depends on the choice of precessional rate. The two principal reckonings produce different numerical values, both of which are used in different contexts within the corpus's broader work.
+## Length
 
-### Modern astronomical reckoning
+The length depends on the rate of precession and on what is counted as a sign.
 
-The contemporary astronomical measurement of the precessional rate is approximately **50.29 arcseconds per year** as measured in the contemporary epoch. This rate gives a full precessional cycle of approximately **25,771.5 years**:
-
-$$
-\frac{360° \times 3600 \text{ arcsec/°}}{50.29 \text{ arcsec/year}} = \frac{1,296,000}{50.29} \approx 25,771.5 \text{ years}
-$$
-
-Dividing the modern precessional cycle by twelve gives the modern astronomical Great Month:
-
-$$
-\frac{25,771.5 \text{ years}}{12} = 2,147.625 \text{ years}
-$$
-
-The modern astronomical Great Month is therefore approximately **2,147 years and 7.5 months**. This figure is the one used in contemporary scientific discussions of the precessional cycle and in the rigorous astronomical literature.
-
-The precessional rate itself is not perfectly constant — it varies slowly across geological timescales due to the broader Earth-Moon system dynamics and the influence of the other planets. The contemporary rate is the value applicable to the present epoch; over substantially longer periods (millions of years), the rate varies by a few percent. For the corpus's chronological purposes — which span approximately one full precessional cycle from the Adamite synthesis (~13,000 BCE) through the contemporary period — the variation is negligible and the contemporary rate is adequate.
-
-### Astrological-tradition reckoning
-
-The astrological-tradition reckoning uses the convenient figure of **25,920 years** for the Great Year, giving a Great Month of exactly **2,160 years**:
-
-$$
-\frac{25,920 \text{ years}}{12} = 2,160 \text{ years}
-$$
-
-The number 25,920 has substantial mathematical convenience that accounts for its traditional prominence:
-
-$$
-25,920 = 2^6 \times 3^4 \times 5 = 64 \times 405 = 60 \times 432 = 360 \times 72
-$$
-
-The number is divisible by:
-- **360** (the number of degrees in a circle), giving 72 years per degree of ecliptic precession
-- **60** (the base of Babylonian sexagesimal numeration), giving 432 years per sexagesimal unit
-- **12** (the number of zodiacal signs), giving 2,160 years per sign — the Great Month
-- **24** (the hours of the day or the doubled signs), giving 1,080 years per half-sign
-- **36** (the decans of classical astrology), giving 720 years per decan
-- **72** (the doubled half-sign, also the Great Day in the unit-system developed below)
-
-The number 2,160 = 2⁴ × 3³ × 5 retains many of these divisibility properties:
-
-$$
-2,160 = 2^4 \times 3^3 \times 5 = 30 \times 72 = 12 \times 180 = 6 \times 360 = 60 \times 36
-$$
-
-{% <claim type="framework" id="woh-claim-0003"> %}The corpus's broader work uses the traditional 25,920 / 2,160 figures as the primary reckoning while acknowledging the modern astronomical 25,771.5 / 2,147.6 figures as the contemporary empirical measurement.{% </claim> %} The choice between the two does not substantially affect the corpus's chronological framework — the difference of approximately 12 years per Great Month is well within the inherent uncertainty of the Age-boundary definitions.
-
-### The Great Day
-
-The Great Month admits further subdivision. If the Great Year is divided into 360 equal parts (corresponding to the 360 degrees of the ecliptic), each part is a **Great Day** of approximately 72 years on the traditional reckoning:
-
-$$
-\frac{25,920 \text{ years}}{360} = 72 \text{ years}
-$$
-
-The Great Day corresponds to one degree of ecliptic precession. On the modern astronomical reckoning, the Great Day is approximately:
-
-$$
-\frac{25,771.5 \text{ years}}{360} \approx 71.59 \text{ years}
-$$
-
-The corpus's adopted reckoning uses the round figure of 72 years for the Great Day. The Great Month accordingly contains 30 Great Days:
-
-$$
-\frac{2,160 \text{ years}}{72 \text{ years}} = 30 \text{ Great Days}
-$$
-
-The system thus mirrors the structure of the ordinary year (12 months of approximately 30 days each), with the Great Year, Great Month, and Great Day standing in approximately the same proportional relationships as the ordinary year, month, and day.
-
-### The 72-year Great Day and the human lifespan
-
-The Great Day of 72 years approximates the **average human lifespan**. The contemporary global life expectancy at birth is approximately 73 years (2024 World Bank estimate, with substantial regional variation from approximately 53 years in some sub-Saharan African countries to approximately 84 years in Japan and several other developed countries). The biblical figure of "threescore years and ten" (Psalm 90:10) — the seventy-year span the Psalmist gives as the typical human lifetime — falls within two years of the Great Day. The Aristotelian and Hippocratic traditions used 70 years as the conventional human lifespan. The Roman tradition counted "septem decades" (seventy years) similarly.
-
-The framework reads the 72-year Great Day / human-lifespan correspondence as significant:
-
-- **One ordinary human life ≈ one Great Day of ecliptic precession** — a structural correspondence between human-scale time and cosmic-scale time
-- **One Great Month (2,160 years) ≈ 30 human lifespans in succession** — roughly the temporal scope across which cultural-religious traditions maintain continuous transmission
-- **One Great Year (25,920 years) ≈ 360 human lifespans** — substantially exceeding the temporal scope of any continuous cultural memory
-
-The framework's broader reading treats this correspondence as one of several structural patterns connecting human and cosmic scales that the corpus engages. The 72-year Great Day also connects to substantial source-tradition material on the number 72, developed in the framework section below.
-
-## Cross-cultural preservation of the numerical structure
-
-The numerical structure of the precessional cycle (25,920 years for the Great Year, 2,160 years for the Great Month, 72 years for the Great Day, and the broader family of related numbers including 432, 4,320, 43,200, and 432,000) is substantially preserved across multiple pre-modern cosmological traditions. The cross-cultural pattern is one of the principal supports for the corpus's reading of pre-Hipparchian transmission of precessional content, developed more fully in the [Precession](../precession/) entry's treatment of the *Hamlet's Mill* thesis.
-
-### The Hindu yuga cycle
-
-The Hindu cosmological tradition preserves the most substantial numerical correspondences with the precessional cycle. The standard *yuga* periods (in human years, after the conversion factor of 360 human years per divine year is applied):
-
-| Yuga | Duration in human years | Relationship to 432 |
+| Reckoning | Years | Basis |
 |---|---|---|
-| **Satya Yuga (Krita Yuga)** | 1,728,000 | 4 × 432,000 |
-| **Treta Yuga** | 1,296,000 | 3 × 432,000 |
-| **Dvapara Yuga** | 864,000 | 2 × 432,000 |
-| **Kali Yuga** | 432,000 | 1 × 432,000 |
-| **Mahayuga (sum of all four)** | 4,320,000 | 10 × 432,000 |
-| **Kalpa (1,000 Mahayugas)** | 4,320,000,000 | 10,000 × 432,000 |
-
-The number **432,000** is the basic unit of the entire Hindu cosmological time-system. The number relates to the precessional Great Year through several connections:
-
-- **432,000 = 60 × 7,200 = 1,000 × 432**, with 432 as the basic unit
-- The precessional Great Year of 25,920 years can be expressed as **432,000 ÷ 16.67** in arcsecond-related arithmetic
-- More directly: the Kali Yuga of 432,000 years corresponds (through symbolic-numerological calculation) to **one-third** of the precessional Great Year measured in arcseconds: the Great Year contains 360° × 60' × 60" = 1,296,000 arcseconds, of which 432,000 arcseconds = 120° = one-third
-- The Mahayuga of 4,320,000 years can be read as the precessional Great Year (25,920) scaled by 360/2.16 ≈ 166.67, producing the 4,320,000 figure
-
-The mainstream-academic reception of these numerical correspondences is contested. The earlier-20th-century scholarly tradition (particularly the work of Hermann Jacobi and others) treated the Hindu *yuga* numbers as substantially astronomical in derivation; subsequent scholarship has been more skeptical, treating the numbers as primarily cosmological-mythological with possible secondary astronomical connections. The framework's adopted position is that the numerical correspondence between the Hindu cosmological time-system and the precessional cycle is sufficiently striking to warrant treating it as evidence of cross-cultural preservation of astronomical content — consistent with the broader *Hamlet's Mill* thesis.
-
-A separate but related tradition is associated with **Sri Yukteshwar** (1855–1936), the Indian astronomer-astrologer whose *The Holy Science* (1894) proposed a 24,000-year *yuga* cycle (substantially shorter than the standard Puranic figure) explicitly correlated with the precessional cycle. The Yukteshwar tradition treats the standard 4.32-million-year *yuga* numbers as misinterpretations of an underlying 24,000-year cycle; the position is contested in the broader Hindu astronomical tradition and is treated as one possible reading rather than the orthodox position. The corpus's broader engagement with Hindu cosmology is treated in the [List of exegetic readings](../list-of-exegetic-readings/) entry.
-
-### The Platonic Magnus Annus tradition
-
-The Greek philosophical tradition includes substantial engagement with the concept of a cosmic "Great Year" predating Hipparchus's discovery of precession. **Plato**'s *Timaeus* (c. 360 BCE, Timaeus 39d) introduces the **Perfect Year** (*teleios eniautos*) or **Magnus Annus** (in the later Latin tradition) — the period required for all the celestial bodies (Sun, Moon, and the five visible planets) to return to their initial configuration:
-
-> ...the perfect number of time brings to completion the perfect year at that moment when the relative speeds of all eight periods have been completed together and, measured by the circle of the Same that moves uniformly, have achieved their consummation.
->
-> — Plato, *Timaeus* 39d (translation Cornford)
-
-Plato did not specify the duration of the Perfect Year; later authors gave various figures. **Cicero** in *De Natura Deorum* (c. 45 BCE) discussed the concept following Plato. **Censorinus** (3rd century CE) preserved several ancient calculations: **Heraclitus** (c. 540–480 BCE) was given as 10,800 years; **Aristarchus of Samos** (c. 310–230 BCE) as 2,484 years. **Diogenes of Babylonia** put the Great Year at 365 times Heraclitus's figure, a report transmitted in the doxographic tradition under Aëtius's name. The figure of **36,000 years** for the Platonic Great Year appears in **Ptolemy** (c. 150 CE) and became the dominant Western figure through the medieval period.
-
-The relationship between the Platonic Magnus Annus and the precessional Great Year is genuinely contested. Plato himself, predating Hipparchus by approximately 230 years, could not have known the precessional cycle. The original Magnus Annus concept appears to have been about planetary conjunctions rather than precession; the conflation of the two came after Hipparchus's discovery, when subsequent commentators retrospectively connected Plato's vague description to the newly identified precessional phenomenon. By the Renaissance, the Magnus Annus was commonly identified with the precessional cycle, and the figure of 25,920 years (sometimes 36,000) was used as the standard Platonic figure.
-
-The framework's reading of the Magnus Annus tradition: the post-Hipparchian conflation of Plato's planetary-conjunction cycle with the precessional cycle was *correct* in the sense that the underlying intuition (a long cosmic cycle structuring history into ages) was applied to the actual phenomenon (precession) once that phenomenon was identified. The framework treats this as one instance of the broader pattern of pre-Hipparchian cosmic-cycle awareness being retrospectively connected to the precessional phenomenon.
-
-### Babylonian sexagesimal numerology
-
-The Babylonian astronomical tradition's sexagesimal (base-60) numeration produces several numerical correspondences with the precessional cycle:
-
-- **The *sar* of 3,600 years** (60²) — a basic unit of long-period Babylonian chronology; 25,920 = 7.2 × 3,600
-- **The *ner* of 600 years** (60 × 10) — 25,920 = 43.2 × 600
-- **The *sussu* of 60 years** — 25,920 = 432 × 60
-- **The 360-day year** (the standard Babylonian schematic year) — 25,920 = 72 × 360, with 72 as the Great Day
-
-The Babylonian astronomical tradition did not explicitly identify precession (as discussed in the [Precession](../precession/) entry), but the numerical infrastructure of Babylonian astronomy substantially aligns with the precessional cycle. The framework reads this as evidence that the underlying numerical structure was preserved in the Babylonian tradition through symbolic-numerological transmission, even if the explicit astronomical identification of precession was not present.
-
-### The Mesoamerican Long Count
-
-The Mesoamerican Long Count calendar (developed by the Olmec and Maya civilisations) uses a base-20 (vigesimal) system with some base-18 modifications. The principal Long Count units:
-
-- **K'in** = 1 day
-- **Winal** = 20 k'in = 20 days
-- **Tun** = 18 winal = 360 days (note the base-18 modification, producing a 360-day "year" comparable to the Babylonian schematic year)
-- **K'atun** = 20 tun = 7,200 days ≈ 19.7 years
-- **B'ak'tun** = 20 k'atun = 144,000 days ≈ 394.3 years
-- **Great Cycle (13 B'ak'tun)** = 1,872,000 days ≈ 5,125 years
-
-The relationship between the Long Count and the precessional cycle is contested. The widely-publicised "2012 phenomenon" — the completion of the 13 B'ak'tun Great Cycle on December 21, 2012 — was interpreted by some commentators as indicating Mayan awareness of the precessional cycle (with one Great Cycle corresponding to approximately one-fifth of the precessional period, or with the December solstice 2012 alignment to the galactic centre being a precession-related event). The mainstream-academic position is that the Long Count is principally a counting system without explicit precessional content; the contemporary popular conflation of the Long Count with precession is largely a 20th-21st century interpretive overlay rather than an established Mayan tradition.
-
-The framework's adopted position: the Mesoamerican Long Count's numerical correspondences with the precessional cycle (the 360-day Tun base, the relationship between the K'atun and the Great Day, the broader integration of cosmic time-structure into the calendar system) are consistent with the cross-cultural pattern that the framework reads as evidence of pre-Hipparchian astronomical transmission. The specific question of whether the Long Count explicitly encodes precession is treated as open.
-
-### The broader cross-cultural pattern
-
-The combined evidence from the Hindu, Greek, Babylonian, and Mesoamerican traditions supports the framework's reading that the precessional Great Year and Great Month numerical structures were preserved across multiple pre-modern cosmological systems. The specific numbers (25,920, 2,160, 432, 72, 360, 4,320) appear with substantial frequency in cosmological-mythological contexts that predate explicit astronomical identification of precession. The framework's reading is that this pattern is evidence of cross-cultural transmission of astronomical content through symbolic-numerological vocabulary — the broader thesis developed in **Giorgio de Santillana and Hertha von Dechend's *Hamlet's Mill: An Essay on Myth and the Frame of Time*** (1969), treated in more detail in the [Precession](../precession/) entry.
-
-The same numbers surface not only as durations but as bare *counts* in traditions with no plausible contact: Berossus's 432,000 years of antediluvian Sumerian kingship, the Rigveda's 432,000 syllables (10,800 stanzas of 40), the 432,000 *einherjar* of Valhalla (540 doors × 800), and the 108 churning figures on the causeways of Angkor. The [Great Year](../great-year/) entry assembles this roster in full, and the corpus's long-form reading of the number-code is *The Mill That Grinds the Ages*.
-
-## In the Wheel of Heaven framework
-
-The framework uses the Great Month in two capacities: as chronological infrastructure for the corpus's dating work, and as a unit whose symbolic-numerological properties connect to source-tradition material on the number 72 and its multiples.
-
-### Great Months as chronological infrastructure
-
-The corpus's broader interpretive work uses Great Months as the structured temporal framework for dating the principal events of the Elohim project and the broader prophetic record. The principal Great Month identifications used across the corpus:
-
-- **Age of Virgo** (c. 13,170 – 11,010 BCE) — the *yom* 5 phase of Genesis 1, the synthesis of the broader animal life
-- **Age of Leo** (c. 11,010 – 8,850 BCE) — the *yom* 6 human-synthesis phase, the principal Adamite synthesis, the Eden phase
-- **Age of Cancer** (c. 8,850 – 6,690 BCE) — the *yom* 7 antediluvian period: the Eden expulsion, the Nephilim, the rise of the pre-flood civilisation
-- **Age of Gemini** (c. 6,690 – 4,530 BCE) — the *yom* 8 Flood, Noah's covenant, and the war in heaven
-- **Age of Taurus** (c. 4,530 – 2,370 BCE) — the Sumerian, Egyptian, and broader Bronze Age civilisations
-- **Age of Aries** (c. 2,370 – 210 BCE) — the principal Hebrew prophetic period (Abraham through Moses, the Sinai theophany, the Davidic monarchy, the prophetic tradition)
-- **Age of Pisces** (c. 210 BCE – 1946 CE) — the Christian era and the broader subsequent religious developments
-- **Age of Aquarius** (c. 1946 CE onward) — the contemporary recovery period, overlapping with the corpus's identification of the **Age of Apocalypse**
-
-The dedicated entries on each Great Month develop the specific content; the present entry establishes the chronological unit on which the broader framework depends.
-
-### The chronological precision question
-
-The framework's adopted reckoning produces Great Month boundary dates with approximately ±200-year uncertainty due to several methodological choices:
-
-- **Which precessional rate to use** — the modern astronomical 25,771.5-year cycle vs. the traditional 25,920-year cycle produces approximately 12 years of difference per Great Month, accumulating to approximately 150 years across the full cycle
-- **Which starting reference to use** — the choice of starting reference (the contemporary equinox position, the position at a specific historical date, the conventional zero-point at 0° Aries in the tropical zodiac, etc.) produces variation in the boundary dates
-- **How to define constellation boundaries** — the IAU-standardised constellation boundaries (defined 1930) differ substantially from the classical astrological boundaries, producing alternative dating systems
-
-The framework's adopted reckoning uses the traditional 25,920-year cycle and the conventional zero-point at the vernal equinox / 0° Aries in the tropical zodiac. The boundary dates given above should be treated as approximate (±200 years); the interpretive weight rests on the events within each Great Month, not on the precise transition dates.
-
-### The Great Day and the prophetic generations
-
-The framework connects the 72-year Great Day to the pattern of prophetic transmission. The principal observations:
-
-- **One Great Day (72 years) ≈ one human lifespan** — the temporal scope across which a single prophetic figure can directly transmit content
-- **One Great Day ≈ three biblical generations** — the standard biblical generation of approximately 20-25 years (Genesis 5 genealogies' approximately 20-year average childbearing ages on the framework's reading)
-- **Thirty Great Days = one Great Month** — the temporal scope across which a religious tradition's continuous transmission typically operates before substantial reformulation or renewal
-
-The framework's broader reading treats the structural relationship between the 72-year Great Day and the typical prophetic lifespan as preserving content about the chronological infrastructure within which the prophetic tradition operates. The dedicated [List of prophets and religions](../list-of-prophets-and-religions/) entry develops the broader pattern; the present entry establishes the chronological-unit connection.
-
-### The symbolic-numerological significance of 72
-
-The number 72 — the Great Day in years — has substantial significance across multiple source-tradition contexts that the framework's broader work engages:
-
-- **The 72 disciples of Luke 10:1** — the secondary group of disciples sent out by Jesus, distinguished from the principal twelve. The number 72 in some manuscript traditions; 70 in others (the textual variant is well-attested and longstanding). The framework reads the 72/70 variation as reflecting the underlying symbolic-numerological pattern.
-- **The 70 (or 72) nations of the Table of Nations** — Genesis 10's enumeration of the post-deluge nations descended from Noah's three sons. The Masoretic Hebrew text gives 70; the Septuagint Greek translation gives 72. The same 70/72 variation pattern appears here as in Luke 10:1, consistent with a shared underlying symbolic structure.
-- **The 70 elders of Israel** — Numbers 11:16-25, the seventy elders given a portion of Moses's spirit at the Tabernacle. The number connects to the broader pattern of 70/72 as a representative-completion number in the Hebrew tradition.
-- **The 72 names of God in Kabbalah** — the *Shemhamphorash*, the 72-letter Name of God derived from Exodus 14:19-21 (each verse containing 72 Hebrew letters; combined, they produce a 72 × 3 = 216 letter sequence that is divided into 72 three-letter Names). The Kabbalistic tradition is substantially developed in *Sefer Yetzirah* (c. 200-900 CE) and subsequent medieval Jewish mystical literature.
-- **The 72 angels of the *Shemhamphorash*** — derived from the 72 Names, each Name associated with a specific angel. The tradition is developed in Pseudo-Solomonic and broader medieval ceremonial magic literature.
-- **The 70 (or 72) translators of the Septuagint** — the legendary group of Jewish scholars who translated the Hebrew Bible into Greek under Ptolemy II Philadelphus (mid-3rd century BCE). The number is traditional 70 in earlier sources, 72 in later (six translators from each of the twelve tribes).
-- **The 72 conspirators against Osiris** — in the Egyptian myth of Osiris's death at the hands of Set and his seventy-two co-conspirators (preserved in Plutarch's *De Iside et Osiride*, c. 100 CE). The number 72 in this context has been read by some interpreters (including Santillana and von Dechend) as connecting to the precessional Great Day.
-
-The cross-cultural appearance of the number 72 in symbolic-numerological contexts is consistent with the framework's broader reading that pre-modern cosmological systems preserved the precessional numerical structure through symbolic vocabulary. The framework does not require that every appearance of 72 in source-tradition material be precessionally significant — the number has substantial intrinsic mathematical properties (the divisibility, the close approximation to human lifespan, etc.) that account for some of its prominence. But the broader pattern is consistent with the *Hamlet's Mill* thesis.
-
-### Connection to the source-tradition chronological content
-
-The framework's broader reading uses the Great Month framework to interpret several specific source-tradition chronological passages:
-
-- **The Genesis 5 antediluvian genealogy** — the long-lived patriarchs (Methuselah at 969 years, the others at comparably long ages) preserve content that the framework reads through the Great Day pattern: the 900-1,000 year lifespans approximate **12-14 Great Days** (12 × 72 = 864 years; 14 × 72 = 1,008 years), suggesting that the antediluvian lifespans may preserve content about a different chronological relationship between human and cosmic scales in the immediate post-synthesis Adamite population.
-- **The 70-year span of Psalm 90:10** — "the years of our life are seventy" — connects directly to the standard 70-year human lifespan that approximates the 72-year Great Day
-- **The 70 years of the Babylonian exile (Jeremiah 25:11-12; 29:10)** — the standard biblical figure for the duration of the exile, again approximating the 72-year Great Day
-- **The "year of years" or jubilee pattern** — the 49-year (7 × 7) jubilee cycle of Leviticus 25, while not directly precessional, reflects the broader pattern of structured time-cycles in the biblical chronological vocabulary
-
-The framework's reading is that the source-tradition chronological vocabulary substantially incorporates the broader precessional numerical structure — both directly (through the 72-year Great Day approximating the prophetic lifespan and the 2,160-year Great Month framing the major religious-historical periods) and indirectly (through the broader cross-cultural symbolic-numerological vocabulary of 72, 360, 432, and related numbers).
-
-## Connections to the broader framework
-
-The Great Month entry connects to several specific corpus entries.
-
-**The Precession entry.** The dedicated [Precession](../precession/) entry treats the astronomical phenomenon itself; the Great Month is the principal chronological unit derived from precession.
-
-**The Great Year entry.** The dedicated [Great Year](../great-year/) entry treats the full precessional cycle (12 Great Months); the Great Month is its principal subdivision.
-
-**The World Age entry.** The dedicated [World Age](../world-age/) entry treats the broader cross-cultural doctrine of cosmic ages; the Great Month is one specific articulation of this broader doctrine.
-
-**The individual Age entries.** The dedicated entries on each Great Month — [Age of Virgo](../../timeline/age-of-virgo/), [Age of Leo](../../timeline/age-of-leo/), [Age of Cancer](../../timeline/age-of-cancer/), [Age of Gemini](../../timeline/age-of-gemini/), [Age of Taurus](../../timeline/age-of-taurus/), [Age of Aries](../../timeline/age-of-aries/), [Age of Pisces](../../timeline/age-of-pisces/), [Age of Aquarius](../../timeline/age-of-aquarius/), and the [Age of Apocalypse](../apocalypse/) — develop the specific content of each Great Month within the framework that the present entry establishes.
-
-**The Genesis entry.** The dedicated [Genesis](../genesis/) entry treats the *yamim* sequence as structured by the precessional Great Months (each *yom* corresponding to a specific Age on the framework's reading).
-
-**The List of mythemes and mythological motifs entry.** The dedicated [List of mythemes and mythological motifs](../list-of-mythemes-and-mythological-motifs/) entry treats the broader cross-cultural mythological preservation of astronomical content, including the numerical patterns developed in the present entry.
-
-**The List of exegetic readings entry.** The dedicated [List of exegetic readings](../list-of-exegetic-readings/) entry treats the broader interpretive tradition that the framework engages, including the Hindu *yuga* and broader cosmological-cycle readings.
-
-## Open questions
-
-The Great Month entry surfaces several open questions for the framework's broader interpretive work.
-
-- **The reconciliation of the modern astronomical and traditional reckonings.** The framework currently uses both the modern astronomical 25,771.5-year cycle and the traditional 25,920-year cycle in different contexts. Whether the corpus should converge on one of these as the principal reckoning, and what the principled basis for the choice should be, is treated as open.
-- **The specific significance of 432.** The number 432 appears with extraordinary frequency in cross-cultural cosmological-numerological contexts (the Hindu 432,000-year Kali Yuga, the 4,320,000-year Mahayuga, the 432,000-year Babylonian *sar*-related calculations, the 432 Hz frequency in some musical-tradition contexts). Whether the 432 pattern is principally a derivation from the precessional structure (with 432 = 60 × 7.2, where 7.2 is the close approximation to 72/10) or whether 432 has independent significance that secondarily connects to precession is treated as open.
-- **The Yukteshwar 24,000-year cycle.** The 19th-century Indian astrological tradition associated with Sri Yukteshwar uses a 24,000-year *yuga* cycle that does not match the standard Puranic figures. The framework's adopted position is open on whether the Yukteshwar reading preserves earlier content or is a 19th-century reinterpretation; subsequent corpus work on the broader Hindu cosmological tradition may permit more developed readings.
-- **The Egyptian decanal connection.** The Egyptian astronomical tradition's 36 decans (10° divisions of the ecliptic, corresponding to 10-day periods within the 360-day schematic year) may preserve precessional content. Future corpus work on the Egyptian astronomical tradition may permit more developed readings.
-- **The specific operational use by the Elohim.** Whether the Elohim used the Great Month / Great Year cycle as navigation infrastructure (per the Biglino reading developed in the [Precession](../precession/) entry), as project-chronology infrastructure, as some other operational application, or as a combination of these is treated as open.
-
-## See also
-
-- [Precession](../precession/)
-- [Great Year](../great-year/)
-- [World Age](../world-age/)
-- [Age of Virgo](../../timeline/age-of-virgo/)
-- [Age of Leo](../../timeline/age-of-leo/)
-- [Age of Cancer](../../timeline/age-of-cancer/)
-- [Age of Gemini](../../timeline/age-of-gemini/)
-- [Age of Taurus](../../timeline/age-of-taurus/)
-- [Age of Aries](../../timeline/age-of-aries/)
-- [Age of Pisces](../../timeline/age-of-pisces/)
-- [Age of Aquarius](../../timeline/age-of-aquarius/)
-- [Age of Apocalypse](../apocalypse/)
-- [Genesis](../genesis/)
-- [List of mythemes and mythological motifs](../list-of-mythemes-and-mythological-motifs/)
-- [List of exegetic readings](../list-of-exegetic-readings/)
-- [List of prophets and religions](../list-of-prophets-and-religions/)
-
-## External links
-
-- [Astrological age | Wikipedia](https://en.wikipedia.org/wiki/Astrological_age)
-- [Great Year | Wikipedia](https://en.wikipedia.org/wiki/Great_Year)
-- [Yuga | Wikipedia](https://en.wikipedia.org/wiki/Yuga)
-- [Plato, *Timaeus* | Perseus Digital Library](http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0179)
-
-## References
-
-Vorilhon, Claude (Raël). *Le Livre qui dit la vérité* (1974) and *Les extra-terrestres m'ont emmené sur leur planète* (1976), collected as *Message from the Designers* (Raëlian Foundation, current English edition). [Primary source for the framework's broader interpretive work; the Great Month chronological framework is not explicitly developed in the Vorilhon source material but is consistent with the broader corpus position.]
-
-Santillana, Giorgio de, and Hertha von Dechend. *Hamlet's Mill: An Essay on Myth and the Frame of Time*. Boston: Gambit, 1969. [The foundational scholarly engagement with the cross-cultural preservation of precessional numerical content, treating the 25,920 / 432 / 72 / 360 numerical structure as evidence of pre-Hipparchian transmission.]
-
-Plato. *Timaeus*. c. 360 BCE. Standard English translation: *Plato: Complete Works*, edited by John M. Cooper. Hackett, 1997. [The foundational philosophical source for the Magnus Annus / Great Year concept that was subsequently identified with the precessional cycle.]
-
-Cicero. *De Natura Deorum*. c. 45 BCE. [The principal Latin source for the post-Platonic Magnus Annus tradition.]
-
-Censorinus. *De Die Natali*. c. 238 CE. [Preserves several ancient calculations of the Great Year (Heraclitus, Aristarchus); Diogenes of Babylonia's 365× figure is transmitted via Aëtius.]
-
-Plutarch. *De Iside et Osiride* (*On Isis and Osiris*). c. 100 CE. [Preserves the Egyptian Osiris-Set tradition with the 72 conspirators against Osiris.]
-
-Biglino, Mauro. *Il libro che cambierà per sempre le nostre idee sulla Bibbia*. Mondadori, 2011. [The contemporary philological reading of the Hebrew Bible's chronological content, including the 70/72 numerical patterns.]
-
-Biglino, Mauro, and Giorgio Cattaneo. *The Naked Bible: The Truth About the Most Famous Book in History*. 2022.
-
-Yukteshwar Giri, Swami Sri. *The Holy Science (Kaivalya Darsanam)*. Yogoda Satsanga Society of India, 1894. [The principal Indian astrological-spiritual tradition treating the *yuga* cycle as a 24,000-year precessional cycle.]
-
-Cruttenden, Walter. *Lost Star of Myth and Time*. St. Lynn's Press, 2006. [Contemporary popular treatment of the broader cross-cultural Great Year tradition.]
-
-Sellers, Jane B. *The Death of Gods in Ancient Egypt: An Essay on Egyptian Religion and the Frame of Time*. Lulu, 2007 (expanded edition). [Contemporary scholarly engagement with the Egyptian astronomical tradition and its preservation of precessional content.]
-
-Sendy, Jean. *La Lune, clé de la Bible*. Julliard, 1968.
-
-Sendy, Jean. *Ces dieux qui firent le ciel et la terre*. Robert Laffont, 1969.
-
-Hancock, Graham. *Fingerprints of the Gods: The Evidence of Earth's Lost Civilization*. Crown, 1995. [The principal popular treatment of the broader cross-cultural precessional-numerical pattern.]
-
-Evans, James. *The History and Practice of Ancient Astronomy*. Oxford University Press, 1998.
-
-Neugebauer, Otto. *A History of Ancient Mathematical Astronomy*. 3 vols. Springer-Verlag, 1975.
-
-Pingree, David. "Astronomy and Astrology in India and Iran." *Isis* 54, no. 2 (1963): 229–246. [The principal academic treatment of the relationship between Indian and Iranian astronomical traditions, including the *yuga* cycle.]
-
-Hartner, Willy. "The Earliest History of the Constellations in the Near East and the Motif of the Lion-Bull Combat." *Journal of Near Eastern Studies* 24, no. 1/2 (1965): 1–16.
-
-"Astrological age." *Wikipedia*. <https://en.wikipedia.org/wiki/Astrological_age>
-
-"Great Year." *Wikipedia*. <https://en.wikipedia.org/wiki/Great_Year>
-
-"Yuga." *Wikipedia*. <https://en.wikipedia.org/wiki/Yuga>
-
-"Kalpa (time)." *Wikipedia*. <https://en.wikipedia.org/wiki/Kalpa_(time)>
-
-"Long Count calendar." *Wikipedia*. <https://en.wikipedia.org/wiki/Mesoamerican_Long_Count_calendar>
+| Ptolemy's rate, about 150 CE | 3,000 | One degree in 100 years |
+| *La Clef*, 1880s | 2,156 | Seven ages of 308 years |
+| Usual round figure | 2,160 | One degree in 72 years |
+| Jung, 1951 | 2,143 | Given without explanation |
+| Modern measured rate | about 2,148 | 50.3 seconds of arc a year |
+
+The first line is a calculation from the rate in the *Almagest*, not a period that Ptolemy himself used.{{ <cite id="ptolemy-almagest" text="[6]" title="Almagest VII 2" /> }}
+*La Clef* was an anonymous teaching text of the Hermetic Brotherhood of Luxor, an occult society set up in 1884.{{ <cite id="2" text="[2]" title="Campion, Prophecy, Cosmology and the New Age Movement, ch. 3" /> }}
+The round figure is easy to work with: 72 years to a degree, 30 degrees to a sign and 12 signs to the circle give 2,160 and 25,920 years.{{ <cite id="hamlets-mill" text="[7]" title="Hamlet's Mill, p. 142" /> }}
+It exceeds the measured value by about twelve years in each month and by about 150 in the whole cycle.
+
+## Signs and constellations
+
+A Great Month of fixed length assumes a circle cut into twelve equal parts.
+The signs of the zodiac are such parts, of 30 degrees each, but in the form used by Ptolemy and by most Western astrologers since they are counted from the March equinox itself.{{ <cite id="ptolemy-almagest" text="[6]" title="Almagest II 7" /> }}
+In that zodiac the equinox always stands at the beginning of Aries, and no ages can arise.
+They appear only when the equinox is measured against the stars.
+
+The constellations, however, are unequal in width and have no natural borders.
+On the limits fixed by the International Astronomical Union in 1930, the Belgian astronomer Jean Meeus calculates that the equinox entered Pisces in 68 BCE and will enter Aquarius in 2597.{{ <cite id="8" text="[8]" title="McClure and Byrd, When will the Age of Aquarius begin?" /> }}
+Its passage through Pisces then lasts more than 2,660 years, some five centuries longer than a Great Month.
+Schemes of equal ages therefore need a zodiac of twelve equal parts tied to the stars, and an agreed starting point, which the sky does not supply.
+
+## Beginning of the Age of Aquarius
+
+The best-known question about the unit is when the present Great Month, that of Pisces, gives way to Aquarius.
+The first author known to have considered it, François Delaunaye, wrote in 1791 and put the change in 1726.
+*La Clef* placed it in February 1881, and the astrologer Dane Rudhyar in 1905, counting 2,160 years from 255 BCE.{{ <cite id="2" text="[2]" title="Campion, Prophecy, Cosmology and the New Age Movement, ch. 3" /> }}
+Jung reached 1997 or 2154, according to the star from which one starts, and called such dates “very indefinite”.{{ <cite id="aion-researches-into-the-phenomenology-of-the-self-cw-9ii-the-pisces-aeon-as-syn" text="[3]" title="Jung, Aion, § 149, note 84" /> }}
+The French writer {% <wiki slug="jean-sendy"> %}Jean Sendy{% </wiki> %} dated the age from 1950 to 4110.{{ <cite id="sendy-ere-du-verseau" text="[9]" title="Sendy, L'ère du Verseau, ch. 7 and 18" /> }}
+Nicholas Campion, a historian of astrology, collected published dates that run from 1447 to 3597, most of them in the twentieth century.{{ <cite id="8" text="[8]" title="McClure and Byrd, When will the Age of Aquarius begin?" /> }}
+
+## Question of antiquity
+
+Whether the ancients knew the unit is disputed.
+In {% <wiki slug="hamlets-mill"> %}*Hamlet's Mill*{% </wiki> %} (1969) the historians of science Giorgio de Santillana and Hertha von Dechend argued that myths of world ages record the passage of the equinox from sign to sign, long before the Greek astronomer Hipparchus described precession in the second century BCE.{{ <cite id="hamlets-mill" text="[7]" title="Hamlet's Mill, p. 142" /> }}
+{% <wiki slug="jane-sellers"> %}Jane Sellers{% </wiki> %}, a writer on Egyptian religion, pointed to the number 72 in the story of Osiris, whose enemy Typhon gathers “a group of conspirators seventy-two in number”.
+Precession moves the equinox by one degree in about 72 years, and 72 times 30 gives the 2,160 years of one sign.{{ <cite id="fingerprints-of-the-gods" text="[14]" title="Fingerprints of the Gods, chapter 31" /> }}
+That detail comes from Plutarch's *On Isis and Osiris*, a Greek work of the early second century CE, later than Hipparchus.{{ <cite id="10" text="[10]" title="Plutarch, On Isis and Osiris 13" /> }}
+The Zoroastrian *Bundahishn*, a Middle Persian compilation completed after the Arab conquest of Iran, does set the thousand-year periods of a history of 12,000 years under signs of the zodiac, but in the yearly order of the signs and without reference to the equinox.{{ <cite id="13" text="[13]" title="Bundahishn 34.1–9, trans. West" /> }}
+Campion finds no case of astrologers using precession to mark out ages before the late nineteenth century; earlier ones timed history by the conjunctions of Jupiter and Saturn.{{ <cite id="2" text="[2]" title="Campion, Prophecy, Cosmology and the New Age Movement, ch. 3" /> }}
+
+## In Wheel of Heaven
+
+The Raëlian books do not use the term, but the Messages describe a period of the same kind.
+In *The Book Which Tells the Truth* a “day” of Genesis is the time “during which your sun rises under the same sign on the day of the spring equinox—that is, about two thousand Earth years” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={10}> %}2:10{% </libref> %}).
+The same book says that Aquarius “has been here since 1946” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={4}> %}5:4{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[11]" title="The Book Which Tells the Truth 2:10; 5:4" /> }}
+
+{% <claim type="framework" id="woh-claim-0003"> %}Wheel of Heaven takes the round figure and counts twelve world ages of 2,160 years each{% </claim> %}.
+Aquarius runs from 1946 to 4106 and Pisces from 210 BCE to 1946, the older boundaries being rounded.
+The equal length is a convention, a calendar hung on the year the Messages give for Aquarius, and it differs from the astronomers' border of 2597.
+The site's timeline conjectures that the {% <wiki slug="elohim"> %}Elohim{% </wiki> %} themselves divided the circle into twelve, in the Age of Libra (15,330–13,170 BCE).
+The full table is given under {% <wiki slug="world-age"> %}World Age{% </wiki> %}.
