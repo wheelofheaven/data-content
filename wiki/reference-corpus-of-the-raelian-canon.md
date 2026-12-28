@@ -1,281 +1,197 @@
 +++
 title = "Reference corpus of the Raëlian canon"
 slug = "reference-corpus-of-the-raelian-canon"
-description = "A catalogue of the texts, traditions, and figures that the three canonical books of the Raëlian corpus — The Book Which Tells The Truth (1974), Extra-Terrestrials Took Me To Their Planet (1975), and Let's Welcome The Extra-Terrestrials (1979) — either quote directly or allude to indirectly, organised into a primary tier of named sources and a secondary tier of hinted ones."
+description = "The three books that make up the Raëlian scriptures: their chapters, how dictation is told apart from Raël's own text, and the Bible passages they quote."
 template = "wiki-page.html"
 toc = true
 
 [extra]
 category = "Theology & Traditions"
-claim_type = "inferred"
-editorial_pass = "2026-05"
-alternative_names = ["Intertextual map of the Raëlian canon", "Texts and traditions cited in the Raëlian canon", "Intertextual field of the Raëlian canon", "The canon's source horizon"]
-timeline = ["pisces"]
-lead = "Across the three canonical books of the Raëlian corpus, Claude Vorilhon (Raël) builds his exposition by quoting, paraphrasing, and gesturing toward a wide range of pre-existing texts, traditions, and named figures. This entry catalogues that intertextual field in two tiers: a primary tier of works the canon names or quotes outright, and a secondary tier of traditions, languages, and motifs the canon engages without formally citing."
-reading = "interpretive"
-
+entry_type = "text"
+claim_type = "direct"
+editorial_pass = "2026-12"
+timeline = ["aquarius"]
+summary = "The Raëlian scriptures are three books by Raël, first published in French in 1974, 1975 and 1979. They mix speeches presented as dictated by the Elohim with Raël's narration, his essays and answers, and texts signed by followers. The dictated speeches comment on the Bible above all, and the three books cite passages from more than thirty biblical books and three suras of the Qur'an."
+alternative_names = ["Raëlian canon", "Raëlian scriptures", "Texts cited in the Raëlian books"]
 see_also = [
-    { title = "Bible", path = "/wiki/bible/", description = "The broader textual tradition within which the Hebrew Bible and New Testament sit." },
-    { title = "Hebrew Bible", path = "/wiki/hebrew-bible/", description = "The canon's largest and most precisely cited body of reference." },
-    { title = "Genesis", path = "/wiki/genesis/", description = "The book quoted most extensively across the canon's primaeval-history exegesis." },
-    { title = "Kabbalah", path = "/wiki/kabbalah/", description = "Named in The End of the World as 'the closest book to the truth'; the parasangs passage points toward the Shi'ur Qomah." },
-    { title = "Raëlism", path = "/wiki/raelism/", description = "The movement constituted by the three canonical books catalogued here." },
-    { title = "Rael", path = "/wiki/rael/", description = "Claude Vorilhon, author of the three canonical books." },
-    { title = "Elohim", path = "/wiki/elohim/", description = "The civilisational designation the canon decodes from the Hebrew plural." },
-    { title = "Yahweh", path = "/wiki/yahweh/", description = "The Council leader the canon restores to the biblical text." },
-    { title = "Moses", path = "/wiki/moses/", description = "Named among the messengers at ETTMTTP-2:64, 3:257 and LWTE-3:27." },
-    { title = "Jesus", path = "/wiki/jesus/", description = "The principal Piscean-age messenger; The Role of Christ is built around the Gospel of Matthew." },
-    { title = "Muhammad", path = "/wiki/muhammad/", description = "The Qur'anic messenger; the canon engages Suras 21, 54, and 56 directly." },
-    { title = "Apocalypse", path = "/wiki/apocalypse/", description = "The Revelation reading developed in The New Revelations." },
-    { title = "Hamlet's Mill", path = "/wiki/hamlets-mill/", description = "Cross-cultural mythological-precessional reading adjacent to the canon's traces argument." },
-    { title = "Doubled Signature", path = "/wiki/doubled-signature/", description = "The corpus principle by which the canon and its reference texts converge on the same underlying reality." },
-    { title = "Six Mornings, Six Years", path = "/articles/six-mornings-six-years/", description = "The textual-criticism case for a critical apparatus over the three source books." },
+    { title = "Message from the Designers", path = "/wiki/message-from-the-designers/", description = "The three books in their editions, translations and contents." },
+    { title = "Raël", path = "/wiki/rael/", description = "The author of the books, born Claude Vorilhon in 1946." },
+    { title = "Raëlism", path = "/wiki/raelism/", description = "The movement that holds the books as its founding texts." },
+    { title = "Hebrew Bible", path = "/wiki/hebrew-bible/", description = "The collection the books quote most." },
+    { title = "Dhorme Bible Translation", path = "/wiki/dhorme-bible-translation/", description = "The French Bible from which the first editions quote." },
+    { title = "Kabbalah", path = "/wiki/kabbalah/", description = "The Jewish mystical tradition that the first book calls closest to the truth." },
+    { title = "Apocalypse", path = "/wiki/apocalypse/", description = "The last book of the New Testament, on which the third book comments." },
+    { title = "Six Mornings, Six Years", path = "/articles/six-mornings-six-years/", description = "A close reading of the three books and their textual history." },
+]
+references = [
+    { id = "the-book-which-tells-the-truth", locator = "1:63; 2:1–5; 5:50–54; 7:73–83; chapters 2–6 for the scripture citations", note = "Quoted from the English text in the Wheel of Heaven library, translated from the French combined edition (© 1998). The citations were counted in the French text." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "1:63; 2:22–23; 2:35; 2:72; 2:108–111; 2:129–132; 3:184; 3:232–241; 3:257–260", note = "Quoted from the English text in the Wheel of Heaven library, translated from the French combined edition (© 1998)." },
+    { id = "lets-welcome-the-extraterrestrials", locator = "1:1; 2:1–95; 2:108–225; 2:232; 4:88–108", note = "Quoted from the movement's own English translation, as printed in the edition of 2005." },
+    { id = "intelligent-design-message-from-the-designers", locator = "pp. 327–364, 378–379", note = "Read directly in the English edition of 2005. Source for the later messages, the signed contributions and the notes on the Bible translations." },
+    { title = "Le Message donné par les Extra-Terrestres", author = "Raël", date = "1998", locator = "Avertissement; pp. 13–22; p. 218", note = "The French combined edition of the first two books, © La Fondation Raëlienne 1998. Read in a digital copy of a printing under the title used from 2000." },
+    { id = "aliens-adored", locator = "pp. 23, 100, 134–135, 219", note = "Read directly. The main academic monograph on the movement." },
+    { id = "is-god-a-space-alien-the-cosmology-of-the-ra-lian-church", locator = "Culture and Cosmos 4/1 (2000), p. 44", note = "Read directly in the journal's open-access PDF." },
+    { id = "extraterrestrial-exegesis-the-ra-lian-movement-as-a-biblical-religion-nova-relig", locator = "Nova Religio 14/2 (2010), pp. 14–33", note = "Known from its published abstract." },
+    { title = "International Raëlian Movement, in Critical Dictionary of Apocalyptic and Millenarian Movements", author = "Robert Pearson Flaherty", date = "2021", url = "https://www.cdamm.org/articles/international-raelian-movement", note = "Read directly." },
+    { id = "dhorme-bible", note = "The French Bible named as the source of the quotations in the French combined edition, p. 218." },
+    { id = "rnkjv", note = "The main English Bible of the edition of 2005." },
+    { id = "the-qur-an", locator = "21:1–5; 54:1; 56:15–23", note = "The suras quoted in the second book." },
+    { id = "shiur-qomah", note = "The early Jewish texts on the measures of God's body, source of the figures the first book credits to the Kabbalah." },
+    { id = "chronicle-of-akakor", note = "Karl Brugger's book of 1976, named in a follower's text of 1979. Not opened; described after the Wikipedia article on Akakor, which classes the city as fictional." },
 ]
 
-footnotes = [
-    { content = "The 2005 English-language omnibus *Intelligent Design — Message From the Designers* combines all three canonical books (*The Book Which Tells The Truth* 1974, *Extra-Terrestrials Took Me To Their Planet* 1975, *Let's Welcome The Extra-Terrestrials* 1979) plus subsequent additions. Where the French and English editions differ in their biblical quotations, the canon itself notes the divergence: the French volumes rely chiefly on Édouard Dhorme's translation, while the English omnibus uses the Restored Name King James Version (RNKJV) for most quotations, with occasional use of the New King James Version, the American Standard Version, the Webster Bible, the Hebrew Names Version, and the Darby Translation. These editorial choices are themselves direct interpretive positions." },
-    { content = "Édouard Dhorme (1881-1966) was a French Catholic priest and Assyriologist whose principal Bible translation appeared 1956-1959 in the Bibliothèque de la Pléiade. Dhorme's renderings — particularly *science* where Anglophone translations give *good and evil*, and his Assyriological-philological precision throughout — supply a substantial interpretive position the canon depends on. The canon's choice to read through Dhorme is not aesthetic; Dhorme's translation tends to demystify the Hebrew, and that demystification is structurally necessary to the canon's reading." },
-    { content = "The list of 'traces' (Kojiki, Popol Vuh, Chronicle of Akakor, Epic of Gilgamesh, Mahābhārata) in the *Yes... I am Raelian* commentary appears in a follower's contribution to *Let's Welcome The Extra-Terrestrials* rather than in Rael's own voice. It has been canonised by preservation across editions, but it is a follower's synthesis. Whether to weight the list equally with primary-tier citations is an open editorial question — and the *Chronicle of Akakor* in particular sits awkwardly with the rest of the catalogue, since Brugger's 1976 work has been widely treated by subsequent scholarship as a literary hoax." },
-    { content = "The cosmological passage the canon attributes to 'the Kabbalah' in *The End of the World* — the 'height of the creator' and the 'height of his heels' measured in *parasangs* — matches motifs from the *Shi'ur Qomah* tradition of esoteric body-of-God speculation (c. 2nd-4th century CE) rather than from the *Zohar* corpus the term 'Kabbalah' more conventionally designates today. The canon names the Kabbalah generically; a tighter philological reading would gloss the reference as Shi'ur Qomah specifically." },
-    { content = "The canon's etymological-philological work — *Elohim* as 'those who came from the sky,' *angelos* as 'messenger,' *apocalypsis* as 'revelation,' *diabolos* as 'slanderer,' *euagelion* as 'good news,' and so on — treats word-histories as testimonies in their own right. The accuracy of any individual etymology is uneven (some are mainstream scholarly consensus, others are speculative or contested), but the structural move is consistent: the canon reads etymology as preserving historical content the conventional theological vocabulary has obscured. This is one of the canon's recurring interpretive operations." },
-    { content = "The corpus excludes from this catalogue the broader ancient-astronaut interpretive tradition (Sendy, Sitchin, von Däniken, Wallis, Biglino) as *reader-imported context* rather than as the canon's own reference corpus; the canon never names these authors. The Raëlian canon claims revelation, not derivation, and treats prior religious literature as imperfect records of earlier Elohim contact rather than as its own intellectual sources. The corpus framework distinguishes these layers carefully: this entry catalogues only what the canon itself names and engages." },
+[extra.infobox]
+rows = [
+    ["type", "Scriptures of a new religious movement"],
+    ["books", "Three, first published in 1974, 1975 and 1979"],
+    ["author", "Raël (Claude Vorilhon, born 1946)"],
+    ["chapters", "7, 3 and 4"],
+    ["original_language", "French"],
+    ["presented_as_dictated", "Most of the first book; the speeches and “The Keys” in the second; the message of Yahweh in the third"],
+    ["most_quoted", "Matthew, Genesis, Revelation and Ezekiel"],
 ]
-
-[[extra.references]]
-id = "the-book-which-tells-the-truth"
-note = "Vorilhon (Raël, 1974); the foundational canonical book and the principal site of the canon's biblical exegesis (Genesis 1-11 chapter by chapter)."
-
-[[extra.references]]
-id = "extraterrestrials-took-me-to-their-planet"
-note = "Vorilhon (Raël, 1975); contains the chapter Buddhism, the direct Qur'an citations, and the Ezekiel 37 dry-bones reading."
-
-[[extra.references]]
-id = "lets-welcome-the-extraterrestrials"
-note = "Vorilhon (Raël, 1979); contains the New Revelations chapter on Revelation and the Yes... I am Raelian commentary listing surviving traces."
-
-[[extra.references]]
-id = "intelligent-design-message-from-the-designers"
-note = "The 2005 English omnibus combining all three canonical books; the principal text base for this catalogue."
-
-[[extra.references]]
-id = "dhorme-bible"
-note = "The principal French Bible used by Rael during the 1973 contact and quoted across the French canonical volumes."
-
-[[extra.references]]
-id = "rnkjv"
-note = "Restored Name King James Version; the principal English-language Bible used across the 2005 omnibus, restoring Elohim and Yahweh to the text."
-
-[[extra.references]]
-id = "the-qur-an"
-locator = "Sura 21:1-5; 54:1; 56:15-24"
-note = "Directly cited in Extra-Terrestrials Took Me To Their Planet with chapter-and-verse precision."
-
-[[extra.references]]
-id = "book-of-enoch"
-note = "Named in the Yes... I am Raelian commentary as one of the texts closer to the canon's truth."
-
-[[extra.references]]
-id = "shiur-qomah"
-note = "The early Jewish mystical tradition whose anthropomorphic-cosmic body-measurement motif matches the canon's parasangs / height-of-the-creator Kabbalah citation."
-
-[[extra.references]]
-id = "epic-of-gilgamesh"
-note = "Listed in the Yes... I am Raelian commentary among surviving traces (identified as 'Sumerian-Babylonian')."
-
-[[extra.references]]
-id = "mahabharata"
-note = "Named in the Yes... I am Raelian commentary; the Vedas and Rāmāyaṇa are listed as parts of the broader corpus."
-
-[[extra.references]]
-id = "ramayana"
-note = "Listed alongside the Mahābhārata in the Yes... I am Raelian commentary."
-
-[[extra.references]]
-id = "vedas"
-note = "Named within the Mahābhārata corpus in the Yes... I am Raelian commentary."
-
-[[extra.references]]
-id = "kojiki"
-note = "The 712 CE Japanese chronicle named in the Yes... I am Raelian commentary among surviving traces."
-
-[[extra.references]]
-id = "popol-vuh"
-note = "The K'iche' Maya creation epic named in the Yes... I am Raelian commentary, alongside the Chronicle of Akakor as Latin American testimony."
-
-[[extra.references]]
-id = "chronicle-of-akakor"
-note = "Brugger (1976); appears in the Yes... I am Raelian trace list. Subsequent scholarship widely treats Brugger's work as a literary hoax — an unresolved tension within the canon's reference horizon."
 +++
 
-## Quick Answer
+The **reference corpus of the Raëlian canon** consists of the three books by {% <wiki slug="rael"> %}Raël{% </wiki> %} on which {% <wiki slug="raelism"> %}Raëlism{% </wiki> %} rests, and of the older scriptures which those books quote.
+The books are *The Book Which Tells the Truth* (1974), *Extraterrestrials Took Me to Their Planet* (1975) and *Let's Welcome the Extraterrestrials* (1979), all first published in French.
+They have been collected in English since 2005 as {% <wiki slug="message-from-the-designers"> %}*Intelligent Design: Message from the Designers*{% </wiki> %}.
 
-The three books of the Raëlian canon — *The Book Which Tells The Truth* (1974), *Extra-Terrestrials Took Me To Their Planet* (1975), and *Let's Welcome The Extra-Terrestrials* (1979) — do not present themselves as derived from earlier writings. They present themselves as direct revelation from the Elohim, with prior religious literature treated as imperfect records of earlier Elohim contact. Within that frame, however, the canon engages a substantial body of pre-existing material. This entry maps that engagement in two tiers: a **primary tier** of texts and figures the canon names or quotes, and a **secondary tier** of traditions, languages, and motifs it invokes by allusion.
+The books are not a single speech.
+They contain passages that Raël presents as dictated by the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}, human creators from another planet, and beside them his own story, his essays and answers, and texts signed by followers.
+The dictated passages are largely a commentary on the Bible, from which the three books cite more than thirty writings by chapter and verse.
 
-A note on terminology before the catalogue. Within the Wheel of Heaven reading, the texts listed below are not *sources* of the Raëlian canon in the philological sense; the canon claims revelation, not derivation. The accurate description is that these texts make up the canon's **reference corpus** — the body of prior writing the canon reads, re-reads, and asks its reader to re-read alongside it.
+## The three books as scripture
 
-## Scope and method
+The French combined edition of the first two books (© 1998) calls them “inseparable” and “the new Bible of humanity” (*la nouvelle Bible de l'Humanité*).{{ <cite id="5" text="[5]" title="Le Message donné par les Extra-Terrestres, Avertissement" /> }}
+The second book describes itself as the last, “the one that your own prophets announced to you” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={260}> %}*Extraterrestrials* 3:260{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet 3:260" /> }}
+The sociologist Susan J. Palmer, author of the main study of the movement, *Aliens Adored* (2004), reports that Raëlians “consider their sacred text to be literally true”.{{ <cite id="aliens-adored" text="[6]" title="Palmer, Aliens Adored, p. 100" /> }}
 
-This article catalogues *what the canon itself names and engages*, not the broader corpus of materials a reader might bring to interpret it. Three distinctions structure the catalogue:
+## Division and numbering
 
-1. **Direct reference.** A text, figure, or tradition the canon names explicitly, quotes from, or attributes a numbered chapter-and-verse to.
-2. **Indirect reference.** A text, figure, tradition, language, or motif the canon engages without formal citation — through paraphrase, etymological reading, name-checking in lists, or allusion to characteristic content.
-3. **Reader-imported context.** Material a reader or commentator might bring to the canon from outside (Sendy, Sitchin, Biglino, ancient astronaut literature generally). This third category is **outside the scope** of this article{{ <footnote id="6" /> }}. It is catalogued elsewhere in the project's source taxonomy.
+Each book has its own numbered chapters.
+In the printed editions the chapters are divided by section titles such as “The Flood” or “Samson the Telepathist”, and there are no paragraph numbers, so scholars cite the page of a given edition.{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, contents" /> }}
 
-The cut between (1) and (2) is not always sharp. Where the canon names a tradition but cites no specific text — for instance "Greek mythology" or "Mormons" — the entry sits in the secondary tier. Where the canon quotes verbatim or supplies a chapter-and-verse, it sits in the primary tier.
+| Book | Chapters | Content | Voice |
+|---|---|---|---|
+| *The Book Which Tells the Truth* | 1 and 7 | The meetings, with questions and answers | Raël as narrator, with the visitor's speech; the closing appeal is Raël's |
+| | 2–6 | Commentary on the Bible; new commandments | The visitor |
+| *Extraterrestrials Took Me to Their Planet* | 1 | Raël's life up to the first meeting | Raël |
+| | 2 | Second meeting, journey and second message | Raël as narrator, with the visitor's speeches |
+| | 3, “The Keys” | Rules of life | Raël, who presents it as dictated |
+| *Let's Welcome the Extraterrestrials* | 1 | Answers to journalists' questions | Raël |
+| | 2 | “The New Revelations” | Raël's report, then a message in the voice of Yahweh |
+| | 3 | “An Atheist Religion”, two essays | Raël |
+| | 4 | Commentaries and testimonies | Six followers, each named |
 
-The text base for this catalogue is the 2005 English-language omnibus edition *Intelligent Design — Message From the Designers*{{ <cite id="intelligent-design-message-from-the-designers" text="[1]" title="The 2005 English omnibus combining all three canonical books" /> }}{{ <footnote id="1" /> }}, which combines all three canonical books. Where the original French editions differ from the English translation in their handling of biblical quotations, the canon itself notes the divergence: the French volumes rely chiefly on the **Édouard Dhorme** translation of the Bible{{ <cite id="dhorme-bible" text="[2]" title="Dhorme (1956-1959); the French Bible translation Rael consulted" /> }}{{ <footnote id="2" /> }}, while the English omnibus uses the **Restored Name King James Version** (RNKJV){{ <cite id="rnkjv" text="[3]" title="Restored Name King James Version; restores Elohim and Yahweh to the text" /> }} for most quotations, with occasional use of the **New King James Version**, the **American Standard Version**, the **Webster Bible**, the **Hebrew Names Version**, and the **Darby Translation**. These editorial choices are themselves direct references to specific text-traditions and are catalogued below.
+## Dictation, narration and commentary
 
----
+### The dictated speeches
 
-## Primary tier — direct references
+The first book was taken down in notes.
+Its visitor asks Vorilhon to bring “something to take notes with” ({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={63}> %}*The Book Which Tells the Truth* 1:63{% </libref> %}), and Raël says at the end that he tried “to reproduce as faithfully as possible everything that was said to me” ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={80}> %}7:80{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth 1:63, 2:1, 7:80" /> }}
 
-These are texts, figures, and traditions the canon names explicitly, quotes from with chapter-and-verse precision, or treats as proper subjects of interpretation in their own right.
+The speeches of 1975 were written from memory.
+The visitor, who now names himself {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %}, promises that a technical means will fix his words in Raël's mind ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={22}> %}*Extraterrestrials* 2:22{% </libref> %}), and Raël writes them down “in one stroke” after his return ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={131}> %}2:131{% </libref> %}).
+The dictation is not presented as free of error: the second message corrects a passage of the first that Raël had “transcribed badly” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={23}> %}2:23{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet 2:22–23, 2:131" /> }}
 
-### Hebrew Bible / Old Testament
+In the third book the change of voice is announced.
+A heading and a formula open the message, “I, Yahweh, through the words of my prophet Rael” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={95}> %}*Let's Welcome* 2:95{% </libref> %}), and the formula returns near its end ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={232}> %}2:232{% </libref> %}).
+Before it, Raël reports in his own words what he learned, and quotes a few sentences of Yahweh's and a longer speech by Satan.{{ <cite id="lets-welcome-the-extraterrestrials" text="[3]" title="Let's Welcome the Extraterrestrials 2:1–95, 2:232" /> }}
 
-The canon's largest and most precisely cited body of reference is the Hebrew Bible. The books it quotes, with the chapters it cites; each links to the corpus's own translation from the Hebrew, which covers every cited chapter:
+Print gives limited help.
+In the French combined edition the conversations are set with dashes, but the long speeches of the first book run on for pages without quotation marks, and the reader has to follow the context.{{ <cite id="5" text="[5]" title="Le Message donné par les Extra-Terrestres, pp. 13–22" /> }}
 
-- **Genesis** — chapters 1–11, 19, 22, 28, 35. The opening of *The Truth* is a chapter-by-chapter re-reading of the primaeval history (creation, the Garden, the Flood, the Tower of Babel, Sodom and Gomorrah, the Binding of Isaac, Jacob's ladder). {% <libref book="genesis-woh"> %}Translation{% </libref> %} (the whole book).
-- **Exodus** — chapters 3, 13, 14, 16, 17, 19, 20, 24, 25, 33 (the burning bush, the pillar of cloud and fire, the parting of the sea, manna, Sinai, the elders who see the Elohim, the ark, "man shall not see me and live"). {% <libref book="exodus-woh"> %}Translation{% </libref> %}.
-- **Leviticus** — chapters 17 and 25 (the blood as life; the jubilee). {% <libref book="leviticus-woh"> %}Translation{% </libref> %}.
-- **Numbers** — chapters 11, 18, 21, 33 (the manna, the priests' portions, the serpent of bronze, the wilderness stages). {% <libref book="numbers-woh"> %}Translation{% </libref> %}.
-- **Deuteronomy** — chapter 4 (the voice from the fire at Horeb). {% <libref book="deuteronomy-woh"> %}Translation{% </libref> %}.
-- **Joshua** — chapters 3, 5, 6, 10 (the Jordan crossing, the captain of the host of YHWH, the fall of Jericho read as a sonic-weapon episode, the sun standing still). {% <libref book="joshua-woh"> %}Translation{% </libref> %}.
-- **Judges** — chapters 6, 7, 13 (Gideon; the birth of Samson, whose strength the canon reads telepathically). {% <libref book="judges-woh"> %}Translation{% </libref> %}.
-- **1 Samuel** — chapters 3, 5, 6, 17 (the call of Samuel, the ark among the Philistines, David and Goliath). {% <libref book="1-samuel-woh"> %}Translation{% </libref> %}.
-- **2 Samuel** — chapter 6 (Uzzah and the ark). {% <libref book="2-samuel-woh"> %}Translation{% </libref> %}.
-- **1 Kings / 2 Kings** — 1 Kings 1, 2, 6, 8, 13, 17, 18, 19, 22 and 2 Kings 1, 2, 4, 17; Elijah's chariot of fire and ascent (2 Kings 2) is read as a spacecraft ascension. {% <libref book="1-kings-woh"> %}1 Kings{% </libref> %} and {% <libref book="2-kings-woh"> %}2 Kings{% </libref> %}.
-- **Job** — chapters 1, 2, 37, with a specific footnote pointing out a divergence between the Dhorme French translation and the English RNKJV at 37:18. {% <libref book="job-woh"> %}Translation{% </libref> %}.
-- **Psalms** — Psalms 8, 19, 33, 139, 147. {% <libref book="psalms-woh"> %}Translation{% </libref> %}.
-- **Proverbs** — chapters 8 and 10. {% <libref book="proverbs-woh"> %}Translation{% </libref> %}.
-- **Ecclesiastes** — chapter 3. {% <libref book="ecclesiastes-woh"> %}Translation{% </libref> %}.
-- **Isaiah** — chapters 6, 13–15, 24–27, 29, 32, 40, 42–45, 48, 53, 54, 65. {% <libref book="isaiah-woh"> %}Translation{% </libref> %}.
-- **Jeremiah** — chapter 10. {% <libref book="jeremiah-woh"> %}Translation{% </libref> %}.
-- **Ezekiel** — chapters 1, 2, 3, 8, 10, 11, 37, 40, 42–44. Chapter 1 is treated as a full set-piece description of an Elohim landing; chapter 37 (the valley of dry bones) is interpreted in *Extra-Terrestrials Took Me To Their Planet* as a description of the biological-creation machine. {% <libref book="ezekiel-woh"> %}Translation{% </libref> %}.
-- **Daniel** — referenced in the apocalyptic context (chapters 3, 6, 10, 12). {% <libref book="daniel-woh"> %}Translation{% </libref> %} (the whole book).
-- **Amos** 4, **Jonah** 2, **Micah** 5, **Zephaniah** 1, **Zechariah** 4, 5, 9 — {% <libref book="amos-woh"> %}Amos{% </libref> %}, {% <libref book="jonah-woh"> %}Jonah{% </libref> %}, {% <libref book="micah-woh"> %}Micah{% </libref> %}, {% <libref book="zephaniah-woh"> %}Zephaniah{% </libref> %} and {% <libref book="zechariah-woh"> %}Zechariah{% </libref> %}.
-- **Wisdom of Solomon** and **Tobit** (deuterocanonical) — Wisdom 6 and 13, Tobit 12. {% <libref book="wisdom-of-solomon-woh"> %}Wisdom of Solomon{% </libref> %} and {% <libref book="tobit-woh"> %}Tobit{% </libref> %}, translated from the Greek of the Septuagint.
+### “The Keys”
 
-In the reader, the canon's own scripture citations (for example "(Exodus, III-2)") link to the cited verse of these translations.
+The third chapter of the second book is the hardest to place.
+It comes after Yahweh has said “There, I have finished” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={129}> %}2:129{% </libref> %}), and its voice changes: it speaks of the Elohim mostly in the third person, but in one passage says of Raël “we speak by his mouth” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={241}> %}3:241{% </libref> %}).
+Raël presents it as dictated.
+He writes that he did not feel himself its author, that the Elohim began “to write through my hand”, and that it contains “great rules dictated by the Elohim” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={132}> %}2:132{% </libref> %}; similarly {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={259}> %}3:259{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet 2:129–132, 3:259" /> }}
 
-The Pentateuch and the prophetic books are the densest sites of citation. The Song of Songs (called by the canon the *Canticle of Canticles*) is named in a specific cosmological reading concerning the "height of the creator" measured in *parasangs*.
+### Signed contributions
 
-### New Testament / Christian scriptures
+The last chapter of the third book holds seven texts by six Raëlians.
+The authors are Marcel Terrusse, a chemical engineer; Victor Legendre and Yvan Giroux, former Catholic priests; Michel Beluet; Jean-Bernard Ndjoga-Awirondjogo; and the psychologist Michel Deydier.{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, pp. 327–355" /> }}
+They include Terrusse's argument against the theory of evolution and Legendre's reading of Daniel and Revelation as announcements of the first book.
 
-- **Gospel of Matthew** — quoted extensively in *The Role of Christ*. Citations from chapters 1–10, 13, 14, 15, 17, 19, 23, 25, 26, 27, 28. The Parable of the Sower (Matthew 13) is given a specific reading as a description of life being seeded on multiple worlds. {% <libref book="matthew-woh"> %}Translation{% </libref> %}.
-- **Gospel of Mark** — quoted from chapter 16 (the Ascension and the "they shall take up serpents" passage). {% <libref book="mark-woh"> %}Translation{% </libref> %}.
-- **Gospel of Luke** — quoted from chapter 21 (the parable of the fig tree). {% <libref book="luke-woh"> %}Translation{% </libref> %}.
-- **Acts of the Apostles** — quoted from chapters 2 (Pentecost), 12 (Peter's prison release), 15, 17. {% <libref book="acts-woh"> %}Translation{% </libref> %}.
-- **1 Thessalonians** — chapter 5 ("the day of the Lord so cometh as a thief in the night"), in *Let's Welcome the Extra-Terrestrials*. {% <libref book="1-thessalonians-woh"> %}Translation{% </libref> %}.
-- **Revelation / Apocalypse of John** — treated at length in *The New Revelations*, which cites chapters 1, 4–10, 12, 13, 16 and 21 and reads them as a dictation given to John through what is described as a visual-display apparatus. {% <libref book="revelation-woh"> %}Translation{% </libref> %}.
+## Later messages and other books
 
-### Specific Bible translations as references
+Two further texts are printed as messages of the Elohim in the edition of 2005.
+One is dated March 14, 1978 and is said to be the only one Raël had received by telepathy in three years.
+The printed note adds: “All that men should know, or nearly all, has been said in the first two messages.”
+The other is dated December 13, 1997.{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, pp. 357–360" /> }}
+Palmer describes another text of the same date, “The Order of Raël's Angels”, which was handed to members in 1998 and is not in the edition of 2005.{{ <cite id="aliens-adored" text="[6]" title="Palmer, Aliens Adored, pp. 134, 219" /> }}
 
-The canon engages not only the biblical text but specific translations of it, treating translation choices as interpretively decisive:
+Raël's other books, among them *Geniocracy*, *Sensual Meditation* and *Yes to Human Cloning*, stand outside the three.{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, p. 364" /> }}
 
-- **Édouard Dhorme** — the French Bible translation used by Rael during the encounter, named explicitly in the canon's editorial notes. The Dhorme rendering of certain Hebrew terms (notably the use of *science* where other translations use "good and evil") is presented as preserving meaning lost in other versions.
-- **Restored Name King James Version (RNKJV)** — used throughout the English omnibus for its restoration of *Elohim* and *Yahweh* in place of "God" and "the Lord".
-- **New King James Version**, **American Standard Version**, **Webster Bible**, **Hebrew Names Version**, **Darby Translation** — all named in the editorial notes as supplementary translation choices.
-- **Latin Vulgate** — invoked twice in the editorial notes to settle questions of meaning (*caelis*, *desertum*).
+## Scriptures quoted
 
-### Other named texts
+The first book cites scripture about 240 times by book, chapter and verse, the second 5 times and the third about 50 times.
+Those of the first book all stand in the visitor's commentary, and most of those in the third belong to Yahweh's message, which goes through Revelation scene by scene ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={108}> %}*Let's Welcome* 2:108–225{% </libref> %}).
+In the table, the last column gives the Raëlian book and its chapter.{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth, chapters 2–6" /> }}{{ <cite id="lets-welcome-the-extraterrestrials" text="[3]" title="Let's Welcome the Extraterrestrials, chapters 1–4" /> }}
 
-- **The Kabbalah** — named in *The End of the World*, chapter *At the Root of All Religions*, as "the closest book to the truth." The canon attributes to it a specific cosmological passage concerning the "height of the creator" and the distance between Earth and the Elohim home planet, measured in *parasangs*. (The reference to a *Canticle of Canticles* passage within the Kabbalah here points toward the *Shi'ur Qomah* tradition of esoteric body-of-God speculation{{ <cite id="shiur-qomah" text="[4]" title="Shi'ur Qomah; the early Jewish mystical body-of-God tradition" /> }}{{ <footnote id="4" /> }}.)
-- **The Qur'an** — quoted with chapter-and-verse precision in *Extra-Terrestrials Took Me To Their Planet*. Direct citations include **Sura 21:1–5**, **Sura 54:1**, and **Sura 56:15–24**.
-- **The Book of Enoch** — named in the *Yes... I am Raelian* commentary as one of the texts closer to the canon's truth.
+| Scripture and chapters | Cited in |
+|---|---|
+| {% <libref book="genesis-woh"> %}Genesis{% </libref> %} 1–11, 19, 22, 28, 35 | First 2–3; third 1 |
+| {% <libref book="exodus-woh"> %}Exodus{% </libref> %} 3, 13, 14, 16, 17, 19, 24–26, 33 | First 3; third 1 |
+| {% <libref book="leviticus-woh"> %}Leviticus{% </libref> %} 17, 21, 25 | First 3 and 6; third 1 |
+| {% <libref book="numbers-woh"> %}Numbers{% </libref> %} 11, 18, 21, 33; {% <libref book="deuteronomy-woh"> %}Deuteronomy{% </libref> %} 4; {% <libref book="joshua-woh"> %}Joshua{% </libref> %} 3, 5, 6, 10; {% <libref book="judges-woh"> %}Judges{% </libref> %} 6, 7, 13 | First 3 |
+| {% <libref book="1-samuel-woh"> %}1 Samuel{% </libref> %} 3, 5, 17; {% <libref book="2-samuel-woh"> %}2 Samuel{% </libref> %} 6; {% <libref book="1-kings-woh"> %}1 Kings{% </libref> %} 1, 2, 6, 8, 13, 17–19, 22; {% <libref book="2-kings-woh"> %}2 Kings{% </libref> %} 1, 2, 4, 17 | First 3 |
+| {% <libref book="isaiah-woh"> %}Isaiah{% </libref> %} 6, 13–15, 26, 27, 29, 32, 40, 42–45, 48, 54, 65 | First 3 and 5 |
+| {% <libref book="jeremiah-woh"> %}Jeremiah{% </libref> %} 10 | First 3 |
+| {% <libref book="daniel-woh"> %}Daniel{% </libref> %} 3, 6, 10, 12 | First 3; third 4 |
+| {% <libref book="ezekiel-woh"> %}Ezekiel{% </libref> %} 1–3, 8, 10, 11, 37, 40, 42–44 | First 3; second 2; third 4 |
+| {% <libref book="amos-woh"> %}Amos{% </libref> %} 4; {% <libref book="jonah-woh"> %}Jonah{% </libref> %} 2; {% <libref book="micah-woh"> %}Micah{% </libref> %} 5; {% <libref book="zechariah-woh"> %}Zechariah{% </libref> %} 4, 5, 9 | First 3 |
+| {% <libref book="zephaniah-woh"> %}Zephaniah{% </libref> %} 1 | First 5 |
+| {% <libref book="psalms-woh"> %}Psalms{% </libref> %} 8, 19, 33, 139, 147 | First 3 |
+| {% <libref book="ecclesiastes-woh"> %}Ecclesiastes{% </libref> %} 3, 7 | First 3; third 4 |
+| {% <libref book="proverbs-woh"> %}Proverbs{% </libref> %} 8, 10 | First 3 and 5 |
+| {% <libref book="job-woh"> %}Job{% </libref> %} 1, 2, 37 | First 3; third 2 |
+| {% <libref book="tobit-woh"> %}Tobit{% </libref> %} 12; {% <libref book="wisdom-of-solomon-woh"> %}Wisdom of Solomon{% </libref> %} 6, 13 | First 3 |
+| {% <libref book="matthew-woh"> %}Matthew{% </libref> %} 1–10, 13–15, 17, 19, 23, 25–28 | First 4–5; second 2; third 1–3 |
+| {% <libref book="mark-woh"> %}Mark{% </libref> %} 16; {% <libref book="luke-woh"> %}Luke{% </libref> %} 21; {% <libref book="acts-woh"> %}Acts{% </libref> %} 2, 12, 15, 17 | First 4 |
+| {% <libref book="1-thessalonians-woh"> %}1 Thessalonians{% </libref> %} 5 | Third 4 |
+| {% <libref book="revelation-woh"> %}Revelation{% </libref> %} 1, 4–10, 12, 13, 16, 21 | Third 2 and 4 |
+| {% <libref book="quran-woh"> %}Qur'an{% </libref> %} suras 21, 54, 56 | Second 2–3 |
 
-### Named figures treated as Elohim messengers
+### Other texts and religions
 
-The canon names a roster of historical and traditional religious figures and identifies them as messengers ("prophets") sent by the Elohim. The recurring list:
+The first book calls the {% <wiki slug="kabbalah"> %}Kabbalah{% </wiki> %} “the book closest to the truth” and takes from it, in a passage that it places in chapter 5 of the Song of Songs, two measures of the creator in parasangs, an old Persian unit of distance ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={51}> %}*The Book Which Tells the Truth* 5:51–54{% </libref> %}).
+The figures belong to the {% <wiki slug="shiur-qomah"> %}*Shiʿur Qomah*{% </wiki> %}, a group of early Jewish texts on the measures of God's body.{{ <cite id="shiur-qomah" text="[13]" title="Shiʿur Qomah" /> }}
+The same passage names Greek mythology, Buddhism, Islam and the Mormons as witnesses, without quoting them ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={54}> %}5:54{% </libref> %}).
+The second book quotes three suras of the Qur'an, two of them in “The Keys” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={108}> %}*Extraterrestrials* 2:108{% </libref> %}, {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={232}> %}3:232, 3:239{% </libref> %}).{{ <cite id="the-qur-an" text="[12]" title="Qur'an 21, 54 and 56" /> }}
+It also names the Tibetan *Book of the Dead* ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={35}> %}2:35{% </libref> %}) and quotes a line from it in “The Keys” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={184}> %}3:184{% </libref> %}).
 
-- **{% <wiki slug="moses"> %}Moses{% </wiki> %}**
-- **{% <wiki slug="elijah"> %}Elijah{% </wiki> %}** (transliterated *EliYah* in some quotations)
-- **{% <wiki slug="jesus"> %}Jesus{% </wiki> %}**
-- **Buddha** — given a brief biographical sketch in *Extra-Terrestrials Took Me To Their Planet*, chapter *Buddhism*.
-- **{% <wiki slug="muhammad"> %}Muhammad{% </wiki> %}** — within whose writings the Elohim leader is said to have been called *Allah* "out of respect."
-- **Joseph Smith** — named alongside the four above in *An Atheist Religion*.
+Terrusse's signed text in the third book gives a longer list.
+It names the *Mahābhārata*, the *Epic of Gilgamesh*, the *Kojiki*, the *Popol Vuh*, the *Book of Enoch*, and the *Chronicle of Akakor* (1976), a modern book by the journalist Karl Brugger about a lost city that is regarded as fictional.{{ <cite id="lets-welcome-the-extraterrestrials" text="[3]" title="Let's Welcome the Extraterrestrials 4:104–108" /> }}{{ <cite id="chronicle-of-akakor" text="[14]" title="Brugger, Chronicle of Akakor" /> }}
 
-Additional figures named within biblical quotations and given Wheel-of-Heaven-relevant interpretation include Adam, Eve, Seth, Enos, Enoch, Noah, Lot, Abraham, Isaac, Jacob, Joseph, Samson, Ezekiel, John (the seer of Patmos), Peter, and Joseph (husband of Mary). These are not in themselves source-traditions but characters whose biblical narratives the canon re-reads.
+### Bible translations
 
-### Religious traditions named as direct interlocutors
+The French editions take their quotations from the {% <wiki slug="dhorme-bible-translation"> %}Bible of Édouard Dhorme{% </wiki> %} (1956–1959).{{ <cite id="5" text="[5]" title="Le Message donné par les Extra-Terrestres, p. 218" /> }}{{ <cite id="dhorme-bible" text="[10]" title="Dhorme Bible" /> }}
+Dhorme's two volumes contain only the Old Testament, and the combined edition names no other source for its quotations from the New.
+The English edition of 2005 uses mainly the *Restored Name King James Version*, which prints Elohim and Yahweh where most English Bibles have “God” and “the Lord”.{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, pp. 378–379" /> }}{{ <cite id="rnkjv" text="[11]" title="Restored Name King James Version" /> }}
+The choice affects the argument.
+The French of Genesis 2:17 speaks of the tree of the *science* of good and evil, and the first book reads the forbidden tree as scientific knowledge ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={29}> %}*The Book Which Tells the Truth* 2:29–30{% </libref> %}); English Bibles say “knowledge”.
 
-The canon names specific religious traditions and engages them on doctrinal or comparative grounds rather than only in passing:
+## Scholarly assessment
 
-- **Judaism** — addressed directly in *To the People of Israel*; the State of Israel is given a specific eschatological role.
-- **Christianity** — the Catholic and Roman Catholic Church are critiqued at length; Mormonism is mentioned by name.
-- **Islam** — engaged through direct Qur'an citation.
-- **Buddhism** — given its own chapter in *Extra-Terrestrials Took Me To Their Planet* and discussed as "the religion closest to the Truth" in the 1997 addendum.
+Palmer names the Bible and science as Raël's two main sources and calls his reading a “myth-as-fact” interpretation.{{ <cite id="aliens-adored" text="[6]" title="Palmer, Aliens Adored, p. 23" /> }}
+The British scholar of religion George D. Chryssides notes a contrast with Christian fundamentalism: the creators of the first book do not hold every part of the Bible equally important, and say that irrelevant layers cover the original message.{{ <cite id="is-god-a-space-alien-the-cosmology-of-the-ra-lian-church" text="[7]" title="Chryssides, Is God a Space Alien?, p. 44" /> }}
+Eugene V. Gallagher, a historian of religion, places the books among the many new religions that have found their authority in a rereading of the Bible.{{ <cite id="extraterrestrial-exegesis-the-ra-lian-movement-as-a-biblical-religion-nova-relig" text="[8]" title="Gallagher, Extraterrestrial Exegesis, abstract" /> }}
 
----
+The commentary's central gloss, {% <wiki slug="elohim"> %}*Elohim*{% </wiki> %} as “those who came from the sky” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={5}> %}*The Book Which Tells the Truth* 2:5{% </libref> %}), is not a derivation that Hebrew scholars propose.
+The scholar of religion Robert Pearson Flaherty notes that biblical scholars generally explain the plural form as a plural of majesty for one God.{{ <cite id="9" text="[9]" title="Flaherty, International Raëlian Movement" /> }}
 
-## Secondary tier — indirect references
+## In Wheel of Heaven
 
-These are texts, traditions, languages, and motifs the canon engages without formal citation. They are named, alluded to, or treated as carrying "traces" of the Elohim story, but the canon does not quote from them directly or supply specific references.
+Wheel of Heaven gives the name “the Messages” to the dictated words alone.
+They are the visitor's speeches in the first book, Yahweh's speeches in the second chapter of the second, and the words reported as spoken by the Elohim in the second chapter of the third.
+Raël's life story, his narration, his answers and his essays are read as his own view, and the signed contributions as the view of their authors.
+“The Keys” is read as Raël's text, although he presents it as dictated.
+The messages of 1978 and 1997 are not on this list.
 
-### Religious traditions named as carrying "traces"
+The rule fixes what counts as a statement of the Messages.
+Whether what they report happened is a separate question, which the site examines with evidence from outside the books.
 
-In the chapter *At the Root of All Religions* (and the closely related commentary section *Yes... I am Raelian*), the canon and its early followers enumerate traditions in which "testimonies can be found" but from which no specific text is cited:
-
-- **Greek mythology** — named as containing "important testimonies," located by the canon in regions where the Elohim are said to have had bases.
-- **Mormon scripture** — named but not quoted.
-- **Mahābhārata** (with the *Vedas* and *Rāmāyaṇa* listed as its parts) — named in the *Yes... I am Raelian* commentary as among the surviving traces.
-- **Kojiki** of Japan — named in the same list.
-- **Popol Vuh** of the K'iche' Maya — named in the same list.
-- **Chronicle of Akakor** — named in the same list, alongside the Popol Vuh, as a Latin American testimony.
-- **Epic of Gilgamesh**, identified as "Sumerian-Babylonian" — named in the same list.
-
-The *Yes... I am Raelian* list is a commentary by a follower rather than a statement by Rael, but it appears within the canonical omnibus and articulates the same reading the canon establishes in *At the Root of All Religions*{{ <footnote id="3" /> }}.
-
-### Languages engaged philologically
-
-The canon performs sustained etymological readings, treating word-histories as testimonies in their own right{{ <footnote id="5" /> }}. The languages explicitly drawn on include:
-
-- **Hebrew** — most importantly the plural *Elohim*, read as "those who came from the sky"; *Yahweh*; *Edenic* terminology.
-- **Aramaic** — the root of *Messiah* / *meschika* is read as "anointed by the Lord."
-- **Greek** — a long sequence of Greek etymologies is presented as decisive: *angelos* (messenger), *apocalypsis* (revelation), *euagelion* (good news / gospel), *ekklesia* (assembly / church), *pappas* (father / pope), *prophētēs* (revealer), *katholikos* (universal), *atheos* (denying divinity), *diabolos* (slanderer), *eutymos* + *logos* (true science / etymology).
-- **Latin** — *senior* (the elder / lord), *pontifex* (bridge-maker), *cultus* (tribute), *religio* (that which links).
-- **Sanskrit** — explicitly named in the context of the swastika, glossed as meaning "well-being" and serving as an icon of "infinity in time."
-
-### Geographic and material traces
-
-Beyond named texts, the canon points to physical sites and regions as locations where the Elohim are said to have had bases or left material evidence:
-
-- The **Andes** and **Peru** (general region, Latin American highlands).
-- The **Himalayas** and **Tibet** (general region).
-- **Greece** (general region).
-- The **Nazca lines** ("engravings on the plain of Nazca").
-- **Baalbek** (Lebanon).
-- **Tiahuanaco** (Bolivia).
-- **Easter Island** ("Ile de Pâques").
-- The **Pyramids** and **Egyptian architecture** generally.
-
-The canon also alludes to the *Atlantis* and *Mu* legends, but specifically as misremembered traces of an antediluvian single continent — that is, as legends the canon explains rather than texts it consults.
-
-### Motifs and tropes engaged without specific citation
-
-A small set of comparative motifs surface in the canon without specific textual citation:
-
-- **Universal flood narratives** — the canon's reading of Noah's ark as a spacecraft / genetic-preservation vessel is offered as the underlying reality behind the global family of flood myths.
-- **The Tower of Babel and the confusion of tongues** — treated as a specific historical episode rather than a comparative motif, but with implicit reference to the broader family of language-origin myths.
-- **Chariot-of-fire / sky-ascent narratives** — the readings of Elijah (2 Kings 2) and Ezekiel (chapter 1) are offered as paradigmatic instances of a wider family of sky-vehicle traditions.
-- **Council-of-gods scenes** — the *bnei-elohim* episodes of Genesis 6 and the broader divine-council motif of the Hebrew Bible are engaged through the canon's reading of *Elohim* as plural.
-
-These are catalogued in the secondary tier because the canon engages them through interpretation of its primary citations rather than by naming a separate body of literature.
-
----
-
-## Source tensions and unresolved issues
-
-A few clean tensions are worth flagging for future Wheel of Heaven work.
-
-**The Dhorme / RNKJV divergence.** The French canon and the English omnibus do not always quote the same biblical wording. The editorial notes acknowledge this explicitly, but the practical consequence is that some Wheel of Heaven readings are sensitive to which translation a reader has in front of them. The canon's choice of Dhorme is itself an interpretive position — Dhorme's rendering tends to demystify, and the canon depends on that demystification.
-
-**The status of the *Yes... I am Raelian* enumeration.** The list of "traces" (Kojiki, Popol Vuh, Akakor, Gilgamesh, Mahābhārata) appears in a commentator's contribution to *Let's Welcome The Extra-Terrestrials*, not in Rael's own voice. The list has been canonised by being preserved across editions, but it is a follower's synthesis rather than a direct revelation claim. Whether to weight it equally with the primary tier is an open editorial question.
-
-**The "Kabbalah" reference.** The cosmological passage attributed to the Kabbalah in *The End of the World* — with the *parasangs* measurement and the "height of the creator" / "height of his heels" formula — matches motifs from the *Shi'ur Qomah* tradition rather than the *Zohar* proper. The canon names the Kabbalah generically. This raises the question of whether the canon's "Kabbalah" should be glossed as the *Shi'ur Qomah* corpus specifically, or left at the more general level the canon itself uses.
-
-**The *Chronicle of Akakor* problem.** The *Chronicle of Akakor*, published in 1976 by Karl Brugger from a purported indigenous Amazonian source, has been widely treated as a literary hoax by subsequent scholarship. Its appearance in the canon's "traces" list — published only a few years after Brugger's book — sits awkwardly with the rest of the catalogue, which is composed of texts with deep traditional pedigrees. How to handle this in a serious Wheel of Heaven framing is unresolved.
-
-**Direct vs. indirect, again.** Some of the categorisation above is borderline. Joseph Smith is named directly, but no Mormon scripture is quoted — so the Mormon tradition sits in the secondary tier even though the figure of its founder is primary. Conversely, the *Kabbalah* is named generically (secondary-tier language) but a specific cosmological passage is engaged (primary-tier behaviour). These are flagged for future refinement.
-
----
+Citations such as 2:5 give the chapter and paragraph of the edition in the site's library, where the paragraph numbers were added.
+The books are under copyright; the library reproduces the first two, and the second and third chapters of the third, with permission.
