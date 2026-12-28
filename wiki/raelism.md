@@ -185,7 +185,7 @@ The same is held out to the people of Earth.
 Computers follow every life, those who “walked in the good direction” are re-created on the creators' planet, those who did nothing positive are not re-created, and those who were “particularly negative” can be re-created to be judged and punished ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={98}> %}*Extraterrestrials* 2:98–99{% </libref> %}).
 In Raël's later summary there is no soul that leaves the body, “but there is the genetic code which allows access to eternal life” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={70}> %}*Let's Welcome* 1:70{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet 2:30, 2:98–99" /> }}
 
-Palmer states the resulting paradox: Raëlians are atheists who deny God and the soul, and they are religious in that they take part in rituals “designed to link humans to their creators and to infinity”.{{ <cite id="5" text="[5]" title="Palmer, Raëlians" /> }}
+Palmer states the resulting paradox: Raëlians are atheists who deny God and the soul, and they are religious in that they “worship godlike extraterrestrials” and take part in rituals “designed to link humans to their creators and to infinity”.{{ <cite id="5" text="[5]" title="Palmer, Raëlians" /> }}
 {% <wiki slug="infinity"> %}Infinity{% </wiki> %} is the books' word for a universe without beginning or end and without limit of scale, in which the stars and planets are “the atoms of a gigantic being” and every atom holds worlds in its turn ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={31}> %}*Extraterrestrials* 2:31{% </libref> %}).
 
 ### Ethics and society
