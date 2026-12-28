@@ -1,328 +1,200 @@
 +++
 title = "Adamites"
 slug = "adamites"
-description = "Who were the Adamites? In the Wheel of Heaven framework, they are the original human population engineered by the Elohim in the antediluvian Garden of Eden."
+description = "Adamites is a name for the descendants of Adam, for Christian groups said to worship naked, and for Adam's line in the discredited theory of people before him."
 template = "wiki-page.html"
 toc = true
 
 [extra]
-summary = "The Adamites, in the Wheel of Heaven framework, are the distinct community of engineered humans synthesised by the Elohim during the *yom* 6 phase of the Earth project (Age of Leo on the corpus's precessional reckoning, c. 11,010 – 8,850 BCE) and resident within the Gan Eden (the Garden of Eden) during the immediate post-synthesis phase. The framework reads the Adamites as the original engineered human population — the *adam* of Genesis 1:26–2:7, named for the Hebrew *adamah* (\"earth, soil\") — designed in the biological image of the Elohim and adapted for the specific terrestrial conditions of the antediluvian world. The framework reads the subsequent Eden narrative (Genesis 3) as the disclosure episode: a faction of the creators (the *Serpent* of the canonical text) revealed withheld knowledge to the Adamites and was exiled for it. After the expulsion, the exiled creators took wives among the daughters of men (Genesis 6:1–2; TBWTT-2:50–51), and the framework connects those unions and their offspring to the Genesis 6:1–4 *bnei ha-Elohim*-*bnot ha-adam* passage and the broader Watcher / Nephilim tradition. The Adamites of the framework's reading should not be confused with the early Christian sect of the same name (active in North Africa from the 2nd through 4th centuries CE) that practised ritual nudity in imitation of pre-Fall Adam; the two are unrelated phenomena treated separately in the entry."
-tldr = "The Adamites are the Elohim's original engineered human population of the Eden phase, among whose daughters the exiled creators later took wives (Genesis 6)."
-keywords = ["Adamites", "Garden of Eden", "Elohim", "engineered humans", "Genesis", "Serpent", "Nephilim", "ancient astronaut theory"]
+summary = "Adamites is a name with three histories. It can mean the descendants of Adam, who in Jewish, Christian and Islamic tradition are all human beings. It was also given to Christian groups accused of worshiping naked, and it was used in the debate about people before Adam, a theory later turned to racist ends that has no basis in science."
+tldr = "A name for Adam's descendants, for Christian groups said to worship naked, and for Adam's line in the discredited theory of people before him."
+keywords = ["Adamites", "Adamians", "Pre-Adamites", "children of Adam", "bnei adam", "Isaac La Peyrère", "Bohemian Adamites", "Epiphanius"]
 same_as = ["https://www.wikidata.org/wiki/Q41188", "https://en.wikipedia.org/wiki/Adamites"]
-see_also = [{ title = "Adam and Eve", path = "/wiki/adam-and-eve/" }]
 category = "Peoples & Groups"
-editorial_pass = "2026-08"
 entry_type = "people group"
-claim_type = "framework"
+claim_type = "direct"
 core_claim_ids = ["woh-claim-0019"]
 core_versions = { woh-claim-0019 = "0.1.0" }
+editorial_pass = "2026-12"
 timeline = ["leo", "cancer", "gemini"]
-alternative_names = ["The Adamic population", "The Edenic humans", "The first human community", "*Bnei adam* (in the Hebrew biblical sense, distinguished from the post-deluge meaning)"]
+alternative_names = ["Adamians", "Benei adam (Hebrew)", "Bani Adam (Arabic)"]
+see_also = [
+    { title = "Adam and Eve", path = "/wiki/adam-and-eve/", description = "The first human couple of Genesis." },
+    { title = "Genesis", path = "/wiki/genesis/", description = "The book with the two accounts of creation and the descent from Adam." },
+    { title = "Eden", path = "/wiki/eden/", description = "The garden that the Adamites were said to restore." },
+    { title = "Antediluvian", path = "/wiki/antediluvian/", description = "The age between Adam and the Flood." },
+    { title = "Nephilim", path = "/wiki/nephilim/", description = "The figures born in the days of the sons of God and the daughters of men." },
+    { title = "Noah", path = "/wiki/noah/", description = "The tenth generation from Adam." },
+    { title = "Number of Man", path = "/wiki/number-of-man/", description = "The number 666, read in the Raëlian books as a count of human generations." },
+]
+references = [
+    { title = "Adamites, in The Catholic Encyclopedia, vol. 1", author = "Francis Havey", date = "1907", url = "https://www.newadvent.org/cathen/01135b.htm", note = "Read directly. Used for the notices of Augustine (On Heresies 31) and Theodoret (Compendium of Heretical Fables 1.6), which were not opened." },
+    { title = "La Peyrère, Isaac, in Encyclopaedia Judaica", author = "Richard H. Popkin", url = "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/la-peyrere-isaac", note = "Read directly." },
+    { title = "Panarion 52, Against the Adamians, in Epiphanius, vol. 2, edited by Karl Holl", author = "Epiphanius of Salamis", date = "1922", locator = "pp. 311–313", url = "https://archive.org/details/epiphanius-panarion-and-ancoratus-greek-critical-edition-3-vols-in-1-holl-1915-1922-1933", note = "Written about 374–377 CE. Read in Greek and summarized from it." },
+    { title = "Preadamites, in The Catholic Encyclopedia, vol. 12", author = "Anthony Maas", date = "1911", url = "https://www.newadvent.org/cathen/12370a.htm", note = "Read directly. A hostile summary that lists the early opponents." },
+    { title = "Adam's Ancestors: Race, Religion, and the Politics of Human Origins", author = "David N. Livingstone", date = "2008", url = "https://muse.jhu.edu/book/1861", note = "The standard history. Known from its publisher's summary and table of contents; the book was not opened." },
+    { title = "ASHG Denounces Attempts to Link Genetics and Racial Supremacy, American Journal of Human Genetics 103", author = "American Society of Human Genetics", date = "2018", url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC6218810/", note = "Read directly." },
+    { id = "skinner-genesis-icc", locator = "p. 56", note = "John Skinner's International Critical Commentary, on Genesis 2:7." },
+    { title = "Adam, Bible Odyssey", author = "Dexter Callender", date = "2020", url = "https://www.bibleodyssey.org/articles/adam/", note = "Read directly. On the individual and collective senses of the word." },
+    { title = "Etymologies 8.5.14", author = "Isidore of Seville", url = "https://www.thelatinlibrary.com/isidore/8.shtml", note = "Read in Latin; the English is a new rendering." },
+    { id = "genesis", locator = "Genesis 1–5; 11:5", note = "Quoted from the Wheel of Heaven translation of the Hebrew." },
+    { id = "book-of-jubilees", locator = "4:9", note = "Wheel of Heaven translation from the Ge'ez." },
+    { title = "Genesis' Two Creation Accounts Compiled and Interpreted as One, TheTorah.com", author = "Konrad Schmid", date = "2023", url = "https://www.thetorah.com/article/genesis-two-creation-accounts-compiled-and-interpreted-as-one", note = "Read directly." },
+    { title = "Babylonian Talmud, Sanhedrin 37a (Mishnah Sanhedrin 4:5), Soncino translation", url = "https://halakhah.com/sanhedrin/sanhedrin_37.html", note = "Read directly." },
+    { id = "acts-of-the-apostles", locator = "17:26", note = "American Standard Version, 1901." },
+    { title = "The Koran, translated by J. M. Rodwell", date = "1861", locator = "7:26–27; 49:13", url = "https://www.gutenberg.org/ebooks/2800", note = "Read directly. Used for suras not in the Wheel of Heaven translation; verse numbers follow modern editions." },
+    { id = "the-qur-an", locator = "15:26–27", note = "Wheel of Heaven translation of the Arabic." },
+    { title = "The Garden of Earthly Delights by Hieronymus Bosch: The Iconography of the Central Panel, Nederlands Kunsthistorisch Jaarboek 24", author = "Walter S. Gibson", date = "1973", locator = "pp. 1–26", url = "https://www.jstor.org/stable/24706821", note = "Read directly in a university's online copy. Also the source for Fraenger's theory." },
+    { title = "Adamité: topoi – fikce – realita? (The Adamites: Topoi, Fiction, Reality?), Bohemica Olomucensia 13(1)", author = "Petr Čornej", date = "2021", locator = "pp. 10–53", url = "https://doi.org/10.5507/bo.2021.002", note = "Open access. Read directly: the English abstract in full and the main parts of the Czech text." },
+    { title = "Obadiah Couchman, in Regent's Park and Primrose Hill in Literature and Music", url = "https://regentsparklit.org.uk/authors/c/Obadiah_Couchman.html", note = "Read directly. Quotes the pamphlet of 1641 and David Cressy, Agnes Bowker's Cat (2000), which was not opened." },
+    { id = "city-of-god", locator = "12.10; 16.8", note = "Marcus Dods's translation." },
+    { title = "Kuzari 1:61, translated by Hartwig Hirschfeld", author = "Judah Halevi", date = "1905", url = "https://www.sefaria.org/Kuzari.1.61", note = "Read directly." },
+    { title = "Men Before Adam", author = "Isaac La Peyrère", date = "1656", locator = "Discourse on Romans 5:12–14, with chapter 25; book 3, chapters 1–8; book 4, chapter 7", url = "https://archive.org/details/men-before-adam-or-a-discourse-upon-the_202211", note = "The first English translation. Read in part, in the scanned text; spelling modernized in the quotation." },
+    { title = "Adam and the Adamite; or, The Harmony of Scripture and Ethnology", author = "Dominick M'Causland", date = "1864", locator = "preface; pp. 168–171", url = "https://archive.org/details/adamadamiteorhar00macc", note = "Read in part, in the third edition (printing of 1882)." },
+    { title = "The Negro: What Is His Ethnological Status?", author = "Ariel (Buckner H. Payne)", date = "1867", url = "https://www.gutenberg.org/ebooks/31302", note = "A racist pamphlet, cited as evidence of its own claims. Read in part; the author is identified by Winchell." },
+    { title = "Preadamites", author = "Alexander Winchell", date = "1880", locator = "preface; chapter 16, pp. 244–266", url = "https://archive.org/details/preadamitesordem00winciala", note = "Read in part, in the printing of 1888. Cited as evidence of its own claims." },
+    { title = "The Claims of the Negro Ethnologically Considered", author = "Frederick Douglass", date = "1854", url = "https://cuny.manifoldapp.org/read/frederick-douglass-selection-of-works/section/82c40404-472d-453d-9a8f-c70ab0d2d970", note = "Address of July 12, 1854. Read in part." },
+    { title = "Racist Apocalypse: Millennialism on the Far Right, American Studies 31(2)", author = "Michael Barkun", date = "1990", locator = "pp. 121–140", url = "https://journals.ku.edu/amsj/article/download/2905/2864/3235", note = "Read directly, in open access." },
+    { title = "Review of Adam's Ancestors, Reports of the National Center for Science Education 29(3)", author = "J. David Pleins", date = "2009", url = "https://ncse.ngo/review-adams-ancestors", note = "Read directly." },
+    { title = "Homo sapiens, Human Origins Program", author = "Smithsonian National Museum of Natural History", url = "https://humanorigins.si.edu/evidence/human-fossils/species/homo-sapiens", note = "Read directly." },
+    { id = "the-book-which-tells-the-truth", locator = "2:25–55", note = "The first dictated Message." },
+    { id = "lets-welcome-the-extraterrestrials", locator = "2:208", note = "Words attributed to Yahweh." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "2:42", note = "The second dictated Message." },
+]
 
 [extra.infobox]
 rows = [
-    ["type", "Engineered human population of the Eden phase; the original *adam* community on the framework's reading"],
-    ["hebrew", "<span class=\"hebrew\">אָדָם</span> *adam* (the collective term in the Hebrew Bible's Genesis 1–5 narratives, used both as a personal name and as a collective designation)"],
-    ["etymology", "From the Hebrew root <span class=\"hebrew\">א-ד-ם</span> (*ʾ-d-m*), cognate with <span class=\"hebrew\">אֲדָמָה</span> *adamah* (\"earth, soil\"), <span class=\"hebrew\">אָדֹם</span> *adom* (\"red\"), and <span class=\"hebrew\">דָּם</span> *dam* (\"blood\"); the framework's adopted philological reading treats *adam* as preserving the literal meaning \"earthling, of the earth\" — appropriate to a population engineered for the specific terrestrial environment"],
-    ["period", "Age of Leo (c. 11,010 – 8,850 BCE) for the initial synthesis and Eden phase; subsequent Ages of Cancer and Gemini (through c. 4,335 BCE) for the post-Eden and post-deluge population history"],
-    ["location", "The Gan Eden (\"Garden of Eden\") in the framework's reading — a specific operational site within the broader Eden region; geographic identification treated as open"],
-    ["principal_biblical_sources", "Genesis 1:26–5:5 (the creation, Eden phase, expulsion, and immediate descendants); Genesis 6:1–4 (the broader *bnei ha-Elohim* / Nephilim narrative of the exile-era unions)"],
-    ["framework_significance", "The original engineered human population on the framework's reading; the population of the Eden phase and of the Serpent's disclosure preserved as the Eden narrative; one of the human races carried aboard the Ark and returned to its place of creation (TBWTT-2:62, 2:68)"],
-    ["distinct_from", "The early Christian Adamite sect (Adamians), active in North Africa from the 2nd through 4th centuries CE, who practised ritual nudity in imitation of pre-Fall Adam — an unrelated phenomenon treated in the historical-disambiguation section below"],
-    ["relationship_to_archaic_admixture", "Contemporary genomic research has established that all non-African modern humans carry approximately 1–4% Neanderthal DNA, with Melanesian, Australian Aboriginal, and Papuan populations carrying an additional 2–5% Denisovan DNA, and evidence of admixture with at least one further \"super-archaic\" hominin lineage. The framework registers this record as mainstream context only and draws no population-level or genetic inference from it."],
+    ["meaning", "Descendants of Adam; in Jewish, Christian and Islamic tradition, all humanity"],
+    ["root", "Hebrew *adam*, “human being”"],
+    ["christian_groups", "Reported by Epiphanius about 375 CE; Bohemia, 1421"],
+    ["known_from", "Reports by opponents"],
+    ["pre_adamite_theory", "Isaac La Peyrère, *Prae-Adamitae* (1655)"],
+    ["later_misuse", "Defense of slavery and white supremacy"],
+    ["scientific_status", "No basis for separate or ranked human stocks"],
 ]
 +++
 
-The **Adamites**, in the Wheel of Heaven framework, are the distinct community of engineered humans synthesised by the Elohim during the *yom* 6 phase of the Earth project (the framework's reading places this in the Age of Leo, c. 11,010 – 8,850 BCE) and resident within the **Gan Eden** (the Garden of Eden) during the immediate post-synthesis phase. The framework reads the Adamites as the original engineered human population — the *adam* of Genesis 1:26–2:7, philologically named for the Hebrew *adamah* ("earth, soil") — designed in the biological image of the Elohim and adapted for the specific terrestrial conditions of the antediluvian world (the broader pre-deluge supercontinent treated in the [Pangaea](../pangaea/) entry). The framework reads the subsequent Eden narrative (Genesis 3) as the **disclosure episode**: a faction of the creators — the *Serpent* of the canonical text — revealed withheld knowledge to the Adamites and was exiled for it. {% <claim type="framework" id="woh-claim-0019"> %}Through the antediluvian age the Adamites lived in contact with that exiled faction, whose members took wives among the daughters of men (Genesis 6:1–2; TBWTT-2:50–51); the resulting **hybrid lineages** are part of what the Flood decision was taken against.{% </claim> %} The framework connects those unions to the Genesis 6:1–4 *bnei ha-Elohim*–*bnot ha-adam* passage (the "sons of God" and the "daughters of men") and the broader Watcher / Nephilim tradition developed in 1 Enoch and other Second Temple-period apocalyptic literature.
+**Adamites** is a name with three separate histories.
+In its widest sense it means the descendants of Adam, who in Jewish, Christian and Islamic tradition are all human beings.
+From the fourth century CE, church writers used it for Christian groups said to worship naked in imitation of {% <wiki slug="adam-and-eve"> %}Adam and Eve{% </wiki> %}.{{ <cite id="1" text="[1]" title="Havey, Adamites" /> }}
+From the seventeenth century, it also marked off Adam's descendants from the “Pre-Adamites”, people supposed to have lived before him.{{ <cite id="2" text="[2]" title="Popkin, La Peyrère" /> }}
 
-The Adamites of the framework's reading should not be confused with the **early Christian sect** of the same name (the **Adamians**, active principally in North Africa from the 2nd through 4th centuries CE), which practised ritual nudity in imitation of pre-Fall Adam and which is treated separately in the historical-disambiguation section below. The two are unrelated phenomena that happen to share an English-language designation derived from the same Hebrew etymological root.
+The naked worshipers are known almost entirely from their opponents.
+Epiphanius of Salamis, who described them about 375 CE, admitted that he had never met one.{{ <cite id="3" text="[3]" title="Epiphanius, Panarion 52" /> }}
 
-The corpus's broader treatment of the *adam* material distributes across multiple entries. The [Adam and Eve](../adam-and-eve/) entry treats the founding figures of the Adamite community as biographical-mythological persons; the present entry treats the broader community as a people group and engages the population-historical questions (synthesis, hybridisation, descent, eventual assimilation into the broader post-deluge human population). The [Eden](../eden/) entry treats the geographic-operational substrate; the [Genesis](../genesis/) entry treats the source-tradition material that preserves the Adamite history; the [Pantropy](../pantropy/) entry treats the technical-scientific frame of the original synthesis. The present entry's specific focus is the Adamites *as a community* — the population's origin, distinctive characteristics, internal history (particularly the Serpent's disclosure and the exile-era unions), and eventual integration into the broader human descent.
+The idea of people before Adam was made famous by the French writer Isaac La Peyrère in 1655.
+In the nineteenth century others turned it into the claim that Black people and American Indians were not Adam's children, and it served to defend slavery and white supremacy.{{ <cite id="2" text="[2]" title="Popkin, La Peyrère" /> }}{{ <cite id="4" text="[4]" title="Maas, Preadamites" /> }}{{ <cite id="5" text="[5]" title="Livingstone, Adam's Ancestors" /> }}
+That division has no basis in science: humans “cannot be divided into biologically distinct subcategories”.{{ <cite id="6" text="[6]" title="American Society of Human Genetics 2018" /> }}
 
-## Etymology
+## Name
 
-The English term **Adamites** is formed from the Hebrew *adam* (<span class="hebrew">אָדָם</span>) plus the English collective-formative suffix *-ites* (used for designating people groups, as in *Israelites*, *Hittites*, *Canaanites*, *Moabites*). The etymological weight falls on the underlying Hebrew root.
+The name is formed from the Hebrew *adam* (<span class="hebrew">אָדָם</span>), “human being”.
+Genesis 2:7 plays on *adam* and *adamah*, “ground”, but the actual origin of the word is uncertain.{{ <cite id="skinner-genesis-icc" text="[7]" title="Skinner, p. 56" /> }}
+In {% <wiki slug="genesis"> %}Genesis{% </wiki> %} 2–4 it usually carries the article, “the human”, and in chapter 5 it is a personal name, though 5:2 still gives it to male and female together.
+The Hebrew for human beings in general is *benei adam*, “children of Adam”.{{ <cite id="8" text="[8]" title="Callender, Adam" /> }}
 
-The Hebrew **<span class="hebrew">אָדָם</span>** (*adam*) derives from the triliteral root **<span class="hebrew">א-ד-ם</span>** (*ʾ-d-m*) and is connected to a cluster of cognate terms within Hebrew and the broader Proto-Semitic linguistic family:
+The Christian groups were called *Adamianoi* in Greek and *Adamiani* in Latin, in English also “Adamians”.
+Isidore of Seville explained the name in the early seventh century: “they imitate the nakedness of Adam”.{{ <cite id="9" text="[9]" title="Isidore, Etymologies 8.5.14" /> }}
 
-- **<span class="hebrew">אֲדָמָה</span>** (*adamah*) — "earth, soil, ground." The dominant philological connection in the Hebrew tradition itself: Genesis 2:7 explicitly connects the formation of *adam* from the *adamah* ("YHWH Elohim formed *adam* from the dust of the *adamah*"). The Hebrew popular etymology is therefore *adam = earthling, of the earth*. The same connection appears in Genesis 3:19 in the divine pronouncement after the Eden event: "for dust you are, and to dust you shall return."
-- **<span class="hebrew">אָדֹם</span>** (*adom*) — "red, reddish." The connection here is to the colour of the *adamah* in the Levantine and Mesopotamian regions, which is substantially red ochre. The terra rossa soils of the broader Mediterranean basin produce the visual association between *adam*, *adamah*, and the red colour. The Hebrew Bible's Esau / Edom material (Genesis 25:25, where Esau is described as red and is renamed *Edom* "Red") plays on the same etymological cluster.
-- **<span class="hebrew">דָּם</span>** (*dam*) — "blood." The same triliteral root produces *dam*, and the connection between the redness of blood, the redness of the soil, and the formation of *adam* from the soil produces a multilayered semantic field. The Genesis 4:10 passage on Abel's blood crying out from the *adamah* preserves the connection.
-- **Akkadian *admu*** — variously rendered "child" or "blood relative." The connection between the Akkadian and Hebrew forms supports a Proto-Semitic origin of the root.
+## Descendants of Adam
 
-The corpus's adopted philological reading treats *adam* as preserving the literal meaning "**earthling, of the earth**" — appropriate to a population engineered for the specific terrestrial environment by the Elohim. The framework's broader work on [Pantropy](../pantropy/) develops this reading: the Adamites are *of the earth* in the precise sense that they are the Elohim's pantropic adaptation for the specific Earth conditions (gravity, atmospheric composition, hydrosphere, biosphere). The Hebrew popular etymology preserved in Genesis 2:7 is, on the framework's reading, the source-tradition recognition of this engineered-for-Earth status.
+Genesis 5 opens as “the record of the begettings of Adam” ({% <libref book="genesis-woh" chapter={5} verse={1}> %}5:1{% </libref> %}) and leads in ten generations to {% <wiki slug="noah"> %}Noah{% </wiki> %}.
+Adam fathers Seth “in his own likeness, after his own image”, and then other “sons and daughters” ({% <libref book="genesis-woh" chapter={5} verse={3}> %}5:3–4{% </libref> %}).
+After the {% <wiki slug="great-flood"> %}Flood{% </wiki> %} the builders of {% <wiki slug="babel"> %}Babel{% </wiki> %} are still “the sons of the human” ({% <libref book="genesis-woh" chapter={11} verse={5}> %}11:5{% </libref> %}).{{ <cite id="genesis" text="[10]" title="Genesis 1–5; 11:5" /> }}
+In Psalm 33 the phrase covers everyone: “From the heavens YHWH looks down; he sees all the sons of the human” ({% <libref book="psalms-woh" chapter={33} verse={13}> %}33:13{% </libref> %}).
 
-The Hebrew *adam* is used in the Bible in both **personal** and **collective** senses. In Genesis 1:26-27, *adam* is plural in reference ("let *us* make *adam* in our image... male and female he created them"). In Genesis 2:7-25, *adam* shifts toward the personal sense (an individual figure named Adam). In Genesis 5:1-5, both senses are present (the genealogy of the *adam* community and the specific figure Adam, who lives 930 years). The Hebrew Bible's *bnei adam* ("sons of *adam*") is the standard collective term for humanity in subsequent passages. The framework's reading preserves the collective sense as primary: the Adamites are the engineered population, with the individual figure Adam as the named representative or founder of the community.
+Some details in Genesis later suggested other people.
+Humans are made twice, in 1:26–27 and again in 2:7.
+Cain fears that “anyone who finds me will kill me” ({% <libref book="genesis-woh" chapter={4} verse={14}> %}4:14{% </libref> %}), and he has a wife whose origin is not told ({% <libref book="genesis-woh" chapter={4} verse={17}> %}4:17{% </libref> %}).
+The {% <wiki slug="book-of-jubilees"> %}Book of Jubilees{% </wiki> %}, from the second century BCE, answers that he married his sister ({% <libref book="jubilees-woh" chapter={4} verse={9}> %}4:9{% </libref> %}).{{ <cite id="book-of-jubilees" text="[11]" title="Jubilees 4:9" /> }}
+Modern scholars explain the double creation by two accounts that, in the words of the biblical scholar Konrad Schmid, “likely originated independently”.{{ <cite id="12" text="[12]" title="Schmid 2023" /> }}
 
-The corpus's [List of etymological readings](../list-of-etymological-readings/) develops the *adam* / *adamah* / *adom* / *dam* etymological cluster in further detail; the present entry establishes the philological foundation on which the framework's broader reading of the Adamites depends.
+Later tradition drew equality from the common ancestor.
+The Mishnah, compiled about 200 CE, says that Adam was created alone “for the sake of peace among men, that one might not say to his fellow, ‘My father was greater than thine’”.{{ <cite id="13" text="[13]" title="Sanhedrin 37a" /> }}
+In the Acts of the Apostles, from the late first century CE, Paul tells the Athenians that God “made of one every nation of men” ({% <libref book="acts" chapter={17} verse={26}> %}17:26{% </libref> %}).{{ <cite id="acts-of-the-apostles" text="[14]" title="Acts 17:26" /> }}
+The Qur'an, from the seventh century, addresses its hearers as “children of Adam”, *bani Adam* (7:26), and tells them that God created them “of a male and a female” and divided them into peoples and tribes “that ye might have knowledge one of another” (49:13).{{ <cite id="15" text="[15]" title="The Koran, Rodwell, 7:26–27; 49:13" /> }}
+It also says that the jinn, beings of fire, were created before humans ({% <libref book="quran-woh" chapter={15} verse={27}> %}15:27{% </libref> %}).{{ <cite id="the-qur-an" text="[16]" title="Qur'an 15:26–27" /> }}
 
-## The Christian Adamite sect (historical disambiguation)
+## The Christian Adamites
 
-Before treating the framework's reading of the Adamites, it is important to disambiguate the term from the **early Christian sect** of the same name. The framework's Adamites and the Christian Adamites are unrelated phenomena that share an English designation only through common dependence on the Hebrew *adam*; the sect is treated here for disambiguation.
+### Epiphanius and later church writers
 
-The **Adamites** (also called **Adamians**) were an early Christian sect reportedly active principally in **North Africa** from the **2nd through 4th centuries CE**, with possibly some presence in the eastern Mediterranean (Cyprus, Cilicia, Syria). The principal historical sources for the sect are the writings of early Christian heresiologists — **Epiphanius of Salamis** in his *Panarion* (c. 374–377 CE), **Augustine of Hippo** in his *De Haeresibus*, and **Theodoret of Cyrrhus** in his *Compendium of Heretical Fables*. The accounts are substantially uncertain: Epiphanius himself acknowledged that he knew of the Adamites only from hearsay, and the heresiological accounts vary in their characterisation of the sect (Theodoret emphasised promiscuity and connection to the Carpocratian Gnostic tradition; Epiphanius emphasised asceticism). Modern scholarship treats the heresiological accounts with caution; the historical reliability of the sect's specific practices is contested.
+Epiphanius, bishop of Salamis in Cyprus, attacked the group in his *Panarion*, a catalog of heresies written about 374 to 377 CE.
+He reports that they met in heated rooms, undressed at the door and held their readings and services naked, men and women together.
+They called themselves celibate, considered their church to be Paradise, and expelled a sinner as an “Adam” who had eaten from the tree.
+He also says where he got this: from what many people told him, since he had found nothing in writing, had met no such people, and did not know whether the group still existed.{{ <cite id="3" text="[3]" title="Epiphanius, Panarion 52" /> }}
 
-The sect's distinctive features, as preserved in the heresiological tradition:
+Augustine of Hippo listed the group in his work on heresies in the early fifth century.
+Theodoret of Cyrrhus, in the middle of the century, tied it to the Carpocratians, a Gnostic school accused of sexual license.
+Others have taken its members for ascetics who hoped to overcome desire.{{ <cite id="1" text="[1]" title="Havey, Adamites" /> }}
+Nothing written by the group is known that could decide between these pictures.
 
-- **Ritual nudity** during worship services, interpreted as a return to the pre-Fall innocence of Adam and Eve
-- The community's worship space designated as "**Paradise**"
-- Members addressed each other as "**Adam**" and "**Eve**"
-- **Antinomian** commitments — the view that the sect's members had transcended the moral law through their return to pre-Fall innocence
-- **Heated rooms** for worship to permit nude services without discomfort
-- **Rejection of marriage** in some accounts (an ascetic-extreme reading) or **free love** in other accounts (a libertine-extreme reading)
+### Bohemia, 1421
 
-The sect's specific origin is contested. Theodoret connected the Adamites to the Carpocratian Gnostic tradition; other accounts treat them as extreme ascetics influenced by broader 2nd-3rd-century Christian renunciation traditions. The sect appears to have substantially declined by the 4th century, though Epiphanius's relatively late description (c. 374-377 CE) suggests some continuing presence.
+The name was later attached to medieval dissenters such as the Brethren of the Free Spirit, and most famously to a group in the Hussite wars, the religious wars of fifteenth-century Bohemia.{{ <cite id="1" text="[1]" title="Havey, Adamites" /> }}{{ <cite id="17" text="[17]" title="Gibson 1973" /> }}
+Early in 1421 several hundred radicals who denied Christ's presence in the eucharist had to leave the town of Tábor.
+Many were burned, and a few dozen survivors settled on an island in the river Nežárka.
+That October the Hussite commander Jan Žižka and local lords, provoked by reported raids on nearby villages as well as by the group's teaching, attacked the island and had them killed or burned.{{ <cite id="18" text="[18]" title="Čornej 2021" /> }}
 
-The Adamite designation was subsequently revived for later European groups. The most significant later revival was the **Bohemian Adamites**, an offshoot of the Hussite Taborite movement active from approximately **1419 CE** in the early phases of the Hussite Wars. The Bohemian Adamites took to public nudity, communal property, and a substantially antinomian theological position; they were suppressed by Hussite leader **Jan Žižka** in 1421 CE. Subsequent occasional revivals of the Adamite designation occurred in the Netherlands and elsewhere in late-medieval and early-modern Europe, generally as heresiological labels applied to communities accused of nude or libertine worship practices.
+Whether they worshiped naked has been disputed for centuries.
+The Czech historian Petr Čornej, who reexamined the sources in 2021, concludes that the group existed and practiced free sexual relations on religious grounds.
+The best-informed witnesses, Jakoubek of Stříbro and Petr Chelčický, do not mention ritual nudity, and he considers it very doubtful.
+He calls the charges of incest and child abuse “blatant lies”, spread by Catholic and Hussite propaganda that drew on inquisition records and older literary themes.{{ <cite id="18" text="[18]" title="Čornej 2021" /> }}
 
-None of these historical Adamite phenomena — the 2nd-4th century North African sect, the 15th-century Bohemian Adamites, the various later revivals — bear any meaningful connection to the framework's Adamites. The shared designation reflects only the common dependence on the Hebrew *adam* and the broader cultural significance of the Adamic figure in subsequent Western religious tradition. The framework treats the early Christian sect and its later revivals as a separate phenomenon and engages it here principally for disambiguation.
+### Later images
 
-## In Jewish, Christian, and Islamic tradition
+In London, *The Adamites Sermon* (1641) claimed to print the words of a naked preacher caught in Marylebone Park.
+The historian David Cressy found no trace of the preacher or the arrest in the court records and reads it as satire.{{ <cite id="19" text="[19]" title="The Adamites Sermon, with Cressy" /> }}
+In 1947 the German art historian Wilhelm Fraenger proposed that Hieronymus Bosch painted *The Garden of Earthly Delights* (about 1500) for Adamites.
+Another art historian, Walter S. Gibson, answered in 1973 that “we have no evidence that Bosch was ever an Adamite”.{{ <cite id="17" text="[17]" title="Gibson 1973" /> }}
 
-The mainstream Abrahamic-tradition reading of *adam* and the Adamites concerns the Hebrew Bible's Genesis 1–5 narrative material and its extensive subsequent interpretive elaboration. The mainstream readings are substantially different from the framework's reading; the framework's adopted position engages the same source-tradition material but interprets it through the corpus's broader interpretive frame.
+## Adamites and Pre-Adamites
 
-### The Genesis 1–5 source material
+### Forerunners
 
-The principal source-tradition material is concentrated in Genesis 1–5, with substantial relevant material in Genesis 6:1–4:
+Ancient and medieval believers knew of nations that claimed histories longer than the Bible allows.
+Augustine rejected such records in the *City of God* (completed 426), and held that anyone born a rational mortal, whatever their color or shape, “springs from that one protoplast”, the first man.{{ <cite id="city-of-god" text="[20]" title="Augustine, City of God 12.10; 16.8" /> }}
+In Judah Halevi's *Kuzari* (about 1140) a rabbi dismisses the *Nabataean Agriculture*, a book that names men believed to have “lived before Adam”.{{ <cite id="21" text="[21]" title="Kuzari 1:61" /> }}
 
-- **Genesis 1:26-27**: the synthesis of *adam* in the divine image, with the plural deliberative ("let us make *adam* in our image, after our likeness") and the dominion language
-- **Genesis 2:4–25**: the more detailed second account of the formation of *adam* from the *adamah*, the planting of the Gan Eden, the formation of Chavah (Eve) from the side of Adam, the institutional protocols of the Garden
-- **Genesis 3:1–24**: the Serpent's contact with Chavah, the eating of the fruit of the tree of knowledge of good and evil, the immediate consequences (the discovery of nakedness, the consequences for the Serpent / for Chavah / for Adam), the expulsion from the Garden and the cherubim placed at the entrance
-- **Genesis 4:1–26**: the immediate post-Eden generation — Cain, Abel, the Cain-Abel conflict, the establishment of Cain's city, the early genealogy through Seth
-- **Genesis 5:1–32**: the extended antediluvian genealogy through Seth — the long-lived figures (Methuselah at 969 years being the longest), the broader Adamic descent through to Noah
-- **Genesis 6:1–4**: the *bnei ha-Elohim*–*bnot ha-adam* passage — the "sons of God" taking the "daughters of men" as wives, the resulting **Nephilim** ("fallen ones" or "giants"), and the broader corruption of humanity that motivates the deluge
+### La Peyrère
 
-The Genesis material has been the subject of substantially extensive subsequent interpretation across the Jewish, Christian, and Islamic traditions, with each tradition developing distinctive readings.
+Isaac La Peyrère (1594 or 1596 to 1676), a Calvinist from Bordeaux, made the idea a system.
+His *Prae-Adamitae* appeared in Latin in 1655 and in English, as *Men Before Adam*, in 1656.{{ <cite id="2" text="[2]" title="Popkin, La Peyrère" /> }}
+It assigns the humans of Genesis 1 to the Gentiles and the Adam of Genesis 2 to the Jews: “Adam was the first and father of the Jews, not of all men”.
+It argues from Paul's words on sin before the law ({% <libref book="romans" chapter={5} verse={12}> %}Romans 5:12–14{% </libref> %}), from the long histories of Chaldeans, Egyptians and Chinese, and from the story of Cain, and it limits the Flood to the land of the Jews.{{ <cite id="22" text="[22]" title="Men Before Adam, Discourse and books 3–4" /> }}
 
-### Jewish tradition
+He did not rank the two by substance: God, he wrote, framed all men “of the same matter, of the same earth”.{{ <cite id="22" text="[22]" title="La Peyrère, Men Before Adam, Discourse, chapter 25" /> }}
+His aim was religious, according to the historian of philosophy Richard H. Popkin: he expected the Messiah to come for the Jews, and Jews and Christians to unite.
+His book was banned and burned, and he recanted before the pope.{{ <cite id="2" text="[2]" title="Popkin, La Peyrère" /> }}
+Critics answered from Genesis itself, where there was “no human to work the ground” before Adam ({% <libref book="genesis-woh" chapter={2} verse={5}> %}2:5{% </libref> %}) and Eve is “the mother of all living” ({% <libref book="genesis-woh" chapter={3} verse={20}> %}3:20{% </libref> %}).{{ <cite id="4" text="[4]" title="Maas, Preadamites" /> }}
 
-The classical Jewish tradition's reading of Adam and the Adamites is substantial. The principal interpretive traditions include:
+### Racist use and its rejection
 
-- The rabbinic tradition (Talmudic and Midrashic literature) — which develops extensive elaborations of the Eden narrative, the question of Adam's original stature and condition, the figures of **Lilith** (in some traditions Adam's first wife before Eve), the broader theological significance of the Fall, the relationship between Adam and the subsequent human population
-- The medieval Jewish philosophical tradition (particularly Maimonides) — which substantially de-emphasises the literal-historical reading in favour of philosophical-allegorical interpretations
-- The Kabbalistic tradition (particularly the Zohar, c. 1280s) — which develops complex theological-cosmological readings of Adam as a cosmic figure (the *Adam Kadmon*, "Primordial Adam") with the terrestrial Adam as a derivative reflection
-- The Hassidic and subsequent Jewish theological traditions, which continue to engage the Adamite material in multiple registers
+In the nineteenth century the theory was used to rank peoples.
+The Irish lawyer Dominick M'Causland, in *Adam and the Adamite* (1864), translated the Hebrew for “the human” as “the Adamite”, made him the forefather of the “Caucasian race” alone, and called the other peoples inferior.{{ <cite id="23" text="[23]" title="M'Causland, preface and pp. 168–171" /> }}
+In 1867 Buckner H. Payne of Nashville, writing as “Ariel”, denied that Black people descended from Adam or had souls.{{ <cite id="24" text="[24]" title="Payne 1867" /> }}
+The American geologist Alexander Winchell, in *Preadamites* (1880), kept a common origin for all humans, yet gave a chapter to the supposed inferiority of Black people.{{ <cite id="25" text="[25]" title="Winchell, preface and chapter 16" /> }}
 
-The Jewish tradition has substantially preserved the *collective* sense of *adam* alongside the *individual* sense: the Adamites are both the individual figure Adam and his immediate family and the broader human descent.
+Frederick Douglass, who had escaped from slavery, had already answered such theories in 1854.
+Nearly all American advocates of separate origins, he said, also claimed a right “to enslave and oppress the African”.
+Against them he set the words of Acts, that God “has made of one blood all nations of men”.{{ <cite id="26" text="[26]" title="Douglass 1854" /> }}
 
-### Christian tradition
+Since the twentieth century the white supremacist and antisemitic movement Christian Identity has taught that only “Aryans” descend from Adam and, in its dominant form, the libel that Jews descend from Satan.{{ <cite id="27" text="[27]" title="Barkun 1990, pp. 123–124" /> }}
+The geographer David N. Livingstone traced the whole history in *Adam's Ancestors* (2008).{{ <cite id="5" text="[5]" title="Livingstone, Adam's Ancestors" /> }}
+The scholar of religion J. David Pleins, reviewing it, notes that secular anthropologists of the nineteenth century ranked peoples in the same way without any appeal to Adam.{{ <cite id="28" text="[28]" title="Pleins 2009" /> }}
 
-The Christian tradition's reading of Adam and the Adamites is substantially shaped by the **Pauline doctrine of original sin**. Romans 5:12-21 develops Adam as the figure through whom sin entered the world, with Christ as the "second Adam" through whom redemption is offered ("for as in Adam all die, even so in Christ shall all be made alive," 1 Corinthians 15:22). The Augustinian elaboration of this doctrine, developed in *De Civitate Dei* and *De Peccatorum Meritis et Remissione* in the early 5th century, established the substantially distinctive Christian reading of the Adamite community as the locus of inherited fallenness transmitted through biological descent.
+Science supports none of these claims.
+All living people belong to one species, *Homo sapiens*, which arose in Africa about 300,000 years ago.{{ <cite id="29" text="[29]" title="Smithsonian, Homo sapiens" /> }}
+The American Society of Human Genetics states that there can be “no genetics-based support for claiming one group as superior to another”.{{ <cite id="6" text="[6]" title="American Society of Human Genetics 2018" /> }}
 
-The Christian tradition has substantially varied across denominations and periods on the literal-historical reading of the Adamic material. The early modern period saw substantial debates about the relationship between the Adamic narrative and the emerging scientific evidence (particularly the geological time scale, the broader evolutionary record). The contemporary Christian engagement with the Adamic material spans from strict historical-literal positions (young-earth creationism, the broader literal-Adam tradition) to substantially symbolic-allegorical positions (the *figural* reading favoured in much mainline Protestant and Catholic theology), with various intermediate positions.
+## In Wheel of Heaven
 
-### Islamic tradition
+The Raëlian books do not use the word “Adamites”.
+*The Book Which Tells the Truth* (1974) says that several teams of the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}, the human-like creators of life, each made people ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={25}> %}2:25{% </libref> %}).
+Wheel of Heaven reads Adam, made at {% <wiki slug="eden"> %}Eden{% </wiki> %} ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={28}> %}2:28–39{% </libref> %}), as the beginning of one people among several, where tradition makes him the father of all.{{ <cite id="the-book-which-tells-the-truth" text="[30]" title="The Book Which Tells the Truth 2:25–55" /> }}
+{% <claim type="framework" id="woh-claim-0019"> %}It reads the generations from Adam to Noah as the memory of a growing human civilization in contact with the exiled creators{% </claim> %}, and has used “Adamites” as a name for its people and for no one now living.
+It places the first humans at the threshold of the Age of Leo (11,010 to 8,850 BCE), on Yahweh's words that they “were created some 13,000 years ago” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={208}> %}*Let's Welcome the Extraterrestrials* 2:208{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[31]" title="Let's Welcome the Extraterrestrials 2:208" /> }}
+Science finds a single origin in Africa, about 300,000 years ago.{{ <cite id="29" text="[29]" title="Smithsonian, Homo sapiens" /> }}
 
-The Islamic tradition treats **Ādam** (Arabic *آدَم*) as the first prophet and the first human, with substantial Qur'anic material on the figure (Surahs 2, 7, 15, 17, 18, 20, and others). The Islamic reading differs from the Christian reading in several important ways: the Qur'anic Ādam is forgiven by God after the Eden disobedience (Surah 2:37) rather than transmitting an inherited sin to his descendants; the Iblīs / Shayṭān figure (the Islamic equivalent of the Serpent) is identified with the rebellious Jinn rather than a general evil principle; the broader Islamic anthropology is substantially different from the Augustinian-Christian framework. The Islamic Adam-tradition has substantial subsequent elaboration in the *qiṣaṣ al-anbiyāʾ* ("stories of the prophets") tradition and in Sufi mystical engagement.
-
-### The historical-critical question
-
-Contemporary academic historical-critical scholarship engages the Genesis 1–11 material as a composite text composed across an extended period (the documentary hypothesis: J, E, P, with the Adamic material principally from J and P sources) and as preserving a complex relationship with the broader Ancient Near Eastern mythological tradition (the Mesopotamian *Atrahasis* and *Enuma Elish*, the broader West Semitic creation traditions, the Egyptian primordial-creation material). The mainstream-academic position treats the Adamic narrative as a substantially literary-mythological text with significant but indirect relationship to historical events.
-
-The framework's adopted position engages this academic-historical work while reading the source-tradition material as preserving operational content about specific historical events. The corpus's broader interpretive method (developed in the [List of exegetic readings](../list-of-exegetic-readings/) and related entries) treats the source-tradition material as historiographic evidence subject to interpretive recovery rather than as either literal-historical narrative or as purely mythological composition.
-
-## In the Wheel of Heaven framework
-
-The framework's reading of the Adamites develops the corpus's broader interpretive position. The principal claims:
-
-- The Adamites are the **engineered human population** synthesised by the Elohim during the *yom* 6 phase
-- The Adamites lived within the **Gan Eden** during the immediate post-synthesis phase as the operational substrate of the broader Elohim-human project
-- A faction of the creators (the Serpent of the canonical text) disclosed withheld knowledge to the Adamites and was exiled for it
-- After the expulsion, the exiled creators took wives among the daughters of men, and the children of those unions lived among the antediluvian population (Genesis 6:1–4; TBWTT-2:50–55)
-- The post-Eden Adamite population, including the offspring of those unions, continued through the antediluvian period
-- At the Flood a couple of each human race was preserved and each race was returned to its place of creation (TBWTT-2:62, 2:68); the Adamite line is one of them
-
-### The Adamites as engineered population
-
-The framework's reading of the Adamites as the original engineered human population draws on the corpus's broader work in the [Pantropy](../pantropy/), [Synthetic biology](../synthetic-biology/), [Synthetic genomics](../synthetic-genomics/), and [Life engineering](../life-engineering/) entries. The principal claims:
-
-- The Adamites were synthesised by the Elohim through deliberate genetic engineering operations placed by the corpus in the Age of Leo (c. 11,010 – 8,850 BCE). The corpus anchors the creation of the finalised first humans at **666 generations** before the 1945 nuclear threshold — at roughly twenty years per generation, some 13,320 years, placing it near the **Virgo–Leo precessional boundary at c. 11,375 BCE**, the date developed in the [Number of Man](../number-of-man/) entry from Vorilhon's *Let Us Welcome the Extra-Terrestrials* (1979). The recurrent ~25,000-year figure of the source material is a distinct quantity — the age of Yahweh, president of the Council of the Eternals, and the measure of the Elohim's technological lead over present humanity — not the synthesis date; the Elohim's Earth project itself opens earlier, at roughly 22,000 years ago (the Capricorn-age beginning, c. 21,810 BCE)
-- The Adamites were made in the Elohim's image (Genesis 1:26; TBWTT-2:27), on an improved primate model (TBWTT-5:62); the canon specifies no genetic starting material
-- The engineering occurred on the antediluvian supercontinent (Pangaea on the framework's reading, treated in the [Pangaea](../pangaea/) entry), with the Gan Eden as the specific operational site for the immediate post-synthesis phase
-- The Adamites' distinctive cognitive capabilities (the "super-Sapiens" character described in the Biglino reading) reflect the engineering's specific targets — cognitive systems appropriate to operational interaction with the Elohim engineers
-- The Adamites' biological condition included the specific features of the pre-Fall Edenic state preserved in the source-tradition material (extended lifespan, distinctive cognitive features, the broader "nakedness without shame" condition)
-
-### The Gan Eden phase
-
-The framework's reading of the Eden phase treats the Gan Eden as a specific operational site within the broader Eden region. The principal features:
-
-- The Gan Eden is read by the framework as an **engineered enclosure** — Biglino's reading of "a 'fenced and protected garden'" preserved as the literal architectural-engineering content of the Gan Eden specifications
-- The Adamites' residence within the Gan Eden was under specific operational protocols established by the Elohim
-- The trees of the Gan Eden — the **Tree of Life** and the **Tree of Knowledge of Good and Evil** — are read by the framework as preserving operational content about specific biological-engineering capabilities of the Elohim that were withheld from direct Adamite access during the immediate post-synthesis phase
-- The Elohim's daily presence in the Gan Eden (the Genesis 3:8 "voice of YHWH Elohim walking in the garden in the cool of the day") preserves operational content about sustained operational supervision during this phase
-
-The dedicated [Eden](../eden/) entry develops the operational reading of the Gan Eden in further detail; the present entry registers the framework's reading of the Adamites as the population resident within the Gan Eden during the relevant phase.
-
-### Biglino's reading: the Adamites as super-Sapiens
-
-The Italian biblical philologist **Mauro Biglino**, in his work on the Hebrew Bible (developed in *La Bibbia non è un libro sacro* 2012, *The Naked Bible* 2022 with Giorgio Cattaneo, and subsequent works), provides a distinctive reading of the Adamites that the framework's broader position substantially incorporates. Biglino's reading, drawing on his decade of work translating Hebrew Bible texts for the Edizioni San Paolo Catholic publishing house, treats the Adamites as a specifically engineered population:
-
-> Anyone familiar with his work knows exactly what he is referring to, namely the cloning that Genesis, allegedly, talks about to explain the appearance of the Adamites. This was a 'special' community of particularly intelligent super-Sapiens able to understand the orders of the Elohim, the Lords of the Gan Eden, later improperly renamed the Garden of Eden.
->
-> — Excerpt from Mauro Biglino and Giorgio Cattaneo (2022), *The Naked Bible: The Truth About the Most Famous Book in History*, p. 21
-
-Biglino's reading frames the Adamites as a distinctive sub-population within the broader contemporary *Homo sapiens* community of the late Pleistocene period — a specifically engineered group with cognitive capabilities adapted for operational interaction with the Elohim. The framework's broader reading is consistent with Biglino's position: the Adamites are not coextensive with all *Homo sapiens* of the period but are the specifically engineered sub-population on which the Elohim project focused. The relationship between the Adamites and the broader contemporary human population is treated as one of the framework's open questions (registered in the open-questions section below).
-
-### The Serpent contact event
-
-The framework's most distinctive reading concerns the **Serpent contact event** preserved in Genesis 3. The mainstream Christian-tradition reading treats Genesis 3 as the Fall narrative — the moment when human sin entered the world through Adam and Eve's disobedience to the divine commandment. The framework's reading is substantially different: the Serpent is read as a **rebellious Elohim faction**, and the "eating of the fruit" is read as a **figurative-philological compression** of a concrete contact event between the Adamite population and this rebellious faction.
-
-The principal framework claims:
-
-- The **Serpent** (Hebrew *nachash*, <span class="hebrew">נָחָשׁ</span>) of Genesis 3 is not a literal animal but a designation for a specific Elohim group operating in rebellion against the principal Elohim project leadership
-- The Hebrew *nachash* has substantial semantic complexity: the root *n-ḥ-sh* connects to "serpent" but also to "shining one, bright one" (the Hebrew *nechoshet* "bronze, copper, shining metal" shares the root) and to "divination, augury" (the verb *nichesh* "to practise divination"). The framework reads the Hebrew designation as preserving operational content about a luminous, shining figure rather than a literal reptile.
-- The 1 Enoch tradition's account of the **Watchers** (1 Enoch 6-16) — the *grigori*, the "watchers" who descended to Earth in rebellion against the divine project and engaged in reproductive contact with human women — is read by the framework as preserving content about the same rebellious-Elohim-faction phenomenon. The two-hundred Watchers led by **Shemyaza** (or Semjaza) and **Azazel** in the 1 Enoch tradition are connected to the Serpent of Genesis 3.
-- The Genesis 6:1-4 *bnei ha-Elohim*-*bnot ha-adam* passage — the "sons of God" taking the "daughters of men" as wives, producing the **Nephilim** ("fallen ones" or "giants") — is read by the framework as preserving content about the unions of the exiled creators with the daughters of men after the expulsion (TBWTT-2:50–51). The Genesis 3 narrative is the disclosure that led to the exile, not a reproductive event.
-- The "eating of the fruit of the tree of knowledge of good and evil" is read by the framework as a **philological compression** of the contact event. The "knowledge of good and evil" preserves operational content about the cognitive-cultural transfer that occurred through the contact — the Adamites' acquisition of operational knowledge previously withheld by the principal Elohim project leadership.
-
-### The hybridisation event and its descendants
-
-The **hybrid offspring** of the framework's reading belong to the exile era, not to the Eden episode: after the expulsion, the exiled creators took wives among the daughters of men (TBWTT-2:50–51) and had "exceptional children" by them (TBWTT-2:55). The principal claims:
-
-- The children of those unions lived among the antediluvian population and continued into subsequent generations
-- The Genesis 6:1-4 Nephilim narrative is read as preserving content about the exile-era unions of the creators exiled on Earth with the daughters of men, after the expulsion from the garden (TBWTT-2:50–55)
-- The deluge event (treated in the [Pangaea](../pangaea/) and [Deluge](../great-flood/) entries) is, in the canon, the home planet's decision to suppress its creation because scientific progress on Earth had become enormous and dangerous in its eyes (TBWTT-2:55–57); a couple of each human race was preserved aboard the Ark (TBWTT-2:62)
-
-### Connection to contemporary archaic admixture research
-
-Readers of the hybridisation material often raise **contemporary genomic research on archaic human admixture**. The mainstream scientific record now substantially establishes:
-
-- All non-African modern human populations carry approximately **1–4% Neanderthal DNA** as a result of admixture events approximately 50,000 years ago when anatomically modern humans migrating out of Africa encountered Neanderthal populations in Eurasia
-- **Melanesian, Australian Aboriginal, and Papuan populations** carry an additional approximately **2–5% Denisovan DNA** as a result of admixture with the Denisovan population (a distinct archaic hominin group identified principally from genetic and limited skeletal evidence from Denisova Cave in southern Siberia)
-- Some populations show evidence of admixture with at least one further **"super-archaic" hominin lineage** that diverged from the main hominin family earlier than Neanderthals and Denisovans
-- Direct genetic evidence has been recovered for **F1 hybrid individuals** between Neanderthal and Denisovan populations (the 2018 *Nature* paper on the Denisova 11 individual, the daughter of a Neanderthal mother and Denisovan father)
-
-The framework registers this record as mainstream science in its own terms. It does not identify the exile-era unions with any documented admixture event (the chronology and geography do not match), and it draws no population-level or genetic inference from the archaic-admixture record about any living population.
-
-### The post-deluge Adamite descent
-
-In the canon, the Ark carried, besides Noah, "a couple of each human race of the Earth" (TBWTT-2:62), and after the Flood "each human race was placed back in its place of creation" (TBWTT-2:68). Post-deluge humanity is therefore not a single Adamite line: the Adamite (Eden) line is one of the races preserved and returned. The principal claims:
-
-- The Genesis 10 Table of Nations preserves the principal post-deluge population divisions, with the descendants of Noah's three sons (Shem, Ham, Japheth) as the founding figures of the post-deluge peoples the narrative surveys; the canon itself has each race return to its place of creation (TBWTT-2:68)
-- Each preserved race resumed its history in its own place of creation, with substantial subsequent population history (the Ages of Cancer and Gemini, the broader Holocene population expansions)
-- The framework's reading is open on the question of whether subsequent contact events (the broader cross-cultural Watcher / *gandharva* / *yaksha* / other supernatural-being traditions) preserve content about continued post-deluge reproductive contact, or whether these traditions are derivative cultural transmissions from the antediluvian period
-
-## Connections to the broader framework
-
-The Adamites entry connects to a substantial number of other corpus entries.
-
-**Pantropy.** The dedicated [Pantropy](../pantropy/) entry treats the framework's specific reading of humans as the product of Elohim pantropic engineering. The Adamites are the principal target population of this engineering on the framework's reading.
-
-**Synthetic biology, synthetic genomics, life engineering.** The dedicated [Synthetic biology](../synthetic-biology/), [Synthetic genomics](../synthetic-genomics/), and [Life engineering](../life-engineering/) entries treat the technical-scientific frame of the original synthesis. The Adamites are the principal historical instance of this technology's application on the framework's reading.
-
-**Genesis and Eden.** The dedicated [Genesis](../genesis/) and [Eden](../eden/) entries treat the source-tradition material that preserves the Adamite history. The present entry is the people-group correlate of the broader Genesis-Eden material.
-
-**Adam and Eve.** The dedicated [Adam and Eve](../adam-and-eve/) entry treats the founding figures of the Adamite community as biographical-mythological persons. The present entry treats the broader community.
-
-**The Serpent / Nachash.** The dedicated [Serpent](../serpent/) entry (Hebrew *nachash*) develops the framework's reading of the Serpent as a rebellious Elohim faction. The present entry registers the Serpent's role in the Adamite history.
-
-**The Nephilim and the Watchers.** The dedicated [Nephilim](../nephilim/) and [Watchers](../watchers/) entries develop the framework's reading of the Genesis 6:1-4 and 1 Enoch material. The present entry registers the connection to the exile-era unions.
-
-**Pangaea and the Deluge.** The dedicated [Pangaea](../pangaea/) and [Deluge](../great-flood/) entries treat the broader antediluvian world and its catastrophic end. The Adamites are the population whose history occurred on Pangaea and which was substantially restructured by the deluge.
-
-**The Forerunners and Elohim.** The dedicated [Forerunners](../forerunners/) and [Elohim](../elohim/) entries treat the broader chain-of-designers in which the Adamites are the most recent product. The framework reads the Adamites as the latest instance of the broader cosmic-pluralism propagation pattern (treated in the [Cosmic pluralism](../cosmic-pluralism/) entry).
-
-**The Age of Leo.** The dedicated [Age of Leo](../../timeline/age-of-leo/) entry treats the precessional period in which the Adamite synthesis occurred on the framework's reading.
-
-## Open questions
-
-The Adamites entry surfaces several open questions for the framework's broader interpretive work.
-
-- **The relationship between the Adamites and the broader contemporary human population.** The framework's adopted reading is that the Adamites were a specifically engineered sub-population within the broader contemporary *Homo sapiens* community. The relationship between the Adamites and the surrounding population — whether the broader population was eventually absorbed into the Adamite descent, whether the broader population continued in parallel, whether the surrounding populations themselves had distinctive engineering histories — is treated as open.
-- **The specific identity of the Serpent / rebellious Elohim faction.** The framework reads the Serpent of Genesis 3 as a designation for a specific Elohim group operating in rebellion against the principal Elohim project leadership. The specific identification — the number and identity of the rebellious figures, the operational reasons for the rebellion, the eventual fate of the rebellious faction — is treated as open. The 1 Enoch tradition provides additional content (the named Watchers, the specific operational details) that may permit more developed readings.
-- **The post-deluge continuation of contact patterns.** Whether the framework's reading restricts the Watcher-Adamite reproductive pattern to the antediluvian period, or whether the cross-cultural supernatural-being traditions (Greek demigods, Hindu *gandharvas*, Norse *jotnar*, etc.) preserve content about continued post-deluge contact, is treated as open.
-- **The Biglino reading and the broader framework.** Biglino's reading of the Adamites as "super-Sapiens" within the broader *Homo sapiens* community is consistent with the framework but distinguishable from it. The specific relationship between the Biglino position and the corpus's broader interpretive framework is treated as one of the entry's open questions.
-
-## See also
-
-- [Adam and Eve](../adam-and-eve/)
-- [Eden](../eden/)
-- [Genesis](../genesis/)
-- [Serpent](../serpent/)
-- [Nephilim](../nephilim/)
-- [Watchers](../watchers/)
-- [Pangaea](../pangaea/)
-- [Deluge](../great-flood/)
-- [Noah](../noah/)
-- [Pantropy](../pantropy/)
-- [Synthetic biology](../synthetic-biology/)
-- [Synthetic genomics](../synthetic-genomics/)
-- [Life engineering](../life-engineering/)
-- [Intelligent Design](../intelligent-design/)
-- [Cosmic pluralism](../cosmic-pluralism/)
-- [Forerunners](../forerunners/)
-- [Elohim](../elohim/)
-- [Age of Leo](../../timeline/age-of-leo/)
-- [List of etymological readings](../list-of-etymological-readings/)
-- [List of exegetic readings](../list-of-exegetic-readings/)
-
-## External links
-
-- [Adam and Eve | Wikipedia](https://en.wikipedia.org/wiki/Adam_and_Eve)
-- [Adam and Eve | Britannica](https://www.britannica.com/biography/Adam-and-Eve-biblical-literary-figures)
-- [Adam | Jewish Encyclopedia](https://jewishencyclopedia.com/articles/758-adam)
-- [Adamites (Christian sect) | Wikipedia](https://en.wikipedia.org/wiki/Adamites)
-- [Interbreeding between archaic and modern humans | Wikipedia](https://en.wikipedia.org/wiki/Interbreeding_between_archaic_and_modern_humans)
-
-## References
-
-Vorilhon, Claude (Raël). *Le Livre qui dit la vérité* (1974) and *Les extra-terrestres m'ont emmené sur leur planète* (1976), collected as *Message from the Designers* (Raëlian Foundation, current English edition). [Primary source for the framework's reading of the Adamites as the engineered human population of the Elohim project.]
-
-Biglino, Mauro. *La Bibbia non è un libro sacro: Il falso letterario che ha fondato due religioni*. Mondadori, 2012. [The contemporary philological reading of the Hebrew Bible that informs the framework's broader interpretive work, with substantial treatment of the Adamite material.]
-
-Biglino, Mauro, and Giorgio Cattaneo. *The Naked Bible: The Truth About the Most Famous Book in History*. English translation, 2022. [The source for the framework-relevant passage on the Adamites as super-Sapiens.]
-
-Biglino, Mauro. *Il libro che cambierà per sempre le nostre idee sulla Bibbia*. Mondadori, 2011.
-
-Sendy, Jean. *La Lune, clé de la Bible*. Julliard, 1968. [The principal philological-historiographic engagement with the Hebrew Bible's Adamite material in the broader neo-euhemerist tradition.]
-
-Sendy, Jean. *Ces dieux qui firent le ciel et la terre*. Robert Laffont, 1969.
-
-Wallis, Paul. *Escaping from Eden: Does Genesis Teach That the Human Race Was Created by God or Engineered by ETs?* 6th Books, 2020. [Contemporary neo-euhemerist treatment with substantial Eden-Adamite material.]
-
-Dhorme, Édouard. *La Bible: L'Ancien Testament*, Tome I (1956). Paris: Gallimard, Bibliothèque de la Pléiade. [The philologically rigorous French translation that preserves the operational vocabulary of the Hebrew Bible, including the Genesis 1–11 Adamite narrative.]
-
-Brown, Francis, S. R. Driver, and Charles A. Briggs. *A Hebrew and English Lexicon of the Old Testament*. Oxford: Clarendon Press, 1906. Revised edition, Hendrickson, 1979. [For the etymology of *adam* and the broader Hebrew vocabulary of the Genesis 1–11 material.]
-
-Koehler, Ludwig, and Walter Baumgartner. *The Hebrew and Aramaic Lexicon of the Old Testament* (HALOT). Revised by Johann Jakob Stamm. Translated by M. E. J. Richardson. Brill, 1994–2000.
-
-Westermann, Claus. *Genesis 1–11: A Continental Commentary*. Translated by John J. Scullion. Fortress Press, 1994. [The standard contemporary academic commentary on the Genesis 1–11 material, including the Adamic narrative.]
-
-Speiser, E. A. *Genesis*. Anchor Bible 1. Doubleday, 1964. [Earlier standard academic commentary on Genesis with substantial Adamic material.]
-
-Epiphanius of Salamis. *Panarion* (c. 374–377 CE). English translation: *The Panarion of Epiphanius of Salamis*, translated by Frank Williams. 2nd ed. Brill, 2009. [The principal historical source for the early Christian Adamite sect, treated in the historical-disambiguation section.]
-
-Augustine of Hippo. *De Haeresibus* (c. 428 CE).
-
-Theodoret of Cyrrhus. *Compendium of Heretical Fables* (5th century CE).
-
-Cohn, Norman. *The Pursuit of the Millennium: Revolutionary Millenarians and Mystical Anarchists of the Middle Ages*. Oxford University Press, 1957. [The principal historical treatment of the medieval Bohemian Adamites and broader heretical millenarian movements.]
-
-Green, Richard E., et al. "A Draft Sequence of the Neandertal Genome." *Science* 328, no. 5979 (2010): 710–722. [Foundational paper documenting Neanderthal admixture in modern human genomes.]
-
-Reich, David, et al. "Genetic history of an archaic hominin group from Denisova Cave in Siberia." *Nature* 468, no. 7327 (2010): 1053–1060. [Foundational paper documenting Denisovan admixture in modern human genomes, particularly Melanesian and Papuan populations.]
-
-Slon, Viviane, et al. "The genome of the offspring of a Neanderthal mother and a Denisovan father." *Nature* 561, no. 7721 (2018): 113–116. [Direct genetic evidence of F1 hybrid between Neanderthal and Denisovan parents.]
-
-Sankararaman, Sriram, et al. "The combined landscape of Denisovan and Neanderthal ancestry in present-day humans." *Current Biology* 26, no. 9 (2016): 1241–1247.
-
-Rogers, Alan R., Ryan J. Bohlender, and Chad D. Huff. "Early history of Neanderthals and Denisovans." *PNAS* 114, no. 37 (2017): 9859–9863.
-
-Hubisz, Melissa J., Amy L. Williams, and Adam Siepel. "Mapping gene flow between ancient hominins through demography-aware inference of the ancestral recombination graph." *PLOS Genetics* 16, no. 8 (2020): e1008895. [Evidence for additional "super-archaic" admixture in modern human genomes.]
-
-1 Enoch (Ethiopic Enoch). Standard English translation: *1 Enoch*, translated by George W. E. Nickelsburg and James C. VanderKam. Fortress Press, 2012. [The principal Second Temple-period apocalyptic source for the Watcher tradition that the framework reads as connected to the Adamite hybridisation narrative.]
-
-"Adamites." *Wikipedia*. <https://en.wikipedia.org/wiki/Adamites>
-
-"Adam (Bible)." *Wikipedia*. <https://en.wikipedia.org/wiki/Adam>
-
-"Adam and Eve." *Wikipedia*. <https://en.wikipedia.org/wiki/Adam_and_Eve>
-
-"Interbreeding between archaic and modern humans." *Wikipedia*. <https://en.wikipedia.org/wiki/Interbreeding_between_archaic_and_modern_humans>
-
-"Mauro Biglino." *Wikipedia*. <https://en.wikipedia.org/wiki/Mauro_Biglino>
-
-"Watchers (angels)." *Wikipedia*. <https://en.wikipedia.org/wiki/Watcher_(angel)>
-
-"Nephilim." *Wikipedia*. <https://en.wikipedia.org/wiki/Nephilim>
+The first book calls the man made at Eden “the most intelligent” (2:28), which Wheel of Heaven reads as the makers' verdict on their own work, ranking no living people: all are mixed descendants of whatever beginnings there were.
+The second book has Yahweh speak against the “fear of the neighbouring race”: “all fear of the foreigner is the proof of a primitive level of civilization” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={42}> %}*Extraterrestrials Took Me to Their Planet* 2:42{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[32]" title="Extraterrestrials Took Me to Their Planet 2:42" /> }}
