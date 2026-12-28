@@ -19,7 +19,7 @@ see_also = [
     { title = "Ufology", path = "/wiki/ufology/", description = "The study of UFO reports since 1947 and the official inquiries into them." },
     { title = "Military Cover-up of Exobiology", path = "/wiki/military-cover-up-of-exobiology/", description = "The claim that governments conceal evidence of visitors." },
     { title = "US Space Force", path = "/wiki/us-space-force/", description = "The branch of the United States armed forces founded in 2019." },
-    { title = "List of Close Encounters", path = "/wiki/list-of-close-encounters/", description = "Older reports collected by ufologists." },
+    { title = "List of Close Encounters", path = "/wiki/list-of-close-encounters/", description = "Modern reports with their explanations, and ancient texts read as encounters." },
     { title = "Embassy", path = "/wiki/embassy/", description = "The residence for an official meeting that the Raëlian Messages ask for." },
     { title = "Age of Aquarius", path = "/timeline/age-of-aquarius/", description = "The timeline chapter that discusses the modern reports." },
     { title = "PURSUE Release 01", path = "/news/pursue-release-01-uap-files/", description = "News report on the first batch, May 8, 2026." },
