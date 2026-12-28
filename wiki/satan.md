@@ -1,603 +1,359 @@
 +++
 title = "Satan"
 slug = "satan"
-description = "Satan (שָׂטָן, Hebrew: 'adversary,' 'accuser,' 'opponent') is an Eloha figure on the home world, leader of the political faction within the Elohim civilization that has consistently opposed the creation of synthetic beings capable of equaling or surpassing their makers. His position has held since before the Earth program began: beings made in the Elohim's own image are dangerous, and no protocol, oversight, or geographic distance can be trusted to contain the risk. The framework's analytical contribution is disentangling Satan from Lucifer, the Serpent, and the Devil — four distinct figures that Western religious tradition conflated into a single personification of cosmic evil across the Second Temple period and later Christian theology. Satan is not the devil of medieval demonology; he is a politician, leader of the Council's opposition party, opposed to the Earth program throughout its history. Across the post-flood period his role is the testing of prophets through adversarial interview — the function the Greek New Testament word *diabolos* (slanderer) names."
+description = "Satan is the adversary or accuser of the Hebrew Bible, a member of the heavenly court in Job, who became the devil of Christianity and a figure of Islam."
 template = "wiki-page.html"
 toc = true
 
 [extra]
 same_as = ["https://www.wikidata.org/wiki/Q35230", "https://en.wikipedia.org/wiki/Satan", "https://www.britannica.com/topic/Satan", "https://viaf.org/viaf/1087163706538729420822"]
 category = "Elohim"
-editorial_pass = "2026-07"
+editorial_pass = "2026-12"
 entry_type = "figure"
-claim_type = "inferred"
+claim_type = "direct"
 core_claim_ids = ["woh-claim-0013"]
 core_versions = { woh-claim-0013 = "0.1.0" }
-alternative_names = ["the Adversary", "the Accuser", "the Opposition", "*ha-satan* (הַשָּׂטָן, 'the satan')", "*satan* (שָׂטָן, common noun)", "the Slanderer", "*diabolos* (διάβολος, Greek)", "the Devil (medieval-Christian theological designation, conflated)", "the Tester", "the Skeptic"]
+summary = "Satan is a figure of Jewish, Christian and Islamic tradition whose name comes from a Hebrew word for an adversary or accuser. In the Hebrew Bible the word describes human opponents and members of the heavenly court, above all the one who tests Job. Later Jewish and Christian writings turned him into the leader of evil spirits and the enemy of God."
+tldr = "Satan is the adversary of the Hebrew Bible, a role in the heavenly court that later became the name of the devil."
+keywords = ["Satan", "ha-satan", "the devil", "the accuser", "Mastema", "Belial", "Samael", "Iblis", "Satan in the book of Job"]
+alternative_names = ["Ha-satan (Hebrew)", "The Adversary", "The Accuser", "The Devil", "Shaytan (Arabic)"]
 timeline = ["all-ages"]
 portrait_id = "satan"
 image = "https://assets.wheelofheaven.world/images/wiki/satan-adversary-v2.webp"
 image_avif = "https://assets.wheelofheaven.world/images/wiki/satan-adversary-v2.avif"
-image_alt = "AI-generated editorial portrait of Satan as the Adversary, an Eloha opposition figure with long dark hair and austere green-lit features."
-image_caption = "Interpretive portrait for the Satan wiki entry and library personality metadata."
-
+image_alt = "Portrait of Satan as a man with long dark hair and a short beard in a high-collared dark robe, with a council seated behind."
+image_caption = "A modern interpretive portrait of Satan as a member of a council, made with an image generator."
 see_also = [
-    { title = "Are Lucifer and Satan the Same?", path = "articles/lucifer-and-satan", description = "Why Lucifer and Satan are distinct — and politically opposite — not one Devil." },
-    { title = "Lucifer", path = "/wiki/lucifer/", description = "The Earth-based exiled-creator faction leader; the Eden disclosure agent; distinguished from Satan in the corpus's four-figure taxonomy." },
-    { title = "Serpent", path = "/wiki/serpent/", description = "The Lucifer faction collectively in the Eden-disclosure role; distinguished from Satan." },
-    { title = "Yahweh", path = "/wiki/yahweh/", description = "The Council majority leader whose post-flood vote Satan accepted while continuing principled opposition." },
-    { title = "Council of the Eternals", path = "/wiki/council-of-the-eternals/", description = "The home-world political-institutional structure within which Satan leads the opposition faction." },
-    { title = "Elohim", path = "/wiki/elohim/", description = "The broader civilisational designation within which Satan operates as a specific political-factional figure." },
-    { title = "The Alliance", path = "/wiki/the-alliance/", description = "The Earth-program creator-civilisational arrangement against which Satan's faction has consistently opposed." },
-    { title = "Eden", path = "/wiki/eden/", description = "The originary alliance laboratory; the Eden expulsion is the principal episode in which Satan's predictions began to be borne out." },
-    { title = "Adam and Eve", path = "/wiki/adam-and-eve/", description = "The principal Eden-narrative figures whose disobedience confirmed Satan's foundational concerns." },
-    { title = "Antediluvian", path = "/wiki/antediluvian/", description = "The pre-flood period during which Satan accumulated evidence of human aggression toward the destruction decision." },
-    { title = "Great Flood", path = "/wiki/great-flood/", description = "The destruction-decision execution; the episode at which Satan's predictions were operationally realised." },
-    { title = "Cosmic Chain", path = "/wiki/cosmic-chain/", description = "The post-flood discovery that transformed Council politics and Satan's institutional position." },
-    { title = "Theomachy", path = "/wiki/theomachy/", description = "The broader cosmic-political-conflict framework within which Satan's opposition operates." },
-    { title = "Dragons", path = "/wiki/dragons/", description = "The home-world laboratory incident treatment; cultural-memory residue of the originary biological program." },
-    { title = "Jesus", path = "/wiki/jesus/", description = "The principal prophet-testing episode in the New Testament (Matthew 4:1-11; Luke 4:1-13)." },
-    { title = "Prophet", path = "/wiki/prophet/", description = "The institutional role within which Satan's adversarial-testing function operates." },
-    { title = "Hebrew Bible", path = "/wiki/hebrew-bible/", description = "The principal scriptural source for the ha-satan figure's Council-prosecutor articulation." },
-    { title = "The Archdeacon and the Dragon", path = "articles/the-archdeacon-and-the-dragon", description = "Credits this entry's Satan-Lucifer disentanglement; the two figures kept distinct." },
+    { title = "Lucifer", path = "/wiki/lucifer/", description = "The morning star of Isaiah 14 and the later figure of that name." },
+    { title = "Serpent", path = "/wiki/serpent/", description = "The animal of Genesis 3, later identified with the devil." },
+    { title = "Watchers", path = "/wiki/watchers/", description = "The angels who descend to earth in 1 Enoch and father the evil spirits." },
+    { title = "Book of Jubilees", path = "/wiki/book-of-jubilees/", description = "The retelling of Genesis in which Mastema leads the spirits." },
+    { title = "Theomachy", path = "/wiki/theomachy/", description = "Wars among divine beings, from Mesopotamia to Revelation 12." },
+    { title = "Yahweh", path = "/wiki/yahweh/", description = "The God of Israel, before whose court the adversary appears." },
+    { title = "Are Lucifer and Satan the Same?", path = "/articles/lucifer-and-satan/", description = "An essay on how two figures came to share one name." },
 ]
-
-footnotes = [
-    { content = "The corpus reads the conflation of four distinct figures (Satan, Lucifer, the Serpent, the Devil) into a single personification of cosmic evil through three historical moments: the post-Sodom collapse of the educational framework that had preserved the distinctions; the Persian-period Zoroastrian dualistic influence on Second Temple Judaism that supplied the good-vs-evil framing; and the Christian-theological elaboration of the composite figure into medieval demonology. This is the mechanism by which the four-figure taxonomy was lost." },
-    { content = "The Job prologue (Job 1-2) shows ha-satan operating with full Council-procedural standing: access to the divine court, challenges raised in proper procedural manner, and formal Council-vote authorisation. That Job's satan is 'an adversary' rather than 'the Devil' is scholarly consensus (Day 1988; Pope 1973; Habel 1985; Newsom 2003; Clines 1989-2011); the corpus adds the institutional-political reading of what the adversarial role means within the Council." },
-    { content = "Satan's prophet-testing works as adversarial interview: a prophet who could be turned by the opposition's testing would be a liability; one who resisted could be trusted. The opposition conducts it precisely because its motivated skepticism exposes any weakness in the candidate's commitment — quality-control through adversarial procedure, not cosmic-evil malice." },
-    { content = "The Hebrew *satan* (שָׂטָן) is originally a common noun from the root *s-t-n*, 'to oppose,' 'to obstruct,' 'to be hostile to.' Its non-theological uses (1 Samuel 29:4 for David as Philistine adversary; 1 Kings 11 for Solomon's geopolitical opponents; Numbers 22 for the angel as adversary to Balaam) mark it as a relational designation, not a proper name. The shift to proper name — and the conflation with Lucifer, the Serpent, and the Devil — is a Second Temple and post-biblical development, not original to the Hebrew material." },
-    { content = "The Greek New Testament *diabolos* (διάβολος) means 'slanderer,' 'one who speaks against' (from *dia-* + *bállō*, 'to throw across'). That is exactly Satan's prophet-testing function — the figure who raises objections, impugns, challenges. Elaborating *diabolos* into 'the Devil' as cosmic evil obscures the word's original meaning." },
-    { content = "The cross-cultural opposition figures (Zoroastrian Angra Mainyu/Ahriman; Hindu asuras; Buddhist Mara; Egyptian Set; Norse Loki) preserve the principled-opposition pattern in their own cultural framings. The framework does not reject the mainstream comparative-religion account — cultural diffusion, a shared cognitive-archetypal substrate, and independent development all contribute. It adds the historical-political foundation: the Eloha political structure that these opposition-figures register as cultural memory." },
+references = [
+    { id = "dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr", locator = "pp. 726–732 (Satan, C. Breytenbach and P. L. Day), 244–249 (Devil, G. J. Riley), 169–171 (Belial, S. D. Sperling), 553–554 (Mastemah, J. W. van Henten)", note = "Read directly. Peggy L. Day wrote the sections on the Hebrew Bible." },
+    { title = "1 Samuel 29:4; 1 Kings 11:14; Psalm 109:6; 2 Samuel 24:1", url = "/library/1-samuel/", note = "American Standard Version of 1901." },
+    { id = "numbers", locator = "Numbers 22:22–35", note = "American Standard Version of 1901." },
+    { id = "job", locator = "Job 1:6–2:7; 42:7–17", note = "Wheel of Heaven translation from the Hebrew." },
+    { id = "1-kings", locator = "1 Kings 22:19–23", note = "Wheel of Heaven translation from the Hebrew." },
+    { title = "Satan: God's Servant, Journal of the Evangelical Theological Society 50 (3), 449–465", author = "Sydney H. T. Page", date = "2007", note = "Read directly: pp. 449–452 and the conclusion." },
+    { id = "zechariah", locator = "Zechariah 3:1–7", url = "https://ebible.org/asv/ZEC03.htm", note = "American Standard Version of 1901." },
+    { id = "1-chronicles", locator = "1 Chronicles 21:1", note = "World English Bible, a public-domain version." },
+    { title = "“Satan Made Me Do It!” The Development of a Satan Figure as Social-Theological Diagnostic Strategy from the Late Persian Imperial Era to Early Christianity, Old Testament Essays 30 (2), 348–366", author = "Louis C. Jonker", date = "2017", url = "https://doi.org/10.17159/2312-3621/2017/v30n2a10", note = "Read directly in the open-access version." },
+    { id = "book-of-jubilees", locator = "Jubilees 10:5–11; 17:10; 23:17; 48:5–7", note = "Chapter 10 in the Wheel of Heaven translation from the Ge'ez, the later chapters in R. H. Charles's. Verse numbers follow the library's text; in Charles's edition the last three passages are 17:16, 23:29 and 48:9–15." },
+    { id = "charles-apocrypha-pseudepigrapha", locator = "Jubilees 48:2, note; 1 Enoch 40:7 and 54:6; Assumption of Moses 10:1; Wisdom 2:24; Life of Adam and Eve 12–16", note = "Public-domain translations, read directly." },
+    { title = "Encountering Evil: Apotropaic Magic in the Dead Sea Scrolls, PhD thesis, University of Birmingham", author = "Tupá Guerra", date = "2017", locator = "section 4.3.2, Belial and Satan", url = "https://etheses.bham.ac.uk/id/eprint/7877/", note = "Section read directly." },
+    { title = "Matthew 4:1–11; Mark 1:13, 3:22–27 and 8:33; Luke 10:18 and 22:3, 31; John 8:44 and 12:31", url = "/library/mark/", note = "American Standard Version of 1901." },
+    { title = "1 Corinthians 5:5; 2 Corinthians 11:14 and 12:7", url = "/library/1-corinthians/", note = "American Standard Version of 1901." },
+    { id = "revelation", locator = "Revelation 12:3–12; 20:1–10", note = "American Standard Version of 1901." },
+    { title = "First Apology", author = "Justin Martyr", date = "second century CE", locator = "chapter 28", url = "https://www.newadvent.org/fathers/0126.htm", note = "Ante-Nicene Fathers translation, read directly." },
+    { title = "Against Marcion, Book II", author = "Tertullian", date = "early third century CE", locator = "chapter 10", url = "https://www.newadvent.org/fathers/03122.htm", note = "Ante-Nicene Fathers translation, read directly." },
+    { id = "de-principiis", locator = "1.5.4–5", url = "https://www.newadvent.org/fathers/04121.htm", note = "Ante-Nicene Fathers translation, read directly." },
+    { id = "city-of-god", locator = "11.15–17", url = "https://www.newadvent.org/fathers/120111.htm", note = "Nicene and Post-Nicene Fathers translation, read directly." },
+    { title = "Fourth Lateran Council, Constitutions", date = "1215", locator = "constitution 1", url = "https://www.papalencyclicals.net/councils/ecum12-2.htm", note = "English translation, read directly." },
+    { title = "Catechism of the Catholic Church", date = "1992", locator = "391–395", url = "https://www.vatican.va/archive/ENG0015/__P1C.HTM", note = "Read directly." },
+    { id = "paradise-lost", locator = "Book I", url = "https://www.gutenberg.org/ebooks/26", note = "Quoted from the Project Gutenberg text." },
+    { title = "Satan, The Jewish Encyclopedia", date = "1901–1906", url = "https://www.jewishencyclopedia.com/articles/13219-satan", note = "Read directly. The Talmudic passages are cited through this article." },
+    { title = "Pirkê de Rabbi Eliezer", author = "Gerald Friedlander (trans.)", date = "1916", locator = "chapter 13, p. 92", url = "https://archive.org/details/pirkderabbieli00frieuoft", note = "Read directly." },
+    { id = "the-qur-an", locator = "2:34–36; 7:11–18; 15:28–42; 18:50; 38:71–85", note = "2:34 in the Wheel of Heaven translation; the other passages read in the Arabic text of the library." },
+    { title = "Iblīs, St Andrews Encyclopaedia of Theology", author = "Whitney Bodman", date = "2025", url = "https://www.saet.ac.uk/Islam/Iblis", note = "Read directly." },
+    { id = "day-adversary-heaven", note = "Not opened. Cited through Day's own article in the Dictionary of Deities and Demons in the Bible." },
+    { title = "Satan, YHWH's Executioner, Journal of Biblical Literature 133 (2), 251–270", author = "Ryan E. Stokes", date = "2014", note = "Not opened. Cited through Leithart's review." },
+    { title = "Satan, First Things", author = "Peter J. Leithart", date = "2014", url = "https://firstthings.com/satan", note = "Read directly. A discussion of Stokes's article." },
+    { id = "pagels-origin-satan", note = "Not opened. Cited through the reviews by Cohn and Russell." },
+    { title = "Le Diable au Coeur, The New York Review of Books, 21 September 1995", author = "Norman Cohn", date = "1995", url = "https://www.nybooks.com/articles/1995/09/21/le-diable-au-coeur/", note = "Read directly. A review of Pagels's book." },
+    { title = "Getting Satan Behind Us, First Things, 1 November 1995", author = "Jeffrey Burton Russell", date = "1995", url = "https://firstthings.com/getting-satan-behind-us/", note = "Read directly. A review of Pagels's book." },
+    { id = "kelly-satan-biography", locator = "introduction, pp. 1–9", url = "https://assets.cambridge.org/052184/3391/excerpt/0521843391_excerpt.pdf", note = "Introduction read in the publisher's excerpt." },
+    { title = "Review of Satan: A Biography, Catholic Books Review", author = "Charlene P. E. Burns", date = "2007", url = "https://catholicbooksreview.org/2007/kelly.htm", note = "Read directly." },
+    { id = "the-book-which-tells-the-truth", locator = "3:248–255; 4:19–20; 5:64", note = "The first Raëlian book." },
+    { id = "lets-welcome-the-extraterrestrials", locator = "2:3–78; 2:205", note = "Published in 1979. 2:3–78 is Raël's account of further revelations; 2:205 belongs to Yahweh's message." },
+    { title = "The Community Rule, The Digital Dead Sea Scrolls, The Israel Museum, Jerusalem", author = "Adolfo D. Roitman", url = "http://dss.collections.imj.org.il/community", note = "Read directly. For the date of the scroll." },
+    { title = "Guarding His Body, Mourning His Death, and Pleading for Him in Heaven: On Adam's Death and Eve's Virtues in the Greek Life of Adam and Eve, Coming Back to Life", author = "Vita Daphna Arbel", date = "2017", locator = "pp. 103–126", url = "https://comingbacktolife.library.mcgill.ca/article/view/14", note = "The passage on the date read in the open-access version." },
+    { title = "The Watchers of Satanail: The Fallen Angels Traditions in 2 (Slavonic) Enoch", author = "Andrei A. Orlov", url = "https://www.marquette.edu/maqom/watch55.html", note = "Consulted in the online version for the versions of the Life of Adam and Eve." },
+    { title = "The Serpent in the Garden of Eden and its Background, The Bible and Interpretation", author = "John Day", date = "2015", url = "https://bibleinterp.arizona.edu/articles/2015/04/day398028", note = "Read directly." },
+    { title = "The Return of the Horned God, Gresham College lecture, 19 February 2025", author = "Ronald Hutton", date = "2025", url = "https://www.gresham.ac.uk/watch-now/horned-god", note = "Transcript read directly." },
+    { title = "Why does the devil have horns and hooves?, Live Science, 14 November 2022", author = "Tom Metcalfe", date = "2022", url = "https://www.livescience.com/why-does-the-devil-have-horns-and-hooves", note = "Read directly. A news article that reports Alexander Kulik's study in Numen (2013), which was not opened, and Hutton's answer to it." },
+    { title = "Witch-Hunting in European and World History, Gresham College lecture, 5 June 2024", author = "Ronald Hutton", date = "2024", url = "https://www.gresham.ac.uk/sites/default/files/transcript/2024-06-05-1800_Hutton-T.pdf", note = "Transcript read directly." },
+    { title = "Pirkei de-Rabbi Eliezer, Encyclopaedia Judaica", author = "Moshe David Herr", url = "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/pirkei-de-rabbi-eliezer", note = "Read directly on Encyclopedia.com. For the date." },
+    { title = "The Satan: How God's Executioner Became the Enemy", author = "Ryan E. Stokes", date = "2019", url = "https://www.eerdmans.com/9781467457156/the-satan/", note = "Further reading. Not opened; its scope is described from the publisher's page." },
+    { title = "Padhana Sutta: Exertion (Sutta Nipata 3.2), Access to Insight", author = "Thanissaro Bhikkhu (trans.)", date = "1999", url = "https://www.accesstoinsight.org/tipitaka/kn/snp/snp.3.02.than.html", note = "Read directly." },
+    { title = "The Buddha's Encounters with Mara the Tempter: Their Representation in Literature and Art, The Wheel 419", author = "Ananda W. P. Guruge", date = "1997", locator = "pp. 1–4, 18", url = "https://www.dhammatalks.net/accesstoinsight/html/lib/authors/guruge/wheel419.pdf", note = "Introduction and the passages on the Padhana Sutta and on Sanchi read directly." },
 ]
-
-[[extra.references]]
-id = "the-book-which-tells-the-truth"
-note = "Vorilhon's first Raelian work (1974); the 'Satan' section establishes Satan as opposition-faction leader and provides the principal Job-passage exegesis."
-
-[[extra.references]]
-id = "extraterrestrials-took-me-to-their-planet"
-note = "Vorilhon's second Raelian work (1975); 'Humans Could Not Understand' content, the antediluvian destruction-decision context, the post-flood transformation, the prophet-testing function, and the Perigord-meeting Council-debate passage."
-
-[[extra.references]]
-id = "lets-welcome-the-extraterrestrials"
-note = "Vorilhon's third Raelian work (1979); broader Council political-institutional framework."
-
-[[extra.references]]
-id = "intelligent-design-message-from-the-designers"
-note = "Collected canonical edition of the three Raelian source-material books."
-
-[[extra.references]]
-id = "genesis"
-locator = "Genesis 3; Genesis 6:1-4"
-note = "Eden serpent narrative (not identified as Satan in the Hebrew text) and the benei ha-Elohim / Nephilim material underlying the Second Temple Watchers tradition."
-
-[[extra.references]]
-id = "1-enoch-the-book-of-the-watchers"
-note = "Second Temple Watchers material; Azazel and the angelic-rebellion narrative drawing on Genesis 6:1-4."
-
-[[extra.references]]
-id = "book-of-enoch"
-note = "Broader Enochic corpus's elaboration of the angelic-rebellion narrative; principal Second Temple source for cosmic-evil-figure development."
-
-[[extra.references]]
-id = "the-naked-bible"
-note = "Biglino & Cattaneo (2022); strict-literal Hebrew translation including the satan material."
-
-[[extra.references]]
-id = "the-bible-is-not-a-sacred-book"
-note = "Biglino's strict-literal Hebrew Bible series; foundational philological argument that mainstream translation traditions obscure the original Hebrew content."
-
-[[extra.references]]
-id = "the-qur-an"
-locator = "Quran 2:34; 7:11-13; 15:28-44; 17:61-65; 18:50; 20:116; 38:71-85"
-note = "Quranic Iblis / Shaytan material with substantial parallel content to the Hebrew satan."
-
-[[extra.references]]
-id = "avesta"
-note = "Zoroastrian scripture; the Angra Mainyu / Ahura Mazda cosmic-dualistic framework that substantially influenced Second Temple Jewish development of the satan figure."
-
-[[extra.references]]
-id = "sendy-ces-dieux"
-note = "Sendy's foundational French articulation of the Elohim hypothesis (1969); cross-tradition reading of the cosmic-political dynamics."
-
-[[extra.references]]
-id = "wallis-eden-conspiracy"
-note = "Wallis (2024); contemporary articulation of the Eden / engineered-civilizational reading, with substantial Satan-Lucifer disentanglement content."
-
-[[extra.references]]
-id = "day-adversary-heaven"
-note = "Day (1988); foundational philological study of the Hebrew satan figure across the Hebrew Bible, distinguishing common-noun and definite-article usages."
-
-[[extra.references]]
-id = "pope-job"
-note = "Pope (1973); Anchor Bible commentary on Job with substantial treatment of the ha-satan figure in the prologue."
-
-[[extra.references]]
-id = "habel-job"
-note = "Habel (1985); Westminster commentary on Job; substantial articulation of ha-satan as institutional opposition."
-
-[[extra.references]]
-id = "newsom-job-moral"
-note = "Newsom (2003); principal monograph on Job's moral-imaginative structure, including the ha-satan figure's institutional-adversarial role."
-
-[[extra.references]]
-id = "clines-job-wbc"
-note = "Clines (1989-2011); three-volume Word Biblical Commentary on Job, principal contemporary critical commentary."
-
-[[extra.references]]
-id = "russell-devil-antiquity"
-note = "Russell (1977); first volume of the principal tetralogy on the history of the Devil figure; antiquity through primitive Christianity."
-
-[[extra.references]]
-id = "russell-satan-early-christian"
-note = "Russell (1981); the early-Christian elaboration of Satan into the personification of cosmic evil."
-
-[[extra.references]]
-id = "russell-lucifer-middle-ages"
-note = "Russell (1984); the medieval demonological elaboration of the conflated Satan/Lucifer/Devil figure."
-
-[[extra.references]]
-id = "russell-mephistopheles-modern"
-note = "Russell (1986); the modern transformations of the Devil figure across post-Reformation Western culture."
-
-[[extra.references]]
-id = "pagels-origin-satan"
-note = "Pagels (1995); polemical-sociological origins of the Christian Satan figure as boundary-marker against religious-political opponents."
-
-[[extra.references]]
-id = "kelly-satan-biography"
-note = "Kelly (2006); principal historical-philological biography of the Satan figure across Jewish and Christian traditions."
-
-[[extra.references]]
-id = "mcginn-antichrist"
-note = "McGinn (1994); historical treatment of the Antichrist tradition, closely adjacent to Satan-development scholarship."
-
-[[extra.references]]
-id = "boyce-zoroastrians"
-note = "Boyce (1979); the Angra Mainyu / Ahura Mazda cosmic-dualistic framework that substantially influenced Second Temple Jewish development of the satan figure."
-
-[[extra.references]]
-id = "nickelsburg-enoch-1"
-note = "Nickelsburg (2001); Hermeneia commentary on 1 Enoch; foundational for the Watchers tradition and Genesis 6 Nephilim material."
-
-[[extra.references]]
-id = "reed-fallen-angels"
-note = "Reed (2005); reception of Enochic literature in Jewish and Christian tradition."
-
-[[extra.references]]
-id = "vermes-dead-sea-scrolls"
-note = "Vermes (rev. ed. 2004); accessible English translation of the Dead Sea Scrolls corpus."
-
-[[extra.references]]
-id = "vanderkam-dss-today"
-note = "VanderKam (2nd ed. 2010); accessible introduction to the Dead Sea Scrolls."
-
-[[extra.references]]
-id = "bodman-poetics-iblis"
-note = "Bodman (2011); the Iblis narrative in the Quran, closely parallel content to the Hebrew satan figure."
-
-[[extra.references]]
-id = "awn-satan-iblis"
-note = "Awn (1983); the Iblis tradition in Sufi psychology, articulating Iblis as principled-opposition figure."
-
-[[extra.references]]
-id = "doniger-hindu-myths"
-note = "Doniger (1975); Hindu mythological sourcebook including the asura tradition closely parallel to the Hebrew satan content."
-
-[[extra.references]]
-id = "williams-mahayana"
-note = "Williams (2nd ed. 2008); Mahāyāna Buddhism doctrinal foundations, including the Mara tradition and prophet-testing function."
-
-[[extra.references]]
-id = "sturluson-prose-edda"
-note = "Sturluson (c. 1220); principal Norse mythological tradition, including the Loki figure with substantial parallel content."
 
 [extra.infobox]
 rows = [
-    ["type", "Figure; Eloha home-world political-faction leader"],
-    ["position", "Leader of the home-world political faction opposing the creation of synthetic beings capable of equaling or surpassing their makers; member of the Council of the Eternals; institutional adversarial role in the Elohim political structure"],
-    ["location", "Home world (the Elohim planet); never on Earth in the source-material articulation"],
-    ["political_position", "Principled opposition to the Earth program throughout its history; the position that synthetic creations capable of equaling their makers are fundamentally dangerous; advocacy for human destruction during the antediluvian crisis; continuing skeptical position post-flood while accepting the majority Council vote never to destroy humanity again"],
-    ["distinguished_from", "Lucifer (Earth-based exiled-creator faction leader, the Eden disclosure agent); the Serpent (the Lucifer faction collectively in the Eden-disclosure role); the Devil (the Greek *diabolos*, referring to Satan's institutional adversarial function); the medieval-Christian theological figure (the conflated personification of cosmic evil that combines elements from all four originally distinct figures)"],
-    ["hebrew_etymology", "*satan* (שָׂטָן), common noun derived from the Hebrew root *s-t-n* meaning 'to oppose,' 'to obstruct,' 'to be hostile to'; the noun form means 'adversary,' 'accuser,' 'opponent'; appears as common noun in non-theological contexts (political adversaries, military opponents, prosecuting attorneys); the definite-article form *ha-satan* (הַשָּׂטָן, 'the satan') is the Hebrew Bible's specific institutional designation"],
-    ["greek_designation", "*diabolos* (διάβολος, 'slanderer,' 'one who speaks against'); the Greek New Testament word for 'the devil'; in its plain linguistic meaning, 'the slanderer' — the figure who speaks against another, who attempts to impugn, who raises objections and challenges; precisely the function Satan performs in testing the prophets"],
-    ["principal_episodes", "The home-world laboratory incident and political opposition to the original biological program; the antediluvian period during which Satan accumulated evidence of human aggression; the destruction-decision period leading to the Great Flood; the post-flood Cosmic Chain discovery and Council vote; the institutional prophet-testing role across the subsequent prophetic tradition; the testing of Job (Job 1-2); the testing of Jesus (Matthew 4:1-11; Luke 4:1-13)"],
-    ["status_in_source_material", "Documented across the principal source-material passages, which establish both Satan's factional-political role and the disentanglement from Lucifer, the Serpent, and the conflated tradition"],
-    ["principal_text", "*The Book Which Tells the Truth* (1974); *Extra-Terrestrials Took Me to Their Planet* (1975), 'Satan' section and 'Humans Could Not Understand' content; *timeline.epub* Age of Cancer chapter (Sections III-IV, with substantial four-figure taxonomy treatment); *timeline.epub* Age of Gemini chapter (Section III, with the Decision content); *timeline.epub* Age of Pisces chapter (the testing of Jesus content)"],
+    ["type", "Heavenly adversary; in later tradition the leader of evil spirits"],
+    ["hebrew", "*śāṭān*, “adversary, accuser”; *ha-satan*, “the adversary”"],
+    ["greek", "*Satanas*; *diabolos*, “slanderer”"],
+    ["arabic", "*al-Shayṭān*; Iblis"],
+    ["main_texts", "Job 1–2; Zechariah 3; 1 Chronicles 21; Matthew 4; Revelation 12 and 20; Qur'an 2, 7, 15, 38"],
+    ["related_names", "Mastema, Belial, Samael"],
+    ["later_identifications", "The serpent of Eden; the Lucifer of Isaiah 14:12"],
 ]
-
 +++
 
-**Satan** (שָׂטָן, Hebrew: "adversary," "accuser," "opponent") is an **Eloha figure on the home world**, leader of the political faction within the Elohim civilization that has consistently opposed the creation of synthetic beings capable of equaling or surpassing their makers. His position has held since before the Earth program began: beings made in the Elohim's own image are dangerous, and no protocol, oversight, or geographic distance can be trusted to contain the risk. When the laboratory accident on the home world produced the first fatalities (see the {% <wiki slug="dragons"> %}Dragons{% </wiki> %} entry's home-world prologue), Satan's faction used it to force the shutdown of the biological program there. When the scientists relocated to Earth, his faction watched with suspicion and periodically intervened, through the Council of the Eternals, to impose restrictions. When the human creation proved capable of the disobedience Satan had predicted, his was the loudest voice in the council chambers calling for its destruction.
+**Satan** (Hebrew *śāṭān*, “adversary” or “accuser”) is a figure of the Hebrew Bible and of the Jewish, Christian and Islamic traditions that follow it.
+In the oldest texts the word is a common noun, used for human opponents and for members of the heavenly court.
+The best known of them is the adversary in the book of Job, who doubts that Job would stay devout without reward and is allowed to test him.
 
-The framework's analytical contribution is disentangling Satan from three figures that Western religious tradition conflated into a single personification of cosmic evil across the Second Temple period and later Christian theology. The four are distinct: **Satan** (the home-world Council opposition leader, never on Earth); **Lucifer** (the Earth-based exiled-creator faction leader, the Eden disclosure agent); **the Serpent** (the Lucifer faction collectively in the Eden-disclosure role); and **the Devil** (the Greek *diabolos*, "slanderer," for Satan's adversarial function in testing prophets). The modern Christian figure of Satan/Lucifer/the Devil is the product of roughly two thousand years of conflating these four. The corpus articulates the original taxonomy and the mechanism of its loss — the post-Sodom collapse of the educational framework that had preserved the distinctions, the Persian dualistic influence on Second Temple Judaism, and the Christian elaboration of the conflated figure into medieval demonology{{ <footnote id="1" /> }}.
+Jewish writings of the last centuries BCE describe leaders of evil spirits under several names, among them Mastema, Belial and Satan.
+In the New Testament Satan, also called the devil, tempts Jesus, stands behind the demons and is thrown down from heaven.
+Christian teaching later made him a fallen angel and identified him with the serpent of Eden and with Lucifer.
+Rabbinic writings describe a tempter and accuser who acts on God's commission, and the Qur'an tells of Iblis, who refuses to bow before Adam.
 
-In the source material Satan is principled, not demonized: *"Satan was just one of the Elohim, leading, in some way, a political party on the planet, that was opposed to the creation of artificial beings in their image by other Elohim who themselves thought that they could create positive and non-violent beings."*{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — 'Satan' section, foundational articulation of Satan as opposition-faction leader" /> }} Satan is a politician, not a demon: he leads a party, and the party has a platform with arguments. Whether those arguments are correct — that synthetic creations capable of equaling their makers will inevitably become dangerous — is a central question the corpus tests across human history, from the Eden expulsion to the present, and the evidence remains mixed and contested. The framework leaves it open.
+Historians disagree about how a role in God's court became the name of God's enemy.
+Some point to Persian religion, some to conflicts among Jews and early Christians, and some to the Church Fathers.
 
-Across the post-flood period Satan's role is testing prophets through adversarial interview. After the Council voted never again to destroy humanity — a reversal that followed the Elohim's discovery that they themselves had been created (the {% <wiki slug="cosmic-chain"> %}Cosmic Chain{% </wiki> %})— his continuing opposition was institutionalized in the testing function. *"Satan is still convinced of the evil in Man, but he bows before the majority of those who, behind Yahweh, think the contrary within the council of the Eternals."*{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Vorilhon (Raël), *Extraterrestrials Took Me to Their Planet* (1975) — post-flood transformation passage, Satan's institutional submission to the Council majority" /> }} The logic is operational: a prophet who could be turned by the testing would be a liability; one who resisted could be trusted, precisely because the opposition's motivated skepticism exposes any weakness. The documented cases — the testing of Job ({% <libref book="job-woh" chapter={1}> %}Job 1{% </libref> %}-{% <libref book="job-woh" chapter={2}> %}2{% </libref> %}){{ <footnote id="2" /> }} and of Jesus ({% <libref book="matthew-woh" chapter={4} verse={1}> %}Matthew 4:1-11{% </libref> %}; {% <libref book="luke-woh" chapter={4} verse={1}> %}Luke 4:1-13{% </libref> %})— show the procedure{{ <footnote id="3" /> }}.
+## Name
 
-The reading is source-grounded. The Raëlian material states Satan's factional role explicitly across *The Book Which Tells the Truth* (1974), *Extra-Terrestrials Took Me to Their Planet* (1975), and the wider corpus,{{ <cite id="lets-welcome-the-extraterrestrials" text="[10]" title="Vorilhon (Raël), *Let's Welcome the Extraterrestrials* (1979) — broader Council political-institutional framework" /> }}{{ <cite id="intelligent-design-message-from-the-designers" text="[11]" title="Vorilhon (Raël), *Intelligent Design: Message from the Designers* — collected canonical edition of the three Raëlian source-material books" /> }} with later development in *timeline.epub* (Age of Cancer, the four-figure taxonomy; Age of Gemini, the Decision; Age of Pisces, the Jesus testing). The conflation history — especially the post-Sodom loss of the distinctions — extends beyond the source material while staying anchored in its treatment of the four figures: source-grounding with systematic corpus extension.
+The Hebrew noun *śāṭān* means an adversary in war or politics, or an accuser in a legal dispute.
+No related word is known from neighboring languages in texts as old as the Hebrew Bible, so the meaning has to be worked out from biblical usage alone.
+The noun occurs there in nine contexts, five of them about human beings and four about heavenly ones.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[1]" title="Dictionary of Deities and Demons, pp. 726–727" /> }}
 
-## Etymology and naming
+In Job and Zechariah the word carries the definite article: *ha-satan*, “the adversary”.
+Hebrew personal names do not take the article, so most scholars read a description or a title there and not a name.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[1]" title="Dictionary of Deities and Demons, pp. 727–728" /> }}
 
-Satan's designations across linguistic and religious traditions matter because the etymology shapes the figure's meaning in each context.
+In Job, Zechariah, Chronicles and Psalm 109 the Greek translators of the Hebrew Bible rendered the word as *diabolos*, “slanderer”, from which English “devil” descends; elsewhere they used other words, and in a few places wrote it out in Greek letters.
+The New Testament uses both *Satanas* and *diabolos* for the same being.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[1]" title="Dictionary of Deities and Demons, pp. 244, 726" /> }}
 
-### Hebrew "satan" as common noun
+## In the Hebrew Bible
 
-In the Hebrew Bible, **satan** (שָׂטָן) is a **common noun**, not a proper name{{ <footnote id="4" /> }}. It derives from the root *s-t-n* (שׂ-ט-ן), "to oppose," "to obstruct," "to be hostile to," and means "adversary," "accuser," "opponent."
+### Adversaries on earth and on the road
 
-The Hebrew Bible uses *satan* as a common noun in non-theological contexts:
+Several of the Bible's human satans are enemies in war.
+The Philistine commanders send David home “lest in the battle he become an adversary to us” ({% <libref book="1-samuel" chapter={29} verse={4}> %}1 Samuel 29:4{% </libref> %}), and Hadad of Edom is an adversary whom God raises up against King Solomon ({% <libref book="1-kings" chapter={11} verse={14}> %}1 Kings 11:14{% </libref> %}).
+A psalm about false charges uses the word in its legal sense: “let an adversary stand at his right hand” ({% <libref book="psalms" chapter={109} verse={6}> %}Psalm 109:6{% </libref> %}).{{ <cite id="2" text="[2]" title="1 Samuel 29:4; 1 Kings 11:14; Psalm 109:6" /> }}
 
-- **{% <libref book="1-samuel" chapter={29} verse={4}> %}1 Samuel 29:4{% </libref> %}**: David as a potential *satan* (adversary) to the Philistines
-- **{% <libref book="2-samuel" chapter={19} verse={22}> %}2 Samuel 19:22{% </libref> %}**: David's political opponents as *satanim* (adversaries)
-- **{% <libref book="1-kings" chapter={5} verse={4}> %}1 Kings 5:4 (5:18 Hebrew){% </libref> %}**: Solomon has no *satan* (adversary) under his rule
-- **{% <libref book="1-kings" chapter={11} verse={14}> %}1 Kings 11:14, 23, 25{% </libref> %}**: God raises up *satanim* (adversaries) against Solomon — geopolitical opponents
-- **{% <libref book="numbers" chapter={22} verse={22}> %}Numbers 22:22, 32{% </libref> %}**: the angel of Yahweh stands as a *satan* (adversary) against Balaam
+In Numbers 22 the satan is an angel.
+When the seer Balaam sets out on a journey that angers God, “the angel of Jehovah placed himself in the way for an adversary against him” ({% <libref book="numbers" chapter={22} verse={22}> %}Numbers 22:22{% </libref> %}).
+Balaam's donkey sees the drawn sword before Balaam does, and the angel explains: “I am come forth for an adversary, because thy way is perverse before me” ({% <libref book="numbers" chapter={22} verse={32}> %}22:32{% </libref> %}).
+Here the satan is God's own messenger and does what God wants.{{ <cite id="numbers" text="[3]" title="Numbers 22:22–35" /> }}
 
-So "satan" is a relational designation, not a proper name: the figure is named for its function — adversarial opposition — not for an individual identity.
+### Job
+
+The story that frames the book of Job opens with a session of the heavenly court.
 
-### "ha-satan" as institutional designation
+> The day came when the sons of the Elohim came to present themselves before YHWH — and the adversary also came among them.
+>
+> ({% <libref book="job-woh" chapter={1} verse={6}> %}Job 1:6{% </libref> %})
 
-The definite form **ha-satan** (הַשָּׂטָן, "the satan," "the adversary") is the Hebrew Bible's institutional designation for the figure who performs adversarial opposition within the divine council:
+The “sons of the Elohim” are the members of God's court, *Elohim* being the Hebrew word usually translated “God”.
+{% <wiki slug="yahweh"> %}Yahweh{% </wiki> %} points to Job as a man without equal, and the adversary answers with a question:
 
-- **{% <libref book="job-woh" chapter={1} verse={6}> %}Job 1:6-12{% </libref> %}, {% <libref book="job-woh" chapter={2} verse={1}> %}2:1-7{% </libref> %}**: the principal Satan passage; the figure presents itself before Yahweh among the *benei ha-Elohim* (sons of Elohim) and enters the institutional dialogue
-- **Zechariah 3:1-2**: the figure stands at Joshua the high priest's right hand "to oppose him" (*l'sitno*); Yahweh rebukes it
-- **{% <libref book="1-chronicles" chapter={21} verse={1}> %}1 Chronicles 21:1{% </libref> %}**: the figure incites David to take a census (the parallel {% <libref book="2-samuel" chapter={24} verse={1}> %}2 Samuel 24:1{% </libref> %} names Yahweh as the inciter)
+> Does Job fear Elohim for nothing?
+> Have you not put a hedge around him and around his house and around all that is his on every side?
+> You have blessed the work of his hands, and his livestock has spread out in the land.
+> But put out your hand and touch all that is his — and surely he will curse you to your face.
+>
+> ({% <libref book="job-woh" chapter={1} verse={9}> %}Job 1:9–11{% </libref> %})
 
-The figure is a member of the divine council holding the office of adversarial opposition — the holder of an office, not the embodiment of evil.
+Yahweh places all that Job has in the adversary's hand and forbids him to touch Job himself.
+When Job stays faithful after losing his herds and his children, the adversary asks for a harder test, and Job's body is given over too: “he is in your hand — only spare his life” ({% <libref book="job-woh" chapter={2} verse={6}> %}2:6{% </libref> %}).{{ <cite id="job" text="[4]" title="Job 1:6–2:7" /> }}
 
-### Greek "diabolos" as functional designation
+The adversary never acts outside the limits he is given.
+Yahweh even takes a share of the blame, saying “you incited me against him to swallow him without cause” ({% <libref book="job-woh" chapter={2} verse={3}> %}2:3{% </libref> %}).
+After the second test the adversary is not mentioned again, and the ending speaks of “all the evil that YHWH had brought upon him” ({% <libref book="job-woh" chapter={42} verse={11}> %}42:11{% </libref> %}).
+His question, whether anyone serves God without reward, drives the whole book.
+A similar scene in 1 Kings has a spirit step forward in the heavenly court and offer to mislead King Ahab ({% <libref book="1-kings-woh" chapter={22} verse={19}> %}1 Kings 22:19–22{% </libref> %}).{{ <cite id="1-kings" text="[5]" title="1 Kings 22:19–23" /> }}
 
-The Greek **diabolos** (διάβολος, "slanderer," "one who speaks against") is the New Testament's translation of *satan*{{ <footnote id="5" /> }}, from *diaballein* (διαβάλλειν, "to throw across," "to slander"). It means "the slanderer" — the one who impugns, raises objections, challenges — preserving the functional character.
+The book of Job names no datable event.
+Most scholars place it in the later sixth century BCE, after the Babylonian conquest of Judah, though proposals range from the tenth century to the second.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[1]" title="Dictionary of Deities and Demons, p. 728" /> }}{{ <cite id="6" text="[6]" title="Page 2007, p. 449" /> }}
 
-New Testament uses of *diabolos*:
+### Zechariah
 
-- **{% <libref book="matthew-woh" chapter={4} verse={1}> %}Matthew 4:1, 5, 8, 11{% </libref> %}**: the wilderness-testing narrative
-- **{% <libref book="luke-woh" chapter={4} verse={2}> %}Luke 4:2-13{% </libref> %}**: the parallel wilderness testing
-- **{% <libref book="john" chapter={8} verse={44}> %}John 8:44{% </libref> %}**: "the desires of the *diabolos* your father"
-- **Pauline and other passages**: continuing institutional designation
+The prophet Zechariah was active around 520 BCE, when the Jerusalem temple was being rebuilt.
+In one of his visions the heavenly court sits in judgment:
 
-Both terms name the figure by function, not by personal name. The medieval elaboration of *diabolos* into "the Devil" with red skin, horns, and cloven hoofs is a cultural overlay that obscured the original meaning.
+> And he showed me Joshua the high priest standing before the angel of Jehovah, and Satan standing at his right hand to be his adversary.
+> And Jehovah said unto Satan, Jehovah rebuke thee, O Satan; yea, Jehovah that hath chosen Jerusalem rebuke thee: is not this a brand plucked out of the fire?
+>
+> (Zechariah 3:1–2){{ <cite id="zechariah" text="[7]" title="Zechariah 3:1–7" /> }}
 
-### Other linguistic designations
+The older English version prints “Satan” as a name, where the Hebrew has “the adversary”.
+He stands at the right hand, the accuser's place in Psalm 109.
+His charge is not reported; Joshua's filthy clothes are taken away and he is dressed in clean ones.
+The biblical scholar Peggy L. Day connects the scene with a dispute among the returned exiles over whether Joshua should be high priest.
+On this reading the adversary speaks for the losing side.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[1]" title="Dictionary of Deities and Demons, pp. 728–729" /> }}
 
-Other designations in the cross-cultural tradition:
+### Chronicles
 
-- **Latin**: *Satanas* (from Hebrew); *Diabolus* (from Greek)
-- **Arabic**: *Shaytan* (شيطان), the Quranic designation, parallel to the Hebrew *satan*{{ <cite id="the-qur-an" text="[3]" title="*The Qur'an* — the Shaytan and Iblis material parallel to the Hebrew *satan*" /> }}
-- **Aramaic**: *Satana* (סטנא), the cognate adversarial term
-- **Ethiopic**: *Saytan*, in the Ethiopian Christian tradition
+King David's census is told twice.
+In the older version God prompts it: “the anger of Jehovah was kindled against Israel, and he moved David against them, saying, Go, number Israel and Judah” ({% <libref book="2-samuel" chapter={24} verse={1}> %}2 Samuel 24:1{% </libref> %}).{{ <cite id="2" text="[2]" title="2 Samuel 24:1" /> }}
+The author of Chronicles, who used the books of Samuel as a source, wrote instead: “Satan stood up against Israel, and moved David to take a census of Israel” ({% <libref book="1-chronicles" chapter={21} verse={1}> %}1 Chronicles 21:1{% </libref> %}).{{ <cite id="1-chronicles" text="[8]" title="1 Chronicles 21:1" /> }}
+The work is generally dated to about the middle of the fourth century BCE, though Peggy Day argues for a first edition around 520.{{ <cite id="9" text="[9]" title="Jonker 2017" /> }}{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[1]" title="Dictionary of Deities and Demons, p. 730" /> }}
 
-### "Satan" as proper-name designation in conflated tradition
+The Hebrew has no article here, and a majority of scholars take the word as a name, the only such case in the Hebrew Bible.
+Others see a human enemy or an unnamed heavenly adversary.
+Day argues that the change protects the bond between God and the ideal king, and that even as a name the word is “still a long way from connoting Satan, God's evil archenemy”.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[1]" title="Dictionary of Deities and Demons, pp. 729–730" /> }}
+Louis Jonker, an Old Testament scholar at Stellenbosch, prefers a heavenly go-between and warns against reading the later devil back into the verse.{{ <cite id="9" text="[9]" title="Jonker 2017" /> }}
 
-Contemporary Western Christianity treats "Satan" as a proper name for a cosmic-evil figure — the result of Second Temple and Christian development that reified the functional designation into a personal identity. The framework reads this as later development, not the figure's original character: the Hebrew Bible's institutional *satan* is not the medieval cosmic-evil personification. The conflation history is treated under *The figure's content* below.
+## Second Temple writings
 
-### Corpus-internal usage
+Jewish books written between the third century BCE and the first century CE explain much of the world's evil by hostile spirits under a leader.
+The leader has no fixed name.
 
-The corpus uses **Satan** as the primary name while treating the figure as an Eloha home-world faction leader, not the medieval cosmic-evil personification — following the standard Western name while preserving the four-figure taxonomy and the principled-opposition reading.
+In the {% <wiki slug="book-of-jubilees"> %}Book of Jubilees{% </wiki> %}, of the second century BCE, he is Mastema, “hostility”.
+The spirits he commands are the offspring of the {% <wiki slug="watchers"> %}Watchers{% </wiki> %}, angels who had come down to earth.
+When God orders the spirits bound after the Flood, Mastema asks him to “leave some of them before me, so that they may hear my voice and do everything that I tell them” ({% <libref book="jubilees-woh" chapter={10} verse={8}> %}Jubilees 10:8{% </libref> %}).
+A tenth remain, “so that they might be before Satan on the earth” ({% <libref book="jubilees-woh" chapter={10} verse={11}> %}10:11{% </libref> %}).
+Mastema later proposes that Abraham be told to sacrifice Isaac ({% <libref book="book-of-jubilees" chapter={17} verse={10}> %}17:10{% </libref> %}) and helps the Egyptians against Moses ({% <libref book="book-of-jubilees" chapter={48} verse={5}> %}48:5{% </libref> %}).{{ <cite id="book-of-jubilees" text="[10]" title="Jubilees 10:5–11; 17:10; 48:5–7" /> }}
+R. H. Charles, who edited and translated the book, observed that it hands to Mastema deeds that the Bible ascribes to God, as Chronicles does with the census.{{ <cite id="charles-apocrypha-pseudepigrapha" text="[11]" title="Charles 1913, note to Jubilees 48:2" /> }}
+
+A later part of {% <wiki slug="book-of-enoch"> %}1 Enoch{% </wiki> %} speaks of satans in the plural, who come before God to accuse the people of the earth and are kept away by an angel ({% <libref book="book-of-enoch" chapter={40} verse={3}> %}1 Enoch 40:7{% </libref> %}).
+The same part of the book also knows a single Satan: the fallen angels are condemned for “becoming subject to Satan” ({% <libref book="book-of-enoch" chapter={54} verse={6}> %}54:6{% </libref> %}).
+The *Assumption of Moses* expects a day when “Satan shall be no more” (10:1), and Jubilees a time with “no Satan nor any evil destroyer” ({% <libref book="book-of-jubilees" chapter={23} verse={17}> %}23:17{% </libref> %}).{{ <cite id="charles-apocrypha-pseudepigrapha" text="[11]" title="1 Enoch 40:7 and 54:6; Assumption of Moses 10:1" /> }}
+These two are among the earliest texts in which Satan is beyond dispute a personal name.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[1]" title="Dictionary of Deities and Demons, p. 730" /> }}
+
+In the Dead Sea Scrolls from Qumran the most prominent evil being is Belial, whose name is a Hebrew word for wickedness or worthlessness.
+He usually commands the forces of evil.{{ <cite id="12" text="[12]" title="Guerra 2017, section 4.3.2" /> }}
+The present age is the time of his rule, people belong either to the lot of God or to the lot of Belial, and God will destroy him at the end of a great war.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[1]" title="Dictionary of Deities and Demons, pp. 170–171" /> }}
+The Community Rule, in a copy made between about 100 and 75 BCE,{{ <cite id="37" text="[37]" title="Israel Museum, The Community Rule" /> }} sets a Prince of Light against an Angel of Darkness, whom scholars identify with Belial.
+The Angel rules the children of falsehood and leads the righteous astray (1QS 3:20–25).
+Both powers come from God, who “created the spirits of Light and Darkness” (3:25).{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[1]" title="Dictionary of Deities and Demons, pp. 245, 553" /> }}
+
+Other writings tell how the devil turned to evil.
+The Wisdom of Solomon says that “by the envy of the devil death entered into the world” (2:24).
+In the Latin *Life of Adam and Eve* the devil tells Adam that he lost heaven because he refused to honor the newly made human as the image of God: “I will not worship an inferior and younger being” (14:3).{{ <cite id="charles-apocrypha-pseudepigrapha" text="[11]" title="Wisdom 2:24; Life of Adam and Eve 12–16" /> }}
+The date of the *Life* is disputed: its Greek version is usually placed between about 100 and 300 CE,{{ <cite id="38" text="[38]" title="Arbel 2017" /> }} and another view puts the work in the fourth century.{{ <cite id="kelly-satan-biography" text="[33]" title="Kelly 2006, introduction, p. 8" /> }}
+The scene of the refusal is known from the Latin, Armenian and Georgian versions.{{ <cite id="39" text="[39]" title="Orlov, The Watchers of Satanail" /> }}
 
-## Conventional understanding
+## New Testament
 
-The conventional understanding of Satan is layered: the Hebrew Bible, Second Temple developments, Christian elaboration, and the medieval-modern Western reception.
-
-### The Hebrew Bible figure
-
-On mainstream scholarship, the Hebrew Bible's *satan* is a limited, institutional figure, not the cosmic-evil personification of later tradition.
-
-**The Job episode**. Job (composed roughly 6th–4th centuries BCE) gives the principal articulation. The figure appears in {% <libref book="job-woh" chapter={1} verse={6}> %}Job 1:6-12{% </libref> %} and {% <libref book="job-woh" chapter={2} verse={1}> %}Job 2:1-7{% </libref> %} as a member of the divine council (*benei ha-Elohim*, "sons of Elohim") acting as adversarial tester — on collegial terms with Yahweh, in institutional dialogue, and operating with explicit Yahweh authorization.
-
-**The Zechariah episode**. Zechariah 3:1-2 (late 6th–early 5th century BCE) keeps the same institutional role — standing at Joshua the high priest's right hand "to oppose him" (*l'sitno*). Yahweh rebukes the figure, but it is adversarial opposition within the council, not cosmic evil.
-
-**The Chronicler's shift**. {% <libref book="1-chronicles" chapter={21} verse={1}> %}1 Chronicles 21:1{% </libref> %} (c. 4th century BCE) differs: "Satan stood up against Israel and incited David to count Israel." The parallel {% <libref book="2-samuel" chapter={24} verse={1}> %}2 Samuel 24:1{% </libref> %} attributes the inciting to Yahweh: "Again the anger of Yahweh was kindled against Israel, and he incited David against them." The substitution marks Satan's early development into a figure independent of Yahweh's direct action.
-
-**The broader context**. The Hebrew Bible's treatment is limited next to later tradition. The figure is not a cosmic presence in Genesis, Exodus, or the early Pentateuch; the Eden serpent is not identified as Satan in the Hebrew text{{ <cite id="genesis" text="[4]" title="Genesis — the Eden serpent narrative (chapter 3); the figure is not identified as Satan in the Hebrew text" /> }} (a post-biblical identification); the cosmic-evil personification is absent from the Hebrew Bible.
-
-### The Second Temple period developments
-
-The Second Temple period (c. 6th century BCE–1st century CE) reshaped the satan figuration and shaped later Christian reception.
-
-**Persian dualism**. Achaemenid Zoroastrianism set Ahura Mazda (good) against Angra Mainyu / Ahriman (evil). Post-exilic Jewish contact with it shaped Jewish demonology, and the limited *satan* figure absorbed aspects of the dualistic framework.
-
-**The Watchers**. {% <wiki slug="book-of-enoch"> %}1 Enoch{% </wiki> %} (c. 3rd century BCE–1st century CE) develops the angelic-rebellion narrative from the {% <libref book="genesis-woh" chapter={6} verse={1}> %}Genesis 6:1-4{% </libref> %} *benei ha-Elohim* material. The Watchers — named angels who descended and fathered offspring with human women, Azazel among their leaders — become the world's principal source of evil in that framework.{{ <cite id="1-enoch-the-book-of-the-watchers" text="[5]" title="*1 Enoch: The Book of the Watchers* — Watchers-and-Azazel material as principal Second Temple source for cosmic-evil-figure development" /> }}{{ <cite id="book-of-enoch" text="[6]" title="*Book of Enoch* — the broader Enochic corpus's elaboration of the angelic-rebellion narrative" /> }} The material shapes cosmic-evil traditions across Second Temple Judaism.
-
-**Qumran**. The Dead Sea Scrolls set a "Spirit of Truth" against a "Spirit of Falsehood" (or "Belial"), pushing cosmic-evil traditions toward the dualistic framework that later influenced Christianity.
-
-**The intertestamental conflation**. Across the period, distinct figures converged toward the unified cosmic-evil figure of Christian tradition: the Hebrew Bible *satan* (institutional opposition); the Eden serpent ({% <libref book="genesis-woh" chapter={3}> %}Genesis 3{% </libref> %}); the morning star of {% <libref book="isaiah-woh" chapter={14} verse={12}> %}Isaiah 14:12{% </libref> %} (Hebrew *helel ben shachar*, "shining one, son of the morning"); the king of Tyre of {% <libref book="ezekiel-woh" chapter={28} verse={11}> %}Ezekiel 28:11-19{% </libref> %}; the Watchers; and other adversarial figures.
-
-### The Christian-tradition development
-
-New Testament, patristic, and medieval theology produced the cosmic-evil personification that has dominated the Western imagination for nearly two thousand years.
-
-**The New Testament figure**. The New Testament makes Satan the principal cosmic adversary of Jesus and the mission: the wilderness testing ({% <libref book="matthew-woh" chapter={4} verse={1}> %}Matthew 4:1-11{% </libref> %}; {% <libref book="luke-woh" chapter={4} verse={1}> %}Luke 4:1-13{% </libref> %}); Synoptic possession and exorcism; Paul's references; and the {% <libref book="revelation-woh" chapter={12}> %}Revelation 12{% </libref> %} dragon "the great dragon, that ancient serpent, who is called the devil and Satan."
-
-**Patristic development**. Justin Martyr, Origen, Augustine, and others elaborated the satan-lucifer-devil figure into a cosmic-evil personification with a fall-from-heaven narrative drawn from Isaiah 14:12 and Luke 10:18.
-
-**Augustine**. Augustine of Hippo (354–430 CE) treated the figure systematically, especially in *The City of God*, and set the medieval pattern: Satan as cosmic-evil personification opposed to God across history.
-
-**Medieval demonology**. Medieval theology built the elaborate demonology that ruled Western thought for a millennium — the Devil with red skin, horns, and cloven hoofs, subordinate demons, a detailed hell, and wide folkloric reception.
-
-**Reformation and after**. Luther, Calvin, and others kept the medieval cosmic-evil framework while revising specific points, and satan-theology kept developing across denominations.
-
-### The Islamic tradition
-
-Islam preserves parallel material on **shaytan** (شيطان) and **Iblis** (إبليس).
-
-**Iblis in the Quran**. Iblis refuses to bow to Adam at the divine command ({% <libref book="quran-woh" chapter={2} verse={34}> %}Quran 2:34{% </libref> %}, {% <libref book="quran-woh" chapter={7} verse={11}> %}7:11-13{% </libref> %}, {% <libref book="quran-woh" chapter={15} verse={28}> %}15:28-44{% </libref> %}, {% <libref book="quran-woh" chapter={17} verse={61}> %}17:61-65{% </libref> %}, {% <libref book="quran-woh" chapter={18} verse={50}> %}18:50{% </libref> %}, {% <libref book="quran-woh" chapter={20} verse={116}> %}20:116{% </libref> %}, {% <libref book="quran-woh" chapter={38} verse={71}> %}38:71-85{% </libref> %}). His refusal is pride and rebellion, and he is granted respite until judgment to test humanity — a testing function paralleling the Hebrew *satan*.
-
-**Shaytan as category**. The Quranic *shaytan* (plural *shayatin*) is a broader class of adversarial figures — Iblis and subordinate entities — functioning as tempters.
-
-**Relationship to the Hebrew/Christian tradition**. Iblis/shaytan shares structural and functional content with the Hebrew/Christian satan while developing its own theology: the fall from favor, the testing role, and the adversarial position all parallel the earlier framework.
-
-### The mainstream scholarly engagement
-
-Mainstream Hebrew Bible scholarship has worked to distinguish the *satan* from the later cosmic-evil personification. **Peggy L. Day** (1988), **Marvin H. Pope** (1973), **Norman C. Habel** (1985), **Jeffrey Burton Russell**'s four-volume history, **Elaine Pagels** (1995), and **Henry Ansgar Kelly** (2006) are the principal voices — treated in detail under *Modern reinterpretations* below. Kelly's *Satan: A Biography* aligns structurally with the corpus's account of the conflation while working from mainstream historical-philological warrant.
-
-**Mauro Biglino's strict-translational approach**. Biglino's work on the Hebrew Bible (*The Naked Bible: The Truth About the Most Famous Book in History*, with Giorgio Cattaneo, Uno, 2022){{ <cite id="the-naked-bible" text="[7]" title="Biglino & Cattaneo, *The Naked Bible* (2022) — strict-literal Hebrew translation including the *satan* material" /> }} aligns with the corpus on the figure's original character, arguing that strict literal Hebrew reveals content mainstream translation obscures.{{ <cite id="the-bible-is-not-a-sacred-book" text="[8]" title="Biglino, *The Book That Will Forever Change Our Ideas About the Bible* / *The Bible Is Not a Sacred Book* — strict-literal Hebrew Bible series, foundational philological argument" /> }}
-
-The framework aligns with mainstream scholarship on the figure's original limited and institutional character; its own contribution is the four-figure taxonomy distinguishing Satan from Lucifer, the Serpent, and the Devil with an operational specificity mainstream scholarship has not produced.
-
-## In primary sources
-
-The primary-source material on Satan is a set of Yahweh-delivered passages across the Raëlian books, with later development in *timeline.epub*.
-
-### The Job passage in *The Book Which Tells the Truth*
-
-The first passage establishing Satan's institutional role is in *The Book Which Tells the Truth* (1974), the "Satan" section{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="Vorilhon (Raël), *The Book Which Tells the Truth* (1974) — 'Satan' section, Job-passage exegesis" /> }}:
-
-> *"In the Book of Job, Chapter 1, you have the explanation of Satan:"*
-> 
-> > *"Now there was a day when the sons of Elohim came to present themselves before Yahweh, and Satan came also among them. — Job 1:6"*
-> 
-> *"Elohim in Hebrew literally means 'those who came from the sky'. The 'sons of Elohim', in other words, the creators who watch human beings, report regularly to their planet of origin, indicating for the most part that human beings venerate and love the Elohim. But one of these Elohim, called Satan, was part of a group, which had always condemned the creation of other intelligent beings on a planet as close as the Earth, seeing them as a possible threat. That is why, on seeing Job's devotion, which was one of the best examples of human beings loving their creators, he said:"*
-> 
-> > *"Doth Job fear Elohim for nought?... But put forth thine hand now, and touch all that he hath, and he will curse thee to thy face. And Yahweh said unto Satan, 'Behold, all that he hath is in thy power; only upon himself put not forth thine hand.' — Job 1:9-12"*
-> 
-> *"Hearing Satan's assertion that had Job not been rich, he would not have loved his creators, the government gave full power to Satan to ruin Job. It would then be seen if he still venerated his creators, and that is why killing him was forbidden."*
-> 
-> *"On seeing Job's dedication to respecting his creators, even when he was ruined, the government triumphed over the opposition, Satan. But Satan retorted that though Job had lost many things, he was still in good health. So the government gave Satan carte blanche so long as he did not kill Job:"*
-> 
-> > *"Behold, he is in thine hand; but save his life. — Job 2:6"*
-> 
-> *"Finally, in view of Job's humility, the creators healed him and gave him back his wealth, his children and his health."*
-
-The passage establishes several components:
-
-**1. Institutional position**. Satan is "one of these Elohim, called Satan," part of "a group, which had always condemned the creation of other intelligent beings on a planet as close as the Earth, seeing them as a possible threat" — a faction within the Council.
-
-**2. Collegial relationship**. The dialogue shows "good relations, or even fraternal relations between Yahweh and Satan." Yahweh is the senior authority, Satan the opposition leader; the exchange is normal political deliberation, not good-versus-evil.
-
-**3. Testing protocol**. Satan tests Job's loyalty through ruin and disease under explicit Yahweh authorization and limits ("only upon himself put not forth thine hand"; then "save his life") — procedural, not malevolent.
-
-**4. Resolution**. Once Job's loyalty holds, "the creators healed him and gave him back his wealth, his children and his health" — the restoration confirms the procedural character.
-
-### The "Humans Could Not Understand" passage
-
-The next passage, in *Extra-Terrestrials Took Me to Their Planet* (1975), places Satan within the factional dynamic{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Vorilhon (Raël), *Extraterrestrials Took Me to Their Planet* (1975) — 'Humans Could Not Understand' section, antediluvian destruction-decision context" /> }}:
-
-> *"As time passes, Satan accumulates proof of Man's aggression by observing the way in which humans kill each other with the weapons that are given to them by the sons of Lucifer's exiled group of Elohim. The latter is involved in 'tender' relations with the daughters of men who manage to receive weapons in exchange for their charms, under the false pretense of giving them to their fathers or brothers so that they can hunt for food. In fact, men choose to fight abominable battles among themselves with this arsenal."*
-> 
-> *"Seeing the proofs of such a slaughter, brought by Satan before the Council of the Eternals, Yahweh decides to do what Satan asks, that is to say, totally destroy the life that has been created on Earth, and by the same token allow Lucifer's group to return to their own planet and be forgiven, thus putting an end to their exile."*
-
-The passage sets Satan's role in the antediluvian destruction decision:
-
-**1. Evidence accumulation**. Satan gathers proof of human aggression by observing Earth, pre-flood violence supplying the material for the opposition's case.
-
-**2. Council presentation**. He brings the evidence before the Council of the Eternals, the procedure through which the destruction was decided.
-
-**3. Yahweh's shift**. Yahweh, who had backed the human creation and resisted the faction's destruction calls while the threat was speculative, now moves to destruction on the accumulated evidence.
-
-### The post-flood transformation passage
-
-Satan's post-flood transformation appears in the same book{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Vorilhon (Raël), *Extraterrestrials Took Me to Their Planet* (1975) — Cosmic Chain discovery and post-flood Council vote" /> }}:
-
-> *"It was only then that the Elohim discovered that they too had been created in the same manner that they had created man, scientifically, in a laboratory, by other people coming from another world. They then decided never again to destroy humanity, and helped Lucifer's group to re-implant the life forms preserved in the 'ark'. Satan is still convinced of the evil in Man, but he bows before the majority of those who, behind Yahweh, think the contrary within the council of the Eternals. Yahweh understood, through the message contained in the unmanned spaceship coming from another planet which landed on their planet, that if men are violent they will 'self-destroy' when they discover energies enabling them to enter an interplanetary level of civilization."*
-
-The passage sets Satan's post-flood position:
-
-**1. The Cosmic Chain**. The Elohim learned they too had been created — see the {% <wiki slug="cosmic-chain"> %}Cosmic Chain{% </wiki> %} entry.
-
-**2. The Council vote**. The Council voted never again to destroy humanity, their own created status motivating the reversal.
-
-**3. Opposition with submission**. *"Satan is still convinced of the evil in Man, but he bows before the majority of those who, behind Yahweh, think the contrary."* His principled opposition continues, but he accepts the majority outcome.
-
-### The prophet-testing passages
-
-Satan's prophet-testing role appears in the Jesus-related content{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Vorilhon (Raël), *Extraterrestrials Took Me to Their Planet* (1975) — prophet-testing function and diabolos etymology" /> }}:
-
-> *"Messages of such importance could be given only to trustworthy people, and first of all, the Elohim had to assure themselves that their chosen ones were faithful to their creators, so that they would not betray what was revealed to them. So Satan was given the responsibility of testing the prophets."*
-> 
-> *"How are they going to test the faithfulness of these people? Once a person has been contacted by the messengers of the Elohim, telling him of his mission, Satan or one of his men would contact the prophet-to-be and by slander would destroy the Elohim in his mind, trying to get the human to abjure his fathers, or to accept to betray his mission on the promise of material advantages, for example. What is the word for slanderer in Greek? Simply diablos. Here is our famous devil, but he still has no horns, no hooves..."*
-
-The passage establishes:
-
-**1. The testing role**. Satan's post-flood function is systematic testing of prophets by adversarial interview.
-
-**2. Method**. Slander against the Elohim, pressure to abjure the creators, and offers of material reward for betrayal.
-
-**3. The *diabolos* etymology**. The Greek for "the devil," *diabolos*, means "slanderer": the figure who tests prophets by slander, not the cosmic-evil personification of medieval theology. The source's framing — *"here is our famous devil, but he still has no horns, no hooves"* — makes the point with gentle irony.
-
-### The Jesus testing passages
-
-The Jesus testing quotes the {% <libref book="matthew-woh" chapter={4} verse={1}> %}Matthew 4:1-11{% </libref> %} wilderness narrative with exegesis:
-
-> *"Jesus, for example, was taken into the desert for forty days for his initiation period, and was at certain times confronted with, 'the devil' to see if he would deny his father:"*
-> 
-> > *"Then was Jesus led up of the Spirit into the wilderness to be tempted of the devil. — Matthew 4:1"*
-> 
-> *"Or, to be clearer: 'Jesus was taken to the desert to be tested by a slanderer.'"*
-
-The passage applies the testing-by-slanderer reading to the wilderness narrative:
-
-**1. Three tests**. The bread test (using his powers for comfort), the temple test (demanding alliance intervention to prove his status), and the kingdoms test (trading his commitment for political power) — covering self-interest, pride, and worldly ambition.
-
-**2. Outcome**. Jesus passes all three, proving reliable.
-
-**3. Completion**. *"Then the devil leaveth him; and behold, angels came and ministered unto him."* ({% <libref book="matthew-woh" chapter={4} verse={11}> %}Matthew 4:11{% </libref> %}) — the alliance officers resume contact and Jesus is released to his mission.
-
-### The Council-debate passage
-
-Satan's continuing factional position appears in *Extra-Terrestrials Took Me to Their Planet* (1975), in the meeting-with-the-Elohim narrative{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Vorilhon (Raël), *Extraterrestrials Took Me to Their Planet* (1975) — Périgord meeting, Satan's continuing opposition position" /> }}:
-
-> *"I must warn you that among the Elohim there is not only one opinion as to the future of Humanity on Earth. Yahweh thinks that men are good, and he feels that we should let them progress by themselves, convinced that if they are negative, they will self-destroy."*
-> 
-> *"All my many followers and I, think that men are evil and that we should help mankind hasten its self-destruction."*
-
-Satan keeps his opposition within the post-flood settlement, still leading the home-world faction into the present.
-
-### The broader source-material context
-
-Supporting material spans several passages:
-
-- The home-world prologue (the laboratory incident and the shutdown): {% <wiki slug="dragons"> %}Dragons{% </wiki> %}
-- The four-figure taxonomy: {% <wiki slug="lucifer"> %}Lucifer{% </wiki> %} and {% <wiki slug="serpent"> %}Serpent{% </wiki> %}
-- The Council dynamics: {% <wiki slug="council-of-the-eternals"> %}Council of the Eternals{% </wiki> %}
-- Yahweh's moderate position: {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %}
-- The destruction decision: {% <wiki slug="great-flood"> %}Great Flood{% </wiki> %}
-- The Cosmic Chain discovery: {% <wiki slug="cosmic-chain"> %}Cosmic Chain{% </wiki> %}
-- The Theomachy narrative: {% <wiki slug="theomachy"> %}Theomachy{% </wiki> %}
-- The Jesus testing: {% <wiki slug="jesus"> %}Jesus{% </wiki> %}
-
-## The figure's content
-
-### Satan's factional-political position
-
-Satan leads the Council's opposition party — the faction that has consistently opposed creating synthetic beings capable of equaling or surpassing their makers. Its argument: such creations are dangerous, and no protocol, oversight, or geographic distance can contain the risk. Satan advances this as principled position, not malevolence, and points to empirical support — the home-world laboratory incident, antediluvian human aggression, and later violence. The position has held since before the Earth program began; it is foundational, not opportunistic. And the Job dialogue shows a collegial relationship — "good relations, or even fraternal relations between Yahweh and Satan" — institutional politics, not good versus evil.
-
-### The four-figure taxonomy
-
-The framework's central contribution is distinguishing Satan from three figures Western tradition has conflated:
-
-- **Satan**: the home-world Council opposition leader, never on Earth — the faction that opposed creating beings in the Elohim's own image; his post-flood prophet-testing continues that opposition.
-- **Lucifer**: the Earth-based exiled-creator faction leader and Eden disclosure agent, who pressed for full disclosure to humanity about their origins and the Council's prohibitions; later the instructor of humanity and the post-flood alliance partner of the human creation. See the {% <wiki slug="lucifer"> %}Lucifer{% </wiki> %} entry.
-- **The Serpent**: the Lucifer faction collectively in the disclosure role — the Hebrew *ha-nachash* of the Genesis 3 narrative, with a broader cross-cultural Serpentine tradition. See the {% <wiki slug="serpent"> %}Serpent{% </wiki> %} entry.
-- **The Devil / *diabolos***: not a separate figure but the Greek designation for Satan's prophet-testing role — the slanderer-tester who verifies prophets by adversarial interview.
-
-Each differs in location (home world vs. Earth), political position, and narrative role. Conflating the four into one cosmic-evil personification obscured the original political structure.
-
-### The conflation history
-
-**Sodom as catalyst**. The corpus reads the destruction of Sodom and Gomorrah (see the {% <wiki slug="sodom-and-gomorrah"> %}Sodom and Gomorrah{% </wiki> %} entry) as the disruption that ended the framework preserving the distinctions: with the educated class destroyed, the post-Sodom population could no longer maintain them.
-
-**Progressive merging**. From Sodom to the later prophetic literature, the four figures merged. The Serpent became associated with rebellion rather than the Lucifer-faction disclosure role, the rebel Serpent with Satan's home-world opposition, and Lucifer with both.
-
-**Persian dualism**. Zoroastrian dualism shaped Second Temple Judaism, the limited *satan* absorbing the Angra Mainyu / Ahriman framing and its good-versus-evil axis.
-
-**Christian synthesis**. By the late Second Temple period the merging was complete: Lucifer and Satan fused into a single cosmic-evil figure, the Serpent identified with it, the original distinctions lost. Christianity elaborated it into the Devil, the prince of darkness; medieval theology refined it into the demonology that ruled Western thought for a millennium.
-
-**Persistence**. That conflated figure remains the dominant Western sense of "Satan." Disentangling the four works against two thousand years of accumulated elaboration.
-
-### The post-flood institutional role
-
-Satan's opposition survives the post-flood vote — *"Satan is still convinced of the evil in Man, but he bows before the majority of those who, behind Yahweh, think the contrary within the council of the Eternals"* — and is channeled into testing prophets. The logic: a prophet who could be turned would be a liability; one who resisted could be trusted, because the opposition's genuine skepticism exposes any weakness. The method runs through slander against the Elohim, pressure to abjure the creators, offers of material reward for betrayal, and situation-tests calibrated to the individual — the bread test for someone fasting, the temple test for someone needing validation, the kingdoms test for someone capable of political ambition. Genuine opposition is exactly what makes the testing valuable; a pro-forma test by an aligned figure would not.
-
-### Broader significance
-
-**Principled opposition**. Reading Satan as a principled opponent rather than cosmic-evil personification replaces the good-versus-evil axis with ordinary institutional deliberation, and treats the Western cosmic-evil figure as a historical-cultural product, not the figure's original character.
-
-**Democratic institutions**. Satan's submission to the Council majority casts the Elohim civilization as democratic-institutional rather than theocratic — opposition that continues while accepting the vote.
-
-**An open question**. Whether Satan's argument is correct — whether synthetic creations capable of equaling their makers must become dangerous — has been tested across the post-flood period, the prophetic tradition, and the present, and the framework leaves it open.
-
-## Application across the corpus
-
-Satan figures across several entries; each treats a different facet:
-
-- {% <wiki slug="lucifer"> %}Lucifer{% </wiki> %} — the home-world Council opposition from which the Earth-based Lucifer faction is distinguished
-- {% <wiki slug="serpent"> %}Serpent{% </wiki> %} — the four-figure taxonomy separating Satan from the Serpent
-- {% <wiki slug="council-of-the-eternals"> %}Council of the Eternals{% </wiki> %} — Satan's factional role within Council dynamics
-- {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %} — the politics between the Council president and the opposition leader
-- {% <wiki slug="great-flood"> %}Great Flood{% </wiki> %} — Satan's evidence-accumulation and Council-presentation role in the destruction decision
-- {% <wiki slug="theomachy"> %}Theomachy{% </wiki> %} — Satan's Council-side position in the multi-age conflict
-- {% <wiki slug="cosmic-chain"> %}Cosmic Chain{% </wiki> %} — Satan's response to the discovery that the Elohim were themselves created
-- {% <wiki slug="jesus"> %}Jesus{% </wiki> %} — the prophet-testing function as applied to Jesus
-- {% <wiki slug="prophet"> %}Prophet{% </wiki> %} — the testing function across the prophetic tradition
-
-## Distinguishing from adjacent concepts
-
-### Satan vs. Lucifer
-
-{% <claim type="framework" id="woh-claim-0013"> %}Lucifer is the Earth-based exiled-creator faction leader; Satan is the home-world Council opposition leader — different locations, positions, and roles.{% </claim> %} They are political opponents, not good-versus-evil personifications: Lucifer advocates full disclosure to humanity; Satan opposes the human creation entirely. The Christian conflation of the two is the product of two thousand years of development that obscured their distinct identities.
-
-### Satan vs. the Serpent
-
-The Serpent is the Hebrew *ha-nachash*, the Lucifer faction in the Genesis 3 disclosure role on Earth; Satan is the home-world opposition leader who has never been on Earth. Their later conflation is a theological development.
-
-### Satan vs. the Devil
-
-The Devil — Greek *diabolos*, "slanderer" — is not a separate figure but Satan's functional designation in the testing role. Both name the figure by function: Satan in Hebrew, *diabolos* in Greek, *Diabolus* in Latin, "the Devil" in English. The red skin, horns, and cloven hoofs are a medieval overlay.
-
-### Satan vs. the cosmic-evil personification
-
-The medieval cosmic-evil personification is two thousand years of conflating the four figures (Satan, Lucifer, the Serpent, the Devil) with other adversarial figures — the Watchers, the Eden serpent, the Isaiah 14 morning star, the Ezekiel 28 king of Tyre. That is a historical result, not the figures' original character: the Hebrew *satan* and the four-figure taxonomy are what the conflation obscured.
-
-## Modern reinterpretations
-
-### Mainstream Hebrew Bible scholarship
-
-Mainstream scholarship distinguishes the Hebrew Bible *satan* from the later cosmic-evil personification. **Peggy L. Day**'s *An Adversary in Heaven: Satan in the Hebrew Bible* (Scholars Press, 1988) argues the figure is limited and institutional, its three principal passages (Job 1-2, Zechariah 3, 1 Chronicles 21) presenting it in institutional rather than cosmic-evil terms, developing across the post-exilic period. **Marvin H. Pope**'s *Job* (Anchor Bible, Doubleday, 1965; 3rd ed., 1973) documents the Near Eastern divine-council parallels and the procedural character of the Job dialogue. **Norman C. Habel**'s *The Book of Job* (Westminster Press, 1985) attends to the figure's institutional role. **Carol A. Newsom**'s *The Book of Job: A Contest of Moral Imaginations* (Oxford University Press, 2003) and **David J. A. Clines**'s three-volume *Job* (Word Biblical Commentary) develop the reading further.
-
-### The Second Temple period satan-development scholarship
-
-**Mary Boyce**'s *Zoroastrians: Their Religious Beliefs and Practices* (Routledge, 1979) documents the Zoroastrian influence on Second Temple Judaism — the Ahura Mazda vs. Angra Mainyu / Ahriman dualism absorbed into post-exilic Jewish thought. **George W. E. Nickelsburg**'s *1 Enoch 1: A Commentary on the Book of 1 Enoch, Chapters 1-36; 81-108* (Hermeneia, Fortress Press, 2001) and **Annette Yoshiko Reed**'s *Fallen Angels and the History of Judaism and Christianity: The Reception of Enochic Literature* (Cambridge University Press, 2005) trace the Watchers tradition's role in shaping demonological development. Qumran scholarship — **Geza Vermes**, **Lawrence H. Schiffman**'s *Reclaiming the Dead Sea Scrolls*, **James VanderKam**'s *The Dead Sea Scrolls Today* — documents the community's dualistic framework and its later influence.
-
-### The Christian-tradition demonology development
-
-**Jeffrey Burton Russell**'s four-volume history is the foundational account:
-
-- *The Devil: Perceptions of Evil from Antiquity to Primitive Christianity* (Cornell University Press, 1977)
-- *Satan: The Early Christian Tradition* (Cornell University Press, 1981)
-- *Lucifer: The Devil in the Middle Ages* (Cornell University Press, 1984)
-- *Mephistopheles: The Devil in the Modern World* (Cornell University Press, 1986)
-
-Across roughly three thousand years, it traces the limited Hebrew Bible figure into the medieval-modern cosmic-evil personification. **Elaine Pagels**'s *The Origin of Satan* (Random House, 1995) shows the personification serving the early Christian community's self-definition against rivals — Jewish, pagan, and heretical-Christian — a development shaped by social-political dynamics. **Henry Ansgar Kelly**'s *Satan: A Biography* (Cambridge University Press, 2006) argues the medieval figure is distinct from the Hebrew Bible one, aligning structurally with the corpus's account of the conflation from mainstream philological warrant. **Bernard McGinn**'s *Antichrist: Two Thousand Years of the Human Fascination with Evil* (Harper, 1994) and **W. Sibley Towner** extend the picture.
-
-### The Islamic shaytan/Iblis tradition
-
-**Whitney S. Bodman**'s *The Poetics of Iblīs: Narrative Theology in the Qurʼān* (Harvard Theological Studies, 2011) treats the Quranic Iblis's narrative-theological role, and **Peter J. Awn**'s *Satan's Tragedy and Redemption: Iblīs in Sufi Psychology* (Brill, 1983) the Sufi elaborations of the figure.
-
-### The framework's relationship to the broader landscape
-
-The corpus aligns with mainstream scholarship on much of the picture: the figure's original institutional character (Hebrew Bible scholarship), the Persian and Watchers contributions (Second Temple scholarship), and the post-biblical elaboration (Christian-tradition scholarship). It diverges on the underlying event: where mainstream scholarship treats the figure as religious-cultural development without a historical referent, the corpus reads the *satan* and related figures as memory of actual events involving an actual Eloha figure — a reading it shares with alternative-history approaches such as Biglino's translation work and Kelly's revisionism.
-
-## Comparative observations
-
-The Satan figure has cross-cultural parallels worldwide.
-
-### Zoroastrian Angra Mainyu / Ahriman
-
-The Zoroastrian *Angra Mainyu* (Avestan: 𐬀𐬢𐬭𐬀⸱𐬨𐬀𐬌𐬥𐬌𐬌𐬎, "destructive spirit") is Zoroastrianism's cosmic-evil figure, opposed to **Ahura Mazda** (good, light, truth, order) and associated with chaos and deception.{{ <cite id="avesta" text="[9]" title="*Avesta* — Zoroastrian scripture; the Angra Mainyu / Ahura Mazda cosmic-dualistic framework" /> }} The later Pahlavi name is **Ahriman**. The two principles are co-eternal, the cosmic order structured as their opposition — the dualism that Achaemenid contact fed into the Second Temple development of the *satan*. The corpus reads the Zoroastrian figure as possible cultural memory of the same cosmic-political opposition, one articulation of the broader {% <wiki slug="theomachy"> %}Theomachy{% </wiki> %} pattern.
-
-### Vedic-Hindu adversarial figures
-
-The *asuras* (असुर), better rendered "the powerful ones" than "demons," oppose the *devas* of the established order; their conflicts are treated in the {% <wiki slug="theomachy"> %}Theomachy{% </wiki> %} entry. Named figures include **Vritra** (the dragon-serpent slain by Indra), **Bali** (defeated by Vishnu's Vamana avatar), **Hiranyakashipu** (defeated by Narasimha), and **Mahishasura** (defeated by Durga). The deva-asura conflicts are cyclical, recurring across cosmic ages — which the corpus reads as memory of a multi-phase historical conflict.
-
-### Buddhist Mara
-
-**Mara** (Sanskrit: माय, "death," "destroyer") tries to prevent the Buddha's enlightenment under the Bodhi tree — the daughters of Mara as sensual temptresses, the Mara armies as fear, challenges to his right to enlightenment. The confrontation parallels the Satan-Jesus wilderness testing: a cosmic adversary, temptations across the same vulnerability categories (desire, fear, pride), successful resistance, and the adversary's departure. The corpus reads Mara as the prophet-testing pattern in Buddhist framing.
-
-### Egyptian Set
-
-**Set** (*Sutekh*), god of chaos, deserts, and disruption, murders Osiris, fights Horus, and is finally left with the desert and foreign lands while Horus takes the kingship. The corpus reads Set as memory of the Serpentine/Lucifer faction in post-conflict marginalization — retaining some power but excluded from the center; see the {% <wiki slug="theomachy"> %}Theomachy{% </wiki> %} entry.
-
-### Mesopotamian adversarial figures
-
-**Pazuzu** is a demon of disease with an apotropaic function (warding off other evils). The magical tradition also holds **Lamashtu** (miscarriage and infant death) and **Lilitu** (precursor to the Hebrew Lilith) — context for the Hebrew Bible's adversarial figures. **Tiamat**, the serpentine mother of the *Enuma Elish*, parallels the Serpentine/Lucifer tradition rather than Satan specifically; see the {% <wiki slug="theomachy"> %}Theomachy{% </wiki> %} entry.
-
-### Chinese cosmic-bureaucratic opposition figures
-
-Chinese myth casts rebel-divine figures against the celestial bureaucracy: **Sun Wukong** (the Monkey King, who challenges heaven) and **Gonggong** (who damages the cosmic pillars). They challenge an established bureaucratic order rather than embodying primordial chaos — the corpus reads this as the political-institutional opposition pattern in Chinese framing.
-
-### Norse Loki
-
-**Loki** works both within and against the Aesir: cooperating on their adventures, deceiving and causing trouble, killing Baldr, and finally bound to await Ragnarök. He is an institutional insider with adversarial tendencies, not an external cosmic adversary — neither pure evil nor pure good, which parallels the corpus's reading of Satan as principled opposition rather than cosmic-evil personification.
-
-### Indigenous adversarial-cosmic figures
-
-Indigenous American trickster figures — Coyote, Raven of the Pacific Northwest — occupy Loki-like moral-political positions. African traditions hold their own adversarial figures (the Yoruba Eshu, various Bantu figures), as do Polynesian and Aboriginal Australian traditions.
-
-### The "principled opposition" cross-cultural pattern
-
-The corpus treats the wide distribution of principled-opposition figures as evidence of a shared pattern. Mainstream scholarship explains it by independent development, a shared cognitive-archetypal substrate (Jung's "shadow"), and limited diffusion; the corpus reads it as common memory of an actual political structure — the Elohim politics within which Satan's opposition operates. Each tradition keeps the pattern in its own framing: Zoroastrian dualism, the cyclical Hindu asuras, the Buddhist Mara's prophet-testing, the marginalized Egyptian Set, the morally complex Norse Loki, and the indigenous traditions.
-
-The corpus does not reject the mainstream account — diffusion, a shared substrate, and independent development may all contribute. It adds the historical-political foundation beneath the commonalities: the Eloha political structure these figures register as cultural memory{{ <footnote id="6" /> }}. Its distinctive move is the **principled-opposition framing** — reading these figures not as cosmic-evil personifications but as principled political opposition within a functional cosmic-political order, replacing the good-versus-evil axis of the Western imagination with institutional dynamics.
+The first three gospels set Satan against Jesus from the start.
+After his baptism Jesus is “in the wilderness forty days tempted of Satan” ({% <libref book="mark" chapter={1} verse={13}> %}Mark 1:13{% </libref> %}).
+In Matthew the tempter offers him the kingdoms of the world and is sent away: “Get thee hence, Satan” ({% <libref book="matthew" chapter={4} verse={10}> %}Matthew 4:10{% </libref> %}).
+Accused of driving out demons by the power of their prince, Jesus replies, “How can Satan cast out Satan?” ({% <libref book="mark" chapter={3} verse={23}> %}Mark 3:23{% </libref> %}).
+He calls Peter “Satan” for resisting the idea that he must suffer ({% <libref book="mark" chapter={8} verse={33}> %}Mark 8:33{% </libref> %}).
+Luke has Satan enter Judas ({% <libref book="luke" chapter={22} verse={3}> %}Luke 22:3{% </libref> %}) and ask permission to test the disciples, much as in Job: “Satan asked to have you, that he might sift you as wheat” ({% <libref book="luke" chapter={22} verse={31}> %}22:31{% </libref> %}).{{ <cite id="13" text="[13]" title="Matthew 4; Mark 1, 3 and 8; Luke 22" /> }}
+
+In John he is “the prince of this world” ({% <libref book="john" chapter={12} verse={31}> %}John 12:31{% </libref> %}) and “a murderer from the beginning” ({% <libref book="john" chapter={8} verse={44}> %}8:44{% </libref> %}).
+The second phrase belongs to a speech that calls Jesus's Jewish opponents children of the devil.
+The historian Norman Cohn wrote that the gospel writers helped, without intending it, “to create the stereotype of the demonic Jew”.{{ <cite id="31" text="[31]" title="Cohn 1995" /> }}
+In Paul's letters Satan can disguise himself as “an angel of light” ({% <libref book="2-corinthians" chapter={11} verse={14}> %}2 Corinthians 11:14{% </libref> %}).
+He also still serves a purpose: a sinner is handed over to him so that “the spirit may be saved” ({% <libref book="1-corinthians" chapter={5} verse={5}> %}1 Corinthians 5:5{% </libref> %}).{{ <cite id="14" text="[14]" title="1 Corinthians 5:5; 2 Corinthians 11:14" /> }}
+
+The Book of Revelation joins the names together after a war in heaven:
+
+> And the great dragon was cast down, the old serpent, he that is called the Devil and Satan, the deceiver of the whole world; he was cast down to the earth, and his angels were cast down with him.
+>
+> ({% <libref book="revelation" chapter={12} verse={9}> %}Revelation 12:9{% </libref> %})
+
+The next verse keeps the old office, calling him “the accuser of our brethren”.
+He is later bound for a thousand years, released, and thrown into a lake of fire ({% <libref book="revelation" chapter={20} verse={1}> %}20:1–10{% </libref> %}).{{ <cite id="revelation" text="[15]" title="Revelation 12:7–12; 20:1–10" /> }}
+
+## Christian tradition
+
+Genesis does not call the {% <wiki slug="serpent"> %}serpent{% </wiki> %} of Eden Satan.
+The biblical scholar John Day finds the two first equated in the Wisdom of Solomon, and Revelation 12:9 states it outright.{{ <cite id="40" text="[40]" title="Day 2015" /> }}
+By the middle of the second century Justin Martyr could write that among Christians “the prince of the wicked spirits is called the serpent, and Satan, and the devil”.{{ <cite id="16" text="[16]" title="Justin, First Apology 28" /> }}
+
+Christian writers then had to explain how a good God could have made such a being.
+Tertullian of Carthage found the answer in Ezekiel's lament over the king of Tyre, which he took to describe an angel “both by creation good and by choice corrupt”.{{ <cite id="17" text="[17]" title="Tertullian, Against Marcion 2.10" /> }}
+Origen of Alexandria, writing in the third century, read Isaiah's taunt against the king of Babylon in the same way: “How you have fallen from the heavens, O day star, son of the dawn!” ({% <libref book="isaiah-woh" chapter={14} verse={12}> %}Isaiah 14:12{% </libref> %}).
+He joined it to a saying of Jesus, “I beheld Satan fallen as lightning from heaven” ({% <libref book="luke" chapter={10} verse={18}> %}Luke 10:18{% </libref> %}).{{ <cite id="de-principiis" text="[18]" title="Origen, On First Principles 1.5.4–5" /> }}
+The Latin Bible calls the day star *lucifer*, “light-bringer”, and {% <wiki slug="lucifer"> %}Lucifer{% </wiki> %} became the name of Satan before his fall.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[1]" title="Dictionary of Deities and Demons, p. 246" /> }}
+
+Augustine used the same two prophecies in the fifth century to argue that the devil was “good by God's creation, wicked by his own will”.{{ <cite id="city-of-god" text="[19]" title="Augustine, City of God 11.15–17" /> }}
+The Fourth Lateran Council made this church doctrine in 1215: “The devil and other demons were created by God naturally good, but they became evil by their own doing.”{{ <cite id="20" text="[20]" title="Fourth Lateran Council, constitution 1" /> }}
+The modern Catholic catechism repeats the sentence and adds that Satan's power is “not infinite”, since he is only a creature.{{ <cite id="21" text="[21]" title="Catechism of the Catholic Church 391–395" /> }}
+
+In John Milton's *Paradise Lost* (1667) Satan is a defeated rebel of great eloquence, who declares it “Better to reign in Hell than serve in Heaven”.{{ <cite id="paradise-lost" text="[22]" title="Paradise Lost, Book I" /> }}
+
+## The devil in art and popular belief
+
+The Bible never describes the devil as a goat; the dragon of Revelation has seven heads and ten horns ({% <libref book="revelation" chapter={12} verse={3}> %}Revelation 12:3{% </libref> %}).
+In a sixth-century mosaic at Ravenna he is a blue angel, and later artists often painted a dragon; goat-like devils are uncommon even in the Renaissance.{{ <cite id="42" text="[42]" title="Metcalfe 2022" /> }}
+The historian Ronald Hutton dates the standard picture, with a goat's horns, beard and hooves, to the nineteenth century, when English writers and artists revived the Greek god Pan and his features seem to have passed to the devil.{{ <cite id="41" text="[41]" title="Hutton 2025" /> }}{{ <cite id="42" text="[42]" title="Metcalfe 2022" /> }}
+Alexander Kulik, a historian at the Hebrew University, argues for a much older Jewish root: the Greek *Apocalypse of Baruch*, written between 70 CE and the third century, describes part-animal demons that may have influenced later Christian portrayals.{{ <cite id="42" text="[42]" title="Metcalfe 2022" /> }}
+
+Fear of the devil's power grew in the later Middle Ages.
+From about 1420, Hutton writes, a new idea spread that God allowed Satan to help human witches do harm through his demons.
+In the trials that followed, between 1428 and 1782, forty to fifty thousand people were put to death.{{ <cite id="43" text="[43]" title="Hutton 2024" /> }}
+
+Modern movements that take Satan or Lucifer as a symbol or as a god are described under {% <wiki slug="lucifer"> %}Lucifer{% </wiki> %}.
+
+## Judaism
+
+The earliest rabbinic writings seldom name Satan; the Talmud and the later midrash, the rabbinic interpretation of scripture, say more.
+One Talmudic passage makes Satan, the evil inclination (*yetzer ha-ra*) and the angel of death a single being, who comes down to lead people astray, goes up to accuse them, and takes their lives when God commissions it (Bava Batra 16a).
+The ram's horn blown at the New Year confuses him (Rosh Hashanah 16b).
+On the Day of Atonement he has no power, because the letters of *ha-satan* add up to 364, one less than the days of the year (Yoma 20a).
+The daily morning prayer mentions him.{{ <cite id="23" text="[23]" title="Jewish Encyclopedia, Satan" /> }}
+
+Another name is Samael.
+In *Pirkê de Rabbi Eliezer*, a retelling of biblical history from the eighth century CE,{{ <cite id="44" text="[44]" title="Herr, Pirkei de-Rabbi Eliezer" /> }} he is “the great prince in heaven”, an angel with twelve wings who comes down, finds the serpent the most skilled in evil of all the animals, and mounts it to ride.{{ <cite id="24" text="[24]" title="Pirkê de Rabbi Eliezer 13" /> }}
+
+## Islam
+
+The Qur'an uses two names.
+Iblis occurs eleven times, almost always in the story of the creation of Adam:
+
+> And when We said to the angels: “Prostrate yourselves before Adam,” they prostrated themselves, except Iblis: he refused and was arrogant, and he was of the disbelievers.
+>
+> ({% <libref book="quran-woh" chapter={2} verse={34}> %}Qur'an 2:34{% </libref> %})
+
+He argues that he was made of fire and Adam of clay (7:12).
+Expelled, he asks for a delay until the day of resurrection and is granted it, and he announces that he will lead human beings astray, except God's sincere servants (15:36–42).
+One verse counts him among the jinn, spirits distinct from the angels (18:50), and Muslim commentators have debated which he was.{{ <cite id="the-qur-an" text="[25]" title="Qur'an 2:34–36; 7:11–18; 15:28–42; 18:50" /> }}
+
+The tempter in the garden is called *al-Shayṭān*, the Satan.
+Tradition holds that Iblis became Shaytan after his fall, though the Qur'an does not say so outright.
+Whitney Bodman, a scholar of Islam who has written on the figure, compares him to the Satan of Job: he tests human beings by God's leave and is no rival to God.
+Bodman also counts the *Life of Adam and Eve*, where the devil refuses the same command, among the older texts that prefigure the Qur'anic story.{{ <cite id="26" text="[26]" title="Bodman 2025" /> }}
+Near the end of the pilgrimage to Mecca, Muslims throw stones at three pillars in memory of his attempts to tempt Abraham.
+Some Sufi mystics, among them al-Hallaj (died 922), saw Iblis as a tragic lover of God who would venerate no one else.{{ <cite id="26" text="[26]" title="Bodman 2025" /> }}
+
+## Interpretation
+
+### The meaning of the title
+
+Most scholars translate *ha-satan* in Job as “the Accuser” and understand an office in the heavenly court.
+Peggy Day, author of a monograph on the word (1988), doubts it: no such post has been convincingly identified in ancient Israel's courts or in the divine councils of its neighbors.
+Day proposes that the article marks one heavenly being, not further identified, who takes the part of accuser for the occasion.
+In that case the figures in Job and Zechariah need not be the same being.{{ <cite id="day-adversary-heaven" text="[27]" title="Day 1988" /> }}{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[1]" title="Dictionary of Deities and Demons, pp. 727–729" /> }}
+
+Ryan Stokes, a biblical scholar, argued in 2014 that the noun means a physical attacker, and in Zechariah 3 an executioner who threatens the high priest's life.{{ <cite id="28" text="[28]" title="Stokes 2014" /> }}
+His book *The Satan: How God's Executioner Became the Enemy* (2019) follows the figure through the Hebrew Bible and early Jewish writings.{{ <cite id="45" text="[45]" title="Stokes 2019" /> }}
+The theologian Peter Leithart finds it convincing that the word means more than “accuser”, and “executioner” unproven.{{ <cite id="29" text="[29]" title="Leithart 2014" /> }}
+
+### From accuser to enemy of God
+
+One explanation looks to Iran.
+Jews lived for two centuries under Persian rule, and Zoroastrian religion sets a wholly evil spirit, Ahriman, against the good creator.
+The *Dictionary of Deities and Demons in the Bible* argues for this influence.
+On its account Jews met, during and after the exile, a system of two hostile spirits whose armies fight until a last battle, and it explained why the innocent suffer.
+The *Dictionary* traces the opposition between God and Belial to the same source.{{ <cite id="dictionary-of-deities-and-demons-in-the-bible-2nd-ed-the-standard-reference-entr" text="[1]" title="Dictionary of Deities and Demons, pp. 170, 245" /> }}
+Cohn thought it “almost certain” that Satan began as a Jewish version of Ahriman.{{ <cite id="31" text="[31]" title="Cohn 1995" /> }}
+Henry Ansgar Kelly, a scholar of English literature who wrote *Satan: A Biography* (2006), finds little support for the idea today: Satan is always subordinate to God, Ahriman is no accuser, and the Persian sources are late.{{ <cite id="kelly-satan-biography" text="[33]" title="Kelly 2006, introduction" /> }}
+Jonker accepts a Persian influence on the later figure and finds none that can be proved in Chronicles.{{ <cite id="9" text="[9]" title="Jonker 2017" /> }}
+
+A second explanation is social.
+In *The Origin of Satan* (1995) the historian of religion Elaine Pagels described Satan as an “intimate enemy”, a figure used by Jewish groups against other Jews, and then by Christians against Jews, pagans and heretics.{{ <cite id="pagels-origin-satan" text="[30]" title="Pagels 1995" /> }}
+Cohn praised her evidence for the demonizing of opponents and held that it does not explain where the figure came from.{{ <cite id="31" text="[31]" title="Cohn 1995" /> }}
+Jeffrey Burton Russell, author of several histories of the devil, replied that enemies were linked with evil powers well before Christianity and far outside it.{{ <cite id="32" text="[32]" title="Russell 1995" /> }}
+
+Scholars also differ on when the change took place.
+Kelly holds that Satan is still a “functionary of the Divine Government” in the New Testament and became a rebel only in later interpretation.{{ <cite id="kelly-satan-biography" text="[33]" title="Kelly 2006, introduction" /> }}
+The reviewer Charlene Burns judged his reconstruction “not especially successful”, because it at times merges New Testament developments with those of the Church Fathers.{{ <cite id="34" text="[34]" title="Burns 2007" /> }}
+The New Testament scholar Sydney Page finds both sides in the Bible as a whole: “Satan is an enemy of God, but he is also a servant of God.”{{ <cite id="6" text="[6]" title="Page 2007, conclusion" /> }}
+
+### A parallel in Buddhism
+
+In a poem of the Pali canon, the scriptures of Theravada Buddhism, Mara, the lord of death and temptation, comes to the future Buddha beside a river, urges him to give up his striving and live, and withdraws in defeat.{{ <cite id="46" text="[46]" title="Padhana Sutta" /> }}
+Sculptures of the first century BCE at Sanchi in India already show his assault and defeat.
+Ananda Guruge, a scholar of Buddhism, calls the tempter Mara similar to Satan, “though in no way identical”.{{ <cite id="47" text="[47]" title="Guruge 1997, pp. 3, 18" /> }}
+
+## In Wheel of Heaven
+
+The Raëlian books describe Satan as one of the {% <wiki slug="elohim"> %}Elohim{% </wiki> %} and a political opponent of the creation of humankind.
+In *The Book Which Tells the Truth* the Messages explain the scene in Job: Satan is “among those who have always condemned the creation of other intelligent beings on a planet as close as Earth” ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={251}> %}3:251{% </libref> %}).
+He also tests Jesus ({% <libref book="the-book-which-tells-the-truth" chapter={4} verse={20}> %}4:20{% </libref> %}) and “still thinks that the man of Earth is a danger for our planet” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={64}> %}5:64{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[35]" title="The Book Which Tells the Truth 3:248–255; 4:19–20; 5:64" /> }}
+
+Raël's account of further revelations makes him the head of a party on the home planet, who pressed for the Flood, was then charged with testing the prophets ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={20}> %}*Let's Welcome the Extraterrestrials* 2:20–30{% </libref> %}) and later tested Raël himself ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={58}> %}2:58–77{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[36]" title="Let's Welcome the Extraterrestrials 2:3–78; 2:205" /> }}
+{% <claim type="framework" id="woh-claim-0013"> %}Lucifer, who befriended the first humans, and Satan, who distrusted them, are in this account two persons on opposite sides{% </claim> %}.
+Yahweh's message in the same book calls humanity's final test “the last opportunity for Satan to prove that he was right” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={205}> %}2:205{% </libref> %}).
+
+The biblical writers do not know this pair: Job's adversary belongs to a heavenly court, and Isaiah's day star is a king of Babylon.
+The Wheel of Heaven timeline follows their dispute through the world ages.
