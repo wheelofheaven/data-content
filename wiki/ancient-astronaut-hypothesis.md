@@ -97,7 +97,7 @@ The mathematician Matest Agrest, one of the first scientists to defend the idea,
 “Ancient aliens” is the popular name, spread by a television series of that title.
 
 The basic idea is older than space travel.
-The Greek writer Euhemerus of Messana told a story in which the old gods had once been human kings.
+The Greek writer Euhemerus of Messene told a story in which the old gods had once been human kings.
 Explanations of this kind are called euhemerism, and Andreas Grünschloß, a German scholar of religion, describes the ancient astronaut idea as “‘ufological’ Euhemerism”.{{ <cite id="1" text="[1]" title="Grünschloß 2006, p. 9" /> }}
 The wider modern family of such readings is sometimes called {% <wiki slug="neo-euhemerism"> %}neo-euhemerism{% </wiki> %}.
 
