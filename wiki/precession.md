@@ -232,7 +232,7 @@ The Cambridge anthropologist Edmund Leach called the idea of a single archaic sy
 
 Later arguments have turned to images and buildings.
 The historian of religion David Ulansey proposed in 1989 that the bull-slaying scene of the Roman cult of Mithras, the {% <wiki slug="tauroctony"> %}tauroctony{% </wiki> %}, is a star map that answers to Hipparchus's discovery.
-Magli accepts the reading; Campion holds that arguments of this kind “are based entirely on circumstantial evidence and lack any textual support”.{{ <cite id="20" text="[20]" title="Magli, On the possible discovery of precessional effects, section 4" /> }}{{ <cite id="15" text="[15]" title="Campion, Prophecy, Cosmology and the New Age Movement, ch. 3" /> }}
+Magli accepts the reading of the image, though not Ulansey's account of how the cult arose; Campion holds that arguments of this kind “are based entirely on circumstantial evidence and lack any textual support”.{{ <cite id="20" text="[20]" title="Magli, On the possible discovery of precessional effects, section 4" /> }}{{ <cite id="15" text="[15]" title="Campion, Prophecy, Cosmology and the New Age Movement, ch. 3" /> }}
 In {% <wiki slug="archaeoastronomy"> %}archaeoastronomy{% </wiki> %}, the study of how past societies watched the sky, the motion matters for any alignment with a star, because the star's place at the date of building has to be computed first.
 The astronomer Norman Lockyer argued in 1894 that the axis of the temple of Luxor was turned at each enlargement to follow a star that precession had displaced; Magli judges the case still unclear and ends his review with a call for new measurements.{{ <cite id="20" text="[20]" title="Magli, On the possible discovery of precessional effects, sections 3–5" /> }}
 
