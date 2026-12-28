@@ -201,7 +201,7 @@ The dispute over images returned in the 1520s, when Protestant reformers strippe
 
 In the Qur'an Abraham breaks his people's idols, all but the largest, and tells them to ask that one who did it, if it can speak ({% <libref book="quran" chapter={21} verse={58}> %}Qur'an 21:58–63{% </libref> %}).{{ <cite id="the-qur-an" text="[9]" title="Qur'an 21:51–67" /> }}
 Muslim tradition, above all the *Book of Idols* of Ibn al-Kalbī (died about 820), describes a pre-Islamic Arabia full of sacred stones and statues.
-In 630 Muhammad had the idols of the Kaʿba in {% <wiki slug="mecca"> %}Mecca{% </wiki> %} destroyed.{{ <cite id="10" text="[10]" title="Ries, on Islam" /> }}
+In 630 Muhammad had the idols of the Kaaba in {% <wiki slug="mecca"> %}Mecca{% </wiki> %} destroyed.{{ <cite id="10" text="[10]" title="Ries, on Islam" /> }}
 The charge of *shirk* has also been used among Muslims, for example by Salafī writers against asking dead saints for help.{{ <cite id="divine-unicity-tawhid" text="[22]" title="Andani, on intercession" /> }}
 
 The Qur'an has its opponents say that they serve other beings only to be brought nearer to God ({% <libref book="quran" chapter={39} verse={3}> %}Qur'an 39:3{% </libref> %}).{{ <cite id="the-qur-an" text="[9]" title="Qur'an 39:3" /> }}
