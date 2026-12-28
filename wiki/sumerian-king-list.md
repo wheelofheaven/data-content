@@ -1,252 +1,285 @@
 +++
 title = "Sumerian King List"
 slug = "sumerian-king-list"
-description = "The Sumerian King List is an ancient Mesopotamian literary composition that presents the history of kingship as a single institution, lowered from heaven and held by one city at a time, from the primeval city of Eridu through the historically attested dynasties of Sumer and Akkad. Known from more than a dozen recensions — the fullest being the Weld-Blundell prism (WB 444) in the Ashmolean Museum — the list opens with the formula 'After the kingship descended from heaven, the kingship was in Eridu,' catalogues eight antediluvian kings ruling five cities for a combined 241,200 years, breaks the sequence with the line 'Then the flood swept over,' and resumes with post-flood dynasties whose reign-lengths decline steadily until they shade into archaeologically attested rulers. Mainstream scholarship reads the composition as political ideology of the Ur III–Isin period, legitimating hegemony by rotating a unitary kingship among cities. The Wheel of Heaven framework reads the same document as compressed historical memory: the descent of kingship from heaven as delegated governance from the Elohim, the enormous antediluvian reigns as a reflex of Elohim-associated longevity in the pre-flood period, and the flood-line divider as the same cataclysm the canon describes."
+description = "The Sumerian King List traces kingship from heaven through the cities of Sumer: its kings before the Flood, enormous reigns, manuscripts, dating and purpose."
 template = "wiki-page.html"
 toc = true
 
 [extra]
 same_as = ["https://www.wikidata.org/wiki/Q270860", "https://en.wikipedia.org/wiki/Sumerian_King_List", "https://www.britannica.com/topic/The-Sumerian-King-List"]
 category = "Texts & Sources"
-editorial_pass = "2026-05"
+editorial_pass = "2026-12"
 entry_type = "text"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0019"]
 core_versions = { woh-claim-0019 = "0.1.0" }
-alternative_names = ["SKL (scholarly abbreviation)", "nam-lugal an-ta e₁₁-da-ba (Sumerian incipit: 'After the kingship had descended from heaven')", "the Weld-Blundell Prism (WB 444, the fullest single witness)", "Chronicle of the Single Monarchy (Glassner's designation)"]
-timeline = ["multi-age"]
+alternative_names = ["SKL", "Chronicle of the One Monarchy"]
+summary = "The Sumerian King List is a Mesopotamian text that follows kingship from its descent from heaven through one city after another, down to the kings of Isin about 1800 BCE. Its fullest copy, the Weld-Blundell prism in Oxford, opens with eight kings who rule 241,200 years before the Flood; the oldest copy known has no such section. Contemporary inscriptions confirm some of its later kings and show that dynasties it lists in turn ruled side by side."
+tldr = "The Sumerian King List names the kings of Mesopotamia city by city, from the descent of kingship from heaven to about 1800 BCE."
+keywords = ["Sumerian King List", "Weld-Blundell prism", "WB 444", "kings before the Flood", "antediluvian kings", "Alulim", "Enmendurana", "Enmebaragesi", "Kubaba", "241,200 years", "sar 3,600 years", "Sumerian King List and Genesis 5"]
 
 see_also = [
-    { title = "Are the Anunnaki the Elohim?", path = "articles/anunnaki-and-the-elohim", description = "Whether the Anunnaki of the Sumerian record are the biblical Elohim." },
-    { title = "Antediluvian", path = "/wiki/antediluvian/", description = "The pre-flood period whose kings the list's opening section catalogues." },
-    { title = "Great Flood", path = "/wiki/great-flood/", description = "The cataclysm marked by the list's dividing line, 'Then the flood swept over.'" },
-    { title = "Noah", path = "/wiki/noah/", description = "The Hebrew flood-survivor figure parallel to the Shuruppak tradition the list presupposes." },
-    { title = "Noah's Ark", path = "/wiki/noahs-ark/", description = "The vessel tradition attached to the flood event the list records as a divider." },
-    { title = "Genesis", path = "/wiki/genesis/", description = "The Hebrew primeval history whose Genesis 5 genealogy parallels the antediluvian section." },
-    { title = "Hebrew Bible", path = "/wiki/hebrew-bible/", description = "The broader Hebrew textual corpus the framework reads alongside the Mesopotamian record." },
-    { title = "Chronology", path = "/wiki/chronology/", description = "The corpus's cosmic timeline within which the list's numbers are situated." },
-    { title = "World Age", path = "/wiki/world-age/", description = "The precessional-age framework; treats the sexagesimal sar unit underlying the list's reign-figures." },
-    { title = "Neo-euhemerism", path = "/wiki/neo-euhemerism/", description = "The interpretive method by which the corpus reads the list as preserved history." },
-    { title = "Elohim", path = "/wiki/elohim/", description = "The creator civilization from whom, on the framework's reading, the kingship 'descended.'" },
-    { title = "Council of the Eternals", path = "/wiki/council-of-the-eternals/", description = "The alliance governing body; the framework's referent for heaven-delegated authority." },
-    { title = "Watchers", path = "/wiki/watchers/", description = "The antediluvian teacher-figures parallel to the Mesopotamian apkallu sages attached to the list's kings." },
-    { title = "Nephilim", path = "/wiki/nephilim/", description = "The hybrid figures of Genesis 6 belonging to the same pre-flood horizon." },
-    { title = "List of Mythemes and Mythological Motifs", path = "/wiki/list-of-mythemes-and-mythological-motifs/", description = "The corpus's motif index, including the long-lived-antediluvian-rulers and flood-divider motifs." },
+    { title = "Antediluvian", path = "/wiki/antediluvian/", description = "The age before the Flood in Genesis and in Mesopotamia." },
+    { title = "Berossus", path = "/wiki/berossus/", description = "The Babylonian priest whose Greek history gives ten kings before the Flood." },
+    { title = "Great Flood", path = "/wiki/great-flood/", description = "The Flood stories of Mesopotamia, the Bible and other traditions." },
+    { title = "Enoch", path = "/wiki/enoch/", description = "The seventh patriarch of Genesis 5, often compared with King Enmendurana." },
+    { title = "Epic of Gilgamesh", path = "/wiki/epic-of-gilgamesh/", description = "The Babylonian poem about a king of Uruk who stands in the list." },
+    { title = "Genesis", path = "/wiki/genesis/", description = "The biblical book whose fifth chapter lists ten long-lived patriarchs." },
+    { title = "Age of Cancer", path = "/timeline/age-of-cancer/", description = "The timeline chapter on the age before the Flood." },
+    { title = "Antediluvian Chronologies", path = "/datasets/antediluvian-chronologies/", description = "The reigns and life spans before the Flood as a dataset." },
 ]
 
-footnotes = [
-    { content = "The number of antediluvian kings varies across recensions: WB 444 lists eight kings in five cities; other witnesses give seven, nine, or ten, and the related tradition transmitted by Berossus gives ten. The city sequence Eridu → Bad-tibira → Larak → Sippar → Shuruppak is stable across the fuller witnesses. The variation is one reason scholars treat the antediluvian section as a distinct compositional unit prefixed to an older post-flood core: the earliest substantial witness, the Ur III-period USKL tablet, begins with Kish and lacks the antediluvian section entirely." },
-    { content = "Thorkild Jacobsen's *The Sumerian King List* (Assyriological Studies 11, University of Chicago Press, 1939) remains the classic critical edition and established the composition's modern scholarly framing. Jacobsen dated the original composition to the reign of Utu-hegal of Uruk (late third millennium BCE); subsequent work — notably by Piotr Michalowski, Piotr Steinkeller (who published the USKL tablet in 2003), and Jean-Jacques Glassner — has moved the consensus toward an Ur III-period core (twenty-first century BCE) expanded and reworked under the First Dynasty of Isin (twentieth–nineteenth centuries BCE), whose scribes had a direct political interest in the list's central doctrine that kingship is unitary and transferable." },
-    { content = "The antediluvian reign-figures are round multiples of Sumerian sexagesimal units: the *šar* (3,600), the *nēru* (600), and the *šūši* (60). Alulim's 28,800 years is 8 *šar*; En-men-lu-ana's 43,200 is 12 *šar*; En-men-dur-ana's 21,000 is 5 *šar* + 5 *nēru*; Ubara-Tutu's 18,600 is 5 *šar* + 1 *nēru*. The WB 444 antediluvian total, 241,200 years, is 67 *šar*. Whatever the numbers encode, they are constructed within a base-60 arithmetic, in contrast to the Genesis 5 lifespans, which do not reduce to a comparably clean sexagesimal scheme." },
-    { content = "En-men-dur-ana of Sippar — the city of the sun-god Utu/Shamash — appears in later Mesopotamian tradition as Enmeduranki, the king received into the divine assembly and taught the arts of divination, ancestor of the *bārû* diviners. The structural parallel to Enoch in Genesis 5 is a long-standing scholarly observation: both hold the seventh position in their respective antediluvian sequences, both are marked by a solar association (Enoch's 365 years matching the solar year), and both are taken up into the divine realm rather than dying. The parallel is treated in the comparative literature on the Mesopotamian sages and the Enochic Watchers tradition." },
+references = [
+    { title = "The Sumerian King List", url = "/library/sumerian-king-list-woh/", locator = "lines 1–431", note = "Wheel of Heaven translation, made from the composite text of the Electronic Text Corpus of Sumerian Literature (c.2.1.1), with the variants of other copies." },
+    { title = "The Sumerian King List (Assyriological Studies 11)", author = "Thorkild Jacobsen", date = "1939", locator = "pp. 1–13, 55–77, 92–93, 104–105, 127, 136–141, 164–167, 183–184", url = "https://isac-assets.s3.amazonaws.com/isac-publications/as11.pdf", note = "The pages cited were read directly in the open-access edition of the Institute for the Study of Ancient Cultures, University of Chicago." },
+    { title = "Sumerian King List, AN1923.444", author = "Ashmolean Museum, Oxford", url = "https://ashmolean.org/node/178641", note = "The museum's page on the Weld-Blundell prism, read directly." },
+    { title = "Philological Data for a Historical Chronology of Mesopotamia in the 3rd Millennium, in ARCANE III: History & Philology (Brepols)", author = "Walther Sallaberger and Ingo Schrakamp", date = "2015", locator = "pp. 13–22, 90–110", url = "https://www.assyriologie.uni-muenchen.de/personen/professoren/sallaberger/publ_sallaberger/wasa_schrakamp_2015_arcane1.pdf", note = "Read directly. The work of Piotr Steinkeller (2003), Piotr Michalowski (1983), Claus Wilcke (1989, 2001), Gianni Marchesi (2010) and Jacob Klein (2008) is cited through it." },
+    { title = "Kish and Hursagkalama: An Assessment of the Cities' History and Cults in the Light of Information from Cuneiform Texts, in Where Kingship Descended from Heaven: Studies on Ancient Kish (Studies in Ancient Cultures 1)", author = "Stephanie Dalley", date = "2023", locator = "pp. 24–29", url = "https://isac-assets.s3.amazonaws.com/isac-publications/sac1.pdf", note = "The pages cited were read directly in the open-access edition." },
+    { title = "A New Sumerian Fragment Preserving an Account of the Mesopotamian Antediluvian Dynasties, Aula Orientalis 26", author = "Jeremiah Peterson", date = "2008", locator = "pp. 257–262", url = "https://www.ub.edu/ipoa/wp-content/uploads/2021/08/20082AuOrPeterson.pdf", note = "Read directly." },
+    { title = "The Story of the Watchers as a Counter Narrative: Enochic Responses to the Authority of Mesopotamian Sages, Religions 15, 1024", author = "Amar Annus", date = "2024", url = "https://doi.org/10.3390/rel15091024", note = "Read directly. Y. S. Chen's article of 2012 on the flood in Sumerian literature is cited through it." },
+    { title = "The Flood Story (Sumerian)", url = "/library/flood-story-woh/", locator = "segments B to E", note = "Wheel of Heaven translation, made from the composite text of the Electronic Text Corpus of Sumerian Literature (c.1.7.4)." },
+    { title = "Dynastic Chronicle (ABC 18), Livius", url = "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-18-dynastic-chronicle", note = "Read directly. The translation is adapted there from A. K. Grayson, Assyrian and Babylonian Chronicles (1975)." },
+    { title = "Biblical Math as Heilsgeschichte?, in A Gift of God in Due Season: Essays on Scripture and Community in Honor of James A. Sanders (JSOT Supplement 225)", author = "Lloyd R. Bailey", date = "1996", locator = "pages of the online text, 6–17", note = "Read directly in an online text whose pages are numbered from 1." },
+    { title = "Reinvestigating the Antediluvian Sumerian King List, Journal of the Evangelical Theological Society 36 (1)", author = "R. K. Harrison", date = "1993", locator = "pp. 3–8", url = "https://etsjets.org/wp-content/uploads/2010/07/files_JETS-PDFs_36_36-1_JETS_36-1_003-008_Harrison.pdf", note = "Read directly. Dwight W. Young's article of 1988 is cited through it." },
+    { title = "The Antediluvian Patriarchs and the Sumerian King List, Journal of Creation 12 (3)", author = "Raúl Erlando López", date = "1998", locator = "pp. 347–357", url = "https://answersingenesis.org/bible-history/the-antediluvian-patriarchs-and-the-sumerian-king-list/", note = "Read directly. A creationist journal. John H. Walton's article of 1981 is cited through it." },
+    { title = "The Mesopotamian Origin of the Biblical Flood Story, TheTorah.com", author = "John Day", date = "2020", url = "https://www.thetorah.com/article/the-mesopotamian-origin-of-the-biblical-flood-story", note = "Read directly." },
+    { title = "Some Thoughts on the Sumerian King List and Genesis 5 and 11B, Journal of Biblical Literature 91", author = "Thomas C. Hartman", date = "1972", locator = "pp. 25–32", url = "https://keibi.uni-tuebingen.de/Record/KEI00084277", note = "Not opened. Its conclusion is given as on the page Antediluvian, which took it from the Tübingen bibliography of Old Testament studies (KeiBi)." },
+    { title = "The Genealogies of Gen 5 and 11 and Their Alleged Babylonian Background, Andrews University Seminary Studies 16", author = "Gerhard F. Hasel", date = "1978", locator = "pp. 361–374", url = "https://digitalcommons.andrews.edu/auss/vol16/iss2/13", note = "Not opened. Its conclusion is given as on the page Antediluvian, which took it from the Tübingen bibliography of Old Testament studies (KeiBi)." },
+    { title = "Berossus, Babyloniaca (fragments)", url = "/library/berossus-woh/", locator = "1:30–32; 4:5–27", note = "Wheel of Heaven translation of the Greek and Armenian witnesses." },
+    { id = "genesis", locator = "Genesis 5; 7:6; 11:10–32", note = "Wheel of Heaven translation of the Hebrew." },
+    { title = "The Original Primeval History of the Hebrews, TheTorah.com", author = "David M. Carr", date = "2021", locator = "note 25", url = "https://www.thetorah.com/article/the-original-primeval-history-of-the-hebrews", note = "Read directly." },
+    { title = "History of Egypt, fragment 1", author = "Manetho, translated by W. G. Waddell", date = "1940", url = "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Manetho/History_of_Egypt/1*.html", note = "Read directly in the online copy of the Loeb edition, whose first note describes the Turin papyrus." },
+    { title = "Turin King List, Cat. 1874", author = "Museo Egizio, Turin", url = "https://collezioni.museoegizio.it/en-GB/material/Cat_1874", note = "The museum's record, read directly for the date." },
+    { id = "sitchin-12th-planet", locator = "New York: Stein and Day, 1976", note = "Not opened. The orbit of 3,600 years is confirmed by Heiser's paper and by the author's website." },
+    { id = "the-myth-of-a-sumerian-12th-planet-nibiru-according-to-the-cuneiform-sources", note = "Read directly. Michael S. Heiser on the cuneiform passages that name Nibiru." },
+    { id = "mesopotamian-chronicles", locator = "pp. 117–127", note = "Not opened. Jean-Jacques Glassner's edition, cited through Sallaberger and Schrakamp." },
+    { id = "the-electronic-text-corpus-of-sumerian-literature", locator = "text 2.1.1", note = "The site could not be reached for this entry. The Wheel of Heaven translation is based on its Sumerian text." },
+    { id = "the-book-which-tells-the-truth", locator = "2:39; 2:43; 2:49; 2:53", note = "Raël's first book (1974). The passages belong to the first dictated Message." },
 ]
-
-[[extra.references]]
-id = "the-electronic-text-corpus-of-sumerian-literature"
-locator = "ETCSL 2.1.1, 'The Sumerian king list'"
-note = "The Oxford electronic corpus's composite edition and English translation; source of the translation quoted in this entry."
-
-[[extra.references]]
-id = "mesopotamian-chronicles"
-locator = "Chronicle of the Single Monarchy"
-note = "Glassner's critical edition and study of the Mesopotamian chronicle tradition, including the King List with its manuscript apparatus."
-
-[[extra.references]]
-id = "the-eridu-genesis-journal-of-biblical-literature-100"
-note = "Jacobsen's classic study connecting the King List's antediluvian section, the Sumerian flood story, and the Genesis primeval history as parallel tradition-complexes."
-
-[[extra.references]]
-id = "the-literature-of-ancient-sumer"
-note = "Black, Cunningham, Robson, and Zólyomi's anthology; situates the King List within the broader Sumerian literary corpus."
-
-[[extra.references]]
-id = "pritchard-anet"
-locator = "pp. 265–266 (Oppenheim's translation of the King List)"
-note = "The standard English-language anthology of ancient Near Eastern texts parallel to the Hebrew Bible."
-
-[[extra.references]]
-id = "the-treasures-of-darkness-a-history-of-mesopotamian-religion"
-note = "Jacobsen's history of Mesopotamian religion; context for the kingship-from-heaven ideology."
-
-[[extra.references]]
-id = "berossos-and-manetho-introduced-and-translated-native-traditions-in-ancient-meso"
-note = "Verbrugghe and Wickersham's edition of Berossus's Babyloniaca fragments, including the ten antediluvian kings and the Oannes material."
-
-[[extra.references]]
-id = "naturales-quaestiones-3-29-1-berossus-s-doctrine-the-world-burns-when-the-planet"
-note = "Seneca's preservation of Berossus's doctrine of periodic world-conflagration and world-flood — the cyclical-time frame attached to the Babylonian king-list tradition."
-
-[[extra.references]]
-id = "the-great-year-astrology-millenarianism-and-history-in-the-western-tradition-the"
-note = "Campion's scholarly history of the Great Year tradition, including the reception of Berossus's 432,000-year antediluvian era."
-
-[[extra.references]]
-id = "westermann-genesis-1-11"
-note = "Westermann's critical commentary on the primeval history; the mainstream treatment of the Genesis 5 genealogy and its Mesopotamian parallels."
-
-[[extra.references]]
-id = "atra-hasis-lambert-millard"
-note = "Lambert and Millard's edition of the Babylonian flood narrative — the fullest Mesopotamian account of the event the King List marks with a single line."
-
-[[extra.references]]
-id = "george-gilgamesh"
-note = "George's translation of the Gilgamesh material; Gilgamesh of Uruk appears in the King List with a reign of 126 years."
-
-[[extra.references]]
-id = "the-eridu-genesis"
-note = "The Sumerian creation-and-flood composition that shares the King List's antediluvian framework, including the five cities and the descent of kingship."
-
-[[extra.references]]
-id = "on-the-origin-of-watchers-a-comparative-study-of-the-antediluvian-wisdom-in-meso"
-note = "The comparative demonstration that the Mesopotamian apkallu sages attached to the antediluvian kings parallel the Enochic Watchers."
-
-[[extra.references]]
-id = "halloran-sumerian-lexicon"
-note = "Lexical reference for the Sumerian terms treated in this entry (nam-lugal, a-ma-ru, šar)."
-
-[[extra.references]]
-id = "the-book-which-tells-the-truth"
-note = "Foundational Raëlian source for the framework's reading of the pre-flood period, Elohim longevity, and the flood event."
-
-[[extra.references]]
-id = "intelligent-design-message-from-the-designers"
-note = "Collected canonical edition of the three Raëlian source-material books."
-
-[[extra.references]]
-id = "sitchin-12th-planet"
-note = "Sitchin's ancient-astronaut reading of the Mesopotamian king-list material — an earlier alternative-history engagement the corpus registers without adopting."
 
 [extra.infobox]
 rows = [
-    ["type", "Ancient Mesopotamian literary-chronographic composition; a principal comparative source for the corpus's antediluvian and flood material"],
-    ["language", "Sumerian, with Akkadian-period recensions and a Hellenistic Greek reflex in Berossus's Babyloniaca"],
-    ["composition", "Core composition in the Ur III period (twenty-first century BCE) on the current scholarly consensus, expanded under the First Dynasty of Isin (twentieth–nineteenth centuries BCE); Jacobsen's earlier dating placed the original under Utu-hegal of Uruk"],
-    ["principal_witnesses", "The Weld-Blundell prism (WB 444, Ashmolean Museum, c. 1800 BCE) — the fullest recension; the Ur III-period USKL tablet (earliest substantial witness, lacking the antediluvian section); numerous fragments from Nippur, Isin, Kish, and Susa; the later Dynastic Chronicle; Berossus's Greek adaptation"],
-    ["structure", "Antediluvian section (eight kings, five cities, 241,200 years in WB 444) — flood divider ('Then the flood swept over') — post-flood dynasties from Kish onward, with declining reign-lengths shading into historically attested rulers"],
-    ["opening_formula", "'After the kingship descended from heaven, the kingship was in Eridu' (nam-lugal an-ta e₁₁-da-ba)"],
-    ["mainstream_reading", "Political ideology rather than historiography: the doctrine that kingship is a single divine institution held by one city at a time legitimated Ur III and Isin claims to hegemony over Sumer and Akkad"],
-    ["framework_position", "Compressed historical memory: delegated governance from the Elohim ('kingship descended from heaven'), Elohim-associated longevity in the antediluvian reign-figures, and the flood divider as the cataclysm the canon describes"],
-    ["status_in_framework", "Comparative source; Tier 1–2 ancient primary material read in dialogue with the canon"],
+    ["type", "List of kings and cities in Sumerian"],
+    ["oldest_copy", "Ur III copy, 21st century BCE"],
+    ["fullest_copy", "Weld-Blundell prism (WB 444), about 1800 BCE"],
+    ["now_in", "Ashmolean Museum, Oxford"],
+    ["kings_before_the_flood", "Eight in WB 444, for 241,200 years"],
+    ["last_dynasty", "Isin"],
+    ["standard_edition", "Thorkild Jacobsen, 1939"],
 ]
 +++
 
-The **Sumerian King List** is an ancient Mesopotamian literary composition that presents the history of kingship (Sumerian *nam-lugal*) as a single institution, lowered from heaven and held by one city at a time, from the primeval city of Eridu down through the historically attested dynasties of Sumer and Akkad. The composition survives in more than a dozen manuscripts and recensions, the fullest being the **Weld-Blundell prism** (WB 444) in the Ashmolean Museum, Oxford.{{ <cite id="mesopotamian-chronicles" text="[1]" title="Glassner, *Mesopotamian Chronicles* (2004) — critical edition of the King List within the chronicle tradition" /> }} It opens with the formula *"After the kingship descended from heaven, the kingship was in Eridu,"* catalogues eight antediluvian kings ruling five cities for a combined 241,200 years, interrupts the sequence with the line *"Then the flood swept over,"* and resumes with post-flood dynasties whose reign-lengths decline steadily until they reach rulers attested in contemporary inscriptions.{{ <cite id="the-electronic-text-corpus-of-sumerian-literature" text="[2]" title="ETCSL 2.1.1 — composite edition and translation of the Sumerian King List" /> }}
+The **Sumerian King List** is a text from ancient Mesopotamia that follows kingship from its descent from heaven through one city after another, down to the kings of Isin around 1800 BCE.
+It gives each king's name and the length of his reign.
+Its fullest copy, a clay prism in Oxford, opens with eight {% <wiki slug="antediluvian"> %}antediluvian{% </wiki> %} kings in five cities who rule 241,200 years in all, until a flood sweeps over the land.
+After the {% <wiki slug="great-flood"> %}Flood{% </wiki> %} kingship comes down a second time, the reigns shrink from centuries to ordinary lengths, and the list ends among kings known from their own records.{{ <cite id="1" text="[1]" title="Sumerian King List, lines 1–376" /> }}{{ <cite id="4" text="[4]" title="Sallaberger and Schrakamp 2015, pp. 13–14" /> }}
 
-Mainstream scholarship reads the composition as political ideology of the late third and early second millennium BCE: a chronographic argument that kingship is unitary, divinely instituted, and transferable, deployed to legitimate the hegemonic claims of the Ur III and Isin dynasties.{{ <cite id="the-treasures-of-darkness-a-history-of-mesopotamian-religion" text="[3]" title="Jacobsen, *The Treasures of Darkness* (1976) — the kingship ideology in Mesopotamian religion" /> }} That reading is presented in its own voice below.
+More than a dozen copies survive, and they differ.
+The oldest, written in the twenty-first century BCE, begins with the city of Kish and has neither the Flood nor kings before it.
+Most scholars therefore hold that the opening section was added later.{{ <cite id="4" text="[4]" title="Sallaberger and Schrakamp 2015, pp. 13–15" /> }}{{ <cite id="6" text="[6]" title="Peterson 2008, p. 258" /> }}
 
-The Wheel of Heaven framework reads the same document as compressed historical memory. On the framework's reading — stated directly here as the corpus's position, and developed in the {% <wiki slug="neo-euhemerism"> %}Neo-euhemerism{% </wiki> %} and {% <wiki slug="antediluvian"> %}Antediluvian{% </wiki> %} entries — the descent of kingship from heaven preserves the memory of governance delegated by the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}; the enormous antediluvian reign-figures are a reflex of the longevity that the canon attributes to the Elohim and to the pre-flood period; and the flood-line divider marks the same cataclysm that the canon describes as the {% <wiki slug="great-flood"> %}Great Flood{% </wiki> %}. The two readings — ideological construction and preserved memory — are kept distinct throughout this entry.
+The list presents kingship as a single office held by one city at a time.
+Inscriptions show that several of its dynasties ruled side by side, and most historians read it as a political text that supported the claims of the kings of its day.
+Its kings before the Flood are often compared with the long-lived patriarchs of {% <wiki slug="genesis"> %}Genesis{% </wiki> %} 5 and with the ten kings of {% <wiki slug="berossus"> %}Berossus{% </wiki> %}, a Babylonian priest of the early third century BCE.{{ <cite id="4" text="[4]" title="Sallaberger and Schrakamp 2015, pp. 13–14" /> }}{{ <cite id="13" text="[13]" title="Day 2020" /> }}
 
-## Name and designation
+## Name and editions
 
-Like most Sumerian compositions, the list carries no ancient title and is cited by its incipit: **nam-lugal an-ta e₁₁-da-ba**, "After the kingship had descended from heaven."{{ <cite id="halloran-sumerian-lexicon" text="[4]" title="Halloran, *Sumerian Lexicon* — nam-lugal 'kingship'; an-ta 'from heaven/above'" /> }} The conventional modern designation "Sumerian King List" (abbreviated **SKL** in the scholarly literature) goes back to the early editions; Jean-Jacques Glassner's edition prefers **"Chronicle of the Single Monarchy,"** a title that names the composition's central doctrine — that there is only ever one kingship, resident in one city at a time — rather than its surface form as a list of kings.{{ <cite id="mesopotamian-chronicles" text="[1]" title="Glassner, *Mesopotamian Chronicles* (2004)" /> }}
+The title is modern.
+The text itself opens with the word *nam-lugal*, “kingship”.
+It is also called the *Chronicle of the One Monarchy*.{{ <cite id="4" text="[4]" title="Sallaberger and Schrakamp 2015, p. 13" /> }}
 
-The designation "king list" should not suggest an administrative document. The composition is literary and ideological in form: it selects, arranges, and totals; it synchronizes dynasties that mainstream historians consider partly contemporaneous into a single sequence; and it carries a thesis.
+Fragments from Nippur were published from 1906 onward, first by Hermann Hilprecht and then by Arno Poebel.
+In 1923 Stephen Langdon, an Assyriologist at Oxford, published the almost complete prism that Herbert Weld-Blundell had given to the Ashmolean Museum.
+The Danish-American scholar Thorkild Jacobsen compared all the copies then known in the edition of 1939, which is still the starting point for research.{{ <cite id="2" text="[2]" title="Jacobsen 1939, pp. 1–13" /> }}
+Later editions are those of the Electronic Text Corpus of Sumerian Literature at Oxford and of the French Assyriologist Jean-Jacques Glassner (2004).{{ <cite id="the-electronic-text-corpus-of-sumerian-literature" text="[24]" title="ETCSL 2.1.1" /> }}{{ <cite id="mesopotamian-chronicles" text="[23]" title="Glassner 2004" /> }}
 
-## Manuscripts, recensions, and dating
+## Contents
 
-The list is known from more than a dozen witnesses of varying completeness, recovered principally from Nippur, Isin, Kish, Larsa, and Susa.
+### Before the Flood
 
-**The Weld-Blundell prism (WB 444)**. The fullest single witness is a four-sided baked-clay prism in the Ashmolean Museum, Oxford, datable to around 1800 BCE and probably from Larsa. It carries the complete composition from the antediluvian section through the First Dynasty of Isin, and it is the recension on which the standard modern translations rest.{{ <cite id="the-electronic-text-corpus-of-sumerian-literature" text="[2]" title="ETCSL 2.1.1 — based principally on WB 444" /> }}
+The prism begins:
 
-**The USKL tablet**. The earliest substantial witness, a tablet of the Ur III period published by Piotr Steinkeller in 2003, begins with the dynasty of Kish and contains no antediluvian section — a key datum for the composition's history, suggesting the pre-flood section was prefixed to an older post-flood core.{{ <footnote id="2" /> }}
+> “After kingship had descended from heaven,\
+> kingship was in Eridug.\
+> In Eridug, Alulim became king;\
+> he ruled for 28800 years.”\
+> ({% <libref book="sumerian-king-list-woh" chapter={1} verse={1}> %}lines 1–4{% </libref> %}; Eridug is Eridu)
 
-**The classic edition and the dating question**. Thorkild Jacobsen's *The Sumerian King List* (Assyriological Studies 11, 1939) remains the foundational critical edition; Jacobsen dated the original composition to the reign of Utu-hegal of Uruk. Subsequent scholarship — Michalowski, Steinkeller, Glassner — has shifted the consensus toward an **Ur III-period core** (twenty-first century BCE), reworked and extended under the **First Dynasty of Isin** (twentieth–nineteenth centuries BCE), whose kings had a direct interest in a document demonstrating that kingship passes legitimately from city to city and had now passed to Isin.{{ <footnote id="2" /> }}
+Each city is then “abandoned”, and its kingship passes to the next.{{ <cite id="1" text="[1]" title="Sumerian King List, lines 8–31" /> }}
+A second tablet from the Weld-Blundell collection, W-B 62, is a separate list of kings before the Flood with different figures.
+The German Assyriologist Heinrich Zimmern dated it to the end of the third millennium BCE, and Jacobsen agreed.{{ <cite id="2" text="[2]" title="Jacobsen 1939, pp. 58, 70–76, with note 106" /> }}{{ <cite id="10" text="[10]" title="Bailey 1996, table 2" /> }}
 
-**Later reflexes**. The tradition continued into the first millennium: the Babylonian *Dynastic Chronicle* opens with the antediluvian kings, and in the early third century BCE the Babylonian priest **Berossus** transmitted a ten-king antediluvian tradition to a Greek readership (treated below).{{ <cite id="berossos-and-manetho-introduced-and-translated-native-traditions-in-ancient-meso" text="[5]" title="Verbrugghe & Wickersham, *Berossos and Manetho* (1996)" /> }}
+| City | King | Years in the prism | In sars of 3,600 years | Years in W-B 62 |
+|---|---|---|---|---|
+| Eridu | Alulim | 28,800 | 8 | 67,200 |
+| Eridu | Alalgar | 36,000 | 10 | 72,000 |
+| Bad-tibira | Enmenluana | 43,200 | 12 | 21,600 |
+| Bad-tibira | Enmengalana | 28,800 | 8 | absent |
+| Bad-tibira | Dumuzid, the shepherd | 36,000 | 10 | 28,800 |
+| Larak | Ensipadzidana | 28,800 | 8 | 36,000 |
+| Sippar | Enmendurana | 21,000 | 5, and 5 ners of 600 | 72,000 |
+| Shuruppak | Ubara-Tutu | 18,600 | 5, and 1 ner | 28,800, for “Shuruppak” |
+| **Total** | **8 kings** | **241,200** | **67** | **456,000, with 10 kings** |
 
-## Structure and content
+W-B 62 adds two kings of Larsa, with 72,000 and 21,600 years, and ends with Ziusudra, the survivor of the Flood, with 36,000.
+It places the first two kings in Kuara instead of Eridu, and names the king before Ziusudra “Shuruppak”, probably by a misreading of the city's name.{{ <cite id="2" text="[2]" title="Jacobsen 1939, pp. 58, 70–76, with notes 32–34" /> }}
+A fragment in Philadelphia, published in 2008, has a third total, 360,000 years.{{ <cite id="6" text="[6]" title="Peterson 2008, pp. 259–260" /> }}
+The prism does not mention Ziusudra, though it ends with Ubara-Tutu, who is the father of the Flood hero in the *Epic of Gilgamesh* ({% <libref book="gilgamesh-woh"> %}tablet XI, line 23{% </libref> %}).
+Its section closes:
 
-### The antediluvian section
+> “These are 5 cities.\
+> 8 kings;\
+> they ruled for 241200 years.\
+> Then the flood swept over.”\
+> ({% <libref book="sumerian-king-list-woh" chapter={1} verse={36}> %}lines 36–39{% </libref> %})
 
-The composition opens:
+### From Kish to Isin
 
-> After the kingship descended from heaven, the kingship was in Eridu. In Eridu, Alulim became king; he ruled for 28,800 years. Alalngar ruled for 36,000 years. Two kings; they ruled for 64,800 years. Then Eridu fell and the kingship was taken to Bad-tibira.{{ <cite id="the-electronic-text-corpus-of-sumerian-literature" text="[2]" title="ETCSL 2.1.1, lines 1–10" /> }}
+Kingship now descends again, to Kish in the north (lines 40–42).
+The first king there, Ĝušur, rules 1,200 years, and the list gives the 23 kings of the dynasty a total of 24,510 years, 3 months and 3½ days (lines 43–92).
+Short notes interrupt the names.
+Etana is “the shepherd, the one who ascended to heaven” ({% <libref book="sumerian-king-list-woh" chapter={1} verse={64}> %}line 64{% </libref> %}), a story told at length in the Akkadian {% <libref book="etana-woh" chapter={1}> %}poem of Etana{% </libref> %}.
+Enmebaragesi “carried off” the weapons of Elam “as spoil” (lines 83–86).{{ <cite id="1" text="[1]" title="Sumerian King List, lines 40–92" /> }}
 
-In the WB 444 recension the antediluvian section comprises **eight kings in five cities**:{{ <footnote id="1" /> }}
+From this point a city no longer loses kingship by being abandoned but by war: “Then Kiš was defeated by force of arms” ({% <libref book="sumerian-king-list-woh" chapter={1} verse={93}> %}line 93{% </libref> %}).
+The first dynasty of Uruk includes Enmerkar, the founder of the city, Lugalbanda, and {% <wiki slug="epic-of-gilgamesh"> %}Gilgamesh{% </wiki> %}, “whose father was a phantom”, with 126 years (lines 112–115).
+His son rules 30 years, and most later reigns at Uruk are of human length.
+Kingship then moves among Ur, Awan, Kish, Hamazi, Adab, Mari and Akshak.{{ <cite id="1" text="[1]" title="Sumerian King List, lines 95–243" /> }}
 
-| City | King | Reign (years) |
-|------|------|---------------|
-| Eridu | Alulim | 28,800 |
-| Eridu | Alalngar | 36,000 |
-| Bad-tibira | En-men-lu-ana | 43,200 |
-| Bad-tibira | En-men-gal-ana | 28,800 |
-| Bad-tibira | Dumuzid, the shepherd | 36,000 |
-| Larak | En-sipad-zid-ana | 28,800 |
-| Sippar | En-men-dur-ana | 21,000 |
-| Shuruppak | Ubara-Tutu | 18,600 |
+The third dynasty of Kish consists of a single ruler, the only woman in the list:
 
-The section totals its own arithmetic — "in five cities, eight kings; they ruled for 241,200 years" — and then closes with the divider on which the whole composition pivots:
+> “In Kiš, Kug-Bau,\
+> the woman tavern-keeper,\
+> who made firm the foundations of Kiš,\
+> became king; she ruled for 100 years.”\
+> ({% <libref book="sumerian-king-list-woh" chapter={1} verse={224}> %}lines 224–227{% </libref> %})
 
-> Then the flood swept over.{{ <cite id="the-electronic-text-corpus-of-sumerian-literature" text="[2]" title="ETCSL 2.1.1, line 39" /> }}
+She is usually called Kubaba.
+Jacobsen explained her hundred years as a repair: the author had placed the dynasty of Akshak, with its 99 years, between her and her son, and stretched her reign to bridge it.{{ <cite id="2" text="[2]" title="Jacobsen 1939, pp. 104–105, note 203" /> }}
 
-The Sumerian term is *a-ma-ru*, the same word used for the cataclysm in the Sumerian flood story; the {% <wiki slug="great-flood"> %}Great Flood{% </wiki> %} entry treats the term alongside its Akkadian and Hebrew counterparts. The final antediluvian city, **Shuruppak**, is the home city of the flood hero in the wider Mesopotamian tradition — Ziusudra in the Sumerian flood story, whose father is Ubara-Tutu in the Gilgamesh tradition — so the list's last pre-flood entry dovetails with the flood narratives preserved elsewhere.{{ <cite id="the-eridu-genesis" text="[6]" title="The Eridu Genesis — the Sumerian creation-and-flood composition" /> }}{{ <cite id="atra-hasis-lambert-millard" text="[7]" title="Lambert & Millard, *Atra-ḫasīs* (1969)" /> }} The Sumerian flood tradition is available in the corpus library as the {% <libref book="eridu-genesis" chapter={7} verse={1}> %}Eridu Genesis{% </libref> %}.
+With Sargon of Agade, whose father was a gardener, the list reaches the empire founded about 2300 BCE.
+For the confusion at the empire's end it has a famous line: “Who was king? Who was not king?” ({% <libref book="sumerian-king-list-woh" chapter={1} verse={284}> %}line 284{% </libref> %}).
+There follow the “horde of Gutium”, the kings of the Third Dynasty of Ur and those of Isin.
+A closing summary, found in copies from Nippur, counts 11 cities and 134 or 139 kings (lines 426–428).{{ <cite id="1" text="[1]" title="Sumerian King List, lines 266–428" /> }}{{ <cite id="2" text="[2]" title="Jacobsen 1939, pp. 5–7, note 9" /> }}
 
-### The post-flood dynasties
+## The numbers
 
-After the flood line, the formula repeats with a significant variation:
+Sumerian scribes counted by sixties.
+A *sar* is 3,600 (60 × 60) and a *ner* 600, and every reign before the Flood is a multiple of 600.
+After the Flood the units become smaller, and the reigns fall from many centuries to a few decades.{{ <cite id="10" text="[10]" title="Bailey 1996, pp. 7–10" /> }}
 
-> After the flood had swept over, and the kingship had descended from heaven, the kingship was in Kish.{{ <cite id="the-electronic-text-corpus-of-sumerian-literature" text="[2]" title="ETCSL 2.1.1, lines 40–42" /> }}
+No ancient text explains the figures, and modern explanations differ.
 
-Kingship descends a second time — the institution survives the cataclysm and is re-delegated. The post-flood section then rotates the kingship among the cities of Sumer and Akkad (Kish, Uruk, Ur, Awan, Hamazi, Adab, Mari, Akshak, Akkad, and others), each transfer marked with the refrain "the city was smitten with weapons; its kingship was taken to" the next city.
+- Lloyd R. Bailey, an American biblical scholar, saw a device “to idealize kingship” by building each reign from the base number. The totals of W-B 62 (once its first figure is corrected) and of the prism are then 120 sars plus 7, and 60 sars plus 7.{{ <cite id="10" text="[10]" title="Bailey 1996, pp. 7–10" /> }}
+- The American scholar Dwight W. Young proposed in 1988 that some dynasty totals after the Flood were built from squares and higher powers of numbers.{{ <cite id="11" text="[11]" title="Young 1988, in Harrison 1993, pp. 4–5" /> }}
+- The evangelical scholar R. K. Harrison divided the reigns by 3,600 and so obtained plausible ones, eight years for Alulim and ten for Alalgar. He admitted that the reason for such a multiplier is unknown.{{ <cite id="11" text="[11]" title="Harrison 1993, pp. 5–7" /> }}
 
-The reign-lengths decline in a recognizable gradient. The First Dynasty of Kish still carries heroic figures: twenty-three kings totalling 24,510 years, among them **Etana**, "the shepherd, who ascended to heaven and consolidated all the foreign countries," credited with 1,500 years. The First Dynasty of Uruk includes Meshkiangasher, Enmerkar (engaged in the {% <wiki slug="babel"> %}Babel{% </wiki> %} entry), Lugalbanda (1,200 years), Dumuzid the fisherman (100 years), and **Gilgamesh**, "whose father was a phantom, the lord of Kulaba," credited with **126 years**.{{ <cite id="george-gilgamesh" text="[8]" title="George, *The Epic of Gilgamesh* (2003) — the historical and legendary Gilgamesh" /> }} By the Ur III section the figures are ordinary human reign-lengths, and several kings of the middle sections — most notably **Enmebaragesi of Kish**, credited with 900 years — are attested in contemporary inscriptions, making them the earliest rulers in the list confirmed archaeologically.{{ <cite id="the-literature-of-ancient-sumer" text="[9]" title="Black et al., *The Literature of Ancient Sumer* (2004)" /> }}
+Jacobsen traced the long reigns to a tendency “known also among other peoples of antiquity” to exaggerate the length of life in the earliest times, and named Egypt and the Hebrew patriarchs.{{ <cite id="2" text="[2]" title="Jacobsen 1939, p. 166, with note 2" /> }}
 
-The gradient matters for every reading of the document: the list moves continuously from figures no historian accepts as literal (28,800-year reigns), through semi-legendary figures (Etana, Gilgamesh), into plainly historical kings — with no marked seam between legend and history.
+## Manuscripts and date
 
-### The sexagesimal numbers
+Which copies contain the kings before the Flood is the central fact in the history of the text.
 
-The antediluvian reign-figures are constructed within Sumerian base-60 arithmetic: round multiples of the *šar* (3,600), *nēru* (600), and *šūši* (60).{{ <footnote id="3" /> }} Alulim's 28,800 years is 8 *šar*; En-men-lu-ana's 43,200 is 12 *šar*; the antediluvian total of 241,200 is 67 *šar*. The {% <wiki slug="world-age"> %}World Age{% </wiki> %} entry treats the *šar* unit and the framework's reading of it as the trace of an older cyclical-temporal framework; the number 43,200 and its multiples recur in the comparative material surveyed in the {% <wiki slug="list-of-mythemes-and-mythological-motifs"> %}List of Mythemes and Mythological Motifs{% </wiki> %}.
+| Copy | Date | Kings before the Flood |
+|---|---|---|
+| Ur III copy, published by Piotr Steinkeller in 2003 | Reign of Shulgi of Ur, 21st century BCE | None; begins at Kish |
+| P2, from Nippur | About the fourth year of Enlil-bani of Isin, 19th century BCE | None |
+| Weld-Blundell prism (WB 444), probably from Larsa | About 1800 BCE | Eight, for 241,200 years |
+| P4 from Nippur and Su1 from Susa | Old Babylonian, about 2000–1600 BCE | None |
+| P5, from Nippur | Late Old Babylonian | Lost, but the layout requires them |
+| *Dynastic Chronicle*, a later bilingual work | Copies of the first millennium BCE | Nine in five cities |
 
-## The conventional reading: political function
+The table follows Jacobsen, with the later finds.{{ <cite id="2" text="[2]" title="Jacobsen 1939, pp. 5–13, 55–57" /> }}{{ <cite id="4" text="[4]" title="Sallaberger and Schrakamp 2015, pp. 13–15" /> }}{{ <cite id="9" text="[9]" title="Dynastic Chronicle, column i" /> }}
+Jacobsen also counted the Nippur tablet P3 among the copies without the section, but a piece joined to it since then is reported to preserve part of it.{{ <cite id="4" text="[4]" title="Sallaberger and Schrakamp 2015, p. 15, on BT 14+P3" /> }}
+Other copies come from Isin, Kish, Sippar and Tell Leilan in Syria.{{ <cite id="4" text="[4]" title="Sallaberger and Schrakamp 2015, pp. 15–16" /> }}
 
-Mainstream Assyriology does not read the King List as historiography of deep antiquity. The scholarly consensus, established in its modern form by Jacobsen's 1939 edition and refined since, reads the composition as **political theology**: an argument, in chronographic form, that kingship is a single divine institution — lowered from heaven once, surviving even the flood — which resides in only one city at a time and passes from city to city by divine decision manifested in military defeat.{{ <cite id="mesopotamian-chronicles" text="[1]" title="Glassner, *Mesopotamian Chronicles* (2004)" /> }}{{ <cite id="the-treasures-of-darkness-a-history-of-mesopotamian-religion" text="[3]" title="Jacobsen, *The Treasures of Darkness* (1976)" /> }}
+The prism is 20 centimeters high, with two columns on each of its four sides.
+Its last king is Sin-magir of Isin, who reigned about 1827–1817 BCE, and a note at the end names its owner or scribe, Nur-Ninshubur.
+The museum gives Larsa as its probable origin.{{ <cite id="3" text="[3]" title="Ashmolean Museum, AN1923.444" /> }}{{ <cite id="2" text="[2]" title="Jacobsen 1939, pp. 5, 127" /> }}
 
-On this reading the list's distortions are purposeful. Dynasties that ruled concurrently in different cities are arranged sequentially, because the doctrine requires that only one city hold kingship at a time. The rotation itself makes the ideological point: whichever dynasty currently holds hegemony — Ur III when the core was composed, Isin when the standard recension was finished — holds it as the legitimate current custodian of the one kingship, in a line reaching back to Eridu and to heaven. The antediluvian section, on the view suggested by the USKL evidence, is a secondary prefix that extends the pedigree of the institution past the flood into primeval time.{{ <footnote id="2" /> }}
+### The added section
 
-Mainstream scholarship accordingly treats the antediluvian reigns as literary-theological numbers, not chronology; it offers no single agreed account of what, if anything, the specific figures encode beyond their sexagesimal construction. The corpus registers this reading in full and engages it below rather than dismissing it.
+Jacobsen judged from the language that the opening “is a later addition”.
+Its formulas differ from those of the main list, and it favors Eridu, where he supposed the tradition had arisen.
+W-B 62 showed him that this tradition had also circulated on its own.
+He saw further that it is close in wording to the Sumerian {% <libref book="flood-story-woh" chapter={1}> %}Flood Story{% </libref> %}, known from a copy of about 1600 BCE, in which kingship “had descended from heaven” and the same five cities are founded in the same order.{{ <cite id="2" text="[2]" title="Jacobsen 1939, pp. 55–64" /> }}{{ <cite id="8" text="[8]" title="The Flood Story, segment B" /> }}{{ <cite id="13" text="[13]" title="Day 2020, for the date" /> }}
 
-## Comparative observations
+The Ur III copy, unknown to Jacobsen, confirmed his view.
+Its opening reads, in the translation of the Assyriologists Walther Sallaberger and Ingo Schrakamp, “When kingship descended from heaven, (the city of) Kish was king.”{{ <cite id="4" text="[4]" title="Sallaberger and Schrakamp 2015, p. 13" /> }}
+Its first king, Gushur, reigns 2,160 years, against 1,200 in the later copies.{{ <cite id="4" text="[4]" title="Sallaberger and Schrakamp 2015, p. 13" /> }}
+The descent of kingship from heaven is thus older in the list than the Flood.
+Y. S. Chen, who studied the Flood in Sumerian literature, concludes that the kings before it entered the list in the Old Babylonian period.{{ <cite id="7" text="[7]" title="Annus 2024, citing Chen 2012" /> }}
 
-### Genesis 5 and the antediluvian patriarchs
+### When the list was composed
 
-The structural parallel between the list's antediluvian section and the genealogy of {% <libref book="genesis-woh" chapter={5} verse={1}> %}Genesis 5{% </libref> %} is a long-standing observation in the scholarly literature: a sequence of long-lived antediluvian figures; a flood that terminates the sequence; and sharply reduced lifespans afterward.{{ <cite id="westermann-genesis-1-11" text="[10]" title="Westermann, *Genesis 1–11* (1994) — the Genesis 5 genealogy and its Mesopotamian parallels" /> }}{{ <cite id="the-eridu-genesis-journal-of-biblical-literature-100" text="[11]" title="Jacobsen, 'The Eridu Genesis,' JBL 100 (1981) — the tradition-complex comparison" /> }} The differences are equally structural: Genesis 5 counts ten patriarchs where WB 444 counts eight kings (though other recensions and Berossus give ten); the Genesis figures are lifespans rather than reign-lengths; and the Hebrew numbers — Methuselah's 969 years the longest — are two orders of magnitude smaller than the Sumerian ones and are not built on a sexagesimal scheme.{{ <footnote id="3" /> }}
+Jacobsen dated the first version to Utu-hegal of Uruk, who drove out the Gutians shortly before the Third Dynasty of Ur.{{ <cite id="2" text="[2]" title="Jacobsen 1939, pp. 136–141" /> }}
+Steinkeller, Claus Wilcke, Glassner and Gianni Marchesi hold that the Ur III copy revises a still older work of the Sargonic period, the time of Sargon's dynasty.{{ <cite id="4" text="[4]" title="Sallaberger and Schrakamp 2015, p. 14, note 51" /> }}
 
-Whether the two traditions are literarily related is debated. One well-represented scholarly position sees the Genesis genealogy engaging a Mesopotamian antediluvian tradition of the type Berossus later transmitted — plausibly mediated through the Babylonian environment of the exilic period — while reworking it theologically; others regard the parallel as typological rather than genetic. The corpus presents the comparison hedged accordingly.
+## Purpose and historical value
 
-One point of contact is closer than the rest. **En-men-dur-ana of Sippar** — seventh in the fuller antediluvian sequences, king of the sun-god's city, and identified in later tradition with Enmeduranki, the king taken into the divine assembly and taught divination — parallels **{% <wiki slug="enoch"> %}Enoch{% </wiki> %}**, seventh in the Genesis 5 sequence, whose 365 years match the solar year and who "walked with God, and he was not, for God took him."{{ <footnote id="4" /> }} The same tradition-complex connects the seven antediluvian *apkallu* sages, paired with the list's kings in later Mesopotamian scholarship, to the Enochic {% <wiki slug="watchers"> %}Watchers{% </wiki> %}.{{ <cite id="on-the-origin-of-watchers-a-comparative-study-of-the-antediluvian-wisdom-in-meso" text="[12]" title="'On the Origin of Watchers,' JSP 19.4 — the apkallu–Watchers demonstration" /> }}
+Jacobsen found that the author was guided by “a dogma: that Babylonia had always been united in a single kingdom with a single capital”.
+Separate local lists were therefore placed end to end.{{ <cite id="2" text="[2]" title="Jacobsen 1939, p. 164" /> }}
+Later scholars, among them the Assyriologists Piotr Michalowski (1983) and Wilcke (1989), have argued that the list was written to give the rulers of its day a rightful place.
+In the version that ends with Isin, the kings of that city appear as the lawful successors of the great kingdoms of the past.{{ <cite id="4" text="[4]" title="Sallaberger and Schrakamp 2015, p. 13, note 47" /> }}{{ <cite id="3" text="[3]" title="Ashmolean Museum, AN1923.444" /> }}
 
-### Berossus and the ten antediluvian kings
+Contemporary records test the list at several points:
 
-In the early third century BCE the Babylonian priest **Berossus**, writing in Greek for the Seleucid court, transmitted the antediluvian tradition in the form of **ten kings from Aloros to Xisouthros**, reigning a combined **120 *šar* = 432,000 years**, ending in the flood from which Xisouthros (Ziusudra) is saved.{{ <cite id="berossos-and-manetho-introduced-and-translated-native-traditions-in-ancient-meso" text="[5]" title="Verbrugghe & Wickersham, *Berossos and Manetho* (1996) — the Babyloniaca fragments" /> }} Berossus also attaches to the antediluvian era the figure of **Oannes**, the being from the sea who taught humanity "letters and sciences and arts of every kind" — the Greek reflex of the *apkallu* tradition.
+- **Enmebaragesi** of Kish, with 900 years, is known from inscriptions of his own time, where he is simply Mebaragesi; the title *en*, “lord”, was added to his name later.{{ <cite id="5" text="[5]" title="Dalley 2023, pp. 27–28" /> }}
+- **Mesannepada**, founder of the first dynasty of Ur, was found in an inscription at al-Ubaid in the 1920s. Its spelling showed that he lived far later than his place in the list suggests. The list omits his son A'annepada, and Jacobsen thought that its 80 years combine both reigns.{{ <cite id="2" text="[2]" title="Jacobsen 1939, pp. 2, 92–93, 184" /> }}
+- **Enshakushana** of Uruk captured Enbi-Eshtar, king of Kish, as his own inscription reports. In the list a king of Kish whose name survives as “Ibi-…”, probably the same man, stands before him with two reigns of 360 years between them (lines 171–187).{{ <cite id="2" text="[2]" title="Jacobsen 1939, p. 183" /> }}{{ <cite id="4" text="[4]" title="Sallaberger and Schrakamp 2015, p. 97" /> }}{{ <cite id="1" text="[1]" title="Sumerian King List, lines 171–187" /> }}
+- **Ibbi-Suen** of Ur and **Ishbi-Erra** of Isin, listed one after the other, ruled at the same time for 17 years.{{ <cite id="4" text="[4]" title="Sallaberger and Schrakamp 2015, p. 14" /> }}
 
-Berossus embeds the king-list material in a cyclical cosmology: Seneca preserves his doctrine that the world periodically burns when the planets assemble in Cancer and drowns when they assemble in Capricorn.{{ <cite id="naturales-quaestiones-3-29-1-berossus-s-doctrine-the-world-burns-when-the-planet" text="[13]" title="Seneca, *Naturales Quaestiones* 3.29.1" /> }} The reception history of Berossus's 432,000-year era within the Western Great Year tradition is treated in the scholarly literature on astrological historiography, which also registers the skeptical verdict that claims of archaic astronomical knowledge behind such numbers rest on thin evidence.{{ <cite id="the-great-year-astrology-millenarianism-and-history-in-the-western-tradition-the" text="[14]" title="Campion, *The Great Year* (1994)" /> }} The framework's own engagement with the number and with cyclical time lives in the {% <wiki slug="world-age"> %}World Age{% </wiki> %} and {% <wiki slug="chronology"> %}Chronology{% </wiki> %} entries.
+The rulers of Lagash and Umma are missing, as is King Mesalim of Kish, although their inscriptions survive.{{ <cite id="4" text="[4]" title="Sallaberger and Schrakamp 2015, p. 13" /> }}{{ <cite id="5" text="[5]" title="Dalley 2023, p. 26" /> }}
 
-### The Mesopotamian flood corpus
+Opinions on the early dynasties remain divided.
+Jacobsen rejected the arrangement and the long reigns but thought the underlying lists of names very reliable.
+Several later historians, Michalowski and Marchesi among them, doubt the historical value of the work.
+From the dynasty of Agade onward the list is widely accepted as a historical source.{{ <cite id="2" text="[2]" title="Jacobsen 1939, pp. 165–167" /> }}{{ <cite id="4" text="[4]" title="Sallaberger and Schrakamp 2015, pp. 13–14" /> }}
 
-The list presupposes, in a single line, the event that the neighbouring compositions narrate at length: the Sumerian flood story with Ziusudra of Shuruppak, the Akkadian *Atra-ḫasīs*, and tablet XI of the *Epic of Gilgamesh* with Utnapishtim, son of Ubara-Tutu — the list's final antediluvian king.{{ <cite id="the-eridu-genesis" text="[6]" title="The Eridu Genesis" /> }}{{ <cite id="atra-hasis-lambert-millard" text="[7]" title="Lambert & Millard, *Atra-ḫasīs* (1969)" /> }}{{ <cite id="george-gilgamesh" text="[8]" title="George, *The Epic of Gilgamesh* (2003), tablet XI" /> }} The corpus reads this cluster together with the Hebrew tradition of {% <wiki slug="noah"> %}Noah{% </wiki> %} in the {% <wiki slug="great-flood"> %}Great Flood{% </wiki> %} entry.
+## Comparison with Berossus and Genesis 5
 
-### King lists beyond Mesopotamia
+Berossus, writing in Greek about 280 BCE, counts ten kings who reign 120 sars, or 432,000 years, before the Flood ({% <libref book="berossus-woh" chapter={1} verse={30}> %}1:30{% </libref> %}).
+John Day, professor emeritus of Old Testament at Oxford, notes that all ten names are found among the kings before the Flood in older versions of the list.
+The last, Xisouthros, is a Greek form of Ziusudra.{{ <cite id="16" text="[16]" title="Berossus 1:30–32; 4:5–27" /> }}{{ <cite id="13" text="[13]" title="Day 2020" /> }}
 
-The pattern the list exemplifies — a national chronography opening with rulers of superhuman length before shading into historical kings — is not unique to Mesopotamia. The Egyptian Turin Royal Canon prefixes its historical dynasties with reigns of gods and *akhu*-spirits lasting thousands of years, and Manetho's Greek-language *Aegyptiaca*, composed in the same Hellenistic generation as Berossus's *Babyloniaca*, likewise opens Egyptian history with dynasties of gods and demigods.{{ <cite id="berossos-and-manetho-introduced-and-translated-native-traditions-in-ancient-meso" text="[5]" title="Verbrugghe & Wickersham, *Berossos and Manetho* (1996)" /> }} Mainstream scholarship treats these as parallel chronographic conventions — each native priesthood extending its national pedigree into mythic time for a Hellenistic readership. The corpus registers the convergence itself as a datum: the long-reign-then-decline structure is among the recurring cross-cultural patterns catalogued in the {% <wiki slug="list-of-mythemes-and-mythological-motifs"> %}List of Mythemes and Mythological Motifs{% </wiki> %} and treated methodologically in the {% <wiki slug="comparative-mythology"> %}Comparative Mythology{% </wiki> %} entry.
+Genesis 5 names ten patriarchs from Adam to {% <wiki slug="noah"> %}Noah{% </wiki> %}.
+The likenesses are the series of enormous numbers, the Flood as a boundary and the shorter spans after it.
+The number ten agrees with W-B 62 and Berossus, while the prism has eight.
+The differences are equally clear.
+Genesis lists fathers and sons, and counts years of life; the King List names rulers of cities, and counts years of rule.
+The highest age in Genesis is 969 years, the longest reign in the prism 43,200.{{ <cite id="genesis" text="[17]" title="Genesis 5" /> }}{{ <cite id="10" text="[10]" title="Bailey 1996, pp. 9–17" /> }}
 
-## The framework's reading
+The seventh place has drawn most attention.
+In the prism it belongs to Enmendurana of Sippar, the city of the sun god, and in Genesis to {% <wiki slug="enoch"> %}Enoch{% </wiki> %}, whose 365 years match the days of the solar year.
+Another Mesopotamian text tells how this king, there called Enmeduranki, was called before the gods and taught divination.{{ <cite id="10" text="[10]" title="Bailey 1996, p. 13" /> }}
+His position varies: he is seventh in Berossus also, but eighth in W-B 62 and sixth in the *Dynastic Chronicle*, which puts Sippar before Larak.{{ <cite id="2" text="[2]" title="Jacobsen 1939, pp. 70–76" /> }}{{ <cite id="9" text="[9]" title="Dynastic Chronicle, column i" /> }}
 
-The Wheel of Heaven framework reads the Sumerian King List as compressed historical memory — the position stated here directly as the corpus's own, in line with the {% <wiki slug="neo-euhemerism"> %}neo-euhemeristic{% </wiki> %} method that governs the corpus's engagement with ancient sources. The reading has three components.
+Scholars disagree about the relationship.
 
-**Kingship descended from heaven as delegated governance.** The framework reads the opening formula literally, at the level of institutional memory: governance on Earth began as an institution *handed down* — delegated by the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}, the creator civilization whose governing body the corpus identifies as the {% <wiki slug="council-of-the-eternals"> %}Council of the Eternals{% </wiki> %} — rather than evolved from below. The list's insistence that kingship is unitary, external in origin, and re-delegated after the flood ("the kingship had descended from heaven" a second time, at Kish) preserves, on this reading, the shape of an actual arrangement: authority conferred from above onto the cities of the Mesopotamian plain, first in the pre-flood period at {% <wiki slug="eden"> %}Eden{% </wiki> %}-adjacent Eridu, then again in the reconstruction after the cataclysm.{{ <cite id="the-book-which-tells-the-truth" text="[15]" title="Raël, *The Book Which Tells the Truth* (1973) — the delegation and oversight framework" /> }}
+- **For a connection.** Bailey thinks the parallels “too numerous to be ignored”. In his view the authors of Genesis 5 knew the Mesopotamian tradition, most likely from Berossus, and departed from it on purpose.{{ <cite id="10" text="[10]" title="Bailey 1996, pp. 13, 16" /> }} Day holds that Berossus is too late to have influenced Genesis; he and its priestly source drew on shared traditions.{{ <cite id="13" text="[13]" title="Day 2020" /> }} David M. Carr, an American scholar of the Hebrew Bible, suggests that a source of Genesis took its division into times before and after the Flood from a late version of the list.{{ <cite id="18" text="[18]" title="Carr 2021, note 25" /> }}
+- **Against dependence.** Thomas C. Hartman (1972) and the Adventist scholar Gerhard F. Hasel (1978) denied that the list was a source of the genealogies.{{ <cite id="14" text="[14]" title="Hartman 1972" /> }}{{ <cite id="15" text="[15]" title="Hasel 1978" /> }}
+- **A shared number.** John H. Walton, an evangelical Old Testament scholar, observed in 1981 that Genesis without Adam and Noah also has eight names, and that the two totals correspond if the base of the numbers is changed from sixty to ten.{{ <cite id="12" text="[12]" title="Walton 1981, in López 1998" /> }}
 
-**The antediluvian reigns and Elohim-associated longevity.** The framework connects the enormous pre-flood reign-figures with the canon's account of longevity in the antediluvian period: the Elohim themselves, whose lifespans the canon describes as vastly extended by scientific means, and the pre-flood {% <wiki slug="antediluvian"> %}antediluvian{% </wiki> %} lineage whose long lifespans Genesis 5 records in smaller figures.{{ <cite id="intelligent-design-message-from-the-designers" text="[16]" title="Raël, *Intelligent Design* (2005) — Elohim longevity and the pre-flood period" /> }} {% <claim type="framework" id="woh-claim-0019"> %}On this reading the Sumerian and Hebrew numbers are two decayed transmissions of the same underlying memory — rulers and patriarchs whose lifespans genuinely exceeded post-flood norms{% </claim> %} — with the Sumerian figures inflated through sexagesimal schematization and the Hebrew figures compressed, a divergence the corpus treats as expected transmission behaviour rather than as evidence against a common referent. The {% <wiki slug="antediluvian"> %}Antediluvian{% </wiki> %} entry develops this argument; the {% <wiki slug="neo-euhemerism"> %}Neo-euhemerism{% </wiki> %} entry states the general principle that the list's post-flood gradient — from legendary to attested kings with no marked seam — is precisely the signature of preserved history decaying into record, not of invention.
+## King lists in Egypt
 
-**The flood divider as the canon's flood.** The framework identifies the event behind "Then the flood swept over" with the cataclysm the canon describes — the {% <wiki slug="great-flood"> %}Great Flood{% </wiki> %} that the corpus places at the Gemini-age boundary and reads together with the traditions of {% <wiki slug="noah"> %}Noah{% </wiki> %}, Ziusudra, Atra-ḫasīs, and Utnapishtim. That the list uses the flood as its one structural divider — the single event important enough to interrupt the institution of kingship itself — registers, on the framework's reading, the scale of the event in Mesopotamian memory.
+Egypt also began its king lists with superhuman reigns.
+The Turin papyrus, of the thirteenth century BCE, starts with gods such as Ra, Geb and Osiris and gives Thoth 3,126 years.
+The priest Manetho, in the third century BCE, counted 24,900 years of gods, demigods and spirits of the dead before the human kings.{{ <cite id="19" text="[19]" title="Manetho, fragment 1, with note 1" /> }}{{ <cite id="20" text="[20]" title="Museo Egizio, Cat. 1874" /> }}
 
-Two smaller details of the list attract the framework's attention as well. The notice attached to **Etana of Kish** — "the shepherd, who ascended to heaven" — belongs, on the corpus's reading, with the ascent traditions catalogued in the {% <wiki slug="list-of-close-encounters"> %}List of Close Encounters{% </wiki> %}: a post-flood king remembered for having been taken up, in a tradition elaborated in the Akkadian *Etana Epic* with its eagle-borne flight from which the earth is seen shrinking below — imagery the corpus reads as an observation report rather than as free invention. And the epithet given to **Gilgamesh** — "whose father was a phantom" — preserves, on the framework's reading, a memory of irregular parentage of the kind the canon and Genesis 6 describe for the {% <wiki slug="nephilim"> %}Nephilim{% </wiki> %}: figures standing between the delegating civilization and the ordinary human line.
+## Popular theories
 
-The framework's reading is distinct from Zecharia Sitchin's earlier ancient-astronaut treatment of the same material, which read the list's numbers through his Nibiru chronology; the corpus registers that engagement without adopting its apparatus.{{ <cite id="sitchin-12th-planet" text="[17]" title="Sitchin, *The 12th Planet* (1976)" /> }}
+The reigns before the Flood are a favorite subject of alternative history.
+{% <wiki slug="zecharia-sitchin"> %}Zecharia Sitchin{% </wiki> %}, in *The 12th Planet* (1976), wrote of an unknown planet, Nibiru, with an orbit of 3,600 years, the length of one sar, whose inhabitants had ruled on Earth before the Flood.{{ <cite id="sitchin-12th-planet" text="[21]" title="Sitchin 1976" /> }}
+Michael S. Heiser, a scholar of Hebrew and ancient Semitic languages, replied that the cuneiform texts describe Nibiru as visible every year and never give it such an orbit.{{ <cite id="the-myth-of-a-sumerian-12th-planet-nibiru-according-to-the-cuneiform-sources" text="[22]" title="Heiser, The Myth of a Sumerian 12th Planet" /> }}
+The creationist Raúl Erlando López argued in 1998 that a Sumerian scribe had misread a list of eight patriarchs, taking decimal numbers for sexagesimal ones.
+That document is his own conjecture.{{ <cite id="12" text="[12]" title="López 1998" /> }}
 
-What the framework does *not* claim is that the mainstream account of the list's political function is wrong. A document can be both: composed and shaped as Isin-period legitimation ideology, *and* built from older material that preserves genuine memory of the pre-flood order. The corpus's position is that the ideological shaping explains the list's arrangement — the sequentialized dynasties, the rotation doctrine — while the memory explains its furniture: the descent from heaven, the impossible lifespans, the flood, and the five cities of the pre-flood plain.
+## In Wheel of Heaven
 
-## Position in the corpus
+The Raëlian books do not mention the King List, but they do explain long lives before the Flood.
+In *The Book Which Tells the Truth* (1974), the first dictated Message, creators exiled on Earth obtain the “tree of life”, a scientific means of prolonging life, for “the chiefs of these first men”, “which explains why they lived so long: Adam nine hundred and thirty years, Seth nine hundred and twelve years” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={49}> %}2:49{% </libref> %}).
+The benefit was not inherited, and “the secret was lost” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={53}> %}2:53{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[25]" title="The Book Which Tells the Truth 2:39; 2:43; 2:49; 2:53" /> }}
 
-The King List is engaged across several corpus entries rather than treated in isolation. The {% <wiki slug="antediluvian"> %}Antediluvian{% </wiki> %} entry reads its pre-flood section alongside Genesis 5 and the global lost-civilization traditions; the {% <wiki slug="great-flood"> %}Great Flood{% </wiki> %} entry places its flood divider within the wider Mesopotamian and Hebrew flood corpus; the {% <wiki slug="world-age"> %}World Age{% </wiki> %} entry treats the sexagesimal *šar* unit underlying its reign-figures; the {% <wiki slug="neo-euhemerism"> %}Neo-euhemerism{% </wiki> %} entry uses its legend-to-history gradient as a principal exhibit for the corpus's interpretive method; and the {% <wiki slug="babel"> %}Babel{% </wiki> %} entry engages Enmerkar of Uruk from its post-flood section. The related Sumerian flood tradition is available in the corpus library as the {% <libref book="eridu-genesis" chapter={1} verse={1}> %}Eridu Genesis{% </libref> %}, and a Wheel of Heaven translation of the King List itself is in preparation within the library's source-text translation program.
-
-As a source, the list sits in the corpus's ancient-primary tier: read in dialogue with the canon, weighted as the earliest surviving chronographic witness to the pre-flood traditions of the Mesopotamian plain, and engaged with its mainstream scholarly apparatus — Jacobsen's edition, Glassner's, the ETCSL text — kept fully in view.
+{% <claim type="framework" id="woh-claim-0019"> %}Wheel of Heaven reads the opening of the King List, like Genesis 5, as an altered memory of the age before the Flood, when a growing civilization lived in contact with the exiled creators{% </claim> %}.
+The timeline places the long lives in the Age of Cancer (8,850–6,690 BCE) and notes that the list, too, gives them to rulers, where the Message puts the treatment.
+Its chapter on the Age of Taurus reads the two descents of kingship as the memory of a real teaching from heaven.
