@@ -1,416 +1,354 @@
 +++
 title = "List of close encounters"
 slug = "list-of-close-encounters"
-description = "A reference catalogue of reported close encounters with aerial phenomena and their occupants across the pre-modern period (c. 1460 BCE through 1499 CE). The catalogue follows the cataloguing work of Jacques Vallée and Chris Aubeck in *Wonders in the Sky: Unexplained Aerial Objects from Antiquity to Modern Times* (2009), which compiled and analysed approximately 500 pre-1880 reports as the empirical basis for understanding the phenomenon's pre-modern history. The Wheel of Heaven framework reads the catalogued encounters as the documented historical record of Elohim and related operational presence on Earth across the post-Eden period — distributed across cultures, traditions, and millennia — preserving in regional vocabularies what the contemporary UFO-research vocabulary names *close encounters*. The terminological choice to apply Hynek's modern classification (1972) to pre-modern accounts is a deliberate neo-euhemeristic interpretive move, registered explicitly in the catalogue's methodology section."
+description = "Seventeen modern reports of close encounters with UFOs, 1952 to 1994, with their explanations, and ancient texts that have been read as such encounters."
 template = "wiki-page.html"
 toc = true
 
 [extra]
 category = "Reference Lists"
-editorial_pass = "2026-05"
+editorial_pass = "2026-12"
 entry_type = "reference list"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0063"]
 core_versions = { woh-claim-0063 = "0.1.0" }
-alternative_names = ["Catalogue of pre-modern close encounters", "Pre-1500 UFO and contact-event index", "Catalogue of unexplained aerial phenomena (antiquity through 1499 CE)"]
+timeline = ["aquarius"]
+summary = "A close encounter is a reported meeting at short range with an unidentified flying object or with beings seen in or near it. This list gives seventeen reports from 1952 to 1994 in order of date, each with what was reported, how it has been explained and by whom. A separate section takes ancient and medieval texts that modern authors have read as encounters, and another describes how such reports are studied."
+alternative_names = ["List of UFO close encounters", "List of reported alien encounters"]
 see_also = [
-    { title = "Elohim", path = "wiki/elohim", description = "The presence the catalogued encounters are read as documenting across the post-Eden period." },
-    { title = "Neo-Euhemerism", path = "wiki/neo-euhemerism", description = "The interpretive move applying modern encounter terminology to pre-modern accounts." },
-    { title = "List of mythemes and mythological motifs", path = "wiki/list-of-mythemes-and-mythological-motifs", description = "A companion catalogue indexing the recurring narrative material alongside the encounters." },
-    { title = "List of megalithic sites", path = "wiki/list-of-megalithic-sites", description = "A companion reference catalogue of the physical construction record." },
-    { title = "Ezekiel", path = "wiki/ezekiel", description = "A prophetic encounter account included among the catalogued reports." },
-    { title = "Elijah", path = "wiki/elijah", description = "A biblical aerial-ascent account read as a close encounter in the catalogue." },
-    { title = "Six Mornings, Six Years", path = "articles/six-mornings-six-years", description = "A paragraph-level reconstruction of the 1973 and 1975 encounters and their geography." },
+    { title = "Ufology", path = "/wiki/ufology/", description = "The study of UFO reports, its history and its critics." },
+    { title = "Puy-de-Lassolas Encounter", path = "/wiki/puy-de-lassolas-encounter/", description = "The meetings that Raël reports for December 1973." },
+    { title = "Ancient Astronaut Hypothesis", path = "/wiki/ancient-astronaut-hypothesis/", description = "The idea that visitors from space came in antiquity." },
+    { title = "Ezekiel", path = "/wiki/ezekiel/", description = "The prophet whose first vision has often been read as a landing." },
+    { title = "List of Exegetic Readings", path = "/wiki/list-of-exegetic-readings/", description = "Biblical passages with their usual and their Raëlian readings." },
+    { title = "PURSUE", path = "/wiki/pursue/", description = "The release of United States government files on unidentified phenomena in 2026." },
+    { title = "Six Mornings, Six Years", path = "/articles/six-mornings-six-years/", description = "A close reading of the accounts of 1973 and 1975." },
+    { title = "Age of Aquarius", path = "/timeline/age-of-aquarius/", description = "The timeline chapter that discusses the modern reports." },
+]
+references = [
+    { title = "Meet J. Allen Hynek, the Astronomer Who First Classified UFO ‘Close Encounters’, History.com", author = "Greg Daugherty", date = "November 19, 2018", url = "https://www.history.com/articles/j-allen-hynek-ufos-project-blue-book", note = "Read directly." },
+    { title = "The UFO Experience: A Scientific Inquiry", author = "J. Allen Hynek", date = "1972", note = "Not opened; its classes are cited through History.com and its rating of the Boianai report through Kottmeyer." },
+    { title = "Close Encounters of the Psychological Kind, The Psychologist (British Psychological Society)", author = "Christopher C. French", date = "September 15, 2015", url = "https://www.bps.org.uk/psychologist/close-encounters-psychological-kind", note = "Read directly. A survey of the psychological studies, class by class." },
+    { title = "The Airship Hysteria of 1896–97, Skeptical Inquirer 14/2", author = "Robert E. Bartholomew", date = "Winter 1990", locator = "pp. 171–181", url = "https://skepticalinquirer.org/1990/01/the-airship-hysteria-of-1896-97/", note = "Read directly in the publisher's file." },
+    { title = "UFO Mythologies: Extraterrestrial Cosmology and Intergalactic Eschatology, Traditiones 50/3", author = "Daniel Wojcik", date = "2021", locator = "pp. 19–22, 28–31", url = "https://doi.org/10.3986/Traditio2021500302", note = "Read directly." },
+    { title = "How the ‘Little Green Men’ Phenomenon Began on a Kentucky Farm, History.com", author = "Volker Janssen", date = "January 2, 2020", url = "https://www.history.com/articles/little-green-men-origins-aliens-hopkinsville-kelly", note = "Read directly. Reports the studies of Isabel Davis and Joe Nickell, which were not opened." },
+    { title = "The Surprising Origin of Alien Abduction Stories, Live Science", author = "Natalie Wolchover", date = "May 2012", url = "https://www.livescience.com/20250-alien-abductions-origins.html", note = "Read directly." },
+    { title = "Metaphysical Conspiracism: UFOs as Discursive Object between Popular Millennial and Conspiracist Fields (PhD thesis, University of Edinburgh)", author = "David G. Robertson", date = "2014", locator = "pp. 70–71, 76–77", url = "https://era.ed.ac.uk/bitstreams/2fe94e1e-a112-4b3c-8429-73798d5d7027/download", note = "Read directly, for these pages." },
+    { title = "Gill Again: The Father Gill Case Reconsidered, Magonia 54", author = "Martin Kottmeyer", date = "November 1995", url = "https://magoniamagazine.blogspot.com/2013/12/gill-again-father-gill-case-reconsidered.html", note = "Read directly in the journal's online archive." },
+    { title = "Replies to Kottmeyer, Magonia 55", author = "Philip Klass, Thomas E. Bullard and others", date = "March 1996", url = "https://magoniamagazine.blogspot.com/2013/12/philip-klass-thomas-e.html", note = "Read directly in the journal's online archive." },
+    { title = "How Betty and Barney Hill's Alien Abduction Story Defined the Genre, History.com", author = "Linda Lacina", date = "September 4, 2018", url = "https://www.history.com/articles/first-alien-abduction-account-barney-betty-hill", note = "Read directly." },
+    { title = "The 1964 Socorro UFO Incident, El Defensor Chieftain", author = "Paul Harden", date = "August 2, 2008", url = "https://socorro-history.org/HISTORY/PH_History/200808_socorro_ufo.pdf", note = "Read directly. A local history that quotes the reports of April 1964." },
+    { title = "Lonnie Zamora and the Socorro UFO, Skeptoid podcast 582", author = "Brian Dunning", date = "August 1, 2017", url = "https://skeptoid.com/episodes/582", note = "Transcript read directly." },
+    { title = "The Valensole Encounter and Its Gendarmerie Records, New Space Economy", date = "December 19, 2026", url = "https://newspaceeconomy.ca/2026/12/19/valensole-encounter-gendarmerie-records/", note = "Read directly. Summarizes the reports that the French space agency published in 2015; the agency's own pages could not be opened." },
+    { title = "Maurice Masse Encounter (Valensole, 07/01/1965): Hoax Inspired by a French Comic Book?", author = "Gilles Fernandez, with the findings of Raoul Robé", date = "November 2017, note added December 1, 2017", url = "https://skepticversustheflyingsaucers.blogspot.com/2017/11/maurice-masse-encounter-valensole.html", note = "Read directly." },
+    { title = "The Westall '66 UFO, Skeptoid podcast 208", author = "Brian Dunning", date = "June 1, 2010", url = "https://skeptoid.com/episodes/208", note = "Transcript read directly. Uses the newspapers of 1966." },
+    { title = "UFOs, Balloons or Mass Hysteria? The 60-Year School Sighting Mystery, Australian Story", author = "Australian Broadcasting Corporation", date = "April 6, 2026", url = "https://www.abc.net.au/news/2026-04-06/the-westall-ufo-mystery-/106528518", note = "Transcript read directly." },
+    { title = "Case 22, in Scientific Study of Unidentified Flying Objects (the Condon Report)", author = "Roy Craig, investigator", date = "1968", url = "https://files.ncas.org/condon/text/case22.htm", note = "Read directly in the online edition of the National Capital Area Skeptics. The witness is called “Mr. A”." },
+    { title = "Falcon Lake Incident Is Canada's ‘Best-Documented UFO Case,’ Even 50 Years Later, CBC News", author = "Darren Bernhardt", date = "May 19, 2017", url = "https://www.cbc.ca/news/canada/manitoba/falcon-lake-incident-book-anniversary-1.4121639", note = "Read directly." },
+    { title = "Famous Alien Abduction in Pascagoula: Reinvestigating a Cold Case, Skeptical Inquirer 36/3", author = "Joe Nickell", date = "May/June 2012", locator = "pp. 12–14", url = "https://skepticalinquirer.org/2012/05/famous-alien-abduction-in-pascagoula-reinvestigating-a-cold-case/", note = "Read directly in the publisher's file. Quotes Hynek, Harder, Klass and Clark." },
+    { id = "the-book-which-tells-the-truth", locator = "1:2–64; 3:2, 3:9, 3:14, 3:129–133, 3:158–166; 4:8–10; 6:26–28; 7:78", note = "First published in French in 1974. Read in the library's English text." },
+    { id = "aliens-adored", locator = "pp. 15, 49", note = "Read directly, for these pages." },
+    { title = "Travis Walton's Alien Abduction Lie Detection Test", author = "Michael Shermer", date = "August 14, 2012", url = "https://michaelshermer.com/sciam-columns/travis-walton/", note = "Read directly. Reports the findings of Philip Klass (1988) and quotes Walton's reply." },
+    { title = "The Rendlesham Forest UFO Case", author = "Ian Ridpath", date = "site last updated February 2025", url = "http://www.ianridpath.com/ufo/rendlesham.htm", note = "Read directly, with the site's page on Halt's affidavit of 2010. Links to the statements of the witnesses and the Ministry of Defence file." },
+    { title = "Une soucoupe dans le jardin, L'Express", author = "Bruno D. Cot", date = "March 22, 2007", url = "https://www.lexpress.fr/informations/une-soucoupe-dans-le-jardin_680634.html", note = "Read directly, in French." },
+    { title = "Trans en Provence : le mythe de l'OVNI scientifique", author = "Éric Maillot", url = "http://www.zetetique.ldh.org/tep.html", note = "Read directly, in French, on the site of the skeptical society Cercle zététique. Undated." },
+    { title = "Paranormal Pandemonium in the Soviet Union, Skeptical Inquirer 14/3", author = "Paul Kurtz", date = "Spring 1990", locator = "pp. 255–262", url = "https://skepticalinquirer.org/1990/04/paranormal-pandemonium-in-the-soviet-union/", note = "Read directly in the publisher's file." },
+    { title = "The Belgian UFO Wave, Skeptoid podcast 538", author = "Brian Dunning", date = "September 27, 2016", url = "https://skeptoid.com/episodes/538", note = "Transcript read directly." },
+    { title = "The Belgian UFO Wave, 30 Years Later, The Week", author = "Jeva Lange", date = "March 30, 2020", url = "https://theweek.com/articles/905215/30-years-later-still-dont-know-what-really-happened-during-belgian-ufo-wave", note = "Read directly." },
+    { title = "La vague belge d'OVNI : une panique engendrée par les médias ?, Science et pseudo-sciences", author = "Jean-Michel Abrassart", date = "online December 4, 2014", url = "https://www.afis.org/La-vague-belge-d-OVNI-une-panique-engendree-par-les-medias", note = "Read directly, in French." },
+    { title = "The Ariel School UFO: A Dust Devil?, SUNlite 15/3", author = "Oliver D. Smith", date = "2023", locator = "pp. 7–9", url = "https://astronomyufo.com/UFO/SUNlite15_3.pdf", note = "Read directly." },
+    { title = "The 1994 Ruwa Zimbabwe Alien Encounter, Skeptoid podcast 760", author = "Brian Dunning", date = "December 29, 2020", url = "https://skeptoid.com/episodes/760", note = "Transcript read directly." },
+    { title = "Remembering Zimbabwe's Great Alien Invasion, Mail & Guardian", author = "Sean Christie", date = "September 4, 2014", url = "https://mg.co.za/news/south-africa/2014-09-04-remembering-zimbabwe-s-great-alien-invasion/", note = "Read directly." },
+    { id = "wonders-in-the-sky", note = "Not opened; cited through Wojcik." },
+    { id = "skinner-genesis-icc", locator = "pp. 375–378", note = "Read directly in a scan of the 1910 edition." },
+    { title = "Pillar of Cloud and Pillar of Fire, in Encyclopaedia Judaica, 2nd edition", date = "2007", url = "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/pillar-cloud-and-pillar-fire", note = "Read in the online reprint at Encyclopedia.com." },
+    { title = "Elijah, in Encyclopaedia Judaica, 2nd edition", author = "Joshua Gutmann, S. David Sperling, Moses Aberbach and others", date = "2007", url = "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/elijah", note = "Read in the online reprint at Encyclopedia.com." },
+    { title = "Ezekiel, in Encyclopaedia Judaica, 2nd edition", author = "Moshe Greenberg and others", date = "2007", url = "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ezekiel", note = "Read in the online reprint at Encyclopedia.com. Used for the date of the vision." },
+    { title = "The Vision Accounts in the Book of Ezekiel as Interrelated Narratives: A Redaction-Critical and Theological Study (dissertation, Murdoch University)", author = "Janina Maria Hiebel", date = "2013", locator = "pp. 112–113", url = "https://researchportal.murdoch.edu.au/view/delivery/61MUN_INST/12136395430007891/13137102360007891", note = "Read directly, for these pages." },
+    { id = "the-spaceships-of-ezekiel", locator = "pp. vii, 3", note = "German original 1973. Read directly in a scan, for these pages." },
+    { title = "The Magi, Bible Odyssey (Society of Biblical Literature)", author = "Brent Landau", date = "2017", url = "https://www.bibleodyssey.org/articles/the-magi/", note = "Read directly." },
+    { title = "From the Founding of the City, book 21", author = "Livy, translated by Canon Roberts", date = "late 1st century BCE; translation 1905", locator = "21.62", url = "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_21", note = "Chapter read directly." },
+    { title = "UFOs in History, in Scientific Study of Unidentified Flying Objects (the Condon Report), Section V, chapter 1", author = "Samuel Rosenberg", date = "1968", url = "https://files.ncas.org/condon/text/s5chap01.htm", note = "Read directly. Quotes Brinsley Le Poer Trench, The Flying Saucer Story (1966), which was not opened." },
+    { title = "The Rámáyan of Válmíki, translated into English verse", author = "Ralph T. H. Griffith", date = "1870–1874", locator = "book 6, canto 123", url = "https://www.gutenberg.org/ebooks/24869", note = "Canto read directly." },
+    { title = "Ramayana, in World Encyclopedia (Oxford)", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/ramayana", note = "Read in the online reprint at Encyclopedia.com. Used for the date." },
+    { title = "On Hail and Thunder", author = "Agobard of Lyon, translated by W. J. Lewis", date = "early 9th century; translation 2001", locator = "chapter 2", url = "https://sourcebooks.fordham.edu/source/Agobard-OnHailandThunder.asp", note = "Read directly." },
+    { title = "Abduction by Aliens or Sleep Paralysis?, Skeptical Inquirer 22/3", author = "Susan Blackmore", date = "May/June 1998", url = "https://www.susanblackmore.uk/articles/abduction-by-aliens-or-sleep-paralysis/", note = "Read directly on the author's site. Reports the studies of David Hufford (1982) and Nicholas Spanos and colleagues (1993), which were not opened." },
+    { title = "Alien Abduction Claims Explained, Harvard Gazette", date = "September 2005", url = "https://news.harvard.edu/gazette/story/2005/09/alien-abduction-claims-explained/", note = "Read directly. On Susan Clancy's book Abducted (2005), which was not opened." },
+    { title = "Alien Thinking, BBC News Magazine", author = "Angela Hind", date = "June 2005", url = "http://news.bbc.co.uk/2/hi/uk_news/magazine/4071124.stm", note = "Read directly. Gives 1990 for Mack's book, which appeared in 1994." },
+    { title = "Passport to Magonia: From Folklore to Flying Saucers", author = "Jacques Vallée", date = "1969", note = "Not opened; cited through Robertson." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "2:9–11, 2:50", note = "Second Raëlian book, published in French in 1975. Read in the library's English text." },
+    { id = "a-gentlemans-joyous-esotericism", locator = "Section 14", note = "Read in the author's draft of September 2016. The article appeared in Alternative Spirituality and Religion Review 8/1 (2017), pp. 1–35." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Reference catalogue of pre-modern reported close encounters and aerial phenomena"],
-    ["scope", "c. 1460 BCE through 1499 CE (pre-modern, pre-Columbian-encounter, pre-scientific-revolution period)"],
-    ["principal_source", "Jacques Vallée and Chris Aubeck, *Wonders in the Sky: Unexplained Aerial Objects from Antiquity to Modern Times* (Tarcher/Penguin, 2009)"],
-    ["classification_instrument", "J. Allen Hynek's close-encounter classification (CE1–CE5, 1972 and later additions), applied to pre-modern accounts as a deliberate neo-euhemeristic interpretive move"],
-    ["geographic_coverage", "Mediterranean basin, Western Europe, Eastern Mediterranean, East Asia (especially China and Japan), Near East, with sparse coverage of the Americas (pre-1492) and sub-Saharan Africa"],
-    ["total_entries", "Approximately 130 reported encounters across the c. 3,000-year period"],
-    ["catalogue_columns", "Encounter; year; location; description (combining reported content with framework reading where applicable); Hynek classification where determinable"],
-    ["companion_catalogues", "[List of mythemes and mythological motifs](../list-of-mythemes-and-mythological-motifs/); [List of megalithic sites](../list-of-megalithic-sites/)"],
-    ["framework_position", "The catalogued encounters preserve the documented historical record of operational Elohim and related presence on Earth across the post-Eden period; the cross-cultural phenomenological continuity is read as evidence of a unitary phenomenon rather than as folkloric coincidence or parallel invention"],
-    ["caveat", "Source reliability varies substantially across entries; many encounters survive only in single late chronicles or in literary contexts where the line between report and embellishment is unclear; the catalogue presents the reports as transmitted with framework readings indicated separately"],
+    ["type", "List of reported encounters"],
+    ["modern_reports", "17, from 1952 to 1994"],
+    ["order", "By date"],
+    ["condition_for_inclusion", "Examined by an official body, a scholar or a detailed critical study"],
+    ["classification", "J. Allen Hynek, *The UFO Experience* (1972): first, second and third kind"],
+    ["older_texts", "Eight, from Genesis to the 9th century CE, listed separately"],
 ]
 +++
 
-This entry catalogues reported close encounters with aerial phenomena and their occupants across the pre-modern period, from approximately 1460 BCE through 1499 CE. The catalogue follows the cataloguing work of **Jacques Vallée and Chris Aubeck** in *Wonders in the Sky: Unexplained Aerial Objects from Antiquity to Modern Times* (Tarcher/Penguin, 2009), the principal contemporary scholarly compilation of pre-modern reports, which examines approximately 500 pre-1880 incidents drawn from chronicles, religious texts, military histories, monastic annals, and other documentary sources.
-
-The Wheel of Heaven framework reads the catalogued encounters as the documented historical record of operational Elohim and related presence on Earth across the post-Eden period of the project. The encounters are distributed across millennia and cultures; they preserve, in the regional vocabularies of the times and places where they were reported, what the contemporary vocabulary of UFO research names *close encounters*. The phenomenological continuity across the period — the same types of objects, the same patterns of behaviour, the same kinds of effects on witnesses, recurring across cultures that had no contact with one another — is read by the framework as evidence of a unitary phenomenon rather than as folkloric coincidence or parallel invention.
-
-The application of modern UFO-research terminology to pre-modern accounts is a deliberate interpretive choice. The term *close encounter* was coined by **J. Allen Hynek** in 1972 within a conceptual frame designed for sightings of *unidentified flying objects* understood within post-1947 UFO discourse. Applying that terminology to a New Kingdom Egyptian military account, a biblical theophany, or a medieval Chinese chronicle is a neo-euhemeristic move — a claim that the phenomenon contemporary research investigates and the phenomenon ancient and medieval sources reported are the same phenomenon, just described in the conceptual vocabulary of their respective times. The methodology section below registers this terminological choice explicitly and treats the interpretive grounds for it.
-
-The catalogue's scope ends in 1499 CE for several converging reasons: the end of the 15th century marks the beginning of the European encounter with the Americas (whose pre-1492 accounts are largely absent from the European documentary record), the broad chronological pivot before the scientific revolution's transformation of observation conventions, and the pre-modern character of the source materials that are catalogued in the early portions of the Vallée-Aubeck compilation. The catalogue does not attempt coverage of the modern UFO era (post-1947) or of the long 16th–19th-century intermediate period, which Vallée and Aubeck cover in subsequent sections of *Wonders in the Sky* and which would warrant separate dedicated cataloguing.
-
-The reading on which the framework's interest in this catalogue depends is contested at multiple levels. Mainstream historians treat the catalogued reports variably — some as natural phenomena (comets, meteors, atmospheric optics, auroral displays), some as cultural-religious literary productions, some as authentic reports of unidentified phenomena whose specific identity remains undetermined. Mainstream UFO research (the Hynek tradition, the Vallée tradition, the Condon-era debunking tradition, the contemporary academic UFO studies that have developed since the 2017 disclosure of the U.S. Navy AATIP program) has seriously engaged the pre-modern record without reaching consensus on its interpretation. The framework's specifically neo-euhemerist reading — that the encounters preserve operational Elohim presence — is one position within this broader interpretive space, and the catalogue handles the relationships between positions transparently.
-
-## Methodology
-
-The catalogue's methodological commitments require explicit statement, since the field engages contested terrain at several levels: the source-criticism level (whether the reports are reliable testimony to anything), the phenomenological level (whether the reports describe a unitary phenomenon or a heterogeneous collection of unrelated events), and the interpretive level (what the phenomenon, if real, actually is).
-
-### The Hynek close-encounter classification
-
-The modern conceptual framework for cataloguing close encounters is J. Allen Hynek's classification, developed in *The UFO Experience: A Scientific Inquiry* (1972). Hynek, an astronomer who worked on the U.S. Air Force's Project Blue Book investigation of UFO sightings (1952–1969) and who became one of the most credentialed academic researchers of the phenomenon, distinguished encounter types by the degree of proximity and interaction:
-
-- **CE1 — Close encounter of the first kind**: visual sighting of an unidentified flying object at close range without physical interaction
-- **CE2 — Close encounter of the second kind**: physical evidence is present (ground traces, vegetation effects, animal reactions, electromagnetic interference, physiological effects on witnesses)
-- **CE3 — Close encounter of the third kind**: occupants of the object are observed
-- **CE4 — Close encounter of the fourth kind** (added by Jacques Vallée): abduction or other involuntary contact with occupants
-- **CE5 — Close encounter of the fifth kind** (added by Steven Greer and others): direct, deliberate communication or contact
-
-The classification was designed for *modern* sightings — sightings whose witnesses could describe what they saw in modern technological vocabulary, whose investigators could conduct interviews and physical examinations of sites, and whose reports survive in adequately documented form. Applying the classification to pre-modern accounts requires substantial interpretive judgement. The catalogue uses the Hynek classification where the surviving account contains enough specific content for the type to be determinable, with the caveat that the classification represents a contemporary interpretive lens applied to materials that originated in radically different conceptual contexts.
-
-### The Vallée-Aubeck source and the broader Vallée corpus
-
-The catalogue's principal scholarly source is **Jacques Vallée and Chris Aubeck**, *Wonders in the Sky: Unexplained Aerial Objects from Antiquity to Modern Times* (Tarcher/Penguin, 2009). Vallée is the foundational modern researcher of pre-modern UFO accounts; his earlier *Passport to Magonia: From Folklore to Flying Saucers* (1969) was the first sustained scholarly engagement with the parallels between modern UFO reports and pre-modern folkloric accounts of aerial encounters and abductions. Aubeck's contribution to *Wonders in the Sky* draws on his work with The Magoniax Project, which has compiled the largest known collection of pre-1947 reports. The book examines approximately 500 selected reports from antiquity through 1879 with attention to source-criticism, cross-cultural pattern identification, and the phenomenological continuity between pre-modern and modern accounts.
-
-Vallée's broader theoretical work is important context for the catalogue. Across *Passport to Magonia* (1969), *The Invisible College* (1975), *Messengers of Deception* (1979), *Dimensions* (1988), *Confrontations* (1990), and subsequent volumes, Vallée developed a position distinct from the strict Extraterrestrial Hypothesis (ETH) that dominates popular UFO discourse. Vallée's position — sometimes called the *interdimensional hypothesis* — argues that the phenomenon exhibits features (the apparent absurdity of many reports, the cultural-context-sensitivity of the manifestations, the parallels with folkloric and religious traditions) that are difficult to explain on a strict ETH account but that suggest a broader phenomenon involving consciousness, culture, and possibly non-physical dimensions. The framework's adopted reading differs from Vallée's on this point: the framework is more strictly neo-euhemerist (the encounters are read as operational Elohim presence, a physical-extraterrestrial-civilisation referent), while Vallée's position is more agnostic and more open to non-physical interpretations. The catalogue draws on Vallée's empirical compilation while adopting a different interpretive frame; this difference is registered honestly.
-
-### The neo-euhemerist application of modern terminology
-
-The catalogue's title and conceptual frame apply Hynek's 1972 close-encounter terminology to accounts that originated in radically different cultural and conceptual contexts. A New Kingdom Egyptian scribe documenting a "falling star" defeating the Nubians in the 15th century BCE did not conceive of unidentified flying objects in any sense recognisable to modern UFO research. A first-century Chinese chronicler reporting "a squadron of flying intruders" did not conceive of extraterrestrial visitors as a contemporary UFO researcher would. The biblical author of Ezekiel reporting the chariot vision conceived of his report as theophany — direct presence of the deity — not as observation of a technological craft.
-
-The framework's neo-euhemerist position, treated more fully in the [List of exegetic readings](../list-of-exegetic-readings/), is that the underlying phenomenon is the same across these conceptual frames: operational Elohim presence on Earth, described in the conceptual vocabulary available to each reporting culture. The Egyptian scribe described what he saw using New Kingdom Egyptian conceptual resources (a "falling star" that defeated an enemy). The Chinese chronicler used Han-period conceptual resources (a "squadron of intruders" in the sky). The biblical author used Hebrew religious conceptual resources (a theophany with specific iconographic features). The contemporary UFO researcher uses post-1947 conceptual resources (unidentified flying objects, close encounters). The framework reads the phenomenological convergence across these conceptually divergent descriptions as evidence of a unitary referent.
-
-This is the interpretive grounds for applying modern terminology to pre-modern accounts. The terminological choice is not a denial of the original cultural-conceptual context of the accounts; it is the explicit naming of the framework's claim that the original accounts and the contemporary research are engaging the same underlying phenomenon. Readers who do not share this interpretive position will find the terminology anachronistic; the catalogue's purpose is precisely to develop and document the position.
-
-### The pre-1500 scope
-
-The catalogue's chronological scope ends in 1499 CE. The scope is selected for several converging reasons.
-
-- **The European encounter with the Americas.** The 1492 Columbus voyage and subsequent encounters opened the Americas to European documentation; pre-1492 American accounts of aerial phenomena are largely absent from the European documentary record, though substantial accounts exist in indigenous traditions whose documentation came later. The catalogue's final few entries (Columbus's 1492 light, Cabral's 1499 sighting) register the transition point.
-- **The pre-scientific-revolution character of the source materials.** The catalogue's entries are drawn from chronicles, religious texts, military histories, and other pre-scientific-revolution source types. The development of systematic scientific observation in the 16th and 17th centuries transformed the conceptual context of reports about aerial phenomena; pre-1500 accounts originate in conceptual contexts where natural-philosophy categories had not yet differentiated meteorological from astronomical from religious phenomena.
-- **The mechanical aerial technology question.** Pre-1500 accounts predate the development of any human-built aerial technology (the first hot-air balloon was Joseph-Michel Montgolfier's 1783 flight; the first powered aircraft was the Wrights' 1903 Flyer). The pre-1500 scope guarantees that the catalogued accounts cannot be reinterpreted as misidentified human aerial technology.
-- **The Vallée-Aubeck source structure.** *Wonders in the Sky* organises its compilation by chronological periods, with the pre-1500 material constituting one natural subsection of the broader work.
-
-The catalogue does not preclude future expansion to the 16th–19th-century intermediate period or to the modern UFO era; both are covered in Vallée-Aubeck and in the broader UFO-research literature, and the framework's interpretive engagement extends to both. The present catalogue's scope is selected for coherence rather than for theoretical exclusivity.
-
-### Source criticism
-
-The catalogue's entries draw from source materials of substantially varying reliability. Some entries (the biblical Ezekiel chariot vision, the New Kingdom Egyptian Karnak account of the Nubian battle) come from source traditions that have undergone substantial textual transmission with documented editorial processes. Others (single-line entries in monastic chronicles, brief notices in court histories) survive in essentially undeveloped form with limited corroboration. Others (later medieval European accounts) come from source contexts where the line between authentic report and folkloric embellishment is unclear.
-
-The catalogue does not attempt comprehensive source criticism per entry. Readers interested in the source-criticism status of specific entries should consult Vallée and Aubeck's *Wonders in the Sky*, which provides extensive bibliographic apparatus for each case it treats. The catalogue's adopted approach is to register each report as transmitted, with the understanding that source reliability varies; structural observations about cross-cultural pattern (which depend on aggregate features of the catalogue rather than on individual case reliability) are more secure than claims about specific individual cases.
-
-### What the catalogue does not claim
-
-Three things the catalogue does not claim deserve explicit statement.
-
-The catalogue does not claim that every entry represents an authentic close encounter in the framework's sense. Some entries may represent misidentified natural phenomena (comets, meteors, auroras, atmospheric optics); some may represent literary or religious productions without observational basis; some may represent embellishment of more mundane events. The catalogue's value lies in the aggregate pattern rather than in the claim that each individual entry is authentic.
-
-The catalogue does not claim that all entries can be classified by Hynek type with confidence. Many pre-modern accounts contain insufficient detail for confident classification; the Hynek classification is applied where the surviving account supports it, with classifications noted in the catalogue's Description column.
-
-The catalogue does not claim phenomenological uniformity across all entries. The reports span 3,000 years and many cultural contexts; they describe a substantial range of phenomena that may or may not constitute a unitary class. The framework's reading is that the cross-cultural continuity in specific features (the lights, the disk-shaped objects, the cylindrical and spherical objects, the abduction patterns, the missing-time phenomena, the heat effects, the occupant descriptions) is sufficient to support the unitary-phenomenon reading, but readers may reach different judgements.
-
-## The catalogue of close encounters
-
-The catalogue below is organised chronologically by era. Within each era, entries are listed in approximate date order, with description, location, and Hynek classification where applicable. The description column combines the reported content with the framework's brief reading where the entry supports one; extensive framework treatment is reserved for the dedicated entries on the most significant individual cases.
-
-### Antiquity (c. 1460 BCE – 500 CE)
-
-The pre-Christian and early Christian era entries draw from Egyptian temple inscriptions, Mediterranean prodigy literature (especially Livy's *Ab Urbe Condita* and Julius Obsequens's *Prodigies*), biblical and intertestamental sources, and Han- and post-Han-period Chinese annals. The era's reports are heavily Mediterranean and East Asian; very little of the indigenous American, Sub-Saharan African, or northern European tradition survives in documentary form.
-
-| Encounter | Year | Location | Description |
-|---|---|---|---|
-| A 'star' defeats the Nubians | c. 1460 BCE | Upper Retjenu, Syria-Palestine | New Kingdom Egyptian record (Karnak annals of Thutmose III's military campaigns) describing a luminous object that descended during the Nubian conflict; the framework reads this as one of the earliest documented Elohim operational interventions in human military affairs. CE1 / possible CE2 |
-| Akhenaton's flying disk | 1347 BCE | El-Amarna, Egypt | Account associated with Pharaoh Akhenaton (Amenhotep IV) of a disk-shaped object connected with the Aten reform; the framework reads the Aten religious revolution as possibly preserving operational content about specific Elohim contact with the Eighteenth-Dynasty court. CE1 |
-| Abduction of Elijah | c. 850 BCE | Jordan River, Israel | 2 Kings 2:11, the prophet Elijah taken up to heaven in a "chariot of fire" with horses of fire and a whirlwind; the framework reads as a documented CE4 abduction event preserved in canonical biblical text |
-| Abduction of Ezekiel / Ezekiel's wheel vision | 593 BCE | Chebar canal, Chaldea (Babylonia) | Ezekiel 1, the detailed theophany with the four living creatures, the wheels within wheels, the firmament, and the throne; one of the most operationally detailed encounter accounts in any pre-modern source. CE3 with substantial occupant description |
-| Prodigious shapes and figures | 464 BCE | Rome | Livy reports aerial phenomena during the consular year; one of the earliest Roman prodigy records of aerial-figure type |
-| Glowing pillar in the sky | 404 BCE | Attica, Greece | Late-Peloponnesian War period; light phenomenon observed by witnesses during the Spartan-Athenian conflict |
-| A blazing light | 343 BCE | Sicily | Mediterranean prodigy of the period before the Punic Wars |
-| Phantom ships | 218 BCE | Amiterno, Italy | Livy reports aerial-ship apparitions during the year of Hannibal's invasion of Italy; among the earliest "aerial ships" entries in the Roman prodigy record. CE1 |
-| Shields in the sky | 216 BCE | Arpi, Apulia, Italy | Roman prodigy report during the Second Punic War (year of Cannae); shield-like objects observed in the sky. CE1 |
-| Round objects, white figures | 216 BCE | Cannae, Apulia, Italy | Roman prodigy near the site of the catastrophic Roman defeat at Cannae; round aerial objects with associated white figures. Possible CE3 |
-| Men seen in the sky | 213 BCE | Gulf of Venice, Italy | Aerial-figure prodigy of the Second Punic War period |
-| Aerial fleet | 173 BCE | Lanuvium, Italy | Roman prodigy report of a multi-object aerial formation |
-| Nocturnal lights, sounds | 163 BCE | Cassino, Italy | Auditory-visual aerial phenomena |
-| Three 'moons' at once | 122 BCE | Ariminium (modern Rimini), Italy | Multiple-aerial-object prodigy, possibly the "parhelion" optical phenomenon but reported in prodigy literature in terms suggesting deliberate multi-object character |
-| Shields clashing in the sky | 103 BCE | Amelia and Tody, Italy | Multi-object aerial-conflict prodigy; the framework reads such accounts variably, with some preserving operational content and some likely representing natural-phenomenon misidentification |
-| Another flying shield | 99 BCE | Tarquinia, Italy | Single-object aerial-shield prodigy |
-| Globe flying up | 91 BCE | Spoletium, Italy | Aerial sphere observed ascending; the year before the Social War |
-| Mysterious candle star | 76 BCE | China | Han-period chronicle report of a luminous object behaving differently from a fixed star |
-| Maneuvering torch in the sky | 76 BCE | Rome | Roman prodigy of the same year as the Chinese "candle star" — a phenomenological coincidence that Vallée-Aubeck note as suggestive |
-| Fiery bombardment | 48 BCE | Thessaly and Syria | Aerial-bombardment phenomena reported during the year of Pompey's defeat at Pharsalus |
-| Hovering object, fiery rain | 12 BCE | China | Han-period CE2 with both object observation and physical-effect phenomena |
-| Nine evil suns | 9 BCE | Kyushu, Japan | Early Japanese account in the *Nihon Shoki* tradition; multiple-aerial-object event |
-| Squadron of flying intruders | 34 CE | China | Han-period multi-object aerial-formation report |
-| Buddhism spreading golden apparition | 61 CE | China | Account associated with the imperial introduction of Buddhism to China; aerial apparition with religious-historical significance |
-| Flying chariots surround the city | 70 CE | Jerusalem | Josephus, *Jewish War* 6.5.3, reports chariots and armed troops seen in the clouds before the destruction of Jerusalem; one of the most theoretically significant Hellenistic-Roman-period aerial accounts, recorded by a contemporary witness-historian. CE1 with formation-of-multiple-objects character |
-| Fast-moving airship | 80 CE | Caledonia (Caledonian Forest), Scotland | Roman-period account during the conquest of Britain under Agricola |
-| Hovering stars in daylight | 187 CE | Rome | Daytime-visible aerial phenomena |
-| Bright stars around the sun | 195 CE | Rome | Daytime multi-object event associated with the sun |
-| A red object flies over the Emperor's army | 235 CE | Weinan, China | Three Kingdoms period aerial-object observation by military witnesses |
-| The dragon and the little blue boy | 240 CE | Zhejiang, China | Chinese-tradition CE3 with occupant description rendered in Chinese conceptual vocabulary |
-| A child from Mars flies away | 260 CE | China | Chinese-tradition CE4-pattern report (the abducted or non-terrestrial-origin child motif) |
-| Three suns | 314 CE | China | Multiple-aerial-object event in Eastern Jin period chronicle |
-| An object emitting smoke for hours | 334 CE | Antioch (in modern Turkey) | Late Roman / early Christian period aerial phenomenon with sustained observation; the long duration distinguishes the report from typical meteor or astronomical-phenomenon explanations |
-| Dialogue with a globe of fire | 350 CE | Emesa (modern Homs), Syria | Late Roman period account with reported communication, potentially CE5 in modern terminology |
-| A luminous cross | 351 CE | Jerusalem | Late Roman period cross-shaped aerial apparition; this is the famous Jerusalem cross account reported by Cyril of Jerusalem |
-| A sign in the sky | 393 CE | Rome | Late Roman aerial phenomenon during the period of Theodosius |
-| Sulphurous fire from heaven | 396 CE | Constantinople (Istanbul), Turkey | Late Roman aerial-fire event with chemical-character description |
-| A child abducted to heaven | 438 CE | Constantinople | Early Byzantine CE4-pattern report |
-| Globe in the sky and two light beams | 497 CE | British Isles | Late antique aerial-light event |
-
-### Early medieval (500 – 1000 CE)
-
-The early medieval entries draw heavily from European monastic chronicles, Byzantine and Islamic court histories, and Chinese and Japanese imperial annals. The era contains the famous Agobard of Lyon account of the "Magonians" — the foundational pre-modern abduction-type case in Vallée's work.
-
-| Encounter | Year | Location | Description |
-|---|---|---|---|
-| King Clovis guided by a light in the sky | 507 CE | Poitiers, France | Light phenomenon associated with the Frankish king Clovis I before the Battle of Vouillé against the Visigoths |
-| A spark grows into a disk | c. 540 CE | Rome | Aerial object with apparent size-change behaviour; CE1 |
-| A fiery globe | 540 CE | Monte Cassino, Italy | Aerial-sphere event near the Benedictine monastery; preserved in early Benedictine tradition |
-| Descending canopy | 596 CE | Nara, Japan | Asuka-period Japanese account of a descending aerial structure |
-| An immense pillar of fire | 597 CE | Ireland | Insular-Celtic period aerial-column phenomenon |
-| Dragon rider | 655 CE | Katsuragi, Nara, Japan | Asuka-period account of an aerial figure on a dragon-form craft (CE3 in modern classification, with the "dragon" representing Japanese-conceptual rendering of the observed craft) |
-| Pillar of light, splendid globe | 664 CE | Kent, England | Anglo-Saxon period aerial event with both column and sphere components |
-| Flying umbrella | 670 CE | Nara, Japan | Disc-shaped or canopy-shaped aerial object; the "umbrella" is the Japanese-conceptual rendering. CE1 |
-| Circling light | 675 CE | Near London, England | Anglo-Saxon period light phenomenon with directional behaviour |
-| Seven drifting stars | 684 CE | Japan | Multi-object formation in late Asuka-period chronicle |
-| Three flying shields | c. 698 CE | Ireland | Early medieval Irish aerial-shield account in the manner of the earlier Roman prodigy literature |
-| Hovering crescents and fire | 741 CE, June | Constantinople | Byzantine aerial-event of the iconoclast period |
-| Aerial ships, seen with crews | 749 CE | Ulster, Ireland | Irish annal entry describing aerial vessels with visible occupants; CE3 |
-| Abductions and aerial ships | c. 760 CE | France | Period account of abduction phenomena that the framework reads as precursor to the Agobard account |
-| Two flying objects stop a war | 776 CE | Syburg Castle, Germany | During Charlemagne's Saxon Wars; aerial phenomena allegedly altered the course of a siege |
-| Great flaming globe | 811 CE | Near Aachen, Germany | Carolingian-period aerial event near the imperial capital |
-| Mysterious star | 813 CE | Santiago de Compostela, Spain | Light phenomenon associated traditionally with the discovery of the relics of St James — the founding event of the Compostela pilgrimage tradition |
-| Stars emerge from an object | 814 CE | China | Tang-period multi-object event |
-| **Saint Agobard and the abductees from Magonia** | c. 815 CE | Lyon, France | Agobard of Lyon, in his treatise *De Grandine et Tonitruis* ("On Hail and Thunder"), reports that he encountered townspeople who claimed to have captured three men and one woman who had "fallen from the cloud ships" of *Magonia*, a land in the sky from which ships came to steal crops. Agobard mocked the belief but his account is the foundational pre-modern record of cloud-ship abduction phenomena; **Vallée's *Passport to Magonia* (1969) treats this account as the pivotal pre-modern parallel to modern abduction narratives**. The framework reads the Magonia tradition as preserving authentic operational content despite Agobard's own scepticism — the persistence of the abduction-from-cloud-ships pattern across many subsequent centuries (and into modern UFO-abduction narratives) is one of the framework's principal evidential clusters. CE4 |
-| Slow-flying globe | 817 CE | China | Tang-period sustained-observation aerial-sphere event |
-| Terrible lights | 827 CE | Barcelona, Spain | Aerial-light event in the Carolingian-Andalusian frontier region |
-| Two 'sacred lamps' astound the crowd | 840 CE | China | Tang-period multi-object event |
-| Two suns fighting | 879 CE, November | China | Late Tang multi-object aerial-conflict |
-| Magical light | c. 880, April 25 | Montserrat-Santa Cova, Spain | Light phenomenon associated traditionally with the founding myths of the Montserrat pilgrimage tradition |
-| Stellar maneuvers | 881 CE, September 3 | Japan | Heian-period multi-object event with directional behaviour |
-| Two huge flying objects with complex shapes | 900 CE, March | China | Late Tang aerial event with multi-feature object descriptions |
-| A globe and stars hover in the sky | 905 CE | China | Five Dynasties period multi-object event |
-| Bright spheres in the sky | 919 CE | Hungary | Early-Magyar period aerial event |
-| The Jinni in the red clouds | 922 CE, May 12 | Bulgaria | The Arab traveller Ibn Fadlan's account of an aerial figure observed during his voyage to the Volga Bulgars; "jinni" is the Islamic-conceptual rendering of the observed entity. CE3 |
-| Armies of fire | 927 CE, March | Reims, France | Early Capetian period aerial-formation event |
-| Iron globes chased away | 944 CE | Trans-Rhenan Germany | Aerial-sphere event with reported response behaviour |
-| Triangular formation | 967 CE, September 9 | Japan | Heian-period multi-object event with specific formation geometry; the triangular formation is a recurring feature in modern UFO reports |
-| Erratic 'comet' | 989 CE | Constantinople | Aerial object exhibiting comet-like appearance but with non-comet behaviour |
-| Three bright objects meet in the sky | 989 CE, August 3 | Japan | Heian-period multi-object convergence event |
-| King Stephen's aerial trips | c. 998 CE | Budapest, Hungary | Account associated with the founder of the Hungarian kingdom |
-| Bedroom visitation | c. 999 CE | Abbey of Saint-Léger, Côte d'Or, France | Early medieval CE4-pattern bedroom intrusion account preserved in monastic tradition |
-
-### High medieval (1000 – 1300 CE)
-
-The high medieval entries draw from a substantially expanded European documentary base (monastic chronicles, secular annals, hagiographic sources), continuing Chinese and Japanese imperial-court documentation, and the developing Norse-saga tradition (the Vinland entry).
-
-| Encounter | Year | Location | Description |
-|---|---|---|---|
-| Strange flashes and luminous lady | 1001 CE, April 25 | Foggia, Italy | Light event with associated humanoid-female apparition; CE3 |
-| Five-year old child abducted | c. 1010 CE | Ostia, Italy | Early medieval CE4 of a child-abduction type that recurs across the catalogue |
-| Objects emerge from 'mother stars' | 1015 CE, July 7 | Kyoto, Japan | Heian-period multi-object event where smaller objects detach from a larger object — a "mother-ship" pattern that recurs in modern UFO reports |
-| A ballet of stars | 1023 CE, autumn | France | Multi-object event with coordinated movement |
-| Bedroom visitation, abduction | 1036 CE | Taichang, China | Northern Song period CE4 |
-| A 'witch' gets abducted | 1045 CE | England | Anglo-Saxon late-period CE4; the "witch" designation is the period's interpretive frame for the abductee |
-| Woman in black | c. 1050 CE | Vinland (Norse-period North America) | The Vinland saga tradition's account of a figure encountered by the Norse settlers; preserves one of the earliest documented pre-Columbian European encounters in the Americas |
-| A bright circle in the midday sky | 1054 CE, April 14 | Rome | Daytime aerial event; this is the same year as the famous SN 1054 supernova (Crab Nebula progenitor) but the daytime-circle phenomenon is independently reported |
-| The bright pearl in the lake | c. 1059 CE | Fanliang, China | Northern Song period account of an aerial object emerging from a body of water — a recurring catalogue feature |
-| Fiery sign resolves, moves up and down | 1067 CE | Northumbria, England | Anglo-Norman period aerial event with controlled vertical motion |
-| Light rising from the river | 1071 CE, December | Zhenjiang, China | Northern Song water-emergence event |
-| A great star and the Holy Virgin | 1085 CE, July | Estella, Navarre, Spain | Aerial-light event with associated visionary content |
-| First reference to the Devil's Hunt | 1092 CE | Drutsk and Polotsk, Ukraine | Eastern Slavic chronicle entry recording the "Wild Hunt" tradition; the Wild Hunt is one of the longest-attested European folkloric aerial-phenomenon motifs |
-| A necklace of ten lights in the sky | 1096 CE, July | Japan | Multi-object linear-formation event |
-| Scintillating globe | c. 1098 CE, September 15 | Antioch, Turkey | First Crusade period aerial event; the year of the Antioch siege |
-| Prodigies herald the coming Crusade | c. 1100 CE | Germany | Multi-event period reports associated with the Crusading movement |
-| A fiery pillar | 1110 CE, February 11 | Pechorsky Monastery, Russia | Kievan Rus period aerial-column event preserved in Russian monastic chronicle |
-| Flying 'serpent' in the sky | 1130 CE | Bohemia | Bohemian chronicle entry; the "serpent" form is the period's interpretive frame for an elongated aerial object |
-| Close encounter | 1133 CE, August 12 | Japan | Heian-period brief notice; specific content not preserved |
-| Flying 'dragon' | 1142 CE | Bohemia | Bohemian chronicle entry; the "dragon" form is the medieval interpretive frame for aerial objects (compare the contemporaneous "serpent" entries) |
-| Three lights and a cross in the sky | 1155 CE | Rome | Mid-twelfth-century aerial event with cruciform components |
-| Three lights in the sky | 1161 CE | Thann, Alsace, France | Multi-object event |
-| Two objects | 1167 CE, December 25 | England | Anglo-Norman period multi-object event on Christmas Day |
-| Wheels fall off as two dragons fly away | 1169 CE | China | Southern Song period account of an aerial event where components separate from the principal objects |
-| The King observes a mystery | 1171 CE | Teruel, Aragon, Spain | Aerial event observed by King Alfonso II of Aragon |
-| Cosmic catastrophe | 1178 CE, June 18 | Canterbury, England | The Gervase of Canterbury account of an apparent impact event on the moon; subsequent astronomical analysis has tentatively identified this with the formation of the lunar crater Giordano Bruno, though the identification is debated |
-| Glowing vessel | 1188 CE, October 27 | Nara, Japan | Heian-late-period aerial-craft observation |
-| Four suns, armed men in the sky | 1182 CE | Friesland, Holland | Multi-object event with CE3 occupant component |
-| A luminous wheel enters the sea | 1185 CE | Mount Nyoigadake, Japan | Kamakura-period account of an aerial object descending into a body of water |
-| Marvelous vision | 1189 CE, August 9 | Dunstable, England | Anglo-Norman period aerial event |
-| Bright white ball of light | 1193 CE, June | London, England | Anglo-Norman period sphere event |
-| Five Moons in formation | 1200 CE, December | Yorkshire, England | Multi-object event with specific formation count |
-| Mystical light, visitation | 1224 CE, September 14 | Mount Alverno (La Verna), Italy | The traditional date and place of Saint Francis of Assisi receiving the stigmata; the associated light-and-figure account is preserved in Franciscan hagiography. CE3 |
-| Lights, and an 'angel' brings a cross | 1232 CE, May 3 | Caravaca, Spain | Account associated with the founding of the Caravaca pilgrimage tradition |
-| Circling lights in the sky | 1235 CE, October 2 | Japan | Kamakura-period multi-object event with directional behaviour |
-| A fleet of seven lights | 1237 CE | El Puig, Valencia, Spain | Multi-object aerial event during the Reconquista period |
-| A great light ascending | 1239 CE, July 24 | France | Aerial event with controlled ascent |
-| Flying light, seen for an hour | 1252 CE | Padua, Italy | Sustained-observation aerial event |
-| A battle of stars | 1253 CE, October 14 | England | Multi-object event with apparent conflict behaviour |
-| Saved from execution by a flying sphere | 1271 CE, September 12 | Japan | Kamakura-period account associated with the Buddhist priest Nichiren's near-execution at Tatsunokuchi; the aerial-sphere intervention is preserved in Nichiren-school tradition |
-| A light enters the bedroom of a sick man | 1273 CE | Naples, Italy | CE2-pattern with possible health-related implications |
-| Strange events seen at dawn | 1277 CE, June 3 | China | Southern Song period multi-feature aerial event |
-| A duel of stars | c. 1284 CE | Parma, Saint Ruffino, Italy | Multi-object aerial-conflict event |
-| Red shining object | 1294 CE, August 3 | Japan | Kamakura-period red-coloured aerial object |
-| Two flying dragons fall into a lake | 1295 CE, May | I-Hing, China | Southern Song water-impact event |
-| Globes of light and an elliptical object | 1296 CE, September 8 | Loreto, Italy | Multi-object multi-form event near the Loreto pilgrimage site |
-| Globes of light and an elliptical object | 1299 CE, December 24 | Trier, Germany | Multi-object multi-form event; the phenomenological similarity to the 1296 Loreto event is registered |
-
-### Late medieval / early modern transition (1300 – 1499 CE)
-
-The late medieval entries draw from a substantially expanded European documentary base, particularly in the Italian peninsula, the British Isles, France, and the Holy Roman Empire. The 14th-century Black Death period and the 15th-century late medieval crises produce a substantial concentration of reports.
-
-| Encounter | Year | Location | Description |
-|---|---|---|---|
-| Luminous phenomenon over a burial site | 1320 CE | Saint Leonard, Durham, England | English mid-fourteenth-century aerial event |
-| A pillar of red flame | 1322 CE, November 4 | Uxbridge, England | English aerial-column event |
-| Low-flying cigar-shaped objects at the time of the Black Plague | c. 1347 CE | Florence, Italy | Aerial events of the year the Black Death reached Italy; the association between the plague's onset and aerial phenomena is one of the catalogue's more theoretically interesting clusters, registered without specific causal claim |
-| Two shining objects clash | 1349 CE, July 20 | Japan | Kamakura-late period aerial-conflict event |
-| Enigma of destruction | 1355 CE, February 5 | Suzhou, Jiangsu, China | Yuan-period aerial event with destructive consequences reported |
-| Armies and towers in the sky | 1360 CE, summer | England and France | Hundred Years War period multi-region aerial-formation event |
-| Drum-like object emerges from the sea | 1361 CE | Yamaguchi, Japan | Aerial-craft water-emergence event |
-| Roaming, flashing globe | c. 1382 CE, February | Paris, France | Aerial-sphere event with directional behaviour |
-| Two lights watch over holy relics | 1384 CE | Caravaca, Spain | Second Caravaca-tradition aerial-light event |
-| Three lights join as one | 1385 CE, July 15 | London and Dover, England | Multi-region aerial-light convergence event |
-| Revolving wheel in the sky | 1387 CE, October 14 | Leicester and Derbyshire, England | Multi-region wheel-shape aerial event |
-| Unknown creatures flying aboard a fiery object | 1390 CE | Bologna, Italy | Late medieval CE3 with multiple occupants observed |
-| Light descending, ascending | 1390 CE, January 26 | Messina, Sicily, Italy | Sicilian aerial event with vertical control |
-| Another wheel-shaped object | 1394 CE, winter | England | English late-fourteenth-century wheel-shape event |
-| Huge celestial object | 1394 CE, September 2 | Forli, Italy | Italian late-fourteenth-century large-aerial-object event |
-| Aerial combat | 1395 CE | Languedoc, France | Multi-object aerial-conflict event |
-| Flying formation | 1408 CE, September 16 | Rome | Early-fifteenth-century aerial-formation event in the papal city |
-| The lady in the light | 1420 CE, July 2 | Castle Godego, Treviso, Italy | CE3 with humanoid-female apparition |
-| Celestial object | 1428 CE, March 3 | Forli, Italy | Second Forli aerial event (compare 1394) |
-| Luminous globe | 1433 CE, January 5 | Nice, France | Aerial-sphere event during the Avignon-papacy period |
-| Unexplained golden globes of light | 1444 CE, June | Bibbiena, Arezzo, Italy | Tuscan multi-sphere aerial event |
-| Light from the sky during siege | 1453 CE, May 29 | Constantinople | The fall of Constantinople; aerial-light phenomena reported during the final Ottoman assault. The framework reads such crisis-moment events variably; the cultural significance of the event amplifies the reporting reliability question |
-| Four wonderful stars | 1456 CE, December | Piacenza, Italy | Northern Italian multi-object event |
-| Five stars circle the moon | 1458 CE, March 7 | Kyoto, Japan | Muromachi-period multi-object circumlunar event |
-| Many lights, seen twice | 1461 CE, October | Metz, France | Lorraine multi-light event with repeat observation |
-| Hovering object of burning steel | 1461 CE, November 1 | Arras, France | Northern French aerial-craft event with metallic-character description |
-| Great ship in the air | 1465 CE, February 19 | Italy | Mid-fifteenth-century aerial-ship account |
-| Dark object, sound of a spinning wheel | 1468 CE, March 8 | Mount Kasuga, Japan | Auditory-visual event with mechanical-sound description |
-| Luminous object with cotton-like substance | 1477 CE, September 27 | Japan | Muromachi-period aerial event with associated physical-substance fall — a precursor of the "angel hair" phenomenon of modern UFO reports |
-| Two flying objects during a war | 1478 CE | Milan, Italy | Renaissance-period aerial event during regional conflict |
-| Sharply pointed beam rocket | 1479 CE | Arabia | Middle Eastern aerial event with directed-energy character description |
-| A dazzling object stops a battle | 1482 CE, October 18 | Albisola, Savona, Italy | Aerial event that allegedly altered the course of a military engagement |
-| Floating cartwheel in the sky | 1487 CE, August | Forli, Italy | Third Forli aerial event (compare 1394, 1428) — the geographic clustering is registered |
-| A figure rises in the air | 1491 CE | Vladimir, Russia | Late-fifteenth-century Russian CE3 |
-| Summoning the aliens | 1491 CE, August 13 | Milan, Italy | Account interpreted by Vallée-Aubeck as describing deliberate human-initiated contact attempt; the framework reads such accounts cautiously, since the interpretation depends substantially on the language of the source |
-| The light seen by Columbus | 1492 CE, October 11 | Off Guanahaní (Bahamas) | Columbus's logbook entry recording an aerial light observed before landfall in the Americas; the date is the day before the first landing. The framework reads the Columbus light as preserving the first documented European Atlantic-crossing aerial encounter, located precisely at the European-American contact transition |
-| Three suns at night | 1494 CE | Apulia, Italy | Late-fifteenth-century multi-aerial-object event (the "at night" qualifier marks the report's anomalous character — actual suns do not appear at night) |
-| Umbrella-shaped object | 1498 CE, September 20 | Japan | Late Muromachi disc/canopy-shape aerial object |
-| The slow-moving light seen by Pedro Cabral | 1499 CE | South Atlantic, off the African coast | Account from Cabral's expedition (the same voyage that subsequently made the first documented European landfall in Brazil in 1500); the catalogue's final entry, registering the transition to the early modern period |
-
-## Structural patterns the catalogue surfaces
-
-The catalogue's distribution across geography, chronology, and phenomenology surfaces several structural patterns worth registering.
-
-### Geographic clustering
-
-The geographic distribution of catalogued reports is heavily Mediterranean and East Asian. Italian peninsular reports constitute the largest single regional cluster (heavily concentrated in the prodigy literature of the Roman Republic and in the late medieval Italian chronicle tradition). Chinese and Japanese reports together constitute the second-largest cluster, drawing on the substantial imperial-court annalistic traditions of both cultures. Western European reports (British Isles, France, Germany, Iberia) constitute the third-largest cluster, with substantial expansion from the early medieval period onward as the European documentary base grew. Reports from sub-Saharan Africa, the pre-Columbian Americas, Oceania, and inner Asia are largely absent — not because the regions lacked relevant phenomena (indigenous traditions across these regions preserve substantial aerial-encounter content) but because the regions' documentary traditions were either non-textual or were not transmitted in forms that the Vallée-Aubeck compilation could access.
-
-The clustering reflects the survival pattern of pre-modern documentary sources rather than the actual geographic distribution of the underlying phenomenon. The framework reads this distributional bias as a methodological constraint on the catalogue rather than as a phenomenological finding; if the indigenous American, sub-Saharan African, Polynesian, and other oral traditions could be integrated, the catalogue's geographic shape would substantially expand.
-
-### Temporal clustering
-
-The chronological distribution shows several notable temporal clusters. The Roman Republic and early Imperial period (3rd century BCE through 1st century CE) is unusually well-represented because the Roman *prodigia* recording tradition systematically catalogued anomalous events; Livy, Julius Obsequens, and other sources preserve a relatively dense record of the period. The Tang-Song transition in China (8th–12th centuries CE) is similarly dense because of the Chinese imperial annalistic tradition. The high medieval European period (12th–14th centuries CE) shows expanding documentation as European monastic and secular chronicle traditions matured. The Black Death period (mid-14th century) and the late 15th century crisis period show concentrated reporting clusters.
-
-The framework reads the temporal clustering as partly methodological (reflecting documentary survival) and partly historical (potentially reflecting periods of intensified Elohim operational presence). Disentangling the two contributions is difficult; the catalogue registers the clustering without proposing a confident resolution.
-
-### Phenomenological continuity
-
-The catalogue's most theoretically significant pattern is the *phenomenological continuity* between the pre-modern reports and the contemporary UFO record. Specific recurring features include:
-
-- **Spherical and globular aerial objects** — reported across all eras and regions, from the Roman prodigy literature through the Tang Chinese accounts through the late medieval European reports; the same phenomenology recurs in the contemporary UFO record
-- **Disc and disc-like objects** — reported as "shields," "umbrellas," "wheels," "canopies," "cartwheels" across different cultural-conceptual vocabularies; the modern "flying disc" terminology is conceptually continuous
-- **Cylindrical and cigar-shaped objects** — reported as "great ships," "flying chariots," "cigar-shaped objects" (the 1347 Florence entry, the 1465 Italy entry); the modern "cigar-shaped UFO" terminology is conceptually continuous
-- **Mother-and-daughter object patterns** — the 1015 Kyoto "objects emerge from mother stars" entry preserves a pattern recurrent in the contemporary UFO record
-- **Multi-object formations** — triangular, linear, V-shaped, and other geometric formations recur across the catalogue
-- **Aerial conflicts** — multiple objects exhibiting apparent conflict behaviour, recurring from the Roman period ("shields clashing in the sky," 103 BCE) through the late medieval period
-- **CE3 occupant descriptions** — humanoid figures, child-figures, "ladies in the light," "dragon riders," and other occupant types recur across regions and centuries
-- **CE4 abduction patterns** — from the Magonia tradition through the medieval child-abduction accounts, the abduction pattern is consistent across periods
-- **Heat effects, physical effects** — reports of heat felt by witnesses, ground traces, physiological effects on observers occur across the catalogue
-- **Water-emergence events** — aerial objects emerging from or entering bodies of water (the 1059 Fanliang lake entry, the 1185 Mount Nyoigadake entry, the 1295 I-Hing entry, the 1361 Yamaguchi entry, and others)
-
-The framework reads the phenomenological continuity as the catalogue's principal evidential pattern. The specific features recur across cultures that had no contact with one another and across centuries separated by enormous stretches of time, with regional vocabularies varying but the underlying phenomenology constant. The framework's adopted reading is that this pattern is best explained by the unitary-phenomenon hypothesis — a single class of underlying phenomenon described in the conceptual vocabularies of the times and places where it appeared.
-
-### The Magonia tradition as theoretical pivot
-
-The single most theoretically significant entry in the catalogue is the c. 815 Agobard of Lyon account of the "abductees from Magonia." Agobard's report describes townspeople who had captured (and were preparing to execute) three men and a woman who claimed to have arrived from "Magonia" via cloud-ships. Agobard, a sceptical bishop, recorded the account in *De Grandine et Tonitruis* in order to mock the belief and to defend the captives from execution. The account is preserved precisely because of Agobard's scepticism — a hostile witness whose disbelief becomes the means of transmission of the account.
-
-Vallée's *Passport to Magonia* (1969) made this account the central pre-modern parallel to the modern UFO-abduction tradition. The structural parallels are striking: a class of beings arriving from elsewhere in non-conventional vehicles ("cloud ships" / "spacecraft"), with abduction phenomena, with a sceptical reception by the broader culture, and with a persistent folkloric and (later) experiential tradition. The framework's adopted reading is that the Magonia tradition preserves authentic operational content from a period of substantial Elohim or related presence — the tradition's persistence across many subsequent centuries (the European folkloric record of "fairy abduction" and related material develops from this substrate) and its phenomenological continuity with modern abduction accounts together constitute the framework's principal evidential argument for cross-period unitary-phenomenon reading.
-
-### The pre-Columbian Americas problem
-
-The catalogue's coverage of pre-Columbian American reports is essentially absent until the 1492 Columbus and 1499 Cabral entries — the European-discovery transition. This is a documentary-survival artifact: indigenous American oral and pictographic traditions preserve substantial aerial-encounter content, but the survival of pre-Columbian content into the European documentary base depended on post-conquest collection (which began only in the 16th century and which was substantially mediated by Spanish and Portuguese clerical agendas). The Vinland account (c. 1050) is the catalogue's sole substantial pre-Columbian entry, preserved through the Norse saga tradition. The catalogue's geographic shape would change substantially if pre-Columbian American content could be integrated; future editorial passes could expand in this direction.
-
-## Open questions
-
-The catalogue surfaces several open questions of method and substance.
-
-- **The boundary between authentic preservation and folkloric embellishment.** For many entries, the line between an authentic report and folkloric or hagiographic elaboration is unclear. The Christian-tradition entries associated with saints (Saint Francis at La Verna, the Caravaca tradition, the Santiago de Compostela tradition) have substantial hagiographic interest at stake in the encounter content; reliable separation of the underlying observational content from the religious framing is difficult and may not be possible for some entries.
-- **The natural-phenomenon hypothesis for specific entries.** Many entries are plausibly identifiable with specific natural phenomena. The 1054 daytime "bright circle" coincides with the SN 1054 supernova that produced the Crab Nebula and was widely observed across Eurasia; the 1178 Gervase of Canterbury "cosmic catastrophe" has been tentatively identified with the formation of the lunar crater Giordano Bruno; many catalogue entries describe meteors, comets, parhelia, lenticular clouds, ball lightning, or other identifiable natural phenomena. The catalogue does not attempt to filter such cases; the framework reads the aggregate catalogue as preserving genuine operational content alongside an unknown fraction of natural-phenomenon entries.
-- **The source-criticism unevenness.** Some entries draw from well-attested source traditions (the Roman *prodigia* literature, Josephus, the Chinese imperial annals); others draw from late chronicles, monastic annals, or hagiographic compilations whose source-criticism status is weaker. A more developed catalogue would index entries by source-reliability tier; the present catalogue treats reliability uniformly with the understanding that aggregate patterns are more secure than individual case claims.
-- **The pre-1500 cutoff's selectivity.** The catalogue stops at 1499 CE. The intermediate period (1500–1947 CE) contains substantial reports treated by Vallée-Aubeck in subsequent sections of *Wonders in the Sky* and elsewhere. A complementary catalogue extending into the early modern and modern periods would be a natural extension.
-- **The framework's relationship to Vallée's interdimensional hypothesis.** Vallée's principal interpretive contribution (the interdimensional hypothesis, with its emphasis on consciousness, cultural-context-sensitivity, and possible non-physical dimensions) differs from the framework's neo-euhemerist position. The framework reads the encounters as operational Elohim presence specifically; Vallée reads them more broadly. A more developed treatment of the relationship between the two positions, with attention to the specific points of agreement and disagreement, would be valuable for the corpus's broader interpretive work.
-
-## See also
-
-- [Elohim](../elohim/)
-- [Neo-euhemerism](../neo-euhemerism/) (project topic page)
-- [List of mythemes and mythological motifs](../list-of-mythemes-and-mythological-motifs/)
-- [List of megalithic sites](../list-of-megalithic-sites/)
-- [List of exegetic readings](../list-of-exegetic-readings/)
-- [List of prophets and religions](../list-of-prophets-and-religions/)
-- [Ezekiel](../ezekiel/)
-- [Elijah](../elijah/)
-- [Raëlism](../raelism/)
-
-## Read more
-
-- [Jacques Vallée and Chris Aubeck, *Wonders in the Sky*](/sources/wonders-in-the-sky/)
-
-## References
-
-Vallée, Jacques, and Chris Aubeck. *Wonders in the Sky: Unexplained Aerial Objects from Antiquity to Modern Times*. Tarcher/Penguin, 2009. [Principal source for the catalogue.]
-
-Vallée, Jacques. *Passport to Magonia: From Folklore to Flying Saucers*. Henry Regnery, 1969. [The foundational modern scholarly engagement with pre-modern UFO accounts; treats the Agobard/Magonia tradition as the principal pre-modern parallel to modern abduction narratives.]
-
-Vallée, Jacques. *The Invisible College: What a Group of Scientists Has Discovered About UFO Influence on the Human Race*. E. P. Dutton, 1975.
-
-Vallée, Jacques. *Messengers of Deception: UFO Contacts and Cults*. And/Or Press, 1979.
-
-Vallée, Jacques. *Dimensions: A Casebook of Alien Contact*. Contemporary Books, 1988.
-
-Vallée, Jacques. *Confrontations: A Scientist's Search for Alien Contact*. Ballantine, 1990.
-
-Vallée, Jacques. *Revelations: Alien Contact and Human Deception*. Ballantine, 1991.
-
-Hynek, J. Allen. *The UFO Experience: A Scientific Inquiry*. Henry Regnery, 1972. [The foundational work establishing the close-encounter classification system used in the catalogue.]
-
-Hynek, J. Allen, and Jacques Vallée. *The Edge of Reality: A Progress Report on Unidentified Flying Objects*. Henry Regnery, 1975.
-
-Condon, Edward U., et al. *Scientific Study of Unidentified Flying Objects*. Bantam, 1969. [The "Condon Report" prepared for the U.S. Air Force; the principal mid-twentieth-century debunking treatment.]
-
-Jung, Carl Gustav. *Flying Saucers: A Modern Myth of Things Seen in the Skies*. Routledge, 1959.
-
-Keel, John A. *Operation Trojan Horse*. G. P. Putnam's Sons, 1970.
-
-Agobard of Lyon. *De Grandine et Tonitruis* (On Hail and Thunder). c. 815 CE. [The foundational pre-modern text for the Magonia tradition.]
-
-Josephus, Flavius. *The Jewish War*. 1st century CE. [Source for the 70 CE Jerusalem flying chariots account.]
-
-Livy (Titus Livius). *Ab Urbe Condita*. 1st century BCE – early 1st century CE. [Principal source for Roman Republic prodigies.]
-
-Obsequens, Julius. *Prodigies* (*Liber Prodigiorum*). 4th century CE. [Late antique compilation of Roman prodigies derived from Livy.]
-
-Aubeck, Chris, and the Magoniax Project. [Pre-1947 case compilation; ongoing.]
-
-Contact and UFOs (project topic page). Wheel of Heaven. <https://www.wheelofheaven.world/topics/contact-and-ufos/>
-
-"Close encounter." *Wikipedia*. <https://en.wikipedia.org/wiki/Close_encounter>
-
-"J. Allen Hynek." *Wikipedia*. <https://en.wikipedia.org/wiki/J._Allen_Hynek>
-
-"Jacques Vallée." *Wikipedia*. <https://en.wikipedia.org/wiki/Jacques_Vall%C3%A9e>
-
-"Magonia." *Wikipedia*. <https://en.wikipedia.org/wiki/Magonia>
-
-"Wonders in the Sky." *Wikipedia*. <https://en.wikipedia.org/wiki/Wonders_in_the_Sky>
+A **close encounter** is a reported meeting at short range with an unidentified flying object (UFO) or with beings seen in or near it.
+The term comes from *The UFO Experience* (1972) by the American astronomer J. Allen Hynek, scientific adviser to the United States Air Force on UFO reports.
+In encounters of the first kind the object is near enough to show details, in those of the second kind it leaves a physical effect, and in those of the third kind occupants are seen.{{ <cite id="1" text="[1]" title="Daugherty, History.com" /> }}{{ <cite id="2" text="[2]" title="Hynek 1972" /> }}
+Later writers added a fourth kind, abduction.{{ <cite id="3" text="[3]" title="French 2015" /> }}
+The study of such reports is described under {% <wiki slug="ufology"> %}ufology{% </wiki> %}.
+
+This list gives seventeen modern reports, from 1952 to 1994, in order of date.
+Each has been examined by an official body, a scholar or a detailed critical study.
+A class is stated only where a source assigns one, and sightings of distant lights alone are left out.
+
+## Modern reports
+
+Between November 1896 and May 1897 thousands of Americans said that they had seen an airship, at a time when no such machine was flying there.
+The sociologist Robert Bartholomew explains the wave by rumor, speculative newspaper stories and the ambiguity of the night sky: people “expected to see airships and saw them”.{{ <cite id="4" text="[4]" title="Bartholomew 1990, pp. 171–177" /> }}
+The modern period begins with the nine shining objects that the pilot Kenneth Arnold reported near Mount Rainier in Washington State on June 24, 1947.{{ <cite id="5" text="[5]" title="Wojcik 2021, p. 19" /> }}
+
+### Mojave Desert, California, 1952
+
+George Adamski, a teacher of occult philosophy, said that on November 20, 1952, he met a man from Venus named Orthon.
+Orthon spoke by telepathy and gestures and warned of the dangers of nuclear weapons.
+The story appeared in *Flying Saucers Have Landed* (1953), written with Desmond Leslie, and made Adamski the best known of the early “contactees”.
+Daniel Wojcik, an American folklorist, writes that most ufologists consider him a fraud and that he had taught similar ideas since the 1930s.{{ <cite id="5" text="[5]" title="Wojcik 2021, pp. 20–22" /> }}
+The British psychologist Christopher French discusses the report under the third kind.{{ <cite id="3" text="[3]" title="French 2015" /> }}
+
+### Kelly, Kentucky, 1955
+
+On the night of August 21, 1955, eight adults and three children came to the police station at Hopkinsville in great fear.
+They said that a silvery object had come down nearby and that small shining beings with clawed hands had besieged their farmhouse, unharmed by gunshots.
+Police found no trace, and the Air Force never formally took up the case.
+The ufologist Isabel Davis, who investigated in 1956, found that neither hoax, publicity nor group hallucination made sense of it.
+The skeptical investigator Joe Nickell proposed in 2006 a small meteor and great horned owls.{{ <cite id="6" text="[6]" title="Janssen, History.com, 2020" /> }}
+
+### Minas Gerais, Brazil, 1957
+
+Antonio Villas-Boas, a farmer of 23, said that one night in October 1957 a craft landed in the field he was ploughing and small beings dragged him aboard.{{ <cite id="7" text="[7]" title="Wolchover 2012" /> }}
+The account was printed in English in the mid-1960s, and later stories of abduction drew their imagery from it and from the Hills' report (below).{{ <cite id="8" text="[8]" title="Robertson 2014, pp. 70–71" /> }}
+The skeptics Luis Gonzalez and Kentaro Mori hold that it was invented or imagined.
+He was answering a magazine series on attacks by saucer crews, they note, and his sketch of the craft resembles Sputnik 1, then in the news.{{ <cite id="7" text="[7]" title="Wolchover 2012" /> }}
+French places the case in the fourth kind.{{ <cite id="3" text="[3]" title="French 2015" /> }}
+
+### Boianai, Papua, 1959
+
+The Anglican missionary William Gill and people of his mission, in what is now Papua New Guinea, reported a bright round object on June 26 and 27, 1959.
+They said that four human figures stood on its upper deck and returned their waves.
+There were 38 witnesses, 25 of whom signed a report.
+Hynek gave it the highest rating for probability among encounters of the third kind.
+The Australian Air Force reached no definite conclusion.
+The astronomer Donald Menzel proposed the planet Venus, although Gill had noted Venus separately.
+The writer Martin Kottmeyer proposed in 1995 a brightly lit fishing boat on a calm sea.{{ <cite id="9" text="[9]" title="Kottmeyer 1995" /> }}
+Thomas Bullard replied that the object had been seen well up in the sky, and the aviation journalist Philip Klass held to his own view, a practical joke that went astray.{{ <cite id="10" text="[10]" title="Magonia 55" /> }}
+
+### New Hampshire, 1961
+
+Betty and Barney Hill said that a craft had followed their car on a night in September 1961, and that they could not account for two hours of the drive.{{ <cite id="8" text="[8]" title="Robertson 2014, p. 70" /> }}{{ <cite id="11" text="[11]" title="Lacina, History.com" /> }}
+Under hypnosis with the psychiatrist Benjamin Simon they later described being taken aboard and examined.
+Simon believed “implicitly in the honesty of these people”, but concluded that Betty had dreamed the abduction and Barney had absorbed her story.
+The Air Force named natural causes, perhaps the planet Jupiter, and the couple stood by their account.{{ <cite id="11" text="[11]" title="Lacina, History.com" /> }}
+It was the first abduction report to become known worldwide.{{ <cite id="3" text="[3]" title="French 2015" /> }}
+
+### Socorro, New Mexico, 1964
+
+On April 24, 1964, the police officer Lonnie Zamora reported an egg-shaped object on the ground south of the town, with two figures in white beside it.
+It rose with a roar and a flame.
+Colleagues found burned brush and four depressions in the ground.
+Hynek came to the site for the Air Force and thought the account solid.
+The head of the Air Force project on UFOs, Hector Quintanilla, wrote of Zamora: “He is puzzled by what he saw and frankly, so are we.”{{ <cite id="12" text="[12]" title="Harden 2008" /> }}
+In 1968 Stirling Colgate, president of the local technical university, wrote to the chemist Linus Pauling: “I have good indication of student who engineered hoax.”
+The skeptic Brian Dunning finds this the only complete explanation, but no student has been named, and the Air Force left the case as “unknown”.{{ <cite id="13" text="[13]" title="Dunning, Skeptoid 582" /> }}
+
+### Valensole, France, 1965
+
+Maurice Masse, a lavender grower, told gendarmes that early on July 1, 1965, he had heard a whistle and found an object in his field, shaped like a rugby ball and the size of a small car.
+He described one figure outside it and one inside, and in August added that he had been unable to move.
+The gendarmes recorded a shallow hollow, a narrow hole 40 cm deep and four grooves.
+The French space agency published the file in 2015 and classed the case as unexplained “by default”.{{ <cite id="14" text="[14]" title="New Space Economy, December 19, 2026" /> }}
+Skeptics have suggested a helicopter, or a joke inspired by a comic book, though the skeptic Gilles Fernandez, who published that idea, came to think it unlikely.{{ <cite id="15" text="[15]" title="Fernandez 2017" /> }}
+
+### Westall, Melbourne, Australia, 1966
+
+On April 6, 1966, pupils and a teacher at a high school in the suburb of Westall reported a silvery disc that hovered, went down behind trees and rose again.
+A newspaper suggested a weather balloon the next day.
+Dunning accepts it for the first part of the sighting and suggests an air force target drogue for the second, though he knows of no evidence for such an exercise there.
+The press of 1966, he notes, spoke of one teacher and “several” students.{{ <cite id="16" text="[16]" title="Dunning, Skeptoid 208" /> }}
+Richard Saunders of Australian Skeptics calls the balloon “a very likely candidate”, but “not enough for us to make a proper conclusion”.
+The researcher Shane Ryan, who has been in contact with more than 200 people as witnesses, argues that the wind that day blew the wrong way for the balloon.{{ <cite id="17" text="[17]" title="ABC, Australian Story, 2026" /> }}
+
+### Falcon Lake, Manitoba, Canada, 1967
+
+Stefan Michalak, an industrial mechanic who prospected at weekends, said that on May 20, 1967, he approached a landed craft and that its exhaust burned him.
+He was treated in hospital for burns to the chest and stomach.{{ <cite id="19" text="[19]" title="Bernhardt, CBC News" /> }}
+The Condon Report (1968), made for the Air Force at the University of Colorado, found many inconsistencies and judged that the case proved nothing about unusual craft.{{ <cite id="18" text="[18]" title="Condon Report, Case 22" /> }}
+The Canadian researcher Chris Rutkowski says that the official conclusion was “unexplained”.
+Michalak himself thought that the craft was a secret military machine.{{ <cite id="19" text="[19]" title="Bernhardt, CBC News" /> }}
+
+### Pascagoula, Mississippi, 1973
+
+Charles Hickson and Calvin Parker, who were fishing from a pier, said that on October 11, 1973, three robot-like beings had taken them aboard a craft and examined them.
+Hynek believed that they had had “a very real, frightening experience”, and the ufologist James Harder concluded that its cause was extraterrestrial.
+Klass called the case a hoax.
+Nickell proposed in 2012 that Hickson had had a waking dream on the edge of sleep, in which people may see strange beings and feel paralyzed.{{ <cite id="20" text="[20]" title="Nickell 2012" /> }}
+
+### Puy de Lassolas, France, 1973
+
+Claude Vorilhon, a French journalist later known as {% <wiki slug="rael"> %}Raël{% </wiki> %}, reports {% <wiki slug="puy-de-lassolas-encounter"> %}six meetings{% </wiki> %} on the mornings of December 13 to 18, 1973, in the crater of the Puy de Lassolas, a volcano near Clermont-Ferrand.
+By his account a visitor from another planet, one of a people called the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}, dictated to him a commentary on the Bible ({% <libref book="the-book-which-tells-the-truth" chapter={1} verse={2}> %}1:2–64{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[21]" title="The Book Which Tells the Truth" /> }}
+He is the only witness.
+The book he published in 1974, *The Book Which Tells the Truth*, became the founding text of {% <wiki slug="raelism"> %}Raëlism{% </wiki> %}.
+The Canadian sociologist Susan Palmer lists four possible explanations: a real craft and pilot, an episode with hallucinations, “a calculated hoax”, and a mystical experience told in the language of space travel.
+She concludes: “We will probably never know what ‘really happened.’”{{ <cite id="aliens-adored" text="[22]" title="Palmer, Aliens Adored, pp. 15, 49" /> }}
+Many critics, according to the scholar Stefano Bigliardi, have noted a “striking resemblance” to the earlier books of the French author {% <wiki slug="jean-sendy"> %}Jean Sendy{% </wiki> %}.{{ <cite id="a-gentlemans-joyous-esotericism" text="[52]" title="Bigliardi, A Gentleman's Joyous Esotericism, section 14" /> }}
+
+### Arizona, 1975
+
+Travis Walton, a logger, disappeared on November 5, 1975, and telephoned five days later.
+He said that he had been taken aboard a craft, and his fellow workers said that they had seen it happen.
+Klass argued in 1988 that the crew had made up the story because they were about to miss the deadline of a contract, and reported a failed lie-detector test.
+Walton answers that he and the crew passed others.
+Michael Shermer, the publisher of *Skeptic* magazine, does not believe the story, but calls lie-detector tests unreliable.{{ <cite id="23" text="[23]" title="Shermer 2012" /> }}
+
+### Rendlesham Forest, England, 1980
+
+On December 26, 1980, about 3 a.m., American airmen at a base in Suffolk saw lights that seemed to come down in the forest.
+After daybreak marks were found in a clearing.
+Two nights later the deputy base commander, Lieutenant Colonel Charles Halt, saw further lights and measured radiation.
+The British astronomy writer Ian Ridpath explains the lights by a bright meteor, the Orford Ness lighthouse and stars, the marks by rabbits, and the radiation as background.
+Halt has said since that the lighthouse stood as much as 40 degrees to the right of the light he saw, which Ridpath disputes.
+The Ministry of Defence never thought the case worth a serious investigation.{{ <cite id="24" text="[24]" title="Ridpath" /> }}
+French discusses it under the second kind.{{ <cite id="3" text="[3]" title="French 2015" /> }}
+
+### Trans-en-Provence, France, 1981
+
+Renato Niccolaï, a former mason, reported that on January 8, 1981, a lead-colored object landed some 50 m away on his land and flew off.
+It looked like two plates set face to face and was about 2.5 m wide.
+Investigators of the French space agency had the ground tested by four laboratories, which reported heating and compression, and a plant toxicologist found damage in the plants.
+Jean-Jacques Velasco, who led the inquiry, remained convinced that no human device could have left such a trace.{{ <cite id="25" text="[25]" title="Cot, L'Express, 2007" /> }}
+Éric Maillot, a French skeptic, calls it an encounter of the second kind and disputes the tests.
+The first police message, he notes, compared the marks to those of skidding tires; he thinks of a joke or a helicopter.{{ <cite id="26" text="[26]" title="Maillot" /> }}
+
+### Voronezh, Russia, 1989
+
+The Soviet news agency Tass reported that a red ball about 10 m wide had landed in a park at Voronezh on September 27, 1989, with beings in silvery overalls.
+It said that scientists had confirmed the landing, but the geophysicist it quoted, Genrikh Silanov, replied: “Don't believe all you hear from Tass.”
+A local commission tested the site and found no “anomaly either in the earth or surrounding vegetation”.
+A Soviet television crew found no witnesses to the beings except three schoolchildren, and suggested that their imagination had been at work.
+The American philosopher Paul Kurtz, a leader of the skeptical movement, collected these statements.{{ <cite id="27" text="[27]" title="Kurtz 1990, pp. 255–262" /> }}
+
+### Belgium, 1989–90
+
+On November 29, 1989, two gendarmes near Eupen reported a large, low triangle with three bright lights.
+About two thousand reports followed by April 1990.
+Patrick Ferryn, president of the Belgian UFO society SOBEPS, expected “the most banal explanation” for most of them, but spoke of “a residue, which we simply can't explain”.{{ <cite id="29" text="[29]" title="Lange, The Week, 2020" /> }}
+Its physicist, Auguste Meessen, thought an extraterrestrial origin “the only reasonable hypothesis”.
+Two F-16 fighters were sent up on the night of March 30–31, 1990, and the air force judged the evidence insufficient.{{ <cite id="28" text="[28]" title="Dunning, Skeptoid 538" /> }}
+Its chief of operations, Wilfried De Brouwer, nevertheless rejected mass hysteria as the cause of the wave.{{ <cite id="29" text="[29]" title="Lange, The Week, 2020" /> }}
+The researcher Renaud Leclet proposed a helicopter for the first sighting, and the wave's best-known photograph was admitted in 2011 to be a hoax.{{ <cite id="28" text="[28]" title="Dunning, Skeptoid 538" /> }}
+The Belgian psychologist Jean-Michel Abrassart sees a wave of expectation fed by the media.{{ <cite id="30" text="[30]" title="Abrassart 2014" /> }}
+
+### Ruwa, Zimbabwe, 1994
+
+On September 16, 1994, about sixty of the 250 pupils of the Ariel School said that during a break they had seen one or more shining objects and small figures beyond the playing field.
+The local ufologist Cynthia Hind recorded their accounts within days, and the Harvard psychiatrist John Mack interviewed them two months later.
+Some of the children told Mack of a warning about the care of the earth, which is missing from Hind's interviews.
+Dunning holds that Mack's questions suggested it, and points to a rocket's glowing re-entry two nights before, which had filled the news.{{ <cite id="32" text="[32]" title="Dunning, Skeptoid 760" /> }}
+Hind found the details common to children of different cultures compelling, and former pupils filmed as adults still said that something had happened.{{ <cite id="33" text="[33]" title="Christie, Mail & Guardian, 2014" /> }}
+Oliver Smith, who proposed a dust devil in 2023, notes that the case is classed as an encounter of the third kind.{{ <cite id="31" text="[31]" title="Smith 2023, p. 7" /> }}
+
+## Ancient and medieval texts read as encounters
+
+Authors who hold that the earth was visited in antiquity have read many old texts as reports of craft and crews (see {% <wiki slug="ancient-astronaut-hypothesis"> %}ancient astronaut hypothesis{% </wiki> %}).
+Jacques Vallée and Chris Aubeck collected early reports of this kind in *Wonders in the Sky* (2010).{{ <cite id="wonders-in-the-sky" text="[34]" title="Vallée and Aubeck 2010" /> }}{{ <cite id="5" text="[5]" title="Wojcik 2021, p. 19" /> }}
+The first four come from the {% <wiki slug="hebrew-bible"> %}Hebrew Bible{% </wiki> %}, whose books mostly took their final shape after the 6th century BCE.
+The fifth is in the Gospel of Matthew, of the late 1st century CE.
+The readings ascribed to *The Book Which Tells the Truth* belong to the part that Raël presents as dictated by the visitor of 1973, whom that book leaves unnamed.{{ <cite id="the-book-which-tells-the-truth" text="[21]" title="The Book Which Tells the Truth" /> }}
+
+- **Jacob's stairway** ({% <libref book="genesis-woh" chapter={28} verse={12}> %}Genesis 28:12{% </libref> %}).
+  Jacob dreams of a stairway from earth to the heavens, “and behold, the messengers of Elohim ascending and descending on it”.
+  The Old Testament scholar John Skinner (1910) read it as the founding legend of the sanctuary at Bethel and compared the temple towers of Babylonia, by which one climbed toward the gods.{{ <cite id="skinner-genesis-icc" text="[35]" title="Skinner, Genesis, pp. 375–378" /> }}
+  *The Book Which Tells the Truth* calls it “another description of our presence” ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={2}> %}3:2{% </libref> %}).
+- **The pillar of cloud and fire** ({% <libref book="exodus-woh" chapter={13} verse={21}> %}Exodus 13:21{% </libref> %}).
+  YHWH goes before the Israelites “by day in a pillar of cloud” and “by night in a pillar of fire”.
+  Scholars most often connect the image with the cloud and fire of God's descent on Sinai; others think of braziers carried at the head of caravans and armies.{{ <cite id="36" text="[36]" title="Encyclopaedia Judaica, Pillar of Cloud" /> }}
+  Wojcik cites three books together, by Barry Downing (1968), R. L. Dione (1973) and G. Cope Schellhorn (1990), for readings in which UFOs lead the march.{{ <cite id="5" text="[5]" title="Wojcik 2021, p. 30" /> }}
+  The first Raëlian book speaks of smoke that “made a curtain that slowed the pursuers” ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={14}> %}3:14{% </libref> %}).
+- **The ascent of {% <wiki slug="elijah"> %}Elijah{% </wiki> %}** ({% <libref book="2-kings-woh" chapter={2} verse={11}> %}2 Kings 2:11{% </libref> %}).
+  A chariot and horses of fire part Elijah from Elisha, “and Eliyahu went up in the whirlwind to the heavens”.
+  The story is usually read as a miraculous removal to heaven, and it gave rise to the expectation of his return.{{ <cite id="37" text="[37]" title="Encyclopaedia Judaica, Elijah" /> }}
+  Several authors take the chariot for a spacecraft.{{ <cite id="5" text="[5]" title="Wojcik 2021, p. 30" /> }}
+  So does the first Raëlian book: “It is the takeoff of a flying craft” ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={133}> %}3:133{% </libref> %}).
+- **The vision of {% <wiki slug="ezekiel"> %}Ezekiel{% </wiki> %}** ({% <libref book="ezekiel-woh" chapter={1} verse={4}> %}Ezekiel 1:4–28{% </libref> %}).
+  In a vision dated to 593 BCE the prophet sees a cloud with flashing fire, four living creatures, wheels “as if a wheel were within a wheel”, and a figure on a throne.{{ <cite id="38" text="[38]" title="Greenberg, Encyclopaedia Judaica" /> }}
+  Most scholars see a mobile throne: the God of Jerusalem appears in Babylonia, in images drawn from storm, temple and Mesopotamian art.{{ <cite id="39" text="[39]" title="Hiebel 2013, pp. 112–113" /> }}
+  {% <wiki slug="erich-von-daniken"> %}Erich von Däniken{% </wiki> %} (1968) read an eyewitness report of a spacecraft.{{ <cite id="5" text="[5]" title="Wojcik 2021, p. 30" /> }}
+  Josef Blumrich, an Austrian-born engineer at NASA, set out to refute him, changed his mind and published a reconstruction of the craft (German 1973, English 1974).{{ <cite id="the-spaceships-of-ezekiel" text="[40]" title="Blumrich 1974, pp. vii, 3" /> }}
+  The first Raëlian book finds here “the most interesting description of one of our flying craft” ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={158}> %}3:158–166{% </libref> %}).
+- **The star of Bethlehem** ({% <libref book="matthew" chapter={2} verse={9}> %}Matthew 2:9{% </libref> %}).
+  The star goes before the magi and stands over the place where the child is.
+  Early Christians knew that no ordinary star does this and thought of an angel or of something made for the occasion.{{ <cite id="41" text="[41]" title="Landau, The Magi" /> }}
+  Wojcik cites the same three books for the reading of the star as a spaceship.{{ <cite id="5" text="[5]" title="Wojcik 2021, p. 30" /> }}
+  In the first Raëlian book it is one of the creators' flying craft, serving as a guide ({% <libref book="the-book-which-tells-the-truth" chapter={4} verse={8}> %}4:8–10{% </libref> %}).
+- **The flying chariot of the *Ramayana*** (book 6, canto 123).
+  In this Sanskrit epic, of about 300 BCE by one common estimate, Rama flies home in Pushpaka, a chariot “wrought by hands divine”.{{ <cite id="44" text="[44]" title="Griffith, book 6, canto 123" /> }}{{ <cite id="45" text="[45]" title="World Encyclopedia, Ramayana" /> }}
+  Such *vimanas* are the airborne palaces in which Hindu deities travel.
+  Leslie identified them with flying saucers in 1953, and many authors have followed him.{{ <cite id="5" text="[5]" title="Wojcik 2021, p. 28" /> }}
+- **Omens of 218 BCE.**
+  Livy, a Roman historian of the late 1st century BCE, reports that “a phantom navy was seen shining in the sky” and that “beings in human shape and clothed in white were seen at a distance”.
+  Rome answered such signs from the gods with rites.
+  Livy himself remarks that people excited by superstitious fears “easily believe these things”.{{ <cite id="42" text="[42]" title="Livy 21.62" /> }}
+  Brinsley Le Poer Trench listed the omens of that year among early UFO reports in *The Flying Saucer Story* (1966).{{ <cite id="43" text="[43]" title="Rosenberg 1968" /> }}
+- **The ships of Magonia.**
+  Agobard, archbishop of Lyon in the early 9th century, writes of people who believe in a land “called Magonia, from which ships come in the clouds”.
+  He had seen four captives shown to a crowd “as if they had fallen from these very ships”.
+  He argues against the belief at length.{{ <cite id="46" text="[46]" title="Agobard, On Hail and Thunder 2" /> }}
+  Vallée took the name for the title of *Passport to Magonia* (1969), which compares modern reports with older stories of supernatural beings.{{ <cite id="50" text="[50]" title="Vallée 1969" /> }}{{ <cite id="8" text="[8]" title="Robertson 2014, p. 76" /> }}
+
+Some early reports in circulation are modern inventions, or are suspected to be.
+Samuel Rosenberg, who examined them for the Condon Report, traced a sighting at Byland Abbey in 1290 to a hoax by two schoolboys.
+He also learned that an inspector at the Vatican's Egyptian museum suspected the “Tulli papyrus”, a supposed report from the reign of Thutmose III, to be a fake.
+He advised treating all such accounts as doubtful “until verified”.{{ <cite id="43" text="[43]" title="Rosenberg 1968" /> }}
+
+## Study of the reports
+
+### Misidentification and hoax
+
+French explains that people see and remember by filling gaps, above all when something unexpected appears at night.
+Even convinced believers in visitors accept, he writes, that more than 95 percent of sightings have ordinary causes such as stars, planets, balloons and aircraft.
+Deliberate hoaxes occur, but he regards most people who report contact as “sane, sincere people”, and he warns against any single explanation for all cases.{{ <cite id="3" text="[3]" title="French 2015" /> }}
+
+### Memory and sleep
+
+Many accounts of abduction were recovered under hypnosis, which French holds likely to produce false memories.
+In a word-list experiment published in 2002 by the psychologist Susan Clancy and colleagues, people who remembered an abduction were the most prone to such errors; a study by French's own group in 2008 found no difference.{{ <cite id="3" text="[3]" title="French 2015" /> }}
+Clancy and the Harvard psychologist Richard McNally trace many reports to sleep paralysis, in which a person wakes while the body still cannot move and may see or hear things that are not there.{{ <cite id="48" text="[48]" title="Harvard Gazette 2005" /> }}
+The folklorist David Hufford had studied the same experience in 1982 in the “Old Hag” of Newfoundland.
+The British psychologist Susan Blackmore writes: “Perhaps alien abduction is our modern sleep paralysis myth.”
+A study of 1993 led by Nicholas Spanos compared 49 people who had reported UFOs with control groups.
+They showed no more signs of mental disorder than the others, though they believed more strongly in visitors.{{ <cite id="47" text="[47]" title="Blackmore 1998" /> }}
+
+### Belief and culture
+
+Clancy holds that reports of abduction rose by 2,500 percent in the two years after a television film about the Hills in 1975.{{ <cite id="8" text="[8]" title="Robertson 2014, p. 71" /> }}
+Wojcik traces the Venusians of the 1950s to Theosophy, a 19th-century movement that placed some of its masters on Venus.{{ <cite id="5" text="[5]" title="Wojcik 2021, pp. 20–21" /> }}
+
+### Researchers who take the reports seriously
+
+Hynek began as a debunker and ended, in French's words, as “a strong defender” of two hypotheses, visitors from space and visitors from other dimensions, “as possible explanations”.{{ <cite id="3" text="[3]" title="French 2015" /> }}
+Mack, a winner of the Pulitzer Prize, worked with more than 200 people who reported abductions and described them in *Abduction* (1994).
+He would not say that visitors were taking people, but spoke of “a compelling powerful phenomenon here that I can't account for in any other way”.{{ <cite id="49" text="[49]" title="Hind, BBC News, 2005" /> }}
+Vallée, a computer scientist trained in astronomy, holds that the phenomenon is physically real and much older than the space age, and has moved away from the idea of craft from other planets.
+He has suggested a “control system” that acts on human belief.{{ <cite id="8" text="[8]" title="Robertson 2014, pp. 76–77" /> }}
+
+## In Wheel of Heaven
+
+*The Book Which Tells the Truth* describes the {% <wiki slug="prophet"> %}prophets{% </wiki> %} as people whom the Elohim, the human-like makers of life on Earth, met in person.
+It says so of {% <wiki slug="moses"> %}Moses{% </wiki> %} at the burning bush ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={9}> %}3:9{% </libref> %}), of Elijah ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={129}> %}3:129{% </libref> %}) and of Ezekiel ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={158}> %}3:158{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[21]" title="The Book Which Tells the Truth" /> }}
+{% <claim type="framework" id="woh-claim-0063"> %}Wheel of Heaven reads the first chapter of Ezekiel as a close eyewitness description of a craft of the Elohim and its crew.{% </claim> %}
+
+Two encounters that Raël reports continue the series: the six mornings of December 1973, and a meeting at the Roc Plat in the Périgord on October 7, 1975.
+At the second the visitor gives his name as {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %} ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={9}> %}*Extraterrestrials* 2:9–11{% </libref> %}, {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={50}> %}2:50{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[51]" title="Extraterrestrials Took Me to Their Planet" /> }}
+
+In the closing chapter of the first book Raël addresses witnesses who “do not dare to speak for fear that people will mock you” ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={78}> %}7:78{% </libref> %}).
+The timeline infers from the same book, which announces more appearances but no proof for skeptics ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={26}> %}6:26–28{% </libref> %}), that some modern reports should go on resisting explanation.{{ <cite id="the-book-which-tells-the-truth" text="[21]" title="The Book Which Tells the Truth" /> }}
