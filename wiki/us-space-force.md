@@ -1,311 +1,186 @@
 +++
 title = "U.S. Space Force"
 slug = "us-space-force"
-description = "The United States Space Force (USSF) is the sixth and youngest branch of the U.S. Armed Forces, established on December 20, 2019 under the National Defense Authorization Act for Fiscal Year 2020. It operates under the Department of the Air Force — as the Marine Corps operates under the Department of the Navy — and is responsible for military operations in the space domain: satellite operations, missile warning, space situational awareness, GPS, and offensive and defensive space operations. It grew out of Air Force Space Command (1982–2019) rather than from wholly new capability, and its founding parallels a wave of national space commands established between 2015 and 2021. In the Wheel of Heaven framework the Space Force is a modest, largely descriptive entry: a documented mainstream military development whose 2019 founding happens to fall inside the 2017–2024 UAP disclosure wave. The corpus notes that coincidence for context, distinguishes it from speculative 'secret space program' claims, and does not treat the branch as core canon."
+description = "The U.S. Space Force is the American armed service for space, founded on December 20, 2019: its origins, organization, size, legal limits, critics and UAP role."
 template = "wiki-page.html"
 toc = true
 
 [extra]
 same_as = ["https://www.wikidata.org/wiki/Q55088961", "https://en.wikipedia.org/wiki/United_States_Space_Force", "https://viaf.org/viaf/40155563945613000194"]
-editorial_pass = "2026-07"
-claim_type = "direct"
-core_claim_ids = ["woh-claim-0057"]
-core_versions = { woh-claim-0057 = "0.1.0" }
 category = "Ufology"
 entry_type = "concept"
-alternative_names = ["U.S. Space Force", "USSF", "Space Force", "United States Space Force"]
-timeline = ["age-of-aquarius"]
+summary = "The United States Space Force is the American armed service for space, founded on December 20, 2019, within the Department of the Air Force. Its roughly 11,000 members, called Guardians, run military satellites, launch sites and missile warning, and in 2026 it acknowledged weapons in orbit. Like every part of the Pentagon it must pass its data on unidentified anomalous phenomena to the office that studies them."
+alternative_names = ["United States Space Force", "USSF", "Space Force"]
+timeline = ["aquarius"]
+claim_type = "direct"
+editorial_pass = "2026-12"
 see_also = [
-    { title = "Military cover-up of exobiology", path = "wiki/military-cover-up-of-exobiology", description = "The UAP cover-up-and-disclosure question the Space Force's founding sits temporally beside." },
-    { title = "Ufology", path = "wiki/ufology", description = "The field whose alternative literature connects the branch to the broader UAP framework." },
-    { title = "Astrobiology", path = "wiki/astrobiology", description = "The science of extraterrestrial life the space-domain mission intersects contextually." },
-    { title = "Drake Equation", path = "wiki/drake-equation", description = "The estimate of extraterrestrial civilizations the surrounding disclosure debate presupposes." },
-    { title = "Ancient Astronaut Hypothesis", path = "wiki/ancient-astronaut-hypothesis", description = "The past-contact position the corpus reads alongside the contemporary UAP disclosure debate." },
-    { title = "Wheel of Heaven", path = "wiki/wheel-of-heaven", description = "The framework placing this mainstream military development in the Aquarian-age context." },
+    { title = "PURSUE", path = "/wiki/pursue/", description = "The release of United States government files on unidentified phenomena in 2026." },
+    { title = "Military Cover-Up of Exobiology", path = "/wiki/military-cover-up-of-exobiology/", description = "The allegation that governments hide evidence of extraterrestrial life." },
+    { title = "Ufology", path = "/wiki/ufology/", description = "The study of UFO reports, its history and its standing in science." },
+    { title = "Embassy", path = "/wiki/embassy/", description = "The building the Raëlian Messages ask for as the place of an official meeting." },
+    { title = "Age of Aquarius", path = "/timeline/age-of-aquarius/", description = "The timeline chapter on the present age." },
+]
+references = [
+    { title = "Space Force Established as Trump Signs NDAA, Air & Space Forces Magazine", author = "Rachel S. Cohen", date = "December 20, 2019", url = "https://www.airandspaceforces.com/space-force-established-as-trump-signs-ndaa/", note = "Read directly. The magazine of a private association that supports both services." },
+    { title = "10 U.S. Code § 9081, The United States Space Force", author = "Legal Information Institute, Cornell Law School", url = "https://www.law.cornell.edu/uscode/text/10/9081", note = "Read directly." },
+    { title = "CSO Schiess Celebrates Space Force's 7th Birthday with Big Plans for '27, Air & Space Forces Magazine", author = "Greg Hadley", date = "December 18, 2026", url = "https://www.airandspaceforces.com/cso-schiess-space-force-7th-birthday-plans-2027/", note = "Read directly." },
+    { title = "Meink Reveals Space Force Has 'On-Orbit Space Control Weapons', Air & Space Forces Magazine", author = "Courtney Albon", date = "September 14, 2026", url = "https://www.airandspaceforces.com/meink-space-force-on-orbit-space-control-weapons/", note = "Read directly." },
+    { title = "What Have We Learned About UAPs in 2026?, New Space Economy", date = "December 25, 2026", url = "https://newspaceeconomy.ca/2026/12/25/what-have-we-learned-about-uaps-in-2026/", note = "Read directly. Summarizes the report of the All-domain Anomaly Resolution Office for fiscal year 2025, which was not opened." },
+    { title = "Space Force Members Finally Get a Name: Guardians, Defense News", date = "December 18, 2020", url = "https://www.defensenews.com/space/2020/12/18/space-force-members-finally-get-a-name-guardians/", note = "Read directly." },
+    { title = "Space Force Finalizes Organizational Changes, Air & Space Forces Magazine", author = "Rachel S. Cohen", date = "June 30, 2020", url = "https://www.airandspaceforces.com/space-force-finalizes-organizational-changes/", note = "Read directly." },
+    { title = "USSPACECOM Officially Re-established with a Focus on Defending Satellites and Deterring Conflict, SpaceNews", author = "Sandra Erwin", date = "August 29, 2019", url = "https://spacenews.com/usspacecom-officially-re-established-with-a-focus-on-defending-satellites-and-deterring-conflict/", note = "Read directly." },
+    { title = "The Space Commission Reports, Air Force Magazine", author = "John A. Tirpak", date = "March 2001", url = "https://www.airandspaceforces.com/article/0301space/", note = "Read directly. Quotes the commission's report of January 2001, which was not opened." },
+    { title = "Lawmakers Scrap 'Space Corps' Proposal, CNN", author = "Zachary Cohen", date = "November 8, 2017", url = "https://edition.cnn.com/2017/11/08/politics/congress-space-corps-ndaa/index.html", note = "Read directly." },
+    { title = "Trump Orders Creation of Independent Space Force, but Congress Will Still Have Its Say, Defense News", date = "June 18, 2018", url = "https://www.defensenews.com/space/2018/06/18/trump-orders-creation-of-independent-space-force/", note = "Read directly. Quotes the letter of Secretary of Defense James Mattis of 2017." },
+    { title = "Schiess Takes Charge of U.S. Space Force, SpacePolicyOnline.com", author = "Marcia Smith", date = "September 3, 2026", url = "https://spacepolicyonline.com/news/schiess-takes-charge-of-u-s-space-force/", note = "Read directly." },
+    { title = "Space Force Rebrands Operations Command as Combat Forces Command, Air & Space Forces Magazine", author = "Courtney Albon", date = "November 6, 2025", url = "https://www.airandspaceforces.com/space-force-operations-command-combat-forces-command", note = "Read directly." },
+    { title = "Space Force Establishes Space Systems Command, C4ISRNET", date = "August 13, 2021", url = "https://www.c4isrnet.com/battlefield-tech/space/2021/08/13/space-force-establishes-space-systems-command/", note = "Read directly." },
+    { title = "US Space Force to Add 10,000 Guardians in Next 5 Years, Defense News", author = "Cristina Stassis", date = "September 15, 2026", url = "https://www.defensenews.com/space/2026/09/15/us-space-force-to-add-10000-guardians-in-next-5-years/", note = "Read directly." },
+    { title = "Space Force Reveals Insignia for Enlisted Ranks, Air & Space Forces Magazine", author = "Greg Hadley", date = "September 20, 2021", url = "https://www.airandspaceforces.com/space-force-reveals-insignia-for-enlisted-ranks/", note = "Read directly." },
+    { title = "Space Force, Aiming to Double in Size, Blows Past Recruiting Goal, Air & Space Forces Magazine", author = "Courtney Albon and Chris Gordon", date = "February 12, 2026", url = "https://www.airandspaceforces.com/space-force-aiming-to-double-in-size-blows-past-recruiting-goal/", note = "Read directly." },
+    { title = "Space Force Poised for 80 Percent Funding Boost in 2027 Budget, Air & Space Forces Magazine", author = "Courtney Albon", date = "April 6, 2026", url = "https://www.airandspaceforces.com/space-force-80-percent-funding-boost-2027-budget", note = "Read directly." },
+    { title = "How the Space Force Foiled an Iranian Missile Attack with a Critical Early Warning, C4ISRNET", date = "January 7, 2021", url = "https://www.c4isrnet.com/battlefield-tech/space/2021/01/07/exclusive-how-the-space-force-foiled-an-iranian-missile-attack-with-a-critical-early-warning/", note = "Read directly in part." },
+    { title = "Colorado Sues to Stop SPACECOM Move, Air & Space Forces Magazine", author = "Courtney Albon", date = "October 30, 2025", url = "https://www.airandspaceforces.com/colorado-sues-to-stop-spacecom-move", note = "Read directly." },
+    { title = "US Space Command Provides Update on Phased Headquarters Relocation to Alabama, Air Force Times", date = "March 27, 2026", url = "https://www.airforcetimes.com/news/your-military/2026/03/27/us-space-command-provides-update-on-phased-headquarters-relocation-to-alabama/", note = "Read directly." },
+    { title = "Treaty on Principles Governing the Activities of States in the Exploration and Use of Outer Space, including the Moon and Other Celestial Bodies", author = "United Nations Office for Outer Space Affairs", date = "1967", locator = "Article IV", url = "https://www.unoosa.org/oosa/en/ourwork/spacelaw/treaties/outerspacetreaty.html", note = "Read directly." },
+    { title = "Beyond Nuclear: Does Russia's Reported Anti-Starlink Weapon Breach the Outer Space Treaty?, Articles of War, Lieber Institute West Point", author = "Louisa Handel-Mazzetti", date = "August 14, 2026", url = "https://lieber.westpoint.edu/beyond-nuclear-does-russias-reported-anti-starlink-weapon-breach-outer-space-treaty/", note = "Read directly." },
+    { title = "For 40 Years, the US Has Abided by an International Treaty Against Weapons in Space. Until Now, WBUR Cognoscenti", author = "Joelle Renstrom", date = "October 22, 2026", url = "https://www.wbur.org/cognoscenti/2026/10/22/u-n-outer-space-treaty-u-s-weapons-in-space-troy-meink-joelle-renstrom", note = "Read directly. An opinion piece; quotes Laura Grego and the Russian and Chinese statements." },
+    { title = "Russian Military Merges Air Force and Space Command, The Moscow Times", date = "August 3, 2015", url = "https://www.themoscowtimes.com/2015/08/03/russian-military-merges-air-force-and-space-command-a48710", note = "Read directly." },
+    { title = "China Dissolves Strategic Support Force, Focused on Cyber and Space, Defense News", date = "April 23, 2024", url = "https://www.defensenews.com/global/asia-pacific/2024/04/23/china-dissolves-strategic-support-force-focused-on-cyber-and-space/", note = "Read directly." },
+    { title = "UK Space Command Officially Launched", author = "Ministry of Defence, United Kingdom", date = "July 30, 2021", url = "https://www.gov.uk/government/news/uk-space-command-officially-launched", note = "Read directly." },
+    { title = "How Much Will the Space Force Cost?, CSIS Briefs", author = "Todd Harrison", date = "November 2018", url = "https://csis-website-prod.s3.amazonaws.com/s3fs-public/publication/181119_Harrison_SpaceForce_layout_FINAL.pdf", note = "Read directly in part." },
+    { title = "Why a Space Force Can Wait, Center for Strategic and International Studies", author = "Kaitlyn Johnson", date = "October 3, 2018", url = "https://aerospace.csis.org/why-a-space-force-can-wait/", note = "Read directly." },
+    { title = "Trump's Space Force Is a Strategic Mistake, Bulletin of the Atomic Scientists", author = "Gregory Niguidula", date = "January 21, 2019", url = "https://thebulletin.org/2019/01/trumps-space-force-is-a-strategic-mistake/", note = "Read directly." },
+    { title = "Analysis: Chinese Satellite Weapon Test Marks 'Sputnik Moment' in New Space Race, Reuters, in Defense News", date = "December 22, 2026", url = "https://www.defensenews.com/space/2026/12/22/analysis-chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race/", note = "Read directly." },
+    { title = "Pentagon Investigating Mysterious UAP Event Reported by the Navy near Virginia's Coast, DefenseScoop", date = "July 21, 2026", url = "https://defensescoop.com/2026/07/21/pentagon-investigating-ufo-uap-event-near-virginia-coast/", note = "Read directly. Summarizes the same report of the All-domain Anomaly Resolution Office." },
+    { title = "50 U.S. Code § 3373, Establishment of All-domain Anomaly Resolution Office", author = "Legal Information Institute, Cornell Law School", url = "https://www.law.cornell.edu/uscode/text/50/3373", note = "Read directly in part." },
+    { title = "US Space Force Is Reportedly Reluctant to Accept the Pentagon's UFO Portfolio, The Week", author = "Peter Weber", date = "August 10, 2021", url = "https://theweek.com/space-force/1003541/us-space-force-is-reportedly-reluctant-to-accept-the-pentagons-ufo-portfolio", note = "Read directly. Summarizes a report in Politico, which was not opened." },
+    { title = "Pentagon UAP Report Says No Evidence U.S. Has Collected Exotic Technology, Kept Programs Hidden from Congress, The Debrief", author = "Micah Hanks", date = "March 10, 2024", url = "https://thedebrief.org/uap/pentagon-uap-report-says-no-evidence-u-s-has-collected-exotic-technology-kept-programs-hidden-from-congress", note = "Read directly. Quotes the report of the All-domain Anomaly Resolution Office, which was not opened." },
+    { id = "the-book-which-tells-the-truth", locator = "6:17", note = "First published in French in 1974; dictated passage, quoted from the English text in the library and compared with the French." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "2:25–27", note = "First published in French in 1975; dictated passages, quoted from the English text in the library and compared with the French." },
+    { title = "House Lawmakers Release CR Ahead of Shutdown Deadline, with No Money for Golden Dome, Air & Space Forces Magazine", author = "Stephen Losey", date = "December 8, 2026", url = "https://www.airandspaceforces.com/house-lawmakers-cr-shutdown-deadline-no-money-golden-dome/", note = "Read directly. Describes the bill before it was passed." },
+    { title = "Federal Funding Update: Dec 2026", author = "Association of State and Territorial Health Officials", date = "December 14, 2026", url = "https://www.astho.org/advocacy/federal-government-affairs/leg-alerts/2026/federal-funding-update-dec-2026/", note = "Read directly. Reports the signing of the stopgap law on December 12, 2026." },
+    { title = "Marshall Urges Court to Dismiss Colorado's Space Command Challenge, Alabama Political Reporter", author = "Mary Claire Wooten", date = "June 26, 2026", url = "https://www.alreporter.com/2026/06/26/marshall-urges-court-to-dismiss-colorados-space-command-challenge/", note = "Read directly." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Sixth and youngest branch of the U.S. Armed Forces; established December 20, 2019; operates under the Department of the Air Force; mission focused on military operations in the space domain"],
-    ["establishment_date", "December 20, 2019, through the National Defense Authorization Act for Fiscal Year 2020, signed by President Donald Trump"],
-    ["predecessor", "Air Force Space Command (1982–2019; subsumed into the USSF)"],
-    ["parent_department", "Department of the Air Force (parallel to the U.S. Marine Corps under the Department of the Navy)"],
-    ["principal_commands", "Space Operations Command (SpOC); Space Systems Command (SSC); Space Training and Readiness Command (STARCOM)"],
-    ["service_member_designation", "Guardians (adopted December 18, 2020)"],
-    ["principal_missions", "Satellite operations; missile warning and missile-defense support; space situational awareness; GPS operations; offensive and defensive space operations; space domain awareness"],
-    ["fy2024_budget", "Approximately $30 billion (up from $15.4 billion at its 2020 establishment)"],
-    ["international_parallels", "Russia's VKS Space Forces (2015); China's PLA Aerospace Force (2024, reorganized from the PLA Strategic Support Force of 2015); France's Commandement de l'espace (2019); the UK's Space Command (2021)"],
-    ["bipartisan_continuity", "Established under the first Trump administration (2017–2021); maintained and expanded under the Biden administration (2021–2025); continued under the second Trump administration (2025–present)"],
-    ["uap_disclosure_intersection", "Founded during the 2017–2024 UAP disclosure wave; its space-domain-awareness mission overlaps with UAP-detection capability, though the corpus reads the founding as ordinary military reorganization rather than disclosure preparation"],
-    ["corpus_position", "Documented mainstream military development, engaged descriptively; alternative-ufological 'secret space program' claims connecting the branch to UAP retrieval are labelled speculative and lack documentary support; the Raëlian canon does not treat the Space Force as principal content"],
-    ["distinguished_from", "NASA (the civilian space agency); the U.S. military branches that operated in space before 2019; the broader UAP cover-up-and-disclosure question (treated in the military cover-up of exobiology entry)"],
-    ["status_in_framework", "A documented contemporary development with a light framework angle; peripheral to the canon, whose own answer to the disclosure question is the Embassy rather than any military branch"],
+    ["type", "Armed service of the United States"],
+    ["founded", "December 20, 2019"],
+    ["parent_department", "Department of the Air Force"],
+    ["head", "Gen. Douglas Schiess, Chief of Space Operations (since September 3, 2026)"],
+    ["members", "Guardians; about 11,000 in uniform (December 2026)"],
+    ["budget", "$71 billion requested for fiscal year 2027; about $40 billion in 2026 with supplementary funds"],
+    ["field_commands", "Combat Forces Command; Space Systems Command; Space Training and Readiness Command"],
+    ["forerunner", "Air Force Space Command (1982–2019)"],
 ]
 +++
+The **United States Space Force** (USSF) is the armed service of the United States for operations in space.
+It was founded on December 20, 2019, as the sixth American armed service and the first new one since the Air Force in 1947.{{ <cite id="1" text="[1]" title="Air & Space Forces Magazine, December 20, 2019" /> }}{{ <cite id="12" text="[12]" title="SpacePolicyOnline, September 3, 2026" /> }}
+It belongs to the Department of the Air Force, as the Marine Corps belongs to the Department of the Navy, and by law it is to secure American “freedom of operation” in space and protect American interests there.{{ <cite id="2" text="[2]" title="10 U.S. Code § 9081" /> }}{{ <cite id="10" text="[10]" title="CNN, November 8, 2017" /> }}
 
-**The U.S. Space Force** (USSF) is the sixth and youngest branch of the United
-States Armed Forces, established on December 20, 2019, when President Donald
-Trump signed the National Defense Authorization Act for Fiscal Year 2020. It sits
-under the Department of the Air Force in the same way the Marine Corps sits under
-the Department of the Navy, and it is charged with military operations in the
-space domain — satellite operations, missile warning, space situational
-awareness, GPS, and the defence of U.S. assets in orbit.
-
-In the Wheel of Heaven framework the Space Force is a deliberately modest entry.
-It is a documented piece of mainstream military policy, not a pillar of the
-canon, and the Raëlian source texts — written in the 1970s — say nothing about
-it. What earns it a place here is timing: the branch was stood up in the middle
-of the 2017–2024 wave of U.S. government
-[UAP disclosure](../military-cover-up-of-exobiology/), and the corpus notes that
-coincidence for context while taking care not to inflate it.
-
-## Establishment and mission
-
-The Space Force did not create a new military capability so much as elevate an
-existing one. The United States had operated in space for decades — through the
-Air Force Ballistic Missile Division in the 1950s, through Air Force Systems
-Command, and above all through **Air Force Space Command**, established in 1982
-at Peterson Air Force Base, Colorado. For some thirty-seven years Air Force Space
-Command ran the country's military satellite constellations, missile-warning
-systems, and space surveillance. In 2019 that command was folded into the new
-service, so the Space Force is best understood as its promotion to an independent
-branch rather than as a capability built from nothing.
-
-The legislative path was short. Trump floated the idea publicly in a March 2018
-speech, directed the Defense Department to begin planning that June, and signed
-Space Policy Directive 4 in February 2019. The branch was formally created that
-December inside the annual defence-authorization bill, which passed both chambers
-with bipartisan majorities. General John "Jay" Raymond was sworn in as the first
-Chief of Space Operations in January 2020; the first recruits enlisted directly
-into the service that September; and in December 2020 the branch adopted
-**"Guardian"** as the name for its members, alongside the Army's Soldiers, the
-Navy's Sailors, the Air Force's Airmen, and the Marines. A distinct service
-dress uniform, unveiled in 2021, and a slowly forming service culture followed —
-early markers of an identity still only a few years old.
-
-The work is organized under three commands: **Space Operations Command (SpOC)**,
-which runs day-to-day operations; **Space Systems Command (SSC)**, which handles
-acquisition and development; and **Space Training and Readiness Command
-(STARCOM)**, which trains Guardians and writes doctrine. The principal missions
-are:
-
-- **Satellite operations** — running constellations such as GPS (roughly 31
-  operational satellites), the Space-Based Infrared System for missile warning,
-  and military communications satellites.
-- **Missile warning** — detecting ballistic-missile launches and feeding the
-  wider missile-defence system; this is the branch's clearest contribution to
-  U.S. strategic deterrence.
-- **Space situational awareness** — tracking the tens of thousands of catalogued
-  objects in Earth orbit and warning operators of possible collisions.
-- **GPS** — maintaining the constellation that supplies positioning and timing to
-  military and civilian users worldwide.
-- **Offensive and defensive space operations** — protecting U.S. satellites
-  against anti-satellite weapons and, in a largely classified mission set,
-  contesting an adversary's use of space.
-
-The Space Force is by a wide margin the smallest U.S. service — on the order of
-8,400 uniformed Guardians in 2024, supported by a comparable number of
-civilians — because its missions are technical and operational rather than
-centred on projecting large forces. Its budget nonetheless grew quickly, from
-about $15.4 billion at its 2020 establishment to roughly $30 billion by fiscal
-year 2024. That growth spanned the Trump, Biden, and second Trump
-administrations, and the continuity across those transitions is the clearest sign
-that the branch reflects settled national-security policy rather than the
-initiative of any single president.
-
-## An international pattern
-
-The United States was not acting alone. A cluster of national space commands
-appeared within a few years of one another: Russia consolidated its space troops
-into the **VKS** Aerospace Forces in 2015; China created the **PLA Strategic
-Support Force** the same year, reorganizing it into the **PLA Aerospace Force**
-in April 2024; France established its **Commandement de l'espace** in 2019; and
-the United Kingdom stood up **Space Command** in 2021, with Germany, Italy,
-Japan, Australia, and India developing comparable organizations. The near-
-simultaneous timing is itself telling — anti-satellite weapons tests such as
-China's 2007 Fengyun-1C strike, which scattered roughly 3,000 trackable pieces of
-debris, and Russia's 2021 test made plain that orbit had become a contested
-domain, and every major power responded by giving space its own military
-command.
-
-This pattern matters for reading the Space Force. It places the branch inside a
-broad international trend driven by growing dependence on satellites and by
-great-power competition in orbit, rather than treating it as a uniquely
-American — or uniquely mysterious — development.
-
-## The Wheel of Heaven reading
-
-The framework's engagement with the Space Force is light, and honest about being
-light.
-
-**It is mainstream military reality first.** The 2019 establishment, the command
-structure, the congressional appropriations, and the parallel foreign services
-are all ordinary, well-documented facts of defence policy, and the corpus reads
-them as such. The mainstream account of why the branch exists — satellite
-dependence, orbital competition, the elevation of space to a war-fighting
-domain — is well supported, and the wave of foreign space commands created on the
-same schedule is strong evidence that the founding reflects a general trajectory
-rather than any hidden cause.
-
-**The timing sits inside the disclosure wave.** What connects the branch to the
-corpus at all is chronology. The Space Force was established on December 20,
-2019 — roughly two years after the December 2017 *New York Times* article that
-disclosed the Pentagon's AATIP program, and about four months before the April
-2020 official release of Navy UAP videos. That places its founding in the middle
-of the 2017–2024 transformation traced in the
-[military cover-up of exobiology](../military-cover-up-of-exobiology/) entry. The
-framework treats this as a genuine coincidence of dates worth noting, not as a
-causal link: nothing in the documentary record shows the branch was created
-because of the UAP question.
-
-**There is a real mission overlap.** The Space Force's space-domain-awareness
-mission — watching everything that moves in near-Earth space — does technically
-intersect with the detection of unidentified anomalous phenomena, and Guardians
-and the affiliated All-Domain Anomaly Resolution Office have engaged the UAP
-question in official settings. The overlap is mundane rather than revelatory: an
-organization built to track objects in orbit will inevitably record objects it
-cannot immediately identify.
+It is the smallest of the American armed services, with about 11,000 members in uniform, called Guardians, in December 2026.{{ <cite id="18" text="[18]" title="Air & Space Forces Magazine, April 6, 2026" /> }}{{ <cite id="3" text="[3]" title="Air & Space Forces Magazine, December 18, 2026" /> }}
+They operate and protect satellites, among them those of the Global Positioning System (GPS), and warn of missile launches.{{ <cite id="1" text="[1]" title="Air & Space Forces Magazine, December 20, 2019" /> }}{{ <cite id="19" text="[19]" title="C4ISRNET, January 7, 2021" /> }}
+In September 2026 the Secretary of the Air Force said for the first time that the service has weapons in orbit.{{ <cite id="4" text="[4]" title="Air & Space Forces Magazine, September 14, 2026" /> }}
 
-**Speculative readings are labelled as such.** A separate
-[ufological](../ufology/) literature goes much further, casting the Space Force
-as cover for a "secret space program," as preparation for an official disclosure
-event, or as proof of recovered non-human technology — claims associated with
-figures such as the hacker Gary McKinnon. These readings are speculative. They
-rest on inference and assertion rather than on documented programs, and the 2024
-AARO Historical Record Report found no evidence for the reverse-engineering
-programs they presuppose. The corpus records that this literature exists and
-engages it descriptively, but does not adopt it, and keeps it firmly distinct
-from the sourced facts above.
+Its documented part in the question of unidentified flying objects (UFOs) is small.
+Like the rest of the Department of Defense, it must share its data with the Pentagon office that studies the reports.{{ <cite id="33" text="[33]" title="50 U.S. Code § 3373" /> }}
 
-**The canon's own answer lies elsewhere.** For the Wheel of Heaven framework the
-resolution of the disclosure question is not a military branch at all but the
-[Embassy](../embassy/) — the ground that *Message from the Designers* asks
-humanity to prepare for open, diplomatic contact with the
-[Elohim](../elohim/). Against that, a satellite-operations service is peripheral.
-The Space Force belongs to the ordinary machinery of a spacefaring
-[Age of Aquarius](../../timeline/age-of-aquarius/); it is context for the disclosure story,
-not a chapter of it.
+## Origins
 
-## Mainstream and critical perspectives
+The Air Force had gathered its space units in Air Force Space Command in 1982.{{ <cite id="7" text="[7]" title="Air & Space Forces Magazine, June 30, 2020" /> }}
+A joint command for operations by all services, United States Space Command, existed from 1985 to 2002, when its work passed to Strategic Command.{{ <cite id="8" text="[8]" title="SpaceNews, August 29, 2019" /> }}
 
-Nothing about the Space Force is contested as a matter of record. It is an openly
-legislated, openly funded reorganization of capabilities the U.S. military
-already held, and it operates within the **Outer Space Treaty** of 1967, which
-bars weapons of mass destruction from orbit and reserves celestial bodies for
-peaceful use. The Space Force's missions — satellite operations, warning,
-surveillance, navigation, and conventional counter-space work — fall within those
-limits.
+In January 2001 a commission set up by Congress and led until shortly before by Donald Rumsfeld, by then the incoming Secretary of Defense, warned of a “space Pearl Harbor”, a crippling surprise attack on American satellites.
+It judged a separate department for space premature, but thought a Space Corps within the Air Force possible after some years.{{ <cite id="9" text="[9]" title="Air Force Magazine, March 2001" /> }}
+In 2017 the House of Representatives voted for such a corps.
+Representative Mike Rogers, who proposed it, argued that the Air Force put fighter jets before space.
+Secretary of Defense James Mattis opposed an added service, and the final law left the corps out.{{ <cite id="10" text="[10]" title="CNN, November 8, 2017" /> }}{{ <cite id="11" text="[11]" title="Defense News, June 18, 2018" /> }}
 
-Skeptics of the ufological readings make the straightforward point that a
-documented military bureaucracy needs no exotic explanation, and that the burden
-of proof for any "secret space program" claim has not been met. {% <claim type="inferred" id="woh-claim-0057"> %}The framework
-agrees on the essentials: it distinguishes what is established — a mundane
-military branch, founded for stated and sufficient reasons — from what is
-speculative — any covert UAP mission — and it declines to let the second borrow
-credibility from the first.{% </claim> %} That discipline, reporting the documented and
-flagging the speculative as speculative, is the whole of the corpus's interest in
-the Space Force.
+President Donald Trump took up the idea in 2018 and on June 18 told the Pentagon to begin the work.{{ <cite id="11" text="[11]" title="Defense News, June 18, 2018" /> }}
+Space Command was set up again on August 29, 2019.{{ <cite id="8" text="[8]" title="SpaceNews, August 29, 2019" /> }}
+On December 20 Trump signed the defense act that turned Air Force Space Command into the Space Force.
+About 16,000 military and civilian staff were assigned to it at the start.{{ <cite id="1" text="[1]" title="Air & Space Forces Magazine, December 20, 2019" /> }}
 
-## See also
+## Organization
 
-- [Wheel of Heaven](../wheel-of-heaven/)
-- [Ufology](../ufology/)
-- [Military cover-up of exobiology](../military-cover-up-of-exobiology/)
-- [Astrobiology](../astrobiology/)
-- [Drake Equation](../drake-equation/)
-- [Crop Circles](../crop-circles/)
-- [Ancient Astronaut Hypothesis](../ancient-astronaut-hypothesis/)
-- [Age of Aquarius](../../timeline/age-of-aquarius/)
-- [Raël](../rael/)
-- [Raëlism](../raelism/)
-- [Message from the Designers](../message-from-the-designers/)
-- [Embassy](../embassy/)
-- [Plurality of Gods](../plurality-of-gods/)
+The Space Force organizes, trains and equips its people.
+Command of operations belongs to the joint commands, among them Space Command, which is a separate organization.{{ <cite id="12" text="[12]" title="SpacePolicyOnline, September 3, 2026" /> }}
+The service is also separate from the civilian space agency, NASA.{{ <cite id="1" text="[1]" title="Air & Space Forces Magazine, December 20, 2019" /> }}
+Its units form three levels: squadrons, deltas and field commands.{{ <cite id="7" text="[7]" title="Air & Space Forces Magazine, June 30, 2020" /> }}
+There are three field commands.
 
-## References
+- Combat Forces Command, in Colorado Springs, prepares the forces that operate the satellites. It was called Space Operations Command until November 3, 2025.{{ <cite id="13" text="[13]" title="Air & Space Forces Magazine, November 6, 2025" /> }}{{ <cite id="14" text="[14]" title="C4ISRNET, August 13, 2021" /> }}
+- Space Systems Command, in Los Angeles, develops and buys satellites and is in charge of military launches.{{ <cite id="14" text="[14]" title="C4ISRNET, August 13, 2021" /> }}
+- Space Training and Readiness Command teaches and trains.{{ <cite id="15" text="[15]" title="Defense News, September 15, 2026" /> }}
 
-### Principal Raëlian source
+The head of the service is the Chief of Space Operations.
+John Raymond (2019–2022) was followed by Chance Saltzman (2022–2026) and, on September 3, 2026, by Douglas Schiess.{{ <cite id="12" text="[12]" title="SpacePolicyOnline, September 3, 2026" /> }}{{ <cite id="1" text="[1]" title="Air & Space Forces Magazine, December 20, 2019" /> }}
 
-Vorilhon, Claude (Raël). *Message from the Designers*. Tagman Press, 2005.
+The name *Guardians*, announced on December 18, 2020, goes back to the motto of Air Force Space Command, “Guardians of the High Frontier”.{{ <cite id="6" text="[6]" title="Defense News, December 18, 2020" /> }}
+Enlisted ranks begin with four grades of specialist and rise through the grades of sergeant to chief master sergeant.
+The hexagon on their badges stands for the sixth service.{{ <cite id="16" text="[16]" title="Air & Space Forces Magazine, September 20, 2021" /> }}
 
-### USSF establishment and operational documentation
+## Size and budget
 
-U.S. Space Force. Official website. <https://www.spaceforce.mil>.
+The first separate budget, for fiscal year 2021, was $15.4 billion, and that for 2026 came to nearly $40 billion with extra funds from a separate act.{{ <cite id="17" text="[17]" title="Air & Space Forces Magazine, February 12, 2026" /> }}
+For 2027 the White House asked in April 2026 for $71 billion, of which $12 billion depended on a separate bill.
+Part of the increase is meant for Golden Dome, a planned defense against missiles that is to include interceptors in orbit.{{ <cite id="18" text="[18]" title="Air & Space Forces Magazine, April 6, 2026" /> }}{{ <cite id="4" text="[4]" title="Air & Space Forces Magazine, September 14, 2026" /> }}
+The service plans to add 2,800 Guardians in fiscal year 2027 and to have more than 25,000 by the 2030s.{{ <cite id="3" text="[3]" title="Air & Space Forces Magazine, December 18, 2026" /> }}
+Congress had not yet voted the money for 2027 in December 2026; a stopgap law keeps most federal spending at the level of 2026 until March 19, 2027.{{ <cite id="38" text="[38]" title="Air & Space Forces Magazine, December 8, 2026" /> }}{{ <cite id="39" text="[39]" title="ASTHO, December 14, 2026" /> }}
 
-National Defense Authorization Act for Fiscal Year 2020. Public Law 116-92. December 20, 2019.
+## Operations and disputes
 
-Space Policy Directive 4. February 19, 2019.
+On the night of January 7, 2020, a Space Force squadron in Colorado detected the launch of Iranian missiles at bases in Iraq and gave the warning that let troops take cover.{{ <cite id="19" text="[19]" title="C4ISRNET, January 7, 2021" /> }}
+In 2026 the service supported American combat operations in Venezuela and Iran.{{ <cite id="3" text="[3]" title="Air & Space Forces Magazine, December 18, 2026" /> }}
 
-Office of the Chief of Space Operations. *Spacepower: Doctrine for Space Forces*. Space Capstone Publication, June 2020.
+The seat of Space Command has been disputed between two states.
+Trump chose Huntsville, Alabama, in January 2021, President Joe Biden kept the command in Colorado Springs in 2023, and Trump again chose Huntsville on September 2, 2025.
+Colorado sued in October 2025, calling the move “retaliation” for its stance on mail-in voting, which Trump had named as “a big factor”.{{ <cite id="20" text="[20]" title="Air & Space Forces Magazine, October 30, 2025" /> }}
+In June 2026 the court was still being asked to dismiss the case.{{ <cite id="40" text="[40]" title="Alabama Political Reporter, June 26, 2026" /> }}
+By March 2026 a first office of about 20 people was at work in Huntsville, and the new building is expected around 2031.{{ <cite id="21" text="[21]" title="Air Force Times, March 27, 2026" /> }}
 
-U.S. Government Accountability Office. *Space Force: Information on Personnel Strength*. Various reports.
+On September 14, 2026, Air Force Secretary Troy Meink said that the Space Force has “on-orbit space control weapons”, and declined to say what they are.{{ <cite id="4" text="[4]" title="Air & Space Forces Magazine, September 14, 2026" /> }}
+In late October, according to the Pentagon, China fired a missile from a satellite in a test.
+China has not acknowledged it and says that it opposes weapons in space.{{ <cite id="31" text="[31]" title="Reuters, December 22, 2026" /> }}
 
-Congressional Research Service. *The U.S. Space Force and the Department of the Air Force*. Various reports.
+## Law and other countries
 
-### Historical context
+The Outer Space Treaty of 1967 forbids nuclear weapons and other weapons of mass destruction in orbit.
+On the Moon and other celestial bodies it also forbids military bases, maneuvers and the testing of any weapon, though it allows military personnel for peaceful purposes.{{ <cite id="22" text="[22]" title="Outer Space Treaty, Article IV" /> }}
+Conventional weapons in orbit are “generally not prohibited”, as the legal scholar Louisa Handel-Mazzetti of the Royal Netherlands Defense Academy wrote in August 2026, though she adds that their legality “remains widely debated”.{{ <cite id="23" text="[23]" title="Handel-Mazzetti 2026" /> }}
+The science writer Joelle Renstrom takes the treaty more broadly, as a ban on all activity in space that is not peaceful, and called the American weapons a violation of it.{{ <cite id="24" text="[24]" title="Renstrom 2026" /> }}
 
-Spires, David N. *Beyond Horizons: A Half Century of Air Force Space Leadership*. Air Force Space Command and Air University Press, 1998.
+Russia merged its space forces with its air force in 2015.{{ <cite id="25" text="[25]" title="The Moscow Times, August 3, 2015" /> }}
+The United Kingdom formed a Space Command in 2021, and China formed an Aerospace Force in April 2024.{{ <cite id="27" text="[27]" title="Ministry of Defence, July 30, 2021" /> }}{{ <cite id="26" text="[26]" title="Defense News, April 23, 2024" /> }}
 
-Walker, Stephen, et al. *Air Force Space Command: A Historical Overview*. Air Force Space Command, Office of History, various dates.
+## Support and criticism
 
-Lambright, W. Henry. *Powering Apollo: James E. Webb of NASA*. Johns Hopkins University Press, 1995.
+Supporters held that space came second to aircraft within the Air Force and that rivals such as China and Russia were catching up.{{ <cite id="10" text="[10]" title="CNN, November 8, 2017" /> }}{{ <cite id="1" text="[1]" title="Air & Space Forces Magazine, December 20, 2019" /> }}
+Todd Harrison of the Center for Strategic and International Studies in Washington estimated in 2018 that more than 96 percent of the cost would be moved from existing budgets.{{ <cite id="28" text="[28]" title="Harrison 2018, p. 2" /> }}
+His colleague Kaitlyn Johnson had argued in October of that year that founding a separate department by 2020 was rushed and that a joint command would solve many of the problems.{{ <cite id="29" text="[29]" title="Johnson 2018" /> }}
+Critics of its purpose fear an arms race.
+Gregory Niguidula, then a graduate student of security studies, in the *Bulletin of the Atomic Scientists* in 2019, argued that treating space as a “warfighting domain” endangers the peace in orbit.{{ <cite id="30" text="[30]" title="Niguidula 2019" /> }}
+Laura Grego of the Union of Concerned Scientists said of the announcement of 2026 that it “may have told the runners to pick up the pace”.{{ <cite id="24" text="[24]" title="Renstrom 2026" /> }}
+Schiess has described the purpose of the service as “not confrontation, but deterrence”.{{ <cite id="12" text="[12]" title="SpacePolicyOnline, September 3, 2026" /> }}
 
-McDougall, Walter A. *...the Heavens and the Earth: A Political History of the Space Age*. Basic Books, 1985.
+## Unidentified phenomena
 
-### Outer Space Treaty and international space law
+In August 2021 the Pentagon was looking for a permanent home for its inquiry into unidentified phenomena, and the Space Force was among the candidates.
+According to *Politico*, its leaders were reluctant, since they wanted the young service to be taken seriously, while a former intelligence official called the task “their job”.{{ <cite id="34" text="[34]" title="The Week, August 10, 2021" /> }}
+It went in 2022 to a separate office, the All-domain Anomaly Resolution Office (AARO).{{ <cite id="32" text="[32]" title="DefenseScoop, July 21, 2026" /> }}
+The law requires every part of the Department of Defense, the Space Force included, to give AARO its data on such phenomena at once.{{ <cite id="33" text="[33]" title="50 U.S. Code § 3373" /> }}
 
-United Nations. *Treaty on Principles Governing the Activities of States in the Exploration and Use of Outer Space, including the Moon and Other Celestial Bodies*. January 27, 1967.
+AARO's report for the year to May 30, 2025, placed 44 of 319 new reports in space.{{ <cite id="32" text="[32]" title="DefenseScoop, July 21, 2026" /> }}
+Civilian pilots had sent 42 of them and ground instruments of Space Command two, and AARO explained all 44 as sunlight flashing from satellites.{{ <cite id="5" text="[5]" title="New Space Economy, December 25, 2026" /> }}
+AARO's historical report of March 2024 found no evidence that the United States has hidden programs with recovered craft.
+The dispute over that finding is described under {% <wiki slug="military-cover-up-of-exobiology"> %}military cover-up of exobiology{% </wiki> %}.{{ <cite id="35" text="[35]" title="The Debrief, March 10, 2024" /> }}
 
-Lyall, Francis, and Paul B. Larsen. *Space Law: A Treatise*. 2nd edition, Routledge, 2017.
+## In Wheel of Heaven
 
-### International space-military context
-
-Klein, John J. *Space Warfare: Strategy, Principles and Policy*. Routledge, 2006.
-
-Bowen, Bleddyn E. *War in Space: Strategy, Spacepower, Geopolitics*. Edinburgh University Press, 2020.
-
-Pollpeter, Kevin, Eric Anderson, Jordan Wilson, and Fan Yang. *China Dream, Space Dream: China's Progress in Space Technologies and Implications for the United States*. Institute for National Strategic Studies, 2015.
-
-Harrison, Todd, Kaitlyn Johnson, Joe Moye, and Makena Young. *Space Threat Assessment 2024*. Center for Strategic and International Studies, 2024.
-
-### UAP disclosure intersection
-
-Cooper, Helene, Ralph Blumenthal, and Leslie Kean. "Glowing Auras and 'Black Money': The Pentagon's Mysterious U.F.O. Program." *The New York Times*, December 16, 2017.
-
-Office of the Director of National Intelligence. *Preliminary Assessment: Unidentified Aerial Phenomena*. June 25, 2021.
-
-Elizondo, Luis. *Imminent: Inside the Pentagon's Hunt for UFOs*. William Morrow, 2024.
-
-### Alternative-ufological engagement
-
-Dolan, Richard M. *UFOs and the National Security State: Chronology of a Cover-Up, 1941-1973*. Hampton Roads, 2000.
-
-Dolan, Richard M. *UFOs and the National Security State: The Cover-Up Exposed, 1973-1991*. Keyhole Publishing, 2009.
-
-### Cold War space-race context
-
-Burrows, William E. *This New Ocean: The Story of the First Space Age*. Random House, 1998.
-
-Siddiqi, Asif A. *Sputnik and the Soviet Space Challenge*. University Press of Florida, 2003.
-
-### Cosmism tradition
-
-Hagemeister, Michael. "Russian Cosmism in the 1920s and Today." In *The Occult in Russian and Soviet Culture*, edited by Bernice Glatzer Rosenthal. Cornell University Press, 1997.
-
-Young, George M. *The Russian Cosmists: The Esoteric Futurism of Nikolai Fedorov and His Followers*. Oxford University Press, 2012.
-
-### Web resources
-
-"United States Space Force." *Wikipedia*. <https://en.wikipedia.org/wiki/United_States_Space_Force>.
-
-"Air Force Space Command." *Wikipedia*. <https://en.wikipedia.org/wiki/Air_Force_Space_Command>.
-
-"Russian Space Forces." *Wikipedia*. <https://en.wikipedia.org/wiki/Russian_Space_Forces>.
-
-"People's Liberation Army Aerospace Force." *Wikipedia*. <https://en.wikipedia.org/wiki/People%27s_Liberation_Army_Aerospace_Force>.
-
-"Commandement de l'espace." *Wikipedia*. <https://fr.wikipedia.org/wiki/Commandement_de_l%27espace>.
-
-"Space Command (United Kingdom)." *Wikipedia*. <https://en.wikipedia.org/wiki/Space_Command_(United_Kingdom)>.
-
-"Outer Space Treaty." *Wikipedia*. <https://en.wikipedia.org/wiki/Outer_Space_Treaty>.
+The Raëlian Messages speak both of armies and of peoples who travel in space.
+The {% <wiki slug="elohim"> %}Elohim{% </wiki> %} ask that career soldiers in all countries, at the same time, be placed “in the service of public order” ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={17}> %}6:17{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[36]" title="The Book Which Tells the Truth 6:17" /> }}
+The message of 1975 wishes them to become “guardians of peace” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={26}> %}*Extraterrestrials* 2:26{% </libref> %}), and warns that a “deterrent force” piles up “the weapons of one's own destruction” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={27}> %}2:27{% </libref> %}).
+It also gives a rule for travelers between the stars: those able to leave their planetary system “are always pacific”, because the others destroy themselves first ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={25}> %}2:25{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[37]" title="Extraterrestrials Took Me to Their Planet 2:25–27" /> }}
+On this reading, weapons in orbit belong to a test that humanity has still to pass, and a force of Guardians would answer the Messages best as keepers of the peace of the whole world.
