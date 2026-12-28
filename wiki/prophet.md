@@ -1,432 +1,368 @@
 +++
 title = "Prophet"
 slug = "prophet"
-description = "A prophet (Greek: προφήτης, prophētēs; Hebrew: נָבִיא, navi) is a human figure who, in the religious traditions of the world, serves as a mediator between the divine and the human. On the reading developed in the Raëlian source material and adopted by the Wheel of Heaven corpus, prophets are operational interlocutors between the Elohim alliance and specific human populations — the canon seats some forty representatives of the religions created after the Elohim's contacts at Yahweh's table, with the role concluding in its traditional religious form with Muhammad in the seventh century CE and resuming in transformed scientific form with Raël in the late twentieth century."
+description = "A prophet is a person believed to speak for a god: the words navi, prophētēs and nabī, prophecy from Mari to the Bible and Islam, and later interpretation."
 template = "wiki-page.html"
 toc = true
 
 [extra]
 same_as = ["https://www.wikidata.org/wiki/Q42857", "https://en.wikipedia.org/wiki/Prophet"]
 category = "Cosmic Roles"
-editorial_pass = "2026-05"
+editorial_pass = "2026-12"
 entry_type = "concept"
-claim_type = "framework"
+claim_type = "direct"
 core_claim_ids = ["woh-claim-0038"]
 core_versions = { woh-claim-0038 = "0.1.1" }
-alternative_names = ["נָבִיא", "navi", "προφήτης", "prophētēs", "نبي", "nabī", "messenger", "seer"]
+summary = "A prophet is a person who is believed to receive messages from a god and to pass them on. Prophets are recorded at Mari in the 18th century BCE, in Assyria, Greece and ancient Israel, and they stand at the center of Judaism, Christianity and Islam. Later traditions disagree about whether prophecy has ended."
+alternative_names = ["Navi (Hebrew נָבִיא)", "Prophētēs (Greek προφήτης)", "Nabī (Arabic نبي)", "Prophetess"]
 see_also = [
-    { title = "Yahweh", path = "wiki/yahweh", description = "The Elohim figure the prophetic institution serves as interlocutor for." },
-    { title = "Adam and Eve", path = "wiki/adam-and-eve", description = "The lineage that opens the prophetic list in the post-Eden period." },
-    { title = "Noah", path = "wiki/noah", description = "An antediluvian figure the corpus discusses as a prophet candidate; the canon does not name him among the prophets." },
-    { title = "Abraham", path = "wiki/abraham", description = "A patriarchal prophet in the cumulative preparation the institution effects." },
-    { title = "Moses", path = "wiki/moses", description = "A major Hebrew prophet within the mediated-contact mechanism." },
-    { title = "Jesus", path = "wiki/jesus", description = "One of the two Piscean-age prophets in the succession." },
-    { title = "The Forty Chairs", path = "articles/the-forty-chairs", description = "The canon names five of the roughly forty seated prophets; the Explainer builds the instrument for deciding who else was at the table." }
+    { title = "Moses", path = "/wiki/moses/", description = "The prophet by whom the Hebrew Bible measures all others." },
+    { title = "Elijah", path = "/wiki/elijah/", description = "The prophet of the northern kingdom known for his miracles and his ascent." },
+    { title = "Ezekiel", path = "/wiki/ezekiel/", description = "The prophet of the Babylonian exile and his visions." },
+    { title = "Muhammad", path = "/wiki/muhammad/", description = "The prophet of Islam, called the Seal of the Prophets in the Qur'an." },
+    { title = "Forerunners", path = "/wiki/forerunners/", description = "Figures who prepare the way for a greater one." },
+    { title = "List of Prophets and Religions", path = "/wiki/list-of-prophets-and-religions/", description = "An overview of religious founders and the traditions linked with them." },
+    { title = "The Forty Chairs", path = "/articles/the-forty-chairs/", description = "An article on the forty or so guests at the meal in the second Raëlian book." },
 ]
 portrait_id = "prophetic-lineage"
 image = "https://assets.wheelofheaven.world/images/wiki/prophetic-lineage.webp"
 image_avif = "https://assets.wheelofheaven.world/images/wiki/prophetic-lineage.avif"
-image_alt = "AI-generated editorial group portrait of the prophetic lineage, with figures from multiple eras arranged around a luminous axis."
-image_caption = "Interpretive portrait for the Prophet wiki entry and cross-tradition metadata."
+image_alt = "Five men in the dress of different eras stand in conversation: one holds a stone tablet, one wears an orange robe, one is seen from behind in a turban, and one writes in a notebook."
+image_caption = "Interpretive group portrait generated with AI."
+references = [
+    { title = "When Did Prophecy Cease?", author = "John W. Swails III", locator = "pp. 1–4", url = "https://oru.edu/pdfs/academics/cimes/When%20Did%20Prophecy%20Cease.pdf", note = "Read directly. Ephraim Urbach's Hebrew article in Tarbiz 17 (1945–46) is cited through this paper." },
+    { title = "Prophecy and Omen Divination: Two Sides of the Same Coin, in Divination and Interpretation of Signs in the Ancient World (Oriental Institute Seminars 6), ed. Amar Annus", author = "Martti Nissinen", date = "2010", locator = "pp. 341–351", url = "https://isac.uchicago.edu/publications/divination-and-interpretation-signs-ancient-world", note = "Read directly in the open-access volume." },
+    { title = "נָבִיא/נְבִיאָה nābîʾ/nĕbîʾāh – prophet(ess), diviner, Semantics of Ancient Hebrew Database", author = "T. Jonathan Stökl", date = "2010, updated 2024", url = "https://sahd-online.com/words/nabi2/", note = "Read directly. Daniel Fleming, John Huehnergard and Alfred Jepsen are cited through this article." },
+    { title = "Prophecy in Clay: The Construction of Prophetic Identities in the Royal Archives of Mari, Religions 16/11, article 1400", author = "José Andrés Sánchez Abarrio", date = "2025", locator = "sections 1–2", url = "https://www.mdpi.com/2077-1444/16/11/1400", note = "Open access. Read directly." },
+    { title = "Rasūl and Nabī: Re-evaluating the Quranic Terminology from a New Perspective (M.A. thesis, University of Georgia)", author = "Matthew Long", date = "2007", locator = "pp. 3, 17–18, 32–35", url = "https://openscholar.uga.edu/record/18824/files/long_matthew_l_200705_ma.pdf", note = "Read directly." },
+    { title = "Water beneath Straw: Adventures of a Prophetic Phrase in the Mari Archives, in Solving Riddles and Untying Knots, ed. Ziony Zevit, Seymour Gitin and Michael Sokoloff", author = "Jack M. Sasson", date = "1995", locator = "pp. 599–608", url = "https://ir.vanderbilt.edu/handle/1803/3840", note = "Read directly. The letter quoted is ARM 26 199." },
+    { title = "Assyrian Prophecies (State Archives of Assyria 9), online edition", author = "Simo Parpola", date = "1997", locator = "nos. 1–11", url = "http://oracc.museum.upenn.edu/saao/saa09/", note = "The catalog and tablet 1 read directly in the online edition." },
+    { title = "The Deir 'Alla Plaster Inscriptions, translated by B. A. Levine (The Context of Scripture 2.27), Livius.org", date = "2003", locator = "Combination I", url = "https://www.livius.org/sources/content/deir-alla-inscription/", note = "Read directly in the online reproduction." },
+    { title = "Histories", author = "Herodotus", locator = "7.111", url = "https://www.gutenberg.org/ebooks/2456", note = "Read directly in G. C. Macaulay's translation." },
+    { title = "Timaeus", author = "Plato", locator = "71e–72b", url = "https://www.gutenberg.org/ebooks/1572", note = "Read directly in Benjamin Jowett's translation; 72b also in the Greek of John Burnet's edition (Perseus Digital Library)." },
+    { id = "deuteronomy", locator = "Deuteronomy 13:1–5; 18:9–22; 34:10", note = "American Standard Version (1901), which prints the divine name as Jehovah. So are the other books of the Hebrew Bible and the New Testament quoted here, except Isaiah 6 and Numbers 11 (Wheel of Heaven translations), Amos, Micah and Nehemiah (World English Bible)." },
+    { title = "Israelite Prophecy and the Deuteronomistic History, ed. Mignon R. Jacobs and Raymond F. Person Jr. (Society of Biblical Literature)", author = "Mignon R. Jacobs and Raymond F. Person Jr. (introduction), Rannfrid Thelle, Martti Nissinen", date = "2013", locator = "pp. 6–9, 103–105, 124–125", url = "https://www.sbl-site.org/wp-content/uploads/2024/12/IsraeliteProphecy_Jacobs_Person_SBL.pdf", note = "Open access. These pages read directly. Bernhard Duhm is cited through Thelle, pp. 7–8." },
+    { id = "jeremiah", locator = "Jeremiah 1; 23; 27–28; 36", note = "American Standard Version." },
+    { title = "Against Apion", author = "Josephus", locator = "1.8", url = "https://www.gutenberg.org/ebooks/2849", note = "Read directly in William Whiston's translation." },
+    { title = "Babylonian Talmud, Sanhedrin 11a", url = "https://www.come-and-hear.com/sanhedrin/sanhedrin_11.html", note = "Read directly in the Soncino translation." },
+    { title = "Babylonian Talmud, Megillah 14a", url = "https://hadran.org.il/daf/megillah-14/", note = "Read directly in the translation of the William Davidson edition." },
+    { title = "The Guide for the Perplexed", author = "Moses Maimonides", locator = "2.32 and 2.36", url = "https://www.gutenberg.org/ebooks/73584", note = "Read directly in M. Friedländer's translation." },
+    { title = "The Didache", locator = "chapter 11", url = "https://www.newadvent.org/fathers/0714.htm", note = "Read directly in the translation of the Ante-Nicene Fathers." },
+    { title = "Church History", author = "Eusebius of Caesarea", locator = "5.14–17", url = "https://www.newadvent.org/fathers/250105.htm", note = "Read directly in A. C. McGiffert's translation. Preserves the opponents of Montanus, not his own side." },
+    { id = "the-qur-an", locator = "2:285; 10:47; 14:4; 33:40; 40:78", note = "Quoted from Marmaduke Pickthall's translation." },
+    { title = "The Seal of the Prophets and the Finality of Prophecy, Zeitschrift der Deutschen Morgenländischen Gesellschaft 164/1", author = "Uri Rubin", date = "2014", locator = "pp. 65–96", note = "Read directly. Yohanan Friedmann's study of 1986 is quoted through this article." },
+    { title = "The Chronology of Ancient Nations, translated by C. Edward Sachau", author = "al-Bīrūnī", date = "1879", locator = "pp. 189–190", url = "https://archive.org/details/chronologyofanci00biru", note = "Read in the machine text of the scan." },
+    { id = "doctrine-and-covenants", locator = "21:1", note = "Read in the current edition of the church." },
+    { title = "Prophets, Topics and Questions", author = "The Church of Jesus Christ of Latter-day Saints", url = "https://www.churchofjesuschrist.org/study/manual/gospel-topics/prophets?lang=eng", note = "Read directly. The church's own statement." },
+    { title = "Manifestations of God", author = "The Bahá'í Faith, official website", url = "https://www.bahai.org/beliefs/god-his-creation/revelation/manifestations-god", note = "Read directly. The faith's own statement." },
+    { title = "Theologico-Political Treatise, part 1", author = "Baruch Spinoza", date = "1670", locator = "chapters 1–2", url = "https://www.gutenberg.org/ebooks/989", note = "Read directly in R. H. M. Elwes's translation." },
+    { id = "wellhausen-prolegomena", locator = "Introduction; chapter 10, section 1", note = "Read directly in the public-domain English translation." },
+    { title = "The Prophets, Proceedings of the Catholic Theological Society of America 19", author = "Richard Kugelman", date = "1964", locator = "pp. 139–141", url = "https://ejournals.bc.edu/index.php/ctsa/article/view/2568", note = "Read directly. Heschel's book of 1962 is cited through this summary of his lectures on it." },
+    { title = "The Sociology of Religion, translated by Ephraim Fischoff", author = "Max Weber", date = "1922, English 1963", locator = "pp. 46–47, 55", url = "https://archive.org/details/in.ernet.dli.2015.191237", note = "Read in the machine text of the scan of the 1965 printing." },
+    { id = "the-book-which-tells-the-truth", locator = "3:113", note = "The first Message." },
+    { id = "lets-welcome-the-extraterrestrials", locator = "2:104", note = "Yahweh's message in the third book." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "2:62–64; 2:121", note = "The second Message." },
+    { title = "Biblical Literature: Hebrew Scriptures, in Encyclopedia of Religion", author = "Nahum M. Sarna", date = "1987", locator = "The Neviʾim", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/biblical-literature-hebrew-scriptures", note = "Read directly in the online reprint." },
+    { title = "Prophecy: Biblical Prophecy, in Encyclopedia of Religion", author = "Robert R. Wilson", date = "1987", locator = "Prophetic authority; social location; Prophecy in Israelite History", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/prophecy-biblical-prophecy", note = "Read directly in the online reprint. Wilson's own summary of the thesis of his book Prophecy and Society in Ancient Israel (1980), which was not read." },
+    { title = "On the Question of the “Cessation of Prophecy” in Ancient Judaism (Texts and Studies in Ancient Judaism 145)", author = "L. Stephen Cook", date = "2011", locator = "introduction and survey of research; p. 192", url = "https://www.wordtrade.com/religion/judaism/prophecy.html", note = "Read in the long extract at this address; the conclusion on p. 192 through the review of 4 March 2013 on the site of the Enoch Seminar. Urbach, Kaufmann and Sommer are cited here through Cook." },
+    { title = "Summa Theologiae, Second Part of the Second Part", author = "Thomas Aquinas", date = "13th century", locator = "questions 171, articles 1–2, and 174, article 6, reply 3", url = "https://www.newadvent.org/summa/3171.htm", note = "Read directly in the translation of the English Dominican Fathers (1920)." },
+    { title = "Homily 29 on First Corinthians", author = "John Chrysostom", date = "late 4th century", locator = "on 1 Corinthians 12:1–2", url = "https://www.newadvent.org/fathers/220129.htm", note = "Read directly in the translation of the Nicene and Post-Nicene Fathers." },
+    { title = "Counterfeit Miracles", author = "Benjamin B. Warfield", date = "1918", locator = "pp. 5–6", url = "https://archive.org/details/counterfeitmir00warf", note = "Read in the machine text of the scan." },
+    { title = "Pentecostal and Charismatic Christianity, in Encyclopedia of Religion", author = "Robert Mapes Anderson", date = "1987, revised 2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/pentecostal-and-charismatic-christianity", note = "Read directly in the online reprint." },
+    { title = "Why Christians Can Still Prophesy, Christianity Today, September 16, 1988", author = "Wayne A. Grudem", date = "1988", url = "https://www.christianitytoday.com/1988/09/why-christians-can-still-prophesy/", note = "Read directly. An argument for the gift by a theologian who shares the view he reports." },
+    { title = "Zarathushtra, in Encyclopedia of Religion", author = "Albert de Jong", date = "2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/zarathushtra", note = "Read directly in the online reprint." },
+    { title = "Zoroastrianism, in Encyclopedia of Religion", author = "Jamsheed K. Choksy", date = "2005", locator = "section on Zarathushtra", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/zoroastrianism", note = "Read directly in the online reprint." },
+    { title = "Nubūwah, in Encyclopedia of Religion", author = "Marilyn Robinson Waldman and Bruce B. Lawrence", date = "1987, revised 2005", locator = "The Qurʾanic Messenger Figure", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/nubuwah", note = "Read directly in the online reprint." },
+    { title = "Prophets, in Encyclopedia of Islam and the Muslim World", author = "Brannon M. Wheeler", date = "2004", url = "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/prophets", note = "Read directly in the online reprint." },
+    { title = "Aḥmadiyah, in Encyclopedia of Religion", author = "Yohanan Friedmann", date = "2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/ahmadiyah", note = "Read directly in the online reprint." },
+    { title = "The Zakkur Inscription, in The Ancient Near East: Historical Sources in Translation, ed. Mark W. Chavalas", author = "Scott B. Noegel", date = "2006", locator = "pp. 307–311", url = "https://faculty.washington.edu/snoegel/PDFs/articles/Noegel%2047%20-%20ANEHST%202006b.pdf", note = "Read directly." },
+]
+
+[extra.infobox]
+rows = [
+    ["type", "Religious role: a person believed to speak for a god"],
+    ["hebrew", "נָבִיא (*navi*), feminine נְבִיאָה (*nevi'ah*)"],
+    ["greek", "προφήτης (*prophētēs*)"],
+    ["arabic", "نبي (*nabī*); رسول (*rasūl*), messenger"],
+    ["earliest_records", "Letters from Mari, 18th century BCE"],
+    ["related_roles", "Seer, oracle, diviner, priest"],
+    ["last_prophet", "Haggai, Zechariah and Malachi in rabbinic tradition; Muhammad in Islam"],
+]
 +++
 
-**Prophet** (Greek: *προφήτης*, *prophētēs*, "one who speaks for"; Hebrew: <span class="hebrew">נָבִיא</span>, *navi*, "one who is called" or "one who proclaims"; Arabic: <span class="hebrew">نبي</span>, *nabī*; Latin: *propheta*) is a human figure who, in the religious traditions of Judaism, Christianity, Islam, and many other systems, serves as a mediator between the divine and the human, receiving communications from the divine and transmitting them to a human audience. The role is universal across the major religious traditions, though its specific shape — the manner of communication, the social position of the prophet, the content of the messages, the relationship to institutional religion — varies substantially across traditions and across periods within traditions. In the Hebrew Bible alone, the prophetic literature occupies a substantial portion of the canon, with the Major and Minor Prophets together comprising fifteen named figures whose oracles, narratives, and visions structure much of the second division of the Tanakh.
+A **prophet** is a person who is believed to receive messages from a god and to pass them on to other people.
+The word comes from Greek *prophētēs*, a spokesperson for a god, which Jewish translators chose for the Hebrew *navi*.
+Prophets are central to Judaism, Christianity and Islam, and men and women with the same task are recorded much earlier, in letters of the 18th century BCE from Mari on the Euphrates.
 
-{% <claim type="framework" id="woh-claim-0038"> %}On the reading developed in the Raëlian source material and adopted by the Wheel of Heaven corpus, prophets are not mediators of supernatural revelation but operational interlocutors between the Elohim alliance and specific human populations.{% </claim> %} The prophetic institution is the principal mechanism through which the alliance has maintained contact with Earth across the post-Flood period, when direct intervention had been replaced by mediated contact for reasons treated below. The Raëlian source material identifies approximately forty prophets across human history, each appropriate to the specific cultural moment at which they appeared and each contributing to the cumulative preparation of humanity for the recognition that becomes possible only at the close of the Piscean age. The list begins with Adam in the post-Eden period, runs through Noah, Abraham, Moses, the major Hebrew prophets, the founders of the parallel non-Hebrew traditions (Buddha, Zoroaster), the two Piscean-age figures (Jesus and Muhammad), the late-Piscean prophetic founders (Joseph Smith, the Bab, Bahá'u'lláh), and concludes with Raël as the inaugural prophet of the Aquarian age. The framework's reading reframes prophecy as an institution: not as a category of religious experience but as a specific historical mechanism with a beginning, a developmental arc, and an eventual transformation.
+In everyday English a prophet is someone who foretells the future.
+In the ancient sources prediction is only one part of the work.
+Most messages are commands, warnings, promises or judgments for the present moment, and many are addressed to a king.
 
-The reading is contested. Within mainstream biblical and religious-studies scholarship, the dominant readings of prophecy include the traditional theological understanding (the prophet as recipient of divine revelation through supernatural communication), the historical-critical reconstruction (the prophet as a specific kind of social and religious functionary in the ancient Near Eastern context), the comparative-religion analysis (prophecy as one of several roles found across religious traditions, distinguishable from but related to oracle, sage, and mystic), and the phenomenological tradition (the prophet's consciousness as the principal subject, with Heschel's *The Prophets* as the foundational modern work). The corpus's reading depends on the framework's broader account of the Elohim civilization and operates as a tradition-internal reframing of what religious traditions have preserved as prophetic content.
+The later religions disagree about when prophecy ends.
+Rabbinic Judaism teaches that it ceased with the last biblical prophets, and Islam calls Muhammad “the Seal of the Prophets”.
+Latter-day Saints and Bahá'ís believe that new messengers have been sent in modern times.
 
-## Etymology and terminology
+## Name and terms
 
-The English word *prophet* derives, through Latin *propheta*, from the Greek *prophētēs*, formed from the prefix *pro-* (forth, before) and the verb *phēmí* (to speak). The Greek term carries the sense of "one who speaks forth" or "one who speaks on behalf of"; in classical Greek usage, a *prophētēs* could be the human spokesperson of an oracle (most famously the Pythia at Delphi) or, more broadly, anyone who declared what was otherwise hidden. The verb *prophēteúō*, "to prophesy," carries the same range. The Septuagint, the third- and second-century BCE Greek translation of the Hebrew Bible, uses *prophētēs* to render the Hebrew *navi*, and the resulting equivalence has shaped the subsequent Christian and broader Western usage.
+The Greek noun joins *pro*, “before” or “forth”, to a verb of speaking.{{ <cite id="1" text="[1]" title="Swails, When Did Prophecy Cease?" /> }}
+It named someone who speaks for another: the god Apollo was the *prophētēs* of his father Zeus, and the Pythia, the woman who gave the oracles at Delphi, was the *prophētis* of Apollo.{{ <cite id="2" text="[2]" title="Nissinen, Prophecy and Omen Divination" /> }}
+The Greek translation of the Hebrew scriptures, the {% <wiki slug="septuagint"> %}Septuagint{% </wiki> %}, uses *prophētēs* as its regular word for *navi*.{{ <cite id="3" text="[3]" title="Stökl, navi, Semantics of Ancient Hebrew Database" /> }}
 
-The Hebrew *navi* (<span class="hebrew">נָבִיא</span>) is etymologically distinct from the Greek term and carries different connotations. The root *n-b-ʾ* is variously analyzed as "to be called" (passive — the prophet as one summoned), "to bubble up, to pour forth" (active — the prophet as one through whom the message flows), or, on a comparative-Semitic analysis through Akkadian *nabû* ("to call, to name"), as preserving an early sense of the prophet as a specifically named or designated figure. The Hebrew Bible uses *navi* alongside two other terms with overlapping but distinguishable senses: *roeh* (<span class="hebrew">רֹאֶה</span>, "seer," from the root *r-ʾ-h*, "to see"), used in earlier texts and emphasizing visionary perception; and *hozeh* (<span class="hebrew">חֹזֶה</span>, "visionary"), with similar visionary connotation. 1 Samuel 9:9 records the explicit observation that "he that is now called a *navi* was beforetime called a *roeh*" — registering a historical shift in terminology that the Hebrew Bible's own redactional layer found worth noting.
+Hebrew has several terms, and the texts do not always keep them apart:
 
-The Arabic *nabī* preserves the Hebrew etymology directly — both Hebrew and Arabic share the same Proto-Semitic root *n-b-ʾ* — and is used throughout the Qur'an for the figures the Islamic tradition recognizes as prophets. The related Arabic *rasūl* (<span class="hebrew">رسول</span>, "messenger") is sometimes used distinctively for prophets who deliver new scriptures (Moses, Jesus, Muhammad) as opposed to those who carry messages within an existing tradition; the distinction is real but not always rigorously maintained in Qur'anic and post-Qur'anic usage.
+- *Navi* (נָבִיא), with the feminine *nevi'ah*, is the usual word and occurs 322 times in the Hebrew Bible.{{ <cite id="3" text="[3]" title="Stökl, navi, Semantics of Ancient Hebrew Database" /> }}
+- *Ro'eh* means “seer”. An explanatory note in 1 Samuel calls it the older word: “he that is now called a Prophet was beforetime called a Seer” ({% <libref book="1-samuel" chapter={9} verse={9}> %}1 Samuel 9:9{% </libref> %}).
+- *Hozeh*, also “seer”, is the title of Gad, who serves King David ({% <libref book="2-samuel" chapter={24} verse={11}> %}2 Samuel 24:11{% </libref> %}).
+- *Ish ha-elohim*, “man of God”, is used of Elijah among others ({% <libref book="2-kings" chapter={1} verse={9}> %}2 Kings 1:9{% </libref> %}).
 
-Beyond these principal terms, the broader vocabulary of prophetic communication includes several related terms that bear on the framework's reading. The Hebrew *malakh* (<span class="hebrew">מַלְאָךְ</span>, "messenger," conventionally translated *angel* in English Bibles) and the Greek *ángelos* (ἄγγελος, also "messenger") — the term from which English "angel" derives — name a related operational category. In the framework's reading, these are not the human prophets themselves but the alliance officers who mediate the contact: prophets are the human members of the alliance's communication infrastructure; *malakhim* and *angeloi* are the alliance officers who deliver messages to the prophets. The vocabulary is operational across both terminological pairs.
+The origin of *navi* is disputed.
+It is related to the Akkadian verb *nabû*, “to call”.
+The biblical scholar Daniel Fleming takes it as active, “one who calls” on a god, and the Semitic linguist John Huehnergard as passive, “one who is called”; other scholars are divided between the two.
+An older derivation from a verb meaning “to bubble up” is now thought unlikely.{{ <cite id="3" text="[3]" title="Stökl, navi, Semantics of Ancient Hebrew Database" /> }}
+A plural *nabī* appears once in the letters from Mari, for a group gathered to perform a divination for the king's health.{{ <cite id="4" text="[4]" title="Sánchez Abarrio, Prophecy in Clay" /> }}
 
-The corpus's preferred working translation of the prophetic terminology emphasizes the operational sense — *messenger* or *interlocutor* — rather than the strictly religious or visionary connotations the Western tradition has accumulated. The terminology is not theological in the corpus's reading; it names a specific operational role within a broader communication infrastructure that has functioned across the post-creation period.
+Arabic *nabī* corresponds to the Hebrew word.
+The Qur'an uses it beside a second term, *rasūl*, “messenger” or “envoy”.{{ <cite id="43" text="[43]" title="Waldman and Lawrence, Nubūwah" /> }}
 
-## Conventional understanding
+## In the ancient Near East
 
-The prophetic role is recognized across substantially every major religious tradition, though its specific institutional form varies. A survey of the principal traditions and their treatments of prophecy.
+### Mari
 
-### Judaism
+The oldest known prophetic texts come from the palace of Zimri-Lim, who ruled Mari, in today's Syria, from about 1775 to 1761 BCE.
+Of the thousands of tablets found there, about 65 bear on prophecy.
+Most are letters in which officials report to the king what a prophet has said.
+They have no single word for such people: one title, *muḫḫûm*, comes from a verb for falling into a trance, and another, *āpilum*, means “one who answers”.
+In one letter a *muḫḫûm* eats a live lamb at the city gate and announces that “a devouring” is coming.
+A lock of the speaker's hair and the hem of the garment were often sent along with the report, so that the message could be verified.{{ <cite id="4" text="[4]" title="Sánchez Abarrio, Prophecy in Clay" /> }}
 
-In Judaism, prophets occupy the second division of the Tanakh — the *Nevi'im*, "Prophets" — which is itself divided into the **Former Prophets** (Joshua, Judges, Samuel, Kings — narrative books treating the figures of the conquest, the judges, and the early monarchy) and the **Latter Prophets** (Isaiah, Jeremiah, Ezekiel, and the Twelve Minor Prophets — the *Trei Asar*: Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, Haggai, Zechariah, Malachi). The classical period of Hebrew prophecy is conventionally placed from approximately the eighth century BCE (with Amos and Hosea) through the post-exilic period (with Haggai, Zechariah, and Malachi closing the sequence).
+One prophetess of the god Dagan warned the king against a treaty with the city of Eshnunna:
 
-Jewish theological tradition has elaborated the prophetic role across two and a half millennia. The Talmud (Sanhedrin 11a, b. Yoma 9b) records the rabbinic position that prophecy as an institution ceased with the death of the last prophets at the close of the Persian period, after which the *bat qol* (<span class="hebrew">בַּת קוֹל</span>, "daughter of voice," a kind of attenuated heavenly voice) replaced direct prophecy as the means of divine communication. **Maimonides**, in the *Guide for the Perplexed* (II.32–48), develops the most influential Jewish philosophical theory of prophecy, arguing that prophecy results from the conjunction of intellectual perfection, moral perfection, and a strong imaginative faculty — a position that distinguishes prophets from non-prophets along specific psychological-philosophical lines.
+> “Beneath straw runs water. To make peace, they are constantly writing you and sending you their gods, but in their hearts they devise an entirely different ‘wind.’ The king must not take a binding oath without consulting God.”
 
-Jewish messianic-eschatological tradition preserves the expectation that prophecy will resume in the messianic age, with figures like Elijah expected to return. The medieval **Hebrew prophets list** (the figures recognized as prophets in classical Jewish tradition) numbers forty-eight male prophets and seven female prophets, with substantial elaboration in the *midrashim* and the Talmud.
+Three different officials passed the warning on, each in different words.
+The king made the treaty all the same.{{ <cite id="6" text="[6]" title="Sasson, Water beneath Straw" /> }}
 
-### Christianity
+### Assyria
 
-In Christianity, the Hebrew prophetic tradition is preserved as foundational — read typologically as foreshadowing Christ — with Christ himself recognized as the consummation of the prophetic line. The Gospel of John 1:21 and Matthew 21:11 explicitly identify Jesus as a prophet, with Jesus's own prophetic teaching in the Olivet Discourse (Mark 13, Matthew 24, Luke 21) extending the prophetic tradition into the New Testament period.
+Eleven tablets from Nineveh preserve oracles for the Assyrian kings Esarhaddon and Assurbanipal, of the 7th century BCE.
+Many speak in the name of the goddess Ishtar of Arbela, and their usual message is encouragement: “King of Assyria, have no fear!”
+Notes name the speaker and the city, as in “By the mouth of the woman Sinqiša-amur of Arbela”.
+Many of the speakers are women.{{ <cite id="7" text="[7]" title="Parpola, Assyrian Prophecies" /> }}
 
-The early Christian movement also recognized New Testament prophets — figures named in Acts (Agabus, Philip's daughters, the prophets at Antioch) and in the Pauline epistles (1 Corinthians 12 and 14 treats prophecy as a *charism*, a gift of the Holy Spirit, alongside other ministries). The Book of Revelation is the principal Christian apocalyptic-prophetic text, attributed to John of Patmos in the late first century CE.
+### Deir Alla and Hamath
 
-Christian theological tradition has variously located the prophetic role across the subsequent two millennia. The **patristic tradition** (Origen, Augustine, the Cappadocians) treated prophecy primarily through its role in foreshadowing Christ. The **medieval tradition** developed the theology of prophecy in figures including Thomas Aquinas (*Summa Theologiae* II-II, qq. 171–174), who treated prophecy as a charismatic gift involving divine illumination of the prophet's intellect. The **Reformation** debate over the cessation of the charismatic gifts (the *cessationist* vs. *continuationist* positions) concerned whether prophecy continued in the post-apostolic period, with Catholic and Reformed traditions generally cessationist (prophecy concluded with the close of the apostolic age) and certain radical Reformation movements continuationist.
+An inscription in ink on plaster, found in 1967 at Deir Alla in western Jordan and dated to about 800 BCE, begins: “The misfortunes of the Book of Balaam, son of Beor. A divine seer was he.”
+The gods come to Balaam at night and tell him of a coming disaster.{{ <cite id="8" text="[8]" title="Deir Alla inscription" /> }}
+The same foreign seer appears in the Bible, hired to curse Israel and made to bless it ({% <libref book="numbers" chapter={22} verse={5}> %}Numbers 22–24{% </libref> %}).
 
-Modern **Pentecostal and charismatic Christianity** (from the early twentieth century onward) preserves a more active prophetic role, with prophetic ministry treated as a continuing gift of the Spirit. The orthodox Catholic and mainline Protestant traditions generally treat the prophetic institution as concluded with the closing of the New Testament canon.
+In Syria, on a stele dated between 805 and 775 BCE, King Zakkur of Hamath tells how he prayed during a siege and the god Baal-shamayin answered him “by the hand of seers and by the hand of diviners”.{{ <cite id="46" text="[46]" title="Noegel, Zakkur Inscription" /> }}
 
-### Islam
+## In the Greek world
 
-In Islam, prophecy is a foundational theological category. The Qur'an names twenty-five prophets explicitly (Adam, Idris, Noah, Hud, Salih, Abraham, Lot, Ishmael, Isaac, Jacob, Joseph, Job, Shu'ayb, Moses, Aaron, Ezekiel, David, Solomon, Elijah, Elisha, Jonah, Zechariah, John the Baptist, Jesus, and Muhammad) and refers to others not named, with the Hadith literature naming additional figures and the broader Islamic tradition extending the list. **Muhammad** is treated as the *Khatam an-Nabiyyin*, the "Seal of the Prophets" (Q 33:40) — the final prophet, after whom the institution closes.
+In Greece prophecy is best known from oracle shrines such as Delphi.
+The historian Herodotus describes a Thracian shrine of Dionysus where a clan acts as “prophets of the temple” and “it is a prophetess who utters the oracles, as at Delphi”.{{ <cite id="9" text="[9]" title="Herodotus 7.111" /> }}
+Plato too separates the inspired speaker from the interpreter.
+“No man, when in his wits, attains prophetic truth and inspiration”, he writes, and those who explain such sayings are “only interpreters of prophecy”.
+In the Greek these interpreters are the *prophētai*, and Plato insists that they are not *manteis*, the inspired seers whose sayings they explain.{{ <cite id="10" text="[10]" title="Plato, Timaeus" /> }}
 
-The Islamic prophetic list overlaps substantially with the biblical list (Adam, Noah, Abraham, Moses, Jesus, and others all appear) and adds figures specific to the Arab tradition (Hud, Salih, Shu'ayb). Islamic theological tradition distinguishes between *nabī* (prophet) and *rasūl* (messenger), with the *rusul* generally treated as the more elevated category — those prophets to whom new scripture or new law is given (with Muhammad, Moses, Jesus, David, and Abraham typically included in this category). The Islamic doctrine of prophetic infallibility (*ʿismah*) holds that prophets are protected from major sin in their prophetic mission, though specific Sunni and Shia formulations differ.
+## In Zoroastrianism
 
-### Bahá'í tradition
+Zoroastrians regard Zarathushtra, whom the Greeks called Zoroaster, as the prophet who brought the world the revelation of Ahura Mazda, the “Wise Lord”.
+In their tradition this religion was prepared before the creation, and earlier people knew only small parts of it.{{ <cite id="41" text="[41]" title="de Jong, Zarathushtra" /> }}
+In the *Vendidad*, a book of the Zoroastrian scriptures, King Yima is the first to be offered it, and he declines ({% <libref book="vendidad-woh" chapter={2} verse={1}> %}Vendidad 2:1–3{% </libref> %}).
+The oldest hymns, the *Gāthās*, are attributed to Zarathushtra himself.
+His date is disputed: a later tradition puts him 258 years before Alexander the Great, in the early sixth century BCE, while scholars who judge by the language of the hymns place him around 1000 BCE or several centuries earlier.{{ <cite id="41" text="[41]" title="de Jong, Zarathushtra" /> }}{{ <cite id="42" text="[42]" title="Choksy, Zoroastrianism" /> }}
 
-Bahá'í tradition extends the prophetic line through Krishna, Buddha, Zoroaster, the Bab, and Bahá'u'lláh — the major prophets of the Abrahamic traditions joined with founder-figures of other major religions in a sequence the Bahá'í tradition calls **Manifestations of God** (*maẓhar-i ilāhī*). The Manifestations appear progressively across history to advance human spiritual understanding, each delivering teaching appropriate to the specific cultural and historical moment. The Bahá'í reading is structurally close to several aspects of the Wheel of Heaven framework — particularly the pluriform reading of the prophetic tradition across multiple cultural moments — though the underlying ontology differs substantially (the Bahá'í Manifestations are theologically elevated, with substantial divine identification; the framework's reading treats them as biological humans operationally connected to the alliance).
+## In the Hebrew Bible
 
-### Hindu tradition
+*Nevi'im*, “Prophets”, is the second division of the {% <wiki slug="hebrew-bible"> %}Hebrew Bible{% </wiki> %} in its Jewish order.
+The Former Prophets are the histories from Joshua to Kings, in which prophets such as Samuel ({% <libref book="1-samuel" chapter={3} verse={20}> %}1 Samuel 3:20{% </libref> %}) play a large part.
+The Latter Prophets are Isaiah, Jeremiah, Ezekiel and the twelve shorter books from Hosea to Malachi.{{ <cite id="33" text="[33]" title="Sarna, Biblical Literature" /> }}
+Amos and Hosea are the earliest of these, in the middle of the eighth century BCE; Isaiah and Micah followed later in that century.
+Jeremiah and Ezekiel lived through the fall of Jerusalem in 587 or 586 BCE, and Haggai, Zechariah and Malachi belong to the time after the exile.{{ <cite id="33" text="[33]" title="Sarna, Biblical Literature" /> }}{{ <cite id="34" text="[34]" title="Wilson, Biblical Prophecy" /> }}
 
-Hindu tradition recognizes the **rishis** (sages who received the Vedas — the Saptarshi or "Seven Sages" of the Hindu tradition), the **avatars** (divine descents — Krishna, Rama, the ten Vishnu avatars), and various later prophetic and reformist figures. The category of "prophet" maps onto Hindu thought imperfectly. The rishis are closer to the corpus's prophetic category — they receive transmitted content (the Vedas) from a non-human source — but the Hindu tradition treats them as enlightened receivers rather than as commissioned messengers in the Abrahamic sense. The avatars are not prophets in the strict sense but divine descents, with Krishna and Rama as the principal figures.
+### A mouth for God
 
-### Other traditions
+Two passages define the role.
+In Exodus, Aaron speaks to the pharaoh for his brother {% <wiki slug="moses"> %}Moses{% </wiki> %}, who has trouble speaking: “See, I have made thee as God to Pharaoh; and Aaron thy brother shall be thy prophet” ({% <libref book="exodus" chapter={7} verse={1}> %}Exodus 7:1{% </libref> %}).
+In Deuteronomy, God promises a prophet like Moses:
 
-Other religious traditions have their own analogues of the prophetic figure. **Zoroastrianism** has Zoroaster as founder-prophet, the recipient of revelation from Ahura Mazda. **Mormonism** has Joseph Smith as founder-prophet, with continuing prophetic authority vested in the President of the Church of Jesus Christ of Latter-day Saints. **Buddhism** treats the Buddha as awakened teacher rather than prophet in the strict sense, though the figure is sometimes assimilated to the prophetic category in comparative discussions. **Sikhism** preserves the ten Gurus from Guru Nanak through Guru Gobind Singh, with the line concluding in the Guru Granth Sahib (the scripture itself treated as the eternal guru). **Native American**, **African**, **Polynesian**, and various other indigenous traditions preserve their own prophetic figures with culturally specific terminology and roles.
+> “I will raise them up a prophet from among their brethren, like unto thee; and I will put my words in his mouth, and he shall speak unto them all that I shall command him.”
+> ({% <libref book="deuteronomy" chapter={18} verse={18}> %}Deuteronomy 18:18{% </libref> %})
 
-### The corpus's relationship to the conventional readings
+The same chapter forbids augury, sorcery and the questioning of the dead, and makes the prophet the approved channel.{{ <cite id="deuteronomy" text="[11]" title="Deuteronomy 18" /> }}
 
-The corpus's reading is positioned to engage these traditions seriously rather than to replace them. The framework treats the figures recognized as prophets across the various traditions as containing alliance-commissioned prophets, with the criterion of authentic prophetic commissioning being the alliance's selection rather than any particular tradition's recognition. The framework does not endorse every figure recognized as a prophet by some religious tradition — the criteria are the alliance's, not internal to any tradition — but it treats the principal prophetic figures of the major traditions as reflecting actual alliance contacts, with the differences across traditions reflecting the specific cultural moments at which the contacts occurred.
+Numbers states how the message comes.
+To a prophet God makes himself known “in a vision” and speaks “in a dream”, but with Moses he speaks “mouth to mouth, even manifestly, and not in dark speeches” ({% <libref book="numbers" chapter={12} verse={6}> %}Numbers 12:6–8{% </libref> %}).
 
-## In primary sources
+Several books describe how a prophet was called.
+Isaiah sees God enthroned and hears a question: “Whom shall I send, and who will go for us?”
+He replies: “Here am I; send me” ({% <libref book="isaiah-woh" chapter={6} verse={8}> %}Isaiah 6:8{% </libref> %}).
+Jeremiah is told that he was chosen before birth ({% <libref book="jeremiah" chapter={1} verse={5}> %}Jeremiah 1:5{% </libref> %}).
+{% <wiki slug="ezekiel"> %}Ezekiel{% </wiki> %}, a priest among the exiles in Babylonia, eats a written scroll that tastes “as honey for sweetness” ({% <libref book="ezekiel" chapter={3} verse={1}> %}Ezekiel 3:1–3{% </libref> %}), and is made “a watchman unto the house of Israel”, who must answer for it if he gives no warning ({% <libref book="ezekiel" chapter={33} verse={7}> %}33:7–8{% </libref> %}).
+Messages could also be acted out: Isaiah walks naked and barefoot for three years as a sign about Egypt and Ethiopia ({% <libref book="isaiah" chapter={20} verse={2}> %}Isaiah 20:2–4{% </libref> %}), and Jeremiah wears a yoke ({% <libref book="jeremiah" chapter={27} verse={2}> %}Jeremiah 27:2{% </libref> %}).
 
-The textual basis for the framework's reading of prophecy rests on several distinct bodies of source material.
+The title is given to very different people.
+{% <wiki slug="abraham"> %}Abraham{% </wiki> %} is called a prophet once, in a story where he is to pray for a foreign king ({% <libref book="genesis" chapter={20} verse={7}> %}Genesis 20:7{% </libref> %}).
+Moses is the measure of all the rest: no prophet since has been like him, “whom Jehovah knew face to face” ({% <libref book="deuteronomy" chapter={34} verse={10}> %}Deuteronomy 34:10{% </libref> %}).
+{% <wiki slug="elijah"> %}Elijah{% </wiki> %} and Elisha heal the sick, raise the dead and command the weather, things not reported of any prophet at Mari or in Assyria.{{ <cite id="12" text="[12]" title="Jacobs and Person, Israelite Prophecy" /> }}
 
-### Hebrew Bible: the Nevi'im and the prophetic narratives
+### Bands, courts and critics
 
-The Hebrew Bible's *Nevi'im* division contains the principal prophetic literature. The **Former Prophets** (Joshua, Judges, Samuel, Kings) are narrative books treating the prophetic figures of the conquest and monarchy periods — Joshua, Deborah, Samuel, Nathan, Gad, Ahijah, Elijah, Elisha, and others. The narrative material in these books preserves substantial prophetic content (oracles, predictions, divinely commissioned actions) embedded within the broader historical narrative.
+Some prophets work in groups.
+When God puts some of the spirit that rests on Moses upon seventy elders, they prophesy, and so do two men who stayed in the camp.
+Joshua wants these two stopped, but Moses replies: “Would that all the people of YHWH were prophets, that YHWH would put his spirit upon them!” ({% <libref book="numbers-woh" chapter={11} verse={25}> %}Numbers 11:25–29{% </libref> %}).
+Saul, soon to be king, meets “a band of prophets” coming down from a shrine with harps and drums, the spirit of God seizes him, and he prophesies among them.
+Onlookers ask, “Is Saul also among the prophets?” ({% <libref book="1-samuel" chapter={10} verse={5}> %}1 Samuel 10:5–12{% </libref> %}).
 
-The **Latter Prophets** (Isaiah, Jeremiah, Ezekiel, and the Twelve) are prophetic books in the strict sense — collections of the named prophet's oracles, visions, narratives, and (in some cases) biographical material. **Isaiah** (composed across multiple compositional layers from the late eighth century BCE through the post-exilic period) is the longest prophetic book and one of the most theologically rich, with substantial messianic and eschatological content. **Jeremiah** preserves the prophet's oracles across the late-monarchic and exilic periods, with extensive biographical material. **Ezekiel** preserves visionary content of remarkable specificity, with the chariot-throne vision of Ezekiel 1 as the principal visionary text. **The Twelve Minor Prophets** preserve shorter collections from across the eighth century BCE through the post-exilic period.
+Others advise kings.
+Before a battle about four hundred prophets promise the king of Israel victory.
+Only Micaiah, whom the king hates because he “doth not prophesy good concerning me, but evil”, foretells defeat, and says that God has put a lying spirit into the mouths of the rest ({% <libref book="1-kings" chapter={22} verse={6}> %}1 Kings 22:6–23{% </libref> %}).
 
-Beyond the *Nevi'im*, prophetic figures and prophetic content appear throughout the Hebrew Bible. **Genesis** preserves Abraham's prophetic encounters (the visitation at Mamre, the Sodom intercession, the binding of Isaac) and Joseph's interpretive prophecy (the dreams of Pharaoh and the famine prediction). **Exodus** preserves Moses's prophetic commissioning (the burning bush) and the broader Mosaic prophetic-legislative work. **Numbers** preserves the Balaam narrative (a non-Israelite prophet whose oracles are nonetheless authentically Yahwistic). **Deuteronomy 18:15–22** establishes the legal-theological criteria for distinguishing true from false prophets within the Hebrew tradition. **The Psalms** preserve prophetic content embedded in liturgical-poetic form (particularly Psalm 22, Psalm 110, Psalm 132 in their messianic-prophetic dimensions).
+The prophets with books of their own often stand against court and temple.
+When the priest of Bethel tells Amos to earn his bread elsewhere, Amos denies that he belongs to the profession:
 
-### New Testament
+> “I was no prophet, neither was I a prophet’s son; but I was a herdsman, and a farmer of sycamore figs; and Yahweh took me from following the flock, and Yahweh said to me, ‘Go, prophesy to my people Israel.’”
+> ({% <libref book="amos" chapter={7} verse={14}> %}Amos 7:14–15{% </libref> %})
 
-The New Testament preserves prophetic material in several distinct registers. **The Gospels** treat Jesus as prophet (explicitly in John 1:21 and Matthew 21:11; structurally throughout the prophetic teaching of the Sermon on the Mount, the Olivet Discourse, the parables, and the predictions of the passion). **John the Baptist** is the principal explicit Gospel prophet, identified with the Elijah-tradition (Matthew 11:14, 17:10–13) and treated as the immediate prophetic predecessor of Jesus.
+Micah complains of prophets who promise peace to those who feed them ({% <libref book="micah" chapter={3} verse={5}> %}Micah 3:5{% </libref> %}).
 
-**Acts** preserves several New Testament prophets (Agabus, Philip's four prophesying daughters, the prophets at the church at Antioch). **The Pauline epistles** treat prophecy as a continuing charismatic ministry (1 Corinthians 12 and 14; Romans 12:6; Ephesians 4:11). **The Book of Revelation** is the principal New Testament apocalyptic-prophetic text, presenting itself as the prophecy of John of Patmos (Revelation 1:1–3, 22:18–19).
+### Women prophets
 
-### Qur'anic and Islamic literature
+Four women are named as prophets: Miriam ({% <libref book="exodus" chapter={15} verse={20}> %}Exodus 15:20{% </libref> %}), Deborah, who also judges Israel ({% <libref book="judges" chapter={4} verse={4}> %}Judges 4:4{% </libref> %}), Huldah, whom King Josiah's officials consult about a newly found book of the law ({% <libref book="2-kings" chapter={22} verse={14}> %}2 Kings 22:14{% </libref> %}), and Noadiah, an opponent of Nehemiah ({% <libref book="nehemiah" chapter={6} verse={14}> %}Nehemiah 6:14{% </libref> %}).
+Isaiah also calls the mother of his child “the prophetess” ({% <libref book="isaiah" chapter={8} verse={3}> %}Isaiah 8:3{% </libref> %}).
+Scholars long took the word in such cases to mean a prophet's wife.
+In 1960 the biblical scholar Alfred Jepsen argued that Hebrew women did not receive titles by marriage, and that the word names a role of their own.{{ <cite id="3" text="[3]" title="Stökl, navi, Semantics of Ancient Hebrew Database" /> }}
 
-The **Qur'an** treats prophecy as the central category through which God has communicated with humanity. Surahs across the Qur'an narrate the missions of the various prophets — particularly Moses (the most-narrated prophet in the Qur'an), Abraham, Noah, Jesus, and Muhammad — with substantial parallel material to the biblical accounts and with distinctive Islamic content.
+### True and false prophets
 
-The **Hadith literature** (the recorded sayings and actions of Muhammad, with the Sahih collections of al-Bukhari and Muslim as the principal Sunni sources) preserves substantial material on Muhammad's prophetic mission and on the broader Islamic theology of prophecy. The **Sira literature** (the prophetic biography tradition, with Ibn Ishaq's *Sirat Rasul Allah* as the foundational work) preserves Muhammad's biographical narrative.
+Since anyone could claim to speak for God, the texts look for tests.
+Deuteronomy gives two.
+A prophet whose word does not come true has not spoken for God ({% <libref book="deuteronomy" chapter={18} verse={22}> %}Deuteronomy 18:22{% </libref> %}), and one whose sign does come true must still be rejected if he leads the people to other gods ({% <libref book="deuteronomy" chapter={13} verse={1}> %}Deuteronomy 13:1–3{% </libref> %}).
 
-### Bahá'í scriptures
+The {% <libref book="jeremiah" chapter={28} verse={1}> %}book of Jeremiah{% </libref> %} shows the difficulty.
+Hananiah announces in the temple that the power of Babylon will be broken within two years; Jeremiah says the opposite.
+Both use the formula “Thus saith Jehovah”.
+At first Jeremiah can only point to the outcome: a prophet of peace is known when his word comes true ({% <libref book="jeremiah" chapter={28} verse={9}> %}Jeremiah 28:9{% </libref> %}).
+Of his rivals Jeremiah reports God as saying: “I sent not these prophets, yet they ran: I spake not unto them, yet they prophesied” ({% <libref book="jeremiah" chapter={23} verse={21}> %}Jeremiah 23:21{% </libref> %}).{{ <cite id="jeremiah" text="[13]" title="Jeremiah 23 and 28" /> }}
 
-The **writings of Bahá'u'lláh** (particularly the *Kitáb-i-Aqdas*, the *Kitáb-i-Íqán*, and the *Hidden Words*) develop the Bahá'í theology of the Manifestations of God — the prophetic figures whose progressive revelation has unfolded across human history. The Bahá'í scriptures provide the most systematically pluriform treatment of the prophetic tradition in any modern religious literature, with particular attention to the relationships among the various prophetic figures across the Abrahamic, Hindu, Buddhist, and Zoroastrian traditions.
+### From speech to book
 
-### The Raëlian source material
-
-The Raëlian source material — particularly *The Book Which Tells the Truth* (1974) and *Extraterrestrials Took Me to Their Planet* (1976) — develops the framework's specific reading of the prophetic institution. Yahweh's first-person account in these texts treats prophecy as the alliance's principal mechanism for maintaining contact with Earth across the post-creation period, with the named prophets, the specific operational missions, the developmental arc of contact methods, and the eventual transformation of the institution at the Aquarian-age opening all developed in substantial detail.
-
-## The concept's content
-
-The framework's reading of prophecy is, like its reading of Yahweh and Apocalypse, unusually operationally specific. The basis is the Raëlian source material, in which Yahweh describes the prophetic institution from the alliance's perspective: as the operational mechanism through which the alliance has maintained contact with Earth across the post-creation period, and as the cumulative preparation of humanity for the recognition that the framework's full content makes possible. The content is structured around three interconnected claims: prophecy as institution, the developmental arc of contact, and the Aquarian-age transformation.
-
-### Prophecy as institution
-
-The framework reads prophecy as an institution rather than as a category of religious experience. The institutional reading carries several specific implications.
-
-First, prophets are *appointed*, not *self-elected*. The framework's reading is that the alliance selects specific individuals at specific historical moments and commissions them for specific operational missions. The selection is based on factors the source material treats only schematically — receptivity, intelligence, social positioning, suitability for the specific mission — but the structural feature is that prophetic identity is not a matter of personal religious cultivation that produces visionary capacity but of operational designation by an external authority. The figures who have been called "prophets" in the religious traditions are, on the framework's reading, the figures the alliance actually selected; the criteria of selection are the alliance's, not the criteria internal to any particular religious tradition.
-
-Second, prophets carry *specific* messages for *specific* audiences at *specific* times. The framework reads the prophetic literature as preserving operational communications — warnings, instructions, predictions, doctrinal corrections — that the alliance judged necessary at particular historical moments. The general spiritual themes the prophetic books also contain (the love of God, the demands of justice, the hope of redemption) are real, but they emerge alongside and through the specific operational content. The framework treats this as why prophetic literature is so often genre-mixed: the prophetic books contain history, prediction, exhortation, lament, and visionary report, because the prophet's actual job involved all of these depending on what the alliance needed transmitted.
-
-Third, the prophetic institution has a *trajectory*. The framework reads the institution as having developed across history, with the manner of contact, the content of the messages, and the relationship between the prophet and the broader population all shifting in ways the framework can characterize. The trajectory is treated in the next sub-section.
-
-Fourth, the prophetic institution has been *concluded* in its religious form. The framework reads the closing of classical prophecy in the post-exilic period (the Talmudic position), the Christian reading of Christ as the consummation of the prophets, and the Islamic doctrine of Muhammad as the Seal of the Prophets as all preserving an accurate operational fact: the religious-prophetic phase of the alliance's contact with Earth was concluded with the Piscean-age figures, and the next phase (the Aquarian) operates on different principles.
-
-### The arc of contact: from face-to-face to telepathic
-
-The Hebrew Bible itself preserves a striking pattern in the manner of contact between the alliance and the prophets, with the pattern shifting progressively across the historical sequence. The framework reads this shift as a deliberate operational policy.
-
-In the **earliest period**, contact is direct and face-to-face. Yahweh walks in the garden in the cool of the day (Genesis 3:8); Yahweh appears to Abraham at the oaks of Mamre and is hosted to a meal (Genesis 18); Moses speaks with Yahweh "face to face, as a man speaks to his friend" (Exodus 33:11); Joshua encounters the captain of Yahweh's host in person at Jericho (Joshua 5:13–15); Gideon, Manoah and his wife (Samson's parents), and the various Judges-period figures encounter alliance officers in person and recognize them only after the encounter.
-
-In the **early monarchic period**, contact becomes predominantly auditory rather than visual. Samuel hears the voice in the night (1 Samuel 3) and learns by repetition that the voice is Yahweh's; Nathan delivers messages to David through prophetic speech rather than reported physical encounters; Elijah's most famous theophany at Horeb (1 Kings 19) explicitly distinguishes the "still small voice" — the *qol demamah daqqah* — from the wind, the earthquake, and the fire, with the contact occurring through the quiet voice rather than the visible phenomena.
-
-In the **classical prophetic period** (8th–6th centuries BCE), contact is predominantly through visions, dreams, and inwardly received words. Isaiah sees the throne-room vision in chapter 6 but the contact is visionary; Jeremiah receives the word of Yahweh through inwardly received messages whose physical mechanism is not described; Ezekiel sees the chariot-throne vision (Ezekiel 1) but the visionary character is registered explicitly. By Ezekiel's time the prophet's social role has become professionalized — the prophet is a recognizable figure within the religious institution, the recipient of a specific kind of communication that the surrounding population recognizes as such.
-
-In the **post-exilic period**, contact has become almost entirely indirect. The post-exilic prophets (Haggai, Zechariah, Malachi) speak in the name of Yahweh but their contacts are described in increasingly mediated terms; the rabbinic tradition will mark the close of this period as the close of prophecy as such.
-
-The framework reads this shift as a deliberate operational policy on the alliance's part. The reasons are several. The alliance had decided, at some point during the late Aries / early Piscean period, to allow humanity to develop scientifically without continuing direct intervention — the policy that would shape the entire Piscean age. Direct face-to-face contact was incompatible with this policy because it kept the alliance operationally visible in ways that would have shaped human development around the contact rather than around humanity's own scientific work. The shift from direct to indirect contact was therefore part of the alliance's broader withdrawal from operational visibility.
-
-A second reason is technological: telepathic and visionary contact, mediated through the alliance's communication technology operating at distance, did not require the alliance's physical presence on Earth. Once the technology was sufficiently developed and the operational policy permitted, the alliance could maintain contact with the prophets through telepathic and visionary means without requiring continued physical presence — a more efficient mechanism that left less archaeological and historical evidence behind than direct contact would have.
-
-A third reason is internal to the prophetic literature: the deeply visionary character of the late prophetic books, particularly the apocalyptic literature (Daniel, Zechariah's late visions, the post-biblical apocalyptic tradition culminating in Revelation), preserves what the framework reads as the alliance's adaptation of contact methods to the increasingly sophisticated cultural and theological context. Apocalyptic literature is denser, more layered, more demanding of its audience; the alliance's communications across this period adopted a form suited to recipients capable of processing it.
-
-The Aquarian-age return to direct contact through Vorilhon is read by the framework as the close of this long indirect-contact phase. Yahweh's six-morning meeting with Vorilhon at Clermont-Ferrand in December 1973 was face-to-face contact of the kind that had been standard in the earliest periods. The arc has, on the framework's reading, completed a circuit: from face-to-face in the earliest period, through auditory and visionary mediation across two and a half millennia, back to face-to-face in the inauguration of the new age.
-
-### The Aquarian transformation
-
-The framework's reading of the Aquarian-age transformation of the prophetic institution is structured by two distinct features.
-
-First, the source material discloses that **Raël is, in biological terms, the son of Yahweh** — the product of an alliance-mediated insemination procedure on Raël's mother that exactly parallels the procedure the framework reads behind Mary's conception of Jesus two thousand years earlier. Raël is therefore, on this disclosure, the biological half-brother of Jesus, and the structural parallel between the two figures at the inauguration of consequential ages is treated by the framework not as coincidence but as deliberate operational pattern. The canon states this paternity for these two figures only: "We then selected a woman, as we had done in the time of Jesus" (LWTE-2:85).
-
-The disclosure was made during the second contact in 1975, and the source material records Yahweh's request that Raël not reveal the parental tie for three years afterward. Raël's own handling of the material has been consistently modest. The source material itself preserves his framing of the matter: *"It is not the messenger who is important, but the message itself. … Do not look at my finger, but rather in the direction in which it's pointed."* The corpus adopts this framing. The disclosure is part of the framework's understanding of the structural pattern of prophetic conception at consequential transitions; it is not a basis for elevating Raël personally above the message he was commissioned to deliver.
-
-Second, **Raël's mission is structurally distinct** from those of the earlier prophets. Earlier prophets — Moses, Jesus, Muhammad, the others — delivered their content in religious vocabulary because that was the vocabulary their audiences could process. The Sinai legislation, the Sermon on the Mount, the Qur'anic recitations: each was framed in the religious-cultural idiom appropriate to its time. The framework reads this as a feature of the audience rather than of the content. The content the alliance was conveying across these missions was, at its core, the same set of facts the framework now articulates — about the actual origin of life on Earth, about the alliance's role in that origin, about the cosmic-competition framework, about humanity's situation. The earlier prophets could not deliver this content in scientific vocabulary because their audiences could not have processed it; the religious vocabulary was the carrier the audience could receive.
-
-Raël's mission, on the framework's reading, is the first that operates on different principles. By 1973 humanity had developed the scientific vocabulary, the technological self-understanding, and the cultural conditions that permitted the same content to be delivered directly in scientific terms. Raël is therefore, in the source material's striking phrase, *"the first prophet who can be understood only by scientifically evolved beings"* (ETTMTTP-2:121). The content that Moses encoded in legislation and Jesus encoded in parables, Raël delivers in the form of a direct technical account: the Elohim are an extraterrestrial civilization, life on Earth was synthesized by their scientists, the religious traditions preserve compressed and partly distorted memories of these events, the time has come for accurate information to replace religious framing. The reception this asks for is intellectual evaluation rather than religious faith.
-
-This shift — from religion-as-vocabulary to science-as-vocabulary — is the framework's reading of why prophecy as a religious institution has concluded and why the Aquarian-age phase operates differently. The institution has not ceased; it has been transformed.
-
-### The current status of the prophets
-
-The Raëlian source material reports that the prophets of the past are currently resurrected on the Planet of the Eternals — the Elohim home world, where the cell-transfer continuity technology has been applied to the major prophetic figures in the same way it has been applied to the senior members of the Council of the Eternals. Vorilhon, during the second contact in 1975, met the resurrected prophets in person: Moses, Elijah, Buddha, Jesus, Muhammad, and others, all alive in renewed bodies on the home world. The prophets are described as living in conditions of practical immortality, awaiting the alliance's planned open return to Earth at the embassy whose construction the source material requests.
-
-The corpus treats this disclosure with the same care it treats the broader cell-transfer continuity material in the [Yahweh](../yahweh/) entry. The internal mechanism of the technology is not specified in detail; the broad framework — that the major prophetic figures continue to exist in renewed bodies on the home world — is what the source material affirms. The corpus does not claim that this can be independently verified.
-
-## Figures the corpus discusses
-
-The canon seats "the forty men and women present at this meal", "all beings representative of the religions created following our contacts on the Earth", at Yahweh's table and supplies no list (ETTMTTP-2:64). At the table it names Moses, Elijah, Jesus, "the one whom, on Earth, one remembers under the name of Buddha" and Mohammed (ETTMTTP-2:64); it adds Ezekiel among the predecessors of "the last of the line of the prophets" (ETTMTTP-3:257); and Raël, in his own commentary voice, names Joseph Smith among the envoys of the creators (LWTE-3:27). The canon gives no order or roster. The figures below are those the corpus discusses, set out roughly chronologically for reading convenience: the canon-named figures are those just listed, and the others (Adam, Noah, Abraham, the classical Hebrew prophets other than Elijah and Ezekiel, Zoroaster, the Bab, Bahá'u'lláh) are the corpus's candidates, not figures the canon names as prophets.
-
-### Adam
-
-**Adam** (a corpus candidate; the canon does not call him a prophet) is, on the framework's reading, the first human recipient of direct alliance communication in the post-Eden period — the first figure to whom the alliance communicated specifically as the founder of a tradition rather than as the recipient of operational instruction in the garden. The Genesis 4–5 narrative preserves Adam in the broadest outline; the more elaborate Adamic literature of the Second Temple period (the *Life of Adam and Eve*, the *Apocalypse of Moses*, the various pseudepigraphical Adamic works) develops the figure's prophetic role in greater detail. The framework treats Adam as the foundational prophetic figure of the post-Eden human civilization, with the longevity granted to him (930 years per Genesis 5:5) consistent with the Tree of Life resource available to the early Sethite leadership.
-
-### Noah
-
-**Noah** (Age of Cancer / early Gemini, c. 6,690 BCE) is the recipient of the warning of the Flood and the operational partner in the construction of the ark; the bearer of the post-Flood covenant that re-established the alliance's relationship with the surviving human population. The Genesis 6–9 narrative preserves Noah's prophetic role, with Yahweh's communication of the Flood decision, the detailed instructions for the ark's construction, the post-Flood sacrifice, and the establishment of the Noahic covenant. The framework treats Noah as the bridge prophetic figure between the antediluvian and post-Flood periods, with his operational mission being the preservation of the human lineage through the catastrophic transition.
-
-### Abraham
-
-**Abraham** (Age of Taurus, c. 2,000 BCE on the conventional biblical chronology; the framework reading places the Abrahamic encounters at the Taurus-age alliance reconstruction with the Eden lineage) is the patriarch through whom the alliance's relationship with the Hebrew lineage was formally re-established. The covenant with Abraham (Genesis 15, 17), the visit at Mamre (Genesis 18), the Sodom intercession (Genesis 18:22–33), the binding of Isaac (Genesis 22), and the broader Abrahamic narrative are all read by the framework as alliance operations. The renaming of Abram to Abraham (Genesis 17:5) is one of the alliance's name-conferral events that mark transitions from private to commissioned status, paralleling the later renamings of Jacob to Israel and Vorilhon to Raël.
-
-### Moses
-
-**Moses** (Age of Aries, c. 13th century BCE on the conventional biblical chronology) is the central prophetic figure of the Aries age and the recipient of the Sinai legislation. The framework reads Moses as the alliance's principal operational partner across the Exodus and the wilderness period, with the burning bush (Exodus 3) as the commissioning event and the Sinai theophany (Exodus 19–24, 33–34) as the most extensively documented direct alliance contact in the Hebrew Bible. The Mosaic legislative-prophetic role is unique in the prophetic tradition — Moses is the only prophet through whom a comprehensive legal-political-religious system (the Torah's covenant code) is delivered, with the broader Hebrew prophetic tradition that follows operating within the legal-religious framework Moses established.
-
-### The classical Hebrew prophets
-
-The classical Hebrew prophets of the divided monarchy, the exile, and the post-exilic period — **Samuel**, **Nathan**, **Elijah**, **Elisha**, **Isaiah**, **Jeremiah**, **Ezekiel**, **Daniel**, and the **Twelve Minor Prophets** — represent the operational continuation of the prophetic institution after the wilderness period of direct intervention had ended. Each receives more or less extended treatment in dedicated entries; what matters here is the structural progression. Samuel and Nathan operate at the founding of the monarchy; Elijah and Elisha operate during the divided-monarchy period of religious crisis with the Ba'al cult; Isaiah, Jeremiah, and Ezekiel are the Major Latter Prophets, with their substantial books preserving the most theologically and historically rich content; Daniel preserves the foundational apocalyptic-prophetic content; the Twelve Minor Prophets cover the broader pre-exilic, exilic, and post-exilic periods.
-
-**Elijah's** status warrants brief specific treatment. Genesis 5:24 records that Enoch "walked with Elohim, and he was not, for Elohim took him"; 2 Kings 2:11 records that Elijah was taken up to heaven in a chariot of fire (*rekev esh*) with horses of fire (*susei esh*). The framework reads both Enoch and Elijah as having been taken to the Elohim home world rather than having died — translation events that the Hebrew Bible preserves in the visual vocabulary appropriate to its period. Elijah's expected return at the messianic age (Malachi 4:5–6, treated in Jewish tradition as the basis for the Passover seder's "cup of Elijah" custom) is consistent with the framework's reading of his current status on the home world.
-
-### Buddha
-
-**Buddha** (Siddhartha Gautama, c. 6th–5th century BCE; Age of Aries late period) is the principal Indian-tradition prophetic figure. The framework's reading registers Buddha as part of the alliance's pluriform strategy — the cultivation of multiple cultural traditions in parallel, against the eventual Piscean-age universal-distribution mission. The Buddha's specific contribution, on the framework's reading, was the development of a tradition with substantial moral and psychological depth (the Four Noble Truths, the Eightfold Path, the elaborate Abhidharma tradition) but with a deliberately non-theistic framing — a tradition that would prove particularly compatible with eventual scientific reception, since it did not require commitment to specific theological claims that scientific development might problematize. The Buddhist tradition's treatment of the Buddha as awakened teacher rather than as prophet in the strict sense is, on the framework's reading, a feature of the tradition's specific content rather than a contradiction of the prophetic-commissioning structure.
-
-### Zoroaster
-
-**Zoroaster** (Zarathushtra, conventionally dated 6th century BCE though some traditions place him earlier; Age of Aries) is the founder-prophet of the Persian tradition. The framework's reading of Zoroaster is similarly tied to the alliance's pluriform strategy, with the Persian tradition's specific contribution being the development of substantial eschatological and ethical content (the Frashokereti renewal, the Saoshyant savior figure, the elaborate angelology and demonology) that would substantially influence subsequent Jewish, Christian, and Islamic traditions. The Persian magi, the tradition Zoroaster founded, would later play a specific role in the Jesus narrative — the "wise men from the east" of Matthew 2 are read by the framework as Persian magi who recognized the inaugural Piscean-age figure through the prophetic tradition Zoroaster had transmitted.
-
-### Jesus of Nazareth
-
-**Jesus of Nazareth** (1st century CE; inaugural figure of the Age of Pisces) is the central Piscean-age prophetic figure and the subject of the framework's most operationally specific treatment. Jesus's hybrid biology, his conception through alliance-mediated insemination of Mary, his upbringing in Egypt during the Herodian period, his ministry across the Galilee and Judea, the events of his passion and resurrection, and his current status on the home world are all developed in detail in the [Jesus](../jesus/) entry. What matters here is that the framework treats Jesus as the inaugural Piscean-age prophet — the figure whose mission opened the precessional age that the religious-vocabulary phase of the prophetic institution would carry to its conclusion.
-
-### Muhammad
-
-**Muhammad** (c. 570–632 CE; Age of Pisces) is a Piscean-age prophetic figure, seated at Yahweh's table in the canon (ETTMTTP-2:64), and the bearer of the parallel mission to the Arabian and broader non-Christian world. The framework's reading treats Muhammad as the operational counterpart of Jesus — different cultural context, different mission specifics, structurally similar position within the Piscean-age intervention. The Qur'anic revelation, delivered across approximately twenty-three years of Muhammad's prophetic ministry (610–632 CE), is the principal textual product of his mission. The framework reads Muhammad's own self-designation as the *Khatam an-Nabiyyin* (Q 33:40), the Seal of the Prophets, as preserving an accurate operational fact: the religious-prophetic phase of the alliance's contact was concluded with him, with the next prophetic phase (the Aquarian, opening with Raël) operating on different principles.
-
-### Late-Piscean founder-prophets
-
-Three nineteenth-century founder-figures come up in the corpus's discussion. Only one of them is named in the canon, and only in Raël's commentary voice.
-
-**Joseph Smith** (1805–1844; late Age of Pisces) is the founder-prophet of the Latter-day Saint tradition. He is named by Raël, in his commentary, among the envoys of the creators (LWTE-3:27); he has no seat at the table and no ordinal, and the canon says nothing of his mission's content. The corpus records the resemblances between LDS scripture and the canon as resemblance only (see [Joseph Smith](../joseph-smith/)).
-
-**The Bab** (Sayyid Ali Muhammad Shirazi, 1819–1850) and **Bahá'u'lláh** (Mírzá Ḥusayn-`Alí Núrí, 1817–1892) are the founder-prophets of the Bábí and Bahá'í traditions. The canon does not name them; they belong to the comparative material. Their tradition teaches that the prophetic tradition has been pluriform across cultures, that the various Manifestations of God have appeared progressively across history, and that the time is approaching for a more unified planetary religious framework. The Bahá'í tradition's theological content resembles several aspects of the framework's reading, with the principal differences concerning the underlying ontology (the Bahá'í Manifestations are theologically elevated; the framework's prophets are biological humans operationally connected to the alliance).
-
-### Raël
-
-**Raël** (Claude Vorilhon, b. 1946; inaugural figure of the Age of Aquarius) is the recipient of the contact at Clermont-Ferrand in 1973 and the messenger of the framework's primary source material. Raël's specific position — as biological son of Yahweh, as the first scientifically-vocabulary-delivering prophet, as the inaugural figure of the Aquarian-age phase — is treated in the *Aquarian transformation* sub-section above and in his dedicated entry.
-
-### The unnamed prophets
-
-The canon gives roughly forty at the table and names only a few of them; the figures above, canon-named and candidates together, account for considerably fewer than forty. Other prophets — figures from cultural traditions whose names the source material has not specified, or figures whose prophetic status the source material has not disclosed — are part of the total. The framework cannot enumerate the complete list. What it can affirm is that the institution has been broader than any single religious tradition has preserved memory of.
-
-## Application across the corpus
-
-The framework's prophet concept is deployed across the corpus in several specific applications.
-
-### The pluriform strategy
-
-The framework reads the alliance's prophetic operations as deliberately pluriform — the cultivation of multiple cultural traditions in parallel rather than the propagation of a single unified message through a single tradition. The Hebrew prophetic tradition, the Indian Buddhist tradition, the Persian Zoroastrian tradition, the Arabian Islamic tradition, the various non-Abrahamic prophetic figures across the unnamed forty: each carries its own version of the broader content, framed in the cultural vocabulary appropriate to its specific moment, contributing to the cumulative preparation of humanity for the recognition that becomes possible only at the close of Pisces.
-
-The pluriform reading distinguishes the framework's position from both the exclusivist religious traditions (which typically recognize their own prophetic line as unique or supreme) and the syncretist religious traditions (which typically collapse the differences across traditions in favor of a unified spiritual essence). The framework's reading is that the differences across traditions are real, are deliberate, and are operationally meaningful — each tradition was prepared for a specific cultural moment with content the alliance judged appropriate for that moment, and the cumulative result across the prophetic tradition is fuller than any single tradition alone preserves.
-
-### The closing of the religious-prophetic phase
-
-The framework's reading of the Apocalypse (treated in the [Apocalypse](../apocalypse/) entry) identifies the contemporary period as the period during which the religious-vocabulary phase of the prophetic mission has been concluded. The prophetic institution is therefore closed in its religious form, with the Aquarian-age scientific-prophetic phase operating on different principles. The Apocalypse and the Prophet concepts are interconnected: the Apocalypse is the period during which the religious-prophetic content becomes transparent to scientific-vocabulary disclosure; the Prophet category is what the religious-prophetic phase consisted of and what the Aquarian phase has transformed.
-
-### False prophets
-
-The Raëlian source material identifies "false prophets" as a specific category of figures appearing during the Apocalypse, with the criterion being structural rather than doctrinal: a false prophet is someone who claims prophetic authority in the contemporary period while continuing to operate in the religious vocabulary that the earlier ages required and the present age has superseded. The category is treated more fully in the [Apocalypse](../apocalypse/) entry; what matters here is that it is a corollary of the framework's prophet concept — defined by mismatch with the prophetic institution's actual current state rather than by disagreement with any specific doctrinal content.
-
-### The continuing alliance contact
-
-The framework's reading of the prophetic institution implies that the alliance's contact with humanity, while transformed in its religious-vocabulary phase, continues in the contemporary period. Raël is the principal known channel; whether other channels operate alongside is open. The mechanism by which the alliance currently maintains contact in the period between the close of the religious-prophetic phase and the open return at the embassy is not specified in the source material with full clarity. The framework treats this as a genuine open question rather than as a settled matter.
-
-## Distinguishing from adjacent concepts
-
-The framework's prophet concept stands in distinguishable relationship to a number of structurally similar concepts found across religious and cultural traditions. Specifying these distinctions clarifies what the framework's prophet actually is and isn't.
-
-### Prophet vs. Apostle
-
-The **Apostle** (Greek *apostolos*, "one sent forth") is a specifically Christian category for the Twelve disciples of Jesus and (with debated qualification) Paul of Tarsus, treated in the New Testament as those personally commissioned by Jesus to extend his mission. The apostolic commission is structurally specific: the Twelve were chosen by Jesus during his earthly ministry; Paul received his commission through the Damascus-road vision (Acts 9). Apostolic authority in subsequent Christian tradition is the basis of episcopal succession in the Catholic, Orthodox, and Anglican traditions.
-
-The framework's prophet category is broader than and structurally distinct from the apostle category. Prophets are alliance-commissioned messengers across the entire post-creation period; apostles are the specifically Christian category for those commissioned by Jesus. Some prophets are also apostles in the Christian-categorical sense (Paul, on the framework's reading, is plausibly a prophet in the framework's sense — the Damascus-road event is read as alliance contact); but the categories are not co-extensive. The framework does not require the apostle category to do any structural work; the category is internal to Christian theological development of the prophetic role.
-
-### Prophet vs. Oracle
-
-The **Oracle** (Greek *manteion* or *chrēstērion*; the principal practitioner is the *mantis*) is a specifically Greek category for the human spokesperson at a divinatory site — most famously the Pythia at Delphi, the priestess at Dodona, the Sibyls at various sites. The oracular role is distinct from the prophetic in several ways: the oracle typically delivers responses to specific questions posed by inquirers rather than initiating communication; the oracle's social role is institutional (attached to a specific divinatory site with established procedures) rather than charismatic-personal; the oracular communication is typically immediate-situational rather than carrying broader historical-eschatological content.
-
-The framework's reading registers the oracle category as preserving genuine alliance-contact content in a specific institutional form. The Delphic oracle's accurate predictions across centuries are not, on the framework's reading, simple cultural tradition; the institution may have had genuine alliance involvement at some periods, with the Pythia functioning as a specific kind of alliance-contact recipient. But the category is structurally distinct from the prophetic category: oracles operate by inquiry-response rather than by mission-commissioning, and the content delivered is typically situational rather than eschatological.
-
-### Prophet vs. Sage
-
-The **Sage** (Sanskrit *rishi*, Greek *sophos*, Hebrew *chakham*) is a category found across multiple traditions for the figure whose wisdom is internal to themselves rather than received from external source. Hindu rishis, Greek philosophers (the Seven Sages of Greek tradition), Hebrew wisdom-tradition figures (Solomon, the authors of the wisdom literature in Proverbs, Ecclesiastes, and Job), Confucian junzi, and various other sage categories share the structural feature that the wisdom is the figure's own — the product of personal cultivation, philosophical reflection, or accumulated experience.
-
-The prophetic category is structurally distinct: the prophet's content is *received* from the alliance rather than *generated* by the prophet's own cultivation. The Hindu rishi category sits closer to the prophetic — the rishis received the Vedas from non-human source — but the Hindu tradition treats this reception as a kind of perception of eternal truth rather than as commissioning by an external agent. The prophetic category is therefore distinguishable: prophet = commissioned messenger; sage = wisdom-figure whose wisdom is their own. Some figures might combine both roles (Solomon, traditionally treated as prophet and sage; Krishna in his Bhagavad Gita teaching role), but the categorical distinction is clear.
-
-### Prophet vs. Mystic
-
-The **Mystic** is a category for the figure whose religious experience is principally unitive — direct experiential union with the divine — rather than communicative. The Christian mystical tradition (from Pseudo-Dionysius through Meister Eckhart, Teresa of Ávila, John of the Cross) emphasizes the unitive experience; the Sufi mystical tradition (from al-Hallaj through Ibn al-ʿArabī, Rumi) emphasizes similar unitive content; the Hindu mystical traditions (the Upanishadic *atman-Brahman* identification, the bhakti devotional traditions, the Advaita Vedanta tradition) develop the unitive experience along their own lines; Jewish kabbalistic traditions develop a complex mystical theology with both unitive and visionary elements.
-
-The framework's prophet category is structurally distinct from the mystic category. The mystic's experience is principally about the figure's own spiritual condition; the prophet's role is principally about content to be transmitted to others. The framework does not treat the mystical-tradition figures (Eckhart, Teresa, Rumi, etc.) as prophets in its specific sense, even where their mystical content is rich and historically influential. Some prophetic figures may have had mystical experiences alongside their prophetic mission, but the prophetic role is operational rather than experiential.
-
-### Prophet vs. Magician
-
-The **Magician** in the ancient Near Eastern context — particularly the Persian *magus* tradition, from which the English word *magician* derives — was a priestly-scientific class with substantial astronomical, ritual, and divinatory expertise. The Greek *magoi* of Matthew 2 (the "wise men from the east" who recognize the infant Jesus) are Persian magi in this technical sense — members of the priestly class whose tradition Zoroaster founded. The medieval European *magus* category (the figure of esoteric learning, ceremonial magic, and natural-philosophical investigation) develops from this earlier sense, with figures including Hermes Trismegistus and the various Renaissance magi (Pico, Ficino, Bruno, Dee).
-
-The framework's prophet category is structurally distinct from the magus category, though there are interesting overlaps. The magus is a member of a priestly-scientific class with institutional status; the prophet is an individually commissioned messenger. The Matthew 2 magi recognize Jesus through their astronomical-prophetic tradition (the star they followed is read by some interpreters as a precessional or astrological signature), but they are not themselves prophets in the framework's sense — they are recipients of the prophetic tradition in the technical sense rather than commissioned messengers in their own right.
-
-### Prophet vs. Founder of religion
-
-The **Founder of religion** is a category for the figure whose teaching gave rise to a distinct religious tradition. Many founder-figures are also prophets in the framework's sense (Moses, Jesus, Muhammad, Buddha, Zoroaster, Joseph Smith, Bahá'u'lláh — all are both prophets and founders of major religious traditions). But the categories are not identical: some founders are not prophets in the framework's sense (the various reformers, sectarian innovators, and tradition-modifiers who established new religious movements without alliance commissioning); and some prophets are not founders in the strict sense (Adam, Noah, Abraham, the Hebrew classical prophets — figures whose missions extended existing traditions rather than founding new ones).
-
-The framework's reading is that the figures it discusses include both founder-prophets (those whose missions established new traditions) and non-founder prophets (those whose missions operated within existing traditions). The Hebrew classical prophets are predominantly non-founders; the inaugural figures of the major religious traditions (Moses for the Mosaic tradition, Buddha for Buddhism, Zoroaster for Zoroastrianism, Jesus for Christianity, Muhammad for Islam, Joseph Smith for Mormonism, Bahá'u'lláh for the Bahá'í faith, Raël for the Aquarian-age tradition) are predominantly founders.
-
-### Prophet vs. Charismatic figure
-
-The **Charismatic figure** in the Weberian sociological sense is a leader whose authority derives from personal charisma — extraordinary personal qualities recognized by followers — rather than from traditional or rational-legal authority structures. Max Weber's *Economy and Society* treats charismatic authority as one of the three principal types of authority and identifies the charismatic figure as a recurring sociological type across cultures and periods. Modern charismatic figures range across religious leaders (the founders of new religious movements), political leaders (revolutionary figures whose authority derives from personal magnetism), and various other contexts.
-
-The framework's prophet category overlaps with but is distinct from the charismatic figure category. Many prophets are also charismatic figures in the Weberian sense — their followers recognize them as bearers of extraordinary authority through personal qualities. But the framework's prophet category is operationally specific (alliance commissioning) rather than sociologically defined (recognized charismatic authority). Many charismatic figures are not prophets in the framework's sense (the various twentieth-century charismatic political and religious leaders whose authority is real but whose alliance commissioning is doubtful or absent); and the framework's named prophets are prophets regardless of whether their immediate cultural context recognized their charismatic authority (some prophets were rejected by their immediate audiences).
-
-## Modern reinterpretations
-
-The prophetic role and the prophetic literature have been major subjects of modern theological, philosophical, and academic engagement across the twentieth and twenty-first centuries.
-
-### Jean Sendy on prophecy
-
-**Jean Sendy**'s engagement with prophecy is developed across his broader corpus, with specific treatments in *Ces dieux qui firent le ciel et la terre* (1969) and *L'Ère du Verseau* (1970). Sendy reads the prophetic literature — particularly the Hebrew Bible's *Nevi'im* and the Book of Revelation — as preserving substantial alliance-contact content in vision form. His specific contributions to prophetic interpretation include the precessional reading of the Aquarian-age transition (which the framework adopts), the reading of the prophetic literature as a body of operational content rather than as supernatural prediction, and the broader framework within which the prophetic institution can be understood as a historical mechanism rather than as a category of religious experience.
-
-Sendy's approach is philological and comparative-historical rather than revelatory; he reaches the framework's reading from textual analysis without recourse to revelatory testimony. His treatment of prophecy is the principal scholarly antecedent of the corpus's adopted reading, alongside the Raëlian source material that develops the corpus's specific framework.
-
-### Abraham Joshua Heschel: *The Prophets* (1962)
-
-**Abraham Joshua Heschel** (1907–1972), the Polish-American Jewish theologian and philosopher, produced in *The Prophets* (1962, expanded from his 1936 doctoral dissertation) the most influential modern theological-philosophical engagement with Hebrew prophecy. Heschel argues that the prophets are characterized by their participation in the divine *pathos* — the divine emotional-volitional response to human action. The prophet's consciousness is, on Heschel's reading, *sympathy with the divine pathos*: an experiential resonance with God's concern for human history, justice, and faithfulness.
-
-Heschel's reading treats prophecy as principally a category of religious-experiential consciousness rather than as an operational role. The prophet, for Heschel, is the figure who experiences God's involvement with the world from the inside — who feels what God feels about human action and proclaims this experience to the human community. The framework's reading shares Heschel's recognition that prophecy is structurally distinct from ordinary religious experience and that the prophetic content is genuinely received from a non-prophet source, but reframes the underlying ontology: the prophet's "participation in divine pathos" is, on the framework's reading, a real experiential dimension of the prophetic role, but the underlying source of the experience is operational alliance contact rather than metaphysical divine emotion.
-
-The framework treats Heschel's work as the most substantial modern theological treatment of the phenomenology of prophecy and as compatible with the framework's reading at the experiential-phenomenological level while differing on the underlying ontology.
-
-### Joseph Blenkinsopp: *A History of Prophecy in Israel* (1996)
-
-**Joseph Blenkinsopp**, the English-American biblical scholar, produced in *A History of Prophecy in Israel* (1983, revised edition 1996) the standard modern historical-critical treatment of Hebrew prophecy. Blenkinsopp's approach is principally historical-reconstructive: he traces the development of Hebrew prophecy across the pre-exilic, exilic, and post-exilic periods, treating the prophetic literature as the product of specific social and political contexts.
-
-Blenkinsopp's reconstruction includes detailed treatment of the prophetic guilds, the relationship between prophets and the monarchic-priestly establishments, the various forms of prophetic speech (oracle, vision, sign-act, narrative), and the redactional history of the prophetic books. The framework's reading is consistent with Blenkinsopp's historical-critical observations at the textual and contextual level — the framework does not deny that the prophetic books were composed and redacted across specific historical periods, that the prophets operated in specific social contexts, or that the prophetic literature reflects the cultural conditions of its compositional moment. The framework's reframing concerns the underlying ontology: the prophetic content's source is operational alliance contact, not the religious imagination or social experience of the prophets themselves.
-
-### Robert R. Wilson: *Prophecy and Society in Ancient Israel* (1980)
-
-**Robert R. Wilson**'s *Prophecy and Society in Ancient Israel* (1980) is the foundational sociological treatment of Hebrew prophecy. Wilson uses anthropological models — particularly the comparative study of intermediation and possession in non-Western cultures — to analyze Hebrew prophecy as a structured social role. His distinction between "central" prophets (those operating within established religious institutions) and "peripheral" prophets (those operating from marginal social positions) provides analytical tools for understanding the social location of various Hebrew prophets.
-
-Wilson's approach converges interestingly with the framework's institutional reading from a different methodological starting point. Both treat prophecy as a structured social role rather than as a purely individual religious experience; both recognize that the prophetic institution has specific operational features (selection criteria, social location, communication mechanisms, social effects). The framework's reading differs from Wilson's in its reframing of the underlying source of the prophetic content (alliance contact rather than the religious imagination of the prophets), but the institutional analysis is largely compatible.
-
-### Comparative-religion treatments
-
-The comparative-religion literature on prophecy has produced substantial modern engagement. **Johannes Lindblom**'s *Prophecy in Ancient Israel* (1962) is an earlier foundational work emphasizing the religious-experiential dimension. **Klaus Koch**'s *The Prophets* (2 vols., 1982–84) treats the prophetic books in their literary and historical context. **Marvin Sweeney**'s *The Prophetic Literature* (2005) provides a comprehensive recent overview. The various **Anchor Bible Dictionary** and **New Interpreter's Bible** entries on prophecy and the individual prophetic books represent the standard reference treatments.
-
-Across the comparative-religion field more broadly, **Mircea Eliade**'s treatments of prophetic figures across cultures (particularly in *Patterns in Comparative Religion*, 1958, and various essays) provide a phenomenological-comparative framework. **Walter J. Ong**'s work on orality and the prophetic word develops the communication-theoretical dimension. The contemporary comparative-religion field treats prophecy as one of several distinguishable religious roles found across traditions, with substantial scholarly attention to the cross-cultural variations and structural features.
-
-### The Bahá'í scholarly engagement
-
-The Bahá'í scholarly literature on the Manifestations of God provides the most systematic modern reinterpretive engagement with prophecy as a transhistorical and transcultural category. **Peter Smith**'s *An Introduction to the Baha'i Faith* (2008), **Adib Taherzadeh**'s *The Revelation of Bahá'u'lláh* (4 vols., 1974–87), and the various works of Bahá'í scholars including Nader Saiedi and Christopher Buck develop the theology of the Manifestations with substantial philosophical and historical depth. The Bahá'í reading shares with the framework's reading the pluriform, transhistorical structure of the prophetic tradition — the recognition that the prophetic figures across cultures form a coherent line of progressive revelation. The principal differences concern the underlying ontology (the Bahá'í Manifestations are theologically elevated; the framework's prophets are biological humans operationally connected to the alliance) and the specific list of recognized figures.
-
-### The framework's relationship to the broader landscape
-
-The corpus's reading is positioned within this landscape as follows: aligned with Sendy's textual-philological work as the principal scholarly antecedent; engaging Heschel's phenomenological-theological work while reframing the underlying ontology; consistent with the historical-critical scholarship on the prophetic literature at the textual and contextual level; convergent with Wilson's institutional sociological analysis from a different methodological starting point; partially aligned with the Bahá'í pluriform reading while differing on the ontology; and contributing to the broader comparative-religion conversation about prophecy as a transcultural religious-operational category. The framework's reading is its own — distinct from each of these — but engages each seriously rather than dismissively.
-
-## See also
-
-- [Yahweh](../yahweh/)
-- [The Alliance](../the-alliance/)
-- [Adam and Eve](../adam-and-eve/)
-- [Noah](../noah/)
-- [Abraham](../abraham/)
-- [Moses](../moses/)
-- [Elijah](../elijah/)
-- [Ezekiel](../ezekiel/)
-- [Jesus](../jesus/)
-- [Muhammad](../muhammad/)
-- [Raël](../rael/)
-- [Council of the Eternals](../council-of-the-eternals/)
-- [Planet of the Eternals](../elohim-home-planet/)
-- [Apocalypse](../apocalypse/)
-- [Embassy](../embassy/)
-- [Age of Aries](../../timeline/age-of-aries/)
-- [Age of Pisces](../../timeline/age-of-pisces/)
-- [Age of Aquarius](../../timeline/age-of-aquarius/)
-- [Doubled Signature](../doubled-signature/)
-- [List of Prophets and Religions](../list-of-prophets-and-religions/)
-
-## References
-
-Vorilhon, Claude (Raël). *The Book Which Tells the Truth* (1974); collected in *Message from the Designers*.
-
-Vorilhon, Claude (Raël). *Extraterrestrials Took Me to Their Planet* (1976); collected in *Message from the Designers*.
-
-Vorilhon, Claude (Raël). *Let's Welcome the Extraterrestrials* (1979); collected in *Message from the Designers*.
-
-Sendy, Jean. *Ces dieux qui firent le ciel et la terre*. Robert Laffont, 1969. English: *Those Gods Who Made Heaven and Earth*. Berkley, 1972.
-
-Sendy, Jean. *L'Ère du Verseau*. Robert Laffont, 1970. English: *The Coming of the Gods*. Berkley, 1973.
-
-*Biblia Hebraica Stuttgartensia*. Deutsche Bibelgesellschaft, 4th rev. ed., 1997.
-
-Heschel, Abraham Joshua. *The Prophets*. Harper & Row, 1962.
-
-Blenkinsopp, Joseph. *A History of Prophecy in Israel*. Westminster John Knox, rev. ed., 1996.
-
-Wilson, Robert R. *Prophecy and Society in Ancient Israel*. Fortress, 1980.
-
-Lindblom, Johannes. *Prophecy in Ancient Israel*. Fortress, 1962.
-
-Koch, Klaus. *The Prophets*, 2 vols. Fortress, 1982–84.
-
-Sweeney, Marvin A. *The Prophetic Literature*. Abingdon, 2005.
-
-Maimonides, Moses. *The Guide for the Perplexed*. Trans. Shlomo Pines. University of Chicago Press, 1963.
-
-Aquinas, Thomas. *Summa Theologiae* II-II, qq. 171–174.
-
-Esposito, John L. *Islam: The Straight Path*. Oxford, 5th ed., 2016.
-
-Smith, Peter. *An Introduction to the Baha'i Faith*. Cambridge, 2008.
-
-Taherzadeh, Adib. *The Revelation of Bahá'u'lláh*. 4 vols. George Ronald, 1974–87.
-
-Eliade, Mircea. *Patterns in Comparative Religion*. Sheed & Ward, 1958.
-
-Weber, Max. *Economy and Society*. University of California Press, 1978.
-
-Brown, Francis, S. R. Driver, and Charles A. Briggs. *A Hebrew and English Lexicon of the Old Testament* (BDB). Oxford, 1907.
-
-*The Hebrew and Aramaic Lexicon of the Old Testament* (HALOT), Koehler-Baumgartner. Brill, 2001.
-
-"Prophet." *Encyclopaedia Britannica*. <https://www.britannica.com/topic/prophet>
-
-"Prophecy." *Encyclopaedia Britannica*. <https://www.britannica.com/topic/prophecy>
-
-"Prophet." *Wikipedia*. <https://en.wikipedia.org/wiki/Prophet>
-
-"Prophets and Prophecy." *Jewish Encyclopedia*. <https://www.jewishencyclopedia.com/articles/12389-prophets-and-prophecy>
-
-"Nabi." *Wikipedia*. <https://en.wikipedia.org/wiki/Nabi>
-
-"Khatam an-Nabiyyin." *Wikipedia*. <https://en.wikipedia.org/wiki/Khatam_an-Nabiyyin>
-
-"Manifestation of God." *Bahaiteachings.org*. <https://bahaiteachings.org/manifestations-of-god/>
+Jeremiah 36 tells how one of the prophetic books arose: the prophet dictates to the scribe Baruch, the king burns the scroll piece by piece, and Jeremiah dictates it again with additions ({% <libref book="jeremiah" chapter={36} verse={4}> %}Jeremiah 36:4–32{% </libref> %}).
+Scholars assume that later scribes went on expanding and arranging such collections for centuries, above all after the Babylonian exile.
+The prophets of the books and the prophets of history are therefore separate questions.{{ <cite id="2" text="[2]" title="Nissinen, Prophecy and Omen Divination" /> }}
+Outside the Bible, two of the Hebrew letters on potsherds found at Lachish mention a prophet.{{ <cite id="3" text="[3]" title="Stökl, navi, Semantics of Ancient Hebrew Database" /> }}
+
+## In later Judaism
+
+The historian Josephus wrote in the first century CE that there had been no “exact succession of prophets” since the Persian king Artaxerxes, and that later books therefore had less authority.{{ <cite id="14" text="[14]" title="Josephus, Against Apion" /> }}
+The Babylonian Talmud says that after the deaths of Haggai, Zechariah and Malachi the holy spirit departed from Israel, leaving only the *bat kol*, a voice from heaven.{{ <cite id="15" text="[15]" title="Sanhedrin 11a" /> }}
+The Talmud scholar Ephraim Urbach argued that this was a later ruling of the rabbis, and that many Jews of the Second Temple period still recognized prophets.{{ <cite id="1" text="[1]" title="Swails, When Did Prophecy Cease?" /> }}
+He was nevertheless slow to rank later prophets with the biblical ones.
+Others, among them the biblical scholars Yehezkel Kaufmann and Benjamin Sommer, hold that the later forms were lesser, so that prophecy in its full sense had indeed ceased.
+L. Stephen Cook, in a study of the whole debate published in 2011, concluded that Jews of that period did on the whole believe prophecy to have ended under the Persians, though he modified the traditional reading of the sources.{{ <cite id="35" text="[35]" title="Cook, Cessation of Prophecy" /> }}
+
+The Talmud counts forty-eight prophets and seven prophetesses.
+It names the women as Sarah, Miriam, Deborah, Hannah, Abigail, Huldah and Esther.
+There had been many more, it adds, but only prophecies needed by later generations were written down.{{ <cite id="16" text="[16]" title="Megillah 14a" /> }}
+
+The philosopher Moses Maimonides (1138–1204) explained prophecy as an emanation from God that reaches first the reason and then the imagination.
+It requires a perfected mind, character and imagination, and God may still withhold it from a person who has all three.{{ <cite id="17" text="[17]" title="Maimonides, Guide" /> }}
+
+## In Christianity
+
+The New Testament presents {% <wiki slug="jesus"> %}Jesus{% </wiki> %} as a prophet and as more than one.
+His followers call him “a prophet mighty in deed and word” ({% <libref book="luke" chapter={24} verse={19}> %}Luke 24:19{% </libref> %}), and Peter applies to him the promise of a prophet like Moses ({% <libref book="acts" chapter={3} verse={22}> %}Acts 3:22{% </libref> %}).
+The Letter to the Hebrews sets him above the line: God spoke of old “in the prophets”, but now “in \[his\] Son” ({% <libref book="hebrews" chapter={1} verse={1}> %}Hebrews 1:1–2{% </libref> %}).
+
+The first churches had prophets of their own.
+Agabus foretells a famine ({% <libref book="acts" chapter={11} verse={28}> %}Acts 11:28{% </libref> %}), and four daughters of Philip prophesy ({% <libref book="acts" chapter={21} verse={9}> %}Acts 21:9{% </libref> %}).
+Paul ranks prophets second after apostles ({% <libref book="1-corinthians" chapter={12} verse={28}> %}1 Corinthians 12:28{% </libref> %}).
+Their speech serves “edification, and exhortation, and consolation”, and the others present are to judge it ({% <libref book="1-corinthians" chapter={14} verse={3}> %}1 Corinthians 14:3{% </libref> %}, {% <libref book="1-corinthians" chapter={14} verse={29}> %}29{% </libref> %}).
+
+The *Didache*, an early church manual, gives practical tests.
+A traveling apostle who stays three days or asks for money is “a false prophet”, and “not every one who speaks in the Spirit is a prophet; but only if he holds the ways of the Lord”.{{ <cite id="18" text="[18]" title="Didache 11" /> }}
+In the second century Montanus and two women, Priscilla and Maximilla, prophesied in Phrygia, in today's Turkey.
+Their opponents objected above all to the manner, arguing that a true prophet does not speak in ecstasy.{{ <cite id="19" text="[19]" title="Eusebius, Church History 5" /> }}
+
+Whether the gift lasted became a matter of dispute.
+The preacher John Chrysostom (died 407) said that the gifts Paul describes “then used to occur but now no longer take place”.{{ <cite id="37" text="[37]" title="Chrysostom, Homily 29" /> }}
+In the 13th century the theologian Thomas Aquinas defined prophecy first of all as knowledge, given by a divine light, of things beyond natural reason; announcing them comes second.
+He held that people with the spirit of prophecy had never been lacking, “not indeed for the declaration of any new doctrine of faith, but for the direction of human acts”.{{ <cite id="36" text="[36]" title="Aquinas, Summa Theologiae" /> }}
+
+Protestants are divided on the same question.
+The Princeton theologian Benjamin Warfield argued in 1918 that the miraculous gifts, prophecy among them, were “part of the credentials of the Apostles” and “necessarily passed away” with the apostolic church.{{ <cite id="38" text="[38]" title="Warfield, Counterfeit Miracles" /> }}
+Pentecostal churches, which spread around the world after a revival in Los Angeles in 1906, believe that these gifts have been restored, and prophesying was part of nearly every early meeting.
+The charismatic movement carried similar worship into other churches from the 1960s.{{ <cite id="39" text="[39]" title="Anderson, Pentecostal and Charismatic Christianity" /> }}
+Its teachers mostly rank such prophecy below the Bible in authority, as the evangelical theologian Wayne Grudem reported in 1988.{{ <cite id="40" text="[40]" title="Grudem, Why Christians Can Still Prophesy" /> }}
+
+## In Islam
+
+The Qur'an places {% <wiki slug="muhammad"> %}Muhammad{% </wiki> %} at the end of a long series of prophets that includes Noah, Abraham, Moses and Jesus.
+Every nation has had its messenger ({% <libref book="quran" chapter={10} verse={47}> %}10:47{% </libref> %}), each speaking “with the language of his folk” ({% <libref book="quran" chapter={14} verse={4}> %}14:4{% </libref> %}).
+Some are named and others are not ({% <libref book="quran" chapter={40} verse={78}> %}40:78{% </libref> %}), and believers “make no distinction between any of His messengers” ({% <libref book="quran" chapter={2} verse={285}> %}2:285{% </libref> %}).{{ <cite id="the-qur-an" text="[20]" title="Qur’an" /> }}
+Twenty-five are mentioned by name, most of them known from the Bible, with others such as Hud and Salih.{{ <cite id="44" text="[44]" title="Wheeler, Prophets" /> }}
+
+Some scholars, Muslim and other, have held the two titles to be interchangeable, but many distinguish them.{{ <cite id="43" text="[43]" title="Waldman and Lawrence, Nubūwah" /> }}
+In a common formula every *rasūl* is a *nabī*, but not every *nabī* is a *rasūl*, because the messenger brings a new law and the prophet confirms an earlier one.{{ <cite id="5" text="[5]" title="Long, Rasūl and Nabī" /> }}
+Counts of all the prophets range from one thousand to 224,000; a well-known figure is 124,000.{{ <cite id="43" text="[43]" title="Waldman and Lawrence, Nubūwah" /> }}{{ <cite id="44" text="[44]" title="Wheeler, Prophets" /> }}
+
+One verse calls Muhammad “the messenger of Allah and the Seal of the Prophets” ({% <libref book="quran" chapter={33} verse={40}> %}33:40{% </libref> %}).
+Muslims generally understand this to mean the last prophet.
+The Islamic studies scholar Yohanan Friedmann found traces in early Arabic literature of other readings, and concluded that this one was not necessarily the earliest.
+Uri Rubin, a scholar of the Qur'an at Tel Aviv University, replied that the seal means both confirmation and finality, and that the idea of a last prophet is already Qur'anic.{{ <cite id="21" text="[21]" title="Rubin, The Seal of the Prophets" /> }}
+
+The Ahmadiyya movement, founded in the Punjab in 1889, understands the finality differently.
+Its founder, Mirza Ghulam Ahmad, taught that after Muhammad no prophet will bring a new book or law, but that a prophet without a new law may still appear, and he said that God had called him one.
+Sunni scholars rejected the claim, and in 1974 a constitutional amendment in Pakistan declared the Ahmadis to be non-Muslims.{{ <cite id="45" text="[45]" title="Friedmann, Aḥmadiyah" /> }}
+
+## Later messengers
+
+Mani, who founded Manichaeism in third-century Mesopotamia, saw prophecy as one message sent to different lands.
+The scholar al-Bīrūnī, writing about 1000 CE, quotes the book he wrote for the Persian king Shapur.
+Wisdom, it says, was brought in one age “by the messenger, called Buddha, to India, in another by Zaradusht to Persia, in another by Jesus to the West”, and now by Mani himself to Babylonia; Zaradusht is Zoroaster.
+Al-Bīrūnī adds that Mani called himself the seal of the prophets.{{ <cite id="22" text="[22]" title="al-Bīrūnī, Chronology" /> }}
+
+For Latter-day Saints prophecy is a present office.
+A revelation of 1830 names {% <wiki slug="joseph-smith"> %}Joseph Smith{% </wiki> %} “a seer, a translator, a prophet”,{{ <cite id="doctrine-and-covenants" text="[23]" title="Doctrine and Covenants 21" /> }} and the president of the church is still sustained as “prophet, seer, and revelator”.{{ <cite id="24" text="[24]" title="Latter-day Saint teaching on prophets" /> }}
+The Book of Mormon ranks the seer higher: “a seer is a revelator, and a prophet also” ({% <libref book="mosiah" chapter={5} verse={9}> %}Mosiah 5:9{% </libref> %} in the first edition, now 8:15–16).
+
+The Bahá'í faith speaks of Manifestations of God, among them Abraham, Krishna, Zoroaster, Moses, Buddha, Jesus, Muhammad, the Báb and Bahá'u'lláh.
+Each brings the teaching suited to its time, a process called “progressive revelation”.{{ <cite id="25" text="[25]" title="Bahá'í teaching on Manifestations" /> }}
+
+## Interpretation
+
+Philosophers have long asked what happens in a prophet's mind.
+Baruch Spinoza argued in 1670 that the biblical prophets were endowed “with unusually vivid imaginations, and not with unusually perfect minds”.
+They could teach right conduct, he held, but were no authority on nature or philosophy.{{ <cite id="26" text="[26]" title="Spinoza, Theologico-Political Treatise" /> }}
+
+In the 19th century Protestant scholars such as Bernhard Duhm and Julius Wellhausen made the prophets the creative force of Israel's religion, older and freer than the law.{{ <cite id="12" text="[12]" title="Jacobs and Person, Israelite Prophecy" /> }}{{ <cite id="wellhausen-prolegomena" text="[27]" title="Wellhausen, Prolegomena" /> }}
+Wellhausen called them “awakened individuals”, and wrote that their element is “the storm of the world's history”.{{ <cite id="wellhausen-prolegomena" text="[27]" title="Wellhausen, Prolegomena" /> }}
+The Jewish theologian Abraham Joshua Heschel, in *The Prophets* (1962), described the inner experience instead.
+For him the prophet is a person in sympathy with the “divine pathos”, God's own concern for what human beings do.{{ <cite id="28" text="[28]" title="Kugelman, summary of Heschel" /> }}
+
+The sociologist Max Weber gave a widely quoted definition.
+A prophet is “a purely individual bearer of charisma, who by virtue of his mission proclaims a religious doctrine or divine commandment”.
+A personal call sets the prophet apart from the priest, who holds an office.
+Weber also separated the “ethical” prophet, who demands obedience in the name of a god, as Muhammad did, from the “exemplary” prophet, who shows a way by living it, as the Buddha did.{{ <cite id="29" text="[29]" title="Weber, The Sociology of Religion" /> }}
+
+Recent research has moved away from the lone genius.
+The biblical scholar Robert R. Wilson asks where prophets stood in their society.
+His “central prophets” worked at the royal court or the main sanctuary and helped to keep order, while peripheral ones had authority only with small groups of supporters on the fringes and pressed for reform; a prophet could move from one position to the other.{{ <cite id="34" text="[34]" title="Wilson, Biblical Prophecy" /> }}
+Martti Nissinen, a biblical scholar at the University of Helsinki, treats prophecy as one kind of divination among others: “the transmission of allegedly divine knowledge by non-technical means”, without the reading of livers or stars.
+Its first purpose, in his account, is to declare the divine will at a given moment, usually to a king; prediction comes second.{{ <cite id="2" text="[2]" title="Nissinen, Prophecy and Omen Divination" /> }}
+Israel's prophets then appear beside those of Mari, Assyria and Greece, usually close to a temple.
+The editors of a volume of studies published in 2013 conclude that they “were not isolated charismatic individuals, but intermediaries who functioned within larger cultic settings”.{{ <cite id="12" text="[12]" title="Jacobs and Person, Israelite Prophecy" /> }}
+Nissinen also stresses a difference: Assyrian scribes kept oracles as records and sources, while in Judaism the written words of prophets became scripture, to be interpreted anew.{{ <cite id="2" text="[2]" title="Nissinen, Prophecy and Omen Divination" /> }}
+
+## In Wheel of Heaven
+
+The Raëlian books describe the prophets as people sent by the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}, whom they present as the human creators of life on Earth.
+The first book calls them the creators' “ambassadors” ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={113}> %}3:113{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[30]" title="The Book Which Tells the Truth" /> }}
+In the third, {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %} states their purpose: “We have dictated our messages to the prophets of old, so as to be recognized by men when the time would come for us to show ourselves openly” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={104}> %}2:104{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[31]" title="Let's Welcome the Extraterrestrials" /> }}
+The second describes a meal on the planet of the Eternals, where Jesus, Moses, Elijah, Buddha and Muhammad sit among “the forty or so men and women” who represent the religions; it gives no full list ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={62}> %}2:62–64{% </libref> %}).
+It calls Raël “the last of the prophets before the Judgement” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={121}> %}2:121{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[32]" title="Extraterrestrials Took Me to Their Planet" /> }}
+
+Wheel of Heaven follows this account: {% <claim type="framework" id="woh-claim-0038"> %}the prophets of whom these books speak were people whom the Elohim contacted, instructed and sent, each to a particular people and age{% </claim> %}.
+They carried a record that could be understood only later.
+The traditions themselves name God as the sender, Islam closes the line with Muhammad, and historians explain prophecy as a human institution.
