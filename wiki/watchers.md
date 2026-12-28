@@ -320,7 +320,7 @@ In Ethiopia 1 Enoch stayed in the Bible, and the Watchers with it.
 ### Rabbinic and medieval Judaism
 
 Rabbinic teachers read “the sons of God” as sons of judges or nobles.
-*Genesis Rabbah* reports that Rabbi Shimon ben Yohai cursed anyone who called them angels.{{ <cite id="32" text="[32]" title="Crone, on Genesis Rabbah 26:5" /> }}
+*Genesis Rabbah* reports that Rabbi Simeon ben Yohai cursed anyone who called them sons of God.{{ <cite id="32" text="[32]" title="Crone, on Genesis Rabbah 26:5" /> }}
 The older story returned in the early Middle Ages, in the *Pirqe de-Rabbi Eliezer*.{{ <cite id="26" text="[26]" title="Adelman 2015" /> }}{{ <cite id="27" text="[27]" title="Reed 2004, sections III–V" /> }}
 
 A medieval midrash tells of the two leaders under the names Shemhazai and Azael.
