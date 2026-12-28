@@ -1,7 +1,7 @@
 +++
 title = "Abraham"
 slug = "abraham"
-description = "Abraham (Hebrew אַבְרָהָם *Avraham*; originally אַבְרָם *Avram*; Arabic إبراهيم *Ibrāhīm*; Greek Ἀβραάμ *Abraám*) is, in the Wheel of Heaven framework, the Eden-lineage patriarchal figure who emerges in the post-Sodom-and-Gomorrah period (late Age of Taurus on the corpus's reckoning, before 2,370 BCE; mainstream chronology places him later, c. 2,000-1,800 BCE, in what would be early Aries) as the tested and verified leader around whom the diminished Eden-lineage population is reorganized following the Council preventive strike against the rebel center in the Cities of the Plain. The principal corpus source articulation appears in Vorilhon's *The Book Which Tells the Truth* (1974), 'The Truth' chapter, 'The Sacrifice of Abraham' section, where Yahweh registers the Akedah (Genesis 22) explicitly as a loyalty test: *'after most of their leading intellectuals had been destroyed, and they had relapsed into a semi-primitive state, the creators wished to see if the people of Israel, and particularly their leader, still had positive feelings towards them.'* The corpus reads the *lekh lekha* call of Genesis 12:1 as a recruitment — the post-Sodom Council operation identifying a reliable lineage in the post-rebellion period — and the subsequent covenant material (Genesis 15, 17) as the political program of the recovery, articulating the geographic terms (Nile-to-Euphrates), the descendant promise, and the *brit milah* (circumcision) physical-marker institution. The Mamre visitation (Genesis 18) presents three men (the Yahweh-figure plus two scout-subordinates) operating as alliance officers; Abraham's Sodom-negotiation (Genesis 18:22-33) registers the Yahweh-figure as *ha-shofet kol ha-aretz* ('the Judge of all the earth'), identifying the visiting officer with planetary-judicial authority. The Akedah (Genesis 22) operates as the Council's formal loyalty test of Abraham conducted after Sodom; the Hebrew verb *nissah* ('tested, examined') frames the episode from the opening verse as test rather than command; the *ki atah yadati* ('for now I know') of Genesis 22:12 confirms empirical-investigation framing rather than omniscient-divine engagement. Abraham passes; the Council records the result; the post-Akedah promise (Genesis 22:16-18) confirms the political program. Abraham operates as founding patriarch for Judaism (through Isaac), Christianity (through Isaac via the Jesus genealogy), Islam (through Ishmael, with Ibrahim as Hanif primordial-monotheist figure), and Baha'i (through Keturah). The corpus position registers Abraham as a herdsman who had once been part of a civilization that built starships — a poignant figure marking the civilizational reduction from Tower-of-Babel interstellar capability to semi-pastoral nomadism following the successive Babel-and-Sodom Council interventions."
+description = "Abraham is the first patriarch of Genesis, called from Mesopotamia to Canaan and claimed as an ancestor by Judaism, Christianity and Islam: sources and debate."
 template = "wiki-page.html"
 toc = true
 
@@ -12,355 +12,313 @@ image_alt = "Abraham in a woven headcloth with a distant tent camp."
 image_caption = "Interpretive portrait generated with AI."
 same_as = ["https://www.wikidata.org/wiki/Q9181", "https://en.wikipedia.org/wiki/Abraham", "https://www.britannica.com/biography/Abraham", "https://viaf.org/viaf/89660956"]
 category = "Biblical Figures"
-editorial_pass = "2026-07"
 entry_type = "figure"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0045", "woh-claim-0062"]
 core_versions = { woh-claim-0045 = "0.1.0", woh-claim-0062 = "0.1.0" }
-alternative_names = ["Abraham (English)", "Abram (pre-renaming name)", "אַבְרָהָם (Hebrew Avraham)", "אַבְרָם (Hebrew Avram)", "إبراهيم (Arabic Ibrāhīm)", "Ἀβραάμ (Greek Abraám)", "the Patriarch", "Avraham Avinu (Jewish 'Abraham our father')", "Khalīl Allāh (Arabic 'Friend of God')"]
-timeline = ["age-of-taurus", "age-of-aries"]
+editorial_pass = "2026-12"
+timeline = ["age-of-taurus"]
+summary = "Abraham (Hebrew Avraham, Arabic Ibrāhīm) is the first of the patriarchs of Genesis: he leaves Mesopotamia for Canaan, is promised land and descendants, receives circumcision as the sign of a covenant and is tested by the command to sacrifice his son Isaac. Judaism, Christianity and Islam each count him as an ancestor, in different ways. No source outside the Bible names him, and most historians date the written stories to the first millennium BCE."
+alternative_names = ["Abram", "Avraham (Hebrew אַבְרָהָם)", "Ibrāhīm (Arabic إبراهيم)", "Abraam (Greek Ἀβραάμ)", "Avraham Avinu"]
 see_also = [
-    { title = "Noahic Covenant", path = "wiki/noahic-covenant", description = "The post-Flood covenant whose lineage the Abrahamic covenant continues." },
-    { title = "Sodom and Gomorrah", path = "wiki/sodom-and-gomorrah", description = "The Council preventive strike Abraham negotiates over in Genesis 18." },
-    { title = "Moses", path = "wiki/moses", description = "The later covenant-mediator in the same Eden-lineage recovery." },
-    { title = "Hanafiyya", path = "wiki/hanafiyya", description = "The primordial hanif monotheism the Islamic tradition traces back to Abraham." },
-    { title = "Petra", path = "wiki/petra", description = "The Nabataean sanctuary at the center of the Abrahamic-Hijaz question." },
+    { title = "Sodom and Gomorrah", path = "/wiki/sodom-and-gomorrah/", description = "The cities for which Abraham pleads in Genesis 18." },
+    { title = "Noahic Covenant", path = "/wiki/noahic-covenant/", description = "The earlier covenant of Genesis 9, made with Noah and every living thing." },
+    { title = "Moses", path = "/wiki/moses/", description = "The leader to whom the God of Abraham, Isaac and Jacob speaks in Exodus." },
+    { title = "Hebrews", path = "/wiki/hebrews/", description = "The people named by the word first used of Abram in Genesis 14:13." },
+    { title = "Book of Jubilees", path = "/wiki/book-of-jubilees/", description = "The retelling of Genesis that gives Abraham a youth among idol worshippers." },
+    { title = "Hanafiyya", path = "/wiki/hanafiyya/", description = "The religion of Abraham in the Qur'an and in early Islam." },
+    { title = "Mecca", path = "/wiki/mecca/", description = "The city of the Kaaba, which the Qur'an says Abraham and Ishmael built." },
+    { title = "Age of Taurus", path = "/timeline/age-of-taurus/", description = "The world age in which the Wheel of Heaven timeline places Abraham." },
+]
+references = [
+    { id = "skinner-genesis-icc", locator = "pp. 237, 242–352", note = "Read directly in a scan of the 1910 edition. The standard English commentary of its time; the source here for the name, the division into sources and the oath rite of Genesis 15." },
+    { title = "Abraham, Encyclopaedia Judaica, 2nd edition", author = "Nahum M. Sarna, S. David Sperling and others", date = "2007", url = "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/abraham-0", note = "Read directly in the online reprint. The section on Abraham in Islam is by S. D. Goitein." },
+    { title = "Abraham, The Jewish Encyclopedia, volume 1", author = "Charles J. Mendelsohn, Kaufmann Kohler, Richard Gottheil and Crawford H. Toy", date = "1901", locator = "pp. 83–91", url = "https://www.jewishencyclopedia.com/articles/360-abraham", note = "Read directly." },
+    { id = "isaiah", locator = "Isaiah 41:8; 51:2", note = "41:8 from the Wheel of Heaven translation; 51:2 from the American Standard Version." },
+    { id = "genesis", locator = "Genesis 11:26–25:10", note = "Quoted from the Wheel of Heaven translation of the Hebrew, which keeps YHWH and Elohim and gives names in their Hebrew forms (Avraham, Yitzchaq, Yishma'el)." },
+    { title = "Joshua 24:2; Jeremiah 34:18–19", url = "/library/joshua/", note = "American Standard Version." },
+    { title = "Abraham, Encyclopedia of Religion, 2nd edition, volume 1", author = "John Van Seters", date = "2005", locator = "pp. 13–17", url = "https://www.encyclopedia.com/people/philosophy-and-religion/biblical-proper-names-biographies/abraham", note = "Read directly in the online reprint. A summary of the critical position by one of its main authors." },
+    { id = "finkelstein-bible-unearthed", locator = "chapter 1, pp. 33–45; appendix A, pp. 319–323", note = "Read directly. Also the source here for the views of William F. Albright, Ephraim A. Speiser and Cyrus Gordon." },
+    { id = "wellhausen-prolegomena", locator = "chapter VIII, section II.1", note = "Read directly in the English translation of 1885 (Project Gutenberg)." },
+    { title = "The Historicity of the Patriarchal Narratives: The Quest for the Historical Abraham", author = "Thomas L. Thompson", date = "1974", note = "Cited through Van Seters and through Finkelstein and Silberman." },
+    { title = "Abraham in History and Tradition", author = "John Van Seters", date = "1975", note = "Cited through the author's own encyclopedia article." },
+    { title = "The Introduction of Domestic Camels to the Southern Levant: Evidence from the Aravah Valley, Tel Aviv 40", author = "Lidar Sapir-Hen and Erez Ben-Yosef", date = "2013", locator = "pp. 277–285", url = "https://www.eurekalert.org/news-releases/773324", note = "Known from the press summary issued by American Friends of Tel Aviv University on 3 February 2014." },
+    { title = "The Earliest Occurrence of the Name of Abram, American Journal of Semitic Languages and Literatures 21", author = "James Henry Breasted", date = "1904", locator = "pp. 22–36", url = "https://archive.org/details/jstor-527592", note = "Read directly." },
+    { id = "book-of-jubilees", locator = "Jubilees 11:14–12:27", note = "Quoted from the Wheel of Heaven translation of a 15th-century Ge'ez manuscript." },
+    { id = "charles-apocrypha-pseudepigrapha", locator = "Jubilees 17:9–12; 19:5", note = "R. H. Charles's translation of 1913, used for the chapters after 12 and cited by the paragraph numbers of the library copy; in Charles's own verse numbers these are 17:15–18 and 19:8." },
+    { id = "sefaria", locator = "Genesis Rabbah 38:13; Mishnah Avot 5:3; Maimonides, Guide for the Perplexed 3.24 (trans. M. Friedländer, 1903); Nahmanides on Genesis 22:1 (trans. C. B. Chavel)", note = "Read online in the English translations held by Sefaria." },
+    { title = "The Apocalypse of Abraham", author = "G. H. Box, with J. I. Landsman", date = "1918", locator = "Introduction, pp. vii–x, xv–xvi", url = "https://archive.org/details/apocalypseofabrabgh00boxg", note = "Read directly. An English translation made from the Old Slavonic, with introduction and notes." },
+    { title = "Jewish Antiquities, book 1, chapters 7 and 8", author = "Flavius Josephus, trans. William Whiston", date = "1737", url = "https://www.gutenberg.org/ebooks/2848", note = "Read directly." },
+    { title = "Romans 4; Galatians 3–4; Hebrews 11:8–19; James 2:21–24; John 8:56–58", url = "/library/romans/", note = "American Standard Version." },
+    { id = "the-qur-an", locator = "2:124–127; 3:65–68; 4:125; 6:74–79; 16:120–123; 21:51–70; 22:26–27; 37:99–113", note = "English from Marmaduke Pickthall's translation of 1930; the library holds the Arabic text." },
+    { title = "The History of al-Ṭabarī, volume 2: Prophets and Patriarchs", author = "al-Ṭabarī, trans. William M. Brinner", date = "1987", locator = "pp. 82–90", url = "https://archive.org/details/history-of-tabari-volume-2", note = "Read directly." },
+    { title = "Ishmael, the Qur'ān, and the Bible, Acta Theologica 39, supplement 27", author = "S. G. deClaissé-Walford", date = "2019", url = "https://www.scielo.org.za/j/at/a/cHKs63FVY7SDy9fL6dHXgny/?lang=en", note = "Read in the open-access version." },
+    { title = "ʿĪd al-Aḍḥā, Dictionary of the Israeli-Palestinian Conflict", url = "https://www.encyclopedia.com/politics/dictionaries-thesauruses-pictures-and-press-releases/id-al-adha", note = "Read directly in the online reprint. A short reference entry on the Feast of the Sacrifice." },
+    { id = "from-petra-back-to-makka", locator = "Muslim Heritage, 22 August 2017", note = "Read directly. A review of Gibson's Early Islamic Qiblas by a historian of Islamic astronomy." },
+    { id = "early-islamic-qiblas", note = "Dan Gibson's book of 2017, which argues that the earliest mosques faced Petra. Cited through King." },
+    { id = "book-of-abraham", locator = "Abraham 1:1–3", note = "First published by Joseph Smith in 1842." },
+    { title = "Translation and Historicity of the Book of Abraham, Gospel Topics Essays", author = "The Church of Jesus Christ of Latter-day Saints", url = "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/translation-and-historicity-of-the-book-of-abraham?lang=eng", note = "Read directly. The church's own account of the papyri." },
+    { title = "God Passes By, chapter 6", author = "Shoghi Effendi", date = "1944", url = "https://www.bahai.org/library/authoritative-texts/shoghi-effendi/god-passes-by/8", note = "Read directly." },
+    { title = "Der Streit der Fakultäten (The Conflict of the Faculties), Academy edition, volume 7", author = "Immanuel Kant", date = "1798", locator = "p. 63, footnote", url = "https://korpora.org/Kant/aa07/063.html", note = "Read directly in German; paraphrased here." },
+    { title = "Fear and Trembling, in Selections from the Writings of Kierkegaard", author = "Søren Kierkegaard, trans. Lee M. Hollander", date = "1923", url = "https://www.gutenberg.org/ebooks/60333", note = "Read directly in Hollander's abridged translation, with his introduction." },
+    { title = "Inheriting Abraham: The Legacy of the Patriarch in Judaism, Christianity, and Islam", author = "Jon D. Levenson", date = "2012", locator = "p. 10", note = "Cited through Mikva's review." },
+    { title = "Review of Jon D. Levenson, Inheriting Abraham, Studies in Christian-Jewish Relations 10", author = "Rachel S. Mikva", date = "2015", url = "https://ejournals.bc.edu/index.php/scjr/article/view/8660", note = "Read directly." },
+    { id = "the-book-which-tells-the-truth", locator = "2:77–90", note = "The first dictated Message. Abraham is mentioned at 2:88–89." },
+    { id = "lets-welcome-the-extraterrestrials", locator = "2:30", note = "Raël's account of further revelations in chapter 2, on the testing of the prophets." },
+    { title = "The Patriarchal Age: Myth or History?, Biblical Archaeology Review 21, no. 2", author = "Kenneth A. Kitchen", date = "1995", url = "https://library.biblicalarchaeology.org/article/the-patriarchal-age-myth-or-history/", note = "Only the opening is freely readable; the argument is cited through Hendel's reply." },
+    { title = "Dating the Patriarchal Age: Where Kitchen Erred, Biblical Archaeology Review 21, no. 4", author = "Ronald S. Hendel", date = "1995", url = "https://library.biblicalarchaeology.org/sidebar/dating-the-patriarchal-age-where-kitchen-erred/", note = "Read directly. A sidebar to Hendel's article Finding Historical Memories in the Patriarchal Narratives." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Biblical figure; Eden-lineage patriarch verified by post-Sodom Council loyalty test; founding patriarch for three Abrahamic religions plus Baha'i"],
-    ["hebrew_name", "אַבְרָהָם (Avraham, 'father of multitudes'); originally אַבְרָם (Avram, 'exalted father')"],
-    ["arabic_name", "إبراهيم (Ibrāhīm)"],
-    ["biblical_dating", "Late Age of Taurus on the corpus's reckoning, before 2,370 BCE; c. 2,000-1,800 BCE in conventional chronology, which would fall in early Aries; Genesis records Abraham as 75 years old at the lekh lekha call (Gen 12:4), 100 at Isaac's birth (Gen 21:5), 175 at death (Gen 25:7)"],
-    ["principal_biblical_location", "Genesis 11:26-25:18; subsequent references in Exodus 3:6-15, Joshua 24:2-3, Isaiah 41:8, 51:2, Psalms 105:6-9, Matthew 1:1-2, Luke 3:34, Romans 4, Galatians 3, Hebrews 11:8-19, James 2:21-23"],
-    ["principal_source", "*The Book Which Tells the Truth* (Vorilhon, 1974), 'The Truth' chapter, 'The Sacrifice of Abraham' section; consolidated *Message from the Designers* (2005); *timeline.epub* — extended corpus engagement principally in Age of Taurus chapter, Sections VIII and IX"],
-    ["core_corpus_articulation", "Post-Sodom Council recruitment and verification figure; tested loyalty around whom diminished Eden-lineage population reorganized; founding patriarch for Aries-age recovery program"],
-    ["covenant_role", "Abrahamic Covenant (Genesis 15, 17): geographic promise (Nile-to-Euphrates); descendant promise (numerous as stars and sand); circumcision (*brit milah*) as physical-marker covenant institution"],
-    ["loyalty_test", "Akedah / Sacrifice of Isaac (Genesis 22) — formal Council loyalty test conducted by visiting officer; Hebrew *nissah* ('tested') frames episode from opening verse; *ki atah yadati* ('for now I know') confirms empirical-investigation framing"],
-    ["key_figures", "Sarah (wife, mother of Isaac); Hagar (Egyptian handmaid, mother of Ishmael); Isaac (covenant-line son through Sarah); Ishmael (Arab-lineage son through Hagar); Keturah (wife taken after Sarah's death; mother of six additional sons including Midian); Lot (nephew, Sodom survivor)"],
-    ["three_faiths_status", "Founding patriarch for Judaism (through Isaac), Christianity (through Isaac via Jesus genealogy), Islam (through Ishmael as Ibrahim, Hanif primordial-monotheist), Baha'i (through Keturah lineage to Baha'u'llah)"],
-    ["distinguished_from", "Mainstream uniquely-faithful-individual reading; ancient-astronaut alternative readings (Sitchin, Biglino); mainstream biblical-scholarly Documentary Hypothesis source-critical reading; minimalist historical-critical engagement (Van Seters) treating patriarchal narratives as later literary composition"],
-    ["status_in_framework", "Foundational Taurus-Aries transitional figure; tested founding patriarch; principal recovery-program founder following Sodom destruction; structural inaugurator of Aries-age Eden-lineage political-religious arrangement"],
+    ["type", "First patriarch of Genesis; ancestor figure of Judaism, Christianity and Islam"],
+    ["name", "Hebrew אַבְרָהָם (*Avraham*), earlier אַבְרָם (*Avram*); Arabic إبراهيم (*Ibrāhīm*)"],
+    ["main_source", "Genesis 11:26–25:10"],
+    ["family", "Son of Terah; wives Sarah, Hagar and Keturah; sons Ishmael, Isaac and six by Keturah"],
+    ["covenant_sign", "Circumcision (Genesis 17)"],
+    ["lifespan", "175 years (Genesis 25:7)"],
+    ["burial", "Cave of Machpelah at Hebron (Genesis 25:9)"],
+    ["outside_evidence", "None that names him"],
 ]
 +++
 
-**Abraham** (Hebrew אַבְרָהָם, *Avraham*; Arabic إبراهيم, *Ibrāhīm*) is the founding
-patriarch of the biblical tradition — the man called out of Mesopotamia to whom
-the covenant promises of land, descendants, and blessing are made, and the shared
-ancestor claimed by Judaism, Christianity, and Islam. In the Wheel of Heaven
-framework Abraham is read as a recruitment-and-recovery figure: a verified-loyal
-human lineage-head enlisted, after the [Sodom](../sodom-and-gomorrah/)
-destruction, to reorganise the surviving [Eden](../eden/) lineage around a stable
-covenant — the beginning of the [Aries-age](../../timeline/age-of-aries/) recovery
-program that the corpus tracks forward into the later prophetic traditions.
-
-## Etymology and naming
-
-The patriarch bears two names in Genesis. He is introduced as **Avram**
-(אַבְרָם, "exalted father"); at the covenant renewal of Genesis 17:5 the name is
-changed to **Avraham** (אַבְרָהָם), glossed there as "father of a multitude of
-nations" (*av-hamon goyim*). The etymology is, as often in Genesis, a
-theological word-play rather than a strict derivation — the added syllable marks
-the covenant, not a change of language.
-
-The name travels with the traditions that claim him: Greek Ἀβραάμ (*Abraám*) in
-the Septuagint and New Testament, and Arabic إبراهيم (*Ibrāhīm*), the form under
-which he becomes one of the most frequently named figures in the Quran. Later
-tradition adds the honorifics — *Avraham Avinu* ("Abraham our father") in Jewish
-usage, *al-Khalīl* ("the friend [of God]") in Islam — that register the weight
-the figure carries across the three traditions.
-
-## The Genesis narrative
-
-The Abraham cycle runs from Genesis 11:26 to 25:11 and is among the most
-sustained biographical treatments in the Hebrew Bible. Its principal episodes:
-
-- **Origins (Genesis 11).** Abram is born in Ur of the Chaldees and migrates with
-  his father Terah to Haran.
-- **The call — *lekh lekha* (Genesis 12).** "Go forth from your land" — Abram is
-  told to leave for a land he will be shown, with the promise "I will make of you
-  a great nation." He travels through Canaan into Egypt and back.
-- **The covenant (Genesis 15 and 17).** In two articulations — the "covenant
-  between the pieces" of Genesis 15 and the circumcision covenant of Genesis 17 —
-  the promises of land and innumerable descendants are formalised and sealed.
-- **Hagar and Ishmael (Genesis 16 and 21).** Sarah's Egyptian servant Hagar bears
-  Abraham a first son, Ishmael; after Isaac's birth Hagar and Ishmael are sent
-  away, and a parallel promise is made over Ishmael.
-- **Mamre and Sodom (Genesis 18–19).** Three visitors are received at Mamre and
-  announce Isaac's coming birth; Abraham then intercedes over the impending
-  destruction of [Sodom and Gomorrah](../sodom-and-gomorrah/).
-- **The Akedah (Genesis 22).** Abraham is commanded to offer Isaac and is stopped
-  at the last moment — the "binding of Isaac" (*Akedat Yitzchak*), the tradition's
-  most theologically loaded passage.
-- **Final episodes (Genesis 23–25).** Sarah dies and is buried at Machpelah; a
-  wife, Rebekah, is secured for Isaac; Abraham dies "old and full of years."
-
-## The Wheel of Heaven reading
-
-The framework reads the Abraham cycle as the record of a deliberate recovery
-operation mounted after a period of collapse, and reads its details
-operationally.
-
-**Abraham as recruitment.** The *lekh lekha* call is read as a recruitment: after
-{% <claim type="framework" id="woh-claim-0062"> %}the destruction of the rebel centre at Sodom, a verified-loyal figure was needed
-around whom the surviving Eden lineage could be reorganised.{% </claim> %} The promise of "a
-great nation" is read as the charter of that reorganisation rather than as a
-reward for private piety. On this reading Abraham is chosen for reliability, not
-for uniqueness of faith.
-
-**The covenant as a political program.** {% <claim type="speculative" id="woh-claim-0045"> %}The land-and-descendants covenant is
-read as the founding instrument of the [Alliance](../the-alliance/) — a durable
-arrangement, in the line of the earlier [Noahic covenant](../noahic-covenant/),
-by which a human lineage is cultivated over generations.{% </claim> %} The circumcision sign of
-Genesis 17 is read as the covenant's marker of membership.
-
-**The Mamre visitation.** The three visitors of Genesis 18, who eat, are addressed
-as men, and announce a birth before turning toward Sodom, are read as
-alliance-officer contact rather than as a theophany — an on-the-ground engagement
-consistent with the physical, embodied character the corpus attributes to the
-[Elohim](../elohim/).
-
-**The Akedah as loyalty test.** The binding of Isaac is read as exactly what the
-text calls it — a test (Genesis 22:1, *nissah*, "tested") — administered to
-confirm the reliability of the recruited lineage-head before the covenant was
-allowed to pass to the next generation. The staying of the knife is read as the
-test's completion, not as a repudiation of the demand.
-
-**The Ishmael line.** The framework reads the parallel promise over Ishmael
-(Genesis 21:13) as significant rather than incidental: the recovery program runs
-through both of Abraham's sons, and the Ishmael branch produces its own recovery
-tradition in the rise of Islam (below). This is an `inferred` reading, consistent
-with the sources rather than stated by them.
-
-### The Hanafiyya — Islam as Abrahamic restoration
-
-The corpus reading of Abraham as a recruitment-and-recovery figure finds an
-unusually explicit confirmation in the origins of Islam. The earliest Islamic
-sources do not present the new religion as an innovation but as the recovery of
-*millat Ibrāhīm*, the religion of Abraham — the [Hanafiyya](../hanafiyya/)
-(Arabic *al-Ḥanīfiyyah*, "the upright primordial monotheism"). The Quran claims
-Abraham as older than the traditions that quarrel over him — *"Abraham was
-neither a Jew nor a Christian, but he was an upright one (ḥanīf)"* (Quran 3:67) —
-and commands the following of his religion directly (Quran 16:123; 2:135). Ibn
-Isḥāq's biography preserves a tradition of four pre-Islamic Qurashī seekers who,
-judging that their people had corrupted the religion of their father Abraham,
-"went their several ways in the lands, seeking the Hanifiyya, the religion of
-Abraham."
-
-On the framework's reading the ["monotheism"](../monotheism/) Abraham turns
-toward is not the abstract single God of later theology — the [Elohim](../elohim/)
-are a [plurality](../plurality-of-gods/) of embodied creators — but the recovery
-of accurate knowledge of those creators against [idolatry](../idolatry/). The
-Raëlian canon places this exact failure in Abraham's own period: after the Sodom
-destruction men "began stupidly to worship pieces of stone and idols, forgetting
-who had created them" ([*The Book Which Tells the
-Truth*](../../library/the-book-which-tells-the-truth/)). The religion of Abraham
-is the turn back from those dead images to the makers humanity had forgotten; see
-[Hanafiyya](../hanafiyya/) and the full Explainer [*Monotheism Is the Wrong
-Question*](/articles/monotheism-is-the-wrong-question/).
-
-This restoration ran specifically through the **Ishmael** line — through Hagar
-(Genesis 16, 21), the Egyptian handmaid whose son the alliance protects and
-invests in alongside the covenant line. A revisionist hypothesis (associated with
-Dan Gibson) locates the Abrahamic altar and holy city at [Petra](../petra/), the
-Nabataean capital, rather than the Hijazi Mecca; that geographic claim is treated
-as `speculative` in the [Petra](../petra/) and [Nabataeans](../nabataeans/)
-entries, while the theological claim — Islam's self-understanding as the restored
-religion of Abraham — rests on the Quran and Ibn Isḥāq directly. See the Explainer
-"[The First Mosques Faced Petra, Not
-Mecca](/articles/the-first-mosques-faced-petra-not-mecca/)."
-
-## Comparative and scholarly perspectives
+**Abraham** (Hebrew אַבְרָהָם, *Avraham*; at first אַבְרָם, *Avram*, “Abram”; Arabic إبراهيم, *Ibrāhīm*) is the first of the three patriarchs of the {% <wiki slug="hebrew-bible"> %}Hebrew Bible{% </wiki> %}, the father of Isaac and the grandfather of Jacob.
+His story fills {% <libref book="genesis-woh" chapter={12}> %}Genesis 11:26–25:10{% </libref> %}.
+At a divine command he leaves Mesopotamia for Canaan, where he lives as a migrant herdsman, is promised land and descendants, receives circumcision as the sign of a covenant, and is told to offer his son Isaac as a sacrifice, an order withdrawn at the last moment.
 
-Abraham is unusual among biblical figures in being a live foundational claim for
-three living traditions at once, and the framework's reading sits alongside the
-scholarship rather than in place of it.
+Judaism, Christianity and Islam each claim him as an ancestor, and each claims him differently.
+For Jews he is *Avraham Avinu*, “Abraham our father”.
+The apostle Paul made him the father of all who believe.
+The Qur'an calls him a *ḥanīf*, an upright worshipper of one God who was neither Jew nor Christian, and has him raise the Kaaba at {% <wiki slug="mecca"> %}Mecca{% </wiki> %} with his son Ishmael.
 
-- **The three-faiths founder.** Judaism reads Abraham as the first patriarch and
-  the covenant's origin; Christianity (Romans 4; Galatians 3) reads him as the
-  father of faith prior to the Law; Islam reads him as a *ḥanīf* and *muslim*
-  before either. The framework treats these not as rival claims to be adjudicated
-  but as three branches of one recovery program, and preserves their differences
-  rather than flattening them.
-- **Source criticism and historicity.** Mainstream scholarship reads the Abraham
-  cycle through the Documentary Hypothesis (the interwoven J, E, and P sources of
-  Gunkel, von Rad, Westermann) and debates the patriarch's historicity, with
-  minimalist historians treating the narratives as later literary construction.
-  The framework does not require a fixed second-millennium dating and reads the
-  composite text as a memory transmitted through more than one channel.
-- **Rabbinic, Christian, and Bahá'í engagement.** The rabbinic tradition (Genesis
-  Rabbah; the Talmud's Abraham-rejecting-idolatry narratives) develops Abraham as
-  the discoverer of the one God; the Bahá'í tradition reads him within its
-  progressive-revelation frame as one of a succession of Manifestations. These are
-  registered in their own terms.
-- **Ancient-astronaut readings.** Earlier interventionist writers (Sitchin) and
-  the philological work of Biglino read the patriarchal contacts as involving
-  physical, non-divine agents. The framework shares the premise of embodied
-  contact but grounds its reading in the Raëlian canon rather than in Sitchin's
-  Sumerian reconstruction.
+No document from outside the Bible names him.
+Many scholars of the mid-twentieth century set him in the early second millennium BCE.
+Since the 1970s most historians have held that the stories took their written form in the first millennium BCE and cannot be used to recover the life of an individual.
 
-## See also
+## Name
 
-- [Hanafiyya](../hanafiyya/)
-- [Elohim](../elohim/)
-- [Yahweh](../yahweh/)
-- [Satan](../satan/)
-- [Plurality of Gods](../plurality-of-gods/)
-- [Monotheism](../monotheism/)
-- [Idolatry](../idolatry/)
-- [Hebrew Bible](../hebrew-bible/)
-- [Genesis](../genesis/)
-- [Religion](../religion/)
-- [Sodom and Gomorrah](../sodom-and-gomorrah/)
-- [Noahic Covenant](../noahic-covenant/)
-- [Muhammad](../muhammad/)
-- [Petra](../petra/)
-- [Nabataeans](../nabataeans/)
-- [Moses](../moses/)
-- [Prophet](../prophet/)
-- [Raël](../rael/)
-- [Message from the Designers](../message-from-the-designers/)
-- [Mauro Biglino](../mauro-biglino/)
-- [Monotheism Is the Wrong Question](/articles/monotheism-is-the-wrong-question/)
+{% <wiki slug="genesis"> %}Genesis{% </wiki> %} calls him Abram until chapter 17 and Abraham from then on.
+The change is told as a renaming at the covenant of circumcision:
 
+> “Neither shall your name any more be called Avram, but your name shall be Avraham; for the father of a multitude of nations have I made you.”
+> ({% <libref book="genesis-woh" chapter={17} verse={5}> %}Genesis 17:5{% </libref> %})
 
-## References
+The verse plays on the sound of the Hebrew *av hamon*, “father of a multitude”.
+John Skinner, the Scottish Old Testament scholar whose commentary on Genesis appeared in 1910, called the equation forced and wrote that for the longer form “no scientific etymology can be given”.{{ <cite id="skinner-genesis-icc" text="[1]" title="Skinner, Genesis, p. 292" /> }}
 
-### Principal Raëlian source
+The shorter form is an ordinary West Semitic name built on the word for “father”.
+The *Jewish Encyclopedia* of 1901 translated it “my Father [or my God] is exalted”; the *Encyclopaedia Judaica* prefers “he is exalted with respect to father”, that is, of distinguished descent.
+The same article lists similar names, written *A-ba-am-ra-ma* and *A-ba-ra-ma*, in Akkadian texts of the nineteenth century BCE, and adds that no certain parallel outside the Bible exists.
+The longer form is generally explained as a variant of the shorter, in spelling or in dialect.{{ <cite id="2" text="[2]" title="Encyclopaedia Judaica, 'Abraham'" /> }}{{ <cite id="3" text="[3]" title="Jewish Encyclopedia, 'Abraham'" /> }}
 
-Vorilhon, Claude (Raël). *Le Livre qui dit la vérité*. 1974. The principal source articulation in "The Truth" chapter, "The Sacrifice of Abraham" section.
+In the book of Isaiah the God of Israel speaks of “the seed of Abraham my friend” ({% <libref book="isaiah-woh" chapter={41} verse={8}> %}Isaiah 41:8{% </libref> %}).
+The title “friend of God” returns in the Letter of James and in the Qur'an, where the word is *khalīl*, and it has given Hebron its Arabic name, al-Khalīl.{{ <cite id="isaiah" text="[4]" title="Isaiah 41:8" /> }}{{ <cite id="3" text="[3]" title="Jewish Encyclopedia, 'Abraham'" /> }}
 
-Vorilhon, Claude (Raël). *Les Extra-Terrestres m'ont emmené sur leur planète*. 1975.
+## In Genesis
 
-Vorilhon, Claude (Raël). *Accueillir les Extra-Terrestres*. 1979.
+The Abraham chapters are a series of separate episodes, held together by genealogies, by notes of his age and by a promise of land and offspring that is repeated and enlarged.
+He is seventy-five when he leaves Haran, a hundred at the birth of Isaac and a hundred and seventy-five at his death.{{ <cite id="genesis" text="[5]" title="Genesis 12:4; 21:5; 25:7" /> }}
 
-Vorilhon, Claude (Raël). *Message from the Designers*. Tagman Press, 2005. The consolidated English-language edition.
+### Call and wanderings
 
-### Hebrew Bible and New Testament primary text
+Abram is the son of Terah, in the tenth generation after {% <wiki slug="noah"> %}Noah{% </wiki> %}, and his family comes from “Ur of the Kasdim”, the Chaldeans ({% <libref book="genesis-woh" chapter={11} verse={28}> %}Genesis 11:28{% </libref> %}).
+Terah sets out for Canaan with Abram, with Abram's wife Sarai, who has no child, and with his grandson Lot, and settles on the way at Haran in northern Mesopotamia.
+There Abram is addressed by YHWH ({% <wiki slug="yahweh"> %}Yahweh{% </wiki> %}), the personal name of the God of Israel:
 
-The Hebrew Bible. Genesis 11:26-25:18 (principal narrative); subsequent references in Exodus 3:6-15, Joshua 24:2-3, Isaiah 41:8 and 51:2, Psalms 105:6-9. Various translations and editions.
+> “Go forth from your land, from your kindred, and from your father's house, to the land that I will show you. I will make of you a great nation, and I will bless you, and I will make your name great; and you shall be a blessing. I will bless those who bless you, and the one who curses you I will curse; and in you all the families of the ground shall be blessed.”
+> ({% <libref book="genesis-woh" chapter={12} verse={1}> %}Genesis 12:1–3{% </libref> %})
 
-The New Testament. Matthew 1:1-2; Luke 3:34; Romans 4; Galatians 3; Hebrews 11:8-19; James 2:21-23. Various translations and editions.
+He settles in Canaan, and in a famine goes down to Egypt, where he passes Sarai off as his sister and she is taken into the house of Pharaoh.
+He parts from his nephew Lot, who settles near Sodom, and later rescues him from four invading kings with 318 men of his household.
+In that story he is “Abram the Hebrew” ({% <libref book="genesis-woh" chapter={14} verse={13}> %}14:13{% </libref> %}), the first use of the word {% <wiki slug="hebrews"> %}Hebrew{% </wiki> %} in the Bible.
+On his return Melchizedek, king of Salem and “priest of El Elyon”, blesses him ({% <libref book="genesis-woh" chapter={14} verse={18}> %}14:18{% </libref> %}).
+The Abraham chapters as a whole call the deity YHWH, {% <wiki slug="elohim"> %}*Elohim*{% </wiki> %} (a word plural in form, usually translated “God”), El Elyon and El Shaddai.{{ <cite id="genesis" text="[5]" title="Genesis 11:26–14:24" /> }}
 
-### Mainstream Genesis scholarship
+### Covenants
 
-Skinner, John. *A Critical and Exegetical Commentary on Genesis*. T&T Clark, 1910; revised 1930.
+Two chapters tell of a covenant (Hebrew *berit*), a sworn agreement.
+In Genesis 15 the childless Abram is shown the stars and told that his descendants will be as many.
+“And he believed in YHWH; and he reckoned it to him for righteousness” ({% <libref book="genesis-woh" chapter={15} verse={6}> %}15:6{% </libref> %}).
+He cuts a heifer, a goat and a ram in two, lays the halves opposite each other, and at sunset falls into a deep sleep:
 
-von Rad, Gerhard. *Genesis: A Commentary*. Westminster, 1972.
+> “And it came to pass, when the sun went down, and it was dark, behold, a smoking furnace, and a flaming torch that passed between these pieces. On that day YHWH cut a covenant with Abram, saying: To your seed have I given this land, from the river of Mitsrayim unto the great river, the river Perat.”
+> ({% <libref book="genesis-woh" chapter={15} verse={17}> %}Genesis 15:17–18{% </libref> %}; Mitsrayim is Egypt and the Perat the Euphrates)
 
-Westermann, Claus. *Genesis 12-36: A Commentary*. Augsburg, 1985. Originally *Genesis 12-36* (Neukirchener Verlag, 1981).
+Passing between the halves of a slaughtered animal was a way of taking an oath (compare Jeremiah 34:18–19).
+Here, as Skinner observed, the deity alone passes and alone takes on an obligation.{{ <cite id="skinner-genesis-icc" text="[1]" title="Skinner, Genesis, p. 283" /> }}{{ <cite id="6" text="[6]" title="Jeremiah 34:18–19" /> }}
 
-Wenham, Gordon J. *Genesis 16-50*. Word Biblical Commentary. Word Books, 1994.
+In Genesis 17 the covenant receives a sign.
+The deity appears as El Shaddai, renames Abram and Sarai, promises a son by Sarah within a year, and orders that every male of the household be circumcised: “and it shall be a sign of a covenant between me and you” ({% <libref book="genesis-woh" chapter={17} verse={11}> %}17:11{% </libref> %}).
+Abraham is circumcised that same day, together with Ishmael, who is thirteen.{{ <cite id="genesis" text="[5]" title="Genesis 15; 17" /> }}
 
-Sarna, Nahum M. *Genesis: The JPS Torah Commentary*. Jewish Publication Society, 1989.
+### Hagar, Ishmael and Isaac
 
-Speiser, E. A. *Genesis*. Anchor Bible. Doubleday, 1964.
+Because Sarai is barren she gives Abram her Egyptian handmaid Hagar, who bears him Ishmael ({% <libref book="genesis-woh" chapter={16} verse={15}> %}Genesis 16{% </libref> %}).
+Fourteen years later Sarah bears Isaac, and she demands that the handmaid and her son be sent away.
+Abraham is distressed and is told to agree: “for in Yitzchaq shall your seed be called. And also of the son of the handmaid will I make a nation, because he is your seed” ({% <libref book="genesis-woh" chapter={21} verse={12}> %}21:12–13{% </libref> %}; Yitzchaq is Isaac).
+Ishmael is promised twelve princes and a great nation, and the covenant goes to Isaac ({% <libref book="genesis-woh" chapter={17} verse={20}> %}17:20–21{% </libref> %}).
 
-Hamilton, Victor P. *The Book of Genesis: Chapters 1-17* and *The Book of Genesis: Chapters 18-50*. New International Commentary on the Old Testament. Eerdmans, 1990, 1995.
+### The visitors at Mamre
 
-### Archaeological and historical-critical engagement
+By the oaks of Mamre near Hebron, in the heat of the day, “three men stood over against him” ({% <libref book="genesis-woh" chapter={18} verse={2}> %}18:2{% </libref> %}).
+Abraham runs to meet them, has a calf prepared and stands by under the tree while they eat.
+One of them promises that Sarah will have a son, and from that point the narrator calls the speaker YHWH.
+The men go on toward Sodom, while Abraham stays and pleads for the city, bargaining from fifty righteous inhabitants down to ten: “shall not the Judge of all the earth do justice?” ({% <libref book="genesis-woh" chapter={18} verse={25}> %}18:25{% </libref> %}).
+Genesis 19 tells what follows (see {% <wiki slug="sodom-and-gomorrah"> %}Sodom and Gomorrah{% </wiki> %}).
 
-Albright, William F. *From the Stone Age to Christianity*. Johns Hopkins University Press, 1940.
+### The binding of Isaac
 
-Bright, John. *A History of Israel*. Westminster, 1959; revised editions 1972, 1981, 2000.
+Genesis 22 tells the reader at once what Abraham is not told, that “the Elohim tested Avraham” ({% <libref book="genesis-woh" chapter={22} verse={1}> %}22:1{% </libref> %}).
+The Hebrew verb is *nissah*, “to test, to put to the proof”.
+The command follows:
 
-Van Seters, John. *Abraham in History and Tradition*. Yale University Press, 1975.
+> “Take now your son, your only son, whom you love, even Yitzchaq, and go forth to the land of Moriah; and offer him there for a burnt-offering upon one of the mountains which I will tell you of.”
+> ({% <libref book="genesis-woh" chapter={22} verse={2}> %}Genesis 22:2{% </libref> %})
 
-Thompson, Thomas L. *The Historicity of the Patriarchal Narratives: The Quest for the Historical Abraham*. de Gruyter, 1974.
+Abraham rises early, and on the third day he sees the place, lays the wood on his son, builds an altar, binds Isaac on it and takes the knife.
+A voice from heaven, “the messenger of YHWH”, stops him:
 
-Finkelstein, Israel, and Neil Asher Silberman. *The Bible Unearthed: Archaeology's New Vision of Ancient Israel and the Origin of Its Sacred Texts*. Free Press, 2001.
+> “Do not lay your hand upon the lad, neither do anything to him; for now I know that you fear the Elohim, seeing you have not withheld your son, your only son, from me.”
+> ({% <libref book="genesis-woh" chapter={22} verse={12}> %}Genesis 22:12{% </libref> %})
 
-Dever, William G. *What Did the Biblical Writers Know and When Did They Know It?* Eerdmans, 2001.
+A ram caught in a thicket is offered in the boy's place, and the promise of descendants is repeated under oath.
+Jewish tradition names the episode the *Akedah*, “the binding”.
+The command to “go forth” repeats the wording of the call in chapter 12, and in both the destination is withheld.{{ <cite id="2" text="[2]" title="Encyclopaedia Judaica, 'Abraham'" /> }}
 
-### Jewish rabbinic engagement
+### Death and burial
 
-*The Babylonian Talmud*. Various editions.
+Sarah dies at Hebron at the age of 127.
+Abraham buys the field and cave of Machpelah from Ephron the Hittite for four hundred shekels of silver and buries her in it.
+He sends a servant to his kin in Mesopotamia to find a wife for Isaac, takes another wife, Keturah, who bears six sons, and dies “in a good old age”.
+“And Yitzchaq and Yishma'el his sons buried him in the cave of Makhpelah” ({% <libref book="genesis-woh" chapter={25} verse={9}> %}25:9{% </libref> %}).{{ <cite id="genesis" text="[5]" title="Genesis 23:1–25:10" /> }}
 
-*Genesis Rabbah*. Various editions. c. 300-500 CE.
+## Composition
 
-*Pirkei de-Rabbi Eliezer*. Various editions. c. 700-900 CE.
+Since the nineteenth century most critical scholars have held that these chapters were put together from several older sources.
+In the classic division the call, the visit at Mamre and the plea for Sodom belong to a Yahwist source (J), which uses the name YHWH; the expulsion of Hagar and the binding of Isaac to an Elohist (E), which says *Elohim*; and the covenant of circumcision, the purchase of the cave and the death notice to a Priestly source (P), with its exact ages and dates.
+Repeated stories are the main evidence: a patriarch passes his wife off as his sister three times (Genesis 12, 20 and 26), and Hagar leaves the household twice (16 and 21).
+Genesis 14, the war of the four kings, fits none of the sources; Skinner called it a “strange and perplexing chapter”.{{ <cite id="skinner-genesis-icc" text="[1]" title="Skinner, Genesis, pp. 255–256, with the source labels of pp. 242–352" /> }}
 
-Rashi (Solomon ben Isaac). *Commentary on the Pentateuch*. Various editions.
+The older view dated the Yahwist to the tenth century BCE and the Priestly source after the Babylonian exile of the sixth.
+John Van Seters, the biblical scholar whose *Abraham in History and Tradition* (1975) reopened the question, argued that the Yahwist's Abraham was itself written during the exile.
+He points out that the prophets before the exile never mention Abraham, while the exilic chapters of Isaiah appeal to him: “Look unto Abraham your father, and unto Sarah that bare you” ({% <libref book="isaiah" chapter={51} verse={2}> %}Isaiah 51:2{% </libref> %}).{{ <cite id="7" text="[7]" title="Van Seters, 'Abraham'" /> }}{{ <cite id="isaiah" text="[4]" title="Isaiah 51:2" /> }}
 
-Nahmanides (Moses ben Nahman). *Commentary on the Torah*. Various editions.
+## Historicity
 
-Spiegel, Shalom. *The Last Trial: On the Legends and Lore of the Command to Abraham to Offer Isaac as a Sacrifice*. Pantheon, 1967.
+By the Bible's own figures Abraham's journey to Canaan falls at about 2100 BCE.{{ <cite id="finkelstein-bible-unearthed" text="[8]" title="The Bible Unearthed, p. 35" /> }}
+Julius Wellhausen, the German scholar who gave the source theory its classic form in 1878, held that from these stories “we attain to no historical knowledge of the patriarchs, but only of the time when the stories about them arose in the Israelite people”.{{ <cite id="wellhausen-prolegomena" text="[9]" title="Wellhausen, Prolegomena, chapter VIII.II.1" /> }}
 
-Levenson, Jon D. *The Death and Resurrection of the Beloved Son: The Transformation of Child Sacrifice in Judaism and Christianity*. Yale University Press, 1993.
+For much of the twentieth century archaeology seemed to support the tradition.
+William F. Albright, the leading American archaeologist of Palestine in his time, placed the patriarchs between 2100 and 1800 BCE, linked them with the Amorites of the Mesopotamian texts and described Abraham as a donkey caravaneer.
+Ephraim A. Speiser and Cyrus Gordon found in the fifteenth-century BCE tablets of Nuzi in northern Iraq family customs like those of Genesis, such as a barren wife giving her husband a slave woman.{{ <cite id="finkelstein-bible-unearthed" text="[8]" title="The Bible Unearthed, pp. 34–36, 319–323" /> }}
 
-Levenson, Jon D. *Inheriting Abraham: The Legacy of the Patriarch in Judaism, Christianity, and Islam*. Princeton University Press, 2012.
+Two books of the mid-1970s took this case apart: *The Historicity of the Patriarchal Narratives* (1974) by the American biblical scholar Thomas L. Thompson, and Van Seters's study of 1975.
+They showed that the customs cited were not confined to the second millennium BCE and that several details of the stories belong to a later world.{{ <cite id="10" text="[10]" title="Thompson, The Historicity of the Patriarchal Narratives" /> }}{{ <cite id="11" text="[11]" title="Van Seters, Abraham in History and Tradition" /> }}{{ <cite id="7" text="[7]" title="Van Seters, 'Abraham'" /> }}
+Abraham owns camels ({% <libref book="genesis-woh" chapter={12} verse={16}> %}Genesis 12:16{% </libref> %}), yet at the copper-working sites of the Aravah Valley camel bones appear almost only in layers from the last third of the tenth century BCE or later.{{ <cite id="12" text="[12]" title="Sapir-Hen and Ben-Yosef, Tel Aviv 40" /> }}
+He makes a treaty in “the land of the Philistines” ({% <libref book="genesis-woh" chapter={21} verse={32}> %}21:32{% </libref> %}), a people who settled on the coast of Canaan after 1200 BCE.
+His home city is Ur of the Chaldeans, and the Chaldeans were tribes believed to have entered Babylonia in the eleventh century BCE or a little earlier, who later gave the country a ruling dynasty.{{ <cite id="skinner-genesis-icc" text="[1]" title="Skinner, Genesis, p. 237" /> }}
+Israel Finkelstein, an Israeli archaeologist, and the historian Neil Asher Silberman concluded in 2001 that the stories were written down in Judah in the eighth and seventh centuries BCE, probably on the basis of older local traditions.{{ <cite id="finkelstein-bible-unearthed" text="[8]" title="The Bible Unearthed, pp. 36–38, 45" /> }}
+The early date has kept defenders: the Egyptologist Kenneth A. Kitchen argued in 1995 that features such as the price paid for Joseph, the alliance of kings in Genesis 14 and the form of the patriarchs' names fit the first half of the second millennium BCE, and the biblical scholar Ronald S. Hendel replied that none of them is confined to that period.{{ <cite id="35" text="[35]" title="Kitchen, 'The Patriarchal Age: Myth or History?'" /> }}{{ <cite id="36" text="[36]" title="Hendel, 'Dating the Patriarchal Age: Where Kitchen Erred'" /> }}
 
-### Christian theological engagement
+No text from outside the Bible names Abraham.
+The nearest thing is an entry in the list of towns that Pharaoh Shoshenq I had carved at Karnak about 925 BCE, which the American Egyptologist James Henry Breasted read in 1904 as “The Field of Abram”: a place name in southern Palestine.{{ <cite id="13" text="[13]" title="Breasted, 'The Earliest Occurrence of the Name of Abram', pp. 35–36" /> }}
 
-Paul of Tarsus. *Epistle to the Romans*; *Epistle to the Galatians*. New Testament primary text.
+The second edition of the *Encyclopaedia Judaica* (2007) states the present position: the attempts to find a second-millennium setting “have not withstood the test of time”, and current scholarship “tends to see Abraham as a fictitious symbolic model of faith”.{{ <cite id="2" text="[2]" title="Encyclopaedia Judaica, 'Abraham'" /> }}
 
-Augustine of Hippo. *De Civitate Dei* (*The City of God*). c. 413-426 CE. Books XV-XVI.
+## In later Jewish tradition
 
-Aquinas, Thomas. *Summa Theologiae*. c. 1265-1274.
+The book of Joshua says of Abraham's family what Genesis leaves out: “Your fathers dwelt of old time beyond the River, even Terah, the father of Abraham, and the father of Nahor: and they served other gods” ({% <libref book="joshua" chapter={24} verse={2}> %}Joshua 24:2{% </libref> %}).{{ <cite id="6" text="[6]" title="Joshua 24:2" /> }}
+Later writers told how Abraham came to break with those gods.
 
-Calvin, John. *Commentary on Genesis*. 1554.
+### Jubilees
 
-Cocceius, Johannes. *Summa Doctrinae de Foedere et Testamento Dei*. 1648.
+In the {% <wiki slug="book-of-jubilees"> %}Book of Jubilees{% </wiki> %}, a retelling of Genesis from the second century BCE, the boy Abram sees through the idols at fourteen and later argues with his father and burns the house of the idols by night.
+He watches the stars to forecast the year's rain, until a thought stops him:
 
-Soulen, R. Kendall. *The God of Israel and Christian Theology*. Fortress, 1996.
+> “All the signs of the stars, and the signs of the moon and of the sun, are all in the hand of the Lord. And why am I searching?”
+> ({% <libref book="jubilees-woh" chapter={12} verse={17}> %}Jubilees 12:17{% </libref> %})
 
-### Islamic engagement
+Jubilees also explains the test of Genesis 22.
+It is proposed in heaven by the prince Mastema, an accuser like the {% <wiki slug="satan"> %}Satan{% </wiki> %} of the book of Job: “bid him offer him as a burnt-offering on the altar, and Thou wilt see if he will do this command” ({% <libref book="book-of-jubilees" chapter={17} verse={10}> %}Jubilees 17:10{% </libref> %}; 17:16 in R. H. Charles's verse numbers).
+The book counts ten trials of Abraham, a number the Mishnah repeats.{{ <cite id="book-of-jubilees" text="[14]" title="Jubilees 11:14–12:27" /> }}{{ <cite id="charles-apocrypha-pseudepigrapha" text="[15]" title="Jubilees 17:9–12; 19:5" /> }}{{ <cite id="7" text="[7]" title="Van Seters, 'Abraham'" /> }}{{ <cite id="sefaria" text="[16]" title="Mishnah Avot 5:3" /> }}
 
-The Quran. Sura 2 (al-Baqarah), Sura 3 (Ali Imran), Sura 6 (al-An'am), Sura 11 (Hud), Sura 14 (Ibrahim), Sura 19 (Maryam), Sura 21 (al-Anbiya), Sura 22 (al-Hajj), Sura 26 (al-Shu'ara), Sura 29 (al-Ankabut), Sura 37 (al-Saffat), Sura 51 (al-Dhariyat), Sura 60 (al-Mumtahanah), and related passages. Various translations and editions.
+### Apocalypse of Abraham and Josephus
 
-Firestone, Reuven. *Journeys in Holy Lands: The Evolution of the Abraham-Ishmael Legends in Islamic Exegesis*. SUNY Press, 1990.
+The Apocalypse of Abraham survives only in Old Slavonic; G. H. Box, whose English translation from the Slavonic appeared in 1918, dated the lost original to about 100 CE.
+Its first part tells how Abraham saw his father's idols break and burn, and its second, built on the vision of Genesis 15, takes him up to heaven with the angel Jaoel as guide.{{ <cite id="17" text="[17]" title="Box, The Apocalypse of Abraham, pp. vii–x, xv–xvi" /> }}
+The historian Josephus, writing in Greek in the first century CE, made him a philosopher: “he was the first that ventured to publish this notion, That there was but one God, the Creator of the universe”.
+His Abraham also teaches the Egyptians arithmetic and astronomy.{{ <cite id="18" text="[18]" title="Josephus, Antiquities 1.7.1; 1.8.2" /> }}
 
-Bakhos, Carol. *The Family of Abraham: Jewish, Christian, and Muslim Interpretations*. Harvard University Press, 2014.
+### Rabbinic tradition
 
-### Baha'i engagement
+The best-known rabbinic story is told in Genesis Rabbah, the classical rabbinic commentary on Genesis.
+Terah keeps a shop of idols and leaves his son in charge; Abraham smashes them with a stick, puts the stick in the hand of the largest and tells his father that the idols fought.
+King Nimrod has him thrown into a furnace, from which he comes out unharmed.{{ <cite id="sefaria" text="[16]" title="Genesis Rabbah 38:13" /> }}
+The furnace grew out of the name Ur, which was read as the Hebrew word for fire.{{ <cite id="skinner-genesis-icc" text="[1]" title="Skinner, Genesis, p. 237" /> }}
+The Akedah is read in the synagogue at the New Year, when the ram's horn is blown.{{ <cite id="3" text="[3]" title="Jewish Encyclopedia, 'Abraham'" /> }}
 
-Baha'u'llah. *The Kitab-i-Iqan* (*The Book of Certitude*). 1862.
+## In Christianity
 
-Effendi, Shoghi. *God Passes By*. Baha'i Publishing Trust, 1944.
+Paul builds his argument on the order of the chapters: Abraham was counted righteous for his faith in Genesis 15, before he was circumcised in Genesis 17.
+He is therefore “the father of all them that believe” ({% <libref book="romans" chapter={4} verse={11}> %}Romans 4:11{% </libref> %}), circumcised or not, and “they that are of faith, the same are sons of Abraham” ({% <libref book="galatians" chapter={3} verse={7}> %}Galatians 3:7{% </libref> %}).
+Paul reads the promised “seed” as Christ and treats Hagar and Sarah as an allegory of two covenants (Galatians 3:16; 4:22–26).
+The Letter of James draws another lesson from the same life: “Was not Abraham our father justified by works, in that he offered up Isaac his son upon the altar?” ({% <libref book="james" chapter={2} verse={21}> %}James 2:21{% </libref> %}).
+The Letter to the Hebrews says that Abraham offered Isaac in the belief that God could raise the dead (11:17–19).
+In the Gospel of John, {% <wiki slug="jesus"> %}Jesus{% </wiki> %} says: “Before Abraham was born, I am” ({% <libref book="john" chapter={8} verse={58}> %}John 8:58{% </libref> %}).{{ <cite id="19" text="[19]" title="Romans 4; Galatians 3–4; James 2:21–24; Hebrews 11:17–19; John 8:58" /> }}
 
-### Kabbalistic engagement
+## In Islam
 
-*The Zohar*. c. 1280-1290 CE. Various editions.
+Abraham (*Ibrāhīm*) is among the figures the Qur'an names most often.{{ <cite id="7" text="[7]" title="Van Seters, 'Abraham'" /> }}
+He reasons his way from a star, the moon and the sun to their maker, saying of the star: “I love not things that set” (6:76).
+As a youth he breaks the idols of his people, all but the largest, and is thrown into a fire that receives the order: “O fire, be coolness and peace for Abraham” (21:69).
+Both scenes have close parallels in the Jewish stories told above.{{ <cite id="2" text="[2]" title="Encyclopaedia Judaica, 'Abraham'" /> }}
+The Qur'an then sets him apart from the two older religions:
 
-Scholem, Gershom. *Major Trends in Jewish Mysticism*. Schocken, 1941.
+> “Abraham was not a Jew, nor yet a Christian; but he was an upright man who had surrendered (to Allah), and he was not of the idolaters.”
+> ({% <libref book="quran" chapter={3} verse={67}> %}Qur'an 3:67{% </libref> %}, in Marmaduke Pickthall's translation)
 
-### Ancient-astronaut and alternative-history engagement
+“Upright” translates *ḥanīf*, and “surrendered” translates *muslim*.
+{% <wiki slug="muhammad"> %}Muhammad{% </wiki> %} is told to follow the religion of Abraham (16:123), which Islamic tradition calls the {% <wiki slug="hanafiyya"> %}Ḥanīfiyya{% </wiki> %}.
+Abraham and Ishmael raise the foundations of “the House”, the Kaaba at Mecca (2:125–127), and Abraham proclaims the pilgrimage (22:26–27).{{ <cite id="the-qur-an" text="[20]" title="Qur'an 2:124–127; 3:67; 4:125; 6:74–79; 16:123; 21:51–70; 22:26–27" /> }}
+S. D. Goitein, a historian of Jewish and Islamic society, observed that the Qur'an links Abraham with Ishmael and with the Kaaba only in its later passages.{{ <cite id="2" text="[2]" title="Encyclopaedia Judaica, 'Abraham'" /> }}
 
-Sitchin, Zecharia. *The Wars of Gods and Men*. Avon, 1985.
+In the Qur'an's account of the sacrifice (37:100–111) Abraham tells his son of a dream in which he must sacrifice him, and the boy, who is not named, answers: “O my father! Do that which thou art commanded” (37:102).{{ <cite id="the-qur-an" text="[20]" title="Qur'an 37:99–113" /> }}
+The historian al-Ṭabarī (died 923) reported that the earliest Muslim authorities disagreed about which son was meant, listed those who said Isaac and those who said Ishmael, and decided for Isaac.{{ <cite id="21" text="[21]" title="al-Ṭabarī, Prophets and Patriarchs, pp. 82–90" /> }}
+Muslim tradition has long held that the son was Ishmael, and the Feast of the Sacrifice at the end of the pilgrimage commemorates the event.{{ <cite id="22" text="[22]" title="deClaissé-Walford, 'Ishmael, the Qur'ān, and the Bible'" /> }}{{ <cite id="23" text="[23]" title="ʿĪd al-Aḍḥā" /> }}
 
-Sitchin, Zecharia. *The Earth Chronicles Expeditions*. Bear & Company, 2004.
+The Canadian writer Dan Gibson has argued since 2011 that the original Kaaba stood at {% <wiki slug="petra"> %}Petra{% </wiki> %} in Jordan, on the ground that the earliest mosques face that city.
+David A. King, a historian of Islamic astronomy, replied that early mosques were aligned by the cardinal directions and by sunrise and sunset at the solstices, and cannot be tested against modern bearings.
+Gibson's is a minority view, and most historians of early Islam reject it.{{ <cite id="from-petra-back-to-makka" text="[24]" title="King, 'From Petra back to Makka'" /> }}{{ <cite id="early-islamic-qiblas" text="[25]" title="Gibson, Early Islamic Qiblas" /> }}
 
-Biglino, Mauro. *Various works* (Italian-language scholarship).
+## In other traditions
 
-### Cross-cultural founding-patriarch comparative scholarship
+The Latter-day Saint movement has a Book of Abraham, told in the first person and published by {% <wiki slug="joseph-smith"> %}Joseph Smith{% </wiki> %} in 1842 as a translation of Egyptian papyri ({% <libref book="book-of-abraham" chapter={1} verse={1}> %}Abraham 1:1{% </libref> %}).{{ <cite id="book-of-abraham" text="[26]" title="Book of Abraham 1:1" /> }}
+The surviving papyrus fragments are funerary texts of a much later age, and the church's own essay on the book grants that their characters do not match its text.{{ <cite id="27" text="[27]" title="Translation and Historicity of the Book of Abraham" /> }}
+In the Bahá'í Faith, Shoghi Effendi wrote that its founder Bahá'u'lláh descended from Abraham “through his wife Katurah”.{{ <cite id="28" text="[28]" title="Shoghi Effendi, God Passes By, chapter 6" /> }}
 
-Frazer, James G. *Folk-lore in the Old Testament*. 3 vols. Macmillan, 1918.
+## Interpretation
 
-Levenson, Jon D. *Inheriting Abraham*. Princeton University Press, 2012. (Treated above; cross-tradition comparative engagement.)
+The binding of Isaac has drawn most of the debate.
+A frequent suggestion is that the story arose as a protest against child sacrifice.
+Van Seters answers that this “is speculative and has little support in the present text”, which presents the command as a test and praises the obedience.{{ <cite id="7" text="[7]" title="Van Seters, 'Abraham'" /> }}
+The words “now I know” troubled readers who held that God knows everything beforehand.
+Moses Maimonides, the twelfth-century Jewish philosopher, concluded that the test was held so that “all people shall learn how far we must go in the fear of God”.
+Nahmanides, in the next century, held that a trial is “for the good of the one who is being tried”, who is rewarded for the deed as well as the intention.{{ <cite id="sefaria" text="[16]" title="Guide for the Perplexed 3.24; Nahmanides on Genesis 22:1" /> }}
 
-Goodman, Lenn E. *Judaism, Human Rights, and Human Values*. Oxford University Press, 1998.
+Immanuel Kant wrote in 1798 that Abraham should have answered the voice that he was certain he ought not to kill his son and could never be certain that the voice was God's.{{ <cite id="29" text="[29]" title="Kant, The Conflict of the Faculties, AA 7:63" /> }}
+Søren Kierkegaard, in *Fear and Trembling* (1843), saw in the same act the “knight of faith”, who obeys a command that sets the general moral law aside and whose act no one else can understand.{{ <cite id="30" text="[30]" title="Kierkegaard, Fear and Trembling" /> }}
 
-### Comparative cross-cultural test-narrative scholarship
+The modern phrase “Abrahamic religions” suggests common ground.
+Jon D. Levenson, a scholar of the Hebrew Bible, argued in *Inheriting Abraham* (2012) that each tradition has made its own Abraham: for the rabbis an ancestor who keeps the Torah, for Paul a man justified by faith, for the Qur'an a *ḥanīf* who submits to God.
+Concord between the religions is to be desired, he wrote, but “the patriarch is less useful to that end than many think”.{{ <cite id="31" text="[31]" title="Levenson, Inheriting Abraham, p. 10" /> }}{{ <cite id="32" text="[32]" title="Mikva, review of Inheriting Abraham" /> }}
 
-Spiegel, Shalom. *The Last Trial*. (Treated above; principal Akedah comparative engagement.)
+## In Wheel of Heaven
 
-Kierkegaard, Søren. *Fear and Trembling*. 1843. (Principal philosophical Akedah engagement.)
-
-Levenson, Jon D. *The Death and Resurrection of the Beloved Son*. (Treated above.)
-
-### Web resources
-
-"Abraham." *Wikipedia*. <https://en.wikipedia.org/wiki/Abraham>.
-
-"Binding of Isaac." *Wikipedia*. <https://en.wikipedia.org/wiki/Binding_of_Isaac>.
-
-"Ibrahim (Islam)." *Wikipedia*. <https://en.wikipedia.org/wiki/Abraham_in_Islam>.
-
-"Abraham in History and Tradition." *Wikipedia*. <https://en.wikipedia.org/wiki/Historicity_of_the_Bible#Historicity_of_the_patriarchs>.
-
-"Lekh-Lekha." *Wikipedia*. <https://en.wikipedia.org/wiki/Lekh-Lekha>.
-
-"Abrahamic religions." *Wikipedia*. <https://en.wikipedia.org/wiki/Abrahamic_religions>.
-
-"Abraham." *Jewish Encyclopedia*. <https://www.jewishencyclopedia.com/articles/360-abraham>.
+Wheel of Heaven reads the Elohim of Genesis, with the Raëlian books, as a human civilization from another world.
+*The Book Which Tells the Truth* mentions Abraham once, in its comment on Genesis 22: “The creators put him to the test to see whether his feelings toward them were strong enough” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={89}> %}2:89{% </libref> %}).
+It calls him the chief of the people of Israel, where Genesis shows one household, and sets the test after the destruction of Sodom.
+{% <claim type="framework" id="woh-claim-0062"> %}The same book describes that destruction, for which Abraham pleads in Genesis 18, as an atomic strike on men preparing an expedition against the creators{% </claim> %} ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={78}> %}2:78–87{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[33]" title="The Book Which Tells the Truth 2:77–90" /> }}
+Raël later reports, without naming Abraham, that Satan was charged with testing the prophets ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={30}> %}*Let's Welcome the Extraterrestrials* 2:30{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[34]" title="Let's Welcome the Extraterrestrials 2:30" /> }}
+The books do not mention the call or the covenants of Genesis 15 and 17.
+{% <claim type="speculative" id="woh-claim-0045"> %}Wheel of Heaven reads the covenant with Abraham as a renewal of the alliance first made with Noah after the Flood{% </claim> %}, which goes beyond the books.
+Its timeline conjectures that Satan's party proposed the test, as in Jubilees, and sets Abraham near the end of the {% <wiki slug="world-age"> %}world age{% </wiki> %} of Taurus, before 2,370 BCE, a date the books do not give; the biblical figures point to about 2100 BCE.
