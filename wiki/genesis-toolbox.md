@@ -1,395 +1,184 @@
 +++
 title = "Genesis Toolbox"
 slug = "genesis-toolbox"
-description = "The Genesis Toolbox is the corpus's collective name for the integrated stack of sciences and technologies the Raëlian canon describes the Elohim as using to carry out Genesis: planetary survey and solar-emission analysis, terraforming, laboratory life engineering, designed ecology, mission logistics and remediation, and the cellular-plan recreation technology that sustains the creators themselves. Assembled from the canon's own creation account (The Book Which Tells the Truth, chapter 2), the entry treats the creation of life on Earth as a documented engineering program — one the canon says was inherited from the Elohim's own creators and is now being independently re-acquired, piece by piece, by humanity."
+description = "Genesis Toolbox is this site's term for the means that the Raëlian books describe in the making of life on Earth, from survey satellites to cells kept in store."
 template = "wiki-page.html"
 toc = true
 
 [extra]
-editorial_pass = "2026-08"
+editorial_pass = "2026-12"
 claim_type = "framework"
-core_claim_ids = ["woh-claim-0030", "woh-claim-0039", "woh-claim-0065"]
-core_versions = { woh-claim-0030 = "0.1.0", woh-claim-0039 = "0.1.0", woh-claim-0065 = "0.1.0" }
+core_claim_ids = ["woh-claim-0039", "woh-claim-0059", "woh-claim-0065"]
+core_versions = { woh-claim-0039 = "0.1.0", woh-claim-0059 = "0.1.0", woh-claim-0065 = "0.1.0" }
 category = "Cosmology & Framework"
 entry_type = "concept"
-alternative_names = ["Genesis toolkit", "the Elohim's creation program", "creation technologies of the Elohim", "the creation stack (informal)"]
-timeline = ["pre-creation", "aquarius"]
+summary = "Genesis Toolbox is this site's own term for the means by which, in the Raëlian books, the Elohim prepared the Earth and made its living things. The first of those books goes through the six days of Genesis 1 and names satellites, explosions, laboratories and cells made from chemicals. Some of these means exist today in early form, others not at all."
+alternative_names = ["Genesis toolkit"]
+timeline = ["capricorn", "sagittarius", "scorpio", "libra", "virgo", "leo", "aquarius"]
 see_also = [
-    { title = "Terraforming", path = "wiki/terraforming", description = "The planetary-modification component — the mainstream discipline and the canon's single-continent works." },
-    { title = "Life Engineering", path = "wiki/life-engineering", description = "The umbrella discipline for the toolbox's central capability: designing and building organisms." },
-    { title = "Genetic Engineering", path = "wiki/genetic-engineering", description = "The DNA-modification component, and the first piece of the toolbox humanity re-acquired." },
-    { title = "Synthetic Biology", path = "wiki/synthetic-biology", description = "The design–build–test discipline the corpus reads as the closest present-day match to the canon's creation vocabulary." },
-    { title = "Genesis", path = "wiki/genesis", description = "The compressed report the toolbox reconstructs — the biblical account read as staged creation work." },
-    { title = "Intelligent Design", path = "wiki/intelligent-design", description = "The design-inference debate the toolbox gives the framework's answer to: designers with tools, not a deity." },
-    { title = "Elohim", path = "wiki/elohim", description = "The civilization whose working equipment this entry catalogues." },
-    { title = "Council of Eternals", path = "wiki/council-of-the-eternals", description = "The governing body sustained by the toolbox's recreation technology." },
+    { title = "Genesis", path = "/wiki/genesis/", description = "The first book of the Hebrew Bible, whose opening chapter the account follows." },
+    { title = "Genetic Engineering", path = "/wiki/genetic-engineering/", description = "The direct alteration of an organism's DNA, its history and its uses." },
+    { title = "Synthetic Biology", path = "/wiki/synthetic-biology/", description = "The design and construction of biological parts and systems." },
+    { title = "Terraforming", path = "/wiki/terraforming/", description = "Proposals to make another planet habitable." },
+    { title = "Noah's Ark", path = "/wiki/noahs-ark/", description = "The vessel of the Flood story and its interpretations." },
+    { title = "Intelligent Design", path = "/wiki/intelligent-design/", description = "The argument that living things show signs of design, and its critics." },
+    { title = "Age of Scorpio", path = "/timeline/age-of-scorpio/", description = "The timeline chapter on the making of the first cells and plants." },
+    { title = "Jean Sendy", path = "/wiki/jean-sendy/", description = "The French writer who read Genesis as a report about astronauts." },
+]
+references = [
+    { id = "the-book-which-tells-the-truth", locator = "2:2–25; 2:58–68; 3:165–184; 3:279; 4:49; 5:53–62; 7:19–39", note = "Published in French in 1974. The passages used are dictated Messages." },
+    { id = "genesis", locator = "1:1–30", note = "Quoted from the Wheel of Heaven translation of the Hebrew of the Leningrad Codex, which leaves the word Elohim untranslated." },
+    { id = "sendy-ces-dieux", locator = "p. 12; chapters 16–22, pp. 130–187", note = "Read directly in French, in a digital copy of the reissue by J'ai lu." },
+    { id = "skinner-genesis-icc", locator = "pp. 4–9", note = "Read directly. The classic critical commentary in English." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "2:53; 2:69–80", note = "2:53 is from Yahweh's message; 2:69–80 is Raël's account of what he saw." },
+    { id = "lets-welcome-the-extraterrestrials", locator = "1:147–148; 2:22", note = "1:147–148 are Raël's own answers and 2:22 is his account of further revelations; neither is a dictated Message." },
+    { title = "Magellan", author = "NASA", url = "https://science.nasa.gov/mission/magellan/", note = "Read directly." },
+    { title = "How Do We See the Surface of Venus from Space?, The Planetary Society", author = "Kate Howells", date = "2023", locator = "December 29, 2023", url = "https://www.planetary.org/articles/how-do-we-see-the-surface-of-venus-from-space", note = "Read directly." },
+    { title = "NASA's Webb Detects Carbon Dioxide in Exoplanet Atmosphere", author = "NASA", date = "2022", locator = "August 25, 2022", url = "https://science.nasa.gov/universe/exoplanets/nasas-webb-detects-carbon-dioxide-in-exoplanet-atmosphere/", note = "Read directly." },
+    { title = "Radiation Measurements on Mars", author = "NASA", date = "2013", locator = "December 9, 2013", url = "https://science.nasa.gov/resource/radiation-measurements-on-mars", note = "Read directly." },
+    { title = "Sedan Crater, NNSS-SEDN-U-0047-Rev01", author = "Nevada National Security Site", date = "2022", locator = "May 2022", url = "https://nnss.gov/wp-content/uploads/2023/04/NNSS-SEDN-U-0047-Rev01-1.pdf", note = "Read directly." },
+    { title = "Plowshare Program, NNSS-PLOW-U-0028-Rev01", author = "Nevada National Security Site", date = "2022", locator = "July 2022", url = "https://nnss.gov/wp-content/uploads/2023/04/NNSS-PLOW-U-0028-Rev01-1.pdf", note = "Read directly." },
+    { title = "Mars Terraforming Not Possible Using Present-Day Technology", author = "NASA", date = "2018", locator = "July 30, 2018", url = "https://www.nasa.gov/news-release/mars-terraforming-not-possible-using-present-day-technology/", note = "Read directly. Reports the study by Bruce Jakosky and Christopher Edwards in Nature Astronomy, which was not opened." },
+    { title = "Is Terraforming Mars Possible?", author = "Los Alamos National Laboratory", date = "2025", locator = "May 13, 2025", url = "https://www.lanl.gov/media/news/0513-terraforming-mars", note = "Read directly. Reports The Case for Mars Terraforming Research, a perspective in Nature Astronomy, which was not opened." },
+    { title = "First Self-Replicating Synthetic Bacterial Cell", author = "J. Craig Venter Institute", date = "2010", url = "https://www.jcvi.org/research/first-self-replicating-synthetic-bacterial-cell", note = "Read directly. The institute's own account." },
+    { title = "First Minimal Synthetic Bacterial Cell", author = "J. Craig Venter Institute", date = "2016", url = "https://www.jcvi.org/research/first-minimal-synthetic-bacterial-cell", note = "Read directly. The institute's own account." },
+    { title = "Building Synthetic Cells: From the Technology Infrastructure to Cellular Entities, ACS Synthetic Biology 13 (4)", author = "Lynn J. Rothschild and others", date = "2024", locator = "pp. 974–997", url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC11037263", note = "Read in part, in the open-access version. Source for the transfer of the synthetic genomes into existing cells." },
+    { title = "For the First Time, a Cell Built From Scratch Grows and Divides, Quanta Magazine", author = "Yasemin Saplakoglu", date = "2026", locator = "July 1, 2026", url = "https://www.quantamagazine.org/for-the-first-time-a-cell-built-from-scratch-grows-and-divides-20260701/", note = "Read directly. The study itself, a preprint on bioRxiv, was not opened." },
+    { title = "Did Scientists Just Create Synthetic Life?, Scientific American", author = "Lori Youmshajekian", date = "2026", locator = "July 14, 2026", url = "https://scientificamerican.com/article/did-scientists-just-create-synthetic-life", note = "Read directly." },
+    { title = "Lessons from Biosphere 2, The Scientist", author = "Mark Nelson", date = "2018", locator = "August 2018", url = "https://www.the-scientist.com/lessons-from-biosphere-2-64464", note = "Read directly. Adapted from his book Pushing Our Limits (2018); he belonged to the first crew." },
+    { title = "Cloning Fact Sheet", author = "National Human Genome Research Institute", url = "https://www.genome.gov/about-genomics/fact-sheets/Cloning-Fact-Sheet", note = "Read directly." },
+    { title = "Advancements for Black-footed Ferret Conservation Continue with New Offspring from Cloned Ferret", author = "U.S. Fish and Wildlife Service", date = "2024", locator = "November 1, 2024", url = "https://fws.gov/press-release/2024-11/advancements-black-footed-ferret-conservation-continue-new-offspring-cloned", note = "Read directly." },
+    { title = "Three Ways to Travel at (Nearly) the Speed of Light", author = "NASA", date = "2019", locator = "May 29, 2019", url = "https://www.nasa.gov/solar-system/three-ways-to-travel-at-nearly-the-speed-of-light/", note = "Read directly." },
+    { title = "An Introduction to Evolution, Understanding Evolution", author = "University of California Museum of Paleontology", url = "https://evolution.berkeley.edu/evolution-101/an-introduction-to-evolution/", note = "Read directly." },
+    { title = "When Did Life Originate?, Understanding Evolution", author = "University of California Museum of Paleontology", url = "https://evolution.berkeley.edu/from-soup-to-cells-the-origin-of-life/when-did-life-originate/", note = "Read directly." },
+    { id = "kitzmiller-v-dover-area-school-district-400-f-supp-2d-707-m-d-pa-2005-judge-john", locator = "Memorandum Opinion of December 20, 2005", note = "Read in part, in the TalkOrigins Archive transcript." },
+    { title = "Plate Tectonics", author = "National Geographic Society", url = "https://education.nationalgeographic.org/resource/plate-tectonics/", note = "Read directly." },
+    { id = "atrahasis", locator = "Tablet I", note = "Read in the Wheel of Heaven translation. Provisional; not checked by an Assyriologist." },
+    { id = "aliens-adored", locator = "p. 35", note = "Read directly." },
+    { title = "Genesis, Exodus, and the Composition of the Torah, TheTorah.com", author = "Konrad Schmid", date = "2021", url = "https://www.thetorah.com/article/genesis-exodus-and-the-composition-of-the-torah", note = "Read directly." },
+    { title = "Popol Vuh: Sacred Book of the Quiché Maya People", author = "Allen J. Christenson (trans.)", date = "2007", locator = "pp. 65–76, 179–184", url = "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf", note = "Read directly in the electronic edition." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Corpus synthesis concept — the integrated science-and-technology stack the canon describes the Elohim as using to create life on Earth and on other worlds"],
-    ["canonical_basis", "The Book Which Tells the Truth, chapter 2 (the creation account), with the recreation technology detailed in chapters 3 and 7"],
-    ["program_phases", "Planetary survey and solar analysis → terraforming → laboratory life engineering → ecological balancing → ongoing logistics, preservation, and remediation"],
-    ["component_entries", "Terraforming, Life Engineering, Genetic Engineering, Synthetic Biology; the survey, ecology, and recreation layers are treated here"],
-    ["longevity_technology", "Recreation from the cellular plan — the corpus's operative term; the canon reports body lifespans of 750–1,200 years and serial re-embodiment of preserved individuals"],
-    ["provenance_in_canon", "Inherited, not invented once: the Elohim were themselves created by prior designers, and the canon states humanity is re-acquiring the same stack"],
-    ["corpus_position", "Framework synthesis under woh-claim-0039 (Genesis 1 as compressed creation report), woh-claim-0030 (the created creators), and woh-claim-0065 (the life-engineering convergence)"],
-    ["distinguished_from", "Creationism and the American Intelligent Design movement (a deity, no tools); astrobiology and origin-of-life science (natural processes, no designer)"],
-    ["status_in_framework", "Canon-explicit description of method, labelled framework: mainstream science recognizes the component disciplines but not their attributed use"],
+    ["type", "Collective term coined by this site"],
+    ["main_source", "The Book Which Tells the Truth (1974), chapter 2"],
+    ["biblical_text", "Genesis 1:1–30"],
+    ["said_to_be_used_by", "The Elohim, in several teams of scientists"],
+    ["means_named", "Satellites, explosions, laboratories, cells made from chemicals, stored cells, spacecraft"],
+    ["precedent", "Jean Sendy, Ces dieux qui firent le ciel et la terre (1969)"],
 ]
 +++
 
-The **Genesis Toolbox** is the corpus's collective name for the integrated
-stack of sciences and technologies that, per the Raëlian canon, the
-{% <wiki slug="elohim"> %}Elohim{% </wiki> %} needed — and used — to make Genesis
-happen: to select a planet, prepare it, create its living world from
-laboratory chemistry, balance that world into a functioning whole, and
-maintain the result across millennia. {% <claim type="framework" id="woh-claim-0039"> %}The canon's creation account describes
-each capability in operational terms, and the corpus reads the account, under
-its own claim discipline, as a compressed engineering report rather than a
-cosmogony.{% </claim> %} This entry assembles the full stack in mission order. The
-component technologies that mainstream science already practises have their
-own entries — {% <wiki slug="terraforming"> %}terraforming{% </wiki> %},
-{% <wiki slug="life-engineering"> %}life engineering{% </wiki> %},
-{% <wiki slug="genetic-engineering"> %}genetic engineering{% </wiki> %},
-{% <wiki slug="synthetic-biology"> %}synthetic biology{% </wiki> %} — and this
-entry treats in full the layers no other entry covers: the planetary survey,
-the designed ecology, the mission logistics, and the recreation technology.
+**Genesis Toolbox** is this site's own term for the means by which, according to the Raëlian books, the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}, human-like scientists from another planet, prepared the Earth and made its living things.
+It covers their survey craft, explosives, laboratories, stored cells and spaceships, and the making of cells from chemicals.
 
-Two properties of the toolbox organize everything below. It is **inherited**:
-the canon states the Elohim were themselves created by designers from
-elsewhere, so the stack was received, refined, and passed on rather than
-invented once. And it is **transmissible**: the same account predicts its
-re-acquisition by the creations — a trajectory the corpus tracks in
-present-day biology, at documentary strength and no further.
+The main source is chapter 2 of *The Book Which Tells the Truth* (1974), the first book of {% <wiki slug="rael"> %}Raël{% </wiki> %}, the French founder of the Raëlian movement.
+It goes through the six days of {% <wiki slug="genesis"> %}Genesis{% </wiki> %} 1 and says for each what was done and with what.{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth 2:2–25" /> }}
+In 1969 the French writer {% <wiki slug="jean-sendy"> %}Jean Sendy{% </wiki> %} had published a reading of the six days as the work of astronauts.{{ <cite id="sendy-ces-dieux" text="[3]" title="Sendy, Ces dieux qui firent le ciel et la terre, chapters 16–22" /> }}
 
-## The stack at a glance
+Some of these means exist today in early form.
+Planets are surveyed from orbit, animals have been cloned from frozen tissue, and in 2026 researchers reported a cell, put together from lifeless parts, that grows and divides but falls short of life.{{ <cite id="19" text="[19]" title="Scientific American, July 14, 2026" /> }}
+Biology explains the forms of life on Earth by evolution.{{ <cite id="24" text="[24]" title="An Introduction to Evolution" /> }}
 
-The prose sections below follow the program in mission order; the table cuts
-across it by capability domain — what each layer of the toolbox had to do,
-where the canon records it, and how far present-day science has come with the
-same capability.
+## Sources in the Raëlian books
 
-| Capability domain | Operations in the account | Canon record | Modern counterpart and status |
-|---|---|---|---|
-| Interstellar transit and transport | Crossing from the home world; candidate-planet selection; recurring crewed transfer of teams and equipment | TBWTT 2:5, 2:7 | Undemonstrated — interstellar flight remains theoretical; chemical and ion propulsion operate at interplanetary scale only |
-| Orbital operations and remote sensing | "Artificial satellites" placed to study the Earth's makeup and atmosphere; later, the orbital species archive of the Flood | TBWTT 2:7, 2:58 | Demonstrated — satellite remote sensing is routine; orbital biobanking is not |
-| Planetary survey and analysis | Solar-emission harmfulness study; cosmic-radiation profiling above and below the cloud layer; ocean-floor bathymetry; astronomical calibration of days, months, years | TBWTT 2:8, 2:12, 2:14, 2:18 | Demonstrated — heliophysics, atmospheric science, bathymetry, and planetary astronomy are mature disciplines |
-| Earth engineering ([terraforming](../terraforming/)) | Raising the seabed by controlled explosions to gather a single continent from a world ocean | TBWTT 2:14 | Concept only — the terraforming literature is theoretical; human civil engineering operates orders of magnitude below planetary scale |
-| [Life engineering](../life-engineering/) | Chemical synthesis of plant cells; staged creation of aquatic animals, birds, land animals; the human synthesis; reproduction as design requirement | TBWTT 2:16–2:33 | Partial — chemically synthesized bacterial genome (2010), minimal synthetic cell (2016); multicellular design-from-scratch undemonstrated |
-| Designed ecology | Trophic structure specified in advance: algae for the small fish, large fish to eat the smaller, carnivores to balance herbivores; extinction-avoidance as objective | TBWTT 2:20, 2:24 | Descriptive only — ecology models existing food webs; ecosystem construction remains beyond engineering practice |
-| Mission logistics and program organization | Distributed creation teams across the single continent; inter-team competitions; oversight and sanction from the home world | TBWTT 2:21, 2:28 | Analogous — big-science program structure (space agencies, genome consortia) at far smaller scale |
-| Preservation and remediation | Orbital species archive; scientific removal of radioactivity; staged atmosphere-tolerance testing before resettlement | TBWTT 2:58, 2:64 | Partial — seed and gene banks exist; environmental decontamination is practised; whole-biosphere recovery is not |
-| Recreation and continuity | Cellular sampling of every citizen; serial re-embodiment of selected individuals; de-extinction of vanished species | TBWTT 2:43, 3:283, 7:30–31, 7:56 | Partial at best — somatic-cell cloning demonstrated in animals; human re-embodiment and memory continuity undemonstrated and, in most jurisdictions, prohibited |
+Apart from Raël's opening and closing lines, chapter 2 of the first book gives words that he says an extraterrestrial dictated to him in December 1973.
+Other dictated passages in the same book add the ark, the storing of cells and the spacecraft.{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth 2:58–68; 3:165–184; 5:53; 7:30" /> }}
+In his second book, *Extraterrestrials Took Me to Their Planet* (1975), Raël describes a machine that he saw make living bodies, “according to the same principle we used to create the men of the Earth”, as he quotes Yahweh, the leader of the Elohim ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={53}> %}2:53{% </libref> %}, {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={69}> %}2:69–80{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[5]" title="Extraterrestrials Took Me to Their Planet 2:53; 2:69–80" /> }}
+In the third, *Let's Welcome the Extraterrestrials* (1979), he comments in his own words that the Elohim came “at a time when life did not exist” and that they “did take chemical components from the Earth” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={147}> %}1:147–148{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[6]" title="Let's Welcome the Extraterrestrials 1:147–148" /> }}
 
-The status column states mainstream science's own record and is not a
-framework claim; the attributed uses in the second column carry this entry's
-framework label.
+The passages name materials and results but give no procedures.
+The first book never speaks of genes or DNA; it says that the first cell in the womb “already possesses all the information to make a man one day” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={58}> %}2:58{% </libref> %}).
+In the third, Raël's account of further revelations speaks of “genetic engineering laboratories” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={22}> %}2:22{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[6]" title="Let's Welcome the Extraterrestrials 2:22" /> }}
 
-## A toolbox before Earth
+## The six days
 
-The canon's account opens on the Elohim's home world, at a stage it
-explicitly compares to present-day humanity: "men had reached a technical and
-scientific level comparable to the one you will soon attain," and began "to
-create primitive and embryonic forms of life, living cells in test tubes"
-({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={2}> %}TBWTT 2:2{% </libref> %}).
-Public opposition to the work on their own planet pushed the program
-off-world: the scientists "sought the planet that seemed to them most
-suitable for carrying out their projects"
-({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={5}> %}TBWTT 2:5{% </libref> %}).
-Earth was a site selection.
+The work begins on another planet, where scientists make “living cells in test tubes” until an animal escapes and kills, and the government forbids the experiments ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={2}> %}2:2{% </libref> %}).
+They look for a distant planet and find that the Earth has “all the elements necessary for the creation of artificial life” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={5}> %}2:5{% </libref> %}).
+Each “day” of Genesis lasts “about two thousand Earth years” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={10}> %}2:10{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth 2:2–10" /> }}
 
-The corpus marks the structural point its created-creators record carries: on the
-canon's account there is no first inventor of this toolbox. {% <claim type="framework" id="woh-claim-0030"> %}The Elohim
-discovered that they, too, were the product of designers from elsewhere, who
-were created in turn — an unbounded chain in which the stack described below
-is always inherited and always eventually handed on.{% </claim> %} The framework deploys
-that chain as its answer to the who-designed-the-designer objection: the
-regress is not a refutation but the canon's own cosmological structure.
+| Day | Genesis | Means named in *The Book Which Tells the Truth* |
+|---|---|---|
+| First (1:1–5) | “the breath of the Elohim hovering over the face of the waters”; “the light was good” | “Artificial satellites” to study the planet's “makeup and its atmosphere” (2:7); a test of whether the sun sent “harmful rays” (2:8) |
+| Second (1:6–8) | a dome that will “separate between waters and waters” | Study of “cosmic radiation above the clouds”, then descent below them (2:12) |
+| Third (1:9–13) | “let the dry ground appear”; plants “according to their kind” | “Fairly powerful explosions” that heap the sea floor into one continent (2:14); “plant cells from nothing other than chemicals” (2:16) |
+| Fourth (1:14–19) | luminaries “for signs and for appointed times, and for days and years” | Observation of the sun and stars to measure the day, month and year (2:18) |
+| Fifth (1:20–23) | swarming waters, birds, “the great dragons” | A food chain from plankton and algae to large fish (2:20); birds, with their courtship dances; dinosaurs, made by other teams (2:22) |
+| Sixth (1:24–31) | land animals; humankind “in our image” | Herbivores, then carnivores to balance them (2:24); human beings as “test-tube children” (2:25) |
 
-## Phase one: the survey
+The work is shared among groups spread over the new continent, which the book calls a “magnificent and gigantic laboratory”.
+They meet to compare results, hold competitions, and are joined by artists; “each human race corresponds to a team of creators” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={16}> %}2:16{% </libref> %}, {% <libref book="the-book-which-tells-the-truth" chapter={2} verse={21}> %}2:21–25{% </libref> %}).
+A later passage says that the makers “began with very simple creations”, the first of them single-celled, and ended with man, “an improved model of monkey” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={62}> %}5:62{% </libref> %}).
+Three earlier attempts on other planets had failed ({% <libref book="the-book-which-tells-the-truth" chapter={4} verse={49}> %}4:49{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth 2:16–25; 4:49; 5:62" /> }}
 
-Before anything was created, the account describes a full planetary
-assessment — the layer of the toolbox least noticed in popular treatments and
-nowhere else covered in this wiki.
+The account departs from Genesis at several points.
+Genesis names no instruments: there the Elohim speak, separate, make and shape (1:3–27).
+In Genesis the Elohim make the sun, moon and stars on the fourth day (1:16), and in the book they only observe them.
+Genesis gives the animals “every green plant for food” (1:30) and mentions no carnivores.
+The book speaks of dragons but passes over the verse that names them (1:21).{{ <cite id="genesis" text="[2]" title="Genesis 1:3–30" /> }}
 
-- **Orbital reconnaissance.** "They carried out reconnaissance trips, and
-  what you might call artificial satellites were placed around the Earth in
-  order to study its makeup and its atmosphere"
-  ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={7}> %}TBWTT 2:7{% </libref> %}).
-  The Earth of the survey is entirely water-covered and mist-shrouded.
+## Stored cells, craft and energy
 
-- **Solar-emission analysis.** "It was important, in order to create life on
-  Earth, to know whether the sun was not sending harmful rays to its surface,
-  which was studied. It turned out that the sun warmed the Earth correctly
-  without sending it harmful rays"
-  ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={8}> %}TBWTT 2:8{% </libref> %}).
-  The canon reads Genesis's "the light was good" as the recorded conclusion
-  of a radiation-safety study.
+The book describes the Flood as a nuclear attack on the Earth, before which exiled creators had {% <wiki slug="noah"> %}Noah{% </wiki> %} build a rocket that carried “a living cell of each species, male and female” in orbit ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={58}> %}2:58{% </libref> %}).
+Afterwards they made the radioactivity “disappear scientifically”, and each animal was “recreated from the cell preserved in the ark” ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={64}> %}2:64–68{% </libref> %}).
+Creators judged worthy of it receive a new body after death from a stored cell ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={30}> %}7:30–31{% </libref> %}), and a fragment of bone is said to be enough to restore the dead ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={184}> %}3:184{% </libref> %}).
+Species that disappear “will be able to live again when you know how to recreate them” ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={283}> %}3:283{% </libref> %}).
 
-- **Atmospheric and radiation profiling at altitude.** The teams studied
-  cosmic radiation above the cloud layer before descending between "the
-  waters above" (the clouds) and "the waters below" (the world ocean)
-  ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={12}> %}TBWTT 2:12{% </libref> %})
-  — the account's reading of the firmament.
+Their craft include small vehicles for short missions and a “large intergalactic ship” ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={165}> %}3:165–166{% </libref> %}), driven by “a mode of propulsion using the atom” at seven times the speed of light ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={53}> %}5:53{% </libref> %}).
+Atomic energy “in a closed circuit”, solar energy and other sources supply their home planet ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={39}> %}7:39{% </libref> %}); the creation account names no source of power.{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth 2:58–68; 3:165–184; 5:53; 7:30–39" /> }}
 
-- **Astronomical calibration.** By observing the stars and the sun the teams
-  measured the length of the Earth's days, months, and years, "which would
-  help them regulate their lives on this new planet"
-  ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={18}> %}TBWTT 2:18{% </libref> %})
-  — the canon's operational reading of the fourth "day," in which the lights
-  in the firmament serve "for signs, and for seasons."
+## Present-day counterparts
 
-The survey phase is also where the account defines its own timescale: each
-creation "day" is a precessional period, "about two thousand Earth years"
-({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={10}> %}TBWTT 2:10{% </libref> %}).
-The corpus carries this staged reading — days as working periods, the works
-as project stages, the vocabulary as observational — as its record on
-{% <wiki slug="genesis"> %}Genesis{% </wiki> %} 1 as a compressed creation report.
+| Means in the book | Present state |
+|---|---|
+| Survey from orbit | NASA's Magellan probe mapped 98 percent of Venus between 1990 and 1992,{{ <cite id="7" text="[7]" title="NASA, Magellan" /> }} by radar, which passes through the planet's thick clouds.{{ <cite id="8" text="[8]" title="Howells 2023" /> }} In 2022 the Webb telescope found carbon dioxide in the atmosphere of a planet 700 light-years away.{{ <cite id="9" text="[9]" title="NASA 2022" /> }} |
+| Test for harmful rays | A detector on the Curiosity rover began to measure natural radiation on the surface of Mars in 2012.{{ <cite id="10" text="[10]" title="NASA 2013" /> }} |
+| Earth-moving by explosion | The American Plowshare Program (1958–1975) tested nuclear charges for digging canals and harbors. One blast in 1962 moved about 12 million tons of earth.{{ <cite id="11" text="[11]" title="Sedan Crater" /> }} The program ended for lack of support.{{ <cite id="12" text="[12]" title="Plowshare Program" /> }} |
+| A habitable planet | A NASA-sponsored study of 2018 found that making Mars Earth-like “is not possible using present-day technology”.{{ <cite id="13" text="[13]" title="NASA 2018" /> }} In 2025 other researchers argued that new ways of warming Mars justify further research.{{ <cite id="14" text="[14]" title="Los Alamos National Laboratory 2025" /> }} |
+| Cells from chemicals | A genome made from chemicals ran a bacterial cell in 2010,{{ <cite id="15" text="[15]" title="J. Craig Venter Institute 2010" /> }} and one of only 473 genes did so in 2016;{{ <cite id="16" text="[16]" title="J. Craig Venter Institute 2016" /> }} both were installed in existing cells.{{ <cite id="17" text="[17]" title="Rothschild and others 2024" /> }} In 2026 a team at the University of Minnesota led by Kate Adamala reported, ahead of peer review, a cell put together from lifeless parts that grows, copies its DNA and divides.{{ <cite id="18" text="[18]" title="Quanta Magazine, July 1, 2026" /> }} Its ribosomes, the molecular machines that make proteins, are taken from bacteria and must be supplied from outside, and after five divisions the cells deteriorate.{{ <cite id="19" text="[19]" title="Scientific American, July 14, 2026" /> }} |
+| A balanced living world | In Biosphere 2, a sealed set of ecosystems in Arizona (first crew 1991–1993), oxygen slowly fell and there were “significant species losses”.{{ <cite id="20" text="[20]" title="Nelson, Lessons from Biosphere 2" /> }} |
+| Animals from stored cells | Dolly the sheep was the one live birth from 277 cloned embryos. Cloning needs an egg cell and usually a surrogate mother.{{ <cite id="21" text="[21]" title="Cloning Fact Sheet" /> }} A ferret cloned from tissue collected in 1988 bore young in 2024.{{ <cite id="22" text="[22]" title="U.S. Fish and Wildlife Service 2024" /> }} |
+| Travel faster than light | In the theory of relativity the speed of light in a vacuum is “impossible to surpass”.{{ <cite id="23" text="[23]" title="NASA 2019" /> }} |
 
-## Phase two: terraforming
+That a thing can be done is no evidence that it was done.
 
-The account's geo-engineering is brief and concrete. The survey found the
-world ocean "not very deep and roughly equal everywhere"; the teams then, "by
-means of fairly powerful explosions that did something like the work of
-bulldozers," raised the seabed to gather the landmass into **a single
-continent**
-({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={14}> %}TBWTT 2:14{% </libref> %})
-— the canon's reading of "let the waters be gathered together unto one place,
-and let the dry land appear." The corpus notes, without weighting it, the
-resonance with the geological single-supercontinent concept; the
-{% <wiki slug="terraforming"> %}terraforming{% </wiki> %} entry carries the
-mainstream discipline — from Jack Williamson's coinage through the Mars
-literature — and the comparison in full.
+Several of these means were already discussed when the book appeared in 1974.
+The Plowshare tests were still going on,{{ <cite id="12" text="[12]" title="Plowshare Program" /> }} and Sendy's astronauts of 1969 had left probes in orbit.{{ <cite id="sendy-ces-dieux" text="[3]" title="Sendy 1969" /> }}
+The technology of the book can therefore also be read as that of its own time.
 
-## Phase three: life engineering
+Biologists hold that all life on Earth shares a common ancestor and diversified by descent with modification,{{ <cite id="24" text="[24]" title="An Introduction to Evolution" /> }} and fossils of microorganisms are about 3.4 billion years old.{{ <cite id="25" text="[25]" title="When Did Life Originate?" /> }}
+An American federal court found in 2005 that {% <wiki slug="intelligent-design"> %}intelligent design{% </wiki> %} “has failed to gain acceptance in the scientific community”.{{ <cite id="kitzmiller-v-dover-area-school-district-400-f-supp-2d-707-m-d-pa-2005-judge-john" text="[26]" title="Kitzmiller v. Dover, Memorandum Opinion" /> }}
+Geologists explain the continents by the slow movement of the Earth's plates.{{ <cite id="27" text="[27]" title="Plate Tectonics" /> }}
 
-The central capability. "In this magnificent and gigantic laboratory, they
-created plant cells from nothing other than chemical products"
-({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={16}> %}TBWTT 2:16{% </libref> %})
-— chemical synthesis of life, with the account stressing that "all their
-efforts focused on reproduction": the organisms had to be self-perpetuating,
-designed once and then autonomous. The sequence runs plants → aquatic animals
-({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={20}> %}TBWTT 2:20{% </libref> %})
-→ birds
-({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={22}> %}TBWTT 2:22{% </libref> %})
-→ land animals
-({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={24}> %}TBWTT 2:24{% </libref> %})
-→ the human synthesis, "in our image" — Genesis 1's order, read as a work
-plan.
+## Genesis 1 in biblical scholarship
 
-Two organizational details of the account are easy to miss and belong to the
-toolbox as much as the chemistry does. The work was done by **distributed
-teams** — the account places separate creation teams across the single
-continent, crediting the team based in the region of present-day Israel as
-"one of the most brilliant"
-({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={28}> %}TBWTT 2:28{% </libref> %}).
-And it was **competitive and aesthetic**: the teams "organized competitions
-to designate the team of scientists that had created the most beautiful or
-the most interesting animal"
-({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={21}> %}TBWTT 2:21{% </libref> %}),
-with the birds credited to "pressure from the artists"
-({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={22}> %}TBWTT 2:22{% </libref> %}).
-On the canon's account, the biosphere's exuberance is not an engineering
-inefficiency; it is signed work. The modern disciplines that correspond to
-this phase — {% <wiki slug="genetic-engineering"> %}genetic engineering{% </wiki> %},
-{% <wiki slug="synthetic-biology"> %}synthetic biology{% </wiki> %}, and the
-umbrella field of {% <wiki slug="life-engineering"> %}life engineering{% </wiki> %}
-— have their own entries.
+Biblical scholars read the chapter as an ancient account of creation.
+They assign it to the Priestly strand of the first five books, whose author the Swiss scholar Konrad Schmid places after the Babylonian exile of the sixth century BCE.{{ <cite id="30" text="[30]" title="Schmid 2021" /> }}
+John Skinner, professor of Old Testament at Westminster College, Cambridge, wrote in his commentary of 1910 that it “is not a scientific account of the actual process through which the universe originated”.
+It describes the world as antiquity imagined it, a solid earth under a vault that holds back the waters of heaven.
+In his view its Priestly author reworked an older tradition of the ancient East to express faith in one God, who creates by his word.
+The days form a pattern, three of preparation and three of accomplishment, and attempts to match them with periods of natural history fail.{{ <cite id="skinner-genesis-icc" text="[4]" title="Skinner, pp. 4–9" /> }}
 
-## The systems layer: designed ecology
+Other ancient makers work with materials.
+In {% <wiki slug="atrahasis"> %}*Atra-ḫasīs*{% </wiki> %}, a Babylonian poem of the seventeenth century BCE, the gods have humans made from clay mixed with the flesh and blood of a slain god ({% <libref book="atrahasis-woh" chapter={1} verse={25}> %}Tablet I{% </libref> %}).{{ <cite id="atrahasis" text="[28]" title="Atra-ḫasīs, Tablet I" /> }}
+In the *Popol Vuh* of the K'iche' Maya, written in the 1550s, people of mud and then of wood are failures, and the people of the present are made of maize.{{ <cite id="31" text="[31]" title="Popol Vuh, trans. Christenson, pp. 65–76, 179–184" /> }}
 
-The account never treats organisms as isolated products. The aquatic phase
-comes with its food web specified: "so that all these little creatures would
-be balanced and would not die out, they created algae for the small fish to
-feed on, large fish to eat the smaller ones"
-({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={20}> %}TBWTT 2:20{% </libref> %});
-the land phase likewise — herbivores for the vegetation, "then carnivores to
-balance the population of herbivores"
-({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={24}> %}TBWTT 2:24{% </libref> %}).
-Ecology, in the toolbox, is not an emergent afterthought but a design
-discipline in its own right: population balancing, trophic structure, and
-extinction-avoidance are stated engineering objectives.
+## Precedent and reception
 
-**Comparative caution, marked as such.** Mainstream ecology derives the same
-structures — food webs, predator–prey balance — from evolutionary dynamics
-without a designer, and the corpus keeps that account in its own voice. What
-the canon adds is intent: the same structures, specified in advance.
+Sendy's *Ces dieux qui firent le ciel et la terre* (1969) already goes through Genesis 1 day by day, and gives each day 2,160 years.
+In it some thirty astronauts reach a clouded Earth about 21,000 BCE, leave probes in orbit, disperse the clouds, and treat the planet as “un immense laboratoire” (an immense laboratory).
+They find life already there and restore it after an ice age, whereas in the Raëlian books the first life on Earth is their work.{{ <cite id="sendy-ces-dieux" text="[3]" title="Sendy, pp. 12, 135–150" /> }}
 
-## Logistics, preservation, and remediation
+The sociologist of religion Susan J. Palmer, in *Aliens Adored* (2004), her study of the movement, sums up the Raëlian Genesis as “a ship's log recounting a scientific research project”.{{ <cite id="aliens-adored" text="[29]" title="Palmer, Aliens Adored, p. 35" /> }}
 
-An off-world creation program implies a mission infrastructure the account
-mentions mostly in passing: reconnaissance flights and orbital platforms
-({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={7}> %}TBWTT 2:7{% </libref> %}),
-interplanetary transport of teams and equipment, and continuous monitoring of
-the created world from the home planet. The canon is thin here by design —
-the account is a creation report, not a fleet manifest — and the corpus
-records the thinness rather than filling it.
+## In Wheel of Heaven
 
-Where the logistics layer becomes explicit is in the Flood narrative, which
-the canon reads as a near-termination of the program and its recovery. The
-species archive survives in orbit — "a rocket that was to orbit the Earth
-during the cataclysm, containing a couple of each species that was to be
-preserved"
-({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={58}> %}TBWTT 2:58{% </libref> %}),
-the canon's reading of {% <wiki slug="noahs-ark"> %}Noah's ark{% </wiki> %} as a
-genetic-preservation operation. Recovery then includes **planetary
-remediation**: "after monitoring the radioactivity and making it disappear
-scientifically," the creators run atmosphere-tolerance tests with released
-animals before permitting resettlement
-({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={64}> %}TBWTT 2:64{% </libref> %}).
-Decontamination, biosample-based repopulation, and staged environmental
-verification are toolbox capabilities in active use — the same stack that
-created the biosphere, applied to restoring it.
+{% <claim type="framework" id="woh-claim-0039"> %}Wheel of Heaven reads Genesis 1 as a compressed report of work that the Elohim carried out on Earth in stages{% </claim> %}.
+{% <claim type="framework" id="woh-claim-0059"> %}Its timeline gives each day one world age of 2,160 years, from the Age of Capricorn to the Age of Leo (21,810 to 8,850 BCE){% </claim> %}.
 
-## The recreation technology
+The timeline adds steps that the Raëlian books do not mention and that are the site's own inference: the thinning of the mists in Sagittarius, fungi and microbes to support the plants of Scorpio, the building of soil in Libra, and stations along the coast to stock the sea in Virgo.
+So is the number of seven principal teams, drawn from the statement that each human race had its team ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={25}> %}2:25{% </libref> %}) and from the seven provinces of the home planet ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={19}> %}7:19{% </libref> %}).
 
-The toolbox sustains its own operators. The corpus's term for the canon's
-longevity technology is **recreation** — re-embodiment from a preserved
-cellular sample, the "cellular plan." The account introduces the rationale
-early: human progress is slow because "men's lives are very short, and there
-is a scientific means of prolonging them for a very long time" — a scientist
-accumulates real mastery just as age removes him
-({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={43}> %}TBWTT 2:43{% </libref> %}).
-On the Elohim's world, bodies live "between seven hundred fifty and one
-thousand two hundred years," and the personality is carried across bodies:
-all citizens "have the removal of cells done at a certain age and hope that
-they will be chosen to be reborn after their death"
-({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={30}> %}TBWTT 7:30{% </libref> %}–{% <libref book="the-book-which-tells-the-truth" chapter={7} verse={31}> %}31{% </libref> %}).
-The technology's showcase is the president of the
-{% <wiki slug="council-of-the-eternals"> %}Council of Eternals{% </wiki> %} — Yahweh —
-"twenty-five thousand years old… I have inhabited 25 bodies up to this day"
-({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={56}> %}TBWTT 7:56{% </libref> %}).
-
-The same capability extends across the toolbox's other layers: the canon
-states that vanished species "will be able to live again when you know how to
-recreate them"
-({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={283}> %}TBWTT 3:283{% </libref> %})
-— de-extinction as a routine application — and grounds the canon's "Last
-Judgment" in the selective recreation of the dead
-({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={219}> %}TBWTT 3:219{% </libref> %}).
-Recreation is thus the toolbox's continuity mechanism twice over: it carries
-the creators across the program's millennial timescales, and it makes every
-creation, in principle, recoverable. The corpus's comparative work reads the
-Indian rebirth traditions against this record; the term "eternal life" is
-reserved in the wiki for the theological traditions (see
-{% <wiki slug="tree-of-life"> %}Tree of Life{% </wiki> %}), and the technological
-concept is always *recreation*.
-
-## The toolbox returned: humanity's convergence
-
-The canon predicts its own repetition. The first humans' education ends with
-the recognition "that they too could become creators"
-({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={37}> %}TBWTT 2:37{% </libref> %}),
-and the account's opening frames the Elohim's own past as humanity's near
-future. {% <claim type="inferred" id="woh-claim-0065"> %}The corpus tracks this as the life-engineering convergence — its most
-concrete predicted trajectory: recombinant DNA in the 1970s, the chemically
-synthesized bacterial genome in 2010, the minimal synthetic cell in 2016, and
-the design–build–test epistemology of synthetic biology arriving "within one
-long lifetime of the canon's dictation."{% </claim> %} The corpus's newsroom carries the
-running record — most recently the
-[synthetic cell that eats and divides](/news/synthetic-cell-eats-and-divides/)
-— and the convergence record states its own limit plainly: what present-day
-biology demonstrates is the *availability of the mechanism*, and nothing
-more. Terraforming and pantropy remain projected extensions; no demonstrated
-human capability approaches the account's planetary scale.
-
-## In the Wheel of Heaven framework
-
-Assembled, the toolbox is the framework's answer to *how*. The canon's
-Genesis is not a miracle narrative but a mission narrative, and each biblical
-formula the corpus reads under the compressed-report record corresponds to a
-toolbox operation: "the light was good" to the solar survey, the divided
-waters to the atmospheric profiling, the gathered seas to the terraforming,
-the ordered kinds to the engineering sequence, "in our image" to the human
-synthesis. The {% <wiki slug="intelligent-design"> %}intelligent design{% </wiki> %}
-debate, on this reading, has always argued about the wrong designer: the
-framework's designers are natural beings with equipment, budgets, teams, and
-deadlines — and a designer with a toolbox is an empirical claim about
-history, not a metaphysical claim about a deity.
-
-**Comparative observation, hedged.** Other traditions preserve
-creation-as-craft: the Babylonian Enuma Elish has Marduk survey and organize
-a pre-existing watery world; the Maya Popol Vuh describes creation as
-iterated attempts — mud, then wood, then maize — a design-build-test cycle in
-narrative form. The corpus records these as convergent craft-vocabularies
-without asserting dependence or shared reference.
-
-## Limits and criticism
-
-**The label is framework, and the gap is real.** Mainstream science
-recognizes every component discipline in this entry — orbital survey,
-planetary engineering as a concept, genome synthesis, ecology — and endorses
-none of the attributed uses. The origin-of-life sciences derive the biosphere
-from natural chemistry and selection; evolutionary biology explains the
-appearance of design without a designer; no physical evidence of a creation
-laboratory has been produced. The entry's claims are canon-explicit and carry
-the framework label for exactly that reason.
-
-**The capability extrapolation is enormous.** The distance between a minimal
-synthetic bacterium and the de-novo design of a biosphere is many orders of
-magnitude in every dimension — genome complexity, developmental biology,
-ecological integration, timescale. The convergence record licenses the
-mechanism's existence, not its sufficiency.
-
-**The canon's own anti-evolution stance is contested ground.** The account
-grants the fossil sequence while denying undirected descent
-({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={62}> %}TBWTT 5:62{% </libref> %});
-mainstream biology holds the opposite, on evidence it considers decisive. The
-corpus presents both voices and does not arbitrate.
-
-**The synthesis is the corpus's own.** "Genesis Toolbox" is a corpus coinage,
-not a canon term: the canon describes the capabilities but never catalogues
-them as a stack. The assembly, the phase structure, and the mission-order
-reading are interpretive work — transparent, sourced, and revisable.
-
-## See also
-
-- {% <wiki slug="terraforming"> %}Terraforming{% </wiki> %}
-- {% <wiki slug="life-engineering"> %}Life Engineering{% </wiki> %}
-- {% <wiki slug="genetic-engineering"> %}Genetic Engineering{% </wiki> %}
-- {% <wiki slug="synthetic-biology"> %}Synthetic Biology{% </wiki> %}
-- {% <wiki slug="genesis"> %}Genesis{% </wiki> %}
-- {% <wiki slug="intelligent-design"> %}Intelligent Design{% </wiki> %}
-- {% <wiki slug="elohim"> %}Elohim{% </wiki> %}
-- {% <wiki slug="council-of-the-eternals"> %}Council of Eternals{% </wiki> %}
-- {% <wiki slug="eden"> %}Eden{% </wiki> %}
-- {% <wiki slug="great-flood"> %}Great Flood{% </wiki> %}
-- {% <wiki slug="noahs-ark"> %}Noah's Ark{% </wiki> %}
-- {% <wiki slug="astrobiology"> %}Astrobiology{% </wiki> %}
-
-## References
-
-### Principal Raëlian sources
-
-Vorilhon, Claude (Raël). *The Book Which Tells the Truth*. 1974. Cited from the corpus's library reading edition, chapter 2 (the creation account), chapter 3 (recreation and the Last Judgment), and chapter 7 (the Elohim's society and the Council of Eternals).
-
-Vorilhon, Claude (Raël). *Intelligent Design: Message from the Designers*. Nova Distribution, 2005.
-
-### Ancient primary sources
-
-*Genesis* 1–2 (creation account), 6–9 (Flood narrative). Hebrew Bible.
-
-*Enuma Elish*. Babylonian creation epic, in Alexander Heidel, *The Babylonian Genesis*. University of Chicago Press, 1951.
-
-*Popol Vuh: The Definitive Edition of the Mayan Book of the Dawn of Life*. Translated by Dennis Tedlock. Simon & Schuster, 1996.
-
-### Scholarly and precedent
-
-Westermann, Claus. *Genesis 1–11: A Commentary*. Translated by John J. Scullion. Augsburg, 1984.
-
-Sendy, Jean. *La Lune, clé de la Bible*. Julliard, 1968.
-
-### Scientific record
-
-Gibson, Daniel G., et al. "Creation of a Bacterial Cell Controlled by a Chemically Synthesized Genome." *Science* 329 (2010): 52–56.
-
-Hutchison, Clyde A., et al. "Design and Synthesis of a Minimal Bacterial Genome." *Science* 351 (2016).
-
-McKay, Christopher P., Owen B. Toon, and James F. Kasting. "Making Mars Habitable." *Nature* 352 (1991): 489–496.
-
-### Critical
-
-Story, Ronald. *The Space-Gods Revealed: A Close Look at the Theories of Erich von Däniken*. Harper & Row, 1976.
-
-Lane, Nick. *The Vital Question: Energy, Evolution, and the Origins of Complex Life*. W. W. Norton, 2015.
+{% <claim type="inferred" id="woh-claim-0065"> %}The site sees in present-day genetic engineering and synthetic biology the beginning of the same work in human hands{% </claim> %}.
+The first book foretells it: “We are your creators, and you will create other men” ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={279}> %}3:279{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth 2:25; 3:279; 7:19" /> }}
