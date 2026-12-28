@@ -190,11 +190,11 @@ The American Society of Human Genetics states that there can be “no genetics-b
 ## In Wheel of Heaven
 
 The Raëlian books do not use the word “Adamites”.
-*The Book Which Tells the Truth* (1974) says that several teams of the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}, the human-like creators of life, each made people ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={25}> %}2:25{% </libref> %}).
+*The Book Which Tells the Truth* (1974) says that several teams of the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}, its creators of life, each made people ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={25}> %}2:25{% </libref> %}).
 Wheel of Heaven reads Adam, made at {% <wiki slug="eden"> %}Eden{% </wiki> %} ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={28}> %}2:28–39{% </libref> %}), as the beginning of one people among several, where tradition makes him the father of all.{{ <cite id="the-book-which-tells-the-truth" text="[30]" title="The Book Which Tells the Truth 2:25–55" /> }}
 {% <claim type="framework" id="woh-claim-0019"> %}It reads the generations from Adam to Noah as the memory of a growing human civilization in contact with the exiled creators{% </claim> %}, and has used “Adamites” as a name for its people and for no one now living.
 It places the first humans at the threshold of the Age of Leo (11,010 to 8,850 BCE), on Yahweh's words that they “were created some 13,000 years ago” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={208}> %}*Let's Welcome the Extraterrestrials* 2:208{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[31]" title="Let's Welcome the Extraterrestrials 2:208" /> }}
 Science finds a single origin in Africa, about 300,000 years ago.{{ <cite id="29" text="[29]" title="Smithsonian, Homo sapiens" /> }}
 
-The first book calls the man made at Eden “the most intelligent” (2:28), which Wheel of Heaven reads as the makers' verdict on their own work, ranking no living people: all are mixed descendants of whatever beginnings there were.
+The first book calls the man made at Eden “the most intelligent” (2:28), which Wheel of Heaven reads as the makers' verdict on their own work, ranking no living people: all are of mixed descent.
 The second book has Yahweh speak against the “fear of the neighbouring race”: “all fear of the foreigner is the proof of a primitive level of civilization” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={42}> %}*Extraterrestrials Took Me to Their Planet* 2:42{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[32]" title="Extraterrestrials Took Me to Their Planet 2:42" /> }}
